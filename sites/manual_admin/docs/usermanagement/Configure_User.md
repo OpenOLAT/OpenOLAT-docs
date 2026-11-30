@@ -165,7 +165,7 @@ What to consider before switching passkey off is described under [Password and A
 [To the top of the page ^](#user_configuration)
 
 
-### Authentications
+### Authentications {: #authentications}
 
 If a person logs in through a further login method or their username changes, you adjust this in the "Authentications" tab. Here you change the username, add an authentication with "Add authentication", edit and delete existing authentications and create an API key with "Add API-Key".
 
@@ -399,25 +399,25 @@ OpenOlat only shows the tab when the [correction workflow](../administration/e-A
 [Account search >](Search_Users.md)<br>
 [Data protection >](Data_protection.md)<br>
 [Delete user >](Delete_User.md)<br>
-[E-mail settings >](../administration/E-Mail_Settings.md)<br>
-[User profile >](../../manual_user/personal_menu/Profile/index.md)<br>
+[Email Settings >](../administration/E-Mail_Settings.md)<br>
+[Personal Configuration: Profile >](../../manual_user/personal_menu/Profile/index.md)<br>
 [Module Organisations >](../administration/Modules_Organisations.md)<br>
-[Settings >](../../manual_user/personal_menu/Settings.md)<br>
-[Life cycles: Overview >](../administration/Life_cycles_-_Administration/index.md)<br>
+[Personal Configuration: Settings >](../../manual_user/personal_menu/Settings.md)<br>
+[Life cycles - Overview >](../administration/Life_cycles_-_Administration/index.md)<br>
 [Assign roles >](Assign_roles.md)<br>
 [Self-registration >](../administration/Login_Self-Registration.md)<br>
 [Password and Authentication >](../administration/Login_Password_and_Authentication.md)<br>
 [Core functions: Overview >](../administration/Core_functions/index.md)<br>
 [Modules: Overview >](../administration/Modules/index.md)<br>
-[User roles >](index.md)<br>
+[User management >](index.md)<br>
 [Files and Folders >](../administration/Files_and_Folders.md)<br>
 [Taxonomy >](../../manual_user/basic_concepts/Taxonomy_Concept.md)<br>
 [Module Course Planner >](../administration/Modules_Course_Planner.md)<br>
-[Coaching: Educational products >](../../manual_user/area_modules/Coaching_Educational_Products.md)<br>
+[Coaching - Educational products >](../../manual_user/area_modules/Coaching_Educational_Products.md)<br>
 [e-Assessment Administration: Test >](../administration/e-Assessment_Test.md)
 
 **Further reading**<br>
-[Create user >](Create_User.md)<br>
+[Create account >](Create_User.md)<br>
 [Media Center Concept >](../../manual_user/basic_concepts/Media_Center_Concept/index.md)
 
 [To the top of the page ^](#user_configuration)

@@ -165,7 +165,7 @@ Was Sie vor dem Ausschalten von Passkey beachten, steht unter [Passwort und Auth
 [zum Seitenanfang ^](#user_configuration)
 
 
-### Authentifizierungen
+### Authentifizierungen {: #authentications}
 
 Meldet sich eine Person über einen weiteren Anmeldeweg an oder ändert sich ihr Anmeldename, passen Sie das im Reiter "Authentifizierungen" an. Hier ändern Sie den Anmeldenamen, fügen mit "Authentifizierung hinzufügen" eine Authentifizierung hinzu, bearbeiten und löschen bestehende Authentifizierungen und legen mit "API-Key hinzufügen" einen API-Key an.
 
@@ -400,20 +400,20 @@ Den Reiter zeigt OpenOlat nur bei eingeschaltetem [Korrektur-Workflow](../admini
 [Datenschutz >](Data_protection.de.md)<br>
 [Benutzer:in löschen >](Delete_User.de.md)<br>
 [E-Mail Einstellungen >](../administration/E-Mail_Settings.de.md)<br>
-[Profil >](../../manual_user/personal_menu/Profile/index.de.md)<br>
+[Persönliche Konfiguration: Profil >](../../manual_user/personal_menu/Profile/index.de.md)<br>
 [Modul Organisationen >](../administration/Modules_Organisations.de.md)<br>
-[Einstellungen >](../../manual_user/personal_menu/Settings.de.md)<br>
+[Persönliche Konfiguration: Einstellungen >](../../manual_user/personal_menu/Settings.de.md)<br>
 [Lebenszyklen: Übersicht >](../administration/Life_cycles_-_Administration/index.de.md)<br>
 [Rollen zuweisen >](Assign_roles.de.md)<br>
 [Selbstregistration >](../administration/Login_Self-Registration.de.md)<br>
 [Passwort und Authentifizierung >](../administration/Login_Password_and_Authentication.de.md)<br>
 [Core-Konfiguration: Übersicht >](../administration/Core_functions/index.de.md)<br>
 [Module: Übersicht >](../administration/Modules/index.de.md)<br>
-[Benutzerrollen >](index.de.md)<br>
+[Benutzerverwaltung >](index.de.md)<br>
 [Dateien und Ordner >](../administration/Files_and_Folders.de.md)<br>
 [Taxonomie >](../../manual_user/basic_concepts/Taxonomy_Concept.de.md)<br>
 [Modul Course Planner >](../administration/Modules_Course_Planner.de.md)<br>
-[Coaching: Bildungsprodukte >](../../manual_user/area_modules/Coaching_Educational_Products.de.md)<br>
+[Coaching - Bildungsprodukte >](../../manual_user/area_modules/Coaching_Educational_Products.de.md)<br>
 [e-Assessment Administration: Test >](../administration/e-Assessment_Test.de.md)
 
 **Weiterführend**<br>

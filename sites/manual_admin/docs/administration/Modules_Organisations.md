@@ -206,9 +206,11 @@ With organisation types, you distinguish the kinds of organisations in your stru
 
 A type gives each organisation to which you assign it in the [Metadata](#edit_metadata) tab a more specific meaning. Via the "Sub types" field, the types can also map a hierarchy, for example `Company --> Division --> Department`. This is not mandatory.
 
-With "Create organisation type", you create a further type. Mandatory fields are "Reference" and "Name", plus a description. In the "CSS class" field, you store a CSS class; OpenOlat saves it with the type and provides it via the [REST API](REST_API.md). You do not need the field for working in OpenOlat itself.
+The list is empty at the start; you create the types yourself. With "Create organisation type", you create a type. Mandatory fields are "Reference", a short code for the type, and "Name", plus a description. In the "CSS class" field, you store a CSS class; OpenOlat saves it with the type and provides it via the [REST API](REST_API.md). You do not need the field for working in OpenOlat itself.
 
-In the "Sub types" field, you select the existing types that may be placed below an organisation of this type. In the "Metadata" tab of a sub-organisation, OpenOlat then only offers these types. If the field remains empty, all types are available there. The same settings determine where an organisation can be [moved](#create_and_edit).
+In the "Sub types" field, you select the existing types that may be placed below an organisation of this type. In the "Metadata" tab of a sub-organisation, OpenOlat then only offers these types. The decisive organisation is the nearest parent organisation that has a type. If no parent organisation has a type, if the organisation is at the top level, or if the field remains empty, all types are available. A sub-organisation keeps its type, even if you later remove it from "Sub types".
+
+When you [move](#create_and_edit) an organisation, OpenOlat only offers target organisations without a type and those whose type lists the type of the moved organisation under "Sub types". If no type lists this type as a sub type, every organisation is available as a target.
 
 [To the top of the page ^](#organisations)
 
@@ -218,11 +220,16 @@ In the "Sub types" field, you select the existing types that may be placed below
 
 !!! info "Visibility"
 
-    This tab is only displayed if the e-mail domain mapping has been activated in the "Configuration" tab.
+    OpenOlat only shows this tab if the "E-mail domain mapping" toggle is on in the "Configuration" tab.
 
 ![E-mail domains per organisation with the columns Active, Subdomain allowed and Accounts with domain](assets/organisations_tab_mail_domains_v2_en.png){ class="shadow lightbox" title="E-mail domains mappings tab of the Organisations module · 2026.11.18" }
 
-With the e-mail domain mappings, you restrict self-registration to specific e-mail domains. OpenOlat then only accepts e-mail addresses whose domain is stored as an active mapping of an organisation, and assigns the new account to this organisation. If several organisations match, the person selects one of them during registration.
+With the e-mail domain mappings, you restrict [self-registration](Login_Self-Registration.md) to specific e-mail domains. OpenOlat then only accepts e-mail addresses whose domain is stored as an active mapping of an organisation, and assigns the new account to this organisation. If several organisations match, the person selects one of them during registration. The restriction applies as soon as the toggle is on: as long as no mapping is active, self-registration accepts no e-mail address. Therefore create the mappings right after switching the toggle on.
+
+You find the tab in the system administration under:<br>
+`Administration > Modules > Organisations > Tab "E-mail domains mappings"`
+
+With "Create e-mail domain mapping", you create a mapping: you select the organisation, enter the domain and define whether the mapping is active and whether subdomains are allowed. Under the three dots of a row, you switch a mapping off with "Deactivate" and on again with "Activate". Accounts that already belong to the organisation stay in it.
 
 The list shows the mappings of all organisations. The "Subdomain allowed" column indicates whether e-mail addresses of a subdomain also match the organisation, for example "hr.example.com" for the domain "example.com". The "Accounts with domain" column counts the accounts of the organisation whose e-mail address matches the domain.
 
@@ -243,14 +250,15 @@ The list shows the mappings of all organisations. The "Subdomain allowed" column
 [Assign roles >](../usermanagement/Assign_roles.md)<br>
 [Course settings - Tab Share >](../../manual_user/learningresources/Course_Settings_Share/index.md)<br>
 [Authoring - Bulk Actions >](../../manual_user/area_modules/Authoring_BulkActions.md)<br>
-[Core functions: Overview >](Core_functions/index.md)<br>
-[User tools: Booking orders >](../../manual_user/personal_menu/Bookings.md)<br>
 [Coaching - People >](../../manual_user/area_modules/Coaching_People.md)<br>
 [e-Assessment Administration: Credit points >](e-Assessment_Credit_Points.md)<br>
-[Define own roles and relations >](../../manual_user/basic_concepts/Assign_Roles.md)
+[Roles and Rights: Assign roles >](../../manual_user/basic_concepts/Assign_Roles.md)<br>
+[Core functions: Overview >](Core_functions/index.md)<br>
+[User tools: Booking orders >](../../manual_user/personal_menu/Bookings.md)<br>
+[Self-registration >](Login_Self-Registration.md)
 
 **Further reading**<br>
 [Roles and Rights: Which roles are available? >](../../manual_user/basic_concepts/Roles/index.md)<br>
-[Self-registration >](Login_Self-Registration.md)
+[Create account >](../usermanagement/Create_User.md)
 
 [To the top of the page ^](#organisations)

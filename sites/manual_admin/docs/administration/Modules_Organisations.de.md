@@ -216,11 +216,13 @@ Legen Personen ihr Konto per Selbstregistrierung selbst an, entscheidet die E-Ma
 Mit Organisationstypen unterscheiden Sie die Arten von Organisationen in Ihrer Struktur, etwa Firma, Bereich und Abteilung. Sie legen sie in der System-Administration an unter:<br>
 `Administration > Module > Organisationen > Tab "Organisationstypen"`
 
-Ein Typ gibt jeder Organisation, der Sie ihn im Tab [Metadaten](#edit_metadata) zuordnen, eine nähere Bedeutung. Über das Feld "Sub types" bilden die Typen auch eine Hierarchie ab, zum Beispiel `Firma --> Bereich --> Abteilung`. Nötig ist das nicht.
+Ein Typ gibt jeder Organisation, der Sie ihn im Tab [Metadaten](#edit_metadata) zuordnen, eine nähere Bedeutung. Über das Feld "Untergeordnete Typen" bilden die Typen auch eine Hierarchie ab, zum Beispiel `Firma --> Bereich --> Abteilung`. Nötig ist das nicht.
 
-Mit "Organisationstyp erstellen" legen Sie einen weiteren Typ an. Pflichtfelder sind "Kennzeichen" und "Name", dazu kommt eine Beschreibung. Im Feld "CSS Class" hinterlegen Sie eine CSS-Klasse; OpenOlat speichert sie mit dem Typ und gibt sie über die [REST API](REST_API.de.md) aus. Für die Arbeit in OpenOlat selbst brauchen Sie das Feld nicht.
+Die Liste ist zu Beginn leer, die Typen legen Sie selbst an. Mit "Organisationstyp erstellen" legen Sie einen Typ an. Pflichtfelder sind "Kennzeichen", ein Kürzel für den Typ, und "Name", dazu kommt eine Beschreibung. Im Feld "CSS-Klasse" hinterlegen Sie eine CSS-Klasse; OpenOlat speichert sie mit dem Typ und gibt sie über die [REST API](REST_API.de.md) aus. Für die Arbeit in OpenOlat selbst brauchen Sie das Feld nicht.
 
-Im Feld "Sub types" wählen Sie die bestehenden Typen, die unter einer Organisation dieses Typs liegen dürfen. Im Tab "Metadaten" einer Unterorganisation bietet OpenOlat dann nur diese Typen an. Bleibt das Feld leer, stehen dort alle Typen zur Wahl. Nach denselben Angaben richtet sich, wohin sich eine Organisation [verschieben](#create_and_edit) lässt.
+Im Feld "Untergeordnete Typen" wählen Sie die bestehenden Typen, die unter einer Organisation dieses Typs liegen dürfen. Im Tab "Metadaten" einer Unterorganisation bietet OpenOlat dann nur diese Typen an. Massgebend ist die nächste übergeordnete Organisation, die einen Typ hat. Hat keine übergeordnete Organisation einen Typ, liegt die Organisation auf oberster Ebene oder bleibt das Feld leer, stehen alle Typen zur Wahl. Eine Unterorganisation behält ihren Typ, auch wenn Sie ihn später aus "Untergeordnete Typen" entfernen.
+
+Beim [Verschieben](#create_and_edit) bietet OpenOlat nur Zielorganisationen ohne Typ an und solche, deren Typ den Typ der verschobenen Organisation unter "Untergeordnete Typen" führt. Führt kein Typ diesen Typ als untergeordneten Typ, steht jede Organisation als Ziel zur Wahl.
 
 
 [Zum Seitenanfang ^](#organisations)
@@ -231,11 +233,16 @@ Im Feld "Sub types" wählen Sie die bestehenden Typen, die unter einer Organisat
 
 !!! info "Sichtbarkeit"
 
-    Dieser Tab wird nur angezeigt, wenn die E-Mail-Domänen-Zuordnung im Tab "Konfiguration" aktiviert wurde.
+    OpenOlat zeigt diesen Tab nur, wenn im Tab "Konfiguration" der Schalter "E-Mail-Domänen-Zuordnung einschalten" ein ist.
 
 ![E-Mail-Domänen je Organisation mit den Spalten Aktiv, Unter-Domänen erlaubt und Konten mit Domäne](assets/organisations_tab_mail_domains_v2_de.png){ class="shadow lightbox" title="Tab E-Mail-Domänen-Zuordnungen im Modul Organisationen · 2026.11.18" }
 
-Mit den E-Mail-Domänen-Zuordnungen schränken Sie die Selbstregistrierung auf bestimmte E-Mail-Domänen ein. OpenOlat nimmt dann nur E-Mail-Adressen an, deren Domäne bei einer Organisation als aktive Zuordnung hinterlegt ist, und ordnet das neue Konto dieser Organisation zu. Passen mehrere Organisationen, wählt die Person bei der Registrierung eine davon aus.
+Mit den E-Mail-Domänen-Zuordnungen schränken Sie die [Selbstregistrierung](Login_Self-Registration.de.md) auf bestimmte E-Mail-Domänen ein. OpenOlat nimmt dann nur E-Mail-Adressen an, deren Domäne bei einer Organisation als aktive Zuordnung hinterlegt ist, und ordnet das neue Konto dieser Organisation zu. Passen mehrere Organisationen, wählt die Person bei der Registrierung eine davon aus. Die Einschränkung gilt, sobald der Schalter ein ist: Solange noch keine Zuordnung aktiv ist, nimmt die Selbstregistrierung keine E-Mail-Adresse an. Legen Sie die Zuordnungen deshalb gleich nach dem Einschalten an.
+
+Sie finden den Tab in der System-Administration unter:<br>
+`Administration > Module > Organisationen > Tab "E-Mail-Domänen-Zuordnungen"`
+
+Mit "E-Mail-Domänen-Zuordnung erstellen" legen Sie eine Zuordnung an: Sie wählen die Organisation, tragen die Domäne ein und legen fest, ob die Zuordnung aktiv ist und ob Unter-Domänen erlaubt sind. Unter den 3 Punkten einer Zeile schalten Sie eine Zuordnung mit "Deaktivieren" aus und mit "Aktivieren" wieder ein. Konten, die schon zur Organisation gehören, bleiben dabei in ihr.
 
 Die Liste zeigt die Zuordnungen aller Organisationen. Die Spalte "Unter-Domänen erlaubt" sagt, ob auch E-Mail-Adressen einer Unter-Domäne zur Organisation passen, etwa "hr.example.com" zur Domäne "example.com". Die Spalte "Konten mit Domäne" zählt die Konten der Organisation, deren E-Mail-Adresse zur Domäne passt.
 
@@ -256,14 +263,15 @@ Die Liste zeigt die Zuordnungen aller Organisationen. Die Spalte "Unter-Domänen
 [Rollen zuweisen >](../usermanagement/Assign_roles.de.md)<br>
 [Kurseinstellungen - Tab Freigabe >](../../manual_user/learningresources/Course_Settings_Share/index.de.md)<br>
 [Autorenbereich - Sammelaktionen >](../../manual_user/area_modules/Authoring_BulkActions.de.md)<br>
-[Core-Konfiguration: Übersicht >](Core_functions/index.de.md)<br>
-[Persönliche Werkzeuge: Buchungsaufträge >](../../manual_user/personal_menu/Bookings.de.md)<br>
 [Coaching - Personen >](../../manual_user/area_modules/Coaching_People.de.md)<br>
 [e-Assessment Administration: Kreditpunkte >](e-Assessment_Credit_Points.de.md)<br>
-[Eigene Rollen und Beziehungen definieren >](../../manual_user/basic_concepts/Assign_Roles.de.md)
+[Rollen und Rechte: Rollen zuweisen >](../../manual_user/basic_concepts/Assign_Roles.de.md)<br>
+[Core-Konfiguration: Übersicht >](Core_functions/index.de.md)<br>
+[Persönliche Werkzeuge: Buchungsaufträge >](../../manual_user/personal_menu/Bookings.de.md)<br>
+[Selbstregistration >](Login_Self-Registration.de.md)
 
 **Weiterführend**<br>
 [Rollen und Rechte: Welche Rollen gibt es? >](../../manual_user/basic_concepts/Roles/index.de.md)<br>
-[Selbstregistration >](Login_Self-Registration.de.md)
+[Konto erstellen >](../usermanagement/Create_User.de.md)
 
 [Zum Seitenanfang ^](#organisations)
