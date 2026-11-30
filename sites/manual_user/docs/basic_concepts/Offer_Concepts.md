@@ -328,7 +328,7 @@ If it is switched on, you choose under "Participants can cancel":
 
 The execution period has a similar option, "Anytime", which means something else: the implementation is not bound to a period and therefore has no begin date, see [Execution in the settings](../area_modules/Course_Planner_Implementations.md#tab_settings_execution). For such an implementation, participants only cancel with the option "At any time" in the offer.
 
-The current setting of the offer always applies, also to earlier bookings. If you switch "Cancelable" off, participants who have already booked no longer see the button "Cancel booking" either. With the update to Release 21.1.2, OpenOlat switches "Cancelable" off for all existing offers except "Invoice". If participants are to cancel an existing offer "Freely available" or "Access code" themselves, switch "Cancelable" on there.
+The current setting of the offer always applies, also to earlier bookings. If you switch "Cancelable" off, participants who have already booked no longer see the button "Cancel booking" either. With the update that introduces this toggle for "Freely available" and "Access code", OpenOlat switches "Cancelable" off for all existing offers except "Invoice". If participants are to cancel an existing offer "Freely available" or "Access code" themselves, switch "Cancelable" on there.
 
 You see which offers are cancelable in the list of offers under `Course Planner > Implementations > "your implementation" > Tab Catalog > Button Offers`. A cancelable offer shows the row "Cancelable" with the selected option, "At any time" or "Until begin date". If the row is missing, "Cancelable" is switched off.
 
