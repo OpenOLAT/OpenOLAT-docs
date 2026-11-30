@@ -34,17 +34,17 @@ Das Menü des Fragenpools gliedert sich in die Bereiche, die die folgenden Absch
 
 ## Mein Fragenpool {: #my_question_bank}
 
-Unter "Meine Fragen" finden Sie Ihre eigenen Fragen. Sie können die Fragen als Favoriten markieren und sie in Listen zusammenfassen. Favoriten und Listen sind zwei Möglichkeiten, Items zu sortieren und zu organisieren. Jede Liste, die Sie anlegen, erscheint unter "Mein Fragenpool" als eigener Eintrag im Menü.
+Unter "Meine Fragen" finden Sie Ihre eigenen Fragen. Sie können die Fragen als Favoriten markieren und sie in Listen zusammenfassen. Favoriten und Listen sind zwei Möglichkeiten, Items zu sortieren und zu organisieren. Als Favorit markieren Sie eine Frage mit einem Klick auf das Symbol in der Spalte "Favorit" ihrer Zeile. Jede Liste, die Sie anlegen, erscheint im Menü links unter "Mein Fragenpool" als eigener Eintrag. Wie Sie Listen anlegen, beschreibt [Fragen verwenden](../Question_bank_possible_operations.de.md#lists).
 
 Items, die Sie unter "Meine Fragen" als Favorit markieren, erscheinen unter "Meine Favoriten" ein zweites Mal. Es handelt sich dabei um ein und dasselbe Item: Änderungen unter "Meine Favoriten" gelten auch unter "Meine Fragen".
 
 Fragen können auch [mit Hilfe von KI erstellt](../Question_Bank_Create_Questions.de.md#create_with_AI) werden, als Multiple-Choice-Fragen und als Freitextfragen mit KI-Korrektur.
 
-Einzelne Fragen, ganze Sektionen oder Tests lassen sich auch direkt aus dem [Testeditor](../../learningresources/Test_editor_QTI_2.1/index.de.md) in den Fragenpool exportieren. Klicken Sie dazu im Testeditor auf das Icon mit den 3 Punkten rechts oben und wählen Sie "Zum Pool exportieren". Je nachdem, auf welcher Stufe Sie sich im Menübaum links befinden, exportiert OpenOlat einzelne Fragen, einzelne Sektionen oder den ganzen Test in den Fragenpool. Dabei legt OpenOlat im Fragenpool neue Fragen mit eigener ID an, siehe [Zum Pool exportieren](../../learningresources/Test_export.de.md#export_to_pool).
+Einzelne Fragen, ganze Sektionen oder Tests lassen sich auch direkt aus dem [Testeditor](../../learningresources/Test_editor_QTI_2.1/index.de.md) in den Fragenpool exportieren. Klicken Sie dazu im Testeditor auf das Icon mit den 3 Punkten rechts oben und wählen Sie "Zum Pool exportieren". Je nachdem, ob Sie im Menübaum links eine Frage, eine Sektion oder den Test gewählt haben, exportiert OpenOlat die Frage, die Fragen der Sektion oder die Fragen des ganzen Tests in den Fragenpool. Dabei legt OpenOlat im Fragenpool neue Fragen mit eigener ID an. Die Fragen im Test und im Fragenpool sind danach unabhängig voneinander, siehe [Zum Pool exportieren](../../learningresources/Test_export.de.md#export_to_pool).
 
-Ist der [Beurteilungsprozess](../Question_Bank_Review_Process.de.md) aktiviert (Autor:innen beurteilen die erstellten Fragen gegenseitig), zeigt "Mein Fragenpool" zusätzlich Ihre Fachbereiche. Je nach Berechtigung erscheinen im Menü ausserdem die Bereiche "Beurteilung" und "Final".
+Im [Beurteilungsprozess](../Question_Bank_Review_Process.de.md) beurteilen Autor:innen die erstellten Fragen gegenseitig. Haben Systemadministrator:innen ihn in der System-Administration eingeschaltet, zeigt "Mein Fragenpool" zusätzlich die [Fachbereiche](../Question_Bank_Administration.de.md#subject), in denen Sie die Kompetenz "Unterrichten" oder "Verwalten" haben. Für dieselben Fachbereiche erscheint im Menü der Bereich "Beurteilung". Den Bereich "Final" sehen Personen mit der Kompetenz "Verwalten" und, je nach Einstellung des Beurteilungsprozesses, auch Personen mit der Kompetenz "Unterrichten".
 
-Je nach Konfiguration stehen über der Tabelle Ihrer Fragen die Buttons "Frage erstellen", "KI-Fragen" und "Import". Mit den Suchfiltern und dem Suchfeld grenzen Sie die Tabelle ein, mehr dazu unter [Suchfunktion im Fragenpool](../Question_Pool_Search.de.md).
+Über der Tabelle Ihrer Fragen stehen die Buttons "Frage erstellen" und "Import", dazu "KI-Fragen", wenn die System-Administration die [Fragengenerierung mit KI](../Question_Bank_Create_Questions.de.md#create_with_AI) eingerichtet hat. Mit den Suchfiltern und dem Suchfeld grenzen Sie die Tabelle ein, mehr dazu unter [Suchfunktion im Fragenpool](../Question_Pool_Search.de.md).
 
 ![Markierter Bereich Mein Fragenpool mit Meine Fragen und Meine Favoriten, rechts die Suchfilter über der Tabelle Ihrer eigenen Fragen, so finden Sie Ihre Fragen und grenzen sie ein](../assets/question_bank_navigation_my_question_bank_v2_de.png){ class="shadow lightbox" title="Bereich Mein Fragenpool · 2026.10.26" }
 
@@ -77,7 +77,7 @@ Den Bereich "Fragen" sehen Administrator:innen und die Poolverwalter:innen, dene
 
 Im Bereich "Administration" richten Administrator:innen und [Poolverwalter:innen](../Question_Bank_Administration.de.md#pool_manager) den Fragenpool ein, etwa die Pools, die Fachbereiche und die Fragetypen. Poolverwalter:innen sehen dort nur die Einstellungen, für die ihnen die System-Administration das Recht erteilt hat.
 
-![Aufgeklappter Bereich Administration mit Beurteilungsprozess, Fachbereich, Pool-Verwaltung, Fragetyp und Stufe, rechts die Einstellungen des Beurteilungsprozesses](../assets/question_bank_navigation_administration_v1_de.png){ class="shadow lightbox" title="Bereich Administration im Fragenpool" }
+![Aufgeklappter Bereich Administration mit Beurteilungsprozess, Fachbereich, Pool-Verwaltung, Fragetyp und Stufe, so finden Sie die fünf Bereiche der Administration](../assets/question_bank_navigation_administration_v1_de.png){ class="shadow lightbox" title="Bereich Administration im Fragenpool" }
 
 
 [Zu den Details >](../Question_Bank_Administration.de.md)<br>

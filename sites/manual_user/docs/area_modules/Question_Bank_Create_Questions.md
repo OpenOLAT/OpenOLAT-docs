@@ -26,11 +26,11 @@ In the dialog "Create question" you enter a title and then select the question t
 
 ## Create questions with AI [:octicons-tag-16:{ title="from Release 19.0.0 (OO-7787)" }](https://track.frentix.com/issue/OO-7787){:target="_blank"} {: #create_with_AI}
 
-Instead of writing every question yourself, you have questions generated in the question bank with AI (artificial intelligence). You open the dialog for this with the "AI questions" button above the table of questions, next to "Create question".
+Instead of writing every question yourself, you have questions generated in the question bank with AI (artificial intelligence). You open the dialog for this with the "AI questions" button above the table of your questions, for example under "My questions", next to "Create question".
 
 !!! info "Important"
 
-    OpenOlat shows the "AI questions" button if the AI feature "MC Question Generator" is configured with an AI provider and a language model in the [AI module](../../manual_admin/administration/External_Tools_AI.md) of the system administration: `Administration > External tools > AI module > Tab "AI features"`. The dialog additionally generates essay questions with AI correction if the AI features "Essay Question Generator" and "Essay Grading" are also configured there. For the activation, contact your organisation.
+    OpenOlat shows the "AI questions" button if the AI feature "MC Question Generator" (for multiple-choice questions) is configured with an AI provider and a language model in the [AI module](../../manual_admin/administration/External_Tools_AI.md) of the system administration: `Administration > External tools > AI module > Tab "AI features"`. The dialog additionally generates essay questions with AI correction if the AI features "Essay Question Generator" and "Essay Grading" are also configured there. For the activation, contact your organisation.
 
 The AI generates the questions from a source text: the text your learners work through, for example a script, a chapter or a fact sheet. The AI cannot ask about anything that is not in it.
 
@@ -43,7 +43,7 @@ How long the source text may be is set by the system administration in the [AI m
 
 You then define how many questions are generated: "Multiple-choice questions" and, if the AI feature "Essay Grading" is configured, "Essay questions with AI correction", that is, free-text questions with AI feedback. The AI suggests sensible values based on the length of the source text, which you can adjust. With the fields "Bloom levels", "Target difficulty" and "Learning objectives (optional)" you steer which questions are created, as with the [import in the Content Editor](../basic_concepts/Content_Editor/Editor_Import.md#import_ai_quiz); the Bloom levels "Understand" and "Apply" are preselected. Start the process with "Generate questions".
 
-Generation runs in the background. You can leave the dialog open or close it; the new questions appear in the question bank once they are ready. Multiple-choice questions are created in the language of the source text [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9355)" }](https://track.frentix.com/issue/OO-9355){:target="_blank"}, essay questions with AI correction in the language of your user interface, as described in the section [Edit the AI feedback of an essay question](#ai_grading). AI-generated questions receive the "Review" status of the [review process](Question_Bank_Review_Process.md) so they are checked before reuse.
+Generation runs in the background. You can leave the dialog open or close it; the new questions appear under "My questions" once they are ready. Multiple-choice questions are created in the language of the source text [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9355)" }](https://track.frentix.com/issue/OO-9355){:target="_blank"}, essay questions with AI correction in the language of your user interface, as described in the section [Edit the AI feedback of an essay question](#ai_grading). Generated questions receive a status that marks them until they are checked for content: "Review" if the [review process](Question_Bank_Review_Process.md) is switched off, and "AI draft" if it is switched on.
 
 Check each generated question for correctness of content before you use it.
 
@@ -51,7 +51,11 @@ Check each generated question for correctness of content before you use it.
 
 ## Edit the AI feedback of an essay question [:octicons-tag-16:{ title="from Release 21.0 (OO-9498)" }](https://track.frentix.com/issue/OO-9498){:target="_blank"} {: #ai_grading}
 
-For essay questions with AI correction, a grading kit defines how the AI assesses the answers in the quiz of a page. The AI prefills this grading kit during generation, including the learning objective and the reference excerpt; the learning objectives from the "AI questions" dialog steer which learning objectives it enters. You can adjust it by hand in the question's "AI feedback" tab. The tab also appears on an essay question you created yourself. This lets you build the grading kit from the start. OpenOlat shows the tab as soon as the AI feature "Essay Grading" is enabled and configured with an AI provider and a language model in the [AI module](../../manual_admin/administration/External_Tools_AI.md) of the system administration: `Administration > External tools > AI module > Tab "AI features"`.
+For essay questions with AI correction, a grading kit defines how the AI assesses the answers in the quiz of a page. The AI prefills this grading kit during generation, including the learning objective and the reference excerpt; the learning objectives from the "AI questions" dialog steer which learning objectives it enters. You can adjust it by hand in the [detailed view](Item_Detailed_View.md) of the question in the "AI feedback" tab. The tab also appears on an essay question you created yourself. This lets you build the grading kit from the start.
+
+!!! info "Important"
+
+    OpenOlat shows the "AI feedback" tab as soon as the AI feature "Essay Grading" is enabled and configured with an AI provider and a language model in the [AI module](../../manual_admin/administration/External_Tools_AI.md) of the system administration: `Administration > External tools > AI module > Tab "AI features"`. For the activation, contact your organisation.
 
 The AI writes generated essay questions and their grading kit in the language of your user interface. If your source text is in a different language, switch the language in your [personal settings](../personal_menu/Settings.md#language) to the language of the source text before generating. If you have already generated the questions, check the "Language (BCP-47)" field in the "AI feedback" tab and adjust the texts of the grading kit, including the reference excerpt.
 
@@ -70,7 +74,7 @@ Five entries are mandatory and carry an asterisk: "Learning objective", "Referen
 * **"Rubric criteria"**: the aspects by which the AI assesses the answer, each with "Name", "Descriptor", a "Scope" ("Content" or "Language") and a weight.
 * **"Common misconceptions"**: typical false assumptions about the question, as a reference list in the grading kit. If the AI feedback should address a false assumption, also name it in the grading hints.
 
-A row counts as filled in as soon as its description, or for rubric criteria its name, is entered. If rows are filled in under the key points or the rubric criteria, the sum of all weights must be 1.0. OpenOlat shows the note on this below both tables.
+A row counts as filled in as soon as its description, or for rubric criteria its name, is entered. If rows are filled in under the key points or the rubric criteria, the sum of the weights must be 1.0 per table. OpenOlat shows the note on this below both tables.
 
 If the grading kit cannot be saved, OpenOlat shows the error directly at the field or at the row of the table. If the weights do not add up to 1.0, the message "Weights must sum to 1.0 (±0.01)." appears at the weight of the first row.
 
@@ -93,14 +97,14 @@ Once a first version of a question is ready, you submit it to a review process i
 
 ![Open menu Share in the detail view of a question with Export, Share with pool and Share with group, so you find where you share your question with a pool](assets/question_create_share_in_pool_v1_en.png){ class="shadow lightbox" title="Share menu in the detail view of a question · 2026.10.29" }
 
-Question bank managers can create several pools. As the author of a question, you decide in which pool you share your question: `Share > Share with pool`.
+The pools are created by administrators and [question bank managers](Question_Bank_Administration.md#pool), often several. As the author of a question, you decide in the [detailed view](Item_Detailed_View.md) of the question in which pool you share it. You open the detailed view with a click on the title of the question in the table. There you select in the toolbar: `Share > Share with pool`.
 
 [Details about sharing >](Question_Pool_Sharing_Options.md)<br>
 [To the top of the page ^](#create_questions)
 
 ## Share question in group {: #share_with_group}
 
-If you are developing questions together, for example, you can create a workgroup in advance. If a newly created question should initially only be visible to the group members, share the question in the toolbar with this group only: `Share > Share with group`.
+If you are developing questions together, for example, you can create a [group](../groups/index.md) in advance. Other persons only see your questions after you share them. If you share a question with this group only, only the group members see it. To do so, select in the toolbar of the detailed view: `Share > Share with group`.
 
 [Details about sharing >](Question_Pool_Sharing_Options.md)<br>
 [To the top of the page ^](#create_questions)
@@ -112,14 +116,16 @@ If you are developing questions together, for example, you can create a workgrou
 [External tools: AI module >](../../manual_admin/administration/External_Tools_AI.md)<br>
 [Content Editor: Import >](../basic_concepts/Content_Editor/Editor_Import.md)<br>
 [Question Bank Review Process >](Question_Bank_Review_Process.md)<br>
-[How do I give learners AI feedback on free-text answers in a quiz? >](../../manual_how-to/ai_essay/ai_essay.md)<br>
+[Question bank: Details of a question and metadata >](Item_Detailed_View.md)<br>
 [Personal Configuration: Settings >](../personal_menu/Settings.md)<br>
+[How do I give learners AI feedback on free-text answers in a quiz? >](../../manual_how-to/ai_essay/ai_essay.md)<br>
 [Content Editor: Quiz and AI feedback >](../basic_concepts/Content_Editor/Editor_Quiz.md)<br>
-[Question Bank: Sharing Options >](Question_Pool_Sharing_Options.md)
+[Question Bank: Administration >](Question_Bank_Administration.md)<br>
+[Question Bank: Sharing Options >](Question_Pool_Sharing_Options.md)<br>
+[Groups >](../groups/index.md)
 
 **Further reading**<br>
 [Question Bank: Import Questions >](Question_Bank_Import_Questions.md)<br>
-[Question bank: Details of a question and metadata >](Item_Detailed_View.md)<br>
 [How do I proceed when I create a test? >](../../manual_how-to/test_creation_procedure/test_creation_procedure.md)
 
 [To the top of the page ^](#create_questions)

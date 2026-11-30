@@ -42,15 +42,17 @@ Im Menü links erscheint ein Fachbereich an bis zu drei Orten. Die Nummern in de
 
 ## Status
 
-Wenn Sie unter "Mein Fragenpool" einen Fachbereich auswählen, wird ein Prozessablauf mit verschiedenen Status abgebildet (in der Abbildung markiert). Hier bekommen Sie einen Überblick, welche Ihrer Fragen sich in welchem Status befindet.
+Wenn Sie unter "Mein Fragenpool" einen Fachbereich auswählen, zeigt OpenOlat über der Fragenliste einen Prozessablauf mit fünf Status (in der Abbildung markiert). Hier bekommen Sie einen Überblick, welche Ihrer Fragen sich in welchem Status befindet: Die Zahl in Klammern nennt, wie viele es sind. Mit einem Klick auf einen Status zeigt die Liste nur noch diese Fragen.
 
 ![Markierte Statusleiste von Draft bis End of life mit der Anzahl Ihrer Fragen je Status im Fachbereich Ornithologie](assets/question_bank_review_process_status_v1_de.png){ class="shadow lightbox" title="Statusleiste eines Fachbereichs im Fragenpool · 2026.11.11" }
 
-  * **Draft:** Alle Fragen, die noch in Bearbeitung sind und noch nicht in den Beurteilungsprozess gegeben wurden. Sobald eine Frage aus "Meine Fragen" mit dem entsprechenden Fachbereich verknüpft ist, taucht sie hier im Status Draft auf.
+  * **Draft:** Alle Fragen, die noch in Bearbeitung sind und noch nicht in den Beurteilungsprozess gegeben wurden. Sobald eine Frage aus "Meine Fragen" dem Fachbereich zugeordnet ist, beim Erstellen oder in ihren Metadaten, taucht sie hier im Status Draft auf.
   * **Review:** Hier sehen Sie alle Ihre Fragen, die sich momentan gerade im Status Review befinden. Diese Fragen beurteilen andere Benutzer:innen mit Rechten auf denselben Fachbereich. Sie selbst können Ihre Fragen nicht beurteilen.
   * **Revision:** Hierhin gelangen alle Fragen, welche im Beurteilungsprozess die Untergrenze der Beurteilung nicht erreicht haben. Die Untergrenze bezieht sich auf die Bewertung durch die Sterne. Administrator:innen und berechtigte Poolverwalter:innen legen sie fest unter `Fragenpool > Administration > Beurteilungsprozess`, siehe [Fragenpool: Administration](Question_Bank_Administration.de.md#assessment_process). Die Fragen, welche sich hier befinden, müssen von Ihnen überarbeitet und wieder in die Beurteilung gegeben werden.
   * **Final:** Wenn eine Frage die Beurteilungskriterien erfüllt, gelangt sie in den Status Final. Hier sind nun die Fragen, welche die Qualitätssicherung bestanden haben und in Tests eingebunden werden können.
   * **End of life:** Hierhin kommen Fragen, die Administrator:innen, Personen mit der Kompetenz "Verwalten" im Fachbereich oder berechtigte Poolverwalter:innen in den Status End of life gesetzt haben. Nun ist es Ihnen überlassen, ob Sie die Fragen hier belassen oder löschen möchten. Wenn Sie die Frage wieder bearbeiten möchten, müssen Sie eine Kopie davon erstellen. Die Kopie befindet sich im Status Draft, und der Prozess kann von vorne beginnen.
+
+Fragen, die Sie mit dem Button "KI-Fragen" [mit Hilfe von KI erstellen](Question_Bank_Create_Questions.de.md#create_with_AI), erhalten bei eingeschaltetem Beurteilungsprozess den Status "KI-Draft" [:octicons-tag-16:{ title="ab Release 21.0 (OO-9498)" }](https://track.frentix.com/issue/OO-9498){:target="_blank"}. Der Status zeigt, dass noch niemand die Frage fachlich geprüft hat. Sie finden diese Fragen unter "Meine Fragen" in der Spalte "Status" oder mit dem Filter "Status"; der Prozessablauf über der Liste zeigt nur die fünf Status oben. Bearbeiten und in die Beurteilung geben können Sie eine solche Frage, sobald Administrator:innen, Personen mit der Kompetenz "Verwalten" im Fachbereich der Frage oder berechtigte Poolverwalter:innen ihren Status geändert haben, zum Beispiel auf "Revision", den Status zum Überarbeiten. Wenden Sie sich dafür an eine dieser Personen. Ist der Beurteilungsprozess ausgeschaltet, erhalten KI-Fragen stattdessen den Status "Review".
 
 [Zum Seitenanfang ^](#review_process)
 
@@ -77,10 +79,10 @@ Hier bewerten Sie die Frage mit den Sternen und fügen einen Kommentar hinzu. Je
 **Auf dieser Seite erwähnt**<br>
 [e-Assessment Administration: Fragenpool >](../../manual_admin/administration/eAssessment_Question_bank.de.md)<br>
 [Fragenpool: Administration >](Question_Bank_Administration.de.md)<br>
-[Modul Taxonomie >](../../manual_admin/administration/Modules_Taxonomy.de.md)
+[Modul Taxonomie >](../../manual_admin/administration/Modules_Taxonomy.de.md)<br>
+[Fragenpool: Fragen erstellen >](Question_Bank_Create_Questions.de.md)
 
 **Weiterführend**<br>
-[Fragenpool: Fragen erstellen >](Question_Bank_Create_Questions.de.md)<br>
 [Fragenpool: Fragen importieren >](Question_Bank_Import_Questions.de.md)<br>
 [Fragenpool: Detailansicht einer Frage und Metadaten >](Item_Detailed_View.de.md)<br>
 [Fragenpool: Fragen verwenden >](Question_bank_possible_operations.de.md)<br>

@@ -33,9 +33,11 @@ If a list is open, the menu of the "Lists" button additionally contains "Rename 
 
 If you need questions outside the question bank, export them with the "Export" button in one of three formats:
 
-* Word file for offline exams (incl. correction sheet)
-* QTI test file for exchange with other compatible LMS
+* Word file for offline paper and pencil tests (including master sheet)
+* QTI 2.1 test file for exchange with other compatible LMS
 * ZIP file for exchange with other OpenOlat systems or for archiving
+
+For questions in the QTI 1.2 format, only the ZIP file is available. The column "Format" of the question list shows the format of a question.
 
 [To the top of the page ^](#using_the_questions)
 
@@ -97,7 +99,7 @@ For more information on converting, see [Changing from QTI 1.2 to QTI 2.1](../le
 
 You remove questions from lists, pools and group shares without deleting the original question under "My questions". The "Remove" button only removes the reference to the question, the question itself is kept. OpenOlat removes the question only from the list, group or pool you are currently in. Other shares of the question remain.
 
-You delete a question permanently under "My questions". OpenOlat then removes it from all lists, groups and pools, and it cannot be restored.
+You delete a question permanently under "My questions" with the "Delete" button. OpenOlat then removes it from all lists, groups and pools, and it cannot be restored. Tests into which you have taken the question keep their copy. If the [review process](Question_Bank_Review_Process.md) is switched on, you delete questions in the statuses "Draft", "Revision" and "End of life".
 
 [To the top of the page ^](#using_the_questions)
 
@@ -136,12 +138,12 @@ Further information on the individual metadata can be found in the chapter [Ques
 [Creating Tests >](../learningresources/Test/index.md)<br>
 [Question Bank: Administration >](Question_Bank_Administration.md)<br>
 [Changing from QTI 1.2 to QTI 2.1 >](../learningresources/Changing_from_QTI_1.2_to_QTI_2.1.md)<br>
+[Question Bank Review Process >](Question_Bank_Review_Process.md)<br>
 [Question bank: Details of a question and metadata >](Item_Detailed_View.md)
 
 **Further reading**<br>
 [Question Bank: Create Questions >](Question_Bank_Create_Questions.md)<br>
 [Question Bank: Import Questions >](Question_Bank_Import_Questions.md)<br>
-[Question Bank Review Process >](Question_Bank_Review_Process.md)<br>
 [Question Bank: Sharing Options >](Question_Pool_Sharing_Options.md)<br>
 [How do I proceed when I create a test? >](../../manual_how-to/test_creation_procedure/test_creation_procedure.md)
 

@@ -34,8 +34,10 @@ Ist eine Liste geöffnet, enthält das Menü des Buttons "Listen" zusätzlich "L
 Brauchen Sie Fragen ausserhalb des Fragenpools, exportieren Sie sie mit dem Button "Export" in eines von drei Formaten:
 
 * Word Datei für offline Prüfung (inkl. Korrekturblatt)
-* QTI Testdatei für Austausch mit anderen kompatiblen LMS
+* QTI 2.1 Testdatei für Austausch mit anderen kompatiblen LMS
 * ZIP Datei für Austausch mit anderen OpenOlat Systemen oder Archivierung
+
+Für Fragen im Format QTI 1.2 steht nur die ZIP Datei zur Wahl. Das Format einer Frage zeigt die Spalte "Format" der Fragenliste.
 
 [Zum Seitenanfang ^](#using_the_questions)
 
@@ -97,7 +99,7 @@ Weitere Informationen zum Konvertieren finden Sie unter [Von QTI 1.2 zu QTI 2.1]
 
 Aus Listen, Pools und Gruppenfreigaben entfernen Sie Fragen, ohne die Originalfrage unter "Meine Fragen" zu löschen. Der Button "Entfernen" entfernt nur den Verweis auf die Frage, die Frage selbst bleibt erhalten. OpenOlat entfernt die Frage nur aus der Liste, der Gruppe oder dem Pool, in dem Sie sich gerade befinden. Andere Freigaben der Frage bleiben bestehen.
 
-Endgültig löschen Sie eine Frage unter "Meine Fragen". OpenOlat entfernt sie dann aus allen Listen, Gruppen und Pools, und sie lässt sich nicht wiederherstellen.
+Endgültig löschen Sie eine Frage unter "Meine Fragen" mit dem Button "Löschen". OpenOlat entfernt sie dann aus allen Listen, Gruppen und Pools, und sie lässt sich nicht wiederherstellen. Tests, in die Sie die Frage übernommen haben, behalten ihre Kopie. Ist der [Beurteilungsprozess](Question_Bank_Review_Process.de.md) eingeschaltet, löschen Sie Fragen in den Status "Draft", "Revision" und "End of life".
 
 [Zum Seitenanfang ^](#using_the_questions)
 
@@ -136,12 +138,12 @@ Weitere Informationen zu den einzelnen Metadaten finden Sie im Kapitel [Fragenpo
 [Tests erstellen >](../learningresources/Test/index.de.md)<br>
 [Fragenpool: Administration >](Question_Bank_Administration.de.md)<br>
 [Von QTI 1.2 zu QTI 2.1 >](../learningresources/Changing_from_QTI_1.2_to_QTI_2.1.de.md)<br>
+[Fragenpool: Beurteilungsprozess >](Question_Bank_Review_Process.de.md)<br>
 [Fragenpool: Detailansicht einer Frage und Metadaten >](Item_Detailed_View.de.md)
 
 **Weiterführend**<br>
 [Fragenpool: Fragen erstellen >](Question_Bank_Create_Questions.de.md)<br>
 [Fragenpool: Fragen importieren >](Question_Bank_Import_Questions.de.md)<br>
-[Fragenpool: Beurteilungsprozess >](Question_Bank_Review_Process.de.md)<br>
 [Fragenpool: Freigabemöglichkeiten >](Question_Pool_Sharing_Options.de.md)<br>
 [Wie gehe ich vor, wenn ich einen Test erstelle? >](../../manual_how-to/test_creation_procedure/test_creation_procedure.de.md)
 

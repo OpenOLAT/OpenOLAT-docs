@@ -4,9 +4,9 @@
 
 Question bank manager is a [role](../basic_concepts/Roles/index.md#org) that administrators or roles managers assign to OpenOlat users.
 
-Question bank managers have the right to change organizational aspects of the question bank. However, they have no influence on the content of the question bank or of the individual pools.
+Question bank managers set up the question bank, for example its pools, subjects and levels. They do not edit the questions themselves. With the rights "see all questions and edit the metadata" and "change the status of a question at will", they additionally change the [metadata](Item_Detailed_View.md) and the status of all questions.
 
-The administration of the question bank comprises five areas for organizing the question bank. Administrators see all five. Question bank managers see the areas for which the system administration has granted them the right, in the section "Rights question bank manager" under: `Administration > e-Assessment > Question bank`. More on this under [e-Assessment Administration: Question bank](../../manual_admin/administration/eAssessment_Question_bank.md).
+The administration of the question bank, the area "Administration" in the menu on the left of the question bank, comprises five areas for organizing the question bank. Administrators see all five. Question bank managers see the areas for which the system administration has granted them the right, in the section "Rights question bank manager" under: `Administration > e-Assessment > Question bank`. More on this under [e-Assessment Administration: Question bank](../../manual_admin/administration/eAssessment_Question_bank.md).
 
   * Review Process
   * Subject
@@ -20,7 +20,12 @@ The administration of the question bank comprises five areas for organizing the 
 
 ![Page Review process with Decision method, Number of ratings per question, the stars as lower limit and Visibility of final questions, so you see where you define when a question is final](assets/question_bank_administration_assessment_process_v1_en.png){ class="shadow lightbox" title="Review Process page in the Administration area · 2026.10.29" }
 
-Here you define when a question receives the status "Final" if a review process has been started for it. If, with the decision method "Lower limit", a rating is below the lower limit specified here, OpenOlat sets the question to "Revision".
+When authors submit their questions to the [review process](Question_Bank_Review_Process.md), you define here when a question counts as checked and receives the status "Final". Each person who reviews a question gives it a rating of one to five stars. The settings take effect as soon as system administrators have switched on the review process in the system administration: `Administration > e-Assessment > Question bank`.
+
+* **"Decision method"**: The choice is "Lower limit". A question receives the status "Final" as soon as the defined number of ratings is reached and no rating is below the lower limit. If a rating is below the lower limit, OpenOlat sets the question to "Revision" immediately, even if not all ratings are in yet.
+* **"Number of ratings per question"**: How many ratings a question needs before it can receive the status "Final".
+* **"Lower limit for positive decision"**: How many stars out of five each rating must reach at least.
+* **"Visibility of final questions"**: Who sees the area "Final". With "Manager" these are the persons with the competence "Manage" in the subject of the question, with "Manager, Teacher" also the persons with the competence "Teach".
 
 [To the top of the page ^](#question_bank_administration)
 
@@ -32,9 +37,9 @@ Here you define when a question receives the status "Final" if a review process 
 
 With subjects you tag questions (items) by their subject. OpenOlat shows the subjects in a hierarchical structure. In educational organizations, for example, this represents possible courses of study, in the private sector possibly organizational units.
 
-A [taxonomy](../../manual_admin/administration/Modules_Taxonomy.md) is behind the subjects. You add new subjects with the button "Create new taxonomy level" or with "Import taxonomy levels". You also edit existing subjects here.
+A [taxonomy](../../manual_admin/administration/Modules_Taxonomy.md) is behind the subjects: each subject is a level of this taxonomy. You add new subjects with the button "Create new taxonomy level" or with "Import taxonomy levels". You also edit existing subjects here.
 
-In order for a question to be submitted to the review process, a subject must be specified. Subject experts who have expertise in this area take on the review. Because the experts are also assigned to a subject, question and expert can be matched in this way.
+A question only enters the review process with a subject. Authors choose it when they create the question, in its metadata or in the dialog with which they start the review process. The question may be reviewed by all persons who have the competence "Teach" or "Manage" in the same subject. You assign these competences to the persons here: select a subject and open the tab "Competences". Through the subject, OpenOlat thus finds the persons who review each question.
 
 [To the top of the page ^](#question_bank_administration)
 
@@ -52,11 +57,11 @@ Pools can either be public (and are therefore automatically available to all aut
 
 ![Pool symbol](assets/share_pool_64_0_434343_none.png){ class="aside-right lightbox" }
 
-You add these persons to the pool via the "Owners" link. Pools appear in the "Public shares" area with the adjacent icon.
+You add these persons to the pool via the "Owners" link. They then see the pool in the area [Public shares](Question_Bank/index.md#sharing_options) of the question bank, just as all authors see the public pools there. A pool appears there with the adjacent icon.
 
 ![Group share symbol](assets/group.png){ class="aside-right lightbox" }
 
-Only administrators and question bank managers with the right for the pool administration create pools. For a group of people they choose themselves, authors instead share their questions with an OpenOlat group. Such group shares appear with the adjacent icon.
+Only administrators and question bank managers with the right for the pool administration create pools. For a group of people they choose themselves, authors instead share their questions with a [group](../groups/index.md). Such group shares appear with the adjacent icon.
 
 ![Public shares area with the pools and one group, a pool and the group are marked with their icons, so you tell a pool from a group share by the icon in front of the name](assets/question_bank_administration_pool_type_v1_en.png){ class="shadow lightbox" title="Public shares area in the question bank · 2026.10.29" }
 
@@ -66,9 +71,11 @@ Only administrators and question bank managers with the right for the pool admin
 
 ![Dialog Create pool with Name and Public, behind it the button Create pool and the columns Edit and Owners, so you see where you create and change a pool](assets/question_bank_administration_pool_create_v2_en.png){ class="shadow lightbox" title="Dialog Create pool in the pool administration · 2026.11.02" }
 
+The button and the dialog "Create pool" as well as the columns of the table in the pool administration:
+
 * **"Create pool"**: The button opens the dialog "Create pool".
 * **"Name"**: Enter the name of the new pool.
-* **"Public"**: Define whether the pool should be public (visible to all authors) or private. With a private pool you define under "Owners" which users get access to the pool.
+* **"Public"**: Define whether the pool should be public (visible to all authors) or non-public. With a non-public pool you define under "Owners" which users get access to the pool.
 * **"Edit"**: For existing pools you change the name and the visibility here.
 * **"Owners"**: Add or remove owners.
 
@@ -102,20 +109,20 @@ You assign the level of a question in the [detailed view](Item_Detailed_View.md#
 
 Examples of levels in a school context are:
 
-* Lower secondary school
-* Upper secondary school
-* Grammar school
+* Elementary school
+* Middle school
+* High school
 * Bachelor
 * Master 
 
 In a corporate context, levels could look like this:
 
-* without vocational training
+* without apprenticeship
 * with vocational training
-* leadership function
+* management function
 * administration
-* executive staff
-* management
+* middle management
+* senior management
 
 You create new levels with the button "Create level" at the top right.
 
@@ -127,14 +134,17 @@ Translate each level into each language that is enabled in your OpenOlat instanc
 
 **Mentioned on this page**<br>
 [Roles and Rights: Which roles are available? >](../basic_concepts/Roles/index.md)<br>
-[e-Assessment Administration: Question bank >](../../manual_admin/administration/eAssessment_Question_bank.md)<br>
-[Module Taxonomy >](../../manual_admin/administration/Modules_Taxonomy.md)<br>
-[Question types >](Question_Bank_Question_Types/index.md)<br>
 [Question bank: Details of a question and metadata >](Item_Detailed_View.md)<br>
+[e-Assessment Administration: Question bank >](../../manual_admin/administration/eAssessment_Question_bank.md)<br>
+[Question Bank Review Process >](Question_Bank_Review_Process.md)<br>
+[Module Taxonomy >](../../manual_admin/administration/Modules_Taxonomy.md)<br>
+[Question Bank: Overview >](Question_Bank/index.md)<br>
+[Groups >](../groups/index.md)<br>
+[Question types >](Question_Bank_Question_Types/index.md)<br>
 [Question Bank: Import Questions >](Question_Bank_Import_Questions.md)
 
 **Further reading**<br>
-[Question Bank Review Process >](Question_Bank_Review_Process.md)<br>
-[Question Bank: Sharing Options >](Question_Pool_Sharing_Options.md)
+[Question Bank: Sharing Options >](Question_Pool_Sharing_Options.md)<br>
+[Question Bank: Create Questions >](Question_Bank_Create_Questions.md)
 
 [To the top of the page ^](#question_bank_administration)

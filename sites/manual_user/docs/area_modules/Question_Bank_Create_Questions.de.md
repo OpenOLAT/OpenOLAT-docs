@@ -26,11 +26,11 @@ Im Dialog "Frage erstellen" geben Sie einen Titel ein und wählen anschliessend 
 
 ## Fragen mit KI erstellen [:octicons-tag-16:{ title="ab Release 19.0.0 (OO-7787)" }](https://track.frentix.com/issue/OO-7787){:target="_blank"} {: #create_with_AI}
 
-Statt jede Frage selbst zu schreiben, lassen Sie im Fragenpool Fragen mit KI (künstliche Intelligenz) erzeugen. Den Dialog dazu öffnen Sie mit dem Button "KI-Fragen" über der Tabelle mit den Fragen, neben "Frage erstellen".
+Statt jede Frage selbst zu schreiben, lassen Sie im Fragenpool Fragen mit KI (künstliche Intelligenz) erzeugen. Den Dialog dazu öffnen Sie mit dem Button "KI-Fragen" über der Tabelle Ihrer Fragen, etwa unter "Meine Fragen", neben "Frage erstellen".
 
 !!! info "Wichtig"
 
-    Den Button "KI-Fragen" zeigt OpenOlat, wenn in der System-Administration im [KI-Modul](../../manual_admin/administration/External_Tools_AI.de.md) die KI-Funktion "MC Fragen Generator" mit einem KI-Anbieter und einem Sprachmodell konfiguriert ist: `Administration > Externe Werkzeuge > KI-Modul > Tab "KI-Funktionen"`. Freitextfragen mit KI-Korrektur erzeugt der Dialog zusätzlich, wenn dort auch die KI-Funktionen "Essay Fragen Generator" und "Essay Bewertung" konfiguriert sind. Für die Aktivierung wenden Sie sich an Ihre Organisation.
+    Den Button "KI-Fragen" zeigt OpenOlat, wenn in der System-Administration im [KI-Modul](../../manual_admin/administration/External_Tools_AI.de.md) die KI-Funktion "MC Fragen Generator" (für Multiple-Choice-Fragen) mit einem KI-Anbieter und einem Sprachmodell konfiguriert ist: `Administration > Externe Werkzeuge > KI-Modul > Tab "KI-Funktionen"`. Freitextfragen mit KI-Korrektur erzeugt der Dialog zusätzlich, wenn dort auch die KI-Funktionen "Essay Fragen Generator" und "Essay Bewertung" konfiguriert sind. Für die Aktivierung wenden Sie sich an Ihre Organisation.
 
 Die KI erzeugt die Fragen aus einem Lerntext (in OpenOlat "Quelltext"): dem Text, den Ihre Lernenden durcharbeiten, etwa ein Skript, ein Kapitel oder ein Merkblatt. Was nicht darin steht, kann die KI nicht abfragen.
 
@@ -43,7 +43,7 @@ Wie lang der Lerntext sein darf, gibt die System-Administration im [KI-Modul](..
 
 Anschliessend legen Sie fest, wie viele Fragen erzeugt werden: "Multiple-Choice-Fragen" und, sofern die KI-Funktion "Essay Bewertung" konfiguriert ist, "Essay-Fragen mit KI-Korrektur", also Freitextfragen mit KI-Feedback. Die KI schlägt anhand der Länge des Lerntexts sinnvolle Werte vor, die Sie anpassen können. Mit den Feldern "Bloom-Stufen", "Zielschwierigkeit" und "Lernziele (optional)" steuern Sie, welche Fragen entstehen, wie beim [Import im Content Editor](../basic_concepts/Content_Editor/Editor_Import.de.md#import_ai_quiz); vorausgewählt sind die Bloom-Stufen "Verstehen" und "Anwenden". Mit "Fragen generieren" starten Sie den Vorgang.
 
-Die Generierung läuft im Hintergrund. Sie können den Dialog offen lassen oder schliessen; die neuen Fragen erscheinen im Fragenpool, sobald sie fertig sind. Multiple-Choice-Fragen werden in der Sprache des Lerntexts erstellt [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9355)" }](https://track.frentix.com/issue/OO-9355){:target="_blank"}, Freitextfragen mit KI-Korrektur in der Sprache Ihrer Benutzeroberfläche, wie im Abschnitt [KI-Feedback einer Freitextfrage bearbeiten](#ai_grading) beschrieben. KI-generierte Fragen erhalten den Status "Review" des [Beurteilungsprozesses](Question_Bank_Review_Process.de.md), damit sie vor der Weiterverwendung fachlich geprüft werden.
+Die Generierung läuft im Hintergrund. Sie können den Dialog offen lassen oder schliessen; die neuen Fragen erscheinen unter "Meine Fragen", sobald sie fertig sind. Multiple-Choice-Fragen werden in der Sprache des Lerntexts erstellt [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9355)" }](https://track.frentix.com/issue/OO-9355){:target="_blank"}, Freitextfragen mit KI-Korrektur in der Sprache Ihrer Benutzeroberfläche, wie im Abschnitt [KI-Feedback einer Freitextfrage bearbeiten](#ai_grading) beschrieben. Erzeugte Fragen erhalten einen Status, der sie bis zur fachlichen Prüfung kennzeichnet: "Review", wenn der [Beurteilungsprozess](Question_Bank_Review_Process.de.md) ausgeschaltet ist, und "KI-Draft", wenn er eingeschaltet ist.
 
 Prüfen Sie jede erzeugte Frage auf inhaltliche Korrektheit, bevor Sie sie einsetzen.
 
@@ -51,7 +51,11 @@ Prüfen Sie jede erzeugte Frage auf inhaltliche Korrektheit, bevor Sie sie einse
 
 ## KI-Feedback einer Freitextfrage bearbeiten [:octicons-tag-16:{ title="ab Release 21.0 (OO-9498)" }](https://track.frentix.com/issue/OO-9498){:target="_blank"} {: #ai_grading}
 
-Bei Freitextfragen mit KI-Korrektur legt ein Bewertungskit fest, wie die KI die Antworten im Quiz einer Seite einschätzt. Die KI füllt dieses Bewertungskit bei der Generierung vor, auch das Lernziel und den Quelltext-Auszug; die Lernziele aus dem Dialog "KI-Fragen" lenken dabei, welche Lernziele sie einträgt. Sie können es im Tab "KI-Feedback" der Frage von Hand anpassen. Der Tab erscheint auch bei einer selbst erstellten Freitextfrage. So bauen Sie das Bewertungskit von Anfang an selbst auf. OpenOlat zeigt den Tab, sobald in der System-Administration im [KI-Modul](../../manual_admin/administration/External_Tools_AI.de.md) die KI-Funktion "Essay Bewertung" aktiviert und mit einem KI-Anbieter und einem Sprachmodell konfiguriert ist: `Administration > Externe Werkzeuge > KI-Modul > Tab "KI-Funktionen"`.
+Bei Freitextfragen mit KI-Korrektur legt ein Bewertungskit fest, wie die KI die Antworten im Quiz einer Seite einschätzt. Die KI füllt dieses Bewertungskit bei der Generierung vor, auch das Lernziel und den Quelltext-Auszug; die Lernziele aus dem Dialog "KI-Fragen" lenken dabei, welche Lernziele sie einträgt. Sie können es in der [Detailansicht](Item_Detailed_View.de.md) der Frage im Tab "KI-Feedback" von Hand anpassen. Der Tab erscheint auch bei einer selbst erstellten Freitextfrage. So bauen Sie das Bewertungskit von Anfang an selbst auf.
+
+!!! info "Wichtig"
+
+    OpenOlat zeigt den Tab "KI-Feedback", sobald in der System-Administration im [KI-Modul](../../manual_admin/administration/External_Tools_AI.de.md) die KI-Funktion "Essay Bewertung" aktiviert und mit einem KI-Anbieter und einem Sprachmodell konfiguriert ist: `Administration > Externe Werkzeuge > KI-Modul > Tab "KI-Funktionen"`. Für die Aktivierung wenden Sie sich an Ihre Organisation.
 
 Erzeugte Freitextfragen und ihr Bewertungskit schreibt die KI in der Sprache Ihrer Benutzeroberfläche. Liegt Ihr Lerntext in einer anderen Sprache vor, stellen Sie vor dem Erzeugen die Sprache in Ihren [persönlichen Einstellungen](../personal_menu/Settings.de.md#language) auf die Sprache des Lerntexts um. Haben Sie die Fragen schon erzeugt, prüfen Sie im Tab "KI-Feedback" das Feld "Sprache (BCP-47)" und passen Sie die Texte des Bewertungskits an, auch den Quelltext-Auszug.
 
@@ -70,7 +74,7 @@ Fünf Angaben sind Pflicht und tragen einen Stern: "Lernziel", "Quelltext-Auszug
 * **"Bewertungskriterien"**: nach welchen Gesichtspunkten die KI die Antwort beurteilt, je mit "Name", "Beschreibung", einem "Bereich" ("Inhalt" oder "Sprache") und einem Gewicht.
 * **"Häufige Missverständnisse"**: typische Falsch-Annahmen zur Frage, als Merkliste im Bewertungskit. Soll das KI-Feedback auf eine Falsch-Annahme eingehen, nennen Sie sie zusätzlich in den Korrekturhinweisen.
 
-Eine Zeile gilt als ausgefüllt, sobald ihre Beschreibung, bei Bewertungskriterien ihr Name, eingetragen ist. Sind bei den Schlüsselpunkten oder den Bewertungskriterien Zeilen ausgefüllt, muss die Summe aller Gewichte 1.0 ergeben. Den Hinweis dazu zeigt OpenOlat unter beiden Tabellen.
+Eine Zeile gilt als ausgefüllt, sobald ihre Beschreibung, bei Bewertungskriterien ihr Name, eingetragen ist. Sind bei den Schlüsselpunkten oder den Bewertungskriterien Zeilen ausgefüllt, muss die Summe der Gewichte je Tabelle 1.0 ergeben. Den Hinweis dazu zeigt OpenOlat unter beiden Tabellen.
 
 Lässt sich das Bewertungskit nicht speichern, zeigt OpenOlat den Fehler direkt am Feld oder an der Zeile der Tabelle. Ergeben die Gewichte nicht 1.0, steht die Meldung "Summe der Gewichte muss 1.0 ergeben (±0.01)." beim Gewicht der ersten Zeile.
 
@@ -91,16 +95,16 @@ Ist eine Frage in einer ersten Version fertig, geben Sie sie in einen Beurteilun
 
 ## Frage in den Pool freigeben {: #share_in_pool}
 
-![Geöffnetes Menü Freigeben mit Export, In Pool freigeben und In Gruppe freigeben](assets/question_create_share_in_pool_v1_de.png){ class="shadow lightbox" title="Menü Freigeben in der Detailansicht einer Frage" }
+![Geöffnetes Menü Freigeben mit Export, In Pool freigeben und In Gruppe freigeben, so finden Sie, wo Sie Ihre Frage in einen Pool freigeben](assets/question_create_share_in_pool_v1_de.png){ class="shadow lightbox" title="Menü Freigeben in der Detailansicht einer Frage" }
 
-Poolverwalter:innen können mehrere Pools anlegen. Als Autor:in einer Frage entscheiden Sie, in welchen Pool Sie Ihre Frage freigeben: `Freigeben > In Pool freigeben`.
+Die Pools legen Administrator:innen und [Poolverwalter:innen](Question_Bank_Administration.de.md#pool) an, oft mehrere. Als Autor:in einer Frage entscheiden Sie in der [Detailansicht](Item_Detailed_View.de.md) der Frage, in welchen Pool Sie sie freigeben. Die Detailansicht öffnen Sie mit einem Klick auf den Titel der Frage in der Tabelle. Dort wählen Sie in der Toolbar: `Freigeben > In Pool freigeben`.
 
 [Details zur Freigabe >](Question_Pool_Sharing_Options.de.md)<br>
 [Zum Seitenanfang ^](#create_questions)
 
 ## Frage in Gruppe freigeben {: #share_with_group}
 
-Wenn Sie z.B. Fragen gemeinsam entwickeln, können Sie vorab eine Arbeitsgruppe erstellen. Soll eine neu erstellte Frage zunächst ausschliesslich für die Gruppenmitglieder sichtbar sein, geben Sie die Frage in der Toolbar nur für diese Gruppe frei: `Freigeben > In Gruppe freigeben`.
+Wenn Sie zum Beispiel Fragen gemeinsam entwickeln, können Sie vorab eine [Gruppe](../groups/index.de.md) erstellen. Ihre Fragen sehen andere Personen erst nach einer Freigabe. Geben Sie eine Frage nur für diese Gruppe frei, sehen sie nur die Gruppenmitglieder. Dazu wählen Sie in der Toolbar der Detailansicht: `Freigeben > In Gruppe freigeben`.
 
 [Details zur Freigabe >](Question_Pool_Sharing_Options.de.md)<br>
 [Zum Seitenanfang ^](#create_questions)
@@ -112,14 +116,16 @@ Wenn Sie z.B. Fragen gemeinsam entwickeln, können Sie vorab eine Arbeitsgruppe 
 [Externe Werkzeuge: KI-Modul >](../../manual_admin/administration/External_Tools_AI.de.md)<br>
 [Content Editor: Importieren >](../basic_concepts/Content_Editor/Editor_Import.de.md)<br>
 [Fragenpool: Beurteilungsprozess >](Question_Bank_Review_Process.de.md)<br>
-[Wie gebe ich Lernenden KI-Feedback auf Freitextantworten im Quiz? >](../../manual_how-to/ai_essay/ai_essay.de.md)<br>
+[Fragenpool: Detailansicht einer Frage und Metadaten >](Item_Detailed_View.de.md)<br>
 [Persönliche Konfiguration: Einstellungen >](../personal_menu/Settings.de.md)<br>
+[Wie gebe ich Lernenden KI-Feedback auf Freitextantworten im Quiz? >](../../manual_how-to/ai_essay/ai_essay.de.md)<br>
 [Content Editor: Quiz und KI-Feedback >](../basic_concepts/Content_Editor/Editor_Quiz.de.md)<br>
-[Fragenpool: Freigabemöglichkeiten >](Question_Pool_Sharing_Options.de.md)
+[Fragenpool: Administration >](Question_Bank_Administration.de.md)<br>
+[Fragenpool: Freigabemöglichkeiten >](Question_Pool_Sharing_Options.de.md)<br>
+[Gruppen >](../groups/index.de.md)
 
 **Weiterführend**<br>
 [Fragenpool: Fragen importieren >](Question_Bank_Import_Questions.de.md)<br>
-[Fragenpool: Detailansicht einer Frage und Metadaten >](Item_Detailed_View.de.md)<br>
 [Wie gehe ich vor, wenn ich einen Test erstelle? >](../../manual_how-to/test_creation_procedure/test_creation_procedure.de.md)
 
 [Zum Seitenanfang ^](#create_questions)

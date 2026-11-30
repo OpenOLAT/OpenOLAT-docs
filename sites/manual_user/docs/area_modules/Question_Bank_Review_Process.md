@@ -42,15 +42,17 @@ In the menu on the left, a subject appears in up to three places. The numbers in
 
 ## Status
 
-If you select a subject under "My question bank", a process flow with different statuses is shown (highlighted in the figure). Here you get an overview of which of your questions is in which status.
+If you select a subject under "My question bank", OpenOlat shows a process flow with five statuses above the question list (highlighted in the figure). Here you get an overview of which of your questions is in which status: the number in brackets says how many there are. Click a status, and the list shows only these questions.
 
 ![Highlighted status bar from Draft to End of life with the number of your questions per status in the subject Ornithologie](assets/fragenpool_status_en.png){ class="shadow lightbox" title="Status bar of a subject in the question bank · 2026.10.29" }
 
-  * **Draft:** All questions that are still being edited and have not yet been submitted to the review process. As soon as a question from "My questions" is linked to the corresponding subject, it appears here in the status Draft.
+  * **Draft:** All questions that are still being edited and have not yet been submitted to the review process. As soon as a question from "My questions" is assigned to the subject, when it is created or in its metadata, it appears here in the status Draft.
   * **Review:** Here you see all your questions that are currently in the status Review. Other users with rights to the same subject review these questions. You cannot review your own questions.
   * **Revision:** All questions that did not reach the lower limit of the review in the review process go here. The lower limit refers to the star rating. Administrators and authorized question bank managers define it under `Question bank > Administration > Review Process`, see [Question Bank: Administration](Question_Bank_Administration.md#assessment_process). The questions located here must be revised by you and submitted for review again.
   * **Final:** If a question fulfils the review criteria, it moves to the status Final. Here are the questions that have passed quality assurance and can be integrated into tests.
   * **End of life:** Questions go here that administrators, persons with the competence "Manage" in the subject or authorized question bank managers have set to the status End of life. It is now up to you whether you want to leave the questions here or delete them. If you want to edit the question again, you must create a copy of it. The copy has the status Draft, and the process can start again.
+
+Questions that you [create with AI](Question_Bank_Create_Questions.md#create_with_AI) using the "AI questions" button receive the status "AI draft" when the review process is switched on [:octicons-tag-16:{ title="from Release 21.0 (OO-9498)" }](https://track.frentix.com/issue/OO-9498){:target="_blank"}. The status shows that nobody has checked the question for content yet. You find these questions under "My questions" in the column "Status" or with the filter "Status"; the process flow above the list shows only the five statuses above. You can edit such a question and submit it for review as soon as administrators, persons with the competence "Manage" in the subject of the question or authorized question bank managers have changed its status, for example to "Revision", the status for revising. Contact one of these persons for this. If the review process is switched off, AI questions receive the status "Review" instead.
 
 [To the top of the page ^](#review_process)
 
@@ -77,10 +79,10 @@ Here you rate the question with the stars and add a comment. You can rate each q
 **Mentioned on this page**<br>
 [e-Assessment Administration: Question bank >](../../manual_admin/administration/eAssessment_Question_bank.md)<br>
 [Question Bank: Administration >](Question_Bank_Administration.md)<br>
-[Module Taxonomy >](../../manual_admin/administration/Modules_Taxonomy.md)
+[Module Taxonomy >](../../manual_admin/administration/Modules_Taxonomy.md)<br>
+[Question Bank: Create Questions >](Question_Bank_Create_Questions.md)
 
 **Further reading**<br>
-[Question Bank: Create Questions >](Question_Bank_Create_Questions.md)<br>
 [Question Bank: Import Questions >](Question_Bank_Import_Questions.md)<br>
 [Question bank: Details of a question and metadata >](Item_Detailed_View.md)<br>
 [Question bank: Use questions >](Question_bank_possible_operations.md)<br>
