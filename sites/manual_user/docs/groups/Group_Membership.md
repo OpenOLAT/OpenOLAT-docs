@@ -181,6 +181,6 @@ For system administrators: [System-wide configuration of the invitation >](../..
 [Using group tools >](Using_Group_Tools.md)<br>
 [Leave a group >](Leave_a_Group.md)<br>
 [Configure LTI Share for groups >](LTI_Share_groups.md)<br>
-[System-wide configuration of the groups >](../../manual_admin/administration/Modules_Groups.md)<br> ...for system administrators
+For system administrators: [System-wide configuration of the groups >](../../manual_admin/administration/Modules_Groups.md)
 
 [To the top of the page ^](#group_membership)
