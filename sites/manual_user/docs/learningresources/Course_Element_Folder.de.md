@@ -110,7 +110,7 @@ Auch bei geschlossenem Kurseditor arbeiten Sie im Kurs direkt mit den Dateien de
 
 ## Weitere Optionen und Anpassungen des Kursbausteins {: #further_options}
 
-Wer über neue Dateien im Ordner informiert sein will, abonniert die Änderungen im Ordner. Die Ansicht passen Sie an, indem Sie zwischen der Kachelansicht und der Tabellenansicht wechseln. In der Tabellenansicht wählen Sie die angezeigten Spalten und sehen so mehr Details als in der Kachelansicht. Mit der Suche finden Sie Dateien schnell. Gelöschte Dateien verschiebt OpenOlat in den ["Papierkorb"](../basic_concepts/Folder_Concept.de.md#paper_basket). Mit den Buttons "Ordner" und "Dateien" über der Liste wechseln Sie zwischen der Ansicht mit Ordnern und der Liste aller Dateien, siehe [Ordnerkonzept](../basic_concepts/Folder_Concept.de.md#view).
+Wer über neue Dateien im Ordner informiert sein will, abonniert die Änderungen im Ordner. Die Darstellung der Liste passen Sie an, indem Sie zwischen der Kachelansicht und der Tabellenansicht wechseln. In der Tabellenansicht wählen Sie die angezeigten Spalten und sehen so mehr Details als in der Kachelansicht. Mit der Suche finden Sie Dateien schnell. Gelöschte Dateien verschiebt OpenOlat in den ["Papierkorb"](../basic_concepts/Folder_Concept.de.md#paper_basket). Mit den Buttons "Ordner" und "Dateien" oben links im Ordner wechseln Sie zwischen der Ordneransicht und der Dateiansicht, siehe [Ordner- oder Dateiansicht wählen](../basic_concepts/Folder_Concept.de.md#view).
 
 Im 3-Punkte-Menü oben rechts im Ordner öffnen Sie mit "WebDAV-Link" den Link für die [WebDAV-Verbindung](../basic_concepts/Using_WebDAV.de.md). Mit "Metadaten aktualisieren" gleicht OpenOlat die Metadaten mit den Dateien ab, die im Ordner liegen.
 

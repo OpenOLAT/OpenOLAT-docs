@@ -109,21 +109,26 @@ Auch der Dokumentenpool ist im File Hub als Ordner angezeigt, in dem unterschied
 [Zum Seitenanfang ^](#folders)
 
 
-## Ansicht [:octicons-tag-16:{ title="ab Release 19.0 (OO-7490)" }](https://track.frentix.com/issue/OO-7490){:target="_blank"} {: #view}
+## Ordner- oder Dateiansicht wählen [:octicons-tag-16:{ title="ab Release 19.0 (OO-7490)" }](https://track.frentix.com/issue/OO-7490){:target="_blank"} {: #view}
 
-Mit den Buttons "Ordner" und "Dateien" über der Liste schalten Sie um zwischen der hierarchischen Ansicht mit Ordnern und der reinen Dateiansicht. In der Dateiansicht stehen zusätzlich die Filter-Tabs "Von mir" und "Für mich" zur Verfügung.
+Oben links im Ordner wechseln Sie mit den Buttons "Ordner" und "Dateien" zwischen zwei Ansichten:
 
-=== "Hierarchische Ansicht mit Ordnern"
+- **Ordner** zeigt, was im geöffneten Ordner liegt: Unterordner und Dateien. Ein Klick auf einen Unterordner öffnet ihn.
+- **Dateien** zeigt alle Dateien des Ordners auf einmal, ab der obersten Ebene und aus allen Unterordnern, ohne Ordnerstruktur. So finden Sie eine Datei, ohne zu wissen, in welchem Unterordner sie liegt.
+
+In der Dateiansicht schränken die Tabs "Von mir" und "Für mich" die Anzeige ein: "Von mir" zeigt die Dateien, die Sie selbst hochgeladen oder erstellt haben, "Für mich" die Dateien aller anderen. "Alle" hebt die Einschränkung wieder auf. Mehrere Dateien auf einmal verschieben oder kopieren Sie in der Ordneransicht.
+
+=== "Ordneransicht"
 
     ![Markierter Button Ordner, die Liste zeigt Unterordner und Dateien mit Typ, Grösse und Dateistatus, Kursbaustein Ordner im Kurs](assets/folder_concept_view_folder_v2_de.png){ class="shadow lightbox" title="Kursbaustein Ordner im Kurs · 2026.11.03" }
 
-=== "Nur Dateien in der Ansicht"
+=== "Dateiansicht"
 
     ![Markierter Button Dateien und markierte Filter-Tabs Alle, Von mir und Für mich, die Liste zeigt alle Dateien der Unterordner ohne Ordnerstruktur, Kursbaustein Ordner im Kurs](assets/folder_concept_view_files_v2_de.png){ class="shadow lightbox" title="Kursbaustein Ordner im Kurs · 2026.11.03" }
 
 !!! tip "Tipp"
 
-    Im Krümelpfad unter den Buttons ist jederzeit ersichtlich, in welchem Ordner Sie sich gerade befinden. Durch Klick auf einen Abschnitt im Krümelpfad springen Sie direkt zu dieser Ebene.
+    Die [Krümelnavigation](../learningresources/Design_possibilities_of_courses_and_course_elements.de.md#tab-layout) unter den Buttons zeigt, in welchem Ordner Sie sich befinden. Ein Klick auf einen Ordnernamen in der Krümelnavigation bringt Sie direkt auf diese Ebene.
 
 
 ## Suche [:octicons-tag-16:{ title="ab Release 19.0 (OO-7552)" }](https://track.frentix.com/issue/OO-7552) {: #search}
@@ -219,6 +224,7 @@ Die Dateien im Papierkorb können automatisch nach einer bestimmten Zeit gelösc
 [Kurseinstellungen - Tab Optionen >](../learningresources/Course_Settings_Options.de.md)<br>
 [Kurs-Administration: Archivierung & Reports >](../learningresources/Course_Archiving/index.de.md)<br>
 [Konzept des File Hub >](File_Hub_Concept.de.md)<br>
+[Gestalterische Möglichkeiten von Kursen und Kursbausteinen >](../learningresources/Design_possibilities_of_courses_and_course_elements.de.md)<br>
 [Allgemeines zur Suche >](Search_General/index.de.md)<br>
 [Sicherheit >](../../manual_admin/administration/Login_Security.de.md)<br>
 [Inhaltsdomäne >](Content_Domain.de.md)

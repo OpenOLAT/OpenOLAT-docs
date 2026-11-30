@@ -109,21 +109,26 @@ The document pool is also displayed in the File Hub as a folder in which differe
 [To the top of the page ^](#folders)
 
 
-## View [:octicons-tag-16:{ title="from Release 19.0 (OO-7490)" }](https://track.frentix.com/issue/OO-7490){:target="_blank"} {: #view}
+## Choose the folder or files view [:octicons-tag-16:{ title="from Release 19.0 (OO-7490)" }](https://track.frentix.com/issue/OO-7490){:target="_blank"} {: #view}
 
-Use the buttons "Folder" and "Files" above the list to switch between the hierarchical view with folders and the pure file view. In the file view, the filter tabs "From me" and "For me" are also available.
+At the top left of the folder, the buttons "Folder" and "Files" switch between two views:
 
-=== "Hierarchical view with folders"
+- **Folder** shows what is in the open folder: subfolders and files. Click a subfolder to open it.
+- **Files** shows all files of the folder at once, from the top level and from all subfolders, without the folder structure. This way you find a file without knowing which subfolder it is in.
+
+In the files view, the tabs "From me" and "For me" narrow down the display: "From me" shows the files you uploaded or created yourself, "For me" the files of everyone else. "All" removes the restriction again. To move or copy several files at once, use the folder view.
+
+=== "Folder view"
 
     ![Marked button Folder, the list shows subfolders and files with type, size and file status, course element Folder in the course](assets/folder_concept_view_folder_v2_en.png){ class="shadow lightbox" title="Course element Folder in the course · 2026.11.03" }
 
-=== "Only files in the view"
+=== "Files view"
 
     ![Marked button Files and marked filter tabs All, From me and For me, the list shows all files of the subfolders without folder structure, course element Folder in the course](assets/folder_concept_view_files_v2_en.png){ class="shadow lightbox" title="Course element Folder in the course · 2026.11.03" }
 
 !!! tip "Tip"
 
-    In the breadcrumb below the buttons, you can always see which folder you are currently in. Click on a section in the breadcrumb to jump directly to this level.
+    The [bread-crumb navigation](../learningresources/Design_possibilities_of_courses_and_course_elements.md#tab-layout) below the buttons shows which folder you are in. Click a folder name in the bread-crumb navigation to go directly to that level.
 
 
 ## Search [:octicons-tag-16:{ title="from Release 19.0 (OO-7552)" }](https://track.frentix.com/issue/OO-7552) {: #search}
@@ -219,6 +224,7 @@ The files in the trash can be deleted automatically after a certain period of ti
 [Course Settings - Tab Options >](../learningresources/Course_Settings_Options.md)<br>
 [Course Administration: Archiving & Reports >](../learningresources/Course_Archiving/index.md)<br>
 [File Hub Concept >](File_Hub_Concept.md)<br>
+[Design possibilities of courses and course elements >](../learningresources/Design_possibilities_of_courses_and_course_elements.md)<br>
 [General information on the search >](Search_General/index.md)<br>
 [Security >](../../manual_admin/administration/Login_Security.md)<br>
 [Content domain >](Content_Domain.md)

@@ -115,7 +115,7 @@ Even with the course editor closed, you work directly with the files of the fold
 
 ## Further options and adjustments to the course element {: #further_options}
 
-Anyone who wants to be informed about new files in the folder subscribes to the changes in the folder. You adjust the view by switching between the tile view and the table view. In the table view, you select the displayed columns and thus see more details than in the tile view. With the search you find files quickly. OpenOlat moves deleted files to the ["Trash"](../basic_concepts/Folder_Concept.md#paper_basket). With the buttons "Folder" and "Files" above the list, you switch between the view with folders and the list of all files, see [Folder concept](../basic_concepts/Folder_Concept.md#view).
+Anyone who wants to be informed about new files in the folder subscribes to the changes in the folder. You adjust how the list is displayed by switching between the tile view and the table view. In the table view, you select the displayed columns and thus see more details than in the tile view. With the search you find files quickly. OpenOlat moves deleted files to the ["Trash"](../basic_concepts/Folder_Concept.md#paper_basket). With the buttons "Folder" and "Files" at the top left of the folder, you switch between the folder view and the files view, see [Choose the folder or files view](../basic_concepts/Folder_Concept.md#view).
 
 In the 3-dot menu at the top right of the folder, you open the link for the [WebDAV connection](../basic_concepts/Using_WebDAV.md) with "WebDAV link". With "Update metadata", OpenOlat matches the metadata with the files that are in the folder.
 

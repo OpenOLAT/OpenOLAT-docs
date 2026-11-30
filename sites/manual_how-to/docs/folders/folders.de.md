@@ -127,7 +127,7 @@ Bindet OpenOlat-Ordner als Netzlaufwerk auf dem eigenen Rechner ein. Dies ist id
 
 Ordner sehen in OpenOlat überall gleich aus und funktionieren gleich. Diese Funktionen finden Sie im Ablageordner, in Kurs- und Gruppenordnern, im Kursarchiv, in Bibliothek, Projekt und weiteren Bereichen.
 
-- **Zwei Ansichten:** Hierarchisch mit Ordnern oder nur Dateien; zusätzlich Kachel- und Tabellenansicht mit wählbaren Spalten. Der Krümelpfad zeigt die aktuelle Ebene.
+- **Zwei Ansichten:** Hierarchisch mit Ordnern oder nur Dateien; zusätzlich Kachel- und Tabellenansicht mit wählbaren Spalten. Die Krümelnavigation zeigt die aktuelle Ebene.
 - **Suche:** Nach Dateiname, Beschreibung und Ersteller:in im aktuellen Ordner samt Unterordnern (keine Volltextsuche in Dateien).
 - **Dateistatus:** "Wird gerade bearbeitet", "Gesperrt" (in den Metadaten gesetzt) und das Label "Neu" direkt nach dem Upload.
 - **Aktionen:** Im 3-Punkte-Menü je Datei, unter anderem herunterladen, umbenennen, zippen, verschieben, kopieren, Metadaten öffnen und löschen.

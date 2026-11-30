@@ -127,7 +127,7 @@ Mounts OpenOlat folders as a network drive on your own computer. This is ideal f
 
 Folders look the same and work the same everywhere in OpenOlat. You will find these features in the Storage folder, in course and group folders, in the Course archive, in the Library, Projects and further areas.
 
-- **Two views:** Hierarchical with folders or files only; plus tile and table view with selectable columns. The breadcrumb shows the current level.
+- **Two views:** Hierarchical with folders or files only; plus tile and table view with selectable columns. The bread-crumb navigation shows the current level.
 - **Search:** By file name, description and creator in the current folder including subfolders (no full-text search within files).
 - **File status:** "Currently being edited", "Locked" (set in the metadata) and the label "New" right after upload.
 - **Actions:** In the 3-dot menu per file, among others download, rename, zip, move, copy, open the metadata and delete.
