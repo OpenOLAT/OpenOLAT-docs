@@ -27,14 +27,14 @@ The owners of the course configure the course element "Assessment" in the course
   * an individual document can be added.
 
 
-![At the top "Assessment configuration" with the To review status, below it "Grading configuration" with the assessment switches, last the area "Assessment form"](assets/course_element_assessment_tab_assessment_v1_en.png){ class="shadow lightbox" title="Tab Assessment in the course editor, learning path course · 2026.11.02" }
+![At the top the option "Set status "To review" if accessible", below it the legend "Grading configuration" with the assessment switches, last the area "Assessment form"](assets/course_element_assessment_tab_assessment_v1_en.png){ class="shadow lightbox" title="Tab Assessment in the course editor, learning path course · 2026.11.02" }
 
 
 The settings influence the subsequent assessment options and the information the participants see.
 
 ## Tab "Assessment" - Configuration {: #tab_assessment}
 
-In learning path courses, the tab is divided into three areas. At the top, under the legend "Assessment configuration", is the option "Set status "To review" if accessible". Below that follows the legend "Grading configuration" with the settings from "Rubric assessment" to "Include in course assessment". Finally follows the area "Assessment form". In conventional courses, the top area is missing.
+In learning path courses, the tab is divided into three areas. At the top is the option "Set status "To review" if accessible". Below that follows the legend "Grading configuration" with the settings from "Rubric assessment" to "Include in course assessment". Finally follows the area "Assessment form". In conventional courses, the top area is missing.
 
 If assessments already exist for the course element, OpenOlat displays the settings under the legend "Grading configuration" as read-only. The option "Set status "To review" if accessible" and the area "Assessment form" remain editable. With "Enable edit mode" you make the settings editable again, see [Read-only assessment configuration](Course_Elements/index.md#assessment_config_read_only). [:octicons-tag-16:{ title="from Release 21.1 (OO-9647)" }](https://track.frentix.com/issue/OO-9647)
 

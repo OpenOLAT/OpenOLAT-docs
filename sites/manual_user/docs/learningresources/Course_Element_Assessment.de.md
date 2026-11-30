@@ -26,16 +26,16 @@ Besitzer:innen des Kurses konfigurieren den Kursbaustein "Bewertung" im Kursedit
   * ein individueller Kommentar hinzugefügt werden kann,
   * ein individuelles Dokument hinzugefügt werden kann.
 
-![Zweimal die Legende "Konfiguration Bewertung": oben der Korrigieren-Status, darunter die Schalter der Bewertung, zuletzt der Bereich "Bewertungsformular"](assets/course_element_assessment_tab_assessment_v1_de.png){ class="shadow lightbox" title="Tab Bewertung im Kurseditor, Lernpfadkurs · 2026.11.02" }
+![Oben die Option "Status "Korrigieren" setzen, wenn Zugriff gewährt", darunter die Legende "Konfiguration Bewertung" mit den Schaltern der Bewertung, zuletzt der Bereich "Bewertungsformular"](assets/course_element_assessment_tab_assessment_v1_de.png){ class="shadow lightbox" title="Tab Bewertung im Kurseditor, Lernpfadkurs · 2026.11.02" }
 
 Die Einstellungen haben Einfluss auf die späteren Bewertungsoptionen und auf die Informationen, die die Teilnehmenden sehen.
 
 
 ## Tab "Bewertung" konfigurieren {: #tab_assessment}
 
-In Lernpfadkursen gliedert sich der Tab in drei Bereiche. Zuoberst steht unter der Legende "Konfiguration Bewertung" die Option "Status "Korrigieren" setzen, wenn Zugriff gewährt". Darunter folgt eine zweite Legende "Konfiguration Bewertung" mit den Einstellungen von "Rubrik-Bewertung" bis "Bei Kurs-Bewertung berücksichtigen". Zuletzt folgt der Bereich "Bewertungsformular". In herkömmlichen Kursen fehlt der oberste Bereich.
+In Lernpfadkursen gliedert sich der Tab in drei Bereiche. Zuoberst steht die Option "Status "Korrigieren" setzen, wenn Zugriff gewährt". Darunter folgt die Legende "Konfiguration Bewertung" mit den Einstellungen von "Rubrik-Bewertung" bis "Bei Kurs-Bewertung berücksichtigen". Zuletzt folgt der Bereich "Bewertungsformular". In herkömmlichen Kursen fehlt der oberste Bereich.
 
-Sind für den Kursbaustein bereits Bewertungen vorhanden, zeigt OpenOlat die Einstellungen unter der zweiten Legende "Konfiguration Bewertung" schreibgeschützt an. Bearbeitbar bleiben die Option "Status "Korrigieren" setzen, wenn Zugriff gewährt" und der Bereich "Bewertungsformular". Mit "Bearbeitungsmodus aktivieren" machen Sie die Einstellungen wieder bearbeitbar, siehe [Schreibschutz der Bewertungskonfiguration](Course_Elements/index.de.md#assessment_config_read_only). [:octicons-tag-16:{ title="ab Release 21.1 (OO-9647)" }](https://track.frentix.com/issue/OO-9647)
+Sind für den Kursbaustein bereits Bewertungen vorhanden, zeigt OpenOlat die Einstellungen unter der Legende "Konfiguration Bewertung" schreibgeschützt an. Bearbeitbar bleiben die Option "Status "Korrigieren" setzen, wenn Zugriff gewährt" und der Bereich "Bewertungsformular". Mit "Bearbeitungsmodus aktivieren" machen Sie die Einstellungen wieder bearbeitbar, siehe [Schreibschutz der Bewertungskonfiguration](Course_Elements/index.de.md#assessment_config_read_only). [:octicons-tag-16:{ title="ab Release 21.1 (OO-9647)" }](https://track.frentix.com/issue/OO-9647)
 
 ### Status "Korrigieren" setzen [:octicons-tag-16:{ title="ab Release 16.0 (OO-5564)" }](https://track.frentix.com/issue/OO-5564)
 
