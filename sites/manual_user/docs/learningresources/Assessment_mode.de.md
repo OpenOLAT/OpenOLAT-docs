@@ -18,16 +18,18 @@ Während dieser Zeit erreichen die Teilnehmenden in OpenOlat nur den Kurs der Pr
 
 Einen Prüfungsmodus erstellen und konfigurieren Sie in der Prüfungsverwaltung des Kurses:
 
-1. Öffnen Sie den Kurs mit dem Test.
+1. Öffnen Sie den Kurs, in dem die Prüfung stattfindet.
 2. Wählen Sie `Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungsmodus"`.
 3. Klicken Sie auf "Prüfungsmodus hinzufügen".
-4. Füllen Sie im Dialog "Prüfungsmodus erstellen" Titel, Beginn, Ende, Vorlaufzeit, Nachlaufzeit und Art des Beginns/Endes aus und klicken Sie auf "Erstellen". OpenOlat öffnet danach die Prüfung mit den Tabs, die die folgenden Abschnitte beschreiben.
+4. Füllen Sie im Dialog "Prüfungsmodus erstellen" Titel, Beginn, Ende, Vorlaufzeit, Nachlaufzeit und Art des Beginns/Endes aus und klicken Sie auf "Erstellen". Was die Felder bedeuten, beschreibt der Abschnitt [Tab "Allgemein"](#tab_general). OpenOlat öffnet danach die Einstellungen der Prüfung in Tabs, die die folgenden Abschnitte beschreiben.
 
-Für einen Termin des Kurses entsteht der Prüfungsmodus stattdessen in der Terminliste: [Prüfungsmodus aus einem Termin](#exam_from_event)
+Führt der Kurs Termine, machen Sie einen Termin auch direkt zur Prüfung: [Prüfungsmodus aus einem Termin](#exam_from_event)
 
 ![Tab "Konfiguration Prüfungsmodus" und Button "Prüfungsmodus hinzufügen" markiert](assets/assessment_management_create_exam_setting_v3_de.png){ class="shadow lightbox" title="Seite Prüfungsverwaltung im Kurs · 2026.10.22" }
 
-Im Tab "Konfiguration Prüfungsmodus" sehen Sie alle für einen Kurs bereits abgehaltenen, laufenden oder geplanten Prüfungen. Der Modus geplanter Prüfungen kann bis zur Prüfung noch bearbeitet werden, eine nachträgliche Bearbeitung ist nicht möglich. Die Übersicht enthält Informationen zu Datum und Dauer, Vor- und Nachlaufzeiten, sowie Benutzergruppen.
+Im Tab "Konfiguration Prüfungsmodus" sehen Sie alle für einen Kurs bereits abgehaltenen, laufenden oder geplanten Prüfungen. Die Liste zeigt je Prüfung Titel, Beginn, Ende, Status, "Art des Beginns/Endes", Vorlauf und Nachlauf, in der Spalte "Für" die Teilnehmenden.
+
+Die Einstellungen einer Prüfung ändern Sie, bis die Prüfung beendet ist. Einzelne Felder im Tab "Allgemein" sperrt OpenOlat früher: "Beginn" und "Vorlaufzeit", sobald die Prüfung läuft, "Titel" und "Beschreibung" ab der Nachlaufzeit. Ob und mit welcher Konfiguration die Prüfung den Safe Exam Browser verlangt, legen Sie im [Tab "Safe Exam Browser"](#tab-safe-exam-browser) fest, solange die Prüfung den Status "Geplant" hat.
 
 ![Liste der Prüfungsmodi mit Filtern nach Status, darin eine geplante Prüfung mit dem Button "Starten" und eine Prüfung in der Nachlaufzeit, je mit Vorlauf, Nachlauf und Zielgruppe](assets/assessment_management_exam_settings_overview_v3_de.png){ class="shadow lightbox" title="Tab Konfiguration Prüfungsmodus · 2026.10.22" }
 
@@ -35,7 +37,7 @@ Sie erstellen einen Prüfungsmodus vor der Prüfung. Er enthält
 
 * eine Start- und Endzeit,
 * auf Wunsch Vor- und Nachlaufzeiten,
-* auf Wunsch Einschränkungen auf bestimmte Nutzergruppen.
+* die Teilnehmenden, für die die Prüfung gilt.
 
 Ein Prüfungsmodus kann gelten
 
@@ -44,9 +46,9 @@ Ein Prüfungsmodus kann gelten
 * nur für die Teilnehmenden ausgewählter Produkte des [Course Planner](../area_modules/Course_Planner/index.de.md), sofern das Modul Course Planner eingeschaltet ist; im Course Planner plant Ihre Organisation ihr Bildungsangebot als Produkte mit Durchführungen,
 * oder für die Teilnehmenden des Kurses und der ausgewählten Gruppen oder Produkte.
 
-Dadurch ist es möglich, zeitgleich unterschiedlich konfigurierte Prüfungen für verschiedene Nutzergruppen desselben Kurses abzuhalten.
+Dadurch ist es möglich, zeitgleich unterschiedlich konfigurierte Prüfungen für verschiedene Gruppen desselben Kurses abzuhalten.
 
-Neben der Benutzergruppe können Sie festlegen, ob und auf welche Kursbausteine der Zugriff eingeschränkt werden soll, und ob ein Kursbaustein davon als Startbaustein verwendet wird.<br>
+Neben den Teilnehmenden legen Sie im Tab "Einschränkungen Kursbaustein" fest, ob die Teilnehmenden während der Prüfung nur ausgewählte Kursbausteine sehen und welchen Kursbaustein sie beim Start zuerst sehen ("Startbaustein").<br>
 Des Weiteren kann der Zugang zur Prüfung auf spezifische IP-Adressen beschränkt oder die Nutzung des [Safe Exam Browsers](http://www.safeexambrowser.org) vorausgesetzt werden.
 
 !!! tip "Tipp"
@@ -62,7 +64,7 @@ Des Weiteren kann der Zugang zur Prüfung auf spezifische IP-Adressen beschränk
 ---
 
 
-## Tab "Allgemein"
+## Tab "Allgemein" {: #tab_general}
 
 ![Felder Titel, Beschreibung, Beginn, Vorlaufzeit, Ende, Nachlaufzeit und Art des Beginns/Endes](assets/assessment_management_create_exam_setting_tab_general_v1_de.png){ class="shadow lightbox" title="Tab Allgemein einer Prüfung" }
 
@@ -107,14 +109,13 @@ Vorlaufzeit und Nachlaufzeit regeln, wie lange OpenOlat gesperrt ist, nicht wie 
 * "Nur CPL Teilnehmende", sofern das Modul Course Planner eingeschaltet ist. CPL steht für Course Planner.
 * "Teilnehmer:innen des Kurses und der ausgewählten Gruppen", bei eingeschaltetem Course Planner "Teilnehmer:innen des Kurses und der ausgewählten Gruppen oder Produkte"
 
-Ist eine Option mit Gruppen ausgewählt, wählen Sie über die Schaltflächen "Gruppen auswählen" oder "Lernbereiche auswählen" die betroffenen Gruppen aus. Ein Lernbereich fasst mehrere Gruppen des Kurses zusammen; wählen Sie ihn, gilt die Prüfung für alle Gruppen darin. Diese Auswahl ist Pflicht. Gilt die Prüfung für Teilnehmende des Course Planner, wählen Sie die Produkte über die Schaltfläche "Produkt auswählen" aus.
+Ist eine Option mit Gruppen ausgewählt, wählen Sie über die Schaltflächen "Gruppen auswählen" oder "Lernbereiche auswählen" die betroffenen Gruppen aus. Ein Lernbereich fasst mehrere Gruppen des Kurses zusammen; wählen Sie ihn, gilt die Prüfung für alle Gruppen darin. Gilt die Prüfung für Teilnehmende des Course Planner, wählen Sie die Produkte über die Schaltfläche "Produkt auswählen" aus. Bei "Nur Gruppenteilnehmende" ist mindestens eine Gruppe oder ein Lernbereich Pflicht, bei "Nur CPL Teilnehmende" mindestens ein Produkt, bei der Option mit Kurs und Gruppen mindestens eine Gruppe, ein Lernbereich oder ein Produkt.
 
-**Prüfungskonfiguration auch bei Betreuenden anwenden**:
-Ist diese Option gewählt, gilt der Prüfungsmodus auch für die Betreuer:innen der gewählten Teilnehmenden: für die Betreuer:innen des Kurses, der gewählten Gruppen oder der gewählten Produkte, je nach Option unter "Teilnehmende". Wie die Teilnehmenden erreichen sie während der Prüfung in OpenOlat nur noch die Prüfung. Soll eine Betreuer:in als Aufsicht die Prüfung manuell starten, lassen Sie die Option ausgeschaltet.
+**Prüfungskonfiguration auch bei Betreuenden anwenden**: Ist diese Option gewählt, gilt der Prüfungsmodus auch für die Betreuer:innen der gewählten Teilnehmenden: für die Betreuer:innen des Kurses, der gewählten Gruppen oder der gewählten Produkte, je nach Option unter "Teilnehmende". Wie die Teilnehmenden erreichen sie während der Prüfung in OpenOlat nur noch die Prüfung. Soll eine Betreuer:in als Aufsicht die Prüfung manuell starten, lassen Sie die Option ausgeschaltet: [Wer eine Prüfung manuell starten und beenden kann](#start_stop_rights)
 
 !!! note "Hinweis"
 
-    Kursbesitzer:innen können während der Prüfung weiterhin normal auf ihren Kurs zugreifen.
+    Für Kursbesitzer:innen gilt der Prüfungsmodus nicht. Sie arbeiten während der Prüfung normal in OpenOlat weiter, auch in ihrem Kurs.
 
 ---
 
@@ -129,7 +130,7 @@ Ist diese Option gewählt, gilt der Prüfungsmodus auch für die Betreuer:innen 
 
 **SEB-Konfiguration** [:octicons-tag-16:{ title="ab Release 20.3.10 / 21.0.4 (OO-9730)" }](https://track.frentix.com/issue/OO-9730): Legen Sie fest, woher der Safe Exam Browser seine Einstellungen für diese Prüfung bezieht. Drei Arten stehen zur Auswahl:
 
-- **Aus Vorlage (empfohlen)**: Die Einstellungen kommen aus einer Vorlage. Über den Konfigurationsschlüssel prüft OpenOlat, ob der Safe Exam Browser der Teilnehmenden mit genau dieser Konfiguration läuft.
+- **Aus Vorlage (empfohlen)**: Die Einstellungen kommen aus einer Vorlage. Über den Konfigurationsschlüssel, eine Kennung, die aus den Einstellungen berechnet wird, prüft OpenOlat, ob der Safe Exam Browser der Teilnehmenden mit genau dieser Konfiguration läuft.
 - **Benutzerdefiniert**: Sie erstellen eine eigene Konfiguration für diese Prüfung. Ist die als Standard markierte Vorlage ein Formular (siehe "Vorlage Typ" unten), sind ihre Werte vorbelegt, sonst die Standardwerte von OpenOlat.
 - **Mit manuellen Keys**: Sie verwenden eine eigene SEB-Datei, die ausserhalb von OpenOlat gepflegt wird, und tragen deren Safe Exam Browser Keys im Feld "Safe Exam Browser Keys" ein. Den Key einer Datei, den Browser Exam Key, zeigt der Safe Exam Browser in seinen Einstellungen im Bereich "Exam": unter Windows im Konfigurationswerkzeug des SEB, unter macOS in den Einstellungen des SEB. Der Key ändert sich mit jeder Einstellung der Datei und mit der Version des SEB. Mehrere Keys trennen Sie mit einem Zeilenumbruch.
 
@@ -149,13 +150,13 @@ Die Wahl gilt nur für diese Prüfung. Die Einstellung "Safe Exam Browser - Art 
 
 Unter der Überschrift "Prüfungsmodus-spezifische Konfiguration" stehen die Einstellungen, die für genau diese Prüfung gelten:
 
-**Herunterladbare Konfigurationsdatei**: Legt fest, ob Teilnehmende die SEB-Konfigurationsdatei für diese Prüfung herunterladen können. Öffnen sie die Datei, startet der Safe Exam Browser direkt mit der Prüfung. Ist der Download ausgeschaltet und läuft der Safe Exam Browser mit einer anderen Konfiguration, verweist OpenOlat die Teilnehmenden an die Prüfungsaufsicht. Die Konfigurationsdatei der Prüfung laden Personen mit Zugriff auf die Prüfungsverwaltung in der Liste der Prüfungen in der Spalte "SEB" herunter: `Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungsmodus"`. Mit dieser Datei startet die Aufsicht den Safe Exam Browser für die Prüfung. Das Feld erscheint bei "Aus Vorlage (empfohlen)" und "Benutzerdefiniert".
+**Herunterladbare Konfigurationsdatei**: Legt fest, ob Teilnehmende die SEB-Konfigurationsdatei für diese Prüfung herunterladen können. Öffnen sie OpenOlat ohne den Safe Exam Browser, zeigt ihnen das Fenster "Aktuelle Prüfung", in dem OpenOlat die Teilnehmenden über die Prüfung informiert, dafür den Button "Konfigurationsdatei herunterladen". Öffnen sie die Datei, startet der Safe Exam Browser direkt mit der Prüfung. Läuft der Safe Exam Browser mit einer anderen Konfiguration, meldet OpenOlat "Der Safe Exam Browser nutzt eine andere Konfiguration": Die Teilnehmenden schliessen den Safe Exam Browser und öffnen die richtige Konfigurationsdatei, oder sie wenden sich an die Prüfungsaufsicht. Die Konfigurationsdatei der Prüfung laden Personen mit Zugriff auf die Prüfungsverwaltung in der Liste der Prüfungen in der Spalte "SEB" herunter: `Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungsmodus"`. Mit dieser Datei startet die Aufsicht den Safe Exam Browser auf den Rechnern der Teilnehmenden. Das Feld erscheint bei "Aus Vorlage (empfohlen)" und "Benutzerdefiniert".
 
 **Hinweis für Teilnehmende**: Ein Text, den die Teilnehmenden im Fenster "Aktuelle Prüfung" sehen.
 
 **Beenden von SEB erlauben**: Erlaubt den Prüfungsteilnehmenden, den Safe Exam Browser nach Abgabe der Prüfung zu beenden. Ist die Option ausgeschaltet, verlassen sie den Safe Exam Browser nach dem Ende der Prüfung mit dem Button "SafeExamBrowser schliessen" im Fenster "Aktuelle Prüfung". Diesen Button zeigt OpenOlat, wenn in den Detaileinstellungen der Konfiguration "Link um SEB nach der Prüfung zu verlassen" eingeschaltet ist. [:octicons-tag-16:{ title="ab Release 20.3.9 / 21.0.3 (OO-9740)" }](https://track.frentix.com/issue/OO-9740)
 
-**Beenden/Entsperren-Kennwort**: Erscheint, wenn "Beenden von SEB erlauben" eingeschaltet ist. Mit diesem Kennwort beenden die Teilnehmenden den Safe Exam Browser. Bei einer SEB-Datei, aus dem System oder hochgeladen, überschreibt das Kennwort das Kennwort der Datei für genau diese Prüfung. Unter dem Feld steht dann der Hinweis "Überschreibt das Passwort der Vorlage. Der Config Key wird automatisch neu berechnet." Der Config Key ist der Konfigurationsschlüssel. Teilnehmende brauchen danach die Konfigurationsdatei mit dem neuen Kennwort: Läuft ihr Safe Exam Browser noch mit der alten Datei, meldet OpenOlat "Der Safe Exam Browser nutzt eine andere Konfiguration". Ist "Herunterladbare Konfigurationsdatei" eingeschaltet, laden sie die neue Datei im Fenster "Aktuelle Prüfung" herunter. Bei "Benutzerdefiniert" gehört das Kennwort zur eigenen Konfiguration, der Hinweis erscheint nicht. Das Kennwort selbst geben Sie oder die Aufsicht den Teilnehmenden bekannt, zum Beispiel wenn sie den Prüfungsraum verlassen. Bei einer SEB-Datei sieht die Aufsicht es während der Prüfung im Bewertungswerkzeug: Der Bereich "Prüfungsmodus" zeigt bei der Prüfung "Beenden-Passwort vorhanden", das Augen-Symbol ("Passwort ansehen") blendet das Kennwort ein. [:octicons-tag-16:{ title="ab Release 20.3.9 / 21.0.3 (OO-9743)" }](https://track.frentix.com/issue/OO-9743)
+**Beenden/Entsperren-Kennwort**: Erscheint, wenn "Beenden von SEB erlauben" eingeschaltet ist. Mit diesem Kennwort beenden die Teilnehmenden den Safe Exam Browser. Bei einer SEB-Datei, aus dem System oder hochgeladen, überschreibt das Kennwort das Kennwort der Datei für genau diese Prüfung. Unter dem Feld steht dann der Hinweis "Überschreibt das Passwort der Vorlage. Der Config Key wird automatisch neu berechnet." Der Config Key ist der Konfigurationsschlüssel. Teilnehmende brauchen danach die Konfigurationsdatei mit dem neuen Kennwort: Läuft ihr Safe Exam Browser noch mit der alten Datei, meldet OpenOlat "Der Safe Exam Browser nutzt eine andere Konfiguration". Ist "Herunterladbare Konfigurationsdatei" eingeschaltet, öffnen sie OpenOlat ohne den Safe Exam Browser und laden die neue Datei im Fenster "Aktuelle Prüfung" herunter. Ist die Option ausgeschaltet, startet die Aufsicht den Safe Exam Browser mit der neuen Datei. Bei "Benutzerdefiniert" gehört das Kennwort zur eigenen Konfiguration, der Hinweis erscheint nicht. Das Kennwort selbst geben Sie oder die Aufsicht den Teilnehmenden bekannt, zum Beispiel wenn die Teilnehmenden den Prüfungsraum verlassen. Bei einer SEB-Datei sieht die Aufsicht es während der Prüfung im Bewertungswerkzeug unter `Kurs > Administration > Bewertungswerkzeug`. Der Bereich "Prüfungsmodus" zeigt bei der Prüfung "Beenden-Passwort vorhanden", das Augen-Symbol ("Passwort ansehen") blendet das Kennwort ein. Bei einem Formular und bei "Benutzerdefiniert" zeigt das Bewertungswerkzeug das Kennwort nicht. [:octicons-tag-16:{ title="ab Release 20.3.9 / 21.0.3 (OO-9743)" }](https://track.frentix.com/issue/OO-9743)
 
 Welcher Wert gilt, hängt von der Vorlage ab:
 
@@ -164,7 +165,7 @@ Welcher Wert gilt, hängt von der Vorlage ab:
 
 Wählen Sie eine andere Vorlage, ersetzen deren Werte die Werte in den Feldern. Speichern Sie Ihre Eingaben, bevor Sie den Tab wechseln: Beim Wechsel lädt OpenOlat den Tab neu, ungespeicherte Eingaben gehen verloren. [:octicons-tag-16:{ title="ab Release 20.3.9 / 21.0.3 (OO-9741)" }](https://track.frentix.com/issue/OO-9741)
 
-Bei "Mit manuellen Keys" zeigt dieser Abschnitt nur "Hinweis für Teilnehmende". Darunter steht das Pflichtfeld "Safe Exam Browser Keys".
+Bei "Mit manuellen Keys" zeigt der Teil "Prüfungsmodus-spezifische Konfiguration" nur "Hinweis für Teilnehmende". Darunter steht das Pflichtfeld "Safe Exam Browser Keys".
 
 Unter der Überschrift "Konfiguration anhand der Vorlage" stehen bei einem Formular und bei "Benutzerdefiniert" die Detaileinstellungen des Safe Exam Browser, darunter der "Konfigurationsschlüssel der gespeicherten Konfiguration". Ändern lassen sie sich nur bei "Benutzerdefiniert". Bei einer SEB-Datei zeigt stattdessen der Abschnitt "Konfiguration anhand der SEB-Datei Vorlage" die Einstellungen der Datei schreibgeschützt an.
 
@@ -221,26 +222,26 @@ Im Bewertungswerkzeug bewerten sie auch Aufgaben und Freitextfragen von Tests di
 
 ### Wie viele Teilnehmende schon da sind [:octicons-tag-16:{ title="ab Release 15.2 (OO-4766)" }](https://track.frentix.com/issue/OO-4766) {: #participant_count}
 
-Vor und während einer Prüfung wollen Sie wissen, ob alle Teilnehmenden da sind. Dafür zeigt der Bereich "Prüfungsmodus" des Bewertungswerkzeugs bei der Prüfung eine Zeile wie "3 von maximal 20 Teilnehmer:innen warten auf Prüfungsstart." Im Bild der Übersicht des Bewertungswerkzeugs oben steht sie direkt über dem Button "Prüfung starten", dort mit "0 von maximal 1".
+Vor und während einer Prüfung wollen Sie wissen, ob alle Teilnehmenden da sind. Dafür zeigt der Bereich "Prüfungsmodus" des Bewertungswerkzeugs bei der Prüfung eine Zeile wie "3 von maximal 20 Teilnehmer:innen warten auf Prüfungsstart." Im Bild der Übersicht des Bewertungswerkzeugs oben steht sie direkt über dem Button "Prüfung starten", dort mit "0 von maximal 1". Wann das Bewertungswerkzeug den Bereich "Prüfungsmodus" überhaupt zeigt, beschreibt die Seite [Bewertungswerkzeug - Übersicht](Assessment_tool_overview/index.de.md).
 
-* Die zweite Zahl, nach "maximal", zählt alle Personen, für die die Prüfung gilt: die Teilnehmenden, die Sie im Tab "Zugang" unter "Teilnehmende" festgelegt haben. Bei einer Prüfung aus einem Termin sind es die Teilnehmenden des Termins.
-* Die erste Zahl zählt, wie viele davon schon in OpenOlat sind. Solange die Prüfung den Status "Geplant" hat, also vor der Vorlaufzeit, zählt jede Person mit, die gerade in OpenOlat eingeloggt ist, auch ausserhalb des Kurses. Ab der Vorlaufzeit zählt, wer im Fenster "Aktuelle Prüfung" auf den Start wartet oder die Prüfung mit dem Button "Zur Prüfung" in diesem Fenster schon geöffnet hat. Verlangt die Prüfung den Safe Exam Browser, wartet nur, wer OpenOlat im Safe Exam Browser mit der Konfiguration der Prüfung geöffnet hat.
+* Die zweite Zahl, nach "maximal", zählt alle Personen, für die die Prüfung gilt: die Teilnehmenden, die Sie im Tab "Zugang" unter "Teilnehmende" festgelegt haben, und bei eingeschalteter Option "Prüfungskonfiguration auch bei Betreuenden anwenden" auch deren Betreuer:innen. Bei einer Prüfung aus einem [Termin](#exam_from_event) sind es die Teilnehmenden des Termins.
+* Die erste Zahl zählt, wie viele davon schon in OpenOlat sind. Solange die Prüfung den Status "Geplant" hat, zählt jede dieser Personen mit, die gerade in OpenOlat eingeloggt ist, auch ausserhalb des Kurses. Den Status "Geplant" hat die Prüfung vor der Vorlaufzeit, bei manuellem Start ohne Vorlaufzeit bis zum Klick auf "Prüfung starten". Ab der Vorlaufzeit zählt, wer im Fenster "Aktuelle Prüfung" auf den Start wartet oder die Prüfung mit dem Button "Zur Prüfung" in diesem Fenster schon geöffnet hat. Verlangt die Prüfung den Safe Exam Browser, wartet ab der Vorlaufzeit nur, wer OpenOlat im Safe Exam Browser mit der Konfiguration der Prüfung geöffnet hat.
 
-Stimmen beide Zahlen überein, sind alle Personen da, für die die Prüfung gilt. Zählt die Zeile mehr Personen, als Ihre Gruppe hat, gilt die Prüfung auch für weitere Teilnehmende des Kurses oder weiterer Gruppen, oder die Betreuer:innen zählen mit (nächster Absatz). Welcher Grund zutrifft, zeigt der Tab "Zugang" der Prüfung: die Option unter "Teilnehmende" und die Option "Prüfungskonfiguration auch bei Betreuenden anwenden". Die Zeile aktualisiert sich von selbst, solange die Seite offen ist.
+Stimmen beide Zahlen überein, sind alle Personen da, für die die Prüfung gilt. Vor der Vorlaufzeit heisst das nur, dass alle in OpenOlat eingeloggt sind. Ist die zweite Zahl höher, als Ihre Gruppe Mitglieder hat, gilt die Prüfung auch für weitere Teilnehmende des Kurses oder weiterer Gruppen, oder die Betreuer:innen zählen mit (nächster Absatz). Welcher Grund zutrifft, zeigt der Tab "Zugang" der Prüfung: die Option unter "Teilnehmende" und die Option "Prüfungskonfiguration auch bei Betreuenden anwenden". Die Zeile aktualisiert sich von selbst, solange die Seite offen ist.
 
 Ist im Tab "Zugang" die Option "Prüfungskonfiguration auch bei Betreuenden anwenden" eingeschaltet, zählen beide Zahlen auch die Betreuer:innen mit, obwohl die Zeile "Teilnehmer:innen" sagt. Besitzer:innen zählen nicht mit. Die Zahlen sind für alle gleich, die die Zeile sehen: Auch Betreuer:innen, die im Bewertungswerkzeug nur die Teilnehmenden ihrer Gruppen sehen, sehen in der Zeile alle Personen, für die die Prüfung gilt.
 
-Nach dem Start lautet die Zeile zum Beispiel "18 von maximal 20 Teilnehmer:innen nehmen aktuell an der Prüfung teil." Die erste Zahl zählt weiterhin alle, die da sind: auch wer die Prüfung noch nicht mit "Zur Prüfung" geöffnet hat und wer sie schon abgegeben hat. Die Zeile sagt also, wer da ist, nicht wer gerade schreibt. Wie weit die einzelnen Teilnehmenden mit dem Test sind, zeigt der Kursbaustein "Test" im Bewertungswerkzeug im Tab "Teilnehmer:innen", in der Spalte "Status", zum Beispiel "Gestartet": [Tests einsehen und bewerten](Course_Element_Test/Test_Results.de.md#assess)
+Nach dem Start lautet die Zeile zum Beispiel "18 von maximal 20 Teilnehmer:innen nehmen aktuell an der Prüfung teil." Die erste Zahl zählt weiterhin alle, die da sind: auch wer die Prüfung noch nicht mit "Zur Prüfung" geöffnet hat und wer sie schon abgegeben hat. Die Zeile sagt also, wer da ist, nicht wer gerade schreibt. Wie weit die einzelnen Teilnehmenden mit dem Test sind, zeigt das Bewertungswerkzeug beim Kursbaustein "Test" im Tab "Teilnehmer:innen", in der Spalte "Status", zum Beispiel "Gestartet": [Tests einsehen und bewerten](Course_Element_Test/Test_Results.de.md#assess)
 
-Wann die Zeile erscheint, hängt davon ab, ob Sie die Prüfung starten dürfen:
+Wann die Zeile erscheint, hängt davon ab, ob Sie die Prüfung starten dürfen ([Wer eine Prüfung manuell starten und beenden kann](#start_stop_rights)):
 
 * Sie dürfen eine Prüfung mit manuellem Start starten: Die Zeile erscheint ab dem Prüfungstag zusammen mit dem Button "Prüfung starten", nach dem Start zusammen mit "Prüfung beenden".
 * Die Prüfung startet automatisch, oder Sie haben das Recht zum Starten nicht: Die Zeile erscheint ab der Vorlaufzeit, ohne Vorlaufzeit ab dem Beginn, und bleibt bis zum Ende der Nachlaufzeit.
 
 Dieselbe Zeile zeigen auch:
 
-* der Tab "Prüfungsmodus" im [Kursbaustein "Test"](Course_Element_Test/Test_Results.de.md#assess), für Besitzer:innen und Betreuer:innen
-* das Info-Symbol im Banner der Prüfung: Personen mit Zugriff auf das Bewertungswerkzeug sehen dieses Banner oben im Kurs, solange die Prüfung läuft oder in der Vor- oder Nachlaufzeit ist. Es nennt den Status und den Titel der Prüfung, das Info-Symbol steht neben dem Titel. Ist im Kurs nur eine Prüfung aktiv, zeigt das Banner Personen mit dem Recht zum Starten auch den Button "Prüfung starten" und nach dem Start "Prüfung beenden".
+* der Tab "Prüfungsmodus" im [Kursbaustein "Test"](Course_Element_Test/Test_Results.de.md#assess), wenn Sie den Kursbaustein im Kurs selbst öffnen, für Besitzer:innen und alle Betreuer:innen des Kurses
+* das Info-Symbol im Banner der Prüfung: Personen mit Zugriff auf das Bewertungswerkzeug (Besitzer:innen, Betreuer:innen und Mitglieder mit dem Recht "Bewertungs-Werkzeug") sehen dieses Banner oben im Kurs, solange die Prüfung läuft oder in der Vor- oder Nachlaufzeit ist. Es nennt den Status und den Titel der Prüfung, das Info-Symbol steht neben dem Titel. Ist im Kurs nur eine Prüfung aktiv, zeigt das Banner Personen mit dem Recht zum Starten auch den Button "Prüfung starten" und nach dem Start "Prüfung beenden".
 
 
 ### Wer eine Prüfung manuell starten und beenden kann {: #start_stop_rights}

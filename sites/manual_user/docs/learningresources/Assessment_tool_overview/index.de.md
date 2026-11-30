@@ -38,7 +38,7 @@ Ist für den ganzen Kurs ein "Bestehen" konfiguriert, zeigt der Bereich, wie vie
 
 ![Anteil bestanden und Punkteverteilung der Teilnehmer:innen, darunter Mitglieder, Durchschnittspunkte und Bestanden je Gruppe und Curriculumelement](../assets/Uebersicht_Bewertungswerkzeug.jpg){ class="shadow lightbox" title="Bereich Teilnehmer:innen" }
 
-### Prüfungsmodus (Übersicht)
+### "Prüfungsmodus" (Übersicht)
 
 Ist für den Kurs eine Prüfung im [Prüfungsmodus](../Assessment_mode.de.md) geplant oder läuft gerade eine Prüfung, zeigt das Bewertungswerkzeug sie in diesem Bereich an. Den Bereich gibt es, solange der Kurs eine Prüfung hat, die noch nicht beendet ist, und wenn Systemadministrator:innen den Prüfungsmodus in der System-Administration eingeschaltet haben: `Administration > e-Assessment > Prüfungsverwaltung > Segment "Prüfungsverwaltung Konfiguration"`, Schalter "Prüfungsmodus einschalten".
 
@@ -74,7 +74,7 @@ Diesen Eintrag im Menü links sehen Sie, wenn für den Kurs eine Prüfungseinsic
 
 Betreuende fügen hier Teilnehmende hinzu und legen fest, auf welche Prüfung sich die Einsicht bezieht und wann die Einsicht möglich ist. Bei Bedarf vergeben sie einen Zugangscode und verschicken eine Infomail.
 
-![Teilnehmende mit Test-Status, Einsichtszeitraum, Einsichtsdauer und Status Geplant, dazu der Button "Teilnehmer:in hinzufügen"](../assets/Pruefungseinsicht_Baustein1.jpg){ class="shadow lightbox" title="Segment Prüfungseinsicht eines Tests" }
+![Der Menüeintrag "Prüfungseinsicht" öffnet die Liste der Einsichten im Kurs, mit Einsichtszeitraum, Einsichtsdauer und Status Geplant, dazu der Button "Teilnehmer:in hinzufügen"](../assets/assessment_tool_overview_inspection_v1_de.png){ class="shadow lightbox" title="Prüfungseinsicht im Bewertungswerkzeug · 2026.11.30" }
 
 Nähere Informationen finden Sie auf der Seite [Prüfungsverwaltung: Prüfungseinsicht](../Assessment_inspection.de.md).
 

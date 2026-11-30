@@ -13,20 +13,22 @@ During this time, participants can only reach the course of the exam in OpenOlat
 ---
 
 
-## Create configuration
+## Add assessment mode
 
 You create and configure an assessment mode in the assessment management of the course:
 
-1. Open the course with the test.
+1. Open the course in which the exam takes place.
 2. Select `Course > Administration > Assessment management > Tab "Configuration assessment mode"`.
 3. Click on "Add assessment mode".
-4. In the dialog "Create assessment mode", fill in title, start, end, prep time, follow-up and start / end mode, and click on "Create". OpenOlat then opens the exam with the tabs described in the following sections.
+4. In the dialog "Create assessment mode", fill in title, start, end, prep time, follow-up and start / end mode, and click on "Create". What the fields mean is described in the section [Tab "General"](#tab_general). OpenOlat then opens the settings of the exam in tabs that the following sections describe.
 
-For an event of the course, the assessment mode is created in the event list instead: [Assessment mode from an event](#exam_from_event)
+If the course runs events, you can also turn an event directly into an exam: [Assessment mode from an event](#exam_from_event)
 
 ![Tab "Configuration assessment mode" and button "Add assessment mode" marked](assets/assessment_management_create_exam_setting_v3_en.png){ class="shadow lightbox" title="Assessment management page of a course · 2026.10.22" }
 
-In the tab "Configuration assessment mode", you can see all examinations that have already been held, are in progress or are planned for a course. The mode of scheduled exams can still be edited up until the exam, but it is not possible to edit them retrospectively. The overview contains information on date and duration, lead and lag times and user groups.
+In the tab "Configuration assessment mode", you can see all exams that have already been held, are in progress or are planned for a course. For each exam, the list shows title, start, end, status, "Start / End mode", prep time and follow-up, and in the column "For" the participants.
+
+You change the settings of an exam until the exam has ended. OpenOlat locks some fields in the tab "General" earlier: "Start" and "Prep time" as soon as the exam is running, "Title" and "Description" from the follow-up on. Whether and with which configuration the exam requires the Safe Exam Browser, you define in the [tab "Safe Exam Browser"](#tab-safe-exam-browser) as long as the exam has the status "Scheduled".
 
 ![List of the assessment modes with filters by status, showing a scheduled exam with the button "Start" and an exam in the follow-up, each with prep time, follow-up and target group](assets/assessment_management_exam_settings_overview_v2_en.png){ class="shadow lightbox" title="Tab Configuration assessment mode · 2026.10.22" }
 
@@ -34,7 +36,7 @@ You create an assessment mode before the exam. It contains
 
 * a start and end time,
 * prep and follow-up times if desired,
-* restrictions to specific user groups if desired.
+* the participants the exam applies to.
 
 One assessment mode may apply
 
@@ -43,9 +45,9 @@ One assessment mode may apply
 * only for the participants of selected products of the [Course Planner](../area_modules/Course_Planner/index.md), if the Course Planner module is enabled; in the Course Planner, your organisation plans its educational offering as products with implementations,
 * or for the participants of the course and of the selected groups or products.
 
-This makes it possible to hold differently configured exams for different user groups of the same course at the same time.
+This makes it possible to hold differently configured exams for different groups of the same course at the same time.
 
-In addition to the user group, you can specify whether and to which course elements access should be restricted and whether one course element should be used as the start element.<br>
+In addition to the participants, you define in the tab "Element restriction" whether the participants only see selected course elements during the exam and which course element they see first at the start ("First element shown").<br>
 Furthermore, access to the exam can be restricted to specific IP addresses or the use of the [Safe Exam Browser](http://www.safeexambrowser.org) can be required.
 
 !!! tip "Tip"
@@ -54,14 +56,14 @@ Furthermore, access to the exam can be restricted to specific IP addresses or th
 
     In conventional courses, you also have the option of selecting the option "Only in assessment mode" for a course element in the course editor, in the tabs "Visibility" and "Access": `Course > Administration > Course editor`. The course element is then only visible or accessible while an exam is running for the person. This option is not available in learning path courses.
 
-!!! info "Set Pre- and Post-Exam Time to 0"
+!!! info "Set prep time and follow-up to 0"
 
-    When creating a new exam mode, the pre- and post-exam times are preset to 10 minutes each. Both fields are mandatory. This default value can be freely overridden for each exam mode: including to 0, if OpenOlat is not to be locked before or after the exam. The 10 minutes are fixed; therefore, enter the 0 individually in each assessment mode. Only an assessment mode from an event takes a different default value: it gets the pre- and post-exam times from the default values of the course or the system administration, see [Assessment mode from an event](#exam_from_event).
+    When creating a new assessment mode, prep time and follow-up are preset to 10 minutes each. Both fields are mandatory. You can freely override this default value for each assessment mode: also with 0, if OpenOlat is not to be locked before or after the exam. The 10 minutes are fixed; therefore, enter the 0 individually in each assessment mode. Only an assessment mode from an event takes a different default value: it gets prep time and follow-up from the default values of the course or the system administration, see [Assessment mode from an event](#exam_from_event).
 
 ---
 
 
-## Tab "General"
+## Tab "General" {: #tab_general}
 
 ![Fields Title, Description, Start, Prep time, End, Follow-up and Start / End mode](assets/assessment_management_create_exam_setting_tab_general_v1_en.png){ class="shadow lightbox" title="Tab General of an exam setting" }
 
@@ -106,14 +108,13 @@ Prep time and follow-up time control how long OpenOlat is locked, not how long t
 * "CPL participants only", if the Course Planner module is enabled. CPL stands for Course Planner.
 * "Participants of courses and selected groups", with the Course Planner enabled "Participants from course and selected groups or products"
 
-If an option with groups is selected, select the relevant groups with the buttons "Select groups" or "Select learning areas". A learning area groups several groups of the course; if you select it, the exam applies to all groups in it. This selection is mandatory. If the exam applies to participants of the Course Planner, select the products with the "Select product" button.
+If an option with groups is selected, select the relevant groups with the buttons "Select groups" or "Select learning areas". A learning area groups several groups of the course; if you select it, the exam applies to all groups in it. If the exam applies to participants of the Course Planner, select the products with the "Select product" button. With "Group participants only", at least one group or learning area is mandatory, with "CPL participants only" at least one product, and with the option for course and groups at least one group, learning area or product.
 
-**Apply exam setting for coach**:
-If this option is selected, the assessment mode also applies to the coaches of the selected participants: to the coaches of the course, of the selected groups or of the selected products, depending on the option under "Participants". Like the participants, they only reach the exam in OpenOlat during the exam. If a coach is to start the exam manually as supervisor, leave the option switched off.
+**Apply exam setting for coach**: If this option is selected, the assessment mode also applies to the coaches of the selected participants: to the coaches of the course, of the selected groups or of the selected products, depending on the option under "Participants". Like the participants, they only reach the exam in OpenOlat during the exam. If a coach is to start the exam manually as supervisor, leave the option switched off: [Who can start and finish an exam manually](#start_stop_rights)
 
 !!! note "Note"
 
-    Course owners can continue to access their course as normal during the exam.
+    The assessment mode does not apply to course owners. They continue to work normally in OpenOlat during the exam, also in their course.
 
 ---
 
@@ -128,7 +129,7 @@ If this option is selected, the assessment mode also applies to the coaches of t
 
 **SEB configuration** [:octicons-tag-16:{ title="from Release 20.3.10 / 21.0.4 (OO-9730)" }](https://track.frentix.com/issue/OO-9730): Define where the Safe Exam Browser takes its settings for this exam from. Three types are available:
 
-- **From template (recommended)**: The settings come from a template. Via the config key, OpenOlat checks whether the participants' Safe Exam Browser runs with exactly this configuration.
+- **From template (recommended)**: The settings come from a template. Via the config key, an identifier calculated from the settings, OpenOlat checks whether the participants' Safe Exam Browser runs with exactly this configuration.
 - **Customised**: You create your own configuration for this exam. If the template marked as default is a form (see "Template type" below), its values are prefilled, otherwise the default values of OpenOlat.
 - **With manual keys**: You use your own SEB-File that is maintained outside of OpenOlat and enter its Safe Exam Browser Keys in the field "Safe Exam Browser Keys". The key of a file, the Browser Exam Key, is shown by the Safe Exam Browser in its settings in the pane "Exam": on Windows in the configuration tool of the SEB, on macOS in the settings of the SEB. The key changes with every setting of the file and with the version of the SEB. Separate several keys with a line break.
 
@@ -148,13 +149,13 @@ The choice only applies to this exam. The setting "Safe Exam Browser - Type of u
 
 Under the heading "Assessment mode-specific configuration" you find the settings that apply to this specific exam:
 
-**Downloadable configuration file**: Defines whether participants can download the SEB configuration file for this exam. If they open the file, the Safe Exam Browser starts directly with the exam. If the download is switched off and the Safe Exam Browser runs with a different configuration, OpenOlat refers the participants to the exam supervision. Persons with access to the assessment management download the configuration file of the exam in the list of exams in the column "SEB": `Course > Administration > Assessment management > Tab "Configuration assessment mode"`. With this file, the supervision starts the Safe Exam Browser for the exam. The field appears with "From template (recommended)" and "Customised".
+**Downloadable configuration file**: Defines whether participants can download the SEB configuration file for this exam. If they open OpenOlat without the Safe Exam Browser, the window "Current exam", in which OpenOlat informs the participants about the exam, then shows them the button "Download configuration file". If they open the file, the Safe Exam Browser starts directly with the exam. If the Safe Exam Browser runs with a different configuration, OpenOlat reports "The Safe Exam Browser uses a different configuration": the participants close the Safe Exam Browser and open the correct configuration file, or they contact the exam supervision. Persons with access to the assessment management download the configuration file of the exam in the list of exams in the column "SEB": `Course > Administration > Assessment management > Tab "Configuration assessment mode"`. With this file, the supervision starts the Safe Exam Browser on the participants' computers. The field appears with "From template (recommended)" and "Customised".
 
 **Information for participants**: A text that the participants see in the window "Current exam".
 
 **Allow the exit of SEB**: Allows exam participants to quit the Safe Exam Browser after submitting the exam. If the option is switched off, they leave the Safe Exam Browser after the end of the exam with the button "Close SafeExamBrowser" in the window "Current exam". OpenOlat shows this button if "Link to quit SEB after exam" is switched on in the detailed settings of the configuration. [:octicons-tag-16:{ title="from Release 20.3.9 / 21.0.3 (OO-9740)" }](https://track.frentix.com/issue/OO-9740)
 
-**Password for quitting**: Appears if "Allow the exit of SEB" is switched on. With this password, participants quit the Safe Exam Browser. For a SEB-File, from the system or uploaded, the password overwrites the password of the file for this specific exam. The note "Overwrites the template's password. The config key is automatically recalculated." then appears below the field. Participants then need the configuration file with the new password: if their Safe Exam Browser still runs with the old file, OpenOlat reports "The Safe Exam Browser uses a different configuration". If "Downloadable configuration file" is switched on, they download the new file in the window "Current exam". With "Customised", the password belongs to your own configuration, and the note does not appear. You or the supervision tell the participants the password itself, for example when they leave the exam room. For a SEB-File, the supervision sees it during the exam in the assessment tool: the area "Assessment mode" shows "Exit password available" next to the exam, and the eye icon ("View password") reveals the password. [:octicons-tag-16:{ title="from Release 20.3.9 / 21.0.3 (OO-9743)" }](https://track.frentix.com/issue/OO-9743)
+**Password for quitting**: Appears if "Allow the exit of SEB" is switched on. With this password, participants quit the Safe Exam Browser. For a SEB-File, from the system or uploaded, the password overwrites the password of the file for this specific exam. The note "Overwrites the template's password. The config key is automatically recalculated." then appears below the field. Participants then need the configuration file with the new password: if their Safe Exam Browser still runs with the old file, OpenOlat reports "The Safe Exam Browser uses a different configuration". If "Downloadable configuration file" is switched on, they open OpenOlat without the Safe Exam Browser and download the new file in the window "Current exam". If the option is switched off, the supervision starts the Safe Exam Browser with the new file. With "Customised", the password belongs to your own configuration, and the note does not appear. You or the supervision tell the participants the password itself, for example when the participants leave the exam room. For a SEB-File, the supervision sees it during the exam in the assessment tool under `Course > Administration > Assessment tool`. The area "Assessment mode" shows "Exit password available" next to the exam, and the eye icon ("View password") reveals the password. For a form and with "Customised", the assessment tool does not show the password. [:octicons-tag-16:{ title="from Release 20.3.9 / 21.0.3 (OO-9743)" }](https://track.frentix.com/issue/OO-9743)
 
 Which value applies depends on the template:
 
@@ -163,7 +164,7 @@ Which value applies depends on the template:
 
 If you select another template, its values replace the values in the fields. Save your entries before you switch tabs: when switching, OpenOlat reloads the tab, and unsaved entries are lost. [:octicons-tag-16:{ title="from Release 20.3.9 / 21.0.3 (OO-9741)" }](https://track.frentix.com/issue/OO-9741)
 
-With "With manual keys", this section only shows "Information for participants". Below it, the mandatory field "Safe Exam Browser Keys" appears.
+With "With manual keys", the part "Assessment mode-specific configuration" only shows "Information for participants". Below it, the mandatory field "Safe Exam Browser Keys" appears.
 
 Under the heading "Configuration from the template", a form and "Customised" show the detailed settings of the Safe Exam Browser, below them the "Config-Key of the saved configuration". They can only be changed with "Customised". For a SEB-File, the section "Configuration from the SEB-File template" shows the settings of the file read-only instead.
 
@@ -201,7 +202,7 @@ An exam from an event also appears in the assessment management of the course an
 ---
 
 
-## Perform Exam
+## Perform exam
 
 Participants who are assigned to an exam are informed about the start of the exam at the beginning of the exam or at the beginning of the prep time: OpenOlat shows them the window "Current exam". If OpenOlat is still blocked at the end of the exam due to a follow-up time, they are also informed of this.
 
@@ -220,26 +221,26 @@ In the assessment tool, they also assess tasks and essay questions of tests dire
 
 ### How many participants are already there [:octicons-tag-16:{ title="from Release 15.2 (OO-4766)" }](https://track.frentix.com/issue/OO-4766) {: #participant_count}
 
-Before and during an exam, you want to know whether all participants are there. For this, the area "Assessment mode" of the assessment tool shows a line such as "3 of at most 20 participants are waiting for assessment start." next to the exam. In the image of the assessment tool overview above, it is directly above the button "Start exam", there with "0 of at most 1".
+Before and during an exam, you want to know whether all participants are there. For this, the area "Assessment mode" of the assessment tool shows a line such as "3 of at most 20 participants are waiting for assessment start." next to the exam. In the image of the assessment tool overview above, it is directly above the button "Start exam", there with "0 of at most 1". When the assessment tool shows the area "Assessment mode" at all is described on the page [Assessment tool - overview](Assessment_tool_overview/index.md).
 
-* The second number, after "at most", counts all persons the exam applies to: the participants you defined in the tab "Access" under "Participants". For an exam from an event, these are the participants of the event.
-* The first number counts how many of them are already in OpenOlat. As long as the exam has the status "Scheduled", i.e. before the prep time, it counts every person who is currently logged in to OpenOlat, also outside the course. From the prep time on, it counts who waits for the start in the window "Current exam" or has already opened the exam with the button "Go to exam" in this window. If the exam requires the Safe Exam Browser, only those wait who have opened OpenOlat in the Safe Exam Browser with the configuration of the exam.
+* The second number, after "at most", counts all persons the exam applies to: the participants you defined in the tab "Access" under "Participants", and with the option "Apply exam setting for coach" switched on also their coaches. For an exam from an [event](#exam_from_event), these are the participants of the event.
+* The first number counts how many of them are already in OpenOlat. As long as the exam has the status "Scheduled", it counts each of these persons who is currently logged in to OpenOlat, also outside the course. The exam has the status "Scheduled" before the prep time, and with manual start without prep time until someone clicks "Start exam". From the prep time on, it counts who waits for the start in the window "Current exam" or has already opened the exam with the button "Go to exam" in this window. If the exam requires the Safe Exam Browser, from the prep time on only those wait who have opened OpenOlat in the Safe Exam Browser with the configuration of the exam.
 
-If both numbers match, all persons the exam applies to are there. If the line counts more persons than your group has, the exam also applies to further participants of the course or of further groups, or the coaches are counted (next paragraph). Which reason applies is shown in the tab "Access" of the exam: the option under "Participants" and the option "Apply exam setting for coach". The line updates itself while the page is open.
+If both numbers match, all persons the exam applies to are there. Before the prep time, this only means that all of them are logged in to OpenOlat. If the second number is higher than the number of members of your group, the exam also applies to further participants of the course or of further groups, or the coaches are counted (next paragraph). Which reason applies is shown in the tab "Access" of the exam: the option under "Participants" and the option "Apply exam setting for coach". The line updates itself while the page is open.
 
 If the option "Apply exam setting for coach" is switched on in the tab "Access", both numbers also count the coaches, although the line says "participants". Owners are not counted. The numbers are the same for everyone who sees the line: coaches who only see the participants of their groups in the assessment tool also see all persons the exam applies to in the line.
 
-After the start, the line reads, for example, "18 of at most 20 participants are currently taking the exam." The first number still counts everyone who is there: also those who have not yet opened the exam with "Go to exam" and those who have already submitted it. So the line says who is there, not who is currently writing. How far the individual participants are with the test is shown by the course element "Test" in the assessment tool in the tab "Participants", in the column "Status", for example "Started": [View and assess tests](Course_Element_Test/Test_Results.md#assess)
+After the start, the line reads, for example, "18 of at most 20 participants are currently taking the exam." The first number still counts everyone who is there: also those who have not yet opened the exam with "Go to exam" and those who have already submitted it. So the line says who is there, not who is currently writing. How far the individual participants are with the test is shown by the assessment tool at the course element "Test" in the tab "Participants", in the column "Status", for example "Started": [View and assess tests](Course_Element_Test/Test_Results.md#assess)
 
-When the line appears depends on whether you may start the exam:
+When the line appears depends on whether you may start the exam ([Who can start and finish an exam manually](#start_stop_rights)):
 
 * You may start an exam with manual start: the line appears from the day of the exam together with the button "Start exam", after the start together with "Finish exam".
 * The exam starts automatically, or you do not have the right to start: the line appears from the prep time, without prep time from the start, and remains until the end of the follow-up time.
 
 The same line is also shown in:
 
-* the tab "Assessment mode" of the [course element "Test"](Course_Element_Test/Test_Results.md#assess), for owners and coaches
-* the info icon in the banner of the exam: persons with access to the assessment tool see this banner at the top of the course while the exam is running or in the prep or follow-up time. It shows the status and the title of the exam, the info icon is next to the title. If only one exam is active in the course, the banner also shows persons with the right to start the button "Start exam" and, after the start, "Finish exam".
+* the tab "Assessment mode" of the [course element "Test"](Course_Element_Test/Test_Results.md#assess), if you open the course element in the course itself, for owners and all coaches of the course
+* the info icon in the banner of the exam: persons with access to the assessment tool (owners, coaches and members with the right "Assessment tool") see this banner at the top of the course while the exam is running or in the prep or follow-up time. It shows the status and the title of the exam, the info icon is next to the title. If only one exam is active in the course, the banner also shows persons with the right to start the button "Start exam" and, after the start, "Finish exam".
 
 
 ### Who can start and finish an exam manually {: #start_stop_rights}
@@ -274,7 +275,7 @@ If a coach is to start the exam, leave the option "Apply exam setting for coach"
 ---
 
 
-## End Exam
+## End exam
 
 A running assessment mode ends automatically or manually, depending on the setting under "Start / End mode".
 

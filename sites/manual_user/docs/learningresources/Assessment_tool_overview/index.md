@@ -36,9 +36,9 @@ This area shows how many participants, groups and curriculum elements the course
 
 If "passed" is configured for the entire course, the area shows how many course members have passed and not passed the course. If points are activated in the course, you also see the distribution of points.
 
-![Share passed and score distribution of the participants, below members, average score and passed per group and curriculum element](../assets/Uebersicht_Bewertungswerkzeug.jpg){ class="shadow lightbox" title="Area Participants" }
+![Area Participants of the overview: how many participants and groups the course has, how many have passed, how the scores are distributed and how each group is doing](../assets/assessment_tool_overview_participants_v1_en.png){ class="shadow lightbox" title="Area Participants in the overview of the assessment tool · 2026.11.30" }
 
-### Assessment mode (Overview)
+### "Assessment mode" (Overview)
 
 If an exam in [assessment mode](../Assessment_mode.md) is planned for the course or an exam is currently running, the assessment tool shows it in this area. The area exists as long as the course has an exam that has not yet ended, and if system administrators have enabled the assessment mode in the system administration: `Administration > e-Assessment > Assessment management > Segment "Assessment management configuration"`, switch "Enable assessment mode".
 
@@ -74,7 +74,7 @@ You see this entry in the menu on the left if an assessment inspection is config
 
 Coaches add participants here and define which exam the inspection applies to and when the inspection is possible. If required, they assign an access code and send an info e-mail.
 
-![Participants with test status, inspection period, inspection duration and status Scheduled, plus the button to add a participant](../assets/Pruefungseinsicht_Baustein1.jpg){ class="shadow lightbox" title="Segment Assessment inspection of a test" }
+![The menu entry "Assessment inspections" opens the list of inspections in the course, with inspection period, duration of inspection and status Scheduled, plus the button "Add members"](../assets/assessment_tool_overview_inspection_v1_en.png){ class="shadow lightbox" title="Assessment inspection in the assessment tool · 2026.11.30" }
 
 You can find more information on the page [Assessment management: assessment inspection](../Assessment_inspection.md).
 
@@ -128,7 +128,7 @@ In the step "Assessment values" you paste the values line by line, separated by 
 
 The button is visible to all persons who open the assessment tool. Excepted are persons who open the course only in the role [Principal](../../basic_concepts/Roles/index.md#org), that is read-only, without being a member or administering the course.
 
-![First step "Kursbaustein auswählen" with the assessable course elements of the course and the link "Wählen"](../assets/Massenbewertung_wizard.png){ class="shadow lightbox" title="Bulk assessment wizard" }
+![First step "Select course element" with the assessable course elements of the course and the link "Select"](../assets/assessment_tool_overview_bulk_assessment_wizard_v1_en.png){ class="shadow lightbox" title="Bulk assessment wizard · 2026.11.30" }
 
 The guide ["How and where can I do a bulk assessment?"](../../../manual_how-to/bulk_assessment/bulk_assessment.md) describes the bulk assessment step by step.
 
