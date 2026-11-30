@@ -12,7 +12,9 @@ Das Bild zeigt das Menü in der Rolle Teilnehmer:in mit allen Einträgen, die Te
 
 "Mein Kurs" erscheint automatisch, sobald mindestens einer seiner Einträge verfügbar ist, und verschwindet wieder, wenn keiner mehr verfügbar ist.
 
-Welche Einträge das Menü zeigt, hängt von den Einstellungen des Kurses und zum Teil von Ihrer Rolle im Kurs ab: "Leistungsnachweis", "To-dos", "Meine Badges" und "Kurs verlassen" erhalten Teilnehmer:innen, "Vergebene Badges" erhalten die Rollen, die im Kurs Badges vergeben, siehe [Vergebene Badges](#issued_badges). Diese Einträge zeigt das Menü immer für die Rolle, in der Sie den Kurs gerade geöffnet haben. "Notizen", "Bookmark", "Einwilligung" und Ihre Gruppen hängen nicht von der Rolle ab. Haben Sie im Kurs mehrere Rollen, wechseln Sie die Rolle in der Toolbar unter ["Rolle"](../basic_concepts/Roles/index.de.md#role_switch).
+Welche Einträge das Menü zeigt, hängt von den Einstellungen des Kurses und zum Teil von Ihrer Rolle im Kurs ab: "Leistungsnachweis", "To-dos", "Meine Badges" und "Kurs verlassen" erhalten Teilnehmer:innen, "Vergebene Badges" erhalten Besitzer:innen, Administrator:innen, Lernressourcenverwalter:innen und Betreuer:innen, die Badges vergeben dürfen, siehe [Vergebene Badges](#issued_badges). Diese Einträge zeigt das Menü immer für die Rolle, in der Sie den Kurs gerade geöffnet haben. "Notizen", "Bookmark", "Einwilligung" und Ihre Gruppen hängen nicht von der Rolle ab. Haben Sie im Kurs mehrere Rollen, wechseln Sie die Rolle in der Toolbar unter ["Rolle"](../basic_concepts/Roles/index.de.md#role_switch).
+
+Läuft im Kurs ein [Prüfungsmodus](Assessment_mode.de.md), bleiben im Menü nur "Bookmark", "Einwilligung" und Ihre Gruppen. Die Gruppen lassen sich während der Prüfung nicht öffnen.
 
 [Zum Seitenanfang ^](#my_course)
 
@@ -163,7 +165,7 @@ Austreten können nur Teilnehmende, nicht Betreuer:innen oder Besitzer:innen. Di
 
 - Die aktive Rolle ist "Teilnehmer:in". Haben Sie im Kurs mehrere Rollen, wählen Sie diese Rolle in der Toolbar unter ["Rolle"](../basic_concepts/Roles/index.de.md#role_switch).
 - Der Kurs hat den Verwendungszweck "Eigenständig" (siehe [Kurseinstellungen - Tab Freigabe](Course_Settings_Share/index.de.md#section_usage)). Verwaltet stattdessen der Course Planner den Kurs (Verwendungszweck "Verwendung im Course Planner"), steht "Kurs verlassen" nicht zur Verfügung.
-- Unter [Kurseinstellungen - Tab Freigabe > "Teilnehmer:innen können austreten"](Course_Settings_Share/index.de.md#section_share_leave) ist eine andere Option als "Nie" gewählt.
+- Unter ["Teilnehmer:innen können austreten"](Course_Settings_Share/index.de.md#section_share_leave) ist "Jederzeit" oder "Nach Kursenddatum oder Status "Beendet"" gewählt, nicht "Nie": `Kurs > Administration > Einstellungen > Tab "Freigabe"`.
 - Im Kurs läuft gerade kein [Prüfungsmodus](Assessment_mode.de.md).
 
 Ist die Option "Nach Kursenddatum oder Status "Beendet"" gewählt, erscheint "Kurs verlassen" schon, ist aber ausgegraut, bis der Durchführungszeitraum abgelaufen ist oder der Kurs den Status "Beendet" hat.
@@ -172,7 +174,7 @@ Sind Sie über eine gebuchte Durchführung im Course Planner im Kurs, stornieren
 
 **Zusätzliche Bedingungen bei einer Gruppenmitgliedschaft**
 
-Sind Sie über eine Gruppe im Kurs, entscheidet zusätzlich die Gruppe darüber, ob "Kurs verlassen" erscheint. Alle drei folgenden Bedingungen müssen erfüllt sein:
+Sind Sie über eine Gruppe im Kurs, entscheidet zusätzlich die Gruppe darüber, ob "Kurs verlassen" erscheint. Alle folgenden Bedingungen müssen erfüllt sein:
 
 - In der Gruppe ist unter `Gruppe > Administration > Tab "Mitglieder"` die Option "Teilnehmer:innen können Gruppe verlassen" angekreuzt.
 - Die Gruppe ist nur mit diesem einen Kurs verbunden. Eine Gruppe, die mehrere Kurse bedient, lässt sich nicht über einen einzelnen Kurs verlassen.
@@ -195,7 +197,8 @@ Der Dialog nennt unter "Kurs" den betroffenen Kurs. Um den Austritt abzuschliess
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
-[Rollen >](../basic_concepts/Roles/index.de.md)<br>
+[Rollen und Rechte: Welche Rollen gibt es? >](../basic_concepts/Roles/index.de.md)<br>
+[Prüfungsverwaltung: Prüfungsmodus >](Assessment_mode.de.md)<br>
 [Kurseinstellungen - Tab Bewertung >](Course_Settings_Assessment/index.de.md)<br>
 [Coaching - Übersicht >](../area_modules/Coaching/index.de.md)<br>
 [Persönliche Erfolge/Leistungen: Leistungsnachweise >](../personal_menu/Evidence_of_Achievements.de.md)<br>
@@ -207,9 +210,8 @@ Der Dialog nennt unter "Kurs" den betroffenen Kurs. Um den Austritt abzuschliess
 [Badges >](OpenBadges.de.md)<br>
 [Persönliche Werkzeuge: Notizen >](../personal_menu/Notes.de.md)<br>
 [Nutzungsbedingungen >](../basic_concepts/Terms_Of_Use.de.md)<br>
-[Kurseinstellungen - Tab Freigabe >](Course_Settings_Share/index.de.md)<br>
-[Prüfungsverwaltung: Prüfungsmodus >](Assessment_mode.de.md)<br>
 [Allgemeine Funktionen: Infoseite >](General_Functions_Infopage.de.md)<br>
+[Kurseinstellungen - Tab Freigabe >](Course_Settings_Share/index.de.md)<br>
 [Kursbaustein "Einschreibung" >](Course_Element_Enrolment.de.md)
 
 **Weiterführend**<br>

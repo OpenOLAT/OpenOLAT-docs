@@ -20,7 +20,7 @@ Available since | Release 10.0 (2014)
 If the checkbox "Toolbar visible for participants" is switched on in the "Toolbar" tab, you select the tools below it and click "Save":<br>
 `Course > Administration > Settings > Tab "Toolbar"`
 
-The tab can be edited by owners of the course, learning resource managers, administrators and persons with the "Course editor" right.
+Owners of the course, learning resource managers, administrators and persons with the "Course editor" right edit the tab.
 
 ![Toolbar visible for participants switched on, below it the tools each with a checkbox On, below Course calendar the checkbox Coaches can edit the calendar](assets/course_settings_toolbar1_v3_en.png){ class="shadow lightbox" title="Toolbar tab of the course settings · 2026.11.10" }
 
@@ -44,7 +44,7 @@ Especially in linear [learning path courses](Learning_path_course/index.md), the
 
 If your participants work with other web applications alongside the course, such as a timetable or a school portal, you place the links to them as external course tools directly in the course toolbar. External course tools lead, for example, to an absence management system, a school information page, a partner portal, a room booking tool or an external mail or calendar system. Four external course tools are available per course.
 
-They are set up under `Course > Administration > Settings > Tab "Toolbar"`. The rows "External course tool 1" to "External course tool 4" are located below the toolbar tools. They only appear if the checkbox "On" is activated for "Toolbar visible for participants". If you activate the checkbox "On" for a tool, the fields "Name", "URL", "Icon" and "Visible to" appear below it.
+You set them up under `Course > Administration > Settings > Tab "Toolbar"`. The rows "External course tool 1" to "External course tool 4" are located below the toolbar tools. These rows only appear if the checkbox "On" is activated for "Toolbar visible for participants", also for a tool that only coaches are to see. If you activate the checkbox "On" for a tool, the fields "Name", "URL", "Icon" and "Visible to" appear below it.
 
 ![Toolbar tab and the rows External course tool 1 to 4 highlighted, course tool 1 switched on with Name, URL, Icon and Visible to filled in](assets/course_settings_toolbar_external_tools_entry_v2_en.png){ class="shadow lightbox" title="External course tools in the Toolbar tab of the course settings · 2026.10.29" }
 
@@ -64,11 +64,11 @@ In the toolbar, the roles selected under "Visible to" see the tool with its name
 
 **Course copy / import**
 
-- The configuration of all four external course tools is included when a course is copied.
-- On course import, all four tools are switched off. Name, URL and icon are not taken over and must be entered again in the imported course.
+- When a course is copied, OpenOlat takes over the configuration of all four external course tools.
+- On course import, all four tools are switched off. OpenOlat does not take over name, URL and icon; you enter them again in the imported course.
 
 !!! info "Important"
-    External course tools always open in a new browser window. No user data (name, e-mail etc.) is passed to the target system. If OpenOlat and the target system share the same identity provider, single sign-on works automatically.
+    External course tools always open in a new browser window. OpenOlat passes no user data (name, e-mail etc.) to the target system. If OpenOlat and the target system share the same identity provider, single sign-on works automatically.
 
 [To the top of the page ^](#tab_toolbar)
 
@@ -127,12 +127,12 @@ Anyone who wants to know what a course is about opens the description of the cou
 The tool "Learning path" appears in learning path courses.
 
 **Access by participants**<br>
-The learning path icon in the toolbar gives learners an overview of their progress in all course elements. Depending on the columns selected, additional information such as the type of execution and dates can also be displayed. This way learners keep track of their activities in the course.
+With the tool "Learning path", participants see their progress in all course elements. Depending on the columns selected, the overview also shows details such as the type of execution and dates. This way participants keep track of their activities in the course.
 
 ![My learning path with all course elements of the course: per element the progress, the status, the execution and the date done, so learners see at a glance what is still open](assets/toolbar_learning_path_table_v1_en.png){ class="shadow lightbox" title="Learning path from the participant's view · 2026.11.10" }
 
 **Access by course owners and coaches**<br>
-Course owners and coaches can use the "Learning path" link to first get an overview of all participants and then, in the next step, select a person to display their learning progress.<br>
+With the tool "Learning path", course owners and coaches first see an overview of all participants. If they select a person, they see that person's learning progress.<br>
 [More >](Learning_path_course/index.md)
 
 ---
@@ -152,14 +152,14 @@ You create a new event by clicking on the desired date. Then you set the subject
 
 Via "Edit" you reach further tabs of the event and link it to course elements of the course or to external websites. If you want to delete all events of a course calendar, click on the gear icon in the calendar area and select "Reset calendar".
 
-The course members automatically also see the course calendar in their personal OpenOlat calendar. The same applies to group calendars. For group calendars, you define in the group administration which write and read permissions the members receive.
+The course members automatically also see the course calendar in their personal OpenOlat calendar. The same applies to group calendars. Who may enter events in a group calendar, you define in the group under "Calendar write permission": `Group > Administration > Tab "Tools"`.
 
-In the calendar of the toolbar, owners of the course create and edit events. Coaches edit events if the option "Coaches can edit the calendar" is switched on in the "Toolbar" tab, see [Activate tools in toolbar](#activate_tools). This way the coaches who plan the events enter them themselves, without you inserting a course element "Calendar" for this. Participants read the events. The option also applies to the events of the course calendar in the [course element "Video live stream"](../learningresources/Course_Element_Video_Livestream.md#events). [:octicons-tag-16:{ title="from Release 21.2 (OO-9968)" }](https://track.frentix.com/issue/OO-9968)
+In the calendar of the toolbar, owners of the course create and edit events. Coaches add, change and delete events if the option "Coaches can edit the calendar" is switched on in the "Toolbar" tab, see [Activate tools in toolbar](#activate_tools). This way the coaches who plan the events enter them themselves, without you inserting a course element "Calendar" for this. Participants read the events. The option also applies to the events of the course calendar in the [course element "Video live stream"](../learningresources/Course_Element_Video_Livestream.md#events). [:octicons-tag-16:{ title="from Release 21.2 (OO-9968)" }](https://track.frentix.com/issue/OO-9968)
 
 In the course element "Calendar" you set the rights separately: in the course editor, in the tab "Calendar configuration", you define under "Edit events" whether coaches and participants may also edit events there. This is the way for a course without a toolbar.<br>
 [More >](../learningresources/Course_Element_Calendar.md)
 
-The checkbox "Course calendar" and with it the option for coaches appear if system administrators have switched on the calendar and the checkbox "Enable course tool" in the [Core functions](../../manual_admin/administration/Core_functions/index.md#calendar_administration). If an external system manages the calendar of the course, the option cannot be changed. When a course is copied or imported, OpenOlat takes over the setting.
+The checkbox "Course calendar" in the "Toolbar" tab and with it the option for coaches appear if system administrators have switched on the calendar and the checkbox "Enable course tool" in the [Core functions](../../manual_admin/administration/Core_functions/index.md#calendar_administration). If an external system manages the calendar of the course, the option cannot be changed. When a course is copied or imported, OpenOlat takes over the option for coaches.
 
 ---
 
@@ -233,8 +233,8 @@ In addition to the "Forum" course element, you can show a central forum for the 
 
 ![Tool Documents with the folder icon highlighted in the toolbar, to its right Course search](assets/toolbar_documents_v2_en.png){ class="shadow lightbox" title="Toolbar of a course · 2026.10.27" }
 
-With the tool "Documents", you make important course documents available for download in one central location. Learners can download the documents, receive notifications when new documents are available (subscribe), and send the files by e-mail if necessary. However, the configuration options are not as extensive as those of the "Folder" course element.<br>
-[More >](../learningresources/Storage_folder.md)
+With the tool "Documents", you make important course documents available for download in one central location. Participants download the documents, get notified about new documents with a subscription and send the files by e-mail if needed. However, the configuration options are not as extensive as those of the "Folder" course element.<br>
+[More about the storage folder >](../learningresources/Storage_folder.md)
 
 ---
 
@@ -242,7 +242,7 @@ With the tool "Documents", you make important course documents available for dow
 
 ![Tool Events with the book icon highlighted in the toolbar, to its left Info page and Learning path, to its right Course search](assets/toolbar_events_v2_en.png){ class="shadow lightbox" title="Toolbar of a course · 2026.10.27" }
 
-If the appointment and absence management is enabled, the course members open the events and absences of the course here.<br>
+If the "Event & absence management" is switched on in the course, the course members open the events and absences of the course here. You switch it on under `Course > Administration > Settings > Tab "Execution"`.<br>
 [More >](../learningresources/Toolbar_Events.md)
 
 ---
@@ -251,7 +251,7 @@ If the appointment and absence management is enabled, the course members open th
 
 ![Tool Glossary with the mortarboard icon and a selection arrow highlighted in the toolbar, to its left Documents, to its right Course search](assets/toolbar_glossary_v2_en.png){ class="shadow lightbox" title="Toolbar of a course, participant view · 2026.10.27" }
 
-If a glossary is linked to the course, the course members also open it from the toolbar. A glossary explains the terms of a course, a subject or an event. OpenOlat sorts the terms alphabetically, and a click on an initial letter takes you to the matching terms.<br>
+If a glossary is linked to the course, the course members also open it from the toolbar. You first integrate the glossary in the tab "Options", then you switch it on in the tab "Toolbar": `Course > Administration > Settings > Tab "Options"`. A glossary explains the terms of a course, a subject or an event. OpenOlat sorts the terms alphabetically, and a click on an initial letter takes you to the matching terms.<br>
 [More >](Glossary/index.md)
 
 ---
@@ -260,7 +260,7 @@ If a glossary is linked to the course, the course members also open it from the 
 
 ![Tool Course chat with the single speech bubble icon highlighted in the toolbar, to its left Documents, to its right Course search](assets/toolbar_course_chat_v2_en.png){ class="shadow lightbox" title="Toolbar of a course, participant view · 2026.10.27" }
 
-The chat enables synchronous exchange between the course members.<br>
+In the course chat, the course members exchange messages in real time.<br>
 [More >](../basic_concepts/Chat.md)
 
 ---
@@ -289,7 +289,7 @@ Under "Role" you see in which role you are currently using the course, and you c
 
 ![Open menu My course with Evidence of achievement, To-dos, Notes, Bookmark and, set off from them, Leave course](assets/toolbar_my_course_v2_en.png){ class="shadow lightbox" title="Menu My course in the toolbar, participant view · 2026.10.27" }
 
-The "My course" drop-down menu in the toolbar provides access to personalized components of the course.<br>
+In the menu "My course" on the right of the toolbar, course members find everything that concerns their own data in the course, for example evidence of achievement, to-dos and notes.<br>
 [More >](../learningresources/Toolbar_My_Course.md)
 
 ---
@@ -298,7 +298,7 @@ The "My course" drop-down menu in the toolbar provides access to personalized co
 
 ![Progress indicator as a pie chart at 88 percent highlighted at the right edge of the toolbar, to its left My course](assets/toolbar_progress_v2_en.png){ class="shadow lightbox" title="Toolbar of a course, participant view · 2026.10.27" }
 
-In learning path courses, course participants see their processing status here in the form of a pie chart. For other roles, the progress indicator is not relevant and is therefore not displayed. There is no learning path in conventional courses, so no learning progress can be calculated there. You only see the progress indicator if you are a participant of the course and the course contains at least one course element with the option "Mandatory" selected under "Execution".<br>
+In learning path courses, participants see their learning progress here as a pie chart. The progress indicator appears in the role participant as soon as the course contains at least one course element with the option "Mandatory" selected under "Execution" in the tab "Learning path" of the course editor. Conventional courses have no learning path and therefore do not calculate any learning progress.<br>
 [More >](../learningresources/Creating_learning_path_courses.md#configuration-for-calculating-the-learning-progress)
 
 [To the top of the page ^](#tab_toolbar)
@@ -309,13 +309,13 @@ In learning path courses, course participants see their processing status here i
 
 ### Display by course owners [:octicons-tag-16:{ title="from Release 10.5 (OO-1967)" }](https://track.frentix.com/issue/OO-1967) {: #show_icons_by_owners}
 
-As course owner you define under `Course > Administration > Settings > Tab "Toolbar"` whether participants see a toolbar and, if so, which icons (tools) are displayed in the toolbar. The checkboxes for this are described in the section [Activate tools in toolbar](#activate_tools).
+As course owner you define under `Course > Administration > Settings > Tab "Toolbar"` whether participants see the toolbar and which icons (tools) appear in it. The checkboxes for this are described in the section [Activate tools in toolbar](#activate_tools).
 
 ![Open menu Administration with the highlighted entry Settings and the highlighted tab Toolbar: the way to the settings of the toolbar](assets/toolbar_show_icons1_v2_en.png){ class="shadow lightbox" title="Administration menu of a course · 2026.11.10" }
 
 ### Permanently displayed tool icons {: #show_icons_permanently}
 
-Some icons are not switched in the "Toolbar" tab, but are displayed in every course as soon as the toolbar is displayed. Which of them a person sees depends on their role. These include:
+Some icons you do not switch on in the "Toolbar" tab: OpenOlat shows them by itself as soon as their condition is met. Which of them a person sees depends on their role and on the course, for example "My course" only with at least one entry. These include:
 
 - [Administration](#admin)
 - [Status](#status)
@@ -340,8 +340,8 @@ The "Events" icon appears automatically in the toolbar as soon as the appointmen
 [Wiki >](Wiki.md)<br>
 [Blog: Overview >](Blog/index.md)<br>
 [Learning path course - Overview >](Learning_path_course/index.md)<br>
-[Course Administration: Overview >](Administration/index.md)<br>
 [Members management >](Members_management.md)<br>
+[Course Administration: Overview >](Administration/index.md)<br>
 [Access configuration >](Access_configuration.md)<br>
 [Toolbar: Info page >](Info_page.md)<br>
 [Course Element "Calendar" >](Course_Element_Calendar.md)<br>

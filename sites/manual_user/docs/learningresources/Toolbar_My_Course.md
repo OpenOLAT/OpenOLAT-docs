@@ -11,8 +11,9 @@ The image shows the menu in the role participant with all entries that participa
 
 "My course" appears automatically as soon as at least one of its entries is available, and disappears again when none is available any more.
 
-Which entries the menu shows depends on the settings of the course and partly on your role in the course: participants get "Evidence of achievement", "To-dos", "My badges" and "Leave course", the roles that award badges in the course get "Awarded badges", see [Awarded badges](#issued_badges). The menu always shows these entries for the role in which you have currently opened the course. "Notes", "Bookmark", "Consent" and your groups do not depend on the role. If you have several roles in the course, you switch the role in the toolbar under ["Role"](../basic_concepts/Roles/index.md#role_switch).
+Which entries the menu shows depends on the settings of the course and partly on your role in the course: participants get "Evidence of achievement", "To-dos", "My badges" and "Leave course", owners, administrators, learning resource managers and coaches who may award badges get "Awarded badges", see [Awarded badges](#issued_badges). The menu always shows these entries for the role in which you have currently opened the course. "Notes", "Bookmark", "Consent" and your groups do not depend on the role. If you have several roles in the course, you switch the role in the toolbar under ["Role"](../basic_concepts/Roles/index.md#role_switch).
 
+If an [assessment mode](Assessment_mode.md) is running in the course, the menu only keeps "Bookmark", "Consent" and your groups. The groups cannot be opened during the assessment.
 
 [To the top of the page ^](#my_course)
 
@@ -154,7 +155,7 @@ Only participants can leave, not coaches or owners. The owners of the course all
 
 - The active role is "Participant". If you have several roles in the course, select this role in the toolbar under ["Role"](../basic_concepts/Roles/index.md#role_switch).
 - The course has the usage "Standalone" (see [Course settings - Tab Share](Course_Settings_Share/index.md#section_usage)). If the Course Planner manages the course instead (usage "Use in Course Planner"), "Leave course" is not available.
-- Under [Course settings - Tab Share > "Participants can leave"](Course_Settings_Share/index.md#section_share_leave), an option other than "Never" is selected.
+- Under ["Participants can leave"](Course_Settings_Share/index.md#section_share_leave), "At any time" or "After course end date or status "Finished"" is selected, not "Never": `Course > Administration > Settings > Tab "Share"`.
 - No [assessment mode](Assessment_mode.md) is currently running in the course.
 
 If the option "After course end date or status "Finished"" is selected, "Leave course" already appears but is greyed out until the execution period has ended or the course has the status "Finished".
@@ -163,7 +164,7 @@ If you are in the course through a booked implementation in the Course Planner, 
 
 **Additional conditions for a group membership**
 
-If you are in the course through a group, the group additionally decides whether "Leave course" appears. All three of the following conditions must be met:
+If you are in the course through a group, the group additionally decides whether "Leave course" appears. All of the following conditions must be met:
 
 - In the group, the option "Participants can leave the group" is ticked under `Group > Administration > Tab "Members"`.
 - The group is linked to this one course only. A group that serves several courses cannot be left through an individual course.
@@ -171,7 +172,7 @@ If you are in the course through a group, the group additionally decides whether
 
 **Confirmation dialog**
 
-After clicking "Leave course," a confirmation dialog appears with the following warning text:
+After clicking "Leave course", a confirmation dialog appears with the following warning text:
 
 > "You are leaving this course. As a result, you will lose your course or group membership and will no longer have access to this course."
 
@@ -186,7 +187,8 @@ The dialog names the course concerned under "Course". To complete the withdrawal
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Roles >](../basic_concepts/Roles/index.md)<br>
+[Roles and Rights: Which roles are available? >](../basic_concepts/Roles/index.md)<br>
+[Assessment management: Assessment mode >](Assessment_mode.md)<br>
 [Course Settings - Tab Assessment >](Course_Settings_Assessment/index.md)<br>
 [Coaching - Overview >](../area_modules/Coaching/index.md)<br>
 [Personal achievements/successes: Evidence of Achievements >](../personal_menu/Evidence_of_Achievements.md)<br>
@@ -198,9 +200,8 @@ The dialog names the course concerned under "Course". To complete the withdrawal
 [Badges >](OpenBadges.md)<br>
 [User tools: Notes >](../personal_menu/Notes.md)<br>
 [Terms of Use >](../basic_concepts/Terms_Of_Use.md)<br>
-[Course settings - Tab Share >](Course_Settings_Share/index.md)<br>
-[Assessment management: Assessment mode >](Assessment_mode.md)<br>
 [General Functions: Info Page >](General_Functions_Infopage.md)<br>
+[Course settings - Tab Share >](Course_Settings_Share/index.md)<br>
 [Course Element "Enrolment" >](Course_Element_Enrolment.md)
 
 **Further reading**<br>

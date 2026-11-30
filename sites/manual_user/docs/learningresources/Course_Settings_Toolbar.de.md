@@ -44,7 +44,7 @@ Besonders in linear aufgebauten [Lernpfadkursen](Learning_path_course/index.de.m
 
 Arbeiten Ihre Teilnehmer:innen neben dem Kurs mit weiteren Webanwendungen, etwa einem Stundenplan oder einem Schulportal, legen Sie die Links dorthin als externe Kurstools direkt in die Toolbar des Kurses. Externe Kurstools führen zum Beispiel zu einem Absenzmanagementsystem, einer Schulinfoseite, einem Partnerportal, einem Raumbuchungstool oder einem externen Mail- oder Kalendersystem. Pro Kurs stehen vier externe Kurstools zur Verfügung.
 
-Eingerichtet werden sie unter `Kurs > Administration > Einstellungen > Tab "Toolbar"`. Die Zeilen "Externes Kurstool 1" bis "Externes Kurstool 4" stehen unter den Werkzeugen der Toolbar. Sie erscheinen nur, wenn bei "Toolbar sichtbar für Teilnehmer:innen" die Checkbox "Ein" aktiviert ist. Aktivieren Sie bei einem Tool die Checkbox "Ein", erscheinen darunter die Felder "Name", "URL", "Icon" und "Sichtbar für".
+Sie richten sie ein unter `Kurs > Administration > Einstellungen > Tab "Toolbar"`. Die Zeilen "Externes Kurstool 1" bis "Externes Kurstool 4" stehen unter den Werkzeugen der Toolbar. Diese Zeilen erscheinen nur, wenn bei "Toolbar sichtbar für Teilnehmer:innen" die Checkbox "Ein" aktiviert ist, auch für ein Tool, das nur Betreuer:innen sehen sollen. Aktivieren Sie bei einem Tool die Checkbox "Ein", erscheinen darunter die Felder "Name", "URL", "Icon" und "Sichtbar für".
 
 ![Tab Toolbar und Zeilen Externes Kurstool 1 bis 4 markiert, Kurstool 1 eingeschaltet mit ausgefülltem Name, URL, Icon und Sichtbar für](assets/course_settings_toolbar_external_tools_entry_v1_de.png){ class="shadow lightbox" title="Externe Kurstools im Tab Toolbar der Kurseinstellungen · 2026.10.02" }
 
@@ -64,11 +64,11 @@ In der Toolbar sehen die Rollen, die unter "Sichtbar für" ausgewählt sind, das
 
 **Kurs kopieren / importieren**
 
-- Die Konfiguration aller vier externen Kurstools wird beim Kopieren eines Kurses mitübernommen.
-- Beim Importieren eines Kurses sind alle vier Tools ausgeschaltet. Name, URL und Icon werden nicht übernommen und müssen im importierten Kurs neu erfasst werden.
+- Beim Kopieren eines Kurses übernimmt OpenOlat die Konfiguration aller vier externen Kurstools.
+- Beim Importieren eines Kurses sind alle vier Tools ausgeschaltet. Name, URL und Icon übernimmt OpenOlat nicht, Sie erfassen sie im importierten Kurs neu.
 
 !!! info "Wichtig"
-    Externe Kurstools öffnen immer in einem neuen Browserfenster. Es werden keine Nutzerdaten (Name, E-Mail usw.) an das Zielsystem übertragen. Teilen OpenOlat und das Zielsystem denselben Identity Provider, funktioniert Single Sign-on automatisch.
+    Externe Kurstools öffnen immer in einem neuen Browserfenster. OpenOlat überträgt keine Nutzerdaten (Name, E-Mail usw.) an das Zielsystem. Teilen OpenOlat und das Zielsystem denselben Identity Provider, funktioniert Single Sign-on automatisch.
 
 [Zum Seitenanfang ^](#tab_toolbar)
 
@@ -127,12 +127,12 @@ Wer wissen möchte, worum es in einem Kurs geht, öffnet über das Werkzeug "Inf
 Das Werkzeug "Lernpfad" erscheint in Lernpfadkursen.
 
 **Aufruf durch Teilnehmer:innen**<br>
-Über das Lernpfad-Icon in der Toolbar erhalten Lernende einen Überblick über ihren Fortschritt in allen Kursbausteinen. Je nach gewählten Spalten können ausserdem zusätzliche Informationen wie die Art der Durchführung und Termine angezeigt werden. So behalten Lernende ihre Aktivitäten im Kurs im Blick.
+Über das Werkzeug "Lernpfad" sehen Teilnehmer:innen ihren Fortschritt in allen Kursbausteinen. Je nach gewählten Spalten zeigt die Übersicht zusätzlich Angaben wie die Art der Durchführung und Termine. So behalten Teilnehmer:innen ihre Aktivitäten im Kurs im Blick.
 
 ![Mein Lernpfad mit allen Kursbausteinen des Kurses: je Baustein Fortschritt, Status, Durchführung und Datum erledigt, so sehen Lernende auf einen Blick, was noch offen ist](assets/toolbar_learning_path_table_v1_de.png){ class="shadow lightbox" title="Lernpfad aus Sicht der Teilnehmer:in · 2026.11.10" }
 
 **Aufruf durch Kursbesitzer:innen und Betreuer:innen**<br>
-Kursbesitzer:innen und Betreuer:innen erhalten über den Link "Lernpfad" zunächst eine Übersicht über alle Teilnehmenden und können dann im nächsten Schritt eine Person auswählen, um sich ihren Lernfortschritt anzeigen zu lassen.<br>
+Kursbesitzer:innen und Betreuer:innen sehen über das Werkzeug "Lernpfad" zuerst eine Übersicht aller Teilnehmenden. Wählen sie eine Person aus, sehen sie deren Lernfortschritt.<br>
 [Mehr dazu >](Learning_path_course/index.de.md)
 
 ---
@@ -152,14 +152,14 @@ Einen neuen Termin erstellen Sie mit Klick auf das gewünschte Datum. Danach leg
 
 Über "Bearbeiten" erreichen Sie weitere Tabs des Termins und verknüpfen ihn mit Kursbausteinen des Kurses oder mit externen Webseiten. Möchten Sie alle Termine eines Kurskalenders löschen, klicken Sie im Kalenderbereich auf das Zahnradsymbol und wählen "Kalender zurücksetzen".
 
-Den Kurskalender sehen die Kursmitglieder automatisch auch in ihrem persönlichen OpenOlat-Kalender. Gleiches gilt für Gruppenkalender. Bei Gruppenkalendern legen Sie in der Gruppenadministration fest, welche Schreib- und Leserechte die Mitglieder erhalten.
+Den Kurskalender sehen die Kursmitglieder automatisch auch in ihrem persönlichen OpenOlat-Kalender. Gleiches gilt für Gruppenkalender. Wer in einem Gruppenkalender Termine eintragen darf, legen Sie in der Gruppe unter "Kalender Schreibberechtigung" fest: `Gruppe > Administration > Tab "Werkzeuge"`.
 
-Im Kalender der Toolbar erstellen und bearbeiten Besitzer:innen des Kurses Termine. Betreuer:innen bearbeiten Termine, wenn im Tab "Toolbar" die Option "Betreuer:innen dürfen den Kalender bearbeiten" eingeschaltet ist, siehe [Werkzeuge in Toolbar aktivieren](#activate_tools). So tragen die Betreuer:innen, die die Termine planen, diese selbst ein, ohne dass Sie dafür einen Kursbaustein "Kalender" einfügen. Teilnehmer:innen lesen die Termine. Die Option gilt auch für die Termine des Kurskalenders im [Kursbaustein "Video Livestream"](../learningresources/Course_Element_Video_Livestream.de.md#events). [:octicons-tag-16:{ title="ab Release 21.2 (OO-9968)" }](https://track.frentix.com/issue/OO-9968)
+Im Kalender der Toolbar erstellen und bearbeiten Besitzer:innen des Kurses Termine. Betreuer:innen fügen Termine hinzu, ändern und löschen sie, wenn im Tab "Toolbar" die Option "Betreuer:innen dürfen den Kalender bearbeiten" eingeschaltet ist, siehe [Werkzeuge in Toolbar aktivieren](#activate_tools). So tragen die Betreuer:innen, die die Termine planen, diese selbst ein, ohne dass Sie dafür einen Kursbaustein "Kalender" einfügen. Teilnehmer:innen lesen die Termine. Die Option gilt auch für die Termine des Kurskalenders im [Kursbaustein "Video Livestream"](../learningresources/Course_Element_Video_Livestream.de.md#events). [:octicons-tag-16:{ title="ab Release 21.2 (OO-9968)" }](https://track.frentix.com/issue/OO-9968)
 
 Im Kursbaustein "Kalender" regeln Sie die Rechte getrennt davon: Im Kurseditor legen Sie im Tab "Kalender-Konfiguration" unter "Termine bearbeiten" fest, ob dort auch Betreuer:innen und Teilnehmende Termine bearbeiten. Das ist der Weg für einen Kurs ohne Toolbar.<br>
 [Mehr dazu >](../learningresources/Course_Element_Calendar.de.md)
 
-Die Checkbox "Kurskalender" und damit die Option für Betreuer:innen erscheinen, wenn Systemadministrator:innen in der [Core-Konfiguration](../../manual_admin/administration/Core_functions/index.de.md#calendar_administration) den Kalender und die Checkbox "Kurswerkzeug einschalten" eingeschaltet haben. Verwaltet ein externes System den Kalender des Kurses, lässt sich die Option nicht ändern. Beim Kopieren und beim Import eines Kurses übernimmt OpenOlat die Einstellung.
+Die Checkbox "Kurskalender" im Tab "Toolbar" und damit die Option für Betreuer:innen erscheinen, wenn Systemadministrator:innen in der [Core-Konfiguration](../../manual_admin/administration/Core_functions/index.de.md#calendar_administration) den Kalender und die Checkbox "Kurswerkzeug einschalten" eingeschaltet haben. Verwaltet ein externes System den Kalender des Kurses, lässt sich die Option nicht ändern. Beim Kopieren und beim Import eines Kurses übernimmt OpenOlat die Option für Betreuer:innen.
 
 ---
 
@@ -233,8 +233,8 @@ Neben dem Kursbaustein "Forum" zeigen Sie bei Bedarf ein zentrales Forum für de
 
 ![Werkzeug Dokumente mit dem Ordner-Symbol in der Toolbar markiert, rechts daneben die Kurssuche](assets/toolbar_documents_v2_de.png){ class="shadow lightbox" title="Toolbar eines Kurses · 2026.10.27" }
 
-Mit dem Werkzeug "Dokumente" stellen Sie wichtige Dokumente des Kurses zentral zum Herunterladen bereit. Die Lernenden können die Dokumente herunterladen, sich benachrichtigen lassen, wenn neue Dokumente bereitstehen (abonnieren) und bei Bedarf die Dateien per Mail versenden. Die Konfigurationsmöglichkeiten sind aber nicht so umfangreich wie beim Kursbaustein "Ordner".<br>
-[Mehr dazu >](../learningresources/Storage_folder.de.md)
+Mit dem Werkzeug "Dokumente" stellen Sie wichtige Dokumente des Kurses zentral zum Herunterladen bereit. Teilnehmer:innen laden die Dokumente herunter, lassen sich mit einem Abonnement über neue Dokumente benachrichtigen und versenden die Dateien bei Bedarf per E-Mail. Die Konfigurationsmöglichkeiten sind aber nicht so umfangreich wie beim Kursbaustein "Ordner".<br>
+[Mehr zum Ablageordner >](../learningresources/Storage_folder.de.md)
 
 ---
 
@@ -242,7 +242,7 @@ Mit dem Werkzeug "Dokumente" stellen Sie wichtige Dokumente des Kurses zentral z
 
 ![Werkzeug Termine mit dem Buch-Symbol in der Toolbar markiert, links daneben Infoseite und Lernpfad, rechts Kurssuche](assets/toolbar_events_v2_de.png){ class="shadow lightbox" title="Toolbar eines Kurses · 2026.10.27" }
 
-Ist das Termin- und Absenzenmanagement eingeschaltet, öffnen die Kursmitglieder hier die Termine und Absenzen des Kurses.<br>
+Ist im Kurs die "Termin- und Absenzenverwaltung" eingeschaltet, öffnen die Kursmitglieder hier die Termine und Absenzen des Kurses. Sie schalten sie ein unter `Kurs > Administration > Einstellungen > Tab "Durchführung"`.<br>
 [Mehr dazu >](../learningresources/Toolbar_Events.de.md)
 
 ---
@@ -251,7 +251,7 @@ Ist das Termin- und Absenzenmanagement eingeschaltet, öffnen die Kursmitglieder
 
 ![Werkzeug Glossar mit dem Doktorhut-Symbol und Auswahlpfeil in der Toolbar markiert, links daneben Dokumente, rechts Kurssuche](assets/toolbar_glossary_v2_de.png){ class="shadow lightbox" title="Toolbar eines Kurses, Sicht Teilnehmer:in · 2026.10.27" }
 
-Ist ein Glossar mit dem Kurs verbunden, öffnen die Kursmitglieder es auch über die Toolbar. Ein Glossar erklärt die Begriffe eines Kurses, eines Fachs oder einer Veranstaltung. OpenOlat sortiert die Begriffe alphabetisch, mit Klick auf einen Anfangsbuchstaben springen Sie zu den passenden Begriffen.<br>
+Ist ein Glossar mit dem Kurs verbunden, öffnen die Kursmitglieder es auch über die Toolbar. Das Glossar binden Sie zuerst im Tab "Optionen" ein, danach schalten Sie es im Tab "Toolbar" ein: `Kurs > Administration > Einstellungen > Tab "Optionen"`. Ein Glossar erklärt die Begriffe eines Kurses, eines Fachs oder einer Veranstaltung. OpenOlat sortiert die Begriffe alphabetisch, mit Klick auf einen Anfangsbuchstaben springen Sie zu den passenden Begriffen.<br>
 [Mehr dazu >](Glossary/index.de.md)
 
 ---
@@ -260,7 +260,7 @@ Ist ein Glossar mit dem Kurs verbunden, öffnen die Kursmitglieder es auch über
 
 ![Werkzeug Kurs-Chat mit dem einfachen Sprechblasen-Symbol in der Toolbar markiert, links daneben Dokumente, rechts Kurssuche](assets/toolbar_course_chat_v2_de.png){ class="shadow lightbox" title="Toolbar eines Kurses, Sicht Teilnehmer:in · 2026.10.27" }
 
-Der Chat ermöglicht den synchronen Austausch unter den Kurs-Mitgliedern.<br>
+Im Kurs-Chat tauschen sich die Kursmitglieder in Echtzeit aus.<br>
 [Mehr dazu >](../basic_concepts/Chat.de.md)
 
 ---
@@ -289,7 +289,7 @@ Unter "Rolle" sehen Sie, in welcher Rolle Sie den Kurs gerade nutzen, und wechse
 
 ![Geöffnetes Menü Mein Kurs mit Leistungsnachweis, To-dos, Notizen, Bookmark und, abgesetzt davon, Kurs verlassen](assets/toolbar_my_course_v2_de.png){ class="shadow lightbox" title="Menü Mein Kurs in der Toolbar, Sicht Teilnehmer:in · 2026.10.27" }
 
-Das Dropdown-Menü "Mein Kurs" der Toolbar bietet Zugriff auf personalisierte Bestandteile des Kurses.<br>
+Im Menü "Mein Kurs" rechts in der Toolbar finden Kursmitglieder alles, was ihre eigenen Daten im Kurs betrifft, etwa Leistungsnachweis, To-dos und Notizen.<br>
 [Mehr dazu >](../learningresources/Toolbar_My_Course.de.md)
 
 ---
@@ -298,7 +298,7 @@ Das Dropdown-Menü "Mein Kurs" der Toolbar bietet Zugriff auf personalisierte Be
 
 ![Fortschrittsanzeige als Kreisdiagramm mit 88 Prozent am rechten Rand der Toolbar markiert, links daneben Mein Kurs](assets/toolbar_progress_v2_de.png){ class="shadow lightbox" title="Toolbar eines Kurses, Sicht Teilnehmer:in · 2026.10.27" }
 
-Kursteilnehmer:innen sehen in Lernpfadkursen hier ihren Bearbeitungsstand in Form eines Kreisdiagramms. Für andere Rollen ist die Fortschrittsanzeige nicht relevant und wird deshalb nicht angezeigt. In herkömmlichen Kursen gibt es keinen Lernpfad, deshalb kann dort auch kein Lernfortschritt berechnet werden. Sie sehen die Fortschrittsanzeige nur, wenn Sie Teilnehmer:in des Kurses sind und der Kurs mindestens einen Kursbaustein enthält, bei dem unter "Durchführung" die Option "Obligatorisch" gewählt ist.<br>
+In Lernpfadkursen sehen Teilnehmer:innen hier ihren Lernfortschritt als Kreisdiagramm. Die Fortschrittsanzeige erscheint in der Rolle Teilnehmer:in, sobald der Kurs mindestens einen Kursbaustein enthält, bei dem im Kurseditor im Tab "Lernpfad" unter "Durchführung" die Option "Obligatorisch" gewählt ist. Herkömmliche Kurse haben keinen Lernpfad und berechnen deshalb keinen Lernfortschritt.<br>
 [Mehr dazu >](../learningresources/Creating_learning_path_courses.de.md#konfiguration-zur-berechnung-des-lernfortschritts)
 
 [Zum Seitenanfang ^](#tab_toolbar)
@@ -309,13 +309,13 @@ Kursteilnehmer:innen sehen in Lernpfadkursen hier ihren Bearbeitungsstand in For
 
 ### Anzeige durch Kursbesitzer:innen [:octicons-tag-16:{ title="ab Release 10.5 (OO-1967)" }](https://track.frentix.com/issue/OO-1967) {: #show_icons_by_owners}
 
-Als Kursbesitzer:in legen Sie unter `Kurs > Administration > Einstellungen > Tab "Toolbar"` fest, ob die Teilnehmer:innen eine Toolbar angezeigt bekommen und, wenn ja, welche Icons (Werkzeuge) in der Toolbar angezeigt werden. Die Checkboxen dafür beschreibt der Abschnitt [Werkzeuge in Toolbar aktivieren](#activate_tools).
+Als Kursbesitzer:in legen Sie unter `Kurs > Administration > Einstellungen > Tab "Toolbar"` fest, ob die Teilnehmer:innen die Toolbar sehen und welche Icons (Werkzeuge) darin erscheinen. Die Checkboxen dafür beschreibt der Abschnitt [Werkzeuge in Toolbar aktivieren](#activate_tools).
 
 ![Geöffnetes Menü Administration mit markiertem Eintrag Einstellungen und markiertem Tab Toolbar: der Weg zu den Einstellungen der Toolbar](assets/toolbar_show_icons1_v2_de.png){ class="shadow lightbox" title="Menü Administration eines Kurses · 2026.11.10" }
 
 ### Ständig angezeigte Tool-Icons {: #show_icons_permanently}
 
-Einige Icons werden nicht im Tab "Toolbar" geschaltet, sondern in jedem Kurs angezeigt, sobald die Toolbar angezeigt wird. Welche davon eine Person sieht, hängt von ihrer Rolle ab. Dazu gehören:
+Einige Icons schalten Sie nicht im Tab "Toolbar" ein: OpenOlat zeigt sie von sich aus, sobald ihre Voraussetzung erfüllt ist. Welche davon eine Person sieht, hängt von ihrer Rolle und vom Kurs ab, etwa "Mein Kurs" nur mit mindestens einem Eintrag. Dazu gehören:
 
 - [Administration](#admin)
 - [Status](#status)
@@ -340,8 +340,8 @@ Das Icon "Termine" erscheint automatisch in der Toolbar, sobald das Termin- und 
 [Wiki >](Wiki.de.md)<br>
 [Blog: Übersicht >](Blog/index.de.md)<br>
 [Lernpfadkurs - Überblick >](Learning_path_course/index.de.md)<br>
-[Kurs-Administration: Übersicht >](Administration/index.de.md)<br>
 [Mitgliederverwaltung >](Members_management.de.md)<br>
+[Kurs-Administration: Übersicht >](Administration/index.de.md)<br>
 [Zugangskonfiguration / Freigabe >](Access_configuration.de.md)<br>
 [Toolbar: Infoseite >](Info_page.de.md)<br>
 [Kursbaustein "Kalender" >](Course_Element_Calendar.de.md)<br>
