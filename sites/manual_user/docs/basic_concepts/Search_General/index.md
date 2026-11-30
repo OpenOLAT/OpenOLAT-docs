@@ -22,13 +22,13 @@ What a search finds depends on where you start it. Depending on the starting poi
 
 ## Full-text search [:octicons-tag-16:{ title="from Release 20.1 (OO-8767)" }](https://track.frentix.com/issue/OO-8767) {: #full_text_search}
 
-With the full-text search, you find a term anywhere in OpenOlat, including the text of documents. It searches the content of courses, groups and learning resources, for example forum posts, wiki pages and files from folders. The global search works with the full-text search: click the magnifying glass icon at the top right of the main navigation, enter a search term and confirm with the Enter key. The hits appear in the dialog "Full-text search". The full-text search covers the file formats PDF, HTML, TXT, Word, PowerPoint and Excel. It does not index personal data such as profiles or visiting cards.
+With the full-text search, you find a term anywhere in OpenOlat, including the text of documents. It searches the content of courses, groups and learning resources as well as the document pool and the library, for example forum posts, wiki pages and files from folders. You start the full-text search with the global search: click the magnifying glass icon at the top right of the main navigation, enter a search term and confirm with the Enter key. The hits appear in the dialog "Full-text search". The full-text search finds what OpenOlat has added to the search index and covers the file formats PDF, HTML, TXT, Word, PowerPoint and Excel. OpenOlat does not add personal data such as profiles, visiting cards or personal folders to the search index.
 
 The magnifying glass icon appears when the search is switched on for your OpenOlat instance, see [Global search](../Search_Global.md#activation).
 
-If a hit lies in a course, the line "in:" below its title names the course as the location. With "more details..." below a hit, you expand further information, such as author, last modification, type and description. Above the result list, the link "Without search keys" hides the text excerpts with the highlighted search terms, and the link "With search keys" shows them again.
+If a hit lies in a course, the line "in:" below its title names the course as the location. With "more details..." below a hit, you expand further information, such as author, last modification, type and description. Above the result list, the link "Without search terms" hides the text excerpts with the highlighted search terms, and the link "With search terms" shows them again. With a click on the title of a hit, you jump directly to the learning content that contains the search term.
 
-![Result list in the dialog Full-text search for the search term Handbuch, marked is a hit whose line in: names the course as the location](../assets/search_general_full_text_results_v1_en.png){ class="shadow lightbox" title="Dialog Full-text search · 2026.11.06" }
+![Result list in the dialog Full-text search for the search term Handbuch, marked is a hit whose line in: names the course as the location](../assets/search_general_full_text_results_v2_en.png){ class="shadow lightbox" title="Dialog Full-text search · 2026.11.30" }
 
 !!! info "Important"
 
@@ -42,19 +42,15 @@ To search only within one course, use the course search in the toolbar of the co
 
 ## Advanced search {: #advanced_search}
 
-If the full-text search returns too many hits, refine it with the advanced search. You open it in the dialog "Full-text search" with the link "Advanced search" below the search field.
+If the full-text search returns too many hits, refine it with the advanced search. You open it in the dialog "Full-text search" with the link "Advanced search" below the search field of the dialog.
 
-![Search field in the dialog Full-text search and directly below it the link Advanced search, both marked](../assets/search_general_advanced_search_link_v1_en.png){ class="shadow lightbox" title="Dialog Full-text search · 2026.11.06" }
+![Search field in the dialog Full-text search and directly below it the link Advanced search, both marked](../assets/search_general_advanced_search_link_v2_en.png){ class="shadow lightbox" title="Dialog Full-text search · 2026.11.30" }
 
 ![Form of the advanced search with all fields from Full-text search to Meta data, with Full-text search and Title filled in](../assets/search_general_advanced_search_form_v1_en.png){ class="shadow lightbox" title="Advanced search in the dialog Full-text search · 2026.11.06" }
 
-The advanced search offers the fields "Full-text search", "Author", "Title", "Description", "Creation date", "Last modification", "Document type", "License" and "Meta data". The field "License" appears when licenses are switched on for your OpenOlat instance. In the field "Document type", you select one or more types, for example "PDF file" or "Forum". If it shows "all", the advanced search covers all types.
+The advanced search offers the fields "Full-text search", "Author", "Title", "Description", "Creation date", "Last modification", "Document type", "License" and "Meta data". The field "License" appears when licenses are switched on in the system administration. In the field "Document type", you select one or more types, for example "PDF file" or "Forum". If it shows "all", the advanced search covers all types. In the field "Meta data", you first select which item of the [metadata](#metadata) is searched and enter the term in the input field below it. The items follow the Dublin Core standard, "DC.title" for example stands for the title. With "Search", you start the search.
 
-The search fields are linked with the Boolean AND operator. If you fill in the fields "Title" and "Author", for example, the search only finds documents that contain both terms in the respective field.
-
-Exception: The field "Full-text search" searches across all fields.
-
-From the result list, you can jump directly to the learning content with the search term found.
+The search fields are linked with the AND operator. If you fill in the fields "Title" and "Author", for example, the search only finds documents that contain both terms in the respective field. The field "Full-text search" does not search just one item, but title, description, text, author and the other items of a document at the same time.
 
 With the link "Simple search" below the form, you switch back to the single search field.
 
@@ -90,11 +86,11 @@ What happens next depends on where the search field is:
 
 ## Search syntax {: #syntax}
 
-With the following syntax, you narrow down your search query.
+With the following syntax, you narrow down your search query in the full-text search.
 
-**Individual terms**, e.g. _OpenOlat_
+**Individual terms:** With _OpenOlat_, you find all documents that contain this word.
 
-**Multiple terms** in the search field are always linked with the OR operator.
+**Multiple terms** in the search field are always linked with the OR operator. With _exam date_, you find all documents that contain at least one of the two words.
 
 **Search using wildcards:** To search for specific word fragments, use wildcards.
 
