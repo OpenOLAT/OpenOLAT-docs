@@ -40,7 +40,7 @@ Activate this option to limit the number of possible solution attempts for a tes
 
 As soon as the result "passed" is achieved, participants cannot perform the test again.
 
-#### Anonym users (guests) allowed {: #guest}
+#### Anonymous users (guests) allowed {: #guest}
 
 People without an OpenOlat account can also take the test. However, guests cannot interrupt the test. Only completed tests are counted. The results are also available in the test statistics.
 

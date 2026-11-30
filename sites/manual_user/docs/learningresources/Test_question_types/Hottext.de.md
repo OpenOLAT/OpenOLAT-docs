@@ -6,7 +6,7 @@ Im Testeditor fügen Besitzer:innen des Tests, Administrator:innen und Lernresso
 
 ![Hottext-Frage zu den Zutaten eines Rührkuchens mit sieben markierbaren Begriffen von Mehl bis Backpulver im Satz, noch keiner gewählt](../assets/test_question_types_hottext_example_v1_de.png){ class="shadow lightbox" title="Hottext aus Sicht der Teilnehmenden · 2026.11.23" }
 
-Geben Sie zuerst unter "Titel" einen kurzen Titel ein.
+Geben Sie zuerst im Tab "Hottext" unter "Titel" einen kurzen Titel ein.
 
 Schreiben Sie danach unter "Frage" den Text. Markieren Sie darin einen Auswahlbegriff und klicken Sie in der Werkzeugleiste des Editors auf das Icon "Hottext". Vor jedem Hottext erscheint im Text ein Kästchen: Kreuzen Sie es bei den korrekten Antworten an.
 
@@ -17,8 +17,8 @@ Legen Sie zum Schluss im [Tab Punkte](../Configure_test_questions.de.md#score) d
 [Multiple Choice >](Multiple_choice.de.md)<br>
 [Lückentext >](Gap_text.de.md)<br>
 [Fragenpool: Fragen erstellen >](../../area_modules/Question_Bank_Create_Questions.de.md)<br>
-[Fragetypen >](index.de.md)<br>
 [Testfragen konfigurieren >](../Configure_test_questions.de.md)<br>
+[Fragetypen >](index.de.md)<br>
 [Testeditor >](../Test_editor_QTI_2.1/index.de.md)
 
 [Zum Seitenanfang ^](#hottext)

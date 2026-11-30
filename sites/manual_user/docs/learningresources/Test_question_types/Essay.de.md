@@ -1,10 +1,10 @@
 # :o_icon_o_mi_qtiessay: Freitext* {: #essay}
 
-Mit einer Freitext-Frage lassen Sie die Teilnehmenden eine Antwort frei formulieren, etwa einen Aufsatz. Die Teilnehmenden schreiben ihre Antwort in ein Textfeld beliebiger Grösse. Freitext-Antworten korrigieren Sie nach der Abgabe von Hand, darauf weist der * im Namen des Fragetyps hin.
+Mit einer Freitext-Frage lassen Sie die Teilnehmenden eine Antwort frei formulieren, etwa einen Aufsatz. Die Teilnehmenden schreiben ihre Antwort in ein Textfeld beliebiger Grösse. Freitext-Antworten brauchen nach der Abgabe eine Korrektur von Hand, darauf weist der * im Namen des Fragetyps hin.
 
 Im Testeditor fügen Besitzer:innen des Tests, Administrator:innen und Lernressourcenverwalter:innen die Frage unter `Test > Administration > Testeditor > Elemente hinzufügen > Freitext` hinzu. Im [Fragenpool](../../area_modules/Question_Bank_Create_Questions.de.md) wählen Sie den Typ unter `Fragenpool > Meine Fragen > Frage erstellen` im Feld "Fragetyp".
 
-![Freitext-Frage nach drei Schweizer Städten und ihren Kantonen mit leerem Antwortfeld und der Anzeige 0 Wort darunter](../assets/test_question_types_essay_example_v1_de.png){ class="shadow lightbox" title="Freitext aus Sicht der Teilnehmenden · 2026.11.23" }
+![Freitext-Frage nach drei Schweizer Städten und ihren Kantonen mit leerem Antwortfeld und dem Wortzähler darunter](../assets/test_question_types_essay_example_v1_de.png){ class="shadow lightbox" title="Freitext aus Sicht der Teilnehmenden · 2026.11.23" }
 
 Geben Sie zuerst unter "Titel" einen kurzen Titel und unter "Frage" die Frage ein.
 
@@ -23,7 +23,7 @@ Im Modus "Standard" verwendet das Antwortfeld eine Schrift mit fester Zeichenbre
 
 ![Gerahmtes Antwortfeld mit den zwei per Tabulator ausgerichteten Spalten Stadt und Kanton in einer Schrift mit fester Zeichenbreite](../assets/test_question_types_essay_tab_columns_v1_de.png){ class="shadow lightbox" title="Antwortfeld einer Freitext-Frage aus Sicht der Teilnehmenden · 2026.11.23" }
 
-Die Antworten korrigieren Betreuer:innen und Besitzer:innen des Kurses im Kursbaustein Test mit dem [Korrekturwerkzeug](../Assessing_tests.de.md#correction_tool), Korrektor:innen über den [Korrektur-Workflow](../Test_correction_workflow.de.md). Wer korrigiert und wann die Teilnehmenden ihre Bewertung sehen, legen Sie im Kursbaustein Test mit der Einstellung [Korrektur](../Course_Element_Test/Test_Setup.de.md#section_correction) fest. Die höchste Punktzahl, die bei der Korrektur zu vergeben ist, legen Sie im [Tab Punkte](../Configure_test_questions.de.md#score) unter "Maximal erreichbare Punktzahl" fest.
+Wer korrigiert, legen Sie im Kursbaustein Test mit der Einstellung [Korrektur](../Course_Element_Test/Test_Setup.de.md#section_correction) fest: Betreuer:innen und Besitzer:innen des Kurses mit dem [Korrekturwerkzeug](../Assessing_tests.de.md#correction_tool), Korrektor:innen über den [Korrektur-Workflow](../Test_correction_workflow.de.md). Mit derselben Einstellung legen Sie fest, wann die Teilnehmenden ihre Bewertung sehen. Die höchste Punktzahl, die bei der Korrektur zu vergeben ist, legen Sie im [Tab Punkte](../Configure_test_questions.de.md#score) der Frage unter "Maximal erreichbare Punktzahl" fest.
 
 !!! info "Autosave"
 
@@ -44,16 +44,17 @@ Die Antworten korrigieren Betreuer:innen und Besitzer:innen des Kurses im Kursba
 
 **Auf dieser Seite erwähnt**<br>
 [Fragenpool: Fragen erstellen >](../../area_modules/Question_Bank_Create_Questions.de.md)<br>
+[Test einrichten >](../Course_Element_Test/Test_Setup.de.md)<br>
 [Tests bewerten >](../Assessing_tests.de.md)<br>
 [Test: Korrektur-Workflow >](../Test_correction_workflow.de.md)<br>
-[Test einrichten >](../Course_Element_Test/Test_Setup.de.md)<br>
-[Test: Einstellungen >](../Test_settings.de.md)<br>
-[Prüfungsverwaltung: Prüfungsmodus >](../Assessment_mode.de.md)<br>
 [Testfragen konfigurieren >](../Configure_test_questions.de.md)<br>
+[Test: Einstellungen >](../Test_settings.de.md)<br>
 [Test konfigurieren >](../Configure_tests.de.md)
 
 **Weiterführend**<br>
 [Fragetypen >](index.de.md)<br>
-[Testeditor >](../Test_editor_QTI_2.1/index.de.md)
+[Testeditor >](../Test_editor_QTI_2.1/index.de.md)<br>
+[Prüfungsverwaltung: Prüfungsmodus >](../Assessment_mode.de.md)<br>
+[Wie gebe ich Lernenden KI-Feedback auf Freitextantworten im Quiz? >](../../../manual_how-to/ai_essay/ai_essay.de.md)
 
 [Zum Seitenanfang ^](#essay)

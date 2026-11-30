@@ -6,7 +6,7 @@ In the test editor, owners of the test, administrators and learning resource man
 
 ![Hottext question on the ingredients of a pound cake with seven selectable terms from flour to baking powder in the sentence, none selected yet](../assets/test_question_types_hottext_example_v1_en.png){ class="shadow lightbox" title="Hottext as seen by participants · 2026.11.23" }
 
-First enter a short title under "Title".
+First enter a short title under "Title" in the "Hottext" tab.
 
 Then write the text under "Question". Mark a selectable term in it and click the "Hottext" icon in the toolbar of the editor. A box appears in the text in front of each hottext: tick it for the correct answers.
 
@@ -17,8 +17,8 @@ Finally, define the score in the [Score tab](../Configure_test_questions.md#scor
 [Multiple choice >](Multiple_choice.md)<br>
 [Gap FIB text >](Gap_text.md)<br>
 [Question Bank: Create Questions >](../../area_modules/Question_Bank_Create_Questions.md)<br>
-[Question types >](index.md)<br>
 [Configure test questions >](../Configure_test_questions.md)<br>
+[Question types >](index.md)<br>
 [Test editor >](../Test_editor_QTI_2.1/index.md)
 
 [To the top of the page ^](#hottext)

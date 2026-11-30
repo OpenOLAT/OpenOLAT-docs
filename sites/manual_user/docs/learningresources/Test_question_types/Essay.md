@@ -1,10 +1,10 @@
 # :o_icon_o_mi_qtiessay: Essay* {: #essay}
 
-With an essay question you let the participants formulate an answer freely, for example an essay. The participants write their answer into a text field of any size. You correct essay answers by hand after submission; the * in the name of the question type indicates this.
+With an essay question you let the participants formulate an answer freely, for example an essay. The participants write their answer into a text field of any size. Essay answers need a correction by hand after submission; the * in the name of the question type indicates this.
 
 In the test editor, owners of the test, administrators and learning resource managers add the question under `Test > Administration > Test editor > Add elements > Essay`. In the [question bank](../../area_modules/Question_Bank_Create_Questions.md) you choose the type under `Question bank > My questions > Create question` in the "Type" field.
 
-![Essay question asking for three Swiss cities and their cantons with an empty answer field and the display 0 word below](../assets/test_question_types_essay_example_v1_en.png){ class="shadow lightbox" title="Essay as seen by participants · 2026.11.23" }
+![Essay question asking for three Swiss cities and their cantons with an empty answer field and the word counter below](../assets/test_question_types_essay_example_v1_en.png){ class="shadow lightbox" title="Essay as seen by participants · 2026.11.23" }
 
 First enter a short title under "Title" and the question under "Question".
 
@@ -23,7 +23,7 @@ In the "Standard" mode, the answer field uses a font with fixed character width 
 
 ![Framed answer field with the two columns City and Canton aligned with the tab key in a font with fixed character width](../assets/test_question_types_essay_tab_columns_v1_en.png){ class="shadow lightbox" title="Answer field of an essay question as seen by participants · 2026.11.23" }
 
-Coaches and owners of the course correct the answers in the course element Test with the [correction tool](../Assessing_tests.md#correction_tool), correctors via the [correction workflow](../Test_correction_workflow.md). Who corrects and when the participants see their assessment is defined in the course element Test with the setting [Correction](../Course_Element_Test/Test_Setup.md#section_correction). You define the highest score to be awarded in the correction in the [Score tab](../Configure_test_questions.md#score) under "Max. score".
+You define who corrects in the course element Test with the setting [Correction](../Course_Element_Test/Test_Setup.md#section_correction): coaches and owners of the course with the [correction tool](../Assessing_tests.md#correction_tool), correctors via the [correction workflow](../Test_correction_workflow.md). With the same setting you define when the participants see their assessment. You define the highest score to be awarded in the correction in the [Score tab](../Configure_test_questions.md#score) of the question under "Max. score".
 
 !!! info "Autosave"
 
@@ -44,16 +44,17 @@ Coaches and owners of the course correct the answers in the course element Test 
 
 **Mentioned on this page**<br>
 [Question Bank: Create Questions >](../../area_modules/Question_Bank_Create_Questions.md)<br>
+[Set up a test >](../Course_Element_Test/Test_Setup.md)<br>
 [Assessing tests >](../Assessing_tests.md)<br>
 [Test: Correction workflow >](../Test_correction_workflow.md)<br>
-[Set up a test >](../Course_Element_Test/Test_Setup.md)<br>
-[Test: Settings >](../Test_settings.md)<br>
-[Assessment management: Assessment mode >](../Assessment_mode.md)<br>
 [Configure test questions >](../Configure_test_questions.md)<br>
+[Test: Settings >](../Test_settings.md)<br>
 [Configure tests >](../Configure_tests.md)
 
 **Further reading**<br>
 [Question types >](index.md)<br>
-[Test editor >](../Test_editor_QTI_2.1/index.md)
+[Test editor >](../Test_editor_QTI_2.1/index.md)<br>
+[Assessment management: Assessment mode >](../Assessment_mode.md)<br>
+[How do I give learners AI feedback on free-text answers in a quiz? >](../../../manual_how-to/ai_essay/ai_essay.md)
 
 [To the top of the page ^](#essay)
