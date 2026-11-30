@@ -11,16 +11,19 @@ Eine neu erstellte Lernressource hat den Publikationsstatus "Vorbereitung" und i
 Publikationsstatus | Zugriff |
 ---|---|
 Vorbereitung | Nur Besitzer:innen dieser Lernressource haben Zugriff. |
-Review | Nur Besitzer:innen dieser Lernressource haben Zugriff. Alle Vorbereitungen zu dieser Lernressource sind abgeschlossen und die Inhalte sind zur weiteren Überprüfung freigegeben. |
+Review | Nur Besitzer:innen dieser Lernressource haben Zugriff. Der Status zeigt an, dass die Vorbereitung abgeschlossen ist und die Besitzer:innen die Inhalte vor der Freigabe überprüfen. |
 Freigabe Betreuer:innen | Besitzer:innen und Betreuer:innen dieser Lernressource haben Zugriff. |
 Veröffentlicht | Alle Mitglieder der Lernressource haben Zugriff. Der Kurs steht unter "Kurse" im Tab "Aktiv". |
-Beendet | Die Zugriffsart der Mitglieder richtet sich nach der konfigurierten Einstellung des Status "Beendet": "Nur-Lese-Zugriff" oder "Kein Zugriff". |
+Beendet | Die Zugriffsart der Mitglieder richtet sich nach der Einstellung für den Status "Beendet": "Nur-Lese-Zugriff" oder "Kein Zugriff", siehe [Kurszyklus: Beenden und löschen](#course_lifecycle). |
 
 !!! info "Wichtig"
 
-    Hat ein Kurs den Status "Vorbereitung", "Review" oder "Freigabe Betreuer:innen", erscheint er unter `Kurse > In Vorbereitung`. Teilnehmende können ihn aber erst nach der Veröffentlichung öffnen, auch die Toolbar bleibt ihnen bis dahin verschlossen.
+    Hat ein Kurs den Status "Vorbereitung", "Review" oder "Freigabe Betreuer:innen", erscheint er bei seinen Teilnehmenden unter `Kurse > In Vorbereitung`. Sie können ihn aber erst nach der Veröffentlichung öffnen, auch die Toolbar bleibt ihnen bis dahin verschlossen. Den Bereich "In Vorbereitung" schaltet die System-Administration im [Modul Lernressource](../../manual_admin/administration/Modules_Learning_Resource.de.md#tab_settings) ein oder aus; voreingestellt ist er eingeschaltet.
 
-Wer eine Lernressource nutzen darf, legen Sie im Tab "Freigabe" fest. Die folgenden Abschnitte beschreiben die Optionen.
+Wer eine Lernressource nutzen darf, legen Sie im Tab "Freigabe" fest:<br>
+`Kurs > Administration > Einstellungen > Tab "Freigabe"`
+
+Die folgenden Abschnitte beschreiben die Optionen.
 
 ## Tab Freigabe
 
@@ -29,7 +32,7 @@ Wer eine Lernressource nutzen darf, legen Sie im Tab "Freigabe" fest. Die folgen
 Ob Teilnehmende einen Kurs selbst buchen oder von Ihnen eingetragen werden, entscheiden Sie unter "Zugang für Teilnehmer:innen":<br>
 `Kurs > Administration > Einstellungen > Tab "Freigabe"`
 
-![Einstellung Zugang für Teilnehmer:innen mit den Optionen Privat und Buchbare und offene Angebote, die zweite Option ist gewählt](assets/booking.de.jpg){ class="shadow lightbox" title="Tab Freigabe der Kurseinstellungen" }
+![Einstellung Zugang für Teilnehmer:innen mit den Optionen Privat und Buchbare und offene Angebote, gewählt ist Buchbare und offene Angebote](assets/access_configuration_booking_v1_de.png){ class="shadow lightbox" title="Tab Freigabe der Kurseinstellungen · 2026.11.30" }
 
 Mit "Privat" tragen Besitzer:innen oder Personen mit dem Recht zur Mitgliederverwaltung die Teilnehmenden selbst ein.
 
@@ -71,13 +74,13 @@ Inhalt exportieren | Die Autor:innen können die Lernressource herunterladen und
 
 
 
-## Angebot / Angebote erstellen {: #offer}
+## Angebot / Angebote erstellen [:octicons-tag-16:{ title="ab Release 17.0 (OO-6141)" }](https://track.frentix.com/issue/OO-6141) {: #offer}
 
-Sollen Teilnehmende einen Kurs selbst buchen, erstellen Sie dafür ein Angebot. Das ist möglich, sobald Sie unter "Zugang für Teilnehmer:innen" die Option "Buchbare und offene Angebote" gewählt haben.
+Sollen Teilnehmende einen Kurs selbst buchen, erstellen Sie dafür ein Angebot. Das ist möglich, sobald Sie unter "Zugang für Teilnehmer:innen" die Option "Buchbare und offene Angebote" gewählt haben. Den Abschnitt "Angebot" zeigt der Tab "Freigabe" nur bei Lernressourcen mit dem Verwendungszweck "Eigenständig", siehe [Kurseinstellungen - Tab Freigabe](Course_Settings_Share/index.de.md#sections_by_usage). [:octicons-tag-16:{ title="ab Release 18.2 (OO-7277)" }](https://track.frentix.com/issue/OO-7277)
 
 ![Bereich Angebot mit dem Button Angebot hinzufügen, einem Angebot Zugangscode und einem Angebot für Gäste mit dem Feld Externer Link - Gast und den Schaltflächen für Kopieren und QR-Code](assets/access_configuration_offers_v1_de.png){ class="shadow lightbox" title="Abschnitt Angebot im Tab Freigabe · 2026.11.09" }
 
-Angebote sind unabhängig vom Publikationsstatus des Kurses im Katalog sichtbar, sobald ihre Verfügbarkeit es zulässt (siehe unten, Abschnitt "Verfügbarkeit des Angebots steuern"). Angebote können ausserdem auf einzelne Organisationen oder Unterorganisationen beschränkt werden.
+Angebote sind unabhängig vom Publikationsstatus des Kurses im [Katalog](../area_modules/catalog2.0_angebote.de.md) sichtbar, sobald ihre Verfügbarkeit es zulässt (siehe unten, Abschnitt "Verfügbarkeit des Angebots steuern"). Im Angebot beschränken Sie unter "Freigegeben für" auf einzelne Organisationen oder Unterorganisationen, wer es sieht und bucht.
 
 Ein Angebot legt fest, wer den Kurs oder die Lernressource unter welchen Bedingungen buchen kann. Buchen steht dabei für belegen, einschreiben oder einkaufen.
 
@@ -85,9 +88,11 @@ Klicken Sie auf "Angebot hinzufügen" und wählen Sie die Angebotsart.
 
 !!! info "Wichtig"
 
-    Einen Zugang für OpenOlat-Gäste (Personen ohne OpenOlat-Konto) können Sie nur in herkömmlichen Kursen einrichten.
+    Einen Zugang für OpenOlat-Gäste (Personen ohne OpenOlat-Konto) können Sie nur in herkömmlichen Kursen einrichten, nicht in [Lernpfadkursen](Learning_path_course/index.de.md).
 
 ### Angebotsoptionen
+
+Im Menü "Angebot hinzufügen" stehen diese Angebotsarten zur Wahl:
 
 ![Symbol Zugangscode](assets/key.png){ class="size24" } **Zugangscode**
 
@@ -99,15 +104,15 @@ Wählen Sie diese Option, wenn keine weiteren Einschränkungen gelten. Alle Open
 
 ![Symbol PayPal Checkout](assets/cc-paypal.png){ class="size24" } **PayPal Checkout**
 
-Mit "PayPal Checkout" ist die Buchung kostenpflichtig. Sie legen einen Betrag fest, den die buchende Person mit einem PayPal-Konto oder einer Kreditkarte (Visa/Mastercard) bezahlt. Die Option erscheint nur, wenn Systemadministrator:innen sie in der System-Administration [eingerichtet](../../manual_admin/administration/Payment_PayPal.de.md) haben. Welche Rolle Sie für ein Angebot "PayPal Checkout" brauchen, steht unter [Angebotskonzepte: PayPal](../basic_concepts/Offer_Concepts.de.md#offer_payed_paypal).
+Mit "PayPal Checkout" ist die Buchung kostenpflichtig. Sie legen einen Betrag fest, den die buchende Person mit einem PayPal-Konto oder einer Kreditkarte (Visa/Mastercard) bezahlt. Die Option erscheint, sobald Systemadministrator:innen PayPal in der System-Administration [eingerichtet](../../manual_admin/administration/Payment_PayPal.de.md) haben: `Administration > Bezahlungsmodule > PayPal`. Welche Rolle Sie für ein Angebot "PayPal Checkout" brauchen, steht unter [Angebotskonzepte: PayPal](../basic_concepts/Offer_Concepts.de.md#offer_payed_paypal).
 
 ![Symbol Ohne Buchung](assets/notBooking.jpg){ class="size24" } **Ohne Buchung**
 
-Mit diesem Angebot veröffentlichen Sie einen Kurs, auf den alle OpenOlat-Benutzer:innen zugreifen können, für die das Angebot freigegeben ist, ohne dass sie in der Mitgliederverwaltung erscheinen.
+Mit diesem Angebot öffnen alle OpenOlat-Benutzer:innen, für die das Angebot freigegeben ist, den Kurs, ohne ihn zu buchen. Sie werden dabei nicht Mitglied und erscheinen deshalb nicht in der Mitgliederverwaltung.
 
 ![Symbol Gastzugang](assets/guest.jpg){ class="size24" } **Gastzugang**
 
-Ein Angebot "Gastzugang" gibt es bei Kursen nur im herkömmlichen Kurs. Es gilt nur für Gäste und lässt sich nicht auf Unterorganisationen einschränken. So geben Sie den Kurs auch Personen ganz ohne OpenOlat-Konto frei.
+Ein Angebot "Gastzugang" gibt es bei Kursen nur im herkömmlichen Kurs. Es gilt nur für Gäste und lässt sich nicht auf Unterorganisationen einschränken. So geben Sie den Kurs auch Personen ganz ohne OpenOlat-Konto frei. Eine Lernressource hat höchstens ein Angebot "Gastzugang": Sobald es besteht, bietet "Angebot hinzufügen" die Angebotsart nicht mehr an.
 
 Das Angebot für Gäste zeigt im Feld "Externer Link - Gast" den Link, den Sie an Gäste weitergeben. Mit "In Zwischenablage kopieren" übernehmen Sie ihn in eine E-Mail, mit "QR-Code anzeigen" zeigen Sie ihn als QR-Code, siehe [Links kopieren und als QR-Code weitergeben](../basic_concepts/Navigation.de.md#url_field). Wie Gäste damit in den Kurs gelangen, beschreibt [Rollen und Rechte: Gastzugang](../basic_concepts/guest_access.de.md#course_level). [:octicons-tag-16:{ title="ab Release 21.1.2 (OO-9982)" }](https://track.frentix.com/issue/OO-9982){:target="_blank"}
 
@@ -130,7 +135,7 @@ Sie können Angebote jederzeit löschen. Bereits erstellte Buchungsaufträge ble
 
 Die Verfügbarkeit stellen Sie im Angebot selbst ein. Klicken Sie auf "Angebot hinzufügen" und wählen Sie die Angebotsart, oder öffnen Sie ein bestehendes Angebot.
 
-Zuoberst steht das Feld "Interne Bezeichnung". Der Name ist nur intern sichtbar und hilft Ihnen, mehrere Angebote derselben Lernressource auseinanderzuhalten. Darunter gliedert sich das Angebot in die Abschnitte "Katalog" (Veröffentlichung, Freigabe und Verfügbarkeit) und "Mitgliedschaft" (Buchungsbeleg und automatisches Buchen).
+Zuoberst steht das Feld "Interne Bezeichnung". Der Name ist nur intern sichtbar und hilft Ihnen, mehrere Angebote derselben Lernressource auseinanderzuhalten. Darunter gliedert sich das Angebot in die Abschnitte "Katalog" (mit "Veröffentlicht in", "Freigegeben für" und "Verfügbar wenn") und "Mitgliedschaft" (mit "Buchungsbeleg", einer E-Mail an die buchende Person, und "Automatisches Buchen").
 
 Im Abschnitt "Katalog" legen Sie mit der Einstellung "Verfügbar wenn" fest, wann das Angebot buchbar ist. Zur Wahl stehen:
 
@@ -139,15 +144,22 @@ Im Abschnitt "Katalog" legen Sie mit der Einstellung "Verfügbar wenn" fest, wan
 
 Bei der benutzerdefinierten Bedingung erscheinen unter "Die Bedingungen sind erfüllt:" diese Felder:
 
-* **"Status ist":** die Status, in denen das Angebot buchbar sein soll. Bei einem Kurs stehen "Vorbereitung", "Review", "Freigabe Betreuer:innen" und "Veröffentlicht" zur Wahl, mehrere gleichzeitig sind möglich.
+* **"Status ist":** die Status, in denen das Angebot buchbar sein soll. Bei einem Kurs stehen "Vorbereitung", "Review", "Freigabe Betreuer:innen" und "Veröffentlicht" zur Wahl, mehrere gleichzeitig sind möglich. Wer vor der Veröffentlichung bucht, ist damit schon Teilnehmer:in und öffnet den Kurs, sobald er den Status "Veröffentlicht" hat.
 * **"Ab" / "Bis":** grenzen den Verfügbarkeitszeitraum zusätzlich ein. Je Grenze wählen Sie einen Modus:
     * **"Statusgesteuert":** es gilt allein der gewählte Status, ohne Datumsgrenze.
     * **"Absolutes Datum":** ein festes Datum.
-    * **"Relatives Datum":** ein Datum relativ zum Durchführungszeitraum. Über "Regel festlegen" bestimmen Sie den Abstand, zum Beispiel drei Tage vor dem Beginn des Durchführungszeitraums. Damit ein relatives Datum wirksam wird, muss der Durchführungszeitraum der Lernressource gesetzt sein.
+    * **"Relatives Datum":** ein Datum relativ zum Durchführungszeitraum. Über "Regel festlegen" bestimmen Sie den Abstand, zum Beispiel drei Tage vor dem Beginn des Durchführungszeitraums. Damit ein relatives Datum wirksam wird, muss der [Durchführungszeitraum](Course_Settings_Execution.de.md#execution_period) der Lernressource gesetzt sein.
 
 ![Verfügbar wenn auf Benutzerdefinierte Bedingung, Ab als relatives Datum drei Tage vor Beginn des Durchführungszeitraums](assets/access_configuration_offer_availability_v1_de.png){ class="shadow lightbox" title="Abschnitt Katalog eines Angebots" }
 
 So wird ein Angebot beispielsweise erst kurz vor Kursbeginn buchbar oder schliesst automatisch einige Tage vor Kursende, ohne dass Sie feste Daten pflegen müssen.
+
+Ob ein Angebot gerade buchbar ist, sehen Sie im Abschnitt "Angebot" rechts neben seinem Titel:
+
+* "Buchbar": Die Bedingungen unter "Verfügbar wenn" sind erfüllt.
+* "Geplant": Das Datum unter "Ab" ist noch nicht erreicht.
+* "Beendet": Das Datum unter "Bis" ist vorbei. Der Publikationsstatus der Lernressource ändert sich dadurch nicht.
+* "Nicht verfügbar": Die Lernressource hat keinen der Status, die das Angebot verlangt.
 
 ## Freigabeübersicht
 
@@ -155,7 +167,7 @@ Ob die Freigabe so wirkt wie gewollt, prüfen Sie am Ende des Tabs "Freigabe". D
 
 ![Anzahl Mitglieder je Rolle, die zugeordneten Gruppen und das Produkt, dazu je administrative Rolle die Zahl der Personen mit ihrem Recht](assets/course_settings_share_overview_v2_de.png){ class="shadow lightbox" title="Freigabeübersicht im Tab Freigabe" }
 
-## Kurszyklus: Beenden und löschen
+## Kurszyklus: Beenden und löschen {: #course_lifecycle}
 
 Ist ein Kurs vorbei, beenden oder löschen Sie ihn, auf Wunsch auch beides nacheinander.
 
@@ -176,19 +188,21 @@ Unter `Kurs > Administration > Löschen` bzw. über das 3-Punkte-Menü ![Symbol 
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
-[Kurseinstellungen - Tab Freigabe >](Course_Settings_Share/index.de.md)<br>
 [Modul Lernressource >](../../manual_admin/administration/Modules_Learning_Resource.de.md)<br>
+[Kurseinstellungen - Tab Freigabe >](Course_Settings_Share/index.de.md)<br>
 [Allgemeine Funktionen: Infoseite >](../learningresources/General_Functions_Infopage.de.md)<br>
+[Katalog 2.0 - Angebote >](../area_modules/catalog2.0_angebote.de.md)<br>
+[Lernpfadkurs - Überblick >](Learning_path_course/index.de.md)<br>
 [Angebotsarten >](Offer_Types.de.md)<br>
 [PayPal Konfiguration >](../../manual_admin/administration/Payment_PayPal.de.md)<br>
 [Angebotskonzepte >](../basic_concepts/Offer_Concepts.de.md)<br>
 [Navigation >](../basic_concepts/Navigation.de.md)<br>
 [Rollen und Rechte: Gastzugang >](../basic_concepts/guest_access.de.md)<br>
+[Kurseinstellungen - Tab Durchführung >](Course_Settings_Execution.de.md)<br>
 [Kurseinstellungen - Tab Optionen >](Course_Settings_Options.de.md)
 
 **Weiterführend**<br>
 [Toolbar: Mein Kurs >](../learningresources/Toolbar_My_Course.de.md)<br>
-[Katalog 2.0 - Angebote >](../area_modules/catalog2.0_angebote.de.md)<br>
 [Mitgliederverwaltung >](../learningresources/Members_management.de.md)
 
 [Zum Seitenanfang ^](#access-configuration)

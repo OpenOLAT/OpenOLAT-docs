@@ -20,15 +20,15 @@ In einem herkömmlichen Kurs können Kursbesitzer:innen die Zugangskonfiguration
 
 Folgende Kursbausteine kann ein Gast sehen bzw. teilweise bearbeiten:
 
-  * **Nur lesen**: CP-Lerninhalt, Blog, Wiki, Forum, Mitteilungen, Kalender, Einzelseite, Externe Seite, Dateidiskussion, Linkliste
+  * **Nur lesen**: CP-Lerninhalt, Blog, Wiki, Forum, Mitteilungen, Kalender, HTML-Seite, Externe Seite, Dateidiskussion, Linkliste
   * **Forum**: Kursbesitzer:innen können im Kurseditor mit der Option "Gästen das Erstellen von Beiträgen gestatten" einstellen, ob auch Gäste Forenbeiträge erstellen dürfen
   * **Podcast und Video**: anschauen
   * **Ordner**: Dateien herunterladen
   * **SCORM**: durchführen
-  * **Test**: je nach Konfiguration durchführen
+  * **Test**: durchführen, wenn im Kursbaustein Test die Option "Anonyme Benutzer:innen (Gäste) erlauben" eingeschaltet ist, siehe [Testeinstellungen](../learningresources/Test_settings.de.md#guest)
   * **Selbsttest**: durchführen
   * **BigBlueButton, OpenMeetings** und ähnliche Meetings: teilnehmen
-  * **Umfragen**: bearbeiten
+  * **Umfrage**: je nach Konfiguration ausfüllen
 
 !!! tip "Gäste bleiben anonym"
 
@@ -38,6 +38,8 @@ Wenn Sie einem Gast direkten Zugriff auf einen Kurs geben möchten, schicken Sie
 
 - im Fenster "Über diesen Kurs": `Kurs > Administration > Über diesen Kurs`
 - im Angebot für Gäste, Feld "Externer Link - Gast": `Kurs > Administration > Einstellungen > Tab "Freigabe"`
+
+Der Link öffnet den Kurs für Gäste, sobald der Kurs den Status "Veröffentlicht" hat. Zusätzlich muss in der System-Administration die Einstellung "Links für Gast" eingeschaltet sein; voreingestellt ist sie eingeschaltet, siehe [Anonyme Gäste](../../manual_admin/administration/Guest_and_invitation.de.md#guests).
 
 Mit "In Zwischenablage kopieren" übernehmen Sie den Link in eine E-Mail. Mit "QR-Code anzeigen" zeigen Sie ihn als QR-Code, etwa für Gäste an einer Veranstaltung, die den Kurs am eigenen Telefon öffnen. Wie das geht, steht unter [Links kopieren und als QR-Code weitergeben](Navigation.de.md#url_field). [:octicons-tag-16:{ title="ab Release 21.1.2 (OO-9982)" }](https://track.frentix.com/issue/OO-9982){:target="_blank"}
 
@@ -55,9 +57,9 @@ Mit "In Zwischenablage kopieren" übernehmen Sie den Link in eine E-Mail. Mit "Q
 
 **Auf dieser Seite erwähnt**<br>
 [Benutzerverwaltung >](../../manual_admin/usermanagement/index.de.md)<br>
+[Anonyme Gäste und externe Benutzer:innen >](../../manual_admin/administration/Guest_and_invitation.de.md)<br>
 [Navigation >](Navigation.de.md)<br>
 [Mitgliederverwaltung >](../learningresources/Members_management.de.md)<br>
-[Anonyme Gäste und externe Benutzer:innen >](../../manual_admin/administration/Guest_and_invitation.de.md)<br>
 [Customizing: Übersicht >](../../manual_admin/administration/Customizing.de.md)
 
 **Weiterführend**<br>

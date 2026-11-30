@@ -31,13 +31,18 @@ Der Tab Freigabe sieht nicht bei jedem Kurs gleich aus. Ausschlaggebend ist der 
 | LTI 1.3 Zugangskonfiguration | ja | nein | nein |
 | Freigabeübersicht | ja | ja | ja |
 
-Bei einem Kurs im Course Planner bleibt im Abschnitt Freigabe deshalb nur die Administrative Freigabe stehen. Mitgliedschaft, Buchung und Stornierung regeln Sie dort in der Durchführung des Course Planner. Auch die Freigabeübersicht fällt kürzer aus: Sie zählt nur die Besitzer:innen, weil der Kurs selbst keine Betreuer:innen und Teilnehmer:innen verwaltet.
+Bei einem Kurs im Course Planner bleibt im Abschnitt Freigabe deshalb nur die Administrative Freigabe stehen. Mitgliedschaft, Buchung und Stornierung regeln Sie in der Durchführung des Course Planner. Auch die Freigabeübersicht fällt kürzer aus: Sie zählt bei den Mitgliedern nur die Besitzer:innen, weil der Kurs selbst keine Betreuer:innen und Teilnehmer:innen verwaltet.
 
 ![Bei Verwendung im Course Planner bleibt im Abschnitt Freigabe nur die Administrative Freigabe, und die Freigabeübersicht zählt bei den Mitgliedern allein die Besitzer:innen](../assets/course_settings_share_cpl_v3_de.png){ class="shadow lightbox" title="Tab Freigabe eines Kurses im Course Planner · 2026.10.09" }
 
 !!! info "Wichtig"
 
-    Der Abschnitt Externe OER-Kataloge und Suchmaschinen erscheint zusätzlich nur, wenn das Modul OAI-PMH aktiviert ist, und die Administrative Freigabe nur, wenn das Modul Organisationen aktiviert ist. Den Verwendungszweck "Verwendung im Course Planner" gibt es nur, wenn das Modul Course Planner aktiviert ist. Den Abschnitt LTI 1.3 Zugangskonfiguration sehen Administrator:innen immer, Kursbesitzer:innen nur, wenn die System-Administration die LTI-Freigabe mit "Für alle Kurse aktivieren" erlaubt oder im Kurs die Option "'LTI 1.3'-Freigabe für Kursbesitzer:innen mit Autorenrecht aktivieren" eingeschaltet ist.
+    Einige Abschnitte und Einstellungen hängen zusätzlich an Modulen, die Systemadministrator:innen einschalten:
+
+    - Den Abschnitt Externe OER-Kataloge und Suchmaschinen gibt es nur, wenn das Modul OAI-PMH aktiviert ist.
+    - Die Administrative Freigabe gibt es nur, wenn das Modul Organisationen aktiviert ist.
+    - Den Verwendungszweck "Verwendung im Course Planner" gibt es nur, wenn das Modul Course Planner aktiviert ist.
+    - Den Abschnitt LTI 1.3 Zugangskonfiguration gibt es nur, wenn das Modul "LTI 1.3" eingeschaltet ist. Administrator:innen sehen den Abschnitt dann immer. Kursbesitzer:innen sehen ihn, wenn die System-Administration bei "Besitzer:in mit Autorenrecht kann Deployment hinzufügen" die Option "Für alle Kurse aktivieren" gewählt hat: `Administration > Externe Werkzeuge > LTI > Tab "Konfiguration"`. Steht dort "Muss pro Kurs aktiviert werden", schalten Administrator:innen oder Lernressourcenverwalter:innen im Kurs die Option "'LTI 1.3'-Freigabe für Kursbesitzer:innen mit Autorenrecht aktivieren" ein: `Kurs > Administration > Einstellungen > Tab "Optionen"`.
 
 Die Beschreibungen der folgenden Abschnitte gehen vom Verwendungszweck "Eigenständig" aus.
 
@@ -101,17 +106,17 @@ Bei "Buchbare und offene Angebote" buchen die Teilnehmenden den Kurs selbst, je 
 
 Mit dem Direktlink öffnen Personen den Kurs direkt, ohne ihn zu suchen. Ist die Person nicht in OpenOlat registriert oder nicht eingeloggt, erscheint zuerst der Login-Bildschirm. Ist sie noch nicht Mitglied des Kurses, zeigt der Direktlink die Infoseite des Kurses mit den buchbaren Angeboten, bei einem Angebot "Frei verfügbar" mit dem Button "Buchen".
 
-Mit "In Zwischenablage kopieren" übernehmen Sie den Direktlink in eine E-Mail oder auf eine Webseite. Mit "QR-Code anzeigen" zeigen Sie ihn als QR-Code, etwa auf einem Aushang, und mit "PNG herunterladen" speichern Sie den QR-Code als Bild. Wie das geht, steht unter [Links kopieren und als QR-Code weitergeben](../../basic_concepts/Navigation.de.md#url_field). [:octicons-tag-16:{ title="ab Release 21.1.2 (OO-9982)" }](https://track.frentix.com/issue/OO-9982){:target="_blank"}
+Mit "In Zwischenablage kopieren" übernehmen Sie den Direktlink in eine E-Mail oder auf eine Webseite. Mit "QR-Code anzeigen" zeigen Sie ihn als QR-Code, etwa auf einem Aushang, und mit "PNG herunterladen" speichern Sie den QR-Code als Bild. Mehr dazu steht unter [Links kopieren und als QR-Code weitergeben](../../basic_concepts/Navigation.de.md#url_field). [:octicons-tag-16:{ title="ab Release 21.1.2 (OO-9982)" }](https://track.frentix.com/issue/OO-9982){:target="_blank"}
 
 #### Teilnehmer:innen können austreten [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9272)" }](https://track.frentix.com/issue/OO-9272) {: #section_share_leave}
 
 **Jederzeit**: Möchten Teilnehmende ihre Mitgliedschaft im Kurs selbst beenden, können sie das jederzeit tun.<br>
 **Nach Kursenddatum oder Status "Beendet"**: Teilnehmende können erst austreten, wenn der Durchführungszeitraum abgelaufen ist oder der Kurs den Status "Beendet" hat. Ist im [Tab "Durchführung"](../Course_Settings_Execution.de.md#execution_period) kein Durchführungszeitraum festgelegt, können sie erst mit dem Status "Beendet" austreten.<br>
-**Nie**: Der Besuch des Kurses ist Pflicht und Teilnehmer:innen können deshalb nicht selbst austreten.
+**Nie**: Teilnehmer:innen können nicht selbst austreten. Diese Option passt zu einem Kurs, dessen Besuch Pflicht ist.
 
 !!! info "Wichtig"
 
-    Diese Einstellung gibt es nur bei Kursen mit dem Verwendungszweck "Eigenständig". Verwaltet stattdessen der Course Planner den Kurs (Verwendungszweck "Verwendung im Course Planner"), erscheint sie im Tab Freigabe nicht, und den Teilnehmenden steht die Funktion "Kurs verlassen" nicht zur Verfügung. Haben Teilnehmende eine Durchführung im Course Planner gebucht, stornieren sie die Buchung selbst mit der Schaltfläche "Buchung stornieren" auf der Infoseite der Durchführung, je nach Durchführung im Kasten "Mein Bildungsprodukt" oder, bei einer Durchführung vom Typ Einzelkurs (eine Durchführung mit genau einem Kurs), im Kasten "Mein Kurs", siehe [Buchung stornieren](../General_Functions_Infopage.de.md#cancel_booking). Fällt eine Stornogebühr an, heisst die Schaltfläche "Buchung kostenpflichtig stornieren", und der Bestätigungsdialog nennt den Betrag. Die Schaltfläche erscheint nur, wenn das Angebot die Stornierung erlaubt; ob nur bis zum Tag vor dem Beginn der Durchführung oder jederzeit, hängt von der Angebotsart und ihrer Einstellung ab, siehe [Stornierung](../../basic_concepts/Offer_Concepts.de.md#offer_cancellation). Sonst storniert die Verwaltung der Durchführung die Buchung, also Kursplaner:innen, Administrator:innen und Produktbesitzer:innen, siehe [Stornieren durch die Verwaltung](../../basic_concepts/Offer_Concepts.de.md#offer_cancellation_management). [:octicons-tag-16:{ title="ab Release 20.0 (OO-8397)" }](https://track.frentix.com/issue/OO-8397)
+    Diese Einstellung gibt es nur bei Kursen mit dem Verwendungszweck "Eigenständig". Verwaltet stattdessen der Course Planner den Kurs (Verwendungszweck "Verwendung im Course Planner"), erscheint sie im Tab Freigabe nicht, und den Teilnehmenden steht die Funktion "Kurs verlassen" nicht zur Verfügung. Haben Teilnehmende eine Durchführung im Course Planner gebucht, stornieren sie die Buchung selbst mit der Schaltfläche "Buchung stornieren" auf der Infoseite der Durchführung, je nach Durchführung im Kasten "Mein Bildungsprodukt" oder, bei einer Durchführung vom Typ Einzelkurs (eine Durchführung mit genau einem Kurs), im Kasten "Mein Kurs", siehe [Buchung stornieren](../General_Functions_Infopage.de.md#cancel_booking). Fällt eine Stornogebühr an, heisst die Schaltfläche "Buchung kostenpflichtig stornieren", und der Bestätigungsdialog nennt den Betrag. Die Schaltfläche erscheint nur, wenn das Angebot die Stornierung erlaubt; ob nur bis zum Tag vor dem Beginn der Durchführung oder jederzeit, hängt von der Angebotsart und ihrer Einstellung ab, siehe [Stornierung](../../basic_concepts/Offer_Concepts.de.md#offer_cancellation). Erscheint die Schaltfläche nicht, storniert die Verwaltung der Durchführung die Buchung, also Kursplaner:innen, Administrator:innen und Produktbesitzer:innen, siehe [Stornieren durch die Verwaltung](../../basic_concepts/Offer_Concepts.de.md#offer_cancellation_management). [:octicons-tag-16:{ title="ab Release 20.0 (OO-8397)" }](https://track.frentix.com/issue/OO-8397)
 
 #### Administrative Freigabe {: #section_share_admin_access}
 
@@ -122,19 +127,19 @@ Mit der Administrativen Freigabe ordnen Sie den Kurs einer oder mehreren Organis
 - **Kursplaner:innen** lesen den Inhalt und verwenden den Kurs im Course Planner.
 - **Autor:innen** dieser Organisationen sehen den Kurs ab dem Status "Review", wenn Sie ihnen unter "Autor:innen können" mindestens ein Recht geben.
 
-Zur Auswahl stehen die Organisationen, in denen Sie die Rolle Autor:in, Lernressourcenverwalter:in oder Administrator:in haben. Das Feld ist ein Pflichtfeld und erscheint nur, wenn das Modul Organisationen aktiviert ist. Die Rollen beschreibt die Seite [Rollen und Rechte](../../basic_concepts/Roles/index.de.md#org).
+Zur Auswahl stehen die Organisationen, in denen Sie die Rolle Autor:in, Lernressourcenverwalter:in oder Administrator:in haben. Das Feld "Administrative Freigabe" ist ein Pflichtfeld und erscheint nur, wenn das Modul Organisationen aktiviert ist. Die Rollen beschreibt die Seite [Rollen und Rechte](../../basic_concepts/Roles/index.de.md#org).
 
 Wie viele Personen administrativ zugreifen können, sehen Sie in der [Freigabeübersicht >](#section_share_overview)
 
 #### Autor:innen können {: #section_share_authors}
 
-Erlauben Sie hier, was andere Autor:innen mit Ihrem Kurs tun dürfen: "in Gruppen einbinden", "kopieren" und "Inhalt exportieren". Bei anderen Lernressourcen als Kursen heisst die erste Option "einbinden".
+Erlauben Sie hier, was andere Autor:innen mit Ihrem Kurs tun dürfen: "in Gruppen einbinden", "kopieren" und "Inhalt exportieren". Bei anderen Lernressourcen als Kursen heisst die erste Option "einbinden". Unter den Optionen zeigt OpenOlat, wie viele Autor:innen die Organisationen der Administrativen Freigabe haben und welches Recht sie mit Ihrer Auswahl erhalten. Ohne Häkchen steht dort zum Beispiel "29 Autor:innen (Recht: kein Zugriff)", mit "kopieren" "29 Autor:innen (Recht: Inhalt lesen, kopieren)".
 
 #### Externe OER-Kataloge und Suchmaschinen {: #section_share_oer}
 
 Damit externe OER-Kataloge und Suchmaschinen Ihren Kurs finden, setzen Sie das Häkchen "Indexieren von Metadaten zulassen": `Kurs > Administration > Einstellungen > Tab "Freigabe"`. OpenOlat gibt die Metadaten des Kurses dann über OAI-PMH an Portale und Kataloge ausserhalb von OpenOlat weiter. (OER = Open Educational Resources)
 
-Voraussetzung ist das Modul OAI-PMH, das Ihre Administration einschaltet. OpenOlat gibt den Kurs erst weiter, wenn er den Status "Veröffentlicht" hat. Verlangt Ihre Administration bestimmte Lizenzen, muss der Kurs zudem eine davon tragen. Ist der Kurs nicht veröffentlicht oder fehlt die verlangte Lizenz, nennt ein Warnhinweis unter dem Häkchen den Grund.
+Voraussetzung ist das Modul OAI-PMH, das Systemadministrator:innen in der System-Administration einschalten. OpenOlat gibt den Kurs erst weiter, wenn er den Status "Veröffentlicht" hat. Verlangen Systemadministrator:innen bestimmte Lizenzen, muss der Kurs zudem eine davon tragen. Ist der Kurs nicht veröffentlicht oder fehlt die verlangte Lizenz, nennt ein Warnhinweis unter dem Häkchen den Grund.
 
 Mehr über OER finden Sie hier:<br>
 How-To: [Kurse zur Indexierung freigeben >](../../../manual_how-to/oai_pmh/oai_pmh.de.md#wie-sehe-ich-im-autorenbereich-welche-kurselernressourcen-zur-indexierung-freigegeben-sind)<br>
@@ -175,7 +180,7 @@ Eine Buchung über ein Angebot des Kurses beenden Teilnehmende, indem sie den Ku
 
 Mehr über Angebote und den Katalog finden Sie hier:<br>
 [Katalog >](../../area_modules/catalog2.0/index.de.md)<br>
-[Angebotsarten >](../../basic_concepts/Offer_Concepts.de.md#offer_types)<br>
+[Angebotskonzepte: Die Angebotsarten >](../../basic_concepts/Offer_Concepts.de.md#offer_types)<br>
 [Angebote erstellen >](../../area_modules/catalog2.0_angebote.de.md)<br>
 [Anbieten von Durchführungen im Katalog >](../../area_modules/Course_Planner_Implementations.de.md#tab_catalog)
 
@@ -188,7 +193,7 @@ Mehr über Angebote und den Katalog finden Sie hier:<br>
 Soll ein anderes LMS Ihren OpenOlat-Kurs aufrufen, geben Sie ihn über LTI 1.3 frei. Dafür richten Sie in diesem Abschnitt ein sogenanntes Deployment ein. Es legt die Sicherheitsvorkehrungen und Berechtigungen für den Zugriff von aussen fest.
 
 Mehr über die Freigabe eines Kurses via LTI finden Sie hier:<br>
-[LTI Zugang zu einem Kurs konfigurieren >](../LTI_Share_courses.de.md)
+[LTI-Zugang zu einem Kurs konfigurieren >](../LTI_Share_courses.de.md)
 
 [Zum Seitenanfang ^](#tab_share)
 
@@ -227,7 +232,7 @@ Ist der Kurs im Course Planner einem Produkt zugeordnet, zeigt der Block "Produk
 [Katalog 2.0: Übersicht >](../../area_modules/catalog2.0/index.de.md)<br>
 [Katalog 2.0 - Angebote >](../../area_modules/catalog2.0_angebote.de.md)<br>
 [Course Planner: Durchführungen >](../../area_modules/Course_Planner_Implementations.de.md)<br>
-[Kurseinstellungen - Tab Freigabe: LTI Zugang zu einem Kurs konfigurieren >](../LTI_Share_courses.de.md)
+[Kurseinstellungen - Tab Freigabe: LTI-Zugang zu einem Kurs konfigurieren >](../LTI_Share_courses.de.md)
 
 **Weiterführend**<br>
 [Zugangskonfiguration / Freigabe >](../Access_configuration.de.md)<br>

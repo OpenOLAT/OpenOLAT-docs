@@ -8,7 +8,7 @@ Trotz seines Namens listet der Menüpunkt nicht die Angebotsarten auf, sondern d
 
 Denselben Menüpunkt zeigt auch die Administration anderer Lernressourcen, etwa der Lernressourcen "CP-Lerninhalt", "SCORM 1.2", "Video" und "Podcast". Auch diese Lernressourcen haben in ihren Einstellungen den Tab "Freigabe" mit "Zugang für Teilnehmer:innen" und dem Abschnitt "Angebot", siehe [Zugangskonfiguration / Freigabe](Access_configuration.de.md#offer).
 
-[zum Seitenanfang ^](#offer_types)
+[Zum Seitenanfang ^](#offer_types)
 
 ---
 
@@ -27,7 +27,7 @@ Nach dem Speichern von Freigabe und Angebot erscheint der Menüpunkt, sobald Sie
 Die Angebote eines Kurses erstellen Sie unter:<br>
 `Kurs > Administration > Einstellungen > Tab "Freigabe" > Abschnitt "Angebot" > Button "Angebot hinzufügen"`
 
-[zum Seitenanfang ^](#offer_types)
+[Zum Seitenanfang ^](#offer_types)
 
 ---
 
@@ -78,7 +78,7 @@ Die meisten Status setzt OpenOlat selbst, beim Buchen oder auf die Rückmeldung 
 
 Ausserhalb des Course Planners gibt es nur eine Änderung: In der Detailansicht eines Buchungsauftrags, dessen Zahlung noch läuft, steht der Button «Auf "Bezahlt" setzen». Die Detailansicht klappen Sie mit dem Plus am Anfang der Zeile auf. Diesen Button zeigen der Menüpunkt "Angebotsarten" und die Buchungsaufträge einer Gruppe. In der Mitgliederverwaltung zeigt ihn OpenOlat Besitzer:innen, Lernressourcenverwalter:innen, Administrator:innen und Personen mit dem Recht zur Mitgliederverwaltung; Principals sehen die Buchungsaufträge dort nur zum Lesen. Im Kurs gibt es laufende Zahlungen nur bei "PayPal Checkout", weil "Rechnung" Durchführungen vorbehalten ist. Die System-Administration, das Coaching und die eigenen Buchungsaufträge im persönlichen Menü zeigen die Status nur zum Lesen.
 
-[zum Seitenanfang ^](#offer_types)
+[Zum Seitenanfang ^](#offer_types)
 
 ---
 
@@ -98,4 +98,4 @@ Ausserhalb des Course Planners gibt es nur eine Änderung: In der Detailansicht 
 [Persönliche Werkzeuge: Buchungsaufträge >](../personal_menu/Bookings.de.md)<br>
 [Bezahlungsmodule: Rechnung >](../../manual_admin/administration/Payment_Invoice.de.md)
 
-[zum Seitenanfang ^](#offer_types)
+[Zum Seitenanfang ^](#offer_types)

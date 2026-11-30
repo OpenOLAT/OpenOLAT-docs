@@ -31,13 +31,18 @@ The Share tab does not look the same for every course. What matters is the usage
 | LTI 1.3 access configuration | yes | no | no |
 | Share overview | yes | yes | yes |
 
-For a course in the Course Planner, only the administrative access therefore remains in the Share section. Membership, booking and cancellation are handled in the implementation in the Course Planner. The share overview is shorter too: it counts only the owners, because the course itself manages no coaches and no participants.
+For a course in the Course Planner, only the administrative access therefore remains in the Share section. Membership, booking and cancellation are handled in the implementation in the Course Planner. The share overview is shorter too: among the members, it counts only the owners, because the course itself manages no coaches and no participants.
 
 ![With Use in Course Planner only the administrative access remains in the Share section, and the share overview counts only the owners as members](../assets/course_settings_share_cpl_v3_en.png){ class="shadow lightbox" title="Share tab of a course in the Course Planner · 2026.10.09" }
 
 !!! info "Important"
 
-    The External OER catalogues and search engines section additionally appears only if the OAI-PMH module is activated, and the administrative access only if the Organisations module is activated. The usage "Use in Course Planner" exists only if the Course Planner module is activated. Administrators always see the LTI 1.3 access configuration section. Course owners only see it if the system administration allows the LTI release with "Activate for all courses" or if the option "Activate 'LTI 1.3' release for course owners with author role" is switched on in the course.
+    Some sections and settings additionally depend on modules that system administrators switch on:
+
+    - The External OER catalogues and search engines section exists only if the OAI-PMH module is activated.
+    - The administrative access exists only if the Organisations module is activated.
+    - The usage "Use in Course Planner" exists only if the Course Planner module is activated.
+    - The LTI 1.3 access configuration section exists only if the module "LTI 1.3" is switched on. Administrators then always see the section. Course owners see it if the system administration has chosen the option "Activate for all courses" under "Owner with author role can add deployment": `Administration > External tools > LTI > Tab "Configuration"`. If "Must be activated per course" is chosen there, administrators or learning resource managers switch on the option "Activate 'LTI 1.3' release for course owners with author role" in the course: `Course > Administration > Settings > Tab "Options"`.
 
 The descriptions of the following sections assume the usage "Standalone".
 
@@ -100,17 +105,17 @@ With "Bookable and open offers", the participants book the course themselves, de
 
 With the direct link, persons open the course directly without searching for it. If the person is not registered in OpenOlat or not logged in, the login screen appears first. If the person is not yet a member of the course, the direct link shows the info page of the course with the bookable offers, for an offer "Freely available" with the button "Book".
 
-With "Copy to clipboard", you take the direct link into an e-mail or onto a web page. With "Show QR code", you show it as a QR code, for example on a notice, and with "Download PNG" you save the QR code as an image. How this works is described under [Copy links and pass them on as a QR code](../../basic_concepts/Navigation.md#url_field). [:octicons-tag-16:{ title="from Release 21.1.2 (OO-9982)" }](https://track.frentix.com/issue/OO-9982){:target="_blank"}
+With "Copy to clipboard", you take the direct link into an e-mail or onto a web page. With "Show QR code", you show it as a QR code, for example on a notice, and with "Download PNG" you save the QR code as an image. More on this is described under [Copy links and pass them on as a QR code](../../basic_concepts/Navigation.md#url_field). [:octicons-tag-16:{ title="from Release 21.1.2 (OO-9982)" }](https://track.frentix.com/issue/OO-9982){:target="_blank"}
 
 #### Participants can leave [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9272)" }](https://track.frentix.com/issue/OO-9272) {: #section_share_leave}
 
 **At any time**: If participants wish to terminate their membership in the course themselves, they can do so at any time.<br>
 **After course end date or status "Finished"**: Participants can only leave once the execution period has ended or the course has the status "Finished". If no execution period is set in the ["Execution" tab](../Course_Settings_Execution.md#execution_period), they can only leave with the status "Finished".<br>
-**Never**: Attendance at the course is compulsory, so participants cannot withdraw themselves.
+**Never**: Participants cannot leave by themselves. This option suits a course whose attendance is compulsory.
 
 !!! info "Important"
 
-    This setting exists only for courses with the usage "Standalone". If the Course Planner manages the course instead (usage "Use in Course Planner"), it does not appear in the Share tab, and the "Leave course" function is not available to the participants. If participants have booked an implementation in the Course Planner, they cancel the booking themselves with the button "Cancel booking" on the info page of the implementation, depending on the implementation in the box "My educational product" or, for an implementation of type Single course (an implementation with exactly one course), in the box "My course", see [Cancel booking](../General_Functions_Infopage.md#cancel_booking). If a cancellation fee applies, the button is called "Cancel booking for a fee", and the confirmation dialog states the amount. The button appears only if the offer allows cancellation; whether only until the day before the start of the implementation or at any time depends on the offer type and its setting, see [Cancellation](../../basic_concepts/Offer_Concepts.md#offer_cancellation). Otherwise, the administration of the implementation cancels the booking, that is course planners, administrators and product owners, see [Cancellation by the administration](../../basic_concepts/Offer_Concepts.md#offer_cancellation_management). [:octicons-tag-16:{ title="from Release 20.0 (OO-8397)" }](https://track.frentix.com/issue/OO-8397)
+    This setting exists only for courses with the usage "Standalone". If the Course Planner manages the course instead (usage "Use in Course Planner"), it does not appear in the Share tab, and the "Leave course" function is not available to the participants. If participants have booked an implementation in the Course Planner, they cancel the booking themselves with the button "Cancel booking" on the info page of the implementation, depending on the implementation in the box "My educational product" or, for an implementation of type Single course (an implementation with exactly one course), in the box "My course", see [Cancel booking](../General_Functions_Infopage.md#cancel_booking). If a cancellation fee applies, the button is called "Cancel booking for a fee", and the confirmation dialog states the amount. The button appears only if the offer allows cancellation; whether only until the day before the start of the implementation or at any time depends on the offer type and its setting, see [Cancellation](../../basic_concepts/Offer_Concepts.md#offer_cancellation). If the button does not appear, the administration of the implementation cancels the booking, that is course planners, administrators and product owners, see [Cancellation by the administration](../../basic_concepts/Offer_Concepts.md#offer_cancellation_management). [:octicons-tag-16:{ title="from Release 20.0 (OO-8397)" }](https://track.frentix.com/issue/OO-8397)
 
 #### Administrative access {: #section_share_admin_access}
 
@@ -121,19 +126,19 @@ With the administrative access, you assign the course to one or more organisatio
 - **Course planners** read the content and use the course in the Course Planner.
 - **Authors** of these organisations see the course from the status "Review" if you grant them at least one right under "Authors can".
 
-You can select the organisations in which you have the role author, learning resource manager or administrator. The field is mandatory and only appears if the Organisations module is activated. The roles are described on the page [Roles and Rights](../../basic_concepts/Roles/index.md#org).
+You can select the organisations in which you have the role author, learning resource manager or administrator. The field "Administrative access" is mandatory and only appears if the Organisations module is activated. The roles are described on the page [Roles and Rights](../../basic_concepts/Roles/index.md#org).
 
 You can see how many people have administrative access in the [share overview >](#section_share_overview)
 
 #### Authors can {: #section_share_authors}
 
-Allow here what other authors may do with your course: "embed in groups", "copy" and "export content". For learning resources other than courses, the first option is called "embed".
+Allow here what other authors may do with your course: "embed in groups", "copy" and "export content". For learning resources other than courses, the first option is called "embed". Below the options, OpenOlat shows how many authors the organisations of the administrative access have and which right they receive with your selection. Without a checkbox selected it shows, for example, "29 authors (Right: no access)", with "copy" "29 authors (Right: read content, copy)".
 
 #### External OER catalogues and search engines {: #section_share_oer}
 
 To let external OER catalogues and search engines find your course, select the checkbox "Allow indexing of metadata": `Course > Administration > Settings > Tab "Share"`. OpenOlat then passes the metadata of the course on to portals and catalogues outside OpenOlat via OAI-PMH. (OER = Open Educational Resources)
 
-This requires the OAI-PMH module, which your administration switches on. OpenOlat only passes the course on once it has the status "Published". If your administration requires specific licences, the course must also carry one of them. If the course is not published or lacks the required licence, a warning below the checkbox names the reason.
+This requires the OAI-PMH module, which system administrators switch on in the system administration. OpenOlat only passes the course on once it has the status "Published". If system administrators require specific licences, the course must also carry one of them. If the course is not published or lacks the required licence, a warning below the checkbox names the reason.
 
 Find out more about OER here:<br>
 How-to: [Release courses for indexing >](../../../manual_how-to/oai_pmh/oai_pmh.md#how-do-i-see-in-the-authoring-area-which-courseslearning-resources-are-enabled-for-indexing)<br>
@@ -163,7 +168,7 @@ If your OpenOlat instance still works with the older catalog 1.0, the overview l
 **Add, edit and delete offers**<br>
 You create a new offer with the button "Add offer". It opens the "Add offer" dialog, in which you choose the offer type, for example "Freely available" or "Access code". With the arrow next to the button, you choose the offer type directly from a list, without this dialog. In both cases, the dialog of the chosen offer type opens next, in which you configure the offer. If the course has no offer yet, "No offer created yet" appears below the button, and below it the offer types are also available as separate buttons. A click on one of them opens the dialog of that offer type right away.
 
-Below the button, each offer stands in a box of its own. Its title names the offer type and, if assigned in the dialog, the "Internal label". The box lists the catalog under "Published in", the organisations under "Released for" and, under "Available if", in which status of the course and, if defined, in which period the offer applies. At the top right of the box is the status of the offer itself, not that of the course, for example "Bookable", "Pending" or "Finished". With the buttons "Edit offer" and "Delete offer" at the bottom of the box, you change or remove the offer.
+Below the button, each offer stands in a box of its own. Its title names the offer type and, if assigned in the dialog, the "Internal label". The box lists the catalog under "Published in", the organisations under "Released for" and, under "Available if", in which status of the course and, if defined, in which period the offer applies. At the top right of the box is the status of the offer itself, not that of the course, for example "Bookable", "Planned" or "Finished". With the buttons "Edit offer" and "Delete offer" at the bottom of the box, you change or remove the offer.
 
 ![Overview with External catalog Not available and Internal catalog Bookable, below it the Add offer button above the offer Freely available](../assets/course_settings_share_offer_bookable_v1_en.png){ class="shadow lightbox" title="Offer section of a bookable course in the Share tab · 2026.11.12" }
 
@@ -174,7 +179,7 @@ Participants end a booking via an offer of the course by leaving the course. Whe
 
 You can find more information about offers and the catalog here:<br>
 [Catalog >](../../area_modules/catalog2.0/index.md)<br>
-[Offer types >](../../basic_concepts/Offer_Concepts.md#offer_types)<br>
+[Offer concepts: Offer types >](../../basic_concepts/Offer_Concepts.md#offer_types)<br>
 [Create offers >](../../area_modules/catalog2.0_angebote.md)<br>
 [Offering implementations in the catalog >](../../area_modules/Course_Planner_Implementations.md#tab_catalog)
 
@@ -187,7 +192,7 @@ You can find more information about offers and the catalog here:<br>
 If another LMS is to call up your OpenOlat course, you release it via LTI 1.3. For this, you set up a so-called deployment in this section. It defines the security measures and permissions for the external access.
 
 You can find more information about sharing a course via LTI here:<br>
-[Configuring LTI access to a course >](../LTI_Share_courses.md)
+[Configure LTI access to a course >](../LTI_Share_courses.md)
 
 [To the top of the page ^](#tab_share)
 

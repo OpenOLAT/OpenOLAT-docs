@@ -11,16 +11,19 @@ A newly created learning resource has the publication status "Preparation" and i
 Publication status | Access |
 ---|---|
 Preparation | Only owners of this learning resource have access. |
-Review | Only owners of this learning resource have access. All preparations for this learning resource are completed and the contents are released for further review. |
+Review | Only owners of this learning resource have access. The status indicates that the preparation is completed and the owners review the contents before release. |
 Access for coach | Owners and coaches of this learning resource have access. |
 Published | All members of the learning resource have access. The course is listed under "Courses" in the tab "Active". |
-Finished | The type of access for members depends on the configured setting of the status "Finished": "Read-only" or "No access". |
+Finished | The type of access for members depends on the setting for the status "Finished": "Read-only" or "No access", see [Lifecycle: Finish and delete](#course_lifecycle). |
 
 !!! info "Important"
 
-    If a course has the status "Preparation", "Review" or "Access for coach", it appears under `Courses > In preparation`. However, participants can only open it after publication, and the toolbar also remains closed to them until then.
+    If a course has the status "Preparation", "Review" or "Access for coach", it appears for its participants under `Courses > In preparation`. However, they can only open it after publication, and the toolbar also remains closed to them until then. The system administration switches the scope "In preparation" on or off in the [Module Learning resource](../../manual_admin/administration/Modules_Learning_Resource.md#tab_settings); by default it is switched on.
 
-You define who may use a learning resource in the tab "Share". The following sections describe the options.
+You define who may use a learning resource in the tab "Share":<br>
+`Course > Administration > Settings > Tab "Share"`
+
+The following sections describe the options.
 
 ## Tab Share
 
@@ -29,7 +32,7 @@ You define who may use a learning resource in the tab "Share". The following sec
 Whether participants book a course themselves or are enrolled by you, you decide under "Access for participants":<br>
 `Course > Administration > Settings > Tab "Share"`
 
-![Setting Access for participants with the options Private and Bookable and open offers, the second option is selected](assets/booking.png){ class="shadow lightbox" title="Share tab of the course settings" }
+![Setting Access for participants with the options Private and Bookable and open offers, Bookable and open offers is selected](assets/access_configuration_booking_v1_en.png){ class="shadow lightbox" title="Share tab of the course settings · 2026.11.30" }
 
 With "Private", owners or persons with the right of members management enter the participants themselves.
 
@@ -71,13 +74,13 @@ export content | The authors can download the learning resource and import it ba
 
 
 
-## Offer / Create offers {: #offer}
+## Offer / Create offers [:octicons-tag-16:{ title="from Release 17.0 (OO-6141)" }](https://track.frentix.com/issue/OO-6141) {: #offer}
 
-If participants are to book a course themselves, you create an offer for this. This is possible as soon as you have selected the option "Bookable and open offers" under "Access for participants".
+If participants are to book a course themselves, you create an offer for this. This is possible as soon as you have selected the option "Bookable and open offers" under "Access for participants". The tab "Share" shows the section "Offer" only for learning resources with the usage "Standalone", see [Course settings - Tab Share](Course_Settings_Share/index.md#sections_by_usage). [:octicons-tag-16:{ title="from Release 18.2 (OO-7277)" }](https://track.frentix.com/issue/OO-7277)
 
 ![Area Offer with the button Add offer, an offer of type Access code and an offer for guests with the field External link - Guest and the buttons for copying and for the QR code](assets/access_configuration_offers_v1_en.png){ class="shadow lightbox" title="Section Offer in the Share tab · 2026.11.09" }
 
-Offers are visible in the catalog independently of the publication status of the course, as soon as their availability allows it (see below, section "Manage offer availability"). Offers can also be restricted to individual organisations or sub-organisations.
+Offers are visible in the [catalog](../area_modules/catalog2.0_angebote.md) independently of the publication status of the course, as soon as their availability allows it (see below, section "Manage offer availability"). In the offer, under "Released for", you restrict who sees and books it to individual organisations or sub-organisations.
 
 An offer defines who can book the course or the learning resource under which conditions. Booking stands for enrolling, registering or purchasing.
 
@@ -85,9 +88,11 @@ Click "Add offer" and choose the type of offer.
 
 !!! info "Important"
 
-    You can only set up access for OpenOlat guests (persons without an OpenOlat account) in conventional courses.
+    You can only set up access for OpenOlat guests (persons without an OpenOlat account) in conventional courses, not in [learning path courses](Learning_path_course/index.md).
 
 ### Offer options
+
+In the menu "Add offer", these offer types are available:
 
 ![Icon Access code](assets/key.png){ class="size24" } **Access code**
 
@@ -99,15 +104,15 @@ Select this option if no further restrictions apply. All OpenOlat users for whom
 
 ![Icon PayPal Checkout](assets/cc-paypal.png){ class="size24" } **PayPal Checkout**
 
-With "PayPal Checkout", the booking is subject to a fee. You define an amount that the booking person pays with a PayPal account or a credit card (Visa/Mastercard). The option only appears if system administrators have [set it up](../../manual_admin/administration/Payment_PayPal.md) in the system administration. Which role you need for an offer "PayPal Checkout" is described under [Offer concepts: PayPal](../basic_concepts/Offer_Concepts.md#offer_payed_paypal).
+With "PayPal Checkout", the booking is subject to a fee. You define an amount that the booking person pays with a PayPal account or a credit card (Visa/Mastercard). The option appears as soon as system administrators have [set up](../../manual_admin/administration/Payment_PayPal.md) PayPal in the system administration: `Administration > Payment modules > PayPal`. Which role you need for an offer "PayPal Checkout" is described under [Offer concepts: PayPal](../basic_concepts/Offer_Concepts.md#offer_payed_paypal).
 
 ![Icon Without booking](assets/notBooking.jpg){ class="size24" } **Without booking**
 
-With this offer, you publish a course that all OpenOlat users for whom the offer is released can access without appearing in the members management.
+With this offer, all OpenOlat users for whom the offer is released open the course without booking it. They do not become members and therefore do not appear in the members management.
 
 ![Icon Guest](assets/guest.jpg){ class="size24" } **Guest**
 
-Among courses, an offer "Guest" is only available in the conventional course. It only applies to guests and cannot be restricted to sub-organisations. This way you release the course also to persons completely without an OpenOlat account.
+Among courses, an offer "Guest" is only available in the conventional course. It only applies to guests and cannot be restricted to sub-organisations. This way you release the course also to persons completely without an OpenOlat account. A learning resource has at most one offer "Guest": as soon as it exists, "Add offer" no longer offers this offer type.
 
 The offer for guests shows the link you pass on to guests in the field "External link - Guest". With "Copy to clipboard", you take it into an e-mail, with "Show QR code", you show it as a QR code, see [Copy links and pass them on as a QR code](../basic_concepts/Navigation.md#url_field). How guests reach the course with it is described in [Roles and Rights: Guest access](../basic_concepts/guest_access.md#course_level). [:octicons-tag-16:{ title="from Release 21.1.2 (OO-9982)" }](https://track.frentix.com/issue/OO-9982){:target="_blank"}
 
@@ -130,7 +135,7 @@ You can delete offers at any time. Booking orders already created remain unaffec
 
 You set the availability in the offer itself. Click "Add offer" and choose the type of offer, or open an existing offer.
 
-At the top you find the field "Internal label". The name is only visible internally and helps you tell several offers of the same learning resource apart. Below it, the offer is divided into the sections "Catalog" (publication, sharing and availability) and "Membership" (booking receipt and auto-booking).
+At the top you find the field "Internal label". The name is only visible internally and helps you tell several offers of the same learning resource apart. Below it, the offer is divided into the sections "Catalog" (with "Published in", "Released for" and "Available if") and "Membership" (with "Booking receipt", an e-mail to the booking person, and "Auto-booking").
 
 In the section "Catalog", the setting "Available if" defines when the offer can be booked. The following options are available:
 
@@ -139,15 +144,22 @@ In the section "Catalog", the setting "Available if" defines when the offer can 
 
 With the custom condition, these fields appear under "The conditions are met:":
 
-* **"Status is":** the statuses in which the offer should be bookable. For a course, "Preparation", "Review", "Access for coach" and "Published" are available, and several at the same time are possible.
+* **"Status is":** the statuses in which the offer should be bookable. For a course, "Preparation", "Review", "Access for coach" and "Published" are available, and several at the same time are possible. Anyone who books before publication is already a participant and opens the course as soon as it has the status "Published".
 * **"From" / "Until":** additionally narrow down the availability period. For each limit you choose a mode:
     * **"Controlled by status":** only the selected status applies, without a date limit.
     * **"Absolute date":** a fixed date.
-    * **"Relative date":** a date relative to the execution period. Use "Set rule" to set the interval, for example three days before the begin of the execution period. For a relative date to take effect, the execution period of the learning resource must be set.
+    * **"Relative date":** a date relative to the execution period. Use "Set rule" to set the interval, for example three days before the begin of the execution period. For a relative date to take effect, the [execution period](Course_Settings_Execution.md#execution_period) of the learning resource must be set.
 
 ![Available if on Custom condition, From as a relative date three days before the begin of the execution period](assets/access_configuration_offer_availability_v1_en.png){ class="shadow lightbox" title="Section Catalog of an offer" }
 
 This way an offer becomes bookable shortly before the course starts, for example, or closes automatically a few days before the course ends, without you having to maintain fixed dates.
+
+Whether an offer can be booked right now is shown in the section "Offer" to the right of its title:
+
+* "Bookable": The conditions under "Available if" are met.
+* "Planned": The date under "From" has not been reached yet.
+* "Finished": The date under "Until" has passed. The publication status of the learning resource does not change as a result.
+* "Not available": The learning resource has none of the statuses the offer requires.
 
 ## Share overview
 
@@ -155,7 +167,7 @@ Whether the sharing works as intended, you check at the end of the tab "Share". 
 
 ![Number of members per role, the assigned groups and the product, plus the number of persons per administrative role with their right](assets/course_settings_share_overview_v1_en.png){ class="shadow lightbox" title="Share overview in the Share tab" }
 
-## Lifecycle: Finish and delete
+## Lifecycle: Finish and delete {: #course_lifecycle}
 
 Once a course is over, you finish or delete it, or both one after the other if you wish.
 
@@ -176,19 +188,21 @@ Under `Course > Administration > Delete` or via the action menu ![Icon action me
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Course settings - Tab Share >](Course_Settings_Share/index.md)<br>
 [Module Learning resource >](../../manual_admin/administration/Modules_Learning_Resource.md)<br>
+[Course settings - Tab Share >](Course_Settings_Share/index.md)<br>
 [General Functions: Info Page >](../learningresources/General_Functions_Infopage.md)<br>
+[Catalog 2.0 - Offers >](../area_modules/catalog2.0_angebote.md)<br>
+[Learning path course - Overview >](Learning_path_course/index.md)<br>
 [Offer types >](Offer_Types.md)<br>
 [PayPal Configuration >](../../manual_admin/administration/Payment_PayPal.md)<br>
 [Offer concepts >](../basic_concepts/Offer_Concepts.md)<br>
 [Navigation >](../basic_concepts/Navigation.md)<br>
 [Roles and Rights: Guest access >](../basic_concepts/guest_access.md)<br>
+[Course Settings - Tab Execution >](Course_Settings_Execution.md)<br>
 [Course Settings - Tab Options >](Course_Settings_Options.md)
 
 **Further reading**<br>
 [Toolbar: My Course >](../learningresources/Toolbar_My_Course.md)<br>
-[Catalog 2.0 - Offers >](../area_modules/catalog2.0_angebote.md)<br>
 [Members management >](../learningresources/Members_management.md)
 
 [To the top of the page ^](#access-configuration)

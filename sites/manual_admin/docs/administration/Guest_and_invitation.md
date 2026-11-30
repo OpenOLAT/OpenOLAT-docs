@@ -16,7 +16,7 @@ System administrators can determine whether and to what extent OpenOlat can be u
 Means that the guest access can be chosen on the login page.
 
 * **"Links for guests":**<br>
-In the access configuration access of courses can be given to guests.
+With this checkbox, the link from "External link - Guest", which a course with a "Guest" offer shows in the box "Offer for guests", opens the published course for guests.
 
 * **"Full-text search for guest":**<br>
 Allows guests to search system-wide for courses that are available to them.

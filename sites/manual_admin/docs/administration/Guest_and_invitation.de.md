@@ -16,7 +16,7 @@ Systemadministrator:innen können festlegen, ob und in welchem Umfang OpenOlat s
 Bedeutet, dass der Gastzugang auf der Login-Seite ausgewählt werden kann.
 
 * **"Links für Gast":**<br>
-In der Zugangskonfiguration können so Kurse auch an Gäste freigegeben werden.
+Mit diesem Häkchen öffnet der Link aus "Externer Link - Gast", den ein Kurs mit einem Angebot "Gastzugang" im Kasten "Angebot für Gäste" zeigt, den veröffentlichten Kurs für Gäste.
 
 * **"Volltextsuche für Gast":**<br>
 Ermöglicht es Gästen, für sie freigeschaltete Kurse systemweit zu durchsuchen.
