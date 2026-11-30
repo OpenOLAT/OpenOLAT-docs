@@ -19,12 +19,13 @@ As an owner or coach of a course, you can, for example, keep a blog on the topic
 
 ## Course element and learning resource {: #course_element_learning_resources}
 
-A course element "Blog" always shows a blog learning resource. After inserting the course element, you choose one of four ways in the tab "Blog learning content":
+A course element "Blog" always shows a blog learning resource. After inserting the course element, you choose one of four ways in the tab "Blog learning content":<br>
+`Course > Administration > Course editor > Course element "Blog" > Tab "Blog learning content"`
 
 * **Select:** You select an existing blog learning resource from the authoring area.
 * **Create:** You create a new blog learning resource directly in the course element. OpenOlat stores it in the authoring area, from where you can also use it in other course elements.
-* **Import:** You import a blog that is available as a file.
-* **Embed via URL:** You embed an external blog via its URL.
+* **Import:** You import a blog that is available as an export file from OpenOlat.
+* **Embed via URL:** You embed an external blog via the address of its feed, for example an RSS feed.
 
 ![The four buttons Select, Create, Import and Embed via URL show the ways to assign a blog to the course element](assets/course_element_blog_content_v2_en.png){ class="shadow lightbox" title="Tab Blog learning content in the course editor · 2026.11.03" }
 
@@ -50,14 +51,3 @@ You define who moderates the blog and who creates entries in the same tab in the
 [Subscriptions (German)](<https://www.youtube.com/embed/h9gOqt7TR7Q>)
 
 [To the top of the page ^](#course_element_blog)
-
-
-
-
-
-
-
-
-
-
-

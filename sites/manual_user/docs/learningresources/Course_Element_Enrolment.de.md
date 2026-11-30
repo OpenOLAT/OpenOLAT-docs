@@ -14,19 +14,22 @@ Spezialität / Hinweis |
 
 Mit dem Kursbaustein "Einschreibung" tragen sich die Teilnehmenden selbst in eine oder mehrere Gruppen des Kurses ein, zum Beispiel in eine Übungsgruppe. Sie müssen die Personen dann nicht von Hand auf die Gruppen verteilen.
 
-Im Tab "Konfiguration" legen Sie unter "Lerngruppen" fest, zwischen welchen Gruppen die Teilnehmenden wählen. Mit "Auswählen" nehmen Sie bestehende Gruppen auf, mit "Erstellen" legen Sie direkt im Tab neue Gruppen an. Mit "Eigene Sortierung" bestimmen Sie die Reihenfolge der Gruppen in der Liste. Bestehende und neu erstellte Gruppen bearbeiten Sie in der [Mitgliederverwaltung](../learningresources/Members_management.de.md).
+Im Tab "Konfiguration" legen Sie unter "Lerngruppen" fest, zwischen welchen Gruppen die Teilnehmenden wählen:<br>
+`Kurs > Administration > Kurseditor > Kursbaustein "Einschreibung" > Tab "Konfiguration"`
+
+Mit "Auswählen" nehmen Sie bestehende Gruppen auf, mit "Erstellen" legen Sie direkt im Tab neue Gruppen an. Mit "Eigene Sortierung" bestimmen Sie die Reihenfolge, in der die Teilnehmenden die Gruppen sehen; die Reihenfolge legen Sie dann mit den Pfeilen in der Tabelle der Gruppen fest. Bestehende und neu erstellte Gruppen bearbeiten Sie in der [Mitgliederverwaltung](../learningresources/Members_management.de.md).
 
 Mit "Mehrere Eintragungen erlauben" legen Sie fest, ob sich Teilnehmende in mehrere Gruppen eintragen dürfen. Unter "Anzahl der Gruppen" geben Sie dann an, in wie viele.
 
-Mit "Austragen erlaubt" legen Sie fest, ob sich eingeschriebene Teilnehmende wieder aus einer Gruppe austragen können. Ob eine Gruppe eine Warteliste führt und ob Personen von der Warteliste automatisch nachrücken, legen Sie bei der Gruppe selbst fest: `Gruppe > Administration > Beschreibung`, Optionen "Warteliste" und "Automatisches Nachrücken".
+Mit "Austragen erlaubt" legen Sie fest, ob sich eingeschriebene Teilnehmende wieder aus einer Gruppe austragen können. Wie viele Plätze eine Gruppe hat, ob sie eine Warteliste führt und ob Personen von der Warteliste automatisch nachrücken, legen Sie bei der Gruppe selbst fest: `Gruppe > Administration > Beschreibung`, Einstellungen "Vorgesehene Anzahl Teilnehmende", "Warteliste" und "Automatisches Nachrücken".
 
 !!! tip "Tipp"
 
-    In der Liste der Einschreibung öffnen die Teilnehmenden mit einem Klick auf den Namen die Visitenkarte jeder Gruppe. Eine aussagekräftige Beschreibung der Gruppe und die Optionen "Alle Benutzer:innen sehen Betreuer:innen" und "Alle Benutzer:innen sehen Teilnehmer:innen" helfen ihnen bei der Wahl. Die Optionen finden Sie bei der Gruppe im Tab "Mitglieder": `Gruppe > Administration > Mitglieder`, siehe [Gruppenadministration](../groups/Group_Administration/index.de.md#display_members).
+    In der Liste der Einschreibung öffnen die Teilnehmenden mit einem Klick auf den Namen die Visitenkarte jeder Gruppe, eine Seite mit der Beschreibung der Gruppe. Eine aussagekräftige Beschreibung hilft ihnen bei der Wahl. Mit den Optionen "Alle Benutzer:innen sehen Betreuer:innen" und "Alle Benutzer:innen sehen Teilnehmer:innen" zeigt die Visitenkarte zusätzlich den Eintrag "Mitglieder" mit diesen Personen, auch für alle, die noch nicht Mitglied der Gruppe sind. Die Optionen finden Sie bei der Gruppe im Tab "Mitglieder": `Gruppe > Administration > Mitglieder`, siehe [Gruppenadministration](../groups/Group_Administration/index.de.md#display_members).
 
 !!! tip "Tipp"
 
-    Haben Sie unter `Kurs > Administration > Lernbereich` Lernbereiche angelegt und ihnen Gruppen zugeordnet, wählen Sie im Tab "Konfiguration" unter "Lernbereiche" auch diese Lernbereiche aus.
+    Haben Sie unter `Kurs > Administration > Lernbereich` Lernbereiche angelegt und ihnen Gruppen zugeordnet, wählen Sie im Tab "Konfiguration" unter "Lernbereiche" auch diese Lernbereiche aus. Ein Lernbereich fasst mehrere Gruppen des Kurses zusammen; die Teilnehmenden wählen dann zwischen allen Gruppen der gewählten Lernbereiche.
 
 ## Sicht der Teilnehmenden
 

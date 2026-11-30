@@ -14,19 +14,22 @@ Specialty / Note |
 
 With the course element "Enrolment" the participants enrol themselves in one or more groups of the course, for example in an exercise group. You then do not have to distribute the persons to the groups by hand.
 
-In the tab "Configuration", under "Learning groups", you define between which groups the participants choose. With "Select" you add existing groups, with "Create" you create new groups directly in the tab. With "Allow custom order" you determine the order of the groups in the list. You edit existing and newly created groups in the [member management](../learningresources/Members_management.md).
+In the tab "Configuration", under "Learning groups", you define between which groups the participants choose:<br>
+`Course > Administration > Course editor > Course element "Enrolment" > Tab "Configuration"`
+
+With "Select" you add existing groups, with "Create" you create new groups directly in the tab. With "Allow custom order" you determine the order in which the participants see the groups; you then set the order with the arrows in the table of the groups. You edit existing and newly created groups in the [member management](../learningresources/Members_management.md).
 
 With "Allow multiple enrolments" you define whether participants may enrol in several groups. Under "Number of groups" you then enter how many.
 
-With "Delisting permitted" you define whether enrolled participants can delist from a group again. Whether a group keeps a waiting list and whether persons move up from the waiting list automatically, you define in the group itself: `Group > Administration > Description`, options "Waiting list" and "Moving up automatically".
+With "Delisting permitted" you define whether enrolled participants can delist from a group again. How many places a group has, whether it keeps a waiting list and whether persons move up from the waiting list automatically, you define in the group itself: `Group > Administration > Description`, settings "Maximum number of participants", "Waiting list" and "Moving up automatically".
 
 !!! tip "Tip"
 
-    In the list of the enrolment, the participants open the visiting card of each group by clicking on its name. A meaningful description of the group and the options "All users can see coaches" and "All users can see participants" help them choose. You find the options in the group in the tab "Members": `Group > Administration > Members`, see [Group Administration](../groups/Group_Administration/index.md#display_members).
+    In the list of the enrolment, the participants open the visiting card of each group by clicking on its name, a page with the description of the group. A meaningful description helps them choose. With the options "All users can see coaches" and "All users can see participants" the visiting card also shows the entry "Members" with these persons, also for everyone who is not yet a member of the group. You find the options in the group in the tab "Members": `Group > Administration > Members`, see [Group Administration](../groups/Group_Administration/index.md#display_members).
 
 !!! tip "Tip"
 
-    If you have created learning areas under `Course > Administration > Learning areas` and assigned groups to them, you can also select these learning areas in the tab "Configuration" under "Learning areas".
+    If you have created learning areas under `Course > Administration > Learning areas` and assigned groups to them, you can also select these learning areas in the tab "Configuration" under "Learning areas". A learning area groups several groups of the course; the participants then choose between all groups of the selected learning areas.
 
 ## Participant view
 

@@ -20,12 +20,13 @@ Als Besitzer:in oder Betreuer:in eines Kurses führen Sie so zum Beispiel einen 
 
 ## Kursbaustein und Lernressource {: #course_element_learning_resources}
 
-Ein Kursbaustein "Blog" zeigt immer eine Blog-Lernressource an. Nach dem Einfügen des Kursbausteins wählen Sie im Tab "Blog-Lerninhalt" einen der vier Wege:
+Ein Kursbaustein "Blog" zeigt immer eine Blog-Lernressource an. Nach dem Einfügen des Kursbausteins wählen Sie im Tab "Blog-Lerninhalt" einen der vier Wege:<br>
+`Kurs > Administration > Kurseditor > Kursbaustein "Blog" > Tab "Blog-Lerninhalt"`
 
 * **Auswählen:** Sie wählen eine vorhandene Blog-Lernressource aus dem Autorenbereich.
 * **Erstellen:** Sie erstellen direkt im Kursbaustein eine neue Blog-Lernressource. OpenOlat legt sie im Autorenbereich ab, von dort verwenden Sie sie auch in anderen Kursbausteinen.
-* **Import:** Sie importieren einen Blog, der als Datei vorliegt.
-* **Per URL einbinden:** Sie binden einen externen Blog über seine URL ein.
+* **Import:** Sie importieren einen Blog, der als Exportdatei aus OpenOlat vorliegt.
+* **Per URL einbinden:** Sie binden einen externen Blog über die Adresse seines Feeds ein, etwa eines RSS-Feeds.
 
 ![Die vier Schaltflächen Auswählen, Erstellen, Import und Per URL einbinden zeigen die Wege, dem Kursbaustein einen Blog zuzuweisen](assets/course_element_blog_content_v2_de.png){ class="shadow lightbox" title="Tab Blog-Lerninhalt im Kurseditor · 2026.11.03" }
 
