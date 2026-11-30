@@ -37,11 +37,11 @@ Which details a card shows is defined uniformly for all cards by system administ
 * Type
 * Title
 * Teaser
-* Authors
-* Time required
+* Author
+* Expenditure of work
 * Main language
 * Execution period
-* Place of implementation
+* Location
 * Subjects / Catalog
 
 [To the top of the page ^](#offer_concepts)
@@ -139,11 +139,11 @@ When creating an offer, you choose the offer type in the menu next to "Add offer
 
 ### Offer types for courses {: #offer_types_courses}
 
-A course with the usage "Standalone", in the table above "Standalone course", offers "Without booking", "Freely available", "Access code" and "PayPal Checkout". You choose the usage when creating the course in the field "Usage". Later you see and change it under:<br>
-`Course > Administration > Settings > Tab "Share" > Section "Usage" > Link "Change"`<br>
-If "Access for participants" is set to "Bookable and open offers", the dialog "Change usage" blocks the switch to "Use in Course Planner" and to "Template", see [Section Usage](../learningresources/Course_Settings_Share/index.md#section_usage).
+A course with the usage "Standalone", in the table above "Standalone course", offers "Without booking", "Freely available", "Access code" and "PayPal Checkout". The usage determines who manages the members of the course: a course with "Standalone" has its own member management and can be released privately or offered in the catalog. With "Use in Course Planner", the Course Planner manages the members. A course with "Template" serves as a template for course content and has no member management of its own. You choose the usage when creating the course in the field "Usage". Later you see and change it under:<br>
+`Course > Administration > Settings > Tab "Share" > Section "Usage" > Button "Change"`<br>
+If "Access for participants" in the same tab is set to "Bookable and open offers", the dialog "Change usage" blocks the switch to "Use in Course Planner" and to "Template". As the condition, the dialog states that "Access for participants" must be set to "Private", see [Section Usage](../learningresources/Course_Settings_Share/index.md#section_usage).
 
-The prerequisite for offers in the course is that "Access for participants" in the tab "Share" is set to "Bookable and open offers". The way to the button "Add offer" is shown in [Create offers in courses](#create_offers_course). Whether "PayPal Checkout" is available depends on the configured payment module and on your role, see [PayPal](#offer_payed_paypal).
+The prerequisite for offers in the course is that "Access for participants" in the tab "Share" is set to "Bookable and open offers". The way to the button "Add offer" is shown in [Create offers in courses](#create_offers_course). Whether "PayPal Checkout" is available depends on the configured and switched-on payment module and on your role, see [PayPal](#offer_payed_paypal).
 
 ![Menu next to Add offer with Without booking, Freely available, Access code and PayPal Checkout, the same offer types as buttons under No offer created yet](../learningresources/assets/offer_types_course1_v2_en.png){ class="shadow lightbox" title="Offer section in the Share tab of a course · 2026.11.18" }
 
@@ -153,7 +153,7 @@ In a conventional course, that is not a [learning path course](../learningresour
 
 ### Offer types for implementations [:octicons-tag-16:{ title="from Release 20.0 (OO-8236)" }](https://track.frentix.com/issue/OO-8236){:target="_blank"} {: #offer_types_implementations}
 
-An implementation in the Course Planner offers "Freely available", "Access code", "Invoice" and "PayPal Checkout". The way to the offers of the implementation is shown in [Create offers in the Course Planner](#create_offers_implementation). Whether "Invoice" and "PayPal Checkout" are available there depends on the configured payment modules, for "PayPal Checkout" also on your role, see [PayPal](#offer_payed_paypal) and [Invoice](#offer_payed_invoice).
+An implementation in the Course Planner offers "Freely available", "Access code", "Invoice" and "PayPal Checkout". The way to the offers of the implementation is shown in [Create offers in the Course Planner](#create_offers_implementation). Whether "Invoice" and "PayPal Checkout" are available there depends on the configured and switched-on payment modules, for "PayPal Checkout" also on your role, see [PayPal](#offer_payed_paypal) and [Invoice](#offer_payed_invoice).
 
 ![Menu next to Add offer with Freely available, Access code, Invoice and PayPal Checkout, the same offer types as buttons under No offer created yet](../learningresources/assets/offer_types_course_planner1_v2_en.png){ class="shadow lightbox" title="Offer section in the Catalog tab of an implementation · 2026.11.18" }
 
@@ -161,11 +161,11 @@ An implementation in the Course Planner offers "Freely available", "Access code"
 
 ### Offer types for groups {: #offer_types_groups}
 
-A group offers "Freely available", "Access code" and "PayPal Checkout". Coaches of the group create the offers under `Group > Administration > Tab "Share"`. "PayPal Checkout" is only available as long as the waiting list is switched off in the tab "Description" of the group. In addition, the same prerequisites apply as for courses: the switched-on payment module and your role, see [PayPal](#offer_payed_paypal).
+A group offers "Freely available", "Access code" and, for a booking with a fee, "PayPal Checkout". Coaches of the group create the offers under `Group > Administration > Tab "Share"`. "PayPal Checkout" is only available as long as the waiting list is switched off in the tab "Description" of the group. Conversely, the waiting list cannot be switched on as long as the group has an offer "PayPal Checkout". In addition, the same prerequisites apply as for courses: the configured and switched-on payment module and one of the roles author, learning resource manager or administrator, see [PayPal](#offer_payed_paypal).
 
 A group shows the tab "Share" if access control is switched on. System administrators set this in the system administration with the option "Enable resource access control":<br>
 `Administration > Core functions > Access control`<br>
-Persons who only have access to OpenOlat through an invitation do not see the tab. It is also missing for a group that is embedded in a course with the usage "Use in Course Planner", because there the Course Planner assigns the memberships.
+Persons with the role Invitee, who therefore only use OpenOlat through an invitation, do not see the tab. It is also missing for a group that is connected to a course with the usage "Use in Course Planner" (the course is listed in the tab "Courses" of the group), because there the Course Planner assigns the memberships.
 
 [Offer types of a group in detail >](../groups/Group_Administration/index.md#booking)
 
@@ -203,18 +203,18 @@ Detailed information about [offering courses in the catalog can be found here >]
 
 If you offer the same course several times on different dates, use implementations in the Course Planner.
 
-You also advertise an implementation in the catalog if it is still unclear whether it will take place, for example because this depends on the number of bookings. You therefore always create the offer for an implementation in the implementation in the Course Planner, not in a course that is intended for this implementation. Courses can be designated specifically for implementations with the usage "Use in Course Planner" and then do not have their own member management, see [Offer types for courses](#offer_types_courses).
+You also advertise an implementation in the catalog if it is still unclear whether it will take place, for example because this depends on the number of bookings. A course for it does not have to exist yet when you create the offer. You therefore always create the offer for an implementation in the implementation in the Course Planner, not in a course that is intended for this implementation. Courses can be designated specifically for implementations with the usage "Use in Course Planner" and then do not have their own member management, see [Offer types for courses](#offer_types_courses).
 
 Users book an implementation by logging in from the catalog (if they are already OpenOlat users) or by registering as new users (if they have found a suitable implementation in the external catalog, which they can view without registering).
 
-With an offer "Invoice", interested parties enter their billing address and further details when booking. OpenOlat creates a booking number in the process. The offer type "Invoice" exists only for implementations in the Course Planner.
+With an offer "Invoice", interested parties enter their billing address and further details when booking. OpenOlat creates a booking number in the process. The offer type "Invoice" exists only for implementations in the Course Planner, see [Invoice](#offer_payed_invoice).
 
-OpenOlat records every booking through an offer as a booking order. The booking order is only created when the person completes the booking. If you select the option "With confirmation" under "Membership" in the offer, the membership of the booking person is then pending until someone accepts or declines it. This happens in two places:
+OpenOlat records every booking through an offer as a booking order. The booking order is only created when the person completes the booking. If you select the option "With confirmation" under "Membership" in the offer of the implementation, whatever the offer type, the membership of the booking person is then pending until someone accepts or declines it. This is possible in two places:
 
 * **In the Course Planner:** Whoever manages the members of the implementation selects "Pending" above the member list and decides with "Accept" or "Decline", for all persons at once with "Accept all":<br>
 `Course Planner > Implementations > "your implementation" > Tab Members`<br>
 See [Tab Members](../area_modules/Course_Planner_Implementations.md#tab_members).
-* **In Coaching:** Line managers and education managers with the rights "View bookings" and "Pending course booking orders" decide in the tab "Bookings" of the person, see [Confirm pending memberships](../area_modules/Coaching_People.md#linemanager_educationmanager_confirm_membership).
+* **In Coaching:** If the payment module Invoice is switched on, line managers and education managers with the rights "View bookings" and "Pending course booking orders" also decide in the detail view of the booking person in the tab "Bookings", see [Confirm pending memberships](../area_modules/Coaching_People.md#linemanager_educationmanager_confirm_membership).
 
 With the option "Standard", the membership is active right after the booking.
 
@@ -222,7 +222,7 @@ Whether participants may cancel a booked implementation themselves is defined in
 
 If an implementation needs further details at booking, for example dietary requirements or prior knowledge, an offer of the implementation can require forms. The booking person fills them in as steps when booking, and the answers are then available with the booking order. This is only possible for offers of implementations in the Course Planner, not for course offers and not for the offer type PayPal Checkout. [Booking order forms >](../area_modules/Course_Planner_Implementations.md#booking_order_forms) [:octicons-tag-16:{ title="from Release 21.1 (OO-9724)" }](https://track.frentix.com/issue/OO-9724){:target="_blank"}
 
-With forms, the booking becomes a wizard, and the booking order is only created in the last step. [Booking with forms as a wizard >](../area_modules/catalog2.0_angebote.md#offer_booking_wizard) [:octicons-tag-16:{ title="from Release 21.1 (OO-9742)" }](https://track.frentix.com/issue/OO-9742){:target="_blank"}
+With forms, the booking becomes a wizard with several steps, and the booking order is only created in the last step. [Booking with forms as a wizard >](../area_modules/catalog2.0_angebote.md#offer_booking_wizard) [:octicons-tag-16:{ title="from Release 21.1 (OO-9742)" }](https://track.frentix.com/issue/OO-9742){:target="_blank"}
 
 You create offers for implementations in the Course Planner under:<br>
 `Course Planner > Implementations > "your implementation" > Tab Catalog > Button Offers`<br>
@@ -340,7 +340,7 @@ You see which offers are cancelable in the list of offers under `Course Planner 
 
 For the offer "Invoice", you define whether participants may cancel their booking and whether a fee applies.
 
-![Enabled toggle "Cancelable" with the cancellation policy "With fee", the field Cancellation fee and the deadline "Cancellable free of charge until days before start"](assets/offer_concepts_invoice_cancellation_v1_en.png){ class="shadow lightbox" title="Dialog Invoice" }
+![With "Cancelable" switched on and the cancellation policy "With fee", you enter the cancellation fee and the number of days before the start until which participants cancel free of charge](assets/offer_concepts_invoice_cancellation_v2_en.png){ class="shadow lightbox" title="Dialog Invoice of an implementation · 2026.11.30" }
 
 * **Cost center:** Above the cancellation options, you can assign a cost center to the offer if required.
 * **Cancelable:** This toggle determines whether participants may cancel their booking. It is switched on by default.
@@ -423,24 +423,24 @@ With a credit point system, participants collect credit points across different 
 [Course Planner: Overview >](../area_modules/Course_Planner/index.md)<br>
 [Module Catalog (Administration manual) >](../../manual_admin/administration/Modules_Catalog_2.0.md)<br>
 [Catalog 2.0 - Sorting/order >](../area_modules/catalog2.0_sort_offers.md)<br>
+[Group Administration >](../groups/Group_Administration/index.md)<br>
 [Course settings - Tab Share >](../learningresources/Course_Settings_Share/index.md)<br>
 [Offer types >](../learningresources/Offer_Types.md)<br>
 [Access configuration >](../learningresources/Access_configuration.md)<br>
-[Roles and Rights: Guest access >](guest_access.md)<br>
 [Learning path course - Overview >](../learningresources/Learning_path_course/index.md)<br>
+[Roles and Rights: Guest access >](guest_access.md)<br>
 [Catalog 2.0 - Offers >](../area_modules/catalog2.0_angebote.md)<br>
 [Course Planner: Implementations >](../area_modules/Course_Planner_Implementations.md)<br>
 [Coaching - People >](../area_modules/Coaching_People.md)<br>
 [Become a group member >](../groups/Group_Membership.md)<br>
-[Group Administration >](../groups/Group_Administration/index.md)<br>
 [Roles and Rights: Which roles are available? >](Roles/index.md)<br>
 [PayPal Configuration (Administration manual) >](../../manual_admin/administration/Payment_PayPal.md)<br>
 [Payment modules: Invoice (Administration manual) >](../../manual_admin/administration/Payment_Invoice.md)<br>
+[General Functions: Info Page >](../learningresources/General_Functions_Infopage.md)<br>
+[Leave a group >](../groups/Leave_a_Group.md)<br>
 [e-Assessment Administration: Credit points >](../../manual_admin/administration/e-Assessment_Credit_Points.md)<br>
 [Course Settings - Tab Assessment >](../learningresources/Course_Settings_Assessment/index.md)<br>
-[Personal achievements/successes: Credit points >](../personal_menu/Credit_Points.md)<br>
-[General Functions: Info Page >](../learningresources/General_Functions_Infopage.md)<br>
-[Leave a group >](../groups/Leave_a_Group.md)
+[Personal achievements/successes: Credit points >](../personal_menu/Credit_Points.md)
 
 **Further reading**<br>
 [How do I present my courses in the OpenOlat catalog? >](../../manual_how-to/catalog/catalog.md)<br>

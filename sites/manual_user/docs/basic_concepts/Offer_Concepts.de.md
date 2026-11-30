@@ -139,11 +139,11 @@ Die Angebotsart wählen Sie beim Erstellen eines Angebots im Menü neben "Angebo
 
 ### Angebotsarten für Kurse {: #offer_types_courses}
 
-Ein Kurs mit dem Verwendungszweck "Eigenständig", in der Tabelle oben "Eigenständiger Kurs", bietet "Ohne Buchung", "Frei verfügbar", "Zugangscode" und "PayPal Checkout" zur Wahl. Den Verwendungszweck wählen Sie beim Erstellen des Kurses im Feld "Verwendungszweck". Später sehen und ändern Sie ihn unter:<br>
-`Kurs > Administration > Einstellungen > Tab "Freigabe" > Abschnitt "Verwendung" > Link "Ändern"`<br>
-Steht "Zugang für Teilnehmer:innen" auf "Buchbare und offene Angebote", sperrt der Dialog "Verwendungszweck ändern" den Wechsel zu "Verwendung im Course Planner" und zu "Template", siehe [Abschnitt Verwendung](../learningresources/Course_Settings_Share/index.de.md#section_usage).
+Ein Kurs mit dem Verwendungszweck "Eigenständig", in der Tabelle oben "Eigenständiger Kurs", bietet "Ohne Buchung", "Frei verfügbar", "Zugangscode" und "PayPal Checkout" zur Wahl. Der Verwendungszweck legt fest, wer die Mitglieder des Kurses verwaltet: Ein Kurs mit "Eigenständig" hat eine eigene Mitgliederverwaltung und lässt sich privat freigeben oder im Katalog anbieten. Bei "Verwendung im Course Planner" verwaltet der Course Planner die Mitglieder. Ein Kurs mit "Template" dient als Template für Kursinhalte und hat keine eigene Mitgliederverwaltung. Den Verwendungszweck wählen Sie beim Erstellen des Kurses im Feld "Verwendungszweck". Später sehen und ändern Sie ihn unter:<br>
+`Kurs > Administration > Einstellungen > Tab "Freigabe" > Abschnitt "Verwendung" > Button "Ändern"`<br>
+Steht "Zugang für Teilnehmer:innen" im selben Tab auf "Buchbare und offene Angebote", sperrt der Dialog "Verwendungszweck ändern" den Wechsel zu "Verwendung im Course Planner" und zu "Template". Als Bedingung nennt der Dialog, dass "Zugang für Teilnehmer:innen" auf "Privat" stehen muss, siehe [Abschnitt Verwendung](../learningresources/Course_Settings_Share/index.de.md#section_usage).
 
-Voraussetzung für Angebote im Kurs ist, dass im Tab "Freigabe" der "Zugang für Teilnehmer:innen" auf "Buchbare und offene Angebote" steht. Den Weg zum Button "Angebot hinzufügen" zeigt [Angebotserstellung im Kurs](#create_offers_course). Ob "PayPal Checkout" zur Wahl steht, hängt vom eingerichteten Bezahlungsmodul und von Ihrer Rolle ab, siehe [PayPal](#offer_payed_paypal).
+Voraussetzung für Angebote im Kurs ist, dass im Tab "Freigabe" der "Zugang für Teilnehmer:innen" auf "Buchbare und offene Angebote" steht. Den Weg zum Button "Angebot hinzufügen" zeigt [Angebotserstellung im Kurs](#create_offers_course). Ob "PayPal Checkout" zur Wahl steht, hängt vom eingerichteten und eingeschalteten Bezahlungsmodul und von Ihrer Rolle ab, siehe [PayPal](#offer_payed_paypal).
 
 ![Menü neben Angebot hinzufügen mit Ohne Buchung, Frei verfügbar, Zugangscode und PayPal Checkout, dieselben Angebotsarten als Buttons unter Noch kein Angebot erstellt](../learningresources/assets/offer_types_course1_v2_de.png){ class="shadow lightbox" title="Abschnitt Angebot im Tab Freigabe eines Kurses · 2026.11.18" }
 
@@ -153,7 +153,7 @@ In einem herkömmlichen Kurs, also keinem [Lernpfadkurs](../learningresources/Le
 
 ### Angebotsarten für Durchführungen [:octicons-tag-16:{ title="ab Release 20.0 (OO-8236)" }](https://track.frentix.com/issue/OO-8236){:target="_blank"} {: #offer_types_implementations}
 
-Eine Durchführung im Course Planner bietet "Frei verfügbar", "Zugangscode", "Rechnung" und "PayPal Checkout" zur Wahl. Den Weg zu den Angeboten der Durchführung zeigt [Angebotserstellung im Course Planner](#create_offers_implementation). Ob "Rechnung" und "PayPal Checkout" dort zur Wahl stehen, hängt von den eingerichteten Bezahlungsmodulen ab, bei "PayPal Checkout" zusätzlich von Ihrer Rolle, siehe [PayPal](#offer_payed_paypal) und [Rechnung](#offer_payed_invoice).
+Eine Durchführung im Course Planner bietet "Frei verfügbar", "Zugangscode", "Rechnung" und "PayPal Checkout" zur Wahl. Den Weg zu den Angeboten der Durchführung zeigt [Angebotserstellung im Course Planner](#create_offers_implementation). Ob "Rechnung" und "PayPal Checkout" dort zur Wahl stehen, hängt von den eingerichteten und eingeschalteten Bezahlungsmodulen ab, bei "PayPal Checkout" zusätzlich von Ihrer Rolle, siehe [PayPal](#offer_payed_paypal) und [Rechnung](#offer_payed_invoice).
 
 ![Menü neben Angebot hinzufügen mit Frei verfügbar, Zugangscode, Rechnung und PayPal Checkout, dieselben Angebotsarten als Buttons unter Noch kein Angebot erstellt](../learningresources/assets/offer_types_course_planner1_v2_de.png){ class="shadow lightbox" title="Abschnitt Angebot im Tab Katalog einer Durchführung · 2026.11.18" }
 
@@ -161,11 +161,11 @@ Eine Durchführung im Course Planner bietet "Frei verfügbar", "Zugangscode", "R
 
 ### Angebotsarten für Gruppen {: #offer_types_groups}
 
-Eine Gruppe bietet "Frei verfügbar", "Zugangscode" und "PayPal Checkout" zur Wahl. Die Angebote erstellen Betreuer:innen der Gruppe unter `Gruppe > Administration > Tab "Freigabe"`. "PayPal Checkout" steht nur zur Wahl, solange im Tab "Beschreibung" der Gruppe die Warteliste ausgeschaltet ist. Dazu kommen dieselben Voraussetzungen wie bei Kursen: das eingeschaltete Bezahlungsmodul und Ihre Rolle, siehe [PayPal](#offer_payed_paypal).
+Eine Gruppe bietet "Frei verfügbar", "Zugangscode" und, für eine kostenpflichtige Buchung, "PayPal Checkout" zur Wahl. Die Angebote erstellen Betreuer:innen der Gruppe unter `Gruppe > Administration > Tab "Freigabe"`. "PayPal Checkout" steht nur zur Wahl, solange im Tab "Beschreibung" der Gruppe die Warteliste ausgeschaltet ist. Umgekehrt lässt sich die Warteliste nicht einschalten, solange die Gruppe ein Angebot "PayPal Checkout" hat. Dazu kommen dieselben Voraussetzungen wie bei Kursen: das eingerichtete und eingeschaltete Bezahlungsmodul und eine der Rollen Autor:in, Lernressourcenverwalter:in oder Administrator:in, siehe [PayPal](#offer_payed_paypal).
 
 Den Tab "Freigabe" zeigt eine Gruppe, wenn die Zugangskontrolle eingeschaltet ist. Das legen Systemadministrator:innen in der System-Administration mit der Option "Ressourcen Zugangskontrolle einschalten" fest:<br>
 `Administration > Core-Konfiguration > Zugangskontrolle`<br>
-Wer nur über eine Einladung Zugang zu OpenOlat hat, sieht den Tab nicht. Er fehlt auch bei einer Gruppe, die in einem Kurs mit dem Verwendungszweck "Verwendung im Course Planner" eingebunden ist, weil dort der Course Planner die Mitgliedschaften vergibt.
+Personen mit der Rolle Einladung, die OpenOlat also nur über eine Einladung nutzen, sehen den Tab nicht. Er fehlt auch bei einer Gruppe, die mit einem Kurs mit dem Verwendungszweck "Verwendung im Course Planner" verbunden ist (der Kurs steht im Tab "Kurse" der Gruppe), weil dort der Course Planner die Mitgliedschaften vergibt.
 
 [Angebotsarten einer Gruppe im Detail >](../groups/Group_Administration/index.de.md#booking)
 
@@ -203,18 +203,18 @@ Ausführliche Informationen über das [Anbieten von Kursen im Katalog finden Sie
 
 Bieten Sie denselben Kurs mehrmals zu verschiedenen Terminen an, verwenden Sie Durchführungen im Course Planner.
 
-Eine Durchführung schreiben Sie im Katalog auch aus, wenn noch unklar ist, ob sie stattfindet, etwa weil das von der Zahl der Buchungen abhängt. Das Angebot für eine Durchführung erstellen Sie deshalb immer in der Durchführung im Course Planner, nicht in einem Kurs, der für diese Durchführung vorgesehen ist. Kurse lassen sich dafür mit dem Verwendungszweck "Verwendung im Course Planner" speziell für Durchführungen vorsehen und haben dann keine eigene Mitgliederverwaltung, siehe [Angebotsarten für Kurse](#offer_types_courses).
+Eine Durchführung schreiben Sie im Katalog auch aus, wenn noch unklar ist, ob sie stattfindet, etwa weil das von der Zahl der Buchungen abhängt. Ein Kurs dafür muss beim Erstellen des Angebots noch nicht existieren. Das Angebot für eine Durchführung erstellen Sie deshalb immer in der Durchführung im Course Planner, nicht in einem Kurs, der für diese Durchführung vorgesehen ist. Kurse lassen sich dafür mit dem Verwendungszweck "Verwendung im Course Planner" speziell für Durchführungen vorsehen und haben dann keine eigene Mitgliederverwaltung, siehe [Angebotsarten für Kurse](#offer_types_courses).
 
 Benutzer:innen buchen eine Durchführung, indem sie sich aus dem Katalog heraus anmelden (wenn sie schon OpenOlat-Benutzer:in sind) oder sich neu registrieren (wenn sie eine passende Durchführung im externen Katalog gefunden haben, den sie ohne Registrierung ansehen können).
 
-Bei einem Angebot "Rechnung" geben die Interessent:innen beim Buchen ihre Rechnungsadresse und weitere Angaben an. OpenOlat erstellt dabei eine Buchungsnummer. Die Angebotsart "Rechnung" gibt es nur bei Durchführungen im Course Planner.
+Bei einem Angebot "Rechnung" geben die Interessent:innen beim Buchen ihre Rechnungsadresse und weitere Angaben an. OpenOlat erstellt dabei eine Buchungsnummer. Die Angebotsart "Rechnung" gibt es nur bei Durchführungen im Course Planner, siehe [Rechnung](#offer_payed_invoice).
 
-Jede Buchung über ein Angebot hält OpenOlat als Buchungsauftrag fest. Der Buchungsauftrag entsteht erst, wenn die Person die Buchung abschliesst. Wählen Sie im Angebot unter "Mitgliedschaft" die Option "Mit Bestätigung", ist die Mitgliedschaft der buchenden Person danach ausstehend, bis jemand sie akzeptiert oder ablehnt. Das tun zwei Stellen:
+Jede Buchung über ein Angebot hält OpenOlat als Buchungsauftrag fest. Der Buchungsauftrag entsteht erst, wenn die Person die Buchung abschliesst. Wählen Sie im Angebot der Durchführung, gleich welcher Angebotsart, unter "Mitgliedschaft" die Option "Mit Bestätigung", ist die Mitgliedschaft der buchenden Person danach ausstehend, bis jemand sie akzeptiert oder ablehnt. Das geht an zwei Orten:
 
 * **Im Course Planner:** Wer die Mitglieder der Durchführung verwaltet, wählt über der Mitgliederliste "Ausstehend" und entscheidet mit "Akzeptieren" oder "Ablehnen", für alle Personen auf einmal mit "Alle akzeptieren":<br>
 `Course Planner > Durchführungen > "Ihre Durchführung" > Tab Mitglieder`<br>
 Siehe [Tab Mitglieder](../area_modules/Course_Planner_Implementations.de.md#tab_members).
-* **Im Coaching:** Linienvorgesetzte und Ausbildungsverantwortliche mit den Rechten "Buchungen anzeigen" und "Ausstehende Kursbuchungen" entscheiden im Tab "Buchungen" der Person, siehe [Ausstehende Mitgliedschaften genehmigen](../area_modules/Coaching_People.de.md#linemanager_educationmanager_confirm_membership).
+* **Im Coaching:** Ist das Bezahlungsmodul Rechnung eingeschaltet, entscheiden auch Linienvorgesetzte und Ausbildungsverantwortliche mit den Rechten "Buchungen anzeigen" und "Ausstehende Kursbuchungen" in der Detailansicht der buchenden Person im Tab "Buchungen", siehe [Ausstehende Mitgliedschaften genehmigen](../area_modules/Coaching_People.de.md#linemanager_educationmanager_confirm_membership).
 
 Mit der Option "Standard" ist die Mitgliedschaft gleich nach der Buchung aktiv.
 
@@ -222,7 +222,7 @@ Ob Teilnehmende eine gebuchte Durchführung selbst stornieren dürfen, legen Sie
 
 Braucht eine Durchführung beim Buchen weitere Angaben, etwa Essenswünsche oder Vorkenntnisse, kann ein Angebot der Durchführung Formulare verlangen. Die buchende Person füllt sie als Schritte beim Buchen aus, die Antworten stehen danach beim Buchungsauftrag. Das ist nur bei Angeboten von Durchführungen im Course Planner möglich, nicht bei Kursangeboten und nicht bei der Angebotsart PayPal Checkout. [Formulare für Buchungsaufträge >](../area_modules/Course_Planner_Implementations.de.md#booking_order_forms) [:octicons-tag-16:{ title="ab Release 21.1 (OO-9724)" }](https://track.frentix.com/issue/OO-9724){:target="_blank"}
 
-Mit Formularen wird die Buchung zu einem Assistenten, und der Buchungsauftrag entsteht erst im letzten Schritt. [Buchung mit Formularen als Assistent >](../area_modules/catalog2.0_angebote.de.md#offer_booking_wizard) [:octicons-tag-16:{ title="ab Release 21.1 (OO-9742)" }](https://track.frentix.com/issue/OO-9742){:target="_blank"}
+Mit Formularen wird die Buchung zu einem Assistenten mit mehreren Schritten, und der Buchungsauftrag entsteht erst im letzten Schritt. [Buchung mit Formularen als Assistent >](../area_modules/catalog2.0_angebote.de.md#offer_booking_wizard) [:octicons-tag-16:{ title="ab Release 21.1 (OO-9742)" }](https://track.frentix.com/issue/OO-9742){:target="_blank"}
 
 Angebote für Durchführungen erstellen Sie im Course Planner unter:<br>
 `Course Planner > Durchführungen > "Ihre Durchführung" > Tab Katalog > Button Angebote`<br>
@@ -340,7 +340,7 @@ Welche Angebote stornierbar sind, sehen Sie in der Liste der Angebote unter `Cou
 
 Beim Angebot "Rechnung" legen Sie fest, ob Teilnehmende ihre Buchung stornieren dürfen und ob dafür eine Gebühr anfällt.
 
-![Eingeschalteter Schalter "Stornierbar" mit den Stornierungsbedingungen "Mit Gebühr", dem Feld Stornierungsgebühr und der Frist "Kostenlos stornierbar bis Tage vor Start"](assets/offer_concepts_invoice_cancellation_v1_de.png){ class="shadow lightbox" title="Dialog Rechnung" }
+![Mit eingeschaltetem "Stornierbar" und den Stornierungsbedingungen "Mit Gebühr" geben Sie die Stornierungsgebühr und die Zahl der Tage vor dem Start an, bis zu der Teilnehmende kostenlos stornieren](assets/offer_concepts_invoice_cancellation_v1_de.png){ class="shadow lightbox" title="Dialog Rechnung einer Durchführung" }
 
 * **Kostenstelle:** Oberhalb der Stornierungsoptionen ordnen Sie dem Angebot bei Bedarf eine Kostenstelle zu.
 * **Stornierbar:** Mit diesem Schalter bestimmen Sie, ob Teilnehmende ihre Buchung stornieren dürfen. Standardmässig ist er eingeschaltet.
@@ -423,24 +423,24 @@ Mit einem Kreditpunktesystem sammeln Teilnehmende Kreditpunkte über verschieden
 [Course Planner: Übersicht >](../area_modules/Course_Planner/index.de.md)<br>
 [Modul Katalog (Administrationshandbuch) >](../../manual_admin/administration/Modules_Catalog_2.0.de.md)<br>
 [Katalog 2.0 - Sortierung/Reihenfolge >](../area_modules/catalog2.0_sort_offers.de.md)<br>
+[Gruppenadministration >](../groups/Group_Administration/index.de.md)<br>
 [Kurseinstellungen - Tab Freigabe >](../learningresources/Course_Settings_Share/index.de.md)<br>
 [Angebotsarten >](../learningresources/Offer_Types.de.md)<br>
 [Zugangskonfiguration / Freigabe >](../learningresources/Access_configuration.de.md)<br>
-[Rollen und Rechte: Gastzugang >](guest_access.de.md)<br>
 [Lernpfadkurs - Überblick >](../learningresources/Learning_path_course/index.de.md)<br>
+[Rollen und Rechte: Gastzugang >](guest_access.de.md)<br>
 [Katalog 2.0 - Angebote >](../area_modules/catalog2.0_angebote.de.md)<br>
 [Course Planner: Durchführungen >](../area_modules/Course_Planner_Implementations.de.md)<br>
 [Coaching - Personen >](../area_modules/Coaching_People.de.md)<br>
 [Gruppenmitglied werden >](../groups/Group_Membership.de.md)<br>
-[Gruppenadministration >](../groups/Group_Administration/index.de.md)<br>
 [Rollen und Rechte: Welche Rollen gibt es? >](Roles/index.de.md)<br>
 [PayPal Konfiguration (Administrationshandbuch) >](../../manual_admin/administration/Payment_PayPal.de.md)<br>
 [Bezahlungsmodule: Rechnung (Administrationshandbuch) >](../../manual_admin/administration/Payment_Invoice.de.md)<br>
+[Allgemeine Funktionen: Infoseite >](../learningresources/General_Functions_Infopage.de.md)<br>
+[Gruppe verlassen >](../groups/Leave_a_Group.de.md)<br>
 [e-Assessment Administration: Kreditpunkte >](../../manual_admin/administration/e-Assessment_Credit_Points.de.md)<br>
 [Kurseinstellungen - Tab Bewertung >](../learningresources/Course_Settings_Assessment/index.de.md)<br>
-[Persönliche Erfolge/Leistungen: Kreditpunkte >](../personal_menu/Credit_Points.de.md)<br>
-[Allgemeine Funktionen: Infoseite >](../learningresources/General_Functions_Infopage.de.md)<br>
-[Gruppe verlassen >](../groups/Leave_a_Group.de.md)
+[Persönliche Erfolge/Leistungen: Kreditpunkte >](../personal_menu/Credit_Points.de.md)
 
 **Weiterführend**<br>
 [Wie zeige ich meine Kurse im OpenOlat-Katalog? >](../../manual_how-to/catalog/catalog.de.md)<br>
