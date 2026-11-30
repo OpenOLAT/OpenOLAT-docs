@@ -45,7 +45,7 @@ Mehr Informationen zum Einsatz und zur Erstellung von Tests finden Sie im Kapite
 
 :o_icon_o_FileResource-IMSCP_icon:
 
-Ein Content-Packaging (kurz CP) ist ein Lerninhalt in einem standardisierten E-Learning-Format. Die Spezifikation dieses Datenformats stammt wie bei Tests vom [IMS bzw. 1EdTech Consortium](https://de.wikipedia.org/wiki/IMS_Content_Packaging "IMS bzw. 1EdTech Consortium"). OpenOlat unterstützt die IMS-CP Version 1.1.2. Einen CP-Lerninhalt verwenden Sie in OpenOlat-Kursen und ebenso in anderen LMS (Learning-Management-Systemen). In einen Kurs binden Sie ihn mit dem Kursbaustein "CP-Lerninhalt" ein. Wie Sie einen CP-Lerninhalt erstellen, beschreibt das Kapitel ["CP-Lerninhalt erstellen"](../learningresources/CP_Editor.de.md).
+Ein Content-Packaging (kurz CP) ist ein Lerninhalt in einem standardisierten E-Learning-Format. Die Spezifikation dieses Datenformats stammt wie bei Tests vom [IMS bzw. 1EdTech Consortium](https://de.wikipedia.org/wiki/IMS_Content_Packaging "IMS bzw. 1EdTech Consortium"). OpenOlat unterstützt IMS CP 1.1. Einen CP-Lerninhalt verwenden Sie in OpenOlat-Kursen und ebenso in anderen LMS (Learning-Management-Systemen). In einen Kurs binden Sie ihn mit dem Kursbaustein "CP-Lerninhalt" ein. Wie Sie einen CP-Lerninhalt erstellen, beschreibt das Kapitel ["CP-Lerninhalt erstellen"](../learningresources/CP_Editor.de.md).
 
 Im Autorenbereich zeigt OpenOlat CP-Lerninhalte mit dem Symbol eines Archivs. Dasselbe Symbol tragen [SCORM-Lerninhalte](#scorm). Welcher der beiden Typen es ist, zeigt der Name: Zeigen Sie in der Spalte "Typ" mit der Maus auf das Symbol, nennt OpenOlat "CP-Lerninhalt" oder "SCORM 1.2".
 

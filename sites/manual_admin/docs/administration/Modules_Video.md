@@ -13,7 +13,7 @@ The frentix cloud transcoding service can also automatically generate subtitles 
 
 !!! info "frentix customers"
 
-    For frentix customers, their customer advisor at frentix takes care of the activation.
+    For frentix customers, their customer advisor at frentix takes care of the activation of the frentix cloud transcoding service.
 
 !!! info "Important"
 
@@ -62,7 +62,7 @@ In the "Pending transcodings" tab you see which videos are still waiting for the
 
 ## Tab Failed transcodings [:octicons-tag-16:{ title="from Release 11.3 (OO-2483)" }](https://track.frentix.com/issue/OO-2483){:target="_blank"} {: #failed_transcodings}
 
-In the "Failed transcodings" tab you find the transcodings that did not succeed. The "Reason of failure" column states the reason: "Master file damaged", "Poor quality" or "Timeout". With "Re-transcode" you start the transcoding again, with "Delete" you remove it.
+In the "Failed transcodings" tab you find the transcodings that did not succeed. The "Reason of failure" column states the reason: "Master file damaged", "Poor quality" or "Timeout". The external transcoding service sets the reason "Poor quality" if the transcoded file would be larger than the original file. With "Re-transcode" you start the transcoding again, with "Delete" you remove it.
 
 ![List of failed transcodings without entries, below the refresh button](assets/video_tab_failed_transcodings_v1_en.png){ class="shadow lightbox" title="Failed transcodings tab in the Video module" }
 

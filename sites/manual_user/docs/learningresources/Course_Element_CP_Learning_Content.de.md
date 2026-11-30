@@ -12,7 +12,7 @@ Verwendungszweck | Anzeige von Lerninhalt im IMS-CP-Format
 Bewertbar | nein
 Spezialität / Hinweis |
 
-Nutzen Sie den Kursbaustein "CP-Lerninhalt", um ein Content Package (CP) in Ihren Kurs einzubinden: ein Paket aus Lernseiten mit eigener Struktur im Format IMS Content Packaging (IMS-CP, Version 1.1.2). Das CP erstellen Sie entweder direkt in OpenOlat, wie es die Anleitung "[Wie erstelle ich ein Content Package?](../../manual_how-to/content_package/content_package.de.md)" erklärt, oder mit einem anderen Werkzeug ausserhalb von OpenOlat. Ein extern erstelltes CP laden Sie im Tab "Lerninhalt" als ZIP-Datei hoch, die die Datei "imsmanifest.xml" enthält.
+Nutzen Sie den Kursbaustein "CP-Lerninhalt", um ein Content Package (CP) in Ihren Kurs einzubinden: ein Paket aus Lernseiten mit eigener Struktur im Format IMS Content Packaging (IMS CP 1.1). Das CP erstellen Sie entweder direkt in OpenOlat, wie es die Anleitung "[Wie erstelle ich ein Content Package?](../../manual_how-to/content_package/content_package.de.md)" erklärt, oder mit einem anderen Werkzeug ausserhalb von OpenOlat. Ein extern erstelltes CP laden Sie im Tab "Lerninhalt" als ZIP-Datei hoch, die die Datei "imsmanifest.xml" enthält.
 
 Den Kursbaustein konfigurieren Sie im Kurseditor in den Tabs "Lerninhalt" und "Anzeige Inhalt":<br>
 `Kurs > Administration > Kurseditor > Kursbaustein "CP-Lerninhalt"`

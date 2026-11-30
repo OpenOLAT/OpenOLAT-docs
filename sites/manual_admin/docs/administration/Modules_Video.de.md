@@ -13,7 +13,7 @@ Der frentix Cloud-Transcodingservice kann beim Transkodieren zusätzlich automat
 
 !!! info "frentix-Kund:innen"
 
-    Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Aktivierung.
+    Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Aktivierung des frentix Cloud-Transcodingservice.
 
 !!! info "Wichtig"
 
@@ -61,7 +61,7 @@ Im Tab "Warteschlange" sehen Sie, welche Videos noch auf ihre Transkodierung war
 
 ## Tab Fehlgeschlagene Transcodings [:octicons-tag-16:{ title="ab Release 11.3 (OO-2483)" }](https://track.frentix.com/issue/OO-2483){:target="_blank"} {: #failed_transcodings}
 
-Im Tab "Fehlgeschlagene Transcodings" finden Sie die Transkodierungen, die nicht gelungen sind. Die Spalte "Ursache des Fehlers" nennt den Grund: "Stammdatei beschädigt", "Schlechte Qualität" oder "Zeitüberschreitung". Mit "erneut transcodieren" starten Sie die Transkodierung noch einmal, mit "Löschen" entfernen Sie sie.
+Im Tab "Fehlgeschlagene Transcodings" finden Sie die Transkodierungen, die nicht gelungen sind. Die Spalte "Ursache des Fehlers" nennt den Grund: "Stammdatei beschädigt", "Schlechte Qualität" oder "Zeitüberschreitung". Den Grund "Schlechte Qualität" setzt der externe Transcodingservice, wenn die transkodierte Datei grösser wäre als die Originaldatei. Mit "erneut transcodieren" starten Sie die Transkodierung noch einmal, mit "Löschen" entfernen Sie sie.
 
 ![Liste der fehlgeschlagenen Transkodierungen ohne Einträge, darunter die Schaltfläche neu laden](assets/video_tab_failed_transcodings_v1_de.png){ class="shadow lightbox" title="Tab Fehlgeschlagene Transcodings im Modul Video" }
 

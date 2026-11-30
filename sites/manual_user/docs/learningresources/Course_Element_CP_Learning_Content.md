@@ -12,7 +12,7 @@ Purpose | Display learning content in IMS CP format
 Assessable | no
 Specialty / Note | 
 
-Use the "CP learning content" course element to embed a content package (CP) in your course: a package of learning pages with its own structure in the IMS Content Packaging format (IMS-CP, version 1.1.2). You create the CP either directly in OpenOlat, as explained in the guide "[How do I create a Content Package?](../../manual_how-to/content_package/content_package.md)", or with another tool outside of OpenOlat. You upload an externally created CP in the "Learning content" tab as a ZIP file that contains the file "imsmanifest.xml".
+Use the "CP learning content" course element to embed a content package (CP) in your course: a package of learning pages with its own structure in the IMS Content Packaging format (IMS CP 1.1). You create the CP either directly in OpenOlat, as explained in the guide "[How do I create a Content Package?](../../manual_how-to/content_package/content_package.md)", or with another tool outside of OpenOlat. You upload an externally created CP in the "Learning content" tab as a ZIP file that contains the file "imsmanifest.xml".
 
 You configure the course element in the course editor in the tabs "Learning content" and "Display content":<br>
 `Course > Administration > Course editor > Course element "CP learning content"`
