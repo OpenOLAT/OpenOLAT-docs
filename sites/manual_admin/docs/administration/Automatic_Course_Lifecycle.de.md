@@ -24,7 +24,7 @@ Ein Kurs verlässt den Betrieb in drei Schritten, damit sich ein Fehlgriff bis z
 
 ## Konfiguration {: #configuration}
 
-Mit der Konfiguration legen Sie fest, welche Schritte der tägliche Lauf ausführt und wie lange ein Kurs vor jedem Schritt wartet. Das Formular "Automatische Verwaltung des Lebenszyklus" enthält dafür drei Kontrollkästchen, eines pro Schritt. Sobald Sie ein Kontrollkästchen wählen, erscheinen dahinter eine ganze Zahl als Pflichtfeld und eine Einheit: Tag, Woche, Monat oder Jahr.
+Mit der Konfiguration legen Sie fest, welche Schritte der tägliche Lauf ausführt und wie lange ein Kurs vor jedem Schritt wartet. Das Formular "Automatische Verwaltung des Lebenszyklus" enthält dafür drei Kontrollkästchen, eines pro Schritt. Sobald Sie ein Kontrollkästchen wählen, erscheinen dahinter eine ganze Zahl als Pflichtfeld und eine Einheit: Tag, Woche, Monat oder Jahr. Sind "Beendet" und "Löschen (Papierkorb)" beide eingeschaltet, muss die Frist für den Papierkorb länger sein als die Frist für "Beendet". Sonst markiert OpenOlat das Feld der Papierkorb-Frist mit einer Fehlermeldung und speichert die Konfiguration nicht. Für "Endgültig löschen" gilt keine solche Bedingung.
 
 ![Die Schritte Beendet, Löschen (Papierkorb) und Endgültig löschen je mit einem Kontrollkästchen einschalten und dahinter die Frist aus Zahl und Einheit festlegen](assets/automatic_course_lifecycle_config_v2_de.png){ class="shadow lightbox" title="Formular Automatische Verwaltung des Lebenszyklus unter Administration > Lebenszyklen > Kurse · 2026.11.27" }
 

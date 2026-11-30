@@ -54,8 +54,8 @@ nav:
       - Module OAI PMH: "administration/Modules_OAI.md"
     - Life cycles:
       - "administration/Life_cycles_-_Administration/index.md"
-      - Automatic Group Life Cycle: "administration/Automatic_Group_Lifecycle.md"
-      - Automatic Course Life Cycle: "administration/Automatic_Course_Lifecycle.md"
+      - Groups: "administration/Automatic_Group_Lifecycle.md"
+      - Courses: "administration/Automatic_Course_Lifecycle.md"
     - Payment modules:
       - "administration/Payment_modules/index.md"
       - Invoice: "administration/Payment_Invoice.md"

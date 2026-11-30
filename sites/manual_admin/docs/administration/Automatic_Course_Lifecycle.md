@@ -24,7 +24,7 @@ A course leaves operation in three steps, so that a mistake can be undone up to 
 
 ## Configuration {: #configuration}
 
-With the configuration you define which steps the daily run carries out and how long a course waits before each step. The form "Automatic Life-cycle management" contains three checkboxes for this, one per step. As soon as you select a checkbox, a whole number as a mandatory field and a unit appear behind it: Day, Week, Month or Year.
+With the configuration you define which steps the daily run carries out and how long a course waits before each step. The form "Automatic Life-cycle management" contains three checkboxes for this, one per step. As soon as you select a checkbox, a whole number as a mandatory field and a unit appear behind it: Day, Week, Month or Year. If "Finished" and "Delete (Trash)" are both switched on, the period for the trash must be longer than the period for "Finished". Otherwise OpenOlat marks the field of the trash period with an error message and does not save the configuration. No such condition applies to "Delete permanently".
 
 ![Switch on the steps Finished, Delete (Trash) and Delete permanently, each with a checkbox, and set the period made of number and unit behind it](assets/automatic_course_lifecycle_config_v2_en.png){ class="shadow lightbox" title="Form Automatic Life-cycle management under Administration > Life cycles > Courses · 2026.11.27" }
 
