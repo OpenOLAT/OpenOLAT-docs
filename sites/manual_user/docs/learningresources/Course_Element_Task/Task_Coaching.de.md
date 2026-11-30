@@ -1,6 +1,6 @@
 # Aufgabe betreuen {: #coach_task}
 
-Diese Seite richtet sich an Betreuer:innen. Sie beschreibt, wie Sie im [Kursbaustein "Aufgabe"](index.de.md) den Stand aller Teilnehmenden überblicken, die Zuweisung der Aufgaben und die Abgaben kontrollieren und eine Abgabe erneut öffnen. Wie Sie ein Peer-Review betreuen, beschreibt die Seite [Aufgabe mit Peer-Review](Task_Peer_Review.de.md), wie Sie Abgaben bewerten, die Seite [Aufgaben bewerten](../Assess_tasks.de.md).
+Diese Seite richtet sich an Betreuer:innen und Kursbesitzer:innen. Sie beschreibt, wie Sie im [Kursbaustein "Aufgabe"](index.de.md) den Stand aller Teilnehmenden überblicken, die Zuweisung der Aufgaben und die Abgaben kontrollieren und eine Abgabe erneut öffnen. Wie Sie ein Peer-Review betreuen, beschreibt die Seite [Aufgabe mit Peer-Review](Task_Peer_Review.de.md), wie Sie Abgaben bewerten, die Seite [Aufgaben bewerten](../Assess_tasks.de.md).
 
 Sie arbeiten bei geschlossenem Kurseditor direkt im Kursbaustein. Der Tab "Teilnehmer:innen" listet die Teilnehmenden mit dem Schritt, in dem sie sich befinden:<br>
 `Kurs > "Titel des Kursbausteins" > Tab "Teilnehmer:innen"`
@@ -35,19 +35,23 @@ Neben "Teilnehmer:innen" zeigt der Kursbaustein immer den Tab "Übersicht", beim
 
 Reiter über der Liste grenzen die Personen ein. "Favoriten" zeigt die Personen, die Sie als Favoriten markiert haben, "Alle" zeigt alle. Im Lernpfadkurs blendet "Relevant" die Personen aus, die vom Kursbaustein ausgenommen sind, und "Ausgenommen" zeigt genau diese. In herkömmlichen Kursen erscheint "Relevant", sobald Einträge "Aus Teilnehmer:innenansicht" vorliegen, und blendet diese aus. Ist die [Zuweisung Betreuende/Teilnehmende](Task_Setup.de.md#workflow_coaching) eingeschaltet, zeigt "Mir zugewiesen" die Personen, die Sie betreuen.
 
-![Spalte "Schritt" zeigt je Person den erreichten Workflow-Schritt, ein Info-Symbol markiert nötige Aktionen](../assets/task_correction_DE.png){ class="shadow lightbox" title="Tab Teilnehmer:innen in der Kursansicht" }
+![Spalte "Schritt" zeigt je Person den erreichten Schritt des Workflows, das Info-Symbol markiert die Personen, bei denen eine Aktion von Ihnen nötig ist](../assets/task_coaching_participants_v1_de.png){ class="shadow lightbox" title="Kursbaustein Aufgabe, Tab Teilnehmer:innen · 2026.11.30" }
 
 Beim [Kursbaustein "Gruppenaufgabe"](../Course_Element_Grouptask.de.md#tab_assessment) listet der Tab "Teilnehmer:innen" Gruppen statt Personen, mit den Spalten "Schritt" und "Abgabedatum".
 
 ### Spalten {: #coach_overview_columns}
 
-Die Spalte "Schritt" zeigt, in welchem Schritt des Workflows eine Person steht. Wer noch keine Aufgabe hat, steht im Schritt "Zuweisung". Das Symbol :o_icon_o_icon_info: vor dem Schritt zeigt, dass eine Aktion von Ihnen nötig ist: in den Schritten "Feedback", "Korrektur", "Peer-Review" und "Bewertung". Ob im Schritt "Lösung" eine Bewertung nötig ist, hängt von der Konfiguration der Aufgabe ab. Erfasste Punkte allein schliessen die Bewertung nicht ab: Der Schritt "Bewertung" bleibt stehen, bis Sie die Bewertung abschliessen, bei eingeschalteter Musterlösung der Schritt "Lösung". Danach zeigt die Spalte "Bewertet".
+Die Spalte "Schritt" zeigt, in welchem Schritt des Workflows eine Person steht. Wer noch keine Aufgabe hat, steht im Schritt "Zuweisung". Das Symbol :o_icon_o_icon_info: vor dem Schritt zeigt, dass eine Aktion von Ihnen nötig ist: in den Schritten "Feedback", "Korrektur", "Peer-Review" und "Bewertung". Ist im Tab "Workflow" des Kurseditors neben der Bewertung auch die Musterlösung eingeschaltet, bleibt eine Person bis zum Abschluss der Bewertung im Schritt "Lösung". Dort steht kein Symbol, obwohl die Bewertung noch aussteht. Erfasste Punkte allein schliessen die Bewertung nicht ab. Erst wenn Sie die Bewertung abschliessen, zeigt die Spalte "Schritt" "Bewertet".
 
-Die Spalte "Abgabedatum" zeigt, wann eine Person abgegeben hat. Ging die Abgabe nach der Abgabefrist ein, steht daneben "Verspätet", ging sie innerhalb einer verlängerten Frist ein, "Verlängert". Wurde die Abgabe ohne Dokumente abgeschlossen, zum Beispiel nach Ablauf der Abgabefrist, zeigt die Spalte "Nicht abgegeben".
+Die Spalte "Abgabedatum" zeigt, wann eine Person abgegeben hat. Ging die Abgabe nach der Abgabefrist ein, steht daneben "Verspätet", ging sie innerhalb einer verlängerten Frist ein, "Verlängert". Wurde die Abgabe ohne Dokumente abgeschlossen, durch OpenOlat nach Ablauf der Abgabefrist oder durch Sie mit "Dokument(e) einziehen", zeigt die Spalte "Nicht abgegeben".
 
-Ist im Tab "Workflow" die Zuweisung Betreuende/Teilnehmende eingeschaltet, zeigt die Spalte "Betreuer:in", wer eine Person betreut. Die Zuordnung selbst nehmen Kursbesitzer:innen über die [Tabelle "Zuweisung Betreuende/Teilnehmende"](Task_Setup.de.md#coach_assignment_table) vor.
+Ist im Tab "Workflow" des Kurseditors die Zuweisung Betreuende/Teilnehmende eingeschaltet, zeigt die Spalte "Betreuer:in", wer eine Person betreut. Die Zuordnung selbst legen Kursbesitzer:innen in der [Tabelle "Zuweisung Betreuende/Teilnehmende"](Task_Setup.de.md#coach_assignment_table) fest.
 
-Weitere Spalten wie "Punkte", "Bestanden" und "Status" blenden Sie über :o_icon_o_icon_customize: ein oder aus.
+Ist im Tab "Workflow" des Kurseditors die Aufgabenstellung eingeschaltet, zeigt die Spalte "Aufgabe", welche Aufgabe eine Person gewählt oder erhalten hat. Den Dateinamen der Aufgabe zeigt die Spalte "Datei", die Sie bei Bedarf einblenden.
+
+Die Spalte "Freigabe Bewertung" zeigt je Person, ob die Bewertung für sie freigegeben ist: :o_icon_o_icon_results_visible: freigegeben, :o_icon_o_icon_results_hidden: noch nicht freigegeben. Im Spaltenkopf steht statt des Namens das Symbol :o_icon_o_icon_results_hidden:. Freigeben und zurückziehen können Sie mit den [Aktionen](#coach_overview_actions) "Freigeben" und "Freigabe zurückziehen" nach Zeilenauswahl.
+
+Weitere Spalten wie "Punkte", "Bestanden" und "Status" blenden Sie über :o_icon_o_icon_customize: ein oder aus. Die Spalte "Status" zeigt den Stand der Bewertung, etwa "Korrigieren" oder "Bewertet", die Spalte "Schritt" dagegen den Schritt des Workflows.
 
 ### Aktionen {: #coach_overview_actions}
 
@@ -56,12 +60,12 @@ Mit Klick auf eine Person öffnen Sie ihren Workflow. Dort laden Sie je nach Kon
 Um mehrere Personen auf einmal zu bearbeiten, wählen Sie die Zeilen aus. Über der Liste erscheinen dann die Aktionen, die zur Konfiguration der Aufgabe passen:
 
 * **Bewertung abschliessen**: schliesst die Bewertung der gewählten Personen ab.
-* **Freigeben** und **Freigabe zurückziehen**: machen die Bewertung für die gewählten Personen sichtbar oder verbergen sie wieder. Betreuer:innen sehen beide Aktionen, wenn Kursbesitzer:innen ihnen im [Abschnitt Berechtigungen](../Course_Settings_Assessment/index.de.md#section_assessment_rights) "Bewertung freigeben" erlauben.
+* **Freigeben** und **Freigabe zurückziehen**: machen die Bewertung für die gewählten Personen sichtbar oder verbergen sie wieder. Betreuer:innen sehen beide Aktionen, solange Kursbesitzer:innen ihnen im [Abschnitt Berechtigungen](../Course_Settings_Assessment/index.de.md#section_assessment_rights) "Bewertung freigeben" nicht entziehen; in einem neuen Kurs ist die Option eingeschaltet.
 * **Verlängern**: verschiebt die Fristen der gewählten Personen. Die Aktion steht bei festen Fristen bereit. Bei einem [relativen Datum](Task_Setup.de.md#workflow_relative_dates) verlängern Sie je Person über :o_icon_o_icon_actions:.
 * **Resultate exportieren**: lädt die Dokumente der gewählten Personen als ZIP-Datei herunter.
 * **E-Mail**: schreibt den gewählten Personen eine E-Mail.
 
-![Aktionsleiste nach Zeilenauswahl mit "Bewertung abschliessen", "Freigeben", "Freigabe zurückziehen", "Verlängern", "Resultate exportieren" und "E-Mail"](../assets/task_coach_bulk_actions_de.png){ class="shadow lightbox" title="Aktionsleiste im Tab Teilnehmer:innen" }
+![Nach Auswahl einer Zeile stehen über der Liste "Bewertung abschliessen", "Freigeben", "Freigabe zurückziehen", "Verlängern", "Resultate exportieren" und "E-Mail" bereit](../assets/task_coaching_bulk_actions_v1_de.png){ class="shadow lightbox" title="Kursbaustein Aufgabe, Tab Teilnehmer:innen, Aktionen nach Zeilenauswahl · 2026.11.30" }
 
 Alle Abgaben auf einmal laden Sie mit dem Button "Resultate exportieren" oberhalb der Reiter herunter. Die ZIP-Datei enthält je Person einen Unterordner, benannt nach Nachname, Vorname und Benutzername. Dazu kommt ein Excel-Report: Er führt für jeden eingeschalteten Schritt des Workflows eine eigene Datumsspalte, also genau für die Schritte, welche die Spalte "Schritt" anzeigt. Ist die Zuweisung Betreuende/Teilnehmende eingeschaltet, nennt der Report zudem die zugewiesene betreuende Person. Die einzelnen Spalten sind unter [Excel-Report der Resultate](../Assessing_tasks_and_group_tasks.de.md#results_export) beschrieben. Der Button "Statistik" daneben öffnet die Statistik des Kursbausteins.
 
@@ -101,7 +105,7 @@ Rund um die Abgabefrist prüfen Sie, ob die Abgaben vollständig und rechtzeitig
 
     Eine Verlängerung richten auch Betreuer:innen ein. Die Abgabefrist selbst legen nur Kursbesitzer:innen im [Tab "Workflow"](Task_Setup.de.md#workflow_submission) fest.
 
-!!! note "Hinweis"
+!!! tip "Tipp"
 
     In Kursen ohne festes Ende passt eine einheitliche Abgabefrist selten. Mit einem [relativen Datum](Task_Setup.de.md#workflow_relative_dates) gilt die Frist für jede Person ab ihrem ersten Kursbesuch oder ab ihrer Einschreibung. Eine Alternative kann in diesem Fall ein Zertifikat mit Rezertifizierung sein.
 
@@ -115,7 +119,7 @@ Eine Person hat aus Versehen abgegeben, oder Sie möchten bei einer abgeschlosse
 2. Klicken Sie im Schritt "Abgabe" auf "Abgabe erneut öffnen".
 3. Bestätigen Sie die Meldung mit "Ok". Die eingereichten Dokumente sind danach für Sie nicht mehr zugänglich, die Person kann sie bearbeiten und muss sie erneut abgeben. Hat die Person aus Versehen abgegeben, sind Sie hier fertig.
 
-    ![Meldung nennt die Folgen des erneuten Öffnens: Dokumente nicht mehr zugänglich, erneute Abgabe nötig, Abgabefrist prüfen: Dialog Abgabe erneut öffnen](../assets/Task_reopen_submission_de.png){ class="shadow lightbox aside-right-sm" }
+    ![Meldung nennt vor dem Bestätigen die Folgen des erneuten Öffnens: Dokumente für Sie nicht mehr zugänglich, erneute Abgabe nötig, Abgabefrist prüfen](../assets/task_coaching_reopen_submission_v1_de.png){ class="shadow lightbox" title="Kursbaustein Aufgabe, Dialog Abgabe erneut öffnen · 2026.11.30" }
 
 4. Um Feedback-Dokumente zu ändern, klicken Sie im Schritt "Abgabe" auf "Dokument(e) einziehen" und bestätigen die Meldung. Die Dokumente der Person stehen Ihnen wieder zur Verfügung, und die Aufgabe geht in den Schritt "Rückgabe und Feedback".
 5. Bearbeiten, ersetzen, ergänzen oder löschen Sie im Schritt "Rückgabe und Feedback" die Feedback-Dokumente.

@@ -41,7 +41,7 @@ Punkte und Feedback gelten für die ganze Gruppe und lassen sich für einzelne G
 
 Bei geschlossenem Editor zeigt der Kursbaustein unter "Teilnehmer:innen" die zugeordneten _Gruppen_, die Sie auswählen und bewerten. Beim Bewerten legen Sie mit der Option "Für die ganze Gruppe" fest, ob die Bewertung für alle Gruppenmitglieder gilt oder nur für ein einzelnes Mitglied.
 
-Die Liste zeigt je Gruppe die Spalten "Schritt" und "Abgabedatum". Nach Zeilenauswahl stehen je nach Konfiguration "Verlängern", "Resultate exportieren" und "E-Mail" bereit. Was die Spalten zeigen und wie Sie Zuweisung und Abgabe kontrollieren, beschreibt die Seite [Aufgabe betreuen](Course_Element_Task/Task_Coaching.de.md#coach_overview). Den Tab "Workflow" bei geschlossenem Editor gibt es nur beim Kursbaustein "Aufgabe".
+Die Liste im Tab "Teilnehmer:innen" zeigt je Gruppe die Spalten "Schritt" und "Abgabedatum", bei eingeschalteter Aufgabenstellung zusätzlich "Aufgabe". Sobald für die Aufgabe eine Frist gilt, verlängern Sie die Fristen einer einzelnen Gruppe mit "Verlängern" in der Spalte "Fristen". Nach Zeilenauswahl stehen je nach Konfiguration "Verlängern" für mehrere Gruppen auf einmal, "Resultate exportieren" und "E-Mail" bereit. Was die Spalten zeigen und wie Sie Zuweisung und Abgabe kontrollieren, beschreibt die Seite [Aufgabe betreuen](Course_Element_Task/Task_Coaching.de.md#coach_overview). Einen Tab "Workflow" neben "Teilnehmer:innen" zeigt bei geschlossenem Editor nur der Kursbaustein "Aufgabe".
 
 ### Spalte "Gruppe" im Resultat-Export [:octicons-tag-16:{ title="ab Release 21.0.2 (OO-9601)" }](https://track.frentix.com/issue/OO-9601) {: #results_export}
 

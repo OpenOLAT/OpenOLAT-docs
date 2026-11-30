@@ -11,9 +11,9 @@ In the course, you assess in the tab "Participants" of the course element:<br>
 
 Which tabs, columns and actions are available to you there is described on the page [Supervise a task](Course_Element_Task/Task_Coaching.md#coach_overview).
 
-Clicking on a person opens their workflow. There, depending on the configuration of the task, you upload feedback documents and assign points. With "Finalize assessment" or "Finalize assessment and release" you finalize the assessment, the column "Step" then shows "Graded". Participants see an assessment as soon as it is released.
+Clicking on a person opens their workflow. There, depending on the configuration of the task, you upload feedback documents and assign points. With "Finalize assessment" you finalize the assessment, the column "Step" then shows "Graded". "Finalize assessment and release" releases the assessment in the same step. Participants see an assessment as soon as it is released.
 
-You assess several persons in one go: select the rows and click on "Finalize assessment" or "Release".
+You finalize the assessment of several persons in one go: select the rows and click on "Finalize assessment". With "Release" you make the assessment visible to the selected persons.
 
 ## Further information {: #further_information}
 

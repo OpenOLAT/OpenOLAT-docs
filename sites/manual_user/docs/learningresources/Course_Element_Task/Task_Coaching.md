@@ -1,6 +1,6 @@
 # Supervise a task {: #coach_task}
 
-This page is intended for coaches. It describes how you keep track of all participants in the [course element "Task"](index.md), check the assignment of tasks and the submissions, and reopen a submission. How you supervise a peer review is described on the page [Task with peer review](Task_Peer_Review.md), how you assess submissions on the page [Assess tasks](../Assess_tasks.md).
+This page is intended for coaches and course owners. It describes how you keep track of all participants in the [course element "Task"](index.md), check the assignment of tasks and the submissions, and reopen a submission. How you supervise a peer review is described on the page [Task with peer review](Task_Peer_Review.md), how you assess submissions on the page [Assess tasks](../Assess_tasks.md).
 
 You work directly in the course element with the course editor closed. The tab "Participants" lists the participants with the step they are in:<br>
 `Course > "Title of the course element" > Tab "Participants"`
@@ -35,19 +35,23 @@ Besides "Participants", the course element always shows the tab "Overview", and 
 
 Tabs above the list narrow down the persons. "Favorites" shows the persons you have marked as favorites, "All" shows everyone. In the learning path course, "Relevant" hides the persons who are excluded from the course element, and "Excluded" shows exactly these. In conventional courses, "Relevant" appears as soon as entries "From participant view" exist, and hides them. If the [assignment coaches/participants](Task_Setup.md#workflow_coaching) is switched on, "Assigned to me" shows the persons you coach.
 
-![Column "Step" shows the workflow step reached per person, an info symbol marks required actions](../assets/task_correction.png){ class="shadow lightbox" title="Participants tab in the course view" }
+![Column "Step" shows the workflow step each person has reached, the info symbol marks the persons for whom an action of yours is required](../assets/task_coaching_participants_v1_en.png){ class="shadow lightbox" title="Course element Task, tab Participants · 2026.11.30" }
 
 For the [course element "Group task"](../Course_Element_Grouptask.md#tab_assessment), the tab "Participants" lists groups instead of persons, with the columns "Step" and "Submission date".
 
 ### Columns {: #coach_overview_columns}
 
-The column "Step" shows which step of the workflow a person is in. Anyone who does not have a task yet is in the step "Assignment". The symbol :o_icon_o_icon_info: in front of the step shows that an action of yours is required: in the steps "Review", "Correction", "Peer review" and "Grading". Whether an assessment is required in the step "Solution" depends on the configuration of the task. Entered points alone do not finalize the assessment: the step "Grading" remains until you finalize the assessment, with the sample solution switched on the step "Solution". After that, the column shows "Graded".
+The column "Step" shows which step of the workflow a person is in. Anyone who does not have a task yet is in the step "Assignment". The symbol :o_icon_o_icon_info: in front of the step shows that an action of yours is required: in the steps "Review", "Correction", "Peer review" and "Grading". If the sample solution is switched on besides the grading in the tab "Workflow" of the course editor, a person remains in the step "Solution" until the assessment is finalized. No symbol appears there, although the assessment is still pending. Entered points alone do not finalize the assessment. Only when you finalize the assessment does the column "Step" show "Graded".
 
-The column "Submission date" shows when a person submitted. If the submission arrived after the submission deadline, "Late" appears next to it; if it arrived within an extended deadline, "Extended". If the submission was closed without documents, for example after the submission deadline expired, the column shows "No submission".
+The column "Submission date" shows when a person submitted. If the submission arrived after the submission deadline, "Late" appears next to it; if it arrived within an extended deadline, "Extended". If the submission was closed without documents, by OpenOlat after the submission deadline expired or by you with "Collect document(s)", the column shows "No submission".
 
-If the assignment coaches/participants is switched on in the tab "Workflow", the column "Coach" shows who coaches a person. Course owners make the assignment itself in the [table "Assignment coaches/participants"](Task_Setup.md#coach_assignment_table).
+If the assignment coaches/participants is switched on in the tab "Workflow" of the course editor, the column "Coach" shows who coaches a person. Course owners define the assignment itself in the [table "Assignment coaches/participants"](Task_Setup.md#coach_assignment_table).
 
-You show or hide further columns such as "Points", "Passed" and "Status" via :o_icon_o_icon_customize:.
+If the task assignment is switched on in the tab "Workflow" of the course editor, the column "Task" shows which task a person has chosen or received. The file name of the task is shown in the column "File", which you show if required.
+
+The column "Release assessment" shows per person whether the assessment is released for them: :o_icon_o_icon_results_visible: released, :o_icon_o_icon_results_hidden: not yet released. Instead of the name, the column header shows the symbol :o_icon_o_icon_results_hidden:. You release and withdraw with the [actions](#coach_overview_actions) "Release" and "Withdraw release" after row selection.
+
+You show or hide further columns such as "Points", "Passed" and "Status" via :o_icon_o_icon_customize:. The column "Status" shows the state of the assessment, for example "To review" or "Assessed", whereas the column "Step" shows the step of the workflow.
 
 ### Actions {: #coach_overview_actions}
 
@@ -56,12 +60,12 @@ Clicking on a person opens their workflow. There, depending on the configuration
 To process several persons at once, select the rows. The actions that match the configuration of the task then appear above the list:
 
 * **Finalize assessment**: finalizes the assessment of the selected persons.
-* **Release** and **Withdraw release**: make the assessment visible to the selected persons or hide it again. Coaches see both actions if course owners allow them "release assessment" in the [section User rights](../Course_Settings_Assessment/index.md#section_assessment_rights).
+* **Release** and **Withdraw release**: make the assessment visible to the selected persons or hide it again. Coaches see both actions as long as course owners do not withdraw "release assessment" from them in the [section User rights](../Course_Settings_Assessment/index.md#section_assessment_rights); in a new course the option is switched on.
 * **Extend**: moves the deadlines of the selected persons. The action is available with fixed deadlines. With a [relative date](Task_Setup.md#workflow_relative_dates), you extend per person via :o_icon_o_icon_actions:.
 * **Export results**: downloads the documents of the selected persons as a ZIP file.
 * **E-Mail**: writes an e-mail to the selected persons.
 
-![Action bar after row selection with "Finalize assessment", "Release", "Withdraw release", "Extend", "Export results" and "E-Mail"](../assets/task_coach_bulk_actions_en.png){ class="shadow lightbox" title="Action bar in the Participants tab" }
+![After selecting a row, "Finalize assessment", "Release", "Withdraw release", "Extend", "Export results" and "E-Mail" are available above the list](../assets/task_coaching_bulk_actions_v1_en.png){ class="shadow lightbox" title="Course element Task, tab Participants, actions after row selection · 2026.11.30" }
 
 You download all submissions at once with the button "Export results" above the tabs. The ZIP file contains a subfolder per person, named after last name, first name and username. It also contains an Excel report: it carries a separate date column for every switched-on step of the workflow, that is exactly for the steps that the column "Step" shows. If the assignment coaches/participants is switched on, the report also names the assigned coach. The individual columns are described under [Excel report of the results](../Assessing_tasks_and_group_tasks.md#results_export). The button "Statistic" next to it opens the statistics of the course element.
 
@@ -103,7 +107,7 @@ Around the submission deadline you check whether the submissions have arrived co
     Coaches can also set up an extension. Only course owners define the submission deadline itself, in the [tab "Workflow"](Task_Setup.md#workflow_submission).
 
 
-!!! note "Note"
+!!! tip "Tip"
 
     In courses without a fixed end, a uniform submission deadline rarely fits. With a [relative date](Task_Setup.md#workflow_relative_dates), the deadline applies to each person from their first course visit or from their enrolment. An alternative in this case may be a certificate with recertification.
 
@@ -117,7 +121,7 @@ A person has submitted by accident, or you want to change the feedback documents
 2. In the step "Task submission", click on "Reopen submission".
 3. Confirm the message with "Ok". The submitted documents are then no longer accessible to you, the person can edit them and must submit them again. If the person submitted by accident, you are done here.
 
-    ![Message names the consequences of reopening: documents no longer accessible, resubmission required, check submission deadline: dialogue Reopen submission](../assets/Task_reopen_submission.png){ class="shadow lightbox aside-right-sm" }
+    ![Before you confirm, the message names the consequences of reopening: documents no longer accessible to you, resubmission required, check the submission deadline](../assets/task_coaching_reopen_submission_v1_en.png){ class="shadow lightbox" title="Course element Task, dialog Reopen submission · 2026.11.30" }
 
 4. To change feedback documents, click on "Collect document(s)" in the step "Task submission" and confirm the message. The documents of the person are available to you again, and the task moves to the step "Return and feedback".
 5. In the step "Return and feedback", edit, replace, add or delete the feedback documents.
@@ -126,7 +130,7 @@ With "Collect document(s)" the submission is closed again. An extended submissio
 
 !!! warning "Attention"
 
-    Between reopening and collecting, the person can edit and submit their documents. If they should not, block the course element beforehand in a conventional course with the option "Blocked for learners": `Course > Administration > Course editor > "Title of the course element" > Tab "Visibility"`. The block applies to all participants; remove it again after the change. The [tab "Visibility"](../General_Configuration_of_Course_Elements.md#access) only exists in conventional courses, in the learning path course you collect the documents right after reopening.
+    Between reopening and collecting, the person can edit and submit their documents. If they should not, block the course element beforehand in a conventional course with the option "Blocked for participants": `Course > Administration > Course editor > "Title of the course element" > Tab "Visibility"`. The block applies to all participants; remove it again after the change. The [tab "Visibility"](../General_Configuration_of_Course_Elements.md#access) only exists in conventional courses, in the learning path course you collect the documents right after reopening.
 
 [To the top of the page ^](#coach_task)
 

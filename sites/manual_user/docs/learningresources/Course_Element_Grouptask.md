@@ -41,7 +41,7 @@ Points and feedback apply to the whole group and can be adjusted for individual 
 
 When the editor is closed, the course element shows the assigned _groups_ under "Participants", which you select and assess. When assessing, you use the option "For the whole group" to define whether the assessment applies to all group members or only to a single member.
 
-The list shows the columns "Step" and "Submission date" per group. After row selection, "Extend", "Export results" and "E-Mail" are available depending on the configuration. What the columns show and how you check assignment and submission is described on the page [Supervise a task](Course_Element_Task/Task_Coaching.md#coach_overview). The tab "Workflow" with the editor closed only exists for the course element "Task".
+The list in the tab "Participants" shows the columns "Step" and "Submission date" per group, with the task assignment switched on also "Task". As soon as a deadline applies to the task, you extend the deadlines of a single group with "Extend" in the column "Deadlines". After row selection, "Extend" for several groups at once, "Export results" and "E-Mail" are available depending on the configuration. What the columns show and how you check assignment and submission is described on the page [Supervise a task](Course_Element_Task/Task_Coaching.md#coach_overview). With the editor closed, only the course element "Task" shows a tab "Workflow" next to "Participants".
 
 ### Column "Group" in the result export [:octicons-tag-16:{ title="from Release 21.0.2 (OO-9601)" }](https://track.frentix.com/issue/OO-9601) {: #results_export}
 

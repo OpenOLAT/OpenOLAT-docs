@@ -11,9 +11,9 @@ Im Kurs bewerten Sie im Tab "Teilnehmer:innen" des Kursbausteins:<br>
 
 Welche Tabs, Spalten und Aktionen Ihnen dort zur Verfügung stehen, beschreibt die Seite [Aufgabe betreuen](Course_Element_Task/Task_Coaching.de.md#coach_overview).
 
-Mit Klick auf eine Person öffnen Sie ihren Workflow. Dort laden Sie je nach Konfiguration der Aufgabe Feedback-Dokumente hoch und vergeben Punkte. Mit "Bewertung abschliessen" oder "Bewertung abschliessen und freigeben" schliessen Sie die Bewertung ab, die Spalte "Schritt" zeigt danach "Bewertet". Die Teilnehmenden sehen eine Bewertung, sobald sie freigegeben ist.
+Mit Klick auf eine Person öffnen Sie ihren Workflow. Dort laden Sie je nach Konfiguration der Aufgabe Feedback-Dokumente hoch und vergeben Punkte. Mit "Bewertung abschliessen" schliessen Sie die Bewertung ab, die Spalte "Schritt" zeigt danach "Bewertet". "Bewertung abschliessen und freigeben" gibt die Bewertung im selben Schritt frei. Die Teilnehmenden sehen eine Bewertung, sobald sie freigegeben ist.
 
-Mehrere Personen bewerten Sie in einem Durchgang: Wählen Sie die Zeilen aus und klicken Sie auf "Bewertung abschliessen" oder "Freigeben".
+Die Bewertung mehrerer Personen schliessen Sie in einem Durchgang ab: Wählen Sie die Zeilen aus und klicken Sie auf "Bewertung abschliessen". Mit "Freigeben" machen Sie die Bewertung für die gewählten Personen sichtbar.
 
 ## Weiterführende Informationen {: #further_information}
 
