@@ -7,7 +7,7 @@ Mit einem Blog veröffentlichen Sie Einträge (Blogbeiträge) als Text, Bild ode
 Name | Blog
 ---------|----------
 Icon | :o_icon_o_FileResource-BLOG_icon:
-Verfügbar seit | Release 7.1 oder früher
+Verfügbar seit | Release 8.0
 Zweck | Einträge als Text, Bild oder Video zeitlich geordnet veröffentlichen
 Im Kurs | Kursbaustein "Blog" oder Werkzeug "Blog" in der Toolbar des Kurses
 

@@ -7,7 +7,7 @@ With a blog, you publish entries (blog posts) as text, image or video, the lates
 Name | Blog
 ---------|----------
 Icon | :o_icon_o_FileResource-BLOG_icon:
-Available since | Release 7.1 or earlier
+Available since | Release 8.0
 Purpose | Publish entries as text, image or video in chronological order
 In the course | Course element "Blog" or tool "Blog" in the course toolbar
 

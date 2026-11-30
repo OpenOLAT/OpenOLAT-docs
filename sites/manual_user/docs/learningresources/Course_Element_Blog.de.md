@@ -5,7 +5,7 @@
 Name | Blog
 ---------|----------
 Icon | :o_icon_o_blog_icon:
-Verfügbar seit | Release 7.1 oder früher
+Verfügbar seit | Release 8.0
 Funktionsgruppe | Wissensvermittlung
 Verwendungszweck | Information von Teilnehmenden über aktuelle Themen
 Bewertbar | nein

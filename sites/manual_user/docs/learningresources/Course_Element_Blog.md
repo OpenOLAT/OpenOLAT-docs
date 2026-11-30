@@ -5,7 +5,7 @@
 Name | Blog
 ---------|----------
 Icon | :o_icon_o_blog_icon:
-Available since | Release 7.1 or earlier
+Available since | Release 8.0
 Functional group | Knowledge transfer
 Purpose | Information of participants about current topics
 Assessable | no
