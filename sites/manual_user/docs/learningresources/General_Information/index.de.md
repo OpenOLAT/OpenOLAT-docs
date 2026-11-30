@@ -39,7 +39,7 @@ Mehr dazu finden Sie auf den Seiten [Kursbausteine im Überblick](../Course_Elem
 Wer Ihren Kurs öffnen darf, legen Sie in den Einstellungen des Kurses fest, vor allem im Tab "Freigabe":<br>
 `Kurs > Administration > Einstellungen > Tab "Freigabe"`
 
-![Eintrag Einstellungen, daneben der Status Veröffentlicht](../assets/Einstellungen1.png){ class="shadow lightbox" title="Menü Administration in der Kurs-Toolbar" }
+![Eintrag Einstellungen als erster Eintrag im aufgeklappten Menü Administration, daneben der Status Veröffentlicht](../assets/course_settings_open_v1_de.png){ class="shadow lightbox" title="Menü Administration in der Kurs-Toolbar · 2026.11.30" }
 
 In Lernpfadkursen geben Sie einzelne Kursbausteine zeitlich begrenzt frei: Sie wählen den Kursbaustein im Kurseditor aus und legen in seinem Tab "Lernpfad" ein "Freigabedatum" und eine Frist "Zu bearbeiten bis" fest. Mit dem Kontrollkästchen "Relatives Datum" legen Sie beide Daten in Tagen nach einem Ereignis fest, etwa nach dem ersten Kursbesuch oder nach der Einschreibung der Teilnehmenden. Sie finden den Tab, sobald Sie im Kurseditor den Kursbaustein angeklickt haben:<br>
 `Kurs > Administration > Kurseditor > "Titel des Kursbausteins" > Tab "Lernpfad"`<br>
@@ -64,12 +64,15 @@ Während der Kurs läuft, bewerten Sie die Teilnehmenden im Bewertungswerkzeug u
 
 Mehr dazu finden Sie auf den Seiten [Kursbetrieb](../Administration/index.de.md) und [Termine und Absenzen](../Events_and_absences.de.md).
 
-### 6. Kurs beenden {: #stage6}
+### 6. Kurs beenden [:octicons-tag-16:{ title="ab Release 11.2 (OO-2043)" }](https://track.frentix.com/issue/OO-2043) {: #stage6}
 
-Ist der Kurs vorbei, setzen Sie den Status auf "Beendet". Besitzer:innen und Betreuer:innen öffnen den Kurs danach nur noch lesend, Änderungen sind nicht mehr möglich. Was die Teilnehmenden sehen, regelt die Einstellung "Zugriff für Teilnehmende im Status "Beendet"": Bei "Nur-Lese-Zugriff" öffnen sie den Kurs ebenfalls lesend, bei "Kein Zugriff" öffnen sie ihn nicht mehr. In der Grundeinstellung gilt "Nur-Lese-Zugriff", die System-Administration kann eine andere Vorgabe festlegen. Für Ihren Kurs ändern Sie die Einstellung unter:<br>
+Ist der Kurs vorbei, setzen Sie in der Kurs-Toolbar den Status auf "Beendet". Danach öffnen alle den Kurs nur noch lesend, auch Besitzer:innen, Betreuer:innen und Personen mit einer administrativen Rolle wie Administrator:in. Änderungen sind nicht mehr möglich. Wer den Kurs öffnet, sieht unter der Toolbar den Hinweis "Dieser Kurs wurde beendet und kann nicht mehr bearbeitet oder aktualisiert werden." Brauchen Sie den Kurs wieder, setzen Sie den Status im selben Menü zurück, etwa auf "Veröffentlicht".
+
+Was die Teilnehmenden sehen, regelt die Einstellung "Zugriff für Teilnehmende im Status "Beendet"": Bei "Nur-Lese-Zugriff" öffnen sie den Kurs ebenfalls lesend, bei "Kein Zugriff" öffnen sie ihn nicht mehr. In der Grundeinstellung gilt "Nur-Lese-Zugriff". Eine andere Vorgabe für alle Kurse legen Administrator:innen in der System-Administration fest, im [Modul Lernressource](../../../manual_admin/administration/Modules_Learning_Resource.de.md#tab_accesss): `Administration > Module > Lernressource > Tab "Zugang"`<br>
+Für Ihren Kurs ändern Sie die Einstellung auch im Status "Beendet" unter:<br>
 `Kurs > Administration > Einstellungen > Tab "Optionen"` [:octicons-tag-16:{ title="ab Release 21.0 (OO-9298)" }](https://track.frentix.com/issue/OO-9298)
 
-![Status Beendet als brauner Badge](../assets/beendet.png){ class="shadow lightbox" title="Status in der Kurs-Toolbar" }
+![Status Beendet, darunter der Hinweis, dass der Kurs nicht mehr bearbeitet werden kann](../assets/course_state_finished_v1_de.png){ class="shadow lightbox" title="Status in der Kurs-Toolbar · 2026.11.30" }
 
 Mehr dazu finden Sie auf den Seiten [Zugangskonfiguration / Freigabe](../Access_configuration.de.md) und [Kurseinstellungen - Tab Optionen](../Course_Settings_Options.de.md).
 
@@ -113,9 +116,9 @@ Wie Teilnehmende Ihren Kurs erleben, prüfen Sie mit dem Rollenwechsel selbst: S
 
 ![Rolle Besitzer:in, aufgeklappt mit dem Eintrag Teilnehmer:innenansicht unter Wechseln zu](../assets/course_role_switch_v1_de.png){ class="shadow lightbox" title="Menü Rolle in der Kurs-Toolbar · 2026.11.18" }
 
-In der Teilnehmer:innenansicht sind Sie nicht als Teilnehmer:in eingetragen. Was Sie in den Kursbausteinen bearbeiten, etwa einen Test, speichert OpenOlat trotzdem unter Ihrem Namen. Im Bewertungswerkzeug erscheinen diese Einträge, wenn Sie unter "Teilnehmer:innen" den Schalter "Aus Teilnehmer:innenansicht" einschalten (siehe [Bewertungswerkzeug: Teilnehmer:innen](../Assessment_tool_tab_Users.de.md)). Betreuer:innen sehen dort nur ihre eigenen Einträge. Geben Sie Ihre Mitgliedschaft im Kurs später auf, bleiben die Einträge erhalten und stehen unter dem Schalter "Nichtmitglied".
+In der Teilnehmer:innenansicht sind Sie nicht als Teilnehmer:in eingetragen. Was Sie in den Kursbausteinen bearbeiten, etwa einen Test, speichert OpenOlat trotzdem unter Ihrem Namen. Im Bewertungswerkzeug erscheinen diese Einträge, wenn Sie unter "Teilnehmer:innen" den Schalter "Aus Teilnehmer:innenansicht" einschalten (siehe [Bewertungswerkzeug: Teilnehmer:innen](../Assessment_tool_tab_Users.de.md)). Betreuer:innen sehen dort nur ihre eigenen Einträge aus der Teilnehmer:innenansicht. Geben Sie Ihre Mitgliedschaft im Kurs später auf, bleiben die Einträge erhalten und stehen unter dem Schalter "Nichtmitglied".
 
-Haben Sie im Kurs weitere Rollen, als Mitglied oder als administrative Rolle wie Administrator:in (siehe Abschnitt [Initiale Rolle bei Kursaufruf](#initial_role)), stehen sie im selben Menü unter "Rollen", und Sie wechseln in die entsprechende Ansicht.
+Haben Sie für den Kurs weitere Rollen, als Mitglied oder in einer administrativen Rolle wie Administrator:in (siehe Abschnitt [Initiale Rolle bei Kursaufruf](#initial_role)), stehen sie im selben Menü unter "Rollen", und Sie wechseln in die entsprechende Ansicht.
 
 Mitglied eines Kurses sind Sie als Besitzer:in, Betreuer:in oder Teilnehmer:in. Eingetragen werden Sie direkt im Kurs oder über eine Durchführung im [Course Planner](../../area_modules/Course_Planner/index.de.md), als Betreuer:in oder Teilnehmer:in auch über eine [Gruppe](../../groups/index.de.md). Eine Durchführung ist der konkrete Durchgang eines Bildungsangebots mit Zeitraum, Mitgliedern und Kursen. Das Menü zeigt je einen Eintrag "Betreuer:in" und "Teilnehmer:in", gleich auf welchem dieser Wege Sie eingetragen sind.
 
@@ -126,24 +129,25 @@ Beim Öffnen eines Kurses wählt OpenOlat Ihre Rolle selbst. Ihre Rollen als Mit
 Die Reihenfolge der drei Mitgliedsrollen legen Administrator:innen für alle Kurse fest, in der System-Administration im [Modul Lernressource](../../../manual_admin/administration/Modules_Learning_Resource.de.md), Abschnitt "Standard-Rollenpriorität":<br>
 `Administration > Module > Lernressource > Tab "Einstellungen"`
 
-Ohne Mitgliedschaft öffnen Sie einen Kurs, wenn Sie eine der folgenden Rollen für ihn haben. Die Organisationsrollen gelten für die Kurse der Organisation, in der Sie die Rolle haben. Haben Sie mehrere dieser Rollen, wählt OpenOlat die erste in dieser Reihenfolge. Diese Reihenfolge ist fest, die "Standard-Rollenpriorität" ordnet nur die Mitgliedsrollen.
+Ohne Mitgliedschaft öffnen Sie einen Kurs, wenn Sie eine der folgenden administrativen Rollen für ihn haben. Die Organisationsrollen gelten für die Kurse, die der Organisation zugeordnet sind, in der Sie die Rolle haben. Welchen Organisationen ein Kurs zugeordnet ist, steht in seinen Einstellungen im Tab "Freigabe" unter [Administrative Freigabe](../Course_Settings_Share/index.de.md#section_share_admin_access). Haben Sie mehrere dieser Rollen, wählt OpenOlat die erste in dieser Reihenfolge. Diese Reihenfolge ist fest, die "Standard-Rollenpriorität" ordnet nur die Mitgliedsrollen.
 
 1. **Principal**: Organisationsrolle mit demselben Umfang wie Administrator:in, aber nur lesend.
 2. **Kursplaner:in**: Organisationsrolle für den Course Planner, das Werkzeug, mit dem eine Organisation ihr Bildungsangebot in Produkten und Durchführungen plant. Produktbesitzer:innen und Elementbesitzer:innen des Course Planner öffnen den Kurs ebenfalls in dieser Rolle, wenn der Kurs zu ihrem Produkt oder Element gehört.
 3. **Lernressourcenverwalter:in**: Organisationsrolle für die Verwaltung der Kurse und Lernressourcen der Organisation.
-4. **CPL Klassenlehrer:in**: Klassenlehrer:innen betreuen eine ganze Durchführung im Course Planner (CPL), über alle Kurse der Durchführung hinweg. Sie öffnen den Kurs ab dem Status "Freigabe Betreuer:innen".
+4. **CPL Klassenlehrer:in**: Rolle aus dem Course Planner (CPL). Klassenlehrer:innen betreuen eine ganze Durchführung, über alle Kurse der Durchführung hinweg. Sie öffnen den Kurs ab dem Status "Freigabe Betreuer:innen" (siehe [Schritt 4](#stage4)).
 5. **Administrator:in**: Organisationsrolle mit Zugriff auf alle Bereiche der Organisation.
 
 Sind Sie zum Beispiel Lernressourcenverwalter:in und Administrator:in, öffnet OpenOlat den Kurs in der Rolle "Lernressourcenverwalter:in". Im Kurs haben beide Rollen dieselben Rechte wie Besitzer:innen. In den Rollen "Principal", "Kursplaner:in" und "CPL Klassenlehrer:in" sehen Sie Inhalte und Mitglieder des Kurses, ändern aber nichts. Einstellungen und Kurseditor öffnen Besitzer:innen, Lernressourcenverwalter:innen und Administrator:innen. In eine andere Ihrer Rollen wechseln Sie über das Menü "Rolle". Was die einzelnen Rollen dürfen, beschreiben die Seiten [Rollen](../../basic_concepts/Roles/index.de.md#org) und [Course Planner](../../area_modules/Course_Planner/index.de.md#roles_rights).
 
 Die "Teilnehmer:innenansicht" bietet das Menü "Rolle" nur Besitzer:innen, Betreuer:innen und CPL Klassenlehrer:innen an. Öffnen Sie einen Kurs als Administrator:in oder Lernressourcenverwalter:in ohne Mitgliedschaft, steht sie deshalb nicht im Menü. Um einen solchen Kurs zu sehen, wie Teilnehmende ihn sehen, tragen Sie sich als Besitzer:in oder Betreuer:in ein:
 
-1. Zeigt das Menü "Rolle" eine Rolle, die nur lesend öffnet, etwa "Principal", wechseln Sie dort zuerst in die Rolle "Administrator:in" oder "Lernressourcenverwalter:in". Von Ihren administrativen Rollen fügen nur diese beiden Mitglieder hinzu.
+1. Zeigt das Menü "Rolle" eine Rolle, die nur lesend öffnet, etwa "Principal", wechseln Sie dort zuerst in die Rolle "Administrator:in" oder "Lernressourcenverwalter:in". Von Ihren administrativen Rollen fügen nur diese beiden Mitglieder hinzu. Haben Sie keine dieser beiden Rollen, bitten Sie eine Besitzer:in des Kurses, Sie einzutragen.
 2. Tragen Sie sich in der Mitgliederverwaltung mit "Mitglied hinzufügen" als Besitzer:in oder Betreuer:in ein: `Kurs > Administration > Mitgliederverwaltung`<br>
-   Im letzten Schritt des Assistenten ist die "E-Mail-Benachrichtigung" eingeschaltet, die Mail geht an Sie selbst. Brauchen Sie sie nicht, schalten Sie sie aus. Als Betreuer:in sehen Teilnehmende Sie im Kursbaustein "Liste der Teilnehmer:innen" unter "Betreuer:innen". Besitzer:innen führt der Kursbaustein unter der Bezeichnung "Kursadministrator:innen", wenn das in seiner Konfiguration eingeschaltet ist.
-3. Schliessen Sie den Kurs und öffnen Sie ihn neu. OpenOlat zeigt ihn jetzt in Ihrer neuen Mitgliedsrolle, und das Menü "Rolle" bietet unter "Wechseln zu" die "Teilnehmer:innenansicht" an.
+   "Mitglied hinzufügen" öffnet einen Assistenten in mehreren Schritten. Hat der Kurs einen anderen [Verwendungszweck](../Course_Settings_Share/index.de.md#section_usage) als "Eigenständig", etwa "Verwendung im Course Planner", bietet der Assistent nur die Rolle "Besitzer:in" an.<br>
+   Im letzten Schritt des Assistenten ist die "E-Mail-Benachrichtigung" eingeschaltet, die Mail geht an Sie selbst. Brauchen Sie sie nicht, schalten Sie sie aus. Sind Sie als Betreuer:in eingetragen, sehen Teilnehmende Sie im Kursbaustein "Liste der Teilnehmer:innen" unter "Betreuer:innen". Besitzer:innen führt der Kursbaustein unter der Bezeichnung "Kursadministrator:innen", wenn das in seiner Konfiguration eingeschaltet ist.
+3. Schliessen Sie den Kurs mit dem Kreuz rechts in der Zeile des Kurstitels und öffnen Sie ihn neu. OpenOlat zeigt ihn jetzt in Ihrer neuen Mitgliedsrolle, und das Menü "Rolle" bietet unter "Wechseln zu" die "Teilnehmer:innenansicht" an.
 
-Brauchen Sie die Mitgliedschaft nicht mehr, entfernen Sie sich in der Mitgliederverwaltung wieder. Auch dabei ist die Benachrichtigung "Mitglied benachrichtigen" vorausgewählt. Sind Sie die einzige Besitzer:in, lässt OpenOlat das Entfernen nicht zu, denn jeder Kurs braucht mindestens eine Besitzer:in.
+Brauchen Sie die Mitgliedschaft nicht mehr, entfernen Sie sich in der Mitgliederverwaltung wieder. Auch dabei ist eine Benachrichtigung vorausgewählt, hier heisst sie "Mitglied benachrichtigen". Sind Sie die einzige Besitzer:in, lässt OpenOlat das Entfernen nicht zu, denn jeder Kurs braucht mindestens eine Besitzer:in.
 
 
 <details>

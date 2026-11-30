@@ -78,16 +78,22 @@ Wie Sie Rollen je Organisation vergeben, beschreibt die Seite [Rollenzuweisung o
 
 ## Kursrollen {: #course} 
 
-Wer in einem Kurs lehrt, betreut oder lernt, erhält dort eine von drei Kursrollen: Besitzer:in, Betreuer:in oder Teilnehmer:in. Sie vergeben die Kursrollen unter:<br>
+Wer in einem Kurs lehrt, betreut oder lernt, erhält dort mindestens eine von drei Kursrollen: Besitzer:in, Betreuer:in oder Teilnehmer:in. Sie vergeben die Kursrollen unter:<br>
 `Kurs > Administration > Mitgliederverwaltung`
 
-![Drei Kursrollen Besitzer:in, Betreuer:in und Teilnehmer:in; Teilnehmende sind registrierte Benutzer:innen, anonyme Gäste, externe Benutzer:innen, Teilnehmende ohne Buchung oder frühere Teilnehmende](../assets/roles_rights_course_members_v1_de.png){ class="shadow lightbox" title="Kursmitglieder nach Rolle" }
+Welche Kursrolle eine Person erhalten kann, hängt von ihrem Konto ab. Die Mitgliederverwaltung zeigt das Konto im Filter "Kontotyp":
+
+* **Besitzer:in**: nur registrierte Benutzer:innen, also Personen mit einem regulären Konto in einer Organisation.
+* **Betreuer:in** und **Teilnehmer:in**: registrierte Benutzer:innen und externe Benutzer:innen. Externe Benutzer:innen laden Sie in der Mitgliederverwaltung mit "Externe Mitglieder einladen" ein, sofern Einladungen für den Kurs eingeschaltet sind (siehe [Mitgliederverwaltung](../../learningresources/Members_management.de.md)). Ihr Konto entsteht mit der Einladung. Müssen Einladungen je Kurs eingeschaltet werden, tun das Administrator:innen oder Lernressourcenverwalter:innen mit "Einladung externe Benutzer:innen für Kursbesitzer:innen mit Autorenrecht aktivieren" unter:<br>
+`Kurs > Administration > Einstellungen > Tab "Optionen"`
+
+Ohne Mitgliedschaft öffnen zwei Gruppen einen Kurs wie Teilnehmer:innen: [Gäste](../guest_access.de.md) ohne OpenOlat-Konto, wenn ein herkömmlicher Kurs (Kursdesign "Klassisch") einen Gastzugang anbietet, und angemeldete Personen, wenn der Kurs ein "Angebot ohne Buchung" hat (siehe [Zugangskonfiguration / Freigabe](../../learningresources/Access_configuration.de.md#offer)). Beide erscheinen nicht in der Mitgliederverwaltung.
+
+![Drei Kursrollen mit den Kontotypen, die sie erhalten, dazu der Zugang ohne Mitgliedschaft](../assets/roles_rights_course_members_v2_de.svg){ class="shadow lightbox" title="Kursmitglieder nach Rolle" }
 
 Die Rollen einer Person, die schon Mitglied ist, ändern Sie in der Mitgliederverwaltung über "Mitglied bearbeiten" im Menü ihrer Zeile.
 
 ![Im Dialog Mitglied bearbeiten kreuzen Sie die Kursrollen Besitzer:in, Betreuer:in und Teilnehmer:in an und darunter die Rolle in jeder Gruppe des Kurses](../assets/roles_course_member_edit_v1_de.png){ class="shadow lightbox" title="Dialog Mitglied bearbeiten in der Mitgliederverwaltung · 2026.10.21" }
-
-Neben den kursbezogenen Rollen können in herkömmlichen Kursen auch [Gäste](../guest_access.de.md) ohne OpenOlat-Konto Zugang zu einem Kurs erhalten.
 
 
 ### Besitzer:in {: #owner}
@@ -204,10 +210,10 @@ Eine Prüfung mit manuellem Start starten und beenden Betreuer:innen ohne zusät
 
 ### Teilnehmer:in {: #participant}
 
-Teilnehmer:innen öffnen den Kurs und bearbeiten die Kursbausteine und Inhalte, die ihnen je nach Konfiguration offenstehen. Weitere Rechte im Kurs haben sie nicht.
+Teilnehmer:innen öffnen den Kurs und bearbeiten die Kursbausteine und Inhalte, die ihnen je nach Konfiguration offenstehen. Weitere Rechte im Kurs haben sie nicht. Ohne Mitgliedschaft öffnen auch Gäste und Personen mit einem "Angebot ohne Buchung" den Kurs wie Teilnehmer:innen (siehe [Kursrollen](#course)).
 
 
-### Rolle wechseln {: #role_switch}
+### Rolle wechseln [:octicons-tag-16:{ title="ab Release 15.0 (OO-4285)" }](https://track.frentix.com/issue/OO-4285) {: #role_switch}
 
 Eine Person kann mehrere Kursrollen haben, zum Beispiel Besitzer:in und Betreuer:in. Im Menü "Rolle" in der Toolbar des Kurses wechselt sie unter "Rollen" zu einer anderen ihrer Rollen und sieht den Kurs so, wie diese Rolle ihn sieht. Besitzer:innen, Betreuer:innen und CPL Klassenlehrer:innen, die nicht zugleich Teilnehmer:in sind, wählen unter "Wechseln zu" die "Teilnehmer:innenansicht".
 

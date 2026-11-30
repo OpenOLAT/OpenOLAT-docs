@@ -78,16 +78,22 @@ How to assign roles per organisation is described on the page [Role assignment o
 
 ## Course roles {: #course} 
 
-Whoever teaches, coaches or learns in a course receives one of three course roles there: Owner, Coach or Participant. You assign the course roles under:<br>
+Whoever teaches, coaches or learns in a course receives at least one of three course roles there: Owner, Coach or Participant. You assign the course roles under:<br>
 `Course > Administration > Members management`
 
-![Three course roles owner, coach and participant; participants are registered users, anonymous guests, external users, participants without booking or former participants](../assets/roles_rights_course_members_v1_de.png){ class="shadow lightbox" title="Course members by role" }
+Which course role a person can receive depends on their account. The members management shows the account in the "User type" filter:
+
+* **Owner**: only registered users, that is people with a regular account in an organisation.
+* **Coach** and **Participant**: registered users and external users. You invite external users in the members management with "Invite external members", provided that invitations are switched on for the course (see [Members management](../../learningresources/Members_management.md)). Their account comes into being with the invitation. If invitations must be switched on per course, administrators or learning resource managers do so with "Activate invitation of external users for course owners with authoring rights" under:<br>
+`Course > Administration > Settings > Tab "Options"`
+
+Without a membership, two groups open a course like participants: [guests](../guest_access.md) without an OpenOlat account, if a conventional course (course design "Classic") offers guest access, and signed-in people, if the course has an "Offer without booking" (see [Access configuration](../../learningresources/Access_configuration.md#offer)). Neither appears in the members management.
+
+![Three course roles with the user types that can hold them, plus access without membership](../assets/roles_rights_course_members_v2_en.svg){ class="shadow lightbox" title="Course members by role" }
 
 You change the roles of a person who is already a member in the members management via "Edit membership" in the menu of their row.
 
 ![In the dialog Edit member you tick the course roles Owner, Coach and Participant and below them the role in each group of the course](../assets/roles_course_member_edit_v1_en.png){ class="shadow lightbox" title="Dialog Edit member in the members management · 2026.10.21" }
-
-In addition to the course-related roles, [guests](../guest_access.md) without an OpenOlat account can also get access to a course in conventional courses.
 
 
 ### Owner {: #owner}
@@ -204,10 +210,10 @@ Coaches without an additional right do not start or finish an exam with manual s
 
 ### Participant {: #participant}
 
-Participants open the course and work on the course elements and contents that are open to them depending on the configuration. They have no further rights in the course.
+Participants open the course and work on the course elements and contents that are open to them depending on the configuration. They have no further rights in the course. Without a membership, guests and people with an "Offer without booking" also open the course like participants (see [Course roles](#course)).
 
 
-### Switch role {: #role_switch}
+### Switch role [:octicons-tag-16:{ title="from Release 15.0 (OO-4285)" }](https://track.frentix.com/issue/OO-4285) {: #role_switch}
 
 A person can have several course roles, for example Owner and Coach. In the "Role" menu in the toolbar of the course, they switch under "Roles" to another of their roles and see the course the way this role sees it. Owners, coaches and CPL master coaches who are not also participants choose "Participant view" under "Switch to".
 
