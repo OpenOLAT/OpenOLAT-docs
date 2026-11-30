@@ -1,5 +1,9 @@
 # Course Element "Microsoft Teams" {: #microsoft_teams}
 
+!!! info "Contact"
+
+    For the course element, your organisation needs a license for Microsoft Teams, and the system administration must switch on the module "Microsoft Teams". To have it activated, contact your organisation.
+
 ## Profile
 
 Name | Microsoft Teams
@@ -21,7 +25,7 @@ Microsoft Teams enables virtual rooms for synchronous online meetings with webca
 
 ## System requirements {: #system_requirements}
 
-MS Teams runs as an app and in the Microsoft Edge browser.
+MS Teams runs as an app and in the browser. For online meetings in the browser, Microsoft supports the browsers Microsoft Edge, Google Chrome, Firefox and, with limitations, Safari. Firefox requires the OpenH264 plugin for this. In the browser, an online meeting shows only one video stream; on mobile devices, Microsoft recommends the app. Which versions apply is listed by Microsoft: [Microsoft Learn: Limits and specifications for Microsoft Teams](https://learn.microsoft.com/en-us/microsoftteams/limits-specifications-teams){:target="_blank"}
 
 !!! tip "Recommendation"
 
@@ -34,14 +38,14 @@ There are three roles in an online meeting with MS Teams:
 | Role | Who | Rights |
 |------|-----|--------|
 | **Organizer** | Automatically the person who starts the online meeting first, exactly one person per online meeting | Create breakout rooms, settings in MS Teams, full control |
-| **Presenter** | All persons according to the **Presenters** setting of the online meeting (see [Presenters options in detail](#moderator_options)) | Share screen, manage content |
+| **Presenter** | All persons according to the "Presenters" setting of the online meeting (see [Presenters options in detail](#moderator_options)) | Share screen, manage content |
 | **Attendee** | All other participants | Listen and watch |
 
-!!! warning "Note: First Joiner = Organizer"
+!!! warning "Attention: First Joiner = Organizer"
 
     The first person to start an online meeting automatically receives the Organizer role, regardless of the "Presenters" setting in OpenOlat. The role cannot be changed or reassigned afterwards, neither in OpenOlat nor in Microsoft Teams.
 
-    In permanent meeting rooms with rotating coaches, only the person who started the online meeting first has permanent access to advanced features such as breakout rooms. If a different person is to act as organizer, create a new online meeting.
+    In permanent meeting rooms (online meetings without a date) with rotating coaches, only the person who started the online meeting first has permanent access to advanced features such as breakout rooms. If a different person is to act as organizer, create a new online meeting.
 
 ## Create online meetings with closed course editor [:octicons-tag-16:{ title="from Release 15.4 (OO-5124)" }](https://track.frentix.com/issue/OO-5124) {: #closed_editor_configuration}
 
@@ -65,15 +69,19 @@ Each variant creates separate online meetings, for recurring meetings one per da
 
 ### Configuration Online Meeting
 
+!!! info "Contact"
+
+    The cards "Participants can open the meeting" only appear if the server configuration is set up for it. For a change, contact your organisation.
+
   *  **Name**: Name of the online meeting. Mandatory field.
   *  **Creator**: The name of the person who creates the online meeting is displayed automatically.
   *  **Description**: Description of the online meeting. It appears in the detail view of the online meeting before participants join the online meeting.
-  *  **Main presenter**: Here you enter the name of a person. The name of the person who creates the online meeting is pre-filled.
+  *  **Main presenter**: Here you enter the name of a person. The name of the person who creates the online meeting is pre-filled. The entry does not assign a role in Microsoft Teams. Who becomes Presenter is determined by the field "Presenters".
   *  **Guests**: The checkbox "allowed" lets persons who are not logged in take part in the online meeting. This option is only visible if the course is publicly accessible and guest access is enabled.
   *  **Access external users**: A reference, a unique word without special characters. OpenOlat generates a link from it that you share with external persons, e.g. by e-mail. Owners and coaches find it on the page of the online meeting under "Link for external users" until the online meeting has ended. With the buttons next to it, you copy the link ("Copy to clipboard") or show it as a QR code ("Show QR code"), which you save as an image with "Download PNG", for example for a slide. External persons then open the online meeting directly on their phone. More on this under [Copy links and pass them on as a QR code](../basic_concepts/Navigation.md#url_field). [:octicons-tag-16:{ title="from Release 21.1.2 (OO-9982)" }](https://track.frentix.com/issue/OO-9982) If the field is left empty, access via the link is deactivated.
   *  **Show room bookings**: Opens a calendar in which you check booked times.
   *  **Meeting recording**: Switches the recording on or off for this online meeting. The switch only appears if the system administration has switched the function on. What the setting does and which fields are added is described in the section [Meeting recording](#meeting_recording).
-  *  **Participants can open the meeting** :octicons-tag-16:{ title="from Release 15.4.1 (OO-5250)" }: Determines whether participants may start the online meeting without a coach being present. Two cards are available. "Not allowed" is preselected. With "Allowed", participants with a Microsoft account of the organisation may open the online meeting with limited permissions. If a participant opens the online meeting, no group rooms ([Breakout rooms](#breakout_rooms)) are available to the coaches. If meeting recording is switched on, the selection is fixed to "Not allowed". The cards only appear if the server configuration is set up for it.
+  *  **Participants can open the meeting** :octicons-tag-16:{ title="from Release 15.4.1 (OO-5250)" }: Determines whether participants may start the online meeting without a coach being present. Two cards are available. "Not allowed" is preselected. With "Allowed", participants with a Microsoft account of the organisation may open the online meeting with limited permissions. If a participant opens the online meeting, no group rooms ([Breakout rooms](#breakout_rooms)) are available to the coaches. If meeting recording is switched on, the selection is fixed to "Not allowed". So that participants can actually open the online meeting, the field "Presenters" must be set to "Organisation" or "Everyone". When you create or edit a single online meeting, the field therefore only offers these two with "Allowed". If "Role coach / owner" was selected, the selection switches to "Everyone".
   *  **Presenters**: Determines who receives the Presenter role in MS Teams (see [Roles in MS Teams](#teams_roles)). Mandatory field.
 
 #### Presenters options in detail {: #moderator_options}
@@ -81,7 +89,7 @@ Each variant creates separate online meetings, for recurring meetings one per da
 | OO setting | Who becomes Presenter in Teams |
 |---|---|
 | **Role coach / owner** | Only course coaches and owners; all other participants become Attendees |
-| **Organisation** | All users of the Azure organisation automatically receive the Presenter role when joining |
+| **Organisation** | All users of the Azure organisation automatically receive the Presenter role when joining. This means the organisation at Microsoft, not an organisation in OpenOlat |
 | **Everyone** | All participants become Presenters |
 
 !!! info "Important"
@@ -100,8 +108,6 @@ Each variant creates separate online meetings, for recurring meetings one per da
     For daily or weekly recurring online meetings, you also define "Start recurring date" and "End recurring date". In the next step, the wizard lists all dates of this period. There you can delete individual dates or add dates via "Add online-meeting".
 
 In the configuration of an online meeting, the link "Show room bookings" opens a calendar with all Microsoft Teams online meetings of the instance that have a date, both when creating and when editing. Permanent meeting rooms without a date do not appear in it. Despite its label, the calendar does not show room bookings from the "Rooms" module, only online meetings. For daily or weekly recurring online meetings, the button "Show room bookings" is in step 2 of the wizard, above the list of dates. This makes it easier to identify time bottlenecks or heavy system load at an early stage and, if necessary, to select another date.
-
-In the tab "Online-meetings", you open a specific online meeting.
 
 ## Meeting recording [:octicons-tag-16:{ title="from Release 21.1 (OO-9665)" }](https://track.frentix.com/issue/OO-9665) {: #meeting_recording}
 
@@ -123,11 +129,11 @@ The two fields "Recording start" and "Automatically publish recording for" only 
 
 The image only shows the lower part of the form. The other fields, for example the link "Show room bookings", are described in the section [Add online meeting: The settings in detail](#add_meeting).
 
-![Meeting recording on, below it Recording start and four roles for publishing, the card Not allowed fixed](assets/course_element_microsoft_teams_recording_settings_v1_en.png){ class="shadow lightbox" title="Lower part of the dialog Add online-meeting · 2026.10.05" }
+![Meeting recording on, below it Recording start and four roles for publishing, the card Not allowed fixed](assets/course_element_microsoft_teams_recording_settings_v2_en.png){ class="shadow lightbox" title="Lower part of the dialog Add online-meeting · 2026.11.30" }
 
 ### Recordings after the online meeting {: #recordings_list}
 
-If you want to view or release the recording after the online meeting, you find it on the page of the online meeting in the list "Recordings". OpenOlat fetches recordings from Microsoft Teams once per hour, at the earliest 15 minutes after the end of the online meeting. Online meetings without a date are included in every fetch. Until a recording is in the list, the list shows "There is no recording available for this online-meeting at this time."
+If you want to view or release the recording after the online meeting, you find it on the page of the online meeting in the list "Recordings". OpenOlat fetches recordings from Microsoft Teams once per hour, at the earliest 15 minutes after the end of the online meeting. Online meetings without a date are included in every fetch. Until a recording is in the list, the list shows "There is no recording available for this online-meeting at this time".
 
 It is faster for the Organizer, that is the person who started the online meeting first (see [Roles in MS Teams](#teams_roles)). When they open the page with their Microsoft login, OpenOlat asks Microsoft Teams right away and enters existing recordings in the list immediately. A recording entered this way can only be opened after the hourly fetch, because OpenOlat stores the file at that point.
 
@@ -184,7 +190,7 @@ So that participants can join an online meeting, an owner or coach of the course
 
 Without a Microsoft login, the page also shows owners and coaches the warning "You need to log in with a Microsoft Azure account to create new online meetings." The button "Join the online-meeting" then stays locked until someone with a Microsoft login has started the online meeting. Next to it is "(as guest)". The same applies to participants if the online meeting allows them to open it.
 
-![Warning about logging in with a Microsoft Azure account, below it the locked button Join the online-meeting with the addition as guest](assets/course_element_microsoft_teams_join_v1_en.png){ class="shadow lightbox" title="Page of an online meeting without Microsoft login · 2026.10.05" }
+![How you recognise the missing Microsoft login: warning about logging in with a Microsoft Azure account, below it the locked button Join the online-meeting with the addition as guest](assets/course_element_microsoft_teams_join_v2_en.png){ class="shadow lightbox" title="Page of an online meeting without Microsoft login · 2026.11.30" }
 
 ## Participant view {: #participant_perspective}
 
@@ -192,9 +198,9 @@ When a participant opens the course element, the list "Current and upcoming onli
 
 ![List Current and upcoming online-meetings with four online meetings, three of them without a date, each with the link Select](assets/course_element_microsoft_teams_overview_v1_en.png){ class="shadow lightbox" title="Tab Online-meetings from the owners' view · 2026.10.05" }
 
-"Join the online-meeting" opens the online meeting in Microsoft Teams in a new window. As long as nobody has started the online meeting, the button is not active for participants. Next to it is the name under which the person joins, without a Microsoft login "(as guest)". How owners and coaches start the online meeting is described in the section [Start the online meeting](#start_meeting). Whether participants may also open the online meeting without a coach is determined by the setting "Participants can open the meeting" (see [Add online meeting: The settings in detail](#add_meeting)).
+"Join the online-meeting" opens the online meeting in Microsoft Teams in a new window. As long as nobody has started the online meeting, the button is not active for participants. Next to it is the name under which the person joins. Without a Microsoft login in OpenOlat, it shows "(as guest)", regardless of the guest access of the course. How owners and coaches start the online meeting is described in the section [Start the online meeting](#start_meeting). Whether participants may also open the online meeting without a coach is determined by the setting "Participants can open the meeting" (see [Add online meeting: The settings in detail](#add_meeting)).
 
-If meeting recording is switched on for the online meeting, the section "Recordings" appears above the button: "This Online-Meeting may be recorded. The recording may be published in OpenOlat after the online session." You only enter the online meeting once you have checked "I agree". After the online meeting, the recording appears on the same page in the list "Recordings". With "Open" you view it, provided it is published for your role. Guests only see a recording if the role "Guests" is selected. Details: [Meeting recording](#meeting_recording).
+If meeting recording is switched on for the online meeting and the button is active, the section "Recordings" appears above the button: "This Online-Meeting may be recorded. The recording may be published in OpenOlat after the online session." You only enter the online meeting once you have checked "I agree". After the online meeting, the recording appears on the same page in the list "Recordings". With "Open" you view it, provided it is published for your role. Guests only see a recording if the role "Guests" is selected. Details: [Meeting recording](#meeting_recording).
 
 !!! info "Important"
 
@@ -209,6 +215,7 @@ For questions about using Microsoft Teams, the Microsoft help provides support:
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Microsoft Learn: Limits and specifications for Microsoft Teams](https://learn.microsoft.com/en-us/microsoftteams/limits-specifications-teams){:target="_blank"}<br>
 [Microsoft Teams module >](../../manual_admin/administration/Teams_module.md)<br>
 [Navigation >](../basic_concepts/Navigation.md)<br>
 [Microsoft Help: Troubleshoot in Microsoft Teams](https://support.microsoft.com/en-us/teams/platform/troubleshoot-in-microsoft-teams){:target="_blank"}

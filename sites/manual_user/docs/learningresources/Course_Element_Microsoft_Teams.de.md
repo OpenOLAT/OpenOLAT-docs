@@ -1,5 +1,9 @@
 # Kursbaustein "Microsoft Teams" {: #microsoft_teams}
 
+!!! info "Kontakt"
+
+    Für den Kursbaustein braucht Ihre Organisation eine Lizenz für Microsoft Teams, und die System-Administration muss das Modul "Microsoft Teams" einschalten. Für die Aktivierung wenden Sie sich an Ihre Organisation.
+
 ## Steckbrief
 
 Name | Microsoft Teams
@@ -20,7 +24,7 @@ Microsoft Teams ermöglicht virtuelle Räume für synchrone Online-Termine mit W
 
 ## Systemvoraussetzungen {: #system_requirements}
 
-MS Teams läuft als App und im Browser Microsoft Edge.
+MS Teams läuft als App und im Browser. Für Online-Termine im Browser unterstützt Microsoft die Browser Microsoft Edge, Google Chrome, Firefox und, mit Einschränkungen, Safari. Firefox braucht dafür das Plugin OpenH264. Im Browser zeigt ein Online-Termin nur einen Videostrom, auf Mobilgeräten empfiehlt Microsoft die App. Welche Versionen gelten, steht bei Microsoft: [Microsoft Learn: Limits and specifications for Microsoft Teams (englisch)](https://learn.microsoft.com/en-us/microsoftteams/limits-specifications-teams){:target="_blank"}
 
 !!! tip "Empfehlung"
 
@@ -33,14 +37,14 @@ In einem Online-Termin mit MS Teams gibt es drei Rollen:
 | Rolle | Wer | Rechte |
 |-------|-----|--------|
 | **Organizer** | Automatisch die Person, die den Online-Termin zuerst startet, genau eine Person pro Online-Termin | Breakout-Räume erstellen, Einstellungen in MS Teams, volle Kontrolle |
-| **Presenter** | Alle Personen gemäss der Einstellung **Moderator:in** des Online-Termins (siehe [Moderator-Optionen im Detail](#moderator_options)) | Bildschirm teilen, Inhalte verwalten |
+| **Presenter** | Alle Personen gemäss der Einstellung "Moderator:in" des Online-Termins (siehe [Moderator-Optionen im Detail](#moderator_options)) | Bildschirm teilen, Inhalte verwalten |
 | **Attendee** | Alle übrigen Teilnehmenden | Zuhören und zuschauen |
 
 !!! warning "Achtung: First-Joiner = Organizer"
 
     Die erste Person, die einen Online-Termin startet, erhält automatisch die Rolle Organizer, unabhängig von der Einstellung "Moderator:in" in OpenOlat. Die Rolle lässt sich nachträglich weder in OpenOlat noch in Microsoft Teams ändern oder neu vergeben.
 
-    Bei permanenten Reservierungen mit wechselnden Betreuenden hat daher nur diejenige Person, die den Online-Termin zuerst gestartet hat, dauerhaft Zugriff auf erweiterte Funktionen wie Breakout-Räume. Soll eine andere Person als Organizer auftreten, legen Sie einen neuen Online-Termin an.
+    Bei permanenten Reservierungen (Online-Terminen ohne Datum) mit wechselnden Betreuenden hat daher nur diejenige Person, die den Online-Termin zuerst gestartet hat, dauerhaft Zugriff auf erweiterte Funktionen wie Breakout-Räume. Soll eine andere Person als Organizer auftreten, legen Sie einen neuen Online-Termin an.
 
 ## Online-Termine anlegen bei geschlossenem Kurseditor [:octicons-tag-16:{ title="ab Release 15.4 (OO-5124)" }](https://track.frentix.com/issue/OO-5124) {: #closed_editor_configuration}
 
@@ -64,15 +68,19 @@ Jede Variante legt eigenständige Online-Termine an, bei wiederkehrenden Termine
 
 ### Konfiguration Online-Termin
 
+!!! info "Kontakt"
+
+    Die Karten "Teilnehmer:innen können den Termin eröffnen" erscheinen nur, wenn die Serverkonfiguration dafür eingerichtet ist. Für eine Änderung wenden Sie sich an Ihre Organisation.
+
   *  **Name**: Bezeichnung des Online-Termins. Pflichtfeld.
   *  **Erstellt durch**: Der Name der Person, die den Online-Termin anlegt, wird automatisch angezeigt.
   *  **Beschreibung**: Beschreibung des Online-Termins. Sie erscheint in der Detailansicht des Online-Termins, bevor Teilnehmende dem Online-Termin beitreten.
-  *  **Hauptmoderator:in**: Hier tragen Sie den Namen einer Person ein. Vorbelegt ist der Name der Person, die den Online-Termin anlegt.
+  *  **Hauptmoderator:in**: Hier tragen Sie den Namen einer Person ein. Vorbelegt ist der Name der Person, die den Online-Termin anlegt. Der Eintrag vergibt keine Rolle in Microsoft Teams. Wer Presenter wird, bestimmt das Feld "Moderator:in".
   *  **Gäste**: Das Kontrollkästchen "erlauben" lässt nicht angemeldete Personen am Online-Termin teilnehmen. Diese Option ist nur sichtbar, wenn der Kurs öffentlich zugänglich und der Gastzugang aktiviert ist.
   *  **Zugang externe Benutzer:innen**: Ein Kennzeichen, ein eindeutiges Wort ohne Sonderzeichen. OpenOlat erzeugt daraus einen Link, den Sie mit externen Personen teilen, z. B. per E-Mail. Besitzer:innen und Betreuer:innen finden ihn auf der Seite des Online-Termins unter "Link für externe Benutzer:innen", bis der Online-Termin beendet ist. Mit den Schaltflächen daneben kopieren Sie den Link ("In Zwischenablage kopieren") oder zeigen ihn als QR-Code ("QR-Code anzeigen"), den Sie mit "PNG herunterladen" als Bild speichern, etwa für eine Folie. So öffnen externe Personen den Online-Termin direkt am Telefon. Mehr dazu unter [Links kopieren und als QR-Code weitergeben](../basic_concepts/Navigation.de.md#url_field). [:octicons-tag-16:{ title="ab Release 21.1.2 (OO-9982)" }](https://track.frentix.com/issue/OO-9982) Bleibt das Feld leer, ist der Zugang über den Link deaktiviert.
   *  **Raumbuchungen anzeigen**: Öffnet einen Kalender, in dem Sie belegte Zeiten prüfen.
   *  **Terminaufzeichnung**: Schaltet die Aufzeichnung für diesen Online-Termin ein oder aus. Der Schalter erscheint nur, wenn die System-Administration die Funktion eingeschaltet hat. Was die Einstellung bewirkt und welche Felder dazukommen, steht im Abschnitt [Terminaufzeichnung](#meeting_recording).
-  *  **Teilnehmer:innen können den Termin eröffnen** :octicons-tag-16:{ title="ab Release 15.4.1 (OO-5250)" }: Bestimmt, ob Teilnehmende den Online-Termin starten dürfen, ohne dass eine Betreuer:in anwesend ist. Zur Wahl stehen zwei Karten. "Nicht erlaubt" ist vorausgewählt. Mit "Erlaubt" dürfen Teilnehmer:innen mit einem Microsoft-Konto der Organisation den Online-Termin mit eingeschränkten Berechtigungen eröffnen. Eröffnet eine Teilnehmer:in den Online-Termin, stehen den Betreuer:innen keine Gruppenräume ([Breakout-Räume](#breakout_rooms)) zur Verfügung. Ist die Terminaufzeichnung eingeschaltet, steht die Auswahl fest auf "Nicht erlaubt". Die Karten erscheinen nur, wenn die Serverkonfiguration dafür eingerichtet ist.
+  *  **Teilnehmer:innen können den Termin eröffnen** :octicons-tag-16:{ title="ab Release 15.4.1 (OO-5250)" }: Bestimmt, ob Teilnehmende den Online-Termin starten dürfen, ohne dass eine Betreuer:in anwesend ist. Zur Wahl stehen zwei Karten. "Nicht erlaubt" ist vorausgewählt. Mit "Erlaubt" dürfen Teilnehmer:innen mit einem Microsoft-Konto der Organisation den Online-Termin mit eingeschränkten Berechtigungen eröffnen. Eröffnet eine Teilnehmer:in den Online-Termin, stehen den Betreuer:innen keine Gruppenräume ([Breakout-Räume](#breakout_rooms)) zur Verfügung. Ist die Terminaufzeichnung eingeschaltet, steht die Auswahl fest auf "Nicht erlaubt". Damit Teilnehmende den Online-Termin tatsächlich eröffnen können, muss das Feld "Moderator:in" auf "Organisation" oder "Alle" stehen. Beim Anlegen oder Bearbeiten eines einzelnen Online-Termins bietet das Feld mit "Erlaubt" deshalb nur diese beiden an. War "Rolle Betreuer:in / Besitzer:in" gewählt, wechselt die Auswahl auf "Alle".
   *  **Moderator:in**: Bestimmt, wer in MS Teams die Rolle Presenter erhält (siehe [Rollen in MS Teams](#teams_roles)). Pflichtfeld.
 
 #### Moderator-Optionen im Detail {: #moderator_options}
@@ -80,7 +88,7 @@ Jede Variante legt eigenständige Online-Termine an, bei wiederkehrenden Termine
 | OO-Einstellung | Wer wird Presenter in Teams |
 |---|---|
 | **Rolle Betreuer:in / Besitzer:in** | Nur Kursbetreuer:innen und -besitzer:innen; alle anderen Teilnehmenden werden Attendees |
-| **Organisation** | Alle Benutzer:innen der Azure-Organisation erhalten beim Beitritt automatisch die Rolle Presenter |
+| **Organisation** | Alle Benutzer:innen der Azure-Organisation erhalten beim Beitritt automatisch die Rolle Presenter. Gemeint ist die Organisation bei Microsoft, nicht eine Organisation in OpenOlat |
 | **Alle** | Alle Teilnehmenden werden Presenter |
 
 !!! info "Wichtig"
@@ -99,8 +107,6 @@ Jede Variante legt eigenständige Online-Termine an, bei wiederkehrenden Termine
     Bei täglich oder wöchentlich wiederkehrenden Online-Terminen legen Sie zusätzlich "Start wiederkehrendes Datum" und "Ende wiederkehrendes Datum" fest. Im nächsten Schritt listet der Assistent alle Termine dieser Zeitspanne auf. Dort lassen sich einzelne Termine löschen oder über "Online-Termin hinzufügen" ergänzen.
 
 In der Konfiguration eines Online-Termins öffnet der Link "Raumbuchungen anzeigen" beim Anlegen und beim Bearbeiten einen Kalender mit allen Microsoft Teams Online-Terminen der Instanz, die ein Datum haben. Permanente Reservierungen ohne Datum erscheinen darin nicht. Trotz der Beschriftung zeigt der Kalender keine Raumbuchungen aus dem Modul "Räume", sondern nur Online-Termine. Bei täglich oder wöchentlich wiederkehrenden Online-Terminen steht der Button "Raumbuchungen anzeigen" in Schritt 2 des Assistenten über der Liste der Termine. Das erleichtert es, zeitliche Engpässe bzw. eine starke Auslastung des Systems frühzeitig zu erkennen und gegebenenfalls einen anderen Termin zu wählen.
-
-Im Tab "Online-Termine" öffnen Sie einen bestimmten Online-Termin.
 
 ## Terminaufzeichnung [:octicons-tag-16:{ title="ab Release 21.1 (OO-9665)" }](https://track.frentix.com/issue/OO-9665) {: #meeting_recording}
 
@@ -126,7 +132,7 @@ Das Bild zeigt nur den unteren Teil des Formulars. Die übrigen Felder, zum Beis
 
 ### Aufzeichnungen nach dem Online-Termin {: #recordings_list}
 
-Wer nach dem Online-Termin die Aufzeichnung ansehen oder freigeben will, findet sie auf der Seite des Online-Termins in der Liste "Aufzeichnungen". OpenOlat holt Aufzeichnungen einmal pro Stunde aus Microsoft Teams ab, frühestens 15 Minuten nach dem Ende des Online-Termins. Online-Termine ohne Datum kommen bei jedem Abholen an die Reihe. Bis eine Aufzeichnung in der Liste steht, zeigt sie "Es ist zur Zeit noch keine Aufzeichnung für diesen Online-Termin vorhanden."
+Wer nach dem Online-Termin die Aufzeichnung ansehen oder freigeben will, findet sie auf der Seite des Online-Termins in der Liste "Aufzeichnungen". OpenOlat holt Aufzeichnungen einmal pro Stunde aus Microsoft Teams ab, frühestens 15 Minuten nach dem Ende des Online-Termins. Online-Termine ohne Datum kommen bei jedem Abholen an die Reihe. Bis eine Aufzeichnung in der Liste steht, zeigt sie "Es ist zur Zeit noch keine Aufzeichnung für diesen Online-Termin vorhanden".
 
 Schneller geht es für den Organizer, also die Person, die den Online-Termin zuerst gestartet hat (siehe [Rollen in MS Teams](#teams_roles)). Ruft sie die Seite mit ihrer Microsoft-Anmeldung auf, fragt OpenOlat sofort bei Microsoft Teams nach und trägt vorhandene Aufzeichnungen gleich in die Liste ein. Öffnen lässt sich eine so eingetragene Aufzeichnung erst nach dem stündlichen Abholen, weil OpenOlat die Datei dabei ablegt.
 
@@ -183,7 +189,7 @@ Damit Teilnehmende einem Online-Termin beitreten können, startet ihn eine Besit
 
 Ohne Microsoft-Anmeldung zeigt die Seite auch Besitzer:innen und Betreuer:innen die Warnung "Sie müssen sich mit einem Microsoft Azure Konto einloggen, um neue MS Teams Meetings eröffnen zu können." Der Button "Meeting beitreten" bleibt dann gesperrt, bis jemand mit Microsoft-Anmeldung den Online-Termin gestartet hat. Daneben steht "(als Gast)". Dasselbe gilt für Teilnehmende, wenn der Online-Termin ihnen das Eröffnen erlaubt.
 
-![Warnung zur Anmeldung mit einem Microsoft Azure Konto, darunter der gesperrte Button Meeting beitreten mit dem Zusatz als Gast](assets/course_element_microsoft_teams_join_v1_de.png){ class="shadow lightbox" title="Seite eines Online-Termins ohne Microsoft-Anmeldung · 2026.10.05" }
+![Woran Sie die fehlende Microsoft-Anmeldung erkennen: Warnung zur Anmeldung mit einem Microsoft Azure Konto, darunter der gesperrte Button Meeting beitreten mit dem Zusatz als Gast](assets/course_element_microsoft_teams_join_v2_de.png){ class="shadow lightbox" title="Seite eines Online-Termins ohne Microsoft-Anmeldung · 2026.11.30" }
 
 ## Sicht der Teilnehmenden {: #participant_perspective}
 
@@ -191,9 +197,9 @@ Ruft ein:e Teilnehmer:in den Kursbaustein auf, erscheint die Liste "Aktuelle und
 
 ![Liste Aktuelle und zukünftige Online-Termine mit vier Online-Terminen, drei davon ohne Datum, je mit Link Auswählen](assets/course_element_microsoft_teams_overview_v1_de.png){ class="shadow lightbox" title="Tab Online-Termine aus Sicht der Besitzer:innen · 2026.10.05" }
 
-Über "Meeting beitreten" öffnet sich der Online-Termin in Microsoft Teams in einem neuen Fenster. Solange noch niemand den Online-Termin gestartet hat, ist der Button für Teilnehmende nicht aktiv. Daneben steht der Name, unter dem die Person beitritt, ohne Microsoft-Anmeldung "(als Gast)". Wie Besitzer:innen und Betreuer:innen den Online-Termin starten, steht im Abschnitt [Online-Termin starten](#start_meeting). Ob Teilnehmende den Online-Termin auch ohne Betreuer:in eröffnen dürfen, bestimmt die Einstellung "Teilnehmer:innen können den Termin eröffnen" (siehe [Online-Termin hinzufügen: Die Einstellungen im Detail](#add_meeting)).
+Über "Meeting beitreten" öffnet sich der Online-Termin in Microsoft Teams in einem neuen Fenster. Solange noch niemand den Online-Termin gestartet hat, ist der Button für Teilnehmende nicht aktiv. Daneben steht der Name, unter dem die Person beitritt. Ohne Microsoft-Anmeldung in OpenOlat steht dort "(als Gast)", unabhängig vom Gastzugang des Kurses. Wie Besitzer:innen und Betreuer:innen den Online-Termin starten, steht im Abschnitt [Online-Termin starten](#start_meeting). Ob Teilnehmende den Online-Termin auch ohne Betreuer:in eröffnen dürfen, bestimmt die Einstellung "Teilnehmer:innen können den Termin eröffnen" (siehe [Online-Termin hinzufügen: Die Einstellungen im Detail](#add_meeting)).
 
-Ist für den Online-Termin die Terminaufzeichnung eingeschaltet, steht über dem Button der Abschnitt "Aufzeichnungen": "Dieser Online-Termin kann aufgezeichnet werden. Die Aufzeichnung kann nach dem Online-Termin in OpenOlat veröffentlicht werden." Den Online-Termin betreten Sie erst, wenn Sie "Ich bin einverstanden" angekreuzt haben. Nach dem Online-Termin erscheint die Aufzeichnung auf derselben Seite in der Liste "Aufzeichnungen". Mit "Öffnen" sehen Sie sie an, sofern sie für Ihre Rolle veröffentlicht ist. Gäste sehen eine Aufzeichnung nur, wenn die Rolle "Gäste" gewählt ist. Details: [Terminaufzeichnung](#meeting_recording).
+Ist für den Online-Termin die Terminaufzeichnung eingeschaltet und der Button aktiv, steht über dem Button der Abschnitt "Aufzeichnungen": "Dieser Online-Termin kann aufgezeichnet werden. Die Aufzeichnung kann nach dem Online-Termin in OpenOlat veröffentlicht werden." Den Online-Termin betreten Sie erst, wenn Sie "Ich bin einverstanden" angekreuzt haben. Nach dem Online-Termin erscheint die Aufzeichnung auf derselben Seite in der Liste "Aufzeichnungen". Mit "Öffnen" sehen Sie sie an, sofern sie für Ihre Rolle veröffentlicht ist. Gäste sehen eine Aufzeichnung nur, wenn die Rolle "Gäste" gewählt ist. Details: [Terminaufzeichnung](#meeting_recording).
 
 !!! info "Wichtig"
 
@@ -208,6 +214,7 @@ Bei Fragen zur Bedienung von Microsoft Teams hilft die Microsoft-Hilfe weiter:
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Microsoft Learn: Limits and specifications for Microsoft Teams (englisch)](https://learn.microsoft.com/en-us/microsoftteams/limits-specifications-teams){:target="_blank"}<br>
 [Modul Microsoft Teams >](../../manual_admin/administration/Teams_module.de.md)<br>
 [Navigation >](../basic_concepts/Navigation.de.md)<br>
 [Microsoft-Hilfe: Problembehandlung in Microsoft Teams](https://support.microsoft.com/de-de/teams/platform/troubleshoot-in-microsoft-teams){:target="_blank"}
