@@ -18,7 +18,7 @@ Die Administration des Fragenpools, der Bereich "Administration" im Menü links 
 
 ### Beurteilungsprozess [:octicons-tag-16:{ title="ab Release 12.3 (OO-3111)" }](https://track.frentix.com/issue/OO-3111){:target="_blank"} {: #assessment_process}
 
-![Beurteilungsmethode Untergrenze, Anzahl Beurteilungen, Sterne der Untergrenze und Sichtbarkeit von finalen Fragen: hier legen Sie fest, wann eine Frage final ist](assets/question_bank_administration_assessment_process_v1_de.png){ class="shadow lightbox" title="Seite Beurteilungsprozess im Bereich Administration" }
+![Seite Beurteilungsprozess mit Beurteilungsmethode, Anzahl Beurteilungen, Sternen der Untergrenze und Sichtbarkeit von finalen Fragen: hier legen Sie fest, wann eine Frage final ist](assets/question_bank_administration_assessment_process_v2_de.png){ class="shadow lightbox" title="Seite Beurteilungsprozess im Bereich Administration · 2026.12.01" }
 
 Geben Autor:innen ihre Fragen in den [Beurteilungsprozess](Question_Bank_Review_Process.de.md), legen Sie hier fest, wann eine Frage als geprüft gilt und den Status "Final" erhält. Jede Person, die eine Frage beurteilt, gibt ihr eine Bewertung von einem bis fünf Sternen. Die Einstellungen wirken, sobald Systemadministrator:innen den Beurteilungsprozess in der System-Administration eingeschaltet haben: `Administration > e-Assessment > Fragenpool`.
 
@@ -47,7 +47,7 @@ Eine Frage kommt nur mit einem Fachbereich in den Beurteilungsprozess. Autor:inn
 
 ### Pool-Verwaltung {: #pool}
 
-![Button Pool erstellen und Tabelle zweier Pools mit Öffentlich, Name, Bearbeiten, Besitzer:innen und Löschen: hier legen Sie Pools an, bearbeiten und beschränken sie](assets/question_bank_administration_pool_admin_v1_de.png){ class="shadow lightbox" title="Seite Pool-Verwaltung im Bereich Administration" }
+![Button Pool erstellen und Tabelle der Pools mit Öffentlich, Name, Bearbeiten, Besitzer:innen und Löschen: hier legen Sie Pools an, bearbeiten und beschränken sie](assets/question_bank_administration_pool_admin_v2_de.png){ class="shadow lightbox" title="Seite Pool-Verwaltung im Bereich Administration · 2026.12.01" }
 
 Ein Pool ist eine Sammlung von Fragen im Fragenpool, über die Autor:innen Testfragen untereinander austauschen.
 

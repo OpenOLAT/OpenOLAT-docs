@@ -10,7 +10,7 @@ Ziel ist die Wiederverwendung einmal erstellter Fragen: in Tests, als Quizfrage 
 
 Den Fragenpool öffnen Sie in der Hauptnavigation. Welche Rollen ihn dort sehen, legt die System-Administration auf der Seite [Bereiche](../../../manual_admin/administration/Customizing.de.md#sites) in der Spalte "Zugang" fest. In der Standardeinstellung "Autor:innen" sind das Autor:innen, Administrator:innen und Principals. Mit der Einstellung "Autor:innen, Poolmitglieder und Poolverwalter:innen" sehen ihn auch Poolverwalter:innen, die nicht zugleich Autor:innen sind. Passt die Hauptnavigation nicht in die Breite des Bildschirms, steht der Fragenpool im Menü "Mehr".
 
-![Fragenpool als eigener Eintrag in der Hauptnavigation, links sein Menü mit vier Bereichen, rechts die Willkommensseite](../assets/question_bank_navigation1_v1_de.png){ class="shadow lightbox" title="Startseite des Fragenpools" }
+![Geöffnetes Menü Mehr der Hauptnavigation mit dem Eintrag Fragenpool, links das Menü des Fragenpools mit seinen vier Bereichen, so finden Sie den Fragenpool und sehen, welche Bereiche er bietet](../assets/question_bank_navigation1_v2_de.png){ class="shadow lightbox" title="Startseite des Fragenpools · 2026.12.01" }
 
 ## Steckbrief
 
@@ -77,7 +77,7 @@ Den Bereich "Fragen" sehen Administrator:innen und die Poolverwalter:innen, dene
 
 Im Bereich "Administration" richten Administrator:innen und [Poolverwalter:innen](../Question_Bank_Administration.de.md#pool_manager) den Fragenpool ein, etwa die Pools, die Fachbereiche und die Fragetypen. Poolverwalter:innen sehen dort nur die Einstellungen, für die ihnen die System-Administration das Recht erteilt hat.
 
-![Aufgeklappter Bereich Administration mit Beurteilungsprozess, Fachbereich, Pool-Verwaltung, Fragetyp und Stufe, so finden Sie die fünf Bereiche der Administration](../assets/question_bank_navigation_administration_v1_de.png){ class="shadow lightbox" title="Bereich Administration im Fragenpool" }
+![Aufgeklappter Bereich Administration mit Beurteilungsprozess, Fachbereich, Pool-Verwaltung, Fragetyp und Stufe, so finden Sie die fünf Bereiche der Administration](../assets/question_bank_navigation_administration_v2_de.png){ class="shadow lightbox" title="Bereich Administration im Fragenpool · 2026.12.01" }
 
 
 [Zu den Details >](../Question_Bank_Administration.de.md)<br>
