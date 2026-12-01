@@ -31,7 +31,7 @@ Folgende Elemente sind abonnierbar:
 
 Klicken Sie in einem abonnierbaren Kursbaustein auf das Glockensymbol rechts oben, sehen Sie die Übersicht der Neuerungen, die in diesem Kursbaustein angefallen sind.
 
-Schalten Sie in diesem Popup-Fenster "Abonnieren" ein, erhalten Sie alle Mitteilungen über Neuerungen in diesem Kursbaustein automatisch. Sie müssen die Glockensymbole der einzelnen Kursbausteine dann nicht mehr selbst prüfen.
+Schalten Sie in diesem Popup-Fenster "Abonnieren" ein, erhalten Sie alle Benachrichtigungen über Neuerungen in diesem Kursbaustein automatisch. Sie müssen die Glockensymbole der einzelnen Kursbausteine dann nicht mehr selbst prüfen.
 
 ![Das gerahmte Glockensymbol öffnet den Schalter Abonnieren, die Zeiträume Letzte 7 Tage, Letzte 4 Wochen und Letzte 6 Monate sowie die letzte Nachricht](assets/pers_menu_subscriptions_activate_v1_de.png){ class="shadow lightbox" title="Popup Abonnements im Kursbaustein Forum" }
 
@@ -42,7 +42,7 @@ Bei einer Mappe, ob eigene oder an Sie freigegebene, steht das Glockensymbol nic
 ---
 
 
-## Ansicht der Mitteilungen aus Abonnements {: #view_notifications}
+## Ansicht der Benachrichtigungen aus Abonnements {: #view_notifications}
 
 Unter "Abonnements" im persönlichen Menü können Sie alle Ihre Neuigkeiten gesammelt einsehen. Haben Sie "Abonnements" in den Einstellungen unter [Persönliche Werkzeuge](Settings.de.md#personal_tools) als Werkzeug ausgewählt, steht es stattdessen als Symbol in der Hauptnavigation.
 
