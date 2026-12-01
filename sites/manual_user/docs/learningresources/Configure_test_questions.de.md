@@ -28,7 +28,7 @@ Folgende Einstellungen stehen zur Verfügung:
 
 * **Anzahl Versuche einschränken:**
 
-    * **Ja**: Geben Sie hier an, wie oft Teilnehmende diese Frage bearbeiten und speichern dürfen. Die maximale Anzahl erscheint auch während des Tests. Tragen Sie zum Beispiel 1 ein, bearbeiten und speichern Teilnehmende die Frage nur einmal. Änderungen sind danach nicht mehr möglich. Das ist besonders wichtig, wenn Sie mit antwortspezifischem Feedback arbeiten, Teilnehmende ihre Antwort aber nicht anhand dieser Rückmeldung überarbeiten sollen.
+    * **Ja**: Geben Sie im Feld "Max. Anzahl Versuche" an, wie oft Teilnehmende diese Frage bearbeiten und speichern dürfen. Die maximale Anzahl erscheint auch während des Tests. Tragen Sie zum Beispiel 1 ein, bearbeiten und speichern Teilnehmende die Frage nur einmal. Änderungen sind danach nicht mehr möglich. Das ist besonders wichtig, wenn Teilnehmende nach dem Speichern ein Feedback zu ihrer Antwort sehen, ihre Antwort aber nicht anhand dieser Rückmeldung überarbeiten sollen.
     * **Nein**: Die Lösungsversuche für die Frage sind unbeschränkt. Teilnehmende speichern und korrigieren ihre Antworten beliebig oft. Unabhängig davon kann die Anzahl der Bearbeitungen einer Sektion oder des gesamten Tests eingeschränkt sein.
     * **Vererbt**: Die Anzahl Lösungsversuche wird von der oberen Ebene (Sektion) übernommen.
 
@@ -42,11 +42,11 @@ Folgende Einstellungen stehen zur Verfügung:
 
     * Wählen Sie "Alle korrekten Antworten", vergibt OpenOlat nur dann Punkte, wenn alle Antworten richtig sind.
     * Wählen Sie "Punkte pro Antwort", vergeben Sie in der Spalte "Punkte" für jede Antwort die gewünschte Punktzahl und gewichten so individuell. Auch negative Punkte sind möglich. Die maximal erreichbare Punktzahl wird beim Zusammenzählen aber nie überschritten.
-    * **Teilpunkte** können für Multiple Choice, Hotspot, Hottext, Drag and Drop, Matrix, Lückentext (Text, numerisch und gemischt), Lückentext mit Dropdown verwendet werden. Bei der Berechnung wird für jede richtig ausgewählte Antwort automatisch eine gewichtete Punktzahl addiert, während für jede falsch ausgewählte Antwort automatisch eine gewichtete Punktzahl abgezogen wird. [:octicons-tag-16:{ title="ab Release 18.1 (OO-7231)" }](https://track.frentix.com/issue/OO-7231)
-    * Für die Fragetypen Lückentext, Lückentext numerisch und Lückentext gemischt vergeben Sie mit "Punkte pro Antwort und Varianten" zudem unterschiedliche Punkte, zum Beispiel eine reduzierte Punktzahl für alternative Schreibweisen einer Lösung.
-    * Bei Kprim, Datei hochladen, Zeichnen und Freitext steht die Bewertungsmethode nicht zur Verfügung.
+    * **Teilpunkte** können für Multiple Choice, Hotspot, Hottext, Drag and Drop, Matrix, Lückentext, Lückentext numerisch, Lückentext gemischt und Lückentext mit Dropdown verwendet werden. Bei der Berechnung wird für jede richtig ausgewählte Antwort automatisch eine gewichtete Punktzahl addiert, während für jede falsch ausgewählte Antwort automatisch eine gewichtete Punktzahl abgezogen wird. OpenOlat rechnet so: Punktzahl = maximal erreichbare Punktzahl × (richtig markierte Antworten / richtige Antworten) − maximal erreichbare Punktzahl × (falsch markierte Antworten / falsche Antworten). Bei den Lückentext-Typen zählen die richtig und die falsch beantworteten Lücken, je geteilt durch die Anzahl aller Lücken. [:octicons-tag-16:{ title="ab Release 18.1 (OO-7231)" }](https://track.frentix.com/issue/OO-7231)
+    * Für die Fragetypen Lückentext, Lückentext numerisch und Lückentext gemischt vergeben Sie mit "Punkte pro Antwort und Varianten" zudem für jede Lücke eigene Punkte. Bei Text-Lücken bewerten Sie damit auch die "Alternative Antworten" einzeln, zum Beispiel mit einer reduzierten Punktzahl für eine andere Schreibweise der Lösung.
+    * Bei Kprim, Reihenfolge, Freitext, Datei hochladen und Zeichnen steht die Bewertungsmethode nicht zur Verfügung. Bei [Kprim](Test_question_types/Kprim.de.md) und [Reihenfolge](Test_question_types/Order.de.md) ist die Bewertung fest vorgegeben, die Seiten der beiden Typen beschreiben sie. Bei Freitext, Datei hochladen und Zeichnen vergeben Sie die Punkte bei der Korrektur.
 
-    Die beiden Methoden für abgestufte Punktevergabe im Vergleich:
+    "Teilpunkte" und "Punkte pro Antwort und Varianten" im Vergleich:
 
     |  | Teilpunkte | Punkte pro Antwort und Varianten |
     |---|------------|----------------------------------|
@@ -57,33 +57,34 @@ Folgende Einstellungen stehen zur Verfügung:
 
 ## Tab Feedback {: #feedback}
 
-Mit Feedback unterstützen Sie Teilnehmende gezielt beim Lernen, besonders wenn Sie einen Test als formatives Assessment oder Selbsttest einsetzen. Pro Frage fügen Sie über das Menü "Feedback hinzufügen" unterschiedliche Arten von Feedback hinzu, vom Lösungshinweis bis zur korrekten Lösung unter bestimmten Bedingungen. Im Selbsttest geben Feedback, Lösungshinweis und korrekte Lösung den Teilnehmenden bei falschen Antworten Tipps, wie sie auf die richtige Antwort kommen. Auch bei Selbstlerntutorials ist solches Feedback hilfreich.
+Mit Feedback unterstützen Sie Teilnehmende gezielt beim Lernen, besonders wenn Sie einen Test als formatives Assessment oder Selbsttest einsetzen. Pro Frage fügen Sie über das Menü "Feedback hinzufügen" unterschiedliche Arten von Feedback hinzu, vom Lösungshinweis bis zur korrekten Lösung unter bestimmten Bedingungen. Im Selbsttest geben Lösungshinweis, korrekte Lösung und die übrigen Feedbacks den Teilnehmenden bei falschen Antworten Tipps, wie sie auf die richtige Antwort kommen. Auch bei Selbstlerntutorials ist solches Feedback hilfreich.
 
 Diese Varianten von Feedback stehen zur Wahl, auch kombiniert:
 
 * **Lösungshinweis:** Der Lösungshinweis erscheint als Fragezeichen unter der Fragestellung. Teilnehmende klicken auf das Fragezeichen und erhalten den hinterlegten Lösungshinweis. Diese Variante eignet sich zum Beispiel für weitere Links oder Texte, aber nicht unbedingt für die richtige Lösung.
 * **Korrekte Lösung:** OpenOlat zeigt diese Lösung automatisch, wenn die Antwort falsch ist.
 
-!!! info "Spezialfälle: Freitext, Datei hochladen, Zeichnen"
-    Bei diesen Fragetypen zeigt OpenOlat das Feedback während des Tests nicht an. Hinterlegen Sie in diesem Feld stattdessen die Musterlösung. Sie erscheint anschliessend im Korrektur-Workflow (Bewertungswerkzeug) und im Ergebnis-Report.
+    !!! info "Spezialfälle: Freitext, Datei hochladen, Zeichnen"
+        Bei diesen Fragetypen zeigt OpenOlat die korrekte Lösung während des Tests nicht an. Hinterlegen Sie im Feld "Korrekte Lösung" stattdessen die Musterlösung. Sie erscheint anschliessend bei der Korrektur im [Korrektur-Workflow](Test_correction_workflow.de.md) und im Bewertungswerkzeug sowie in den Resultaten des Tests.
+
 * **Feedback bei Wahl aller korrekten Antworten:** Dieses Feedback erscheint nur, wenn alle Antworten korrekt sind. Hier passt zum Beispiel ein besonderes Lob oder eine Grafik.
-* **Feedback bei Wahl einer falschen Antwort:** Dieses Feedback erscheint, wenn mindestens eine Antwort falsch ist. Beispiel: Bei einer Multiple-Choice- oder Kprim-Frage oder einem umfangreichen Lückentext mit 50 Lücken erscheint das Feedback, sobald mindestens eine Antwort falsch ist. Mit dieser Variante zeigen Sie Teilnehmenden, dass sie auf dem richtigen Weg sind, auch wenn noch nicht alles korrekt ist.
+* **Feedback bei Wahl einer falschen Antwort:** Dieses Feedback erscheint, wenn mindestens eine Antwort falsch ist. Beispiel: Bei einer Multiple-Choice- oder Kprim-Frage oder einem umfangreichen Lückentext mit 50 Lücken erscheint das Feedback, sobald mindestens eine Antwort falsch ist. Mit dieser Variante ermutigen Sie Teilnehmende zum Beispiel weiterzuarbeiten, auch wenn noch nicht alles korrekt ist.
 * **Bedingtes Feedback:** Mit dieser Variante geben Sie ein individuelles Feedback. Je nach Fragetyp hängt das Feedback von den Bedingungen "Punkte", "Lösungsversuche" oder "Antwort" ab. So geben Sie zum Beispiel eine gezielte Rückmeldung auf eine bestimmte Antwort und gehen auf typische Fehler ein. Je nach Bedingung stehen Vergleichsoperatoren wie gleich (=), ungleich (!=), grösser (>) oder kleiner (<) zur Verfügung. Mehrere Bedingungen lassen sich kombinieren.
 
-  ![Drei bedingte Feedbacks mit den Bedingungen Punkte, Lösungsversuche und Antwort, darüber das Menü Feedback hinzufügen](assets/Bedingte_Feedbacks_DE.jpg){ class="shadow lightbox" title="Tab Feedback einer Testfrage" }
+    ![Drei bedingte Feedbacks mit den Bedingungen Punkte, Lösungsversuche und Antwort, darüber das Menü Feedback hinzufügen](assets/Bedingte_Feedbacks_DE.jpg){ class="shadow lightbox" title="Tab Feedback einer Testfrage" }
 
-Für jedes Feedback geben Sie einen Titel und einen Feedbacktext ein. Der Titel ist optional, der Feedbacktext ist Pflicht, wenn das Feedback erscheinen soll. Fehlt der Text, erscheint das Feedback nicht, und der Eintrag wird gelöscht. Ist kein Feedback hinterlegt, gelangen Teilnehmende mit "Antwort speichern" direkt zur nächsten Frage.
+Bei Single Choice heisst "Feedback bei Wahl aller korrekten Antworten" im Menü "Feedback bei Wahl der korrekten Antwort". Bei Freitext, Datei hochladen und Zeichnen stehen statt der Feedbacks bei korrekten und falschen Antworten "Feedback bei Antwort" und "Feedback bei keiner Antwort" zur Wahl.
 
-Bei bereits verwendeten Tests bearbeiten Sie das hinterlegte Feedback weiterhin, neue Feedbacks fügen Sie aber nicht mehr hinzu.
+Für jedes Feedback geben Sie einen "Titel" und im Feld "Feedback" den Text ein. Der Titel ist optional. Ein Feedback ohne Text erscheint nicht: OpenOlat entfernt den leeren Eintrag beim Speichern. Ist kein Feedback hinterlegt, gelangen Teilnehmende mit "Antwort speichern" direkt zur nächsten Frage.
 
-Die Option "Feedback bei Wahl einer falschen Antwort" wirkt nicht, wenn in einer Multiple-Choice-Frage zwar keine falschen, aber auch nicht alle richtigen Antworten angekreuzt sind.
+Sobald Teilnehmende den Test gestartet haben, bearbeiten Sie das hinterlegte Feedback weiterhin, neue Feedbacks fügen Sie aber nicht mehr hinzu.
+
+Bei der Bewertungsmethode "Alle korrekten Antworten" zählt in einer Multiple-Choice-Frage auch eine unvollständige Antwort als falsch: Sind keine falschen, aber nicht alle richtigen Antworten angekreuzt, erscheint "Feedback bei Wahl einer falschen Antwort".
 
 Auf Testebene richten Sie im Testeditor im Tab "Feedback" das Gesamtfeedback eines Tests ein. Ob Feedbacks im Test überhaupt erscheinen, legen Sie mit der Option "Feedbacks anzeigen" fest:<br>
 `Test > Administration > Einstellungen > Tab "Optionen"`
 
-!!! note "Testebene"
-    Konfigurationsmöglichkeiten auf Testebene im Testeditor.<br>
-    [Test konfigurieren](Configure_tests.de.md)
+Was Sie im Testeditor für den ganzen Test einrichten, beschreibt die Seite [Test konfigurieren](Configure_tests.de.md).
 
 ## Tab Vorschau
 
@@ -99,22 +100,22 @@ Im Tab "Metadaten" hinterlegen Sie weitere Angaben zu jeder Frage. Dazu zählen 
 
 Im Bereich "Itemanalyse" geben Sie die durchschnittliche Bearbeitungszeit der Frage, die Schwierigkeit, die Trennschärfe, die benötigte Korrekturzeit und Ähnliches an.
 
-Der Bereich "Technik" zeigt weitere Informationen an.
+Der Bereich "Technik" zeigt Angaben wie "ID", "Editor", "Format", "Erstellt" und "Letzte Änderung".
 
-!!! note "Metadaten und Fragenpool"
-    Weitere Informationen zu diesen Einstellungen finden Sie auch im Fragenpool.<br>
-    [Metadaten](../area_modules/Item_Detailed_View.de.md)<br>
-    [Fragenpool](../area_modules/Question_Bank/index.de.md)
+Die Metadaten einer Frage im Fragenpool beschreibt die Seite [Fragenpool: Detailansicht einer Frage und Metadaten](../area_modules/Item_Detailed_View.de.md), den Fragenpool selbst die Seite [Fragenpool: Übersicht](../area_modules/Question_Bank/index.de.md).
 
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
 [Fragetypen >](Test_question_types/index.de.md)<br>
+[Fragenpool: Detailansicht einer Frage und Metadaten >](../area_modules/Item_Detailed_View.de.md)<br>
 [Fragenpool: Übersicht >](../area_modules/Question_Bank/index.de.md)<br>
 [Fragenpool: Fragen importieren >](../area_modules/Question_Bank_Import_Questions.de.md)<br>
 [Testeditor >](Test_editor_QTI_2.1/index.de.md)<br>
-[Test konfigurieren >](Configure_tests.de.md)<br>
-[Fragenpool: Detailansicht einer Frage und Metadaten >](../area_modules/Item_Detailed_View.de.md)
+[Kprim >](Test_question_types/Kprim.de.md)<br>
+[Reihenfolge >](Test_question_types/Order.de.md)<br>
+[Test: Korrektur-Workflow >](Test_correction_workflow.de.md)<br>
+[Test konfigurieren >](Configure_tests.de.md)
 
 **Weiterführend**<br>
 [Tests erstellen >](Test/index.de.md)<br>
