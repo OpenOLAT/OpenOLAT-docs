@@ -42,6 +42,7 @@ Ist der Ressourcenordner mit dem Kurs verbunden, nutzen Sie seine Dateien in den
 
 So nutzen Sie zentrale Dateien zum Beispiel für ein einheitliches Kurslayout, stellen Dokumente über den Kursbaustein "Dokument" bereit oder binden Bilder in den Kursbaustein "HTML-Seite" ein. Überall, wo Sie im Kurs Dateien aus dem Ablageordner wählen, steht daneben auch der Ordner "_sharedfolder" mit den Dateien des verknüpften Ressourcenordners bereit.
 
+Im Kursbaustein [Seite](Course_Element_Page.de.md) kommen Bilder aus dem [Media Center](../personal_menu/Media_Center.de.md): Mit `Inhalt hinzufügen > Bild` wählen Sie ein Bild aus Ihrem Media Center oder laden mit "Bild hinzufügen" ein neues hoch. Ein Bild aus dem Ressourcenordner nutzen Sie dort, indem Sie die Datei hochladen. OpenOlat legt sie dabei im Media Center ab, und sie steht Ihnen danach auch für weitere Seiten bereit.
 
 ## Kursunabhängige Nutzung
 
@@ -55,9 +56,14 @@ Mehr dazu auf der Seite [Zugangskonfiguration / Freigabe](../learningresources/A
 
 ## Weiterführende Informationen {: #further_information}
 
+**Auf dieser Seite erwähnt**<br>
 [Kursbaustein "Ordner" >](Course_Element_Folder.de.md)<br>
+[Kursbaustein "Seite" >](Course_Element_Page.de.md)<br>
+[Persönliche Werkzeuge: Das Media Center >](../personal_menu/Media_Center.de.md)<br>
 [Zugangskonfiguration / Freigabe >](../learningresources/Access_configuration.de.md)<br>
-[Einsatz von WebDAV >](../basic_concepts/Using_WebDAV.de.md)<br>
+[Einsatz von WebDAV >](../basic_concepts/Using_WebDAV.de.md)
+
+**Weiterführend**<br>
 [Kurseinstellungen - Tab Optionen >](Course_Settings_Options.de.md)<br>
 [Wie kann ich dieselben Dateien in mehreren Kursen einsetzen? >](../../manual_how-to/multiple_use/multiple_use.de.md)<br>
 [Ablageordner >](Storage_folder.de.md)

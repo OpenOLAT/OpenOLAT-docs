@@ -42,6 +42,7 @@ If the resource folder is linked to the course, you use its files in the course 
 
 For example, you use central files for a consistent course layout, provide documents via the "Document" course element or embed images in the "HTML page" course element. Wherever you select files from the storage folder in the course, the folder "_sharedfolder" with the files of the linked resource folder is also available next to it.
 
+In the ["Page" course element](Course_Element_Page.md), images come from the [Media Center](../personal_menu/Media_Center.md): with `Add content > Image` you select an image from your Media Center or upload a new one with "Add image". To use an image from the resource folder there, upload the file. OpenOlat stores it in the Media Center, where it is then also available for further pages.
 
 ## Using it independently of a course
 
@@ -55,9 +56,14 @@ For more information, see the page [Access configuration](../learningresources/A
 
 ## Further information {: #further_information}
 
+**Mentioned on this page**<br>
 [Course Element "Folder" >](Course_Element_Folder.md)<br>
+[Course Element "Page" >](Course_Element_Page.md)<br>
+[User tools: Media Center >](../personal_menu/Media_Center.md)<br>
 [Access configuration >](../learningresources/Access_configuration.md)<br>
-[Using WebDAV >](../basic_concepts/Using_WebDAV.md)<br>
+[Using WebDAV >](../basic_concepts/Using_WebDAV.md)
+
+**Further reading**<br>
 [Course Settings - Tab Options >](Course_Settings_Options.md)<br>
 [How can I use the same files in several courses? >](../../manual_how-to/multiple_use/multiple_use.md)<br>
 [Storage folder >](Storage_folder.md)
