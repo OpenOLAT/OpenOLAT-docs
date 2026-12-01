@@ -5,16 +5,16 @@ OpenOlat supports deep linking according to the [LTI 1.3 Deep Linking Protocol](
 
 ## Functional description {: #functional_description}
 
-Deep linking is an LTI 1.3 service that enables authors to guide course participants directly to a specific point in external content that is integrated via LTI.
+Deep linking is a service of LTI 1.3. With it, authors select a specific content of an external tool in the course element "LTI page" instead of only entering its start address. Course participants then land directly on this content.
 
 **Example:**<br>
 Instead of providing a link to a book in the course element and letting learners search for a recommended chapter themselves (scrolling), a specific chapter can be displayed directly.
 
-System administrators can activate the deep linking function so that the OpenOlat authors can enable the deep links to the external tool in the course elements without having to enter the login and the parameters again each time. This simplifies the work of the authors when configuring an LTI course element.
+If authors choose the entry "LTI 1.3" under "LTI Version" in the course element, the content selection is always available. With a preconfigured tool it is only available if system administrators have switched on "Activate Deep-Linking" for the tool. The course element then takes the connection details from the configuration of the tool, and authors only select the content.
 
-## Available features {: #available_features}
+## Supported content types {: #available_features}
 
-Various information about the course and course participants can be exchanged between OpenOlat and the integrated tool. In OpenOlat this includes:
+After the content selection, the tool sends the selected contents back to OpenOlat. OpenOlat accepts these content types and properties:
 
 * Content Types
     * ResourceLink
@@ -36,30 +36,30 @@ Various information about the course and course participants can be exchanged be
 
 ### Global configuration {: #global_configuration}
 
-When system administrators set up an LTI tool at a global level, they can also activate an option for deep links. Activation means that all settings of the tool (use without logging in again separately) also apply to deep links that course authors specify in the LTI course element.
+System administrators set up a tool for all courses in the tab "External tools": [LTI - External tools](LTI_External_tools/index.md). With the toggle "Activate Deep-Linking" they enable the content selection for this tool. When authors choose the tool in the course element "LTI page", the button "Select content" appears there.
 
 You find the toggle button "Activate Deep-Linking" in the system administration under:<br>
 `Administration > External tools > LTI > Tab "External tools" > Button "Edit"`
 
-![Toggle Activate Deep-Linking set to ON](assets/LTI_admin_deeplinking_activate_v2_en.png){ class="shadow lightbox" title="Dialogue of an LTI tool under External tools · 2026.11.06" }
+![Toggle Activate Deep-Linking set to ON](assets/LTI_admin_deeplinking_activate_v2_en.png){ class="shadow lightbox" title="Dialog of a tool in the tab External tools · 2026.11.06" }
 
 ### Configuration in courses {: #course_configuration}
 
-If deep linking has been permitted for authors, they can select preconfigured links under "LTI Version" when configuring the LTI course element:<br>
+In the course element, authors choose "LTI 1.3" or one of the preconfigured tools under "LTI Version":<br>
 `Course > Course editor > Course element "LTI page" > Tab "Page content"`
 
-If you select one of the preconfigured links, OpenOlat enters the required URL itself.
+If you select a preconfigured tool, OpenOlat takes the connection details from its configuration and enters the URL of the tool itself.
 
 ![Selection list LTI Version with the value LTI 1.3](assets/LTI_page_content_version_v1_en.png){ class="shadow lightbox" title="Tab Page content of the course element LTI page · 2026.11.06" }
 
 ![Opened selection list LTI Version with both LTI versions and the preconfigured tools below them](assets/LTI_page_content_version_select_v1_en.png){ class="shadow lightbox" title="Selection list LTI Version in the tab Page content · 2026.11.06" }
 
 
-With the parameters Client ID and Deployment ID generated in the process, you then complete the configuration in the integrated tool.
+When saving, OpenOlat generates the Client ID and the Deployment ID with "LTI 1.3", and only the Deployment ID with a preconfigured tool. You pass these details on to the provider of the tool so that the configuration in the integrated tool can be completed.
 
 !!! tip "Tip"
 
-    In order for the Deployment ID to be generated, a change in the tab "Page content" must first be saved. This applies in particular when a preconfigured link has been selected under "LTI Version".
+    In order for the Deployment ID to be generated, a change in the tab "Page content" must first be saved. This applies to "LTI 1.3" and to a preconfigured tool under "LTI Version".
 
 The button "Select content" appears with "LTI 1.3" and with a preconfigured tool for which "Activate Deep-Linking" is switched on. It becomes usable as soon as the Client ID and the Deployment ID are available. It opens the content selection of the external tool. The content selected there then appears in the field "Resources". [:octicons-tag-16:{ title="from Release 18.1 (OO-7173)" }](https://track.frentix.com/issue/OO-7173)
 
@@ -75,12 +75,12 @@ If the course element "LTI page" is to start the external content immediately, s
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[LTI 1.3 Deep Linking Protocol (IMS Global Learning Consortium) >](https://www.imsglobal.org/spec/lti-dl/v2p0)
+[LTI 1.3 Deep Linking Protocol (IMS Global Learning Consortium) >](https://www.imsglobal.org/spec/lti-dl/v2p0)<br>
+[LTI - External tools >](../administration/LTI_External_tools/index.md)
 
 **Further reading**<br>
 [Learning Tools Interoperability Core Specification (IMS Global Learning Consortium) >](http://www.imsglobal.org/spec/lti/v1p3/)<br>
 [LTI 1.3 Integrations >](../administration/LTI_Integrations/index.md)<br>
-[LTI - External tools >](../administration/LTI_External_tools.md)<br>
 [LTI - External Platforms >](../administration/LTI_External_platforms.md)<br>
 [LTI - Role mapping >](../administration/LTI_Role_Mapping.md)<br>
 [Configure LTI access to a course >](../../manual_user/learningresources/LTI_Share_courses.md)<br>

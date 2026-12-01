@@ -36,7 +36,7 @@ The LTI share ("deployment") allows a specific external platform, for example Mo
 
 ### One deployment ID for several courses [:octicons-tag-16:{ title="from Release 21.1 (OO-9092)" }](https://track.frentix.com/issue/OO-9092) {: #deployment_id_several_courses}
 
-If you offer several OpenOlat courses on the same platform, the platform often sends the same deployment ID for all of them. This happens when the platform sets up the tool jointly for several courses. If the platform is itself an OpenOlat instance, it uses a shared deployment ID when the option "With shared deployment" is switched on for the external tool there, or when an "LTI page" course element or its course is copied: [Global or local deployment](../../manual_admin/administration/LTI_External_tools.md#deployment_scope). Each OpenOlat course can still be shared with this deployment ID, no second tool is needed on the platform.
+If you offer several OpenOlat courses on the same platform, the platform often sends the same deployment ID for all of them. This happens when the platform sets up the tool jointly for several courses. If the platform is itself an OpenOlat instance, it uses a shared deployment ID when the option "With shared deployment" is switched on for the external tool there, or when an "LTI page" course element or its course is copied: [Global or local deployment](../../manual_admin/administration/LTI_External_tools/index.md#deployment_scope). Each OpenOlat course can still be shared with this deployment ID, no second tool is needed on the platform.
 
 Enter the deployment ID in the LTI share ("deployment") of every course the platform should reach, in the field "Deployment ID" of the dialog after clicking "Add deployment". Within the same course, a deployment ID can be used only once per platform. A second attempt ends with the message "Deployment ID must be unique for a specific platform and course."
 
@@ -149,7 +149,7 @@ You do not need the course element "LTI page" for this. It serves the opposite d
 **Mentioned on this page**<br>
 [How do I integrate an OpenOlat course into Moodle? >](../../manual_how-to/LTI_integrate_course_into_moodle/LTI_integrate_course_into_moodle.md)<br>
 [LTI 1.3 Integrations >](../../manual_admin/administration/LTI_Integrations/index.md)<br>
-[LTI - External tools >](../../manual_admin/administration/LTI_External_tools.md)<br>
+[LTI - External tools >](../../manual_admin/administration/LTI_External_tools/index.md)<br>
 [Assessment tool - overview >](Assessment_tool_overview/index.md)<br>
 [Course Element "LTI Page" >](../../manual_user/learningresources/Course_Element_LTI_Page.md)
 

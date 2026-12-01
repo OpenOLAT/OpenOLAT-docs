@@ -36,7 +36,7 @@ Die LTI-Freigabe ("Deployment") erlaubt einer bestimmten externen Plattform, zum
 
 ### Eine Deployment-ID für mehrere Kurse [:octicons-tag-16:{ title="ab Release 21.1 (OO-9092)" }](https://track.frentix.com/issue/OO-9092) {: #deployment_id_several_courses}
 
-Wer mehrere OpenOlat-Kurse in derselben Plattform anbietet, erhält von der Plattform oft für alle Kurse dieselbe Deployment-ID. Das geschieht, wenn die Plattform das Tool für mehrere Kurse gemeinsam einrichtet. Ist die Plattform selbst eine OpenOlat-Instanz, verwendet sie eine gemeinsame Deployment-ID, wenn dort beim externen Tool die Option "Mit Shared Deployment" eingeschaltet ist oder ein Kursbaustein "LTI-Seite" oder sein Kurs kopiert wird: [Globales oder lokales Deployment](../../manual_admin/administration/LTI_External_tools.de.md#deployment_scope). Jeder OpenOlat-Kurs lässt sich trotzdem mit dieser Deployment-ID freigeben, ein zweites Tool auf der Plattform braucht es dafür nicht.
+Wer mehrere OpenOlat-Kurse in derselben Plattform anbietet, erhält von der Plattform oft für alle Kurse dieselbe Deployment-ID. Das geschieht, wenn die Plattform das Tool für mehrere Kurse gemeinsam einrichtet. Ist die Plattform selbst eine OpenOlat-Instanz, verwendet sie eine gemeinsame Deployment-ID, wenn dort beim externen Tool die Option "Mit Shared Deployment" eingeschaltet ist oder ein Kursbaustein "LTI-Seite" oder sein Kurs kopiert wird: [Globales oder lokales Deployment](../../manual_admin/administration/LTI_External_tools/index.de.md#deployment_scope). Jeder OpenOlat-Kurs lässt sich trotzdem mit dieser Deployment-ID freigeben, ein zweites Tool auf der Plattform braucht es dafür nicht.
 
 Tragen Sie die Deployment-ID in der LTI-Freigabe ("Deployment") jedes Kurses ein, den die Plattform erreichen soll, im Feld "Deployment-ID" des Dialogs nach dem Klick auf "Neues Deployment hinzufügen". Im selben Kurs gilt eine Deployment-ID je Plattform nur einmal. Ein zweiter Versuch endet mit der Meldung "Deployment-ID muss eindeutig für eine bestimmte Plattform und einen Kurs sein."
 
@@ -150,7 +150,7 @@ Den Kursbaustein "LTI-Seite" brauchen Sie dafür nicht. Er dient der umgekehrten
 **Auf dieser Seite erwähnt**<br>
 [Wie binde ich einen OpenOlat-Kurs in Moodle ein? >](../../manual_how-to/LTI_integrate_course_into_moodle/LTI_integrate_course_into_moodle.de.md)<br>
 [LTI 1.3 Integrationen >](../../manual_admin/administration/LTI_Integrations/index.de.md)<br>
-[LTI - Externe Werkzeuge >](../../manual_admin/administration/LTI_External_tools.de.md)<br>
+[LTI - Externe Tools >](../../manual_admin/administration/LTI_External_tools/index.de.md)<br>
 [Bewertungswerkzeug - Übersicht >](Assessment_tool_overview/index.de.md)<br>
 [Kursbaustein "LTI-Seite" >](../../manual_user/learningresources/Course_Element_LTI_Page.de.md)
 

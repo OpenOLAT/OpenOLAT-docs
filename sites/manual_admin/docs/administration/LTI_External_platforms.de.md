@@ -54,7 +54,7 @@ Tragen Sie nach Abschluss des Formulars den öffentlichen Schlüssel auf der ext
 **Weiterführend**<br>
 [Learning Tools Interoperability Core Specification (IMS Global Learning Consortium) >](http://www.imsglobal.org/spec/lti/v1p3/)<br>
 [LTI-Zugang zu einem Kurs konfigurieren >](../../manual_user/learningresources/LTI_Share_courses.de.md)<br>
-[LTI - Externe Werkzeuge >](../administration/LTI_External_tools.de.md)<br>
+[LTI - Externe Tools >](../administration/LTI_External_tools/index.de.md)<br>
 [LTI - Deep Linking >](../administration/LTI_Deeplinking.de.md)<br>
 [LTI - Rollen-Mapping >](../administration/LTI_Role_Mapping.de.md)<br>
 [Kursbaustein "LTI-Seite" >](../../manual_user/learningresources/Course_Element_LTI_Page.de.md)<br>

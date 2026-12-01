@@ -54,7 +54,7 @@ After completing the form, enter the public key on the external platform in the 
 **Further reading**<br>
 [Learning Tools Interoperability Core Specification (IMS Global Learning Consortium) >](http://www.imsglobal.org/spec/lti/v1p3/)<br>
 [Configure LTI access to a course >](../../manual_user/learningresources/LTI_Share_courses.md)<br>
-[LTI - External tools >](../administration/LTI_External_tools.md)<br>
+[LTI - External tools >](../administration/LTI_External_tools/index.md)<br>
 [LTI - Deep Linking >](../administration/LTI_Deeplinking.md)<br>
 [LTI - Role mapping >](../administration/LTI_Role_Mapping.md)<br>
 [Course element "LTI Page" >](../../manual_user/learningresources/Course_Element_LTI_Page.md)<br>

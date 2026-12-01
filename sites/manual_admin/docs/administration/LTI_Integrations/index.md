@@ -8,7 +8,7 @@ The page LTI under `Administration > External tools > LTI` has four settings ite
 |---|---|
 | Configuration | Switch on LTI 1.3, choose the organisation for new accounts and determine who may add LTI shares ("deployments") for courses and groups. This page describes the tab: [Activate LTI](#activate_lti), [Deployments](#deployments) |
 | External platforms | Register other LMS for which OpenOlat as tool provides courses and groups: [LTI - External Platforms](../LTI_External_platforms.md) |
-| External tools | Register tools that authors choose as a preconfigured tool in the course element "LTI page": [LTI - External tools](../LTI_External_tools.md). How authors select a specific content of the tool is described in [LTI - Deep Linking](../LTI_Deeplinking.md). |
+| External tools | Register tools that authors choose as a preconfigured tool in the course element "LTI page": [LTI - External tools](../LTI_External_tools/index.md). How authors select a specific content of the tool is described in [LTI - Deep Linking](../LTI_Deeplinking.md). |
 | Role mapping | Determine which LTI roles course owners may assign in the course element "LTI page", and set the default values for new course elements: [LTI - Role mapping](../LTI_Role_Mapping.md) |
 
 ## Basics {: #basics}
@@ -64,7 +64,7 @@ On the tool side, the counterpart is called LTI share: if OpenOlat is the tool, 
 
 **Does one deployment ID apply to several courses?** [:octicons-tag-16:{ title="from Release 21.1 (OO-9092)" }](https://track.frentix.com/issue/OO-9092)
 
-Yes, if OpenOlat is the tool. An external platform often sends the same deployment ID for several courses, namely when it runs the tool as a shared deployment. As a platform, OpenOlat itself uses a shared deployment ID with the option "With shared deployment" and when an "LTI page" course element is copied, see [Global or local deployment](../LTI_External_tools.md#deployment_scope). Enter this deployment ID in the LTI share of every course and every group the platform should reach. It only has to be unique per platform and course, or per platform and group. OpenOlat recognizes which course to open from the address the platform sends with the call: [One deployment ID for several courses](../../../manual_user/learningresources/LTI_Share_courses.md#deployment_id_several_courses)
+Yes, if OpenOlat is the tool. An external platform often sends the same deployment ID for several courses, namely when it runs the tool as a shared deployment. As a platform, OpenOlat itself uses a shared deployment ID with the option "With shared deployment" and when an "LTI page" course element is copied, see [Global or local deployment](../LTI_External_tools/index.md#deployment_scope). Enter this deployment ID in the LTI share of every course and every group the platform should reach. It only has to be unique per platform and course, or per platform and group. OpenOlat recognizes which course to open from the address the platform sends with the call: [One deployment ID for several courses](../../../manual_user/learningresources/LTI_Share_courses.md#deployment_id_several_courses)
 
 **Who can add deployments?** [:octicons-tag-16:{ title="from Release 17.0 (OO-6300)" }](https://track.frentix.com/issue/OO-6300)
 
@@ -86,7 +86,7 @@ System administrators determine in the system administration in the tab "Configu
 
 **Mentioned on this page**<br>
 [LTI - External Platforms >](../../administration/LTI_External_platforms.md)<br>
-[LTI - External tools >](../../administration/LTI_External_tools.md)<br>
+[LTI - External tools >](../../administration/LTI_External_tools/index.md)<br>
 [LTI - Deep Linking >](../../administration/LTI_Deeplinking.md)<br>
 [LTI - Role mapping >](../../administration/LTI_Role_Mapping.md)<br>
 [Course element "LTI Page" >](../../../manual_user/learningresources/Course_Element_LTI_Page.md)<br>

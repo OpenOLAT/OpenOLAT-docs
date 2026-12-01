@@ -49,9 +49,9 @@ Bei "LTI 1.3" zeigt der Tab statt "Schlüssel" und "Passwort" die Angaben, die O
 |---|---|
 | Client-ID, Deployment-ID | Mit diesen beiden Kennungen erkennt die Lernapplikation, dass ein Aufruf von dieser LTI-Seite in OpenOlat kommt. OpenOlat erzeugt beide beim ersten Speichern. Sie geben sie an den Anbieter der Lernapplikation weiter. |
 | Öffentlicher Schlüsseltyp | "RSA-Schlüssel" oder "Schlüsselsatz-URL". Im Feld darunter tragen Sie den öffentlichen Schlüssel der Lernapplikation ein oder die Adresse, unter der die Lernapplikation ihre Schlüssel bereitstellt. Sie erhalten beides vom Anbieter. |
-| URL der Authentifizierungsanforderung, erstes Feld | Die Adresse der Lernapplikation, über die OpenOlat die Anmeldung startet. Sie erhalten sie vom Anbieter. |
+| URL zum Login-Start | Die Adresse der Lernapplikation, über die OpenOlat die Anmeldung startet. Sie erhalten sie vom Anbieter. |
 | Umleitungs-URI(s) | Die Adressen, die die Lernapplikation für die Anmeldung verwendet, eine pro Zeile. Mindestens eine muss eingetragen sein. Sie erhalten sie vom Anbieter. |
-| Plattform-ID, URL der Authentifizierungsanforderung (zweites Feld), URL für Zugriffstoken, URL des öffentlichen Schlüsselbundes | Die Angaben von OpenOlat, nur lesbar. Sie geben sie an den Anbieter der Lernapplikation weiter. |
+| Plattform-ID, URL der Authentifizierungsanforderung, URL für Zugriffstoken, URL des öffentlichen Schlüsselbundes | Die Angaben von OpenOlat, nur lesbar. Sie geben sie an den Anbieter der Lernapplikation weiter. |
 
 Welche LTI-Dienste OpenOlat als Plattform unterstützt, zeigt die Übersicht [Unterstützte LTI-Dienste](../../manual_admin/administration/LTI_Integrations/index.de.md#supported_services).
 
@@ -113,7 +113,7 @@ Wählen Sie "Automatisch" oder eine explizite Grösse aus, wenn die automatische
 
 Die Checkbox erscheint nur bei "LTI 1.0 / 1.1". Ist sie angekreuzt, sehen die Teilnehmenden die gesendeten Informationen. Diese Informationen beinhalten Parameter wie die Benutzeridentifikation, den Kursnamen und den Kursbaustein. Wenn Sie in der Kursansicht auf die Schaltfläche "Launch Endpoint with BasicLTI Data" oberhalb der gesendeten Daten klicken, gelangen Sie zur Startseite der Lernapplikation.
 
-### Konfiguration Bewertung {: #grading_configuration}
+### Konfiguration Bewertung [:octicons-tag-16:{ title="ab Release 9.0 (OO-558)" }](https://track.frentix.com/issue/OO-558) {: #grading_configuration}
 
 In diesem Bereich legen Sie fest, ob die Lernapplikation Punkte an OpenOlat sendet und wie OpenOlat sie umrechnet.
 
@@ -164,7 +164,7 @@ Haben Kursbesitzer:innen unter `Kurs > Administration > Einstellungen > Tab "Bew
 **Weiterführend**<br>
 [LTI-Zugang zu einer Gruppe konfigurieren >](../groups/LTI_Share_groups.de.md)<br>
 [LTI-Zugang zu einem Kurs konfigurieren >](LTI_Share_courses.de.md)<br>
-[LTI - Externe Werkzeuge >](../../manual_admin/administration/LTI_External_tools.de.md)<br>
+[LTI - Externe Tools >](../../manual_admin/administration/LTI_External_tools/index.de.md)<br>
 [LTI - Externe Plattformen >](../../manual_admin/administration/LTI_External_platforms.de.md)<br>
 [Bewertungswerkzeug - Übersicht >](Assessment_tool_overview/index.de.md)
 

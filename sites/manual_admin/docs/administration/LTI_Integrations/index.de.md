@@ -8,7 +8,7 @@ Die Seite LTI unter `Administration > Externe Werkzeuge > LTI` hat vier Einstell
 |---|---|
 | Konfiguration | LTI 1.3 einschalten, die Organisation für neue Konten wählen und festlegen, wer LTI-Freigaben ("Deployments") für Kurse und Gruppen hinzufügen darf. Diese Seite beschreibt den Tab: [LTI aktivieren](#activate_lti), [Deployments](#deployments) |
 | Externe Plattformen | Andere LMS erfassen, für die OpenOlat als Tool Kurse und Gruppen bereitstellt: [LTI - Externe Plattformen](../LTI_External_platforms.de.md) |
-| Externe Tools | Tools erfassen, die Autor:innen im Kursbaustein "LTI-Seite" als vorkonfiguriertes Tool wählen: [LTI - Externe Werkzeuge](../LTI_External_tools.de.md). Wie Autor:innen damit einen bestimmten Inhalt des Tools auswählen, beschreibt [LTI - Deep Linking](../LTI_Deeplinking.de.md). |
+| Externe Tools | Tools erfassen, die Autor:innen im Kursbaustein "LTI-Seite" als vorkonfiguriertes Tool wählen: [LTI - Externe Tools](../LTI_External_tools/index.de.md). Wie Autor:innen damit einen bestimmten Inhalt des Tools auswählen, beschreibt [LTI - Deep Linking](../LTI_Deeplinking.de.md). |
 | Rollen-Mapping | Festlegen, welche LTI-Rollen Kursbesitzer:innen im Kursbaustein "LTI-Seite" zuweisen dürfen, und die Standardwerte für neue Kursbausteine setzen: [LTI - Rollen-Mapping](../LTI_Role_Mapping.de.md) |
 
 ## Grundlagen {: #basics}
@@ -64,7 +64,7 @@ Auf der Seite des Tools heisst das Gegenstück LTI-Freigabe: Ist OpenOlat das To
 
 **Gilt eine Deployment-ID für mehrere Kurse?** [:octicons-tag-16:{ title="ab Release 21.1 (OO-9092)" }](https://track.frentix.com/issue/OO-9092)
 
-Ja, wenn OpenOlat das Tool ist. Eine externe Plattform sendet oft für mehrere Kurse dieselbe Deployment-ID, nämlich wenn sie das Tool als gemeinsames Deployment führt. Als Plattform verwendet OpenOlat selbst eine gemeinsame Deployment-ID bei der Option "Mit Shared Deployment" und beim Kopieren eines Kursbausteins "LTI-Seite", siehe [Globales oder lokales Deployment](../LTI_External_tools.de.md#deployment_scope). Diese Deployment-ID tragen Sie in der LTI-Freigabe jedes Kurses und jeder Gruppe ein, die die Plattform erreichen soll. Eindeutig sein muss sie nur je Plattform und Kurs beziehungsweise je Plattform und Gruppe. Welchen Kurs OpenOlat beim Aufruf öffnet, erkennt OpenOlat an der Adresse, die die Plattform mitschickt: [Eine Deployment-ID für mehrere Kurse](../../../manual_user/learningresources/LTI_Share_courses.de.md#deployment_id_several_courses)
+Ja, wenn OpenOlat das Tool ist. Eine externe Plattform sendet oft für mehrere Kurse dieselbe Deployment-ID, nämlich wenn sie das Tool als gemeinsames Deployment führt. Als Plattform verwendet OpenOlat selbst eine gemeinsame Deployment-ID bei der Option "Mit Shared Deployment" und beim Kopieren eines Kursbausteins "LTI-Seite", siehe [Globales oder lokales Deployment](../LTI_External_tools/index.de.md#deployment_scope). Diese Deployment-ID tragen Sie in der LTI-Freigabe jedes Kurses und jeder Gruppe ein, die die Plattform erreichen soll. Eindeutig sein muss sie nur je Plattform und Kurs beziehungsweise je Plattform und Gruppe. Welchen Kurs OpenOlat beim Aufruf öffnet, erkennt OpenOlat an der Adresse, die die Plattform mitschickt: [Eine Deployment-ID für mehrere Kurse](../../../manual_user/learningresources/LTI_Share_courses.de.md#deployment_id_several_courses)
 
 **Wer kann Deployments hinzufügen?** [:octicons-tag-16:{ title="ab Release 17.0 (OO-6300)" }](https://track.frentix.com/issue/OO-6300)
 
@@ -86,7 +86,7 @@ Systemadministrator:innen bestimmen in der System-Administration im Tab "Konfigu
 
 **Auf dieser Seite erwähnt**<br>
 [LTI - Externe Plattformen >](../../administration/LTI_External_platforms.de.md)<br>
-[LTI - Externe Werkzeuge >](../../administration/LTI_External_tools.de.md)<br>
+[LTI - Externe Tools >](../../administration/LTI_External_tools/index.de.md)<br>
 [LTI - Deep Linking >](../../administration/LTI_Deeplinking.de.md)<br>
 [LTI - Rollen-Mapping >](../../administration/LTI_Role_Mapping.de.md)<br>
 [Kursbaustein "LTI-Seite" >](../../../manual_user/learningresources/Course_Element_LTI_Page.de.md)<br>

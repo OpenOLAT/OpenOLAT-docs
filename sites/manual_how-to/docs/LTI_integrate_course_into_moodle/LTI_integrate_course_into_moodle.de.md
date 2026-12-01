@@ -188,7 +188,7 @@ Im OpenOlat-Kurs können Sie den Test-Aufruf in der Mitgliederverwaltung verifiz
 **Weiterführend**<br>
 [LTI-Zugang zu einer Gruppe konfigurieren >](../../manual_user/groups/LTI_Share_groups.de.md)<br>
 [Kursbaustein "LTI-Seite" >](../../manual_user/learningresources/Course_Element_LTI_Page.de.md)<br>
-[LTI - Externe Werkzeuge >](../../manual_admin/administration/LTI_External_tools.de.md)<br>
+[LTI - Externe Tools >](../../manual_admin/administration/LTI_External_tools/index.de.md)<br>
 [LTI - Deep Linking >](../../manual_admin/administration/LTI_Deeplinking.de.md)<br>
 [LTI - Rollen-Mapping >](../../manual_admin/administration/LTI_Role_Mapping.de.md)
 

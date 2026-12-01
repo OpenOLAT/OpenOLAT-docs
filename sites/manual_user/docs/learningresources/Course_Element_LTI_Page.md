@@ -113,7 +113,7 @@ Select "Automatic" or an explicit size in case the automatic feature does not wo
 
 The checkbox only appears with "LTI 1.0 / 1.1". If it is checked, participants see the information sent. This information includes parameters such as the user identification, the course title and the course element. By clicking on the button "Launch Endpoint with BasicLTI Data" in the course view above the data sent, you get to the start page of the learning application.
 
-### Configuration assessment {: #grading_configuration}
+### Configuration assessment [:octicons-tag-16:{ title="from Release 9.0 (OO-558)" }](https://track.frentix.com/issue/OO-558) {: #grading_configuration}
 
 In this area you determine whether the learning application sends scores to OpenOlat and how OpenOlat converts them.
 
@@ -164,7 +164,7 @@ If course owners have activated the awarding of badges under `Course > Administr
 **Further reading**<br>
 [Configure LTI access to a group >](../groups/LTI_Share_groups.md)<br>
 [Configure LTI access to a course >](LTI_Share_courses.md)<br>
-[LTI - External tools >](../../manual_admin/administration/LTI_External_tools.md)<br>
+[LTI - External tools >](../../manual_admin/administration/LTI_External_tools/index.md)<br>
 [LTI - External platforms >](../../manual_admin/administration/LTI_External_platforms.md)<br>
 [Assessment tool - overview >](Assessment_tool_overview/index.md)
 
