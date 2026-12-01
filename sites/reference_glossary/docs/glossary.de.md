@@ -46,7 +46,7 @@ Eine Transaktion, die einer Person Kreditpunkte hinzufügt, in der Regel nach ei
 
 Das Modul, das Lernressourcen und Durchführungen mit einem Angebot zum Buchen ausstellt. Es ist über Taxonomie und Launcher gegliedert. Ohne Angebot erscheint eine Ressource nicht. Ohne Anmeldung ist es als Web-Katalog erreichbar, wenn dieser eingeschaltet ist.
 
-*Englisch: Catalog* · [Handbuch](../manual_user/area_modules/catalog2.0.de.md)
+*Englisch: Catalog* · [Handbuch](../manual_user/area_modules/catalog2.0/index.de.md)
 
 ### Katalog (Navigationspunkt)
 
@@ -88,7 +88,7 @@ Ein konfigurierbarer Abschnitt auf der Startseite des Katalogs, der Katalogeintr
 
 Die Mehrwertsteuer auf einem kostenpflichtigen Angebot. Der Satz wird systemweit hinterlegt und auf der Rechnung ausgewiesen.
 
-*Englisch: VAT* · [Handbuch](../manual_admin/administration/Payment_modules.de.md)
+*Englisch: VAT* · [Handbuch](../manual_admin/administration/Payment_modules/index.de.md)
 
 ### PayPal
 
@@ -142,7 +142,7 @@ Eine Angebotsart, bei der nur Personen mit dem richtigen Code buchen können. De
 
 Das Modul, das entscheidet, wer eine Lernressource betreten darf und zu welchen Bedingungen. Es verwaltet die Angebote, die Buchungen und die Zahlungsarten.
 
-*Englisch: Access control* · [Handbuch](../manual_admin/administration/Core_functions.de.md)
+*Englisch: Access control* · [Handbuch](../manual_admin/administration/Core_functions/index.de.md)
 
 ## Course Planner
 
@@ -224,7 +224,7 @@ Die oberste Ebene im Course Planner. Ein Produkt beschreibt ein Bildungsangebot 
 
 Der Bereich des Course Planner mit vorgefertigten Auswertungen zu den Buchungsaufträgen, erzeugt als Excel-Datei aus Report-Vorlagen. Er steht in der Übersicht für alle Durchführungen und als Tab auf jedem Produkt und jeder Durchführung für deren eigene.
 
-*Englisch: Reports* · [Handbuch](../manual_user/area_modules/Course_Planner_Reports.de.md)
+*Englisch: Reports* · [Handbuch](../manual_user/area_modules/Course_Planner_Reports/index.de.md)
 
 ### Stundenplan
 
@@ -300,7 +300,7 @@ Lernressource für eine einzelne Bilddatei.
 
 Lernressource für Beiträge in umgekehrt chronologischer Reihenfolge. Leserinnen und Leser können die Beiträge abonnieren und kommentieren.
 
-*Englisch: Blog* · [Handbuch](../manual_user/learningresources/Blog.de.md)
+*Englisch: Blog* · [Handbuch](../manual_user/learningresources/Blog/index.de.md)
 
 ### CP-Lerninhalt (Lernressourcen)
 
@@ -354,7 +354,7 @@ Altbestand: eine Fragebogen-Lernressource im Format QTI 1.2, die Meinungen erhob
 
 Lernressource mit Begriffen und deren Erklärung. In einen Kurs eingebunden, hebt sie die Begriffe im Kurstext hervor und zeigt die Erklärung beim Überfahren mit der Maus.
 
-*Englisch: Glossary* · [Handbuch](../manual_user/learningresources/Glossary.de.md)
+*Englisch: Glossary* · [Handbuch](../manual_user/learningresources/Glossary/index.de.md)
 
 ### Glossarbegriffe einbinden
 
@@ -420,7 +420,7 @@ Lernressource für ein PDF-Dokument. OpenOlat zeigt es im eingebauten Betrachter
 
 Lernressource für abonnierbare Audio- und Video-Episoden. Sie stellt einen RSS-Feed bereit, über den Episoden auch ausserhalb von OpenOlat gehört werden.
 
-*Englisch: Podcast* · [Handbuch](../manual_user/learningresources/Podcast.de.md)
+*Englisch: Podcast* · [Handbuch](../manual_user/learningresources/Podcast/index.de.md)
 
 ### Portfolio 2.0 Vorlage
 
@@ -468,7 +468,7 @@ Ein Knoten in einer Taxonomie. Er ordnet Lernressourcen, Fragen und Dokumente ei
 
 Lernressource mit Fragen im Format QTI 2.1, die Wissen misst. Sie wird über den Kursbaustein Test oder Selbsttest in einen Kurs eingebunden und kann Fragen aus dem Fragenpool übernehmen.
 
-*Englisch: Test* · [Handbuch](../manual_user/learningresources/Course_Element_Test.de.md)
+*Englisch: Test* · [Handbuch](../manual_user/learningresources/Course_Element_Test/index.de.md)
 
 ### Test (QTI 1.2 - nicht mehr unterstützt)
 
@@ -532,49 +532,49 @@ Womit Inhalte gebaut werden: der Content Editor mit seinen Inhaltselementen und 
 
 Eine Tonaufnahme auf einer Seite, aus dem Media Center oder direkt im Browser aufgenommen.
 
-*Englisch: Audio* · [Handbuch](../manual_user/basic_concepts/Content_Editor.de.md)
+*Englisch: Audio* · [Handbuch](../manual_user/basic_concepts/Content_Editor/index.de.md)
 
 ### Bild (Inhalte und Medien)
 
 Ein Bild auf einer Seite. Es kommt aus dem Media Center und steht damit kursübergreifend zur Verfügung.
 
-*Englisch: Image* · [Handbuch](../manual_user/basic_concepts/Content_Editor.de.md)
+*Englisch: Image* · [Handbuch](../manual_user/basic_concepts/Content_Editor/index.de.md)
 
 ### Bildvergleich
 
 Zwei Bilder übereinander mit einem Schieber, der zwischen ihnen wechselt.
 
-*Englisch: Image comparison* · [Handbuch](../manual_user/basic_concepts/Content_Editor.de.md)
+*Englisch: Image comparison* · [Handbuch](../manual_user/basic_concepts/Content_Editor/index.de.md)
 
 ### Code-Beispiel
 
 Ein Block Quellcode mit Syntaxhervorhebung, wahlweise mit Zeilennummern und einem Knopf zum Kopieren.
 
-*Englisch: Code example* · [Handbuch](../manual_user/basic_concepts/Content_Editor.de.md)
+*Englisch: Code example* · [Handbuch](../manual_user/basic_concepts/Content_Editor/index.de.md)
 
 ### Container
 
 Ein Layoutrahmen, der andere Inhaltselemente in Spalten aufnimmt. Er bestimmt die Spaltenzahl und die Abstände.
 
-*Englisch: Container* · [Handbuch](../manual_user/basic_concepts/Content_Editor.de.md)
+*Englisch: Container* · [Handbuch](../manual_user/basic_concepts/Content_Editor/index.de.md)
 
 ### Content Editor
 
 Der blockbasierte Editor, mit dem Inhalte aus Absätzen, Bildern, Tabellen und Formularelementen zusammengesetzt werden. Er liefert den Kursbaustein Seite, die Lernressource Formular und die Portfolioseiten.
 
-*Englisch: Content editor* · [Handbuch](../manual_user/basic_concepts/Content_Editor.de.md)
+*Englisch: Content editor* · [Handbuch](../manual_user/basic_concepts/Content_Editor/index.de.md)
 
 ### Diagramm
 
 Eine mit draw.io erstellte Zeichnung auf einer Seite: Flussdiagramm, Ablauf, Organigramm. Sie bleibt bearbeitbar.
 
-*Englisch: Diagram* · [Handbuch](../manual_user/basic_concepts/Content_Editor.de.md)
+*Englisch: Diagram* · [Handbuch](../manual_user/basic_concepts/Content_Editor/index.de.md)
 
 ### Dokument (Inhalte und Medien)
 
 Eine Datei auf einer Seite, zum Herunterladen oder als eingebettete Vorschau.
 
-*Englisch: Document* · [Handbuch](../manual_user/basic_concepts/Content_Editor.de.md)
+*Englisch: Document* · [Handbuch](../manual_user/basic_concepts/Content_Editor/index.de.md)
 
 ### Freigaben (Inhalte und Medien)
 
@@ -586,85 +586,85 @@ Die Freigabe eines Mediums des Media Center an andere Personen, Gruppen, Kurse o
 
 Mehrere Bilder als Galerie auf einer Seite, mit Vorschaubildern und Grossansicht.
 
-*Englisch: Gallery* · [Handbuch](../manual_user/basic_concepts/Content_Editor.de.md)
+*Englisch: Gallery* · [Handbuch](../manual_user/basic_concepts/Content_Editor/index.de.md)
 
 ### HTML-Textcode
 
 Ein Block rohes HTML, für Einbettungen, die kein anderes Element abdeckt.
 
-*Englisch: HTML text code* · [Handbuch](../manual_user/basic_concepts/Content_Editor.de.md)
+*Englisch: HTML text code* · [Handbuch](../manual_user/basic_concepts/Content_Editor/index.de.md)
 
 ### Inhaltselement
 
 Ein Baustein einer Seite: ein Absatz, ein Bild, eine Tabelle, ein Quiz. Der Dialog "Inhalt hinzufügen" bietet sie in Gruppen an, und sie lassen sich auf der Seite frei verschieben.
 
-*Englisch: Content element* · [Handbuch](../manual_user/basic_concepts/Content_Editor.de.md)
+*Englisch: Content element* · [Handbuch](../manual_user/basic_concepts/Content_Editor/index.de.md)
 
 ### Inhaltsverzeichnis
 
 Ein aus den Titeln der Seite erzeugtes Verzeichnis, das mitwächst.
 
-*Englisch: Table of contents* · [Handbuch](../manual_user/basic_concepts/Content_Editor.de.md)
+*Englisch: Table of contents* · [Handbuch](../manual_user/basic_concepts/Content_Editor/index.de.md)
 
 ### Inspektor
 
 Das Fenster im Content Editor, das sich zu einem markierten Layout oder Inhaltselement öffnet und dessen Eigenschaften einstellt: die Optionen des Elementtyps, den Stil mit Hintergrund und Hinweis-Box sowie Layout und Abstand. Das Zahnrad blendet es ein und aus.
 
-*Englisch: Inspector* · [Handbuch](../manual_user/basic_concepts/Content_Editor.de.md)
+*Englisch: Inspector* · [Handbuch](../manual_user/basic_concepts/Content_Editor/index.de.md)
 
 ### Mathematische Formel
 
 Eine in LaTeX geschriebene Formel, die als Formel gesetzt dargestellt wird.
 
-*Englisch: Math formula* · [Handbuch](../manual_user/basic_concepts/Content_Editor.de.md)
+*Englisch: Math formula* · [Handbuch](../manual_user/basic_concepts/Content_Editor/index.de.md)
 
 ### Media Center (Inhalte und Medien)
 
 Das Modul, in dem jede Person ihre Medien ablegt und verwaltet: Bilder, Videos, Audios, Dokumente, Zitate, Diagramme und Texte. Medien lassen sich versionieren, mit Tags und Lizenz versehen und für Personen, Gruppen, Kurse und Organisationen freigeben. Seiten, Formulare und Portfolios binden sie ein, statt sie zu kopieren.
 
-*Englisch: Media Center* · *Früher: Mediencenter, Mediathek* · [Handbuch](../manual_user/basic_concepts/Media_Center_Concept.de.md)
+*Englisch: Media Center* · *Früher: Mediencenter, Mediathek* · [Handbuch](../manual_user/basic_concepts/Media_Center_Concept/index.de.md)
 
 ### Quiz (Inhalte und Medien)
 
 Fragen direkt auf der Seite, ohne eigenen Testbaustein. Die Lernenden antworten im Lesefluss und sehen die Auswertung sofort.
 
-*Englisch: Quiz* · [Handbuch](../manual_user/basic_concepts/Content_Editor.de.md)
+*Englisch: Quiz* · [Handbuch](../manual_user/basic_concepts/Content_Editor/index.de.md)
 
 ### Separator
 
 Eine waagrechte Linie, die zwei Abschnitte einer Seite trennt.
 
-*Englisch: Separator* · [Handbuch](../manual_user/basic_concepts/Content_Editor.de.md)
+*Englisch: Separator* · [Handbuch](../manual_user/basic_concepts/Content_Editor/index.de.md)
 
 ### Tabelle
 
 Eine Tabelle, direkt auf der Seite erfasst.
 
-*Englisch: Table* · [Handbuch](../manual_user/basic_concepts/Content_Editor.de.md)
+*Englisch: Table* · [Handbuch](../manual_user/basic_concepts/Content_Editor/index.de.md)
 
 ### Text
 
 Ein Textblock mit dem vollen Formatierungswerkzeug. Das häufigste Inhaltselement einer Seite.
 
-*Englisch: Text* · [Handbuch](../manual_user/basic_concepts/Content_Editor.de.md)
+*Englisch: Text* · [Handbuch](../manual_user/basic_concepts/Content_Editor/index.de.md)
 
 ### Titel
 
 Eine Überschrift auf der Seite, in einer von sechs Stufen.
 
-*Englisch: Title* · [Handbuch](../manual_user/basic_concepts/Content_Editor.de.md)
+*Englisch: Title* · [Handbuch](../manual_user/basic_concepts/Content_Editor/index.de.md)
 
 ### Video (Inhalte und Medien)
 
 Ein Video auf einer Seite, als Datei aus dem Media Center oder über eine Adresse von YouTube oder Vimeo.
 
-*Englisch: Video* · [Handbuch](../manual_user/basic_concepts/Content_Editor.de.md)
+*Englisch: Video* · [Handbuch](../manual_user/basic_concepts/Content_Editor/index.de.md)
 
 ### Zitat
 
 Ein hervorgehobenes Zitat mit Quellenangabe. Es liegt als Medium im Media Center und lässt sich mehrfach verwenden.
 
-*Englisch: Citation* · [Handbuch](../manual_user/basic_concepts/Content_Editor.de.md)
+*Englisch: Citation* · [Handbuch](../manual_user/basic_concepts/Content_Editor/index.de.md)
 
 ## Kurs
 
@@ -704,7 +704,7 @@ Eine Zusammenstellung mehrerer einzeln wählbarer Termine in der Terminplanung, 
 
 Das Kurswerkzeug, mit dem Besitzende ein Gesamtarchiv oder ein Teilarchiv des Kurses erstellen und Berichte wie den Forenbericht erzeugen.
 
-*Englisch: Archiving & Reporting* · [Handbuch](../manual_user/learningresources/Course_Archiving.de.md)
+*Englisch: Archiving & Reporting* · [Handbuch](../manual_user/learningresources/Course_Archiving/index.de.md)
 
 ### Ausnahme
 
@@ -812,7 +812,7 @@ Kursbaustein, der einen Inhalt aus der Bildungscloud edu-sharing im Kurs anzeigt
 
 Die Option der Layoutvorlage, mit der ein Kurs seinen Stil selbst festlegt. Für Text, Überschriften, Links, Menü und Toolbox wählen die Kursbesitzenden Schriftart, Schriftgrösse, Farbe und Hintergrundfarbe und laden ein Logo hoch. OpenOlat erzeugt daraus eine CSS-Datei im Kurs.
 
-*Englisch: Custom configuration* · [Handbuch](../manual_user/learningresources/Course_Settings.de.md)
+*Englisch: Custom configuration* · [Handbuch](../manual_user/learningresources/Course_Settings/index.de.md)
 
 ### Einfacher Modus
 
@@ -908,7 +908,7 @@ Der Publikationsstatus, in dem ein Kurs für die Betreuenden sichtbar ist, für 
 
 Ein Kursarchiv mit allen Kursbausteinen, Kursresultaten, Kurs-Chat und Log-Dateien. Es lässt sich für einen Kurs oder als Massenaktion für mehrere Kurse im Autorenbereich erstellen.
 
-*Englisch: Complete archive* · [Handbuch](../manual_user/learningresources/Course_Archiving.de.md)
+*Englisch: Complete archive* · [Handbuch](../manual_user/learningresources/Course_Archiving/index.de.md)
 
 ### GoToMeeting (Kurs)
 
@@ -956,13 +956,13 @@ Ein Kurs ist eine Lernressource, aber eine besondere: er ist die einzige, die Mi
 
 Die Zusammenstellung aller Daten eines Kurses als Datei zur Aufbewahrung, mit Bewertungen, Abgaben, Forenbeiträgen und Testergebnissen. Sie erhält die Nachweise über das Löschen des Kurses hinaus.
 
-*Englisch: Course archive* · [Handbuch](../manual_user/learningresources/Course_Archiving.de.md)
+*Englisch: Course archive* · [Handbuch](../manual_user/learningresources/Course_Archiving/index.de.md)
 
 ### Kursbaustein
 
 Ein Baustein, der im Kurseditor zur Kursstruktur hinzugefügt werden kann.
 
-*Englisch: Course element* · [Handbuch](../manual_user/learningresources/Course_Elements.de.md)
+*Englisch: Course element* · [Handbuch](../manual_user/learningresources/Course_Elements/index.de.md)
 
 ### Kursdurchführung
 
@@ -986,7 +986,7 @@ Automatische E-Mails an Teilnehmende, ausgelöst durch eine Bedingung im Kurs, z
 
 Der Ablauf, mit dem OpenOlat Kurse nach dem Kursende automatisch auf Beendet setzt, später in den Papierkorb verschiebt und zuletzt endgültig löscht. Auslöser ist das Ende des Durchführungszeitraums. Die Besitzer:innen können über jeden Schritt informiert werden.
 
-*Englisch: Course life cycle* · [Handbuch](../manual_admin/administration/Life_cycles_-_Administration.de.md)
+*Englisch: Course life cycle* · [Handbuch](../manual_admin/administration/Life_cycles_-_Administration/index.de.md)
 
 ### Kurs Statistiken
 
@@ -1004,7 +1004,7 @@ Eine Pendenz innerhalb eines Kurses, mit verantwortlicher Person und Frist. Sie 
 
 Die Vorlage, die den visuellen Stil eines Kurses festlegt: Schriften und Farben für Text, Überschriften, Links, Menü und Toolbox sowie das Logo. Die Kursbesitzenden wählen sie im Tab Layout der Kurseinstellungen. Welche Vorlagen zur Auswahl stehen, bestimmt das Systemlayout der Instanz; Standard und Eigene Konfiguration sind immer vorhanden.
 
-*Englisch: Layout template* · [Handbuch](../manual_user/learningresources/Course_Settings.de.md)
+*Englisch: Layout template* · [Handbuch](../manual_user/learningresources/Course_Settings/index.de.md)
 
 ### Lernpfad
 
@@ -1016,7 +1016,7 @@ Die geordnete Abfolge der Kursbausteine in einem Lernpfadkurs. Sie legt fest, wa
 
 Kursdesign, das die Kursbausteine in eine Reihenfolge bringt und den Fortschritt je Baustein misst. Es steuert über Lernpfad und Ausnahmen, während der herkömmliche Kurs über Bedingungen steuert.
 
-*Englisch: Learning path course* · [Handbuch](../manual_user/learningresources/Learning_path_course.de.md)
+*Englisch: Learning path course* · [Handbuch](../manual_user/learningresources/Learning_path_course/index.de.md)
 
 ### Linkliste
 
@@ -1154,13 +1154,13 @@ Kursbaustein, der das Kursmenü in Kapitel gliedert. Er fasst die Bewertungen de
 
 Eine Layoutvorlage, die das Systemlayout der Instanz mitbringt: ein Ordner mit CSS-Dateien im Ordner courselayouts des Themes. Die Auswahl zeigt sie als Systemvorlage mit dem Namen des Ordners. Ein eigenes Theme kann so ein einheitliches Aussehen für viele Kurse bereitstellen.
 
-*Englisch: System template* · [Handbuch](../manual_user/learningresources/Course_Settings.de.md)
+*Englisch: System template* · [Handbuch](../manual_user/learningresources/Course_Settings/index.de.md)
 
 ### Teilarchiv
 
 Ein Kursarchiv mit ausgewählten Kursbausteinen und wahlweise weiteren Objekten wie Kursresultaten oder Log-Dateien.
 
-*Englisch: Partial archive* · [Handbuch](../manual_user/learningresources/Course_Archiving.de.md)
+*Englisch: Partial archive* · [Handbuch](../manual_user/learningresources/Course_Archiving/index.de.md)
 
 ### Teilbausteine
 
@@ -1410,7 +1410,7 @@ Der Zugang für externe Personen ohne Konto. Die eingeladene Person erhält übe
 
 Das Gruppenwerkzeug, mit dem Mitglieder einer Gruppe eine E-Mail an alle oder ausgewählte Betreuende und Teilnehmende schreiben. Es ist ein Kontaktformular, kein Postfach.
 
-*Englisch: E-mail* · [Handbuch](../manual_user/groups/Group_Administration.de.md)
+*Englisch: E-mail* · [Handbuch](../manual_user/groups/Group_Administration/index.de.md)
 
 ### E-Mail (Begriff)
 
@@ -1464,7 +1464,7 @@ Die persönliche Adresse, unter der ein OpenOlat-Kalender im Format iCal abrufba
 
 Das Gruppenwerkzeug für Mitteilungen an alle Mitglieder einer Gruppe. Betreuende oder, je nach Einstellung, alle Mitglieder schreiben die Mitteilungen; Abonnierende erhalten sie per E-Mail.
 
-*Englisch: Information for members* · [Handbuch](../manual_user/groups/Group_Administration.de.md)
+*Englisch: Information for members* · [Handbuch](../manual_user/groups/Group_Administration/index.de.md)
 
 ### Instant-Messaging
 
@@ -1494,7 +1494,7 @@ Die Ordnerstruktur der Bibliothek, wie sie die Lesenden sehen. Sie ist der Inhal
 
 Die Werkzeuge, die für eine Gruppe einzeln zugeschaltet werden: Information an Mitglieder, E-Mail, Kalender, Ordner, Forum, Chat, Wiki, Portfolio und die virtuellen Klassenzimmer. Ausgeschaltete Werkzeuge erscheinen in der Gruppe nicht.
 
-*Englisch: Collaborative tools* · [Handbuch](../manual_user/groups/Group_Administration.de.md)
+*Englisch: Collaborative tools* · [Handbuch](../manual_user/groups/Group_Administration/index.de.md)
 
 ### Lernbereich
 
@@ -1596,7 +1596,7 @@ Die zeitliche Übersicht über alles, was im Projekt geschehen ist. Sie zeigt Te
 
 Gruppen mit einem Angebot, in die sich Personen im Bereich Gruppen selbst eintragen. Das Angebot ist frei verfügbar, mit Zugangscode oder kostenpflichtig; bei voller Gruppe führt die Warteliste.
 
-*Englisch: Published groups* · [Handbuch](../manual_user/groups/Group_Administration.de.md)
+*Englisch: Published groups* · [Handbuch](../manual_user/groups/Group_Administration/index.de.md)
 
 ### Whiteboard
 
@@ -1624,7 +1624,7 @@ Alles, wo Lernende etwas abgeben, überarbeiten oder üben, und der Workflow, de
 
 Der Schritt, in dem die teilnehmende Person ihre Lösung hochlädt oder direkt im Browser schreibt. Nach dem Abgabedatum ist keine Abgabe mehr möglich.
 
-*Englisch: Submission* · [Handbuch](../manual_user/learningresources/Course_Element_Task.de.md)
+*Englisch: Submission* · [Handbuch](../manual_user/learningresources/Course_Element_Task/index.de.md)
 
 ### Abgabeordner (Aufgaben und Üben)
 
@@ -1636,13 +1636,13 @@ Der Ordner innerhalb eines Aufgabenbausteins, in dem eine teilnehmende Person ih
 
 Kursbaustein für einen Aufgabenworkflow mit konfigurierbaren Teilschritten: Aufgabe zuweisen, Lösung abgeben, überarbeiten, bewerten und Musterlösung freigeben. Jede teilnehmende Person arbeitet für sich.
 
-*Englisch: Task* · [Handbuch](../manual_user/learningresources/Course_Element_Task.de.md)
+*Englisch: Task* · [Handbuch](../manual_user/learningresources/Course_Element_Task/index.de.md)
 
 ### Aufgabenstellung
 
 Der Schritt, in dem die teilnehmende Person ihre Aufgabenstellung erhält. Sie wird zugewiesen oder aus einer Liste selbst gewählt.
 
-*Englisch: Assignment* · [Handbuch](../manual_user/learningresources/Course_Element_Task.de.md)
+*Englisch: Assignment* · [Handbuch](../manual_user/learningresources/Course_Element_Task/index.de.md)
 
 ### Begriff (Aufgaben und Üben)
 
@@ -1654,7 +1654,7 @@ Ein Begriff, den Teilnehmende einem Segment zuordnen. Die Begriffe bilden das Ra
 
 Der Schritt, in dem Betreuende die abgegebene Arbeit bewerten und Punkte, Status oder Note vergeben.
 
-*Englisch: Assessment* · [Handbuch](../manual_user/learningresources/Course_Element_Task.de.md)
+*Englisch: Assessment* · [Handbuch](../manual_user/learningresources/Course_Element_Task/index.de.md)
 
 ### Challenge
 
@@ -1690,7 +1690,7 @@ Das Fach der Lernkartei in der Übung. Jede richtige Antwort hebt eine Frage um 
 
 Die Musterlösung zu einer Aufgabe, als Dokument hinterlegt. Sie wird ab einem festgelegten Datum sichtbar, für alle Teilnehmenden oder nur für jene, deren Abgabe akzeptiert wurde.
 
-*Englisch: Sample solution* · [Handbuch](../manual_user/learningresources/Course_Element_Task.de.md)
+*Englisch: Sample solution* · [Handbuch](../manual_user/learningresources/Course_Element_Task/index.de.md)
 
 ### Peer-Review
 
@@ -1702,13 +1702,13 @@ Der Schritt, in dem Teilnehmende die Arbeiten anderer Teilnehmender begutachten 
 
 Einstellung des Peer-Reviews, mit der Teilnehmende ein erhaltenes Review beurteilen: ob es hilfreich war, mit Daumen oder Sternen.
 
-*Englisch: Quality feedback for reviewer* · [Handbuch](../manual_user/learningresources/Course_Element_Task.de.md)
+*Englisch: Quality feedback for reviewer* · [Handbuch](../manual_user/learningresources/Course_Element_Task/index.de.md)
 
 ### Review-Objekt
 
 Die Arbeit einer anderen teilnehmenden Person, die im Peer-Review zu begutachten ist.
 
-*Englisch: Review object* · [Handbuch](../manual_user/learningresources/Course_Element_Task.de.md)
+*Englisch: Review object* · [Handbuch](../manual_user/learningresources/Course_Element_Task/index.de.md)
 
 ### Rückgabeordner (Aufgaben und Üben)
 
@@ -1720,7 +1720,7 @@ Der Ordner innerhalb eines Aufgabenbausteins, in dem Betreuende die korrigierte 
 
 Der Schritt, in dem die Betreuenden die korrigierte Arbeit und ihre Rückmeldung an die teilnehmende Person zurückgeben.
 
-*Englisch: Return and feedback* · [Handbuch](../manual_user/learningresources/Course_Element_Task.de.md)
+*Englisch: Return and feedback* · [Handbuch](../manual_user/learningresources/Course_Element_Task/index.de.md)
 
 ### Segment (Aufgaben und Üben)
 
@@ -1732,7 +1732,7 @@ Ein Abschnitt des Videos, der eine zu beurteilende Situation enthält. Segmente 
 
 Der Schritt, in dem die teilnehmende Person ihre Lösung nach einer Rückmeldung überarbeitet und erneut abgibt. Er lässt sich mehrfach durchlaufen.
 
-*Englisch: Revision* · [Handbuch](../manual_user/learningresources/Course_Element_Task.de.md)
+*Englisch: Revision* · [Handbuch](../manual_user/learningresources/Course_Element_Task/index.de.md)
 
 ### Übung (Aufgaben und Üben)
 
@@ -1750,7 +1750,7 @@ Ein Block von Fragen, den eine teilnehmende Person am Stück durcharbeitet, zum 
 
 Einstellung, die eine Abgabe nach der Frist bis zu einem zweiten Termin zulässt. Solche Abgaben tragen die Kennzeichnung Verspätet, und Betreuende sehen die Verspätung im Bewertungswerkzeug.
 
-*Englisch: Late submission* · [Handbuch](../manual_user/learningresources/Course_Element_Task.de.md)
+*Englisch: Late submission* · [Handbuch](../manual_user/learningresources/Course_Element_Task/index.de.md)
 
 ### Videoaufgabe (Aufgaben und Üben)
 
@@ -1762,13 +1762,13 @@ Kursbaustein, in dem Teilnehmende Stellen in einem Video markieren und ihnen Beg
 
 Die Folge der Schritte, die eine Aufgabe durchläuft. Jeder Schritt lässt sich einzeln zuschalten, sodass von der reinen Abgabe bis zum vollen Ablauf mit Überarbeitung und Peer-Review alles möglich ist.
 
-*Englisch: Workflow* · [Handbuch](../manual_user/learningresources/Course_Element_Task.de.md)
+*Englisch: Workflow* · [Handbuch](../manual_user/learningresources/Course_Element_Task/index.de.md)
 
 ### Zuweisung Betreuende/Teilnehmende
 
 Einstellung im Workflow, die jeder teilnehmenden Person eine betreuende Person zuordnet, manuell oder automatisch. Die zugeordnete Person bewertet dann diese Abgaben und wird über neue Abgaben benachrichtigt.
 
-*Englisch: Assignment coaches/participants* · [Handbuch](../manual_user/learningresources/Course_Element_Task.de.md)
+*Englisch: Assignment coaches/participants* · [Handbuch](../manual_user/learningresources/Course_Element_Task/index.de.md)
 
 ## Termine und Absenzen
 
@@ -2010,7 +2010,7 @@ Der Ablageort für gelöschte Mappen und Einträge einer Person im Portfolio 2.0
 
 Der Eintrag Portfolio 2.0 im persönlichen Menü. Er führt zu den eigenen Mappen, den eigenen Einträgen, dem Media Center, den Freigaben und dem Papierkorb der Person.
 
-*Englisch: Portfolio 2.0* · [Handbuch](../manual_user/personal_menu/Portfolio.de.md)
+*Englisch: Portfolio 2.0* · [Handbuch](../manual_user/personal_menu/Portfolio/index.de.md)
 
 ### Portfoliovorlage
 
@@ -2050,7 +2050,7 @@ Der Bereich Coaching: der kursübergreifende Einstieg für alle, die Lernende be
 
 Der Abschnitt der Coaching-Einstiegsseite mit der eigenen Arbeit: Bewertungsaufträge, Reports und Auftragsverwaltung. Welche Buttons erscheinen, hängt von Rolle und Modulen ab.
 
-*Englisch: Assignments* · [Handbuch](../manual_user/area_modules/Coaching.de.md)
+*Englisch: Assignments* · [Handbuch](../manual_user/area_modules/Coaching/index.de.md)
 
 ### Auftragsverwaltung
 
@@ -2074,7 +2074,7 @@ Die Mitgliedschaften einer Person in Durchführungen, die eine Genehmigung durch
 
 Die Liste der Benachrichtigungen an eine betreuende Person aus ihren Kursen und Gruppen, erreichbar über den Link Coaching-Aktivitäten auf der Einstiegsseite und als eigener Eintrag in der Administration.
 
-*Englisch: Coach's notifications* · [Handbuch](../manual_user/area_modules/Coaching.de.md)
+*Englisch: Coach's notifications* · [Handbuch](../manual_user/area_modules/Coaching/index.de.md)
 
 ### Bewertungsaufträge
 
@@ -2092,19 +2092,19 @@ Der Bereich des Coaching mit den Durchführungen des Course Planner, in denen di
 
 Der Bereich, in dem Betreuende ihre Lernenden über alle Kurse hinweg verfolgen, mit Fortschritt, Bewertungen, Anwesenheit und Zertifikaten an einem Ort.
 
-*Englisch: Coaching* · [Handbuch](../manual_user/area_modules/Coaching.de.md)
+*Englisch: Coaching* · [Handbuch](../manual_user/area_modules/Coaching/index.de.md)
 
 ### Fokus
 
 Die Schalter über den Listen Personen, Kurse und Termine / Absenzen, mit denen eine Person eine ihrer Rollen wählt: Als Betreuer:in, Als Kursbesitzer:in, Als Klassenlehrer, Als Principal, Als Linienvorgesetzte:r, Als Ausbildungsverantwortliche:r oder Als Rolle einer Personenbeziehung. Die Liste zeigt dann nur, wen sie in dieser Rolle betreut.
 
-*Englisch: Scope* · [Handbuch](../manual_user/area_modules/Coaching.de.md)
+*Englisch: Scope* · [Handbuch](../manual_user/area_modules/Coaching/index.de.md)
 
 ### Generierter Report
 
 Die Excel-Datei, die eine Reportvorlage erzeugt hat. Sie liegt zehn Tage zum Herunterladen bereit, zeigt die verbleibende Zeit an und lässt sich kopieren oder löschen.
 
-*Englisch: Generated report* · [Handbuch](../manual_user/area_modules/Coaching_Reports.de.md)
+*Englisch: Generated report* · [Handbuch](../manual_user/area_modules/Coaching_Reports/index.de.md)
 
 ### Gruppen (Coaching)
 
@@ -2116,7 +2116,7 @@ Der Bereich des Coaching, der alle betreuten Gruppen aus Kursen auflistet, mit d
 
 Der Abschnitt der Coaching-Einstiegsseite, der neue Anfragen je Ressource zählt und verlinkt: die Benachrichtigungen des Instant-Messaging an die betreuende Person, mit rotem Punkt und Anzahl.
 
-*Englisch: Communication* · [Handbuch](../manual_user/area_modules/Coaching.de.md)
+*Englisch: Communication* · [Handbuch](../manual_user/area_modules/Coaching/index.de.md)
 
 ### Kreditpunkte (Coaching)
 
@@ -2134,7 +2134,7 @@ Der Bereich des Coaching, der alle Kurse auflistet, in denen die Person Betreuer
 
 Das Widget der Coaching-Übersicht mit den betreuten Kursen: Kennzahlen Relevant, Favoriten, Veröffentlicht, Freigabe Betreuer:innen und Beendet über einer Kursliste mit Fortschritt und Erfolgsstatus. Alle anzeigen öffnet den Bereich Kurse.
 
-*Englisch: Courses - As coach* · [Handbuch](../manual_user/area_modules/Coaching.de.md)
+*Englisch: Courses - As coach* · [Handbuch](../manual_user/area_modules/Coaching/index.de.md)
 
 ### Personen
 
@@ -2158,19 +2158,19 @@ Das Suchformular des Coaching, mit dem eine betreute Person über Name, Anmelden
 
 Der Bereich des Coaching, in dem berechtigte Rollen aus Reportvorlagen Excel-Dateien über die betreuten Personen erzeugen, etwa über ausgestellte Zertifikate, Absenzen oder offene Buchungsaufträge. Er wertet den Betrieb aus, nicht einzelne Lernende.
 
-*Englisch: Reports* · [Handbuch](../manual_user/area_modules/Coaching_Reports.de.md)
+*Englisch: Reports* · [Handbuch](../manual_user/area_modules/Coaching_Reports/index.de.md)
 
 ### Reportvorlagen
 
 Eine vorgegebene Abfrage, aus der ein Report entsteht, mit Name, Kategorie, Beschreibung und Typ. OpenOlat liefert sieben Vorlagen in den Kategorien Absenzen, Buchungsaufträge und Zertifikate; angezeigt werden nur die, für die die Rolle berechtigt ist.
 
-*Englisch: Report templates* · [Handbuch](../manual_user/area_modules/Coaching_Reports.de.md)
+*Englisch: Report templates* · [Handbuch](../manual_user/area_modules/Coaching_Reports/index.de.md)
 
 ### Termine
 
 Das Widget der Coaching-Übersicht mit den Terminen der laufenden Woche ab heute, mit Wochennavigation, Status, Kennzeichen, Ort und Dauer. Es zeigt nur Termine, in denen die Person selbst als Dozent:in eingetragen ist, und keine Termine aus Bildungsprodukten. Es fehlt ganz, wenn die Person auf keinem Termin Dozent:in und kein Master Coach ist; Alle anzeigen öffnet Termine / Absenzen.
 
-*Englisch: Events* · [Handbuch](../manual_user/area_modules/Coaching.de.md)
+*Englisch: Events* · [Handbuch](../manual_user/area_modules/Coaching/index.de.md)
 
 ### Termine / Absenzen
 
@@ -2182,7 +2182,7 @@ Der Bereich des Coaching für Termine und Absenzen der betreuten Personen, mit d
 
 Der Widget-Bereich der Coaching-Einstiegsseite unterhalb der Buttons, mit den Widgets Kurse - Als Betreuer:in und Termine. Über Übersicht anpassen ordnet die Person die Widgets, entfernt sie oder holt sie zurück; Systemadministration setzt den Systemstandard.
 
-*Englisch: Overview* · [Handbuch](../manual_user/area_modules/Coaching.de.md)
+*Englisch: Overview* · [Handbuch](../manual_user/area_modules/Coaching/index.de.md)
 
 ## Test und Fragenpool
 
@@ -2210,13 +2210,13 @@ Der Qualitätsprozess des Fragenpools. Fachkolleginnen und Fachkollegen beurteil
 
 Fragetyp, bei dem die Testperson eine oder mehrere Dateien als Antwort hochlädt. Er muss manuell bewertet werden.
 
-*Englisch: Upload file* · [Handbuch](../manual_user/learningresources/Test_question_types.de.md)
+*Englisch: Upload file* · [Handbuch](../manual_user/learningresources/Test_question_types/index.de.md)
 
 ### Drag and Drop
 
 Fragetyp wie die Matrix, aber mit Ziehen statt Ankreuzen. Die Testperson zieht die Begriffe in die passenden Kategorien.
 
-*Englisch: Drag and Drop* · [Handbuch](../manual_user/learningresources/Test_question_types.de.md)
+*Englisch: Drag and Drop* · [Handbuch](../manual_user/learningresources/Test_question_types/index.de.md)
 
 ### Feedback
 
@@ -2234,43 +2234,43 @@ Eine einzelne Frage in einem Test, einem Fragebogen oder im Fragenpool. Sie trä
 
 Kursbaustein, der eine Test-Lernressource (QTI 2.1) einbindet, die als Fragebogen konfiguriert ist. Er erhebt Meinungen statt Wissen und wertet die Antworten anonym aus.
 
-*Englisch: Questionnaire* · [Handbuch](../manual_user/learningresources/Course_Archiving.de.md)
+*Englisch: Questionnaire* · [Handbuch](../manual_user/learningresources/Course_Archiving/index.de.md)
 
 ### Fragenpool (Test und Fragenpool)
 
 Der Bereich, in dem Fragen unabhängig von einem einzelnen Test gesammelt, verschlagwortet, freigegeben und beurteilt werden. Dieselbe Frage lässt sich so in mehreren Tests verwenden.
 
-*Englisch: Question bank* · *Früher: Fragepool* · [Handbuch](../manual_user/area_modules/Question_Bank.de.md)
+*Englisch: Question bank* · *Früher: Fragepool* · [Handbuch](../manual_user/area_modules/Question_Bank/index.de.md)
 
 ### Fragetyp
 
 Die Art einer Frage. Der Fragetyp bestimmt, wie die Testperson antwortet, wie die Punkte verrechnet werden und ob OpenOlat automatisch bewerten kann.
 
-*Englisch: Question type* · [Handbuch](../manual_user/learningresources/Test_question_types.de.md)
+*Englisch: Question type* · [Handbuch](../manual_user/learningresources/Test_question_types/index.de.md)
 
 ### Freigaben (Test und Fragenpool)
 
 Die Freigabe von Fragen des Fragenpools an eine Gruppe oder einen Pool. Sie entscheidet, wer eine Frage sieht und in eigene Tests übernehmen darf.
 
-*Englisch: Shares* · [Handbuch](../manual_user/area_modules/Question_Bank.de.md)
+*Englisch: Shares* · [Handbuch](../manual_user/area_modules/Question_Bank/index.de.md)
 
 ### Freitext
 
 Fragetyp mit einem freien Textfeld. Die Testperson formuliert die Antwort selbst, deshalb muss die Frage manuell bewertet werden.
 
-*Englisch: Essay* · [Handbuch](../manual_user/learningresources/Test_question_types.de.md)
+*Englisch: Essay* · [Handbuch](../manual_user/learningresources/Test_question_types/index.de.md)
 
 ### Hotspot
 
 Fragetyp mit einem Bild, auf dem Bereiche hinterlegt sind. Die Testperson klickt die zutreffenden Bereiche an, wahlweise einen oder mehrere.
 
-*Englisch: Hotspot* · [Handbuch](../manual_user/learningresources/Test_question_types.de.md)
+*Englisch: Hotspot* · [Handbuch](../manual_user/learningresources/Test_question_types/index.de.md)
 
 ### Hottext
 
 Fragetyp, bei dem in einem Fliesstext einzelne Begriffe markierbar sind. Die Testperson wählt die zutreffenden Begriffe im Text aus.
 
-*Englisch: Hottext* · [Handbuch](../manual_user/learningresources/Test_question_types.de.md)
+*Englisch: Hottext* · [Handbuch](../manual_user/learningresources/Test_question_types/index.de.md)
 
 ### Korrekte Lösung
 
@@ -2288,7 +2288,7 @@ Das Werkzeug, in dem Betreuende oder Korrigierende die manuell zu bewertenden Fr
 
 Fragetyp mit genau vier Aussagen. Die Testperson entscheidet für jede Aussage, ob sie zutrifft. Null bis vier Aussagen können richtig sein, und das Punkteschema ist fest vorgegeben.
 
-*Englisch: Kprim* · [Handbuch](../manual_user/learningresources/Test_question_types.de.md)
+*Englisch: Kprim* · [Handbuch](../manual_user/learningresources/Test_question_types/index.de.md)
 
 ### Liste
 
@@ -2300,37 +2300,37 @@ Eine persönliche Zusammenstellung von Fragen im Fragenpool, mit der eine Person
 
 Fragetyp mit einem Fliesstext, in den Lücken eingebaut sind. Die Testperson tippt den fehlenden Text ein.
 
-*Englisch: Gap FIB text* · [Handbuch](../manual_user/learningresources/Test_question_types.de.md)
+*Englisch: Gap FIB text* · [Handbuch](../manual_user/learningresources/Test_question_types/index.de.md)
 
 ### Lückentext gemischt
 
 Fragetyp, der Textlücken, numerische Lücken und Dropdown-Lücken in einem Fliesstext verbindet. Er bildet zum Beispiel eine Rechenaufgabe samt Begründung in einer einzigen Frage ab.
 
-*Englisch: Gap mixed* · [Handbuch](../manual_user/learningresources/Test_question_types.de.md)
+*Englisch: Gap mixed* · [Handbuch](../manual_user/learningresources/Test_question_types/index.de.md)
 
 ### Lückentext mit Dropdown
 
 Fragetyp, der Lückentext und Single Choice verbindet. Statt zu tippen, wählt die Testperson den Lückeninhalt aus einem Dropdown.
 
-*Englisch: Gap with dropdown* · [Handbuch](../manual_user/learningresources/Test_question_types.de.md)
+*Englisch: Gap with dropdown* · [Handbuch](../manual_user/learningresources/Test_question_types/index.de.md)
 
 ### Lückentext numerisch
 
 Fragetyp wie der Lückentext, aber nur für Zahlen. Zu jeder Lücke lässt sich eine zulässige Toleranz festlegen.
 
-*Englisch: Gap FIB numerical* · [Handbuch](../manual_user/learningresources/Test_question_types.de.md)
+*Englisch: Gap FIB numerical* · [Handbuch](../manual_user/learningresources/Test_question_types/index.de.md)
 
 ### Matrix
 
 Fragetyp mit Zeilen und Spalten. Die Testperson kreuzt je Zeile an, welche Spalte zutrifft, wahlweise als Single Choice oder als Multiple Choice.
 
-*Englisch: Match* · [Handbuch](../manual_user/learningresources/Test_question_types.de.md)
+*Englisch: Match* · [Handbuch](../manual_user/learningresources/Test_question_types/index.de.md)
 
 ### Multiple Choice
 
 Fragetyp mit mindestens zwei Antwortmöglichkeiten, von denen mehrere gewählt werden können und mehrere richtig sein können.
 
-*Englisch: Multiple choice* · [Handbuch](../manual_user/learningresources/Test_question_types.de.md)
+*Englisch: Multiple choice* · [Handbuch](../manual_user/learningresources/Test_question_types/index.de.md)
 
 ### Pool
 
@@ -2342,13 +2342,13 @@ Eine Sammelstelle im Fragenpool, in die Fragen freigegeben werden, damit andere 
 
 Fragetyp, bei dem die Testperson Texte oder Bilder in die richtige Reihenfolge zieht.
 
-*Englisch: Order* · [Handbuch](../manual_user/learningresources/Test_question_types.de.md)
+*Englisch: Order* · [Handbuch](../manual_user/learningresources/Test_question_types/index.de.md)
 
 ### Resultate
 
 Die Auswertung eines Testversuchs, die die Testperson nach der Abgabe oder auf der Test-Startseite sieht. Die Einstellung "Übersicht Resultate" legt fest, wie detailliert: von der Testzusammenfassung bis zu Frage, Antwort und Lösung.
 
-*Englisch: Results* · [Handbuch](../manual_user/learningresources/Course_Element_Test.de.md)
+*Englisch: Results* · [Handbuch](../manual_user/learningresources/Course_Element_Test/index.de.md)
 
 ### Sektion
 
@@ -2366,19 +2366,19 @@ Kursbaustein, der eine Test-Lernressource zur Selbstkontrolle einbindet. Das Erg
 
 Fragetyp mit mehreren Antwortmöglichkeiten, von denen genau eine gewählt werden kann und genau eine richtig ist.
 
-*Englisch: Single choice* · [Handbuch](../manual_user/learningresources/Test_question_types.de.md)
+*Englisch: Single choice* · [Handbuch](../manual_user/learningresources/Test_question_types/index.de.md)
 
 ### Test (Test und Fragenpool)
 
 Kursbaustein, der eine Test-Lernressource in den Kurs einbindet. Das Ergebnis zählt zur Kursbewertung.
 
-*Englisch: Test* · [Handbuch](../manual_user/learningresources/Course_Element_Test.de.md)
+*Englisch: Test* · [Handbuch](../manual_user/learningresources/Course_Element_Test/index.de.md)
 
 ### Testeditor
 
 Die Arbeitsfläche der Lernressource Test. Hier entstehen Testteile, Sektionen und Fragen im Format QTI 2.1, und hier stehen die Einstellungen des Tests und jeder Frage.
 
-*Englisch: Test editor* · [Handbuch](../manual_user/learningresources/Test_editor_QTI_2.1.de.md)
+*Englisch: Test editor* · [Handbuch](../manual_user/learningresources/Test_editor_QTI_2.1/index.de.md)
 
 ### Test-Part
 
@@ -2408,13 +2408,13 @@ Ein Durchlauf einer Person durch einen Test, von der ersten Frage bis zur Abgabe
 
 Fragetyp wie Kprim, aber mit beliebig vielen Zeilen. Je Aussage wählt die Testperson zwischen Unbeantwortet, Richtig und Falsch.
 
-*Englisch: True/false* · [Handbuch](../manual_user/learningresources/Test_question_types.de.md)
+*Englisch: True/false* · [Handbuch](../manual_user/learningresources/Test_question_types/index.de.md)
 
 ### Zeichnen
 
 Fragetyp, bei dem die Testperson ein vorgegebenes Hintergrundbild mit Zeichenwerkzeugen bearbeitet. Er muss manuell bewertet werden.
 
-*Englisch: Drawing* · [Handbuch](../manual_user/learningresources/Test_question_types.de.md)
+*Englisch: Drawing* · [Handbuch](../manual_user/learningresources/Test_question_types/index.de.md)
 
 ### Zusätzliche Seite
 
@@ -2466,7 +2466,7 @@ Ein benanntes System von Notenwerten, zum Beispiel die schweizerische Notenskala
 
 Der Bereich eines Kurses, in dem Betreuende und Besitzende alle Resultate der Teilnehmenden sehen, bewerten, freigeben und zurücksetzen.
 
-*Englisch: Assessment tool* · [Handbuch](../manual_user/learningresources/Assessment_tool_overview.de.md)
+*Englisch: Assessment tool* · [Handbuch](../manual_user/learningresources/Assessment_tool_overview/index.de.md)
 
 ### Einstufung/Noten
 
@@ -2478,13 +2478,13 @@ Das Modul, in dem die Bewertungssysteme und ihre Skalen gepflegt werden. Es legt
 
 Die tiefste Note oder Leistungsklasse einer Bewertungsskala, mit der eine Leistung als bestanden gilt. OpenOlat leitet sie aus dem Bewertungssystem ab und zeigt sie zum Beispiel als Bestanden mit 4 (Note). Sie ist nur sichtbar, wenn Mit Einstufung/Noten eingeschaltet ist.
 
-*Englisch: Success criterion* · *Früher: Bestehensregel, Pass condition* · [Handbuch](../manual_user/learningresources/Course_Settings_Assessment.de.md)
+*Englisch: Success criterion* · *Früher: Bestehensregel, Pass condition* · [Handbuch](../manual_user/learningresources/Course_Settings_Assessment/index.de.md)
 
 ### Erfolgsstatus
 
 Das Ergebnis einer Bewertung mit den Werten Bestanden, Nicht bestanden und Keine Angabe. OpenOlat setzt ihn über die Punkteschwelle oder über das Erfolgskriterium der Bewertungsskala, oder Betreuende setzen ihn von Hand. In den Listen des Coaching und in der Kursliste steht er grafisch und als Zahl.
 
-*Englisch: Success status* · [Handbuch](../manual_user/learningresources/Course_Settings_Assessment.de.md)
+*Englisch: Success status* · [Handbuch](../manual_user/learningresources/Course_Settings_Assessment/index.de.md)
 
 ### Konfiguration Bewertung
 
@@ -2556,7 +2556,7 @@ Ein Zeitfenster, in dem ein Kurs zur Prüfung wird. Während des Prüfungsmodus 
 
 Die Verwaltung von Prüfungsmodus und Prüfungseinsicht. Im Kurs ist sie das Werkzeug der Kursadministration mit den beiden Tabs Prüfungsmodus und Prüfungseinsicht. In der Administration unter e-Assessment listet sie die Prüfungsmodi aller Kurse und hält die Einstellungen.
 
-*Englisch: Assessment management* · [Handbuch](../manual_user/learningresources/Assessment_Management.de.md)
+*Englisch: Assessment management* · [Handbuch](../manual_user/learningresources/Assessment_Management/index.de.md)
 
 ### Rubrik-Bewertung
 
@@ -2684,13 +2684,13 @@ Ein Block im Formular, der Angaben zur beurteilten Betreuungsperson einer Datene
 
 Ein Block im Formular, der Angaben zur befragten Person abfragt oder vorbelegt, etwa Name oder E-Mail, freiwillig, obligatorisch oder automatisch eingetragen. Er steht nur einmal je Formular und hebt die Anonymität auf.
 
-*Englisch: Respondent details* · [Handbuch](../manual_user/learningresources/Form_Elements.de.md)
+*Englisch: Respondent details* · [Handbuch](../manual_user/learningresources/Form_Elements/index.de.md)
 
 ### Datei hochladen (Qualitätsmanagement und Formulare)
 
 Ein Feld im Formular, über das die befragte Person eine Datei abgibt. Die Autorin legt die erlaubten Dateitypen und die maximale Grösse fest.
 
-*Englisch: Upload file* · [Handbuch](../manual_user/learningresources/Form_Elements.de.md)
+*Englisch: Upload file* · [Handbuch](../manual_user/learningresources/Form_Elements/index.de.md)
 
 ### Datenerhebung
 
@@ -2714,13 +2714,13 @@ Die Übersicht der anstehenden Datenerhebungen, die Generatoren anlegen werden. 
 
 Ein Eingabefeld im Formular für ein Datum, wahlweise mit Uhrzeit.
 
-*Englisch: Date / Time* · [Handbuch](../manual_user/learningresources/Form_Elements.de.md)
+*Englisch: Date / Time* · [Handbuch](../manual_user/learningresources/Form_Elements/index.de.md)
 
 ### Einzelauswahl
 
 Eine Frage im Formular mit mehreren Antworten, von denen genau eine gewählt werden kann.
 
-*Englisch: Single choice* · [Handbuch](../manual_user/learningresources/Form_Elements.de.md)
+*Englisch: Single choice* · [Handbuch](../manual_user/learningresources/Form_Elements/index.de.md)
 
 ### Erinnerung (Qualitätsmanagement und Formulare)
 
@@ -2738,13 +2738,13 @@ Eine frühere Erhebung zum selben Gegenstand, die als Vergleichswert dient. Ohne
 
 Die generische Lernressource für erfasste Angaben, gebaut im Content Editor. Sie wird an sechs Stellen mit unterschiedlicher Bedeutung eingesetzt: als Beurteilungsraster im E-Portfolio, im Kursbaustein Bewertung und im Kursbaustein Aufgabe samt Peer-Review; als Qualitätsraster im Qualitätsmanagement und im Kursbaustein Umfrage; als Formular im Kursbaustein Formular. Die Bedeutung kommt von der einbindenden Stelle, nicht vom Formular.
 
-*Englisch: Form* · [Handbuch](../manual_user/learningresources/Form.de.md)
+*Englisch: Form* · [Handbuch](../manual_user/learningresources/Form/index.de.md)
 
 ### Formulareditor
 
 Die Arbeitsfläche der Lernressource Formular. Sie baut das Formular mit dem Content Editor aus Formularelementen wie Rubrik, Einzelauswahl und Textblock und legt die Frageregeln fest. Ist das Formular schon im Einsatz, erlaubt sie nur noch eingeschränkte Änderungen.
 
-*Englisch: Form editor* · [Handbuch](../manual_user/learningresources/Form_Editor.de.md)
+*Englisch: Form editor* · [Handbuch](../manual_user/learningresources/Form_Editor/index.de.md)
 
 ### Heatmap
 
@@ -2768,7 +2768,7 @@ Die Massnahmen, die aus den Ergebnissen einer Datenerhebung folgen, geführt als
 
 Eine Frage im Formular mit mehreren Antworten, von denen mehrere gewählt werden können.
 
-*Englisch: Multiple choice* · [Handbuch](../manual_user/learningresources/Form_Elements.de.md)
+*Englisch: Multiple choice* · [Handbuch](../manual_user/learningresources/Form_Elements/index.de.md)
 
 ### Negativliste
 
@@ -2780,7 +2780,7 @@ Die Liste der Kurse oder Durchführungen, die ein Generator übergehen soll. Sie
 
 Ein Text im Formular, dem die befragte Person zustimmen muss, bevor sie das Formular abgeben kann.
 
-*Englisch: Terms of use* · [Handbuch](../manual_user/learningresources/Form_Elements.de.md)
+*Englisch: Terms of use* · [Handbuch](../manual_user/learningresources/Form_Elements/index.de.md)
 
 ### Öffentlicher Zugang
 
@@ -2822,7 +2822,7 @@ Die Teilnahme einer einzelnen Person an einer Datenerhebung. Sie hält fest, ob 
 
 Ein Eingabefeld im Formular für eine frei formulierte Antwort, ein- oder mehrzeilig, wahlweise auf eine Zahl oder ein Datum beschränkt.
 
-*Englisch: Text block* · [Handbuch](../manual_user/learningresources/Form_Elements.de.md)
+*Englisch: Text block* · [Handbuch](../manual_user/learningresources/Form_Elements/index.de.md)
 
 ### Trend Detail
 
@@ -3220,13 +3220,13 @@ Der Nachweis, dass eine Person die ist, die sie zu sein vorgibt. OpenOlat unters
 
 Der Ablauf, mit dem OpenOlat nicht mehr benutzte Konten automatisch deaktiviert und später löscht. Auslöser ist die letzte Anmeldung, nicht ein Datum. Vor jedem Schritt kann OpenOlat die Person per E-Mail warnen.
 
-*Englisch: Automatic user lifecycle* · [Handbuch](../manual_admin/administration/Life_cycles_-_Administration.de.md)
+*Englisch: Automatic user lifecycle* · [Handbuch](../manual_admin/administration/Life_cycles_-_Administration/index.de.md)
 
 ### Autorenbereich
 
 Der Bereich, in dem Lernressourcen erstellt, bearbeitet, kopiert und verwaltet werden. Er ist nur mit der Rolle Autor:in oder einer verwaltenden Rolle zugänglich.
 
-*Englisch: Authoring* · [Handbuch](../manual_user/area_modules/Authoring.de.md)
+*Englisch: Authoring* · [Handbuch](../manual_user/area_modules/Authoring/index.de.md)
 
 ### Barrierefreiheit
 
@@ -3268,7 +3268,7 @@ Der Bereich für eine gemeinsame Dokumentensammlung des ganzen Systems, mit eine
 
 Sammelbegriff für die Anmeldeverfahren, bei denen ein Fremdanbieter die Anmeldung übernimmt und OpenOlat nur die Bestätigung erhält. In der Oberfläche heisst der Bereich Cloud Login.
 
-*Englisch: Cloud login* · [Handbuch](../manual_admin/administration/Login.de.md)
+*Englisch: Cloud login* · [Handbuch](../manual_admin/administration/Login/index.de.md)
 
 ### Contexts
 
@@ -3280,13 +3280,13 @@ Ein Verwendungskontext eines Benutzerattributs, zum Beispiel das Profil, die Reg
 
 Der Abschnitt der Administration mit den Grundfunktionen der Plattform: E-Mail, Dateien und Ordner, Startseite, REST API, WebDAV, Kalender, Benachrichtigungen und weitere.
 
-*Englisch: Core functions* · [Handbuch](../manual_admin/administration/Core_functions.de.md)
+*Englisch: Core functions* · [Handbuch](../manual_admin/administration/Core_functions/index.de.md)
 
 ### Course Planner (Plattform)
 
 Der Bereich für die Planung des Bildungsangebots: Produkte, deren Elemente, die Durchführungen und die daran hängenden Kurse. Er hiess früher Curriculum.
 
-*Englisch: Course Planner* · *Früher: Curriculumverwaltung* · [Handbuch](../manual_user/area_modules/Course_Planner.de.md)
+*Englisch: Course Planner* · *Früher: Curriculumverwaltung* · [Handbuch](../manual_user/area_modules/Course_Planner/index.de.md)
 
 ### COVID-Zertifikat
 
@@ -3370,7 +3370,7 @@ Der Hilfe-Eintrag, der ein Kontaktformular an die Support-Adresse der Installati
 
 Ein Auftrag, der im Hintergrund eine ZIP-Datei erzeugt und sie für eine begrenzte Zeit zum Herunterladen bereitstellt, standardmässig 10 Tage. Bewertungswerkzeug, Kursarchiv, Coaching und Course Planner nutzen denselben Mechanismus.
 
-*Englisch: Export* · [Handbuch](../manual_user/learningresources/Course_Archiving.de.md)
+*Englisch: Export* · [Handbuch](../manual_user/learningresources/Course_Archiving/index.de.md)
 
 ### Exportverlauf
 
@@ -3388,7 +3388,7 @@ Ein Tab der Hauptnavigation, der eine fremde Webadresse öffnet, eingebettet als
 
 Anbindung an Facebook für die Anmeldung mit dem Facebook-Konto über OAuth 2.0.
 
-*Englisch: Facebook* · [Handbuch](../manual_admin/administration/Login.de.md)
+*Englisch: Facebook* · [Handbuch](../manual_admin/administration/Login/index.de.md)
 
 ### File Hub
 
@@ -3400,7 +3400,7 @@ Der Bereich, der die Dateien aus allen Kursen, Gruppen und dem persönlichen Abl
 
 Der Bereich, in dem Fragen für Tests gesammelt, verschlagwortet, freigegeben und beurteilt werden. Fragen aus dem Fragenpool lassen sich in mehreren Tests verwenden.
 
-*Englisch: Question bank* · *Früher: Fragepool* · [Handbuch](../manual_user/area_modules/Question_Bank.de.md)
+*Englisch: Question bank* · *Früher: Fragepool* · [Handbuch](../manual_user/area_modules/Question_Bank/index.de.md)
 
 ### Gastzugang
 
@@ -3412,7 +3412,7 @@ Der Zugang zu OpenOlat ohne Konto über den Link Gastzugang auf der Anmeldeseite
 
 Anbindung an Google für die Anmeldung mit dem Google-Konto über OAuth 2.0. Die Person meldet sich bei Google an, OpenOlat erhält die bestätigte Identität.
 
-*Englisch: Google* · [Handbuch](../manual_admin/administration/Login.de.md)
+*Englisch: Google* · [Handbuch](../manual_admin/administration/Login/index.de.md)
 
 ### Gruppen (Plattform)
 
@@ -3442,7 +3442,7 @@ Die gesetzlich vorgeschriebene Angabe darüber, wer die Plattform betreibt. Der 
 
 Der Schritt eines Lebenszyklus, der ein Konto oder eine Gruppe auf den Status Inaktiv setzt. Ein inaktives Konto kann sich nicht mehr anmelden, eine inaktive Gruppe ist nur noch lesbar. Die Daten bleiben erhalten, eine Reaktivierung ist möglich.
 
-*Englisch: Inactivation* · [Handbuch](../manual_admin/administration/Life_cycles_-_Administration.de.md)
+*Englisch: Inactivation* · [Handbuch](../manual_admin/administration/Life_cycles_-_Administration/index.de.md)
 
 ### Info Meldung
 
@@ -3466,7 +3466,7 @@ Ein Kurs, der als Tab der Hauptnavigation eingebunden ist. Der Titel des Tabs wi
 
 Die Anzahl Tage nach einer Reaktivierung, in denen der Lebenszyklus ein Konto oder eine Gruppe nicht erneut inaktiviert. Sie gibt der Person Zeit, sich anzumelden oder die Gruppe wieder zu nutzen.
 
-*Englisch: Grace period* · [Handbuch](../manual_admin/administration/Life_cycles_-_Administration.de.md)
+*Englisch: Grace period* · [Handbuch](../manual_admin/administration/Life_cycles_-_Administration/index.de.md)
 
 ### Keycloak
 
@@ -3478,7 +3478,7 @@ Anbindung an Keycloak, einen freien Identitätsanbieter, über OpenID Connect.
 
 Der Abschnitt des persönlichen Menüs unterhalb der Persönlichen Werkzeuge, mit Profil, Einstellungen und Passwort. Das Handbuch nennt ihn Persönliche Konfiguration.
 
-*Englisch: Configuration* · [Handbuch](../manual_user/personal_menu/Personal_Configuration.de.md)
+*Englisch: Configuration* · [Handbuch](../manual_user/personal_menu/Personal_Configuration/index.de.md)
 
 ### Kontaktverfolgung
 
@@ -3514,7 +3514,7 @@ Anbindung eines LDAP-Verzeichnisses. Konten werden von dort übernommen und die 
 
 Der zeitlich gesteuerte Ablauf eines Objekts von der Erstellung bis zum Ende seiner Nutzung. OpenOlat kennt vier Lebenszyklen mit eigenen Auslösern und Schritten: für Konten, Gruppen, Kurse und Durchführungen.
 
-*Englisch: Life cycle* · [Handbuch](../manual_admin/administration/Life_cycles_-_Administration.de.md)
+*Englisch: Life cycle* · [Handbuch](../manual_admin/administration/Life_cycles_-_Administration/index.de.md)
 
 ### Limite für Anfragen
 
@@ -3526,13 +3526,13 @@ Die Begrenzung der Anfragen an die REST API je Person und je IP-Adresse. Eine An
 
 Anbindung an LinkedIn für die Anmeldung mit dem LinkedIn-Konto über OAuth 2.0.
 
-*Englisch: LinkedIn* · [Handbuch](../manual_admin/administration/Login.de.md)
+*Englisch: LinkedIn* · [Handbuch](../manual_admin/administration/Login/index.de.md)
 
 ### Login
 
 Der Abschnitt der Administration für Anmeldung und Zugang: Password und Authentifizierung, Selbstregistrierung, Gäste und externe Personen, Sicherheit, Cloud Login, LDAP, Shibboleth und Passkey.
 
-*Englisch: Login* · [Handbuch](../manual_admin/administration/Login.de.md)
+*Englisch: Login* · [Handbuch](../manual_admin/administration/Login/index.de.md)
 
 ### Lokale OpenOlat-Authentifizierung
 
@@ -3574,7 +3574,7 @@ Ein achtstelliger Bestätigungscode, den OpenOlat nach der Eingabe von Anmeldena
 
 Standard OpenID Connect. Er erweitert OAuth 2.0 um den Identitätsnachweis und ist das Verfahren, über das Keycloak, Microsoft Entra ID und ähnliche Anbieter angebunden werden.
 
-*Englisch: OpenID Connect* · [Handbuch](../manual_admin/administration/Login.de.md)
+*Englisch: OpenID Connect* · [Handbuch](../manual_admin/administration/Login/index.de.md)
 
 ### OpenOlat Handbuch
 
@@ -3616,7 +3616,7 @@ Der Mensch hinter einem Konto. Der Begriff steht dort, wo es um die Person geht 
 
 Die persönlichen Werkzeuge einer Person, die überall erreichbar sind: Notizen, Abonnements, Einstellungen und Ähnliches. Welche davon zur Verfügung stehen, konfiguriert die Administration.
 
-*Englisch: User tools* · [Handbuch](../manual_user/personal_menu/Personal_Tools.de.md)
+*Englisch: User tools* · [Handbuch](../manual_user/personal_menu/Personal_Tools/index.de.md)
 
 ### Portal
 
@@ -3628,7 +3628,7 @@ Ein Tab mit frei anordenbaren Abschnitten wie Meine Kurse, Kalender, Notizen und
 
 Die Seite im persönlichen Menü, auf der eine Person ihre eigenen Angaben pflegt: Name, E-Mail, Adresse, Institution, Portrait und den Text Über mich. Der Tab Meine Visitenkarte darin legt fest, welche Angaben andere sehen.
 
-*Englisch: Profile* · [Handbuch](../manual_user/personal_menu/Profile.de.md)
+*Englisch: Profile* · [Handbuch](../manual_user/personal_menu/Profile/index.de.md)
 
 ### Projekte
 
@@ -3664,7 +3664,7 @@ Der Abschnitt der Administration mit systemweiten Auswertungen: Zertifikate, Fra
 
 Die Leiste mit umschaltbaren Bereichen oben in einer Ansicht. Ein Bereich ist aktiv, die anderen sind einen Klick entfernt. Die Beschriftungen sind die Namen der Bereiche.
 
-*Englisch: Segment* · [Handbuch](../manual_user/basic_concepts/Media_Center_Concept.de.md)
+*Englisch: Segment* · [Handbuch](../manual_user/basic_concepts/Media_Center_Concept/index.de.md)
 
 ### Selbstregistrierung
 
@@ -3754,7 +3754,7 @@ Die Übersicht über die Video-Lernressourcen, auf die eine Person Zugriff hat.
 
 Die öffentlich sichtbare Seite einer Person mit den Angaben, die sie selbst freigegeben hat.
 
-*Englisch: Visiting card* · [Handbuch](../manual_user/personal_menu/Profile.de.md)
+*Englisch: Visiting card* · [Handbuch](../manual_user/personal_menu/Profile/index.de.md)
 
 ### Volltextsuche
 
@@ -3784,7 +3784,7 @@ Eine Kachel auf einem Dashboard, die einen Ausschnitt zeigt: Durchführungen, An
 
 Anbindung an X, früher Twitter, für die Anmeldung mit dem X-Konto über OAuth.
 
-*Englisch: X (Twitter)* · *Früher: Twitter* · [Handbuch](../manual_admin/administration/Login.de.md)
+*Englisch: X (Twitter)* · *Früher: Twitter* · [Handbuch](../manual_admin/administration/Login/index.de.md)
 
 ## Rollen
 
@@ -3794,7 +3794,7 @@ Wer das System benutzt.
 
 Administrative Organisationsrolle. Sie verwaltet die Termine, Anwesenheiten und Absenzen der eigenen Organisation und schliesst die Termine ab.
 
-*Englisch: Absence manager* · *Früher: Lektionenverwalter:in* · [Handbuch](../manual_user/basic_concepts/Roles.de.md)
+*Englisch: Absence manager* · *Früher: Lektionenverwalter:in* · [Handbuch](../manual_user/basic_concepts/Roles/index.de.md)
 
 ### Administrative Freigabe
 
@@ -3806,19 +3806,19 @@ Die Zuordnung einer Lernressource zu einer oder mehreren Organisationen. Sie ent
 
 Organisationsrolle, die alle administrativen Rollen einer Organisation vereinigt. Sie ist der Superuser dieser Organisation. Ihr Zugriff endet an der eigenen Organisation und deren Unterorganisationen; sie wirkt nicht systemweit und öffnet die Systemkonfiguration nicht.
 
-*Englisch: Administrator* · [Handbuch](../manual_user/basic_concepts/Roles.de.md)
+*Englisch: Administrator* · [Handbuch](../manual_user/basic_concepts/Roles/index.de.md)
 
 ### Ausbildungsverantwortliche:r
 
 Administrative Organisationsrolle für die Ausbildungsverantwortung. Sie sieht im Coaching dieselbe Übersicht wie die Linienvorgesetzten und übernimmt zusätzlich administrative Aufgaben wie das Prüfen von Buchungsaufträgen und das Sperren von Konten.
 
-*Englisch: Education manager* · [Handbuch](../manual_user/basic_concepts/Roles.de.md)
+*Englisch: Education manager* · [Handbuch](../manual_user/basic_concepts/Roles/index.de.md)
 
 ### Autor:in
 
 Organisationsrolle. Sie erlaubt es, im Autorenbereich Lernressourcen zu erstellen. Autorinnen und Autoren verwalten ihre eigenen Ressourcen, nicht die der Organisation.
 
-*Englisch: Author* · [Handbuch](../manual_user/basic_concepts/Roles.de.md)
+*Englisch: Author* · [Handbuch](../manual_user/basic_concepts/Roles/index.de.md)
 
 ### Benutzer:in
 
@@ -3830,13 +3830,13 @@ Grundrolle jedes Kontos, auch Home Base genannt. Sie legt fest, was eine Person 
 
 Administrative Organisationsrolle. Sie verwaltet die Konten der eigenen Organisation: anlegen, bearbeiten, importieren, sperren und löschen.
 
-*Englisch: User manager* · [Handbuch](../manual_user/basic_concepts/Roles.de.md)
+*Englisch: User manager* · [Handbuch](../manual_user/basic_concepts/Roles/index.de.md)
 
 ### Besitzer:in
 
 Kursrolle mit der vollen Verantwortung für eine Lernressource. Besitzende bearbeiten den Inhalt, konfigurieren die Ressource, publizieren sie und vergeben die übrigen Kursrollen.
 
-*Englisch: Owner* · *Früher: Kursadministrator:in* · [Handbuch](../manual_user/basic_concepts/Roles.de.md)
+*Englisch: Owner* · *Früher: Kursadministrator:in* · [Handbuch](../manual_user/basic_concepts/Roles/index.de.md)
 
 ### Betreuer:in
 
@@ -3860,7 +3860,7 @@ Rolle im Projekt für externe Zulieferung oder Analyse. Sie legt Objekte im Proj
 
 Die Rollen, die an einem Produkt oder einem Element des Course Planner hängen und von dort in die Kurse wirken.
 
-*Englisch: Course Planner roles* · [Handbuch](../manual_user/area_modules/Course_Planner.de.md)
+*Englisch: Course Planner roles* · [Handbuch](../manual_user/area_modules/Course_Planner/index.de.md)
 
 ### Dozent:in
 
@@ -3878,7 +3878,7 @@ Zugriffsrolle. Externe Person, die über eine Einladung Zugang zu einer einzelne
 
 Curriculum-Rolle. Verwaltet ein einzelnes Element im Course Planner, meist eine Durchführung, mit deren Mitgliedern und Kursen. Der Zugriff endet an diesem Element.
 
-*Englisch: Element owner* · *Früher: Curriculumelementbesitzer:in* · [Handbuch](../manual_user/area_modules/Course_Planner.de.md)
+*Englisch: Element owner* · *Früher: Curriculumelementbesitzer:in* · [Handbuch](../manual_user/area_modules/Course_Planner/index.de.md)
 
 ### Ex-Officio
 
@@ -3908,7 +3908,7 @@ Zugriffsrolle. Zugang ohne Anmeldung, mit Lesezugriff auf die Ressourcen, die au
 
 Systemrolle. Sie verwaltet die Gruppen des gesamten Systems. Sie ist eine Systemrolle und keine Organisationsrolle, weil Gruppen bisher keiner Organisation zugeordnet sind.
 
-*Englisch: Group manager* · [Handbuch](../manual_user/basic_concepts/Roles.de.md)
+*Englisch: Group manager* · [Handbuch](../manual_user/basic_concepts/Roles/index.de.md)
 
 ### Gutachter:in (Expert)
 
@@ -3956,7 +3956,7 @@ Kursrolle. Person, die im Korrekturworkflow eine bestimmte Testabgabe manuell be
 
 Administrative Organisationsrolle. Sie legt im Course Planner Produkte, Elemente und Durchführungen an, verwaltet deren Mitglieder und weist ihnen Kurse zu.
 
-*Englisch: Course planner* · [Handbuch](../manual_user/area_modules/Course_Planner.de.md)
+*Englisch: Course planner* · [Handbuch](../manual_user/area_modules/Course_Planner/index.de.md)
 
 ### Kursrechte
 
@@ -3968,7 +3968,7 @@ Die neun Rechtepakete, die Besitzende in der Mitgliederverwaltung an Betreuende,
 
 Die Rollen, die im Kurs oder in der Gruppe vergeben werden: Besitzer:in, Betreuer:in, Teilnehmer:in. Sie gelten nur in dieser einen Ressource.
 
-*Englisch: Course and group roles* · [Handbuch](../manual_user/basic_concepts/Roles.de.md)
+*Englisch: Course and group roles* · [Handbuch](../manual_user/basic_concepts/Roles/index.de.md)
 
 ### Leiter:in
 
@@ -3986,25 +3986,25 @@ Rolle im Projekt für die Aufsicht. Sie liest den Stand des Projekts, hat aber k
 
 Administrative Organisationsrolle. Sie verwaltet die Lernressourcen, die ihrer Organisation über die administrative Freigabe zugeordnet sind, auch ohne selbst Besitzerin oder Besitzer zu sein.
 
-*Englisch: Learning resource manager* · [Handbuch](../manual_user/basic_concepts/Roles.de.md)
+*Englisch: Learning resource manager* · [Handbuch](../manual_user/basic_concepts/Roles/index.de.md)
 
 ### Linienvorgesetzte:r
 
 Administrative Organisationsrolle für die Linienverantwortung. Sie sieht im Coaching den Lernfortschritt der unterstellten Mitarbeitenden über Produkte, Durchführungen und Kurse hinweg. Sie kann eine Kopie von deren Zertifikaten erhalten, wenn die Administration das einschaltet.
 
-*Englisch: Line manager* · [Handbuch](../manual_user/basic_concepts/Roles.de.md)
+*Englisch: Line manager* · [Handbuch](../manual_user/basic_concepts/Roles/index.de.md)
 
 ### Organisationsrollen
 
 Die Rollen, die an einer Organisation hängen. Ihr Zugriff endet an dieser Organisation und ihren Unterorganisationen. Alle ausser Benutzer:in sind administrativ und werden an Unterorganisationen vererbt.
 
-*Englisch: Organisation roles* · [Handbuch](../manual_user/basic_concepts/Roles.de.md)
+*Englisch: Organisation roles* · [Handbuch](../manual_user/basic_concepts/Roles/index.de.md)
 
 ### Poolverwalter:in
 
 Systemrolle. Sie verwaltet den Fragenpool mit den Fragen, den Sammlungen, den Freigaben und dem Beurteilungsprozess. Sie ist eine Systemrolle und keine Organisationsrolle, weil der Fragenpool bisher keiner Organisation zugeordnet ist.
 
-*Englisch: Question bank manager* · [Handbuch](../manual_user/basic_concepts/Roles.de.md)
+*Englisch: Question bank manager* · [Handbuch](../manual_user/basic_concepts/Roles/index.de.md)
 
 ### Portfoliorollen
 
@@ -4016,13 +4016,13 @@ Die Rollen, die die besitzende Person einer Portfoliomappe in der Freigabe vergi
 
 Organisationsrolle mit demselben Umfang wie Administrator:in, aber nur lesend. Principals sehen die Objekte ihrer Organisation und verändern sie nicht.
 
-*Englisch: Principal* · [Handbuch](../manual_user/basic_concepts/Roles.de.md)
+*Englisch: Principal* · [Handbuch](../manual_user/basic_concepts/Roles/index.de.md)
 
 ### Produktbesitzer:in
 
 Curriculum-Rolle. Verwaltet ein ganzes Produkt im Course Planner mit allen Elementen und Durchführungen darunter.
 
-*Englisch: Product owner* · *Früher: Curriculumbesitzer:in* · [Handbuch](../manual_user/area_modules/Course_Planner.de.md)
+*Englisch: Product owner* · *Früher: Curriculumbesitzer:in* · [Handbuch](../manual_user/area_modules/Course_Planner/index.de.md)
 
 ### Projektbüro
 
@@ -4040,19 +4040,19 @@ Die Rollen innerhalb eines Projekts.
 
 Administrative Organisationsrolle. Sie verwaltet die Projekte der eigenen Organisation, auch ohne selbst Mitglied zu sein.
 
-*Englisch: Project manager* · [Handbuch](../manual_user/basic_concepts/Roles.de.md)
+*Englisch: Project manager* · [Handbuch](../manual_user/basic_concepts/Roles/index.de.md)
 
 ### Qualitätsverwalter:in
 
 Administrative Organisationsrolle. Sie plant die Datenerhebungen des Qualitätsmanagements, führt sie durch und wertet die Ergebnisse aus.
 
-*Englisch: Quality manager* · [Handbuch](../manual_user/basic_concepts/Roles.de.md)
+*Englisch: Quality manager* · [Handbuch](../manual_user/basic_concepts/Roles/index.de.md)
 
 ### Rechte von Beziehungsrollen
 
 Die 24 Rechte, die eine Administration einer Beziehungsrolle oder einer Organisationsrolle wie Linienvorgesetzte:r geben kann. Sie wirken im Coaching auf die zugeordneten Personen: sehen, kontaktieren, Konten führen, im Namen buchen.
 
-*Englisch: Relation role rights* · [Handbuch](../manual_user/basic_concepts/Roles.de.md)
+*Englisch: Relation role rights* · [Handbuch](../manual_user/basic_concepts/Roles/index.de.md)
 
 ### Referenzperson
 
@@ -4076,7 +4076,7 @@ Die Rollen im Berufungsverfahren von Selectus, von der Sachbearbeitung über die
 
 Administrative Organisationsrolle. Sie vergibt und entzieht Rollen an den Konten der eigenen Organisation.
 
-*Englisch: Roles manager* · [Handbuch](../manual_user/basic_concepts/Roles.de.md)
+*Englisch: Roles manager* · [Handbuch](../manual_user/basic_concepts/Roles/index.de.md)
 
 ### Sachbearbeitung
 
@@ -4106,7 +4106,7 @@ Rolle im Projekt für die auftraggebende Stelle. Sie liest den Stand des Projekt
 
 Systemrolle. Sie öffnet den Bereich Administration und damit die Systemkonfiguration. Sie erteilt keine Rechte an Objekten: ohne zusätzliche Organisationsrolle sieht eine systemadministrierende Person weder Kurse noch Konten.
 
-*Englisch: System administrator* · [Handbuch](../manual_user/basic_concepts/Roles.de.md)
+*Englisch: System administrator* · [Handbuch](../manual_user/basic_concepts/Roles/index.de.md)
 
 ### Systemrollen
 
@@ -4118,7 +4118,7 @@ Die drei Rollen, die für das ganze System gelten und keiner Organisation gehör
 
 Kursrolle. Teilnehmende arbeiten den Kurs durch und sehen ausschliesslich die eigenen Resultate.
 
-*Englisch: Participant* · [Handbuch](../manual_user/basic_concepts/Roles.de.md)
+*Englisch: Participant* · [Handbuch](../manual_user/basic_concepts/Roles/index.de.md)
 
 ### Vererbung
 
@@ -4188,13 +4188,13 @@ Die eingerichtete Verbindung zu einem LTI-Tool oder einer LTI-Plattform, mit Sch
 
 Ein eingebundener Editor, mit dem Dateien in den Ordnern von OpenOlat direkt im Browser geöffnet und bearbeitet werden. Die Administration schaltet die Editoren einzeln zu und kann ihre Nutzung auf Rollen einschränken.
 
-*Englisch: Document editor* · [Handbuch](../manual_admin/administration/External_Tools_-_Administration.de.md)
+*Englisch: Document editor* · [Handbuch](../manual_admin/administration/External_Tools_-_Administration/index.de.md)
 
 ### draw.io
 
 Anbindung des Diagrammeditors draw.io. Er liefert das Whiteboard im Modul Projekte und den Diagrammeditor in den Dateibereichen.
 
-*Englisch: draw.io* · [Handbuch](../manual_admin/administration/External_Tools_-_Administration.de.md)
+*Englisch: draw.io* · [Handbuch](../manual_admin/administration/External_Tools_-_Administration/index.de.md)
 
 ### Edubase (Integrationen und Standards)
 
@@ -4230,7 +4230,7 @@ Anbindung von JupyterHub über LTI 1.3. Teilnehmende erhalten aus dem Kurs herau
 
 Standard Learning Tools Interoperability. Er verbindet eine Lernplattform mit einer externen Anwendung: die angemeldete Person braucht dort keine zweite Anmeldung, und die Anwendung kann Punkte zurückmelden. OpenOlat ist dabei Plattform, wenn es ein Tool im Kurs einbindet, und Tool, wenn es einen Kurs oder eine Gruppe für eine andere Plattform bereitstellt.
 
-*Englisch: LTI* · [Handbuch](../manual_admin/administration/LTI_Integrations.de.md)
+*Englisch: LTI* · [Handbuch](../manual_admin/administration/LTI_Integrations/index.de.md)
 
 ### LTI 1.3 Zugangskonfiguration
 
@@ -4302,7 +4302,7 @@ Das System, das einen LTI-Inhalt einbindet und die Anmeldung mitgibt, in der LTI
 
 Standard Question and Test Interoperability in der Version 2.1. Er beschreibt Fragen, Tests und Ergebnisse so, dass sie zwischen Systemen ausgetauscht werden können. OpenOlat verwendet ihn für Test, Selbsttest, Fragebogen und Fragenpool.
 
-*Englisch: QTI 2.1* · [Handbuch](../manual_user/learningresources/Test.de.md)
+*Englisch: QTI 2.1* · [Handbuch](../manual_user/learningresources/Test/index.de.md)
 
 ### Raumvorlage
 
@@ -4356,7 +4356,7 @@ Anbindung des Webkonferenzsystems vitero mit gebuchten Teamräumen.
 
 Anbindung der YouTube-Programmierschnittstelle über einen API Schlüssel. Sie holt beim Einbinden eines YouTube-Videos Titel, Beschreibung, Lizenz, Dauer und Vorschaubild.
 
-*Englisch: YouTube API* · [Handbuch](../manual_admin/administration/External_Tools_-_Administration.de.md)
+*Englisch: YouTube API* · [Handbuch](../manual_admin/administration/External_Tools_-_Administration/index.de.md)
 
 ### Zoom (Integrationen und Standards)
 
@@ -4438,7 +4438,7 @@ Der Tab in den persönlichen Einstellungen, in dem eine Person für jede KI Funk
 
 Das formative Feedback, das Lernende im Quiz einer Seite zu ihrer Freitextantwort abrufen. Es besteht aus der Beurteilung, einer Gesamteinschätzung, der Verlässlichkeit und den Abschnitten "Was gut gelungen ist", "Was fehlt noch", "Nächster Schritt" und "Sprache". Es vergibt keine Punkte. Im Fragen-Editor heisst so auch der Tab, in dem das Bewertungs-Kit gepflegt wird.
 
-*Englisch: AI feedback* · [Handbuch](../manual_user/basic_concepts/Content_Editor.de.md)
+*Englisch: AI feedback* · [Handbuch](../manual_user/basic_concepts/Content_Editor/index.de.md)
 
 ### KI Funktion
 
@@ -4450,7 +4450,7 @@ Ein Einsatzbereich der KI im Produkt, zum Beispiel der MC Fragen Generator. Jede
 
 Die Korrektur von Freitextantworten durch die KI im Quiz einer Seite, so wie die antwortende Person sie sieht. Ohne gespeicherte Wahl fragt OpenOlat zu Beginn des Quiz, ob die KI die Antworten korrigieren darf. Das Ergebnis ist das KI-Feedback, keine Note.
 
-*Englisch: AI correction* · [Handbuch](../manual_user/basic_concepts/Content_Editor.de.md)
+*Englisch: AI correction* · [Handbuch](../manual_user/basic_concepts/Content_Editor/index.de.md)
 
 ### KI Modul
 

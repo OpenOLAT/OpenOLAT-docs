@@ -16,7 +16,7 @@ An offer type in which only people with the right code can book. The code is han
 
 The module that decides who may enter a learning resource and on what conditions. It manages the offers, the bookings and the payment methods.
 
-*German: Zugangskontrolle* · [Manual](../manual_admin/administration/Core_functions.md)
+*German: Zugangskontrolle* · [Manual](../manual_admin/administration/Core_functions/index.md)
 
 ### Billing address
 
@@ -46,7 +46,7 @@ Forms that the booking person fills in when booking an offer of an implementatio
 
 The module that puts learning resources and implementations with an offer on display for booking. It is structured through the taxonomy and the launchers. Without an offer a resource does not appear. Without signing in it is reachable as the web catalog, if that is switched on.
 
-*German: Katalog* · [Manual](../manual_user/area_modules/catalog2.0.md)
+*German: Katalog* · [Manual](../manual_user/area_modules/catalog2.0/index.md)
 
 ### Catalog (navigation entry)
 
@@ -130,7 +130,7 @@ A single movement on the credit point account: credit, debit, removal, reversal 
 
 The value added tax on a paid offer. The rate is set system-wide and shown on the invoice.
 
-*German: Mehrwertsteuer* · [Manual](../manual_admin/administration/Payment_modules.md)
+*German: Mehrwertsteuer* · [Manual](../manual_admin/administration/Payment_modules/index.md)
 
 ### Waiting list
 
@@ -224,7 +224,7 @@ The top level in the Course Planner. A product describes an educational offering
 
 The area of the Course Planner with ready-made analyses of the booking orders, produced as Excel files from report templates. It is available in the overview for all implementations and as a tab on every product and every implementation for their own.
 
-*German: Reports* · [Manual](../manual_user/area_modules/Course_Planner_Reports.md)
+*German: Reports* · [Manual](../manual_user/area_modules/Course_Planner_Reports/index.md)
 
 ### Time period
 
@@ -282,7 +282,7 @@ The module with which people record audio and video directly in the browser: in 
 
 A learning resource for posts in reverse chronological order. Readers can subscribe to the posts and comment on them.
 
-*German: Blog* · [Manual](../manual_user/learningresources/Blog.md)
+*German: Blog* · [Manual](../manual_user/learningresources/Blog/index.md)
 
 ### Chapter
 
@@ -348,7 +348,7 @@ A learning resource for a single uploaded file whose format OpenOlat does not tr
 
 A learning resource with terms and their explanation. Embedded in a course it highlights the terms in the course text and shows the explanation on hover.
 
-*German: Glossar* · [Manual](../manual_user/learningresources/Glossary.md)
+*German: Glossar* · [Manual](../manual_user/learningresources/Glossary/index.md)
 
 ### Image (Learning resources)
 
@@ -408,7 +408,7 @@ A learning resource for a PDF document. OpenOlat shows it in the built-in viewer
 
 A learning resource for audio and video episodes that can be subscribed to. It provides an RSS feed through which episodes are listened to outside OpenOlat as well.
 
-*German: Podcast* · [Manual](../manual_user/learningresources/Podcast.md)
+*German: Podcast* · [Manual](../manual_user/learningresources/Podcast/index.md)
 
 ### Portfolio 2.0 template
 
@@ -480,7 +480,7 @@ An entry in the glossary: the word that is explained, with its definition, its s
 
 A learning resource with questions in the QTI 2.1 format that measures knowledge. It is embedded into a course through the test or self-test course element and can take questions from the question pool.
 
-*German: Test* · [Manual](../manual_user/learningresources/Course_Element_Test.md)
+*German: Test* · [Manual](../manual_user/learningresources/Course_Element_Test/index.md)
 
 ### Test (QTI 1.2 - no longer supported)
 
@@ -532,103 +532,103 @@ What content is built with: the content editor with its content elements, and th
 
 An audio recording on a page, from the Media Center or recorded in the browser.
 
-*German: Audio* · [Manual](../manual_user/basic_concepts/Content_Editor.md)
+*German: Audio* · [Manual](../manual_user/basic_concepts/Content_Editor/index.md)
 
 ### Citation
 
 A highlighted quotation with its source. It lives as a medium in the Media Center and can be used more than once.
 
-*German: Zitat* · [Manual](../manual_user/basic_concepts/Content_Editor.md)
+*German: Zitat* · [Manual](../manual_user/basic_concepts/Content_Editor/index.md)
 
 ### Code example
 
 A block of source code with syntax highlighting, optionally with line numbers and a copy button.
 
-*German: Code-Beispiel* · [Manual](../manual_user/basic_concepts/Content_Editor.md)
+*German: Code-Beispiel* · [Manual](../manual_user/basic_concepts/Content_Editor/index.md)
 
 ### Container
 
 A layout frame that holds other content elements in columns. It sets the number of columns and the spacing.
 
-*German: Container* · [Manual](../manual_user/basic_concepts/Content_Editor.md)
+*German: Container* · [Manual](../manual_user/basic_concepts/Content_Editor/index.md)
 
 ### Content editor
 
 The block-based editor that content is assembled from out of paragraphs, images, tables and form elements. It provides the page course element, the form learning resource and the portfolio pages.
 
-*German: Content Editor* · [Manual](../manual_user/basic_concepts/Content_Editor.md)
+*German: Content Editor* · [Manual](../manual_user/basic_concepts/Content_Editor/index.md)
 
 ### Content element
 
 A building block of a page: a paragraph, an image, a table, a quiz. The "add content" dialog offers them in groups, and they can be moved around the page freely.
 
-*German: Inhaltselement* · [Manual](../manual_user/basic_concepts/Content_Editor.md)
+*German: Inhaltselement* · [Manual](../manual_user/basic_concepts/Content_Editor/index.md)
 
 ### Diagram
 
 A drawing made with draw.io on a page: a flowchart, a process, an org chart. It stays editable.
 
-*German: Diagramm* · [Manual](../manual_user/basic_concepts/Content_Editor.md)
+*German: Diagramm* · [Manual](../manual_user/basic_concepts/Content_Editor/index.md)
 
 ### Document (Content and media)
 
 A file on a page, to download or as an embedded preview.
 
-*German: Dokument* · [Manual](../manual_user/basic_concepts/Content_Editor.md)
+*German: Dokument* · [Manual](../manual_user/basic_concepts/Content_Editor/index.md)
 
 ### Gallery
 
 Several images as a gallery on a page, with thumbnails and a large view.
 
-*German: Galerie* · [Manual](../manual_user/basic_concepts/Content_Editor.md)
+*German: Galerie* · [Manual](../manual_user/basic_concepts/Content_Editor/index.md)
 
 ### HTML text code
 
 A block of raw HTML, for embeddings no other element covers.
 
-*German: HTML-Textcode* · [Manual](../manual_user/basic_concepts/Content_Editor.md)
+*German: HTML-Textcode* · [Manual](../manual_user/basic_concepts/Content_Editor/index.md)
 
 ### Image (Content and media)
 
 An image on a page. It comes from the Media Center and is therefore available across courses.
 
-*German: Bild* · [Manual](../manual_user/basic_concepts/Content_Editor.md)
+*German: Bild* · [Manual](../manual_user/basic_concepts/Content_Editor/index.md)
 
 ### Image comparison
 
 Two images on top of each other with a slider that moves between them.
 
-*German: Bildvergleich* · [Manual](../manual_user/basic_concepts/Content_Editor.md)
+*German: Bildvergleich* · [Manual](../manual_user/basic_concepts/Content_Editor/index.md)
 
 ### Inspector
 
 The panel in the content editor that opens for a selected layout or content element and sets its properties: the options of the element type, the style with background and alert box, and layout and spacing. The gear icon shows and hides it.
 
-*German: Inspektor* · [Manual](../manual_user/basic_concepts/Content_Editor.md)
+*German: Inspektor* · [Manual](../manual_user/basic_concepts/Content_Editor/index.md)
 
 ### Math formula
 
 A formula written in LaTeX and rendered as typeset mathematics.
 
-*German: Mathematische Formel* · [Manual](../manual_user/basic_concepts/Content_Editor.md)
+*German: Mathematische Formel* · [Manual](../manual_user/basic_concepts/Content_Editor/index.md)
 
 ### Media Center (Content and media)
 
 The module in which each person stores and manages their media: images, videos, audio, documents, citations, diagrams and texts. Media can be versioned, given tags and a license, and shared with people, groups, courses and organisations. Pages, forms and portfolios embed them instead of copying them.
 
-*German: Media Center* · *Formerly: Mediencenter, Mediathek* · [Manual](../manual_user/basic_concepts/Media_Center_Concept.md)
+*German: Media Center* · *Formerly: Mediencenter, Mediathek* · [Manual](../manual_user/basic_concepts/Media_Center_Concept/index.md)
 
 ### Quiz (Content and media)
 
 Questions right on the page, with no test element of their own. Learners answer while reading and see the result at once.
 
-*German: Quiz* · [Manual](../manual_user/basic_concepts/Content_Editor.md)
+*German: Quiz* · [Manual](../manual_user/basic_concepts/Content_Editor/index.md)
 
 ### Separator
 
 A horizontal line that separates two sections of a page.
 
-*German: Separator* · [Manual](../manual_user/basic_concepts/Content_Editor.md)
+*German: Separator* · [Manual](../manual_user/basic_concepts/Content_Editor/index.md)
 
 ### Shares (Content and media)
 
@@ -640,31 +640,31 @@ Sharing a medium of the Media Center with other people, groups, courses or organ
 
 A table, entered directly on the page.
 
-*German: Tabelle* · [Manual](../manual_user/basic_concepts/Content_Editor.md)
+*German: Tabelle* · [Manual](../manual_user/basic_concepts/Content_Editor/index.md)
 
 ### Table of contents
 
 A list built from the titles of the page, which grows with them.
 
-*German: Inhaltsverzeichnis* · [Manual](../manual_user/basic_concepts/Content_Editor.md)
+*German: Inhaltsverzeichnis* · [Manual](../manual_user/basic_concepts/Content_Editor/index.md)
 
 ### Text
 
 A block of text with the full formatting toolbar. The most common content element of a page.
 
-*German: Text* · [Manual](../manual_user/basic_concepts/Content_Editor.md)
+*German: Text* · [Manual](../manual_user/basic_concepts/Content_Editor/index.md)
 
 ### Title
 
 A heading on the page, in one of six levels.
 
-*German: Titel* · [Manual](../manual_user/basic_concepts/Content_Editor.md)
+*German: Titel* · [Manual](../manual_user/basic_concepts/Content_Editor/index.md)
 
 ### Video (Content and media)
 
 A video on a page, either as a file from the Media Center or through a URL from YouTube or Vimeo.
 
-*German: Video* · [Manual](../manual_user/basic_concepts/Content_Editor.md)
+*German: Video* · [Manual](../manual_user/basic_concepts/Content_Editor/index.md)
 
 ## Course
 
@@ -722,7 +722,7 @@ A course element that groups appointments into occasions. As an appointment book
 
 The course tool with which owners create a complete or a partial archive of the course and generate reports such as the forum report.
 
-*German: Archivierung & Reports* · [Manual](../manual_user/learningresources/Course_Archiving.md)
+*German: Archivierung & Reports* · [Manual](../manual_user/learningresources/Course_Archiving/index.md)
 
 ### Assessment (Course)
 
@@ -788,7 +788,7 @@ The folder of a course that only owners and coaches see. It holds material not m
 
 A course archive with all course elements, course results, course chat and log files. It can be created for one course or as a bulk action for several courses in the authoring area.
 
-*German: Gesamtarchiv* · [Manual](../manual_user/learningresources/Course_Archiving.md)
+*German: Gesamtarchiv* · [Manual](../manual_user/learningresources/Course_Archiving/index.md)
 
 ### Condition
 
@@ -818,7 +818,7 @@ A course is a learning resource, but a special one: it is the only one that keep
 
 All the data of a course assembled into a file for keeping, with assessments, submissions, forum posts and test results. It preserves the evidence beyond the deletion of the course.
 
-*German: Kursarchiv* · [Manual](../manual_user/learningresources/Course_Archiving.md)
+*German: Kursarchiv* · [Manual](../manual_user/learningresources/Course_Archiving/index.md)
 
 ### Course editor
 
@@ -830,7 +830,7 @@ The area where the structure of a course is edited: creating, arranging and conf
 
 An element that can be added to the course structure in the course editor.
 
-*German: Kursbaustein* · [Manual](../manual_user/learningresources/Course_Elements.md)
+*German: Kursbaustein* · [Manual](../manual_user/learningresources/Course_Elements/index.md)
 
 ### Course execution
 
@@ -842,7 +842,7 @@ The counter of how often a person has run through the same course: the first run
 
 The process with which OpenOlat automatically sets courses to finished after the course end, later moves them to the trash and finally deletes them definitively. The trigger is the end of the execution period. The owners can be informed about each step.
 
-*German: Kurs-Lebenszyklus* · [Manual](../manual_admin/administration/Life_cycles_-_Administration.md)
+*German: Kurs-Lebenszyklus* · [Manual](../manual_admin/administration/Life_cycles_-_Administration/index.md)
 
 ### Course reminders
 
@@ -872,7 +872,7 @@ A course element that shows learning content in the IMS Content Packaging format
 
 The option of the layout template with which a course sets its own style. For text, headings, links, menu and toolbox the course owners choose font, font size, colour and background colour and upload a logo. OpenOlat generates a CSS file in the course from it.
 
-*German: Eigene Konfiguration* · [Manual](../manual_user/learningresources/Course_Settings.md)
+*German: Eigene Konfiguration* · [Manual](../manual_user/learningresources/Course_Settings/index.md)
 
 ### Document (Course)
 
@@ -1010,7 +1010,7 @@ A course element that provides a Jupyter image. Participants start their own Jup
 
 The template that sets the visual style of a course: fonts and colours of text, headings, links, menu and toolbox, and the logo. The course owners choose it in the Layout tab of the course settings. The system layout of the instance decides which templates are available; Default and Custom configuration are always present.
 
-*German: Layoutvorlage* · [Manual](../manual_user/learningresources/Course_Settings.md)
+*German: Layoutvorlage* · [Manual](../manual_user/learningresources/Course_Settings/index.md)
 
 ### Learning path
 
@@ -1022,7 +1022,7 @@ The ordered sequence of the course elements in a learning path course. It sets w
 
 A course design that puts the course elements into an order and measures the progress per element. It steers through the learning path and exceptions, whereas the conventional course steers through conditions.
 
-*German: Lernpfadkurs* · [Manual](../manual_user/learningresources/Learning_path_course.md)
+*German: Lernpfadkurs* · [Manual](../manual_user/learningresources/Learning_path_course/index.md)
 
 ### Link list
 
@@ -1082,7 +1082,7 @@ A course element that presents content in a block-based layout. The page is writ
 
 A course archive with chosen course elements and optionally further objects such as course results or log files.
 
-*German: Teilarchiv* · [Manual](../manual_user/learningresources/Course_Archiving.md)
+*German: Teilarchiv* · [Manual](../manual_user/learningresources/Course_Archiving/index.md)
 
 ### Partial elements
 
@@ -1244,7 +1244,7 @@ A course element that embeds a form learning resource as a survey. The answers a
 
 A layout template that the system layout of the instance brings along: a folder with CSS files in the courselayouts folder of the theme. The selection shows it as System template with the name of the folder. A custom theme can in this way supply a uniform look for many courses.
 
-*German: Systemvorlage* · [Manual](../manual_user/learningresources/Course_Settings.md)
+*German: Systemvorlage* · [Manual](../manual_user/learningresources/Course_Settings/index.md)
 
 ### Topic
 
@@ -1368,7 +1368,7 @@ A chat room belonging to a course or a group. All members can enter it without w
 
 The tools switched on individually for a group: information for members, e-mail, calendar, folder, forum, chat, wiki, portfolio and the virtual classrooms. Tools that are switched off do not appear in the group.
 
-*German: Kollaborative Werkzeuge* · [Manual](../manual_user/groups/Group_Administration.md)
+*German: Kollaborative Werkzeuge* · [Manual](../manual_user/groups/Group_Administration/index.md)
 
 ### Decision (Collaboration)
 
@@ -1392,7 +1392,7 @@ The module for a document collection structured by the taxonomy. Permissions are
 
 The group tool with which members of a group write an e-mail to all or selected coaches and participants. It is a contact form, not a mailbox.
 
-*German: E-Mail* · [Manual](../manual_user/groups/Group_Administration.md)
+*German: E-Mail* · [Manual](../manual_user/groups/Group_Administration/index.md)
 
 ### E-mail (concept)
 
@@ -1464,7 +1464,7 @@ The personal address under which an OpenOlat calendar can be fetched in the iCal
 
 The group tool for messages to all members of a group. Coaches or, depending on the setting, all members write the messages; subscribers receive them by e-mail.
 
-*German: Information an Mitglieder* · [Manual](../manual_user/groups/Group_Administration.md)
+*German: Information an Mitglieder* · [Manual](../manual_user/groups/Group_Administration/index.md)
 
 ### Instant Messaging
 
@@ -1566,7 +1566,7 @@ The module for the project work of a group of people, with events, milestones, t
 
 Groups with an offer that people join themselves in the Groups area. The offer is freely available, protected by an access code or paid; when the group is full the waiting list takes over.
 
-*German: Veröffentlichte Gruppen* · [Manual](../manual_user/groups/Group_Administration.md)
+*German: Veröffentlichte Gruppen* · [Manual](../manual_user/groups/Group_Administration/index.md)
 
 ### Quick start
 
@@ -1624,19 +1624,19 @@ Everything where learners submit, revise or practise something, and the workflow
 
 The step in which coaches assess the submitted work and award points, a status or a grade.
 
-*German: Bewertung* · [Manual](../manual_user/learningresources/Course_Element_Task.md)
+*German: Bewertung* · [Manual](../manual_user/learningresources/Course_Element_Task/index.md)
 
 ### Assignment (Tasks and practice)
 
 The step in which the participant receives their assignment. It is assigned to them or chosen by them from a list.
 
-*German: Aufgabenstellung* · [Manual](../manual_user/learningresources/Course_Element_Task.md)
+*German: Aufgabenstellung* · [Manual](../manual_user/learningresources/Course_Element_Task/index.md)
 
 ### Assignment coaches/participants
 
 The workflow setting that assigns one coach to every participant, manually or automatically. The assigned coach then assesses these submissions and is notified about new ones.
 
-*German: Zuweisung Betreuende/Teilnehmende* · [Manual](../manual_user/learningresources/Course_Element_Task.md)
+*German: Zuweisung Betreuende/Teilnehmende* · [Manual](../manual_user/learningresources/Course_Element_Task/index.md)
 
 ### Challenge
 
@@ -1666,7 +1666,7 @@ A course element with the same task workflow as the task, but for groups. A grou
 
 The setting that allows a submission after the deadline up to a second date. Such submissions carry the marking Late, and coaches see the delay in the assessment tool.
 
-*German: Verspätete Abgabe* · [Manual](../manual_user/learningresources/Course_Element_Task.md)
+*German: Verspätete Abgabe* · [Manual](../manual_user/learningresources/Course_Element_Task/index.md)
 
 ### Learning status
 
@@ -1702,13 +1702,13 @@ A block of questions a participant works through in one go, for example ten ques
 
 The peer review setting with which participants judge a review they received: whether it was helpful, with thumbs or stars.
 
-*German: Qualitäts-Feedback für Reviewer:in* · [Manual](../manual_user/learningresources/Course_Element_Task.md)
+*German: Qualitäts-Feedback für Reviewer:in* · [Manual](../manual_user/learningresources/Course_Element_Task/index.md)
 
 ### Return and feedback
 
 The step in which the coaches return the corrected work and their feedback to the participant.
 
-*German: Rückgabe und Feedback* · [Manual](../manual_user/learningresources/Course_Element_Task.md)
+*German: Rückgabe und Feedback* · [Manual](../manual_user/learningresources/Course_Element_Task/index.md)
 
 ### Return box (Tasks and practice)
 
@@ -1720,19 +1720,19 @@ The folder inside a task element where coaches return the corrected work to the 
 
 The work of another participant that is to be reviewed in the peer review.
 
-*German: Review-Objekt* · [Manual](../manual_user/learningresources/Course_Element_Task.md)
+*German: Review-Objekt* · [Manual](../manual_user/learningresources/Course_Element_Task/index.md)
 
 ### Revision
 
 The step in which the participant revises their solution after feedback and submits it again. It can be run through several times.
 
-*German: Überarbeitung* · [Manual](../manual_user/learningresources/Course_Element_Task.md)
+*German: Überarbeitung* · [Manual](../manual_user/learningresources/Course_Element_Task/index.md)
 
 ### Sample solution
 
 The sample solution of a task, stored as a document. It becomes visible from a set date, for all participants or only for those whose submission was accepted.
 
-*German: Musterlösung* · [Manual](../manual_user/learningresources/Course_Element_Task.md)
+*German: Musterlösung* · [Manual](../manual_user/learningresources/Course_Element_Task/index.md)
 
 ### Segment (Tasks and practice)
 
@@ -1744,13 +1744,13 @@ A stretch of the video that holds a situation to be judged. Segments are set in 
 
 The step in which the participant uploads their solution or writes it straight in the browser. After the submission date no submission is possible any more.
 
-*German: Abgabe* · [Manual](../manual_user/learningresources/Course_Element_Task.md)
+*German: Abgabe* · [Manual](../manual_user/learningresources/Course_Element_Task/index.md)
 
 ### Task
 
 The course element for a task workflow with configurable steps: assign the task, submit the solution, revise it, assess it and release the sample solution. Every participant works on their own.
 
-*German: Aufgabe* · [Manual](../manual_user/learningresources/Course_Element_Task.md)
+*German: Aufgabe* · [Manual](../manual_user/learningresources/Course_Element_Task/index.md)
 
 ### Term (Tasks and practice)
 
@@ -1768,7 +1768,7 @@ A course element in which participants mark places in a video and assign terms t
 
 The sequence of steps a task goes through. Every step can be switched on individually, so that everything from a plain submission to the full run with revision and peer review is possible.
 
-*German: Workflow* · [Manual](../manual_user/learningresources/Course_Element_Task.md)
+*German: Workflow* · [Manual](../manual_user/learningresources/Course_Element_Task/index.md)
 
 ## Events and absences
 
@@ -1986,7 +1986,7 @@ The list of all of a person's own binders under Portfolio 2.0. Here the person c
 
 The entry Portfolio 2.0 in the personal menu. It leads to the person's own binders, own entries, the media center, the shares and the trash.
 
-*German: Portfolio 2.0* · [Manual](../manual_user/personal_menu/Portfolio.md)
+*German: Portfolio 2.0* · [Manual](../manual_user/personal_menu/Portfolio/index.md)
 
 ### Portfolio template
 
@@ -2056,25 +2056,25 @@ The area of the coaching site that collects one's own open assessment work acros
 
 The section of the Coaching entry page with one's own work: Assessment orders, Reports and Order management. Which buttons appear depends on role and modules.
 
-*German: Aufgaben* · [Manual](../manual_user/area_modules/Coaching.md)
+*German: Aufgaben* · [Manual](../manual_user/area_modules/Coaching/index.md)
 
 ### Coaching
 
 The area where coaches follow their learners across all courses, with progress, assessments, attendance and certificates in one place.
 
-*German: Coaching* · [Manual](../manual_user/area_modules/Coaching.md)
+*German: Coaching* · [Manual](../manual_user/area_modules/Coaching/index.md)
 
 ### Coach's notifications
 
 The list of notifications to a coaching person from their courses and groups, reached via the link Coaching activities on the entry page and as an entry of its own in the administration.
 
-*German: Betreuer:innen Benachrichtigungen* · [Manual](../manual_user/area_modules/Coaching.md)
+*German: Betreuer:innen Benachrichtigungen* · [Manual](../manual_user/area_modules/Coaching/index.md)
 
 ### Communication
 
 The section of the Coaching entry page that counts and links new requests per resource: the instant messaging notifications to the coaching person, with red dot and count.
 
-*German: Kommunikation* · [Manual](../manual_user/area_modules/Coaching.md)
+*German: Kommunikation* · [Manual](../manual_user/area_modules/Coaching/index.md)
 
 ### Courses (Coaching)
 
@@ -2086,7 +2086,7 @@ The area of the coaching site that lists all courses in which the person is coac
 
 The widget of the Coaching overview with the coached courses: figures Relevant, Favourites, Published, Coach access and Finished above a course list with progress and success status. Show all opens the Courses area.
 
-*German: Kurse - Als Betreuer:in* · [Manual](../manual_user/area_modules/Coaching.md)
+*German: Kurse - Als Betreuer:in* · [Manual](../manual_user/area_modules/Coaching/index.md)
 
 ### Credit points (Coaching)
 
@@ -2104,7 +2104,7 @@ The Coaching area with the Course Planner implementations in which the person co
 
 The widget of the Coaching overview with the events of the current week from today, with week navigation, status, reference, location and duration. It shows only events in which the person is entered as a lecturer, and no events from educational products. It is absent if the person is not a lecturer on any event and not a master coach; Show all opens Events / Absences.
 
-*German: Termine* · [Manual](../manual_user/area_modules/Coaching.md)
+*German: Termine* · [Manual](../manual_user/area_modules/Coaching/index.md)
 
 ### Events / Absences
 
@@ -2116,7 +2116,7 @@ The area of the coaching site for events and absences of the coached persons, wi
 
 The Excel file a report template has produced. It stays available for download for ten days, shows the remaining time and can be copied or deleted.
 
-*German: Generierter Report* · [Manual](../manual_user/area_modules/Coaching_Reports.md)
+*German: Generierter Report* · [Manual](../manual_user/area_modules/Coaching_Reports/index.md)
 
 ### Groups (Coaching)
 
@@ -2134,7 +2134,7 @@ The area of the coaching site for the correction workflow of tests. Owners of a 
 
 The widget area of the Coaching entry page below the buttons, with the widgets Courses - As coach and Events. Customise overview lets the person arrange, remove and restore the widgets; system administration sets the system default.
 
-*German: Übersicht* · [Manual](../manual_user/area_modules/Coaching.md)
+*German: Übersicht* · [Manual](../manual_user/area_modules/Coaching/index.md)
 
 ### Pending confirmations
 
@@ -2158,19 +2158,19 @@ The area of the coaching site that lists all participants a person coaches acros
 
 The area of the coaching site where authorised roles produce Excel files about the coached persons from report templates, for example about issued certificates, absences or open booking orders. It evaluates the operation, not single learners.
 
-*German: Reports* · [Manual](../manual_user/area_modules/Coaching_Reports.md)
+*German: Reports* · [Manual](../manual_user/area_modules/Coaching_Reports/index.md)
 
 ### Report templates
 
 A predefined query a report is produced from, with name, category, description and type. OpenOlat ships seven templates in the categories absences, booking orders and certificates; only those the role is authorised for are shown.
 
-*German: Reportvorlagen* · [Manual](../manual_user/area_modules/Coaching_Reports.md)
+*German: Reportvorlagen* · [Manual](../manual_user/area_modules/Coaching_Reports/index.md)
 
 ### Scope
 
 The switches above the lists People, Courses and Events / Absences with which a person picks one of their roles: As coach, As course owner, As master coach, As principal, As line manager, As education manager or As role of a user relation. The list then shows only whom they coach in that role.
 
-*German: Fokus* · [Manual](../manual_user/area_modules/Coaching.md)
+*German: Fokus* · [Manual](../manual_user/area_modules/Coaching/index.md)
 
 ### User relations
 
@@ -2216,19 +2216,19 @@ The right answer of a question, stored as feedback. The candidate sees it automa
 
 A question type like the matrix but with dragging instead of ticking. The candidate drags the terms into the matching categories.
 
-*German: Drag and Drop* · [Manual](../manual_user/learningresources/Test_question_types.md)
+*German: Drag and Drop* · [Manual](../manual_user/learningresources/Test_question_types/index.md)
 
 ### Drawing
 
 A question type in which the candidate works on a given background image with drawing tools. It has to be assessed manually.
 
-*German: Zeichnen* · [Manual](../manual_user/learningresources/Test_question_types.md)
+*German: Zeichnen* · [Manual](../manual_user/learningresources/Test_question_types/index.md)
 
 ### Essay
 
 A question type with a free text field. The candidate writes the answer themselves, which is why the question has to be assessed manually.
 
-*German: Freitext* · [Manual](../manual_user/learningresources/Test_question_types.md)
+*German: Freitext* · [Manual](../manual_user/learningresources/Test_question_types/index.md)
 
 ### Feedback
 
@@ -2240,43 +2240,43 @@ A text the candidate sees after answering. It can be stored separately for the r
 
 A question type like the gap text but for numbers only. A permitted tolerance can be set for every gap.
 
-*German: Lückentext numerisch* · [Manual](../manual_user/learningresources/Test_question_types.md)
+*German: Lückentext numerisch* · [Manual](../manual_user/learningresources/Test_question_types/index.md)
 
 ### Gap FIB text
 
 A question type with a running text that has gaps built into it. The candidate types the missing text in.
 
-*German: Lückentext* · [Manual](../manual_user/learningresources/Test_question_types.md)
+*German: Lückentext* · [Manual](../manual_user/learningresources/Test_question_types/index.md)
 
 ### Gap mixed
 
 A question type that combines text gaps, numerical gaps and dropdown gaps in one running text. It can hold a calculation and its justification in a single question, for example.
 
-*German: Lückentext gemischt* · [Manual](../manual_user/learningresources/Test_question_types.md)
+*German: Lückentext gemischt* · [Manual](../manual_user/learningresources/Test_question_types/index.md)
 
 ### Gap with dropdown
 
 A question type that combines the gap text with single choice. Instead of typing, the candidate picks the content of the gap from a dropdown.
 
-*German: Lückentext mit Dropdown* · [Manual](../manual_user/learningresources/Test_question_types.md)
+*German: Lückentext mit Dropdown* · [Manual](../manual_user/learningresources/Test_question_types/index.md)
 
 ### Hotspot
 
 A question type with an image that has areas defined on it. The candidate clicks the areas that apply, either one or several.
 
-*German: Hotspot* · [Manual](../manual_user/learningresources/Test_question_types.md)
+*German: Hotspot* · [Manual](../manual_user/learningresources/Test_question_types/index.md)
 
 ### Hottext
 
 A question type in which single terms in a running text can be marked. The candidate picks the terms that apply in the text.
 
-*German: Hottext* · [Manual](../manual_user/learningresources/Test_question_types.md)
+*German: Hottext* · [Manual](../manual_user/learningresources/Test_question_types/index.md)
 
 ### Kprim
 
 A question type with exactly four statements. The candidate decides for each statement whether it applies. Zero to four statements can be right, and the point scheme is fixed.
 
-*German: Kprim* · [Manual](../manual_user/learningresources/Test_question_types.md)
+*German: Kprim* · [Manual](../manual_user/learningresources/Test_question_types/index.md)
 
 ### List
 
@@ -2288,19 +2288,19 @@ A personal collection of questions in the question bank with which a person orde
 
 A question type with rows and columns. Per row the candidate ticks which column applies, either as single choice or as multiple choice.
 
-*German: Matrix* · [Manual](../manual_user/learningresources/Test_question_types.md)
+*German: Matrix* · [Manual](../manual_user/learningresources/Test_question_types/index.md)
 
 ### Multiple choice (Testing and question bank)
 
 A question type with at least two answer options, of which several can be chosen and several can be right.
 
-*German: Multiple Choice* · [Manual](../manual_user/learningresources/Test_question_types.md)
+*German: Multiple Choice* · [Manual](../manual_user/learningresources/Test_question_types/index.md)
 
 ### Order
 
 A question type in which the candidate drags texts or images into the right order.
 
-*German: Reihenfolge* · [Manual](../manual_user/learningresources/Test_question_types.md)
+*German: Reihenfolge* · [Manual](../manual_user/learningresources/Test_question_types/index.md)
 
 ### Pool
 
@@ -2318,25 +2318,25 @@ A single question in a test, in a questionnaire or in the question bank. It carr
 
 The area where questions are collected, tagged, released and reviewed independently of a single test. The same question can be used in several tests this way.
 
-*German: Fragenpool* · *Formerly: Fragepool* · [Manual](../manual_user/area_modules/Question_Bank.md)
+*German: Fragenpool* · *Formerly: Fragepool* · [Manual](../manual_user/area_modules/Question_Bank/index.md)
 
 ### Questionnaire (Testing and question bank)
 
 The course element that embeds a test learning resource (QTI 2.1) configured as a questionnaire. It collects opinions instead of knowledge and analyses the answers anonymously.
 
-*German: Fragebogen* · [Manual](../manual_user/learningresources/Course_Archiving.md)
+*German: Fragebogen* · [Manual](../manual_user/learningresources/Course_Archiving/index.md)
 
 ### Question type
 
 The kind of a question. The question type determines how the candidate answers, how the points are calculated and whether OpenOlat can assess automatically.
 
-*German: Fragetyp* · [Manual](../manual_user/learningresources/Test_question_types.md)
+*German: Fragetyp* · [Manual](../manual_user/learningresources/Test_question_types/index.md)
 
 ### Results
 
 The evaluation of a test attempt that the candidate sees after submitting or on the test start page. The setting "Overview results" decides how detailed: from the test summary down to question, answer and solution.
 
-*German: Resultate* · [Manual](../manual_user/learningresources/Course_Element_Test.md)
+*German: Resultate* · [Manual](../manual_user/learningresources/Course_Element_Test/index.md)
 
 ### Review process
 
@@ -2360,13 +2360,13 @@ The course element that embeds a test learning resource for self-checking. The r
 
 Sharing questions of the question bank with a group or a pool. It decides who sees a question and may take it into their own tests.
 
-*German: Freigaben* · [Manual](../manual_user/area_modules/Question_Bank.md)
+*German: Freigaben* · [Manual](../manual_user/area_modules/Question_Bank/index.md)
 
 ### Single choice (Testing and question bank)
 
 A question type with several answer options, of which exactly one can be chosen and exactly one is right.
 
-*German: Single Choice* · [Manual](../manual_user/learningresources/Test_question_types.md)
+*German: Single Choice* · [Manual](../manual_user/learningresources/Test_question_types/index.md)
 
 ### Supervisor chat
 
@@ -2378,13 +2378,13 @@ A chat during an exam. Candidates ask their questions in it, the supervisor answ
 
 The course element that embeds a test learning resource into the course. The result counts towards the course assessment.
 
-*German: Test* · [Manual](../manual_user/learningresources/Course_Element_Test.md)
+*German: Test* · [Manual](../manual_user/learningresources/Course_Element_Test/index.md)
 
 ### Test editor
 
 The working surface of the test learning resource. Test parts, sections and questions in the QTI 2.1 format are made here, and the settings of the test and of every question are here.
 
-*German: Testeditor* · [Manual](../manual_user/learningresources/Test_editor_QTI_2.1.md)
+*German: Testeditor* · [Manual](../manual_user/learningresources/Test_editor_QTI_2.1/index.md)
 
 ### Test part
 
@@ -2414,13 +2414,13 @@ The analysis of a test that has been taken: figures per question, discrimination
 
 A question type like Kprim but with any number of rows. Per statement the candidate chooses between unanswered, true and false.
 
-*German: True/false* · [Manual](../manual_user/learningresources/Test_question_types.md)
+*German: True/false* · [Manual](../manual_user/learningresources/Test_question_types/index.md)
 
 ### Upload file (Testing and question bank)
 
 A question type in which the candidate uploads one or more files as the answer. It has to be assessed manually.
 
-*German: Datei hochladen* · [Manual](../manual_user/learningresources/Test_question_types.md)
+*German: Datei hochladen* · [Manual](../manual_user/learningresources/Test_question_types/index.md)
 
 ## Assessment
 
@@ -2460,7 +2460,7 @@ The supervised look at one's own corrected exam. The person who took the exam se
 
 The management of assessment mode and assessment inspection. In the course it is the tool of the course administration with the two tabs assessment mode and assessment inspection. In the administration under e-Assessment it lists the assessment modes of all courses and holds the settings.
 
-*German: Prüfungsverwaltung* · [Manual](../manual_user/learningresources/Assessment_Management.md)
+*German: Prüfungsverwaltung* · [Manual](../manual_user/learningresources/Assessment_Management/index.md)
 
 ### Assessment mode
 
@@ -2472,7 +2472,7 @@ A window of time in which a course becomes an exam. During the assessment mode a
 
 The area of a course where coaches and owners see, assess, release and reset all results of the participants.
 
-*German: Bewertungswerkzeug* · [Manual](../manual_user/learningresources/Assessment_tool_overview.md)
+*German: Bewertungswerkzeug* · [Manual](../manual_user/learningresources/Assessment_tool_overview/index.md)
 
 ### Bulk assessment
 
@@ -2574,13 +2574,13 @@ A template with settings of the Safe Exam Browser that the administration create
 
 The lowest grade or performance class of a rating scale with which a performance counts as passed. OpenOlat derives it from the rating system and shows it for example as Passed with 4 (Grade). It is only visible when With levels/grading is switched on.
 
-*German: Erfolgskriterium* · *Formerly: Bestehensregel, Pass condition* · [Manual](../manual_user/learningresources/Course_Settings_Assessment.md)
+*German: Erfolgskriterium* · *Formerly: Bestehensregel, Pass condition* · [Manual](../manual_user/learningresources/Course_Settings_Assessment/index.md)
 
 ### Success status
 
 The result of an assessment with the values Passed, Not passed and Undefined. OpenOlat sets it through the cut value or through the success criterion of the rating scale, or coaches set it by hand. In the coaching lists and in the course list it appears graphically and as a number.
 
-*German: Erfolgsstatus* · [Manual](../manual_user/learningresources/Course_Settings_Assessment.md)
+*German: Erfolgsstatus* · [Manual](../manual_user/learningresources/Course_Settings_Assessment/index.md)
 
 ## Evidence
 
@@ -2720,19 +2720,19 @@ The overview of the upcoming data collections that generators are going to creat
 
 An input field in the form for a date, optionally with a time of day.
 
-*German: Datum / Zeit* · [Manual](../manual_user/learningresources/Form_Elements.md)
+*German: Datum / Zeit* · [Manual](../manual_user/learningresources/Form_Elements/index.md)
 
 ### Form (Quality management and forms)
 
 The generic learning resource for recorded entries, built in the content editor. It is used in six places with a different meaning each time: as an assessment rubric in the ePortfolio, in the assessment course element and in the task course element including the peer review; as a quality rubric in quality management and in the survey course element; as a form in the form course element. The meaning comes from the place that embeds it, not from the form.
 
-*German: Formular* · [Manual](../manual_user/learningresources/Form.md)
+*German: Formular* · [Manual](../manual_user/learningresources/Form/index.md)
 
 ### Form editor
 
 The working surface of the form learning resource. It builds the form with the content editor from form elements such as rubric, single choice and text block and sets the question rules. When the form is already in use, it allows only restricted changes.
 
-*German: Formulareditor* · [Manual](../manual_user/learningresources/Form_Editor.md)
+*German: Formulareditor* · [Manual](../manual_user/learningresources/Form_Editor/index.md)
 
 ### Heat map
 
@@ -2750,7 +2750,7 @@ The statistical values the analysis summarises the answers with.
 
 A question in the form with several answers of which more than one can be chosen.
 
-*German: Mehrfachauswahl* · [Manual](../manual_user/learningresources/Form_Elements.md)
+*German: Mehrfachauswahl* · [Manual](../manual_user/learningresources/Form_Elements/index.md)
 
 ### Previous survey
 
@@ -2786,7 +2786,7 @@ The evaluation of a single data collection: the answers and key figures of the f
 
 A block in the form that asks for or prefills details of the respondent, such as name or e-mail, optional, mandatory or entered automatically. It appears only once per form and removes anonymity.
 
-*German: Angaben zur befragten Person* · [Manual](../manual_user/learningresources/Form_Elements.md)
+*German: Angaben zur befragten Person* · [Manual](../manual_user/learningresources/Form_Elements/index.md)
 
 ### Rubric (Quality management and forms)
 
@@ -2798,7 +2798,7 @@ A block in the form that lets several statements be judged on the same scale. It
 
 A question in the form with several answers of which exactly one can be chosen.
 
-*German: Einzelauswahl* · [Manual](../manual_user/learningresources/Form_Elements.md)
+*German: Einzelauswahl* · [Manual](../manual_user/learningresources/Form_Elements/index.md)
 
 ### Suggestion for improvement
 
@@ -2810,13 +2810,13 @@ A suggestion for improvement that a person submits about a course or an offering
 
 A text in the form the respondent must agree to before they can submit the form.
 
-*German: Nutzungsbedingungen* · [Manual](../manual_user/learningresources/Form_Elements.md)
+*German: Nutzungsbedingungen* · [Manual](../manual_user/learningresources/Form_Elements/index.md)
 
 ### Text block
 
 An input field in the form for a freely worded answer, single-line or multi-line, optionally restricted to a number or a date.
 
-*German: Textblock* · [Manual](../manual_user/learningresources/Form_Elements.md)
+*German: Textblock* · [Manual](../manual_user/learningresources/Form_Elements/index.md)
 
 ### Trend details
 
@@ -2828,7 +2828,7 @@ The development of a value across several collections. It shows whether a measur
 
 A field in the form through which the respondent hands in a file. The author sets the permitted file types and the maximum size.
 
-*German: Datei hochladen* · [Manual](../manual_user/learningresources/Form_Elements.md)
+*German: Datei hochladen* · [Manual](../manual_user/learningresources/Form_Elements/index.md)
 
 ### White list
 
@@ -3226,25 +3226,25 @@ The proof that a person is who they claim to be. OpenOlat supports several metho
 
 The area where learning resources are created, edited, copied and managed. It is only accessible with the Author role or with an administrative role.
 
-*German: Autorenbereich* · [Manual](../manual_user/area_modules/Authoring.md)
+*German: Autorenbereich* · [Manual](../manual_user/area_modules/Authoring/index.md)
 
 ### Automatic user lifecycle
 
 The process with which OpenOlat automatically deactivates accounts that are no longer used and deletes them later. The trigger is the last login, not a date. Before each step OpenOlat can warn the person by e-mail.
 
-*German: Automatischer Kontolebenszyklus* · [Manual](../manual_admin/administration/Life_cycles_-_Administration.md)
+*German: Automatischer Kontolebenszyklus* · [Manual](../manual_admin/administration/Life_cycles_-_Administration/index.md)
 
 ### Cloud login
 
 The collective term for the sign-in methods in which a third-party provider handles the sign-in and OpenOlat only receives the confirmation. In the interface the area is called Cloud Login.
 
-*German: Cloud Login* · [Manual](../manual_admin/administration/Login.md)
+*German: Cloud Login* · [Manual](../manual_admin/administration/Login/index.md)
 
 ### Configuration
 
 The section of the personal menu below the User tools, with the profile, the settings and the password. The manual calls it Personal configuration.
 
-*German: Konfiguration* · [Manual](../manual_user/personal_menu/Personal_Configuration.md)
+*German: Konfiguration* · [Manual](../manual_user/personal_menu/Personal_Configuration/index.md)
 
 ### Confirmation code
 
@@ -3274,13 +3274,13 @@ A usage context of a user property, for example the profile, the registration or
 
 The Administration section with the basic functions of the platform: e-mail, files and folders, landing pages, REST API, WebDAV, calendar, notifications and more.
 
-*German: Core Konfiguration* · [Manual](../manual_admin/administration/Core_functions.md)
+*German: Core Konfiguration* · [Manual](../manual_admin/administration/Core_functions/index.md)
 
 ### Course Planner (Platform)
 
 The area for planning the educational offering: products, their elements, the implementations and the courses hanging off them. It used to be called Curriculum.
 
-*German: Course Planner* · *Formerly: Curriculumverwaltung* · [Manual](../manual_user/area_modules/Course_Planner.md)
+*German: Course Planner* · *Formerly: Curriculumverwaltung* · [Manual](../manual_user/area_modules/Course_Planner/index.md)
 
 ### Courses (Platform)
 
@@ -3334,7 +3334,7 @@ The help entry that opens a contact form to the support address of the installat
 
 A job that produces a ZIP file in the background and offers it for download for a limited time, 10 days by default. The assessment tool, the course archive, Coaching and the Course Planner use the same mechanism.
 
-*German: Export* · [Manual](../manual_user/learningresources/Course_Archiving.md)
+*German: Export* · [Manual](../manual_user/learningresources/Course_Archiving/index.md)
 
 ### Export history
 
@@ -3352,7 +3352,7 @@ A tab of the main navigation that opens an external web address, embedded as an 
 
 The connection to Facebook for signing in with the Facebook account through OAuth 2.0.
 
-*German: Facebook* · [Manual](../manual_admin/administration/Login.md)
+*German: Facebook* · [Manual](../manual_admin/administration/Login/index.md)
 
 ### File Hub
 
@@ -3376,13 +3376,13 @@ The search across the content of the whole platform, including the text of docum
 
 The connection to Google for signing in with the Google account through OAuth 2.0. The person signs in at Google, OpenOlat receives the confirmed identity.
 
-*German: Google* · [Manual](../manual_admin/administration/Login.md)
+*German: Google* · [Manual](../manual_admin/administration/Login/index.md)
 
 ### Grace period
 
 The number of days after a reactivation during which the life cycle does not inactivate an account or a group again. It gives the person time to sign in or to use the group again.
 
-*German: Karenzfrist* · [Manual](../manual_admin/administration/Life_cycles_-_Administration.md)
+*German: Karenzfrist* · [Manual](../manual_admin/administration/Life_cycles_-_Administration/index.md)
 
 ### Groups (Platform)
 
@@ -3418,7 +3418,7 @@ The legally required statement of who operates the platform. The text is set per
 
 The step of a life cycle that sets an account or a group to the status Inactive. An inactive account can no longer sign in, an inactive group is read-only. The data is kept, and a reactivation is possible.
 
-*German: Inaktivierung* · [Manual](../manual_admin/administration/Life_cycles_-_Administration.md)
+*German: Inaktivierung* · [Manual](../manual_admin/administration/Life_cycles_-_Administration/index.md)
 
 ### Info message
 
@@ -3478,13 +3478,13 @@ The area for a shared document collection of the whole system, with a release st
 
 The scheduled course of an object from its creation to the end of its use. OpenOlat knows four life cycles with their own triggers and steps: for accounts, groups, courses and implementations.
 
-*German: Lebenszyklus* · [Manual](../manual_admin/administration/Life_cycles_-_Administration.md)
+*German: Lebenszyklus* · [Manual](../manual_admin/administration/Life_cycles_-_Administration/index.md)
 
 ### LinkedIn
 
 The connection to LinkedIn for signing in with the LinkedIn account through OAuth 2.0.
 
-*German: LinkedIn* · [Manual](../manual_admin/administration/Login.md)
+*German: LinkedIn* · [Manual](../manual_admin/administration/Login/index.md)
 
 ### Local OpenOlat authentication
 
@@ -3496,7 +3496,7 @@ Signing in with a username and a password that OpenOlat manages itself. It is th
 
 The Administration section for sign-in and access: password and authentication, self-registration, guests and external people, security, cloud login, LDAP, Shibboleth and passkey.
 
-*German: Login* · [Manual](../manual_admin/administration/Login.md)
+*German: Login* · [Manual](../manual_admin/administration/Login/index.md)
 
 ### Maintenance message
 
@@ -3532,7 +3532,7 @@ An eight-digit confirmation code OpenOlat sends by e-mail after the username and
 
 The OpenID Connect standard. It extends OAuth 2.0 with the proof of identity and is the method Keycloak, Microsoft Entra ID and similar providers are connected through.
 
-*German: OpenID Connect* · [Manual](../manual_admin/administration/Login.md)
+*German: OpenID Connect* · [Manual](../manual_admin/administration/Login/index.md)
 
 ### OpenOlat Manual
 
@@ -3580,7 +3580,7 @@ The statement of which data the platform processes and for what purpose. It can 
 
 The page in the personal menu where a person maintains their own entries: name, e-mail, address, institution, portrait and the About me text. Its tab My visiting card sets which entries others see.
 
-*German: Profil* · [Manual](../manual_user/personal_menu/Profile.md)
+*German: Profil* · [Manual](../manual_user/personal_menu/Profile/index.md)
 
 ### Projects
 
@@ -3592,7 +3592,7 @@ The area for project work, with events, to-dos, decisions, notes, files and a wh
 
 The area where questions for tests are collected, tagged, released and reviewed. Questions from the question bank can be used in several tests.
 
-*German: Fragenpool* · *Formerly: Fragepool* · [Manual](../manual_user/area_modules/Question_Bank.md)
+*German: Fragenpool* · *Formerly: Fragepool* · [Manual](../manual_user/area_modules/Question_Bank/index.md)
 
 ### Quota
 
@@ -3634,7 +3634,7 @@ The Administration page under Login with the security settings: HTTP headers aga
 
 The bar with switchable areas at the top of a view. One area is active, the others are one click away. The labels are the names of the areas.
 
-*German: Segment* · [Manual](../manual_user/basic_concepts/Media_Center_Concept.md)
+*German: Segment* · [Manual](../manual_user/basic_concepts/Media_Center_Concept/index.md)
 
 ### Self-registration
 
@@ -3748,7 +3748,7 @@ The Administration page under System that shows the signed-in sessions and ends 
 
 The personal tools of a person, reachable everywhere: notes, subscriptions, settings and the like. Which of them are available is configured by the administration.
 
-*German: Persönliche Werkzeuge* · [Manual](../manual_user/personal_menu/Personal_Tools.md)
+*German: Persönliche Werkzeuge* · [Manual](../manual_user/personal_menu/Personal_Tools/index.md)
 
 ### Versioning
 
@@ -3766,7 +3766,7 @@ The overview of the video learning resources a person has access to.
 
 The publicly visible page of a person with the entries they have released themselves.
 
-*German: Visitenkarte* · [Manual](../manual_user/personal_menu/Profile.md)
+*German: Visitenkarte* · [Manual](../manual_user/personal_menu/Profile/index.md)
 
 ### WebDAV
 
@@ -3784,7 +3784,7 @@ A tile on a dashboard that shows one slice: implementations, offers, members, co
 
 The connection to X, formerly Twitter, for signing in with the X account through OAuth.
 
-*German: X (Twitter)* · *Formerly: Twitter* · [Manual](../manual_admin/administration/Login.md)
+*German: X (Twitter)* · *Formerly: Twitter* · [Manual](../manual_admin/administration/Login/index.md)
 
 ## Roles
 
@@ -3794,7 +3794,7 @@ Who uses the system.
 
 Organisation role. An administrative organisation role. It manages the events, attendances and absences of its own organisation and closes the events.
 
-*German: Absenzenverwalter:in* · *Formerly: Lektionenverwalter:in* · [Manual](../manual_user/basic_concepts/Roles.md)
+*German: Absenzenverwalter:in* · *Formerly: Lektionenverwalter:in* · [Manual](../manual_user/basic_concepts/Roles/index.md)
 
 ### Access roles
 
@@ -3812,7 +3812,7 @@ The assignment of a learning resource to one or more organisations. It decides w
 
 Organisation role. An organisation role that unites all administrative roles of one organisation. It is the superuser of that organisation. Its reach ends at its own organisation and its sub-organisations; it does not act system-wide and does not open the system configuration.
 
-*German: Administrator:in* · [Manual](../manual_user/basic_concepts/Roles.md)
+*German: Administrator:in* · [Manual](../manual_user/basic_concepts/Roles/index.md)
 
 ### Applicant
 
@@ -3824,7 +3824,7 @@ Selectus role. A person who applies for a call in Selectus.
 
 Organisation role. An organisation role. It allows learning resources to be created in the authoring area. Authors manage their own resources, not those of the organisation.
 
-*German: Autor:in* · [Manual](../manual_user/basic_concepts/Roles.md)
+*German: Autor:in* · [Manual](../manual_user/basic_concepts/Roles/index.md)
 
 ### Business analyst / Supplier
 
@@ -3866,19 +3866,19 @@ Course role. A person who grades a particular test submission by hand in the cor
 
 The roles granted in a course or in a group: owner, coach, participant. They apply in that one resource only.
 
-*German: Kurs- und Gruppenrollen* · [Manual](../manual_user/basic_concepts/Roles.md)
+*German: Kurs- und Gruppenrollen* · [Manual](../manual_user/basic_concepts/Roles/index.md)
 
 ### Course planner
 
 Organisation role. An administrative organisation role. It creates products, elements and implementations in the Course Planner, manages their members and assigns courses to them.
 
-*German: Kursplaner:in* · [Manual](../manual_user/area_modules/Course_Planner.md)
+*German: Kursplaner:in* · [Manual](../manual_user/area_modules/Course_Planner/index.md)
 
 ### Course Planner roles
 
 The roles that hang on a product or an element of the Course Planner and reach from there into the courses.
 
-*German: Course-Planner-Rollen* · [Manual](../manual_user/area_modules/Course_Planner.md)
+*German: Course-Planner-Rollen* · [Manual](../manual_user/area_modules/Course_Planner/index.md)
 
 ### Course rights
 
@@ -3890,13 +3890,13 @@ The nine right packages an owner grants in members management to coaches, partic
 
 Organisation role. An administrative organisation role for training responsibility. In coaching it sees the same overview as the line managers and additionally takes on administrative tasks such as checking booking orders and blocking accounts.
 
-*German: Ausbildungsverantwortliche:r* · [Manual](../manual_user/basic_concepts/Roles.md)
+*German: Ausbildungsverantwortliche:r* · [Manual](../manual_user/basic_concepts/Roles/index.md)
 
 ### Element owner
 
 Curriculum role. Manages a single element in the Course Planner, usually an implementation, with its members and courses. The reach ends at that element.
 
-*German: Elementbesitzer:in* · *Formerly: Curriculumelementbesitzer:in* · [Manual](../manual_user/area_modules/Course_Planner.md)
+*German: Elementbesitzer:in* · *Formerly: Curriculumelementbesitzer:in* · [Manual](../manual_user/area_modules/Course_Planner/index.md)
 
 ### Ex-Officio
 
@@ -3926,7 +3926,7 @@ Selectus role. A member of the faculty who is asked for feedback on an applicati
 
 System role. A system role. It manages the groups of the whole system. It is a system role and not an organisation role, because groups are not assigned to an organisation so far.
 
-*German: Gruppenverwalter:in* · [Manual](../manual_user/basic_concepts/Roles.md)
+*German: Gruppenverwalter:in* · [Manual](../manual_user/basic_concepts/Roles/index.md)
 
 ### Guest
 
@@ -3968,13 +3968,13 @@ A role in the project for the lead in substance. Leaders edit the project, creat
 
 Organisation role. An administrative organisation role. It manages the learning resources assigned to its organisation through the administrative access, without being an owner itself.
 
-*German: Lernressourcenverwalter:in* · [Manual](../manual_user/basic_concepts/Roles.md)
+*German: Lernressourcenverwalter:in* · [Manual](../manual_user/basic_concepts/Roles/index.md)
 
 ### Line manager
 
 Organisation role. An administrative organisation role for line responsibility. In coaching it sees the learning progress of the staff reporting to it across products, implementations and courses. It can receive a copy of their certificates if the administration switches that on.
 
-*German: Linienvorgesetzte:r* · [Manual](../manual_user/basic_concepts/Roles.md)
+*German: Linienvorgesetzte:r* · [Manual](../manual_user/basic_concepts/Roles/index.md)
 
 ### Master coach
 
@@ -3986,19 +3986,19 @@ A role in the Course Planner. Master coaches look after the participants of an i
 
 The roles that hang on an organisation. Their reach ends at that organisation and its sub-organisations. All of them except User are administrative and are inherited by sub-organisations.
 
-*German: Organisationsrollen* · [Manual](../manual_user/basic_concepts/Roles.md)
+*German: Organisationsrollen* · [Manual](../manual_user/basic_concepts/Roles/index.md)
 
 ### Owner
 
 Course role. A course role with full responsibility for a learning resource. Owners edit the content, configure the resource, publish it and grant the other course roles.
 
-*German: Besitzer:in* · *Formerly: Kursadministrator:in* · [Manual](../manual_user/basic_concepts/Roles.md)
+*German: Besitzer:in* · *Formerly: Kursadministrator:in* · [Manual](../manual_user/basic_concepts/Roles/index.md)
 
 ### Participant
 
 Course role. A course role. Participants work through the course and see their own results only.
 
-*German: Teilnehmer:in* · [Manual](../manual_user/basic_concepts/Roles.md)
+*German: Teilnehmer:in* · [Manual](../manual_user/basic_concepts/Roles/index.md)
 
 ### Portfolio roles
 
@@ -4010,19 +4010,19 @@ The roles the owner of a portfolio binder grants in the sharing tab. They apply 
 
 Organisation role. An organisation role with the same reach as Administrator, but read only. Principals see the objects of their organisation and do not change them.
 
-*German: Principal* · [Manual](../manual_user/basic_concepts/Roles.md)
+*German: Principal* · [Manual](../manual_user/basic_concepts/Roles/index.md)
 
 ### Product owner
 
 Curriculum role. Manages a whole product in the Course Planner with all elements and implementations below it.
 
-*German: Produktbesitzer:in* · *Formerly: Curriculumbesitzer:in* · [Manual](../manual_user/area_modules/Course_Planner.md)
+*German: Produktbesitzer:in* · *Formerly: Curriculumbesitzer:in* · [Manual](../manual_user/area_modules/Course_Planner/index.md)
 
 ### Project manager
 
 Organisation role. An administrative organisation role. It manages the projects of its own organisation, without being a member itself.
 
-*German: Projektverwalter:in* · [Manual](../manual_user/basic_concepts/Roles.md)
+*German: Projektverwalter:in* · [Manual](../manual_user/basic_concepts/Roles/index.md)
 
 ### Project office
 
@@ -4040,13 +4040,13 @@ The roles inside a project.
 
 Organisation role. An administrative organisation role. It plans the data collections of quality management, runs them and analyses the results.
 
-*German: Qualitätsverwalter:in* · [Manual](../manual_user/basic_concepts/Roles.md)
+*German: Qualitätsverwalter:in* · [Manual](../manual_user/basic_concepts/Roles/index.md)
 
 ### Question bank manager
 
 System role. A system role. It manages the question bank with the questions, the collections, the shares and the review process. It is a system role and not an organisation role, because the question bank is not assigned to an organisation so far.
 
-*German: Poolverwalter:in* · [Manual](../manual_user/basic_concepts/Roles.md)
+*German: Poolverwalter:in* · [Manual](../manual_user/basic_concepts/Roles/index.md)
 
 ### Referee
 
@@ -4058,7 +4058,7 @@ Selectus role. A person named by the applicant who writes a letter of reference.
 
 The 24 rights an administration can grant to a relation role or to an organisation role such as line manager. They act in the coaching tool on the assigned people: view, contact, manage accounts, book on behalf.
 
-*German: Rechte von Beziehungsrollen* · [Manual](../manual_user/basic_concepts/Roles.md)
+*German: Rechte von Beziehungsrollen* · [Manual](../manual_user/basic_concepts/Roles/index.md)
 
 ### Reviewer (Reviewer:in)
 
@@ -4076,7 +4076,7 @@ Portfolio role. A person the owner of a portfolio binder gives read and comment 
 
 Organisation role. An administrative organisation role. It grants and withdraws roles on the accounts of its own organisation.
 
-*German: Rollenverwalter:in* · [Manual](../manual_user/basic_concepts/Roles.md)
+*German: Rollenverwalter:in* · [Manual](../manual_user/basic_concepts/Roles/index.md)
 
 ### Secretary
 
@@ -4118,7 +4118,7 @@ A role in the project for oversight. It reads the state of the project but has n
 
 System role. A system role. It opens the Administration area and thereby the system configuration. It grants no rights on objects: without an additional organisation role a system administrator sees neither courses nor accounts.
 
-*German: Systemadministrator:in* · [Manual](../manual_user/basic_concepts/Roles.md)
+*German: Systemadministrator:in* · [Manual](../manual_user/basic_concepts/Roles/index.md)
 
 ### System roles
 
@@ -4142,7 +4142,7 @@ Organisation role. The base role of every account, also called the home base. It
 
 Organisation role. An administrative organisation role. It manages the accounts of its own organisation: create, edit, import, block and delete.
 
-*German: Benutzerverwalter:in* · [Manual](../manual_user/basic_concepts/Roles.md)
+*German: Benutzerverwalter:in* · [Manual](../manual_user/basic_concepts/Roles/index.md)
 
 ## Integrations and standards
 
@@ -4188,13 +4188,13 @@ The configured connection to an LTI tool or an LTI platform, with keys, addresse
 
 An embedded editor with which files in the folders of OpenOlat are opened and edited in the browser. Administration enables the editors one by one and can restrict their use to roles.
 
-*German: Dokumenteneditor* · [Manual](../manual_admin/administration/External_Tools_-_Administration.md)
+*German: Dokumenteneditor* · [Manual](../manual_admin/administration/External_Tools_-_Administration/index.md)
 
 ### draw.io
 
 The connection to the diagram editor draw.io. It provides the whiteboard in the Projects module and the diagram editor in the file areas.
 
-*German: draw.io* · [Manual](../manual_admin/administration/External_Tools_-_Administration.md)
+*German: draw.io* · [Manual](../manual_admin/administration/External_Tools_-_Administration/index.md)
 
 ### Edubase (Integrations and standards)
 
@@ -4230,7 +4230,7 @@ The connection to JupyterHub through LTI 1.3. Participants get their own Jupyter
 
 The Learning Tools Interoperability standard. It connects a learning platform with an external application: the signed-in person needs no second sign-in there, and the application can report points back. OpenOlat is the platform when it embeds a tool in the course, and the tool when it provides a course or a group to another platform.
 
-*German: LTI* · [Manual](../manual_admin/administration/LTI_Integrations.md)
+*German: LTI* · [Manual](../manual_admin/administration/LTI_Integrations/index.md)
 
 ### LTI 1.3 access configuration
 
@@ -4308,7 +4308,7 @@ The system that embeds an LTI content and passes the sign-in along, in LTI termi
 
 The Question and Test Interoperability standard, version 2.1. It describes questions, tests and results in a way that lets them be exchanged between systems. OpenOlat uses it for the test, the self-test, the questionnaire and the question pool.
 
-*German: QTI 2.1* · [Manual](../manual_user/learningresources/Test.md)
+*German: QTI 2.1* · [Manual](../manual_user/learningresources/Test/index.md)
 
 ### REST API
 
@@ -4356,7 +4356,7 @@ The connection to the web conferencing system vitero with booked team rooms.
 
 The connection to the YouTube programming interface through an API key. When a YouTube video is embedded it fetches the title, the description, the licence, the duration and the thumbnail.
 
-*German: YouTube API* · [Manual](../manual_admin/administration/External_Tools_-_Administration.md)
+*German: YouTube API* · [Manual](../manual_admin/administration/External_Tools_-_Administration/index.md)
 
 ### Zoom (Integrations and standards)
 
@@ -4384,7 +4384,7 @@ A single request from OpenOlat to an AI model, triggered by an AI feature. Every
 
 The correction of free text answers by the AI in the quiz of a page, as the answering person sees it. Without a stored choice OpenOlat asks at the start of the quiz whether the AI may correct the answers. The result is the AI feedback, not a grade.
 
-*German: KI-Korrektur* · [Manual](../manual_user/basic_concepts/Content_Editor.md)
+*German: KI-Korrektur* · [Manual](../manual_user/basic_concepts/Content_Editor/index.md)
 
 ### AI Feature
 
@@ -4396,7 +4396,7 @@ One place of use of AI in the product, for example the MC question generator. Ev
 
 The formative feedback learners fetch on their free text answer in the quiz of a page. It consists of the assessment, an overall assessment, the reliability and the sections "What went well", "What is missing", "Next step" and "Language". It awards no points. In the question editor the tab that holds the grading kit carries the same name.
 
-*German: KI-Feedback* · [Manual](../manual_user/basic_concepts/Content_Editor.md)
+*German: KI-Feedback* · [Manual](../manual_user/basic_concepts/Content_Editor/index.md)
 
 ### AI module
 
