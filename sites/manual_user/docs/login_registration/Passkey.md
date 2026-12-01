@@ -21,7 +21,7 @@
 
 System administrators switch Passkey on in OpenOlat and thereby define whether Passkey can or must be used.
 
-The users then create the passkey themselves on their devices, in OpenOlat under `Personal Menu > Password`. Administrators do not create passkeys, they can only delete them.
+The users then create the passkey themselves on their devices, in OpenOlat under `Personal menu > Password`. Administrators do not create passkeys, they can only delete them.
 
 Passkey can be configured role-based and is part of a three-level security concept in OpenOlat:
 
@@ -50,7 +50,7 @@ With level 2 you log in with a passkey only, and your account then has no passwo
 
 ## Request new Recovery Keys
 
-You create new recovery keys under `Personal Menu > Password` with the button "Create new recovery key".
+You create new recovery keys under `Personal menu > Password` with the button "Create new recovery key".
 
 !!! note "Note"
 
@@ -64,7 +64,7 @@ User managers and administrators can additionally send you a temporary recovery 
 Proceed as follows:
 
 1. Set up Passkey on the main device<br>
-System administrators can require passkeys for specific roles. Users can also increase the security level themselves if system administrators allow it.<br>`Personal Menu > Password`
+System administrators can require passkeys for specific roles. Users can also increase the security level themselves if system administrators allow it.<br>`Personal menu > Password`
 
 2. Save the recovery keys<br>(for single use only)
 
@@ -74,11 +74,11 @@ System administrators can require passkeys for specific roles. Users can also in
 
 5. Click "Use a recovery key" and log in with a recovery key. This is how you access OpenOlat from the other device.
 
-6. To avoid needing a recovery key every time, go back to `Personal Menu > Password` after logging in on the new device. The button "Create passkey" is available there again.
+6. To avoid needing a recovery key every time, go back to `Personal menu > Password` after logging in on the new device. The button "Create passkey" is available there again.
 
 7. Use the button to create a new passkey. Another private key is created for the current device.
 
-8. The various passkeys/devices are then listed under `Personal Menu > Password`.
+8. The various passkeys/devices are then listed under `Personal menu > Password`.
 
 
 ## Further information {: #further_information}

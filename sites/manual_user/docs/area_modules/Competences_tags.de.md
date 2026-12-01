@@ -10,7 +10,7 @@ In einem Portfolioeintrag stehen den Lernenden die aktivierten Taxonomien als Ko
 
 ![Eingabefeld Kompetenzen in einem Portfolioeintrag mit den gewählten Kompetenzen Biologie, Flora und Gemüse und der Vorschlagsliste aus der Taxonomie, die zu jeder Ebene den Pfad anzeigt](assets/eP%20Kompetenz%20DE.png){ class="shadow lightbox" title="Feld Kompetenzen in einem Portfolioeintrag" }
 
-Eine Übersicht über alle vergebenen Kompetenzen erhalten Lernende im persönlichen Menü unter `Persönliche Werkzeuge > Kompetenzen`.
+Eine Übersicht über alle vergebenen Kompetenzen erhalten Lernende unter `Persönliches Menü > Kompetenzen`.
 
 ![Seite Meine Kompetenzen mit der Tabelle aller Kompetenzen nach Taxonomie, Anzeigename und Ebenentyp, rechts das persönliche Menü mit markiertem Eintrag Kompetenzen](assets/Kompetenz_uebersicht_de.png){ class="shadow lightbox" title="Seite Meine Kompetenzen" }
 

@@ -42,7 +42,7 @@ To also allow users to generate a key themselves, activate the "Generation of AP
 `Administration > Core functions > REST API > "Configuration" tab`
 
 The users then generate their key themselves under:<br>
-`Personal Menu > Password`
+`Personal menu > Password`
 
 !!! info "Important"
 

@@ -139,7 +139,7 @@ Ein einzelnes Diskussionsthema sichern Sie als ZIP-Archiv. Es enthält die Beitr
 
 :octicons-device-camera-video-24: **Video-Einführung**: [Abonnements](<https://www.youtube.com/embed/h9gOqt7TR7Q>){:target="_blank"}
 
-Wer ein Forum abonniert, erfährt von neuen und geänderten Beiträgen, ohne das Forum selbst zu prüfen. Klicken Sie im Forum rechts oben auf das Glockensymbol und schalten Sie im Fenster "Abonnements" den Schalter "Abonnieren" ein. Die Benachrichtigungen erhalten Sie unter `Persönliche Werkzeuge > Abonnements` und, je nach Ihren persönlichen Einstellungen, per E-Mail, gleich wer den Beitrag verfasst oder geändert hat. Mehr dazu auf der Seite [Abonnements](../personal_menu/Subscriptions.de.md#activate_abo).
+Wer ein Forum abonniert, erfährt von neuen und geänderten Beiträgen, ohne das Forum selbst zu prüfen. Klicken Sie im Forum rechts oben auf das Glockensymbol und schalten Sie im Fenster "Abonnements" den Schalter "Abonnieren" ein. Die Benachrichtigungen erhalten Sie unter `Persönliches Menü > Abonnements` und, je nach Ihren persönlichen Einstellungen, per E-Mail, gleich wer den Beitrag verfasst oder geändert hat. Mehr dazu auf der Seite [Abonnements](../personal_menu/Subscriptions.de.md#activate_abo).
 
 !!! tip "Tipp"
 

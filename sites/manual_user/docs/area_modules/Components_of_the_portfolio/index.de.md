@@ -1,6 +1,6 @@
 # Bestandteile des Portfolios
 
-Jede OpenOlat Benutzer:in hat über das persönliche Menü rechts oben Zugriff auf den eigenen Portfoliobereich: `Persönliche Werkzeuge > Portfolio 2.0`. In der folgenden Grafik sehen Sie die Übersichtsseite des Portfolio 2.0.
+Jede OpenOlat Benutzer:in hat über das Menü rechts oben Zugriff auf den eigenen Portfoliobereich: `Persönliches Menü > Portfolio 2.0`. In der folgenden Grafik sehen Sie die Übersichtsseite des Portfolio 2.0.
 
 ![Links zu Mappen, Einträgen, Media Center und Papierkorb, dazu der Öffentliche Bereich mit den Freigaben und die zuletzt benutzten Elemente](../assets/Mein_Portfolio.jpg){ class="shadow lightbox" title="Startseite Mein Portfolio" }
 

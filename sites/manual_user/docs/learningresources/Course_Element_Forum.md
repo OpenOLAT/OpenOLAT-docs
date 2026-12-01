@@ -140,7 +140,7 @@ You save a single thread as a ZIP archive. It contains the posts as a Word file 
 
 :octicons-device-camera-video-24: **Video Introduction (German)**: [Subscriptions](<https://www.youtube.com/embed/h9gOqt7TR7Q>){:target="_blank"}
 
-Whoever subscribes to a forum learns about new and modified posts without checking the forum themselves. Click the bell icon in the upper right corner of the forum and switch on "Subscribe" in the "Subscriptions" window. You receive the notifications under `User tools > Subscriptions` and, depending on your personal settings, by e-mail, no matter who wrote or modified the post. More about this on the page [Subscriptions](../personal_menu/Subscriptions.md#activate_abo).
+Whoever subscribes to a forum learns about new and modified posts without checking the forum themselves. Click the bell icon in the upper right corner of the forum and switch on "Subscribe" in the "Subscriptions" window. You receive the notifications under `Personal menu > Subscriptions` and, depending on your personal settings, by e-mail, no matter who wrote or modified the post. More about this on the page [Subscriptions](../personal_menu/Subscriptions.md#activate_abo).
 
 !!! tip "Tip"
 

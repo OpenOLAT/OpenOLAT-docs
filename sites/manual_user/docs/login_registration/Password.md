@@ -8,7 +8,7 @@
 
 All users of OpenOlat can change their existing passwords at any time.
 To do this, go to the personal menu.<br>
-`Personal Menu > Section "Configuration" > Password`
+`Personal menu > Section "Configuration" > Password`
 
 !!! note "Personal Configuration: Password"
     Details on changing the password in the personal menu.<br>
@@ -31,7 +31,7 @@ Instead of steps 2 to 4, the wizard shows the step "Contact support" if your acc
 
 If you use a passkey for your account, the e-mail has the subject "Key for new OpenOlat password" and contains no validation code, but the note to use your recovery keys or to contact the support centre. Recovery keys are the replacement codes that OpenOlat showed you when you set up the passkey, see [Passkey](Passkey.md).
 
-If you have so far logged in with a passkey only and the login page now asks for a password, passkey is currently switched off in OpenOlat. You did not have a password so far, and the e-mail from the wizard contains no validation code. Contact [your organisation](Login_Page.md#contact_support): it creates new login credentials for you or sends you a link with which you set a password yourself. You change a password that you receive from your organisation after logging in under `Personal Menu > Password`.
+If you have so far logged in with a passkey only and the login page now asks for a password, passkey is currently switched off in OpenOlat. You did not have a password so far, and the e-mail from the wizard contains no validation code. Contact [your organisation](Login_Page.md#contact_support): it creates new login credentials for you or sends you a link with which you set a password yourself. You change a password that you receive from your organisation after logging in under `Personal menu > Password`.
 
 ## Password assignment by user managers
 

@@ -7,7 +7,9 @@ This page explains how a taxonomy is structured and where OpenOlat uses it: on c
 
 ## What is a taxonomy? {: #what_is_a_taxonomy}
 
-A taxonomy is an order of terms in several steps, similar to a table of contents. General terms are at the top, more specific ones below. Each term is placed under exactly one superordinate term, which creates a hierarchical tree. A taxonomy by discipline can look like this, for example:
+A taxonomy orders terms in several steps into a tree: general terms are at the top, more specific ones on each step below. The principle is familiar from biology, which orders living things this way. The lion belongs to the big cats, the big cats belong to the carnivores, the carnivores to the mammals. Under the big cats, the lion stands next to other species, for example the tiger. Each term therefore has at most one superordinate term, but several more specific terms can be placed below it.
+
+In OpenOlat, a taxonomy uses the same principle to order the disciplines, topics or competences of your organisation. A taxonomy by discipline can look like this, for example:
 
 - Languages
     - German
@@ -15,6 +17,8 @@ A taxonomy is an order of terms in several steps, similar to a table of contents
 - STEM
     - Mathematics
     - Biology
+
+STEM stands for science, technology, engineering and mathematics. The following sections of this page use this example.
 
 With these terms you classify learning resources, implementations, questions and media, and describe what people can do or teach. The taxonomy in OpenOlat only shares its name with Bloom's taxonomy of learning objectives: it orders terms in a tree and does not grade learning objectives.
 

@@ -7,7 +7,9 @@ Diese Seite erklärt, wie eine Taxonomie aufgebaut ist und wo OpenOlat sie verwe
 
 ## Was ist eine Taxonomie? {: #what_is_a_taxonomy}
 
-Eine Taxonomie ist eine Ordnung von Begriffen in mehreren Stufen, ähnlich einem Inhaltsverzeichnis. Oben stehen allgemeine Begriffe, darunter immer genauere. Jeder Begriff steht unter genau einem übergeordneten Begriff, so entsteht ein hierarchischer Baum. Eine Taxonomie nach Fächern kann zum Beispiel so aussehen:
+Eine Taxonomie ordnet Begriffe in mehreren Stufen zu einem Baum: Oben stehen allgemeine Begriffe, auf jeder Stufe darunter genauere. Bekannt ist das Prinzip aus der Biologie, die Lebewesen so ordnet. Der Löwe gehört zu den Grosskatzen, die Grosskatzen gehören zu den Raubtieren, die Raubtiere zu den Säugetieren. Unter den Grosskatzen steht neben dem Löwen zum Beispiel auch der Tiger. So hat jeder Begriff höchstens einen übergeordneten Begriff, unter ihm können aber mehrere genauere stehen.
+
+In OpenOlat ordnet eine Taxonomie nach demselben Prinzip die Fächer, Themen oder Kompetenzen Ihrer Organisation. Eine Taxonomie nach Fächern kann zum Beispiel so aussehen:
 
 - Sprachen
     - Deutsch
@@ -15,6 +17,8 @@ Eine Taxonomie ist eine Ordnung von Begriffen in mehreren Stufen, ähnlich einem
 - MINT
     - Mathematik
     - Biologie
+
+MINT steht für Mathematik, Informatik, Naturwissenschaften und Technik. Die weiteren Abschnitte dieser Seite verwenden dieses Beispiel.
 
 Mit diesen Begriffen ordnen Sie Lernressourcen, Durchführungen, Fragen und Medien ein und beschreiben, was Personen können oder unterrichten. Mit der Lernzieltaxonomie nach Bloom teilt die Taxonomie in OpenOlat nur den Namen: sie ordnet Begriffe in einem Baum und stuft keine Lernziele ein.
 

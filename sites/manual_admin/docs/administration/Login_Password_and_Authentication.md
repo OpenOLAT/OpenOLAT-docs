@@ -53,13 +53,13 @@ Switching on activates the option for level 2 and 3. Only then does the section 
     This is how all account holders keep their access:
 
     1. In the table under [Role](#role), set the roles concerned to "Level 1 - Password".
-    2. Leave the option "Users can increase the security level themselves" switched on, see [Increase security level independently](#increase_security_level_independently). Only then does OpenOlat show the button "Change security level" under `Personal Menu > Password`.
+    2. Leave the option "Users can increase the security level themselves" switched on, see [Increase security level independently](#increase_security_level_independently). Only then does OpenOlat show the button "Change security level" under `Personal menu > Password`.
     3. Ask the persons with level 2 to switch to "Level 1 - Password" there. OpenOlat asks for a new password and then removes their passkeys.
     4. Switch passkey off. If the dialog still names accounts, clear them up first.
 
     If a person with level 2 gets in touch after switching off, administrators or user managers help them in the user management in the "Password" tab in one of three ways, see [Manage user settings](../usermanagement/Configure_User.md#password):
 
-    * **Create login credentials:** With "Create login credentials" you set a password. Pass it on to the person in a secure way. They change it after logging in under `Personal Menu > Password`.
+    * **Create login credentials:** With "Create login credentials" you set a password. Pass it on to the person in a secure way. They change it after logging in under `Personal menu > Password`.
     * **Delete passkeys:** In the "Passkeys" section, delete all passkeys of the person. Then send them a link with "Send invitation link to set login credentials", with which they set their password themselves.
     * **Switch passkey on temporarily:** The person logs in with their passkey or a recovery key and switches to "Level 1 - Password". You send them a recovery key with "Send recovery key". Then switch passkey off again.
 

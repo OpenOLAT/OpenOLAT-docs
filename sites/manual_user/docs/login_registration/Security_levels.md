@@ -27,11 +27,11 @@ With the button "Set all roles at level…" one level is applied to all roles at
 With the option "Increase security level independently", system administrators can allow users to set their security level themselves.
 
 The change is made with the button "Change security level" under:<br>
-`Personal Menu > Password`
+`Personal menu > Password`
 
 ![Highlighted the button "Change security level" next to the current level and the levels the account can switch to](assets/security_levels_user_settings_v2_en.png){ class="shadow lightbox" title="Password page in the personal menu · 2026.10.31" }
 
-If a passkey is required for upgrading, users can generate the passkey themselves, also under `Personal Menu > Password`.
+If a passkey is required for upgrading, users can generate the passkey themselves, also under `Personal menu > Password`.
 
 If users are allowed to change their security level themselves, upgrading and downgrading are possible in principle. Whether a downgrade is possible, however, depends on the default set by the system administrators.
 
