@@ -32,7 +32,7 @@ You only see the "Catalog" tab if catalog version 1 is switched on in your insta
 
 ### Quota {: #tab_quota}
 
-Audio and video episodes quickly use a lot of storage space. Here you define how much storage space the podcast learning resource may use at most: "Quota (KB)" limits the whole learning resource, "Upload limit (KB)" a single uploaded file. Without a value of its own, the system-wide default value for blogs and podcasts applies, see [Files and Folders](../../manual_admin/administration/Files_and_Folders.md#files_and_folders_quotas).
+Audio and video episodes quickly use a lot of storage space. Here you define how much storage space the podcast learning resource may use at most: "Quota (KB)" limits the whole learning resource, "Upload limit (KB)" a single uploaded file. Without a value of its own, the system-wide default value for blogs and podcasts applies, see [Files and folders](../../manual_admin/administration/Files_and_Folders.md#files_and_folders_quotas).
 
 Only administrators, system administrators, learning resource managers, user managers and roles managers see the tab "Quota".
 
@@ -53,7 +53,7 @@ For standalone use, you also define in the section "Access" which access partici
 [Course Settings - Tab Info >](Course_Settings_Info.md)<br>
 [Course settings - Tab Share >](Course_Settings_Share/index.md)<br>
 [Course Settings - Tab Catalog >](Course_Settings_Catalog.md)<br>
-[Files and Folders >](../../manual_admin/administration/Files_and_Folders.md)<br>
+[Files and folders >](../../manual_admin/administration/Files_and_Folders.md)<br>
 [Course Settings - Tab Options >](Course_Settings_Options.md)
 
 **Further**<br>

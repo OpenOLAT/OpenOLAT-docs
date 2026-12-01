@@ -48,7 +48,7 @@ The pages on the course settings apply to all learning resources. Some fields th
 
 Images, videos and PDF files make a CP learning content grow quickly. In the "Quota" tab, you define how much storage space it may occupy at most: "Quota (KB)" limits the whole learning content, "Upload limit (KB)" a single uploaded file.
 
-Below the fields, the tab lists the system-wide "Default quotas" and highlights the row "Learning resources". This default value applies as long as the CP learning content has no quota of its own. With "Reset to default quota", the default value applies again. System administrators define the default values, see [Files and Folders](../../../manual_admin/administration/Files_and_Folders.md#files_and_folders_quotas).
+Below the fields, the tab lists the system-wide "Default quotas" and highlights the row "Learning resources". This default value applies as long as the CP learning content has no quota of its own. With "Reset to default quota", the default value applies again. System administrators define the default values, see [Files and folders](../../../manual_admin/administration/Files_and_Folders.md#files_and_folders_quotas).
 
 Only administrators, system administrators, learning resource managers, user managers and role managers see the "Quota" tab.
 
@@ -75,7 +75,7 @@ The tab shows the same fields as the "Display content" tab in the course element
 [Course Settings - Tab Share >](../Course_Settings_Share/index.md)<br>
 [Course Settings - Tab Catalog >](../Course_Settings_Catalog.md)<br>
 [Course Settings - Tab Options >](../Course_Settings_Options.md)<br>
-[Files and Folders >](../../../manual_admin/administration/Files_and_Folders.md)<br>
+[Files and folders >](../../../manual_admin/administration/Files_and_Folders.md)<br>
 [Course Element "HTML page" >](../Course_Element_HTML_Page.md)
 
 **Further reading**<br>

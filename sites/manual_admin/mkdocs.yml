@@ -15,8 +15,8 @@ nav:
       - "administration/Core_functions/index.md"
       - REST API: "administration/REST_API.md"
       - Landing pages: "administration/Landing_pages.md"
-      - E-Mail Settings: "administration/E-Mail_Settings.md"
-      - Files and Folders: "administration/Files_and_Folders.md"
+      - E-mail: "administration/E-Mail_Settings.md"
+      - Files and folders: "administration/Files_and_Folders.md"
       - WebDAV: "administration/WebDAV.md"
       - Licenses: "administration/Licenses.md"
     - Login:

@@ -332,7 +332,7 @@ The tab shows a table with two rows, "Personal files" and "Media Center". Each r
 
 The "Edit quota" action at the end of a row opens the dialog of the same name with the fields "Path", "Quota (KB)" and "Upload limit (KB)". Below them, the dialog lists the default values under "Default quotas" and highlights the row that applies to this person. A quota set here only applies to this person and overrides the default value. If you open the dialog from the "Media Center" row of the tab, the "Path" field contains the path of the Media Center. The new quota then only enlarges the Media Center, the personal files keep their value. With "Reset to default quota", the default value applies again.
 
-Which default value applies depends on the role. Authors, learning resource managers and administrators receive the value for power users, all others the value for normal users. The same value applies to both the personal files and the Media Center. There is no separate default value for the Media Center only. The values and their meaning are described in [Files and Folders](../administration/Files_and_Folders.md#files_and_folders_quotas).
+Which default value applies depends on the role. Authors, learning resource managers and administrators receive the value for power users, all others the value for normal users. The same value applies to both the personal files and the Media Center. There is no separate default value for the Media Center only. The values and their meaning are described in [Files and folders](../administration/Files_and_Folders.md#files_and_folders_quotas).
 
 [To the top of the page ^](#user_configuration)
 
@@ -412,7 +412,7 @@ OpenOlat only shows the tab when the [correction workflow](../administration/e-A
 [Core functions: Overview >](../administration/Core_functions/index.md)<br>
 [Modules: Overview >](../administration/Modules/index.md)<br>
 [User management >](index.md)<br>
-[Files and Folders >](../administration/Files_and_Folders.md)<br>
+[Files and folders >](../administration/Files_and_Folders.md)<br>
 [Taxonomy >](../../manual_user/basic_concepts/Taxonomy_Concept.md)<br>
 [Module Course Planner >](../administration/Modules_Course_Planner.md)<br>
 [Coaching - Educational products >](../../manual_user/area_modules/Coaching_Educational_Products.md)<br>

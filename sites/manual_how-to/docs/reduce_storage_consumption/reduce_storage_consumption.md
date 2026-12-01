@@ -226,7 +226,7 @@ Detailed information on the life cycles can be found at<br>
 **Mentioned on this page**<br>
 [Manage user settings >](../../manual_admin/usermanagement/Configure_User.md)<br>
 [Storage folder >](../../manual_user/learningresources/Storage_folder.md)<br>
-[Files and Folders >](../../manual_admin/administration/Files_and_Folders.md)<br>
+[Files and folders >](../../manual_admin/administration/Files_and_Folders.md)<br>
 [Delete (a course or learning resource) >](../../manual_user/learningresources/Course_Delete.md)<br>
 [How do I manage life cycles of groups, courses or user accounts? >](../lifecycle/lifecycle.md)
 

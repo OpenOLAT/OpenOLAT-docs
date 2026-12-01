@@ -199,7 +199,7 @@ Administrators define both default values, "Normal users" and "Power user (autho
 
 In the list of this tab, the two default values are called "::DEFAULT::USERS" and "::DEFAULT::POWERUSERS".
 
-The same values also apply to the personal files. There is no separate default value for the Media Center only, see [Files and Folders](../../../manual_admin/administration/Files_and_Folders.md#files_and_folders_quotas).
+The same values also apply to the personal files. There is no separate default value for the Media Center only, see [Files and folders](../../../manual_admin/administration/Files_and_Folders.md#files_and_folders_quotas).
 
 If a single person needs more space, administrators, roles managers or user managers ([Roles and Rights](../Roles/index.md)) set a quota of its own for this person under `User management > "Name of the person" > Quota`, see [Manage user settings](../../../manual_admin/usermanagement/Configure_User.md#quota). Therefore, if you have any questions about storage requirements, please contact your administrators, roles managers or user managers.
 
@@ -291,7 +291,7 @@ You cannot add media items in the media management, the "Add media file" button 
 [Roles and Rights: Which roles are available? >](../Roles/index.md)<br>
 [Course settings - Tab Share >](../../learningresources/Course_Settings_Share/index.md)<br>
 [Delete user >](../../../manual_admin/usermanagement/Delete_User.md)<br>
-[Files and Folders >](../../../manual_admin/administration/Files_and_Folders.md)<br>
+[Files and folders >](../../../manual_admin/administration/Files_and_Folders.md)<br>
 [Manage user settings >](../../../manual_admin/usermanagement/Configure_User.md)<br>
 [User tools: Portfolio 2.0 >](../../personal_menu/Portfolio/index.md)
 

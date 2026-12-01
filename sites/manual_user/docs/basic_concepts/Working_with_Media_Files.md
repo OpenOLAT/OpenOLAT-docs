@@ -5,7 +5,7 @@ You usually upload images, videos, documents and other media files in OpenOlat w
 
 ## Folder {: #folders}
 
-In courses and groups, you store files in folders, for example in the storage folder of a course or in the group folder. You exchange a file in a folder as a whole: if you upload a file with the same name again, OpenOlat offers to replace the existing file or to keep both files. If your administration has switched on versioning, the choice is called "Overwrite", and the previous file is kept as an older version, see [Files and Folders](../../../manual_admin/administration/Files_and_Folders.md#files_and_folders_configuration_versions).
+In courses and groups, you store files in folders, for example in the storage folder of a course or in the group folder. You exchange a file in a folder as a whole: if you upload a file with the same name again, OpenOlat offers to replace the existing file or to keep both files. If your administration has switched on versioning, the choice is called "Overwrite", and the previous file is kept as an older version, see [Files and folders](../../../manual_admin/administration/Files_and_Folders.md#files_and_folders_configuration_versions).
 
 **Examples:**
 
@@ -41,7 +41,7 @@ Learning resources such as blog, wiki, test or form store their media files in t
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Files and Folders >](../../../manual_admin/administration/Files_and_Folders.md)<br>
+[Files and folders >](../../../manual_admin/administration/Files_and_Folders.md)<br>
 [Folder concept >](Folder_Concept.md)<br>
 [Content Editor >](Content_Editor/index.md)<br>
 [Media Center Concept >](Media_Center_Concept/index.md)<br>

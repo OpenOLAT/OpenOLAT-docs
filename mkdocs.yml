@@ -294,7 +294,6 @@ plugins:
           e-Assessment Administration : e-Assessment Administration
           E-Mail : E-Mail
           E-mail : E-Mail
-          E-Mail Settings : E-Mail Einstellungen
           eAssessment Levels/Grading : eAssessment Einstufung/Noten
           Element : Element
           Element owner : Elementbesitzer:in
@@ -330,7 +329,7 @@ plugins:
           File and Data Collections: Datei- und Objektsammlungen
           File dialog: Dateidiskussion
           File Hub: File Hub
-          Files and Folders : Dateien und Ordner
+          Files and folders : Dateien und Ordner
           Finding courses : Kurse finden
           Finish : Beenden
           Folder: Ordner

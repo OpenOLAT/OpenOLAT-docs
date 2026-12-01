@@ -1,4 +1,4 @@
-# Files and Folders {: #files_and_folders}
+# Files and folders {: #files_and_folders}
 
 ![Selected entry Files and folders in the Core functions menu of the system administration, between E-mail and WebDAV](assets/core_config_files_and_folders_v2_en.png){ class="aside-right lightbox" }
 

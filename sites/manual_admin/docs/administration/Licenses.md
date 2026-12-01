@@ -88,7 +88,7 @@ specified licensor.
 [Creative Commons in the Wikipedia >](http://en.wikipedia.org/wiki/Creative_Commons)<br>
 [www.creativecommons.org >](http://www.creativecommons.org/)<br>
 [Module Media Center >](Modules_Media_Center.md)<br>
-[Files and Folders >](Files_and_Folders.md)<br>
+[Files and folders >](Files_and_Folders.md)<br>
 [Module OAI-PMH >](Modules_OAI.md)<br>
 [Course Settings - Tab Metadata >](../../manual_user/learningresources/Course_Settings_Metadata.md)
 

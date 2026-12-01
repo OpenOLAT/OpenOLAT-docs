@@ -10,7 +10,7 @@ System administrators configure the Media Center in the System Administration un
 This module does not define the quota (storage space) of the Media Center itself. You set the quota in the System Administration under:<br>
 `Administration > Core functions > Files and folders > Tab "Quotas"`
 
-See also [Files and Folders](Files_and_Folders.md#files_and_folders_quotas).<br>
+See also [Files and folders](Files_and_Folders.md#files_and_folders_quotas).<br>
 [To the top of the page ^](#module_media_center)
 
 ---
@@ -59,7 +59,7 @@ For "With user", "With group" and "With course" you choose "All" or "Specific ro
 
 ## Further information {: #further_information}
 
-[Files and Folders >](Files_and_Folders.md)<br>
+[Files and folders >](Files_and_Folders.md)<br>
 [Licenses >](Licenses.md)<br>
 [Module Taxonomy >](Modules_Taxonomy.md)<br>
 [Taxonomy >](../../manual_user/basic_concepts/Taxonomy_Concept.md)<br>
