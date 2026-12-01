@@ -266,7 +266,7 @@ Eine Mappe entsteht auf diese Arten:
 - basierend auf einer **Portfoliovorlage**,
 - für eine Portfolioaufgabe aus einem Kurs,
 - aus bestehenden Einträgen,
-- oder durch das **Abholen einer Portfolioaufgabe** direkt im Kurs. Aus einem Kurs abgeholte Mappen tragen einen roten Randstreifen und den Namen des Kurses.
+- oder durch das Abholen einer Portfolioaufgabe direkt im Kurs (siehe [Weg 1](#create_with_template)). Aus einem Kurs abgeholte Mappen tragen auf ihrer Kachel unter "Meine Mappen" einen roten Randstreifen und den Namen des Kurses.
 
 So erreichen Sie die Buttons zum Erstellen:
 
@@ -276,9 +276,18 @@ So erreichen Sie die Buttons zum Erstellen:
 
 ![Icon Zu meinen Mappen markiert, daneben Zeige meine Einträge, Media Center öffnen und Papierkorb öffnen](assets/portfolio_creating_a_binder1_v1_de.png){ class="shadow lightbox" title="Startseite Mein Portfolio" }
 
-- Hier finden Sie den Button **Neue Mappe erstellen** zweimal: oben rechts und im Kasten "Neue Mappe erstellen".
+- Hier finden Sie den Button "Neue Mappe erstellen" zweimal: oben rechts und im Kasten "Neue Mappe erstellen". Der Button oben rechts erstellt direkt eine leere Mappe. Im Kasten wählen Sie im Ausklappmenü die Art der neuen Mappe; welche Arten dort stehen, legt die System-Administration fest.
 
 ![Neue Mappe erstellen oben rechts und als Ausklappmenü im Kasten markiert, daneben eine bestehende Mappe](assets/portfolio_creating_a_binder2_v1_de.png){ class="shadow lightbox" title="Seite Meine Mappen" }
+
+Öffnen Sie eine Mappe mit "Öffnen" auf ihrer Kachel, steht über den Tabs der Mappe ("Überblick", "Einträge" usw.) ihre Toolbar:
+
+- Mit "Neuen Bereich erstellen" legen Sie einen Bereich an, ein Kapitel der Mappe.
+- Mit "Neuen Eintrag erstellen" schreiben Sie einen neuen Eintrag, mit "Eintrag importieren" übernehmen Sie Einträge, die Sie schon geschrieben haben.
+- Mit "Metadaten bearbeiten" ändern Sie Titel, Zusammenfassung, Titelbild und Kategorien der Mappe. Mit "Mappe exportieren" laden Sie die Mappe als Datei herunter oder zeigen sie auf einer einzigen Seite an, mit "Mappe löschen" legen Sie sie in den Papierkorb.
+
+In einer Mappe aus einer Portfoliovorlage, also auch in einer im Kurs abgeholten Mappe, erscheinen nur die Aktionen, die die Vorlage zulässt. Welche Einstellungen das sind, steht unter [Erstellen einer Vorlage](#creating_a_template), Schritt 3.<br>
+[Die Toolbar einer Mappe >](../../manual_user/area_modules/My_portfolio_binders.de.md#binder_toolbar)
 
 [Zum Seitenanfang ^](#portfolio)
 
@@ -306,7 +315,7 @@ Einträge lassen sich mit **Kategorien** (frei gewählten Schlagworten zum Filte
 
 ### Kommentieren eines Eintrags
 
-Ob die Möglichkeit zum Kommentieren und Bewerten eines Portfolios besteht, bestimmt die Person, der die Portfoliomappe oder der Eintrag gehört. Nur wenn die Mappe oder der Eintrag freigegeben wurde, können andere Personen, auch Betreuer:innen, darauf zugreifen.
+Ob die Möglichkeit zum Kommentieren und Bewerten eines Portfolios besteht, bestimmt die Person, der die Mappe oder der Eintrag gehört, mit der Freigabe. Nur wenn die Mappe oder der Eintrag freigegeben wurde, können andere Personen, auch Betreuer:innen, darauf zugreifen. Wie die Freigabe funktioniert, steht unter [Wie und wo können andere Personen die Portfolio-Inhalte einsehen?](#others)
 
 Eine ausführliche Beschreibung zum Kommentieren und Bewerten finden Sie hier:<br>
 [Portfolioaufgabe kommentieren und bewerten >](../../manual_user/learningresources/Portfolio_assignment_Grading.de.md)

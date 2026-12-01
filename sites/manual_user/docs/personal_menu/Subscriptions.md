@@ -7,9 +7,9 @@
 :octicons-device-camera-video-24: **Video introduction (German)**: [Subscriptions](<https://www.youtube.com/embed/h9gOqt7TR7Q>){:target="_blank"}
 
 
-Subscribe to certain elements in courses and groups to be informed quickly about changes.
+Subscribe to elements in courses, groups, projects and binders to find out quickly what has changed there.
 
-The following objects can be subscribed to:
+The following elements can be subscribed to:
 
   * Forum
   * Folder
@@ -17,7 +17,7 @@ The following objects can be subscribed to:
   * Calendar
   * Task
   * File dialog
-  * Portfolio binders
+  * Binders (Portfolio 2.0)
   * Notifications
   * Participant folder
   * Blog
@@ -35,7 +35,7 @@ If you switch on "Subscribe" in this pop-up window, you automatically receive al
 
 ![The framed bell icon opens the toggle Subscribe, the tabs Last 7 days, Last 4 weeks and Last 6 months, and the latest messages](assets/pers_menu_subscriptions_activate_v1_en.png){ class="shadow lightbox" title="Pop-up Subscriptions in the course element Forum · 2026.10.02" }
 
-For a **binder**, the bell icon is not in a course element but in the binder itself: open the binder, switch to the "History" tab and click the bell icon at the top right next to the heading. In the pop-up window, switch on "Subscribe". For more information, see [My binders](../area_modules/My_portfolio_binders.md).
+For a binder, whether your own or one shared with you, the bell icon is not in a course element but in the binder itself: open the binder, switch to the "History" tab and click the bell icon at the top right next to the heading. In the pop-up window, switch on "Subscribe". For more information, see [My binders](../area_modules/My_portfolio_binders.md).
 
 [To the top of the page ^](#subscriptions)
 

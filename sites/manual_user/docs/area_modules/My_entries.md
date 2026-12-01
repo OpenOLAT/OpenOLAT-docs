@@ -1,6 +1,6 @@
 # My entries {: #my_entries}
 
-Under "My entries" you have an overview of all your portfolio entries, usually in chronological order, and you can see from the status (e.g. draft or published) how far an entry has progressed. You open the area in the personal menu:<br>
+Under "My entries" you have an overview of all your entries, usually in chronological order, and you can see from the status (e.g. draft or published) how far an entry has progressed. You open the area in the personal menu:<br>
 `Personal menu > Portfolio 2.0 > Show my entries`
 
 ![List My entries with search field, sorting, switch between tile and table view, status badge per entry and the timeline on the right](assets/my_entries_19.png){ class="shadow lightbox" title="My entries in the portfolio" }
@@ -9,17 +9,21 @@ In the "My entries" area, it does not matter in which binder an entry is located
 
 !!! tip "Tip"
 
-    "My entries" can be displayed in two different ways. The table view offers the possibility to display further details of the entries, e.g. whether an entry was referenced or whether comments are available.
+    "My entries" shows the entries as tiles or as a table; you switch via the two icons on the right above the list. The table view shows further details of the entries, for example whether an entry shares its content with other entries ([Multiple use of entries](Multiple_use_of_entries.md)) or whether comments are available.
 
 ## Create new entries
 
-You create new entries via the link "Create new entry" at the top right or via the button of the same name in the box "Create a new portfolio entry" above the list. Optionally, it is possible to upload a cover image for the new entry, add a keyword under Category and, if the taxonomy is activated, assign the entry to a competence area. The new entry can either be assigned to an existing binder and an existing section there or initially created independently of binders (so-called floating entry). You then access the [Portfolio Editor](../area_modules/The_portfolio_editor_17_1.md) and can add content to the entry and also create a link to elements of the [Media Center](../personal_menu/Media_Center.md). However, no complete portfolio entries are stored in the Media Center.
+You record a thought, a reflection or a work result as an entry, even before you know which binder it belongs to. You create new entries via the link "Create new entry" at the top right or via the button of the same name in the box "Create a new portfolio entry" above the list.
 
-You can also access the Portfolio Editor by clicking on an existing entry.
+Besides "Title" and "Summary", the form offers further details: a teaser image in the field "Teaser Image (jpg, png, gif)", keywords in the field "Categories" and, if your administrator has switched on [taxonomy linking](../../manual_admin/administration/eAssessment_ePortfolio.md#taxonomy_linking) and linked a taxonomy, [competences](Competences_tags.md) in the field "Competences". In the fields "Binder" and "Section" you assign the entry to an existing binder and one of its sections. If you select the option "Floating entry" under "Binder", the entry is first created without a binder; you can import it into a binder later.
+
+After creating it, OpenOlat opens the entry in the [Portfolio Editor](../area_modules/The_portfolio_editor_17_1.md). There you add content to it and also link it to elements of the [Media Center](../personal_menu/Media_Center.md). The entry as a whole is not stored in the Media Center.
+
+You open an existing entry via its title or via "Read the whole page". If it is in the status "Draft" or "In revision", OpenOlat opens it directly in the Portfolio Editor. OpenOlat first shows a published entry for reading; with the toggle "Edit mode" you switch to the editor as long as the entry is not closed.
 
 !!! info "Important"
 
-    Entries can also refer to forms and originate from a collected binder. In this case, the Portfolio Editor is not available.
+    An entry that answers a task of the type form from a collected binder does not open in the Portfolio Editor. There you fill out the form itself.
 
 ## Timeline [:octicons-tag-16:{ title="from Release 11.0 (OO-2301)" }](https://track.frentix.com/issue/OO-2301)
 
@@ -29,9 +33,10 @@ The timeline shows the last twelve months, with the most recent entries at the t
 
 ## Further information {: #further_information}
 
+[e-Assessment Administration: ePortfolio >](../../manual_admin/administration/eAssessment_ePortfolio.md)<br>
+[Competences tags >](Competences_tags.md)<br>
 [The Portfolio Editor >](The_portfolio_editor_17_1.md)<br>
 [User tools: Media Center >](../personal_menu/Media_Center.md)<br>
-[e-Assessment Administration: ePortfolio >](../../manual_admin/administration/eAssessment_ePortfolio.md)<br>
 [My binders >](My_portfolio_binders.md)<br>
 [Multiple use of entries >](Multiple_use_of_entries.md)
 

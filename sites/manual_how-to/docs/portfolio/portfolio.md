@@ -266,7 +266,7 @@ A binder can be created in these ways:
 - based on a **portfolio template**,
 - for a portfolio task from a course,
 - from existing entries,
-- or by **collecting a portfolio task** directly in a course. Binders collected from a course carry a red margin stripe and the name of the course.
+- or by collecting a portfolio task directly in a course (see [Way 1](#create_with_template)). Binders collected from a course carry a red margin stripe and the name of the course on their tile under "My binders".
 
 This is how you reach the buttons for creating:
 
@@ -276,9 +276,18 @@ This is how you reach the buttons for creating:
 
 ![Icon Go to my binders highlighted, next to it Show my entries, Open media center and Go to trash](assets/portfolio_creating_a_binder1_v1_de.png){ class="shadow lightbox" title="My portfolio start page" }
 
-- Here you find the **Create new binder** button twice: at the top right and in the "Create new binder" box.
+- Here you find the button "Create new binder" twice: at the top right and in the "Create new binder" box. The button at the top right directly creates an empty binder. In the box, you choose the kind of new binder in the dropdown menu; which kinds appear there is defined by the system administration.
 
 ![Create new binder highlighted at the top right and as a dropdown menu in the box, next to it an existing binder](assets/portfolio_creating_a_binder2_v1_de.png){ class="shadow lightbox" title="My binders page" }
+
+If you open a binder with "Open" on its tile, its toolbar sits above the tabs of the binder ("Overview", "Entries" and so on):
+
+- With "Create new section" you add a section, a chapter of the binder.
+- With "Create new entry" you write a new entry, with "Import entry" you take over entries you have already written.
+- With "Edit metadata" you change the title, summary, teaser image and categories of the binder. With "Export binder" you download the binder as a file or display it on a single page, with "Delete binder" you move it to the trash.
+
+In a binder from a portfolio template, including a binder collected in a course, only the actions that the template allows appear. Which settings these are is described under [Creating a template](#creating_a_template), step 3.<br>
+[The toolbar of a binder >](../../manual_user/area_modules/My_portfolio_binders.md#binder_toolbar)
 
 [Back to top ^](#portfolio)
 
@@ -306,7 +315,7 @@ Entries can be tagged with **categories** (freely chosen keywords for filtering 
 
 ### Commenting on an entry
 
-Whether the option to comment on and assess a portfolio exists is determined by the person who owns the portfolio binder or entry. Only if the binder or entry has been shared can other people, including coaches, access it.
+Whether the option to comment on and assess a portfolio exists is determined by the person who owns the binder or entry, through sharing. Only if the binder or entry has been shared can other people, including coaches, access it. How sharing works is described under [How and where can other people view the portfolio content?](#others)
 
 You find a detailed description of commenting and assessing here:<br>
 [Commenting on and assessing a portfolio task >](../../manual_user/learningresources/Portfolio_assignment_Grading.md)

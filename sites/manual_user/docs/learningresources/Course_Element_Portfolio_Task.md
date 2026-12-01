@@ -8,7 +8,7 @@ Name | Portfolio task
 Icon | :o_icon_o_ep_icon:
 Available since | Release 7.1 or earlier
 Functional group | Assessment
-Purpose | Provision of a portfolio binder for each participant to work on
+Purpose | Provision of a binder for each participant to work on
 Assessable | yes
 Specialty / Note |
 
@@ -109,7 +109,7 @@ If the owners of the course have switched on the awarding of badges under [`Cour
 
 If an author has prepared a portfolio task in the course, open the course element in the course menu as a participant. With the "Collect portfolio task" button you receive a copy of the template for editing in your own portfolio.
 
-![Button "Collect portfolio task" below the information on the maximum score and the portfolio template](assets/course_element_portfolio_task_get_task_v2_en.png){ class="shadow lightbox" title="Course element Portfolio Task in the course · 2026.11.02" }
+![Button "Collect portfolio task" below the information on the maximum score and the portfolio template](assets/course_element_portfolio_task_get_task_v2_en.png){ class="shadow lightbox" title="Course element Portfolio task in the course · 2026.11.02" }
 
 
 [To the top of the page ^](#course_element_portfolio)
@@ -139,35 +139,37 @@ After collecting, you therefore open the binder in the course or via your person
 
 ### Step 3: Edit portfolio task {: #edit_portfolio_task}
 
-**Step 3a:** Open the binder.
+**Step 3a:** Open the binder, in the course with "Open portfolio" or in the personal menu (step 2).
 
-Depending on how the author has prepared the portfolio task, different sections with assignments are available to you as a participant:
+A binder is divided into sections, similar to chapters, and each section contains assignments. Depending on how the author has prepared the portfolio task, different sections with assignments are available to you as a participant:
 
-* Has the author attached instructions and other documents for download?
+* Has the author attached instructions and other documents for download? If so, you will find them with the assignment, see step 3d.
 * Did the author intend for you to create new entries? If so, you edit the assignments with the [Portfolio Editor](../area_modules/The_portfolio_editor_17_1.md) and add suitable content, such as texts, images or videos. The author allows this in the template with the option "Users are allowed to create new entries" under `Portfolio 2.0 template > Administration > Settings > Options`, see [Portfolio template: Administration and editing](Portfolio_template_Administration_and_editing.md).
-* Did the author intend for you to be able to delete a binder? If so, the button "Delete binder" is available at the top left of the binder.
+* Did the author intend for you to be able to delete a binder? If so, the button "Delete binder" is available at the top left of the binder. The author allows this in the template with the option "Users are allowed to delete binders" in the same place. A deleted binder first goes to the trash of Portfolio 2.0, from where you can get it back.
 * Did the author intend for you to fill out a form? If so, you will find it in the sections shown.
+
+The template defines the sections of a collected binder. Which actions the toolbar above the tabs of a collected binder shows and which are missing is described on the page [My binders](../area_modules/My_portfolio_binders.md#binder_toolbar).
 
 
 **Example:**<br>
 
-![Tab "Overview" of a collected binder with the sections "Beurteilung Situation 1" and "Beurteilung Situation 2" and one assignment below each](assets/course_element_portfolio_task_solve3a_v2_en.png){ class="shadow lightbox" title="Portfolio binder, tab Overview · 2026.11.02" }
+![Tab "Overview" of a collected binder with the sections "Beurteilung Situation 1" and "Beurteilung Situation 2" and one assignment below each](assets/course_element_portfolio_task_solve3a_v2_en.png){ class="shadow lightbox" title="Binder, tab Overview · 2026.11.02" }
 
-**Step 3b:** Click on an area or on the "Entries" tab.
+**Step 3b:** In the "Overview" tab, click on a section or switch to the "Entries" tab.
 
-![Tab "Entries" and the two section titles that take you to the assignments of the binder](assets/course_element_portfolio_task_solve3b_v2_en.png){ class="shadow lightbox" title="Portfolio binder, tab Overview · 2026.11.02" }
+![Tab "Entries" and the two section titles that take you to the assignments of the binder](assets/course_element_portfolio_task_solve3b_v2_en.png){ class="shadow lightbox" title="Binder, tab Overview · 2026.11.02" }
 
-**Step 3c:** Select a displayed task or search for the tasks in the other areas. In the table view, click the assignment directly.
+**Step 3c:** In the "Entries" tab, select a displayed assignment or look for the assignments in the other sections. When you select an assignment for the first time, OpenOlat creates an entry in which you answer the assignment. In the table view, click the assignment directly.
 
-![Table view in the tab "Entries" with the assignment of the section and the buttons to go to the next section](assets/course_element_portfolio_task_solve3c_v2_en.png){ class="shadow lightbox" title="Portfolio binder, tab Entries · 2026.11.02" }
+![Table view in the tab "Entries" with the assignment of the section and the buttons to go to the next section](assets/course_element_portfolio_task_solve3c_v2_en.png){ class="shadow lightbox" title="Binder, tab Entries · 2026.11.02" }
 
 In the list view, select the assignment in the selection field "Choose an assignment for editing".
 
-![List view in the tab "Entries" with the selection field "Choose an assignment for editing" in the section](assets/course_element_portfolio_task_solve3c_var_v2_en.png){ class="shadow lightbox" title="Portfolio binder, tab Entries · 2026.11.02" }
+![List view in the tab "Entries" with the selection field "Choose an assignment for editing" in the section](assets/course_element_portfolio_task_solve3c_var_v2_en.png){ class="shadow lightbox" title="Binder, tab Entries · 2026.11.02" }
 
 **Step 3d:** Follow the instructions. Authors design assignments very differently. In the following example, you can download a document and complete your answer.
 
-![Assignment with the attached document for download, below it the buttons "Add a new layout", "Link content" and "Import" for the answer](assets/course_element_portfolio_task_solve3d_v2_en.png){ class="shadow lightbox" title="Portfolio binder, entry of the assignment · 2026.11.02" }
+![Assignment with the attached document for download, below it the buttons "Add a new layout", "Link content" and "Import" for the answer](assets/course_element_portfolio_task_solve3d_v2_en.png){ class="shadow lightbox" title="Binder, entry of the assignment · 2026.11.02" }
 
 #### Example: Answer in a layout block {: #answer_layout_block}
 
@@ -175,17 +177,17 @@ In the following example, you answer the assignment in a layout block that you f
 
 **Step 3e:** With "Add a new layout" add a layout block and select the columns.
 
-![Button "Add a new layout" with the selection "Select a layout" for the columns of the new layout block](assets/course_element_portfolio_task_solve3e_v2_en.png){ class="shadow lightbox" title="Portfolio binder, entry of the assignment · 2026.11.02" }
+![Button "Add a new layout" with the selection "Select a layout" for the columns of the new layout block](assets/course_element_portfolio_task_solve3e_v2_en.png){ class="shadow lightbox" title="Binder, entry of the assignment · 2026.11.02" }
 
 
 **Step 3f:** With "Add content" insert content into the columns of the layout block.
 
-![Inserted layout block with two columns, each with the button "Add content"](assets/course_element_portfolio_task_solve3f_v2_en.png){ class="shadow lightbox" title="Portfolio binder, entry of the assignment · 2026.11.02" }
+![Inserted layout block with two columns, each with the button "Add content"](assets/course_element_portfolio_task_solve3f_v2_en.png){ class="shadow lightbox" title="Binder, entry of the assignment · 2026.11.02" }
 
 
 **Step 3g:** In the dialog "Add content", select the suitable type of content.
 
-![Dialog "Add content" with the content elements for text, media and design](assets/course_element_portfolio_task_solve3g_v2_en.png){ class="shadow lightbox" title="Portfolio binder, dialog Add content · 2026.11.02" }
+![Dialog "Add content" with the content elements for text, media and design](assets/course_element_portfolio_task_solve3g_v2_en.png){ class="shadow lightbox" title="Binder, dialog Add content · 2026.11.02" }
 
 
 **Step 3h:** Here, the participant answers with a self-recorded video.
@@ -209,7 +211,7 @@ If the portfolio task contains a form prepared by the author, fill it in directl
 
 In both the "Overview" tab and the "Entries" tab, symbols and status show you how far you have got with the individual sections and entries.
 
-![Tab "Overview" of a binder with the section status "in progress" and "not started" and the status "Draft" of an entry, below it the legend of the icons](assets/course_element_portfolio_task_solve3l_v2_en.png){ class="shadow lightbox" title="Portfolio binder, tab Overview · 2026.11.02" }
+![Tab "Overview" of a binder with the section status "in progress" and "not started" and the status "Draft" of an entry, below it the legend of the icons](assets/course_element_portfolio_task_solve3l_v2_en.png){ class="shadow lightbox" title="Binder, tab Overview · 2026.11.02" }
 
 
 [To the top of the page ^](#course_element_portfolio)
@@ -220,22 +222,22 @@ In both the "Overview" tab and the "Entries" tab, symbols and status show you ho
 
 Once an entry is finished, publish it with "Publish entry". Only then can the persons who have access to your binder see it and comment on it. Until then, the entry has the status "Draft".
 
-![Entry with an answer in the status "Draft" and the button "Publish entry" next to the status](assets/course_element_portfolio_task_solve3k_v2_en.png){ class="shadow lightbox" title="Portfolio binder, entry before publishing · 2026.11.02" }
+![Entry with an answer in the status "Draft" and the button "Publish entry" next to the status](assets/course_element_portfolio_task_solve3k_v2_en.png){ class="shadow lightbox" title="Binder, entry before publishing · 2026.11.02" }
 
 !!! warning "Attention"
 
-    You can no longer change a published entry; the persons with access can only comment on it. It only becomes editable again when a coach returns it to you with "Revision", see [Portfolio assignment: Grading](Portfolio_assignment_Grading.md#rework_request_rework). Therefore only publish an entry once it is finished.
+    You can no longer change a published entry; the persons with access can only comment on it. It only becomes editable again when a coach returns it to you with "Request revision", see [Portfolio assignment: Grading](Portfolio_assignment_Grading.md#rework_request_rework). Therefore only publish an entry once it is finished.
 
 
 [To the top of the page ^](#course_element_portfolio)
 
 ---
 
-### Step 5: Assign access rights for the portfolio binder {: #binder_access_rights}
+### Step 5: Assign access rights for the binder {: #binder_access_rights}
 
-So that your coaches can assess your binder, give them an access right. The same applies to all other persons who are to see your binder. You assign access rights in two places:
+So that your coaches can assess your binder, give them an access right. The same applies to all other persons who are to see your binder. You assign access rights in two places; one of them is enough:
 
-**A) Release of your portfolio binder in the course**
+**A) Release of your binder in the course**
 
 In the course element of the portfolio task, the section "Portfolio review" with the button "Add access rights" is at the bottom.
 
@@ -243,11 +245,11 @@ In the course element of the portfolio task, the section "Portfolio review" with
 
 <br>
 
-**B) Release your portfolio binder in the binder settings**
+**B) Release of your binder in the tab "Access control"**
 
-Open the binder and select the "Access control" tab. The "Add access rights" button appears there.
+Open the binder (step 2) and select the "Access control" tab. The "Add access rights" button appears there.
 
-![Tab "Access control" of the portfolio binder with the open menu "Add access rights"](assets/course_element_portfolio_task_give_access2_v2_en.png){ class="shadow lightbox" title="Tab Access control of a binder · 2026.11.02" }
+![Tab "Access control" of the binder with the open menu "Add access rights"](assets/course_element_portfolio_task_give_access2_v2_en.png){ class="shadow lightbox" title="Tab Access control of a binder · 2026.11.02" }
 
 <br>
 
@@ -301,12 +303,12 @@ You can find out how coaches comment on and assess a portfolio task on the page 
 [Course Settings - Tab Assessment >](Course_Settings_Assessment/index.md)<br>
 [User tools >](../personal_menu/Personal_Tools/index.md)<br>
 [The Portfolio Editor >](../area_modules/The_portfolio_editor_17_1.md)<br>
-[Portfolio template: Administration and editing >](Portfolio_template_Administration_and_editing.md)
+[Portfolio template: Administration and editing >](Portfolio_template_Administration_and_editing.md)<br>
+[My binders >](../area_modules/My_portfolio_binders.md)
 
 **Further reading**<br>
 [Portfolio - General Information >](../area_modules/Portfolio_General_Information.md)<br>
 [Components of the portfolio >](../area_modules/Components_of_the_portfolio/index.md)<br>
-[My binders >](../area_modules/My_portfolio_binders.md)<br>
 [My entries >](../area_modules/My_entries.md)<br>
 [Forms - Overview >](Form/index.md)<br>
 [Form in the Portfolio 2.0 template >](Forms_in_the_ePortfolio_template.md)<br>

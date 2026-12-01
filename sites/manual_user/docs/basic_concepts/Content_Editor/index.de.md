@@ -54,7 +54,7 @@ Im Tab "Seiteninhalt" legen Sie unter "Berechtigungen" fest, ob neben den Kursbe
 
 Die Medien-Inhalte des [Kursbausteins "Seite"](../../learningresources/Course_Element_Page.de.md) (Bilder, Audio, Video, Diagramme, Zitate, Dokumente usw.) speichert OpenOlat im [Media Center](../../personal_menu/Media_Center.de.md), nicht im Ablageordner des Kurses wie beim [Kursbaustein "HTML-Seite"](../../learningresources/Course_Element_HTML_Page.de.md).
 
-Auch die Medien einer Portfolio-Mappe liegen im Media Center. Die Lernressource "Formular" speichert Bilder dagegen in der Lernressource selbst.
+Auch die Medien einer Mappe im Portfolio 2.0 liegen im Media Center. Die Lernressource "Formular" speichert Bilder dagegen in der Lernressource selbst.
 
 [Zum Seitenanfang ^](#content_editor)
 
@@ -76,9 +76,11 @@ Der Dialog "Inhalt hinzufügen" ist an das Formular angepasst: Neben "Text", "Me
 
 ### Portfolio 2.0 [:octicons-tag-16:{ title="ab Release 11.0 (OO-2057)" }](https://track.frentix.com/issue/OO-2057){:target="_blank"} {: #portfolio}
 
-Im Portfolio 2.0, Ihrem persönlichen Bereich für Mappen, gestalten Sie die Einträge in Ihren [Mappen](../../area_modules/My_portfolio_binders.de.md) mit dem Content Editor, ob die Mappe kursunabhängig ist oder aus einer [Portfoliovorlage](../../learningresources/Portfolio_template_Creation.de.md) oder [Portfolioaufgabe](../../learningresources/Course_Element_Portfolio_Task.de.md) stammt. Ein Eintrag beginnt wie jede Seite mit einem Layout, das Sie über "Neues Layout einfügen" wählen.
+Im Portfolio 2.0, wo Sie Ihre Mappen führen, gestalten Sie die Einträge in Ihren [Mappen](../../area_modules/My_portfolio_binders.de.md) mit dem Content Editor, ob die Mappe kursunabhängig ist oder aus einer [Portfoliovorlage](../../learningresources/Portfolio_template_Creation.de.md) oder [Portfolioaufgabe](../../learningresources/Course_Element_Portfolio_Task.de.md) stammt. Ein Eintrag beginnt wie jede Seite mit einem Layout, das Sie über "Neues Layout einfügen" wählen.
 
-![Auswahl der Layout-Vorlagen mit neun Rastern, geöffnet über Neues Layout einfügen.](../assets/content_editor_layout_portfolio_v1_de.png){ class="shadow lightbox" title="Layout-Vorlagen einer Portfolio-Mappe" }
+![Auswahl der Layout-Vorlagen mit neun Rastern, geöffnet über Neues Layout einfügen.](../assets/content_editor_layout_portfolio_v1_de.png){ class="shadow lightbox" title="Eintrag in einer Mappe im Portfolio 2.0" }
+
+Neben "Neues Layout einfügen" steht "Importieren" für eine Markdown- oder Word-Datei ([Importieren](Editor_Import.de.md)). Solange der Eintrag leer ist, steht dort zudem "Inhalt referenzieren": Damit binden Sie den Inhalt eines Eintrags ein, den Sie schon geschrieben haben. Der Inhalt bleibt mit dem anderen Eintrag verknüpft, eine Änderung zeigt sich an beiden Stellen ([Mehrfachverwendung von Einträgen](../../area_modules/Multiple_use_of_entries.de.md)).
 
 [Der Portfolio Editor >](../../area_modules/The_portfolio_editor_17_1.de.md)
 

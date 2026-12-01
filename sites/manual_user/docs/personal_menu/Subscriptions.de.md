@@ -7,9 +7,9 @@
 :octicons-device-camera-video-24: **Video-Einführung**: [Abonnements](<https://www.youtube.com/embed/h9gOqt7TR7Q>){:target="_blank"}
 
 
-Abonnieren Sie bestimmte Elemente in Kursen und Gruppen, um sich rasch über Änderungen informieren zu lassen.
+Abonnieren Sie Elemente in Kursen, Gruppen, Projekten und Mappen, um rasch zu erfahren, was sich dort geändert hat.
 
-Folgende Objekte sind abonnierbar:
+Folgende Elemente sind abonnierbar:
 
   * Forum
   * Ordner
@@ -17,7 +17,7 @@ Folgende Objekte sind abonnierbar:
   * Kalender
   * Aufgabe
   * Dateidiskussion
-  * Portfoliomappen
+  * Mappen (Portfolio 2.0)
   * Mitteilungen
   * Teilnehmer:innen Ordner
   * Blog
@@ -35,7 +35,7 @@ Schalten Sie in diesem Popup-Fenster "Abonnieren" ein, erhalten Sie alle Mitteil
 
 ![Das gerahmte Glockensymbol öffnet den Schalter Abonnieren, die Zeiträume Letzte 7 Tage, Letzte 4 Wochen und Letzte 6 Monate sowie die letzte Nachricht](assets/pers_menu_subscriptions_activate_v1_de.png){ class="shadow lightbox" title="Popup Abonnements im Kursbaustein Forum" }
 
-Bei einer **Mappe** steht das Glockensymbol nicht in einem Kursbaustein, sondern in der Mappe selbst: Öffnen Sie die Mappe, wechseln Sie in den Tab "Änderungsprotokoll" und klicken Sie rechts oben neben der Überschrift auf das Glockensymbol. Im Popup-Fenster schalten Sie "Abonnieren" ein. Mehr dazu unter [Meine Mappen](../area_modules/My_portfolio_binders.de.md).
+Bei einer Mappe, ob eigene oder an Sie freigegebene, steht das Glockensymbol nicht in einem Kursbaustein, sondern in der Mappe selbst: Öffnen Sie die Mappe, wechseln Sie in den Tab "Änderungsprotokoll" und klicken Sie rechts oben neben der Überschrift auf das Glockensymbol. Im Popup-Fenster schalten Sie "Abonnieren" ein. Mehr dazu unter [Meine Mappen](../area_modules/My_portfolio_binders.de.md).
 
 [Zum Seitenanfang ^](#subscriptions)
 

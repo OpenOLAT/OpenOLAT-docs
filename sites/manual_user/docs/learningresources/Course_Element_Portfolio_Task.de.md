@@ -8,7 +8,7 @@ Name | Portfolioaufgabe
 Icon | :o_icon_o_ep_icon:
 Verfügbar seit | Release 7.1 oder früher
 Funktionsgruppe | Wissensüberprüfung
-Verwendungszweck | Bereitstellung einer Portfolio-Mappe für jede Teilnehmer:in zur Bearbeitung
+Verwendungszweck | Bereitstellung einer Mappe für jede Teilnehmer:in zur Bearbeitung
 Bewertbar | ja
 Spezialität / Hinweis |
 
@@ -144,35 +144,37 @@ Nach dem Abholen öffnen Sie die Mappe also im Kurs oder über Ihr persönliches
 
 ### Schritt 3: Portfolioaufgabe bearbeiten {: #edit_portfolio_task}
 
-**Schritt 3a:** Öffnen Sie die Mappe.
+**Schritt 3a:** Öffnen Sie die Mappe, im Kurs mit "Portfolio öffnen" oder im persönlichen Menü (Schritt 2).
 
-Je nachdem, wie die Autor:in die Portfolioaufgabe vorbereitet hat, stehen Ihnen als Teilnehmer:in unterschiedliche Bereiche mit Aufgabenstellungen zur Verfügung:
+Eine Mappe ist in Bereiche gegliedert, ähnlich wie Kapitel, und jeder Bereich enthält Aufgaben. Je nachdem, wie die Autor:in die Portfolioaufgabe vorbereitet hat, stehen Ihnen als Teilnehmer:in unterschiedliche Bereiche mit Aufgabenstellungen zur Verfügung:
 
-* Hat die Autor:in eine Anleitung und weitere Unterlagen zum Herunterladen angehängt?
+* Hat die Autor:in eine Anleitung und weitere Unterlagen zum Herunterladen angehängt? Dann finden Sie sie bei der Aufgabe, siehe Schritt 3d.
 * Hat die Autor:in vorgesehen, dass Sie neue Einträge erstellen? Dann bearbeiten Sie die Aufgaben mit dem [Portfolio Editor](../area_modules/The_portfolio_editor_17_1.de.md) und fügen passende Inhalte hinzu, etwa Texte, Bilder oder Videos. Die Autor:in erlaubt das in der Vorlage mit der Option "Benutzer:innen dürfen neue Einträge erstellen" unter `Portfolio 2.0 Vorlage > Administration > Einstellungen > Einstellungen`, siehe [Portfoliovorlage: Administration und Bearbeitung](Portfolio_template_Administration_and_editing.de.md).
-* Hat die Autor:in vorgesehen, dass Sie eine Mappe auch wieder löschen dürfen? Dann steht Ihnen in der Mappe links oben die Schaltfläche "Mappe löschen" zur Verfügung.
+* Hat die Autor:in vorgesehen, dass Sie eine Mappe auch wieder löschen dürfen? Dann steht Ihnen in der Mappe links oben die Schaltfläche "Mappe löschen" zur Verfügung. Die Autor:in erlaubt das in der Vorlage mit der Option "Benutzer:innen dürfen Mappe löschen" am selben Ort. Eine gelöschte Mappe liegt zuerst im Papierkorb von Portfolio 2.0, von dort holen Sie sie zurück.
 * Hat die Autor:in vorgesehen, dass Sie ein Formular ausfüllen? Dann finden Sie es in den angezeigten Bereichen.
+
+Die Bereiche einer abgeholten Mappe legt die Vorlage fest. Welche Aktionen die Toolbar über den Tabs einer abgeholten Mappe zeigt und welche fehlen, beschreibt die Seite [Meine Mappen](../area_modules/My_portfolio_binders.de.md#binder_toolbar).
 
 
 **Beispiel:**<br>
 
-![Tab "Überblick" einer abgeholten Mappe mit den Bereichen "Beurteilung Situation 1" und "Beurteilung Situation 2" und je einer Aufgabe darunter](assets/course_element_portfolio_task_solve3a_v2_de.png){ class="shadow lightbox" title="Portfolio-Mappe, Tab Überblick · 2026.11.02" }
+![Tab "Überblick" einer abgeholten Mappe mit den Bereichen "Beurteilung Situation 1" und "Beurteilung Situation 2" und je einer Aufgabe darunter](assets/course_element_portfolio_task_solve3a_v2_de.png){ class="shadow lightbox" title="Mappe, Tab Überblick · 2026.11.02" }
 
-**Schritt 3b:** Klicken Sie auf einen Bereich oder auf den Tab "Einträge".
+**Schritt 3b:** Klicken Sie im Tab "Überblick" auf einen Bereich oder wechseln Sie in den Tab "Einträge".
 
-![Tab "Einträge" und die beiden Bereichstitel, über die Sie zu den Aufgaben der Mappe gelangen](assets/course_element_portfolio_task_solve3b_v2_de.png){ class="shadow lightbox" title="Portfolio-Mappe, Tab Überblick · 2026.11.02" }
+![Tab "Einträge" und die beiden Bereichstitel, über die Sie zu den Aufgaben der Mappe gelangen](assets/course_element_portfolio_task_solve3b_v2_de.png){ class="shadow lightbox" title="Mappe, Tab Überblick · 2026.11.02" }
 
-**Schritt 3c:** Wählen Sie dort eine angezeigte Aufgabe oder suchen Sie die Aufgaben in den anderen Bereichen. In der Tabellenansicht klicken Sie direkt auf die Aufgabe.
+**Schritt 3c:** Wählen Sie im Tab "Einträge" eine angezeigte Aufgabe oder suchen Sie die Aufgaben in den anderen Bereichen. Wenn Sie eine Aufgabe zum ersten Mal wählen, legt OpenOlat dazu einen Eintrag an, in dem Sie die Aufgabe beantworten. In der Tabellenansicht klicken Sie direkt auf die Aufgabe.
 
-![Tabellenansicht im Tab "Einträge" mit der Aufgabe des Bereichs und den Schaltflächen zum Wechsel in den nächsten Bereich](assets/course_element_portfolio_task_solve3c_v2_de.png){ class="shadow lightbox" title="Portfolio-Mappe, Tab Einträge · 2026.11.02" }
+![Tabellenansicht im Tab "Einträge" mit der Aufgabe des Bereichs und den Schaltflächen zum Wechsel in den nächsten Bereich](assets/course_element_portfolio_task_solve3c_v2_de.png){ class="shadow lightbox" title="Mappe, Tab Einträge · 2026.11.02" }
 
 In der Listenansicht wählen Sie die Aufgabe im Auswahlfeld "Wählen Sie eine Aufgabe zur Bearbeitung".
 
-![Listenansicht im Tab "Einträge" mit dem Auswahlfeld "Wählen Sie eine Aufgabe zur Bearbeitung" im Bereich](assets/course_element_portfolio_task_solve3c_var_v2_de.png){ class="shadow lightbox" title="Portfolio-Mappe, Tab Einträge · 2026.11.02" }
+![Listenansicht im Tab "Einträge" mit dem Auswahlfeld "Wählen Sie eine Aufgabe zur Bearbeitung" im Bereich](assets/course_element_portfolio_task_solve3c_var_v2_de.png){ class="shadow lightbox" title="Mappe, Tab Einträge · 2026.11.02" }
 
 **Schritt 3d:** Folgen Sie den Anweisungen. Autor:innen gestalten Aufgaben ganz unterschiedlich. Im folgenden Beispiel können Sie ein Dokument herunterladen und Ihre Antwort ergänzen.
 
-![Aufgabenstellung mit dem angehängten Dokument zum Herunterladen, darunter die Schaltflächen "Neues Layout einfügen", "Inhalt referenzieren" und "Importieren" für die Antwort](assets/course_element_portfolio_task_solve3d_v2_de.png){ class="shadow lightbox" title="Portfolio-Mappe, Eintrag zur Aufgabe · 2026.11.02" }
+![Aufgabenstellung mit dem angehängten Dokument zum Herunterladen, darunter die Schaltflächen "Neues Layout einfügen", "Inhalt referenzieren" und "Importieren" für die Antwort](assets/course_element_portfolio_task_solve3d_v2_de.png){ class="shadow lightbox" title="Mappe, Eintrag zur Aufgabe · 2026.11.02" }
 
 #### Beispiel: Antwort in einem Layout-Block {: #answer_layout_block}
 
@@ -180,17 +182,17 @@ Im folgenden Beispiel beantworten Sie die Aufgabe in einem Layout-Block, den Sie
 
 **Schritt 3e:** Fügen Sie mit "Neues Layout einfügen" einen Layout-Block hinzu und wählen Sie die Spalten.
 
-![Schaltfläche "Neues Layout einfügen" mit der Auswahl "Layout auswählen" für die Spalten des neuen Layout-Blocks](assets/course_element_portfolio_task_solve3e_v2_de.png){ class="shadow lightbox" title="Portfolio-Mappe, Eintrag zur Aufgabe · 2026.11.02" }
+![Schaltfläche "Neues Layout einfügen" mit der Auswahl "Layout auswählen" für die Spalten des neuen Layout-Blocks](assets/course_element_portfolio_task_solve3e_v2_de.png){ class="shadow lightbox" title="Mappe, Eintrag zur Aufgabe · 2026.11.02" }
 
 
 **Schritt 3f:** Fügen Sie mit "Inhalt hinzufügen" Inhalte in die Spalten des Layout-Blocks ein.
 
-![Eingefügter Layout-Block mit zwei Spalten, jede mit der Schaltfläche "Inhalt hinzufügen"](assets/course_element_portfolio_task_solve3f_v2_de.png){ class="shadow lightbox" title="Portfolio-Mappe, Eintrag zur Aufgabe · 2026.11.02" }
+![Eingefügter Layout-Block mit zwei Spalten, jede mit der Schaltfläche "Inhalt hinzufügen"](assets/course_element_portfolio_task_solve3f_v2_de.png){ class="shadow lightbox" title="Mappe, Eintrag zur Aufgabe · 2026.11.02" }
 
 
 **Schritt 3g:** Wählen Sie im Dialog "Inhalt hinzufügen" die passende Art von Inhalt.
 
-![Dialog "Inhalt hinzufügen" mit den Inhaltselementen für Text, Medien und Gestaltung](assets/course_element_portfolio_task_solve3g_v2_de.png){ class="shadow lightbox" title="Portfolio-Mappe, Dialog Inhalt hinzufügen · 2026.11.02" }
+![Dialog "Inhalt hinzufügen" mit den Inhaltselementen für Text, Medien und Gestaltung](assets/course_element_portfolio_task_solve3g_v2_de.png){ class="shadow lightbox" title="Mappe, Dialog Inhalt hinzufügen · 2026.11.02" }
 
 
 **Schritt 3h:** Hier antwortet die Teilnehmer:in mit einem selbst aufgezeichneten Video.
@@ -214,7 +216,7 @@ Enthält die Portfolioaufgabe ein Formular, das die Autor:in vorbereitet hat, f�
 
 Sowohl im Tab "Überblick" als auch im Tab "Einträge" zeigen Ihnen Symbole und Status, wie weit Sie mit den einzelnen Bereichen und Einträgen sind.
 
-![Tab "Überblick" einer Mappe mit den Status der Bereiche "in Bearbeitung" und "nicht gestartet" und dem Status "Entwurf" eines Eintrags, darunter die Legende der Symbole](assets/course_element_portfolio_task_solve3l_v2_de.png){ class="shadow lightbox" title="Portfolio-Mappe, Tab Überblick · 2026.11.02" }
+![Tab "Überblick" einer Mappe mit den Status der Bereiche "in Bearbeitung" und "nicht gestartet" und dem Status "Entwurf" eines Eintrags, darunter die Legende der Symbole](assets/course_element_portfolio_task_solve3l_v2_de.png){ class="shadow lightbox" title="Mappe, Tab Überblick · 2026.11.02" }
 
 
 [Zum Seitenanfang ^](#course_element_portfolio)
@@ -226,7 +228,7 @@ Sowohl im Tab "Überblick" als auch im Tab "Einträge" zeigen Ihnen Symbole und 
 
 Ist ein Eintrag fertig, publizieren Sie ihn mit "Eintrag publizieren". Erst dann sehen ihn die Personen, die Zugang zu Ihrer Mappe haben, und können ihn kommentieren. Bis dahin hat der Eintrag den Status "Entwurf".
 
-![Eintrag mit Antwort im Status "Entwurf" und dem Button "Eintrag publizieren" neben dem Status](assets/course_element_portfolio_task_solve3k_v2_de.png){ class="shadow lightbox" title="Portfolio-Mappe, Eintrag vor dem Publizieren · 2026.11.02" }
+![Eintrag mit Antwort im Status "Entwurf" und dem Button "Eintrag publizieren" neben dem Status](assets/course_element_portfolio_task_solve3k_v2_de.png){ class="shadow lightbox" title="Mappe, Eintrag vor dem Publizieren · 2026.11.02" }
 
 !!! warning "Achtung"
 
@@ -240,11 +242,11 @@ Ist ein Eintrag fertig, publizieren Sie ihn mit "Eintrag publizieren". Erst dann
 ---
 
 
-### Schritt 5: Zugangsrecht für die Portfolio-Mappe vergeben {: #binder_access_rights}
+### Schritt 5: Zugangsrecht für die Mappe vergeben {: #binder_access_rights}
 
-Damit Ihre Betreuer:innen Ihre Mappe beurteilen können, geben Sie ihnen ein Zugangsrecht. Dasselbe gilt für alle weiteren Personen, die Ihre Mappe sehen sollen. Sie vergeben Zugangsrechte an zwei Orten:
+Damit Ihre Betreuer:innen Ihre Mappe beurteilen können, geben Sie ihnen ein Zugangsrecht. Dasselbe gilt für alle weiteren Personen, die Ihre Mappe sehen sollen. Sie vergeben Zugangsrechte an zwei Orten, einer der beiden genügt:
 
-**A) Freigabe Ihrer Portfolio-Mappe im Kurs**
+**A) Freigabe Ihrer Mappe im Kurs**
 
 Im Kursbaustein der Portfolioaufgabe steht unten der Abschnitt "Portfolio Überprüfung" mit dem Button "Zugangsrecht hinzufügen".
 
@@ -252,11 +254,11 @@ Im Kursbaustein der Portfolioaufgabe steht unten der Abschnitt "Portfolio Überp
 
 <br>
 
-**B) Freigabe Ihrer Portfolio-Mappe in den Einstellungen der Mappe**
+**B) Freigabe Ihrer Mappe im Tab "Freigabe"**
 
-Öffnen Sie die Mappe und wählen Sie den Tab "Freigabe". Dort erscheint der Button "Zugangsrecht hinzufügen".
+Öffnen Sie die Mappe (Schritt 2) und wählen Sie den Tab "Freigabe". Dort erscheint der Button "Zugangsrecht hinzufügen".
 
-![Tab "Freigabe" der Portfolio-Mappe mit dem geöffneten Menü "Zugangsrecht hinzufügen"](assets/course_element_portfolio_task_give_access2_v2_de.png){ class="shadow lightbox" title="Tab Freigabe einer Mappe · 2026.11.02" }
+![Tab "Freigabe" der Mappe mit dem geöffneten Menü "Zugangsrecht hinzufügen"](assets/course_element_portfolio_task_give_access2_v2_de.png){ class="shadow lightbox" title="Tab Freigabe einer Mappe · 2026.11.02" }
 
 <br>
 
@@ -312,12 +314,12 @@ Wie Betreuer:innen eine Portfolioaufgabe kommentieren und bewerten, erfahren Sie
 [Kurseinstellungen - Tab Bewertung >](Course_Settings_Assessment/index.de.md)<br>
 [Persönliche Werkzeuge >](../personal_menu/Personal_Tools/index.de.md)<br>
 [Der Portfolio Editor >](../area_modules/The_portfolio_editor_17_1.de.md)<br>
-[Portfoliovorlage: Administration und Bearbeitung >](Portfolio_template_Administration_and_editing.de.md)
+[Portfoliovorlage: Administration und Bearbeitung >](Portfolio_template_Administration_and_editing.de.md)<br>
+[Meine Mappen >](../area_modules/My_portfolio_binders.de.md)
 
 **Weiterführend**<br>
 [Allgemeines zum Portfolio >](../area_modules/Portfolio_General_Information.de.md)<br>
 [Bestandteile des Portfolios >](../area_modules/Components_of_the_portfolio/index.de.md)<br>
-[Meine Mappen >](../area_modules/My_portfolio_binders.de.md)<br>
 [Meine Einträge >](../area_modules/My_entries.de.md)<br>
 [Formulare - Übersicht >](Form/index.de.md)<br>
 [Formular in der Portfolio 2.0 Vorlage >](Forms_in_the_ePortfolio_template.de.md)<br>

@@ -5,9 +5,9 @@ Under "My binders" you find all your binders in one place, those collected in a 
 
 ![Area My binders with the link Create new binder, the box Create a new binder and the own binders as tiles with the last update, the number of sections and entries and the number of comments](assets/my_portfolio_binders_overview_v1_en.png){ class="shadow lightbox" title="My binders in the portfolio · 2026.10.26" }
 
-## The two types of binders
+## Two types of binders {: #binder_types}
 
-There are basically two types of binders:
+Where a binder comes from determines what you can do in it. OpenOlat distinguishes two types of binders:
 
 * Binders collected in a course
 * Self-created, course-independent binders
@@ -16,15 +16,15 @@ There are basically two types of binders:
 
 You can recognize binders collected from a portfolio task in a course by the red border and the reference to the corresponding course. These binders are based on a ["Portfolio 2.0 template"](../learningresources/Portfolio_template_Creation.md) and are usually created by another person, mostly the teacher. The binder is collected in the course via the course element "[Portfolio Task](../learningresources/Course_Element_Portfolio_Task.md)". Alternatively, it is also possible to book and collect portfolio templates independently of a course.
 
-As soon as learners collect a binder, a copy of the template is created and the collected binder appears in the personal portfolio area under "My binders". Whoever opens this binder can select or collect the tasks stored there (free text or form type) and edit the portfolio activities provided by storing various artifacts (texts, files, images, etc.) or filling out a prepared form.
+As soon as learners collect a binder, OpenOlat creates a copy of the template, and the collected binder appears in the personal portfolio area under "My binders". Whoever opens this binder selects the tasks stored there (free text or form type) and works on them: you add content such as texts, files and images or fill out a prepared form.
 
-In the [Portfolio Editor](../area_modules/The_portfolio_editor_17_1.md), a layout must always be selected first before it can be filled with content and artifacts, optionally also from the [Media Center](../basic_concepts/Media_Center_Concept/index.md). Several layouts can also be used for a provided task.
+In the [Portfolio Editor](../area_modules/The_portfolio_editor_17_1.md), you always select a layout first and then fill it with content, optionally also from the [Media Center](../basic_concepts/Media_Center_Concept/index.md). You can also use several layouts for one task.
 
-Alternatively, already created portfolio entries can also be linked via the ["Link content"](Multiple_use_of_entries.md) button. Changes to the entries are then possible in all referenced locations.
+Alternatively, you link entries you have already created via the ["Link content"](Multiple_use_of_entries.md) button. A change to the content then takes effect in all places where it is referenced.
 
 !!! info "Important"
 
-    However, users cannot create new "sections" in a collected binder. Creating their own "entries" is also disabled by default. Which actions you have in a collected binder is described under [The toolbar of a binder](#binder_toolbar).
+    In a collected binder, users cannot create new sections. Creating their own entries is also switched off by default. Which actions you have in a collected binder is described under [The toolbar of a binder](#binder_toolbar).
 
 ### Individual binders [:octicons-tag-16:{ title="from Release 11.0 (OO-2297)" }](https://track.frentix.com/issue/OO-2297) {: #individual-portfolio-binders}
 
@@ -34,7 +34,7 @@ In the "My binders" area, there are two places where new binders can be created.
 
 #### a) Via the link "Create new binder" at the top right
 
-This way, you quickly get a new, empty binder. In a binder you created yourself, all actions of the [toolbar](#binder_toolbar) are available to you, from structuring it into sections and editing the metadata to exporting and deleting it. You assign access rights in the tab "Access control".
+This way, you quickly get a new, empty binder. In a binder you created yourself, all actions of the [toolbar](#binder_toolbar) are available to you, from structuring it into sections and editing the metadata to exporting and deleting it. You assign access rights in the tab "Sharing".
 
 #### b) Via the dropdown menu in the box "Create a new binder"
 
@@ -42,11 +42,13 @@ In the box "Create a new binder", the button "Create new binder" opens a dropdow
 
 ![Dropdown menu of the button Create new binder with four ways to a new binder: empty, from a template, from a portfolio task in a course, from entries](assets/my_portfolio_binders_create_menu_v1_en.png){ class="shadow lightbox" title="Box Create a new binder in My binders · 2026.10.26" }
 
-In addition to creating an empty binder as described under a), there are the following options:
+Besides "New empty binder", which leads to the same result as the way under a), there are the following options:
 
 * **"New binder from template"**: A Portfolio 2.0 template for which the user has permission can be used as the basis.
-* **"New binder from course portfolio task"**: Portfolio tasks from the user's own courses are displayed here and one can be selected. This approach leads to the same result as collecting the portfolio task in the course.
+* **"New binder from course portfolio task"**: Here the portfolio tasks from the courses in which you are a participant appear, and you select one of them. This approach leads to the same result as collecting the portfolio task in the course.
 * **"Create binder from entries"**: Previously created entries can be bundled into a new binder. A wizard guides you step by step through the selection.
+
+A binder from the first two ways is based on a template. The same therefore applies to it as to a collected binder (see [Collected, prepared binders](#binder_types)): the template determines which actions you have in it.
 
 !!! info "Important"
 
@@ -59,7 +61,7 @@ When you open a binder, you manage it via the toolbar above the tabs: on the lef
 ![Toolbar with three actions on the left for the binder as a whole and three actions on the right for its content](assets/my_portfolio_binders_toolbar_v1_en.png){ class="shadow lightbox" title="Toolbar of a binder you created yourself in the tab Overview · 2026.11.11" }
 
 * **Edit metadata**: Here you change "Title", "Summary", "Teaser Image (jpg, png, gif)" and "Categories" of the binder. In a binder from a template, the template sets these details and the action is missing.
-* **Delete binder**: OpenOlat moves the binder to the trash. There you get it back with "Restore" or delete it permanently with "Delete binder": `Personal menu > Portfolio 2.0 > Go to trash > Binders`. You may delete a binder from a template only if the template has switched on "Users are allowed to delete binders".
+* **Delete binder**: OpenOlat moves the binder to the trash. There you get it back with "Restore" or delete it permanently with "Delete binder": `Personal menu > Portfolio 2.0 > Go to trash > Binders`, where the button "Binders" in the trash switches from the deleted entries ("Pages") to the deleted binders. You may delete a binder from a template only if the template has switched on "Users are allowed to delete binders".
 * **Export binder**: With this you back up the binder or pass it on outside OpenOlat. The dropdown menu offers three forms:
     * "Export binder as CP" downloads the binder as a CP (Content Package).
     * "Export binder as PDF" downloads the binder as a PDF file. The option only appears if your administrator has set up the [PDF Generator](../../manual_admin/administration/External_Tools_-_Administration/index.md#pdf_generator).
@@ -68,7 +70,7 @@ When you open a binder, you manage it via the toolbar above the tabs: on the lef
     ![Dropdown menu Export binder with three forms to back up, pass on or print the binder; in this binder from a template, the export is the only action of the toolbar](assets/my_portfolio_binders_export_menu_v1_en.png){ class="shadow lightbox" title="Dropdown menu Export binder in a binder from a template · 2026.10.28" }
 
 * **Create new section**: A section structures the binder like a chapter and holds the entries. The action exists only in binders you created yourself. In a binder from a template, the template defines the sections.
-* **Create new entry**: Here you write a new entry in a section of the binder. The action only appears once the binder has at least one section. In a binder from a template, it only appears if the template has switched on "Users are allowed to create new entries" or if the binder shows the tab "Templates". This tab exists if the template has switched on "Add template folder" and contains templates.
+* **Create new entry**: Here you write a new entry in a section of the binder. The action only appears once the binder has at least one section. In a binder from a template, it only appears if the template has switched on "Users are allowed to create new entries" or if the binder shows the tab "Templates". This tab exists if the template has switched on "Add template folder" and contains templates. The templates in this tab are documents or forms for single new entries, not the portfolio template of the whole binder.
 * **Import entry**: With this you take over entries you have already written, for example under [My entries](My_entries.md), into a section of this binder. The wizard "Import entries" guides you through the selection. The action only appears once the binder has at least one section. In a binder from a template, it only appears if the template has switched on "Users are allowed to create new entries".
 
 In the tab "Entries", the toolbar only shows the export and the actions for the content. "Edit metadata" and "Delete binder" are missing there, and "Import entry" only appears there in binders you created yourself.
@@ -79,18 +81,18 @@ Which options a template switches on is set by its authors in the settings of th
 
 ## The tabs of a binder {: #binder_tabs}
 
-An opened binder shows the tabs "Overview", "Entries", "History" and "Access control". With them you switch between the content of the binder, its history of changes and the access rights.
+An opened binder shows the tabs "Overview", "Entries", "History" and "Sharing". With them you switch between the content of the binder, its history of changes and the access rights.
 
 ![Tabs Overview, Entries, History and Access control marked; in the table of contents each entry shows its status](assets/my_portfolio_binders_tabs_v1_en.png){ class="shadow lightbox" title="Overview tab of a binder · 2026.10.26" }
 
 * **Overview**: The table of contents of the binder shows the sections with their entries, each with its status.
 * **Entries**: Here the entries of the binder are listed by section, with the timeline as under [My entries](My_entries.md).
-* **History**: Here all changes are listed in chronological order, with the most recent at the top. In the field "Changes" you set the date from which the list starts. The bell icon at the top right next to the heading lets you be informed about these changes instead of checking the tab yourself: click it and switch on "Subscribe" in the pop-up window. You are notified of new comments on entries with the name of the person who wrote them, as well as new and changed entries, sections and evaluations, in each case only for content you are allowed to see in the binder. The notifications are collected under [Subscriptions](../personal_menu/Subscriptions.md) in the personal menu and, depending on your settings, are also sent by e-mail.
-* **Access control**: Here you see who has which right on the binder, its sections and entries. With "Add access rights" you share sections and entries. For more information, see [Assign access rights for the portfolio binder](../learningresources/Course_Element_Portfolio_Task.md#binder_access_rights).
+* **History**: Here all changes are listed in chronological order, with the most recent at the top. In the field "Changes" you set the date from which the list starts. The bell icon at the top right next to the heading lets you be informed about these changes instead of checking the tab yourself: click it and switch on "Subscribe" in the pop-up window. You are notified of new comments on entries with the name of the person who wrote them, as well as new and changed entries, sections and evaluations (assessments given via a form), in each case only for content you are allowed to see in the binder. The notifications are collected under [Subscriptions](../personal_menu/Subscriptions.md) in the personal menu and, depending on your settings, are also sent by e-mail.
+* **Sharing**: Here you see who has which right on the binder, its sections and entries. With "Add access rights" you share sections and entries, and with "Edit" next to a person you change their right. For more information, see [Assign access rights for the binder](../learningresources/Course_Element_Portfolio_Task.md#binder_access_rights).
 
 ![Bell icon at the top right opens the pop-up window with the toggle Subscribe](assets/my_portfolio_binders_history_subscribe_v1_en.png){ class="shadow lightbox" title="History tab of a binder" }
 
-![Button Add access rights at the top right; in the section Soil science one person has the right as reviewer (read / comment)](assets/my_portfolio_binders_access_control_v1_en.png){ class="shadow lightbox" title="Access control tab of a binder · 2026.10.26" }
+![Button Add access rights at the top right; in the section Soil science one person has the right as reviewer (read / comment)](assets/my_portfolio_binders_access_control_v1_en.png){ class="shadow lightbox" title="Sharing tab of a binder · 2026.10.26" }
 
 Two further tabs appear depending on the binder and your rights:
 

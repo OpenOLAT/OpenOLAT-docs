@@ -53,7 +53,7 @@ In the tab "Page content" you define under "Rights" whether, in addition to cour
 
 OpenOlat stores the media content of the [course element "Page"](../../learningresources/Course_Element_Page.md) (images, audio, video, diagrams, citations, documents, etc.) in the [Media Center](../../personal_menu/Media_Center.md), not in the course’s storage folder as with the [course element "HTML page"](../../learningresources/Course_Element_HTML_Page.md).
 
-The media of a portfolio binder are also stored in the Media Center. The learning resource "Form", by contrast, stores images in the learning resource itself.
+The media of a binder in Portfolio 2.0 are also stored in the Media Center. The learning resource "Form", by contrast, stores images in the learning resource itself.
 
 [To the top of the page ^](#content_editor)
 
@@ -75,9 +75,11 @@ The dialog "Add content" is adapted to the form: besides "Text", "Media" and "Ot
 
 ### Portfolio 2.0 [:octicons-tag-16:{ title="from Release 11.0 (OO-2057)" }](https://track.frentix.com/issue/OO-2057){:target="_blank"} {: #portfolio}
 
-In Portfolio 2.0, your personal area for binders, you design the entries in your [binders](../../area_modules/My_portfolio_binders.md) with the Content Editor, whether the binder is independent of a course or comes from a [portfolio template](../../learningresources/Portfolio_template_Creation.md) or a [portfolio task](../../learningresources/Course_Element_Portfolio_Task.md). Like every page, an entry starts with a layout that you select via "Add a new layout".
+In Portfolio 2.0, where you keep your binders, you design the entries in your [binders](../../area_modules/My_portfolio_binders.md) with the Content Editor, whether the binder is independent of a course or comes from a [portfolio template](../../learningresources/Portfolio_template_Creation.md) or a [portfolio task](../../learningresources/Course_Element_Portfolio_Task.md). Like every page, an entry starts with a layout that you select via "Add a new layout".
 
-![Selection of the layout templates with nine grids, opened via Insert new layout.](../assets/content_editor_layout_portfolio_v1_de.png){ class="shadow lightbox" title="Layout templates of a portfolio binder" }
+![Selection of the layout templates with nine grids, opened via Add a new layout.](../assets/content_editor_layout_portfolio_v1_de.png){ class="shadow lightbox" title="Entry in a binder in Portfolio 2.0" }
+
+Next to "Add a new layout" there is "Import" for a Markdown or Word file ([Import](Editor_Import.md)). As long as the entry is empty, there is also "Link content": with it you embed the content of an entry you have already written. The content stays linked to the other entry, so a change shows in both places ([Multiple use of entries](../../area_modules/Multiple_use_of_entries.md)).
 
 [The Portfolio Editor >](../../area_modules/The_portfolio_editor_17_1.md)
 

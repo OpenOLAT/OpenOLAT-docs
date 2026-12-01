@@ -1,4 +1,4 @@
-# Three steps to your portfolio binder {: #portfolio_binder_three_steps}
+# Three steps to your binder {: #portfolio_binder_three_steps}
 
 In OpenOlat, anyone can create their own binders independent of a
 course or author rights.
@@ -9,7 +9,7 @@ step how a binder is created.
 ## Step 1: Create binder
 1. Open landing page of the portfolio 2.0 and choose "My binders".
 
-![Button "Create new binder" top right, and the three options empty, from a template, or from a portfolio task](assets/portfolio_mappe_erstellen.png){ class="shadow lightbox" title="My portfolio binders overview" }
+![Button "Create new binder" top right, and the three options empty, from a template, or from a portfolio task](assets/portfolio_mappe_erstellen.png){ class="shadow lightbox" title="My binders overview" }
 
 2. Click on "Create new binder". If you use the option below to create it,
 you can choose between an empty binder, a binder from a portfolio template,
