@@ -42,7 +42,7 @@ Danach:
 
 <div class="oo-mh-pcard__body" markdown>
 
-Besitzer:innen richten im Kurs Prüfungen, Tests und Peer-Reviews ein.
+Autor:in ist die Rolle, mit der Sie in OpenOlat Kurse erstellen. Besitzer:in ist Ihre Rolle in einem bestimmten Kurs: Wer einen Kurs erstellt, wird dessen Besitzer:in. Als Besitzer:in richten Sie im Kurs Prüfungen, Tests und Peer-Reviews ein.
 
 - [Wie bereite ich eine Online-Prüfung vor?](exam_preparation/exam_preparation.de.md)
 - [Wie führe ich ein Peer-Review durch?](peer_review/peer_review.de.md)
@@ -89,7 +89,7 @@ Kursplaner:innen planen Einzelkurse, Produkte mit mehreren Kursen und Zertifikat
 
 <div class="oo-mh-pcard__body" markdown>
 
-Administrator:innen und Systemadministrator:innen räumen Daten auf und sparen Speicher. Die Begriffe der Oberfläche passen Systemadministrator:innen an.
+Administrator:innen und Systemadministrator:innen räumen Daten auf und sparen Speicher. Die Begriffe der Oberfläche passen Systemadministrator:innen mit dem Sprachanpassungswerkzeug an.
 
 - [Wie manage ich Lebenszyklen von Gruppen, Kursen oder Benutzerkonten?](lifecycle/lifecycle.de.md)
 - [Wie verwende ich das Sprachanpassungswerkzeug?](language_adaption_tool/language_adaption_tool.de.md)

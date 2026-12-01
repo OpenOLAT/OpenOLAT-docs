@@ -42,7 +42,7 @@ After that:
 
 <div class="oo-mh-pcard__body" markdown>
 
-Owners set up exams, tests and peer reviews in the course.
+Author is the role with which you create courses in OpenOlat. Owner is your role in a specific course: whoever creates a course becomes its owner. As an owner, you set up exams, tests and peer reviews in the course.
 
 - [How do I prepare an online exam?](exam_preparation/exam_preparation.md)
 - [How do I perform a peer review?](peer_review/peer_review.md)
@@ -89,7 +89,7 @@ Course planners plan single courses, products with several courses and certifica
 
 <div class="oo-mh-pcard__body" markdown>
 
-Administrators and system administrators clean up data and save storage. System administrators adapt the terms of the interface.
+Administrators and system administrators clean up data and save storage. System administrators adapt the terms of the interface with the language adaptation tool.
 
 - [How do I manage life cycles of groups, courses or user accounts?](lifecycle/lifecycle.md)
 - [How do I use the language adaptation tool?](language_adaption_tool/language_adaption_tool.md)

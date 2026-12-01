@@ -133,7 +133,6 @@ plugins:
           Actions in the Authoring section : Aktionen im Autorenbereich
           Add content : Inhalt hinzufügen
           Additional Course Features : Zusätzliche Kursfunktionen
-          Adjust OpenOlat : OpenOlat anpassen
           Admin manual: Administrationshandbuch
           Administration : Administration
           Administration and editing : Administration und Bearbeitung
@@ -150,7 +149,6 @@ plugins:
           Sites and modules : Bereiche und Module
           Assess : Bewerten
           Appointment scheduling : Terminplanung
-          As a system administrator, how do I set up the Safe Exam Browser (SEB) system-wide? : Wie richte ich als Systemadministrator:in den Safe Exam Browser (SEB) systemweit ein?
           Assessment : Bewertung
           Assessment form : Bewertungsformular
           Assessment inspection : Prüfungseinsicht
@@ -160,7 +158,6 @@ plugins:
           Assessment tool : Bewertungswerkzeug
           Assign : Zuweisen
           Assign roles : Rollen zuweisen
-          Attend Participants : Teilnehmer betreuen
           Audio : Audio
           Aufgabe  : Aufgabe
           Authorisation in courses : Rechte in Kursen
@@ -178,7 +175,6 @@ plugins:
           Basic principles : Grundsätze
           Basic terms : Grundbegriffe
           Become a group member : Gruppenmitglied werden
-          Benefits of metadata : Nutzen von Metadaten
           BigBlueButton : BigBlueButton
           BigBlueButton module : Modul BigBlueButton
           Blog : Blog
@@ -186,7 +182,6 @@ plugins:
           Bookings : Buchungen
           Booking orders : Buchungsaufträge
           Bulk actions : Sammelaktionen
-          Bulk assessment : Massenbewertung
           Calendar : Kalender
           card2brain Flashcards : card2brain Lernkarten
           Catalog : Katalog
@@ -205,7 +200,6 @@ plugins:
           Colors : Farben
           Communication and Collaboration : Kommunikation und Kollaboration
           Communication and collaboration : Kommunikation und Kollaboration
-          Communication during an exam : Kommunikation während einer Prüfung
           Competences : Kompetenzen
           Competences tags : Kompetenzen verschlagworten
           Components : Bestandteile
@@ -248,15 +242,8 @@ plugins:
           COVID certificate: COVID-Zertifikat
           CP learning content: CP-Lerninhalt
           Create : Erstellen
-          Create a blog : Blog erstellen
-          Create a Content Package : Content Package erstellen
-          Create a form : Formular erstellen
           Create a new project : Neues Projekt erstellen
-          Create a podcast : Podcast erstellen
-          Create a wiki : Wiki erstellen
-          Create Courses : Kurse erstellen
           Create courses and learning resources: Kurse und Lernressourcen erstellen
-          Create Learning Resources : Lernressourcen erstellen
           Create questions : Fragen erstellen
           Create user : Konto erstellen
           Creating Blogs : Blog erstellen
@@ -334,6 +321,11 @@ plugins:
           Finish : Beenden
           Folder: Ordner
           Folder concept: Ordnerkonzept
+          "For administrators: operate the platform": "Für Administrator:innen: Plattform betreiben"
+          "For authors: build courses and content": "Für Autor:innen: Kurse und Inhalte erstellen"
+          "For authors, owners and coaches: tests and exams": "Für Autor:innen, Besitzer:innen und Betreuer:innen: Tests und Prüfungen"
+          "For coaches: run courses and assess participants": "Für Betreuer:innen: Kurse durchführen und Teilnehmende bewerten"
+          "For planning: Course Planner and offers": "Für die Planung: Course Planner und Angebote"
           Form : Formular
           FAQ : FAQ
           Form as rubric : Formular als Rubrik
@@ -360,43 +352,15 @@ plugins:
           GoToMeeting : GoToMeeting
           Grading / Evaluation Scale : Noten / Bewertungsskala
           Group management : Gruppenverwaltung
-          Group Scenarios : Gruppenszenarien
           Groups : Gruppen
           Grouptask : Gruppenaufgabe
           Guest access : Gastzugang
           Guest and invitation : Gast und Einladung
           Häufig gestellte Fragen  : Häufig gestellte Fragen
           Help : Hilfe
-          How and where can I do a bulk assessment? : Wie und wo kann ich eine Massenbewertung vornehmen?
-          How can I create certification programs with the Course Planner? : Wie kann ich mit dem Course Planner Zertifikatsprogramme erstellen?
           How can I efficiently create many groups at once? : Wie kann ich effizient viele Gruppen auf einmal erstellen?
-          How can I have my courses found by search engines? : Wie kann ich meine Kurse durch Suchmaschinen finden lassen?
-          How can I run a survey at the end of a course? : Wie kann ich am Ende eines Kurses eine Umfrage durchführen?
-          How do I assess a test? : Wie bewerte ich einen Test?
-          How do I award badges in my course? : Wie vergebe ich in meinem Kurs Badges?
-          How do I comply with legal consent requirements? : Wie setze ich rechtliche Zustimmungspflichten um?
-          How do I give learners AI feedback on free-text answers in a quiz? : Wie gebe ich Lernenden KI-Feedback auf Freitextantworten im Quiz?
-          How do I create an Excel list of all available courses? : Wie erstelle ich eine Excel-Liste aller vorhandenen Kurse?
           How do I create course-internal branches? : Wie erstelle ich kursinterne Verzweigungen? (Branching)
-          How do I exchange a test? : Wie wechsle ich einen Test aus?
-          How do I integrate an OpenOlat course into Moodle? : Wie binde ich einen OpenOlat-Kurs in Moodle ein?
-          How do I make successes and achievements visible? : Wie mache ich Erfolge und Leistungen sichtbar?
-          How do I perform a peer review? : Wie führe ich ein Peer-Review durch?
-          How do I plan and run a course in several implementations with the Course Planner? : Wie kann ich mit dem Course Planner einen Kurs in mehreren Durchführungen planen und durchführen?
-          How do I plan and run a product with several courses with the Course Planner? : Wie kann ich mit dem Course Planner ein Produkt aus mehreren Kursen planen und durchführen?
-          How do I prepare an exam with the Safe Exam Browser? : Wie bereite ich eine Prüfung mit dem Safe Exam Browser vor?
-          How do I prepare an online exam? : Wie bereite ich eine Online-Prüfung vor?
-          How do I prepare the creation of personal portfolios by participants? : Wie bereite ich die Erstellung persönlicher Portfolios durch Teilnehmer:innen vor?
-          How do I present my courses in the catalog? : Wie zeige ich meine Kurse im Katalog?
-          How do I proceed when I create a test? : Wie gehe ich vor, wenn ich einen Test erstelle?
-          How do I record an oral exam in OpenOlat? : Wie protokolliere ich eine mündliche Prüfung in OpenOlat?
-          How do I set up document submission options? : Wie kann ich Abgabemöglichkeiten für Dokumente einrichten?
-          How do I use course element "selection"? : Wie verwende ich den Kursbaustein "Auswahl"?
-          How do I use the language adaptation tool? : Wie verwende ich das Sprachanpassungswerkzeug?
-          How do I correct a test anonymously in OpenOlat? : Wie macht man in OpenOlat eine anonyme Test-Korrektur?
           How-to... : How-to...
-          How to customize the course design with CSS : Wie kann ich eigenes CSS für das Kursdesign verwenden?
-          How to use the same files in several courses : Wie kann ich dieselben Dateien in mehreren Kursen einsetzen?
           HTML Page : HTML-Seite
           Implementation : Durchführung
           Implementations : Durchführungen
@@ -409,7 +373,6 @@ plugins:
           Info : Info
           Info messages : Mitteilungen
           Info page : Infoseite
-          Information on learning progress : Informationen zum Lernfortschritt
           Information on OpenOlat : Informationen zu OpenOlat
           Instant Messaging : Instant Messaging
           Introduction for authors : Einführung für Autor:innen
@@ -439,7 +402,6 @@ plugins:
           Library : Bibliothek
           License: Lizenz
           Licenses : Lizenzen
-          Life cycle management : Lebenszyklen managen
           Life cycles  : Lebenszyklen
           Line manager : Linienvorgesetzte(r)
           Link list : Linkliste
@@ -453,7 +415,6 @@ plugins:
           LTI : LTI
           LTI 1.3 Integrations: LTI 1.3 Integrationen
           LTI Page : LTI-Seite
-          Making successes and achievements visible : Erfolge und Leistungen sichtbar machen
           Manage user settings : Kontoeinstellungen verwalten
           Management : Verwaltung
           Managing members : Mitglieder verwalten
@@ -502,10 +463,8 @@ plugins:
           My course : Mein Kurs
           My entries : Meine Einträge
           My binders : Meine Mappen
-          My first course : Mein erster Kurs
           Navigation : Navigation
           Notes : Notizen
-          Offer Courses : Kurse anbieten
           Offering in the catalog : Im Katalog anbieten
           Offers : Angebote
           Offer concepts : Angebotskonzepte
@@ -527,7 +486,6 @@ plugins:
           Participant : Teilnehmer:in
           Participant view : Teilnehmeransicht
           Participants : Teilnehmer:innen
-          Participant Administration : Teilnehmeradministration
           Participant Folder : Teilnehmer Ordner
           Participant list : Liste der Teilnehmer:innen
           Passkey : Passkey
@@ -541,7 +499,6 @@ plugins:
           Personal Menu : Persönliche Werkzeuge
           Personal menu : Persönliches Menü
           Personal menu and general components: Persönliches Menü und allgemeine Funktionen
-          Planning :  Planung
           Plan : Planen
           Planning tasks (to-dos) : Planungsaufgaben (To-dos)
           Platform-wide features : Übergreifende Funktionen
@@ -573,7 +530,6 @@ plugins:
           Recording absences : Absenzen erfassen
           Reference glossary : Referenzglossar
           Reminders : Erinnerung
-          Reduce storage consumption : Speicherverbrauch reduzieren
           Registration, Login and Logout : Registrierung, Login und Logout
           Release notes: Release Notes
           Reporting : Reporte
@@ -641,7 +597,6 @@ plugins:
           Terms of use :  Nutzungsbedingungen
           Test : Test
           Tests : Tests
-          Tests and Assessments : Tests und Prüfungen
           Test configuration : Testkonfiguration
           Test editor : Testeditor
           Test questions (QTI) : Testfragen (QTI)
@@ -658,7 +613,6 @@ plugins:
           To-dos in the course : To-dos im Kurs
           Topic assignment : Themenvergabe
           Topic Broker : Themenbörse
-          Transfer files using WebDAV : Dateien mittels WebDAV übertragen
           Toolbar : Toolbar
           Tools : Werkzeuge
           Types of Course Element : Kursbausteine
@@ -688,12 +642,10 @@ plugins:
           Virtual classrooms : Virtuelle Klassenzimmer
           WebDAV : WebDAV
           Web Catalog : Web-Katalog
-          Which folders can I use to share documents? : Mit welchen Ordnern kann ich Dokumente anbieten?
           Whiteboard : Whiteboard
           Wiki : Wiki
           Work on (participants) : Bearbeiten (Teilnehmende)
           Working areas : Arbeitsbereiche
-          Working Processes : Allgemeine Arbeitsweisen
           Working With Course Elements : Arbeiten mit Kursbausteinen
           Working with media files : Arbeiten mit Mediendateien
           Working with tables : Mit Tabellen arbeiten
