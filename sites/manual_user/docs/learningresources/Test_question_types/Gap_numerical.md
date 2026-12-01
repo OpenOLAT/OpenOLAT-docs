@@ -1,6 +1,6 @@
 # :o_icon_o_mi_qtinumerical: Gap FIB numerical {: #numeric_input}
 
-With a gap FIB numerical you check calculation results and other numbers in a text. It is built like the [Gap FIB text](Gap_text.md): you write a text and set gaps in it, but you enter a number as the solution. You write the text in the "Question" field. There you insert gaps with the icon with the calculator ("Gap FIB numerical"); this opens the "Create gap" dialog. Click an existing gap to open the "Edit gap" dialog.
+With a gap FIB numerical you check calculation results and other numbers in a text. It is built like the [Gap FIB text](Gap_text.md): you write a text and set gaps in it, but you enter a number as the solution. You write the text in the tab "Gap FIB numerical" in the "Question" field. There you insert gaps with the icon with the calculator ("Gap FIB numerical"); this opens the "Create gap" dialog. Click an existing gap to open the "Edit gap" dialog.
 
 In the test editor, owners of the test, administrators and learning resource managers add the question under `Test > Administration > Test editor > Add elements > Gap FIB numerical`. In the [question bank](../../area_modules/Question_Bank_Create_Questions.md) you choose the type under `Question bank > My questions > Create question` in the "Type" field.
 

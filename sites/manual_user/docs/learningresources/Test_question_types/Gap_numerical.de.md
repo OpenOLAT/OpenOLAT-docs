@@ -1,6 +1,6 @@
 # :o_icon_o_mi_qtinumerical: Lückentext numerisch {: #numeric_input}
 
-Mit einem Lückentext numerisch prüfen Sie Rechenergebnisse und andere Zahlen in einem Text. Aufgebaut ist er wie der [Lückentext](Gap_text.de.md): Sie schreiben einen Text und setzen darin Lücken, als Lösung tragen Sie aber eine Zahl ein. Den Text schreiben Sie im Feld "Frage". Lücken fügen Sie dort mit dem Icon mit dem Taschenrechner ("Lückentext numerisch") ein, dabei öffnet sich der Dialog "Lücke erstellen". Mit einem Klick auf eine bestehende Lücke öffnen Sie den Dialog "Lücke bearbeiten".
+Mit einem Lückentext numerisch prüfen Sie Rechenergebnisse und andere Zahlen in einem Text. Aufgebaut ist er wie der [Lückentext](Gap_text.de.md): Sie schreiben einen Text und setzen darin Lücken, als Lösung tragen Sie aber eine Zahl ein. Den Text schreiben Sie im Tab "Lückentext numerisch" im Feld "Frage". Lücken fügen Sie dort mit dem Icon mit dem Taschenrechner ("Lückentext numerisch") ein, dabei öffnet sich der Dialog "Lücke erstellen". Mit einem Klick auf eine bestehende Lücke öffnen Sie den Dialog "Lücke bearbeiten".
 
 Im Testeditor fügen Besitzer:innen des Tests, Administrator:innen und Lernressourcenverwalter:innen die Frage unter `Test > Administration > Testeditor > Elemente hinzufügen > Lückentext numerisch` hinzu. Im [Fragenpool](../../area_modules/Question_Bank_Create_Questions.de.md) wählen Sie den Typ unter `Fragenpool > Meine Fragen > Frage erstellen` im Feld "Fragetyp".
 
