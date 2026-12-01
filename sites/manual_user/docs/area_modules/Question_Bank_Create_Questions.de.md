@@ -95,7 +95,7 @@ Ist eine Frage in einer ersten Version fertig, geben Sie sie in einen Beurteilun
 
 ## Frage in den Pool freigeben {: #share_in_pool}
 
-![Geöffnetes Menü Freigeben mit Export, In Pool freigeben und In Gruppe freigeben, so finden Sie, wo Sie Ihre Frage in einen Pool freigeben](assets/question_create_share_in_pool_v1_de.png){ class="shadow lightbox" title="Menü Freigeben in der Detailansicht einer Frage" }
+![Geöffnetes Menü Freigeben mit Export, In Pool freigeben und In Gruppe freigeben, so finden Sie, wo Sie Ihre Frage in einen Pool freigeben](assets/question_create_share_in_pool_v2_de.png){ class="shadow lightbox" title="Menü Freigeben in der Detailansicht einer Frage · 2026.12.01" }
 
 Die Pools legen Administrator:innen und [Poolverwalter:innen](Question_Bank_Administration.de.md#pool) an, oft mehrere. Als Autor:in einer Frage entscheiden Sie in der [Detailansicht](Item_Detailed_View.de.md) der Frage, in welchen Pool Sie sie freigeben. Die Detailansicht öffnen Sie mit einem Klick auf den Titel der Frage in der Tabelle. Dort wählen Sie in der Toolbar: `Freigeben > In Pool freigeben`.
 

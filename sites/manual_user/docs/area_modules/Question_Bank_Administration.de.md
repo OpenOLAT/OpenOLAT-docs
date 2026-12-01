@@ -63,7 +63,7 @@ Diese Personen fügen Sie dem Pool über den Link "Besitzer:innen" hinzu. Danach
 
 Pools erstellen nur Administrator:innen und Poolverwalter:innen mit dem Recht für die Pool-Verwaltung. Für einen selbst gewählten Personenkreis geben Autor:innen ihre Fragen stattdessen für eine [Gruppe](../groups/index.de.md) frei. Solche Gruppenfreigaben erscheinen mit dem nebenstehenden Icon.
 
-![Bereich Freigaben mit zwei Pools und einer Gruppe, die Symbole für Pool und Gruppenfreigabe sind markiert, so unterscheiden Sie einen Pool von einer Gruppenfreigabe am Symbol vor dem Namen](assets/question_bank_administration_pool_type_v1_de.png){ class="shadow lightbox" title="Bereich Freigaben im Fragenpool" }
+![Bereich Freigaben mit den Pools und einer Gruppe, ein Pool und die Gruppe sind mit ihren Symbolen markiert, so unterscheiden Sie einen Pool von einer Gruppenfreigabe am Symbol vor dem Namen](assets/question_bank_administration_pool_type_v2_de.png){ class="shadow lightbox" title="Bereich Freigaben im Fragenpool · 2026.12.01" }
 
 [Zum Seitenanfang ^](#question_bank_administration)
 
@@ -101,7 +101,7 @@ Beim [Excelimport](Question_Bank_Import_Questions.de.md#excelimport) legt die Ze
 
 ### Stufe {: #level}
 
-![Seite Stufe mit dem Button Stufe erstellen und den drei Stufen Grundstufe, Aufbaustufe und Expertenstufe mit Übersetzung und Löschen, so sehen Sie, wo Sie Stufen anlegen und übersetzen](assets/question_bank_administration_level_v1_de.png){ class="shadow lightbox" title="Seite Stufe im Bereich Administration" }
+![Seite Stufe mit dem Button Stufe erstellen und der Tabelle der Stufen mit den Spalten Stufe, Übersetzung und Löschen, so sehen Sie, wo Sie Stufen anlegen und übersetzen](assets/question_bank_administration_level_v2_de.png){ class="shadow lightbox" title="Seite Stufe im Bereich Administration · 2026.12.01" }
 
 Mit Stufen ordnen Sie Fragen zusätzlich ein, vergleichbar mit einer Schwierigkeitsstufe. Hier erstellen Sie die Stufen, die den Ausbildungsleveln in Ihrem Kontext entsprechen.
 

@@ -54,7 +54,7 @@ Gruppenmitglieder der von Ihnen ausgewählten Gruppen erhalten dadurch Zugriff a
 
 Wurden eine oder mehrere Fragen für eine oder mehrere Gruppen freigegeben, erscheinen die Gruppennamen im Menü des Fragenpools unter "Freigaben".
 
-![Bereich Freigaben markiert mit zwei Pools und der Gruppe Study group 2, für die Fragen freigegeben sind](assets/question_bank_use_questions_share_in_group_v1_de.png){ class="shadow lightbox" title="Bereich Freigaben im Fragenpool" }
+![Markierter Bereich Freigaben mit seinen Pools und die markierte Gruppe Handbook 740 Calendar, so finden Sie die Gruppen, für die Fragen freigegeben sind](assets/question_bank_use_questions_share_in_group_v2_de.png){ class="shadow lightbox" title="Bereich Freigaben im Fragenpool · 2026.12.01" }
 
 **In Pool freigeben**
 
