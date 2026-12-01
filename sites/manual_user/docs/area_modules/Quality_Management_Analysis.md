@@ -43,11 +43,11 @@ An analysis can only be created from data collections/reports that are based on 
 
 ## Analyzing data collections {: #analyzing_data_collections}
 
-As soon as the analysis tool is called up, an analysis is created "on the fly".
+As soon as you open the analysis tool, OpenOlat compiles the analysis from the current data.
 
-The analysis tool evaluates the data from various [data collections](Quality_Management_Data_Collections.md). It is the same data that is used for the individual reports.
+The analysis tool evaluates the data from various [data collections](Quality_Management_Data_Collections.md). It is the same data that the report of a single data collection uses.
 
-Quality managers have access to the reports at all times, even while a data collection is still running and further survey results may be received.
+Quality managers and administrators have access to the reports at all times, even while a data collection is still running and further survey results may be received.
 In analyses, which correspond to a "collective report" from several data collections, on the other hand, only finished data collections are displayed.
 
 [To the top of the page ^](#Quality_Management_Analysis)
@@ -63,7 +63,7 @@ The following rules apply to the data basis of an analysis:
 
 * For both data collections and analyses, only data originating from the organisation of the quality manager is taken into account.
 
-* Filters can be used to make a selection. The data collections defined in the filter are then taken into account as the data source for analyses. If there is no restriction by a filter, all data collections made with this form are taken into account.
+* Filters can be used to make a selection. The data collections defined in the filter are then taken into account as the data source for analyses. If there is no restriction by a filter, OpenOlat takes into account all data collections carried out with the form of this analysis.
 
 ![Filter area with data collections from and to, topic, organisation and role of the participants, opened via the button Filter at the top right](assets/quality_management_analysis_filter_v1_de.png){ class="shadow lightbox" title="Tab Overview of an analysis" }
 
@@ -74,13 +74,13 @@ The following rules apply to the data basis of an analysis:
 
 ## Who has access to analyses? {: #access}
 
-Only quality managers and principals have access to analyses.
+Quality managers, administrators and principals access analyses. Principals only view the analyses. A view captures the selected filters and settings of an analysis. Quality managers and administrators save and delete views ("Save view", "Delete view").
 
 You can access the analyses via the main navigation under:<br>
 `Quality management > Analysis`
 
 If organisations are used, the following applies: <br>
-For both data collections and analyses, quality managers can only analyze their own organisation.
+For both data collections and analyses, quality managers only see the data of the organisations for which they have the role.
 
 [To the top of the page ^](#Quality_Management_Analysis)
 
@@ -190,7 +190,7 @@ These tools enable comparisons.
 ---
 
 
-## Analysis: Tab Trend {: #tab_trend}
+## Analysis: Tab Trend [:octicons-tag-16:{ title="from Release 13.2 (OO-3777)" }](https://track.frentix.com/issue/OO-3777) {: #tab_trend}
 
 In the **heat map** you can see whether an **overall rating** is good or bad over the entire period.
 
@@ -219,11 +219,12 @@ Several buttons are available at the top right for exporting (pdf, Excel) and pr
 
 ## Analysis for organisations {: #analysis_for_org_units}
 
-In order for an analysis to be made for a specific organisation, an already **activated module "Organisations"** is required.
+An analysis for a specific organisation requires the module "Organisations". System administrators switch it on in the system administration:<br>
+`Administration > Modules > Organisations`
 
-The role Quality manager can then be assigned for individual organisations. This means that the access options of the quality managers can also be restricted to their respective organisation.
+The role Quality manager can then be assigned for individual organisations. Quality managers then only access the data of the organisations for which they have the role. The page [Roles and Rights](../basic_concepts/Roles/index.md#orgunit) describes how you limit a role to an organisation.
 
-If quality managers have permissions and access to several or all organisations, they can restrict the survey to the desired organisations when creating data collections. To do this, they make a corresponding entry in the tab "Configuration" of the data collection.
+If quality managers have access to several or all organisations, they restrict the survey to the desired organisations when creating a data collection. To do this, they select the organisations in the field "Organisations" in the tab "Configuration" of the data collection.
 
 ![Drop-down Organisations with OpenOLAT and three subordinate organisations highlighted](assets/quality_management_analysis_orgunit_v1_de.png){ class="shadow lightbox" title="Tab Configuration of a data collection" }
 
@@ -239,6 +240,7 @@ If quality managers have permissions and access to several or all organisations,
 [The form editor >](../learningresources/Form_Editor/index.md)<br>
 [Quality Management: Overview >](Quality_Management/index.md)<br>
 [The form element rubric >](../learningresources/Form_Element_Rubric.md)<br>
-[Quality Management: Data Collection Generators >](Quality_Management_Data_Collection_Generators.md)
+[Quality Management: Data Collection Generators >](Quality_Management_Data_Collection_Generators.md)<br>
+[Roles and Rights: Which roles are available? >](../basic_concepts/Roles/index.md)
 
 [To the top of the page ^](#Quality_Management_Analysis)

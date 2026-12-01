@@ -43,12 +43,12 @@ Eine Analyse kann nur aus Datenerhebungen/Reports erstellt werden, die das gleic
 
 ## Analysieren von Datenerhebungen {: #analyzing_data_collections}
 
-Sobald das Analyse-Werkzeug aufgerufen wird, wird "on the fly" eine Analyse erstellt.
+Sobald Sie das Analyse-Werkzeug öffnen, stellt OpenOlat die Analyse aus den aktuellen Daten zusammen.
 
-Das Analyse-Werkzeug wertet die Daten aus verschiedenen [Datenerhebungen](Quality_Management_Data_Collections.de.md) aus. Es sind die gleichen Daten, wie sie für Einzelreports verwendet werden.
+Das Analyse-Werkzeug wertet die Daten aus verschiedenen [Datenerhebungen](Quality_Management_Data_Collections.de.md) aus. Es sind die gleichen Daten, die auch der Report einer einzelnen Datenerhebung verwendet.
 
-Qualitätsmanager:innen haben jederzeit Zugriff auf die Reports, auch während eine Datenerhebung noch läuft und weitere Befragungsergebnisse eingehen können.
-In Analysen, die ja einem "Sammelreport" aus mehreren Datenerhebungen entsprechen, werden dagegen nur abgeschlossene Datenerhebungen angezeigt.
+Qualitätsverwalter:innen und Administrator:innen haben jederzeit Zugriff auf die Reports, auch während eine Datenerhebung noch läuft und weitere Befragungsergebnisse eingehen können.
+In Analysen, die einem "Sammelreport" aus mehreren Datenerhebungen entsprechen, werden dagegen nur abgeschlossene Datenerhebungen angezeigt.
 
 [Zum Seitenanfang ^](#Quality_Management_Analysis)
 
@@ -61,9 +61,9 @@ Für die Datengrundlage einer Analyse gelten die folgenden Regeln:
 
 * Für Analysen werden nur aus bereits beendeten [Datenerhebungen](Quality_Management_Data_Collections.de.md) Daten berücksichtigt. (Eine Datenerhebung schliesst sich am Ende des definierten Zeitfensters selbst ab.)
 
-* Sowohl bei Datenerhebungen als auch bei Analysen werden nur Daten berücksichtigt, die der Organisation der Qualitätsmanager:in entstammen.
+* Sowohl bei Datenerhebungen als auch bei Analysen werden nur Daten berücksichtigt, die der Organisation der Qualitätsverwalter:in entstammen.
 
-* Mit Filtern kann eine Auswahl getroffen werden. Für Analysen werden dann die im Filter definierten Erhebungen als Datenquelle berücksichtigt. Wenn keine Eingrenzung durch einen Filter besteht, werden alle Erhebungen berücksichtigt, die mit diesem Formular gemacht wurden.
+* Mit Filtern kann eine Auswahl getroffen werden. Für Analysen werden dann die im Filter definierten Erhebungen als Datenquelle berücksichtigt. Wenn keine Eingrenzung durch einen Filter besteht, berücksichtigt OpenOlat alle Erhebungen, die mit dem Formular dieser Analyse durchgeführt wurden.
 
 ![Filterbereich mit Datenerhebungen von und bis, Beurteilungsgegenstand, Organisation und Rolle der Teilnehmer:innen, geöffnet über den Button Filter rechts oben](assets/quality_management_analysis_filter_v1_de.png){ class="shadow lightbox" title="Tab Übersicht einer Analyse" }
 
@@ -74,13 +74,13 @@ Für die Datengrundlage einer Analyse gelten die folgenden Regeln:
 
 ## Wer hat Zugriff auf Analysen? {: #access}
 
-Auf Analysen haben nur Qualitätsmanager:innen und Principals Zugriff.
+Auf Analysen greifen Qualitätsverwalter:innen, Administrator:innen und Principals zu. Principals sehen die Analysen nur. Eine Ansicht hält die gewählten Filter und Einstellungen einer Analyse fest. Ansichten speichern und löschen ("Ansicht speichern", "Ansicht löschen") Qualitätsverwalter:innen und Administrator:innen.
 
 Sie können die Analysen über die Hauptnavigation aufrufen unter:<br>
 `Qualitätsmanagement > Analyse`
 
 Werden Organisationen genutzt, dann gilt: <br>
-Sowohl bei Datenerhebungen als auch bei Analysen können Qualitätsmanager:innen jeweils nur die eigene Organisation analysieren.
+Sowohl bei Datenerhebungen als auch bei Analysen sehen Qualitätsverwalter:innen nur die Daten der Organisationen, für die sie die Rolle haben.
 
 [Zum Seitenanfang ^](#Quality_Management_Analysis)
 
@@ -190,7 +190,7 @@ Mit diesen Hilfsmitteln wird ein Vergleichen ermöglicht.
 ---
 
 
-## Analyse: Tab Trend {: #tab_trend}
+## Analyse: Tab Trend [:octicons-tag-16:{ title="ab Release 13.2 (OO-3777)" }](https://track.frentix.com/issue/OO-3777) {: #tab_trend}
 
 In der **Heatmap** sieht man ob eine **Gesamtbewertung** über die gesamte Zeitdauer gut oder schlecht ist.
 
@@ -219,11 +219,12 @@ Für Export (pdf, Excel) und Ausdruck der erstellten Analysen stehen rechts oben
 
 ## Analyse für Organisationen {: #analysis_for_org_units}
 
-Damit eine Analyse für eine bestimmte Organisation gemacht werden kann, ist als Voraussetzung ein bereits **aktiviertes Modul "Organisationen"** erforderlich.
+Eine Analyse für eine bestimmte Organisation setzt das Modul "Organisationen" voraus. Systemadministrator:innen schalten es in der System-Administration ein:<br>
+`Administration > Module > Organisationen`
 
-Die Rolle Qualitätsmanager:in kann dann für einzelne Organisationen vergeben werden. Dadurch sind die Zugriffsmöglichkeiten der Qualitätsmanager:innen auch auf ihre jeweilige Organisation einschränkbar.
+Die Rolle Qualitätsverwalter:in lässt sich dann für einzelne Organisationen vergeben. So greifen Qualitätsverwalter:innen nur auf die Daten der Organisationen zu, für die sie die Rolle haben. Wie Sie eine Rolle auf eine Organisation begrenzen, beschreibt die Seite [Rollen und Rechte](../basic_concepts/Roles/index.de.md#orgunit).
 
-Haben Qualitätsmanager:innen Berechtigungen und Zugriff auf mehrere oder alle Organisationen, dann können sie beim Erstellen von Datenerhebungen die Befragung auf die gewünschten Organisationen einschränken. Sie machen dazu eine entsprechende Angabe im Tab "Konfiguration" der Datenerhebung.
+Haben Qualitätsverwalter:innen Zugriff auf mehrere oder alle Organisationen, schränken sie beim Erstellen einer Datenerhebung die Befragung auf die gewünschten Organisationen ein. Dazu wählen sie im Tab "Konfiguration" der Datenerhebung im Feld "Organisationen" die Organisationen aus.
 
 ![Auswahlliste Organisationen mit OpenOLAT und drei untergeordneten Organisationen markiert](assets/quality_management_analysis_orgunit_v1_de.png){ class="shadow lightbox" title="Tab Konfiguration einer Datenerhebung" }
 
@@ -239,6 +240,7 @@ Haben Qualitätsmanager:innen Berechtigungen und Zugriff auf mehrere oder alle O
 [Der Formulareditor >](../learningresources/Form_Editor/index.de.md)<br>
 [Qualitätsmanagement: Übersicht >](Quality_Management/index.de.md)<br>
 [Das Formular-Element Rubrik >](../learningresources/Form_Element_Rubric.de.md)<br>
-[Qualitätsmanagement: Datenerhebungsgeneratoren >](Quality_Management_Data_Collection_Generators.de.md)
+[Qualitätsmanagement: Datenerhebungsgeneratoren >](Quality_Management_Data_Collection_Generators.de.md)<br>
+[Rollen und Rechte: Welche Rollen gibt es? >](../basic_concepts/Roles/index.de.md)
 
 [Zum Seitenanfang ^](#Quality_Management_Analysis)

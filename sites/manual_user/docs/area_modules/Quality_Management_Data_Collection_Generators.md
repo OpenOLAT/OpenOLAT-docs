@@ -98,7 +98,7 @@ The dispatch date of the second reminder is calculated in the same way as for re
 An implementation format can be specified for courses in the metadata. It is possible to exclude certain [implementation formats](../../manual_admin/administration/Modules_Course.md#implementation_formats) from generated data collections, e.g. if examination courses are not to be included.
 
 #### Limit edit rights {: #course_limit_edit_rights }
-If you tick "Only quality managers can edit", the planned data collections of this generator can only be edited in the Quality management module. In the [data collection preview](Quality_Management_Data_Collection_Preview.md) of a course and in the Course Planner, they can then only be viewed.
+If you tick "Only quality managers can edit", the planned data collections of this generator can only be edited in the Quality management module. In the [data collection preview](Quality_Management_Data_Collection_Preview.md) of a course and in the Course Planner, they can then only be viewed. Like all settings of the generator, the checkbox can only be ticked or cleared while the generator is [switched off](#activate_QMgenerator).
 
 
 ### Tab "Report access"

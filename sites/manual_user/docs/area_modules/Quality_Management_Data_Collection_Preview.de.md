@@ -6,13 +6,13 @@ Datenerhebungen können auch automatisch durchgeführt werden, deshalb gibt die 
 Die Datenerhebungsvorschau wird nach der [Aktivierung](../../manual_admin/administration/Modules_Quality_Management.de.md) angezeigt
 
 * in Kursen [(Siehe Datenerhebungsvorschau im Kurs)](../learningresources/Data_Collection_Previews.de.md)
-* in Curricula
+* in Produkten im Course Planner
 * im Modul "Qualitätsmanagement"
 
 
-Wird die Option aktiviert, ist für Kursbesitzer:innen und Betreuer:innen im Menü der **Kurs-Administration** die Option "Datenerhebungsvorschau" angezeigt. Dort können die geplanten Erhebungen eingesehen werden, die diesen einzelnen Kurs betreffen. Kursbesitzer:innen können Bearbeitungen vornehmen, für die anderen Personen mit Zugriff ist diese Vorschau rein informativ.
+Wird die Option aktiviert, erscheint im Menü der **Kurs-Administration** der Eintrag "Datenerhebungsvorschau" für Besitzer:innen und Betreuer:innen des Kurses sowie für Administrator:innen, Lernressourcenverwalter:innen und Principals. Dort sehen sie die geplanten Erhebungen, die diesen einzelnen Kurs betreffen. Besitzer:innen, Administrator:innen und Lernressourcenverwalter:innen verschieben dort den Beginn einer geplanten Erhebung oder setzen den Kurs auf die Negativliste des Generators. Für Betreuer:innen und Principals ist diese Vorschau rein informativ.
 
-Ausserdem kann die **Datenerhebungsvorschau in Curricula** aufgerufen werden und zeigt dort alle Erhebungen, die eines der Curriculumelemente betreffen.
+Ausserdem kann die **Datenerhebungsvorschau in Produkten** im Course Planner aufgerufen werden und zeigt dort alle Erhebungen, die eines der Elemente des Produkts betreffen.
 
 Die **Datenerhebungsvorschau im Modul "Qualitätsmanagement"** bezieht sich auf **alle** geplanten Erhebungen, also auf
 

@@ -98,7 +98,7 @@ Das Versanddatum der zweiten Erinnerung wird gleich berechnet wie bei der Erinne
 Zu Kursen kann in den Metadaten ein Durchführungsformat angegeben werden. Es besteht die Möglichkeit, bei erzeugten Datenerhebungen bestimmte [Durchführungsformate](../../manual_admin/administration/Modules_Course.de.md#implementation_formats) auszuschliessen, z.B. wenn Prüfungskurse nicht berücksichtigt werden sollen.
 
 #### Bearbeitung einschränken {: #course_limit_edit_rights }
-Setzen Sie das Häkchen bei "Nur Qualitätsverwalter:innen können bearbeiten", lassen sich die geplanten Datenerhebungen dieses Generators nur noch im Modul Qualitätsmanagement bearbeiten. In der [Datenerhebungsvorschau](Quality_Management_Data_Collection_Preview.de.md) eines Kurses und im Course Planner sind sie dann nur noch zu sehen.
+Setzen Sie das Häkchen bei "Nur Qualitätsverwalter:innen können bearbeiten", lassen sich die geplanten Datenerhebungen dieses Generators nur noch im Modul Qualitätsmanagement bearbeiten. In der [Datenerhebungsvorschau](Quality_Management_Data_Collection_Preview.de.md) eines Kurses und im Course Planner sind sie dann nur noch zu sehen. Wie alle Einstellungen des Generators lässt sich das Häkchen nur setzen oder entfernen, solange der Generator [ausgeschaltet](#activate_QMgenerator) ist.
 
 
 ### Tab "Berechtigungen Report"

@@ -28,13 +28,13 @@ Mit der Datenerhebungsvorschau sehen die Verantwortlichen eines Kurses früh, we
 * in Produkten
 * im Modul "Qualitätsmanagement"
 
-Im Kurs erscheint im Menü der Kurs-Administration der Eintrag "Datenerhebungsvorschau" für Besitzer:innen und Betreuer:innen des Kurses sowie für Administrator:innen, Lernressourcenverwalter:innen und Principals. Dort sehen sie die geplanten Erhebungen, die diesen Kurs betreffen. Im Kurs ist die Vorschau rein informativ. Bearbeiten können die Erhebungen nur Qualitätsverwalter:innen.
+Im Kurs erscheint im Menü der Kurs-Administration der Eintrag "Datenerhebungsvorschau" für Besitzer:innen und Betreuer:innen des Kurses sowie für Administrator:innen, Lernressourcenverwalter:innen und Principals. Dort sehen sie die geplanten Erhebungen, die diesen Kurs betreffen. Besitzer:innen, Administrator:innen und Lernressourcenverwalter:innen verschieben dort den Beginn einer geplanten Erhebung (das Ende verschiebt sich mit) oder setzen den Kurs auf die Negativliste des Generators. Für Betreuer:innen und Principals ist die Vorschau rein informativ. Setzt eine Qualitätsverwalter:in in einem Datenerhebungsgenerator das Häkchen bei "Nur Qualitätsverwalter:innen können bearbeiten", sind dessen geplante Erhebungen im Kurs für alle nur noch zu sehen.
 
 Siehe [Benutzerhandbuch](../../manual_user/learningresources/Data_Collection_Previews.de.md)
 
-Ausserdem kann die Datenerhebungsvorschau in Produkten im Course Planner aufgerufen werden und zeigt dort alle Erhebungen, die eines der Elemente betreffen.
+Ausserdem kann die Datenerhebungsvorschau in Produkten im Course Planner aufgerufen werden und zeigt dort alle Erhebungen, die eines der Elemente des Produkts betreffen.
 
-Die Datenerhebungsvorschau im Modul "Qualitätsmanagement" bezieht sich auf alle geplanten Erhebungen (nicht nur auf einzelne Kurse). 
+Die Datenerhebungsvorschau im Modul "Qualitätsmanagement" bezieht sich auf alle geplanten Erhebungen (nicht nur auf einzelne Kurse). Qualitätsverwalter:innen und Administrator:innen öffnen sie auf der Startseite des Qualitätsmanagements im Abschnitt "Datenerhebungsvorschau".
 
 
 ## Massnahmen To-dos [:octicons-tag-16:{ title="ab Release 18.0 (OO-6781)" }](https://track.frentix.com/issue/OO-6781) {: #to_do}

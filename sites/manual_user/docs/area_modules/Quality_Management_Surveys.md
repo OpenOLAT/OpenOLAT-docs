@@ -28,11 +28,15 @@ When creating a data collection or a data collection generator, it is also possi
 
 ## Who creates the forms for quality management?
 
-All authors create form learning resources for quality management, not only persons with the role Quality manager. Every form an author creates can be used in quality management.
+All authors create form learning resources for quality management, not only persons with the role Quality manager. Every form an author creates can be used in quality management as soon as it is shared for this.
 
-Quality managers will often formulate their quality control questions themselves (i.e. create the learning resource themselves), but they can also integrate existing form learning resources of other authors into their data collections.<br>
-Conversely, the learning resources created for quality control are visible to all other authors. Editing rights, however, must be granted explicitly by the owners of a learning resource:<br>
-`Learning resource > Administration > Settings > Tab "Share" > Options under "Authors can ..."`
+Quality managers often formulate their quality control questions themselves and create the form learning resource for this themselves. They do not need the role Author for this: in the dialog for selecting the form ("Select form" for a data collection, "Select" for a generator), the buttons "Create" and "Import file" are available to them.
+
+Quality managers can also integrate existing form learning resources of other authors into their data collections. Such a form only appears in the selection dialog if it has the status "Published" and its owners have set the option "embed". If quality managers also have the role Author, they see such forms from the status "Review" onwards.
+
+Conversely, other authors only find the forms of the quality managers once their owners grant them at least one right. Owners of a learning resource set these shares here:<br>
+`Learning resource > Administration > Settings > Tab "Share" > Options under "Authors can ..."`<br>
+What the options "embed", "copy" and "export content" allow is described in the section [Administrative access](../learningresources/Access_configuration.md#administrative-release).
 
 
 ## What should a quality management form incorporate?

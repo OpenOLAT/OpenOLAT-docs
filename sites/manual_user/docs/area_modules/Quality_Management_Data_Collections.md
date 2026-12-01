@@ -28,7 +28,7 @@
 ---
 
 
-## Create new data collection {: #create_data_collections}
+## Create new data collection [:octicons-tag-16:{ title="from Release 13.0 (OO-3685)" }](https://track.frentix.com/issue/OO-3685) {: #create_data_collections}
 
 If you plan a survey, you create a data collection for it. Quality managers and administrators see the quality management in the main navigation and open the list of data collections there in the section "Data collections":<br>
 `Quality management > Data collections > Button "Create data collection"`
@@ -41,7 +41,7 @@ First, you select an existing form learning resource or create a new one.
 
 ![Form learning resources to choose from and the buttons Create and Import file](assets/quality_management_data_collection_select_form_v1_en.png){ class="shadow lightbox" title="Dialog Select form · 2026.11.09" }
 
-You then set up the data collection in five tabs. At the specified time, OpenOlat sends emails with a link to the form to the participants. At the end, OpenOlat generates a report which the persons named in the tab "Report access" can access. As soon as a report is available, the tab "Report" appears as well.
+You then set up the data collection in five tabs. At the specified time, OpenOlat sends emails with a link to the form to the participants. At the end, OpenOlat generates a report which the persons named in the tab "Report access" can access. Quality managers and administrators also see the tab "Report" with the current state as soon as the data collection is running.
 
 ![Title, period From and To, linked form, organisations, topic type and course, above it the five tabs and the status Preparation](assets/quality_management_data_collection_config_v1_en.png){ class="shadow lightbox" title="Tab Configuration of a data collection · 2026.11.09" }
 
@@ -90,18 +90,20 @@ b) and whether and how OpenOlat informs them.
 ![Role table with the columns Online access, Action to-do, Email when done and Email in case of qualitative feedback, below it the section Individual users](assets/quality_management_data_collection_tab_permission_report_v2_en.png){ class="shadow lightbox" title="Tab Report access of a data collection · 2026.11.09" }
 
 
-* Column **Online access:**<br>The recipients named in the 1st column access the reports online.
-* Column **Action to-do:**<br>Defines what the recipients named in the 1st column may do with the action to-dos of the data collection: "No access", "All readable, my editable", "My editable and create new ones", "All editable and create new ones" or "Full access".
-* Column **Email when done:**<br>Defines whether the recipients named in the 1st column receive an email as soon as OpenOlat has generated the report: "Always", "Never", "Insufficient" or "Insufficient or neutral". When the last two settings trigger an email is described under "Conditions for an email notification".
-* Column **Email in case of qualitative feedback:**<br>The recipients named in the 1st column receive an email as soon as OpenOlat has generated the report and the respondents have filled in text fields in the form or uploaded a file.
+The column "Role" names the recipients, for example "Invited user", "Participating user" or "Individual users". Which other roles appear there depends on the topic of the data collection.
+
+* Column **Online access:**<br>The recipients named in the column "Role" access the reports online.
+* Column **Action to-do:**<br>Defines what the recipients named in the column "Role" may do with the action to-dos of the data collection: "No access", "All readable, my editable", "My editable and create new ones", "All editable and create new ones" or "Full access".
+* Column **Email when done:**<br>Defines whether the recipients named in the column "Role" receive an email as soon as OpenOlat has generated the report: "Always", "Never", "Insufficient" or "Insufficient or neutral". When the last two settings trigger an email is described under "Conditions for an email notification".
+* Column **Email in case of qualitative feedback:**<br>The recipients named in the column "Role" receive an email as soon as OpenOlat has generated the report and the respondents have filled in text fields in the form or uploaded a file.
 * Section **Individual users:**<br>Here you grant access to freely chosen users who do not have it through a role.
 
 
-Quality managers see the current status of the data collection even before it is finished.
+Quality managers and administrators see the current status of the data collection even before it is finished.
 
 **Conditions for an email notification**<br>
 Whether OpenOlat triggers an email with the settings "Insufficient" and "Insufficient or neutral" is calculated from the rubric elements of the form.<br>
-For each rubric, OpenOlat calculates the average from the answers to all questions. It assigns this average to a rating using the value ranges (scale) in the configuration of the rubric: "insufficient", "neutral" or "sufficient". If the average does not fall within any value range, for example because none are defined, the rating is "not rated".
+For each rubric, OpenOlat calculates the average from the answers of all respondents to all questions of the rubric. It assigns this average to a rating using the value ranges (scale) in the configuration of the rubric: "insufficient", "neutral" or "sufficient". If the average does not fall within any value range, for example because none are defined, the rating is "not rated".
 
 **Example:**
 
@@ -115,7 +117,7 @@ For each rubric, OpenOlat calculates the average from the answers to all questio
 
 ### Tab "Report" {: #tab_report}
 
-As soon as a report is available, OpenOlat shows the tab "Report". It summarises the results of the data collection with their key figures. With "Print", "Export PDF" and "Export Excel" you output the report, for example for a meeting.
+As soon as the data collection is running, OpenOlat shows quality managers and administrators the tab "Report". It summarises the results of the data collection with their key figures. With "Print", "Export PDF" and "Export Excel" you output the report, for example for a meeting.
 
 ![Key figures of a finished data collection from title to processing time, above them the buttons Print, Export PDF and Export Excel and four sub-tabs](assets/quality_management_data_collection_report_v1_de.png){ class="shadow lightbox" title="Tab Report of a finished data collection" }
 

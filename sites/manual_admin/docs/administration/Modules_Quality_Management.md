@@ -26,13 +26,13 @@ With the data collection preview, the people in charge of a course see early whi
 * in products
 * in the "Quality management" module
 
-In the course, the entry "Data collection previews" appears in the menu of the course administration for owners and coaches of the course as well as for administrators, learning resource managers and principals. There they see the planned data collections that relate to this course. In the course, the preview is purely informative. Only quality managers can edit the data collections.
+In the course, the entry "Data collection previews" appears in the menu of the course administration for owners and coaches of the course as well as for administrators, learning resource managers and principals. There they see the planned data collections that relate to this course. Owners, administrators and learning resource managers move the start of a planned data collection there (the end moves along) or put the course on the negative list of the generator. For coaches and principals, the preview is purely informative. If a quality manager ticks "Only quality managers can edit" in a data collection generator, its planned data collections can only be viewed in the course by everyone.
 
 See [User manual](../../manual_user/learningresources/Data_Collection_Previews.md)
 
-In addition, the data collection preview can be called up in products in the Course Planner and shows all data collections that relate to one of the elements.
+In addition, the data collection preview can be called up in products in the Course Planner and shows all data collections that relate to one of the elements of the product.
 
-The data collection preview in the "Quality management" module refers to all planned data collections (not just individual courses).
+The data collection preview in the "Quality management" module refers to all planned data collections (not just individual courses). Quality managers and administrators open it on the start page of quality management in the section "Data collections previews".
 
 ## Action to-dos [:octicons-tag-16:{ title="from Release 18.0 (OO-6781)" }](https://track.frentix.com/issue/OO-6781) {: #to_do}
 

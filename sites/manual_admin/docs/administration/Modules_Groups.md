@@ -43,7 +43,7 @@ The data privacy settings apply **equally to courses and groups**. They control 
 
 Defines per role of the **inviting** person whether an email notification must be sent when manually adding someone to a course or group. If the option is not active for a role, sending the email is optional.
 
-Configurable roles: Users with no additional role, Authors, User managers, Role managers, Group managers, Learning resource managers, Question bank managers, Course planners, Selectus managers, Absence managers, Project managers, Quality managers, Line managers, Education managers, Principals, Administrators, System administrators.
+Configurable roles: Users with no additional role, Authors, Learning resource managers, Question bank managers, Line managers, Education managers, Course planners, Project managers, Absence managers, Quality managers, Selectus managers, User managers, Role managers, Group managers, Principals, Administrators, System administrators.
 
 ![Role lists for enforced e-mail notification and membership confirmation, 17 roles each](assets/module_groups_privacy_v2_en.png){ class="shadow lightbox" title="Data privacy section in the Groups module" }
 
@@ -57,7 +57,7 @@ Pending membership requests appear in the course area, in the group area, and on
 
     Pending memberships occupy places in the group. If a group has 5 places and 3 people have a pending invitation, only 2 places remain available for enrolment.
 
-Configurable roles: Users with no additional role, Authors, User managers, Role managers, Group managers, Learning resource managers, Question bank managers, Course planners, Selectus managers, Absence managers, Project managers, Quality managers, Line managers, Education managers, Principals, Administrators, System administrators.
+Configurable roles: Users with no additional role, Authors, Learning resource managers, Question bank managers, Line managers, Education managers, Course planners, Project managers, Absence managers, Quality managers, Selectus managers, User managers, Role managers, Group managers, Principals, Administrators, System administrators.
 
 !!! tip "Example view for a corresponding configuration for a course"
 

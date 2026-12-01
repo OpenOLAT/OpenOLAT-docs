@@ -43,9 +43,9 @@ Die Datenschutz-Einstellungen gelten für **Kurse und Gruppen gleichermassen**. 
 
 Legt pro Rolle der **einladenden** Person fest, ob beim manuellen Hinzufügen in einen Kurs oder eine Gruppe zwingend eine E-Mail-Benachrichtigung verschickt wird. Ist die Option für eine Rolle nicht aktiv, ist der E-Mail-Versand optional.
 
-Konfigurierbare Rollen: Benutzer:innen ohne zusätzliche Rolle, Autor:innen, Benutzerverwalter:innen, Rollenverwalter:innen, Gruppenverwalter:innen, Lernressourcenverwalter:innen, Poolverwalter:innen, Kursplaner:innen, Selectusverwalter:innen, Absenzenverwalter:innen, Projektverwalter:innen, Qualityverwalter:innen, Linienvorgesetzte, Ausbildungsverantwortliche, Principals, Administrator:innen, Systemadministrator:innen.
+Konfigurierbare Rollen: Benutzer:innen ohne zusätzliche Rolle, Autor:innen, Lernressourcenverwalter:innen, Poolverwalter:innen, Linienvorgesetzte, Ausbildungsverantwortliche, Kursplaner:innen, Projektverwalter:innen, Absenzenverwalter:innen, Qualitätsverwalter:innen, Selectusverwalter:innen, Benutzerverwalter:innen, Rollenverwalter:innen, Gruppenverwalter:innen, Principals, Administrator:innen, Systemadministrator:innen.
 
-![Rollenlisten für erzwungene E-Mail-Benachrichtigung und Mitgliedschaftsbestätigung, je 17 Rollen](assets/module_groups_privacy_v2_de.png){ class="shadow lightbox" title="Abschnitt Datenschutz im Modul Gruppen" }
+![Je 17 Rollen zum Ankreuzen für die erzwungene E-Mail-Benachrichtigung und für die Bestätigung der Mitgliedschaft, darunter Qualitätsverwalter:innen](assets/module_groups_privacy_v3_de.png){ class="shadow lightbox" title="Abschnitt Datenschutz im Modul Gruppen · 2026.12.01" }
 
 ### Bestätigung Mitgliedschaft erforderlich bei Einladung durch {: #accept_membership}
 
@@ -57,7 +57,7 @@ Ausstehende Mitgliedschaftsanfragen erscheinen im Kursbereich, im Gruppenbereich
 
     Ausstehende Mitgliedschaften belegen Plätze in der Gruppe. Wenn eine Gruppe 5 Plätze hat und 3 Personen mit ausstehender Einladung vorhanden sind, stehen für die Einschreibung noch 2 Plätze zur Verfügung.
 
-Konfigurierbare Rollen: Benutzer:innen ohne zusätzliche Rolle, Autor:innen, Benutzerverwalter:innen, Rollenverwalter:innen, Gruppenverwalter:innen, Lernressourcenverwalter:innen, Poolverwalter:innen, Kursplaner:innen, Selectusverwalter:innen, Absenzenverwalter:innen, Projektverwalter:innen, Qualityverwalter:innen, Linienvorgesetzte, Ausbildungsverantwortliche, Principals, Administrator:innen, Systemadministrator:innen.
+Konfigurierbare Rollen: Benutzer:innen ohne zusätzliche Rolle, Autor:innen, Lernressourcenverwalter:innen, Poolverwalter:innen, Linienvorgesetzte, Ausbildungsverantwortliche, Kursplaner:innen, Projektverwalter:innen, Absenzenverwalter:innen, Qualitätsverwalter:innen, Selectusverwalter:innen, Benutzerverwalter:innen, Rollenverwalter:innen, Gruppenverwalter:innen, Principals, Administrator:innen, Systemadministrator:innen.
 
 !!! tip "Beispielansicht bei einer entsprechenden Konfiguration für einen Kurs"
 

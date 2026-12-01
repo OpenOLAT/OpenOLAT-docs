@@ -1,10 +1,10 @@
 # Qualitätsmanagement: Übersicht {: #Quality_Management}
 
-Um Rückmeldung zur Qualität von Kursen oder des Unterrichts zu erhalten, werden in OpenOlat **Formulare** innerhalb von Kursen eingesetzt.
+Rückmeldung zur Qualität von Kursen oder des Unterrichts holen Sie in OpenOlat mit Formularen ein, entweder innerhalb eines Kurses oder kursübergreifend.
 
-Die Organisation von **Befragungen (Datenerhebungen)** mit diesen Formularen (insbesondere die Bestimmung des Zeitpunktes oder des Zeitfensters für die Befragung) kann durch ein **Zusatzmodul "Qualitätsmanagement"** kursübergreifend bewerkstelligt werden.
+Befragungen (Datenerhebungen) mit diesen Formularen organisieren Sie über mehrere Kurse hinweg mit dem Modul "Qualitätsmanagement". Dort legen Sie insbesondere fest, zu welchem Zeitpunkt oder in welchem Zeitfenster die Befragung läuft.
 
-Die **Auswertung** der ausgefüllten Formulare kann durch **Qualitätsmanager:innen** ebenfalls in diesem Modul gemacht werden. Die Daten werden dort in Tabellen und Diagrammen aufbereitet.
+Im selben Modul werten Qualitätsverwalter:innen die ausgefüllten Formulare aus. Das Modul bereitet die Daten in Tabellen und Diagrammen auf.
 
 
 ## Steckbrief
@@ -51,19 +51,21 @@ Der kursübergreifende Report baut dann auf mehreren Datenerhebungen auf.
 
 ## Das Modul "Qualitätsmanagement"
 
-Zu Ad-hoc-Datenerhebung (Fall 2) und regelmässiger Datenerhebung (Fall 3) wird das **Modul "Qualitätsmanagement"** verwendet. Es ermöglicht die Ergebnisse aus verschiedenen Kursen und Umfragen zusammen auszuwerten. Es greift von übergeordneter Stelle aus auf verschiedene Kurse zu und zieht sich die Ergebnisse der darin enthaltenen Umfragen (Formulare) zusammen.
+Zu Ad-hoc-Datenerhebung (Fall 2) und regelmässiger Datenerhebung (Fall 3) wird das **Modul "Qualitätsmanagement"** verwendet. Es ermöglicht die Ergebnisse aus verschiedenen Kursen und Umfragen zusammen auszuwerten. Dazu fasst es die Antworten auf die Formulare aus allen beteiligten Kursen zusammen.
 
 Das Modul kann automatisch Aufforderungen mit dem Link zu einer Befragung verschicken.
 
-Die Resultate können für definierbare Empfänger:innen freigeschaltet werden.
+Die Resultate können für definierbare Empfänger:innen freigeschaltet werden, im Tab ["Berechtigungen Report"](../Quality_Management_Data_Collections.de.md#tab_permission_report) einer Datenerhebung.
 
-Qualitätsmanager:innen finden die Option "Qualitätsmanagement" in der Hauptnavigation.
+Qualitätsverwalter:innen öffnen das Modul über den Eintrag "Qualitätsmanagement" in der Hauptnavigation. Wer diesen Eintrag sieht, legen Systemadministrator:innen bei der [Aktivierung des Bereichs](../../../manual_admin/administration/Modules_Quality_Management.de.md#site_activation) fest.
 
 ![Eintrag Qualitätsmanagement im Menü Mehr der Hauptnavigation markiert, darunter die Startseite des Qualitätsmanagements mit ihren sieben Abschnitten von Meine Umfragen bis Analyse](../assets/quality_management_access_v1_de.png){ class="shadow lightbox" title="Startseite des Qualitätsmanagements" }
 
-## Die Rolle "Qualitätsmanager:in"
+## Die Rolle "Qualitätsverwalter:in" {: #role_quality_manager}
 
-Da die Ergebnisse verschiedene Kurse betreffen oder kursunabhängig sind, werden die Umfrageergebnisse nicht durch die Kursbesitzer:innen oder Betreuer:innen ausgewertet. Deren Rechte gelten ja jeweils nur für einen bestimmten Kurs. Die Planung der Erhebungen und die kursübergreifende Auswertung wird einer eigenen Rolle "Qualitätsmanager:in" übertragen.
+Die Ergebnisse betreffen mehrere Kurse oder einen Gegenstand ausserhalb eines Kurses, etwa eine Organisation. Kursbesitzer:innen und Betreuer:innen werten sie deshalb nicht aus, denn ihre Rechte gelten nur für ihren eigenen Kurs. Die Planung der Erhebungen und die kursübergreifende Auswertung übernimmt eine eigene Rolle, die Qualitätsverwalter:in. Qualitätsverwalter:innen legen Datenerhebungen und Datenerhebungsgeneratoren an, werten Reports und Analysen aus und erstellen Massnahmen (To-dos). In vielen Organisationen heisst diese Aufgabe Qualitätsmanager:in, in OpenOlat heisst die Rolle Qualitätsverwalter:in. Unter diesem Wort finden Sie die Rolle auch in der Benutzerverwaltung, etwa in der [Kontosuche](../../../manual_admin/usermanagement/Search_Users.de.md#organizational-roles). Administrator:innen haben im Qualitätsmanagement dieselben Rechte.
+
+Welche Rollen es gibt und wie Sie eine Rolle auf eine Organisation begrenzen, beschreibt die Seite [Rollen und Rechte](../../basic_concepts/Roles/index.de.md#org).
 
 ## Bestandteile des Qualitätsmanagements
 
@@ -80,3 +82,11 @@ Das Modul "Qualitätsmanagement" in OpenOlat baut im Wesentlichen auf sechs Infr
 
 Das Modul "Qualitätsmanagement" schalten Systemadministrator:innen in der System-Administration ein:<br>
 `Administration > Module > Qualitätsmanagement`
+
+## Weiterführende Informationen {: #further_information}
+
+**Weiterführend**<br>
+[Formulare - Übersicht >](../../learningresources/Form/index.de.md)<br>
+[Kursbaustein "Umfrage" >](../../learningresources/Course_Element_Survey.de.md)
+
+[Zum Seitenanfang ^](#Quality_Management)

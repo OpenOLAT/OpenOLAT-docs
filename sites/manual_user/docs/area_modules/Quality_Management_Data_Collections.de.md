@@ -18,7 +18,7 @@
 * Zum festgelegten Zeitpunkt verschickt OpenOlat E-Mails mit einem Link auf die Formular-Lernressource.
 * Das Qualitätsmanagement wertet die Eingaben der Teilnehmer:innen aus, z.B. auch über verschiedene Kurse hinweg.
 * Am Ende erzeugt OpenOlat einen Report, auf den ein bestimmbarer Personenkreis Zugriff erhält.
-* Datenerhebungen legen Qualitätsmanager:innen und Administrator:innen im Qualitätsmanagement an.
+* Datenerhebungen legen Qualitätsverwalter:innen und Administrator:innen im Qualitätsmanagement an.
 
 ![Eine Formular-Lernressource wird in zwei Datenerhebungen mit je eigenem Personenkreis und Abgabetermin verwendet](assets/quality_management_scheme_data_collection_v1_de.png){ class="lightbox" title="Schema einer Datenerhebung" }
 
@@ -28,9 +28,9 @@
 ---
 
 
-## Neue Datenerhebung erstellen {: #create_data_collections}
+## Neue Datenerhebung erstellen [:octicons-tag-16:{ title="ab Release 13.0 (OO-3685)" }](https://track.frentix.com/issue/OO-3685) {: #create_data_collections}
 
-Wer eine Befragung plant, legt dafür eine Datenerhebung an. Qualitätsmanager:innen und Administrator:innen sehen in der Hauptnavigation das Qualitätsmanagement und öffnen dort im Abschnitt "Datenerhebungen" die Liste der Datenerhebungen:<br>
+Wer eine Befragung plant, legt dafür eine Datenerhebung an. Qualitätsverwalter:innen und Administrator:innen sehen in der Hauptnavigation das Qualitätsmanagement und öffnen dort im Abschnitt "Datenerhebungen" die Liste der Datenerhebungen:<br>
 `Qualitätsmanagement > Datenerhebungen > Button "Datenerhebung erstellen"`
 
 ![Abschnitt Datenerhebungen und Eintrag Qualitätsmanagement im Menü Mehr markiert](assets/quality_management_data_collection_v1_de.png){ class="shadow lightbox" title="Startseite des Qualitätsmanagements" }
@@ -41,7 +41,7 @@ Als Erstes wählen Sie eine vorhandene Formular-Lernressource oder erstellen ein
 
 ![Formular-Lernressourcen zur Auswahl und die Buttons Erstellen und Datei importieren](assets/quality_management_data_collection_select_form_v2_de.png){ class="shadow lightbox" title="Dialog Formular auswählen · 2026.11.10" }
 
-Die Datenerhebung richten Sie anschliessend in fünf Tabs ein. Zum festgelegten Zeitpunkt verschickt OpenOlat E-Mails mit einem Link zum Formular an die Teilnehmer:innen. Am Ende erzeugt OpenOlat einen Report, auf den die im Tab "Berechtigungen Report" genannten Personen zugreifen. Sobald ein Report vorhanden ist, erscheint zusätzlich der Tab "Report".
+Die Datenerhebung richten Sie anschliessend in fünf Tabs ein. Zum festgelegten Zeitpunkt verschickt OpenOlat E-Mails mit einem Link zum Formular an die Teilnehmer:innen. Am Ende erzeugt OpenOlat einen Report, auf den die im Tab "Berechtigungen Report" genannten Personen zugreifen. Qualitätsverwalter:innen und Administrator:innen sehen zusätzlich den Tab "Report" mit dem aktuellen Stand, sobald die Datenerhebung läuft.
 
 ![Titel, Zeitraum Von und Bis, verknüpftes Formular, Organisationen, Gegenstandsart und Kurs, darüber die fünf Tabs und der Status Vorbereitung](assets/quality_management_data_collection_config_v2_de.png){ class="shadow lightbox" title="Tab Konfiguration einer Datenerhebung · 2026.11.10" }
 
@@ -90,18 +90,20 @@ b) und ob und wie OpenOlat darüber informiert.
 ![Rollentabelle mit den Spalten Online-Zugriff, Massnahmen To-Do, E-Mail nach Abschluss und E-Mail bei qualitativem Feedback, darunter Abschnitt Einzelne Benutzer:innen](assets/quality_management_data_collection_tab_permission_report_v2_de.png){ class="shadow lightbox" title="Tab Berechtigungen Report einer Datenerhebung · 2026.11.09" }
 
 
-* Spalte **Online-Zugriff:**<br>Die in der 1. Spalte genannten Empfänger:innen greifen online auf die Reports zu.
-* Spalte **Massnahmen To-Do:**<br>Legt fest, was die in der 1. Spalte genannten Empfänger:innen mit den Massnahmen To-dos der Datenerhebung tun dürfen: "Kein Zugriff", "Alle lesen, meine bearbeiten", "Meine bearbeiten und neue erstellen", "Alle bearbeiten und neue erstellen" oder "Vollzugriff".
-* Spalte **E-Mail nach Abschluss:**<br>Legt fest, ob die in der 1. Spalte genannten Empfänger:innen eine E-Mail erhalten, sobald OpenOlat den Report erzeugt hat: "Immer", "Nie", "Ungenügend" oder "Ungenügend oder neutral". Wann die beiden letzten Einstellungen eine E-Mail auslösen, steht unter "Bedingungen einer E-Mail-Benachrichtigung".
-* Spalte **E-Mail bei qualitativem Feedback:**<br>Die in der 1. Spalte genannten Empfänger:innen erhalten eine E-Mail, sobald OpenOlat den Report erzeugt hat und die Befragten im Formular Textfelder ausgefüllt oder eine Datei hochgeladen haben.
+Die Spalte "Rolle" nennt die Empfänger:innen, etwa "Eingeladene Benutzer:innen", "Teilgenommene Benutzer:innen" oder "Einzelne Benutzer:innen". Welche weiteren Rollen dort stehen, hängt vom Beurteilungsgegenstand der Datenerhebung ab.
+
+* Spalte **Online-Zugriff:**<br>Die in der Spalte "Rolle" genannten Empfänger:innen greifen online auf die Reports zu.
+* Spalte **Massnahmen To-Do:**<br>Legt fest, was die in der Spalte "Rolle" genannten Empfänger:innen mit den Massnahmen To-dos der Datenerhebung tun dürfen: "Kein Zugriff", "Alle lesen, meine bearbeiten", "Meine bearbeiten und neue erstellen", "Alle bearbeiten und neue erstellen" oder "Vollzugriff".
+* Spalte **E-Mail nach Abschluss:**<br>Legt fest, ob die in der Spalte "Rolle" genannten Empfänger:innen eine E-Mail erhalten, sobald OpenOlat den Report erzeugt hat: "Immer", "Nie", "Ungenügend" oder "Ungenügend oder neutral". Wann die beiden letzten Einstellungen eine E-Mail auslösen, steht unter "Bedingungen einer E-Mail-Benachrichtigung".
+* Spalte **E-Mail bei qualitativem Feedback:**<br>Die in der Spalte "Rolle" genannten Empfänger:innen erhalten eine E-Mail, sobald OpenOlat den Report erzeugt hat und die Befragten im Formular Textfelder ausgefüllt oder eine Datei hochgeladen haben.
 * Abschnitt **Einzelne Benutzer:innen:**<br>Hier geben Sie frei gewählten Benutzer:innen Zugriff, die ihn nicht über eine Rolle haben.
 
 
-Qualitätsmanager:innen sehen den aktuellen Status der Datenerhebung schon vor dem Abschluss.
+Qualitätsverwalter:innen und Administrator:innen sehen den aktuellen Status der Datenerhebung schon vor dem Abschluss.
 
 **Bedingungen einer E-Mail-Benachrichtigung**<br>
 Ob OpenOlat bei den Einstellungen "Ungenügend" und "Ungenügend oder neutral" eine E-Mail auslöst, berechnet es aus den Rubrik-Elementen des Formulars.<br>
-Je Rubrik berechnet OpenOlat aus den Antworten aller Fragen den Durchschnitt. Diesen ordnet es anhand der Wertebereiche (Skala) in der Konfiguration der Rubrik einer Klassierung zu: "ungenügend", "neutral" oder "genügend". Liegt der Durchschnitt in keinem Wertebereich, etwa weil keine definiert sind, lautet die Klassierung "nicht bewertet".
+Je Rubrik berechnet OpenOlat aus den Antworten aller Befragten auf alle Fragen der Rubrik den Durchschnitt. Diesen ordnet es anhand der Wertebereiche (Skala) in der Konfiguration der Rubrik einer Klassierung zu: "ungenügend", "neutral" oder "genügend". Liegt der Durchschnitt in keinem Wertebereich, etwa weil keine definiert sind, lautet die Klassierung "nicht bewertet".
 
 **Beispiel:**
 
@@ -115,7 +117,7 @@ Je Rubrik berechnet OpenOlat aus den Antworten aller Fragen den Durchschnitt. Di
 
 ### Tab "Report" {: #tab_report}
 
-Sobald ein Report vorhanden ist, zeigt OpenOlat den Tab "Report". Er fasst die Ergebnisse der Datenerhebung mit ihren Kennzahlen zusammen. Mit "Drucken", "Export PDF" und "Export Excel" geben Sie den Report aus, etwa für eine Besprechung.
+Sobald die Datenerhebung läuft, zeigt OpenOlat Qualitätsverwalter:innen und Administrator:innen den Tab "Report". Er fasst die Ergebnisse der Datenerhebung mit ihren Kennzahlen zusammen. Mit "Drucken", "Export PDF" und "Export Excel" geben Sie den Report aus, etwa für eine Besprechung.
 
 ![Kennzahlen einer abgeschlossenen Datenerhebung von Titel bis Bearbeitungsdauer, darüber die Buttons Drucken, Export PDF und Export Excel und vier Unter-Tabs](assets/quality_management_data_collection_report_v1_de.png){ class="shadow lightbox" title="Tab Report einer abgeschlossenen Datenerhebung" }
 

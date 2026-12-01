@@ -1,10 +1,10 @@
 # Quality Management: Overview {: #Quality_Management}
 
-OpenOlat uses **forms** within courses to obtain feedback on the quality of courses or teaching.
+You obtain feedback on the quality of courses or teaching in OpenOlat with forms, either within a course or across courses.
 
-The organization of **surveys (data collections)** with these forms (in particular the determination of the time or the time window for the survey) can be managed by an **additional module "Quality management"** across all courses.
+You organise surveys (data collections) with these forms across several courses with the module "Quality management". There you determine in particular at which time or in which time window the survey runs.
 
-The **evaluation** of the completed forms can also be carried out by **quality managers** in this module. The data is prepared there in tables and diagrams.
+In the same module, quality managers evaluate the completed forms. The module prepares the data in tables and diagrams.
 
 
 ## Profile
@@ -51,19 +51,21 @@ The cross-course report is then based on several data collections.
 
 ## The module "Quality management"
 
-The **"Quality management"** module is used for ad hoc data collection (case 2) and regular data collection (case 3). It enables the results from various courses and surveys to be evaluated together. It accesses various courses from a higher-level location and collects the results of the surveys (forms) contained therein.
+The **"Quality management"** module is used for ad hoc data collection (case 2) and regular data collection (case 3). It enables the results from various courses and surveys to be evaluated together. For this purpose it combines the answers to the forms from all courses involved.
 
 The module can automatically send prompts with the link to a survey.
 
-The results can be released for definable recipients.
+The results can be released for definable recipients, in the tab ["Report access"](../Quality_Management_Data_Collections.md#tab_permission_report) of a data collection.
 
-Quality managers can find the "Quality management" option in the main navigation.
+Quality managers open the module via the entry "Quality management" in the main navigation. System administrators determine who sees this entry when [activating the site](../../../manual_admin/administration/Modules_Quality_Management.md#site_activation).
 
 ![Entry Quality management in the More menu of the main navigation highlighted, below it the start page of the quality management with its seven sections from My surveys to Analysis](../assets/quality_management_access_v1_de.png){ class="shadow lightbox" title="Start page of the quality management" }
 
-## The role "Quality manager"
+## The role "Quality manager" {: #role_quality_manager}
 
-As the results concern different courses or are course-independent, the survey results are not evaluated by the course owners or coaches. Their rights only apply to a specific course. The planning of the surveys and the cross-course evaluation is assigned to a separate "Quality manager" role.
+The results concern several courses or a topic outside a course, for example an organisation. Course owners and coaches therefore do not evaluate them, because their rights only apply to their own course. The planning of the surveys and the cross-course evaluation is the task of a separate role, the quality manager. Quality managers create data collections and data collection generators, evaluate reports and analyses and create actions (to-dos). You find the role under this word in the user management as well, for example in the [account search](../../../manual_admin/usermanagement/Search_Users.md#organizational-roles). Administrators have the same rights in quality management.
+
+The page [Roles and Rights](../../basic_concepts/Roles/index.md#org) describes which roles exist and how you limit a role to an organisation.
 
 ## Components of quality management
 
@@ -80,3 +82,11 @@ The "Quality management" module in OpenOlat is essentially based on six infrastr
 
 System administrators switch on the "Quality management" module in the system administration:<br>
 `Administration > Modules > Quality management`
+
+## Further information {: #further_information}
+
+**Further reading**<br>
+[Forms - Overview >](../../learningresources/Form/index.md)<br>
+[Course Element "Survey" >](../../learningresources/Course_Element_Survey.md)
+
+[To the top of the page ^](#Quality_Management)

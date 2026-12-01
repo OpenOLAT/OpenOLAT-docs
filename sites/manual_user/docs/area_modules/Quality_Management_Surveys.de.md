@@ -28,11 +28,15 @@ Auch bei der Erstellung einer Datenerhebung oder eines Datenerhebungsgenerators 
 
 ## Wer erstellt die Formulare für das Qualitätsmanagement?
 
-Formular-Lernressourcen für das Qualitätsmanagement erstellen alle Autor:innen, nicht nur Personen mit der Rolle Qualitätsmanager:in. Jedes Formular, das eine Autor:in erstellt, lässt sich im Qualitätsmanagement verwenden.
+Formular-Lernressourcen für das Qualitätsmanagement erstellen alle Autor:innen, nicht nur Personen mit der Rolle Qualitätsverwalter:in. Jedes Formular, das eine Autor:in erstellt, lässt sich im Qualitätsmanagement verwenden, sobald es dafür freigegeben ist.
 
-Die Qualitätsmanager:innen werden zwar oft ihre Fragen zur Qualitätskontrolle selbst formulieren (d.h. die Lernressource selbst erstellen), aber sie können auch bereits vorhandene Formular-Lernressourcen anderer Autor:innen in ihre Datenerhebungen einbinden.<br>
-Umgekehrt sind die selbst zur Qualitätskontrolle erstellten Lernressourcen für alle anderen Autor:innen sichtbar. Rechte zur Bearbeitung müssen aber von Besitzer:innen einer Lernressource explizit gewährt werden:<br>
-`Lernressource > Administration > Einstellungen > Tab "Freigabe" > Optionen unter "Autor:innen können ..."`
+Qualitätsverwalter:innen formulieren ihre Fragen zur Qualitätskontrolle oft selbst und erstellen dafür die Formular-Lernressource selbst. Dafür brauchen sie die Rolle Autor:in nicht: Im Dialog zur Auswahl des Formulars ("Formular auswählen" bei einer Datenerhebung, "Auswählen" bei einem Generator) stehen ihnen die Buttons "Erstellen" und "Datei importieren" zur Verfügung.
+
+Qualitätsverwalter:innen können aber auch vorhandene Formular-Lernressourcen anderer Autor:innen in ihre Datenerhebungen einbinden. Im Dialog zur Auswahl erscheint ein solches Formular nur, wenn es den Status "Veröffentlicht" hat und seine Besitzer:innen die Option "einbinden" gesetzt haben. Haben Qualitätsverwalter:innen zusätzlich die Rolle Autor:in, sehen sie solche Formulare schon ab dem Status "Review".
+
+Umgekehrt finden andere Autor:innen die Formulare der Qualitätsverwalter:innen erst, wenn deren Besitzer:innen ihnen mindestens ein Recht gewähren. Diese Freigaben setzen Besitzer:innen einer Lernressource hier:<br>
+`Lernressource > Administration > Einstellungen > Tab "Freigabe" > Optionen unter "Autor:innen können ..."`<br>
+Was die Optionen "einbinden", "kopieren" und "Inhalt exportieren" erlauben, beschreibt der Abschnitt [Administrative Freigabe](../learningresources/Access_configuration.de.md#administrative-release).
 
 
 ## Was sollte ein Qualitätsmanagements-Formular enthalten?
