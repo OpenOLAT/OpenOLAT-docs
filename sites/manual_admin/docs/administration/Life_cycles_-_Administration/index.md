@@ -1,6 +1,6 @@
 # Life cycles: Overview {: #lifecycles}
 
-![The three entries Groups, Courses and User are listed under the Life cycles menu item: Life cycles menu in the system administration](../assets/admin_lifecycles_overview_v1_de.png){ class="shadow lightbox aside-left-lg" }
+![The three entries Groups, Courses and User are listed under the Life cycles menu item: Life cycles menu in the system administration](../assets/admin_lifecycles_overview_v1_en.png){ width="207" class="shadow lightbox aside-left-lg" }
 
 Groups, courses and accounts that nobody uses any more pile up over time. The life cycles clean them up after periods that you define once, instead of someone checking each object individually. Under `Administration > Life cycles`, you set up three of the four life cycles of OpenOlat in the system administration: the group life cycle, the course life cycle and the automatic user lifecycle. Each has its own trigger: for groups the time without a visit, for courses the course end, for accounts the time without a login. Administrators and system administrators see the menu.
 

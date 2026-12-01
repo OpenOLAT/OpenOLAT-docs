@@ -20,7 +20,7 @@
   <text x="60" y="130" font-family="'Roboto', sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">Kontoablauf</text>
   <text x="60" y="168" font-family="'Roboto', sans-serif" font-size="16" font-weight="700" fill="#2D2926">Auslöser: hinterlegtes Datum am Konto</text>
   <text x="60" y="192" font-family="'Roboto', sans-serif" font-size="16" fill="#2D2926">Pro Konto gesetzt, etwa für befristete Zugänge.</text>
-  <text x="60" y="214" font-family="'Roboto', sans-serif" font-size="16" fill="#2D2926">Anzeige im Tab «Konto»: Tage bis zum Ablauf.</text>
+  <text x="60" y="214" font-family="'Roboto', sans-serif" font-size="16" fill="#2D2926">Anzeige im Tab «Konto»: Tage bis Ablauf.</text>
   <text x="60" y="236" font-family="'Roboto', sans-serif" font-size="16" fill="#2D2926">Nicht verfügbar bei Administrator- und Gastkonten.</text>
 
   <!-- Prozess B -->
