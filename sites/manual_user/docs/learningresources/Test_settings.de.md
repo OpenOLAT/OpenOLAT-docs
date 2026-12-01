@@ -34,7 +34,7 @@ Entscheiden Sie z. B., ob es sich um einen summativen oder formativen Test hande
 
 #### Anzahl der Testversuche einschränken {: #limit_attempts}
 
-Aktivieren Sie diese Option, um die Anzahl der möglichen Lösungsversuche für einen Test zu limitieren. Tragen Sie im Feld "Max. Anzahl Versuche" die gewünschte Anzahl ein. Der Wert kann maximal 20 betragen.
+Aktivieren Sie diese Option, um festzulegen, wie oft Teilnehmende den Test durchlaufen dürfen. Tragen Sie im Feld "Max. Anzahl Versuche" die gewünschte Anzahl ein. Das gleichnamige Feld im Testeditor zählt etwas anderes: wie oft Teilnehmende ihre Antwort auf eine einzelne Frage speichern dürfen, siehe [Test konfigurieren](Configure_tests.de.md#expert).
 
 #### Erster bestandener Lösungsversuch zählt {: #block_after_success}
 
@@ -114,7 +114,8 @@ Wenn diese Checkbox ausgewählt ist, wird das Resultat nach Beenden des Tests an
 
 **Auf dieser Seite erwähnt**<br>
 [Test: Administration >](Test_administration/index.de.md)<br>
-[Tests auf Kursebene >](Tests_at_course_level.de.md)
+[Tests auf Kursebene >](Tests_at_course_level.de.md)<br>
+[Test konfigurieren >](Configure_tests.de.md)
 
 **Weiterführend**<br>
 [Wie gehe ich vor, wenn ich einen Test erstelle? >](../../manual_how-to/test_creation_procedure/test_creation_procedure.de.md)<br>

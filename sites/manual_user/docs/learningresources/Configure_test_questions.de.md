@@ -29,8 +29,8 @@ Folgende Einstellungen stehen zur Verfügung:
 * **Anzahl Versuche einschränken:**
 
     * **Ja**: Geben Sie im Feld "Max. Anzahl Versuche" an, wie oft Teilnehmende diese Frage bearbeiten und speichern dürfen. Die maximale Anzahl erscheint auch während des Tests. Tragen Sie zum Beispiel 1 ein, bearbeiten und speichern Teilnehmende die Frage nur einmal. Änderungen sind danach nicht mehr möglich. Das ist besonders wichtig, wenn Teilnehmende nach dem Speichern ein Feedback zu ihrer Antwort sehen, ihre Antwort aber nicht anhand dieser Rückmeldung überarbeiten sollen.
-    * **Nein**: Die Lösungsversuche für die Frage sind unbeschränkt. Teilnehmende speichern und korrigieren ihre Antworten beliebig oft. Unabhängig davon kann die Anzahl der Bearbeitungen einer Sektion oder des gesamten Tests eingeschränkt sein.
-    * **Vererbt**: Die Anzahl Lösungsversuche wird von der oberen Ebene (Sektion) übernommen.
+    * **Nein**: Teilnehmende speichern und korrigieren ihre Antwort auf diese Frage beliebig oft, auch wenn die Sektion oder der Test die Versuche einschränkt. Wie oft Teilnehmende den ganzen Test durchlaufen dürfen, legen Sie unabhängig davon in den [Einstellungen des Tests](Test_settings.de.md#limit_attempts) fest.
+    * **Vererbt**: Die Frage übernimmt die Einstellung ihrer Sektion. Steht auch die Sektion auf "Vererbt", gilt die Einstellung der übergeordneten Sektion, des Tabs "Expert" der Test-Ebene oder, bei mehreren Test-Parts, des Formulars "Test part", siehe [Test konfigurieren](Configure_tests.de.md#expert).
 
 * **Minimal erreichbare Punktzahl:** die Untergrenze für das Ergebnis der Frage. Ergibt die Bewertung weniger, setzt OpenOlat das Ergebnis auf diesen Wert. Neue Fragen starten mit 0. Selbst festlegen, auch als negativen Wert, lässt sich die Untergrenze bei Single Choice, Multiple Choice, Matrix, Drag and Drop, True/false, Hottext, Hotspot und Reihenfolge. Wichtig ist sie, wenn die Bewertungsmethode (unten) Punkte abzieht: Mit 0 wird das Ergebnis der Frage auch dann nicht negativ. Bei Kprim, Lückentext, Lückentext numerisch, Lückentext mit Dropdown, Lückentext gemischt, Freitext, Datei hochladen und Zeichnen steht der Wert fest auf 0 und lässt sich nicht ändern.
 
@@ -112,10 +112,11 @@ Die Metadaten einer Frage im Fragenpool beschreibt die Seite [Fragenpool: Detail
 [Fragenpool: Übersicht >](../area_modules/Question_Bank/index.de.md)<br>
 [Fragenpool: Fragen importieren >](../area_modules/Question_Bank_Import_Questions.de.md)<br>
 [Testeditor >](Test_editor_QTI_2.1/index.de.md)<br>
+[Test: Einstellungen >](Test_settings.de.md)<br>
+[Test konfigurieren >](Configure_tests.de.md)<br>
 [Kprim >](Test_question_types/Kprim.de.md)<br>
 [Reihenfolge >](Test_question_types/Order.de.md)<br>
-[Test: Korrektur-Workflow >](Test_correction_workflow.de.md)<br>
-[Test konfigurieren >](Configure_tests.de.md)
+[Test: Korrektur-Workflow >](Test_correction_workflow.de.md)
 
 **Weiterführend**<br>
 [Tests erstellen >](Test/index.de.md)<br>

@@ -53,7 +53,7 @@ In the "Test configuration" tab, you define how many points the test awards, whe
 
 ### Tab Expert {: #expert} [:octicons-tag-16:{ title="from Release 20.3.0 (OO-8321)" }](https://track.frentix.com/issue/OO-8321)
 
-In the "Expert" tab, you define how participants move through the questions, how often they may take the test and whether they can view their answers after the test. If the test has at least two test parts, the same settings are in the "Test part" form of the respective test part, and the test level has no "Expert" tab, see [Test part level](#testpart).
+In the "Expert" tab, you define how participants move through the questions, how often they may submit their answer to a question and whether they can view their answers after the test. If the test has at least two test parts, the same settings are in the "Test part" form of the respective test part, and the test level has no "Expert" tab, see [Test part level](#testpart).
 
 ![All settings of the Expert tab at a glance, among them Limit number of attempts with a maximum of 2 attempts and Allow personal notes](assets/test_editor_tab_expert_v2_en.png){ class="shadow lightbox" title="Expert tab in the test editor · 2026.11.10" }
 
@@ -62,9 +62,9 @@ In the "Expert" tab, you define how participants move through the questions, how
     * Linear: Participants answer all questions in order and do not jump back and forth between the questions.
     * Non linear: Participants answer the questions in the order they choose themselves.
 
-* **Limit number of attempts:** Define here how often participants may submit their answer to a question. With "Yes", enter the number under "Max. number of attempts". The limit applies to each question separately, not to the test run: each submission with "Submit answer" counts as one attempt, and below the question participants see, for example, "Still 1 attempt (1/2)". Once all attempts are used up, the answer to this question can no longer be changed. In a new test run, the count starts again. You limit the number of attempts for the whole test in the course element "Test" or in the settings of the test: `Test > Administration > Settings > Tab "Options"`.
+* **Limit number of attempts:** Define here how often participants may submit their answer to a question. With "Yes", enter the number under "Max. number of attempts", with "No" the number of submissions per question is not limited. The limit applies to each question separately, not to the test run: each submission with "Submit answer" counts as one attempt, and below the question participants see, for example, "Still 1 attempt (1/2)". Once all attempts are used up, the answer to this question can no longer be changed. In a new test run, the count starts again. You limit how often participants may run through the whole test in the settings of the test: `Test > Administration > Settings > Tab "Options"`. In a course, the course element "Test" can adjust this value, see [Set up a test](Course_Element_Test/Test_Setup.md#tab_options).
 
-    If the number of attempts is limited on the level of the test or test part, this configuration is inherited to all sections and questions below.
+    The limit applies to all sections and questions where "Limit number of attempts" is set to "Inherit". A section or question with its own setting ("Yes" or "No") takes precedence, see [Configure test questions](Configure_test_questions.md#score). If sections or questions already have their own setting, OpenOlat shows a notice below the field. The button «Reset to "Inherit"» below it sets them all back to "Inherit".
 
 * **Allow skipping questions:** If this check box is selected, the test can be finished before all questions are answered.
 

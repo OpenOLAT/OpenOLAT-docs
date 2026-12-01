@@ -34,7 +34,7 @@ Decide, for example, whether it is a summative or formative test or use a differ
 
 #### Limit number of test attempts {: #limit_attempts}
 
-Activate this option to limit the number of possible solution attempts for a test. Enter the desired number in the "Max. number of attempts" field. The value can be a maximum of 20.
+Activate this option to define how often participants may run through the test. Enter the desired number in the "Max. number of attempts" field. The field of the same name in the test editor counts something else: how often participants may save their answer to a single question, see [Configure tests](Configure_tests.md#expert).
 
 #### First successful attempt counts {: #block_after_success}
 
@@ -114,7 +114,8 @@ If this checkbox is selected, the result is displayed after the test has been co
 
 **Mentioned on this page**<br>
 [Test: Administration >](Test_administration/index.md)<br>
-[Tests at course level >](Tests_at_course_level.md)
+[Tests at course level >](Tests_at_course_level.md)<br>
+[Configure tests >](Configure_tests.md)
 
 **Further reading**<br>
 [How do I proceed when I create a test? >](../../manual_how-to/test_creation_procedure/test_creation_procedure.md)<br>

@@ -53,7 +53,7 @@ Im Tab "Test Konfiguration" legen Sie fest, wie viele Punkte der Test vergibt, o
 
 ### Tab Expert {: #expert} [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-8321)" }](https://track.frentix.com/issue/OO-8321)
 
-Im Tab "Expert" legen Sie fest, wie sich Teilnehmende durch die Fragen bewegen, wie oft sie den Test lösen dürfen und ob sie ihre Antworten nach dem Test ansehen. Hat der Test mindestens zwei Test-Parts, stehen dieselben Einstellungen im Formular "Test part" des jeweiligen Test-Parts, und die Test-Ebene hat keinen Tab "Expert", siehe [Test-Part-Ebene](#testpart).
+Im Tab "Expert" legen Sie fest, wie sich Teilnehmende durch die Fragen bewegen, wie oft sie ihre Antwort auf eine Frage abgeben dürfen und ob sie ihre Antworten nach dem Test ansehen. Hat der Test mindestens zwei Test-Parts, stehen dieselben Einstellungen im Formular "Test part" des jeweiligen Test-Parts, und die Test-Ebene hat keinen Tab "Expert", siehe [Test-Part-Ebene](#testpart).
 
 ![Alle Einstellungen des Tabs Expert auf einen Blick, darunter Anzahl Versuche einschränken mit maximal 2 Versuchen und Persönliche Notizen erlauben](assets/test_editor_tab_expert_v2_de.png){ class="shadow lightbox" title="Tab Expert im Testeditor · 2026.11.10" }
 
@@ -62,9 +62,9 @@ Im Tab "Expert" legen Sie fest, wie sich Teilnehmende durch die Fragen bewegen, 
     * Linear: Teilnehmende beantworten alle Fragen der Reihe nach und springen nicht zwischen den Fragen hin und her.
     * Nicht linear: Teilnehmende beantworten die Fragen in der Reihenfolge, die sie selbst wählen.
 
-* **Anzahl Versuche einschränken:** Legen Sie hier fest, wie oft Teilnehmende ihre Antwort auf eine Frage abgeben dürfen. Bei "Ja" geben Sie die Zahl unter "Max. Anzahl Versuche" ein. Die Grenze gilt für jede Frage einzeln, nicht für den Testdurchlauf: Jede Abgabe mit "Antwort speichern" zählt als ein Versuch, und unter der Frage steht zum Beispiel "Noch 1 Versuch (1/2)". Sind alle Versuche verbraucht, lässt sich die Antwort auf diese Frage nicht mehr ändern. In einem neuen Testdurchlauf beginnt die Zählung von vorn. Die Anzahl Lösungsversuche für den gesamten Test schränken Sie im Kursbaustein "Test" oder in den Einstellungen des Tests ein: `Test > Administration > Einstellungen > Tab "Optionen"`.
+* **Anzahl Versuche einschränken:** Legen Sie hier fest, wie oft Teilnehmende ihre Antwort auf eine Frage abgeben dürfen. Bei "Ja" geben Sie die Zahl unter "Max. Anzahl Versuche" ein, bei "Nein" ist die Zahl der Abgaben je Frage nicht begrenzt. Die Grenze gilt für jede Frage einzeln, nicht für den Testdurchlauf: Jede Abgabe mit "Antwort speichern" zählt als ein Versuch, und unter der Frage steht zum Beispiel "Noch 1 Versuch (1/2)". Sind alle Versuche verbraucht, lässt sich die Antwort auf diese Frage nicht mehr ändern. In einem neuen Testdurchlauf beginnt die Zählung von vorn. Wie oft Teilnehmende den ganzen Test durchlaufen dürfen, schränken Sie in den Einstellungen des Tests ein: `Test > Administration > Einstellungen > Tab "Optionen"`. Im Kurs lässt sich dieser Wert im Kursbaustein "Test" anpassen, siehe [Test einrichten](Course_Element_Test/Test_Setup.de.md#tab_options).
 
-    Wenn die Anzahl Lösungsversuche auf Ebene Test oder Test-Part eingeschränkt wird, vererbt sich diese Einschränkung auf alle darunter liegenden Sektionen und Fragen.
+    Die Einschränkung gilt für alle Sektionen und Fragen, bei denen "Anzahl Versuche einschränken" auf "Vererbt" steht. Eine Sektion oder Frage mit eigener Einstellung ("Ja" oder "Nein") hat Vorrang, siehe [Testfragen konfigurieren](Configure_test_questions.de.md#score). Haben Sektionen oder Fragen bereits eine eigene Einstellung, zeigt OpenOlat unter dem Feld einen Hinweis. Der Button «Zurücksetzen auf "Vererbt"» darunter setzt sie alle auf "Vererbt" zurück.
 
 * **Fragen überspringen erlauben:** Wenn diese Option gewählt ist, kann der Test beendet werden, bevor alle Fragen beantwortet sind.
 

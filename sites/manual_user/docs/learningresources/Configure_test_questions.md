@@ -29,8 +29,8 @@ The following settings are available:
 * **Limit number of attempts:**
 
     * **Yes**: Specify in the field "Max. number of attempts" how often participants may edit and save this question. The maximum number also appears during the test. If you enter 1, for example, participants edit and save the question only once. Changes are no longer possible afterwards. This is especially important if participants see a feedback on their answer after saving but should not revise their answer based on this feedback.
-    * **No**: The number of attempts for the question is unlimited. Participants save and correct their answers as often as they like. Independently of this, the number of attempts for a section or the whole test may be limited.
-    * **Inherit**: The number of attempts is taken from the level above (section).
+    * **No**: Participants save and correct their answer to this question as often as they like, even if the section or the test limits the attempts. Independently of this, you set how often participants may run through the whole test in the [settings of the test](Test_settings.md#limit_attempts).
+    * **Inherit**: The question takes over the setting of its section. If the section is also set to "Inherit", the setting of the parent section, of the "Expert" tab of the test level or, with several test parts, of the "Test part" form applies, see [Configure tests](Configure_tests.md#expert).
 
 * **Min. score:** the lower limit for the result of the question. If the assessment results in less, OpenOlat sets the result to this value. New questions start with 0. You can define the lower limit yourself, also as a negative value, for Single choice, Multiple choice, Match, Drag and Drop, True/false, Hottext, Hotspot and Order. It matters when the method of assessment (below) deducts points: with 0, the result of the question does not become negative even then. For Kprim, Gap FIB text, Gap FIB numerical, Gap with dropdown, Gap mixed, Essay, Upload file and Drawing, the value is fixed at 0 and cannot be changed.
 
@@ -112,10 +112,11 @@ The page [Question bank: Details of a question and metadata](../area_modules/Ite
 [Question Bank: Overview >](../area_modules/Question_Bank/index.md)<br>
 [Question Bank: Import Questions >](../area_modules/Question_Bank_Import_Questions.md)<br>
 [Test editor >](Test_editor_QTI_2.1/index.md)<br>
+[Test: Settings >](Test_settings.md)<br>
+[Configure tests >](Configure_tests.md)<br>
 [Kprim >](Test_question_types/Kprim.md)<br>
 [Order >](Test_question_types/Order.md)<br>
-[Test: Correction workflow >](Test_correction_workflow.md)<br>
-[Configure tests >](Configure_tests.md)
+[Test: Correction workflow >](Test_correction_workflow.md)
 
 **Further reading**<br>
 [Creating Tests >](Test/index.md)<br>
