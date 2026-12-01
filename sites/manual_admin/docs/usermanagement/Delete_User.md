@@ -67,15 +67,15 @@ You can also select accounts and delete them via the link "Delete accounts":<br>
 ![Delete accounts link in the toolbar above the search form](assets/delete_user_var2_step1_v1_de.png){ class="shadow lightbox" title="Toolbar of the account search" }
 
 **Step 2:**<br>
-Candidates for deletion are pre-sorted into 3 tabs, corresponding to the phases of the automatic user lifecycle:
+Candidates for deletion are pre-sorted into 3 tabs. They show the accounts before the deactivation, after the deactivation and before the deletion:
 
-**Tab "Accounts without activity":** Users who have not been active for a configured period of time. System administrators set the period in the system administration in the field "Num. of days before deactivation": `Administration > Life cycles > User`
+**Tab "Accounts without activity":** Users who have not logged in for a configured number of days and whose account is not inactive yet. System administrators set the number of days in the system administration in the field "Num. of days before deactivation": `Administration > Life cycles > User`. If the toggle "Deactivate user after inactivity" is switched off there, the accounts appear as soon as this number of days has passed. If it is switched on, they already appear at the start of the reaction time. The reaction time is the time between the warning by email and the deactivation. How many days before the deactivation the warning comes is set in the field "Num. of days before mail notification".
 
-**Tab "Deactivated accounts":** Users whose account has already been deactivated automatically or manually, as well as accounts with upcoming deactivation.
+**Tab "Deactivated accounts":** Users whose account was deactivated automatically or manually and therefore has the status "Inactive".
 
-**Tab "Ready to delete":** Users whose account has exceeded the configured deactivation period and is ready for permanent deletion.
+**Tab "Ready to delete":** Users with an inactive account whose last login lies further back than the number of days in the field "Num. of days before deactivation". If the toggle "Delete inactive user" is switched on, the accounts appear here, too, earlier by the reaction time. For this tab the last login counts, not the field "Num. of days before deletion": an account deactivated by the automatic user lifecycle is therefore usually listed here before the automatic deletion is due.
 
-On all three tabs, the filter "Inactivation" narrows the list by period, either to "Account expiration in the next" or to "Inactive for the last", in days, weeks, months or years.
+On all three tabs, the filter "Inactivation" narrows the list by period, either to "Account expiration in the next" or to "Inactive since the last", in days, weeks, months or years.
 
 !!! info "Configuration of the automatic user lifecycle"
     The automatic user lifecycle runs in two steps: deactivation and deletion. Independently of this, the account expiration deactivates an account on its stored expiry date. The applicable deadlines and notifications are configured in the system administration: `Administration > Life cycles > User`<br>
@@ -97,10 +97,10 @@ After clicking this button, a confirmation dialog appears which you must confirm
 
 ## Option 3: Automatic deletion {: #delete_user_var3}
 
-An activated automatic user lifecycle also deletes accounts fully automatically.
+If the toggle "Delete inactive user" is switched on in the automatic user lifecycle, OpenOlat deletes an inactive account without further action as soon as it has been inactive after the deactivation for as many days as the field "Num. of days before deletion" states.
 
 [Details on the automatic user lifecycle >](../../manual_admin/administration/Life_cycles_-_Administration/index.md#lifecycle_accounts)<br>
-[How do I manage lifecycles of groups, courses or user accounts? >](../../manual_how-to/lifecycle/lifecycle.md#user_account_lifecycle)
+[How do I manage life cycles of groups, courses or user accounts? >](../../manual_how-to/lifecycle/lifecycle.md#user_account_lifecycle)
 
 [To the top of the page ^](#delete_user)
 
@@ -108,7 +108,7 @@ An activated automatic user lifecycle also deletes accounts fully automatically.
 
 ## What is deleted? {: #del_properties}
 
-When a user is deleted:
+When an account is deleted:
 
 * some information must be irreversibly deleted (e.g. phone number)
 * some information can/should be retained without a name (e.g. a forum post without which a discussion thread would lose its meaning)
@@ -127,7 +127,7 @@ The most frequent question concerns the media items in the Media Center. There, 
 |Information|What happens to it?|
 |---| ---------------------------------------- |
 |`User management > Profile` :octicons-person-24: |**Deleted:** Login name, first name, last name, email, email signature, date of birth, gender, private phone, mobile phone, business phone, Skype ID, XING profile name, ICQ, homepage, street, address supplement, PO box, postal code, region/canton, city, country, institution, institution number (matriculation number), institution email, organisational unit, study group, field of study, personal text "About me", personal profile picture. **Exception:** For persons with an administrative role, first name and last name are retained, see [Whose name is retained?](#name_retention).|
-|`User management > Business card` :octicons-person-24:|All details on the business card are taken from the profile, so after the profile is deleted they are no longer available for the business card either. The user's business card is no longer displayed in OpenOlat (e.g. in forums or comments).|
+|`User management > Business card` :octicons-person-24:|All details on the business card are taken from the profile, so after the profile is deleted they are no longer available for the business card either. The person's business card is no longer displayed in OpenOlat (e.g. in forums or comments).|
 |`User management > System settings` :octicons-person-24: |All system settings are deleted: general system settings (e.g. language), special system settings (e.g. the start page) and user tools.|
 |`User management > Account` :octicons-person-24:| Account type, account creation date, last login and account expiry are deleted. The account is set to the status "deleted". |
 |**Roles** :octicons-person-24: :octicons-package-24: | The roles and permissions assigned in user management are deleted. |
@@ -136,7 +136,7 @@ The most frequent question concerns the media items in the Media Center. There, 
 |`User management > Properties` :octicons-person-24: | Properties are completely deleted.|
 |`User management > GUI settings` :octicons-person-24: | GUI settings are completely deleted.|
 |**Booking orders** :octicons-person-24: :octicons-package-24: :octicons-infinity-24: |Booking orders are retained, including those of the type "Invoice". The name is not stored separately in the booking order but comes from the profile; after deletion it is therefore anonymised.|
-|**Billing address** :octicons-person-24: :octicons-package-24: :octicons-infinity-24: |To be able to trace payments (e.g. for tax authorities), billing addresses are retained.|
+|**Billing address** :octicons-person-24: :octicons-package-24: :octicons-infinity-24: |To be able to trace payments (e.g. for tax authorities), billing addresses are retained, including the name lines of the address.|
 |**Reasonable adjustments** :octicons-person-24: | Recorded reasonable adjustments are not deleted; they remain linked to the anonymised account. |
 |**Subscriptions** :octicons-person-24: | All subscriptions are deleted.|
 |**Relationships** :octicons-person-24: | Relationships to other users are not dissolved. They remain and refer to the anonymised account.|
@@ -148,20 +148,20 @@ The most frequent question concerns the media items in the Media Center. There, 
 |**Personal calendar** :octicons-person-24: | The personal calendar is deleted.|
 |**Chat history** :octicons-person-24: | The chat messages of the person are deleted, as are their entry in the contact lists and the chat settings. Only the posts written by this person are removed. The posts of the other participants in the same conversations remain.|
 |**Personal folder** :octicons-person-24: |The personal folder is deleted.|
-|**Portfolio** :octicons-person-24: | Binders, sections and entries created in an ePortfolio are deleted. If binders were shared with other users, they are no longer accessible there either. This row covers the deleted person's own binders, sections and entries. Comments that this person left on shared entries of other people are covered by the following row "Comments".|
+|**Portfolio** :octicons-person-24: | Binders whose only owner is the deleted person are deleted together with their sections and entries. Binders with further owners remain. If deleted binders were shared with other users, they are no longer accessible there either. This row covers the deleted person's own binders, sections and entries. Comments that this person left on shared entries of other people are covered by the following row "Comments".|
 |**Comments** :octicons-person-24: :octicons-package-24: | The comments of the deleted person are deleted together with their attached files: in courses, on videos, in the question bank, in blogs, in podcasts and in the Library. Two kinds of comments stay readable instead. First, the comments on ePortfolio entries. The other people involved use them to comment on and assess the portfolio work, so the text and the attached files remain unchanged. This also applies to comments the deleted person wrote on their own pages, and to comments on binders that still come from an earlier portfolio version. Second, every comment that someone has replied to, everywhere in OpenOlat and not only in the ePortfolio, because without it the replies lose their reference. The author of a retained comment is shown as "Unknown user", with the icon of a deleted account instead of the profile picture and without a link to the business card. If the deleted person holds an administrative role, first and last name stay visible. See [Whose name is retained?](#name_retention). Retained comments and their files disappear for good as soon as the corresponding page, section, binder or course is deleted. [:octicons-tag-16:{ title="from Release 20.3.10 (OO-9632)" }](https://track.frentix.com/issue/OO-9632)|
 |**Personal to-dos** :octicons-person-24: | The assignment to the deleted account is removed; the to-do entry itself remains but is then no longer assigned to anyone. (to-dos in projects: see below) |
 |**Mailbox** :octicons-person-24: |Emails listed in the mailbox of the personal menu are deleted. (The internal email inbox is completely deleted.)|
-|**Recipient of a reminder email** :octicons-package-24: |If the deleted user was a potential recipient of a reminder email, the email will no longer be sent to the deleted person. (The recipient list is created at the time the rules are checked, so a deleted person no longer appears on the mailing list.)|
-|**Group membership** :octicons-person-24: :octicons-package-24: | Group memberships are deleted. (The groups themselves are not deleted, even if they were created by the deleted user and they were the only member. Only the deleted user is removed as a group member. If the deleted user was the only group coach, an administrator is entered as a substitute group coach. As a rule, groups without members will then be deleted at a later point in time by the group life cycle.)|
-|**Project membership** :octicons-person-24: :octicons-package-24: |Project membership is deleted and the person is no longer found in the list of project members. (To-dos created by the deleted user in a project are retained, however.)|
-|**To-dos in projects** :octicons-person-24: |In projects, the to-dos of a deleted user are retained but are no longer assigned to anyone. Completed to-dos are also retained (without specifying the user who was supposed to complete the to-do). The progress of projects remains visible. Uncompleted to-dos must be reassigned.|
-|**Course membership** :octicons-person-24: | Course memberships are deleted, even if the role in that course was "Owner" or "Coach". If the deleted user was the creator and sole owner, an administrator is entered as a substitute owner.|
+|**Recipient of a reminder email** :octicons-package-24: |If the deleted person was among the possible recipients of a reminder email, the email will no longer be sent to the deleted person. (The recipient list is created at the time the rules are checked, so a deleted person no longer appears on the mailing list.)|
+|**Group membership** :octicons-person-24: :octicons-package-24: | Group memberships are deleted. (The groups themselves are not deleted, even if the deleted person created them and is their only member. Only the deleted person is removed as a group member. If they were the only group coach, the administrator account defined for this in the server configuration is entered as a substitute group coach. Groups that nobody visits any more are later inactivated and deleted by the group life cycle, provided it is switched on.)|
+|**Project membership** :octicons-person-24: :octicons-package-24: |Project membership is deleted and the person is no longer found in the list of project members. (To-dos that the deleted person created in a project are retained, however.)|
+|**To-dos in projects** :octicons-person-24: |In projects, the to-dos of a deleted person are retained but are no longer assigned to anyone. Completed to-dos are also retained (without specifying the person who was supposed to complete the to-do). The progress of projects remains visible. Uncompleted to-dos must be reassigned.|
+|**Course membership** :octicons-person-24: | Course memberships are deleted, even if the role in that course was "Owner" or "Coach". If the deleted person was the sole owner, the administrator account defined for this in the server configuration is entered as a substitute owner of the course. The same account replaces them as the creator.|
 |**Data in the course element Task** :octicons-person-24: :octicons-package-24: |Documents created and uploaded within a task by the deleted person are deleted (e.g. draw.io, Word, Excel, ppt).|
 |**Peer review data in the course element Task** :octicons-person-24: :octicons-package-24: | The files submitted or uploaded by the person are deleted. The peer review records (assignments, assessments) are retained and refer to the anonymised account. |
 |**Data in the course element Participant folder** :octicons-person-24: :octicons-package-24: | The person's files in the Participant folder course element are deleted. |
 |**Data in the course element Forum** :octicons-person-24: :octicons-package-24: |Personal forum posts and comments are anonymised after the account is deleted and displayed as "unknown user".|
-|**Data in the course element BBB** :octicons-person-24: :octicons-package-24: |Participants in BBB meetings are deleted.|
+|**Data in the course element BBB** :octicons-person-24: :octicons-package-24: |The entries of the person as a participant of BBB meetings are deleted.|
 |**Data in the course element Adobe Connect** :octicons-person-24: :octicons-package-24: |All data stored by OpenOlat in the background is deleted.|
 |**Data in the course element Vitero** :octicons-person-24: :octicons-package-24: |All data stored by OpenOlat in the background is deleted.|
 |**Office for the web** :octicons-person-24: :octicons-package-24: |All data stored by OpenOlat in the background is deleted.|
@@ -170,14 +170,14 @@ The most frequent question concerns the media items in the Media Center. There, 
 |**Certificates** :octicons-person-24: | Certificates are not deleted when an account is deleted, regardless of whether they carry a QR code or a verification URL. They are retained and refer to the anonymised account, so that their authenticity can still be confirmed. It is advisable to inform users whose accounts are to be deleted in advance so that they download their earned certificates under `Personal menu > Certificates`.|
 |**Externally acquired certificates** :octicons-person-24: |OpenOlat users can also upload externally acquired certificates to OpenOlat to complete their profile. These certificates uploaded by the person themselves are likewise not deleted when the account is deleted and are retained.|
 |`User management > Badges` :octicons-person-24: | Badges are retained so that their authenticity can still be confirmed, whether a badge was awarded with the verification "Hosted" or "Signed". It is nevertheless advisable to inform users whose accounts are to be deleted in advance so that they download their earned badges under `Personal menu > Badges`. If global badges were awarded, the recipient's name is replaced by "unknown user" in the list of awarded global badges. System administrators find this list in the system administration: `Administration > e-Assessment > OpenBadges > Awarded global badges`. It remains visible when and by whom a global badge was once awarded. Even if the badge is revoked by clicking "Revoke", it remains as a list entry with the status "Revoked" in the list of awarded global badges. |
-|**Owner role in learning resources and courses** :octicons-package-24: | Learning resources and courses are not deleted when their owner is deleted, regardless of whether the learning resource was published, shared with other authors, or not referenced/used anywhere. If the deleted user was the sole owner, an administrator is entered as a substitute owner. This also applies to test learning resources.|
+|**Owner role in learning resources and courses** :octicons-package-24: | Learning resources and courses are not deleted when their owner is deleted, regardless of whether the learning resource was published, shared with other authors, or not referenced/used anywhere. If the deleted person was the sole owner, the administrator account defined for this in the server configuration is entered as a substitute owner. This also applies to test learning resources.|
 |**Questions in the question bank** :octicons-person-24: :octicons-package-24:| Questions from the question bank are only deleted if the person is their sole author and the setting "Delete questions when author deleted" is enabled. Questions with additional authors, as well as all questions when the setting is disabled, are retained. |
 |**Elements created in the Media Center** :octicons-person-24: :octicons-package-24: | What matters is whether the media item is embedded in a page. This applies to the "Page" course element as well as to ePortfolio pages. If the media item is embedded, it is retained and is no longer assigned to anyone. If it is not embedded anywhere, it is permanently deleted. Sharing a media item in the Media Center does not protect it. Please note: the person's own ePortfolio binders are deleted beforehand, provided that the person is their only owner. Media items that were embedded only there lose their embedding and are therefore deleted as well. Administrators and learning resource managers find the retained media items under `Personal menu > Media Center > "Media management" segment`.<br> It makes sense to ask the person concerned to download any media items they need before their account is deleted. If a media item is to remain in the system, it must be embedded in a page beforehand. |
 |**External correctors** :octicons-package-24:| If accounts of external correctors are deleted, they no longer appear in the lists of grading assignments. Their first name and last name are retained, however, see [Whose name is retained?](#name_retention). The associated grading assignment records are removed; the data relevant for remuneration (correction time, "Close date") is retained in the "Archive" worksheet of the Excel report. [:octicons-tag-16:{ title="from Release 21.0 (OO-6914)" }](https://track.frentix.com/issue/OO-6914)|
 |**Grading assignments** :octicons-person-24: :octicons-package-24: | If users who had grading assignments as external correctors are deleted, the following rules apply: 1) **Already completed grading assignments** appear accordingly assigned in the course owner's assessment tool. 2) **Not yet completed grading assignments** appear on the "Open assessments" list in the course owner's assessment tool. 3) Course owners can check in the **change log** (link at the bottom of the screen) who corrected after selecting the relevant test course element and a participant. The names of users who have since been deleted are still visible there.  The grading assignment records themselves are removed on deletion; the data relevant for remuneration (correction time, "Close date") is retained in the "Archive" worksheet of the Excel report (see [Test: Correction workflow, Report / Excel export](../../manual_user/learningresources/Test_correction_workflow.md#report_export)).|
 |**Statistics** :octicons-infinity-24: |Deleted users are no longer included in the statistics of visited courses.|
 |**Survey results from quality management** :octicons-infinity-24: |Forms completed as part of quality management are stored anonymously and therefore do not need to be deleted when a user account is deleted.|
-|**Log tables** :octicons-infinity-24:| Log entries are not changed on deletion. They contain no name, only the internal number of the account; whether logging is personalised or anonymous depends on the server setting for anonymous logging. |
+|**Log tables** :octicons-infinity-24:| Log entries are not changed on deletion. They contain no name, only the internal number of the account; whether logging is personalised or anonymous is set by the server configuration for anonymous logging. |
 
 
 ### Whose name is retained? {: #name_retention}
@@ -229,11 +229,11 @@ Anyone who can access the user management finds the deleted accounts with first 
 
 
 
-## When can a user not be deleted? {: #none_deleted_user}
+## When can an account not be deleted? {: #none_deleted_user}
 
 Accounts with the status **"Active and not deletable"** cannot be deleted, neither manually nor automatically. They do appear in the account search and can also be marked, but OpenOlat removes them from the selection when deleting. This status is typically assigned to system accounts such as the administrator account.
 
-For **automatic deletion** via the automatic user lifecycle, an additional safeguard applies: if the proportion of accounts to be deleted at once would exceed a configured percentage, the automatic deletion is aborted completely.
+For **automatic deletion** via the automatic user lifecycle, an additional safeguard applies: if the proportion of accounts to be deleted at once, measured against all active and inactive accounts, would reach or exceed a percentage, the automatic deletion is aborted completely. The percentage is part of the server configuration, the default is 50 percent.
 
 
 [To the top of the page ^](#delete_user)
@@ -245,7 +245,7 @@ For **automatic deletion** via the automatic user lifecycle, an additional safeg
 
 **Mentioned on this page**<br>
 [Life cycles - Overview >](../administration/Life_cycles_-_Administration/index.md)<br>
-[How do I manage lifecycles of groups, courses or user accounts? >](../../manual_how-to/lifecycle/lifecycle.md)<br>
+[How do I manage life cycles of groups, courses or user accounts? >](../../manual_how-to/lifecycle/lifecycle.md)<br>
 [Test: Correction workflow >](../../manual_user/learningresources/Test_correction_workflow.md)<br>
 [Account search >](Search_Users.md)
 

@@ -1,14 +1,13 @@
 # Data protection {: #data_protection}
 
 The EU General Data Protection Regulation (GDPR), which has been in force
-since May 25, 2018, regulates the basic principles of user data protection. To
-meet the requirements of the GDPR OpenOlat offers on the one hand the
-possibility to export user data and on the other hand the deletion of users
-and their data.
+since May 25, 2018, regulates the protection of user data. You meet two of its
+requirements in OpenOlat with tools of their own: you export the stored data
+of a person, and you delete accounts together with their data.
 
-## Deleting users and user data {: #deletion_overview}
+## Deleting users and user data [:octicons-tag-16:{ title="from Release 12.5 (OO-3476)" }](https://track.frentix.com/issue/OO-3476) {: #deletion_overview}
 
-Accounts are deleted by user managers and administrators via the [user management](index.md). System administrators trigger deletions via the automatic user lifecycle.
+Accounts are deleted by administrators via the [user management](index.md). In addition, OpenOlat deletes accounts itself if system administrators have set this in the automatic user lifecycle.
 
 When an account is deleted, it is not removed from the database but anonymised. The login name is replaced by an anonymous identifier and the profile data is cleared. For persons with an administrative role, first name and last name are retained so that their actions remain traceable. The page [Delete user](Delete_User.md#name_retention) lists which roles these are.
 
@@ -23,10 +22,10 @@ Entries in the audit log of the REST API that concern a deleted person are kept 
 
 ## Automatic user lifecycle [:octicons-tag-16:{ title="from Release 15.1 (OO-4460)" }](https://track.frentix.com/issue/OO-4460) {: #account_lifecycle}
 
-The automatic user lifecycle is the instrument for deletion within a defined period. It runs in two steps: deactivation and deletion. The trigger is the last login. Independently of this, the account expiration deactivates an account on its stored expiry date. The deadlines and the notifications for each step are configured in the system administration:<br>
+The automatic user lifecycle is the instrument for deletion within a defined period. It runs in two steps: deactivation and deletion. The deactivation depends on the last login, the deletion on the time since the deactivation. Independently of this, the account expiration deactivates an account on its stored expiry date. The deadlines and the notifications for each step are configured in the system administration:<br>
 `Administration > Life cycles > User`
 
-Deactivation only blocks the login. The account is retained with all its data and can be reactivated. Only deletion anonymises the account and removes data. Depending on the configuration, the last step runs automatically or is triggered manually only.
+Deactivation only blocks the login. The account is retained with all its data and can be reactivated. Only deletion anonymises the account and removes data. Whether OpenOlat also carries out the deletion automatically or administrators trigger it manually is set by the toggle "Delete inactive user". How the manual deletion works is described on the page [Delete user](Delete_User.md#delete_user_var2).
 
 [Details on the automatic user lifecycle >](../administration/Life_cycles_-_Administration/index.md#lifecycle_accounts)
 
@@ -37,24 +36,24 @@ Deactivation only blocks the login. The account is retained with all its data an
 
 ## Export of user data [:octicons-tag-16:{ title="from Release 12.5 (OO-3489)" }](https://track.frentix.com/issue/OO-3489) {: #export_user_data}
 
-The user data stored in OpenOlat can be exported for all users. The export serves solely to inform the person which data is stored and processed on OpenOlat. It is not possible to restore a deleted user.
+The user data stored in OpenOlat can be exported for every account. The export serves solely to inform which data OpenOlat stores and processes about the person. A deleted account cannot be restored with it.
 
-Two roles with their own actions are involved in the export. The diagram shows who does what and where the file ends up.
+Two persons with their own actions are involved in the export: whoever triggers it, and the person whose data is exported. The diagram shows who does what and where the file ends up.
 
 ![Sequence across three lanes: triggering in the user management, creation in the background, download in the User data tab](assets/user_data_export_flow_v1_en.svg){ class="shadow lightbox" title="Sequence of the user data export by role" }
 
 ### Trigger the export {: #export_trigger}
 
-The export is triggered by administrators, user managers, roles managers and principals, each for the accounts they are allowed to manage. Open the account and select **Export data** in the toolbar:<br>
-`User management > open the account > toolbar "Export data"`
+The export is triggered by administrators, user managers, roles managers and principals, each for the accounts they are allowed to manage. Open the account and select "Export data" in the toolbar:<br>
+`User management > "Account of the person" > toolbar "Export data"`
 
-In the dialog "Export user data of "First name Last name"" select under **Export elements** what the export is to contain. At least one element is mandatory. Start the run with **Start export**.
+In the dialog «Export user data of "First name Last name"» select under "Export elements" what the export is to contain. At least one element is mandatory. Start the run with "Start export".
 
 The export runs in the background and can take several hours. While it is running, no second export is possible for the same account. There is at most one export per account: a new request replaces the previous one.
 
 ### Notification and link {: #export_notification}
 
-As soon as the export is ready, you as the triggering person receive an email with the subject "The export for "First name Last name" is ready". It contains the link to the data, which is also shown in the dialog under **Link to the data**.
+As soon as the export is ready, you as the triggering person receive an email with the subject «The export for "First name Last name" is ready». It contains the link to the data, which is also shown in the dialog under "Link to the data".
 
 The link takes the person concerned directly to their "User data" tab. Forward the link to that person. The person concerned does not receive an email.
 
@@ -63,7 +62,7 @@ The link takes the person concerned directly to their "User data" tab. Forward t
 The person concerned finds the file under:<br>
 `Personal menu > Settings > "User data" tab`
 
-The **Download the data** button is available there. The file is called "Archive.zip" and contains one folder per selected element. More about this tab: [Personal Configuration: Settings](../../manual_user/personal_menu/Settings.md#tab_user_data)
+The "Download the data" button is available there. The file is called "Archive.zip" and contains one folder per selected element. More about this tab: [Personal Configuration: Settings](../../manual_user/personal_menu/Settings.md#tab_user_data)
 
 !!! info "Important"
     Only the person concerned can download the file. Whoever triggered the export has no access to it, not even in the role of user manager.
@@ -119,7 +118,7 @@ The terms of use can be printed both during the login process in the "Terms of U
 
 ### Ask to delete your own account [:octicons-tag-16:{ title="from Release 13.2 (OO-3520)" }](https://track.frentix.com/issue/OO-3520) {: #request_account_deletion}
 
-In the "Terms of Use" tab of the personal settings, the **Ask to delete your account** button is shown next to the date of consent. Users use it to file a request themselves when they no longer agree to the terms of use. The request is sent as an email to a configured address and states the account ID, the login name and the name. Only the user management can delete the account afterwards; the request does not trigger an automatic deletion.
+In the "Terms of Use" tab of the personal settings, the "Ask to delete your account" button is shown next to the date of consent. Users use it to file a request themselves when they no longer agree to the terms of use. The request is sent as an email to a configured address and states the account ID, the login name and the name. Only the user management can delete the account afterwards; the request does not trigger an automatic deletion.
 
 The button only appears if the system administration has enabled this option and configured a recipient address:<br>
 `Administration > Modules > Request account deletion`

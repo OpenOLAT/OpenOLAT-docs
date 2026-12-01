@@ -32,7 +32,9 @@ Im Filter-Tab "Suche" können Sie nach bestimmten Lernressourcen suchen. Hier si
 
 ### Gelöscht {: #authoring-deleted}
 
-Im Filter-Tab "Gelöscht" haben Sie Zugriff auf Ihre gelöschten Lernressourcen, bei denen Sie als Besitzer:in (Co-Autor:in) eingetragen sind. Der Tab "Gelöscht" ist somit eine Art Papierkorb. Hier können Sie Ihre Lernressourcen/Kurse wiederherstellen. Das dauerhafte Löschen der Lernressourcen/Kurse ist nur durch Administrator:innen oder Lernressourcenverwalter:innen möglich.
+Im Filter-Tab "Gelöscht" haben Sie Zugriff auf Ihre gelöschten Lernressourcen, bei denen Sie als Besitzer:in (Co-Autor:in) eingetragen sind. Der Tab "Gelöscht" ist somit eine Art Papierkorb. Hier können Sie Ihre Lernressourcen/Kurse wiederherstellen. Das dauerhafte Löschen der Lernressourcen/Kurse ist nur durch Administrator:innen oder [Lernressourcenverwalter:innen](../../basic_concepts/Assign_Roles.de.md) möglich.
+
+Hier stehen auch die Kurse, die der [Kurs-Lebenszyklus](../../../manual_admin/administration/Automatic_Course_Lifecycle.de.md) in den Papierkorb verschoben hat. Die Frist für diesen Schritt zählt ab dem Kursende. Ist zusätzlich der Schritt "Endgültig löschen" eingerichtet, löscht der Kurs-Lebenszyklus die Kurse endgültig, sobald die dafür eingestellte Frist nach dem Löschen abgelaufen ist. Bei Kursen, die der Kurs-Lebenszyklus verschoben hat, bleibt die Spalte "Gelöscht von" leer. Die Spalte blenden Sie über das Zahnrad ein.
 
 ### Eigene Filter-Tabs erstellen [:octicons-tag-16:{ title="ab Release 16.0 (OO-5482)" }](https://track.frentix.com/issue/OO-5482){:target="_blank"} {: #custom_filter_tabs}
 Sie können in der Zeile mit den Filter-Tabs "Favoriten" bis "Gelöscht" auch eine häufig benötigte Filterabfrage komplett neu erstellen.<br>Mit Klick auf "Filter speichern" können Sie Ihrer aktuellen Filterkombination einen eigenen Namen geben, die dann direkt so wieder aufgerufen werden kann.
@@ -115,9 +117,14 @@ Der Filter "Typ" bietet unter anderem die folgenden Bezeichnungen an: "Audio" so
 
 ## Weiterführende Informationen {: #further_information}
 
+**Auf dieser Seite erwähnt**<br>
 [Autorenbereich - Kurse und Lernressourcen erstellen >](../authoring_new_course.de.md)<br>
+[Rollen und Rechte: Rollen zuweisen >](../../basic_concepts/Assign_Roles.de.md)<br>
+[Automatischer Kurs-Lebenszyklus >](../../../manual_admin/administration/Automatic_Course_Lifecycle.de.md)<br>
 [Mit Tabellen arbeiten >](../../basic_concepts/Table_Concept.de.md)<br>
-[Modul Zeitabschnitte >](../../../manual_admin/administration/Modules_Time_Period.de.md)<br>
+[Modul Zeitabschnitte >](../../../manual_admin/administration/Modules_Time_Period.de.md)
+
+**Weiterführend**<br>
 [Kurs erstellen >](../../../manual_user/learningresources/Creating_Course.de.md)<br>
 [Wie erstelle ich meinen ersten OpenOlat-Kurs? >](../../../manual_how-to/my_first_course/my_first_course.de.md)<br>
 [Kursbausteine im Kurseditor >](../../../manual_user/learningresources/General_Configuration_of_Course_Elements.de.md)<br>

@@ -1,11 +1,11 @@
-# How do I manage lifecycles of groups, courses or user accounts? {: #lifecycles}
+# How do I manage life cycles of groups, courses or user accounts? {: #lifecycles}
 
 ??? abstract "Objectives and content of this instruction"
 
     With these instructions you should
 
-    * know what is meant by lifecycles in OpenOlat,
-    * be able to set up life cycle management.
+    * know what is meant by life cycles in OpenOlat,
+    * be able to set up the life cycles.
 
 ??? abstract "Target group"
 
@@ -26,24 +26,24 @@ OpenOlat knows four life cycles. System administrators set up three of them in t
 
 The fourth, the **implementation life cycle**, belongs to the Course Planner and is set up there, see [Implementation life cycle](#implementation_lifecycle).
 
-OpenOlat monitors whether a group has not been visited for a long time, whether nobody has logged in to an account for a long time and whether the course end of a course has passed. According to predefined criteria, it sends a message that first enables a reaction and then, for example, manual deletion. Or OpenOlat deletes if necessary also automatically according to set criteria.
+OpenOlat monitors whether a group has not been visited for a long time, whether nobody has logged in to an account for a long time and whether the course end of a course has passed. For groups and accounts, OpenOlat can notify the affected persons by email before each step so that they can react. OpenOlat then carries out the step automatically, or an authorised person triggers it manually. OpenOlat finishes and deletes courses automatically according to the configured periods, as far as the steps are switched on. Authorised persons can also finish and delete a course by hand.
 
 
-## Stages/Phases {: #lifecycle_stages}
+## Triggers and steps {: #lifecycle_stages}
 
 Each life cycle has its own trigger and its own steps:
 
 | Life cycle | Trigger | Steps |
 |---|---|---|
 | Group life cycle | Days without a visit by group coaches or group participants | Inactivation, Deletion, Permanent deletion |
-| Course life cycle | Course end, i.e. the end date of the execution period | Status "Finished", status "Trash", "Definitely deleted" |
+| Course life cycle | Course end, i.e. the end date of the execution period | Status "Finished", status "Trash", "Delete permanently" |
 | Automatic user lifecycle | Last login | Deactivation, Deletion |
 | Implementation life cycle | Execution period or status change | Status change, for example to "Confirmed" or "Finished". Nothing is deleted. |
 
 Using the group life cycle as an example:
 
 - **Inactivation**<br>
-When a group is inactivated, the status of the group changes from "Active" to "Inactive", and group members can only access the group in read-only mode. Inactive groups and inactive accounts can be fully reactivated.
+When a group is inactivated, the status of the group changes from "Active" to "Inactive", and group members can only access the group in read-only mode. Inactive groups and inactive accounts can be fully reactivated. After that the grace period applies: a number of days during which the life cycle does not inactivate them again. For groups, system administrators set it in the system administration; for accounts, it is part of the server configuration.
 - **Deletion**<br>
 When a group is deleted, all members are removed from the group and any links to courses are removed. All other data is retained and remains viewable. The group can be restored.
 - **Permanent deletion**<br>
@@ -58,10 +58,12 @@ When a group is permanently deleted, it is completely removed.
 
 ### General activation and setting {: #lifecycle_activation}
 
-System administrators activate the life cycles and define which reminders and deletions run automatically. You find the settings in the system administration under:<br>
+System administrators activate the life cycles and define which notifications and steps OpenOlat carries out automatically. You find the settings in the system administration under:<br>
 `Administration > Life cycles`
 
-These presets apply to the whole system. Group coaches exclude individual groups with "Exclude from the automatic methods", and the status "Active and not deletable" protects individual accounts from deletion.
+These presets apply to the whole system. Group coaches exclude individual groups with "Exclude from the automatic methods" under `Group > Administration > Group Life Cycle`, and the status "Active and not deletable" protects individual accounts from deletion.
+
+The image shows as an example the area "Account expiration" on the page `Administration > Life cycles > User`.
 
 ![Marked area Account expiration with explanatory text and daily run time, below it the Yes/No choice for the notification](assets/lifecycle_user_admin_v2_en.png){ class="shadow lightbox" title="Area Account expiration on the page User" }
 
@@ -78,7 +80,7 @@ Group managers manage the group life cycle based on the default settings in the 
 Under `Groups > Tab "Group management"`, click on the big arrows with the description of the steps. The descriptions on the arrows reflect the default settings from the system administration.
 
 * In the first step, the arrow "I. Active groups", you will find all active groups listed.
-* In the "To inactivate" tab of this arrow you will see the groups proposed for inactivation, according to the rules from the system administration.
+* If the inactivation is set to manual, you will see the groups proposed for inactivation in the "To inactivate" filter of this arrow, according to the rules from the system administration.
 * If you select one or more groups, buttons appear above the list.
 * With the buttons above the list or the link at the end of a list line you can now inactivate specific individual groups or use "Start inactivation" to inform about the upcoming inactivation. You can withdraw a started inactivation with "Cancel inactivation".
 
@@ -87,14 +89,14 @@ Under `Groups > Tab "Group management"`, click on the big arrows with the descri
 <br>
 
 * In the second step, the arrow "II. Inactive groups", you will find all already inactive groups listed.
-* If OpenOlat has automatically set groups to the status "Inactive", you activate them again here with "Reactivate".
+* You activate inactive groups again here with "Reactivate", no matter whether OpenOlat or a person inactivated them. Coaches also reactivate their group themselves, in the tab "Group life cycle" in the administration of the group.
 
 ![Second arrow Inactive groups active, the list shows Inactivated on and Deletion date, the button Reactivate is on the right](assets/lifecycle_groups_inactive_v1_en.png){ class="shadow lightbox" title="Step Inactive groups in the tab Group management" }
 
 <br>
 
 * In the third step, the arrow "III. Deleted groups", you will find all deleted groups listed.
-* This list corresponds to the "Trash". The groups can be permanently deleted here, automatically or manually.
+* This list corresponds to the "Trash". The groups are permanently deleted here, automatically or manually. With "Restore" you bring a group back to the status "Active" or "Inactive".
 
 ![Third arrow Deleted groups active, the list names Deleted on and Date of irrevocable deletion](assets/lifecycle_groups_deleted_v1_en.png){ class="shadow lightbox" title="Step Deleted groups in the tab Group management" }
 
@@ -142,19 +144,19 @@ The basis is the default settings in the system administration:
 
 The configuration is held in two separate areas. The area "Account expiration" takes effect when an account reaches the expiry date stored for it. The area "Automatic user lifecycle" takes effect when nobody logs in to the account any more. Whichever occurs first takes effect. [:octicons-tag-16:{ title="from Release 21.1 (OO-8382)" }](https://track.frentix.com/issue/OO-8382)
 
-The use of an account thus ends in three phases. The account expiration stands on its own, deactivation and deletion form the automatic user lifecycle:
+The use of an account thus ends in three steps. The account expiration stands on its own, deactivation and deletion form the automatic user lifecycle:
 
 * **Account expiration**: The expiry date is stored per account. Once it is reached, OpenOlat deactivates the account.
-* **Deactivation**: Accounts without a login during the inactivity period are deactivated automatically or manually.
-* **Deletion**: After the deactivation period, the account is permanently deleted automatically or manually. Depending on the configuration, the deletion can also be triggered exclusively manually.
+* **Deactivation**: If a person does not log in for the configured number of days, their account is deactivated automatically or manually.
+* **Deletion**: If the account stays inactive for the configured number of days, it is deleted automatically or manually. Depending on the configuration, the deletion can also be triggered exclusively manually.
 
-Notification emails can be configured for each phase, before or after the respective step.
+Notification emails can be configured for each step, before or after the step.
 
-How far a single account has progressed through these phases is shown in the "Account" tab of the person, see [Manage user settings](../../manual_admin/usermanagement/Configure_User.md#automatic_user_lifecycle).
+How far a single account has progressed through these steps is shown in the "Account" tab of the person, see [Manage user settings](../../manual_admin/usermanagement/Configure_User.md#automatic_user_lifecycle).
 
 !!! info "Configuration in the system administration"
 
-    Periods, email notifications and the level of automation for all three phases are configured in the system administration under:<br>
+    The email notifications for all three steps as well as the periods and the automation of deactivation and deletion are configured in the system administration under:<br>
     `Administration > Life cycles > User`<br>
     [Details about the automatic user lifecycle](../../manual_admin/administration/Life_cycles_-_Administration/index.md#lifecycle_accounts)
 
@@ -178,12 +180,13 @@ Each implementation takes over the rules of its element type or overrides them, 
 
 ## Notifications {: #lifecycle_messages}
 
-To minimize the risk of accidental deletion as much as possible, the affected individuals can be notified at each stage or phase of the preparation for deletion.
+So that nothing is deleted unintentionally, OpenOlat informs the affected persons before and after the individual steps, if configured.
 
 **Notification Settings for Courses:**<br>
-It can be configured so that owners are notified of status changes.
+System administrators can enforce that owners receive an email when someone finishes or deletes their course by hand. The automatic course life cycle changes the status without sending an email.
 
 **Notification Settings for Groups and Accounts:**<br>
+For accounts, the first step is called deactivation. In addition, accounts have notifications before and after the account expiration.
 
 - Email announcing the inactivation
 - Reaction time following the announcement of the inactivation
@@ -209,25 +212,25 @@ It can be configured so that owners are notified of status changes.
 **Group life cycle**
 
 - [x] By system administrators: general activation and configuration in the system administration under `Administration > Life cycles > Groups`
-- [x] By group managers: settings under `Groups > Tab "Group management"`
+- [x] By group managers: inactivate, reactivate, delete and restore groups under `Groups > Tab "Group management"`
 - [x] Configure the notification of the affected persons
 
 **Course life cycle**
 
 - [x] By system administrators: general activation and configuration in the system administration under `Administration > Life cycles > Courses`
 - [x] By administrators and learning resource managers: mark courses under `Authoring > Tab "Deleted"` and delete them permanently
-- [x] Configure the notification of the affected persons
+- [x] Enforce the notification of the owners when someone finishes or deletes a course by hand
 
 **Automatic user lifecycle**
 
 - [x] By system administrators: general activation and configuration in the system administration under `Administration > Life cycles > User`
-- [x] By anyone who has access to the user management: deactivate recognised inactive accounts manually under `User management > "Account of the person" > Tab "Account"`, delete them manually under `User management > Delete user`
+- [x] By anyone who has access to the user management: find accounts without a login under `User management > Delete user > Tab "Users with no activity"`, deactivate them manually under `User management > "Account of the person" > Tab "Account"`, delete them manually under `User management > Delete user`
 - [x] Configure the notification of the affected persons
 
 **Implementation life cycle**
 
 - [x] By system administrators: rules of the automation per element type in the system administration under `Administration > Modules > Course Planner > Tab Element types`
-- [x] Per implementation: take over or override the rules of the element type under `Tab Settings > Automation`
+- [x] Per implementation: take over or override the rules of the element type under `Course Planner > Implementations > "your implementation" > Tab Settings > Automation`
 
 [To the top of the page ^](#lifecycles)
 

@@ -25,19 +25,15 @@ OpenOlat offers the same options when you [create a course](Creating_Course.md),
 
 !!! info "Important"
 
-    This setting should not be confused with the course status and does not affect the visibility or access of course members. 
+    This setting should not be confused with the course status. On its own, the execution period changes neither the course status nor the visibility or access of course members. Only a switched-on course life cycle sets the course status after the end date, see below.
 
 On other functions in the course, however, the execution period does have an effect:
 
 If "Begin and end date" or "One-day" is selected, the dates entered here will also apply to various time-dependent functions in the course, such as reminders or the automatic submission of assignments in the assignment module. With "One-day", the course day is both the begin and the end. 
 
-The end date of the execution period also controls the course life cycle. What happens after the end date is determined by system administrators in the system administration. For example, OpenOlat can set the course to "Finished" two days after the end date or delete it four weeks later. It is best to check which settings apply to the course lifecycle in your OpenOlat instance. The configuration is described in the administration manual under [Automatic Course Life Cycle](../../manual_admin/administration/Automatic_Course_Lifecycle.md).
+The end date of the execution period also controls the course life cycle. What happens after the end date is determined by system administrators in the system administration. For example, OpenOlat can set the course to "Finished" two days after the end date or move it to the trash four weeks later. It is best to check with your system administrators which settings apply to the course life cycle in your OpenOlat instance. The configuration is described in the administration manual under [Automatic Course Life Cycle](../../manual_admin/administration/Automatic_Course_Lifecycle.md).
 
-In traditional courses, the "Pass" status is determined based on whether the result was achieved within the course period. If a "Pass" is not achieved by the end of the end day (11:59 p.m.), "Fail" is automatically displayed.
-
-!!! note "Note"
-
-    When the course life cycle is used, the course status is determined by the end date.
+The [success status](Course_Settings_Assessment/index.md#evaluation_passed_failed) can also depend on the end date. In learning path courses with assessable course elements in which at least one criterion is selected under "With success status", OpenOlat sets the success status to "Not passed" if no "Passed" has been achieved by the end of the end day (11:59 p.m.). In traditional courses, this only applies if the option "Not passed is set after end date of course" is selected in the course editor on the top course element in the "Score" tab.
 
 
 #### Time period {: #lifecycle }
@@ -57,9 +53,9 @@ If the course takes place on site in whole or in part, for example in a blended 
 ---
 
 
-## Configuration of Event & Absence management in course {: #config_event_and_absence_management} [:octicons-tag-16:{ title="from Release 12.0 (OO-2636)" }](https://track.frentix.com/issue/OO-2636)
+## Configuration of Event & Absence management in course [:octicons-tag-16:{ title="from Release 12.0 (OO-2636)" }](https://track.frentix.com/issue/OO-2636) {: #config_event_and_absence_management}
 
-If you want to plan events and record attendance in the course, switch on the Event & absence management here and specify how OpenOlat counts attendance and absences. This section is edited by **course owners**. Coaches do not reach it; they find the "Events" tool in the course toolbar.
+If you want to plan events and record attendance in the course, switch on the Event & absence management here and specify how OpenOlat counts attendance and absences. This section is edited by course owners. Coaches do not reach it; they find the "Events" tool in the course toolbar.
 
 #### Event & absence management {: #lecture_enabled }
 
@@ -87,10 +83,10 @@ In addition, the menu "Events and Absences" appears in the course administration
 
 !!! note "Note"
 
-    Unlike owners, **coaches** can find the capture tool in the toolbar.<br>
-    **Participants** find their absences in the [personal menu](../personal_menu/Absences.md).
+    Unlike owners, coaches record the absences with the "Events" tool in the toolbar.<br>
+    Participants find their absences in the [personal menu](../personal_menu/Absences.md).
 
-If you switch off the Event & absence management, the events and absences already entered remain saved. However, they no longer appear in any event list, neither in the course nor in Coaching nor in Absence management. The menu "Events and Absences" in the course administration and the "Events" tool in the toolbar disappear. In the Course Planner, the events stay visible at the implementation. When switching off, OpenOlat also resets "Override default configuration" to "No", and the values entered for this course are lost. If you switch the Event & absence management on again, the defaults of the system administration apply at first.
+If you switch off the Event & absence management, the events and absences already entered remain saved. However, they no longer appear in any event list, neither in the course nor in Coaching nor in [Absence management](../area_modules/Absence_Management.md). The menu "Events and Absences" in the course administration and the "Events" tool in the toolbar disappear. In the Course Planner, the events stay visible at the implementation. When switching off, OpenOlat also resets "Override default configuration" to "No", and the values entered for this course are lost. If you switch the Event & absence management on again, the defaults of the system administration apply at first.
 
 Which other conditions decide whether an event appears is described under [Which events (with additional options) are displayed?](../basic_concepts/Events_and_Absences.md#event_conditions)
 
@@ -206,18 +202,19 @@ Traditional courses do not have the option "Calculation of learning progress".
 [Authoring - Bulk Actions >](../area_modules/Authoring_BulkActions.md)<br>
 [Module Course >](../../manual_admin/administration/Modules_Course.md)<br>
 [Automatic Course Life Cycle >](../../manual_admin/administration/Automatic_Course_Lifecycle.md)<br>
+[Course Settings - Tab Assessment >](Course_Settings_Assessment/index.md)<br>
 [Module Time periods >](../../manual_admin/administration/Modules_Time_Period.md)<br>
 [Access configuration >](../learningresources/Access_configuration.md)<br>
 [Module Events and Absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
 [Course Planner: Import / Export >](../area_modules/Course_Planner_Import_Export/index.md)<br>
 [User tools: Absences >](../personal_menu/Absences.md)<br>
+[Absence management >](../area_modules/Absence_Management.md)<br>
 [Basic concept events and absences >](../basic_concepts/Events_and_Absences.md)<br>
 [Assessment management: Assessment mode >](../learningresources/Assessment_mode.md)
 
 **Further reading**<br>
 [Events and absences >](../learningresources/Events_and_absences.md)<br>
 [Toolbar: Events >](../learningresources/Toolbar_Events.md)<br>
-[Coaching - Overview >](../area_modules/Coaching/index.md)<br>
-[Absence management >](../area_modules/Absence_Management.md)
+[Coaching - Overview >](../area_modules/Coaching/index.md)
 
 [To the top of the page ^](#tab_execution)

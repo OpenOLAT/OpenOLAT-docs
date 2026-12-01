@@ -27,19 +27,15 @@ Dieselben Optionen bietet OpenOlat beim [Erstellen eines Kurses](Creating_Course
 
 !!! info "Wichtig"
 
-    Diese Einstellung ist nicht zu verwechseln mit dem Kursstatus und hat auch keine Auswirkungen auf die Sichtbarkeit oder den Zugang der Kursmitglieder. 
+    Diese Einstellung ist nicht zu verwechseln mit dem Kursstatus. Für sich allein ändert der Durchführungszeitraum weder den Kursstatus noch die Sichtbarkeit oder den Zugang der Kursmitglieder. Nur ein eingeschalteter Kurs-Lebenszyklus setzt den Kursstatus nach dem Enddatum, siehe unten.
 
 Auf andere Funktionen im Kurs wirkt der Durchführungszeitraum dagegen:
 
 Wird "Beginn- und Enddatum" oder "Eintägig" gewählt, gelten die hier eingetragenen Daten auch für verschiedene zeitabhängige Funktionen im Kurs, zum Beispiel für Erinnerungen oder im Aufgabenbaustein beim automatischen Einziehen von Aufgaben. Bei "Eintägig" ist der Kurstag zugleich Beginn und Ende. 
 
-Das Enddatum des Durchführungszeitraums steuert auch den Kurs-Lebenszyklus. Was nach dem Enddatum geschieht, legen Systemadministrator:innen in der System-Administration fest. Zum Beispiel kann OpenOlat den Kurs 2 Tage nach dem Enddatum auf "Beendet" setzen oder ihn 4 Wochen danach löschen. Erkundigen Sie sich am besten, welche Einstellungen in Ihrer OpenOlat-Instanz für den Kurs-Lebenszyklus gelten. Die Konfiguration beschreibt das Administrationshandbuch unter [Automatischer Kurs-Lebenszyklus](../../manual_admin/administration/Automatic_Course_Lifecycle.de.md).
+Das Enddatum des Durchführungszeitraums steuert auch den Kurs-Lebenszyklus. Was nach dem Enddatum geschieht, legen Systemadministrator:innen in der System-Administration fest. Zum Beispiel kann OpenOlat den Kurs 2 Tage nach dem Enddatum auf "Beendet" setzen oder ihn 4 Wochen danach in den Papierkorb verschieben. Erkundigen Sie sich am besten bei Ihren Systemadministrator:innen, welche Einstellungen in Ihrer OpenOlat-Instanz für den Kurs-Lebenszyklus gelten. Die Konfiguration beschreibt das Administrationshandbuch unter [Automatischer Kurs-Lebenszyklus](../../manual_admin/administration/Automatic_Course_Lifecycle.de.md).
 
-In herkömmlichen Kursen wird bei der Berechnung von "Bestanden" berücksichtigt, ob das Ergebnis innerhalb des Durchführungszeitraums erreicht wurde. Wird bis zum Ende des Endtags (23:59 Uhr) kein "Bestanden" erzielt, erscheint automatisch "Nicht bestanden".
-
-!!! note "Hinweis"
-
-    Beim Einsatz des Kurs-Lebenszyklus wird der Kursstatus durch das Enddatum gesteuert.
+Auch der [Erfolgsstatus](Course_Settings_Assessment/index.de.md#evaluation_passed_failed) kann vom Enddatum abhängen. In Lernpfadkursen mit bewertbaren Kursbausteinen, in denen unter "Mit Erfolgsstatus" mindestens ein Kriterium gewählt ist, setzt OpenOlat den Erfolgsstatus auf "Nicht bestanden", wenn bis zum Ende des Endtags (23:59 Uhr) kein "Bestanden" erreicht ist. In herkömmlichen Kursen gilt das nur, wenn im Kurseditor beim obersten Kursbaustein im Tab "Punkte" die Option "Nicht bestanden wird ausgegeben, wenn bestanden nach Enddatum des Kurses nicht erreicht." gewählt ist.
 
 
 #### Zeitabschnitt {: #lifecycle }
@@ -58,9 +54,9 @@ Findet der Kurs ganz oder teilweise vor Ort statt, etwa bei einem Blended-Learni
 ---
 
 
-## Konfiguration Termin- und Absenzenverwaltung im Kurs {: #config_event_and_absence_management} [:octicons-tag-16:{ title="ab Release 12.0 (OO-2636)" }](https://track.frentix.com/issue/OO-2636)
+## Konfiguration Termin- und Absenzenverwaltung im Kurs [:octicons-tag-16:{ title="ab Release 12.0 (OO-2636)" }](https://track.frentix.com/issue/OO-2636) {: #config_event_and_absence_management}
 
-Wollen Sie im Kurs Termine planen und Anwesenheiten erfassen, schalten Sie hier die Termin- und Absenzenverwaltung ein und legen fest, wie OpenOlat Anwesenheit und Absenzen zählt. Diesen Abschnitt bearbeiten **Kursbesitzer:innen**. Betreuer:innen erreichen ihn nicht; sie finden das Werkzeug "Termine" in der Kurs-Werkzeugleiste.
+Wollen Sie im Kurs Termine planen und Anwesenheiten erfassen, schalten Sie hier die Termin- und Absenzenverwaltung ein und legen fest, wie OpenOlat Anwesenheit und Absenzen zählt. Diesen Abschnitt bearbeiten Kursbesitzer:innen. Betreuer:innen erreichen ihn nicht; sie finden das Werkzeug "Termine" in der Toolbar des Kurses.
 
 
 #### Termin- und Absenzenverwaltung {: #lecture_enabled }
@@ -89,10 +85,10 @@ Ausserdem erscheint in der Kurs-Administration das Menü "Termine und Absenzen".
 
 !!! note "Hinweis"
 
-    Im Unterschied zu Besitzer:innen finden **Betreuer:innen** das Tool zum Erfassen in der Werkzeugleiste.<br>
-    **Teilnehmer:innen** finden ihre Absenzen im [persönlichen Menü](../personal_menu/Absences.de.md).
+    Im Unterschied zu Besitzer:innen erfassen Betreuer:innen die Absenzen mit dem Werkzeug "Termine" in der Toolbar.<br>
+    Teilnehmer:innen finden ihre Absenzen im [persönlichen Menü](../personal_menu/Absences.de.md).
 
-Schalten Sie die Termin- und Absenzenverwaltung aus, bleiben die erfassten Termine und Absenzen gespeichert. Sie erscheinen aber in keiner Terminliste mehr, weder im Kurs noch im Coaching noch in der Absenzenverwaltung. Das Menü "Termine und Absenzen" in der Kurs-Administration und das Werkzeug "Termine" in der Werkzeugleiste fallen weg. Im Course Planner bleiben die Termine an der Durchführung sichtbar. Beim Ausschalten setzt OpenOlat ausserdem "Standardkonfiguration überschreiben" auf "Nein" zurück, die für diesen Kurs eingetragenen Werte gehen verloren. Schalten Sie die Termin- und Absenzenverwaltung wieder ein, gelten zuerst die Vorgaben der System-Administration.
+Schalten Sie die Termin- und Absenzenverwaltung aus, bleiben die erfassten Termine und Absenzen gespeichert. Sie erscheinen aber in keiner Terminliste mehr, weder im Kurs noch im Coaching noch in der [Absenzenverwaltung](../area_modules/Absence_Management.de.md). Das Menü "Termine und Absenzen" in der Kurs-Administration und das Werkzeug "Termine" in der Toolbar fallen weg. Im Course Planner bleiben die Termine an der Durchführung sichtbar. Beim Ausschalten setzt OpenOlat ausserdem "Standardkonfiguration überschreiben" auf "Nein" zurück, die für diesen Kurs eingetragenen Werte gehen verloren. Schalten Sie die Termin- und Absenzenverwaltung wieder ein, gelten zuerst die Vorgaben der System-Administration.
 
 Welche Bedingungen sonst noch entscheiden, ob ein Termin erscheint, steht unter [Welche Termine (mit Zusatzoptionen) werden angezeigt?](../basic_concepts/Events_and_Absences.de.md#event_conditions)
 
@@ -213,19 +209,20 @@ Herkömmliche Kurse haben die Option "Lernfortschritt berechnen" nicht.
 [Autorenbereich - Sammelaktionen >](../area_modules/Authoring_BulkActions.de.md)<br>
 [Modul Kurs >](../../manual_admin/administration/Modules_Course.de.md)<br>
 [Automatischer Kurs-Lebenszyklus >](../../manual_admin/administration/Automatic_Course_Lifecycle.de.md)<br>
+[Kurseinstellungen - Tab Bewertung >](Course_Settings_Assessment/index.de.md)<br>
 [Modul Zeitabschnitte >](../../manual_admin/administration/Modules_Time_Period.de.md)<br>
 [Zugangskonfiguration / Freigabe >](../learningresources/Access_configuration.de.md)<br>
 [Modul Termine und Absenzen >](../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
 [Course Planner: Import / Export >](../area_modules/Course_Planner_Import_Export/index.de.md)<br>
 [Persönliche Werkzeuge: Absenzen >](../personal_menu/Absences.de.md)<br>
+[Absenzenverwaltung >](../area_modules/Absence_Management.de.md)<br>
 [Basiskonzept Termine und Absenzen >](../basic_concepts/Events_and_Absences.de.md)<br>
 [Prüfungsverwaltung: Prüfungsmodus >](../learningresources/Assessment_mode.de.md)
 
 **Weiterführend**<br>
 [Termine und Absenzen >](../learningresources/Events_and_absences.de.md)<br>
 [Toolbar: Termine >](../learningresources/Toolbar_Events.de.md)<br>
-[Coaching - Übersicht >](../area_modules/Coaching/index.de.md)<br>
-[Absenzenverwaltung >](../area_modules/Absence_Management.de.md)
+[Coaching - Übersicht >](../area_modules/Coaching/index.de.md)
 
 [Zum Seitenanfang ^](#tab_execution)
 

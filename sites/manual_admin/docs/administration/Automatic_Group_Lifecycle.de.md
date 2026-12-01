@@ -1,26 +1,26 @@
 # Automatischer Gruppen-Lebenszyklus {: #group_lifecycle}
 
-Der Gruppen-Lebenszyklus macht es einfach, nicht benutzte Gruppen nach einer bestimmten Frist **automatisch** zu inaktivieren und dann zu löschen. Eine Gruppe durchläuft dabei fünf Schritte: Erstellung, Status "Aktiv", Inaktivierung, Löschung und unwiderrufliche Löschung. Der Prozess gleicht dem [automatischen Kontolebenszyklus](Life_cycles_-_Administration/index.de.md#lifecycle_accounts) und dem [Kurs-Lebenszyklus](Automatic_Course_Lifecycle.de.md).
+Gruppen, die niemand mehr besucht, räumt der Gruppen-Lebenszyklus auf: Nach Fristen, die Systemadministrator:innen festlegen, inaktiviert er sie und löscht sie danach, automatisch oder manuell. Eine Gruppe durchläuft dabei fünf Stationen: Erstellung, Status "Aktiv", Inaktivierung, Löschung und unwiderrufliche Löschung. Die letzten drei sind die Schritte des Gruppen-Lebenszyklus. Konten und Kurse haben je einen eigenen Lebenszyklus mit anderem Auslöser: den [automatischen Kontolebenszyklus](Life_cycles_-_Administration/index.de.md#lifecycle_accounts) und den [Kurs-Lebenszyklus](Automatic_Course_Lifecycle.de.md).
 
-![Fünf Schritte des Gruppen-Lebenszyklus, von der Erstellung bis zur unwiderruflichen Löschung](assets/automatic_grouplifecycle_v1_de.png){ class="lightbox" title="Lebenszyklus einer Gruppe" }
+![Fünf Stationen des Gruppen-Lebenszyklus, von der Erstellung bis zur unwiderruflichen Löschung](assets/automatic_grouplifecycle_v1_de.png){ class="lightbox" title="Lebenszyklus einer Gruppe" }
 
 
 
 ## Gruppenstatus überprüfen [:octicons-tag-16:{ title="ab Release 16.1 (OO-5190)" }](https://track.frentix.com/issue/OO-5190)
 
-Berechtigte Personen (Gruppenverwalter:innen, Administrator:innen) erhalten bei Klick auf "Gruppen" in der Hauptnavigation ein zusätzliches Tab "**Gruppenverwaltung**".
+Berechtigte Personen (Gruppenverwalter:innen, Administrator:innen) erhalten bei Klick auf "Gruppen" in der Hauptnavigation ein zusätzliches Tab "Gruppenverwaltung".
 
 ![Drei Statuspfeile mit ihren Fristen und die Filterzeile darunter, Tab Gruppenverwaltung im Bereich Gruppen](assets/automatic_group_lifecycle_groupmanagement_v1_de.png){ class="shadow lightbox" title="Tab Gruppenverwaltung im Bereich Gruppen" }
 
-Durch Klick auf einen der 3 Pfeile werden alle vorhandenen Gruppen sortiert in 3 Kategorien aufgelistet:
+Ein Klick auf einen der drei Pfeile listet die Gruppen des jeweiligen Status auf:
 
-* I. Aktive Gruppen
-* II. Inaktive Gruppen
-* III. Gelöschte Gruppen
+* "I. Aktive Gruppen"
+* "II. Inaktive Gruppen"
+* "III. Gelöschte Gruppen"
 
-Unterhalb der Pfeile grenzen Filter die Liste weiter ein, bei aktiven Gruppen zum Beispiel "Länger ohne Aktivität", "Zu inaktivieren" oder "Innerhalb Reaktionsfrist".
+Unterhalb der Pfeile grenzen Filter die Liste weiter ein. Bei aktiven Gruppen zeigt "Länger ohne Aktivität" die Gruppen, die in den nächsten 30 Tagen zur Inaktivierung anstehen oder schon fällig sind. Ist eine Reaktionsfrist eingestellt, zählen die 30 Tage bis zu deren Beginn. "Zu inaktivieren" erscheint nur bei manueller Inaktivierung und listet die Gruppen, die jemand inaktivieren oder deren Inaktivierung jemand starten soll. "Inaktivierung starten" verschickt die Benachrichtigung über die bevorstehende Inaktivierung. Danach läuft die Reaktionsfrist: die eingestellte Anzahl Tage zwischen dieser Benachrichtigung und der Inaktivierung. "Innerhalb Reaktionsfrist" erscheint nur, wenn eine Reaktionsfrist eingestellt ist, und listet die Gruppen, deren Verantwortliche schon benachrichtigt sind. Bei inaktiven und gelöschten Gruppen zeigen "Länger inaktiv" und "Länger gelöscht" auf dieselbe Weise die Gruppen, deren nächster Schritt in den nächsten 30 Tagen ansteht oder schon fällig ist.
 
-Die Zusatzinformationen in den 3 Pfeilen beschreiben die Konfiguration, die Systemadministrator:innen für diesen Schritt eingerichtet haben.
+Die Zusatzinformationen in den drei Pfeilen beschreiben die Konfiguration, die Systemadministrator:innen für diesen Schritt eingerichtet haben.
 
 
 ## Konfiguration
@@ -30,17 +30,17 @@ Systemadministrator:innen können den Verlauf des Gruppen-Lebenszyklus in der Sy
 
 ![Menüpunkt Gruppen unter Lebenszyklen markiert, rechts die Statuspfeile und der erste Konfigurationsabschnitt, System-Administration](assets/automatic_group_lifecycle_admin_v1_de.png){ class="shadow lightbox" title="Menü Lebenszyklen der System-Administration" }
 
-Das Resultat der gemachten Einstellungen ist sowohl in den 3 Pfeilen im oberen Teil des Konfigurationsscreens (für Systemadministrator:innen) zusammengefasst, als auch in den Pfeilen im Tab "Gruppenverwaltung", das Gruppenverwalter:innen und Administrator:innen unter der Hauptnavigation in "Gruppen" sehen.
+Die drei Pfeile oben auf der Konfigurationsseite fassen die Einstellungen zusammen. Dieselben Pfeile sehen Gruppenverwalter:innen und Administrator:innen im Tab "Gruppenverwaltung" unter "Gruppen" in der Hauptnavigation.
 
 **Beispiel: Ansicht für Gruppenverwalter:innen**
 
 ![Markierte Beispielwerte der drei Statuspfeile: 660, 6 und 2 Tage Frist, automatisch, Tab Gruppenverwaltung](assets/automatic_group_lifecycle_example1_v1_de.png){ class="shadow lightbox" title="Tab Gruppenverwaltung mit Beispielwerten" }
 
-  *  **aktiv:** Die Gruppe wird benutzt und es hat sie jemand innerhalb der eingestellten Frist noch besucht. (Standardwert: 400 Tage ohne Besuch).
+  *  **aktiv:** Die Gruppe wird benutzt und es hat sie jemand innerhalb der eingestellten Frist noch besucht. Im Beispiel sind es 660 Tage ohne Besuch, der Standardwert ist 400 Tage.
 
-  *  **inaktiv:** Die Gruppe ist inaktiv. Eine Mail wird verschickt (falls so konfiguriert). Wenn niemand mehr etwas an dieser Gruppe ändert, wird sie gelöscht.
+  *  **inaktiv:** Die Gruppe ist inaktiv. Eine Mail wird verschickt (falls so konfiguriert). Reaktiviert niemand die Gruppe, wird sie nach der eingestellten Anzahl Tage im Status "Inaktiv" gelöscht, im Beispiel nach 6 Tagen.
 
-  *  **gelöscht:** Im Status "gelöscht" ist die Gruppe wiederherstellbar. Allerdings sind nicht alle Daten wiederherstellbar. Nach 2 Tagen wird diese Gruppe unwiderruflich gelöscht.
+  *  **gelöscht:** Im Status "Gelöscht" lässt sich die Gruppe wiederherstellen. Betreuer:innen, Teilnehmer:innen und Verknüpfungen zu Kursen stellt OpenOlat dabei wieder her, die Warteliste und die Zuordnungen zu Lernbereichen und Prüfungsmodi nicht. Im Beispiel wird die Gruppe nach 2 Tagen unwiderruflich gelöscht.
 
 Die Konfiguration umfasst vier Abschnitte.
 
@@ -55,16 +55,18 @@ Hier können Sie Gruppen definieren, welche bei den automatischen Methoden berü
 
 ### Inaktivierung {: #inactivation}
 
-Bei der Inaktivierung wird der Status der Gruppe von "Aktiv" auf "Inaktiv" gestellt und die Mitglieder können nur noch schreibgeschützt auf die Gruppe zugreifen. Inaktive Gruppen können vollständig reaktiviert werden.
+Bei der Inaktivierung wird der Status der Gruppe von "Aktiv" auf "Inaktiv" gestellt und die Mitglieder können nur noch schreibgeschützt auf die Gruppe zugreifen. Inaktive Gruppen können vollständig reaktiviert werden. Ausser den Gruppenverwalter:innen im Tab "Gruppenverwaltung" reaktivieren auch die Betreuer:innen ihre Gruppe selbst: `Gruppen > "Ihre Gruppe" > Administration > Tab "Gruppen-Lebenszyklus" > "Reaktivieren"`.
 
 **Optionen:**
 
 * "Inaktivierung nach": Anzahl der Tage, die eine Gruppe ohne Besuch im Status "Aktiv" verbleibt, bis sie inaktiviert wird
-* "Karenzfrist Reaktivierung": Anzahl der Tage nach einer Reaktivierung, in denen der Gruppen-Lebenszyklus die Gruppe nicht erneut inaktiviert (Standardwert: 30 Tage)
+* "Karenzfrist Reaktivierung": die Karenzfrist (Schonfrist), also die Anzahl der Tage nach einer Reaktivierung, in denen der Gruppen-Lebenszyklus die Gruppe nicht erneut inaktiviert (Standardwert: 30 Tage)
 * "Methode": automatische oder manuelle Inaktivierung, jeweils mit oder ohne Reaktionsfrist
 * "Reaktionsfrist": Anzahl der Tage zwischen der Benachrichtigung über die bevorstehende Inaktivierung und der Inaktivierung
 * Benachrichtigungen über bevorstehende Inaktivierung
 * Benachrichtigungen über erfolgte Inaktivierung
+
+Reaktionsfrist und Karenzfrist liegen an verschiedenen Stellen im Ablauf. Die Reaktionsfrist läuft vor der Inaktivierung: In dieser Zeit können die benachrichtigten Personen reagieren, bevor OpenOlat die Gruppe inaktiviert. Die Karenzfrist beginnt erst nach einer Reaktivierung und schützt die Gruppe so lange vor einer erneuten Inaktivierung.
 
 ### Löschung {: #soft_deletion}
 
@@ -90,6 +92,8 @@ Beim unwiderruflichen Löschen wird die Gruppe vollständig entfernt.
 ## Beispiele zum zeitlichen Verlauf eines Statuswechsels
 
 Die vier Beispiele zeigen den Statuswechsel automatisch oder manuell, jeweils ohne und mit Reaktionsfrist. Mit Reaktionsfrist geht eine Benachrichtigung zu Beginn der Frist hinaus, in allen Fällen eine beim Statuswechsel, sofern konfiguriert.
+
+Die Beispiele rechnen mit 720 Tagen bis zum Statuswechsel und 10 Tagen Reaktionsfrist. Die gelbe Phase (im Bild "Fokusphase") sind die 30 Tage vor dem Statuswechsel oder vor dem Beginn der Reaktionsfrist: In dieser Zeit listet je nach Status der Filter "Länger ohne Aktivität", "Länger inaktiv" oder "Länger gelöscht" die Gruppe. Die rote Phase (im Bild "Man. Auslösung") ist die Zeit, bis jemand den Schritt von Hand auslöst. Bei manueller Methode mit Reaktionsfrist beginnt die Reaktionsfrist, wenn jemand "Inaktivierung starten" oder "Löschen starten" wählt.
 
 ![Vier Zeitverläufe eines Statuswechsels: automatisch oder manuell, jeweils ohne und mit Reaktionsfrist, mit Fokusphase und Benachrichtigungen](assets/Beispielkonfiguration.jpg){ class="lightbox" title="Zeitverläufe eines Statuswechsels" }
 

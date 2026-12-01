@@ -91,7 +91,7 @@ Course planners plan single courses, products with several courses and certifica
 
 Administrators and system administrators clean up data and save storage. System administrators adapt the terms of the interface.
 
-- [How do I manage lifecycles of groups, courses or user accounts?](lifecycle/lifecycle.md)
+- [How do I manage life cycles of groups, courses or user accounts?](lifecycle/lifecycle.md)
 - [How do I use the language adaptation tool?](language_adaption_tool/language_adaption_tool.md)
 - [What measures can I take to reduce storage space consumption?](reduce_storage_consumption/reduce_storage_consumption.md)
 
@@ -191,7 +191,7 @@ Here you find all guides sorted by role, including those from the cards above. E
 - [As a system administrator, how do I set up the Safe Exam Browser (SEB) system-wide?](SEB_Admin/SEB_Admin.md)
 - [How do I comply with legal consent requirements?](legal_consents/legal_consents.md)
 - [What measures can I take to reduce storage space consumption?](reduce_storage_consumption/reduce_storage_consumption.md)
-- [How do I manage lifecycles of groups, courses or user accounts?](lifecycle/lifecycle.md)
+- [How do I manage life cycles of groups, courses or user accounts?](lifecycle/lifecycle.md)
 - [How can I create custom CSS for my course design?](css/css.md)
 - [How do I use the language adaptation tool?](language_adaption_tool/language_adaption_tool.md)
 - [How can I transfer files using WebDAV?](webdav/webdav.md)

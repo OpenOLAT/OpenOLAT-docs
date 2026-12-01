@@ -117,7 +117,7 @@ System administrators set up versioning in the system administration, under:<br>
 
 <h3> c) How can versioning help save storage space?</h3>
 
-The number of stored versions can be adjusted. For example, if 5 versions are now changed to 2 versions, 3 versions are superfluous per document. However, once saved versions are not deleted directly. If you set the number back to 5 versions, they will become visible again. However, to delete these versions completely, click on **Cleanup limit exceeding versions**. Subsequently, the versions can no longer be restored.
+The number of stored versions can be adjusted. For example, if 5 versions are now changed to 2 versions, 3 versions are superfluous per document. However, once saved versions are not deleted directly. If you set the number back to 5 versions, they will become visible again. To delete these versions completely, system administrators click the button "Cleanup limit exceeding versions" in the same tab "Configuration". Subsequently, the versions can no longer be restored.
 
 ---
 
@@ -179,18 +179,20 @@ Every person is responsible for the final deletion of files in the "Personal fil
 
 ## Measure 5: Large files
 
-Some file formats (e.g. videos) generally require more storage space. Therefore, it is particularly worthwhile here to delete versions that are no longer needed. OpenOlat offers a tool for this:
+Some file formats (e.g. videos) generally require more storage space. Therefore, it is particularly worthwhile here to delete files and versions that are no longer needed. To find them, OpenOlat offers a tool:
 
 System administrators can search specifically for large files in the system administration and view further details about these files, under:<br>
 `Administration > Core functions > Files and folders > Tab "Large files"`
 
-This overview is very helpful and helps when cleaning up or deciding which files should be deleted.
+The list shows the largest files. A click on the entry in the column "Context" shows where a file is located. This way you decide which files can be deleted. Then delete the file at that location, for example in the storage folder of the course.
 
 ![Search form by age, versions, downloads and minimum size, below it the largest files with context](assets/grosse_dateien_v2_en.png){ class="shadow lightbox" title="Large files tab under Files and folders" }
 
 ---
 
 ## Measure 6: Life cycles
+
+Life cycles clean up groups, courses and accounts that nobody uses any more according to fixed periods, and finally delete them together with their files. This frees storage space without anyone having to handle each object individually.
 
 You set up life cycles in the system administration, under:<br>
 `Administration > Life cycles`
@@ -201,10 +203,10 @@ There is one entry each for:
 * **Courses**: the course life cycle
 * **User**: the automatic user lifecycle
 
-OpenOlat monitors whether a group has not been visited for a long time, whether the course end of a course has passed or whether nobody has logged in to an account for a long time. According to predefined criteria, it sends a message that first enables a reaction and then, for example, manual deletion. Or OpenOlat deletes if necessary also automatically according to set criteria.
+Each life cycle has its own trigger: for the group life cycle the last activity in the group, for the course life cycle the course end, i.e. the end of the execution period, for the automatic user lifecycle the last login. After that, OpenOlat sets groups and accounts to inactive and courses to finished in steps, and finally deletes them. Nobody can log in with an inactive account. OpenOlat can inform the persons concerned about the steps by e-mail: for groups the coaches, for courses the owners, for accounts the person themselves. In the group life cycle, each step can also be set so that group managers trigger it manually.
 
 Detailed information on the life cycles can be found at<br>
-["How do I manage lifecycles of groups, courses or user accounts?"](../lifecycle/lifecycle.md)
+["How do I manage life cycles of groups, courses or user accounts?"](../lifecycle/lifecycle.md)
 
 ---
 
@@ -226,7 +228,7 @@ Detailed information on the life cycles can be found at<br>
 [Storage folder >](../../manual_user/learningresources/Storage_folder.md)<br>
 [Files and Folders >](../../manual_admin/administration/Files_and_Folders.md)<br>
 [Delete (a course or learning resource) >](../../manual_user/learningresources/Course_Delete.md)<br>
-[How do I manage lifecycles of groups, courses or user accounts? >](../lifecycle/lifecycle.md)
+[How do I manage life cycles of groups, courses or user accounts? >](../lifecycle/lifecycle.md)
 
 **Further reading**<br>
 [Course Element "Folder" >](../../manual_user/learningresources/Course_Element_Folder.md)<br>

@@ -117,7 +117,7 @@ Die Versionierung stellen Systemadministrator:innen in der System-Administration
 
 <h3> c) Wie kann die Versionierung helfen, Speicherbedarf zu sparen?</h3>
 
-Die Anzahl der gespeicherten Versionen kann angepasst werden. Wird jetzt beispielsweise von 5 Versionen auf 2 Versionen geändert, sind pro Dokument 3 Versionen überflüssig. Einmal gespeicherte Versionen werden jedoch nicht direkt gelöscht. Wenn Sie die Anzahl wieder auf 5 Versionen stellen, werden sie wieder sichtbar. Um jedoch diese Versionen ganz zu löschen, klicken Sie auf **Versionen aufräumen**. Anschliessend können die Versionen nicht mehr wiederhergestellt werden.
+Die Anzahl der gespeicherten Versionen kann angepasst werden. Wird jetzt beispielsweise von 5 Versionen auf 2 Versionen geändert, sind pro Dokument 3 Versionen überflüssig. Einmal gespeicherte Versionen werden jedoch nicht direkt gelöscht. Wenn Sie die Anzahl wieder auf 5 Versionen stellen, werden sie wieder sichtbar. Um diese Versionen ganz zu löschen, klicken Systemadministrator:innen im selben Tab "Konfiguration" auf den Button "Versionen aufräumen". Anschliessend können die Versionen nicht mehr wiederhergestellt werden.
 
 ---
 
@@ -179,18 +179,20 @@ Für das endgültige Löschen von Dateien in den "Persönlichen Dateien" im File
 
 ## Massnahme 5: Grosse Dateien
 
-Manche Dateiformate (z.B. Videos) benötigen generell mehr Speicherplatz. Deshalb ist es hier besonders lohnend, wenn nicht mehr benötigte Versionen gelöscht werden. OpenOlat bietet ein Hilfsmittel dazu an:
+Manche Dateiformate (z.B. Videos) benötigen generell mehr Speicherplatz. Deshalb lohnt es sich hier besonders, nicht mehr benötigte Dateien und Versionen zu löschen. Um sie zu finden, bietet OpenOlat ein Hilfsmittel an:
 
 Systemadministrator:innen können in der System-Administration gezielt nach grossen Dateien suchen und sich weitere Details zu diesen Dateien anzeigen lassen, unter:<br>
 `Administration > Core-Konfiguration > Dateien und Ordner > Tab "Grosse Dateien"`
 
-Dieser Überblick ist sehr hilfreich und hilft beim Aufräumen, bzw. beim Entscheiden, welche Dateien gelöscht werden sollten.
+Die Liste zeigt die grössten Dateien. Ein Klick auf den Eintrag in der Spalte "Kontext" zeigt, wo eine Datei liegt. So entscheiden Sie, welche Dateien gelöscht werden können. Löschen Sie die Datei danach an diesem Ort, zum Beispiel im Ablageordner des Kurses.
 
 ![Suchmaske nach Alter, Versionen, Downloads und Mindestgrösse, darunter die grössten Dateien mit Kontext](assets/grosse_dateien_v2_de.png){ class="shadow lightbox" title="Tab Grosse Dateien unter Dateien und Ordner" }
 
 ---
 
 ## Massnahme 6: Lebenszyklen
+
+Lebenszyklen räumen Gruppen, Kurse und Konten, die niemand mehr nutzt, nach festen Fristen auf und löschen sie zuletzt samt ihren Dateien. So geben sie Speicher frei, ohne dass jemand jedes Objekt einzeln anfassen muss.
 
 Lebenszyklen richten Sie in der System-Administration ein, unter:<br>
 `Administration > Lebenszyklen`
@@ -201,7 +203,7 @@ Dort gibt es je einen Eintrag für:
 * **Kurse**: den Kurs-Lebenszyklus
 * **Konto**: den automatischen Kontolebenszyklus
 
-OpenOlat überwacht, ob eine Gruppe länger nicht besucht wurde, ob das Kursende eines Kurses überschritten ist oder ob sich an einem Konto lange niemand mehr angemeldet hat. Nach vorgegebenen Kriterien verschickt es eine Meldung, die erst eine Reaktion und dann z.B. manuelles Löschen ermöglicht. Oder OpenOlat löscht ggf. auch automatisch nach eingestellten Kriterien.
+Jeder Lebenszyklus hat einen eigenen Auslöser: beim Gruppen-Lebenszyklus die letzte Aktivität in der Gruppe, beim Kurs-Lebenszyklus das Kursende, also das Ende des Durchführungszeitraums, beim automatischen Kontolebenszyklus die letzte Anmeldung. Danach setzt OpenOlat Gruppen und Konten in Schritten auf inaktiv und Kurse auf beendet, und es löscht sie zuletzt. Mit einem inaktiven Konto kann sich niemand mehr anmelden. Über die Schritte kann OpenOlat die Betroffenen per E-Mail informieren: bei Gruppen die Betreuer:innen, bei Kursen die Besitzer:innen, bei Konten die Person selbst. Beim Gruppen-Lebenszyklus lässt sich jeder Schritt auch so einstellen, dass Gruppenverwalter:innen ihn von Hand auslösen.
 
 Ausführliche Informationen zu den Lebenszyklen finden Sie unter<br>
 ["Wie manage ich Lebenszyklen von Gruppen, Kursen oder Benutzerkonten?"](../lifecycle/lifecycle.de.md)

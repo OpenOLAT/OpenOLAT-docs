@@ -3,17 +3,17 @@
 !!! warning "Concept study: possible new presentation"
     This page is part of an experiment exploring how the visual entry point to the Course Planner could look in the future. The content is deliberately abbreviated. The regular manual page [Course Planner](../../Course_Planner/) is authoritative.
 
-The person responsible for education creates a product and builds up its structure: study programme, modules, single courses. The implementation passes through the status values "Preparation", "Provisional" and "Confirmed" to "Finished" or "Cancelled". For its elements, the status "Active" is available instead of "Provisional" and "Confirmed". Both sequences together are called the implementation life cycle. [:octicons-tag-16:{ title="from Release 20.0 (OO-8092)" }](https://track.frentix.com/issue/OO-8092)
+Course planners create a product and build its structure of elements below it, for example semesters, modules and courses. The product describes what is offered; an implementation is the concrete run with its period, members and courses. Each implementation passes through the status values "Preparation", "Provisional" and "Confirmed" to "Finished" or "Canceled". For the elements within an implementation, the status "Active" is available instead of "Provisional" and "Confirmed". The status sequences of the implementation and its elements together are called the implementation life cycle. [:octicons-tag-16:{ title="from Release 20.0 (OO-8092)" }](https://track.frentix.com/issue/OO-8092)
 
-The implementation life cycle does not delete anything and is not one of the three life cycles for groups, courses and accounts that are in the system administration under `Administration > Life cycles`. You can set the status values manually or via [automation](../Course_Planner_Implementations.md#tab_settings_automation). The element type specifies the rules, and the individual implementation can override them. [:octicons-tag-16:{ title="from Release 21.0 (OO-9452)" }](https://track.frentix.com/issue/OO-9452)
+The implementation life cycle only sets status values and does not delete anything. This is what distinguishes it from the automatic user lifecycle, the group life cycle and the course life cycle: these three take accounts, groups and courses through deadlines up to deletion, and system administrators configure them in the system administration under `Administration > Life cycles`. You can set the status values manually or via [automation](../Course_Planner_Implementations.md#tab_settings_automation): the [element type](../../../manual_admin/administration/Modules_Course_Planner.md#automation_rules) specifies the rules, and the individual implementation can override them. [:octicons-tag-16:{ title="from Release 21.0 (OO-9452)" }](https://track.frentix.com/issue/OO-9452)
 
 ## How do I do this?
 
-Open the "Products" area in the Course Planner and create a product. Title and reference are mandatory fields; optionally add the organisation, absence management and a description.
+Open the "Products" area in the Course Planner and create a product. Title and reference are mandatory fields, and so is the organisation if the module "Organisations" is switched on; optionally add "Absences" and a description.
 
 ## Prerequisites
 
-Course Planner activated. For the restriction to an organisation, the module "Organisations" must be active. For absence management, the system administration must have activated and released the module:<br>
+System administrators have switched on the Course Planner in the system administration: `Administration > Modules > Course Planner`. The field "Organisation" only appears if the module "Organisations" is switched on. The field "Absences" only appears if the system administration has switched on the module "Events / Absences":<br>
 `Administration > Modules > Events / Absences`
 
 ## Where do I find the setting
@@ -31,6 +31,7 @@ The product is the central copy template on which the implementations are based.
 [Course Planner: Implementations >](../Course_Planner_Implementations.md)<br>
 [Course Planner: Products >](../Course_Planner_Products.md)<br>
 [Course Planner: Import / Export >](../Course_Planner_Import_Export/index.md)<br>
+[Module Course Planner >](../../../manual_admin/administration/Modules_Course_Planner.md)<br>
 [Life cycles: Overview >](../../../manual_admin/administration/Life_cycles_-_Administration/index.md)
 
 [To the top of the page ^](#product)

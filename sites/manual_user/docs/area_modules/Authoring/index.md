@@ -32,7 +32,9 @@ In the filter tab "Search form", you can search for specific learning resources.
 
 ### Deleted {: #authoring-deleted}
 
-In the filter tab "Deleted", you have access to your deleted learning resources for which you are listed as the owner (co-author). The tab "Deleted" is therefore a kind of trash bin. Here you can restore your learning resources/courses. Only administrators or learning resource managers can permanently delete learning resources/courses.
+In the filter tab "Deleted", you have access to your deleted learning resources for which you are listed as the owner (co-author). The tab "Deleted" is therefore a kind of trash bin. Here you can restore your learning resources/courses. Only administrators or [learning resource managers](../../basic_concepts/Assign_Roles.md) can permanently delete learning resources/courses.
+
+This tab also lists the courses that the [course life cycle](../../../manual_admin/administration/Automatic_Course_Lifecycle.md) moved to the trash. The period for this step counts from the course end. If the step "Delete permanently" is also set up, the course life cycle deletes the courses permanently as soon as the period set for it after the deletion has expired. For courses moved by the course life cycle, the column "Deleted by" stays empty. You show the column via the cogwheel.
 
 ### Create your own filter tabs [:octicons-tag-16:{ title="from Release 16.0 (OO-5482)" }](https://track.frentix.com/issue/OO-5482){:target="_blank"} {: #custom_filter_tabs}
 You can also completely recreate a frequently needed filter query in the line with the filter tabs "Favourites" to "Deleted".<br>By clicking on "Save filter" you can give your current filter combination a name of your own, which can then be called up again the same way.
@@ -114,9 +116,14 @@ The "Type" filter offers, among others, the following labels: "Audio" as well as
 
 ## Further information {: #further_information}
 
+**Mentioned on this page**<br>
 [Authoring - Create courses and learning resources >](../authoring_new_course.md)<br>
+[Roles and Rights: Assign roles >](../../basic_concepts/Assign_Roles.md)<br>
+[Automatic Course Life Cycle >](../../../manual_admin/administration/Automatic_Course_Lifecycle.md)<br>
 [Working with tables >](../../basic_concepts/Table_Concept.md)<br>
-[Module Time periods >](../../../manual_admin/administration/Modules_Time_Period.md)<br>
+[Module Time periods >](../../../manual_admin/administration/Modules_Time_Period.md)
+
+**Further reading**<br>
 [Creating Courses >](../../../manual_user/learningresources/Creating_Course.md)<br>
 [How do I create my first OpenOlat course? >](../../../manual_how-to/my_first_course/my_first_course.md)<br>
 [Course elements in the Course editor >](../../../manual_user/learningresources/General_Configuration_of_Course_Elements.md)<br>

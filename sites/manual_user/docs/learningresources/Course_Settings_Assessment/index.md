@@ -99,13 +99,13 @@ The average of the points achieved in the assessable course elements that are in
 
 ### Course assessment with levels/grading [:octicons-tag-16:{ title="from Release 21.0 (OO-9511)" }](https://track.frentix.com/issue/OO-9511) {: #evaluation_with_grades}
 
-If the levels/grading module is enabled and the course is graded with a score, you can use the "With levels/grading" option to assign a grade to the course at course level. The course grade is calculated from the score at course level (sum, sum with weighting or average, depending on the selected "Scoring") and translated into a grade via the selected "Rating scale". With "Edit rating scale" you select the rating system and adjust the scale.
+If the [module Levels/Grading](../Assessment_translate_points_in_grades.md) is switched on and the course is graded with a score, you can use the "With levels/grading" option to assign a grade to the course at course level. The course grade is calculated from the score at course level (sum, sum with weighting or average, depending on the selected "Scoring") and translated into a grade via the selected "Rating scale". The rating system defines which grades or performance classes exist and which of them count as passed, for example the Swiss grades from 1 to 6. A performance class is a named level instead of a grade, such as beginner, advanced or expert. The rating scale maps the score of this course to the values of the rating system. With "Edit rating scale" you select the rating system and adjust the scale.
 
-The toggle can only be switched once "With score" is on and "With success status" is off. As long as one of the two conditions is missing, "With levels/grading" stays greyed out.
+The toggle "With levels/grading" can only be switched once "With score" is on and "With success status" is off. As long as one of the two conditions is missing, "With levels/grading" stays greyed out.
 
-If "With levels/grading" is active, the rating scale also determines the success status of the course. The course is considered passed if the "Success criterion" of the rating scale is met, that is the lowest grade or performance class with which a performance counts as passed. "With success status" then stays switched off and can no longer be changed. If the selected rating scale has no success criterion, the course has no success status at course level.
+If "With levels/grading" is active, the rating scale also determines the success status of the course. The course is considered passed if the "Success criterion" of the rating scale is met, that is the lowest grade or performance class with which a performance counts as passed. "With success status" then stays switched off and can no longer be changed. Its criteria are therefore hidden as well, among them "Cut value reached": the rating system defines when a performance counts as passed. If the selected rating scale has no success criterion, the course has no success status at course level.
 
-The grade is not assigned automatically: the "Assignment" is fixed to "Manually by coach". Course owners and authorised coaches apply the calculated grade in the [assessment tool](../Assessment_tool_overview/index.md). So that coaches without ownership may apply it too, course owners set the "assign Levels/Grading" option in the [User rights section](#section_assessment_rights).
+The grade is not assigned automatically: the "Assignment" is fixed to "Manually by coach". Course owners and authorised coaches apply the calculated grade in the [assessment tool](../Assessment_tool_overview/index.md). So that coaches may apply it too, course owners set the "assign Levels/Grading" option in the [User rights section](#section_assessment_rights).
 
 !["With levels/grading" switched on with rating scale and success criterion, "With success status" locked with a note on the success criterion](../assets/course_settings_assessment_grades_v2_en.png){ class="shadow lightbox" title="Levels/grading in the Assessment settings section · 2026.10.08" }
 
@@ -117,12 +117,12 @@ The grade is not assigned automatically: the "Assignment" is fixed to "Manually 
 
 ### Course assessment with success status {: #evaluation_passed_failed}
 
-A learning path course can be considered passed as soon as one of the criteria is met:
+Switch on "With success status" and check the criteria that are to apply. A learning path course is considered passed as soon as one of the criteria is met:
 
 * **Learning progress 100%**:<br> If all mandatory course elements have been completed and 100% is displayed, the course is automatically deemed to have been passed.
-* **Rule "All relevant course elements passed"**:<br> The course is deemed to have been passed if all assessable course elements marked with a "pass/fail" have been passed, regardless of whether they are mandatory or optional course elements. To exclude individual course elements, switch off the toggle "Include in course assessment" in the configuration of the course element in the course editor.
-* **Rule "A certain number of the relevant course elements passed"**:<br> Here you can define how many and which course elements must be passed for the entire course to be considered passed. Which course elements count is set in the course editor by the toggle "Include in course assessment" in the configuration of the respective course element.
-* **Cut value reached**:<br> Here you can define how many points learners must achieve for the entire course to be considered passed. You can also check which course elements the points must come from. Here, too, the toggle "Include in course assessment" in the configuration of the respective course element sets which course elements count.
+* **Rule "All relevant course elements passed"**:<br> The course is deemed to have been passed if all assessable course elements that output "Passed" or "Not passed" have been passed, regardless of whether they are mandatory or optional course elements. To exclude individual course elements, switch off the toggle "Include in course assessment" in the configuration of the course element in the course editor.
+* **Rule "A certain number of the relevant course elements passed"**:<br> Here you can define how many course elements must be passed for the entire course to be considered passed. Which course elements count is set in the course editor by the toggle "Include in course assessment" in the configuration of the respective course element.
+* **Cut value reached**:<br> Here you can define how many points learners must achieve for the entire course to be considered passed. With "Show course elements" you see which course elements count. Here, too, the toggle "Include in course assessment" in the configuration of the respective course element sets which course elements count.
 
 ![With success status switched on, three criteria checked: learning progress 100%, number of passed course elements and cut value](../assets/course_settings_assessment_passed_v4_en.png){ class="shadow lightbox" title="Success status in the Assessment settings section · 2026.10.08" }
 
@@ -132,9 +132,9 @@ A learning path course can be considered passed as soon as one of the criteria i
 
 !!! info "Which course elements are taken into account?"
 
-    When calculating learning progress, only the mandatory course elements count.
+    For the learning progress, and thus for the criterion "Learning progress 100%", only the mandatory course elements count.
 
-    When calculating "Passed" and points, mandatory and optional course elements count.
+    For the other criteria of the success status and for the points, mandatory and optional course elements count.
 
 
 [To the section Assessment Settings ^](#section_assessment_settings)<br>
@@ -233,8 +233,9 @@ Further information about badges can be found here:<br>
 **Mentioned on this page**<br>
 [Course Settings >](../Course_Settings/index.md)<br>
 [Learning path course - Overview >](../Learning_path_course/index.md)<br>
+[Levels/Grading >](../Assessment_translate_points_in_grades.md)<br>
 [Assessment tool - overview >](../Assessment_tool_overview/index.md)<br>
-[Toolbar >](../Course_Settings_Toolbar.md)<br>
+[Toolbar: My Course >](../Toolbar_My_Course.md)<br>
 [Assessment management: Assessment mode >](../Assessment_mode.md)<br>
 [Personal achievements/successes: Evidence of Achievements >](../../personal_menu/Evidence_of_Achievements.md)<br>
 [e-Assessment Administration: Credit points >](../../../manual_admin/administration/e-Assessment_Credit_Points.md)<br>
@@ -244,7 +245,7 @@ Further information about badges can be found here:<br>
 [e-Assessment Administration: OpenBadges >](../../../manual_admin/administration/e-Assessment_openBadges.md)
 
 **Further reading**<br>
-[Levels/Grading >](../Assessment_translate_points_in_grades.md)<br>
-[Learning path course - Course editor >](../Learning_path_course_Course_editor.md)
+[Learning path course - Course editor >](../Learning_path_course_Course_editor.md)<br>
+[Toolbar >](../Course_Settings_Toolbar.md)
 
 [To the top of the page ^](#tab_assessment)

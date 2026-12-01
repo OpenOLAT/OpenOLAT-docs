@@ -42,7 +42,7 @@ In the trash, the learning resource keeps its content and its data. OpenOlat, ho
 
 [User tools: File Hub >](../personal_menu/File_Hub.md)<br>
 [Automatic Course Life Cycle >](../../manual_admin/administration/Automatic_Course_Lifecycle.md)<br>
-[How do I manage lifecycles of groups, courses or user accounts? >](../../manual_how-to/lifecycle/lifecycle.md)
+[How do I manage life cycles of groups, courses or user accounts? >](../../manual_how-to/lifecycle/lifecycle.md)
 
 [To the top of the page ^](#course_delete)
 

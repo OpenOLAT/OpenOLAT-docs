@@ -1,57 +1,62 @@
 # Group Management {: #group_management}
 
-If the Groups tab is selected in the OpenOlat main navigation, the Groups menu opens **for participants, coaches and owners** as follows:
+In the Groups menu, you find all groups in which you are a coach or participant, and the groups you can join. You open it by clicking "Groups" in the main navigation.
 
-![Tabs Favorites, My groups, Inactive groups, Published groups and Search, plus the button Create group, Groups menu](assets/group_management_menu_participants_v1_de.png){ class="shadow lightbox" }
+![Tabs Favorites, My groups, Inactive groups, Published groups and Search, plus the button Create group](assets/group_management_menu_participants_v1_de.png){ class="shadow lightbox" title="Groups menu in the main navigation" }
 
 
-You can use the various filter options to display all your groups (My groups), your favorite groups, inactive groups or all published groups, or search for a specific group.
+With the tabs, you display your groups, your bookmarked groups, your inactive groups and all published groups, or search for a specific group. With the button "Create group" you create a new group, provided you are allowed to create groups, see [Who can create a group?](../groups/Create_Groups.md#found_a_group)
+
+* **Bookmark**: Here you find the groups you have bookmarked.
 
 * **My groups**: Here you can find all the groups you are a member of, regardless of the role.
 
-* **Inactive groups**: Unused groups can be [automatically](../../manual_admin/administration/Automatic_Group_Lifecycle.md) set to the status inactive after a certain period of time. Group managers can activate this mechanism and set the deadline.
+* **Inactive groups**: Here you find your groups with the status "Inactive". An inactive group is read-only: the members still see it, but can no longer change anything in its tools. A group becomes inactive when a coach inactivates it or when the [group life cycle](../../manual_admin/administration/Automatic_Group_Lifecycle.md) inactivates it after a certain period without activity. System administrators set up the group life cycle and its periods in the system administration.
 
-* **Published groups**: All groups that have been published with an offer can be viewed and selected here. The table provides an overview of the number of free places, the type of offer and, where specified, the booking costs. Groups can be booked directly from the table by clicking on the links "Book" or "Add to waiting list".
+* **Published groups**: All groups that have been published with an offer can be viewed and selected here. The table provides an overview of the number of free places, the type of offer and, where specified, the booking costs. Groups can be booked directly from the table by clicking on the links "Book" or "Add to waiting list". The coaches of a group set up an offer in the group administration, see [Tab Share](../groups/Group_Administration/index.md#booking).
 
 * **Search**: Here you can search for a specific group.
 
-![Two selected groups and above them the buttons Duplicate, Merge, Manage members, Configure, Send E-mail, Inactivate and Delete, My groups tab](assets/group_management_my_groups_v1_de.png){ class="shadow lightbox" }
+![Two selected groups and above them the buttons Duplicate, Merge, Manage members, Configure, Send E-mail, Inactivate and Delete](assets/group_management_my_groups_v1_de.png){ class="shadow lightbox" title="My groups tab in the Groups menu" }
 
 ## Management tools
 
-In all list views, you can edit individual groups by clicking on a group name.
+You open a single group in every list by clicking its name.
 
 If several groups are to be edited together, the relevant checkboxes can be selected in the first column. Click on the checkbox in the title row to select or deselect all groups. Buttons for joint editing then appear directly above the list.
 
 After selecting one or more groups, you can perform the following actions:
 
-* **Duplicate**: Duplicating groups spares you the individual manual configuration of the collaborative tools if these are to be identical in all groups.
-* **Merge**: Selected groups are merged into one group after the target group has been selected in the wizard. At least 2 groups must be selected for this.
+* **Duplicate**: Duplicating groups spares you the individual manual configuration of the [group tools](../groups/Using_Group_Tools.md) if these are to be identical in all groups.
+* **Merge**: Selected groups are merged into one group after you have selected the target group in the following dialog. The members of the other groups are added to the target group, and the other groups are deleted. At least 2 groups must be selected for this.
 * **Manage members**: For the selected groups, already enrolled members can be removed from the group, new users can be added as coaches or participants or put on the waiting list.
-* **Configure**: Define which tools are used in the selected groups. In a next step, you can also link courses to the groups.
-* **Send E-mail:** Send e-mails to several groups at the same time in this way.
-* **Inactivate**: The group receives the status "inactive".
-* **Delete**: As group coach, you can delete all groups you coach. If the group is linked to a course, only the group is deleted, not the course.
+* **Configure**: Define which tools are used in the selected groups. In a next step, you can also link the groups to courses. The members of a linked group are then also members of the course.
+* **Send E-mail**: Send e-mails to several groups at the same time in this way.
+* **Inactivate**: The group receives the status "Inactive" and is read-only. The group life cycle also performs this step when a group is not used for a longer time.
+* **Delete**: The group receives the status "Deleted". Group managers find it in the tab "Group management" under "III. Deleted groups". There they can reactivate the group or delete it permanently, or the group life cycle deletes it permanently after its period. If the group is linked to a course, only the group is deleted, not the course.
 
-!!! note "Note"
+!!! info "Important"
 
-    To be able to see and use the corresponding options, you must have selected at least one group and be the coach of the group.
+    The actions only apply to the selected groups in which you are a coach. OpenOlat skips a selected group in which you are only a participant. In addition, the buttons "Duplicate", "Merge", "Inactivate" and "Delete" only appear if you are allowed to create groups.
 
 ---
 
 ## Group management for group managers
 
-Persons with the **role group manager** additionally have the tab "Group management" in the "Groups" menu.
+Persons with the role group manager or administrator additionally see the tab "Group management" in the Groups menu. The role group manager applies organisation-wide and is assigned in the user management, see [Assign roles](../basic_concepts/Assign_Roles.md).
 
-![Tab Group management with the three life cycle stages Active, Inactive and Deleted groups including deadlines and method, Groups menu for group managers](assets/group_management_menu2_groupmanager_v1_de.png){ class="shadow lightbox" }
+The three arrows at the top of the tab show the three steps of the group life cycle: active, inactive and deleted groups. Each arrow names the configured method, i.e. automatic or manual, with or without reaction time (the days between the warning by e-mail and the step), and the period until the next step.
 
-Here, group managers additionally see all published and private groups of the system and can manage these groups to the same extent as group coaches manage their own groups.
+![The three steps of the group life cycle, Active, Inactive and Deleted groups, each with method and period](assets/group_management_menu2_groupmanager_v1_de.png){ class="shadow lightbox" title="Group management tab in the Groups menu" }
 
-Group managers can also find and delete groups without members and course link. They also have access to the group life cycle and can start the deletion process or reactivate groups. You can find more information on the automatic group life cycle in the [administration manual](../../manual_admin/administration/Automatic_Group_Lifecycle.md).
+Here, group managers additionally see all groups of the system, published and unpublished, and can manage these groups to the same extent as group coaches manage their own groups.
 
-In addition, group managers can also change the quota of the "Folder" tool of a group.
+Group managers can also find and delete groups without members and without a linked course. They can also start the steps of the group life cycle manually, for example the inactivation or the deletion, and reactivate inactive or deleted groups. You can find more information on the page [Automatic Group Life Cycle](../../manual_admin/administration/Automatic_Group_Lifecycle.md) in the administration manual.
 
-![Entry Edit quota in the three-dot menu of the folder toolbar, Folder tool of a group](assets/Grupppe_Ordner_Gruppenverwalter_en.jpg){ class="shadow lightbox" }
+In addition, group managers can also change the quota, i.e. the maximum storage space, of the "Folder" tool of a group, provided the tool is switched on in the group:<br>
+`Group > Folder > Menu with the three dots > "Edit quota"`
+
+![Entry Edit quota in the three-dot menu of the folder toolbar](assets/Grupppe_Ordner_Gruppenverwalter_en.jpg){ class="shadow lightbox" title="Folder tool of a group" }
 
 [To the top of the page ^](#group_management)
 
@@ -60,6 +65,11 @@ In addition, group managers can also change the quota of the "Folder" tool of a 
 
 ## Further information {: #further_information}
 
-[Automatic Group Life Cycle (administration manual) >](../../manual_admin/administration/Automatic_Group_Lifecycle.md)
+[Create Groups >](../groups/Create_Groups.md)<br>
+[Automatic Group Life Cycle >](../../manual_admin/administration/Automatic_Group_Lifecycle.md)<br>
+[Group Administration >](../groups/Group_Administration/index.md)<br>
+[Using Group Tools >](../groups/Using_Group_Tools.md)<br>
+[Roles and Rights: Assign roles >](../basic_concepts/Assign_Roles.md)<br>
+[Life cycles - Overview >](../../manual_admin/administration/Life_cycles_-_Administration/index.md)
 
 [To the top of the page ^](#group_management)

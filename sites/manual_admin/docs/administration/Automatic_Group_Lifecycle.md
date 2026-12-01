@@ -1,26 +1,26 @@
 # Automatic Group Life Cycle {: #group_lifecycle}
 
-The group life cycle makes it easy to **automatically** inactivate and then delete unused groups after a certain period of time. A group passes through five steps: creation, "Active" status, inactivation, deletion, and permanent deletion. The process is similar to the [automatic user lifecycle](Life_cycles_-_Administration/index.md#lifecycle_accounts) and the [course life cycle](Automatic_Course_Lifecycle.md).
+The group life cycle cleans up groups that nobody visits any more: after periods that system administrators define, it inactivates them and then deletes them, automatically or manually. A group passes through five stations: creation, "Active" status, inactivation, deletion and permanent deletion. The last three are the steps of the group life cycle. Accounts and courses each have their own life cycle with a different trigger: the [automatic user lifecycle](Life_cycles_-_Administration/index.md#lifecycle_accounts) and the [course life cycle](Automatic_Course_Lifecycle.md).
 
-![Five steps of the group life cycle, from creation to permanent deletion](assets/automatic_grouplifecycle_v1_en.png){ class="lightbox" title="Life cycle of a group" }
+![Five stations of the group life cycle, from creation to permanent deletion](assets/automatic_grouplifecycle_v1_en.png){ class="lightbox" title="Life cycle of a group" }
 
 
 
 ## Check group status [:octicons-tag-16:{ title="from Release 16.1 (OO-5190)" }](https://track.frentix.com/issue/OO-5190)
 
-Authorized persons (group managers, administrators) receive the additional tab "**Group management**" when they click on "Groups" in the main navigation.
+Authorized persons (group managers, administrators) receive the additional tab "Group management" when they click on "Groups" in the main navigation.
 
 ![Three status arrows with their deadlines and the filter row below, Group management tab in the Groups area](assets/automatic_group_lifecycle_groupmanagement_v1_de.png){ class="shadow lightbox" title="Group management tab in the Groups area" }
 
-By clicking on one of the 3 arrows, all existing groups are listed sorted into 3 categories:
+A click on one of the three arrows lists the groups of the respective status:
 
-* I. Active groups
-* II. Inactive groups
-* III. Deleted groups
+* "I. Active groups"
+* "II. Inactive groups"
+* "III. Deleted groups"
 
-Below the arrows, filters narrow the list down further, for active groups for example "Longer without activity", "To inactivate" or "Within reaction time".
+Below the arrows, filters narrow the list down further. For active groups, "Longer without activity" shows the groups that are due for inactivation within the next 30 days or are already due. If a reaction time is set, the 30 days count up to its start. "To inactivate" only appears with manual inactivation and lists the groups that someone is to inactivate or whose inactivation someone is to start. "Start inactivation" sends the notification about the upcoming inactivation. After that the reaction time runs: the configured number of days between this notification and the inactivation. "Within reaction time" only appears if a reaction time is set and lists the groups whose responsible persons have already been notified. For inactive and deleted groups, "Longer inactive" and "Longer deleted" show in the same way the groups whose next step is due within the next 30 days or is already due.
 
-The additional information in the 3 arrows describes the configuration set up by the system administrators for this step.
+The additional information in the three arrows describes the configuration set up by the system administrators for this step.
 
 
 ## Configuration
@@ -30,17 +30,17 @@ System administrators can configure the progress of the group life cycle in the 
 
 ![Menu item Groups under Life cycles highlighted, on the right the status arrows and the first configuration section, system administration](assets/automatic_group_lifecycle_admin_v1_de.png){ class="shadow lightbox" title="Life cycles menu of the system administration" }
 
-The result of the settings made is summarized both in the 3 arrows in the upper part of the configuration screen (for system administrators) and in the arrows in the "Group management" tab, which group managers and administrators see under the main navigation in "Groups".
+The three arrows at the top of the configuration page summarize the settings. Group managers and administrators see the same arrows in the "Group management" tab under "Groups" in the main navigation.
 
 **Example: View for group managers**
 
 ![Highlighted example values of the three status arrows: 660, 6 and 2 days, automatic, Group management tab](assets/automatic_group_lifecycle_example1_v1_de.png){ class="shadow lightbox" title="Group management tab with example values" }
 
-  *  **active:** The group is used and someone has visited it within the set period. (Default value: 400 days without a visit).
+  *  **active:** The group is used and someone has visited it within the set period. In the example it is 660 days without a visit, the default value is 400 days.
 
-  *  **inactive:** The group is inactive. An email is sent (if configured). If no further changes are made to this group, it will be deleted.
+  *  **inactive:** The group is inactive. An email is sent (if configured). If nobody reactivates the group, it is deleted after the configured number of days in the "Inactive" status, in the example after 6 days.
 
-  *  **deleted:** In the "deleted" status, the group can be restored. However, not all data can be restored. This group is permanently deleted after 2 days.
+  *  **deleted:** In the "Deleted" status, the group can be restored. OpenOlat restores the coaches, participants and links to courses, but not the waiting list or the assignments to learning areas and assessment modes. In the example, the group is permanently deleted after 2 days.
 
 The configuration comprises four sections.
 
@@ -55,16 +55,18 @@ Here you can define groups that are included or explicitly excluded from the aut
 
 ### Inactivation {: #inactivation}
 
-Upon inactivation, the status of the group is set from "Active" to "Inactive" and members can only access the group in read-only mode. Inactive groups can be fully reactivated.
+Upon inactivation, the status of the group is set from "Active" to "Inactive" and members can only access the group in read-only mode. Inactive groups can be fully reactivated. Besides the group managers in the tab "Group management", the coaches of a group also reactivate it themselves: `Groups > "Your group" > Administration > Tab "Group life cycle" > "Reactivate"`.
 
 **Options:**
 
 * "Inactivation after": Number of days that a group remains in the "Active" status without a visit until it is inactivated
-* "Reaction period after reactivation": Number of days after a reactivation during which the group life cycle does not inactivate the group again (default value: 30 days)
+* "Grace period after reactivation": the grace period, i.e. the number of days after a reactivation during which the group life cycle does not inactivate the group again (default value: 30 days)
 * "Method": Automatic or manual inactivation, each with or without reaction time
 * "Reaction time": Number of days between the notification about the upcoming inactivation and the inactivation
 * Notifications about upcoming inactivation
 * Notifications about completed inactivation
+
+Reaction time and grace period lie at different points in the process. The reaction time runs before the inactivation: during this time the notified persons can react before OpenOlat inactivates the group. The grace period only starts after a reactivation and protects the group from a renewed inactivation for that long.
 
 ### Deletion {: #soft_deletion}
 
@@ -90,6 +92,8 @@ Permanent deletion removes the group completely.
 ## Examples of the chronological sequence of a status change
 
 The four examples show the status change automatically or manually, each without and with a reaction time. With a reaction time, a notification is sent at the start of the period; in all cases one is sent at the status change, if configured.
+
+The examples use 720 days until the status change and a reaction time of 10 days. The yellow phase (in the image "Fokusphase", focus phase) covers the 30 days before the status change or before the start of the reaction time: during this time, depending on the status, the filter "Longer without activity", "Longer inactive" or "Longer deleted" lists the group. The red phase (in the image "Man. Auslösung", manual trigger) is the time until someone triggers the step by hand. With a manual method with reaction time, the reaction time starts when someone selects "Start inactivation" or "Start deletion".
 
 ![Four timelines of a status change: automatic or manual, each without and with a reaction time, with focus phase and notifications](assets/Beispielkonfiguration.jpg){ class="lightbox" title="Timelines of a status change" }
 
@@ -126,7 +130,7 @@ As soon as an automatic notification is triggered by the set conditions, OpenOla
 [Automatic Course Life Cycle >](Automatic_Course_Lifecycle.md)
 
 **Further reading**<br>
-[How do I manage lifecycles of groups, courses or user accounts? >](../../manual_how-to/lifecycle/lifecycle.md)<br>
+[How do I manage life cycles of groups, courses or user accounts? >](../../manual_how-to/lifecycle/lifecycle.md)<br>
 [Group management >](../../manual_user/area_modules/Group_Management.md)
 
 [To the top of the page ^](#group_lifecycle)

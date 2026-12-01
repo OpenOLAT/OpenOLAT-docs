@@ -87,7 +87,7 @@ Using the button "Stop process" in the part "Process run", you stop the current 
 
 ## Life cycle in the authoring area {: #authoring}
 
-Anyone who wants to get back a course that the run has moved to the trash finds it in the authoring area. It appears with the status "Trash" under `Authoring > Deleted` and can be restored. The execution period remains unchanged: adjust the end date after restoring, otherwise the next run moves the course back to the trash. Administrators and learning resource managers can delete it permanently there. The individual steps are described on the page [Delete (a course or learning resource)](../../manual_user/learningresources/Course_Delete.md) and in the guide [How do I manage lifecycles of groups, courses or user accounts?](../../manual_how-to/lifecycle/lifecycle.md#course_lifecycle).
+Anyone who wants to get back a course that the run has moved to the trash finds it in the authoring area. It appears with the status "Trash" under `Authoring > Deleted` and can be restored. The execution period remains unchanged: adjust the end date after restoring, otherwise the next run moves the course back to the trash. Administrators and learning resource managers can delete it permanently there. The individual steps are described on the page [Delete (a course or learning resource)](../../manual_user/learningresources/Course_Delete.md) and in the guide [How do I manage life cycles of groups, courses or user accounts?](../../manual_how-to/lifecycle/lifecycle.md#course_lifecycle).
 
 !!! warning "Attention"
     "Restore" brings back the course with its content, with the status "Finished". Already when the course is moved to the trash, OpenOlat removes the members other than the owners, the links to groups and to elements in the Course Planner, the catalog entries, the "Offer for guests" and the offers "Without booking". These do not come back. The details are listed under [What deleting removes](../../manual_user/learningresources/Course_Delete.md#removed_on_delete).
@@ -99,7 +99,7 @@ Anyone who wants to get back a course that the run has moved to the trash finds 
 [Module Learning resource >](Modules_Learning_Resource.md)<br>
 [Course Settings - Tab Execution >](../../manual_user/learningresources/Course_Settings_Execution.md)<br>
 [Delete (a course or learning resource) >](../../manual_user/learningresources/Course_Delete.md)<br>
-[How do I manage lifecycles of groups, courses or user accounts? >](../../manual_how-to/lifecycle/lifecycle.md)
+[How do I manage life cycles of groups, courses or user accounts? >](../../manual_how-to/lifecycle/lifecycle.md)
 
 **Further reading**<br>
 [Life cycles - Overview >](Life_cycles_-_Administration/index.md)<br>
