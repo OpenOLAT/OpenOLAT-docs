@@ -57,13 +57,13 @@ Pools can either be public (and are therefore automatically available to all aut
 
 ![Pool symbol](assets/share_pool_64_0_434343_none.png){ class="aside-right lightbox" }
 
-You add these persons to the pool via the "Owners" link. They then see the pool in the area [Public shares](Question_Bank/index.md#sharing_options) of the question bank, just as all authors see the public pools there. A pool appears there with the adjacent icon.
+You add these persons to the pool via the "Owners" link. They then see the pool in the area [Shares](Question_Bank/index.md#sharing_options) of the question bank, just as all authors see the public pools there. A pool appears there with the adjacent icon.
 
 ![Group share symbol](assets/group.png){ class="aside-right lightbox" }
 
 Only administrators and question bank managers with the right for the pool administration create pools. For a group of people they choose themselves, authors instead share their questions with a [group](../groups/index.md). Such group shares appear with the adjacent icon.
 
-![Public shares area with the pools and one group, a pool and the group are marked with their icons, so you tell a pool from a group share by the icon in front of the name](assets/question_bank_administration_pool_type_v1_en.png){ class="shadow lightbox" title="Public shares area in the question bank · 2026.10.29" }
+![Shares area with the pools and one group, a pool and the group are marked with their icons, so you tell a pool from a group share by the icon in front of the name](assets/question_bank_administration_pool_type_v1_en.png){ class="shadow lightbox" title="Shares area in the question bank · 2026.10.29" }
 
 [To the top of the page ^](#question_bank_administration)
 

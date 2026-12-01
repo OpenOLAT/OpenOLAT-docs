@@ -52,9 +52,9 @@ Above the table of your questions are the buttons "Create question" and "Import"
 [To the top of the page ^](#question_bank)
 
 
-## Public shares {: #sharing_options}
+## Shares {: #sharing_options}
 
-Pools and groups for exchanging questions are available in the "Public shares" area. While favorites and lists are used for personal organization, the pools are the collection point for all shared items. Before an item appears in a pool, the owner must share it or import it directly into the corresponding pool.
+Pools and groups for exchanging questions are available in the "Shares" area. While favorites and lists are used for personal organization, the pools are the collection point for all shared items. Before an item appears in a pool, the owner must share it or import it directly into the corresponding pool.
 
 The icon in front of each entry shows the type of share: :o_icon_o_icon_pool_pool: stands for a pool, :o_icon_o_icon_pool_share: for a group that questions are shared with.
 

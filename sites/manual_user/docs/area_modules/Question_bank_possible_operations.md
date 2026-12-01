@@ -52,9 +52,9 @@ With the button "Share" you share selected questions with groups or pools to whi
 
 Group members of the groups you have selected will then have access to the corresponding questions. You can decide whether the group members may also edit your questions.
 
-If one or more questions have been shared with one or more groups, the group names appear in the menu of the question bank under "Public shares".
+If one or more questions have been shared with one or more groups, the group names appear in the menu of the question bank under "Shares".
 
-![Highlighted area Public shares with its pools and the highlighted group Handbook 740 Calendar, so you find the groups with which questions have been shared](assets/question_bank_use_questions_share_in_group_v1_en.png){ class="shadow lightbox" title="Public shares area in the question bank · 2026.10.29" }
+![Highlighted area Shares with its pools and the highlighted group Handbook 740 Calendar, so you find the groups with which questions have been shared](assets/question_bank_use_questions_share_in_group_v1_en.png){ class="shadow lightbox" title="Shares area in the question bank · 2026.10.29" }
 
 **Share with pool**
 
