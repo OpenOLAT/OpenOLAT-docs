@@ -408,6 +408,7 @@ plugins:
           In Five Steps to Your Content Package : Fünf Schritte zu Ihrem Content-Packaging
           In courses : In Kursen
           Info : Info
+          Info messages : Mitteilungen
           Info page : Infoseite
           Information on learning progress : Informationen zum Lernfortschritt
           Information on OpenOlat : Informationen zu OpenOlat
@@ -505,7 +506,6 @@ plugins:
           My first course : Mein erster Kurs
           Navigation : Navigation
           Notes : Notizen
-          Notifications : Mitteilungen
           Offer Courses : Kurse anbieten
           Offering in the catalog : Im Katalog anbieten
           Offers : Angebote

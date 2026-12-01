@@ -16,7 +16,7 @@ Spezialität / Hinweis | Heisst in der englischen Oberfläche "Info messages"
 
 :octicons-device-camera-video-24: **Video-Einführung**: [Mitteilungen](<https://www.youtube.com/embed/3tAj19Avfkk>){:target="_blank"}
 
-Mit dem Kursbaustein "Mitteilungen" informieren Sie die Mitglieder eines Kurses an einer festen Stelle im Kursmenü, etwa über eine Terminänderung oder neue Unterlagen. Die Mitteilungen erscheinen im Kurs und bei allen, die sie abonniert haben, zusätzlich unter `Persönliches Menü > Abonnements`. Im Kursmenü erkennen Sie den Kursbaustein am Megafon-Symbol. Dasselbe Symbol trägt das gleichnamige Werkzeug in der Toolbar, der Werkzeugleiste oben im Kurs (siehe Tipp unten). Eine Mitteilung kann ein kurzer Text sein oder umfangreichere Informationen als Datei-Anhang mitbringen (standardmässig höchstens 5 MB).
+Mit dem Kursbaustein "Mitteilungen" informieren Sie die Mitglieder eines Kurses an einer festen Stelle im Kursmenü, etwa über eine Terminänderung oder neue Unterlagen. Die Mitteilungen erscheinen im Kurs. Wer sie abonniert hat, erhält zusätzlich unter `Persönliches Menü > Abonnements` eine Benachrichtigung: Sie meldet eine neue oder geänderte Mitteilung und führt per Klick zur Mitteilung im Kurs. Im Kursmenü erkennen Sie den Kursbaustein am Megafon-Symbol. Dasselbe Symbol trägt das gleichnamige Werkzeug in der Toolbar, der Werkzeugleiste oben im Kurs (siehe Tipp unten). Eine Mitteilung kann ein kurzer Text sein oder umfangreichere Informationen als Datei-Anhang mitbringen (standardmässig höchstens 5 MB).
 
 Eine Mitteilung lässt sich sofort oder zu einem späteren Zeitpunkt veröffentlichen und zusätzlich per E-Mail versenden. Wie Sie die Empfänger:innen wählen, beschreibt der Abschnitt [Mitteilung verfassen und versenden](#create_notification).
 
@@ -32,7 +32,7 @@ Im Tab "Mitteilungs-Konfiguration" bestimmen Sie, wie lange und wie viele Mittei
 
 Im selben Tab legen Sie im Bereich "Berechtigungen" fest, welche Kursrollen Mitteilungen verfassen und verwalten dürfen. Wer Mitteilungen verwalten darf, bearbeitet auch die Mitteilungen anderer und löscht Mitteilungen. Standardmässig verfassen und verwalten Besitzer:innen und Betreuer:innen die Mitteilungen, Teilnehmende lesen sie. Besitzer:innen behalten beide Rechte in jedem Fall.
 
-Abonnierte Mitteilungen sehen die Mitglieder des Kurses auch unter `Persönliches Menü > Abonnements`, mehr dazu auf der Seite [Abonnements](../personal_menu/Subscriptions.de.md).
+Die Benachrichtigungen zu abonnierten Mitteilungen sehen die Mitglieder des Kurses unter `Persönliches Menü > Abonnements`, mehr dazu auf der Seite [Abonnements](../personal_menu/Subscriptions.de.md).
 
 !!! info "Wichtig"
 
