@@ -202,80 +202,28 @@ Das Widget "Tokens Total" über der Tabelle zeigt die Summe aller Tokens im gew�
 ---
 
 
-### Vorkonfiguration via olat.properties [:octicons-tag-16:{ title="ab Release 20.3.4 (OO-9546)" }](https://track.frentix.com/issue/OO-9546){:target="_blank"} {: #ai_properties}
+### Vorkonfiguration in der Serverkonfiguration [:octicons-tag-16:{ title="ab Release 20.3.4 (OO-9546)" }](https://track.frentix.com/issue/OO-9546){:target="_blank"} {: #ai_properties}
 
-Verwalten Sie Ihre Instanzen zentral (z.B. mit Ansible oder Docker-Images) und soll auf allen derselbe KI-Anbieter voreingestellt sein, belegen Sie KI-Anbieter und KI-Funktionen direkt in der Konfigurationsdatei `olat.properties` vor.
+!!! info "frentix-Kund:innen"
 
-Dabei gilt folgendes Prioritätsprinzip: Die Werte aus `olat.properties` wirken als Standardwerte. Sobald ein Wert im KI-Modul gespeichert wird, hat der gespeicherte Wert dauerhaft Vorrang. OpenOlat lädt die Presets unabhängig davon, ob Anbieter oder Funktion aktiviert sind; zur Nutzung genügt das Aktivieren im KI-Modul.
+    Die Vorbelegung ist Teil der Serverkonfiguration und gilt nach einer Änderung erst ab dem nächsten Neustart. Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Änderung.
 
-Die beiden Schlüssel `user.default` stehen für den Schalter "Vorgabe für Personen" und sind im Standard `true`. Eine bestehende Installation verhält sich nach dem Update deshalb wie bisher, bis jemand die Vorgabe oder die eigene Wahl ändert, siehe [Vorgabe für Personen](#ai_user_default).
+Verwalten Sie Ihre Instanzen zentral (z.B. mit Ansible oder Docker-Images) und soll auf allen dieselbe KI-Konfiguration voreingestellt sein, belegen Sie das KI-Modul in der Serverkonfiguration vor. Vorbelegen lassen sich:
 
-```properties
-# OpenAI (GPT) Anbieter
-ai.openai.enabled=false
-ai.openai.api.key=
-# Anthropic (Claude) Anbieter
-ai.anthropic.enabled=false
-ai.anthropic.api.key=
-# Generischer OpenAI-kompatibler Anbieter (z.B. vLLM, Ollama, LiteLLM)
-# Leere Basis-URL bedeutet: kein generischer Preset-Anbieter
-ai.generic.preset.enabled=false
-ai.generic.preset.name=
-ai.generic.preset.base.url=
-ai.generic.preset.api.key=
-# Komma-getrennte Liste der Modellnamen, falls nicht automatisch erkennbar
-ai.generic.preset.models=
-# Aktivierung, Anbieter (spi) und Modell pro KI-Funktion
-# Moegliche spi-Werte: OpenAI, Anthropic, Generic_0
-ai.feature.mc-question-generator.enabled=false
-ai.feature.mc-question-generator.spi=
-ai.feature.mc-question-generator.model=
-ai.feature.image-description-generator.enabled=false
-ai.feature.image-description-generator.spi=
-ai.feature.image-description-generator.model=
-# Vorgabe fuer Personen ohne eigene Wahl
-ai.feature.image-description-generator.user.default=true
-ai.feature.essay-generation.enabled=false
-ai.feature.essay-generation.spi=
-ai.feature.essay-generation.model=
-ai.feature.essay-grading.enabled=false
-ai.feature.essay-grading.spi=
-ai.feature.essay-grading.model=
-# Vorgabe fuer Personen ohne eigene Wahl
-ai.feature.essay-grading.user.default=true
-# Limits pro KI-Funktion
-ai.mc.generator.max.input.chars=60000
-ai.mc.generator.max.output.tokens=16384
-ai.mc.generator.timeout.seconds=180
-ai.img.desc.max.output.tokens=8192
-ai.img.desc.timeout.seconds=180
-ai.essay.generation.max.input.chars=60000
-ai.essay.generation.max.output.tokens=16384
-ai.essay.generation.timeout.seconds=180
-ai.essay.grading.max.input.words=400
-ai.essay.grading.max.output.tokens=16384
-ai.essay.grading.timeout.seconds=600
-# Groesse der Verarbeitungs-Pools (Threads pro Serverknoten)
-ai.task.pool.interactive.size=8
-ai.task.pool.batch.size=2
-# Taxonomie-Zuordnung
-taxonomy.matching.enabled=false
-taxonomy.matching.spi=
-taxonomy.matching.model=
-# Minimale Uebereinstimmung, ab der eine Taxonomie-Ebene zugeordnet wird
-taxonomy.matching.min.score=0.65
-# pgvector wird automatisch verwendet, wenn verfuegbar (PostgreSQL mit pgvector).
-# Ist pgvector nicht verfuegbar, laeuft die Zuordnung ueber die Suche im Arbeitsspeicher.
-taxonomy.matching.pgvector.enabled=true
-taxonomy.matching.local.model.dir=${userdata.dir}/ai/models
-# Optionale Praefixe. Leer lassen fuer die automatische Erkennung anhand des Modellnamens.
-taxonomy.matching.query.prefix=
-taxonomy.matching.passage.prefix=
-```
+* die KI-Anbieter OpenAI und Anthropic Claude mit ihrem API-Schlüssel und ob sie aktiviert sind,
+* ein generischer KI-Anbieter mit Anbietername, Basis-URL, API-Schlüssel und verfügbaren Modellen,
+* pro KI-Funktion, ob sie aktiviert ist und welchen KI-Anbieter und welches Modell sie verwendet, beim "Bildbeschreibungs-Generator" und bei der "Essay Bewertung" zusätzlich die [Vorgabe für Personen](#ai_user_default),
+* die [Limits pro Funktion](#ai_function_limits),
+* die Grösse der [KI-Verarbeitungs-Pools](#ai_pools),
+* die Taxonomie-Zuordnung mit KI-Anbieter, Modell und der minimalen Übereinstimmung, ab der OpenOlat eine Taxonomieebene zuordnet, siehe [Modul Taxonomie: Automatische Zuordnung per KI](Modules_Taxonomy.de.md#ai_matching).
+
+Dabei gilt folgendes Prioritätsprinzip: Die vorbelegten Werte wirken als Standardwerte. Sobald ein Wert im KI-Modul gespeichert wird, hat der gespeicherte Wert dauerhaft Vorrang. OpenOlat lädt die vorbelegten Werte unabhängig davon, ob Anbieter oder Funktion aktiviert sind; zur Nutzung genügt das Aktivieren im KI-Modul.
+
+Ohne Vorbelegung ist die "Vorgabe für Personen" bei beiden Funktionen eingeschaltet. Eine bestehende Installation verhält sich nach dem Update deshalb wie bisher, bis jemand die Vorgabe oder die eigene Wahl ändert.
 
 !!! info "Wichtig"
 
-    Der generische Preset-Anbieter ist auf jeder Installation unter der festen ID `Generic_0` verfügbar. Er wird im Tab "KI-Anbieter" angezeigt, kann dort aber nicht gelöscht werden. Weitere generische Anbieter legen Sie im Tab "KI-Anbieter" an.
+    Einen vorbelegten generischen KI-Anbieter zeigt OpenOlat im Tab "KI-Anbieter" an, dort lässt er sich aber nicht löschen. Weitere generische Anbieter legen Sie im Tab "KI-Anbieter" an.
 
 [Zum Seitenanfang ^](#ai)
 

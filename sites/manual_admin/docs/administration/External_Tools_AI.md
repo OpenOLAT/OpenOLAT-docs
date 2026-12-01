@@ -199,80 +199,28 @@ The "Total tokens" widget above the table shows the sum of all tokens in the sel
 ---
 
 
-### Preconfiguration via olat.properties [:octicons-tag-16:{ title="from Release 20.3.4 (OO-9546)" }](https://track.frentix.com/issue/OO-9546){:target="_blank"} {: #ai_properties}
+### Preconfiguration in the server configuration [:octicons-tag-16:{ title="from Release 20.3.4 (OO-9546)" }](https://track.frentix.com/issue/OO-9546){:target="_blank"} {: #ai_properties}
 
-If you manage your instances centrally (e.g. with Ansible or Docker images) and the same AI provider should be preconfigured on all of them, you preset AI providers and AI features directly in the configuration file `olat.properties`.
+!!! info "frentix customers"
 
-The following priority principle applies: The values from `olat.properties` act as default values. As soon as a value is saved in the AI module, the saved value permanently takes precedence. OpenOlat loads the presets regardless of whether the provider or feature is enabled; to use them, enabling them in the AI module is all that is needed.
+    The preconfiguration is part of the server configuration and only takes effect after the next restart following a change. For frentix customers, their customer advisor at frentix takes care of the change.
 
-The two keys `user.default` stand for the switch "Default for users" and are `true` by default. An existing installation therefore behaves as before after the update, until someone changes the default or their own choice, see [Default for users](#ai_user_default).
+If you manage your instances centrally (e.g. with Ansible or Docker images) and the same AI configuration should be preset on all of them, you preconfigure the AI module in the server configuration. You can preset:
 
-```properties
-# OpenAI (GPT) provider
-ai.openai.enabled=false
-ai.openai.api.key=
-# Anthropic (Claude) provider
-ai.anthropic.enabled=false
-ai.anthropic.api.key=
-# Generic OpenAI-compatible provider (e.g. vLLM, Ollama, LiteLLM)
-# An empty base URL means: no generic preset provider
-ai.generic.preset.enabled=false
-ai.generic.preset.name=
-ai.generic.preset.base.url=
-ai.generic.preset.api.key=
-# Comma-separated list of model names if not auto-detectable
-ai.generic.preset.models=
-# Enabled flag, provider (spi) and model per AI feature
-# Possible spi values: OpenAI, Anthropic, Generic_0
-ai.feature.mc-question-generator.enabled=false
-ai.feature.mc-question-generator.spi=
-ai.feature.mc-question-generator.model=
-ai.feature.image-description-generator.enabled=false
-ai.feature.image-description-generator.spi=
-ai.feature.image-description-generator.model=
-# Default for users without a choice of their own
-ai.feature.image-description-generator.user.default=true
-ai.feature.essay-generation.enabled=false
-ai.feature.essay-generation.spi=
-ai.feature.essay-generation.model=
-ai.feature.essay-grading.enabled=false
-ai.feature.essay-grading.spi=
-ai.feature.essay-grading.model=
-# Default for users without a choice of their own
-ai.feature.essay-grading.user.default=true
-# Limits per AI feature
-ai.mc.generator.max.input.chars=60000
-ai.mc.generator.max.output.tokens=16384
-ai.mc.generator.timeout.seconds=180
-ai.img.desc.max.output.tokens=8192
-ai.img.desc.timeout.seconds=180
-ai.essay.generation.max.input.chars=60000
-ai.essay.generation.max.output.tokens=16384
-ai.essay.generation.timeout.seconds=180
-ai.essay.grading.max.input.words=400
-ai.essay.grading.max.output.tokens=16384
-ai.essay.grading.timeout.seconds=600
-# Size of the processing pools (worker threads per node)
-ai.task.pool.interactive.size=8
-ai.task.pool.batch.size=2
-# Taxonomy matching
-taxonomy.matching.enabled=false
-taxonomy.matching.spi=
-taxonomy.matching.model=
-# Minimum score at which a taxonomy level is assigned
-taxonomy.matching.min.score=0.65
-# pgvector is used automatically when available (PostgreSQL with pgvector).
-# If pgvector is not available, matching still works via the in-memory search path.
-taxonomy.matching.pgvector.enabled=true
-taxonomy.matching.local.model.dir=${userdata.dir}/ai/models
-# Optional prefix overrides. Leave empty for auto-detection based on the model name.
-taxonomy.matching.query.prefix=
-taxonomy.matching.passage.prefix=
-```
+* the AI providers OpenAI and Anthropic Claude with their API key and whether they are enabled,
+* a generic AI provider with provider name, base URL, API key and available models,
+* per AI feature, whether it is enabled and which AI provider and which model it uses, for the "Image Description Generator" and the "Essay Grading" also the [Default for users](#ai_user_default),
+* the [Limits per feature](#ai_function_limits),
+* the size of the [AI processing pools](#ai_pools),
+* the Taxonomy Matching with AI provider, model and the minimum match from which OpenOlat assigns a taxonomy level, see [Module Taxonomy: Automatic assignment by AI](Modules_Taxonomy.md#ai_matching).
+
+The following priority principle applies: The preset values act as default values. As soon as a value is saved in the AI module, the saved value permanently takes precedence. OpenOlat loads the preset values regardless of whether the provider or feature is enabled; to use them, enabling them in the AI module is all that is needed.
+
+Without a preset, the "Default for users" is switched on for both features. An existing installation therefore behaves as before after the update, until someone changes the default or their own choice.
 
 !!! info "Important"
 
-    The generic preset provider is available on every installation under the fixed ID `Generic_0`. It is displayed in the "AI providers" tab but cannot be deleted there. Additional generic providers are created in the "AI providers" tab.
+    OpenOlat displays a preset generic AI provider in the "AI providers" tab, but it cannot be deleted there. Additional generic providers are created in the "AI providers" tab.
 
 [To the top of the page ^](#ai)
 

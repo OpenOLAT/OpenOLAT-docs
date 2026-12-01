@@ -23,7 +23,7 @@ Specialty / Note | Besides the course element Page, the block-based Content Edit
 
     In edit mode you already see the page almost the way participants see it. This sets the Content Editor apart from the HTML editor of the course element "HTML page".
 
-    ![Same example page in edit mode: each layout has its toolbar, each field the link Add content, below Add a new layout and Import](assets/course_element_page_edit_mode_v2_en.png){ class="shadow lightbox" title="Course element Page in edit mode · 2026.11.10" }
+    ![Same example page in edit mode: each layout has its toolbar, each area the link Add content, below Add a new layout and Import](assets/course_element_page_edit_mode_v2_en.png){ class="shadow lightbox" title="Course element Page in edit mode · 2026.11.10" }
 
 
 
@@ -34,7 +34,7 @@ You build the content of the page in the Content Editor. You open it in the cour
 
 ![Tab Page content in the course editor with the button Edit page, which opens the Content Editor, below the user right for coaches](assets/course_element_page_tab_page_content_v1_en.png){ class="shadow lightbox" title="Course element Page in the course editor · 2026.11.10" }
 
-In the Content Editor you first create a layout: click "Add a new layout" and select one of the nine layout templates. A layout divides the page into fields, for example into three columns. You add further layouts below in the same way.
+In the Content Editor you first create a layout: click "Add a new layout" and select one of the nine layout templates. A layout divides the page into areas, for example into three columns. You add further layouts below in the same way.
 
 ![Add a new layout opens the selection with nine layout variants, next to it the Import button](assets/course_element_page_tab_layout1_v2_en.png){ class="shadow lightbox" title="Content Editor of the course element Page · 2026.11.10" }
 
@@ -42,9 +42,9 @@ You fill the page in two ways: you add content elements individually, or you imp
 
 ### Adding content elements individually {: #add_elements}
 
-Each field of a layout holds one or more content elements, for example a title, a text and an image. The link "Add content" in the field opens the dialog of the same name. It sorts the content elements under four headings: "Text", "Media", "Knowledge" and "Other & design" [:octicons-tag-16:{ title="from Release 19.0.0 (OO-7830)" }](https://track.frentix.com/issue/OO-7830){:target="_blank"}.
+Each area of a layout holds one or more content elements, for example a title, a text and an image. The link "Add content" in the area opens the dialog of the same name. It sorts the content elements into four groups: "Text", "Media", "Knowledge" and "Other & design" [:octicons-tag-16:{ title="from Release 19.0.0 (OO-7830)" }](https://track.frentix.com/issue/OO-7830){:target="_blank"}.
 
-![Dialog Add content with the content elements under the headings Text, Media, Knowledge and Other & design and the buttons Media Center and Import](assets/course_element_page_add_content_v1_en.png){ class="shadow lightbox" title="Dialog Add content in the course element Page · 2026.11.10" }
+![Dialog Add content with the content elements in the groups Text, Media, Knowledge and Other & design and the buttons Media Center and Import](assets/course_element_page_add_content_v1_en.png){ class="shadow lightbox" title="Dialog Add content in the course element Page · 2026.11.10" }
 
 In the course element Page the following content elements are available, ordered as in the dialog.
 
@@ -95,13 +95,13 @@ You can also change an existing page without the course editor, directly in the 
 
 ### Edit layout
 
-If the arrangement of the fields no longer fits, you change the layout template without creating the content again. To do so, click into the layout. OpenOlat shows a frame around the layout and, in the upper right corner, its toolbar: gear icon ("Edit settings"), "Duplicate", 3 dots ("More actions") and the arrows "Move down" and "Move up".
+If the arrangement of the areas no longer fits, you change the layout template without creating the content again. To do so, click into the layout. OpenOlat shows a frame around the layout and, in the upper right corner, its toolbar: gear icon ("Edit settings"), "Duplicate", 3 dots ("More actions") and the arrows "Move down" and "Move up".
 
 The gear icon opens the inspector "Layout", where you select a different layout template. As long as the inspector is open, it covers the toolbar of the layout. With the X ("Close inspector") you hide it again.
 
-Existing content elements are preserved and can be moved to the new fields.
+Existing content elements are preserved and can be moved to the new areas.
 
-![Selected layout with three fields, on the right the inspector Layout with the layout templates, the selected one is marked](assets/course_element_page_layout_edit_v2_en.png){ class="shadow lightbox" title="Inspector of a layout in the course element Page · 2026.11.10" }
+![Selected layout with three areas, on the right the inspector Layout with the layout templates, the selected one is marked](assets/course_element_page_layout_edit_v2_en.png){ class="shadow lightbox" title="Inspector of a layout in the course element Page · 2026.11.10" }
 
 
 ### Edit content elements
@@ -113,7 +113,7 @@ To change, copy or move a content element, click it. Its toolbar with four icons
 * **Gear icon ("Edit settings"):** shows and hides the [inspector](../basic_concepts/Content_Editor/Editor_Layout.md#inspector) with the settings of the element.
 * **Duplicate:** copies the element [:octicons-tag-16:{ title="from Release 20.1.0 (OO-7709)" }](https://track.frentix.com/issue/OO-7709){:target="_blank"}.
 * **3 dots ("More actions"):** opens a menu with "Add before", "Add after", "Duplicate" and "Delete".
-* **Arrow cross ("Drag content"):** moves the element by drag & drop to another position, also to another field or layout.
+* **Arrow cross ("Drag content"):** moves the element by drag & drop to another position, also to another area or layout.
 
 
 ## Media storage

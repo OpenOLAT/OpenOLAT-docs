@@ -26,7 +26,7 @@ Spezialität / Hinweis | Den blockbasierten Content Editor gibt es neben dem Kur
 
     Im Bearbeitungsmodus sehen Sie die Seite schon fast so, wie Teilnehmende sie sehen. Das unterscheidet den Content Editor vom HTML-Editor des Kursbausteins "HTML-Seite".
 
-    ![Dieselbe Beispielseite im Bearbeitungsmodus: Jedes Layout hat seine Werkzeugleiste, jedes Feld den Link Inhalt hinzufügen, darunter Neues Layout einfügen und Importieren](assets/course_element_page_edit_mode_v2_de.png){ class="shadow lightbox" title="Kursbaustein Seite im Bearbeitungsmodus · 2026.11.10" }
+    ![Dieselbe Beispielseite im Bearbeitungsmodus: Jedes Layout hat seine Werkzeugleiste, jeder Bereich den Link Inhalt hinzufügen, darunter Neues Layout einfügen und Importieren](assets/course_element_page_edit_mode_v2_de.png){ class="shadow lightbox" title="Kursbaustein Seite im Bearbeitungsmodus · 2026.11.10" }
 
 
 
@@ -37,7 +37,7 @@ Den Inhalt der Seite bauen Sie im Content Editor auf. Sie öffnen ihn im Kursedi
 
 ![Tab Seiteninhalt im Kurseditor mit dem Button Seite editieren, der den Content Editor öffnet, darunter die Berechtigung für Betreuer:innen](assets/course_element_page_tab_page_content_v1_de.png){ class="shadow lightbox" title="Kursbaustein Seite im Kurseditor · 2026.11.10" }
 
-Im Content Editor legen Sie zuerst ein Layout an: Klicken Sie auf "Neues Layout einfügen" und wählen Sie eine der neun Layout-Vorlagen. Ein Layout teilt die Seite in Felder, zum Beispiel in drei Spalten. Weitere Layouts fügen Sie auf dieselbe Weise darunter ein.
+Im Content Editor legen Sie zuerst ein Layout an: Klicken Sie auf "Neues Layout einfügen" und wählen Sie eine der neun Layout-Vorlagen. Ein Layout teilt die Seite in Bereiche, zum Beispiel in drei Spalten. Weitere Layouts fügen Sie auf dieselbe Weise darunter ein.
 
 ![Neues Layout einfügen öffnet die Auswahl mit neun Layout-Varianten, daneben der Button Importieren](assets/course_element_page_tab_layout1_v2_de.png){ class="shadow lightbox" title="Content Editor des Kursbausteins Seite · 2026.11.10" }
 
@@ -45,9 +45,9 @@ Die Seite füllen Sie auf zwei Wegen: Sie fügen Inhaltselemente einzeln hinzu, 
 
 ### Inhaltselemente einzeln hinzufügen {: #add_elements}
 
-Jedes Feld eines Layouts nimmt ein oder mehrere Inhaltselemente auf, zum Beispiel einen Titel, einen Text und ein Bild. Der Link "Inhalt hinzufügen" im Feld öffnet den gleichnamigen Dialog. Er ordnet die Inhaltselemente unter vier Überschriften: "Text", "Medien", "Wissen" sowie "Andere & Design" [:octicons-tag-16:{ title="ab Release 19.0.0 (OO-7830)" }](https://track.frentix.com/issue/OO-7830){:target="_blank"}.
+Jeder Bereich eines Layouts nimmt ein oder mehrere Inhaltselemente auf, zum Beispiel einen Titel, einen Text und ein Bild. Der Link "Inhalt hinzufügen" im Bereich öffnet den gleichnamigen Dialog. Er ordnet die Inhaltselemente in vier Gruppen: "Text", "Medien", "Wissen" sowie "Andere & Design" [:octicons-tag-16:{ title="ab Release 19.0.0 (OO-7830)" }](https://track.frentix.com/issue/OO-7830){:target="_blank"}.
 
-![Dialog Inhalt hinzufügen mit den Inhaltselementen unter den Überschriften Text, Medien, Wissen sowie Andere & Design und den Buttons Media Center und Importieren](assets/course_element_page_add_content_v1_de.png){ class="shadow lightbox" title="Dialog Inhalt hinzufügen im Kursbaustein Seite · 2026.11.10" }
+![Dialog Inhalt hinzufügen mit den Inhaltselementen in den Gruppen Text, Medien, Wissen sowie Andere & Design und den Buttons Media Center und Importieren](assets/course_element_page_add_content_v1_de.png){ class="shadow lightbox" title="Dialog Inhalt hinzufügen im Kursbaustein Seite · 2026.11.10" }
 
 Im Kursbaustein Seite stehen folgende Inhaltselemente zur Wahl, geordnet wie im Dialog.
 
@@ -98,13 +98,13 @@ Eine bestehende Seite ändern Sie auch ohne Kurseditor, direkt im Kurs: Öffnen 
 
 ### Layout editieren
 
-Passt die Anordnung der Felder nicht mehr, wechseln Sie die Layout-Vorlage, ohne die Inhalte neu anzulegen. Klicken Sie dazu in das Layout. OpenOlat zeigt einen Rahmen um das Layout und rechts oben seine Werkzeugleiste: Zahnrad ("Einstellungen bearbeiten"), "Duplizieren", 3 Punkte ("Mehr Aktionen") sowie die Pfeile "Nach unten verschieben" und "Nach oben verschieben".
+Passt die Anordnung der Bereiche nicht mehr, wechseln Sie die Layout-Vorlage, ohne die Inhalte neu anzulegen. Klicken Sie dazu in das Layout. OpenOlat zeigt einen Rahmen um das Layout und rechts oben seine Werkzeugleiste: Zahnrad ("Einstellungen bearbeiten"), "Duplizieren", 3 Punkte ("Mehr Aktionen") sowie die Pfeile "Nach unten verschieben" und "Nach oben verschieben".
 
 Das Zahnrad öffnet den Inspektor "Layout", dort wählen Sie eine andere Layout-Vorlage. Solange der Inspektor offen ist, verdeckt er die Werkzeugleiste des Layouts. Mit dem X ("Inspektor schliessen") blenden Sie ihn wieder aus.
 
-Vorhandene Inhaltselemente bleiben erhalten und lassen sich in die neuen Felder verschieben.
+Vorhandene Inhaltselemente bleiben erhalten und lassen sich in die neuen Bereiche verschieben.
 
-![Selektiertes Layout mit drei Feldern, rechts der Inspektor Layout mit den Layout-Vorlagen, die gewählte ist markiert](assets/course_element_page_layout_edit_v2_de.png){ class="shadow lightbox" title="Inspektor eines Layouts im Kursbaustein Seite · 2026.11.10" }
+![Selektiertes Layout mit drei Bereichen, rechts der Inspektor Layout mit den Layout-Vorlagen, die gewählte ist markiert](assets/course_element_page_layout_edit_v2_de.png){ class="shadow lightbox" title="Inspektor eines Layouts im Kursbaustein Seite · 2026.11.10" }
 
 
 ### Inhaltselemente editieren
@@ -116,7 +116,7 @@ Um ein Inhaltselement zu ändern, zu kopieren oder zu verschieben, klicken Sie e
 * **Zahnrad ("Einstellungen bearbeiten"):** blendet den [Inspektor](../basic_concepts/Content_Editor/Editor_Layout.de.md#inspector) mit den Einstellungen des Elements ein und aus.
 * **Duplizieren:** kopiert das Element [:octicons-tag-16:{ title="ab Release 20.1.0 (OO-7709)" }](https://track.frentix.com/issue/OO-7709){:target="_blank"}.
 * **3 Punkte ("Mehr Aktionen"):** öffnet ein Menü mit "Davor hinzufügen", "Danach hinzufügen", "Duplizieren" und "Löschen".
-* **Pfeilkreuz ("Inhalt umziehen"):** verschiebt das Element per Drag & Drop an eine andere Stelle, auch in ein anderes Feld oder Layout.
+* **Pfeilkreuz ("Inhalt umziehen"):** verschiebt das Element per Drag & Drop an eine andere Stelle, auch in einen anderen Bereich oder ein anderes Layout.
 
 
 

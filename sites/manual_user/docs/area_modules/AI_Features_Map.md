@@ -120,9 +120,9 @@ In addition, every person can switch the AI feedback on free-text answers and th
 <text x="706" y="602" class="chip" text-anchor="middle">Usage log</text>
 <text x="706" y="624" class="cap" text-anchor="middle">Tokens per call</text>
 </g></a>
-<a href="../../../manual_admin/administration/External_Tools_AI/#ai_properties"><title>Preconfiguration via olat.properties</title><g>
+<a href="../../../manual_admin/administration/External_Tools_AI/#ai_properties"><title>Preconfiguration in the server configuration</title><g>
 <rect class="cbox" x="804" y="578" width="176" height="64" rx="9" fill="#FFFFFF" stroke="#2276D9" stroke-width="2" stroke-dasharray="6 4"/>
-<text x="892" y="602" class="chip" text-anchor="middle">olat.properties</text>
+<text x="892" y="602" class="chip" text-anchor="middle">Server configuration</text>
 <text x="892" y="624" class="cap" text-anchor="middle">optional</text>
 </g></a>
 
