@@ -44,7 +44,7 @@ Die Spalte "Was tun" richtet sich an die Personen, die Buchungen verwalten. Als 
 |---|---|---|
 | "Erledigt" | Die Buchung über "Frei verfügbar" oder "Zugangscode" ist abgeschlossen. Eine Zahlung ist bei diesen Angebotsarten nicht vorgesehen. | Nichts. |
 | "Offen" | Eine Buchung über "Rechnung" ist eingegangen, die Zahlung ist noch nicht verbucht. Die Angebotsart "Rechnung" gibt es nur bei Durchführungen im Course Planner. | Die Rechnung stellt Ihre Buchhaltung, etwa anhand der Excel-Datei aus "Buchungsaufträge herunterladen". Nach dem Zahlungseingang setzen Sie den Auftrag mit «Auf "Bezahlt" setzen» auf "Bezahlt". Vorher passen Sie bei Bedarf mit "Preis ändern" den Preis und mit "Rechnungsadresse ändern" die Adresse an. |
-| "Bezahlt" | Die Zahlung ist verbucht. Bei "Rechnung" hat jemand den Auftrag von Hand auf "Bezahlt" gesetzt, bei "PayPal Checkout" hat PayPal die Zahlung gemeldet. Setzt jemand eine Buchung über "PayPal Checkout" von Hand auf "Bezahlt", ändert das nur den Status, nicht den Zugang der Person. | Nichts. Haben Sie eine Buchung über "Rechnung" irrtümlich auf "Bezahlt" gesetzt, nehmen Sie das mit «Auf "Offen" setzen» zurück. |
+| "Bezahlt" | Die Zahlung ist verbucht. Bei "Rechnung" hat jemand den Auftrag von Hand auf "Bezahlt" gesetzt, bei "PayPal Checkout" hat PayPal die Zahlung gemeldet. Setzt jemand eine Buchung über "PayPal Checkout" von Hand auf "Bezahlt", ändert das nur den Status, nicht den Zugang der Person. | Nichts. Haben Sie eine Buchung über "Rechnung" irrtümlich auf "Bezahlt" gesetzt, nehmen Sie das mit «Auf "Offen" setzen» zurück. Das ist bei einem bezahlten Auftrag über "Rechnung" die einzige Aktion im Menü am Ende der Zeile. |
 | "In Verarbeitung" | Nur bei "PayPal Checkout": Die Person zahlt gerade bei PayPal. | Abwarten. |
 | "Ausstehend" | Nur bei "PayPal Checkout": PayPal hat die Zahlung noch nicht abgeschlossen, etwa weil PayPal sie noch prüft. Die Person hat noch keinen Zugang. | Abwarten. Den Zugang erhält die Person, sobald PayPal die Zahlung abschliesst. |
 | "Akzeptiert aber ausstehend" | Nur bei "PayPal Checkout": PayPal hat die Zahlung noch nicht abgeschlossen, OpenOlat hat der Person den Zugang aber schon gegeben. Das geschieht, wenn Systemadministrator:innen in der Konfiguration von PayPal Checkout ausstehende Transaktionen akzeptieren, siehe [Ausstehende Transaktionen](../../manual_admin/administration/Payment_PayPal.de.md#further_settings). | Abwarten. Bleibt der Status, prüfen Sie die Zahlung in Ihrem PayPal-Konto. |
@@ -54,13 +54,13 @@ Die Spalte "Was tun" richtet sich an die Personen, die Buchungen verwalten. Als 
 | "Storniert mit Gebühr" | Nur bei "Rechnung": Die Buchung ist storniert, und eine Stornogebühr ist fällig. | Stellen Sie die Gebühr in Rechnung. Bei Bedarf passen Sie sie mit "Stornogebühr ändern" an. |
 | "Ausgebucht" | Nur bei "Rechnung": Die Forderung ist abgeschrieben und wird nicht mehr eingefordert. Die Mitgliedschaft der Person bleibt bestehen. "Ausgebucht" heisst hier nicht, dass keine Plätze mehr frei sind. | Nichts. |
 
-Den Status "Ausgebucht" setzen Sie bei einem Auftrag im Status "Offen" mit "Buchungsauftrag ausbuchen". OpenOlat bestätigt dabei: «Es wird nur der Buchungsauftrag ausgebucht! Die Mitgliedschaft der/s Teilnehmenden bleibt bestehen.»
+Den Status "Ausgebucht" setzen Sie bei einem Auftrag im Status "Offen" mit "Buchungsauftrag ausbuchen". OpenOlat fragt dabei nach: «Es wird nur der Buchungsauftrag ausgebucht! Die Mitgliedschaft der teilnehmenden Person bleibt bestehen.» Mit "Buchungsauftrag ausbuchen" bestätigen Sie, mit "Buchungsauftrag beibehalten" bleibt der Auftrag auf "Offen". Ausbuchen ist endgültig: Ein ausgebuchter Auftrag hat am Ende der Zeile kein Menü mehr, und die Buttons für mehrere markierte Aufträge lassen ihn aus.
 
 Der Status des Buchungsauftrags sagt nichts darüber, ob die Person schon Mitglied ist. Hat sie über ein Angebot mit der Mitgliedschaft "Mit Bestätigung" gebucht, siehe [Angebotskonzepte: Weitere Randbedingungen für Angebote](../basic_concepts/Offer_Concepts.de.md#further_boundary_conditions), bleibt ihre Mitgliedschaft ausstehend, bis jemand sie bestätigt, auch wenn der Buchungsauftrag "Erledigt" oder "Bezahlt" zeigt. Bestätigt wird im Course Planner im [Tab Mitglieder](../area_modules/Course_Planner_Implementations.de.md#tab_members) oder im Coaching unter [Ausstehende Mitgliedschaften genehmigen](../area_modules/Coaching_People.de.md#linemanager_educationmanager_confirm_membership).
 
 ### Reiter und Filter {: #order_status_tabs}
 
-Die Reiter über der Liste fassen die Status zusammen:
+Die Reiter über der Liste grenzen die Buchungsaufträge ein. Beim Öffnen ist der Reiter "Alle" gewählt; er zeigt jeden Buchungsauftrag, gleich in welchem Status. Die folgenden Reiter fassen Status zusammen:
 
 * **Offen** zeigt alle Buchungsaufträge, deren Zahlung noch läuft: "Offen", "In Verarbeitung", "Ausstehend", "Akzeptiert aber ausstehend" und "Achtung". Hier finden Sie die Buchungen, die noch nicht bezahlt sind.
 * **Erledigt** zeigt nur Buchungen ohne Zahlung, also über "Frei verfügbar" oder "Zugangscode".
@@ -69,6 +69,11 @@ Die Reiter über der Liste fassen die Status zusammen:
 * **Fehler** zeigt die Buchungen, deren Zahlung PayPal abgelehnt hat.
 
 "Ausgebucht" hat keinen eigenen Reiter. Diese Buchungsaufträge finden Sie unter "Alle" oder mit dem Filter "Status".
+
+In den Buchungsaufträgen einer Durchführung im Course Planner kommen zwei Reiter dazu, sofern Systemadministrator:innen die Angebotsart "Rechnung" eingeschaltet haben, siehe [Bezahlungsmodule: Rechnung](../../manual_admin/administration/Payment_Invoice.de.md):
+
+* **Angepasster Preis** zeigt die Aufträge, deren Preis oder Stornogebühr vom Angebot abweicht, etwa nach "Preis ändern" oder "Stornogebühr ändern".
+* **Adressvorschlag** zeigt die Aufträge, deren Rechnungsadresse die Person beim Buchen mit "Andere Organisationsadresse" selbst eingegeben hat. Solange ein solcher Auftrag auf "Offen" steht, ersetzen Sie den Vorschlag mit "Rechnungsadresse ändern" durch eine hinterlegte Adresse der Organisation.
 
 Der Filter "Status" nennt die Status zum Teil anders als die Spalte. "In Zahlungsprozess" fasst die Status mit laufender Zahlung zusammen, also "Offen", "In Verarbeitung", "Ausstehend", "Akzeptiert aber ausstehend" und "Achtung". Der Filterwert "Neu" gehört wie "In Zahlungsprozess" zum Reiter "Offen"; als eigenen Status zeigt die Spalte ihn nicht. Die übrigen Filterwerte heissen wie in der Spalte: "Erledigt", "Bezahlt", "Storniert", "Ausgebucht" und "Fehler".
 
@@ -92,10 +97,10 @@ Ausserhalb des Course Planners gibt es nur eine Änderung: In der Detailansicht 
 [Reports: Buchungsaufträge >](../area_modules/Reports_BookingOrders.de.md)<br>
 [PayPal Konfiguration >](../../manual_admin/administration/Payment_PayPal.de.md)<br>
 [Course Planner: Durchführungen >](../area_modules/Course_Planner_Implementations.de.md)<br>
-[Coaching - Personen >](../area_modules/Coaching_People.de.md)
+[Coaching - Personen >](../area_modules/Coaching_People.de.md)<br>
+[Bezahlungsmodule: Rechnung >](../../manual_admin/administration/Payment_Invoice.de.md)
 
 **Weiterführend**<br>
-[Persönliche Werkzeuge: Buchungsaufträge >](../personal_menu/Bookings.de.md)<br>
-[Bezahlungsmodule: Rechnung >](../../manual_admin/administration/Payment_Invoice.de.md)
+[Persönliche Werkzeuge: Buchungsaufträge >](../personal_menu/Bookings.de.md)
 
 [Zum Seitenanfang ^](#offer_types)

@@ -44,7 +44,7 @@ The column "What to do" is addressed to the persons who manage bookings. As a pa
 |---|---|---|
 | "Done" | The booking via "Freely available" or "Access code" is completed. No payment is intended for these offer types. | Nothing. |
 | "Open" | A booking via "Invoice" has come in, the payment has not been recorded yet. The offer type "Invoice" exists only for implementations in the Course Planner. | Your accounting issues the invoice, for example based on the Excel file from "Export booking orders". After the payment has been received, you set the order to "Paid" with «Set as "Paid"». Before that, adjust the price with "Change price" and the address with "Change billing address" if needed. |
-| "Paid" | The payment has been recorded. With "Invoice", someone has set the order to "Paid" manually; with "PayPal Checkout", PayPal has reported the payment. If someone sets a booking via "PayPal Checkout" to "Paid" manually, this changes only the status, not the person's access. | Nothing. If you have set a booking via "Invoice" to "Paid" by mistake, undo it with «Set as "Open"». |
+| "Paid" | The payment has been recorded. With "Invoice", someone has set the order to "Paid" manually; with "PayPal Checkout", PayPal has reported the payment. If someone sets a booking via "PayPal Checkout" to "Paid" manually, this changes only the status, not the person's access. | Nothing. If you have set a booking via "Invoice" to "Paid" by mistake, undo it with «Set as "Open"». For a paid order via "Invoice", this is the only action in the menu at the end of the row. |
 | "In processing" | Only with "PayPal Checkout": The person is currently paying at PayPal. | Wait. |
 | "Pending" | Only with "PayPal Checkout": PayPal has not completed the payment yet, for example because PayPal is still checking it. The person does not have access yet. | Wait. The person receives access as soon as PayPal completes the payment. |
 | "Accepted but pending" | Only with "PayPal Checkout": PayPal has not completed the payment yet, but OpenOlat has already given the person access. This happens when system administrators accept pending transactions in the configuration of PayPal Checkout, see [Pending transactions](../../manual_admin/administration/Payment_PayPal.md#further_settings). | Wait. If the status remains, check the payment in your PayPal account. |
@@ -54,13 +54,13 @@ The column "What to do" is addressed to the persons who manage bookings. As a pa
 | "Canceled with fee" | Only with "Invoice": The booking is canceled, and a cancellation fee is due. | Invoice the fee. If needed, adjust it with "Change cancellation fee". |
 | "Written off" | Only with "Invoice": The claim has been written off and is no longer collected. The person's membership remains. | Nothing. |
 
-You set the status "Written off" for an order with the status "Open" with "Write off booking order". OpenOlat confirms: «Only the booking order will be written off! The participant's membership remains valid.»
+You set the status "Written off" for an order with the status "Open" with "Write off booking order". OpenOlat asks for confirmation: «Only the booking order will be written off! The participant's membership remains valid.» With "Write off booking order" you confirm; with "Keep booking order" the order stays "Open". Writing off is final: a written-off order no longer has a menu at the end of the row, and the buttons for several selected orders skip it.
 
 The status of the booking order does not tell whether the person is already a member. If the person booked through an offer with the membership "With confirmation", see [Offer concepts: Further conditions for offers](../basic_concepts/Offer_Concepts.md#further_boundary_conditions), their membership remains pending until someone confirms it, even if the booking order shows "Done" or "Paid". Memberships are confirmed in the Course Planner in the [Tab Members](../area_modules/Course_Planner_Implementations.md#tab_members) or in coaching under [Confirm pending memberships](../area_modules/Coaching_People.md#linemanager_educationmanager_confirm_membership).
 
 ### Tabs and filters {: #order_status_tabs}
 
-The tabs above the list group the statuses:
+The tabs above the list narrow down the booking orders. When the list opens, the tab "All" is selected; it shows every booking order, whatever its status. The following tabs group statuses:
 
 * **Open** shows all booking orders whose payment is still in progress: "Open", "In processing", "Pending", "Accepted but pending" and "Warning". Here you find the bookings that are not paid yet.
 * **Done** shows only bookings without payment, that is via "Freely available" or "Access code".
@@ -69,6 +69,11 @@ The tabs above the list group the statuses:
 * **Error** shows the bookings whose payment PayPal declined.
 
 "Written off" has no tab of its own. You find these booking orders under "All" or with the filter "Status".
+
+In the booking orders of an implementation in the Course Planner, two tabs are added if system administrators have switched on the offer type "Invoice", see [Payment modules: Invoice](../../manual_admin/administration/Payment_Invoice.md):
+
+* **Adjusted amount** shows the orders whose price or cancellation fee differs from the offer, for example after "Change price" or "Change cancellation fee".
+* **Address proposal** shows the orders whose billing address the person entered themselves during the booking with "Other organisation address". As long as such an order is "Open", you replace the proposal with a stored address of the organisation using "Change billing address".
 
 The filter "Status" partly names the statuses differently from the column. "In payment process" combines the statuses with a payment in progress, that is "Open", "In processing", "Pending", "Accepted but pending" and "Warning". The filter value "New" belongs, like "In payment process", to the tab "Open"; the column does not show it as a status of its own. The other filter values have the same names as in the column: "Done", "Paid", "Canceled", "Written off" and "Error".
 
@@ -92,10 +97,10 @@ Outside the Course Planner there is only one change: in the detail view of a boo
 [Reports: Booking orders >](../area_modules/Reports_BookingOrders.md)<br>
 [PayPal Configuration >](../../manual_admin/administration/Payment_PayPal.md)<br>
 [Course Planner: Implementations >](../area_modules/Course_Planner_Implementations.md)<br>
-[Coaching - People >](../area_modules/Coaching_People.md)
+[Coaching - People >](../area_modules/Coaching_People.md)<br>
+[Payment modules: Invoice >](../../manual_admin/administration/Payment_Invoice.md)
 
 **Further reading**<br>
-[User tools: Booking orders >](../personal_menu/Bookings.md)<br>
-[Payment modules: Invoice >](../../manual_admin/administration/Payment_Invoice.md)
+[User tools: Booking orders >](../personal_menu/Bookings.md)
 
 [To the top of the page ^](#offer_types)
