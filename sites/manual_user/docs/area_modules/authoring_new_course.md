@@ -130,7 +130,7 @@ Click "Embed" to create the learning resource.
 [How do I create a wiki? >](../../manual_how-to/wikis/wikis.md)<br>
 [Portfolio template: Creation >](../learningresources/Portfolio_template_Creation.md)<br>
 [Glossary >](../learningresources/Glossary/index.md)<br>
-[Various Types of Learning Resources >](../learningresources/index.md)<br>
+[Learning resources >](../learningresources/index.md)<br>
 [Course Settings - Tab Metadata >](../learningresources/Course_Settings_Metadata.md)<br>
 [Learning resource: Video >](../learningresources/Learning_resource_Video.md)<br>
 [Security >](../../manual_admin/administration/Login_Security.md)

@@ -1,8 +1,8 @@
-# Various Types of Learning Resources {: #learning_resources}
+# Learning resources {: #learning_resources}
 
-In OpenOlat, you create courses, tests, wikis, forms and other content as [learning resources](General_Functions_Concept.md) in the [authoring area](../area_modules/Authoring/index.md). You embed most learning resources in a course via a [course element](Course_Elements/index.md), the glossary and the resource folder via the course settings. You create many types directly in the "Create" menu of the authoring area, and you upload [further learning resources](#further_learningresources) via "Import file".
+In OpenOlat, you create courses, tests, wikis, forms and other content as [learning resources](General_Functions_Concept.md) in the [authoring area](../area_modules/Authoring/index.md). A learning resource is such a content object with metadata, owners and a life cycle. You embed most learning resources in a course via a [course element](Course_Elements/index.md), the glossary and the resource folder via the course settings. You create many types directly in the "Create" menu of the authoring area, and you upload [further learning resources](#further_learningresources) via "Import file".
 
-The sections on the individual types show the icon of the type below the title. The learning resource appears with the same icon in the "Type" column of the authoring area. If you point to the icon with the mouse, OpenOlat shows the name of the type.
+Each type has its own section on this page, with the icon of the type below the title. The learning resource appears with the same icon in the "Type" column of the authoring area. If you point to the icon with the mouse, OpenOlat shows the name of the type.
 
 ![Expanded Create menu with the learning resource types that can be created directly, from Course to PowerPoint, each entry with its icon, next to it the button Import file](assets/learning_resources_v2_en.png){ class="shadow lightbox" title="Create menu in the authoring area · 2026.11.10" }
 
@@ -200,12 +200,12 @@ OpenOlat uses video learning content in the MPEG-4 format with the file extensio
 
 Via "Import file", you bring further file types into OpenOlat as a learning resource, for example PDF, PowerPoint, Excel and Word files as well as images, music and animations.
 
-If a document editor is switched on, you also create Word, Excel or PowerPoint files directly in OpenOlat as a learning resource. The "Create" menu shows which file types you can create with your configuration.
+If the system administration has switched on a [document editor](../../manual_admin/administration/External_Tools_-_Administration/index.md#dokumenteneditoren), you also create Word, Excel or PowerPoint files directly in OpenOlat as a learning resource. The "Create" menu shows which file types you can create.
 
 
 !!! info "Important"
 
-    Diagram files (draw.io) can usually not be created directly here. Use the Media Center, a course or the "Projects" area for this purpose.
+    The "Create" menu offers at most the file types Word, Excel and PowerPoint. You create diagram files (draw.io), for example, in the [Media Center](../basic_concepts/Media_Center_Concept/index.md), in a course or in the ["Projects"](../area_modules/Project_Overview/index.md) area.
 
 
 [To the top of the page ^](#learning_resources)

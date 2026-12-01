@@ -1,8 +1,8 @@
 # Lernressourcen {: #learning_resources}
 
-Kurse, Tests, Wikis, Formulare und weitere Inhalte legen Sie in OpenOlat als [Lernressourcen](General_Functions_Concept.de.md) im [Autorenbereich](../area_modules/Authoring/index.de.md) an. Die meisten Lernressourcen binden Sie über einen [Kursbaustein](Course_Elements/index.de.md) in einen Kurs ein, Glossar und Ressourcenordner über die Kurseinstellungen. Viele Typen erstellen Sie direkt im Menü "Erstellen" des Autorenbereichs, [weitere Lernressourcen](#further_learningresources) laden Sie über "Datei importieren" hoch.
+Kurse, Tests, Wikis, Formulare und weitere Inhalte legen Sie in OpenOlat als [Lernressourcen](General_Functions_Concept.de.md) im [Autorenbereich](../area_modules/Authoring/index.de.md) an. Eine Lernressource ist ein solches Inhaltsobjekt mit Metadaten, Besitzer:innen und einem Lebenszyklus. Die meisten Lernressourcen binden Sie über einen [Kursbaustein](Course_Elements/index.de.md) in einen Kurs ein, Glossar und Ressourcenordner über die Kurseinstellungen. Viele Typen erstellen Sie direkt im Menü "Erstellen" des Autorenbereichs, [weitere Lernressourcen](#further_learningresources) laden Sie über "Datei importieren" hoch.
 
-Die Abschnitte zu den einzelnen Typen zeigen unter dem Titel das Symbol des Typs. Mit demselben Symbol erscheint die Lernressource im Autorenbereich in der Spalte "Typ". Zeigen Sie mit der Maus auf das Symbol, nennt OpenOlat den Namen des Typs.
+Jeder Typ hat auf dieser Seite einen eigenen Abschnitt, unter dem Titel steht das Symbol des Typs. Mit demselben Symbol erscheint die Lernressource im Autorenbereich in der Spalte "Typ". Zeigen Sie mit der Maus auf das Symbol, nennt OpenOlat den Namen des Typs.
 
 ![Aufgeklapptes Menü Erstellen mit den direkt erstellbaren Lernressourcen-Typen von Kurs bis PowerPoint, jeder Eintrag mit seinem Symbol, daneben der Button Datei importieren](assets/learning_resources_v2_de.png){ class="shadow lightbox" title="Menü Erstellen im Autorenbereich · 2026.11.10" }
 
@@ -200,12 +200,12 @@ OpenOlat verwendet Video-Lerninhalt im MPEG-4-Format mit der Dateiendung MP4. Ei
 
 Über "Datei importieren" bringen Sie weitere Dateitypen als Lernressource in OpenOlat, etwa PDF-, PowerPoint-, Excel- und Word-Dateien sowie Bilder, Musik und Animationen.
 
-Ist ein Dokumenteneditor eingeschaltet, erstellen Sie Word-, Excel- oder PowerPoint-Dateien auch direkt in OpenOlat als Lernressource. Welche Dateitypen Sie mit Ihrer Konfiguration erstellen können, zeigt das Menü "Erstellen".
+Hat die System-Administration einen [Dokumenteneditor](../../manual_admin/administration/External_Tools_-_Administration/index.de.md#dokumenteneditoren) eingeschaltet, erstellen Sie Word-, Excel- oder PowerPoint-Dateien auch direkt in OpenOlat als Lernressource. Welche Dateitypen Sie erstellen können, zeigt das Menü "Erstellen".
 
 
 !!! info "Wichtig"
 
-    Diagramm-Dateien (draw.io) lassen sich hier in der Regel nicht direkt erstellen. Nutzen Sie dafür z.B. das Media Center, einen Kurs oder den Bereich "Projekte".
+    Das Menü "Erstellen" bietet als Dateitypen höchstens Word, Excel und PowerPoint an. Diagramm-Dateien (draw.io) erstellen Sie zum Beispiel im [Media Center](../basic_concepts/Media_Center_Concept/index.de.md), in einem Kurs oder im Bereich ["Projekte"](../area_modules/Project_Overview/index.de.md).
 
 
 [Zum Seitenanfang ^](#learning_resources)

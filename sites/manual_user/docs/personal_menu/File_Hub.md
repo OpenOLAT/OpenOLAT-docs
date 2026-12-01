@@ -125,7 +125,7 @@ In OpenOlat, several variants of folders exist. Beside the two folders in the pe
 [Storage folder >](../learningresources/Storage_folder.md)<br>
 [Course Element "Folder" >](../learningresources/Course_Element_Folder.md)<br>
 [Course Element "Participant folder" >](../learningresources/Course_Element_Participant_Folder.md)<br>
-[Various Types of Learning Resources >](../learningresources/index.md)<br>
+[Learning resources >](../learningresources/index.md)<br>
 [Using Group Tools >](../groups/Using_Group_Tools.md)
 
 [To the top of the page ^](#file_hub)
