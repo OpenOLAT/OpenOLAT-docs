@@ -135,7 +135,7 @@ The installation is running. Now the things that did not matter at the start pay
 [Core functions: Overview >](../administration/Core_functions/index.md)<br>
 [Customizing: Overview >](../administration/Customizing.md)<br>
 [Landing pages >](../administration/Landing_pages.md)<br>
-[Files and Folders >](../administration/Files_and_Folders.md)<br>
+[Files and folders >](../administration/Files_and_Folders.md)<br>
 [Email Settings >](../administration/E-Mail_Settings.md)<br>
 [Glossary >](../../reference_glossary/glossary.md)
 
