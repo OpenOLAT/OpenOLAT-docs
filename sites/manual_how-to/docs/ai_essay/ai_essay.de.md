@@ -29,7 +29,7 @@ OpenOlat benennt die Funktion für jede Rolle mit dem Wort, das zu ihrer Aufgabe
 |---|---|---|---|
 | Das [Bewertungskit](#grading_kit) füllen: die Angaben, an denen die KI eine Antwort misst | Autor:in | Tab der Freitextfrage | "KI-Feedback" |
 | Die Prüfung der Antwort durch die KI erlauben oder ablehnen | Lernende | Dialog beim Start des Quiz | "KI-Korrektur" |
-| Die Rückmeldung der KI auf die Antwort erhalten | Lernende | Hinweis während der Prüfung<br>Block unter der Antwort | "Wartet auf KI-Korrektur"<br>"KI-Feedback" |
+| Die Rückmeldung der KI auf die Antwort erhalten | Lernende | Hinweis während der KI-Korrektur<br>Block unter der Antwort | "Wartet auf KI-Korrektur"<br>"KI-Feedback" |
 | Festlegen, wie viele Freitextfragen die KI erzeugt, jede mit vorgefülltem Bewertungskit | Autor:in | Dialog "Importieren" im Content Editor<br>Dialog "KI-Fragen" im Fragenpool | "Essay-Frage mit KI-Korrektur"<br>"Essay-Fragen mit KI-Korrektur" |
 
 !!! info "frentix-Kund:innen"
@@ -39,8 +39,8 @@ OpenOlat benennt die Funktion für jede Rolle mit dem Wort, das zu ihrer Aufgabe
 Drei Punkte bestimmen den Einsatz:
 
 * Das Feedback **vergibt keine Punkte**. Es dient der Selbsteinschätzung und ersetzt keine Bewertung durch die Kursbetreuung.
-* Sie legen die Frage im **Inhaltselement "Quiz"** des Content Editors an, also auf einer Seite im Kursbaustein "Seite" oder im [Media Center](../../manual_user/personal_menu/Media_Center.de.md). In den Kursbausteinen "Test" und "Selbsttest" gibt es kein KI-Feedback.
-* Lernende rufen das Feedback selbst ab. Mit "Neuer Versuch" beantworten sie das Quiz von vorn und schreiben so eine überarbeitete Antwort.
+* Sie legen die Frage im Inhaltselement "Quiz" des Content Editors an, also auf einer Seite im Kursbaustein "Seite". In den Kursbausteinen "Test" und "Selbsttest" gibt es kein KI-Feedback.
+* Lernende lösen das Feedback selbst aus, indem sie ihre Antwort mit "Überprüfen" absenden. Mit "Neuer Versuch" beantworten sie das Quiz von vorn und schreiben so eine überarbeitete Antwort.
 
 Für eine bewertete Prüfung nutzen Sie weiterhin den [Kursbaustein Test](../../manual_user/learningresources/Course_Element_Test/index.de.md) mit manueller Korrektur.
 
@@ -54,19 +54,19 @@ Für eine bewertete Prüfung nutzen Sie weiterhin den [Kursbaustein Test](../../
 
     Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Einstellungen in den Tabs "KI-Anbieter", "KI-Funktionen" und "KI-Verarbeitungs-Pools".
 
-Die Freitextfrage im Quiz erscheint nur, wenn die KI-Funktion "Essay Bewertung" in der System-Administration aktiviert ist. Die Prüfung übernimmt eine Person mit der Rolle Systemadministrator:in. Für die Aktivierung wenden Sie sich an Ihre Organisation.
+Die Freitextfrage im Quiz erscheint nur, wenn die KI-Funktion "Essay Bewertung" in der System-Administration aktiviert ist. Die Einstellung prüft eine Person mit der Rolle Systemadministrator:in. Für die Aktivierung wenden Sie sich an Ihre Organisation.
 
 1. Öffnen Sie als Systemadministrator:in die System-Administration: `Administration > Externe Werkzeuge > KI-Modul`.
 2. Wählen Sie den Tab "KI-Funktionen".
 3. Prüfen Sie die Funktion "Essay Bewertung": Der Schalter "Funktion aktivieren" steht auf "EIN", ein KI-Anbieter und ein Sprachmodell sind gewählt. Den Anbieter richten Sie vorher im Tab [KI-Anbieter](../../manual_admin/administration/External_Tools_AI.de.md#ai_provider) ein.
-4. Für [erzeugte Fragen](#import) prüfen Sie zusätzlich die Funktion "Essay Fragen Generator". Der Button "KI-Fragen" im Fragenpool erscheint ausserdem nur mit der Funktion "MC Fragen Generator".
+4. Für [erzeugte Fragen](#import) prüfen Sie zusätzlich die Funktion "Essay Fragen Generator": Nur mit ihr bietet der Import den Schalter "KI-generiertes Quiz hinzufügen" an. Multiple-Choice-Fragen entstehen beim Import nur, wenn auch die Funktion "MC Fragen Generator" eingerichtet ist. Der Button "KI-Fragen" im Fragenpool erscheint ebenfalls nur mit der Funktion "MC Fragen Generator".
 
 Zwei Grenzwerte der Funktion "Essay Bewertung" wirken direkt auf Lernende und Autor:innen:
 
 | Feld | Standardwert | Wirkung |
 |---|---|---|
 | "Maximale Anzahl Eingabewörter" | 400 | Bei längeren Antworten erhalten Lernende statt des KI-Feedbacks eine Meldung mit dem eingestellten Wert. Die Antwort bleibt gespeichert. |
-| "Timeout (Sekunden)" | 600 | Dauert die Bewertung länger, bricht OpenOlat sie ab und meldet dies. Der Wert gilt auch für die Vorschau "Feedback testen". |
+| "Timeout (Sekunden)" | 600 | Dauert die Bewertung länger, bricht OpenOlat sie ab und meldet dies. Der Wert gilt auch für die Vorschau "Feedback testen" aus [Schritt 3](#test_feedback). |
 
 Details zu diesen Feldern beschreibt [Externe Werkzeuge: KI-Modul](../../manual_admin/administration/External_Tools_AI.de.md#ai_function_limits).
 
@@ -78,7 +78,7 @@ Details zu diesen Feldern beschreibt [Externe Werkzeuge: KI-Modul](../../manual_
 
 1. Fügen Sie im Kurseditor einen **Kursbaustein "Seite"** ein und öffnen Sie den Tab **"Seiteninhalt"**.
 2. Klicken Sie auf **"Seite editieren"**.
-3. Wählen Sie **"Inhalt hinzufügen"** und im Bereich "Wissen" das Element **"Quiz"**.
+3. Wählen Sie "Inhalt hinzufügen" und in der Gruppe "Wissen" das Element "Quiz".
 4. Klicken Sie im Quiz rechts oben auf **"Hinzufügen"** und wählen Sie **"Freitext"**.<br><br>
 ![Das Menü Hinzufügen im Quiz endet mit dem Eintrag Freitext, darüber Single Choice, Multiple Choice und drei Lückentext-Varianten](assets/ai_essay_quiz_add_question_v1_de.png){ class="shadow lightbox" title="Quiz-Element im Content Editor einer Seite" }
 
@@ -180,7 +180,7 @@ Je offener die Frage, desto wichtiger sind Korrekturhinweise und Bewertungskrite
 
 ## Die Ansicht der Lernenden {: #learner_view}
 
-Beim Start des Quiz fragt OpenOlat die Lernenden im Dialog "KI-Korrektur", ob die KI ihre Freitextantworten korrigieren darf: "Einmal erlauben", "Immer erlauben" oder "Jetzt nicht". Das KI-Feedback ist eine Rückmeldung für die Lernenden, Punkte und Bestanden-Status bleiben davon unberührt. Ohne Erlaubnis beantworten Lernende die Frage wie gewohnt, es erscheint nur kein KI-Feedback. "Immer erlauben" speichert die Wahl im Tab "KI-Einstellungen" der persönlichen Einstellungen, danach erscheint der Dialog nicht mehr. Nach "Einmal erlauben" oder "Jetzt nicht" fragt OpenOlat beim nächsten Durchgang durch das Quiz erneut, etwa nach "Neuer Versuch". Im Tab "KI-Einstellungen" ändern Lernende ihre Wahl jederzeit: "Aus" schaltet das KI-Feedback ab, "Vorgabe (ein)" oder "Vorgabe (aus)" lässt OpenOlat wieder beim Start fragen. Details beschreibt [Einwilligung zur KI-Korrektur](../../manual_user/basic_concepts/Content_Editor/Editor_Quiz.de.md#ai_consent).
+Beim Start des Quiz fragt OpenOlat die Lernenden im Dialog "KI-Korrektur", ob die KI ihre Freitextantworten korrigieren darf: "Einmal erlauben", "Immer erlauben" oder "Jetzt nicht". Das KI-Feedback ist eine Rückmeldung für die Lernenden, Punkte und Bestanden-Status bleiben davon unberührt. Ohne Erlaubnis beantworten Lernende die Frage wie gewohnt, es erscheint nur kein KI-Feedback. "Immer erlauben" speichert die Wahl im Tab "KI-Einstellungen" der persönlichen Einstellungen, danach erscheint der Dialog nicht mehr. Nach "Einmal erlauben" oder "Jetzt nicht" fragt OpenOlat beim nächsten Durchgang durch das Quiz erneut, etwa nach "Neuer Versuch". Im Tab "KI-Einstellungen" ändern Lernende ihre Wahl jederzeit: "Aus" schaltet das KI-Feedback ab, "Vorgabe (ein)" oder "Vorgabe (aus)" übernimmt wieder die Vorgabe der Administration, und OpenOlat fragt wieder beim Start. Details beschreibt der Abschnitt "Einwilligung zur KI-Korrektur" auf der Seite [Content Editor: Quiz und KI-Feedback](../../manual_user/basic_concepts/Content_Editor/Editor_Quiz.de.md#ai_consent).
 
 1. Lernende starten das Quiz auf der Seite und beantworten die Freitextfrage im Eingabefeld. Hat die KI die Frage erzeugt, über den Import oder über "KI-Fragen" im Fragenpool, endet der Fragetext mit "Hinweise zur Bearbeitung": die erwartete Länge, die Anzahl der Schlüsselkonzepte und die Bereiche, nach denen bewertet wird. Eine von Hand erstellte Frage hat diesen Block nicht. Der Block ist Teil des Fragetexts, Sie können ihn also im Feld "Frage" anpassen oder entfernen. Der Zähler zeigt die Anzahl Wörter und, falls ein Maximum gesetzt ist, das erlaubte Maximum.
 2. Mit **"Überprüfen"** senden die Lernenden die Antwort ab. Während die KI arbeitet, erscheint der Hinweis "Wartet auf KI-Korrektur". Dauert es länger, bittet OpenOlat darum, die Seite offen zu lassen: Das Feedback erscheint auf der offenen Seite. Danach führt "Weiter" zur nächsten Frage.
@@ -193,7 +193,7 @@ Beim Start des Quiz fragt OpenOlat die Lernenden im Dialog "KI-Korrektur", ob di
 
 Der Block beginnt mit der **"Beurteilung"** in fünf Stufen: "sehr gut", "gut", "mittelmässig", "ungenügend" und "falsch". Daneben steht die **"Verlässlichkeit Feedback"** mit "hoch", "mittel" oder "niedrig". Sie zeigt, wie sicher die KI ihre eigene Einschätzung einstuft.
 
-Die Beurteilung ist eine Einschätzung der KI für die Lernenden. Auf der Ergebnisseite des Quiz zählt eine Freitextantwort ab 50 Prozent als korrekt.
+Die Beurteilung ist eine Einschätzung der KI für die Lernenden. Auf der Ergebnisseite des Quiz zählt eine Freitextantwort als korrekt, wenn die KI ihren Erfüllungsgrad auf mindestens 50 Prozent schätzt. Punkte vergibt das Quiz dabei nicht.
 
 OpenOlat erkennt die Sprache der Antwort und vergleicht sie mit dem Feld "Sprache (BCP-47)" im Bewertungskit. Weicht sie ab, zeigt der Block "KI-Feedback" den Hinweis "Die Sprache deiner Antwort scheint nicht der erwarteten Sprache zu entsprechen." Die KI bewertet die Antwort trotzdem.
 
@@ -209,11 +209,11 @@ Unter **"Detailliertes Feedback"** lassen sich weitere Abschnitte aufklappen: "W
 
 ## Fragen per Import erzeugen {: #import}
 
-Statt die Frage von Hand zu schreiben, lassen Sie sie aus einem Lerntext erzeugen, etwa aus dem Skript zu Ihrem Kurs.
+Statt die Frage von Hand zu schreiben, lassen Sie sie aus einem Lerntext erzeugen, etwa aus dem Skript zu Ihrem Kurs. Wie der Import Texte, Bilder und Dateien übernimmt, beschreibt die Seite [Content Editor: Importieren](../../manual_user/basic_concepts/Content_Editor/Editor_Import.de.md).
 
-1. Klicken Sie im Bearbeitungsmodus der Seite auf **"Importieren"**, unter dem Inhalt neben "Neues Layout einfügen".
-2. Wählen Sie eine Markdown-, Text- oder Word-Datei mit dem Lerntext, oder wählen Sie "Text einfügen" und fügen Sie den Lerntext in das Feld "Markdown-Text" ein. Einfacher Text ohne Formatierung genügt. Wie lang der Lerntext sein darf, legt die System-Administration im KI-Modul fest, standardmässig 60000 Zeichen.
-3. Der Schalter "KI-generiertes Quiz hinzufügen" ist beim Öffnen des Dialogs eingeschaltet. Lassen Sie ihn eingeschaltet. Der Schalter "Bild-Metadaten mit KI generieren" betrifft nur die Bilder der importierten Datei: OpenOlat erzeugt dafür Titel, Beschreibung, Alternativtext und Tags.
+1. Klicken Sie im Bearbeitungsmodus der Seite, also nach "Seite editieren" wie in Schritt 1, auf "Importieren", unter dem Inhalt neben "Neues Layout einfügen".
+2. Wählen Sie eine Markdown-, Text- oder Word-Datei mit dem Lerntext, oder wählen Sie "Text einfügen" und fügen Sie den Lerntext in das Feld "Markdown-Text" ein. Einfacher Text ohne Formatierung genügt. Wie lang der Lerntext sein darf, legt die System-Administration im KI-Modul im Feld "Maximale Anzahl Eingabezeichen" fest, standardmässig 60000 Zeichen.
+3. Der Schalter "KI-generiertes Quiz hinzufügen" ist beim Öffnen des Dialogs eingeschaltet. Lassen Sie ihn eingeschaltet. Der Schalter "Bild-Metadaten mit KI generieren" erscheint nur mit der KI-Funktion "Bildbeschreibungs-Generator" und betrifft nur die Bilder der importierten Datei: OpenOlat erzeugt dafür Titel, Beschreibung, Alternativtext und Tags.
 4. Legen Sie im Feld "Essay-Frage mit KI-Korrektur" fest, wie viele Freitextfragen entstehen, höchstens fünf. Das Feld "MC-Fragen" steuert die Anzahl der Multiple-Choice-Fragen. Beide Felder stehen beim Öffnen des Dialogs auf 2. Sollen nur Freitextfragen entstehen, setzen Sie "MC-Fragen" auf 0.
 5. Wählen Sie die "Bloom-Stufen" und die "Zielschwierigkeit", und erfassen Sie bei Bedarf "Lernziele", ein Ziel pro Zeile.<br><br>
 ![Schalter KI-generiertes Quiz hinzufügen eingeschaltet, MC-Fragen 0, Essay-Frage mit KI-Korrektur 1, zwei Bloom-Stufen und ein Lernziel gewählt](assets/ai_essay_import_dialog_v1_de.png){ class="shadow lightbox" title="Dialog Importieren im Content Editor" }
@@ -224,7 +224,7 @@ Die KI füllt das Bewertungskit der erzeugten Fragen vor. Prüfen Sie jede Frage
 
 Freitextfragen und ihr Bewertungskit schreibt die KI in der Sprache Ihrer Benutzeroberfläche. Liegt Ihr Lerntext in einer anderen Sprache vor, stellen Sie vor dem Erzeugen die Sprache in Ihren [persönlichen Einstellungen](../../manual_user/personal_menu/Settings.de.md#language) auf die Sprache des Lerntexts um. Haben Sie die Fragen schon erzeugt, prüfen Sie im Tab "KI-Feedback" das Feld "Sprache (BCP-47)" und passen Sie die Texte des Bewertungskits an, auch den Quelltext-Auszug.
 
-Fragen aus einem Lerntext erzeugen Sie auch im [Fragenpool](../../manual_user/area_modules/Question_Bank_Create_Questions.de.md#create_with_AI) über den Button "KI-Fragen". Die Anzahl der Freitextfragen legen Sie dort im Feld "Essay-Fragen mit KI-Korrektur" fest; der Dialog schlägt sie nach der Länge des Lerntexts vor. Im Fragenpool erzeugte Fragen erhalten den Status "Review". In ein Quiz übernehmen Sie sie im Bearbeitungsmodus der Seite über das Menü des Quiz-Elements: `Weitere Aktionen > Fragen aus Pool importieren`. Das Bewertungskit kommt mit.
+Fragen aus einem Lerntext erzeugen Sie auch im [Fragenpool](../../manual_user/area_modules/Question_Bank_Create_Questions.de.md#create_with_AI) über den Button "KI-Fragen". Die Anzahl der Freitextfragen legen Sie dort im Feld "Essay-Fragen mit KI-Korrektur" fest; der Dialog schlägt sie nach der Länge des Lerntexts vor. Im Fragenpool erzeugte Fragen erhalten den Status "Review", wenn der [Beurteilungsprozess](../../manual_user/area_modules/Question_Bank_Review_Process.de.md) ausgeschaltet ist, und "KI-Draft", wenn er eingeschaltet ist. In ein Quiz übernehmen Sie sie im Bearbeitungsmodus der Seite über das Menü des Quiz-Elements: `Weitere Aktionen > Fragen aus Pool importieren`. Das Bewertungskit kommt mit.
 
 [Zum Seitenanfang ^](#ai_essay)
 
@@ -248,16 +248,16 @@ Fragen aus einem Lerntext erzeugen Sie auch im [Fragenpool](../../manual_user/ar
 ["Wie erstelle ich meinen ersten OpenOlat-Kurs?" >](../my_first_course/my_first_course.de.md)<br>
 [Kursbaustein "Seite" >](../../manual_user/learningresources/Course_Element_Page.de.md)<br>
 [Content Editor >](../../manual_user/basic_concepts/Content_Editor/index.de.md)<br>
-[Persönliche Werkzeuge: Das Media Center >](../../manual_user/personal_menu/Media_Center.de.md)<br>
 [Kursbaustein "Test" >](../../manual_user/learningresources/Course_Element_Test/index.de.md)<br>
 [Externe Werkzeuge: KI-Modul >](../../manual_admin/administration/External_Tools_AI.de.md)<br>
 [Persönliche Konfiguration: Einstellungen >](../../manual_user/personal_menu/Settings.de.md)<br>
 [Content Editor: Quiz und KI-Feedback >](../../manual_user/basic_concepts/Content_Editor/Editor_Quiz.de.md)<br>
-[Fragenpool: Fragen erstellen >](../../manual_user/area_modules/Question_Bank_Create_Questions.de.md)
+[Content Editor: Importieren >](../../manual_user/basic_concepts/Content_Editor/Editor_Import.de.md)<br>
+[Fragenpool: Fragen erstellen >](../../manual_user/area_modules/Question_Bank_Create_Questions.de.md)<br>
+[Fragenpool: Beurteilungsprozess >](../../manual_user/area_modules/Question_Bank_Review_Process.de.md)
 
 **Weiterführend**<br>
 [Fragetyp Freitext >](../../manual_user/learningresources/Test_question_types/Essay.de.md)<br>
-[KI-Funktionen: Anwendungsmap >](../../manual_user/area_modules/AI_Features_Map.de.md)<br>
-[Fragenpool: Beurteilungsprozess >](../../manual_user/area_modules/Question_Bank_Review_Process.de.md)
+[KI-Funktionen: Anwendungsmap >](../../manual_user/area_modules/AI_Features_Map.de.md)
 
 [Zum Seitenanfang ^](#ai_essay)

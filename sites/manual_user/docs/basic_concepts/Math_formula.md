@@ -33,19 +33,19 @@ You insert math formulas via HTML editor, for example, in the following course e
 
 ## Insert a formula via Content Editor [:octicons-tag-16:{ title="from Release 16.2 (OO-6070)" }](https://track.frentix.com/issue/OO-6070) {: #insert_formula}
 
-In the course element "Page" and in a portfolio entry, the formula is a content element of its own between texts and images. You enter it directly in the content element; a displayed keyboard with numbers, operators and functions helps with characters that are missing on the normal keyboard.
+In the course element "Page" and in a portfolio entry, you build the content with the [Content Editor](Content_Editor/index.md) from individual content elements, for example texts and images. The formula is a content element of its own. You enter it directly in the content element; a displayed keyboard with numbers, operators and functions helps with characters that are missing on the normal keyboard.
 
-The steps show the way in [Portfolio 2.0](../personal_menu/Portfolio/index.md), your personal area for binders and entries. In the [course element "Page"](../learningresources/Course_Element_Page.md#add_elements) you insert the formula in the same way via "Add content", after opening the page in the course editor or in edit mode.
+The steps show the way in [Portfolio 2.0](../personal_menu/Portfolio/index.md), where you manage your binders and entries. In the [course element "Page"](../learningresources/Course_Element_Page.md#add_elements) you insert the formula in the same way via "Add content", after opening the page in the course editor or in edit mode.
 
 1. Under `Personal menu > Portfolio 2.0`, open an entry or create a new one. Switch on "Edit mode".
 
-2. Click "Add a new layout" and select a layout. A layout divides the entry into fields, for example into two columns. If the entry already has a layout, skip this step.
+2. Click "Add a new layout" and select a layout. A layout divides the entry into columns and rows, for example into two columns, see [Layout](Content_Editor/Editor_Layout.md). If the entry already has a layout, skip this step.
 
 3. In the layout, click "Add content".
 
     ![Dialog Add content with the headings Text, Media and Other & design, the entry Math formula is framed: this is where you insert a Math formula content element](assets/math_formula_add_content_v1_en.png){ class="shadow lightbox" title="Dialog Add content in a portfolio entry · 2026.11.10" }
 
-4. Select "Math formula". The dialog offers the group "Knowledge" with the quiz only in the course element "Page".
+4. Select "Math formula". The dialog offers the group "Knowledge" with the quiz only in the course element "Page". All content types of the dialog are described on the page [Add content](Content_Editor/Editor_Add_Content.md).
 
 5. The graphical formula editor opens in the new content element. Create your formula. OpenOlat saves it automatically.
 
@@ -53,11 +53,18 @@ The steps show the way in [Portfolio 2.0](../personal_menu/Portfolio/index.md), 
 
 ## Further information {: #further_information}
 
+**Mentioned on this page**<br>
 [Content Editor >](Content_Editor/index.md)<br>
 [CortexJS keybindings >](https://cortexjs.io/mathlive/reference/keybindings/)<br>
+[Work on a task (participants) >](../learningresources/Course_Element_Task/Task_Participants.md)<br>
+[Question type Essay >](../learningresources/Test_question_types/Essay.md)<br>
 [User tools: Portfolio 2.0 >](../personal_menu/Portfolio/index.md)<br>
 [Course Element "Page" >](../learningresources/Course_Element_Page.md)<br>
-[Content Editor: Add content >](Content_Editor/Editor_Add_Content.md)<br>
-[Course Element "HTML page" >](../learningresources/Course_Element_HTML_Page.md)
+[Content Editor: Layout >](Content_Editor/Editor_Layout.md)<br>
+[Content Editor: Add content >](Content_Editor/Editor_Add_Content.md)
+
+**Further reading**<br>
+[Course Element "HTML page" >](../learningresources/Course_Element_HTML_Page.md)<br>
+[Creating Tests >](../learningresources/Test/index.md)
 
 [To the top of the page ^](#formula)

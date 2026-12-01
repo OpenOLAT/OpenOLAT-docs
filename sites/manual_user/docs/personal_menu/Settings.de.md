@@ -59,7 +59,7 @@ Eine einzelne Nachricht leiten Sie auch ohne diese Einstellung weiter: [Persönl
 
 #### Zeichensatz für Download {: #charset}
 
-Unter "Zeichensatz für Download" legen Sie fest, in welchem Zeichensatz OpenOlat die Dateien speichert, die Sie über die Datenarchivierung herunterladen. Dies betrifft den Download der Test- und Fragebogenresultate sowie der Kursresultate. Im Standard ist der Zeichensatz UTF-8 voreingestellt. Enthalten Ihre Tests oder Fragebogen z.B. arabische Zeichen, muss hier UTF-8 gewählt sein.
+Unter "Zeichensatz für Download" legen Sie fest, in welchem Zeichensatz OpenOlat die Kursdaten archiviert, wenn Sie gelöschte Kursbausteine publizieren oder einen Kurs endgültig löschen. Diese Archive, etwa mit Test- und Fragebogenresultaten, legt OpenOlat in Ihren [persönlichen Dateien](File_Hub.de.md#personal_files) ab. Im Standard ist UTF-8 voreingestellt. UTF-8 enthält die Schriftzeichen aller Sprachen, zum Beispiel auch arabische.
 
 #### Dokumenteneditor {: #document_editor}
 
@@ -113,8 +113,8 @@ Leeren Sie das Feld "Startseite" und klicken Sie auf "Speichern", gilt wieder di
 Damit Sie häufig benutzte Werkzeuge mit einem Klick erreichen, wählen Sie hier, welche persönlichen Werkzeuge direkt oben in der Hauptnavigation erscheinen, links neben Ihrem Profilbild.<br>
 Werkzeuge, die als Symbol in der Hauptnavigation angezeigt werden, sind nicht mehr im persönlichen Menü aufgeführt.
 
-**Beispiel: "Einstellungen" und "Badges" sind aus dem persönlichen Menü in die Hauptnavigation verschoben**
-![Kontrollkästchen Einstellungen und Badges im Abschnitt Persönliche Werkzeuge markiert, ihre Symbole erscheinen in der Hauptnavigation und fehlen im geöffneten persönlichen Menü](assets/pers_menu_settings_tab_system_pers_tools_v1_de.png){ class="shadow lightbox" title="Abschnitt Persönliche Werkzeuge im Tab System" }
+**Beispiel: "Kalender", "Buchungsaufträge", "Hilfe" und "Drucken" sind aus dem persönlichen Menü in die Hauptnavigation verschoben**
+![Kalender, Buchungsaufträge, Hilfe und Drucken sind angekreuzt und stehen als Symbole oben rechts in der Hauptnavigation, so sehen Sie, welches Häkchen welches Symbol erzeugt](assets/pers_menu_settings_tab_system_pers_tools_v2_de.png){ class="shadow lightbox" title="Abschnitt Persönliche Werkzeuge im Tab System · 2026.12.01" }
 
 !!! tip "Tipp"
 
@@ -160,7 +160,7 @@ Unter "Zugangsdaten" sehen Sie Ihren WebDAV-Anmeldenamen. Haben Sie ein OpenOlat
 
 Im Tab "Instant-Messaging" legen Sie die Einstellungen für die [Chat-Funktion](../../manual_admin/administration/Instant_Messaging.de.md) und Ihren Kommunikations-Status nach dem Login fest. Mit der Option "Kurznachrichten von allen Benutzer:innen empfangen" legen Sie fest, ob alle Benutzer:innen Ihnen Kurznachrichten senden dürfen. Unter "Nach dem Einloggen ist mein Status" wählen Sie zwischen "Verfügbar", "Bitte nicht stören" und "Nicht verfügbar".
 
-![Option Kurznachrichten von allen Benutzer:innen empfangen und die drei Status Verfügbar, Bitte nicht stören und Nicht verfügbar](assets/pers_menu_settings_tab_instant-messaging_v1_de.png){ class="shadow lightbox" title="Tab Instant-Messaging der persönlichen Einstellungen" }
+![Option Kurznachrichten von allen Benutzer:innen empfangen und die drei Status Verfügbar, Bitte nicht stören und Nicht verfügbar, so sehen Sie beide Einstellungen an einem Ort](assets/pers_menu_settings_tab_instant-messaging_v2_de.png){ class="shadow lightbox" title="Tab Instant-Messaging der persönlichen Einstellungen · 2026.12.01" }
 
 
 [Zum Seitenanfang ^](#personal_configuration_settings)
@@ -174,7 +174,7 @@ Hier lesen Sie die Nutzungsbedingungen nach, denen Sie beim ersten Login zugesti
 
 Stimmen Sie den Nutzungsbedingungen nicht mehr zu, beantragen Sie hier mit "Konto löschen beantragen" die Löschung Ihres OpenOlat-Kontos. Der Antrag geht als E-Mail an eine von der System-Administration hinterlegte Adresse; die Löschung selbst führt die Benutzerverwaltung aus. Mehr dazu: [Datenschutz](../../manual_admin/usermanagement/Data_protection.de.md#request_account_deletion)
 
-![Text der Nutzungsbedingungen mit Datum der Zustimmung, Button Konto löschen beantragen und drei bestätigte Kontrollkästchen](assets/Nutzungsbedingungen_20.png){ class="shadow lightbox" title="Tab Nutzungsbedingungen der persönlichen Einstellungen" }
+![Text der Nutzungsbedingungen mit dem Datum Ihrer Zustimmung und darunter der Button Konto löschen beantragen, so sehen Sie, wann Sie zugestimmt haben und wo Sie die Löschung beantragen](assets/pers_menu_settings_tab_terms_of_use_v1_de.png){ class="shadow lightbox" title="Tab Nutzungsbedingungen der persönlichen Einstellungen · 2026.12.01" }
 
 [Zum Seitenanfang ^](#personal_configuration_settings)
 
@@ -210,14 +210,14 @@ Hier finden Sie Ihre gespeicherten Anpassungen, etwa ausgeblendete Tabellenspalt
 Einige KI-Funktionen von OpenOlat arbeiten automatisch, ohne dass Sie sie aufrufen. Im Tab "KI-Einstellungen" entscheiden Sie für jede dieser Funktionen, ob OpenOlat sie für Ihre Antworten und Bilder nutzen darf. Sie finden den Tab unter:<br>
 `Persönliches Menü > Einstellungen > Tab "KI-Einstellungen"`
 
-Der Tab erscheint nur, wenn Systemadministrator:innen mindestens eine der beiden Funktionen in der System-Administration eingeschaltet haben: `Administration > Externe Werkzeuge > KI-Modul`. Er zeigt nur die Zeilen der eingeschalteten Funktionen. Gäste sehen den Tab nicht, für sie gilt immer die Vorgabe der System-Administration.
+Der Tab erscheint nur, wenn Systemadministrator:innen in der System-Administration mindestens eine der beiden KI-Funktionen "Essay Bewertung" oder "Bildbeschreibungs-Generator" eingerichtet und aktiviert haben: `Administration > Externe Werkzeuge > KI-Modul > Tab "KI-Funktionen"`. Er zeigt nur die Zeilen der aktivierten Funktionen. Gäste sehen den Tab nicht, für sie gilt immer die Vorgabe der System-Administration.
 
 ![Tab KI-Einstellungen mit den markierten Zeilen KI-Feedback zu Freitextantworten und KI-Bildbeschreibungen, je mit den Werten Vorgabe (ein), Ein und Aus, so sehen Sie, welche Wahl für Sie gilt](assets/pers_menu_settings_tab_ai_settings_v1_de.png){ class="shadow lightbox" title="Tab KI-Einstellungen der persönlichen Einstellungen · 2026.10.20" }
 
 Je Funktion steht eine Zeile im Tab:
 
-* **"KI-Feedback zu Freitextantworten"**: Ihre Antwort auf eine Freitextfrage (Essay-Frage) in einem Quiz geht an die KI, und Sie erhalten ein formatives Feedback. Es vergibt keine Punkte. Mehr dazu: [KI-Feedback zu Freitextantworten](../basic_concepts/Content_Editor/Editor_Quiz.de.md#ai_feedback)
-* **"KI-Bildbeschreibungen"**: Für ein Bild, das Sie hochladen, erzeugt OpenOlat mit der KI Titel, Beschreibung, Alternativtext und Tags. Mehr dazu: [Metadaten mit KI generieren](../basic_concepts/Media_Center_Items.de.md#metadata_ai)
+* **"KI-Feedback zu Freitextantworten"** (KI-Funktion "Essay Bewertung"): Ihre Antwort auf eine Freitextfrage (Essay-Frage) in einem Quiz geht an die KI, und Sie erhalten ein formatives Feedback, also eine Rückmeldung für Ihr Lernen. Es vergibt keine Punkte und ist keine Note. Mehr dazu: [KI-Feedback zu Freitextantworten](../basic_concepts/Content_Editor/Editor_Quiz.de.md#ai_feedback)
+* **"KI-Bildbeschreibungen"** (KI-Funktion "Bildbeschreibungs-Generator"): Für ein Bild, das Sie hochladen, erzeugt OpenOlat mit der KI Titel, Beschreibung, Alternativtext und Tags. Mehr dazu: [Metadaten mit KI generieren](../basic_concepts/Media_Center_Items.de.md#metadata_ai)
 
 In jeder Zeile wählen Sie einen von drei Werten und klicken danach auf "Speichern":
 
@@ -227,11 +227,11 @@ In jeder Zeile wählen Sie einen von drei Werten und klicken danach auf "Speiche
 
 Steht das KI-Feedback auf "Aus", beantworten Sie Freitextfragen wie gewohnt, es erscheint nur kein KI-Feedback. Stehen die KI-Bildbeschreibungen auf "Aus", erzeugt OpenOlat beim Hochladen eines Bildes keine Metadaten im Hintergrund. Den Button "Metadaten mit KI generieren" im Formular können Sie trotzdem jederzeit selbst auslösen.
 
-Solange beim KI-Feedback "Vorgabe" gewählt ist, fragt OpenOlat Sie zu Beginn eines Quiz mit KI-Feedback, ob die KI Ihre Antworten korrigieren darf. Mehr dazu: [Einwilligung zur KI-Korrektur](../basic_concepts/Content_Editor/Editor_Quiz.de.md#ai_consent)
+Solange beim KI-Feedback "Vorgabe (ein)" oder "Vorgabe (aus)" gewählt ist, fragt OpenOlat Sie zu Beginn eines Quiz mit KI-Feedback, ob die KI Ihre Antworten korrigieren darf. Bei "Ein" oder "Aus" fragt OpenOlat nicht. Mehr dazu: [Einwilligung zur KI-Korrektur](../basic_concepts/Content_Editor/Editor_Quiz.de.md#ai_consent)
 
-Haben Sie in diesem Dialog "Immer erlauben" gewählt, steht die Zeile hier auf "Ein". Möchten Sie wieder gefragt werden, wählen Sie "Vorgabe" und klicken auf "Speichern". Danach gilt wieder die Vorgabe der System-Administration. Die Option "Personalisierung von Bildschirmkomponenten" unter ["Einstellungen Zurücksetzen"](#reset) im Tab "System" stellt Ihre KI-Einstellungen wieder auf "Vorgabe".
+Haben Sie in diesem Dialog "Immer erlauben" gewählt, steht die Zeile hier auf "Ein". Mit "Einmal erlauben" oder "Jetzt nicht" bleibt die Zeile auf "Vorgabe", und OpenOlat fragt bei jedem neuen Versuch wieder. Möchten Sie wieder gefragt werden, wählen Sie "Vorgabe" und klicken auf "Speichern". Danach gilt wieder die Vorgabe der System-Administration. Die Option "Personalisierung von Bildschirmkomponenten" unter ["Einstellungen Zurücksetzen"](#reset) im Tab "System" stellt Ihre KI-Einstellungen wieder auf "Vorgabe".
 
-Welche Vorgabe für alle gilt, legen Systemadministrator:innen im KI-Modul fest: [Externe Werkzeuge: KI-Modul](../../manual_admin/administration/External_Tools_AI.de.md#ai_functions)
+Welche Vorgabe für alle gilt, legen Systemadministrator:innen im KI-Modul mit dem Schalter "Vorgabe für Personen" fest: [Vorgabe für Personen](../../manual_admin/administration/External_Tools_AI.de.md#ai_user_default)
 
 [Zum Seitenanfang ^](#personal_configuration_settings)
 
@@ -245,11 +245,12 @@ Welche Vorgabe für alle gilt, legen Systemadministrator:innen im KI-Modul fest:
 [Core-Konfiguration: Übersicht >](../../manual_admin/administration/Core_functions/index.de.md)<br>
 [E-Mail Einstellungen >](../../manual_admin/administration/E-Mail_Settings.de.md)<br>
 [Persönliche Werkzeuge: E-Mail >](E-Mail.de.md)<br>
+[Persönliche Werkzeuge: File Hub >](File_Hub.de.md)<br>
 [Startseite >](../../manual_admin/administration/Landing_pages.de.md)<br>
 [Navigation >](../basic_concepts/Navigation.de.md)<br>
 [Mit Tabellen arbeiten >](../basic_concepts/Table_Concept.de.md)<br>
 [Einsatz von WebDAV >](../basic_concepts/Using_WebDAV.de.md)<br>
-[Modul Instant Messaging >](../../manual_admin/administration/Instant_Messaging.de.md)<br>
+[Modul Instant-Messaging >](../../manual_admin/administration/Instant_Messaging.de.md)<br>
 [Datenschutz >](../../manual_admin/usermanagement/Data_protection.de.md)<br>
 [Content Editor: Quiz und KI-Feedback >](../basic_concepts/Content_Editor/Editor_Quiz.de.md)<br>
 [Media Center: Informationen und Einstellungen zu Einzelmedien >](../basic_concepts/Media_Center_Items.de.md)<br>

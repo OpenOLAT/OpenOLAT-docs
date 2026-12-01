@@ -32,7 +32,7 @@ In OpenOlat, the term "AI provider" refers to the service provider whose AI mode
 
 Enable and configure the AI providers you want to use with the button "Add AI provider" on the right below the notes of the tab.
 
-As the operator of the platform you are legally obliged to inform your users about the usage of an AI service.
+As the operator of the platform you are obliged to inform your users about the usage of an AI service.
 
 !!! warning "Attention"
 
@@ -99,16 +99,16 @@ You configure each AI feature separately. OpenOlat loads the available models di
 **AI can be integrated into the following features**:
 
 * Taxonomy Matching (Embeddings): assignment to the matching taxonomy level via embedding model, see [Module Taxonomy: Automatic assignment by AI >](Modules_Taxonomy.md#ai_matching) [:octicons-tag-16:{ title="from Release 21.0 (OO-9428)" }](https://track.frentix.com/issue/OO-9428){:target="_blank"}
-* MC Question Generator (creation of multiple-choice questions), used in [Question Bank: Create Questions >](../../manual_user/area_modules/Question_Bank_Create_Questions.md)
+* MC Question Generator (creation of multiple-choice questions), used in [Question Bank: Create Questions >](../../manual_user/area_modules/Question_Bank_Create_Questions.md#create_with_AI) and on import into a page, see [Content Editor: Import >](../../manual_user/basic_concepts/Content_Editor/Editor_Import.md#import_ai_quiz)
 * Image Description Generator (creation of image descriptions, alternative text, and keywords), used in [Information and settings for items in the Media Center >](../../manual_user/basic_concepts/Media_Center_Items.md) [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9355)" }](https://track.frentix.com/issue/OO-9355){:target="_blank"}
-* Essay Question Generator (creation of open-text questions with grading criteria)
-* Essay Grading (formative AI feedback on open-text answers), used in the question bank and in the [quiz of the Content Editor >](../../manual_user/basic_concepts/Content_Editor/Editor_Quiz.md#ai_feedback) [:octicons-tag-16:{ title="from Release 21.0 (OO-9496)" }](https://track.frentix.com/issue/OO-9496){:target="_blank"}
+* Essay Question Generator (creation of open-text questions with grading criteria), used in the same places as the MC Question Generator: in the question bank and on import into a page
+* Essay Grading (formative AI feedback on open-text answers), used in the question bank and in the quiz of a page, see [Content Editor: Quiz and AI feedback >](../../manual_user/basic_concepts/Content_Editor/Editor_Quiz.md#ai_feedback) [:octicons-tag-16:{ title="from Release 21.0 (OO-9496)" }](https://track.frentix.com/issue/OO-9496){:target="_blank"}
 
 The benefit of these features for authors and the places where they take effect are shown in the concept study [AI features: Application map >](../../manual_user/area_modules/AI_Features_Map.md).
 
 ![Taxonomy Matching and Image Description Generator, highlighted the switch Default for users, which decides whether the feature runs for people without a choice of their own](assets/admin_external_tools_ai_functions_v3_en.png){ class="shadow lightbox" title="AI features tab of the AI module, top · 2026.10.20" }
 
-Authors use the MC Question Generator in the question bank. They give it a source text: the text their learners work through, for example a script. OpenOlat generates multiple-choice questions with answer options from it and pre-fills a range of metadata for each question (keywords, topic and taxonomy).
+Authors use the MC Question Generator in the question bank and on import into a page. They give it a source text: the text their learners work through, for example a script. OpenOlat generates multiple-choice questions with answer options from it and pre-fills a range of metadata for each question (keywords, topic and taxonomy).
 
 For each feature except Taxonomy Matching, the "Run test" link shows an AI-generated sample. The link appears as soon as a provider and a model are selected.
 
@@ -286,6 +286,7 @@ taxonomy.matching.passage.prefix=
 [Assign roles >](../usermanagement/Assign_roles.md)<br>
 [Module Taxonomy >](Modules_Taxonomy.md)<br>
 [Question Bank: Create Questions >](../../manual_user/area_modules/Question_Bank_Create_Questions.md)<br>
+[Content Editor: Import >](../../manual_user/basic_concepts/Content_Editor/Editor_Import.md)<br>
 [Information and settings for items in the Media Center >](../../manual_user/basic_concepts/Media_Center_Items.md)<br>
 [Content Editor: Quiz and AI feedback >](../../manual_user/basic_concepts/Content_Editor/Editor_Quiz.md)<br>
 [AI features: Application map >](../../manual_user/area_modules/AI_Features_Map.md)<br>

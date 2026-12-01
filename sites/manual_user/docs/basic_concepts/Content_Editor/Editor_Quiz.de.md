@@ -1,11 +1,11 @@
 # Quiz und KI-Feedback {: #quiz_ai_feedback}
 
-Mit dem Element "Quiz" stellen Sie Lernenden im [Kursbaustein "Seite"](../../learningresources/Course_Element_Page.de.md) Fragen zum Inhalt, die OpenOlat sofort auswertet. Sie fügen das Quiz wie jeden anderen Inhalt über ["Inhalt hinzufügen"](Editor_Add_Content.de.md) ein, in der Gruppe "Wissen". Bei einer Freitextfrage kann zusätzlich die KI den Lernenden eine Rückmeldung auf ihre Antwort geben. Dafür braucht es drei Dinge: Die Administration hat die KI-Funktion eingerichtet, die Frage hat ein Bewertungskit, also eine Musterantwort und die Kriterien, nach denen die KI die Antwort beurteilt, und die Lernenden stimmen der KI-Korrektur zu. Diese Seite beschreibt das Quiz-Element, das KI-Feedback und die Einwilligung zur KI-Korrektur.
+Mit dem Element "Quiz" stellen Sie Lernenden im [Kursbaustein "Seite"](../../learningresources/Course_Element_Page.de.md) Fragen zum Inhalt, die OpenOlat sofort auswertet. Sie fügen das Quiz wie jeden anderen Inhalt über ["Inhalt hinzufügen"](Editor_Add_Content.de.md) ein, in der Gruppe "Wissen". Bei einer Freitextfrage kann zusätzlich die KI den Lernenden eine Rückmeldung auf ihre Antwort geben. Dafür braucht es drei Dinge: Die Administration hat die KI-Funktion "Essay Bewertung" eingerichtet, die Frage hat ein Bewertungskit, also eine Musterantwort und die Kriterien, nach denen die KI die Antwort beurteilt (bei Fragen, die die KI erzeugt, füllt sie es vor), und die Lernenden stimmen der KI-Korrektur zu. Diese Seite beschreibt das Quiz-Element, das KI-Feedback und die Einwilligung zur KI-Korrektur.
 
 
 ## Quiz [:octicons-tag-16:{ title="ab Release 19.0.0 (OO-7145)" }](https://track.frentix.com/issue/OO-7145){:target="_blank"} {: #quiz}
 
-Mit dem Element "Quiz" binden Sie Quizfragen, die OpenOlat automatisch auswertet, in eine Seite ein. Sie haben die Möglichkeit, neue Fragen zu erstellen oder bestehende Fragen aus dem Fragenpool hinzuzufügen. Zu jeder Frage lassen sich zudem Feedbacks ergänzen, auch mit Bildern und Videos.
+Mit dem Element "Quiz" binden Sie Quizfragen, die OpenOlat automatisch auswertet, in eine Seite ein. Über den Button "Hinzufügen" erstellen Sie eine neue Frage und wählen dabei den Fragetyp: "Single Choice", "Multiple Choice", "Lückentext", "Lückentext numerisch", "Lückentext mit Dropdown" und, wenn die KI-Funktion "Essay Bewertung" konfiguriert ist, "Freitext". Bestehende Fragen übernehmen Sie aus dem Fragenpool, wie unten beschrieben. Zu jeder Frage lassen sich zudem Feedbacks ergänzen, auch mit Bildern und Videos.
 
 Die Quizfragen fördern die Auseinandersetzung mit den Inhalten und vergeben keine Punkte. Für bewertete Fragen nutzen Sie die Kursbausteine ["Test"](../../learningresources/Course_Element_Test/index.de.md) oder ["Selbsttest"](../../learningresources/Course_Element_Self_Test.de.md).
 
@@ -13,9 +13,9 @@ Zugleich ist das Quiz-Element der einzige Ort, an dem Lernende ein [KI-Feedback 
 
 ![Ein Quiz als Startkarte, mit korrekt bewerteter Frage und mit falscher Antwort samt Lösung.](../assets/content_editor_content_quiz_v2_de.png){ class="shadow lightbox" title="Quiz auf einer Seite" }
 
-Über das 3-Punkte-Menü des Quiz-Elements tauschen Sie Fragen mit dem [Fragenpool](../../area_modules/Question_Bank/index.de.md) aus. "Fragen aus Pool importieren" übernimmt bestehende Fragen in das Quiz, "Alle Fragen zum Pool exportieren" schreibt umgekehrt sämtliche Fragen des Quiz in den Fragenpool. So lassen sich Fragen, die direkt auf der Seite entstanden sind, für andere Kurse und Tests weiterverwenden.
+Über das Menü "Weitere Aktionen" (3-Punkte-Symbol) neben dem Button "Hinzufügen" tauschen Sie Fragen mit dem [Fragenpool](../../area_modules/Question_Bank/index.de.md) aus. "Fragen aus Pool importieren" übernimmt bestehende Fragen in das Quiz, "Alle Fragen zum Pool exportieren" schreibt umgekehrt sämtliche Fragen des Quiz in den Fragenpool. So lassen sich Fragen, die direkt auf der Seite entstanden sind, für andere Kurse und Tests weiterverwenden.
 
-![Geöffnetes 3-Punkte-Menü mit Fragen aus Pool importieren und Alle Fragen zum Pool exportieren.](../assets/content_editor_content_quiz_pool_v1_de.png){ class="shadow lightbox" title="3-Punkte-Menü eines Quiz" }
+![Geöffnetes Menü Weitere Aktionen mit Fragen aus Pool importieren und Alle Fragen zum Pool exportieren.](../assets/content_editor_content_quiz_pool_v1_de.png){ class="shadow lightbox" title="Menü Weitere Aktionen eines Quiz" }
 
 [Zum Seitenanfang ^](#quiz_ai_feedback)
 

@@ -61,7 +61,7 @@ Das KI-Feedback zu Freitextantworten und die KI-Bildbeschreibungen beim Hochlade
 </g></a>
 
 <!-- Karte 3: Content Editor -->
-<a href="../../basic_concepts/Content_Editor/Editor_Quiz/#ai_feedback"><title>Content Editor: KI-Feedback im Quiz</title><g>
+<a href="../../basic_concepts/Content_Editor/Editor_Quiz/#ai_feedback"><title>Content Editor: Quiz und KI-Feedback</title><g>
 <rect class="card" x="40" y="280" width="470" height="200" rx="12" fill="#FFFDFA" stroke="#C06613" stroke-width="2"/>
 <rect x="40" y="280" width="7" height="200" rx="3.5" fill="#C06613"/>
 <text x="68" y="310" class="place">CONTENT EDITOR</text>

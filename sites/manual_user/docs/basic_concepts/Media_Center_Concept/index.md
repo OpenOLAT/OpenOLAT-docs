@@ -94,12 +94,12 @@ You find the entries of the two following lists in "My Media Center" at the top 
 
 ### Create new media outside the Media Center in the Content Editor {: #create_in_editor}
 
-You also create media for the Media Center in the course or in the portfolio, with the [Content Editor](../Content_Editor/index.md). In the course, you use for example the course element ["Page"](../../learningresources/Course_Element_Page.md), in the portfolio an entry of a binder. The way is the same in both places: Switch on the edit mode and click on "Add content". In the dialog "Add content", click on the button "Media Center" at the bottom. The dialog "Media Center" opens with the list "Choose media". There you upload new media via "Add media file". Via the drop-down menu next to it, you create new media, with the same options as directly in the Media Center.
+You also create media for the Media Center in the course or in the portfolio, with the [Content Editor](../Content_Editor/index.md). In the course, you use for example the course element ["Page"](../../learningresources/Course_Element_Page.md), in the portfolio an entry of a binder. The way is the same in both places: Switch on the edit mode and click on "Add content". In the dialog "Add content", click on the button "Media Center" at the bottom, see [Add content](../Content_Editor/Editor_Add_Content.md#media_center). The dialog "Media Center" opens with the list "Choose media". There you upload new media via "Add media file". Via the drop-down menu next to it, you create new media, with the same options as directly in the Media Center, see [Create new media directly in the Media Center](#create_in_media_center).
 
 ![Dialog Media Center in the course element Page: the drop-down menu next to Add media file creates new media without leaving the course](../assets/media_center_create_v1_en.png){ class="shadow lightbox" title="Course element Page, dialog Media Center · 2026.11.27" }
 
 
-### Collect content elements and assign them to the Media Center {: #assign_media}
+### Take over content from other areas into the Media Center {: #assign_media}
 
 You take over your own content from other areas of OpenOlat into the Media Center by clicking on the puzzle piece icon. This applies to:
 
@@ -118,7 +118,7 @@ You take over an evidence of achievement under `Personal menu > Evidence of achi
 
 !!! info "Important"
 
-    The puzzle piece icon appears if the module ePortfolio is switched on in your OpenOlat, and only for content that belongs to you: your own evidences of achievement, and forum posts, blog entries and wiki pages of which you are the creator. Having edited the post is not sufficient.
+    The puzzle piece icon appears if your administration has switched on the module ePortfolio, and only for content that belongs to you: your own evidences of achievement, and forum posts, blog entries and wiki pages of which you are the creator. Having edited the post is not sufficient.
 
 !!! info "Mandatory information"
 
@@ -172,9 +172,9 @@ Every media item in the Media Center has a creator. When that account is deleted
 
 ![Decision tree from the account deletion to retained or permanently deleted](../assets/delete_user_media_decision_v1_en.svg){ class="shadow lightbox" title="Media items when an account is deleted" }
 
-Embedded counts both in the "Page" course element and in an ePortfolio page, including one belonging to another person. An ePortfolio page is an entry in a binder, the collection in which a person organises their work in the portfolio. If the media item is embedded, it is retained and is no longer assigned to anyone. If it is not embedded anywhere, it is permanently deleted.
+Embedded counts both in the "Page" course element and in an entry in the portfolio, including an entry of another person. An entry usually belongs to a binder, the collection in which a person organises their work in the portfolio. If the media item is embedded, it is retained and is no longer assigned to anyone. If it is not embedded anywhere, it is permanently deleted.
 
-Sharing does not protect the media item. Shared, but embedded nowhere means: deleted. The person's own ePortfolio binders are deleted beforehand, provided that the person is their only owner. Portfolio templates remain, that is the learning resources from which binders for a portfolio task are created. Media items that were embedded only in these deleted binders lose their embedding and are therefore deleted as well.
+Sharing does not protect the media item. Shared, but embedded nowhere means: deleted. The person's own binders in the portfolio are deleted beforehand, provided that the person is their only owner. Portfolio templates remain, that is the learning resources from which binders for a portfolio task are created. Media items that were embedded only in these deleted binders lose their embedding and are therefore deleted as well.
 
 Administrators and learning resource managers find the media items retained in this way in the [media management](#media_center_administration), using the filter "Without creator", provided that the media item is shared with a course of their organisation. The organisations a course belongs to are shown in its settings in the tab "Share" under "Administrative access", see [Course settings - Tab Share](../../learningresources/Course_Settings_Share/index.md#section_share_admin_access). An embedded media item that is not shared with any course does not appear there. Only its creator deletes a media item. A media item retained in this way can therefore no longer be deleted by anyone, not even by an administrator.
 
@@ -215,7 +215,7 @@ If a single person needs more space, administrators, roles managers or user mana
 
 ## Use media [:octicons-tag-16:{ title="from Release 18.0 (OO-7014)" }](https://track.frentix.com/issue/OO-7014){:target="_blank"} {: #usage}
 
-You use media items from the Media Center wherever you create content, for example with the Content Editor in the course element ["Page"](../../learningresources/Course_Element_Page.md) or in the [Portfolio](../../personal_menu/Portfolio/index.md). Switch on the "Edit mode" there, see [Course element Page in the Content Editor](../Content_Editor/index.md#course_element_page). Click on "Add content" and then on the button "Media Center" at the bottom of the dialog. The dialog "Media Center" lists your own media items and those shared with you. Click on "Select" in the row of the media item you want, and OpenOlat inserts it at the chosen place.
+You use media items from the Media Center wherever you create content, for example with the Content Editor in the course element ["Page"](../../learningresources/Course_Element_Page.md) or in the [Portfolio](../../personal_menu/Portfolio/index.md). Switch on the "Edit mode" there, see [Where is the Content Editor used?](../Content_Editor/index.md#content_editor_use). Click on "Add content" and then on the button "Media Center" at the bottom of the dialog, see [Add content](../Content_Editor/Editor_Add_Content.md#media_center). The dialog "Media Center" lists your own media items and those shared with you. Click on "Select" in the row of the media item you want, and OpenOlat inserts it at the chosen place.
 
 ![Dialog Add content in the course element Page: via the button Media Center at the bottom of the dialog you insert a media item from your Media Center](../assets/media_center_page_v1_en.png){ class="shadow lightbox" title="Course element Page, dialog Add content · 2026.11.27" }
 
@@ -242,7 +242,7 @@ In "My Media Center" and in the dialog "Media Center", the tab "Search form" is 
 
 !!! note "Note"
 
-    In a portfolio binder, an image appears directly on the page. A document such as a PDF or a Word file appears as a file card, without displaying its content. The title on the card is a link to the file: the browser displays it in a new tab or downloads it, depending on the file type. If a document editor is switched on in your OpenOlat, that is an embedded editor that opens files directly in the browser, the card also carries the button "Open", in the edit mode for a Word file "Edit". A PDF then opens in the viewer of OpenOlat, a Word file in the editor in a new window.
+    In a binder in the portfolio and in the course element "Page", an image appears directly on the page. A document such as a PDF or a Word file appears as a file card, without displaying its content. The title on the card is a link to the file: the browser displays it in a new tab or downloads it, depending on the file type. If a document editor is switched on in your OpenOlat, that is an embedded editor that opens files directly in the browser, the card also carries the button "Open", in the edit mode for a Word file "Edit". A PDF then opens in the viewer of OpenOlat, a Word file in the editor in a new window.
 
 
 [To the top of the page ^](#media_center_concept)
@@ -286,6 +286,7 @@ You cannot add media items in the media management, the "Add media file" button 
 [File Hub Concept >](../File_Hub_Concept.md)<br>
 [Content Editor >](../Content_Editor/index.md)<br>
 [Course Element "Page" >](../../learningresources/Course_Element_Page.md)<br>
+[Content Editor: Add content >](../Content_Editor/Editor_Add_Content.md)<br>
 [Module Media Center >](../../../manual_admin/administration/Modules_Media_Center.md)<br>
 [Roles and Rights: Which roles are available? >](../Roles/index.md)<br>
 [Course settings - Tab Share >](../../learningresources/Course_Settings_Share/index.md)<br>

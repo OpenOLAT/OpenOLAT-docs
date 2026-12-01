@@ -59,7 +59,7 @@ You can also forward a single message without this setting: [User tools: E-Mail]
 
 #### Character set used in download {: #charset}
 
-Under "Character set used in download" you set in which character set OpenOlat stores the files that you download via data archiving. This concerns the download of test and questionnaire results as well as course results. By default, the character set UTF-8 is preset. If your tests or questionnaires contain e.g. Arabic characters, UTF-8 must be selected here.
+Under "Character set used in download" you set in which character set OpenOlat archives the course data when you publish deleted course elements or delete a course permanently. OpenOlat stores these archives, for example with test and questionnaire results, in your [personal files](File_Hub.md#personal_files). By default, UTF-8 is preset. UTF-8 contains the characters of all languages, for example Arabic ones as well.
 
 #### Document editor {: #document_editor}
 
@@ -210,14 +210,14 @@ Here you find your saved adjustments, such as hidden table columns, and reset th
 Some AI features of OpenOlat work automatically, without you calling them. In the tab "AI settings" you decide for each of these features whether OpenOlat may use it for your answers and images. You find the tab under:<br>
 `Personal menu > Settings > Tab "AI settings"`
 
-The tab only appears if system administrators have switched on at least one of the two features in the system administration: `Administration > External tools > AI module`. It only shows the rows of the switched-on features. Guests do not see the tab, for them the default of the system administration always applies.
+The tab only appears if system administrators have set up and activated at least one of the two AI features "Essay Grading" or "Image Description Generator" in the system administration: `Administration > External tools > AI module > Tab "AI features"`. It only shows the rows of the activated features. Guests do not see the tab, for them the default of the system administration always applies.
 
 ![AI settings tab with the highlighted rows AI feedback on free-text answers and AI image descriptions, each with the values Default (on), On and Off, so you see which choice applies to you](assets/pers_menu_settings_tab_ai_settings_v1_en.png){ class="shadow lightbox" title="AI settings tab of the personal settings · 2026.10.20" }
 
 The tab shows one row per feature:
 
-* **"AI feedback on free-text answers"**: Your answer to a free-text question (essay question) in a quiz is sent to the AI, and you receive formative feedback. It does not award points. More about this: [AI feedback on free-text answers](../basic_concepts/Content_Editor/Editor_Quiz.md#ai_feedback)
-* **"AI image descriptions"**: For an image that you upload, OpenOlat generates title, description, alternative text and tags with the AI. More about this: [Generate metadata with AI](../basic_concepts/Media_Center_Items.md#metadata_ai)
+* **"AI feedback on free-text answers"** (AI feature "Essay Grading"): Your answer to an essay question in a quiz is sent to the AI, and you receive formative feedback, that is feedback for your learning. It does not award points and is not a grade. More about this: [AI feedback on free-text answers](../basic_concepts/Content_Editor/Editor_Quiz.md#ai_feedback)
+* **"AI image descriptions"** (AI feature "Image Description Generator"): For an image that you upload, OpenOlat generates title, description, alternative text and tags with the AI. More about this: [Generate metadata with AI](../basic_concepts/Media_Center_Items.md#metadata_ai)
 
 In each row you select one of three values and then click "Save":
 
@@ -227,11 +227,11 @@ In each row you select one of three values and then click "Save":
 
 If the AI feedback is set to "Off", you answer free-text questions as usual, only no AI feedback appears. If the AI image descriptions are set to "Off", OpenOlat does not generate metadata in the background when you upload an image. You can still trigger the button "Generate metadata with AI" in the form yourself at any time.
 
-As long as "Default" is selected for the AI feedback, OpenOlat asks you at the start of a quiz with AI feedback whether the AI may correct your answers. More about this: [Consent to the AI correction](../basic_concepts/Content_Editor/Editor_Quiz.md#ai_consent)
+As long as "Default (on)" or "Default (off)" is selected for the AI feedback, OpenOlat asks you at the start of a quiz with AI feedback whether the AI may correct your answers. With "On" or "Off", OpenOlat does not ask. More about this: [Consent to the AI correction](../basic_concepts/Content_Editor/Editor_Quiz.md#ai_consent)
 
-If you selected "Always allow" in this dialog, the row here is set to "On". If you want to be asked again, select "Default" and click "Save". After that the default of the system administration applies again. The option "Personalized interface components" under ["Reset configurations"](#reset) in the tab "System" sets your AI settings back to "Default".
+If you selected "Always allow" in this dialog, the row here is set to "On". With "Allow once" or "Not now", the row stays at "Default", and OpenOlat asks again in every new attempt. If you want to be asked again, select "Default" and click "Save". After that the default of the system administration applies again. The option "Personalized interface components" under ["Reset configurations"](#reset) in the tab "System" sets your AI settings back to "Default".
 
-System administrators set the default for everyone in the AI module: [External tools: AI module](../../manual_admin/administration/External_Tools_AI.md#ai_functions)
+System administrators set the default for everyone in the AI module with the switch "Default for users": [Default for users](../../manual_admin/administration/External_Tools_AI.md#ai_user_default)
 
 [To the top of the page ^](#personal_configuration_settings)
 
@@ -245,6 +245,7 @@ System administrators set the default for everyone in the AI module: [External t
 [Core functions: Overview >](../../manual_admin/administration/Core_functions/index.md)<br>
 [Email Settings >](../../manual_admin/administration/E-Mail_Settings.md)<br>
 [User tools: E-Mail >](E-Mail.md)<br>
+[User tools: File Hub >](File_Hub.md)<br>
 [Landing pages >](../../manual_admin/administration/Landing_pages.md)<br>
 [Navigation >](../basic_concepts/Navigation.md)<br>
 [Working with tables >](../basic_concepts/Table_Concept.md)<br>

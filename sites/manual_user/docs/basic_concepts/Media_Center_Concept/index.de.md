@@ -28,7 +28,7 @@ Medien können...
 Das Media Center ist Ihr persönlicher Bereich. Sie öffnen es über Ihr Profilbild oben rechts im persönlichen Menü:<br>
 `Persönliches Menü > Media Center`
 
-![Markiertes Profilbild oben rechts in der Hauptnavigation öffnet das persönliche Menü](../assets/media_center_concept_access1_v1_de.png){ class=" shadow lightbox" title="Hauptnavigation oben rechts" }
+![Markiertes Profilbild oben rechts in der Hauptnavigation öffnet das persönliche Menü](../assets/media_center_concept_access1_v1_de.png){ class="shadow lightbox" title="Hauptnavigation oben rechts" }
 
 ![Eintrag Media Center unter Persönliche Werkzeuge im geöffneten persönlichen Menü](../assets/media_center_concept_access2_v2_de.png){ class="shadow lightbox" title="Persönliches Menü, Persönliche Werkzeuge · 2026.11.27" }
 
@@ -70,7 +70,7 @@ Im Media Center legen Sie Dateien ab und Inhalte, die Sie in OpenOlat erstellt o
 
 ## Medien dem Media Center hinzufügen [:octicons-tag-16:{ title="ab Release 19.1 (OO-7813)" }](https://track.frentix.com/issue/OO-7813){:target="_blank"} {: #add_media}
 
-![Markiertes Aufklappmenü neben Mediendatei hinzufügen mit Datei, Video per URL, Video- und Audioaufzeichnung, draw.io Diagramm, Text und Zitat](../assets/media_center_concept_add_media_v1_de.png){ class=" shadow lightbox" title="Aufklappmenü Mediendatei hinzufügen in Mein Media Center" }
+![Markiertes Aufklappmenü neben Mediendatei hinzufügen mit Datei, Video per URL, Video- und Audioaufzeichnung, draw.io Diagramm, Text und Zitat](../assets/media_center_concept_add_media_v1_de.png){ class="shadow lightbox" title="Aufklappmenü Mediendatei hinzufügen in Mein Media Center" }
 
 Medien gelangen auf vier Wegen ins Media Center: Sie laden sie direkt hoch, Sie erstellen sie im Media Center, Sie erstellen sie im Content Editor, oder Sie übernehmen Inhalte aus anderen Bereichen von OpenOlat. Wie Sie ein Medium danach für andere freigeben, steht unter [Freigabe für andere](#share).
 
@@ -94,12 +94,12 @@ Die Einträge der beiden folgenden Listen finden Sie in "Mein Media Center" oben
 
 ### Neue Medien ausserhalb des Media Centers im Content Editor erstellen {: #create_in_editor}
 
-Medien für das Media Center legen Sie auch im Kurs oder im Portfolio an, mit dem [Content Editor](../Content_Editor/index.de.md). Im Kurs nutzen Sie dafür zum Beispiel den Kursbaustein ["Seite"](../../learningresources/Course_Element_Page.de.md), im Portfolio einen Eintrag einer Mappe. Der Weg ist an beiden Orten derselbe: Schalten Sie den Bearbeitungsmodus ein und klicken Sie auf "Inhalt hinzufügen". Im Dialog "Inhalt hinzufügen" klicken Sie unten auf den Button "Media Center". Es öffnet sich der Dialog "Media Center" mit der Liste "Medium auswählen". Dort laden Sie über "Mediendatei hinzufügen" neue Medien hoch. Über das Aufklappmenü daneben erstellen Sie neue Medien, mit denselben Möglichkeiten wie direkt im Media Center.
+Medien für das Media Center legen Sie auch im Kurs oder im Portfolio an, mit dem [Content Editor](../Content_Editor/index.de.md). Im Kurs nutzen Sie dafür zum Beispiel den Kursbaustein ["Seite"](../../learningresources/Course_Element_Page.de.md), im Portfolio einen Eintrag einer Mappe. Der Weg ist an beiden Orten derselbe: Schalten Sie den Bearbeitungsmodus ein und klicken Sie auf "Inhalt hinzufügen". Im Dialog "Inhalt hinzufügen" klicken Sie unten auf den Button "Media Center", siehe [Inhalt hinzufügen](../Content_Editor/Editor_Add_Content.de.md#media_center). Es öffnet sich der Dialog "Media Center" mit der Liste "Medium auswählen". Dort laden Sie über "Mediendatei hinzufügen" neue Medien hoch. Über das Aufklappmenü daneben erstellen Sie neue Medien, mit denselben Möglichkeiten wie direkt im Media Center, siehe [Neue Medien direkt im Media Center erstellen](#create_in_media_center).
 
 ![Dialog Media Center im Kursbaustein Seite: Das Aufklappmenü neben Mediendatei hinzufügen erstellt neue Medien, ohne den Kurs zu verlassen](../assets/media_center_create_v2_de.png){ class="shadow lightbox" title="Kursbaustein Seite, Dialog Media Center · 2026.11.26" }
 
 
-### Inhaltselemente sammeln und mit dem Media Center verknüpfen {: #assign_media}
+### Inhalte aus anderen Bereichen ins Media Center übernehmen {: #assign_media}
 
 Eigene Inhalte aus anderen Bereichen von OpenOlat übernehmen Sie mit einem Klick auf das Puzzleteil-Symbol ins Media Center. Das gilt für:
 
@@ -110,7 +110,7 @@ Eigene Inhalte aus anderen Bereichen von OpenOlat übernehmen Sie mit einem Klic
 
 Um zum Beispiel einen Forumsbeitrag zu übernehmen, öffnen Sie Ihren Beitrag im Forum und klicken oben rechts am Beitrag auf das Puzzleteil-Symbol.
 
-![Markiertes Puzzleteil-Symbol oben rechts an einem Forumsbeitrag, mit dem der Beitrag ins Media Center übernommen wird](../assets/media_center_puzzle_v1_de.jpg){ class=" shadow lightbox" title="Forumsbeitrag mit Puzzleteil-Symbol" }
+![Markiertes Puzzleteil-Symbol oben rechts an einem Forumsbeitrag, mit dem der Beitrag ins Media Center übernommen wird](../assets/media_center_puzzle_v1_de.jpg){ class="shadow lightbox" title="Forumsbeitrag mit Puzzleteil-Symbol" }
 
 Es öffnet sich ein Fenster, in dem Sie wie beim Hochladen den Titel und weitere Metadaten eintragen und speichern. Danach steht der Beitrag mit einem Link zum Original in Ihrem Media Center.
 
@@ -118,7 +118,7 @@ Einen Leistungsnachweis übernehmen Sie unter `Persönliches Menü > Leistungsna
 
 !!! info "Wichtig"
 
-    Das Puzzleteil-Symbol erscheint, wenn in Ihrem OpenOlat das Modul ePortfolio eingeschaltet ist, und nur bei Inhalten, die Ihnen gehören: bei Ihren eigenen Leistungsnachweisen und bei Forumsbeiträgen, Blogeinträgen und Wiki-Seiten, deren Ersteller:in Sie sind. Es genügt nicht, den Beitrag bearbeitet zu haben.
+    Das Puzzleteil-Symbol erscheint, wenn Ihre Administration das Modul ePortfolio eingeschaltet hat, und nur bei Inhalten, die Ihnen gehören: bei Ihren eigenen Leistungsnachweisen und bei Forumsbeiträgen, Blogeinträgen und Wiki-Seiten, deren Ersteller:in Sie sind. Es genügt nicht, den Beitrag bearbeitet zu haben.
 
 !!! info "Pflichtangaben"
 
@@ -172,9 +172,9 @@ Jedes Medium im Media Center hat eine Ersteller:in. Wird deren Konto gelöscht, 
 
 ![Entscheidungsbaum von der Kontolöschung bis zu erhalten oder endgültig gelöscht](../assets/delete_user_media_decision_v1_de.svg){ class="shadow lightbox" title="Medien beim Löschen eines Kontos" }
 
-Eingebunden zählt sowohl im Kursbaustein "Seite" als auch in einer ePortfolio-Seite, auch in der einer anderen Person. Eine ePortfolio-Seite ist ein Eintrag in einer Mappe, der Sammlung, in der eine Person im Portfolio ihre Arbeit ordnet. Ist das Medium eingebunden, bleibt es erhalten und ist danach niemandem mehr zugeordnet. Ist es nirgends eingebunden, wird es endgültig gelöscht.
+Eingebunden zählt sowohl im Kursbaustein "Seite" als auch in einem Eintrag im Portfolio, auch im Eintrag einer anderen Person. Ein Eintrag steht meist in einer Mappe, der Sammlung, in der eine Person im Portfolio ihre Arbeit ordnet. Ist das Medium eingebunden, bleibt es erhalten und ist danach niemandem mehr zugeordnet. Ist es nirgends eingebunden, wird es endgültig gelöscht.
 
-Eine Freigabe schützt das Medium nicht. Freigegeben, aber nirgends eingebunden bedeutet: gelöscht. Die eigenen ePortfolio-Mappen der Person werden vorher gelöscht, sofern sie deren einzige Besitzerin ist. Portfoliovorlagen bleiben bestehen, also die Lernressourcen, aus denen Mappen für eine Portfolioaufgabe entstehen. Medien, die nur in diesen gelöschten Mappen eingebunden waren, verlieren dadurch ihre Einbindung und werden ebenfalls gelöscht.
+Eine Freigabe schützt das Medium nicht. Freigegeben, aber nirgends eingebunden bedeutet: gelöscht. Die eigenen Mappen der Person im Portfolio werden vorher gelöscht, sofern sie deren einzige Besitzerin ist. Portfoliovorlagen bleiben bestehen, also die Lernressourcen, aus denen Mappen für eine Portfolioaufgabe entstehen. Medien, die nur in diesen gelöschten Mappen eingebunden waren, verlieren dadurch ihre Einbindung und werden ebenfalls gelöscht.
 
 Medien, die so erhalten bleiben, finden Administrator:innen und Lernressourcenverwalter:innen in der [Medienverwaltung](#media_center_administration) über den Filter "Ohne Ersteller:in", sofern das Medium an einen Kurs ihrer Organisation freigegeben ist. Zu welchen Organisationen ein Kurs gehört, steht in seinen Einstellungen im Tab "Freigabe" unter "Administrative Freigabe", siehe [Kurseinstellungen - Tab Freigabe](../../learningresources/Course_Settings_Share/index.de.md#section_share_admin_access). Ein eingebundenes Medium, das an keinen Kurs freigegeben ist, erscheint dort nicht. Ein Medium löscht nur seine Ersteller:in. Ein so erhaltenes Medium kann deshalb niemand mehr löschen, auch keine Administrator:in.
 
@@ -215,7 +215,7 @@ Braucht eine einzelne Person mehr Platz, setzen Administrator:innen, Rollenverwa
 
 ## Medien verwenden [:octicons-tag-16:{ title="ab Release 18.0 (OO-7014)" }](https://track.frentix.com/issue/OO-7014){:target="_blank"} {: #usage}
 
-Medien aus dem Media Center setzen Sie dort ein, wo Sie Inhalte gestalten, zum Beispiel mit dem Content Editor im Kursbaustein ["Seite"](../../learningresources/Course_Element_Page.de.md) oder im [Portfolio](../../personal_menu/Portfolio/index.de.md). Schalten Sie dort den "Bearbeitungsmodus" ein, siehe [Kursbaustein Seite im Content Editor](../Content_Editor/index.de.md#course_element_page). Klicken Sie auf "Inhalt hinzufügen" und dann unten im Dialog auf den Button "Media Center". Im Dialog "Media Center" stehen Ihre eigenen und die für Sie freigegebenen Medien. Klicken Sie in der Zeile des gewünschten Mediums auf "Auswählen", dann setzt OpenOlat es an der gewählten Stelle ein.
+Medien aus dem Media Center setzen Sie dort ein, wo Sie Inhalte gestalten, zum Beispiel mit dem Content Editor im Kursbaustein ["Seite"](../../learningresources/Course_Element_Page.de.md) oder im [Portfolio](../../personal_menu/Portfolio/index.de.md). Schalten Sie dort den "Bearbeitungsmodus" ein, siehe [Wo kommt der Content Editor zum Einsatz?](../Content_Editor/index.de.md#content_editor_use). Klicken Sie auf "Inhalt hinzufügen" und dann unten im Dialog auf den Button "Media Center", siehe [Inhalt hinzufügen](../Content_Editor/Editor_Add_Content.de.md#media_center). Im Dialog "Media Center" stehen Ihre eigenen und die für Sie freigegebenen Medien. Klicken Sie in der Zeile des gewünschten Mediums auf "Auswählen", dann setzt OpenOlat es an der gewählten Stelle ein.
 
 ![Dialog Inhalt hinzufügen im Kursbaustein Seite: Über den Button Media Center unten im Dialog setzen Sie ein Medium aus Ihrem Media Center ein](../assets/media_center_page_v2_de.png){ class="shadow lightbox" title="Kursbaustein Seite, Dialog Inhalt hinzufügen · 2026.11.26" }
 
@@ -242,7 +242,7 @@ In "Mein Media Center" und im Dialog "Media Center" steht ganz rechts der Tab "S
 
 !!! note "Hinweis"
 
-    In einer Portfolio-Mappe erscheint ein Bild direkt auf der Seite. Ein Dokument wie ein PDF oder eine Word-Datei erscheint als Dateikarte, ohne seinen Inhalt anzuzeigen. Der Titel auf der Karte ist ein Link auf die Datei: Der Browser zeigt sie in einem neuen Tab an oder lädt sie herunter, je nach Dateityp. Ist in Ihrem OpenOlat ein Dokumenteneditor eingeschaltet, also ein eingebundener Editor, der Dateien direkt im Browser öffnet, trägt die Karte zudem den Button "Öffnen", im Bearbeitungsmodus bei einer Word-Datei "Bearbeiten". Ein PDF öffnet sich damit im Betrachter von OpenOlat, eine Word-Datei im Editor in einem neuen Fenster.
+    In einer Mappe im Portfolio und im Kursbaustein "Seite" erscheint ein Bild direkt auf der Seite. Ein Dokument wie ein PDF oder eine Word-Datei erscheint als Dateikarte, ohne seinen Inhalt anzuzeigen. Der Titel auf der Karte ist ein Link auf die Datei: Der Browser zeigt sie in einem neuen Tab an oder lädt sie herunter, je nach Dateityp. Ist in Ihrem OpenOlat ein Dokumenteneditor eingeschaltet, also ein eingebundener Editor, der Dateien direkt im Browser öffnet, trägt die Karte zudem den Button "Öffnen", im Bearbeitungsmodus bei einer Word-Datei "Bearbeiten". Ein PDF öffnet sich damit im Betrachter von OpenOlat, eine Word-Datei im Editor in einem neuen Fenster.
 
 
 [Zum Seitenanfang ^](#media_center_concept)
@@ -286,6 +286,7 @@ Medien hinzufügen können Sie in der Medienverwaltung nicht, der Button "Medien
 [Konzept des File Hub >](../File_Hub_Concept.de.md)<br>
 [Content Editor >](../Content_Editor/index.de.md)<br>
 [Kursbaustein "Seite" >](../../learningresources/Course_Element_Page.de.md)<br>
+[Content Editor: Inhalt hinzufügen >](../Content_Editor/Editor_Add_Content.de.md)<br>
 [Modul Media Center >](../../../manual_admin/administration/Modules_Media_Center.de.md)<br>
 [Rollen und Rechte: Welche Rollen gibt es? >](../Roles/index.de.md)<br>
 [Kurseinstellungen - Tab Freigabe >](../../learningresources/Course_Settings_Share/index.de.md)<br>

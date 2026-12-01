@@ -9,7 +9,7 @@ Verfügbar seit | Release 18
 Funktionsgruppe | Wissensvermittlung
 Verwendungszweck | Darstellung verschiedener Inhalte in einem blockbasierten Layout
 Bewertbar | nein
-Spezialität / Hinweis | Den blockbasierten Content Editor gibt es neben dem Kursbaustein Seite auch in der Lernressource Formular und in Portfolio-Einträgen.
+Spezialität / Hinweis | Den blockbasierten Content Editor gibt es neben dem Kursbaustein Seite auch in der Lernressource Formular und in den Einträgen einer Mappe im Portfolio 2.0.
 
 ## Beispiel
 
@@ -39,7 +39,7 @@ Den Inhalt der Seite bauen Sie im Content Editor auf. Sie öffnen ihn im Kursedi
 
 Im Content Editor legen Sie zuerst ein Layout an: Klicken Sie auf "Neues Layout einfügen" und wählen Sie eine der neun Layout-Vorlagen. Ein Layout teilt die Seite in Felder, zum Beispiel in drei Spalten. Weitere Layouts fügen Sie auf dieselbe Weise darunter ein.
 
-![Neues Layout einfügen öffnet die Auswahl mit neun Layout-Varianten, daneben die Schaltfläche Importieren](assets/course_element_page_tab_layout1_v2_de.png){ class="shadow lightbox" title="Content Editor des Kursbausteins Seite · 2026.11.10" }
+![Neues Layout einfügen öffnet die Auswahl mit neun Layout-Varianten, daneben der Button Importieren](assets/course_element_page_tab_layout1_v2_de.png){ class="shadow lightbox" title="Content Editor des Kursbausteins Seite · 2026.11.10" }
 
 Die Seite füllen Sie auf zwei Wegen: Sie fügen Inhaltselemente einzeln hinzu, oder Sie importieren bestehende Inhalte im Markdown- oder Word-Format in einem Schritt.
 
@@ -47,7 +47,7 @@ Die Seite füllen Sie auf zwei Wegen: Sie fügen Inhaltselemente einzeln hinzu, 
 
 Jedes Feld eines Layouts nimmt ein oder mehrere Inhaltselemente auf, zum Beispiel einen Titel, einen Text und ein Bild. Der Link "Inhalt hinzufügen" im Feld öffnet den gleichnamigen Dialog. Er ordnet die Inhaltselemente unter vier Überschriften: "Text", "Medien", "Wissen" sowie "Andere & Design" [:octicons-tag-16:{ title="ab Release 19.0.0 (OO-7830)" }](https://track.frentix.com/issue/OO-7830){:target="_blank"}.
 
-![Dialog Inhalt hinzufügen mit den Inhaltselementen unter den Überschriften Text, Medien, Wissen sowie Andere & Design und den Schaltflächen Media Center und Importieren](assets/course_element_page_add_content_v1_de.png){ class="shadow lightbox" title="Dialog Inhalt hinzufügen im Kursbaustein Seite · 2026.11.10" }
+![Dialog Inhalt hinzufügen mit den Inhaltselementen unter den Überschriften Text, Medien, Wissen sowie Andere & Design und den Buttons Media Center und Importieren](assets/course_element_page_add_content_v1_de.png){ class="shadow lightbox" title="Dialog Inhalt hinzufügen im Kursbaustein Seite · 2026.11.10" }
 
 Im Kursbaustein Seite stehen folgende Inhaltselemente zur Wahl, geordnet wie im Dialog.
 
@@ -57,9 +57,8 @@ Unter "Text":
 * **Text:** Fliesstext, den Sie mit einem kleinen HTML-Editor gestalten.
 * **Tabelle:** Inhalte in Zeilen und Spalten. Die Anzahl Zeilen und Spalten legen Sie im Inspektor fest, dem Einstellungsbereich rechts neben der Seite, den das Zahnrad am markierten Inhaltselement öffnet.
 * **Mathematische Formel:** Eine Formel, die Sie in einem [grafischen Formeleditor](../basic_concepts/Math_formula.de.md#insert_formula) zusammensetzen, ohne LaTeX beherrschen zu müssen.
-* **Code-Beispiel:** Programmcode, den die Seite anzeigt, ohne ihn auszuführen.
-Im Inspektor wählen Sie unter "Sprache des Codes" eine von 28 Programmiersprachen oder "Automatisch" und "Klartext" [:octicons-tag-16:{ title="ab Release 18.2.0 (OO-7140)" }](https://track.frentix.com/issue/OO-7140){:target="_blank"}.
-![Code-Beispiel mit Zeilennummern, im Inspektor die Auswahl Sprache des Codes mit Python](assets/course_element_page_code_v2_de.png){ class="shadow lightbox" title="Content Editor des Kursbausteins Seite · 2026.11.10" }
+* **Code-Beispiel:** Programmcode, den die Seite anzeigt, ohne ihn auszuführen. Im Inspektor wählen Sie unter "Sprache des Codes" eine von 28 Programmiersprachen oder "Automatisch" und "Klartext" [:octicons-tag-16:{ title="ab Release 18.2.0 (OO-7140)" }](https://track.frentix.com/issue/OO-7140){:target="_blank"}.<br>
+  ![Code-Beispiel mit Zeilennummern, im Inspektor die Auswahl Sprache des Codes mit Python](assets/course_element_page_code_v2_de.png){ class="shadow lightbox" title="Content Editor des Kursbausteins Seite · 2026.11.10" }
 * **Zitat:** Ein Zitat mit Quellenangabe. Im Media Center abgelegt, lässt es sich als eigenständiges Inhaltselement wiederverwenden.
 
 Unter "Medien":
@@ -74,7 +73,7 @@ Unter "Medien":
 
 Unter "Wissen":
 
-* **Quiz:** Bindet Quizfragen in die Seite ein, neu erstellt oder aus dem [Fragenpool](../area_modules/Question_Bank/index.de.md) importiert [:octicons-tag-16:{ title="ab Release 19.0.0 (OO-7145)" }](https://track.frentix.com/issue/OO-7145){:target="_blank"}. Hat die Administration die KI-Funktion eingerichtet, erhalten Lernende bei Freitextfragen hier ein [KI-Feedback zu ihrer Antwort](../basic_concepts/Content_Editor/Editor_Quiz.de.md#ai_feedback) [:octicons-tag-16:{ title="ab Release 21.0 (OO-9497)" }](https://track.frentix.com/issue/OO-9497){:target="_blank"}
+* **Quiz:** Bindet Quizfragen in die Seite ein, neu erstellt oder aus dem [Fragenpool](../area_modules/Question_Bank/index.de.md) importiert [:octicons-tag-16:{ title="ab Release 19.0.0 (OO-7145)" }](https://track.frentix.com/issue/OO-7145){:target="_blank"}. Hat die Administration die KI-Funktion "Essay Bewertung" eingerichtet, erhalten Lernende bei Freitextfragen hier ein [KI-Feedback zu ihrer Antwort](../basic_concepts/Content_Editor/Editor_Quiz.de.md#ai_feedback) [:octicons-tag-16:{ title="ab Release 21.0 (OO-9497)" }](https://track.frentix.com/issue/OO-9497){:target="_blank"}
 
 Unter "Andere & Design":
 
@@ -82,11 +81,11 @@ Unter "Andere & Design":
 * **Inhaltsverzeichnis:** Listet die Titel der Seite als anklickbare Sprungmarken auf [:octicons-tag-16:{ title="ab Release 21.0 (OO-9411)" }](https://track.frentix.com/issue/OO-9411){:target="_blank"}
 * **HTML-Textcode:** Text, den Sie mit dem grösseren HTML-Editor gestalten, mit mehr Optionen als im Inhaltselement "Text".
 
-Unten im Dialog stehen zwei Schaltflächen. "Media Center" übernimmt ein Element aus Ihrem Media Center auf die Seite; dort können Sie auch neue Elemente für das Media Center anlegen. "Importieren" übernimmt bestehende Inhalte, wie im nächsten Abschnitt beschrieben.
+Unten im Dialog stehen zwei Buttons. "Media Center" übernimmt ein Element aus Ihrem Media Center auf die Seite; dort können Sie auch neue Elemente für das Media Center anlegen. "Importieren" übernimmt bestehende Inhalte an dieser Stelle, wie im nächsten Abschnitt beschrieben. Denselben Button gibt es auch am unteren Rand des Content Editors; dort landen die Inhalte am Seitenende.
 
 ### Bestehende Inhalte aus Markdown oder Word importieren [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9290)" }](https://track.frentix.com/issue/OO-9290){:target="_blank"} {: #markdown_import}
 
-Liegen Inhalte schon im Markdown-Format oder als Word-Dokument (.docx) vor, importieren Sie sie direkt, statt die Seite Element für Element aufzubauen [:octicons-tag-16:{ title="Word-Import ab Release 21.0 (OO-9415)" }](https://track.frentix.com/issue/OO-9415){:target="_blank"}: als Datei-Upload oder als eingefügter Text, z.B. aus der Zwischenablage. OpenOlat wandelt die Inhalte automatisch in die passenden Inhaltselemente um (Titel, Text, Tabelle, Code-Beispiel, Bild usw.) und legt referenzierte Bilder im Media Center ab.
+Liegen Inhalte schon im Markdown-Format oder als Word-Dokument (.docx) vor, importieren Sie sie direkt, statt die Seite Element für Element aufzubauen: als Datei-Upload oder als eingefügter Text, z.B. aus der Zwischenablage [:octicons-tag-16:{ title="Word-Import ab Release 21.0 (OO-9415)" }](https://track.frentix.com/issue/OO-9415){:target="_blank"}. OpenOlat wandelt die Inhalte automatisch in die passenden Inhaltselemente um (Titel, Text, Tabelle, Code-Beispiel, Bild usw.) und legt referenzierte Bilder im Media Center ab.
 
 Damit lassen sich Inhalte aus externen Werkzeugen, einfachen Textdateien oder KI-Anwendungen ohne manuelles Nachformatieren als Seite im Kurs übernehmen.
 
@@ -95,7 +94,7 @@ Damit lassen sich Inhalte aus externen Werkzeugen, einfachen Textdateien oder KI
 
 ## Seite editieren (Bearbeitungsmodus)
 
-Eine bestehende Seite ändern Sie auch ohne Kurseditor, direkt im Kurs: Öffnen Sie den Kursbaustein und schalten Sie über der Seite den "Bearbeitungsmodus" ein. Den Schalter sehen Kursbesitzer:innen, dazu Betreuer:innen, wenn im Tab "Seiteninhalt" unter "Berechtigungen" bei "Seite editieren" das Häkchen "Betreuer:innen" gesetzt ist. Mit "Erweiterte Konfiguration anzeigen" vergeben Sie dieses Recht auch an einzelne Rollen, Gruppen oder Benutzer:innen. Danach arbeiten Sie im selben Content Editor wie im Kurseditor.
+Eine bestehende Seite ändern Sie auch ohne Kurseditor, direkt im Kurs: Öffnen Sie den Kursbaustein und schalten Sie über der Seite den "Bearbeitungsmodus" ein. Den Schalter sehen Kursbesitzer:innen, dazu Betreuer:innen, wenn im Kurseditor im Tab "Seiteninhalt" unter "Berechtigungen" bei "Seite editieren" das Häkchen "Betreuer:innen" gesetzt ist. Mit "Erweiterte Konfiguration anzeigen" vergeben Sie dieses Recht auch an einzelne Rollen, Gruppen oder Benutzer:innen. Danach arbeiten Sie im selben Content Editor wie im Kurseditor. Bearbeiten lässt sich die Seite, solange der Kurs nicht den Status "Beendet" hat.
 
 ### Layout editieren
 
@@ -150,11 +149,6 @@ Beide Kursbausteine bringen eigene Inhalte als Seite in den Kurs. Die Tabelle ze
 !!! tip "Tipp"
 
     Wollen Sie nur Office-Dokumente einbinden, eignen sich auch die Kursbausteine ["Dokument"](Course_Element_Document.de.md) oder ["Ordner"](Course_Element_Folder.de.md).
-
-
-!!! info "Wichtig"
-
-    Kursbesitzer:innen bearbeiten die Seite immer. Betreuer:innen bearbeiten sie, wenn im Tab "Seiteninhalt" unter "Berechtigungen" bei "Seite editieren" das Häkchen "Betreuer:innen" gesetzt ist.
 
 ## Weiterführende Informationen {: #further_information}
 

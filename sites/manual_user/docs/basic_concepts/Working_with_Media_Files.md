@@ -1,48 +1,59 @@
 # Working with media files {: #media_files}
 
-Media files used in OpenOlat are usually uploaded and integrated directly at the place of use. You will find the media in 3 different locations.
+You usually upload images, videos, documents and other media files in OpenOlat where you use them. Where a file is stored afterwards decides whether you can reuse it elsewhere and how you replace it later. OpenOlat stores media files in three places: in folders, in the Media Center and in the learning resource itself.
 
 
-## Folder
+## Folder {: #folders}
 
-There are folders in various places in OpenOlat in which media files are also stored. In these folders, the files can be exchanged as a whole. (This is possible because the files are not provided with additional metadata.)
+In courses and groups, you store files in folders, for example in the storage folder of a course or in the group folder. You exchange a file in a folder as a whole: if you upload a file with the same name again, OpenOlat offers to replace the existing file or to keep both files. If your administration has switched on versioning, the choice is called "Overwrite", and the previous file is kept as an older version, see [Files and Folders](../../../manual_admin/administration/Files_and_Folders.md#files_and_folders_configuration_versions).
 
 **Examples:**
 
-* [Storage folder of a course >](../basic_concepts/Folder_Concept.md#storage_folder)
-* [Group folder >](../basic_concepts/Folder_Concept.md#group_folder)
+* [Storage folder of a course >](Folder_Concept.md#storage_folder)
+* [Group folder >](Folder_Concept.md#group_folder)
 
 
 
-## Learning content in the Content Editor
+## Media Center {: #media_center}
 
-Media files that are integrated with the [Content Editor](../basic_concepts/Content_Editor/index.md) are stored in the [Media Center](Media_Center_Concept/index.md).
+If you insert an image, a video, a document or another media file with the [Content Editor](Content_Editor/index.md) in the course element "Page" or in Portfolio 2.0, OpenOlat stores the file in your [Media Center](Media_Center_Concept/index.md). How you insert media into a page is described on the page [Add content](Content_Editor/Editor_Add_Content.md). OpenOlat also stores the images from an imported Markdown or Word file in the Media Center, see [Import](Content_Editor/Editor_Import.md#import_images).
 
 **Advantages:**
 
-* The media can be used in other course elements that also obtain their media from the [Media Center](Media_Center_Concept/index.md).
-* Rights management is available for sharing media with other authors.
-* The media files can be provided with metadata for better management.
+* You use the same media item in several places, including other courses and the portfolio.
+* You share media with other persons, groups, courses or organisations.
+* You give media tags and find them again with filters.
+* With "Create new version" you save an intermediate state of a media item and later switch back to an older version.
 
 
-## Fixed assigned media
+## Learning resource {: #learning_resource}
 
-For learning resources in the author area that contain media files, these media are permanently assigned to the respective learning resource.
+Learning resources such as blog, wiki, test or form store their media files in the learning resource itself. The files therefore belong permanently to this learning resource.
 
 **Examples:**
 
 * [Blog >](../learningresources/Blog/index.md)
 * [Wiki >](../learningresources/Wiki.md)
 * [Test >](../learningresources/Test/index.md)
+* [Form >](../learningresources/Form/index.md)
 
 
 ## Further information {: #further_information}
 
-[Folder concept >](../basic_concepts/Folder_Concept.md)<br>
-[Content Editor >](../basic_concepts/Content_Editor/index.md)<br>
+**Mentioned on this page**<br>
+[Files and Folders >](../../../manual_admin/administration/Files_and_Folders.md)<br>
+[Folder concept >](Folder_Concept.md)<br>
+[Content Editor >](Content_Editor/index.md)<br>
 [Media Center Concept >](Media_Center_Concept/index.md)<br>
+[Content Editor: Add content >](Content_Editor/Editor_Add_Content.md)<br>
+[Content Editor: Import >](Content_Editor/Editor_Import.md)<br>
 [Blog: Overview >](../learningresources/Blog/index.md)<br>
 [Wiki >](../learningresources/Wiki.md)<br>
-[Creating Tests >](../learningresources/Test/index.md)
+[Creating Tests >](../learningresources/Test/index.md)<br>
+[Forms - Overview >](../learningresources/Form/index.md)
+
+**Further reading**<br>
+[User tools: Media Center >](../personal_menu/Media_Center.md)<br>
+[Information and settings for items in the Media Center >](Media_Center_Items.md)
 
 [To the top of the page ^](#media_files)

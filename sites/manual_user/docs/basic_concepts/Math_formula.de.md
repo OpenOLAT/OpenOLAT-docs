@@ -33,19 +33,19 @@ Mathematische Formeln fügen Sie per HTML-Editor zum Beispiel in folgenden Kursb
 
 ## Einfügen einer Formel per Content Editor [:octicons-tag-16:{ title="ab Release 16.2 (OO-6070)" }](https://track.frentix.com/issue/OO-6070) {: #insert_formula}
 
-Im Kursbaustein "Seite" und in einem Portfolio-Eintrag steht die Formel als eigenes Inhaltselement zwischen Texten und Bildern. Sie geben sie direkt im Inhaltselement ein, eine eingeblendete Tastatur mit Zahlen, Operatoren und Funktionen hilft bei Zeichen, die auf der normalen Tastatur fehlen.
+Im Kursbaustein "Seite" und in einem Portfolio-Eintrag bauen Sie den Inhalt mit dem [Content Editor](Content_Editor/index.de.md) aus einzelnen Inhaltselementen auf, etwa Texten und Bildern. Die Formel ist ein eigenes Inhaltselement. Sie geben sie direkt im Inhaltselement ein, eine eingeblendete Tastatur mit Zahlen, Operatoren und Funktionen hilft bei Zeichen, die auf der normalen Tastatur fehlen.
 
-Die Schritte zeigen den Weg im [Portfolio 2.0](../personal_menu/Portfolio/index.de.md), Ihrem persönlichen Bereich für Mappen und Einträge. Im [Kursbaustein "Seite"](../learningresources/Course_Element_Page.de.md#add_elements) fügen Sie die Formel ebenso über "Inhalt hinzufügen" ein, nachdem Sie die Seite im Kurseditor oder im Bearbeitungsmodus geöffnet haben.
+Die Schritte zeigen den Weg im [Portfolio 2.0](../personal_menu/Portfolio/index.de.md), wo Sie Ihre Mappen und Einträge verwalten. Im [Kursbaustein "Seite"](../learningresources/Course_Element_Page.de.md#add_elements) fügen Sie die Formel ebenso über "Inhalt hinzufügen" ein, nachdem Sie die Seite im Kurseditor oder im Bearbeitungsmodus geöffnet haben.
 
 1. Öffnen Sie unter `Persönliches Menü > Portfolio 2.0` einen Eintrag oder erstellen Sie einen neuen. Schalten Sie den "Bearbeitungsmodus" ein.
 
-2. Klicken Sie auf "Neues Layout einfügen" und wählen Sie ein Layout. Ein Layout teilt den Eintrag in Felder, zum Beispiel in zwei Spalten. Hat der Eintrag schon ein Layout, überspringen Sie diesen Schritt.
+2. Klicken Sie auf "Neues Layout einfügen" und wählen Sie ein Layout. Ein Layout teilt den Eintrag in Spalten und Zeilen, zum Beispiel in zwei Spalten, siehe [Layout](Content_Editor/Editor_Layout.de.md). Hat der Eintrag schon ein Layout, überspringen Sie diesen Schritt.
 
 3. Klicken Sie im Layout auf "Inhalt hinzufügen".
 
     ![Dialog Inhalt hinzufügen mit den Überschriften Text, Medien sowie Andere & Design, der Eintrag Mathematische Formel ist gerahmt: Hier fügen Sie ein Inhaltselement Mathematische Formel ein](assets/math_formula_add_content_v1_de.png){ class="shadow lightbox" title="Dialog Inhalt hinzufügen im Portfolio-Eintrag · 2026.11.10" }
 
-4. Wählen Sie "Mathematische Formel". Die Gruppe "Wissen" mit dem Quiz bietet der Dialog nur im Kursbaustein "Seite".
+4. Wählen Sie "Mathematische Formel". Die Gruppe "Wissen" mit dem Quiz bietet der Dialog nur im Kursbaustein "Seite". Alle Inhaltstypen des Dialogs beschreibt die Seite [Inhalt hinzufügen](Content_Editor/Editor_Add_Content.de.md).
 
 5. Der grafische Formeleditor öffnet sich im neuen Inhaltselement. Erstellen Sie Ihre Formel. OpenOlat speichert sie automatisch.
 
@@ -53,11 +53,18 @@ Die Schritte zeigen den Weg im [Portfolio 2.0](../personal_menu/Portfolio/index.
 
 ## Weiterführende Informationen {: #further_information}
 
+**Auf dieser Seite erwähnt**<br>
 [Content Editor >](Content_Editor/index.de.md)<br>
 [CortexJS keybindings >](https://cortexjs.io/mathlive/reference/keybindings/)<br>
+[Aufgabe bearbeiten (Teilnehmende) >](../learningresources/Course_Element_Task/Task_Participants.de.md)<br>
+[Fragetyp Freitext >](../learningresources/Test_question_types/Essay.de.md)<br>
 [Persönliche Werkzeuge: Portfolio 2.0 >](../personal_menu/Portfolio/index.de.md)<br>
 [Kursbaustein "Seite" >](../learningresources/Course_Element_Page.de.md)<br>
-[Content Editor: Inhalt hinzufügen >](Content_Editor/Editor_Add_Content.de.md)<br>
-[Kursbaustein "HTML-Seite" >](../learningresources/Course_Element_HTML_Page.de.md)
+[Content Editor: Layout >](Content_Editor/Editor_Layout.de.md)<br>
+[Content Editor: Inhalt hinzufügen >](Content_Editor/Editor_Add_Content.de.md)
+
+**Weiterführend**<br>
+[Kursbaustein "HTML-Seite" >](../learningresources/Course_Element_HTML_Page.de.md)<br>
+[Tests erstellen >](../learningresources/Test/index.de.md)
 
 [Zum Seitenanfang ^](#formula)

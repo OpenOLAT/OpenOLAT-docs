@@ -1,21 +1,21 @@
 # Quiz and AI feedback {: #quiz_ai_feedback}
 
-With the element "Quiz" you ask learners questions about the content in the [course element "Page"](../../learningresources/Course_Element_Page.md), which OpenOlat evaluates immediately. You insert the quiz like any other content via ["Add content"](Editor_Add_Content.md), in the group "Knowledge". For a free-text question, the AI can additionally give learners feedback on their answer. This requires three things: the administration has set up the AI feature, the question has a grading kit, that is a model answer and the criteria by which the AI assesses the answer, and the learners consent to the AI correction. This page describes the quiz element, the AI feedback and the consent to the AI correction.
+With the element "Quiz" you ask learners questions about the content in the [course element "Page"](../../learningresources/Course_Element_Page.md), which OpenOlat evaluates immediately. You insert the quiz like any other content via ["Add content"](Editor_Add_Content.md), in the group "Knowledge". For a free-text question, the AI can additionally give learners feedback on their answer. This requires three things: the administration has set up the AI feature "Essay Grading", the question has a grading kit, that is a model answer and the criteria by which the AI assesses the answer (for questions the AI generates, it fills the kit in), and the learners consent to the AI correction. This page describes the quiz element, the AI feedback and the consent to the AI correction.
 
 
 ## Quiz [:octicons-tag-16:{ title="from Release 19.0.0 (OO-7145)" }](https://track.frentix.com/issue/OO-7145){:target="_blank"} {: #quiz}
 
-With the element "Quiz" you embed quiz questions that OpenOlat grades automatically into a page. You can create new questions or add existing ones from the question bank. You can also add feedback to each question, including images and videos.
+With the element "Quiz" you embed quiz questions that OpenOlat grades automatically into a page. Via the button "Add" you create a new question and choose its type: "Single choice", "Multiple choice", "Gap FIB text", "Gap FIB numerical", "Gap with dropdown" and, if the AI feature "Essay Grading" is configured, "Essay". You take existing questions from the question bank, as described below. You can also add feedback to each question, including images and videos.
 
 The quiz questions encourage engagement with the content and do not award points. For graded questions, use the course elements ["Test"](../../learningresources/Course_Element_Test/index.md) or ["Self-test"](../../learningresources/Course_Element_Self_Test.md).
 
 At the same time, the quiz element is the only place where learners receive [AI feedback on free-text answers](#ai_feedback).
 
-![A quiz as a start card, with a correctly graded question and with a wrong answer plus solution.](../assets/content_editor_content_quiz_v2_de.png){ class="shadow lightbox" title="Quiz on a page" }
+![Three quizzes on a page: a start card with Start quiz, a question marked Correct and a question marked Wrong with Show solution, so you see what learners see at each step](../assets/content_editor_content_quiz_v3_en.png){ class="shadow lightbox" title="Quiz elements on a page in the course element Page · 2026.12.01" }
 
-Via the three-dot menu of the quiz element you exchange questions with the [question bank](../../area_modules/Question_Bank/index.md). "Import questions from pool" adds existing questions to the quiz, "Export all questions to pool" writes all questions of the quiz to the question bank. This lets you reuse questions created directly on the page in other courses and tests.
+Via the menu "More actions" (3-dot icon) next to the button "Add" you exchange questions with the [question bank](../../area_modules/Question_Bank/index.md). "Import questions from pool" adds existing questions to the quiz, "Export all questions to pool" writes all questions of the quiz to the question bank. This lets you reuse questions created directly on the page in other courses and tests.
 
-![Open 3-dot menu with Import questions from pool and Export all questions to pool.](../assets/content_editor_content_quiz_pool_v1_en.png){ class="shadow lightbox" title="3-dot menu of a quiz" }
+![Open menu More actions with Import questions from pool and Export all questions to pool.](../assets/content_editor_content_quiz_pool_v1_en.png){ class="shadow lightbox" title="Menu More actions of a quiz" }
 
 [To the top of the page ^](#quiz_ai_feedback)
 
@@ -45,7 +45,7 @@ The permitted number of words for the AI feedback is set by the system administr
 
 Before the AI corrects free-text answers of learners, OpenOlat asks them for permission. After a click on "Start quiz", the dialog "AI correction" appears above the first question, provided the quiz contains at least one free-text question with a grading kit and the person has not stored a choice in the tab "AI settings" of their personal settings. The dialog says that the quiz corrects free-text answers with AI and that the AI feedback is a suggestion, not a grade. It also names the default of the institution.
 
-![AI correction dialogue with the note on the default of the institution and the highlighted buttons Allow once, Always allow and Not now](../assets/content_editor_ai_consent_dialog_v1_en.png){ class="shadow lightbox" title="AI correction dialogue at the start of a quiz · 2026.10.20" }
+![AI correction dialog with the note on the default of the institution and the highlighted buttons Allow once, Always allow and Not now](../assets/content_editor_ai_consent_dialog_v1_en.png){ class="shadow lightbox" title="AI correction dialog at the start of a quiz · 2026.10.20" }
 
 * **"Allow once"**: The AI corrects the answers in this attempt. OpenOlat stores nothing.
 * **"Always allow"**: The AI corrects the answers, and OpenOlat stores the choice "On" in the tab "AI settings". The dialog does not appear any more after that.

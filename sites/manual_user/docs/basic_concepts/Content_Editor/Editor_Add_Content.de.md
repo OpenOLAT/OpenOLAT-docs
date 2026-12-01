@@ -1,10 +1,12 @@
 # Inhalt hinzufügen {: #content_types}
 
-Im Bearbeitungsmodus steht in jedem Bereich eines Layouts der Link "Inhalt hinzufügen". Er öffnet den gleichnamigen Dialog, mit dem Sie Texte, Bilder, Videos, Dokumente und weitere Inhalte einfügen. Diese Seite beschreibt die Inhaltstypen nach den Gruppen des Dialogs, "Text", "Medien", "Wissen" sowie "Andere & Design", und den Button "Media Center". Wo Sie den Content Editor öffnen und wer ihn nutzt, beschreibt die Seite [Content Editor](index.de.md).
+Eine Seite bauen Sie Stück für Stück auf: Texte, Bilder, Videos, Dokumente und weitere Inhalte fügen Sie einzeln mit dem Dialog "Inhalt hinzufügen" ein. Den Link "Inhalt hinzufügen" finden Sie im Bearbeitungsmodus in jedem Bereich eines Layouts. Einen ganzen Text aus einer Markdown- oder Word-Datei übernehmen Sie stattdessen mit [Importieren](Editor_Import.de.md). Diese Seite beschreibt die Inhaltstypen nach den Gruppen des Dialogs, "Text", "Medien", "Wissen" sowie "Andere & Design", und den Button "Media Center".
+
+Wer den Content Editor nutzt, hängt vom Ort ab: im Kursbaustein "Seite" die Besitzer:innen des Kurses und berechtigte Betreuer:innen, in der Lernressource "Formular" deren Besitzer:innen, im Portfolio 2.0 die Besitzer:innen der Mappe. Wo Sie ihn öffnen, beschreibt die Seite [Content Editor](index.de.md#content_editor_use).
 
 Die Eigenschaften eines Inhalts stellen Sie im Inspektor ein, dem Fenster, das sich beim Anklicken des Inhalts öffnet. Wie Sie Inhalte im Layout anordnen und was der Inspektor für alle Inhalte bietet, beschreibt die Seite [Layout](Editor_Layout.de.md#inspector).
 
-Welche Elemente zur Verfügung stehen, hängt davon ab, wo Sie den Content Editor nutzen.
+Welche Elemente zur Verfügung stehen, hängt davon ab, wo Sie den Content Editor nutzen. Das Bild zeigt den Dialog im Kursbaustein "Seite". Im Portfolio 2.0 fehlt die Gruppe "Wissen" mit dem Quiz, im Formulareditor bietet der Dialog eigene Gruppen ([Lernressource Formular](index.de.md#form)).
 
 ![Der Dialog Inhalt hinzufügen mit den Inhaltstypen nach Gruppen, unten Media Center und Importieren.](../assets/content_editor_content_types_v1_de.png){ class="shadow lightbox" title="Dialog Inhalt hinzufügen" }
 
@@ -25,7 +27,7 @@ Mit dem Element "Text" fügen Sie formatierten Fliesstext ein. Die Formatierungs
 
 ## Tabelle [:octicons-tag-16:{ title="ab Release 13.0 (OO-3619)" }](https://track.frentix.com/issue/OO-3619){:target="_blank"} {: #table}
 
-Mit dem Element "Tabelle" stellen Sie Inhalte in Zeilen und Spalten dar. Im Inspektor legen Sie unter "Zeile" und "Spalte" die Anzahl Zeilen und Spalten fest und bestimmen, ob die Tabelle eine "Kopfzeile" oder eine "Kopfspalte" hat. Unter "Zeilenstil" wählen Sie die Darstellung der Zeilen. Über und unter der Tabelle können Sie eine Tabellenüberschrift und eine Tabellenunterschrift eintragen.
+Mit dem Element "Tabelle" stellen Sie Inhalte in Zeilen und Spalten dar. Im Inspektor legen Sie unter "Zeile" und "Spalte" die Anzahl Zeilen und Spalten fest und bestimmen unter "Tabellenraster", ob die Tabelle eine "Kopfzeile" oder eine "Kopfspalte" hat. Unter "Zeilenstil" wählen Sie "Gestreift" oder "Umrandet", unter "Farbe" die Farbe der Tabelle. Über und unter der Tabelle können Sie eine Tabellenüberschrift und eine Tabellenunterschrift eintragen. Die Tabelle steht auch im Formulareditor zur Verfügung.
 
 ![Felder für Zeile und Spalte, Kopfzeile und Kopfspalte sowie der Zeilenstil.](../assets/content_editor_content_table_v1_de.png){ class="shadow lightbox" title="Inspektor eines Tabellen-Blocks" }
 
@@ -36,21 +38,21 @@ Für mathematische Formeln steht ein spezieller kleiner Editor zur Verfügung.
 
 ![Eingabefeld im Inhaltsblock mit der Formeltastatur und ihren Registern.](../assets/content_editor_content_math_v1_de.png){ class="shadow lightbox" title="Formeleditor" }
 
-Dieses Textelement existiert nicht im Formulareditor. 
+Dieses Element existiert nicht im Formulareditor.
 
 ## Code-Beispiel [:octicons-tag-16:{ title="ab Release 18.2.0 (OO-7140)" }](https://track.frentix.com/issue/OO-7140){:target="_blank"} {: #code}
 
-Der Block "Code-Beispiel" zeigt Text in einer Schrift mit festen Abständen und nummerierten Zeilen. Das hilft bei technischen Lerninhalten wie Programmierbeispielen. Beim Anlegen des Blocks wählen Sie die Programmiersprache. Teilnehmende kopieren den Code direkt in die Zwischenablage, um ihn weiterzuverwenden.
+Der Block "Code-Beispiel" zeigt Text in einer Schrift mit festen Abständen, auf Wunsch mit nummerierten Zeilen. Das hilft bei technischen Lerninhalten wie Programmierbeispielen. Im Inspektor wählen Sie im Tab "Stil" unter "Sprache des Codes" die Programmiersprache, voreingestellt ist "Automatisch". Dort schalten Sie auch die "Zeilennummern" ein und begrenzen die "Anzahl der anzuzeigenden Zeilen". Teilnehmende kopieren den Code mit "In die Zwischenablage kopieren", um ihn weiterzuverwenden.
 
 ![Zwei Code-Blöcke in Java und C-Sharp mit Zeilennummern, Syntaxfarben und Kopier-Symbol.](../assets/content_editor_content_code_v1_de.png){ class="shadow lightbox" title="Code-Beispiele auf einer Seite" }
 
-Dieses Textelement existiert nicht im Formulareditor. 
+Dieses Element existiert nicht im Formulareditor.
 
 ## Zitat [:octicons-tag-16:{ title="ab Release 11.0 (OO-2300)" }](https://track.frentix.com/issue/OO-2300){:target="_blank"} {: #quote}
 
 Ein Zitat erhält automatisch eine vordefinierte Formatierung. OpenOlat speichert Zitate wie Audios und Videos als wiederverwendbare Objekte im Media Center.
 
-Dieses Textelement existiert nicht im Formulareditor. 
+Dieses Element existiert nicht im Formulareditor.
 
 [Zum Seitenanfang ^](#content_types)
 
@@ -58,7 +60,7 @@ Dieses Textelement existiert nicht im Formulareditor.
 
 !!! info "Gruppe Medien"
 
-    Statt der Gruppe "Medien" mit den zugehörigen Inhaltselementen gibt es im [Formulareditor](../../learningresources/Form_Editor/index.de.md) die Gruppen "Fragetypen" und "Organisatorisch" mit entsprechenden Inhaltselementen. 
+    Im [Formulareditor](../../learningresources/Form_Editor/index.de.md) enthält die Gruppe "Medien" nur das Element "Bild". Dafür bietet der Dialog dort die Gruppen "Fragetypen" und "Organisatorisch" mit den Elementen eines Formulars sowie die Gruppe "Inhalt" mit dem Element "HTML-Textcode".
 
 ## Bild [:octicons-tag-16:{ title="ab Release 11.0 (OO-2298)" }](https://track.frentix.com/issue/OO-2298){:target="_blank"} {: #image}
 
@@ -69,7 +71,7 @@ Ist in der System-Administration im [KI-Modul](../../../manual_admin/administrat
 
 ## Galerie [:octicons-tag-16:{ title="ab Release 19.0.0 (OO-7142)" }](https://track.frentix.com/issue/OO-7142){:target="_blank"} {: #gallery}
 
-Das Galerie-Element zeigt mehrere Bilder als Slideshow zum Durchblättern, in einem Raster (Spalten und Zeilen legen Autor:innen fest) oder mit Vorschau (ein Bild gross, die übrigen als verkleinerte Vorschaubilder). Das Erscheinungsbild der Galerie wählen Sie im Inspektor. Die Bilder stammen aus dem Media Center.
+Das Galerie-Element zeigt mehrere Bilder als Slideshow zum Durchblättern, in einem Raster (Spalten und Zeilen legen Autor:innen fest) oder mit Vorschau (ein Bild gross, die übrigen als verkleinerte Vorschaubilder). Das Erscheinungsbild der Galerie wählen Sie im Inspektor unter "Art": "Slideshow", "Raster" oder "Vorschau". Die Bilder wählen Sie aus dem Media Center, neue Bilder laden Sie dabei mit "Bild hinzufügen" hoch.
 
 ![Dieselbe Bilderserie als Slideshow, als Vorschau mit Miniaturen und als Raster.](../assets/content_editor_content_galerie_v2_de.png){ class="shadow lightbox" title="Galerie in drei Darstellungen" }
 
@@ -147,7 +149,7 @@ Dieses Element existiert nicht im Formulareditor.
 
 ## HTML-Textcode {: #html}
 
-Das Element "HTML-Textcode" gibt es nur im Content Editor des Kursbausteins Seite. Es übernimmt ähnliche Funktionen wie das Element "Text" und bietet zusätzlich weitere Menüs und Möglichkeiten.
+Das Element "HTML-Textcode" arbeitet ähnlich wie das Element "Text" und bietet zusätzlich weitere Menüs und Möglichkeiten. Sie finden es in der Gruppe "Andere & Design", im Formulareditor in der Gruppe "Inhalt".
 
 [Zum Seitenanfang ^](#content_types)
 
@@ -156,9 +158,9 @@ Das Element "HTML-Textcode" gibt es nur im Content Editor des Kursbausteins Seit
 
 ## Media Center [:octicons-tag-16:{ title="ab Release 11.0 (OO-2299)" }](https://track.frentix.com/issue/OO-2299){:target="_blank"} {: #media_center}
 
-Im Content Editor des Kursbausteins Seite und des Portfolios führt im Dialog "Inhalt hinzufügen" ein eigener Button "Media Center" zu Ihren Medien. Er ist ein weiterer Weg, unabhängig von der Art des Mediums auf Ihre Dateien zuzugreifen.
+Im Content Editor des Kursbausteins "Seite" und des Portfolio 2.0 führt im Dialog "Inhalt hinzufügen" ein eigener Button "Media Center" zu Ihren Medien. Er ist ein weiterer Weg neben den Elementen der Gruppe "Medien": Sie greifen damit unabhängig von der Art des Mediums auf die Dateien Ihres Media Centers zu.
 
-Mit Klick auf den Button öffnen Sie die Dateien Ihres Media Centers. Hier wählen Sie Dateien aus, erstellen neue oder laden sie hoch.
+Mit Klick auf den Button öffnen Sie die Dateien Ihres Media Centers. Hier wählen Sie eine Datei aus, OpenOlat fügt sie als Inhaltselement an der Stelle ein, an der Sie "Inhalt hinzufügen" angeklickt haben. Über das Menü "Mediendatei hinzufügen" erstellen Sie neue Medien oder laden sie hoch.
 
 ![Geöffnetes Menü Mediendatei hinzufügen mit Dokument, Diagramm, Text, Video, Audio und Zitat.](../assets/content_editor_content_media_center_v2_de.png){ class="shadow lightbox" title="Menü Mediendatei hinzufügen" }
 
@@ -173,6 +175,7 @@ Mit Klick auf den Button öffnen Sie die Dateien Ihres Media Centers. Hier wähl
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Importieren >](Editor_Import.de.md)<br>
 [Content Editor >](index.de.md)<br>
 [Layout >](Editor_Layout.de.md)<br>
 [Der Formulareditor >](../../learningresources/Form_Editor/index.de.md)<br>
@@ -184,7 +187,6 @@ Mit Klick auf den Button öffnen Sie die Dateien Ihres Media Centers. Hier wähl
 [Media Center: Konzept >](../Media_Center_Concept/index.de.md)
 
 **Weiterführend**<br>
-[Importieren >](Editor_Import.de.md)<br>
 [Mit Tabellen arbeiten >](../Table_Concept.de.md)<br>
 [Mathematische Formel >](../Math_formula.de.md)
 

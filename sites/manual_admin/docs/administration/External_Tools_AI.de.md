@@ -101,16 +101,16 @@ Sie konfigurieren jede KI-Funktion einzeln. Die verfügbaren Modelle lädt OpenO
 **KI lässt sich in die folgenden Funktionen einbinden**:
 
 * Taxonomie-Zuordnung (Embeddings): Zuordnung zur passenden Taxonomieebene per Einbettungsmodell, siehe [Modul Taxonomie: Automatische Zuordnung per KI >](Modules_Taxonomy.de.md#ai_matching) [:octicons-tag-16:{ title="ab Release 21.0 (OO-9428)" }](https://track.frentix.com/issue/OO-9428){:target="_blank"}
-* MC Fragen Generator (Erstellung von MC-Fragen), genutzt im [Fragenpool: Fragen erstellen >](../../manual_user/area_modules/Question_Bank_Create_Questions.de.md)
+* MC Fragen Generator (Erstellung von MC-Fragen), genutzt im [Fragenpool: Fragen erstellen >](../../manual_user/area_modules/Question_Bank_Create_Questions.de.md#create_with_AI) und beim Import in eine Seite, siehe [Content Editor: Importieren >](../../manual_user/basic_concepts/Content_Editor/Editor_Import.de.md#import_ai_quiz)
 * Bildbeschreibungs-Generator (Erstellung von Bildbeschreibungen, Alternativ-Texten, Schlagwörtern), genutzt im [Media Center: Informationen und Einstellungen zu Einzelmedien >](../../manual_user/basic_concepts/Media_Center_Items.de.md) [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9355)" }](https://track.frentix.com/issue/OO-9355){:target="_blank"}
-* Essay Fragen Generator (Erstellung von Freitextfragen samt Bewertungskriterien)
-* Essay Bewertung (formatives KI-Feedback zu Freitextantworten), genutzt im Fragenpool und im [Quiz des Content Editors >](../../manual_user/basic_concepts/Content_Editor/Editor_Quiz.de.md#ai_feedback) [:octicons-tag-16:{ title="ab Release 21.0 (OO-9496)" }](https://track.frentix.com/issue/OO-9496){:target="_blank"}
+* Essay Fragen Generator (Erstellung von Freitextfragen samt Bewertungskriterien), genutzt an denselben Orten wie der MC Fragen Generator: im Fragenpool und beim Import in eine Seite
+* Essay Bewertung (formatives KI-Feedback zu Freitextantworten), genutzt im Fragenpool und im Quiz einer Seite, siehe [Content Editor: Quiz und KI-Feedback >](../../manual_user/basic_concepts/Content_Editor/Editor_Quiz.de.md#ai_feedback) [:octicons-tag-16:{ title="ab Release 21.0 (OO-9496)" }](https://track.frentix.com/issue/OO-9496){:target="_blank"}
 
 Welchen Nutzen diese Funktionen für Autor:innen haben und an welchen Orten sie wirken, zeigt die Konzeptstudie [KI-Funktionen: Anwendungsmap >](../../manual_user/area_modules/AI_Features_Map.de.md).
 
 ![Taxonomie-Zuordnung und Bildbeschreibungs-Generator, markiert der Schalter Vorgabe für Personen, mit dem Sie festlegen, ob die Funktion für Personen ohne eigene Wahl läuft](assets/admin_external_tools_ai_functions_v3_de.png){ class="shadow lightbox" title="Tab KI-Funktionen im KI-Modul, oben · 2026.10.20" }
 
-Den MC Fragen Generator nutzen Autor:innen im Fragenpool. Sie geben ihm einen Lerntext (in OpenOlat "Quelltext") vor: den Text, den ihre Lernenden durcharbeiten, etwa ein Skript. OpenOlat erstellt daraus Multiple-Choice-Fragen mit Antwortmöglichkeiten und füllt eine Reihe von Metadaten der einzelnen Fragen vor (Schlagworte, Thema und Taxonomie).
+Den MC Fragen Generator nutzen Autor:innen im Fragenpool und beim Import in eine Seite. Sie geben ihm einen Lerntext (in OpenOlat "Quelltext") vor: den Text, den ihre Lernenden durcharbeiten, etwa ein Skript. OpenOlat erstellt daraus Multiple-Choice-Fragen mit Antwortmöglichkeiten und füllt eine Reihe von Metadaten der einzelnen Fragen vor (Schlagworte, Thema und Taxonomie).
 
 Zu jeder Funktion ausser der Taxonomie-Zuordnung zeigt der Link "Test ausführen" ein KI-generiertes Muster. Der Link erscheint, sobald Anbieter und Modell gewählt sind.
 
@@ -289,6 +289,7 @@ taxonomy.matching.passage.prefix=
 [Rollen zuweisen >](../usermanagement/Assign_roles.de.md)<br>
 [Modul Taxonomie >](Modules_Taxonomy.de.md)<br>
 [Fragenpool: Fragen erstellen >](../../manual_user/area_modules/Question_Bank_Create_Questions.de.md)<br>
+[Content Editor: Importieren >](../../manual_user/basic_concepts/Content_Editor/Editor_Import.de.md)<br>
 [Media Center: Informationen und Einstellungen zu Einzelmedien >](../../manual_user/basic_concepts/Media_Center_Items.de.md)<br>
 [Content Editor: Quiz und KI-Feedback >](../../manual_user/basic_concepts/Content_Editor/Editor_Quiz.de.md)<br>
 [KI-Funktionen: Anwendungsmap >](../../manual_user/area_modules/AI_Features_Map.de.md)<br>

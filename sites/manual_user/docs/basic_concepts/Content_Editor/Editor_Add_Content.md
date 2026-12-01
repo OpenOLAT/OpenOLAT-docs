@@ -1,12 +1,14 @@
 # Add content {: #content_types}
 
-In edit mode, every area of a layout shows the link "Add content". It opens the dialog of the same name, in which you insert texts, images, videos, documents and other content. This page describes the content types by the groups of the dialog, "Text", "Media", "Knowledge" and "Other & design", and the button "Media Center". Where you open the Content Editor and who uses it is described on the page [Content Editor](index.md).
+You build a page piece by piece: you insert texts, images, videos, documents and other content one at a time with the dialog "Add content". In edit mode, you find the link "Add content" in every area of a layout. To take over a whole text from a Markdown or Word file instead, use [Import](Editor_Import.md). This page describes the content types by the groups of the dialog, "Text", "Media", "Knowledge" and "Other & design", and the button "Media Center".
+
+Who uses the Content Editor depends on where it is used: in the course element "Page" the owners of the course and authorised coaches, in the learning resource "Form" its owners, in Portfolio 2.0 the owners of the binder. Where you open it is described on the page [Content Editor](index.md#content_editor_use).
 
 You set the properties of a piece of content in the inspector, the window that opens when you click the content. How you arrange content in the layout and what the inspector offers for all content is described on the page [Layout](Editor_Layout.md#inspector).
 
-Which elements are available depends on where you use the Content Editor.
+Which elements are available depends on where you use the Content Editor. The image shows the dialog in the course element "Page". In Portfolio 2.0 the group "Knowledge" with the quiz is missing, in the form editor the dialog offers groups of its own ([Learning resource Form](index.md#form)).
 
-![The Add content dialogue with the content types by group, at the bottom Media Center and Import.](../assets/content_editor_content_types_v1_de.png){ class="shadow lightbox" title="Add content dialogue" }
+![The Add content dialog with the content types by group, at the bottom Media Center and Import.](../assets/content_editor_content_types_v1_de.png){ class="shadow lightbox" title="Add content dialog" }
 
 
 ## Title {: #title}
@@ -25,7 +27,7 @@ With the element "Text" you insert formatted running text. The formatting bar of
 
 ## Table [:octicons-tag-16:{ title="from Release 13.0 (OO-3619)" }](https://track.frentix.com/issue/OO-3619){:target="_blank"} {: #table}
 
-With the element "Table" you present content in rows and columns. In the inspector you define the number of rows and columns under "Row" and "Column" and whether the table has a "Row header" or a "Column header". Under "Row style" you choose how the rows are displayed. Above and below the table you can enter a table title and a table caption.
+With the element "Table" you present content in rows and columns. In the inspector you define the number of rows and columns under "Row" and "Column" and under "Data grid" whether the table has a "Row header" or a "Column header". Under "Row style" you choose "Striped" or "Bordered", under "Color" the colour of the table. Above and below the table you can enter a table title and a table caption. The table is also available in the form editor.
 
 ![Fields for row and column, row header and column header as well as the row style.](../assets/content_editor_content_table_v1_de.png){ class="shadow lightbox" title="Inspector of a table block" }
 
@@ -35,21 +37,21 @@ A special small editor is available for mathematical formulas.
 
 ![Input field in the content block with the formula keyboard and its registers.](../assets/content_editor_content_math_v1_de.png){ class="shadow lightbox" title="Formula editor" }
 
-This text element does not exist in the form editor. 
+This element does not exist in the form editor.
 
 ## Code example [:octicons-tag-16:{ title="from Release 18.2.0 (OO-7140)" }](https://track.frentix.com/issue/OO-7140){:target="_blank"} {: #code}
 
-The block "Code example" shows text in a font with fixed spacing and numbered lines. This helps with technical learning content such as programming examples. When creating the block, you select the programming language. Participants copy the code directly to the clipboard to reuse it.
+The block "Code example" shows text in a font with fixed spacing, numbered lines on request. This helps with technical learning content such as programming examples. In the inspector you select the programming language in the tab "Style" under "Code language", the preset is "Automatic". There you also switch on the "Line numbers" and limit the "Number of lines to display". Participants copy the code with "Copy to clipboard" to reuse it.
 
 ![Two code blocks in Java and C sharp with line numbers, syntax colours and a copy symbol.](../assets/content_editor_content_code_v1_de.png){ class="shadow lightbox" title="Code examples on a page" }
 
-This text element does not exist in the form editor. 
+This element does not exist in the form editor.
 
 ## Citation [:octicons-tag-16:{ title="from Release 11.0 (OO-2300)" }](https://track.frentix.com/issue/OO-2300){:target="_blank"} {: #quote}
 
 A citation automatically receives a predefined formatting. OpenOlat saves citations as reusable objects in the Media Center, just like audio and videos.
 
-This text element does not exist in the form editor. 
+This element does not exist in the form editor.
 
 [To the top of the page ^](#content_types)
 
@@ -57,7 +59,7 @@ This text element does not exist in the form editor.
 
 !!! info "Group Media"
 
-    Instead of the group "Media" and its associated content elements, the [form editor](../../learningresources/Form_Editor/index.md) includes the groups "Question type" and "Organisational" with their corresponding content elements. 
+    In the [form editor](../../learningresources/Form_Editor/index.md), the group "Media" contains only the element "Image". In return, the dialog there offers the groups "Question type" and "Organisational" with the elements of a form as well as the group "Content" with the element "HTML text code".
 
 
 ## Image [:octicons-tag-16:{ title="from Release 11.0 (OO-2298)" }](https://track.frentix.com/issue/OO-2298){:target="_blank"} {: #image}
@@ -68,7 +70,7 @@ If the AI feature "Image Description Generator" is switched on in the [AI module
 
 ## Gallery [:octicons-tag-16:{ title="from Release 19.0.0 (OO-7142)" }](https://track.frentix.com/issue/OO-7142){:target="_blank"} {: #gallery}
 
-The gallery element shows several images as a slideshow to scroll through, in a grid (authors define the columns and rows) or with preview (one image large, the others as reduced preview images). You choose the appearance of the gallery in the inspector. The images come from the Media Center.
+The gallery element shows several images as a slideshow to scroll through, in a grid (authors define the columns and rows) or with preview (one image large, the others as reduced preview images). You choose the appearance of the gallery in the inspector under "Type": "Slideshow", "Grid" or "Preview". You select the images from the Media Center and upload new images with "Add image".
 
 ![The same image series as a slideshow, as a preview with thumbnails and as a grid.](../assets/content_editor_content_galerie_v2_de.png){ class="shadow lightbox" title="Gallery in three display modes" }
 
@@ -84,7 +86,7 @@ The image comparison places two images on top of each other. A slider cross-fade
 
 You record an audio directly in OpenOlat, upload it or select an existing audio.
 
-![Buttons Record audio and Add audio above the media selection.](../assets/content_editor_content_audio_v1_de.png){ class="shadow lightbox" title="Select audio dialogue" }
+![Buttons Record audio and Add audio above the media selection.](../assets/content_editor_content_audio_v1_de.png){ class="shadow lightbox" title="Choose audio dialog" }
 
 ## Video [:octicons-tag-16:{ title="from Release 18.0 (OO-7001)" }](https://track.frentix.com/issue/OO-7001){:target="_blank"} {: #video}
 
@@ -101,7 +103,7 @@ You can also access the Media Center via the Inspector menu to add additional in
 In addition, the "Share" section allows you to share newly created or uploaded documents directly.
 
 
-![Drop field for the file, below it title, tags, topics, description and licence.](../assets/content_editor_content_document_upload_v1_de.png){ class="shadow lightbox" title="Add document dialogue" }
+![Drop field for the file, below it title, tags, topics, description and licence.](../assets/content_editor_content_document_upload_v1_de.png){ class="shadow lightbox" title="Add document dialog" }
 
 ## Diagram (draw.io) [:octicons-tag-16:{ title="from Release 18.1.0 (OO-7092)" }](https://track.frentix.com/issue/OO-7092){:target="_blank"} {: #diagram}
 
@@ -143,7 +145,7 @@ This element does not exist in the form editor.
 
 ## HTML text code {: #html}
 
-The element "HTML text code" is available only in the Content Editor of the course element Page. It performs similar functions to the element "Text" and offers additional menus and options.
+The element "HTML text code" works similarly to the element "Text" and offers additional menus and options. You find it in the group "Other & design", in the form editor in the group "Content".
 
 [To the top of the page ^](#content_types)
 
@@ -152,11 +154,11 @@ The element "HTML text code" is available only in the Content Editor of the cour
 
 ## Media Center [:octicons-tag-16:{ title="from Release 11.0 (OO-2299)" }](https://track.frentix.com/issue/OO-2299){:target="_blank"} {: #media_center}
 
-In the Content Editor of the course element Page and of the portfolio, a separate button "Media Center" in the dialog "Add content" leads to your media. It is an additional way to access your files, regardless of the type of media.
+In the Content Editor of the course element "Page" and of Portfolio 2.0, a separate button "Media Center" in the dialog "Add content" leads to your media. It is an additional way besides the elements of the group "Media": with it you access the files of your Media Center regardless of the type of media.
 
-Click the button to open the files in your Media Center. Here, you select files, create new ones or upload them.
+Click the button to open the files in your Media Center. Here you select a file, and OpenOlat inserts it as a content element at the place where you clicked "Add content". Via the menu "Add media file" you create new media or upload them.
 
-![Open Add media file menu with document, diagram, text, video, audio and quote.](../assets/content_editor_content_media_center_v2_de.png){ class="shadow lightbox" title="Add media file menu" }
+![Open Add media file menu with document, diagram, text, video, audio and citation.](../assets/content_editor_content_media_center_v2_de.png){ class="shadow lightbox" title="Add media file menu" }
 
 [Media Center (User tools) >](../../personal_menu/Media_Center.md)<br>
 [Detailed information about the Media Center (Basic concept) >](../Media_Center_Concept/index.md)
@@ -169,6 +171,7 @@ Click the button to open the files in your Media Center. Here, you select files,
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Import >](Editor_Import.md)<br>
 [Content Editor >](index.md)<br>
 [Layout >](Editor_Layout.md)<br>
 [The form editor >](../../learningresources/Form_Editor/index.md)<br>
@@ -180,7 +183,6 @@ Click the button to open the files in your Media Center. Here, you select files,
 [Media Center Concept >](../Media_Center_Concept/index.md)
 
 **Further reading**<br>
-[Import >](Editor_Import.md)<br>
 [Working with tables >](../Table_Concept.md)<br>
 [Math formula >](../Math_formula.md)
 

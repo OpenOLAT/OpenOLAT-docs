@@ -1,12 +1,14 @@
 # Layout [:octicons-tag-16:{ title="ab Release 17.1.0 (OO-6199)" }](https://track.frentix.com/issue/OO-6199){:target="_blank"} {: #content_editor_layout}
 
-Bevor Sie Inhalte im Content Editor einfügen können, fügen Sie mit "Neues Layout einfügen" ein Layout hinzu. Das Layout dient als Raster: Es teilt die Seite in Bereiche, in die Sie die Inhaltselemente einfügen. Den Button "Neues Layout einfügen" finden Sie im Bearbeitungsmodus am unteren Rand des Content Editors. Wo Sie den Content Editor öffnen und wer ihn nutzt, beschreibt die Seite [Content Editor](index.de.md).
+Bevor Sie Inhalte auf einer leeren Seite im Content Editor einfügen können, fügen Sie mit "Neues Layout einfügen" ein Layout hinzu. Das Layout dient als Raster: Es teilt die Seite in Bereiche, in die Sie die Inhaltselemente einfügen. Den Button "Neues Layout einfügen" finden Sie im Bearbeitungsmodus am unteren Rand des Content Editors.
 
-Es stehen verschiedene Layoutvorlagen zur Auswahl, die die Bereiche unterschiedlich anordnen, etwa "1 Spalte", "2 Spalten" oder "1 Zeile oben, 3 Spalten unten". Sie können auf einer Seite auch mehrere Layouts kombinieren.
+Wer den Content Editor nutzt, hängt vom Ort ab: im Kursbaustein "Seite" die Besitzer:innen des Kurses und berechtigte Betreuer:innen, in der Lernressource "Formular" deren Besitzer:innen, im Portfolio 2.0 die Besitzer:innen der Mappe. Was der Content Editor ist, wo Sie ihn öffnen und wie Sie den Bearbeitungsmodus einschalten, beschreibt die Seite [Content Editor](index.de.md#content_editor_use).
 
-Falls nötig, lässt sich das Layout später jederzeit ändern. Klicken Sie dazu auf das Zahnrad-Symbol (Einstellungen bearbeiten) des Layouts. Es öffnet neben dem Layout den Inspektor, das Einstellungsfenster des Content Editors. Wählen Sie dort ein neues Layout aus.
+Nach einem Klick auf "Neues Layout einfügen" wählen Sie eine Layoutvorlage. Die Vorlagen ordnen die Bereiche unterschiedlich an, etwa "1 Spalte", "2 Spalten" oder "1 Zeile oben, 3 Spalten unten". Für eine Seite mit zwei Spalten wählen Sie "2 Spalten". Sie können auf einer Seite auch mehrere Layouts kombinieren.
 
-![Das Zahnrad öffnet den Inspektor mit den Layout-Vorlagen, die gewählte ist türkis markiert.](../assets/Lyout_Formular.jpg){ class="shadow lightbox" title="Inspektor eines Layouts" }
+Falls nötig, lässt sich das Layout später jederzeit ändern. Klicken Sie dazu auf das Zahnrad-Symbol (Einstellungen bearbeiten) des Layouts. Es öffnet den Inspektor, das Einstellungsfenster des Content Editors. Wählen Sie dort im Tab "Layout" eine andere Vorlage aus.
+
+![Das Zahnrad öffnet den Inspektor mit den Layout-Vorlagen, die gewählte ist türkis markiert.](../assets/Lyout_Formular.jpg){ class="shadow lightbox" title="Inspektor eines Layouts im Formulareditor" }
 
 Sind mehrere Layouts vorhanden, können Sie die Reihenfolge der Layouts ändern. Zum Verschieben eines gesamten Layouts verwenden Sie die Pfeile.
 
@@ -14,7 +16,7 @@ Sind mehrere Layouts vorhanden, können Sie die Reihenfolge der Layouts ändern.
 
 ## Layout löschen [:octicons-tag-16:{ title="ab Release 21.0 (OO-9407)" }](https://track.frentix.com/issue/OO-9407){:target="_blank"} {: #delete_layout}
 
-Über das 3-Punkte-Menü eines Layouts lässt sich jedes Layout der Seite löschen, auch das erste. Beim Löschen entscheiden Sie, was mit dem Inhalt geschieht: "Alles löschen" entfernt das Layout mitsamt seinem Inhalt, "Nur das Layout löschen und den Inhalt verschieben" verschiebt den Inhalt in das Layout darüber, beim obersten Layout in das Layout darunter. Wird das letzte Layout einer Seite gelöscht, weist der Dialog darauf hin, dass das Layout und sein gesamter Inhalt gelöscht werden; die Seite erhält anschliessend automatisch wieder ein leeres Standard-Layout. Ist nur noch ein einziges leeres Layout vorhanden, ist die Aktion "Löschen" deaktiviert.
+Über das 3-Punkte-Menü eines Layouts und "Löschen" lässt sich jedes Layout der Seite löschen, auch das erste. Beim Löschen entscheiden Sie, was mit dem Inhalt geschieht: "Alles löschen" entfernt das Layout mitsamt seinem Inhalt, "Nur das Layout löschen und den Inhalt verschieben" verschiebt den Inhalt in das Layout darüber, beim obersten Layout in das Layout darunter. Ist es das einzige Layout der Seite, bietet der Dialog nur "Alles löschen" an und weist darauf hin, dass das Layout und sein gesamter Inhalt gelöscht werden; die Seite erhält anschliessend automatisch wieder ein leeres Standard-Layout. Ist nur noch ein einziges leeres Layout vorhanden, ist die Aktion "Löschen" deaktiviert.
 
 [Zum Seitenanfang ^](#content_editor_layout)
 
@@ -33,7 +35,7 @@ Mit "Inhalt hinzufügen" fügen Sie Inhalte und Medien in einen Bereich ein. Der
 
 ![Der Link Inhalt hinzufügen in jedem Bereich des Layouts, der Pfeil zeigt auf den rechten Bereich.](../assets/content_editor_add_content_page_v5_de.png){ class="shadow lightbox" title="Bereiche eines Layouts im Content Editor" }
 
-Der Dialog "Inhalt hinzufügen" listet die verfügbaren Inhaltstypen in den Gruppen "Text", "Medien", "Wissen" sowie "Andere & Design" auf. Am unteren Rand führen zwei Schaltflächen direkt zum [Media Center](Editor_Add_Content.de.md#media_center) und zum [Import](Editor_Import.de.md#import_position).
+Der Dialog "Inhalt hinzufügen" listet die verfügbaren Inhaltstypen in Gruppen auf, im Kursbaustein "Seite" in den Gruppen "Text", "Medien", "Wissen" sowie "Andere & Design". Im Portfolio 2.0 fehlt die Gruppe "Wissen", der Formulareditor bietet eigene Gruppen ([Lernressource Formular](index.de.md#form)). Im Kursbaustein "Seite" und im Portfolio 2.0 führen am unteren Rand zwei Schaltflächen direkt zum [Media Center](Editor_Add_Content.de.md#media_center) und zum [Import](Editor_Import.de.md#import_position).
 
 Fahren Sie im Bearbeitungsmodus mit der Maus über einen Block, wird dieser hervorgehoben [:octicons-tag-16:{ title="ab Release 20.2.0 (OO-8966)" }](https://track.frentix.com/issue/OO-8966){:target="_blank"}. Das hilft, einzelne Blöcke auseinanderzuhalten, wenn mehrere gleichartige Elemente aufeinander folgen.
 
@@ -60,14 +62,17 @@ Ein Block lässt sich mit der Aktion "Duplizieren" kopieren, sowohl als Kurzakti
 
 #### Abstand {: #spacing}
 
-Einheitliche Abstände zwischen den Bereichen eines Layouts machen eine Seite übersichtlich. Unter "Abstand" stehen zur Wahl:
+Einheitliche Abstände machen eine Seite übersichtlich. Wie viel Raum ein Inhaltselement um sich lässt, legen Sie in seinem Inspektor im Tab "Layout" unter "Abstand" fest [:octicons-tag-16:{ title="ab Release 18.2.0 (OO-7505)" }](https://track.frentix.com/issue/OO-7505){:target="_blank"}. Zur Wahl stehen:
 
+* Standard (der vorgegebene Abstand)
 * Kein Abstand
 * S (klein)
 * M (mittel)
 * L (gross)
 * XL (extragross)
-* Benutzerdefiniert
+* Benutzerdefiniert (Abstand "Oben", "Rechts", "Unten" und "Links" einzeln)
+
+Für ein ganzes Layout im Kursbaustein "Seite" und im Portfolio 2.0 schalten Sie im Inspektor des Layouts im Tab "Stil" die Option "Zeige Abstände zwischen Inhaltsblöcken" ein. Die Inhaltselemente dieses Layouts erhalten damit Abstände zueinander.
 
 
 === "S (kleiner Abstand)"
@@ -87,12 +92,12 @@ Einheitliche Abstände zwischen den Bereichen eines Layouts machen eine Seite ü
 
 #### Hintergrund {: #background}
 
-Im Inspektor eines Layouts legen Sie im Tab "Stil" unter "Hintergrund" den Hintergrund des Layouts fest [:octicons-tag-16:{ title="ab Release 18.2.5 (OO-7641)" }](https://track.frentix.com/issue/OO-7641){:target="_blank"}. Neben "Kein Hintergrund" steht eine vordefinierte Farbliste zur Auswahl, mit der sich einzelne Layouts farblich voneinander abheben lassen.
+Im Kursbaustein "Seite" und im Portfolio 2.0 legen Sie im Inspektor eines Layouts im Tab "Stil" unter "Hintergrund" den Hintergrund des Layouts fest [:octicons-tag-16:{ title="ab Release 18.2.5 (OO-7641)" }](https://track.frentix.com/issue/OO-7641){:target="_blank"}. Neben "Kein Hintergrund" steht eine vordefinierte Farbliste zur Auswahl, mit der sich einzelne Layouts farblich voneinander abheben lassen.
 
 
 #### Hinweis-Box {: #alert_box}
 
-Layouts und verschiedene Inhaltselemente können als formatierte Hinweis-Box dargestellt werden [:octicons-tag-16:{ title="ab Release 18.2.3 (OO-7138)" }](https://track.frentix.com/issue/OO-7138){:target="_blank"}. Bei Auswahl eines vordefinierten Hinweis-Typs hebt die Box Informationen mit der passenden Farbe und dem passenden Icon hervor. Zur Auswahl stehen die Typen "Notiz", "Information", "Tipp", "Wichtig", "Warnung", "Fehler" und "Erfolg". Mit dem Typ "Benutzerdefiniert" gestalten Sie Farbe und Icon der Box selbst. Im Feld "Titel" geben Sie der Box eine Überschrift, "Mit Icon" blendet das Icon ein, und "Einklappbar" macht die Box einklappbar.
+Layouts und verschiedene Inhaltselemente, etwa Text, Bild, Code-Beispiel oder Inhaltsverzeichnis, können als formatierte Hinweis-Box dargestellt werden [:octicons-tag-16:{ title="ab Release 18.2.3 (OO-7138)" }](https://track.frentix.com/issue/OO-7138){:target="_blank"}. Sie schalten sie im Inspektor im Tab "Stil" mit dem Schalter "Hinweis-Box" ein. Bei Auswahl eines vordefinierten Hinweis-Typs hebt die Box Informationen mit der passenden Farbe und dem passenden Icon hervor. Zur Auswahl stehen die Typen "Notiz", "Information", "Tipp", "Wichtig", "Warnung", "Fehler" und "Erfolg". Mit dem Typ "Benutzerdefiniert" gestalten Sie Farbe und Icon der Box selbst. Im Feld "Titel" geben Sie der Box eine Überschrift, "Mit Icon" blendet das Icon ein, und "Einklappbar" macht die Box einklappbar.
 
 ![Die Hinweis-Box ist eingeschaltet, die Typenliste ist geöffnet.](../assets/content_editor_box_inspector_v1_de.png){ class="shadow lightbox" title="Tab Stil im Inspektor eines Layouts" }
 
@@ -106,9 +111,9 @@ Beispiel:
 
 ### Anker [:octicons-tag-16:{ title="ab Release 21.0 (OO-9411)" }](https://track.frentix.com/issue/OO-9411){:target="_blank"} {: #anchors}
 
-Jedes Titel-Element einer Seite erhält automatisch einen Anker, also ein Sprungziel, über das sich direkt zu diesem Abschnitt springen lässt. Andere Inhaltstypen erhalten keinen Anker.
+Um Lesende direkt zu einem Abschnitt springen zu lassen, beginnen Sie den Abschnitt mit einem Element "Titel" aus der Gruppe "Text" im Dialog "Inhalt hinzufügen". OpenOlat versieht jedes Titel-Element automatisch mit einem Anker, also einem Sprungziel. Andere Inhaltstypen erhalten keinen Anker.
 
-Sie müssen dafür nichts einstellen. Die Anker werden auf der Seite nicht angezeigt und lassen sich auch nicht einzeln kopieren. Genutzt werden sie vom Element Inhaltsverzeichnis, das die Titel der Seite auflistet und über diese Anker als Sprungmarken verlinkt. Je mehr Titel-Elemente eine Seite gliedern, desto brauchbarer wird das Inhaltsverzeichnis.<br>
+Die Anker setzt OpenOlat selbst, sie erscheinen nicht auf der Seite und lassen sich nicht einzeln kopieren. Genutzt werden sie vom Element ["Inhaltsverzeichnis"](Editor_Add_Content.de.md#table_of_contents), das die Titel der Seite auflistet und über diese Anker als Sprungmarken verlinkt. Je mehr Titel-Elemente eine Seite gliedern, desto brauchbarer wird das Inhaltsverzeichnis.<br>
 [Zum Inhaltsverzeichnis >](Editor_Add_Content.de.md#table_of_contents)
 
 [Zum Seitenanfang ^](#content_editor_layout)

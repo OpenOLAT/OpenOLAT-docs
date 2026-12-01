@@ -9,7 +9,7 @@ Available since | Release 18
 Functional group | Knowledge Transfer
 Purpose | Display of different content in a block-based layout
 Assessable | no
-Specialty / Note | Besides the course element Page, the block-based Content Editor is also available in the learning resource Form and in portfolio entries.
+Specialty / Note | Besides the course element Page, the block-based Content Editor is also available in the learning resource Form and in the entries of a binder in Portfolio 2.0.
 
 ## Example
 
@@ -54,9 +54,8 @@ Under "Text":
 * **Text:** Running text that you design with a small HTML editor.
 * **Table:** Content in rows and columns. You set the number of rows and columns in the inspector, the settings panel to the right of the page that the gear icon on the selected content element opens.
 * **Math formula:** A formula that you build in a [graphical formula editor](../basic_concepts/Math_formula.md#insert_formula), without having to master LaTeX.
-* **Code example:** Program code that the page displays without running it.
-In the inspector you select one of 28 programming languages under "Code language", or "Automatic" and "Plain text" [:octicons-tag-16:{ title="from Release 18.2.0 (OO-7140)" }](https://track.frentix.com/issue/OO-7140){:target="_blank"}.
-![Code example with line numbers, in the inspector the selection Code language with Python](assets/course_element_page_code_v2_en.png){ class="shadow lightbox" title="Content Editor of the course element Page · 2026.11.10" }
+* **Code example:** Program code that the page displays without running it. In the inspector you select one of 28 programming languages under "Code language", or "Automatic" and "Plain text" [:octicons-tag-16:{ title="from Release 18.2.0 (OO-7140)" }](https://track.frentix.com/issue/OO-7140){:target="_blank"}.<br>
+  ![Code example with line numbers, in the inspector the selection Code language with Python](assets/course_element_page_code_v2_en.png){ class="shadow lightbox" title="Content Editor of the course element Page · 2026.11.10" }
 * **Citation:** A citation with source. Stored in the Media Center, it can be reused as a standalone content element.
 
 Under "Media":
@@ -71,7 +70,7 @@ Under "Media":
 
 Under "Knowledge":
 
-* **Quiz:** Embeds quiz questions into the page, newly created or imported from the [question bank](../area_modules/Question_Bank/index.md) [:octicons-tag-16:{ title="from Release 19.0.0 (OO-7145)" }](https://track.frentix.com/issue/OO-7145){:target="_blank"}. If the administration has set up the AI feature, learners receive [AI feedback on their answer](../basic_concepts/Content_Editor/Editor_Quiz.md#ai_feedback) here for essay questions [:octicons-tag-16:{ title="from Release 21.0 (OO-9497)" }](https://track.frentix.com/issue/OO-9497){:target="_blank"}
+* **Quiz:** Embeds quiz questions into the page, newly created or imported from the [question bank](../area_modules/Question_Bank/index.md) [:octicons-tag-16:{ title="from Release 19.0.0 (OO-7145)" }](https://track.frentix.com/issue/OO-7145){:target="_blank"}. If the administration has set up the AI feature "Essay Grading", learners receive [AI feedback on their answer](../basic_concepts/Content_Editor/Editor_Quiz.md#ai_feedback) here for essay questions [:octicons-tag-16:{ title="from Release 21.0 (OO-9497)" }](https://track.frentix.com/issue/OO-9497){:target="_blank"}
 
 Under "Other & design":
 
@@ -79,11 +78,11 @@ Under "Other & design":
 * **Table of contents:** Lists the titles of the page as clickable jump marks [:octicons-tag-16:{ title="from Release 21.0 (OO-9411)" }](https://track.frentix.com/issue/OO-9411){:target="_blank"}
 * **HTML text code:** Text that you design with the larger HTML editor, with more options than in the content element "Text".
 
-At the bottom of the dialog there are two buttons. "Media Center" adds an element from your Media Center to the page; there you can also create new elements for the Media Center. "Import" takes over existing content, as described in the next section.
+At the bottom of the dialog there are two buttons. "Media Center" adds an element from your Media Center to the page; there you can also create new elements for the Media Center. "Import" takes over existing content at this position, as described in the next section. The same button is also available at the bottom of the Content Editor; there the content ends up at the end of the page.
 
 ### Importing existing content from markdown or Word [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9290)" }](https://track.frentix.com/issue/OO-9290){:target="_blank"} {: #markdown_import}
 
-If content already exists in markdown format or as a Word document (.docx), you import it directly instead of building the page element by element [:octicons-tag-16:{ title="Word import from Release 21.0 (OO-9415)" }](https://track.frentix.com/issue/OO-9415){:target="_blank"}: as a file upload or as pasted text, e.g. from the clipboard. OpenOlat automatically converts the content into the matching content elements (Title, Text, Table, Code example, Image, etc.) and stores referenced images in the Media Center.
+If content already exists in markdown format or as a Word document (.docx), you import it directly instead of building the page element by element: as a file upload or as pasted text, e.g. from the clipboard [:octicons-tag-16:{ title="Word import from Release 21.0 (OO-9415)" }](https://track.frentix.com/issue/OO-9415){:target="_blank"}. OpenOlat automatically converts the content into the matching content elements (Title, Text, Table, Code example, Image, etc.) and stores referenced images in the Media Center.
 
 This allows content from external tools, plain text files or AI applications to be adopted as a page in the course without manual reformatting.
 
@@ -92,7 +91,7 @@ This allows content from external tools, plain text files or AI applications to 
 
 ## Edit page (Edit mode)
 
-You can also change an existing page without the course editor, directly in the course: open the course element and switch on "Edit mode" above the page. The switch is visible to course owners, and to coaches if the checkbox "Coach" is selected for "Edit page" under "Rights" in the tab "Page content". With "Show advanced configuration" you also grant this right to individual roles, groups or users. You then work in the same Content Editor as in the course editor.
+You can also change an existing page without the course editor, directly in the course: open the course element and switch on "Edit mode" above the page. The switch is visible to course owners, and to coaches if the checkbox "Coach" is selected for "Edit page" under "Rights" in the tab "Page content" of the course editor. With "Show advanced configuration" you also grant this right to individual roles, groups or users. You then work in the same Content Editor as in the course editor. The page can be edited as long as the course does not have the status "Finished".
 
 ### Edit layout
 
@@ -147,11 +146,6 @@ Both course elements bring your own content into the course as a page. The table
 !!! tip "Tip"
 
     If you only want to include Office documents, the course elements ["Document"](Course_Element_Document.md) or ["Folder"](Course_Element_Folder.md) are also suitable.
-
-
-!!! info "Important"
-
-    Course owners can always edit the page. Coaches can edit it if the checkbox "Coach" is selected for "Edit page" under "Rights" in the tab "Page content".
 
 ## Further information {: #further_information}
 
