@@ -171,7 +171,7 @@ Damit Bilder im Katalog nicht an der falschen Stelle beschnitten werden, wählen
 
 #### Hintergrundbilder
 
-Für die Hintergründe der Taxonomieunterseiten sowie der Startseite werden Bilddimensionen von 1324 x 240 px empfohlen. Die maximale Dateigrösse für den Upload beträgt 2.0 MB für die Startseite und 5.0 MB für eine Taxonomieebene. Ist das Bild höher als 240 px, nimmt OpenOlat einen passenden Ausschnitt aus der Mitte. Das Hintergrundbild einer Taxonomieebene laden Sie in der Katalog-Verwaltung bei der Ebene im Tab "Metadaten" im Feld "Hintergrund Bild" hoch. Das Hintergrundbild für die Startseite finden Sie im Tab "Layout".
+Für die Hintergründe der Taxonomieunterseiten sowie der Startseite werden Bilddimensionen von 1324 x 240 px empfohlen. Die maximale Dateigrösse für den Upload beträgt 2.0 MB für die Startseite und 5.0 MB für eine Taxonomieebene. Ist das Bild höher als 240 px, nimmt OpenOlat einen passenden Ausschnitt aus der Mitte. Das Hintergrundbild einer Taxonomieebene laden Sie in der Katalog-Verwaltung bei der Ebene im Tab "Metadaten" im Feld "Hintergrundbild" hoch. Das Hintergrundbild für die Startseite finden Sie im Tab "Layout".
 
 Die Schnittmasken zeigen, welchen Ausschnitt des Bildes OpenOlat auf dem Handy und auf dem Laptop anzeigt:
 
@@ -185,7 +185,7 @@ Die Schnittmasken zeigen, welchen Ausschnitt des Bildes OpenOlat auf dem Handy u
 
 #### Taxonomie-Launcher-Bilder
 
-Ob die Kacheln eines Taxonomie-Launchers rechteckig oder quadratisch sind, legen Sie im Tab "Layout" unter "Kacheln Taxonomieebenen Launcher" fest. Rechteckige Kacheln haben ein Seitenverhältnis von 2,4 zu 1, die besten Resultate ergibt ein Bild mit 240 x 100 px. Quadratische Kacheln haben ein Seitenverhältnis von 1 zu 1. Das Bild einer Taxonomieebene laden Sie in der Katalog-Verwaltung bei der Ebene im Tab "Metadaten" im Feld "Teaser Bild" hoch. Über dem unteren Rand des Bildes liegt ein halbtransparenter Balken mit dem Titel der Ebene.
+Ob die Kacheln eines Taxonomie-Launchers rechteckig oder quadratisch sind, legen Sie im Tab "Layout" unter "Kacheln Taxonomieebenen Launcher" fest. Rechteckige Kacheln haben ein Seitenverhältnis von 2,4 zu 1, die besten Resultate ergibt ein Bild mit 240 x 100 px. Quadratische Kacheln haben ein Seitenverhältnis von 1 zu 1. Das Bild einer Taxonomieebene laden Sie in der Katalog-Verwaltung bei der Ebene im Tab "Metadaten" im Feld "Teaserbild" hoch. Über dem unteren Rand des Bildes liegt ein halbtransparenter Balken mit dem Titel der Ebene.
 
 **Rechteckig**
 

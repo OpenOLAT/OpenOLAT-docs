@@ -1,19 +1,20 @@
 # Modul Taxonomie {: #module_taxonomy}
 
-Im Modul Taxonomie bauen Sie die Verschlagwortung auf, mit der Katalog, Fragenpool, Dokumentenpool, ePortfolio, Course Planner und Media Center ihre Inhalte ordnen. Das Modul öffnen Systemadministrator:innen in der System-Administration unter:<br>
+Im Modul Taxonomie bauen Sie die Taxonomien auf, mit denen Katalog, Fragenpool, Dokumentenpool, ePortfolio, Course Planner und Media Center ihre Inhalte ordnen. Das Modul öffnen Systemadministrator:innen in der System-Administration unter:<br>
 `Administration > Module > Taxonomie`
 
 !!! note "Was ist eine Taxonomie?"
 
-    In OpenOlat ist eine Taxonomie eine hierarchische Verschlagwortung,
-    oftmals mit einem Kompetenzansatz.
+    In OpenOlat ist eine Taxonomie ein hierarchischer Baum von Begriffen, etwa von Fächern oder Kompetenzen.
 
-    Eine Taxonomie lässt sich in mehreren OpenOlat-Bereichen aktivieren und einsetzen:
+    Eine Taxonomie lässt sich in sechs OpenOlat-Bereichen aktivieren und einsetzen:
 
     * [Dokumentenpool](Modules_Document_pool.de.md)
     * [Fragenpool](../../manual_user/area_modules/Question_Bank/index.de.md)
     * [ePortfolio](eAssessment_ePortfolio.de.md)
     * [Katalog](Modules_Catalog_2.0.de.md)
+    * [Course Planner](Modules_Course_Planner.de.md#linked_taxonomies)
+    * [Media Center](Modules_Media_Center.de.md#taxonomy)
 
     Wie die Bereiche ihre Taxonomie wählen und worin sie sich unterscheiden, erklärt die Seite [Taxonomie](../../manual_user/basic_concepts/Taxonomy_Concept.de.md) im Benutzerhandbuch.
 
@@ -21,9 +22,7 @@ Im Modul Taxonomie bauen Sie die Verschlagwortung auf, mit der Katalog, Fragenpo
 
 Auf der Übersichtsseite legen Sie mit "Neue Taxonomie erstellen" eine neue Taxonomie an.
 
-Sie können mehrere Taxonomien erstellen und für verschiedene Zwecke aktivieren. Die Übersicht zeigt je Taxonomie, für welche Bereiche sie aktiviert ist:
-Lernressourcen / Katalog, Fragenpool, Dokumentenpool, ePortfolio, Course Planner und
-Media Center. [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9185)" }](https://track.frentix.com/issue/OO-9185){:target="_blank"}
+Sie können mehrere Taxonomien erstellen und für verschiedene Zwecke aktivieren. Die Übersicht zeigt je Taxonomie, für welche Bereiche sie aktiviert ist: Lernressourcen / Katalog, Fragenpool, Dokumentenpool, ePortfolio, Course Planner und Media Center. [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9185)" }](https://track.frentix.com/issue/OO-9185){:target="_blank"}
 
 Eine Taxonomie bildet zum Beispiel eine Fächer-, Handlungsfeld- oder Kompetenzstruktur ab. Zusätzlich ordnen Sie Benutzer:innen Kompetenzen zu, die ihnen den Zugriff auf einzelne Taxonomieebenen erlauben.
 
@@ -40,7 +39,7 @@ Beim Erstellen einer Taxonomie geben Sie Kennzeichen und Titel ein, die Beschrei
 
 ## Ebenentypen {: #level_types}
 
-Ebenentypen geben der Taxonomiestruktur eine Bedeutung. So legen Sie beispielsweise die Ebenentypen Kompetenz → Handlungsfeld → Fach an und ordnen sie einander als Untertypen zu. Ein Ebenentyp muss dabei nicht immer an derselben Stelle oder auf derselben Ebene der Taxonomiestruktur stehen.
+Mit Ebenentypen unterscheiden Sie Arten von Taxonomieebenen und steuern, wie Ebenen einer Art im Dokumentenpool, im ePortfolio und in den Leistungsnachweisen eingesetzt werden. So legen Sie beispielsweise die Ebenentypen Kompetenz → Handlungsfeld → Fach an und ordnen sie einander als Untertypen zu. Ein Ebenentyp muss dabei nicht immer an derselben Stelle oder auf derselben Stufe der Taxonomiestruktur stehen.
 
 Im Tab "Ebenentypen" erstellen Sie mit "Neuer Ebenentyp erstellen" einen neuen Typ. Jeder Ebenentyp trägt die folgenden Angaben.
 
@@ -54,19 +53,19 @@ Der Titel des Ebenentyps gilt für alle Sprachen und wird an unterschiedlichen S
 
 #### CSS class {: #level_type_css_class}
 
-Ist im Theme eine passende CSS-Klasse hinterlegt, tragen Sie sie hier ein. Auf diese Weise hinterlegen Sie nur Icons.
+Ist im Theme eine passende CSS-Klasse hinterlegt, tragen Sie sie hier ein. Die CSS-Klasse bestimmt das Icon, mit dem Taxonomieebenen dieses Typs im Dokumentenpool erscheinen.
 
 #### Sichtbar {: #level_type_visible}
 
-Legt fest, ob alle Taxonomieebenen dieses Typs sichtbar sind.
+Legt fest, ob Taxonomieebenen dieses Typs im Dokumentenpool erscheinen. Ohne Häkchen blendet der Dokumentenpool die Ebene aus und zeigt ihre Unterebenen eine Stufe höher an. Im Modul Dokumentenpool heisst dieselbe Einstellung "In Dokumentenpool verwenden".
 
 #### Kompetenzen {: #level_type_competences}
 
-Wenn aktiviert, steht dieser Ebenentyp als Kompetenz zur Verfügung und kann z.B. zur kompetenzbasierten Verschlagwortung in ePortfolio-Einträgen genutzt werden.
+Wenn aktiviert, lassen sich Taxonomieebenen dieses Typs im ePortfolio einem Eintrag als Kompetenz zuordnen.
 
 #### Leistungsnachweise {: #level_type_achievements}
 
-Hier können Taxonomieebenen mit diesem Ebenentyp für die Gruppierung von Leistungsnachweisen freigeschaltet werden.
+Wenn aktiviert, gruppieren Taxonomieebenen dieses Typs die Leistungsnachweise in den persönlichen Werkzeugen nach Fachbereichen, siehe [Taxonomie: Fachbereiche in den Leistungsnachweisen](../../manual_user/basic_concepts/Taxonomy_Concept.de.md#evidence_of_achievements).
 
 #### Beschreibung {: #level_type_description}
 
@@ -84,7 +83,7 @@ Im Tab "Ebenen" erstellen, importieren und exportieren Sie die einzelnen Taxonom
 
 #### Pfad {: #level_path}
 
-Mit dem Pfad legen Sie direkt die Position der neuen Taxonomieebene fest.
+Im Feld "Pfad" wählen Sie aus einer Liste, unter welcher Taxonomieebene die neue Taxonomieebene steht.
 
 #### Kennzeichen {: #level_identifier}
 
@@ -92,7 +91,7 @@ Pflichtfeld, Kürzel für die Ebene.
 
 #### Typ {: #level_type}
 
-Hier wählen Sie einen zuvor erstellten Ebenentyp.
+Optional wählen Sie hier einen zuvor erstellten Ebenentyp.
 
 #### Sortierung {: #level_sort_order}
 
@@ -106,27 +105,27 @@ Der Titel ist sprachabhängig, Sie erfassen ihn je Sprache in einem eigenen Tab.
 
 Beschreibung der Taxonomieebene, ebenfalls je Sprache. Der Katalog zeigt sie unter der Ebene an.
 
-#### Teaser Bild {: #level_teaser_image}
+#### Teaserbild {: #level_teaser_image}
 
-Im Bereich "Bilder" laden Sie das Bild als Datei hoch. Beste Resultate mit der Grösse 240x100px, maximal 2 MB.
+Der Katalog zeigt das Teaserbild auf der Kachel der Taxonomieebene. Im Bereich "Bilder" laden Sie das Bild als Datei hoch. Beste Resultate mit der Grösse 240x100px, maximal 2 MB.
 
-#### Hintergrund Bild {: #level_background_image}
+#### Hintergrundbild {: #level_background_image}
 
-Im Bereich "Bilder" laden Sie das Bild als Datei hoch. Beste Resultate mit der Grösse 1324x240px, maximal 5 MB.
+Der Katalog zeigt das Hintergrundbild im Kopf der Microsite der Taxonomieebene. Im Bereich "Bilder" laden Sie das Bild als Datei hoch. Beste Resultate mit der Grösse 1324x240px, maximal 5 MB.
 
-![Dialog "Neue Taxonomieebene erstellen" mit den Feldern Pfad, Kennzeichen, Typ, Sortierung, Titel und Beschreibung sowie dem Abschnitt Bilder mit Teaser Bild und Hintergrund Bild](assets/modules_taxonomy_level_create_v1_de.png){ class="shadow lightbox" title="Dialog Neue Taxonomieebene erstellen" }
+![Dialog "Neue Taxonomieebene erstellen" mit den Feldern Pfad, Kennzeichen, Typ, Sortierung, Titel und Beschreibung sowie dem Abschnitt Bilder mit Teaserbild und Hintergrundbild](assets/modules_taxonomy_level_create_v1_de.png){ class="shadow lightbox" title="Dialog Neue Taxonomieebene erstellen" }
 
 Der Tab "Ebenen" zeigt danach die hierarchische Struktur.
 
 ![Ausgeklappte Liste der Taxonomie ABC im Tab "Ebenen" mit den Spalten Ebene, Kennzeichen, Externe ID und Unterebenen](assets/modules_taxonomy_levels_overview_v1_de.png){ class="shadow lightbox" title="Tab Ebenen einer Taxonomie" }
 
 !!! tip "Kompetenzen"
-    Öffnen Sie eine Taxonomieebene und fügen Sie im Tab "Kompetenzen" Benutzer:innen Kompetenzen hinzu. So erhalten sie die Zugriffsrechte für die einzelnen Taxonomieebenen.
+    Öffnen Sie eine Taxonomieebene und weisen Sie Benutzer:innen Kompetenzen zu: die Kompetenzen Unterrichten, Haben und Ziel im Tab "Kompetenzen", die Kompetenz Verwalten im Tab "Verwaltung". Welche Rechte eine Kompetenz öffnet, beschreibt die Liste unten.
 
-OpenOlat unterscheidet vier Kompetenzen:
+OpenOlat unterscheidet vier Kompetenztypen:
 
-* **Unterrichten** ("Dozieren"): Benutzer:innen mit der Kompetenz Unterrichten sind in diesem Bereich befähigt. Meist bedeutet dies, dass sie Fachwissen haben, das sie weitergeben können. Die Kompetenz Unterrichten weisen Sie von Hand zu, oder ein externes Verwaltungssystem trägt sie ein. Diese Kompetenz steuert den Zugriff sowohl im [Dokumentenpool](Modules_Document_pool.de.md) als auch im Fragenpool.
-* **Verwalten**: Benutzer:innen können für gewisse Bereiche in der Taxonomie eine verwaltende Funktion haben. Dabei müssen sie nicht zwingend auch die Kompetenz Unterrichten haben. Diese Kompetenz wird vor allem im Fragenpool benutzt.
+* **Unterrichten** ("Dozieren"): Benutzer:innen mit der Kompetenz Unterrichten sind für diese Taxonomieebene befähigt. Meist bedeutet dies, dass sie Fachwissen haben, das sie weitergeben können. Die Kompetenz Unterrichten weisen Sie von Hand zu, oder ein externes Verwaltungssystem trägt sie ein. Diese Kompetenz steuert den Zugriff sowohl im [Dokumentenpool](Modules_Document_pool.de.md) als auch im Fragenpool.
+* **Verwalten**: Benutzer:innen mit der Kompetenz Verwalten verwalten diesen Teil der Taxonomie. Die Kompetenz Unterrichten brauchen sie dafür nicht. Im Fragenpool öffnet die Kompetenz Verwalten den Zugang zu den Fachbereichen und zu finalen Fragen, in der Katalog-Verwaltung das Bearbeiten der Taxonomieebene.
 * **Haben**: Sobald eine Person in ihrem [ePortfolio](../../manual_user/area_modules/Portfolio_General_Information.de.md) einem Eintrag über "Kompetenzen hinzufügen" eine Kompetenz zuordnet, trägt OpenOlat ihr die Kompetenz Haben automatisch ein. Von Hand weisen Sie die Kompetenz Haben im Tab "Kompetenzen" der Taxonomieebene zu.
 * **Ziel**: Die Person strebt diese Kompetenz an. Sie sieht die Kompetenz Ziel in den persönlichen Werkzeugen unter "Kompetenzen".
 
@@ -246,16 +245,16 @@ Bleibt das Feld "Themen/Fachbereiche" leer, obwohl die KI Titel, Beschreibung un
 [Fragenpool: Übersicht >](../../manual_user/area_modules/Question_Bank/index.de.md)<br>
 [e-Assessment Administration: ePortfolio >](eAssessment_ePortfolio.de.md)<br>
 [Modul Katalog >](Modules_Catalog_2.0.de.md)<br>
+[Modul Course Planner >](Modules_Course_Planner.de.md)<br>
+[Modul Media Center >](Modules_Media_Center.de.md)<br>
 [Taxonomie >](../../manual_user/basic_concepts/Taxonomy_Concept.de.md)<br>
 [Allgemeines zum Portfolio >](../../manual_user/area_modules/Portfolio_General_Information.de.md)<br>
 [Katalog 2.0: Übersicht >](../../manual_user/area_modules/catalog2.0/index.de.md)<br>
 [Media Center: Informationen und Einstellungen zu Einzelmedien >](../../manual_user/basic_concepts/Media_Center_Items.de.md)<br>
 [Content Editor: Importieren >](../../manual_user/basic_concepts/Content_Editor/Editor_Import.de.md)<br>
-[Modul Media Center >](Modules_Media_Center.de.md)<br>
 [Externe Werkzeuge: KI-Modul >](External_Tools_AI.de.md)
 
 **Weiterführend**<br>
-[Modul Course Planner >](Modules_Course_Planner.de.md)<br>
 [Importvorlagen >](../../manual_user/basic_concepts/Import_Templates.de.md)
 
 [Zum Seitenanfang ^](#module_taxonomy)

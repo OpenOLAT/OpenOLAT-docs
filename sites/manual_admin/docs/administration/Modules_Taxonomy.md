@@ -1,18 +1,20 @@
 # Module Taxonomy {: #module_taxonomy}
 
-In the Taxonomy module you build the indexing that the catalog, question bank, document pool, ePortfolio, Course Planner and Media Center use to organise their content. System administrators open the module in the system administration under:<br>
+In the Taxonomy module you build the taxonomies that the catalog, question bank, document pool, ePortfolio, Course Planner and Media Center use to organise their content. System administrators open the module in the system administration under:<br>
 `Administration > Modules > Taxonomy`
 
 !!! note "What is a taxonomy?"
 
-    In OpenOlat, a taxonomy is a hierarchical indexing, often with a competence approach.
+    In OpenOlat, a taxonomy is a hierarchical tree of terms, for example of disciplines or competences.
 
-    A taxonomy can be activated and used in several OpenOlat areas:
+    A taxonomy can be activated and used in six OpenOlat areas:
 
     * [Document pool](Modules_Document_pool.md)
     * [Question bank](../../manual_user/area_modules/Question_Bank/index.md)
     * [ePortfolio](eAssessment_ePortfolio.md)
     * [Catalog](Modules_Catalog_2.0.md)
+    * [Course Planner](Modules_Course_Planner.md#linked_taxonomies)
+    * [Media Center](Modules_Media_Center.md#taxonomy)
 
     How the areas choose their taxonomy and how they differ is explained on the page [Taxonomy](../../manual_user/basic_concepts/Taxonomy_Concept.md) in the user manual.
 
@@ -36,7 +38,7 @@ When you create a taxonomy, you enter a reference and a title; the description i
 
 ## Level types {: #level_types}
 
-Level types give the taxonomy structure a meaning. For example, you create the level types competence → sphere of activity → subject and assign them to each other as sub types. A level type does not have to be at the same place or on the same level of the taxonomy structure every time.
+With level types you distinguish kinds of taxonomy levels and control how levels of one kind are used in the document pool, in the ePortfolio and in the evidence of achievement. For example, you create the level types competence → sphere of activity → subject and assign them to each other as sub types. A level type does not have to be at the same place or on the same step of the taxonomy structure every time.
 
 In the tab "Level types" you create a new type with "Add new level type". Each level type carries the following entries.
 
@@ -50,19 +52,19 @@ The title of the level type applies to all languages and is used in different pl
 
 #### CSS class {: #level_type_css_class}
 
-If a matching CSS class is stored in the theme, enter it here. This way you only add icons.
+If a matching CSS class is stored in the theme, enter it here. The CSS class defines the icon with which taxonomy levels of this type appear in the document pool.
 
 #### Visible {: #level_type_visible}
 
-Defines whether all taxonomy levels of this type are visible.
+Defines whether taxonomy levels of this type appear in the document pool. Without the checkmark, the document pool hides the level and shows its sublevels one step higher. In the module Document pool, the same setting is called "Use in document pool".
 
 #### Competences {: #level_type_competences}
 
-If activated, this level type is available as a competence and can be used e.g. for competence-based keywording in ePortfolio entries.
+If activated, taxonomy levels of this type can be assigned to an entry in the ePortfolio as a competence.
 
 #### Evidence of achievement {: #level_type_achievements}
 
-Here you can activate taxonomy levels with this level type for the grouping of evidence of achievement.
+If activated, taxonomy levels of this type group the evidence of achievement in the user tools by subjects, see [Taxonomy: Subjects in the evidence of achievement](../../manual_user/basic_concepts/Taxonomy_Concept.md#evidence_of_achievements).
 
 #### Description {: #level_type_description}
 
@@ -80,7 +82,7 @@ In the tab "Levels" you create, import and export the individual taxonomy levels
 
 #### Path {: #level_path}
 
-With the path you define the position of the new taxonomy level directly.
+In the field "Path" you select from a list under which taxonomy level the new taxonomy level is placed.
 
 #### Reference {: #level_identifier}
 
@@ -88,7 +90,7 @@ Mandatory field, abbreviation for the level.
 
 #### Type {: #level_type}
 
-Here you select a level type created beforehand.
+Optionally, you select a level type created beforehand here.
 
 #### Order {: #level_sort_order}
 
@@ -104,11 +106,11 @@ Description of the taxonomy level, also per language. The catalog displays it be
 
 #### Teaser image {: #level_teaser_image}
 
-In the section "Images" you upload the image as a file. Best results with size 240x100px, maximum 2 MB.
+The catalog shows the teaser image on the tile of the taxonomy level. In the section "Images" you upload the image as a file. Best results with size 240x100px, maximum 2 MB.
 
 #### Background image {: #level_background_image}
 
-In the section "Images" you upload the image as a file. Best results with size 1324x240px, maximum 5 MB.
+The catalog shows the background image in the header of the microsite of the taxonomy level. In the section "Images" you upload the image as a file. Best results with size 1324x240px, maximum 5 MB.
 
 ![Dialog "Create new taxonomy level" with the fields Path, Reference, Type, Order, Title and Description and the section Images with Teaser image and Background image](assets/modules_taxonomy_level_create_v1_en.png){ class="shadow lightbox" title="Dialog Create new taxonomy level" }
 
@@ -117,12 +119,12 @@ The tab "Levels" then shows the hierarchical structure.
 ![Expanded list of the taxonomy ABC in the tab "Levels" with the columns Level, Reference, External ID and Sublevels](assets/modules_taxonomy_levels_overview_v1_en.png){ class="shadow lightbox" title="Levels tab of a taxonomy" }
 
 !!! tip "Competences"
-    Open a taxonomy level and add competences to users in the tab "Competences". This gives them the access rights for the individual taxonomy levels.
+    Open a taxonomy level and assign competences to users: the Teach, Have and Target competences in the tab "Competences", the Manage competence in the tab "Management". Which rights a competence opens is described in the list below.
 
-OpenOlat distinguishes four competences:
+OpenOlat distinguishes four competence types:
 
-* **Teach**: Users with the Teach competence are qualified in this area. Mostly this means they have expert knowledge that they can pass on. You assign the Teach competence manually, or an external management system enters it. This competence controls the access both in the [document pool](Modules_Document_pool.md) and in the question bank.
-* **Manage**: Users can have a managing function for certain areas of the taxonomy. They do not necessarily need the Teach competence as well. This competence is mainly used in the question bank.
+* **Teach**: Users with the Teach competence are qualified for this taxonomy level. Mostly this means they have expert knowledge that they can pass on. You assign the Teach competence manually, or an external management system enters it. This competence controls the access both in the [document pool](Modules_Document_pool.md) and in the question bank.
+* **Manage**: Users with the Manage competence manage this part of the taxonomy. They do not need the Teach competence for this. In the question bank, the Manage competence opens the access to the subjects and to final questions, in the catalog management the editing of the taxonomy level.
 * **Have**: As soon as a person assigns a competence to an entry in their [ePortfolio](../../manual_user/area_modules/Portfolio_General_Information.md) via "Add competences", OpenOlat automatically enters the Have competence for them. You assign the Have competence manually in the "Competences" tab of the taxonomy level.
 * **Target**: The person aims for this competence. They see the Target competence in the user tools under "Competences".
 
@@ -242,16 +244,16 @@ If the field "Subjects" stays empty although the AI has generated title, descrip
 [Question Bank: Overview >](../../manual_user/area_modules/Question_Bank/index.md)<br>
 [e-Assessment Administration: ePortfolio >](eAssessment_ePortfolio.md)<br>
 [Module Catalog >](Modules_Catalog_2.0.md)<br>
+[Module Course Planner >](Modules_Course_Planner.md)<br>
+[Module Media Center >](Modules_Media_Center.md)<br>
 [Taxonomy >](../../manual_user/basic_concepts/Taxonomy_Concept.md)<br>
 [Portfolio - General Information >](../../manual_user/area_modules/Portfolio_General_Information.md)<br>
 [Catalog 2.0: Overview >](../../manual_user/area_modules/catalog2.0/index.md)<br>
 [Information and settings for items in the Media Center >](../../manual_user/basic_concepts/Media_Center_Items.md)<br>
 [Content Editor: Import >](../../manual_user/basic_concepts/Content_Editor/Editor_Import.md)<br>
-[Module Media Center >](Modules_Media_Center.md)<br>
 [External tools: AI module >](External_Tools_AI.md)
 
 **Further reading**<br>
-[Module Course Planner >](Modules_Course_Planner.md)<br>
 [Import templates >](../../manual_user/basic_concepts/Import_Templates.md)
 
 [To the top of the page ^](#module_taxonomy)

@@ -2,83 +2,82 @@
 
 !!! info "Was ist der Dokumentenpool?"
 
-    Der Dokumentenpool ist eine Dokumentenbibliothek, die sich aus einer Taxonomie
-    aufbaut. Die Freigabe erfolgt über Kompetenzen. So bilden Sie zum Beispiel die
-    Ablage von Lehrmaterialien über die Kompetenz Unterrichten (Dozier-Kompetenz) ab.
+    Der Dokumentenpool ist eine Dokumentenbibliothek, deren Ordnerstruktur eine
+    Taxonomie vorgibt: Die Taxonomieebenen bilden die Ordner. Wer welche Ordner sieht
+    und wer Dokumente hochlädt, legen Kompetenzen fest. Eine Kompetenz verbindet eine
+    Person mit einer Taxonomieebene: Die Person hat sie (Haben), strebt sie an (Ziel),
+    unterrichtet sie (Unterrichten) oder verwaltet sie (Verwalten). So bilden Sie zum
+    Beispiel die Ablage von Lehrmaterialien über die Kompetenz Unterrichten
+    ("Dozier-Kompetenz") ab.
 
-    Der Dokumentenpool kann für alle OpenOlat-Benutzer:innen freigeschaltet werden, also
-    auch für Lernende.
+    Den Bereich Dokumentenpool sehen Administrator:innen und Principals (Rolle mit
+    lesendem Zugriff auf die Objekte ihrer Organisation). Ausserdem sehen ihn alle
+    Personen mit einer Kompetenz auf einer Taxonomieebene, sofern der Tab
+    "Zugangsberechtigungen" dieser Kompetenz beim Ebenentyp der Ebene den Zugriff
+    gestattet. Das können auch Lernende sein.
 
-    Die Dokumente aus dem Dokumentenpool stehen nur im Dokumentenpool zur
-    Verfügung und können nicht in einen Kurs eingebunden werden.
+    Die Dokumente stehen im Bereich Dokumentenpool zur Verfügung und, wenn
+    [WebDAV](WebDAV.de.md) eingeschaltet ist, auch über WebDAV. In einen Kurs lassen
+    sie sich nicht einbinden.
 
-    Weitere Informationen finden Sie im Kapitel
-    [Taxonomie](Modules_Taxonomy.de.md).
+    Weitere Informationen finden Sie auf der Seite
+    [Modul Taxonomie](Modules_Taxonomy.de.md). Wie der Dokumentenpool und die anderen
+    Bereiche mit Taxonomie ihre Taxonomie verwenden, erklärt die Seite
+    [Taxonomie](../../manual_user/basic_concepts/Taxonomy_Concept.de.md) im Benutzerhandbuch.
 
 Systemadministrator:innen konfigurieren den Dokumentenpool in der System-Administration unter:<br>
 `Administration > Module > Dokumentenpool`
 
-Der Dokumentenpool erscheint als eigener [Bereich](../../manual_user/area_modules/index.de.md) in der Hauptnavigation.
+Der Dokumentenpool erscheint als eigener [Bereich](../../manual_user/area_modules/index.de.md) in der Hauptnavigation, sobald er eingeschaltet und der Bereich unter `Administration > Customizing > Bereiche` aktiviert ist (siehe [Tab Dokumentenpool](#tab_document_pool)).
 
 ![Bereich Dokumentenpool in der Hauptnavigation mit der Taxonomie links und den Dokumenten der ausgewählten Ebene rechts, hier die Ordner Grammatik und Texte](assets/Dokumentenpool_beispiel_DE.png){ class="shadow lightbox" title="Bereich Dokumentenpool in der Hauptnavigation" }
 
 ## Tab Dokumentenpool [:octicons-tag-16:{ title="ab Release 12.2 (OO-3055)" }](https://track.frentix.com/issue/OO-3055) {: #tab_document_pool}
 
-Im Tab "Dokumentenpool" kann der Dokumentenpool eingeschaltet werden. In der
-Hauptnavigation wird er jedoch erst sichtbar, wenn zusätzlich der Bereich "Dokumentenpool" aktiviert ist. Das geschieht in der System-Administration unter:<br>
+Im Tab "Dokumentenpool" schalten Sie den Dokumentenpool mit der Checkbox "Dokumentenpool einschalten" ein. Danach erscheinen die übrigen Felder des Tabs sowie die Tabs "Zugangsberechtigungen" und "Infoseite". In der Hauptnavigation wird der Dokumentenpool erst sichtbar, wenn zusätzlich der Bereich "Dokumentenpool" aktiviert ist. Das geschieht in der System-Administration unter:<br>
 `Administration > Customizing > Bereiche`
 
-Hier kann anschliessend der WebDAV Mountpunkt definiert
-werden. Dann muss die Taxonomie ausgewählt werden. Den Inhalt der Taxonomie
-definieren Sie in der System-Administration unter `Administration > Module > Taxonomie`.
+Im Feld "WebDAV Mountpunkt" legen Sie den Namen fest, unter dem der Dokumentenpool über WebDAV erreichbar ist. Im Feld "Taxonomie" wählen Sie die Taxonomie, deren Taxonomieebenen die Ordnerstruktur bilden. Beide Felder sind Pflichtfelder. Den Inhalt der Taxonomie definieren Sie in der System-Administration unter `Administration > Module > Taxonomie`. Die Dokumente gehören zu den Taxonomieebenen: Wählen Sie später eine andere Taxonomie, zeigt der Dokumentenpool deren Taxonomieebenen mit deren Dokumenten.
 
-Zudem können Vorlagen aktiviert werden. Die Vorlagen werden dann im
-Dokumentenpool als oberster Eintrag der Navigation links angezeigt. Dort können
-Administrator:innen Dokumente hochladen und allen zur Verfügung stellen,
-unabhängig von ihren Zugriffsrechten im Dokumentenpool.
+Mit "Vorlagen aktivieren" erscheint im Dokumentenpool der Ordner "Vorlagen" als oberster Eintrag der Navigation links. Dort laden Administrator:innen und Systemadministrator:innen Dokumente hoch, die alle lesen, die den Dokumentenpool öffnen, unabhängig von ihren Kompetenzen.
 
 ![Checkbox Dokumentenpool einschalten, Felder WebDAV Mountpunkt und Taxonomie sowie Checkbox Vorlagen aktivieren](assets/modules_document_pool_tab_document_pool_v1_de.png){ class="shadow lightbox" title="Tab Dokumentenpool in der System-Administration · 2026.10.09" }
 
 ## Tab Zugangsberechtigungen {: #tab_permissions}
 
-Hier können nun die Rechte für die einzelnen Ebenentypen aus der Taxonomie
-definiert werden. Damit hier ein Kompetenztyp erscheint, muss er also zuerst
-in der System-Administration unter `Administration > Module > Taxonomie` im Tab "Ebenentypen" erfasst werden.
+Wer welche Dokumente lesen und hochladen darf, legen Sie im Tab "Zugangsberechtigungen" je Ebenentyp fest. Jede Taxonomieebene kann einen Ebenentyp tragen, etwa "Fach"; die Einstellungen eines Ebenentyps gelten für alle Taxonomieebenen dieses Typs. Für jeden Ebenentyp der gewählten Taxonomie zeigt der Tab einen eigenen Block. Die Oberfläche nennt den Ebenentyp hier Kompetenztyp: Der Titel des Blocks lautet Kompetenztyp, gefolgt vom Titel des Ebenentyps, zum Beispiel Kompetenztyp "Fach". Ebenentypen wie "Handlungsfeld" und "Fach" legen Sie in der System-Administration unter `Administration > Module > Taxonomie` im Tab "Ebenentypen" an.
 
-  * **In Dokumentenpool verwenden:** Mit dieser Option wird definiert, ob dieser Kompetenztyp im Dokumentenpool auftaucht.
-  * **Dokumente einschalten:** Nur wenn diese Option aktiviert ist, können auf dieser Ebene Dokumente hochgeladen werden. Ansonsten wird diese Ebene als Struktur ohne Ordnerinhalte abgebildet.
-  * **Verwalter:innen-Kompetenz:** Verwaltung zulassen oder nicht
-  * **Kompetenz Unterrichten (Dozier-Kompetenz):** In der Kompetenz Unterrichten können die Zugriffsrechte auf die einzelnen Ebenen im Dokumentenpool definiert werden. Als erstes wird ausgewählt, ob die Personen mit der Kompetenz Unterrichten lesenden Zugriff auf diese Ebene erhalten. Wenn ja, können diese Benutzer:innen die Inhalte auf dieser Ebene lesen. Ausserdem kann mit einer Zahl definiert werden, auf wie viele übergeordnete Taxonomieebenen der lesende Zugriff zusätzlich gestattet werden soll.<br>
-    Wenn zusätzlich noch "Schreibender Zugriff gestatten" aktiviert wird, können diese Benutzer:innen auch Dokumente hochladen.
-  * **Haben-Kompetenz:** lesenden Zugriff gestatten oder nicht
-  * **Ziel-Kompetenz:** lesenden Zugriff gestatten oder nicht
+Jeder Block bietet diese Einstellungen:
 
-Diese Einstellungen müssen nun für alle definierten Kompetenztypen wiederholt
-werden.
+  * **In Dokumentenpool verwenden:** Legt fest, ob Taxonomieebenen dieses Typs im Dokumentenpool erscheinen. Ohne Häkchen blendet der Dokumentenpool die Ebene aus und zeigt ihre Unterebenen eine Stufe höher an, und OpenOlat setzt beim Speichern alle übrigen Einstellungen des Blocks zurück. Die Einstellung ist dieselbe wie "Sichtbar" beim Ebenentyp im Modul Taxonomie: Ein Häkchen hier setzt auch dort das Häkchen.
+  * **Dokumente einschalten:** Nur mit Häkchen erhält eine Taxonomieebene dieses Typs einen Ordner, in den sich Dokumente hochladen lassen. Ohne Häkchen gliedert die Ebene nur die Struktur.
+  * **Verwalter:innen-Kompetenz:** Mit "Verwaltung zulassen" lesen Personen mit der Kompetenz Verwalten die Dokumente der Taxonomieebene und laden Dokumente hoch.
+  * **Dozier-Kompetenz:** Mit "Lesender Zugriff gestatten" lesen Personen mit der Kompetenz Unterrichten die Dokumente der Taxonomieebene. In das Feld zwischen "Lesender Zugriff zusätzlich auch auf" und "übergeordnete Ebene/n gestatten" tragen Sie eine Zahl ein: So viele übergeordnete Taxonomieebenen dürfen diese Personen zusätzlich lesen; die Zahl gilt nur für den lesenden Zugriff. Mit "Schreibender Zugriff gestatten" laden sie auch Dokumente hoch. Setzen Sie dafür beide Häkchen: Den Ordner zeigt der Dokumentenpool nur mit lesendem Zugriff.
+  * **Haben-Kompetenz:** Mit "Lesender Zugriff gestatten" lesen Personen mit der Kompetenz Haben die Dokumente der Taxonomieebene.
+  * **Ziel-Kompetenz:** Mit "Lesender Zugriff gestatten" lesen Personen mit der Kompetenz Ziel die Dokumente der Taxonomieebene.
 
-Zudem muss den Benutzer:innen die entsprechende Kompetenz zugewiesen werden. Dies
-geschieht entweder über die Synchronisation aus einem externen
-System oder direkt im OpenOlat. Im OpenOlat ist dies
-entweder in der Benutzerverwaltung oder in der System-Administration unter `Administration > Module > Taxonomie` möglich.
+Rechte, die eine Person auf einer Taxonomieebene hat, gelten auch auf allen Unterebenen, unabhängig von deren Ebenentyp. Die Einstellungen aller Blöcke übernehmen Sie mit "Speichern".
 
-Welche Kompetenztypen hier erscheinen, hängt von den Ebenentypen Ihrer Taxonomie
-ab, zum Beispiel "Handlungsfeld" und "Fach".
+Verwaltet ein externes System einen Ebenentyp, lassen sich diese Einstellungen hier nicht ändern: "In Dokumentenpool verwenden" sperrt das managed Flag "visibility", die übrigen Einstellungen sperrt "librarySettings". Mehr dazu: [REST API: Extern verwaltete (managed) Objekte](REST_API.de.md#managed)
 
-![Alle Optionen eines Kompetenztyps, bei der Dozier-Kompetenz zusätzlich übergeordnete Ebenen und schreibender Zugriff](assets/modules_document_pool_tab_permissions_v1_de.png){ class="shadow lightbox" title="Tab Zugangsberechtigungen in der System-Administration · 2026.10.09" }
+Den Zugang zu den Ordnern einer Taxonomieebene erhält eine Person mit einer Kompetenz auf dieser Taxonomieebene. Kompetenzen weisen Sie in der System-Administration unter `Administration > Module > Taxonomie` bei der Taxonomieebene zu: die Kompetenzen Unterrichten, Haben und Ziel im Tab "Kompetenzen", die Kompetenz Verwalten im Tab "Verwaltung". In der Benutzerverwaltung weisen Sie alle vier Kompetenzen im Tab "Kompetenzen" eines Kontos zu. Ein externes System trägt Kompetenzen über die [REST API](REST_API.de.md) ein.
+
+![Alle Einstellungen im Block Kompetenztyp Top Level, bei der Dozier-Kompetenz zusätzlich übergeordnete Ebenen und schreibender Zugriff](assets/modules_document_pool_tab_permissions_v1_de.png){ class="shadow lightbox" title="Tab Zugangsberechtigungen in der System-Administration · 2026.10.09" }
 
 ## Tab Infoseite [:octicons-tag-16:{ title="ab Release 12.3 (OO-3227)" }](https://track.frentix.com/issue/OO-3227) {: #tab_info_page}
 
-Zum Schluss kann eine Infoseite gestaltet werden. Diese erscheint auf der
-obersten Ebene des Dokumentenpools. Es empfiehlt sich, hier beispielsweise
-eine Anleitung zum Gebrauch des Dokumentenpools zu hinterlegen.
+Wer den Dokumentenpool öffnet, sieht auf der obersten Ebene die Infoseite. Hinterlegen Sie dort zum Beispiel eine Anleitung zum Gebrauch des Dokumentenpools. Im Tab "Infoseite" legen Sie die Seite mit "Infoseite erstellen" an und ändern sie später mit "Infoseite bearbeiten". Fehlt die Infoseite, zeigt der Dokumentenpool an ihrer Stelle den Hinweis, die Systemadministration um eine Infoseite zu bitten.
 
 ![Infoseite auf der obersten Ebene des Bereichs Dokumentenpool mit dem Willkommenstext](assets/Dokumentenpool_Infoseite.png){ class="shadow lightbox" title="Infoseite des Bereichs Dokumentenpool" }
 
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[WebDAV >](WebDAV.de.md)<br>
 [Modul Taxonomie >](Modules_Taxonomy.de.md)<br>
-[Bereiche und Module >](../../manual_user/area_modules/index.de.md)
+[Taxonomie >](../../manual_user/basic_concepts/Taxonomy_Concept.de.md)<br>
+[Bereiche und Module >](../../manual_user/area_modules/index.de.md)<br>
+[REST API >](REST_API.de.md)
 
 **Weiterführend**<br>
 [Customizing: Übersicht >](Customizing.de.md)

@@ -346,15 +346,17 @@ Den Reiter zeigt OpenOlat nur bei eingeschaltetem Modul "Termine / Absenzen", in
 [zum Seitenanfang ^](#user_configuration)
 
 
-### Kompetenzen
+### Kompetenzen {: #competences}
 
-Im Reiter "Kompetenzen" ordnen Sie der Person Kompetenzen zu. Jede Kompetenz hat einen Kompetenztyp: "Verwalten", "Unterrichten" ("Dozieren"), "Haben" oder "Ziel". Was die einzelnen Kompetenztypen bewirken, erklärt die Seite [Taxonomie](../../manual_user/basic_concepts/Taxonomy_Concept.de.md#competences) im Benutzerhandbuch.
+Soll eine Person im Fragenpool die Fachbereiche sehen, die sie unterrichtet oder verwaltet, oder wollen Sie festhalten, welches Fach sie unterrichtet, beherrscht oder anstrebt, ordnen Sie ihr im Reiter "Kompetenzen" Kompetenzen zu. Eine Kompetenz verbindet die Person mit einer Taxonomieebene, also einem einzelnen Begriff einer Taxonomie, zum Beispiel einem Fach. Jede Kompetenz hat einen Kompetenztyp: "Verwalten", "Unterrichten" ("Dozieren"), "Haben" oder "Ziel". Was die einzelnen Kompetenztypen bewirken, erklärt die Seite [Taxonomie](../../manual_user/basic_concepts/Taxonomy_Concept.de.md#competences) im Benutzerhandbuch.
+
+Für jeden Kompetenztyp gibt es im Reiter eine eigene Schaltfläche, zum Beispiel "Haben" hinzufügen. Darüber wählen Sie die Taxonomieebene aus. Die Schaltfläche für den Kompetenztyp "Unterrichten" heisst "Dozieren" hinzufügen. Die Spalte "Typ" der Liste zeigt den Kompetenztyp jeder Kompetenz. Bei einer Kompetenz, die Sie mit "Dozieren" hinzufügen, steht dort "Unterrichten".
 
 Den Reiter zeigt OpenOlat nur bei eingeschaltetem Modul "Taxonomie", in der System-Administration unter `Administration > Module > Taxonomie`. Ihn erreichen Administrator:innen, Benutzerverwalter:innen, Rollenverwalter:innen und Principals; Kompetenzen zuordnen können Administrator:innen, Benutzerverwalter:innen und Rollenverwalter:innen.
 
-Dieselbe Kompetenz weisen Administrator:innen mehreren Personen in einem Schritt zu, in der System-Administration über die Taxonomieebene:<br>
-`Administration > Module > Taxonomie > "Titel der Taxonomie" > Tab "Ebenen" > "Titel der Ebene" > Tab "Kompetenzen"`<br>
-Den Kompetenztyp "Verwalten" vergeben sie in derselben Ebene im Tab "Verwaltung".
+Dieselbe Kompetenz weisen Systemadministrator:innen mehreren Personen in einem Schritt zu, in der System-Administration an der Taxonomieebene:<br>
+`Administration > Module > Taxonomie > "Titel der Taxonomie" > Tab "Ebenen" > "Titel der Taxonomieebene" > Tab "Kompetenzen"`<br>
+Den Kompetenztyp "Verwalten" vergeben sie an derselben Taxonomieebene im Tab "Verwaltung".
 
 [zum Seitenanfang ^](#user_configuration)
 

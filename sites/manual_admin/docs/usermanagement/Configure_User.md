@@ -346,15 +346,17 @@ OpenOlat only shows the tab when the "Events / Absences" module is switched on, 
 [To the top of the page ^](#user_configuration)
 
 
-### Competences
+### Competences {: #competences}
 
-In the "Competences" tab you assign competences to the person. Each competence has a competence type: "Manage", "Teach", "Have" or "Target". What each competence type does is explained on the page [Taxonomy](../../manual_user/basic_concepts/Taxonomy_Concept.md#competences) in the user manual.
+If a person is to see the subjects in the question bank that they teach or manage, or if you want to record which discipline the person teaches, masters or aims for, assign competences to the person in the "Competences" tab. A competence links the person to a taxonomy level, i.e. a single term of a taxonomy, for example a discipline. Each competence has a competence type: "Manage", "Teach", "Have" or "Target". What each competence type does is explained on the page [Taxonomy](../../manual_user/basic_concepts/Taxonomy_Concept.md#competences) in the user manual.
+
+The tab offers a button of its own for each competence type, for example Add "Have". With it you select the taxonomy level. The column "Type" of the list shows the competence type of each competence.
 
 OpenOlat only shows the tab when the "Taxonomy" module is switched on, in the system administration under `Administration > Modules > Taxonomy`. Administrators, user managers, roles managers and principals reach it; administrators, user managers and roles managers can assign competences.
 
-Administrators assign the same competence to several people in one step, in the system administration via the taxonomy level:<br>
-`Administration > Modules > Taxonomy > "Title of the taxonomy" > Tab "Levels" > "Title of the level" > Tab "Competences"`<br>
-They assign the competence type "Manage" in the same level in the "Management" tab.
+System administrators assign the same competence to several people in one step, in the system administration on the taxonomy level:<br>
+`Administration > Modules > Taxonomy > "Title of the taxonomy" > Tab "Levels" > "Title of the taxonomy level" > Tab "Competences"`<br>
+They assign the competence type "Manage" on the same taxonomy level in the "Management" tab.
 
 [To the top of the page ^](#user_configuration)
 

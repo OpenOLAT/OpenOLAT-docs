@@ -106,7 +106,7 @@ The manually added implementations can be sorted by clicking on the double arrow
 
 ### Tab Filters [:octicons-tag-16:{ title="from Release 17.2 (OO-6326)" }](https://track.frentix.com/issue/OO-6326) {: #tab_filter}
 
-So that people quickly find the right offer in a long list, they refine the list with filters or the search. In the "Filters" tab you define which filters are available on the microsites and the search results page. Depending on the configuration of OpenOlat, these filters are available: "Taxonomy sublevel", "Taxonomy level", "Offer type", "Implementation format", "Time period", "Execution period", "Location", "License", "Main language", "Learning resource type", "Author" and "Expenditure of work".
+So that people quickly find the right offer in a long list, they refine the list with filters or the search. In the "Filters" tab you define which filters are available on the microsites and the search results page. Depending on the configuration of OpenOlat, these filters are available: "Subjects", "Taxonomy level", "Offer type", "Implementation format", "Time period", "Execution period", "Location", "License", "Main language", "Learning resource type", "Author" and "Expenditure of work".
 
 ### Tab Layout {: #tab_layout}
 

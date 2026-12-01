@@ -2,12 +2,12 @@
 
 Viele Organisationen ordnen ihr Angebot nach Fächern, Themen oder Kompetenzen: Kurse im Katalog, Fragen im Fragenpool, Medien im Media Center. Ohne gemeinsame Ordnung führt jeder Bereich eigene Schlagworte, und dieselbe Sache heisst an jeder Stelle anders. Eine Taxonomie legt diese Ordnung einmal zentral fest. Für jeden Bereich bestimmen danach Systemadministrator:innen in der System-Administration, welche Taxonomie dort gilt.
 
-Diese Seite erklärt, wie eine Taxonomie aufgebaut ist und wie sie wirkt: an Kursen, Durchführungen, Fragen und Medien als Fachbereich, im Katalog als Launcher und Filter, bei Personen als Kompetenz. Wie Sie eine Taxonomie in einem einzelnen Bereich nutzen, beschreiben die Seiten dieses Bereichs. Taxonomien richten Systemadministrator:innen in der System-Administration ein.
+Diese Seite erklärt, wie eine Taxonomie aufgebaut ist und wo OpenOlat sie verwendet: an Kursen, Durchführungen, Fragen und Medien als Fachbereich, im Katalog als Launcher und Filter, im Dokumentenpool als Ordnerstruktur, bei Personen als Kompetenz. Wie Sie eine Taxonomie in einem einzelnen Bereich nutzen, beschreiben die Seiten dieses Bereichs. Taxonomien richten Systemadministrator:innen in der System-Administration ein.
 
 
 ## Was ist eine Taxonomie? {: #what_is_a_taxonomy}
 
-Eine Taxonomie ist ein hierarchischer Baum von Begriffen. Oben stehen allgemeine Begriffe, darunter immer genauere. Eine Taxonomie nach Fächern kann zum Beispiel so aussehen:
+Eine Taxonomie ist eine Ordnung von Begriffen in mehreren Stufen, ähnlich einem Inhaltsverzeichnis. Oben stehen allgemeine Begriffe, darunter immer genauere. Jeder Begriff steht unter genau einem übergeordneten Begriff, so entsteht ein hierarchischer Baum. Eine Taxonomie nach Fächern kann zum Beispiel so aussehen:
 
 - Sprachen
     - Deutsch
@@ -16,7 +16,7 @@ Eine Taxonomie ist ein hierarchischer Baum von Begriffen. Oben stehen allgemeine
     - Mathematik
     - Biologie
 
-Mit diesen Begriffen ordnen Sie Lernressourcen, Durchführungen, Fragen und Medien ein und beschreiben, was Personen können oder unterrichten. Mit der Lernzieltaxonomie nach Bloom hat die Taxonomie in OpenOlat nichts zu tun: sie ist ein Ordnungsbaum, keine Stufenlehre für Lernziele.
+Mit diesen Begriffen ordnen Sie Lernressourcen, Durchführungen, Fragen und Medien ein und beschreiben, was Personen können oder unterrichten. Mit der Lernzieltaxonomie nach Bloom teilt die Taxonomie in OpenOlat nur den Namen: sie ordnet Begriffe in einem Baum und stuft keine Lernziele ein.
 
 OpenOlat führt beliebig viele Taxonomien nebeneinander, etwa eine nach Fächern für den Katalog und eine nach Kompetenzen für das ePortfolio.
 
@@ -30,9 +30,11 @@ Wer eine Taxonomie einrichtet oder in einem Bereich nutzt, trifft auf vier Begri
 | Begriff | Was es ist | Beispiel |
 |---|---|---|
 | Taxonomie | der ganze Baum, mit Titel und Kennzeichen | «Fächer» |
-| Taxonomieebene | ein Knoten im Baum, mit Titel, Beschreibung und optional Bildern | «Sprachen», darunter «Englisch» |
-| Ebenentyp | die Art einer Taxonomieebene. Er legt fest, ob Ebenen dieses Typs sichtbar sind, als Kompetenz dienen und Leistungsnachweise gruppieren | «Handlungsfeld», «Fach» |
-| Kompetenz | die Verbindung einer Person mit einer Taxonomieebene, mit einem von vier Kompetenztypen | eine Person unterrichtet «Englisch» |
+| Taxonomieebene | ein einzelner Begriff im Baum, mit Titel, Beschreibung und optional Bildern | «Sprachen», darunter «Englisch» |
+| Ebenentyp | die Art einer Taxonomieebene. Er legt fest, ob Ebenen dieses Typs im Dokumentenpool erscheinen, als Kompetenz dienen und Leistungsnachweise gruppieren | «Handlungsfeld», «Fach» |
+| Kompetenz | die Verbindung einer Person mit einer Taxonomieebene, mit einem von vier Kompetenztypen, siehe [Kompetenzen](#competences) | eine Person unterrichtet «Englisch» |
+
+Trotz ihres Namens ist eine Taxonomieebene keine Stufe des Baums, sondern ein einzelner Begriff darin. «Sprachen» und «MINT» sind zwei Taxonomieebenen auf derselben Stufe. «Deutsch» und «Englisch» stehen unter «Sprachen» und heissen deshalb Unterebenen von «Sprachen».
 
 !!! info "Wichtig"
 
@@ -43,28 +45,28 @@ Wer eine Taxonomie einrichtet oder in einem Bereich nutzt, trifft auf vier Begri
 [Zum Seitenanfang ^](#taxonomy_concept)
 
 
-## Wie eine Taxonomie wirkt {: #how_it_works}
+## Fachbereich und Kompetenz {: #how_it_works}
 
 Wer eine Taxonomie einmal pflegt, nutzt jede ihrer Taxonomieebenen an zwei Stellen: an Objekten und an Personen.
 
 - **An Objekten** heisst sie Fachbereich. Autor:innen ordnen Kurse, Fragen und Medien Fachbereichen zu, Kursplaner:innen die Durchführungen. Über die Fachbereiche finden Personen Angebote im Katalog, grenzen Listen mit Filtern ein und werten Ergebnisse aus.
-- **An Personen** heisst sie Kompetenz. Eine Kompetenz zeigt, ob eine Person ein Fach anstrebt, beherrscht, unterrichtet oder verwaltet. Im Fragenpool öffnet sie den Zugang zu den Fachbereichen.
+- **An Personen** heisst sie Kompetenz. Eine Kompetenz zeigt, ob eine Person ein Fach anstrebt, beherrscht, unterrichtet oder verwaltet. Die Kompetenzen Unterrichten und Verwalten öffnen im Fragenpool den Zugang zu den Fachbereichen. Im Dokumentenpool öffnen Kompetenzen den Zugang zu den Dokumenten einer Taxonomieebene, je nach Einstellung des Ebenentyps.
 
-In welchen Bereichen eine Taxonomie wirkt, legen Systemadministrator:innen je Bereich fest, siehe [Wo Taxonomie wirkt](#areas). Ihre Kompetenzen sieht eine Person unabhängig davon in den persönlichen Werkzeugen unter "Kompetenzen", aus allen Taxonomien.
+In welchen Bereichen eine Taxonomie zur Auswahl steht, legen Systemadministrator:innen je Bereich fest, siehe [Bereiche mit Taxonomie](#areas). Ihre Kompetenzen sieht eine Person unabhängig davon in den persönlichen Werkzeugen unter "Kompetenzen", aus allen Taxonomien.
 
-![Eine Taxonomieebene wirkt an Objekten als Fachbereich und an Personen als Kompetenz](assets/taxonomy_concept_how_it_works_v2_de.svg){ class="shadow lightbox" title="Fachbereich und Kompetenz · 2026.11.05" }
+![Eine Taxonomieebene dient an Objekten als Fachbereich und an Personen als Kompetenz](assets/taxonomy_concept_how_it_works_v2_de.svg){ class="shadow lightbox" title="Fachbereich und Kompetenz · 2026.11.05" }
 
 [Zum Seitenanfang ^](#taxonomy_concept)
 
 
-## Wo Taxonomie wirkt {: #areas}
+## Bereiche mit Taxonomie {: #areas}
 
 Damit in einem Bereich Fachbereiche zur Auswahl stehen, sind in der System-Administration zwei Schritte nötig:
 
 1. Eine Taxonomie anlegen und darin Taxonomieebenen erstellen, unter `Administration > Module > Taxonomie`. Der Fragenpool ist die Ausnahme: Für ihn hat OpenOlat die Taxonomie "Question pool" schon angelegt, zunächst ohne Taxonomieebenen, siehe [Fragenpool](#question_pool).
-2. Die Taxonomie in jedem Bereich auswählen, in dem sie wirken soll. Jeder Bereich hat dafür eine eigene Einstellung, siehe Tabelle.
+2. Die Taxonomie in jedem Bereich auswählen, in dem sie gelten soll. Jeder Bereich hat dafür eine eigene Einstellung, siehe Tabelle.
 
-Wenn Sie in einem Bereich keine Fachbereiche zur Auswahl sehen, haben Systemadministrator:innen dort noch keine Taxonomie ausgewählt. Welche Taxonomie in welchen Bereichen ausgewählt ist, zeigt die Übersicht in der System-Administration unter `Administration > Module > Taxonomie`, etwa für die Bereiche "Lernressourcen / Katalog" und "Course Planner". [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9185)" }](https://track.frentix.com/issue/OO-9185){:target="_blank"}
+Wenn Sie in einem Bereich keine Fachbereiche zur Auswahl sehen, haben Systemadministrator:innen dort noch keine Taxonomie ausgewählt, oder die ausgewählte Taxonomie hat noch keine Taxonomieebenen. Für Kurse ist das der Bereich "Lernressourcen / Katalog". Wenden Sie sich in diesem Fall an Ihre Organisation. Welche Taxonomie in welchen Bereichen ausgewählt ist, zeigt die Übersicht in der System-Administration unter `Administration > Module > Taxonomie` für alle sechs Bereiche der Tabelle. [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9185)" }](https://track.frentix.com/issue/OO-9185){:target="_blank"}
 
 | Bereich | Wozu die Taxonomie dient | Wo Systemadministrator:innen sie in der System-Administration auswählen |
 |---|---|---|
@@ -73,6 +75,7 @@ Wenn Sie in einem Bereich keine Fachbereiche zur Auswahl sehen, haben Systemadmi
 | Fragenpool | Fachbereiche von Fragen | `Administration > e-Assessment > Fragenpool`, Schalter "Fachbereiche". Das Feld "Taxonomie" zeigt die Taxonomie "Question pool", sie ist fest zugeordnet. |
 | ePortfolio | Kompetenzen in Portfolioeinträgen | `Administration > e-Assessment > ePortfolio`, Schalter "Taxonomieverknüpfung einschalten" und Feld "Verknüpfte Taxonomien" |
 | Media Center | Feld "Themen/Fachbereiche" eines Mediums | `Administration > Module > Media Center`, Feld "Verknüpfte Taxonomien"; ohne Auswahl gelten die Taxonomien von Lernressourcen / Katalog |
+| Dokumentenpool | Ordnerstruktur des Dokumentenpools, ein Ordner je Taxonomieebene; den Zugang regeln die Kompetenzen | `Administration > Module > Dokumentenpool`, Feld "Taxonomie", eine Taxonomie |
 
 Drei weitere Funktionen haben keine eigene Einstellung. Sie verwenden die Taxonomie eines Bereichs aus der Tabelle. Fachbereiche gibt es dort deshalb nur, wenn dieser Bereich eine Taxonomie ausgewählt hat:
 
@@ -80,13 +83,13 @@ Drei weitere Funktionen haben keine eigene Einstellung. Sie verwenden die Taxono
 - **Kursbaustein "Übung"**: Er verwendet die Taxonomie des Fragenpools.
 - **Qualitätsmanagement**: Eine Datenerhebung übernimmt die Fachbereiche des Kurses oder des Elements im Course Planner, zu dem sie gehört.
 
-![Fünf Bereiche mit eigener Taxonomie-Einstellung und drei Bereiche, die deren Taxonomien übernehmen](assets/taxonomy_concept_areas_v2_de.svg){ class="shadow lightbox" title="Bereiche, in denen eine Taxonomie wirkt · 2026.11.05" }
+![Fünf Bereiche mit eigener Taxonomie-Einstellung und drei Bereiche, die deren Taxonomien übernehmen](assets/taxonomy_concept_areas_v2_de.svg){ class="shadow lightbox" title="Bereiche, die eine Taxonomie verwenden · 2026.11.05" }
 
 Die Bereiche teilen ihre Auswahl nicht. Was für Lernressourcen / Katalog ausgewählt ist, steht im Course Planner nicht automatisch zur Verfügung. Wer Kurse, Durchführungen und Medien nach denselben Fächern ordnen will, wählt dieselbe Taxonomie in jedem dieser Bereiche aus.
 
 Zwei Bereiche verhalten sich anders:
 
-- <a id="question_pool"></a>**Fragenpool**: OpenOlat legt für den Fragenpool die Taxonomie "Question pool" an. Sie ist zunächst leer und lässt sich nicht gegen eine andere austauschen. Ihre Taxonomieebenen heissen im Fragenpool Fachbereiche. Mit "Neue Taxonomieebene erstellen" entstehen sie an drei Orten: Systemadministrator:innen erstellen sie in der System-Administration unter `Administration > Module > Taxonomie` in der Taxonomie "Question pool" und unter `Administration > e-Assessment > Fragenpool` im Tab "Fachbereiche", Administrator:innen im Fragenpool unter `Fragenpool > Administration > Fachbereich`. Im Fragenpool dürfen das auch Poolverwalter:innen, wenn Systemadministrator:innen ihnen erlauben, die Einstellungen "Fachbereiche" zu bearbeiten. Neue Fachbereiche können Sie jederzeit hinzufügen. In den anderen Bereichen steht die Taxonomie "Question pool" wie jede andere Taxonomie zur Auswahl.
+- <a id="question_pool"></a>**Fragenpool**: OpenOlat legt für den Fragenpool die Taxonomie "Question pool" an. Sie ist zunächst leer und lässt sich nicht gegen eine andere austauschen. Ihre Taxonomieebenen heissen im Fragenpool Fachbereiche. Mit "Neue Taxonomieebene erstellen" entstehen sie an drei Orten: Systemadministrator:innen erstellen sie in der System-Administration unter `Administration > Module > Taxonomie` in der Taxonomie "Question pool" und unter `Administration > e-Assessment > Fragenpool` im Tab "Fachbereiche", Administrator:innen im Fragenpool unter `Fragenpool > Administration > Fachbereich`. Im Fragenpool dürfen das auch Poolverwalter:innen, wenn Systemadministrator:innen ihnen erlauben, die Einstellungen "Fachbereiche" zu bearbeiten. Neue Fachbereiche lassen sich jederzeit hinzufügen. In den anderen Bereichen steht die Taxonomie "Question pool" wie jede andere Taxonomie zur Auswahl.
 - **Media Center**: Wenn die Übersicht in der System-Administration unter `Administration > Module > Taxonomie` beim Media Center "nicht aktiviert" zeigt, Medien aber trotzdem Fachbereiche erhalten, ist für das Media Center keine Taxonomie verknüpft. Es nutzt dann die Taxonomien von Lernressourcen / Katalog.
 
 [Zum Seitenanfang ^](#taxonomy_concept)
@@ -109,9 +112,9 @@ Bei einem Bild im Media Center kann die KI den Fachbereich vorschlagen, siehe [a
 
 Im Katalog wird aus der Taxonomie eine Navigation, über die Personen Angebote nach Fächern finden. Die Startseite des Katalogs besteht aus Abschnitten, den Launchern. Ein Launcher vom Typ "Taxonomieebene" zeigt Taxonomieebenen als Kacheln. Im Feld "Typ" wählen Systemadministrator:innen, ob sich der Launcher auf eine ganze Taxonomie oder auf eine einzelne Taxonomieebene bezieht. Der Launcher zeigt deren direkte Unterebenen, siehe [Modul Katalog: Tab Startseite](../../manual_admin/administration/Modules_Catalog_2.0.de.md#tab_start_page).
 
-Ein Klick auf eine Kachel öffnet die Microsite dieser Taxonomieebene. Ihr Kopf zeigt das Hintergrund Bild, den Titel der Ebene und, wenn die Ebene einen hat, ihren Ebenentyp. Darunter folgen die Beschreibung der Ebene, die Kacheln ihrer Unterebenen und die Angebote mit diesem Fachbereich.
+Ein Klick auf eine Kachel öffnet die Microsite dieser Taxonomieebene. Ihr Kopf zeigt das Hintergrundbild, den Titel der Ebene und, wenn die Ebene einen hat, ihren Ebenentyp. Darunter folgen die Beschreibung der Ebene, die Kacheln ihrer Unterebenen und die Angebote mit diesem Fachbereich.
 
-![Die Microsite MINT zeigt im Kopf das Hintergrund Bild, darunter die Beschreibung und die Kachel der Unterebene Mathematik](assets/taxonomy_concept_microsite_v1_de.png){ class="shadow lightbox" title="Microsite der Taxonomieebene MINT im Katalog · 2026.10.09" }
+![Die Microsite MINT zeigt im Kopf das Hintergrundbild, darunter die Beschreibung und die Kachel der Unterebene Mathematik](assets/taxonomy_concept_microsite_v1_de.png){ class="shadow lightbox" title="Microsite der Taxonomieebene MINT im Katalog · 2026.10.09" }
 
 ![Eine Taxonomie mit Fachbereichen an Kursen wird zu Kacheln auf der Katalog-Startseite und zu Microsites](assets/taxonomy_concept_catalog_v1_de.svg){ class="shadow lightbox" title="Vom Taxonomiebaum zur Katalogseite · 2026.10.08" }
 
@@ -119,9 +122,9 @@ Drei Regeln bestimmen, was der Launcher zeigt:
 
 - **Nur Ebenen mit Angeboten**: Wenn Sie eine Taxonomieebene im Launcher oder auf einer Microsite nicht als Kachel sehen, hat weder sie noch eine ihrer Unterebenen ein Angebot im Katalog. Die Kachel erscheint, sobald ein Angebot diesen Fachbereich trägt.
 - **Reihenfolge**: Die Kacheln stehen in der Reihenfolge des Felds "Sortierung" der Taxonomieebenen. Ebenen ohne Sortierung folgen alphabetisch nach Titel.
-- **Bilder**: Die Kachel zeigt das Teaser Bild der Taxonomieebene, der Kopf der Microsite ihr Hintergrund Bild. Beide Bilder gehören zur Taxonomieebene, siehe [Modul Taxonomie](../../manual_admin/administration/Modules_Taxonomy.de.md).
+- **Bilder**: Die Kachel zeigt das Teaserbild der Taxonomieebene, der Kopf der Microsite ihr Hintergrundbild. Beide Bilder gehören zur Taxonomieebene, siehe [Modul Taxonomie](../../manual_admin/administration/Modules_Taxonomy.de.md).
 
-![Der Launcher Fächer zeigt die Taxonomieebenen Sprachen und MINT als Kacheln mit ihrem Teaser Bild](assets/taxonomy_concept_launcher_v1_de.png){ class="shadow lightbox" title="Startseite des Katalogs · 2026.10.09" }
+![Der Launcher Fächer zeigt die Taxonomieebenen Sprachen und MINT als Kacheln mit ihrem Teaserbild](assets/taxonomy_concept_launcher_v1_de.png){ class="shadow lightbox" title="Startseite des Katalogs · 2026.10.09" }
 
 ### Durchführungen im Katalog [:octicons-tag-16:{ title="ab Release 20.0.0 (OO-8301)" }](https://track.frentix.com/issue/OO-8301){:target="_blank"} {: #catalog_course_planner}
 
@@ -170,16 +173,18 @@ Wer die Ergebnisse von Datenerhebungen für ein einzelnes Fach auswerten will, g
 
 ## Kompetenzen {: #competences}
 
-Wer wissen will, wer ein Fach unterrichtet, verwaltet oder beherrscht, findet das an den Kompetenzen. Eine Kompetenz verbindet eine Person mit einer Taxonomieebene. Der Kompetenztyp sagt, in welcher Beziehung die Person zu dieser Ebene steht. Eine Kompetenz kann ein Verfalldatum tragen.
+Wer wissen will, wer ein Fach unterrichtet, verwaltet oder beherrscht, findet das an den Kompetenzen. Eine Kompetenz verbindet eine Person mit einer Taxonomieebene. Der Kompetenztyp sagt, in welcher Beziehung die Person zu dieser Ebene steht. Eine Kompetenz kann ein Verfalldatum tragen. Nach diesem Datum zählt OpenOlat die Kompetenz bei der Prüfung von Zugriffsrechten nicht mehr.
 
 | Kompetenztyp | Bedeutung | Wo OpenOlat ihn auswertet |
 |---|---|---|
 | Ziel | Die Person strebt die Kompetenz an. | bei der Person unter "Kompetenzen" |
-| Haben | Sobald eine Person in ihrem [ePortfolio](../area_modules/Portfolio_General_Information.de.md) einem Eintrag im Feld "Kompetenzen" eine Kompetenz zuordnet, trägt OpenOlat ihr diese Kompetenz automatisch ein. | im ePortfolio bei den Einträgen, bei der Person unter "Kompetenzen" |
+| Haben | Die Person hat die Kompetenz. Sobald eine Person in ihrem [ePortfolio](../area_modules/Portfolio_General_Information.de.md) einem Eintrag im Feld "Kompetenzen" eine Kompetenz zuordnet, trägt OpenOlat ihr diese Kompetenz automatisch ein. | im ePortfolio bei den Einträgen, bei der Person unter "Kompetenzen" |
 | Unterrichten ("Dozieren") | Die Person unterrichtet das Fach und gibt ihr Wissen weiter. | Fragenpool: Zugang zu den Fachbereichen |
 | Verwalten | Die Person verwaltet diesen Teil der Taxonomie. | Fragenpool: Zugang zu den Fachbereichen und zu finalen Fragen; Katalog: Bearbeiten der Taxonomieebene in der Katalog-Verwaltung |
 
 Welche Fachbereiche eine Person im Fragenpool sieht, bestimmen ihre Kompetenzen Unterrichten und Verwalten. Ob sie Fragen nur diesen Fachbereichen zuordnen kann, regelt die Einstellung "Auswählbare Fachbereiche". Wer finale Fragen sieht, regelt die Einstellung "Sichtbarkeit von finalen Fragen". Beide Einstellungen beschreibt die Seite [e-Assessment Administration: Fragenpool](../../manual_admin/administration/eAssessment_Question_bank.de.md). Ist der Beurteilungsprozess eingeschaltet, erscheinen diese Fachbereiche zusätzlich im Menü des Fragenpools unter "Mein Fragenpool", "Beurteilung" und "Final".
+
+Für den Dokumentenpool legen Systemadministrator:innen je Ebenentyp fest, welche Kompetenztypen die Dokumente der Taxonomieebenen dieses Typs lesen, bearbeiten oder verwalten dürfen. Das geschieht in der System-Administration unter `Administration > Module > Dokumentenpool` im Tab "Zugangsberechtigungen", siehe [Modul Dokumentenpool](../../manual_admin/administration/Modules_Document_pool.de.md#tab_permissions).
 
 ![Eine Person mit der Kompetenz Unterrichten auf dem Fachbereich Englisch sieht ihn im Menü des Fragenpools, die Liste zeigt die Fragen dieses Fachbereichs](assets/taxonomy_concept_question_bank_v1_de.png){ class="shadow lightbox" title="Fragenpool, Mein Fragenpool · 2026.10.09" }
 
@@ -214,8 +219,10 @@ Wie Systemadministrator:innen eine Taxonomie anlegen, Ebenentypen und Taxonomiee
 
 - [Modul Lernressource](../../manual_admin/administration/Modules_Learning_Resource.de.md)
 - [Modul Course Planner](../../manual_admin/administration/Modules_Course_Planner.de.md#linked_taxonomies)
+- [e-Assessment Administration: Fragenpool](../../manual_admin/administration/eAssessment_Question_bank.de.md)
 - [e-Assessment Administration: ePortfolio](../../manual_admin/administration/eAssessment_ePortfolio.de.md#taxonomy_linking)
 - [Modul Media Center](../../manual_admin/administration/Modules_Media_Center.de.md#taxonomy)
+- [Modul Dokumentenpool](../../manual_admin/administration/Modules_Document_pool.de.md#tab_document_pool)
 
 Launcher und Filter des Katalogs richten Systemadministrator:innen in der System-Administration unter `Administration > Module > Katalog` ein, siehe [Modul Katalog](../../manual_admin/administration/Modules_Catalog_2.0.de.md).
 
@@ -230,6 +237,7 @@ Launcher und Filter des Katalogs richten Systemadministrator:innen in der System
 [Qualitätsmanagement: Analyse >](../area_modules/Quality_Management_Analysis.de.md)<br>
 [Allgemeines zum Portfolio >](../area_modules/Portfolio_General_Information.de.md)<br>
 [e-Assessment Administration: Fragenpool >](../../manual_admin/administration/eAssessment_Question_bank.de.md)<br>
+[Modul Dokumentenpool >](../../manual_admin/administration/Modules_Document_pool.de.md)<br>
 [Persönliche Erfolge/Leistungen: Kompetenzen >](../personal_menu/Competences.de.md)<br>
 [Persönliche Erfolge/Leistungen: Leistungsnachweise >](../personal_menu/Evidence_of_Achievements.de.md)<br>
 [Modul Lernressource >](../../manual_admin/administration/Modules_Learning_Resource.de.md)<br>

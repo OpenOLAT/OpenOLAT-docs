@@ -2,12 +2,12 @@
 
 Many organisations sort their offering by disciplines, topics or competences: courses in the catalog, questions in the question bank, media in the Media Center. Without a shared order, every area keeps its own keywords, and the same thing has a different name in every place. A taxonomy defines this order once, centrally. System administrators then decide in the system administration for each area which taxonomy applies there.
 
-This page explains how a taxonomy is structured and how it takes effect: on courses, implementations, questions and media as a subject, in the catalog as launcher and filter, on people as a competence. How you use a taxonomy in a single area is described on the pages of that area. System administrators set up taxonomies in the system administration.
+This page explains how a taxonomy is structured and where OpenOlat uses it: on courses, implementations, questions and media as a subject, in the catalog as launcher and filter, in the document pool as a folder structure, on people as a competence. How you use a taxonomy in a single area is described on the pages of that area. System administrators set up taxonomies in the system administration.
 
 
 ## What is a taxonomy? {: #what_is_a_taxonomy}
 
-A taxonomy is a hierarchical tree of terms. General terms are at the top, more specific ones below. A taxonomy by discipline can look like this, for example:
+A taxonomy is an order of terms in several steps, similar to a table of contents. General terms are at the top, more specific ones below. Each term is placed under exactly one superordinate term, which creates a hierarchical tree. A taxonomy by discipline can look like this, for example:
 
 - Languages
     - German
@@ -16,7 +16,7 @@ A taxonomy is a hierarchical tree of terms. General terms are at the top, more s
     - Mathematics
     - Biology
 
-With these terms you classify learning resources, implementations, questions and media, and describe what people can do or teach. The taxonomy in OpenOlat has nothing to do with Bloom's taxonomy of learning objectives: it is a tree for classification, not a system of levels for learning objectives.
+With these terms you classify learning resources, implementations, questions and media, and describe what people can do or teach. The taxonomy in OpenOlat only shares its name with Bloom's taxonomy of learning objectives: it orders terms in a tree and does not grade learning objectives.
 
 OpenOlat manages any number of taxonomies side by side, for example one by discipline for the catalog and one by competence for the ePortfolio.
 
@@ -30,9 +30,11 @@ Anyone who sets up a taxonomy or uses it in an area comes across four terms that
 | Term | What it is | Example |
 |---|---|---|
 | Taxonomy | the whole tree, with title and reference | «Disciplines» |
-| Taxonomy level | a node in the tree, with title, description and optional images | «Languages», below it «English» |
-| Level type | the kind of a taxonomy level. It defines whether levels of this type are visible, serve as a competence and group evidence of achievement | «Field of action», «Discipline» |
-| Competence | the link between a person and a taxonomy level, with one of four competence types | a person teaches «English» |
+| Taxonomy level | a single term in the tree, with title, description and optional images | «Languages», below it «English» |
+| Level type | the kind of a taxonomy level. It defines whether levels of this type appear in the document pool, serve as a competence and group evidence of achievement | «Field of action», «Discipline» |
+| Competence | the link between a person and a taxonomy level, with one of four competence types, see [Competences](#competences) | a person teaches «English» |
+
+Despite its name, a taxonomy level is not a step of the tree, but a single term in it. «Languages» and «STEM» are two taxonomy levels on the same step. «German» and «English» are placed under «Languages» and are therefore called sublevels of «Languages».
 
 !!! info "Important"
 
@@ -43,28 +45,28 @@ Anyone who sets up a taxonomy or uses it in an area comes across four terms that
 [To the top of the page ^](#taxonomy_concept)
 
 
-## How a taxonomy takes effect {: #how_it_works}
+## Subject and competence {: #how_it_works}
 
 Anyone who maintains a taxonomy once uses each of its taxonomy levels in two places: on objects and on people.
 
 - **On objects** it is called a subject. Authors assign courses, questions and media to subjects, course planners the implementations. Through the subjects, people find offers in the catalog, narrow down lists with filters and evaluate results.
-- **On people** it is called a competence. A competence shows whether a person aims for, masters, teaches or manages a discipline. In the question bank, it opens the access to the subjects.
+- **On people** it is called a competence. A competence shows whether a person aims for, masters, teaches or manages a discipline. The Teach and Manage competences open the access to the subjects in the question bank. In the document pool, competences open the access to the documents of a taxonomy level, depending on the setting of the level type.
 
-In which areas a taxonomy takes effect is defined by system administrators per area, see [Where taxonomy takes effect](#areas). Regardless of this, a person sees their competences in the user tools under "Competences", from all taxonomies.
+In which areas a taxonomy is available for selection is defined by system administrators per area, see [Areas with taxonomy](#areas). Regardless of this, a person sees their competences in the user tools under "Competences", from all taxonomies.
 
-![A taxonomy level takes effect on objects as a subject and on people as a competence](assets/taxonomy_concept_how_it_works_v2_en.svg){ class="shadow lightbox" title="Subject and competence · 2026.11.05" }
+![A taxonomy level serves on objects as a subject and on people as a competence](assets/taxonomy_concept_how_it_works_v2_en.svg){ class="shadow lightbox" title="Subject and competence · 2026.11.05" }
 
 [To the top of the page ^](#taxonomy_concept)
 
 
-## Where taxonomy takes effect {: #areas}
+## Areas with taxonomy {: #areas}
 
 For subjects to be available for selection in an area, two steps are needed in the system administration:
 
 1. Create a taxonomy and create taxonomy levels in it, under `Administration > Modules > Taxonomy`. The question bank is the exception: for it, OpenOlat has already created the taxonomy "Question pool", initially without taxonomy levels, see [Question bank](#question_pool).
-2. Select the taxonomy in each area in which it is to take effect. Each area has its own setting for this, see table.
+2. Select the taxonomy in each area in which it is to apply. Each area has its own setting for this, see table.
 
-If you see no subjects for selection in an area, system administrators have not yet selected a taxonomy there. Which taxonomy is selected in which areas is shown in the overview in the system administration under `Administration > Modules > Taxonomy`, for example for the areas "Learning resources / Catalog" and "Course Planner". [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9185)" }](https://track.frentix.com/issue/OO-9185){:target="_blank"}
+If you see no subjects for selection in an area, system administrators have not yet selected a taxonomy there, or the selected taxonomy does not have any taxonomy levels yet. For courses, this is the area "Learning resources / Catalog". In this case, contact your organisation. Which taxonomy is selected in which areas is shown in the overview in the system administration under `Administration > Modules > Taxonomy` for all six areas of the table. [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9185)" }](https://track.frentix.com/issue/OO-9185){:target="_blank"}
 
 | Area | What the taxonomy is used for | Where system administrators select it in the system administration |
 |---|---|---|
@@ -73,6 +75,7 @@ If you see no subjects for selection in an area, system administrators have not 
 | Question bank | Subjects of questions | `Administration > e-Assessment > Question bank`, switch "Subjects". The field "Taxonomy" shows the taxonomy "Question pool", it is permanently assigned. |
 | ePortfolio | Competences in portfolio entries | `Administration > e-Assessment > ePortfolio`, switch "Enable taxonomy linking" and field "Linked taxonomies" |
 | Media Center | Field "Subjects" of a media item | `Administration > Modules > Media Center`, field "Linked taxonomies"; without a selection, the taxonomies of Learning resources / Catalog apply |
+| Document pool | Folder structure of the document pool, one folder per taxonomy level; the competences control the access | `Administration > Modules > Document pool`, field "Taxonomy", one taxonomy |
 
 Three further functions have no setting of their own. They use the taxonomy of an area from the table. Subjects are therefore only available there if this area has selected a taxonomy:
 
@@ -80,13 +83,13 @@ Three further functions have no setting of their own. They use the taxonomy of a
 - **Course element "Practice"**: It uses the taxonomy of the question bank.
 - **Quality management**: A data collection takes over the subjects of the course or of the element in the Course Planner it belongs to.
 
-![Five areas with their own taxonomy setting and three areas that take over their taxonomies](assets/taxonomy_concept_areas_v2_en.svg){ class="shadow lightbox" title="Areas in which a taxonomy takes effect · 2026.11.05" }
+![Five areas with their own taxonomy setting and three areas that take over their taxonomies](assets/taxonomy_concept_areas_v2_en.svg){ class="shadow lightbox" title="Areas that use a taxonomy · 2026.11.05" }
 
 The areas do not share their selection. What is selected for Learning resources / Catalog is not automatically available in the Course Planner. Anyone who wants to sort courses, implementations and media by the same disciplines selects the same taxonomy in each of these areas.
 
 Two areas behave differently:
 
-- <a id="question_pool"></a>**Question bank**: OpenOlat creates the taxonomy "Question pool" for the question bank. It is initially empty and cannot be replaced by another one. Its taxonomy levels are called subjects in the question bank. With "Create new taxonomy level" they are created in three places: system administrators create them in the system administration under `Administration > Modules > Taxonomy` in the taxonomy "Question pool" and under `Administration > e-Assessment > Question bank` in the tab "Subjects", administrators in the question bank under `Question bank > Administration > Subject`. In the question bank, question bank managers may also do this if system administrators allow them to edit the settings "Subjects". You can add new subjects at any time. In the other areas, the taxonomy "Question pool" is available for selection like any other taxonomy.
+- <a id="question_pool"></a>**Question bank**: OpenOlat creates the taxonomy "Question pool" for the question bank. It is initially empty and cannot be replaced by another one. Its taxonomy levels are called subjects in the question bank. With "Create new taxonomy level" they are created in three places: system administrators create them in the system administration under `Administration > Modules > Taxonomy` in the taxonomy "Question pool" and under `Administration > e-Assessment > Question bank` in the tab "Subjects", administrators in the question bank under `Question bank > Administration > Subject`. In the question bank, question bank managers may also do this if system administrators allow them to edit the settings "Subjects". New subjects can be added at any time. In the other areas, the taxonomy "Question pool" is available for selection like any other taxonomy.
 - **Media Center**: If the overview in the system administration under `Administration > Modules > Taxonomy` shows "disabled" for the Media Center, but media still receive subjects, no taxonomy is linked for the Media Center. It then uses the taxonomies of Learning resources / Catalog.
 
 [To the top of the page ^](#taxonomy_concept)
@@ -131,7 +134,7 @@ Anyone who wants to make courses and implementations findable in the catalog by 
 
 ### Deselect a taxonomy [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9214)" }](https://track.frentix.com/issue/OO-9214){:target="_blank"} {: #deselect}
 
-If you see the message "The taxonomy is still used in a launcher of the catalogue and therefore cannot be deselected." in the system administration, this taxonomy is set in a launcher of the type "Taxonomy level" on the start page of the catalog. Delete this launcher or set another taxonomy in it, see [Module Catalog: Tab Launch page](../../manual_admin/administration/Modules_Catalog_2.0.md#tab_start_page). Afterwards, the taxonomy can be deselected in the system administration under `Administration > Modules > Learning resource`. Switching a launcher off or leaving it without tiles is not enough.
+If you see the message "The taxonomy is still used in a launcher of the catalog and therefore cannot be deselected." in the system administration, this taxonomy is set in a launcher of the type "Taxonomy level" on the start page of the catalog. Delete this launcher or set another taxonomy in it, see [Module Catalog: Tab Launch page](../../manual_admin/administration/Modules_Catalog_2.0.md#tab_start_page). Afterwards, the taxonomy can be deselected in the system administration under `Administration > Modules > Learning resource`. Switching a launcher off or leaving it without tiles is not enough.
 
 [To the top of the page ^](#taxonomy_concept)
 
@@ -147,7 +150,7 @@ With subjects, you narrow long lists down to one discipline: in the catalog, in 
 In the catalog, people narrow the offers down to a subject with filters. Which filters the catalog shows is defined by system administrators in the system administration under `Administration > Modules > Catalog` in the tab "Filters". For taxonomies, there are two filter types:
 
 - **Taxonomy level**: The filter carries the title of a selected taxonomy level and offers all its sublevels for selection, including sublevels without an offer.
-- **Taxonomy sublevel**: The filter appears on a microsite as "Subjects" as soon as a sublevel of the opened taxonomy level has an offer. It offers the opened taxonomy level and the sublevels to which at least one offer is assigned. With the option "Show learning resource of taxonomy sublevels" in the field "Default", system administrators define whether the microsite shows the offers of the sublevels from the start.
+- **Subjects**: The filter appears on a microsite as "Taxonomy sublevels" as soon as a sublevel of the opened taxonomy level has an offer. It offers the opened taxonomy level and the sublevels to which at least one offer is assigned. With the option "Show learning resource of taxonomy sublevels" in the field "Default", system administrators define whether the microsite shows the offers of the sublevels from the start.
 
 ![On the microsite Languages, the filter Subjects is open and offers Languages, English and German, next to it is the filter Languages of the type Taxonomy level](assets/taxonomy_concept_filter_catalog_v1_en.png){ class="shadow lightbox" title="Microsite of the taxonomy level Languages in the catalog · 2026.10.09" }
 
@@ -170,16 +173,18 @@ Anyone who wants to evaluate the results of data collections for a single discip
 
 ## Competences {: #competences}
 
-Anyone who wants to know who teaches, manages or masters a discipline finds this in the competences. A competence links a person with a taxonomy level. The competence type says in which relation the person stands to this level. A competence can carry an expiry date.
+Anyone who wants to know who teaches, manages or masters a discipline finds this in the competences. A competence links a person with a taxonomy level. The competence type says in which relation the person stands to this level. A competence can carry an expiry date. After this date, OpenOlat no longer counts the competence when it checks access rights.
 
 | Competence type | Meaning | Where OpenOlat evaluates it |
 |---|---|---|
 | Target | The person aims for the competence. | for the person under "Competences" |
-| Have | As soon as a person assigns a competence to an entry in their [ePortfolio](../area_modules/Portfolio_General_Information.md) in the field "Competences", OpenOlat automatically enters this competence for them. | in the ePortfolio for the entries, for the person under "Competences" |
+| Have | The person has the competence. As soon as a person assigns a competence to an entry in their [ePortfolio](../area_modules/Portfolio_General_Information.md) in the field "Competences", OpenOlat automatically enters this competence for them. | in the ePortfolio for the entries, for the person under "Competences" |
 | Teach | The person teaches the discipline and passes on their knowledge. | Question bank: access to the subjects |
 | Manage | The person manages this part of the taxonomy. | Question bank: access to the subjects and to final questions; catalog: editing the taxonomy level in the catalog management |
 
 Which subjects a person sees in the question bank is determined by their Teach and Manage competences. Whether they can assign questions only to these subjects is controlled by the setting "Selectable subjects". Who sees final questions is controlled by the setting "Visibility of final questions". Both settings are described on the page [e-Assessment Administration: Question bank](../../manual_admin/administration/eAssessment_Question_bank.md). If the review process is switched on, these subjects also appear in the menu of the question bank under "My question bank", "Review" and "Final".
+
+For the document pool, system administrators define per level type which competence types may read, edit or manage the documents of the taxonomy levels of this type. They do this in the system administration under `Administration > Modules > Document pool` in the tab "Access permissions", see [Module Document Pool](../../manual_admin/administration/Modules_Document_pool.md#tab_permissions).
 
 ![A person with the Teach competence on the subject Englisch sees it in the menu of the question bank, the list shows the questions of this subject](assets/taxonomy_concept_question_bank_v1_en.png){ class="shadow lightbox" title="Question bank, My question bank · 2026.10.09" }
 
@@ -214,8 +219,10 @@ How system administrators create a taxonomy, create level types and taxonomy lev
 
 - [Module Learning resource](../../manual_admin/administration/Modules_Learning_Resource.md)
 - [Module Course Planner](../../manual_admin/administration/Modules_Course_Planner.md#linked_taxonomies)
+- [e-Assessment Administration: Question bank](../../manual_admin/administration/eAssessment_Question_bank.md)
 - [e-Assessment Administration: ePortfolio](../../manual_admin/administration/eAssessment_ePortfolio.md#taxonomy_linking)
 - [Module Media Center](../../manual_admin/administration/Modules_Media_Center.md#taxonomy)
+- [Module Document Pool](../../manual_admin/administration/Modules_Document_pool.md#tab_document_pool)
 
 System administrators set up the launchers and filters of the catalog in the system administration under `Administration > Modules > Catalog`, see [Module Catalog](../../manual_admin/administration/Modules_Catalog_2.0.md).
 
@@ -230,6 +237,7 @@ System administrators set up the launchers and filters of the catalog in the sys
 [Quality Management: Analysis >](../area_modules/Quality_Management_Analysis.md)<br>
 [Portfolio - General Information >](../area_modules/Portfolio_General_Information.md)<br>
 [e-Assessment Administration: Question bank >](../../manual_admin/administration/eAssessment_Question_bank.md)<br>
+[Module Document Pool >](../../manual_admin/administration/Modules_Document_pool.md)<br>
 [Personal achievements/successes: Competences >](../personal_menu/Competences.md)<br>
 [Personal achievements/successes: Evidence of Achievements >](../personal_menu/Evidence_of_Achievements.md)<br>
 [Module Learning resource >](../../manual_admin/administration/Modules_Learning_Resource.md)<br>

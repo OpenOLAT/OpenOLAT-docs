@@ -36,10 +36,13 @@ The API key is stored encrypted, in the same way as the OpenOlat password. It is
 The API key cannot be used to log in to the OpenOlat web application; it is only valid for accessing the REST API. Independently of this, access via a valid session remains possible, for example to access the course database via JavaScript.
 
 API keys are generated in the user management, with the "Add API-Key" button in the "Authentications" tab of an account, see [Manage user settings](../usermanagement/Configure_User.md):<br>
-`User management > open the account > "Authentications" tab`
+`User management > "Account of the person" > Tab "Authentications"`
 
 To also allow users to generate a key themselves, activate the "Generation of API Key by user" option in the system administration (disabled by default):<br>
 `Administration > Core functions > REST API > "Configuration" tab`
+
+The users then generate their key themselves under:<br>
+`Personal Menu > Password`
 
 !!! info "Important"
 
@@ -330,16 +333,20 @@ In the SwaggerUI, you choose a server prefix and execute the listed requests wit
 
 ---
 
-## Externally managed courses and groups {: #managed}
+## Externally managed objects {: #managed}
 
-Courses and groups can be created via the REST API. Such externally created courses and groups are called "managed", because an external system is the leading system for their data. You switch this functionality on and off in the system administration per object type in the "Managed objects" section, under:<br>
+Courses, groups and further objects can be created via the REST API. Such externally created objects are called "managed", because an external system is the leading system for their data. You switch this functionality on and off in the system administration per object type in the "Managed objects" section, under:<br>
 `Administration > Core functions > REST API > "Configuration" tab`
+
+A switch exists there for "Managed groups", "Managed learning resources", "Managed assessment modes", "Managed events", "Managed products", "Managed calendars", "Managed user to user relations", "Managed certificates" and "Managed user portrait".
 
 Via the REST API, the ID from the external system can be stored for courses and groups. For courses, an external reference can in addition make the course recognisable for users.
 
-Whoever uses the external IDs for courses or groups also defines which elements of an externally created resource may not be edited in OpenOlat. This is done with the so-called "managed flags". Either all elements are managed externally or only individual ones, for example the metadata and the user management. The technical documentation of the REST API describes the configuration of the "managed flags".
+Whoever uses the external IDs for courses or groups also defines which elements of an externally created resource may not be edited in OpenOlat. This is done with the so-called "managed flags". Either all elements are managed externally or only individual ones, for example the metadata and the user management. The technical documentation of the REST API describes the configuration of the "managed flags", see [Documentation](#documentation).
 
 If the external management is switched on, the OpenOlat user interface shows the elements marked with "managed flags" as not editable. In addition, the external IDs appear in search fields, detail pages and tables. Other resources that were not created externally can be used and managed alongside as usual.
+
+For taxonomies, taxonomy levels and level types, the "Managed objects" section has no switch: the managed flags of these objects always apply. An external system sets them via the REST API; an [exported taxonomy](Modules_Taxonomy.md#export) brings its managed flags along when it is imported. OpenOlat shows locked data as not editable in the [Taxonomy module](Modules_Taxonomy.md) and in the "Access permissions" tab of the [Document pool module](Modules_Document_pool.md#tab_permissions).
 
 ??? abstract "Managed organisations"
 
@@ -471,42 +478,42 @@ If the external management is switched on, the OpenOlat user interface shows the
 ??? abstract "Managed taxonomies"
 
 	* Fully externally managed (all)
-	    * identifier
-	    * displayName
-	    * description
-	    * externalId
-	    * librarySettings
+	    * Reference (identifier)
+	    * Title (displayName)
+	    * Description (description)
+	    * External ID (externalId)
+	    * Settings for the document pool (librarySettings; locks no field of the user interface for a taxonomy)
 
 ??? abstract "Managed taxonomy levels"
 
 	* Fully externally managed (all)
-	    * identifier
-	    * displayName
-	    * description
-	    * externalId
-	    * sortOrder
-	    * type
-	    * competences
-	        * manageCompetence
-	        * teachCompetence
-	        * haveCompetence
-	        * targetCompetence
-	    * move
-	    * delete
+	    * Reference (identifier)
+	    * Title (displayName)
+	    * Description (description)
+	    * External ID (externalId)
+	    * Order (sortOrder)
+	    * Type (type)
+	    * All competences (competences)
+	        * Competence "Manage" (manageCompetence)
+	        * Competence "Teach" (teachCompetence)
+	        * Competence "Have" (haveCompetence)
+	        * Competence "Target" (targetCompetence)
+	    * Move (move)
+	    * Delete (delete)
 
-??? abstract "Managed taxonomy level types"
+??? abstract "Managed level types"
 
 	* Fully externally managed (all)
-	    * identifier
-	    * displayName
-	    * description
-	    * cssClass
-	    * externalId
-	    * visibility
-	    * subTypes
-	    * librarySettings
-	    * copy
-	    * delete
+	    * Reference (identifier)
+	    * Title (displayName)
+	    * Description (description)
+	    * CSS class (cssClass)
+	    * External ID (externalId)
+	    * Visible, in the document pool "Use in document pool" (visibility)
+	    * Sub types (subTypes)
+	    * Copy (copy)
+	    * Access permissions in the document pool (librarySettings)
+	    * Delete (delete)
 
 ??? abstract "Managed calendars"
 
@@ -540,10 +547,15 @@ If the external management is switched on, the OpenOlat user interface shows the
 
 ## Further information {: #further_information}
 
+**Mentioned on this page**<br>
 [Apache CXF](<https://cxf.apache.org/>)<br>
 [Manage user settings >](../usermanagement/Configure_User.md)<br>
 [Data protection >](../usermanagement/Data_protection.md)<br>
 [Jackson](<http://jackson.codehaus.org/>)<br>
+[Module Taxonomy >](Modules_Taxonomy.md)<br>
+[Module Document Pool >](Modules_Document_pool.md)
+
+**Further reading**<br>
 [External tools: AI module >](External_Tools_AI.md)<br>
 [Assign roles >](../usermanagement/Assign_roles.md)
 

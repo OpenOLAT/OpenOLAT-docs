@@ -37,10 +37,13 @@ Der API-Schlüssel wird wie das OpenOlat-Passwort verschlüsselt gespeichert. Er
 Der API-Schlüssel kann nicht zur Anmeldung in der OpenOlat-Webanwendung verwendet werden; er ist ausschliesslich für den Zugriff auf die REST API gültig. Unabhängig davon bleibt der Zugriff über eine gültige Sitzung (Session) möglich, etwa um per JavaScript auf die Kursdatenbank zuzugreifen.
 
 API-Schlüssel werden in der Benutzerverwaltung erzeugt, mit der Schaltfläche "API-Key hinzufügen" im Tab "Authentifizierungen" eines Kontos, siehe [Kontoeinstellungen verwalten](../usermanagement/Configure_User.de.md):<br>
-`Benutzerverwaltung > Konto öffnen > Tab "Authentifizierungen"`
+`Benutzerverwaltung > "Konto der Person" > Tab "Authentifizierungen"`
 
 Soll es auch Benutzer:innen erlaubt sein, selbst einen Schlüssel zu erzeugen, aktivieren Sie in der System-Administration die Option "Erzeugen von API Key durch Benutzer:in" (standardmässig deaktiviert):<br>
 `Administration > Core-Konfiguration > REST API > Tab "Konfiguration"`
+
+Die Benutzer:innen erzeugen ihren Schlüssel danach selbst unter:<br>
+`Persönliches Menü > Passwort`
 
 !!! info "Wichtig"
 
@@ -337,16 +340,20 @@ In der SwaggerUI wählen Sie ein Server-Prefix und führen die gelisteten Anfrag
 
 ---
 
-## Extern verwaltete (managed) Kurse und Gruppen {: #managed}
+## Extern verwaltete (managed) Objekte {: #managed}
 
-Kurse und Gruppen lassen sich über die REST API erstellen. Solche extern erstellten Kurse und Gruppen heissen "managed", weil ein externes System das datenführende System ist. Diese Funktion schalten Sie in der System-Administration je Objektart im Abschnitt "Managed Objekte" ein und aus, unter:<br>
+Kurse, Gruppen und weitere Objekte lassen sich über die REST API erstellen. Solche extern erstellten Objekte heissen "managed", weil ein externes System das datenführende System ist. Diese Funktion schalten Sie in der System-Administration je Objektart im Abschnitt "Managed Objekte" ein und aus, unter:<br>
 `Administration > Core-Konfiguration > REST API > Tab "Konfiguration"`
+
+Einen Schalter haben dort "Managed Gruppen", "Managed Lernressourcen", "Managed Prüfungsmodus", "Managed Termine", "Managed Produkte", "Managed Kalender", "Managed Person zu Person Beziehungen", "Managed Zertifikate" und "Managed Profilbild".
 
 Über die REST API lässt sich für Kurse und Gruppen die ID aus dem externen System hinterlegen. Bei Kursen kann zudem eine externe Referenz den Kurs für Benutzer:innen erkennbar machen.
 
-Wer die externen IDs für Kurse oder Gruppen verwendet, legt zusätzlich fest, welche Elemente einer extern erstellten Ressource in OpenOlat nicht bearbeitet werden dürfen. Das geschieht mit den sogenannten "managed Flags". Entweder sind alle Elemente extern verwaltet oder nur einzelne, etwa die Metadaten und die Benutzerverwaltung. Die Konfiguration der "managed Flags" beschreibt die technische Dokumentation der REST API.
+Wer die externen IDs für Kurse oder Gruppen verwendet, legt zusätzlich fest, welche Elemente einer extern erstellten Ressource in OpenOlat nicht bearbeitet werden dürfen. Das geschieht mit den sogenannten "managed Flags". Entweder sind alle Elemente extern verwaltet oder nur einzelne, etwa die Metadaten und die Benutzerverwaltung. Die Konfiguration der "managed Flags" beschreibt die technische Dokumentation der REST API, siehe [Dokumentation](#documentation).
 
 Ist die externe Verwaltung eingeschaltet, zeigt die Benutzeroberfläche von OpenOlat die mit "managed Flags" markierten Elemente als nicht editierbar an. Zudem erscheinen die externen IDs in Suchfeldern, Anzeigen und Tabellen. Andere, nicht extern erstellte Ressourcen lassen sich daneben wie gewohnt verwenden und verwalten.
+
+Für Taxonomien, Taxonomieebenen und Ebenentypen gibt es im Abschnitt "Managed Objekte" keinen Schalter: Die managed Flags dieser Objekte gelten immer. Ein externes System setzt sie über die REST API; eine [exportierte Taxonomie](Modules_Taxonomy.de.md#export) bringt ihre managed Flags beim Import mit. Gesperrte Angaben zeigt OpenOlat im [Modul Taxonomie](Modules_Taxonomy.de.md) und im Tab "Zugangsberechtigungen" des [Moduls Dokumentenpool](Modules_Document_pool.de.md#tab_permissions) als nicht editierbar an.
 
 ??? abstract "Managed Organisationen"
 
@@ -478,19 +485,19 @@ Ist die externe Verwaltung eingeschaltet, zeigt die Benutzeroberfläche von Open
 ??? abstract "Managed Taxonomien"
 
 	* Vollständige externe Verwaltung (all)
-	    * Bezeichnung (identifier)
-	    * Anzeigename (displayName)
+	    * Kennzeichen (identifier)
+	    * Titel (displayName)
 	    * Beschreibung (description)
-	    * Externe Id (externalId)
-	    * Bibliothek Einstellungen (librarySettings)
+	    * Externe ID (externalId)
+	    * Einstellungen für den Dokumentenpool (librarySettings; sperrt bei einer Taxonomie kein Feld der Oberfläche)
 
 ??? abstract "Managed Taxonomieebenen"
 
 	* Vollständige externe Verwaltung (all)
-	    * Bezeichnung (identifier)
-	    * Anzeigename (displayName)
+	    * Kennzeichen (identifier)
+	    * Titel (displayName)
 	    * Beschreibung (description)
-	    * Externe Id (externalId) 
+	    * Externe ID (externalId)
 	    * Sortierung (sortOrder)
 	    * Typ (type)
 	    * Alle Kompetenzen (competences)
@@ -498,22 +505,22 @@ Ist die externe Verwaltung eingeschaltet, zeigt die Benutzeroberfläche von Open
 	        * Kompetenz "Unterrichten" ("Dozieren", teachCompetence)
 	        * Kompetenz "Haben" (haveCompetence)
 	        * Kompetenz "Ziel" (targetCompetence)
-	    * Ebene verschieben (move)
-	    * Ebene löschen (delete)
+	    * Verschieben (move)
+	    * Löschen (delete)
 
-??? abstract "Managed Taxonomieebenentypen"
+??? abstract "Managed Ebenentypen"
 
 	* Vollständige externe Verwaltung (all)
-	    * Bezeichnung (identifier)
-	    * Anzeigename (displayName)
+	    * Kennzeichen (identifier)
+	    * Titel (displayName)
 	    * Beschreibung (description)
-	    * css Klasse (cssClass)
-	    * Externe Id (externalId)
-	    * Sichtbarkeit (visibility)
-	    * Unterelemente verwalten (subTypes)
+	    * CSS class (cssClass)
+	    * Externe ID (externalId)
+	    * Sichtbar, im Dokumentenpool "In Dokumentenpool verwenden" (visibility)
+	    * Untertypen (subTypes)
 	    * Kopieren (copy)
-	    * Bibliothek Einstellungen (librarySettings)
-	    * Typ löschen (delete)
+	    * Zugangsberechtigungen im Dokumentenpool (librarySettings)
+	    * Löschen (delete)
 
 ??? abstract "Managed Kalender"
 
@@ -546,10 +553,15 @@ Ist die externe Verwaltung eingeschaltet, zeigt die Benutzeroberfläche von Open
 
 ## Weiterführende Informationen {: #further_information}
 
+**Auf dieser Seite erwähnt**<br>
 [Apache CXF](<https://cxf.apache.org/>)<br>
 [Kontoeinstellungen verwalten >](../usermanagement/Configure_User.de.md)<br>
 [Datenschutz >](../usermanagement/Data_protection.de.md)<br>
 [Jackson](<http://jackson.codehaus.org/>)<br>
+[Modul Taxonomie >](Modules_Taxonomy.de.md)<br>
+[Modul Dokumentenpool >](Modules_Document_pool.de.md)
+
+**Weiterführend**<br>
 [Externe Werkzeuge: KI-Modul >](External_Tools_AI.de.md)<br>
 [Rollen zuweisen >](../usermanagement/Assign_roles.de.md)
 

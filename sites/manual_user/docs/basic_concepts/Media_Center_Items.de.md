@@ -1,6 +1,6 @@
 # Media Center: Informationen und Einstellungen zu Einzelmedien {: #media_center_items}
 
-Zu jedem im Media Center abgelegten Einzelmedium können Informationen und Einstellungen eingegeben werden. Öffnen Sie dazu das Media Center und klicken Sie das gewünschte Medienelement an:<br>
+Damit Sie ein Medienelement im Media Center wiederfinden, beschreiben und mit anderen teilen können, erfassen Sie zu jedem Medienelement Informationen und Einstellungen. Öffnen Sie dazu das Media Center und klicken Sie das gewünschte Medienelement an:<br>
 `Persönliches Menü > Media Center > "Medienelement"`
 
 Es öffnet sich eine Ansicht mit den nachfolgend beschriebenen Tabs:
@@ -13,14 +13,14 @@ Es öffnet sich eine Ansicht mit den nachfolgend beschriebenen Tabs:
 
 ## Tab Übersicht {: #media_center_overview}
 
-Der Tab "Übersicht" zeigt die Details Typ, Autor:in, Datum und Grösse. Es besteht ausserdem die Möglichkeit, den Aktivitätslog anzuzeigen und eine neue Version zu erstellen bzw. das Bild zu ersetzen.
+Der Tab "Übersicht" zeigt die Details Typ, Autor:in, Datum und Grösse. Ausserdem zeigen Sie hier den Aktivitätslog an, erstellen eine neue Version oder ersetzen das Bild.
 
 ![Tab Übersicht eines Bildes mit Typ, Autor:in, Datum und Grösse, den Buttons Neue Version erstellen und Bild ersetzen sowie dem eingeklappten Aktivitätslog](assets/media_center_items_tab_overview_v1_de.png){ class="shadow lightbox" title="Tab Übersicht eines Medienelements" }
 
 
 ### Aktivitätslog {: #media_center_activitylog}
 
-Im Aktivitätslog kann nachverfolgt werden, wann das Medienelement von wem bearbeitet wurde.
+Im Aktivitätslog sehen Sie, wer das Medienelement wann bearbeitet hat.
 
 ![Markierter, aufgeklappter Aktivitätslog mit den Zeitraum-Tabs Letzte 7 Tage bis Alle und einem Eintrag Hochgeladen mit Datum, Version und Autor](assets/media_center_items_tab_overview_activity_v1_de.png){ class="shadow lightbox" title="Aktivitätslog im Tab Übersicht" }
 
@@ -38,7 +38,7 @@ Mit "Bild ersetzen" tauschen Sie dagegen das Bild in der aktuellen Version aus. 
 
 ### Herunterladen oder Löschen {: #media_center_download}
 
-Über das 3-Punkte-Menü rechts oben können Sie einzelne Medien aus dem Media Center herunterladen. Sind Sie Besitzer:in, können Sie Ihr Medienelement auch löschen.
+Über das 3-Punkte-Menü rechts oben laden Sie das Medienelement aus dem Media Center herunter. Sind Sie Besitzer:in, können Sie Ihr Medienelement auch löschen.
 
 ![Markiertes, geöffnetes 3-Punkte-Menü mit Herunterladen und Löschen oben rechts über den Tabs eines Medienelements](assets/media_center_items_tab_overview_download_v1_de.png){ class="shadow lightbox" title="3-Punkte-Menü eines Medienelements" }
 
@@ -50,26 +50,28 @@ Mit "Bild ersetzen" tauschen Sie dagegen das Bild in der aktuellen Version aus. 
 
 ## Tab Metadaten [:octicons-tag-16:{ title="ab Release 18.0.0 (OO-7060)" }](https://track.frentix.com/issue/OO-7060){:target="_blank"} {: #media_center_metadata}
 
-Folgende Informationen können einem Medienelement hinzugefügt werden:
+Mit Metadaten beschreiben Sie ein Medienelement, damit Sie und andere es wiederfinden und richtig verwenden. Folgende Angaben stehen zur Verfügung:
 
 * ein vom Dateinamen abweichender Titel
 * Tags zur Verschlagwortung und für eine bessere Übersicht
-* eine Zuordnung zu Themen und Fachbereichen (Taxonomie)
+* Fachbereiche im Feld "Themen/Fachbereiche", siehe [Taxonomie: Fachbereiche an Kursen, Fragen und Medien](Taxonomy_Concept.de.md#subjects)
 * eine Beschreibung
 * ein "Alt-Text" bei draw.io Dateien oder Bildern/Grafiken. Er ist besonders relevant für Screenreader.
 * eine Lizenzangabe, wie z.B. "CC BY-NC-SA"
 * eine Quellenangabe
 
-Je nach Art des Medientyps variieren die Informationen und Möglichkeiten der Metadaten. Alle Informationen können später geändert werden.
+Welche Metadaten zur Verfügung stehen, hängt vom Medientyp ab. Alle Angaben lassen sich später ändern.
 
 ![Metadaten-Formular eines Bildes mit den Feldern Titel, Dateiname, Tags, Themen/Fachbereiche, Beschreibung, Alt-Text, Lizenz und Quelle](assets/media_center_items_tab_metadata_v1_de.png){ class="shadow lightbox" title="Tab Metadaten eines Bildes" }
 
 
 ### Metadaten mit KI generieren [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9355)" }](https://track.frentix.com/issue/OO-9355){:target="_blank"} {: #metadata_ai}
 
-Die KI schlägt Ihnen Metadaten für ein Bild vor, auf zwei Wegen: Sie lösen die Vorschläge selbst mit einem Button aus, oder OpenOlat ergänzt sie beim Hochladen eines neuen Bildes im Hintergrund. Beide Wege setzen voraus, dass im [KI-Modul](../../manual_admin/administration/External_Tools_AI.de.md) die KI-Funktion "Bildbeschreibungs-Generator" eingeschaltet ist.
+Die KI schlägt Ihnen Metadaten für ein Bild vor, auf zwei Wegen: Sie lösen die Vorschläge selbst mit einem Button aus, oder OpenOlat ergänzt sie beim Hochladen eines neuen Bildes im Hintergrund. Beide Wege setzen voraus, dass im [KI-Modul](../../manual_admin/administration/External_Tools_AI.de.md) die KI-Funktion "Bildbeschreibungs-Generator" eingeschaltet ist. Das KI-Modul richten Systemadministrator:innen in der System-Administration ein.
 
-Beim Hochladen von Bildern und im Metadaten-Dialog steht der Button "Metadaten mit KI generieren" zur Verfügung, unabhängig von Ihren persönlichen KI-Einstellungen. Ein Klick darauf befüllt Titel, Beschreibung, Alt-Text und Tags mit KI-generierten Vorschlägen. Erkennt die KI, wovon das Bild handelt, ordnet sie dem Medium auch einen Fachbereich (Taxonomie) zu. Ist die [automatische Zuordnung per KI](../../manual_admin/administration/Modules_Taxonomy.de.md#ai_matching) eingerichtet, findet sie den inhaltlich passenden Fachbereich auch ohne Wortgleichheit. Ohne diese Einrichtung trifft die Zuordnung nur bei einem wortgleichen Fachbereich. Wenn das Feld "Themen/Fachbereiche" nach "Metadaten mit KI generieren" leer bleibt, hat das Media Center keine Taxonomie zur Auswahl. Die KI wählt den Fachbereich nur aus den Taxonomien, die das Media Center verwendet. Das sind die Taxonomien, die in der Konfiguration des Media Centers unter "Verknüpfte Taxonomien" ausgewählt sind. Ist dort keine ausgewählt, verwendet das Media Center die Taxonomien der Lernressourcen. Ein Hinweis im Formular zeigt an, dass die Metadaten mit KI generiert wurden. Prüfen Sie die Vorschläge vor dem Speichern und passen Sie sie bei Bedarf an. Für SVG-Bilder steht die KI-Bildanalyse nicht zur Verfügung.
+Beim Hochladen von Bildern und im Metadaten-Dialog steht der Button "Metadaten mit KI generieren" zur Verfügung, unabhängig von Ihren persönlichen KI-Einstellungen. Ein Klick darauf befüllt Titel, Beschreibung, Alt-Text und Tags mit KI-generierten Vorschlägen. Ein Hinweis im Formular zeigt an, dass die Metadaten mit KI generiert wurden. Prüfen Sie die Vorschläge vor dem Speichern und passen Sie sie bei Bedarf an. Für SVG-Bilder steht die KI-Bildanalyse nicht zur Verfügung.
+
+Erkennt die KI, wovon das Bild handelt, ordnet sie dem Medienelement auch einen Fachbereich zu. Ist die [automatische Zuordnung per KI](../../manual_admin/administration/Modules_Taxonomy.de.md#ai_matching) eingerichtet, findet sie den inhaltlich passenden Fachbereich auch ohne Wortgleichheit. Ohne diese Einrichtung findet die Zuordnung nur einen wortgleichen Fachbereich. Wenn das Feld "Themen/Fachbereiche" nach "Metadaten mit KI generieren" leer bleibt, hat das Media Center keine Taxonomie zur Auswahl, oder keine Taxonomieebene passt zum Bild. Die KI wählt den Fachbereich nur aus den Taxonomien, die das Media Center verwendet. Das sind die Taxonomien, die Systemadministrator:innen in der System-Administration unter `Administration > Module > Media Center` im Feld "Verknüpfte Taxonomien" auswählen. Ist dort keine ausgewählt, verwendet das Media Center die Taxonomien der Lernressourcen.
 
 Bereits ausgefüllte Felder bleiben bei der Generierung erhalten; der Titel wird nur ersetzt, wenn er leer ist oder einem Dateinamen entspricht.
 
@@ -86,8 +88,7 @@ Beim [Markdown-Import in den Content Editor](Content_Editor/Editor_Import.de.md#
 
 ## Tab Verwendungen {: #media_center_uses}
 
-Im Tab "Verwendungen" können Sie nachvollziehen, wo das Medienelement verwendet wird.<br>
-Durch Klick auf die Verwendungsangabe können Sie direkt an die Stelle in diesem Kurs springen.
+Bevor Sie ein Medienelement ändern oder löschen, sehen Sie im Tab "Verwendungen", wo es eingebunden ist. Ein Klick auf den Eintrag in der Spalte "Verwendung" öffnet die Stelle, an der das Medienelement eingebunden ist, ein Klick auf den Eintrag in der Spalte "Ressource" die Lernressource.
 
 ![Tabelle im Tab Verwendungen mit einem Eintrag: Verwendung Seite, Ressource Obstbau, Benutzer:in, Version Letzte, Status Gültig](assets/media_center_items_tab_uses_v1_de.png){ class="shadow lightbox" title="Tab Verwendungen eines Medienelements" }
 
@@ -98,7 +99,7 @@ Durch Klick auf die Verwendungsangabe können Sie direkt an die Stelle in diesem
 
 ## Tab Freigaben [:octicons-tag-16:{ title="ab Release 18.0.0 (OO-7061)" }](https://track.frentix.com/issue/OO-7061){:target="_blank"} {: #media_center_share}
 
-Hier kann festgelegt werden, durch wen ein Medienelement verwendet werden darf. Teilnehmende können nur Gruppen definieren. Autor:innen haben mehr Möglichkeiten und können spezifische OpenOlat-Benutzer:innen, Gruppen, oder Kurse angeben. Durch die Freigabe können Dateien auch kollaborativ genutzt werden, wenn die Bearbeitung erlaubt wird.
+Im Tab "Freigaben" legen Sie fest, wer ein Medienelement verwenden darf. Mit "Freigabe hinzufügen" wählen Sie das Ziel: Benutzer:in, Gruppe, Kurs oder Organisation. Welche Ziele Ihnen zur Wahl stehen, hängt von Ihrer Rolle ab und legen Systemadministrator:innen im [Modul Media Center](../../manual_admin/administration/Modules_Media_Center.de.md#shares) fest. In der Grundeinstellung geben Personen, die nur die Rolle "Benutzer:in" haben, ein Medienelement nur für Gruppen frei. Autor:innen und Lernressourcenverwalter:innen geben es zusätzlich für einzelne Benutzer:innen und für Kurse frei, Administrator:innen auch für Organisationen. Schalten Sie bei einer Freigabe in der Spalte "Bearbeitbar freigeben" die Bearbeitung ein, arbeiten mehrere Personen gemeinsam am Medienelement.
 
 
 ![Markierter Button Freigabe hinzufügen mit den Zielen Benutzer:in, Gruppe, Kurs und Organisation sowie markierte Freigabezeile mit Schalter Bearbeitbar freigeben im Tab Freigaben](assets/media_center_items_tab_share_v1_de.png){ class="shadow lightbox" title="Tab Freigaben eines Medienelements" }
@@ -112,16 +113,17 @@ Hier kann festgelegt werden, durch wen ein Medienelement verwendet werden darf. 
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Taxonomie >](Taxonomy_Concept.de.md)<br>
 [Externe Werkzeuge: KI-Modul >](../../manual_admin/administration/External_Tools_AI.de.md)<br>
 [Modul Taxonomie >](../../manual_admin/administration/Modules_Taxonomy.de.md)<br>
 [Content Editor: Inhalt hinzufügen >](Content_Editor/Editor_Add_Content.de.md)<br>
 [Content Editor: Importieren >](Content_Editor/Editor_Import.de.md)<br>
-[Persönliche Konfiguration: Einstellungen >](../personal_menu/Settings.de.md)
+[Persönliche Konfiguration: Einstellungen >](../personal_menu/Settings.de.md)<br>
+[Modul Media Center >](../../manual_admin/administration/Modules_Media_Center.de.md)
 
 **Weiterführend**<br>
 [Media Center: Konzept >](Media_Center_Concept/index.de.md)<br>
 [Persönliche Werkzeuge: Das Media Center >](../personal_menu/Media_Center.de.md)<br>
-[Modul Media Center >](../../manual_admin/administration/Modules_Media_Center.de.md)<br>
 [Arbeiten mit Mediendateien >](Working_with_Media_Files.de.md)
 
 [Zum Seitenanfang ^](#media_center_items)

@@ -1,5 +1,6 @@
 # Modul Media Center {: #module_media_center}
 
+Im Media Center legen alle Personen ihre Medien ab und verwenden sie in Seiten, Formularen und Portfolios wieder. Mit diesem Modul legen Sie fest, ob neue Medien eine Lizenzangabe brauchen, aus welchen Taxonomien Medien ihre Fachbereiche erhalten und auf welchen Wegen welche Rollen Medien freigeben dürfen.
 
 Systemadministrator:innen konfigurieren das Media Center in der System-Administration unter:<br>
 `Administration > Module > Media Center`
@@ -27,7 +28,9 @@ Wer sicherstellen will, dass jedes neue Medium im Media Center eine Lizenzangabe
 
 ## Taxonomie {: #taxonomy}
 
-Damit sich Medien im Media Center nach Fächern ordnen und filtern lassen, ordnen Sie ihnen Fachbereiche aus einer Taxonomie zu. Das Feld dafür heisst in den Metadaten eines Mediums "Themen/Fachbereiche". Da OpenOlat mehrere Taxonomien nebeneinander verwalten kann, legen Systemadministrator:innen unter "Verknüpfte Taxonomien" fest, welche Taxonomien im Media Center verwendet werden. Ist dort keine Taxonomie ausgewählt, verwendet das Media Center die Taxonomien, die in der System-Administration unter `Administration > Module > Lernressource` ausgewählt sind.
+Damit sich Medien im Media Center nach Fächern ordnen und filtern lassen, erhalten sie Fachbereiche: Taxonomieebenen aus den Taxonomien, die das Media Center verwendet. Das Feld dafür heisst in den Metadaten eines Mediums "Themen/Fachbereiche". Da OpenOlat mehrere Taxonomien nebeneinander verwalten kann, legen Systemadministrator:innen im Abschnitt "Taxonomie" im Feld "Verknüpfte Taxonomien" fest, welche Taxonomien das Media Center verwendet. Ist dort keine Taxonomie ausgewählt, verwendet das Media Center die Taxonomien, die in der System-Administration unter `Administration > Module > Lernressource` im Feld "Taxonomie" ausgewählt sind. Ist auch dort keine ausgewählt, stehen im Media Center keine Fachbereiche zur Wahl.
+
+Dieselben Taxonomien gelten an drei Stellen: im Feld "Themen/Fachbereiche", im Filter "Fachbereich Pfade" des Media Centers und bei der KI, wenn sie einem Bild einen Fachbereich vorschlägt. Was die KI dafür voraussetzt, beschreibt die Seite [Modul Taxonomie](Modules_Taxonomy.de.md#ai_matching).
 
 Weitere Informationen finden Sie auf der Seite [Modul Taxonomie](Modules_Taxonomy.de.md). Wie die Bereiche ihre Taxonomie wählen, erklärt die Seite [Taxonomie](../../manual_user/basic_concepts/Taxonomy_Concept.de.md) im Benutzerhandbuch.
 

@@ -1,6 +1,6 @@
 # Information and settings for items in the Media Center {: #media_center_items}
 
-Information and settings can be entered for each individual media item stored in the Media Center. To do this, open the Media Center and click on the desired media item:<br>
+So that you can find, describe and share a media item in the Media Center, you enter information and settings for each media item. To do this, open the Media Center and click on the desired media item:<br>
 `Personal menu > Media Center > "Media item"`
 
 A view opens with the tabs described below:
@@ -13,21 +13,21 @@ A view opens with the tabs described below:
 
 ## Tab Overview {: #media_center_overview}
 
-The tab "Overview" shows the details Type, Creator, Date and Size. You can also view the activity log and create a new version or replace the image.
+The tab "Overview" shows the details Type, Creator, Date and Size. Here you also view the activity log, create a new version or replace the image.
 
 ![Overview tab of an image with Type, Creator, Date and Size, the buttons Create new version and Replace image and the collapsed activity log](assets/media_center_items_tab_overview_v1_de.png){ class="shadow lightbox" title="Overview tab of a media item" }
 
 
 ### Activity log {: #media_center_activitylog}
 
-The activity log can be used to track when the media element was edited and by whom.
+In the activity log you see who edited the media item and when.
 
 ![Highlighted, expanded activity log with the period tabs Last 7 days to All and one entry Uploaded with date, version and author](assets/media_center_items_tab_overview_activity_v1_de.png){ class="shadow lightbox" title="Activity log in the Overview tab" }
 
 
 ### "Create new version" and "Replace image" [:octicons-tag-16:{ title="from Release 18.0.0 (OO-6986)" }](https://track.frentix.com/issue/OO-6986){:target="_blank"} {: #media_center_versioning}
 
-If you want to save work steps or intermediate stages of a media element, create a new version with "Create new version". You can switch back to an older version at any time.
+If you want to save work steps or intermediate stages of a media item, create a new version with "Create new version". You can switch back to an older version at any time.
 
 In contrast, "Replace image" replaces the image in the current version. All other metadata and settings (e.g. shares) remain unchanged.
 
@@ -38,9 +38,9 @@ In contrast, "Replace image" replaces the image in the current version. All othe
 
 ### Download or delete {: #media_center_download}
 
-You can download individual media files from the Media Center using the 3-dot menu at the top right. If you are the owner, you can also delete your media element.
+Using the 3-dot menu at the top right, you download the media item from the Media Center. If you are the owner, you can also delete your media item.
 
-![Highlighted, opened 3-dot menu with Download and Delete at the top right above the tabs of a media element](assets/media_center_items_tab_overview_download_v1_de.png){ class="shadow lightbox" title="3-dot menu of a media item" }
+![Highlighted, opened 3-dot menu with Download and Delete at the top right above the tabs of a media item](assets/media_center_items_tab_overview_download_v1_de.png){ class="shadow lightbox" title="3-dot menu of a media item" }
 
 
 [To the top of the page ^](#media_center_items)
@@ -50,26 +50,28 @@ You can download individual media files from the Media Center using the 3-dot me
 
 ## Tab Metadata [:octicons-tag-16:{ title="from Release 18.0.0 (OO-7060)" }](https://track.frentix.com/issue/OO-7060){:target="_blank"} {: #media_center_metadata}
 
-The following information can be added to a media element:
+With metadata you describe a media item so that you and others find it and use it correctly. The following entries are available:
 
 * a title that differs from the file name
 * tags for keyword indexing and a better overview
-* an assignment to subjects (taxonomy)
+* subjects in the field "Subjects", see [Taxonomy: Subjects on courses, questions and media](Taxonomy_Concept.md#subjects)
 * a description
 * an "alt text" for draw.io files or images/graphics. This is particularly relevant for screen readers.
 * a license specification, such as "CC BY-NC-SA"
 * a source reference
 
-The information and options available for metadata vary depending on the type of media. All information can be changed later.
+Which metadata are available depends on the media type. All entries can be changed later.
 
 ![Metadata form of an image with the fields Title, File name, Tags, Subjects, Description, Alt text, License and Source](assets/media_center_items_tab_metadata_v1_de.png){ class="shadow lightbox" title="Metadata tab of an image" }
 
 
 ### Generate metadata with AI [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9355)" }](https://track.frentix.com/issue/OO-9355){:target="_blank"} {: #metadata_ai}
 
-The AI suggests metadata for an image in two ways: you trigger the suggestions yourself with a button, or OpenOlat adds them in the background when you upload a new image. Both ways require that the AI feature "Image Description Generator" is switched on in the [AI module](../../manual_admin/administration/External_Tools_AI.md).
+The AI suggests metadata for an image in two ways: you trigger the suggestions yourself with a button, or OpenOlat adds them in the background when you upload a new image. Both ways require that the AI feature "Image Description Generator" is switched on in the [AI module](../../manual_admin/administration/External_Tools_AI.md). System administrators set up the AI module in the system administration.
 
-When uploading images and in the metadata dialog, the button "Generate metadata with AI" is available, regardless of your personal AI settings. Clicking it fills title, description, alt text and tags with AI-generated suggestions. If the AI detects what the image is about, it also assigns a subject (taxonomy) to the media item. If the [automatic assignment by AI](../../manual_admin/administration/Modules_Taxonomy.md#ai_matching) is set up, it finds the subject that matches in content even without an identical wording. Without this setup, the assignment only takes effect for a subject with an identical wording. If the field "Subjects" stays empty after "Generate metadata with AI", the Media Center has no taxonomy to choose from. The AI only selects the subject from the taxonomies that the Media Center uses. These are the taxonomies selected in the configuration of the Media Center under "Linked taxonomies". If none is selected there, the Media Center uses the taxonomies of the learning resources. A notice in the form indicates that the metadata has been generated with AI. Review the suggestions before saving and adjust them if necessary. AI image analysis is not available for SVG images.
+When uploading images and in the metadata dialog, the button "Generate metadata with AI" is available, regardless of your personal AI settings. Clicking it fills title, description, alt text and tags with AI-generated suggestions. A notice in the form indicates that the metadata has been generated with AI. Review the suggestions before saving and adjust them if necessary. AI image analysis is not available for SVG images.
+
+If the AI detects what the image is about, it also assigns a subject to the media item. If the [automatic assignment by AI](../../manual_admin/administration/Modules_Taxonomy.md#ai_matching) is set up, it finds the subject that matches in content even without an identical wording. Without this setup, the assignment only finds a subject with an identical wording. If the field "Subjects" stays empty after "Generate metadata with AI", the Media Center has no taxonomy to choose from, or no taxonomy level matches the image. The AI only selects the subject from the taxonomies that the Media Center uses. These are the taxonomies that system administrators select in the system administration under `Administration > Modules > Media Center` in the field "Linked taxonomies". If none is selected there, the Media Center uses the taxonomies of the learning resources.
 
 Fields that are already filled in are retained during generation; the title is only replaced if it is empty or corresponds to a file name.
 
@@ -86,8 +88,7 @@ During the [Markdown import into the Content Editor](Content_Editor/Editor_Impor
 
 ## Tab Uses {: #media_center_uses}
 
-In the "Uses" tab, you can see where the media element is used.<br>
-By clicking on the usage information, you can jump directly to that place in this course.
+Before you change or delete a media item, you see in the tab "Uses" where it is embedded. Clicking the entry in the column "Use" opens the place where the media item is embedded, clicking the entry in the column "Resource" opens the learning resource.
 
 ![Table in the Uses tab with one entry: usage Page, resource Obstbau, user, version Latest, status Valid](assets/media_center_items_tab_uses_v1_de.png){ class="shadow lightbox" title="Uses tab of a media item" }
 
@@ -98,7 +99,7 @@ By clicking on the usage information, you can jump directly to that place in thi
 
 ## Tab Shares [:octicons-tag-16:{ title="from Release 18.0.0 (OO-7061)" }](https://track.frentix.com/issue/OO-7061){:target="_blank"} {: #media_center_share}
 
-Here you can specify who is allowed to use a media element. Participants can only define groups. Authors have more options and can specify specific OpenOlat users, groups, or courses. By sharing files, they can also be used collaboratively if editing is allowed.
+In the tab "Shares" you define who may use a media item. With "Add share" you choose the target: User, Group, Course or Organisation. Which targets are available to you depends on your role and is defined by system administrators in the [module Media Center](../../manual_admin/administration/Modules_Media_Center.md#shares). In the default setting, persons who only have the role "User" share a media item with groups only. Authors and learning resource managers also share it with individual users and with courses, administrators also with organisations. If you switch on editing for a share in the column "Editable", several persons work on the media item together.
 
 
 ![Highlighted button Add share with the targets User, Group, Course and Organisation and highlighted share row with the switch Share editable in the Shares tab](assets/media_center_items_tab_share_v1_de.png){ class="shadow lightbox" title="Shares tab of a media item" }
@@ -112,16 +113,17 @@ Here you can specify who is allowed to use a media element. Participants can onl
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Taxonomy >](Taxonomy_Concept.md)<br>
 [External tools: AI module >](../../manual_admin/administration/External_Tools_AI.md)<br>
 [Module Taxonomy >](../../manual_admin/administration/Modules_Taxonomy.md)<br>
 [Content Editor: Add content >](Content_Editor/Editor_Add_Content.md)<br>
 [Content Editor: Import >](Content_Editor/Editor_Import.md)<br>
-[Personal Configuration: Settings >](../personal_menu/Settings.md)
+[Personal Configuration: Settings >](../personal_menu/Settings.md)<br>
+[Module Media Center >](../../manual_admin/administration/Modules_Media_Center.md)
 
 **Further reading**<br>
 [Media Center Concept >](Media_Center_Concept/index.md)<br>
 [User tools: Media Center >](../personal_menu/Media_Center.md)<br>
-[Module Media Center >](../../manual_admin/administration/Modules_Media_Center.md)<br>
 [Working with media files >](Working_with_Media_Files.md)
 
 [To the top of the page ^](#media_center_items)

@@ -2,78 +2,80 @@
 
 !!! info "What is the document pool?"
 
-    The document pool is a library of documents that is built from a taxonomy.
-    Access is granted through competences. For example, you can map the storage
-    of learning material through the Teach competence (Teacher competence).
+    The document pool is a library of documents whose folder structure is given by a
+    taxonomy: the taxonomy levels form the folders. Competences define who sees which
+    folders and who uploads documents. A competence links a person to a taxonomy
+    level: the person has it (Have), aims for it (Target), teaches it (Teach) or
+    manages it (Manage). For example, you can map the storage of learning material
+    through the Teach competence ("Teacher competence").
 
-    The document pool can be activated for all OpenOlat users, also for learners.
+    The Document pool site is visible to administrators and principals (role with read
+    access to the objects of their organisation). It is also visible to everyone with a
+    competence on a taxonomy level, provided that the "Access permissions" tab allows
+    access for this competence at the level type of the level. This can include learners.
 
-    The documents in the document pool are only available in the document pool and
-    cannot be added into a course.
+    The documents are available in the Document pool site and, when
+    [WebDAV](WebDAV.md) is switched on, also via WebDAV. They cannot be added into a
+    course.
 
-    Further information can be found in the chapter [taxonomy](../administration/Modules_Taxonomy.md).
+    Further information can be found on the page
+    [Module Taxonomy](Modules_Taxonomy.md). How the document pool and the other areas
+    with a taxonomy use their taxonomy is explained on the page
+    [Taxonomy](../../manual_user/basic_concepts/Taxonomy_Concept.md) in the user manual.
 
 System administrators configure the document pool in the system administration under:<br>
 `Administration > Modules > Document pool`
 
-The document pool appears as a separate [site](../../manual_user/area_modules/index.md) in the main navigation.
+The document pool appears as a separate [site](../../manual_user/area_modules/index.md) in the main navigation as soon as it is switched on and the site is activated under `Administration > Customizing > Sites` (see [Tab Document pool](#tab_document_pool)).
 
 ![Site Document pool in the main navigation with the taxonomy on the left and the documents of the selected level on the right, here the folders Grammatik and Texte](assets/Dokumentenpool_beispiel_DE.png){ class="shadow lightbox" title="Site Document pool in the main navigation" }
 
 ## Tab Document pool [:octicons-tag-16:{ title="from Release 12.2 (OO-3055)" }](https://track.frentix.com/issue/OO-3055) {: #tab_document_pool}
 
-In the tab "Document pool" the document pool can be activated. In the main
-navigation it only becomes visible if the site "Document pool" is also activated. This is done in the system administration under:<br>
+In the "Document pool" tab, you switch the document pool on with the "Enable document pool" checkbox. The other fields of the tab then appear, together with the tabs "Access permissions" and "Info page". In the main navigation the document pool only becomes visible if the site "Document pool" is also activated. This is done in the system administration under:<br>
 `Administration > Customizing > Sites`
 
-Afterward the WebDAV mount point can be defined here. Then a
-taxonomy must be chosen. The content of the taxonomy is defined in the system administration under `Administration > Modules > Taxonomy`.
+In the "WebDAV mount point" field, you define the name under which the document pool can be reached via WebDAV. In the "Taxonomy" field, you choose the taxonomy whose taxonomy levels form the folder structure. Both fields are mandatory. The content of the taxonomy is defined in the system administration under `Administration > Modules > Taxonomy`. The documents belong to the taxonomy levels: if you choose another taxonomy later, the document pool shows its taxonomy levels with their documents.
 
-Additionally templates can be activated. The templates are shown in the
-document pool as the top entry of the navigation on the left. There
-administrators can upload documents and make them available to everybody,
-independent of their access rights in the document pool.
+With "Enable templates", the folder "Templates" appears in the document pool as the top entry of the navigation on the left. There administrators and system administrators upload documents that everyone who opens the document pool can read, independent of their competences.
 
 ![Checkbox Enable document pool, fields WebDAV mount point and Taxonomy, and checkbox Enable templates](assets/modules_document_pool_tab_document_pool_v1_en.png){ class="shadow lightbox" title="Tab Document pool in the system administration · 2026.10.09" }
 
 ## Tab Access permissions {: #tab_permissions}
 
-Here the rights of the single level types of the taxonomy can be defined. In
-order that a competence type appears it must have been created in the system administration under
-`Administration > Modules > Taxonomy` in the tab "Level types".
+You define who may read and upload which documents in the "Access permissions" tab, per level type. Each taxonomy level can carry a level type, for example "Fach"; the settings of a level type apply to all taxonomy levels of this type. For every level type of the chosen taxonomy the tab shows a block of its own. The user interface calls the level type a competence type here: the title of the block reads Competence type, followed by the title of the level type, for example Competence type "Fach". You create level types such as "Handlungsfeld" and "Fach" in the system administration under `Administration > Modules > Taxonomy` in the "Level types" tab.
 
-* **Use in document pool:** With this option it is defined if this competence type appears in the document pool.
-* **Documents enabled:** Only if this option is activated documents can be uploaded on this level. Otherwise this level is only shown as structure without folder content.
-* **Manager competence:** Allow management or not
-* **Teach competence (Teacher competence):** The Teach competence defines the access rights for the individual levels in the document pool. First it is selected whether users with the Teach competence get read access to this level. If yes, these users can read the content of this level. In addition, a number defines how many levels above should also get read access.<br>
-    If "Allow write access" is also enabled, these users can also upload documents.
-* **Have competence:** Allowed to read or not
-* **Target competence:** Allowed to read or not
+Each block offers these settings:
 
-These settings need to be repeated for all defined competence types.
+* **Use in document pool:** Defines whether taxonomy levels of this type appear in the document pool. Without the checkmark, the document pool hides the level and shows its sublevels one step higher, and OpenOlat resets all other settings of the block when you save. The setting is the same as "Visible" at the level type in the Taxonomy module: a checkmark here also sets the checkmark there.
+* **Documents enabled:** Only with the checkmark does a taxonomy level of this type get a folder into which documents can be uploaded. Without the checkmark, the level only structures the tree.
+* **Manager competence:** With "Allow management", persons with the Manage competence read the documents of the taxonomy level and upload documents.
+* **Teacher competence:** With "Allow read access", persons with the Teach competence read the documents of the taxonomy level. In the field between "Allow read access to" and "levels above", you enter a number: this many superordinate taxonomy levels these persons may read in addition; the number only applies to read access. With "Allow write access", they also upload documents. Set both checkmarks for this: the document pool only shows the folder with read access.
+* **Have competence:** With "Allowed to read", persons with the Have competence read the documents of the taxonomy level.
+* **Target competence:** With "Allowed to read", persons with the Target competence read the documents of the taxonomy level.
 
-Additionally the corresponding competence need to be added to the users. This
-happens either by the synchronization from an external system or
-directly in OpenOlat. In OpenOlat this can be done either in the user
-management or in the system administration under `Administration > Modules > Taxonomy`.
+Rights that a person has on a taxonomy level also apply on all its sublevels, regardless of their level type. You apply the settings of all blocks with "Save".
 
-Which competence types appear here depends on the level types of your taxonomy, for example "Handlungsfeld" and "Fach".
+If an external system manages a level type, these settings cannot be changed here: the managed flag "visibility" locks "Use in document pool", the flag "librarySettings" locks the other settings. More about it: [REST API: Externally managed objects](REST_API.md#managed)
 
-![All options of a competence type, with the Teacher competence additionally levels above and write access](assets/modules_document_pool_tab_permissions_v1_en.png){ class="shadow lightbox" title="Tab Access permissions in the system administration · 2026.10.09" }
+A person gets access to the folders of a taxonomy level with a competence on this taxonomy level. You assign competences in the system administration under `Administration > Modules > Taxonomy` at the taxonomy level: the Teach, Have and Target competences in the "Competences" tab, the Manage competence in the "Management" tab. In the user management, you assign all four competences in the "Competences" tab of an account. An external system enters competences via the [REST API](REST_API.md).
+
+![All settings in the block Competence type Top Level, with the Teacher competence additionally levels above and write access](assets/modules_document_pool_tab_permissions_v1_en.png){ class="shadow lightbox" title="Tab Access permissions in the system administration · 2026.10.09" }
 
 ## Tab Info page [:octicons-tag-16:{ title="from Release 12.3 (OO-3227)" }](https://track.frentix.com/issue/OO-3227) {: #tab_info_page}
 
-Finally an info page can be designed. It appears on the top level of the
-document pool. It is recommended to add here a user manual for the usage of
-the document pool.
+Whoever opens the document pool sees the info page on the top level. Add, for example, instructions for using the document pool there. In the "Info page" tab, you create the page with "Create info page" and change it later with "Edit info page". If the info page is missing, the document pool shows in its place the notice to ask the system administrator for an info page.
 
 ![Info page at the top level of the site Document pool with the welcome text](assets/Dokumentenpool_Infoseite.png){ class="shadow lightbox" title="Info page of the site Document pool" }
 
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[WebDAV >](WebDAV.md)<br>
 [Module Taxonomy >](Modules_Taxonomy.md)<br>
-[Sites and modules >](../../manual_user/area_modules/index.md)
+[Taxonomy >](../../manual_user/basic_concepts/Taxonomy_Concept.md)<br>
+[Sites and modules >](../../manual_user/area_modules/index.md)<br>
+[REST API >](REST_API.md)
 
 **Further reading**<br>
 [Customizing: Overview >](Customizing.md)

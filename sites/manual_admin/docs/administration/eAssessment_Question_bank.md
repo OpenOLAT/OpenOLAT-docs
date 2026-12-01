@@ -9,23 +9,28 @@ Question bank managers also edit some of the settings in the [administration of 
 
 ## Tab Question bank
 
-In the first tab Question bank, you define which functions the question bank offers: whether the review process is switched on and whether lists, pools and groups are available. By default, the review process is switched off, while lists, pools and groups are switched on.
+In the first tab Question bank, you define which functions the question bank offers: whether the review process is switched on and whether lists, pools, groups and subjects are available. By default, the review process is switched off, while lists, pools, groups and subjects are switched on.
 
-For example, if you switch off the lists, the question bank no longer shows any lists, and questions can no longer be added to lists. Questions that were in lists remain visible under "My questions" and are not deleted. If you switch the lists on again, the same questions as before are linked to the lists. The same applies to pools and groups.
+For example, if you switch off the lists, the question bank no longer shows any lists, and questions can no longer be added to lists. Questions that were in lists remain visible to their authors under "My questions" and are not deleted. If you switch the lists on again, the same questions as before are linked to the lists. The same applies to pools and groups.
 
-The switch "Subjects" cannot be switched off while the review process is switched on.
+A subject assigns a question to a discipline, for example "English". If the switch "Subjects" is switched on, a subject can be assigned to every question: the metadata of a question then show the field "Subject", the question lists the columns "Subject" and "Subject path". The path names the parent subjects, because subjects can be nested. If you switch on the review process, OpenOlat switches on the subjects as well. As long as the review process is switched on, the switch "Subjects" cannot be switched off.
 
-For more information on the [review process](../../manual_user/area_modules/Question_Bank_Review_Process.md), please refer to the corresponding chapter.
+How the review process works is described on the page [Question Bank Review Process](../../manual_user/area_modules/Question_Bank_Review_Process.md).
 
-  * Taxonomy: Shows the taxonomy that provides the subjects of the question bank. This is the taxonomy "Question pool", the selection cannot be changed. You edit the subjects themselves in the "Subjects" tab. More information about the taxonomy can be found [here](Modules_Taxonomy.md).
-  * Selectable subjects: If "All subjects" is selected, any subject can be assigned to a question, regardless of one's own competences. If "Subjects with competence "teach" or "manage"" is selected, users assign questions only to the subjects in which they themselves have one of these competences. You assign the competences either in the system administration under `Administration > Modules > Taxonomy` or in the user management.
-  * Create subject when importing: Questions can be added to the question bank via Excel import. For each question, the subject can come along as metadata. If this option is switched on, the import creates subjects that do not yet exist. A typo in the subject also creates a new subject.
-  * Levels: Switches on the levels that are created in the "Levels" tab and selected in the metadata of a question.
+Below the switches, these settings follow. They are available for editing regardless of the switch "Subjects".
+
+  * Taxonomy: Shows the taxonomy that provides the subjects of the question bank. A taxonomy is a centrally maintained order of terms, for example disciplines. OpenOlat creates a taxonomy for the question bank itself at the first start, by default with the title "Question pool". The field only shows it, the selection cannot be changed. In the question bank, every taxonomy level of this taxonomy, i.e. every single term in it, is a subject. You edit the subjects themselves in the "Subjects" tab. What a taxonomy is and how subjects and competences are related is explained on the page [Taxonomy](../../manual_user/basic_concepts/Taxonomy_Concept.md#question_pool) in the user manual.
+  * Selectable subjects: A competence links a person to a subject, for example because the person teaches the discipline. If "All subjects" is selected, any subject can be assigned to a question, regardless of one's own competences. If "Subjects with competence "Teach" or "Manage"" is selected, users assign questions only to the subjects in which they themselves have one of these competences. You assign the competences either in the system administration on the taxonomy level or in the user management in the "Competences" tab of the person, which OpenOlat shows when the "Taxonomy" module is switched on, see [Manage user settings](../usermanagement/Configure_User.md#competences). In the system administration, you assign the competence type "Manage" in the "Management" tab of the taxonomy level and "Teach" in the "Competences" tab:<br>
+  `Administration > Modules > Taxonomy > "Title of the taxonomy" > Tab "Levels" > "Title of the taxonomy level"`
+  * Create subject when importing: Questions can be added to the question bank via Excel import. For each question, the subject can come along as metadata. If this option is switched on, the import creates subjects that do not yet exist. A typo in the subject also creates a new subject. If it is switched off, the import creates no subjects. Administrators find questions without a subject in the Question bank site under `Question bank > Questions > Without subject`.
+  * Levels: Switches on the levels, for example difficulty levels, that are created in the "Levels" tab and selected in the metadata of a question.
   * Delete questions when author deleted: When an account is deleted, the person is removed as author from all questions. If this option is switched on and the person is the only author of a question, the question is deleted as well. If the option is switched off, such questions remain in the question bank without an author. Administrators find them in the Question bank site under `Question bank > Questions > Without author` and can assign new authors to them.
+
+The entry `Question bank > Questions` is visible to administrators and to question bank managers who have been granted the right "see all questions and edit the metadata", see [Rights question bank manager](#pool_manager_rights).
 
 !!! tip "Tip"
 
-    If you work with a taxonomy and competences, it is recommended *not* to switch on the "Create subject when importing" option. This is the only way to avoid a wild growth of subjects and to keep control over the structure.
+    If you use "Subjects with competence "Teach" or "Manage"", it is recommended *not* to switch on the "Create subject when importing" option. This is the only way to avoid a wild growth of subjects and to keep control over the structure.
 
 ### Rights question bank manager {: #pool_manager_rights}
 
@@ -57,7 +62,7 @@ In the tab Review process, you define when a question counts as reviewed and who
 
 ## Tab Subjects
 
-In the tab Subjects, you add, edit, merge and delete subjects. For more information, see [Taxonomy](Modules_Taxonomy.md).
+In the tab Subjects, you maintain the subjects of the question bank, i.e. the taxonomy levels of its taxonomy. With "Create new taxonomy level" you add a subject. To create a subordinate subject, open a subject and choose "Create new taxonomy level" in its "Levels" tab. Select taxonomy levels in the list to edit them with "Merge", "Assign level type", "Move" or "Delete". A level type is the kind of a taxonomy level, for example "Discipline". It is the same taxonomy as in the system administration under `Administration > Modules > Taxonomy`, a change here also applies there. How to edit taxonomy levels is described on the page [Module Taxonomy](Modules_Taxonomy.md).
 
 ## Tab Pools
 
@@ -76,10 +81,15 @@ In the tab Levels, you use "Create level" to create the levels that are availabl
 
 ## Further information {: #further_information}
 
+**Mentioned on this page**<br>
 [Question Bank: Administration >](../../manual_user/area_modules/Question_Bank_Administration.md)<br>
 [Question Bank Review Process >](../../manual_user/area_modules/Question_Bank_Review_Process.md)<br>
+[Taxonomy >](../../manual_user/basic_concepts/Taxonomy_Concept.md)<br>
+[Manage user settings >](../usermanagement/Configure_User.md)<br>
 [Module Taxonomy >](Modules_Taxonomy.md)<br>
-[Question types >](../../manual_user/area_modules/Question_Bank_Question_Types/index.md)<br>
+[Question types >](../../manual_user/area_modules/Question_Bank_Question_Types/index.md)
+
+**Further reading**<br>
 [Question Bank: Overview >](../../manual_user/area_modules/Question_Bank/index.md)<br>
 [Roles and Rights: Overview >](../../manual_user/basic_concepts/Roles_Rights/index.md)<br>
 [Assign roles >](../usermanagement/Assign_roles.md)
