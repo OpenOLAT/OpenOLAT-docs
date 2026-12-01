@@ -14,7 +14,7 @@ Mit den Tabs "Alle", "Gültig" und "Abgelaufen" filtern Sie die Liste mit einem 
 
 Ein Klick auf eine Kachel öffnet die Detailansicht des Zertifikats mit allen Angaben, in der Tabelle der Link "Öffnen".
 
-![Abgelaufenes Zertifikat mit Gültig bis, Rezertifizierungsfrist, Voraussetzung 10 XP und Button Zertifikat herunterladen](assets/pers_menu_certificates_example_v1_de.png){ class="shadow lightbox" title="Detailansicht eines Zertifikats" }
+![Detailansicht eines Zertifikats: Verliehen von, Herkunft, Ausgestellt am, Gültig bis, darunter Rezertifizierung mit Frist und Kreditpunkten, rechts oben Zertifikat herunterladen](assets/pers_menu_certificates_detail_v1_de.png){ class="shadow lightbox" title="Detailansicht eines Zertifikats im Werkzeug Zertifikate · 2026.12.01" }
 
 Die Detailansicht zeigt diese Angaben:
 

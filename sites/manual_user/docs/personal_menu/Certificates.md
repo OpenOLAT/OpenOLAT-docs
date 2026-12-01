@@ -14,7 +14,7 @@ With the tabs "All", "Valid" and "Expired" you filter the list with one click. W
 
 A click on a card opens the detail view of the certificate with all details, in the table the link "Open".
 
-![Expired certificate with Valid until, recertification deadline, requirement 10 XP and button Download certificate](assets/pers_menu_certificates_example_v1_de.png){ class="shadow lightbox" title="Detail view of a certificate" }
+![Detail view of a certificate: Awarded by, Origin, Issued on, Valid until, below it Recertification with deadline and credit points, top right Download certificate](assets/pers_menu_certificates_detail_v1_en.png){ class="shadow lightbox" title="Detail view of a certificate in the tool Certificates · 2026.12.01" }
 
 The detail view shows this information:
 
