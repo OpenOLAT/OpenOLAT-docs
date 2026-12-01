@@ -164,7 +164,7 @@ Enter the points for each section and select the checkbox "Passed" if the sectio
 
 ### 7. Close assessment {: #grading_close} 
 
-With "Close section" in the "Status" column you close a section. The participant can then no longer edit the entries of this section, and the points and "Passed" of the section are fixed. With "Reopen" you make a closed section editable again.
+With "Close section" in the "Status" column you close a section. The participant can then no longer edit anything in the whole section, neither change the entries nor add new entries. The points and "Passed" of the section are fixed. With "Reopen" you make a closed section editable again.
 
 Once all sections are closed, the button "Save and set to 'done' status" appears. It closes the assessment of the whole binder; in the course, the participant's assessment is then considered done. With "Reopen assessment" you undo this step.
 
@@ -175,10 +175,6 @@ The participant sees the sum of the points in the course element in the "Perform
 !!! info "Important"
 
     If the binder comes from a course element "Portfolio task", its "Assessment" tab in the course editor determines which fields you see: the column "Points" only with the awarding of points switched on, the column "Passed" only with passed/failed switched on. See [Course element "Portfolio task", tab Assessment](Course_Element_Portfolio_Task.md#tab_assessment).
-
-!!! info "Important"
-
-    When a section in the assessment is closed, the participant can no longer edit the entire section.
 
 [To the top of the page ^](#portfolio_comment_grading)
 

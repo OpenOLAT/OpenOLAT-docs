@@ -193,7 +193,7 @@ Tragen Sie je Bereich die Punkte ein und wählen Sie das Kontrollkästchen "Best
 
 ### 7. Bewertung abschliessen {: #grading_close} 
 
-Mit "Bereich schliessen" in der Spalte "Status" schliessen Sie einen Bereich ab. Die Teilnehmer:in kann die Einträge dieses Bereichs danach nicht mehr bearbeiten, und Punkte und "Bestanden" des Bereichs stehen fest. Mit "Neu öffnen" machen Sie einen geschlossenen Bereich wieder bearbeitbar.
+Mit "Bereich schliessen" in der Spalte "Status" schliessen Sie einen Bereich ab. Die Teilnehmer:in kann danach im ganzen Bereich nichts mehr bearbeiten, weder die Einträge ändern noch neue Einträge hinzufügen. Punkte und "Bestanden" des Bereichs stehen fest. Mit "Neu öffnen" machen Sie einen geschlossenen Bereich wieder bearbeitbar.
 
 Sind alle Bereiche geschlossen, erscheint der Button "Speichern und in Status 'abgeschlossen' setzen". Er schliesst die Bewertung der ganzen Mappe ab, im Kurs gilt die Bewertung der Teilnehmer:in damit als abgeschlossen. Mit "Bewertung wieder eröffnen" nehmen Sie diesen Schritt zurück.
 
@@ -205,10 +205,6 @@ Die Summe der Punkte sieht die Teilnehmer:in im Kursbaustein in der "Leistungsü
 !!! info "Wichtig"
 
     Stammt die Mappe aus einem Kursbaustein "Portfolioaufgabe", bestimmt dessen Tab "Bewertung" im Kurseditor, welche Felder Sie sehen: die Spalte "Punkte" nur mit eingeschalteter Vergabe von Punkten, die Spalte "Bestanden" nur mit eingeschaltetem Bestanden/Nicht bestanden. Siehe [Kursbaustein "Portfolioaufgabe", Tab Bewertung](Course_Element_Portfolio_Task.de.md#tab_assessment).
-
-!!! info "Wichtig"
-
-    Wenn ein Bereich in der Bewertung geschlossen wird, kann die Teilnehmer:in den gesamten Bereich nicht mehr bearbeiten.
 
 
 [Zum Seitenanfang ^](#portfolio_comment_grading)
