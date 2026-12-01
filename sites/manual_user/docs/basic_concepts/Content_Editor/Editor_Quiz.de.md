@@ -11,7 +11,7 @@ Die Quizfragen fördern die Auseinandersetzung mit den Inhalten und vergeben kei
 
 Zugleich ist das Quiz-Element der einzige Ort, an dem Lernende ein [KI-Feedback zu Freitextantworten](#ai_feedback) erhalten.
 
-![Ein Quiz als Startkarte, mit korrekt bewerteter Frage und mit falscher Antwort samt Lösung.](../assets/content_editor_content_quiz_v2_de.png){ class="shadow lightbox" title="Quiz auf einer Seite" }
+![Drei Quiz auf einer Seite: eine Startkarte mit Quiz starten, eine Frage mit Korrekt und eine Frage mit Falsch und Lösung anzeigen, so sehen Sie, was Lernende bei jedem Schritt sehen](../assets/content_editor_content_quiz_v3_de.png){ class="shadow lightbox" title="Quiz-Elemente auf einer Seite im Kursbaustein Seite · 2026.12.01" }
 
 Über das Menü "Weitere Aktionen" (3-Punkte-Symbol) neben dem Button "Hinzufügen" tauschen Sie Fragen mit dem [Fragenpool](../../area_modules/Question_Bank/index.de.md) aus. "Fragen aus Pool importieren" übernimmt bestehende Fragen in das Quiz, "Alle Fragen zum Pool exportieren" schreibt umgekehrt sämtliche Fragen des Quiz in den Fragenpool. So lassen sich Fragen, die direkt auf der Seite entstanden sind, für andere Kurse und Tests weiterverwenden.
 
