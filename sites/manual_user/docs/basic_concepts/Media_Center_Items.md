@@ -15,14 +15,14 @@ A view opens with the tabs described below:
 
 The tab "Overview" shows the details Type, Creator, Date and Size. Here you also view the activity log, create a new version or replace the image.
 
-![Overview tab of an image with Type, Creator, Date and Size, the buttons Create new version and Replace image and the collapsed activity log](assets/media_center_items_tab_overview_v1_de.png){ class="shadow lightbox" title="Overview tab of a media item" }
+![Overview tab of an image with Type, Created by, Date, Size, License and Used in, the version buttons and the collapsed activity log: the facts at a glance](assets/media_center_items_tab_overview_v1_en.png){ class="shadow lightbox" title="Overview tab of a media item · 2026.12.01" }
 
 
 ### Activity log {: #media_center_activitylog}
 
 In the activity log you see who edited the media item and when.
 
-![Highlighted, expanded activity log with the period tabs Last 7 days to All and one entry Uploaded with date, version and author](assets/media_center_items_tab_overview_activity_v1_de.png){ class="shadow lightbox" title="Activity log in the Overview tab" }
+![Highlighted, expanded activity log with the period tabs Last 7 days to All and one entry Uploaded with date, version and user: shows who edited the media item and when](assets/media_center_items_tab_overview_activity_v1_en.png){ class="shadow lightbox" title="Activity log in the Overview tab · 2026.12.01" }
 
 
 ### "Create new version" and "Replace image" [:octicons-tag-16:{ title="from Release 18.0.0 (OO-6986)" }](https://track.frentix.com/issue/OO-6986){:target="_blank"} {: #media_center_versioning}
@@ -62,7 +62,7 @@ With metadata you describe a media item so that you and others find it and use i
 
 Which metadata are available depends on the media type. All entries can be changed later.
 
-![Metadata form of an image with the fields Title, File name, Tags, Subjects, Description, Alt text, License and Source](assets/media_center_items_tab_metadata_v1_de.png){ class="shadow lightbox" title="Metadata tab of an image" }
+![Metadata form of an image with the fields Title, Filename, Tags, Subjects, Description, Alt-Text, License, Licensor and Source: everything that describes the media item in one form](assets/media_center_items_tab_metadata_v1_en.png){ class="shadow lightbox" title="Metadata tab of an image · 2026.12.01" }
 
 
 ### Generate metadata with AI [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9355)" }](https://track.frentix.com/issue/OO-9355){:target="_blank"} {: #metadata_ai}
@@ -90,7 +90,7 @@ During the [Markdown import into the Content Editor](Content_Editor/Editor_Impor
 
 Before you change or delete a media item, you see in the tab "Uses" where it is embedded. Clicking the entry in the column "Use" opens the place where the media item is embedded, clicking the entry in the column "Resource" opens the learning resource.
 
-![Table in the Uses tab with one entry: usage Page, resource Obstbau, user, version Latest, status Valid](assets/media_center_items_tab_uses_v1_de.png){ class="shadow lightbox" title="Uses tab of a media item" }
+![Table in the Uses tab with one entry: use Page, resource a course, user, version Latest, status Valid: shows where the media item is embedded before you change it](assets/media_center_items_tab_uses_v1_en.png){ class="shadow lightbox" title="Uses tab of a media item · 2026.12.01" }
 
 [To the top of the page ^](#media_center_items)
 
