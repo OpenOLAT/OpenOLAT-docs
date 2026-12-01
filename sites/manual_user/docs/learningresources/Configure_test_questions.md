@@ -14,7 +14,7 @@ Owners of the test, administrators and learning resource managers open the test 
 
 In the first tab, "Choice" or the name of the question type, you enter the actual question and the alternative answers. Depending on the question type, you define further settings here, for example whether the answers appear in random order or how they are aligned. For the answers of the question types Single choice, Multiple choice, Order and Kprim, the tabs "Choice" and "Feedback" offer three formatting options:
 
-![Three formatting options for answer text: One line, Multi-line, Formatted](assets/three_formats.jpg){ class="shadow lightbox" title="Formatting options above the answer field" }
+![Tab Choice of a single choice question: above each answer field the three formatting options One line, Multi-line and Formatted, so you choose the format per answer](assets/test_question_configure_formats_v1_en.png){ class="shadow lightbox" title="Test editor, test question, tab Choice · 2026.12.01" }
 
 Use the option "One line" (default setting) if the answer takes up only one line and needs no formatting. Use the option "Multi-line" if the answer consists of two or more lines and needs no formatting. Choose "Formatted" if the answer should contain images, audios, videos, links, mathematical formulas or other formatting that you create with the HTML editor of OpenOlat.
 
@@ -71,7 +71,7 @@ These types of feedback are available, also in combination:
 * **Feedback for wrong answer:** This feedback appears if at least one answer is wrong. Example: For a multiple choice or Kprim question or an extensive gap text with 50 gaps, the feedback appears as soon as at least one answer is wrong. With this variant, you encourage participants to keep working, for example, even if not everything is correct yet.
 * **Feedback with conditions:** With this variant, you give individual feedback. Depending on the question type, the feedback depends on the conditions "Score", "Attempts" or "Answer". This way, you give targeted feedback on a specific answer and address typical errors, for example. Depending on the condition, comparison operators such as equal to (=), not equal to (!=), greater than (>) or less than (<) are available. You can combine several conditions.
 
-    ![Three feedbacks with the conditions Score, Attempts and Answer, above them the Add feedback menu](assets/Bedingte_Feedbacks.png){ class="shadow lightbox" title="Feedback tab of a test question" }
+    ![Three feedbacks with the conditions Score, Attempts and Answer: how condition, comparison operator and value work together](assets/test_question_configure_conditional_feedback_v1_en.png){ class="shadow lightbox" title="Test editor, test question, tab Feedback · 2026.12.01" }
 
 For Single choice, "Feedback for all correct answers" is called "Feedback for correct answer" in the menu. For Essay, Upload file and Drawing, the menu offers "Add feedback by answer" and "Add feedback by empty answer" instead of the feedbacks for correct and wrong answers.
 

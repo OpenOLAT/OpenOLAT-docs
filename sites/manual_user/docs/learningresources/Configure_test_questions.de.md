@@ -14,7 +14,7 @@ Den Testeditor öffnen Besitzer:innen des Tests, Administrator:innen und Lernres
 
 Im ersten Tab, "Auswahl" oder dem Namen des Fragetyps, geben Sie die eigentliche Fragestellung und die Antwortalternativen ein. Je nach Fragetyp legen Sie hier weitere Einstellungen fest, zum Beispiel ob die Antworten in zufälliger Reihenfolge erscheinen oder wie sie ausgerichtet sind. Für die Antworten der Fragetypen Single Choice, Multiple Choice, Reihenfolge und Kprim stehen in den Tabs "Auswahl" und "Feedback" drei Formatierungsvarianten zur Auswahl:
 
-![Drei Formatierungsvarianten für Antworttext: Eine Zeile, Mehrere Zeilen, Formatiert](assets/three_formats_DE.jpg){ class="shadow lightbox" title="Formatierungsvarianten über dem Antwortfeld" }
+![Tab Auswahl einer Single-Choice-Frage: über jedem Antwortfeld die drei Formatierungsvarianten Eine Zeile, Mehrere Zeilen und Formatiert, so wählen Sie das Format pro Antwort](assets/test_question_configure_formats_v1_de.png){ class="shadow lightbox" title="Testeditor, Testfrage, Tab Auswahl · 2026.12.01" }
 
 Verwenden Sie die Option "Eine Zeile" (Standardeinstellung), wenn die Antwort nur eine Zeile umfasst und keine Formatierung braucht. Verwenden Sie die Option "Mehrere Zeilen", wenn die Antwort aus zwei oder mehr Zeilen besteht und keine Formatierung braucht. Wählen Sie "Formatiert", wenn die Antwort Bilder, Audios, Videos, Links, mathematische Formeln oder andere Formatierungen enthalten soll, die Sie mit dem HTML-Editor von OpenOlat erstellen.
 
@@ -71,7 +71,7 @@ Diese Varianten von Feedback stehen zur Wahl, auch kombiniert:
 * **Feedback bei Wahl einer falschen Antwort:** Dieses Feedback erscheint, wenn mindestens eine Antwort falsch ist. Beispiel: Bei einer Multiple-Choice- oder Kprim-Frage oder einem umfangreichen Lückentext mit 50 Lücken erscheint das Feedback, sobald mindestens eine Antwort falsch ist. Mit dieser Variante ermutigen Sie Teilnehmende zum Beispiel weiterzuarbeiten, auch wenn noch nicht alles korrekt ist.
 * **Bedingtes Feedback:** Mit dieser Variante geben Sie ein individuelles Feedback. Je nach Fragetyp hängt das Feedback von den Bedingungen "Punkte", "Lösungsversuche" oder "Antwort" ab. So geben Sie zum Beispiel eine gezielte Rückmeldung auf eine bestimmte Antwort und gehen auf typische Fehler ein. Je nach Bedingung stehen Vergleichsoperatoren wie gleich (=), ungleich (!=), grösser (>) oder kleiner (<) zur Verfügung. Mehrere Bedingungen lassen sich kombinieren.
 
-    ![Drei bedingte Feedbacks mit den Bedingungen Punkte, Lösungsversuche und Antwort, darüber das Menü Feedback hinzufügen](assets/Bedingte_Feedbacks_DE.jpg){ class="shadow lightbox" title="Tab Feedback einer Testfrage" }
+    ![Drei bedingte Feedbacks mit den Bedingungen Punkte, Lösungsversuche und Antwort: so spielen Bedingung, Vergleichsoperator und Wert zusammen](assets/test_question_configure_conditional_feedback_v1_de.png){ class="shadow lightbox" title="Testeditor, Testfrage, Tab Feedback · 2026.12.01" }
 
 Bei Single Choice heisst "Feedback bei Wahl aller korrekten Antworten" im Menü "Feedback bei Wahl der korrekten Antwort". Bei Freitext, Datei hochladen und Zeichnen stehen statt der Feedbacks bei korrekten und falschen Antworten "Feedback bei Antwort" und "Feedback bei keiner Antwort" zur Wahl.
 
