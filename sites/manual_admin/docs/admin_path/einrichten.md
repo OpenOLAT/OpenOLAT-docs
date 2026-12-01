@@ -49,17 +49,17 @@ The Administration section for operations: system information, info messages, us
 
 <p class="oo-mh-kind">Area</p>
 
-### Core functions {: #platform_admin_core_config}
+### Core configuration {: #platform_admin_core_config}
 
 The Administration section with the basic functions of the platform: e-mail, files and folders, landing pages, REST API, WebDAV, calendar, notifications and more.
 
-??? note "Core functions in detail"
+??? note "Core configuration in detail"
 
     The Administration section with the basic functions of the platform: e-mail, files and folders, landing pages, REST API, WebDAV, calendar, notifications and more.
 
-    **German:** Core Konfiguration
+    **German:** Core-Konfiguration
 
-    [Read in the manual](../administration/Core_functions/index.md) · [Ask Sophia](?sophia=What%20is%20%22Core%20functions%22%20in%20OpenOlat%20and%20how%20do%20I%20set%20it%20up%3F)
+    [Read in the manual](../administration/Core_functions/index.md) · [Ask Sophia](?sophia=What%20is%20%22Core%20configuration%22%20in%20OpenOlat%20and%20how%20do%20I%20set%20it%20up%3F)
 
 </div>
 
@@ -125,8 +125,8 @@ Your customer advisor at frentix supports you with the setup through support and
 
 The installation is running. Now the things that did not matter at the start pay off: the terms of this station have parts and settings that control the installation more precisely.
 
-- **System:** [Info messages](../administration/System.md), [User sessions](../administration/System.md).
-- **Core functions:** [Files and folders](../administration/Files_and_Folders.md), Audit log, Request limit, [E-mail inbox and outbox](../administration/E-Mail_Settings.md).
+- **System:** [Info messages](../administration/System.md), [Active sessions](../administration/System.md).
+- **Core configuration:** [Files and folders](../administration/Files_and_Folders.md), Audit log, Request limit, [E-mail inbox and outbox](../administration/E-Mail_Settings.md).
 - **Customizing:** [System layout](../administration/Customizing.md), [Sites](../administration/Customizing.md).
 
 ## Further information {: #further_information}

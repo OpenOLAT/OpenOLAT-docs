@@ -39,7 +39,7 @@ The course tool that counts the accesses to the course elements and shows them a
 
     The course tool that counts the accesses to the course elements and shows them as a table and a chart: per hour, per day, per weekday and per week. Counted is the click on an element in the course menu, not the click inside its content.
 
-    **German:** Kurs Statistiken
+    **German:** Kursstatistiken
 
     **What users call it:** access statistics, usage statistics
 
@@ -59,7 +59,7 @@ The analysis of a test that has been taken: figures per question, discrimination
 
     The analysis of a test that has been taken: figures per question, discrimination index, difficulty and the distribution of the results.
 
-    **German:** Test Statistiken
+    **German:** Teststatistiken
 
     **What users call it:** statistics, test analysis
 

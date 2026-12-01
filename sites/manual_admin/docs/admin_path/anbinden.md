@@ -168,7 +168,7 @@ The installation is running. Now the things that did not matter at the start pay
 
 **Further reading**<br>
 [e-Assessment Administration: Overview >](../administration/e-Assessment_Administration/index.md)<br>
-[Life cycles - Overview >](../administration/Life_cycles_-_Administration/index.md)<br>
+[Life cycles: Overview >](../administration/Life_cycles_-_Administration/index.md)<br>
 [Reports: Overview >](../administration/Reports.md)<br>
 [Glossary >](../../reference_glossary/glossary.md)
 

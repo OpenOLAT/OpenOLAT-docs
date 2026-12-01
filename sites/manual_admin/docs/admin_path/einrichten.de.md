@@ -49,17 +49,17 @@ Der Abschnitt der Administration für den Betrieb: Systeminformation, Info messa
 
 <p class="oo-mh-kind">Bereich</p>
 
-### Core Konfiguration {: #platform_admin_core_config}
+### Core-Konfiguration {: #platform_admin_core_config}
 
 Der Abschnitt der Administration mit den Grundfunktionen der Plattform: E-Mail, Dateien und Ordner, Startseite, REST API, WebDAV, Kalender, Benachrichtigungen und weitere.
 
-??? note "Core Konfiguration im Detail"
+??? note "Core-Konfiguration im Detail"
 
     Der Abschnitt der Administration mit den Grundfunktionen der Plattform: E-Mail, Dateien und Ordner, Startseite, REST API, WebDAV, Kalender, Benachrichtigungen und weitere.
 
-    **Englisch:** Core functions
+    **Englisch:** Core configuration
 
-    [Im Handbuch lesen](../administration/Core_functions/index.de.md) · [Sophia fragen](?sophia=Was%20ist%20%22Core%20Konfiguration%22%20in%20OpenOlat%20und%20wie%20richte%20ich%20das%20ein%3F)
+    [Im Handbuch lesen](../administration/Core_functions/index.de.md) · [Sophia fragen](?sophia=Was%20ist%20%22Core-Konfiguration%22%20in%20OpenOlat%20und%20wie%20richte%20ich%20das%20ein%3F)
 
 </div>
 
@@ -126,7 +126,7 @@ Bei der Einrichtung begleitet Sie die zuständige Kundenberatung bei frentix mit
 Die Installation läuft. Jetzt lohnt sich, was am Anfang noch nicht wichtig war: Die Begriffe dieser Station haben Teile und Einstellungen, die die Installation genauer steuern.
 
 - **System:** [Info messages](../administration/System.de.md), [Aktive Sitzungen](../administration/System.de.md).
-- **Core Konfiguration:** [Dateien und Ordner](../administration/Files_and_Folders.de.md), Audit-Log, Limite für Anfragen, [E-Mail Postfach und Versand](../administration/E-Mail_Settings.de.md).
+- **Core-Konfiguration:** [Dateien und Ordner](../administration/Files_and_Folders.de.md), Audit-Log, Limite für Anfragen, [E-Mail-Postfach und Versand](../administration/E-Mail_Settings.de.md).
 - **Customizing:** [Systemlayout](../administration/Customizing.de.md), [Bereiche](../administration/Customizing.de.md).
 
 ## Weiterführende Informationen {: #further_information}

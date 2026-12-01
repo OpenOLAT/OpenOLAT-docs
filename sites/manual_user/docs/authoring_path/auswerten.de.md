@@ -31,11 +31,11 @@ Kursstatistiken und Teststatistiken zeigen, wie der Kurs läuft. Kurserinnerunge
 
 <p class="oo-mh-kind">Werkzeug</p>
 
-### Kurs Statistiken {: #course_course_statistics}
+### Kursstatistiken {: #course_course_statistics}
 
 Das Kurswerkzeug, das die Zugriffe auf die Kursbausteine zählt und als Tabelle und Grafik zeigt: pro Stunde, pro Tag, pro Wochentag und pro Woche.
 
-??? note "Kurs Statistiken im Detail"
+??? note "Kursstatistiken im Detail"
 
     Das Kurswerkzeug, das die Zugriffe auf die Kursbausteine zählt und als Tabelle und Grafik zeigt: pro Stunde, pro Tag, pro Wochentag und pro Woche. Gezählt wird der Klick auf einen Baustein im Kursmenü, nicht der Klick in dessen Inhalt.
 
@@ -43,7 +43,7 @@ Das Kurswerkzeug, das die Zugriffe auf die Kursbausteine zählt und als Tabelle 
 
     **Wie Nutzende es nennen:** Kursstatistik, Zugriffsstatistik, Nutzungsstatistik
 
-    [Im Handbuch lesen](../learningresources/Statistics_Course.de.md) · [Sophia fragen](?sophia=Was%20ist%20%22Kurs%20Statistiken%22%20in%20OpenOlat%20und%20wie%20verwende%20ich%20das%3F)
+    [Im Handbuch lesen](../learningresources/Statistics_Course.de.md) · [Sophia fragen](?sophia=Was%20ist%20%22Kursstatistiken%22%20in%20OpenOlat%20und%20wie%20verwende%20ich%20das%3F)
 
 </div>
 
@@ -51,11 +51,11 @@ Das Kurswerkzeug, das die Zugriffe auf die Kursbausteine zählt und als Tabelle 
 
 <p class="oo-mh-kind">Werkzeug</p>
 
-### Test Statistiken {: #testing_test_statistics}
+### Teststatistiken {: #testing_test_statistics}
 
 Die Auswertung eines durchgeführten Tests: Kennzahlen je Frage, Trennschärfe, Schwierigkeit und die Verteilung der Ergebnisse.
 
-??? note "Test Statistiken im Detail"
+??? note "Teststatistiken im Detail"
 
     Die Auswertung eines durchgeführten Tests: Kennzahlen je Frage, Trennschärfe, Schwierigkeit und die Verteilung der Ergebnisse.
 
@@ -63,7 +63,7 @@ Die Auswertung eines durchgeführten Tests: Kennzahlen je Frage, Trennschärfe, 
 
     **Wie Nutzende es nennen:** Teststatistik, Statistik, Auswertung, Testauswertung
 
-    [Im Handbuch lesen](../learningresources/Statistics_Test.de.md) · [Sophia fragen](?sophia=Was%20ist%20%22Test%20Statistiken%22%20in%20OpenOlat%20und%20wie%20verwende%20ich%20das%3F)
+    [Im Handbuch lesen](../learningresources/Statistics_Test.de.md) · [Sophia fragen](?sophia=Was%20ist%20%22Teststatistiken%22%20in%20OpenOlat%20und%20wie%20verwende%20ich%20das%3F)
 
 </div>
 
@@ -117,7 +117,7 @@ Mit frentix: In der Schulung zeigen wir es. Für eine Schulung wenden Sie sich a
 
 Der erste Kurs läuft. Jetzt lohnt sich, was am Anfang noch nicht wichtig war: Die Begriffe dieser Station haben Teile und Einstellungen, die den Kurs genauer steuern.
 
-- **Kurserinnerungen:** [Erinnerung](../learningresources/Course_Reminders.de.md), SMS Erinnerungen. Alle Einstellungen stehen auf der Seite [Erinnerungen](../learningresources/Course_Reminders.de.md).
+- **Kurserinnerungen:** [Erinnerung](../learningresources/Course_Reminders.de.md), SMS-Erinnerungen. Alle Einstellungen stehen auf der Seite [Erinnerungen](../learningresources/Course_Reminders.de.md).
 
 ## Weiterführende Informationen {: #further_information}
 
