@@ -13,7 +13,7 @@ A view opens with the tabs described below:
 
 ## Tab Overview {: #media_center_overview}
 
-The tab "Overview" shows the details Type, Creator, Date and Size. Here you also view the activity log, create a new version or replace the image.
+The tab "Overview" shows the details Type, Created by, Date and Size. Depending on the media item, further details follow, such as License, Tags and "Used in". Here you also view the activity log, create a new version or replace the image.
 
 ![Overview tab of an image with Type, Created by, Date, Size, License and Used in, the version buttons and the collapsed activity log: the facts at a glance](assets/media_center_items_tab_overview_v1_en.png){ class="shadow lightbox" title="Overview tab of a media item · 2026.12.01" }
 
@@ -32,7 +32,7 @@ If you want to save work steps or intermediate stages of a media item, create a 
 In contrast, "Replace image" replaces the image in the current version. All other metadata and settings (e.g. shares) remain unchanged.
 
 
-![Highlighted buttons Create new version and Replace image at the top right of the Overview tab of an image](assets/media_center_items_tab_overview_new_version_v1_de.png){ class="shadow lightbox" title="Overview tab of an image" }
+![Highlighted buttons Create new version and Replace image at the top right of the Overview tab of an image: both ways to change the image](assets/media_center_items_tab_overview_new_version_v1_en.png){ class="shadow lightbox" title="Overview tab of an image · 2026.12.01" }
 
 
 
@@ -40,7 +40,7 @@ In contrast, "Replace image" replaces the image in the current version. All othe
 
 Using the 3-dot menu at the top right, you download the media item from the Media Center. If you are the owner, you can also delete your media item.
 
-![Highlighted, opened 3-dot menu with Download and Delete at the top right above the tabs of a media item](assets/media_center_items_tab_overview_download_v1_de.png){ class="shadow lightbox" title="3-dot menu of a media item" }
+![Highlighted, opened 3-dot menu with Download and Delete at the top right above the tabs of a media item: where to find both actions](assets/media_center_items_tab_overview_download_v1_en.png){ class="shadow lightbox" title="3-dot menu of a media item · 2026.12.01" }
 
 
 [To the top of the page ^](#media_center_items)
@@ -58,6 +58,7 @@ With metadata you describe a media item so that you and others find it and use i
 * a description
 * an "alt text" for draw.io files or images/graphics. This is particularly relevant for screen readers.
 * a license specification, such as "CC BY-NC-SA"
+* the person or organisation granting the license, in the field "Licensor". The field appears as soon as a license is selected.
 * a source reference
 
 Which metadata are available depends on the media type. All entries can be changed later.

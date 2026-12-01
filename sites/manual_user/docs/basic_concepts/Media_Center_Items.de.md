@@ -13,16 +13,16 @@ Es öffnet sich eine Ansicht mit den nachfolgend beschriebenen Tabs:
 
 ## Tab Übersicht {: #media_center_overview}
 
-Der Tab "Übersicht" zeigt die Details Typ, Autor:in, Datum und Grösse. Ausserdem zeigen Sie hier den Aktivitätslog an, erstellen eine neue Version oder ersetzen das Bild.
+Der Tab "Übersicht" zeigt die Details Typ, Erstellt von, Datum und Grösse. Je nach Medienelement kommen weitere Angaben dazu, etwa Lizenz, Tags und "Verwendet in". Ausserdem zeigen Sie hier den Aktivitätslog an, erstellen eine neue Version oder ersetzen das Bild.
 
-![Tab Übersicht eines Bildes mit Typ, Autor:in, Datum und Grösse, den Buttons Neue Version erstellen und Bild ersetzen sowie dem eingeklappten Aktivitätslog](assets/media_center_items_tab_overview_v1_de.png){ class="shadow lightbox" title="Tab Übersicht eines Medienelements" }
+![Tab Übersicht eines Bildes mit Typ, Erstellt von, Datum, Grösse, Lizenz, Tags, Verwendet in, den Versions-Buttons und dem eingeklappten Aktivitätslog: die Angaben auf einen Blick](assets/media_center_items_tab_overview_v2_de.png){ class="shadow lightbox" title="Tab Übersicht eines Medienelements · 2026.12.01" }
 
 
 ### Aktivitätslog {: #media_center_activitylog}
 
 Im Aktivitätslog sehen Sie, wer das Medienelement wann bearbeitet hat.
 
-![Markierter, aufgeklappter Aktivitätslog mit den Zeitraum-Tabs Letzte 7 Tage bis Alle und einem Eintrag Hochgeladen mit Datum, Version und Autor](assets/media_center_items_tab_overview_activity_v1_de.png){ class="shadow lightbox" title="Aktivitätslog im Tab Übersicht" }
+![Markierter, aufgeklappter Aktivitätslog mit den Zeitraum-Tabs und einem Eintrag Hochgeladen mit Datum, Version und Benutzer:in, so sehen Sie, wer das Medienelement wann bearbeitet hat](assets/media_center_items_tab_overview_activity_v2_de.png){ class="shadow lightbox" title="Aktivitätslog im Tab Übersicht · 2026.12.01" }
 
 
 ### "Neue Version erstellen" und "Bild ersetzen" [:octicons-tag-16:{ title="ab Release 18.0.0 (OO-6986)" }](https://track.frentix.com/issue/OO-6986){:target="_blank"} {: #media_center_versioning}
@@ -58,6 +58,7 @@ Mit Metadaten beschreiben Sie ein Medienelement, damit Sie und andere es wiederf
 * eine Beschreibung
 * ein "Alt-Text" bei draw.io Dateien oder Bildern/Grafiken. Er ist besonders relevant für Screenreader.
 * eine Lizenzangabe, wie z.B. "CC BY-NC-SA"
+* die Person oder Organisation, die die Lizenz vergibt, im Feld "Lizenzgeber". Das Feld erscheint, sobald eine Lizenz gewählt ist.
 * eine Quellenangabe
 
 Welche Metadaten zur Verfügung stehen, hängt vom Medientyp ab. Alle Angaben lassen sich später ändern.
