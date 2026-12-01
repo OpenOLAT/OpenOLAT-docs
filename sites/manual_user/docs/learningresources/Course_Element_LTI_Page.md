@@ -1,9 +1,9 @@
-# Course Element "LTI Page" {: #lti}
+# Course Element "LTI page" {: #lti}
 
 
 ## Profile
 
-Name | LTI Page
+Name | LTI page
 ---------|----------
 Icon | :o_icon_o_lti_icon:
 Available since | Release 7.1 or earlier

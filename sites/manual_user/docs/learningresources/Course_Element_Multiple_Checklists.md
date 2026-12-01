@@ -1,6 +1,6 @@
 # Wizard "Multiple checklists" {: #multiple_checklists}
 
-If you need the same checklist several times, for example for different dates or to check the same object at different points in time, the wizard "Multiple checklists" creates them all in one go, bundled as one chapter in the course menu. You create the checkboxes once as a template, and the wizard uses it to create up to 12 course elements "Checklist" below one common course element "Structure".
+If you need the same checklist several times, for example for different dates or to check the same object at different points in time, the wizard "Multiple checklists" creates them all in one go, bundled as one chapter in the course menu. You create the checkboxes once as a template, and the wizard uses it to create up to 12 course elements "Check list" below one common course element "Structure".
 
 ## Profile
 
@@ -10,7 +10,7 @@ Icon | :o_icon_o_icon_wizard:
 Available since | Release 9.4 (OO-937)
 Functional group | Assessment
 Purpose | Wizard that creates up to 12 checklists from a common template in one step
-Creates | per checklist: course element ["Checklist"](Course_Element_Checklist.md), up to 12<br>for all checklists together: one course element ["Structure"](Course_Element_Structure.md)
+Creates | per checklist: course element ["Check list"](Course_Element_Checklist.md), up to 12<br>for all checklists together: one course element ["Structure"](Course_Element_Structure.md)
 
 ## All checklists in one chapter {: #structure}
 
@@ -20,7 +20,7 @@ The wizard does not place the checklists individually in the course menu, but bu
 
 The wizard can be used by anyone who may open the course editor: course owners, administrators, learning resource managers and persons with the [course right "Course editor"](../learningresources/Members_management.md#additional_rights). It is available in conventional courses and in learning path courses.
 
-In the course editor, click "Insert course elements" and, in the group "Assessment", "Multiple checklists". The entry is located directly after "Checklist". A window with the title "Checklist set" opens.<br>
+In the course editor, click "Insert course elements" and, in the group "Assessment", "Multiple checklists". The entry is located directly after "Check list". A window with the title "Checklist set" opens.<br>
 `Course > Administration > Course editor > Insert course elements > Assessment > Multiple checklists`
 
 The wizard guides you through four steps.
@@ -47,12 +47,12 @@ In conventional courses, you also define here whether the course element "Struct
 
 ## What the wizard creates {: #result}
 
-The wizard appends a course element "Structure" to the end of the course and creates the checklists below it. Then [move](Deleting_Moving_and_Copying_Course_Elements.md) the course element "Structure" to the desired place in the course menu; the checklists move with it. You can then edit each checklist individually, for example its title or deadline. What the settings do and how you assess checklists is described under [Course element "Checklist"](Course_Element_Checklist.md). Participants see the new course elements as soon as you [publish](Using_additional_Course_Editor_Tools.md#publish) the course.
+The wizard appends a course element "Structure" to the end of the course and creates the checklists below it. Then [move](Deleting_Moving_and_Copying_Course_Elements.md) the course element "Structure" to the desired place in the course menu; the checklists move with it. You can then edit each checklist individually, for example its title or deadline. What the settings do and how you assess checklists is described under [Course element "Check list"](Course_Element_Checklist.md). Participants see the new course elements as soon as you [publish](Using_additional_Course_Editor_Tools.md#publish) the course.
 
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Course Element "Checklist" >](Course_Element_Checklist.md)<br>
+[Course Element "Check list" >](Course_Element_Checklist.md)<br>
 [Members management >](../learningresources/Members_management.md)<br>
 [Course elements in the Course editor >](General_Configuration_of_Course_Elements.md)<br>
 [Course Element "Structure" >](Course_Element_Structure.md)<br>

@@ -193,9 +193,9 @@ All [forums](../Course_Element_Forum.md) of the course are displayed. The desire
 
 In addition to archiving, a report in xlsx format can also be generated for the desired forums. Each posting is noted in the report as a line entry and contains information on the creation date, last change, number of words, number of characters, etc. [:octicons-tag-16:{ title="from Release 18.0 (OO-6908)" }](https://track.frentix.com/issue/OO-6908){:target="_blank"}
 
-### File discussion
+### File dialogs {: #file-discussion}
 
-All [file discussions](../Course_Element_File_Dialog.md) of the course are displayed. The desired elements to be archived can be selected and saved as a ZIP file.
+All [file dialogs](../Course_Element_File_Dialog.md) of the course are displayed. The desired elements to be archived can be selected and saved as a ZIP file.
 
 ### Participant folder [:octicons-tag-16:{ title="from Release 11.3 (OO-2455)" }](https://track.frentix.com/issue/OO-2455)
 
@@ -243,16 +243,16 @@ Here the chat history can be exported as an xlsx file and also deleted.
 [External Tools: Overview >](../../../manual_admin/administration/External_Tools_-_Administration/index.md)<br>
 [Export tests >](../Test_export.md)<br>
 [Course Element "Assessment" >](../Course_Element_Assessment.md)<br>
-[Course Element "Portfolio Task" >](../Course_Element_Portfolio_Task.md)<br>
-[Course Element "Checklist" >](../Course_Element_Checklist.md)<br>
+[Course Element "Portfolio task" >](../Course_Element_Portfolio_Task.md)<br>
+[Course Element "Check list" >](../Course_Element_Checklist.md)<br>
 [Course Element "Task" >](../Course_Element_Task/index.md)<br>
 [Course Planner: Overview >](../../area_modules/Course_Planner/index.md)<br>
 [Customizing: Overview >](../../../manual_admin/administration/Customizing.md)<br>
 [Course Element "Group Task" >](../Course_Element_Grouptask.md)<br>
 [Assessing tasks and group tasks >](../Assessing_tasks_and_group_tasks.md)<br>
-[Course Element "Topic Assignment" >](../Course_Element_Topic_Assignment.md)<br>
+[Course Element "Topic assignment" >](../Course_Element_Topic_Assignment.md)<br>
 [Course Element "Forum" >](../Course_Element_Forum.md)<br>
-[Course Element "File Dialog" >](../Course_Element_File_Dialog.md)<br>
+[Course Element "File dialog" >](../Course_Element_File_Dialog.md)<br>
 [Course Element "Participant folder" >](../Course_Element_Participant_Folder.md)<br>
 [Course Element "Wiki" >](../Course_Element_Wiki.md)<br>
 [Course Element "SCORM 1.2" >](../Course_Element_SCORM_Learning_Content.md)<br>

@@ -132,8 +132,8 @@ The course element Task has its own workflow. It consists of several steps, rang
 You can use the task assignment feature, for example, to create a message for participants with relevant instructions. ("By downloading this assignment, you agree to ...")<br>
 In the "Submission" step, the task instructions can be set as a template. A consent form could also be included this way. ("By uploading your files, other people may be able to view ... Please therefore check ...")
 
-**Example: Course element Checklist**<br>
-In the course element "Checklist", you can add checkboxes for required confirmations.
+**Example: Course element Check list**<br>
+In the course element "Check list", you can add checkboxes for required confirmations.
 Points can also be awarded that count as a criterion for "passed". A checklist that has been "passed" can then be used as one of the criteria for passing the entire course.
 
 [To the top of the page ^](#legal_consents)
@@ -159,8 +159,8 @@ If external tools are used, that is, programs that are not part of OpenOlat itse
 **Example: Office Programs**<br>
 For example, if Microsoft products such as Word, Excel, and PowerPoint are to be used and have been set up by system administrators after obtaining the necessary licenses, users can collaborate on the same document. While collaborating, the files are stored on Microsoft servers and not in OpenOlat. You should simply be aware that this may have implications under data protection laws.
 
-**Example: Course element External Page**<br>
-The course element "External Page" can transmit data about the current account to the external system via the HTTP header of the request in order to implement certain learning scenarios (username, email, first name, last name, and the user's current IP address).
+**Example: Course element External page**<br>
+The course element "External page" can transmit data about the current account to the external system via the HTTP header of the request in order to implement certain learning scenarios (username, email, first name, last name, and the user's current IP address).
 System administrators specify whether this data should be transmitted or not in the system administration under:<br>
 `Administration > Modules > External page`<br>
 Alternatively, they set this in the system administration in the section Data transmission within course element "external page", under: `Administration > Modules > Privacy`<br>
@@ -217,8 +217,8 @@ Data is also exchanged between the connected platforms, subject to strict securi
 **Further reading**<br>
 [Data protection >](../../manual_admin/usermanagement/Data_protection.md)<br>
 [Course Element "Task" >](../../manual_user/learningresources/Course_Element_Task/index.md)<br>
-[Course Element "Checklist" >](../../manual_user/learningresources/Course_Element_Checklist.md)<br>
-[Course Element "External Page" >](../../manual_user/learningresources/Course_Element_External_Page.md)
+[Course Element "Check list" >](../../manual_user/learningresources/Course_Element_Checklist.md)<br>
+[Course Element "External page" >](../../manual_user/learningresources/Course_Element_External_Page.md)
 
 **youtube**<br>
 [Adding course elements (German)](<https://www.youtube.com/embed/AJ76e3urdKA>)

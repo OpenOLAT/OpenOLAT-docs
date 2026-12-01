@@ -55,7 +55,7 @@ The protection checks the addresses that people enter themselves:
 
 - calendars imported from a URL and their regular synchronisation, see [Calendar](../../manual_user/personal_menu/Calendar.md#add_to_list)
 - external blogs and podcasts, see [How do I create a blog?](../../manual_how-to/blog/blog.md#external_blog) and [How do I create a podcast?](../../manual_how-to/podcast/podcast.md)
-- the course element "External page" with the display "Embedded (source hidden)", see [Course Element "External Page"](../../manual_user/learningresources/Course_Element_External_Page.md)
+- the course element "External page" with the display "Embedded (source hidden)", see [Course Element "External page"](../../manual_user/learningresources/Course_Element_External_Page.md)
 - the sites "External page n°1" and "External page n°2" with the "iFrame" checkbox selected, see [Customizing](Customizing.md#sites)
 - LTI, videos from a URL, the verification of a badge and images from the web during a Markdown import into the content editor
 
@@ -125,7 +125,7 @@ In the "Media server" tab, you define from which platforms people may embed vide
 [User tools: Calendar >](../../manual_user/personal_menu/Calendar.md)<br>
 [How do I create a blog? >](../../manual_how-to/blog/blog.md)<br>
 [How do I create a podcast? >](../../manual_how-to/podcast/podcast.md)<br>
-[Course Element "External Page" >](../../manual_user/learningresources/Course_Element_External_Page.md)<br>
+[Course Element "External page" >](../../manual_user/learningresources/Course_Element_External_Page.md)<br>
 [Customizing: Overview >](Customizing.md)
 
 **Further reading**<br>

@@ -1,4 +1,4 @@
-# Course Element "External Page" {: #external_page}
+# Course Element "External page" {: #external_page}
 
 ## Profile
 
@@ -23,7 +23,7 @@ Typical use cases are pages containing database queries, for example a literatur
 
 !!! warning "frentix recommends keeping domains separate"
 
-    The course element "External Page" displays content of a foreign domain
+    The course element "External page" displays content of a foreign domain
     inside your OpenOlat domain. Based on modern security considerations,
     frentix recommends not to mix different domains and therefore advises
     against the use of this course element.
@@ -91,6 +91,6 @@ This option is only available with the display "Embedded (source hidden)". It su
 
 **Further reading**<br>
 [Course Element "HTML page" >](Course_Element_HTML_Page.md)<br>
-[Course Element "LTI Page" >](Course_Element_LTI_Page.md)
+[Course Element "LTI page" >](Course_Element_LTI_Page.md)
 
 [To the top of the page ^](#external_page)

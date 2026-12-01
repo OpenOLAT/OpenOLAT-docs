@@ -14,7 +14,7 @@ In the course editor, you find the course elements in the dialog "Insert course 
 * [:o_icon_o_podcast_icon: Podcast](../../Course_Element_Podcast.md)
 * [:o_icon_o_blog_icon: Blog](../../Course_Element_Blog.md)
 * [:o_icon_o_icon_video: Video](../../Course_Element_Video.md)
-* [:o_icon_o_livestream_icon: Video Livestream](../../Course_Element_Video_Livestream.md)
+* [:o_icon_o_livestream_icon: Video live stream](../../Course_Element_Video_Livestream.md)
 * [:o_icon_o_opencast_icon: Opencast](../../Course_Element_Opencast.md)
 * [:o_icon_o_edusharing_icon: edu-sharing](../../Course_Element_edu_Sharing.md)
 * [:o_icon_o_card2brain_icon: card2brain flashcards](../../Course_Element_card2brain_Flashcards.md)

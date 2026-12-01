@@ -1,14 +1,14 @@
-# Course Element "Checklist" {: #course_element_checklist}
+# Course Element "Check list" {: #course_element_checklist}
 
 
 ## Profile
 
-Name | Checklist
+Name | Check list
 ---------|----------
 Icon | :o_icon_o_cl_icon:
 Available since | Release 9.4
 Functional group | Assessment
-Purpose | Checklist with functions such as blocking the editing option by submission date, grayed out checkboxes that only coaches can check off, etc.
+Purpose | Check list with functions such as blocking the editing option by submission date, grayed out checkboxes that only coaches can check off, etc.
 Assessable | yes
 Specialty / Note |
 
@@ -24,7 +24,7 @@ If you need the same checklist several times, for example for different dates, c
 
 ## Create and configure a checklist [:octicons-tag-16:{ title="from Release 9.4 (OO-936)" }](https://track.frentix.com/issue/OO-936){:target="_blank"}
 
-By means of the course element "Checklist" you add a checklist to your course. For each course element, create a checklist with as many checkboxes as needed. Create individual checkboxes in the tab "Checkboxes" via the button "Add checkbox". You can also assign points to the checkboxes and add files for download.
+By means of the course element "Check list" you add a checklist to your course. For each course element, create a checklist with as many checkboxes as needed. Create individual checkboxes in the tab "Checkboxes" via the button "Add checkbox". You can also assign points to the checkboxes and add files for download.
 
 ## Tab Configuration [:octicons-tag-16:{ title="from Release 17.0 (OO-6458)" }](https://track.frentix.com/issue/OO-6458){:target="_blank"} {: #tab_configuration}
 

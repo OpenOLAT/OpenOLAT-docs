@@ -114,7 +114,7 @@ A course cannot be embedded in another course. If the Course Planner is enabled,
 **Mentioned on this page**<br>
 [Course Element "Video" >](../learningresources/Course_Element_Video.md)<br>
 [Course Element "Test" >](../learningresources/Course_Element_Test/index.md)<br>
-[Course Element "Checklist" >](../learningresources/Course_Element_Checklist.md)<br>
+[Course Element "Check list" >](../learningresources/Course_Element_Checklist.md)<br>
 [Course Planner: Implementations >](../area_modules/Course_Planner_Implementations.md)<br>
 [Course settings - Tab Share >](Course_Settings_Share/index.md)<br>
 [Course Planner: Products >](../area_modules/Course_Planner_Products.md)

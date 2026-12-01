@@ -274,7 +274,7 @@ If course-related terms of use or the course-related privacy policy are [activat
 [Toolbar >](Course_Settings_Toolbar.md)<br>
 [Access configuration >](../learningresources/Access_configuration.md)<br>
 [Module Groups >](../../manual_admin/administration/Modules_Groups.md)<br>
-[Course Element "Topic Assignment" >](../learningresources/Course_Element_Topic_Assignment.md)<br>
+[Course Element "Topic assignment" >](../learningresources/Course_Element_Topic_Assignment.md)<br>
 [Groups >](../groups/index.md)<br>
 [Course Planner: Overview >](../area_modules/Course_Planner/index.md)<br>
 [Offer types >](Offer_Types.md)<br>

@@ -84,7 +84,7 @@ If the course element "LTI page" is to start the external content immediately, s
 [LTI - External Platforms >](../administration/LTI_External_platforms.md)<br>
 [LTI - Role mapping >](../administration/LTI_Role_Mapping.md)<br>
 [Configure LTI access to a course >](../../manual_user/learningresources/LTI_Share_courses.md)<br>
-[Course Element "LTI Page" >](../../manual_user/learningresources/Course_Element_LTI_Page.md)<br>
+[Course Element "LTI page" >](../../manual_user/learningresources/Course_Element_LTI_Page.md)<br>
 [Configure LTI access to a group >](../../manual_user/groups/LTI_Share_groups.md)
 
 [To the top of the page ^](#LTI_deeplinking)

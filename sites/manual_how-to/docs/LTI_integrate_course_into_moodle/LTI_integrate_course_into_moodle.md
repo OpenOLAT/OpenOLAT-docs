@@ -187,7 +187,7 @@ In the OpenOlat course, you can verify the test call in the members management: 
 
 **Further reading**<br>
 [Configure LTI access to a group >](../../manual_user/groups/LTI_Share_groups.md)<br>
-[Course Element "LTI Page" >](../../manual_user/learningresources/Course_Element_LTI_Page.md)<br>
+[Course Element "LTI page" >](../../manual_user/learningresources/Course_Element_LTI_Page.md)<br>
 [LTI - External tools >](../../manual_admin/administration/LTI_External_tools/index.md)<br>
 [LTI - Deep Linking >](../../manual_admin/administration/LTI_Deeplinking.md)<br>
 [LTI - Role mapping >](../../manual_admin/administration/LTI_Role_Mapping.md)

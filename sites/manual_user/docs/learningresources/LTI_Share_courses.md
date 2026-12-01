@@ -151,7 +151,7 @@ You do not need the course element "LTI page" for this. It serves the opposite d
 [LTI 1.3 Integrations >](../../manual_admin/administration/LTI_Integrations/index.md)<br>
 [LTI - External tools >](../../manual_admin/administration/LTI_External_tools/index.md)<br>
 [Assessment tool - overview >](Assessment_tool_overview/index.md)<br>
-[Course Element "LTI Page" >](../../manual_user/learningresources/Course_Element_LTI_Page.md)
+[Course Element "LTI page" >](../../manual_user/learningresources/Course_Element_LTI_Page.md)
 
 **Further reading**<br>
 [Configure LTI access to a group >](../../manual_user/groups/LTI_Share_groups.md)<br>

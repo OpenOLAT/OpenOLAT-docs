@@ -120,7 +120,7 @@ For the connection test from step 5, call the group in Moodle through the link o
 **Mentioned on this page**<br>
 [Group Administration >](Group_Administration/index.md)<br>
 [How do I integrate an OpenOlat course into Moodle? >](../../manual_how-to/LTI_integrate_course_into_moodle/LTI_integrate_course_into_moodle.md)<br>
-[Course Element "LTI Page" >](../learningresources/Course_Element_LTI_Page.md)<br>
+[Course Element "LTI page" >](../learningresources/Course_Element_LTI_Page.md)<br>
 [LTI 1.3 Integrations >](../../manual_admin/administration/LTI_Integrations/index.md)<br>
 [Configure LTI access to a course >](../learningresources/LTI_Share_courses.md)
 

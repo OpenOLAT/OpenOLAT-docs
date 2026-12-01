@@ -25,9 +25,9 @@ There are various options for where and how participants can upload a file (e.g.
 * [Course Element Folder >](../../manual_user/learningresources/Course_Element_Folder.md) (Folder contents visible to all participants. Upload by participants only if this has been permitted in the "User rights" section: `Course > Administration > Course editor > Course element "Folder" > Tab "Folder configuration"`)
 * [Course Element Task >](../../manual_user/learningresources/Course_Element_Task/index.md)
 * [Course Element Grouptask >](../../manual_user/learningresources/Course_Element_Grouptask.md)
-* [Course Element Portfolio Task >](../../manual_user/learningresources/Course_Element_Portfolio_Task.md)
+* [Course Element Portfolio task >](../../manual_user/learningresources/Course_Element_Portfolio_Task.md)
 * [Course Element E-mail >](../../manual_user/learningresources/Course_Element_EMail.md) (E.g. responsible coaches configured as recipients, file as attachment)
-* [Course Element File Dialog >](../../manual_user/learningresources/Course_Element_File_Dialog.md) (If upload by participants has been permitted.)
+* [Course Element File dialog >](../../manual_user/learningresources/Course_Element_File_Dialog.md) (If upload by participants has been permitted.)
 * [Course Element Forum >](../../manual_user/learningresources/Course_Element_Forum.md) (If permitted: files as attachments to forum posts)
 
 [To the top of the page ^](#document_upload)
@@ -61,9 +61,9 @@ There are various options for where and how participants can upload a file (e.g.
 [Course Element "Folder" >](../../manual_user/learningresources/Course_Element_Folder.md)<br>
 [Course Element "Task" >](../../manual_user/learningresources/Course_Element_Task/index.md)<br>
 [Course Element "Group Task" >](../../manual_user/learningresources/Course_Element_Grouptask.md)<br>
-[Course Element "Portfolio Task" >](../../manual_user/learningresources/Course_Element_Portfolio_Task.md)<br>
-[Course Element "E-Mail" >](../../manual_user/learningresources/Course_Element_EMail.md)<br>
-[Course Element "File Dialog" >](../../manual_user/learningresources/Course_Element_File_Dialog.md)<br>
+[Course Element "Portfolio task" >](../../manual_user/learningresources/Course_Element_Portfolio_Task.md)<br>
+[Course Element "E-mail" >](../../manual_user/learningresources/Course_Element_EMail.md)<br>
+[Course Element "File dialog" >](../../manual_user/learningresources/Course_Element_File_Dialog.md)<br>
 [Course Element "Forum" >](../../manual_user/learningresources/Course_Element_Forum.md)
 
 **Further reading**<br>

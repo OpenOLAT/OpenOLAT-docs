@@ -45,7 +45,7 @@ For the course element "Check list", the 3-point menu offers the three actions d
 
 A click on the name of a person opens their assessment.
 
-There you tick checkboxes for the person by hand and fill in the assessment form. Depending on the configuration of the course element, you award a score, the attribute "Passed" or both. The page [Course Element "Checklist"](Course_Element_Checklist.md) describes how to set up a check list.
+There you tick checkboxes for the person by hand and fill in the assessment form. Depending on the configuration of the course element, you award a score, the attribute "Passed" or both. The page [Course Element "Check list"](Course_Element_Checklist.md) describes how to set up a check list.
 
 ![Assessment of a person in the check list: below the visiting card you tick the checkboxes, the assessment form below shows score, result and comments](assets/assessment_of_course_modules_checklist_form_v1_en.png){ class="shadow lightbox" title="Assessment form of a check list in the assessment tool · 2026.10.28" }
 
@@ -134,7 +134,7 @@ Like the assessment form, the list only appears if the option "Transfer score va
 ### LTI [:octicons-tag-16:{ title="from Release 9.0.0 (OO-558)" }](https://track.frentix.com/issue/OO-558)
 You can also fill in the assessment form for the course element "LTI page". For this, the switch "Transfer score" in the area "Configuration assessment" must be switched on in the course editor:<br>
 `Course > Administration > Course editor > Course element "LTI page" > Tab "Page content"`<br>
-When the switch is on, the fields "Scaling factor" and "Score needed to pass" also appear there. The page [Course Element "LTI Page"](Course_Element_LTI_Page.md) describes how to set up the course element.
+When the switch is on, the fields "Scaling factor" and "Score needed to pass" also appear there. The page [Course Element "LTI page"](Course_Element_LTI_Page.md) describes how to set up the course element.
 
 ## Further information {: #further_information}
 
@@ -142,7 +142,7 @@ When the switch is on, the fields "Scaling factor" and "Score needed to pass" al
 [Assessing tasks and group tasks >](Assessing_tasks_and_group_tasks.md)<br>
 [Assessing tests >](Assessing_tests.md)<br>
 [Assessment tool - reset data >](Assessment_tool_reset_data.md)<br>
-[Course Element "Checklist" >](Course_Element_Checklist.md)<br>
+[Course Element "Check list" >](Course_Element_Checklist.md)<br>
 [The form element rubric >](Form_Element_Rubric.md)<br>
 [Assessment tool - overview >](Assessment_tool_overview/index.md)<br>
 [Creating Portfolio Tasks >](Creating_Portfolio_Tasks.md)<br>
@@ -151,7 +151,7 @@ When the switch is on, the fields "Scaling factor" and "Score needed to pass" al
 [Course Element "Test" >](Course_Element_Test/index.md)<br>
 [Assessment of learners >](Assessment_of_learners.md)<br>
 [Course Administration: Archiving & Reports >](Course_Archiving/index.md)<br>
-[Course Element "LTI Page" >](Course_Element_LTI_Page.md)
+[Course Element "LTI page" >](Course_Element_LTI_Page.md)
 
 **Further**<br>
 [Course Element "Structure" >](Course_Element_Structure.md)<br>

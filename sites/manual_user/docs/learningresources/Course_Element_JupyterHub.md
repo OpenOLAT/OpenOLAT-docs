@@ -34,6 +34,6 @@ Depending on how the hub is set up, the tab also shows an "Info text", the butto
 [External Tools: Overview >](../../manual_admin/administration/External_Tools_-_Administration/index.md)<br>
 [Jupyter.org >](https://jupyter.org/hub)<br>
 [Course elements at a glance >](Course_Elements/index.md)<br>
-[Course Element "LTI Page" >](../learningresources/Course_Element_LTI_Page.md)
+[Course Element "LTI page" >](../learningresources/Course_Element_LTI_Page.md)
 
 [To the top of the page ^](#jupyterhub)

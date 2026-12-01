@@ -186,7 +186,7 @@ Using the correction workflow, you can generate individual grading assignments a
 
 The **assessment tool** can be used to assess various **assessable course elements**:
 
-* Checklist
+* Check list
 * Assessment
 * Portfolio task
 * Course element "Structure", as well as the entire course

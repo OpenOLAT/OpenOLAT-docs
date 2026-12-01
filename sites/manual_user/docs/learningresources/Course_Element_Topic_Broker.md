@@ -1,4 +1,4 @@
-# Course Element "Topic Broker" {: #topic_broker}
+# Course Element "Topic broker" {: #topic_broker}
 
 ## Profile {: #profile}
 
@@ -502,7 +502,7 @@ If the course owners allow withdrawing, you withdraw from a topic with "Withdraw
 
 ## Further information {: #further_information}
 
-[Course element "Topic Assignment" >](../learningresources/Course_Element_Topic_Assignment.md)<br>
+[Course element "Topic assignment" >](../learningresources/Course_Element_Topic_Assignment.md)<br>
 [Course element "Enrolment" >](../learningresources/Course_Element_Enrolment.md)<br>
 [Course element "Selection" >](../learningresources/Course_Element_Selection.md)<br>
 [Import templates >](../basic_concepts/Import_Templates.md)

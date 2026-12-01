@@ -8,17 +8,17 @@ In the course editor, you find the course elements in the dialog "Insert course 
 * [:o_icon_o_ms_icon: Assessment](../../Course_Element_Assessment.md)
 * [:o_icon_o_gta_icon: Task](../../Course_Element_Task/index.md)
 * [:o_icon_o_gta_icon: Group Task](../../Course_Element_Grouptask.md)
-* [:o_icon_o_ep_icon: Portfolio Task](../../Course_Element_Portfolio_Task.md)
+* [:o_icon_o_ep_icon: Portfolio task](../../Course_Element_Portfolio_Task.md)
 * [:o_icon_o_iqtest_icon: Test](../../Course_Element_Test/index.md)
 * [:o_icon_o_iqself_icon: Self-test](../../Course_Element_Self_Test.md)
 * [:o_icon_o_practice_icon: Practice](../../Course_Element_Practice.md)
 * [:o_icon_o_icon_videotask: Video task](../../Course_Element_Video_Task.md)
 * [:o_icon_o_icon_form: Form](../../Course_Element_Form.md)
 * [:o_icon_o_survey_icon: Survey](../../Course_Element_Survey.md)
-* [:o_icon_o_cl_icon: Checklist](../../Course_Element_Checklist.md)
+* [:o_icon_o_cl_icon: Check list](../../Course_Element_Checklist.md)
 * [:o_icon_o_icon_wizard: Multiple checklists](../../Course_Element_Multiple_Checklists.md) (wizard)
 
-The entry "Multiple checklists" is a wizard: it creates several course elements "Checklist" in one go.
+The entry "Multiple checklists" is a wizard: it creates several course elements "Check list" in one go.
 
 In most course elements of this group you can award points. You then set up a [highscore](../index.md#highscore) in the course editor in the tab "HighScore" of the course element. The points of several course elements can be added up, and passing a course can depend on the assessments of different course elements. In conventional courses, that is courses without a learning path, a course element [Structure](../../Course_Element_Structure.md) from the group "Knowledge transfer" combines the points and determines whether a person has passed.
 

@@ -57,7 +57,7 @@ After completing the form, enter the public key on the external platform in the 
 [LTI - External tools >](../administration/LTI_External_tools/index.md)<br>
 [LTI - Deep Linking >](../administration/LTI_Deeplinking.md)<br>
 [LTI - Role mapping >](../administration/LTI_Role_Mapping.md)<br>
-[Course element "LTI Page" >](../../manual_user/learningresources/Course_Element_LTI_Page.md)<br>
+[Course element "LTI page" >](../../manual_user/learningresources/Course_Element_LTI_Page.md)<br>
 [Configure LTI access to a group >](../../manual_user/groups/LTI_Share_groups.md)
 
 [To the top of the page ^](#LTI_external_platforms)

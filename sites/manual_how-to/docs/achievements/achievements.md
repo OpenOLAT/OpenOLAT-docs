@@ -290,7 +290,7 @@ Unlocks: tab "HighScore" (grey as long as the course element awards no points), 
 <rect class="oo-al-band" x="100" y="470" width="700" height="125" rx="10" fill="#FFFFFF" stroke="#126365" stroke-width="2"/>
 <circle cx="132" cy="498" r="17" fill="#126365"/>
 <text x="132" y="504" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">1</text>
-<text x="162" y="504" font-size="17" font-weight="700" fill="#2D2926">Assessable course elements, e.g. Test, Task, Assessment, Checklist</text>
+<text x="162" y="504" font-size="17" font-weight="700" fill="#2D2926">Assessable course elements, e.g. Test, Task, Assessment, Check list</text>
 <text x="162" y="526" font-size="13" fill="#126365">Course &gt; Administration &gt; Course editor, assessable course element</text>
 <text x="162" y="552" font-size="14" fill="#2D2926">Award points or "Passed", e.g. with the toggle "Score granted"</text>
 <text x="162" y="575" font-size="14" fill="#2D2926">Unlocks: tab "HighScore", highscore and badges for the course element</text>

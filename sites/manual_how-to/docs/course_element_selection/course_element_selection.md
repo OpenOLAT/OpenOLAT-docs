@@ -72,7 +72,7 @@ a) Select the course element "Selection" in the course menu on the left and dete
 
 b) In the "Configuration" tab, you determine how many of the subordinate course elements the course participants have to select later.
 
-**Example: Course participants must select and complete 2 of the 4 "File discussion" course elements offered**
+**Example: Course participants must select and complete 2 of the 4 "File dialog" course elements offered**
 
 ![Field "Selection per participant" with the value 2 in the course element Selection](assets/selection_authoring_tab_config_v1_de.png){ class="shadow lightbox" title="Configuration tab in the course editor" }  
 

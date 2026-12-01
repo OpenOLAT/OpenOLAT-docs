@@ -183,14 +183,14 @@ plugins:
           Booking orders : Buchungsaufträge
           Bulk actions : Sammelaktionen
           Calendar : Kalender
-          card2brain Flashcards : card2brain Lernkarten
+          card2brain flashcards : card2brain Lernkarten
           Catalog : Katalog
           Catalog 1.0: Katalog 1.0
           Catalog 2.0 : Katalog 2.0
           Certificates : Zertifikate
           Certification programs : Zertifikatsprogramme       
           Chat : Chat
-          Checklist : Checkliste
+          Check list : Checkliste
           Classes : Klassen
           Cloud login : Cloud-Login
           Coach : Betreuer:in
@@ -279,7 +279,6 @@ plugins:
           Document : Dokument
           Drawing : Zeichnen
           e-Assessment Administration : e-Assessment Administration
-          E-Mail : E-Mail
           E-mail : E-Mail
           eAssessment Levels/Grading : eAssessment Einstufung/Noten
           Element : Element
@@ -309,7 +308,7 @@ plugins:
           Export content : Inhalt exportieren
           Export handwritten exams : Handschriftliche Prüfungen generieren
           External catalog : Externer Katalog
-          External Page : Externe Seite
+          External page : Externe Seite
           External platforms : Externe Plattformen
           External tools : Externe Werkzeuge
           External Tools : Externe Tools
@@ -359,7 +358,7 @@ plugins:
           Guest and invitation : Gast und Einladung
           Häufig gestellte Fragen  : Häufig gestellte Fragen
           Help : Hilfe
-          HTML Page : HTML-Seite
+          HTML page : HTML-Seite
           Implementation : Durchführung
           Implementations : Durchführungen
           Import : Importieren
@@ -411,7 +410,7 @@ plugins:
           Login Page : Login-Seite
           LDAP : LDAP
           LTI : LTI
-          LTI Page : LTI-Seite
+          LTI page : LTI-Seite
           Manage user settings : Kontoeinstellungen verwalten
           Management : Verwaltung
           Managing members : Mitglieder verwalten
@@ -502,7 +501,6 @@ plugins:
           Podcast : Podcast
           Portal configuration : Portal konfigurieren
           Portfolio 2.0 : Portfolio 2.0
-          Portfolio Task: Portfolioaufgabe
           Portfolio task : Portfolioaufgabe
           Portfolio 2.0 Template : Portfolio 2.0 Vorlage
           Practice: Übung
@@ -609,7 +607,7 @@ plugins:
           To-dos : To-dos
           To-dos in the course : To-dos im Kurs
           Topic assignment : Themenvergabe
-          Topic Broker : Themenbörse
+          Topic broker : Themenbörse
           Toolbar : Toolbar
           Tools : Werkzeuge
           Types of Course Element : Kursbausteine
@@ -632,7 +630,7 @@ plugins:
           Video : Video
           Video/Audio : Video/Audio
           Video Collection : Video Collection
-          Video Livestream: Video Livestream
+          Video live stream : Video Livestream
           Video in the single page : Video in der Einzelseite
           Video in course element HTML page : Video im Kursbaustein HTML-Seite
           Video task : Videoaufgabe

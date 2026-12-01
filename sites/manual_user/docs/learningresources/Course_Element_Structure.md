@@ -91,7 +91,7 @@ The conventional course has three tabs on the structure element that do not exis
 
     Then you are working in a learning path course. There you set the assessment of the course in a different place: `Course > Administration > Settings > Assessment`, section "Assessment settings". You find the description under [Course settings - Assessment tab](Course_Settings_Assessment/index.md#section_assessment_settings).
 
-Conventional courses have the "Score" tab. Here the structure element adds up the points of other assessable course elements, for example from Assessment, Task, Group task, SCORM 1.2, Checklist, LTI page, Portfolio task and Test, and displays "Passed" or "Failed". The summarized results appear when you click on the course element Structure in the running course.
+Conventional courses have the "Score" tab. Here the structure element adds up the points of other assessable course elements, for example from Assessment, Task, Group task, SCORM 1.2, Check list, LTI page, Portfolio task and Test, and displays "Passed" or "Failed". The summarized results appear when you click on the course element Structure in the running course.
 
 Under "Configuration" you define what the structure element outputs: "Score", "Passed" and, only on the course root node, "Levels/Grading". For each selected output, the following settings appear below.
 

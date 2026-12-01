@@ -183,17 +183,17 @@ Course element | Impact
 Appointment scheduling | Registrations retained
 Assessment | Form reset; Export of results to archive
 Blog | Entries retained
-Checklist | All checkboxes reset; Export results to archive
-Enrollment | Enrollments in groups are removed
-File discussion | Files, topics and posts are preserved
+Check list | All checkboxes reset; Export results to archive
+Enrolment | Enrollments in groups are removed
+File dialog | Files, topics and posts are preserved
 Folder | Contents are preserved
 Form | Form reset; Export results to archive
 Forum | Topics and posts are preserved
 Group Task | When entire group is reset: All workflow data (assignment, documents, extensions) reset; Export of all documents for each participant to archive
-LTI | Assessment form reset
+LTI page | Assessment form reset
 Podcast | Entries are preserved
-Portfolio Task | Link to portfolio task removed
-Scorm | Attempts reset; Export of trials (csv file) to archive
+Portfolio task | Link to portfolio task removed
+SCORM 1.2 | Attempts reset; Export of trials (csv file) to archive
 Self-test | All executions reset
 Structure | Score reset (conventional course only)
 Participant Folder | Folder reset; Export of all submitted and returned files to archive
@@ -201,8 +201,8 @@ Practice | Exercise data and attempts reset; Test executions remain and are mark
 Survey | Reset for all participants: Reset and export to archive; Reset for individual participants: No reset and export, because surveys are anonymous
 Task | All workflow data (assignment, documents, extensions) reset; Export of all documents to archive
 Test | All attempts reset; Test executions remain and are marked as invalid; Export of test results to archive
-Topic Assignment | Topic assignments are removed
-Topic Broker | Assignments and enrollments are reset
+Topic assignment | Topic assignments are removed
+Topic broker | Assignments and enrollments are reset
 Video task | All attempts reset; Executions remain and are marked as invalid; Export test results to archive
 Wiki | Entries remain
 
@@ -238,7 +238,7 @@ If you have selected a test course module in the assessment tool, you have the o
 ![Three controls marked: "Reset data" with wizard, "Reset data" without wizard and "Delete all data"](assets/assessment_tool_reset_data_distinguish_v1_de.png){ class="shadow lightbox" title="Course element Test in the assessment tool" }
 
 
-| ![1](assets/1_green_24.png)<br>Reset data<br>with wizard| ![2](assets/2_green_24.png)<br>Reset data of selected participants without wizard | ![3](assets/3_green_24.png)<br>Delete all data<br>&nbsp; |
+| Reset data<br>with wizard<br>(1 in the image) | Reset data of selected participants without wizard<br>(2 in the image) | Delete all data<br>(3 in the image) |
 | ----------------- | ----------------- | ----------------- |
 | With this button you open the wizard.<br>According to the instructions provided there, the data will then be reset. | This button resets only the data for the selected participants.<br>&nbsp; | Clicking this button will completely delete all entries made so far in this course module by all participants. |
 |<b>Example: |<b>Everyone has three chances to pass the test.| |

@@ -1,9 +1,9 @@
-# Course Element "Topic Assignment" {: #topic_assignment}
+# Course Element "Topic assignment" {: #topic_assignment}
 
 
 ## Profile
 
-Name | Topic Assignment
+Name | Topic assignment
 ---------|----------
 Icon | :o_icon_o_projectbroker_icon:
 Available since | Release 7.1 or earlier
@@ -237,7 +237,7 @@ If you are entered as a person in charge, you announce topics yourself. You can 
 ## Further information {: #further_information}
 
 [Course elements at a glance >](Course_Elements/index.md)<br>
-[Course Element "Topic Broker" >](Course_Element_Topic_Broker.md)<br>
+[Course Element "Topic broker" >](Course_Element_Topic_Broker.md)<br>
 [Course Element "Task" >](Course_Element_Task/index.md)
 
 [To the top of the page ^](#topic_assignment)

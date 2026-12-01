@@ -93,7 +93,7 @@ Furthermore, videos are possible as an attachment to a forum posting or a notifi
 [Course Element "Video task" >](../../learningresources/Course_Element_Video_Task.md)<br>
 [Videos in course element "HTML page" >](../Video_in_HTML_Pages.md)<br>
 [Course Element "Page" >](../../learningresources/Course_Element_Page.md)<br>
-[Course Element "Video Livestream" >](../../learningresources/Course_Element_Video_Livestream.md)<br>
+[Course Element "Video live stream" >](../../learningresources/Course_Element_Video_Livestream.md)<br>
 [Course Element "Podcast" >](../../learningresources/Course_Element_Podcast.md)<br>
 [Course Element "Mediasite" >](../../learningresources/Course_Element_Mediasite.md)
 

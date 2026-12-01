@@ -344,10 +344,10 @@ nav:
         - Podcast: "learningresources/Course_Element_Podcast.md"
         - Blog: "learningresources/Course_Element_Blog.md"
         - Video: "learningresources/Course_Element_Video.md"
-        - Video Livestream: "learningresources/Course_Element_Video_Livestream.md"
+        - Video live stream: "learningresources/Course_Element_Video_Livestream.md"
         - Opencast: "learningresources/Course_Element_Opencast.md"
         - edu-sharing: "learningresources/Course_Element_edu_Sharing.md"
-        - card2brain Flashcards: "learningresources/Course_Element_card2brain_Flashcards.md"
+        - card2brain flashcards: "learningresources/Course_Element_card2brain_Flashcards.md"
         - Mediasite: "learningresources/Course_Element_Mediasite.md"
         - Edubase: "learningresources/Course_Element_Edubase.md"
         - JupyterHub: "learningresources/Course_Element_JupyterHub.md"
@@ -361,7 +361,7 @@ nav:
           - Supervise: "learningresources/Course_Element_Task/Task_Coaching.md"
           - Peer review: "learningresources/Course_Element_Task/Task_Peer_Review.md"
         - Grouptask: "learningresources/Course_Element_Grouptask.md"
-        - Portfolio Task: "learningresources/Course_Element_Portfolio_Task.md"
+        - Portfolio task: "learningresources/Course_Element_Portfolio_Task.md"
         - Test:
           - "learningresources/Course_Element_Test/index.md"
           - Set up: "learningresources/Course_Element_Test/Test_Setup.md"
@@ -371,7 +371,7 @@ nav:
         - Video task: "learningresources/Course_Element_Video_Task.md"
         - Form: "learningresources/Course_Element_Form.md"
         - Survey : "learningresources/Course_Element_Survey.md"
-        - Checklist: "learningresources/Course_Element_Checklist.md"
+        - Check list: "learningresources/Course_Element_Checklist.md"
         - Multiple checklists: "learningresources/Course_Element_Multiple_Checklists.md"
       - Communication and collaboration:
         - learningresources/Course_Elements/Communication_and_Collaboration/index.md
@@ -395,16 +395,16 @@ nav:
         - learningresources/Course_Elements/Administration_and_Organisation/index.md
         - Enrolment: "learningresources/Course_Element_Enrolment.md"
         - Info messages: "learningresources/Course_Element_Notifications.md"
-        - E-Mail: "learningresources/Course_Element_EMail.md"
-        - Topic Broker : "learningresources/Course_Element_Topic_Broker.md"
+        - E-mail: "learningresources/Course_Element_EMail.md"
+        - Topic broker: "learningresources/Course_Element_Topic_Broker.md"
         - Calendar: "learningresources/Course_Element_Calendar.md"
         - Appointment scheduling: "learningresources/Course_Element_Appointment_Scheduling.md"
       - Other:
         - learningresources/Course_Elements/Other/index.md
-        - LTI Page: "learningresources/Course_Element_LTI_Page.md"
-        - HTML Page: "learningresources/Course_Element_HTML_Page.md"
+        - LTI page: "learningresources/Course_Element_LTI_Page.md"
+        - HTML page: "learningresources/Course_Element_HTML_Page.md"
         - Multiple HTML pages: "learningresources/Course_Element_Multiple_HTML_Pages.md"
-        - External Page: "learningresources/Course_Element_External_Page.md"
+        - External page: "learningresources/Course_Element_External_Page.md"
         - Topic assignment: "learningresources/Course_Element_Topic_Assignment.md"
         - Link list: "learningresources/Course_Element_Link_List.md"
         - Selection: "learningresources/Course_Element_Selection.md"

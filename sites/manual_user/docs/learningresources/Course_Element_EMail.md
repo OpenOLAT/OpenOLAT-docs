@@ -1,9 +1,9 @@
-# Course Element "E-Mail"  {: #mail}
+# Course Element "E-mail"  {: #mail}
 
 
 ## Profile
 
-Name | E-Mail
+Name | E-mail
 ---------|----------
 Icon | :o_icon_o_co_icon:
 Available since | New edition with release 18
@@ -14,7 +14,7 @@ Specialty / Note |
 
 
 
-By means of the course element "E-Mail" you provide your course participants
+By means of the course element "E-mail" you provide your course participants
 with the possibility to send an e-mail to pre-defined recipients.
 
 There are two possibilities to send messages. You can either select the pre-

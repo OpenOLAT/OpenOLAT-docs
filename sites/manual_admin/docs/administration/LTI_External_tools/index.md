@@ -65,7 +65,7 @@ If an "LTI page" course element with a local deployment is copied, the original 
 
 **Mentioned on this page**<br>
 [LTI 1.3 Integrations >](../LTI_Integrations/index.md)<br>
-[Course Element "LTI Page" >](../../../manual_user/learningresources/Course_Element_LTI_Page.md)<br>
+[Course Element "LTI page" >](../../../manual_user/learningresources/Course_Element_LTI_Page.md)<br>
 [How do I integrate an OpenOlat course into Moodle? >](../../../manual_how-to/LTI_integrate_course_into_moodle/LTI_integrate_course_into_moodle.md)<br>
 [LTI - Deep Linking >](../LTI_Deeplinking.md)
 

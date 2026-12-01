@@ -5,11 +5,11 @@ The group "Other" collects course elements that do not belong to any of the othe
 In the course editor, you find the course elements in the dialog "Insert course elements" in the group "Other":<br>
 `Course > Administration > Course editor > Insert course elements`
 
-* [:o_icon_o_lti_icon: LTI Page](../../Course_Element_LTI_Page.md)
+* [:o_icon_o_lti_icon: LTI page](../../Course_Element_LTI_Page.md)
 * [:o_icon_o_sp_icon: HTML page](../../Course_Element_HTML_Page.md)
 * [:o_icon_o_icon_wizard: Multiple HTML pages](../../Course_Element_Multiple_HTML_Pages.md) (wizard)
 * [:o_icon_o_tu_icon: External page](../../Course_Element_External_Page.md)
-* [:o_icon_o_projectbroker_icon: Topic Assignment](../../Course_Element_Topic_Assignment.md)
+* [:o_icon_o_projectbroker_icon: Topic assignment](../../Course_Element_Topic_Assignment.md)
 * [:o_icon_o_ll_icon: Link list](../../Course_Element_Link_List.md)
 * [:o_icon_o_icon_cns: Selection](../../Course_Element_Selection.md)
 

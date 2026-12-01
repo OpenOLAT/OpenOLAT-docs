@@ -1,4 +1,4 @@
-# Course Element "File Dialog" {: #file_dialog}
+# Course Element "File dialog" {: #file_dialog}
 
 
 ## Profile

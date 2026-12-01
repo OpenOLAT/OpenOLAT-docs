@@ -7,7 +7,7 @@ In the module External page you define whether authors can use the course elemen
 
 !!! warning "frentix recommends keeping domains separate"
 
-    The course element "External Page" displays content of a foreign domain
+    The course element "External page" displays content of a foreign domain
     inside your OpenOlat domain. Based on modern security considerations,
     frentix recommends not to mix different domains and therefore advises
     against the use of this course element.
@@ -49,9 +49,9 @@ The data is only transmitted for course elements with the display "Embedded (sou
 
 **Mentioned on this page**<br>
 [Content domain >](../../manual_user/basic_concepts/Content_Domain.md)<br>
-[Course Element "LTI Page" >](../../manual_user/learningresources/Course_Element_LTI_Page.md)<br>
+[Course Element "LTI page" >](../../manual_user/learningresources/Course_Element_LTI_Page.md)<br>
 [Course Element "Link list" >](../../manual_user/learningresources/Course_Element_Link_List.md)<br>
-[Course Element "External Page" >](../../manual_user/learningresources/Course_Element_External_Page.md)
+[Course Element "External page" >](../../manual_user/learningresources/Course_Element_External_Page.md)
 
 **Further reading**<br>
 [Modules: Overview >](Modules/index.md)

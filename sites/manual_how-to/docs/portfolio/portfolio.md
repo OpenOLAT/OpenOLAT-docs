@@ -405,7 +405,7 @@ The checklist summarises the preparation steps of this guide.
 [My binders >](../../manual_user/area_modules/My_portfolio_binders.md)<br>
 [Portfolio template: Creation >](../../manual_user/learningresources/Portfolio_template_Creation.md)<br>
 [Portfolio template: Administration and editing >](../../manual_user/learningresources/Portfolio_template_Administration_and_editing.md)<br>
-[Course Element "Portfolio Task" >](../../manual_user/learningresources/Course_Element_Portfolio_Task.md)<br>
+[Course Element "Portfolio task" >](../../manual_user/learningresources/Course_Element_Portfolio_Task.md)<br>
 [Portfolio assignment: Grading >](../../manual_user/learningresources/Portfolio_assignment_Grading.md)
 
 **Further reading**<br>

@@ -370,8 +370,8 @@ There, each role and its contra-role appear as separate entries. Clicking an ent
 [Course Element "Assessment" >](../../learningresources/Course_Element_Assessment.md)<br>
 [Course Element "BigBlueButton" >](../../learningresources/bigbluebutton/index.md)<br>
 [Course Element "Blog" >](../../learningresources/Course_Element_Blog.md)<br>
-[Course Element "Checklist" >](../../learningresources/Course_Element_Checklist.md)<br>
-[Course Element "File Dialog" >](../../learningresources/Course_Element_File_Dialog.md)<br>
+[Course Element "Check list" >](../../learningresources/Course_Element_Checklist.md)<br>
+[Course Element "File dialog" >](../../learningresources/Course_Element_File_Dialog.md)<br>
 [Course Element "Document" >](../../learningresources/Course_Element_Document.md)<br>
 [Course Element "Form" >](../../learningresources/Course_Element_Form.md)<br>
 [Course Element "Forum" >](../../learningresources/Course_Element_Forum.md)<br>
@@ -380,23 +380,23 @@ There, each role and its contra-role appear as separate entries. Clicking an ent
 [Course Element "HTML page" >](../../learningresources/Course_Element_HTML_Page.md)<br>
 [Course Element "Calendar" >](../../learningresources/Course_Element_Calendar.md)<br>
 [Course Element "Participant list" >](../../learningresources/Course_Element_Participant_List.md)<br>
-[Course Element "LTI Page" >](../../learningresources/Course_Element_LTI_Page.md)<br>
+[Course Element "LTI page" >](../../learningresources/Course_Element_LTI_Page.md)<br>
 [Course Element "Microsoft Teams" >](../../learningresources/Course_Element_Microsoft_Teams.md)<br>
 [Course Element "Info messages" >](../../learningresources/Course_Element_Notifications.md)<br>
 [Course Element "OpenMeetings" >](../../learningresources/Course_Element_OpenMeetings.md)<br>
 [Course Element "Folder" >](../../learningresources/Course_Element_Folder.md)<br>
 [Course Element "Podcast" >](../../learningresources/Course_Element_Podcast.md)<br>
-[Course Element "Portfolio Task" >](../../learningresources/Course_Element_Portfolio_Task.md)<br>
+[Course Element "Portfolio task" >](../../learningresources/Course_Element_Portfolio_Task.md)<br>
 [Course Element "SCORM 1.2" >](../../learningresources/Course_Element_SCORM_Learning_Content.md)<br>
 [Course Element "Page" >](../../learningresources/Course_Element_Page.md)<br>
 [Course Element "Structure" >](../../learningresources/Course_Element_Structure.md)<br>
 [Course Element "Participant folder" >](../../learningresources/Course_Element_Participant_Folder.md)<br>
 [Course Element "Appointment scheduling" >](../../learningresources/Course_Element_Appointment_Scheduling.md)<br>
 [Course Element "Test" >](../../learningresources/Course_Element_Test/index.md)<br>
-[Course Element "Topic Broker" >](../../learningresources/Course_Element_Topic_Broker.md)<br>
+[Course Element "Topic broker" >](../../learningresources/Course_Element_Topic_Broker.md)<br>
 [Course Element "Practice" >](../../learningresources/Course_Element_Practice.md)<br>
 [Course Element "Survey" >](../../learningresources/Course_Element_Survey.md)<br>
-[Course Element "Video Livestream" >](../../learningresources/Course_Element_Video_Livestream.md)<br>
+[Course Element "Video live stream" >](../../learningresources/Course_Element_Video_Livestream.md)<br>
 [Course Element "Video task" >](../../learningresources/Course_Element_Video_Task.md)<br>
 [Members management >](../../learningresources/Members_management.md)<br>
 [Assessment management: Assessment mode >](../../learningresources/Assessment_mode.md)<br>

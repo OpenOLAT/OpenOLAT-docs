@@ -18,7 +18,7 @@ Whoever connects OpenOlat to another system first determines which system offers
 * **Platform** (corresponds to client): the LMS into which the external content is integrated.
 * **Tool** (corresponds to host): the LMS or application that makes content available to others.
 
-OpenOlat can take on both roles: As a tool, OpenOlat provides a course or a group to another LMS. As a platform, OpenOlat displays the content of an external tool in the course, through the course element "LTI Page".
+OpenOlat can take on both roles: As a tool, OpenOlat provides a course or a group to another LMS. As a platform, OpenOlat displays the content of an external tool in the course, through the course element "LTI page".
 
 ![OpenOlat as tool provides a course to the platform of another LMS, OpenOlat as platform uses the content of a tool from another LMS](../assets/lti_platform_tool_v1_en.svg){ class="shadow lightbox" title="Tool and platform roles between two systems · 2026.11.04" }
 
@@ -89,7 +89,7 @@ System administrators determine in the system administration in the tab "Configu
 [LTI - External tools >](../../administration/LTI_External_tools/index.md)<br>
 [LTI - Deep Linking >](../../administration/LTI_Deeplinking.md)<br>
 [LTI - Role mapping >](../../administration/LTI_Role_Mapping.md)<br>
-[Course element "LTI Page" >](../../../manual_user/learningresources/Course_Element_LTI_Page.md)<br>
+[Course element "LTI page" >](../../../manual_user/learningresources/Course_Element_LTI_Page.md)<br>
 [Configure LTI access to a course >](../../../manual_user/learningresources/LTI_Share_courses.md)<br>
 [Configure LTI access to a group >](../../../manual_user/groups/LTI_Share_groups.md)
 

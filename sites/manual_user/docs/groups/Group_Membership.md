@@ -81,7 +81,7 @@ The group membership may then still need to be confirmed. If you look in the mem
 
 Courses and groups can be linked to each other. If this is the case, people can also add themselves to a group at certain points within the course.
 
-Specifically, this works via the course elements ["Enrolment"](../learningresources/Course_Element_Enrolment.md) and ["Topic Assignment"](../learningresources/Course_Element_Topic_Assignment.md). With these course elements, an OpenOlat group is created automatically. When people select a topic or enrol in a group, they are automatically added to the corresponding group.
+Specifically, this works via the course elements ["Enrolment"](../learningresources/Course_Element_Enrolment.md) and ["Topic assignment"](../learningresources/Course_Element_Topic_Assignment.md). With these course elements, an OpenOlat group is created automatically. When people select a topic or enrol in a group, they are automatically added to the corresponding group.
 
 ![List of learning groups with occupied places, status and an "Enrol" link per group](assets/Kurs_Einschreibung.png){ class="shadow lightbox" title="Enrolment course element in the course" }
 

@@ -72,7 +72,7 @@ The following variables have to be in the template:
 Several functions of OpenOlat come with their own mail text. You adapt this text in the respective function, not in the email template:
 
   * [Course reminders](../../manual_user/learningresources/Course_Reminders.md#text): subject and mail text of every reminder, with their own variables.
-  * [Course Element "E-Mail"](../../manual_user/learningresources/Course_Element_EMail.md): subject and message as a template for the emails that the course element sends.
+  * [Course Element "E-mail"](../../manual_user/learningresources/Course_Element_EMail.md): subject and message as a template for the emails that the course element sends.
   * [Course Element "Test"](../../manual_user/learningresources/Course_Element_Test/Test_Setup.md#tab_email_confirmation): subject and mail text of the confirmation after the test submission, either from the template or as your own text.
   * [Course Element "Task"](../../manual_user/learningresources/Course_Element_Task/Task_Setup.md#submission): pre-formulated text of the confirmation after the final submission, adaptable in the tab "Submission".
   * [Correction workflow of a test](../../manual_user/learningresources/Test_correction_workflow.md#tab_configuration): mail text for the notification of the correctors, either as your own text or from a template.
@@ -133,7 +133,7 @@ We recommend switching on only "Include" in this row. "Mandatory", "Admin only" 
 [User tools: E-Mail >](../../manual_user/personal_menu/E-Mail.md)<br>
 [Personal Configuration: Settings >](../../manual_user/personal_menu/Settings.md)<br>
 [Course Reminders >](../../manual_user/learningresources/Course_Reminders.md)<br>
-[Course Element "E-Mail" >](../../manual_user/learningresources/Course_Element_EMail.md)<br>
+[Course Element "E-mail" >](../../manual_user/learningresources/Course_Element_EMail.md)<br>
 [Set up a test >](../../manual_user/learningresources/Course_Element_Test/Test_Setup.md)<br>
 [Set up a task >](../../manual_user/learningresources/Course_Element_Task/Task_Setup.md)<br>
 [Test: Correction workflow >](../../manual_user/learningresources/Test_correction_workflow.md)<br>

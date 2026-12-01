@@ -7,9 +7,9 @@ A number of course elements can be used either for summative or formative assess
 * [Task](../learningresources/Course_Element_Task/index.md) (manual assessment)
 * [Group task](../learningresources/Course_Element_Grouptask.md) (manual assessment)
 * [Portfolio task](../learningresources/Course_Element_Portfolio_Task.md) (manual assessment)
-* [Checklist](../learningresources/Course_Element_Checklist.md) (manual & automatic assessment)
+* [Check list](../learningresources/Course_Element_Checklist.md) (manual & automatic assessment)
 * [Assessment](../learningresources/Course_Element_Assessment.md) (manual assessment)
-* [LTI](../learningresources/Course_Element_LTI_Page.md) (automatic assessment, transferred from LTI page)
+* [LTI page](../learningresources/Course_Element_LTI_Page.md) (automatic assessment, transferred from LTI page)
 * [SCORM](../learningresources/Course_Element_SCORM_Learning_Content.md) (automatic assessment, transferred from SCORM module)
 * [Test](../learningresources/Course_Element_Test/index.md) (automatic & manual assessment)
 
@@ -27,10 +27,10 @@ An evidence of achievement is a confirmation of an existing efficiency control a
 [Assessment tool - overview >](Assessment_tool_overview/index.md)<br>
 [Course Element "Task" >](../learningresources/Course_Element_Task/index.md)<br>
 [Course Element "Group Task" >](../learningresources/Course_Element_Grouptask.md)<br>
-[Course Element "Portfolio Task" >](../learningresources/Course_Element_Portfolio_Task.md)<br>
-[Course Element "Checklist" >](../learningresources/Course_Element_Checklist.md)<br>
+[Course Element "Portfolio task" >](../learningresources/Course_Element_Portfolio_Task.md)<br>
+[Course Element "Check list" >](../learningresources/Course_Element_Checklist.md)<br>
 [Course Element "Assessment" >](../learningresources/Course_Element_Assessment.md)<br>
-[Course Element "LTI Page" >](../learningresources/Course_Element_LTI_Page.md)<br>
+[Course Element "LTI page" >](../learningresources/Course_Element_LTI_Page.md)<br>
 [Course Element "SCORM 1.2" >](../learningresources/Course_Element_SCORM_Learning_Content.md)<br>
 [Course Element "Test" >](../learningresources/Course_Element_Test/index.md)<br>
 [Course elements at a glance >](Course_Elements/index.md)<br>

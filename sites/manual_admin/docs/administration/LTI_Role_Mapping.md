@@ -1,6 +1,6 @@
 # LTI - Role mapping [:octicons-tag-16:{ title="from Release 20.2 (OO-9003)" }](https://track.frentix.com/issue/OO-9003) {: #LTI_role_mapping}
 
-When an external tool is launched, OpenOlat sends the LTI roles of the launching person along. Which LTI roles a person receives depends on their course role. Course owners define this mapping in the course editor, in the [course element "LTI Page"](../../manual_user/learningresources/Course_Element_LTI_Page.md), tab "Page content". System administrators limit in the system administration which LTI roles course owners can choose from, and set the default values for new course elements.
+When an external tool is launched, OpenOlat sends the LTI roles of the launching person along. Which LTI roles a person receives depends on their course role. Course owners define this mapping in the course editor, in the [course element "LTI page"](../../manual_user/learningresources/Course_Element_LTI_Page.md), tab "Page content". System administrators limit in the system administration which LTI roles course owners can choose from, and set the default values for new course elements.
 
 ## Mapping in the course editor {: #course_editor}
 
@@ -11,7 +11,7 @@ There, each of the three course roles "Author", "Coach" and "Participant" receiv
 
 LTI roles that the system administration has not released are greyed out for course owners. Administrators and learning resource managers of the organisation to which the course is assigned can assign all LTI roles. In the following example, the LTI role "Administrator" is locked for all three course roles:
 
-![Column Administrator greyed out and highlighted for the three course roles, the other five LTI roles remain selectable, in the tab Page content of the course element LTI Page in the course editor](assets/LTI_role_mapping_course_element_editor_admin_disabled_v1_en.png){ class="shadow lightbox" title="Tab Page content of the course element LTI Page" }
+![Column Administrator greyed out and highlighted for the three course roles, the other five LTI roles remain selectable, in the tab Page content of the course element LTI page in the course editor](assets/LTI_role_mapping_course_element_editor_admin_disabled_v1_en.png){ class="shadow lightbox" title="Tab Page content of the course element LTI page" }
 
 When the course element is launched, OpenOlat sends the LTI roles to the tool together with the deployment ID and the other configured attributes, for example the e-mail address.
 
@@ -25,7 +25,7 @@ System administrators define the limits and default values in the system adminis
 | Field | Note |
 |---|---|
 | Configurable by course owner | The LTI roles that course owners may assign in the course editor. LTI roles not selected here are greyed out in the course editor. |
-| Default settings for owners | The LTI roles that a new course element "LTI Page" preselects for the course role owner. |
+| Default settings for owners | The LTI roles that a new course element "LTI page" preselects for the course role owner. |
 | Default settings for coaches | The preselection for the course role coach. |
 | Default settings for participants | The preselection for the course role participant. |
 
@@ -40,7 +40,7 @@ What you save in the tab "Role mapping" takes precedence over the server configu
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Course element "LTI Page" >](../../manual_user/learningresources/Course_Element_LTI_Page.md)
+[Course element "LTI page" >](../../manual_user/learningresources/Course_Element_LTI_Page.md)
 
 **Further reading**<br>
 [Learning Tools Interoperability Core Specification (IMS Global Learning Consortium) >](http://www.imsglobal.org/spec/lti/v1p3/)<br>

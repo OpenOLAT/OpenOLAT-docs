@@ -239,7 +239,7 @@ Wenn Sie im Bewertungswerkzeug einen Test-Kursbaustein gewählt haben, stehen Ih
 
 ![Drei Bedienelemente markiert: "Daten zurücksetzen" mit Wizard, "Daten zurücksetzen" ohne Wizard und "Alle Daten löschen"](assets/assessment_tool_reset_data_distinguish_v1_de.png){ class="shadow lightbox" title="Kursbaustein Test im Bewertungswerkzeug" }
 
-| ![1](assets/1_green_24.png)<br>Daten zurücksetzen<br>mit Wizard| ![2](assets/2_green_24.png)<br>Daten für ausgewählte einzelne Teilnehmer:innen ohne Wizard zurücksetzen | ![3](assets/3_green_24.png)<br>Alle Daten löschen<br>&nbsp; |
+| Daten zurücksetzen<br>mit Wizard<br>(1 im Bild) | Daten für ausgewählte einzelne Teilnehmer:innen ohne Wizard zurücksetzen<br>(2 im Bild) | Alle Daten löschen<br>(3 im Bild) |
 | ----------------- | ----------------- | ----------------- |
 | Mit diesem Button öffnen Sie den Wizard.<br>Gemäss der dort gemachten Angaben werden die Daten dann zurückgesetzt. | Mit diesem Button werden nur die Daten der selektierten Teilnehmer:innen zurückgesetzt.<br>&nbsp; | Mit diesem Button werden alle bisher in diesem Kursbaustein gemachten Eingaben von allen Teilnehmer:innen komplett gelöscht. |
 |<b>Beispiel: |<b>Alle haben 3 Versuche, den Test zu bestehen.| |

@@ -7,7 +7,7 @@ In the course editor, you find the course elements in the dialog "Insert course 
 
 * [:o_icon_o_wiki_icon: Wiki](../../Course_Element_Wiki.md)
 * [:o_icon_o_fo_icon: Forum](../../Course_Element_Forum.md)
-* [:o_icon_o_dialog_icon: File Dialog](../../Course_Element_File_Dialog.md)
+* [:o_icon_o_dialog_icon: File dialog](../../Course_Element_File_Dialog.md)
 * [:o_icon_o_pf_icon: Participant Folder](../../Course_Element_Participant_Folder.md)
 * [:o_icon_o_cmembers_icon: Participant list](../../Course_Element_Participant_List.md)
 

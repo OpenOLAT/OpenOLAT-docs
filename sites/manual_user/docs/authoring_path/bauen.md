@@ -257,7 +257,7 @@ The first course is running. Now the things that did not matter at the start pay
 [Storage folder >](../learningresources/Storage_folder.md)<br>
 [Course editor tools >](../learningresources/Using_additional_Course_Editor_Tools.md)<br>
 [How do I create my first OpenOlat course? >](../../manual_how-to/my_first_course/my_first_course.md)<br>
-[Course Element External Page >](../learningresources/Course_Element_External_Page.md)<br>
+[Course Element External page >](../learningresources/Course_Element_External_Page.md)<br>
 [Course Element Link list >](../learningresources/Course_Element_Link_List.md)<br>
 [Course Element CP learning content >](../learningresources/Course_Element_CP_Learning_Content.md)<br>
 [Course Element SCORM 1.2 >](../learningresources/Course_Element_SCORM_Learning_Content.md)<br>

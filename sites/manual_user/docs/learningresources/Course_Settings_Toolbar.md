@@ -352,7 +352,7 @@ The "Events" icon appears automatically in the toolbar as soon as the appointmen
 [Course Element "Participant list" >](Course_Element_Participant_List.md)<br>
 [Course Element "Info messages" >](Course_Element_Notifications.md)<br>
 [User tools: E-Mail >](../personal_menu/E-Mail.md)<br>
-[Course Element "E-Mail" >](Course_Element_EMail.md)<br>
+[Course Element "E-mail" >](Course_Element_EMail.md)<br>
 [Course Element "BigBlueButton" >](bigbluebutton/index.md)<br>
 [Course Element "Blog" >](Course_Element_Blog.md)<br>
 [Course Element "Wiki" >](Course_Element_Wiki.md)<br>

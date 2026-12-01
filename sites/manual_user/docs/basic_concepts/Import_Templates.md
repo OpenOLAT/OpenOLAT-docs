@@ -69,7 +69,7 @@ Products, implementations and memberships in the Course Planner | `Course Planne
 [Create account >](../../manual_admin/usermanagement/Create_User.md)<br>
 [Module Taxonomy >](../../manual_admin/administration/Modules_Taxonomy.md)<br>
 [Module Contact Tracing >](../../manual_admin/administration/Modules_Contact_Tracing.md)<br>
-[Course Element "Topic Broker" >](../learningresources/Course_Element_Topic_Broker.md)<br>
+[Course Element "Topic broker" >](../learningresources/Course_Element_Topic_Broker.md)<br>
 [Question Bank: Import Questions >](../area_modules/Question_Bank_Import_Questions.md)<br>
 [Events and absences >](../learningresources/Events_and_absences.md)<br>
 [Course Planner: Events >](../area_modules/Course_Planner_Events.md)<br>

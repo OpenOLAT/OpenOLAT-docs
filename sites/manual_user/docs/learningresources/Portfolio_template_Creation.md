@@ -43,7 +43,7 @@ What participants see of the portfolio and how they work with their binders is d
 [Access configuration >](../learningresources/Access_configuration.md)<br>
 [Portfolio template: Administration and editing >](../learningresources/Portfolio_template_Administration_and_editing.md)<br>
 [Form in the Portfolio 2.0 template >](../learningresources/Forms_in_the_ePortfolio_template.md)<br>
-[Course Element "Portfolio Task" >](../learningresources/Course_Element_Portfolio_Task.md)<br>
+[Course Element "Portfolio task" >](../learningresources/Course_Element_Portfolio_Task.md)<br>
 [User tools: Portfolio 2.0 >](../personal_menu/Portfolio/index.md)
 
 [To the top of the page ^](#portfolio_template_creation)

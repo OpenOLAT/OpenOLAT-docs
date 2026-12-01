@@ -17,7 +17,7 @@ With the course element "Video live stream" you show live streams to your partic
 **Application examples:**
 
 * Transmission of a lecture with two live cameras (first camera on the lecturer, second camera on the presentation)
-* Regular observation of weather webcams with an evaluation assignment in the following course element (for example in the course element "Checklist")
+* Regular observation of weather webcams with an evaluation assignment in the following course element (for example in the course element "Check list")
 * Regular animal observation via webcam with a protocol assignment (for example in the course element "Document")
 
 ## Preparation by system administrators

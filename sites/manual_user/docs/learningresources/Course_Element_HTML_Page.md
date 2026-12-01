@@ -317,7 +317,7 @@ How to use it and what it creates is described under [Wizard "Multiple HTML page
 [Wizard "Multiple HTML pages" >](Course_Element_Multiple_HTML_Pages.md)
 
 **Further reading**<br>
-[Course Element "Checklist" >](Course_Element_Checklist.md)<br>
+[Course Element "Check list" >](Course_Element_Checklist.md)<br>
 [Course Element "Page" >](Course_Element_Page.md)<br>
 [Course Element "SCORM 1.2" >](Course_Element_SCORM_Learning_Content.md)
 

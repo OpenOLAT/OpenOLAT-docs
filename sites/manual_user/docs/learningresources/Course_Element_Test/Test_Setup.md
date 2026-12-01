@@ -223,7 +223,7 @@ If owners of the course have activated the awarding of badges under `Course > Ad
 [Test: Correction workflow >](../Test_correction_workflow.md)<br>
 [Configure tests >](../Configure_tests.md)<br>
 [Test: Settings >](../Test_settings.md)<br>
-[Course Element "E-Mail" >](../Course_Element_EMail.md)<br>
+[Course Element "E-mail" >](../Course_Element_EMail.md)<br>
 [Course Reminders >](../Course_Reminders.md)<br>
 [Badges >](../OpenBadges.md)
 

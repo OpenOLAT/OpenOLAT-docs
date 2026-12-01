@@ -194,7 +194,7 @@ c) The [File dialog](../learningresources/Course_Element_File_Dialog.md) combine
 [User tools: Subscriptions >](../personal_menu/Subscriptions.md)<br>
 [Course Element "Info messages" >](Course_Element_Notifications.md)<br>
 [Toolbar >](Course_Settings_Toolbar.md)<br>
-[Course Element "File Dialog" >](Course_Element_File_Dialog.md)
+[Course Element "File dialog" >](Course_Element_File_Dialog.md)
 
 **Further reading**<br>
 [Course Element "Blog" >](Course_Element_Blog.md)

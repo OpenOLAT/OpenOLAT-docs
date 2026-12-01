@@ -75,7 +75,7 @@ When you open a binder, you manage it via the toolbar above the tabs: on the lef
 
 In the tab "Entries", the toolbar only shows the export and the actions for the content. "Edit metadata" and "Delete binder" are missing there, and "Import entry" only appears there in binders you created yourself.
 
-The same toolbar appears when you open the binder in the course element "Portfolio Task" or under [Shared by me](Shared_by_me.md).
+The same toolbar appears when you open the binder in the course element "Portfolio task" or under [Shared by me](Shared_by_me.md).
 
 Which options a template switches on is set by its authors in the settings of the portfolio template, in the form "Portfolio template's options": `Portfolio template > Administration > Settings > Tab "Options"`. For more information, see [Portfolio template: Administration and editing](../learningresources/Portfolio_template_Administration_and_editing.md).
 
@@ -107,7 +107,7 @@ Two further tabs appear depending on the binder and your rights:
 
 **Mentioned on this page**<br>
 [Portfolio template: Creation >](../learningresources/Portfolio_template_Creation.md)<br>
-[Course Element "Portfolio Task" >](../learningresources/Course_Element_Portfolio_Task.md)<br>
+[Course Element "Portfolio task" >](../learningresources/Course_Element_Portfolio_Task.md)<br>
 [The Portfolio Editor >](The_portfolio_editor_17_1.md)<br>
 [Media Center Concept >](../basic_concepts/Media_Center_Concept/index.md)<br>
 [Multiple use of entries >](Multiple_use_of_entries.md)<br>
