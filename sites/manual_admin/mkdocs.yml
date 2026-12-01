@@ -26,7 +26,7 @@ nav:
       - Cloud login: "administration/Login_Cloud_Login.md"
       - Shibboleth: "administration/Login_Shibboleth.md"
       - LDAP: "administration/Login_LDAP.md"
-      - Anonymous guests and external users: "administration/Guest_and_invitation.md"
+      - Anonymous and external users: "administration/Guest_and_invitation.md"
       - Self-registration : "administration/Login_Self-Registration.md"
     - Modules:
       - "administration/Modules/index.md"

@@ -1,77 +1,117 @@
 # Anonymous guests and external users {: #guests_and_externals}
 
-In addition to registered users, OpenOlat can also be used by
+Not every person who is to use OpenOlat has an account of their own. In addition to registered users, OpenOlat knows two further [user types](../../manual_user/basic_concepts/User_Types.md) for this:
 
-* **Guests** (anonymous, can only use the offers available to guests)
-* **External users** (at least known by email, are only invited by email to a very specific course/group/portfolio/project, maximum usage period: default setting 180 days)
+* **Guests** open OpenOlat anonymously, without an account, and only use the offers that are released for guests.
+* **External users** receive an invitation by email to a specific course, group, portfolio or project. If the person does not yet have an account, it is created with the invitation. Such an account is valid for 180 days from the day of the invitation and then becomes inactive. A new invitation sets a new "Account expiration". If the person already has an account with the same email address, the invitation uses this account.
 
-System administrators can determine whether and to what extent OpenOlat can be used in this way. You find these settings in the system administration under:<br>
-`Administration > Login > Anonymous and external user`
+Here you determine whether and for which areas OpenOlat allows these accesses. Administrators and system administrators see the settings in the system administration under:<br>
+`Administration > Login > Anonymous and external users`
 
-## Anonymous guests {: #guests}
+## Anonymous guests [:octicons-tag-16:{ title="from Release 10.2 (OO-1362)" }](https://track.frentix.com/issue/OO-1362) {: #guests}
 
-![Guest login and Links for guests activated, Full-text search for guest switched off, in the tab Anonymous user (guest)](assets/login_anonymous_external_user_tab1_v1_de.png){ class="shadow lightbox" title="Anonymous user (guest) tab in the Login menu" }
+In the tab "Anonymous user (guest)" you decide on which ways guests enter OpenOlat without an account and whether they may search. Guests come in on two ways: via the button "Guest access" on the login page and via the link "External link - Guest" of a course. Each way has its own checkbox. Which courses guests open is determined by each course with its offer, see [Guest access](../../manual_user/basic_concepts/guest_access.md).
 
-* **"Guest login on login page":**<br>
-Means that the guest access can be chosen on the login page.
+![Tab Anonymous user (guest): three checkboxes decide whether guests can log in on the login page, open course links and use the full-text search](assets/login_anonymous_external_user_tab1_v1_en.png){ class="shadow lightbox" title="Tab Anonymous user (guest) under Administration > Login > Anonymous and external users · 2026.12.01" }
 
-* **"Links for guests":**<br>
-With this checkbox, the link from "External link - Guest", which a course with a "Guest" offer shows in the box "Offer for guests", opens the published course for guests.
+#### Guest login on login page {: #guest_login}
 
-* **"Full-text search for guest":**<br>
-Allows guests to search system-wide for courses that are available to them.
+With this checkbox, the login page shows the button "Guest access". Guests log in with it without an account.
+
+#### Links for guests {: #guest_links}
+
+A course with the offer "Guest access" shows the link "External link - Guest" in the box "Offer for guests". With this checkbox, this link opens the published course directly for guests, even without the button on the login page.
+
+#### Full-text search for guest {: #guest_search}
+
+With this checkbox, guests search system-wide in the courses that are released for them.
 
 [To the top of the page ^](#guests_and_externals)
 
 ---
 
 
-## External users {: #externals}
+## External users [:octicons-tag-16:{ title="from Release 17.0.0 (OO-5208)" }](https://track.frentix.com/issue/OO-5208) {: #externals}
 
-![Invitation can be activated separately for each area, for course and groups additionally role and activation mode, tab External user](assets/login_anonymous_external_user_tab2_v1_de.png){ class="shadow lightbox" title="External user tab in the Login menu" }
+!!! info "frentix customers"
+
+    The validity of 180 days for the account of external users is part of the server configuration. For frentix customers, their customer advisor at frentix takes care of the change.
+
+In the tab "External user" you switch on the invitation for each area separately: course, groups, portfolio and project. For courses and groups, you also determine who invites. The tab is also opened by the link "Login > Anonymous and external users" in the [Module Course](Modules_Course.md#course_related_configuration) under `Administration > Modules > Course`.
+
+![Tab External user: invitations are allowed separately for course, groups, portfolio and project; for courses and groups also who can invite and where](assets/login_anonymous_external_user_tab2_v1_en.png){ class="shadow lightbox" title="Tab External user under Administration > Login > Anonymous and external users · 2026.12.01" }
+
+!!! tip "Tip"
+
+    You find a list of all external users from all areas under `User management > User type > External user`, see [Account search](../usermanagement/Search_Users.md#account-types).
 
 ### Course
 
-**"Invitation external users":**<br>
-This setting determines whether external users are generally allowed for courses and can be invited.
+External users take part in a course as soon as someone invites them in the [members management](../../manual_user/learningresources/Members_management.md#add_members_manually) of the course with "Invite external members". Here you determine whether invitations to courses are allowed and who invites.
 
-**Role can invite**<br>
-This setting determines which roles may invite external users to courses:<br>
-- by administrators<br>
-- by learning resource managers
+#### Invitation external users {: #course_invitation}
 
-**Owner with author role can invite**<br>
-- **For all courses activated:** Means that course owners can invite external users at any time.<br>
-- **Must be activated per course:** Means that an administrator or learning resource manager must first activate the function in the course settings before course owners can invite external users to a course.
+With this checkbox, invitations to courses are allowed. Only then do the two following fields appear.
+
+#### Role can invite {: #course_role_invite}
+
+The selected roles invite external users to courses. "Administrator" is always set. With "Learning resource manager", learning resource managers invite as well.
+
+#### Owner with author role can invite {: #course_owner_invite}
+
+Here you determine when owners of a course who also have the author role invite themselves:
+
+- **For all courses activated**: in every course they own.
+- **Must be activated per course**: only in courses in which an administrator or learning resource manager first switches on the option "Activate invitation of external users for course owners with authoring rights". It is located under `Course > Administration > Settings > Options`, see [Course Settings - Tab Options](../../manual_user/learningresources/Course_Settings_Options.md).
 
 ### Groups
 
-**"Invitation external users":**<br>
-This setting determines whether external users are generally allowed in the "Groups" area and can be invited.
+External users become members of a group as soon as someone invites them in the tab "Members" of the [group administration](../../manual_user/groups/Group_Administration/index.md#members) with "Invite external members". Here you determine whether invitations to groups are allowed and who invites.
 
-**Role can invite**<br>
-This setting determines which roles may invite external users to groups:<br>
-- by administrators<br>
-- by group managers
+#### Invitation external users {: #group_invitation}
 
-**Coach with author role can invite**<br>
-- **Activate for all groups:** Means that group coaches can invite external users at any time.<br>
-- **Must be activated per group:** Means that an administrator or group manager must first activate the function in the group administration before group coaches with author rights can invite external users to a group.
+With this checkbox, invitations to groups are allowed. Only then do the two following fields appear.
 
-### Portfolio
+#### Role can invite {: #group_role_invite}
 
-**"Invitation external users":**<br>
-This setting determines whether external users are generally allowed in the "Portfolio" area and can be invited.
+The selected roles invite external users to groups. "Administrator" is always set. With "Group manager", group managers invite as well.
 
+#### Coach with author role can invite {: #group_coach_invite}
+
+Here you determine when coaches of a group who also have the author role invite themselves:
+
+- **Activate for all groups**: in every group they coach.
+- **Must be activated per group**: only in groups in which an administrator or group manager first switches on the option "Activate invitation of external users for group coaches with authoring rights". It is located under `Groups > "Group name" > Administration > Options`, see [Group Administration](../../manual_user/groups/Group_Administration/index.md#options).
+
+### Portfolio [:octicons-tag-16:{ title="from Release 11.2.3 (OO-2549)" }](https://track.frentix.com/issue/OO-2549)
+
+#### Invitation external users {: #portfolio_invitation}
+
+With this checkbox, invitations in the area "Portfolio" are allowed. A binder, that is the collection in which a person organises their portfolio work, can then be shared with external persons via "Add invitation", see [Assign roles](../../manual_user/basic_concepts/Assign_Roles.md#role_assignment_invitee).
 
 ### Project
 
-**"Invitation external users":**<br>
-This setting determines whether external users are generally allowed in projects and can be invited.
+#### Invitation external users {: #project_invitation}
 
+With this checkbox, invitations to projects are allowed. External persons then join via "Invite external members" in the [member management of the project](../../manual_user/area_modules/Project_Member_Management.md).
 
-!!! tip "Hint"
+[To the top of the page ^](#guests_and_externals)
 
-    In user management under `User type > External user` you get an overview of all external users.
+## Further information {: #further_information}
+
+**Mentioned on this page**<br>
+[Roles and Rights: User Types >](../../manual_user/basic_concepts/User_Types.md)<br>
+[Roles and Rights: Guest access >](../../manual_user/basic_concepts/guest_access.md)<br>
+[Module Course >](Modules_Course.md)<br>
+[Account search >](../usermanagement/Search_Users.md)<br>
+[Members management >](../../manual_user/learningresources/Members_management.md)<br>
+[Course Settings - Tab Options >](../../manual_user/learningresources/Course_Settings_Options.md)<br>
+[Group Administration >](../../manual_user/groups/Group_Administration/index.md)<br>
+[Roles and Rights: Assign roles >](../../manual_user/basic_concepts/Assign_Roles.md)<br>
+[Projects: Member Management >](../../manual_user/area_modules/Project_Member_Management.md)
+
+**Further reading**<br>
+[Login: Overview >](Login/index.md)<br>
+[Self-registration >](Login_Self-Registration.md)
 
 [To the top of the page ^](#guests_and_externals)

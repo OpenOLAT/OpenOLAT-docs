@@ -58,7 +58,7 @@ How course owners change the display settings of an individual course is describ
 
 Two links lead to settings that concern courses but are located in other menus of the system administration:
 
-- **Invitation external users**: The link "Login > Anonymous and external user" opens the settings for [Anonymous guests and external users](Guest_and_invitation.md#externals).
+- **Invitation external users**: The link "Login > Anonymous and external users" opens the settings for [Anonymous guests and external users](Guest_and_invitation.md#externals).
 - **Usage for new courses**: The link "Modules > Course Planner" opens the [Usage for new courses](Modules_Course_Planner.md#default_purpose_new_courses) in the Module Course Planner.
 
 [To the top of the page ^](#course)

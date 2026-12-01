@@ -1,78 +1,117 @@
 # Anonyme Gäste und externe Benutzer:innen {: #guests_and_externals}
 
-OpenOlat kann neben registrierten Benutzer:innen auch genutzt werden von
+Nicht jede Person, die OpenOlat nutzen soll, hat ein eigenes Konto. Neben den registrierten Benutzer:innen kennt OpenOlat dafür zwei weitere [Benutzertypen](../../manual_user/basic_concepts/User_Types.de.md):
 
-* **Gästen** (anonym, können nur die für Gäste frei gegebenen Angebote nutzen)
-* **externen Benutzer:innen** (sind mindestens mit Mail bekannt, sind per Mail nur in einzelne, ganz bestimmte Kurse/Gruppen/Portfolios/Projekte eingeladen, maximale Nutzungsdauer: Voreinstellung 180 Tage)
+* **Gäste** öffnen OpenOlat anonym, ohne Konto, und nutzen nur die Angebote, die für Gäste freigegeben sind.
+* **Externe Benutzer:innen** erhalten per E-Mail eine Einladung in einen bestimmten Kurs, eine Gruppe, ein Portfolio oder ein Projekt. Hat die Person noch kein Konto, entsteht es mit der Einladung. Ein solches Konto gilt 180 Tage ab dem Tag der Einladung und wird danach inaktiv. Eine neue Einladung setzt einen neuen "Kontoablauf". Hat die Person schon ein Konto mit derselben E-Mail-Adresse, nutzt die Einladung dieses Konto.
 
-Systemadministrator:innen können festlegen, ob und in welchem Umfang OpenOlat so genutzt werden kann. Die Einstellungen dazu finden Sie in der System-Administration unter:<br>
+Hier legen Sie fest, ob und für welche Bereiche OpenOlat diese Zugänge erlaubt. Die Einstellungen sehen Administrator:innen und Systemadministrator:innen in der System-Administration unter:<br>
 `Administration > Login > Anonyme und externe Benutzer:innen`
 
-## Anonyme Gäste {: #guests}
+## Anonyme Gäste [:octicons-tag-16:{ title="ab Release 10.2 (OO-1362)" }](https://track.frentix.com/issue/OO-1362) {: #guests}
 
-![Gastlogin und Links für Gast aktiviert, Volltextsuche für Gast ausgeschaltet, im Tab Anonyme Benutzer:in (Gast)](assets/login_anonymous_external_user_tab1_v1_de.png){ class="shadow lightbox" title="Tab Anonyme Benutzer:in (Gast) im Menü Login" }
+Im Tab "Anonyme:r Benutzer:in (Gast)" entscheiden Sie, auf welchen Wegen Gäste OpenOlat ohne Konto betreten und ob sie suchen dürfen. Gäste kommen auf zwei Wegen herein: über den Button "Gastzugang" auf der Login-Seite und über den Link "Externer Link - Gast" eines Kurses. Jeder Weg hat sein eigenes Häkchen. Welche Kurse Gäste öffnen, legt jeder Kurs mit seinem Angebot fest, siehe [Gastzugang](../../manual_user/basic_concepts/guest_access.de.md).
 
-* **"Gastlogin auf Login Seite":**<br>
-Bedeutet, dass der Gastzugang auf der Login-Seite ausgewählt werden kann.
+![Gastlogin und Links für Gast eingeschaltet, Volltextsuche für Gast ausgeschaltet](assets/login_anonymous_external_user_tab1_v1_de.png){ class="shadow lightbox" title="Tab Anonyme:r Benutzer:in (Gast) im Menü Login" }
 
-* **"Links für Gast":**<br>
-Mit diesem Häkchen öffnet der Link aus "Externer Link - Gast", den ein Kurs mit einem Angebot "Gastzugang" im Kasten "Angebot für Gäste" zeigt, den veröffentlichten Kurs für Gäste.
+#### Gastlogin auf Login Seite {: #guest_login}
 
-* **"Volltextsuche für Gast":**<br>
-Ermöglicht es Gästen, für sie freigeschaltete Kurse systemweit zu durchsuchen.
+Mit diesem Häkchen zeigt die Login-Seite den Button "Gastzugang". Darüber melden sich Gäste ohne Konto an.
+
+#### Links für Gast {: #guest_links}
+
+Ein Kurs mit dem Angebot "Gastzugang" zeigt im Kasten "Angebot für Gäste" den Link "Externer Link - Gast". Mit diesem Häkchen öffnet dieser Link den veröffentlichten Kurs direkt für Gäste, auch ohne den Button auf der Login-Seite.
+
+#### Volltextsuche für Gast {: #guest_search}
+
+Mit diesem Häkchen durchsuchen Gäste systemweit die Kurse, die für sie freigegeben sind.
 
 [Zum Seitenanfang ^](#guests_and_externals)
 
 ---
 
 
-## Externe Benutzer:innen {: #externals}
+## Externe Benutzer:innen [:octicons-tag-16:{ title="ab Release 17.0.0 (OO-5208)" }](https://track.frentix.com/issue/OO-5208) {: #externals}
 
-![Einladung je Bereich einzeln aktivierbar, bei Kurs und Gruppen zusätzlich Rolle und Aktivierungsart, Tab Externe Benutzer:innen](assets/login_anonymous_external_user_tab2_v1_de.png){ class="shadow lightbox" title="Tab Externe Benutzer:innen im Menü Login" }
+!!! info "frentix-Kund:innen"
 
-### Kurs
+    Die Gültigkeit von 180 Tagen für das Konto externer Benutzer:innen ist Teil der Serverkonfiguration. Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Änderung.
 
-**"Einladung externe Benutzer:innen":**<br>
-Hier wird aktiviert, ob externe Benutzer:innen grundsätzlich für Kurse zugelassen sind und eingeladen werden können.
+Im Tab "Externe Benutzer:innen" schalten Sie die Einladung für jeden Bereich einzeln ein: Kurs, Gruppen, Portfolio und Projekt. Für Kurse und Gruppen legen Sie zusätzlich fest, wer einlädt. Den Tab öffnet auch der Link "Login > Anonyme und externe Benutzer:innen" im [Modul Kurs](Modules_Course.de.md#course_related_configuration) unter `Administration > Module > Kurs`.
 
-**Rolle kann einladen**<br>
-Hier wird bestimmt, von welchen Rollen externe Benutzer:innen in Kurse eingeladen werden dürfen:<br>
-- von Administrator:innen<br>
-- von Lernressourcenverwalter:innen
-
-**Besitzer:in mit Autorenrecht kann einladen**<br>
-- **Für alle Kurse aktiviert:** Bedeutet, dass Kursbesitzer:innen externe Benutzer:innen jederzeit einladen können.<br>
-- **Muss pro Kurs aktiviert werden:** Bedeutet, dass eine Administrator:in oder Lernressourcenverwalter:in die Funktion in den Kurseinstellungen zuerst aktivieren muss, bevor Kursbesitzer:innen externe Benutzer:innen in einen Kurs einladen können.
-
-### Gruppen
-
-**"Einladung externe Benutzer:innen":**<br>
-Hier wird aktiviert, ob externe Benutzer:innen grundsätzlich im Bereich "Gruppen" zugelassen sind und eingeladen werden können.
-
-**Rolle kann einladen**<br>
-Hier wird bestimmt, von welchen Rollen externe Benutzer:innen in Gruppen eingeladen werden dürfen:<br>
-- von Administrator:innen<br>
-- von Gruppenverwalter:innen
-
-**Betreuer:innen mit Autorenrecht kann einladen**<br>
-- **Für alle Gruppen aktivieren:** Bedeutet, dass Gruppenbetreuer:innen externe Benutzer:innen jederzeit einladen können.<br>
-- **Muss pro Gruppe aktiviert werden:** Bedeutet, dass eine Administrator:in oder Gruppenverwalter:in die Funktion in der Gruppenadministration zuerst aktivieren muss, bevor Gruppenbetreuer:innen mit Autorenrechten externe Benutzer:innen in eine Gruppe einladen können.
-
-### Portfolio
-
-**"Einladung externe Benutzer:innen":**<br>
-Hier wird aktiviert, ob externe Benutzer:innen grundsätzlich im Bereich "Portfolio" zugelassen sind und eingeladen werden können.
-
-
-### Projekt
-
-**"Einladung externe Benutzer:innen":**<br>
-Hier wird aktiviert, ob externe Benutzer:innen grundsätzlich in Projekten zugelassen sind und eingeladen werden können.
-
+![Einladung je Bereich einzeln aktivierbar, bei Kurs und Gruppen zusätzlich Rolle und Aktivierungsart](assets/login_anonymous_external_user_tab2_v1_de.png){ class="shadow lightbox" title="Tab Externe Benutzer:innen im Menü Login" }
 
 !!! tip "Tipp"
 
-    In der Benutzerverwaltung unter `Kontotypen > Externe Konten` erhalten Sie einen Überblick über alle externen Benutzer:innen.
+    Eine Liste aller externen Benutzer:innen aus allen Bereichen finden Sie unter `Benutzerverwaltung > Kontotypen > Externe Konten`, siehe [Kontosuche](../usermanagement/Search_Users.de.md#account-types).
+
+### Kurs
+
+Externe Benutzer:innen nehmen an einem Kurs teil, sobald jemand sie in der [Mitgliederverwaltung](../../manual_user/learningresources/Members_management.de.md#add_members_manually) des Kurses mit "Externe Mitglieder einladen" einlädt. Hier legen Sie fest, ob Einladungen in Kurse erlaubt sind und wer einlädt.
+
+#### Einladung externe Benutzer:innen {: #course_invitation}
+
+Mit diesem Häkchen sind Einladungen in Kurse erlaubt. Erst dann erscheinen die beiden folgenden Felder.
+
+#### Rolle kann einladen {: #course_role_invite}
+
+Die gewählten Rollen laden externe Benutzer:innen in Kurse ein. "Administrator:in" ist immer gesetzt. Mit "Lernressourcenverwalter:in" laden auch Lernressourcenverwalter:innen ein.
+
+#### Besitzer:in mit Autorenrecht kann einladen {: #course_owner_invite}
+
+Hier legen Sie fest, wann Besitzer:innen eines Kurses selbst einladen, die zusätzlich die Rolle Autor:in haben:
+
+- **Für alle Kurse aktiviert**: in jedem Kurs, den sie besitzen.
+- **Muss pro Kurs aktiviert werden**: nur in Kursen, in denen eine Administrator:in oder Lernressourcenverwalter:in vorher die Option "Einladung externe Benutzer:innen für Kursbesitzer:innen mit Autorenrecht aktivieren" einschaltet. Sie steht unter `Kurs > Administration > Einstellungen > Optionen`, siehe [Kurseinstellungen - Tab Optionen](../../manual_user/learningresources/Course_Settings_Options.de.md).
+
+### Gruppen
+
+Externe Benutzer:innen werden Mitglied einer Gruppe, sobald jemand sie im Tab "Mitglieder" der [Gruppenadministration](../../manual_user/groups/Group_Administration/index.de.md#members) mit "Externe Mitglieder einladen" einlädt. Hier legen Sie fest, ob Einladungen in Gruppen erlaubt sind und wer einlädt.
+
+#### Einladung externe Benutzer:innen {: #group_invitation}
+
+Mit diesem Häkchen sind Einladungen in Gruppen erlaubt. Erst dann erscheinen die beiden folgenden Felder.
+
+#### Rolle kann einladen {: #group_role_invite}
+
+Die gewählten Rollen laden externe Benutzer:innen in Gruppen ein. "Administrator:in" ist immer gesetzt. Mit "Gruppenverwalter:in" laden auch Gruppenverwalter:innen ein.
+
+#### Betreuer:in mit Autorenrecht kann einladen {: #group_coach_invite}
+
+Hier legen Sie fest, wann Betreuer:innen einer Gruppe selbst einladen, die zusätzlich die Rolle Autor:in haben:
+
+- **Für alle Gruppen aktivieren**: in jeder Gruppe, die sie betreuen.
+- **Muss pro Gruppe aktiviert werden**: nur in Gruppen, in denen eine Administrator:in oder Gruppenverwalter:in vorher die Option "Einladung externer Benutzer:innen für Gruppenbetreuer:innen mit Autor:innen-Rolle aktivieren" einschaltet. Sie steht unter `Gruppen > "Gruppenname" > Administration > Optionen`, siehe [Gruppenadministration](../../manual_user/groups/Group_Administration/index.de.md#options).
+
+### Portfolio [:octicons-tag-16:{ title="ab Release 11.2.3 (OO-2549)" }](https://track.frentix.com/issue/OO-2549)
+
+#### Einladung externe Benutzer:innen {: #portfolio_invitation}
+
+Mit diesem Häkchen sind Einladungen im Bereich "Portfolio" erlaubt. Eine Mappe, also die Sammlung, in der eine Person ihre Portfolioarbeit ordnet, lässt sich dann mit "Einladung hinzufügen" für externe Personen freigeben, siehe [Rollen zuweisen](../../manual_user/basic_concepts/Assign_Roles.de.md#role_assignment_invitee).
+
+### Projekt
+
+#### Einladung externe Benutzer:innen {: #project_invitation}
+
+Mit diesem Häkchen sind Einladungen in Projekte erlaubt. Externe Personen kommen dann über "Externe Mitglieder einladen" in der [Mitgliederverwaltung des Projekts](../../manual_user/area_modules/Project_Member_Management.de.md) dazu.
 
 [Zum Seitenanfang ^](#guests_and_externals)
 
+## Weiterführende Informationen {: #further_information}
+
+**Auf dieser Seite erwähnt**<br>
+[Rollen und Rechte: Benutzertypen >](../../manual_user/basic_concepts/User_Types.de.md)<br>
+[Rollen und Rechte: Gastzugang >](../../manual_user/basic_concepts/guest_access.de.md)<br>
+[Modul Kurs >](Modules_Course.de.md)<br>
+[Kontosuche >](../usermanagement/Search_Users.de.md)<br>
+[Mitgliederverwaltung >](../../manual_user/learningresources/Members_management.de.md)<br>
+[Kurseinstellungen - Tab Optionen >](../../manual_user/learningresources/Course_Settings_Options.de.md)<br>
+[Gruppenadministration >](../../manual_user/groups/Group_Administration/index.de.md)<br>
+[Rollen und Rechte: Rollen zuweisen >](../../manual_user/basic_concepts/Assign_Roles.de.md)<br>
+[Projekte: Mitgliederverwaltung >](../../manual_user/area_modules/Project_Member_Management.de.md)
+
+**Weiterführend**<br>
+[Login: Übersicht >](Login/index.de.md)<br>
+[Selbstregistration >](Login_Self-Registration.de.md)
+
+[Zum Seitenanfang ^](#guests_and_externals)
