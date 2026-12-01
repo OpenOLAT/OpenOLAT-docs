@@ -54,7 +54,7 @@ Trägt das Konto ein Ablaufdatum, zeigt der Reiter es unter "Kontoablauf" an. Ei
 
 Der Reiter "Konto" zeigt den Zustand eines Kontos und den Punkt, an dem es im automatischen Kontolebenszyklus steht. Hier beurteilen Sie, ob und wann OpenOlat ein Konto automatisch deaktiviert oder löscht, und hier setzen Sie es manuell auf inaktiv.
 
-Den Reiter erreichen Administrator:innen, Benutzerverwalter:innen, Rollenverwalter:innen und Principals; Principals sehen das Feld "Status" nicht. Welche Felder er zeigt, hängt von der Rolle des bearbeiteten Kontos und von den Schaltern des automatischen Kontolebenszyklus ab, siehe [Lebenszyklen: Konto](../administration/Life_cycles_-_Administration/index.de.md#lifecycle_accounts).
+Den Reiter erreichen Administrator:innen, Benutzerverwalter:innen, Rollenverwalter:innen und Principals; Principals sehen das Feld "Status" nicht. Welche Felder er zeigt, hängt von der Rolle des bearbeiteten Kontos und von den Schaltern des automatischen Kontolebenszyklus ab, siehe [Automatischer Kontolebenszyklus](../administration/Life_cycles_-_Administration/Account_Lifecycle.de.md).
 
 #### Kontotyp {: #account_type }
 
@@ -90,7 +90,7 @@ Ist ein Ablaufdatum gesetzt, zeigt dieses Feld die verbleibende Zeit im Format "
 
 #### Automatischer Kontolebenszyklus {: #automatic_user_lifecycle }
 
-Dieser Abschnitt zeigt, wie der systemweite automatische Kontolebenszyklus auf dieses Konto wirkt. Er entfällt bei Gastkonten. OpenOlat deaktiviert ein Konto, das sich in der eingestellten Frist nicht anmeldet. Die Oberfläche nennt diesen Schritt "Inaktivierung", das Konto trägt danach den Status "Inaktiv", siehe [Deaktivierung und Reaktivierung](../administration/Life_cycles_-_Administration/index.de.md#account_reactivation). Welche Angaben erscheinen, hängt vom Zustand des Kontos ab:
+Dieser Abschnitt zeigt, wie der systemweite automatische Kontolebenszyklus auf dieses Konto wirkt. Er entfällt bei Gastkonten. OpenOlat deaktiviert ein Konto, das sich in der eingestellten Frist nicht anmeldet. Die Oberfläche nennt diesen Schritt "Inaktivierung", das Konto trägt danach den Status "Inaktiv", siehe [Deaktivierung und Reaktivierung](../administration/Life_cycles_-_Administration/Account_Lifecycle.de.md#account_reactivation). Welche Angaben erscheinen, hängt vom Zustand des Kontos ab:
 
 | Zustand | Anzeige | Bedeutung |
 |---------|---------|-----------|
@@ -405,7 +405,7 @@ Den Reiter zeigt OpenOlat nur bei eingeschaltetem [Korrektur-Workflow](../admini
 [Persönliche Konfiguration: Profil >](../../manual_user/personal_menu/Profile/index.de.md)<br>
 [Modul Organisationen >](../administration/Modules_Organisations.de.md)<br>
 [Persönliche Konfiguration: Einstellungen >](../../manual_user/personal_menu/Settings.de.md)<br>
-[Lebenszyklen: Übersicht >](../administration/Life_cycles_-_Administration/index.de.md)<br>
+[Automatischer Kontolebenszyklus >](../administration/Life_cycles_-_Administration/Account_Lifecycle.de.md)<br>
 [Rollen zuweisen >](Assign_roles.de.md)<br>
 [Selbstregistration >](../administration/Login_Self-Registration.de.md)<br>
 [Passwort und Authentifizierung >](../administration/Login_Password_and_Authentication.de.md)<br>

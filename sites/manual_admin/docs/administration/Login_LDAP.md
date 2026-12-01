@@ -43,7 +43,7 @@ More on this under [Manage user settings](../usermanagement/Configure_User.md).
 
 If a person leaves your organisation, they disappear from the directory. In the default configuration, their account in OpenOlat remains until you remove it. For this, you choose one of the two actions in the area "Life cycle user":
 
-- **Deactivate:** The person can no longer log in, the account remains with all data. More on this under [Deactivation and reactivation](Life_cycles_-_Administration/index.md#account_reactivation). [:octicons-tag-16:{ title="from Release 17.1.5 (OO-6649)" }](https://track.frentix.com/issue/OO-6649)
+- **Deactivate:** The person can no longer log in, the account remains with all data. More on this under [Deactivation and reactivation](Life_cycles_-_Administration/Account_Lifecycle.md#account_reactivation). [:octicons-tag-16:{ title="from Release 17.1.5 (OO-6649)" }](https://track.frentix.com/issue/OO-6649)
 - **Delete account:** OpenOlat deletes the accounts, see [Delete user](../usermanagement/Delete_User.md).
 
 After a click on one of the two actions, a wizard lists the accounts that are missing from the directory. You select the accounts and confirm. The wizard does not list accounts with the status "Active and not deletable", and for "Deactivate" also no accounts that are already inactive. Administrators set the status of an account in the user management, see [Manage user settings](../usermanagement/Configure_User.md).
@@ -75,7 +75,7 @@ If a synchronization does not run as expected, you find the cause in the area "L
 [Module Organisations >](Modules_Organisations.md)<br>
 [Create account >](../usermanagement/Create_User.md)<br>
 [Manage user settings >](../usermanagement/Configure_User.md)<br>
-[Life cycles: Overview >](Life_cycles_-_Administration/index.md)<br>
+[Automatic User Lifecycle >](Life_cycles_-_Administration/Account_Lifecycle.md)<br>
 [Delete user >](../usermanagement/Delete_User.md)
 
 **Further reading**<br>

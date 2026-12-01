@@ -56,6 +56,7 @@ nav:
       - "administration/Life_cycles_-_Administration/index.md"
       - Groups: "administration/Automatic_Group_Lifecycle.md"
       - Courses: "administration/Automatic_Course_Lifecycle.md"
+      - User: "administration/Life_cycles_-_Administration/Account_Lifecycle.md"
     - Payment modules:
       - "administration/Payment_modules/index.md"
       - Invoice: "administration/Payment_Invoice.md"

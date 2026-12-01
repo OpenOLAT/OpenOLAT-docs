@@ -159,7 +159,7 @@ Wie weit ein einzelnes Konto in diesen Schritten fortgeschritten ist, zeigt der 
 
     Die Mailbenachrichtigungen für alle drei Schritte sowie Fristen und Automatisierung von Deaktivierung und Löschung stellen Sie in der System-Administration ein unter:<br>
     `Administration > Lebenszyklen > Konto`<br>
-    [Details zum automatischen Kontolebenszyklus](../../manual_admin/administration/Life_cycles_-_Administration/index.de.md#lifecycle_accounts)
+    [Details zum automatischen Kontolebenszyklus](../../manual_admin/administration/Life_cycles_-_Administration/Account_Lifecycle.de.md)
 
 [Zum Seitenanfang ^](#lifecycles)
 
@@ -241,7 +241,7 @@ Bei Konten heisst der erste Schritt Deaktivierung. Zusätzlich gibt es für Kont
 [Löschen (eines Kurses/einer Lernressource) >](../../manual_user/learningresources/Course_Delete.de.md)<br>
 [Automatischer Kurs-Lebenszyklus >](../../manual_admin/administration/Automatic_Course_Lifecycle.de.md)<br>
 [Kontoeinstellungen verwalten >](../../manual_admin/usermanagement/Configure_User.de.md)<br>
-[Lebenszyklen: Übersicht >](../../manual_admin/administration/Life_cycles_-_Administration/index.de.md)<br>
+[Automatischer Kontolebenszyklus >](../../manual_admin/administration/Life_cycles_-_Administration/Account_Lifecycle.de.md)<br>
 [Course Planner: Durchführungen >](../../manual_user/area_modules/Course_Planner_Implementations.de.md)
 
 **Weiterführend**<br>

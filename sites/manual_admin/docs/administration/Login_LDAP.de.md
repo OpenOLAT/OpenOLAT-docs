@@ -43,7 +43,7 @@ Mehr dazu unter [Kontoeinstellungen verwalten](../usermanagement/Configure_User.
 
 Verlässt eine Person Ihre Organisation, verschwindet sie aus dem Verzeichnis. Ihr Konto in OpenOlat bleibt in der Standardkonfiguration bestehen, bis Sie es entfernen. Dafür wählen Sie im Bereich "Lebenszyklus Konten" eine der beiden Aktionen:
 
-- **Inaktivieren:** Die Person kann sich nicht mehr anmelden, das Konto bleibt mit allen Daten erhalten. Mehr dazu unter [Deaktivierung und Reaktivierung](Life_cycles_-_Administration/index.de.md#account_reactivation). [:octicons-tag-16:{ title="ab Release 17.1.5 (OO-6649)" }](https://track.frentix.com/issue/OO-6649)
+- **Inaktivieren:** Die Person kann sich nicht mehr anmelden, das Konto bleibt mit allen Daten erhalten. Mehr dazu unter [Deaktivierung und Reaktivierung](Life_cycles_-_Administration/Account_Lifecycle.de.md#account_reactivation). [:octicons-tag-16:{ title="ab Release 17.1.5 (OO-6649)" }](https://track.frentix.com/issue/OO-6649)
 - **Löschen:** OpenOlat löscht die Konten, siehe [Benutzer:in löschen](../usermanagement/Delete_User.de.md).
 
 Nach dem Klick auf eine der beiden Aktionen listet ein Assistent die Konten, die im Verzeichnis fehlen. Sie wählen die Konten aus und bestätigen. Konten mit dem Status "Aktiv und nicht löschbar" führt der Assistent nicht auf, bei "Inaktivieren" auch keine Konten, die schon inaktiv sind. Den Status eines Kontos legen Administrator:innen in der Benutzerverwaltung fest, siehe [Kontoeinstellungen verwalten](../usermanagement/Configure_User.de.md).
@@ -75,7 +75,7 @@ Läuft eine Synchronisation nicht wie erwartet, finden Sie die Ursache im Bereic
 [Modul Organisationen >](Modules_Organisations.de.md)<br>
 [Konto erstellen >](../usermanagement/Create_User.de.md)<br>
 [Kontoeinstellungen verwalten >](../usermanagement/Configure_User.de.md)<br>
-[Lebenszyklen: Übersicht >](Life_cycles_-_Administration/index.de.md)<br>
+[Automatischer Kontolebenszyklus >](Life_cycles_-_Administration/Account_Lifecycle.de.md)<br>
 [Benutzer:in löschen >](../usermanagement/Delete_User.de.md)
 
 **Weiterführend**<br>

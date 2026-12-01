@@ -209,7 +209,7 @@ Above the result list you find the filter tabs "All", "Active", "Active and not 
 
 Besides the personal data, the result list carries five columns on the account expiration and the automatic user lifecycle. They stand in this order and answer the question when OpenOlat deactivates or deletes an account automatically.
 
-OpenOlat deactivates an account that does not log in within the configured period. The interface calls this step "Inactivation", and the account then carries the status "Inactive", see [Deactivation and reactivation](../administration/Life_cycles_-_Administration/index.md#account_reactivation).
+OpenOlat deactivates an account that does not log in within the configured period. The interface calls this step "Inactivation", and the account then carries the status "Inactive", see [Deactivation and reactivation](../administration/Life_cycles_-_Administration/Account_Lifecycle.md#account_reactivation).
 
 | Column | Meaning |
 |--------|---------|
@@ -220,7 +220,7 @@ OpenOlat deactivates an account that does not log in within the configured perio
 | Days until deletion | Remaining days until the automatic deletion. Only available for selection when the toggle "Delete inactive accounts" is switched on. |
 
 You set both toggles in the system administration under:<br>
-`Administration > Life cycles > User`, see [Life cycles: Account](../administration/Life_cycles_-_Administration/index.md#lifecycle_accounts)
+`Administration > Life cycles > User`, see [Automatic User Lifecycle](../administration/Life_cycles_-_Administration/Account_Lifecycle.md)
 
 All five columns are hidden by default. Show them with the gear symbol above the table on the right.
 
@@ -238,7 +238,7 @@ The "Account" tab of a single person carries the same periods, see [Manage user 
 [Group Administration >](../../manual_user/groups/Group_Administration/index.md)<br>
 [Modules: Overview >](../administration/Modules/index.md)<br>
 [General information on the search >](../../manual_user/basic_concepts/Search_General/index.md)<br>
-[Life cycles: Overview >](../administration/Life_cycles_-_Administration/index.md)<br>
+[Automatic User Lifecycle >](../administration/Life_cycles_-_Administration/Account_Lifecycle.md)<br>
 [Manage user settings >](Configure_User.md)
 
 **Further reading**<br>

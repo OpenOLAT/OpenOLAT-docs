@@ -1,6 +1,6 @@
 # Automatischer Gruppen-Lebenszyklus {: #group_lifecycle}
 
-Gruppen, die niemand mehr besucht, räumt der Gruppen-Lebenszyklus auf: Nach Fristen, die Systemadministrator:innen festlegen, inaktiviert er sie und löscht sie danach, automatisch oder manuell. Eine Gruppe durchläuft dabei fünf Stationen: Erstellung, Status "Aktiv", Inaktivierung, Löschung und unwiderrufliche Löschung. Die letzten drei sind die Schritte des Gruppen-Lebenszyklus. Konten und Kurse haben je einen eigenen Lebenszyklus mit anderem Auslöser: den [automatischen Kontolebenszyklus](Life_cycles_-_Administration/index.de.md#lifecycle_accounts) und den [Kurs-Lebenszyklus](Automatic_Course_Lifecycle.de.md).
+Gruppen, die niemand mehr besucht, räumt der Gruppen-Lebenszyklus auf: Nach Fristen, die Systemadministrator:innen festlegen, inaktiviert er sie und löscht sie danach, automatisch oder manuell. Eine Gruppe durchläuft dabei fünf Stationen: Erstellung, Status "Aktiv", Inaktivierung, Löschung und unwiderrufliche Löschung. Die letzten drei sind die Schritte des Gruppen-Lebenszyklus. Konten und Kurse haben je einen eigenen Lebenszyklus mit anderem Auslöser: den [automatischen Kontolebenszyklus](Life_cycles_-_Administration/Account_Lifecycle.de.md) und den [Kurs-Lebenszyklus](Automatic_Course_Lifecycle.de.md).
 
 ![Fünf Stationen des Gruppen-Lebenszyklus, von der Erstellung bis zur unwiderruflichen Löschung](assets/automatic_grouplifecycle_v1_de.png){ class="lightbox" title="Lebenszyklus einer Gruppe" }
 
@@ -126,10 +126,11 @@ Sobald durch die eingestellten Bedingungen eine automatische Benachrichtigung au
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
-[Lebenszyklen: Übersicht >](Life_cycles_-_Administration/index.de.md)<br>
+[Automatischer Kontolebenszyklus >](Life_cycles_-_Administration/Account_Lifecycle.de.md)<br>
 [Automatischer Kurs-Lebenszyklus >](Automatic_Course_Lifecycle.de.md)
 
 **Weiterführend**<br>
+[Lebenszyklen: Übersicht >](Life_cycles_-_Administration/index.de.md)<br>
 [Wie manage ich Lebenszyklen von Gruppen, Kursen oder Benutzerkonten? >](../../manual_how-to/lifecycle/lifecycle.de.md)<br>
 [Gruppenverwaltung >](../../manual_user/area_modules/Group_Management.de.md)
 

@@ -26,7 +26,7 @@ Das Bild zeigt als Beispiel die Auswahl der Hochschule auf der Login-Seite einer
 
 ## Erster Login {: #first_login}
 
-Meldet sich eine Person zum ersten Mal über Shibboleth an, führt OpenOlat sie durch eine Registrierung und legt ihr Konto an. Bei jedem weiteren Login gleicht OpenOlat das Profil mit den freigegebenen Attributen ab. Ist das Konto inaktiv, reaktiviert OpenOlat es beim Login automatisch, siehe [Deaktivierung und Reaktivierung](Life_cycles_-_Administration/index.de.md#account_reactivation). [:octicons-tag-16:{ title="ab Release 15.2.8 (OO-5045)" }](https://track.frentix.com/issue/OO-5045)
+Meldet sich eine Person zum ersten Mal über Shibboleth an, führt OpenOlat sie durch eine Registrierung und legt ihr Konto an. Bei jedem weiteren Login gleicht OpenOlat das Profil mit den freigegebenen Attributen ab. Ist das Konto inaktiv, reaktiviert OpenOlat es beim Login automatisch, siehe [Deaktivierung und Reaktivierung](Life_cycles_-_Administration/Account_Lifecycle.de.md#account_reactivation). [:octicons-tag-16:{ title="ab Release 15.2.8 (OO-5045)" }](https://track.frentix.com/issue/OO-5045)
 
 Ob sich ein einzelnes Konto über Shibboleth anmeldet, sehen Administrator:innen im Reiter "Authentifizierungen" des Kontos:<br>
 `Benutzerverwaltung > "Konto der Person" > Reiter "Authentifizierungen"`<br>
@@ -74,7 +74,7 @@ Switch edu-ID ist ein persönliches Konto bei SWITCH, das einer Person auch nach
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
-[Lebenszyklen: Übersicht >](Life_cycles_-_Administration/index.de.md)<br>
+[Automatischer Kontolebenszyklus >](Life_cycles_-_Administration/Account_Lifecycle.de.md)<br>
 [Kontoeinstellungen verwalten >](../usermanagement/Configure_User.de.md)<br>
 [Switch edu-ID Attribute Specification >](https://help.switch.ch/aai/attributes/)<br>
 [Cloud-Login >](Login_Cloud_Login.de.md)

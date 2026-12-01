@@ -54,7 +54,7 @@ If the account carries an expiry date, the tab shows it under "Account expiratio
 
 The "Account" tab shows the state of an account and the point it has reached in the automatic user lifecycle. Here you judge whether and when OpenOlat deactivates or deletes an account automatically, and here you set it to inactive manually.
 
-Administrators, user managers, roles managers and principals reach the tab; principals do not see the "Status" field. Which fields it shows depends on the role of the edited account and on the toggles of the automatic user lifecycle, see [Life cycles: Account](../administration/Life_cycles_-_Administration/index.md#lifecycle_accounts).
+Administrators, user managers, roles managers and principals reach the tab; principals do not see the "Status" field. Which fields it shows depends on the role of the edited account and on the toggles of the automatic user lifecycle, see [Automatic User Lifecycle](../administration/Life_cycles_-_Administration/Account_Lifecycle.md).
 
 #### User type {: #account_type }
 
@@ -90,7 +90,7 @@ If an expiry date is set, this field shows the remaining time in the format "In 
 
 #### Automatic user lifecycle {: #automatic_user_lifecycle }
 
-This section shows how the system-wide automatic user lifecycle affects this account. It is omitted for guest accounts. OpenOlat deactivates an account that does not log in within the configured period. The interface calls this step "Inactivation", and the account then carries the status "Inactive", see [Deactivation and reactivation](../administration/Life_cycles_-_Administration/index.md#account_reactivation). Which entries appear depends on the state of the account:
+This section shows how the system-wide automatic user lifecycle affects this account. It is omitted for guest accounts. OpenOlat deactivates an account that does not log in within the configured period. The interface calls this step "Inactivation", and the account then carries the status "Inactive", see [Deactivation and reactivation](../administration/Life_cycles_-_Administration/Account_Lifecycle.md#account_reactivation). Which entries appear depends on the state of the account:
 
 | State | Entry | Meaning |
 |-------|-------|---------|
@@ -405,7 +405,7 @@ OpenOlat only shows the tab when the [correction workflow](../administration/e-A
 [Personal Configuration: Profile >](../../manual_user/personal_menu/Profile/index.md)<br>
 [Module Organisations >](../administration/Modules_Organisations.md)<br>
 [Personal Configuration: Settings >](../../manual_user/personal_menu/Settings.md)<br>
-[Life cycles: Overview >](../administration/Life_cycles_-_Administration/index.md)<br>
+[Automatic User Lifecycle >](../administration/Life_cycles_-_Administration/Account_Lifecycle.md)<br>
 [Assign roles >](Assign_roles.md)<br>
 [Self-registration >](../administration/Login_Self-Registration.md)<br>
 [Password and Authentication >](../administration/Login_Password_and_Authentication.md)<br>

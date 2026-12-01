@@ -208,7 +208,7 @@ In der Trefferliste grenzen Sie die Auswahl mit Filtern weiter ein. Ein Beispiel
 
 Die Trefferliste führt neben den Personendaten fünf Spalten zum Kontoablauf und zum automatischen Kontolebenszyklus. Sie stehen in dieser Reihenfolge und beantworten die Frage, wann OpenOlat ein Konto automatisch deaktiviert oder löscht.
 
-OpenOlat deaktiviert ein Konto, das sich in der eingestellten Frist nicht anmeldet. Die Oberfläche nennt diesen Schritt "Inaktivierung", das Konto trägt danach den Status "Inaktiv", siehe [Deaktivierung und Reaktivierung](../administration/Life_cycles_-_Administration/index.de.md#account_reactivation).
+OpenOlat deaktiviert ein Konto, das sich in der eingestellten Frist nicht anmeldet. Die Oberfläche nennt diesen Schritt "Inaktivierung", das Konto trägt danach den Status "Inaktiv", siehe [Deaktivierung und Reaktivierung](../administration/Life_cycles_-_Administration/Account_Lifecycle.de.md#account_reactivation).
 
 | Spalte | Bedeutung |
 |--------|-----------|
@@ -219,7 +219,7 @@ OpenOlat deaktiviert ein Konto, das sich in der eingestellten Frist nicht anmeld
 | Tage bis Löschung | Verbleibende Tage bis zur automatischen Löschung. Steht nur zur Auswahl, wenn der Schalter "Inaktive Konten löschen" eingeschaltet ist. |
 
 Die beiden Schalter setzen Sie in der System-Administration unter:<br>
-`Administration > Lebenszyklen > Konto`, siehe [Lebenszyklen: Konto](../administration/Life_cycles_-_Administration/index.de.md#lifecycle_accounts)
+`Administration > Lebenszyklen > Konto`, siehe [Automatischer Kontolebenszyklus](../administration/Life_cycles_-_Administration/Account_Lifecycle.de.md)
 
 Alle fünf Spalten sind standardmässig ausgeblendet. Blenden Sie sie über das Zahnrad-Symbol rechts über der Tabelle ein.
 
@@ -236,7 +236,7 @@ Dieselben Fristen führt der Reiter "Konto" einer einzelnen Person, siehe [Konto
 [Gruppenadministration >](../../manual_user/groups/Group_Administration/index.de.md)<br>
 [Module: Übersicht >](../administration/Modules/index.de.md)<br>
 [Allgemeines zur Suche >](../../manual_user/basic_concepts/Search_General/index.de.md)<br>
-[Lebenszyklen: Übersicht >](../administration/Life_cycles_-_Administration/index.de.md)<br>
+[Automatischer Kontolebenszyklus >](../administration/Life_cycles_-_Administration/Account_Lifecycle.de.md)<br>
 [Kontoeinstellungen verwalten >](Configure_User.de.md)
 
 **Weiterführend**<br>

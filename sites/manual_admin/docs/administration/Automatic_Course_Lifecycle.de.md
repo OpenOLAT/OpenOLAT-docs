@@ -104,6 +104,7 @@ Wer einen Kurs zurückholen möchte, den der Lauf in den Papierkorb verschoben h
 **Weiterführend**<br>
 [Lebenszyklen: Übersicht >](Life_cycles_-_Administration/index.de.md)<br>
 [Automatischer Gruppen-Lebenszyklus >](Automatic_Group_Lifecycle.de.md)<br>
+[Automatischer Kontolebenszyklus >](Life_cycles_-_Administration/Account_Lifecycle.de.md)<br>
 [Autorenbereich - Übersicht >](../../manual_user/area_modules/Authoring/index.de.md)
 
 [Zum Seitenanfang ^](#course_lifecycle)

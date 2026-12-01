@@ -27,7 +27,7 @@ Der automatische Kontolebenszyklus ist das Instrument für die fristgerechte Lö
 
 Die Deaktivierung sperrt nur die Anmeldung. Das Konto bleibt mit allen Daten erhalten und lässt sich reaktivieren. Erst die Löschung anonymisiert das Konto und entfernt Daten. Ob OpenOlat auch die Löschung automatisch ausführt oder ob Administrator:innen sie manuell auslösen, legt der Schalter "Inaktive Konten löschen" fest. Wie die manuelle Löschung geht, beschreibt die Seite [Benutzer:in löschen](Delete_User.de.md#delete_user_var2).
 
-[Details zum automatischen Kontolebenszyklus >](../administration/Life_cycles_-_Administration/index.de.md#lifecycle_accounts)
+[Details zum automatischen Kontolebenszyklus >](../administration/Life_cycles_-_Administration/Account_Lifecycle.de.md)
 
 [Zum Seitenanfang ^](#data_protection)
 
@@ -138,7 +138,7 @@ E-Mail-Adressen anderer Benutzer:innen sind in OpenOlat nur für administrative 
 [Benutzerverwaltung >](index.de.md)<br>
 [Benutzer:in löschen >](Delete_User.de.md)<br>
 [REST API >](../administration/REST_API.de.md)<br>
-[Lebenszyklen: Übersicht >](../administration/Life_cycles_-_Administration/index.de.md)<br>
+[Automatischer Kontolebenszyklus >](../administration/Life_cycles_-_Administration/Account_Lifecycle.de.md)<br>
 [Persönliche Konfiguration: Einstellungen >](../../manual_user/personal_menu/Settings.de.md)<br>
 [Nutzungsbedingungen >](../../manual_user/basic_concepts/Terms_Of_Use.de.md)<br>
 [Media Center: Konzept >](../../manual_user/basic_concepts/Media_Center_Concept/index.de.md)

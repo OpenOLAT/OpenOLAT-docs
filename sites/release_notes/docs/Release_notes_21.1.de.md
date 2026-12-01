@@ -189,7 +189,7 @@ Beim Export aller Testresultate trugen die PDF-Dateien bisher nur eine Nummer al
 * **Coaching:**
     * Linienvorgesetzte, Ausbildungsverantwortliche und Beziehungsrollen sehen die Kreditpunkte betreuter Personen in einem eigenen Tab, nur lesend.
     * Die Kursliste bietet den Filter «Durchführungsformat» und die gleichnamige Spalte zum Einblenden (:octicons-tag-24: Release 21.1.1)
-* **[Kontoablauf und Kontolebenszyklus](https://docs.openolat.org/de/manual_admin/administration/Life_cycles_-_Administration/#lifecycle_accounts_variants){:target="_blank"}:** Administration und Benutzerverwaltung trennen beide Abläufe klar. Die neue Spalte «Tage bis Ablauf» zeigt, wann ein Konto abläuft.
+* **[Kontoablauf und Kontolebenszyklus](https://docs.openolat.org/de/manual_admin/administration/Life_cycles_-_Administration/Account_Lifecycle/#lifecycle_accounts_variants){:target="_blank"}:** Administration und Benutzerverwaltung trennen beide Abläufe klar. Die neue Spalte «Tage bis Ablauf» zeigt, wann ein Konto abläuft.
 * **[Zertifikate](https://docs.openolat.org/de/manual_user/area_modules/Course_Planner_Certification_Programs/#certificate_status){:target="_blank"}:** OpenOlat erstellt Zertifikate zuverlässig im Hintergrund, auch nach einem Neustart, und wiederholt fehlgeschlagene Versuche automatisch. Bis dahin zeigt das Zertifikat den Status «Hängig».
 * **Sprachen:** Polnisch und Spanisch sind vollständig übersetzt, alle weiteren ausgelieferten Sprachen auf dem Stand von 21.1.
 * **Sprachanpassungswerkzeug:** Die Sprache lässt sich direkt beim Bearbeiten eines Textes wechseln, ohne zum Start zurückzukehren.
@@ -239,7 +239,7 @@ Beim Export aller Testresultate trugen die PDF-Dateien bisher nur eine Nummer al
     * [x] Vorgabe für Personen je KI-Funktion festlegen: `Externe Werkzeuge > KI-Modul > KI-Funktionen`. In der fxCloud konfiguriert frentix das KI-Modul, frentix-Kund:innen wenden sich an den frentix Support.
     * [x] [Terminaufzeichnung für Microsoft Teams einschalten und Standardwerte setzen](https://docs.openolat.org/de/manual_admin/administration/Teams_module/#meeting_recording){:target="_blank"}: `Externe Werkzeuge > Microsoft Teams`
     * [x] [Online-Termine ohne Datum (permanente Reservierungen) bei Bedarf ausschalten](https://docs.openolat.org/de/manual_admin/administration/Teams_module/#permanent_meetings){:target="_blank"}: `Externe Werkzeuge > Microsoft Teams`
-    * [x] [Einstellungen zu Kontoablauf und automatischem Kontolebenszyklus prüfen](https://docs.openolat.org/de/manual_admin/administration/Life_cycles_-_Administration/#lifecycle_accounts_variants){:target="_blank"}: `Lebenszyklen > Konto`
+    * [x] [Einstellungen zu Kontoablauf und automatischem Kontolebenszyklus prüfen](https://docs.openolat.org/de/manual_admin/administration/Life_cycles_-_Administration/Account_Lifecycle/#lifecycle_accounts_variants){:target="_blank"}: `Lebenszyklen > Konto`
     * [x] [Erstellung der Zertifikate im Hintergrund bei Bedarf anpassen](https://docs.openolat.org/de/manual_admin/administration/e-Assessment_Certificates/#tab_config){:target="_blank"}: `olat.properties` (`certificate.generation.*`)
     * [x] Standardwert für «Sitzung wiederherstellen» bei Bedarf anpassen, bisher «Ja, bei Bedarf»: `olat.properties` (`history.resume.enabled.default=ondemand`) (:octicons-tag-24: Release 21.1.1)
     * [x] Anzeigename der Antwortadresse bei Bedarf festlegen: `olat.properties` (`adminemailname`) (:octicons-tag-24: Release 21.1.1)

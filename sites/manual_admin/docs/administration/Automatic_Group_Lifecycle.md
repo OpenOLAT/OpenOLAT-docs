@@ -1,6 +1,6 @@
 # Automatic Group Life Cycle {: #group_lifecycle}
 
-The group life cycle cleans up groups that nobody visits any more: after periods that system administrators define, it inactivates them and then deletes them, automatically or manually. A group passes through five stations: creation, "Active" status, inactivation, deletion and permanent deletion. The last three are the steps of the group life cycle. Accounts and courses each have their own life cycle with a different trigger: the [automatic user lifecycle](Life_cycles_-_Administration/index.md#lifecycle_accounts) and the [course life cycle](Automatic_Course_Lifecycle.md).
+The group life cycle cleans up groups that nobody visits any more: after periods that system administrators define, it inactivates them and then deletes them, automatically or manually. A group passes through five stations: creation, "Active" status, inactivation, deletion and permanent deletion. The last three are the steps of the group life cycle. Accounts and courses each have their own life cycle with a different trigger: the [automatic user lifecycle](Life_cycles_-_Administration/Account_Lifecycle.md) and the [course life cycle](Automatic_Course_Lifecycle.md).
 
 ![Five stations of the group life cycle, from creation to permanent deletion](assets/automatic_grouplifecycle_v1_en.png){ class="lightbox" title="Life cycle of a group" }
 
@@ -126,10 +126,11 @@ As soon as an automatic notification is triggered by the set conditions, OpenOla
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Life cycles: Overview >](Life_cycles_-_Administration/index.md)<br>
+[Automatic User Lifecycle >](Life_cycles_-_Administration/Account_Lifecycle.md)<br>
 [Automatic Course Life Cycle >](Automatic_Course_Lifecycle.md)
 
 **Further reading**<br>
+[Life cycles: Overview >](Life_cycles_-_Administration/index.md)<br>
 [How do I manage life cycles of groups, courses or user accounts? >](../../manual_how-to/lifecycle/lifecycle.md)<br>
 [Group management >](../../manual_user/area_modules/Group_Management.md)
 

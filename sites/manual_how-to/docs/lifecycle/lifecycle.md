@@ -158,7 +158,7 @@ How far a single account has progressed through these steps is shown in the "Acc
 
     The email notifications for all three steps as well as the periods and the automation of deactivation and deletion are configured in the system administration under:<br>
     `Administration > Life cycles > User`<br>
-    [Details about the automatic user lifecycle](../../manual_admin/administration/Life_cycles_-_Administration/index.md#lifecycle_accounts)
+    [Details about the automatic user lifecycle](../../manual_admin/administration/Life_cycles_-_Administration/Account_Lifecycle.md)
 
 [To the top of the page ^](#lifecycles)
 
@@ -240,7 +240,7 @@ For accounts, the first step is called deactivation. In addition, accounts have 
 [Delete (a course or learning resource) >](../../manual_user/learningresources/Course_Delete.md)<br>
 [Automatic Course Life Cycle >](../../manual_admin/administration/Automatic_Course_Lifecycle.md)<br>
 [Manage user settings >](../../manual_admin/usermanagement/Configure_User.md)<br>
-[Life cycles: Overview >](../../manual_admin/administration/Life_cycles_-_Administration/index.md)<br>
+[Automatic User Lifecycle >](../../manual_admin/administration/Life_cycles_-_Administration/Account_Lifecycle.md)<br>
 [Course Planner: Implementations >](../../manual_user/area_modules/Course_Planner_Implementations.md)
 
 **Further reading**<br>

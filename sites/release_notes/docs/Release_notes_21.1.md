@@ -189,7 +189,7 @@ Until now, when all test results were exported, the PDF files only had a number 
 * **Coaching:**
     * Line managers, education managers and relation roles see the credit points of the persons they coach in a separate tab, read-only.
     * The course list offers the «Implementation format» filter and an optional column of the same name (:octicons-tag-24: Release 21.1.1)
-* **[Account expiration and user lifecycle](https://docs.openolat.org/en/manual_admin/administration/Life_cycles_-_Administration/#lifecycle_accounts_variants){:target="_blank"}:** Administration and user management clearly separate the two processes. The new column «Days until expiry» shows when an account expires.
+* **[Account expiration and user lifecycle](https://docs.openolat.org/en/manual_admin/administration/Life_cycles_-_Administration/Account_Lifecycle/#lifecycle_accounts_variants){:target="_blank"}:** Administration and user management clearly separate the two processes. The new column «Days until expiry» shows when an account expires.
 * **[Certificates](https://docs.openolat.org/en/manual_user/area_modules/Course_Planner_Certification_Programs/#certificate_status){:target="_blank"}:** OpenOlat creates certificates reliably in the background, even after a restart, and automatically repeats failed attempts. Until then, the certificate shows the status «Pending».
 * **Languages:** Polish and Spanish are fully translated, all other shipped languages are at the level of 21.1.
 * **Language adaptation tool:** The language can be switched directly while editing a text, without returning to the start.
@@ -239,7 +239,7 @@ Until now, when all test results were exported, the PDF files only had a number 
     * [x] Define the Default for users per AI feature: `External tools > AI module > AI features`. In the fxCloud, frentix configures the AI module; frentix customers contact frentix support.
     * [x] [Switch on meeting recording for Microsoft Teams and set default values](https://docs.openolat.org/en/manual_admin/administration/Teams_module/#meeting_recording){:target="_blank"}: `External tools > Microsoft Teams`
     * [x] [Switch off online meetings without date (permanent reservations) if needed](https://docs.openolat.org/en/manual_admin/administration/Teams_module/#permanent_meetings){:target="_blank"}: `External tools > Microsoft Teams`
-    * [x] [Check the settings for account expiration and automatic user lifecycle](https://docs.openolat.org/en/manual_admin/administration/Life_cycles_-_Administration/#lifecycle_accounts_variants){:target="_blank"}: `Life cycles > Account`
+    * [x] [Check the settings for account expiration and automatic user lifecycle](https://docs.openolat.org/en/manual_admin/administration/Life_cycles_-_Administration/Account_Lifecycle/#lifecycle_accounts_variants){:target="_blank"}: `Life cycles > User`
     * [x] [Adjust the creation of certificates in the background if needed](https://docs.openolat.org/en/manual_admin/administration/e-Assessment_Certificates/#tab_config){:target="_blank"}: `olat.properties` (`certificate.generation.*`)
     * [x] Adjust the default value for «Resume last session» if needed, previously «Yes, on request»: `olat.properties` (`history.resume.enabled.default=ondemand`) (:octicons-tag-24: Release 21.1.1)
     * [x] Define the display name of the reply-to address if needed: `olat.properties` (`adminemailname`) (:octicons-tag-24: Release 21.1.1)
