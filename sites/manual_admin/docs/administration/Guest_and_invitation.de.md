@@ -12,7 +12,7 @@ Hier legen Sie fest, ob und für welche Bereiche OpenOlat diese Zugänge erlaubt
 
 Im Tab "Anonyme:r Benutzer:in (Gast)" entscheiden Sie, auf welchen Wegen Gäste OpenOlat ohne Konto betreten und ob sie suchen dürfen. Gäste kommen auf zwei Wegen herein: über den Button "Gastzugang" auf der Login-Seite und über den Link "Externer Link - Gast" eines Kurses. Jeder Weg hat sein eigenes Häkchen. Welche Kurse Gäste öffnen, legt jeder Kurs mit seinem Angebot fest, siehe [Gastzugang](../../manual_user/basic_concepts/guest_access.de.md).
 
-![Gastlogin und Links für Gast eingeschaltet, Volltextsuche für Gast ausgeschaltet](assets/login_anonymous_external_user_tab1_v1_de.png){ class="shadow lightbox" title="Tab Anonyme:r Benutzer:in (Gast) im Menü Login" }
+![Tab Anonyme:r Benutzer:in (Gast): drei Häkchen entscheiden, ob Gäste sich auf der Login-Seite anmelden, Kurslinks öffnen und die Volltextsuche nutzen](assets/login_anonymous_external_user_tab1_v2_de.png){ class="shadow lightbox" title="Tab Anonyme:r Benutzer:in (Gast) im Menü Login · 2026.12.01" }
 
 #### Gastlogin auf Login Seite {: #guest_login}
 
@@ -39,7 +39,7 @@ Mit diesem Häkchen durchsuchen Gäste systemweit die Kurse, die für sie freige
 
 Im Tab "Externe Benutzer:innen" schalten Sie die Einladung für jeden Bereich einzeln ein: Kurs, Gruppen, Portfolio und Projekt. Für Kurse und Gruppen legen Sie zusätzlich fest, wer einlädt. Den Tab öffnet auch der Link "Login > Anonyme und externe Benutzer:innen" im [Modul Kurs](Modules_Course.de.md#course_related_configuration) unter `Administration > Module > Kurs`.
 
-![Einladung je Bereich einzeln aktivierbar, bei Kurs und Gruppen zusätzlich Rolle und Aktivierungsart](assets/login_anonymous_external_user_tab2_v1_de.png){ class="shadow lightbox" title="Tab Externe Benutzer:innen im Menü Login" }
+![Tab Externe Benutzer:innen: Einladungen sind für Kurs, Gruppen, Portfolio und Projekt einzeln erlaubt, bei Kursen und Gruppen zusätzlich, wer einlädt und wo](assets/login_anonymous_external_user_tab2_v2_de.png){ class="shadow lightbox" title="Tab Externe Benutzer:innen im Menü Login · 2026.12.01" }
 
 !!! tip "Tipp"
 
