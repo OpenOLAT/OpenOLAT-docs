@@ -29,7 +29,7 @@ In the tab "Participants" you see at a glance which step each person is in and w
 
 Besides "Participants", the course element always shows the tab "Overview", and for the course element "Task" also the tab "Workflow". Depending on the configuration, further tabs are added:
 
-* **Edit tasks and sample solutions**: if the task assignment or the sample solution is switched on in the [tab "Workflow"](Task_Setup.md#workflow) of the course editor. Course owners then always see the tab, coaches only with the option "Coaches can add and edit documents" under ["Documents configuration"](Task_Setup.md#workflow_documents_configuration).
+* **Manage**: if the task assignment or the sample solution is switched on in the [tab "Workflow"](Task_Setup.md#workflow) of the course editor. Course owners then always see the tab, coaches only with the option "Coaches can add and edit documents" under ["Documents configuration"](Task_Setup.md#workflow_documents_configuration).
 * **Reminders**, in the learning path course "Reminders & to-dos": for course owners. Here they set up reminders for this course element.
 * **Badges**: if badges are awarded in the course.
 
