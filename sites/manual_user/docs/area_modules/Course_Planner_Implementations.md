@@ -118,7 +118,7 @@ If a maximum or minimum number of participants is defined, an additional note te
 
 * If a maximum is set: "\<number\> seats left"
 * If a minimum is set: "\<number\> to minimum"
-* For fully booked or overbooked implementations, the corresponding message appears.
+* For fully booked or overbooked implementations, "Fully booked" or "Overbooked" appears instead.
 
 ![Seats left and the distance to the minimum number below the participant count, plus the course staff with their role](assets/course_planner_implementations_widget_members2_v2_en.png){ class="shadow lightbox" title="Members widget in the Overview tab · 2026.10.02" }
 
@@ -691,11 +691,11 @@ If you have already opened an implementation, you will also find the option to d
 [Course Planner: Products >](Course_Planner_Products.md)<br>
 [Course Planner: Events >](Course_Planner_Events.md)<br>
 [Course Settings - Tab Execution >](../learningresources/Course_Settings_Execution.md)<br>
+[Offer concepts >](../basic_concepts/Offer_Concepts.md)<br>
 [Module Organisations (Administration manual) >](../../manual_admin/administration/Modules_Organisations.md)<br>
 [Module Groups (Administration manual) >](../../manual_admin/administration/Modules_Groups.md)<br>
 [Catalog 2.0 - Offers >](../../manual_user/area_modules/catalog2.0_angebote.md)<br>
 [Coaching - People >](Coaching_People.md)<br>
-[Offer concepts >](../basic_concepts/Offer_Concepts.md)<br>
 [Navigation >](../basic_concepts/Navigation.md)<br>
 [Catalog 2.0 - Sorting/order >](catalog2.0_sort_offers.md)<br>
 [Forms - Overview >](../learningresources/Form/index.md)<br>

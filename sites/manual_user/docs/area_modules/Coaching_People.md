@@ -33,11 +33,11 @@ Only administrators, learning resource managers and principals see the "Search f
 
 ## WHOM does the list show? [:octicons-tag-16:{ title="from Release 20.0.0 (OO-8374)" }](https://track.frentix.com/issue/OO-8374){:target="_blank"} {: #people_who}
 
-The menu item "People" in the Coaching Tool shows the list of **all participants you coach**.
+The menu item "People" in the Coaching Tool shows the list of all participants you coach.
 
-  * The participants from **all** coached courses are displayed. (In contrast to the [assessment tool](../learningresources/Assessment_tool_overview/index.md) of the course. There, only participants of the current course are displayed.)
+  * The list shows the participants from all coached courses. The [assessment tool](../learningresources/Assessment_tool_overview/index.md) of a course, in contrast, only shows the participants of this course.
   * Coaches only see the participants they coach.
-  * The participants you coach are **grouped and assigned to the roles** you have as coach in relation to them.<br>
+  * The participants you coach are grouped by the roles you have in relation to the person.<br>
   Depending on your roles, you call up presorted lists with the scope buttons:
     * as coach
     * as course owner
@@ -168,7 +168,12 @@ The prerequisites are the activated [credit points module](../../manual_admin/ad
 
 #### Bookings {: #tab_bookings}
 
-Under the switch "Booking orders" you see when and via which offer the person booked a course or an implementation and how far each booking has got, also for canceled bookings. The list shows per booking the "Order date", the "Offer", the "Content" and the "Status". What the statuses mean is described in [Offer types: Status of booking orders](../learningresources/Offer_Types.md#order_status). The prerequisites are the activated [Module Catalog](../../manual_admin/administration/Modules_Catalog_2.0.md) and the right "View bookings". If you additionally hold the right "Pending course booking orders" and the Course Planner module and the offer type "Invoice" are switched on, the switch "Pending memberships" appears next to "Booking orders", see [Confirm pending memberships](#linemanager_educationmanager_confirm_membership).
+Here you see when and via which offer the person booked a course or an implementation and how far each booking has got, also for canceled bookings. The list of booking orders shows per booking the "Booking number", the "Status", the "Offer type", the "Offer", the "Content", the "Order date" and the "Price". What the statuses mean is described in [Offer types: Status of booking orders](../learningresources/Offer_Types.md#order_status). The list is read-only. The prerequisites are the activated [Module Catalog](../../manual_admin/administration/Modules_Catalog_2.0.md) and the right "View bookings", which system administrators grant your role (see [Requirements](#linemanager_educationmanager_conditions)).
+
+Depending on the configuration, switches appear above the list. The first one, "Booking orders", shows the list of booking orders; in addition:
+
+* "Pending memberships" shows the memberships of the person that are waiting for a confirmation, see [Confirm pending memberships](#linemanager_educationmanager_confirm_membership). The switch appears if you additionally hold the right "Pending course booking orders" and the Course Planner module and the offer type "Invoice" are switched on.
+* "Pre-orders" shows the pre-orders of the person: bookings entered before the person had an account, which OpenOlat carries out as soon as they log in via Shibboleth or the self-registration. The switch appears if system administrators have switched on the offer type "Automatic booking" in the [Core functions under Access control](../../manual_admin/administration/Core_functions/index.md#access_control).
 
 #### Groups {: #tab_groups}
 
@@ -214,10 +219,10 @@ Line managers and education managers find an additional button under People in t
 
 In the people list under the scope "Line manager" or "Education manager", all users of the organisation are displayed, regardless of their role.
 
-If a person has additional roles (more than the author role), an info message with an icon appears in the detail view: **"Due to additional organisational roles, administration is restricted for this person."** In this case:
+If a person has additional roles (more than the author role), an info message with an icon appears in the detail view: "Due to additional organisational roles, administration is restricted for this person." In this case:
 
-* The **Profile** and **Account** tabs are read-only.
-* The **Reset password** action is not available.
+* The tabs "Profile" and "Account" are read-only.
+* The action "Reset password" is not available.
 
 [To the top of the page ^](#people)
 
@@ -243,7 +248,7 @@ What each right does is described in [Module Organisations: The rights in detail
 
 ### Create account for employees [:octicons-tag-16:{ title="from Release 20.0.1 (OO-8491)" }](https://track.frentix.com/issue/OO-8491){:target="_blank"} {: #linemanager_educationmanager_create_account}
 
-As a line manager or education manager, you will find the **"Create account" button** at the top right of the Coaching Tool. It opens a form for entering the necessary details to add people not yet registered to OpenOlat.
+As a line manager or education manager, you will find the button "Create account" at the top right of the Coaching Tool. It opens a form for entering the necessary details to add people not yet registered to OpenOlat.
 
 Whether this button is available is defined in the system administration:<br>
 `Administration > Modules > Organisations > Tab Organisations structures > "Organisation unit (top level)" > Tab Line managers or Education managers > Option "Create accounts"`
@@ -256,7 +261,7 @@ An account created by line managers or education managers automatically contains
 
 ### Book participants on behalf of someone {: #linemanager_educationmanager_book_participants}
 
-If you, as a line manager or education manager, want to book a person already registered in OpenOlat into an implementation, select the person in the Coaching Tool and click the **"Book on behalf of" button**. There you select the implementation in which the person should participate. Only implementations are available for selection, no courses or other learning resources. Offers with PayPal or PayPal Checkout do not appear there.
+If you, as a line manager or education manager, want to book a person already registered in OpenOlat into an implementation, select the person in the Coaching Tool and click the button "Book on behalf of". There you select the implementation in which the person should participate. Only implementations are available for selection, no courses or other learning resources. Offers with PayPal or PayPal Checkout do not appear there.
 
 Whether this button is available is defined in the system administration:<br>
 `Administration > Modules > Organisations > Tab Organisations structures > "Organisation unit (top level)" > Tab Line managers or Education managers > Option "Create booking on behalf of"`
@@ -279,7 +284,7 @@ Your employees are required to take safety or compliance courses. As you are res
 
 ### Confirm pending memberships [:octicons-tag-16:{ title="from Release 20.1.5 (OO-8892)" }](https://track.frentix.com/issue/OO-8892){:target="_blank"} {: #linemanager_educationmanager_confirm_membership}
 
-Line managers and education managers often decide whether learners can participate in a training measure. In OpenOlat, they can be given the option to accept or decline pending memberships.
+Line managers and education managers often decide whether learners can participate in a training measure. With the necessary rights (see [Requirements](#linemanager_educationmanager_conditions)), they accept or decline pending memberships in Coaching.
 
 To do this, select the relevant person in the Coaching Tool. If the person has a pending membership, their detail view shows a notice with the link "Go to confirmation". It opens the list "Pending memberships" in the tab "Bookings". A click on the plus symbol at the beginning of a row expands the details of the membership.
 

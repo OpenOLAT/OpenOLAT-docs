@@ -125,7 +125,7 @@ Ist eine maximale bzw. minimale Teilnehmerzahl definiert, ergänzt ein zusätzli
 
 * Bei gesetztem Maximum: "\<Anzahl\> verbleibende Plätze"
 * Bei gesetztem Minimum: "\<Anzahl\> bis Mindestanzahl"
-* Bei ausgebuchten oder überbuchten Durchführungen erscheint die entsprechende Meldung.
+* Bei ausgebuchten oder überbuchten Durchführungen erscheint stattdessen "Ausgebucht" bzw. "Überbucht".
 
 ![Verbleibende Plätze und Abstand zur Mindestanzahl unter der Teilnehmerzahl, dazu die Kursverantwortlichen mit ihrer Rolle](assets/course_planner_implementations_widget_members2_v2_de.png){ class="shadow lightbox" title="Mitglieder-Widget im Tab Übersicht · 2026.10.02" }
 
@@ -708,11 +708,11 @@ Haben Sie eine Durchführung bereits angezeigt, finden Sie die Option zum Lösch
 [Course Planner: Produkte >](Course_Planner_Products.de.md)<br>
 [Course Planner: Termine >](Course_Planner_Events.de.md)<br>
 [Kurseinstellungen - Tab Durchführung >](../learningresources/Course_Settings_Execution.de.md)<br>
+[Angebotskonzepte >](../basic_concepts/Offer_Concepts.de.md)<br>
 [Modul Organisationen (Administrationshandbuch) >](../../manual_admin/administration/Modules_Organisations.de.md)<br>
 [Modul Gruppen (Administrationshandbuch) >](../../manual_admin/administration/Modules_Groups.de.md)<br>
 [Katalog 2.0 - Angebote >](../../manual_user/area_modules/catalog2.0_angebote.de.md)<br>
 [Coaching - Personen >](Coaching_People.de.md)<br>
-[Angebotskonzepte >](../basic_concepts/Offer_Concepts.de.md)<br>
 [Navigation >](../basic_concepts/Navigation.de.md)<br>
 [Katalog 2.0 - Sortierung/Reihenfolge >](catalog2.0_sort_offers.de.md)<br>
 [Formulare - Übersicht >](../learningresources/Form/index.de.md)<br>

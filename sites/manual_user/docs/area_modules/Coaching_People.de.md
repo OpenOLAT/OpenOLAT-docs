@@ -33,11 +33,11 @@ Den Link "Suchformular" unter dem Suchfeld sehen nur Administrator:innen, Lernre
 
 ## WEN zeigt die Liste? [:octicons-tag-16:{ title="ab Release 20.0.0 (OO-8374)" }](https://track.frentix.com/issue/OO-8374){:target="_blank"} {: #people_who}
 
-Der Menüpunkt "Personen" im Coaching Tool zeigt die Liste **aller von Ihnen betreuten** Teilnehmenden.
+Der Menüpunkt "Personen" im Coaching Tool zeigt die Liste aller Teilnehmenden, die Sie betreuen.
 
-  * Es werden die Teilnehmenden aus **allen** betreuten Kursen angezeigt. (Im Unterschied zum [Bewertungswerkzeug](../learningresources/Assessment_tool_overview/index.de.md) des Kurses. Dort werden nur Teilnehmende des aktuellen Kurses angezeigt.)
+  * Die Liste zeigt die Teilnehmenden aus allen betreuten Kursen. Das [Bewertungswerkzeug](../learningresources/Assessment_tool_overview/index.de.md) eines Kurses zeigt dagegen nur die Teilnehmenden dieses Kurses.
   * Betreuer:innen sehen nur die von ihnen betreuten Teilnehmenden.
-  * Die betreuten Teilnehmenden sind **gruppiert und den Rollen zugeordnet**, die Sie als Betreuende:r gegenüber dieser Person haben.<br>
+  * Die betreuten Teilnehmenden sind nach den Rollen gruppiert, die Sie gegenüber der Person haben.<br>
   Je nach Ihren Rollen rufen Sie über die Fokus-Buttons vorsortierte Listen ab:
     * als Betreuer:in
     * als Kursbesitzer:in
@@ -168,7 +168,12 @@ Voraussetzung sind das eingeschaltete [Modul Kreditpunkte](../../manual_admin/ad
 
 #### Buchungen {: #tab_bookings}
 
-Unter dem Umschalter "Buchungsaufträge" sehen Sie, wann und über welches Angebot die Person einen Kurs oder eine Durchführung gebucht hat und wie weit jede Buchung ist, auch bei stornierten Buchungen. Die Liste nennt je Buchung das "Auftragsdatum", das "Angebot", den "Inhalt" und den "Status". Was die Status bedeuten, beschreibt [Angebotsarten: Status der Buchungsaufträge](../learningresources/Offer_Types.de.md#order_status). Voraussetzung sind das eingeschaltete [Modul Katalog](../../manual_admin/administration/Modules_Catalog_2.0.de.md) und das Recht "Buchungen anzeigen". Tragen Sie zusätzlich das Recht "Ausstehende Kursbuchungen" und sind das Modul Course Planner und die Angebotsart "Rechnung" eingeschaltet, steht neben "Buchungsaufträge" der Umschalter "Ausstehende Mitgliedschaften", siehe [Ausstehende Mitgliedschaften genehmigen](#linemanager_educationmanager_confirm_membership).
+Hier sehen Sie, wann und über welches Angebot die Person einen Kurs oder eine Durchführung gebucht hat und wie weit jede Buchung ist, auch bei stornierten Buchungen. Die Liste der Buchungsaufträge nennt je Buchung die "Buchungsnummer", den "Status", den "Angebotstyp", das "Angebot", den "Inhalt", das "Auftragsdatum" und den "Preis". Was die Status bedeuten, beschreibt [Angebotsarten: Status der Buchungsaufträge](../learningresources/Offer_Types.de.md#order_status). Die Liste ist nur zum Lesen. Voraussetzung sind das eingeschaltete [Modul Katalog](../../manual_admin/administration/Modules_Catalog_2.0.de.md) und das Recht "Buchungen anzeigen", das Systemadministrator:innen Ihrer Rolle erteilen (siehe [Voraussetzungen](#linemanager_educationmanager_conditions)).
+
+Je nach Konfiguration stehen über der Liste Umschalter. Der erste, "Buchungsaufträge", zeigt die Liste der Buchungsaufträge; dazu kommen:
+
+* "Ausstehende Mitgliedschaften" zeigt die Mitgliedschaften der Person, die auf eine Bestätigung warten, siehe [Ausstehende Mitgliedschaften genehmigen](#linemanager_educationmanager_confirm_membership). Der Umschalter erscheint, wenn Sie zusätzlich das Recht "Ausstehende Kursbuchungen" tragen und das Modul Course Planner und die Angebotsart "Rechnung" eingeschaltet sind.
+* "Vorbestellungen" zeigt die Vorbestellungen der Person: Buchungen, die eingetragen wurden, bevor die Person ein Konto hatte, und die OpenOlat ausführt, sobald sie sich über Shibboleth oder die Selbstregistrierung anmeldet. Der Umschalter erscheint, wenn Systemadministrator:innen in der [Core-Konfiguration unter Zugangskontrolle](../../manual_admin/administration/Core_functions/index.de.md#access_control) die Angebotsart "Automatische Buchungen" eingeschaltet haben.
 
 #### Gruppen {: #tab_groups}
 
@@ -214,10 +219,10 @@ Linienvorgesetzte und Ausbildungsverantwortliche finden im Coaching Tool unter P
 
 In der Personenliste unter dem Fokus "Linienvorgesetzte:r" bzw. "Ausbildungsverantwortliche:r" werden alle Benutzer:innen der Organisation angezeigt, unabhängig von deren Rolle.
 
-Hat eine Person zusätzliche Rollen (mehr als die Rolle Autor:in), erscheint in der Detailansicht ein Hinweis mit Icon: **"Aufgrund zusätzlicher organisatorischer Rollen ist die Verwaltung für diese Person eingeschränkt."** In diesem Fall gilt:
+Hat eine Person zusätzliche Rollen (mehr als die Rolle Autor:in), erscheint in der Detailansicht ein Hinweis mit Icon: "Aufgrund zusätzlicher organisatorischer Rollen ist die Verwaltung für diese Person eingeschränkt." In diesem Fall gilt:
 
-* Die Tabs **Profil** und **Konto** sind nur lesend zugänglich.
-* Die Aktion **Passwort zurücksetzen** steht nicht zur Verfügung.
+* Die Tabs "Profil" und "Konto" sind nur lesend zugänglich.
+* Die Aktion "Passwort zurücksetzen" steht nicht zur Verfügung.
 
 [Zum Seitenanfang ^](#people)
 
@@ -243,7 +248,7 @@ Was jedes Recht bewirkt, beschreibt [Modul Organisationen: Die Rechte im Einzeln
 
 ### Konto für Mitarbeiter:innen anlegen [:octicons-tag-16:{ title="ab Release 20.0.1 (OO-8491)" }](https://track.frentix.com/issue/OO-8491){:target="_blank"} {: #linemanager_educationmanager_create_account}
 
-Im Coaching Tool finden Sie als Linienvorgesetzte:r bzw. Ausbildungsverantwortliche:r rechts oben den **Button "Konto erstellen"**. Sie öffnen damit ein Formular zum Erfassen der notwendigen Angaben, um noch nicht registrierte Personen in OpenOlat aufzunehmen.
+Im Coaching Tool finden Sie als Linienvorgesetzte:r bzw. Ausbildungsverantwortliche:r rechts oben den Button "Konto erstellen". Sie öffnen damit ein Formular zum Erfassen der notwendigen Angaben, um noch nicht registrierte Personen in OpenOlat aufzunehmen.
 
 Ob dieser Button zur Verfügung steht, wird in der System-Administration festgelegt:<br>
 `Administration > Module > Organisationen > Tab Organisationsstruktur > "Organisationseinheit (oberste Ebene)" > Tab Linienvorgesetzte:r bzw. Ausbildungsverantwortliche > Option "Konten erstellen"`
@@ -256,7 +261,7 @@ Ein durch Linienvorgesetzte oder Ausbildungsverantwortliche angelegtes Konto ent
 
 ### Teilnehmer:innen im Auftrag einbuchen {: #linemanager_educationmanager_book_participants}
 
-Möchten Sie als Linienvorgesetzte:r bzw. Ausbildungsverantwortliche:r eine bereits in OpenOlat registrierte Person in eine Durchführung einbuchen, wählen Sie die Person im Coaching Tool und klicken auf den **Button "Buchen im Namen von"**. Dort wählen Sie die Durchführung, an der die Person teilnehmen soll. Zur Wahl stehen nur Durchführungen, keine Kurse oder anderen Lernressourcen. Angebote mit PayPal oder PayPal Checkout erscheinen dort nicht.
+Möchten Sie als Linienvorgesetzte:r bzw. Ausbildungsverantwortliche:r eine bereits in OpenOlat registrierte Person in eine Durchführung einbuchen, wählen Sie die Person im Coaching Tool und klicken auf den Button "Buchen im Namen von". Dort wählen Sie die Durchführung, an der die Person teilnehmen soll. Zur Wahl stehen nur Durchführungen, keine Kurse oder anderen Lernressourcen. Angebote mit PayPal oder PayPal Checkout erscheinen dort nicht.
 
 Ob dieser Button zur Verfügung steht, wird in der System-Administration festgelegt:<br>
 `Administration > Module > Organisationen > Tab Organisationsstruktur > "Organisationseinheit (oberste Ebene)" > Tab Linienvorgesetzte:r bzw. Ausbildungsverantwortliche > Option "Im Namen von jemandem buchen"`
@@ -279,7 +284,7 @@ Ihre Mitarbeiter:innen sind verpflichtet, Sicherheitskurse oder Compliancekurse 
 
 ### Ausstehende Mitgliedschaften genehmigen [:octicons-tag-16:{ title="ab Release 20.1.5 (OO-8892)" }](https://track.frentix.com/issue/OO-8892){:target="_blank"} {: #linemanager_educationmanager_confirm_membership}
 
-Oft entscheiden Linienvorgesetzte und Ausbildungsverantwortliche, ob Lernende an einer Bildungsmassnahme teilnehmen können. In OpenOlat kann ihnen die Möglichkeit eingerichtet werden, ausstehende Mitgliedschaften zu akzeptieren oder abzulehnen.
+Oft entscheiden Linienvorgesetzte und Ausbildungsverantwortliche, ob Lernende an einer Bildungsmassnahme teilnehmen können. Mit den nötigen Rechten (siehe [Voraussetzungen](#linemanager_educationmanager_conditions)) akzeptieren sie ausstehende Mitgliedschaften im Coaching oder lehnen sie ab.
 
 Wählen Sie dazu im Coaching Tool die betreffende Person. Hat sie eine ausstehende Mitgliedschaft, zeigt ihre Detailansicht einen Hinweis mit dem Link "Zur Bestätigung gehen". Er öffnet im Tab "Buchungen" die Liste "Ausstehende Mitgliedschaften". Ein Klick auf das Plus-Symbol am Anfang einer Zeile klappt die Details der Mitgliedschaft auf.
 

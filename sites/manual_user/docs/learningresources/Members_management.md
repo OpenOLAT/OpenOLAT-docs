@@ -1,21 +1,24 @@
 # Members management {: #members_management}
 
-In the members management, course owners see all users and groups of a course and can organize them comprehensively, e.g. assign certain course-related rights, contact participants, and organize course groups. You also manage the rights in the course and the consents to course-related terms of use or the privacy policy here.
+Anyone who runs a course wants to know who takes part in it and decides who has which role and which rights in the course. You do all of this in the members management: it shows all members and groups of the course. Here you assign course roles and additional rights, contact members, organise the groups of the course, see the [booking orders](#section_booking_orders) and manage the consents to course-related terms of use and to the privacy policy. You open the members management under:<br>
+`Course > Administration > Members management`
 
-![Members management of a course with the areas Members, Groups, Course Planner, Booking Orders, Invitations, Rights, and Consents](assets/members_management_open_v1_de.png){ class="shadow lightbox" title="Members management of a course" }
+The members management can be opened by course owners, learning resource managers and administrators, [principals](../basic_concepts/Roles/index.md#org), and members with the right "Members management" or "Group management" (see [Assignment of additional rights](#additional_rights)). Which areas appear depends on the role: only course owners, learning resource managers, administrators and principals see the areas "Course Planner" and "Rights".
+
+![Marked entry Members management in the Administration menu of a course](assets/members_management_open_v1_de.png){ class="shadow lightbox" title="Administration menu of a course" }
 
 
 ## Members {: #section_members}
 
-When you open the members management, you find yourself in the "Members" area. There you see a tabular overview of all persons who have access to the course or learning resource. Using various tabs, you can display all or selected course members, for example only coaches or only participants. It is also possible to filter by course role or account type.
+When you open the members management, you find yourself in the "Members" area. Anyone who only has the right "Group management" lands in the "Groups" area. There you see a tabular overview of all persons who have access to the course or learning resource. With the tabs, you display all or selected course members, for example only coaches or only participants. With the filters, you additionally narrow down by role, user type or origin.
 
-You can edit the role assignments of the persons, remove them from the course, or send them an email. You can also export the member data as an Excel spreadsheet.
+You can edit the role assignments of the persons, remove them from the course, or send them an e-mail. You can also export the member data as an Excel spreadsheet.
 
 ![Members area with preset filters by role and origin, and a table with role, institution, and last visit](assets/Mitglieder20.png){ class="shadow lightbox" title="Members area of the members management" }
 
-The search field can be used to search for members of a course, which is helpful when there are many participants.
+If the course has many participants, you find a specific member with the search field.
 
-Select the columns that are relevant for you via the cogwheel menu and sort the list according to your wishes.
+You choose which columns the list shows via the cogwheel menu. Clicking on a column title sorts the list by this column.
 
 ### Preset filters [:octicons-tag-16:{ title="from Release 20.3 (OO-8514)" }](https://track.frentix.com/issue/OO-8514){:target="_blank"} {: #origin_filters}
 
@@ -26,22 +29,22 @@ The tabs above the table provide the following preset filters:
 * **Coaches**
 * **Participants**
 * **Waiting list**
-* **Origin: Course**
-* **Origin: Group**
-* **Origin: CPL** (only visible if the course is linked to the Course Planner)
-* **Search**
+* **Origin: course**
+* **Origin: group**
+* **Origin: CPL** (CPL stands for Course Planner; only visible if the course is linked to the Course Planner)
+* **Search**: removes the preset filters, shows a large search field and displays all filters
 
 In the extended filter panel (arrow icon), the selection can also be modified by:
 
-* **Role**: Owner, Coach, Participant
-* **Account type**: Registered users, External users
+* **Role**: Owner, Coach, Participant, Waiting list
+* **User type**: Registered user, External user
 * **Origin**: Course, Group, Course Planner
 * **Group**: selection from the groups used in the course
 * **CPL element**: selection from the Course Planner elements used in the course
 
-The cogwheel menu can also be used to show the "Origin" column. It shows the way a person became a member of the course (course, group, or Course Planner). The "Joined" and "Last visit" columns can also be added here.
+The column "Origin" shows the way a person became a member of the course (course, group, or Course Planner). The column "Registration" shows the date on which the person became a member. The column "Last visit" only exists if your role may see the last visit of other people. The list shows these columns from the start; you hide and show them again via the cogwheel menu.
 
-**Detail view:** Click on a row to open the detail view of a person. It shows a user info card (account type, join date, last visit if applicable) with the "Edit" action and, where applicable, up to three origin sections:
+**Detail view:** Click on a row to open the detail view of a person. At the top, it shows the details of the person (user type, join date, last visit if applicable) with the "Edit" action and below, where applicable, up to three origin sections:
 
 * **Origin: Course**: columns Role, Created
 * **Origin: Group**: columns Role, Group, Created
@@ -59,7 +62,7 @@ If you need the role of a person in each individual group and in each element of
 
 ### Edit user information {: #edit_user_info}
 
-When you select a person from the list, you receive further information about that person, e.g. you see the number of course views and can assign additional roles to the person.
+With the action "Edit" in the detail view of a person, you open the dialog "Edit member". It shows further details about the person, for example the number of "Visits", and you assign additional roles to the person there.
 
 ![Edit member dialog with account information, course role checkboxes, and a table of group memberships](assets/Benutzerinfos_20.png){ class="shadow lightbox" title="Edit member dialog" }
 
@@ -75,7 +78,7 @@ Coaches typically accompany the running course, but are not involved in course c
 Participants are usually the learners, or the persons who take part in an online course. Participants can only act within the possibilities provided by the owners. By default, participants do not have access to the course administration and the menus it contains.
 In [learning path courses](Learning_path_course/index.md), only the participants see the visualized percentage display in the top right corner of the [toolbar](Course_Settings_Toolbar.md).
 
-A course member can hold multiple roles in a course at the same time. In this case, the option to switch roles and view the course from the perspective of the respective course role appears in the course toolbar for the person concerned.
+A course member can hold multiple roles in a course at the same time. In this case, the person sees the option "Role" in the course toolbar, with which they switch roles and view the course from the perspective of the respective course role.
 
 ![Role switch menu in the toolbar with the available roles Owner, Coach, and Course planner](assets/Rollenwechsel_20.jpg){ class="shadow lightbox" title="Role switch menu in the toolbar" }
 
@@ -90,25 +93,25 @@ People can be added to a course in several ways:
 * by manual entry by the course owners<br>
 * by booking orders from learners (see [access configuration](../learningresources/Access_configuration.md))<br>
 * by adding an OpenOlat group. All group members are then automatically added to the course.<br>
-* via the Course Planner as part of a higher-level education product (CPL membership)
+* via an implementation in the Course Planner that uses the course
 
 
 #### Manual entry by course owners {: #add_members_manually}
 
-Using the "Add member" link, you can search for specific people with an OpenOlat account, or use the bulk search. A wizard guides you through the steps for adding new course members.
+With the button "Add member", you search for specific people with an OpenOlat account or use the bulk search. A wizard guides you through the steps for adding new course members.
 
-The bulk search is useful if the login name, the email address used by the person, or the institution number is known. This way, many people can also be added to the course at once.
+The bulk search is useful if you know the username, the e-mail address or the institution number of the people. This way, you also add many people to the course at once.
 
-Alternatively, the "Invite external members" option can be used. This way, people without an OpenOlat account can also be added to the learning resource for a maximum of 180 days.
+You add people without an OpenOlat account with the option "Invite external members" under the arrow next to "Add member". By default, the account of the invited people is valid for 180 days.
 
 ![Add member button with the additional option Invite external members in the members management](assets/Mitglieder_hinzufuegen_20.jpg){ class="shadow lightbox" title="Add member button in the members management" }
 
 !!! tip "Tip"
 
-    In the last step of the wizard, you can compose an email. There, you can also use variables in the email text.
+    In the last step of the wizard, you compose an e-mail to the new members. In the e-mail text, you can also use variables:<br>
     ($courseDescription, $courseName, $courseRef, $courseUrl, $courseLocation, $email, $firstName, $lastName, $userName)
 
-For administrators: [System-wide configuration of the invitation (email, accept membership) >](../../manual_admin/administration/Modules_Groups.md#data_privacy)
+For administrators: [System-wide configuration of the invitation (e-mail, accept membership) >](../../manual_admin/administration/Modules_Groups.md#data_privacy)
 
 [To the top of the page ^](#members_management)
 
@@ -119,16 +122,15 @@ For administrators: [System-wide configuration of the invitation (email, accept 
 
 Here you see the groups of the course and can quickly get an overview of certain aspects such as number of participants, waiting list, or access. You can add existing OpenOlat groups to the course or create new groups. Existing groups can also be removed from the course again.
 
-Clicking on a group name or on "Modify" opens the respective group. This takes you, as a group coach, directly to the group administration, where you can make changes.
+Clicking on a group name or on "Edit" opens the group. This takes you directly to the administration of the group, where you edit the group.
 
-Groups can have different functions in an OpenOlat course.
-Typical examples are:
+Groups can have different functions in an OpenOlat course. Typical examples are:
 
   * bundling individual persons for selective releases
   * groups for group work (collaborative actions)
   * groups for organizing course-related rights management
 
-Furthermore, certain course elements can automatically create groups, e.g. the [topic assignment](../learningresources/Course_Element_Topic_Assignment.md).
+Furthermore, certain course elements can automatically create groups, for example the [topic assignment](../learningresources/Course_Element_Topic_Assignment.md).
 
 How groups are generally created and configured, and how group members are managed, is covered in the chapter "[Groups](../groups/index.md)".
 
@@ -139,7 +141,7 @@ How groups are generally created and configured, and how group members are manag
 
 ## Course Planner {: #section_course_planner}
 
-If a course is linked to the [Course Planner](../area_modules/Course_Planner/index.md), the relevant information also appears in the members management.
+If an implementation in the [Course Planner](../area_modules/Course_Planner/index.md) uses the course, the area "Course Planner" shows the elements the course belongs to, each with its product and the number of course owners, coaches and participants. You manage the members of these elements in the Course Planner, not here.
 
 ![Course Planner area in the members management with elements and their number of owners, coaches, and participants](assets/Course_Planner_Mitgliederverwaltung.png){ class="shadow lightbox" title="Course Planner area of the members management" }
 
@@ -148,13 +150,13 @@ If a course is linked to the [Course Planner](../area_modules/Course_Planner/ind
 ---
 
 
-## Booking Orders {: #section_booking_orders}
+## Booking orders {: #section_booking_orders}
 
 If a course has [offers](../learningresources/Access_configuration.md) with booking, that is "Freely available", "Access code" or "PayPal Checkout", the area "Booking orders" shows all booking orders of this course, each with its status. The tabs above the list narrow them down by status. What the statuses mean and which tab shows which statuses is described in [Offer types: Status of booking orders](Offer_Types.md#order_status). Whether you can change a status here is described in [Change the status manually](Offer_Types.md#order_status_change).
 
 Booking orders exist only for a course with the usage "Standalone" that has such an offer. The members management shows the area only if access control is switched on.
 
-![Booking Orders area with status tabs and a table of the bookings including offer type and price](assets/members_management_booking_orders_v1_de.png){ class="shadow lightbox" title="Booking Orders area of the members management" }
+![Tabs All, Open, Done, Paid, Canceled and Error, the filters Status, Offer type and Offer, below them a booking via Freely available with the status Done](assets/members_management_booking_orders_v1_de.png){ class="shadow lightbox" title="Booking orders area of the members management" }
 
 [To the top of the page ^](#members_management)
 
@@ -163,25 +165,24 @@ Booking orders exist only for a course with the usage "Standalone" that has such
 
 ## Invitations {: #section_invitations}
 
-All persons who were added to the course via the "Invite external members" option (see above) are displayed here.
+The area shows all people you invited to the course with the option "Invite external members" (see [Manual entry by course owners](#add_members_manually)). It appears as soon as the course has at least one invitation.
 
 [To the top of the page ^](#members_management)
 
 ---
 
 
-##  Rights  {: #section_rights}
+## Rights {: #section_rights}
 
-There is often a wish to grant individual users additional rights without transferring full ownership rights to them or assigning them another course-specific role. You do this in the "Rights" area of the members management.
+Members often need additional rights without full ownership rights or another course role. You do this in the "Rights" area of the members management. There, you do not assign the rights per person, but per role in the course and per role in a group.
 
 There, the course coaches and course participants are listed first, followed by all groups of the course, divided into coaches and participants. For each of these rows, you tick the rights.
 
-Note that this does not grant individual rights, but rights for certain _course tool groups_, such as access to the course editor with all its integrated options, or the complete assessment tool.
+A right never applies to a single function, but always to a whole tool, for example the course editor with all its options or the whole assessment tool.
 
-All persons entered in the respective group in the corresponding role then automatically receive the authorization to use the respective tool with all its options throughout the entire course. The course rights of a group are always bound to a single course and never apply generally.
+All persons entered in the respective group in the corresponding role then use the tool with all its options in the whole course. The course rights of a group always apply to this one course only.
 
-Often, the targeted assignment of certain rights, instead of entering someone as an owner, is already useful or necessary for data protection reasons.
-If a person is only to use a specific tool and not coach otherwise, it is best to assign the right to the participants of a group, not to its coaches: As a group coach, the person receives further permissions.
+Instead of entering someone as an owner, you better assign individual rights in a targeted way; this is often useful or necessary for data protection reasons alone. If a person is only to use a specific tool and not coach otherwise, it is best to assign the right to the participants of a group, not to its coaches: As a group coach, the person receives further permissions.
 
 !!! warning "Attention"
 
@@ -197,22 +198,21 @@ The following course rights can be assigned to course coaches, course participan
 
 #### Group management {: #right_group_management}
 
-For the activated group of people, the "Administration" menu of the course also appears, and all actions from the "Groups" area of the members management are additionally available, e.g. create groups, add to or remove from the course, send emails to groups, as well as the actions from the "Consents" area.
+Anyone with this right also sees the "Administration" menu of the course. They have all actions from the "Groups" area of the members management, for example create groups, add them to or remove them from the course and send e-mails to groups, as well as the actions from the "Consents" area.
 
 #### Members management {: #right_members_management}
 
-For the activated group of people, the "Administration" menu of the course also appears.
-All actions of the Members, Groups, Booking Orders, and Consents areas of the members management are available, but not rights management or the Course Planner area.
+Anyone with this right also sees the "Administration" menu of the course. They have all actions of the areas "Members", "Groups", "Booking orders", "Invitations" and "Consents" of the members management, but not the areas "Rights" and "Course Planner".
 
 #### Course editor {: #right_course_editor}
 
-For the activated group of people, the "Administration" menu of the course also appears.
+Anyone with this right also sees the "Administration" menu of the course.
 
-When this rights group is activated, even persons without the author role can use the course editor with all its associated functionalities. In addition, the group also has access to further menus such as "Files", "Reminder", "Assessment management", "Learning area", and others. In the assessment management, members with this right also start and finish an exam with manual start.
+With this right, even persons without the author role can use the course editor with all its associated functionalities. In addition, they have access to further menus such as "Files", "Reminder", "Assessment management", "Learning area", and others. In the assessment management, members with this right also start and finish an exam with manual start.
 
 #### Archive tool {: #right_archiving}
 
-For the activated group of people, the "Administration" menu of the course also appears, with the entry "Archiving & Reporting": `Course > Administration > Archiving & Reporting`. Members have access to all areas of [Archiving](Course_Archiving/index.md) and thus to all course data. They can archive course content such as forum posts or test results of all participants.
+Anyone with this right also sees the "Administration" menu of the course, with the entry "Archiving & Reporting": `Course > Administration > Archiving & Reporting`. Members have access to all areas of [Archiving](Course_Archiving/index.md) and thus to all course data. They can archive course content such as forum posts or test results of all participants.
 
 The granting of this permission should be carefully weighed for data protection reasons.
 
@@ -227,7 +227,7 @@ Even without being entered as a coach in the course, members can assess and comm
 
     However, they do not get access to the assessment in the course view this way.
 
-    If coaches receive this right, they see all participants of the course in the assessment tool, not only the participants of their group. They assess all of them and can reset assessment data.
+    If group coaches receive this right, they see all participants of the course in the assessment tool, not only the participants of their group. They assess all of them and can reset assessment data.
 
 #### Glossary tool {: #right_glossary_tool}
 
@@ -235,19 +235,19 @@ This right allows members to edit the glossary of the course. This only makes se
 
 #### Statistics {: #right_statistics}
 
-For the activated group of people, the "Administration" menu of the course also appears.
+Anyone with this right also sees the "Administration" menu of the course.
 
 Members with this right get access to all statistics areas available for this course, i.e. course statistics, survey statistics, and test statistics. The data can be displayed and downloaded.
 
 #### Assessment mode {: #right_assessment_mode}
 
-For the activated group of people, the "Administration" menu of the course also appears, with assessment management.
+Anyone with this right also sees the "Administration" menu of the course, with assessment management.
 
 Members may set up, edit, and delete new [assessment configurations](../learningresources/Assessment_mode.md). In the assessment management, they also start and finish an exam with manual start, see [Who can start and finish an exam manually](../learningresources/Assessment_mode.md#start_stop_rights).
 
 #### Course database {: #right_course_db}
 
-For the activated group of people, the "Administration" menu of the course also appears.
+Anyone with this right also sees the "Administration" menu of the course.
 
 Members can create, reset, delete, and export course databases here.
 
@@ -256,9 +256,9 @@ Members can create, reset, delete, and export course databases here.
 ---
 
 
-##  Consents  {: #consent}
+## Consents [:octicons-tag-16:{ title="from Release 15.0 (OO-4455)" }](https://track.frentix.com/issue/OO-4455){:target="_blank"} {: #consent}
 
-If course-related terms of use or the course-related privacy policy are [activated](Course_Settings_Disclaimer.md), the stored consents of the individual users are listed here. Selected consents can be revoked or deleted at this point. When revoked, the consent is reset, but the entry is retained. If a user is deleted in OpenOlat, all course-related consents are also removed.
+If course-related terms of use or the course-related privacy policy are [activated](Course_Settings_Disclaimer.md), this area lists the stored consents of the individual users. You revoke or delete selected consents here. When a consent is revoked, OpenOlat resets it, but the entry is retained. If someone deletes a user in OpenOlat, OpenOlat also removes all their course-related consents.
 
 [To the top of the page ^](#members_management)
 
@@ -267,25 +267,26 @@ If course-related terms of use or the course-related privacy policy are [activat
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Roles and Rights: Which roles are available? >](../basic_concepts/Roles/index.md)<br>
 [Course Administration: Archiving & Reports >](Course_Archiving/index.md)<br>
 [Course Administration: Overview >](Administration/index.md)<br>
 [Learning path course - Overview >](Learning_path_course/index.md)<br>
 [Toolbar >](Course_Settings_Toolbar.md)<br>
-[Roles and Rights: Overview >](../basic_concepts/Roles_Rights/index.md)<br>
 [Access configuration >](../learningresources/Access_configuration.md)<br>
-[Offer types >](Offer_Types.md)<br>
 [Module Groups >](../../manual_admin/administration/Modules_Groups.md)<br>
 [Course Element "Topic Assignment" >](../learningresources/Course_Element_Topic_Assignment.md)<br>
 [Groups >](../groups/index.md)<br>
 [Course Planner: Overview >](../area_modules/Course_Planner/index.md)<br>
+[Offer types >](Offer_Types.md)<br>
 [Assessment tool - overview >](Assessment_tool_overview/index.md)<br>
-[Roles and Rights: Which roles are available? >](../basic_concepts/Roles/index.md)<br>
 [Assessment management: Assessment mode >](../learningresources/Assessment_mode.md)<br>
 [Glossary >](Glossary/index.md)<br>
-[Course Settings >](Course_Settings/index.md)
+[Course Settings - Tab Terms of use >](Course_Settings_Disclaimer.md)
 
 **Further reading**<br>
 [Roles and Rights: Assign roles >](../basic_concepts/Assign_Roles.md)<br>
+[Roles and Rights: Overview >](../basic_concepts/Roles_Rights/index.md)<br>
+[Course Settings >](Course_Settings/index.md)<br>
 [Course Settings - Tab Options >](../learningresources/Course_Settings_Options.md)
 
 [To the top of the page ^](#members_management)

@@ -26,7 +26,7 @@ If you are looking for a menu item, the overview tells you in one sentence what 
 | [Media Center](../Modules_Media_Center.md) | Define which roles may share media in the Media Center with others and which taxonomies are connected to the Media Center. |
 | [External page](../Modules_External_Page.md) | Set up the course element "External page", which displays content of a foreign domain inside your OpenOlat domain; frentix advises against its use. |
 | [Privacy](#data_privacy) | Define which system roles see the administrative user properties and the last visit, and whether the course element "External page" transmits account data. Described further down on this page. |
-| [Bookings](#booking_orders) | Display the booking orders for a booking number in a period. Described further down on this page. |
+| [Bookings](#booking_orders) | View the booking orders of the whole instance since the same day of the previous month, read-only. Described further down on this page. |
 | [Groups](../Modules_Groups.md) | Define who may create groups, which rights group managers and learning resource managers have in the group context, and whether an invitation to courses and groups requires an e-mail or a confirmation. |
 | [Events / Absences](../Modules_Events_and_Absences.md) | Switch on and configure the management of events and absences, which was called lesson and absence management before release 20. |
 | [Library](#library) | Switch on the menu "Library" and select its resource folder. Described further down on this page. |
@@ -99,10 +99,10 @@ The course element "External page" can transmit data about the current account t
 
 ## Bookings {: #booking_orders}
 
-Here you see the booking orders of all learning resources and groups of the instance in one place, with the same tabs and filters as in a course:<br>
+If you want to know what was booked in the whole instance, you see the booking orders of all learning resources, groups and implementations in one place:<br>
 `Administration > Modules > Bookings`
 
-The list is read-only. What the statuses of the booking orders mean is described in [Offer types: Status of booking orders](../../../manual_user/learningresources/Offer_Types.md#order_status).
+The list shows the booking orders created since the same day of the previous month and is read-only. The tabs "All", "Open", "Done", "Paid", "Canceled" and "Error" and the filters "Status" and "Offer type" narrow it down. The column "Content" names what was booked. You see older booking orders in the list of the learning resource, group or implementation itself, which has no time limit: for a course under `Course > Administration > Offer types`, for a group in the menu item "Booking orders" of the group, for an implementation under `Course Planner > Implementations > "your implementation" > Tab Catalog > Booking orders`. What the statuses of the booking orders mean is described in [Offer types: Status of booking orders](../../../manual_user/learningresources/Offer_Types.md#order_status).
 
 [To the top of the page ^](#modules)
 

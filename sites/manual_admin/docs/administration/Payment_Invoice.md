@@ -1,31 +1,32 @@
 # Payment modules: Invoice [:octicons-tag-16:{ title="from Release 20.0 (OO-8210)" }](https://track.frentix.com/issue/OO-8210){:target="_blank"} {: #invoice}
 
-If there are booking requests in OpenOlat, Excel files can be exported there.
-The strategy here is that the relevant data is transferred via these Excel files to other programs specialized in invoicing, where it can be further processed.
+If you sell implementations in the Course Planner against invoice, interested persons book in the catalog and pay later. During the booking, OpenOlat collects the details your accounting needs for the invoice, for example the billing address and the price. With the Excel file of the booking orders, you pass these details on to the program in which your accounting writes the invoices.
 
 OpenOlat itself does not create invoices. Accordingly, reminders can neither be created nor managed in OpenOlat.
+
+You find the payment module in the system administration under:<br>
+`Administration > Payment modules > Invoice`
+
+The menu item has the tabs "Configuration", with the section "Defaults" for the cancellation fee, and "Cost centers". The invoice is switched on in the [Access control](Core_functions/index.md#access_control) of the core functions: if the offer type "Invoice" is selected there under "Available offer types", it is available in the offers of implementations.
 
 ---
 
 ## Booking order with invoice [:octicons-tag-16:{ title="from Release 20.0 (OO-8211)" }](https://track.frentix.com/issue/OO-8211){:target="_blank"} {: #booking_order_with_invoice}
 
-Booking orders with invoice are only created via offers of an implementation in the Course Planner.
+Booking orders with invoice are only created via offers of an implementation in the Course Planner. The person who manages the implementation in the Course Planner stores an offer with the offer type "Invoice" for this; which roles these are is described in [Roles and rights in the Course Planner](../../manual_user/area_modules/Course_Planner/index.md#roles_rights). In the catalog, interested persons see the offer with its price and book it there. Anyone who is not logged in yet logs in or registers during the booking. The booking process is described in [Catalog 2.0 - Offers](../../manual_user/area_modules/catalog2.0_angebote.md#offer_booking).
 
-To do this, offers are stored in the Course Planner. These (course) offers are displayed in an external catalog, for example, showing both the prices and the number of available places. 
+During the booking, the interested persons use "Select billing address" to select an address of their organisation or an address of their own, or they enter a new personal address. System administrators maintain the addresses of the organisations in the [Module Organisations](Modules_Organisations.md). In addition, the interested persons enter a "P.O. number" and a "Comment" if needed. OpenOlat creates a booking order with a booking number in the process, and the person becomes a member of the implementation, with an offer "With confirmation" only after the confirmation.
 
-Users can book these courses by registering from the catalog (if they are already OpenOlat users) or by signing up.
+The booking order then has the status "Open". After the payment has been received, the person who manages the implementation in the Course Planner sets it to "Paid" with «Set as "Paid"». This person writes off a claim that is no longer collected with "Write off booking order". The order then has the status "Written off". The membership of the person remains. What the statuses mean is described in [Offer types: Status of booking orders](../../manual_user/learningresources/Offer_Types.md#order_status).
 
-If an offer has been made in the catalog from the Course Planner that can be booked with an invoice, interested parties are guided through the registration process to enter their billing address, etc. A booking number is also created during this process.
+The bookings apply to the implementation, not to a course. You can therefore also wait to create the corresponding OpenOlat course until it is certain that the implementation takes place.
 
-The booking order then has the status "Open". After the payment has been received, the person who manages the implementation in the Course Planner sets it to "Paid" with «Set as "Paid"». This person writes off a claim that is no longer collected with "Write off booking order"; the participant's membership remains. What the statuses mean is described in [Offer types: Status of booking orders](../../manual_user/learningresources/Offer_Types.md#order_status).
+The booking orders of an implementation are in the Course Planner under:<br>
+`Course Planner > Implementations > "your implementation" > Tab Catalog > Booking orders`
 
-You can also wait to create the corresponding OpenOlat course until it is certain that the implementation takes place.
+With "Export booking orders" you download them as an Excel file. The list and its actions are described in [Course Planner: Implementations](../../manual_user/area_modules/Course_Planner_Implementations.md#tab_catalog_booking_orders).
 
-In the Course Planner under:<br>
-`Course Planner > Implementations > "your implementation" > Tab Catalog`<br>
-in the "Booking orders" subsection, the booking orders are collected and can be exported as an Excel file.
-
-If the [customer number](Modules_Organisations.md#customer_number) is switched on in the Organisations module, the Excel file also contains the customer number of the person, that of the billing address and that of the organisation to which the billing address belongs. This way, your accounting assigns each booking directly to the right account. All columns of the file are described on the page [Reports: Booking orders](../../manual_user/area_modules/Reports_BookingOrders.md). [:octicons-tag-16:{ title="from Release 21.1 (OO-9736)" }](https://track.frentix.com/issue/OO-9736){:target="_blank"}
+If the [customer number](Modules_Organisations.md#customer_number) is switched on in the Organisations module, the Excel file contains three customer numbers: that of the person, that of the billing address and that of the organisation to which the billing address belongs. This way, your accounting assigns each booking directly to the right account. The file has the same columns as the Booking orders report; all columns are described on the page [Reports: Booking orders](../../manual_user/area_modules/Reports_BookingOrders.md). [:octicons-tag-16:{ title="from Release 21.1 (OO-9736)" }](https://track.frentix.com/issue/OO-9736){:target="_blank"}
 
 
 [To the top of the page ^](#invoice)
@@ -34,10 +35,12 @@ If the [customer number](Modules_Organisations.md#customer_number) is switched o
 
 ## Further information {: #further_information}
 
-[Offer types >](../../manual_user/learningresources/Offer_Types.md)<br>
-[Module Organisations >](Modules_Organisations.md)<br>
-[Reports: Booking orders >](../../manual_user/area_modules/Reports_BookingOrders.md)<br>
+[Core functions: Overview >](Core_functions/index.md)<br>
 [Course Planner: Overview >](../../manual_user/area_modules/Course_Planner/index.md)<br>
-[Course Planner: Implementations >](../../manual_user/area_modules/Course_Planner_Implementations.md)
+[Catalog 2.0 - Offers >](../../manual_user/area_modules/catalog2.0_angebote.md)<br>
+[Module Organisations >](Modules_Organisations.md)<br>
+[Offer types >](../../manual_user/learningresources/Offer_Types.md)<br>
+[Course Planner: Implementations >](../../manual_user/area_modules/Course_Planner_Implementations.md)<br>
+[Reports: Booking orders >](../../manual_user/area_modules/Reports_BookingOrders.md)
 
 [To the top of the page ^](#invoice)
