@@ -93,9 +93,9 @@ Permanent deletion removes the group completely.
 
 The four examples show the status change automatically or manually, each without and with a reaction time. With a reaction time, a notification is sent at the start of the period; in all cases one is sent at the status change, if configured.
 
-The examples use 720 days until the status change and a reaction time of 10 days. The yellow phase (in the image "Fokusphase", focus phase) covers the 30 days before the status change or before the start of the reaction time: during this time, depending on the status, the filter "Longer without activity", "Longer inactive" or "Longer deleted" lists the group. The red phase (in the image "Man. Auslösung", manual trigger) is the time until someone triggers the step by hand. With a manual method with reaction time, the reaction time starts when someone selects "Start inactivation" or "Start deletion".
+The examples use 720 days until the status change and a reaction time of 10 days. The yellow phase covers the 30 days before the status change or before the start of the reaction time: during this time, depending on the status, the filter "Longer without activity", "Longer inactive" or "Longer deleted" lists the group. The red phase is the time until someone triggers the step by hand. With a manual method with reaction time, the reaction time starts when someone selects "Start inactivation" or "Start deletion".
 
-![Four timelines of a status change: automatic or manual, each without and with a reaction time, with focus phase and notifications](assets/Beispielkonfiguration.jpg){ class="lightbox" title="Timelines of a status change" }
+![Four timelines of a status change, automatic or manual, each without and with a reaction time](assets/automatic_group_lifecycle_example_config_v1_en.svg){ class="lightbox" title="Timelines of a status change · 2026.12.01" }
 
 
 

@@ -215,9 +215,9 @@ OpenOlat deactivates an account that does not log in within the configured perio
 |--------|---------|
 | Account expiration | The expiry date stored per account. |
 | Days until expiry | Remaining days until this date. |
-| Days until inactivation | Remaining days until OpenOlat deactivates the account. Only available for selection when the toggle "Deactivate user after inactivity" is switched on. |
+| Days until inactivation | Remaining days until OpenOlat deactivates the account. Only available for selection when the toggle "Deactivate accounts after inactivity" is switched on. |
 | Inactivation date | Date on which the account was deactivated. |
-| Days until deletion | Remaining days until the automatic deletion. Only available for selection when the toggle "Delete inactive user" is switched on. |
+| Days until deletion | Remaining days until the automatic deletion. Only available for selection when the toggle "Delete inactive accounts" is switched on. |
 
 You set both toggles in the system administration under:<br>
 `Administration > Life cycles > User`, see [Life cycles: Account](../administration/Life_cycles_-_Administration/index.md#lifecycle_accounts)
@@ -238,7 +238,7 @@ The "Account" tab of a single person carries the same periods, see [Manage user 
 [Group Administration >](../../manual_user/groups/Group_Administration/index.md)<br>
 [Modules: Overview >](../administration/Modules/index.md)<br>
 [General information on the search >](../../manual_user/basic_concepts/Search_General/index.md)<br>
-[Life cycles - Overview >](../administration/Life_cycles_-_Administration/index.md)<br>
+[Life cycles: Overview >](../administration/Life_cycles_-_Administration/index.md)<br>
 [Manage user settings >](Configure_User.md)
 
 **Further reading**<br>

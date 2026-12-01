@@ -93,9 +93,9 @@ Beim unwiderruflichen Löschen wird die Gruppe vollständig entfernt.
 
 Die vier Beispiele zeigen den Statuswechsel automatisch oder manuell, jeweils ohne und mit Reaktionsfrist. Mit Reaktionsfrist geht eine Benachrichtigung zu Beginn der Frist hinaus, in allen Fällen eine beim Statuswechsel, sofern konfiguriert.
 
-Die Beispiele rechnen mit 720 Tagen bis zum Statuswechsel und 10 Tagen Reaktionsfrist. Die gelbe Phase (im Bild "Fokusphase") sind die 30 Tage vor dem Statuswechsel oder vor dem Beginn der Reaktionsfrist: In dieser Zeit listet je nach Status der Filter "Länger ohne Aktivität", "Länger inaktiv" oder "Länger gelöscht" die Gruppe. Die rote Phase (im Bild "Man. Auslösung") ist die Zeit, bis jemand den Schritt von Hand auslöst. Bei manueller Methode mit Reaktionsfrist beginnt die Reaktionsfrist, wenn jemand "Inaktivierung starten" oder "Löschen starten" wählt.
+Die Beispiele rechnen mit 720 Tagen bis zum Statuswechsel und 10 Tagen Reaktionsfrist. Die gelbe Phase umfasst die 30 Tage vor dem Statuswechsel oder vor dem Beginn der Reaktionsfrist: In dieser Zeit listet je nach Status der Filter "Länger ohne Aktivität", "Länger inaktiv" oder "Länger gelöscht" die Gruppe. Die rote Phase ist die Zeit, bis jemand den Schritt von Hand auslöst. Bei manueller Methode mit Reaktionsfrist beginnt die Reaktionsfrist, wenn jemand "Inaktivierung starten" oder "Löschen starten" wählt.
 
-![Vier Zeitverläufe eines Statuswechsels: automatisch oder manuell, jeweils ohne und mit Reaktionsfrist, mit Fokusphase und Benachrichtigungen](assets/Beispielkonfiguration.jpg){ class="lightbox" title="Zeitverläufe eines Statuswechsels" }
+![Vier Zeitverläufe eines Statuswechsels, automatisch oder manuell, je ohne und mit Reaktionsfrist](assets/automatic_group_lifecycle_example_config_v1_de.svg){ class="lightbox" title="Zeitverläufe eines Statuswechsels · 2026.12.01" }
 
 
 

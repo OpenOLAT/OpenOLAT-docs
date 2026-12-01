@@ -75,7 +75,7 @@ If a synchronization does not run as expected, you find the cause in the area "L
 [Module Organisations >](Modules_Organisations.md)<br>
 [Create account >](../usermanagement/Create_User.md)<br>
 [Manage user settings >](../usermanagement/Configure_User.md)<br>
-[Life cycles - Overview >](Life_cycles_-_Administration/index.md)<br>
+[Life cycles: Overview >](Life_cycles_-_Administration/index.md)<br>
 [Delete user >](../usermanagement/Delete_User.md)
 
 **Further reading**<br>

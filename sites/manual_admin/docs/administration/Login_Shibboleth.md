@@ -74,7 +74,7 @@ Switch edu-ID is a personal account at SWITCH that stays with a person even afte
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Life cycles - Overview >](Life_cycles_-_Administration/index.md)<br>
+[Life cycles: Overview >](Life_cycles_-_Administration/index.md)<br>
 [Manage user settings >](../usermanagement/Configure_User.md)<br>
 [Switch edu-ID Attribute Specification >](https://help.switch.ch/aai/attributes/)<br>
 [Cloud login >](Login_Cloud_Login.md)

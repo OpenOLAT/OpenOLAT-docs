@@ -69,11 +69,13 @@ You can also select accounts and delete them via the link "Delete accounts":<br>
 **Step 2:**<br>
 Candidates for deletion are pre-sorted into 3 tabs. They show the accounts before the deactivation, after the deactivation and before the deletion:
 
-**Tab "Accounts without activity":** Users who have not logged in for a configured number of days and whose account is not inactive yet. System administrators set the number of days in the system administration in the field "Num. of days before deactivation": `Administration > Life cycles > User`. If the toggle "Deactivate user after inactivity" is switched off there, the accounts appear as soon as this number of days has passed. If it is switched on, they already appear at the start of the reaction time. The reaction time is the time between the warning by email and the deactivation. How many days before the deactivation the warning comes is set in the field "Num. of days before mail notification".
+**Tab "Accounts without activity":** Users who have not logged in for a configured number of days and whose account is not inactive yet. System administrators set the number of days in the system administration in the field "Num. of days before deactivation": `Administration > Life cycles > User`. If the toggle "Deactivate accounts after inactivity" is switched off there, the accounts appear as soon as this number of days has passed. If it is switched on, they already appear at the start of the reaction time. The reaction time is the time between the warning by email and the deactivation. How many days before the deactivation the warning comes is set in the field "Num. of days before mail notification".
 
 **Tab "Deactivated accounts":** Users whose account was deactivated automatically or manually and therefore has the status "Inactive".
 
-**Tab "Ready to delete":** Users with an inactive account whose last login lies further back than the number of days in the field "Num. of days before deactivation". If the toggle "Delete inactive user" is switched on, the accounts appear here, too, earlier by the reaction time. For this tab the last login counts, not the field "Num. of days before deletion": an account deactivated by the automatic user lifecycle is therefore usually listed here before the automatic deletion is due.
+**Tab "Ready to delete":** Users with an inactive account whose last login lies further back than the number of days in the field "Num. of days before deactivation". If the toggle "Delete inactive accounts" is switched on, the accounts appear here, too, earlier by the reaction time. For this tab the last login counts, not the field "Num. of days before deletion": an account deactivated by the automatic user lifecycle is therefore usually listed here before the automatic deletion is due.
+
+If you clean up throwaway or imported accounts, you find accounts that nobody has ever logged in with in the tab "Deactivated accounts" as soon as they are inactive, whether they were deactivated manually with "Change status" or automatically. The tabs "Accounts without activity" and "Ready to delete" select by the last login and therefore never show such accounts. The automatic user lifecycle still covers them: if "Deactivate accounts after inactivity" is switched on, it deactivates them, counted from the creation date of the account. If "Delete inactive accounts" is switched on, it deletes them as soon as they have been inactive for as many days as the field "Num. of days before deletion" specifies, counted from the inactivation date. When the deletion is due is then shown in the field "Days until deletion" in the "Account" tab of the single account.
 
 On all three tabs, the filter "Inactivation" narrows the list by period, either to "Account expiration in the next" or to "Inactive since the last", in days, weeks, months or years.
 
@@ -97,7 +99,7 @@ After clicking this button, a confirmation dialog appears which you must confirm
 
 ## Option 3: Automatic deletion {: #delete_user_var3}
 
-If the toggle "Delete inactive user" is switched on in the automatic user lifecycle, OpenOlat deletes an inactive account without further action as soon as it has been inactive after the deactivation for as many days as the field "Num. of days before deletion" states.
+If the toggle "Delete inactive accounts" is switched on in the automatic user lifecycle, OpenOlat deletes an inactive account without further action as soon as it has been inactive after the deactivation for as many days as the field "Num. of days before deletion" states.
 
 [Details on the automatic user lifecycle >](../../manual_admin/administration/Life_cycles_-_Administration/index.md#lifecycle_accounts)<br>
 [How do I manage life cycles of groups, courses or user accounts? >](../../manual_how-to/lifecycle/lifecycle.md#user_account_lifecycle)
@@ -244,7 +246,7 @@ For **automatic deletion** via the automatic user lifecycle, an additional safeg
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Life cycles - Overview >](../administration/Life_cycles_-_Administration/index.md)<br>
+[Life cycles: Overview >](../administration/Life_cycles_-_Administration/index.md)<br>
 [How do I manage life cycles of groups, courses or user accounts? >](../../manual_how-to/lifecycle/lifecycle.md)<br>
 [Test: Correction workflow >](../../manual_user/learningresources/Test_correction_workflow.md)<br>
 [Account search >](Search_Users.md)

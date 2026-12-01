@@ -1,0 +1,110 @@
+<svg width="940" height="1464" viewBox="0 0 940 1464" xmlns="http://www.w3.org/2000/svg" font-family="'Roboto', Arial, sans-serif">
+  <title>Timelines of a status change</title>
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2D2926"/></marker>
+  </defs>
+  <rect x="0" y="0" width="940" height="1464" fill="#FFFFFF"/>
+  <text x="20" y="30" text-anchor="start" font-size="15" font-weight="bold" fill="#342C24">Automatic, without reaction time</text>
+  <path d="M543,44 L536,53 L540,53 L537,60 L545,50 L541,50 Z" fill="#126365"/>
+  <text x="540" y="74" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Status change</text>
+  <text x="540" y="89" text-anchor="middle" font-size="12" fill="#2D2926">automatic</text>
+  <text x="290.0" y="106" text-anchor="middle" font-size="12" fill="#2D2926">Status change after 720 days</text>
+  <line x1="41" y1="114" x2="539" y2="114" stroke="#2D2926" stroke-width="1" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <text x="480.0" y="148" text-anchor="middle" font-size="12" fill="#2D2926">In the filter</text>
+  <line x1="421" y1="154" x2="539" y2="154" stroke="#2D2926" stroke-width="1" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <text x="480.0" y="168" text-anchor="middle" font-size="12" fill="#2D2926">30 days</text>
+  <rect x="40" y="176" width="380" height="48" fill="#E3E0DB"/>
+  <rect x="420" y="176" width="120" height="48" fill="#F2AF40"/>
+  <line x1="40" y1="100" x2="40" y2="230" stroke="#2D2926" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="420" y1="136" x2="420" y2="230" stroke="#2D2926" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="540" y1="94" x2="540" y2="240" stroke="#2D2926" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <rect x="532" y="246" width="16" height="11" rx="1.5" fill="#FFFFFF" stroke="#2D2926" stroke-width="1.2"/><path d="M532,247 L540,253 L548,247" fill="none" stroke="#2D2926" stroke-width="1.2"/>
+  <text x="540" y="276" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Notification</text>
+  <text x="540" y="291" text-anchor="middle" font-size="12" fill="#2D2926">automatic, if configured</text>
+  <line x1="20" y1="308" x2="920" y2="308" stroke="#D6D1CA" stroke-width="1"/>
+  <text x="20" y="344" text-anchor="start" font-size="15" font-weight="bold" fill="#342C24">Automatic, with reaction time</text>
+  <path d="M673,358 L666,367 L670,367 L667,374 L675,364 L671,364 Z" fill="#126365"/>
+  <text x="670" y="388" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Status change</text>
+  <text x="670" y="403" text-anchor="middle" font-size="12" fill="#2D2926">automatic</text>
+  <text x="355.0" y="420" text-anchor="middle" font-size="12" fill="#2D2926">Status change after 720 days</text>
+  <line x1="41" y1="428" x2="669" y2="428" stroke="#2D2926" stroke-width="1" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <path d="M543,440 L536,449 L540,449 L537,456 L545,446 L541,446 Z" fill="#126365"/>
+  <text x="540" y="470" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Start of reaction time</text>
+  <text x="540" y="485" text-anchor="middle" font-size="12" fill="#2D2926">automatic</text>
+  <text x="480.0" y="508" text-anchor="middle" font-size="12" fill="#2D2926">In the filter</text>
+  <line x1="421" y1="514" x2="539" y2="514" stroke="#2D2926" stroke-width="1" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <text x="480.0" y="528" text-anchor="middle" font-size="12" fill="#2D2926">30 days</text>
+  <text x="605.0" y="508" text-anchor="middle" font-size="12" fill="#2D2926">Reaction time</text>
+  <line x1="541" y1="514" x2="669" y2="514" stroke="#2D2926" stroke-width="1" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <text x="605.0" y="528" text-anchor="middle" font-size="12" fill="#2D2926">10 days</text>
+  <rect x="40" y="536" width="380" height="48" fill="#E3E0DB"/>
+  <rect x="420" y="536" width="120" height="48" fill="#F2AF40"/>
+  <rect x="540" y="536" width="130" height="48" fill="#126365"/>
+  <line x1="40" y1="414" x2="40" y2="590" stroke="#2D2926" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="420" y1="496" x2="420" y2="590" stroke="#2D2926" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="540" y1="490" x2="540" y2="600" stroke="#2D2926" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="670" y1="408" x2="670" y2="662" stroke="#2D2926" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <rect x="532" y="606" width="16" height="11" rx="1.5" fill="#FFFFFF" stroke="#2D2926" stroke-width="1.2"/><path d="M532,607 L540,613 L548,607" fill="none" stroke="#2D2926" stroke-width="1.2"/>
+  <text x="540" y="636" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Notification</text>
+  <text x="540" y="651" text-anchor="middle" font-size="12" fill="#2D2926">automatic</text>
+  <rect x="662" y="668" width="16" height="11" rx="1.5" fill="#FFFFFF" stroke="#2D2926" stroke-width="1.2"/><path d="M662,669 L670,675 L678,669" fill="none" stroke="#2D2926" stroke-width="1.2"/>
+  <text x="670" y="698" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Notification</text>
+  <text x="670" y="713" text-anchor="middle" font-size="12" fill="#2D2926">automatic, if configured</text>
+  <line x1="20" y1="730" x2="920" y2="730" stroke="#D6D1CA" stroke-width="1"/>
+  <text x="20" y="766" text-anchor="start" font-size="15" font-weight="bold" fill="#342C24">Manual, without reaction time</text>
+  <path d="M673,780 L666,789 L670,789 L667,796 L675,786 L671,786 Z" fill="#126365"/>
+  <text x="670" y="810" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Status change</text>
+  <text x="670" y="825" text-anchor="middle" font-size="12" fill="#2D2926">manual</text>
+  <text x="290.0" y="842" text-anchor="middle" font-size="12" fill="#2D2926">Status change after 720 days</text>
+  <line x1="41" y1="850" x2="539" y2="850" stroke="#2D2926" stroke-width="1" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <text x="480.0" y="884" text-anchor="middle" font-size="12" fill="#2D2926">In the filter</text>
+  <line x1="421" y1="890" x2="539" y2="890" stroke="#2D2926" stroke-width="1" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <text x="480.0" y="904" text-anchor="middle" font-size="12" fill="#2D2926">30 days</text>
+  <text x="605.0" y="884" text-anchor="middle" font-size="12" fill="#2D2926">Manual trigger</text>
+  <line x1="541" y1="890" x2="669" y2="890" stroke="#2D2926" stroke-width="1" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <text x="605.0" y="904" text-anchor="middle" font-size="12" fill="#2D2926">0 to x days</text>
+  <rect x="40" y="912" width="380" height="48" fill="#E3E0DB"/>
+  <rect x="420" y="912" width="120" height="48" fill="#F2AF40"/>
+  <rect x="540" y="912" width="130" height="48" fill="#8F1F40"/>
+  <line x1="40" y1="836" x2="40" y2="966" stroke="#2D2926" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="420" y1="872" x2="420" y2="966" stroke="#2D2926" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="540" y1="836" x2="540" y2="966" stroke="#2D2926" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="670" y1="830" x2="670" y2="976" stroke="#2D2926" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <rect x="662" y="982" width="16" height="11" rx="1.5" fill="#FFFFFF" stroke="#2D2926" stroke-width="1.2"/><path d="M662,983 L670,989 L678,983" fill="none" stroke="#2D2926" stroke-width="1.2"/>
+  <text x="670" y="1012" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Notification</text>
+  <text x="670" y="1027" text-anchor="middle" font-size="12" fill="#2D2926">automatic, if configured</text>
+  <line x1="20" y1="1044" x2="920" y2="1044" stroke="#D6D1CA" stroke-width="1"/>
+  <text x="20" y="1080" text-anchor="start" font-size="15" font-weight="bold" fill="#342C24">Manual, with reaction time</text>
+  <path d="M803,1094 L796,1103 L800,1103 L797,1110 L805,1100 L801,1100 Z" fill="#126365"/>
+  <text x="800" y="1124" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Status change</text>
+  <text x="800" y="1139" text-anchor="middle" font-size="12" fill="#2D2926">automatic</text>
+  <text x="420.0" y="1156" text-anchor="middle" font-size="12" fill="#2D2926">Status change after 720 days</text>
+  <line x1="41" y1="1164" x2="799" y2="1164" stroke="#2D2926" stroke-width="1" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <path d="M673,1176 L666,1185 L670,1185 L667,1192 L675,1182 L671,1182 Z" fill="#126365"/>
+  <text x="670" y="1206" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Start of reaction time</text>
+  <text x="670" y="1221" text-anchor="middle" font-size="12" fill="#2D2926">manual</text>
+  <text x="480.0" y="1244" text-anchor="middle" font-size="12" fill="#2D2926">In the filter</text>
+  <line x1="421" y1="1250" x2="539" y2="1250" stroke="#2D2926" stroke-width="1" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <text x="480.0" y="1264" text-anchor="middle" font-size="12" fill="#2D2926">30 days</text>
+  <text x="605.0" y="1244" text-anchor="middle" font-size="12" fill="#2D2926">Manual trigger</text>
+  <line x1="541" y1="1250" x2="669" y2="1250" stroke="#2D2926" stroke-width="1" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <text x="605.0" y="1264" text-anchor="middle" font-size="12" fill="#2D2926">0 to x days</text>
+  <text x="735.0" y="1244" text-anchor="middle" font-size="12" fill="#2D2926">Reaction time</text>
+  <line x1="671" y1="1250" x2="799" y2="1250" stroke="#2D2926" stroke-width="1" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <text x="735.0" y="1264" text-anchor="middle" font-size="12" fill="#2D2926">10 days</text>
+  <rect x="40" y="1272" width="380" height="48" fill="#E3E0DB"/>
+  <rect x="420" y="1272" width="120" height="48" fill="#F2AF40"/>
+  <rect x="540" y="1272" width="130" height="48" fill="#8F1F40"/>
+  <rect x="670" y="1272" width="130" height="48" fill="#126365"/>
+  <line x1="40" y1="1150" x2="40" y2="1326" stroke="#2D2926" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="420" y1="1232" x2="420" y2="1326" stroke="#2D2926" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="540" y1="1232" x2="540" y2="1326" stroke="#2D2926" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="670" y1="1226" x2="670" y2="1336" stroke="#2D2926" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <line x1="800" y1="1144" x2="800" y2="1398" stroke="#2D2926" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <rect x="662" y="1342" width="16" height="11" rx="1.5" fill="#FFFFFF" stroke="#2D2926" stroke-width="1.2"/><path d="M662,1343 L670,1349 L678,1343" fill="none" stroke="#2D2926" stroke-width="1.2"/>
+  <text x="670" y="1372" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Notification</text>
+  <text x="670" y="1387" text-anchor="middle" font-size="12" fill="#2D2926">automatic</text>
+  <rect x="792" y="1404" width="16" height="11" rx="1.5" fill="#FFFFFF" stroke="#2D2926" stroke-width="1.2"/><path d="M792,1405 L800,1411 L808,1405" fill="none" stroke="#2D2926" stroke-width="1.2"/>
+  <text x="800" y="1434" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Notification</text>
+  <text x="800" y="1449" text-anchor="middle" font-size="12" fill="#2D2926">automatic, if configured</text>
+</svg>

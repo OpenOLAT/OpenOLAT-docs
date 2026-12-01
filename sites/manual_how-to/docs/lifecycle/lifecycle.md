@@ -224,7 +224,7 @@ For accounts, the first step is called deactivation. In addition, accounts have 
 **Automatic user lifecycle**
 
 - [x] By system administrators: general activation and configuration in the system administration under `Administration > Life cycles > User`
-- [x] By anyone who has access to the user management: find accounts without a login under `User management > Delete user > Tab "Users with no activity"`, deactivate them manually under `User management > "Account of the person" > Tab "Account"`, delete them manually under `User management > Delete user`
+- [x] By anyone who has access to the user management: find accounts without a login under `User management > Delete user > Tab "Accounts without activity"`, deactivate them manually under `User management > "Account of the person" > Tab "Account"`, delete them manually under `User management > Delete user`
 - [x] Configure the notification of the affected persons
 
 **Implementation life cycle**
@@ -240,7 +240,7 @@ For accounts, the first step is called deactivation. In addition, accounts have 
 [Delete (a course or learning resource) >](../../manual_user/learningresources/Course_Delete.md)<br>
 [Automatic Course Life Cycle >](../../manual_admin/administration/Automatic_Course_Lifecycle.md)<br>
 [Manage user settings >](../../manual_admin/usermanagement/Configure_User.md)<br>
-[Life cycles - Overview >](../../manual_admin/administration/Life_cycles_-_Administration/index.md)<br>
+[Life cycles: Overview >](../../manual_admin/administration/Life_cycles_-_Administration/index.md)<br>
 [Course Planner: Implementations >](../../manual_user/area_modules/Course_Planner_Implementations.md)
 
 **Further reading**<br>

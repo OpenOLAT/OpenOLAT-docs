@@ -102,7 +102,7 @@ Anyone who wants to get back a course that the run has moved to the trash finds 
 [How do I manage life cycles of groups, courses or user accounts? >](../../manual_how-to/lifecycle/lifecycle.md)
 
 **Further reading**<br>
-[Life cycles - Overview >](Life_cycles_-_Administration/index.md)<br>
+[Life cycles: Overview >](Life_cycles_-_Administration/index.md)<br>
 [Automatic Group Life Cycle >](Automatic_Group_Lifecycle.md)<br>
 [Authoring - Overview >](../../manual_user/area_modules/Authoring/index.md)
 

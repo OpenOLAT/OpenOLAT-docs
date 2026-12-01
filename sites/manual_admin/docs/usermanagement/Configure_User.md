@@ -102,7 +102,7 @@ Besides the number of days, both periods also name the date on which the step fa
 
 "Last login", "Reactivation date" and "Inactivation date" also appear further up in the tab, there with the time. This section gives them with the date only.
 
-"Days until inactivation" only appears when the toggle "Deactivate user after inactivity" is active, "Days until deletion" only when the toggle "Delete inactive user" is active. System administrators find both toggles in the system administration under:<br>
+"Days until inactivation" only appears when the toggle "Deactivate accounts after inactivity" is active, "Days until deletion" only when the toggle "Delete inactive accounts" is active. System administrators find both toggles in the system administration under:<br>
 `Administration > Life cycles > User`
 
 If the toggles are off, no automatic process takes effect and the periods are omitted.
@@ -405,7 +405,7 @@ OpenOlat only shows the tab when the [correction workflow](../administration/e-A
 [Personal Configuration: Profile >](../../manual_user/personal_menu/Profile/index.md)<br>
 [Module Organisations >](../administration/Modules_Organisations.md)<br>
 [Personal Configuration: Settings >](../../manual_user/personal_menu/Settings.md)<br>
-[Life cycles - Overview >](../administration/Life_cycles_-_Administration/index.md)<br>
+[Life cycles: Overview >](../administration/Life_cycles_-_Administration/index.md)<br>
 [Assign roles >](Assign_roles.md)<br>
 [Self-registration >](../administration/Login_Self-Registration.md)<br>
 [Password and Authentication >](../administration/Login_Password_and_Authentication.md)<br>

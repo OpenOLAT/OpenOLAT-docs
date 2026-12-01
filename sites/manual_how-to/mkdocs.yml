@@ -51,6 +51,6 @@ nav:
     - How can I run a survey at the end of a course?: "survey/survey.md"
   - Adjust OpenOlat:
     - Reduce storage consumption: "reduce_storage_consumption/reduce_storage_consumption.md"
-    - Lifecycle management: "lifecycle/lifecycle.md"
+    - Life cycle management: "lifecycle/lifecycle.md"
     - How to customize the course design with CSS: "css/css.md"
     - How do I use the language adaptation tool?: "language_adaption_tool/language_adaption_tool.md"

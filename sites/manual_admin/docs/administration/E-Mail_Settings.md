@@ -140,7 +140,7 @@ We recommend switching on only "Include" in this row. "Mandatory", "Admin only" 
 [Course Planner: Certification programs >](../../manual_user/area_modules/Course_Planner_Certification_Programs.md)<br>
 [Members management >](../../manual_user/learningresources/Members_management.md)<br>
 [e-Assessment Administration: Test >](e-Assessment_Test.md)<br>
-[Life cycles - Overview >](Life_cycles_-_Administration/index.md)<br>
+[Life cycles: Overview >](Life_cycles_-_Administration/index.md)<br>
 [Automatic Group Life Cycle >](Automatic_Group_Lifecycle.md)<br>
 [How do I use the language adaptation tool? >](../../manual_how-to/language_adaption_tool/language_adaption_tool.md)<br>
 [Personal Configuration: Profile >](../../manual_user/personal_menu/Profile/index.md)<br>
