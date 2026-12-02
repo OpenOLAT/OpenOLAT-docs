@@ -11,7 +11,7 @@ There are two variants of OpenOlat courses: conventional courses and [learning p
 
 ## How can you get started? {: #how_to_start}
 
-It is best to first get an overview of the entire [course cycle](General_Information/index.md) and then go on to look at the individual areas. The specific [course elements](Course_Elements/index.md) you can use to build courses are explained in detail in a separate chapter. The course structure is created in the course editor for both learning path courses and conventional courses.
+It is best to first get an overview of the entire [course cycle](General_Information/index.md) and then go on to look at the individual areas. The specific [course elements](Course_Elements/index.md) you can use to build courses are explained in detail in a separate chapter. You build the course structure in the course editor, for learning path courses as for conventional courses.
 
 You choose the course design in the "Create course" dialog: "With learning path" and "With learning progress" result in a learning path course, "Classic" in a conventional course.
 
@@ -63,19 +63,36 @@ Independently of changing the usage, you can use the course's tools menu to crea
 
 [To the top of the page ^](#creating_course)
 
+---
+
+## Course from template [:octicons-tag-16:{ title="from Release 20.2 (OO-8897)" }](https://track.frentix.com/issue/OO-8897) {: #course_from_template}
+
+If you or your organisation have prepared templates, you create a new course directly from one of them and save building it from scratch. You start in the authoring area with the entry "Course from template" in the "Create" menu:<br>
+`Authoring > Create > Course from template`
+
+A template is a course with the [usage](#purpose) "Template". A wizard guides you through two steps: in the step "Template" you select the template, in the step "Settings" you give the new course a title, a reference and an execution period, among other things. OpenOlat creates the course as a copy, the template itself remains unchanged. Available are the templates you own or manage and templates that are released to authors for copying (option "copy" in the [access configuration](Access_configuration.md)). You create a template of your own from an existing course, see [Save (a course) as template](Course_Copy_Template.md).
+
+[To the top of the page ^](#creating_course)
+
 
 ---
 
 
 ## Further information {: #further_information}
 
+**Mentioned on this page**<br>
 [Learning path course - Overview >](Learning_path_course/index.md)<br>
 [Learning path course - Participant view >](Learning_path_course_Participant_view.md)<br>
 [General Information >](General_Information/index.md)<br>
 [Course elements at a glance >](Course_Elements/index.md)<br>
 [Creating learning path courses >](Creating_learning_path_courses.md)<br>
 [Deleting, Moving and Copying Course Elements >](Deleting_Moving_and_Copying_Course_Elements.md)<br>
+[Access configuration >](Access_configuration.md)<br>
 [Save (a course) as template >](Course_Copy_Template.md)
+
+**Further reading**<br>
+[Learning resources >](index.md)<br>
+[Authoring - Overview >](../area_modules/Authoring/index.md)
 
 **youtube**<br>
 [Voraussetzungen für Autoren](<https://www.youtube.com/embed/L0jc_LBKXLE>)<br>

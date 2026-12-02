@@ -15,6 +15,10 @@ In the course | Course element "Blog" or tool "Blog" in the course toolbar
 
 The term "Blog" is short for "Weblog", composed of "Web" for the World Wide Web and "Log" for logbook. Many people run a blog as an online journal for professional or personal information. As a learning resource, you create the blog once and embed it in one or more courses: as a [course element](../Course_Elements/index.md), that is an item in the course menu, or via the toolbar, the bar with the course tools at the top of the course. Participants subscribe to a blog to be notified of new entries. If the toggles "Posts are rateable" and "Posts are commentable" are switched on in the learning resource under `Blog > Administration > Settings > Tab "Options"`, they rate the entries and write comments on them.
 
+Who writes entries is set in the course element: in a new course element "Blog", coaches and participants write entries in addition to the owners; in a blog in the toolbar, the owners and coaches of the course.
+
+In the authoring area, in the course menu and in the toolbar, you recognise the blog by its own blog icon :o_icon_o_FileResource-BLOG_icon:. The megaphone icon :o_icon_o_infomsg_icon: belongs to the [info messages](../Course_Element_Notifications.md).
+
 ## Pages about the blog {: #pages}
 
 These pages describe the blog, in the order of the navigation:

@@ -2,46 +2,68 @@
 
 Kurse, Tests, Wikis, Formulare und weitere Inhalte legen Sie in OpenOlat als [Lernressourcen](General_Functions_Concept.de.md) im [Autorenbereich](../area_modules/Authoring/index.de.md) an. Eine Lernressource ist ein solches Inhaltsobjekt mit Metadaten, Besitzer:innen und einem Lebenszyklus. Die meisten Lernressourcen binden Sie über einen [Kursbaustein](Course_Elements/index.de.md) in einen Kurs ein, Glossar und Ressourcenordner über die Kurseinstellungen. Viele Typen erstellen Sie direkt im Menü "Erstellen" des Autorenbereichs, [weitere Lernressourcen](#further_learningresources) laden Sie über "Datei importieren" hoch.
 
-Jeder Typ hat auf dieser Seite einen eigenen Abschnitt, unter dem Titel steht das Symbol des Typs. Mit demselben Symbol erscheint die Lernressource im Autorenbereich in der Spalte "Typ". Zeigen Sie mit der Maus auf das Symbol, nennt OpenOlat den Namen des Typs.
+Suchen Sie die passende Lernressource für Ihr Vorhaben, nennen Ihnen die Tabellen unten jeden Typ mit seinem Symbol, seinem Zweck in einem Satz und, wo es ihn gibt, dem Kursbaustein oder der Einstellung, die ihn in den Kurs bringt. Mit demselben Symbol erscheint die Lernressource im Autorenbereich in der Spalte "Typ". Zeigen Sie mit der Maus auf das Symbol, nennt OpenOlat den Namen des Typs.
 
 ![Aufgeklapptes Menü Erstellen mit den direkt erstellbaren Lernressourcen-Typen von Kurs bis PowerPoint, jeder Eintrag mit seinem Symbol, daneben der Button Datei importieren](assets/learning_resources_v2_de.png){ class="shadow lightbox" title="Menü Erstellen im Autorenbereich · 2026.11.10" }
 
 ---
 
-## Kurs {: #course}
+## Lernressourcen im Menü "Erstellen" {: #create_menu}
 
-![Eintrag Kurs mit dem Würfel-Symbol markiert](assets/learning_resource_course_v2_de.png){ width="192" class="aside-right lightbox" title="Menü Erstellen im Autorenbereich · 2026.11.10" }
+Diese Lernressourcen legen Sie direkt im Autorenbereich an:<br>
+`Autorenbereich > Erstellen`
 
-:o_icon_o_CourseModule_icon:
+Das Menü "Erstellen" sehen Sie mit der [Rolle](../basic_concepts/Roles/index.de.md) Autor:in, Lernressourcenverwalter:in oder Administrator:in. Den Eintrag "Wiki" zeigt es, wenn die System-Administration das [Modul Wiki](../../manual_admin/administration/Modules/index.de.md#wiki) eingeschaltet hat, den Eintrag "Portfolio 2.0 Vorlage", wenn das Modul [ePortfolio 2.0](../../manual_admin/administration/eAssessment_ePortfolio.de.md) eingeschaltet ist. Word, Excel und PowerPoint stehen im Menü, wenn die System-Administration einen [Dokumenteneditor](../../manual_admin/administration/External_Tools_-_Administration/index.de.md#dokumenteneditoren) eingeschaltet, dort die Bearbeitung zugelassen und die Verwendung des Editors nicht auf Rollen eingeschränkt hat, die Sie nicht haben. Fehlt Ihnen ein Eintrag, wenden Sie sich an Ihre Organisation.
 
-Ein OpenOlat-Kurs dient als reiner Online-Kurs oder begleitet Vorlesungen, Seminare und andere Präsenzveranstaltungen. Er fasst beliebig viele Kursbausteine in einer Struktur zusammen. So setzen Sie verschiedene didaktische Konzepte um, etwa Webquests, Gruppenpuzzles, kooperative Online-Seminare, problembasiertes Lernen oder spielbasierte Ansätze.
+Die Tabellen folgen der Reihenfolge des Menüs "Erstellen". Die Oberfläche trennt die Einträge mit Linien in Gruppen, zeigt aber keine Gruppentitel; die fetten Titel unten sagen, wozu eine Gruppe dient.
 
-Steckbrief und Kurszyklus vom Anlegen bis zum Löschen finden Sie auf der Seite [Allgemeines](General_Information/index.de.md) zum Kurs. Wie Sie Kurse erstellen, erfahren Sie im Kapitel ["Kurs erstellen"](Creating_Course.de.md). Details zu Kursbausteinen und dem Kurseditor erfahren Sie im Kapitel ["Kursbausteine im Überblick"](Course_Elements/index.de.md).
+**Kurse anlegen**
 
-Haben Sie oder Ihre Organisation Templates vorbereitet, erstellen Sie daraus direkt einen neuen Kurs: mit dem Eintrag "Kurs aus Template" im Menü "Erstellen". Ein Template ist ein Kurs mit dem Verwendungszweck "Template". Ein Assistent führt Sie in zwei Schritten: Im Schritt "Template" wählen Sie das Template, im Schritt "Einstellungen" geben Sie dem neuen Kurs unter anderem Titel, Kennzeichen und Durchführungszeitraum. OpenOlat legt den Kurs als Kopie an, das Template selbst bleibt unverändert. Zur Auswahl stehen die Templates, die Sie besitzen oder verwalten, und Templates, die für Autor:innen zum Kopieren freigegeben sind. Mehr zum Verwendungszweck "Template" erfahren Sie im Kapitel ["Kurs erstellen"](Creating_Course.de.md#purpose). [:octicons-tag-16:{ title="ab Release 20.2 (OO-8897)" }](https://track.frentix.com/issue/OO-8897)
+| Lernressource | Wozu |
+|---|---|
+| <a id="course"></a>:o_icon_o_CourseModule_icon: [Kurs](General_Information/index.de.md) | Fasst Kursbausteine in einer Struktur zusammen, als reiner Online-Kurs oder als Begleitung von Präsenzveranstaltungen. |
+| :o_icon_o_CourseModuleTemplate_icon: [Kurs aus Template](Creating_Course.de.md#course_from_template) | Legt einen neuen Kurs als Kopie eines Templates an; das Template bleibt unverändert. Das Template-Symbol steht nur im Menü "Erstellen": In der Spalte "Typ" tragen Kurs und Template dasselbe Kurssymbol, ein Template erkennen Sie in der Spalte "Verwendungszweck" am Wert "Template". |
 
+**Wissen prüfen**
+
+| Lernressource | Wozu |
+|---|---|
+| <a id="test"></a>:o_icon_o_FileResource-IMSQTI21_icon: [Test](Test/index.de.md) | Prüft Wissen in Prüfungen oder zum Üben, im Standardformat IMS QTI 2.1; im Kurs für Prüfungen mit dem Kursbaustein "Test", zum Üben mit "Selbsttest" oder "Übung". |
+
+**Befragen und Dateien teilen**
+
+| Lernressource | Wozu |
+|---|---|
+| <a id="form"></a>:o_icon_o_FileResource-FORM_icon: [Formular](Form/index.de.md) | Sammelt Antworten für Umfragen, Selbsteinschätzungen oder eine Rubrik-Bewertung; im Kurs mit den Kursbausteinen "Formular" und "Umfrage". |
+| <a id="resource_folder"></a>:o_icon_o_FileResource-SHAREDFOLDER_icon: [Ressourcenordner](Resource_Folder.de.md) | Stellt dieselben Dateien in mehreren Kursen bereit; eingebunden unter `Kurs > Administration > Einstellungen > Tab "Optionen"`. |
+
+**Inhalte veröffentlichen und gemeinsam schreiben**
+
+| Lernressource | Wozu |
+|---|---|
+| <a id="blog"></a>:o_icon_o_FileResource-BLOG_icon: [Blog](Blog/index.de.md) | Veröffentlicht Einträge in zeitlicher Folge, etwa als Online-Journal; im Kurs mit dem Kursbaustein "Blog", in dem standardmässig auch Teilnehmende Einträge schreiben, oder in der Toolbar, der Werkzeugleiste oben im Kurs. Einen externen Blog binden Sie über "Per URL einbinden" neben "Datei importieren" als Lernressource ein. |
+| <a id="podcast"></a>:o_icon_o_FileResource-PODCAST_icon: [Podcast](Podcast/index.de.md) | Stellt Audio- und Videodateien als Episoden bereit; im Kurs mit dem Kursbaustein "Podcast". Einen externen Podcast binden Sie über "Per URL einbinden" neben "Datei importieren" als Lernressource ein. |
+| :o_icon_o_FileResource-IMSCP_icon: [CP-Lerninhalt](#cp-content) | Lerninhalt im Standardformat IMS Content Packaging, auch in anderen Lernplattformen nutzbar; im Kurs mit dem Kursbaustein "CP-Lerninhalt". |
+| <a id="wiki"></a>:o_icon_o_FileResource-WIKI_icon: [Wiki](Wiki.de.md) | Lässt mehrere Personen gemeinsam Seiten schreiben und überarbeiten, etwa als Wissensbasis; im Kurs mit dem Kursbaustein "Wiki" oder in der Toolbar. |
+
+**Lernen begleiten**
+
+| Lernressource | Wozu |
+|---|---|
+| :o_icon_o_BinderTemplate_icon: [Portfolio 2.0 Vorlage](#portfolio) | Enthält die Aufgaben einer Mappe, die Teilnehmende im Kurs bearbeiten; im Kurs mit dem Kursbaustein "Portfolioaufgabe". |
+| <a id="glossary"></a>:o_icon_o_FileResource-GLOSSARY_icon: [Glossar](Glossary/index.de.md) | Sammelt Begriffe mit Definitionen und zeigt sie direkt im Lerninhalt; eingebunden in den Kurseinstellungen, Tabs "Optionen" und "Toolbar". Im Autorenbereich trägt das Glossar das Symbol eines Doktorhuts. |
+
+**Office-Dokumente** (nur mit eingeschaltetem Dokumenteneditor)
+
+| Lernressource | Wozu |
+|---|---|
+| :o_icon_o_FileResource-DOC_icon: :o_icon_o_FileResource-XLS_icon: :o_icon_o_FileResource-PPT_icon: [Word, Excel, PowerPoint](#files) | Erstellt ein Office-Dokument direkt in OpenOlat als Lernressource. |
 
 [Zum Seitenanfang ^](#learning_resources)
 
 ---
 
-## Test {: #test}
-
-![Eintrag Test mit dem Stift-Symbol markiert](assets/learning_resource_test_v2_de.png){ width="192" class="aside-right lightbox" title="Menü Erstellen im Autorenbereich · 2026.11.10" }
-
-:o_icon_o_FileResource-IMSQTI21_icon:
-
-Tests setzen Sie für Prüfungen und zum Üben ein. Im Kursbaustein "Test" sehen Besitzer:innen und Betreuer:innen die Resultate der Teilnehmenden, im Kursbaustein "Selbsttest" speichert OpenOlat alle Eingaben anonym. Jeder Test liegt im standardisierten Format IMS QTI 2.1 vor.
-
-Mehr Informationen zum Einsatz und zur Erstellung von Tests finden Sie im Kapitel ["Tests erstellen"](Test/index.de.md).
-
-[Zum Seitenanfang ^](#learning_resources)
-
----
-
-## CP-Lerninhalt {: #cp-content}
-
-![Eintrag CP-Lerninhalt mit dem Archiv-Symbol markiert](assets/learning_resource_cp-content_v2_de.png){ width="192" class="aside-right lightbox" title="Menü Erstellen im Autorenbereich · 2026.11.10" }
+### CP-Lerninhalt {: #cp-content}
 
 :o_icon_o_FileResource-IMSCP_icon:
 
@@ -53,82 +75,7 @@ Im Autorenbereich zeigt OpenOlat CP-Lerninhalte mit dem Symbol eines Archivs. Da
 
 ---
 
-## Wiki {: #wiki}
-
-![Eintrag Wiki mit dem Globus-Symbol markiert](assets/learning_resource_wiki_v2_de.png){ width="192" class="aside-right lightbox" title="Menü Erstellen im Autorenbereich · 2026.11.10" }
-
-:o_icon_o_FileResource-WIKI_icon:
-
-In einem Wiki erstellen mehrere Personen gemeinsam Inhalte. Ein Wiki dient für Gruppenarbeiten, als Dokumentationswerkzeug oder als Wissensbasis für Studien- und Projektarbeiten.
-
-Steckbrief und Erstellung des Wikis beschreibt die Seite ["Wiki"](../learningresources/Wiki.de.md). Wie Sie im Wiki Inhalte erstellen und sinnvoll arbeiten, erfahren Sie im Kapitel [Kursbaustein "Wiki"](../learningresources/Course_Element_Wiki.de.md).
-
-[Zum Seitenanfang ^](#learning_resources)
-
----
-
-## Podcast {: #podcast}
-
-![Eintrag Podcast mit dem Podcast-Symbol markiert](assets/learning_resource_podcast_v2_de.png){ width="192" class="aside-right lightbox" title="Menü Erstellen im Autorenbereich · 2026.11.10" }
-
-:o_icon_o_FileResource-PODCAST_icon:
-
-In einem Podcast stellen Sie Audio- und Videodateien als Episoden in OpenOlat bereit. Teilnehmende hören oder sehen die Episoden direkt in OpenOlat oder abonnieren den Podcast über Dienste wie iTunes und laden die Episoden auf mobile Geräte. Sind Bewertungen und Kommentare eingeschaltet, bewerten und kommentieren Teilnehmende die Episoden. In einen Kurs binden Sie einen Podcast mit dem Kursbaustein "Podcast" ein.
-
-Weitere Informationen zum Thema Podcast finden Sie im Kapitel ["Podcast: Übersicht"](Podcast/index.de.md).
-
-[Zum Seitenanfang ^](#learning_resources)
-
----
-
-## Blog {: #blog}
-
-![Eintrag Blog mit dem Blog-Symbol markiert](assets/learning_resource_blog_v2_de.png){ width="192" class="aside-right lightbox" title="Menü Erstellen im Autorenbereich · 2026.10.27" }
-
-:o_icon_o_FileResource-BLOG_icon:
-
-In einem Blog veröffentlichen Sie fachbezogene oder persönliche Informationen in zeitlicher Folge, etwa als Online-Tagebuch oder Online-Journal. Sind Bewertungen und Kommentare eingeschaltet, bewerten und kommentieren Teilnehmende die Einträge.
-
-Im Autorenbereich, im Kursmenü und in der Toolbar trägt der Blog ein eigenes Blog-Symbol. Das Megafon-Symbol gehört zu den [Mitteilungen](Course_Element_Notifications.de.md).
-
-Steckbrief und Funktionen des Blogs beschreibt die Seite [Blog: Übersicht](Blog/index.de.md), den Kursbaustein die Seite [Kursbaustein "Blog"](../learningresources/Course_Element_Blog.de.md). Wie Sie einen Blog erstellen und in Ihren Kurs einbinden, zeigt die Anleitung [Wie erstelle ich einen Blog?](../../manual_how-to/blog/blog.de.md).
-
-[Zum Seitenanfang ^](#learning_resources)
-
----
-
-## Ressourcenordner {: #resource_folder}
-
-![Eintrag Ressourcenordner mit dem Symbol eines geöffneten Ordners markiert](assets/learning_resource_resource_folder_v2_de.png){ width="192" class="aside-right lightbox" title="Menü Erstellen im Autorenbereich · 2026.11.10" }
-
-:o_icon_o_FileResource-SHAREDFOLDER_icon:
-
-Mit einem Ressourcenordner nutzen Sie dieselben Dateien, etwa Inhalte, Informationen oder Grafiken, in mehreren Kursen, ohne sie mehrfach anzulegen. Im verknüpften Kurs erscheint der Ressourcenordner im [Ablageordner](Storage_folder.de.md) des Kurses als Unterordner `_sharedfolder` mit allen Dateien darin. Ändern Sie eine Datei im Ressourcenordner, gilt die Änderung in allen verknüpften Kursen. Einen Ressourcenordner binden Sie in den Kurseinstellungen ein, einen je Kurs:<br>
-`Kurs > Administration > Einstellungen > Tab "Optionen"`
-
-Details beschreibt die Seite [Kurseinstellungen - Tab Optionen](Course_Settings_Options.de.md), den Steckbrief die Seite [Ressourcenordner](Resource_Folder.de.md).
-
-[Zum Seitenanfang ^](#learning_resources)
-
----
-
-## Formular {: #form}
-
-![Eintrag Formular mit dem Schieberegler-Symbol markiert](assets/learning_resource_form_v2_de.png){ width="192" class="aside-right lightbox" title="Menü Erstellen im Autorenbereich · 2026.11.10" }
-
-:o_icon_o_FileResource-FORM_icon:
-
-Formulare setzen Sie in OpenOlat zum Beispiel für Umfragen, Datenerhebungen, Selbsteinschätzungen, Fragebogen oder Rubrikbewertung ein. Zum Einsatz kommen sie im Kursbaustein "Formular", im Kursbaustein "Umfrage" oder als Rubrikbewertung im Kursbaustein "Bewertung" oder Kursbaustein "Aufgabe".
-
-Mehr Informationen zum Einsatz und zur Erstellung von Formularen für Umfragen, Rubriks usw. finden Sie im Kapitel [Formulare erstellen](Form/index.de.md).
-
-[Zum Seitenanfang ^](#learning_resources)
-
----
-
-## Portfolio 2.0 Vorlage [:octicons-tag-16:{ title="ab Release 11.0 (OO-2304)" }](https://track.frentix.com/issue/OO-2304) {: #portfolio}
-
-![Eintrag Portfolio 2.0 Vorlage mit dem Aktentaschen-Symbol markiert](assets/learning_resource_portfolio_v2_de.png){ width="192" class="aside-right lightbox" title="Menü Erstellen im Autorenbereich · 2026.11.10" }
+### Portfolio 2.0 Vorlage [:octicons-tag-16:{ title="ab Release 11.0 (OO-2304)" }](https://track.frentix.com/issue/OO-2304) {: #portfolio}
 
 :o_icon_o_BinderTemplate_icon:
 
@@ -138,29 +85,23 @@ Eine Portfolio 2.0 Vorlage enthält die Aufgaben für ein Portfolio-Assessment. 
 
 ---
 
-## Glossar {: #glossary}
+## Weitere Lernressourcen {: #further_learningresources}
 
-![Eintrag Glossar mit dem Doktorhut-Symbol markiert](assets/learning_resource_glossary_v2_de.png){ width="192" class="aside-right lightbox" title="Menü Erstellen im Autorenbereich · 2026.11.10" }
+Suchen Sie SCORM, ein Video oder eine PDF-Datei im Menü "Erstellen" vergeblich, bringen Sie die Datei über "Datei importieren" im Autorenbereich in OpenOlat:<br>
+`Autorenbereich > Datei importieren`
 
-:o_icon_o_FileResource-GLOSSARY_icon:
+Die folgenden Lernressourcen bringen Sie auf diesem Weg in OpenOlat, ein Video auch über "Per URL einbinden" im Menü neben "Datei importieren". Ebenso importieren Sie exportierte Lernressourcen der Typen aus dem Menü "Erstellen". Die Schritte beschreibt der Abschnitt [Lernressourcen importieren](../area_modules/authoring_new_course.de.md#lernressourcen-importieren).
 
-In einem Glossar sammeln Sie Begriffe mit ihren Definitionen, alphabetisch sortiert. Ist das Glossar in einen Kurs eingebunden, zeigt OpenOlat die Definition eines Begriffs direkt im Lerninhalt, zum Beispiel in den Kursbausteinen "Seite" und "HTML-Seite". Glossare lassen sich so konfigurieren, dass auch Teilnehmende Begriffe ergänzen.
-
-Ein Glossar binden Sie in den Kurseinstellungen in zwei Schritten ein. Wählen Sie es zuerst mit "Glossar wählen" aus:<br>
-`Kurs > Administration > Einstellungen > Tab "Optionen"`<br>
-Schalten Sie danach die Checkbox "Glossar" ein, damit es in der Toolbar des Kurses erscheint:<br>
-`Kurs > Administration > Einstellungen > Tab "Toolbar"`
-
-Den Steckbrief finden Sie auf der Seite [Glossar](Glossary/index.de.md). Weitere Infos zur [Erstellung](../learningresources/Glossary_create.de.md) und [Verwendung](../learningresources/Glossary_usage.de.md) von Glossaren finden Sie in den entsprechenden Kapiteln.
+| Lernressource | Wozu |
+|---|---|
+| :o_icon_o_FileResource-SCORMCP_icon: [SCORM 1.2](#scorm) | Lerninhalt im Standardformat SCORM 1.2, als Paket importiert; im Kurs mit dem Kursbaustein "SCORM 1.2". |
+| :o_icon_o_FileResource-VIDEO_icon: [Video](Learning_resource_Video.de.md) | Video im Format MP4, über "Datei importieren" oder "Per URL einbinden"; im Kurs mit den Kursbausteinen "Video" und "Videoaufgabe". |
+| :o_icon_o_FileResource-SOUND_icon: [Audio](#audio) | Audiodatei als Lernressource. |
+| :o_icon_o_FileResource-FILE_icon: [Weitere Dateien](#files) | PDF, Bild, Film in Formaten wie AVI oder MPEG, Animation und andere Dateien als Lernressource. |
 
 [Zum Seitenanfang ^](#learning_resources)
 
 ---
-
-## Weitere Lernressourcen {: #further_learningresources}
-
-Die folgenden Lernressourcen bringen Sie meist über "Datei importieren" im Autorenbereich in OpenOlat.
-
 
 ### SCORM 1.2 {: #scorm}
 
@@ -174,7 +115,7 @@ Einen SCORM-Lerninhalt bringen Sie als Paket über "Datei importieren" in OpenOl
 
 ---
 
-### Audio
+### Audio {: #audio}
 
 :o_icon_o_FileResource-SOUND_icon:
 
@@ -184,19 +125,7 @@ Audiodateien bringen Sie über "Datei importieren" als Lernressource in OpenOlat
 
 ---
 
-### Video [:octicons-tag-16:{ title="ab Release 10.5 (OO-725)" }](https://track.frentix.com/issue/OO-725)
-
-:o_icon_o_FileResource-VIDEO_icon:
-
-OpenOlat verwendet Video-Lerninhalt im MPEG-4-Format mit der Dateiendung MP4. Eine Lernressource Video fügen Sie über "Datei importieren" oder "Per URL einbinden" hinzu und konfigurieren sie danach weiter: Untertitel in mehreren Sprachen, Quiz, Anmerkungen und Kapitel. Generelle Informationen finden Sie im Kapitel [Lernressource: Video](../learningresources/Learning_resource_Video.de.md).
-
-[Zum Seitenanfang ^](#learning_resources)
-
----
-
-### Lernressourcen vom Typ Datei und andere Dateien
-
-![Einträge Word, Excel und PowerPoint mit ihren Dateisymbolen am Ende des Menüs Erstellen im Autorenbereich markiert](assets/learning_resource_file_v2_de.png){ width="192" class="aside-right lightbox" title="Menü Erstellen im Autorenbereich · 2026.11.10" }
+### Lernressourcen vom Typ Datei und andere Dateien {: #files}
 
 Über "Datei importieren" bringen Sie weitere Dateitypen als Lernressource in OpenOlat, etwa PDF-, PowerPoint-, Excel- und Word-Dateien sowie Bilder, Musik und Animationen.
 

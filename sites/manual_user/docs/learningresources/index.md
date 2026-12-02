@@ -2,46 +2,68 @@
 
 In OpenOlat, you create courses, tests, wikis, forms and other content as [learning resources](General_Functions_Concept.md) in the [authoring area](../area_modules/Authoring/index.md). A learning resource is such a content object with metadata, owners and a life cycle. You embed most learning resources in a course via a [course element](Course_Elements/index.md), the glossary and the resource folder via the course settings. You create many types directly in the "Create" menu of the authoring area, and you upload [further learning resources](#further_learningresources) via "Import file".
 
-Each type has its own section on this page, with the icon of the type below the title. The learning resource appears with the same icon in the "Type" column of the authoring area. If you point to the icon with the mouse, OpenOlat shows the name of the type.
+If you are looking for the right learning resource for your project, the tables below show each type with its icon, its purpose in one sentence and, where there is one, the course element or setting that brings it into the course. The learning resource appears with the same icon in the "Type" column of the authoring area. If you point to the icon with the mouse, OpenOlat shows the name of the type.
 
 ![Expanded Create menu with the learning resource types that can be created directly, from Course to PowerPoint, each entry with its icon, next to it the button Import file](assets/learning_resources_v2_en.png){ class="shadow lightbox" title="Create menu in the authoring area · 2026.11.10" }
 
 ---
 
-## Course {: #course}
+## Learning resources in the "Create" menu {: #create_menu}
 
-![Entry Course with the cube icon highlighted](assets/learning_resource_course_v2_en.png){ width="202" class="aside-right lightbox" title="Create menu in the authoring area · 2026.11.10" }
+You create these learning resources directly in the authoring area:<br>
+`Authoring > Create`
 
-:o_icon_o_CourseModule_icon:
+You see the "Create" menu with the [role](../basic_concepts/Roles/index.md) author, learning resource manager or administrator. It shows the entry "Wiki" if the system administration has switched on the [Wiki module](../../manual_admin/administration/Modules/index.md#wiki), and the entry "Portfolio 2.0 template" if the module [ePortfolio 2.0](../../manual_admin/administration/eAssessment_ePortfolio.md) is switched on. Word, Excel and PowerPoint appear in the menu if the system administration has switched on a [document editor](../../manual_admin/administration/External_Tools_-_Administration/index.md#dokumenteneditoren), allowed editing there and not restricted the use of the editor to roles you do not have. If an entry is missing for you, contact your organisation.
 
-An OpenOlat course serves as an online-only course or accompanies lectures, seminars and other face-to-face events. It combines any number of course elements in a structure. This way, you implement different didactic concepts, for example webquests, group puzzles, cooperative online seminars, problem-based learning or game-based approaches.
+The tables follow the order of the "Create" menu. The user interface separates the entries into groups with lines but shows no group titles; the bold titles below say what a group is for.
 
-You find the profile and the course cycle from creation to deletion on the page [General Information](General_Information/index.md) about the course. How to create courses is explained in the chapter ["Creating Courses"](Creating_Course.md). Details on course elements and the course editor can be found in the chapter ["Course elements at a glance"](Course_Elements/index.md).
+**Setting up courses**
 
-If you or your organisation have prepared templates, you can create a new course directly from one of them: with the entry "Course from template" in the "Create" menu. A template is a course with the usage "Template". A wizard guides you through two steps: in the step "Template" you select the template, in the step "Settings" you give the new course a title, a reference and an execution period, among other things. OpenOlat creates the course as a copy, the template itself remains unchanged. Available are the templates you own or manage and templates that are released to authors for copying. More about the usage "Template" can be found in the chapter ["Creating Courses"](Creating_Course.md#purpose). [:octicons-tag-16:{ title="from Release 20.2 (OO-8897)" }](https://track.frentix.com/issue/OO-8897)
+| Learning resource | Purpose |
+|---|---|
+| <a id="course"></a>:o_icon_o_CourseModule_icon: [Course](General_Information/index.md) | Combines course elements in a structure, as an online-only course or to accompany face-to-face events. |
+| :o_icon_o_CourseModuleTemplate_icon: [Course from template](Creating_Course.md#course_from_template) | Creates a new course as a copy of a template; the template remains unchanged. The template icon appears only in the "Create" menu: in the "Type" column, course and template have the same course icon, and you recognise a template by the value "Template" in the "Usage" column. |
 
+**Testing knowledge**
+
+| Learning resource | Purpose |
+|---|---|
+| <a id="test"></a>:o_icon_o_FileResource-IMSQTI21_icon: [Test](Test/index.md) | Tests knowledge in examinations or for practice, in the standard format IMS QTI 2.1; in the course for examinations with the course element "Test", for practice with "Self-test" or "Practice". |
+
+**Surveying and sharing files**
+
+| Learning resource | Purpose |
+|---|---|
+| <a id="form"></a>:o_icon_o_FileResource-FORM_icon: [Form](Form/index.md) | Collects answers for surveys, self-assessments or a rubric assessment; in the course with the course elements "Form" and "Survey". |
+| <a id="resource_folder"></a>:o_icon_o_FileResource-SHAREDFOLDER_icon: [Resource folder](Resource_Folder.md) | Provides the same files in several courses; embedded under `Course > Administration > Settings > Tab "Options"`. |
+
+**Publishing content and writing together**
+
+| Learning resource | Purpose |
+|---|---|
+| <a id="blog"></a>:o_icon_o_FileResource-BLOG_icon: [Blog](Blog/index.md) | Publishes entries in chronological order, for example as an online journal; in the course with the course element "Blog", in which participants also write entries by default, or in the toolbar, the bar with the course tools at the top of the course. You embed an external blog as a learning resource via "Embed via URL" next to "Import file". |
+| <a id="podcast"></a>:o_icon_o_FileResource-PODCAST_icon: [Podcast](Podcast/index.md) | Provides audio and video files as episodes; in the course with the course element "Podcast". You embed an external podcast as a learning resource via "Embed via URL" next to "Import file". |
+| :o_icon_o_FileResource-IMSCP_icon: [CP learning content](#cp-content) | Learning content in the standard format IMS Content Packaging, also usable in other learning platforms; in the course with the course element "CP learning content". |
+| <a id="wiki"></a>:o_icon_o_FileResource-WIKI_icon: [Wiki](Wiki.md) | Lets several people write and revise pages together, for example as a knowledge base; in the course with the course element "Wiki" or in the toolbar. |
+
+**Accompanying learning**
+
+| Learning resource | Purpose |
+|---|---|
+| :o_icon_o_BinderTemplate_icon: [Portfolio 2.0 template](#portfolio) | Contains the assignments of a binder that participants work on in the course; in the course with the course element "Portfolio task". |
+| <a id="glossary"></a>:o_icon_o_FileResource-GLOSSARY_icon: [Glossary](Glossary/index.md) | Collects terms with definitions and shows them directly in the learning content; embedded in the course settings, tabs "Options" and "Toolbar". In the authoring area, the glossary has the icon of a graduation cap. |
+
+**Office documents** (only with a document editor switched on)
+
+| Learning resource | Purpose |
+|---|---|
+| :o_icon_o_FileResource-DOC_icon: :o_icon_o_FileResource-XLS_icon: :o_icon_o_FileResource-PPT_icon: [Word, Excel, PowerPoint](#files) | Creates an Office document directly in OpenOlat as a learning resource. |
 
 [To the top of the page ^](#learning_resources)
 
 ---
 
-## Test {: #test}
-
-![Entry Test with the pen icon highlighted](assets/learning_resource_test_v2_en.png){ width="202" class="aside-right lightbox" title="Create menu in the authoring area · 2026.11.10" }
-
-:o_icon_o_FileResource-IMSQTI21_icon:
-
-You use tests for examinations and for practice. In the course element "Test", owners and coaches see the results of the participants; in the course element "Self-test", OpenOlat saves all entries anonymously. Each test is available in the standardized format IMS QTI 2.1.
-
-More information on using and creating tests can be found in the chapter ["Creating Tests"](Test/index.md).
-
-[To the top of the page ^](#learning_resources)
-
----
-
-## CP Learning Content {: #cp-content}
-
-![Entry CP learning content with the archive icon highlighted](assets/learning_resource_cp-content_v2_en.png){ width="202" class="aside-right lightbox" title="Create menu in the authoring area · 2026.11.10" }
+### CP Learning Content {: #cp-content}
 
 :o_icon_o_FileResource-IMSCP_icon:
 
@@ -53,82 +75,7 @@ In the authoring area, OpenOlat shows CP learning content with the icon of an ar
 
 ---
 
-## Wiki {: #wiki}
-
-![Entry Wiki with the globe icon highlighted](assets/learning_resource_wiki_v2_en.png){ width="202" class="aside-right lightbox" title="Create menu in the authoring area · 2026.11.10" }
-
-:o_icon_o_FileResource-WIKI_icon:
-
-In a wiki, several people create content together. A wiki serves for group work, as a documentation tool or as a knowledge base for studies and projects.
-
-The page ["Wiki"](../learningresources/Wiki.md) describes the profile of the wiki and how to create one. How to create content in a wiki and work with it efficiently is explained in the chapter [Course Element "Wiki"](../learningresources/Course_Element_Wiki.md).
-
-[To the top of the page ^](#learning_resources)
-
----
-
-## Podcast {: #podcast}
-
-![Entry Podcast with the podcast icon highlighted](assets/learning_resource_podcast_v2_en.png){ width="202" class="aside-right lightbox" title="Create menu in the authoring area · 2026.11.10" }
-
-:o_icon_o_FileResource-PODCAST_icon:
-
-In a podcast, you provide audio and video files as episodes in OpenOlat. Participants listen to or watch the episodes directly in OpenOlat or subscribe to the podcast via services such as iTunes and load the episodes onto mobile devices. If ratings and comments are switched on, participants rate and comment on the episodes. You embed a podcast in a course with the course element "Podcast".
-
-Further information on podcasts can be found in the chapter ["Podcast: Overview"](Podcast/index.md).
-
-[To the top of the page ^](#learning_resources)
-
----
-
-## Blog {: #blog}
-
-![Entry Blog with the blog icon highlighted](assets/learning_resource_blog_v2_en.png){ width="203" class="aside-right lightbox" title="Create menu in the authoring area · 2026.10.27" }
-
-:o_icon_o_FileResource-BLOG_icon:
-
-In a blog, you publish subject-related or personal information in chronological order, for example as an online diary or online journal. If ratings and comments are switched on, participants rate and comment on the entries.
-
-In the authoring area, in the course menu and in the toolbar, the blog has its own blog icon. The megaphone icon belongs to the [info messages](Course_Element_Notifications.md).
-
-The page [Blog: Overview](Blog/index.md) describes the profile and the functions of the blog, the page [Course Element "Blog"](../learningresources/Course_Element_Blog.md) the course element. How to create a blog and embed it in your course is shown in the guide [How do I create a blog?](../../manual_how-to/blog/blog.md).
-
-[To the top of the page ^](#learning_resources)
-
----
-
-## Resource Folder {: #resource_folder}
-
-![Entry Resource folder with the open folder icon highlighted](assets/learning_resource_resource_folder_v2_en.png){ width="202" class="aside-right lightbox" title="Create menu in the authoring area · 2026.11.10" }
-
-:o_icon_o_FileResource-SHAREDFOLDER_icon:
-
-With a resource folder, you use the same files, for example content, information or graphics, in several courses without creating them several times. In the linked course, the resource folder appears in the [storage folder](Storage_folder.md) of the course as the subfolder `_sharedfolder` with all its files. If you change a file in the resource folder, the change applies in all linked courses. You embed a resource folder in the course settings, one per course:<br>
-`Course > Administration > Settings > Tab "Options"`
-
-The page [Course Settings - Tab Options](Course_Settings_Options.md) describes the details, the page [Resource folder](Resource_Folder.md) the profile.
-
-[To the top of the page ^](#learning_resources)
-
----
-
-## Form {: #form}
-
-![Entry Form with the sliders icon highlighted](assets/learning_resource_form_v2_en.png){ width="202" class="aside-right lightbox" title="Create menu in the authoring area · 2026.11.10" }
-
-:o_icon_o_FileResource-FORM_icon:
-
-You use forms in OpenOlat, for example, for surveys, data collection, self-assessments, questionnaires or rubric assessment. They are used in the course element "Form", in the course element "Survey" or as rubric assessment in the course element "Assessment" or course element "Task".
-
-More information on the use and creation of forms for surveys, rubrics etc. can be found in the chapter [Creating forms](Form/index.md).
-
-[To the top of the page ^](#learning_resources)
-
----
-
-## Portfolio 2.0 Template [:octicons-tag-16:{ title="from Release 11.0 (OO-2304)" }](https://track.frentix.com/issue/OO-2304) {: #portfolio}
-
-![Entry Portfolio 2.0 template with the briefcase icon highlighted](assets/learning_resource_portfolio_v2_en.png){ width="202" class="aside-right lightbox" title="Create menu in the authoring area · 2026.11.10" }
+### Portfolio 2.0 Template [:octicons-tag-16:{ title="from Release 11.0 (OO-2304)" }](https://track.frentix.com/issue/OO-2304) {: #portfolio}
 
 :o_icon_o_BinderTemplate_icon:
 
@@ -138,29 +85,23 @@ A Portfolio 2.0 template contains the assignments for a portfolio assessment. Wi
 
 ---
 
-## Glossary {: #glossary}
+## Further learning resources {: #further_learningresources}
 
-![Entry Glossary with the graduation cap icon highlighted](assets/learning_resource_glossary_v2_en.png){ width="202" class="aside-right lightbox" title="Create menu in the authoring area · 2026.11.10" }
+If you look in vain for SCORM, a video or a PDF file in the "Create" menu, bring the file into OpenOlat via "Import file" in the authoring area:<br>
+`Authoring > Import file`
 
-:o_icon_o_FileResource-GLOSSARY_icon:
+You bring the following learning resources into OpenOlat this way, a video also via "Embed via URL" in the menu next to "Import file". You also import exported learning resources of the types from the "Create" menu. The steps are described in the section [Import learning resources](../area_modules/authoring_new_course.md#import-learning-resources).
 
-In a glossary, you collect terms with their definitions, sorted alphabetically. If the glossary is embedded in a course, OpenOlat shows the definition of a term directly in the learning content, for example in the course elements "Page" and "HTML page". Glossaries can be configured so that participants can also add terms.
-
-You embed a glossary in the course settings in two steps. First select it with "Select glossary":<br>
-`Course > Administration > Settings > Tab "Options"`<br>
-Then switch on the "Glossary" checkbox so that it appears in the toolbar of the course:<br>
-`Course > Administration > Settings > Tab "Toolbar"`
-
-You find the profile on the page [Glossary](Glossary/index.md). Further information on the [creation](../learningresources/Glossary_create.md) and [usage](../learningresources/Glossary_usage.md) of glossaries can be found in the corresponding chapters.
+| Learning resource | Purpose |
+|---|---|
+| :o_icon_o_FileResource-SCORMCP_icon: [SCORM 1.2](#scorm) | Learning content in the standard format SCORM 1.2, imported as a package; in the course with the course element "SCORM 1.2". |
+| :o_icon_o_FileResource-VIDEO_icon: [Video](Learning_resource_Video.md) | Video in the MP4 format, via "Import file" or "Embed via URL"; in the course with the course elements "Video" and "Video task". |
+| :o_icon_o_FileResource-SOUND_icon: [Audio](#audio) | Audio file as a learning resource. |
+| :o_icon_o_FileResource-FILE_icon: [Other files](#files) | PDF, image, movie in formats such as AVI or MPEG, animation and other files as a learning resource. |
 
 [To the top of the page ^](#learning_resources)
 
 ---
-
-## Further learning resources {: #further_learningresources}
-
-You usually bring the following learning resources into OpenOlat via "Import file" in the authoring area.
-
 
 ### SCORM 1.2 {: #scorm}
 
@@ -174,7 +115,7 @@ You bring SCORM learning content into OpenOlat as a package via "Import file" an
 
 ---
 
-### Audio
+### Audio {: #audio}
 
 :o_icon_o_FileResource-SOUND_icon:
 
@@ -184,19 +125,7 @@ You bring audio files into OpenOlat as a learning resource via "Import file". In
 
 ---
 
-### Video [:octicons-tag-16:{ title="from Release 10.5 (OO-725)" }](https://track.frentix.com/issue/OO-725)
-
-:o_icon_o_FileResource-VIDEO_icon:
-
-OpenOlat uses video learning content in the MPEG-4 format with the file extension MP4. You add a learning resource Video via "Import file" or "Embed via URL" and then configure it further: subtitles in several languages, quiz, annotations and chapters. General information can be found in the chapter [Learning resource: Video](../learningresources/Learning_resource_Video.md).
-
-[To the top of the page ^](#learning_resources)
-
----
-
-### Learning resources of the type file and other files
-
-![Entries Word, Excel and PowerPoint with their file icons highlighted at the end of the Create menu in the authoring area](assets/learning_resource_file_v2_en.png){ width="202" class="aside-right lightbox" title="Create menu in the authoring area · 2026.11.10" }
+### Learning resources of the type file and other files {: #files}
 
 Via "Import file", you bring further file types into OpenOlat as a learning resource, for example PDF, PowerPoint, Excel and Word files as well as images, music and animations.
 

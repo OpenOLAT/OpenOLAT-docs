@@ -11,9 +11,7 @@ Es gibt zwei Varianten von OpenOlat-Kursen: herkömmliche Kurse und [Lernpfadkur
 
 ## Wie können Sie starten? {: #how_to_start}
 
-Verschaffen Sie sich am besten zunächst einen Überblick über den gesamten
-[Kurszyklus](General_Information/index.de.md) und schauen Sie sich dann die einzelnen Bereiche an. Die konkreten [Kursbausteine](Course_Elements/index.de.md), die Sie für den Aufbau von Kursen verwenden können, werden in einem separaten Kapitel ausführlich erläutert. Die Erstellung der Kursstruktur erfolgt sowohl bei
-Lernpfadkursen als auch bei herkömmlichen Kursen im Kurseditor.
+Verschaffen Sie sich am besten zunächst einen Überblick über den gesamten [Kurszyklus](General_Information/index.de.md) und schauen Sie sich dann die einzelnen Bereiche an. Die konkreten [Kursbausteine](Course_Elements/index.de.md), die Sie für den Aufbau von Kursen verwenden können, werden in einem separaten Kapitel ausführlich erläutert. Die Kursstruktur bauen Sie bei Lernpfadkursen wie bei herkömmlichen Kursen im Kurseditor auf.
 
 Das Kursdesign wählen Sie im Dialog "Kurs erstellen": "Mit Lernpfad" und "Mit Lernfortschritt" ergeben einen Lernpfadkurs, "Klassisch" einen herkömmlichen Kurs.
 
@@ -65,19 +63,36 @@ Unabhängig vom Wechsel des Verwendungszwecks lässt sich über das Werkzeuge-Me
 
 [Zum Seitenanfang ^](#creating_course)
 
+---
+
+## Kurs aus Template [:octicons-tag-16:{ title="ab Release 20.2 (OO-8897)" }](https://track.frentix.com/issue/OO-8897) {: #course_from_template}
+
+Haben Sie oder Ihre Organisation Templates vorbereitet, erstellen Sie daraus direkt einen neuen Kurs und sparen den Aufbau von Grund auf. Sie starten im Autorenbereich mit dem Eintrag "Kurs aus Template" im Menü "Erstellen":<br>
+`Autorenbereich > Erstellen > Kurs aus Template`
+
+Ein Template ist ein Kurs mit dem [Verwendungszweck](#purpose) "Template". Ein Assistent führt Sie in zwei Schritten: Im Schritt "Template" wählen Sie das Template, im Schritt "Einstellungen" geben Sie dem neuen Kurs unter anderem Titel, Kennzeichen und Durchführungszeitraum. OpenOlat legt den Kurs als Kopie an, das Template selbst bleibt unverändert. Zur Auswahl stehen die Templates, die Sie besitzen oder verwalten, und Templates, die für Autor:innen zum Kopieren freigegeben sind (Option "kopieren" in der [Zugangskonfiguration](Access_configuration.de.md)). Ein eigenes Template legen Sie aus einem bestehenden Kurs an, siehe [Speichern (eines Kurses) als Template](Course_Copy_Template.de.md).
+
+[Zum Seitenanfang ^](#creating_course)
+
 
 ---
 
 
 ## Weiterführende Informationen {: #further_information}
 
+**Auf dieser Seite erwähnt**<br>
 [Lernpfadkurs - Überblick >](Learning_path_course/index.de.md)<br>
 [Lernpfadkurs - Teilnehmeransicht >](Learning_path_course_Participant_view.de.md)<br>
 [Allgemeines >](General_Information/index.de.md)<br>
 [Kursbausteine im Überblick >](Course_Elements/index.de.md)<br>
 [Lernpfadkurse erstellen >](Creating_learning_path_courses.de.md)<br>
 [Löschen, Verschieben und Kopieren von Kursbausteinen >](Deleting_Moving_and_Copying_Course_Elements.de.md)<br>
+[Zugangskonfiguration / Freigabe >](Access_configuration.de.md)<br>
 [Speichern (eines Kurses) als Template >](Course_Copy_Template.de.md)
+
+**Weiterführend**<br>
+[Lernressourcen >](index.de.md)<br>
+[Autorenbereich - Übersicht >](../area_modules/Authoring/index.de.md)
 
 **youtube**<br>
 [Voraussetzungen für Autoren](<https://www.youtube.com/embed/L0jc_LBKXLE>)<br>
