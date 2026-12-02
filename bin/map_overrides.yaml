@@ -172,3 +172,23 @@ overrides:
     field: man
     value: manual_user/learningresources/Course_Archiving/index
     register: 67
+  - key: integrations.lti_deployment
+    field: man
+    value: manual_admin/administration/LTI_External_tools/index
+    register: 87
+  - key: integrations.lti_tool
+    field: man
+    value: manual_admin/administration/LTI_External_tools/index
+    register: 87
+  - key: integrations.lti_shared_deployment
+    field: man
+    value: manual_admin/administration/LTI_External_tools/index#deployment_scope
+    register: 87
+  - key: integrations.lti_client_id
+    field: man
+    value: manual_admin/administration/LTI_External_tools/index
+    register: 87
+  - key: integrations.lti_deployment_id
+    field: man
+    value: manual_admin/administration/LTI_External_tools/index
+    register: 87

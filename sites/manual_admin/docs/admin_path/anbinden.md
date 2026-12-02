@@ -149,7 +149,7 @@ The installation is running. Now the things that did not matter at the start pay
 
 - **Safe Exam Browser:** [Safe Exam Browser configuration template](../administration/e-Assessment_AssessmentMgmt.md). More on the page [How do I prepare an exam with the Safe Exam Browser (SEB)?](../../manual_how-to/SEB/SEB.md).
 - **AI module:** [AI Provider](../administration/External_Tools_AI.md), [AI Feature](../administration/External_Tools_AI.md), AI settings, [AI processing pool](../administration/External_Tools_AI.md) and more.
-- **LTI:** [Platform](../administration/LTI_External_platforms.md), [Deployment](../administration/LTI_External_tools.md), [Tool](../administration/LTI_External_tools.md), [Deep Linking](../administration/LTI_Deeplinking.md) and more. More on the page [LTI 1.3 Integrations](../administration/LTI_Integrations/index.md).
+- **LTI:** [Platform](../administration/LTI_External_platforms.md), [Deployment](../administration/LTI_External_tools/index.md), [Tool](../administration/LTI_External_tools/index.md), [Deep Linking](../administration/LTI_Deeplinking.md) and more. More on the page [LTI 1.3 Integrations](../administration/LTI_Integrations/index.md).
 
 ## Further information {: #further_information}
 
@@ -163,7 +163,7 @@ The installation is running. Now the things that did not matter at the start pay
 [External Tools: Overview >](../administration/External_Tools_-_Administration/index.md)<br>
 [e-Assessment Administration: Assessment management >](../administration/e-Assessment_AssessmentMgmt.md)<br>
 [LTI - External Platforms >](../administration/LTI_External_platforms.md)<br>
-[LTI - External tools >](../administration/LTI_External_tools.md)<br>
+[LTI - External tools >](../administration/LTI_External_tools/index.md)<br>
 [LTI - Deep Linking >](../administration/LTI_Deeplinking.md)
 
 **Further reading**<br>
