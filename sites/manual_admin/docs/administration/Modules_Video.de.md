@@ -65,6 +65,7 @@ Im Tab "Fehlgeschlagene Transcodings" finden Sie die Transkodierungen, die nicht
 
 ![Liste der fehlgeschlagenen Transkodierungen ohne Einträge, darunter die Schaltfläche neu laden](assets/video_tab_failed_transcodings_v1_de.png){ class="shadow lightbox" title="Tab Fehlgeschlagene Transcodings im Modul Video" }
 
+<a id="tab-administer-transcodings"></a>
 ## Tab Transcodings verwalten {: #manage_transcodings}
 
 Im Tab "Transcodings verwalten" sehen Sie je Auflösung, wie viele Videos es gibt und wie viele davon "Extern", "Transkodiert", "Fehlgeschlagen", "Optimiert" oder "Fehlend" sind. Gezählt werden je Auflösung die Videos, deren Originalhöhe mindestens dieser Auflösung entspricht. Als "Extern" zählen Videos, die über eine URL eingebunden sind. Mit "Transkodieren" erstellt OpenOlat die fehlenden Videodateien einer Auflösung, mit "Löschen" entfernen Sie alle transkodierten Videodateien dieser Auflösung.

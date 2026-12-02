@@ -66,6 +66,7 @@ In the "Failed transcodings" tab you find the transcodings that did not succeed.
 
 ![List of failed transcodings without entries, below the refresh button](assets/video_tab_failed_transcodings_v1_en.png){ class="shadow lightbox" title="Failed transcodings tab in the Video module" }
 
+<a id="tab-administer-transcodings"></a>
 ## Tab Manage transcodings {: #manage_transcodings}
 
 In the "Manage transcodings" tab you see per resolution how many videos there are and how many of them are "External", "Transcoded", "Failed", "Optimized" or "Missing". Per resolution, the table counts the videos whose original height is at least this resolution. Videos included via a URL count as "External". With "Transcode", OpenOlat creates the missing video files of a resolution, with "Delete" you remove all transcoded video files of this resolution.
