@@ -41,9 +41,9 @@ Der Assistent zeigt die Checklisten mit ihren Titeln aus Schritt 2. Passen Sie j
 
 ### Schritt 4: Strukturdaten {: #step_structure}
 
-Geben Sie "Titel", "Titel im Kursmenü" und "Beschreibung" des Kursbausteins "Struktur" ein, unter dem die Checklisten stehen. Der "Titel im Kursmenü" ist die kurze Form, die das Kursmenü anzeigt. Mehr dazu unter [Tab "Titel und Beschreibung"](General_Configuration_of_Course_Elements.de.md#desc). In Lernpfadkursen zeigt dieser Schritt nur diese drei Felder.
+Geben Sie "Titel", "Titel im Kursmenü" und "Beschreibung" des Kursbausteins "Struktur" ein, den der Assistent neu anlegt und unter dem die Checklisten stehen. Der "Titel im Kursmenü" ist die kurze Form, die das Kursmenü anzeigt. Mehr dazu unter [Tab "Titel und Beschreibung"](General_Configuration_of_Course_Elements.de.md#desc). In Lernpfadkursen zeigt dieser Schritt nur diese drei Felder.
 
-In herkömmlichen Kursen legen Sie hier zusätzlich fest, ob der Kursbaustein "Struktur" die Ergebnisse der Checklisten zusammenfasst: Mit "Summe Checklisten" zählt er die Punkte zusammen. Mit "Bestanden / Nicht bestanden ausgeben" zeigt er an, ob die Teilnehmenden bestanden haben, entweder über eine "Punkteschwelle für Bestanden" oder mit "Von Bausteinen übernehmen". Mehr dazu unter [Kursbaustein "Struktur"](Course_Element_Structure.de.md#score).
+In herkömmlichen Kursen legen Sie hier zusätzlich fest, ob der Kursbaustein "Struktur" die Ergebnisse der Checklisten zusammenfasst: Mit "Summe Checklisten" zählt er die Punkte zusammen; die Checklisten stehen dann im Tab "Punkte" unter "Punkte von". Mit "Bestanden / Nicht bestanden ausgeben" zeigt er an, ob die Teilnehmenden bestanden haben. Unter "Art der Ausgabe" wählen Sie, wie er das bestimmt: Mit "Automatisch durch Punkteschwelle" geben Sie eine "Punkteschwelle für Bestanden" ein, mit "Von Bausteinen übernehmen" zählt der Bestanden-Status der Checklisten, und der Assistent trägt sie als "Relevante Kursbausteine" ein. Der Assistent trägt diese Wahl im [Tab "Punkte"](Course_Element_Structure.de.md#passed_calculation) des Kursbausteins "Struktur" ein: Die "Punkteschwelle für Bestanden" steht dort als "Punkteminimum" unter der Option "Aus Punkteminimum".
 
 ## Was der Assistent anlegt {: #result}
 

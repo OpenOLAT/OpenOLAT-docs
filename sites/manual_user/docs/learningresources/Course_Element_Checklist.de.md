@@ -16,15 +16,15 @@ Spezialität / Hinweis |
 
 Erreichte Ziele, fehlende Aufgaben, richtige oder falsche Lösungen - Checklisten machen dies sichtbar und dadurch für Betreuer:innen auch bewertbar.
 
-Als informationelle Arbeitshilfe, die Teilnehmende dabei unterstützt z.B. kleinere Aufgaben zu erledigen oder Informationen gesichert zu behalten, erlaubt die Checkliste das Führen von z.B. To Do- oder Prüflisten. So können z.B. auch Aufgaben ausserhalb von OpenOlat dokumentiert werden. Sollte dies der Fall sein, finden Sie eventuell Informationen zur Bewertung auf der Startseite der Checkliste.
+Teilnehmende nutzen die Checkliste als Arbeitshilfe, etwa als To-do-Liste für kleinere Aufgaben oder als Prüfliste. Auch Aufgaben ausserhalb von OpenOlat lassen sich so festhalten, zum Beispiel eine Laborübung, deren Erledigung Betreuer:innen abhaken.
 
-Wenn eine Checkliste mit einem Abgabedatum versehen wurde, kann diese im Anschluss nicht mehr bearbeitet werden. Unterhalb des Abgabedatums und der Bewertungsinformation steht die eigentliche Liste mit allen Checkboxen, inklusive eventueller Informationen und Dateien zum Download. Erscheint eine Checkbox ausgegraut, können sie entweder nur Betreuer:innen abhaken, oder das Abgabedatum ist bereits abgelaufen.
+Öffnen Teilnehmende die Checkliste, sehen sie zuoberst ihre Bewertung, etwa Punkte oder den Bestanden-Status, soweit die Checkliste bewertet wird. Darunter steht das Abgabedatum, falls eines gesetzt ist: Nach diesem Datum können Teilnehmende die Checkliste nicht mehr bearbeiten. Es folgt die eigentliche Liste mit allen Checkboxen, inklusive Beschreibungen und Dateien zum Download. Erscheint eine Checkbox ausgegraut, können sie entweder nur Betreuer:innen abhaken (Einstellung ["Freigabe"](#checkbox_release) der Checkbox), oder das Abgabedatum ist bereits abgelaufen.
 
 Brauchen Sie dieselbe Checkliste mehrmals, etwa für verschiedene Termine, legen Sie sie mit dem [Assistenten "Mehrere Checklisten"](Course_Element_Multiple_Checklists.de.md) in einem Durchgang an.
 
 ## Checkliste erstellen und einrichten [:octicons-tag-16:{ title="ab Release 9.4 (OO-936)" }](https://track.frentix.com/issue/OO-936){:target="_blank"}
 
-Mit dem Kursbaustein "Checkliste" fügen Sie eine Checkliste in Ihren Kurs ein. Pro Kursbaustein erstellen Sie eine Checkliste mit so vielen Checkboxen wie Sie benötigen. Erstellen Sie die einzelnen Checkboxen der Liste im Tab "Checkboxen" über die Schaltfläche "Checkbox hinzufügen". Den Checkboxen können auch Punkte zugeordnet und Dateien zum Download hinzugefügt werden.
+Mit dem Kursbaustein "Checkliste" fügen Sie eine Checkliste in Ihren Kurs ein. Pro Kursbaustein erstellen Sie eine Checkliste mit so vielen Checkboxen wie Sie benötigen. Erstellen Sie die einzelnen Checkboxen der Liste im Kurseditor im Tab "Checkboxen" über die Schaltfläche "Checkbox hinzufügen". Den Checkboxen können auch Punkte zugeordnet und Dateien zum Download hinzugefügt werden. Ob ein Abgabedatum gilt und wie Sie bewerten, legen Sie im [Tab "Konfiguration"](#tab_configuration) fest.
 
 ## Tab Konfiguration [:octicons-tag-16:{ title="ab Release 17.0 (OO-6458)" }](https://track.frentix.com/issue/OO-6458){:target="_blank"} {: #tab_configuration}
 

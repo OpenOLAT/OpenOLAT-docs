@@ -182,8 +182,11 @@ Dort können Sie
 
 ## Das Korrekturwerkzeug {: #correction_tool}
 
-In OpenOlat wird unterschieden zwischen **Bewertungswerkzeug** und **Korrekturwerkzeug**.<br>
-Mit Hilfe des Korrektur-Workflows können Sie persönliche Korrekturaufträge generieren und diese definierten Korrektor:innen zuweisen. Die Korrektur über das Bewertungswerkzeug ist dann nicht mehr möglich.
+In OpenOlat wird unterschieden zwischen Bewertungswerkzeug und Korrekturwerkzeug. Davon zu unterscheiden ist der Korrektur-Workflow:
+
+* **Bewertungswerkzeug**: Hier bewerten Betreuer:innen und Kursbesitzer:innen alle bewertbaren Kursbausteine eines Kurses.
+* **Korrekturwerkzeug**: Ein Werkzeug nur für Tests, in dem Betreuer:innen und Kursbesitzer:innen einen Test Frage für Frage korrigieren. Sie öffnen es im Bewertungswerkzeug.
+* **Korrektur-Workflow**: Eine Funktion der Lernressource Test, die ihre Besitzer:innen dort einschalten. OpenOlat erstellt Korrekturaufträge und weist sie Korrektor:innen zu. Korrektor:innen sind die Personen, die die Besitzer:innen im Korrektur-Workflow des Tests eintragen. Anders als Betreuer:innen brauchen sie keine Mitgliedschaft im Kurs. Ist am Kursbaustein Test die Korrektur "Manuell durch Korrektor:innen" eingestellt, zeigt das Bewertungswerkzeug für diesen Test den Button "Korrekturwerkzeug" nicht. Die Korrektur läuft dann nur über die Korrekturaufträge.
 
 Mit dem **Bewertungswerkzeug** können verschiedene **bewertbare Kursbausteine** bewertet werden:
 
@@ -196,8 +199,7 @@ Mit dem **Bewertungswerkzeug** können verschiedene **bewertbare Kursbausteine**
 * Aufgabe und Gruppenaufgabe
 * Tests
 
-Für Tests ist zusätzlich ein Korrekturwerkzeug verfügbar, in dem die Tests auch fragenweise korrigiert werden können. Sie gelangen z.B. über das Bewertungswerkzeug dorthin.
-
+Für Tests ist zusätzlich das Korrekturwerkzeug verfügbar, in dem die Tests auch fragenweise korrigiert werden können. Sie öffnen es im Bewertungswerkzeug:<br>
 `Kurs > Administration > Bewertungswerkzeug > Kursbaustein wählen > Tab "Teilnehmer:innen" > Button "Korrekturwerkzeug"`
 
 ![Kursbaustein, Tab Teilnehmer:innen und Button Korrekturwerkzeug über der Liste markiert](assets/assessing_tests_correction_tool1_v2_de.png){ class="shadow lightbox" title="Tab Teilnehmer:innen im Bewertungswerkzeug · 2026.10.02" }

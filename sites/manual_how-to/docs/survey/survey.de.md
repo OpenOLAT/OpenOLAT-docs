@@ -58,10 +58,10 @@ Typische Verwendungen der Umfrage sind
 
     Nachstehend wird erklärt, wie ein Kursbaustein "Umfrage" für diese Zwecke verwendet wird. Je nach Ihren Bedürfnissen, können Sie auf ähnliche Weise aber auch andere Kursbausteine verwenden. Zum Beispiel
 
-    * Kursbaustein Formular: Dort werden die Rückmeldungen namentlich zugeordnet.
-    * Kursbaustein Checkliste: Wenn die Teilnehmer:innen vordefinierte Antworten ankreuzen sollen.
-    * Kursbaustein Teilnehmer:innenordner: In ihm können Feedbackbögen und weitere Dateien abgelegt werden. Die Teilnehmer:innen können dabei ihre Feedbacks nicht gegenseitig sehen.
-    * Kursbaustein Forum: Legen Sie als Betreuer:in verschiedene Themen an, zu denen die Teilnehmer:innen Stellung nehmen können. Die Antworten sind hier für alle sichtbar und können gegenseitig kommentiert werden.
+    * Kursbaustein "Formular": Dort werden die Rückmeldungen namentlich zugeordnet.
+    * Kursbaustein "Checkliste": Wenn die Teilnehmer:innen vordefinierte Antworten ankreuzen sollen.
+    * Kursbaustein "Teilnehmer:innen Ordner": In ihm können Feedbackbögen und weitere Dateien abgelegt werden. Die Teilnehmer:innen können dabei ihre Feedbacks nicht gegenseitig sehen.
+    * Kursbaustein "Forum": Legen Sie als Betreuer:in verschiedene Themen an, zu denen die Teilnehmer:innen Stellung nehmen können. Die Antworten sind hier für alle sichtbar und können gegenseitig kommentiert werden.
 
 [Zum Seitenanfang ^](#survey)
 

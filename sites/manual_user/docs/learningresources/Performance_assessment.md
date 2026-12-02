@@ -2,16 +2,17 @@
 
 ## Assessment
 
-A number of course elements can be used either for summative or formative assessment, or serves as performance control tool. The following course elements can be viewed and assessed in the [assessment tool](Assessment_tool_overview/index.md). All settings are described on the page of the respective course element:
+With the following course elements you assess participants, either at the end (summative) or accompanying their learning progress (formative). These course elements can be viewed and assessed in the [assessment tool](Assessment_tool_overview/index.md). All settings are described on the page of the respective course element:
 
 * [Task](../learningresources/Course_Element_Task/index.md) (manual assessment)
 * [Group task](../learningresources/Course_Element_Grouptask.md) (manual assessment)
 * [Portfolio task](../learningresources/Course_Element_Portfolio_Task.md) (manual assessment)
 * [Check list](../learningresources/Course_Element_Checklist.md) (manual & automatic assessment)
 * [Assessment](../learningresources/Course_Element_Assessment.md) (manual assessment)
-* [LTI page](../learningresources/Course_Element_LTI_Page.md) (automatic assessment, transferred from LTI page)
-* [SCORM](../learningresources/Course_Element_SCORM_Learning_Content.md) (automatic assessment, transferred from SCORM module)
+* [LTI page](../learningresources/Course_Element_LTI_Page.md) (automatic assessment: the embedded external learning application sends the scores to OpenOlat if "Transfer score" is switched on in the course element)
+* [SCORM](../learningresources/Course_Element_SCORM_Learning_Content.md) (automatic assessment: the SCORM package transfers the score or "Passed" to OpenOlat)
 * [Test](../learningresources/Course_Element_Test/index.md) (automatic & manual assessment)
+* [Structure](../learningresources/Course_Element_Structure.md) (automatic assessment: combines the score and the passed status of other course elements)
 
 Refer to the chapter ["Test"](Test/index.md) for more information on creating and configuring tests.
 
@@ -33,6 +34,7 @@ An evidence of achievement is a confirmation of an existing efficiency control a
 [Course Element "LTI page" >](../learningresources/Course_Element_LTI_Page.md)<br>
 [Course Element "SCORM 1.2" >](../learningresources/Course_Element_SCORM_Learning_Content.md)<br>
 [Course Element "Test" >](../learningresources/Course_Element_Test/index.md)<br>
+[Course Element "Structure" >](../learningresources/Course_Element_Structure.md)<br>
 [Course elements at a glance >](Course_Elements/index.md)<br>
 [Creating Tests >](Test/index.md)<br>
 [Coaching - Overview >](../area_modules/Coaching/index.md)<br>

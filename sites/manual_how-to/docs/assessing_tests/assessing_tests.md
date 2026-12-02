@@ -181,8 +181,11 @@ There you can:
 
 ## The correction tool {: #correction_tool}
 
-In OpenOlat, a distinction is made between **assessment tool** and **correction tool**.<br>
-Using the correction workflow, you can generate individual grading assignments and assign them to specific correctors. Corrections via the assessment tool are then no longer possible.
+In OpenOlat, a distinction is made between assessment tool and correction tool. The correction workflow is a third, separate thing:
+
+* **Assessment tool**: Here coaches and course owners assess all assessable course elements of a course.
+* **Correction tool**: A tool only for tests, in which coaches and course owners correct a test question by question. You open it in the assessment tool.
+* **Correction workflow**: A function of the learning resource Test, which its owners switch on there. OpenOlat creates grading assignments and assigns them to correctors. Correctors are the people whom the owners enter in the correction workflow of the test. Unlike coaches, they do not need a membership in the course. If the correction "Manual by correctors" is set at the course element Test, the assessment tool does not show the button "Correction tool" for this test. The correction then runs only via the grading assignments.
 
 The **assessment tool** can be used to assess various **assessable course elements**:
 
@@ -195,8 +198,7 @@ The **assessment tool** can be used to assess various **assessable course elemen
 * Task and group task
 * Tests
 
-For tests, a correction tool is also available, which allows you to grade tests question by question. You can access it, for example, via the assessment tool.
-
+For tests, the correction tool is also available, which allows you to grade tests question by question. You open it in the assessment tool:<br>
 `Course > Administration > Assessment tool > Select course element > Tab "Participants" > Button "Correction tool"`
 
 ![Course element, tab Participants and button Correction tool above the list marked](assets/assessing_tests_correction_tool1_v2_en.png){ class="shadow lightbox" title="Tab Participants in the assessment tool · 2026.10.02" }

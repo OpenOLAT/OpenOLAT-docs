@@ -7,15 +7,17 @@ Name | Externe Seite
 Icon | :o_icon_o_tu_icon:
 Verfügbar seit | Neuauflage mit Release 18
 Funktionsgruppe | Andere
-Verwendungszweck | Anzeige von externen Webinhalten innerhalb eines OpenOlat-Kurses und Einbinden in die Kursnavigation
+Verwendungszweck | Anzeige von externen Webinhalten innerhalb eines OpenOlat-Kurses und Einbinden ins Kursmenü
 Bewertbar | nein
 Spezialität / Hinweis | Administrator:innen schalten den Kursbaustein in der System-Administration ein. frentix empfiehlt den Einsatz nicht.
 
-Mit dem Kursbaustein "Externe Seite" zeigen Sie eine Internetseite in Ihrem Kurs an und nehmen sie in die Kursnavigation auf. Die Adresse tragen Sie in der Konfiguration im Tab "Seiteninhalt" ein. Für die Anzeige stehen drei Darstellungen zur Wahl:
+Mit dem Kursbaustein "Externe Seite" zeigen Sie eine Internetseite in Ihrem Kurs an und nehmen sie ins Kursmenü auf. Die Adresse tragen Sie in der Konfiguration im Tab "Seiteninhalt" ein. Für die Anzeige stehen drei Darstellungen zur Wahl:
 
   * "Eingebettet (Quelle verborgen)"
   * "Eingebettet (Quelle sichtbar)"
   * "Neues Browser-Fenster (Quelle sichtbar)"
+
+"Quelle" meint die Internetadresse der externen Seite. Bei "Quelle verborgen" ruft OpenOlat die Seite ab und zeigt sie im Kurs, ohne dass Teilnehmende ihre Adresse sehen. Bei "Quelle sichtbar" lädt der Browser der Teilnehmenden die Seite direkt, eingebettet im Kurs oder in einem neuen Fenster. Die Unterschiede im Einzelnen beschreibt der Abschnitt [Darstellung konfigurieren](#display).
 
 Für Seiten, die eine Authentifizierung erfordern und deren Quelle verborgen ist, können Sie "Seite Passwort geschützt" aktivieren und die notwendigen Zugangsdaten eintragen.
 
@@ -33,8 +35,10 @@ Typische Anwendungsfälle sind Seiten mit Datenbankabfragen, zum Beispiel ein Li
     Seite unter einer anderen.
 
     Eine separate Adresse für Inhalte ([Inhaltsdomäne](../basic_concepts/Content_Domain.de.md)) nutzt dieser Kursbaustein nicht, auch
-    wenn sie eingerichtet ist: Er zeigt die fremde Seite direkt oder über die
-    Hauptadresse Ihrer OpenOlat-Instanz an.
+    wenn sie eingerichtet ist. Bei "Quelle sichtbar" lädt der Browser der
+    Teilnehmenden die fremde Seite direkt von deren Adresse. Bei "Quelle
+    verborgen" ruft OpenOlat die Seite ab und liefert sie unter der Adresse
+    Ihrer OpenOlat-Instanz aus.
 
 Verweisen Sie stattdessen mit der [Linkliste](Course_Element_Link_List.de.md) auf die Seite. Den Kursbaustein "Externe Seite" schalten Administrator:innen in der System-Administration ein: `Administration > Module > Externe Seite`. Mehr dazu im Administrationshandbuch unter [Modul Externe Seite](../../manual_admin/administration/Modules_External_Page.de.md).
 

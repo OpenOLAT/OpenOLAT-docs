@@ -14,9 +14,9 @@ Spezialität / Hinweis | Generierung von automatischen Übersichten
 
 Verwenden Sie diesen Kursbaustein, um Ihre Kursbausteine zu gliedern, zu strukturieren und/oder Bereiche klar zu trennen. Legen Sie zum Beispiel je einen Bereich für die Kommunikation, für Kursaktivitäten und für Inhalte an.
 
-Der Kursbaustein Struktur bietet unter anderem eine automatische Übersicht über alle ihm untergeordneten Kursbausteine mit deren Kurztitel, Titel und Beschreibungen. Zur automatischen Übersicht gehört auch eine Leistungsübersicht mit Punkten, Status und Link zum Leistungsnachweis, sofern diese für den Kursbaustein oder den Kurs aktiviert sind.
+Der Kursbaustein "Struktur", im Folgenden kurz Strukturbaustein, bietet unter anderem eine automatische Übersicht über alle ihm untergeordneten Kursbausteine mit deren "Titel im Kursmenü", Titel und Beschreibungen. Zur automatischen Übersicht gehört auch eine Leistungsübersicht mit Punkten, Bestanden-Status und Link zum [Leistungsnachweis](../personal_menu/Evidence_of_Achievements.de.md), sofern diese für den Kursbaustein oder den Kurs aktiviert sind.
 
-Die Einstellungen des Kursbausteins legen Besitzer:innen des Kurses im Kurseditor fest: `Kurs > Administration > Kurseditor`. Betreuer:innen erreichen den Kurseditor nur, wenn ihnen im Kurs das Recht "Kurseditor" erteilt ist.
+Die Einstellungen des Kursbausteins legen Besitzer:innen des Kurses im Kurseditor fest: `Kurs > Administration > Kurseditor`. Betreuer:innen erreichen den Kurseditor nur, wenn ihnen im Kurs das Recht "Kurseditor" erteilt ist, siehe [Vergabe zusätzlicher Rechte](Members_management.de.md#additional_rights).
 
 ![Leistungsübersicht mit erreichten Punkten und Link zum Leistungsnachweis, darunter die Inhaltsübersicht mit dem Status je Kursbaustein](assets/course_element_structure_overview_learning_path_v1_de.png){ class="shadow lightbox" title="Automatische Übersicht des Strukturbausteins im Lernpfadkurs · 2026.11.06" }
 
@@ -103,7 +103,7 @@ Mit "Summe" addiert OpenOlat die Punkte der gewählten Kursbausteine, mit "Durch
 
 ##### Berechnung "Bestanden" {: #passed_calculation}
 
-Bestanden bzw. nicht bestanden kann sich auf eine Mindestpunktzahl beziehen, die Sie definieren, oder auf das Bestehen ausgewählter Kursbausteine. Wenn Sie "Aus Punkteminimum" wählen, geben Sie unter "Punkteminimum" den Wert ein. Er bezieht sich auf die unter "Punkte von" gewählten Kursbausteine: Der Kursbaustein Struktur zeigt "Bestanden" an, wenn deren Punktesumme grösser oder gleich dem Punkteminimum ist.
+Bestanden bzw. nicht bestanden kann sich auf eine Mindestpunktzahl beziehen, die Sie definieren, oder auf das Bestehen ausgewählter Kursbausteine. Wenn Sie "Aus Punkteminimum" wählen, geben Sie unter "Punkteminimum" den Wert ein. Er bezieht sich auf die unter "Punkte von" gewählten Kursbausteine: Der Kursbaustein Struktur zeigt "Bestanden" an, wenn deren Punktesumme grösser oder gleich dem Punkteminimum ist. Hat der [Assistent "Mehrere Checklisten"](Course_Element_Multiple_Checklists.de.md#step_structure) den Strukturbaustein angelegt, steht hier die "Punkteschwelle für Bestanden" aus dem Assistenten als Punkteminimum.
 
 Wenn Sie "Von Bausteinen übernehmen" wählen, zeigt OpenOlat unter "Relevante Kursbausteine" die bewertbaren Kursbausteine Ihres Kurses an. Wählen Sie diejenigen aus, deren Bestanden-Wert zählen soll. Unter "Bestanden, wenn" legen Sie fest, wie viele davon bestanden sein müssen: [:octicons-tag-16:{ title="ab Release 19.0.3 (OO-7484)" }](https://track.frentix.com/issue/OO-7484)
 
@@ -139,13 +139,13 @@ Für Teilnehmende zeigt sich die Leistungsübersicht wie folgt:
 
 ##### Wenn die Konfiguration schreibgeschützt ist {: #score_read_only}
 
-Die Konfiguration im Tab "Punkte" lässt sich nicht immer sofort ändern. Sobald für den Strukturbaustein Bewertungen vorhanden sind, zeigt OpenOlat die ganze Legende "Zusammengefasste Bewertung" schreibgeschützt an, also die Berechnung der Punkte und des Bestanden-Status. [:octicons-tag-16:{ title="ab Release 20.3.7 / 21.0.1 (OO-9646)" }](https://track.frentix.com/issue/OO-9646) [:octicons-tag-16:{ title="ab Release 21.1 (OO-9647)" }](https://track.frentix.com/issue/OO-9647)
+Die Konfiguration im Tab "Punkte" lässt sich nicht immer sofort ändern. Sobald für den Strukturbaustein Bewertungen vorhanden sind, zeigt OpenOlat den ganzen Bereich "Zusammengefasste Bewertung" im Tab "Punkte" schreibgeschützt an, also die Berechnung der Punkte und des Bestanden-Status. [:octicons-tag-16:{ title="ab Release 20.3.7 / 21.0.1 (OO-9646)" }](https://track.frentix.com/issue/OO-9646) [:octicons-tag-16:{ title="ab Release 21.1 (OO-9647)" }](https://track.frentix.com/issue/OO-9647)
 
-Mit der Schaltfläche "Bearbeitungsmodus aktivieren" im Hinweis über der Legende machen Sie die Einstellungen wieder bearbeitbar. Der Schreibschutz gilt so in allen bewertbaren Kursbausteinen. Wann er greift, welche Meldungen OpenOlat zeigt und wie lange der Bearbeitungsmodus gilt, beschreibt der Abschnitt [Schreibschutz der Bewertungskonfiguration](Course_Elements/index.de.md#assessment_config_read_only).
+Mit der Schaltfläche "Bearbeitungsmodus aktivieren" im Hinweis über diesem Bereich machen Sie die Einstellungen wieder bearbeitbar. Der Schreibschutz gilt so in allen bewertbaren Kursbausteinen. Wann er greift, welche Meldungen OpenOlat zeigt und wie lange der Bearbeitungsmodus gilt, beschreibt der Abschnitt [Schreibschutz der Bewertungskonfiguration](Course_Elements/index.de.md#assessment_config_read_only).
 
 !!! info "Wichtig"
 
-    Denselben Schutz gibt es im Lernpfadkurs, nur an einem anderen Ort und zu einem anderen Zeitpunkt. Dort stellen Sie die Kursbewertung unter `Kurs > Administration > Einstellungen > Bewertung` ein. Sind Teilnehmende bereits bewertet, ist das Formular nicht schreibgeschützt: Stattdessen öffnet OpenOlat beim Speichern den Dialog "Einstellungen speichern" und Sie entscheiden dort zwischen "Übernehmen & neu berechnen" und "Verwerfen".
+    Im Lernpfadkurs schützt OpenOlat vorhandene Bewertungen anders. Die Aufgabe des Tabs "Punkte" übernimmt dort die Kursbewertung unter `Kurs > Administration > Einstellungen > Bewertung`. Sind Teilnehmende bereits bewertet, ist dieses Formular nicht schreibgeschützt: Stattdessen öffnet OpenOlat beim Speichern den Dialog "Einstellungen speichern". Mit "Übernehmen & neu berechnen" speichert OpenOlat Ihre Änderungen und berechnet die Bewertungen neu, mit "Verwerfen" verwirft es Ihre Änderungen.
 
 ##### Neuberechnung beim Publizieren {: #recalculation_on_publish}
 
@@ -165,11 +165,14 @@ In herkömmlichen Kursen schützen Sie den Kursbaustein "Struktur" und damit sei
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Leistungsnachweise >](../personal_menu/Evidence_of_Achievements.de.md)<br>
+[Mitgliederverwaltung >](Members_management.de.md)<br>
 [Erinnerungen >](../learningresources/Course_Reminders.de.md)<br>
 [Kursbausteine im Kurseditor >](../learningresources/General_Configuration_of_Course_Elements.de.md)<br>
 [Inhaltsdomäne >](../basic_concepts/Content_Domain.de.md)<br>
 [Lernpfadkurs - Kurseditor >](../learningresources/Learning_path_course_Course_editor.de.md)<br>
 [Kurseinstellungen - Tab Bewertung >](Course_Settings_Assessment/index.de.md)<br>
+[Assistent "Mehrere Checklisten" >](Course_Element_Multiple_Checklists.de.md)<br>
 [Kursbausteine im Überblick >](Course_Elements/index.de.md)
 
 **Weiterführend**<br>

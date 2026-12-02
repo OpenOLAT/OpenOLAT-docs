@@ -129,7 +129,7 @@ If privacy policies or notices apply specifically to individual course elements,
 
 **Example: Course element Task**<br>
 The course element Task has its own workflow. It consists of several steps, ranging from the task prompt to uploading answer documents, providing feedback, and viewing the sample solution.<br>
-You can use the task assignment feature, for example, to create a message for participants with relevant instructions. ("By downloading this assignment, you agree to ...")<br>
+You write a notice to participants in the course editor in the field "Message for users" in the section "Task assignment configuration": `Course > Course editor > Course element "Task" > Tab "Assignment"`. Participants see the message in the step "Task assignment" together with their task, for example: "By downloading this assignment, you agree to ..."<br>
 In the "Submission" step, the task instructions can be set as a template. A consent form could also be included this way. ("By uploading your files, other people may be able to view ... Please therefore check ...")
 
 **Example: Course element Check list**<br>
@@ -160,13 +160,15 @@ If external tools are used, that is, programs that are not part of OpenOlat itse
 For example, if Microsoft products such as Word, Excel, and PowerPoint are to be used and have been set up by system administrators after obtaining the necessary licenses, users can collaborate on the same document. While collaborating, the files are stored on Microsoft servers and not in OpenOlat. You should simply be aware that this may have implications under data protection laws.
 
 **Example: Course element External page**<br>
-The course element "External page" can transmit data about the current account to the external system via the HTTP header of the request in order to implement certain learning scenarios (username, email, first name, last name, and the user's current IP address).
-System administrators specify whether this data should be transmitted or not in the system administration under:<br>
-`Administration > Modules > External page`<br>
-Alternatively, they set this in the system administration in the section Data transmission within course element "external page", under: `Administration > Modules > Privacy`<br>
-However, OpenOlat has no control over what happens to this data on the external site.
+The course element "External page" can transmit data about the current account to the external system via the HTTP header of the request in order to implement certain learning scenarios (username, e-mail, first name, last name, and the user's current IP address).
+System administrators define whether OpenOlat transmits this data with the checkbox "Sharing of user data allowed". The checkbox is located in two places in the system administration, and both save the same setting:
 
-In OpenOlat, all external tools are configured in the system administration under:<br>
+- `Administration > Modules > External page`, visible as soon as the module is enabled
+- `Administration > Modules > Privacy`, in the section "Data transmission within course element "external page""
+
+For more information, see [Module External page](../../manual_admin/administration/Modules_External_Page.md#data_transfer). However, OpenOlat has no control over what happens to this data on the external site.
+
+The other external tools, such as virtual classrooms, LTI or the editors for Office documents, are set up by system administrators in a separate menu in the system administration:<br>
 `Administration > External tools`
 
 [To the top of the page ^](#legal_consents)

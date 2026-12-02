@@ -217,7 +217,7 @@ Wiki | Einträge bleiben erhalten
 
 Die folgenden Elemente werden beim Zurücksetzen nicht gelöscht:
 
-* Mitgliedschaftsdaten (Ausnahme: Gruppenmitgliedschaft im Einschreiben-Kursbaustein)
+* Mitgliedschaftsdaten (Ausnahme: Gruppenmitgliedschaft aus dem Kursbaustein "Einschreibung")
 * Logging-Daten
 * Benachrichtigungsabonnements
 * Chat-Protokolle
@@ -235,7 +235,7 @@ Die folgenden Elemente werden beim Zurücksetzen nicht gelöscht:
 ## Unterschied: "Daten zurücksetzen" - "Alle Daten löschen" {: #reset_vs_delete}
 
 
-Wenn Sie im Bewertungswerkzeug einen Test-Kursbaustein gewählt haben, stehen Ihnen sowohl Möglichkeiten zum Zurücksetzen als auch zum Löschen der Daten zur Verfügung. Worin bestehen die Unterschiede?
+Wenn Sie im Bewertungswerkzeug einen Kursbaustein "Test" gewählt haben, stehen Ihnen sowohl Möglichkeiten zum Zurücksetzen als auch zum Löschen der Daten zur Verfügung. Worin bestehen die Unterschiede?
 
 ![Drei Bedienelemente markiert: "Daten zurücksetzen" mit Wizard, "Daten zurücksetzen" ohne Wizard und "Alle Daten löschen"](assets/assessment_tool_reset_data_distinguish_v1_de.png){ class="shadow lightbox" title="Kursbaustein Test im Bewertungswerkzeug" }
 
@@ -243,7 +243,7 @@ Wenn Sie im Bewertungswerkzeug einen Test-Kursbaustein gewählt haben, stehen Ih
 | ----------------- | ----------------- | ----------------- |
 | Mit diesem Button öffnen Sie den Wizard.<br>Gemäss der dort gemachten Angaben werden die Daten dann zurückgesetzt. | Mit diesem Button werden nur die Daten der selektierten Teilnehmer:innen zurückgesetzt.<br>&nbsp; | Mit diesem Button werden alle bisher in diesem Kursbaustein gemachten Eingaben von allen Teilnehmer:innen komplett gelöscht. |
 |<b>Beispiel: |<b>Alle haben 3 Versuche, den Test zu bestehen.| |
-| Im Wizard sind "Gesamter Kurs" und "Alle Teilnehmer:innen" vorausgewählt. Ohne weitere Auswahl wird bei allen Teilnehmer:innen und in allen Kursbausteinen die Zahl der Versuche wieder auf 0 gesetzt. Auch "Bestanden" usw. werden zurückgesetzt (Reset). Die Daten der bereits gemachten Lösungsversuche ("Test-Runs") bleiben jedoch erhalten und weiterhin im Bewertungswerkzeug sichtbar. | Sie wählen in der Liste eine Person aus und klicken auf "Daten zurücksetzen". Nur bei dieser Person und nur in diesem Kursbaustein wird die Zahl der Versuche wieder auf 0 gesetzt. Auch "Bestanden" usw. werden zurückgesetzt. Die anderen Teilnehmer:innen und die anderen Kursbausteine behalten ihre Daten. Die Test-Runs bleiben auch hier erhalten. | Alle Daten der bereits gemachten Lösungsversuche ("Test-Runs") werden bei allen Teilnehmer:innen gelöscht.<br>&nbsp;<br>&nbsp; |
+| Im Wizard sind "Gesamter Kurs" und "Alle Teilnehmer:innen" vorausgewählt. Ohne weitere Auswahl wird bei allen Teilnehmer:innen und in allen Kursbausteinen die Zahl der Versuche wieder auf 0 gesetzt. Auch "Bestanden" und die übrigen Werte aus [dieser Liste](#course_elements) werden zurückgesetzt. Die Daten der bereits gemachten Lösungsversuche ("Test-Runs") bleiben jedoch erhalten und weiterhin im Bewertungswerkzeug sichtbar. | Sie wählen in der Liste eine Person aus und klicken auf "Daten zurücksetzen". Nur bei dieser Person und nur in diesem Kursbaustein wird die Zahl der Versuche wieder auf 0 gesetzt. Auch "Bestanden" und die übrigen Werte aus [dieser Liste](#course_elements) werden zurückgesetzt. Die anderen Teilnehmer:innen und die anderen Kursbausteine behalten ihre Daten. Die Test-Runs bleiben auch hier erhalten. | Alle Daten der bereits gemachten Lösungsversuche ("Test-Runs") werden bei allen Teilnehmer:innen gelöscht. Punkte, "Bestanden" und die Zahl der Versuche setzt OpenOlat zurück. Vorher erstellt OpenOlat ein Archiv der Daten, das Ihr Browser als ZIP-Datei herunterlädt.<br>&nbsp;<br>&nbsp; |
 
 
 [Zum Seitenanfang ^](#reset_data)

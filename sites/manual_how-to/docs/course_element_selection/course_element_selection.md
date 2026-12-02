@@ -80,10 +80,10 @@ In the course with the course editor closed, OpenOlat adds the two selected cour
 See [Course element "Selection", Section "Make a selection"](../../manual_user/learningresources/Course_Element_Selection.md) 
 
 
-!!! info "Note on the configuration of the assigned course elements"
+!!! info "Note on the configuration of the subordinate course elements"
 
-    In the assigned course elements, the "Exception" option is preset in the "Learning path" tab and cannot be changed.
-    See [The course element "Selection", Section "Make a selection"](../../manual_user/learningresources/Course_Element_Selection.md)
+    In the subordinate course elements, the option "Excluded" is preset under "Execution" in the "Learning path" tab and cannot be changed. An excluded course element does not appear in the course menu of the participants. Only when a person selects it in the course element "Selection" does OpenOlat add it to their course menu.
+    See [The course element "Selection", Section "Set up selection"](../../manual_user/learningresources/Course_Element_Selection.md#selection_setup)
 
 
 c) Finally, the course must be **published** and the course editor closed so that the changes are visible. 

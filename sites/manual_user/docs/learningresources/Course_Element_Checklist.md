@@ -8,7 +8,7 @@ Name | Check list
 Icon | :o_icon_o_cl_icon:
 Available since | Release 9.4
 Functional group | Assessment
-Purpose | Check list with functions such as blocking the editing option by submission date, grayed out checkboxes that only coaches can check off, etc.
+Purpose | Check list with functions such as blocking the editing option after the deadline, grayed out checkboxes that only coaches can check off, etc.
 Assessable | yes
 Specialty / Note |
 
@@ -16,15 +16,15 @@ Specialty / Note |
 
 Achieved goals, missing tasks, correct or incorrect solutions - checklists make this visible and thus also assessable for coaches.
 
-As an informational work aid that supports participants in completing smaller tasks, for example, or in keeping information secure, the checklist allows participants to keep to-do or check lists, for example. For example, tasks outside of OpenOlat can also be documented. If this is the case, you may find information about the evaluation on the start page of the checklist.
+Participants use the checklist as a work aid, for example as a to-do list for smaller tasks or as a check list. Tasks outside of OpenOlat can also be recorded this way, for example a lab exercise whose completion coaches check off.
 
-If a checklist has been given a submission date, it cannot be edited afterwards. Below the submission date and rating information is the actual list with all the checkboxes, including any information and files to download. If a checkbox appears grayed out, either only coaches can check it, or the submission date has already passed.
+When participants open the checklist, they see their assessment at the top, for example the score or the passed status, if the checklist is assessed. Below it is the deadline, if one is set: after this date, participants can no longer edit the checklist. Then follows the actual list with all the checkboxes, including descriptions and files to download. If a checkbox appears grayed out, either only coaches can check it (setting ["Access"](#checkbox_release) of the checkbox), or the deadline has already passed.
 
 If you need the same checklist several times, for example for different dates, create them in one go with the [wizard "Multiple checklists"](Course_Element_Multiple_Checklists.md).
 
 ## Create and configure a checklist [:octicons-tag-16:{ title="from Release 9.4 (OO-936)" }](https://track.frentix.com/issue/OO-936){:target="_blank"}
 
-By means of the course element "Check list" you add a checklist to your course. For each course element, create a checklist with as many checkboxes as needed. Create individual checkboxes in the tab "Checkboxes" via the button "Add checkbox". You can also assign points to the checkboxes and add files for download.
+By means of the course element "Check list" you add a checklist to your course. For each course element, create a checklist with as many checkboxes as needed. Create individual checkboxes in the course editor in the tab "Checkboxes" via the button "Add checkbox". You can also assign points to the checkboxes and add files for download. Whether a deadline applies and how you assess, you define in the [tab "Configuration"](#tab_configuration).
 
 ## Tab Configuration [:octicons-tag-16:{ title="from Release 17.0 (OO-6458)" }](https://track.frentix.com/issue/OO-6458){:target="_blank"} {: #tab_configuration}
 

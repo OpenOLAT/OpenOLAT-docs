@@ -56,7 +56,7 @@ The protection checks the addresses that people enter themselves:
 - calendars imported from a URL and their regular synchronisation, see [Calendar](../../manual_user/personal_menu/Calendar.md#add_to_list)
 - external blogs and podcasts, see [How do I create a blog?](../../manual_how-to/blog/blog.md#external_blog) and [How do I create a podcast?](../../manual_how-to/podcast/podcast.md)
 - the course element "External page" with the display "Embedded (source hidden)", see [Course Element "External page"](../../manual_user/learningresources/Course_Element_External_Page.md)
-- the sites "External page n°1" and "External page n°2" with the "iFrame" checkbox selected, see [Customizing: Sites](Customizing_Sites.md#sites)
+- the sites "External page n°1" and "External page n°2" with the "iFrame" checkbox selected: A site is a separate entry in the main navigation in the top row, here one that displays an external URL. You set it up under `Administration > Customizing > Sites`, independently of a course. See [Customizing: Sites](Customizing_Sites.md#sites)
 - LTI, videos from a URL, the verification of a badge and images from the web during a Markdown import into the content editor
 
 For authors and participants, the protection shows when they enter an address: OpenOlat rejects an address from the internal network. The message does not name the protection as the cause, it reads the same as for a wrong address or a network error.

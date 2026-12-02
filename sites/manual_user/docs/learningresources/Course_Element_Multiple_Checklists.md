@@ -41,9 +41,9 @@ The wizard shows the checklists with their titles from step 2. Adjust each title
 
 ### Step 4: Structure information {: #step_structure}
 
-Enter "Title", "Title in course menu" and "Description" of the course element "Structure" below which the checklists are placed. The "Title in course menu" is the short form that the course menu displays. More about this under [tab "Title and description"](General_Configuration_of_Course_Elements.md#desc). In learning path courses, this step only shows these three fields.
+Enter "Title", "Title in course menu" and "Description" of the course element "Structure" that the wizard creates and below which the checklists are placed. The "Title in course menu" is the short form that the course menu displays. More about this under [tab "Title and description"](General_Configuration_of_Course_Elements.md#desc). In learning path courses, this step only shows these three fields.
 
-In conventional courses, you also define here whether the course element "Structure" combines the results of the checklists: with "Sum of all checklists" it adds up the points. With "Display passed / not passed" it shows whether the participants have passed, either via a "Passed cut value" or with "Adopt from course element". More about this under [Course element "Structure"](Course_Element_Structure.md#score).
+In conventional courses, you also define here whether the course element "Structure" combines the results of the checklists: with "Sum of all checklists" it adds up the points; the checklists then appear in the tab "Score" under "Total score of". With "Display passed / not passed" it shows whether the participants have passed. Under "Type of display" you choose how it determines this: with "Automatic (using cut value)" you enter a "Passed cut value", with "Adopt from course element" the passed status of the checklists counts, and the wizard enters them as "Relevant course element". The wizard enters this choice in the [tab "Score"](Course_Element_Structure.md#passed_calculation) of the course element "Structure": the "Passed cut value" appears there as "Minimum score" under the option "As of minimum score".
 
 ## What the wizard creates {: #result}
 

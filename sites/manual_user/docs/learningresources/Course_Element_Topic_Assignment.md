@@ -14,7 +14,7 @@ Specialty / Note |
 
 
 
-The course element "Topic assignment" is suitable if you want to announce topics such as term papers in your course and have them supervised. As an owner of the course, you determine the configuration of the topic assignment. This includes, among other things, who may announce and supervise topics, how the topics are described and how many topics participants can select. What makes the course element "Topic assignment" special is that not you as an owner of the course, but topic authors announce and supervise the topics.
+The course element "Topic assignment" is suitable if you want to announce topics such as term papers in your course and have them supervised. As an owner of the course, you determine the configuration of the topic assignment. This includes, among other things, who may announce and supervise topics, how the topics are described and how many topics participants can select. What makes the course element "Topic assignment" special is that not you as an owner of the course, but topic authors announce and supervise the topics. Topic authors are the persons you enter in the course editor in the tab "Persons in charge", for example coaches or also participants. They do not need author rights for this. How to appoint them is described under [How to appoint topic authors](#persons).
 
 ## Editor view
 

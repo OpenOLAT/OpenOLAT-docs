@@ -79,9 +79,9 @@ Im Kurs bei geschlossenem Kurseditor fügt OpenOlat die beiden gewählten Kursba
 Siehe [Der Kursbaustein "Auswahl", Abschnitt "Auswahl treffen"](../../manual_user/learningresources/Course_Element_Selection.de.md#selection_participant) 
 
 
-!!! info "Hinweis zur Konfiguration der zugeordneten Kursbausteine"
+!!! info "Hinweis zur Konfiguration der untergeordneten Kursbausteine"
 
-    In den zugeordneten Kursbausteinen ist im Tab "Lernpfad" jeweils die Option "Ausnahme" voreingestellt und kann nicht geändert werden.
+    In den untergeordneten Kursbausteinen ist im Tab "Lernpfad" bei "Durchführung" jeweils die Option "Ausgenommen" voreingestellt und kann nicht geändert werden. Ein ausgenommener Kursbaustein erscheint nicht im Kursmenü der Teilnehmer:innen. Erst wenn eine Person ihn im Kursbaustein "Auswahl" wählt, fügt OpenOlat ihn in ihr Kursmenü ein.
     Siehe [Der Kursbaustein "Auswahl", Abschnitt "Auswahl einrichten"](../../manual_user/learningresources/Course_Element_Selection.de.md#selection_setup)
 
 

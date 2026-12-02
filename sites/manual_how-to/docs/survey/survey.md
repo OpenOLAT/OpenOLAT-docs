@@ -56,12 +56,12 @@ Typical uses of the survey include
 
 !!! note "Alternatives to the ‘Survey’ course element"
 
-    The following explains how to use the “Survey” course block for these purposes. Depending on your needs, you can also use other course blocks in a similar way. For example
+    The following explains how to use the course element "Survey" for these purposes. Depending on your needs, you can also use other course elements in a similar way. For example
 
     * Course element "Form": Feedback is assigned by name here.
     * Course element "Check list": When participants are asked to check predefined answers.
-    * Course element “Participant Folder”: Feedback forms and other files can be stored here. Participants cannot see each other’s feedback.
-    * Course element “Forum”: As the coach, create various topics on which participants can comment. Here, the responses are visible to other course members and can be commented on by others.
+    * Course element "Participant Folder": Feedback forms and other files can be stored here. Participants cannot see each other’s feedback.
+    * Course element "Forum": As the coach, create various topics on which participants can comment. Here, the responses are visible to other course members and can be commented on by others.
 
 [To the top of the page ^](#survey)
 

@@ -129,7 +129,7 @@ Betreffen Datenschutzbestimmungen oder Hinweise nur ganz spezifisch einzelne Kur
 
 **Beispiel: Kursbaustein Aufgabe**<br>
 Innerhalb des Aufgabenbausteins existiert ein eigener Workflow. In mehreren Schritten geht es von der Aufgabenstellung, über das Hochladen von Antwortdokumenten bis zu Feedback und Einsichtnahme in die Musterlösung.<br>
-Es besteht die Möglichkeit, z.B. mit der Aufgabenzuweisung eine Mitteilung an die Teilnehmer:innen mit entsprechenden Hinweisen zu erstellen. ("Mit dem Herunterladen dieser Aufgabenstellung verpflichten Sie sich ...")<br>
+Einen Hinweis an die Teilnehmenden schreiben Sie im Kurseditor in das Feld "Mitteilung an Benutzer:in" im Abschnitt "Aufgabe zuweisen": `Kurs > Kurseditor > Kursbaustein "Aufgabe" > Tab "Aufgabenstellung"`. Die Teilnehmenden sehen die Mitteilung im Schritt "Zuweisung Aufgabenstellung" zusammen mit ihrer Aufgabe, zum Beispiel: "Mit dem Herunterladen dieser Aufgabenstellung verpflichten Sie sich ..."<br>
 Im Schritt "Abgabe" kann die Aufgabenstellung als Vorlage bestimmt werden. Auf diesem Weg könnte auch eine Einverständniserklärung Bestandteil sein. ("Durch das Hochladen Ihrer Dateien könnten andere Personen Einsicht in ... bekommen. Prüfen Sie deshalb ...")
 
 **Beispiel: Kursbaustein Checkliste**<br>
@@ -152,21 +152,23 @@ Auch beim Ausfüllen eines Formulars kann der erfasste Inhalt es erforderlich ma
 ---
 
 
-## Abklärung 8: Externe Tools {: #external_tools}
+## Abklärung 8: Externe Werkzeuge {: #external_tools}
 
-Werden externe Tools verwendet, also Programme, die nicht Bestandteil von OpenOlat selbst sind, sondern dort eingebunden, besteht keine Kontrollmöglichkeit seitens OpenOlat, dass an diese Tools übergebene Daten irgendwo sonst gespeichert und weiter verwendet werden.
+Werden externe Werkzeuge verwendet, also Programme, die nicht Bestandteil von OpenOlat selbst sind, sondern dort eingebunden, kann OpenOlat nicht kontrollieren, ob die an diese Werkzeuge übergebenen Daten anderswo gespeichert und weiter verwendet werden.
 
 **Beispiel: Office-Programme**<br>
 Sollen z.B. die Microsoft-Produkte Word, Excel und PowerPoint verwendet werden und sie sind von den Systemadministrator:innen nach entsprechender Lizenzbeschaffung eingebunden worden, kann damit z.B. gemeinsam am gleichen Dokument gearbeitet werden. Während des gemeinsamen Bearbeitens liegen die Dateien auf Servern von Microsoft und nicht in OpenOlat. Dass dies datenschutzrechtlich von Bedeutung sein kann, sollte Ihnen einfach bewusst sein.
 
 **Beispiel: Kursbaustein Externe Seite**<br>
 Der Kursbaustein "Externe Seite" kann im HTTP-Header der Anfrage Daten zum aktuellen Konto an das externe System übermitteln, um gewisse Lernszenarien umzusetzen (Anmeldename, E-Mail, Vorname, Nachname, aktuelle IP-Adresse der Benutzer:innen).
-Ob diese Daten übermittelt werden sollen oder nicht, definieren Systemadministrator:innen in der System-Administration unter:<br>
-`Administration > Module > Externe Seite`<br>
-Alternativ legen sie die Einstellung in der System-Administration im Abschnitt Datenübermittlung bei Kursbaustein "Externe Seite" fest, unter: `Administration > Module > Datenschutz`<br>
-Was dann jedoch auf der externen Seite mit diesen Daten gemacht wird, kann von OpenOlat nicht mehr gesteuert werden.
+Ob OpenOlat diese Daten übermittelt, legen Systemadministrator:innen mit der Checkbox "Weitergabe von Daten über Benutzer:innen erlaubt" fest. Die Checkbox steht in der System-Administration an zwei Orten, beide speichern dieselbe Einstellung:
 
-Seitens OpenOlat werden alle externen Tools in der System-Administration konfiguriert unter:<br>
+- `Administration > Module > Externe Seite`, sichtbar, sobald das Modul eingeschaltet ist
+- `Administration > Module > Datenschutz`, im Abschnitt "Datenübermittlung bei Kursbaustein "Externe Seite""
+
+Mehr dazu unter [Modul Externe Seite](../../manual_admin/administration/Modules_External_Page.de.md#data_transfer). Was dann jedoch auf der externen Seite mit diesen Daten gemacht wird, kann von OpenOlat nicht mehr gesteuert werden.
+
+Die übrigen externen Werkzeuge, etwa virtuelle Klassenzimmer, LTI oder die Editoren für Office-Dokumente, richten Systemadministrator:innen in der System-Administration in einem eigenen Menü ein:<br>
 `Administration > Externe Werkzeuge`
 
 [Zum Seitenanfang ^](#legal_consents)

@@ -7,15 +7,17 @@ Name | External page
 Icon | :o_icon_o_tu_icon:
 Available since | New edition with release 18
 Functional group | Other
-Purpose | Display external web content within an OpenOlat course and integration in the course navigation
+Purpose | Display external web content within an OpenOlat course and integration in the course menu
 Assessable | no
 Specialty / Note | Administrators switch the course element on in the system administration. frentix does not recommend its use.
 
-With the course element "External page" you show a web page in your course and add it to the course navigation. You enter the address in the configuration in the tab "Page content". Three displays are available:
+With the course element "External page" you show a web page in your course and add it to the course menu. You enter the address in the configuration in the tab "Page content". Three displays are available:
 
   * "Embedded (source hidden)"
   * "Embedded (source visible)"
   * "New browser window (source visible)"
+
+"Source" means the internet address of the external page. With "source hidden", OpenOlat calls up the page and shows it in the course without participants seeing its address. With "source visible", the participants' browser loads the page directly, embedded in the course or in a new window. The section [Configure display](#display) describes the differences in detail.
 
 For pages that require authentication and whose source is hidden, you can activate "Page password controlled" and enter the required access data.
 
@@ -33,8 +35,10 @@ Typical use cases are pages containing database queries, for example a literatur
     different one.
 
     This course element does not use a separate address for content ([content domain](../basic_concepts/Content_Domain.md)), even if
-    one is set up: it displays the foreign page directly or via the main
-    address of your OpenOlat instance.
+    one is set up. With "source visible", the participants' browser loads the
+    foreign page directly from its address. With "source hidden", OpenOlat
+    calls up the page and delivers it under the address of your OpenOlat
+    instance.
 
 Instead, refer to the page with the [Link list](Course_Element_Link_List.md). Administrators switch the course element "External page" on in the system administration: `Administration > Modules > External page`. More about this in the administration manual under [Module External page](../../manual_admin/administration/Modules_External_Page.md).
 
@@ -69,7 +73,7 @@ Disadvantage of using an «iframe»: your content might appear along with its ow
     "Embedded (source hidden)" OpenOlat calls up the page. The external page only
     receives data about your participants if administrators have allowed the
     [sharing of user data](../../manual_admin/administration/Modules_External_Page.md#data_transfer).
-    In that case OpenOlat transmits username, email, first name, last name and
+    In that case OpenOlat transmits username, e-mail, first name, last name and
     IP address of the person who calls up the page. With the other two variants
     the participants' browser connects directly to the external page, which
     receives the participants' IP address in the process. Weigh display and risk

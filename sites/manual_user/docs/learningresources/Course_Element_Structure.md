@@ -13,9 +13,9 @@ Specialty / Note | Generation of automatic overviews
 
 Use this course element to organize and structure your course elements and/or to clearly separate areas. For example, create one area each for communication, for course activities and for content.
 
-The course element Structure offers, among other things, an automatic overview of all course elements subordinate to it with their short titles, titles and descriptions. The automatic overview also includes a performance summary with score, status and link to the evidence of achievement, provided these are activated for the course element or the course.
+The course element "Structure", in short the structure element, offers, among other things, an automatic overview of all course elements subordinate to it with their "Title in course menu", titles and descriptions. The automatic overview also includes a performance summary with score, passed status and link to the [evidence of achievement](../personal_menu/Evidence_of_Achievements.md), provided these are activated for the course element or the course.
 
-The owners of the course define the settings of the course element in the course editor: `Course > Administration > Course editor`. Coaches only reach the course editor if they are granted the "Course editor" right in the course.
+The owners of the course define the settings of the course element in the course editor: `Course > Administration > Course editor`. Coaches only reach the course editor if they are granted the "Course editor" right in the course, see [Assignment of additional rights](Members_management.md#additional_rights).
 
 ![Performance summary with the score achieved and the link Show evidence of achievement, below it the table of contents with the status per course element](assets/course_element_structure_overview_learning_path_v1_en.png){ class="shadow lightbox" title="Automatic overview of the structure element in the learning path course · 2026.11.03" }
 
@@ -101,7 +101,7 @@ With "Sum", OpenOlat adds up the points of the selected course elements, with "A
 
 ##### Calculation "Passed" {: #passed_calculation}
 
-Pass or fail can refer to a minimum score that you define, or to passing selected course elements. If you select "As of minimum score", enter the value under "Minimum score". It refers to the course elements selected under "Total score of": The course element Structure shows "Passed" if their total score is greater than or equal to the minimum score.
+Pass or fail can refer to a minimum score that you define, or to passing selected course elements. If you select "As of minimum score", enter the value under "Minimum score". It refers to the course elements selected under "Total score of": The course element Structure shows "Passed" if their total score is greater than or equal to the minimum score. If the [wizard "Multiple checklists"](Course_Element_Multiple_Checklists.md#step_structure) has created the structure element, the "Passed cut value" from the wizard appears here as the minimum score.
 
 If you select "Adopt from course element", OpenOlat shows the assessable course elements of your course under "Relevant course element". Select those whose "Passed" value should count. Under "Passed if" you define how many of them have to be passed: [:octicons-tag-16:{ title="from Release 19.0.3 (OO-7484)" }](https://track.frentix.com/issue/OO-7484)
 
@@ -121,7 +121,7 @@ It is also possible to calculate "Not passed". The selection list offers two var
   * OpenOlat shows "Failed" until the requirements for passing are fulfilled.
   * OpenOlat only shows "Failed" when the requirements for passing are not fulfilled _and_ the end date of the course is reached. If the conditions for "Passed" are already fulfilled before the end of the course, OpenOlat already shows "Passed" during the course duration.
 
-If certificates of achievement are to be issued for a course, adjust the settings in the "Score" tab.
+If evidence of achievement is to be issued for a course, adjust the settings in the "Score" tab.
 
 For participants, the performance summary is as follows:
 
@@ -129,7 +129,7 @@ For participants, the performance summary is as follows:
 
 !!! tip "Tip"
 
-    If you use evidences of achievement or want to check the passed status of the course, for example in the Coaching tool, select the option "Passed" under "Configuration" in the tab "Score" of the course root node.
+    If you use evidence of achievement or want to check the passed status of the course, for example in the Coaching tool, select the option "Passed" under "Configuration" in the tab "Score" of the course root node.
 
 !!! tip "Tip"
 
@@ -137,13 +137,13 @@ For participants, the performance summary is as follows:
 
 ##### When the configuration is read-only {: #score_read_only}
 
-The configuration in the tab "Score" cannot always be changed right away. As soon as assessments exist for the structure element, OpenOlat displays the whole legend "Combined assessment" as read-only, that is the calculation of the score and of the passed status. [:octicons-tag-16:{ title="from Release 20.3.7 / 21.0.1 (OO-9646)" }](https://track.frentix.com/issue/OO-9646) [:octicons-tag-16:{ title="from Release 21.1 (OO-9647)" }](https://track.frentix.com/issue/OO-9647)
+The configuration in the tab "Score" cannot always be changed right away. As soon as assessments exist for the structure element, OpenOlat displays the whole area "Combined assessment" in the tab "Score" as read-only, that is the calculation of the score and of the passed status. [:octicons-tag-16:{ title="from Release 20.3.7 / 21.0.1 (OO-9646)" }](https://track.frentix.com/issue/OO-9646) [:octicons-tag-16:{ title="from Release 21.1 (OO-9647)" }](https://track.frentix.com/issue/OO-9647)
 
-With the button "Enable edit mode" in the message above the legend, you make the settings editable again. The read-only mode works this way in all assessable course elements. When it applies, which messages OpenOlat displays and how long the edit mode lasts is described in the section [Read-only assessment configuration](Course_Elements/index.md#assessment_config_read_only).
+With the button "Enable edit mode" in the message above this area, you make the settings editable again. The read-only mode works this way in all assessable course elements. When it applies, which messages OpenOlat displays and how long the edit mode lasts is described in the section [Read-only assessment configuration](Course_Elements/index.md#assessment_config_read_only).
 
 !!! info "Important"
 
-    The same protection exists in the learning path course, only in a different place and at a different moment. There you set the course assessment under `Course > Administration > Settings > Assessment`. If participants have already been assessed, the form is not read-only: instead OpenOlat opens the dialog "Save settings" when you save, and there you decide between "Apply & recalculate" and "Discard".
+    In the learning path course, OpenOlat protects existing assessments differently. There the course assessment under `Course > Administration > Settings > Assessment` takes over the role of the tab "Score". If participants have already been assessed, this form is not read-only: instead OpenOlat opens the dialog "Save settings" when you save. With "Apply & recalculate" OpenOlat saves your changes and recalculates the assessments, with "Discard" it discards your changes.
 
 ##### Recalculation when publishing {: #recalculation_on_publish}
 
@@ -163,11 +163,14 @@ In conventional courses, you protect the course element "Structure" and thus its
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Evidence of Achievements >](../personal_menu/Evidence_of_Achievements.md)<br>
+[Members management >](Members_management.md)<br>
 [Course Reminders >](../learningresources/Course_Reminders.md)<br>
 [Course elements in the Course editor >](../learningresources/General_Configuration_of_Course_Elements.md)<br>
 [Content domain >](../basic_concepts/Content_Domain.md)<br>
 [Learning path course - Course editor >](../learningresources/Learning_path_course_Course_editor.md)<br>
 [Course Settings - Tab Assessment >](Course_Settings_Assessment/index.md)<br>
+[Wizard "Multiple checklists" >](Course_Element_Multiple_Checklists.md)<br>
 [Course elements at a glance >](Course_Elements/index.md)
 
 **Further reading**<br>

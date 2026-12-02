@@ -7,7 +7,7 @@ Beim Aufruf eines externen Tools sendet OpenOlat die LTI-Rollen der aufrufenden 
 Kursbesitzer:innen ordnen die LTI-Rollen im Kurseditor zu:<br>
 `Kurs > Kurseditor > Kursbaustein "LTI-Seite" > Tab "Seiteninhalt"`
 
-Dort erhalten die drei Kursrollen "Besitzer:innen", "Betreuer:innen" und "Teilnehmer:in" je eine oder mehrere der sechs LTI-Rollen: "Lerner", "Instruktor", "Administrator:in", "Assistent Lehrperson", "Inhaltsersteller" und "Mentor". Ein neu angelegter Kursbaustein übernimmt die Standardwerte aus der System-Administration. Beim Kopieren eines Kursbausteins oder eines Kurses bleibt die bestehende Zuordnung erhalten.
+Dort erhalten die drei Kursrollen "Besitzer:innen", "Betreuer:innen" und "Teilnehmer:innen" je eine oder mehrere der sechs LTI-Rollen: "Lerner", "Instruktor", "Administrator:in", "Assistent Lehrperson", "Inhaltsersteller" und "Mentor". Ein neu angelegter Kursbaustein übernimmt die Standardwerte aus der System-Administration. Beim Kopieren eines Kursbausteins oder eines Kurses bleibt die bestehende Zuordnung erhalten.
 
 LTI-Rollen, die die System-Administration nicht freigegeben hat, sind für Kursbesitzer:innen ausgegraut. Administrator:innen und Lernressourcenverwalter:innen der Organisation, der der Kurs zugeordnet ist, können alle LTI-Rollen zuweisen. Im folgenden Beispiel ist die LTI-Rolle "Administrator:in" für alle drei Kursrollen gesperrt:
 

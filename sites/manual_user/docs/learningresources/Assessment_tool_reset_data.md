@@ -4,7 +4,7 @@ With the help of the **wizard** the data of participants of a course can be rese
 
 However, you can also reset data for specific participants or course elements selectively **without using the wizard**.
 
-Depending on the course module or course configuration, progress, number of attempts, points, success status, assessment approvals, and reminders, for example, are reset. 
+Depending on the course element or course configuration, progress, number of attempts, points, success status, assessment approvals, and reminders, for example, are reset. 
 
 
 ## Back up your data before resetting {: #backup}
@@ -98,7 +98,7 @@ After clicking on the "Reset data" button, the data of the selected persons will
 
 ## Reset data for specific course elements without using the wizard {: #course_elements}
 
-Depending on the course module, the following data will be reset or canceled:
+Depending on the course element, the following data will be reset or canceled:
 
 * Progress
 * Number of tries
@@ -211,11 +211,11 @@ Wiki | Entries remain
 ---
 
 
-### Data that will not be reset
+## Data that will not be reset {: #no_reset}
 
 The following items will not be deleted during the reset process:
 
-* Membership data (exception: group membership in enrollment course module)
+* Membership data (exception: group membership from the course element "Enrolment")
 * Logging data
 * Notification subscriptions
 * Chat logs
@@ -233,16 +233,16 @@ The following items will not be deleted during the reset process:
 ## Difference: "Reset data" - "Delete all data" {: #reset_vs_delete}
 
 
-If you have selected a test course module in the assessment tool, you have the option to either reset or delete the data. What are the differences?
+If you have selected a course element "Test" in the assessment tool, you have the option to either reset or delete the data. What are the differences?
 
 ![Three controls marked: "Reset data" with wizard, "Reset data" without wizard and "Delete all data"](assets/assessment_tool_reset_data_distinguish_v1_de.png){ class="shadow lightbox" title="Course element Test in the assessment tool" }
 
 
 | Reset data<br>with wizard<br>(1 in the image) | Reset data of selected participants without wizard<br>(2 in the image) | Delete all data<br>(3 in the image) |
 | ----------------- | ----------------- | ----------------- |
-| With this button you open the wizard.<br>According to the instructions provided there, the data will then be reset. | This button resets only the data for the selected participants.<br>&nbsp; | Clicking this button will completely delete all entries made so far in this course module by all participants. |
+| With this button you open the wizard.<br>According to the instructions provided there, the data will then be reset. | This button resets only the data for the selected participants.<br>&nbsp; | Clicking this button will completely delete all entries made so far in this course element by all participants. |
 |<b>Example: |<b>Everyone has three chances to pass the test.| |
-| In the wizard, "Entire course" and "All participants" are preselected. Without further selection, the number of attempts is reset to 0 for all participants in all course elements. "Passed" and other statuses will also be reset. However, the data from previous attempts ("test runs") will be retained and will remain visible in the assessment tool. | You select one person in the list and click "Reset data". The number of attempts is reset to 0 only for this person and only in this course element. "Passed" and other statuses are also reset. The other participants and the other course elements keep their data. The test runs are retained here as well. | All data from previous attempts to solve the test ("test runs") will be deleted for all participants.<br>&nbsp;<br>&nbsp; |
+| In the wizard, "Entire course" and "All participants" are preselected. Without further selection, the number of attempts is reset to 0 for all participants in all course elements. "Passed" and the other values from [this list](#course_elements) are also reset. However, the data from previous attempts ("test runs") will be retained and will remain visible in the assessment tool. | You select one person in the list and click "Reset data". The number of attempts is reset to 0 only for this person and only in this course element. "Passed" and the other values from [this list](#course_elements) are also reset. The other participants and the other course elements keep their data. The test runs are retained here as well. | All data from previous attempts to solve the test ("test runs") will be deleted for all participants. OpenOlat resets the score, "Passed" and the number of attempts. Beforehand, OpenOlat creates an archive of the data, which your browser downloads as a ZIP file.<br>&nbsp;<br>&nbsp; |
 
 
 [To the top of the page ^](#reset_data)

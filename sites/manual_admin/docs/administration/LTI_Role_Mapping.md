@@ -7,7 +7,7 @@ When an external tool is launched, OpenOlat sends the LTI roles of the launching
 Course owners assign the LTI roles in the course editor:<br>
 `Course > Course editor > Course element "LTI page" > Tab "Page content"`
 
-There, each of the three course roles "Author", "Coach" and "Participant" receives one or more of the six LTI roles: "Learner", "Instructor", "Administrator", "Teaching assistant", "Content developer" and "Mentor". A newly created course element takes over the default values from the system administration. When a course element or a course is copied, the existing mapping is retained.
+There, each of the three course roles "Owners", "Coaches" and "Participants" receives one or more of the six LTI roles: "Learner", "Instructor", "Administrator", "Teaching assistant", "Content developer" and "Mentor". A newly created course element takes over the default values from the system administration. When a course element or a course is copied, the existing mapping is retained.
 
 LTI roles that the system administration has not released are greyed out for course owners. Administrators and learning resource managers of the organisation to which the course is assigned can assign all LTI roles. In the following example, the LTI role "Administrator" is locked for all three course roles:
 

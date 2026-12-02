@@ -6,7 +6,7 @@
 Name | E-mail
 ---------|----------
 Icon | :o_icon_o_co_icon:
-Available since | New edition with release 18
+Available since | Release 7.1 or earlier
 Functional group | Administration and organisation
 Purpose | Contact form with e-mail sending
 Assessable | no
@@ -14,32 +14,28 @@ Specialty / Note |
 
 
 
-By means of the course element "E-mail" you provide your course participants
-with the possibility to send an e-mail to pre-defined recipients.
+The course element "E-mail" serves as a contact form: participants use it to write an e-mail to recipients you define in the course editor. The e-mail is sent by the person who fills in the form and clicks "Send".
 
-There are two possibilities to send messages. You can either select the pre-
-defined groups of recipients you want to send a message to in the tab
-"**Recipients**" or you directly indicate your e-mail addresses. You can select
-whether you wish to address owners, coaches and/or participants of either
-course, groups or both.
+You define the recipients in the course editor in the tab "Recipient". There are two ways, which you can also combine:
 
-In order to enter several addresses in the field "E-mail addresses" you have
-to separate them by line breaks, i.e. each e-mail address has to be put into
-one separate row.
+* **Members of the course:** With "Distribution to owners", "Distribution to coaches" and "Distribution to participants", the e-mail goes to members of the course and its [groups](../groups/index.md). The next section describes the selection.
+* **Any addresses:** If you check "Distribution to e-mail addresses", the field "E-mail addresses" appears in the same tab. There you enter the addresses the e-mail is to be sent to, including addresses of persons outside of OpenOlat. Each address is on a separate line.
 
-## Distribution to owners/coaches/participants [:octicons-tag-16:{ title="from Release 15.4 (OO-5147)" }](https://track.frentix.com/issue/OO-5147){:target="_blank"}
+## Distribution to owners, coaches and participants [:octicons-tag-16:{ title="from Release 15.4 (OO-5147)" }](https://track.frentix.com/issue/OO-5147){:target="_blank"}
 
-By checking this box you define the member groups you would like to send a message. When selecting coaches or participants, choose in a second step whether you wish to address all
-members, or either course or group members. If no box is checked, no mail is
-sent.
+Check the checkboxes of the members you want to write to. If you check "Distribution to coaches" or "Distribution to participants", a selection appears below it, with which you determine which ones are meant:
 
-In the fields "Subject (form)" and "Message (form)", you can
-optionally specify default values. 
+* **All coaches** and **All participants:** the members of the course and of all groups that belong to the course.
+* **All coaches of the course** and **All participants of the course:** only the members entered directly in the course, without the groups.
+* **All coaches of the selected groups** and **All participants of the selected groups:** only the members of the groups you determine below with "Select group" or "Select learning area". A [learning area](Learning_Areas.md) combines several groups of the course. The groups of the course are available for selection.
+* **Assigned coaches** (only for coaches): the coaches where the writing person is a participant: in the course itself, in a group of the course or in an implementation the course belongs to. If there are none, the e-mail goes to the coaches entered directly in the course, and if there are none either, to the course owners.
 
- * *Subject*: If the subject is predefined, it cannot be changed by the participants. 
-If the subject is left empty in the template, the participants have to define their 
-own subject (mandatory field).
- * *Message*: The predefined message can be edited by the participants when sending an e-mail. 
+Without selected recipients, the tab cannot be saved.
+
+In the same tab "Recipient", you can optionally specify default values in the fields "Subject (template)" and "Message (template)".
+
+ * **Subject:** If the subject is predefined, it cannot be changed by the participants. If the subject is left empty in the template, the participants have to define their own subject (mandatory field).
+ * **Message:** The predefined message can be edited by the participants when sending an e-mail.
 
 In addition, the message / subject can be designed with the use of variables
 personal and course-related.
@@ -71,6 +67,8 @@ By means of a suitable short title for the course element "E-mail", you can prov
 
 ## Further information {: #further_information}
 
+[Groups >](../groups/index.md)<br>
+[Learning areas >](Learning_Areas.md)<br>
 [Toolbar >](Course_Settings_Toolbar.md)
 
 [To the top of the page ^](#mail)

@@ -2,7 +2,7 @@
 
 ## Bewertung
 
-Eine Reihe an Kursbausteinen kann entweder zur summativen oder formativen Bewertung genutzt werden, oder dient der Fortschrittskontrolle. Folgende Kursbausteine können im
+Mit den folgenden Kursbausteinen bewerten Sie Teilnehmende, abschliessend (summativ) oder begleitend zum Lernfortschritt (formativ). Diese Kursbausteine können im
 [Bewertungswerkzeug](Assessment_tool_overview/index.de.md) eingesehen und bearbeitet werden. Alle Einstellungen beschreibt die Seite des jeweiligen Kursbausteins:
 
 * [Aufgabe](../learningresources/Course_Element_Task/index.de.md) (manuelle Bewertung)
@@ -10,9 +10,10 @@ Eine Reihe an Kursbausteinen kann entweder zur summativen oder formativen Bewert
 * [Portfolioaufgabe](../learningresources/Course_Element_Portfolio_Task.de.md) (manuelle Bewertung)
 * [Checkliste](../learningresources/Course_Element_Checklist.de.md) (manuelle & automatische Bewertung)
 * [Bewertung](../learningresources/Course_Element_Assessment.de.md) (manuelle Bewertung)
-* [LTI](../learningresources/Course_Element_LTI_Page.de.md) (automatische Bewertung, wird von LTI-Seite übertragen)
-* [SCORM](../learningresources/Course_Element_SCORM_Learning_Content.de.md) (automatische Bewertung, wird durch SCORM-Modul übertragen)
+* [LTI-Seite](../learningresources/Course_Element_LTI_Page.de.md) (automatische Bewertung: die eingebundene externe Lernapplikation sendet die Punkte an OpenOlat, wenn im Kursbaustein "Punkte übertragen" eingeschaltet ist)
+* [SCORM](../learningresources/Course_Element_SCORM_Learning_Content.de.md) (automatische Bewertung: das SCORM-Paket überträgt Punkte oder "Bestanden" an OpenOlat)
 * [Test](../learningresources/Course_Element_Test/index.de.md) (automatische & manuelle Bewertung)
+* [Struktur](../learningresources/Course_Element_Structure.de.md) (automatische Bewertung: fasst die Punkte und den Bestanden-Status anderer Kursbausteine zusammen)
 
 Im Kapitel "[Tests erstellen](Test/index.de.md)" finden Sie weitere Informationen zur Erstellung und Konfiguration von Tests.
 
@@ -34,6 +35,7 @@ Ein Leistungsnachweis ist eine Bestätigung einer erfolgten Leistungskontrolle u
 [Kursbaustein "LTI-Seite" >](../learningresources/Course_Element_LTI_Page.de.md)<br>
 [Kursbaustein "SCORM 1.2" >](../learningresources/Course_Element_SCORM_Learning_Content.de.md)<br>
 [Kursbaustein "Test" >](../learningresources/Course_Element_Test/index.de.md)<br>
+[Kursbaustein "Struktur" >](../learningresources/Course_Element_Structure.de.md)<br>
 [Kursbausteine im Überblick >](Course_Elements/index.de.md)<br>
 [Tests erstellen >](Test/index.de.md)<br>
 [Coaching - Übersicht >](../area_modules/Coaching/index.de.md)<br>

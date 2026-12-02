@@ -6,7 +6,7 @@
 Name | E-Mail
 ---------|----------
 Icon | :o_icon_o_co_icon:
-Verfügbar seit | Neuauflage mit Release 18.0
+Verfügbar seit | Release 7.1 oder früher
 Funktionsgruppe | Verwaltung und Organisation
 Verwendungszweck | Kontaktformular mit E-Mail-Versand
 Bewertbar | nein
@@ -14,20 +14,28 @@ Spezialität / Hinweis |
 
 
 
-Der Kursbaustein "E-Mail" dient als Kontaktformular und gibt Teilnehmenden die Möglichkeit, eine E-Mail an einen von Ihnen definierten Empfängerkreis zu senden.
+Der Kursbaustein "E-Mail" dient als Kontaktformular: Teilnehmende schreiben darüber eine E-Mail an Empfänger:innen, die Sie im Kurseditor festlegen. Abgeschickt wird die E-Mail von der Person, die das Formular ausfüllt und auf "Senden" klickt.
 
-Sie haben zwei Möglichkeiten, um Nachrichten zu versenden. Entweder geben Sie im Tab "**Empfänger**" direkt die E-Mail-Adresse von bestimmten Personen ein, oder sie wählen die Personengruppen aus, an die eine Nachricht versendet werden soll. Sie können differenziert festlegen, ob die Nachricht an Kursbesitzer:innen, Betreuer:innen und/oder Teilnehmer:innen von Kurs und/oder Gruppen geschickt wird.
+Die Empfänger:innen legen Sie im Kurseditor im Tab "Empfänger" fest. Dafür gibt es zwei Wege, die Sie auch kombinieren können:
 
-Um im Feld "E-Mail-Adressen" mehrere Empfängeradressen einzutragen, müssen Sie diese durch einen Zeilenumbruch trennen, d.h. jede E-Mail-Adresse muss auf einer eigenen Zeile stehen.
+* **Mitglieder des Kurses:** Mit "Versand an Kursbesitzer:innen", "Versand an Betreuer:innen" und "Versand an Teilnehmer:innen" geht die E-Mail an Mitglieder des Kurses und seiner [Gruppen](../groups/index.de.md). Die Auswahl beschreibt der nächste Abschnitt.
+* **Beliebige Adressen:** Markieren Sie "Versand an E-Mail-Adressen", erscheint im selben Tab das Feld "E-Mail-Adressen". Dort tragen Sie die Adressen ein, an die die E-Mail gehen soll, auch Adressen von Personen ausserhalb von OpenOlat. Jede Adresse steht auf einer eigenen Zeile.
 
-## Versand an Kursbesitzer/Betreuer/Teilnehmer [:octicons-tag-16:{ title="ab Release 15.4 (OO-5147)" }](https://track.frentix.com/issue/OO-5147){:target="_blank"}
+## Versand an Kursbesitzer:innen, Betreuer:innen und Teilnehmer:innen [:octicons-tag-16:{ title="ab Release 15.4 (OO-5147)" }](https://track.frentix.com/issue/OO-5147){:target="_blank"}
 
-Markieren Sie die gewünschten Checkboxen, um die Mitgliedergruppen zu definieren, die Sie anschreiben möchten. Markieren Sie bei Betreuer:innen und Teilnehmer:innen in einem zweiten Schritt, ob Sie jeweils alle anschreiben möchten, oder nach Kurs und Gruppen unterscheiden. Klicken Sie keine Checkbox an, wird keine Mail verschickt.
+Markieren Sie die Checkboxen der Mitglieder, die Sie anschreiben möchten. Markieren Sie "Versand an Betreuer:innen" oder "Versand an Teilnehmer:innen", erscheint darunter eine Auswahl, mit der Sie bestimmen, welche gemeint sind:
 
-In den Feldern "Betreff (Vorlage)" und "Nachricht (Vorlage)" können Sie optional Standardwerte vorgeben.
+* **Alle Betreuer:innen** und **Alle Teilnehmer:innen:** die Mitglieder des Kurses und aller Gruppen, die zum Kurs gehören.
+* **Alle Kursbetreuer:innen** und **Alle Kursteilnehmer:innen:** nur die Mitglieder, die direkt im Kurs eingetragen sind, ohne die Gruppen.
+* **Alle Betreuer:innen der selektierten Gruppen** und **Alle Teilnehmer:innen der selektierten Gruppen:** nur die Mitglieder der Gruppen, die Sie darunter mit "Gruppe auswählen" oder "Lernbereich auswählen" bestimmen. Ein [Lernbereich](Learning_Areas.de.md) fasst mehrere Gruppen des Kurses zusammen. Zur Wahl stehen die Gruppen des Kurses.
+* **Zuständige Betreuer:innen** (nur bei Betreuer:innen): die Betreuer:innen dort, wo die schreibende Person Teilnehmer:in ist: im Kurs selbst, in einer Gruppe des Kurses oder in einer Durchführung, zu der der Kurs gehört. Gibt es keine, geht die E-Mail an die Betreuer:innen, die direkt im Kurs eingetragen sind, und fehlen auch diese, an die Kursbesitzer:innen.
 
- * *Betreff*: Wird der Betreff vorgegeben so kann dieser von den Teilnehmenden nicht angepasst werden. Wird der Betreff in der Vorlage leer gelassen, so müssen die Teilnehmenden einen eigenen Betreff festlegen (Pflichtfeld)
- * *Nachricht*: Die vordefinierte Nachricht kann beim Versand einer E-Mail durch die Teilnehmenden beliebig editiert werden.
+Ohne gewählte Empfänger:innen lässt sich der Tab nicht speichern.
+
+Im selben Tab "Empfänger" können Sie in den Feldern "Betreff (Vorlage)" und "Nachricht (Vorlage)" optional Standardwerte vorgeben.
+
+ * **Betreff:** Wird der Betreff vorgegeben so kann dieser von den Teilnehmenden nicht angepasst werden. Wird der Betreff in der Vorlage leer gelassen, so müssen die Teilnehmenden einen eigenen Betreff festlegen (Pflichtfeld).
+ * **Nachricht:** Die vordefinierte Nachricht kann beim Versand einer E-Mail durch die Teilnehmenden beliebig editiert werden.
 
 Zudem kann die Nachricht / der Betreff mit dem Einsatz von Variablen persönlicher und kursbezogen gestaltet werden.
 
@@ -58,6 +66,8 @@ Geben Sie durch einen geeigneten Kurztitel des Kursbausteins "E-Mail" Ihren Kurs
 
 ## Weiterführende Informationen {: #further_information}
 
+[Gruppen >](../groups/index.de.md)<br>
+[Lernbereiche >](Learning_Areas.de.md)<br>
 [Toolbar >](Course_Settings_Toolbar.de.md)
 
 [Zum Seitenanfang ^](#mail)

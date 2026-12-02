@@ -13,7 +13,7 @@ Spezialität / Hinweis |
 
 
 
-Der Kursbaustein "Themenvergabe" eignet sich, wenn Sie in Ihrem Kurs Themen wie beispielsweise Semesterarbeiten ausschreiben und betreuen lassen wollen. Als Besitzer:in des Kurses bestimmen Sie die Konfiguration der Themenvergabe. Dazu gehört unter anderem, wer Themen ausschreiben und betreuen darf, wie die Themen beschrieben sind und wie viele Themen Teilnehmende wählen können. Speziell am Kursbaustein "Themenvergabe" ist, dass nicht Sie als Besitzer:in des Kurses, sondern Themenverantwortliche die Themen ausschreiben und betreuen.
+Der Kursbaustein "Themenvergabe" eignet sich, wenn Sie in Ihrem Kurs Themen wie beispielsweise Semesterarbeiten ausschreiben und betreuen lassen wollen. Als Besitzer:in des Kurses bestimmen Sie die Konfiguration der Themenvergabe. Dazu gehört unter anderem, wer Themen ausschreiben und betreuen darf, wie die Themen beschrieben sind und wie viele Themen Teilnehmende wählen können. Speziell am Kursbaustein "Themenvergabe" ist, dass nicht Sie als Besitzer:in des Kurses, sondern Themenverantwortliche die Themen ausschreiben und betreuen. Themenverantwortliche sind die Personen, die Sie im Kurseditor im Tab "Verantwortliche" eintragen, zum Beispiel Betreuer:innen oder auch Teilnehmende. Sie brauchen dafür keine Autorenrechte. Wie Sie sie ernennen, steht unter [Themenverantwortliche ernennen](#persons).
 
 ## Editoransicht
 

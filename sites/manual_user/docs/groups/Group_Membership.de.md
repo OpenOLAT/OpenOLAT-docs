@@ -81,7 +81,10 @@ Die Gruppenmitgliedschaft muss anschliessend evtl. noch bestätigt werden. Wenn 
 
 Kurse und Gruppen können miteinander verbunden sein. Ist das der Fall, können sich Personen auch an bestimmten Stellen innerhalb des Kurses in eine Gruppe eintragen. 
 
-Konkret funktioniert das über die Kursbausteine ["Einschreibung"](../learningresources/Course_Element_Enrolment.de.md) und ["Themenvergabe"](../learningresources/Course_Element_Topic_Assignment.de.md). Bei diesen Kursbausteinen wird automatisch eine OpenOlat Gruppe angelegt. Wählen Personen ein Thema oder schreiben sie sich in eine Gruppe ein, werden sie automatisch der entsprechenden Gruppe hinzugefügt.
+Konkret funktioniert das über die Kursbausteine ["Einschreibung"](../learningresources/Course_Element_Enrolment.de.md) und ["Themenvergabe"](../learningresources/Course_Element_Topic_Assignment.de.md). Die beiden Kursbausteine gehen dabei unterschiedlich vor:
+
+- **Einschreibung**: Die Teilnehmenden wählen aus Gruppen, die es vor der Einschreibung schon gibt. Die Autor:in wählt sie im Tab "Konfiguration" des Kursbausteins unter den Gruppen des Kurses aus oder legt dort neue an. Die Teilnehmenden schreiben sich mit "Einschreiben" in eine dieser Gruppen ein und sind damit Mitglied.
+- **Themenvergabe**: OpenOlat legt zu jedem neuen Thema automatisch eine Gruppe an. Wer ein Thema erhält, wird Mitglied dieser Gruppe, je nach Konfiguration sofort oder erst, wenn die Themenverantwortlichen die Person akzeptieren. Themenverantwortliche sind die Personen, die für ein Thema zuständig sind und die Bewerbungen dafür annehmen.
 
 ![Liste der Lerngruppen mit belegten Plätzen, Status und dem Link "Einschreiben" je Gruppe](assets/Kurs_Einschreibung.png){ class="shadow lightbox" title="Kursbaustein Einschreibung im Kurs" }
 
