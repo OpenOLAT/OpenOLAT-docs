@@ -6,14 +6,16 @@
 
 ## What is meant by "Assessment mode"? [:octicons-tag-16:{ title="from Release 10.2 (OO-1349)" }](https://track.frentix.com/issue/OO-1349)
 
-An assessment mode is an assessment configuration with which participants take tests and exams during a specified time in a protected mode (so-called kiosk mode).
+An assessment mode is an assessment configuration with which participants take tests and exams during a specified time in a protected mode.
 
-During this time, participants can only reach the course of the exam in OpenOlat. If the toggle "Restrict access to single course elements" is switched on in the tab "Element restriction", they only see the course elements selected there. If it is switched off, they see the whole course. All other functions in OpenOlat, such as other courses, groups, notes, etc., are hidden during the duration of the assessment mode. Only a logout is possible during the test.
+During this time, participants can only reach the course of the exam in OpenOlat. If the toggle "Restrict access to single course elements" is switched on in the tab "Element restriction", they only see the course elements selected there. If it is switched off, they see the whole course. OpenOlat hides all other functions in OpenOlat, such as other courses, groups, notes, etc., during the duration of the assessment mode. Only a logout is possible during the test.
+
+The assessment mode only acts within OpenOlat. The computer itself is locked by the Safe Exam Browser: it puts the computer into the so-called kiosk mode, in which participants cannot use unauthorized sources. Whether an exam requires the Safe Exam Browser, you define in the [tab "Safe Exam Browser"](#tab-safe-exam-browser).
 
 ---
 
 
-## Add assessment mode
+## Add assessment mode {: #add_assessment_mode}
 
 You create and configure an assessment mode in the assessment management of the course:
 
@@ -65,7 +67,7 @@ Furthermore, access to the exam can be restricted to specific IP addresses or th
 
 ## Tab "General" {: #tab_general}
 
-![Fields Title, Description, Start, Prep time, End, Follow-up and Start / End mode](assets/assessment_management_create_exam_setting_tab_general_v1_en.png){ class="shadow lightbox" title="Tab General of an exam setting" }
+![Tab "General" with the framed fields Title, Description, Start, Prep time, End, Follow-up and Start / End mode, where you set the time frame and procedure of the exam](assets/assessment_management_create_exam_setting_tab_general_v2_en.png){ class="shadow lightbox" title="Tab General of an exam setting · 2026.12.02" }
 
 Participants see the title and description in the window "Current exam", which informs them about the exam. In addition, you define in this tab:
 
@@ -88,9 +90,13 @@ Prep time and follow-up time control how long OpenOlat is locked, not how long t
 
 ![Switched-on toggle "Restrict access to single course elements" with the selected course element and the first element shown](assets/assessment_management_create_exam_setting_tab_element_restriction_v2_en.png){ class="shadow lightbox" title="Tab Element restriction of an exam setting · 2026.10.22" }
 
-**Restrict access to single course elements**: To restrict the exam to selected course elements of the relevant course, switch on the toggle here and then click on the "Select course element" button. A list of all course elements of the course opens. Select the course elements that you want to be displayed to the participants during the exam. All other course elements are hidden for the duration of the exam.
+**Restrict access to single course elements**: To restrict the exam to selected course elements of the relevant course, switch on the toggle here and then click on the "Select course element" button. A list of all course elements of the course opens. Select the course elements that you want to be displayed to the participants during the exam. OpenOlat hides all other course elements for the duration of the exam. If the toggle is switched on, select at least one course element; otherwise OpenOlat reports on saving "Please select the relevant course elements."
 
-**First element shown**: If you want a specific course element to be displayed to the participants directly at the start, click on "Select course element" and select a course element. If "Restrict access to single course elements" is switched on, only the course elements you selected there are available. If the toggle is switched off, you can choose any course element of the course.
+Whether you restrict access, you decide per exam. If the toggle is switched off, participants reach the whole course during the exam as usual: all course elements that are also open to them outside the exam. Outside the course, OpenOlat remains locked in both cases, and during the prep time and follow-up participants only see the window "Current exam". To show individual course elements only during the exam without hiding the others, you can also use the option "Only in assessment mode" in a conventional course, see the tip in the section [Add assessment mode](#add_assessment_mode).
+
+**First element shown**: If you want a specific course element to be displayed to the participants directly at the start, click on "Select course element" and select a course element. If "Restrict access to single course elements" is switched on, only the course elements you selected there are available, because the others are hidden during the exam. If the toggle is switched off, you can choose any course element of the course. If the toggle is switched on and you then select other course elements so that the first element shown is no longer among them, OpenOlat reports on saving below the first element shown: The first element shown must be selected under "Restrict access to single course elements". [:octicons-tag-16:{ title="from Release 20.2.1 (OO-9147)" }](https://track.frentix.com/issue/OO-9147)
+
+Without a first element shown, the button "Go to exam" in the window "Current exam" opens the course without heading for a specific course element. Participants then choose the course element themselves in the course.
 
 ---
 
@@ -121,7 +127,7 @@ If an option with groups is selected, select the relevant groups with the button
 
 ## Tab "Safe Exam Browser" [:octicons-tag-16:{ title="from Release 20.3 (OO-9159)" }](https://track.frentix.com/issue/OO-9159) {: #tab-safe-exam-browser}
 
-![Switched-off toggle "Use Safe Exam Browser", further fields only appear after switching it on](assets/assessment_management_create_exam_setting_tab_seb_v1_en.png){ class="shadow lightbox" title="Tab Safe Exam Browser of an exam setting" }
+![Tab "Safe Exam Browser" with the framed, switched-off toggle "Use Safe Exam Browser"; further fields only appear after switching it on](assets/assessment_management_create_exam_setting_tab_seb_v2_en.png){ class="shadow lightbox" title="Tab Safe Exam Browser of an exam setting · 2026.12.02" }
 
 **Use Safe Exam Browser**: The assessment mode alone restricts what participants can reach in OpenOlat. The [Safe Exam Browser](http://www.safeexambrowser.org) (SEB) additionally secures the computer by putting it into the so-called kiosk mode. This way, participants cannot use unauthorized sources during the exam. If participants open the exam without the SEB, OpenOlat tells them that the exam requires the SEB. Only once OpenOlat is open in the Safe Exam Browser can they take the exam. If you set up an exam with the SEB for the first time, the guide to [preparing an exam with the Safe Exam Browser](../../manual_how-to/SEB/SEB.md) takes you through the whole procedure, from installing the SEB on the participants' computers to ending the exam.
 
@@ -175,23 +181,32 @@ Under the heading "Configuration from the template", a form and "Customised" sho
 
 ## Assessment mode from an event [:octicons-tag-16:{ title="from Release 14.0 (OO-4045)" }](https://track.frentix.com/issue/OO-4045) {: #exam_from_event}
 
-Anyone who runs events in the course turns an event directly into an exam, without creating an assessment mode from scratch. If coaches or course owners choose "Mark as exam" in the 3-dot menu of an event, OpenOlat creates an assessment mode and opens the dialog "Exam setting". The page on the toolbar describes who receives the entry and why it can be missing: [Mark an event as an exam](../learningresources/Toolbar_Events.md#mark_event_as_exam)
+If an exam takes place at an event of the course, you turn the event directly into an exam, without creating an assessment mode from scratch. An event is a schedulable teaching unit with a date, a room and lecturers. A course runs events if the event & absence management is switched on there. Course owners do this in the course settings: [Configuration of Event & Absence management in course](Course_Settings_Execution.md#config_event_and_absence_management). Coaches find the events in the tool "Events" in the toolbar of the course.
+
+If coaches or course owners choose "Mark as exam" in the 3-dot menu of an event, OpenOlat creates an assessment mode and opens the dialog "Exam setting". OpenOlat only shows the entry if the option "Event can be marked as an exam" is switched on: in the course settings or, if the course does not override the default configuration, in the system administration. The page on the toolbar describes who receives the entry and why it can be missing: [Mark an event as an exam](../learningresources/Toolbar_Events.md#mark_event_as_exam)
 
 The dialog is shorter than that of a directly created assessment mode and has no tabs:
 
 ![Dialog with title, description, date and time including prep and follow-up time, participants, course elements and the toggle Use Safe Exam Browser](assets/assessment_mode_event_exam_dialog_v2_en.png){ class="shadow lightbox" title="Dialog Exam setting for an event · 2026.10.02" }
 
 - **Title** and **Description**: The title is a mandatory field.
-- **Date and time**: taken from the event. The prep time and follow-up in minutes are shown in brackets, for example "(-10/+10 Min.)". They come from the default values of the course or of the system administration.
+- **Date and time**: taken from the event. The prep time and follow-up in minutes are shown in brackets, for example "(-10/+10 Min.)". Where they come from is described below this list.
 - **Participants**: taken from the event.
-- **Select course element**: Mandatory field. With "Select course element" you define which course elements the participants access during the exam.
+- **Select course element**: Mandatory field. With "Select course element" you define which course elements the participants access during the exam. Unlike a directly created assessment mode, the restriction to course elements is always switched on here.
 - **Use Safe Exam Browser**: switches on the Safe Exam Browser for this exam.
 - **Admissible IP addresses**: appears if the default values contain admissible IP addresses, and cannot be changed.
+
+OpenOlat takes the prep time, the follow-up and the admissible IP addresses from the default values when the event is marked. Where these are located depends on the setting "Override default configuration". It is located in the course settings in the section "Configuration of Event & Absence management in course" under `Course > Administration > Settings > Tab "Execution"`:
+
+- **"Yes"**: The fields "Prep time", "Follow-up" and "Admissible IP addresses" in the same section apply. More on this under [Event can be marked as an exam](Course_Settings_Execution.md#event_as_exam).
+- **"No"**: The defaults of the system administration apply, under `Administration > Modules > Events / Absences`, see [Module Events and Absences](../../manual_admin/administration/Modules_Events_and_Absences.md#event_as_exam).
+
+If you change the default values later, exams already created keep their values.
 
 After switching on "Use Safe Exam Browser", the dialog shows no choice "SEB configuration". The system administration defines the type with the setting ["Safe Exam Browser - Type of use"](../../manual_admin/administration/Modules_Events_and_Absences.md#seb_type_of_use) for all exams from events:
 
 - **From template (recommended)**: In the field "Configuration" you select one of the active templates, the one marked as default is preselected. "Show the provided configuration" shows the settings of the selected template. The system administration defines whether participants can download the configuration file.
-- **With manual keys**: The field "Safe Exam Browser Keys" shows the keys from the default values of the course or of the system administration. They cannot be changed in the dialog.
+- **With manual keys**: The field "Safe Exam Browser Keys" shows the keys from the default values: with "Override default configuration" set to "Yes" from the field "Safe Exam Browser Keys" of the course settings, otherwise from the default of the system administration. They cannot be changed in the dialog.
 
 ![Switched-on toggle Use Safe Exam Browser with the field Configuration and the link Show the provided configuration](assets/assessment_mode_event_exam_seb_template_v1_en.png){ class="shadow lightbox" title="Dialog Exam setting for an event · 2026.10.02" }
 
@@ -275,15 +290,42 @@ If a coach is to start the exam, leave the option "Apply exam setting for coach"
 ---
 
 
-## End exam
+## End exam {: #end_exam}
 
-A running assessment mode ends automatically or manually, depending on the setting under "Start / End mode".
+At the end of the exam, the answers of all participants should be secured, and those with extra time should be able to use it. How OpenOlat handles this depends on whether the assessment mode ends automatically or manually, depending on the setting under "Start / End mode" in the [tab "General"](#tab_general).
 
-With "Manual", the persons who may also start the exam finish it with the button "Finish exam" in the assessment tool, see [Who can start and finish an exam manually](#start_stop_rights).
+Two groups of persons have extra time: persons with a disadvantage compensation, i.e. additional time for a test to which they are entitled, for example because of an impairment ([Assessment of course modules](Assessment_of_course_modules.md)), and persons with an extension: coaches have extended their running test in the assessment tool by a number of minutes ([Assessing tests](Assessing_tests.md)).
+
+If the exam ends automatically, OpenOlat does not close running tests. If someone has started a test and not submitted it, the person can continue it after the end in the course element with "Start test": it is the same attempt, the answers given are kept, and a time limit of the test keeps running. In the assessment tool, the detail view of the person lists the attempt under "Test runs" with the status "Ongoing" until the person submits it or you pull it: in the assessment tool of the course at the course element "Test" with "Pull tests". Persons with extra time remain in the exam beyond the end until their extra time has expired. OpenOlat does not pull their tests then either. [:octicons-tag-16:{ title="from Release 17.0 (OO-6259)" }](https://track.frentix.com/issue/OO-6259)
+
+If the exam ends manually, the persons who may also start the exam end it ([Who can start and finish an exam manually](#start_stop_rights)). There are three buttons for this:
+
+- **"Finish exam" in the assessment tool**: in the area "Assessment mode" of the overview, `Course > Administration > Assessment tool`
+- **"Finish exam" in the banner**: in the banner of the running exam at the top of the course
+- **"Finish" in the assessment management**: in the list of exams, `Course > Administration > Assessment management > Tab "Configuration assessment mode"`
+
+All three open the same dialog "End the exam", described in the next section.
 
 ![Banner of the running exam with button "Finish exam" and area Assessment mode with status In progress and the same button marked](assets/assessment_management_exam_stop_v1_en.png){ class="shadow lightbox" title="Overview of the assessment tool" }
 
+If the exam has a follow-up, the follow-up starts with the click on "End" in the dialog when the exam is ended manually. OpenOlat sets the end of the exam to the time of the click. The overview of the assessment tool then shows the status "Follow-up" and "Ends at" with the end of the follow-up. In the window "Current exam", participants see the period of the exam up to the click and the note that they must wait until the follow-up has expired. Without a follow-up, OpenOlat does not change the scheduled end.
+
 The assessment mode is also ended when the corresponding course is ended or deleted.
+
+
+### Dialog "End the exam" {: #stop_dialog}
+
+Before you click "End", the dialog shows for whom the exam ends and what happens to running tests.
+
+![Dialog "End the exam" with the framed, unselected option for participants with disadvantage compensations and the preselected option "Pull tests": who continues with extra time](assets/assessment_mode_stop_dialog_v1_en.png){ class="shadow lightbox" title="Dialog End the exam · 2026.12.02" }
+
+The text at the top of the dialog names the exam and a number, for example "2 participants are currently taking the exam." The number counts all persons the exam applies to, also those who are not currently logged in to OpenOlat. Under "Participants", the dialog lists the persons without extra time; for them, the exam ends with the click on "End".
+
+The line "Pull tests" with the checkbox "Automatically pull tests for completed exams" appears if at least one person is still working on a test of the exam. The checkbox is preselected. If it remains selected, OpenOlat pulls the running tests of the persons whose exam ends about 30 seconds after the click on "End". The answers given up to then count as submitted. If you clear the checkbox, the tests remain open; they can be pulled later in the assessment tool at the course element "Test".
+
+If persons have extra time, the dialog shows them in separate areas: "Participants with extension" and "Participants with disadvantage compensations". Each area carries an option such as "1 exam also finish" or "3 exams also finish", which is not preselected. The number names the persons in the area, their names are listed below. The text at the top of the dialog points out that the exam for persons with extra time only ends if explicitly selected. [:octicons-tag-16:{ title="from Release 19.1.23 / 20.1.8 (OO-7253)" }](https://track.frentix.com/issue/OO-7253)
+
+If you leave the option empty, these persons continue writing while the exam ends for everyone else. OpenOlat does not end their exam by itself, not even after their extra time has expired. They remain in the window "Current exam" until you end their exam later with the same button as before. It remains visible as long as persons with extra time are still in the exam. The dialog then only shows the persons with extra time, and the number at the top only counts them. If you select the option, the exam also ends for them, and with the option "Pull tests" selected, OpenOlat also pulls their tests.
 
 ## Further information {: #further_information}
 
@@ -294,12 +336,15 @@ The assessment mode is also ended when the corresponding course is ended or dele
 [How do I prepare an online exam? >](../../manual_how-to/exam_preparation/exam_preparation.md)<br>
 [How do I prepare an exam with the Safe Exam Browser (SEB)? >](../../manual_how-to/SEB/SEB.md)<br>
 [Toolbar: Events >](../learningresources/Toolbar_Events.md)<br>
+[Course Settings - Tab Execution >](Course_Settings_Execution.md)<br>
 [Module Events and Absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
 [Assessment tool - overview >](Assessment_tool_overview/index.md)<br>
 [Evaluate and manage tests >](Course_Element_Test/Test_Results.md)<br>
 [Roles and Rights: Which roles are available? >](../basic_concepts/Roles/index.md)<br>
 [Course Element "Test" >](Course_Element_Test/index.md)<br>
-[Members management >](Members_management.md)
+[Members management >](Members_management.md)<br>
+[Assessment of course modules >](Assessment_of_course_modules.md)<br>
+[Assessing tests >](Assessing_tests.md)
 
 **Further reading**<br>
 [Assessment management: assessment inspection >](Assessment_inspection.md)<br>

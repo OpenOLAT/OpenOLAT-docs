@@ -7,14 +7,16 @@
 
 ## Was versteht man unter "Prüfungsmodus"? [:octicons-tag-16:{ title="ab Release 10.2 (OO-1349)" }](https://track.frentix.com/issue/OO-1349)
 
-Ein Prüfungsmodus ist eine Prüfungskonfiguration, mit der Teilnehmende Tests und Prüfungen während einer festgelegten Zeit in einem geschützten Modus ablegen (sogenannter Kioskmodus).
+Ein Prüfungsmodus ist eine Prüfungskonfiguration, mit der Teilnehmende Tests und Prüfungen während einer festgelegten Zeit in einem geschützten Modus ablegen.
 
-Während dieser Zeit erreichen die Teilnehmenden in OpenOlat nur den Kurs der Prüfung. Ist im Tab "Einschränkungen Kursbaustein" der Schalter "Zugriff auf Kursbaustein einschränken" eingeschaltet, sehen sie darin nur die dort ausgewählten Kursbausteine. Ist er ausgeschaltet, sehen sie den ganzen Kurs. Alle weiteren Funktionen in OpenOlat, wie andere Kurse, Gruppen, Notizen etc., werden während der Prüfungsdauer (Laufzeit des Prüfungsmodus) ausgeblendet. Nur ein Logout ist während der Prüfung möglich.
+Während dieser Zeit erreichen die Teilnehmenden in OpenOlat nur den Kurs der Prüfung. Ist im Tab "Einschränkungen Kursbaustein" der Schalter "Zugriff auf Kursbaustein einschränken" eingeschaltet, sehen sie darin nur die dort ausgewählten Kursbausteine. Ist er ausgeschaltet, sehen sie den ganzen Kurs. Alle weiteren Funktionen in OpenOlat, wie andere Kurse, Gruppen, Notizen etc., blendet OpenOlat während der Prüfungsdauer (Laufzeit des Prüfungsmodus) aus. Nur ein Logout ist während der Prüfung möglich.
+
+Der Prüfungsmodus wirkt nur in OpenOlat. Den Computer selbst sperrt der Safe Exam Browser: Er versetzt ihn in den sogenannten Kioskmodus, in dem die Teilnehmenden keine unerlaubten Quellen nutzen. Ob eine Prüfung den Safe Exam Browser verlangt, legen Sie im [Tab "Safe Exam Browser"](#tab-safe-exam-browser) fest.
 
 ---
 
 
-## Prüfungsmodus hinzufügen
+## Prüfungsmodus hinzufügen {: #add_assessment_mode}
 
 Einen Prüfungsmodus erstellen und konfigurieren Sie in der Prüfungsverwaltung des Kurses:
 
@@ -66,7 +68,7 @@ Des Weiteren kann der Zugang zur Prüfung auf spezifische IP-Adressen beschränk
 
 ## Tab "Allgemein" {: #tab_general}
 
-![Felder Titel, Beschreibung, Beginn, Vorlaufzeit, Ende, Nachlaufzeit und Art des Beginns/Endes](assets/assessment_management_create_exam_setting_tab_general_v1_de.png){ class="shadow lightbox" title="Tab Allgemein einer Prüfung" }
+![Tab "Allgemein" mit den gerahmten Feldern Titel, Beschreibung, Beginn, Vorlaufzeit, Ende, Nachlaufzeit und Art des Beginns/Endes, in denen Sie Zeitraum und Ablauf der Prüfung festlegen](assets/assessment_management_create_exam_setting_tab_general_v2_de.png){ class="shadow lightbox" title="Tab Allgemein einer Prüfung · 2026.12.02" }
 
 Titel und Beschreibung sehen die Teilnehmenden im Fenster "Aktuelle Prüfung", das sie über die Prüfung informiert. Daneben legen Sie in diesem Tab fest:
 
@@ -89,9 +91,13 @@ Vorlaufzeit und Nachlaufzeit regeln, wie lange OpenOlat gesperrt ist, nicht wie 
 
 ![Eingeschalteter Schalter "Zugriff auf Kursbaustein einschränken" mit dem gewählten Kursbaustein und dem Startbaustein](assets/assessment_management_create_exam_setting_tab_element_restriction_v2_de.png){ class="shadow lightbox" title="Tab Einschränkungen Kursbaustein einer Prüfung · 2026.10.22" }
 
-**Zugriff auf Kursbaustein einschränken**: Um die Prüfung auf ausgewählte Kursbausteine des betroffenen Kurses zu beschränken, schalten Sie hier den Schalter ein, und klicken Sie dann auf die Schaltfläche "Kursbausteine auswählen". Es öffnet sich eine Liste aller Kursbausteine des Kurses. Wählen Sie die Kursbausteine aus, die den Teilnehmenden während der Prüfung angezeigt werden sollen. Alle anderen Kursbausteine werden für die Dauer der Prüfung ausgeblendet.
+**Zugriff auf Kursbaustein einschränken**: Um die Prüfung auf ausgewählte Kursbausteine des betroffenen Kurses zu beschränken, schalten Sie hier den Schalter ein, und klicken Sie dann auf die Schaltfläche "Kursbausteine auswählen". Es öffnet sich eine Liste aller Kursbausteine des Kurses. Wählen Sie die Kursbausteine aus, die den Teilnehmenden während der Prüfung angezeigt werden sollen. Alle anderen Kursbausteine blendet OpenOlat für die Dauer der Prüfung aus. Ist der Schalter eingeschaltet, wählen Sie mindestens einen Kursbaustein, sonst meldet OpenOlat beim Speichern "Bitte wählen Sie die entsprechenden Kursbausteine."
 
-**Startbaustein**: Soll den Teilnehmenden ein bestimmter Kursbaustein direkt beim Start angezeigt werden, klicken Sie auf "Kursbaustein auswählen" und wählen einen Kursbaustein aus. Ist "Zugriff auf Kursbaustein einschränken" eingeschaltet, stehen nur die Kursbausteine zur Wahl, die Sie dort ausgewählt haben. Ist der Schalter ausgeschaltet, ist jeder Kursbaustein des Kurses wählbar.
+Ob Sie den Zugriff einschränken, entscheiden Sie je Prüfung. Ist der Schalter ausgeschaltet, erreichen die Teilnehmenden während der Prüfung den ganzen Kurs wie sonst auch: alle Kursbausteine, die ihnen auch ausserhalb der Prüfung offenstehen. Ausserhalb des Kurses bleibt OpenOlat in beiden Fällen gesperrt, und in der Vor- und Nachlaufzeit sehen die Teilnehmenden nur das Fenster "Aktuelle Prüfung". Einzelne Kursbausteine nur während der Prüfung zeigen, ohne die übrigen auszublenden, können Sie im herkömmlichen Kurs auch mit der Option "Nur im Prüfungsmodus", siehe den Tipp im Abschnitt [Prüfungsmodus hinzufügen](#add_assessment_mode).
+
+**Startbaustein**: Soll den Teilnehmenden ein bestimmter Kursbaustein direkt beim Start angezeigt werden, klicken Sie auf "Kursbaustein auswählen" und wählen einen Kursbaustein aus. Ist "Zugriff auf Kursbaustein einschränken" eingeschaltet, stehen nur die Kursbausteine zur Wahl, die Sie dort ausgewählt haben, weil die übrigen während der Prüfung ausgeblendet sind. Ist der Schalter ausgeschaltet, ist jeder Kursbaustein des Kurses wählbar. Wählen Sie bei eingeschaltetem Schalter danach andere Kursbausteine aus, sodass der Startbaustein nicht mehr darunter ist, meldet OpenOlat beim Speichern unter dem Startbaustein: Der Startbaustein muss unter "Zugriff auf Kursbaustein einschränken" ausgewählt werden. [:octicons-tag-16:{ title="ab Release 20.2.1 (OO-9147)" }](https://track.frentix.com/issue/OO-9147)
+
+Ohne Startbaustein öffnet der Button "Zur Prüfung" im Fenster "Aktuelle Prüfung" den Kurs, ohne einen bestimmten Kursbaustein anzusteuern. Die Teilnehmenden wählen den Kursbaustein dann selbst im Kurs.
 
 ---
 
@@ -122,7 +128,7 @@ Ist eine Option mit Gruppen ausgewählt, wählen Sie über die Schaltflächen "G
 
 ## Tab "Safe Exam Browser" [:octicons-tag-16:{ title="ab Release 20.3 (OO-9159)" }](https://track.frentix.com/issue/OO-9159) {: #tab-safe-exam-browser}
 
-![Ausgeschalteter Schalter "Safe Exam Browser verwenden", weitere Felder erscheinen erst nach dem Einschalten](assets/assessment_management_create_exam_setting_tab_seb_v1_de.png){ class="shadow lightbox" title="Tab Safe Exam Browser einer Prüfung" }
+![Tab "Safe Exam Browser" mit dem gerahmten, ausgeschalteten Schalter "Safe Exam Browser verwenden"; die weiteren Felder erscheinen erst nach dem Einschalten](assets/assessment_management_create_exam_setting_tab_seb_v2_de.png){ class="shadow lightbox" title="Tab Safe Exam Browser einer Prüfung · 2026.12.02" }
 
 **Safe Exam Browser verwenden**: Der Prüfungsmodus allein beschränkt, was die Teilnehmenden in OpenOlat erreichen. Der [Safe Exam Browser](http://www.safeexambrowser.org) (SEB) sichert zusätzlich den Computer ab, indem er ihn in den sogenannten Kioskmodus versetzt. So können Teilnehmende während der Prüfung keine unerlaubten Quellen nutzen. Öffnen die Teilnehmenden die Prüfung ohne SEB, teilt OpenOlat ihnen mit, dass die Prüfung den SEB braucht. Erst wenn OpenOlat im Safe Exam Browser geöffnet ist, können sie die Prüfung ablegen. Richten Sie zum ersten Mal eine Prüfung mit dem SEB ein, führt Sie die Anleitung zur [Vorbereitung einer Prüfung mit dem Safe Exam Browser](../../manual_how-to/SEB/SEB.de.md) durch den ganzen Ablauf, von der Installation des SEB auf den Rechnern der Teilnehmenden bis zum Beenden der Prüfung.
 
@@ -176,23 +182,32 @@ Unter der Überschrift "Konfiguration anhand der Vorlage" stehen bei einem Formu
 
 ## Prüfungsmodus aus einem Termin [:octicons-tag-16:{ title="ab Release 14.0 (OO-4045)" }](https://track.frentix.com/issue/OO-4045) {: #exam_from_event}
 
-Wer im Kurs Termine führt, macht einen Termin direkt zur Prüfung, ohne einen Prüfungsmodus von Grund auf anzulegen. Wählen Betreuer:innen oder Kursbesitzer:innen im 3-Punkte-Menü eines Termins "Als Prüfung markieren", legt OpenOlat einen Prüfungsmodus an und öffnet den Dialog "Prüfung". Wer den Eintrag erhält und warum er fehlen kann, beschreibt die Seite zur Toolbar: [Termin als Prüfung markieren](../learningresources/Toolbar_Events.de.md#mark_event_as_exam)
+Findet eine Prüfung zu einem Termin des Kurses statt, machen Sie den Termin direkt zur Prüfung, ohne einen Prüfungsmodus von Grund auf anzulegen. Ein Termin ist eine planbare Unterrichtseinheit mit Datum, Raum und Dozierenden. Termine führt ein Kurs, wenn dort die Termin- und Absenzenverwaltung eingeschaltet ist. Das tun Kursbesitzer:innen in den Kurseinstellungen: [Konfiguration Termin- und Absenzenverwaltung im Kurs](Course_Settings_Execution.de.md#config_event_and_absence_management). Betreuer:innen finden die Termine im Werkzeug "Termine" in der Toolbar des Kurses.
+
+Wählen Betreuer:innen oder Kursbesitzer:innen im 3-Punkte-Menü eines Termins "Als Prüfung markieren", legt OpenOlat einen Prüfungsmodus an und öffnet den Dialog "Prüfung". Den Eintrag zeigt OpenOlat nur, wenn die Option "Termin kann als Prüfung markiert werden" eingeschaltet ist: in den Kurseinstellungen oder, wenn der Kurs die Standardkonfiguration nicht überschreibt, in der System-Administration. Wer den Eintrag erhält und warum er fehlen kann, beschreibt die Seite zur Toolbar: [Termin als Prüfung markieren](../learningresources/Toolbar_Events.de.md#mark_event_as_exam)
 
 Der Dialog ist kürzer als der eines direkt angelegten Prüfungsmodus und hat keine Tabs:
 
 ![Dialog mit Titel, Beschreibung, Datum und Zeit samt Vor- und Nachlaufzeit, Teilnehmenden, Kursbausteinen und dem Schalter Safe Exam Browser verwenden](assets/assessment_mode_event_exam_dialog_v1_de.png){ class="shadow lightbox" title="Dialog Prüfung zu einem Termin · 2026.10.02" }
 
 - **Titel** und **Beschreibung**: Der Titel ist ein Pflichtfeld.
-- **Datum und Zeit**: übernommen aus dem Termin. In Klammern stehen Vorlaufzeit und Nachlaufzeit in Minuten, zum Beispiel "(-10/+10 Min.)". Sie kommen aus den Vorgabewerten des Kurses oder der System-Administration.
+- **Datum und Zeit**: übernommen aus dem Termin. In Klammern stehen Vorlaufzeit und Nachlaufzeit in Minuten, zum Beispiel "(-10/+10 Min.)". Woher sie kommen, steht unter dieser Liste.
 - **Teilnehmende**: übernommen aus dem Termin.
-- **Kursbaustein auswählen**: Pflichtfeld. Mit "Kursbausteine auswählen" legen Sie fest, auf welche Kursbausteine die Teilnehmenden während der Prüfung zugreifen.
+- **Kursbaustein auswählen**: Pflichtfeld. Mit "Kursbausteine auswählen" legen Sie fest, auf welche Kursbausteine die Teilnehmenden während der Prüfung zugreifen. Anders als bei einem direkt angelegten Prüfungsmodus ist die Einschränkung auf Kursbausteine hier immer eingeschaltet.
 - **Safe Exam Browser verwenden**: schaltet den Safe Exam Browser für diese Prüfung ein.
 - **Zulässige IP-Adressen**: erscheint, wenn die Vorgabewerte erlaubte IP-Adressen enthalten, und ist nicht änderbar.
+
+Vorlaufzeit, Nachlaufzeit und die zulässigen IP-Adressen übernimmt OpenOlat beim Markieren des Termins aus den Vorgabewerten. Wo diese stehen, hängt von der Einstellung "Standardkonfiguration überschreiben" ab. Sie steht in den Kurseinstellungen im Abschnitt "Konfiguration Termin- und Absenzenverwaltung im Kurs" unter `Kurs > Administration > Einstellungen > Tab "Durchführung"`:
+
+- **"Ja"**: Es gelten die Felder "Vorlaufzeit", "Nachlaufzeit" und "Erlaubte IP-Adressen" in demselben Abschnitt; "Erlaubte IP-Adressen" erscheint im Dialog als "Zulässige IP-Adressen". Mehr dazu unter [Termin kann als Prüfung markiert werden](Course_Settings_Execution.de.md#event_as_exam).
+- **"Nein"**: Es gelten die Vorgaben der System-Administration unter `Administration > Module > Termine / Absenzen`, siehe [Modul Termine und Absenzen](../../manual_admin/administration/Modules_Events_and_Absences.de.md#event_as_exam).
+
+Ändern Sie die Vorgabewerte später, behalten bereits erstellte Prüfungen ihre Werte.
 
 Nach dem Einschalten von "Safe Exam Browser verwenden" zeigt der Dialog keine Auswahl "SEB-Konfiguration". Die Art legt die System-Administration mit der Einstellung ["Safe Exam Browser - Art der Benutzung"](../../manual_admin/administration/Modules_Events_and_Absences.de.md#seb_type_of_use) für alle Prüfungen aus Terminen fest:
 
 - **Aus Vorlage (empfohlen)**: Im Feld "Konfiguration" wählen Sie eine der aktiven Vorlagen, die als Standard markierte ist vorausgewählt. "Bereitgestellte Konfiguration anzeigen" zeigt die Einstellungen der gewählten Vorlage. Ob Teilnehmende die Konfigurationsdatei herunterladen können, legt die System-Administration fest.
-- **Mit manuellen Keys**: Das Feld "Safe Exam Browser Keys" zeigt die Keys aus den Vorgabewerten des Kurses oder der System-Administration. Im Dialog sind sie nicht änderbar.
+- **Mit manuellen Keys**: Das Feld "Safe Exam Browser Keys" zeigt die Keys aus den Vorgabewerten: bei "Standardkonfiguration überschreiben" auf "Ja" aus dem Feld "Safe Exam Browser Key" der Kurseinstellungen, sonst aus der Vorgabe der System-Administration. Im Dialog sind sie nicht änderbar.
 
 ![Eingeschalteter Schalter Safe Exam Browser verwenden mit dem Feld Konfiguration und dem Link Bereitgestellte Konfiguration anzeigen](assets/assessment_mode_event_exam_seb_template_v1_de.png){ class="shadow lightbox" title="Dialog Prüfung zu einem Termin · 2026.10.02" }
 
@@ -275,15 +290,42 @@ Soll eine Betreuer:in die Prüfung starten, lassen Sie im Tab "Zugang" die Optio
 
 ---
 
-## Prüfung beenden
+## Prüfung beenden {: #end_exam}
 
-Ein laufender Prüfungsmodus endet automatisch oder manuell, je nach Einstellung bei "Art des Beginns/Endes".
+Am Ende der Prüfung sollen die Antworten aller Teilnehmenden gesichert sein, und wer Zusatzzeit hat, soll sie nutzen können. Wie OpenOlat das regelt, hängt davon ab, ob der Prüfungsmodus automatisch oder manuell endet, je nach Einstellung bei "Art des Beginns/Endes" im [Tab "Allgemein"](#tab_general).
 
-Bei "Manuell" beenden die Personen, die die Prüfung auch starten dürfen, sie mit dem Button "Prüfung beenden" im Bewertungswerkzeug, siehe [Wer eine Prüfung manuell starten und beenden kann](#start_stop_rights).
+Zusatzzeit haben zwei Gruppen von Personen: Personen mit einem Nachteilsausgleich, also zusätzlicher Zeit für einen Test, die ihnen etwa wegen einer Beeinträchtigung zusteht ([Bewertung von Kursbausteinen](Assessment_of_course_modules.de.md)), und Personen mit einer Verlängerung: Ihren laufenden Test haben Betreuende im Bewertungswerkzeug um einige Minuten verlängert ([Tests bewerten](Assessing_tests.de.md)).
+
+Endet die Prüfung automatisch, schliesst OpenOlat laufende Tests nicht ab. Hat jemand einen Test begonnen und nicht abgegeben, kann die Person ihn nach dem Ende im Kursbaustein mit "Test starten" fortsetzen: Es ist derselbe Versuch, die gegebenen Antworten bleiben erhalten, und eine Zeitbeschränkung des Tests läuft weiter. Im Bewertungswerkzeug führt die Detailansicht der Person den Versuch in der Liste "Testversuche" mit dem Status "Laufend", bis die Person ihn abgibt oder Sie ihn einziehen: im Bewertungswerkzeug des Kurses beim Kursbaustein "Test" mit "Tests einziehen". Personen mit Zusatzzeit bleiben über das Ende hinaus in der Prüfung, bis ihre Zusatzzeit abgelaufen ist. Auch ihre Tests zieht OpenOlat dann nicht ein. [:octicons-tag-16:{ title="ab Release 17.0 (OO-6259)" }](https://track.frentix.com/issue/OO-6259)
+
+Endet die Prüfung manuell, beenden sie die Personen, die die Prüfung auch starten dürfen ([Wer eine Prüfung manuell starten und beenden kann](#start_stop_rights)). Dafür gibt es drei Buttons:
+
+- **"Prüfung beenden" im Bewertungswerkzeug**: im Bereich "Prüfungsmodus" der Übersicht, `Kurs > Administration > Bewertungswerkzeug`
+- **"Prüfung beenden" im Banner**: im Banner der laufenden Prüfung oben im Kurs
+- **"Beenden" in der Prüfungsverwaltung**: in der Liste der Prüfungen, `Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungsmodus"`
+
+Alle drei öffnen denselben Dialog "Prüfung beenden", den der nächste Abschnitt beschreibt.
 
 ![Banner der laufenden Prüfung mit Button "Prüfung beenden" und Bereich Prüfungsmodus mit Status Laufend und demselben Button markiert](assets/assessment_management_exam_stop_v2_de.png){ class="shadow lightbox" title="Übersicht des Bewertungswerkzeugs · 2026.10.22" }
 
+Hat die Prüfung eine Nachlaufzeit, beginnt die Nachlaufzeit beim manuellen Beenden mit dem Klick auf "Beenden" im Dialog. OpenOlat setzt das Ende der Prüfung auf den Zeitpunkt des Klicks. Die Übersicht des Bewertungswerkzeugs zeigt dann den Status "Nachlaufzeit" und "Endet um" mit dem Ende der Nachlaufzeit. Die Teilnehmenden sehen im Fenster "Aktuelle Prüfung" den Zeitraum der Prüfung bis zum Klick und den Hinweis, dass sie warten müssen, bis die Nachlaufzeit abgelaufen ist. Ohne Nachlaufzeit ändert OpenOlat das geplante Ende nicht.
+
 Der Prüfungsmodus wird auch beendet, wenn der entsprechende Kurs beendet oder gelöscht wird.
+
+
+### Dialog "Prüfung beenden" {: #stop_dialog}
+
+Der Dialog zeigt vor dem Klick auf "Beenden", für wen die Prüfung endet und was mit laufenden Tests geschieht.
+
+![Dialog "Prüfung beenden" mit gerahmter, nicht gewählter Option für Teilnehmer:innen mit Nachteilsausgleich und vorausgewählter Option "Tests einziehen": wer mit Zusatzzeit weiterschreibt](assets/assessment_mode_stop_dialog_v1_de.png){ class="shadow lightbox" title="Dialog Prüfung beenden · 2026.12.02" }
+
+Der Text oben im Dialog nennt die Prüfung und eine Zahl, zum Beispiel "2 Teilnehmer:innen nehmen aktuell an der Prüfung teil." Die Zahl zählt alle Personen, für die die Prüfung gilt, auch wer gerade nicht in OpenOlat eingeloggt ist. Unter "Teilnehmer:innen" listet der Dialog die Personen ohne Zusatzzeit; für sie endet die Prüfung mit dem Klick auf "Beenden".
+
+Die Zeile "Tests einziehen" mit dem Häkchen "Tests für beendete Prüfungen automatisch einziehen" erscheint, wenn mindestens eine Person einen Test der Prüfung noch bearbeitet. Das Häkchen ist vorausgewählt. Bleibt sie gesetzt, zieht OpenOlat die laufenden Tests der Personen, deren Prüfung endet, rund 30 Sekunden nach dem Klick auf "Beenden" ein. Die bis dahin gegebenen Antworten gelten als abgegeben. Entfernen Sie das Häkchen, bleiben die Tests offen; einziehen lassen sie sich später im Bewertungswerkzeug beim Kursbaustein "Test".
+
+Haben Personen Zusatzzeit, zeigt der Dialog sie in eigenen Bereichen: "Teilnehmer:innen mit Verlängerung" und "Teilnehmer:innen mit Nachteilsausgleich". Jeder Bereich trägt eine Option wie "1 Prüfung ebenfalls beenden" oder "3 Prüfungen ebenfalls beenden", die nicht vorausgewählt ist. Die Zahl nennt die Personen im Bereich, darunter stehen ihre Namen. Der Text oben im Dialog weist darauf hin, dass die Prüfung für Personen mit Zusatzzeit nur bei expliziter Auswahl endet. [:octicons-tag-16:{ title="ab Release 19.1.23 / 20.1.8 (OO-7253)" }](https://track.frentix.com/issue/OO-7253)
+
+Lassen Sie die Option leer, schreiben diese Personen weiter, während die Prüfung für alle anderen endet. OpenOlat beendet ihre Prüfung nicht von selbst, auch nicht nach Ablauf ihrer Zusatzzeit. Sie bleiben im Fenster "Aktuelle Prüfung", bis Sie ihre Prüfung später mit demselben Button wie zuvor beenden. Er bleibt sichtbar, solange noch Personen mit Zusatzzeit in der Prüfung sind. Der Dialog zeigt dann nur noch die Personen mit Zusatzzeit, und die Zahl oben zählt nur noch sie. Wählen Sie die Option, endet die Prüfung auch für sie, und bei gesetzter Option "Tests einziehen" zieht OpenOlat auch ihre Tests ein.
 
 ## Weiterführende Informationen {: #further_information}
 
@@ -294,12 +336,15 @@ Der Prüfungsmodus wird auch beendet, wenn der entsprechende Kurs beendet oder g
 [Wie bereite ich eine Online-Prüfung vor? >](../../manual_how-to/exam_preparation/exam_preparation.de.md)<br>
 [Wie bereite ich eine Prüfung mit dem Safe Exam Browser (SEB) vor? >](../../manual_how-to/SEB/SEB.de.md)<br>
 [Toolbar: Termine >](../learningresources/Toolbar_Events.de.md)<br>
+[Kurseinstellungen - Tab Durchführung >](Course_Settings_Execution.de.md)<br>
 [Modul Termine und Absenzen >](../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
 [Bewertungswerkzeug - Übersicht >](Assessment_tool_overview/index.de.md)<br>
 [Tests auswerten und verwalten >](Course_Element_Test/Test_Results.de.md)<br>
 [Rollen und Rechte: Welche Rollen gibt es? >](../basic_concepts/Roles/index.de.md)<br>
 [Kursbaustein "Test" >](Course_Element_Test/index.de.md)<br>
-[Mitgliederverwaltung >](Members_management.de.md)
+[Mitgliederverwaltung >](Members_management.de.md)<br>
+[Bewertung von Kursbausteinen >](Assessment_of_course_modules.de.md)<br>
+[Tests bewerten >](Assessing_tests.de.md)
 
 **Weiterführend**<br>
 [Prüfungsverwaltung: Prüfungseinsicht >](Assessment_inspection.de.md)<br>
