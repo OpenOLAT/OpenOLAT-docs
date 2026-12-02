@@ -6,6 +6,10 @@ You open the assessment tool under `Course > Administration > Assessment tool`. 
 
 ![Start page of the assessment tool that shows at a glance how the course is doing, which exam is coming up and what still needs to be assessed or released](../assets/assessment_tool_overview_v1_en.png){ class="shadow lightbox" title="Overview of the assessment tool · 2026.11.27" }
 
+At the top right, after "Participants:", are switches for the persons the overview counts. At the start only the switch "Member" is switched on: the overview counts the members of the course. Course owners, learning resource managers and administrators add with "Non-member" the persons who have assessment data in the course but are not or no longer members, for example former participants. If the course has entries from the [participant view](../General_Information/index.md#role_change), the switch "From participant view" also appears. Coaches only count the entries they created themselves in the participant view.
+
+If the course has no assessable course element, the hint "No assessments can be carried out since there are no assessable course elements in this course." appears below the title. Then add an assessable course element in the course editor, for example a course element "Test" or "Assessment".
+
 The following sections first describe the areas of the overview, then the further entries in the menu on the left and the buttons at the top right.
 
 ## Profile
@@ -16,43 +20,87 @@ Available since | Release 7.1 or earlier
 
 ## "Overview" of the assessment tool
 
-### "Open reviews" (Overview)
+The overview shows the figures of the course on the left, what needs to be done on the right, and the notifications at the bottom. On the left are the areas "Participants" and "Assessment inspections", on the right from top to bottom "Assessment mode", "Assigned reviews", "Open reviews", "Reviews to release" and "Ratings to apply". Which areas appear depends on the course and on your role. The following sections describe the areas in this order and state for each when it appears.
 
-Here you see at a glance for whom reviews are open and how many course elements still need to be reviewed for the respective person. If only one course element is open, it is listed directly. A click on the course element opens the review.
-
-![2 open reviews, per course element with the name of the person](../assets/open_reviews.jpg){ class="shadow lightbox" title="Area Open reviews" }
-
-The overview only shows the open reviews; completed reviews do not appear here.
-
-### "Reviews to release" (Overview)
-
-If there are reviews in the course that are not yet visible to the participants, they appear here.
-
-![One review in a test that the participant does not see yet](../assets/review_to_release.jpg){ class="shadow lightbox" title="Area Reviews to release" }
+In the four areas with reviews, a click takes you further: a course element opens the list of its participants, a name opens the assessment of this person. If the number of participants appears instead of a name, you select the person from a list. The link with the number above the table opens the matching list under [Orders](#orders). You also reach the same lists directly via the menu entry "Orders" on the left.
 
 ### "Participants" (Overview)
 
-This area shows how many participants, groups and curriculum elements the course has.
+This area shows how many participants, groups and curriculum elements the course has. It exists in every course.
 
-If "passed" is configured for the entire course, the area shows how many course members have passed and not passed the course. If points are activated in the course, you also see the distribution of points.
+If [passing](../Course_Settings_Assessment/index.md#evaluation_passed_failed) is configured for the entire course, the area shows how many persons have "Passed" and "Not passed" the course and for how many it is "Undefined". If no passing is configured, the area shows in a learning path course instead for how many persons the assessment is completed ("assessed") and for how many it is not ("not done yet"). In a conventional course without passing, this information is omitted. If points are activated in the course, you also see the distribution of points.
+
+The table below counts the "members" and, depending on the switch at the top, also the "non-members" and the persons "from participant view". The column "Visited" shows how many of them have already opened the course. If the course has groups or curriculum elements, a table follows for each with the status of each group and each element. A click on a number or a name opens the list of the persons concerned.
 
 ![Area Participants of the overview: how many participants and groups the course has, how many have passed, how the scores are distributed and how each group is doing](../assets/assessment_tool_overview_participants_v1_en.png){ class="shadow lightbox" title="Area Participants in the overview of the assessment tool · 2026.11.30" }
 
+### "Assessment inspections" (Overview) {: #overview_inspections}
+
+In this area you see who currently has an [assessment inspection](../Assessment_inspection.md), who can start it now and who has a scheduled inspection. This way you keep track of the inspections of the course without opening the menu entry "Assessment inspection".
+
+At the top are three links with the number per group, in the order scheduled, ready and in-progress inspections. A click opens the menu entry "Assessment inspection" with the inspections of this group. Below them follows one table per group with course element, participant, start and the planned duration of the inspection, in reverse order:
+
+* **In progress:** The person has started their inspection. The column with the duration is called "View" here. With the icon "Cancel" at the end of the row you cancel the inspection.
+* **Ready:** The inspection period has begun, the person can start the inspection now. The column with the duration is called "Duration of inspection".
+* **Scheduled:** The inspection period begins later.
+
+If the inspection period is over without the person having started the inspection, they no longer appear in the area.
+
+The area exists if system administrators have switched on the assessment inspection in the system administration under `Administration > e-Assessment > Assessment management` and the course has at least one configuration for the assessment inspection: `Course > Administration > Assessment management > Segment "Configuration assessment inspection"`. If no inspection is pending, the area shows the hint "There are no assessment inspections at this time".
+
+![Area Assessment inspections: who is currently in an inspection (In progress), who can start one now (Ready) and who has a scheduled inspection (Scheduled)](../assets/assessment_tool_overview_inspections_v1_en.png){ class="shadow lightbox" title="Area Assessment inspections in the overview of the assessment tool · 2026.12.02" }
+
 ### "Assessment mode" (Overview)
 
-If an exam in [assessment mode](../Assessment_mode.md) is planned for the course or an exam is currently running, the assessment tool shows it in this area. The area exists as long as the course has an exam that has not yet ended, and if system administrators have enabled the assessment mode in the system administration: `Administration > e-Assessment > Assessment management > Segment "Assessment management configuration"`, switch "Enable assessment mode".
+If an exam in [assessment mode](../Assessment_mode.md) is planned for the course or an exam is currently running, the assessment tool shows it in this area. The area exists if the course has such an exam and system administrators have enabled the assessment mode in the system administration: `Administration > e-Assessment > Assessment management > Segment "Assessment management configuration"`, switch "Enable assessment mode". A finished exam remains in the area with the status "End" until the day on which its planned end including follow-up time falls is over, even if you close the assessment tool and open it again. "Inactive since" next to the status shows this planned end, not the time at which the exam was actually finished.
 
-![Running exam with the button "Prüfung beenden" in the banner and in the area, below two scheduled exams with start and end](../assets/Pruefng1_Bewertungswerkzeug1.jpg){ class="shadow lightbox" title="Area Assessment mode" }
+![Running exam that you end with the button "Finish exam" in the banner or in the area Assessment mode; the area shows how many participants are currently taking the exam](../assets/assessment_tool_overview_exam_running_v1_en.png){ class="shadow lightbox" title="Area Assessment mode with a running exam · 2026.12.02" }
 
 From the day of the exam or from the prep time, a line next to the exam shows how many of the persons the exam applies to are already in OpenOlat, for example "1 of at most 2 participants are waiting for assessment start." What the two numbers count and when the line appears is described in the section [How many participants are already there](../Assessment_mode.md#participant_count).
 
 If the exam has a manual start, the area shows the button "Start exam" from the day of the exam and, after the start, the button "Finish exam". Coaches only see these buttons with an additional right. Who sees the buttons is described in the section [Who can start and finish an exam manually](../Assessment_mode.md#start_stop_rights).
 
-![Scheduled exam with manual start, one of two persons is waiting, below the button "Start exam"](../assets/start_exam.jpg){ class="shadow lightbox" title="Area Assessment mode before the start" }
+![Scheduled exam with manual start: the area shows how many participants are waiting for the start, and below it the button "Start exam"](../assets/assessment_tool_overview_exam_start_v1_en.png){ class="shadow lightbox" title="Area Assessment mode before the start · 2026.12.02" }
+
+### "Assigned reviews" (Overview) [:octicons-tag-16:{ title="from Release 17.2.1 (OO-6698)" }](https://track.frentix.com/issue/OO-6698) {: #overview_assigned_reviews}
+
+If participants are assigned to you personally in a task, you see here where an assessment by you is pending for these persons. The area only counts assessments in the status "To review", that is assessments still waiting for you, for example after a submission, and only from tasks in which the person is assigned to you. The area "Open reviews" below, in contrast, shows all open reviews you see in the assessment tool, including those of persons assigned to other coaches. The link with the number opens the segment "Open reviews" under "Orders" with the filter "Assigned to me".
+
+The area exists as soon as at least one task in the course has switched on the assignment of coaches to participants. Only the course element "Task" offers the assignment: `Course > Administration > Course editor > "Title of the task" > Tab "Workflow"`, section "Coaching", option "Activate assignment". The page [Set up a task](../Course_Element_Task/Task_Setup.md#workflow_coaching) describes how to set up the option and assign the persons. In the task itself, "Assigned to me" shows the same persons, see [Supervise a task](../Course_Element_Task/Task_Coaching.md#coach_overview). If the assignment is switched on, the area also appears when nothing is assigned to you. It then shows a hint that there are no assigned reviews.
+
+![Right column of the overview: Assigned reviews shows what is assigned to you personally; Ratings to apply below shows where a grade still has to be applied](../assets/assessment_tool_overview_reviews_v1_en.png){ class="shadow lightbox" title="Assigned reviews and ratings to apply in the overview · 2026.12.02" }
+
+### "Open reviews" (Overview)
+
+Here you see at a glance in which course elements reviews are open and for whom. A review is open in the status "To review", for example after a task has been submitted. For each course element, the name of the person appears or, for several persons, their number. A click on the name opens the review.
+
+![2 open reviews, per course element with the name of the person](../assets/open_reviews.jpg){ class="shadow lightbox" title="Area Open reviews" }
+
+The overview only shows the open reviews; completed reviews do not appear here. The area exists in every course. If there is nothing to review, it shows "There are no open reviews at this time." The link with the number opens the segment "Open reviews" under "Orders".
+
+### "Reviews to release" (Overview)
+
+If there are reviews in the course that are not yet visible to the participants, they appear here. These are completed assessments that have not been released yet: only after the release does the person see their assessment. The link with the number opens the segment "Reviews to release" under "Orders", where you release the reviews.
+
+![One review in a test that the participant does not see yet](../assets/review_to_release.jpg){ class="shadow lightbox" title="Area Reviews to release" }
+
+Course owners, learning resource managers and administrators always see the area. Everyone else sees it as long as coaches may release assessments: `Course > Administration > Settings > Tab "Assessment"`, section [User rights](../Course_Settings_Assessment/index.md#section_assessment_rights), under "Coaches can" the option "release assessment". The option is switched on by default. The section "User rights" only exists in learning path courses; in conventional courses the option stays switched on. If the option is switched off, the hint "Reviews can be released only by the owner." appears in this place.
+
+### "Ratings to apply" (Overview) {: #overview_ratings_to_apply}
+
+Here you see who is still missing a grade: the person already has points in a course element with a [rating scale](../Assessment_translate_points_in_grades.md), but the grade is applied by hand and has not been awarded yet. Applying means here: you assign the person the grade that OpenOlat has calculated from their points. The link with the number opens the segment "Open levels/gradings" under "Orders", where you award the grade with "Apply". The image under [Assigned reviews](#overview_assigned_reviews) shows the area at the bottom of the right column.
+
+The area exists if three conditions are met:
+
+* **Module switched on:** System administrators have switched on the module [Levels/Grading](../../../manual_admin/administration/Assessment_translate_points_in_grades_admin.md), in the system administration under `Administration > e-Assessment > Levels/Grading`.
+* **Grade by hand:** The course has at least one course element with points and a rating scale for which OpenOlat does not award the grade itself. You define this in the course editor in the tab "Assessment" of the course element (for tests in the tab "Test configuration"): field "Assignment", value "Manually by coach". The page [Levels/Grading](../Assessment_translate_points_in_grades.md) describes how to set up the rating scale.
+* **Right to apply:** Course owners, learning resource managers and administrators always have it. Everyone else sees the area as long as coaches may assign grades: `Course > Administration > Settings > Tab "Assessment"`, section [User rights](../Course_Settings_Assessment/index.md#section_assessment_rights), under "Coaches can" the option "assign Levels/Grading". The option is switched on by default, and in conventional courses it stays on.
+
+Once every grade has been awarded, the area shows a hint that there are no ratings to apply.
 
 ### "Notifications"
 
-Here coaches subscribe to e-mail notifications with the "Subscribe" switch: "New test results" reports new results in assessable course elements, "New certificates" newly issued certificates, provided certificates are activated in the course.
+Here you subscribe to e-mail notifications. The bell next to a row opens the subscriptions, where you switch on the notification with the switch "Subscribe". "New test results" reports new results from all assessable course elements, for example also from tasks. The row exists if the course has assessable course elements, for course owners, coaches, learning resource managers, administrators and members with the right "Assessment tool". "New certificates" is visible to everyone who opens the assessment tool, in every course. The row reports newly issued certificates as soon as the course issues certificates.
 
 ![Area Notifications in the overview of the assessment tool: the bell next to "New test results" opens the subscriptions, where you switch on e-mail notifications with "Subscribe"](../assets/assessment_tool_notifications_v1_en.png){ class="shadow lightbox" title="Notifications in the assessment tool · 2026.11.27" }
 

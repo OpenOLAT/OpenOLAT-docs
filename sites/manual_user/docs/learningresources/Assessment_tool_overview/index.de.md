@@ -6,6 +6,10 @@ Sie öffnen das Bewertungswerkzeug unter `Kurs > Administration > Bewertungswerk
 
 ![Startseite des Bewertungswerkzeugs, die auf einen Blick zeigt, wie der Kurs steht, welche Prüfung ansteht und was noch zu bewerten oder freizugeben ist](../assets/assessment_tool_overview_v1_de.png){ class="shadow lightbox" title="Übersicht des Bewertungswerkzeugs · 2026.11.27" }
 
+Oben rechts stehen hinter "Teilnehmer:innen:" Schalter für die Personen, die die Übersicht zählt. Zu Beginn ist nur der Schalter "Mitglied" eingeschaltet: Die Übersicht zählt die Mitglieder des Kurses. Kursbesitzer:innen, Lernressourcenverwalter:innen und Administrator:innen schalten mit "Nichtmitglied" die Personen dazu, die im Kurs Bewertungsdaten haben, aber nicht oder nicht mehr Mitglied sind, etwa ehemalige Teilnehmende. Gibt es im Kurs Einträge aus der [Teilnehmer:innenansicht](../General_Information/index.de.md#role_change), erscheint zusätzlich der Schalter "Aus Teilnehmer:innenansicht". Betreuer:innen zählen damit nur die Einträge, die sie selbst in der Teilnehmer:innenansicht erzeugt haben.
+
+Hat der Kurs keinen bewertbaren Kursbaustein, steht unter dem Titel der Hinweis "Es können keine Bewertungen vorgenommen werden, da in diesem Kurs keine bewertbaren Kursbausteine verwendet werden." Fügen Sie dann im Kurseditor einen bewertbaren Kursbaustein hinzu, zum Beispiel einen Kursbaustein "Test" oder "Bewertung".
+
 Die folgenden Abschnitte beschreiben zuerst die Bereiche der Übersicht, danach die weiteren Einträge im Menü links und die Buttons oben rechts.
 
 ## Steckbrief
@@ -16,45 +20,89 @@ Verfügbar seit | Release 7.1 oder früher
 
 ## "Übersicht" des Bewertungswerkzeugs
 
-### "Offene Bewertungen" (Übersicht)
+Die Übersicht zeigt links die Zahlen zum Kurs, rechts, was zu tun ist, und unten die Benachrichtigungen. Links stehen die Bereiche "Teilnehmer:innen" und "Prüfungseinsichten", rechts von oben nach unten "Prüfungsmodus", "Zugewiesene Bewertungen", "Offene Bewertungen", "Freizugebende Bewertungen" und "Zu übernehmende Bewertungen". Welche Bereiche erscheinen, hängt vom Kurs und von Ihrer Rolle ab. Die folgenden Abschnitte beschreiben die Bereiche in dieser Reihenfolge und nennen bei jedem, wann er erscheint.
 
-Hier sehen Sie auf einen Blick, für wen Bewertungen offen sind und wie viele Kursbausteine bei der jeweiligen Person noch zu bewerten sind. Ist nur ein Kursbaustein offen, steht er direkt in der Liste. Ein Klick auf den Kursbaustein öffnet die Bewertung.
-
-![28 offene Bewertungen, je Kursbaustein mit dem Namen der Person oder der Anzahl Teilnehmer:innen](../assets/offene_Bewertungen.jpg){ class="shadow lightbox" title="Bereich Offene Bewertungen" }
-
-Die Übersicht zeigt nur die offenen Bewertungen, erledigte Bewertungen erscheinen hier nicht.
-
-### "Freizugebende Bewertungen" (Übersicht)
-
-Gibt es im Kurs Bewertungen, die für die Teilnehmenden noch nicht sichtbar sind, erscheinen sie hier.
-
-![Zwei Bewertungen in einem Test und einer Portfolioaufgabe, welche die Teilnehmerin noch nicht sieht](../assets/freizugebende_Bewertungen.png){ class="shadow lightbox" title="Bereich Freizugebende Bewertungen" }
+In den vier Bereichen mit Bewertungen führt ein Klick weiter: Ein Kursbaustein öffnet die Liste seiner Teilnehmenden, ein Name die Bewertung dieser Person. Steht statt eines Namens die Anzahl Teilnehmer:innen, wählen Sie die Person aus einer Liste. Der Link mit der Anzahl über der Tabelle öffnet die passende Liste unter [Aufträge](#orders). Dieselben Listen erreichen Sie auch direkt über den Menüeintrag "Aufträge" links.
 
 ### "Teilnehmer:innen" (Übersicht)
 
-Dieser Bereich zeigt, wie viele Teilnehmende, Gruppen und Curriculumelemente der Kurs hat.
+Dieser Bereich zeigt, wie viele Teilnehmende, Gruppen und Curriculumelemente der Kurs hat. Ihn gibt es in jedem Kurs.
 
-Ist für den ganzen Kurs ein "Bestehen" konfiguriert, zeigt der Bereich, wie viele Kursmitglieder den Kurs bestanden und nicht bestanden haben. Sind im Kurs Punkte aktiviert, sehen Sie auch die Verteilung der Punkte.
+Ist für den ganzen Kurs ein [Bestehen](../Course_Settings_Assessment/index.de.md#evaluation_passed_failed) konfiguriert, zeigt der Bereich, wie viele Personen den Kurs "Bestanden" und "Nicht bestanden" haben und bei wie vielen "Keine Angabe" vorliegt. Ist kein Bestehen konfiguriert, zeigt der Bereich in einem Lernpfadkurs stattdessen, bei wie vielen Personen die Bewertung abgeschlossen ist ("Bewertet") und bei wie vielen nicht ("Ausstehend"). In einem herkömmlichen Kurs ohne Bestehen entfällt diese Angabe. Sind im Kurs Punkte aktiviert, sehen Sie auch die Verteilung der Punkte.
 
-![Anteil bestanden und Punkteverteilung der Teilnehmer:innen, darunter Mitglieder, Durchschnittspunkte und Bestanden je Gruppe und Curriculumelement](../assets/Uebersicht_Bewertungswerkzeug.jpg){ class="shadow lightbox" title="Bereich Teilnehmer:innen" }
+Die Tabelle darunter zählt die "Mitglieder", und je nach Schalter oben auch die "Nichtmitglieder" und die Personen "aus Teilnehmer:innenansicht". Die Spalte "Besucht" zeigt, wie viele davon den Kurs schon geöffnet haben. Hat der Kurs Gruppen oder Curriculumelemente, folgt je eine Tabelle mit dem Stand jeder Gruppe und jedes Elements. Ein Klick auf eine Zahl oder einen Namen öffnet die Liste der betreffenden Personen.
+
+![Bereich Teilnehmer:innen der Übersicht: wie viele Teilnehmende und Gruppen der Kurs hat, wie viele bestanden haben, wie sich die Punkte verteilen und wie jede Gruppe steht](../assets/assessment_tool_overview_participants_v1_de.png){ class="shadow lightbox" title="Bereich Teilnehmer:innen in der Übersicht des Bewertungswerkzeugs · 2026.12.02" }
+
+### "Prüfungseinsichten" (Übersicht) {: #overview_inspections}
+
+In diesem Bereich sehen Sie, wer gerade eine [Prüfungseinsicht](../Assessment_inspection.de.md) hat, wer sie jetzt beginnen kann und wer eine geplante Einsicht hat. So behalten Sie die Einsichten des Kurses im Blick, ohne den Menüeintrag "Prüfungseinsicht" zu öffnen.
+
+Oben stehen drei Links mit der Anzahl je Gruppe, in der Reihenfolge geplante, bereite und laufende Einsichten. Ein Klick öffnet den Menüeintrag "Prüfungseinsicht" mit den Einsichten dieser Gruppe. Darunter folgt je Gruppe eine Tabelle mit Baustein, Teilnehmer:in, Beginn und der vorgesehenen Dauer der Einsicht, in umgekehrter Reihenfolge:
+
+* **Laufend:** Die Person hat ihre Einsicht begonnen. Die Spalte mit der Dauer heisst hier "Einsicht". Mit dem Symbol "Abbrechen" am Ende der Zeile brechen Sie die Einsicht ab.
+* **Bereit:** Der Einsichtszeitraum hat begonnen, die Person kann die Einsicht jetzt starten. Die Spalte mit der Dauer heisst "Einsichtsdauer".
+* **Geplant:** Der Einsichtszeitraum beginnt später.
+
+Ist der Einsichtszeitraum vorbei, ohne dass die Person die Einsicht begonnen hat, steht sie nicht mehr im Bereich.
+
+Den Bereich gibt es, wenn Systemadministrator:innen die Prüfungseinsicht in der System-Administration unter `Administration > e-Assessment > Prüfungsverwaltung` eingeschaltet haben und der Kurs mindestens eine Konfiguration für die Prüfungseinsicht hat: `Kurs > Administration > Prüfungsverwaltung > Segment "Konfiguration Prüfungseinsicht"`. Steht keine Einsicht an, zeigt der Bereich den Hinweis "Es sind keine Prüfungseinsichten vorhanden".
+
+![Bereich Prüfungseinsichten: wer gerade eine Einsicht hat (Laufend), wer sie jetzt starten kann (Bereit) und wer eine geplante Einsicht hat (Geplant)](../assets/assessment_tool_overview_inspections_v1_de.png){ class="shadow lightbox" title="Bereich Prüfungseinsichten in der Übersicht des Bewertungswerkzeugs · 2026.12.02" }
 
 ### "Prüfungsmodus" (Übersicht)
 
-Ist für den Kurs eine Prüfung im [Prüfungsmodus](../Assessment_mode.de.md) geplant oder läuft gerade eine Prüfung, zeigt das Bewertungswerkzeug sie in diesem Bereich an. Den Bereich gibt es, solange der Kurs eine Prüfung hat, die noch nicht beendet ist, und wenn Systemadministrator:innen den Prüfungsmodus in der System-Administration eingeschaltet haben: `Administration > e-Assessment > Prüfungsverwaltung > Segment "Prüfungsverwaltung Konfiguration"`, Schalter "Prüfungsmodus einschalten".
+Ist für den Kurs eine Prüfung im [Prüfungsmodus](../Assessment_mode.de.md) geplant oder läuft gerade eine Prüfung, zeigt das Bewertungswerkzeug sie in diesem Bereich an. Den Bereich gibt es, wenn der Kurs eine solche Prüfung hat und Systemadministrator:innen den Prüfungsmodus in der System-Administration eingeschaltet haben: `Administration > e-Assessment > Prüfungsverwaltung > Segment "Prüfungsverwaltung Konfiguration"`, Schalter "Prüfungsmodus einschalten". Eine beendete Prüfung bleibt mit dem Status "Beendet" im Bereich stehen, bis der Tag vorbei ist, auf den ihr geplantes Ende samt Nachlaufzeit fällt, auch wenn Sie das Bewertungswerkzeug schliessen und wieder öffnen. "Inaktiv seit" neben dem Status nennt dieses geplante Ende, nicht den Zeitpunkt, zu dem die Prüfung tatsächlich beendet wurde.
 
-![Laufende Prüfung mit dem Button "Prüfung beenden" im Banner und im Bereich, darunter zwei geplante Prüfungen mit Beginn und Ende](../assets/Pruefng1_Bewertungswerkzeug1.jpg){ class="shadow lightbox" title="Bereich Prüfungsmodus" }
+![Laufende Prüfung, die Sie mit dem Button "Prüfung beenden" im Banner oder im Bereich Prüfungsmodus beenden; der Bereich zeigt, wie viele Teilnehmende gerade an der Prüfung teilnehmen](../assets/assessment_tool_overview_exam_running_v1_de.png){ class="shadow lightbox" title="Bereich Prüfungsmodus mit laufender Prüfung · 2026.12.02" }
 
 Ab dem Prüfungstag oder ab der Vorlaufzeit zeigt bei der Prüfung eine Zeile, wie viele der Personen, für die die Prüfung gilt, schon in OpenOlat sind, zum Beispiel "1 von maximal 2 Teilnehmer:innen warten auf Prüfungsstart." Was die beiden Zahlen zählen und wann die Zeile erscheint, beschreibt der Abschnitt [Wie viele Teilnehmende schon da sind](../Assessment_mode.de.md#participant_count).
 
 Hat die Prüfung einen manuellen Start, zeigt der Bereich ab dem Prüfungstag den Button "Prüfung starten" und nach dem Start den Button "Prüfung beenden". Betreuer:innen sehen diese Buttons nur mit einem zusätzlichen Recht. Wer die Buttons sieht, beschreibt der Abschnitt [Wer eine Prüfung manuell starten und beenden kann](../Assessment_mode.de.md#start_stop_rights).
 
-![Geplante Prüfung mit manuellem Start, eine von zwei Personen wartet, darunter der Button "Prüfung starten"](../assets/Pruefung_starten.jpg){ class="shadow lightbox" title="Bereich Prüfungsmodus vor dem Start" }
+![Geplante Prüfung mit manuellem Start: Der Bereich zeigt, wie viele Teilnehmende auf den Start warten, und darunter den Button "Prüfung starten"](../assets/assessment_tool_overview_exam_start_v1_de.png){ class="shadow lightbox" title="Bereich Prüfungsmodus vor dem Start · 2026.12.02" }
+
+### "Zugewiesene Bewertungen" (Übersicht) [:octicons-tag-16:{ title="ab Release 17.2.1 (OO-6698)" }](https://track.frentix.com/issue/OO-6698) {: #overview_assigned_reviews}
+
+Sind Ihnen in einer Aufgabe Teilnehmende persönlich zugewiesen, sehen Sie hier, wo bei diesen Personen eine Bewertung von Ihnen ansteht. Der Bereich zählt nur Bewertungen im Status "Korrigieren", also Bewertungen, die noch auf Sie warten, etwa nach einer Abgabe, und nur aus Aufgaben, in denen Ihnen die Person zugewiesen ist. Der Bereich "Offene Bewertungen" darunter zeigt dagegen alle offenen Bewertungen, die Sie im Bewertungswerkzeug sehen, auch die von Personen, die anderen Betreuenden zugewiesen sind. Der Link mit der Anzahl öffnet unter "Aufträge" das Segment "Offene Bewertungen" mit dem Filter "Mir zugewiesen".
+
+Den Bereich gibt es, sobald im Kurs mindestens eine Aufgabe die Zuweisung von Betreuenden zu Teilnehmenden eingeschaltet hat. Die Zuweisung bietet nur der Kursbaustein "Aufgabe" an: `Kurs > Administration > Kurseditor > "Titel der Aufgabe" > Tab "Workflow"`, Abschnitt "Betreuung", Option "Zuweisung aktivieren". Wie Sie die Option einrichten und die Personen zuordnen, beschreibt die Seite [Aufgabe einrichten](../Course_Element_Task/Task_Setup.de.md#workflow_coaching). In der Aufgabe selbst zeigt "Mir zugewiesen" dieselben Personen, siehe [Aufgabe betreuen](../Course_Element_Task/Task_Coaching.de.md#coach_overview). Ist die Zuweisung eingeschaltet, erscheint der Bereich auch dann, wenn Ihnen nichts zugewiesen ist. Er zeigt dann einen Hinweis, dass keine zugewiesenen Bewertungen vorliegen.
+
+![Rechte Spalte der Übersicht: Zugewiesene Bewertungen zeigt, was Ihnen persönlich zugewiesen ist; Zu übernehmende Bewertungen darunter zeigt, wo noch eine Note zu vergeben ist](../assets/assessment_tool_overview_reviews_v1_de.png){ class="shadow lightbox" title="Zugewiesene und zu übernehmende Bewertungen in der Übersicht · 2026.12.02" }
+
+### "Offene Bewertungen" (Übersicht)
+
+Hier sehen Sie auf einen Blick, in welchen Kursbausteinen Bewertungen offen sind und für wen. Offen ist eine Bewertung im Status "Korrigieren", zum Beispiel nach der Abgabe einer Aufgabe. Je Kursbaustein steht der Name der Person oder, bei mehreren Personen, ihre Anzahl. Ein Klick auf den Namen öffnet die Bewertung.
+
+![28 offene Bewertungen, je Kursbaustein mit dem Namen der Person oder der Anzahl Teilnehmer:innen](../assets/offene_Bewertungen.jpg){ class="shadow lightbox" title="Bereich Offene Bewertungen" }
+
+Die Übersicht zeigt nur die offenen Bewertungen, erledigte Bewertungen erscheinen hier nicht. Den Bereich gibt es in jedem Kurs. Gibt es nichts zu bewerten, steht dort "Es sind keine offenen Bewertungen vorhanden." Der Link mit der Anzahl öffnet unter "Aufträge" das Segment "Offene Bewertungen".
+
+### "Freizugebende Bewertungen" (Übersicht)
+
+Gibt es im Kurs Bewertungen, die für die Teilnehmenden noch nicht sichtbar sind, erscheinen sie hier. Das sind abgeschlossene Bewertungen, die noch nicht freigegeben sind: Erst mit der Freigabe sieht die Person ihre Bewertung. Der Link mit der Anzahl öffnet unter "Aufträge" das Segment "Freizugebende Bewertungen", wo Sie die Bewertungen freigeben.
+
+![Zwei Bewertungen in einem Test und einer Portfolioaufgabe, welche die Teilnehmerin noch nicht sieht](../assets/freizugebende_Bewertungen.png){ class="shadow lightbox" title="Bereich Freizugebende Bewertungen" }
+
+Kursbesitzer:innen, Lernressourcenverwalter:innen und Administrator:innen sehen den Bereich immer. Alle anderen sehen ihn, solange Betreuende Bewertungen freigeben dürfen: `Kurs > Administration > Einstellungen > Tab "Bewertung"`, Abschnitt [Berechtigungen](../Course_Settings_Assessment/index.de.md#section_assessment_rights), unter "Betreuende können" die Option "Bewertung freigeben". Die Option ist standardmässig eingeschaltet. Den Abschnitt "Berechtigungen" gibt es nur in Lernpfadkursen, in herkömmlichen Kursen bleibt die Option eingeschaltet. Ist die Option ausgeschaltet, steht an dieser Stelle der Hinweis "Bewertungen können nur von Besitzer:innen freigegeben werden."
+
+### "Zu übernehmende Bewertungen" (Übersicht) {: #overview_ratings_to_apply}
+
+Hier sehen Sie, bei wem noch eine Note fehlt: Die Person hat in einem Kursbaustein mit [Bewertungsskala](../Assessment_translate_points_in_grades.de.md) schon Punkte, die Note wird aber von Hand zugewiesen und ist noch nicht vergeben. Übernehmen heisst hier: Sie weisen der Person die Note zu, die OpenOlat aus ihren Punkten berechnet hat. Der Link mit der Anzahl öffnet unter "Aufträge" das Segment "Offene Einstufungen/Noten", wo Sie die Note mit "Zuweisen" vergeben. Das Bild unter [Zugewiesene Bewertungen](#overview_assigned_reviews) zeigt den Bereich unten in der rechten Spalte.
+
+Den Bereich gibt es, wenn drei Bedingungen erfüllt sind:
+
+* **Modul eingeschaltet:** Systemadministrator:innen haben das Modul [Einstufung/Noten](../../../manual_admin/administration/Assessment_translate_points_in_grades_admin.de.md) eingeschaltet, in der System-Administration unter `Administration > e-Assessment > Einstufung/Noten`.
+* **Note von Hand:** Der Kurs hat mindestens einen Kursbaustein mit Punkten und Bewertungsskala, bei dem OpenOlat die Note nicht selbst vergibt. Das legen Sie im Kurseditor im Tab "Bewertung" des Kursbausteins fest (bei Tests im Tab "Test-Konfiguration"): Feld "Zuweisung", Wert "Manuell durch Betreuer:in". Wie Sie die Bewertungsskala einrichten, beschreibt die Seite [Einstufung/Noten](../Assessment_translate_points_in_grades.de.md).
+* **Recht zum Zuweisen:** Kursbesitzer:innen, Lernressourcenverwalter:innen und Administrator:innen haben es immer. Alle anderen sehen den Bereich, solange Betreuende Noten zuweisen dürfen: `Kurs > Administration > Einstellungen > Tab "Bewertung"`, Abschnitt [Berechtigungen](../Course_Settings_Assessment/index.de.md#section_assessment_rights), unter "Betreuende können" die Option "Einstufung/Noten zuweisen". Die Option ist standardmässig eingeschaltet, in herkömmlichen Kursen bleibt sie es.
+
+Ist jede Note vergeben, zeigt der Bereich einen Hinweis, dass keine Bewertungen zu übernehmen sind.
 
 ### "Benachrichtigungen"
 
-Hier abonnieren Betreuende mit dem Schalter "Abonnieren" Benachrichtigungen per E-Mail: "Neue Testresultate" meldet neue Resultate in bewertbaren Kursbausteinen, "Neue Zertifikate" neu ausgestellte Zertifikate, sofern im Kurs Zertifikate aktiviert sind.
+Hier abonnieren Sie Benachrichtigungen per E-Mail. Die Glocke neben einer Zeile öffnet die Abonnements, dort schalten Sie mit dem Schalter "Abonnieren" die Benachrichtigung ein. "Neue Testresultate" meldet neue Resultate aus allen bewertbaren Kursbausteinen, etwa auch aus Aufgaben. Die Zeile gibt es, wenn der Kurs bewertbare Kursbausteine hat, für Kursbesitzer:innen, Betreuer:innen, Lernressourcenverwalter:innen, Administrator:innen und Mitglieder mit dem Recht "Bewertungs-Werkzeug". "Neue Zertifikate" sehen alle, die das Bewertungswerkzeug öffnen, in jedem Kurs. Die Zeile meldet neu ausgestellte Zertifikate, sobald der Kurs Zertifikate ausstellt.
 
-![Die Glocke bei "Neue Testresultate" öffnet das Abonnement mit dem Schalter "Abonnieren"](../assets/Benachrichtigungen_Bewertungswerkzeug20.jpg){ class="shadow lightbox" title="Benachrichtigungen im Bewertungswerkzeug" }
+![Bereich Benachrichtigungen in der Übersicht des Bewertungswerkzeugs: Die Glocke bei "Neue Testresultate" öffnet die Abonnements, wo Sie mit "Abonnieren" die Benachrichtigung per E-Mail einschalten](../assets/assessment_tool_notifications_v1_de.png){ class="shadow lightbox" title="Benachrichtigungen im Bewertungswerkzeug · 2026.12.02" }
 
 ## Aufträge {: #orders}
 
