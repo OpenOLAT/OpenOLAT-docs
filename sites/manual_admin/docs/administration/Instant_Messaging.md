@@ -92,7 +92,7 @@ here: [Chat](../../manual_user/basic_concepts/Chat.md)
 [Group Administration >](../../manual_user/groups/Group_Administration/index.md)<br>
 [Personal Configuration: Settings >](../../manual_user/personal_menu/Settings.md)<br>
 [Chat >](../../manual_user/basic_concepts/Chat.md)<br>
-[Using Group Tools >](../../manual_user/groups/Using_Group_Tools.md)<br>
+[Group tools >](../../manual_user/groups/Using_Group_Tools.md)<br>
 [Toolbar >](../../manual_user/learningresources/Course_Settings_Toolbar.md)
 
 [To the top of the page ^](#instant_messaging)

@@ -133,7 +133,7 @@ your computer containing the following sub-directories:
 
 **Mentioned on this page**<br>
 [User tools: File Hub >](../../manual_user/personal_menu/File_Hub.md)<br>
-[Using Group Tools >](../../manual_user/groups/Using_Group_Tools.md)<br>
+[Group tools >](../../manual_user/groups/Using_Group_Tools.md)<br>
 [Storage folder >](../../manual_user/learningresources/Storage_folder.md)<br>
 [Course Element "Folder" >](../../manual_user/learningresources/Course_Element_Folder.md)<br>
 [Course Settings - Tab Options >](../../manual_user/learningresources/Course_Settings_Options.md)<br>

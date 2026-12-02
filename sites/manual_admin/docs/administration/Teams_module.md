@@ -148,7 +148,7 @@ With "Month", "Week", "Day" and "Year" you switch the view, "Year" lists the onl
 [Microsoft: Grant tenant-wide admin consent >](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/grant-admin-consent)
 
 **Further reading**<br>
-[Using Group Tools >](../../manual_user/groups/Using_Group_Tools.md)<br>
+[Group tools >](../../manual_user/groups/Using_Group_Tools.md)<br>
 [Virtual classrooms >](../../manual_user/basic_concepts/Virtual_classrooms.md)
 
 [To the top of the page ^](#teams_module)

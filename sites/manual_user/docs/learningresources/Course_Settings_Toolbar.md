@@ -346,7 +346,7 @@ The "Events" icon appears automatically in the toolbar as soon as the appointmen
 [Toolbar: Info page >](Info_page.md)<br>
 [Course Element "Calendar" >](Course_Element_Calendar.md)<br>
 [User tools: Calendar >](../personal_menu/Calendar.md)<br>
-[Using Group Tools >](../groups/Using_Group_Tools.md)<br>
+[Group tools >](../groups/Using_Group_Tools.md)<br>
 [Course Element "Video live stream" >](Course_Element_Video_Livestream.md)<br>
 [Core functions: Overview >](../../manual_admin/administration/Core_functions/index.md)<br>
 [Course Element "Participant list" >](Course_Element_Participant_List.md)<br>

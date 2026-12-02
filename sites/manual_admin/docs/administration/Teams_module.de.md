@@ -148,7 +148,7 @@ Im Tab "Kalender" sehen Sie, wann viele Online-Termine gleichzeitig stattfinden,
 [Microsoft: Mandantenweite Administratorzustimmung erteilen >](https://learn.microsoft.com/de-de/entra/identity/enterprise-apps/grant-admin-consent)
 
 **Weiterführend**<br>
-[Gruppenwerkzeuge nutzen >](../../manual_user/groups/Using_Group_Tools.de.md)<br>
+[Gruppenwerkzeuge >](../../manual_user/groups/Using_Group_Tools.de.md)<br>
 [Virtuelle Klassenzimmer >](../../manual_user/basic_concepts/Virtual_classrooms.de.md)
 
 [Zum Seitenanfang ^](#teams_module)

@@ -71,7 +71,7 @@ Um Chat-Protokolle einzusehen, öffnen Sie das Chatfenster der gewünschten Chat
 [Gruppenadministration >](../groups/Group_Administration/index.de.md)<br>
 [Persönliche Konfiguration: Einstellungen >](../personal_menu/Settings.de.md)<br>
 [Toolbar >](../learningresources/Course_Settings_Toolbar.de.md)<br>
-[Gruppenwerkzeuge nutzen >](../groups/Using_Group_Tools.de.md)
+[Gruppenwerkzeuge >](../groups/Using_Group_Tools.de.md)
 
 **youtube**<br>
 [Chat](<https://www.youtube.com/embed/OX44EiWqZTk>)

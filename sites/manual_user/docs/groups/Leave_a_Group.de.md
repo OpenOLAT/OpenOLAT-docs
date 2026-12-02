@@ -8,7 +8,10 @@ Eine Gruppenmitgliedschaft kann über verschiedene Wege beendet werden.
 
 Es gibt Gruppen, in denen eine Mitgliedschaft freiwillig sein soll, z.B. in Interessengruppen. Manche Gruppen sollen aber auch nicht aus Eigeninitiative verlassen werden können, wie z.B. eine Ausbildungsklasse. 
 
-Ob den Gruppenmitgliedern das selbstständige Verlassen einer Gruppe möglich ist, können Gruppenbetreuer:innen vorab festlegen. Wählen Sie die Gruppe. Unter **Administration** im **Tab "Mitglieder"** finden Sie die Option, mit der Sie Teilnehmer:innen ein Verlassen der Gruppe aus Eigeninitiative ermöglichen können. 
+Als Mitglied verlassen Sie eine Gruppe in der Liste Ihrer Gruppen: Klicken Sie in der Zeile der Gruppe auf "Verlassen" und bestätigen Sie die Rückfrage. Ist das Verlassen für Sie nicht erlaubt, öffnet OpenOlat stattdessen ein Formular für eine Nachricht an die Betreuer:innen der Gruppe, mit der Sie darum bitten, ausgetragen zu werden. Betreuer:innen und Personen auf der Warteliste verlassen eine Gruppe immer selbst:<br>
+`Gruppen > Meine Gruppen > "Verlassen"`
+
+Ob Teilnehmer:innen eine Gruppe selbstständig verlassen, legen die Gruppenbetreuer:innen mit der Option "Teilnehmer:innen können Gruppe verlassen" fest. Als Betreuer:in wählen Sie dazu die Gruppe. Unter **Administration** im **Tab "Mitglieder"** finden Sie die Option, mit der Sie Teilnehmer:innen ein Verlassen der Gruppe aus Eigeninitiative ermöglichen können. 
 
 ![Checkbox "Teilnehmer:innen können Gruppe verlassen"](assets/leave_group_on_own_initiative_v1_de.png){ class="shadow lightbox" title="Tab Mitglieder der Gruppenadministration" }
 
@@ -95,7 +98,7 @@ Sind neben dem/der Gruppenbetreuer:in, die ihre Mitgliedschaft beendet, weitere 
 
 [Gruppe erstellen >](Create_Groups.de.md)<br>
 [Gruppenmitglied werden >](Group_Membership.de.md)<br>
-[Gruppenwerkzeuge nutzen >](Using_Group_Tools.de.md)<br>
+[Gruppenwerkzeuge >](Using_Group_Tools.de.md)<br>
 [LTI-Zugang zu einer Gruppe konfigurieren >](LTI_Share_groups.de.md)<br>
 [Systemweite Konfiguration der Gruppen >](../../manual_admin/administration/Modules_Groups.de.md)
 

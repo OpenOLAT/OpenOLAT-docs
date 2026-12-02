@@ -178,7 +178,7 @@ Für Systemadministrator:innen: [Systemweite Konfiguration der Einladung >](../.
 ## Weiterführende Informationen {: #further_information}
 
 [Gruppe erstellen >](Create_Groups.de.md)<br>
-[Gruppenwerkzeuge nutzen >](Using_Group_Tools.de.md)<br>
+[Gruppenwerkzeuge >](Using_Group_Tools.de.md)<br>
 [Gruppe verlassen >](Leave_a_Group.de.md)<br>
 [LTI-Zugang zu einer Gruppe konfigurieren >](LTI_Share_groups.de.md)<br>
 Für Systemadministrator:innen: [Systemweite Konfiguration der Gruppen >](../../manual_admin/administration/Modules_Groups.de.md)

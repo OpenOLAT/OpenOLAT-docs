@@ -76,7 +76,7 @@ This way, an announcement that only concerns the course goes with "All course pa
 
 **Further reading**<br>
 [Members management >](../learningresources/Members_management.md)<br>
-[Using Group Tools >](../groups/Using_Group_Tools.md)<br>
+[Group tools >](../groups/Using_Group_Tools.md)<br>
 [Course Planner: Overview >](../area_modules/Course_Planner/index.md)
 
 **youtube**<br>

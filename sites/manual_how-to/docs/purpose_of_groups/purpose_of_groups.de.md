@@ -506,7 +506,7 @@ Gruppen erstellen Administrator:innen und Gruppenverwalter:innen. Autor:innen un
 [Gruppen erstellen >](../../manual_user/groups/Create_Groups.de.md)<br>
 [Fragetypen >](../../manual_user/learningresources/Test_question_types/index.de.md)<br>
 [Gruppen >](../../manual_user/groups/index.de.md)<br>
-[Gruppenwerkzeuge nutzen >](../../manual_user/groups/Using_Group_Tools.de.md)<br>
+[Gruppenwerkzeuge >](../../manual_user/groups/Using_Group_Tools.de.md)<br>
 [Kursbaustein "Einschreibung" >](../../manual_user/learningresources/Course_Element_Enrolment.de.md)
 
 [Zum Seitenanfang ^](#purpose_of_groups)

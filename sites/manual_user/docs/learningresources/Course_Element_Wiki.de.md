@@ -284,6 +284,6 @@ Mit dem Link "Als CP exportieren" exportieren alle Beteiligten das Wiki als IMS-
 **Weiterführend**<br>
 [Wiki >](Wiki.de.md)<br>
 [Kursbausteine im Überblick >](Course_Elements/index.de.md)<br>
-[Gruppenwerkzeuge nutzen >](../groups/Using_Group_Tools.de.md)
+[Gruppenwerkzeuge >](../groups/Using_Group_Tools.de.md)
 
 [Zum Seitenanfang ^](#wiki)

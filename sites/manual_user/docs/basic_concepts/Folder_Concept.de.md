@@ -220,7 +220,7 @@ Die Dateien im Papierkorb können automatisch nach einer bestimmten Zeit gelösc
 [Kursbaustein "Aufgabe" >](../learningresources/Course_Element_Task/index.de.md)<br>
 [Kursbaustein "Gruppenaufgabe" >](../learningresources/Course_Element_Grouptask.de.md)<br>
 [Aufgabe einrichten >](../learningresources/Course_Element_Task/Task_Setup.de.md)<br>
-[Gruppenwerkzeuge nutzen >](../groups/Using_Group_Tools.de.md)<br>
+[Gruppenwerkzeuge >](../groups/Using_Group_Tools.de.md)<br>
 [Kurseinstellungen - Tab Optionen >](../learningresources/Course_Settings_Options.de.md)<br>
 [Kurs-Administration: Archivierung & Reports >](../learningresources/Course_Archiving/index.de.md)<br>
 [Konzept des File Hub >](File_Hub_Concept.de.md)<br>

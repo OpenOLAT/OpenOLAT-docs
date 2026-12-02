@@ -114,7 +114,7 @@ Files from the course elements of a course are stored in the storage folder of a
 [User tools: Media Center](../personal_menu/Media_Center.md)<br>
 [Module Document Pool](../../manual_admin/administration/Modules_Document_pool.md)<br>
 [Sites and modules](../area_modules/index.md)<br>
-[Using Group Tools](../groups/Using_Group_Tools.md)<br>
+[Group tools](../groups/Using_Group_Tools.md)<br>
 [Course Administration: Archiving & Reports](../learningresources/Course_Archiving/index.md)<br>
 [Storage folder](../learningresources/Storage_folder.md)<br>
 [Resource folder](../learningresources/Resource_Folder.md)<br>

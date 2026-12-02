@@ -509,7 +509,7 @@ Administrators and group managers create groups. Authors and users with no addit
 [Create Groups >](../../manual_user/groups/Create_Groups.md)<br>
 [Question types >](../../manual_user/learningresources/Test_question_types/index.md)<br>
 [Groups >](../../manual_user/groups/index.md)<br>
-[Using Group Tools >](../../manual_user/groups/Using_Group_Tools.md)<br>
+[Group tools >](../../manual_user/groups/Using_Group_Tools.md)<br>
 [Course Element "Enrolment" >](../../manual_user/learningresources/Course_Element_Enrolment.md)
 
 [To the top of the page ^](#purpose_of_groups)

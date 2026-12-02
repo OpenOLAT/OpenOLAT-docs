@@ -68,7 +68,7 @@ In addition, group managers can also change the quota, i.e. the maximum storage 
 [Create Groups >](../groups/Create_Groups.md)<br>
 [Automatic Group Life Cycle >](../../manual_admin/administration/Automatic_Group_Lifecycle.md)<br>
 [Group Administration >](../groups/Group_Administration/index.md)<br>
-[Using Group Tools >](../groups/Using_Group_Tools.md)<br>
+[Group tools >](../groups/Using_Group_Tools.md)<br>
 [Roles and Rights: Assign roles >](../basic_concepts/Assign_Roles.md)<br>
 [Life cycles: Overview >](../../manual_admin/administration/Life_cycles_-_Administration/index.md)
 

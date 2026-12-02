@@ -126,6 +126,6 @@ In OpenOlat gibt es mehrere Varianten von Ordnern. Neben den beiden Ordnern im p
 [Kursbaustein "Ordner" >](../learningresources/Course_Element_Folder.de.md)<br>
 [Kursbaustein "Teilnehmer:innen Ordner" >](../learningresources/Course_Element_Participant_Folder.de.md)<br>
 [Lernressourcen >](../learningresources/index.de.md)<br>
-[Gruppenwerkzeuge nutzen >](../groups/Using_Group_Tools.de.md)
+[Gruppenwerkzeuge >](../groups/Using_Group_Tools.de.md)
 
 [Zum Seitenanfang ^](#file_hub)

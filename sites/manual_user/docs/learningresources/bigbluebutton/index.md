@@ -188,7 +188,7 @@ OpenOlat offers the link for external users if the room template has the option 
 
 **Further reading**<br>
 [Virtual classrooms >](../../basic_concepts/Virtual_classrooms.md)<br>
-[Using Group Tools >](../../groups/Using_Group_Tools.md)<br>
+[Group tools >](../../groups/Using_Group_Tools.md)<br>
 [Course Element "Appointment scheduling" >](../Course_Element_Appointment_Scheduling.md)
 
 **youtube**<br>

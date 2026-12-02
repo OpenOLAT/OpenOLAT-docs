@@ -114,7 +114,7 @@ Wenn Sie die Verbindung erfolgreich eingerichtet haben, öffnet sich auf Ihrem R
 
 **Auf dieser Seite erwähnt**<br>
 [Persönliche Werkzeuge: File Hub >](../personal_menu/File_Hub.de.md)<br>
-[Gruppenwerkzeuge nutzen >](../groups/Using_Group_Tools.de.md)<br>
+[Gruppenwerkzeuge >](../groups/Using_Group_Tools.de.md)<br>
 [Ablageordner >](../learningresources/Storage_folder.de.md)<br>
 [Kursbaustein "Ordner" >](../learningresources/Course_Element_Folder.de.md)<br>
 [Ressourcenordner >](../learningresources/Resource_Folder.de.md)<br>

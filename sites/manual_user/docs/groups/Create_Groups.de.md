@@ -25,7 +25,7 @@ in der Übersichtsseite, wenn Sie die Gruppe gestartet haben.
 !!! tip "Tipp"
 
     Da die Beschreibung auch in der Übersicht der Gruppen als Spalte angezeigt werden kann, empfiehlt es sich nur kurze Beschreibungen zu verwenden. Längere
-    Texte sollten lieber über das [Gruppen-Werkzeug](Using_Group_Tools.de.md)
+    Texte sollten lieber über das [Gruppenwerkzeug](Using_Group_Tools.de.md)
     "Information an Mitglieder" bereitgestellt werden.
 
 ### Vorgesehene Anzahl Teilnehmende
@@ -63,7 +63,7 @@ Zudem können auch im Kurseditor an einigen Stellen Gruppen im jeweiligen Kontex
 
 ## Weiterführende Informationen {: #further_information}
 
-[Gruppenwerkzeuge nutzen >](Using_Group_Tools.de.md)<br>
+[Gruppenwerkzeuge >](Using_Group_Tools.de.md)<br>
 [Gruppenmitglied werden >](Group_Membership.de.md)<br>
 [Mitgliederverwaltung >](../learningresources/Members_management.de.md)<br>
 [Kursbaustein "Einschreibung" >](../learningresources/Course_Element_Enrolment.de.md)<br>

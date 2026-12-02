@@ -224,7 +224,7 @@ For questions about using Microsoft Teams, the Microsoft help provides support:
 [Virtual classrooms >](../basic_concepts/Virtual_classrooms.md)<br>
 [Course Element "Zoom" >](zoom/index.md)<br>
 [Events and Absences >](../basic_concepts/Events_and_Absences.md)<br>
-[Using Group Tools >](../groups/Using_Group_Tools.md)
+[Group tools >](../groups/Using_Group_Tools.md)
 
 **youtube**<br>
 [Microsoft Teams](<https://www.youtube.com/embed/eyHOaF-ujuE>)<br>

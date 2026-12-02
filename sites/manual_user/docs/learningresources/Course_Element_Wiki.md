@@ -284,6 +284,6 @@ With the link "Export as CP", all participants export the wiki as an IMS content
 **Further reading**<br>
 [Wiki >](Wiki.md)<br>
 [Course elements at a glance >](Course_Elements/index.md)<br>
-[Using Group Tools >](../groups/Using_Group_Tools.md)
+[Group tools >](../groups/Using_Group_Tools.md)
 
 [To the top of the page ^](#wiki)

@@ -39,7 +39,7 @@ Tipp: Verlinken Sie die Seiten gezielt untereinander. So entsteht ein Netz aus S
 ## Weiterführende Informationen {: #further_information}
 
 [Toolbar >](Course_Settings_Toolbar.de.md)<br>
-[Gruppenwerkzeuge nutzen >](../groups/Using_Group_Tools.de.md)<br>
+[Gruppenwerkzeuge >](../groups/Using_Group_Tools.de.md)<br>
 [Vier Schritte zu Ihrem Wiki >](../resource_wiki/Four_Steps_to_Your_Wiki.de.md)<br>
 [Kurs erstellen >](../learningresources/Creating_Course.de.md)<br>
 [Kursbaustein "Wiki" >](../learningresources/Course_Element_Wiki.de.md)<br>

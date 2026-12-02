@@ -71,7 +71,7 @@ To view chat logs, open the chat window of the desired chat partner. Then select
 [Group Administration >](../groups/Group_Administration/index.md)<br>
 [Personal Configuration: Settings >](../personal_menu/Settings.md)<br>
 [Toolbar >](../learningresources/Course_Settings_Toolbar.md)<br>
-[Using Group Tools >](../groups/Using_Group_Tools.md)
+[Group tools >](../groups/Using_Group_Tools.md)
 
 **youtube**<br>
 [Chat](<https://www.youtube.com/embed/OX44EiWqZTk>)

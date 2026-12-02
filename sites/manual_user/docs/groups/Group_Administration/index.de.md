@@ -1,7 +1,10 @@
 # Gruppenadministration {: #group_administration}
 
 Wer eine Gruppe betreut, richtet sie in der Gruppenadministration ein: welche Werkzeuge die Mitglieder nutzen, wer Mitglied ist, mit welchen Kursen die Gruppe verbunden ist und wie neue Personen hineinkommen. Wenn Sie eine neue Gruppe erstellen, sind Sie automatisch Betreuer:in dieser Gruppe. Betreuer:innen sehen im Menü der Gruppe den Eintrag "Administration", Gruppenverwalter:innen und Administrator:innen sehen ihn in jeder Gruppe:<br>
-`Gruppen > "Gruppenname" > Administration`
+`Gruppen > Meine Gruppen > "Gruppenname" > Administration`
+
+Auch Kursbesitzer:innen und alle anderen, die in einem Kurs die [Mitgliederverwaltung](../../learningresources/Members_management.de.md#section_groups) öffnen dürfen, verwalten die Gruppen dieses Kurses. Sie öffnen eine Gruppe mit einem Klick auf ihren Namen, und das Menü der Gruppe zeigt ihnen den Eintrag "Administration", auch wenn sie nicht Mitglied der Gruppe sind:<br>
+`Kurs > Administration > Mitgliederverwaltung > Gruppen`
 
 ![Menüeintrag Administration einer Gruppe geöffnet, daneben die Tabs der Gruppenadministration](../assets/group_administration_v1_de.png){ class="shadow lightbox" title="Administration einer Gruppe" }
 
@@ -13,11 +16,16 @@ In den Tabs der Gruppenadministration können Sie:
   * im Tab "Kurse" die Gruppe mit Kursen verbinden,
   * im Tab "Freigabe" festlegen, wie sich Personen selbst eintragen, und die Gruppe per LTI freigeben,
   * im Tab "Gruppen-Lebenszyklus" die Gruppe inaktiv setzen, löschen oder reaktivieren,
-  * im Tab "Optionen" als Person mit administrativer Rolle den Betreuer:innen Einladungen und die LTI-Freigabe erlauben.
+  * im Tab "Optionen" als Administrator:in oder Gruppenverwalter:in den Betreuer:innen Einladungen und die LTI-Freigabe erlauben.
 
 Welche Tabs Sie sehen, hängt von Ihrer Rolle und von der Gruppe ab. Die Bedingungen stehen beim jeweiligen Tab.
 
-Mehrere Gruppen gemeinsam bearbeiten oder eine Gruppe löschen Sie in der Liste der Gruppen: [Gruppenverwaltung](../../area_modules/Group_Management.de.md)
+Wer den Eintrag "Administration" sieht, sieht darunter je nach Gruppe zwei weitere Einträge:
+
+* **Buchungsaufträge**: Trägt sich eine Person über ein Angebot selbst in die Gruppe ein, führt OpenOlat das als Buchungsauftrag. Hier sehen Sie alle Buchungsaufträge der Gruppe, jeden mit seinem [Status](../../learningresources/Offer_Types.de.md#order_status). Der Eintrag erscheint, sobald die Gruppe im [Tab "Freigabe"](#booking) ein Angebot hat.
+* **Einladungen**: Hier sehen Sie alle Personen ohne OpenOlat-Konto, die mit "Externe Mitglieder einladen" eine Einladung in die Gruppe erhalten haben, siehe [Tab "Mitglieder"](#member_list). Der Eintrag erscheint, sobald die Gruppe mindestens eine Einladung hat.
+
+Mehrere Gruppen auf einmal bearbeiten oder löschen Sie in der Liste der Gruppen: [Gruppenverwaltung](../../area_modules/Group_Management.de.md)
 
 ## Tab Beschreibung
 
@@ -31,33 +39,34 @@ Zum Kopieren zeigt der Tab ausserdem den "Link zu dieser Gruppe" und den Link zu
 
 ## Tab Werkzeuge {: #tools}
 
-Im Tab "Werkzeuge" statten Sie die Gruppe mit Werkzeugen für die Zusammenarbeit aus. Jedes eingeschaltete Werkzeug erscheint mit seinem Symbol im Menü der Gruppe links.
+Im Tab "Werkzeuge" statten Sie die Gruppe mit Werkzeugen für die Zusammenarbeit aus. Ein Klick auf die Checkbox eines Werkzeugs schaltet es ein oder aus. OpenOlat übernimmt die Wahl sofort, und jedes eingeschaltete Werkzeug erscheint mit seinem Symbol im Menü der Gruppe links:<br>
+`Gruppen > Meine Gruppen > "Gruppenname" > Administration > Tab "Werkzeuge"`
 
 !!! info "Wichtig"
 
-    Welche Werkzeuge zur Wahl stehen, legt die System-Administration fest. "Information an Mitglieder", "E-Mail", "Ordner" und "Forum" stehen immer zur Wahl. Kalender, Chat, Wiki, Portfolio, OpenMeetings, Adobe Connect, BigBlueButton, Microsoft Teams und Zoom erscheinen nur, wenn das zugehörige Modul eingeschaltet und, wo das Modul es verlangt, für Gruppen freigegeben ist. Fehlt Ihnen ein Werkzeug, wenden Sie sich an die Administrator:innen Ihrer OpenOlat-Instanz.
+    Welche Werkzeuge zur Wahl stehen, legt die System-Administration fest. "Information an Mitglieder", "E-Mail", "Ordner" und "Forum" stehen immer zur Wahl. Kalender, Chat, Wiki, Portfolio, OpenMeetings, Adobe Connect, BigBlueButton, Microsoft Teams und Zoom erscheinen nur, wenn das zugehörige Modul eingeschaltet und, wo das Modul es verlangt, für Gruppen freigegeben ist. Fehlt Ihnen ein Werkzeug, wenden Sie sich an die Administrator:innen von OpenOlat in Ihrer Organisation.
 
 Folgende Werkzeuge stehen zur Wahl:
 
 Werkzeug | | Beschreibung
 ---|---|---
-:o_icon_o_icon_news: | Information an Mitglieder| Ist "Information an Mitglieder" eingeschaltet, legen Sie fest, ob nur Betreuer:innen oder auch Teilnehmer:innen Mitteilungen erstellen. Eigene Mitteilungen kann jede Person bearbeiten. Als Betreuer:in bearbeiten und löschen Sie alle Mitteilungen.
-:o_icon_o_co_icon:| E-Mail| Ist "E-Mail" eingeschaltet, schicken auch Teilnehmer:innen Nachrichten an ausgewählte Betreuer:innen, Teilnehmer:innen oder an alle.
-:o_icon_o_calendar_icon: | Kalender| Mit einem Kalender tragen Sie gemeinsame Termine der Gruppe ein. Sie legen fest, ob nur Betreuer:innen oder alle Mitglieder Einträge erstellen. Allgemeines zum Kalender beschreibt die Seite [Persönliche Werkzeuge: Kalender](../../personal_menu/Calendar.de.md).
-:o_icon_o_bc_icon: | Ordner| Mit einem Ordner tauschen die Mitglieder Dateien aus. Je nach Konfiguration durch die Systemadministrator:innen bearbeiten sie Office-Dokumente auch gemeinsam. Ist der Ordner eingeschaltet und gespeichert, legen Sie fest, wer Dateien hochladen und erstellen darf.
+:o_icon_o_icon_news: | Information an Mitglieder| Ist "Information an Mitglieder" eingeschaltet, legen Sie weiter unten im Tab fest, ob nur Betreuer:innen oder auch Teilnehmer:innen Mitteilungen erstellen. Eigene Mitteilungen kann jede Person bearbeiten. Als Betreuer:in bearbeiten und löschen Sie alle Mitteilungen.
+:o_icon_o_co_icon:| E-Mail| Ist "E-Mail" eingeschaltet, schicken alle Mitglieder über den Eintrag "E-Mail" im Menü der Gruppe Nachrichten an ausgewählte Betreuer:innen, Teilnehmer:innen oder an alle.
+:o_icon_o_calendar_icon: | Kalender| Mit einem Kalender tragen Sie gemeinsame Termine der Gruppe ein. Unter "Kalender Schreibberechtigung" legen Sie weiter unten im Tab fest, ob nur Betreuer:innen oder alle Mitglieder Einträge erstellen. Allgemeines zum Kalender beschreibt die Seite [Persönliche Werkzeuge: Kalender](../../personal_menu/Calendar.de.md).
+:o_icon_o_bc_icon: | Ordner| Mit einem Ordner tauschen die Mitglieder Dateien aus. Je nach Konfiguration durch die Systemadministrator:innen bearbeiten sie Office-Dokumente auch gemeinsam. Ist der Ordner eingeschaltet, legen Sie weiter unten im Tab unter "Ordner Schreibberechtigung" fest, wer Dateien hochladen und erstellen darf.
 :o_icon_o_fo_icon:| Forum| Mit dem Forum tauschen sich alle Mitglieder zeitversetzt aus. Als Betreuer:in der Gruppe bearbeiten und löschen Sie Beiträge und verfassen neue.
-:o_icon_o_icon_chat: | Chat| Mit dem Chat schreiben die Mitglieder einander in Echtzeit. Sie sehen dort auch, welche anderen Mitglieder gerade in OpenOlat angemeldet sind.
+:o_icon_o_icon_chat: | Chat| Mit dem Chat schreiben die Mitglieder einander in Echtzeit. Im Chatraum zeigt die Liste "Teilnehmende", wer den Chatraum gerade geöffnet hat.
 :o_icon_o_wiki_icon: | Wiki| Mit einem Wiki erstellen die Mitglieder gemeinsam Inhalte. Wie die Arbeit mit einem Wiki geht, beschreibt die Seite [Wiki](../../learningresources/Wiki.de.md).
 :o_icon_o_ep_icon: | Portfolio| Mit einem [Portfolio](../../area_modules/Portfolio_General_Information.de.md) 2.0 arbeiten die Mitglieder gemeinsam an einem Portfolio. Es ist kein Portfolio für eine Bewertung.
-:material-monitor: | OpenMeetings| Ist OpenMeetings eingeschaltet und gespeichert, steht der Gruppe ein virtueller Meetingraum zur Verfügung. Er funktioniert ähnlich wie der [Kursbaustein "OpenMeetings"](../../learningresources/Course_Element_OpenMeetings.de.md).
+:material-monitor: | OpenMeetings| Ist OpenMeetings eingeschaltet, steht der Gruppe ein virtueller Meetingraum zur Verfügung. Er funktioniert ähnlich wie der [Kursbaustein "OpenMeetings"](../../learningresources/Course_Element_OpenMeetings.de.md).
 :material-monitor: | Adobe Connect| Mit Adobe Connect steht der Gruppe ein virtueller Meetingraum zur Verfügung. Er funktioniert ähnlich wie der [Kursbaustein "Adobe Connect"](../../learningresources/Course_Element_Adobe_Connect.de.md) [:octicons-tag-16:{ title="ab Release 14.0 (OO-3889)" }](https://track.frentix.com/issue/OO-3889).
-:material-monitor: | BigBlueButton| Mit BigBlueButton stehen der Gruppe mehrere BigBlueButton-Räume zur Verfügung. Sie funktionieren ähnlich wie der [Kursbaustein "BigBlueButton"](../../learningresources/bigbluebutton/index.de.md). In der Gruppe stehen nur die Raumvorlagen zur Wahl, die für Gruppen freigegeben sind. Sie können von den Raumvorlagen in Kursen abweichen. Hat ein Mitglied in OpenOlat die Rolle Betreuer:in, Kursbesitzer:in, Autor:in oder Administrator:in, stehen dieser Person gegebenenfalls weitere Raumvorlagen zur Verfügung.
-:material-monitor: | Microsoft Teams| Mit Microsoft Teams stehen der Gruppe mehrere Räume zur Verfügung. Sie funktionieren ähnlich wie der [Kursbaustein "Microsoft Teams"](../../learningresources/Course_Element_Microsoft_Teams.de.md).
+:material-monitor: | BigBlueButton| Mit BigBlueButton stehen der Gruppe mehrere BigBlueButton-Räume zur Verfügung. Sie funktionieren ähnlich wie der [Kursbaustein "BigBlueButton"](../../learningresources/bigbluebutton/index.de.md). In der Gruppe stehen nur die Raumvorlagen zur Wahl, die für Gruppen freigegeben sind. Sie können von den Raumvorlagen in Kursen abweichen. Betreuer:innen der Gruppe und Personen mit der Rolle Autor:in, Lernressourcenverwalter:in oder Administrator:in sehen zusätzlich die Raumvorlagen, die die System-Administration für diese Rollen freigegeben hat.
+:material-monitor: | Microsoft Teams| Mit Microsoft Teams stehen der Gruppe mehrere Räume zur Verfügung. Unter "Online-Termine verwalten" legen Sie weiter unten im Tab fest, ob alle Mitglieder oder nur die Betreuer:innen Online-Termine anlegen. Die Räume funktionieren ähnlich wie der [Kursbaustein "Microsoft Teams"](../../learningresources/Course_Element_Microsoft_Teams.de.md).
 :material-monitor: | Zoom| Mit Zoom steht der Gruppe ein Zoom-Meeting zur Verfügung. Es funktioniert ähnlich wie der [Kursbaustein "Zoom"](../../learningresources/zoom/index.de.md) [:octicons-tag-16:{ title="ab Release 17.0.0 (OO-6189)" }](https://track.frentix.com/issue/OO-6189).
 
 Jedes Werkzeug lässt sich nur einmal in eine Gruppe einbinden. Eine Gruppe hat also nie zwei Ordner, Wikis oder Foren. Brauchen Sie mehrere Werkzeuge derselben Art, verwenden Sie statt einer Gruppe einen Kurs.
 
-Wie die Mitglieder die Werkzeuge nutzen, beschreibt die Seite [Gruppenwerkzeuge nutzen](../Using_Group_Tools.de.md).
+Wie die Mitglieder die Werkzeuge nutzen, beschreibt die Seite [Gruppenwerkzeuge](../Using_Group_Tools.de.md).
 
 ## Tab Mitglieder {: #members}
 
@@ -65,11 +74,11 @@ Im Tab "Mitglieder" bestimmen Sie, wer zur Gruppe gehört und wer die Mitglieder
 
 ### Anzeige Mitglieder {: #display_members}
 
-Ist "Mitglieder sehen Betreuer:innen" oder "Mitglieder sehen Teilnehmer:innen" eingeschaltet, erscheint im Menü der Gruppe der Eintrag "Mitglieder". Die Mitglieder sehen dort die Personen der eingeschalteten Rolle.
+Ist "Mitglieder sehen Betreuer:innen", "Mitglieder sehen Teilnehmer:innen" oder "Mitglieder sehen Warteliste" eingeschaltet, erscheint im Menü der Gruppe der Eintrag "Mitglieder". Die Mitglieder sehen dort die Listen, die Sie eingeschaltet haben.
 
 Mit "Alle Benutzer:innen sehen Betreuer:innen" und "Alle Benutzer:innen sehen Teilnehmer:innen" zeigen Sie die Liste zusätzlich auf der Visitenkarte der Gruppe, die alle Benutzer:innen sehen.
 
-Hat die Gruppe eine Warteliste, legen Sie mit "Mitglieder sehen Warteliste" und "Alle Benutzer:innen sehen Warteliste" fest, wer die Warteliste sieht.
+Hat die Gruppe eine Warteliste (Tab "Beschreibung"), legen Sie mit "Mitglieder sehen Warteliste" und "Alle Benutzer:innen sehen Warteliste" fest, wer die Warteliste sieht.
 
 Mit "Mitglieder dürfen Liste der Mitglieder herunterladen" erlauben Sie den Mitgliedern, die Liste als Excel-Datei herunterzuladen und zu drucken.
 
@@ -168,6 +177,8 @@ Den Tab gibt es nur, wenn die System-Administration für Einladungen oder für L
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Mitgliederverwaltung >](../../learningresources/Members_management.de.md)<br>
+[Angebotsarten >](../../learningresources/Offer_Types.de.md)<br>
 [Gruppenverwaltung >](../../area_modules/Group_Management.de.md)<br>
 [Persönliche Werkzeuge: Kalender >](../../personal_menu/Calendar.de.md)<br>
 [Wiki >](../../learningresources/Wiki.de.md)<br>
@@ -177,10 +188,9 @@ Den Tab gibt es nur, wenn die System-Administration für Einladungen oder für L
 [Kursbaustein "BigBlueButton" >](../../learningresources/bigbluebutton/index.de.md)<br>
 [Kursbaustein "Microsoft Teams" >](../../learningresources/Course_Element_Microsoft_Teams.de.md)<br>
 [Kursbaustein "Zoom" >](../../learningresources/zoom/index.de.md)<br>
-[Gruppenwerkzeuge nutzen >](../Using_Group_Tools.de.md)<br>
+[Gruppenwerkzeuge >](../Using_Group_Tools.de.md)<br>
 [Gruppe verlassen >](../Leave_a_Group.de.md)<br>
 [Gruppenmitglied werden >](../Group_Membership.de.md)<br>
-[Mitgliederverwaltung >](../../learningresources/Members_management.de.md)<br>
 [LTI-Zugang zu einer Gruppe konfigurieren >](../LTI_Share_groups.de.md)<br>
 [Automatischer Gruppen-Lebenszyklus >](../../../manual_admin/administration/Automatic_Group_Lifecycle.de.md)
 

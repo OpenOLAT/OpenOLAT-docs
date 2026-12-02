@@ -68,7 +68,7 @@ Darüber hinaus können Gruppenverwalter:innen auch die Quota, also den maximale
 [Gruppen erstellen >](../groups/Create_Groups.de.md)<br>
 [Automatischer Gruppen-Lebenszyklus >](../../manual_admin/administration/Automatic_Group_Lifecycle.de.md)<br>
 [Gruppenadministration >](../groups/Group_Administration/index.de.md)<br>
-[Gruppenwerkzeuge nutzen >](../groups/Using_Group_Tools.de.md)<br>
+[Gruppenwerkzeuge >](../groups/Using_Group_Tools.de.md)<br>
 [Rollen und Rechte: Rollen zuweisen >](../basic_concepts/Assign_Roles.de.md)<br>
 [Lebenszyklen: Übersicht >](../../manual_admin/administration/Life_cycles_-_Administration/index.de.md)
 

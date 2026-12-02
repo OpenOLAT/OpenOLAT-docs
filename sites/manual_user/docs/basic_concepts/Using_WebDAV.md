@@ -114,7 +114,7 @@ Once you have set up the connection successfully, a directory opens on your comp
 
 **Mentioned on this page**<br>
 [User tools: File Hub >](../personal_menu/File_Hub.md)<br>
-[Using Group Tools >](../groups/Using_Group_Tools.md)<br>
+[Group tools >](../groups/Using_Group_Tools.md)<br>
 [Storage folder >](../learningresources/Storage_folder.md)<br>
 [Course Element "Folder" >](../learningresources/Course_Element_Folder.md)<br>
 [Resource folder >](../learningresources/Resource_Folder.md)<br>

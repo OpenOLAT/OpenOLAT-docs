@@ -220,7 +220,7 @@ The files in the trash can be deleted automatically after a certain period of ti
 [Course Element "Task" >](../learningresources/Course_Element_Task/index.md)<br>
 [Course Element "Group Task" >](../learningresources/Course_Element_Grouptask.md)<br>
 [Set up a task >](../learningresources/Course_Element_Task/Task_Setup.md)<br>
-[Using Group Tools >](../groups/Using_Group_Tools.md)<br>
+[Group tools >](../groups/Using_Group_Tools.md)<br>
 [Course Settings - Tab Options >](../learningresources/Course_Settings_Options.md)<br>
 [Course Administration: Archiving & Reports >](../learningresources/Course_Archiving/index.md)<br>
 [File Hub Concept >](File_Hub_Concept.md)<br>

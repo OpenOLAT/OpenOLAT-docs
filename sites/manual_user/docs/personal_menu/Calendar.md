@@ -234,7 +234,7 @@ Other systems, for example PerformX, can write appointments into OpenOlat calend
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Using Group Tools >](../groups/Using_Group_Tools.md)<br>
+[Group tools >](../groups/Using_Group_Tools.md)<br>
 [Finding courses >](../area_modules/Courses.md)<br>
 [Personal menu >](../personal_menu/index.md)<br>
 [User tools >](Personal_Tools/index.md)<br>

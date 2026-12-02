@@ -188,7 +188,7 @@ Den Link für externe Benutzer:innen bietet OpenOlat an, wenn die Raumvorlage di
 
 **Weiterführend**<br>
 [Virtuelle Klassenzimmer >](../../basic_concepts/Virtual_classrooms.de.md)<br>
-[Gruppenwerkzeuge nutzen >](../../groups/Using_Group_Tools.de.md)<br>
+[Gruppenwerkzeuge >](../../groups/Using_Group_Tools.de.md)<br>
 [Kursbaustein "Terminplanung" >](../Course_Element_Appointment_Scheduling.de.md)
 
 **youtube**<br>

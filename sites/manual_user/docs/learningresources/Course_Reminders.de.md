@@ -404,7 +404,7 @@ Mit "Erinnerung jetzt senden" lösen Sie eine Erinnerung sofort aus, ohne auf di
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
-[Gruppenwerkzeuge nutzen >](../groups/Using_Group_Tools.de.md)<br>
+[Gruppenwerkzeuge >](../groups/Using_Group_Tools.de.md)<br>
 [Kursbaustein "Forum" >](Course_Element_Forum.de.md)<br>
 [Persönliche Werkzeuge: Abonnements >](../personal_menu/Subscriptions.de.md)<br>
 [Lernpfadkurs - Überblick >](Learning_path_course/index.de.md)<br>

@@ -7,7 +7,10 @@ Group membership can be terminated in various ways.
 
 There are groups in which membership should be voluntary, e.g. interest groups. However, some groups should not be able to be left on one's own initiative, such as a training class.
 
-Group coaches can determine in advance whether group members can leave a group independently. Select the group. Under **Administration** in **Tab "Members"** you will find the option with which you can allow participants to leave the group on their own initiative.
+As a member, you leave a group in the list of your groups: click "Leave" in the row of the group and confirm the question. If you are not allowed to leave, OpenOlat opens a form instead for a message to the coaches of the group, with which you ask to be removed. Coaches and people on the waiting list can always leave a group themselves:<br>
+`Groups > My groups > "Leave"`
+
+Whether participants can leave a group independently is defined by the group coaches with the option "Participants can leave the group". As a coach, select the group for this. Under **Administration** in **Tab "Members"** you will find the option with which you can allow participants to leave the group on their own initiative.
 
 ![Checkbox "Participants can leave the group" in the section "Membership configuration"](assets/leave_group_on_own_initiative_v1_de.png){ class="shadow lightbox" title="Tab Members of the group administration" }
 
@@ -101,7 +104,7 @@ If there are other group members in addition to the group facilitator who has en
 
 [Create group >](Create_Groups.md)<br>
 [Become group member >](Group_Membership.md)<br>
-[Using group tools >](Using_Group_Tools.md)<br>
+[Group tools >](Using_Group_Tools.md)<br>
 [Configure LTI share groups >](LTI_Share_groups.md)<br>
 [System-wide configuration of the groups >](../../manual_admin/administration/Modules_Groups.md)
 

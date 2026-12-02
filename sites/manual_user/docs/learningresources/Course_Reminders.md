@@ -400,7 +400,7 @@ With "Send reminders now", you trigger a reminder immediately, without waiting f
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Using Group Tools >](../groups/Using_Group_Tools.md)<br>
+[Group tools >](../groups/Using_Group_Tools.md)<br>
 [Course Element "Forum" >](Course_Element_Forum.md)<br>
 [User tools: Subscriptions >](../personal_menu/Subscriptions.md)<br>
 [Learning path course - Overview >](Learning_path_course/index.md)<br>

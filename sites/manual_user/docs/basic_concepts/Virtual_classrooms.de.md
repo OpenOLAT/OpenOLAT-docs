@@ -65,7 +65,7 @@ Sobald das jeweilige virtuelle Klassenzimmer in der System-Administration freige
 **Weiterführend**<br>
 [Externe Werkzeuge: Übersicht >](../../manual_admin/administration/External_Tools_-_Administration/index.de.md)<br>
 [Kursbausteine im Überblick >](../learningresources/Course_Elements/index.de.md)<br>
-[Gruppenwerkzeuge nutzen >](../groups/Using_Group_Tools.de.md)
+[Gruppenwerkzeuge >](../groups/Using_Group_Tools.de.md)
 
 **youtube**<br>
 [Virtuelle Klassenzimmer im Überblick](<https://www.youtube.com/embed/tTAujHOKnRs>)

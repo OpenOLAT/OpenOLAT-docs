@@ -364,7 +364,7 @@ Denken Sie auch daran, dass die Grösse der einzelnen Dateien und der Gesamtspei
 [Kurseinstellungen - Tab Optionen >](../../manual_user/learningresources/Course_Settings_Options.de.md)<br>
 [Ablageordner >](../../manual_user/learningresources/Storage_folder.de.md)<br>
 [Ressourcenordner >](../../manual_user/learningresources/Resource_Folder.de.md)<br>
-[Gruppenwerkzeuge nutzen >](../../manual_user/groups/Using_Group_Tools.de.md)<br>
+[Gruppenwerkzeuge >](../../manual_user/groups/Using_Group_Tools.de.md)<br>
 [Persönliches Menü >](../../manual_user/personal_menu/index.de.md)<br>
 [Persönliche Werkzeuge: File Hub >](../../manual_user/personal_menu/File_Hub.de.md)<br>
 [Bereiche und Module >](../../manual_user/area_modules/index.de.md)<br>

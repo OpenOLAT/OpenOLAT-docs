@@ -20,7 +20,7 @@ Optionally, you can give the group a more detailed description. It appears on th
 
     As the description can also be displayed as a column in the group overview, it is recommended to use only short descriptions. Longer
     texts should rather be provided via the [group tool](Using_Group_Tools.md)
-    "Information to members".
+    "Information for members".
 
 ### Foreseen number of participants
 
@@ -49,7 +49,7 @@ OpenOlat authors also have the option of creating course-specific groups directl
 
 ## Further information {: #further_information}
 
-[Use group tools >](Using_Group_Tools.md)<br>
+[Group tools >](Using_Group_Tools.md)<br>
 [Become a group member >](Group_Membership.md)<br>
 [Members management >](../learningresources/Members_management.md)<br>
 [Course element "Enrolment" >](../learningresources/Course_Element_Enrolment.md)<br>

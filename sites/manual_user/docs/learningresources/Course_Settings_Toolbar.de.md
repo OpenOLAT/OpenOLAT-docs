@@ -346,7 +346,7 @@ Das Icon "Termine" erscheint automatisch in der Toolbar, sobald das Termin- und 
 [Toolbar: Infoseite >](Info_page.de.md)<br>
 [Kursbaustein "Kalender" >](Course_Element_Calendar.de.md)<br>
 [Persönliche Werkzeuge: Kalender >](../personal_menu/Calendar.de.md)<br>
-[Gruppenwerkzeuge nutzen >](../groups/Using_Group_Tools.de.md)<br>
+[Gruppenwerkzeuge >](../groups/Using_Group_Tools.de.md)<br>
 [Kursbaustein "Video Livestream" >](Course_Element_Video_Livestream.de.md)<br>
 [Core-Konfiguration: Übersicht >](../../manual_admin/administration/Core_functions/index.de.md)<br>
 [Kursbaustein "Liste der Teilnehmer:innen" >](Course_Element_Participant_List.de.md)<br>

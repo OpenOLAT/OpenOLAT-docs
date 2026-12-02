@@ -39,7 +39,7 @@ Tip: Link the pages to each other in a targeted way. This creates a network of p
 ## Further information {: #further_information}
 
 [Toolbar >](Course_Settings_Toolbar.md)<br>
-[Using Group Tools >](../groups/Using_Group_Tools.md)<br>
+[Group tools >](../groups/Using_Group_Tools.md)<br>
 [Four Steps to Your Wiki >](../resource_wiki/Four_Steps_to_Your_Wiki.md)<br>
 [Creating Courses >](../learningresources/Creating_Course.md)<br>
 [Course Element "Wiki" >](../learningresources/Course_Element_Wiki.md)<br>

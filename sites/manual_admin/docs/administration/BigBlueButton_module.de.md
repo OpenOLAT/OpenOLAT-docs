@@ -157,7 +157,7 @@ Kalenderübersicht über alle erfassten Online-Termine, um Zeiten mit hoher Bele
 ## Weiterführende Informationen {: #further_information}
 
 [Kursbaustein "BigBlueButton" >](../../manual_user/learningresources/bigbluebutton/index.de.md)<br>
-[Gruppenwerkzeuge nutzen >](../../manual_user/groups/Using_Group_Tools.de.md)<br>
+[Gruppenwerkzeuge >](../../manual_user/groups/Using_Group_Tools.de.md)<br>
 [Virtuelle Klassenzimmer >](../../manual_user/basic_concepts/Virtual_classrooms.de.md)<br>
 [Häufig gestellte Fragen - BigBlueButton >](../../manual_user/learningresources/bigbluebutton/faq.de.md)<br>
 [Kursbaustein "Terminplanung" >](../../manual_user/learningresources/Course_Element_Appointment_Scheduling.de.md)<br>

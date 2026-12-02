@@ -157,7 +157,7 @@ Calendar overview of all recorded online meetings to check times with high occup
 ## Further information {: #further_information}
 
 [Course Element "BigBlueButton" >](../../manual_user/learningresources/bigbluebutton/index.md)<br>
-[Using Group Tools >](../../manual_user/groups/Using_Group_Tools.md)<br>
+[Group tools >](../../manual_user/groups/Using_Group_Tools.md)<br>
 [Virtual classrooms >](../../manual_user/basic_concepts/Virtual_classrooms.md)<br>
 [Frequently asked questions - BigBlueButton >](../../manual_user/learningresources/bigbluebutton/faq.md)<br>
 [Course Element "Appointment scheduling" >](../../manual_user/learningresources/Course_Element_Appointment_Scheduling.md)<br>

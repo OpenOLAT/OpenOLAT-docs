@@ -234,7 +234,7 @@ Andere Systeme, zum Beispiel PerformX, können über die REST-Schnittstelle Term
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
-[Gruppenwerkzeuge nutzen >](../groups/Using_Group_Tools.de.md)<br>
+[Gruppenwerkzeuge >](../groups/Using_Group_Tools.de.md)<br>
 [Kurse finden >](../area_modules/Courses.de.md)<br>
 [Persönliches Menü >](../personal_menu/index.de.md)<br>
 [Persönliche Werkzeuge >](Personal_Tools/index.de.md)<br>

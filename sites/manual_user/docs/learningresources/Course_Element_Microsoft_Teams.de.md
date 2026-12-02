@@ -223,7 +223,7 @@ Bei Fragen zur Bedienung von Microsoft Teams hilft die Microsoft-Hilfe weiter:
 [Virtuelle Klassenzimmer >](../basic_concepts/Virtual_classrooms.de.md)<br>
 [Kursbaustein "Zoom" >](zoom/index.de.md)<br>
 [Termine und Absenzen >](../basic_concepts/Events_and_Absences.de.md)<br>
-[Gruppenwerkzeuge nutzen >](../groups/Using_Group_Tools.de.md)
+[Gruppenwerkzeuge >](../groups/Using_Group_Tools.de.md)
 
 **youtube**<br>
 [Microsoft Teams](<https://www.youtube.com/embed/eyHOaF-ujuE>)<br>

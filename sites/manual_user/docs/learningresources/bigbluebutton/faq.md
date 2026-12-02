@@ -143,6 +143,6 @@ Any recordings will be available in OpenOlat a few minutes after the meeting has
 [BigBlueButton module >](../../../manual_admin/administration/BigBlueButton_module.md)<br>
 [Course Element "BigBlueButton" >](index.md)<br>
 [Virtual classrooms >](../../basic_concepts/Virtual_classrooms.md)<br>
-[Using Group Tools >](../../groups/Using_Group_Tools.md)
+[Group tools >](../../groups/Using_Group_Tools.md)
 
 [To the top of the page ^](#bbb_faq)

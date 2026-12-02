@@ -143,6 +143,6 @@ Allfällige Aufzeichnungen stehen einige Minuten nach Abschluss/Beendigung des M
 [Modul BigBlueButton >](../../../manual_admin/administration/BigBlueButton_module.de.md)<br>
 [Kursbaustein "BigBlueButton" >](index.de.md)<br>
 [Virtuelle Klassenzimmer >](../../basic_concepts/Virtual_classrooms.de.md)<br>
-[Gruppenwerkzeuge nutzen >](../../groups/Using_Group_Tools.de.md)
+[Gruppenwerkzeuge >](../../groups/Using_Group_Tools.de.md)
 
 [Zum Seitenanfang ^](#bbb_faq)

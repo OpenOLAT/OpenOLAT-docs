@@ -99,7 +99,7 @@ Weitere Informationen zur Anwendung des Instant-Messaging Moduls finden Sie hier
 [Gruppenadministration >](../../manual_user/groups/Group_Administration/index.de.md)<br>
 [Persönliche Konfiguration: Einstellungen >](../../manual_user/personal_menu/Settings.de.md)<br>
 [Chat >](../../manual_user/basic_concepts/Chat.de.md)<br>
-[Gruppenwerkzeuge nutzen >](../../manual_user/groups/Using_Group_Tools.de.md)<br>
+[Gruppenwerkzeuge >](../../manual_user/groups/Using_Group_Tools.de.md)<br>
 [Toolbar >](../../manual_user/learningresources/Course_Settings_Toolbar.de.md)
 
 [Zum Seitenanfang ^](#instant_messaging)

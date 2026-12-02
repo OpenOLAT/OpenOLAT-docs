@@ -1,7 +1,10 @@
 # Group Administration {: #group_administration}
 
 Group coaches set up their group in the group administration: which tools the members use, who is a member, which courses the group is linked to and how new people get in. If you create a new group, you are automatically coach of this group. Coaches see the entry "Administration" in the menu of the group, group managers and administrators see it in every group:<br>
-`Groups > "Group name" > Administration`
+`Groups > My groups > "Group name" > Administration`
+
+Course owners and everyone else who may open the [Members management](../../learningresources/Members_management.md#section_groups) of a course also manage the groups of this course. They open a group with a click on its name, and the menu of the group shows them the entry "Administration", even if they are not a member of the group:<br>
+`Course > Administration > Members management > Groups`
 
 ![Administration menu entry of a group opened, next to it the tabs of the group administration](../assets/Gruppe_173a_en.png){ class="shadow lightbox" title="Administration of a group" }
 
@@ -13,11 +16,16 @@ In the tabs of the group administration you can:
   * in the tab "Courses", link the group to courses,
   * in the tab "Share", define how people sign up themselves, and share the group via LTI,
   * in the tab "Group Life Cycle", set the group inactive, delete or reactivate it,
-  * in the tab "Options", as a person with an administrative role, allow the coaches to send invitations and to share via LTI.
+  * in the tab "Options", as an administrator or group manager, allow the coaches to send invitations and to share via LTI.
 
 Which tabs you see depends on your role and on the group. The conditions are given with each tab.
 
-You edit several groups together or delete a group in the list of groups: [Group Management](../../area_modules/Group_Management.md)
+Whoever sees the entry "Administration" sees two more entries below it, depending on the group:
+
+* **Booking orders**: If a person signs up for the group themselves via an offer, OpenOlat lists this as a booking order. Here you see all booking orders of the group, each with its [status](../../learningresources/Offer_Types.md#order_status). The entry appears as soon as the group has an offer in the ["Share" tab](#booking).
+* **Invitations**: Here you see all people without an OpenOlat account who have received an invitation to the group via "Invite external members", see ["Members" tab](#member_list). The entry appears as soon as the group has at least one invitation.
+
+You edit or delete several groups at once in the list of groups: [Group Management](../../area_modules/Group_Management.md)
 
 ## Tab Description
 
@@ -31,33 +39,34 @@ For copying, the tab also shows the "Link to this group" and the link to the "Vi
 
 ## Tab Tools  {: #tools}
 
-In the tab "Tools" you equip the group with tools for collaboration. Each tool you switch on appears with its icon in the menu of the group on the left.
+In the tab "Tools" you equip the group with tools for collaboration. A click on the checkbox of a tool switches it on or off. OpenOlat applies the choice immediately, and each tool you switch on appears with its icon in the menu of the group on the left:<br>
+`Groups > My groups > "Group name" > Administration > Tab "Tools"`
 
 !!! info "Important"
 
-    The system administration defines which tools are available. "Information for members", "E-mail", "Folder" and "Forum" are always available. Calendar, chat, wiki, portfolio, OpenMeetings, Adobe Connect, BigBlueButton, Microsoft Teams and Zoom only appear if the corresponding module is switched on and, where the module requires it, released for groups. If a tool is missing, contact the administrators of your OpenOlat instance.
+    The system administration defines which tools are available. "Information for members", "E-mail", "Folder" and "Forum" are always available. Calendar, chat, wiki, portfolio, OpenMeetings, Adobe Connect, BigBlueButton, Microsoft Teams and Zoom only appear if the corresponding module is switched on and, where the module requires it, released for groups. If a tool is missing, contact the OpenOlat administrators of your organisation.
 
 The following tools are available:
 
 Tool | | Description
 ---|---|---
-:o_icon_o_icon_news: | Information for members| If "Information for members" is switched on, you define whether only coaches or also participants create messages. Every person can edit their own messages. As a coach, you edit and delete all messages.
-:o_icon_o_co_icon:| E-mail| If "E-mail" is switched on, participants can also send messages to selected coaches, participants or to all.
-:o_icon_o_calendar_icon: | Calendar| With a calendar you enter common dates of the group. You define whether only coaches or all members create entries. General information about the calendar is on the page [User tools: Calendar](../../personal_menu/Calendar.md).
-:o_icon_o_bc_icon: | Folder| With a folder the members exchange files. Depending on the configuration by the system administrators, they can also edit office documents together. Once the folder is switched on and saved, you define who can upload and create files.
+:o_icon_o_icon_news: | Information for members| If "Information for members" is switched on, you define further down in the tab whether only coaches or also participants create messages. Every person can edit their own messages. As a coach, you edit and delete all messages.
+:o_icon_o_co_icon:| E-mail| If "E-mail" is switched on, all members send messages to selected coaches, participants or to all via the entry "E-mail" in the menu of the group.
+:o_icon_o_calendar_icon: | Calendar| With a calendar you enter common dates of the group. Under "Calendar write permission" further down in the tab, you define whether only coaches or all members create entries. General information about the calendar is on the page [User tools: Calendar](../../personal_menu/Calendar.md).
+:o_icon_o_bc_icon: | Folder| With a folder the members exchange files. Depending on the configuration by the system administrators, they can also edit office documents together. Once the folder is switched on, you define further down in the tab under "Folder write permission" who can upload and create files.
 :o_icon_o_fo_icon:| Forum| With the forum all members exchange ideas at different times. As coach of the group, you edit and delete posts and write new ones.
-:o_icon_o_icon_chat: | Chat| With the chat the members write to each other in real time. There you also see which other members are currently logged in to OpenOlat.
+:o_icon_o_icon_chat: | Chat| With the chat the members write to each other in real time. In the chatroom, the list "Participants" shows who currently has the chatroom open.
 :o_icon_o_wiki_icon: | Wiki| With a wiki the members create content together. How to work with a wiki is described on the page [Wiki](../../learningresources/Wiki.md).
 :o_icon_o_ep_icon: | ePortfolio| With a [portfolio](../../area_modules/Portfolio_General_Information.md) 2.0 the members work together on a portfolio. It is not a portfolio for an assessment.
-:material-monitor: | OpenMeetings| If OpenMeetings is switched on and saved, a virtual meeting room is available to the group. It works similarly to the [Course Element "OpenMeetings"](../../learningresources/Course_Element_OpenMeetings.md).
+:material-monitor: | OpenMeetings| If OpenMeetings is switched on, a virtual meeting room is available to the group. It works similarly to the [Course Element "OpenMeetings"](../../learningresources/Course_Element_OpenMeetings.md).
 :material-monitor: | Adobe Connect| With Adobe Connect a virtual meeting room is available to the group. It works similarly to the [Course Element "Adobe Connect"](../../learningresources/Course_Element_Adobe_Connect.md) [:octicons-tag-16:{ title="from Release 14.0 (OO-3889)" }](https://track.frentix.com/issue/OO-3889).
-:material-monitor: | BigBlueButton| With BigBlueButton several BigBlueButton rooms are available to the group. They work similarly to the [Course Element "BigBlueButton"](../../learningresources/bigbluebutton/index.md). In the group, only the room templates released for groups are available. They may differ from the room templates in courses. If a member has the role coach, course owner, author or administrator in OpenOlat, further room templates may be available to this person.
-:material-monitor: | Microsoft Teams| With Microsoft Teams several rooms are available to the group. They work similarly to the [Course Element "Microsoft Teams"](../../learningresources/Course_Element_Microsoft_Teams.md).
+:material-monitor: | BigBlueButton| With BigBlueButton several BigBlueButton rooms are available to the group. They work similarly to the [Course Element "BigBlueButton"](../../learningresources/bigbluebutton/index.md). In the group, only the room templates released for groups are available. They may differ from the room templates in courses. Coaches of the group and people with the role author, learning resource manager or administrator also see the room templates that the system administration has released for these roles.
+:material-monitor: | Microsoft Teams| With Microsoft Teams several rooms are available to the group. Under "Manage Online-Meetings" further down in the tab, you define whether all members or only the coaches create online meetings. The rooms work similarly to the [Course Element "Microsoft Teams"](../../learningresources/Course_Element_Microsoft_Teams.md).
 :material-monitor: | Zoom| With Zoom a Zoom meeting is available to the group. It works similarly to the [Course Element "Zoom"](../../learningresources/zoom/index.md) [:octicons-tag-16:{ title="from Release 17.0.0 (OO-6189)" }](https://track.frentix.com/issue/OO-6189).
 
 Each tool can only be added once to a group. A group therefore never has two folders, wikis or forums. If you need several tools of the same kind, use a course instead of a group.
 
-How the members use the tools is described on the page [Using Group Tools](../Using_Group_Tools.md).
+How the members use the tools is described on the page [Group tools](../Using_Group_Tools.md).
 
 ## Tab Members  {: #members}
 
@@ -65,11 +74,11 @@ In the tab "Members" you determine who belongs to the group and who sees the mem
 
 ### Display members {: #display_members}
 
-If "Members can see coaches" or "Members can see participants" is switched on, the entry "Members" appears in the menu of the group. There the members see the people of the role you switched on.
+If "Members can see coaches", "Members can see participants" or "Members can see waiting list" is switched on, the entry "Members" appears in the menu of the group. There the members see the lists you switched on.
 
 With "All users can see coaches" and "All users can see participants" you also show the list on the visiting card of the group, which all users see.
 
-If the group has a waiting list, you define with "Members can see waiting list" and "All users can see the waiting list" who sees the waiting list.
+If the group has a waiting list ("Description" tab), you define with "Members can see waiting list" and "All users can see the waiting list" who sees the waiting list.
 
 With "Members can download the list of members" you allow the members to download the list as an Excel file and to print it.
 
@@ -168,6 +177,8 @@ The tab only exists if the system administration has defined for invitations or 
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Members management >](../../learningresources/Members_management.md)<br>
+[Offer types >](../../learningresources/Offer_Types.md)<br>
 [Group Management >](../../area_modules/Group_Management.md)<br>
 [User tools: Calendar >](../../personal_menu/Calendar.md)<br>
 [Wiki >](../../learningresources/Wiki.md)<br>
@@ -177,10 +188,9 @@ The tab only exists if the system administration has defined for invitations or 
 [Course Element "BigBlueButton" >](../../learningresources/bigbluebutton/index.md)<br>
 [Course Element "Microsoft Teams" >](../../learningresources/Course_Element_Microsoft_Teams.md)<br>
 [Course Element "Zoom" >](../../learningresources/zoom/index.md)<br>
-[Using Group Tools >](../Using_Group_Tools.md)<br>
+[Group tools >](../Using_Group_Tools.md)<br>
 [Leave a group >](../Leave_a_Group.md)<br>
 [Become a group member >](../Group_Membership.md)<br>
-[Members management >](../../learningresources/Members_management.md)<br>
 [Configure LTI access to a group >](../LTI_Share_groups.md)<br>
 [Automatic Group Life Cycle >](../../../manual_admin/administration/Automatic_Group_Lifecycle.md)
 

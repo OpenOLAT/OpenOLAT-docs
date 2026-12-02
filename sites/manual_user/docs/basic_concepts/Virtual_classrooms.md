@@ -65,7 +65,7 @@ As soon as the respective virtual classroom is activated in the system administr
 **Further reading**<br>
 [External Tools: Overview >](../../manual_admin/administration/External_Tools_-_Administration/index.md)<br>
 [Course elements at a glance >](../learningresources/Course_Elements/index.md)<br>
-[Using Group Tools >](../groups/Using_Group_Tools.md)
+[Group tools >](../groups/Using_Group_Tools.md)
 
 **youtube**<br>
 [Virtual classrooms at a glance](<https://www.youtube.com/embed/tTAujHOKnRs>)
