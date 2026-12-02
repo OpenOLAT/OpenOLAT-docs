@@ -12,6 +12,7 @@ With the following course elements you assess participants, either at the end (s
 * [LTI page](../learningresources/Course_Element_LTI_Page.md) (automatic assessment: the embedded external learning application sends the scores to OpenOlat if "Transfer score" is switched on in the course element)
 * [SCORM](../learningresources/Course_Element_SCORM_Learning_Content.md) (automatic assessment: the SCORM package transfers the score or "Passed" to OpenOlat)
 * [Test](../learningresources/Course_Element_Test/index.md) (automatic & manual assessment)
+* [Video task](../learningresources/Course_Element_Video_Task.md) (automatic & manual assessment, only in the mode "Test: Identify situations")
 * [Structure](../learningresources/Course_Element_Structure.md) (automatic assessment: combines the score and the passed status of other course elements)
 
 Refer to the chapter ["Test"](Test/index.md) for more information on creating and configuring tests.

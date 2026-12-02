@@ -198,6 +198,7 @@ Mit dem **Bewertungswerkzeug** können verschiedene **bewertbare Kursbausteine**
 * Integrierte externe Bausteine wie SCORM
 * Aufgabe und Gruppenaufgabe
 * Tests
+* Videoaufgabe, nur im Modus "Test: Situationen erkennen"
 
 Für Tests ist zusätzlich das Korrekturwerkzeug verfügbar, in dem die Tests auch fragenweise korrigiert werden können. Sie öffnen es im Bewertungswerkzeug:<br>
 `Kurs > Administration > Bewertungswerkzeug > Kursbaustein wählen > Tab "Teilnehmer:innen" > Button "Korrekturwerkzeug"`

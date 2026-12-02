@@ -197,6 +197,7 @@ The **assessment tool** can be used to assess various **assessable course elemen
 * Integrated external components such as SCORM
 * Task and group task
 * Tests
+* Video task, only in the mode "Test: Identify situations"
 
 For tests, the correction tool is also available, which allows you to grade tests question by question. You open it in the assessment tool:<br>
 `Course > Administration > Assessment tool > Select course element > Tab "Participants" > Button "Correction tool"`

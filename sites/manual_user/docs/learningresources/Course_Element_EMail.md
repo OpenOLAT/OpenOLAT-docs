@@ -14,7 +14,7 @@ Specialty / Note |
 
 
 
-The course element "E-mail" serves as a contact form: participants use it to write an e-mail to recipients you define in the course editor. The e-mail is sent by the person who fills in the form and clicks "Send".
+The course element "E-mail" serves as a contact form: participants use it to write an e-mail to recipients you define in the course editor. The e-mail is sent by the person who fills in the form and clicks "Send". Depending on the mail settings of the instance, the address of the OpenOlat instance appears as the sender instead, so that the e-mail is not rejected or sorted out as spam. A reply from the recipients still goes to the person who sent the form.
 
 You define the recipients in the course editor in the tab "Recipient". There are two ways, which you can also combine:
 

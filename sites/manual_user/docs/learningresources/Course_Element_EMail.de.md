@@ -14,7 +14,7 @@ Spezialität / Hinweis |
 
 
 
-Der Kursbaustein "E-Mail" dient als Kontaktformular: Teilnehmende schreiben darüber eine E-Mail an Empfänger:innen, die Sie im Kurseditor festlegen. Abgeschickt wird die E-Mail von der Person, die das Formular ausfüllt und auf "Senden" klickt.
+Der Kursbaustein "E-Mail" dient als Kontaktformular: Teilnehmende schreiben darüber eine E-Mail an Empfänger:innen, die Sie im Kurseditor festlegen. Abgeschickt wird die E-Mail von der Person, die das Formular ausfüllt und auf "Senden" klickt. Je nach Mail-Einstellungen der Instanz steht als Absender trotzdem die Adresse der OpenOlat-Instanz, damit die E-Mail nicht abgewiesen oder als Spam aussortiert wird. Eine Antwort der Empfänger:innen geht auch dann an die Person, die das Formular abgeschickt hat.
 
 Die Empfänger:innen legen Sie im Kurseditor im Tab "Empfänger" fest. Dafür gibt es zwei Wege, die Sie auch kombinieren können:
 

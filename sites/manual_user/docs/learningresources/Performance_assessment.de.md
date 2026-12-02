@@ -13,6 +13,7 @@ Mit den folgenden Kursbausteinen bewerten Sie Teilnehmende, abschliessend (summa
 * [LTI-Seite](../learningresources/Course_Element_LTI_Page.de.md) (automatische Bewertung: die eingebundene externe Lernapplikation sendet die Punkte an OpenOlat, wenn im Kursbaustein "Punkte übertragen" eingeschaltet ist)
 * [SCORM](../learningresources/Course_Element_SCORM_Learning_Content.de.md) (automatische Bewertung: das SCORM-Paket überträgt Punkte oder "Bestanden" an OpenOlat)
 * [Test](../learningresources/Course_Element_Test/index.de.md) (automatische & manuelle Bewertung)
+* [Videoaufgabe](../learningresources/Course_Element_Video_Task.de.md) (automatische & manuelle Bewertung, nur im Modus "Test: Situationen erkennen")
 * [Struktur](../learningresources/Course_Element_Structure.de.md) (automatische Bewertung: fasst die Punkte und den Bestanden-Status anderer Kursbausteine zusammen)
 
 Im Kapitel "[Tests erstellen](Test/index.de.md)" finden Sie weitere Informationen zur Erstellung und Konfiguration von Tests.
