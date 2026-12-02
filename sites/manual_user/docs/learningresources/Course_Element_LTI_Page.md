@@ -7,7 +7,7 @@ Name | LTI page
 ---------|----------
 Icon | :o_icon_o_lti_icon:
 Available since | Release 7.1 or earlier
-Functional group | Others
+Functional group | Other
 Purpose | Integration of external learning applications
 Assessable | yes
 Specialty / Note |

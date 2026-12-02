@@ -7,9 +7,9 @@ Name | Topic broker
 Icon | :o_icon_o_icon_topicbroker:
 Available since | Release 19
 Functional group | Administration and organisation
-Purpose | participants sign up themselves for working on particular topics
+Purpose | Independent sign-up of the participants for working on particular topics
 Assessable | no
-Speciality / Note | In contrast to the course elements "Topic assignment" and "Enrolment", all participants can select several topics with priorities in the topic broker. OpenOlat then creates assignments based on these topic and priority requests.
+Specialty / Note | In contrast to the course elements "Topic assignment" and "Enrolment", all participants can select several topics with priorities in the topic broker. OpenOlat then creates assignments based on these topic and priority requests.
 
 With the course element "Topic broker" you distribute topics fairly among the participants of a course. The enrolment takes place in two steps:<br>
 1. Step: All participants select the topics they would like to work on and set their priority.<br>

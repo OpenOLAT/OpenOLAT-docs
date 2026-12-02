@@ -7,7 +7,7 @@ Name | Link list
 ---------|----------
 Icon | :o_icon_o_ll_icon:
 Available since | Release 7.1 or earlier
-Functional group | Others
+Functional group | Other
 Purpose | Link collections within the course structure (course menu)
 Assessable | no
 Specialty / Note |

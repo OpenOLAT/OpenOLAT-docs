@@ -6,10 +6,10 @@ Name | Document
 ---------|----------
 Icon | :o_icon_o_filetype_file:
 Available since | Release 15.3
-Functional group | Knowledge Transfer
+Functional group | Knowledge transfer
 Purpose | Provision of various documents, also for joint editing
 Assessable | no
-Specialty / Note | For office documents, appropriate licenses are required for editing
+Specialty / Note | For Office documents, appropriate licenses are required for editing
 
 
 With the course element "Document" you embed a file in the course, for example a PDF file, an image or an Office document. Participants see the content directly in the course. As an owner of the course, you set up the course element in the course editor: `Course > Administration > Course editor`.

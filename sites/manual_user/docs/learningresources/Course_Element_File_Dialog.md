@@ -6,11 +6,11 @@
 Name | File dialog
 ---------|----------
 Icon | ![File dialog icon](assets/file_dialog_icon.png){ class=size24  }
-Available since | New edition with release 18.0
-Function group | Communication and collaboration
-Purpose of use | Combination of forum and folder for discussing documents
+Available since | New edition with Release 18.0
+Functional group | Communication and collaboration
+Purpose | Combination of forum and folder for discussing documents
 Assessable | no
-Speciality / Note |
+Specialty / Note |
 
 
 ## Operating principle / Usage

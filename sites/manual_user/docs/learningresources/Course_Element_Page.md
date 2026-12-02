@@ -6,7 +6,7 @@ Name | Page
 ---------|----------
 Icon | :o_icon_o_page_icon:
 Available since | Release 18
-Functional group | Knowledge Transfer
+Functional group | Knowledge transfer
 Purpose | Display of different content in a block-based layout
 Assessable | no
 Specialty / Note | Besides the course element Page, the block-based Content Editor is also available in the learning resource Form and in the entries of a binder in Portfolio 2.0.

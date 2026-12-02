@@ -7,10 +7,10 @@ Name | Selection
 ---------|----------
 Icon | :o_icon_o_icon_cns:
 Available since | Release 19.1
-Functional group | Others
+Functional group | Other
 Purpose | Selection of a certain number of course elements within the course structure (course menu) by the participants
 Assessable | no
-Speciality / Note | The course element can only be used in learning path courses.
+Specialty / Note | The course element can only be used in learning path courses.
 
 
 
@@ -34,12 +34,12 @@ The course element "Selection" is used in a similar way to the "Structure" cours
 **Step 1:**<br>
 As a participant, simply select the course element of the "Selection" type in your course. There you choose which of the suggested course elements you want to include in your course menu.
 
-![Course element "Selection" with four course elements offered for selection, one of them already selected](assets/course_element_selection_participant_choose_v1_de.png){ class="shadow lightbox" }
+![Course element "Selection" with four course elements offered for selection, one of them already selected](assets/course_element_selection_participant_choose_v1_de.png){ class="shadow lightbox" title="Course element Selection in the course view" }
 
 **Step 2:**<br>
 The selected course elements will then appear in your course menu and can be edited.
 
-![Course menu with the course element "Selection" and the two selected course elements below it](assets/course_element_selection_participant_selected_v1_de.png){ class="shadow lightbox" }
+![Course menu with the course element "Selection" and the two selected course elements below it](assets/course_element_selection_participant_selected_v1_de.png){ class="shadow lightbox" title="Course menu after the selection" }
 
 
 !!! info "Important"
@@ -52,9 +52,9 @@ The selected course elements will then appear in your course menu and can be edi
 Course participants will find the "Learning path" icon in the toolbar, where they can see which course elements they have already completed.
 As long as no selection has been made in a course element of the type "Selection", no course elements assigned to the selection element are displayed in the learning path tool. As soon as a selection has been made, the selected course elements are displayed.
 
-![Course toolbar with the "Learning path" icon highlighted](assets/course_element_selection_participant_learningpath_tool_v1_de.png){ class="shadow lightbox" }
+![Course toolbar with the "Learning path" icon highlighted](assets/course_element_selection_participant_learningpath_tool_v1_de.png){ class="shadow lightbox" title="Toolbar of the course" }
 
-![Learning path tool with the course element "Selection" and the two selected course elements below it](assets/course_element_selection_participant_learningpath_v1_de.png){ class="shadow lightbox" }
+![Learning path tool with the course element "Selection" and the two selected course elements below it](assets/course_element_selection_participant_learningpath_v1_de.png){ class="shadow lightbox" title="Learning path tool of a participant" }
 
 
 [Up (Participant perspective) ^](#selection_participant)<br>
@@ -88,7 +88,7 @@ This automatically set property **cannot** be changed by authors in the course e
 
 Later, during the course, this property is automatically changed individually according to the selection made by the participants.
 
-!["Learning path" tab of an assigned course element in the course editor with the execution set to "Excluded"](assets/course_element_selection_subordinate_path_v1_de.png){ class="shadow lightbox" }
+!["Learning path" tab of an assigned course element in the course editor with the execution set to "Excluded"](assets/course_element_selection_subordinate_path_v1_de.png){ class="shadow lightbox" title="Tab Learning path in the course editor" }
 
 
 ### Tab "Configuration" {: #selection_setup_tab_config}
@@ -96,7 +96,7 @@ Later, during the course, this property is automatically changed individually ac
 In the "Configuration" tab, you can specify how many course elements the participants must transfer from the suggestions to their personal course menu.
 This is mandatory information for course owners so that the "Selection" course element works. 
 
-!["Configuration" tab of the course element "Selection" with the field "Selections per participant"](assets/course_element_selection_config_v1_de.png){ class="shadow lightbox" }
+!["Configuration" tab of the course element "Selection" with the field "Selections per participant"](assets/course_element_selection_config_v1_de.png){ class="shadow lightbox" title="Tab Configuration in the course editor" }
 
 
 [Up (Perspective course owner) ^](#selection_setup)<br>
@@ -121,18 +121,18 @@ Before a selection is made, all selectable course elements have this status. Onc
 
 If the participant has selected the required number of course elements, the yellow triangle is no longer displayed.
 
-![Participant list of the course element "Selection" with detail view of a participant and yellow triangle for a still missing selection](assets/course_element_selection_coach1_v1_de.png){ class="shadow lightbox" }
+![Participant list of the course element "Selection" with detail view of a participant and yellow triangle for a still missing selection](assets/course_element_selection_coach1_v1_de.png){ class="shadow lightbox" title="Course element Selection in the coach view" }
 
 
 ### View of selected course elements in the learning path tool {: #selection_coaching_view_selected_elements}
 
 Coaches can display the learning paths of all course participants under the "Learning path" icon in the toolbar. Open the tool and select a participant.
 
-![Course toolbar with the "Learning path" icon highlighted, from the coach perspective](assets/course_element_selection_coach2_v1_de.png){ class="shadow lightbox" }
+![Course toolbar with the "Learning path" icon highlighted, from the coach perspective](assets/course_element_selection_coach2_v1_de.png){ class="shadow lightbox" title="Toolbar of the course in the coach view" }
 
 If no selection has yet been made by the course participant, no course elements will be displayed below the "Selection" course element. As soon as participants have made a selection, the selected course elements are also visible to coaches in their learning path tool.
 
-![Learning path of a participant from the coach perspective with the course element "Selection" and the two selected course elements below it](assets/course_element_selection_coach3_v1_de.png){ class="shadow lightbox" }
+![Learning path of a participant from the coach perspective with the course element "Selection" and the two selected course elements below it](assets/course_element_selection_coach3_v1_de.png){ class="shadow lightbox" title="Learning path tool in the coach view" }
 
 
 
@@ -148,7 +148,7 @@ Coaches and owners have the opportunity to edit the selection made by participan
 * All participants are displayed as coaches. Select a participant.
 * Click on the entry in the "Execution" column to open the pop-up for overwriting the execution setting.
 
-![Pop-up for overwriting the execution of a course element with the options "Mandatory" and "Optional"](assets/course_element_selection_coach_modify1_v1_de.png){ class="shadow lightbox" }
+![Pop-up for overwriting the execution of a course element with the options "Mandatory" and "Optional"](assets/course_element_selection_coach_modify1_v1_de.png){ class="shadow lightbox" title="Pop-up from the column Execution" }
 
 **Variant:**
 
@@ -156,7 +156,7 @@ Coaches and owners have the opportunity to edit the selection made by participan
 * Click on the 3 dots at the end of a line. The pop-up for overwriting the setting for execution opens. 
 * To completely reset, change all course elements to "Excluded". To do this, click on "Delete change". This will restore the original status.
 
-![Pop-up for overwriting the execution, opened via the 3 dots in the learning path tool](assets/course_element_selection_coach_modify2_v1_de.png){ class="shadow lightbox" }
+![Pop-up for overwriting the execution, opened via the 3 dots in the learning path tool](assets/course_element_selection_coach_modify2_v1_de.png){ class="shadow lightbox" title="Pop-up from the learning path tool" }
 
 
 [Up (Course coach) ^](#selection_coaching)<br>

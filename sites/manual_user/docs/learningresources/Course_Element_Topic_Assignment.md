@@ -7,8 +7,8 @@ Name | Topic assignment
 ---------|----------
 Icon | :o_icon_o_projectbroker_icon:
 Available since | Release 7.1 or earlier
-Functional group | Others
-Purpose | Invitation to tender, selection and coaching of topics to be worked on by the course participants
+Functional group | Other
+Purpose | Announcement, selection and supervision of topics to be worked on by the course participants
 Assessable | no
 Specialty / Note |
 
