@@ -100,7 +100,7 @@ With the E-Mail signature, OpenOlat appends the personal text of a person to the
 On a new installation the field "E-Mail signature" is already in the profile: the property "emailSignature" is active in the system configuration and included in the context of the profile. If the field is missing from the profile of your instance, its saved configuration differs from this. Then check two places in the system administration under:<br>
 `Administration > Customizing > User Properties`
 
-What a property and a context are is explained in the section [User properties](Customizing.md#user_properties).
+What a property and a context are is explained on the page [User Properties](Customizing_User_Properties.md#user_properties).
 
 **Step 1: Tab "Properties", activate the row "emailSignature"**
 
@@ -144,7 +144,7 @@ We recommend switching on only "Include" in this row. "Mandatory", "Admin only" 
 [Automatic Group Life Cycle >](Automatic_Group_Lifecycle.md)<br>
 [How do I use the language adaptation tool? >](../../manual_how-to/language_adaption_tool/language_adaption_tool.md)<br>
 [Personal Configuration: Profile >](../../manual_user/personal_menu/Profile/index.md)<br>
-[Customizing: Overview >](Customizing.md)
+[Customizing: User Properties >](Customizing_User_Properties.md)
 
 **Further reading**<br>
 [Core functions: Overview >](Core_functions/index.md)<br>

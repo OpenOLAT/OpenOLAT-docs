@@ -142,9 +142,9 @@ Der Name der Organisation erscheint, wenn "Suchmaschine veröffentlichen" einges
 
 Diese Seitentitel gelten im Web-Katalog. Der Katalog nach dem Login trägt die Titel "Katalog", "Katalog - Ebene" und "Katalog - Angebot", auch mit eingetragenem Namen der Organisation.
 
-Die Texte der Seitentitel und Beschreibungen ändern Sie für jede Sprache im [Sprachanpassungswerkzeug](Customizing.de.md#language_adaption_tool) im Paket `org.olat.modules.catalog.ui`. Die Übersetzungsschlüssel für die Seitentitel heissen `web.catalog.window.title.main` für Startseite und Suche, `web.catalog.window.title.taxonomy` für eine Microsite und `web.catalog.window.title.infos` für ein Angebot, die für die Beschreibungen heissen `web.catalog.meta.description` und `web.catalog.offer.meta.description`. Die Varianten mit der Endung `.without.organisation` gelten ohne Namen der Organisation. In den Texten stehen Platzhalter in geschweiften Klammern: Beim Seitentitel einer Microsite oder eines Angebots und bei der Beschreibung eines Angebots steht `{0}` für den Namen der Ebene oder des Angebots und `{1}` für den Namen der Organisation. In den übrigen Texten steht `{0}` für den Namen der Organisation. Lassen Sie die Platzhalter im Text stehen.
+Die Texte der Seitentitel und Beschreibungen ändern Sie für jede Sprache im [Sprachanpassungswerkzeug](Customizing_Language_Adaption_Tool.de.md#language_adaption_tool) im Paket `org.olat.modules.catalog.ui`. Die Übersetzungsschlüssel für die Seitentitel heissen `web.catalog.window.title.main` für Startseite und Suche, `web.catalog.window.title.taxonomy` für eine Microsite und `web.catalog.window.title.infos` für ein Angebot, die für die Beschreibungen heissen `web.catalog.meta.description` und `web.catalog.offer.meta.description`. Die Varianten mit der Endung `.without.organisation` gelten ohne Namen der Organisation. In den Texten stehen Platzhalter in geschweiften Klammern: Beim Seitentitel einer Microsite oder eines Angebots und bei der Beschreibung eines Angebots steht `{0}` für den Namen der Ebene oder des Angebots und `{1}` für den Namen der Organisation. In den übrigen Texten steht `{0}` für den Namen der Organisation. Lassen Sie die Platzhalter im Text stehen.
 
-Das Vorschaubild für Startseite, Suche und Microsites ohne eigenes Bild gehört zum Theme. Fehlt es dort, erscheinen Links zu diesen Seiten ohne Bild. Die Standard-Themes von OpenOlat bringen keines mit; ein Vorschaubild setzt ein eigenes Theme voraus. Wie das Bild ins Theme kommt, steht unter [Customizing: Abschnitt Layout](Customizing.de.md#layout).
+Das Vorschaubild für Startseite, Suche und Microsites ohne eigenes Bild gehört zum Theme. Fehlt es dort, erscheinen Links zu diesen Seiten ohne Bild. Die Standard-Themes von OpenOlat bringen keines mit; ein Vorschaubild setzt ein eigenes Theme voraus. Wie das Bild ins Theme kommt, steht unter [Customizing: Darstellung](Customizing_Layout.de.md#layout).
 
 <a id="web_catalog_course_code"></a>
 Für ein Angebot gibt OpenOlat Suchmaschinen zusätzlich strukturierte Daten weiter: maschinenlesbare Angaben im Code der Seite, die Suchmaschinen für ihre Trefferanzeige auswerten. Sie nennen unter anderem den Anbieter, also den Namen der Organisation, und das Kennzeichen des Kurses oder der Durchführung. Ein Kennzeichen, das nur intern verständlich ist, erscheint damit auch in diesen Daten. Das Kennzeichen eines Kurses legen Besitzer:innen fest unter:<br>
@@ -167,7 +167,8 @@ Das Kennzeichen einer [Durchführung](../../manual_user/area_modules/Course_Plan
 [Modul Organisationen >](Modules_Organisations.de.md)<br>
 [Modul Katalog >](Modules_Catalog_2.0.de.md)<br>
 [Modul Taxonomie >](Modules_Taxonomy.de.md)<br>
-[Customizing: Übersicht >](Customizing.de.md)<br>
+[Customizing: Sprachanpassungswerkzeug >](Customizing_Language_Adaption_Tool.de.md)<br>
+[Customizing: Darstellung >](Customizing_Layout.de.md)<br>
 [Course Planner: Durchführungen >](../../manual_user/area_modules/Course_Planner_Implementations.de.md)
 
 **Weiterführend**<br>

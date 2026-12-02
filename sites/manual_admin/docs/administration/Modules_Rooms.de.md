@@ -16,7 +16,7 @@ Das Modul wird von einer Person mit administrativer Rolle in der System-Administ
 
 ### Modulabhängigkeiten [:octicons-tag-16:{ title="ab Release 21.0.2 (OO-9641)" }](https://track.frentix.com/issue/OO-9641){:target="_blank"} {: #module_dependencies}
 
-Der Abschnitt «Modulabhängigkeiten» zeigt den Zustand der beiden Module, in denen Räume gebucht werden: «Course Planner» und «Termine / Absenzen». Je Modul steht dort «Aktiviert» oder «Deaktiviert». Beim Course Planner steht zusätzlich, welche Rollen den Bereich «Course Planner» in der Hauptnavigation erreichen, zum Beispiel «Kursplaner:innen, Produkt- und Elementbesitzer:innen, Zertifikatsprogrammbesitzer:innen». Diese Rollen legen Sie fest unter: [Customizing: Bereiche >](Customizing.de.md#sites)
+Der Abschnitt «Modulabhängigkeiten» zeigt den Zustand der beiden Module, in denen Räume gebucht werden: «Course Planner» und «Termine / Absenzen». Je Modul steht dort «Aktiviert» oder «Deaktiviert». Beim Course Planner steht zusätzlich, welche Rollen den Bereich «Course Planner» in der Hauptnavigation erreichen, zum Beispiel «Kursplaner:innen, Produkt- und Elementbesitzer:innen, Zertifikatsprogrammbesitzer:innen». Diese Rollen legen Sie fest unter: [Customizing: Bereiche >](Customizing_Sites.de.md#sites)
 
 Ist eines der beiden Module deaktiviert, entstehen dort keine Raumbuchungen. Die Raumverwaltung bleibt bedienbar, die Raumplanung führt dann aber keine Buchungen aus diesem Modul.
 
@@ -108,7 +108,7 @@ Dieselbe Ansicht erreichen Kursplaner:innen im Course Planner unter `Course Plan
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
-[Customizing: Übersicht >](Customizing.de.md)<br>
+[Customizing: Bereiche >](Customizing_Sites.de.md)<br>
 [Course Planner: Raumverwaltung >](../../manual_user/area_modules/Course_Planner_Rooms.de.md)
 
 **Weiterführend**<br>

@@ -71,7 +71,7 @@ Wenn die Installation läuft: Reports lesen, Lebenszyklen einrichten, Begriffe d
 
 [<i class="o_icon o_icon_start" aria-hidden="true"></i> Reports](administration/Reports.de.md){ .oo-mh-pcard__go }<br>
 [<i class="o_icon o_icon_start" aria-hidden="true"></i> Lebenszyklen](administration/Life_cycles_-_Administration/index.de.md){ .oo-mh-pcard__go }<br>
-[<i class="o_icon o_icon_start" aria-hidden="true"></i> Sprachanpassungswerkzeug](administration/Customizing.de.md#language_adaption_tool){ .oo-mh-pcard__go }<br>
+[<i class="o_icon o_icon_start" aria-hidden="true"></i> Sprachanpassungswerkzeug](administration/Customizing_Language_Adaption_Tool.de.md#language_adaption_tool){ .oo-mh-pcard__go }<br>
 [<i class="o_icon o_icon_start" aria-hidden="true"></i> REST API](administration/REST_API.de.md){ .oo-mh-pcard__go }
 
 </div>
@@ -158,7 +158,7 @@ Die ganze Checkliste nach dem Update, mit weiteren Punkten zur REST API, zu den 
 
     [:octicons-arrow-right-24: Startseite](administration/Landing_pages.de.md)
 
-    [:octicons-arrow-right-24: Customizing](administration/Customizing.de.md)
+    [:octicons-arrow-right-24: Customizing](administration/Customizing/index.de.md)
 
     [:octicons-arrow-right-24: Reports](administration/Reports.de.md)
 

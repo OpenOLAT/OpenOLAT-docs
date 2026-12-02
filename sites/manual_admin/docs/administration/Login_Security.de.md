@@ -56,7 +56,7 @@ Der Schutz prüft die Adressen, die Personen selbst eingeben:
 - Kalender, die per URL importiert werden, und ihr regelmässiger Abgleich, siehe [Kalender](../../manual_user/personal_menu/Calendar.de.md#add_to_list)
 - externe Blogs und Podcasts, siehe [Wie erstelle ich einen Blog?](../../manual_how-to/blog/blog.de.md#external_blog) und [Wie erstelle ich einen Podcast?](../../manual_how-to/podcast/podcast.de.md)
 - den Kursbaustein "Externe Seite" in der Darstellung "Eingebettet (Quelle verborgen)", siehe [Kursbaustein "Externe Seite"](../../manual_user/learningresources/Course_Element_External_Page.de.md)
-- die Bereiche "Externe Seite n°1" und "Externe Seite n°2" mit gewählter Checkbox "iFrame", siehe [Customizing](Customizing.de.md#sites)
+- die Bereiche "Externe Seite n°1" und "Externe Seite n°2" mit gewählter Checkbox "iFrame", siehe [Customizing: Bereiche](Customizing_Sites.de.md#sites)
 - LTI, Videos aus einer URL, die Prüfung eines Badges und Bilder aus dem Netz beim Markdown-Import in den Content Editor
 
 Für Autor:innen und Teilnehmende zeigt sich der Schutz beim Eintragen einer Adresse: OpenOlat weist eine Adresse aus dem internen Netz ab. Die Meldung nennt den Schutz nicht als Ursache, sie lautet gleich wie bei einer falschen Adresse oder einem Netzwerkfehler.
@@ -127,7 +127,7 @@ Im Tab "Medien-Server" legen Sie fest, von welchen Plattformen Personen Videos �
 [Wie erstelle ich einen Blog? >](../../manual_how-to/blog/blog.de.md)<br>
 [Wie erstelle ich einen Podcast? >](../../manual_how-to/podcast/podcast.de.md)<br>
 [Kursbaustein "Externe Seite" >](../../manual_user/learningresources/Course_Element_External_Page.de.md)<br>
-[Customizing: Übersicht >](Customizing.de.md)
+[Customizing: Bereiche >](Customizing_Sites.de.md)
 
 **Weiterführend**<br>
 [Login: Übersicht >](Login/index.de.md)<br>

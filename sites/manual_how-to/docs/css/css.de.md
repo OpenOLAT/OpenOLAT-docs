@@ -160,6 +160,6 @@ Sollen die Überschriften angepasst werden, wählen Sie das Element `h2`. Auch h
 [Ablageordner >](../../manual_user/learningresources/Storage_folder.de.md)<br>
 [Gestalterische Möglichkeiten von Kursen und Kursbausteinen >](../../manual_user/learningresources/Design_possibilities_of_courses_and_course_elements.de.md)<br>
 [Kursbaustein "HTML-Seite" >](../../manual_user/learningresources/Course_Element_HTML_Page.de.md)<br>
-[Customizing: Übersicht >](../../manual_admin/administration/Customizing.de.md)
+[Customizing: Darstellung >](../../manual_admin/administration/Customizing_Layout.de.md)
 
 [Zum Seitenanfang ^](#custom_css)

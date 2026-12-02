@@ -208,7 +208,7 @@ Beim Export aller Testresultate trugen die PDF-Dateien bisher nur eine Nummer al
 * **REST API, Räume von Terminen (Breaking Change):** `.../lectureblocks/{key}/room` liefert und erwartet alle Raumbuchungen eines Termins als Array statt als Objekt; ohne Buchung antwortet `GET` mit `200` und leerem Array statt `204`. Der neue Endpunkt `GET /rm/bookings?lectureBlockKeys=` liefert die Buchungen für bis zu 500 Termine in einer Anfrage.
 * **REST API, Nutzungsbedingungen und Datenschutzerklärung:** lassen sich pro Kurs lesen und konfigurieren (:octicons-tag-24: Release 21.1.2)
 * **SSRF Mitigation:** Erfasste URLs, etwa von Kalendern oder Feeds, dürfen nicht mehr auf lokale oder interne Adressen zeigen. Neuinstallationen aktiv, bestehende per Opt-in.
-* **[Benutzer:innen-Attribute](https://docs.openolat.org/de/manual_admin/administration/Customizing/#user_properties){:target="_blank"}:**
+* **[Benutzer:innen-Attribute](https://docs.openolat.org/de/manual_admin/administration/Customizing_User_Properties/#user_properties){:target="_blank"}:**
     * «Zurücksetzen» bietet nur noch «Default» und «Minimal», berechnet aus der Systemkonfiguration. Neuinstallationen und «Default» schalten Skype, XING, LinkedIn und ICQ aus (:octicons-tag-24: Release 21.1.1)
     * Deaktivierte Attribute behalten ihre Verwendungskontexte. Die Spalte «Verwendungskontexte» zeigt die Anzahl, ein Filter und «Kontext hinzufügen» erleichtern die Zuordnung (:octicons-tag-24: Release 21.1.1)
 * **Login:** «Sitzung wiederherstellen» steht für Personen ohne eigene Wahl neu auf «Nein», nach dem Login öffnet sich die Startseite ohne Rückfrage (:octicons-tag-24: Release 21.1.1)
@@ -230,7 +230,7 @@ Beim Export aller Testresultate trugen die PDF-Dateien bisher nur eine Nummer al
     * [x] Regeln der Startseite prüfen: `Core-Konfiguration > Startseite`
     * [x] Audit-Log und Limite für Anfragen der REST API konfigurieren, die Limite gilt pro Cluster-Knoten: `Core-Konfiguration > REST API` (`restapi.auditlog.*`, `restapi.ratelimit.*`)
     * [x] SSRF Mitigation einschalten: `Login > Sicherheit` (`http.ssrf.protection.enabled`, erlaubte Ziele: `http.ssrf.allowed.addresses`, `http.ssrf.allowed.hosts`)
-    * [x] [Benutzer:innen-Attribute prüfen, Skype, XING, LinkedIn und ICQ sind standardmässig ausgeschaltet](https://docs.openolat.org/de/manual_admin/administration/Customizing/#user_properties_social_media){:target="_blank"}: `Customizing > Benutzer:innen-Attribute` (`user.properties.deactivated.default`) (:octicons-tag-24: Release 21.1.1)
+    * [x] [Benutzer:innen-Attribute prüfen, Skype, XING, LinkedIn und ICQ sind standardmässig ausgeschaltet](https://docs.openolat.org/de/manual_admin/administration/Customizing_User_Properties/#user_properties_social_media){:target="_blank"}: `Customizing > Benutzer:innen-Attribute` (`user.properties.deactivated.default`) (:octicons-tag-24: Release 21.1.1)
     * [x] [Debitorennummer aktivieren](https://docs.openolat.org/de/manual_admin/administration/Modules_Organisations/#customer_number){:target="_blank"}: `Module > Organisationen`
     * [x] Recht «Kreditpunkte anzeigen» vergeben, für Linienvorgesetzte und Ausbildungsverantwortliche: `Module > Organisationen`, für Rollen Person zu Person: `Module > Rolle Person zu Person`
     * [x] [Standardwerte der Anzeigeeinstellungen für die Infoseite setzen](https://docs.openolat.org/de/manual_admin/administration/Modules_Course_Planner/#default_settings){:target="_blank"}: `Module > Course Planner > Einstellungen` und `Module > Kurs`

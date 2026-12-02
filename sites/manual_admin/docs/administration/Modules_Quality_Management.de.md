@@ -60,6 +60,6 @@ Setzen Sie im Tab "Reihenfolge" in der Zeile "Qualitätsmanagement" die Checkbox
 [Bereiche und Module >](../../manual_user/area_modules/index.de.md)
 
 **Weiterführend**<br>
-[Customizing: Übersicht >](Customizing.de.md)
+[Customizing: Bereiche >](Customizing_Sites.de.md)
 
 [Zum Seitenanfang ^](#Modules_Quality_Management)

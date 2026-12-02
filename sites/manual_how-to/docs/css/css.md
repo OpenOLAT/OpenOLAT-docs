@@ -159,6 +159,6 @@ If the headings are to be adjusted, select the element `h2`. Here, too, all prop
 [Storage folder >](../../manual_user/learningresources/Storage_folder.md)<br>
 [Design possibilities of courses and course elements >](../../manual_user/learningresources/Design_possibilities_of_courses_and_course_elements.md)<br>
 [Course Element "HTML page" >](../../manual_user/learningresources/Course_Element_HTML_Page.md)<br>
-[Customizing: Overview >](../../manual_admin/administration/Customizing.md)
+[Customizing: Layout >](../../manual_admin/administration/Customizing_Layout.md)
 
 [To the top of the page ^](#custom_css)

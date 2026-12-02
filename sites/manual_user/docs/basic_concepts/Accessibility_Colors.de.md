@@ -29,6 +29,6 @@ Wir achten darauf, dass der Kontrast (insbesondere der Primärfarben) eine beson
 [WebAIM Contrast Checker >](https://webaim.org/resources/contrastchecker/)<br>
 [Barrierefreiheit: Grundsätze >](Accessibility_Principals.de.md)<br>
 [Lernressource: Video >](../learningresources/Learning_resource_Video.de.md)<br>
-[Customizing: Übersicht >](../../manual_admin/administration/Customizing.de.md)
+[Customizing: Darstellung >](../../manual_admin/administration/Customizing_Layout.de.md)
 
 [Zum Seitenanfang ^](#colors)

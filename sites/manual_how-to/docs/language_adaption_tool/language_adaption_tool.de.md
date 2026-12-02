@@ -265,6 +265,6 @@ Prüfen Sie Ihre Anpassungen deshalb nach einem grösseren Update. Die vollstän
 
 [Persönliche Konfiguration: Einstellungen >](../../manual_user/personal_menu/Settings.de.md)<br>
 [Core-Konfiguration: Übersicht >](../../manual_admin/administration/Core_functions/index.de.md)<br>
-[Customizing: Übersicht >](../../manual_admin/administration/Customizing.de.md)
+[Customizing: Sprachanpassungswerkzeug >](../../manual_admin/administration/Customizing_Language_Adaption_Tool.de.md)
 
 [Zum Seitenanfang ^](#how_to_use)

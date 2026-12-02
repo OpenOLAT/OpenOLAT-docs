@@ -56,6 +56,6 @@ In the tab "Order", in the row "Quality management", set the checkbox in the col
 [Sites and modules >](../../manual_user/area_modules/index.md)
 
 **Further reading**<br>
-[Customizing: Overview >](Customizing.md)
+[Customizing: Sites >](Customizing_Sites.md)
 
 [To the top of the page ^](#Modules_Quality_Management)

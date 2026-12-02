@@ -29,6 +29,6 @@ We make sure that the contrast (especially of the primary colors) enables partic
 [WebAIM Contrast Checker >](https://webaim.org/resources/contrastchecker/)<br>
 [Accessibility: Basic principles >](Accessibility_Principals.md)<br>
 [Learning resource: Video >](../learningresources/Learning_resource_Video.md)<br>
-[Customizing >](../../manual_admin/administration/Customizing.md)
+[Customizing: Layout >](../../manual_admin/administration/Customizing_Layout.md)
 
 [To the top of the page ^](#colors)

@@ -51,7 +51,7 @@ With "Copy to clipboard", you take the link into an e-mail. With "Show QR code",
 
 !!! note "Note"
 
-    System administrators find further information on configuring OpenOlat for guests on the pages "[Anonymous guests and external users](../../manual_admin/administration/Guest_and_invitation.md)" and "[Customizing](../../manual_admin/administration/Customizing.md)".
+    System administrators find further information on configuring OpenOlat for guests on the pages "[Anonymous guests and external users](../../manual_admin/administration/Guest_and_invitation.md)" and "[Customizing: Sites](../../manual_admin/administration/Customizing_Sites.md#sites)".
 
 ## Further information {: #further_information}
 
@@ -60,7 +60,7 @@ With "Copy to clipboard", you take the link into an e-mail. With "Show QR code",
 [Anonymous guests and external users >](../../manual_admin/administration/Guest_and_invitation.md)<br>
 [Navigation >](Navigation.md)<br>
 [Members management >](../learningresources/Members_management.md)<br>
-[Customizing: Overview >](../../manual_admin/administration/Customizing.md)
+[Customizing: Sites >](../../manual_admin/administration/Customizing_Sites.md)
 
 **Further reading**<br>
 [Access configuration >](../learningresources/Access_configuration.md)<br>

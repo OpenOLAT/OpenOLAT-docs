@@ -12,7 +12,7 @@ The page [Roles and their working areas](Roles_Home_Areas.md) shows which site o
 
 !!! info "Important"
 
-    The site "Portal" is switched off by default. If it is missing in your main navigation, the system administrators of your OpenOlat instance have not enabled it. They enable sites in the system administration: `Administration > Customizing > Sites`. More about this: [Customizing: Sites](../../manual_admin/administration/Customizing.md#sites)
+    The site "Portal" is switched off by default. If it is missing in your main navigation, the system administrators of your OpenOlat instance have not enabled it. They enable sites in the system administration: `Administration > Customizing > Sites`. More about this: [Customizing: Sites](../../manual_admin/administration/Customizing_Sites.md#sites)
 
 ## Global navigation {: #global_navigation}
 
@@ -90,7 +90,7 @@ OpenOlat applies your input in a form only when you click the button to save it.
 **Mentioned on this page**<br>
 [Personal Configuration: Settings >](../personal_menu/Settings.md)<br>
 [Roles and their working areas >](Roles_Home_Areas.md)<br>
-[Customizing: Overview >](../../manual_admin/administration/Customizing.md)<br>
+[Customizing: Sites >](../../manual_admin/administration/Customizing_Sites.md)<br>
 [Chat >](Chat.md)<br>
 [General information on the search >](Search_General/index.md)<br>
 [Personal menu >](../personal_menu/index.md)<br>

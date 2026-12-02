@@ -77,7 +77,7 @@ Der Abschnitt der Administration für das Erscheinungsbild und die Anpassung der
 
     **Englisch:** Customizing
 
-    [Im Handbuch lesen](../administration/Customizing.de.md) · [Sophia fragen](?sophia=Was%20ist%20%22Customizing%22%20in%20OpenOlat%20und%20wie%20richte%20ich%20das%20ein%3F)
+    [Im Handbuch lesen](../administration/Customizing/index.de.md) · [Sophia fragen](?sophia=Was%20ist%20%22Customizing%22%20in%20OpenOlat%20und%20wie%20richte%20ich%20das%20ein%3F)
 
 </div>
 
@@ -127,16 +127,21 @@ Die Installation läuft. Jetzt lohnt sich, was am Anfang noch nicht wichtig war:
 
 - **System:** [Info messages](../administration/System.de.md), [Aktive Sitzungen](../administration/System.de.md).
 - **Core-Konfiguration:** [Dateien und Ordner](../administration/Files_and_Folders.de.md), Audit-Log, Limite für Anfragen, [E-Mail-Postfach und Versand](../administration/E-Mail_Settings.de.md).
-- **Customizing:** [Systemlayout](../administration/Customizing.de.md), [Bereiche](../administration/Customizing.de.md).
+- **Customizing:** [Systemlayout](../administration/Customizing_Layout.de.md), [Bereiche](../administration/Customizing_Sites.de.md).
 
 ## Weiterführende Informationen {: #further_information}
 
+**Auf dieser Seite erwähnt**<br>
 [System >](../administration/System.de.md)<br>
 [Core-Konfiguration: Übersicht >](../administration/Core_functions/index.de.md)<br>
-[Customizing: Übersicht >](../administration/Customizing.de.md)<br>
+[Customizing: Übersicht >](../administration/Customizing/index.de.md)<br>
 [Startseite >](../administration/Landing_pages.de.md)<br>
 [Dateien und Ordner >](../administration/Files_and_Folders.de.md)<br>
 [E-Mail Einstellungen >](../administration/E-Mail_Settings.de.md)<br>
+[Customizing: Darstellung >](../administration/Customizing_Layout.de.md)<br>
+[Customizing: Bereiche >](../administration/Customizing_Sites.de.md)
+
+**Weiterführend**<br>
 [Glossar >](../../reference_glossary/glossary.de.md)
 
 [Zum Seitenanfang ^](#einrichten)

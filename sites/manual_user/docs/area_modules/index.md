@@ -20,7 +20,7 @@ Some entries in the list are named differently from the site they create: the en
 
 Besides the sites of the table below, four info pages and two external sites can be added as sites of their own. System administrators fill an info page with a course, an external site with a URL.
 
-How system administrators operate this list is described in the administration manual: [Customizing: Sites](../../manual_admin/administration/Customizing.md#sites).
+How system administrators operate this list is described in the administration manual: [Customizing: Sites](../../manual_admin/administration/Customizing_Sites.md#sites).
 
 
 ## Where the sites are described {: #areas}

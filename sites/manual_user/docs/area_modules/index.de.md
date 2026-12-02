@@ -20,7 +20,7 @@ Einzelne Einträge der Liste heissen anders als der Bereich, den sie erzeugen: d
 
 Neben den Bereichen der Tabelle unten lassen sich vier Infoseiten und zwei externe Seiten als eigener Bereich einhängen. Systemadministrator:innen belegen eine Infoseite mit einem Kurs, eine externe Seite mit einer URL.
 
-Wie Systemadministrator:innen diese Liste bedienen, beschreibt das Administrationshandbuch: [Customizing: Bereiche](../../manual_admin/administration/Customizing.de.md#sites).
+Wie Systemadministrator:innen diese Liste bedienen, beschreibt das Administrationshandbuch: [Customizing: Bereiche](../../manual_admin/administration/Customizing_Sites.de.md#sites).
 
 
 ## Wo die Bereiche beschrieben sind {: #areas}

@@ -16,7 +16,7 @@ Use the toggle "Module "Rooms"" to switch on the module. Only then do the segmen
 
 ### Module dependencies [:octicons-tag-16:{ title="from Release 21.0.2 (OO-9641)" }](https://track.frentix.com/issue/OO-9641){:target="_blank"} {: #module_dependencies}
 
-The section "Module dependencies" shows the state of the two modules in which rooms are booked: "Course Planner" and "Events / Absences". For each module it says "Enabled" or "Disabled". For the Course Planner it also says which roles reach the site "Course Planner" in the main navigation, for example "Course planners, product and element owners, certification program owners". You set these roles under: [Customizing: Sites >](Customizing.md#sites)
+The section "Module dependencies" shows the state of the two modules in which rooms are booked: "Course Planner" and "Events / Absences". For each module it says "Enabled" or "Disabled". For the Course Planner it also says which roles reach the site "Course Planner" in the main navigation, for example "Course planners, product and element owners, certification program owners". You set these roles under: [Customizing: Sites >](Customizing_Sites.md#sites)
 
 If one of the two modules is disabled, no room bookings arise there. Room management stays usable, but the room scheduling then lists no bookings from that module.
 
@@ -108,7 +108,7 @@ Course planners reach the same view in the Course Planner under `Course Planner 
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Customizing >](Customizing.md)<br>
+[Customizing: Sites >](Customizing_Sites.md)<br>
 [Course Planner: Room management >](../../manual_user/area_modules/Course_Planner_Rooms.md)
 
 **Further reading**<br>

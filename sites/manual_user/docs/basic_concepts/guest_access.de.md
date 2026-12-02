@@ -51,7 +51,7 @@ Mit "In Zwischenablage kopieren" übernehmen Sie den Link in eine E-Mail. Mit "Q
 
 !!! note "Hinweis"
 
-    Systemadministrator:innen finden auf den Seiten "[Anonyme Gäste und externe Benutzer:innen](../../manual_admin/administration/Guest_and_invitation.de.md)" sowie unter "[Customizing](../../manual_admin/administration/Customizing.de.md)" weitere Informationen zur Konfiguration von OpenOlat für Gäste.
+    Systemadministrator:innen finden auf den Seiten "[Anonyme Gäste und externe Benutzer:innen](../../manual_admin/administration/Guest_and_invitation.de.md)" sowie unter "[Customizing: Bereiche](../../manual_admin/administration/Customizing_Sites.de.md#sites)" weitere Informationen zur Konfiguration von OpenOlat für Gäste.
 
 ## Weiterführende Informationen {: #further_information}
 
@@ -60,7 +60,7 @@ Mit "In Zwischenablage kopieren" übernehmen Sie den Link in eine E-Mail. Mit "Q
 [Anonyme Gäste und externe Benutzer:innen >](../../manual_admin/administration/Guest_and_invitation.de.md)<br>
 [Navigation >](Navigation.de.md)<br>
 [Mitgliederverwaltung >](../learningresources/Members_management.de.md)<br>
-[Customizing: Übersicht >](../../manual_admin/administration/Customizing.de.md)
+[Customizing: Bereiche >](../../manual_admin/administration/Customizing_Sites.de.md)
 
 **Weiterführend**<br>
 [Zugangskonfiguration / Freigabe >](../learningresources/Access_configuration.de.md)<br>

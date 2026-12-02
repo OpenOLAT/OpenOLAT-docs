@@ -8,7 +8,7 @@ The questions can be shared with other people who also have access to the pool.
 
 The goal is the reuse of questions that have already been created: in tests, as a quiz question in an interactive video or in a course element of the "Page" type, by yourself or, after sharing, by other authors.
 
-You open the question bank in the main navigation. Which roles see it there is set by the system administration on the page [Sites](../../../manual_admin/administration/Customizing.md#sites) in the column "Access". With the default setting "Authors only", these are authors, administrators and principals. With the setting "Authors, question bank admins and members", question bank managers who are not also authors see it too. If the main navigation does not fit the width of the screen, the question bank appears in the "More" menu.
+You open the question bank in the main navigation. Which roles see it there is set by the system administration on the page [Sites](../../../manual_admin/administration/Customizing_Sites.md#sites) in the column "Access". With the default setting "Authors only", these are authors, administrators and principals. With the setting "Authors, question bank admins and members", question bank managers who are not also authors see it too. If the main navigation does not fit the width of the screen, the question bank appears in the "More" menu.
 
 ![Open menu More of the main navigation with the entry Question bank, on the left the four areas of the question bank, so you know where you open it and which areas it offers](../assets/question_bank_navigation1_v1_en.png){ class="shadow lightbox" title="Start page of the question bank · 2026.10.29" }
 

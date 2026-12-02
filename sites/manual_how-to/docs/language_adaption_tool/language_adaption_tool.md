@@ -265,6 +265,6 @@ For this reason, check your adaptations after a larger update. You find the comp
 
 [Personal Configuration: Settings >](../../manual_user/personal_menu/Settings.md)<br>
 [Core functions: Overview >](../../manual_admin/administration/Core_functions/index.md)<br>
-[Customizing: Overview >](../../manual_admin/administration/Customizing.md)
+[Customizing: Language adaptation tool >](../../manual_admin/administration/Customizing_Language_Adaption_Tool.md)
 
 [To the top of the page ^](#how_to_use)

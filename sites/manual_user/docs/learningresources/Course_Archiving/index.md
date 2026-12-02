@@ -166,7 +166,7 @@ An empty cell means that the person does not have the role of the sheet in that 
 
 Persons on the waiting list and deleted users are not included in the file.
 
-Which details of the person appear as columns is defined by the system administration under `Administration > Customizing > User Properties`, tab "Contexts". The administration manual explains what a context is under [Customizing](../../../manual_admin/administration/Customizing.md#user_properties_context).
+Which details of the person appear as columns is defined by the system administration under `Administration > Customizing > User Properties`, tab "Contexts". The administration manual explains what a context is under [Customizing: User Properties](../../../manual_admin/administration/Customizing_User_Properties.md#user_properties_context).
 
 The member list of the members management shows the same persons with one row per person. Its Excel export lists all groups and Course Planner elements of a person comma-separated in the column "Origin", without the role per group. More on this under [Excel export of the origin](../Members_management.md#origin_export).
 
@@ -247,7 +247,7 @@ Here the chat history can be exported as an xlsx file and also deleted.
 [Course Element "Check list" >](../Course_Element_Checklist.md)<br>
 [Course Element "Task" >](../Course_Element_Task/index.md)<br>
 [Course Planner: Overview >](../../area_modules/Course_Planner/index.md)<br>
-[Customizing: Overview >](../../../manual_admin/administration/Customizing.md)<br>
+[Customizing: User Properties >](../../../manual_admin/administration/Customizing_User_Properties.md)<br>
 [Course Element "Group Task" >](../Course_Element_Grouptask.md)<br>
 [Assessing tasks and group tasks >](../Assessing_tasks_and_group_tasks.md)<br>
 [Course Element "Topic assignment" >](../Course_Element_Topic_Assignment.md)<br>

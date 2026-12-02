@@ -208,7 +208,7 @@ Until now, when all test results were exported, the PDF files only had a number 
 * **REST API, rooms of events (Breaking Change):** `.../lectureblocks/{key}/room` returns and expects all room bookings of an event as an array instead of an object; without a booking, `GET` responds with `200` and an empty array instead of `204`. The new endpoint `GET /rm/bookings?lectureBlockKeys=` returns the bookings for up to 500 events in one request.
 * **REST API, terms of use and privacy policy:** can be read and configured per course (:octicons-tag-24: Release 21.1.2)
 * **SSRF Mitigation:** Entered URLs, for example of calendars or feeds, may no longer point to local or internal addresses. Active for new installations, opt-in for existing ones.
-* **[User properties](https://docs.openolat.org/en/manual_admin/administration/Customizing/#user_properties){:target="_blank"}:**
+* **[User properties](https://docs.openolat.org/en/manual_admin/administration/Customizing_User_Properties/#user_properties){:target="_blank"}:**
     * «Reset» only offers «Default» and «Minimal», calculated from the system configuration. New installations and «Default» switch off Skype, XING, LinkedIn and ICQ (:octicons-tag-24: Release 21.1.1)
     * Deactivated properties keep their contexts. The «Contexts» column shows their number, and a filter and «Add context» make assignment easier (:octicons-tag-24: Release 21.1.1)
 * **Login:** «Resume last session» is now set to «No» for persons without their own choice, and the landing page opens after login without a prompt (:octicons-tag-24: Release 21.1.1)
@@ -230,7 +230,7 @@ Until now, when all test results were exported, the PDF files only had a number 
     * [x] Check the rules of the landing page: `Core functions > Landing page`
     * [x] Configure the audit log and the rate limits of the REST API, the limit applies per cluster node: `Core functions > REST API` (`restapi.auditlog.*`, `restapi.ratelimit.*`)
     * [x] Switch on SSRF Mitigation: `Login > Security` (`http.ssrf.protection.enabled`, allowed targets: `http.ssrf.allowed.addresses`, `http.ssrf.allowed.hosts`)
-    * [x] [Check the user properties; Skype, XING, LinkedIn and ICQ are switched off by default](https://docs.openolat.org/en/manual_admin/administration/Customizing/#user_properties_social_media){:target="_blank"}: `Customizing > User Properties` (`user.properties.deactivated.default`) (:octicons-tag-24: Release 21.1.1)
+    * [x] [Check the user properties; Skype, XING, LinkedIn and ICQ are switched off by default](https://docs.openolat.org/en/manual_admin/administration/Customizing_User_Properties/#user_properties_social_media){:target="_blank"}: `Customizing > User Properties` (`user.properties.deactivated.default`) (:octicons-tag-24: Release 21.1.1)
     * [x] [Activate the customer number](https://docs.openolat.org/en/manual_admin/administration/Modules_Organisations/#customer_number){:target="_blank"}: `Modules > Organisations`
     * [x] Grant the right «View credit points», for line managers and education managers: `Modules > Organisations`, for roles user to user: `Modules > Role user to user`
     * [x] [Set the default values of the display settings for the Info page](https://docs.openolat.org/en/manual_admin/administration/Modules_Course_Planner/#default_settings){:target="_blank"}: `Modules > Course Planner > Settings` and `Modules > Course`

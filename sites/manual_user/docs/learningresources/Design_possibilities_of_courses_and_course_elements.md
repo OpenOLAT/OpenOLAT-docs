@@ -10,7 +10,7 @@ The presentation of a course and its built-in course elements can be configured 
 
 In the tab "Layout" of the course settings, you determine how the course looks and how participants move through it: `Course > Administration > Settings > Tab "Layout"`. You select a layout template, set the course navigation and determine the default style of the course elements.
 
-Which layout templates are available is determined by the system layout (theme) that applies to your entire OpenOlat instance. The "Default" template is always available. A uniform appearance for all courses (colors, fonts, logo) is therefore implemented centrally via a custom system layout, see [Layout](../../manual_admin/administration/Customizing.md#layout). For a single course, choose the option "Customize...": there you set the font and colors for text, headings, links, menu and toolbox and upload a logo. In addition, you can store your own CSS files in the "courseCSS" folder of the course [Storage folder](Storage_folder.md). They then appear in the selection as "from course folder". You open the storage folder under:<br>
+Which layout templates are available is determined by the system layout (theme) that applies to your entire OpenOlat instance. The "Default" template is always available. A uniform appearance for all courses (colors, fonts, logo) is therefore implemented centrally via a custom system layout, see [Layout](../../manual_admin/administration/Customizing_Layout.md#layout). For a single course, choose the option "Customize...": there you set the font and colors for text, headings, links, menu and toolbox and upload a logo. In addition, you can store your own CSS files in the "courseCSS" folder of the course [Storage folder](Storage_folder.md). They then appear in the selection as "from course folder". You open the storage folder under:<br>
 `Course > Administration > Files > Storage folder`
 
 In the "Navigation" section you can set the visibility of the menu and bread-crumb navigation. In learning path courses you also specify whether the icons and the path are displayed in the menu ("Display icons in menu", "Display path in menu"). Depending on the linear or flexible scenario, one or the other variant offers itself.
@@ -65,7 +65,7 @@ On the top course node and all structure course elements, further display settin
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Customizing: Overview >](../../manual_admin/administration/Customizing.md)<br>
+[Customizing: Layout >](../../manual_admin/administration/Customizing_Layout.md)<br>
 [Storage folder >](Storage_folder.md)
 
 **Further reading**<br>

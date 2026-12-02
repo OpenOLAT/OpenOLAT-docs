@@ -12,7 +12,7 @@ Die Seite [Rollen und ihre Arbeitsbereiche](Roles_Home_Areas.de.md) zeigt, in we
 
 !!! info "Wichtig"
 
-    Der Bereich "Portal" ist im Standard ausgeschaltet. Fehlt er in Ihrer Hauptnavigation, haben ihn die Systemadministrator:innen Ihrer OpenOlat-Instanz nicht freigegeben. Bereiche geben sie in der System-Administration frei: `Administration > Customizing > Bereiche`. Mehr dazu: [Customizing: Bereiche](../../manual_admin/administration/Customizing.de.md#sites)
+    Der Bereich "Portal" ist im Standard ausgeschaltet. Fehlt er in Ihrer Hauptnavigation, haben ihn die Systemadministrator:innen Ihrer OpenOlat-Instanz nicht freigegeben. Bereiche geben sie in der System-Administration frei: `Administration > Customizing > Bereiche`. Mehr dazu: [Customizing: Bereiche](../../manual_admin/administration/Customizing_Sites.de.md#sites)
 
 ## Globale Navigation {: #global_navigation}
 
@@ -90,7 +90,7 @@ Eingaben in einem Formular übernimmt OpenOlat erst, wenn Sie auf den Button zum
 **Auf dieser Seite erwähnt**<br>
 [Persönliche Konfiguration: Einstellungen >](../personal_menu/Settings.de.md)<br>
 [Rollen und ihre Arbeitsbereiche >](Roles_Home_Areas.de.md)<br>
-[Customizing: Übersicht >](../../manual_admin/administration/Customizing.de.md)<br>
+[Customizing: Bereiche >](../../manual_admin/administration/Customizing_Sites.de.md)<br>
 [Chat >](Chat.de.md)<br>
 [Allgemeines zur Suche >](Search_General/index.de.md)<br>
 [Persönliches Menü >](../personal_menu/index.de.md)<br>

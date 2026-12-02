@@ -80,6 +80,6 @@ Wer den Dokumentenpool öffnet, sieht auf der obersten Ebene die Infoseite. Hint
 [REST API >](REST_API.de.md)
 
 **Weiterführend**<br>
-[Customizing: Übersicht >](Customizing.de.md)
+[Customizing: Bereiche >](Customizing_Sites.de.md)
 
 [Zum Seitenanfang ^](#module_document_pool)

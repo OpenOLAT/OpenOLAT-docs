@@ -78,6 +78,6 @@ Whoever opens the document pool sees the info page on the top level. Add, for ex
 [REST API >](REST_API.md)
 
 **Further reading**<br>
-[Customizing: Overview >](Customizing.md)
+[Customizing: Sites >](Customizing_Sites.md)
 
 [To the top of the page ^](#module_document_pool)

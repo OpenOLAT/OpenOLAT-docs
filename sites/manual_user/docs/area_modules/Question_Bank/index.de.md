@@ -8,7 +8,7 @@ Die Fragen können mit anderen Personen, die auch Zugriff auf den Pool haben, ge
 
 Ziel ist die Wiederverwendung einmal erstellter Fragen: in Tests, als Quizfrage in einem interaktiven Video oder in einem Kursbaustein vom Typ "Seite", durch Sie selbst oder, nach einer Freigabe, durch andere Autor:innen.
 
-Den Fragenpool öffnen Sie in der Hauptnavigation. Welche Rollen ihn dort sehen, legt die System-Administration auf der Seite [Bereiche](../../../manual_admin/administration/Customizing.de.md#sites) in der Spalte "Zugang" fest. In der Standardeinstellung "Autor:innen" sind das Autor:innen, Administrator:innen und Principals. Mit der Einstellung "Autor:innen, Poolmitglieder und Poolverwalter:innen" sehen ihn auch Poolverwalter:innen, die nicht zugleich Autor:innen sind. Passt die Hauptnavigation nicht in die Breite des Bildschirms, steht der Fragenpool im Menü "Mehr".
+Den Fragenpool öffnen Sie in der Hauptnavigation. Welche Rollen ihn dort sehen, legt die System-Administration auf der Seite [Bereiche](../../../manual_admin/administration/Customizing_Sites.de.md#sites) in der Spalte "Zugang" fest. In der Standardeinstellung "Autor:innen" sind das Autor:innen, Administrator:innen und Principals. Mit der Einstellung "Autor:innen, Poolmitglieder und Poolverwalter:innen" sehen ihn auch Poolverwalter:innen, die nicht zugleich Autor:innen sind. Passt die Hauptnavigation nicht in die Breite des Bildschirms, steht der Fragenpool im Menü "Mehr".
 
 ![Geöffnetes Menü Mehr der Hauptnavigation mit dem Eintrag Fragenpool, links das Menü des Fragenpools mit seinen vier Bereichen, so finden Sie den Fragenpool und sehen, welche Bereiche er bietet](../assets/question_bank_navigation1_v2_de.png){ class="shadow lightbox" title="Startseite des Fragenpools · 2026.12.01" }
 

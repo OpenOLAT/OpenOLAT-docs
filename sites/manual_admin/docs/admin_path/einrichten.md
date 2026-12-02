@@ -77,7 +77,7 @@ The Administration section for the appearance and adaptation of the platform: Si
 
     **German:** Customizing
 
-    [Read in the manual](../administration/Customizing.md) · [Ask Sophia](?sophia=What%20is%20%22Customizing%22%20in%20OpenOlat%20and%20how%20do%20I%20set%20it%20up%3F)
+    [Read in the manual](../administration/Customizing/index.md) · [Ask Sophia](?sophia=What%20is%20%22Customizing%22%20in%20OpenOlat%20and%20how%20do%20I%20set%20it%20up%3F)
 
 </div>
 
@@ -127,16 +127,21 @@ The installation is running. Now the things that did not matter at the start pay
 
 - **System:** [Info messages](../administration/System.md), [Active sessions](../administration/System.md).
 - **Core configuration:** [Files and folders](../administration/Files_and_Folders.md), Audit log, Request limit, [E-mail inbox and outbox](../administration/E-Mail_Settings.md).
-- **Customizing:** [System layout](../administration/Customizing.md), [Sites](../administration/Customizing.md).
+- **Customizing:** [System layout](../administration/Customizing_Layout.md), [Sites](../administration/Customizing_Sites.md).
 
 ## Further information {: #further_information}
 
+**Mentioned on this page**<br>
 [System >](../administration/System.md)<br>
 [Core functions: Overview >](../administration/Core_functions/index.md)<br>
-[Customizing: Overview >](../administration/Customizing.md)<br>
+[Customizing: Overview >](../administration/Customizing/index.md)<br>
 [Landing pages >](../administration/Landing_pages.md)<br>
 [Files and folders >](../administration/Files_and_Folders.md)<br>
 [Email Settings >](../administration/E-Mail_Settings.md)<br>
+[Customizing: Layout >](../administration/Customizing_Layout.md)<br>
+[Customizing: Sites >](../administration/Customizing_Sites.md)
+
+**Further reading**<br>
 [Glossary >](../../reference_glossary/glossary.md)
 
 [To the top of the page ^](#einrichten)

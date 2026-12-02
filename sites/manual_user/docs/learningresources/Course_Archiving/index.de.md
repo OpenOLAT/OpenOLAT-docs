@@ -166,7 +166,7 @@ Eine leere Zelle heisst, dass die Person an dieser Stelle die Rolle des Blatts n
 
 Nicht in der Datei stehen Personen auf der Warteliste und gelöschte Benutzer:innen.
 
-Welche Angaben zur Person als Spalten erscheinen, legt die System-Administration fest, unter `Administration > Customizing > Benutzer:innen-Attribute`, Tab "Verwendungskontexte". Was ein Verwendungskontext ist, erklärt das Administrationshandbuch unter [Customizing](../../../manual_admin/administration/Customizing.de.md#user_properties_context).
+Welche Angaben zur Person als Spalten erscheinen, legt die System-Administration fest, unter `Administration > Customizing > Benutzer:innen-Attribute`, Tab "Verwendungskontexte". Was ein Verwendungskontext ist, erklärt das Administrationshandbuch unter [Customizing: Benutzer:innen-Attribute](../../../manual_admin/administration/Customizing_User_Properties.de.md#user_properties_context).
 
 Die Mitgliederliste der Mitgliederverwaltung zeigt dieselben Personen mit einer Zeile pro Person. Ihr Excel-Export nennt alle Gruppen und Elemente des Course Planner einer Person kommagetrennt in der Spalte "Herkunft", ohne die Rolle je Gruppe. Mehr dazu unter [Excel-Export der Herkunft](../Members_management.de.md#origin_export).
 
@@ -245,7 +245,7 @@ Hier kann der Chatverlauf als xlsx-Datei exportiert und auch gelöscht werden.
 [Kursbaustein "Checkliste" >](../Course_Element_Checklist.de.md)<br>
 [Kursbaustein "Aufgabe" >](../Course_Element_Task/index.de.md)<br>
 [Course Planner: Übersicht >](../../area_modules/Course_Planner/index.de.md)<br>
-[Customizing: Übersicht >](../../../manual_admin/administration/Customizing.de.md)<br>
+[Customizing: Benutzer:innen-Attribute >](../../../manual_admin/administration/Customizing_User_Properties.de.md)<br>
 [Kursbaustein "Gruppenaufgabe" >](../Course_Element_Grouptask.de.md)<br>
 [Aufgaben und Gruppenaufgaben bewerten >](../Assessing_tasks_and_group_tasks.de.md)<br>
 [Kursbaustein "Themenvergabe" >](../Course_Element_Topic_Assignment.de.md)<br>

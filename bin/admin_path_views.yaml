@@ -74,7 +74,7 @@ stations:
       en: System
     further:
       - manual_admin/docs/administration/Core_functions/index
-      - manual_admin/docs/administration/Customizing
+      - manual_admin/docs/administration/Customizing/index
       - manual_admin/docs/administration/Landing_pages
       - reference_glossary/docs/glossary
 

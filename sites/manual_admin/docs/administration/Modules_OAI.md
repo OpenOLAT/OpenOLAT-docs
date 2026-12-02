@@ -141,9 +141,9 @@ The organisation name appears if "Publish to search engines" is switched on and 
 
 These page titles apply in the web catalog. The catalog after login carries the titles "Catalog", "Catalog - Level" and "Catalog - Offer", even with an organisation name entered.
 
-You change the texts of the page titles and descriptions for each language in the [language adaptation tool](Customizing.md#language_adaption_tool) in the package `org.olat.modules.catalog.ui`. The translation keys for the page titles are `web.catalog.window.title.main` for the start page and the search, `web.catalog.window.title.taxonomy` for a microsite and `web.catalog.window.title.infos` for an offer; those for the descriptions are called `web.catalog.meta.description` and `web.catalog.offer.meta.description`. The variants ending in `.without.organisation` apply without an organisation name. The texts contain placeholders in curly brackets: in the page title of a microsite or an offer and in the description of an offer, `{0}` stands for the name of the level or the offer and `{1}` for the organisation name. In the other texts, `{0}` stands for the organisation name. Leave the placeholders in the text.
+You change the texts of the page titles and descriptions for each language in the [language adaptation tool](Customizing_Language_Adaption_Tool.md#language_adaption_tool) in the package `org.olat.modules.catalog.ui`. The translation keys for the page titles are `web.catalog.window.title.main` for the start page and the search, `web.catalog.window.title.taxonomy` for a microsite and `web.catalog.window.title.infos` for an offer; those for the descriptions are called `web.catalog.meta.description` and `web.catalog.offer.meta.description`. The variants ending in `.without.organisation` apply without an organisation name. The texts contain placeholders in curly brackets: in the page title of a microsite or an offer and in the description of an offer, `{0}` stands for the name of the level or the offer and `{1}` for the organisation name. In the other texts, `{0}` stands for the organisation name. Leave the placeholders in the text.
 
-The preview image for the start page, the search and microsites without their own image is part of the theme. If it is missing there, links to these pages appear without an image. The standard themes of OpenOlat do not include one; a preview image requires a theme of your own. How the image gets into the theme is described under [Customizing: Section Layout](Customizing.md#layout).
+The preview image for the start page, the search and microsites without their own image is part of the theme. If it is missing there, links to these pages appear without an image. The standard themes of OpenOlat do not include one; a preview image requires a theme of your own. How the image gets into the theme is described under [Customizing: Layout](Customizing_Layout.md#layout).
 
 <a id="web_catalog_course_code"></a>
 For an offer, OpenOlat additionally passes on structured data to search engines: machine-readable details in the code of the page that search engines evaluate for their results. Among other things, they name the provider, that is the organisation name, and the reference of the course or the implementation. A reference that is only understandable internally thus also appears in this data. Owners define the reference of a course under:<br>
@@ -166,7 +166,8 @@ The reference of an [implementation](../../manual_user/area_modules/Course_Plann
 [Module Organisations >](Modules_Organisations.md)<br>
 [Module Catalog >](Modules_Catalog_2.0.md)<br>
 [Module Taxonomy >](Modules_Taxonomy.md)<br>
-[Customizing: Overview >](Customizing.md)<br>
+[Customizing: Language adaptation tool >](Customizing_Language_Adaption_Tool.md)<br>
+[Customizing: Layout >](Customizing_Layout.md)<br>
 [Course Planner: Implementations >](../../manual_user/area_modules/Course_Planner_Implementations.md)
 
 **Further reading**<br>

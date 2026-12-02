@@ -100,7 +100,7 @@ Mit der E-Mail Signatur hängt OpenOlat den persönlichen Text einer Person an d
 Auf einer neuen Installation steht das Feld "E-Mail Signatur" bereits im Profil: Das Attribut "emailSignature" ist in der Systemkonfiguration aktiv und im Verwendungskontext des Profils enthalten. Fehlt das Feld im Profil Ihrer Instanz, weicht deren gespeicherte Konfiguration davon ab. Prüfen Sie dann zwei Stellen in der System-Administration unter:<br>
 `Administration > Customizing > Benutzer:innen-Attribute`
 
-Was ein Attribut und ein Verwendungskontext sind, erklärt der Abschnitt [Benutzer:innen-Attribute](Customizing.de.md#user_properties).
+Was ein Attribut und ein Verwendungskontext sind, erklärt die Seite [Benutzer:innen-Attribute](Customizing_User_Properties.de.md#user_properties).
 
 **Schritt 1: Tab "Attribute", Zeile "emailSignature" aktivieren**
 
@@ -144,7 +144,7 @@ Empfohlen ist, in dieser Zeile nur "Verwenden" einzuschalten. "Zwingend", "Nur A
 [Automatischer Gruppen-Lebenszyklus >](Automatic_Group_Lifecycle.de.md)<br>
 [Wie verwende ich das Sprachanpassungswerkzeug? >](../../manual_how-to/language_adaption_tool/language_adaption_tool.de.md)<br>
 [Persönliche Konfiguration: Profil >](../../manual_user/personal_menu/Profile/index.de.md)<br>
-[Customizing: Übersicht >](Customizing.de.md)
+[Customizing: Benutzer:innen-Attribute >](Customizing_User_Properties.de.md)
 
 **Weiterführend**<br>
 [Core-Konfiguration: Übersicht >](Core_functions/index.de.md)<br>

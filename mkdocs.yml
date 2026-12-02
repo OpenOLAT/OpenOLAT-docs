@@ -383,6 +383,7 @@ plugins:
           Knowledge transfer : Wissensvermittlung
           Knowledge assessment : Wissensüberprüfung
           Landing pages : Startseite
+          Language adaptation tool : Sprachanpassungswerkzeug
           Layout : Layout
           Learners : Lernende
           Learning Activities in Courses : Lernaktivitäten im Kurs
@@ -569,6 +570,7 @@ plugins:
           Shibboleth : Shibboleth
           Single choice : Single Choice
           Single Page : Einzelne Seite
+          Sites : Bereiche
           Sorting/order : Sortierung/Reihenfolge
           Start: Start
           Start screen : Startscreen
@@ -582,6 +584,7 @@ plugins:
           Surveys : Umfragen
           Survey statistics : Fragebogen Statistiken
           System : System
+          System registration : Systemregistrierung
           Table concept: Tabellenkonzept
           Task : Aufgabe
           Tasks and group tasks : Aufgaben und Gruppenaufgaben
@@ -620,6 +623,7 @@ plugins:
           Use : Verwenden
           User : Konto
           User management : Benutzerverwaltung
+          User Properties : Benutzer:innen-Attribute
           User manual: Benutzerhandbuch
           User tools : Persönliche Werkzeuge
           User types : Benutzertypen

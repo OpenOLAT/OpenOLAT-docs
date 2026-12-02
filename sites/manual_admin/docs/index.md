@@ -71,7 +71,7 @@ Once the installation is running: read reports, set up lifecycles, adapt the wor
 
 [<i class="o_icon o_icon_start" aria-hidden="true"></i> Reports](administration/Reports.md){ .oo-mh-pcard__go }<br>
 [<i class="o_icon o_icon_start" aria-hidden="true"></i> Lifecycles](administration/Life_cycles_-_Administration/index.md){ .oo-mh-pcard__go }<br>
-[<i class="o_icon o_icon_start" aria-hidden="true"></i> Language adaption tool](administration/Customizing.md#language_adaption_tool){ .oo-mh-pcard__go }<br>
+[<i class="o_icon o_icon_start" aria-hidden="true"></i> Language adaptation tool](administration/Customizing_Language_Adaption_Tool.md#language_adaption_tool){ .oo-mh-pcard__go }<br>
 [<i class="o_icon o_icon_start" aria-hidden="true"></i> REST API](administration/REST_API.md){ .oo-mh-pcard__go }
 
 </div>
@@ -158,7 +158,7 @@ The full checklist after the update, with further items on the REST API, user pr
 
     [:octicons-arrow-right-24: Landing pages](administration/Landing_pages.md)
 
-    [:octicons-arrow-right-24: Customizing](administration/Customizing.md)
+    [:octicons-arrow-right-24: Customizing](administration/Customizing/index.md)
 
     [:octicons-arrow-right-24: Reports](administration/Reports.md)
 

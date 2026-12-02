@@ -170,7 +170,7 @@ Whether the sites "My courses" and "Coaching Tool" appear in the main navigation
 Via the button "Open site settings" you go directly to the "Sites" page of the system administration:<br>
 `Administration > Customizing > Sites`
 
-There you define the order of the sites in the main navigation and for which roles they are visible. You can also deactivate the site "My courses" there. The Coaching tool cannot be deactivated in the standard configuration, because owners and coaches find their learning resources only there. More on this: [Customizing: Sites >](Customizing.md#sites)
+There you define the order of the sites in the main navigation and for which roles they are visible. You can also deactivate the site "My courses" there. The Coaching tool cannot be deactivated in the standard configuration, because owners and coaches find their learning resources only there. More on this: [Customizing: Sites >](Customizing_Sites.md#sites)
 
 !!! note "Access to the setting"
     Only system administrators can open and change this page.
@@ -202,7 +202,7 @@ Course owners overwrite the setting for their course under:<br>
 [Access configuration >](../../manual_user/learningresources/Access_configuration.md)<br>
 [General Information >](../../manual_user/learningresources/General_Information/index.md)<br>
 [Sites and modules >](../../manual_user/area_modules/index.md)<br>
-[Customizing: Overview >](Customizing.md)
+[Customizing: Sites >](Customizing_Sites.md)
 
 **Further reading**<br>
 [Coaching - Overview >](../../manual_user/area_modules/Coaching/index.md)<br>

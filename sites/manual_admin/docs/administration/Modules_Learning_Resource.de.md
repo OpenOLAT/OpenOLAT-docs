@@ -170,7 +170,7 @@ Ob die Bereiche "Meine Kurse" und "Coaching Werkzeug" in der Hauptnavigation ers
 Über den Button "Bereichseinstellungen öffnen" gelangen Sie direkt zur Seite "Bereiche" der System-Administration:<br>
 `Administration > Customizing > Bereiche`
 
-Dort legen Sie die Reihenfolge der Bereiche in der Hauptnavigation fest und bestimmen, für welche Rollen sie sichtbar sind. Den Bereich "Meine Kurse" können Sie dort auch deaktivieren. Das Coaching Werkzeug lässt sich in der Standardkonfiguration nicht deaktivieren, weil Besitzer:innen und Betreuer:innen ihre Lernressourcen nur dort finden. Mehr dazu: [Customizing: Bereiche >](Customizing.de.md#sites)
+Dort legen Sie die Reihenfolge der Bereiche in der Hauptnavigation fest und bestimmen, für welche Rollen sie sichtbar sind. Den Bereich "Meine Kurse" können Sie dort auch deaktivieren. Das Coaching Werkzeug lässt sich in der Standardkonfiguration nicht deaktivieren, weil Besitzer:innen und Betreuer:innen ihre Lernressourcen nur dort finden. Mehr dazu: [Customizing: Bereiche >](Customizing_Sites.de.md#sites)
 
 !!! note "Zugang zur Einstellung"
     Nur Systemadministrator:innen können diese Seite aufrufen und ändern.
@@ -202,7 +202,7 @@ Kursbesitzer:innen überschreiben die Einstellung für ihren Kurs unter:<br>
 [Zugangskonfiguration / Freigabe >](../../manual_user/learningresources/Access_configuration.de.md)<br>
 [Allgemeines >](../../manual_user/learningresources/General_Information/index.de.md)<br>
 [Bereiche und Module >](../../manual_user/area_modules/index.de.md)<br>
-[Customizing: Übersicht >](Customizing.de.md)
+[Customizing: Bereiche >](Customizing_Sites.de.md)
 
 **Weiterführend**<br>
 [Coaching - Übersicht >](../../manual_user/area_modules/Coaching/index.de.md)<br>

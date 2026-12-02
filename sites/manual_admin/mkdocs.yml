@@ -88,7 +88,15 @@ nav:
       - Analytics module: "administration/Analytics_module.md"
       - AI module: "administration/External_Tools_AI.md"
 
-    - Customizing: "administration/Customizing.md"
+    - Customizing:
+      - "administration/Customizing/index.md"
+      - "administration/Customizing_Layout.md"
+      - Imprint: "administration/Customizing_Imprint.md"
+      - Help: "administration/Customizing_Help.md"
+      - Language adaptation tool: "administration/Customizing_Language_Adaption_Tool.md"
+      - System registration: "administration/Customizing_System_Registration.md"
+      - User Properties: "administration/Customizing_User_Properties.md"
+      - Sites: "administration/Customizing_Sites.md"
 
   - User management:
     - usermanagement/index.md
