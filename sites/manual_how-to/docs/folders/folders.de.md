@@ -134,7 +134,7 @@ Ordner sehen in OpenOlat überall gleich aus und funktionieren gleich. Diese Fun
 - **Drag & Drop + Multi-Upload:** Mehrere Dateien gleichzeitig per Maus auf das Zielfeld ziehen.
 - **Massen-Aktionen:** Über Checkboxen mehrere Einträge auswählen und gemeinsam bearbeiten.
 - **Erstellen im Ordner:** Dokumente (OnlyOffice: Word/Excel/PowerPoint, Diagramme, Whiteboard, HTML …), Unterordner, Video- und Audioaufnahmen.
-- **Metadaten & Lizenzen:** Beschreibung, Sperre, Lizenzangaben (z. B. Creative Commons), "Anzahl Ansichten" (zählt Downloads, nicht die Anzeige im Browser) und "Externer Link zu dieser Ressource" je Datei. Bearbeiten kann die Metadaten, wer im Ordner Dateien hochladen und bearbeiten darf. Was "Anzahl Ansichten" genau zählt, steht unter [Metadaten](../../manual_user/basic_concepts/Search_General/index.de.md#metadata).
+- **Metadaten & Lizenzen:** Beschreibung, Sperre, Lizenzangaben (z. B. Creative Commons), "Anzahl Ansichten" (zählt Downloads, nicht die Anzeige im Browser) und "Externer Link zu dieser Ressource" je Datei. Bearbeiten kann die Metadaten, wer im Ordner Dateien hochladen und bearbeiten darf. Was "Anzahl Ansichten" genau zählt, steht unter [Metadaten](../../manual_user/basic_concepts/Folder_Concept/Folder_Files.de.md#metadata).
 - **Papierkorb:** Gelöschtes wandert in den Papierkorb; die automatische Löschfrist setzen Systemadministrator:innen.
 - **Quota / Speicherlimit:** Begrenzung pro Datei und pro Ordner, siehe [Speicherplatz (Quota)](#quota). Gilt auch bei WebDAV-Upload.
 
@@ -160,7 +160,7 @@ Nutzen Sie **Ressourcenordner** für mehrfach verwendete Dateien, statt sie in j
 
 ## Welche Ordner gibt es?
 
-Siehe auch [Ordnerkonzept >](../../manual_user/basic_concepts/Folder_Concept.de.md)
+Siehe auch [Ordnerkonzept >](../../manual_user/basic_concepts/Folder_Concept/index.de.md)
 
 ### 1. Kursbaustein "Ordner"
 
@@ -354,9 +354,9 @@ Denken Sie auch daran, dass die Grösse der einzelnen Dateien und der Gesamtspei
 
 **Auf dieser Seite erwähnt**<br>
 [Wie erstelle ich meinen ersten OpenOlat-Kurs? >](../my_first_course/my_first_course.de.md)<br>
-[Allgemeines zur Suche >](../../manual_user/basic_concepts/Search_General/index.de.md)<br>
+[Dateien in Ordner >](../../manual_user/basic_concepts/Folder_Concept/Folder_Files.de.md)<br>
 [Mit welchen Massnahmen kann ich den Speicherverbrauch reduzieren? >](../reduce_storage_consumption/reduce_storage_consumption.de.md)<br>
-[Ordnerkonzept >](../../manual_user/basic_concepts/Folder_Concept.de.md)<br>
+[Ordnerkonzept >](../../manual_user/basic_concepts/Folder_Concept/index.de.md)<br>
 [Kursbaustein "Ordner" >](../../manual_user/learningresources/Course_Element_Folder.de.md)<br>
 [Kursbaustein "Teilnehmer:innen Ordner" >](../../manual_user/learningresources/Course_Element_Participant_Folder.de.md)<br>
 [Kursbaustein "Aufgabe" >](../../manual_user/learningresources/Course_Element_Task/index.de.md)<br>

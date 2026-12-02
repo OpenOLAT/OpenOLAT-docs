@@ -50,6 +50,6 @@ Mit der Suche können Sie gezielt nach Einträgen suchen. Die ausgewählten Filt
 [Autorenbereich - Übersicht >](../area_modules/Authoring/index.de.md)<br>
 [Coaching - Kurse >](../area_modules/Coaching_Courses.de.md)<br>
 [Allgemeines zur Suche >](Search_General/index.de.md)<br>
-[Ordnerkonzept >](Folder_Concept.de.md)
+[Ordnerkonzept >](Folder_Concept/index.de.md)
 
 [Zum Seitenanfang ^](#tables)

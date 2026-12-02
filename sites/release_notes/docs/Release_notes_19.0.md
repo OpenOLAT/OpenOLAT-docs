@@ -33,7 +33,7 @@ Since release 18.2, over 115 new features and improvements have been added to Op
 
 ### Redesign folder component
 
-Bye, bye 20-year-old code base: the completely [redesigned folder component](../manual_user/basic_concepts/Folder_Concept.md){:target="_blank”} with a new look and feel offers more than just a file collection.
+Bye, bye 20-year-old code base: the completely [redesigned folder component](../manual_user/basic_concepts/Folder_Concept/index.md){:target="_blank”} with a new look and feel offers more than just a file collection.
 
 Drag-and-drop support makes it easy to upload single or multiple files at the same time, and the folder-wide search function allows you to quickly find the file you want.
 

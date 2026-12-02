@@ -9,8 +9,8 @@ In courses and groups, you store files in folders, for example in the storage fo
 
 **Examples:**
 
-* [Storage folder of a course >](Folder_Concept.md#storage_folder)
-* [Group folder >](Folder_Concept.md#group_folder)
+* [Storage folder of a course >](Folder_Concept/Folder_Types.md#storage_folder)
+* [Group folder >](Folder_Concept/Folder_Types.md#group_folder)
 
 
 
@@ -42,7 +42,7 @@ Learning resources such as blog, wiki, test or form store their media files in t
 
 **Mentioned on this page**<br>
 [Files and folders >](../../../manual_admin/administration/Files_and_Folders.md)<br>
-[Folder concept >](Folder_Concept.md)<br>
+[Folder types >](Folder_Concept/Folder_Types.md)<br>
 [Content Editor >](Content_Editor/index.md)<br>
 [Media Center Concept >](Media_Center_Concept/index.md)<br>
 [Content Editor: Add content >](Content_Editor/Editor_Add_Content.md)<br>

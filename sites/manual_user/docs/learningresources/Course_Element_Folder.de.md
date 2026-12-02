@@ -110,18 +110,18 @@ Auch bei geschlossenem Kurseditor arbeiten Sie im Kurs direkt mit den Dateien de
 
 ## Weitere Optionen und Anpassungen des Kursbausteins {: #further_options}
 
-Wer über neue Dateien im Ordner informiert sein will, abonniert die Änderungen im Ordner. Die Darstellung der Liste passen Sie an, indem Sie zwischen der Kachelansicht und der Tabellenansicht wechseln. In der Tabellenansicht wählen Sie die angezeigten Spalten und sehen so mehr Details als in der Kachelansicht. Mit der Suche finden Sie Dateien schnell. Gelöschte Dateien verschiebt OpenOlat in den ["Papierkorb"](../basic_concepts/Folder_Concept.de.md#paper_basket). Mit den Buttons "Ordner" und "Dateien" oben links im Ordner wechseln Sie zwischen der Ordneransicht und der Dateiansicht, siehe [Ordner- oder Dateiansicht wählen](../basic_concepts/Folder_Concept.de.md#view).
+Wer über neue Dateien im Ordner informiert sein will, abonniert die Änderungen im Ordner. Die Darstellung der Liste passen Sie an, indem Sie zwischen der Kachelansicht und der Tabellenansicht wechseln. In der Tabellenansicht wählen Sie die angezeigten Spalten und sehen so mehr Details als in der Kachelansicht. Mit der Suche finden Sie Dateien schnell. Gelöschte Dateien verschiebt OpenOlat in den ["Papierkorb"](../basic_concepts/Folder_Concept/Folder_Trash.de.md#paper_basket). Mit den Buttons "Ordner" und "Dateien" oben links im Ordner wechseln Sie zwischen der Ordneransicht und der Dateiansicht, siehe [Ordner- oder Dateiansicht wählen](../basic_concepts/Folder_Concept/Folder_View.de.md#view).
 
 Im 3-Punkte-Menü oben rechts im Ordner öffnen Sie mit "WebDAV-Link" den Link für die [WebDAV-Verbindung](../basic_concepts/Using_WebDAV.de.md). Mit "Metadaten aktualisieren" gleicht OpenOlat die Metadaten mit den Dateien ab, die im Ordner liegen.
 
 
 ### Metadaten {: #metadata}
 
-Mit den [Metadaten](../basic_concepts/Search_General/index.de.md#metadata) beschreiben Sie eine Datei genauer. Sie öffnen sie im 3-Punkte-Menü der Datei mit "Metadaten". Wer im Ordner Dateien hochladen und bearbeiten darf, also die Besitzer:innen des Kurses und alle Personen mit "Vollzugriff", bearbeitet die Metadaten dort. Wer im Ordner nur lesen darf, etwa Teilnehmer:innen ohne "Vollzugriff", sieht sie in einer Nur-Lese-Ansicht.
+Mit den [Metadaten](../basic_concepts/Folder_Concept/Folder_Files.de.md#metadata) beschreiben Sie eine Datei genauer. Sie öffnen sie im 3-Punkte-Menü der Datei mit "Metadaten". Wer im Ordner Dateien hochladen und bearbeiten darf, also die Besitzer:innen des Kurses und alle Personen mit "Vollzugriff", bearbeitet die Metadaten dort. Wer im Ordner nur lesen darf, etwa Teilnehmer:innen ohne "Vollzugriff", sieht sie in einer Nur-Lese-Ansicht.
 
 Neben der Beschreibung und der Sperre sind besonders die Lizenzangaben wichtig. Dort hinterlegen Sie eine Lizenz für das Dokument, zum Beispiel eine der Creative-Commons-Lizenzen, tragen den Lizenzgeber ein und ergänzen Angaben zum Herausgeber, zur Quelle oder zum Erscheinungsdatum. In der Tabellenansicht zeigt der Ordner die Lizenz in einer eigenen Spalte. Ein Klick auf die Lizenz zeigt die hinterlegten Angaben.
 
-Das Feld "Anzahl Ansichten" in den Metadaten zeigt, wie oft eine Datei heruntergeladen wurde. Was genau zählt, steht unter [Metadaten](../basic_concepts/Search_General/index.de.md#metadata). Das Feld "Externer Link zu dieser Ressource" zeigt den Link, der direkt auf die Datei führt. Sie kopieren ihn oder geben ihn als QR-Code weiter, siehe [Links kopieren und als QR-Code weitergeben](../basic_concepts/Navigation.de.md#url_field). Ob auch Personen, die nicht Mitglied des Kurses sind, die Datei über den Link öffnen, hängt von den Zugangseinstellungen des Kurses ab.
+Das Feld "Anzahl Ansichten" in den Metadaten zeigt, wie oft eine Datei heruntergeladen wurde. Was genau zählt, steht unter [Metadaten](../basic_concepts/Folder_Concept/Folder_Files.de.md#metadata). Das Feld "Externer Link zu dieser Ressource" zeigt den Link, der direkt auf die Datei führt. Sie kopieren ihn oder geben ihn als QR-Code weiter, siehe [Links kopieren und als QR-Code weitergeben](../basic_concepts/Navigation.de.md#url_field). Ob auch Personen, die nicht Mitglied des Kurses sind, die Datei über den Link öffnen, hängt von den Zugangseinstellungen des Kurses ab.
 
 
 ### Dateien bearbeiten [:octicons-tag-16:{ title="ab Release 14.0 (OO-3939)" }](https://track.frentix.com/issue/OO-3939) {: #edit_files}
@@ -136,13 +136,15 @@ Personen mit Bearbeitungsrechten können bei unterstützten Dateiformaten wie do
 [Kurseinstellungen >](Course_Settings/index.de.md)<br>
 [Persönliche Werkzeuge: File Hub >](../personal_menu/File_Hub.de.md)<br>
 [Persönliche Werkzeuge: Das Media Center >](../personal_menu/Media_Center.de.md)<br>
-[Ordnerkonzept >](../basic_concepts/Folder_Concept.de.md)<br>
+[Papierkorb >](../basic_concepts/Folder_Concept/Folder_Trash.de.md)<br>
+[Ordner ansehen >](../basic_concepts/Folder_Concept/Folder_View.de.md)<br>
 [Einsatz von WebDAV >](../basic_concepts/Using_WebDAV.de.md)<br>
-[Allgemeines zur Suche >](../basic_concepts/Search_General/index.de.md)<br>
+[Dateien in Ordner >](../basic_concepts/Folder_Concept/Folder_Files.de.md)<br>
 [Navigation >](../basic_concepts/Navigation.de.md)<br>
 [Externe Werkzeuge: Übersicht >](../../manual_admin/administration/External_Tools_-_Administration/index.de.md)
 
 **Weiterführend**<br>
+[Ordnerkonzept >](../basic_concepts/Folder_Concept/index.de.md)<br>
 [Lernpfadkurs - Kurseditor >](../learningresources/Learning_path_course_Course_editor.de.md)<br>
 [Ablageordner >](../learningresources/Storage_folder.de.md)<br>
 [Kursbaustein "Teilnehmer:innen Ordner" >](../learningresources/Course_Element_Participant_Folder.de.md)

@@ -50,6 +50,6 @@ With the search function you can search for specific entries. The selected filte
 [Authoring - Overview >](../area_modules/Authoring/index.md)<br>
 [Coaching - Courses >](../area_modules/Coaching_Courses.md)<br>
 [General information on the search >](Search_General/index.md)<br>
-[Folder concept >](Folder_Concept.md)
+[Folder concept >](Folder_Concept/index.md)
 
 [To the top of the page ^](#tables)

@@ -33,7 +33,7 @@ Seit Release 18.2 wurden über 115 neue Funktionen und Verbesserungen zu OpenOla
 
 ### Redesign Ordner-Komponente
 
-Bye, bye 20 Jahre alte Codebasis: Die komplett [überarbeitete Ordner-Komponente](../manual_user/basic_concepts/Folder_Concept.de.md){:target="_blank”} mit neuem Look-and-feel bietet mehr als nur eine Dateiensammlung.
+Bye, bye 20 Jahre alte Codebasis: Die komplett [überarbeitete Ordner-Komponente](../manual_user/basic_concepts/Folder_Concept/index.de.md){:target="_blank”} mit neuem Look-and-feel bietet mehr als nur eine Dateiensammlung.
 
 Per Drag-and-Drop-Unterstützung lassen sich einzelne oder mehrere Dateien gleichzeitig bequem hochladen, über die ordnerweite Suchfunktion wird eine gewünschte Datei schnell gefunden.
 

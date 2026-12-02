@@ -121,7 +121,7 @@ Files from the course elements of a course are stored in the storage folder of a
 [User tools: File Hub](../personal_menu/File_Hub.md)
 
 **Further reading**<br>
-[Folder concept](Folder_Concept.md)<br>
+[Folder concept](Folder_Concept/index.md)<br>
 [Which folders can I use to provide documents?](../../manual_how-to/folders/folders.md)
 
 [To the top of the page ^](#file_hub_concept)

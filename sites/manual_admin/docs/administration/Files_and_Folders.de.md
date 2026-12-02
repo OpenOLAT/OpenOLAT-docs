@@ -140,7 +140,7 @@ Die Trefferliste zeigt Name, Grösse und Kontext jeder Datei. In der letzten Spa
 
 Alle gelöschten Dateien der Instanz gelangen zunächst in den Papierkorb. Dort werden sie nach einer bestimmten Zeit automatisch gelöscht oder können von Systemadministrator:innen gezielt ausgewählt und sofort endgültig gelöscht werden.
 
-Das Wiederherstellen von Dateien im Papierkorb ist den Personen überlassen, die die Datei in den Papierkorb verschoben ("gelöscht") haben. Diese Personen können eine Datei selbst aus dem Papierkorb zurückholen.
+Dateien aus dem Papierkorb eines Ordners holt zurück, wer in diesem Ordner löschen darf. Diese Personen sehen im Papierkorb des Ordners alle gelöschten Einträge, nicht nur die eigenen. Wie das geht, steht unter [Papierkorb](../../manual_user/basic_concepts/Folder_Concept/Folder_Trash.de.md).
 
 Die Verweildauer der gelöschten Dateien im Papierkorb bis zur endgültigen Löschung wird unter dem Tab "Konfiguration" bestimmt.
 
@@ -152,7 +152,8 @@ Die Verweildauer der gelöschten Dateien im Papierkorb bis zur endgültigen Lös
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
-[Kontoeinstellungen verwalten >](../usermanagement/Configure_User.de.md)
+[Kontoeinstellungen verwalten >](../usermanagement/Configure_User.de.md)<br>
+[Papierkorb >](../../manual_user/basic_concepts/Folder_Concept/Folder_Trash.de.md)
 
 **Weiterführend**<br>
 [Media Center: Konzept >](../../manual_user/basic_concepts/Media_Center_Concept/index.de.md)<br>

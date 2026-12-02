@@ -115,18 +115,18 @@ Even with the course editor closed, you work directly with the files of the fold
 
 ## Further options and adjustments to the course element {: #further_options}
 
-Anyone who wants to be informed about new files in the folder subscribes to the changes in the folder. You adjust how the list is displayed by switching between the tile view and the table view. In the table view, you select the displayed columns and thus see more details than in the tile view. With the search you find files quickly. OpenOlat moves deleted files to the ["Trash"](../basic_concepts/Folder_Concept.md#paper_basket). With the buttons "Folder" and "Files" at the top left of the folder, you switch between the folder view and the files view, see [Choose the folder or files view](../basic_concepts/Folder_Concept.md#view).
+Anyone who wants to be informed about new files in the folder subscribes to the changes in the folder. You adjust how the list is displayed by switching between the tile view and the table view. In the table view, you select the displayed columns and thus see more details than in the tile view. With the search you find files quickly. OpenOlat moves deleted files to the ["Trash"](../basic_concepts/Folder_Concept/Folder_Trash.md#paper_basket). With the buttons "Folder" and "Files" at the top left of the folder, you switch between the folder view and the files view, see [Choose the folder or files view](../basic_concepts/Folder_Concept/Folder_View.md#view).
 
 In the 3-dot menu at the top right of the folder, you open the link for the [WebDAV connection](../basic_concepts/Using_WebDAV.md) with "WebDAV link". With "Update metadata", OpenOlat matches the metadata with the files that are in the folder.
 
 
 ### Metadata  {: #metadata}
 
-With the [metadata](../basic_concepts/Search_General/index.md#metadata) you describe a file in more detail. You open it in the 3-dot menu of the file with "Metadata". Anyone who may upload and edit files in the folder, that is the owners of the course and all persons with "Full access", edits the metadata there. Anyone who may only read in the folder, for example participants without "Full access", sees it in a read-only view.
+With the [metadata](../basic_concepts/Folder_Concept/Folder_Files.md#metadata) you describe a file in more detail. You open it in the 3-dot menu of the file with "Metadata". Anyone who may upload and edit files in the folder, that is the owners of the course and all persons with "Full access", edits the metadata there. Anyone who may only read in the folder, for example participants without "Full access", sees it in a read-only view.
 
 In addition to the description and the lock, the license information is particularly important. There you define a license for the document, for example one of the Creative Commons licenses, enter the licensor and add information about the publisher, the source or the publication date. In the table view, the folder shows the license in a separate column. A click on the license shows the stored information.
 
-The field "Number of views" in the metadata shows how often a file was downloaded. What exactly counts is described under [Metadata](../basic_concepts/Search_General/index.md#metadata). The field "External link to this resource" shows the link that leads directly to the file. You copy it or pass it on as a QR code, see [Copy links and pass them on as a QR code](../basic_concepts/Navigation.md#url_field). Whether persons who are not members of the course can also open the file via the link depends on the access settings of the course.
+The field "Number of views" in the metadata shows how often a file was downloaded. What exactly counts is described under [Metadata](../basic_concepts/Folder_Concept/Folder_Files.md#metadata). The field "External link to this resource" shows the link that leads directly to the file. You copy it or pass it on as a QR code, see [Copy links and pass them on as a QR code](../basic_concepts/Navigation.md#url_field). Whether persons who are not members of the course can also open the file via the link depends on the access settings of the course.
 
 ### Edit files [:octicons-tag-16:{ title="from Release 14.0 (OO-3939)" }](https://track.frentix.com/issue/OO-3939) {: #edit_files}
 
@@ -140,13 +140,15 @@ Persons with editing rights can switch directly to editing mode for supported fi
 [Course Settings >](Course_Settings/index.md)<br>
 [User tools: File Hub >](../personal_menu/File_Hub.md)<br>
 [User tools: Media Center >](../personal_menu/Media_Center.md)<br>
-[Folder concept >](../basic_concepts/Folder_Concept.md)<br>
+[Trash >](../basic_concepts/Folder_Concept/Folder_Trash.md)<br>
+[View folders >](../basic_concepts/Folder_Concept/Folder_View.md)<br>
 [Using WebDAV >](../basic_concepts/Using_WebDAV.md)<br>
-[General information on the search >](../basic_concepts/Search_General/index.md)<br>
+[Files in folders >](../basic_concepts/Folder_Concept/Folder_Files.md)<br>
 [Navigation >](../basic_concepts/Navigation.md)<br>
 [External Tools: Overview >](../../manual_admin/administration/External_Tools_-_Administration/index.md)
 
 **Further reading**<br>
+[Folder concept >](../basic_concepts/Folder_Concept/index.md)<br>
 [Learning path course - Course editor >](../learningresources/Learning_path_course_Course_editor.md)<br>
 [Storage folder >](../learningresources/Storage_folder.md)<br>
 [Course Element "Participant folder" >](../learningresources/Course_Element_Participant_Folder.md)

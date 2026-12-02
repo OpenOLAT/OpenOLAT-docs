@@ -8,7 +8,7 @@ Dieses Kapitel enthält Anleitungen zu Technologien, die bei der Arbeit mit Open
 
 ## Weiterführende Informationen {: #further_information}
 
-[Ordnerkonzept >](../Folder_Concept.de.md)<br>
+[Ordnerkonzept >](../Folder_Concept/index.de.md)<br>
 [Barrierefreiheit: Grundsätze >](../Accessibility_Principals.de.md)
 
 [Zum Seitenanfang ^](#supported_technologies)

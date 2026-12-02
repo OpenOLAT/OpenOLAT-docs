@@ -52,7 +52,7 @@ If a content domain is set up, OpenOlat delivers, among other things, the follow
 - Course element [Structure](../learningresources/Course_Element_Structure.md) with its own HTML page as overview
 - Course elements [Task](../learningresources/Course_Element_Task/index.md) and [Group task](../learningresources/Course_Element_Grouptask.md): assignment, submitted documents and sample solution
 - Preview of an HTML file that you select in the course editor, in the course elements "HTML page", "Structure" and [Test](../learningresources/Course_Element_Test/index.md)
-- HTML files in [folders](Folder_Concept.md#open_html) and in [projects](../area_modules/Project_Files.md), if you may only read the file
+- HTML files in [folders](Folder_Concept/Folder_Files.md#open_html) and in [projects](../area_modules/Project_Files.md), if you may only read the file
 - Preview of certificates
 - Info pages in the document pool and in the question bank
 - Imprint, terms of use and privacy policy, which the administration stores as HTML pages
@@ -112,7 +112,7 @@ With the content domain, OpenOlat follows a procedure that large platforms have 
 [Course Element "Task" >](../learningresources/Course_Element_Task/index.md)<br>
 [Course Element "Group Task" >](../learningresources/Course_Element_Grouptask.md)<br>
 [Course Element "Test" >](../learningresources/Course_Element_Test/index.md)<br>
-[Folder concept >](Folder_Concept.md)<br>
+[Files in folders >](Folder_Concept/Folder_Files.md)<br>
 [Projects: Files >](../area_modules/Project_Files.md)<br>
 [Security >](../../manual_admin/administration/Login_Security.md)<br>
 [System >](../../manual_admin/administration/System.md)<br>

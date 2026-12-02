@@ -141,7 +141,7 @@ The result list shows the name, size and context of each file. In the last colum
 
 All deleted files in the instance are first moved to the trash. They are automatically deleted there after a certain period of time or can be specifically selected by system administrators and permanently deleted immediately.
 
-Restoring files in the trash is left to the people who moved ("deleted") the file to the trash. These people can retrieve a file from the trash themselves.
+Files in the trash of a folder are restored by anyone who may delete in this folder. These persons see all deleted entries of the folder in its trash, not only their own. How this works is described under [Trash](../../manual_user/basic_concepts/Folder_Concept/Folder_Trash.md).
 
 The length of time the deleted files remain in the trash until final deletion is determined under the "Configuration" tab.
 
@@ -153,7 +153,8 @@ The length of time the deleted files remain in the trash until final deletion is
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Manage user settings >](../usermanagement/Configure_User.md)
+[Manage user settings >](../usermanagement/Configure_User.md)<br>
+[Trash >](../../manual_user/basic_concepts/Folder_Concept/Folder_Trash.md)
 
 **Further reading**<br>
 [Media Center Concept >](../../manual_user/basic_concepts/Media_Center_Concept/index.md)<br>

@@ -9,8 +9,8 @@ In Kursen und Gruppen legen Sie Dateien in Ordnern ab, etwa im Ablageordner eine
 
 **Beispiele:**
 
-* [Ablageordner eines Kurses >](Folder_Concept.de.md#storage_folder)
-* [Gruppenordner >](Folder_Concept.de.md#group_folder)
+* [Ablageordner eines Kurses >](Folder_Concept/Folder_Types.de.md#storage_folder)
+* [Gruppenordner >](Folder_Concept/Folder_Types.de.md#group_folder)
 
 
 
@@ -42,7 +42,7 @@ Lernressourcen wie Blog, Wiki, Test oder Formular speichern ihre Mediendateien i
 
 **Auf dieser Seite erwähnt**<br>
 [Dateien und Ordner >](../../../manual_admin/administration/Files_and_Folders.de.md)<br>
-[Ordnerkonzept >](Folder_Concept.de.md)<br>
+[Ordnerarten >](Folder_Concept/Folder_Types.de.md)<br>
 [Content Editor >](Content_Editor/index.de.md)<br>
 [Media Center: Konzept >](Media_Center_Concept/index.de.md)<br>
 [Content Editor: Inhalt hinzufügen >](Content_Editor/Editor_Add_Content.de.md)<br>

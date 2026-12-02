@@ -78,6 +78,6 @@ Mit aktivierter Checkbox ist für alle, welche die HTML-Seite öffnen, der Pfad 
 [Kursbaustein "HTML-Seite" >](Course_Element_HTML_Page.de.md)
 
 **Weiterführend**<br>
-[Ordnerkonzept >](../basic_concepts/Folder_Concept.de.md)
+[Ordnerkonzept >](../basic_concepts/Folder_Concept/index.de.md)
 
 [Zum Seitenanfang ^](#storage_folder)

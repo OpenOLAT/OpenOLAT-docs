@@ -41,7 +41,12 @@ nav:
       - Chat: "basic_concepts/Chat.md"
       - Table concept: "basic_concepts/Table_Concept.md"
       - Overview pages and widgets: "basic_concepts/Dashboard_Concept.md"
-      - Folder concept: "basic_concepts/Folder_Concept.md"
+      - Folder concept:
+        - basic_concepts/Folder_Concept/index.md
+        - Folder types: "basic_concepts/Folder_Concept/Folder_Types.md"
+        - View folders: "basic_concepts/Folder_Concept/Folder_View.md"
+        - Files in folders: "basic_concepts/Folder_Concept/Folder_Files.md"
+        - Trash: "basic_concepts/Folder_Concept/Folder_Trash.md"
       - Import templates: "basic_concepts/Import_Templates.md"
       - Math formula: "basic_concepts/Math_formula.md"
       - To-dos basics: "basic_concepts/To_Dos_Basics.md"

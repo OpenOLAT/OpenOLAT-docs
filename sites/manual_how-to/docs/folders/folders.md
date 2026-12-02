@@ -134,7 +134,7 @@ Folders look the same and work the same everywhere in OpenOlat. You will find th
 - **Drag & drop + multi-upload:** Drag several files at once with the mouse onto the target area.
 - **Bulk actions:** Select multiple entries via checkboxes and process them together.
 - **Create within the folder:** Documents (OnlyOffice: Word/Excel/PowerPoint, diagrams, whiteboard, HTML …), subfolders, video and audio recordings.
-- **Metadata & licenses:** Description, lock, license details (e.g. Creative Commons), "Number of views" (counts downloads, not the display in the browser) and "External link to this resource" per file. The metadata can be edited by anyone who may upload and edit files in the folder. What exactly "Number of views" counts is described under [Metadata](../../manual_user/basic_concepts/Search_General/index.md#metadata).
+- **Metadata & licenses:** Description, lock, license details (e.g. Creative Commons), "Number of views" (counts downloads, not the display in the browser) and "External link to this resource" per file. The metadata can be edited by anyone who may upload and edit files in the folder. What exactly "Number of views" counts is described under [Metadata](../../manual_user/basic_concepts/Folder_Concept/Folder_Files.md#metadata).
 - **Trash can:** Deleted items go to the trash can; system administrators set the automatic deletion period.
 - **Quota / storage limit:** Limit per file and per folder, see [Storage space (quota)](#quota). Also applies to WebDAV upload.
 
@@ -160,7 +160,7 @@ Use **resource folders** for files that are used multiple times instead of copyi
 
 ## Which folders are there?
 
-See also [Folder concept >](../../manual_user/basic_concepts/Folder_Concept.md)
+See also [Folder concept >](../../manual_user/basic_concepts/Folder_Concept/index.md)
 
 ### 1. Course element "Folder"
 
@@ -354,9 +354,9 @@ Also remember that the size of individual files and the total storage of a folde
 
 **Mentioned on this page**<br>
 [How do I create my first OpenOlat course? >](../my_first_course/my_first_course.md)<br>
-[General information on the search >](../../manual_user/basic_concepts/Search_General/index.md)<br>
+[Files in folders >](../../manual_user/basic_concepts/Folder_Concept/Folder_Files.md)<br>
 [What measures can I take to reduce storage space consumption? >](../reduce_storage_consumption/reduce_storage_consumption.md)<br>
-[Folder concept >](../../manual_user/basic_concepts/Folder_Concept.md)<br>
+[Folder concept >](../../manual_user/basic_concepts/Folder_Concept/index.md)<br>
 [Course Element "Folder" >](../../manual_user/learningresources/Course_Element_Folder.md)<br>
 [Course Element "Participant folder" >](../../manual_user/learningresources/Course_Element_Participant_Folder.md)<br>
 [Course Element "Task" >](../../manual_user/learningresources/Course_Element_Task/index.md)<br>

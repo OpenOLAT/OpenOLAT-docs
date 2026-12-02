@@ -317,10 +317,12 @@ plugins:
           File dialog: Dateidiskussion
           File Hub: File Hub
           Files and folders : Dateien und Ordner
+          Files in folders : Dateien in Ordner
           Finding courses : Kurse finden
           Finish : Beenden
           Folder: Ordner
           Folder concept: Ordnerkonzept
+          Folder types : Ordnerarten
           "For administrators: operate the platform": "Für Administrator:innen: Plattform betreiben"
           "For authors: build courses and content": "Für Autor:innen: Kurse und Inhalte erstellen"
           "For authors, owners and coaches: tests and exams": "Für Autor:innen, Besitzer:innen und Betreuer:innen: Tests und Prüfungen"
@@ -610,6 +612,7 @@ plugins:
           Topic broker : Themenbörse
           Toolbar : Toolbar
           Tools : Werkzeuge
+          Trash : Papierkorb
           Types of Course Element : Kursbausteine
           Upload : Hochladen
           Upload file : Datei hochladen
@@ -633,6 +636,7 @@ plugins:
           Video in the single page : Video in der Einzelseite
           Video in course element HTML page : Video im Kursbaustein HTML-Seite
           Video task : Videoaufgabe
+          View folders : Ordner ansehen
           vitero : vitero
           Virtual classrooms : Virtuelle Klassenzimmer
           WebDAV : WebDAV

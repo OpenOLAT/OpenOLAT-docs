@@ -52,7 +52,7 @@ Ist eine Inhaltsdomäne eingerichtet, liefert OpenOlat unter anderem diese Inhal
 - Kursbaustein [Struktur](../learningresources/Course_Element_Structure.de.md) mit einer eigenen HTML-Seite als Übersicht
 - Kursbausteine [Aufgabe](../learningresources/Course_Element_Task/index.de.md) und [Gruppenaufgabe](../learningresources/Course_Element_Grouptask.de.md): Aufgabenstellung, abgegebene Dokumente und Musterlösung
 - Vorschau einer HTML-Datei, die Sie im Kurseditor auswählen, in den Kursbausteinen "HTML-Seite", "Struktur" und [Test](../learningresources/Course_Element_Test/index.de.md)
-- HTML-Dateien in [Ordnern](Folder_Concept.de.md#open_html) und in [Projekten](../area_modules/Project_Files.de.md), wenn Sie die Datei nur lesen dürfen
+- HTML-Dateien in [Ordnern](Folder_Concept/Folder_Files.de.md#open_html) und in [Projekten](../area_modules/Project_Files.de.md), wenn Sie die Datei nur lesen dürfen
 - Vorschau von Zertifikaten
 - Infoseiten im Dokumentenpool und im Fragenpool
 - Impressum, Nutzungsbedingungen und Datenschutzerklärung, die die Administration als HTML-Seiten hinterlegt
@@ -112,7 +112,7 @@ OpenOlat folgt mit der Inhaltsdomäne einem Verfahren, das grosse Plattformen se
 [Kursbaustein "Aufgabe" >](../learningresources/Course_Element_Task/index.de.md)<br>
 [Kursbaustein "Gruppenaufgabe" >](../learningresources/Course_Element_Grouptask.de.md)<br>
 [Kursbaustein "Test" >](../learningresources/Course_Element_Test/index.de.md)<br>
-[Ordnerkonzept >](Folder_Concept.de.md)<br>
+[Dateien in Ordner >](Folder_Concept/Folder_Files.de.md)<br>
 [Projekte: Dateien >](../area_modules/Project_Files.de.md)<br>
 [Sicherheit >](../../manual_admin/administration/Login_Security.de.md)<br>
 [System >](../../manual_admin/administration/System.de.md)<br>

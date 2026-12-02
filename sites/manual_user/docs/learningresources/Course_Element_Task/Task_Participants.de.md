@@ -116,7 +116,7 @@ Der Schritt "Bewertung" zeigt die Leistungsübersicht mit Status, Punktestand un
 [Aufgabe mit Peer-Review >](Task_Peer_Review.de.md)<br>
 [Bewertungswerkzeug - Übersicht >](../Assessment_tool_overview/index.de.md)<br>
 [Inhaltsdomäne >](../../basic_concepts/Content_Domain.de.md)<br>
-[Ordnerkonzept >](../../basic_concepts/Folder_Concept.de.md)<br>
+[Ordnerkonzept >](../../basic_concepts/Folder_Concept/index.de.md)<br>
 [Aufgabe einrichten >](Task_Setup.de.md)<br>
 [Aufgabe betreuen >](Task_Coaching.de.md)
 

@@ -8,7 +8,7 @@ This chapter contains instructions on technologies that are useful when working 
 
 ## Further information {: #further_information}
 
-[Folder concept >](../Folder_Concept.md)<br>
+[Folder concept >](../Folder_Concept/index.md)<br>
 [Accessibility: Basic principles >](../Accessibility_Principals.md)
 
 [To the top of the page ^](#supported_technologies)

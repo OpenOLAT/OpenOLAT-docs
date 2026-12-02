@@ -78,6 +78,6 @@ With the checkbox activated, the path to the other files in the storage folder i
 [Course Element "HTML page" >](Course_Element_HTML_Page.md)
 
 **Further reading**<br>
-[Folder concept >](../basic_concepts/Folder_Concept.md)
+[Folder concept >](../basic_concepts/Folder_Concept/index.md)
 
 [To the top of the page ^](#storage_folder)

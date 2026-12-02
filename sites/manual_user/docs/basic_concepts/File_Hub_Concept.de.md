@@ -121,7 +121,7 @@ Im Ablageordner eines Kurses werden Dateien aus den Kursbausteinen des Kurses ab
 [Persönliche Werkzeuge: File Hub](../personal_menu/File_Hub.de.md)
 
 **Weiterführend**<br>
-[Ordnerkonzept](Folder_Concept.de.md)<br>
+[Ordnerkonzept](Folder_Concept/index.de.md)<br>
 [Mit welchen Ordnern kann ich Dokumente anbieten?](../../manual_how-to/folders/folders.de.md)
 
 [Zum Seitenanfang ^](#file_hub_concept)

@@ -112,7 +112,7 @@ The step "Grading" shows the performance summary with status, score and classifi
 [Task with peer review >](Task_Peer_Review.md)<br>
 [Assessment tool - overview >](../Assessment_tool_overview/index.md)<br>
 [Content domain >](../../basic_concepts/Content_Domain.md)<br>
-[Folder concept >](../../basic_concepts/Folder_Concept.md)<br>
+[Folder concept >](../../basic_concepts/Folder_Concept/index.md)<br>
 [Set up a task >](Task_Setup.md)<br>
 [Supervise a task >](Task_Coaching.md)
 
