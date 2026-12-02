@@ -18,7 +18,7 @@ Which areas of the main navigation a role opens is shown on the page [Roles and 
 
 * **Author**: Authors create courses and other learning resources such as tests, videos and portfolio templates. For this they open Authoring in the main navigation. There they find all courses and learning resources they have access to. Teachers or e-learning managers often receive this role.
 * **Learning resource manager**: Learning resource managers manage the courses and learning resources of their organisation, even without being entered there as owner. They automatically have owner rights (full access) for all courses and learning resources belonging to their own organisation (see [Administrative access](../../learningresources/Access_configuration.md#administrative-release)). In the status "Finished" and "Deleted" they only have read access. In Authoring they find these courses and learning resources and can copy and export them.
-* **Line manager**: OpenOlat can, for example, notify line managers automatically when a person of their organisation receives a certificate.
+* **Line manager**: Line managers follow the learning progress of the people in their organisation [in Coaching](../../area_modules/Coaching_People.md#linemanager_educationmanager): `Coaching > People`. What they may see and do there, for example accept pending course booking orders or book a person into an implementation, is set by the administration per organisation with [rights](../../../manual_admin/administration/Modules_Organisations.md#edit_linemanager). Line managers do not design courses themselves; that remains reserved for course owners, while coaches accompany and assess the participants. In addition, OpenOlat can notify them automatically when a person in their organisation receives a certificate.
 * **Education manager**: Education managers have rights for their organisation and all organisations below it. They have rights in Coaching, even if they are not entered there as coach, and take on administrative tasks, for example checking booking orders or blocking accounts.
 * **Principal**: Principals see many areas of the system, but read-only. They cannot change anything and cannot edit objects.
 * **Absence manager**: Absence managers manage the absences of their organisation. For this they open the menu item "Absence management" in the main navigation.
@@ -357,6 +357,8 @@ There, each role and its contra-role appear as separate entries. Clicking an ent
 [Course Planner: Overview >](../../area_modules/Course_Planner/index.md)<br>
 [Roles and their working areas >](../Roles_Home_Areas.md)<br>
 [Access configuration >](../../learningresources/Access_configuration.md)<br>
+[Coaching - People >](../../area_modules/Coaching_People.md)<br>
+[Module Organisations >](../../../manual_admin/administration/Modules_Organisations.md)<br>
 [User management >](../../../manual_admin/usermanagement/index.md)<br>
 [Group Management >](../../area_modules/Group_Management.md)<br>
 [Question Bank: Overview >](../../area_modules/Question_Bank/index.md)<br>
@@ -407,7 +409,6 @@ There, each role and its contra-role appear as separate entries. Clicking an ent
 [Glossary >](../../learningresources/Glossary/index.md)<br>
 [Course statistics >](../../learningresources/Statistics_Course.md)<br>
 [Assessment Management: Overview >](../../learningresources/Assessment_Management/index.md)<br>
-[Coaching - People >](../../area_modules/Coaching_People.md)<br>
 [Account search >](../../../manual_admin/usermanagement/Search_Users.md)
 
 **Further reading**<br>
