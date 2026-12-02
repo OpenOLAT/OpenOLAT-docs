@@ -10,7 +10,7 @@ Oben links im Ordner wechseln Sie mit den Buttons "Ordner" und "Dateien" zwische
 - **Ordner** zeigt, was im geöffneten Ordner liegt: Unterordner und Dateien. Ein Klick auf einen Unterordner öffnet ihn.
 - **Dateien** zeigt alle Dateien des Ordners auf einmal, ab der obersten Ebene und aus allen Unterordnern, ohne Ordnerstruktur. So finden Sie eine Datei, ohne zu wissen, in welchem Unterordner sie liegt.
 
-Den Button "Dateien" zeigt OpenOlat nur in Ordnern, deren Unterordner es auf einmal durchsuchen kann. Fasst ein Ordner mehrere Ablagen unter einer Ebene zusammen, fehlt der Button, und Sie öffnen die Unterordner in der Ordneransicht einzeln.
+Den Button "Dateien" zeigt OpenOlat nur in Ordnern, deren Unterordner es auf einmal durchsuchen kann. Fasst ein Ordner mehrere Ablagen unter einer Ebene zusammen, zum Beispiel im File Hub "Persönliche Dateien" oder "Kurse", fehlt der Button, und Sie öffnen die Unterordner in der Ordneransicht einzeln. Im Ablageordner eines Kurses zeigt OpenOlat den Button.
 
 In der Dateiansicht schränken die Tabs "Von mir" und "Für mich" die Anzeige ein: "Von mir" zeigt die Dateien, die Sie selbst hochgeladen oder erstellt haben, "Für mich" die Dateien aller anderen. "Alle" hebt die Einschränkung wieder auf. Mehrere Dateien auf einmal [verschieben oder kopieren](Folder_Files.de.md#bulk_actions) Sie in der Ordneransicht.
 
@@ -27,7 +27,7 @@ In der Ordneransicht zeigt die [Krümelnavigation](../../learningresources/Desig
 
 ## Kachel- oder Tabellenansicht {: #display}
 
-Wie viel Sie zu jeder Datei sehen, wählen Sie rechts über der Liste mit zwei Symbolen. Links davon legen Sie fest, wonach die Liste sortiert ist, zum Beispiel nach "Titel". Das linke Symbol mit den vier Quadraten öffnet die Kachelansicht (beim Darüberfahren "Listenansicht"). Sie ist voreingestellt und zeigt jede Datei als Kachel mit Vorschaubild oder Symbol. Das rechte Symbol öffnet die Tabellenansicht (beim Darüberfahren "Tabellenansicht"). Sie zeigt die Einträge in Spalten, zum Beispiel mit Typ, Grösse und "Dateistatus". Welche Spalten erscheinen, wählen Sie in der Tabellenansicht über das Zahnrad. OpenOlat merkt sich Ihre Wahl.
+Wie viel Sie zu jeder Datei sehen, wählen Sie rechts über der Liste mit zwei Symbolen. Links davon legen Sie fest, wonach die Liste sortiert ist, zum Beispiel nach "Titel". Das linke Symbol mit den vier Quadraten öffnet die Kachelansicht (beim Darüberfahren "Listenansicht"). Sie ist voreingestellt und zeigt jede Datei als Kachel mit Vorschaubild oder Symbol. Das 3-Punkte-Menü einer Kachel steht unter dem Vorschaubild rechts neben dem Titel. Checkboxen zum Auswählen zeigt die Kachelansicht nicht; für [Massenaktionen](Folder_Files.de.md#bulk_actions) wechseln Sie in die Tabellenansicht. Das rechte Symbol öffnet die Tabellenansicht (beim Darüberfahren "Tabellenansicht"). Sie zeigt die Einträge in Spalten, zum Beispiel mit Typ, Grösse und "Dateistatus". Welche Spalten erscheinen, wählen Sie in der Tabellenansicht über das Zahnrad. OpenOlat merkt sich Ihre Wahl.
 
 
 ## Suche [:octicons-tag-16:{ title="ab Release 19.0 (OO-7552)" }](https://track.frentix.com/issue/OO-7552){:target="_blank"} {: #search}

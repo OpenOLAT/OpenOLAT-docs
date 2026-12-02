@@ -18,7 +18,7 @@ You see the button and the menu in folders in which you may upload files (write 
 
 ## Actions via menu
 
-To move, copy, download, pack (zip) or delete files, open the menu under the three dots at the end of a line (right-hand edge of a list).
+To move, copy, download, pack (zip) or delete files, open the menu under the three dots: in the table view at the end of a line, in the tile view to the right of the title below the preview image.
 
 
 ## Drag & Drop [:octicons-tag-16:{ title="from Release 19.0 (OO-7491)" }](https://track.frentix.com/issue/OO-7491){:target="_blank"}
@@ -33,7 +33,7 @@ You can also select several files and drag them together onto the target field.
 
 ## Mass actions {: #bulk_actions}
 
-As soon as at least one checkbox is selected at the beginning of a line in a list, buttons with available options (download, move, etc.) appear above the list.
+To edit several entries at once, use the [table view](Folder_View.md#display), because only there is a checkbox for selecting at the beginning of each line. The tile view shows no checkboxes. As soon as at least one checkbox is selected, buttons with available options (download, move, etc.) appear above the list.
 
 If you select the checkbox in the header, all list entries are selected and highlighted. This allows you to quickly edit several entries at the same time.
 

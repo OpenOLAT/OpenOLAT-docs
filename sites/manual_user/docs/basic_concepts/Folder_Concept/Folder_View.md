@@ -10,7 +10,7 @@ At the top left of the folder, the buttons "Folder" and "Files" switch between t
 - **Folder** shows what is in the open folder: subfolders and files. Click a subfolder to open it.
 - **Files** shows all files of the folder at once, from the top level and from all subfolders, without the folder structure. This way you find a file without knowing which subfolder it is in.
 
-OpenOlat shows the button "Files" only in folders whose subfolders it can search all at once. If a folder combines several storage locations on one level, the button is missing, and you open the subfolders one by one in the folder view.
+OpenOlat shows the button "Files" only in folders whose subfolders it can search all at once. If a folder combines several storage locations on one level, for example "Personal files" or "Courses" in the File Hub, the button is missing, and you open the subfolders one by one in the folder view. In the storage folder of a course, OpenOlat shows the button.
 
 In the files view, the tabs "From me" and "For me" narrow down the display: "From me" shows the files you uploaded or created yourself, "For me" the files of everyone else. "All" removes the restriction again. To [move or copy](Folder_Files.md#bulk_actions) several files at once, use the folder view.
 
@@ -27,7 +27,7 @@ In the folder view, the [bread-crumb navigation](../../learningresources/Design_
 
 ## Tile or table view {: #display}
 
-How much you see about each file, you choose on the right above the list with two icons. To the left of them, you define how the list is sorted, for example by "Title". The left icon with the four squares opens the tile view (on hover "List view"). It is preset and shows each file as a tile with a preview image or icon. The right icon opens the table view (on hover "Table view"). It shows the entries in columns, for example with type, size and "File status". Which columns appear, you choose in the table view using the gear. OpenOlat remembers your choice.
+How much you see about each file, you choose on the right above the list with two icons. To the left of them, you define how the list is sorted, for example by "Title". The left icon with the four squares opens the tile view (on hover "List view"). It is preset and shows each file as a tile with a preview image or icon. The 3-dot menu of a tile is below the preview image, to the right of the title. The tile view shows no checkboxes for selecting; for [mass actions](Folder_Files.md#bulk_actions), switch to the table view. The right icon opens the table view (on hover "Table view"). It shows the entries in columns, for example with type, size and "File status". Which columns appear, you choose in the table view using the gear. OpenOlat remembers your choice.
 
 
 ## Search [:octicons-tag-16:{ title="from Release 19.0 (OO-7552)" }](https://track.frentix.com/issue/OO-7552){:target="_blank"} {: #search}

@@ -7,12 +7,12 @@ Haben Sie eine Datei versehentlich gelöscht, holen Sie sie aus dem Papierkorb z
 
 Den Papierkorb öffnen Sie mit dem Button "Papierkorb" links über der Dateiliste oder mit dem gleichnamigen Eintrag im [3-Punkte-Menü rechts über der Dateiliste](Folder_Files.de.md#more_menu). Beide Wege stehen allen offen, die im Ordner auf seiner obersten Ebene Dateien löschen dürfen, also dort, wo die Krümelnavigation beginnt. Die Rechte vergibt, wer den Ordner einrichtet, im Kursbaustein "Ordner" zum Beispiel unter ["Berechtigungen"](../../learningresources/Course_Element_Folder.de.md#user_rights).
 
-Der Papierkorb zeigt alle gelöschten Dateien und Ordner dieses Ordners, auch die, die andere Personen gelöscht haben. Wer was wann gelöscht hat, zeigen die Spalten "Gelöscht von" und "Gelöscht am". Sind sie nicht sichtbar, blenden Sie sie in der Tabellenansicht über das Zahnrad ein.
+Der Papierkorb zeigt alle gelöschten Dateien und Ordner dieses Ordners, auch die, die andere Personen gelöscht haben. Wer was wann gelöscht hat, zeigen in der Tabellenansicht die Spalten "Gelöscht von" und "Gelöscht am". Die Kachelansicht nennt zu jedem Eintrag nur, wann und von wem er zuletzt geändert wurde. Fehlen die beiden Spalten in der Tabellenansicht, blenden Sie sie über das Zahnrad im Fenster "Spalten auswählen" ein, oder Sie wählen dort "Zurücksetzen".
 
 
 ## Gelöschtes wiederherstellen {: #restore}
 
-Im Papierkorb wählen Sie im 3-Punkte-Menü am Ende einer Zeile "Wiederherstellen". Mehrere Einträge auf einmal stellen Sie wieder her, indem Sie die Checkboxen am Zeilenbeginn markieren und über der Liste "Wiederherstellen" wählen.
+Im Papierkorb wählen Sie im 3-Punkte-Menü eines Eintrags "Wiederherstellen". Mehrere Einträge auf einmal stellen Sie in der Tabellenansicht wieder her, indem Sie die Checkboxen am Zeilenbeginn markieren und über der Liste "Wiederherstellen" wählen.
 
 Im folgenden Fenster wählen Sie den Ordner, in den die Dateien zurückkommen, und bestätigen mit "Wiederherstellen". Stellen Sie eine einzelne Zeile wieder her, ist der ursprüngliche Ordner vorausgewählt, wenn es ihn noch gibt.
 

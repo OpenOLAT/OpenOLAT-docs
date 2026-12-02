@@ -18,7 +18,7 @@ Button und Menü sehen Sie in Ordnern, in denen Sie Dateien hochladen dürfen (S
 
 ## Aktionen via Menü
 
-Um Dateien zu verschieben, zu kopieren, herunterzuladen, zu packen (zippen) oder zu löschen, öffnen Sie das Menü unter den drei Punkten am Ende einer Zeile (rechter Rand einer Liste).
+Um Dateien zu verschieben, zu kopieren, herunterzuladen, zu packen (zippen) oder zu löschen, öffnen Sie das Menü unter den drei Punkten: in der Tabellenansicht am Ende einer Zeile, in der Kachelansicht rechts neben dem Titel unter dem Vorschaubild.
 
 
 ## Drag & Drop [:octicons-tag-16:{ title="ab Release 19.0 (OO-7491)" }](https://track.frentix.com/issue/OO-7491){:target="_blank"}
@@ -33,7 +33,7 @@ Sie können auch mehrere Dateien auswählen und gemeinsam auf das Zielfeld ziehe
 
 ## Massenaktionen {: #bulk_actions}
 
-Sobald in einer Liste mindestens eine Checkbox am Zeilenbeginn ausgewählt ist, erscheinen über der Liste Buttons mit verfügbaren Optionen (herunterladen, verschieben, usw.).
+Mehrere Einträge auf einmal bearbeiten Sie in der [Tabellenansicht](Folder_View.de.md#display), denn nur dort steht am Zeilenbeginn eine Checkbox zum Auswählen. Die Kachelansicht zeigt keine Checkboxen. Sobald mindestens eine Checkbox ausgewählt ist, erscheinen über der Liste Buttons mit verfügbaren Optionen (herunterladen, verschieben, usw.).
 
 Markieren Sie die Checkbox in der Kopfzeile, werden alle Listeneinträge ausgewählt und markiert. Dadurch können schnell mehrere Einträge gleichzeitig bearbeitet werden.
 

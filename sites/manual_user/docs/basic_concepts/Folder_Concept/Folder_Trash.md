@@ -7,12 +7,12 @@ If you have deleted a file by mistake, you get it back from the trash. Whatever 
 
 You open the trash with the button "Trash" on the left above the file list or with the entry of the same name in the [3-dot menu on the right above the file list](Folder_Files.md#more_menu). Both ways are open to everyone who may delete files in the folder on its top level, that is where the bread-crumb navigation begins. Access rights are assigned by whoever sets up the folder, in the course element "Folder" for example under ["User rights"](../../learningresources/Course_Element_Folder.md#user_rights).
 
-The trash shows all deleted files and folders of this folder, including those deleted by other persons. Who deleted what and when is shown in the columns "Deleted by" and "Deleted on". If they are not visible, show them in the table view using the gear.
+The trash shows all deleted files and folders of this folder, including those deleted by other persons. Who deleted what and when is shown in the table view in the columns "Deleted by" and "Deleted on". The tile view only shows for each entry when and by whom it was last changed. If the two columns are missing in the table view, show them using the gear in the window "Displayed columns", or choose "Reset" there.
 
 
 ## Restore deleted items {: #restore}
 
-In the trash, select "Restore" in the 3-dot menu at the end of a line. To restore several entries at once, select the checkboxes at the beginning of the lines and choose "Restore" above the list.
+In the trash, select "Restore" in the 3-dot menu of an entry. To restore several entries at once in the table view, select the checkboxes at the beginning of the lines and choose "Restore" above the list.
 
 In the following window, you choose the folder the files return to and confirm with "Restore". If you restore a single line, the original folder is preselected if it still exists.
 
