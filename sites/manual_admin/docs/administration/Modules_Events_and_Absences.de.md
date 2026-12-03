@@ -1,9 +1,9 @@
-# Modul Termine und Absenzen {: #module_events_and_absences}
+# Modul Termine / Absenzen {: #module_events_and_absences}
 
 !!! info "frentix-Kund:innen"
     Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Aktivierung.
 
-Das Modul "Termine und Absenzen" ist nutzbar, sobald es in der System-Administration aktiviert ist. Systemadministrator:innen finden die Konfiguration unter:<br>
+Das Modul "Termine / Absenzen" ist nutzbar, sobald es in der System-Administration aktiviert ist. Systemadministrator:innen finden die Konfiguration unter:<br>
 `Administration > Module > Termine / Absenzen`
 
 Nach der Aktivierung stehen zusätzliche Einstellungen für die systemweite Konfiguration zur Verfügung. Läuft Ihr OpenOlat nicht bei frentix, wenden Sie sich für die Aktivierung an die Stelle, die Ihr System betreibt.

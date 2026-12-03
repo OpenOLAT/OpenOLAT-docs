@@ -1,4 +1,4 @@
-# Module Document Pool {: #module_document_pool}
+# Module Document pool {: #module_document_pool}
 
 !!! info "What is the document pool?"
 

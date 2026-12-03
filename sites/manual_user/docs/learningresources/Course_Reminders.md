@@ -64,7 +64,7 @@ In the last step, you enter the e-mail text to be sent. Under "To", select "Acco
 
 With "Only to specific recipients", the reminder goes only to the owners, the responsible coaches or to external e-mail addresses. This option is particularly suitable for test reminders or specific reminders for teachers.
 
-As soon as the conditions for a reminder are met, the e-mails are automatically released for dispatch. System administrators set the sending interval and the sending times for all courses in the [Course Reminders module](../../manual_admin/administration/Modules_Course_Reminders.md).
+As soon as the conditions for a reminder are met, the e-mails are automatically released for dispatch. System administrators set the sending interval and the sending times for all courses in the [Course reminders module](../../manual_admin/administration/Modules_Course_Reminders.md).
 
 
 [To the top of the page ^](#course_reminders)
@@ -405,7 +405,7 @@ With "Send reminders now", you trigger a reminder immediately, without waiting f
 [User tools: Subscriptions >](../personal_menu/Subscriptions.md)<br>
 [Learning path course - Overview >](Learning_path_course/index.md)<br>
 [How can coaches be informed about the learning progress of course participants? >](../../manual_how-to/progress_information/progress_information.md)<br>
-[Module Course Reminders >](../../manual_admin/administration/Modules_Course_Reminders.md)
+[Module Course reminders >](../../manual_admin/administration/Modules_Course_Reminders.md)
 
 **Further reading**<br>
 [User tools: E-Mail >](../personal_menu/E-Mail.md)<br>

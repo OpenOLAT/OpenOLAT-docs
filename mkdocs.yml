@@ -159,6 +159,7 @@ plugins:
           Assign : Zuweisen
           Assign roles : Rollen zuweisen
           Audio : Audio
+          Audio/video recording : Audio/Video-Aufnahme
           Aufgabe  : Aufgabe
           Authorisation in courses : Rechte in Kursen
           Authoring : Autorenbereich
@@ -169,6 +170,7 @@ plugins:
           Cockpit and widgets : Cockpit und Widgets
           Copying instead of rebuilding : Kopieren statt neu bauen
           Course planner : Kursplaner:in
+          COVID certificate : COVID-Zertifikat
           Defining structure rules (element types) : Strukturregeln festlegen (Elementtypen)
           eAssessment OpenBadges: Badges
           Basic concepts : Basiskonzepte
@@ -204,6 +206,7 @@ plugins:
           Competences tags : Kompetenzen verschlagworten
           Components : Bestandteile
           Configuration : Konfiguration
+          Contact tracing : Kontaktverfolgung
           Content domain : Inhaltsdomäne
           Content Editor : Content Editor
           Convert to learning path course : In Lernpfad-Kurs konvertieren
@@ -235,6 +238,7 @@ plugins:
           Course elements : Kursbausteine
           Course Operation : Kursbetrieb
           Course Planner : Course Planner
+          Course reminders : Kurserinnerungen
           Course Problems and Error Messages : Probleme und Fehlermeldungen im Kurs
           Course Settings : Kurseinstellungen
           Course statistics : Kursstatistiken
@@ -277,6 +281,7 @@ plugins:
           Details and metadata : Detailansicht und Metadaten
           Developer cookbook: Developer Cookbook
           Document : Dokument
+          Document pool : Dokumentenpool
           Drawing : Zeichnen
           e-Assessment Administration : e-Assessment Administration
           E-mail : E-Mail
@@ -373,7 +378,7 @@ plugins:
           Info messages : Mitteilungen
           Info page : Infoseite
           Information on OpenOlat : Informationen zu OpenOlat
-          Instant Messaging : Instant Messaging
+          Instant Messaging : Instant-Messaging
           Introduction for authors : Einführung für Autor:innen
           Introduction for administrators : Einführung für Administrator:innen
           Invoice : Rechnung
@@ -389,6 +394,7 @@ plugins:
           Learning Activities in Courses : Lernaktivitäten im Kurs
           Learning areas : Lernbereich
           Learning path course : Lernpfadkurs
+          Learning resource : Lernressource
           Learning resources : Lernressourcen
           Leave : Verlassen
           Lectures : Lektionen
@@ -406,6 +412,7 @@ plugins:
           Line manager : Linienvorgesetzte(r)
           Link list : Linkliste
           Listen and watch : Anhören und ansehen
+          Live stream : Livestream
           Local search : Lokale Suche
           Login : Login
           Login and registration : Login und Registrierung
@@ -430,31 +437,6 @@ plugins:
           Microsoft Teams : Microsoft Teams
           Microsoft Teams module : Modul Microsoft Teams
           Modules : Module
-          Module Audio/Video Recording: Modul Audio-/Video-Aufnahme
-          Module Catalog : Modul Katalog
-          Module Contact Tracing : Modul Kontaktverfolgung
-          Module Course : Modul Kurs
-          Module Course Planner : Modul Course Planner
-          Module Course Reminders : Modul Kurserinnerungen
-          Module Curriculum : Modul Curriculum
-          Module Document pool : Modul Dokumentenpool
-          Module Events / Absences : Modul Termine / Absenzen
-          Module External page : Modul Externe Seite
-          Module Groups : Modul Gruppen
-          Module Instant Messaging: Modul Instant Messaging
-          Module Lectures : Modul Lektionen
-          Module Learning resource : Modul Lernressource
-          Module Media Center : Modul Media Center
-          Module Quality Management : Modul Qualitätsmanagement
-          Module OAI PMH : Modul OAI PMH
-          Module Organisations : Modul Organisationen
-          Module Projects : Modul Projekte
-          Module Rooms : Modul Räume
-          Module Repository: Modul Repository
-          Module Taxonomy : Modul Taxonomie
-          Module Time Period : Modul Zeitabschnitte
-          Module To-do : Modul To-do
-          Module Video : Modul Video
           Multiple checklists : Mehrere Checklisten
           Multiple choice : Multiple Choice
           Multiple HTML pages : Mehrere HTML-Seiten
@@ -477,6 +459,7 @@ plugins:
           Order : Reihenfolge
           Orders : Aufträge
           Order management : Auftragsverwaltung
+          Organisations : Organisationen
           Organize a topic assignment : Themenvergabe organisieren
           Overview : Übersicht
           Overview pages and widgets : Übersichtsseiten und Widgets
@@ -507,6 +490,7 @@ plugins:
           Portfolio task : Portfolioaufgabe
           Portfolio 2.0 Template : Portfolio 2.0 Vorlage
           Practice: Übung
+          Privacy : Datenschutz
           Process of an assessment portfolio : Prozess eines Bewertungsportfolios
           Product : Produkt
           Product owner : Produktbesitzer:in
@@ -533,6 +517,7 @@ plugins:
           Reporting : Reporte
           Reports : Reports
           Reports and evaluations : Reports und Auswertungen
+          Request account deletion : Anfrage Konto löschen
           Requirements : Voraussetzungen
           Requirements when Working with OpenOlat : Voraussetzungen für die Arbeit mit OpenOlat
           Reset data : Daten zurücksetzen
@@ -544,11 +529,13 @@ plugins:
           Roles and Rights : Rollen und Rechte
           Role user to user : Rolle Person zu Person
           Room management : Raumverwaltung
+          Rooms : Räume
           Rubric : Rubrik
           Save as template : Als Template speichern
           Schedule : Terminplan 
           SCORM 1.2 : SCORM 1.2
           SCORM Learning Content : SCORM-Lerninhalt
+          SEO / OAI-PMH metadata : SEO / OAI-PMH Metadaten
           Search : Suchfunktion
           Search in a course : Suche im Kurs
           Search in the file hub : Suche im File Hub
@@ -608,6 +595,7 @@ plugins:
           Three steps to your binder : Drei Schritte zu Ihrer Mappe
           Three Steps to Your Task : Drei Schritte zu Ihrer Aufgabe
           Timeline : Timeline
+          Time periods : Zeitabschnitte
           To-dos basics : "To-dos: Grundlagen"
           To-dos : To-dos
           To-dos in the course : To-dos im Kurs

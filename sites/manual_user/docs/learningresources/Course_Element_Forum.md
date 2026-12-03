@@ -31,7 +31,7 @@ If "Allow posts using an alias" is switched on, the authors of a post enter a na
 
 If "Activate alias in every message" is switched on as well, the option "Use alias" is already selected when writing each post.
 
-Both options appear in the tab as soon as the system administration allows aliases: under `Administration > Modules > Forum` with "Allow posts using an alias". More about this in the [administration manual](../../manual_admin/administration/Modules/index.md#forum).
+Both options appear in the tab as soon as the system administration allows aliases: under `Administration > Modules > Forum` with "Allow posts using an alias". More about this in the [administration manual](../../manual_admin/administration/Modules_Forum.md#forum).
 
 ![In the Configuration tab, you allow posts using an alias and define below who moderates and creates posts](assets/forum_config_v1_en.png){ class="shadow lightbox" title="Course editor, course element Forum, Configuration tab · 2026.11.27" }
 
@@ -189,7 +189,7 @@ c) The [File dialog](../learningresources/Course_Element_File_Dialog.md) combine
 
 **Mentioned on this page**<br>
 [Roles and Rights: Which roles are available? >](../basic_concepts/Roles/index.md)<br>
-[Modules: Overview >](../../manual_admin/administration/Modules/index.md)<br>
+[Module Forum >](../../manual_admin/administration/Modules_Forum.md)<br>
 [Personal Configuration: Profile >](../personal_menu/Profile/index.md)<br>
 [User tools: Subscriptions >](../personal_menu/Subscriptions.md)<br>
 [Course Element "Info messages" >](Course_Element_Notifications.md)<br>

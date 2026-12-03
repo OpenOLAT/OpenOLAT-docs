@@ -31,7 +31,7 @@ Ist "Beiträge mit Pseudonym zulassen" eingeschaltet, tragen die Verfasser:innen
 
 Ist zusätzlich "Pseudonym im einzelnen Forum-Post aktiviert" eingeschaltet, ist beim Verfassen jedes Beitrags die Option "Pseudonym verwenden" bereits gewählt.
 
-Beide Optionen erscheinen im Tab, sobald die System-Administration Pseudonyme erlaubt: unter `Administration > Module > Forum` mit "Schreiben mit einem Pseudonym gestatten". Mehr dazu im [Administrationshandbuch](../../manual_admin/administration/Modules/index.de.md#forum).
+Beide Optionen erscheinen im Tab, sobald die System-Administration Pseudonyme erlaubt: unter `Administration > Module > Forum` mit "Schreiben mit einem Pseudonym gestatten". Mehr dazu im [Administrationshandbuch](../../manual_admin/administration/Modules_Forum.de.md#forum).
 
 ![Im Tab Konfiguration erlauben Sie Beiträge mit Pseudonym und legen darunter fest, wer moderiert und Beiträge erstellt](assets/forum_config_v1_de.png){ class="shadow lightbox" title="Kurseditor, Kursbaustein Forum, Tab Konfiguration · 2026.11.27" }
 
@@ -188,7 +188,7 @@ c) Die [Dateidiskussion](../learningresources/Course_Element_File_Dialog.de.md) 
 
 **Auf dieser Seite erwähnt**<br>
 [Rollen und Rechte: Welche Rollen gibt es? >](../basic_concepts/Roles/index.de.md)<br>
-[Module: Übersicht >](../../manual_admin/administration/Modules/index.de.md)<br>
+[Modul Forum >](../../manual_admin/administration/Modules_Forum.de.md)<br>
 [Persönliche Konfiguration: Profil >](../personal_menu/Profile/index.de.md)<br>
 [Persönliche Werkzeuge: Abonnements >](../personal_menu/Subscriptions.de.md)<br>
 [Kursbaustein "Mitteilungen" >](Course_Element_Notifications.de.md)<br>

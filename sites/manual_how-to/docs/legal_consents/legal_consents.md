@@ -88,7 +88,7 @@ For part of this information, restrictions can be set in the system administrati
 There you specify which system roles are allowed to view the administrative user properties, for example during account searches or in lists. Which user properties are considered administrative is configured in the user properties.
 
 If you have any questions, please contact your system administrators.<br>
-You can find more information here: [Data Protection Module (Administration manual) >](../../manual_admin/administration/Modules/index.md#data_privacy)
+You can find more information here: [Module Privacy (Administration manual) >](../../manual_admin/administration/Modules_Privacy.md#data_privacy)
 
 [To the top of the page ^](#legal_consents)
 

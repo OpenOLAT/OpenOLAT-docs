@@ -1,9 +1,9 @@
-# Module Events and Absences {: #module_events_and_absences}
+# Module Events / Absences {: #module_events_and_absences}
 
 !!! info "frentix customers"
     For frentix customers, their customer advisor at frentix takes care of the activation.
 
-The module "Events and Absences" can be used as soon as it is activated in the system administration. System administrators find the configuration under:<br>
+The module "Events / Absences" can be used as soon as it is activated in the system administration. System administrators find the configuration under:<br>
 `Administration > Modules > Events / Absences`
 
 After activation, additional settings for the system-wide configuration are available. If your OpenOlat is not operated by frentix, contact the party that operates your system for the activation.

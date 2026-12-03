@@ -1,4 +1,4 @@
-# Module Course Reminders {: #reminders}
+# Module Course reminders {: #reminders}
 
 
 In the system administration under `Administration > Modules > Course reminders` you define whether and when OpenOlat sends the reminders created in the courses automatically. In addition to the reminders in courses, the sending is also required for recertification.
@@ -24,5 +24,11 @@ The following time intervals can be set for automatic dispatch:
 
     If the option "Activate course reminders" is deactivated, the automatic sending in the courses cannot be overridden.
 
+
+## Further information {: #further_information}
+
+**Further reading**<br>
+[Course Reminders >](../../manual_user/learningresources/Course_Reminders.md)<br>
+[Modules: Overview >](Modules/index.md)
 
 [To the top of the page ^](#reminders)

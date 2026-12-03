@@ -102,7 +102,7 @@ erfasst werden. Je mehr Angaben die Autoren also hier einpflegen und je besser d
 Optionen zur SEO finden Sie als Systemadministrator:in auf derselben Seite, auf der Sie auch die Funktion generell einschalten, in der System-Administration unter:<br>
 `Administration > Module > SEO / OAI-PMH Metadaten`
 
-Weitere Informationen finden Sie im Administrationshandbuch: [Modul OAI PMH](../../manual_admin/administration/Modules_OAI.de.md)
+Weitere Informationen finden Sie im Administrationshandbuch: [Modul SEO / OAI-PMH Metadaten](../../manual_admin/administration/Modules_OAI.de.md)
 
 
 ## Wie gibt OpenOlat die Daten weiter?
@@ -121,7 +121,7 @@ OpenOlat übergibt der Suchmaschine den Link auf die Resource-Infoseite. Dann du
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
-[Modul OAI PMH >](../../manual_admin/administration/Modules_OAI.de.md)
+[Modul SEO / OAI-PMH Metadaten >](../../manual_admin/administration/Modules_OAI.de.md)
 
 **Weiterführend**<br>
 [Kurseinstellungen - Tab Freigabe >](../../manual_user/learningresources/Course_Settings_Share/index.de.md)<br>

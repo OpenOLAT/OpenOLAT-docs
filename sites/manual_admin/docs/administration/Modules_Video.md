@@ -79,7 +79,7 @@ In the "Manage transcodings" tab you see per resolution how many videos there ar
 [Learning resource: Video >](../../manual_user/learningresources/Learning_resource_Video.md)
 
 **Further reading**<br>
-[Module Audio/Video Recording >](Modules_Audio_Video_Recording.md)<br>
+[Module Audio/video recording >](Modules_Audio_Video_Recording.md)<br>
 [Course Element "Video" >](../../manual_user/learningresources/Course_Element_Video.md)
 
 [To the top of the page ^](#module_video)

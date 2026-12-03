@@ -87,7 +87,7 @@ Teilen Sie den Link zum externen Katalog auf LinkedIn, in Teams oder einem ander
 
 [Course Planner: Durchführungen >](Course_Planner_Implementations.de.md)<br>
 [Navigation >](../basic_concepts/Navigation.de.md)<br>
-[Modul OAI PMH >](../../manual_admin/administration/Modules_OAI.de.md)<br>
+[Modul SEO / OAI-PMH Metadaten >](../../manual_admin/administration/Modules_OAI.de.md)<br>
 [Modul Katalog >](../../manual_admin/administration/Modules_Catalog_2.0.de.md)<br>
 [Katalog 2.0: Übersicht >](catalog2.0/index.de.md)<br>
 [Katalog 2.0 - Angebote >](catalog2.0_angebote.de.md)<br>

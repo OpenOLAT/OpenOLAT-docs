@@ -13,14 +13,14 @@ If the quality management is switched on, OpenOlat users see the entry "Quality 
 Calling up "Suggestion for improvement" opens a mail window in which text can be entered freely. As recipient, the window shows "Quality officer". This is not a role but the email addresses that system administrators set in the field "Recipient email addresses" in the system administration:<br>
 `Administration > Modules > Quality management`
 
-The page [Module Quality Management](../../manual_admin/administration/Modules_Quality_Management.md#settings_improvement) describes these settings.
+The page [Module Quality management](../../manual_admin/administration/Modules_Quality_Management.md#settings_improvement) describes these settings.
 
 ![Mail form Suggestion for improvement with prefilled sender and recipient quality officers, fields for subject and message, attachment and the option copy to sender](assets/quality_management_improvement_mail_v1_de.png){ class="lightbox" title="Mail form Suggestion for improvement" }
 
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Module Quality Management >](../../manual_admin/administration/Modules_Quality_Management.md)
+[Module Quality management >](../../manual_admin/administration/Modules_Quality_Management.md)
 
 **Further reading**<br>
 [Quality Management: Overview >](Quality_Management/index.md)<br>

@@ -70,7 +70,7 @@ Sind Sie mit einer eingetragenen Absenz nicht einverstanden, können Sie einen R
 
 **Weiterführend**<br>
 [Termine und Absenzen (Basiskonzept) >](../basic_concepts/Events_and_Absences.de.md)<br>
-[Modul Termine und Absenzen >](../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
+[Modul Termine / Absenzen >](../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
 [Kurseinstellungen - Tab Durchführung >](../learningresources/Course_Settings_Execution.de.md)<br>
 [Termine und Absenzen (Kurs) >](../learningresources/Events_and_absences.de.md)<br>
 [Toolbar: Termine >](../learningresources/Toolbar_Events.de.md)<br>

@@ -100,3 +100,13 @@ If people who are not registered as users in OpenOlat are also to work on the pr
 !!! info "Note"
 
     "External member" is not a role. An external member can have every role in the project except owner. Only owners may delete the entire project, and this right stays reserved for registered OpenOlat users.
+
+
+## Further information {: #further_information}
+
+**Further reading**<br>
+[Projects: Overview >](../../manual_user/area_modules/Project_Overview/index.md)<br>
+[Projects - Administration >](../../manual_user/area_modules/Project_Admin.md)<br>
+[Modules: Overview >](Modules/index.md)
+
+[To the top of the page ^](#module_projects)

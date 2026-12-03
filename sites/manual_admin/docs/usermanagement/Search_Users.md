@@ -97,7 +97,7 @@ If an OpenOlat instance uses the Course Planner, there are other roles available
 ### Account roles {: #user_roles}
 
 Here you see which accounts are linked through a role user to user, for example who is whose supervisor. Each role and each contra-role has its own entry with the accounts that hold it. The menu entry "Account roles" only appears when "Role user to user" is switched on and at least one role is set up. You set up the roles in the system administration under:<br>
-`Administration > Modules > Role user to user`, see [Role user to user](../administration/Modules/index.md#role_user_to_user)
+`Administration > Modules > Role user to user`, see [Role user to user](../administration/Modules_Role_User_To_User.md#role_user_to_user)
 
 For example:
 

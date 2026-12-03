@@ -25,4 +25,10 @@ Es können folgende Zeitintervalle für den automatischen Versand eingestellt we
     Ist die Option "Kurserinnerungen einschalten" deaktiviert, kann der automatische Versand in den Kursen nicht übersteuert werden.
 
 
-[zum Seitenanfang ^](#reminders)
+## Weiterführende Informationen {: #further_information}
+
+**Weiterführend**<br>
+[Erinnerungen >](../../manual_user/learningresources/Course_Reminders.de.md)<br>
+[Module: Übersicht >](Modules/index.de.md)
+
+[Zum Seitenanfang ^](#reminders)

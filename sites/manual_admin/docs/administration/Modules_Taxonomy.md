@@ -240,7 +240,7 @@ If the field "Subjects" stays empty although the AI has generated title, descrip
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Module Document Pool >](Modules_Document_pool.md)<br>
+[Module Document pool >](Modules_Document_pool.md)<br>
 [Question Bank: Overview >](../../manual_user/area_modules/Question_Bank/index.md)<br>
 [e-Assessment Administration: ePortfolio >](eAssessment_ePortfolio.md)<br>
 [Module Catalog >](Modules_Catalog_2.0.md)<br>

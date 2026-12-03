@@ -92,7 +92,7 @@ angegebenen Lizenzgeber zu.
 [www.creativecommons.org >](http://www.creativecommons.org/)<br>
 [Modul Media Center >](Modules_Media_Center.de.md)<br>
 [Dateien und Ordner >](Files_and_Folders.de.md)<br>
-[Modul OAI PMH >](Modules_OAI.de.md)<br>
+[Modul SEO / OAI-PMH Metadaten >](Modules_OAI.de.md)<br>
 [Kurseinstellungen - Tab Metadaten >](../../manual_user/learningresources/Course_Settings_Metadata.de.md)
 
 [Zum Seitenanfang ^](#licences)

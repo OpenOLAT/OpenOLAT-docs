@@ -188,7 +188,7 @@ Anyone who wants to know who teaches, manages or masters a discipline finds this
 
 Which subjects a person sees in the question bank is determined by their Teach and Manage competences. Whether they can assign questions only to these subjects is controlled by the setting "Selectable subjects". Who sees final questions is controlled by the setting "Visibility of final questions". Both settings are described on the page [e-Assessment Administration: Question bank](../../manual_admin/administration/eAssessment_Question_bank.md). If the review process is switched on, these subjects also appear in the menu of the question bank under "My question bank", "Review" and "Final".
 
-For the document pool, system administrators define per level type which competence types may read, edit or manage the documents of the taxonomy levels of this type. They do this in the system administration under `Administration > Modules > Document pool` in the tab "Access permissions", see [Module Document Pool](../../manual_admin/administration/Modules_Document_pool.md#tab_permissions).
+For the document pool, system administrators define per level type which competence types may read, edit or manage the documents of the taxonomy levels of this type. They do this in the system administration under `Administration > Modules > Document pool` in the tab "Access permissions", see [Module Document pool](../../manual_admin/administration/Modules_Document_pool.md#tab_permissions).
 
 ![A person with the Teach competence on the subject Englisch sees it in the menu of the question bank, the list shows the questions of this subject](assets/taxonomy_concept_question_bank_v1_en.png){ class="shadow lightbox" title="Question bank, My question bank · 2026.10.09" }
 
@@ -226,7 +226,7 @@ How system administrators create a taxonomy, create level types and taxonomy lev
 - [e-Assessment Administration: Question bank](../../manual_admin/administration/eAssessment_Question_bank.md)
 - [e-Assessment Administration: ePortfolio](../../manual_admin/administration/eAssessment_ePortfolio.md#taxonomy_linking)
 - [Module Media Center](../../manual_admin/administration/Modules_Media_Center.md#taxonomy)
-- [Module Document Pool](../../manual_admin/administration/Modules_Document_pool.md#tab_document_pool)
+- [Module Document pool](../../manual_admin/administration/Modules_Document_pool.md#tab_document_pool)
 
 System administrators set up the launchers and filters of the catalog in the system administration under `Administration > Modules > Catalog`, see [Module Catalog](../../manual_admin/administration/Modules_Catalog_2.0.md).
 
@@ -241,7 +241,7 @@ System administrators set up the launchers and filters of the catalog in the sys
 [Quality Management: Analysis >](../area_modules/Quality_Management_Analysis.md)<br>
 [Portfolio - General Information >](../area_modules/Portfolio_General_Information.md)<br>
 [e-Assessment Administration: Question bank >](../../manual_admin/administration/eAssessment_Question_bank.md)<br>
-[Module Document Pool >](../../manual_admin/administration/Modules_Document_pool.md)<br>
+[Module Document pool >](../../manual_admin/administration/Modules_Document_pool.md)<br>
 [Personal achievements/successes: Competences >](../personal_menu/Competences.md)<br>
 [Personal achievements/successes: Evidence of Achievements >](../personal_menu/Evidence_of_Achievements.md)<br>
 [Module Learning resource >](../../manual_admin/administration/Modules_Learning_Resource.md)<br>

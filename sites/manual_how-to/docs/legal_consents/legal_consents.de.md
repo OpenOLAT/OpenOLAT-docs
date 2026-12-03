@@ -88,7 +88,7 @@ Für einen Teil dieser Angaben lassen sich in der System-Administration Einschr�
 Dort wird festgelegt, welche Systemrollen die administrativen Benutzer:innen-Properties z.B. bei der Kontensuche oder in Listen sehen dürfen. Welche Benutzer:innen-Properties als administrativ gelten, wird bei den Benutzer:innen-Properties konfiguriert.
 
 Wenden Sie sich bei Fragen an Ihre Systemadministrator:innen.<br>
-Informationen finden Sie hier: [Modul Datenschutz (Administrationshandbuch) >](../../manual_admin/administration/Modules/index.de.md#data_privacy)
+Informationen finden Sie hier: [Modul Datenschutz (Administrationshandbuch) >](../../manual_admin/administration/Modules_Privacy.de.md#data_privacy)
 
 [Zum Seitenanfang ^](#legal_consents)
 

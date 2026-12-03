@@ -53,7 +53,7 @@ The absence management displayed in the main navigation and described below is a
 
 As with all modules, system administrators switch this module on. For absence management to be available in the main navigation, the "Events and absences" module must be switched on in the system administration:<br>
 `Administration > Modules > Events / Absences`<br>
-Find out more under [Module Events and Absences](../../manual_admin/administration/Modules_Events_and_Absences.md).
+Find out more under [Module Events / Absences](../../manual_admin/administration/Modules_Events_and_Absences.md).
 
 In a specific course, OpenOlat switches on the Event & absence management itself as soon as an event is created for the course with "Add event", for example in the Course Planner. Course owners can switch it on and off manually and configure it for the course in the course administration:<br>
 `Course > Administration > Settings > Tab "Execution" > Section "Configuration of Event & Absence management in course"`<br>
@@ -175,7 +175,7 @@ The report summarizes the attendances per person: as an "Aggregated list" across
 **Mentioned on this page**<br>
 [Events and absences >](../learningresources/Events_and_absences.md)<br>
 [User tools: Absences >](../personal_menu/Absences.md)<br>
-[Module Events and Absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
+[Module Events / Absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
 [Course Settings - Tab Execution >](../learningresources/Course_Settings_Execution.md)<br>
 [Course Planner: Events >](../area_modules/Course_Planner_Events.md)
 

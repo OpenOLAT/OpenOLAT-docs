@@ -104,6 +104,6 @@ Wählen und öffnen Sie im Media Center das gewünschte Audio. Unter dem Button 
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
-[Modul Audio-/Video-Recording](../../manual_admin/administration/Modules_Audio_Video_Recording.de.md)
+[Modul Audio/Video-Aufnahme](../../manual_admin/administration/Modules_Audio_Video_Recording.de.md)
 
 [zum Seitenanfang ^](#audio-aufnehmen)

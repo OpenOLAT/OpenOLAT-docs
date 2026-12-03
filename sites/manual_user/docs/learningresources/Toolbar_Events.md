@@ -154,7 +154,7 @@ Here you work with the events themselves: you create events and record absences.
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Module Events and Absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
+[Module Events / Absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
 [Events and absences (course administration) >](../learningresources/Events_and_absences.md)<br>
 [Course Settings - Tab Execution >](../learningresources/Course_Settings_Execution.md)<br>
 [Assessment management: Assessment mode >](../learningresources/Assessment_mode.md)<br>

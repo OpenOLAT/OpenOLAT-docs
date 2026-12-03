@@ -78,7 +78,7 @@ Im Tab "Transcodings verwalten" sehen Sie je Auflösung, wie viele Videos es gib
 [Lernressource: Video >](../../manual_user/learningresources/Learning_resource_Video.de.md)
 
 **Weiterführend**<br>
-[Modul Audio-/Video-Recording >](Modules_Audio_Video_Recording.de.md)<br>
+[Modul Audio/Video-Aufnahme >](Modules_Audio_Video_Recording.de.md)<br>
 [Kursbaustein "Video" >](../../manual_user/learningresources/Course_Element_Video.de.md)
 
 [Zum Seitenanfang ^](#module_video)

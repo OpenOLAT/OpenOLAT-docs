@@ -104,6 +104,6 @@ Select and open the desired audio in the Media Center. Under the button with the
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Module Audio/Video Recording](../../manual_admin/administration/Modules_Audio_Video_Recording.md)
+[Module Audio/video recording](../../manual_admin/administration/Modules_Audio_Video_Recording.md)
 
 [To the top of the page ^](#audio-recording)

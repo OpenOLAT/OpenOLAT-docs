@@ -10,6 +10,8 @@ In the e-Assessment menu of the system administration, system administrators set
 
 If you are looking for a menu item, the overview tells you in one sentence what it is for, and the link takes you to its description. The table follows the order of the menu "e-Assessment".
 
+<clear/>
+
 | Menu item | Purpose |
 |---|---|
 | [Coaching](#coaching) | See that coaching is switched on for the instance. Described further down on this page. |

@@ -1,4 +1,4 @@
-# Module Quality Management {: #Modules_Quality_Management}
+# Module Quality management {: #Modules_Quality_Management}
 
 With quality management, quality managers plan data collections, analyse them and derive measures. The module is switched off by default. System administrators switch it on in the system administration and set the related options there:<br>
 `Administration > Modules > Quality management`

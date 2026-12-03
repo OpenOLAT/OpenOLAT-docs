@@ -181,7 +181,7 @@ Clicking on a three-dot icon shows the options
 
 ### Step 7: Activate the Events / Absences module if necessary {: #SEB_module_events}
 
-For anyone working with the [“Events and Absences” module](../../manual_admin/administration/Modules_Events_and_Absences.md):<br>
+For anyone working with the [“Events / Absences” module](../../manual_admin/administration/Modules_Events_and_Absences.md):<br>
 Exam mode and SEB configuration can also be set directly on an event.
 
 As a system administrator, you enable the module "Events / Absences" in the system administration under: `Administration > Modules > Events / Absences > Configuration tab`.<br>
@@ -347,7 +347,7 @@ As a rule, no further intervention should be made while the assessment mode is r
 [Assessment inspection >](../../manual_user/learningresources/Assessment_inspection.md)<br>
 [e-Assessment Administration: Assessment management (Administration manual) >](../../manual_admin/administration/e-Assessment_AssessmentMgmt.md)<br>
 [Assessment management by course owners and coaches >](../../manual_user/learningresources/Assessment_Management/index.md)<br>
-[Events and Absences module >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
+[Events / Absences module >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
 [Course Settings - Tab Execution >](../../manual_user/learningresources/Course_Settings_Execution.md)<br>
 [Toolbar: Events >](../../manual_user/learningresources/Toolbar_Events.md)
 

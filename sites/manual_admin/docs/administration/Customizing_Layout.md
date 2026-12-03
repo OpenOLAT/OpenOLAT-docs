@@ -40,7 +40,7 @@ In this section, you define the text of the footer in the bottom-right corner an
 
 **Mentioned on this page**<br>
 [Catalog 2.0: Overview >](../../manual_user/area_modules/catalog2.0/index.md)<br>
-[Module OAI-PMH >](Modules_OAI.md)
+[Module SEO / OAI-PMH metadata >](Modules_OAI.md)
 
 **Further reading**<br>
 [Customizing: Overview >](Customizing/index.md)<br>

@@ -87,7 +87,7 @@ If you share the link to the external catalog on LinkedIn, in Teams or another n
 
 [Course Planner: Implementations >](Course_Planner_Implementations.md)<br>
 [Navigation >](../basic_concepts/Navigation.md)<br>
-[Module OAI-PMH >](../../manual_admin/administration/Modules_OAI.md)<br>
+[Module SEO / OAI-PMH metadata >](../../manual_admin/administration/Modules_OAI.md)<br>
 [Module Catalog >](../../manual_admin/administration/Modules_Catalog_2.0.md)<br>
 [Catalog 2.0: Overview >](catalog2.0/index.md)<br>
 [Catalog 2.0 - Offers >](catalog2.0_angebote.md)<br>

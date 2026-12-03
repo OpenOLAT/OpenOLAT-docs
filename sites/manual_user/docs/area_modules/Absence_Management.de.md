@@ -53,7 +53,7 @@ Die in der Hauptnavigation angezeigte und nachstehend beschriebene Absenzenverwa
 
 Wie alle Module schalten Systemadministrator:innen auch dieses Modul ein. Damit die Absenzenverwaltung in der Hauptnavigation verfügbar ist, muss das Modul "Termine und Absenzen" in der System-Administration eingeschaltet sein:<br>
 `Administration > Module > Termine / Absenzen`<br>
-Mehr dazu finden Sie unter [Modul Termine und Absenzen](../../manual_admin/administration/Modules_Events_and_Absences.de.md).
+Mehr dazu finden Sie unter [Modul Termine / Absenzen](../../manual_admin/administration/Modules_Events_and_Absences.de.md).
 
 In einem bestimmten Kurs schaltet OpenOlat die Termin- und Absenzenverwaltung selbst ein, sobald für den Kurs ein Termin mit "Termin hinzufügen" erstellt wird, zum Beispiel im Course Planner. Von Hand ein- und ausschalten und für den Kurs konfigurieren können Kursbesitzer:innen sie in der Kurs-Administration:<br>
 `Kurs > Administration > Einstellungen > Tab "Durchführung" > Abschnitt "Konfiguration Termin- und Absenzenverwaltung im Kurs"`<br>
@@ -175,7 +175,7 @@ Der Report fasst die Anwesenheiten je Person zusammen: als "Aggregierte Liste" �
 **Auf dieser Seite erwähnt**<br>
 [Termine und Absenzen >](../learningresources/Events_and_absences.de.md)<br>
 [Persönliche Werkzeuge: Absenzen >](../personal_menu/Absences.de.md)<br>
-[Modul Termine und Absenzen >](../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
+[Modul Termine / Absenzen >](../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
 [Kurseinstellungen - Tab Durchführung >](../learningresources/Course_Settings_Execution.de.md)<br>
 [Course Planner: Termine >](../area_modules/Course_Planner_Events.de.md)
 

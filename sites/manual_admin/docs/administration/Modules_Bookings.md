@@ -1,0 +1,16 @@
+# Module Bookings {: #booking_orders}
+
+If you want to know what was booked in the whole instance, you see the booking orders of all learning resources, groups and implementations in one place:<br>
+`Administration > Modules > Bookings`
+
+The list shows the booking orders created since the same day of the previous month and is read-only. The tabs "All", "Open", "Done", "Paid", "Canceled" and "Error" and the filters "Status" and "Offer type" narrow it down. The column "Content" names what was booked. You see older booking orders in the list of the learning resource, group or implementation itself, which has no time limit: for a course under `Course > Administration > Offer types`, for a group in the menu item "Booking orders" of the group, for an implementation under `Course Planner > Implementations > "your implementation" > Tab Catalog > Booking orders`. What the statuses of the booking orders mean is described in [Offer types: Status of booking orders](../../manual_user/learningresources/Offer_Types.md#order_status).
+
+## Further information {: #further_information}
+
+**Mentioned on this page**<br>
+[Offer types >](../../manual_user/learningresources/Offer_Types.md)
+
+**Further reading**<br>
+[Modules: Overview >](Modules/index.md)
+
+[To the top of the page ^](#booking_orders)

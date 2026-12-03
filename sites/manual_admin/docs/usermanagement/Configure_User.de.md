@@ -317,7 +317,7 @@ Den Reiter erreichen Administrator:innen, Benutzerverwalter:innen und Rollenverw
 ### Beziehungen [:octicons-tag-16:{ title="ab Release 13.2 (OO-3305)" }](https://track.frentix.com/issue/OO-3305)
 
 Soll eine vorgesetzte Person, ein Elternteil oder eine ausbildungsverantwortliche Person Rechte gegenüber einer anderen Person erhalten, legen Sie im Reiter "Beziehungen" diese Beziehung zwischen den beiden Konten fest. Voraussetzung ist, dass in der System-Administration Rollen für Person zu Person definiert sind. Diese Rollen erteilen den verbundenen Personen die Rechte, die dort festgelegt sind. Sie finden die Rollen unter:<br>
-`Administration > Module > Rolle Person zu Person`, siehe [Rolle Person zu Person](../administration/Modules/index.de.md#role_user_to_user). Einen Überblick über die Rollen gibt [Benutzerrollen](index.de.md).
+`Administration > Module > Rolle Person zu Person`, siehe [Rolle Person zu Person](../administration/Modules_Role_User_To_User.de.md#role_user_to_user). Einen Überblick über die Rollen gibt [Benutzerrollen](index.de.md).
 
 Den Reiter zeigt OpenOlat nur, wenn Rollen für Person zu Person eingeschaltet sind. Ihn erreichen Administrator:innen, Benutzerverwalter:innen, Rollenverwalter:innen und Principals; Beziehungen festlegen können Administrator:innen, Benutzerverwalter:innen und Rollenverwalter:innen.
 

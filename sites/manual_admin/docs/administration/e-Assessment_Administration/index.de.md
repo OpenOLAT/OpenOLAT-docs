@@ -10,6 +10,8 @@ Systemadministrator:innen richten im Menü e-Assessment der System-Administratio
 
 Suchen Sie einen Menüpunkt, sagt Ihnen die Übersicht in einem Satz, wozu er dient, und führt Sie mit dem Link zu seiner Beschreibung. Die Tabelle folgt der Reihenfolge des Menüs "e-Assessment".
 
+<clear/>
+
 | Menüpunkt | Wozu |
 |---|---|
 | [Coaching](#coaching) | Sehen, dass das Coaching auf der Instanz eingeschaltet ist. Beschrieben weiter unten auf dieser Seite. |

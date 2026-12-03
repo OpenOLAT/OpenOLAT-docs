@@ -317,7 +317,7 @@ Administrators, user managers and roles managers reach the tab.
 ### Relations [:octicons-tag-16:{ title="from Release 13.2 (OO-3305)" }](https://track.frentix.com/issue/OO-3305)
 
 If a superior, a parent or a person responsible for training is to receive rights towards another person, you define this relation between the two accounts in the "Relations" tab. The prerequisite is that roles for person to person are defined in the system administration. These roles grant the linked people the rights that are set there. You find the roles under:<br>
-`Administration > Modules > Role user to user`, see [Role user to user](../administration/Modules/index.md#role_user_to_user). An overview of the roles is given in [User roles](index.md).
+`Administration > Modules > Role user to user`, see [Role user to user](../administration/Modules_Role_User_To_User.md#role_user_to_user). An overview of the roles is given in [User roles](index.md).
 
 OpenOlat only shows the tab when roles for person to person are switched on. Administrators, user managers, roles managers and principals reach it; administrators, user managers and roles managers can define relations.
 

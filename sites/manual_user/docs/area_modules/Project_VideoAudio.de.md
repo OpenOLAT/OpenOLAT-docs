@@ -16,7 +16,7 @@ Video- und Audiodateien laden Sie im Bereich "[Dateien](../area_modules/Project_
 
 Ein Video oder eine Audioaufnahme nehmen Sie direkt im Projekt auf, ohne vorher eine Datei vorzubereiten. Im Bereich "Dateien" öffnen Sie dazu das Menü neben dem Button "Datei hochladen" und wählen "Video aufzeichnen" oder "Audio aufzeichnen".
 
-Die beiden Einträge sehen alle Projektmitglieder, deren Rolle Objekte im Projekt anlegen darf (siehe [Rollen](../area_modules/Project_Member_Management.de.md#roles)). Voraussetzung ist, dass die System-Administration die Video- oder die Audioaufzeichnung im [Modul Audio-/Video-Recording](../../manual_admin/administration/Modules_Audio_Video_Recording.de.md) aktiviert hat.
+Die beiden Einträge sehen alle Projektmitglieder, deren Rolle Objekte im Projekt anlegen darf (siehe [Rollen](../area_modules/Project_Member_Management.de.md#roles)). Voraussetzung ist, dass die System-Administration die Video- oder die Audioaufzeichnung im [Modul Audio/Video-Aufnahme](../../manual_admin/administration/Modules_Audio_Video_Recording.de.md) aktiviert hat.
 
 OpenOlat speichert neu aufgenommene Videos als mp4-Dateien, Audios als m4a-Dateien.
 
@@ -65,7 +65,7 @@ Ein Report fasst ein Projekt zusammen, zum Beispiel für die Archivierung. Im Co
 
 [Projekte: Dateien >](../area_modules/Project_Files.de.md)<br>
 [Projekte: Mitgliederverwaltung >](../area_modules/Project_Member_Management.de.md)<br>
-[Modul Audio-/Video-Recording >](../../manual_admin/administration/Modules_Audio_Video_Recording.de.md)<br>
+[Modul Audio/Video-Aufnahme >](../../manual_admin/administration/Modules_Audio_Video_Recording.de.md)<br>
 [Projekte - Cockpit >](../area_modules/Project_Cockpit.de.md)<br>
 [Projekte - Projektreport >](../area_modules/Project_Report.de.md)
 

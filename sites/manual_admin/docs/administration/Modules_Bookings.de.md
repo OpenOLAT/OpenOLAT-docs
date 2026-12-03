@@ -1,0 +1,16 @@
+# Modul Buchungen {: #booking_orders}
+
+Wollen Sie wissen, was in der ganzen Instanz gebucht wurde, sehen Sie die Buchungsaufträge aller Lernressourcen, Gruppen und Durchführungen an einer Stelle:<br>
+`Administration > Module > Buchungen`
+
+Die Liste zeigt die Buchungsaufträge, die seit demselben Tag des Vormonats entstanden sind, und ist nur zum Lesen. Die Reiter "Alle", "Offen", "Erledigt", "Bezahlt", "Storniert" und "Fehler" und die Filter "Status" und "Angebotstyp" grenzen sie ein. Die Spalte "Inhalt" nennt, was gebucht wurde. Ältere Buchungsaufträge sehen Sie in der Liste der Lernressource, Gruppe oder Durchführung selbst, die keine Zeitgrenze hat: bei einem Kurs unter `Kurs > Administration > Angebotsarten`, bei einer Gruppe im Menüpunkt "Buchungsaufträge" der Gruppe, bei einer Durchführung unter `Course Planner > Durchführungen > "Ihre Durchführung" > Tab Katalog > Buchungsaufträge`. Was die Status der Buchungsaufträge bedeuten, beschreibt [Angebotsarten: Status der Buchungsaufträge](../../manual_user/learningresources/Offer_Types.de.md#order_status).
+
+## Weiterführende Informationen {: #further_information}
+
+**Auf dieser Seite erwähnt**<br>
+[Angebotsarten >](../../manual_user/learningresources/Offer_Types.de.md)
+
+**Weiterführend**<br>
+[Module: Übersicht >](Modules/index.de.md)
+
+[Zum Seitenanfang ^](#booking_orders)

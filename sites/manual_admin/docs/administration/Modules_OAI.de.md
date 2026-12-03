@@ -1,4 +1,4 @@
-# Modul OAI PMH {: #oai_pmh}
+# Modul SEO / OAI-PMH Metadaten {: #oai_pmh}
 
 Mit diesem Modul finden Interessierte Ihre veröffentlichten Lernressourcen auch ausserhalb von OpenOlat: OpenOlat gibt deren Metadaten an Portale, Kataloge und Suchmaschinen weiter. Portale und Kataloge holen die Metadaten über eine Schnittstelle nach dem Standard "Open Archives Initiative - Protocol for Metadata Harvesting" (OAI-PMH) ab, Suchmaschinen meldet OpenOlat die Lernressourcen aktiv. Weitergehende Informationen zum Standard finden Sie auf der [Open Archives Webseite](https://www.openarchives.org).
 
@@ -160,10 +160,10 @@ Das Kennzeichen einer [Durchführung](../../manual_user/area_modules/Course_Plan
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
-[Open Archives Webseite](https://www.openarchives.org)<br>
+[Open Archives Webseite >](https://www.openarchives.org)<br>
 [Lizenzen >](Licenses.de.md)<br>
 [Kurseinstellungen - Tab Freigabe >](../../manual_user/learningresources/Course_Settings_Share/index.de.md)<br>
-[indexNow](https://www.indexnow.org/index)<br>
+[indexNow >](https://www.indexnow.org/index)<br>
 [Modul Organisationen >](Modules_Organisations.de.md)<br>
 [Modul Katalog >](Modules_Catalog_2.0.de.md)<br>
 [Modul Taxonomie >](Modules_Taxonomy.de.md)<br>

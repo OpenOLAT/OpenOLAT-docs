@@ -200,7 +200,7 @@ Der Dialog ist kürzer als der eines direkt angelegten Prüfungsmodus und hat ke
 Vorlaufzeit, Nachlaufzeit und die zulässigen IP-Adressen übernimmt OpenOlat beim Markieren des Termins aus den Vorgabewerten. Wo diese stehen, hängt von der Einstellung "Standardkonfiguration überschreiben" ab. Sie steht in den Kurseinstellungen im Abschnitt "Konfiguration Termin- und Absenzenverwaltung im Kurs" unter `Kurs > Administration > Einstellungen > Tab "Durchführung"`:
 
 - **"Ja"**: Es gelten die Felder "Vorlaufzeit", "Nachlaufzeit" und "Erlaubte IP-Adressen" in demselben Abschnitt; "Erlaubte IP-Adressen" erscheint im Dialog als "Zulässige IP-Adressen". Mehr dazu unter [Termin kann als Prüfung markiert werden](Course_Settings_Execution.de.md#event_as_exam).
-- **"Nein"**: Es gelten die Vorgaben der System-Administration unter `Administration > Module > Termine / Absenzen`, siehe [Modul Termine und Absenzen](../../manual_admin/administration/Modules_Events_and_Absences.de.md#event_as_exam).
+- **"Nein"**: Es gelten die Vorgaben der System-Administration unter `Administration > Module > Termine / Absenzen`, siehe [Modul Termine / Absenzen](../../manual_admin/administration/Modules_Events_and_Absences.de.md#event_as_exam).
 
 Ändern Sie die Vorgabewerte später, behalten bereits erstellte Prüfungen ihre Werte.
 
@@ -337,7 +337,7 @@ Lassen Sie die Option leer, schreiben diese Personen weiter, während die Prüfu
 [Wie bereite ich eine Prüfung mit dem Safe Exam Browser (SEB) vor? >](../../manual_how-to/SEB/SEB.de.md)<br>
 [Toolbar: Termine >](../learningresources/Toolbar_Events.de.md)<br>
 [Kurseinstellungen - Tab Durchführung >](Course_Settings_Execution.de.md)<br>
-[Modul Termine und Absenzen >](../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
+[Modul Termine / Absenzen >](../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
 [Bewertungswerkzeug - Übersicht >](Assessment_tool_overview/index.de.md)<br>
 [Tests auswerten und verwalten >](Course_Element_Test/Test_Results.de.md)<br>
 [Rollen und Rechte: Welche Rollen gibt es? >](../basic_concepts/Roles/index.de.md)<br>

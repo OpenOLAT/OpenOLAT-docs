@@ -1,4 +1,4 @@
-# Modul Audio-/Video-Recording {: #module_audio_video_recording}
+# Modul Audio/Video-Aufnahme {: #module_audio_video_recording}
 
 Hier schalten Systemadministrator:innen die Audio- und Videoaufnahmen ein oder aus, die an verschiedenen Stellen in OpenOlat möglich sind. Sie finden die Einstellungen in der System-Administration unter:<br>
 `Administration > Module > Audio/Video-Aufnahme`
@@ -38,11 +38,11 @@ Dieser Bereich enthält Audio- und Videodateien, die auf eine Konvertierung wart
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
-[HandBrakeCLI](../installation/handBrakeCli.md)<br>
-[ffmpeg](../installation/ffmpeg.md)
+[HandBrakeCLI >](../installation/handBrakeCli.md)<br>
+[ffmpeg >](../installation/ffmpeg.md)
 
 **Weiterführend**<br>
-[Modul Video](Modules_Video.de.md)<br>
-[Video aufnehmen](../../manual_user/basic_concepts/Video_Recording.de.md)
+[Modul Video >](Modules_Video.de.md)<br>
+[Video aufnehmen >](../../manual_user/basic_concepts/Video_Recording.de.md)
 
 [Zum Seitenanfang ^](#module_audio_video_recording)

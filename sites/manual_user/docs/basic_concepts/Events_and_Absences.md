@@ -91,7 +91,7 @@ In the event lists, the status is shown in the "Status" column.
 
 !!! info "General note"
 
-    Which of these options are available is defined by system administrators in the system administration: `Administration > Modules > Events / Absences`, tab "Configuration". More on this in [Module Events and Absences](../../manual_admin/administration/Modules_Events_and_Absences.md). If any of the options described are not available to you, please contact your system administrators.
+    Which of these options are available is defined by system administrators in the system administration: `Administration > Modules > Events / Absences`, tab "Configuration". More on this in [Module Events / Absences](../../manual_admin/administration/Modules_Events_and_Absences.md). If any of the options described are not available to you, please contact your system administrators.
 
 !!! info "General note"
 
@@ -195,7 +195,7 @@ A distinction must be made between
 [Course Element "Microsoft Teams" >](../learningresources/Course_Element_Microsoft_Teams.md)<br>
 [Course Settings - Tab Execution >](../learningresources/Course_Settings_Execution.md)<br>
 [User tools: Absences >](../personal_menu/Absences.md)<br>
-[Module Events and Absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
+[Module Events / Absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
 [Toolbar: Events >](../learningresources/Toolbar_Events.md)<br>
 [Coaching - Overview >](../area_modules/Coaching/index.md)
 

@@ -70,7 +70,7 @@ If you disagree with a recorded absence, you can lodge an appeal. After the end 
 
 **Further reading**<br>
 [Events and Absences (basic concept) >](../basic_concepts/Events_and_Absences.md)<br>
-[Module Events and Absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
+[Module Events / Absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
 [Course Settings - Tab Execution >](../learningresources/Course_Settings_Execution.md)<br>
 [Events and absences (course) >](../learningresources/Events_and_absences.md)<br>
 [Toolbar: Events >](../learningresources/Toolbar_Events.md)<br>

@@ -30,13 +30,13 @@ So that data can be collected for quality management purposes, system administra
 In the module configuration, the option "Data collections previews" is switched on by default, in the system administration under `Administration > Modules > Quality management`. If it is switched on, the entry "Data collection previews" appears in the menu of the course administration, for owners and coaches of the course as well as for administrators, learning resource managers and principals:<br>
 `Course > Administration > Data collection previews`
 
-See [Module Quality Management](../../manual_admin/administration/Modules_Quality_Management.md).
+See [Module Quality management](../../manual_admin/administration/Modules_Quality_Management.md).
 
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
 [Quality Management: Data Collection Generators >](../area_modules/Quality_Management_Data_Collection_Generators.md)<br>
-[Module Quality Management >](../../manual_admin/administration/Modules_Quality_Management.md)
+[Module Quality management >](../../manual_admin/administration/Modules_Quality_Management.md)
 
 **Further reading**<br>
 [Quality Management: Data Collection Preview >](../area_modules/Quality_Management_Data_Collection_Preview.md)<br>

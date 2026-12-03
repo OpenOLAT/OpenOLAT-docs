@@ -23,7 +23,7 @@ The **Data collection preview in the "Quality management" module** refers to **a
 
 ## Further information {: #further_information}
 
-[Module Quality Management >](../../manual_admin/administration/Modules_Quality_Management.md)<br>
+[Module Quality management >](../../manual_admin/administration/Modules_Quality_Management.md)<br>
 [Data Collection Preview >](../learningresources/Data_Collection_Previews.md)
 
 [To the top of the page ^](#Quality_Management_Data_Collection_Previews)

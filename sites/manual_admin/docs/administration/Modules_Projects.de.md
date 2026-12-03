@@ -106,3 +106,13 @@ Sollen auch Personen im Projekt mitarbeiten, die nicht in OpenOlat als Benutzer:
 !!! info "Hinweis"
 
     "Externes Mitglied" ist keine Rolle. Ein externes Mitglied kann jede Rolle im Projekt erhalten, ausser Besitzer:in. Nur die Besitzer:innen dürfen das ganze Projekt löschen, und dieses Recht bleibt registrierten OpenOlat-Benutzer:innen vorbehalten.
+
+
+## Weiterführende Informationen {: #further_information}
+
+**Weiterführend**<br>
+[Projekte: Überblick >](../../manual_user/area_modules/Project_Overview/index.de.md)<br>
+[Projekte - Administration >](../../manual_user/area_modules/Project_Admin.de.md)<br>
+[Module: Übersicht >](Modules/index.de.md)
+
+[Zum Seitenanfang ^](#module_projects)

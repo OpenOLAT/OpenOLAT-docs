@@ -24,3 +24,13 @@ Legt fest, welche Benutzer:innen als Empfänger:innen einer Zuweisung zur Auswah
 #### Delegierung an andere Benutzer:innen {: #delegatee}
 
 Legt fest, an welche Benutzer:innen ein To-do delegiert werden darf: an alle Benutzer:innen, nur an Gruppenkontakte, oder an keine (deaktiviert).
+
+
+## Weiterführende Informationen {: #further_information}
+
+**Weiterführend**<br>
+[Persönliche Werkzeuge: To-dos >](../../manual_user/personal_menu/To-Dos.de.md)<br>
+[To-dos: Grundlagen >](../../manual_user/basic_concepts/To_Dos_Basics.de.md)<br>
+[Module: Übersicht >](Modules/index.de.md)
+
+[Zum Seitenanfang ^](#To-Do)

@@ -93,7 +93,7 @@ In den Terminlisten steht der Status in der Spalte "Status".
 
 !!! info "Allgemeiner Hinweis"
 
-    Welche dieser Möglichkeiten zur Verfügung stehen, legen Systemadministrator:innen in der System-Administration fest: `Administration > Module > Termine / Absenzen`, Tab "Konfiguration". Mehr dazu im [Modul Termine und Absenzen](../../manual_admin/administration/Modules_Events_and_Absences.de.md). Sollte eine der beschriebenen Möglichkeiten bei Ihnen nicht zur Verfügung stehen, wenden Sie sich bitte an Ihre Systemadministrator:innen.
+    Welche dieser Möglichkeiten zur Verfügung stehen, legen Systemadministrator:innen in der System-Administration fest: `Administration > Module > Termine / Absenzen`, Tab "Konfiguration". Mehr dazu im [Modul Termine / Absenzen](../../manual_admin/administration/Modules_Events_and_Absences.de.md). Sollte eine der beschriebenen Möglichkeiten bei Ihnen nicht zur Verfügung stehen, wenden Sie sich bitte an Ihre Systemadministrator:innen.
 
 !!! info "Allgemeiner Hinweis"
 
@@ -198,7 +198,7 @@ Es ist zu unterscheiden zwischen
 [Kursbaustein "Microsoft Teams" >](../learningresources/Course_Element_Microsoft_Teams.de.md)<br>
 [Kurseinstellungen - Tab Durchführung >](../learningresources/Course_Settings_Execution.de.md)<br>
 [Persönliche Werkzeuge: Absenzen >](../personal_menu/Absences.de.md)<br>
-[Modul Termine und Absenzen >](../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
+[Modul Termine / Absenzen >](../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
 [Toolbar: Termine >](../learningresources/Toolbar_Events.de.md)<br>
 [Coaching - Übersicht >](../area_modules/Coaching/index.de.md)
 

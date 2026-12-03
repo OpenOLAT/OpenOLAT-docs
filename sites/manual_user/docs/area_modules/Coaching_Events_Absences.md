@@ -4,7 +4,7 @@
 
 !!! info "Prerequisites"
 
-    This tool appears in Coaching if system administrators have activated the [Module Events and Absences](../../manual_admin/administration/Modules_Events_and_Absences.md) and if ["Event & absence management" is switched on](../learningresources/Course_Settings_Execution.md#config_event_and_absence_management) in at least one course.
+    This tool appears in Coaching if system administrators have activated the [Module Events / Absences](../../manual_admin/administration/Modules_Events_and_Absences.md) and if ["Event & absence management" is switched on](../learningresources/Course_Settings_Execution.md#config_event_and_absence_management) in at least one course.
 
 You already see the upcoming events of the current week on the Coaching entry page in the "Events" widget. The "Events / Absences" button opens the complete management with the tabs "Cockpit", "Events", "Absences", "Notices", "Appeals" and "User search".
 
@@ -151,7 +151,7 @@ With the link "Search by participants" you return to the person search. In the r
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Module Events and Absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
+[Module Events / Absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
 [Course Settings - Tab Execution >](../learningresources/Course_Settings_Execution.md)<br>
 [Coaching - People >](../../manual_user/area_modules/Coaching_People.md)<br>
 [Course Planner: Overview >](../../manual_user/area_modules/Course_Planner/index.md)<br>

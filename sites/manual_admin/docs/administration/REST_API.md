@@ -553,7 +553,7 @@ For taxonomies, taxonomy levels and level types, the "Managed objects" section h
 [Data protection >](../usermanagement/Data_protection.md)<br>
 [Jackson](<http://jackson.codehaus.org/>)<br>
 [Module Taxonomy >](Modules_Taxonomy.md)<br>
-[Module Document Pool >](Modules_Document_pool.md)
+[Module Document pool >](Modules_Document_pool.md)
 
 **Further reading**<br>
 [External tools: AI module >](External_Tools_AI.md)<br>

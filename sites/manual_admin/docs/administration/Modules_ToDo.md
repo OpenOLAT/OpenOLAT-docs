@@ -25,3 +25,13 @@ Defines which users are available as recipients of an assignment: all users, onl
 #### Delegation to other users {: #delegatee}
 
 Defines to which users a to-do may be delegated: to all users, only to group peers, or to none (disabled).
+
+
+## Further information {: #further_information}
+
+**Further reading**<br>
+[User tools: To-dos >](../../manual_user/personal_menu/To-Dos.md)<br>
+[To-dos: basics >](../../manual_user/basic_concepts/To_Dos_Basics.md)<br>
+[Modules: Overview >](Modules/index.md)
+
+[To the top of the page ^](#To-Do)

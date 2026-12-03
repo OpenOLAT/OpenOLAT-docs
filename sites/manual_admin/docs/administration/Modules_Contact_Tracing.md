@@ -1,4 +1,4 @@
-# Module Contact Tracing {: #contact_tracing}
+# Module Contact tracing {: #contact_tracing}
 
 With this module, OpenOlat supports contact tracing at the physical locations of an institution.
 
@@ -11,7 +11,7 @@ With this module, OpenOlat supports contact tracing at the physical locations of
 
 ## Overview and practical use [:octicons-tag-16:{ title="from Release 15.3 (OO-4971)" }](https://track.frentix.com/issue/OO-4971){:target="_blank"} {: #overview_practical}
 
-The Contact Tracing module works with the following five steps:
+The module "Contact tracing" works with the following five steps:
 
   1. **Locations**: capture them one by one or via import
   2. **QR codes**: generate them and place them at the locations
@@ -51,7 +51,7 @@ In the step "Preview locations" you select the locations you import. New locatio
 [Import templates >](../../manual_user/basic_concepts/Import_Templates.md)
 
 **youtube**<br>
-[Contact tracing in practice (German)](<https://www.youtube.com/embed/4fO16U6iaiU>)
+[Contact tracing in practice (German) >](<https://www.youtube.com/embed/4fO16U6iaiU>)
 
 [To the top of the page ^](#contact_tracing)
 

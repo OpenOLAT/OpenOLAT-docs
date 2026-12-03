@@ -142,7 +142,7 @@ This requires the OAI-PMH module, which system administrators switch on in the s
 
 Find out more about OER here:<br>
 How-to: [Release courses for indexing >](../../../manual_how-to/oai_pmh/oai_pmh.md#how-do-i-see-in-the-authoring-area-which-courseslearning-resources-are-enabled-for-indexing)<br>
-Admin Manual: [Module OAI-PMH >](../../../manual_admin/administration/Modules_OAI.md)
+Admin Manual: [Module SEO / OAI-PMH metadata >](../../../manual_admin/administration/Modules_OAI.md)
 
 [To the top of the page ^](#tab_share)
 
@@ -225,7 +225,7 @@ If the course is assigned to a product in the Course Planner, the "Product" bloc
 [Offer concepts >](../../basic_concepts/Offer_Concepts.md)<br>
 [Roles and Rights: Which roles are available? >](../../basic_concepts/Roles/index.md)<br>
 [How can I have my courses found by search engines? >](../../../manual_how-to/oai_pmh/oai_pmh.md)<br>
-[Module OAI-PMH >](../../../manual_admin/administration/Modules_OAI.md)<br>
+[Module SEO / OAI-PMH metadata >](../../../manual_admin/administration/Modules_OAI.md)<br>
 [Catalog 2.0 - Sorting/order >](../../area_modules/catalog2.0_sort_offers.md)<br>
 [Catalog 2.0: Overview >](../../area_modules/catalog2.0/index.md)<br>
 [Catalog 2.0 - Offers >](../../area_modules/catalog2.0_angebote.md)<br>

@@ -16,7 +16,7 @@ You upload video and audio files in the "[Files](../area_modules/Project_Files.m
 
 You record a video or an audio recording directly in the project, without preparing a file first. To do so, open the menu next to the button "Upload file" in the "Files" area and select "Record video" or "Record audio".
 
-All project members whose role may create objects in the project see these two entries (see [Roles](../area_modules/Project_Member_Management.md#roles)). The prerequisite is that the system administration has activated video or audio recording in the [Audio/Video Recording module](../../manual_admin/administration/Modules_Audio_Video_Recording.md).
+All project members whose role may create objects in the project see these two entries (see [Roles](../area_modules/Project_Member_Management.md#roles)). The prerequisite is that the system administration has activated video or audio recording in the [Audio/video recording module](../../manual_admin/administration/Modules_Audio_Video_Recording.md).
 
 OpenOlat saves newly recorded videos as mp4 files, audio as m4a files.
 
@@ -65,7 +65,7 @@ A report summarises a project, for example for archiving. In the cockpit, the 3-
 
 [Projects: Files >](../area_modules/Project_Files.md)<br>
 [Projects: Member Management >](../area_modules/Project_Member_Management.md)<br>
-[Module Audio/Video Recording >](../../manual_admin/administration/Modules_Audio_Video_Recording.md)<br>
+[Module Audio/video recording >](../../manual_admin/administration/Modules_Audio_Video_Recording.md)<br>
 [Projects - Cockpit >](../area_modules/Project_Cockpit.md)<br>
 [Projects - Project report >](../area_modules/Project_Report.md)
 

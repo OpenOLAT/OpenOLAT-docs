@@ -205,7 +205,7 @@ Traditional courses do not have the option "Calculation of learning progress".
 [Course Settings - Tab Assessment >](Course_Settings_Assessment/index.md)<br>
 [Module Time periods >](../../manual_admin/administration/Modules_Time_Period.md)<br>
 [Access configuration >](../learningresources/Access_configuration.md)<br>
-[Module Events and Absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
+[Module Events / Absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
 [Course Planner: Import / Export >](../area_modules/Course_Planner_Import_Export/index.md)<br>
 [User tools: Absences >](../personal_menu/Absences.md)<br>
 [Absence management >](../area_modules/Absence_Management.md)<br>

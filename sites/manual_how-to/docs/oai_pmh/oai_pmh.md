@@ -99,7 +99,7 @@ So the more information the authors enter here and the better the descriptions a
 As a system administrator, you find the options for SEO on the same page where you also switch the function on in general, in the system administration under:<br>
 `Administration > Modules > SEO / OAI-PMH metadata`
 
-For more information, see the administration manual: [Module OAI-PMH](../../manual_admin/administration/Modules_OAI.md)
+For more information, see the administration manual: [Module SEO / OAI-PMH metadata](../../manual_admin/administration/Modules_OAI.md)
 
 
 ## How does OpenOlat forward and share the data?
@@ -118,7 +118,7 @@ OpenOlat passes the link to the Resource Info Page to the search engine. Then th
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Module OAI-PMH >](../../manual_admin/administration/Modules_OAI.md)
+[Module SEO / OAI-PMH metadata >](../../manual_admin/administration/Modules_OAI.md)
 
 **Further reading**<br>
 [Course settings - Tab Share >](../../manual_user/learningresources/Course_Settings_Share/index.md)<br>

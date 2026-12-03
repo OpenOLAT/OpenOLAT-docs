@@ -134,6 +134,6 @@ Startet ein:e Teilnehmer:in eine Prüfung mit einer älteren Version, wird die P
 [Prüfungsverwaltung: Prüfungsmodus >](../../manual_user/learningresources/Assessment_mode.de.md)<br>
 [Prüfungsverwaltung: Prüfungseinsicht >](../../manual_user/learningresources/Assessment_inspection.de.md)<br>
 [Wie richte ich als Systemadministrator:in den Safe Exam Browser (SEB) systemweit ein? >](../../manual_how-to/SEB_Admin/SEB_Admin.de.md)<br>
-[Modul Termine und Absenzen >](Modules_Events_and_Absences.de.md)
+[Modul Termine / Absenzen >](Modules_Events_and_Absences.de.md)
 
 [Zum Seitenanfang ^](#assessment_mgmt)

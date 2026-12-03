@@ -50,6 +50,6 @@ Im Schritt "Vorschau der Standorte" wählen Sie die Standorte aus, die Sie impor
 [Importvorlagen >](../../manual_user/basic_concepts/Import_Templates.de.md)
 
 **youtube**<br>
-[Kontaktverfolgung im Praxiseinsatz](<https://www.youtube.com/embed/4fO16U6iaiU>)
+[Kontaktverfolgung im Praxiseinsatz >](<https://www.youtube.com/embed/4fO16U6iaiU>)
 
 [Zum Seitenanfang ^](#contact_tracing)

@@ -95,7 +95,7 @@ Nutzt eine OpenOlat-Instanz den Course Planner, stehen neben üblichen Kursrolle
 ### Kontorollen {: #user_roles}
 
 Hier sehen Sie, welche Konten über eine Rolle Person zu Person verbunden sind, etwa wer wessen Vorgesetzte:r ist. Für jede Rolle und jede Gegenrolle steht ein eigener Eintrag mit den Konten, die sie innehaben. Der Menüeintrag "Kontorollen" erscheint erst, wenn "Rolle Person zu Person" eingeschaltet und mindestens eine Rolle eingerichtet ist. Sie richten die Rollen in der System-Administration ein unter:<br>
-`Administration > Module > Rolle Person zu Person`, siehe [Rolle Person zu Person](../administration/Modules/index.de.md#role_user_to_user)
+`Administration > Module > Rolle Person zu Person`, siehe [Rolle Person zu Person](../administration/Modules_Role_User_To_User.de.md#role_user_to_user)
 
 Zum Beispiel:
 
