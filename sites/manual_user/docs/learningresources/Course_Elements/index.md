@@ -36,10 +36,15 @@ You can use many course elements for summative or formative assessment or for pr
 * [Portfolio task](../Course_Element_Portfolio_Task.md) (manual assessment)
 * [Check list](../Course_Element_Checklist.md) (manual & automatic assessment)
 * [Assessment](../Course_Element_Assessment.md) (manual assessment)
-* [LTI](../Course_Element_LTI_Page.md) (automatic assessment, transferred from LTI page)
-* [SCORM](../Course_Element_SCORM_Learning_Content.md) (automatic assessment, transferred from SCORM module)
+* [LTI page](../Course_Element_LTI_Page.md) (automatic assessment: The embedded external learning application sends the score to OpenOlat if "Transfer score" is switched on in the course element.)
+* [SCORM 1.2](../Course_Element_SCORM_Learning_Content.md) (automatic assessment: The SCORM package transfers the score or the passed status to OpenOlat, depending on the setting under "Transfer score from SCORM".)
 * [Test](../Course_Element_Test/index.md) (automatic & manual assessment)
 * [Video task](../Course_Element_Video_Task.md#tab_assessment) (automatic & manual assessment, only in the mode "Test: Identify situations")
+* [Structure](../Course_Element_Structure.md#score) (automatic assessment: The course element combines the score and the passed status of other course elements if a calculation is set up. In conventional courses you set it up in the tab "Score", in learning path courses in the course settings in the tab "Assessment".)
+
+The chapter [Creating Tests](../Test/index.md) describes how to create and configure tests.
+
+From the assessments, OpenOlat creates an [evidence of achievement](../../personal_menu/Evidence_of_Achievements.md) for each person. If a [certificate](../Course_Settings_Assessment_Certificate.md#certificate) is set up in the course settings, OpenOlat also issues it as a PDF under the conditions defined there.
 
 [Learning path courses](../Learning_path_course/index.md) control the progress with the completion criterion, which you set in the course editor for each course element in the tab "Learning path". With the criterion "Confirmation by participant", the participants confirm the completion themselves with the toggle button "Mark as done".
 
@@ -106,7 +111,9 @@ Settings that are not editable anyway remain so in the edit mode, for example "M
 **Further reading**<br>
 [Course elements in the Course editor >](../General_Configuration_of_Course_Elements.md)<br>
 [Deleting, Moving and Copying Course Elements >](../Deleting_Moving_and_Copying_Course_Elements.md)<br>
-[Course editor tools >](../Using_additional_Course_Editor_Tools.md)
+[Course editor tools >](../Using_additional_Course_Editor_Tools.md)<br>
+[Assessment of learners >](../Assessment_of_learners.md)<br>
+[Levels/Grading >](../Assessment_translate_points_in_grades.md)
 
 **youtube**<br>
 [What are course elements?](<https://www.youtube.com/embed/JM6iSrfkHog>)<br>

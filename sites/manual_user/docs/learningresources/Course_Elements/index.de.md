@@ -36,10 +36,15 @@ Viele Kursbausteine können Sie zur summativen oder formativen Bewertung nutzen 
 * [Portfolioaufgabe](../Course_Element_Portfolio_Task.de.md) (manuelle Bewertung)
 * [Checkliste](../Course_Element_Checklist.de.md) (manuelle & automatische Bewertung)
 * [Bewertung](../Course_Element_Assessment.de.md) (manuelle Bewertung)
-* [LTI](../Course_Element_LTI_Page.de.md) (automatische Bewertung, wird von LTI-Seite übertragen)
-* [SCORM](../Course_Element_SCORM_Learning_Content.de.md) (automatische Bewertung, wird durch SCORM-Modul übertragen)
+* [LTI-Seite](../Course_Element_LTI_Page.de.md) (automatische Bewertung: Die eingebundene externe Lernapplikation sendet die Punkte an OpenOlat, wenn im Kursbaustein "Punkte übertragen" eingeschaltet ist.)
+* [SCORM 1.2](../Course_Element_SCORM_Learning_Content.de.md) (automatische Bewertung: Das SCORM-Paket überträgt die Punkte oder den Bestanden-Status an OpenOlat, je nach Einstellung unter "Resultat aus SCORM übertragen".)
 * [Test](../Course_Element_Test/index.de.md) (automatische & manuelle Bewertung)
 * [Videoaufgabe](../Course_Element_Video_Task.de.md#tab_assessment) (automatische & manuelle Bewertung, nur im Modus "Test: Situationen erkennen")
+* [Struktur](../Course_Element_Structure.de.md#score) (automatische Bewertung: Der Kursbaustein fasst die Punkte und den Bestanden-Status anderer Kursbausteine zusammen, wenn eine Berechnung eingerichtet ist. Im herkömmlichen Kurs richten Sie sie im Tab "Punkte" ein, im Lernpfadkurs in den Kurseinstellungen im Tab "Bewertung".)
+
+Wie Sie Tests erstellen und konfigurieren, beschreibt das Kapitel [Tests erstellen](../Test/index.de.md).
+
+Aus den Bewertungen erstellt OpenOlat für jede Person einen [Leistungsnachweis](../../personal_menu/Evidence_of_Achievements.de.md). Ist in den Kurseinstellungen ein [Zertifikat](../Course_Settings_Assessment_Certificate.de.md#certificate) eingerichtet, stellt OpenOlat es nach den dort festgelegten Bedingungen zusätzlich als PDF aus.
 
 Die Fortschrittskontrolle steuern [Lernpfadkurse](../Learning_path_course/index.de.md) über das Erledigungskriterium, das Sie im Kurseditor pro Kursbaustein im Tab "Lernpfad" festlegen. Mit dem Kriterium "Bestätigung durch Benutzer:in" bestätigen die Teilnehmenden die Bearbeitung selbst über den Toggle-Button "Als erledigt markieren".
 
@@ -106,7 +111,9 @@ Einstellungen, die ohnehin nicht bearbeitbar sind, bleiben es auch im Bearbeitun
 **Weiterführend**<br>
 [Kursbausteine im Kurseditor >](../General_Configuration_of_Course_Elements.de.md)<br>
 [Löschen, Verschieben und Kopieren von Kursbausteinen >](../Deleting_Moving_and_Copying_Course_Elements.de.md)<br>
-[Kurseditorwerkzeuge >](../Using_additional_Course_Editor_Tools.de.md)
+[Kurseditorwerkzeuge >](../Using_additional_Course_Editor_Tools.de.md)<br>
+[Lernende bewerten >](../Assessment_of_learners.de.md)<br>
+[Einstufung/Noten >](../Assessment_translate_points_in_grades.de.md)
 
 **youtube**<br>
 [Was sind Kursbausteine?](<https://www.youtube.com/embed/JM6iSrfkHog>)<br>
