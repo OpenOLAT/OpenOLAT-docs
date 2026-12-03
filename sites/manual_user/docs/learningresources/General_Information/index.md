@@ -24,7 +24,7 @@ Everything starts with the learning resource Course. You create it in the author
 
 ![Entry Course as the first entry in the opened Create menu](../assets/create_course_v1_en.png){ class="shadow lightbox" title="Create menu in the authoring area · 2026.11.18" }
 
-For more information, see the pages [Creating Courses](../Creating_Course.md), [My first course](../../../manual_how-to/my_first_course/my_first_course.md), [Creating learning path courses](../Creating_learning_path_courses.md) and [Learning resources: Course](../index.md#course).
+For more information, see the pages [Creating Courses](../Creating_Course.md), [My first course](../../../manual_how-to/my_first_course/my_first_course.md), [Creating learning path courses](../Creating_learning_path_courses.md) and [Learning resources](../index.md).
 
 ### 2. Set up, design, publish course {: #stage2}
 

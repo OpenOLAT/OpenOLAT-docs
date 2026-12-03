@@ -24,7 +24,7 @@ Am Anfang steht die Lernressource Kurs. Sie erstellen sie im Autorenbereich übe
 
 ![Eintrag Kurs als erster Eintrag im aufgeklappten Menü Erstellen](../assets/create_course_v1_de.png){ class="shadow lightbox" title="Menü Erstellen im Autorenbereich · 2026.11.18" }
 
-Mehr dazu finden Sie auf den Seiten [Kurs erstellen](../Creating_Course.de.md), [Mein erster Kurs](../../../manual_how-to/my_first_course/my_first_course.de.md), [Lernpfadkurse erstellen](../Creating_learning_path_courses.de.md) und [Lernressourcen: Kurs](../index.de.md#course).
+Mehr dazu finden Sie auf den Seiten [Kurs erstellen](../Creating_Course.de.md), [Mein erster Kurs](../../../manual_how-to/my_first_course/my_first_course.de.md), [Lernpfadkurse erstellen](../Creating_learning_path_courses.de.md) und [Lernressourcen](../index.de.md).
 
 ### 2. Kurs einrichten, gestalten, publizieren {: #stage2}
 
