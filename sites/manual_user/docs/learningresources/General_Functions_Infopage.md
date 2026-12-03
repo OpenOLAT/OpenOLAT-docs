@@ -112,19 +112,19 @@ If you cannot take part in a booked implementation after all, you cancel the boo
 
 Depending on the implementation, the box is called "My educational product" or, for an implementation of type Single course, "My course". An implementation of type Single course consists of exactly one course.
 
-The catalog shows the implementation as long as its offer is valid. If the offer has expired, open the info page under `Courses` via "Learn more": for an implementation of type Single course under `Courses > Active`, otherwise under `Courses > Educational products`.
+The catalog shows the implementation as long as its offer is valid. If the offer has expired, open the info page under `Courses` via "Learn more": for an implementation of type Single course under `Courses > Active`, otherwise under `Courses > Educational products`. If you have clicked "Set bookmark" on the info page of an implementation that is not of type Single course, it also appears under `Courses` as an area of its own with its title before "Educational products". For an implementation of type Single course, the link "Info page" in the toolbar of the open course also leads to the info page of the implementation.
 
 You can cancel a booking yourself if it was made via an offer of an implementation in the Course Planner. You leave a course that you booked directly with [Leave course](#leave_course) instead. Which case applies is shown by the button in the box "My course": "Leave course" or "Cancel booking".
 
 ![As a participant you find the button "Cancel booking" in its own box "My educational product" below "Get started"](assets/general_functions_infopage_my_product_v1_en.png){ class="shadow lightbox" title="Info page of an implementation as a participant · 2026.11.09" }
 
-Confirm in the dialog with "Cancel booking". If a cancellation fee applies, the button is called "Cancel booking for a fee", and the confirmation dialog states the fee. After the cancellation, you receive an e-mail whose subject ends with "Confirmation of your cancellation".
+Confirm in the dialog with "Cancel booking". If a cancellation fee applies, the button is called "Cancel booking for a fee", and the confirmation dialog states the fee. After the cancellation, you receive an e-mail whose subject ends with "Confirmation of your cancellation". If a fee applies, the e-mail states it in the line "Cancellation fee".
 
 If system administrators have switched on the scope "In preparation" under "Courses" in the system administration at `Administration > Modules > Learning resource`, you also reach the same info page under `Courses > In preparation > Learn more`. An implementation is listed there only as long as it is not running yet. The administration manual describes the setting under [Module Learning resource](../../manual_admin/administration/Modules_Learning_Resource.md).
 
 !!! info "Important"
 
-    If you booked an implementation and the button is missing on the info page of one of its courses, open the info page of the implementation: in the catalog or under `Courses > Educational products` via "Learn more". The [Booking orders](../personal_menu/Bookings.md) do not show the button.
+    If you booked an implementation and the button is missing on the info page of one of its courses, open the info page of the implementation: in the catalog, under `Courses > Educational products` or, if you have set a bookmark, in the area with its title under `Courses`, each via "Learn more". The [Booking orders](../personal_menu/Bookings.md) do not show the button.
 
 The button only appears if the offer allows cancellation and your booking meets the conditions below. Without the button, the box "My educational product" is missing completely, the box "My course" remains. As a participant, you do not see the settings of the offer. If the button is missing, one of these reasons applies:
 

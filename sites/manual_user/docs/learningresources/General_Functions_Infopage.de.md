@@ -112,19 +112,19 @@ Können Sie an einer gebuchten Durchführung doch nicht teilnehmen, stornieren S
 
 Der Kasten heisst je nach Durchführung "Mein Bildungsprodukt" oder, bei einer Durchführung vom Typ Einzelkurs, "Mein Kurs". Eine Durchführung vom Typ Einzelkurs besteht aus genau einem Kurs.
 
-Der Katalog zeigt die Durchführung, solange ihr Angebot gilt. Ist das Angebot abgelaufen, öffnen Sie die Infoseite unter `Kurse` über "Mehr erfahren": bei einer Durchführung vom Typ Einzelkurs unter `Kurse > Aktiv`, sonst unter `Kurse > Bildungsprodukte`.
+Der Katalog zeigt die Durchführung, solange ihr Angebot gilt. Ist das Angebot abgelaufen, öffnen Sie die Infoseite unter `Kurse` über "Mehr erfahren": bei einer Durchführung vom Typ Einzelkurs unter `Kurse > Aktiv`, sonst unter `Kurse > Bildungsprodukte`. Haben Sie auf der Infoseite einer Durchführung, die nicht vom Typ Einzelkurs ist, "Bookmark setzen" geklickt, steht sie unter `Kurse` zusätzlich als eigener Bereich mit ihrem Titel vor "Bildungsprodukte". Bei einer Durchführung vom Typ Einzelkurs führt im geöffneten Kurs auch der Link "Infoseite" der Toolbar auf die Infoseite der Durchführung.
 
 Selbst stornieren lässt sich eine Buchung, die über ein Angebot einer Durchführung im Course Planner entstanden ist. Einen Kurs, den Sie direkt gebucht haben, verlassen Sie stattdessen mit [Kurs verlassen](#leave_course). Welcher Fall vorliegt, zeigt die Schaltfläche im Kasten "Mein Kurs": "Kurs verlassen" oder "Buchung stornieren".
 
 ![Als Teilnehmer:in finden Sie die Schaltfläche "Buchung stornieren" im eigenen Kasten "Mein Bildungsprodukt" unter "Los geht's"](assets/general_functions_infopage_my_product_v1_de.png){ class="shadow lightbox" title="Infoseite einer Durchführung als Teilnehmer:in · 2026.11.09" }
 
-Bestätigen Sie im Dialog mit "Buchung stornieren". Fällt eine Stornogebühr an, heisst die Schaltfläche "Buchung kostenpflichtig stornieren", und der Bestätigungsdialog nennt die Gebühr. Nach der Stornierung erhalten Sie eine E-Mail, deren Betreff mit "Bestätigung Ihrer Stornierung" endet.
+Bestätigen Sie im Dialog mit "Buchung stornieren". Fällt eine Stornogebühr an, heisst die Schaltfläche "Buchung kostenpflichtig stornieren", und der Bestätigungsdialog nennt die Gebühr. Nach der Stornierung erhalten Sie eine E-Mail, deren Betreff mit "Bestätigung Ihrer Stornierung" endet. Fällt eine Gebühr an, nennt die E-Mail sie in der Zeile "Stornogebühr".
 
 Haben Systemadministrator:innen in der System-Administration unter `Administration > Module > Lernressource` den Bereich "In Vorbereitung" unter "Kurse" eingeschaltet, erreichen Sie dieselbe Infoseite auch unter `Kurse > In Vorbereitung > Mehr erfahren`. Dort steht eine Durchführung nur, solange sie noch nicht läuft. Die Einstellung beschreibt das Administrationshandbuch unter [Modul Lernressource](../../manual_admin/administration/Modules_Learning_Resource.de.md).
 
 !!! info "Wichtig"
 
-    Haben Sie eine Durchführung gebucht und fehlt die Schaltfläche auf der Infoseite eines ihrer Kurse, öffnen Sie die Infoseite der Durchführung: im Katalog oder unter `Kurse > Bildungsprodukte` über "Mehr erfahren". Die [Buchungsaufträge](../personal_menu/Bookings.de.md) zeigen die Schaltfläche nicht.
+    Haben Sie eine Durchführung gebucht und fehlt die Schaltfläche auf der Infoseite eines ihrer Kurse, öffnen Sie die Infoseite der Durchführung: im Katalog, unter `Kurse > Bildungsprodukte` oder, wenn Sie ein Bookmark gesetzt haben, im Bereich mit ihrem Titel unter `Kurse`, jeweils über "Mehr erfahren". Die [Buchungsaufträge](../personal_menu/Bookings.de.md) zeigen die Schaltfläche nicht.
 
 Die Schaltfläche erscheint nur, wenn das Angebot die Stornierung erlaubt und Ihre Buchung die Bedingungen unten erfüllt. Ohne Schaltfläche fehlt der Kasten "Mein Bildungsprodukt" ganz, der Kasten "Mein Kurs" bleibt. Die Einstellungen des Angebots sehen Sie als Teilnehmer:in nicht. Fehlt die Schaltfläche, hat das einen dieser Gründe:
 
