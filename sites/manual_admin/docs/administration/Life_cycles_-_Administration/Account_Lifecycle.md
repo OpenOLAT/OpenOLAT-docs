@@ -2,7 +2,7 @@
 
 Accounts that nobody has logged in to for a long time are deactivated by the automatic user lifecycle and deleted after a further period. This way only accounts that are still needed stay active, without anyone checking each account individually. Both steps only run once you switch them on with the toggles "Deactivate accounts after inactivity" and "Delete inactive accounts". [:octicons-tag-16:{ title="from Release 15.1 (OO-4460)" }](https://track.frentix.com/issue/OO-4460)
 
-If an account carries an expiry date, OpenOlat deactivates it once the date is reached. You define the notifications for this on the same page in the area "Account expiration". Administrators and system administrators see the menu item. You configure both in the system administration under:<br>
+If an account carries an expiry date, OpenOlat deactivates it once the date is reached. You define the notifications for this on the same page in the area "Account expiration". You see the menu item with the role system administrator. You configure both there in the system administration under:<br>
 `Administration > Life cycles > User`
 
 ## Account expiration and automatic user lifecycle [:octicons-tag-16:{ title="from Release 21.1 (OO-8382)" }](https://track.frentix.com/issue/OO-8382) {: #account_expiration_and_lifecycle}

@@ -112,7 +112,7 @@ Personen ohne OpenOlat-Konto nehmen Sie mit der Option "Externe Mitglieder einla
     Im letzten Schritt des Assistenten formulieren Sie eine E-Mail an die neuen Mitglieder. Im E-Mail-Text verwenden Sie auch Variablen:<br>
     ($courseDescription, $courseName, $courseRef, $courseUrl, $courseLocation, $email, $firstName, $lastName, $userName)
 
-Für Administrator:innen: [Systemweite Konfiguration der Einladung (E-Mail, Mitgliedschaft akzeptieren) >](../../manual_admin/administration/Modules_Groups.de.md#data_privacy)
+Für Systemadministrator:innen: [Systemweite Konfiguration der Einladung (E-Mail, Mitgliedschaft akzeptieren) >](../../manual_admin/administration/Modules_Groups.de.md#data_privacy)
 
 [Zum Seitenanfang ^](#members_management)
 

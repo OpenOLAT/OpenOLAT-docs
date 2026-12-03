@@ -52,7 +52,7 @@ Eine Mappe aus den ersten beiden Wegen basiert auf einer Vorlage. Für sie gilt 
 
 !!! info "Wichtig"
 
-    Die Möglichkeit, selbst Mappen zu erstellen, kann von Ihrer [Administrator:in](../../manual_admin/administration/eAssessment_ePortfolio.de.md) eingeschränkt werden.
+    Die Möglichkeit, selbst Mappen zu erstellen, kann von Ihrer [Systemadministrator:in](../../manual_admin/administration/eAssessment_ePortfolio.de.md) eingeschränkt werden.
 
 ## Die Toolbar einer Mappe {: #binder_toolbar}
 
@@ -64,7 +64,7 @@ Wenn Sie eine Mappe öffnen, verwalten Sie sie über die Toolbar: links die Mapp
 * **Mappe löschen**: OpenOlat legt die Mappe in den Papierkorb, die Mappe ist damit noch nicht endgültig gelöscht. Den Papierkorb öffnen Sie unter `Persönliches Menü > Portfolio 2.0 > Papierkorb öffnen`. Er zeigt zuerst die gelöschten Einträge unter dem Button "Seite", der Button "Mappe" wechselt zu den gelöschten Mappen. Dort holen Sie die Mappe mit "Wiedererstellen" zurück oder löschen sie endgültig. Der Button für das endgültige Löschen heisst ebenfalls "Mappe löschen". Erst dieses zweite Löschen entfernt die Mappe mit allen ihren Einträgen. Eine Mappe aus einer Vorlage dürfen Sie nur löschen, wenn die Vorlage "Benutzer:innen dürfen Mappe löschen" eingeschaltet hat.
 * **Mappe exportieren**: Damit sichern Sie die Mappe oder geben sie ausserhalb von OpenOlat weiter. Das Ausklappmenü bietet drei Formen:
     * "Mappe als CP exportieren" lädt die Mappe als CP (Content Package) herunter.
-    * "Mappe als PDF exportieren" lädt die Mappe als PDF-Datei herunter. Die Option erscheint nur, wenn Ihre Administrator:in den [PDF Generator](../../manual_admin/administration/External_Tools_-_Administration/index.de.md#pdf_generator) eingerichtet hat.
+    * "Mappe als PDF exportieren" lädt die Mappe als PDF-Datei herunter. Die Option erscheint nur, wenn Ihre Systemadministrator:in den [PDF Generator](../../manual_admin/administration/External_Tools_-_Administration/index.de.md#pdf_generator) eingerichtet hat.
     * "Mappe in eine Seite" öffnet die ganze Mappe als eine Seite in einem neuen Browserfenster, zum Lesen und Drucken.
 
     ![Ausklappmenü Mappe exportieren mit drei Formen, um die Mappe zu sichern, weiterzugeben oder zu drucken; in dieser Mappe aus einer Vorlage ist der Export die einzige Aktion der Toolbar](assets/my_portfolio_binders_export_menu_v1_de.png){ class="shadow lightbox" title="Ausklappmenü Mappe exportieren in einer Mappe aus einer Vorlage · 2026.10.28" }
@@ -101,7 +101,7 @@ Zwei weitere Tabs erscheinen abhängig von der Mappe und Ihren Rechten:
 
 !!! info "Wichtig"
 
-    Die Tabs "Überblick", "Einträge" und "Änderungsprotokoll" kann Ihre [Administrator:in](../../manual_admin/administration/eAssessment_ePortfolio.de.md) ausschalten.
+    Die Tabs "Überblick", "Einträge" und "Änderungsprotokoll" kann Ihre [Systemadministrator:in](../../manual_admin/administration/eAssessment_ePortfolio.de.md) ausschalten.
 
 ## Weiterführende Informationen {: #further_information}
 

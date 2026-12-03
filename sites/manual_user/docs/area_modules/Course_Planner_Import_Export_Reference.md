@@ -146,7 +146,7 @@ For each column, the tables state whether it must be filled in, whether an impor
 
 **Additional structural rules**
 
-Administrators define how an element type is configured in the system administration, in the [Module Course Planner](../../manual_admin/administration/Modules_Course_Planner.md#configuration). The import checks each implementation and each element against the configuration of its element type and reports a violation in the column "ELEM Type - Reference" of the row whose element type breaks the rule. The courses and course templates of an element are the COURSE and TMPL rows that belong to this element.
+System administrators define how an element type is configured in the system administration, in the [Module Course Planner](../../manual_admin/administration/Modules_Course_Planner.md#configuration). The import checks each implementation and each element against the configuration of its element type and reports a violation in the column "ELEM Type - Reference" of the row whose element type breaks the rule. The courses and course templates of an element are the COURSE and TMPL rows that belong to this element.
 
 | Object type | Rule | Message on violation |
 |---|---|---|

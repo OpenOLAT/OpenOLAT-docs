@@ -15,7 +15,7 @@ In the "My entries" area, it does not matter in which binder an entry is located
 
 You record a thought, a reflection or a work result as an entry, even before you know which binder it belongs to. You create new entries via the link "Create new entry" at the top right or via the button of the same name in the box "Create a new portfolio entry" above the list.
 
-Besides "Title" and "Summary", the form offers further details: a teaser image in the field "Teaser Image (jpg, png, gif)", keywords in the field "Categories" and, if your administrator has switched on [taxonomy linking](../../manual_admin/administration/eAssessment_ePortfolio.md#taxonomy_linking) and linked a taxonomy, [competences](Competences_tags.md) in the field "Competences". In the fields "Binder" and "Section" you assign the entry to an existing binder and one of its sections. If you select the option "Floating entry" under "Binder", the entry is first created without a binder; you can import it into a binder later.
+Besides "Title" and "Summary", the form offers further details: a teaser image in the field "Teaser Image (jpg, png, gif)", keywords in the field "Categories" and, if your system administrator has switched on [taxonomy linking](../../manual_admin/administration/eAssessment_ePortfolio.md#taxonomy_linking) and linked a taxonomy, [competences](Competences_tags.md) in the field "Competences". In the fields "Binder" and "Section" you assign the entry to an existing binder and one of its sections. If you select the option "Floating entry" under "Binder", the entry is first created without a binder; you can import it into a binder later.
 
 After creating it, OpenOlat opens the entry in the [Portfolio Editor](../area_modules/The_portfolio_editor_17_1.md). There you add content to it and also link it to elements of the [Media Center](../personal_menu/Media_Center.md). The entry as a whole is not stored in the Media Center.
 
@@ -29,7 +29,7 @@ You open an existing entry via its title or via "Read the whole page". If it is 
 
 If you keep an ePortfolio over a longer period of time, such as a semester or a year, the timeline shows you at a glance when your entries were created and how far they have progressed. Colored dots indicate when an entry was created. When you move the mouse pointer over a dot, the title and status of the entry appear. The different colors of the dots indicate the respective status of the entry.
 
-The timeline shows the last twelve months, with the most recent entries at the top. With the arrows above and below the timeline you move the visible period by six months at a time. With the toggle "Timeline" at the top right you show and hide it, and OpenOlat remembers your choice. Your [administrator](../../manual_admin/administration/eAssessment_ePortfolio.md#visible_elements) can switch off the timeline.
+The timeline shows the last twelve months, with the most recent entries at the top. With the arrows above and below the timeline you move the visible period by six months at a time. With the toggle "Timeline" at the top right you show and hide it, and OpenOlat remembers your choice. Your [system administrator](../../manual_admin/administration/eAssessment_ePortfolio.md#visible_elements) can switch off the timeline.
 
 ## Further information {: #further_information}
 

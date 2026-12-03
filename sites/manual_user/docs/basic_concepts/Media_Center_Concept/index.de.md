@@ -129,7 +129,7 @@ Einen Leistungsnachweis übernehmen Sie unter `Persönliches Menü > Leistungsna
 
 Sollen andere Personen ein Medium nutzen, geben Sie es frei: an einzelne Benutzer:innen, an Gruppen, an Kurse oder an Organisationen. Je Freigabe legen Sie fest, ob die Empfänger:innen das Medium auch bearbeiten dürfen, also seine Metadaten und, je nach Medientyp, seine Versionen. Dafür steht in der Zeile jeder Freigabe ein Schalter in der Spalte "Bearbeitbar freigeben". Sie setzen eine Freigabe jederzeit im Tab "Freigaben" des Mediums über "Freigabe hinzufügen". Die Empfänger:innen finden das Medium in ihrem Media Center im Tab "Für mich freigegeben".
 
-Welche Ziele das Menü "Freigabe hinzufügen" anbietet, hängt von Ihrer Rolle ab. Administrator:innen legen das im [Modul Media Center](../../../manual_admin/administration/Modules_Media_Center.de.md#shares) fest. Die Grundeinstellung:
+Welche Ziele das Menü "Freigabe hinzufügen" anbietet, hängt von Ihrer Rolle ab. Systemadministrator:innen legen das im [Modul Media Center](../../../manual_admin/administration/Modules_Media_Center.de.md#shares) fest. Die Grundeinstellung:
 
 | Ziel | Wer so freigeben kann | Wer das Medium danach sieht |
 |---|---|---|
@@ -194,7 +194,7 @@ Der Speicherplatz im Media Center ist begrenzt. Wie viel Speicher Ihnen genau zu
 
 Autor:innen brauchen meist mehr Speicherplatz, darum gilt für sie als Poweruser ein eigener Standardwert. Als Poweruser zählen neben den Autor:innen auch Lernressourcenverwalter:innen und Administrator:innen.
 
-Beide Standardwerte, "Normale Benutzer:innen" und "Poweruser (Autor:innen)", legen Administrator:innen in der System-Administration fest, unter:<br>
+Beide Standardwerte, "Normale Benutzer:innen" und "Poweruser (Autor:innen)", legen Systemadministrator:innen in der System-Administration fest, unter:<br>
 `Administration > Core-Konfiguration > Dateien und Ordner`, Tab "Quotas"
 
 In der Liste dieses Tabs heissen die beiden Standardwerte "::DEFAULT::USERS" und "::DEFAULT::POWERUSERS".

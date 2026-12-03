@@ -51,7 +51,7 @@ Die erzeugte Excel-Datei enthält das Worksheet "Einzelkurse" und, falls das Mod
 
 ### Vorlagen der Kategorien Buchungsaufträge und Absenzen {: #booking_absence_templates}
 
-Diese Vorlagen sehen Linienvorgesetzte und Ausbildungsverantwortliche, denen ihre Organisation das Recht "Buchungsaufträge-Report" oder "Absenzen-Report" gibt. Administrator:innen vergeben diese Rechte in der System-Administration unter `Administration > Module > Organisationen`, siehe [Modul Organisationen](../../../manual_admin/administration/Modules_Organisations.de.md#rights_linemanager).
+Diese Vorlagen sehen Linienvorgesetzte und Ausbildungsverantwortliche, für deren Organisation das Recht "Buchungsaufträge-Report" oder "Absenzen-Report" gesetzt ist. Systemadministrator:innen setzen diese Rechte je Organisation in der System-Administration unter `Administration > Module > Organisationen`, siehe [Modul Organisationen](../../../manual_admin/administration/Modules_Organisations.de.md#rights_linemanager).
 
 | Name | Beschreibung |
 |------|--------------|

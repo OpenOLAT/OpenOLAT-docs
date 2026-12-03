@@ -13,7 +13,7 @@ Neue Dateien bringen Sie über die Buttons rechts über der Dateiliste in den Or
 - **Word erstellen, Excel erstellen, PowerPoint erstellen** legen ein leeres Dokument im gewählten Format an und öffnen es im Editor. Die Einträge erscheinen, wenn für das Format ein Editor eingerichtet ist.
 - **Video aufzeichnen, Audio aufzeichnen** nehmen mit Kamera oder Mikrofon Ihres Geräts auf. Die Einträge erscheinen, wenn Aufnahmen in OpenOlat eingeschaltet sind.
 
-Button und Menü sehen Sie in Ordnern, in denen Sie Dateien hochladen dürfen (Schreibrecht). Welche Editoren zur Verfügung stehen und ob Aufnahmen eingeschaltet sind, legen Administrator:innen in der System-Administration fest.
+Button und Menü sehen Sie in Ordnern, in denen Sie Dateien hochladen dürfen (Schreibrecht). Welche Editoren zur Verfügung stehen und ob Aufnahmen eingeschaltet sind, legen Systemadministrator:innen in der System-Administration fest.
 
 
 ## Aktionen via Menü
@@ -101,7 +101,7 @@ Das Feld sehen alle, die die Metadaten einer Datei öffnen können, auch Teilneh
 
 !!! info "Wichtig"
 
-    Ob ein Klick auf den Dateinamen die Datei herunterlädt, hängt vom Dateiformat und von der Konfiguration Ihrer OpenOlat-Instanz ab. Ein Klick lädt die Datei herunter, wenn OpenOlat das Format weder im Browser anzeigen noch in einem Editor öffnen kann. Welche Editoren zur Verfügung stehen, legen Administrator:innen in der System-Administration fest: `Administration > Externe Werkzeuge > Dokumenteneditoren`. HTML-, JavaScript- und SVG-Dateien sowie Dateien, deren Typ OpenOlat nicht erkennt, lädt ein Klick ausserdem herunter, wenn in der System-Administration das Häkchen ["Dateidownload in Ordner erzwingen"](../../../manual_admin/administration/Login_Security.de.md#files) gesetzt ist.
+    Ob ein Klick auf den Dateinamen die Datei herunterlädt, hängt vom Dateiformat und von der Konfiguration Ihrer OpenOlat-Instanz ab. Ein Klick lädt die Datei herunter, wenn OpenOlat das Format weder im Browser anzeigen noch in einem Editor öffnen kann. Welche Editoren zur Verfügung stehen, legen Systemadministrator:innen in der System-Administration fest: `Administration > Externe Werkzeuge > Dokumenteneditoren`. HTML-, JavaScript- und SVG-Dateien sowie Dateien, deren Typ OpenOlat nicht erkennt, lädt ein Klick ausserdem herunter, wenn in der System-Administration das Häkchen ["Dateidownload in Ordner erzwingen"](../../../manual_admin/administration/Login_Security.de.md#files) gesetzt ist.
 
 
 ## Weiterführende Informationen {: #further_information}

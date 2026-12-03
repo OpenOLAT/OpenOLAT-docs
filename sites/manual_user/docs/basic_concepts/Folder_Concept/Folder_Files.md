@@ -13,7 +13,7 @@ You bring new files into the folder with the buttons on the right above the file
 - **Create Word, Create Excel, Create PowerPoint** create an empty document in the chosen format and open it in the editor. The entries appear if an editor is set up for the format.
 - **Record video, Record audio** record with the camera or microphone of your device. The entries appear if recordings are switched on in OpenOlat.
 
-You see the button and the menu in folders in which you may upload files (write access). Which editors are available and whether recordings are switched on is defined by administrators in the system administration.
+You see the button and the menu in folders in which you may upload files (write access). Which editors are available and whether recordings are switched on is defined by system administrators in the system administration.
 
 
 ## Actions via menu
@@ -101,7 +101,7 @@ Everyone who can open the metadata of a file sees the field, including participa
 
 !!! info "Important"
 
-    Whether a click on the file name downloads the file depends on the file format and on the configuration of your OpenOlat instance. A click downloads the file if OpenOlat can neither display the format in the browser nor open it in an editor. Administrators define which editors are available in the system administration: `Administration > External tools > Document editors`. HTML, JavaScript and SVG files as well as files whose type OpenOlat does not recognise are also downloaded on click if the checkbox ["Force file download in folders"](../../../manual_admin/administration/Login_Security.md#files) is selected in the system administration.
+    Whether a click on the file name downloads the file depends on the file format and on the configuration of your OpenOlat instance. A click downloads the file if OpenOlat can neither display the format in the browser nor open it in an editor. System administrators define which editors are available in the system administration: `Administration > External tools > Document editors`. HTML, JavaScript and SVG files as well as files whose type OpenOlat does not recognise are also downloaded on click if the checkbox ["Force file download in folders"](../../../manual_admin/administration/Login_Security.md#files) is selected in the system administration.
 
 
 ## Further information {: #further_information}

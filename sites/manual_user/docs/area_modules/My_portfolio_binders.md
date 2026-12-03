@@ -52,7 +52,7 @@ A binder from the first two ways is based on a template. The same therefore appl
 
 !!! info "Important"
 
-    The ability to create binders yourself can be restricted by your [administrator](../../manual_admin/administration/eAssessment_ePortfolio.md).
+    The ability to create binders yourself can be restricted by your [system administrator](../../manual_admin/administration/eAssessment_ePortfolio.md).
 
 ## The toolbar of a binder {: #binder_toolbar}
 
@@ -64,7 +64,7 @@ When you open a binder, you manage it via the toolbar: on the left the binder as
 * **Delete binder**: OpenOlat moves the binder to the trash, so the binder is not yet deleted permanently. You open the trash under `Personal menu > Portfolio 2.0 > Go to trash`. It first shows the deleted entries under the button "Pages", and the button "Binders" switches to the deleted binders. There you get the binder back with "Restore" or delete it permanently. The button for the permanent deletion is also called "Delete binder". Only this second deletion removes the binder with all its entries. You may delete a binder from a template only if the template has switched on "Users are allowed to delete binders".
 * **Export binder**: With this you back up the binder or pass it on outside OpenOlat. The dropdown menu offers three forms:
     * "Export binder as CP" downloads the binder as a CP (Content Package).
-    * "Export binder as PDF" downloads the binder as a PDF file. The option only appears if your administrator has set up the [PDF Generator](../../manual_admin/administration/External_Tools_-_Administration/index.md#pdf_generator).
+    * "Export binder as PDF" downloads the binder as a PDF file. The option only appears if your system administrator has set up the [PDF Generator](../../manual_admin/administration/External_Tools_-_Administration/index.md#pdf_generator).
     * "Binder in one page" opens the whole binder as one page in a new browser window, for reading and printing.
 
     ![Dropdown menu Export binder with three forms to back up, pass on or print the binder; in this binder from a template, the export is the only action of the toolbar](assets/my_portfolio_binders_export_menu_v1_en.png){ class="shadow lightbox" title="Dropdown menu Export binder in a binder from a template · 2026.10.28" }
@@ -101,7 +101,7 @@ Two further tabs appear depending on the binder and your rights:
 
 !!! info "Important"
 
-    Your [administrator](../../manual_admin/administration/eAssessment_ePortfolio.md) can switch off the tabs "Overview", "Entries" and "History".
+    Your [system administrator](../../manual_admin/administration/eAssessment_ePortfolio.md) can switch off the tabs "Overview", "Entries" and "History".
 
 ## Further information {: #further_information}
 

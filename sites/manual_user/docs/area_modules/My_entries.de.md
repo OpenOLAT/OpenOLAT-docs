@@ -15,7 +15,7 @@ Im Bereich "Meine Einträge" kommt es nicht darauf an, in welcher Mappe sich ein
 
 Einen Gedanken, eine Reflexion oder ein Arbeitsergebnis halten Sie als Eintrag fest, auch bevor Sie wissen, in welche Mappe er gehört. Neue Einträge erstellen Sie über den Link "Neuen Eintrag erstellen" rechts oben oder über den gleichnamigen Button im Kasten über der Liste.
 
-Im Formular sind neben "Titel" und "Zusammenfassung" weitere Angaben möglich: ein Titelbild im Feld "Titelbild (jpg,png,gif)", Stichwörter im Feld "Kategorien" und, wenn Ihre Administrator:in die [Taxonomieverknüpfung](../../manual_admin/administration/eAssessment_ePortfolio.de.md#taxonomy_linking) eingeschaltet und eine Taxonomie verknüpft hat, [Kompetenzen](Competences_tags.de.md) im Feld "Kompetenzen". In den Feldern "Mappe" und "Bereich" ordnen Sie den Eintrag einer bestehenden Mappe und einem ihrer Bereiche zu. Wählen Sie unter "Mappe" die Option "Floating Eintrag", entsteht der Eintrag zunächst ohne Mappe; Sie können ihn später in eine Mappe importieren.
+Im Formular sind neben "Titel" und "Zusammenfassung" weitere Angaben möglich: ein Titelbild im Feld "Titelbild (jpg,png,gif)", Stichwörter im Feld "Kategorien" und, wenn Ihre Systemadministrator:in die [Taxonomieverknüpfung](../../manual_admin/administration/eAssessment_ePortfolio.de.md#taxonomy_linking) eingeschaltet und eine Taxonomie verknüpft hat, [Kompetenzen](Competences_tags.de.md) im Feld "Kompetenzen". In den Feldern "Mappe" und "Bereich" ordnen Sie den Eintrag einer bestehenden Mappe und einem ihrer Bereiche zu. Wählen Sie unter "Mappe" die Option "Floating Eintrag", entsteht der Eintrag zunächst ohne Mappe; Sie können ihn später in eine Mappe importieren.
 
 Nach dem Erstellen öffnet OpenOlat den Eintrag im [Portfolio Editor](../area_modules/The_portfolio_editor_17_1.de.md). Dort gestalten Sie ihn mit Inhalten und verbinden ihn auch mit Elementen des [Media Centers](../personal_menu/Media_Center.de.md). Der Eintrag als Ganzes wird dabei nicht im Media Center abgelegt.
 
@@ -29,7 +29,7 @@ Einen bestehenden Eintrag öffnen Sie über seinen Titel oder über "Den ganzen 
 
 Führen Sie ein ePortfolio über einen längeren Zeitraum, etwa ein Semester oder ein Jahr, zeigt Ihnen der Zeitstrahl auf einen Blick, wann Ihre Einträge entstanden sind und wie weit sie fortgeschritten sind. Farbig markierte Punkte zeigen an, wann ein Eintrag erstellt wurde. Fahren Sie mit dem Mauszeiger über einen Punkt, erscheinen Titel und Status des Eintrags. Die unterschiedlichen Farben der Punkte kennzeichnen den jeweiligen Status des Eintrags.
 
-Der Zeitstrahl zeigt die letzten zwölf Monate, die jüngsten Einträge oben. Mit den Pfeilen über und unter dem Zeitstrahl verschieben Sie den Ausschnitt um jeweils sechs Monate. Über den Schalter "Zeitstrahl" rechts oben blenden Sie ihn ein und aus, OpenOlat merkt sich Ihre Wahl. Ihre [Administrator:in](../../manual_admin/administration/eAssessment_ePortfolio.de.md#visible_elements) kann den Zeitstrahl ausschalten.
+Der Zeitstrahl zeigt die letzten zwölf Monate, die jüngsten Einträge oben. Mit den Pfeilen über und unter dem Zeitstrahl verschieben Sie den Ausschnitt um jeweils sechs Monate. Über den Schalter "Zeitstrahl" rechts oben blenden Sie ihn ein und aus, OpenOlat merkt sich Ihre Wahl. Ihre [Systemadministrator:in](../../manual_admin/administration/eAssessment_ePortfolio.de.md#visible_elements) kann den Zeitstrahl ausschalten.
 
 ## Weiterführende Informationen {: #further_information}
 

@@ -5,7 +5,7 @@ Not every person who is to use OpenOlat has an account of their own. In addition
 * **Guests** open OpenOlat anonymously, without an account, and only use the offers that are released for guests.
 * **External users** receive an invitation by email to a specific course, group, portfolio or project. If the person does not yet have an account, it is created with the invitation. Such an account is valid for 180 days from the day of the invitation and then becomes inactive. A new invitation sets a new "Account expiration". If the person already has an account with the same email address, the invitation uses this account.
 
-Here you determine whether and for which areas OpenOlat allows these accesses. Administrators and system administrators see the settings in the system administration under:<br>
+Here you determine whether and for which areas OpenOlat allows these accesses. You find the settings with the role system administrator in the system administration under:<br>
 `Administration > Login > Anonymous and external users`
 
 ## Anonymous guests [:octicons-tag-16:{ title="from Release 10.2 (OO-1362)" }](https://track.frentix.com/issue/OO-1362) {: #guests}

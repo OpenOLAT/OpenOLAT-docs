@@ -5,7 +5,7 @@ Nicht jede Person, die OpenOlat nutzen soll, hat ein eigenes Konto. Neben den re
 * **Gäste** öffnen OpenOlat anonym, ohne Konto, und nutzen nur die Angebote, die für Gäste freigegeben sind.
 * **Externe Benutzer:innen** erhalten per E-Mail eine Einladung in einen bestimmten Kurs, eine Gruppe, ein Portfolio oder ein Projekt. Hat die Person noch kein Konto, entsteht es mit der Einladung. Ein solches Konto gilt 180 Tage ab dem Tag der Einladung und wird danach inaktiv. Eine neue Einladung setzt einen neuen "Kontoablauf". Hat die Person schon ein Konto mit derselben E-Mail-Adresse, nutzt die Einladung dieses Konto.
 
-Hier legen Sie fest, ob und für welche Bereiche OpenOlat diese Zugänge erlaubt. Die Einstellungen sehen Administrator:innen und Systemadministrator:innen in der System-Administration unter:<br>
+Hier legen Sie fest, ob und für welche Bereiche OpenOlat diese Zugänge erlaubt. Die Einstellungen finden Sie mit der Rolle Systemadministrator:in in der System-Administration unter:<br>
 `Administration > Login > Anonyme und externe Benutzer:innen`
 
 ## Anonyme Gäste [:octicons-tag-16:{ title="ab Release 10.2 (OO-1362)" }](https://track.frentix.com/issue/OO-1362) {: #guests}

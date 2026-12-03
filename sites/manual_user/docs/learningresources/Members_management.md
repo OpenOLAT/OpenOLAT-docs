@@ -111,7 +111,7 @@ You add people without an OpenOlat account with the option "Invite external memb
     In the last step of the wizard, you compose an e-mail to the new members. In the e-mail text, you can also use variables:<br>
     ($courseDescription, $courseName, $courseRef, $courseUrl, $courseLocation, $email, $firstName, $lastName, $userName)
 
-For administrators: [System-wide configuration of the invitation (e-mail, accept membership) >](../../manual_admin/administration/Modules_Groups.md#data_privacy)
+For system administrators: [System-wide configuration of the invitation (e-mail, accept membership) >](../../manual_admin/administration/Modules_Groups.md#data_privacy)
 
 [To the top of the page ^](#members_management)
 

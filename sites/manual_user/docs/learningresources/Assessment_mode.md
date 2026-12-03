@@ -143,7 +143,7 @@ The choice only applies to this exam. The setting "Safe Exam Browser - Type of u
 
 **Template**: Appears with "From template (recommended)". With the two buttons you choose the source of the template:
 
-- **System**: Select one of the active configuration templates that administrators provide in the system administration from the dropdown. The template they marked there with "Set as default" is preselected. If a saved template is subsequently deactivated, it remains selected until another template is chosen. The exam continues to run with the settings of this template; the template is only deactivated for the selection in further exams.
+- **System**: Select one of the active configuration templates that system administrators provide in the system administration from the dropdown. The template they marked there with "Set as default" is preselected. If a saved template is subsequently deactivated, it remains selected until another template is chosen. The exam continues to run with the settings of this template; the template is only deactivated for the selection in further exams.
 - **Custom**: Upload your own SEB-File with "Upload". You create a SEB-File with the Safe Exam Browser itself: on Windows with its configuration tool, on macOS in its settings. OpenOlat reads the settings from the file, calculates the config key and displays the settings read-only. The file must not be encrypted. If it is encrypted or password-protected, OpenOlat reports on upload: "The configuration file cannot be read. Please ensure that the file is not encrypted or password-protected."
 
 !!! tip "Prerequisite"

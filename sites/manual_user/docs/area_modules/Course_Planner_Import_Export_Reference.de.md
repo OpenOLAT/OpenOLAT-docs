@@ -146,7 +146,7 @@ Die Tabellen nennen je Spalte, ob sie ausgefüllt sein muss, ob ein Import den W
 
 **Zusätzliche Struktur-Regeln**
 
-Wie ein Elementtyp konfiguriert ist, legen Administrator:innen in der System-Administration im [Modul Course Planner](../../manual_admin/administration/Modules_Course_Planner.de.md#configuration) fest. Der Import prüft jede Durchführung und jedes Element gegen die Konfiguration seines Elementtyps und meldet einen Verstoss in der Spalte "ELEM Typ - Kennzeichen" der Zeile, deren Elementtyp die Regel verletzt. Als Kurse und Kurstemplates eines Elements zählen die Zeilen COURSE und TMPL, die zu diesem Element gehören.
+Wie ein Elementtyp konfiguriert ist, legen Systemadministrator:innen in der System-Administration im [Modul Course Planner](../../manual_admin/administration/Modules_Course_Planner.de.md#configuration) fest. Der Import prüft jede Durchführung und jedes Element gegen die Konfiguration seines Elementtyps und meldet einen Verstoss in der Spalte "ELEM Typ - Kennzeichen" der Zeile, deren Elementtyp die Regel verletzt. Als Kurse und Kurstemplates eines Elements zählen die Zeilen COURSE und TMPL, die zu diesem Element gehören.
 
 | Objekttyp | Regel | Meldung bei Verstoss |
 |---|---|---|

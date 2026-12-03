@@ -11,7 +11,7 @@ Das Suchfeld durchsucht Titel, Beschreibung, Lernziele und Autor:innen der Video
 
 !!! note "Hinweis"
 
-    Welche Personen den Eintrag "Video Collection" in der Hauptnavigation sehen, legen Administrator:innen fest, zum Beispiel alle registrierten Konten oder nur Autor:innen und Lernressourcenverwalter:innen. Sehen Sie den Eintrag nicht, wenden Sie sich an Ihre Administrator:innen. Welche Bedingungen über einen Eintrag der Hauptnavigation entscheiden, erklärt die Seite [Bereiche und Module](index.de.md#conditions).
+    Welche Personen den Eintrag "Video Collection" in der Hauptnavigation sehen, legen Systemadministrator:innen fest, zum Beispiel alle registrierten Konten oder nur Autor:innen und Lernressourcenverwalter:innen. Sehen Sie den Eintrag nicht, wenden Sie sich an Ihre Systemadministrator:innen. Welche Bedingungen über einen Eintrag der Hauptnavigation entscheiden, erklärt die Seite [Bereiche und Module](index.de.md#conditions).
 
 
 
@@ -57,7 +57,7 @@ Ob ein Video in der Video Collection erscheint, legen die Besitzer:innen der Vid
 * **Status:** Die Video-Lernressource steht auf "Veröffentlicht".<br>
 `Autorenbereich > "Lernressource" > Button "Status"`
 
-* **Freigabe:** Im Abschnitt "Video Collection" ist "In der Video Collection anzeigen" eingeschaltet. Diesen Abschnitt zeigt OpenOlat, wenn Administrator:innen die Video Collection für Ihre Instanz eingeschaltet haben.<br>
+* **Freigabe:** Im Abschnitt "Video Collection" ist "In der Video Collection anzeigen" eingeschaltet. Diesen Abschnitt zeigt OpenOlat, wenn Systemadministrator:innen die Video Collection für Ihre Instanz eingeschaltet haben.<br>
 `Autorenbereich > "Lernressource" > Administration > Einstellungen > Tab "Freigabe"`<br>
 Arbeitet Ihre Instanz mit Organisationen, erscheint unter dem Schalter das Feld "Sichtbar für". Dort wählen Sie mindestens eine Organisation, sonst lässt sich die Freigabe nicht speichern. Die Video Collection zeigt das Video dann den Personen dieser Organisationen und ihrer Unterorganisationen. Ohne Organisationen sehen es alle Personen, die den Eintrag "Video Collection" sehen.
 

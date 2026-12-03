@@ -2,7 +2,7 @@
 
 Konten, an denen sich lange niemand mehr anmeldet, deaktiviert der automatische Kontolebenszyklus und löscht sie nach einer weiteren Frist. So bleiben nur Konten aktiv, die noch gebraucht werden, ohne dass jemand jedes Konto einzeln prüft. Beide Schritte laufen erst, wenn Sie sie mit den Schaltern "Konten nach Inaktivität deaktivieren" und "Inaktive Konten löschen" einschalten. [:octicons-tag-16:{ title="ab Release 15.1 (OO-4460)" }](https://track.frentix.com/issue/OO-4460)
 
-Trägt ein Konto ein Ablaufdatum, deaktiviert OpenOlat es, sobald das Datum erreicht ist. Die Benachrichtigungen dazu legen Sie auf derselben Seite im Bereich "Kontoablauf" fest. Den Menüpunkt sehen Administrator:innen und Systemadministrator:innen. Sie konfigurieren beides in der System-Administration unter:<br>
+Trägt ein Konto ein Ablaufdatum, deaktiviert OpenOlat es, sobald das Datum erreicht ist. Die Benachrichtigungen dazu legen Sie auf derselben Seite im Bereich "Kontoablauf" fest. Den Menüpunkt sehen Sie mit der Rolle Systemadministrator:in. Sie konfigurieren dort beides in der System-Administration unter:<br>
 `Administration > Lebenszyklen > Konto`
 
 ## Kontoablauf und automatischer Kontolebenszyklus [:octicons-tag-16:{ title="ab Release 21.1 (OO-8382)" }](https://track.frentix.com/issue/OO-8382) {: #account_expiration_and_lifecycle}

@@ -51,7 +51,7 @@ The generated Excel file contains the worksheet "Individual courses" and, if the
 
 ### Templates of the categories Booking orders and Absences {: #booking_absence_templates}
 
-These templates are shown to line managers and education managers whose organisation grants them the right "Booking orders report" or "Absence report". Administrators assign these rights in the system administration under `Administration > Modules > Organisations`, see [Module Organisations](../../../manual_admin/administration/Modules_Organisations.md#rights_linemanager).
+These templates are shown to line managers and education managers for whose organisation the right "Booking orders report" or "Absence report" is set. System administrators set these rights per organisation in the system administration under `Administration > Modules > Organisations`, see [Module Organisations](../../../manual_admin/administration/Modules_Organisations.md#rights_linemanager).
 
 | Name | Description |
 |------|-------------|

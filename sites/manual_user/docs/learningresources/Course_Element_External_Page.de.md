@@ -9,7 +9,7 @@ Verfügbar seit | Neuauflage mit Release 18
 Funktionsgruppe | Andere
 Verwendungszweck | Anzeige von externen Webinhalten innerhalb eines OpenOlat-Kurses und Einbinden ins Kursmenü
 Bewertbar | nein
-Spezialität / Hinweis | Administrator:innen schalten den Kursbaustein in der System-Administration ein. frentix empfiehlt den Einsatz nicht.
+Spezialität / Hinweis | Systemadministrator:innen schalten den Kursbaustein in der System-Administration ein. frentix empfiehlt den Einsatz nicht.
 
 Mit dem Kursbaustein "Externe Seite" zeigen Sie eine Internetseite in Ihrem Kurs an und nehmen sie ins Kursmenü auf. Die Adresse tragen Sie in der Konfiguration im Tab "Seiteninhalt" ein. Für die Anzeige stehen drei Darstellungen zur Wahl:
 
@@ -40,7 +40,7 @@ Typische Anwendungsfälle sind Seiten mit Datenbankabfragen, zum Beispiel ein Li
     verborgen" ruft OpenOlat die Seite ab und liefert sie unter der Adresse
     Ihrer OpenOlat-Instanz aus.
 
-Verweisen Sie stattdessen mit der [Linkliste](Course_Element_Link_List.de.md) auf die Seite. Den Kursbaustein "Externe Seite" schalten Administrator:innen in der System-Administration ein: `Administration > Module > Externe Seite`. Mehr dazu im Administrationshandbuch unter [Modul Externe Seite](../../manual_admin/administration/Modules_External_Page.de.md).
+Verweisen Sie stattdessen mit der [Linkliste](Course_Element_Link_List.de.md) auf die Seite. Den Kursbaustein "Externe Seite" schalten Systemadministrator:innen in der System-Administration ein: `Administration > Module > Externe Seite`. Mehr dazu im Administrationshandbuch unter [Modul Externe Seite](../../manual_admin/administration/Modules_External_Page.de.md).
 
 ## Tab "Seiteninhalt" konfigurieren
 
@@ -72,7 +72,7 @@ Nachteil von «iframe»: Die Inhalte erscheinen unter Umständen mit eigenen Scr
     Die drei Varianten unterscheiden sich nicht nur darin, wie die Seite
     angezeigt wird. Bei "Eingebettet (Quelle verborgen)" ruft OpenOlat die Seite
     ab. Die externe Seite erhält dabei nur dann Daten über Ihre Teilnehmenden,
-    wenn Administrator:innen die [Weitergabe von Daten über Benutzer:innen](../../manual_admin/administration/Modules_External_Page.de.md#data_transfer)
+    wenn Systemadministrator:innen die [Weitergabe von Daten über Benutzer:innen](../../manual_admin/administration/Modules_External_Page.de.md#data_transfer)
     erlaubt haben. Dann übermittelt OpenOlat Anmeldename, E-Mail, Vorname,
     Nachname und IP-Adresse der Person, die die Seite aufruft. Bei den beiden
     anderen Varianten verbindet sich der Browser der Teilnehmenden direkt mit der

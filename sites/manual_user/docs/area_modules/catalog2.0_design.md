@@ -18,11 +18,11 @@ If images are already imported into OpenOlat in a suitable size, OpenOlat no lon
 ### Header background {: #image_size_header}
 
 **Usage:**
-![Background image behind the catalog header with title and search field, start page of the catalog](assets/catalog20_design_header_v1_de.png){ class="shadow lightbox" }
+![Background image behind the catalog header with title and search field](assets/catalog20_design_header_v1_de.png){ class="shadow lightbox" title="Start page of the catalog" }
 
 **Recommended image size:** 1324 x 240 px, file size max. 2 MB<br>
 **Remarks:** If the image is higher than 240 px, a suitable section is taken from the center.<br>
-**Insert:** The background image for the start page can be uploaded with administrator rights in the system administration under `Administration > Modules > Catalog > Tab "Layout"`.<br>
+**Insert:** System administrators upload the background image for the start page in the system administration: `Administration > Modules > Catalog > Tab "Layout"`.<br>
 **Sample:** [semi-transparent png to download >](assets/catalog20_image_pattern_header.zip)
 
 ---
@@ -31,12 +31,12 @@ If images are already imported into OpenOlat in a suitable size, OpenOlat no lon
 (Launchers of type "taxonomy level")
 
 **Usage:**<br>
-![Nine category tiles with image and white-backed title in the lower area, launcher Categories on the start page of the catalog](assets/catalog20_design_categories_v1_de.png){ class="shadow lightbox" }
+![Nine category tiles with image and white-backed title in the lower area](assets/catalog20_design_categories_v1_de.png){ class="shadow lightbox" title="Launcher Categories on the start page of the catalog" }
 
 **Recommended image size:** 240 x 155 px (rectangle), 240 x 240 px (square)<br>
 **Square or rectangular:** The images for the categories can be square or rectangular. This configuration is uniform for all category images and is set in the system administration under `Administration > Modules > Catalog > Tab "Layout"`.<br>
 **Remarks:** The text is displayed over the lower area of the image. The area for this is 240 x 35 px, white, semi-transparent and is placed over the image by OpenOlat.<br>
-**Insert:** The images for taxonomy launchers (categories) are uploaded with administrator rights in the system administration under `Administration > Modules > Taxonomy > Tab "Metadata"`.<br>
+**Insert:** System administrators upload the images for taxonomy launchers (categories) in the system administration: `Administration > Modules > Taxonomy > Tab "Metadata"`.<br>
 **Sample:** [semi-transparent png to download >](assets/catalog20_image_pattern_categories.zip)
 
 
@@ -46,7 +46,7 @@ If images are already imported into OpenOlat in a suitable size, OpenOlat no lon
 ### Tile/card {: #image_size_tile}
 
 **Usage:**
-![Four tiles with the title image on top and title, teaser and subject below, tile view in the catalog](assets/catalog20_design_tile_v1_de.png){ class="shadow lightbox" }
+![Four tiles with the title image on top and title, teaser and subject below](assets/catalog20_design_tile_v1_de.png){ class="shadow lightbox" title="Tile view in the catalog" }
 
 **Recommended image size:** max. 570 x 380 px, 72dpi, file size max 5.1 MB<br>
 **Remarks:** The image fills the upper area of the tile. It is the title image of the course, which is also used in other places. Text elements can be displayed in the lower area. If the image is larger than the designated area, a suitable section is taken from the center of the image.<br>
@@ -72,7 +72,7 @@ For reasons of space, it is recommended not to display all information on the ti
 ### Info page of the course {: #image_size_info}
 
 **Usage:**
-![Title image with play button for the teaser video next to title, teaser and the button Start course, info page of a course in the catalog](assets/catalog20_design_infopage_v1_de.png){ class="shadow lightbox" }
+![Title image with play button for the teaser video next to title, teaser and the button Start course](assets/catalog20_design_infopage_v1_de.png){ class="shadow lightbox" title="Info page of a course in the catalog" }
 
 **Additional video:** The image is displayed first on the info page of the course. If a teaser video has additionally been uploaded under `Course > Administration > Settings > Tab "Info"`, it can be started by clicking on the image. The video is displayed in the same size as the image, but can be enlarged to full screen during playback.<br>
 **Recommended image size:** 570 x 380 px, 72dpi, file size max 5.1 MB<br>
@@ -85,11 +85,11 @@ For reasons of space, it is recommended not to display all information on the ti
 ### Microsite (after selecting a taxonomy level/a category) {: #image_size_microsite}
 
 **Usage:**
-![Header image with the category title OpenOlat Akademie above the course list, microsite of a category in the catalog](assets/catalog20_design_microsite_v1_de.png){ class="shadow lightbox" }
+![Header image with the category title OpenOlat Akademie above the course list](assets/catalog20_design_microsite_v1_de.png){ class="shadow lightbox" title="Microsite of a category in the catalog" }
 
 **Recommended image size:** 1324 x 240 px<br>
 **Remarks:** If the image is higher than 240 px, a suitable section is taken from the center.<br>
-**Insert:** The header images for microsites (in taxonomy launchers/categories) are uploaded with administrator rights in the system administration under `Administration > Modules > Taxonomy > Tab "Metadata"`.<br>
+**Insert:** System administrators upload the header images for microsites (in taxonomy launchers/categories) in the system administration: `Administration > Modules > Taxonomy > Tab "Metadata"`.<br>
 **Sample:** [semi-transparent png to download >](assets/catalog20_image_pattern_header.zip)
 
 !!! note "Note"

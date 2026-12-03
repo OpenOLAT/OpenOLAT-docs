@@ -68,7 +68,7 @@ For more information, see the pages [Course Operation](../Administration/index.m
 
 Once the course is over, set the status to "Finished" in the course toolbar. After that, everyone opens the course read-only, including owners, coaches and people with an administrative role such as administrator. Changes are no longer possible. Whoever opens the course sees the note "This course is finished and can therefore no longer be edited or updated." below the toolbar. If you need the course again, set the status back in the same menu, for example to "Published".
 
-What the participants see depends on the setting "Access for participants in status "Finished"": with "Read-only", they also open the course read-only; with "No access", they no longer open it. By default, "Read-only" applies. Administrators define a different default for all courses in the system administration, in the [module Learning resource](../../../manual_admin/administration/Modules_Learning_Resource.md#tab_accesss): `Administration > Modules > Learning resource > Tab "Access"`<br>
+What the participants see depends on the setting "Access for participants in status "Finished"": with "Read-only", they also open the course read-only; with "No access", they no longer open it. By default, "Read-only" applies. System administrators define a different default for all courses in the system administration, in the [module Learning resource](../../../manual_admin/administration/Modules_Learning_Resource.md#tab_accesss): `Administration > Modules > Learning resource > Tab "Access"`<br>
 For your course, you change the setting under the following path, also in the status "Finished":<br>
 `Course > Administration > Settings > Tab "Options"` [:octicons-tag-16:{ title="from Release 21.0 (OO-9298)" }](https://track.frentix.com/issue/OO-9298)
 
@@ -114,7 +114,7 @@ You are a member of a course as owner, coach or participant. You are entered dir
 
 When you open a course, OpenOlat chooses your role itself. Your roles as member take precedence over all other roles, by default in the order owner, coach, participant. Anyone who owns or coaches a course therefore sees it in this role when opening it and switches to the participant view if necessary. If you are entered in the course only as participant, OpenOlat opens it in the "Participant" role, even if you also have an administrative role. This way you experience the course as it is intended for you as participant.
 
-Administrators define the order of the three member roles for all courses, in the system administration in the [module Learning resource](../../../manual_admin/administration/Modules_Learning_Resource.md), section "Default role priority":<br>
+System administrators define the order of the three member roles for all courses, in the system administration in the [module Learning resource](../../../manual_admin/administration/Modules_Learning_Resource.md), section "Default role priority":<br>
 `Administration > Modules > Learning resource > Tab "Settings"`
 
 Without a membership, you open a course if you have one of the following administrative roles for it. The organisation roles apply to the courses that are assigned to the organisation in which you have the role. Which organisations a course is assigned to is shown in its settings in the "Share" tab under [Administrative access](../Course_Settings_Share/index.md#section_share_admin_access). If you have several of these roles, OpenOlat chooses the first one in this order. This order is fixed, the "Default role priority" only orders the member roles.

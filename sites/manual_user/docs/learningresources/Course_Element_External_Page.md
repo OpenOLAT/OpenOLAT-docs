@@ -9,7 +9,7 @@ Available since | New edition with release 18
 Functional group | Other
 Purpose | Display external web content within an OpenOlat course and integration in the course menu
 Assessable | no
-Specialty / Note | Administrators switch the course element on in the system administration. frentix does not recommend its use.
+Specialty / Note | System administrators switch the course element on in the system administration. frentix does not recommend its use.
 
 With the course element "External page" you show a web page in your course and add it to the course menu. You enter the address in the configuration in the tab "Page content". Three displays are available:
 
@@ -40,7 +40,7 @@ Typical use cases are pages containing database queries, for example a literatur
     calls up the page and delivers it under the address of your OpenOlat
     instance.
 
-Instead, refer to the page with the [Link list](Course_Element_Link_List.md). Administrators switch the course element "External page" on in the system administration: `Administration > Modules > External page`. More about this in the administration manual under [Module External page](../../manual_admin/administration/Modules_External_Page.md).
+Instead, refer to the page with the [Link list](Course_Element_Link_List.md). System administrators switch the course element "External page" on in the system administration: `Administration > Modules > External page`. More about this in the administration manual under [Module External page](../../manual_admin/administration/Modules_External_Page.md).
 
 ## Tab "Page content" configuration
 
@@ -71,7 +71,7 @@ Disadvantage of using an «iframe»: your content might appear along with its ow
 
     The three variants do not only differ in how the page is displayed. With
     "Embedded (source hidden)" OpenOlat calls up the page. The external page only
-    receives data about your participants if administrators have allowed the
+    receives data about your participants if system administrators have allowed the
     [sharing of user data](../../manual_admin/administration/Modules_External_Page.md#data_transfer).
     In that case OpenOlat transmits username, e-mail, first name, last name and
     IP address of the person who calls up the page. With the other two variants

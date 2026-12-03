@@ -11,7 +11,7 @@ The search field searches the title, description, objectives and authors of the 
 
 !!! note "Note"
 
-    Administrators decide which persons see the "Video Collection" entry in the main navigation, for example all registered accounts or only authors and learning resource managers. If you do not see the entry, contact your administrators. The page [Sites and modules](index.md#conditions) explains which conditions decide about an entry of the main navigation.
+    System administrators decide which persons see the "Video Collection" entry in the main navigation, for example all registered accounts or only authors and learning resource managers. If you do not see the entry, contact your system administrators. The page [Sites and modules](index.md#conditions) explains which conditions decide about an entry of the main navigation.
 
 
 
@@ -57,7 +57,7 @@ The owners of a video learning resource decide in its settings whether the video
 * **Status:** The video learning resource is set to "Published".<br>
 `Authoring > "Learning resource" > Button "Status"`
 
-* **Share:** In the section "Video Collection", "Show in Video Collection" is switched on. OpenOlat shows this section if administrators have switched on the Video Collection for your instance.<br>
+* **Share:** In the section "Video Collection", "Show in Video Collection" is switched on. OpenOlat shows this section if system administrators have switched on the Video Collection for your instance.<br>
 `Authoring > "Learning resource" > Administration > Settings > Tab "Share"`<br>
 If your instance works with organisations, the field "Visible for" appears below the switch. Select at least one organisation there, otherwise the share cannot be saved. The Video Collection then shows the video to the persons of these organisations and their sub-organisations. Without organisations, all persons who see the "Video Collection" entry see it.
 

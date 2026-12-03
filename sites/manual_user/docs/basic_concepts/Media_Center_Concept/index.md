@@ -129,7 +129,7 @@ You take over an evidence of achievement under `Personal menu > Evidence of achi
 
 If other people are to use a media item, you share it: with individual users, with groups, with courses or with organisations. For each share you decide whether the recipients may also edit the media item, that is its metadata and, depending on the media type, its versions. For this, the row of each share has a switch in the column "Editable". You set a share at any time in the tab "Shares" of the media item via "Add share". The recipients find the media item in their Media Center in the tab "Shared with me".
 
-Which targets the menu "Add share" offers depends on your role. Administrators define this in the [Module Media Center](../../../manual_admin/administration/Modules_Media_Center.md#shares). The default setting:
+Which targets the menu "Add share" offers depends on your role. System administrators define this in the [Module Media Center](../../../manual_admin/administration/Modules_Media_Center.md#shares). The default setting:
 
 | Target | Who can share this way | Who sees the media item afterwards |
 |---|---|---|
@@ -194,7 +194,7 @@ The storage space in the Media Center is limited. You can see exactly how much s
 
 Authors usually need more storage space, so a default value of its own applies to them as power users. Besides authors, learning resource managers and administrators also count as power users.
 
-Administrators define both default values, "Normal users" and "Power user (authors)", in the system administration, under:<br>
+System administrators define both default values, "Normal users" and "Power user (authors)", in the system administration, under:<br>
 `Administration > Core functions > Files and folders`, tab "Quotas"
 
 In the list of this tab, the two default values are called "::DEFAULT::USERS" and "::DEFAULT::POWERUSERS".
