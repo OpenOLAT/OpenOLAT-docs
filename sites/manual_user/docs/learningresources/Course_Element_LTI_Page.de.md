@@ -85,7 +85,9 @@ Ist diese Checkbox angekreuzt, übermittelt OpenOlat beim Start den Vor- und Nac
 
 #### E-Mail-Adresse übertragen {: #transmit_email}
 
-Ist diese Checkbox angekreuzt, übermittelt OpenOlat beim Start die E-Mail-Adresse der teilnehmenden Person an die Lernapplikation.
+Ist diese Checkbox angekreuzt, übermittelt OpenOlat beim Start die E-Mail-Adresse der teilnehmenden Person an die Lernapplikation. Ohne Häkchen übermittelt OpenOlat beim Start keine E-Mail-Adresse.
+
+Beide Checkboxen gelten für den Start. Bei "LTI 1.3" und bei vorkonfigurierten Tools kann die Lernapplikation zusätzlich die Liste aller Teilnehmer:innen des Kurses abfragen. Diese Liste enthält immer Vorname, Nachname und E-Mail-Adresse: [Unterstützte LTI-Dienste](../../manual_admin/administration/LTI_Integrations/index.de.md#supported_services)
 
 #### Zusätzliche Attribute {: #additional_attributes}
 

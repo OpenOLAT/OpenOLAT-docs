@@ -85,7 +85,9 @@ If this checkbox is checked, OpenOlat transfers the first and last name of the p
 
 #### Transmit e-mail address {: #transmit_email}
 
-If this checkbox is checked, OpenOlat transfers the e-mail address of the participant to the learning application at launch.
+If this checkbox is checked, OpenOlat transfers the e-mail address of the participant to the learning application at launch. Without the checkmark, OpenOlat transfers no e-mail address at launch.
+
+Both checkboxes apply to the launch. With "LTI 1.3" and with preconfigured tools, the learning application can additionally query the list of all participants of the course. This list always contains first name, last name and e-mail address: [Supported LTI services](../../manual_admin/administration/LTI_Integrations/index.md#supported_services)
 
 #### Additional attributes {: #additional_attributes}
 
