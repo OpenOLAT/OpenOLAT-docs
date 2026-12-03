@@ -1,6 +1,16 @@
-# :o_icon_o_icon_user: Persönliche Konfiguration: Profil {: #personal_configuration_profile}
+# Persönliche Konfiguration: Profil {: #personal_configuration_profile}
 
 ![Eintrag Profil im Abschnitt Konfiguration des persönlichen Menüs, über den Einträgen Einstellungen und Passwort](../assets/pers_menu_profile_v1_de.png){ class="aside-right lightbox"}
+
+## Steckbrief
+
+Name | Profil
+---------|----------
+Icon | :o_icon_o_icon_user:
+Verfügbar seit | Release 7.1 oder früher
+Funktionsgruppe | Konfiguration
+Verwendungszweck | Persönliche Daten pflegen und die Visitenkarte festlegen
+Spezialität / Hinweis | Welche Felder Sie selbst ändern, legt Ihre Organisation fest
 
 Im Profil halten Sie Ihre persönlichen Daten aktuell und bestimmen, was andere auf Ihrer Visitenkarte sehen. Sie öffnen es im persönlichen Menü im Abschnitt "Konfiguration" mit "Profil".
 

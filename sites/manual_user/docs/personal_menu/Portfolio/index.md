@@ -2,7 +2,15 @@
 
 ![Entry Portfolio 2.0 in the User tools menu: access to your own binders, entries, shares and portfolio tasks](../assets/pers_menu_portfolio_v3_de.png){ class="aside-right lightbox"}
 
-![Portfolio icon](../assets/icon_portfolio.png)
+## Profile
+
+Name | Portfolio 2.0
+---------|----------
+Icon | :o_icon_o_ep_icon:
+Available since | Release 11.0 (OO-2057)
+Functional group | User tools
+Purpose | Collect and share binders and entries, and work on portfolio tasks
+Specialty / Note | Appears only if the administration enables Portfolio 2.0
 
 
 A portfolio serves to collect and document (learning) artifacts, learning outcomes and learning processes as well as to promote [reflection](../../area_modules/Portfolio_General_Information.md#what-is-a-reflection) on one's own development process. 
@@ -16,12 +24,6 @@ Every OpenOlat user can create a binder themselves, if the administrators have e
 
 ---
 
-
-## Profile
-
-Name | Portfolio 2.0
----------|----------
-Available since | Release 11.0 (OO-2057)
 
 ## Assessment portfolio {: #assessment_portfolio}
 

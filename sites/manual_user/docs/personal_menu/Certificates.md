@@ -2,7 +2,15 @@
 
 ![Personal tool Certificates under Achievements/Successes: all certificates from courses and certification programs as well as self-uploaded ones, including expired ones](assets/pers_menu_certificates_v1_en.png){ width="244" class="aside-right lightbox" }
 
-![Icon Certificates](assets/icon_certificate.png)
+## Profile
+
+Name | Certificates
+---------|----------
+Icon | :o_icon_o_icon_certificate:
+Available since | Release 20.2 (OO-8984)
+Functional group | Achievements/Successes
+Purpose | View your certificates from courses and certification programs
+Specialty / Note | Also shows expired and self-uploaded certificates
 
 
 In the personal tool "Certificates" you see all certificates that were issued to you from courses and certification programs or that you uploaded yourself. Expired certificates also remain visible. You open the tool in the personal menu in the group "Achievements/Successes".

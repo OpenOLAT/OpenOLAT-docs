@@ -2,7 +2,15 @@
 
 ![Menügruppe Erfolge/Leistungen mit den Einträgen Leistungsnachweise, Zertifikate, Badges und Kreditpunkte, der Eintrag Badges ist ausgewählt, im persönlichen Menü](assets/pers_menu_badges_v4_de.png){ class="aside-right lightbox"}
 
-![Symbol Badges](assets/icon_badges.png)
+## Steckbrief
+
+Name | Badges
+---------|----------
+Icon | :o_icon_o_icon_badge:
+Verfügbar seit | Release 18.0 (OO-7004)
+Funktionsgruppe | Erfolge/Leistungen
+Verwendungszweck | Ihre Badges aufbewahren, herunterladen und teilen
+Spezialität / Hinweis | Erscheint nur, wenn die Administration das Modul "OpenBadges" einschaltet
 
 "Badges" in Ihrem persönlichen Menü sind der Ort, an dem Sie alle Ihre erworbenen Badges aufbewahren und einsehen können, unabhängig davon, wie und wo sie in OpenOlat verliehen wurden.
 

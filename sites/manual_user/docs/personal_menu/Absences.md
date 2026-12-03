@@ -2,7 +2,15 @@
 
 ![User tools menu with the entry Absences, which shows the user's own events, absences, notices of absence, dispensations and appeals of all courses with absence management](assets/pers_menu_absences_v3_de.png){ class="aside-right lightbox"}
 
-![Absences icon](assets/icon_absences.png)
+## Profile
+
+Name | Absences
+---------|----------
+Icon | :o_icon_o_icon_lecture:
+Available since | Release 12.0 (OO-2636)
+Functional group | User tools
+Purpose | View your events and absences from courses with absence management
+Specialty / Note | Appears only if the administration enables the module "Events / Absences"
 
 If the module Events and Absences is enabled, you see under "Absences" in the personal menu the courses in which absence management is used. All users can view their own absences there and, if permitted, edit them.
 

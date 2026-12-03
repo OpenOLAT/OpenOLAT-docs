@@ -2,7 +2,15 @@
 
 ![Persönliches Werkzeug Zertifikate unter Erfolge/Leistungen: alle Zertifikate aus Kursen und Zertifikatsprogrammen sowie selbst hochgeladene, auch abgelaufene](assets/pers_menu_certificates_v2_de.png){ width="244" class="aside-right lightbox" }
 
-![Symbol Zertifikate](assets/icon_certificate.png)
+## Steckbrief
+
+Name | Zertifikate
+---------|----------
+Icon | :o_icon_o_icon_certificate:
+Verfügbar seit | Release 20.2 (OO-8984)
+Funktionsgruppe | Erfolge/Leistungen
+Verwendungszweck | Ihre Zertifikate aus Kursen und Zertifikatsprogrammen einsehen
+Spezialität / Hinweis | Zeigt auch abgelaufene und selbst hochgeladene Zertifikate
 
 
 Im persönlichen Werkzeug "Zertifikate" sehen Sie alle Zertifikate, die Ihnen aus Kursen und Zertifikatsprogrammen ausgestellt wurden oder die Sie selbst hochgeladen haben. Auch bereits abgelaufene Zertifikate bleiben einsehbar. Sie öffnen das Werkzeug im persönlichen Menü in der Gruppe "Erfolge/Leistungen".

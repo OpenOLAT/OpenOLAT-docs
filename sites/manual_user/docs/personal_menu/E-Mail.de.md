@@ -2,7 +2,15 @@
 
 ![Eintrag E-Mail als letzter Punkt der persönlichen Werkzeuge, nach Kalender, Abonnements, File Hub, Notizen, Kompetenzen, Badges, Media Center und To-dos, im persönlichen Menü](assets/pers_menu_email_v3_de.png){ class="aside-right lightbox"}
 
-![Symbol E-Mail](assets/icon_e-mail.png)
+## Steckbrief
+
+Name | E-Mail
+---------|----------
+Icon | :o_icon_o_icon_mail:
+Verfügbar seit | Release 8.0 (2011)
+Funktionsgruppe | Persönliche Werkzeuge
+Verwendungszweck | Erhaltene und gesendete E-Mails im OpenOlat-Postfach lesen
+Spezialität / Hinweis | Erscheint nur, wenn die Administration das OpenOlat-Postfach aktiviert
 
 OpenOlat verfügt über ein internes E-Mail-System, über das Sie an verschiedenen Orten E-Mails versenden können. Ist das OpenOlat Postfach aktiviert, werden E-Mails auch intern zugestellt. Falls nicht, werden alle in OpenOlat erstellten E-Mails ausschliesslich an die persönliche E-Mail-Adresse der Empfänger:innen versandt. Das Postfach schalten Systemadministrator:innen in den [E-Mail Einstellungen](../../manual_admin/administration/E-Mail_Settings.de.md) der System-Administration ein: `Administration > Core-Konfiguration > E-Mail`.
 

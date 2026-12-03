@@ -2,7 +2,15 @@
 
 ![Menu group Achievements/Successes in the personal menu, the entry Competences is marked: this is where you find the overview of your competences](assets/pers_menu_competences_v4_en.png){ width="244" class="aside-right lightbox" }
 
-![Competences icon](assets/icon_competences.png)
+## Profile
+
+Name | Competences
+---------|----------
+Icon | :o_icon_o_icon_competences:
+Available since | Release 15.5 (OO-5354)
+Functional group | Achievements/Successes
+Purpose | View the competences assigned to you
+Specialty / Note | Appears only if the administration makes the tool available
 
 
 You see which competences are assigned to you in OpenOlat in the [personal menu](index.md), in the section "Achievements/Successes" under "Competences". [:octicons-tag-16:{ title="from Release 15.5 (OO-5354)" }](https://track.frentix.com/issue/OO-5354)

@@ -2,7 +2,15 @@
 
 ![Menu group Achievements/Successes in the personal menu, the entry Credit points marked as the entry point to your own credit points](assets/pers_menu_credit_points_v3_en.png){ class="aside-right lightbox"}
 
-![Icon Credit points](assets/icon_credit_points.png)
+## Profile
+
+Name | Credit points
+---------|----------
+Icon | :o_icon_o_icon_coins:
+Available since | Release 20.1.1 (OO-8558)
+Functional group | Achievements/Successes
+Purpose | View your credited credit points per credit point system
+Specialty / Note | Appears only if the administration enables the module "Credit points"
 
 
 

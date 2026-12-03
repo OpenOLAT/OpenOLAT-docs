@@ -2,7 +2,15 @@
 
 ![Menu group Achievements/Successes in the personal menu with the entries Evidence of achievement, Certificates, Badges and Competences, so you find your evidence of achievement in the personal menu](assets/pers_menu_evid_of_achiev_v4_en.png){ width="244" class="aside-right lightbox" }
 
-![Icon Evidence of achievement](assets/icon_evidence_of_achievements.png)
+## Profile
+
+Name | Evidence of achievement
+---------|----------
+Icon | :o_icon_o_icon_statement:
+Available since | Release 7.1 or earlier
+Functional group | Achievements/Successes
+Purpose | View your results from all courses
+Specialty / Note | Appears only if the administration makes the tool available
 
 An evidence of achievement summarises all results of a person in a course: per assessable course element with score, status and date, e.g. for completed tests or submitted and assessed tasks.
 

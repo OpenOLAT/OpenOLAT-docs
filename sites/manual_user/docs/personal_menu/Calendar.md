@@ -2,7 +2,15 @@
 
 ![Entry point to the personal calendar: the Calendar entry heads the list of User tools, ahead of Subscriptions, File Hub, Notes and Evidence of achievement](assets/pers_menu_calendar_v3_de.png){ class="aside-right lightbox" }
 
-:o_icon_o_icon_calendar:
+## Profile
+
+Name | Calendar
+---------|----------
+Icon | :o_icon_o_icon_calendar:
+Available since | Release 7.1 or earlier
+Functional group | User tools
+Purpose | Events from courses, groups and your own calendar in one place
+Specialty / Note | Appears only if the administration enables the calendar module and the personal calendar
 
 The calendar function is available in various places:
 

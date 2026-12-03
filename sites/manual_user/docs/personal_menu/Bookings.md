@@ -2,7 +2,15 @@
 
 ![Entry Booking orders, marked with a frame, in the section User tools of the personal menu: entry point to the overview of all booked courses and learning resources](assets/pers_menu_bookings_v4_en.png){ class="aside-right lightbox" }
 
-![Booking orders icon](assets/icon_bookings.png)
+## Profile
+
+Name | Booking orders
+---------|----------
+Icon | :o_icon_o_icon_booking:
+Available since | Release 8.0 (2011)
+Functional group | User tools
+Purpose | View your bookings and their status
+Specialty / Note | Appears only if the administration enables access control
 
 If you want to check what you have booked and which status a booking has, open the booking orders: `Personal menu > User tools > Booking orders`. The overview shows all courses, implementations and learning resources that are linked to an [offer type](../learningresources/Access_configuration.md), for example "Access code", and for which a booking order exists for you. This also applies if another person made the booking for you. "Booking" stands for enrolling, registering and purchasing. What a status means, for example "Open" or "Done", is described in [Offer types: Status of booking orders](../learningresources/Offer_Types.md#order_status).
 

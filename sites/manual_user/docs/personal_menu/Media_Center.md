@@ -2,7 +2,15 @@
 
 ![Entry Media Center in the User tools menu: access to your own media and to the media that others have shared with you](assets/pers_menu_mediacenter_v3_de.png){ class="aside-right lightbox"}
 
-![Media Center icon](assets/icon_media_center.png)
+## Profile
+
+Name | Media Center
+---------|----------
+Icon | :o_icon_o_icon_media:
+Available since | Release 18.0 (2023)
+Functional group | User tools
+Purpose | Create, upload, manage and share media
+Specialty / Note | Also shows media that others have shared with you
 
 All OpenOlat users find their personal "Media Center" under "User tools". Here, users can create, upload and manage media. Media that other users have shared with you is also displayed here. 
 

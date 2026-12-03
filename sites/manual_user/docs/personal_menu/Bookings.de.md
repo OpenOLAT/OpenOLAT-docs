@@ -2,7 +2,15 @@
 
 ![Eintrag Buchungsaufträge, mit Rahmen markiert, im Abschnitt Persönliche Werkzeuge des persönlichen Menüs: Einstieg zur Übersicht aller gebuchten Kurse und Lernressourcen](assets/pers_menu_bookings_v4_de.png){ class="aside-right lightbox" }
 
-![Symbol Buchungsaufträge](assets/icon_bookings.png)
+## Steckbrief
+
+Name | Buchungsaufträge
+---------|----------
+Icon | :o_icon_o_icon_booking:
+Verfügbar seit | Release 8.0 (2011)
+Funktionsgruppe | Persönliche Werkzeuge
+Verwendungszweck | Ihre Buchungen und deren Status einsehen
+Spezialität / Hinweis | Erscheint nur, wenn die Administration die Zugangskontrolle einschaltet
 
 Wollen Sie nachsehen, was Sie gebucht haben und in welchem Status eine Buchung steht, öffnen Sie die Buchungsaufträge: `Persönliches Menü > Persönliche Werkzeuge > Buchungsaufträge`. Die Übersicht zeigt alle Kurse, Durchführungen und Lernressourcen, die mit einer [Angebotsart](../learningresources/Access_configuration.de.md) verknüpft sind, zum Beispiel "Zugangscode", und für die ein Buchungsauftrag für Sie besteht. Das gilt auch, wenn eine andere Person die Buchung für Sie vorgenommen hat. "Buchen" steht dabei für Belegen, Einschreiben und Einkaufen. Was ein Status bedeutet, etwa "Offen" oder "Erledigt", beschreibt [Angebotsarten: Status der Buchungsaufträge](../learningresources/Offer_Types.de.md#order_status).
 

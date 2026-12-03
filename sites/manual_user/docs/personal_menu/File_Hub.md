@@ -2,7 +2,15 @@
 
 ![User tools menu with the entry File Hub, the entry point to the global file browser for all accessible folders in OpenOlat](assets/pers_menu_file_hub_v3_de.png){ class="aside-right lightbox"}
 
-![File Hub icon](assets/icon_file_hub.png)
+## Profile
+
+Name | File Hub
+---------|----------
+Icon | :o_icon_o_bc_icon:
+Available since | Release 19.0 (OO-7700)
+Functional group | User tools
+Purpose | Browse and manage all folders you have access to in one place
+Specialty / Note | Appears only if the administration makes the tool available
 
 
 

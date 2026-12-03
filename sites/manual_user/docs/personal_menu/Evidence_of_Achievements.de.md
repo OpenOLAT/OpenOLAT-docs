@@ -2,7 +2,15 @@
 
 ![Menügruppe Erfolge/Leistungen mit den Einträgen Leistungsnachweise, Zertifikate, Badges und Kreditpunkte, der Eintrag Leistungsnachweise ist ausgewählt, im persönlichen Menü](assets/pers_menu_evid_of_achiev_v4_de.png){ class="aside-right lightbox"}
 
-![Symbol Leistungsnachweise](assets/icon_evidence_of_achievements.png)
+## Steckbrief
+
+Name | Leistungsnachweise
+---------|----------
+Icon | :o_icon_o_icon_statement:
+Verfügbar seit | Release 7.1 oder früher
+Funktionsgruppe | Erfolge/Leistungen
+Verwendungszweck | Ihre Resultate aus allen Kursen einsehen
+Spezialität / Hinweis | Erscheint nur, wenn die Administration das Werkzeug freigibt
 
 Ein Leistungsnachweis fasst alle Resultate einer Person in einem Kurs zusammen: je bewertbarem Kursbaustein mit Punkten, Status und Datum, z.B. für absolvierte Tests oder abgegebene und bewertete Aufgaben.
 

@@ -2,7 +2,15 @@
 
 ![Entry Subscriptions, marked with a frame, in first place in the section Personal tools of the personal menu: entry point to the overview of changes in all subscribed elements](assets/pers_menu_subscriptions_v4_en.png){ class="aside-right lightbox" }
 
-![Icon Subscriptions](assets/icon_subscriptions.png)
+## Profile
+
+Name | Subscriptions
+---------|----------
+Icon | :o_icon_o_icon_notification:
+Available since | Release 7.1 or earlier
+Functional group | User tools
+Purpose | Follow changes in subscribed courses, groups, projects and binders
+Specialty / Note | Also available to invited external persons
 
 :octicons-device-camera-video-24: **Video introduction (German)**: [Subscriptions](<https://www.youtube.com/embed/h9gOqt7TR7Q>){:target="_blank"}
 

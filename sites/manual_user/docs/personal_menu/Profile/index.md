@@ -1,6 +1,16 @@
-# :o_icon_o_icon_user: Personal Configuration: Profile {: #personal_configuration_profile}
+# Personal Configuration: Profile {: #personal_configuration_profile}
 
 ![Entry Profile in the section Configuration of the personal menu, above the entries System settings and Password](../assets/pers_menu_profile_v1_de.png){ class="aside-right lightbox"}
+
+## Profile
+
+Name | Profile
+---------|----------
+Icon | :o_icon_o_icon_user:
+Available since | Release 7.1 or earlier
+Functional group | Configuration
+Purpose | Keep your personal data up to date and set your visiting card
+Specialty / Note | Your organisation determines which fields you change yourself
 
 In the profile you keep your personal data up to date and determine what others see on your visiting card. You open it in the personal menu in the section "Configuration" with "Profile".
 

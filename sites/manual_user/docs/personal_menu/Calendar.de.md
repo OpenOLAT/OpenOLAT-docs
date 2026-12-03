@@ -2,7 +2,15 @@
 
 ![Einstieg in den persönlichen Kalender: Der Eintrag Kalender steht an erster Stelle der Liste Persönliche Werkzeuge, vor Abonnements, File Hub, Notizen und Leistungsnachweisen](assets/pers_menu_calendar_v3_de.png){ class="aside-right lightbox" }
 
-:o_icon_o_icon_calendar:
+## Steckbrief
+
+Name | Kalender
+---------|----------
+Icon | :o_icon_o_icon_calendar:
+Verfügbar seit | Release 7.1 oder früher
+Funktionsgruppe | Persönliche Werkzeuge
+Verwendungszweck | Termine aus Kursen, Gruppen und dem eigenen Kalender an einem Ort
+Spezialität / Hinweis | Erscheint nur, wenn die Administration das Kalendermodul und den persönlichen Kalender einschaltet
 
 Die Kalenderfunktion steht Ihnen an verschiedenen Orten zur Verfügung:
 

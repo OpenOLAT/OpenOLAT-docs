@@ -2,7 +2,15 @@
 
 ![User tools menu with the entry Other users, which searches for other users by their account details](assets/pers_menu_other_users_v3_de.png){ class="aside-right lightbox"}
 
-![Other users icon](assets/icon_other_users.png)
+## Profile
+
+Name | Other users
+---------|----------
+Icon | :o_icon_o_icon_search:
+Available since | Release 7.1 or earlier
+Functional group | User tools
+Purpose | Search for other persons in OpenOlat
+Specialty / Note | Which search fields appear depends on your role
 
 In contrast to the general full-text search, which you open via the magnifying glass symbol in the main navigation, the search function in the personal menu is a **search for other users**. The search form contains the fields with which you narrow down the search.
 

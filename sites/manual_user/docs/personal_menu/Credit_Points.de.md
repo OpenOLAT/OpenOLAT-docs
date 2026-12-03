@@ -2,7 +2,15 @@
 
 ![Menügruppe Erfolge/Leistungen mit den Einträgen Leistungsnachweise, Zertifikate, Badges und Kreditpunkte, der Eintrag Kreditpunkte ist ausgewählt, im persönlichen Menü](assets/pers_menu_credit_points_v2_de.png){ class="aside-right lightbox"}
 
-![Symbol Kreditpunkte](assets/icon_credit_points.png)
+## Steckbrief
+
+Name | Kreditpunkte
+---------|----------
+Icon | :o_icon_o_icon_coins:
+Verfügbar seit | Release 20.1.1 (OO-8558)
+Funktionsgruppe | Erfolge/Leistungen
+Verwendungszweck | Ihre gutgeschriebenen Kreditpunkte je Kreditpunktesystem einsehen
+Spezialität / Hinweis | Erscheint nur, wenn die Administration das Modul "Kreditpunkte" einschaltet
 
 
 

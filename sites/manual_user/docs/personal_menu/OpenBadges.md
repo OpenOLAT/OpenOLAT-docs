@@ -2,7 +2,15 @@
 
 ![Menu group Achievements/Successes with the entries Evidence of achievement, Certificates, Badges and Credit points, the entry Badges is selected, in the personal menu](assets/pers_menu_badges_v4_de.png){ class="aside-right lightbox"}
 
-![Icon Badges](assets/icon_badges.png)
+## Profile
+
+Name | Badges
+---------|----------
+Icon | :o_icon_o_icon_badge:
+Available since | Release 18.0 (OO-7004)
+Functional group | Achievements/Successes
+Purpose | Store, download and share your badges
+Specialty / Note | Appears only if the administration enables the module "OpenBadges"
 
 "Badges" in your personal menu is the place where you store and view all the badges you have earned, regardless of how and where they were awarded in OpenOlat.
 

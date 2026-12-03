@@ -2,7 +2,15 @@
 
 ![Eintrag Portfolio 2.0 im Menü Persönliche Werkzeuge: Zugang zu den eigenen Mappen, Einträgen, Freigaben und Portfolioaufgaben](../assets/pers_menu_portfolio_v3_de.png){ class="aside-right lightbox"}
 
-![Symbol Portfolio](../assets/icon_portfolio.png)
+## Steckbrief
+
+Name | Portfolio 2.0
+---------|----------
+Icon | :o_icon_o_ep_icon:
+Verfügbar seit | Release 11.0 (OO-2057)
+Funktionsgruppe | Persönliche Werkzeuge
+Verwendungszweck | Mappen und Einträge sammeln, freigeben und Portfolioaufgaben bearbeiten
+Spezialität / Hinweis | Erscheint nur, wenn die Administration Portfolio 2.0 einschaltet
 
 
 Ein Portfolio dient der Sammlung und Dokumentation von (Lern-)Artefakten,
@@ -21,12 +29,6 @@ Jede OpenOlat-Benutzer:in kann selbst eine Portfoliomappe erstellen, sofern die 
 
 ---
 
-
-## Steckbrief
-
-Name | Portfolio 2.0
----------|----------
-Verfügbar seit | Release 11.0 (OO-2057)
 
 ## Bewertungsportfolio {: #assessment_portfolio}
 

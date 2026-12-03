@@ -2,7 +2,15 @@
 
 ![Menü Persönliche Werkzeuge mit dem Eintrag Personensuche, über den andere Benutzer:innen anhand ihrer Kontoangaben gesucht werden](assets/pers_menu_other_users_v3_de.png){ class="aside-right lightbox"}
 
-![Symbol Personensuche](assets/icon_other_users.png)
+## Steckbrief
+
+Name | Personensuche
+---------|----------
+Icon | :o_icon_o_icon_search:
+Verfügbar seit | Release 7.1 oder früher
+Funktionsgruppe | Persönliche Werkzeuge
+Verwendungszweck | Andere Personen in OpenOlat suchen
+Spezialität / Hinweis | Welche Suchfelder erscheinen, hängt von Ihrer Rolle ab
 
 Im Unterschied zur allgemeinen Volltextsuche, die Sie über das Lupensymbol in der Hauptnavigation aufrufen, ist die Suchfunktion im persönlichen Menü eine **Personensuche**. Das Suchformular enthält die Felder, mit denen Sie die Suche eingrenzen.
 

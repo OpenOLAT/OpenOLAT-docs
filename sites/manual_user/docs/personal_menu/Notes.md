@@ -2,7 +2,15 @@
 
 ![User tools menu with the entry Notes, the collection point for all personal course notes](assets/pers_menu_notes_v3_de.png){ class="aside-right lightbox"}
 
-![Notes icon](assets/icon_notes.png)
+## Profile
+
+Name | Notes
+---------|----------
+Icon | :o_icon_o_icon_notes:
+Available since | Release 7.1 or earlier
+Functional group | User tools
+Purpose | View and edit your notes from all courses in one place
+Specialty / Note | Appears only if the administration makes the tool available
 
 
 
@@ -25,11 +33,11 @@ In the user tools you will find all the notes you have made **on your courses**.
 
 You can create notes on a course by opening the **"My course"** drop-down menu in the top right-hand corner of a course and then selecting the "Notes" option. Here you can enter course-specific notes that only you can read.
 
-![Opened drop-down menu My course in the course toolbar with the highlighted entry Notes, below it the entry Bookmark](assets/pers_menu_notes_open_v1_de.png){ class="shadow lightbox"}
+![Opened drop-down menu My course in the course toolbar with the highlighted entry Notes, below it the entry Bookmark](assets/pers_menu_notes_open_v1_de.png){ class="shadow lightbox" title="Menu My course in the course toolbar" }
 
 An editor opens in which one note sheet is available per course.
 
-![Note editor in a separate window with the title Notes and the course name, formatting toolbar and print icon in the header](assets/pers_menu_notes_editor_v1_de.png){ class="shadow lightbox"}
+![Note editor in a separate window with the title Notes and the course name, formatting toolbar and print icon in the header](assets/pers_menu_notes_editor_v1_de.png){ class="shadow lightbox" title="Note editor in the course" }
 
 !!! tip "Tip"
 
@@ -46,7 +54,7 @@ An editor opens in which one note sheet is available per course.
 
 You can view, edit, print and delete the note sheets from the various courses **collected in the user tools**. To edit a note, click on the name of the course.
 
-![List My notes with two courses and the columns Title, Learning resource and Delete; the course title is the link to the note sheet](assets/pers_menu_notes_list_v1_de.png){ class="shadow lightbox"}
+![List My notes with two courses and the columns Title, Learning resource and Delete; the course title is the link to the note sheet](assets/pers_menu_notes_list_v1_de.png){ class="shadow lightbox" title="Notes in the user tools" }
 
 [To the top of the page ^](#notes)
 

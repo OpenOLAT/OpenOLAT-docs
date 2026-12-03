@@ -2,7 +2,15 @@
 
 ![Menügruppe Erfolge/Leistungen im persönlichen Menü, der Eintrag Kompetenzen ist markiert: Hier finden Sie die Übersicht Ihrer Kompetenzen](assets/pers_menu_competences_v4_de.png){ width="244" class="aside-right lightbox" }
 
-![Symbol Kompetenzen](assets/icon_competences.png)
+## Steckbrief
+
+Name | Kompetenzen
+---------|----------
+Icon | :o_icon_o_icon_competences:
+Verfügbar seit | Release 15.5 (OO-5354)
+Funktionsgruppe | Erfolge/Leistungen
+Verwendungszweck | Die Ihnen zugeordneten Kompetenzen einsehen
+Spezialität / Hinweis | Erscheint nur, wenn die Administration das Werkzeug freigibt
 
 
 Welche Kompetenzen Ihnen in OpenOlat zugeordnet sind, sehen Sie im [persönlichen Menü](index.de.md) im Abschnitt "Erfolge/Leistungen" unter "Kompetenzen". [:octicons-tag-16:{ title="ab Release 15.5 (OO-5354)" }](https://track.frentix.com/issue/OO-5354)

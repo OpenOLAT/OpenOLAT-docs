@@ -1,6 +1,16 @@
-# :o_icon_o_icon_settings: Personal Configuration: Settings {: #personal_configuration_settings}
+# Personal Configuration: Settings {: #personal_configuration_settings}
 
 ![Entry Settings in the section Configuration of the personal menu, between the entries Profile and Password](assets/pers_menu_settings_v1_en.png){ class="aside-right lightbox"}
+
+## Profile
+
+Name | Settings
+---------|----------
+Icon | :o_icon_o_icon_settings:
+Available since | Release 7.1 or earlier
+Functional group | Configuration
+Purpose | Adapt OpenOlat to your needs
+Specialty / Note | Appears only if the administration makes the tool available
 
 :octicons-device-camera-video-24: **Video Introduction (German)**: [User settings](<https://www.youtube.com/embed/7osBJ99FIN8>){:target="_blank"}
 

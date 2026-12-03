@@ -1,6 +1,16 @@
-# :o_icon_o_icon_settings: Persönliche Konfiguration: Einstellungen {: #personal_configuration_settings}
+# Persönliche Konfiguration: Einstellungen {: #personal_configuration_settings}
 
 ![Eintrag Einstellungen im Abschnitt Konfiguration des persönlichen Menüs, zwischen den Einträgen Profil und Passwort](assets/pers_menu_settings_v1_de.png){ class="aside-right lightbox"}
+
+## Steckbrief
+
+Name | Einstellungen
+---------|----------
+Icon | :o_icon_o_icon_settings:
+Verfügbar seit | Release 7.1 oder früher
+Funktionsgruppe | Konfiguration
+Verwendungszweck | OpenOlat an Ihre Bedürfnisse anpassen
+Spezialität / Hinweis | Erscheint nur, wenn die Administration das Werkzeug freigibt
 
 :octicons-device-camera-video-24: **Video-Einführung**: [Benutzereinstellungen](<https://www.youtube.com/embed/7osBJ99FIN8>){:target="_blank"}
 

@@ -2,7 +2,15 @@
 
 ![Eintrag Abonnements, mit Rahmen markiert, an erster Stelle im Abschnitt Persönliche Werkzeuge des persönlichen Menüs: Einstieg zur Übersicht der Änderungen in allen abonnierten Elementen](assets/pers_menu_subscriptions_v4_de.png){ class="aside-right lightbox" }
 
-![Symbol Abonnements](assets/icon_subscriptions.png)
+## Steckbrief
+
+Name | Abonnements
+---------|----------
+Icon | :o_icon_o_icon_notification:
+Verfügbar seit | Release 7.1 oder früher
+Funktionsgruppe | Persönliche Werkzeuge
+Verwendungszweck | Änderungen in abonnierten Kursen, Gruppen, Projekten und Mappen verfolgen
+Spezialität / Hinweis | Steht auch eingeladenen externen Personen zur Verfügung
 
 :octicons-device-camera-video-24: **Video-Einführung**: [Abonnements](<https://www.youtube.com/embed/h9gOqt7TR7Q>){:target="_blank"}
 

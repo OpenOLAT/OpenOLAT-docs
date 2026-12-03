@@ -2,7 +2,15 @@
 
 ![Entry Password in the section Configuration of the personal menu, below the entries Profile and System settings](assets/pers_menu_password_v1_de.png){ class="aside-right lightbox"}
 
-![Icon Password](assets/icon_password.png)
+## Profile
+
+Name | Password
+---------|----------
+Icon | :o_icon_o_icon_password:
+Available since | Release 7.1 or earlier
+Functional group | Configuration
+Purpose | Change your OpenOlat password
+Specialty / Note | Only for accounts without an external user management system; also available to invited external persons
 
 If your account is not controlled by an external user management system (see [Login Concept](../login_registration/Login_Concept.md)), you can change your password in the personal menu, section "Configuration". Enter your old OpenOlat password and then the new password twice. OpenOlat displays the criteria the new password must meet above the input fields.
 

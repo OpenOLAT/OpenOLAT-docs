@@ -2,7 +2,15 @@
 
 ![Menü Persönliche Werkzeuge mit dem Eintrag Absenzen, der die eigenen Termine, Absenzen, Abmeldungen, Dispense und Rekurse aller Kurse mit Absenzenmanagement zeigt](assets/pers_menu_absences_v3_de.png){ class="aside-right lightbox"}
 
-![Symbol Absenzen](assets/icon_absences.png)
+## Steckbrief
+
+Name | Absenzen
+---------|----------
+Icon | :o_icon_o_icon_lecture:
+Verfügbar seit | Release 12.0 (OO-2636)
+Funktionsgruppe | Persönliche Werkzeuge
+Verwendungszweck | Ihre Termine und Absenzen aus Kursen mit Absenzenmanagement einsehen
+Spezialität / Hinweis | Erscheint nur, wenn die Administration das Modul "Termine / Absenzen" einschaltet
 
 Ist das Modul Termine und Absenzen eingeschaltet, sehen Sie im persönlichen Menü unter "Absenzen" die Kurse, in denen das Absenzenmanagement verwendet wird. Alle Benutzer:innen können dort ihre eigenen Absenzen ansehen und, soweit erlaubt, bearbeiten.
 

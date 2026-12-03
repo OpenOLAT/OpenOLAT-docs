@@ -2,7 +2,15 @@
 
 ![Eintrag Media Center im Menü Persönliche Werkzeuge: Zugang zu den eigenen Medien und zu den Medien, die andere für Sie freigegeben haben](assets/pers_menu_mediacenter_v3_de.png){ class="aside-right lightbox"}
 
-![Symbol Media Center](assets/icon_media_center.png)
+## Steckbrief
+
+Name | Media Center
+---------|----------
+Icon | :o_icon_o_icon_media:
+Verfügbar seit | Release 18.0 (2023)
+Funktionsgruppe | Persönliche Werkzeuge
+Verwendungszweck | Medien erstellen, hochladen, verwalten und freigeben
+Spezialität / Hinweis | Zeigt auch Medien, die andere für Sie freigegeben haben
 
 Alle OpenOlat-Benutzer:innen finden bei den „Persönlichen Werkzeugen“ ihr persönliches „Media Center“. Hier können Benutzer:innen Medien erstellen, hochladen und verwalten. Ausserdem werden hier Medien angezeigt, die andere Benutzer:innen für Sie freigegeben haben. 
 

@@ -2,7 +2,15 @@
 
 ![Eintrag Passwort im Abschnitt Konfiguration des persönlichen Menüs, unter den Einträgen Profil und Einstellungen](assets/pers_menu_password_v1_de.png){ class="aside-right lightbox"}
 
-![Symbol Passwort](assets/icon_password.png)
+## Steckbrief
+
+Name | Passwort
+---------|----------
+Icon | :o_icon_o_icon_password:
+Verfügbar seit | Release 7.1 oder früher
+Funktionsgruppe | Konfiguration
+Verwendungszweck | Ihr OpenOlat-Passwort ändern
+Spezialität / Hinweis | Nur für Konten ohne externes Benutzerverwaltungssystem; steht auch eingeladenen externen Personen zur Verfügung
 
 Sofern Ihr Konto nicht von einem externen Benutzerverwaltungssystem gesteuert wird (siehe [Login-Konzept](../login_registration/Login_Concept.de.md)), können Sie im persönlichen Menü im Abschnitt "Konfiguration" Ihr Passwort ändern. Geben Sie dazu Ihr bisheriges OpenOlat-Passwort ein und danach zweimal das neue Passwort. Die Kriterien, die das neue Passwort erfüllen muss, zeigt OpenOlat über den Eingabefeldern an.
 

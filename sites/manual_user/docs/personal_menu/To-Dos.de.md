@@ -1,6 +1,16 @@
-# ![Symbol To-dos](assets/icon_todo.png) Persönliche Werkzeuge: To-dos {: #to_dos}
+# Persönliche Werkzeuge: To-dos {: #to_dos}
 
 ![Eintrag To-dos, mit Rahmen markiert, in der Gruppe Persönliche Werkzeuge: Einstieg zu den persönlichen To-dos und zu allen To-dos, bei denen Sie zugewiesen oder delegiert sind](assets/pers_menu_todos_v4_de.png){ class="aside-right lightbox" }
+
+## Steckbrief
+
+Name | To-dos
+---------|----------
+Icon | :o_icon_o_icon_todo_task:
+Verfügbar seit | Release 18.1 (OO-7038)
+Funktionsgruppe | Persönliche Werkzeuge
+Verwendungszweck | Alle To-dos, bei denen Sie zugewiesen oder delegiert sind, und Ihre persönlichen To-dos an einem Ort
+Spezialität / Hinweis | Erscheint nur, wenn die Administration das Werkzeug unter `Administration > Module > To-do` freigibt; Gäste sehen es nicht
 
 Im persönlichen Werkzeug «To-dos» sehen Sie alle To-dos, bei denen Sie zugewiesen oder delegiert sind, gleich aus welchem Modul sie stammen: aus Kursen und aus dem Kursbaustein «Aufgabe», aus Projekten, aus dem Qualitätsmanagement und aus dem Course Planner. [:octicons-tag-16:{ title="ab Release 21.0 (OO-9417)" }](https://track.frentix.com/issue/OO-9417){:target="_blank"} Dazu kommen Ihre persönlichen To-dos, die Sie hier selbst erstellen. Das Werkzeug steht allen Benutzer:innen zur Verfügung, Gäste ausgenommen. Was für alle To-dos gilt, steht unter [To-dos: Grundlagen](../basic_concepts/To_Dos_Basics.de.md).
 

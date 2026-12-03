@@ -2,7 +2,15 @@
 
 ![Menü der persönlichen Werkzeuge mit dem Eintrag File Hub, dem Einstieg zum globalen Dateibrowser für alle zugänglichen Ordner in OpenOlat](assets/pers_menu_file_hub_v3_de.png){ class="aside-right lightbox"}
 
-![Symbol File Hub](assets/icon_file_hub.png)
+## Steckbrief
+
+Name | File Hub
+---------|----------
+Icon | :o_icon_o_bc_icon:
+Verfügbar seit | Release 19.0 (OO-7700)
+Funktionsgruppe | Persönliche Werkzeuge
+Verwendungszweck | Alle Ordner, auf die Sie Zugriff haben, an einem Ort durchsuchen und verwalten
+Spezialität / Hinweis | Erscheint nur, wenn die Administration das Werkzeug freigibt
 
 
 

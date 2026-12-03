@@ -1,6 +1,16 @@
-# ![To-dos icon](assets/icon_todo.png) User tools: To-dos {: #to_dos}
+# User tools: To-dos {: #to_dos}
 
 ![Entry To-dos, marked with a frame, in the User tools group: entry point to your personal to-dos and to all to-dos for which you are assigned or delegated](assets/pers_menu_todos_v4_en.png){ class="aside-right lightbox" }
+
+## Profile
+
+Name | To-dos
+---------|----------
+Icon | :o_icon_o_icon_todo_task:
+Available since | Release 18.1 (OO-7038)
+Functional group | User tools
+Purpose | All to-dos for which you are assigned or delegated, and your personal to-dos, in one place
+Specialty / Note | Appears only if the administration makes the tool available under `Administration > Modules > To-do`; guests do not see it
 
 Under "To-dos" in the User tools you see all to-dos for which you are assigned or delegated, regardless of the module they come from: from courses and from the course element "Task", from projects, from quality management and from the Course Planner. [:octicons-tag-16:{ title="from Release 21.0 (OO-9417)" }](https://track.frentix.com/issue/OO-9417){:target="_blank"} In addition, there are your personal to-dos, which you create here yourself. The tool is available to all users except guests. What applies to all to-dos is described under [To-dos: basics](../basic_concepts/To_Dos_Basics.md).
 
