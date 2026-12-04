@@ -10,7 +10,7 @@ In the "Drag and drop" tab, first enter the title under "Title" and the question
 
 Under "Shuffle answers" you define whether items and categories appear in random order.
 
-Under "Type" you choose single choice or multiple choice. With single choice, the participants assign each item to at most one category. With multiple choice, they can also assign an item to several categories, to each category at most once. The item stays in the list.
+Under "Type" you choose "Single choice" or "Multiple choice". With "Single choice", the participants assign each item to at most one category. With "Multiple choice", they can also assign an item to several categories, to each category at most once. The item stays in the list. In both cases, a category accepts any number of items. A limit of one item per category cannot be set.
 
 Under "Alignment of answers" you define where the items to be assigned are placed in relation to the categories: left, top, right or bottom.
 

@@ -10,7 +10,7 @@ Geben Sie im Tab "Drag and drop" zuerst unter "Titel" den Titel und unter "Frage
 
 Unter "Zufällige Reihenfolge" legen Sie fest, ob Begriffe und Kategorien in zufälliger Reihenfolge erscheinen.
 
-Unter "Typ" wählen Sie Single Choice oder Multiple Choice. Bei Single Choice ordnen die Teilnehmenden jeden Begriff höchstens einer Kategorie zu. Bei Multiple Choice ordnen sie einen Begriff auch mehreren Kategorien zu, jeder Kategorie höchstens einmal. Der Begriff bleibt dabei in der Liste stehen.
+Unter "Typ" wählen Sie "Single choice" oder "Multiple choice". Bei "Single choice" ordnen die Teilnehmenden jeden Begriff höchstens einer Kategorie zu. Bei "Multiple choice" ordnen sie einen Begriff auch mehreren Kategorien zu, jeder Kategorie höchstens einmal. Der Begriff bleibt dabei in der Liste stehen. Eine Kategorie nimmt in beiden Fällen beliebig viele Begriffe auf. Eine Grenze von einem Begriff pro Kategorie lässt sich nicht einstellen.
 
 Unter "Ausrichtung der Antworten" legen Sie fest, wo die zuzuordnenden Begriffe im Verhältnis zu den Kategorien stehen: links, oben, rechts oder unten.
 
