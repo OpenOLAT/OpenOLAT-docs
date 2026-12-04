@@ -1,15 +1,28 @@
 # Module Role user to user {: #role_user_to_user}
 
-If you want to link two persons in a fixed relationship, for example line manager and employee, you define the roles for it here. You find the settings in the system administration under:<br>
+If you want to link two persons in a fixed relationship, for example line manager and employee, you define the roles for it here. As a system administrator, you find the settings in the system administration under:<br>
 `Administration > Modules > Role user to user`
 
-After activating "Person to person", you define your own roles and contra-roles that link two people, for example line manager and employee or teacher and student.
+If the checkbox "Role user to user" is selected, you create your own roles with "Add new role", each with a contra-role, for example line manager and employee or teacher and student. With "Rights" you define what the person in this role may see and do for the linked person. If you then link two accounts in the user management in the tab "Relations" with one of these roles, the one person receives these rights for the other, for example in coaching. If the checkbox is not selected, the user management shows neither the tab "Relations" nor the menu [User roles](../usermanagement/Search_Users.md#user_roles).
+
+## Profile
+
+Name | Role user to user
+---------|----------
+Available since | Release 13.2 (OO-3305)
+Default setting | enabled
+Controls | Roles that link two people: [Self-defined roles and relations](../../manual_user/basic_concepts/Roles/index.md#relations)
+Specialty / Note | On instances operated by frentix, the default setting may differ.
 
 ## Further information {: #further_information}
 
+**Mentioned on this page**<br>
+[Roles and Rights: Which roles are available? >](../../manual_user/basic_concepts/Roles/index.md)<br>
+[Account search >](../usermanagement/Search_Users.md)
+
 **Further reading**<br>
+[Roles and Rights: Assign roles >](../../manual_user/basic_concepts/Assign_Roles.md)<br>
 [Manage user settings >](../usermanagement/Configure_User.md)<br>
-[Account search >](../usermanagement/Search_Users.md)<br>
 [Modules: Overview >](Modules/index.md)
 
 [To the top of the page ^](#role_user_to_user)

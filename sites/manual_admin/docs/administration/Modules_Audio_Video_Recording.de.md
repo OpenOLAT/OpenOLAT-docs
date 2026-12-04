@@ -3,46 +3,52 @@
 Hier schalten Systemadministrator:innen die Audio- und Videoaufnahmen ein oder aus, die an verschiedenen Stellen in OpenOlat möglich sind. Sie finden die Einstellungen in der System-Administration unter:<br>
 `Administration > Module > Audio/Video-Aufnahme`
 
-Ist für die Konvertierung ein externer Dienst eingerichtet, konvertiert er die aufgezeichneten Audio- und Videodaten automatisch im Hintergrund in ein Format, das mit den meisten Browsern kompatibel ist. Die Seite zeigt dann diesen Hinweis, und "Video-Konvertierungs-Modus" und "Audio-Konvertierungs-Modus" lassen sich nicht ändern. Sonst lässt sich die Konvertierung lokal auf dem Server einschalten, wie unten beschrieben.
+## Steckbrief
 
-## Aufnahmekonfigurationen {: #recording_config}
+Name | Audio/Video-Aufnahme
+---------|----------
+Verfügbar seit | Release 17.1.2 (OO-6540)
+Voreinstellung | Video-Aufnahme eingeschaltet, Audio-Aufnahme ausgeschaltet
+Steuert | Das Aufnehmen von Video und Audio direkt im Browser, siehe [Video aufnehmen](../../manual_user/basic_concepts/Video_Recording.de.md)
+Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
-### Videoaufzeichnung aktivieren
+## Tab Aufnahme-Konfiguration {: #recording_config}
 
-Wenn Sie die Videoaufzeichnung aktivieren, können Benutzer:innen an vielen Stellen, an denen Videos verwendet werden, wie z. B. in Aufgaben oder Gruppenaufgaben, ihre eigenen Videos aufzeichnen.
+Ist für die Konvertierung ein externer Dienst eingerichtet, konvertiert er die aufgenommenen Audio- und Videodaten automatisch im Hintergrund in ein Format, das mit den meisten Browsern kompatibel ist. Die Seite zeigt dann den Hinweis "Die aufgezeichneten Audio- und Videodaten werden automatisch im Hintergrund von einem externen Dienst in ein Format konvertiert, das mit den meisten Browsern kompatibel ist.", und "Video-Konvertierungs-Modus" und "Audio-Konvertierungs-Modus" lassen sich nicht ändern. Sonst wählen Sie den Modus selbst, wie unten beschrieben.
 
-### Audioaufzeichnung aktivieren
+### Video-Aufnahme einschalten {: #enable_video}
 
-Wenn Sie die Audioaufzeichnung aktivieren, können Benutzer:innen an vielen Stellen, an denen Audio verwendet wird, wie z. B. in Aufgaben oder Gruppenaufgaben, ihr eigenes Audio aufzeichnen.
+Ist "Video-Aufnahme einschalten" eingeschaltet, können Benutzer:innen an vielen Stellen, an denen Videos verwendet werden, ihre eigenen Videos aufnehmen, zum Beispiel in Aufgaben oder Gruppenaufgaben.
 
-### Lokale Videokonvertierung aktivieren
+### Audio-Aufnahme einschalten {: #enable_audio}
 
-In Webbrowsern aufgezeichnete Videodateien liegen oft nicht in einem Format vor, das in anderen Browsern verwendet werden kann. Dies erfordert die Konvertierung von Videos aus dem Originalformat in ein Format, das in allen Browsern funktioniert. MP4 mit dem Codec H.264 für Video und dem Codec AAC für Audio ist ein Format, das diese Anforderung erfüllt.
+Ist "Audio-Aufnahme einschalten" eingeschaltet, können Benutzer:innen an vielen Stellen, an denen Audio verwendet wird, ihr eigenes Audio aufnehmen, zum Beispiel in Aufgaben oder Gruppenaufgaben.
 
-Es ist möglich, diese Konvertierung mit dem Tool **HandBrakeCLI** direkt auf dem Server durchzuführen, auf dem OpenOlat läuft. Sie können diese Option nur aktivieren, wenn HandBrakeCLI auf dem Server installiert und über den Standardpfad verfügbar ist.
+### Video-Konvertierungs-Modus [:octicons-tag-16:{ title="ab Release 20.2.2 (OO-9141)" }](https://track.frentix.com/issue/OO-9141){:target="_blank"} {: #video_conversion_mode}
 
-Wie Sie HandBrakeCLI lokal installieren, erfahren Sie im Kapitel [HandBrakeCLI](../installation/handBrakeCli.md).
+In Webbrowsern aufgenommene Videodateien liegen oft nicht in einem Format vor, das andere Browser abspielen. OpenOlat konvertiert sie deshalb in ein Format, das in allen Browsern funktioniert: MP4 mit dem Codec H.264 für Video und dem Codec AAC für Audio. Im Feld "Video-Konvertierungs-Modus" wählen Sie, wie das geschieht:
 
-### Lokale Audiokonvertierung aktivieren
+- "Abgeschaltet": OpenOlat konvertiert die Videoaufnahmen nicht.
+- "Lokal": OpenOlat konvertiert mit dem Tool HandBrakeCLI direkt auf dem Server, auf dem OpenOlat läuft. Das Feld "HandBrakeCLI" zeigt den Pfad zum Tool. Lässt sich HandBrakeCLI nicht aufrufen, meldet OpenOlat "Die lokale Video-Konvertierung ist nicht möglich." Wie Sie HandBrakeCLI installieren, beschreibt die Seite [HandBrakeCLI](../installation/handBrakeCli.md).
+- "Service": Ein Konvertierungsdienst übernimmt die Konvertierung. Seine Adresse tragen Sie im Pflichtfeld "Video Conversion Service URL" ein.
 
-In Webbrowsern aufgezeichnete Audiodateien liegen oft nicht in einem Format vor, das in anderen Browsern verwendet werden kann. Dies erfordert die Konvertierung von Audiodateien aus dem Originalformat in ein Format, das in allen Browsern funktioniert. **m4a** mit dem Codec **aac** ist ein Format, das diese Anforderung erfüllt.
+### Audio-Konvertierungs-Modus [:octicons-tag-16:{ title="ab Release 20.2.2 (OO-9141)" }](https://track.frentix.com/issue/OO-9141){:target="_blank"} {: #audio_conversion_mode}
 
-Es ist möglich, diese Konvertierung direkt auf dem Server, auf dem OpenOlat läuft, mit dem Tool **ffmpeg** durchzuführen. Sie können diese Option nur aktivieren, wenn ffmpeg auf dem Server installiert und über den Standardpfad verfügbar ist.
+In Webbrowsern aufgenommene Audiodateien liegen oft nicht in einem Format vor, das andere Browser abspielen. OpenOlat konvertiert sie deshalb in das Format m4a mit dem Codec AAC, das in allen Browsern funktioniert. Im Feld "Audio-Konvertierungs-Modus" wählen Sie, wie das geschieht:
 
-Wie Sie ffmpeg lokal installieren, erfahren Sie im Kapitel [ffmpeg](../installation/ffmpeg.md).
+- "Abgeschaltet": OpenOlat konvertiert die Audioaufnahmen nicht.
+- "Lokal": OpenOlat konvertiert mit dem Tool ffmpeg direkt auf dem Server, auf dem OpenOlat läuft. Das Feld "ffmpeg" zeigt den Pfad zum Tool. Lässt sich ffmpeg nicht aufrufen, meldet OpenOlat "Die lokale Audio-Konvertierung ist nicht möglich." Wie Sie ffmpeg installieren, beschreibt die Seite [ffmpeg](../installation/ffmpeg.md).
+- "Service": Ein Konvertierungsdienst übernimmt die Konvertierung. Seine Adresse tragen Sie im Pflichtfeld "Audio Conversion Service URL" ein.
 
-## Konvertierungs-Aufträge {: #conversion_jobs}
+## Tab Konvertierungs-Aufträge {: #conversion_jobs}
 
-Dieser Bereich enthält Audio- und Videodateien, die auf eine Konvertierung warten oder die nicht erfolgreich konvertiert werden konnten.
+Dieser Tab enthält Audio- und Videodateien, die auf eine Konvertierung warten oder deren Konvertierung fehlgeschlagen ist.
 
 ## Weiterführende Informationen {: #further_information}
 
-**Auf dieser Seite erwähnt**<br>
+[Video aufnehmen >](../../manual_user/basic_concepts/Video_Recording.de.md)<br>
 [HandBrakeCLI >](../installation/handBrakeCli.md)<br>
-[ffmpeg >](../installation/ffmpeg.md)
-
-**Weiterführend**<br>
-[Modul Video >](Modules_Video.de.md)<br>
-[Video aufnehmen >](../../manual_user/basic_concepts/Video_Recording.de.md)
+[ffmpeg >](../installation/ffmpeg.md)<br>
+[Modul Video >](Modules_Video.de.md)
 
 [Zum Seitenanfang ^](#module_audio_video_recording)

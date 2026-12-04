@@ -4,6 +4,17 @@ Mit diesem Modul finden Interessierte Ihre veröffentlichten Lernressourcen auch
 
 ![Alle Einstellungen des Moduls auf einer Seite: OAI-PMH Schnittstelle mit API Endpunkt, Identifier Format und Set Typen, Lizenz als Einschränkung, Suchmaschinenoptimierung mit Name der Organisation](assets/modules_oai_v2_de.png){ class="shadow lightbox" title="Seite SEO / OAI-PMH Metadaten in der System-Administration · 2026.11.25" }
 
+Sie finden das Modul in der System-Administration unter:<br>
+`Administration > Module > SEO / OAI-PMH Metadaten`
+
+## Steckbrief
+
+Name | SEO / OAI-PMH Metadaten
+---------|----------
+Verfügbar seit | Release 17.2 (OO-6579)
+Voreinstellung | ausgeschaltet
+Steuert | Die Weitergabe der Metadaten veröffentlichter Lernressourcen an Portale, Kataloge und Suchmaschinen: [Wie kann ich meine Kurse durch Suchmaschinen finden lassen?](../../manual_how-to/oai_pmh/oai_pmh.de.md)
+Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
 ## Metadataprefix [:octicons-tag-16:{ title="ab Release 17.2 (OO-6582)" }](https://track.frentix.com/issue/OO-6582) {: #metadataprefix}
 
@@ -55,12 +66,9 @@ Metadaten | OAI OpenOlat | OAI Dublin Core
 ---
 
 
-## Administration [:octicons-tag-16:{ title="ab Release 17.2 (OO-6579)" }](https://track.frentix.com/issue/OO-6579) {: #administration}
+## Administration {: #administration}
 
-Sie schalten das Modul in der System-Administration mit dem Schalter "OAI-PMH Schnittstelle" ein, unter:<br>
-`Administration > Module > SEO / OAI-PMH Metadaten`
-
-Auf einer neuen Instanz ist der Schalter ausgeschaltet. Erst bei eingeschalteter Schnittstelle zeigt die Seite den API Endpunkt und die Abschnitte "API Konfiguration", "Einschränkungen" und "Suchmaschinenoptimierung".
+Sie schalten das Modul mit dem Schalter "OAI-PMH Schnittstelle" ein, der zuoberst auf der Seite des Moduls steht. Auf einer neuen Instanz ist der Schalter ausgeschaltet. Erst bei eingeschalteter Schnittstelle zeigt die Seite den API Endpunkt und die Abschnitte "API Konfiguration", "Einschränkungen" und "Suchmaschinenoptimierung".
 
 ### API Endpunkt [:octicons-tag-16:{ title="ab Release 17.2 (OO-6580)" }](https://track.frentix.com/issue/OO-6580) {: #endpoint}
 
@@ -122,8 +130,7 @@ Suchmaschinen stützen sich auf Seitentitel und Beschreibung einer Seite. Ein Fe
 
 #### Name der Organisation {: #organisation_name }
 
-Mit diesem Namen stellt sich Ihre Organisation im [Web-Katalog](Modules_Catalog_2.0.de.md#config_web-catalog) vor, dem Katalog für Besucher:innen ohne Anmeldung. Er steht am Ende jedes Seitentitels, etwa "Katalog | Ihre Organisation", und in den Beschreibungen der Startseite, der Suche und der Angebote ohne eigenen Text. Teilt jemand einen Link zum Web-Katalog, erscheint er in der Vorschau als Name der Website.
-
+Mit diesem Namen stellt sich Ihre Organisation im [Web-Katalog](Modules_Catalog_2.0.de.md#config_web-catalog) vor, dem Katalog für Besucher:innen ohne Anmeldung. Er steht am Ende jedes Seitentitels, etwa "Katalog | Ihre Organisation", und in den Beschreibungen der Startseite, der Suche und der Angebote ohne eigenen Text. Teilt jemand einen Link zum Web-Katalog, erscheint er in der Vorschau als Name der Website.<br>
 Bleibt das Feld leer, tragen Seitentitel und Beschreibungen keinen Organisationsnamen, und als Name der Website steht "OpenOlat". Der graue Text im leeren Feld zeigt den Namen der [Standardorganisation](Modules_Organisations.de.md#edit_metadata), also der Organisation, deren Feld "Bezeichnung" den Wert "default-org" trägt. Er dient nur als Vorschlag und wird nicht gespeichert. Einzig als Anbieter in den [strukturierten Daten eines Angebots](#web_catalog_course_code) setzt OpenOlat dann den Namen der Standardorganisation ein.
 
 ### Seitentitel und Link-Vorschau im Web-Katalog [:octicons-tag-16:{ title="ab Release 21.1.3 (OO-10078)" }](https://track.frentix.com/issue/OO-10078){:target="_blank"} {: #web_catalog_preview}
@@ -161,18 +168,18 @@ Das Kennzeichen einer [Durchführung](../../manual_user/area_modules/Course_Plan
 
 **Auf dieser Seite erwähnt**<br>
 [Open Archives Webseite >](https://www.openarchives.org)<br>
-[Lizenzen >](Licenses.de.md)<br>
+[Wie kann ich meine Kurse durch Suchmaschinen finden lassen? >](../../manual_how-to/oai_pmh/oai_pmh.de.md)<br>
 [Kurseinstellungen - Tab Freigabe >](../../manual_user/learningresources/Course_Settings_Share/index.de.md)<br>
+[Lizenzen >](Licenses.de.md)<br>
 [indexNow >](https://www.indexnow.org/index)<br>
-[Modul Organisationen >](Modules_Organisations.de.md)<br>
 [Modul Katalog >](Modules_Catalog_2.0.de.md)<br>
+[Modul Organisationen >](Modules_Organisations.de.md)<br>
 [Modul Taxonomie >](Modules_Taxonomy.de.md)<br>
 [Customizing: Sprachanpassungswerkzeug >](Customizing_Language_Adaption_Tool.de.md)<br>
 [Customizing: Darstellung >](Customizing_Layout.de.md)<br>
 [Course Planner: Durchführungen >](../../manual_user/area_modules/Course_Planner_Implementations.de.md)
 
 **Weiterführend**<br>
-[Wie kann ich meine Kurse durch Suchmaschinen finden lassen? >](../../manual_how-to/oai_pmh/oai_pmh.de.md)<br>
 [Extern verfügbarer Katalog >](../../manual_user/area_modules/catalog2.0_web.de.md)
 
 [Zum Seitenanfang ^](#oai_pmh)

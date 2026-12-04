@@ -32,7 +32,16 @@ Der Dokumentenpool erscheint als eigener [Bereich](../../manual_user/area_module
 
 ![Bereich Dokumentenpool in der Hauptnavigation mit der Taxonomie links und den Dokumenten der ausgewählten Ebene rechts, hier die Ordner Grammatik und Texte](assets/Dokumentenpool_beispiel_DE.png){ class="shadow lightbox" title="Bereich Dokumentenpool in der Hauptnavigation" }
 
-## Tab Dokumentenpool [:octicons-tag-16:{ title="ab Release 12.2 (OO-3055)" }](https://track.frentix.com/issue/OO-3055) {: #tab_document_pool}
+## Steckbrief
+
+Name | Dokumentenpool
+---------|----------
+Verfügbar seit | Release 12.2 (OO-3055)
+Voreinstellung | eingeschaltet
+Steuert | Den [Bereich](../../manual_user/area_modules/index.de.md) "Dokumentenpool" in der Hauptnavigation, mit seinen Ordnern aus einer Taxonomie
+Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen. Der Bereich "Dokumentenpool" unter `Administration > Customizing > Bereiche` ist in der Voreinstellung ausgeschaltet, und das Pflichtfeld "Taxonomie" ist leer.
+
+## Tab Dokumentenpool {: #tab_document_pool}
 
 Im Tab "Dokumentenpool" schalten Sie den Dokumentenpool mit der Checkbox "Dokumentenpool einschalten" ein. Danach erscheinen die übrigen Felder des Tabs sowie die Tabs "Zugangsberechtigungen" und "Infoseite". In der Hauptnavigation wird der Dokumentenpool erst sichtbar, wenn zusätzlich der Bereich "Dokumentenpool" aktiviert ist. Das geschieht in der System-Administration unter:<br>
 `Administration > Customizing > Bereiche`

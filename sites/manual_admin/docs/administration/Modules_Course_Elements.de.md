@@ -1,8 +1,15 @@
-# Modul Kursbausteine [:octicons-tag-16:{ title="ab Release 18.2 (OO-7031)" }](https://track.frentix.com/issue/OO-7031){:target="_blank"} {: #course_elements}
+# Modul Kursbausteine {: #course_elements}
 
 Für die Kursbausteine "Aufgabe", "Gruppenaufgabe", "Teilnehmer:innen Ordner", "Test" und "Umfrage" legen Sie hier fest, mit welchen Werten sie starten, wenn Autor:innen sie neu in einen Kurs einfügen. So müssen Autor:innen die Einstellungen, die in Ihrer Organisation üblich sind, nicht in jedem Kursbaustein selbst setzen. Bestehende Kursbausteine behalten ihre Werte.
 
 Die Liste in der System-Administration unter `Administration > Module > Kursbausteine` zeigt die Kursbausteine mit ihrer Funktionsgruppe. Die Spalte "Aktiviert" zeigt nur an, ob ein Kursbaustein eingeschaltet ist. Hat ein Kursbaustein einstellbare Vorgaben, öffnet die Spalte "Info" seine Handbuchseite, und in der Spalte "Einstellungen" steht der Link "Bearbeiten". In jeder Vorgabe stellt "Alle Werte auf Default zurücksetzen" die Werte ab Werk wieder her.
+
+## Steckbrief
+
+Name | Kursbausteine
+---------|----------
+Verfügbar seit | Release 18.2 (OO-7031)
+Steuert | Startwerte neuer Kursbausteine "Aufgabe", "Gruppenaufgabe", "Teilnehmer:innen Ordner", "Test" und "Umfrage", etwa im Tab "Workflow" beim [Einrichten einer Aufgabe](../../manual_user/learningresources/Course_Element_Task/Task_Setup.de.md#workflow)
 
 ## Kursbausteine "Aufgabe" und "Gruppenaufgabe" {: #course_element_task}
 

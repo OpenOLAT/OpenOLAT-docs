@@ -3,10 +3,18 @@
 !!! info "frentix-Kund:innen"
     Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Aktivierung.
 
-Das Modul "Organisationen" ist optional in OpenOlat verfügbar. Sie aktivieren es in der System-Administration unter `Administration > Module > Organisationen` mit dem Schalter "Organisationen einschalten". Die System-Administration und damit alle Tabs auf dieser Seite öffnen Systemadministrator:innen.
+Das Modul "Organisationen" ist nach einer Neuinstallation eingeschaltet. Systemadministrator:innen finden es mit allen Tabs dieser Seite in der System-Administration unter `Administration > Module > Organisationen`. Läuft Ihr OpenOlat nicht bei frentix, schalten sie es dort mit dem Schalter "Organisationen einschalten" selbst ein oder aus.
 
-Nach der Aktivierung stehen zusätzliche Einstellungen für die systemweite Konfiguration zur Verfügung. Läuft Ihr OpenOlat nicht bei frentix, wenden Sie sich für die Aktivierung an die Stelle, die Ihr System betreibt.
+Ist das Modul eingeschaltet, stehen zusätzliche Einstellungen für die systemweite Konfiguration zur Verfügung.
 
+## Steckbrief
+
+Name | Organisationen
+---------|----------
+Verfügbar seit | Release 13.0 (OO-3297)
+Voreinstellung | eingeschaltet
+Steuert | Organisationen und die Rollen, die auf eine Organisation begrenzt sind: [Organisationsrollen](../../manual_user/basic_concepts/Roles/index.de.md#org)
+Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
 ## Tab Konfiguration {: #tab_configuration}
 
@@ -84,6 +92,7 @@ Ist der Ordner unter `Administration > Module > Organisationen > Tab "Konfigurat
 
 Sie finden den Tab in der System-Administration unter:<br>
 `Administration > Module > Organisationen > Tab "Organisationsstruktur" > "Name der Organisation" > Tab "Metadaten"`
+
 ![Markiertes Feld Bezeichnung mit dem ausgegrauten Wert default-org, darunter das Feld Name mit dem Wert OpenOlat](assets/organisations_edit_tab_metadata_v2_de.png){ class="shadow lightbox" title="Tab Metadaten der Standardorganisation · 2026.10.02" }
 
 Im Tab "Metadaten" pflegen Sie die Angaben, an denen eine Organisation in OpenOlat erkannt wird. Neben der Bezeichnung und dem Namen tragen Sie einen Standort und eine Beschreibung ein. Ist die [Debitorennummer](#customer_number) eingeschaltet, steht zwischen Standort und Beschreibung zusätzlich das Feld "Debitorennummer". Die ID, eine Nummer, die OpenOlat selbst vergibt, und die Externe ID zeigt OpenOlat nur an, sie lassen sich hier nicht ändern. Ausserdem ordnen Sie hier den Organisationstyp zu, wie er im Tab [Organisationstypen](#tab_types) definiert ist. Welche Typen zur Wahl stehen, hängt vom Typ der übergeordneten Organisation ab. Eine Organisation, die gleichzeitig mehreren übergeordneten Organisationen angehört, lässt sich nicht abbilden.
@@ -106,6 +115,7 @@ Anders bei der Standardorganisation, die das Bild zeigt: Ihre Bezeichnung ist im
 
 Sie finden den Tab in der System-Administration unter:<br>
 `Administration > Module > Organisationen > Tab "Organisationsstruktur" > "Name der Organisation" > Tab "Kontenverwaltung"`
+
 ![Geöffnetes Menü Konto hinzufügen mit den Rollen von Systemadministrator:in bis Benutzer:in, daneben die Konten der Organisation mit ihrer Rolle](assets/organisations_edit_tab_account_management_v2_de.png){ class="shadow lightbox" title="Tab Kontenverwaltung einer Organisation · 2026.11.18" }
 
 Im Tab "Kontenverwaltung" legen Sie fest, wer in dieser Organisation welche Rolle hat. Die Liste zeigt die Konten der Organisation mit ihrer Rolle. Hat eine Person mehrere Rollen, steht sie je Rolle in einer eigenen Zeile. Die Rollen eines einzelnen Kontos vergeben Sie auch in der Benutzerverwaltung, siehe [Rollen zuweisen](../usermanagement/Assign_roles.de.md).
@@ -120,6 +130,7 @@ Das Symbol in der Spalte "Vererbung" nennt als Tooltip, wo eine Rolle gilt: "Rol
 
 Sie finden den Tab in der System-Administration unter:<br>
 `Administration > Module > Organisationen > Tab "Organisationsstruktur" > "Name der Organisation" > Tab "Lernressourcen"`
+
 ![Liste der Kurse, die der Organisation direkt zugeordnet sind, darüber der Button "Kurse hinzufügen"](assets/organisations_edit_tab_learning_resources_v2_de.png){ class="shadow lightbox" title="Tab Lernressourcen einer Organisation · 2026.11.18" }
 
 Im Tab "Lernressourcen" sehen Sie, welche Lernressourcen der Organisation direkt zugeordnet sind, und passen diese Zuordnung an. Direkt zugeordnet heisst: genau dieser Organisation; was einer Unterorganisation zugeordnet ist, steht nur in deren Tab "Lernressourcen". Mit "Kurse hinzufügen" öffnen Sie einen Dialog, der mit dem Tab "Meine Einträge" beginnt, den Kursen, deren Besitzer:in Sie sind; "Alle Einträge" listet zusätzlich die Kurse der Organisationen, in denen Sie Administrator:in sind, "Suchen" und "Admin. Suchen" öffnen ein Suchformular für weitere Kurse. Markieren Sie die Kurse und ordnen Sie sie mit "Kurse hinzufügen" der Organisation zu. Um Lernressourcen wieder zu entfernen, markieren Sie die Zeilen in der Liste und klicken auf "Entfernen". OpenOlat fragt im Dialog "Lernressourcen entfernen" nach, bevor es die Zuordnung aufhebt.
@@ -137,11 +148,12 @@ Bildungsprodukte ordnen Sie einer Organisation im Course Planner in der jeweilig
 
 Sie finden den Tab in der System-Administration unter:<br>
 `Administration > Module > Organisationen > Tab "Organisationsstruktur" > "Name der Organisation" > Tab "Linienvorgesetzte:r"`
+
 ![Liste der Rechte für Linienvorgesetzte von Kurse und CPL-Produkte anzeigen bis "Passwort zurücksetzen" Aktion anzeigen, alle noch aus, eingerückte Rechte gesperrt](assets/organisations_edit_tab_line_management_v2_de.png){ class="shadow lightbox" title="Tab Linienvorgesetzte:r einer Organisation · 2026.10.26" }
 
 Linienvorgesetzte sehen im Coaching den Lernfortschritt ihrer Mitarbeitenden. Welche Angaben und Aktionen ihnen dabei offenstehen, legen Sie in diesem Tab mit den Rechten fest. Die Rechte gelten für eine Organisation auf oberster Ebene der Baumstruktur und für alle ihre Unterorganisationen. Den Tab zeigt OpenOlat deshalb nur bei Organisationen auf oberster Ebene.
 
-#### Die Rechte im Einzelnen [:octicons-tag-16:{ title="ab Release 21.1 (OO-9490)" }](https://track.frentix.com/issue/OO-9490){:target="_blank"} {: #rights_linemanager}
+### Die Rechte im Einzelnen [:octicons-tag-16:{ title="ab Release 21.1 (OO-9490)" }](https://track.frentix.com/issue/OO-9490){:target="_blank"} {: #rights_linemanager}
 
 Ab Werk ist kein Recht gesetzt. Ein eingerücktes Recht setzen Sie erst, wenn das Recht darüber gesetzt ist; nehmen Sie das obere Recht weg, entfernt OpenOlat auch die eingerückten. Ist ein Recht nicht gesetzt, fehlt der zugehörige Tab oder Button im Coaching ganz. Wie die Tabs für Linienvorgesetzte aussehen, zeigt [Coaching - Personen](../../manual_user/area_modules/Coaching_People.de.md#person_detail_view_tabs).
 
@@ -175,6 +187,7 @@ Personen mit einer [eigenen Rolle](../../manual_user/basic_concepts/Assign_Roles
 
 Sie finden den Tab in der System-Administration unter:<br>
 `Administration > Module > Organisationen > Tab "Organisationsstruktur" > "Name der Organisation" > Tab "Ausbildungsverantwortliche"`
+
 ![Dieselbe Liste der Rechte für Ausbildungsverantwortliche, hier alle ausser Absenzen-Report und Kreditpunkte anzeigen gesetzt](assets/organisations_edit_tab_education_manager_v2_de.png){ class="shadow lightbox" title="Tab Ausbildungsverantwortliche einer Organisation · 2026.10.26" }
 
 Ausbildungsverantwortliche sehen im Coaching dieselbe Übersicht wie Linienvorgesetzte und übernehmen zusätzlich administrative Aufgaben. Welche Angaben und Aktionen ihnen offenstehen, legen Sie in diesem Tab mit den Rechten fest. Wie bei den Linienvorgesetzten gelten die Rechte für eine Organisation auf oberster Ebene und für alle ihre Unterorganisationen, und OpenOlat zeigt den Tab nur bei Organisationen auf oberster Ebene. Der Tab bietet dieselben Rechte mit derselben Wirkung wie der Tab "Linienvorgesetzte:r", beschrieben unter [Die Rechte im Einzelnen](#rights_linemanager). Sie setzen sie für Ausbildungsverantwortliche getrennt.
@@ -201,6 +214,7 @@ Ist die [Debitorennummer](#customer_number) eingeschaltet, hat eine Rechnungsadr
 
 Sie finden den Tab in der System-Administration unter:<br>
 `Administration > Module > Organisationen > Tab "Organisationsstruktur" > "Name der Organisation" > Tab "E-Mail-Domänen-Zuordnungen"`
+
 ![Zwei E-Mail-Domänen-Zuordnungen einer Organisation mit den Spalten Aktiv, Unter-Domänen erlaubt und Konten mit Domäne, darüber der Button E-Mail-Domänen-Zuordnung erstellen](assets/organisations_edit_tab_email_domain_v2_de.png){ class="shadow lightbox" title="Tab E-Mail-Domänen-Zuordnungen einer Organisation · 2026.11.18" }
 
 Legen Personen ihr Konto per Selbstregistrierung selbst an, entscheidet die E-Mail-Domäne, ob die Registrierung möglich ist und zu welcher Organisation das neue Konto gehört. Hier hinterlegen Sie die E-Mail-Domänen dieser Organisation. Ist die [E-Mail-Domänen-Zuordnung](#tab_configuration) eingeschaltet, nimmt die Selbstregistrierung nur E-Mail-Adressen an, deren Domäne als aktive Zuordnung hinterlegt ist, und OpenOlat ordnet das neue Konto dieser Organisation zu. Wo die Zuordnungen ausserdem wirken, steht unter [Wo die Zuordnung wirkt](#mail_domain_effect).
@@ -265,6 +279,7 @@ Anders als bei der Selbstregistrierung schränkt eine Organisation ohne aktive Z
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Rollen und Rechte: Welche Rollen gibt es? >](../../manual_user/basic_concepts/Roles/index.de.md)<br>
 [Kontoeinstellungen verwalten >](../usermanagement/Configure_User.de.md)<br>
 [Course Planner: Durchführungen >](../../manual_user/area_modules/Course_Planner_Implementations.de.md)<br>
 [Reports: Buchungsaufträge >](../../manual_user/area_modules/Reports_BookingOrders.de.md)<br>
@@ -280,10 +295,12 @@ Anders als bei der Selbstregistrierung schränkt eine Organisation ohne aktive Z
 [Rollen und Rechte: Rollen zuweisen >](../../manual_user/basic_concepts/Assign_Roles.de.md)<br>
 [Core-Konfiguration: Übersicht >](Core_functions/index.de.md)<br>
 [Persönliche Werkzeuge: Buchungsaufträge >](../../manual_user/personal_menu/Bookings.de.md)<br>
-[Selbstregistration >](Login_Self-Registration.de.md)
+[Selbstregistration >](Login_Self-Registration.de.md)<br>
+[Cloud-Login >](Login_Cloud_Login.de.md)<br>
+[Konto erstellen >](../usermanagement/Create_User.de.md)
 
 **Weiterführend**<br>
-[Rollen und Rechte: Welche Rollen gibt es? >](../../manual_user/basic_concepts/Roles/index.de.md)<br>
-[Konto erstellen >](../usermanagement/Create_User.de.md)
+[Benutzerverwaltung >](../usermanagement/index.de.md)<br>
+[Modul Course Planner >](Modules_Course_Planner.de.md)
 
 [Zum Seitenanfang ^](#organisations)

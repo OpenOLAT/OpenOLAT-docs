@@ -5,6 +5,13 @@
 Im Menü Module der System-Administration schalten Systemadministrator:innen die Module von OpenOlat für die ganze Instanz ein und legen ihre Einstellungen fest. Sie finden das Menü in der System-Administration unter:<br>
 `Administration > Module`
 
+## Steckbrief
+
+Name | Module
+---------|----------
+Verfügbar seit | Release 8.3 (2012)
+
+---
 
 ## Menüpunkte {: #menu_items}
 

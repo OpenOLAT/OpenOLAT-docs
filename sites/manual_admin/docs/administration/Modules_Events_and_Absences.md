@@ -3,17 +3,26 @@
 !!! info "frentix customers"
     For frentix customers, their customer advisor at frentix takes care of the activation.
 
-The module "Events / Absences" can be used as soon as it is activated in the system administration. System administrators find the configuration under:<br>
+With the module "Events / Absences", courses record their events as well as the attendance and the absences of the participants. After a new installation, the module is switched off; it can be used as soon as it is activated in the system administration. System administrators find the configuration under:<br>
 `Administration > Modules > Events / Absences`
 
-After activation, additional settings for the system-wide configuration are available. If your OpenOlat is not operated by frentix, contact the party that operates your system for the activation.
+After activation, additional settings for the system-wide configuration are available. If your OpenOlat is not operated by frentix, system administrators switch the module on there themselves.
+
+## Profile
+
+Name | Events / Absences
+---------|----------
+Available since | Release 12.0 (OO-2636)
+Default setting | disabled
+Controls | Events and absences in courses ([Events and absences](../../manual_user/learningresources/Events_and_absences.md)), the cross-course [absence management](../../manual_user/area_modules/Absence_Management.md) and, for participants, the user tool [Absences](../../manual_user/personal_menu/Absences.md)
+Specialty / Note | On instances operated by frentix, the default setting may differ.
 
 
 [To the top of the page ^](#module_events_and_absences)
 
 ---
 
-## Tab Configuration [:octicons-tag-16:{ title="from Release 12.0 (OO-2636)" }](https://track.frentix.com/issue/OO-2636)
+## Tab Configuration
 
 ![Switch for the module and absence option at the top level, below it the course-level configuration with the options Read-only and Overridable.](assets/modules_events_and_absences_config_course_level_v3_en.png){ class="shadow lightbox" title="Tab Configuration on the page Events / Absences" }
 
@@ -29,49 +38,45 @@ This section sets the default values for all courses. The option "Default config
 
 #### Default configuration {: #default_configuration }
 
-The selection is made with two options:
-
-- **Read-only**: "The configuration is read-only and cannot be changed." Courses take over the default values set here and cannot change them.
-- **Overridable**: "The configuration can be overridden in the course settings." Course owners may adapt the default values per course under `Course > Administration > Settings > Execution`.
-
+Two options are available.<br>
+**Read-only**: "The configuration is read-only and cannot be changed." Courses take over the default values set here and cannot change them.<br>
+**Overridable**: "The configuration can be overridden in the course settings." Course owners may adapt the default values per course under `Course > Administration > Settings > Execution`.<br>
 The selection only applies to the following options of this section. "Safe Exam Browser - Type of use" and "Downloadable configuration file" are excepted: these two settings apply to all courses, also with "Overridable". The values of the "Global configuration" are not affected and always apply system-wide.
 
-#### Roll call enabled (default) {: #roll_call_enabled }
+#### Roll call enabled {: #roll_call_enabled }
 
 Attendance can only be checked with this option. Teachers then see the participants and the checkboxes.
 
-#### Calculate attendance rate (default) {: #attendance_rate_calculation }
+#### Calculate attendance rate {: #attendance_rate_calculation }
 
 If this option is activated, the attendance rate is calculated in percent.
 
 #### Attendance quota global in % {: #global_absence_rate }
 
-This quota indicates the percentage of attendance required to fulfill the conditions of a course.
+You enter the required attendance here, not the permitted absence: the value indicates the minimum percentage of attendance a person needs to fulfill the conditions of a course. The preset is 80 percent.
 
 #### Synchronize teachers calendars {: #teacher_calendar_sync }
 
-Teachers (course coaches) receive entries in their personal calendar (not in the course calendar) for those events for which they are assigned as teachers (this function must be switched off for Px customers).
+Teachers are coaches of the course whom course owners assign to an event ([Manage teachers](../../manual_user/learningresources/Events_and_absences.md#manage_teachers)). With this option, they receive entries in their personal calendar (not in the course calendar) for those events for which they are assigned as teachers.
 
 #### Synchronize courses calendars {: #course_calendar_sync }
 
-This option allows the events entered to be displayed directly in the course calendar for all participants, teachers and course owners.
+With this option, the course calendar displays the entered events directly, for all participants, teachers and course owners.
 
 #### Event can be marked as an exam {: #event_as_exam }
 
-The help icon next to the option shows the text "If this option is enabled, the event can be marked as an 'Exam'. A marked event is executed in assessment mode, optionally with SEB."
-
-The option is the default value for all courses. It applies in every course that does not override the default configuration under `Course > Administration > Settings > Execution`. If it is switched off, the entry "Mark as exam" in the 3-dot menu of the events is missing in these courses: for course owners in the course administration and for coaches in the course toolbar. No note on the cause appears in the course. The user manual describes further reasons for a missing entry: [If "Mark as exam" is missing](../../manual_user/learningresources/Toolbar_Events.md#mark_as_exam_missing)
-
+The help icon next to the option shows the text "If this option is enabled, the event can be marked as an 'Exam'. A marked event is executed in assessment mode, optionally with SEB."<br>
+The option is the default value for all courses. It applies in every course that does not override the default configuration under `Course > Administration > Settings > Execution`. If it is switched off, the entry "Mark as exam" in the 3-dot menu of the events is missing in these courses: for course owners in the course administration and for coaches in the course toolbar. No note on the cause appears in the course. The user manual describes further reasons for a missing entry: [If "Mark as exam" is missing](../../manual_user/learningresources/Toolbar_Events.md#mark_as_exam_missing)<br>
 The option itself only appears if the assessment mode is enabled system-wide. You find the switch "Enable assessment mode" in the system administration under:<br>
-`Administration > e-Assessment > Assessment management`
-
-The following fields "Prep time", "Follow-up", "Admissible IP addresses", "Safe Exam Browser - Type of use" and "Downloadable configuration file" appear if "Default configuration" is set to "Overridable" or if "Event can be marked as an exam" is enabled. They are all hidden only if "Default configuration" is set to "Read-only" and the option is switched off.
+`Administration > e-Assessment > Assessment management`<br>
+The following fields "Prep time", "Follow-up", "Admissible IP addresses", "Safe Exam Browser - Type of use" and "Downloadable configuration file" appear if "Default configuration" is set to "Overridable" or if "Event can be marked as an exam" is enabled. They are all hidden only if "Default configuration" is set to "Read-only" and the option is switched off.<br>
+The fields set the default values for the assessment mode that is created when an event is marked as an exam. "Prep time" and "Follow-up" are the minutes during which OpenOlat is locked for the participants before the start and after the end of the exam. "Admissible IP addresses" restricts access to the exam to the addresses entered. The user manual describes the fields in the assessment mode: [Assessment mode from an event](../../manual_user/learningresources/Assessment_mode.md#exam_from_event)
 
 #### Safe Exam Browser - Type of use {: #seb_type_of_use }
 
-Defines where assessment modes from events take the settings of the Safe Exam Browser from: from manually entered keys ("With manual keys") or from a configuration template ("From template (recommended)"). The selected type applies to all courses. Courses cannot override it, not even with "Overridable".
-
-The type takes effect in the dialog that appears when an event is marked as an exam: with "From template (recommended)", the field "Configuration" with the active templates appears there after switching on "Use Safe Exam Browser", with "With manual keys" the read-only field "Safe Exam Browser Keys".
+Defines where assessment modes from events take the settings of the Safe Exam Browser from: from a configuration template or from manually entered keys. The selected type applies to all courses. Courses cannot override it, not even with "Overridable". The type takes effect in the dialog that appears when an event is marked as an exam.<br>
+**From template (recommended)**: After switching on "Use Safe Exam Browser", the dialog shows the field "Configuration" with the active templates. System administrators maintain the [configuration templates](e-Assessment_AssessmentMgmt.md#tab_seb) in the system administration under `Administration > e-Assessment > Assessment management`, tab "Safe Exam Browser configuration".<br>
+**With manual keys**: The dialog shows the read-only field "Safe Exam Browser Keys". You enter the system-wide default value directly below this setting in the field "Safe Exam Browser Keys". It can be overridden per course in the field ["Safe Exam Browser Keys"](../../manual_user/learningresources/Course_Settings_Execution.md#seb_key) under `Course > Administration > Settings > Execution`.
 
 !!! note "Note: effect in the course"
 
@@ -81,26 +86,6 @@ The type takes effect in the dialog that appears when an event is marked as an e
     `Course > Administration > Assessment management`
 
     Course owners enable the event and absence management in the course: [Configuring event and absence management in the course](../../manual_user/learningresources/Course_Settings_Execution.md#config_event_and_absence_management). The user manual describes where the entry "Mark as exam" is located, who can use it and why it can be missing: [Toolbar: Events, Mark an event as an exam](../../manual_user/learningresources/Toolbar_Events.md#mark_event_as_exam)
-
-??? info "What coaches are allowed to do"
-
-    Coaches find no entry in the course administration, but the "Events" tool in the course toolbar. There they record attendance and absences and can mark their events as an exam as well. This view is described in the user manual: [Toolbar: Events, Call as coach](../../manual_user/learningresources/Toolbar_Events.md#call_as_coach)
-
-    Their rights are granted system-wide, not per course: the tab "Permissions" on this page defines whether teachers may authorize absences, record notices or view and approve appeals. There is no course-specific right for events and absences.
-
-    In the course, owners control who is assigned to an event as a teacher: [Manage teachers](../../manual_user/learningresources/Events_and_absences.md#manage_teachers). Coaches see their own events; the setting "Default display in course" in the global configuration defines whether the events of the other teachers can be displayed in addition.
-
-??? info "From template (recommended): templates from the system administration"
-
-    The [configuration templates](e-Assessment_AssessmentMgmt.md#tab_seb) are maintained in the system administration under:<br>
-    `Administration > e-Assessment > Assessment management`, tab "Safe Exam Browser configuration"
-
-??? info "With manual keys: default values from system and course administration"
-
-    The system-wide default value is entered directly below this setting in the field "Safe Exam Browser Keys".
-
-    It can be overridden per course under:<br>
-    `Course > Administration > Settings > Execution`, field ["Safe Exam Browser Keys"](../../manual_user/learningresources/Course_Settings_Execution.md#seb_key)
 
 #### Downloadable configuration file {: #seb_downloadable_config }
 
@@ -115,7 +100,7 @@ These values apply to all courses. Courses cannot override them.
 
 #### Daily recording of absences {: #daily_absence_recording }
 
-Defines from when teachers may record absences. "No, only from the start time of the event" releases the event only at its start time. "Yes, allow absence recording for all events of the current day" releases all events of the current day.
+Defines from when teachers may record absences. "No, only from the start time of the event" releases the event only at its start time. "Yes, allow recording of absences for all events of the current day" releases all events of the current day.
 
 #### Allow holding partial events {: #partially_done }
 
@@ -123,7 +108,7 @@ When completing an event, the number of units that have actually been completed 
 
 #### Event status {: #event_status }
 
-If this option is selected, whole events can be cancelled. Such an event does not count for the attendance quota.
+If this option is selected, whole events can be cancelled. A cancelled event does not count for the attendance quota.
 
 #### Default number of planned units {: #default_planned_lectures }
 
@@ -155,11 +140,11 @@ In principle, registered absences are considered unauthorized. This option autom
 
 #### Course owner can see all courses in elements {: #owner_view_all_courses }
 
-Affects the event list of an element in the Course Planner. If the option is switched off, editors only see the courses they are involved in. If it is switched on, they see all courses of the element with events.
+Affects the event list of an element in the Course Planner. An element is a building block in the structure of a product, for example a semester, a module or an implementation; the courses are attached to the elements. The option affects element owners, even though the label names course owners. If it is switched off, element owners only see the courses they are involved in there. If it is switched on, they see all courses of the element with events. Course planners, administrators, principals and product owners always see all courses.
 
 #### Appeal absence enabled {: #appeal_enabled }
 
-If the appeal period is activated, participants are given the opportunity to submit an appeal for a registered absence. This may be necessary, for example, if an absence is subsequently recognized as authorized or if the teacher has entered an absence incorrectly.
+If this option is switched on, participants are given the opportunity to submit an appeal for a registered absence. This may be necessary, for example, if an absence is subsequently recognized as authorized or if the teacher has entered an absence incorrectly.
 
 #### Appeal absence period in days {: #appeal_period }
 
@@ -167,7 +152,7 @@ The appeal period begins as soon as the event is completed. Either the teacher h
 
 #### Default display in course {: #display_in_courses }
 
-Events of all teachers or only your own.
+Defines which events teachers see in the course: "Events of all teachers" or "Only my events".
 
 
 [To the top of the page ^](#module_events_and_absences)
@@ -177,11 +162,23 @@ Events of all teachers or only your own.
 
 ## Tab Permissions
 
-In this tab, the permissions for teachers / class teachers are defined with regard to events and absences. These rights are granted system-wide. There is no course-specific right for events and absences.
+In this tab, you define what teachers, master coaches and participants may do with events and absences. These rights are granted system-wide. There is no course-specific right for events and absences.
+
+Master coaches have the role master coach in the Course Planner. They look after the participants of an implementation across all courses of the implementation, even where they are not entered as coaches in the single courses. These participants are the "people they supervise" in the rights below. The role is assigned at the element in the Course Planner: [Roles and rights in the Course Planner](../../manual_user/area_modules/Course_Planner/index.md#roles_rights).
+
+??? info "What coaches are allowed to do"
+
+    Coaches find no entry in the course administration, but the "Events" tool in the course toolbar. There they record attendance and absences and can mark their events as an exam as well. This view is described in the user manual: [Toolbar: Events, Call as coach](../../manual_user/learningresources/Toolbar_Events.md#call_as_coach)
+
+    This tab defines whether teachers may authorize absences, record notices or view and approve appeals.
+
+    In the course, owners control who is assigned to an event as a teacher: [Manage teachers](../../manual_user/learningresources/Events_and_absences.md#manage_teachers). Coaches see their own events; the setting "Default display in course" in the global configuration defines whether the events of the other teachers can be displayed in addition.
 
 ![Three permission blocks for teachers, master coaches and participants, all granted system-wide.](assets/modules_events_and_absences_tab_permissions_v1_en.png){ class="shadow lightbox" title="Tab Permissions on the page Events / Absences" }
 
 ### Teachers / master coaches permissions
+
+All three permission blocks are listed under this title, including the right of the participants at the bottom. Some rights only appear when the related option of the global configuration is switched on: the rights to authorize with ["Authorized absences"](#authorized_absences), the rights on appeals and "Participants are allowed to notify an absence" with ["Appeal absence enabled"](#appeal_enabled).
 
 #### Teachers can authorize absences {: #teacher_authorize_absence }
 
@@ -235,7 +232,7 @@ Participants can notify an absence for an event themselves.
 
 ## Tab Reasons events
 
-Events can be ended automatically or manually. If an event is ended earlier, for example, a reason should be given. The **reason for ending an event differently** can be selected from a list.
+Events can be ended automatically or manually. If an event is ended earlier, for example, a reason should be given. When an event is closed or cancelled, the reason is selected from a list in the field "Reason".
 
 The available terms and descriptions for these reasons can be defined here by system administrators.
 
@@ -249,8 +246,7 @@ If no reasons are entered here, the reason selection does not appear when the ev
 
 ## Tab Reasons absences [:octicons-tag-16:{ title="from Release 14.1 (OO-4155)" }](https://track.frentix.com/issue/OO-4155)
 
-Owners/coaches can enter absences in the course administration.
-Various terms can be selected for the reason for the absences, such as "illness", "accident", "teacher ill", etc.
+In the course, owners and coaches record absences. Various terms can be selected for the reason for the absences, such as "illness", "accident", "teacher ill", etc.
 
 The selection of terms and descriptions offered there can be defined here.
 
@@ -261,12 +257,12 @@ The selection of terms and descriptions offered there can be defined here.
 
 ## Tab Report
 
-Reports for specific time periods can be displayed here. You can preselect according to the status of the events/absences:
+Reports for specific time periods can be displayed here. You can preselect according to the status of the events:
 
 - Open
-- Finished
-- Auto finished
-- Reopened
+- Closed
+- Auto-closed
+- Reopen
 
 All reports can also be downloaded as Excel files.
 
@@ -277,15 +273,16 @@ All reports can also be downloaded as Excel files.
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Course Settings - Tab Execution >](../../manual_user/learningresources/Course_Settings_Execution.md)<br>
-[Toolbar: Events >](../../manual_user/learningresources/Toolbar_Events.md)<br>
 [Events and absences >](../../manual_user/learningresources/Events_and_absences.md)<br>
-[Assessment management >](e-Assessment_AssessmentMgmt.md)
+[Absence management >](../../manual_user/area_modules/Absence_Management.md)<br>
+[User tools: Absences >](../../manual_user/personal_menu/Absences.md)<br>
+[Toolbar: Events >](../../manual_user/learningresources/Toolbar_Events.md)<br>
+[e-Assessment Administration: Assessment management >](e-Assessment_AssessmentMgmt.md)<br>
+[Course Settings - Tab Execution >](../../manual_user/learningresources/Course_Settings_Execution.md)
 
 **Further reading**<br>
-[Setting up the Safe Exam Browser >](../../manual_how-to/SEB_Admin/SEB_Admin.md)<br>
+[As a system administrator, how do I set up the Safe Exam Browser (SEB) system-wide? >](../../manual_how-to/SEB_Admin/SEB_Admin.md)<br>
 [Module Rooms >](Modules_Rooms.md)<br>
-[User tools: Absences >](../../manual_user/personal_menu/Absences.md)<br>
-[Absence management >](../../manual_user/area_modules/Absence_Management.md)
+[Module Course Planner >](Modules_Course_Planner.md)
 
 [To the top of the page ^](#module_events_and_absences)

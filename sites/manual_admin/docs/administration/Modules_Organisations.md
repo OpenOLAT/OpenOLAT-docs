@@ -3,9 +3,18 @@
 !!! info "frentix customers"
     For frentix customers, their customer advisor at frentix takes care of the activation.
 
-The "Organisations" module is optionally available in OpenOlat. You activate it in the system administration under `Administration > Modules > Organisations` with the switch "Enable organisations". The system administration, and with it all tabs on this page, is opened by system administrators.
+The "Organisations" module is switched on after a new installation. System administrators find it with all tabs of this page in the system administration under `Administration > Modules > Organisations`. If your OpenOlat is not operated by frentix, they switch it on or off there themselves with the switch "Enable organisations".
 
-After activation, additional settings for the system-wide configuration are available. If your OpenOlat is not operated by frentix, contact the party that operates your system for the activation.
+When the module is switched on, additional settings for the system-wide configuration are available.
+
+## Profile
+
+Name | Organisations
+---------|----------
+Available since | Release 13.0 (OO-3297)
+Default setting | enabled
+Controls | Organisations and the roles that are limited to one organisation: [Organisation roles](../../manual_user/basic_concepts/Roles/index.md#org)
+Specialty / Note | On instances operated by frentix, the default setting may differ.
 
 ## Tab Configuration {: #tab_configuration}
 
@@ -80,6 +89,7 @@ If the folder is activated under `Administration > Modules > Organisations > Tab
 
 You find the tab in the system administration under:<br>
 `Administration > Modules > Organisations > Tab "Organisations structures" > "Organisation name" > Tab "Metadata"`
+
 ![Marked field Identifier with the greyed-out value default-org, below it the field Name with the value OpenOlat](assets/organisations_edit_tab_metadata_v1_en.png){ class="shadow lightbox" title="Metadata tab of the default organisation · 2026.10.02" }
 
 In the "Metadata" tab, you maintain the details by which an organisation is recognized in OpenOlat. In addition to the identifier and the name, you enter a location and a description. If the [customer number](#customer_number) is switched on, the additional field "Customer number" appears between location and description. OpenOlat only displays the ID, a number that OpenOlat assigns itself, and the External ID; they cannot be changed here. In addition, you assign the organisation type here, as defined in the [Organisations types](#tab_types) tab. Which types are available depends on the type of the parent organisation. An organisation that belongs to several higher-level organisations at the same time cannot be represented.
@@ -100,6 +110,7 @@ The default organisation, shown in the image, is different: its identifier is al
 
 You find the tab in the system administration under:<br>
 `Administration > Modules > Organisations > Tab "Organisations structures" > "Organisation name" > Tab "User management"`
+
 ![Open Add user menu with the roles from System administrator to User, next to it the users of the organisation with their role](assets/organisations_edit_tab_account_management_v2_en.png){ class="shadow lightbox" title="User management tab of an organisation · 2026.11.18" }
 
 In the "User management" tab, you define who has which role in this organisation. The list shows the accounts of the organisation with their role. If a person has several roles, they appear in a separate row for each role. You also assign the roles of a single account in User management, see [Assign roles](../usermanagement/Assign_roles.md).
@@ -112,6 +123,7 @@ The icon in the "Inherited" column shows as a tooltip where a role applies: "Rol
 
 You find the tab in the system administration under:<br>
 `Administration > Modules > Organisations > Tab "Organisations structures" > "Organisation name" > Tab "Learning resources"`
+
 ![List of the courses directly assigned to the organisation, above it the "Add courses" button](assets/organisations_edit_tab_learning_resources_v2_en.png){ class="shadow lightbox" title="Learning resources tab of an organisation · 2026.11.18" }
 
 In the "Learning resources" tab, you see which learning resources are directly assigned to the organisation, and you adjust this assignment. Directly assigned means: assigned to exactly this organisation; what is assigned to a sub-organisation only appears in its own "Learning resources" tab. With "Add courses", you open a dialog that starts with the "My entries" tab, the courses of which you are an owner; "All entries" also lists the courses of the organisations in which you are an administrator, "Search" and "Admin. search" open a search form for further courses. Select the courses and assign them to the organisation with "Add courses". To remove learning resources again, select the rows in the list and click "Remove". OpenOlat asks for confirmation in the dialog "Remove learning resources" before it removes the assignment.
@@ -128,11 +140,12 @@ You assign educational products to an organisation in the Course Planner, at the
 
 You find the tab in the system administration under:<br>
 `Administration > Modules > Organisations > Tab "Organisations structures" > "Organisation name" > Tab "Line managers"`
+
 ![List of the rights for line managers from View courses and CPL products to View "Reset password" action, all still off, indented rights locked](assets/organisations_edit_tab_line_management_v2_en.png){ class="shadow lightbox" title="Line managers tab of an organisation · 2026.10.26" }
 
 Line managers see the learning progress of their staff in Coaching. In this tab, you use the rights to define which information and actions are available to them. The rights apply to an organisation at the top level of the tree structure and to all its sub-organisations. OpenOlat therefore only shows the tab for organisations at the top level.
 
-#### The rights in detail [:octicons-tag-16:{ title="from Release 21.1 (OO-9490)" }](https://track.frentix.com/issue/OO-9490){:target="_blank"} {: #rights_linemanager}
+### The rights in detail [:octicons-tag-16:{ title="from Release 21.1 (OO-9490)" }](https://track.frentix.com/issue/OO-9490){:target="_blank"} {: #rights_linemanager}
 
 By default, no right is set. You can only set an indented right once the right above it is set; if you remove the upper right, OpenOlat also removes the indented ones. If a right is not set, the corresponding tab or button is missing completely in Coaching. What the tabs for line managers look like is shown in [Coaching - People](../../manual_user/area_modules/Coaching_People.md#person_detail_view_tabs).
 
@@ -165,6 +178,7 @@ People with an [own role](../../manual_user/basic_concepts/Assign_Roles.md#role_
 
 You find the tab in the system administration under:<br>
 `Administration > Modules > Organisations > Tab "Organisations structures" > "Organisation name" > Tab "Education managers"`
+
 ![The same list of rights for education managers, here all set except Absence report and View credit points](assets/organisations_edit_tab_education_manager_v2_en.png){ class="shadow lightbox" title="Education managers tab of an organisation · 2026.10.26" }
 
 Education managers see the same overview in Coaching as line managers and additionally take on administrative tasks. In this tab, you use the rights to define which information and actions are available to them. As with line managers, the rights apply to an organisation at the top level and to all its sub-organisations, and OpenOlat only shows the tab for organisations at the top level. The tab offers the same rights with the same effect as the tab "Line managers", described under [The rights in detail](#rights_linemanager). You set them separately for education managers.
@@ -189,6 +203,7 @@ If the [customer number](#customer_number) is switched on, a billing address of 
 
 You find the tab in the system administration under:<br>
 `Administration > Modules > Organisations > Tab "Organisations structures" > "Organisation name" > Tab "E-mail domains mappings"`
+
 ![Two e-mail domain mappings of an organisation with the columns Active, Subdomain allowed and Accounts with domain, above them the Create e-mail domain mapping button](assets/organisations_edit_tab_email_domain_v2_en.png){ class="shadow lightbox" title="E-mail domains mappings tab of an organisation · 2026.11.18" }
 
 If people create their account themselves via self-registration, the e-mail domain decides whether the registration is possible and to which organisation the new account belongs. Here you store the e-mail domains of this organisation. If the [e-mail domain mapping](#tab_configuration) is switched on, self-registration only accepts e-mail addresses whose domain is stored as an active mapping, and OpenOlat assigns the new account to this organisation. Where the mappings also take effect is described under [Where the mapping takes effect](#mail_domain_effect).
@@ -252,6 +267,7 @@ Unlike self-registration, an organisation without an active mapping restricts no
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Roles and Rights: Which roles are available? >](../../manual_user/basic_concepts/Roles/index.md)<br>
 [Manage user settings >](../usermanagement/Configure_User.md)<br>
 [Course Planner: Implementations >](../../manual_user/area_modules/Course_Planner_Implementations.md)<br>
 [Reports: Booking orders >](../../manual_user/area_modules/Reports_BookingOrders.md)<br>
@@ -267,10 +283,12 @@ Unlike self-registration, an organisation without an active mapping restricts no
 [Roles and Rights: Assign roles >](../../manual_user/basic_concepts/Assign_Roles.md)<br>
 [Core functions: Overview >](Core_functions/index.md)<br>
 [User tools: Booking orders >](../../manual_user/personal_menu/Bookings.md)<br>
-[Self-registration >](Login_Self-Registration.md)
+[Self-registration >](Login_Self-Registration.md)<br>
+[Cloud login >](Login_Cloud_Login.md)<br>
+[Create account >](../usermanagement/Create_User.md)
 
 **Further reading**<br>
-[Roles and Rights: Which roles are available? >](../../manual_user/basic_concepts/Roles/index.md)<br>
-[Create account >](../usermanagement/Create_User.md)
+[User management >](../usermanagement/index.md)<br>
+[Module Course Planner >](Modules_Course_Planner.md)
 
 [To the top of the page ^](#organisations)

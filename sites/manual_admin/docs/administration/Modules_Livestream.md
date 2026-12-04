@@ -1,7 +1,18 @@
-# Module Live stream [:octicons-tag-16:{ title="from Release 14.0 (OO-4043)" }](https://track.frentix.com/issue/OO-4043){:target="_blank"} {: #livestream}
+# Module Live stream {: #livestream}
 
-If authors want to broadcast events live into a course, you make the course element "Video live stream" available here and set up the player. You find the settings in the system administration under:<br>
+If authors want to broadcast events live into a course, you make the course element "Video live stream" available here and set up the player. System administrators find the settings in the system administration under:<br>
 `Administration > Modules > Live stream`
+
+## Profile
+
+Name | Live stream
+---------|----------
+Available since | Release 14.0 (OO-4043)
+Default setting | disabled
+Controls | The [course element "Video live stream"](../../manual_user/learningresources/Course_Element_Video_Livestream.md)
+Specialty / Note | On instances operated by frentix, the default setting may differ.
+
+## Tab Settings {: #livestream_settings}
 
 The page has three tabs. In the tab "Settings", you switch on the course element and the option "Multi stream" and set the default values for new course elements. The page [Course Element "Video live stream"](../../manual_user/learningresources/Course_Element_Video_Livestream.md) describes the settings in detail.
 
@@ -19,10 +30,7 @@ OpenOlat plays the live streams in the Paella Player. In the field "Player confi
 
 ## Further information {: #further_information}
 
-**Mentioned on this page**<br>
-[Course Element "Video live stream" >](../../manual_user/learningresources/Course_Element_Video_Livestream.md)
-
-**Further reading**<br>
+[Course Element "Video live stream" >](../../manual_user/learningresources/Course_Element_Video_Livestream.md)<br>
 [Modules: Overview >](Modules/index.md)
 
 [To the top of the page ^](#livestream)

@@ -1,9 +1,18 @@
 # Modul Datenschutz {: #data_privacy}
 
-Persönliche Angaben einer Person sollen nur die Rollen sehen, die sie für ihre Arbeit brauchen. Hier legen Sie fest, welche Systemrollen solche Angaben sehen und ob der Kursbaustein "Externe Seite" Kontodaten weitergibt. Sie finden die Einstellungen in der System-Administration unter:<br>
+Persönliche Angaben einer Person sollen nur die Rollen sehen, die sie für ihre Arbeit brauchen. Hier legen Sie fest, welche Systemrollen solche Angaben sehen und ob der Kursbaustein "Externe Seite" Kontodaten weitergibt. Systemadministrator:innen finden die Einstellungen in der System-Administration unter:<br>
 `Administration > Module > Datenschutz`
 
-Sie legen fest, welche Systemrollen die administrativen Benutzer:innen-Properties sehen dürfen, zum Beispiel bei der Kontensuche oder in Listen. Welche Benutzer:innen-Properties als administrativ gelten, legen Sie bei den Benutzer:innen-Properties fest.
+## Steckbrief
+
+Name | Datenschutz
+---------|----------
+Verfügbar seit | Release 9.0 (2013)
+Steuert | Welche Systemrollen die administrativen Benutzer:innen-Properties und den letzten Besuch sehen, dazu die Weitergabe von Kontodaten durch den [Kursbaustein "Externe Seite"](../../manual_user/learningresources/Course_Element_External_Page.de.md)
+
+## Einstellungen {: #settings}
+
+Sie legen fest, welche Systemrollen die administrativen Benutzer:innen-Properties sehen dürfen, zum Beispiel bei der Kontensuche oder in Listen. Welche Benutzer:innen-Properties als administrativ gelten, legen Sie bei den Benutzer:innen-Attributen fest, siehe [Customizing: Benutzer:innen-Attribute](Customizing_User_Properties.de.md#user_properties_context_edit).
 
 Ebenso legen Sie fest, welche Systemrollen den letzten Besuch der Benutzer:innen sehen dürfen.
 
@@ -12,6 +21,8 @@ Der Kursbaustein "Externe Seite" kann im HTTP Header der Anfrage Daten zum aktue
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Kursbaustein "Externe Seite" >](../../manual_user/learningresources/Course_Element_External_Page.de.md)<br>
+[Customizing: Benutzer:innen-Attribute >](Customizing_User_Properties.de.md)<br>
 [Modul Externe Seite >](Modules_External_Page.de.md)
 
 **Weiterführend**<br>

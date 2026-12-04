@@ -1,13 +1,25 @@
 # Module Course Planner {: #module_course_planner}
 
+In the Course Planner module, system administrators switch on the Course Planner, define the presets for new courses and implementations, determine the rights of course planners and set up the element types. You find the module in the system administration under:<br>
+`Administration > Modules > Course Planner`
+
+In the Course Planner, a product is the top level: it describes an educational offering with its structure, for example a training program. The implementations hang below the product, the elements of an implementation below it, and the courses are attached to the elements.
+
+## Profile
+
+Name | Course Planner
+---------|----------
+Available since | Release 13.0 (OO-3288)
+Default setting | enabled
+Controls | The "Course Planner" site with products, implementations and course planning: [Course Planner: Overview](../../manual_user/area_modules/Course_Planner/index.md)
+Specialty / Note | On instances operated by frentix, the default setting may differ.
 
 ## Activation of the Course Planner {: #activation}
 
 !!! info "frentix customers"
     For frentix customers, their customer advisor at frentix takes care of the activation.
 
-The Course Planner module is available in OpenOlat as an option instead of the Curriculum module. System administrators switch it on in the system administration under `Administration > Modules > Course Planner` with the switch [Module "Course Planner"](#enable_course_planner). After activation, the "Courses" area can also show the products, see [Products in "Courses"](#product_in_my_courses).
-
+The Course Planner is switched on after a new installation. If your OpenOlat is not operated by frentix, system administrators switch it on or off themselves in the "Settings" tab with the switch [Module "Course Planner"](#enable_course_planner). When it is switched on, the "Courses" area can also show the products, see [Products in "Courses"](#product_in_my_courses).
 
 [To the top of the page ^](#module_course_planner)
 
@@ -37,7 +49,7 @@ This switch turns the entire module on or off. If it is switched off, OpenOlat h
 
 #### Products in "Courses" {: #product_in_my_courses }
 
-All participants find the "Courses" area in the main navigation. If the option «Products in "Courses"» is selected under "Enable option", this area also shows the participants their products.
+All participants find the "Courses" area in the main navigation. If the option Products in "Courses" is selected under "Enable option", this area also shows the participants their products.
 
 ### Configuration {: #configuration_section}
 
@@ -57,10 +69,9 @@ New courses and implementations start with the values you define here once. Whoe
 
 #### Usage for new courses {: #default_purpose_new_courses }
 
-A course is either standalone or intended for integration into a product. Here you define which usage is preselected for a new course.
-
-* **Standalone**: An independent course has a member administration. Participants gain access by being registered as a member with the "Private" offer type (e.g. by course owners), via an access code or via publication in the catalog.
-* **Use in Course Planner**: If the course is integrated into a product, the Course Planner assigns and manages the memberships. The course then does not require a second, independent membership administration.
+A course is either standalone or intended for integration into a product. Here you define which usage is preselected for a new course.<br>
+**Standalone**: An independent course has its own member administration. How participants gain access is defined in the course by the setting "Access for participants" in the "Share" tab: with "Private", course owners, for example, enter them as members; with "Bookable and open offers", they book the course themselves, for example with an access code or via the catalog ([Access configuration](../../manual_user/learningresources/Access_configuration.md)).<br>
+**Use in Course Planner**: If the course is integrated into a product, the Course Planner assigns and manages the memberships. The course then does not require a second, independent membership administration.
 
 !!! tip "Tip"
 
@@ -68,19 +79,17 @@ A course is either standalone or intended for integration into a product. Here y
 
 #### Display on info page {: #default_display_on_info_page}
 
-Here you define which sections the info page of a new implementation shows: "Outline", "Events", "Meet your teachers" and "Certificate". By default, all four options are selected. There is no default value for "Credit points", the option is selected for each implementation individually.
-
+Here you define which sections the info page of a new implementation shows: "Outline", "Events", "Meet your teachers" and "Certificate". By default, all four options are selected. There is no default value for "Credit points", the option is selected for each implementation individually.<br>
 "Meet your teachers" counts as selected for new implementations as long as at least one role is selected under "Members displayed as teacher". If new implementations are to start without this section, select no role there.
 
 #### Members displayed as teacher {: #default_taught_by}
 
-Here you define which roles a new implementation shows in the "Meet your teachers" section: "Teachers in events", "Coaches" or "Course owners". The same roles are preselected when someone selects "Meet your teachers" again in an existing implementation. By default, "Teachers in events" and "Coaches" are selected.
+Here you define which roles a new implementation shows in the "Meet your teachers" section: "Teachers in events", "Coaches" or "Course owners". The same roles are preselected when someone selects "Meet your teachers" again in an existing implementation. By default, "Teachers in events" and "Coaches" are selected.<br>
+How the display settings of an individual implementation are changed is described in [Course Planner: Implementations](../../manual_user/area_modules/Course_Planner_Implementations.md#tab_settings_infos).
 
 !!! info "Default values for the info page only affect new implementations"
 
     The two default values for the info page apply to implementations and elements that are created after the change. Existing implementations keep their own setting, and a copy adopts the setting of the original. Courses do not adopt these values, you define their default values for the info page in the [Module Course](Modules_Course.md#default_settings).
-
-How the display settings of an individual implementation are changed is described in [Course Planner: Implementations](../../manual_user/area_modules/Course_Planner_Implementations.md#tab_settings_infos).
 
 [To the top of the page ^](#module_course_planner)
 
@@ -92,7 +101,7 @@ The "Course planner" tab contains the rights of the organisation role course pla
 
 ![Organisation role Course planner and the list of rights, with the sub-rights of each area indented](assets/modules_course_planner_planner_rights_v1_en.png){ class="shadow lightbox" title="Course planner tab in the Course Planner module · 2026.10.09" }
 
-#### Rights {: #user_overview }
+### Rights {: #user_overview }
 
 The list shows the areas, with their individual entries indented below. Two rights determine which columns the [Booking orders report](../../manual_user/area_modules/Reports_BookingOrders.md) in the Course Planner contains:
 
@@ -111,7 +120,7 @@ If one of these two rights is not selected, its columns are missing in all repor
 
 Element types define which elements a product can contain and give these elements a meaning. A hierarchical structure can be mapped when creating the element types. An example of a hierarchical product: a training program contains semesters, a semester contains modules, a module contains courses.
 
-The overview table shows all element types that have been created. An element type is edited via the :o_icon_o_icon_edit: symbol. The type can be copied or deleted via the 3-dot link.
+The overview table shows all element types that have been created. An element type is edited via the :o_icon_o_icon_edit: symbol. You copy or delete the type via the more menu (⋮) of the row.
 
 **Table columns:**
 
@@ -139,7 +148,7 @@ The overview table shows all element types that have been created. An element ty
 
 Two buttons create new element types: "Create type for implementation" and "Create type for element". The button you choose determines the use of the type and cannot be changed in the dialog. An existing type is opened via the :o_icon_o_icon_edit: symbol.
 
-![The dialog "Create type for implementation" with title, reference, description, the features and the configuration of subelements and content, in the system administration](assets/modules_course_planner_element_type_create_v1_en.png){ class="shadow lightbox" title="Dialog Create type for implementation" }
+![Title, reference, description, the features and the configuration of subelements and content of a new type for implementations](assets/modules_course_planner_element_type_create_v1_en.png){ class="shadow lightbox" title="Dialog Create type for implementation" }
 
 #### Title (mandatory field) {: #element_type_title }
 
@@ -147,7 +156,7 @@ The name of the element type that is shown in the selection when an element is c
 
 #### Reference (mandatory field) {: #element_type_identifier }
 
-A unique value that distinguishes elements with the same title. Appears as a selection option when a new curriculum element is created.
+A unique value that distinguishes elements with the same title. Appears as a selection option when a new element is created.
 
 #### CSS class {: #element_type_css_class }
 
@@ -162,21 +171,20 @@ Explanatory text for the element type.
 
 #### Features {: #element_type_features }
 
-* **Absences**: Course planners get the "Absences" tab on elements of this type and can view the absences of all participants. Prerequisite: the Absence management module is activated.
-* **Timetable**: Combines all course calendar dates of the courses assigned to the product element.
+* **Absences**: Course planners get the "Absences" tab on elements of this type and can view the absences of all participants. Prerequisite: the [Module Events / Absences](Modules_Events_and_Absences.md) is switched on.
+* **Calendars**: Combines all course calendar dates of the courses assigned to the product element.
 * **Progress**: Shows the learning progress in learning path courses as a pie chart. With several subelements, the average of the subelements is calculated.
-
-In the "Configuration" section you define the structure:
 
 ### Configuration {: #configuration }
 
+In the "Configuration" section you define the structure.
+
 #### For use as {: #for_use_as }
 
-Shows the function of elements of this type in the product. The value results from the button you chose and cannot be edited:
-
-* **Implementation**: Elements of this type are implementations (the topmost parent element). They have an implementation period and are the starting point for automation rules.
-* **Element**: Elements of this type are subelements below an implementation and have no implementation period of their own.
-* **Implementation or element (legacy)**: Elements of this type can be used both as an implementation and as a subelement. Existing product structures carry this value; it is not available for new types.
+Shows the function of elements of this type in the product. The value results from the button you chose and cannot be edited.<br>
+**Implementation**: Elements of this type are implementations (the topmost parent element directly below the product). They have an implementation period and are the starting point for automation rules.<br>
+**Element**: Elements of this type are subelements below an implementation and have no implementation period of their own.<br>
+**Implementation or element (legacy)**: Elements of this type can be used both as an implementation and as a subelement. Existing product structures carry this value; it is not available for new types.
 
 #### Subelements {: #subelements }
 
@@ -244,16 +252,17 @@ How the wizard checks the file step by step and what it creates or changes is de
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Module Course >](Modules_Course.md)<br>
+[Course Planner: Overview >](../../manual_user/area_modules/Course_Planner/index.md)<br>
 [Course Planner: Implementations >](../../manual_user/area_modules/Course_Planner_Implementations.md)<br>
+[Module Course >](Modules_Course.md)<br>
 [Reports: Booking orders >](../../manual_user/area_modules/Reports_BookingOrders.md)<br>
+[Module Events / Absences >](Modules_Events_and_Absences.md)<br>
 [Course Planner: Import / Export >](../../manual_user/area_modules/Course_Planner_Import_Export/index.md)<br>
 [Course Planner: Import/Export - Reference >](../../manual_user/area_modules/Course_Planner_Import_Export_Reference.md)
 
 **Further reading**<br>
 [How do I plan and run a course in several implementations with the Course Planner? >](../../manual_how-to/course_planner_courses/course_planner_courses.md)<br>
 [How do I plan and run a product with several courses with the Course Planner? >](../../manual_how-to/course_planner_curriculum/course_planner_curriculum.md)<br>
-[Course Planner: Overview >](../../manual_user/area_modules/Course_Planner/index.md)<br>
 [Course Planner: Products >](../../manual_user/area_modules/Course_Planner_Products.md)<br>
 [Course Planner: Events >](../../manual_user/area_modules/Course_Planner_Events.md)<br>
 [Course Planner: Reports >](../../manual_user/area_modules/Course_Planner_Reports/index.md)

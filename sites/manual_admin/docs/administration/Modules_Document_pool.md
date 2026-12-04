@@ -30,7 +30,16 @@ The document pool appears as a separate [site](../../manual_user/area_modules/in
 
 ![Site Document pool in the main navigation with the taxonomy on the left and the documents of the selected level on the right, here the folders Grammatik and Texte](assets/Dokumentenpool_beispiel_DE.png){ class="shadow lightbox" title="Site Document pool in the main navigation" }
 
-## Tab Document pool [:octicons-tag-16:{ title="from Release 12.2 (OO-3055)" }](https://track.frentix.com/issue/OO-3055) {: #tab_document_pool}
+## Profile
+
+Name | Document pool
+---------|----------
+Available since | Release 12.2 (OO-3055)
+Default setting | enabled
+Controls | The [site](../../manual_user/area_modules/index.md) "Document pool" in the main navigation, with its folders from a taxonomy
+Specialty / Note | On instances operated by frentix, the default setting may differ. The site "Document pool" under `Administration > Customizing > Sites` is disabled in the default setting, and the mandatory field "Taxonomy" is empty.
+
+## Tab Document pool {: #tab_document_pool}
 
 In the "Document pool" tab, you switch the document pool on with the "Enable document pool" checkbox. The other fields of the tab then appear, together with the tabs "Access permissions" and "Info page". In the main navigation the document pool only becomes visible if the site "Document pool" is also activated. This is done in the system administration under:<br>
 `Administration > Customizing > Sites`

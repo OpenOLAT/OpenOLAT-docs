@@ -1,27 +1,32 @@
 # Module Projects {: #module_projects}
 
-[:octicons-tag-16:{ title="from Release 18.0 (OO-6845)" }](https://track.frentix.com/issue/OO-6845)
-
 In the system administration under `Administration > Modules > Projects`, system administrators can
 
-* **activate** the "Projects" module
-* assign **authorizations** for the cross-project roles (organizational roles)
+* switch on the "Projects" module
+* define in the section "Rights" who may create projects and project templates
 
-![Activation of the Projects module and assignment of authorizations for the cross-project roles](assets/projects_admin_v1_de.png){ class="shadow lightbox" title="Projects module in the system administration" }
+![Switch Module "Projects" turned on, rights with All or Role based and the roles administrator, project manager and author, below it the roles and rights](assets/projects_admin_v1_de.png){ class="shadow lightbox" title="Projects module in the system administration" }
+
+## Profile
+
+Name | Projects
+---------|----------
+Available since | Release 18.0 (OO-6845)
+Default setting | enabled
+Controls | The "Projects" site in the main navigation: [Projects: Overview](../../manual_user/area_modules/Project_Overview/index.md)
+Specialty / Note | On instances operated by frentix, the default setting may differ.
 
 ## Settings (activation of the module) {: #settings}
 
-Projects can only be created once system administrators have switched on the "Projects" module.
+System administrators switch on the module with the switch Module "Projects" in the section "Settings". Projects can then be created.
 
 ## Authorizations {: #authorization}
 
-As a system administrator, you determine whether **all registered OpenOlat users** or only **specific roles** are allowed to create new projects and project templates.
-
-If only specific roles are to receive this right, they can be specified in more detail.
+As a system administrator, you determine under "Create projects and templates allowed for" whether all registered OpenOlat users ("All") or only specific roles ("Role based") are allowed to create new projects and project templates. With "Role based", you select the authorized roles under "Roles": administrator, project manager or author.
 
 ## Roles {: #roles}
 
-As a system administrator, you see here, besides the authors, only the two system roles project manager and administrator, because these are roles that can act across several projects (organizational roles).
+As a system administrator, you see here, besides the authors, only the two organisation roles project manager and administrator, because these are roles that can act across several projects.
 
 The other roles and their rights are determined in the respective project.
 
@@ -36,7 +41,7 @@ The other roles and their rights are determined in the respective project.
 
 **Administrator**
 
-* The system-wide administrator role has only limited access to projects. Administrators only have insight into a project if they are also a member of the project.
+* This means the organisation role administrator, not the system role system administrator, which opens the system administration. The role administrator has only limited access to projects. Administrators only have insight into a project if they are also a member of the project.
 * Administrators can make themselves a member, but this is then logged. This is intended to curb abusive access.
 
 ## Roles, project-specific {: #roles_specific}
@@ -62,7 +67,7 @@ Within a project, various roles can be assigned that only apply to the respectiv
 
 **Participant (Project team member)**
 
-* The term **participant** shows the analogy to course participants.
+* The term "participant" shows the analogy to course participants.
 * Participants can create appointments, to-dos, files, etc. (all object types in a project).
 * For the members and for the entire project, however, they only have read rights.
 
@@ -97,7 +102,7 @@ If people who are not registered as users in OpenOlat are also to work on the pr
 
 ![Marked option "Invite external members" in the arrow menu next to the "Add members" button](assets/projects_membersmanagement_add_external_v1_de.png){ class="shadow lightbox" title="Member management of a project" }
 
-!!! info "Note"
+!!! info "Important"
 
     "External member" is not a role. An external member can have every role in the project except owner. Only owners may delete the entire project, and this right stays reserved for registered OpenOlat users.
 

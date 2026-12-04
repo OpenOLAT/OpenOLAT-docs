@@ -10,7 +10,14 @@ Im Modul Gruppen legen Systemadministrator:innen systemweit fest, wer Gruppen er
     Beachten Sie, dass sich in diesem Menü datenschutzbezogene Einstellungen festlegen lassen (erzwungene Benachrichtigungen), die insbesondere auch für Kurse gelten. Siehe [Datenschutz](#data_privacy)
 
 
-## Gruppen erstellen [:octicons-tag-16:{ title="ab Release 8.2 (OO-291)" }](https://track.frentix.com/issue/OO-291){:target="_blank"} {: #create_groups}
+## Steckbrief
+
+Name | Gruppen
+---------|----------
+Verfügbar seit | Release 8.2 (OO-291)
+Steuert | Wer [Gruppen erstellen](../../manual_user/groups/Create_Groups.de.md) darf, wer Gruppen und Kurse verknüpft, den Datenschutz beim Hinzufügen von Mitgliedern und das Verlassen einer Gruppe
+
+## Gruppen erstellen {: #create_groups}
 
 Systemadministrator:innen und Gruppenverwalter:innen können immer Gruppen erstellen. Für weitere Rollen ist die Berechtigung unter "Gruppen erstellen erlauben für" aktivierbar:
 
@@ -78,7 +85,7 @@ Diese Funktion legt fest, ob Mitglieder "ihre" Gruppen selbstständig verlassen 
 
 ## Weiterführende Informationen {: #further_information}
 
-**Weiterführend**<br>
+[Gruppen erstellen >](../../manual_user/groups/Create_Groups.de.md)<br>
 [Gruppenmitglied werden >](../../manual_user/groups/Group_Membership.de.md)<br>
 [Gruppe verlassen >](../../manual_user/groups/Leave_a_Group.de.md)<br>
 [Mitgliedschaftsanfragen im Course Planner >](../../manual_user/area_modules/Course_Planner_Implementations.de.md)<br>

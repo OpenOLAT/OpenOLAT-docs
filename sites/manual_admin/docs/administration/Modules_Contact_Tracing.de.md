@@ -1,14 +1,24 @@
 # Modul Kontaktverfolgung {: #contact_tracing}
 
-Mit diesem Modul unterstützt OpenOlat die Kontaktverfolgung an den physischen Orten einer Institution.
+Mit diesem Modul unterstützt OpenOlat die Kontaktverfolgung an den physischen Orten einer Institution. Das Modul "Kontaktverfolgung" öffnen Systemadministrator:innen in der System-Administration unter:<br>
+`Administration > Module > Kontaktverfolgung`
+
+## Steckbrief
+
+Name | Kontaktverfolgung
+---------|----------
+Verfügbar seit | Release 15.3 (OO-4971)
+Voreinstellung | ausgeschaltet
+Steuert | Die Registrierung von Personen an Standorten per QR-Code und den Report dieser Registrierungen, siehe [Übersicht und Praxiseinsatz](#overview_practical)
+Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
+
+## Übersicht und Praxiseinsatz {: #overview_practical}
 
 > **Wikipedia: _"_** _Als Kontaktpersonennachverfolgung (Englisch: Contact
 > Tracing), oder auch nur als Kontaktverfolgung, bezeichnet man im Rahmen der
 > Umgebungsuntersuchung das Nachverfolgen von Kontaktpersonen, sowie das
 > aktive Ermitteln von Personen, die Kontakt zu einem Erkrankten hatten und
 > infiziert sein könnten."_
-
-## Übersicht und Praxiseinsatz [:octicons-tag-16:{ title="ab Release 15.3 (OO-4971)" }](https://track.frentix.com/issue/OO-4971){:target="_blank"} {: #overview_practical}
 
 Das Modul Kontaktverfolgung funktioniert mit den folgenden fünf Schritten:
 
@@ -25,9 +35,6 @@ OpenOlat speichert die Daten datenschutzkonform und löscht sie nach der Aufbewa
 <iframe width="300" height="200" src="https://www.youtube.com/embed/4fO16U6iaiU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## Aktivierung des Moduls {: #module_activation}
-
-Das Modul "Kontaktverfolgung" öffnen Systemadministrator:innen in der System-Administration unter:<br>
-`Administration > Module > Kontaktverfolgung`
 
 Im Tab "Konfiguration" aktivieren Sie das Modul mit "Kontaktverfolgung aktiviert" und legen die "Aufbewahrungsfrist" sowie die "Standardaufhaltedauer" fest. Im Bereich "Fragebogen" bestimmen Sie die optionalen und verbindlichen Felder, im Bereich "Nachrichten und Texte" die Texte "Einleitung zur Registrierung", "Bestätigungsmail zur Registrierung" und "QR Code Anweisungen".
 

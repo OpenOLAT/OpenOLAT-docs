@@ -30,6 +30,13 @@ An example of an elaborated taxonomy structure, according to subjects for the do
 
 ![Example taxonomy structure HFM with the subjects MINT, Sport and Sprachen (languages), Taxonomy tab](assets/Taxonomie_Struktur_DE.png){ class="shadow lightbox" title="Taxonomy tab of the taxonomy HFM" }
 
+## Profile
+
+Name | Taxonomy
+---------|----------
+Available since | Release 12.2 (OO-3047)
+Controls | The taxonomies that the catalog, question bank, document pool, ePortfolio, Course Planner and Media Center use, see [Taxonomy](../../manual_user/basic_concepts/Taxonomy_Concept.md)
+
 ## Metadata {: #metadata}
 
 When you create a taxonomy, you enter a reference and a title; the description is optional. You edit these entries later in the tab "Metadata". It also shows the ID that OpenOlat assigns automatically, and the External ID if an external management system has created the taxonomy.
@@ -41,6 +48,8 @@ When you create a taxonomy, you enter a reference and a title; the description i
 With level types you distinguish kinds of taxonomy levels and control how levels of one kind are used in the document pool, in the ePortfolio and in the evidence of achievement. For example, you create the level types competence → sphere of activity → subject and assign them to each other as sub types. A level type does not have to be at the same place or on the same step of the taxonomy structure every time.
 
 In the tab "Level types" you create a new type with "Add new level type". Each level type carries the following entries.
+
+![Level types tab with the list of level types and button "Add new level type"](assets/taxonomy-leveltypes.jpg){ class="shadow lightbox" title="Level types tab of a taxonomy" }
 
 #### Reference {: #level_type_identifier}
 
@@ -74,11 +83,11 @@ A short description of the level type (optional).
 
 Here you select the sub types from the existing level types. This creates a hierarchical structure that becomes visible when you create the taxonomy levels.
 
-![Level types tab with the list of level types and button "Add new level type"](assets/taxonomy-leveltypes.jpg){ class="shadow lightbox" title="Level types tab of a taxonomy" }
-
 ## Create taxonomy levels {: #taxonomy}
 
 In the tab "Levels" you create, import and export the individual taxonomy levels and see their structure. "Create new taxonomy level" opens the dialog of the same name with these entries:
+
+![Dialog "Create new taxonomy level" with the fields Path, Reference, Type, Order, Title and Description and the section Images with Teaser image and Background image](assets/modules_taxonomy_level_create_v1_en.png){ class="shadow lightbox" title="Dialog Create new taxonomy level" }
 
 #### Path {: #level_path}
 
@@ -112,11 +121,13 @@ The catalog shows the teaser image on the tile of the taxonomy level. In the sec
 
 The catalog shows the background image in the header of the microsite of the taxonomy level. In the section "Images" you upload the image as a file. Best results with size 1324x240px, maximum 5 MB.
 
-![Dialog "Create new taxonomy level" with the fields Path, Reference, Type, Order, Title and Description and the section Images with Teaser image and Background image](assets/modules_taxonomy_level_create_v1_en.png){ class="shadow lightbox" title="Dialog Create new taxonomy level" }
+### Structure in the tab Levels {: #levels_structure}
 
 The tab "Levels" then shows the hierarchical structure.
 
 ![Expanded list of the taxonomy ABC in the tab "Levels" with the columns Level, Reference, External ID and Sublevels](assets/modules_taxonomy_levels_overview_v1_en.png){ class="shadow lightbox" title="Levels tab of a taxonomy" }
+
+### Competences {: #competences}
 
 !!! tip "Competences"
     Open a taxonomy level and assign competences to users: the Teach, Have and Target competences in the tab "Competences", the Manage competence in the tab "Management". Which rights a competence opens is described in the list below.

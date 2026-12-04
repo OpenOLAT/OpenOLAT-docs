@@ -5,6 +5,13 @@
 In the e-Assessment menu of the system administration, system administrators set up the tools for assessment and exams for the whole instance. You find the menu in the system administration under:<br>
 `Administration > e-Assessment`
 
+## Profile
+
+Name | e-Assessment
+---------|----------
+Available since | Release 12.2 (2017)
+
+---
 
 ## Menu items {: #menu_items}
 

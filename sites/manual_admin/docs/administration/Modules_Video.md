@@ -3,6 +3,17 @@
 With the Video module, as a system administrator you decide whether authors can create videos as learning resources and use them in courses, and in which resolutions OpenOlat provides uploaded videos. You configure the module in the system administration under:<br>
 `Administration > Modules > Video`
 
+## Profile
+
+Name | Video
+---------|----------
+Available since | Release 10.5 (OO-725)
+Default setting | video resource and course element enabled, transcoding disabled
+Controls | The [learning resource: Video](../../manual_user/learningresources/Learning_resource_Video.md) and the [course element "Video"](../../manual_user/learningresources/Course_Element_Video.md)
+Specialty / Note | On instances operated by frentix, the default setting may differ.
+
+## Overview {: #overview}
+
 In the "Video configuration" tab you decide
 
 - whether video resources are permitted in the OpenOlat instance. This concerns videos that are listed in the authoring area as learning resources. Directly linked videos, for example in an HTML page, are not affected.
@@ -35,8 +46,8 @@ When transcoding is switched on, the "Mode" field determines where OpenOlat conv
 
 | Mode | Meaning |
 |------|---------|
-| **Local** | The conversion runs on the OpenOlat server. The "HandBrakeCLI" field shows the path to the program used. |
-| **Service** | An external transcoding service handles the conversion. Enter its address in the "Transcoding service URL" field, this entry is mandatory. |
+| "Local" | The conversion runs on the OpenOlat server. The "HandBrakeCLI" field shows the path to the program used. |
+| "Service" | An external transcoding service handles the conversion. Enter its address in the "Transcoding service URL" field, this entry is mandatory. |
 
 If the server configuration specifies that an external process converts the videos, for example because the transcoding directory is located outside the OpenOlat data area, the "Remote" mode applies. It appears as plain text only and cannot be changed.
 
@@ -75,11 +86,8 @@ In the "Manage transcodings" tab you see per resolution how many videos there ar
 
 ## Further information {: #further_information}
 
-**Mentioned on this page**<br>
-[Learning resource: Video >](../../manual_user/learningresources/Learning_resource_Video.md)
-
-**Further reading**<br>
-[Module Audio/video recording >](Modules_Audio_Video_Recording.md)<br>
-[Course Element "Video" >](../../manual_user/learningresources/Course_Element_Video.md)
+[Learning resource: Video >](../../manual_user/learningresources/Learning_resource_Video.md)<br>
+[Course Element "Video" >](../../manual_user/learningresources/Course_Element_Video.md)<br>
+[Module Audio/video recording >](Modules_Audio_Video_Recording.md)
 
 [To the top of the page ^](#module_video)

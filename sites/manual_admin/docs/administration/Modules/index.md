@@ -5,6 +5,13 @@
 In the menu Modules of the system administration, system administrators switch on the modules of OpenOlat for the whole instance and define their settings. You find the menu in the system administration under:<br>
 `Administration > Modules`
 
+## Profile
+
+Name | Modules
+---------|----------
+Available since | Release 8.3 (2012)
+
+---
 
 ## Menu items {: #menu_items}
 

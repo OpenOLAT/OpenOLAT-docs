@@ -10,7 +10,14 @@ In the Groups module, system administrators define system-wide who is allowed to
     Note that this menu also sets data-protection-related settings (mandatory notifications) that also apply to courses. See [data privacy](#data_privacy)
 
 
-## Create groups [:octicons-tag-16:{ title="from Release 8.2 (OO-291)" }](https://track.frentix.com/issue/OO-291){:target="_blank"} {: #create_groups}
+## Profile
+
+Name | Groups
+---------|----------
+Available since | Release 8.2 (OO-291)
+Controls | Who may [create groups](../../manual_user/groups/Create_Groups.md), who links groups and courses, the data privacy when members are added and leaving a group
+
+## Create groups {: #create_groups}
 
 System administrators and group managers can always create groups. For other roles, this permission can be activated under "May create group":
 
@@ -78,7 +85,7 @@ This function defines whether members are allowed to leave "their" groups on the
 
 ## Further information {: #further_information}
 
-**Further reading**<br>
+[Create Groups >](../../manual_user/groups/Create_Groups.md)<br>
 [Become a group member >](../../manual_user/groups/Group_Membership.md)<br>
 [Leave a group >](../../manual_user/groups/Leave_a_Group.md)<br>
 [Membership requests in the Course Planner >](../../manual_user/area_modules/Course_Planner_Implementations.md)<br>

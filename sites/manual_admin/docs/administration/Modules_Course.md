@@ -1,7 +1,15 @@
 # Module Course {: #course}
 
 
-In the Module Course, you as a system administrator define which course options are available system-wide and with which presets new courses start. You find it in the system administration under: `Administration > Modules > Course`.
+In the Module Course, you as a system administrator define which course options are available system-wide and with which presets new courses start. You find it in the system administration under:<br>
+`Administration > Modules > Course`
+
+## Profile
+
+Name | Course
+---------|----------
+Available since | Release 11.4.2 (2017)
+Controls | Course options and presets of new courses, for example the [tab "Terms of use"](../../manual_user/learningresources/Course_Settings_Disclaimer.md) in the course settings
 
 ## Tab Settings {: #settings}
 
@@ -15,14 +23,15 @@ The option "Course related terms of use and privacy policy" gives course owners 
 
 #### Enable assessment option {: #enable_assessment_option}
 
-The [assessable course elements](../../manual_user/learningresources/Assessment_of_course_modules.md) have some common properties that are set system-wide here:
-
-- **Show info box on start (only for test)**: The course element "Test" shows an info box before the start.
-- **Show assessment change log to user**: Participants see the history of their assessment in assessable course elements.
+The [assessable course elements](../../manual_user/learningresources/Assessment_of_course_modules.md) have two common properties that you set system-wide here:<br>
+**Show info box on start (only for test):** The course element "Test" shows an info box before the start.<br>
+**Show assessment change log to user:** Participants see the history of their assessment in assessable course elements.
 
 ### Default settings [:octicons-tag-16:{ title="from Release 21.1 (OO-9756)" }](https://track.frentix.com/issue/OO-9756){:target="_blank"} {: #default_settings}
 
 Anyone who creates new courses starts with the values set here and does not have to adjust them in every course. The default settings apply to courses that are newly created after the change. Existing courses keep their settings, and a copy adopts the settings of the original.
+
+![Options under Display on info page and the roles that new courses display as teachers](assets/modules_course_settings_v2_en.png){ class="shadow lightbox" title="Settings tab in the Module Course · 2026.10.09" }
 
 #### Execution period {: #execution_period}
 
@@ -42,16 +51,12 @@ Here you define whether the evidence of achievement is switched on in new course
 
 #### Display on info page {: #default_display_on_info_page}
 
-Here you define which sections the info page of a new course shows: "Events", "Meet your teachers" and "Certificate". By default, all three options are selected. There is no default value for "Credit points", the option is selected in each course individually.
-
+Here you define which sections the info page of a new course shows: "Events", "Meet your teachers" and "Certificate". By default, all three options are selected. There is no default value for "Credit points", the option is selected in each course individually.<br>
 "Meet your teachers" counts as selected for new courses as long as at least one role is selected under "Members displayed as teacher". If new courses are to start without this section, select no role there.
-
-![Options under Display on info page and roles under Members displayed as teacher that new courses start with](assets/modules_course_settings_v2_en.png){ class="shadow lightbox" title="Settings tab in the Module Course · 2026.10.09" }
 
 #### Members displayed as teacher {: #default_taught_by}
 
-Here you define which roles a new course shows in the "Meet your teachers" section: "Teachers in events", "Coaches" or "Course owners". The same roles are preselected when someone selects "Meet your teachers" again in an existing course. By default, "Teachers in events" and "Coaches" are selected.
-
+Here you define which roles a new course shows in the "Meet your teachers" section: "Teachers in events", "Coaches" or "Course owners". The same roles are preselected when someone selects "Meet your teachers" again in an existing course. By default, "Teachers in events" and "Coaches" are selected.<br>
 How course owners change the display settings of an individual course is described in [Course Settings - Tab Info](../../manual_user/learningresources/Course_Settings_Info.md#display_settings). Separate default values apply to implementations in the Course Planner, see [Module Course Planner](Modules_Course_Planner.md#default_settings).
 
 ### Course related configuration {: #course_related_configuration}
@@ -68,9 +73,10 @@ Two links lead to settings that concern courses but are located in other menus o
 
 ## Tab Implementation formats [:octicons-tag-16:{ title="from Release 15.4 (OO-5236)" }](https://track.frentix.com/issue/OO-5236){:target="_blank"} {: #implementation_formats}
 
-![List of implementation formats with identifier, translation, CSS class and number of courses](assets/modules_course_implementation_formats_v1_en.png){ class="shadow lightbox" title="Implementation formats tab in the Module Course" }
+With implementation formats, course owners classify their courses, for example as "Lecture", "Self-study" or "Blended-learning". The formats you create here are available for selection in every course under:<br>
+`Course > Administration > Settings > Tab "Metadata"`
 
-The implementation formats created and listed here can be used by authors to classify courses. They can be selected by course owners when configuring a course under: `Course > Administration > Settings > Metadata`
+![List of implementation formats with identifier, translation, CSS class and number of courses](assets/modules_course_implementation_formats_v1_en.png){ class="shadow lightbox" title="Implementation formats tab in the Module Course" }
 
 [To the top of the page ^](#course)
 
@@ -79,9 +85,9 @@ The implementation formats created and listed here can be used by authors to cla
 
 ## Tab Color categories [:octicons-tag-16:{ title="from Release 16.0 (OO-5544)" }](https://track.frentix.com/issue/OO-5544){:target="_blank"} {: #color_categories}
 
-![List of color categories with identifier, translation and CSS class](assets/modules_course_color_categories_v1_en.png){ class="shadow lightbox" title="Color categories tab in the Module Course" }
+With color categories, authors give course elements a color design. Each color category you create here carries the name of a CSS class in the field "CSS class". The theme of the instance defines the color itself for this class. The color categories supplied use classes that the standard theme already defines; a new class requires an adaptation of the theme. Authors select them in the course editor in the "Layout" tab of a course element.
 
-The color categories created here are available as CSS classes. They can be used by authors to design course elements in the "Layout" tab of the course editor, for example.
+![List of color categories with identifier, translation and CSS class](assets/modules_course_color_categories_v1_en.png){ class="shadow lightbox" title="Color categories tab in the Module Course" }
 
 [To the top of the page ^](#course)
 
@@ -89,9 +95,9 @@ The color categories created here are available as CSS classes. They can be used
 
 ## Tab Style images {: #style_images}
 
-![Library of style images for designing the course elements](assets/modules_course_style_images_v1_en.png){ class="shadow lightbox" title="Style images tab in the Module Course" }
+Authors use the images listed here in the course editor in the "Layout" tab for the header of a course element. With a color category, they color the image differently.
 
-The images listed here can be used by the authors in the "Layout" tab of the course editor to design the header of the course elements. They can be colored differently by selecting a color category.
+![Library of style images for designing the course elements](assets/modules_course_style_images_v1_en.png){ class="shadow lightbox" title="Style images tab in the Module Course" }
 
 [To the top of the page ^](#course)
 

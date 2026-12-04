@@ -30,6 +30,12 @@ Ein Beispiel einer ausgearbeiteten Taxonomiestruktur, nach Fächern für den Dok
 
 ![Beispielhafte Taxonomiestruktur HFM mit den Fächern MINT, Sport und Sprachen, Tab Taxonomie](assets/Taxonomie_Struktur_DE.png){ class="shadow lightbox" title="Tab Taxonomie der Taxonomie HFM" }
 
+## Steckbrief
+
+Name | Taxonomie
+---------|----------
+Verfügbar seit | Release 12.2 (OO-3047)
+Steuert | Die Taxonomien, die Katalog, Fragenpool, Dokumentenpool, ePortfolio, Course Planner und Media Center verwenden, siehe [Taxonomie](../../manual_user/basic_concepts/Taxonomy_Concept.de.md)
 
 ## Metadaten {: #metadata}
 
@@ -42,6 +48,8 @@ Beim Erstellen einer Taxonomie geben Sie Kennzeichen und Titel ein, die Beschrei
 Mit Ebenentypen unterscheiden Sie Arten von Taxonomieebenen und steuern, wie Ebenen einer Art im Dokumentenpool, im ePortfolio und in den Leistungsnachweisen eingesetzt werden. So legen Sie beispielsweise die Ebenentypen Kompetenz → Handlungsfeld → Fach an und ordnen sie einander als Untertypen zu. Ein Ebenentyp muss dabei nicht immer an derselben Stelle oder auf derselben Stufe der Taxonomiestruktur stehen.
 
 Im Tab "Ebenentypen" erstellen Sie mit "Neuer Ebenentyp erstellen" einen neuen Typ. Jeder Ebenentyp trägt die folgenden Angaben.
+
+![Tab Ebenentypen mit der Liste der Ebenentypen und Button "Neuer Ebenentyp erstellen"](assets/taxonomy-leveltypes.de.jpg){ class="shadow lightbox" title="Tab Ebenentypen einer Taxonomie" }
 
 #### Kennzeichen {: #level_type_identifier}
 
@@ -75,11 +83,11 @@ Eine kurze Beschreibung des Ebenentyps (optional).
 
 Hier wählen Sie aus den bestehenden Ebenentypen die Untertypen aus. So entsteht eine hierarchische Struktur, die beim Erstellen der Taxonomieebenen sichtbar wird.
 
-![Tab Ebenentypen mit der Liste der Ebenentypen und Button "Neuer Ebenentyp erstellen"](assets/taxonomy-leveltypes.de.jpg){ class="shadow lightbox" title="Tab Ebenentypen einer Taxonomie" }
-
 ## Taxonomieebenen erstellen {: #taxonomy}
 
 Im Tab "Ebenen" erstellen, importieren und exportieren Sie die einzelnen Taxonomieebenen und sehen ihre Struktur. "Neue Taxonomieebene erstellen" öffnet den gleichnamigen Dialog mit diesen Angaben:
+
+![Dialog "Neue Taxonomieebene erstellen" mit den Feldern Pfad, Kennzeichen, Typ, Sortierung, Titel und Beschreibung sowie dem Abschnitt Bilder mit Teaserbild und Hintergrundbild](assets/modules_taxonomy_level_create_v1_de.png){ class="shadow lightbox" title="Dialog Neue Taxonomieebene erstellen" }
 
 #### Pfad {: #level_path}
 
@@ -113,11 +121,13 @@ Der Katalog zeigt das Teaserbild auf der Kachel der Taxonomieebene. Im Bereich "
 
 Der Katalog zeigt das Hintergrundbild im Kopf der Microsite der Taxonomieebene. Im Bereich "Bilder" laden Sie das Bild als Datei hoch. Beste Resultate mit der Grösse 1324x240px, maximal 5 MB.
 
-![Dialog "Neue Taxonomieebene erstellen" mit den Feldern Pfad, Kennzeichen, Typ, Sortierung, Titel und Beschreibung sowie dem Abschnitt Bilder mit Teaserbild und Hintergrundbild](assets/modules_taxonomy_level_create_v1_de.png){ class="shadow lightbox" title="Dialog Neue Taxonomieebene erstellen" }
+### Struktur im Tab Ebenen {: #levels_structure}
 
 Der Tab "Ebenen" zeigt danach die hierarchische Struktur.
 
 ![Ausgeklappte Liste der Taxonomie ABC im Tab "Ebenen" mit den Spalten Ebene, Kennzeichen, Externe ID und Unterebenen](assets/modules_taxonomy_levels_overview_v1_de.png){ class="shadow lightbox" title="Tab Ebenen einer Taxonomie" }
+
+### Kompetenzen {: #competences}
 
 !!! tip "Kompetenzen"
     Öffnen Sie eine Taxonomieebene und weisen Sie Benutzer:innen Kompetenzen zu: die Kompetenzen Unterrichten, Haben und Ziel im Tab "Kompetenzen", die Kompetenz Verwalten im Tab "Verwaltung". Welche Rechte eine Kompetenz öffnet, beschreibt die Liste unten.

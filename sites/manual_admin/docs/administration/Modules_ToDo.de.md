@@ -1,29 +1,40 @@
 # Modul To-do {: #To-Do}
 
+Im Modul To-do legen Systemadministrator:innen fest, ob das persönliche Werkzeug "To-dos" zur Verfügung steht und wer To-dos erstellen, zuweisen und delegieren darf. Sie finden das Modul in der System-Administration unter:<br>
+`Administration > Module > To-do`
+
+## Steckbrief
+
+Name | To-do
+---------|----------
+Verfügbar seit | Release 18.1.1 (OO-7331)
+Voreinstellung | eingeschaltet
+Steuert | Das persönliche Werkzeug "To-dos" im persönlichen Menü: [Persönliche Werkzeuge: To-dos](../../manual_user/personal_menu/To-Dos.de.md)
+Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
 ## Aktivierung des Moduls {: #activation}
 
-Das Modul "To-do" als persönliches Werkzeug schalten Systemadministrator:innen ein.
+Alle Einstellungen des Moduls stehen im Abschnitt "Persönliches Werkzeug".
 
-![Modul To-do in der Modulliste einschalten und die Einstellungen für persönliche To-dos festlegen; Administration > Module > To-do](assets/todo_v1_de.png){ class="shadow lightbox" title="Seite To-do im Menü Module" }
+![Schalter Eingeschaltet auf Ein, darunter je drei Optionen für Erstellung, Zuweisung und Delegierung, gewählt ist jeweils Alle Benutzer:innen](assets/todo_v1_de.png){ class="shadow lightbox" title="Seite To-do im Menü Module" }
 
 ### Persönliches Werkzeug {: #personal_tool}
 
 #### Eingeschaltet {: #enabled}
 
-Schaltet das persönliche Werkzeug "To-do" für die OpenOlat-Instanz ein oder aus. Ist das Feld ausgeschaltet, steht das Werkzeug im persönlichen Menü nicht zur Verfügung, und die folgenden Felder sind ausgeblendet.
+Schaltet das persönliche Werkzeug "To-dos" im persönlichen Menü ein oder aus. Steht der Schalter auf "Aus", sind die folgenden Felder ausgeblendet.
 
 #### Erstellung persönlicher To-dos {: #create}
 
-Legt fest, wer eigene To-dos erstellen darf: alle Benutzer:innen, nur Autor:innen und Manager:innen, oder niemand (deaktiviert).
+Legt fest, wer eigene To-dos erstellen darf: alle Benutzer:innen, nur Autor:innen und Manager:innen, oder niemand (deaktiviert). Manager:innen sind hier Konten mit einer Verwaltungsrolle, etwa Benutzerverwalter:in, Lernressourcenverwalter:in, Kursplaner:in, Linienvorgesetzte:r oder Ausbildungsverantwortliche:r.
 
 #### Zuweisung an andere Benutzer:innen {: #assignee}
 
-Legt fest, welche Benutzer:innen als Empfänger:innen einer Zuweisung zur Auswahl stehen: alle Benutzer:innen, nur Gruppenkontakte, oder keine (deaktiviert).
+Legt fest, welche Benutzer:innen als Empfänger:innen einer Zuweisung zur Auswahl stehen: alle Benutzer:innen, nur Gruppenkontakte, oder keine (deaktiviert). Gruppenkontakte sind die Mitglieder der Gruppen, in denen die Person selbst Mitglied ist, soweit die Gruppe diese Mitglieder ihren Mitgliedern anzeigt.
 
 #### Delegierung an andere Benutzer:innen {: #delegatee}
 
-Legt fest, an welche Benutzer:innen ein To-do delegiert werden darf: an alle Benutzer:innen, nur an Gruppenkontakte, oder an keine (deaktiviert).
+Legt fest, an welche Benutzer:innen ein To-do delegiert werden darf: an alle Benutzer:innen, nur an [Gruppenkontakte](#assignee), oder an keine (deaktiviert).
 
 
 ## Weiterführende Informationen {: #further_information}

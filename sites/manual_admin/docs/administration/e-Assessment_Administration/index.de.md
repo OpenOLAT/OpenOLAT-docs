@@ -5,6 +5,13 @@
 Systemadministrator:innen richten im Menü e-Assessment der System-Administration die Werkzeuge rund um Bewertung und Prüfungen für die ganze Instanz ein. Sie finden das Menü in der System-Administration unter:<br>
 `Administration > e-Assessment`
 
+## Steckbrief
+
+Name | e-Assessment
+---------|----------
+Verfügbar seit | Release 12.2 (2017)
+
+---
 
 ## Menüpunkte {: #menu_items}
 

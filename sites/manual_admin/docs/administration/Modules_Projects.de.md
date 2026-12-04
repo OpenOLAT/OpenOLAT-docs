@@ -1,28 +1,32 @@
 # Modul Projekte {: #module_projects}
 
-[:octicons-tag-16:{ title="ab Release 18.0 (OO-6845)" }](https://track.frentix.com/issue/OO-6845)
-
 In der System-Administration unter `Administration > Module > Projekte` können Systemadministrator:innen
 
-* das Modul "Projekte" **aktivieren**
-* **Berechtigungen** für die projektübergreifenden Rollen vergeben (Organisationsrollen)
+* das Modul "Projekte" einschalten
+* im Abschnitt "Berechtigungen" festlegen, wer Projekte und Projektvorlagen erstellen darf
 
-![Aktivierung des Moduls Projekte und Berechtigungsvergabe für die projektübergreifenden Rollen](assets/projects_admin_v1_de.png){ class="shadow lightbox" title="Modul Projekte in der System-Administration" }
+![Schalter Modul "Projekte" eingeschaltet, Berechtigungen mit Alle oder Rollenspezifisch und den Rollen Administrator:in, Projektverwalter:in und Autor:in, darunter die Rollen und Berechtigungen](assets/projects_admin_v1_de.png){ class="shadow lightbox" title="Modul Projekte in der System-Administration" }
 
+## Steckbrief
+
+Name | Projekte
+---------|----------
+Verfügbar seit | Release 18.0 (OO-6845)
+Voreinstellung | eingeschaltet
+Steuert | Den Bereich "Projekte" in der Hauptnavigation: [Projekte: Überblick](../../manual_user/area_modules/Project_Overview/index.de.md)
+Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
 ## Einstellungen (Aktivierung des Moduls) {: #settings}
 
-Projekte können erst erstellt werden, wenn Systemadministrator:innen das Modul "Projekte" eingeschaltet haben.
+Mit dem Schalter Modul "Projekte" im Abschnitt "Einstellungen" schalten Systemadministrator:innen das Modul ein. Danach lassen sich Projekte erstellen.
 
 ## Berechtigungen {: #authorization}
 
-Als Systemadministrator:in bestimmen Sie, ob **alle registrierten OpenOlat-Benutzer:innen** oder nur **bestimmte Rollen** neue Projekte und Projektvorlagen erstellen dürfen. 
-
-Sollen nur bestimmte Rollen dieses Recht erhalten, können diese genauer spezifiziert werden.
+Als Systemadministrator:in bestimmen Sie unter "Projekte und Vorlagen hinzufügen erlauben für", ob alle registrierten OpenOlat-Benutzer:innen ("Alle") oder nur bestimmte Rollen ("Rollenspezifisch") neue Projekte und Projektvorlagen erstellen dürfen. Bei "Rollenspezifisch" wählen Sie unter "Rollen" die berechtigten Rollen aus: Administrator:in, Projektverwalter:in oder Autor:in.
 
 ## Rollen {: #roles}
 
-Als Systemadministrator:in sehen Sie hier neben den Autor:innen nur die beiden Systemrollen Projektverwalter:in und Administrator:in, weil es Rollen sind, die über mehrere Projekte hinweg agieren können (Organisationsrollen).
+Als Systemadministrator:in sehen Sie hier neben den Autor:innen nur die beiden Organisationsrollen Projektverwalter:in und Administrator:in, weil es Rollen sind, die über mehrere Projekte hinweg agieren können.
 
 Die übrigen Rollen und ihre Rechte werden im jeweiligen Projekt bestimmt.
 
@@ -38,7 +42,7 @@ Die übrigen Rollen und ihre Rechte werden im jeweiligen Projekt bestimmt.
 
 **Administrator:in**
 
-* Die systemweit gültige Rolle der Administratorin / des Administrators hat auf Projekte nur einen eingeschränkten Zugriff. Administrator:innen haben nur Einblick in ein Projekt, wenn sie auch Mitglied im Projekt sind. 
+* Gemeint ist die Organisationsrolle Administrator:in, nicht die Systemrolle Systemadministrator:in, die die System-Administration öffnet. Die Rolle Administrator:in hat auf Projekte nur einen eingeschränkten Zugriff. Administrator:innen haben nur Einblick in ein Projekt, wenn sie auch Mitglied im Projekt sind. 
 * Administrator:innen können sich zwar selbst zum Mitglied machen, aber das ist dann protokolliert. Auf diese Art soll missbräuchlicher Zugriff eingedämmt werden.
 
 
@@ -64,7 +68,7 @@ Innerhalb eines Projektes können verschiedene Rollen vergeben werden, die nur f
 
 **Teilnehmer:in (Projektmitarbeiter:in)**
 
-* Der Begriff **Teilnehmer:in** zeigt die Analogie zu Kursteilnehmer:innen.
+* Der Begriff "Teilnehmer:in" zeigt die Analogie zu Kursteilnehmer:innen.
 * Teilnehmer:innen können Termine, To-dos, Dateien usw. erstellen (alle Objekttypen in einem Projekt).
 * Für die Mitglieder und für das gesamte Projekt haben sie jedoch nur Leserecht.
 
@@ -103,7 +107,7 @@ Sollen auch Personen im Projekt mitarbeiten, die nicht in OpenOlat als Benutzer:
 
 
 
-!!! info "Hinweis"
+!!! info "Wichtig"
 
     "Externes Mitglied" ist keine Rolle. Ein externes Mitglied kann jede Rolle im Projekt erhalten, ausser Besitzer:in. Nur die Besitzer:innen dürfen das ganze Projekt löschen, und dieses Recht bleibt registrierten OpenOlat-Benutzer:innen vorbehalten.
 

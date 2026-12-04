@@ -1,12 +1,20 @@
 # Module Time periods {: #zeitabschnitte}
 
-
-## Time periods help with filtering and sorting [:octicons-tag-16:{ title="from Release 20.3 (OO-9218)" }](https://track.frentix.com/issue/OO-9218){:target="_blank"}
-
 If you plan courses in semesters, school years or quarters, set up these periods once, centrally, as time periods. Authors then choose a time period as the execution period of their course instead of entering the begin and end one by one, and the course lists can be sorted by the time period.
 
 System administrators switch on the "Time periods" module and set up the time periods there. You find it in the system administration under:<br>
 `Administration > Modules > Time periods`
+
+## Profile
+
+Name | Time periods
+---------|----------
+Available since | Release 9.0 (OO-623)
+Default setting | disabled
+Controls | The time period as the execution period of a course, see [Course Settings - Tab Execution](../../manual_user/learningresources/Course_Settings_Execution.md#execution_period)
+Specialty / Note | On instances operated by frentix, the default setting may differ. Up to release 20.0 the menu item was called "Semester terms" and could not be switched off. If time periods already exist at the update to release 20.1, OpenOlat switches the module on.
+
+## Time periods help with filtering and sorting [:octicons-tag-16:{ title="from Release 20.3 (OO-9218)" }](https://track.frentix.com/issue/OO-9218){:target="_blank"}
 
 ![Switch Module Time periods set to On, button Add time period, tabs All, Relevant, Default and Past, list with begin, end, default mark and number of uses](assets/Modules_Time_Period_v2_de.png){ class="shadow lightbox" title="Time periods page in the Modules menu" }
 
@@ -17,7 +25,7 @@ The time periods appear in the course lists as the column "Time period" and can 
 ![Time period column sorted in ascending order, the sort button carries the same criterion, next to it the columns Begin and End](assets/Modules_Time_Period_authoring_filter_v1_en.png){ class="shadow lightbox" title="Search tab in the Authoring area" }
 
 
-## Switching the module on and off {: #module_switch}
+## Switching the module on and off [:octicons-tag-16:{ title="from Release 20.1 (OO-8545)" }](https://track.frentix.com/issue/OO-8545){:target="_blank"} {: #module_switch}
 
 The switch Module "Time periods" decides whether courses can choose a time period as their execution period. If your organisation works without semesters or quarters, switch the module off and still see the begin and end of the courses in all lists.
 

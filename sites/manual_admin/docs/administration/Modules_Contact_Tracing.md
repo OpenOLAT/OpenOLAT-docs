@@ -1,15 +1,23 @@
 # Module Contact tracing {: #contact_tracing}
 
-With this module, OpenOlat supports contact tracing at the physical locations of an institution.
+With this module, OpenOlat supports contact tracing at the physical locations of an institution. System administrators open the "Contact tracing" module in the system administration under:<br>
+`Administration > Modules > Contact tracing`
 
+## Profile
+
+Name | Contact tracing
+---------|----------
+Available since | Release 15.3 (OO-4971)
+Default setting | disabled
+Controls | The registration of persons at locations via QR code and the report of these registrations, see [Overview and practical use](#overview_practical)
+Specialty / Note | On instances operated by frentix, the default setting may differ.
+
+## Overview and practical use {: #overview_practical}
 
 >  **Wikipedia:** _" In public health,  **contact tracing**  is the process of
 > identifying persons who may have come into contact with an infected person
 > ("contacts") and subsequent collection of further information about these
 > contacts._ _"_
-
-
-## Overview and practical use [:octicons-tag-16:{ title="from Release 15.3 (OO-4971)" }](https://track.frentix.com/issue/OO-4971){:target="_blank"} {: #overview_practical}
 
 The module "Contact tracing" works with the following five steps:
 
@@ -26,9 +34,6 @@ OpenOlat stores the data in accordance with data protection regulations and dele
 <iframe width="300" height="200" src="https://www.youtube.com/embed/4fO16U6iaiU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## Activation of the module {: #module_activation}
-
-System administrators open the "Contact tracing" module in the system administration under:<br>
-`Administration > Modules > Contact tracing`
 
 In the tab "Configuration" you activate the module with "Contact tracing enabled" and set the "Retention period" and the "Default duration of stay". In the section "Questionnaire" you define the optional and mandatory fields, in the section "Messages and texts" the texts "Registration intro", "Registration confirmation mail" and "QR code instructions".
 

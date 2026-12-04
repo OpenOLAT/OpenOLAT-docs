@@ -4,6 +4,17 @@ With this module, interested people also find your published learning resources 
 
 ![All settings of the module on one page: OAI-PMH interface with API end point, Identifier format and Set types, License as a restriction, Search Engine Optimization with Organisation name](assets/modules_oai_v2_de.png){ class="shadow lightbox" title="Page SEO / OAI-PMH metadata in the system administration · 2026.11.25" }
 
+You find the module in the system administration under:<br>
+`Administration > Modules > SEO / OAI-PMH metadata`
+
+## Profile
+
+Name | SEO / OAI-PMH metadata
+---------|----------
+Available since | Release 17.2 (OO-6579)
+Default setting | disabled
+Controls | The passing on of the metadata of published learning resources to portals, catalogues and search engines: [How can I have my courses found by search engines?](../../manual_how-to/oai_pmh/oai_pmh.md)
+Specialty / Note | On instances operated by frentix, the default setting may differ.
 
 ## Metadata prefix [:octicons-tag-16:{ title="from Release 17.2 (OO-6582)" }](https://track.frentix.com/issue/OO-6582) {: #metadataprefix}
 
@@ -54,12 +65,9 @@ Metadata | OAI OpenOlat | OAI Dublin Core
 ---
 
 
-## Administration [:octicons-tag-16:{ title="from Release 17.2 (OO-6579)" }](https://track.frentix.com/issue/OO-6579) {: #administration}
+## Administration {: #administration}
 
-You switch the module on in the system administration with the "OAI-PMH interface" switch, under:<br>
-`Administration > Modules > SEO / OAI-PMH metadata`
-
-On a new instance, the switch is off. Only when the interface is switched on does the page show the API end point and the sections "API configuration", "Restrictions" and "Search Engine Optimization".
+You switch the module on with the "OAI-PMH interface" switch, which is at the very top of the module page. On a new instance, the switch is off. Only when the interface is switched on does the page show the API end point and the sections "API configuration", "Restrictions" and "Search Engine Optimization".
 
 ### API end point [:octicons-tag-16:{ title="from Release 17.2 (OO-6580)" }](https://track.frentix.com/issue/OO-6580) {: #endpoint}
 
@@ -121,8 +129,7 @@ Search engines rely on the page title and the description of a page. A field for
 
 #### Organisation name {: #organisation_name }
 
-With this name, your organisation introduces itself in the [web catalog](Modules_Catalog_2.0.md#config_web-catalog), the catalog for visitors without login. It appears at the end of every page title, for example "Catalog | Your organisation", and in the descriptions of the start page, the search and the offers without their own text. When someone shares a link to the web catalog, it appears in the preview as the name of the website.
-
+With this name, your organisation introduces itself in the [web catalog](Modules_Catalog_2.0.md#config_web-catalog), the catalog for visitors without login. It appears at the end of every page title, for example "Catalog | Your organisation", and in the descriptions of the start page, the search and the offers without their own text. When someone shares a link to the web catalog, it appears in the preview as the name of the website.<br>
 If the field is left empty, page titles and descriptions carry no organisation name, and "OpenOlat" appears as the name of the website. The grey text in the empty field shows the name of the [default organisation](Modules_Organisations.md#edit_metadata), that is the organisation whose "Identifier" field has the value "default-org". It only serves as a suggestion and is not saved. Only as the provider in the [structured data of an offer](#web_catalog_course_code) does OpenOlat then use the name of the default organisation.
 
 ### Page titles and link preview in the web catalog [:octicons-tag-16:{ title="from Release 21.1.3 (OO-10078)" }](https://track.frentix.com/issue/OO-10078){:target="_blank"} {: #web_catalog_preview}
@@ -160,18 +167,18 @@ The reference of an [implementation](../../manual_user/area_modules/Course_Plann
 
 **Mentioned on this page**<br>
 [Open Archives website >](https://www.openarchives.org)<br>
-[Licenses >](Licenses.md)<br>
+[How can I have my courses found by search engines? >](../../manual_how-to/oai_pmh/oai_pmh.md)<br>
 [Course settings - Tab Share >](../../manual_user/learningresources/Course_Settings_Share/index.md)<br>
+[Licenses >](Licenses.md)<br>
 [indexNow >](https://www.indexnow.org/index)<br>
-[Module Organisations >](Modules_Organisations.md)<br>
 [Module Catalog >](Modules_Catalog_2.0.md)<br>
+[Module Organisations >](Modules_Organisations.md)<br>
 [Module Taxonomy >](Modules_Taxonomy.md)<br>
 [Customizing: Language adaptation tool >](Customizing_Language_Adaption_Tool.md)<br>
 [Customizing: Layout >](Customizing_Layout.md)<br>
 [Course Planner: Implementations >](../../manual_user/area_modules/Course_Planner_Implementations.md)
 
 **Further reading**<br>
-[How can I have my courses found by search engines? >](../../manual_how-to/oai_pmh/oai_pmh.md)<br>
 [Externally available catalog >](../../manual_user/area_modules/catalog2.0_web.md)
 
 [To the top of the page ^](#oai_pmh)

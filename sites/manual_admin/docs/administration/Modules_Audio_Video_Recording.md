@@ -3,46 +3,52 @@
 Here system administrators switch on or off the audio and video recordings that are possible at various places in OpenOlat. You find the settings in the system administration under:<br>
 `Administration > Modules > Audio/video recording`
 
-If an external service is set up for the conversion, it converts the recorded audio and video data automatically in the background into a format that is compatible with most browsers. The page then shows this note, and "Video conversion mode" and "Audio conversion mode" cannot be changed. Otherwise the conversion can be switched on locally on the server, as described below.
+## Profile
 
-## Recording configuration {: #recording_config}
+Name | Audio/video recording
+---------|----------
+Available since | Release 17.1.2 (OO-6540)
+Default setting | video recording enabled, audio recording disabled
+Controls | Recording video and audio directly in the browser, see [Video Recording](../../manual_user/basic_concepts/Video_Recording.md)
+Specialty / Note | On instances operated by frentix, the default setting may differ.
 
-### Enable video recording
+## Tab Recording configuration {: #recording_config}
 
-When you enable the video recording, users can record their own video in many places where video is used, such as in tasks or group tasks.
+If an external service is set up for the conversion, it converts the recorded audio and video data automatically in the background into a format that is compatible with most browsers. The page then shows the note "The recorded audio and video will be automatically converted to a format compatible with most browsers in the background and by an external service.", and "Video conversion mode" and "Audio conversion mode" cannot be changed. Otherwise you choose the mode yourself, as described below.
 
-### Enable audio recording
+### Enable video recording {: #enable_video}
 
-When you enable the audio recording, users can record their own audio in many places where audio is used, such as in tasks or group tasks.
+If "Enable video recording" is switched on, users can record their own videos in many places where videos are used, for example in tasks or group tasks.
 
-### Enable local video conversion
+### Enable audio recording {: #enable_audio}
 
-Video files recorded in web browsers are often not in a format that can be used on other browsers. This requires the conversion of videos from the original format to a format that works on all browsers. MP4 using the H.264 codec for video and the AAC codec for audio is a format that satisfies this requirement.
+If "Enable audio recording" is switched on, users can record their own audio in many places where audio is used, for example in tasks or group tasks.
 
-It is possible to perform this conversion directly on the server running OpenOlat using the tool **HandBrakeCLI**. You can only enable this option if HandBrakeCLI is installed on the server and available via the default path.
+### Video conversion mode [:octicons-tag-16:{ title="from Release 20.2.2 (OO-9141)" }](https://track.frentix.com/issue/OO-9141){:target="_blank"} {: #video_conversion_mode}
 
-For information on how to install HandBrakeCLI locally, see the chapter [HandBrakeCLI](../installation/handBrakeCli.md).
+Video files recorded in web browsers are often not in a format that other browsers can play. OpenOlat therefore converts them into a format that works in all browsers: MP4 with the codec H.264 for video and the codec AAC for audio. In the field "Video conversion mode" you choose how this happens:
 
-### Enable local audio conversion
+- "Disabled": OpenOlat does not convert the video recordings.
+- "Local": OpenOlat converts with the tool HandBrakeCLI directly on the server that runs OpenOlat. The field "HandBrakeCLI" shows the path to the tool. If HandBrakeCLI cannot be started, OpenOlat reports "The local video conversion is not possible". How to install HandBrakeCLI is described on the page [HandBrakeCLI](../installation/handBrakeCli.md).
+- "Service": A conversion service takes over the conversion. You enter its address in the mandatory field "Video conversion service URL".
 
-Audio files recorded in web browsers are often not in a format that can be used on other browsers. This requires the conversion of audio files from the original format to a format that works on all browsers. **m4a** using the **aac** codec is a format that satisfies this requirement.
+### Audio conversion mode [:octicons-tag-16:{ title="from Release 20.2.2 (OO-9141)" }](https://track.frentix.com/issue/OO-9141){:target="_blank"} {: #audio_conversion_mode}
 
-It is possible to perform this conversion directly on the server running OpenOlat using the tool **ffmpeg**. You can only enable this option if ffmpeg is installed on the server and available via the default path.
+Audio files recorded in web browsers are often not in a format that other browsers can play. OpenOlat therefore converts them into the format m4a with the codec AAC, which works in all browsers. In the field "Audio conversion mode" you choose how this happens:
 
-For information on how to install ffmpeg locally, see the chapter [ffmpeg](../installation/ffmpeg.md).
+- "Disabled": OpenOlat does not convert the audio recordings.
+- "Local": OpenOlat converts with the tool ffmpeg directly on the server that runs OpenOlat. The field "ffmpeg" shows the path to the tool. If ffmpeg cannot be started, OpenOlat reports "The local audio conversion is not possible." How to install ffmpeg is described on the page [ffmpeg](../installation/ffmpeg.md).
+- "Service": A conversion service takes over the conversion. You enter its address in the mandatory field "Audio conversion service URL".
 
-## Conversion jobs {: #conversion_jobs}
+## Tab Conversion jobs {: #conversion_jobs}
 
-This section contains audio and video files that are waiting to be converted or that failed to be converted successfully.
+This tab contains audio and video files that are waiting for a conversion or whose conversion failed.
 
 ## Further information {: #further_information}
 
-**Mentioned on this page**<br>
+[Video Recording >](../../manual_user/basic_concepts/Video_Recording.md)<br>
 [HandBrakeCLI >](../installation/handBrakeCli.md)<br>
-[ffmpeg >](../installation/ffmpeg.md)
-
-**Further reading**<br>
-[Module Video >](Modules_Video.md)<br>
-[Video Recording >](../../manual_user/basic_concepts/Video_Recording.md)
+[ffmpeg >](../installation/ffmpeg.md)<br>
+[Module Video >](Modules_Video.md)
 
 [To the top of the page ^](#module_audio_video_recording)

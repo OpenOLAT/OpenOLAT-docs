@@ -15,6 +15,13 @@ Siehe auch [Dateien und Ordner](Files_and_Folders.de.md#files_and_folders_quotas
 
 ---
 
+## Steckbrief
+
+Name | Media Center
+---------|----------
+Verfügbar seit | Release 18.0 (2023)
+Steuert | Lizenzpflicht, Taxonomien und Freigaben der Medien im [Media Center](../../manual_user/personal_menu/Media_Center.de.md)
+
 
 ## Lizenzen {: #licences}
 

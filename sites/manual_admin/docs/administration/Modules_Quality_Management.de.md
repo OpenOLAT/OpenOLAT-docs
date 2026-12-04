@@ -1,9 +1,18 @@
 # Modul Qualitätsmanagement {: #Modules_Quality_Management}
 
-Mit dem Qualitätsmanagement planen Qualitätsverwalter:innen Datenerhebungen, werten sie aus und leiten Massnahmen ab. Das Modul ist standardmässig ausgeschaltet. Systemadministrator:innen schalten es in der System-Administration ein und legen dort die zugehörigen Optionen fest:<br>
+Mit dem Qualitätsmanagement planen Qualitätsverwalter:innen Datenerhebungen, werten sie aus und leiten Massnahmen ab. Systemadministrator:innen schalten es in der System-Administration ein und legen dort die zugehörigen Optionen fest:<br>
 `Administration > Module > Qualitätsmanagement`
 
-![Schalter für Modul, Verbesserungsvorschlag, Datenerhebungsvorschau und Massnahmen To-Dos, dazu E-Mail-Felder für Absender und Empfänger](assets/modules_quality_management_v1_de.png){ class="shadow lightbox" title="Modul Qualitätsmanagement in der System-Administration" }
+![Vier Abschnitte mit je einer Checkbox: Qualitätsmanagement, Verbesserungsvorschlag, Datenerhebungsvorschau und Massnahmen To-dos, dazu Felder für Absender und Empfänger der E-Mails](assets/modules_quality_management_v1_de.png){ class="shadow lightbox" title="Modul Qualitätsmanagement in der System-Administration" }
+
+## Steckbrief
+
+Name | Qualitätsmanagement
+---------|----------
+Verfügbar seit | Release 13.0 (OO-3304)
+Voreinstellung | ausgeschaltet
+Steuert | Den Bereich "Qualitätsmanagement" mit Datenerhebungen, Auswertungen und Massnahmen: [Qualitätsmanagement: Übersicht](../../manual_user/area_modules/Quality_Management/index.de.md)
+Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
 ## Einstellungen Qualitätsmanagement {: #settings_qm}
 
@@ -28,9 +37,11 @@ Mit der Datenerhebungsvorschau sehen die Verantwortlichen eines Kurses früh, we
 * in Produkten
 * im Modul "Qualitätsmanagement"
 
-Im Kurs erscheint im Menü der Kurs-Administration der Eintrag "Datenerhebungsvorschau" für Besitzer:innen und Betreuer:innen des Kurses sowie für Administrator:innen, Lernressourcenverwalter:innen und Principals. Dort sehen sie die geplanten Erhebungen, die diesen Kurs betreffen. Besitzer:innen, Administrator:innen und Lernressourcenverwalter:innen verschieben dort den Beginn einer geplanten Erhebung (das Ende verschiebt sich mit) oder setzen den Kurs auf die Negativliste des Generators. Für Betreuer:innen und Principals ist die Vorschau rein informativ. Setzt eine Qualitätsverwalter:in in einem Datenerhebungsgenerator das Häkchen bei "Nur Qualitätsverwalter:innen können bearbeiten", sind dessen geplante Erhebungen im Kurs für alle nur noch zu sehen.
+Geplante Erhebungen legt ein Datenerhebungsgenerator an: eine Regel, die Datenerhebungen selbständig erstellt, sobald ein Ereignis eintritt, zum Beispiel das Ende eines Kurses ([Datenerhebungsgeneratoren](../../manual_user/area_modules/Quality_Management_Data_Collection_Generators.de.md#QMgenerator_function)). Die Negativliste eines Generators führt die Kurse und Durchführungen, die er übergehen soll.
 
-Siehe [Benutzerhandbuch](../../manual_user/learningresources/Data_Collection_Previews.de.md)
+Im Kurs erscheint im Menü der Kurs-Administration der Eintrag "Datenerhebungsvorschau" für Besitzer:innen und Betreuer:innen des Kurses sowie für Administrator:innen, Lernressourcenverwalter:innen und Principals (Organisationsrolle mit lesendem Zugriff auf die Objekte ihrer Organisation). Dort sehen sie die geplanten Erhebungen, die diesen Kurs betreffen. Besitzer:innen, Administrator:innen und Lernressourcenverwalter:innen verschieben dort den Beginn einer geplanten Erhebung (das Ende verschiebt sich mit) oder setzen den Kurs auf die Negativliste des Generators. Für Betreuer:innen und Principals ist die Vorschau rein informativ. Setzt eine Qualitätsverwalter:in in einem Datenerhebungsgenerator das Häkchen bei "Nur Qualitätsverwalter:innen können bearbeiten", sind dessen geplante Erhebungen im Kurs für alle nur noch zu sehen.
+
+Wie die Vorschau im Kurs aussieht, beschreibt die Seite [Datenerhebungsvorschau](../../manual_user/learningresources/Data_Collection_Previews.de.md) im Benutzerhandbuch.
 
 Ausserdem kann die Datenerhebungsvorschau in Produkten im Course Planner aufgerufen werden und zeigt dort alle Erhebungen, die eines der Elemente des Produkts betreffen.
 
@@ -39,9 +50,9 @@ Die Datenerhebungsvorschau im Modul "Qualitätsmanagement" bezieht sich auf alle
 
 ## Massnahmen To-dos [:octicons-tag-16:{ title="ab Release 18.0 (OO-6781)" }](https://track.frentix.com/issue/OO-6781) {: #to_do}
 
-In OpenOlat können an verschiedenen Stellen To-dos erstellt werden (Projekte, Aufgaben, usw.). Im Qualitätsmanagement redet man in der Regel eher von "Massnahmen" als Reaktion auf Erkenntnisse aus einer oder mehreren Erhebungen. Eine "Massnahme" im Qualitätsmanagement ist ein To-do. 
+In OpenOlat können an verschiedenen Stellen To-dos erstellt werden (Projekte, Aufgaben, usw.). Im Qualitätsmanagement heissen sie Massnahmen: Reaktionen auf Erkenntnisse aus einer oder mehreren Erhebungen. Eine Massnahme im Qualitätsmanagement ist ein To-do.
 
-Ist die Checkbox "Massnahmen To-dos" gesetzt, können Qualitätsverwalter:innen To-dos (Massnahmen) erstellen. Standardmässig ist sie nicht gesetzt.
+Ist die Checkbox "Massnahmen To-dos" gesetzt, können Qualitätsverwalter:innen To-dos (Massnahmen) erstellen. Standardmässig ist sie nicht gesetzt. Die Checkbox wirkt unabhängig vom persönlichen Werkzeug "To-dos", das Sie im [Modul To-do](Modules_ToDo.de.md) steuern.
 
 
 ## Aktivierung des Bereichs {: #site_activation}
@@ -56,6 +67,7 @@ Setzen Sie im Tab "Reihenfolge" in der Zeile "Qualitätsmanagement" die Checkbox
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Qualitätsmanagement: Übersicht >](../../manual_user/area_modules/Quality_Management/index.de.md)<br>
 [Datenerhebungsvorschau >](../../manual_user/learningresources/Data_Collection_Previews.de.md)<br>
 [Bereiche und Module >](../../manual_user/area_modules/index.de.md)
 

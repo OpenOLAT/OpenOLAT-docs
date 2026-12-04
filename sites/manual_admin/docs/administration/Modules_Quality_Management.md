@@ -1,9 +1,18 @@
 # Module Quality management {: #Modules_Quality_Management}
 
-With quality management, quality managers plan data collections, analyse them and derive measures. The module is switched off by default. System administrators switch it on in the system administration and set the related options there:<br>
+With quality management, quality managers plan data collections, analyse them and derive measures. System administrators switch it on in the system administration and set the related options there:<br>
 `Administration > Modules > Quality management`
 
-![Switches for module, suggestion for improvement, data collection preview and action to-dos, plus email fields for sender and recipient](assets/modules_quality_management_v1_de.png){ class="shadow lightbox" title="Quality management module in the system administration" }
+![Four sections with one checkbox each: Quality management, Suggestion for improvement, Data collections previews and Action to-dos, plus fields for sender and recipients of the emails](assets/modules_quality_management_v1_de.png){ class="shadow lightbox" title="Quality management module in the system administration" }
+
+## Profile
+
+Name | Quality management
+---------|----------
+Available since | Release 13.0 (OO-3304)
+Default setting | disabled
+Controls | The "Quality management" site with data collections, analyses and measures: [Quality Management: Overview](../../manual_user/area_modules/Quality_Management/index.md)
+Specialty / Note | On instances operated by frentix, the default setting may differ.
 
 ## Configuration quality management {: #settings_qm}
 
@@ -26,9 +35,11 @@ With the data collection preview, the people in charge of a course see early whi
 * in products
 * in the "Quality management" module
 
-In the course, the entry "Data collection previews" appears in the menu of the course administration for owners and coaches of the course as well as for administrators, learning resource managers and principals. There they see the planned data collections that relate to this course. Owners, administrators and learning resource managers move the start of a planned data collection there (the end moves along) or put the course on the negative list of the generator. For coaches and principals, the preview is purely informative. If a quality manager ticks "Only quality managers can edit" in a data collection generator, its planned data collections can only be viewed in the course by everyone.
+Planned data collections are created by a data collection generator: a rule that creates data collections on its own as soon as an event occurs, for example the end of a course ([Data collection generators](../../manual_user/area_modules/Quality_Management_Data_Collection_Generators.md#QMgenerator_function)). The negative list of a generator holds the courses and implementations it is to skip.
 
-See [User manual](../../manual_user/learningresources/Data_Collection_Previews.md)
+In the course, the entry "Data collection previews" appears in the menu of the course administration for owners and coaches of the course as well as for administrators, learning resource managers and principals (organisation role with read access to the objects of their organisation). There they see the planned data collections that relate to this course. Owners, administrators and learning resource managers move the start of a planned data collection there (the end moves along) or put the course on the negative list of the generator. For coaches and principals, the preview is purely informative. If a quality manager ticks "Only quality managers can edit" in a data collection generator, its planned data collections can only be viewed in the course by everyone.
+
+What the preview looks like in the course is described on the page [Data collection preview](../../manual_user/learningresources/Data_Collection_Previews.md) in the user manual.
 
 In addition, the data collection preview can be called up in products in the Course Planner and shows all data collections that relate to one of the elements of the product.
 
@@ -36,9 +47,9 @@ The data collection preview in the "Quality management" module refers to all pla
 
 ## Action to-dos [:octicons-tag-16:{ title="from Release 18.0 (OO-6781)" }](https://track.frentix.com/issue/OO-6781) {: #to_do}
 
-To-dos can be created in various places in OpenOlat (projects, tasks, etc.). In quality management, we tend to talk about "measures" as a reaction to findings from a survey. A "measure" in quality management is a to-do.
+To-dos can be created in various places in OpenOlat (projects, tasks, etc.). In quality management they are called measures: reactions to findings from one or more data collections. A measure in quality management is a to-do.
 
-If the "Action to-dos" checkbox is selected, quality managers can create to-dos (measures). By default it is not selected.
+If the "Action to-dos" checkbox is selected, quality managers can create to-dos (measures). By default it is not selected. The checkbox works independently of the user tool "To-dos", which you control in the [To-do module](Modules_ToDo.md).
 
 ## Activation of Site {: #site_activation}
 
@@ -52,6 +63,7 @@ In the tab "Order", in the row "Quality management", set the checkbox in the col
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Quality Management: Overview >](../../manual_user/area_modules/Quality_Management/index.md)<br>
 [Data collection preview >](../../manual_user/learningresources/Data_Collection_Previews.md)<br>
 [Sites and modules >](../../manual_user/area_modules/index.md)
 

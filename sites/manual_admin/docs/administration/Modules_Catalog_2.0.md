@@ -1,17 +1,26 @@
 # Module Catalog {: #modul_catalog}
 
-## Tab Settings [:octicons-tag-16:{ title="from Release 17.0 (OO-6145)" }](https://track.frentix.com/issue/OO-6145) {: #tab_settings}
-
 System administrators define here whether users see a catalog and which one. The setting is located in the system administration under:<br>
 `Administration > Modules > Catalog > Tab "Settings"`
+
+## Profile
+
+Name | Catalog
+---------|----------
+Available since | Release 17.0 (OO-6145)
+Default setting | Catalog V2
+Controls | Which catalog users see: [Catalog 2.0](../../manual_user/area_modules/catalog2.0/index.md)
+Specialty / Note | On instances operated by frentix, the default setting may differ.
+
+## Tab Settings {: #tab_settings}
 
 Under Module "Catalog" three options are available: "No catalog", "Catalog V1" and "Catalog V2". Depending on the choice, different additional tabs appear.
 
 On a new installation, Catalog V2 is preset, and Catalog V1 including its catalog administration is switched off. After an update from an older version, the existing setting remains. [:octicons-tag-16:{ title="from Release 21.0 (OO-9562)" }](https://track.frentix.com/issue/OO-9562)
 
-If [Catalog V2](#config_catalog_v2) is activated, additional settings appear: the selection of the [Taxonomy](Modules_Taxonomy.md) for the catalog, the option "Taxonomy editable by" with the role Learning resource manager, the switch "Sorting by priority" and the switch [Web catalog](#config_web-catalog).
+If [Catalog V2](#config_catalog_v2) is activated, additional settings appear: under "Taxonomy", the [taxonomies](Modules_Taxonomy.md) of the catalog as links (you select them in the [Learning resource module](Modules_Learning_Resource.md#taxonomy)), the option "Taxonomy editable by" with the role Learning resource manager, the switch "Sorting by priority" and the switch [Web catalog](#config_web-catalog).
 
-The switch "Sorting by priority" adds a sort button to the lists of the catalog. Its default criterion "Relevance" orders the offers first by their priority, then by start date, end date and title. The page [Catalog 2.0: Sorting/order](../../manual_user/area_modules/catalog2.0_sort_offers.md#sorting_microsites_by_priority) describes the effect. [:octicons-tag-16:{ title="from Release 20.2 (OO-9039)" }](https://track.frentix.com/issue/OO-9039)
+The switch "Sorting by priority" adds a sort button to the lists of the catalog. Its default criterion "Relevance" orders the offers first by their priority, then by start date, end date and title. The page [Catalog 2.0 - Sorting/order](../../manual_user/area_modules/catalog2.0_sort_offers.md#sorting_microsites_by_priority) describes the effect. [:octicons-tag-16:{ title="from Release 20.2 (OO-9039)" }](https://track.frentix.com/issue/OO-9039)
 
 ![Highlighted switch Sorting by priority with Catalog V2 active, web catalog switched on](assets/modules_catalog_tab_settings_v2_en.png){ class="shadow lightbox" title="Settings tab in the Catalog module" }
 
@@ -80,16 +89,10 @@ The offers of this launcher appear in random order.
 
 #### Launcher type "Taxonomy level"
 
-Taxonomy launchers use the subjects of the catalog and show taxonomy levels instead of individual courses and learning resources. Each taxonomy level works like a folder that holds the learning resources.
-
-A click on a taxonomy level in the launcher opens its microsite. It lists all courses classified under this taxonomy level, and the levels of the taxonomy below it.
-
-OpenOlat selects the offers automatically according to the taxonomy level and sorts them alphabetically.
-
-When configuring this launcher, you use the "Type" field [:octicons-tag-16:{ title="from Release 21.0 (OO-9431)" }](https://track.frentix.com/issue/OO-9431){:target="_blank"} to define what the launcher refers to:
-
-* **Taxonomy:** Selection of a taxonomy from the taxonomies available for the catalog.
-* **Taxonomy level:** Selection of a specific taxonomy level.
+Taxonomy launchers use the subjects of the catalog. A subject is a taxonomy level that is assigned to a learning resource in its metadata ([Metadata, subject](../../manual_user/area_modules/catalog2.0_angebote.md#offer_metadata)). Taxonomy launchers show taxonomy levels instead of individual courses and learning resources. Each taxonomy level works like a folder that holds the learning resources. A click on a taxonomy level in the launcher opens its microsite, a page of the catalog of its own for this level. It lists all courses classified under this taxonomy level, and the levels of the taxonomy below it. OpenOlat selects the offers automatically according to the taxonomy level and sorts them alphabetically.<br>
+When configuring this launcher, you use the "Type" field to define what the launcher refers to: [:octicons-tag-16:{ title="from Release 21.0 (OO-9431)" }](https://track.frentix.com/issue/OO-9431){:target="_blank"}<br>
+**Taxonomy level:** Selection of a specific taxonomy level. The launcher shows the levels directly below the selected level.<br>
+**Taxonomy:** Selection of a taxonomy from the taxonomies available for the catalog. The launcher shows the top levels of the selected taxonomy.
 
 #### Launcher type "Selected learning resources"
 
@@ -158,11 +161,11 @@ Users with this right cannot:
 ---
 
 
-### Creation of suitable image material for the catalog {: #pictures_for_the_catalog}
+## Creation of suitable image material for the catalog {: #pictures_for_the_catalog}
 
 So that images in the catalog are not cropped in the wrong place, choose size and crop to match their place. The following sections give the image sizes and show what OpenOlat does with other dimensions. Place the schemas as a guide over your image in your graphics program to choose the right crop.
 
-#### Background images
+### Background images {: #background_images}
 
 Image dimensions of 1324 x 240 px are recommended for the backgrounds of the taxonomy subpages and the launch page. The maximum file size for the upload is 2.0 MB for the launch page and 5.0 MB for a taxonomy level. If the image is higher than 240 px, OpenOlat takes a suitable section from the centre. You upload the background image of a taxonomy level in the catalog management at the level in the "Metadata" tab in the "Background image" field. The background image for the launch page is in the "Layout" tab.
 
@@ -176,7 +179,7 @@ The crop guides show which section of the image OpenOlat displays on a mobile ph
 
 ![Crop guide for the taxonomy background image: full width 1324x240 px, mobile crop 340x240 px, laptop crop 1024x240 px, semi-transparent text bar top left](assets/catalog_background_taxonomy.png){ class="shadow lightbox" title="Background image of a taxonomy level" }
 
-#### Taxonomy launcher images
+### Taxonomy launcher images {: #taxonomy_launcher_images}
 
 Whether the tiles of a taxonomy launcher are rectangular or square, you define in the "Layout" tab under "Style taxonomy level launchers". Rectangular tiles have an aspect ratio of 2.4 to 1, an image of 240 x 100 px gives the best results. Square tiles have an aspect ratio of 1 to 1. You upload the image of a taxonomy level in the catalog management at the level in the "Metadata" tab in the "Teaser image" field. A semi-transparent bar with the title of the level lies over the bottom edge of the image.
 
@@ -188,7 +191,7 @@ Whether the tiles of a taxonomy launcher are rectangular or square, you define i
 
 ![Schema of the square tile with semi-transparent title bar at the bottom](assets/catalog_taxteaser_square.png){ class="shadow lightbox" title="Square tile of a taxonomy level" }
 
-#### Course images
+### Course images {: #course_images}
 
 You set course images directly in the course. They should not exceed the dimensions 570 x 380 px, otherwise OpenOlat also takes a suitable section from the centre here.
 
@@ -217,14 +220,15 @@ You enter the name of your organisation for the page titles of the web catalog i
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Catalog 2.0: Overview >](../../manual_user/area_modules/catalog2.0/index.md)<br>
 [Module Taxonomy >](Modules_Taxonomy.md)<br>
-[Catalog 2.0: Sorting/order >](../../manual_user/area_modules/catalog2.0_sort_offers.md)<br>
+[Catalog 2.0 - Sorting/order >](../../manual_user/area_modules/catalog2.0_sort_offers.md)<br>
 [Sites and modules >](../../manual_user/area_modules/index.md)<br>
 [Roles and Rights: Which roles are available? >](../../manual_user/basic_concepts/Roles/index.md)<br>
 [Module SEO / OAI-PMH metadata >](Modules_OAI.md)
 
 **Further reading**<br>
-[Catalog 2.0: Overview >](../../manual_user/area_modules/catalog2.0/index.md)<br>
-[Module Learning Resource >](Modules_Learning_Resource.md)
+[Module Learning resource >](Modules_Learning_Resource.md)<br>
+[Modules: Overview >](Modules/index.md)
 
 [To the top of the page ^](#modul_catalog)

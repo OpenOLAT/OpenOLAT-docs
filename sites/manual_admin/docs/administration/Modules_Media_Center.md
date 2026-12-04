@@ -15,6 +15,13 @@ See also [Files and folders](Files_and_Folders.md#files_and_folders_quotas).<br>
 
 ---
 
+## Profile
+
+Name | Media Center
+---------|----------
+Available since | Release 18.0 (2023)
+Controls | Licence requirement, taxonomies and shares of the media in the [Media Center](../../manual_user/personal_menu/Media_Center.md)
+
 ## Licenses {: #licences}
 
 If every new medium in the Media Center must carry licence information, make the licence a mandatory field here. To do so, activate the checkbox "Force license check on new media". It takes effect when the Media Center is selected under "Activate licenses in" in the System Administration under `Administration > Core functions > Licenses`.

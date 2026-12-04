@@ -1,8 +1,15 @@
-# Module Course elements [:octicons-tag-16:{ title="from Release 18.2 (OO-7031)" }](https://track.frentix.com/issue/OO-7031){:target="_blank"} {: #course_elements}
+# Module Course elements {: #course_elements}
 
 For the course elements "Task", "Grouptask", "Participant Folder", "Test" and "Survey", you define here the values with which they start when authors newly insert them into a course. This way authors do not have to set the settings that are usual in your organisation in each course element themselves. Existing course elements keep their values.
 
 The list in the system administration under `Administration > Modules > Course elements` shows the course elements with their functional group. The column "Enabled" only shows whether a course element is switched on. If a course element has adjustable defaults, the column "Info" opens its manual page, and the column "Settings" contains the link "Edit". In each set of defaults, "Reset all values to default" restores the values set by default.
+
+## Profile
+
+Name | Course elements
+---------|----------
+Available since | Release 18.2 (OO-7031)
+Controls | Start values of new course elements "Task", "Grouptask", "Participant Folder", "Test" and "Survey", for example in the tab "Workflow" when [setting up a task](../../manual_user/learningresources/Course_Element_Task/Task_Setup.md#workflow)
 
 ## Course elements "Task" and "Grouptask" {: #course_element_task}
 

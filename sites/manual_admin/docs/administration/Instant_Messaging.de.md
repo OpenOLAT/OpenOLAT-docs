@@ -2,14 +2,22 @@
 
 Mit dem Instant-Messaging schalten Sie die Funktionen "Chat" und
 "Kurznachrichten" frei und legen fest, wer wen kontaktieren kann. Die
-Einstellungen dazu finden Sie in der System-Administration unter:<br>
+System-Administration erreichen Systemadministrator:innen. Wie Rollen
+vergeben werden, beschreibt
+[Rollen zuweisen](../usermanagement/Assign_roles.de.md). Die Einstellungen
+finden Sie in der System-Administration unter:<br>
 `Administration > Module > Instant-Messaging`
 
-Die System-Administration erreichen Systemadministrator:innen. Wie Rollen
-vergeben werden, beschreibt
-[Rollen zuweisen](../usermanagement/Assign_roles.de.md).
+## Steckbrief
 
-### Instant-Messaging Modul [:octicons-tag-16:{ title="ab Release 8.4 (OO-448)" }](https://track.frentix.com/issue/OO-448) {: #im_module }
+Name | Instant-Messaging
+---------|----------
+Verfügbar seit | Release 8.4 (OO-448)
+Voreinstellung | eingeschaltet
+Steuert | Den [Chat](../../manual_user/basic_concepts/Chat.de.md) und die Kurznachrichten zwischen Benutzer:innen
+Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
+
+## Instant-Messaging Modul {: #im_module }
 
 Hier entscheiden Sie, ob Chat und Kurznachrichten in OpenOlat überhaupt zur
 Verfügung stehen.
@@ -20,7 +28,7 @@ Mit dieser Einstellung schalten Sie die gesamte Instant-Messaging-Funktionalitä
 ein und aus. Ist sie ausgeschaltet, sind Chat und Kurznachrichten deaktiviert,
 und alle weiteren Einstellungen dieser Seite lassen sich nicht bearbeiten.
 
-### Chaträume {: #chat_rooms }
+## Chaträume {: #chat_rooms }
 
 Hier legen Sie fest, ob Gruppen und Kurse einen eigenen Chatraum erhalten
 können, in dem sich alle Mitglieder gemeinsam austauschen.
@@ -41,7 +49,7 @@ Kurs einen Chatraum konfigurieren. Die beiden Einstellungen "Anonyme Teilnahme
 ermöglichen" und "Anonym als Standardeinstellung" wirken im Kurs gleich wie in
 der Gruppe.
 
-### Kurznachrichten an einzelne Personen {: #direct_messages }
+## Kurznachrichten an einzelne Personen {: #direct_messages }
 
 Hier legen Sie fest, wen Benutzer:innen direkt anschreiben können, was sie vom
 Status der anderen sehen und mit welchen Standardwerten neue Benutzer:innen
@@ -84,21 +92,23 @@ Mit dieser Einstellung legen Sie fest, ob die persönliche Einstellung
 "Kurznachrichten von allen Benutzer:innen empfangen" für neue Benutzer:innen
 eingeschaltet ist. Voreingestellt ist sie eingeschaltet.
 
-OpenOlat übernimmt die beiden Standardwerte beim ersten Login einer Person mit
+### Wann die Standardwerte gelten {: #default_values_applied }
+
+OpenOlat übernimmt die beiden Standardwerte "Standardstatus für neue
+Benutzer:innen" und "Kurznachrichten von allen Benutzer:innen empfangen
+(Standard)" beim ersten Login einer Person mit
 eingeschaltetem Instant-Messaging in deren persönliche Einstellungen für Chat
 und Kurznachrichten. Eine spätere Änderung der Standardwerte gilt deshalb nur
 für Personen, für die noch keine persönlichen Einstellungen gespeichert sind.
 Jede Person kann ihre Einstellungen danach selbst anpassen:<br>
 [Persönliche Konfiguration: Einstellungen](../../manual_user/personal_menu/Settings.de.md)
 
-Weitere Informationen zur Anwendung des Instant-Messaging Moduls finden Sie hier: [Chat](../../manual_user/basic_concepts/Chat.de.md)
-
 ## Weiterführende Informationen {: #further_information}
 
 [Rollen zuweisen >](../usermanagement/Assign_roles.de.md)<br>
+[Chat >](../../manual_user/basic_concepts/Chat.de.md)<br>
 [Gruppenadministration >](../../manual_user/groups/Group_Administration/index.de.md)<br>
 [Persönliche Konfiguration: Einstellungen >](../../manual_user/personal_menu/Settings.de.md)<br>
-[Chat >](../../manual_user/basic_concepts/Chat.de.md)<br>
 [Gruppenwerkzeuge >](../../manual_user/groups/Using_Group_Tools.de.md)<br>
 [Toolbar >](../../manual_user/learningresources/Course_Settings_Toolbar.de.md)
 

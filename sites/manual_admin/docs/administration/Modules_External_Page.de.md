@@ -22,7 +22,16 @@ Im Modul Externe Seite legen Sie fest, ob Autor:innen den Kursbaustein "Externe 
 
 Für externe Anwendungen ist der [Kursbaustein "LTI-Seite"](../../manual_user/learningresources/Course_Element_LTI_Page.de.md) vorgesehen. Soll eine Webseite nur erreichbar sein, genügt die [Linkliste](../../manual_user/learningresources/Course_Element_Link_List.de.md).
 
-## Eingeschaltet (Aktivierung des Moduls) [:octicons-tag-16:{ title="ab Release 20.1 (OO-8783)" }](https://track.frentix.com/issue/OO-8783) {: #activate}
+## Steckbrief
+
+Name | Externe Seite
+---------|----------
+Verfügbar seit | Release 20.1 (OO-8783)
+Voreinstellung | ausgeschaltet
+Steuert | Den [Kursbaustein "Externe Seite"](../../manual_user/learningresources/Course_Element_External_Page.de.md)
+Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen. Den Kursbaustein gibt es schon länger; "Verfügbar seit" nennt das Release, mit dem er sich hier ein- und ausschalten lässt. Das Update auf Release 20.1 hat das Modul eingeschaltet.
+
+## Eingeschaltet (Aktivierung des Moduls) {: #activate}
 
 Mit dem Schalter "Eingeschaltet" entscheiden Sie als Systemadministrator:in, ob der Kursbaustein "Externe Seite" den Autor:innen zur Verfügung steht. Bei einer Neuinstallation ist er ausgeschaltet. Das Update auf Release 20.1 schaltet ihn in jedem Fall ein, damit bestehende Kurse unverändert weiterlaufen.
 

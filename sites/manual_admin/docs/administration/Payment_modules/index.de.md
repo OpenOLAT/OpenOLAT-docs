@@ -9,6 +9,12 @@ Zur Verfügung stehen zwei Bezahlungsmodule: Rechnung und PayPal. Die Angaben zu
 
 Die Kreditpunkte, die Teilnehmende für bestandene Kurse erhalten, richten Sie im Menü e-Assessment ein, siehe [e-Assessment Administration: Kreditpunkte](../e-Assessment_Credit_Points.de.md).
 
+## Steckbrief
+
+Name | Bezahlungsmodule
+---------|----------
+Verfügbar seit | Release 14.1 (2019)
+
 ---
 
 

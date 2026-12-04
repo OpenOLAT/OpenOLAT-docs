@@ -22,7 +22,16 @@ In the module External page you define whether authors can use the course elemen
 
 For external applications, the [course element "LTI page"](../../manual_user/learningresources/Course_Element_LTI_Page.md) is intended. If a website only has to be reachable, the [Link list](../../manual_user/learningresources/Course_Element_Link_List.md) is sufficient.
 
-## Enabled (module activated) [:octicons-tag-16:{ title="from Release 20.1 (OO-8783)" }](https://track.frentix.com/issue/OO-8783) {: #activate}
+## Profile
+
+Name | External page
+---------|----------
+Available since | Release 20.1 (OO-8783)
+Default setting | disabled
+Controls | The [course element "External page"](../../manual_user/learningresources/Course_Element_External_Page.md)
+Specialty / Note | On instances operated by frentix, the default setting may differ. The course element has existed for longer; "Available since" names the release with which it can be switched on and off here. The update to release 20.1 switched the module on.
+
+## Enabled (module activated) {: #activate}
 
 With the switch "Enabled", you as a system administrator decide whether the "External page" course element is available to authors. In a new installation it is switched off. The update to release 20.1 enables it in every case, so that existing courses continue to work unchanged.
 

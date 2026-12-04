@@ -1,17 +1,26 @@
 # Modul Katalog {: #modul_catalog}
 
-## Tab Einstellungen [:octicons-tag-16:{ title="ab Release 17.0 (OO-6145)" }](https://track.frentix.com/issue/OO-6145) {: #tab_settings}
-
 Systemadministrator:innen legen hier fest, ob Benutzer:innen einen Katalog sehen und welchen. Sie finden die Einstellung in der System-Administration unter:<br>
 `Administration > Module > Katalog > Tab "Einstellungen"`
+
+## Steckbrief
+
+Name | Katalog
+---------|----------
+Verfügbar seit | Release 17.0 (OO-6145)
+Voreinstellung | Katalog V2
+Steuert | Welchen Katalog Benutzer:innen sehen: [Katalog 2.0](../../manual_user/area_modules/catalog2.0/index.de.md)
+Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
+
+## Tab Einstellungen {: #tab_settings}
 
 Unter Modul "Katalog" stehen drei Optionen zur Wahl: "Kein Katalog", "Katalog V1" und "Katalog V2". Je nach Wahl erscheinen unterschiedliche weitere Tabs.
 
 Bei einer neuen Installation ist der Katalog V2 voreingestellt, der Katalog V1 samt seiner Katalogverwaltung ist ausgeschaltet. Bei einem Update aus einer älteren Version bleibt die vorhandene Einstellung bestehen. [:octicons-tag-16:{ title="ab Release 21.0 (OO-9562)" }](https://track.frentix.com/issue/OO-9562)
 
-Ist der [Katalog V2](#config_catalog_v2) aktiviert, erscheinen zusätzliche Einstellungen: die Auswahl der [Taxonomie](Modules_Taxonomy.de.md) für den Katalog, die Option "Taxonomie bearbeitbar von" mit der Rolle Lernressourcenverwalter:in, der Schalter "Sortierung nach Priorität" und der Schalter [Web-Katalog](#config_web-catalog).
+Ist der [Katalog V2](#config_catalog_v2) aktiviert, erscheinen zusätzliche Einstellungen: unter "Taxonomie" die [Taxonomien](Modules_Taxonomy.de.md) des Katalogs als Links (gewählt werden sie im [Modul Lernressource](Modules_Learning_Resource.de.md#taxonomy)), die Option "Taxonomie bearbeitbar von" mit der Rolle Lernressourcenverwalter:in, der Schalter "Sortierung nach Priorität" und der Schalter [Web-Katalog](#config_web-catalog).
 
-Der Schalter "Sortierung nach Priorität" blendet in den Auflistungen des Katalogs einen Sortier-Button ein. Sein Standardkriterium "Relevanz" ordnet die Angebote zuerst nach ihrer Priorität, dann nach Beginndatum, Enddatum und Titel. Die Wirkung beschreibt die Seite [Katalog 2.0: Sortierung/Reihenfolge](../../manual_user/area_modules/catalog2.0_sort_offers.de.md#sorting_microsites_by_priority). [:octicons-tag-16:{ title="ab Release 20.2 (OO-9039)" }](https://track.frentix.com/issue/OO-9039)
+Der Schalter "Sortierung nach Priorität" blendet in den Auflistungen des Katalogs einen Sortier-Button ein. Sein Standardkriterium "Relevanz" ordnet die Angebote zuerst nach ihrer Priorität, dann nach Beginndatum, Enddatum und Titel. Die Wirkung beschreibt die Seite [Katalog 2.0 - Sortierung/Reihenfolge](../../manual_user/area_modules/catalog2.0_sort_offers.de.md#sorting_microsites_by_priority). [:octicons-tag-16:{ title="ab Release 20.2 (OO-9039)" }](https://track.frentix.com/issue/OO-9039)
 
 ![Markierter Schalter Sortierung nach Priorität bei aktivem Katalog V2, Web-Katalog eingeschaltet](assets/modules_catalog_tab_settings_v2_de.png){ class="shadow lightbox" title="Tab Einstellungen im Modul Katalog" }
 
@@ -83,16 +92,10 @@ Die Angebote dieses Launchers erscheinen in zufälliger Reihenfolge.
 
 #### Launchertyp "Taxonomieebene"
 
-Taxonomie-Launcher nutzen die Fachbereiche des Katalogs und zeigen Taxonomieebenen statt einzelner Kurse und Lernressourcen. Jede Taxonomieebene wirkt wie ein Ordner, in dem die Lernressourcen liegen.
-
-Ein Klick auf eine Taxonomieebene im Launcher öffnet ihre Microsite. Dort stehen alle Kurse, die unter dieser Taxonomieebene eingeordnet sind, und darunter liegende Ebenen der Taxonomie.
-
-OpenOlat wählt die Angebote nach der Taxonomieebene automatisch aus und ordnet sie alphabetisch.
-
-Beim Konfigurieren dieses Launchers wählen Sie über das Feld "Typ" [:octicons-tag-16:{ title="ab Release 21.0 (OO-9431)" }](https://track.frentix.com/issue/OO-9431){:target="_blank"}, worauf sich der Launcher bezieht:
-
-* **Taxonomie:** Auswahl einer Taxonomie aus den für den Katalog verfügbaren Taxonomien.
-* **Taxonomieebene:** Auswahl einer bestimmten Taxonomieebene.
+Taxonomie-Launcher nutzen die Fachbereiche des Katalogs. Ein Fachbereich ist eine Taxonomieebene, die einer Lernressource in ihren Metadaten zugewiesen ist ([Metadaten, Fachbereich](../../manual_user/area_modules/catalog2.0_angebote.de.md#offer_metadata)). Taxonomie-Launcher zeigen Taxonomieebenen statt einzelner Kurse und Lernressourcen. Jede Taxonomieebene wirkt wie ein Ordner, in dem die Lernressourcen liegen. Ein Klick auf eine Taxonomieebene im Launcher öffnet ihre Microsite, eine eigene Seite des Katalogs für diese Ebene. Dort stehen alle Kurse, die unter dieser Taxonomieebene eingeordnet sind, und darunter liegende Ebenen der Taxonomie. OpenOlat wählt die Angebote nach der Taxonomieebene automatisch aus und ordnet sie alphabetisch.<br>
+Beim Konfigurieren dieses Launchers wählen Sie über das Feld "Typ", worauf sich der Launcher bezieht: [:octicons-tag-16:{ title="ab Release 21.0 (OO-9431)" }](https://track.frentix.com/issue/OO-9431){:target="_blank"}<br>
+**Taxonomieebene:** Auswahl einer bestimmten Taxonomieebene. Der Launcher zeigt die Ebenen direkt unter der gewählten Ebene.<br>
+**Taxonomie:** Auswahl einer Taxonomie aus den für den Katalog verfügbaren Taxonomien. Der Launcher zeigt die obersten Ebenen der gewählten Taxonomie.
 
 
 #### Launchertyp "Ausgewählte Lernressourcen"
@@ -165,11 +168,11 @@ Benutzer:innen mit diesem Recht können nicht:
 ---
 
 
-### Erstellung von passendem Bildmaterial für den Katalog {: #pictures_for_the_catalog}
+## Erstellung von passendem Bildmaterial für den Katalog {: #pictures_for_the_catalog}
 
 Damit Bilder im Katalog nicht an der falschen Stelle beschnitten werden, wählen Sie Grösse und Ausschnitt passend zu ihrem Platz. Die folgenden Abschnitte nennen die Bildgrössen und zeigen, was OpenOlat bei anderen Dimensionen tut. Die Schemata legen Sie im Grafikprogramm als Richtlinie über Ihr Bild, um den passenden Ausschnitt zu wählen.
 
-#### Hintergrundbilder
+### Hintergrundbilder {: #background_images}
 
 Für die Hintergründe der Taxonomieunterseiten sowie der Startseite werden Bilddimensionen von 1324 x 240 px empfohlen. Die maximale Dateigrösse für den Upload beträgt 2.0 MB für die Startseite und 5.0 MB für eine Taxonomieebene. Ist das Bild höher als 240 px, nimmt OpenOlat einen passenden Ausschnitt aus der Mitte. Das Hintergrundbild einer Taxonomieebene laden Sie in der Katalog-Verwaltung bei der Ebene im Tab "Metadaten" im Feld "Hintergrundbild" hoch. Das Hintergrundbild für die Startseite finden Sie im Tab "Layout".
 
@@ -183,7 +186,7 @@ Die Schnittmasken zeigen, welchen Ausschnitt des Bildes OpenOlat auf dem Handy u
 
 ![Schnittmaske für das Taxonomie-Hintergrundbild: Vollbild 1324x240 px, Mobile-Ausschnitt 340x240 px, Laptop-Ausschnitt 1024x240 px, halbtransparenter Textbalken oben links](assets/catalog_background_taxonomy.png){ class="shadow lightbox" title="Hintergrundbild einer Taxonomieebene" }
 
-#### Taxonomie-Launcher-Bilder
+### Taxonomie-Launcher-Bilder {: #taxonomy_launcher_images}
 
 Ob die Kacheln eines Taxonomie-Launchers rechteckig oder quadratisch sind, legen Sie im Tab "Layout" unter "Kacheln Taxonomieebenen Launcher" fest. Rechteckige Kacheln haben ein Seitenverhältnis von 2,4 zu 1, die besten Resultate ergibt ein Bild mit 240 x 100 px. Quadratische Kacheln haben ein Seitenverhältnis von 1 zu 1. Das Bild einer Taxonomieebene laden Sie in der Katalog-Verwaltung bei der Ebene im Tab "Metadaten" im Feld "Teaserbild" hoch. Über dem unteren Rand des Bildes liegt ein halbtransparenter Balken mit dem Titel der Ebene.
 
@@ -195,7 +198,7 @@ Ob die Kacheln eines Taxonomie-Launchers rechteckig oder quadratisch sind, legen
 
 ![Schema der quadratischen Kachel mit halbtransparentem Titelbalken am unteren Rand](assets/catalog_taxteaser_square.png){ class="shadow lightbox" title="Quadratische Kachel einer Taxonomieebene" }
 
-#### Kursbilder
+### Kursbilder {: #course_images}
 
 Kursbilder legen Sie direkt im Kurs fest. Sie sollten die Dimensionen 570 x 380 px nicht überschreiten, sonst nimmt OpenOlat auch hier einen passenden Ausschnitt aus der Mitte.
 
@@ -225,15 +228,16 @@ Den Namen Ihrer Organisation in den Seitentiteln des Web-Katalogs tragen Sie im 
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Katalog 2.0: Übersicht >](../../manual_user/area_modules/catalog2.0/index.de.md)<br>
 [Modul Taxonomie >](Modules_Taxonomy.de.md)<br>
-[Katalog 2.0: Sortierung/Reihenfolge >](../../manual_user/area_modules/catalog2.0_sort_offers.de.md)<br>
+[Katalog 2.0 - Sortierung/Reihenfolge >](../../manual_user/area_modules/catalog2.0_sort_offers.de.md)<br>
 [Bereiche und Module >](../../manual_user/area_modules/index.de.md)<br>
 [Rollen und Rechte: Welche Rollen gibt es? >](../../manual_user/basic_concepts/Roles/index.de.md)<br>
 [Modul SEO / OAI-PMH Metadaten >](Modules_OAI.de.md)
 
 **Weiterführend**<br>
-[Katalog 2.0: Übersicht >](../../manual_user/area_modules/catalog2.0/index.de.md)<br>
-[Modul Lernressource >](Modules_Learning_Resource.de.md)
+[Modul Lernressource >](Modules_Learning_Resource.de.md)<br>
+[Module: Übersicht >](Modules/index.de.md)
 
 [Zum Seitenanfang ^](#modul_catalog)
 

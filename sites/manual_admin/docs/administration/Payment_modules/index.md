@@ -9,6 +9,12 @@ Two payment modules are available: Invoice and PayPal. You define the VAT inform
 
 You set up the credit points that participants receive for passed courses in the e-Assessment menu, see [e-Assessment Administration: Credit points](../e-Assessment_Credit_Points.md).
 
+## Profile
+
+Name | Payment modules
+---------|----------
+Available since | Release 14.1 (2019)
+
 ---
 
 

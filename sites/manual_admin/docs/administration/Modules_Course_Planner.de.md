@@ -1,13 +1,25 @@
 # Modul Course Planner {: #module_course_planner}
 
+Im Modul Course Planner schalten Systemadministrator:innen den Course Planner ein, legen die Voreinstellungen für neue Kurse und Durchführungen fest, bestimmen die Rechte der Kursplaner:innen und richten die Elementtypen ein. Sie finden das Modul in der System-Administration unter:<br>
+`Administration > Module > Course Planner`
+
+Im Course Planner ist ein Produkt die oberste Ebene: Es beschreibt ein Bildungsangebot mit seiner Struktur, etwa einen Lehrgang. Unter dem Produkt hängen die Durchführungen, unter einer Durchführung ihre Elemente, und in die Elemente sind die Kurse eingehängt.
+
+## Steckbrief
+
+Name | Course Planner
+---------|----------
+Verfügbar seit | Release 13.0 (OO-3288)
+Voreinstellung | eingeschaltet
+Steuert | Den Bereich "Course Planner" mit Produkten, Durchführungen und Kursplanung: [Course Planner: Übersicht](../../manual_user/area_modules/Course_Planner/index.de.md)
+Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
 ## Aktivierung des Course Planners {: #activation}
 
 !!! info "frentix-Kund:innen"
     Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Aktivierung.
 
-Das Modul Course Planner steht in OpenOlat optional an Stelle des Moduls Curriculum zur Verfügung. Systemadministrator:innen schalten es in der System-Administration unter `Administration > Module > Course Planner` mit dem Schalter [Modul "Course Planner"](#enable_course_planner) ein. Nach der Aktivierung zeigt der Bereich «Kurse» auf Wunsch auch die Produkte, siehe [Produkte in "Kurse"](#product_in_my_courses).
-
+Der Course Planner ist nach einer Neuinstallation eingeschaltet. Läuft Ihr OpenOlat nicht bei frentix, schalten Systemadministrator:innen ihn im Tab "Einstellungen" mit dem Schalter [Modul "Course Planner"](#enable_course_planner) selbst ein oder aus. Ist er eingeschaltet, zeigt der Bereich "Kurse" auf Wunsch auch die Produkte, siehe [Produkte in "Kurse"](#product_in_my_courses).
 
 [Zum Seitenanfang ^](#module_course_planner)
 
@@ -37,7 +49,7 @@ Dieser Schalter schaltet das gesamte Modul ein oder aus. Ist er ausgeschaltet, b
 
 #### Produkte in "Kurse" {: #product_in_my_courses }
 
-Alle Teilnehmer:innen finden in der Hauptnavigation den Bereich "Kurse". Ist die Option «Produkte in "Kurse"» unter "Option aktivieren" gewählt, zeigt dieser Bereich den Teilnehmer:innen auch ihre Produkte.
+Alle Teilnehmer:innen finden in der Hauptnavigation den Bereich "Kurse". Ist die Option Produkte in "Kurse" unter "Option aktivieren" gewählt, zeigt dieser Bereich den Teilnehmer:innen auch ihre Produkte.
 
 ### Konfiguration {: #configuration_section}
 
@@ -57,10 +69,9 @@ Neue Kurse und Durchführungen starten mit den Werten, die Sie hier einmal festl
 
 #### Verwendungszweck für neue Kurse {: #default_purpose_new_courses }
 
-Ein Kurs ist entweder eigenständig oder für die Einbindung in ein Produkt vorgesehen. Hier legen Sie fest, welcher Verwendungszweck für einen neuen Kurs vorgewählt ist.
-
-* **Eigenständig**: Ein eigenständiger Kurs besitzt eine Mitgliederverwaltung. Teilnehmer:innen erhalten Zugang, indem sie mit der Angebotsart "Privat" als Mitglied eingetragen werden (z.B. durch Kursbesitzer:innen), über einen Zugangscode oder über eine Veröffentlichung im Katalog.
-* **Verwendung im Course Planner**: Wird der Kurs in ein Produkt eingebunden, vergibt und verwaltet der Course Planner die Mitgliedschaften. Der Kurs benötigt dann keine zweite, eigenständige Mitgliederverwaltung.
+Ein Kurs ist entweder eigenständig oder für die Einbindung in ein Produkt vorgesehen. Hier legen Sie fest, welcher Verwendungszweck für einen neuen Kurs vorgewählt ist.<br>
+**Eigenständig**: Ein eigenständiger Kurs besitzt eine eigene Mitgliederverwaltung. Wie Teilnehmer:innen Zugang erhalten, legt im Kurs die Einstellung "Zugang für Teilnehmer:innen" im Tab "Freigabe" fest: Mit "Privat" tragen zum Beispiel Kursbesitzer:innen sie als Mitglied ein, mit "Buchbare und offene Angebote" buchen sie den Kurs selbst, etwa mit einem Zugangscode oder über den Katalog ([Zugangskonfiguration / Freigabe](../../manual_user/learningresources/Access_configuration.de.md)).<br>
+**Verwendung im Course Planner**: Wird der Kurs in ein Produkt eingebunden, vergibt und verwaltet der Course Planner die Mitgliedschaften. Der Kurs benötigt dann keine zweite, eigenständige Mitgliederverwaltung.
 
 !!! tip "Tipp"
 
@@ -68,19 +79,17 @@ Ein Kurs ist entweder eigenständig oder für die Einbindung in ein Produkt vorg
 
 #### Auf Infoseite anzeigen {: #default_display_on_info_page}
 
-Hier legen Sie fest, welche Abschnitte die Infoseite einer neuen Durchführung zeigt: "Gliederung", "Termine", "Lernen Sie Ihre Dozent:innen kennen" und "Zertifikat". Ab Werk sind alle vier Optionen gewählt. Für "Kreditpunkte" gibt es keinen Standardwert, die Option wird an jeder Durchführung einzeln gewählt.
+Hier legen Sie fest, welche Abschnitte die Infoseite einer neuen Durchführung zeigt: "Gliederung", "Termine", "Lernen Sie Ihre Dozent:innen kennen" und "Zertifikat". Ab Werk sind alle vier Optionen gewählt. Für "Kreditpunkte" gibt es keinen Standardwert, die Option wird an jeder Durchführung einzeln gewählt.<br>
+"Lernen Sie Ihre Dozent:innen kennen" gilt für neue Durchführungen als gewählt, solange unter "Als Dozent:innen angezeigte Mitglieder" mindestens eine Rolle gewählt ist. Sollen neue Durchführungen ohne diesen Abschnitt starten, wählen Sie dort keine Rolle.
 
-"Lernen Sie Ihre Dozent:innen kennen" gilt für neue Durchführungen als gewählt, solange unter "Als Dozenten angezeigte Mitglieder" mindestens eine Rolle gewählt ist. Sollen neue Durchführungen ohne diesen Abschnitt starten, wählen Sie dort keine Rolle.
+#### Als Dozent:innen angezeigte Mitglieder {: #default_taught_by}
 
-#### Als Dozenten angezeigte Mitglieder {: #default_taught_by}
-
-Hier legen Sie fest, welche Rollen eine neue Durchführung im Abschnitt "Lernen Sie Ihre Dozent:innen kennen" zeigt: "Dozierende der Termine", "Betreuer:innen" oder "Kursbesitzer:innen". Dieselben Rollen sind vorgewählt, wenn jemand an einer bestehenden Durchführung "Lernen Sie Ihre Dozent:innen kennen" neu auswählt. Ab Werk sind "Dozierende der Termine" und "Betreuer:innen" gewählt.
+Hier legen Sie fest, welche Rollen eine neue Durchführung im Abschnitt "Lernen Sie Ihre Dozent:innen kennen" zeigt: "Dozierende der Termine", "Betreuer:innen" oder "Kursbesitzer:innen". Dieselben Rollen sind vorgewählt, wenn jemand an einer bestehenden Durchführung "Lernen Sie Ihre Dozent:innen kennen" neu auswählt. Ab Werk sind "Dozierende der Termine" und "Betreuer:innen" gewählt.<br>
+Wie die Anzeigeeinstellungen einer einzelnen Durchführung geändert werden, beschreibt [Course Planner: Durchführungen](../../manual_user/area_modules/Course_Planner_Implementations.de.md#tab_settings_infos).
 
 !!! info "Standardwerte für die Infoseite wirken nur auf neue Durchführungen"
 
     Die beiden Standardwerte für die Infoseite gelten für Durchführungen und Elemente, die nach der Änderung angelegt werden. Bestehende Durchführungen behalten ihre eigene Einstellung, und eine Kopie übernimmt die Einstellung der Vorlage. Kurse übernehmen diese Werte nicht, ihre Standardwerte für die Infoseite legen Sie im [Modul Kurs](Modules_Course.de.md#default_settings) fest.
-
-Wie die Anzeigeeinstellungen einer einzelnen Durchführung geändert werden, beschreibt [Course Planner: Durchführungen](../../manual_user/area_modules/Course_Planner_Implementations.de.md#tab_settings_infos).
 
 [Zum Seitenanfang ^](#module_course_planner)
 
@@ -92,7 +101,7 @@ Im Tab "Kursplaner:in" stehen die Rechte der Organisationsrolle Kursplaner:in. D
 
 ![Organisationsrolle Kursplaner:in und die Liste der Rechte, eingerückt die Unterrechte je Bereich](assets/modules_course_planner_planner_rights_v1_de.png){ class="shadow lightbox" title="Tab Kursplaner:in im Modul Course Planner · 2026.10.09" }
 
-#### Rechte {: #user_overview }
+### Rechte {: #user_overview }
 
 Die Liste führt die Bereiche, eingerückt darunter ihre einzelnen Angaben. Zwei Rechte bestimmen, welche Spalten der [Report Buchungsaufträge](../../manual_user/area_modules/Reports_BookingOrders.de.md) im Course Planner enthält:
 
@@ -110,7 +119,7 @@ Ist eines der beiden Rechte nicht gewählt, fehlen seine Spalten in allen Report
 
 Elementtypen definieren, welche Elemente ein Produkt enthalten kann und geben diesen Elementen eine Bedeutung. Beim Anlegen der Elementtypen kann eine hierarchische Struktur abgebildet werden. Ein Beispiel für ein hierarchisches Produkt: Ein Lehrgang enthält Semester, ein Semester enthält Module, ein Modul enthält Kurse.
 
-Die Übersichtstabelle zeigt alle angelegten Elementtypen. Ein Elementtyp wird über das :o_icon_o_icon_edit:-Symbol bearbeitet. Über den 3-Punkte-Link kann der Typ kopiert oder gelöscht werden.
+Die Übersichtstabelle zeigt alle angelegten Elementtypen. Ein Elementtyp wird über das :o_icon_o_icon_edit:-Symbol bearbeitet. Über das Mehr-Menü (⋮) der Zeile kopieren oder löschen Sie den Typ.
 
 **Tabellenspalten:**
 
@@ -118,10 +127,10 @@ Die Übersichtstabelle zeigt alle angelegten Elementtypen. Ein Elementtyp wird �
 |---|---|
 | Titel | Der Name des Elementtyps |
 | Kennzeichen | Der eindeutige Wert, der den Elementtyp von gleichnamigen Typen unterscheidet |
-| Status | Ob der Typ für neue Elemente zur Auswahl steht: «Aktiv» oder «Inaktiv» |
-| Verwendung als | Funktion des Elementtyps im Produkt: «Durchführung», «Element» oder «Durchführung oder Element (legacy)» |
+| Status | Ob der Typ für neue Elemente zur Auswahl steht: "Aktiv" oder "Inaktiv" |
+| Verwendung als | Funktion des Elementtyps im Produkt: "Durchführung", "Element" oder "Durchführung oder Element (legacy)" |
 | Unterelemente | Ob Elemente dieses Typs Unterelemente enthalten können |
-| Inhalt | Welchen Kursinhalt Elemente dieses Typs tragen: «Kein Inhalt», «Einzelkurs» oder «Kurs-Bundle» |
+| Inhalt | Welchen Kursinhalt Elemente dieses Typs tragen: "Kein Inhalt", "Einzelkurs" oder "Kurs-Bundle" |
 | #Verwendungen | Anzahl der im System vorhandenen Elemente dieses Typs |
 | #Eltern | Anzahl übergeordneter Elementtypen, die diesen Typ als Kindelement zulassen |
 | #Kinder | Anzahl der Elementtypen, die als Kindelemente dieses Typs definiert sind |
@@ -136,9 +145,9 @@ Die Übersichtstabelle zeigt alle angelegten Elementtypen. Ein Elementtyp wird �
 
 ### Elementtyp erstellen und bearbeiten {: #create_element_types}
 
-Zwei Buttons legen neue Elementtypen an: «Typ für Durchführung erstellen» und «Typ für Element erstellen». Die Wahl des Buttons bestimmt die Verwendung des Typs und lässt sich im Dialog nicht mehr ändern. Einen bestehenden Typ öffnen Sie über das :o_icon_o_icon_edit:-Symbol.
+Zwei Buttons legen neue Elementtypen an: "Typ für Durchführung erstellen" und "Typ für Element erstellen". Die Wahl des Buttons bestimmt die Verwendung des Typs und lässt sich im Dialog nicht mehr ändern. Einen bestehenden Typ öffnen Sie über das :o_icon_o_icon_edit:-Symbol.
 
-![Der Dialog «Typ für Durchführung erstellen» mit Titel, Kennzeichen, Beschreibung, den Features und der Konfiguration von Unterelementen und Inhalt, in der System-Administration](assets/modules_course_planner_element_type_create_v1_de.png){ class="shadow lightbox" title="Dialog Typ für Durchführung erstellen" }
+![Titel, Kennzeichen, Beschreibung, die Features und die Konfiguration von Unterelementen und Inhalt eines neuen Typs für Durchführungen](assets/modules_course_planner_element_type_create_v1_de.png){ class="shadow lightbox" title="Dialog Typ für Durchführung erstellen" }
 
 #### Titel (Pflichtfeld) {: #element_type_title }
 
@@ -146,7 +155,7 @@ Der Name des Elementtyps, der bei der Auswahl beim Anlegen eines Elements angeze
 
 #### Kennzeichen (Pflichtfeld) {: #element_type_identifier }
 
-Ein eindeutiger Wert, der Elemente mit gleichem Titel unterscheidet. Erscheint bei der Erstellung eines neuen Curriculum-Elements als Auswahloption.
+Ein eindeutiger Wert, der Elemente mit gleichem Titel unterscheidet. Erscheint bei der Erstellung eines neuen Elements als Auswahloption.
 
 #### CSS class {: #element_type_css_class }
 
@@ -161,21 +170,20 @@ Erklärender Text zum Elementtyp.
 
 #### Features {: #element_type_features }
 
-* **Absenzmanagement**: Kursplaner:innen erhalten auf Elementen dieses Typs den Tab «Absenzen» und können die Absenzen aller Teilnehmer:innen einsehen. Voraussetzung: Modul Absenzenverwaltung ist aktiviert.
+* **Absenzmanagement**: Kursplaner:innen erhalten auf Elementen dieses Typs den Tab "Absenzen" und können die Absenzen aller Teilnehmer:innen einsehen. Voraussetzung: Das [Modul Termine / Absenzen](Modules_Events_and_Absences.de.md) ist eingeschaltet.
 * **Stundenplan**: Vereint alle Kurskalender-Termine der dem Produkt-Element zugeordneten Kurse.
 * **Fortschritt**: Zeigt den Lernfortschritt in Lernpfadkursen als Kreisdiagramm. Bei mehreren Unterelementen wird der Durchschnitt der Unterelemente berechnet.
 
-Im Abschnitt «Konfiguration» legen Sie die Struktur fest:
-
 ### Konfiguration {: #configuration }
+
+Im Abschnitt "Konfiguration" legen Sie die Struktur fest.
 
 #### Verwendung als {: #for_use_as }
 
-Zeigt die Funktion von Elementen dieses Typs im Produkt. Der Wert ergibt sich aus dem gewählten Button und ist nicht editierbar:
-
-* **Durchführung**: Elemente dieses Typs sind Durchführungen (das oberste Elternelement). Sie verfügen über einen Durchführungszeitraum und sind der Ausgangspunkt für Automatisierungsregeln.
-* **Element**: Elemente dieses Typs sind Unterelemente unterhalb einer Durchführung und haben keinen eigenen Durchführungszeitraum.
-* **Durchführung oder Element (legacy)**: Elemente dieses Typs können sowohl als Durchführung als auch als Unterelement verwendet werden. Diesen Wert tragen bestehende Produktstrukturen; für neue Typen steht er nicht zur Wahl.
+Zeigt die Funktion von Elementen dieses Typs im Produkt. Der Wert ergibt sich aus dem gewählten Button und ist nicht editierbar.<br>
+**Durchführung**: Elemente dieses Typs sind Durchführungen (das oberste Elternelement direkt unter dem Produkt). Sie verfügen über einen Durchführungszeitraum und sind der Ausgangspunkt für Automatisierungsregeln.<br>
+**Element**: Elemente dieses Typs sind Unterelemente unterhalb einer Durchführung und haben keinen eigenen Durchführungszeitraum.<br>
+**Durchführung oder Element (legacy)**: Elemente dieses Typs können sowohl als Durchführung als auch als Unterelement verwendet werden. Diesen Wert tragen bestehende Produktstrukturen; für neue Typen steht er nicht zur Wahl.
 
 #### Unterelemente {: #subelements }
 
@@ -184,7 +192,7 @@ Zeigt die Funktion von Elementen dieses Typs im Produkt. Der Wert ergibt sich au
 
 #### Inhalt {: #content }
 
-* **Kein Inhalt**: Das Element trägt keinen Kurs. Es ist ein reines Strukturelement, vergleichbar mit dem Kursbaustein «Struktur».
+* **Kein Inhalt**: Das Element trägt keinen Kurs. Es ist ein reines Strukturelement, vergleichbar mit dem Kursbaustein "Struktur".
 * **Einzelkurs**: Das Element hat genau einen Kurs.
 * **Kurs-Bundle**: Das Element kann mehrere Kurse haben.
 
@@ -232,7 +240,7 @@ Kontext, Automatisierung und Zielstatus einer Regel stehen fest, im Dialog ände
 
 ## Daten in den Course Planner importieren [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9083)" }](https://track.frentix.com/issue/OO-9083){:target="_blank"} {: #import}
 
-Wer einen Course Planner mit vielen Produkten und Durchführungen aufbaut oder in grosser Zahl aktualisiert, muss sie nicht einzeln erfassen: Kursplaner:innen und Administrator:innen lesen Produkte, Durchführungen, Benutzer:innen und Mitgliedschaften mit dem Import-Assistenten aus einer Excel-Datei ein. Der Import ist keine Einstellung der System-Administration. Den Assistenten starten Sie auf der Startseite des Course Planners über das Mehr-Menü (⋮) oben rechts mit dem Eintrag «Importieren».
+Wer einen Course Planner mit vielen Produkten und Durchführungen aufbaut oder in grosser Zahl aktualisiert, muss sie nicht einzeln erfassen: Kursplaner:innen und Administrator:innen lesen Produkte, Durchführungen, Benutzer:innen und Mitgliedschaften mit dem Import-Assistenten aus einer Excel-Datei ein. Der Import ist keine Einstellung der System-Administration. Den Assistenten starten Sie auf der Startseite des Course Planners über das Mehr-Menü (⋮) oben rechts mit dem Eintrag "Importieren".
 
 Wie der Assistent die Datei Schritt für Schritt prüft und was er anlegt oder ändert, beschreibt im Benutzerhandbuch die Seite [Course Planner: Import / Export](../../manual_user/area_modules/Course_Planner_Import_Export/index.de.md). Alle Fehler- und Warnungsmeldungen sowie die Feldregeln der Excel-Datei listet die [Course Planner: Import/Export - Referenz](../../manual_user/area_modules/Course_Planner_Import_Export_Reference.de.md).
 
@@ -243,16 +251,17 @@ Wie der Assistent die Datei Schritt für Schritt prüft und was er anlegt oder �
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
-[Modul Kurs >](Modules_Course.de.md)<br>
+[Course Planner: Übersicht >](../../manual_user/area_modules/Course_Planner/index.de.md)<br>
 [Course Planner: Durchführungen >](../../manual_user/area_modules/Course_Planner_Implementations.de.md)<br>
+[Modul Kurs >](Modules_Course.de.md)<br>
 [Reports: Buchungsaufträge >](../../manual_user/area_modules/Reports_BookingOrders.de.md)<br>
+[Modul Termine / Absenzen >](Modules_Events_and_Absences.de.md)<br>
 [Course Planner: Import / Export >](../../manual_user/area_modules/Course_Planner_Import_Export/index.de.md)<br>
 [Course Planner: Import/Export - Referenz >](../../manual_user/area_modules/Course_Planner_Import_Export_Reference.de.md)
 
 **Weiterführend**<br>
 [Wie kann ich mit dem Course Planner einen Kurs in mehreren Durchführungen planen und durchführen? >](../../manual_how-to/course_planner_courses/course_planner_courses.de.md)<br>
 [Wie kann ich mit dem Course Planner ein Produkt aus mehreren Kursen planen und durchführen? >](../../manual_how-to/course_planner_curriculum/course_planner_curriculum.de.md)<br>
-[Course Planner: Übersicht >](../../manual_user/area_modules/Course_Planner/index.de.md)<br>
 [Course Planner: Produkte >](../../manual_user/area_modules/Course_Planner_Products.de.md)<br>
 [Course Planner: Termine >](../../manual_user/area_modules/Course_Planner_Events.de.md)<br>
 [Course Planner: Reports >](../../manual_user/area_modules/Course_Planner_Reports/index.de.md)

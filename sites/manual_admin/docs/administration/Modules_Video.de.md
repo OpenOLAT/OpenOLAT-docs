@@ -3,6 +3,17 @@
 Mit dem Modul Video legen Sie als Systemadministrator:in fest, ob Autor:innen Videos als Lernressource anlegen und im Kurs einsetzen können und in welchen Auflösungen OpenOlat hochgeladene Videos bereitstellt. Sie konfigurieren das Modul in der System-Administration unter:<br>
 `Administration > Module > Video`
 
+## Steckbrief
+
+Name | Video
+---------|----------
+Verfügbar seit | Release 10.5 (OO-725)
+Voreinstellung | Videoressource und Kursbaustein eingeschaltet, Transcoding ausgeschaltet
+Steuert | Die [Lernressource: Video](../../manual_user/learningresources/Learning_resource_Video.de.md) und den [Kursbaustein "Video"](../../manual_user/learningresources/Course_Element_Video.de.md)
+Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
+
+## Überblick {: #overview}
+
 Im Tab "Videokonfiguration" legen Sie fest,
 
 - ob Videoressourcen in der OpenOlat-Instanz zugelassen sind. Das betrifft Videos, die im Autorenbereich als Lernressource gelistet sind. Direkt verlinkte Videos, etwa in einer HTML-Seite, sind davon nicht betroffen.
@@ -34,8 +45,8 @@ Bei eingeschalteter Transkodierung legen Sie im Feld "Modus" fest, wo OpenOlat d
 
 | Modus | Bedeutung |
 |-------|-----------|
-| **Lokal** | Die Umwandlung läuft auf dem OpenOlat-Server. Das Feld "HandBrakeCLI" zeigt den Pfad zum verwendeten Programm. |
-| **Service** | Die Umwandlung übernimmt ein externer Transcodingservice. Seine Adresse tragen Sie im Feld "Transcoding Service URL" ein, die Angabe ist zwingend. |
+| "Lokal" | Die Umwandlung läuft auf dem OpenOlat-Server. Das Feld "HandBrakeCLI" zeigt den Pfad zum verwendeten Programm. |
+| "Service" | Die Umwandlung übernimmt ein externer Transcodingservice. Seine Adresse tragen Sie im Feld "Transcoding Service URL" ein, die Angabe ist zwingend. |
 
 Legt die Serverkonfiguration fest, dass ein externer Prozess die Videos umwandelt, etwa weil das Transcoding-Verzeichnis ausserhalb des OpenOlat-Datenbereichs liegt, gilt der Modus "Remote". Er erscheint als reine Textanzeige und lässt sich nicht umstellen.
 
@@ -74,11 +85,8 @@ Im Tab "Transcodings verwalten" sehen Sie je Auflösung, wie viele Videos es gib
 
 ## Weiterführende Informationen {: #further_information}
 
-**Auf dieser Seite erwähnt**<br>
-[Lernressource: Video >](../../manual_user/learningresources/Learning_resource_Video.de.md)
-
-**Weiterführend**<br>
-[Modul Audio/Video-Aufnahme >](Modules_Audio_Video_Recording.de.md)<br>
-[Kursbaustein "Video" >](../../manual_user/learningresources/Course_Element_Video.de.md)
+[Lernressource: Video >](../../manual_user/learningresources/Learning_resource_Video.de.md)<br>
+[Kursbaustein "Video" >](../../manual_user/learningresources/Course_Element_Video.de.md)<br>
+[Modul Audio/Video-Aufnahme >](Modules_Audio_Video_Recording.de.md)
 
 [Zum Seitenanfang ^](#module_video)
