@@ -57,7 +57,7 @@ A rubric consists of rows and columns: the rows hold the criteria, statements or
 
 ![The selected rubric in the form editor shows the column label with the value per column, and per row One line, Multi-line and Formatted, the weight, the move arrows and the bin](assets/form_element_rubric_add_v1_en.png){ class="shadow lightbox" title="Rubric in the form editor · 2026.11.27" }
 
-Under "Column label", enter the level of the rating scale for each column, for example very good, good, medium, bad, very bad. Each column has a value, which you set in the "Extended" tab of the [rubric inspector](#rubric_inspector) under "Scale type". The inspector is the movable window with the settings of the selected rubric.
+Under "Column label", enter the level of the rating scale for each column, for example very good, good, medium, bad, very bad. Each column has a value, which you set in the "Extended" tab of the rubric inspector under "[Scale type](#rubric_scale_type)". The inspector is the movable window with the settings of the selected rubric.
 
 Enter the criteria, statements or questions in the rows. You add further rows with "Add question". Above each text field, you choose with "One line", "Multi-line" or "Formatted" whether the text is single-line, multi-line or formatted. With the up and down double arrows, you move a row, with the bin you delete it. The last remaining row cannot be deleted. In the "Weight" field, you give a row more importance: a criterion with double or triple weight counts correspondingly more when points are awarded. With the weight 0, a question does not count towards the score, and the maximum achievable score decreases accordingly. In the statistics of the course element "Assessment", a question with the weight 0 remains visible.
 
@@ -71,57 +71,82 @@ With the horizontal double arrow to the right of the column label, you create a 
 
     You can change the weight of a row as long as the form has not yet been used for an assessment, even if it is already included in a course element. As soon as a course element "Assessment" or "Task" has used the form to assess a person, the weight is locked. The form editor then shows the message "The resource is already used. Editing is limited."
 
-### Rubric inspector settings {: #rubric_inspector}
+## Rubric inspector settings {: #rubric_inspector}
 
 In the rubric inspector, you set in the tabs "General", "Extended", "Style" and "Layout" how the rubric looks and how OpenOlat evaluates it.
 
 ![Type, steps, criteria description, comment per question, obligation and no-answer settings](assets/Rubrik_Inspector_20_en.png){ class="shadow lightbox" title="Tab General of the rubric inspector" }
 
+You drag the rubric inspector by its header to another place in the form. This way, it does not cover any elements you are working on.
 
-#### Tab "General"
+### General {: #rubric_general}
 
-In the "General" tab, you select under "Type" how the rubric is rated:
+In the "General" tab, you set how the person rates each row and which information they have to provide. You choose the form of rating under "Type".
+
+#### Type {: #rubric_type}
 
 * **Discrete with radio**: In each row, the person selects exactly one radio button. The column label is displayed. Only with this type can you describe the criteria for individual rating fields in more detail.
 * **Discrete with stars**: In each row, the person awards stars. The column label only appears if "No answer" is also switched on.
 * **Discrete with slider**: The person moves a slider to a level of the scale. The column label is displayed. This type is particularly suitable for a rubric with two ends.
 * **Continuous**: Like "Discrete with slider", but without levels. There is no column label.
 
+#### Steps {: #rubric_steps}
+
 The "Steps" field sets the number of columns, for the type "Discrete with stars" the maximum number of stars. A continuous rubric has no steps.
 
-For the type "Discrete with radio", the switch "Criteria description" appears in addition. If it is switched on, the pencil symbol opens an input field in which you enter a more detailed description for each criterion. This way, the person filling in the form sees what a level means.
+#### Criteria description {: #rubric_criteria_description}
+
+The switch "Criteria description" is only available for the type "Discrete with radio". If it is switched on, the pencil symbol opens an input field in which you enter a more detailed description for each criterion. This way, the person filling in the form sees what a level means.
 
 ![The pencil icon of the row opens an input field in which you describe, per value of the scale, what the level means](assets/form_element_rubric_criteria_description_v1_en.png){ class="shadow lightbox" title="Rubric with criteria description · 2026.11.09" }
 
+#### Comment per question {: #rubric_comment_per_question}
+
 With the switch "Comment per question", each row gets a free text field in which the person comments on their rating.
+
+#### Obligation {: #rubric_obligation}
 
 Under "Obligation", you set whether the rubric is "Mandatory" or "Optional".
 
+#### No answer {: #rubric_no_answer}
+
 The switch "No answer" adds the column "No answer". This way, a row counts as answered even without a rating, for example if a criterion does not apply to a person.
 
+### Extended {: #rubric_extended}
 
-#### Tab "Extended"
+In the "Extended" tab, you set under which name the rubric appears and which values the reports and the analysis of the form calculate with.
 
-In the "Extended" tab, you give the rubric a name under "Name". Under "Show name", you choose whether it appears "In execution" and "In reports".
+#### Name {: #rubric_name}
+
+Under "Name", you give the rubric a name. The report numbers rubrics without a name consecutively.
 
 !!! tip "Tip"
 
     If you are planning to create a form with [Branches and question rules](../learningresources/Form_Question_Rules.md), you should always assign a meaningful name for single selection and multiple selection elements. This will make it easier for you to assign them later.
 
-Under "Scale type" you can specify the type of Likert scale used and thus also define the value range: specify at which end of the scale the positive rating is located, and where the scale should start. If required, also define the ranges for unsatisfactory, neutral and good. The reports and the analysis of the form use these values.
+#### Show name {: #rubric_name_display}
 
-#### Tab "Style"
+Under "Show name", you choose whether the name appears "In execution" and "In reports".
+
+#### Scale type {: #rubric_scale_type}
+
+Under "Scale type", you choose the values of the columns: an ascending, descending or balanced Likert scale, for example "Ascending Likert scale (1 to x)". The reports and the analysis of the form use these values.
+
+#### Positive rating {: #rubric_positive_rating}
+
+Under "Positive rating", you set with "Left" or "Right" at which end of the scale the positive rating lies. The trend diagram aligns its display accordingly.
+
+#### Insufficient, Neutral, Good {: #rubric_rating_ranges}
+
+In the fields "Insufficient", "Neutral" and "Good", you set with a lower and an upper limit which values count as insufficient, neutral or good. The reports and the analysis of the form use these ranges.
+
+### Style {: #rubric_style}
 
 In the "Style" tab, you place the rubric in an [alert box](Form_Elements/index.md#form_element_alert_box), for example to highlight a particularly important rubric.
 
-#### Tab "Layout"
+### Layout {: #rubric_layout}
 
-In the "Layout" tab of the rubric inspector, you set the distance between the rubric and the other elements of the form.
-
-
-!!! tip "Tip"
-
-    You drag the rubric inspector by its header to another place in the form. This way, it does not cover any elements you are working on.
+In the "Layout" tab, you set the distance between the rubric and the other elements of the form.
 
 
 ## Further information {: #further_information}

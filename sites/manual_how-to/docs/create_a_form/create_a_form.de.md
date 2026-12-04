@@ -18,13 +18,12 @@ Ein OpenOlat-Kurs ist aus Kursbausteinen zusammengesetzt. Die meisten Kursbauste
 
 ![Kurs aus drei Kursbausteinen, der Kursbaustein vom Typ Formular enthält die Formular-Lernressource](assets/grafik_kurs_formular_v1_de.png){ width=300px class="lightbox" title="Kursbaustein und Lernressource" }
 
-**Achtung!**<br>
-Es gibt eine Lernressource "Formular" und einen Kursbaustein "Formular". Die Lernressource enthält das Formular selbst, der Kursbaustein bindet es in einen Kurs ein. Eine Formular-Lernressource kann in OpenOlat an unterschiedlichen Stellen verwendet werden (siehe nächster Abschnitt).
-
 In dieser Anleitung wird die Erstellung der Formular-**Lernressource** beschrieben.
 Für die Verwendung der Lernressource in verschiedenen Kursbausteinen gibt es weitere Anleitungen.
 
 !!! note "Hinweis"
+
+    Es gibt eine Lernressource "Formular" und einen Kursbaustein "Formular". Die Lernressource ist das Formular, der Kursbaustein bindet es in einen Kurs ein. Eine Formular-Lernressource kann in OpenOlat an unterschiedlichen Stellen verwendet werden (siehe nächster Abschnitt).
 
     In früheren OpenOlat-Versionen wurden Formular-Lernressourcen als **Fragebogen** bezeichnet. Sie basierten auf dem Standard QTI 1.2, der inzwischen nicht mehr unterstützt wird.
 

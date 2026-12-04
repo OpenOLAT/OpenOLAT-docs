@@ -28,7 +28,7 @@ In the editor, you build the form from layouts that define the columns and rows 
 
 !!! info "Important"
 
-    There is a learning resource "Form" and a course element "Form". The learning resource contains the form itself, the course element includes it in a course. How the two work together is explained in the guide [How do I create a form learning resource?](../../../manual_how-to/create_a_form/create_a_form.md#step2) in the section "Course element and learning resource".
+    There is a learning resource "Form" and a course element "Form". The learning resource is the form, the course element includes it in a course. How the two work together is explained in the guide [How do I create a form learning resource?](../../../manual_how-to/create_a_form/create_a_form.md#step2) in the section "Course element and learning resource".
 
 A form collects answers where you use it: in a course, in a Portfolio 2.0 template, in a data collection of quality management or when booking in the Course Planner (see [Places of use](#usage)). When booking in the Course Planner, the form collects the information directly when an offer is booked, without any course. If you open the form learning resource directly, for example by clicking its title in the authoring area, you see the form and can fill it in to try it out. OpenOlat does not save your answers there, and the form cannot be submitted. If you want to collect answers, use the form in one of the places of use, usually in a course, see [Forms in courses](../Forms_in_Courses.md).
 

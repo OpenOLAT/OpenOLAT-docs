@@ -28,7 +28,7 @@ Im Editor bauen Sie das Formular aus Layouts auf, die Spalten und Zeilen der Sei
 
 !!! info "Wichtig"
 
-    Es gibt eine Lernressource "Formular" und einen Kursbaustein "Formular". Die Lernressource enthält das Formular selbst, der Kursbaustein bindet es in einen Kurs ein. Wie beide zusammenspielen, erklärt die Anleitung [Wie erstelle ich eine Formular-Lernressource?](../../../manual_how-to/create_a_form/create_a_form.de.md#step2) im Abschnitt "Kursbaustein und Lernressource".
+    Es gibt eine Lernressource "Formular" und einen Kursbaustein "Formular". Die Lernressource ist das Formular, der Kursbaustein bindet es in einen Kurs ein. Wie beide zusammenspielen, erklärt die Anleitung [Wie erstelle ich eine Formular-Lernressource?](../../../manual_how-to/create_a_form/create_a_form.de.md#step2) im Abschnitt "Kursbaustein und Lernressource".
 
 Antworten sammelt ein Formular dort, wo Sie es einsetzen: in einem Kurs, in einer Portfolio 2.0 Vorlage, in einer Datenerhebung des Qualitätsmanagements oder beim Buchen im Course Planner (siehe [Einsatzorte](#usage)). Beim Buchen im Course Planner holt das Formular die Angaben direkt beim Buchen eines Angebots ein, ganz ohne Kurs. Öffnen Sie die Formular-Lernressource direkt, etwa mit einem Klick auf ihren Titel im Autorenbereich, sehen Sie das Formular und können es zum Ausprobieren ausfüllen. Ihre Antworten speichert OpenOlat dort nicht, und einreichen lässt sich das Formular nicht. Wer Antworten sammeln will, setzt das Formular an einem der Einsatzorte ein, meist in einem Kurs, siehe [Formulare in Kursen](../Forms_in_Courses.de.md).
 

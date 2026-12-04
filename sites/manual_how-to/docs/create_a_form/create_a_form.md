@@ -18,13 +18,12 @@ An OpenOlat course is composed of course elements. Most course elements are cont
 
 ![Course with three course elements, the course element of type form contains the form learning resource](assets/graphic_course_learning_resource_form_v1_en.png){ width=300px class="lightbox" title="Course element and learning resource" }
 
-**Attention!**<br>
-There is a learning resource "Form" and a course element "Form". The learning resource contains the form itself, the course element includes it in a course. A form learning resource can be used in different places in OpenOlat (see next section).
-
 This tutorial describes how to create the form **learning resource**.
 There are further instructions for using the learning resource in different course elements.
 
 !!! note "Note"
+
+    There is a learning resource "Form" and a course element "Form". The learning resource is the form, the course element includes it in a course. A form learning resource can be used in different places in OpenOlat (see next section).
 
     In previous OpenOlat versions, form learning resources were called **questionnaires**. They were based on the QTI 1.2 standard, which is now no longer supported.
 
