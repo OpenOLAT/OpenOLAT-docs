@@ -46,7 +46,9 @@ Kursbesitzer:innen, Betreuer:innen und Mitglieder mit dem Recht ["Bewertungs-Wer
 
 Wollen Sie alle oder sehr viele Teilnehmende auf einmal bewerten, nutzen Sie die Massenbewertung. Sie bewerten dann alle Personen in einem Arbeitsgang statt jede einzeln. Die Massenbewertung steht für die Kursbausteine ["Aufgabe", "Gruppenaufgabe"](Assessing_tasks_and_group_tasks.de.md), ["Bewertung"](Assessment_of_course_modules.de.md) und ["Videoaufgabe"](Course_Element_Video_Task.de.md) zur Verfügung, sofern sie Punkte, "Bestanden" oder Kommentare vorsehen.
 
-Klicken Sie im Bewertungswerkzeug rechts oben auf "Massenbewertung" und danach auf "Neue Massenbewertung starten". Die Bewertungen erstellen Sie in einem Tabellenprogramm und fügen sie mit Kopieren und Einfügen in das Feld der Massenbewertung ein. Wie das im Einzelnen geht, beschreibt das How-to [Wie und wo kann ich eine Massenbewertung vornehmen?](../../manual_how-to/bulk_assessment/bulk_assessment.de.md)
+![Massenbewertung starten Sie oben rechts im Bewertungswerkzeug oder im Kursbaustein Aufgabe direkt über der Teilnehmerliste](../../manual_how-to/bulk_assessment/assets/massenbewertung_kb_aufgabe_v1_de.png){ class="shadow lightbox" title="Kursbaustein Aufgabe im Bewertungswerkzeug" }
+
+Klicken Sie im Bewertungswerkzeug rechts oben auf "Massenbewertung", danach auf "Neue Massenbewertung starten" und wählen Sie den Kursbaustein. In den Kursbausteinen "Bewertung" und "Aufgabe" steht "Neue Massenbewertung starten" zusätzlich direkt über der Liste der Teilnehmenden, der Kursbaustein ist dann schon gewählt. In der "Aufgabe" erscheint der Button nur, wenn im Kurseditor im [Tab "Workflow"](Course_Element_Task/Task_Setup.de.md#workflow) der Schalter "Feedback" mit der Art "Durch Betreuende" oder der Schalter "Bewertung" eingeschaltet ist. Die Bewertungen erstellen Sie in einem Tabellenprogramm und fügen sie mit Kopieren und Einfügen in das Feld der Massenbewertung ein. Wie das im Einzelnen geht, beschreibt das How-to [Wie und wo kann ich eine Massenbewertung vornehmen?](../../manual_how-to/bulk_assessment/bulk_assessment.de.md)
 
 ## Filtermöglichkeiten {: #filter_options}
 
@@ -67,9 +69,9 @@ Schneller geht es mit den Tabs über den Filtern. Jeder Tab zeigt eine fertige A
 [Aufgaben und Gruppenaufgaben bewerten >](Assessing_tasks_and_group_tasks.de.md)<br>
 [Bewertung von Kursbausteinen >](Assessment_of_course_modules.de.md)<br>
 [Kursbaustein "Videoaufgabe" >](Course_Element_Video_Task.de.md)<br>
+[Aufgabe einrichten >](Course_Element_Task/Task_Setup.de.md)<br>
 [Wie und wo kann ich eine Massenbewertung vornehmen? >](../../manual_how-to/bulk_assessment/bulk_assessment.de.md)<br>
-[Lernpfadkurs - Kurseditor >](Learning_path_course_Course_editor.de.md)<br>
-[Aufgabe einrichten >](Course_Element_Task/Task_Setup.de.md)
+[Lernpfadkurs - Kurseditor >](Learning_path_course_Course_editor.de.md)
 
 **Weiterführend**<br>
 [Bewertungswerkzeug - Übersicht >](Assessment_tool_overview/index.de.md)<br>

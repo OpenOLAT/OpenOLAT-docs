@@ -46,7 +46,9 @@ Course owners, coaches and members with the right ["Assessment tool"](Members_ma
 
 If you want to assess all or very many participants at once, use the bulk assessment. You then assess all persons in one step instead of each one individually. The bulk assessment is available for the course elements ["Task", "Group task"](Assessing_tasks_and_group_tasks.md), ["Assessment"](Assessment_of_course_modules.md) and ["Video task"](Course_Element_Video_Task.md), provided they use points, "Passed" or comments.
 
-In the assessment tool, click on "Bulk assessment" in the top right corner and then on "Start new bulk assessment". You create the assessments in a spreadsheet program and paste them into the bulk assessment field with copy and paste. How this works in detail is described in the how-to [How and where can I do a bulk assessment?](../../manual_how-to/bulk_assessment/bulk_assessment.md)
+![You start a bulk assessment at the top right of the assessment tool or in the course element Task directly above the participant list](../../manual_how-to/bulk_assessment/assets/bulk_assessment_ce_task_v1_en.png){ class="shadow lightbox" title="Course element Task in the assessment tool" }
+
+In the assessment tool, click on "Bulk assessment" in the top right corner then on "Start new bulk assessment", and select the course element. In the course elements "Assessment" and "Task", "Start new bulk assessment" is also located directly above the list of participants, and the course element is then already selected. In the "Task", the button only appears if, in the course editor in the [tab "Workflow"](Course_Element_Task/Task_Setup.md#workflow), the switch "Feedback" with the type "By coaches" or the switch "Grading" is on. You create the assessments in a spreadsheet program and paste them into the bulk assessment field with copy and paste. How this works in detail is described in the how-to [How and where can I do a bulk assessment?](../../manual_how-to/bulk_assessment/bulk_assessment.md)
 
 ## Filter options {: #filter_options}
 
@@ -67,9 +69,9 @@ The tabs above the filters are quicker. Each tab shows a ready-made selection, "
 [Assessing tasks and group tasks >](Assessing_tasks_and_group_tasks.md)<br>
 [Assessment of course modules >](Assessment_of_course_modules.md)<br>
 [Course Element "Video task" >](Course_Element_Video_Task.md)<br>
+[Set up a task >](Course_Element_Task/Task_Setup.md)<br>
 [How and where can I do a bulk assessment? >](../../manual_how-to/bulk_assessment/bulk_assessment.md)<br>
-[Learning path course - Course editor >](Learning_path_course_Course_editor.md)<br>
-[Set up a task >](Course_Element_Task/Task_Setup.md)
+[Learning path course - Course editor >](Learning_path_course_Course_editor.md)
 
 **Further**<br>
 [Assessment tool - overview >](Assessment_tool_overview/index.md)<br>

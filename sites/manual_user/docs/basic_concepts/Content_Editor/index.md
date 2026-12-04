@@ -39,9 +39,9 @@ In the course element "Page" you open the Content Editor in two ways: in the cou
 
 **When the course editor is closed:**
 
-![The Edit mode switch is set to Off, highlighted in turquoise.](../assets/content_editor_page_run_mode_v1_de.png){ class="shadow lightbox" title="Course element Page in the course" }
+![The framed switch Edit mode is set to Off, use it to switch on editing of the page](../assets/content_editor_page_run_mode_v2_en.png){ class="shadow lightbox" title="Course element Page in the course · 2026.12.04" }
 
-The switch "Edit mode" turns editing of the page on and off.
+The switch "Edit mode" on the right above the page content turns editing of the page on and off. The button with the three dots to the right of it opens the "Course - Media Center" with the media shared with this course.
 
 **In the course editor:**
 
@@ -75,11 +75,16 @@ The dialog "Add content" is adapted to the form: besides "Text", "Media" and "Ot
 
 ### Portfolio 2.0 [:octicons-tag-16:{ title="from Release 11.0 (OO-2057)" }](https://track.frentix.com/issue/OO-2057){:target="_blank"} {: #portfolio}
 
-In Portfolio 2.0, where you keep your binders, you design the entries in your [binders](../../area_modules/My_portfolio_binders.md) with the Content Editor, whether the binder is independent of a course or comes from a [portfolio template](../../learningresources/Portfolio_template_Creation.md) or a [portfolio task](../../learningresources/Course_Element_Portfolio_Task.md). Like every page, an entry starts with a layout that you select via "Add a new layout".
+In Portfolio 2.0, where you keep your binders, you design the entries in your [binders](../../area_modules/My_portfolio_binders.md) with the Content Editor. This applies to binders independent of a course as well as to binders from a [portfolio template](../../learningresources/Portfolio_template_Creation.md) or a [portfolio task](../../learningresources/Course_Element_Portfolio_Task.md). Like every page in the Content Editor, an entry starts with a [layout](Editor_Layout.md) that you select via "Add a new layout".
 
-![Selection of the layout templates with nine grids, opened via Add a new layout.](../assets/content_editor_layout_portfolio_v1_de.png){ class="shadow lightbox" title="Entry in a binder in Portfolio 2.0" }
+![Add a new layout in the empty entry opens the framed selection Select a layout with nine grids](../assets/content_editor_layout_portfolio_v2_en.png){ class="shadow lightbox" title="Entry in a binder in Portfolio 2.0 · 2026.12.04" }
 
-Next to "Add a new layout" there is "Import" for a Markdown or Word file ([Import](Editor_Import.md)). As long as the entry is empty, there is also "Link content": with it you embed the content of an entry you have already written. The content stays linked to the other entry, so a change shows in both places ([Multiple use of entries](../../area_modules/Multiple_use_of_entries.md)).
+!!! tip "Take over existing content"
+
+    Next to "Add a new layout" there are two buttons with which you take over existing content:
+
+    * "Link content" embeds the content of an entry you have already written. The button only appears for an empty entry. The content stays linked to the other entry, so a change shows in both places ([Multiple use of entries](../../area_modules/Multiple_use_of_entries.md)).
+    * "Import" takes over a Markdown or Word file, also into an entry that already has content ([Import](Editor_Import.md)).
 
 [The Portfolio Editor >](../../area_modules/The_portfolio_editor_17_1.md)
 
