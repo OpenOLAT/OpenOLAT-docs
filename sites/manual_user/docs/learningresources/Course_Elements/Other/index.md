@@ -15,7 +15,7 @@ In the course editor, you find the course elements in the dialog "Insert course 
 
 The entry "Multiple HTML pages" is a wizard: in one step, it creates several course elements "HTML page" from your HTML files, including their structure.
 
-You also assign topics with the course element "Topic broker" from the group [Administration and Organisation](../Administration_and_Organisation/index.md). There, the participants choose several topics with a priority, and OpenOlat assigns the topics.
+You also assign topics with the course element "Topic broker" from the group [Administration and organisation](../Administration_and_Organisation/index.md). There, the participants choose several topics with a priority, and OpenOlat assigns the topics.
 
 ## Further information {: #further_information}
 

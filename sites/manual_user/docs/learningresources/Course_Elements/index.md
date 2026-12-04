@@ -18,7 +18,7 @@ Group | Purpose
 [Knowledge transfer](Knowledge_Transfer/index.md) | Provide course content and structure the course, also with content created outside OpenOlat.
 [Assessment](Assessment/index.md) | Check the participants' level of knowledge, assess their work and survey them.
 [Communication and collaboration](Communication_and_Collaboration/index.md) | Exchange and collaboration in the course, also live in virtual classrooms.
-[Administration and Organisation](Administration_and_Organisation/index.md) | Enrolment in groups, the assignment of topics and appointments as well as information and emails to the participants.
+[Administration and organisation](Administration_and_Organisation/index.md) | Enrolment in groups, the assignment of topics and appointments as well as information and emails to the participants.
 [Other](Other/index.md) | Own and external web pages, external learning applications via LTI (Learning Tools Interoperability), link lists, topic assignment and selection.
 
 ## General information on course elements

@@ -24,7 +24,7 @@ A [checklist](../learningresources/Course_Element_Checklist.md) is an example of
 
 Depending on the configuration, the following course element types, for example, are available to authors:
 
-![In the course editor you choose the course element from the groups Knowledge transfer, Assessment, Communication and collaboration, Administration and Organisation as well as Other](assets/general_functions_concept_course_elements_v2_en.png){ class="shadow lightbox" title="Insert course elements dialog in the course editor · 2026.10.21" }
+![In the course editor you choose the course element from the groups Knowledge transfer, Assessment, Communication and collaboration, Administration and organisation as well as Other](assets/general_functions_concept_course_elements_v2_en.png){ class="shadow lightbox" title="Insert course elements dialog in the course editor · 2026.10.21" }
 
 
 ## What is a learning resource?

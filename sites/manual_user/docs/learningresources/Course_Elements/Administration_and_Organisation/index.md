@@ -1,8 +1,8 @@
-# Administration and Organisation {: #administration_and_organisation}
+# Administration and organisation {: #administration_and_organisation}
 
 With the course elements of this group, you handle organisational matters in the course: enrolment in groups, the assignment of topics and appointments as well as information and emails to the participants.
 
-In the course editor, you find the course elements in the dialog "Insert course elements" in the group "Administration and Organisation":<br>
+In the course editor, you find the course elements in the dialog "Insert course elements" in the group "Administration and organisation":<br>
 `Course > Administration > Course editor > Insert course elements`
 
 * [:o_icon_o_en_icon: Enrolment](../../Course_Element_Enrolment.md)

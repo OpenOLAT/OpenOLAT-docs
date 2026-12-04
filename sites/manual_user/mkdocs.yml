@@ -396,7 +396,7 @@ nav:
         - Zoom:
           - "learningresources/zoom/index.md"
           - FAQ: "learningresources/zoom/faq.md"
-      - Administration and Organisation:
+      - Administration and organisation:
         - learningresources/Course_Elements/Administration_and_Organisation/index.md
         - Enrolment: "learningresources/Course_Element_Enrolment.md"
         - Info messages: "learningresources/Course_Element_Notifications.md"
