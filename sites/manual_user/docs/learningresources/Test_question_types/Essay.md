@@ -6,7 +6,7 @@ In the test editor, owners of the test, administrators and learning resource man
 
 ![Essay question asking for three Swiss cities and their cantons with an empty answer field and the word counter below](../assets/test_question_types_essay_example_v1_en.png){ class="shadow lightbox" title="Essay as seen by participants · 2026.11.23" }
 
-First enter a short title under "Title" and the question under "Question".
+First enter a short title under "Title" and the question under "Question" in the "Essay" tab.
 
 Then the following options are available:
 
@@ -38,7 +38,7 @@ You define who corrects in the course element Test with the setting [Correction]
         * An attempt only counts when the participants finish the test. A technical interruption does not use up an attempt. For an exam, you can therefore set "Max. number of attempts" to 1 (see [Limit number of test attempts](../Test_settings.md#limit_attempts)). After finishing, the test then cannot be started again.
         * The option [Allow to suspend](../Test_settings.md#allow_suspend) is not needed to continue the test. With this option, the participants leave the test voluntarily and continue it later. For an on-site exam, you therefore usually leave the option switched off.
     * If the number of attempts for the essay question is unlimited ("Limit number of attempts" in the [Score tab](../Configure_test_questions.md#score)), the participants submit the text with "Submit answer" again and again and continue writing afterwards. The regular submitting gives them security.
-    * If the test has a time limit (in the [test editor](../Configure_tests.md) or in the [course element](../Test_settings.md)), OpenOlat finishes the test when the time runs out and takes over the state of the last automatic save. Only text that the participants have written after that is lost, so at most the text of the last minute. Remind the participants shortly before the end to submit the answer once more with "Submit answer".
+    * If the test has a time limit (in the [test editor](../Configure_tests.md) or in the [course element](../Course_Element_Test/Test_Setup.md#tab_options)), OpenOlat finishes the test when the time runs out and takes over the state of the last automatic save. Only text that the participants have written after that is lost, so at most the text of the last minute. Remind the participants shortly before the end to submit the answer once more with "Submit answer".
 
 ## Further information {: #further_information}
 

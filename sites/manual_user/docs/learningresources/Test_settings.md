@@ -13,24 +13,21 @@ The "Options" tab is particularly important for tests. This is where you configu
 
 ![Tabs "Metadata", "Info", "Share" and "Options", with "Options" active, on the left the opened Administration menu with the entry "Settings"](assets/test_settings_menu_settings_v1_en.png){ class="shadow lightbox" title="Settings of a test learning resource · 2026.09.28" }
 
-In addition, further settings for the learning resource can be made in the other tabs "Metadata", "Info" and "Share". If the module "Catalog" is set to "Catalog V1", the tab "Catalog" appears as well. Make sure that the license information under "Metadata" corresponds to your requirements.
+In the tabs "Metadata", "Info" and "Share" you define further settings of the learning resource. If the module "Catalog" is set to "Catalog V1", the tab "Catalog" appears as well. Check in particular in the "Metadata" tab whether the license information corresponds to your requirements.
 
 ### Tab Options [:octicons-tag-16:{ title="from Release 20.3.0 (OO-8321)" }](https://track.frentix.com/issue/OO-8321)
 
 In the "Options" tab you define how participants work through the test: how many attempts they have, what is displayed to them during the test, and what they see after completion.
 
 !!! info "Important"
-    The settings made under Options are automatically adopted when the test is included in a [course](Tests_at_course_level.md) and, if desired, can be adapted in the respective course element Test in the course editor in the tabs "Test configuration" or "Options".
+    If you include the test in a [course](Tests_at_course_level.md), the course element Test takes over the settings from the "Options" tab. If needed, you adapt them in the course editor in the course element in the tabs "Test configuration" and "Options". If "Use configuration of the learning resource" is selected there, the settings of the test apply; with "Adjust configuration" the settings of the course element apply.
 
-    Whether the results are displayed on the test start page in the course is also configured directly in the course.
+    Whether the results appear on the start page of the test in the course is also defined in the course, see [Show assessment on test homepage](Course_Element_Test/Test_Setup.md#show_results_on_homepage).
 
 #### Standard settings {: #default_settings}
 
-Here you can choose a preconfigured selection of typical settings for different test usage situations.
-
-Decide, for example, whether it is a summative or formative test or use a different preset configuration. This makes it easier for inexperienced authors in particular to quickly find a suitable setting. However, later changes and individual adjustments are still possible.
-
-![Selection list with "Choose a profile...", "Summative (real test)" and "Formative (exercise test)" and the button "Apply configuration"](assets/Test_Standardeinstellungen_DE.png){ class="shadow lightbox" title="Standard settings field in the Options tab" }
+With the standard settings you set all options of this tab in one step to typical values for a summative or a formative test. In the "Choose a profile..." selection list, choose the entry "Summative (real test)" or "Formative (exercise test)" and click "Apply configuration". Afterwards you can still adapt individual options yourself. The values are only saved with "Save".<br>
+!["Choose a profile..." selection list and "Apply configuration" button: with them you apply the default setting for summative or formative tests](assets/test_settings_default_settings_v1_en.png){ class="shadow lightbox" title="Standard settings in the Options tab · 2026.12.04" }
 
 #### Limit number of test attempts {: #limit_attempts}
 
@@ -38,7 +35,7 @@ Activate this option to define how often participants may run through the test. 
 
 #### First successful attempt counts {: #block_after_success}
 
-As soon as the result "passed" is achieved, participants cannot perform the test again.
+Once participants have passed the test, they cannot perform it again.
 
 #### Anonymous users (guests) allowed {: #guest}
 
@@ -46,18 +43,17 @@ People without an OpenOlat account can also take the test. However, guests canno
 
 #### Display only module, hide LMS {: #hide_lms}
 
-This selection is made to prevent participants from accessing other OpenOlat functions during a test. OpenOlat is hidden and only displayed again once the test has been completed.
+With this option you prevent participants from calling up other OpenOlat functions during the test. OpenOlat hides the rest of the user interface and only shows it again after the test has been finished.
 
 #### Show question title {: #show_question_titles}
 
-Select the checkbox to show participants the titles of the questions. If the titles are not to be displayed but the navigation is activated, an anonymized title will appear in the menu navigation.
+Select the checkbox to show participants the titles of the questions. If the titles are hidden but the menu navigation is shown, an anonymized title appears there.
 
 #### Show menu navigation {: #show_menu}
 
-If you _do not_ allow menu navigation:
-
-* If "non-linear navigation" is set on the test, the navigation below the question can be called up via a button to select a different question.
-* If "linear navigation" is set on the test, the next question appears automatically after submitting an answer and participants cannot navigate to other questions.
+If the checkbox is selected, the participants see the menu navigation with all questions of the test next to the questions. Without menu navigation, how the participants get to another question depends on the "Navigation mode" setting in the test editor:<br>
+With "Non linear" they call up the navigation below the question via a button and select another question there.<br>
+With "Linear" the next question appears automatically after submitting an answer, and the participants cannot switch to other questions.
 
 #### Personal notes {: #notes}
 
@@ -77,7 +73,7 @@ If the checkbox is marked, the maximum achievable points per question in the tes
 
 #### Allow to suspend {: #allow_suspend}
 
-Ticking the checkbox allows participants to interrupt the test. The previous answers are saved and participants can continue answering the questions at a later time.
+If the checkbox is ticked, participants can interrupt the test. OpenOlat saves the previous answers, and the participants answer the remaining questions later.
 
 #### Allow to cancel {: #allow_cancel}
 
@@ -85,25 +81,22 @@ By ticking the checkbox, you allow participants to cancel the test without savin
 
 #### Generate a test receipt {: #digital_signature}
 
-If this option is selected, a test receipt is created at the end of the test, which can be downloaded as an XML file. It is used to verify the test.
-
+If the option is ticked, OpenOlat creates a test receipt as an XML file after the test has been finished. With it, the test result can be verified. The participants download it in the "Test receipt" row. The option only appears if system administrators have [switched on the test receipt](../../manual_admin/administration/e-Assessment_Test.md#tab_QTI). The test receipt is only created if a certificate for the signature is also stored there.<br>
+If "Generate a test receipt" is ticked, the option "Send the test receipt per mail" appears as well. If it is also ticked, the participants additionally receive the test receipt as an attachment to an email.<br>
 ![Highlighted "Test receipt" row with the "Download" link and the creation date, above it the number of attempts, score and status](assets/Testquittung_DE.png){ class="shadow lightbox" title="Performance overview of a completed test" }
-
-If the "Generate a test receipt" option is selected, the option "Send the test receipt per mail" can also be activated. The XML file created is then also sent to the participant by email.
 
 #### Show feedbacks {: #show_feedbacks}
 
-As long as this checkbox is selected, the feedback is displayed in the test history. If the checkbox is no longer selected, feedback is no longer displayed. This applies to the feedback for all question items and also the feedback that can be added at the test level. The individual feedbacks are configured in the test editor.
+If the checkbox is ticked, the participants see the feedbacks during the test. This applies to the feedbacks of all questions and to the feedback that you add at the level of the test. Without the tick, OpenOlat shows no feedbacks. You define the individual feedbacks in the test editor.
 
 #### Show results after test has been submitted {: #results}
 
-If this checkbox is selected, the result is displayed after the test has been completed. You select what exactly is displayed below under "Overview results":
-
-* **Test summary**: The metadata of the entire test is displayed as a summary (incl. points and pass/fail).
-* **Section summary**: The metadata of the section is displayed as a summary.
-* **Question summary**: The metadata for each individual question is displayed.
-* **Answer, submitted by participant**: The question is displayed together with the participant's answer.
-* **Solution**: The question is displayed together with the correct solution. If a correct solution is stored in the Feedback tab, it is also displayed in the results view with this option.
+If the checkbox is ticked, the participants see their result after finishing the test. You select what they see below under "Overview results":<br>
+**Test summary**: a summary of the entire test, with points and passed/failed.<br>
+**Section summary**: a summary per section.<br>
+**Question summary**: a summary per question.<br>
+**Answer, submitted by participant**: each question together with the answer of the participant.<br>
+**Solution**: each question together with the correct solution. If a correct solution is stored in the "Feedback" tab of a question, it appears as well.
 
 [To the top of the page ^](#test_settings)
 
@@ -115,11 +108,12 @@ If this checkbox is selected, the result is displayed after the test has been co
 **Mentioned on this page**<br>
 [Test: Administration >](Test_administration/index.md)<br>
 [Tests at course level >](Tests_at_course_level.md)<br>
-[Configure tests >](Configure_tests.md)
+[Set up a test >](Course_Element_Test/Test_Setup.md)<br>
+[Configure tests >](Configure_tests.md)<br>
+[e-Assessment Administration: Test >](../../manual_admin/administration/e-Assessment_Test.md)
 
 **Further reading**<br>
 [How do I proceed when I create a test? >](../../manual_how-to/test_creation_procedure/test_creation_procedure.md)<br>
-[Test editor >](Test_editor_QTI_2.1/index.md)<br>
-[Set up a test >](Course_Element_Test/Test_Setup.md)
+[Test editor >](Test_editor_QTI_2.1/index.md)
 
 [To the top of the page ^](#test_settings)

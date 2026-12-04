@@ -13,24 +13,21 @@ Wichtig für Tests ist vor allem der Tab "Optionen". Hier konfigurieren Sie den 
 
 ![Tabs "Metadaten", "Info", "Freigabe" und "Optionen", davon "Optionen" aktiv, links das geöffnete Menü Administration mit dem Eintrag "Einstellungen"](assets/test_settings_menu_settings_v1_de.png){ class="shadow lightbox" title="Einstellungen einer Test-Lernressource · 2026.09.28" }
 
-Darüber hinaus können in den weiteren Tabs "Metadaten", "Info" und "Freigabe" weitere Einstellungen der Lernressource vorgenommen werden. Ist das Modul "Katalog" auf "Katalog V1" eingestellt, erscheint zusätzlich der Tab "Katalog". Achten Sie hier besonders darauf, dass die eingestellte Lizenzangabe unter "Metadaten" Ihren Vorstellungen entspricht.
+In den Tabs "Metadaten", "Info" und "Freigabe" legen Sie weitere Einstellungen der Lernressource fest. Ist das Modul "Katalog" auf "Katalog V1" eingestellt, erscheint zusätzlich der Tab "Katalog". Prüfen Sie im Tab "Metadaten" besonders, ob die Lizenzangabe Ihren Vorstellungen entspricht.
 
 ### Tab Optionen [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-8321)" }](https://track.frentix.com/issue/OO-8321)
 
 Im Tab "Optionen" legen Sie fest, wie Teilnehmende den Test durchlaufen: wie viele Versuche sie haben, was ihnen während des Tests angezeigt wird und was sie nach dem Abschluss zu sehen bekommen.
 
 !!! info "Wichtig"
-    Die Einstellungen, welche unter Optionen vorgenommen werden, werden beim Einbinden des Tests in einen [Kurs](Tests_at_course_level.de.md) automatisch übernommen und können falls gewünscht im jeweiligen Kursbaustein Test im Kurseditor in den Tabs "Test-Konfiguration" bzw. "Optionen" angepasst werden.
+    Binden Sie den Test in einen [Kurs](Tests_at_course_level.de.md) ein, übernimmt der Kursbaustein Test die Einstellungen aus dem Tab "Optionen". Bei Bedarf passen Sie sie im Kurseditor im Kursbaustein in den Tabs "Test-Konfiguration" und "Optionen" an. Ist dort "Konfiguration von Lernressource übernehmen" gewählt, gelten die Einstellungen des Tests, mit "Konfiguration anpassen" gelten die Einstellungen des Kursbausteins.
 
-    Ob die Ergebnisse auf der Test-Startseite im Kurs dargestellt werden, wird ebenfalls direkt im Kurs konfiguriert.
+    Ob die Ergebnisse auf der Startseite des Tests im Kurs erscheinen, legen Sie ebenfalls im Kurs fest, siehe [Resultate auf Test-Startseite anzeigen](Course_Element_Test/Test_Setup.de.md#show_results_on_homepage).
 
 #### Standardeinstellungen {: #default_settings}
 
-Hier wählen Sie eine vorkonfigurierte Auswahl von typischen Einstellungen für unterschiedliche Nutzungssituationen von Tests.
-
-Entscheiden Sie z. B., ob es sich um einen summativen oder formativen Test handelt, oder verwenden Sie eine andere voreingestellte Konfiguration. Das erleichtert es gerade unerfahrenen Autor:innen schnell zu einer passenden Einstellung zu gelangen. Spätere Änderungen und individuelle Anpassungen sind aber weiterhin möglich.
-
-![Auswahlliste mit "Profil wählen...", "Summativ (scharfe Prüfung)" und "Formativ (Übungstest)" sowie der Button "Konfiguration übernehmen"](assets/Test_Standardeinstellungen_DE.png){ class="shadow lightbox" title="Feld Standardeinstellungen im Tab Optionen" }
+Mit den Standardeinstellungen setzen Sie alle Optionen dieses Tabs in einem Schritt auf typische Werte für einen summativen oder einen formativen Test. Wählen Sie in der Auswahlliste "Profil wählen..." den Eintrag "Summativ (scharfe Prüfung)" oder "Formativ (Übungstest)" und klicken Sie auf "Konfiguration übernehmen". Danach passen Sie einzelne Optionen weiterhin selbst an. Gespeichert sind die Werte erst mit "Speichern".<br>
+![Auswahlliste "Profil wählen..." und Button "Konfiguration übernehmen": Damit übernehmen Sie die Standardeinstellung für summative oder formative Tests](assets/test_settings_default_settings_v1_de.png){ class="shadow lightbox" title="Standardeinstellungen im Tab Optionen · 2026.12.04" }
 
 #### Anzahl der Testversuche einschränken {: #limit_attempts}
 
@@ -38,26 +35,25 @@ Aktivieren Sie diese Option, um festzulegen, wie oft Teilnehmende den Test durch
 
 #### Erster bestandener Lösungsversuch zählt {: #block_after_success}
 
-Sobald das Ergebnis "bestanden" erreicht wird, können Teilnehmende den Test nicht noch einmal durchführen.
+Haben Teilnehmende den Test bestanden, können sie ihn nicht noch einmal durchführen.
 
 #### Anonyme Benutzer:innen (Gäste) erlauben {: #guest}
 
-Personen ohne OpenOlat Account können ebenfalls den Test absolvieren. Gäste können den Test jedoch nicht unterbrechen. Es werden nur abgeschlossene Tests gezählt. Die Resultate stehen ebenfalls in der Teststatistik zur Verfügung.
+Personen ohne OpenOlat-Konto können ebenfalls den Test absolvieren. Gäste können den Test jedoch nicht unterbrechen. Es werden nur abgeschlossene Tests gezählt. Die Resultate stehen ebenfalls in der Teststatistik zur Verfügung.
 
 #### Nur Modul anzeigen, LMS ausblenden {: #hide_lms}
 
-Diese Auswahl wird gewählt, um zu verhindern, dass Teilnehmende während eines Tests auf andere OpenOlat-Funktionen Zugriff haben. OpenOlat wird dabei ausgeblendet und erst wieder nach Beenden des Tests angezeigt.
+Mit dieser Option verhindern Sie, dass Teilnehmende während des Tests andere Funktionen von OpenOlat aufrufen. OpenOlat blendet die übrige Oberfläche aus und zeigt sie erst nach dem Beenden des Tests wieder an.
 
 #### Fragetitel anzeigen {: #show_question_titles}
 
-Markieren Sie die Checkbox, um den Teilnehmenden die Titel der Fragen anzuzeigen. Wenn die Titel nicht angezeigt werden sollen, aber die Navigation aktiviert ist, dann erscheint in der Menü-Navigation ein anonymisierter Titel.
+Markieren Sie die Checkbox, um den Teilnehmenden die Titel der Fragen anzuzeigen. Sind die Titel ausgeblendet, aber die Menu-Navigation angezeigt, erscheint dort ein anonymisierter Titel.
 
 #### Menu-Navigation anzeigen {: #show_menu}
 
-Wenn Sie die Menu-Navigation _nicht_ erlauben:
-
-* ist am Test "nicht lineare Navigation" eingestellt, kann die Navigation unterhalb der Frage über einen Button aufgerufen werden, um eine andere Frage auszuwählen.
-* ist am Test "lineare Navigation" eingestellt, erscheint nach dem Abschicken einer Antwort automatisch die nächste Frage und Teilnehmende können nicht zu anderen Fragen navigieren.
+Ist die Checkbox markiert, sehen die Teilnehmenden neben den Fragen die Menu-Navigation mit allen Fragen des Tests. Ohne Menu-Navigation hängt es von der Einstellung "Navigation" im Testeditor ab, wie die Teilnehmenden zu einer anderen Frage gelangen:<br>
+Bei "Nicht linear" rufen sie die Navigation unterhalb der Frage über einen Button auf und wählen dort eine andere Frage aus.<br>
+Bei "Linear" erscheint nach dem Abschicken einer Antwort automatisch die nächste Frage, und die Teilnehmenden können nicht zu anderen Fragen wechseln.
 
 #### Persönliche Notizen {: #notes}
 
@@ -77,7 +73,7 @@ Ist die Checkbox markiert, werden die maximal erreichbaren Punkte pro Frage im T
 
 #### Unterbrechen erlauben {: #allow_suspend}
 
-Das Ankreuzen der Checkbox bewirkt, dass Teilnehmende den Test unterbrechen können. Hierbei werden die bisherigen Antworten gespeichert und sie haben die Möglichkeit zu einem späteren Zeitpunkt mit der Beantwortung der Fragen fortzufahren.
+Ist die Checkbox angekreuzt, können Teilnehmende den Test unterbrechen. OpenOlat speichert dabei die bisherigen Antworten, und die Teilnehmenden beantworten die übrigen Fragen später.
 
 #### Abbrechen erlauben {: #allow_cancel}
 
@@ -85,25 +81,22 @@ Mit dem Ankreuzen der Checkbox erlauben Sie den Teilnehmenden den Test abzubrech
 
 #### Testquittung erstellen {: #digital_signature}
 
-Wenn diese Option angewählt wird, wird nach Beenden des Tests eine Testquittung erstellt, welche als XML-File heruntergeladen werden kann. Es dient der Verifizierung des Tests.
-
+Ist die Option angekreuzt, erstellt OpenOlat nach dem Beenden des Tests eine Testquittung als XML-Datei. Mit ihr lässt sich das Testresultat verifizieren. Die Teilnehmenden laden sie in der Zeile "Testquittung" herunter. Die Option erscheint nur, wenn Systemadministrator:innen die [Testquittung eingeschaltet](../../manual_admin/administration/e-Assessment_Test.de.md#tab_QTI) haben. Erstellt wird die Testquittung nur, wenn dort auch ein Zertifikat für die Signatur hinterlegt ist.<br>
+Ist "Testquittung erstellen" angekreuzt, erscheint zusätzlich die Option "Testquittung per Mail schicken". Ist auch sie angekreuzt, erhalten die Teilnehmenden die Testquittung zusätzlich als Anhang einer E-Mail.<br>
 ![Markierte Zeile "Testquittung" mit dem Link "Herunterladen" und dem Erstellungsdatum, darüber Anzahl Versuche, Punktzahl und Status](assets/Testquittung_DE.png){ class="shadow lightbox" title="Leistungsübersicht eines abgeschlossenen Tests" }
-
-Wenn die Option "Testquittung erstellen" ausgewählt ist, kann die Option "Testquittung per Mail schicken" zusätzlich aktiviert werden. Das erstellte XML-File wird dann zusätzlich per Mail an die Teilnehmenden verschickt.
 
 #### Feedbacks anzeigen {: #show_feedbacks}
 
-Solange diese Checkbox ausgewählt ist, werden die Feedbacks im Testverlauf angezeigt. Wenn die Checkbox nicht mehr ausgewählt ist, werden keine Feedbacks mehr angezeigt. Dies betrifft die Feedbacks aller Frageitems und auch das Feedback, welches auf der Ebene Test hinzugefügt werden kann. Die einzelnen Feedbacks werden im Testeditor konfiguriert.
+Ist die Checkbox angekreuzt, sehen die Teilnehmenden während des Tests die Feedbacks. Das gilt für die Feedbacks aller Fragen und für das Feedback, das Sie auf der Ebene des Tests hinzufügen. Ohne Häkchen zeigt OpenOlat keine Feedbacks an. Die einzelnen Feedbacks legen Sie im Testeditor fest.
 
 #### Resultate nach Abgabe des Tests anzeigen {: #results}
 
-Wenn diese Checkbox ausgewählt ist, wird das Resultat nach Beenden des Tests angezeigt. Was genau angezeigt wird, wählen Sie darunter unter "Übersicht Resultate":
-
-* **Testzusammenfassung**: Die Metadaten des gesamten Tests werden als Zusammenfassung angezeigt (inkl. Punkte und Bestanden/Nicht bestanden).
-* **Sektionszusammenfassung**: Die Metadaten der Sektion werden als Zusammenfassung angezeigt.
-* **Fragezusammenfassung**: Die Metadaten jeder einzelnen Frage werden angezeigt.
-* **Antwort, von Teilnehmer:in abgegeben**: Es wird die Fragestellung zusammen mit der Antwort der teilnehmenden Person angezeigt.
-* **Lösung**: Es wird die Fragestellung zusammen mit der korrekten Lösung angezeigt. Wenn im Tab Feedback eine korrekte Lösung hinterlegt ist, wird diese in der Resultatansicht mit dieser Option auch angezeigt.
+Ist die Checkbox angekreuzt, sehen die Teilnehmenden nach dem Beenden des Tests ihr Resultat. Was sie sehen, wählen Sie darunter unter "Übersicht Resultate":<br>
+**Testzusammenfassung**: eine Zusammenfassung des gesamten Tests, mit Punkten und Bestanden/Nicht bestanden.<br>
+**Sektionszusammenfassung**: eine Zusammenfassung je Sektion.<br>
+**Fragezusammenfassung**: eine Zusammenfassung je Frage.<br>
+**Antwort, von Teilnehmer:in abgegeben**: jede Frage zusammen mit der Antwort der teilnehmenden Person.<br>
+**Lösung**: jede Frage zusammen mit der korrekten Lösung. Ist im Tab "Feedback" einer Frage eine korrekte Lösung hinterlegt, erscheint auch sie.
 
 [Zum Seitenanfang ^](#test_settings)
 
@@ -115,11 +108,12 @@ Wenn diese Checkbox ausgewählt ist, wird das Resultat nach Beenden des Tests an
 **Auf dieser Seite erwähnt**<br>
 [Test: Administration >](Test_administration/index.de.md)<br>
 [Tests auf Kursebene >](Tests_at_course_level.de.md)<br>
-[Test konfigurieren >](Configure_tests.de.md)
+[Test einrichten >](Course_Element_Test/Test_Setup.de.md)<br>
+[Test konfigurieren >](Configure_tests.de.md)<br>
+[e-Assessment Administration: Test >](../../manual_admin/administration/e-Assessment_Test.de.md)
 
 **Weiterführend**<br>
 [Wie gehe ich vor, wenn ich einen Test erstelle? >](../../manual_how-to/test_creation_procedure/test_creation_procedure.de.md)<br>
-[Testeditor >](Test_editor_QTI_2.1/index.de.md)<br>
-[Test einrichten >](Course_Element_Test/Test_Setup.de.md)
+[Testeditor >](Test_editor_QTI_2.1/index.de.md)
 
 [Zum Seitenanfang ^](#test_settings)

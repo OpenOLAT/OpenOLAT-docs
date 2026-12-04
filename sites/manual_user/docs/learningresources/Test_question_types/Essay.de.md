@@ -6,7 +6,7 @@ Im Testeditor fügen Besitzer:innen des Tests, Administrator:innen und Lernresso
 
 ![Freitext-Frage nach drei Schweizer Städten und ihren Kantonen mit leerem Antwortfeld und dem Wortzähler darunter](../assets/test_question_types_essay_example_v1_de.png){ class="shadow lightbox" title="Freitext aus Sicht der Teilnehmenden · 2026.11.23" }
 
-Geben Sie zuerst unter "Titel" einen kurzen Titel und unter "Frage" die Frage ein.
+Geben Sie zuerst im Tab "Freitext" unter "Titel" einen kurzen Titel und unter "Frage" die Frage ein.
 
 Danach stehen folgende Optionen zur Wahl:
 
@@ -38,7 +38,7 @@ Wer korrigiert, legen Sie im Kursbaustein Test mit der Einstellung [Korrektur](.
         * Ein Versuch zählt erst, wenn die Teilnehmenden den Test beenden. Ein technischer Unterbruch verbraucht keinen Versuch. Für eine Prüfung können Sie deshalb "Max. Anzahl Versuche" auf 1 setzen (siehe [Anzahl der Testversuche einschränken](../Test_settings.de.md#limit_attempts)). Nach dem Beenden lässt sich der Test dann nicht nochmals starten.
         * Die Option [Unterbrechen erlauben](../Test_settings.de.md#allow_suspend) ist für die Fortsetzung nicht nötig. Mit dieser Option verlassen die Teilnehmenden den Test freiwillig und setzen ihn später fort. Bei einer Präsenzprüfung lassen Sie die Option deshalb meist ausgeschaltet.
     * Ist die Anzahl Versuche für die Freitext-Frage unbeschränkt ("Anzahl Versuche einschränken" im [Tab Punkte](../Configure_test_questions.de.md#score)), schicken die Teilnehmenden den Text mit "Antwort speichern" immer wieder ab und schreiben danach weiter. Das regelmässige Abschicken gibt ihnen Sicherheit.
-    * Hat der Test eine Zeitbeschränkung (im [Testeditor](../Configure_tests.de.md) oder im [Kursbaustein](../Test_settings.de.md)), beendet OpenOlat ihn beim Ablauf der Zeit und übernimmt den Stand der letzten automatischen Speicherung. Verloren geht nur Text, den die Teilnehmenden danach geschrieben haben, also höchstens der Text der letzten Minute. Erinnern Sie die Teilnehmenden kurz vor Schluss daran, die Antwort mit "Antwort speichern" nochmals abzugeben.
+    * Hat der Test eine Zeitbeschränkung (im [Testeditor](../Configure_tests.de.md) oder im [Kursbaustein](../Course_Element_Test/Test_Setup.de.md#tab_options)), beendet OpenOlat ihn beim Ablauf der Zeit und übernimmt den Stand der letzten automatischen Speicherung. Verloren geht nur Text, den die Teilnehmenden danach geschrieben haben, also höchstens der Text der letzten Minute. Erinnern Sie die Teilnehmenden kurz vor Schluss daran, die Antwort mit "Antwort speichern" nochmals abzugeben.
 
 ## Weiterführende Informationen {: #further_information}
 
