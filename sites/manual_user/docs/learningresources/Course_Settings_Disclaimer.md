@@ -10,7 +10,7 @@ If persons have to agree to rules before their first visit to the course, for ex
 
     To have it activated, contact your organisation.
 
-The tab only exists for courses. You see it if the option "Course related terms of use and privacy policy" is switched on in the system administration, under `Administration > Modules > Course` ([Module Course](../../manual_admin/administration/Modules_Course.md#enable_course_option)).
+The tab belongs to the settings of a course. It appears as soon as the option "Course related terms of use and privacy policy" is switched on in the [system administration](Administration/index.md#course_vs_system_administration), under `Administration > Modules > Course` ([Module Course](../../manual_admin/administration/Modules_Course.md#enable_course_option)).
 
 Like all tabs of the [course settings](Course_Settings/index.md), it is visible to owners of the course, learning resource managers and administrators, and also to persons with the right "Course editor" from the [Members management](Members_management.md#section_rights).
 
@@ -35,11 +35,11 @@ After consenting, participants can read the texts again at any time in the "My c
 [To the top of the page ^](#tab_disclaimer)
 
 
-## Change or switch off the texts {: #change}
+## Change or switch off terms of use and privacy policy {: #change}
 
-If you change a text after persons have already consented, OpenOlat asks in the dialog "Updated configuration" whether all existing consents are revoked. This way, everyone agrees to the new version again before entering the course again.
+If you change the terms of use or the privacy policy after persons have already consented, OpenOlat asks in the dialog "Updated configuration" whether all existing consents are revoked. Every field counts as a change, i.e. title, terms and the labels of the checkboxes, and so does switching one of the two on or off. If you revoke the consents, everyone agrees to the new version again before entering the course again.
 
-If you switch off both texts, OpenOlat asks whether the existing consents are deleted.
+If you switch off both the terms of use and the privacy policy, OpenOlat asks whether the existing consents are deleted.
 
 [To the top of the page ^](#tab_disclaimer)
 
@@ -57,6 +57,7 @@ There you revoke or delete individual consents, see [Members management](Members
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Course Administration: Overview >](Administration/index.md)<br>
 [Module Course >](../../manual_admin/administration/Modules_Course.md)<br>
 [Course Settings >](Course_Settings/index.md)<br>
 [Members management >](Members_management.md)<br>

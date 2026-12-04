@@ -16,7 +16,7 @@ If you want to build, set up or evaluate a course, open the "Administration" but
 
 Other learning resources also have an "Administration" menu, with fewer menu items. Which ones depends on the type of learning resource.
 
-The section [Menu items](#menu_items) shows what each menu item is for and where it is described.
+The section [Overview of the menu items](#menu_items) shows what each menu item is for and where it is described.
 
 
 ## Course administration and system administration {: #course_vs_system_administration}
@@ -27,9 +27,7 @@ In OpenOlat, two menus are called "Administration": the menu in an opened course
 
 You open the course administration in the course at the top left with the "Administration" button. Everything you change there applies only to this one course: for example, you manage the members, build the course in the course editor or define its settings under `Course > Administration > Settings`.
 
-Which menu items you see depends on your role and your rights in the course: owners see all of them, coaches fewer, persons with individual rights from the members management the menu items for these rights. Two persons in the same course therefore see different menu items if their roles or rights differ. OpenOlat shows the "Administration" button as soon as your role or a right unlocks at least one menu item. The menu item "Settings" is visible to owners and to persons with the right "Course editor". Owners grant rights in the [Rights area of the members management](../Members_management.md#section_rights).
-
-System administrators reach the system administration via the menu item "Administration" in the main navigation; only they see this menu item. What they set there applies to the whole OpenOlat instance and thus to all courses. For example, they switch on the [modules](../../../manual_admin/administration/Modules/index.md) under `Administration > Modules` and define the [default settings](../../../manual_admin/administration/Modules_Course.md#default_settings) with which new courses start under `Administration > Modules > Course`. If you need a function that only the system administration can switch on, contact your organisation.
+System administrators operate the system administration. What they set there applies to all courses of the OpenOlat instance. If you need a function that is switched on there, contact your organisation.
 
 In the manual, the click path shows which menu is meant. A click path into the course administration starts with the course: `Course > Administration > Settings`. A click path into the system administration starts with "Administration", and the sentence before it names the system administration, for example: in the system administration under `Administration > Modules > Course`. Other learning resources have their own "Administration" menu, and their click path starts with the learning resource, for example `Test > Administration > Settings`.
 
@@ -38,7 +36,16 @@ In the manual, the click path shows which menu is meant. A click path into the c
 
 ---
 
-## Menu items {: #menu_items}
+## Role-specific menu items {: #visible_menu_items}
+
+Which menu items you see depends on your role and your rights in the course: owners see all of them, coaches fewer, persons with individual rights from the members management the menu items for these rights. Two persons in the same course therefore see different menu items if their roles or rights differ. OpenOlat shows the "Administration" button as soon as your role or a right unlocks at least one menu item. The menu item "Settings" is visible to owners and to persons with the right "Course editor". Owners grant rights in the [Rights area of the members management](../Members_management.md#section_rights).
+
+[To the top of the page ^](#course_administration)
+
+
+---
+
+## Overview of the menu items {: #menu_items}
 
 If you are looking for a menu item, the overview tells you in one sentence what it is for, and the link takes you to its description. The tables follow the "Administration" menu: each table corresponds to a group that the menu separates with a line, in the same order as there. In the menu, the groups have no title; the titles above the tables say what the menu items of a group are for.
 

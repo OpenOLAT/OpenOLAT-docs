@@ -10,7 +10,7 @@ Müssen Personen vor dem ersten Kursbesuch Regeln zustimmen, etwa zur Nutzung de
 
     Für die Aktivierung wenden Sie sich an Ihre Organisation.
 
-Den Tab gibt es nur bei Kursen. Sie sehen ihn, wenn in der System-Administration die Option "Kursbezogene Nutzungsbedingungen und Datenschutzerklärung" eingeschaltet ist, unter `Administration > Module > Kurs` ([Modul Kurs](../../manual_admin/administration/Modules_Course.de.md#enable_course_option)).
+Der Tab gehört zu den Einstellungen eines Kurses. Er erscheint, sobald in der [System-Administration](Administration/index.de.md#course_vs_system_administration) die Option "Kursbezogene Nutzungsbedingungen und Datenschutzerklärung" eingeschaltet ist, unter `Administration > Module > Kurs` ([Modul Kurs](../../manual_admin/administration/Modules_Course.de.md#enable_course_option)).
 
 Wie alle Tabs der [Kurseinstellungen](Course_Settings/index.de.md) sehen ihn Besitzer:innen des Kurses, Lernressourcenverwalter:innen und Administrator:innen, ausserdem Personen mit dem Recht "Kurseditor" aus der [Mitgliederverwaltung](Members_management.de.md#section_rights).
 
@@ -35,11 +35,11 @@ Nach der Zustimmung lesen Teilnehmende die Texte jederzeit wieder im Menü "Mein
 [Zum Seitenanfang ^](#tab_disclaimer)
 
 
-## Texte ändern oder ausschalten {: #change}
+## Nutzungsbedingungen und Datenschutzerklärung ändern oder ausschalten {: #change}
 
-Ändern Sie einen Text, nachdem schon Personen eingewilligt haben, fragt OpenOlat im Dialog "Veränderte Konfiguration", ob alle bestehenden Einwilligungen widerrufen werden. So stimmen alle der neuen Fassung erneut zu, bevor sie den Kurs wieder betreten.
+Ändern Sie die Nutzungsbedingungen oder die Datenschutzerklärung, nachdem schon Personen eingewilligt haben, fragt OpenOlat im Dialog "Veränderte Konfiguration", ob alle bestehenden Einwilligungen widerrufen werden. Als Änderung zählt jedes Feld, also Titel, Bedingungen und die Beschriftungen der Checkboxen, und ebenso das Ein- oder Ausschalten einer der beiden. Widerrufen Sie die Einwilligungen, stimmen alle der neuen Fassung erneut zu, bevor sie den Kurs wieder betreten.
 
-Schalten Sie beide Texte aus, fragt OpenOlat, ob die bestehenden Einwilligungen gelöscht werden.
+Schalten Sie Nutzungsbedingungen und Datenschutzerklärung beide aus, fragt OpenOlat, ob die bestehenden Einwilligungen gelöscht werden.
 
 [Zum Seitenanfang ^](#tab_disclaimer)
 
@@ -57,6 +57,7 @@ Dort widerrufen oder löschen Sie einzelne Einwilligungen, siehe [Mitgliederverw
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Kurs-Administration: Übersicht >](Administration/index.de.md)<br>
 [Modul Kurs >](../../manual_admin/administration/Modules_Course.de.md)<br>
 [Kurseinstellungen >](Course_Settings/index.de.md)<br>
 [Mitgliederverwaltung >](Members_management.de.md)<br>

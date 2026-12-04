@@ -1,16 +1,18 @@
 # Kurseinstellungen - Tab Freigabe {: #tab_share}
 
+!!! info "Abschnitte im Tab Freigabe"
+
+    * **[Verwendung](#section_usage)**: woher die Mitglieder des Kurses kommen.
+    * **[Freigabe](#section_share)**: wer den Kurs nutzt und verwaltet, mit Zugang für Teilnehmer:innen, Direktlink, Austritt, administrativer Freigabe, Rechten für Autor:innen und externen **OER-Katalogen**.
+    * **[Angebot](#section_offer)**: wie Teilnehmende den Kurs buchen und wie er im **Katalog 2.0** erscheint.
+    * **[LTI 1.3 Zugangskonfiguration](#section_LTI)**: wie ein **anderes LMS** den Kurs aufruft.
+    * **[Freigabeübersicht](#section_share_overview)**: wer auf den Kurs zugreift, nach **Rolle** gezählt.
+
+    Welche Abschnitte ein Kurs zeigt, hängt von seinem Verwendungszweck ab, siehe [Welche Abschnitte erscheinen?](#sections_by_usage)
+
 Im Tab Freigabe legen Sie fest, wer Ihren Kurs nutzt und wer ihn verwaltet: woher die Mitglieder kommen, ob Teilnehmende den Kurs selbst buchen und welche Organisationen administrativ darauf zugreifen. Sie öffnen den Tab unter `Kurs > Administration > Einstellungen > Tab "Freigabe"`. Das Menü "Einstellungen" steht Besitzer:innen des Kurses, Lernressourcenverwalter:innen und Administrator:innen zur Verfügung, ausserdem Personen mit dem Recht "Kurseditor".
 
 ![Über das Werkzeug-Menü Administration und den Eintrag Einstellungen erreichen Sie die Einstellungs-Tabs, darunter den Tab Freigabe](../assets/course_settings_share_entry_v2_de.png){ class="shadow lightbox" title="Menü Administration eines Kurses · 2026.11.12" }
-
-Im Tab Freigabe finden Sie diese Abschnitte. Welche davon ein Kurs tatsächlich zeigt, hängt an seinem Verwendungszweck: siehe [Welche Abschnitte erscheinen?](#sections_by_usage)
-
-[Verwendung](#section_usage)<br>
-[Freigabe](#section_share)<br>
-[Angebot](#section_offer)<br>
-[LTI 1.3 Zugangskonfiguration](#section_LTI)<br>
-[Freigabeübersicht](#section_share_overview)
 
 ---
 
@@ -37,12 +39,12 @@ Bei einem Kurs im Course Planner bleibt im Abschnitt Freigabe deshalb nur die Ad
 
 !!! info "Wichtig"
 
-    Einige Abschnitte und Einstellungen hängen zusätzlich an Modulen, die Systemadministrator:innen einschalten:
+    Vier Abschnitte und Einstellungen hängen zusätzlich an Modulen, die Systemadministrator:innen einschalten:
 
-    - Den Abschnitt Externe OER-Kataloge und Suchmaschinen gibt es nur, wenn das Modul OAI-PMH aktiviert ist.
-    - Die Administrative Freigabe gibt es nur, wenn das Modul Organisationen aktiviert ist.
-    - Den Verwendungszweck "Verwendung im Course Planner" gibt es nur, wenn das Modul Course Planner aktiviert ist.
-    - Den Abschnitt LTI 1.3 Zugangskonfiguration gibt es nur, wenn das Modul "LTI 1.3" eingeschaltet ist. Administrator:innen sehen den Abschnitt dann immer. Kursbesitzer:innen sehen ihn, wenn die System-Administration bei "Besitzer:in mit Autorenrecht kann Deployment hinzufügen" die Option "Für alle Kurse aktivieren" gewählt hat: `Administration > Externe Werkzeuge > LTI > Tab "Konfiguration"`. Steht dort "Muss pro Kurs aktiviert werden", schalten Administrator:innen oder Lernressourcenverwalter:innen im Kurs die Option "'LTI 1.3'-Freigabe für Kursbesitzer:innen mit Autorenrecht aktivieren" ein: `Kurs > Administration > Einstellungen > Tab "Optionen"`.
+    - Den Abschnitt Externe OER-Kataloge und Suchmaschinen zeigt OpenOlat, sobald das Modul OAI-PMH aktiviert ist.
+    - Die Administrative Freigabe erscheint, sobald das Modul Organisationen aktiviert ist.
+    - Den Verwendungszweck "Verwendung im Course Planner" bietet OpenOlat an, sobald das Modul Course Planner aktiviert ist.
+    - Den Abschnitt LTI 1.3 Zugangskonfiguration zeigt OpenOlat, sobald das Modul "LTI 1.3" eingeschaltet ist. Administrator:innen sehen den Abschnitt dann immer. Kursbesitzer:innen sehen ihn, wenn die System-Administration bei "Besitzer:in mit Autorenrecht kann Deployment hinzufügen" die Option "Für alle Kurse aktivieren" gewählt hat: `Administration > Externe Werkzeuge > LTI > Tab "Konfiguration"`. Steht dort "Muss pro Kurs aktiviert werden", schalten Administrator:innen oder Lernressourcenverwalter:innen im Kurs die Option "'LTI 1.3'-Freigabe für Kursbesitzer:innen mit Autorenrecht aktivieren" ein: `Kurs > Administration > Einstellungen > Tab "Optionen"`.
 
 Die Beschreibungen der folgenden Abschnitte gehen vom Verwendungszweck "Eigenständig" aus.
 
@@ -104,8 +106,7 @@ Bei "Buchbare und offene Angebote" buchen die Teilnehmenden den Kurs selbst, je 
 
 #### Direktlink {: #section_share_direct_link}
 
-Mit dem Direktlink öffnen Personen den Kurs direkt, ohne ihn zu suchen. Ist die Person nicht in OpenOlat registriert oder nicht eingeloggt, erscheint zuerst der Login-Bildschirm. Ist sie noch nicht Mitglied des Kurses, zeigt der Direktlink die Infoseite des Kurses mit den buchbaren Angeboten, bei einem Angebot "Frei verfügbar" mit dem Button "Buchen".
-
+Mit dem Direktlink öffnen Personen den Kurs direkt, ohne ihn zu suchen. Ist die Person nicht in OpenOlat registriert oder nicht eingeloggt, erscheint zuerst der Login-Bildschirm. Ist sie noch nicht Mitglied des Kurses, zeigt der Direktlink die Infoseite des Kurses mit den buchbaren Angeboten, bei einem Angebot "Frei verfügbar" mit dem Button "Buchen".<br>
 Mit "In Zwischenablage kopieren" übernehmen Sie den Direktlink in eine E-Mail oder auf eine Webseite. Mit "QR-Code anzeigen" zeigen Sie ihn als QR-Code, etwa auf einem Aushang, und mit "PNG herunterladen" speichern Sie den QR-Code als Bild. Mehr dazu steht unter [Links kopieren und als QR-Code weitergeben](../../basic_concepts/Navigation.de.md#url_field). [:octicons-tag-16:{ title="ab Release 21.1.2 (OO-9982)" }](https://track.frentix.com/issue/OO-9982){:target="_blank"}
 
 #### Teilnehmer:innen können austreten [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9272)" }](https://track.frentix.com/issue/OO-9272) {: #section_share_leave}
@@ -120,15 +121,12 @@ Mit "In Zwischenablage kopieren" übernehmen Sie den Direktlink in eine E-Mail o
 
 #### Administrative Freigabe {: #section_share_admin_access}
 
-Mit der Administrativen Freigabe ordnen Sie den Kurs einer oder mehreren Organisationen zu. Davon hängt ab, wer ausser den Mitgliedern (Besitzer:innen, Betreuer:innen und Teilnehmer:innen) auf den Kurs zugreift: Personen, die in diesen Organisationen eine der folgenden Rollen haben. Weil es diese Rollen pro Organisation gibt, etwa Lernressourcenverwalter:in einer Abteilung, bestimmen Sie hier, welche Organisationen administrativen Zugriff auf Ihren Kurs erhalten. Je Rolle gilt:
-
-- **Administrator:innen und Lernressourcenverwalter:innen** haben Vollzugriff und finden den Kurs im Autorenbereich.
-- **Principals** lesen Inhalt und Bewertungsdaten und finden den Kurs ebenfalls im Autorenbereich.
-- **Kursplaner:innen** lesen den Inhalt und verwenden den Kurs im Course Planner.
-- **Autor:innen** dieser Organisationen sehen den Kurs ab dem Status "Review", wenn Sie ihnen unter "Autor:innen können" mindestens ein Recht geben.
-
-Zur Auswahl stehen die Organisationen, in denen Sie die Rolle Autor:in, Lernressourcenverwalter:in oder Administrator:in haben. Das Feld "Administrative Freigabe" ist ein Pflichtfeld und erscheint nur, wenn das Modul Organisationen aktiviert ist. Die Rollen beschreibt die Seite [Rollen und Rechte](../../basic_concepts/Roles/index.de.md#org).
-
+Mit der Administrativen Freigabe ordnen Sie den Kurs einer oder mehreren Organisationen zu. Davon hängt ab, wer ausser den Mitgliedern (Besitzer:innen, Betreuer:innen und Teilnehmer:innen) auf den Kurs zugreift: Personen, die in diesen Organisationen eine der folgenden Rollen haben. Weil es diese Rollen pro Organisation gibt, etwa Lernressourcenverwalter:in einer Abteilung, bestimmen Sie hier, welche Organisationen administrativen Zugriff auf Ihren Kurs erhalten. Je Rolle gilt:<br>
+**Administrator:innen und Lernressourcenverwalter:innen** haben Vollzugriff und finden den Kurs im Autorenbereich.<br>
+**Principals** lesen Inhalt und Bewertungsdaten und finden den Kurs ebenfalls im Autorenbereich.<br>
+**Kursplaner:innen** lesen den Inhalt und verwenden den Kurs im Course Planner.<br>
+**Autor:innen** dieser Organisationen sehen den Kurs ab dem Status "Review", wenn Sie ihnen unter "Autor:innen können" mindestens ein Recht geben.<br>
+Zur Auswahl stehen die Organisationen, in denen Sie die Rolle Autor:in, Lernressourcenverwalter:in oder Administrator:in haben. Das Feld "Administrative Freigabe" ist ein Pflichtfeld und erscheint nur, wenn das Modul Organisationen aktiviert ist. Die Rollen beschreibt die Seite [Rollen und Rechte](../../basic_concepts/Roles/index.de.md#org).<br>
 Wie viele Personen administrativ zugreifen können, sehen Sie in der [Freigabeübersicht >](#section_share_overview)
 
 #### Autor:innen können {: #section_share_authors}
@@ -137,10 +135,8 @@ Erlauben Sie hier, was andere Autor:innen mit Ihrem Kurs tun dürfen: "in Gruppe
 
 #### Externe OER-Kataloge und Suchmaschinen {: #section_share_oer}
 
-Damit externe OER-Kataloge und Suchmaschinen Ihren Kurs finden, setzen Sie das Häkchen "Indexieren von Metadaten zulassen": `Kurs > Administration > Einstellungen > Tab "Freigabe"`. OpenOlat gibt die Metadaten des Kurses dann über OAI-PMH an Portale und Kataloge ausserhalb von OpenOlat weiter. (OER = Open Educational Resources)
-
-Voraussetzung ist das Modul OAI-PMH, das Systemadministrator:innen in der System-Administration einschalten. OpenOlat gibt den Kurs erst weiter, wenn er den Status "Veröffentlicht" hat. Verlangen Systemadministrator:innen bestimmte Lizenzen, muss der Kurs zudem eine davon tragen. Ist der Kurs nicht veröffentlicht oder fehlt die verlangte Lizenz, nennt ein Warnhinweis unter dem Häkchen den Grund.
-
+Damit externe OER-Kataloge und Suchmaschinen Ihren Kurs finden, setzen Sie das Häkchen "Indexieren von Metadaten zulassen": `Kurs > Administration > Einstellungen > Tab "Freigabe"`. OpenOlat gibt die Metadaten des Kurses dann über OAI-PMH an Portale und Kataloge ausserhalb von OpenOlat weiter. (OER = Open Educational Resources)<br>
+Voraussetzung ist das Modul OAI-PMH, das Systemadministrator:innen in der System-Administration einschalten. OpenOlat gibt den Kurs erst weiter, wenn er den Status "Veröffentlicht" hat. Verlangen Systemadministrator:innen bestimmte Lizenzen, muss der Kurs zudem eine davon tragen. Ist der Kurs nicht veröffentlicht oder fehlt die verlangte Lizenz, nennt ein Warnhinweis unter dem Häkchen den Grund.<br>
 Mehr über OER finden Sie hier:<br>
 How-To: [Kurse zur Indexierung freigeben >](../../../manual_how-to/oai_pmh/oai_pmh.de.md#wie-sehe-ich-im-autorenbereich-welche-kurselernressourcen-zur-indexierung-freigegeben-sind)<br>
 Admin-Handbuch: [Modul SEO / OAI-PMH Metadaten >](../../../manual_admin/administration/Modules_OAI.de.md)
@@ -151,7 +147,7 @@ Admin-Handbuch: [Modul SEO / OAI-PMH Metadaten >](../../../manual_admin/administ
 
 ## Abschnitt Angebot [:octicons-tag-16:{ title="ab Release 17.0.0 (OO-6141)" }](https://track.frentix.com/issue/OO-6141) {: #section_offer}
 
-Damit ein Kurs im Katalog erscheint, erstellen Sie ein Angebot. Soll derselbe Kurs zu verschiedenen Bedingungen buchbar sein, erstellen Sie mehrere Angebote, zum Beispiel kostenlos für eine bestimmte Zielgruppe und kostenpflichtig für andere.
+Im Katalog 2.0 erscheint ein Kurs über seine Angebote. Damit übernimmt dieser Abschnitt die Aufgabe, die im Katalog 1.0 der [Tab "Katalog"](../Course_Settings_Catalog.de.md) hat: Dort tragen Sie den Kurs in Kategorien des Katalogs ein. Soll derselbe Kurs zu verschiedenen Bedingungen buchbar sein, erstellen Sie mehrere Angebote, zum Beispiel kostenlos für eine bestimmte Zielgruppe und kostenpflichtig für andere.
 
 Angebote erstellen Sie, sobald weiter oben im selben Tab im [Abschnitt Freigabe](#section_share_access) bei "Zugang für Teilnehmer:innen" die Option "Buchbare und offene Angebote" gewählt und gespeichert ist. Wechseln Sie dort von "Privat" zu dieser Option und klicken auf "Speichern", öffnet OpenOlat gleich den Dialog "Angebot hinzufügen". Solange "Privat" gewählt ist, zeigt der Abschnitt nur die Überschrift "Angebot", den inaktiven Button "Angebot hinzufügen" und den Hinweis, dass der Zugang auf "privat" gestellt ist.
 
@@ -228,6 +224,7 @@ Ist der Kurs im Course Planner einem Produkt zugeordnet, zeigt der Block "Produk
 [Rollen und Rechte: Welche Rollen gibt es? >](../../basic_concepts/Roles/index.de.md)<br>
 [Wie kann ich meine Kurse durch Suchmaschinen finden lassen? >](../../../manual_how-to/oai_pmh/oai_pmh.de.md)<br>
 [Modul SEO / OAI-PMH Metadaten >](../../../manual_admin/administration/Modules_OAI.de.md)<br>
+[Kurseinstellungen - Tab Katalog >](../Course_Settings_Catalog.de.md)<br>
 [Katalog 2.0 - Sortierung/Reihenfolge >](../../area_modules/catalog2.0_sort_offers.de.md)<br>
 [Katalog 2.0: Übersicht >](../../area_modules/catalog2.0/index.de.md)<br>
 [Katalog 2.0 - Angebote >](../../area_modules/catalog2.0_angebote.de.md)<br>

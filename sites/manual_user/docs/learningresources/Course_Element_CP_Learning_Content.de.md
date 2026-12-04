@@ -39,7 +39,7 @@ Im Tab "Anzeige Inhalt" legen Sie fest, wie OpenOlat die Seiten des Content Pack
 
 Ist eine [Inhaltsdomäne](../basic_concepts/Content_Domain.de.md) (separate Adresse für Inhalte) eingerichtet, liefert OpenOlat den Inhalt darüber aus. Skripte im Inhalt erhalten so keinen Zugriff auf die OpenOlat-Sitzung. [:octicons-tag-16:{ title="ab Release 21.0 (OO-7612)" }](https://track.frentix.com/issue/OO-7612){:target="_blank"}
 
-#### Standardwerte übernehmen {: #use_standard_configuration}
+### Standardwerte übernehmen {: #use_standard_configuration}
 
 Die Anzeige eines CP-Lerninhalts legen Sie an zwei Orten fest: in den Einstellungen der Lernressource im [Tab "Layout"](CP_Administration/index.de.md#tab_layout) und hier im Kursbaustein. Mit "Standardwerte übernehmen" wählen Sie, welche Einstellungen im Kurs gelten:
 
@@ -48,7 +48,7 @@ Die Anzeige eines CP-Lerninhalts legen Sie an zwei Orten fest: in den Einstellun
 
 Sieht ein CP-Lerninhalt im Kurs anders aus als beim direkten Öffnen der Lernressource, prüfen Sie diese Auswahl: Mit "Anpassen" gelten im Kurs eigene Werte. Das Feld "Standardwerte übernehmen" erscheint, sobald der Kursbaustein einen CP-Lerninhalt eingebunden hat.
 
-#### Weitere Felder {: #display_fields}
+### Weitere Felder {: #display_fields}
 
 Darunter folgen dieselben Felder wie im Tab "Anzeige Inhalt" des Kursbausteins "HTML-Seite": "Anzeigemodus", "JavaScript hinzufügen", "Glossarbegriffe einbinden", "Höhe Anzeigefläche", "Layout anpassen", "Zeichensatz Inhalt" und "Zeichensatz Javascript". Die Felder beschreibt der Abschnitt [Tab Anzeige Inhalt](Course_Element_HTML_Page.de.md#layout).
 

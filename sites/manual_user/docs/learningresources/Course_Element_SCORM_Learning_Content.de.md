@@ -52,34 +52,28 @@ Sind für den Kursbaustein bereits Bewertungen vorhanden, zeigt OpenOlat die Ein
 
 #### SCORM {: #scorm }
 
-Wählen oder importieren Sie einen SCORM-Inhalt. Klicken Sie auf "Auswählen oder importieren", um ein neues SCORM-Paket hochzuladen, oder wählen Sie ein bestehendes SCORM-Paket aus, zum Beispiel unter "Meine SCORM-Pakete". SCORM-Pakete importieren Sie nicht nur im Kurseditor, sondern auch im Autorenbereich. Wenn Sie noch kein SCORM-Paket (eine ZIP-Datei) ausgewählt haben, erscheint beim Feld "SCORM" die Meldung "Kein SCORM 1.2 ausgewählt".
+Wählen oder importieren Sie einen SCORM-Inhalt. Klicken Sie auf "Auswählen oder importieren", um ein neues SCORM-Paket hochzuladen, oder wählen Sie ein bestehendes SCORM-Paket aus, zum Beispiel unter "Meine SCORM-Pakete". SCORM-Pakete importieren Sie nicht nur im Kurseditor, sondern auch im Autorenbereich. Wenn Sie noch kein SCORM-Paket (eine ZIP-Datei) ausgewählt haben, erscheint beim Feld "SCORM" die Meldung "Kein SCORM 1.2 ausgewählt".<br>
+Wenn Sie schon einen SCORM-Lerninhalt hinzugefügt haben, erscheint dessen Name als Link. Ein Klick auf den Link öffnet die Vorschau. Um die Zuordnung eines SCORM-Lerninhaltes nachträglich zu ändern, klicken Sie im Tab "Lerninhalt" auf "Ersetzen" und wählen anschliessend ein anderes SCORM-Paket aus.
 
 !!! note "Importieren"
     Wie Sie Lernressourcen im Autorenbereich importieren, beschreibt der Abschnitt [Aktionen im Autorenbereich > Importieren](../area_modules/authoring_new_course.de.md#lernressourcen-importieren).
 
-Wenn Sie schon einen SCORM-Lerninhalt hinzugefügt haben, erscheint dessen Name als Link. Ein Klick auf den Link öffnet die Vorschau. Um die Zuordnung eines SCORM-Lerninhaltes nachträglich zu ändern, klicken Sie im Tab "Lerninhalt" auf "Ersetzen" und wählen anschliessend ein anderes SCORM-Paket aus.
-
 #### Modul anzeigen {: #display_module }
 
-Sie haben 4 Varianten zur Auswahl:
-
+Sie haben 4 Varianten zur Auswahl:<br>
 **Modul innerhalb OpenOlat anzeigen:**<br>
-OpenOlat zeigt zusätzlich zum SCORM-Modul oben die Hauptnavigation an.
-
+OpenOlat zeigt zusätzlich zum SCORM-Modul oben die Hauptnavigation an.<br>
 **Nur Modul anzeigen:**<br>
-OpenOlat blendet beim Öffnen des Kursbausteins die Hauptnavigation aus und zeigt das SCORM-Modul im ganzen Browserfenster.
-
+OpenOlat blendet beim Öffnen des Kursbausteins die Hauptnavigation aus und zeigt das SCORM-Modul im ganzen Browserfenster.<br>
 **Modul im Vollbildmodus anzeigen:**<br>
 \- Das Modul nimmt den gesamten Platz ein<br>
 \- Alle Navigationselemente, ausser "Zurück"-Link zum Kurs, werden ausgeblendet<br>
-\- Geeignet für Module mit einem einzigen "Sharable Content Object"
-
+\- Geeignet für Module mit einem einzigen "Sharable Content Object"<br>
 **Modul im Vollbildmodus anzeigen, ohne "Zurück"-Link:** <br>
 \- Das Modul nimmt den gesamten Platz ein.<br>
 \- Alle Navigationselemente werden ausgeblendet.<br>
 \- Der "Zurück"-Link zum Kurs steht nicht zur Verfügung.<br>
-\- Geeignet für Module mit einem einzigen "Sharable Content Object" und eigener Navigation.
-
+\- Geeignet für Module mit einem einzigen "Sharable Content Object" und eigener Navigation.<br>
 Bei den beiden Vollbild-Varianten blendet OpenOlat die Felder "Modul-Menü anzeigen" und "Modul-Navigationsbuttons anzeigen" aus.
 
 #### Modul-Menü anzeigen {: #show_module_menu }
@@ -146,11 +140,9 @@ Ist in der Serverkonfiguration eine [Inhaltsdomäne](../basic_concepts/Content_D
 
 #### Standardwerte übernehmen {: #use_standard_configuration }
 
-Die Anzeige eines SCORM-Pakets legen Sie an zwei Orten fest: in den Einstellungen der Lernressource im [Tab "Layout"](SCORM_Administration.de.md#tab_layout) und hier im Kursbaustein. Mit "Standardwerte übernehmen" wählen Sie, welche Einstellungen im Kurs gelten:
-
-* **Aus Layouteinstellungen der Lernressource übernehmen:** Der Kursbaustein zeigt das SCORM-Paket so, wie es in den Einstellungen der Lernressource festgelegt ist. Die Felder darunter zeigen diese Werte und lassen sich hier nicht ändern.
-* **Anpassen:** Sie legen die Felder darunter für diesen Kursbaustein selbst fest. Die Einstellungen gelten nur hier, die Lernressource und andere Kurse, die sie verwenden, bleiben unverändert.
-
+Die Anzeige eines SCORM-Pakets legen Sie an zwei Orten fest: in den Einstellungen der Lernressource im [Tab "Layout"](SCORM_Administration.de.md#tab_layout) und hier im Kursbaustein. Mit "Standardwerte übernehmen" wählen Sie, welche Einstellungen im Kurs gelten:<br>
+**Aus Layouteinstellungen der Lernressource übernehmen:** Der Kursbaustein zeigt das SCORM-Paket so, wie es in den Einstellungen der Lernressource festgelegt ist. Die Felder darunter zeigen diese Werte und lassen sich hier nicht ändern.<br>
+**Anpassen:** Sie legen die Felder darunter für diesen Kursbaustein selbst fest. Die Einstellungen gelten nur hier, die Lernressource und andere Kurse, die sie verwenden, bleiben unverändert.<br>
 Sieht ein SCORM-Inhalt im Kurs anders aus als beim direkten Öffnen der Lernressource, prüfen Sie diese Auswahl: Mit "Anpassen" gelten im Kurs eigene Werte. Das Feld "Standardwerte übernehmen" erscheint, wenn für das eingebundene SCORM-Paket Layouteinstellungen der Lernressource gespeichert sind, zum Beispiel nach dem Speichern im Tab "Layout" der Lernressource. Fehlt das Feld, gelten die Felder des Kursbausteins.
 
 #### Anzeigemodus {: #display_mode }

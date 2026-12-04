@@ -1,16 +1,18 @@
 # Course settings - Tab Share {: #tab_share}
 
+!!! info "Sections in the Share tab"
+
+    * **[Usage](#section_usage)**: where the members of the course come from.
+    * **[Share](#section_share)**: who uses and manages the course, with access for participants, direct link, leaving, administrative access, rights for authors and external **OER catalogues**.
+    * **[Offer](#section_offer)**: how participants book the course and how it appears in **catalog 2.0**.
+    * **[LTI 1.3 access configuration](#section_LTI)**: how **another LMS** calls up the course.
+    * **[Share overview](#section_share_overview)**: who has access to the course, counted by **role**.
+
+    Which sections a course shows depends on its usage, see [Which sections appear?](#sections_by_usage)
+
 In the Share tab, you define who uses your course and who manages it: where the members come from, whether participants book the course themselves and which organisations have administrative access to it. You open the tab under `Course > Administration > Settings > Tab "Share"`. The "Settings" menu is available to owners of the course, learning resource managers and administrators, and also to persons with the "Course editor" right.
 
 ![Via the Administration tool menu and the Settings entry you reach the settings tabs, among them the Share tab](../assets/course_settings_share_entry_v2_en.png){ class="shadow lightbox" title="Administration menu of a course · 2026.11.12" }
-
-In the Share tab, you will find these sections. Which of them a course actually shows depends on its usage: see [Which sections appear?](#sections_by_usage)
-
-[Usage](#section_usage)<br>
-[Share](#section_share)<br>
-[Offer](#section_offer)<br>
-[LTI 1.3 access configuration](#section_LTI)<br>
-[Share overview](#section_share_overview)
 
 ---
 
@@ -37,12 +39,12 @@ For a course in the Course Planner, only the administrative access therefore rem
 
 !!! info "Important"
 
-    Some sections and settings additionally depend on modules that system administrators switch on:
+    Four sections and settings additionally depend on modules that system administrators switch on:
 
-    - The External OER catalogues and search engines section exists only if the OAI-PMH module is activated.
-    - The administrative access exists only if the Organisations module is activated.
-    - The usage "Use in Course Planner" exists only if the Course Planner module is activated.
-    - The LTI 1.3 access configuration section exists only if the module "LTI 1.3" is switched on. Administrators then always see the section. Course owners see it if the system administration has chosen the option "Activate for all courses" under "Owner with author role can add deployment": `Administration > External tools > LTI > Tab "Configuration"`. If "Must be activated per course" is chosen there, administrators or learning resource managers switch on the option "Activate 'LTI 1.3' release for course owners with author role" in the course: `Course > Administration > Settings > Tab "Options"`.
+    - OpenOlat shows the External OER catalogues and search engines section as soon as the OAI-PMH module is activated.
+    - The administrative access appears as soon as the Organisations module is activated.
+    - OpenOlat offers the usage "Use in Course Planner" as soon as the Course Planner module is activated.
+    - OpenOlat shows the LTI 1.3 access configuration section as soon as the module "LTI 1.3" is switched on. Administrators then always see the section. Course owners see it if the system administration has chosen the option "Activate for all courses" under "Owner with author role can add deployment": `Administration > External tools > LTI > Tab "Configuration"`. If "Must be activated per course" is chosen there, administrators or learning resource managers switch on the option "Activate 'LTI 1.3' release for course owners with author role" in the course: `Course > Administration > Settings > Tab "Options"`.
 
 The descriptions of the following sections assume the usage "Standalone".
 
@@ -103,8 +105,7 @@ With "Bookable and open offers", the participants book the course themselves, de
 
 #### Direct link {: #section_share_direct_link}
 
-With the direct link, persons open the course directly without searching for it. If the person is not registered in OpenOlat or not logged in, the login screen appears first. If the person is not yet a member of the course, the direct link shows the info page of the course with the bookable offers, for an offer "Freely available" with the button "Book".
-
+With the direct link, persons open the course directly without searching for it. If the person is not registered in OpenOlat or not logged in, the login screen appears first. If the person is not yet a member of the course, the direct link shows the info page of the course with the bookable offers, for an offer "Freely available" with the button "Book".<br>
 With "Copy to clipboard", you take the direct link into an e-mail or onto a web page. With "Show QR code", you show it as a QR code, for example on a notice, and with "Download PNG" you save the QR code as an image. More on this is described under [Copy links and pass them on as a QR code](../../basic_concepts/Navigation.md#url_field). [:octicons-tag-16:{ title="from Release 21.1.2 (OO-9982)" }](https://track.frentix.com/issue/OO-9982){:target="_blank"}
 
 #### Participants can leave [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9272)" }](https://track.frentix.com/issue/OO-9272) {: #section_share_leave}
@@ -119,15 +120,12 @@ With "Copy to clipboard", you take the direct link into an e-mail or onto a web 
 
 #### Administrative access {: #section_share_admin_access}
 
-With the administrative access, you assign the course to one or more organisations. This determines who besides the members (owners, coaches and participants) can access the course: persons who have one of the following roles in these organisations. Because these roles exist per organisation, for example learning resource manager of a department, you determine here which organisations have administrative access to your course. Per role:
-
-- **Administrators and learning resource managers** have full access and find the course in Authoring.
-- **Principals** read content and assessment data and also find the course in Authoring.
-- **Course planners** read the content and use the course in the Course Planner.
-- **Authors** of these organisations see the course from the status "Review" if you grant them at least one right under "Authors can".
-
-You can select the organisations in which you have the role author, learning resource manager or administrator. The field "Administrative access" is mandatory and only appears if the Organisations module is activated. The roles are described on the page [Roles and Rights](../../basic_concepts/Roles/index.md#org).
-
+With the administrative access, you assign the course to one or more organisations. This determines who besides the members (owners, coaches and participants) can access the course: persons who have one of the following roles in these organisations. Because these roles exist per organisation, for example learning resource manager of a department, you determine here which organisations have administrative access to your course. Per role:<br>
+**Administrators and learning resource managers** have full access and find the course in Authoring.<br>
+**Principals** read content and assessment data and also find the course in Authoring.<br>
+**Course planners** read the content and use the course in the Course Planner.<br>
+**Authors** of these organisations see the course from the status "Review" if you grant them at least one right under "Authors can".<br>
+You can select the organisations in which you have the role author, learning resource manager or administrator. The field "Administrative access" is mandatory and only appears if the Organisations module is activated. The roles are described on the page [Roles and Rights](../../basic_concepts/Roles/index.md#org).<br>
 You can see how many people have administrative access in the [share overview >](#section_share_overview)
 
 #### Authors can {: #section_share_authors}
@@ -136,10 +134,8 @@ Allow here what other authors may do with your course: "embed in groups", "copy"
 
 #### External OER catalogues and search engines {: #section_share_oer}
 
-To let external OER catalogues and search engines find your course, select the checkbox "Allow indexing of metadata": `Course > Administration > Settings > Tab "Share"`. OpenOlat then passes the metadata of the course on to portals and catalogues outside OpenOlat via OAI-PMH. (OER = Open Educational Resources)
-
-This requires the OAI-PMH module, which system administrators switch on in the system administration. OpenOlat only passes the course on once it has the status "Published". If system administrators require specific licences, the course must also carry one of them. If the course is not published or lacks the required licence, a warning below the checkbox names the reason.
-
+To let external OER catalogues and search engines find your course, select the checkbox "Allow indexing of metadata": `Course > Administration > Settings > Tab "Share"`. OpenOlat then passes the metadata of the course on to portals and catalogues outside OpenOlat via OAI-PMH. (OER = Open Educational Resources)<br>
+This requires the OAI-PMH module, which system administrators switch on in the system administration. OpenOlat only passes the course on once it has the status "Published". If system administrators require specific licences, the course must also carry one of them. If the course is not published or lacks the required licence, a warning below the checkbox names the reason.<br>
 Find out more about OER here:<br>
 How-to: [Release courses for indexing >](../../../manual_how-to/oai_pmh/oai_pmh.md#how-do-i-see-in-the-authoring-area-which-courseslearning-resources-are-enabled-for-indexing)<br>
 Admin Manual: [Module SEO / OAI-PMH metadata >](../../../manual_admin/administration/Modules_OAI.md)
@@ -150,7 +146,7 @@ Admin Manual: [Module SEO / OAI-PMH metadata >](../../../manual_admin/administra
 
 ## Section Offer [:octicons-tag-16:{ title="from Release 17.0.0 (OO-6141)" }](https://track.frentix.com/issue/OO-6141) {: #section_offer}
 
-For a course to appear in the catalog, you create an offer. If the same course is to be bookable under different conditions, you create several offers, for example free of charge for a specific target group and subject to a fee for others.
+In catalog 2.0, a course appears via its offers. This section thus takes over the task that the ["Catalog" tab](../Course_Settings_Catalog.md) has in catalog 1.0: there you add the course to categories of the catalog. If the same course is to be bookable under different conditions, you create several offers, for example free of charge for a specific target group and subject to a fee for others.
 
 You create offers as soon as the option "Bookable and open offers" is selected further up in the same tab, in the [Share section](#section_share_access) under "Access for participants", and saved. If you switch there from "Private" to this option and click "Save", OpenOlat opens the "Add offer" dialog right away. As long as "Private" is selected, the section shows only the heading "Offer", the inactive button "Add offer" and a note that access is set to "private".
 
@@ -226,6 +222,7 @@ If the course is assigned to a product in the Course Planner, the "Product" bloc
 [Roles and Rights: Which roles are available? >](../../basic_concepts/Roles/index.md)<br>
 [How can I have my courses found by search engines? >](../../../manual_how-to/oai_pmh/oai_pmh.md)<br>
 [Module SEO / OAI-PMH metadata >](../../../manual_admin/administration/Modules_OAI.md)<br>
+[Course Settings - Tab Catalog >](../Course_Settings_Catalog.md)<br>
 [Catalog 2.0 - Sorting/order >](../../area_modules/catalog2.0_sort_offers.md)<br>
 [Catalog 2.0: Overview >](../../area_modules/catalog2.0/index.md)<br>
 [Catalog 2.0 - Offers >](../../area_modules/catalog2.0_angebote.md)<br>

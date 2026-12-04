@@ -53,34 +53,28 @@ If assessments already exist for the course element, OpenOlat displays the setti
 
 #### SCORM {: #scorm }
 
-Select or import SCORM content. Click "Select or import" to upload a new SCORM package, or select an existing SCORM package, for example under "My SCORM packages". You import SCORM packages not only in the course editor but also in the authoring area. If you haven't yet selected a SCORM package (a ZIP file), the message "No SCORM 1.2 selected" will appear next to the field "SCORM".
+Select or import SCORM content. Click "Select or import" to upload a new SCORM package, or select an existing SCORM package, for example under "My SCORM packages". You import SCORM packages not only in the course editor but also in the authoring area. If you haven't yet selected a SCORM package (a ZIP file), the message "No SCORM 1.2 selected" will appear next to the field "SCORM".<br>
+If you have already added SCORM learning content, its name will appear as a link. A click on the link opens the preview. To change the assigned SCORM learning content later, click "Replace" in the "Learning content" tab and then select a different SCORM package.
 
 !!! note "Import"
     How to import learning resources in the authoring area is described in the section [Actions in Authoring > Import](../area_modules/authoring_new_course.md#import-learning-resources).
 
-If you have already added SCORM learning content, its name will appear as a link. A click on the link opens the preview. To change the assigned SCORM learning content later, click "Replace" in the "Learning content" tab and then select a different SCORM package.
-
 #### Display module {: #display_module }
 
-You have 4 options to choose from:
-
+You have 4 options to choose from:<br>
 **Show module within OpenOlat:**<br>
-OpenOlat shows the main navigation at the top in addition to the SCORM module.
-
+OpenOlat shows the main navigation at the top in addition to the SCORM module.<br>
 **Show only module:**<br>
-OpenOlat hides the main navigation when the course element opens and shows the SCORM module in the entire browser window.
-
+OpenOlat hides the main navigation when the course element opens and shows the SCORM module in the entire browser window.<br>
 **Show module in full screen mode:**<br>
 \- The module takes up the entire space<br>
 \- All navigation elements, except for the "Back" link to the course, are hidden<br>
-\- Suitable for modules with a single "Sharable Content Object"
-
+\- Suitable for modules with a single "Sharable Content Object"<br>
 **Show module in full screen mode, without "Back" link:** <br>
 \- The module takes up the entire space.<br>
 \- All navigation elements are hidden.<br>
 \- The "Back" link to the course is not available.<br>
-\- Suitable for modules with a single "Sharable Content Object" and their own navigation.
-
+\- Suitable for modules with a single "Sharable Content Object" and their own navigation.<br>
 With the two full screen variants, OpenOlat hides the fields "Show module menu" and "Show module navigation buttons".
 
 #### Show module menu {: #show_module_menu }
@@ -147,11 +141,9 @@ If a [content domain](../basic_concepts/Content_Domain.md) (separate address for
 
 #### Use standard configuration {: #use_standard_configuration }
 
-You define the display of a SCORM package in two places: in the settings of the learning resource in the [tab "Layout"](SCORM_Administration.md#tab_layout) and here in the course element. With "Use standard configuration" you choose which settings apply in the course:
-
-* **Use from learning resource layout configuration:** The course element shows the SCORM package as defined in the settings of the learning resource. The fields below show these values and cannot be changed here.
-* **Modify:** You set the fields below yourself for this course element. The settings only apply here; the learning resource and other courses that use it remain unchanged.
-
+You define the display of a SCORM package in two places: in the settings of the learning resource in the [tab "Layout"](SCORM_Administration.md#tab_layout) and here in the course element. With "Use standard configuration" you choose which settings apply in the course:<br>
+**Use from learning resource layout configuration:** The course element shows the SCORM package as defined in the settings of the learning resource. The fields below show these values and cannot be changed here.<br>
+**Modify:** You set the fields below yourself for this course element. The settings only apply here; the learning resource and other courses that use it remain unchanged.<br>
 If a SCORM content looks different in the course than when the learning resource is opened directly, check this selection: with "Modify", the course uses its own values. The field "Use standard configuration" appears if layout settings of the learning resource are stored for the embedded SCORM package, for example after saving in the "Layout" tab of the learning resource. If the field is missing, the fields of the course element apply.
 
 #### Display mode {: #display_mode }

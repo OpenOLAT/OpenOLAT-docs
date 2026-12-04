@@ -39,7 +39,7 @@ In the "Display content" tab, you define how OpenOlat displays the pages of the 
 
 If a [content domain](../basic_concepts/Content_Domain.md) (separate address for content) is set up, OpenOlat delivers the content through it. Scripts in the content therefore have no access to the OpenOlat session. [:octicons-tag-16:{ title="from Release 21.0 (OO-7612)" }](https://track.frentix.com/issue/OO-7612){:target="_blank"}
 
-#### Use standard configuration {: #use_standard_configuration}
+### Use standard configuration {: #use_standard_configuration}
 
 You define the display of a CP learning content in two places: in the settings of the learning resource in the [tab "Layout"](CP_Administration/index.md#tab_layout) and here in the course element. With "Use standard configuration" you choose which settings apply in the course:
 
@@ -48,7 +48,7 @@ You define the display of a CP learning content in two places: in the settings o
 
 If a CP learning content looks different in the course than when the learning resource is opened directly, check this selection: with "Modify", the course uses its own values. The field "Use standard configuration" appears as soon as the course element has embedded a CP learning content.
 
-#### Further fields {: #display_fields}
+### Further fields {: #display_fields}
 
 Below follow the same fields as in the "Display content" tab of the course element "HTML page": "Display mode", "Embed Javascript library", "Embed glossary terms", "Display height", "Adapt layout", "Content character set" and "Javascript character set". The fields are described in the section [Tab Display content](Course_Element_HTML_Page.md#layout).
 

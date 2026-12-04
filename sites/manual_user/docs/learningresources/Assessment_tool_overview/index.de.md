@@ -24,7 +24,7 @@ Die Übersicht zeigt links die Zahlen zum Kurs, rechts, was zu tun ist, und unte
 
 In den vier Bereichen mit Bewertungen führt ein Klick weiter: Ein Kursbaustein öffnet die Liste seiner Teilnehmenden, ein Name die Bewertung dieser Person. Steht statt eines Namens die Anzahl Teilnehmer:innen, wählen Sie die Person aus einer Liste. Der Link mit der Anzahl über der Tabelle öffnet die passende Liste unter [Aufträge](#orders). Dieselben Listen erreichen Sie auch direkt über den Menüeintrag "Aufträge" links.
 
-### "Teilnehmer:innen" (Übersicht)
+### "Teilnehmer:innen"
 
 Dieser Bereich zeigt, wie viele Teilnehmende, Gruppen und Curriculumelemente der Kurs hat. Ihn gibt es in jedem Kurs.
 
@@ -34,7 +34,7 @@ Die Tabelle darunter zählt die "Mitglieder", und je nach Schalter oben auch die
 
 ![Bereich Teilnehmer:innen der Übersicht: wie viele Teilnehmende und Gruppen der Kurs hat, wie viele bestanden haben, wie sich die Punkte verteilen und wie jede Gruppe steht](../assets/assessment_tool_overview_participants_v1_de.png){ class="shadow lightbox" title="Bereich Teilnehmer:innen in der Übersicht des Bewertungswerkzeugs · 2026.12.02" }
 
-### "Prüfungseinsichten" (Übersicht) {: #overview_inspections}
+### "Prüfungseinsichten" {: #overview_inspections}
 
 In diesem Bereich sehen Sie, wer gerade eine [Prüfungseinsicht](../Assessment_inspection.de.md) hat, wer sie jetzt beginnen kann und wer eine geplante Einsicht hat. So behalten Sie die Einsichten des Kurses im Blick, ohne den Menüeintrag "Prüfungseinsicht" zu öffnen.
 
@@ -50,7 +50,7 @@ Den Bereich gibt es, wenn Systemadministrator:innen die Prüfungseinsicht in der
 
 ![Bereich Prüfungseinsichten: wer gerade eine Einsicht hat (Laufend), wer sie jetzt starten kann (Bereit) und wer eine geplante Einsicht hat (Geplant)](../assets/assessment_tool_overview_inspections_v1_de.png){ class="shadow lightbox" title="Bereich Prüfungseinsichten in der Übersicht des Bewertungswerkzeugs · 2026.12.02" }
 
-### "Prüfungsmodus" (Übersicht)
+### "Prüfungsmodus"
 
 Ist für den Kurs eine Prüfung im [Prüfungsmodus](../Assessment_mode.de.md) geplant oder läuft gerade eine Prüfung, zeigt das Bewertungswerkzeug sie in diesem Bereich an. Den Bereich gibt es, wenn der Kurs eine solche Prüfung hat und Systemadministrator:innen den Prüfungsmodus in der System-Administration eingeschaltet haben: `Administration > e-Assessment > Prüfungsverwaltung > Segment "Prüfungsverwaltung Konfiguration"`, Schalter "Prüfungsmodus einschalten". Eine beendete Prüfung bleibt mit dem Status "Beendet" im Bereich stehen, bis der Tag vorbei ist, auf den ihr geplantes Ende samt Nachlaufzeit fällt, auch wenn Sie das Bewertungswerkzeug schliessen und wieder öffnen. "Inaktiv seit" neben dem Status nennt dieses geplante Ende, nicht den Zeitpunkt, zu dem die Prüfung tatsächlich beendet wurde.
 
@@ -62,7 +62,7 @@ Hat die Prüfung einen manuellen Start, zeigt der Bereich ab dem Prüfungstag de
 
 ![Geplante Prüfung mit manuellem Start: Der Bereich zeigt, wie viele Teilnehmende auf den Start warten, und darunter den Button "Prüfung starten"](../assets/assessment_tool_overview_exam_start_v1_de.png){ class="shadow lightbox" title="Bereich Prüfungsmodus vor dem Start · 2026.12.02" }
 
-### "Zugewiesene Bewertungen" (Übersicht) [:octicons-tag-16:{ title="ab Release 17.2.1 (OO-6698)" }](https://track.frentix.com/issue/OO-6698) {: #overview_assigned_reviews}
+### "Zugewiesene Bewertungen" [:octicons-tag-16:{ title="ab Release 17.2.1 (OO-6698)" }](https://track.frentix.com/issue/OO-6698) {: #overview_assigned_reviews}
 
 Sind Ihnen in einer Aufgabe Teilnehmende persönlich zugewiesen, sehen Sie hier, wo bei diesen Personen eine Bewertung von Ihnen ansteht. Der Bereich zählt nur Bewertungen im Status "Korrigieren", also Bewertungen, die noch auf Sie warten, etwa nach einer Abgabe, und nur aus Aufgaben, in denen Ihnen die Person zugewiesen ist. Der Bereich "Offene Bewertungen" darunter zeigt dagegen alle offenen Bewertungen, die Sie im Bewertungswerkzeug sehen, auch die von Personen, die anderen Betreuenden zugewiesen sind. Der Link mit der Anzahl öffnet unter "Aufträge" das Segment "Offene Bewertungen" mit dem Filter "Mir zugewiesen".
 
@@ -70,7 +70,7 @@ Den Bereich gibt es, sobald im Kurs mindestens eine Aufgabe die Zuweisung von Be
 
 ![Rechte Spalte der Übersicht: Zugewiesene Bewertungen zeigt, was Ihnen persönlich zugewiesen ist; Zu übernehmende Bewertungen darunter zeigt, wo noch eine Note zu vergeben ist](../assets/assessment_tool_overview_reviews_v1_de.png){ class="shadow lightbox" title="Zugewiesene und zu übernehmende Bewertungen in der Übersicht · 2026.12.02" }
 
-### "Offene Bewertungen" (Übersicht)
+### "Offene Bewertungen"
 
 Hier sehen Sie auf einen Blick, in welchen Kursbausteinen Bewertungen offen sind und für wen. Offen ist eine Bewertung im Status "Korrigieren", zum Beispiel nach der Abgabe einer Aufgabe. Je Kursbaustein steht der Name der Person oder, bei mehreren Personen, ihre Anzahl. Ein Klick auf den Namen öffnet die Bewertung.
 
@@ -78,7 +78,7 @@ Hier sehen Sie auf einen Blick, in welchen Kursbausteinen Bewertungen offen sind
 
 Die Übersicht zeigt nur die offenen Bewertungen, erledigte Bewertungen erscheinen hier nicht. Den Bereich gibt es in jedem Kurs. Gibt es nichts zu bewerten, steht dort "Es sind keine offenen Bewertungen vorhanden." Der Link mit der Anzahl öffnet unter "Aufträge" das Segment "Offene Bewertungen".
 
-### "Freizugebende Bewertungen" (Übersicht)
+### "Freizugebende Bewertungen"
 
 Gibt es im Kurs Bewertungen, die für die Teilnehmenden noch nicht sichtbar sind, erscheinen sie hier. Das sind abgeschlossene Bewertungen, die noch nicht freigegeben sind: Erst mit der Freigabe sieht die Person ihre Bewertung. Der Link mit der Anzahl öffnet unter "Aufträge" das Segment "Freizugebende Bewertungen", wo Sie die Bewertungen freigeben.
 
@@ -86,7 +86,7 @@ Gibt es im Kurs Bewertungen, die für die Teilnehmenden noch nicht sichtbar sind
 
 Kursbesitzer:innen, Lernressourcenverwalter:innen und Administrator:innen sehen den Bereich immer. Alle anderen sehen ihn, solange Betreuende Bewertungen freigeben dürfen: `Kurs > Administration > Einstellungen > Tab "Bewertung"`, Abschnitt [Berechtigungen](../Course_Settings_Assessment/index.de.md#section_assessment_rights), unter "Betreuende können" die Option "Bewertung freigeben". Die Option ist standardmässig eingeschaltet. Den Abschnitt "Berechtigungen" gibt es nur in Lernpfadkursen, in herkömmlichen Kursen bleibt die Option eingeschaltet. Ist die Option ausgeschaltet, steht an dieser Stelle der Hinweis "Bewertungen können nur von Besitzer:innen freigegeben werden."
 
-### "Zu übernehmende Bewertungen" (Übersicht) {: #overview_ratings_to_apply}
+### "Zu übernehmende Bewertungen" {: #overview_ratings_to_apply}
 
 Hier sehen Sie, bei wem noch eine Note fehlt: Die Person hat in einem Kursbaustein mit [Bewertungsskala](../Assessment_translate_points_in_grades.de.md) schon Punkte, die Note wird aber von Hand zugewiesen und ist noch nicht vergeben. Übernehmen heisst hier: Sie weisen der Person die Note zu, die OpenOlat aus ihren Punkten berechnet hat. Der Link mit der Anzahl öffnet unter "Aufträge" das Segment "Offene Einstufungen/Noten", wo Sie die Note mit "Zuweisen" vergeben. Das Bild unter [Zugewiesene Bewertungen](#overview_assigned_reviews) zeigt den Bereich unten in der rechten Spalte.
 
