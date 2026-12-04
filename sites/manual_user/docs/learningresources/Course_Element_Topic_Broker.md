@@ -7,11 +7,11 @@ Name | Topic broker
 Icon | :o_icon_o_icon_topicbroker:
 Available since | Release 19
 Functional group | Administration and organisation
-Purpose | Independent sign-up of the participants for working on particular topics
+Purpose | Fair distribution of topics among the participants according to their priorities
 Assessable | no
-Specialty / Note | In contrast to the course elements "Topic assignment" and "Enrolment", all participants can select several topics with priorities in the topic broker. OpenOlat then creates assignments based on these topic and priority requests.
+Specialty / Note | In the topic broker, the participants rank their topic requests by priorities, and OpenOlat creates the assignments from them after the selection period has ended. In the course element ["Topic assignment"](Course_Element_Topic_Assignment.md), participants can also select several topics depending on the configuration, and in the course element ["Enrolment"](Course_Element_Enrolment.md) several groups if "Allow multiple enrolments" is checked. There, however, they enrol themselves with their choice, without priorities.
 
-With the course element "Topic broker" you distribute topics fairly among the participants of a course. The enrolment takes place in two steps:<br>
+With the course element "Topic broker" you distribute topics fairly among the participants of a course. The topic broker works in two steps:<br>
 1. Step: All participants select the topics they would like to work on and set their priority.<br>
 2. Step: OpenOlat assigns the topics to the participants.
 
@@ -31,7 +31,7 @@ Because OpenOlat assigns the topics only after the selection period has ended, t
 [To the top of the page ^](#topic_broker)
 
 
-## The algorithm for automatic topic assignment [:octicons-tag-16:{ title="from Release 19.0 (OO-7555)" }](https://track.frentix.com/issue/OO-7555) {: #topic_broker_algorithm}
+## The algorithm for topic assignment [:octicons-tag-16:{ title="from Release 19.0 (OO-7555)" }](https://track.frentix.com/issue/OO-7555) {: #topic_broker_algorithm}
 
 If a selection and allocation process works on a "first-come, first-served basis", then this is unfair. This is familiar from the allocation of tickets for football matches and concerts. Users with a better internet connection will be given preference, as will users who have time to log in immediately at the time of publication.
 
@@ -39,16 +39,16 @@ The problem is known as the "stable matching" problem. Details on the implementa
 
 The assignment of topics in the course element "Topic broker" therefore takes place in 2 steps:
 
-- Choice of topic/project/group and indication of personal priorities (first choice, second choice, etc.).
+- Choice of topics and indication of personal priorities (first choice, second choice, etc.).
 - After the selection period has ended, OpenOlat assigns the topics. If a topic was requested with first priority more often than there are places available, the fair algorithm distributes the places based on the second priority.
 
 
 ![Timeline of the three phases Selection in progress, Final enrolment pending and Enrolment done](assets/course_element_topic_broker_periods_v1_en.png){ class="shadow lightbox" title="Phases of the topic broker" }
 
 
-!!! note "Note"
+!!! info "Important"
 
-    Due to the functionality described above, it is understandable that the topic broker cannot be used in open courses with an undefined number of participants.
+    OpenOlat distributes the topics among the participants who have selected topics by the end of the selection period. Anyone who joins the course afterwards only receives a topic manually, see [Correction of the enrolment](#topic_broker_adjustment). The topic broker is therefore not suitable for courses that new participants join continuously.
 
 [To the top of the page ^](#topic_broker)
 
@@ -57,9 +57,9 @@ The assignment of topics in the course element "Topic broker" therefore takes pl
 
 * By default, the course owners record the topics.
 
-* Coaches can be granted the right "Edit topic" in the "Configuration" tab under "User rights". They then record topics in the course view in the "Topics" tab.
+* Course owners grant coaches the right "Edit topic" in the section "User rights" under: `Course > Administration > Course editor > Course element "Topic broker" > Tab "Configuration"`. The coaches then record topics in the course view under: `Course > Course element "Topic broker" > Tab "Topics"`.
 
-* Coaches can also be granted the right "Edit participants" (assign topic, adjust priorities, enrol or remove participants).
+* In the same place, course owners also grant coaches the right "Edit participants" (assign topic, adjust priorities, enrol or remove participants).
 
 * Topics can also be imported from an Excel spreadsheet, see [Import topics](#topic_broker_import_topics).
 
@@ -99,8 +99,7 @@ The selection period is the time frame within which the participants must submit
 
 ##### Selections/Priorities per participant {: #topic_broker_selections_per_participant}
 
-The participants rank the selected topics by their priorities. In this field you specify how many topics count at most. Further topics in a person's list have the status "Surplus" and are not considered for enrolment.
-
+The participants rank the selected topics by their priorities. In this field you specify how many topics count at most. Further topics in a person's list have the status "Surplus" and are not considered for enrolment.<br>
 "Selection period" and "Selections/Priorities per participant" are mandatory fields.
 
 #### Enrollment {: #topic_broker_config_enrollment}
@@ -130,13 +129,11 @@ Topics can have an execution period, e.g. if they are linked to an in-person ses
 
 ##### Trigger enrollment after the deadline {: #topic_broker_trigger_enrollment}
 
-After the selection period has ended, there are two ways to trigger the distribution of the participants: "Manually" by the course owners (see [Manual enrolment](#topic_broker_assignment_manually)) or "Automatically" by OpenOlat after the end of the selection period.
-
-If you select "Automatically", the field "Optimization strategy" appears. There you define the principle by which OpenOlat distributes the participants automatically:
-
-- **Maximum number of enrollments**: High enrollment rate with minimal waiting list
-- **Maximum priority consideration**: High degree of fulfillment of participants' priorities
-- **Maximum number of topics**: High percentage of topics covered thanks to enough participants
+After the selection period has ended, there are two ways to trigger the distribution of the participants: "Manually" by the course owners (see [Manual enrolment](#topic_broker_assignment_manually)) or "Automatically" by OpenOlat after the end of the selection period.<br>
+If you select "Automatically", the field "Optimization strategy" appears. There you define the principle by which OpenOlat distributes the participants automatically:<br>
+**Maximum number of enrollments**: High enrollment rate with minimal waiting list<br>
+**Maximum priority consideration**: High degree of fulfillment of participants' priorities<br>
+**Maximum number of topics**: High percentage of topics covered thanks to enough participants
 
 
 #### User rights {: #topic_broker_config_rights}
@@ -153,8 +150,8 @@ With the toggle "Show advanced configuration" on the right-hand side, you grant 
 By default, the right to override and edit a selected topic is reserved for the course owners. With the checkbox "Coach", the coaches also receive this right. (Without the right, they only have read access if they choose one of the names.) However, the override option should only be used in exceptional cases, as it runs counter to the actual intention of enabling fair distribution through a neutral algorithm.<br>
 With the toggle "Show advanced configuration" on the right-hand side, you also grant this right specifically to roles, individual persons or groups.
 
-[Up (Course owner perspective) ^](#topic_broker_setup)<br>
-[To the top of the page ^](#topic_broker)
+[To the top of the page ^](#topic_broker)<br>
+[Up (Course owner perspective) ^](#topic_broker_setup)
 
 
 ### "Custom fields" tab {: #topic_broker_setup_tab_custom_fields}
@@ -181,8 +178,8 @@ The name entered here appears as an additional field in the dialog "Create topic
 If the toggle is switched on, this field appears by default as a column in the table in the "Topics" tab.
 
 
-[Up (Course owner perspective) ^](#topic_broker_setup)<br>
-[To the top of the page ^](#topic_broker)
+[To the top of the page ^](#topic_broker)<br>
+[Up (Course owner perspective) ^](#topic_broker_setup)
 
 
 ### "Topics" tab (Capturing topics) {: #topic_broker_setup_tab_topic}
@@ -197,8 +194,8 @@ In the example below, the lower section also contains a field that was added in 
 
 ![Standard fields Identifier, Title, Description, Number of participants, Group restriction, Teaser image and Teaser video, below them the custom field ECTS points](assets/course_element_topic_broker_add_topic_v2_de.png){ class="shadow lightbox" title="Create topic dialog" }
 
-[Up (Course owner perspective) ^](#topic_broker_setup)<br>
-[To the top of the page ^](#topic_broker)
+[To the top of the page ^](#topic_broker)<br>
+[Up (Course owner perspective) ^](#topic_broker_setup)
 
 ---
 
@@ -206,9 +203,11 @@ In the example below, the lower section also contains a field that was added in 
 
 With the export you save topics, requests and enrolments as a file or transfer the topics to another course. With the import you record many topics at once, including teaser images, teaser videos and files.
 
-#### Export topics {: #topic_broker_export_topics}
+### Export topics {: #topic_broker_export_topics}
 
-In the course editor, select the course element, then the "Topics" tab and there the button "Export data". The button is also available in the course view when you select the course element and the "Topics" tab.
+You find the button "Export data" in the "Topics" tab, in the course editor as well as in the course view:<br>
+`Course > Administration > Course editor > Course element "Topic broker" > Tab "Topics" > Button "Export data"`<br>
+`Course > Course element "Topic broker" > Tab "Topics" > Button "Export data"`
 
 OpenOlat creates the ZIP file "topicbroker.zip". It contains:
 
@@ -218,7 +217,7 @@ OpenOlat creates the ZIP file "topicbroker.zip". It contains:
 
 ![View as owner, the Topics tab and the button Export data are marked](assets/course_element_topic_broker_topic_export1_v1_de.png){ class="shadow lightbox" title="Topics tab in the course view" }
 
-#### Import topics {: #topic_broker_import_topics}
+### Import topics {: #topic_broker_import_topics}
 
 With the import you create several topics at once or transfer topics from another course element "Topic broker". If the course element already contains a topic with the same identifier, OpenOlat updates this topic with the imported data.
 
@@ -246,28 +245,28 @@ Here you add the teaser image, the teaser video and the files of the custom fiel
 
 Put at most one file in each folder, pack the folders as a ZIP file again and upload it in the field "File (.zip)". Instead of the template, you can also upload the whole ZIP file from "Export data": OpenOlat takes the files from its folder "topic files". OpenOlat assigns files only to topics that already exist in the course element or that you insert in the section "Topics" of the same import. [:octicons-tag-16:{ title="from Release 20.1 (OO-7898)" }](https://track.frentix.com/issue/OO-7898)
 
-[Up (Course owner perspective) ^](#topic_broker_setup)<br>
-[To the top of the page ^](#topic_broker)
+[To the top of the page ^](#topic_broker)<br>
+[Up (Course owner perspective) ^](#topic_broker_setup)
 
 ---
 
 
 ## Coach topic exchange (course coach perspective) {: #topic_broker_coaching}
 
-As soon as the topic broker is running, course owners and coaches accompany the selection in the course view: they see who has already made a choice and correct the enrolments if necessary. You find the tabs "Participants", "Topics" and "Activity log" under:<br>
+As soon as the topic broker is running, course owners and coaches accompany the selection in the course view: they see who has already made a choice and correct selections and enrolments if necessary. You find the tabs "Participants", "Topics" and "Activity log" under:<br>
 `Course > Course element "Topic broker"`
 
-The course owners define what coaches may edit there in the "Configuration" tab under "User rights". Only course owners start the manual enrolment process.
+The course owners define what coaches may edit there in the section ["User rights"](#topic_broker_config_rights), under: `Course > Administration > Course editor > Course element "Topic broker" > Tab "Configuration"`. Only course owners start the manual enrolment process.
 
 ### Capture topics {: #topic_broker_coaching_capture_topics}
 
-The selectable topics may already have been added and described by course owners (in the course editor in the "Topics" tab). If course owners have granted you the right "Edit topic", you as a coach also record topics. To do so, select the course element and the "Topics" tab in the course view. With "Create topic" you create a topic. Using the small arrow next to it and "Import topics" you import several topics and their files, you download the templates for this in the window "Import topics" (see [Import topics](#topic_broker_import_topics)).
+The selectable topics may already have been added and described by course owners, in the course editor under: `Course > Administration > Course editor > Course element "Topic broker" > Tab "Topics"`. If course owners have granted you the right "Edit topic", you as a coach also record topics. To do so, select the course element and the "Topics" tab in the course view. With "Create topic" you create a topic. Using the small arrow next to it and "Import topics" you import several topics and their files, you download the templates for this in the window "Import topics" (see [Import topics](#topic_broker_import_topics)).
 
 ![View as coach, the course element Topic broker, the Topics tab and the entry Import topics are marked](assets/course_element_topic_broker_topics_coach_v2_de.png){ class="shadow lightbox" title="Topics tab in the course view" }
 
 
-[Up (Course coach perspective) ^](#topic_broker_coaching)<br>
-[To the top of the page ^](#topic_broker)
+[To the top of the page ^](#topic_broker)<br>
+[Up (Course coach perspective) ^](#topic_broker_coaching)
 
 
 ### View of topic requests {: #topic_broker_coaching_view_topic_requests}
@@ -285,13 +284,13 @@ In the "Participants" tab, you as a coach see who has already submitted their to
     Only use this option in exceptional cases.
 
 
-[Up (Course coach perspective) ^](#topic_broker_coaching)<br>
-[To the top of the page ^](#topic_broker)
+[To the top of the page ^](#topic_broker)<br>
+[Up (Course coach perspective) ^](#topic_broker_coaching)
 
 
 ### Topic assignment (final enrolment pending) {: #topic_broker_coaching_topic_assignment}
 
-The status at the top right shows the phase of the topic broker:
+In the "Participants" tab, the status to the right of the title shows the phase of the topic broker:
 
 * "Not started"
 * "Selection in progress"
@@ -300,33 +299,33 @@ The status at the top right shows the phase of the topic broker:
 
 With the end of the selection period, the phase "Selection in progress" is over, even if not all participants have made their choice yet. The status changes to "Final enrollment pending".
 
-Now OpenOlat assigns participants and topics to each other, based on the topic and priority requests. For this purpose, OpenOlat uses a [fair algorithm](assets/OpenOlat_Project_Broker_Matching_Algorithm.pdf).
+In this phase, OpenOlat assigns participants and topics to each other, based on the topic and priority requests and with a fair algorithm ([description of the algorithm as PDF](assets/OpenOlat_Project_Broker_Matching_Algorithm.pdf)). As soon as the enrolments are fixed, the status changes to "Enrollment done".
 
-The assignment starts automatically or is triggered manually. Course owners define which of the two applies in the course editor in the "Configuration" tab.
+The assignment starts automatically or is triggered manually. Course owners define which of the two applies in the field ["Trigger enrollment after the deadline"](#topic_broker_trigger_enrollment), under: `Course > Administration > Course editor > Course element "Topic broker" > Tab "Configuration"`.
 
-[Up (Course coach perspective) ^](#topic_broker_coaching)<br>
-[To the top of the page ^](#topic_broker)
+[To the top of the page ^](#topic_broker)<br>
+[Up (Course coach perspective) ^](#topic_broker_coaching)
 
 
 ### Automatic topic assignment {: #topic_broker_assignment_automatically}
 
-If course owners have selected the option "Automatically" in the course editor in the "Configuration" tab under "Trigger enrollment after the deadline", the assignment algorithm starts by itself shortly after the selection period has closed. (How long the process runs depends, for example, on the number of topics and participants.)
+If course owners have selected the option "Automatically" in the field ["Trigger enrollment after the deadline"](#topic_broker_trigger_enrollment), the assignment algorithm starts by itself shortly after the selection period has closed. (How long the process runs depends, for example, on the number of topics and participants.)
 
 The assignment algorithm runs only once. OpenOlat enrols the participants based on the assignment result found.
 
-Coaches with the right "Edit participants" can correct and amend the enrolments manually afterwards (see [Adjustment](#topic_broker_adjustment)).
+Coaches with the right "Edit participants" can correct and amend the enrolments manually afterwards (see [Correction of the enrolment](#topic_broker_adjustment)).
 
-After an automatic assignment, all participants who have made a selection receive an e-mail with their enrolments. Those who have made no selection receive no e-mail.
+After an automatic assignment, all participants who have made a selection receive an e-mail with their enrolments, even if they are not enrolled in all requested topics. Those who have made no selection receive no e-mail.
 
-[Up (Course coach perspective) ^](#topic_broker_coaching)<br>
-[To the top of the page ^](#topic_broker)
+[To the top of the page ^](#topic_broker)<br>
+[Up (Course coach perspective) ^](#topic_broker_coaching)
 
 
 ### Manual topic assignment/enrolment {: #topic_broker_assignment_manually}
 
-If course owners have selected the option "Manually" in the course editor in the "Configuration" tab under "Trigger enrollment after the deadline", the course owners start the assignment algorithm themselves. Only course owners see the button "Initiate enrollment process" in the "Participants" tab, coaches do not see it.
+If course owners have selected the option "Manually" in the field ["Trigger enrollment after the deadline"](#topic_broker_trigger_enrollment), the course owners start the assignment algorithm themselves. Only course owners see the button "Initiate enrollment process" in the "Participants" tab, coaches do not see it.
 
-There is no set time when you must trigger the enrolment. During the assignment, the course element still has the status "Final enrollment pending".
+There is no set time when you must trigger the enrolment. The button opens the page "Enrollment process". During the assignment, the course element still has the status "Final enrollment pending".
 
 ![View as owner, the status Final enrolment pending and the button Initiate enrolment process are marked](assets/course_element_topic_broker_enrollment_start_v2_de.png){ class="shadow lightbox" title="Participants tab in the course view" }
 
@@ -345,12 +344,12 @@ In both cases, you confirm the step again in the dialog "Accept enrollments" wit
 
 !!! tip "Tip"
 
-    If there are still people on the waiting list or without selection after clicking "Accept", you can assign them manually (see [Adjustment](#topic_broker_adjustment)).<br>
+    If there are still people on the waiting list or without selection after clicking "Accept", you can assign them manually (see [Correction of the enrolment](#topic_broker_adjustment)).<br>
     This is necessary, for example, if a person has not selected a topic by the end of the selection period and the algorithm therefore could not assign them.
 
 
-[Up (Course coach perspective) ^](#topic_broker_coaching)<br>
-[To the top of the page ^](#topic_broker)
+[To the top of the page ^](#topic_broker)<br>
+[Up (Course coach perspective) ^](#topic_broker_coaching)
 
 
 ### Adapt strategy [:octicons-tag-16:{ title="from Release 20.1 (OO-8540)" }](https://track.frentix.com/issue/OO-8540) {: #topic_broker_adapt_strategy}
@@ -372,8 +371,8 @@ With "Apply and run" OpenOlat calculates a new run with the selected strategy.
 
 ![Strategy Custom with weighting sliders for enrolments, priorities and topics plus fine-tuning of the priority function](assets/course_element_topic_broker_strategy3_v1_de.png){ class="shadow lightbox" title="Adjust strategy dialog, strategy Custom" }
 
-[Up (Course coach perspective) ^](#topic_broker_coaching)<br>
-[To the top of the page ^](#topic_broker)
+[To the top of the page ^](#topic_broker)<br>
+[Up (Course coach perspective) ^](#topic_broker_coaching)
 
 
 
@@ -383,8 +382,8 @@ With the field "Boost", course owners and coaches with the right "Edit participa
 
 ![Expanded detail view of a person with the dropdown Boost: None, 1x bonus, 2x bonus](assets/course_element_topic_broker_boost_v2_de.png){ class="shadow lightbox" title="Participants tab in the course view" }
 
-[Up (Course coach perspective) ^](#topic_broker_coaching)<br>
-[To the top of the page ^](#topic_broker)
+[To the top of the page ^](#topic_broker)<br>
+[Up (Course coach perspective) ^](#topic_broker_coaching)
 
 
 ### Correction of topic assignment/enrolment by coaches {: #topic_broker_adjustment}
@@ -398,8 +397,8 @@ Using the three dots at the end of a row, you enrol the person in this topic wit
 ![Detail view of a person with an open three-dot menu of a topic and the options Enrol and Remove](assets/course_element_topic_broker_enrollment_manually_v2_de.png){ class="shadow lightbox" title="Participants tab in the course view" }
 
 
-[Up (Course coach perspective) ^](#topic_broker_coaching)<br>
-[To the top of the page ^](#topic_broker)
+[To the top of the page ^](#topic_broker)<br>
+[Up (Course coach perspective) ^](#topic_broker_coaching)
 
 
 ### Export of topic requests and prioritizations {: #topic_broker_export}
@@ -411,8 +410,8 @@ Course owners see the button in the course editor and in the course view, coache
 ![View as coach with the course element Topic broker, the Topics tab and the button Export data marked](assets/course_element_topic_broker_topic_export_coach_v2_de.png){ class="shadow lightbox" title="Topics tab in the course view" }
 
 
-[Up (Course coach perspective) ^](#topic_broker_coaching)<br>
-[To the top of the page ^](#topic_broker)
+[To the top of the page ^](#topic_broker)<br>
+[Up (Course coach perspective) ^](#topic_broker_coaching)
 
 
 ### Adjust enrolment {: #topic_broker_adjust_enrollment}
@@ -428,8 +427,8 @@ Every enrolment can be cancelled again, including one created automatically. To 
 ![List of enrolled persons with the link Withdraw per row, below it the empty waiting list](assets/course_element_topic_broker_modify_enrollment2_v1_de.png){ class="shadow lightbox" title="Edit enrollments dialog" }
 
 
-[Up (Course coach perspective) ^](#topic_broker_coaching)<br>
-[To the top of the page ^](#topic_broker)
+[To the top of the page ^](#topic_broker)<br>
+[Up (Course coach perspective) ^](#topic_broker_coaching)
 
 ---
 
@@ -440,8 +439,8 @@ If a person asks why they are in a topic or who changed a setting, course owners
 ![Log entries with date, context, object, activity, original and new value and the person who made the change](assets/course_element_topic_broker_activitylog_v1_de.png){ class="shadow lightbox" title="Activity log tab in the course view" }
 
 
-[Up (Course coach perspective) ^](#topic_broker_coaching)<br>
-[To the top of the page ^](#topic_broker)
+[To the top of the page ^](#topic_broker)<br>
+[Up (Course coach perspective) ^](#topic_broker_coaching)
 
 ---
 
@@ -458,8 +457,8 @@ Depending on the settings of the course owners, you adjust the number of your en
 
 ![Topic cards with the dropdown button Add marked: position and priority selectable](assets/course_element_topic_broker_topic_participant_choose_v1_de.png){ class="shadow lightbox" title="Course element Topic broker in the participant view" }
 
-[Up (Course participant perspective) ^](#topic_broker_participant)<br>
-[To the top of the page ^](#topic_broker)
+[To the top of the page ^](#topic_broker)<br>
+[Up (Course participant perspective) ^](#topic_broker_participant)
 
 
 ### 2. Step: Prioritize topics {: #topic_broker_participant_step2}
@@ -470,8 +469,8 @@ As long as the status is "Selection in progress", you change the order of the to
 
 ![List of selected topics with priorities 1 and 2, two surplus topics and position arrows for reordering](assets/course_element_topic_broker_topic_participant_choose_priority_v1_de.png){ class="shadow lightbox" title="List of selected topics" }
 
-[Up (Course participant perspective) ^](#topic_broker_participant)<br>
-[To the top of the page ^](#topic_broker)
+[To the top of the page ^](#topic_broker)<br>
+[Up (Course participant perspective) ^](#topic_broker_participant)
 
 
 ### 3. Step: Wait for assignment {: #topic_broker_participant_step3}
@@ -482,8 +481,8 @@ As soon as the enrolment is done, you receive an e-mail with your enrolments, un
 
 ![Status Final enrolment pending with both selected topics in the status Waiting list](assets/course_element_topic_broker_participant_v1_de.png){ class="shadow lightbox" title="Course element Topic broker in the participant view" }
 
-[Up (Course participant perspective) ^](#topic_broker_participant)<br>
-[To the top of the page ^](#topic_broker)
+[To the top of the page ^](#topic_broker)<br>
+[Up (Course participant perspective) ^](#topic_broker_participant)
 
 
 ### 4. Step: Request enrolment(s) {: #topic_broker_participant_step4}
@@ -495,8 +494,8 @@ If the course owners allow withdrawing, you withdraw from a topic with "Withdraw
 ![Status Enrolment done with both topics in the status Enrolled](assets/course_element_topic_broker_participant_enrolled_v1_de.png){ class="shadow lightbox" title="Course element Topic broker in the participant view" }
 
 
-[Up (Course participant perspective) ^](#topic_broker_participant)<br>
-[To the top of the page ^](#topic_broker)
+[To the top of the page ^](#topic_broker)<br>
+[Up (Course participant perspective) ^](#topic_broker_participant)
 
 ---
 

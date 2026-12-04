@@ -7,11 +7,11 @@ Name | Themenbörse
 Icon | :o_icon_o_icon_topicbroker:
 Verfügbar seit | Release 19
 Funktionsgruppe | Verwaltung und Organisation
-Verwendungszweck | eigenständige Eintragung der Teilnehmer:innen zur Bearbeitung bestimmter Themen
+Verwendungszweck | faire Verteilung von Themen auf die Teilnehmer:innen nach ihren Prioritäten
 Bewertbar | nein
-Spezialität / Hinweis | Im Unterschied zu den Kursbausteinen "Themenvergabe" und "Einschreibung" können in der Themenbörse alle Teilnehmer:innen mehrere Themen mit Prioritäten auswählen. OpenOlat bildet dann anhand dieser Themen- und Priorisierungswünsche Zuteilungen.
+Spezialität / Hinweis | In der Themenbörse ordnen die Teilnehmer:innen ihre Themenwünsche nach Prioritäten, und OpenOlat bildet daraus nach Ende des Auswahlzeitraums die Zuteilungen. Auch im Kursbaustein ["Themenvergabe"](Course_Element_Topic_Assignment.de.md) wählen Teilnehmer:innen je nach Konfiguration mehrere Themen, im Kursbaustein ["Einschreibung"](Course_Element_Enrolment.de.md) mehrere Gruppen, wenn "Mehrere Eintragungen erlauben" angehakt ist. Dort schreiben sie sich aber mit ihrer Wahl selbst ein, ohne Prioritäten.
 
-Mit dem Kursbaustein "Themenbörse" verteilen Sie Themen fair auf die Teilnehmer:innen eines Kurses. Die Einschreibung verläuft in zwei Schritten:<br>
+Mit dem Kursbaustein "Themenbörse" verteilen Sie Themen fair auf die Teilnehmer:innen eines Kurses. Die Themenbörse arbeitet in zwei Schritten:<br>
 1. Schritt: Alle Teilnehmer:innen wählen die Themen, die sie bearbeiten möchten, und legen deren Priorität fest.<br>
 2. Schritt: OpenOlat teilt die Themen den Teilnehmer:innen zu.
 
@@ -28,42 +28,42 @@ Weil OpenOlat erst nach Ende des Auswahlzeitraums zuteilt, hängt die Zuteilung 
 * Die Themenwahl ist auf ein bestimmtes Zeitfenster beschränkt.
 * OpenOlat kann nach Schliessen des Zeitfensters anhand der angegebenen Prioritäten berechnen, wer welche Themen zugewiesen bekommt. Die Berechnung kann automatisch oder manuell angestossen werden. Das manuelle Anstossen der Zuordnung (empfohlen) ist den Kursbesitzer:innen vorbehalten.
 
-[zum Seitenanfang ^](#topic_broker)
+[Zum Seitenanfang ^](#topic_broker)
 
-## Der Algorithmus für eine automatische Themenzuordnung [:octicons-tag-16:{ title="ab Release 19.0 (OO-7555)" }](https://track.frentix.com/issue/OO-7555) {: #topic_broker_algorithm}
+## Der Algorithmus für die Themenzuordnung [:octicons-tag-16:{ title="ab Release 19.0 (OO-7555)" }](https://track.frentix.com/issue/OO-7555) {: #topic_broker_algorithm}
 
 Funktioniert ein Auswahl- und Zuordnungsverfahren nach dem Prinzip "first-come - first-serves" (wer zuerst kommt, wird zuerst bedient), dann ist dies unfair. Man kennt dies von der Vergabe von Tickets für Fussballspiele und Konzerte. Benutzer:innen mit besserer Internetverbindung werden bevorzugt, genauso wie Benutzer:innen, die zum Zeitpunkt der Veröffentlichung sofort Zeit für die Anmeldung haben.
 
 Das Problem ist als "Stable Matching" Problem bekannt. Details zur Implementierung in OpenOlat finden Sie hier: [OpenOlat_Project_Broker_Matching_Algorithm.pdf](assets/OpenOlat_Project_Broker_Matching_Algorithm.pdf)
 
-Die Themenvergabe im Kursbaustein Themenbörse geschieht deshalb in 2 Schritten:
+Die Zuteilung der Themen im Kursbaustein "Themenbörse" geschieht deshalb in 2 Schritten:
 
-- Wahl des Themas/Projektes/der Gruppe und Angabe der persönlichen Prioritäten (erste Wahl, zweite Wahl, usw.).
+- Wahl der Themen und Angabe der persönlichen Prioritäten (erste Wahl, zweite Wahl, usw.).
 - Nach Ende des Auswahlzeitraums ordnet OpenOlat die Themen zu. Wurde ein Thema öfter mit erster Priorität gewünscht als Plätze vorhanden sind, verteilt der faire Algorithmus die Plätze anhand der Angaben zur zweiten Priorität.
 
 
 ![Zeitachse der drei Phasen Auswahl im Gange, Definitive Einschreibung ausstehend und Einschreibung abgeschlossen](assets/course_element_topic_broker_periods_v1_de.png){ class="shadow lightbox" title="Phasen der Themenbörse" }
 
 
-!!! note "Hinweis"
+!!! info "Wichtig"
 
-    Aufgrund der vorangehend beschriebenen Funktionsweise ist verständlich, dass die Themenbörse in offenen Kursen, mit undefinierter Anzahl Teilnehmer:innen, nicht verwendet werden kann.
+    OpenOlat verteilt die Themen unter den Teilnehmer:innen, die bis zum Ende des Auswahlzeitraums Themen gewählt haben. Wer danach in den Kurs kommt, erhält sein Thema nur noch von Hand, siehe [Korrektur der Einschreibung](#topic_broker_adjustment). Für Kurse, in die laufend neue Teilnehmer:innen kommen, eignet sich die Themenbörse deshalb nicht.
 
-[zum Seitenanfang ^](#topic_broker)
+[Zum Seitenanfang ^](#topic_broker)
 
 
 ## Wer kann wählbare Themen erfassen? {: #topic_broker_eligible_topics}
 
 * Per Voreinstellung erfassen die Kursbesitzer:innen die Themen.
 
-* Betreuer:innen kann im Tab "Konfiguration" unter "Berechtigungen" das Recht "Thema bearbeiten" erteilt werden. Sie erfassen Themen dann in der Kursansicht im Tab "Themen".
+* Kursbesitzer:innen erteilen Betreuer:innen das Recht "Thema bearbeiten" im Bereich "Berechtigungen" unter: `Kurs > Administration > Kurseditor > Kursbaustein "Themenbörse" > Tab "Konfiguration"`. Die Betreuer:innen erfassen Themen dann in der Kursansicht unter: `Kurs > Kursbaustein "Themenbörse" > Tab "Themen"`.
 
-* Betreuer:innen kann auch das Recht "Teilnehmer:innen bearbeiten" erteilt werden (Thema zuweisen, Priorisierung anpassen, Teilnehmer:innen ein- oder ausschreiben).
+* Am selben Ort erteilen Kursbesitzer:innen Betreuer:innen auch das Recht "Teilnehmer:innen bearbeiten" (Thema zuweisen, Priorisierung anpassen, Teilnehmer:innen ein- oder ausschreiben).
 
 * Themen lassen sich auch aus einer Excel-Tabelle importieren, siehe [Themen importieren](#topic_broker_import_topics).
 
 
-[zum Seitenanfang ^](#topic_broker)
+[Zum Seitenanfang ^](#topic_broker)
 
 ---
 
@@ -98,8 +98,7 @@ Der Auswahlzeitraum ist das Zeitfenster, innerhalb dessen die Teilnehmer:innen i
 
 ##### Auswahl/Prioritäten pro Teilnehmer:in {: #topic_broker_selections_per_participant}
 
-Die Teilnehmer:innen ordnen die gewählten Themen nach ihren Prioritäten. In diesem Feld geben Sie an, wie viele Themen dabei höchstens zählen. Weitere Themen in der Liste einer Person tragen den Status "Überzählig" und zählen bei der Einschreibung nicht.
-
+Die Teilnehmer:innen ordnen die gewählten Themen nach ihren Prioritäten. In diesem Feld geben Sie an, wie viele Themen dabei höchstens zählen. Weitere Themen in der Liste einer Person tragen den Status "Überzählig" und zählen bei der Einschreibung nicht.<br>
 "Auswahlzeitraum" und "Auswahl/Prioritäten pro Teilnehmer:in" sind Pflichtfelder.
 
 #### Einschreibung {: #topic_broker_config_enrollment}
@@ -129,13 +128,11 @@ Themen können einen Durchführungszeitraum haben, z.B. wenn sie mit einer Präs
 
 ##### Einschreibung nach Ablauf der Frist auslösen {: #topic_broker_trigger_enrollment}
 
-Nach Ablauf des Auswahlzeitraums gibt es zwei Möglichkeiten, die Verteilung der Teilnehmenden auszulösen: "Manuell" durch die Kursbesitzer:innen (siehe [Manuelle Einschreibung](#topic_broker_assignment_manually)) oder "Automatisch" durch OpenOlat nach Ende des Auswahlzeitraums.
-
-Wählen Sie "Automatisch", erscheint das Feld "Optimierungsstrategie". Dort legen Sie fest, nach welchem Prinzip OpenOlat die Teilnehmenden automatisch verteilt:
-
-- **Maximale Anzahl Einschreibungen**: Hohe Einschreibequote bei minimaler Warteliste
-- **Maximale Prioritätsberücksichtigung**: Hoher Grad an Erfüllung der Prioritäten der Teilnehmer:innen
-- **Maximale Themenanzahl**: Hohe Themenquote durch ausreichende Teilnehmerzahl
+Nach Ablauf des Auswahlzeitraums gibt es zwei Möglichkeiten, die Verteilung der Teilnehmenden auszulösen: "Manuell" durch die Kursbesitzer:innen (siehe [Manuelle Einschreibung](#topic_broker_assignment_manually)) oder "Automatisch" durch OpenOlat nach Ende des Auswahlzeitraums.<br>
+Wählen Sie "Automatisch", erscheint das Feld "Optimierungsstrategie". Dort legen Sie fest, nach welchem Prinzip OpenOlat die Teilnehmenden automatisch verteilt:<br>
+**Maximale Anzahl Einschreibungen**: Hohe Einschreibequote bei minimaler Warteliste<br>
+**Maximale Prioritätsberücksichtigung**: Hoher Grad an Erfüllung der Prioritäten der Teilnehmer:innen<br>
+**Maximale Themenanzahl**: Hohe Themenquote durch ausreichende Teilnehmerzahl
 
 
 #### Berechtigungen {: #topic_broker_config_rights}
@@ -152,8 +149,8 @@ Mit dem Schalter "Erweiterte Konfiguration anzeigen" am rechten Rand vergeben Si
 Standardmässig ist das Recht zum Übersteuern und Bearbeiten einer getroffenen Themenauswahl den Kursbesitzer:innen vorbehalten. Mit dem Häkchen bei "Betreuer:innen" erhalten auch die Betreuer:innen dieses Recht. (Ohne das Recht haben sie nur Leserecht, wenn sie einen der Namen wählen.) Die Möglichkeit zum Übersteuern sollte jedoch möglichst nur in Ausnahmefällen benutzt werden, denn sie läuft der eigentlichen Absicht zuwider, eine faire Verteilung durch einen neutralen Algorithmus zu ermöglichen.<br>
 Mit dem Schalter "Erweiterte Konfiguration anzeigen" am rechten Rand vergeben Sie auch dieses Recht gezielt an Rollen, einzelne Personen oder Gruppen.
 
-[nach oben (Perspektive Kursbesitzer:in) ^](#topic_broker_setup)<br>
-[zum Seitenanfang ^](#topic_broker)
+[Zum Seitenanfang ^](#topic_broker)<br>
+[nach oben (Perspektive Kursbesitzer:in) ^](#topic_broker_setup)
 
 
 ### Tab "Benutzerdefinierte Felder" {: #topic_broker_setup_tab_custom_fields}
@@ -180,8 +177,8 @@ Der hier eingegebene Name erscheint als zusätzliches Feld im Dialog "Thema hinz
 Ist der Schalter eingeschaltet, erscheint dieses Feld standardmässig als Spalte in der Tabelle im Tab "Themen".
 
 
-[nach oben (Perspektive Kursbesitzer:in) ^](#topic_broker_setup)<br>
-[zum Seitenanfang ^](#topic_broker)
+[Zum Seitenanfang ^](#topic_broker)<br>
+[nach oben (Perspektive Kursbesitzer:in) ^](#topic_broker_setup)
 
 
 ### Tab "Themen" (Erfassen von Themen) {: #topic_broker_setup_tab_topic}
@@ -196,8 +193,8 @@ Im nachstehenden Beispiel ist im unteren Bereich zusätzlich ein Feld enthalten,
 
 ![Standardfelder Kennzeichen, Titel, Beschreibung, Anzahl Teilnehmer:innen, Gruppeneinschränkung, Teaser-Bild und Teaser-Video, darunter das benutzerdefinierte Feld ECTS-Punkte](assets/course_element_topic_broker_add_topic_v2_de.png){ class="shadow lightbox" title="Dialog Thema hinzufügen" }
 
-[nach oben (Perspektive Kursbesitzer:in) ^](#topic_broker_setup)<br>
-[zum Seitenanfang ^](#topic_broker)
+[Zum Seitenanfang ^](#topic_broker)<br>
+[nach oben (Perspektive Kursbesitzer:in) ^](#topic_broker_setup)
 
 ---
 
@@ -205,9 +202,11 @@ Im nachstehenden Beispiel ist im unteren Bereich zusätzlich ein Feld enthalten,
 
 Mit dem Export sichern Sie Themen, Wünsche und Einschreibungen als Datei oder übernehmen die Themen in einen anderen Kurs. Mit dem Import erfassen Sie viele Themen auf einmal, samt Teaser-Bildern, Teaser-Videos und Dateien.
 
-#### Themen exportieren {: #topic_broker_export_topics}
+### Themen exportieren {: #topic_broker_export_topics}
 
-Wählen Sie im Kurseditor den Kursbaustein, dann den Tab "Themen" und dort den Button "Daten exportieren". Der Button steht auch in der Kursansicht zur Verfügung, wenn Sie den Kursbaustein und den Tab "Themen" wählen.
+Den Button "Daten exportieren" finden Sie im Tab "Themen", im Kurseditor wie in der Kursansicht:<br>
+`Kurs > Administration > Kurseditor > Kursbaustein "Themenbörse" > Tab "Themen" > Button "Daten exportieren"`<br>
+`Kurs > Kursbaustein "Themenbörse" > Tab "Themen" > Button "Daten exportieren"`
 
 OpenOlat erstellt die ZIP-Datei "topicbroker.zip". Sie enthält:
 
@@ -217,7 +216,7 @@ OpenOlat erstellt die ZIP-Datei "topicbroker.zip". Sie enthält:
 
 ![Ansicht als Besitzer:in, markiert sind der Tab Themen und der Button Daten exportieren](assets/course_element_topic_broker_topic_export1_v1_de.png){ class="shadow lightbox" title="Tab Themen in der Kursansicht" }
 
-#### Themen importieren {: #topic_broker_import_topics}
+### Themen importieren {: #topic_broker_import_topics}
 
 Mit dem Import legen Sie mehrere Themen gleichzeitig an oder übernehmen Themen aus einem anderen Kursbaustein "Themenbörse". Gibt es im Kursbaustein schon ein Thema mit demselben Kennzeichen, aktualisiert OpenOlat dieses Thema mit den importierten Angaben.
 
@@ -245,27 +244,27 @@ Hier fügen Sie den Themen Teaser-Bild, Teaser-Video und die Dateien der benutze
 
 Legen Sie in jeden Ordner höchstens eine Datei, packen Sie die Ordner wieder als ZIP-Datei und laden Sie diese im Feld "Datei (.zip)" hoch. Statt der Vorlage können Sie auch die ganze ZIP-Datei aus "Daten exportieren" hochladen: OpenOlat übernimmt die Dateien aus deren Ordner "topic files". Dateien ordnet OpenOlat nur Themen zu, die es im Kursbaustein schon gibt oder die Sie im selben Import im Bereich "Themen" einfügen. [:octicons-tag-16:{ title="ab Release 20.1 (OO-7898)" }](https://track.frentix.com/issue/OO-7898)
 
-[nach oben (Perspektive Kursbesitzer:in) ^](#topic_broker_setup)<br>
-[zum Seitenanfang ^](#topic_broker)
+[Zum Seitenanfang ^](#topic_broker)<br>
+[nach oben (Perspektive Kursbesitzer:in) ^](#topic_broker_setup)
 
 ---
 
 ## Themenbörse betreuen (Perspektive Kursbetreuer:in) {: #topic_broker_coaching}
 
-Sobald die Themenbörse läuft, begleiten Kursbesitzer:innen und Betreuer:innen die Wahl in der Kursansicht: Sie sehen, wer schon gewählt hat, und korrigieren bei Bedarf die Einschreibungen. Die Tabs "Teilnehmer:innen", "Themen" und "Aktivitätslog" finden Sie unter:<br>
+Sobald die Themenbörse läuft, begleiten Kursbesitzer:innen und Betreuer:innen die Wahl in der Kursansicht: Sie sehen, wer schon gewählt hat, und korrigieren bei Bedarf Auswahl und Einschreibungen. Die Tabs "Teilnehmer:innen", "Themen" und "Aktivitätslog" finden Sie unter:<br>
 `Kurs > Kursbaustein "Themenbörse"`
 
-Was Betreuer:innen dort bearbeiten dürfen, legen die Kursbesitzer:innen im Tab "Konfiguration" unter "Berechtigungen" fest. Den manuellen Einschreibevorgang starten nur Kursbesitzer:innen.
+Was Betreuer:innen dort bearbeiten dürfen, legen die Kursbesitzer:innen im Bereich ["Berechtigungen"](#topic_broker_config_rights) fest, unter: `Kurs > Administration > Kurseditor > Kursbaustein "Themenbörse" > Tab "Konfiguration"`. Den manuellen Einschreibevorgang starten nur Kursbesitzer:innen.
 
 ### Erfassen von Themen {: #topic_broker_coaching_capture_topics}
 
-Die wählbaren Themen können schon durch Kursbesitzer:innen hinzugefügt und beschrieben worden sein (im Kurseditor im Tab "Themen"). Haben Kursbesitzer:innen Ihnen das Recht "Thema bearbeiten" erteilt, erfassen Sie als Betreuer:in ebenfalls Themen. Dazu wählen Sie in der Kursansicht den Kursbaustein und den Tab "Themen". Mit "Thema hinzufügen" erstellen Sie ein Thema. Über den kleinen Pfeil daneben und "Themen importieren" importieren Sie mehrere Themen und ihre Dateien, die Vorlagen dazu laden Sie im Fenster "Themen importieren" herunter (siehe [Themen importieren](#topic_broker_import_topics)).
+Die wählbaren Themen können schon durch Kursbesitzer:innen hinzugefügt und beschrieben worden sein, im Kurseditor unter: `Kurs > Administration > Kurseditor > Kursbaustein "Themenbörse" > Tab "Themen"`. Haben Kursbesitzer:innen Ihnen das Recht "Thema bearbeiten" erteilt, erfassen Sie als Betreuer:in ebenfalls Themen. Dazu wählen Sie in der Kursansicht den Kursbaustein und den Tab "Themen". Mit "Thema hinzufügen" erstellen Sie ein Thema. Über den kleinen Pfeil daneben und "Themen importieren" importieren Sie mehrere Themen und ihre Dateien, die Vorlagen dazu laden Sie im Fenster "Themen importieren" herunter (siehe [Themen importieren](#topic_broker_import_topics)).
 
 ![Ansicht als Betreuer:in, markiert sind der Kursbaustein Themenbörse, der Tab Themen und der Eintrag Themen importieren](assets/course_element_topic_broker_topics_coach_v2_de.png){ class="shadow lightbox" title="Tab Themen in der Kursansicht" }
 
 
-[nach oben (Perspektive Kursbetreuer:in) ^](#topic_broker_coaching)<br>
-[zum Seitenanfang ^](#topic_broker)
+[Zum Seitenanfang ^](#topic_broker)<br>
+[nach oben (Perspektive Kursbetreuer:in) ^](#topic_broker_coaching)
 
 
 ### Ansicht der Themenwünsche {: #topic_broker_coaching_view_topic_requests}
@@ -283,13 +282,13 @@ Im Tab "Teilnehmer:innen" sehen Sie als Betreuer:in, wer die Themenwünsche scho
     Nutzen Sie diese Möglichkeit nur in Ausnahmefällen.
 
 
-[nach oben (Perspektive Kursbetreuer:in) ^](#topic_broker_coaching)<br>
-[zum Seitenanfang ^](#topic_broker)
+[Zum Seitenanfang ^](#topic_broker)<br>
+[nach oben (Perspektive Kursbetreuer:in) ^](#topic_broker_coaching)
 
 
 ### Themenzuordnung (Definitive Einschreibung ausstehend) {: #topic_broker_coaching_topic_assignment}
 
-Der Status oben rechts zeigt, in welcher Phase die Themenbörse steht:
+Im Tab "Teilnehmer:innen" zeigt der Status rechts neben dem Titel, in welcher Phase die Themenbörse steht:
 
 * "Nicht gestartet"
 * "Auswahl im Gange"
@@ -298,33 +297,33 @@ Der Status oben rechts zeigt, in welcher Phase die Themenbörse steht:
 
 Mit dem Ende des Auswahlzeitraums ist die Phase "Auswahl im Gange" beendet, auch wenn noch nicht alle Teilnehmer:innen gewählt haben. Der Status wechselt zu "Definitive Einschreibung ausstehend".
 
-Jetzt ordnet OpenOlat Teilnehmer:innen und Themen einander zu, anhand der Themen- und Priorisierungswünsche. Dazu verwendet OpenOlat einen [fairen Algorithmus](assets/OpenOlat_Project_Broker_Matching_Algorithm.pdf).
+In dieser Phase ordnet OpenOlat Teilnehmer:innen und Themen einander zu, anhand der Themen- und Priorisierungswünsche und mit einem fairen Algorithmus ([Beschreibung des Algorithmus als PDF](assets/OpenOlat_Project_Broker_Matching_Algorithm.pdf)). Sobald die Einschreibungen feststehen, wechselt der Status zu "Einschreibung abgeschlossen".
 
-Die Zuordnung startet automatisch oder wird manuell angestossen. Welche der beiden Arten gilt, legen Kursbesitzer:innen im Kurseditor im Tab "Konfiguration" fest.
+Die Zuordnung startet automatisch oder wird manuell angestossen. Welche der beiden Arten gilt, legen Kursbesitzer:innen im Feld ["Einschreibung nach Ablauf der Frist auslösen"](#topic_broker_trigger_enrollment) fest, unter: `Kurs > Administration > Kurseditor > Kursbaustein "Themenbörse" > Tab "Konfiguration"`.
 
-[nach oben (Perspektive Kursbetreuer:in) ^](#topic_broker_coaching)<br>
-[zum Seitenanfang ^](#topic_broker)
+[Zum Seitenanfang ^](#topic_broker)<br>
+[nach oben (Perspektive Kursbetreuer:in) ^](#topic_broker_coaching)
 
 
 ### Automatische Einschreibung/Themenzuordnung {: #topic_broker_assignment_automatically}
 
-Haben Kursbesitzer:innen im Kurseditor im Tab "Konfiguration" bei "Einschreibung nach Ablauf der Frist auslösen" die Option "Automatisch" gewählt, startet der Zuordnungsalgorithmus kurze Zeit nach dem Schliessen des Auswahlzeitraums von selbst. (Wie lange der Prozess läuft, hängt z.B. von der Anzahl der Themen und Teilnehmer:innen ab.)
+Haben Kursbesitzer:innen im Feld ["Einschreibung nach Ablauf der Frist auslösen"](#topic_broker_trigger_enrollment) die Option "Automatisch" gewählt, startet der Zuordnungsalgorithmus kurze Zeit nach dem Schliessen des Auswahlzeitraums von selbst. (Wie lange der Prozess läuft, hängt z.B. von der Anzahl der Themen und Teilnehmer:innen ab.)
 
 Der Zuordnungsalgorithmus läuft nur einmal. OpenOlat schreibt die Teilnehmer:innen anhand des gefundenen Zuordnungsergebnisses ein.
 
-Betreuer:innen mit dem Recht "Teilnehmer:innen bearbeiten" können die Einschreibungen danach manuell nachbessern und abändern (siehe [Korrektur](#topic_broker_adjustment)).
+Betreuer:innen mit dem Recht "Teilnehmer:innen bearbeiten" können die Einschreibungen danach manuell nachbessern und abändern (siehe [Korrektur der Einschreibung](#topic_broker_adjustment)).
 
-Nach einer automatischen Zuordnung erhalten alle Teilnehmer:innen, die eine Auswahl getroffen haben, eine E-Mail mit ihren Einschreibungen. Wer keine Auswahl getroffen hat, erhält keine E-Mail.
+Nach einer automatischen Zuordnung erhalten alle Teilnehmer:innen, die eine Auswahl getroffen haben, eine E-Mail mit ihren Einschreibungen, auch wenn sie nicht in alle gewünschten Themen eingeschrieben sind. Wer keine Auswahl getroffen hat, erhält keine E-Mail.
 
-[nach oben (Perspektive Kursbetreuer:in) ^](#topic_broker_coaching)<br>
-[zum Seitenanfang ^](#topic_broker)
+[Zum Seitenanfang ^](#topic_broker)<br>
+[nach oben (Perspektive Kursbetreuer:in) ^](#topic_broker_coaching)
 
 
 ### Manuelle Einschreibung (Themenzuordnung) {: #topic_broker_assignment_manually}
 
-Haben Kursbesitzer:innen im Kurseditor im Tab "Konfiguration" bei "Einschreibung nach Ablauf der Frist auslösen" die Option "Manuell" gewählt, starten Kursbesitzer:innen den Zuordnungsalgorithmus selbst. Den Button "Einschreibevorgang starten" im Tab "Teilnehmer:innen" sehen nur Kursbesitzer:innen, Betreuer:innen sehen ihn nicht.
+Haben Kursbesitzer:innen im Feld ["Einschreibung nach Ablauf der Frist auslösen"](#topic_broker_trigger_enrollment) die Option "Manuell" gewählt, starten Kursbesitzer:innen den Zuordnungsalgorithmus selbst. Den Button "Einschreibevorgang starten" im Tab "Teilnehmer:innen" sehen nur Kursbesitzer:innen, Betreuer:innen sehen ihn nicht.
 
-Der Zeitpunkt, wann Sie die Einschreibung auslösen, ist nicht festgelegt. Während der Zuordnung befindet sich der Kursbaustein immer noch im Status "Definitive Einschreibung ausstehend".
+Der Zeitpunkt, wann Sie die Einschreibung auslösen, ist nicht festgelegt. Der Button öffnet die Seite "Einschreibevorgang". Während der Zuordnung befindet sich der Kursbaustein immer noch im Status "Definitive Einschreibung ausstehend".
 
 ![Ansicht als Besitzer:in, markiert sind der Status Definitive Einschreibung ausstehend und der Button Einschreibevorgang starten](assets/course_element_topic_broker_enrollment_start_v2_de.png){ class="shadow lightbox" title="Tab Teilnehmer:innen in der Kursansicht" }
 
@@ -343,12 +342,12 @@ In beiden Fällen bestätigen Sie den Schritt nochmals im Dialog "Einschreibunge
 
 !!! tip "Tipp"
 
-    Stehen nach Klick auf "Akzeptieren" noch Personen auf der Warteliste oder ohne Auswahl, können Sie diese manuell zuordnen (siehe [Korrektur](#topic_broker_adjustment)).<br>
+    Stehen nach Klick auf "Akzeptieren" noch Personen auf der Warteliste oder ohne Auswahl, können Sie diese manuell zuordnen (siehe [Korrektur der Einschreibung](#topic_broker_adjustment)).<br>
     Das ist z.B. nötig, wenn eine Person bis zum Ende des Auswahlzeitraums kein Thema gewählt hat und der Algorithmus sie deshalb nicht zuordnen konnte.
 
 
-[nach oben (Perspektive Kursbetreuer:in) ^](#topic_broker_coaching)<br>
-[zum Seitenanfang ^](#topic_broker)
+[Zum Seitenanfang ^](#topic_broker)<br>
+[nach oben (Perspektive Kursbetreuer:in) ^](#topic_broker_coaching)
 
 
 ### Optimierung durch Strategieanpassung [:octicons-tag-16:{ title="ab Release 20.1 (OO-8540)" }](https://track.frentix.com/issue/OO-8540) {: #topic_broker_adapt_strategy}
@@ -370,8 +369,8 @@ Mit "Übernehmen und ausführen" berechnet OpenOlat einen neuen Durchlauf mit de
 
 ![Strategie Individuell mit Gewichtungsreglern für Einschreibungen, Prioritäten und Themen sowie Feineinstellungen der Prioritätsfunktion](assets/course_element_topic_broker_strategy3_v1_de.png){ class="shadow lightbox" title="Dialog Strategie anpassen, Strategie Individuell" }
 
-[nach oben (Perspektive Kursbetreuer:in) ^](#topic_broker_coaching)<br>
-[zum Seitenanfang ^](#topic_broker)
+[Zum Seitenanfang ^](#topic_broker)<br>
+[nach oben (Perspektive Kursbetreuer:in) ^](#topic_broker_coaching)
 
 
 
@@ -381,8 +380,8 @@ Mit dem Feld "Boost" können Kursbesitzer:innen und Betreuer:innen mit dem Recht
 
 ![Geöffnete Detailansicht einer Person mit Dropdown Boost: Ohne, 1-facher Bonus, 2-facher Bonus](assets/course_element_topic_broker_boost_v2_de.png){ class="shadow lightbox" title="Tab Teilnehmer:innen in der Kursansicht" }
 
-[nach oben (Perspektive Kursbetreuer:in) ^](#topic_broker_coaching)<br>
-[zum Seitenanfang ^](#topic_broker)
+[Zum Seitenanfang ^](#topic_broker)<br>
+[nach oben (Perspektive Kursbetreuer:in) ^](#topic_broker_coaching)
 
 
 ### Korrektur der Einschreibung (Themenzuordnung) durch Betreuer:innen {: #topic_broker_adjustment}
@@ -396,8 +395,8 @@ Wählen Sie dazu den Kursbaustein und klicken Sie im Tab "Teilnehmer:innen" auf 
 ![Detailansicht einer Person mit geöffnetem Drei-Punkte-Menü eines Themas und den Optionen Einschreiben und Entfernen](assets/course_element_topic_broker_enrollment_manually_v2_de.png){ class="shadow lightbox" title="Tab Teilnehmer:innen in der Kursansicht" }
 
 
-[nach oben (Perspektive Kursbetreuer:in) ^](#topic_broker_coaching)<br>
-[zum Seitenanfang ^](#topic_broker)
+[Zum Seitenanfang ^](#topic_broker)<br>
+[nach oben (Perspektive Kursbetreuer:in) ^](#topic_broker_coaching)
 
 
 ### Export der Themenwünsche und Priorisierungen {: #topic_broker_export}
@@ -409,8 +408,8 @@ Den Button sehen Kursbesitzer:innen im Kurseditor und in der Kursansicht, Betreu
 ![Ansicht als Betreuer:in mit markiertem Kursbaustein Themenbörse, Tab Themen und Button Daten exportieren](assets/course_element_topic_broker_topic_export_coach_v2_de.png){ class="shadow lightbox" title="Tab Themen in der Kursansicht" }
 
 
-[nach oben (Perspektive Kursbetreuer:in) ^](#topic_broker_coaching)<br>
-[zum Seitenanfang ^](#topic_broker)
+[Zum Seitenanfang ^](#topic_broker)<br>
+[nach oben (Perspektive Kursbetreuer:in) ^](#topic_broker_coaching)
 
 
 ### Korrektur abgeschlossener Einschreibungen durch Betreuer:innen {: #topic_broker_adjust_enrollment}
@@ -426,8 +425,8 @@ Jede Einschreibung lässt sich wieder aufheben, auch eine automatisch erstellte.
 ![Liste der eingeschriebenen Personen mit dem Link Austragen je Zeile, darunter die leere Warteliste](assets/course_element_topic_broker_modify_enrollment2_v1_de.png){ class="shadow lightbox" title="Dialog Einschreibungen bearbeiten" }
 
 
-[nach oben (Perspektive Kursbetreuer:in) ^](#topic_broker_coaching)<br>
-[zum Seitenanfang ^](#topic_broker)
+[Zum Seitenanfang ^](#topic_broker)<br>
+[nach oben (Perspektive Kursbetreuer:in) ^](#topic_broker_coaching)
 
 ---
 
@@ -438,8 +437,8 @@ Fragt eine Person, warum sie in einem Thema steht oder wer eine Einstellung geä
 ![Log-Einträge mit Datum, Kontext, Objekt, Aktivität, Original- und neuem Wert sowie der Person, die geändert hat](assets/course_element_topic_broker_activitylog_v1_de.png){ class="shadow lightbox" title="Tab Aktivitätslog in der Kursansicht" }
 
 
-[nach oben (Perspektive Kursbetreuer:in) ^](#topic_broker_coaching)<br>
-[zum Seitenanfang ^](#topic_broker)
+[Zum Seitenanfang ^](#topic_broker)<br>
+[nach oben (Perspektive Kursbetreuer:in) ^](#topic_broker_coaching)
 
 ---
 
@@ -456,8 +455,8 @@ Je nach Einstellung der Kursbesitzer:innen passen Sie während des Auswahlzeitra
 
 ![Themenkarten mit markiertem Dropdown-Button Hinzufügen: Position und Priorität wählbar](assets/course_element_topic_broker_topic_participant_choose_v1_de.png){ class="shadow lightbox" title="Kursbaustein Themenbörse in der Ansicht als Teilnehmer:in" }
 
-[nach oben (Perspektive Kursteilnehmer:in) ^](#topic_broker_participant)<br>
-[zum Seitenanfang ^](#topic_broker)
+[Zum Seitenanfang ^](#topic_broker)<br>
+[nach oben (Perspektive Kursteilnehmer:in) ^](#topic_broker_participant)
 
 
 ### 2. Schritt: Themen priorisieren {: #topic_broker_participant_step2}
@@ -468,8 +467,8 @@ Solange der Status "Auswahl im Gange" lautet, ändern Sie mit den Doppelpfeilen 
 
 ![Liste ausgewählter Themen mit Prioritäten 1 und 2, zwei überzähligen Themen und Positionspfeilen zum Umsortieren](assets/course_element_topic_broker_topic_participant_choose_priority_v1_de.png){ class="shadow lightbox" title="Liste der ausgewählten Themen" }
 
-[nach oben (Perspektive Kursteilnehmer:in) ^](#topic_broker_participant)<br>
-[zum Seitenanfang ^](#topic_broker)
+[Zum Seitenanfang ^](#topic_broker)<br>
+[nach oben (Perspektive Kursteilnehmer:in) ^](#topic_broker_participant)
 
 
 ### 3. Schritt: Zuordnung abwarten {: #topic_broker_participant_step3}
@@ -480,8 +479,8 @@ Sobald die Einschreibung abgeschlossen ist, erhalten Sie eine E-Mail mit Ihren E
 
 ![Status Definitive Einschreibung ausstehend mit beiden gewählten Themen im Status Warteliste](assets/course_element_topic_broker_participant_v1_de.png){ class="shadow lightbox" title="Kursbaustein Themenbörse in der Ansicht als Teilnehmer:in" }
 
-[nach oben (Perspektive Kursteilnehmer:in) ^](#topic_broker_participant)<br>
-[zum Seitenanfang ^](#topic_broker)
+[Zum Seitenanfang ^](#topic_broker)<br>
+[nach oben (Perspektive Kursteilnehmer:in) ^](#topic_broker_participant)
 
 
 ### 4. Schritt: Einschreibung(en) abfragen {: #topic_broker_participant_step4}
@@ -493,8 +492,8 @@ Erlauben die Kursbesitzer:innen das Zurückziehen, tragen Sie sich bis zur angez
 ![Status Einschreibung abgeschlossen mit beiden Themen im Status Eingeschrieben](assets/course_element_topic_broker_participant_enrolled_v1_de.png){ class="shadow lightbox" title="Kursbaustein Themenbörse in der Ansicht als Teilnehmer:in" }
 
 
-[nach oben (Perspektive Kursteilnehmer:in) ^](#topic_broker_participant)<br>
-[zum Seitenanfang ^](#topic_broker)
+[Zum Seitenanfang ^](#topic_broker)<br>
+[nach oben (Perspektive Kursteilnehmer:in) ^](#topic_broker_participant)
 
 ---
 
@@ -505,5 +504,5 @@ Erlauben die Kursbesitzer:innen das Zurückziehen, tragen Sie sich bis zur angez
 [Kursbaustein "Auswahl" >](../learningresources/Course_Element_Selection.de.md)<br>
 [Importvorlagen >](../basic_concepts/Import_Templates.de.md)
 
-[zum Seitenanfang ^](#topic_broker)
+[Zum Seitenanfang ^](#topic_broker)
 
