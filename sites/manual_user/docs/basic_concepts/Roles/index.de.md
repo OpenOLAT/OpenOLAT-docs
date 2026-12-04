@@ -17,8 +17,8 @@ Welche Bereiche der Hauptnavigation eine Rolle öffnet, zeigt die Seite [Rollen 
 ![Das Feld Rollen in einer Organisation mit der Auswahlliste der Rollen, die Sie dort ankreuzen, von Autor:in bis Systemadministrator:in](../assets/roles_rights_system_roles_v3_de.png){ class="shadow lightbox" title="Tab Rollen in der Benutzerverwaltung · 2026.10.21" }
 
 * **Autor:in**: Autor:innen erstellen Kurse und weitere Lernressourcen wie Tests, Videos und Portfoliovorlagen. Dafür öffnen sie den Autorenbereich in der Hauptnavigation. Dort finden sie alle Kurse und Lernressourcen, auf die sie Zugriff haben. Die Rolle erhalten häufig Lehrende oder E-Learning-Verantwortliche.
-* **Lernressourcenverwalter:in**: Lernressourcenverwalter:innen verwalten die Kurse und Lernressourcen ihrer Organisation, auch ohne dort als Besitzer:in eingetragen zu sein. Sie haben automatisch Besitzerrechte (Vollzugriff) für alle Kurse und Lernressourcen, die der eigenen Organisation angehören (siehe [Administrative Freigabe](../../learningresources/Access_configuration.de.md#administrative-release)). Im Status "Beendet" und "Gelöscht" haben sie nur Lesezugriff. Im Autorenbereich finden sie diese Kurse und Lernressourcen und können sie kopieren und exportieren.
-* **Linienvorgesetzte:r**: Linienvorgesetzte verfolgen [im Coaching](../../area_modules/Coaching_People.de.md#linemanager_educationmanager) den Lernfortschritt der Personen ihrer Organisation: `Coaching > Personen`. Was sie dort sehen und tun dürfen, zum Beispiel ausstehende Kursbuchungen akzeptieren oder eine Person in eine Durchführung einbuchen, legt die Administration je Organisation mit [Rechten](../../../manual_admin/administration/Modules_Organisations.de.md#edit_linemanager) fest. Kurse selbst gestalten Linienvorgesetzte nicht, das bleibt Kursbesitzer:innen vorbehalten; die Teilnehmenden begleiten und bewerten die Betreuer:innen. Zusätzlich kann OpenOlat sie automatisch benachrichtigen, wenn eine Person ihrer Organisation ein Zertifikat erhält.
+* **Lernressourcenverwalter:in**: Lernressourcenverwalter:innen verwalten die Kurse und Lernressourcen ihrer Organisation, auch ohne dort als Besitzer:in eingetragen zu sein. Sie haben automatisch Besitzerrechte (Vollzugriff) für alle Kurse und Lernressourcen, die der eigenen Organisation angehören (siehe [Administrative Freigabe](../../learningresources/Access_configuration.de.md#administrative-release)). Im Status "Beendet", "Papierkorb" oder "Gelöscht" haben sie nur Lesezugriff. Im Autorenbereich finden sie diese Kurse und Lernressourcen und können sie kopieren und exportieren.
+* **Linienvorgesetzte:r**: Linienvorgesetzte verfolgen [im Coaching](../../area_modules/Coaching_People.de.md#linemanager_educationmanager) den Lernfortschritt der Personen ihrer Organisation: `Coaching > Personen`. Was sie dort sehen und tun dürfen, zum Beispiel ausstehende Kursbuchungen akzeptieren oder eine Person in eine Durchführung einbuchen, legen Systemadministrator:innen je Organisation in der System-Administration mit [Rechten](../../../manual_admin/administration/Modules_Organisations.de.md#edit_linemanager) fest. Kurse selbst gestalten Linienvorgesetzte nicht, das bleibt Kursbesitzer:innen vorbehalten; die Teilnehmenden begleiten und bewerten die Betreuer:innen. Zusätzlich kann OpenOlat sie automatisch benachrichtigen, wenn eine Person ihrer Organisation ein Zertifikat erhält.
 * **Ausbildungsverantwortliche:r**: Ausbildungsverantwortliche haben Rechte für ihre Organisation und alle Organisationen darunter. Sie haben Rechte im Coaching, auch wenn sie dort nicht als Betreuer:in eingetragen sind, und übernehmen administrative Aufgaben, zum Beispiel Buchungsaufträge kontrollieren oder Konten sperren.
 * **Principal**: Principals sehen viele Bereiche des Systems, aber nur lesend. Sie können nichts ändern und keine Objekte bearbeiten.
 * **Absenzenverwalter:in**: Absenzenverwalter:innen verwalten die Absenzen ihrer Organisation. Dafür öffnen sie in der Hauptnavigation den Menüpunkt "Absenzenverwaltung".
@@ -28,7 +28,7 @@ Welche Bereiche der Hauptnavigation eine Rolle öffnet, zeigt die Seite [Rollen 
 * **Selectusverwalter:in**: Selectusverwalter:innen verwalten die Berufungsverfahren ihrer Organisation. Im Menüpunkt "Selectus" legen sie Ausschreibungen an, bearbeiten, kopieren und archivieren sie und stellen die Kommissionen zusammen. Die Rolle wirkt nur, wenn das Modul "Selectus" eingeschaltet ist.
 * **Benutzerverwalter:in**: Benutzerverwalter:innen verwalten die Konten ihrer Organisation in der [Benutzerverwaltung](../../../manual_admin/usermanagement/index.de.md), die sie als Menüpunkt in der Hauptnavigation öffnen. Sie erstellen Konten, bearbeiten sie und setzen sie inaktiv. Sie vergeben die Rollen Benutzer:in und Autor:in.
 * **Rollenverwalter:in**: Rollenverwalter:innen verwalten die Rollen der Personen ihrer Organisation. Sie öffnen die Benutzerverwaltung über einen eigenen Menüpunkt in der Hauptnavigation und sehen dort alle Konten der eigenen Organisationen. Ausser den Rollen Principal, Administrator:in und Systemadministrator:in vergeben, ändern und entfernen sie alle Rollen.
-* **Administrator:in**: Administrator:innen verwalten Module und Funktionen und haben Zugriff auf alle Bereiche des Systems wie Benutzerverwaltung, Katalogverwaltung und Course Planner, ausser auf die System-Administration. Die Rolle lässt sich auf eine Organisation beschränken. Administrator:innen können Benutzer:innen löschen und zudem weiteren Personen das Recht für die Katalogverwaltung einräumen.
+* **Administrator:in**: Administrator:innen haben in ihrer Organisation die Rechte aller administrativen Rollen, etwa von Benutzerverwalter:in, Lernressourcenverwalter:in und Kursplaner:in, und öffnen deren Bereiche wie Benutzerverwaltung, Katalogverwaltung und Course Planner. Ihr Zugriff gilt für die Organisation, in der sie die Rolle haben, und für deren Unterorganisationen. Die System-Administration öffnen sie nicht. Administrator:innen können Benutzer:innen löschen und zudem weiteren Personen das Recht für die Katalogverwaltung einräumen.
 * **Gruppenverwalter:in**: Gruppenverwalter:innen verwalten alle Gruppen. Im Menüpunkt "Gruppen" öffnen sie zusätzlich den Tab [Gruppenverwaltung](../../area_modules/Group_Management.de.md). Die Rolle ist eine Systemrolle und gilt für das gesamte System.
 * **Poolverwalter:in**: Poolverwalter:innen verwalten den [Fragenpool](../../area_modules/Question_Bank/index.de.md). Im Fragenpool öffnen sie den Bereich "Administration". Die Rolle ist eine Systemrolle und gilt für das gesamte System.
 * **Systemadministrator:in**: Systemadministrator:innen konfigurieren und überwachen das System technisch. Dafür haben sie Zugriff auf die System-Administration. Die Rolle ist eine Systemrolle und an keine Organisation gebunden.
@@ -121,7 +121,7 @@ Was hier für Betreuer:innen steht, gilt auch für Gruppenbetreuer:innen einer G
     Soll eine Person das Bewertungswerkzeug nicht öffnen, geben Sie ihr weder im Kurs noch in einer Gruppe oder Durchführung die Rolle Betreuer:in.
 
 
-#### Mehr Rechte in Kursbausteinen {: #coach_rights}
+### Mehr Rechte in Kursbausteinen {: #coach_rights}
 
 In den folgenden Kursbausteinen dürfen Betreuer:innen mehr als Teilnehmende. Die Spalte "Standard" zeigt, wie das Recht eingestellt ist:
 
@@ -171,7 +171,9 @@ Die Einzelheiten beschreibt die Seite des Kursbausteins.
 In den übrigen Kursbausteinen haben Betreuer:innen standardmässig dieselben Rechte wie Teilnehmende. Eine Ausnahme ist der veraltete Kursbaustein "Terminvergabe", der sich nicht mehr hinzufügen lässt: In bestehenden Kursen verwalten Betreuer:innen dort die Termine und die Teilnehmer:innen. Die Kursbausteine "Opencast", "JupyterHub" und "Zoom" übergeben die Rolle an das eingebundene System, und dieses legt fest, was sie dort bewirkt.
 
 
-#### Kurswerkzeuge {: #course_tools}
+### Kurswerkzeuge {: #course_tools}
+
+Welche Werkzeuge des Kurses Betreuer:innen öffnen, hängt davon ab, ob Besitzer:innen ihnen zusätzliche Rechte geben.
 
 **Standardmässig verfügbar**<br>
 Im Menü "Administration" des Kurses:
@@ -199,7 +201,7 @@ Unter `Kurs > Administration > Mitgliederverwaltung > Rechte` geben Besitzer:inn
 **Kein Zugriff**<br>
 Ohne zusätzliche Rechte öffnen Betreuer:innen nicht:
 
-* "Einstellungen" mit "Info", "Freigabe", "Katalog", "Layout", "Toolbar" und "Bewertung"
+* "Einstellungen" mit allen Tabs, von "Metadaten" bis "Optionen"
 * "Mitgliederverwaltung", "Kurseditor", "Dateien", "Lernbereich", "Erinnerung", "Prüfungsverwaltung", "Archivierung & Reports", "Kursstatistiken" und "Kurs DB"
 * "Termine und Absenzen" und "Angebotsarten"
 * den Status des Kurses und die Aktionen "Kopieren", "Als Lernpfad duplizieren" und "Löschen"
@@ -258,68 +260,57 @@ Den Bereich "Rechte" sehen Personen mit Besitzerrechten am Kurs, also Besitzer:i
 
 #### Gruppen-Verwaltung {: #group_management}
 
-Mit diesem Recht verwalten Mitglieder die Gruppen des Kurses unter `Kurs > Administration > Mitgliederverwaltung > Gruppen`. Sie ändern und entfernen Gruppen, die bereits zum Kurs gehören, fügen weitere Gruppen hinzu, auf die sie Zugriff haben, oder erstellen neue Gruppen.
-
+Mit diesem Recht verwalten Mitglieder die Gruppen des Kurses unter `Kurs > Administration > Mitgliederverwaltung > Gruppen`. Sie ändern und entfernen Gruppen, die bereits zum Kurs gehören, fügen weitere Gruppen hinzu, auf die sie Zugriff haben, oder erstellen neue Gruppen.<br>
 [Mehr zu Gruppen >](../../groups/index.de.md)<br>
 [Mehr zur Gruppenadministration >](../../groups/Group_Administration/index.de.md)
 
 
 #### Mitglieder-Verwaltung {: #members_management}
 
-Mit diesem Recht öffnen Mitglieder die Mitgliederverwaltung im Menü "Administration" des Kurses, mit denselben Optionen wie Kursbesitzer:innen, ausser den Bereichen "Rechte" und "Course Planner". Beim Hinzufügen neuer Mitglieder sehen die Mitglieder mit diesem Recht alle registrierten Benutzer:innen.
-
-Das Recht "Mitglieder-Verwaltung" schliesst die Gruppen-Verwaltung ein, auch wenn das Recht "Gruppen-Verwaltung" nicht gesetzt ist.
+Mit diesem Recht öffnen Mitglieder die Mitgliederverwaltung im Menü "Administration" des Kurses, mit denselben Optionen wie Kursbesitzer:innen, ausser den Bereichen "Rechte" und "Course Planner". Beim Hinzufügen neuer Mitglieder sehen die Mitglieder mit diesem Recht alle registrierten Benutzer:innen.<br>
+Das Recht "Mitglieder-Verwaltung" schliesst die Gruppen-Verwaltung ein, auch wenn das Recht "Gruppen-Verwaltung" nicht gesetzt ist.<br>
+[Mehr zur Mitgliederverwaltung >](../../learningresources/Members_management.de.md)
 
 !!! warning "Zugriff Mitgliederverwaltung"
 
     Personen mit dem Recht "Mitglieder-Verwaltung" können sich selbst weitere Rechte geben, andere Mitglieder aus dem Kurs entfernen und deren Rechte einschränken, auch die Rechte der Person, die den Kurs erstellt hat, und der übrigen Besitzer:innen. Mehr dazu auf der Seite [Mitgliederverwaltung](../../learningresources/Members_management.de.md).
 
-[Mehr zur Mitgliederverwaltung >](../../learningresources/Members_management.de.md)
-
 
 #### Kurseditor {: #course_editor}
 
-Mit diesem Recht öffnen Mitglieder den Kurseditor im Menü "Administration" des Kurses. Kursmitglieder wie Betreuer:innen bearbeiten damit den Kurs und konfigurieren oder ergänzen Kursbausteine. Neue Kurse oder Lernressourcen erstellen sie damit nicht. Im selben Menü öffnen sie zusätzlich "Einstellungen", "Dateien", "Lernbereich", "Prüfungsverwaltung", "Erinnerung" und "Termine und Absenzen", die drei letzten nur, wenn die zugehörige Funktion eingeschaltet ist.
-
-Ein Kurs, den eine Person über dieses Recht bearbeitet, ohne Besitzer:in zu sein, erscheint nicht in ihrem Autorenbereich, auch wenn sie sonst Autorenrechte hat. Sie öffnet den Kurs stattdessen in der Hauptnavigation unter "Kurse" und findet den Kurseditor im Menü "Administration". Betreuer:innen und Teilnehmer:innen sehen den Kurs auch in diesem Fall erst, wenn die Besitzer:innen ihn veröffentlicht haben.
-
+Mit diesem Recht öffnen Mitglieder den Kurseditor im Menü "Administration" des Kurses. Kursmitglieder wie Betreuer:innen bearbeiten damit den Kurs und konfigurieren oder ergänzen Kursbausteine. Neue Kurse oder Lernressourcen erstellen sie damit nicht. Im selben Menü öffnen sie zusätzlich "Einstellungen", "Dateien", "Lernbereich", "Prüfungsverwaltung", "Erinnerung" und "Termine und Absenzen", die drei letzten nur, wenn die zugehörige Funktion eingeschaltet ist.<br>
+Ein Kurs, den eine Person über dieses Recht bearbeitet, ohne Besitzer:in zu sein, erscheint nicht in ihrem Autorenbereich, auch wenn sie sonst Autorenrechte hat. Sie öffnet den Kurs stattdessen in der Hauptnavigation unter "Kurse" und findet den Kurseditor im Menü "Administration". Betreuer:innen und Teilnehmer:innen sehen den Kurs auch in diesem Fall erst, wenn die Besitzer:innen ihn veröffentlicht haben.<br>
 [Mehr zum Kurseditor >](../../learningresources/General_Configuration_of_Course_Elements.de.md)
 
 
 #### Datenarchivierung {: #archive_tool}
 
-Mit diesem Recht öffnen Mitglieder "Archivierung & Reports" im Menü "Administration" des Kurses, mit denselben Optionen wie Kursbesitzer:innen.
-
+Mit diesem Recht öffnen Mitglieder "Archivierung & Reports" im Menü "Administration" des Kurses, mit denselben Optionen wie Kursbesitzer:innen.<br>
 [Mehr zur Archivierung & Reports >](../../learningresources/Course_Archiving/index.de.md)
 
 
 #### Bewertungs-Werkzeug {: #assessment_tool}
 
-Das Bewertungswerkzeug gehört zur Grundausstattung aller Betreuer:innen. Mit diesem Recht öffnen es auch weitere Mitglieder im Menü "Administration" des Kurses. Wer das Recht hat, sieht dort alle Teilnehmer:innen des Kurses und kann Daten zurücksetzen und löschen, auch als Betreuer:in. Eine Prüfung mit manuellem Start startet und beendet die Person mit diesem Recht ebenfalls im Bewertungswerkzeug.
-
+Das Bewertungswerkzeug gehört zur Grundausstattung aller Betreuer:innen. Mit diesem Recht öffnen es auch weitere Mitglieder im Menü "Administration" des Kurses. Wer das Recht hat, sieht dort alle Teilnehmer:innen des Kurses und kann Daten zurücksetzen und löschen, auch als Betreuer:in. Eine Prüfung mit manuellem Start startet und beendet die Person mit diesem Recht ebenfalls im Bewertungswerkzeug.<br>
 [Mehr zum Bewertungswerkzeug >](../../learningresources/Assessment_tool_overview/index.de.md)
 
 
 #### Glossar-Werkzeug {: #glossary_tool}
 
-Mit diesem Recht fügen Mitglieder über das Glossar-Icon in der Toolbar des Kurses Glossareinträge hinzu und bearbeiten sie. Das Icon erscheint, wenn die Anzeige unter `Kurs > Administration > Einstellungen > Tab "Toolbar"` eingeschaltet und unter `Kurs > Administration > Einstellungen > Tab "Optionen"` ein Glossar ausgewählt oder erstellt ist.
-
-Ist noch kein Glossar angelegt, ist das Glossar-Icon nicht sichtbar, und das Recht allein gibt keinen Zugriff. Damit die Mitglieder das Glossar selbst anlegen, brauchen sie zusätzlich das Recht "Kurseditor". Dann richten sie es unter `Kurs > Administration > Einstellungen > Tab "Toolbar"` und `Tab "Optionen"` ein.
-
+Mit diesem Recht fügen Mitglieder über das Glossar-Icon in der Toolbar des Kurses Glossareinträge hinzu und bearbeiten sie. Das Icon erscheint, wenn die Anzeige unter `Kurs > Administration > Einstellungen > Tab "Toolbar"` eingeschaltet und unter `Kurs > Administration > Einstellungen > Tab "Optionen"` ein Glossar ausgewählt oder erstellt ist.<br>
+Ist noch kein Glossar angelegt, ist das Glossar-Icon nicht sichtbar, und das Recht allein gibt keinen Zugriff. Damit die Mitglieder das Glossar selbst anlegen, brauchen sie zusätzlich das Recht "Kurseditor". Dann richten sie es unter `Kurs > Administration > Einstellungen > Tab "Toolbar"` und `Tab "Optionen"` ein.<br>
 [Mehr zum Glossar >](../../learningresources/Glossary/index.de.md)
 
 
 #### Statistiken {: #statistics}
 
-Mit diesem Recht öffnen Mitglieder "Kursstatistiken" im Menü "Administration" des Kurses, mit denselben Optionen wie Kursbesitzer:innen.
-
+Mit diesem Recht öffnen Mitglieder "Kursstatistiken" im Menü "Administration" des Kurses, mit denselben Optionen wie Kursbesitzer:innen.<br>
 [Mehr zu Kursstatistiken >](../../learningresources/Statistics_Course.de.md)
 
 
 #### Prüfungsmodus {: #assessment_mode}
 
-Mit diesem Recht öffnen Mitglieder "Prüfungsverwaltung" im Menü "Administration" des Kurses, mit denselben Optionen wie Kursbesitzer:innen. Die Mitglieder legen dort Prüfungsmodi an, bearbeiten und löschen sie und starten und beenden eine Prüfung mit manuellem Start.
-
+Mit diesem Recht öffnen Mitglieder "Prüfungsverwaltung" im Menü "Administration" des Kurses, mit denselben Optionen wie Kursbesitzer:innen. Die Mitglieder legen dort Prüfungsmodi an, bearbeiten und löschen sie und starten und beenden eine Prüfung mit manuellem Start.<br>
 [Mehr zur Prüfungsverwaltung >](../../learningresources/Assessment_Management/index.de.md)
 
 
@@ -363,6 +354,7 @@ Dort stehen jede Rolle und ihre Gegenrolle als eigene Einträge. Ein Klick auf e
 [Gruppenverwaltung >](../../area_modules/Group_Management.de.md)<br>
 [Fragenpool: Übersicht >](../../area_modules/Question_Bank/index.de.md)<br>
 [Rollen und Rechte: Rollen zuweisen >](../Assign_Roles.de.md)<br>
+[Mitgliederverwaltung >](../../learningresources/Members_management.de.md)<br>
 [Rollen und Rechte: Gastzugang >](../guest_access.de.md)<br>
 [Bewertungswerkzeug - Übersicht >](../../learningresources/Assessment_tool_overview/index.de.md)<br>
 [Rollen und Rechte: Rechte in Kursen >](../Authorisation_Concept.de.md)<br>
@@ -400,7 +392,6 @@ Dort stehen jede Rolle und ihre Gegenrolle als eigene Einträge. Ein Klick auf e
 [Kursbaustein "Umfrage" >](../../learningresources/Course_Element_Survey.de.md)<br>
 [Kursbaustein "Video Livestream" >](../../learningresources/Course_Element_Video_Livestream.de.md)<br>
 [Kursbaustein "Videoaufgabe" >](../../learningresources/Course_Element_Video_Task.de.md)<br>
-[Mitgliederverwaltung >](../../learningresources/Members_management.de.md)<br>
 [Prüfungsverwaltung: Prüfungsmodus >](../../learningresources/Assessment_mode.de.md)<br>
 [Gruppen >](../../groups/index.de.md)<br>
 [Gruppenadministration >](../../groups/Group_Administration/index.de.md)<br>

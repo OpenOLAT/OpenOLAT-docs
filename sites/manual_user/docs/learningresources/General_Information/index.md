@@ -69,8 +69,9 @@ For more information, see the pages [Course Operation](../Administration/index.m
 Once the course is over, set the status to "Finished" in the course toolbar. After that, everyone opens the course read-only, including owners, coaches and people with an administrative role such as administrator. Changes are no longer possible. Whoever opens the course sees the note "This course is finished and can therefore no longer be edited or updated." below the toolbar. If you need the course again, set the status back in the same menu, for example to "Published".
 
 What the participants see depends on the setting "Access for participants in status "Finished"": with "Read-only", they also open the course read-only; with "No access", they no longer open it. By default, "Read-only" applies. System administrators define a different default for all courses in the system administration, in the [module Learning resource](../../../manual_admin/administration/Modules_Learning_Resource.md#tab_accesss): `Administration > Modules > Learning resource > Tab "Access"`<br>
-For your course, you change the setting under the following path, also in the status "Finished":<br>
-`Course > Administration > Settings > Tab "Options"` [:octicons-tag-16:{ title="from Release 21.0 (OO-9298)" }](https://track.frentix.com/issue/OO-9298)
+You change this setting for your course also in the status "Finished", although the course is otherwise only open read-only:<br>
+`Course > Administration > Settings > Tab "Options"` [:octicons-tag-16:{ title="from Release 21.0 (OO-9298)" }](https://track.frentix.com/issue/OO-9298)<br>
+Select "Override" there and then "Read-only" or "No access". With "Adopt system default", your course adopts the default for all courses, which OpenOlat shows in brackets after the option.
 
 ![Status Finished, below it the note that the course can no longer be edited](../assets/course_state_finished_v1_en.png){ class="shadow lightbox" title="Status in the course toolbar · 2026.11.30" }
 

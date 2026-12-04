@@ -69,8 +69,9 @@ Mehr dazu finden Sie auf den Seiten [Kursbetrieb](../Administration/index.de.md)
 Ist der Kurs vorbei, setzen Sie in der Kurs-Toolbar den Status auf "Beendet". Danach öffnen alle den Kurs nur noch lesend, auch Besitzer:innen, Betreuer:innen und Personen mit einer administrativen Rolle wie Administrator:in. Änderungen sind nicht mehr möglich. Wer den Kurs öffnet, sieht unter der Toolbar den Hinweis "Dieser Kurs wurde beendet und kann nicht mehr bearbeitet oder aktualisiert werden." Brauchen Sie den Kurs wieder, setzen Sie den Status im selben Menü zurück, etwa auf "Veröffentlicht".
 
 Was die Teilnehmenden sehen, regelt die Einstellung "Zugriff für Teilnehmende im Status "Beendet"": Bei "Nur-Lese-Zugriff" öffnen sie den Kurs ebenfalls lesend, bei "Kein Zugriff" öffnen sie ihn nicht mehr. In der Grundeinstellung gilt "Nur-Lese-Zugriff". Eine andere Vorgabe für alle Kurse legen Systemadministrator:innen in der System-Administration fest, im [Modul Lernressource](../../../manual_admin/administration/Modules_Learning_Resource.de.md#tab_accesss): `Administration > Module > Lernressource > Tab "Zugang"`<br>
-Für Ihren Kurs ändern Sie die Einstellung auch im Status "Beendet" unter:<br>
-`Kurs > Administration > Einstellungen > Tab "Optionen"` [:octicons-tag-16:{ title="ab Release 21.0 (OO-9298)" }](https://track.frentix.com/issue/OO-9298)
+Diese Einstellung ändern Sie für Ihren Kurs auch im Status "Beendet", obwohl der Kurs sonst nur noch lesend offensteht:<br>
+`Kurs > Administration > Einstellungen > Tab "Optionen"` [:octicons-tag-16:{ title="ab Release 21.0 (OO-9298)" }](https://track.frentix.com/issue/OO-9298)<br>
+Wählen Sie dort "Überschreiben" und danach "Nur-Lese-Zugriff" oder "Kein Zugriff". Mit "Systemstandard übernehmen" übernimmt Ihr Kurs die Vorgabe für alle Kurse, die OpenOlat in Klammern hinter der Option anzeigt.
 
 ![Status Beendet, darunter der Hinweis, dass der Kurs nicht mehr bearbeitet werden kann](../assets/course_state_finished_v1_de.png){ class="shadow lightbox" title="Status in der Kurs-Toolbar · 2026.11.30" }
 
