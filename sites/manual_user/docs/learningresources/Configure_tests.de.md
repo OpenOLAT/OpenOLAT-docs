@@ -124,6 +124,10 @@ Ist im Tab "Expert" der Sektion "Sektionstitel sichtbar in Test" aktiviert, zeig
 * In den Testresultaten.
 * Im [Korrektur-Workflow](Test_correction_workflow.de.md), in dem Korrektor:innen die Antworten bewerten, an den zu dieser Sektion gehörenden Fragen.
 
+!!! tip "Instruktionen gehören in die Sektionsbeschreibung"
+
+    Eine eigene Seite nur mit Instruktionen kennt der Test nicht: "Elemente hinzufügen" bietet Sektion, Test-Part und die Fragetypen an. Instruktionen für einen Teil des Tests tragen Sie bei der Sektion ein: Wählen Sie die Sektion im Menübaum links, und schreiben Sie die Instruktionen im Tab "Sektion" ins Feld "Beschreibung". Legen Sie die Fragen, für die sie gelten, in diese Sektion, und aktivieren Sie im Tab "Expert" der Sektion "Sektionstitel sichtbar in Test". OpenOlat zeigt die Beschreibung dann über jeder Frage der Sektion an. Ohne Frage in der Sektion erscheint sie nicht.
+
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>

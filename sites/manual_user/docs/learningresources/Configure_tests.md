@@ -124,6 +124,10 @@ If "Section's title visible in test" is activated in the "Expert" tab of the sec
 * In the test results.
 * In the [correction workflow](Test_correction_workflow.md), in which correctors assess the answers, for the questions belonging to this section.
 
+!!! tip "Instructions belong in the section description"
+
+    A test has no separate page with instructions only: "Add elements" offers Section, Test part and the question types. You enter instructions for a part of the test in the section: Select the section in the menu tree on the left, and write the instructions in the "Section" tab in the "Description" field. Put the questions they apply to in this section, and activate "Section's title visible in test" in the "Expert" tab of the section. OpenOlat then displays the description above each question of the section. Without a question in the section, it does not appear.
+
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
