@@ -7,11 +7,11 @@ When an external tool is launched, OpenOlat sends the LTI roles of the launching
 Course owners assign the LTI roles in the course editor:<br>
 `Course > Course editor > Course element "LTI page" > Tab "Page content"`
 
-There, each of the three course roles "Owners", "Coaches" and "Participants" receives one or more of the six LTI roles: "Learner", "Instructor", "Administrator", "Teaching assistant", "Content developer" and "Mentor". A newly created course element takes over the default values from the system administration. When a course element or a course is copied, the existing mapping is retained.
+There, each of the three course roles "Owners", "Coaches" and "Participants" receives one or more of the six LTI roles: "Learner", "Instructor", "Administrator", "Teaching assistant", "Content developer" and "Mentor". The LTI roles apply only in the launched tool. The LTI role "Administrator" is therefore not the OpenOlat role Administrator. What an LTI role allows in the tool is defined by the tool. A newly created course element takes over the default values from the system administration. When a course element or a course is copied, the existing mapping is retained.
 
-LTI roles that the system administration has not released are greyed out for course owners. Administrators and learning resource managers of the organisation to which the course is assigned can assign all LTI roles. In the following example, the LTI role "Administrator" is locked for all three course roles:
+LTI roles that the system administration has not released are greyed out for course owners. Persons with the OpenOlat role Administrator or Learning resource manager in the organisation to which the course is assigned can assign all LTI roles. In the following example, the LTI role "Administrator" is locked for all three course roles:
 
-![Column Administrator greyed out and highlighted for the three course roles, the other five LTI roles remain selectable, in the tab Page content of the course element LTI page in the course editor](assets/LTI_role_mapping_course_element_editor_admin_disabled_v1_en.png){ class="shadow lightbox" title="Tab Page content of the course element LTI page" }
+![Column of the LTI role Administrator greyed out and highlighted for the three course roles, the other five LTI roles remain selectable, in the tab Page content of the LTI page in the course editor](assets/LTI_role_mapping_course_element_editor_admin_disabled_v1_en.png){ class="shadow lightbox" title="Tab Page content of the course element LTI page" }
 
 When the course element is launched, OpenOlat sends the LTI roles to the tool together with the deployment ID and the other configured attributes, for example the e-mail address.
 
@@ -33,7 +33,7 @@ The following image shows an instance with adjusted default settings, not the st
 
 ![Configurable by course owner without the LTI role Administrator, below it the default settings per course role, in the tab Role mapping on the page LTI in the system administration](assets/LTI_role_mapping_admin_v1_en.png){ class="shadow lightbox" title="Tab Role mapping on the page LTI" }
 
-The default values come from the server configuration. In the standard configuration, course owners may assign all LTI roles except "Administrator". A new course element preselects "Instructor", "Administrator", "Teaching assistant", "Content developer" and "Mentor" for the course role owner, "Instructor", "Teaching assistant" and "Mentor" for the course role coach, and "Learner" for the course role participant.
+The default values come from the server configuration. In the standard configuration, course owners may assign all LTI roles except the LTI role "Administrator". A new course element preselects "Instructor", "Administrator", "Teaching assistant", "Content developer" and "Mentor" for the course role owner, "Instructor", "Teaching assistant" and "Mentor" for the course role coach, and "Learner" for the course role participant.
 
 What you save in the tab "Role mapping" takes precedence over the server configuration. The tab is therefore sufficient for the adjustment.
 

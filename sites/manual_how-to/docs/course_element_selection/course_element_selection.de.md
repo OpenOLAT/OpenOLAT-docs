@@ -2,10 +2,10 @@
 
 Diese Anleitung zeigt Ihnen, wie Sie in Ihrem Kurs den Teilnehmer:innen eine Wahlmöglichkeit zwischen verschiedenen Pflicht-Kursbausteinen einrichten.
 
-!!! tip "Hinweis"
+!!! tip "Tipp"
 
-    Wenn die Teilnehmer:innen keine Pflicht-Kursbausteine erledigen sollen, sondern grundsätzlich freie Wahl haben, können Sie dies durch die Konfiguration "freiwillig" ermöglichen.<br>
-    **Kurs im Kurseditor öffnen > Kursbaustein wählen > Tab Lernpfad > Option "freiwillig"**
+    Wenn die Teilnehmer:innen keine Pflicht-Kursbausteine erledigen sollen, sondern grundsätzlich freie Wahl haben, wählen Sie im Tab "Lernpfad" bei "Durchführung" die Option "Freiwillig". Den Tab "Lernpfad" und den Kursbaustein "Auswahl" gibt es nur in Lernpfadkursen:<br>
+    `Kurs > Administration > Kurseditor > "Kursbaustein" > Tab "Lernpfad"`
 
 ## Welche Art Auswahl sollen die Kursteilnehmer:innen treffen können? {: #examples}
 
@@ -33,7 +33,7 @@ Der Kursbaustein "Auswahl" wird innerhalb eines OpenOlat-Kurses eingebunden. Wen
 a) Gehen Sie in den **Autorenbereich** und suchen Sie dort den Kurs, in den der Kursbaustein "Auswahl" eingefügt werden soll.
 
 
-b) Öffnen Sie den gewünschten Kurs im **Kurseditor** (Menü "Administration" > Kurseditor).
+b) Öffnen Sie den gewünschten Kurs im Kurseditor: `Kurs > Administration > Kurseditor`. Im Kurseditor bearbeiten Sie die Struktur des Kurses, also seine Kursbausteine und deren Konfiguration. Die Teilnehmenden sehen Ihre Änderungen erst, wenn Sie den Kurs publizieren, siehe Schritt 4.
 
 c) Wählen Sie die Stelle im Kursmenü, an der der Baustein hinzugefügt werden soll. Kursbausteine werden immer unterhalb des aktuell ausgewählten Kursbausteins eingefügt. 
 
@@ -43,7 +43,7 @@ Damit ist der Kursbaustein schon dem Kurs hinzugefügt.
 
 e) Vergeben Sie nun noch einen passenden **Titel** im Tab "Titel und Beschreibung" und speichern Sie den Kursbaustein.  
 
-!!! tip "Hinweis"
+!!! tip "Tipp"
 
     Wenn Sie den Kurseditor bereits jetzt schliessen, wird im Menü der Kursbaustein zwar angezeigt, aber er ist noch unvollständig. Es fehlen noch die Kursbausteine, aus denen die Kursteilnehmer:innen auswählen sollen. Diese Kursbausteine müssen Sie als Autor:in noch bereit stellen. Es erscheint ein entsprechender Warnhinweis.
 
@@ -75,7 +75,7 @@ b) Im Tab "Konfiguration" bestimmen Sie, wie viele der untergeordneten Kursbaust
 
 ![Feld "Auswahl pro Teilnehmer:in" mit dem Wert 2 im Kursbaustein Auswahl](assets/selection_authoring_tab_config_v1_de.png){ class="shadow lightbox" title="Tab Konfiguration im Kurseditor" }  
 
-Im Kurs bei geschlossenem Kurseditor fügt OpenOlat die beiden gewählten Kursbausteine nach der Wahl in das Kursmenü ein. Die Teilnehmer:innen haben also in diesem Abschnitt ein individuelles Kursmenü.<br> 
+Im Kurs wählen die Teilnehmer:innen ihre beiden Kursbausteine im Kursbaustein "Auswahl". Nach der Wahl fügt OpenOlat die gewählten Kursbausteine in ihr Kursmenü ein. Das Kursmenü unterhalb des Kursbausteins "Auswahl" ist so für jede Person individuell: Es zeigt nur die Kursbausteine, die sie gewählt hat.<br> 
 Siehe [Der Kursbaustein "Auswahl", Abschnitt "Auswahl treffen"](../../manual_user/learningresources/Course_Element_Selection.de.md#selection_participant) 
 
 

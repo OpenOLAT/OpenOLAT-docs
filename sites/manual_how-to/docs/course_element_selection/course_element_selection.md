@@ -3,10 +3,10 @@
 
 This guide shows you how to give participants in your course the option of choosing between different compulsory course elements.
 
-!!! tip "Note"
+!!! tip "Tip"
 
-    If you do not want participants to complete any compulsory course elements, but rather have a free choice, you can enable this by configuring "voluntary".<br>
-    **Open course in course editor > Select course element > Tab Learning path > Option "voluntary"**
+    If you do not want participants to complete any compulsory course elements, but rather have a free choice, select the option "Optional" under "Execution" in the tab "Learning path". The tab "Learning path" and the course element "Selection" exist only in learning path courses:<br>
+    `Course > Administration > Course editor > "Course element" > Tab "Learning path"`
 
 ## What kind of choices should course participants be able to make? {: #examples}
 
@@ -34,7 +34,7 @@ The course element "Selection" is integrated within an OpenOlat course. If you h
 a) Go to the **Author area** and search for the course in which the course element "Selection" is to be inserted.
 
 
-b) Open the desired course in the **Course editor** (menu "Administration" > Course editor).
+b) Open the desired course in the course editor: `Course > Administration > Course editor`. In the course editor, you edit the structure of the course, that is its course elements and their configuration. Participants only see your changes once you publish the course, see step 4.
 
 c) Select the position in the course menu where the course element should be added. Course elements are always inserted below the currently selected course element. 
 
@@ -44,7 +44,7 @@ This means that the course element has already been added to the course.
 
 e) Now assign a suitable **title** in the "Title and description" tab and save the course element.  
 
-!!! tip "Note"
+!!! tip "Tip"
 
     If you close the course editor now, the course element will be displayed in the menu, but it will still be incomplete. The course modules from which the course participants are to choose are still missing. As the author, you still have to provide these course elements. A corresponding warning will appear.
 
@@ -76,8 +76,8 @@ b) In the "Configuration" tab, you determine how many of the subordinate course 
 
 ![Field "Selection per participant" with the value 2 in the course element Selection](assets/selection_authoring_tab_config_v1_de.png){ class="shadow lightbox" title="Configuration tab in the course editor" }  
 
-In the course with the course editor closed, OpenOlat adds the two selected course elements to the course menu after selection. The participants therefore have an individual course menu in this section.<br> 
-See [Course element "Selection", Section "Make a selection"](../../manual_user/learningresources/Course_Element_Selection.md) 
+In the course, participants select their two course elements in the course element "Selection". After the selection, OpenOlat adds the selected course elements to their course menu. The course menu below the course element "Selection" is therefore individual for each person: it only shows the course elements that the person has selected.<br> 
+See [Course element "Selection", Section "Make a selection"](../../manual_user/learningresources/Course_Element_Selection.md#selection_participant) 
 
 
 !!! info "Note on the configuration of the subordinate course elements"

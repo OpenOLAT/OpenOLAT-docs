@@ -37,6 +37,8 @@ As a coach, you can use the **assessment tool** to:
 * Leave comments for participants and other coaches
 * Complete reviews individually or in a batch
 
+By finalizing an assessment, you declare it finished. The person gets the status "Assessed". After that, the assessment can only be changed again after "Reopen assessment". Participants see the result only when the assessment is released, for example with "Finalize assessment and release".
+
 [To the top of the page ^](#assessing_tests)
 
 ---
@@ -213,7 +215,15 @@ It allows two ways of correcting:
 1. **Select a specific question** and grade that question for all participants.
 2. **Select a participant** and then grade all of that participant’s questions one by one before moving on to the next participant.
 
-You choose the way with the switch "Questions" or "Participants". The question list shows for each question how many answers are corrected automatically or manually and how many are still to correct or to review. The tabs "To correct", "To review", "Manual" and "Adjusted" filter the list. With "Save results as completed" you finalize the assessments.
+You choose the way with the switch "Questions" or "Participants". The question list shows for each question how many answers are corrected automatically or manually and how many are still to correct or to review. The tabs above the list filter it:
+
+* **All**: all questions of the test
+* **To correct**: questions that must be corrected manually and still have uncorrected answers
+* **To review**: questions with answers that someone has marked with "Mark for review"
+* **Manual**: questions that must be corrected manually
+* **Adjusted**: automatically assessed questions whose points someone has changed with "Override score"
+
+In the mode "Participants", the same tabs filter the list of persons. With the button "Save results as completed" below the list you finalize the assessments.
 
 ![Switch Questions and Participants marked, below it the question list with an open correction for the essay question](assets/assessing_tests_correction_tool_process1_v2_en.png){ class="shadow lightbox" title="Question list in the correction tool · 2026.10.02" }
 
@@ -223,7 +233,7 @@ In the assessment form for the individual question, you assign the points, write
 
 Whether the correction tool shows the names of the participants or the "Participant identifier" instead is set by system administrators in the system administration: `Administration > e-Assessment > Test > Tab "Correction"`. The anonymous display with the participant identifier is preset. Find out more: [e-Assessment Administration: Test](../../manual_admin/administration/e-Assessment_Test.md#tab_correction)
 
-It is also possible to have tests graded anonymously in OpenOlat. You can learn more about this in the how-to guide [How do I correct a test anonymously in OpenOlat? >](../../manual_how-to/assessing_tests_anonymously/assessing_tests_anonymously.md)
+The grading assignments offer a second way to an anonymous correction: in the correction workflow of the learning resource Test, the owners of the test select the option "Anonymous" under "Identity of examinees". The correctors then correct without seeing the names of the participants. You can learn more about this in the how-to guide [How do I correct a test anonymously in OpenOlat? >](../../manual_how-to/assessing_tests_anonymously/assessing_tests_anonymously.md)
 
 [To the top of the page ^](#assessing_tests)
 

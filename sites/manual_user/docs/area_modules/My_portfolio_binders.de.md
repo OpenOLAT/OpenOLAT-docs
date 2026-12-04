@@ -32,11 +32,11 @@ Alle OpenOlat Benutzer:innen können individuelle, unabhängige, persönliche Ma
 
 Es gibt im Bereich "Meine Mappen" zwei Stellen, an denen neue Mappen erstellt werden können.
 
-#### a) Über den Link "Neue Mappe erstellen" rechts oben
+### a) Über den Link "Neue Mappe erstellen" rechts oben
 
 Auf diesem Weg erhalten Sie rasch eine neue, leere Mappe. In einer selbst erstellten Mappe stehen Ihnen alle Aktionen der [Toolbar](#binder_toolbar) zur Verfügung, vom Gliedern in Bereiche über das Bearbeiten der Metadaten bis zum Export und Löschen. Zugangsrechte vergeben Sie im Tab "Freigabe".
 
-#### b) Über das Ausklappmenü im Kasten "Neue Mappe erstellen"
+### b) Über das Ausklappmenü im Kasten "Neue Mappe erstellen"
 
 Im Kasten "Neue Mappe erstellen" öffnet der gleichnamige Button ein Ausklappmenü mit allen Wegen zu einer neuen Mappe.
 
@@ -73,7 +73,7 @@ Wenn Sie eine Mappe öffnen, verwalten Sie sie über die Toolbar: links die Mapp
 * **Neuen Eintrag erstellen**: Hier schreiben Sie einen neuen Eintrag in einen Bereich der Mappe. Die Aktion erscheint erst, wenn die Mappe mindestens einen Bereich hat. In einer Mappe aus einer Vorlage erscheint sie nur, wenn die Vorlage "Benutzer:innen dürfen neue Einträge erstellen" eingeschaltet hat oder wenn die Mappe den Tab "Vorlagen" zeigt. Diesen Tab gibt es, wenn die Vorlage "Vorlagenordner hinzufügen" eingeschaltet hat und Vorlagen enthält. Die Vorlagen in diesem Tab sind Dokumente oder Formulare für einzelne neue Einträge, nicht die Portfoliovorlage der ganzen Mappe.
 * **Eintrag importieren**: Damit übernehmen Sie Einträge, die Sie bereits geschrieben haben, etwa unter [Meine Einträge](My_entries.de.md), in einen Bereich dieser Mappe. Der Assistent "Einträge importieren" führt durch die Auswahl. Die Aktion erscheint erst, wenn die Mappe mindestens einen Bereich hat. In einer Mappe aus einer Vorlage erscheint sie nur, wenn die Vorlage "Benutzer:innen dürfen neue Einträge erstellen" eingeschaltet hat.
 
-Im Tab "Einträge" zeigt die Toolbar nur den Export und die Aktionen für den Inhalt. "Metadaten bearbeiten" und "Mappe löschen" fehlen dort, und "Eintrag importieren" erscheint dort nur in selbst erstellten Mappen.
+Im Tab "Einträge" zeigt die Toolbar nur den Export und die Aktionen für den Inhalt. "Metadaten bearbeiten" und "Mappe löschen" fehlen dort, und "Eintrag importieren" erscheint in der Toolbar nur in selbst erstellten Mappen. In einer Mappe aus einer Vorlage, die "Benutzer:innen dürfen neue Einträge erstellen" eingeschaltet hat, finden Sie "Eintrag importieren" stattdessen am Ende jedes Bereichs, der nicht abgeschlossen ist: Dort stehen im Kasten "Neuen Eintrag erstellen" die Buttons "Neuen Eintrag erstellen" und "Eintrag importieren". Abgeschlossen ist ein Bereich, den eine Betreuer:in mit "Bereich schliessen" geschlossen hat.
 
 Dieselbe Toolbar erscheint, wenn Sie die Mappe im Kursbaustein "Portfolioaufgabe" öffnen oder unter [Von mir freigegeben](Shared_by_me.de.md).
 

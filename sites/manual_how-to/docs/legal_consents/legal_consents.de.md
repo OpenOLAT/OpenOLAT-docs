@@ -130,7 +130,7 @@ Betreffen Datenschutzbestimmungen oder Hinweise nur ganz spezifisch einzelne Kur
 **Beispiel: Kursbaustein Aufgabe**<br>
 Innerhalb des Aufgabenbausteins existiert ein eigener Workflow. In mehreren Schritten geht es von der Aufgabenstellung, über das Hochladen von Antwortdokumenten bis zu Feedback und Einsichtnahme in die Musterlösung.<br>
 Einen Hinweis an die Teilnehmenden schreiben Sie im Kurseditor in das Feld "Mitteilung an Benutzer:in" im Abschnitt "Aufgabe zuweisen": `Kurs > Kurseditor > Kursbaustein "Aufgabe" > Tab "Aufgabenstellung"`. Die Teilnehmenden sehen die Mitteilung im Schritt "Zuweisung Aufgabenstellung" zusammen mit ihrer Aufgabe, zum Beispiel: "Mit dem Herunterladen dieser Aufgabenstellung verpflichten Sie sich ..."<br>
-Im Schritt "Abgabe" kann die Aufgabenstellung als Vorlage bestimmt werden. Auf diesem Weg könnte auch eine Einverständniserklärung Bestandteil sein. ("Durch das Hochladen Ihrer Dateien könnten andere Personen Einsicht in ... bekommen. Prüfen Sie deshalb ...")
+Im Kurseditor können Sie die Aufgabendatei mit "Aufgabe ist Vorlage für die Abgabe" zur Vorlage machen: `Kurs > Kurseditor > Kursbaustein "Aufgabe" > Tab "Abgabe"`. OpenOlat legt den Teilnehmenden dann eine Kopie der Aufgabendatei im Schritt "Abgabe" bereit, die sie bearbeiten und abgeben. Steht in der Aufgabendatei eine Einverständniserklärung, bestätigen die Teilnehmenden sie im selben Dokument und geben sie mit ihrer Arbeit ab, zum Beispiel: "Durch das Hochladen Ihrer Dateien könnten andere Personen Einsicht in ... bekommen. Prüfen Sie deshalb ..." Mehr dazu unter [Aufgabe einrichten](../../manual_user/learningresources/Course_Element_Task/Task_Setup.de.md#submission).
 
 **Beispiel: Kursbaustein Checkliste**<br>
 Im Kursbaustein "Checkliste" können Checkboxen für erforderliche Bestätigungen eingefügt werden.
@@ -213,10 +213,13 @@ Zwischen den verbundenen Plattformen werden, mit strengen Sicherheitsvorkehrunge
 [Wie erstelle ich meinen ersten OpenOlat-Kurs? >](../my_first_course/my_first_course.de.md)<br>
 [Persönliche Konfiguration: Einstellungen >](../../manual_user/personal_menu/Settings.de.md)<br>
 [Nutzungsbedingungen >](../../manual_user/basic_concepts/Terms_Of_Use.de.md)<br>
-[Module: Übersicht >](../../manual_admin/administration/Modules/index.de.md)<br>
+[Modul Datenschutz >](../../manual_admin/administration/Modules_Privacy.de.md)<br>
+[Aufgabe einrichten >](../../manual_user/learningresources/Course_Element_Task/Task_Setup.de.md)<br>
+[Modul Externe Seite >](../../manual_admin/administration/Modules_External_Page.de.md)<br>
 [LTI 1.3 Integrationen >](../../manual_admin/administration/LTI_Integrations/index.de.md)
 
 **Weiterführend**<br>
+[Module: Übersicht >](../../manual_admin/administration/Modules/index.de.md)<br>
 [Datenschutz >](../../manual_admin/usermanagement/Data_protection.de.md)<br>
 [Kursbaustein "Aufgabe" >](../../manual_user/learningresources/Course_Element_Task/index.de.md)<br>
 [Kursbaustein "Checkliste" >](../../manual_user/learningresources/Course_Element_Checklist.de.md)<br>

@@ -130,7 +130,7 @@ If privacy policies or notices apply specifically to individual course elements,
 **Example: Course element Task**<br>
 The course element Task has its own workflow. It consists of several steps, ranging from the task prompt to uploading answer documents, providing feedback, and viewing the sample solution.<br>
 You write a notice to participants in the course editor in the field "Message for users" in the section "Task assignment configuration": `Course > Course editor > Course element "Task" > Tab "Assignment"`. Participants see the message in the step "Task assignment" together with their task, for example: "By downloading this assignment, you agree to ..."<br>
-In the "Submission" step, the task instructions can be set as a template. A consent form could also be included this way. ("By uploading your files, other people may be able to view ... Please therefore check ...")
+In the course editor, you can make the task file a template with "Assignment is template for submission": `Course > Course editor > Course element "Task" > Tab "Submission"`. OpenOlat then provides the participants with a copy of the task file in the step "Task submission", which they edit and submit. If the task file contains a consent form, participants confirm it in the same document and submit it with their work, for example: "By uploading your files, other people may be able to view ... Please therefore check ..." For more information, see [Set up a task](../../manual_user/learningresources/Course_Element_Task/Task_Setup.md#submission).
 
 **Example: Course element Check list**<br>
 In the course element "Check list", you can add checkboxes for required confirmations.
@@ -213,10 +213,13 @@ Data is also exchanged between the connected platforms, subject to strict securi
 [How do I create my first OpenOlat course? >](../my_first_course/my_first_course.md)<br>
 [Personal Configuration: Settings >](../../manual_user/personal_menu/Settings.md)<br>
 [Terms of Use >](../../manual_user/basic_concepts/Terms_Of_Use.md)<br>
-[Modules: Overview >](../../manual_admin/administration/Modules/index.md)<br>
+[Module Privacy >](../../manual_admin/administration/Modules_Privacy.md)<br>
+[Set up a task >](../../manual_user/learningresources/Course_Element_Task/Task_Setup.md)<br>
+[Module External page >](../../manual_admin/administration/Modules_External_Page.md)<br>
 [LTI 1.3 Integrations >](../../manual_admin/administration/LTI_Integrations/index.md)
 
 **Further reading**<br>
+[Modules: Overview >](../../manual_admin/administration/Modules/index.md)<br>
 [Data protection >](../../manual_admin/usermanagement/Data_protection.md)<br>
 [Course Element "Task" >](../../manual_user/learningresources/Course_Element_Task/index.md)<br>
 [Course Element "Check list" >](../../manual_user/learningresources/Course_Element_Checklist.md)<br>

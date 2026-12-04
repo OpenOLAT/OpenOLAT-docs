@@ -12,7 +12,7 @@ Im Tab "Konfiguration" schalten Sie die Sicherheitsfunktionen für die ganze Ins
 ![Der ganze Tab Konfiguration mit allen Sicherheitsfunktionen von Dateidownload über SSRF Mitigation bis Content Security Policy und den Eingabefeldern der Direktiven](assets/login_security_tab_config_v3_de.png){ class="shadow lightbox" title="Tab Konfiguration auf der Seite Sicherheit · 2026.10.30" }
 
 
-### Dateien in Ordnern {: #files}
+### Dateien in Ordnern [:octicons-tag-16:{ title="ab Release 9.3 (OO-922)" }](https://track.frentix.com/issue/OO-922) {: #files}
 
 **Dateidownload in Ordner erzwingen**: Setzen Sie das Häkchen bei "Dateidownload in Ordner erzwingen", damit OpenOlat Dateien aus Ordnern herunterlädt, statt sie direkt im Browser zu öffnen. Damit verhindern Sie Cross-Site-Scripting (XSS). Das gilt für HTML-Seiten, JavaScript- und SVG-Dateien sowie für Dateien, deren Typ OpenOlat nicht erkennt. Dieselbe Regel gilt für die Dokumente in den Kursbausteinen "Aufgabe", "Gruppenaufgabe" und "Dateidiskussion". Der Kursbaustein "HTML-Seite" ist von diesem Mechanismus nicht betroffen. Nach einer Neuinstallation ist das Häkchen gesetzt.
 
@@ -40,9 +40,10 @@ Für alle, die mit Ordnern arbeiten, ändert das Häkchen den Klick auf den Date
 ### SSRF Mitigation [:octicons-tag-16:{ title="ab Release 21.1 (OO-9310)" }](https://track.frentix.com/issue/OO-9310) {: #ssrf}
 
 !!! info "frentix-Kund:innen"
-    Ausnahmen vom Schutz für einzelne IP-Adressen, Adressbereiche und Hostnamen sind Teil der Serverkonfiguration. Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Änderung.
+    Ausnahmen vom Schutz für einzelne IP-Adressen, Adressbereiche und Hostnamen sind Teil der Serverkonfiguration. Die Serverkonfiguration ist die Konfigurationsdatei der Installation. Diese Datei pflegt die Stelle, die OpenOlat betreibt. Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Änderung.
 
-An mehreren Stellen tragen Personen in OpenOlat eine Internetadresse ein, die danach der Server selbst abruft, etwa beim Import eines Kalenders per URL oder beim Einbinden eines externen Blogs. Die Checkbox "SSRF Mitigation" (Server-Side Request Forgery) verhindert, dass jemand über eine solche Adresse den Server dazu bringt, Dienste im internen Netz Ihrer Organisation abzurufen, die von aussen nicht erreichbar sind. Über der Checkbox steht der Hinweis "Lokale Adressen sind in Kalender-URLs, externen Seiten, LTI, Badges… nicht erlaubt."
+An mehreren Stellen tragen Personen in OpenOlat eine Internetadresse ein, die danach der Server selbst abruft, etwa beim Import eines Kalenders via URL oder beim Einbinden eines externen Blogs. Die Checkbox "SSRF Mitigation" (Server-Side Request Forgery) verhindert, dass jemand über eine solche Adresse den Server dazu bringt, Dienste im internen Netz Ihrer Organisation abzurufen, die von aussen nicht erreichbar sind. Über der Checkbox steht der Hinweis "Lokale Adressen sind in Kalender-URLs, externen Seiten, LTI, Badges… nicht erlaubt." Sie finden die Checkbox im Tab "Konfiguration" in einem eigenen Abschnitt, unter "SameSite cookie" und über "Content Security Policy (CSP)":<br>
+`Administration > Login > Sicherheit > Tab "Konfiguration"`
 
 **Eingeschaltet**: OpenOlat löst jede eingegebene Adresse auf und ruft nur Adressen im öffentlichen Internet ab. Adressen des Servers selbst (Loopback), lokale und private Netzbereiche sowie ihre IPv6-Entsprechungen weist OpenOlat ab. Die Prüfung gilt für jede Weiterleitung, nicht nur für den ersten Aufruf. Zugelassen sind nur die Protokolle HTTP und HTTPS.
 
@@ -53,7 +54,7 @@ An mehreren Stellen tragen Personen in OpenOlat eine Internetadresse ein, die da
 
 Der Schutz prüft die Adressen, die Personen selbst eingeben:
 
-- Kalender, die per URL importiert werden, und ihr regelmässiger Abgleich, siehe [Kalender](../../manual_user/personal_menu/Calendar.de.md#add_to_list)
+- Kalender, die Personen mit "Kalender via URL importieren" einbinden, und ihr regelmässiger Abgleich, siehe [Kalender](../../manual_user/personal_menu/Calendar.de.md#add_to_list)
 - externe Blogs und Podcasts, siehe [Wie erstelle ich einen Blog?](../../manual_how-to/blog/blog.de.md#external_blog) und [Wie erstelle ich einen Podcast?](../../manual_how-to/podcast/podcast.de.md)
 - den Kursbaustein "Externe Seite" in der Darstellung "Eingebettet (Quelle verborgen)", siehe [Kursbaustein "Externe Seite"](../../manual_user/learningresources/Course_Element_External_Page.de.md)
 - die Bereiche "Externe Seite n°1" und "Externe Seite n°2" mit gewählter Checkbox "iFrame": Ein Bereich ist ein eigener Eintrag in der Hauptnavigation in der obersten Zeile, hier einer, der eine externe URL anzeigt. Sie richten ihn unter `Administration > Customizing > Bereiche` ein, unabhängig von einem Kurs. Siehe [Customizing: Bereiche](Customizing_Sites.de.md#sites)
@@ -65,7 +66,7 @@ Dienste, deren Adresse in der System-Administration hinterlegt ist, prüft der S
 
 Läuft der ausgehende Verkehr des Servers über einen Proxy, löst der Proxy die Hostnamen auf, nicht OpenOlat. OpenOlat prüft dann nur noch das Protokoll und Adressen, die als IP-Adresse in der URL stehen. Die Prüfung der Hostnamen muss in diesem Fall der Proxy übernehmen. Adressen, die laut Serverkonfiguration am Proxy vorbeigehen, prüft OpenOlat vollständig.
 
-Einzelne IP-Adressen, Adressbereiche und Hostnamen lassen sich trotz eingeschaltetem Schutz freigeben, zum Beispiel ein Kalenderserver im Netz Ihrer Organisation. Diese Ausnahmen haben kein Eingabefeld in der Oberfläche. Sie sind Teil der Serverkonfiguration und gelten nach einer Änderung erst ab dem nächsten Neustart. Dorthin gehört auch der eigene Hostname, wenn der Server ihn auf eine lokale Adresse auflöst: sonst weist der Schutz auch das Abonnement eines Kalenders derselben Instanz ab.
+Einzelne IP-Adressen, Adressbereiche und Hostnamen lassen sich trotz eingeschaltetem Schutz freigeben, zum Beispiel ein Kalenderserver im Netz Ihrer Organisation. Diese Ausnahmen haben kein Eingabefeld in der Oberfläche. Sie sind Teil der Serverkonfiguration, und eine Änderung dort gilt erst ab dem nächsten Neustart. Dorthin gehört auch der eigene Hostname, wenn der Server ihn auf eine lokale Adresse auflöst: sonst weist der Schutz auch den Import eines Kalenders derselben Instanz via URL ab.
 
 
 ### Content Security Policy [:octicons-tag-16:{ title="ab Release 12.4.1 (OO-3415)" }](https://track.frentix.com/issue/OO-3415) {: #csp}

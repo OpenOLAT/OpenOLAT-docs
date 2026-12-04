@@ -32,11 +32,11 @@ All OpenOlat users can create individual, independent, personal binders with sec
 
 In the "My binders" area, there are two places where new binders can be created.
 
-#### a) Via the link "Create new binder" at the top right
+### a) Via the link "Create new binder" at the top right
 
 This way, you quickly get a new, empty binder. In a binder you created yourself, all actions of the [toolbar](#binder_toolbar) are available to you, from structuring it into sections and editing the metadata to exporting and deleting it. You assign access rights in the tab "Sharing".
 
-#### b) Via the dropdown menu in the box "Create a new binder"
+### b) Via the dropdown menu in the box "Create a new binder"
 
 In the box "Create a new binder", the button "Create new binder" opens a dropdown menu with all ways to a new binder.
 
@@ -73,7 +73,7 @@ When you open a binder, you manage it via the toolbar: on the left the binder as
 * **Create new entry**: Here you write a new entry in a section of the binder. The action only appears once the binder has at least one section. In a binder from a template, it only appears if the template has switched on "Users are allowed to create new entries" or if the binder shows the tab "Templates". This tab exists if the template has switched on "Add template folder" and contains templates. The templates in this tab are documents or forms for single new entries, not the portfolio template of the whole binder.
 * **Import entry**: With this you take over entries you have already written, for example under [My entries](My_entries.md), into a section of this binder. The wizard "Import entries" guides you through the selection. The action only appears once the binder has at least one section. In a binder from a template, it only appears if the template has switched on "Users are allowed to create new entries".
 
-In the tab "Entries", the toolbar only shows the export and the actions for the content. "Edit metadata" and "Delete binder" are missing there, and "Import entry" only appears there in binders you created yourself.
+In the tab "Entries", the toolbar only shows the export and the actions for the content. "Edit metadata" and "Delete binder" are missing there, and "Import entry" only appears in the toolbar in binders you created yourself. In a binder from a template that has switched on "Users are allowed to create new entries", you find "Import entry" instead at the end of each section that is not closed: there the box "Create a new portfolio entry" holds the buttons "Create new entry" and "Import entry". A section is closed once a coach has closed it with "Close section".
 
 The same toolbar appears when you open the binder in the course element "Portfolio task" or under [Shared by me](Shared_by_me.md).
 

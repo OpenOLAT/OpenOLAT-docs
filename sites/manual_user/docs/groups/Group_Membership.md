@@ -59,8 +59,8 @@ As a group coach, select or create the desired group and open in it: `Group > Ad
 
 ![Button "Add member" with the entry "Invite external members" above the member list, above it the settings for displaying members](assets/Gruppe_Mitglied_hinzufuegen1.png){ class="shadow lightbox" title="Members tab of the group" }
 
-OpenOlat authors additionally have the "bulk search" available when adding members. This way, people whose OpenOlat ID or email address is known can be added directly and quickly.
-Authors also have the option of inviting "external members" who do not yet have an OpenOlat account into the group. To do this, the specific email addresses of the persons must be entered.
+OpenOlat authors additionally have the "bulk search" available when adding members. This way, people whose OpenOlat ID or e-mail address is known can be added directly and quickly.
+Authors also have the option of inviting "external members" who do not yet have an OpenOlat account into the group. To do this, the specific e-mail addresses of the persons must be entered.
 
 ### Adding a person to several groups at once {: #add_several_groupmembers}
 
@@ -72,14 +72,17 @@ Select "Manage members" here. A pop-up menu opens in which the members of all se
 
 ![Buttons "Add coach", "Add participant" and "Add to waiting list" above the members of the selected groups](assets/Gruppen_Konten_verwalten_TN_hinzufuegen.png){ class="shadow lightbox" title="Manage members dialog" }
 
-The group membership may then still need to be confirmed. If you look in the member administration in one of the courses, you may find a corresponding note. Whether such confirmation by the new group members is required can be specified by system administrators.
+The group membership may then still need to be confirmed. If you look in the members management in one of the courses, you may find a corresponding note. Whether such confirmation by the new group members is required can be specified by system administrators.
+
 ![Highlighted role "Group member (Acceptance pending)" for a newly added member](assets/group_membership_confirm_when_several_members_added_v1_de.png){ class="shadow lightbox" title="Members tab of the group" }
 
 [To the top of the page ^](#group_membership)
 
 ## 1b) The person adds themselves to a group within a course
 
-Courses and groups can be linked to each other. If this is the case, people can also add themselves to a group at certain points within the course.
+Courses and groups can be linked to each other. Linked means that the group is assigned to the course. In the course, you link a group in the [members management](../learningresources/Members_management.md#section_groups) under `Course > Administration > Members management > Groups` with "Create group" or "Add group". In the group, it works the other way round under `Group > Administration > Courses` with "Add course", described in the [Group Administration](Group_Administration/index.md#courses). The member list of the course shows the members of a linked group with the role "Group participant" or "Group coach".
+
+If a group is linked to a course, people can also add themselves to a group at certain points within the course.
 
 Specifically, this works via the course elements ["Enrolment"](../learningresources/Course_Element_Enrolment.md) and ["Topic assignment"](../learningresources/Course_Element_Topic_Assignment.md). The two course elements work differently:
 
@@ -95,23 +98,21 @@ Specifically, this works via the course elements ["Enrolment"](../learningresour
 
 ## 2b) Course owners add people to a course-related group
 
-Groups can also be linked to courses. If this is the case, course owners or persons with the right to use the course's "member administration" can also create and add groups there.
+As described under 1b), course owners link a group to the course in the members management of the course. Persons with the right ["Members management"](../learningresources/Members_management.md#right_members_management), which course owners grant in the section "Rights" of the members management, may do the same. There, under `Course > Administration > Members management > Groups`, they create a new group with "Create group" or link an existing group with "Add group".
 
 ![Buttons "Create group" and "Add group" above the list of the course's groups](assets/Kurs_Mitgliederverwaltung.png){ class="shadow lightbox" title="Groups submenu of the members management" }
 
 Via the displayed group name, you can access the group and then, as described under 2a), add people as a group coach.
 
-Another option in the course is via the course's member list: `Members management > Members`. Here you can assign one or more course members to course-specific groups.
+Another option in the course is via the course's member list: `Course > Administration > Members management > Members`. Here you can assign one or more course members to the groups linked to the course.
 
 ![Course roles of a member and below them the groups of the course, each with a checkbox for coach, participant and waiting list](assets/Mitglied_bearbeiten_Gruppe.png){ class="shadow lightbox" title="Edit member dialog in the members management" }
 
 If you select several course members, for example, they can be assigned as participants or coaches to all groups available in the course via the "Edit" button that appears.
 
-![Three selected groups, above them the buttons for the selection, among them "Manage members"](assets/Mehrere_Gruppen_waehlen.png){ class="shadow lightbox" title="My groups tab in the Groups area" }
-
 ![Three steps Edit member, Review changes and E-Mail Notification, plus a tick and a cross per group for coach, participant and waiting list](assets/MehrereMitglieder_bearbeiten.png){ class="shadow lightbox" title="Edit member dialog for several course members" }
 
-The changes are then displayed again for review and an email notification can also be sent.
+The changes are then displayed again for review and an e-mail notification can also be sent.
 
 
 [To the top of the page ^](#group_membership)
@@ -180,10 +181,17 @@ For system administrators: [System-wide configuration of the invitation >](../..
 
 ## Further information {: #further_information}
 
-[Create groups >](Create_Groups.md)<br>
+**Mentioned on this page**<br>
+[Create Groups >](Create_Groups.md)<br>
+[Members management >](../learningresources/Members_management.md)<br>
+[Group Administration >](Group_Administration/index.md)<br>
+[Course Element "Enrolment" >](../learningresources/Course_Element_Enrolment.md)<br>
+[Course Element "Topic assignment" >](../learningresources/Course_Element_Topic_Assignment.md)<br>
+[Module Groups >](../../manual_admin/administration/Modules_Groups.md)
+
+**Further reading**<br>
 [Group tools >](Using_Group_Tools.md)<br>
 [Leave a group >](Leave_a_Group.md)<br>
-[Configure LTI Share for groups >](LTI_Share_groups.md)<br>
-For system administrators: [System-wide configuration of the groups >](../../manual_admin/administration/Modules_Groups.md)
+[Configure LTI access to a group >](LTI_Share_groups.md)
 
 [To the top of the page ^](#group_membership)

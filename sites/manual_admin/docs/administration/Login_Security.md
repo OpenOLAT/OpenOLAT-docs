@@ -12,7 +12,7 @@ In the "Configuration" tab, you switch the security functions on or off for the 
 ![The whole Configuration tab with all security functions from file download via SSRF mitigation to Content Security Policy and the input fields of the directives](assets/login_security_tab_config_v3_en.png){ class="shadow lightbox" title="Configuration tab on the Security page · 2026.10.30" }
 
 
-### Files in folders {: #files}
+### Files in folders [:octicons-tag-16:{ title="from Release 9.3 (OO-922)" }](https://track.frentix.com/issue/OO-922) {: #files}
 
 **Force file download in folders**: Select the checkbox "Force file download in folders" so that OpenOlat downloads files from folders instead of opening them directly in the browser. This prevents cross-site scripting (XSS). This applies to HTML pages, JavaScript and SVG files, and files whose type OpenOlat does not recognise. The same rule applies to the documents in the course elements "Task", "Group task" and "File dialog". The course element "HTML page" is not affected by this mechanism. After a new installation, the checkbox is selected.
 
@@ -40,9 +40,10 @@ For everyone who works with folders, the checkbox changes the click on the file 
 ### SSRF mitigation [:octicons-tag-16:{ title="from Release 21.1 (OO-9310)" }](https://track.frentix.com/issue/OO-9310) {: #ssrf}
 
 !!! info "frentix customers"
-    Exceptions from the protection for individual IP addresses, address ranges and host names are part of the server configuration. For frentix customers, their customer advisor at frentix takes care of the change.
+    Exceptions from the protection for individual IP addresses, address ranges and host names are part of the server configuration. The server configuration is the configuration file of the installation. This file is maintained by the body that operates OpenOlat. For frentix customers, their customer advisor at frentix takes care of the change.
 
-In several places, people enter an internet address in OpenOlat that the server then retrieves itself, for example when importing a calendar from a URL or when embedding an external blog. The "SSRF mitigation" checkbox (Server-Side Request Forgery) prevents anyone from using such an address to make the server retrieve services in the internal network of your organisation that cannot be reached from outside. Above the checkbox you see the note "Local addresses are not allowed in calendar URLs, external pages, LTI, badges…".
+In several places, people enter an internet address in OpenOlat that the server then retrieves itself, for example when importing a calendar from a URL or when embedding an external blog. The "SSRF mitigation" checkbox (Server-Side Request Forgery) prevents anyone from using such an address to make the server retrieve services in the internal network of your organisation that cannot be reached from outside. Above the checkbox you see the note "Local addresses are not allowed in calendar URLs, external pages, LTI, badges…". You find the checkbox in the tab "Configuration" in a section of its own, below "SameSite cookie" and above "Content Security Policy (CSP)":<br>
+`Administration > Login > Security > Tab "Configuration"`
 
 **Switched on**: OpenOlat resolves every address entered and only retrieves addresses on the public internet. OpenOlat rejects addresses of the server itself (loopback), local and private network ranges and their IPv6 equivalents. The check applies to every redirect, not only to the first call. Only the protocols HTTP and HTTPS are permitted.
 
@@ -53,7 +54,7 @@ In several places, people enter an internet address in OpenOlat that the server 
 
 The protection checks the addresses that people enter themselves:
 
-- calendars imported from a URL and their regular synchronisation, see [Calendar](../../manual_user/personal_menu/Calendar.md#add_to_list)
+- calendars that people add with "Import from URL", and their regular synchronisation, see [Calendar](../../manual_user/personal_menu/Calendar.md#add_to_list)
 - external blogs and podcasts, see [How do I create a blog?](../../manual_how-to/blog/blog.md#external_blog) and [How do I create a podcast?](../../manual_how-to/podcast/podcast.md)
 - the course element "External page" with the display "Embedded (source hidden)", see [Course Element "External page"](../../manual_user/learningresources/Course_Element_External_Page.md)
 - the sites "External page n°1" and "External page n°2" with the "iFrame" checkbox selected: A site is a separate entry in the main navigation in the top row, here one that displays an external URL. You set it up under `Administration > Customizing > Sites`, independently of a course. See [Customizing: Sites](Customizing_Sites.md#sites)
@@ -65,7 +66,7 @@ The protection does not check services whose address is stored in the system adm
 
 If the outgoing traffic of the server runs through a proxy, the proxy resolves the host names, not OpenOlat. OpenOlat then only checks the protocol and addresses that appear as an IP address in the URL. In this case, the proxy has to check the host names. Addresses that bypass the proxy according to the server configuration are checked by OpenOlat in full.
 
-Individual IP addresses, address ranges and host names can be allowed despite the protection, for example a calendar server in the network of your organisation. These exceptions have no input field in the user interface. They are part of the server configuration and only take effect after the next restart following a change. The instance's own host name also belongs there if the server resolves it to a local address: otherwise the protection also rejects the subscription to a calendar of the same instance.
+Individual IP addresses, address ranges and host names can be allowed despite the protection, for example a calendar server in the network of your organisation. These exceptions have no input field in the user interface. They are part of the server configuration, and a change there only takes effect after the next restart. The instance's own host name also belongs there if the server resolves it to a local address: otherwise the protection also rejects the import of a calendar of the same instance from a URL.
 
 
 ### Content Security Policy [:octicons-tag-16:{ title="from Release 12.4.1 (OO-3415)" }](https://track.frentix.com/issue/OO-3415) {: #csp}

@@ -73,13 +73,16 @@ Wählen Sie hier "Konten verwalten". Es öffnet sich ein Popup-Menü, in dem die
 ![Buttons "Betreuer:in hinzufügen", "Teilnehmer:in hinzufügen" und "Auf Warteliste setzen" über den Mitgliedern der ausgewählten Gruppen](assets/Gruppen_Konten_verwalten_TN_hinzufuegen.png){ class="shadow lightbox" title="Dialog Konten verwalten" }
 
 Die Gruppenmitgliedschaft muss anschliessend evtl. noch bestätigt werden. Wenn Sie in der Mitgliederverwaltung in einem der Kurse nachsehen, finden Sie ggf. einen entsprechenden Hinweis. Ob eine solche Bestätigung durch die neuen Gruppenmitglieder erforderlich ist, kann durch Systemadministrator:innen vorgegeben werden.
+
 ![Markierte Rolle "Gruppenteilnehmer:in (Bestätigung ausstehend)" bei einem neu hinzugefügten Mitglied](assets/group_membership_confirm_when_several_members_added_v1_de.png){ class="shadow lightbox" title="Tab Mitglieder der Gruppe" }
 
 [Zum Seitenanfang ^](#group_membership)
 
 ## 1b) Die Person trägt sich im Rahmen eines Kurses in eine Gruppe ein
 
-Kurse und Gruppen können miteinander verbunden sein. Ist das der Fall, können sich Personen auch an bestimmten Stellen innerhalb des Kurses in eine Gruppe eintragen. 
+Kurse und Gruppen können miteinander verbunden sein. Verbunden heisst, die Gruppe ist dem Kurs zugeordnet. Im Kurs verbinden Sie eine Gruppe in der [Mitgliederverwaltung](../learningresources/Members_management.de.md#section_groups) unter `Kurs > Administration > Mitgliederverwaltung > Gruppen` mit "Gruppe erstellen" oder "Gruppe hinzufügen". In der Gruppe geht es umgekehrt unter `Gruppe > Administration > Kurse` mit "Kurs hinzufügen", beschrieben in der [Gruppenadministration](Group_Administration/index.de.md#courses). Die Mitgliederliste des Kurses führt die Mitglieder einer verbundenen Gruppe mit der Rolle "Gruppenteilnehmer:innen" oder "Gruppenbetreuer:innen".
+
+Ist eine Gruppe mit einem Kurs verbunden, können sich Personen auch an bestimmten Stellen innerhalb des Kurses in eine Gruppe eintragen.
 
 Konkret funktioniert das über die Kursbausteine ["Einschreibung"](../learningresources/Course_Element_Enrolment.de.md) und ["Themenvergabe"](../learningresources/Course_Element_Topic_Assignment.de.md). Die beiden Kursbausteine gehen dabei unterschiedlich vor:
 
@@ -95,19 +98,17 @@ Konkret funktioniert das über die Kursbausteine ["Einschreibung"](../learningre
 
 ## 2b) Kursbesitzer:innen tragen Personen in eine kursbezogene Gruppe ein
 
-Gruppen können auch mit Kursen verbunden sein. Ist dies der Fall, können Kursbesitzer:innen bzw. Personen mit dem Recht, die „Mitgliederverwaltung“ des Kurses zu nutzen, dort auch Gruppen erstellen und hinzufügen.
+Wie unter 1b) beschrieben, verbinden Kursbesitzer:innen eine Gruppe in der Mitgliederverwaltung des Kurses mit dem Kurs. Dasselbe dürfen Personen mit dem Recht ["Mitglieder-Verwaltung"](../learningresources/Members_management.de.md#right_members_management), das Kursbesitzer:innen im Bereich "Rechte" der Mitgliederverwaltung vergeben. Dort erstellen sie unter `Kurs > Administration > Mitgliederverwaltung > Gruppen` mit "Gruppe erstellen" eine neue Gruppe oder verbinden mit "Gruppe hinzufügen" eine bestehende Gruppe.
 
 ![Buttons "Gruppe erstellen" und "Gruppe hinzufügen" über der Liste der Gruppen des Kurses](assets/Kurs_Mitgliederverwaltung.png){ class="shadow lightbox" title="Untermenü Gruppen der Mitgliederverwaltung" }
 
 Über den angezeigten Gruppennamen gelangt man zur Gruppe und kann dann wie unter 2a) beschrieben als Gruppenbetreuer:in Personen hinzufügen.
 
-Eine andere Möglichkeit im Kurs ist der Weg über die Mitgliederliste des Kurses: `Mitgliederverwaltung > Mitglieder`. Hier kann man eine oder mehrere Kursmitglieder kursspezifischen Gruppen zuordnen.
+Eine andere Möglichkeit im Kurs ist der Weg über die Mitgliederliste des Kurses: `Kurs > Administration > Mitgliederverwaltung > Mitglieder`. Hier kann man eine oder mehrere Kursmitglieder den mit dem Kurs verbundenen Gruppen zuordnen.
 
 ![Kursrollen eines Mitglieds und darunter die Gruppen des Kurses mit je einer Checkbox für Betreuer:in, Teilnehmer:in und Warteliste](assets/Mitglied_bearbeiten_Gruppe.png){ class="shadow lightbox" title="Dialog Mitglied bearbeiten in der Mitgliederverwaltung" }
 
-Wählt man z.B. mehrere Kursmitglieder aus, können sie über den erscheinenden Button „Bearbeiten“ allen im Kurs zur Verfügung stehenden Gruppen als Teilnehmer:innen oder als Betreuer:innen zugeordnet werden.
-
-![Drei ausgewählte Gruppen, darüber die Buttons für die Auswahl, darunter "Konten verwalten"](assets/Mehrere_Gruppen_waehlen.png){ class="shadow lightbox" title="Tab Meine Gruppen im Bereich Gruppen" }
+Wählt man z.B. mehrere Kursmitglieder aus, können sie über den erscheinenden Button "Bearbeiten" allen im Kurs zur Verfügung stehenden Gruppen als Teilnehmer:innen oder als Betreuer:innen zugeordnet werden.
 
 ![Drei Schritte Mitglied bearbeiten, Änderungen überprüfen und E-Mail-Benachrichtigung, dazu je Gruppe Häkchen und Kreuz für Betreuer:in, Teilnehmer:in und Warteliste](assets/MehrereMitglieder_bearbeiten.png){ class="shadow lightbox" title="Dialog Mitglied bearbeiten für mehrere Kursmitglieder" }
 
@@ -122,13 +123,13 @@ Auch bestimmte Personen, die nicht selbst Gruppenbetreuer:in einer Gruppe sind, 
 
 ### Gruppenmitgliedschaft in der Benutzerverwaltung hinzufügen {: #add_groupmembers_in_usermanagement}
 
-Benutzerverwalter:innen können nach Aufruf der Kartei einer bestimmten Person im Tab „Gruppen“ die vorhandenen Gruppenmitgliedschaften einsehen und neue hinzufügen.
+Benutzerverwalter:innen können nach Aufruf der Kartei einer bestimmten Person im Tab "Gruppen" die vorhandenen Gruppenmitgliedschaften einsehen und neue hinzufügen.
 
 ![Markierter Tab "Gruppen" mit dem Button "Zu Gruppen hinzufügen", noch ohne Gruppenmitgliedschaft](assets/group_membership_by_user_management_v1_de.png){ class="shadow lightbox" title="Kontokartei in der Benutzerverwaltung" }
 
 ### Gruppenmitgliedschaft in der Gruppenverwaltung hinzufügen
 
-Gruppenverwalter:innen verfügen im Gruppenbereich zusätzlich über den Tab „Gruppenverwaltung“ und sehen dort alle Gruppen. Ähnlich wie bei den eigenen Gruppen können hierüber auch Personen in die Gruppen eingetragen werden.
+Gruppenverwalter:innen verfügen im Gruppenbereich zusätzlich über den Tab "Gruppenverwaltung" und sehen dort alle Gruppen. Ähnlich wie bei den eigenen Gruppen können hierüber auch Personen in die Gruppen eingetragen werden.
 
 ![Drei Phasen des Gruppen-Lebenszyklus über der Liste aller Gruppen des Systems](assets/Gruppenverwaltung.png){ class="shadow lightbox" title="Tab Gruppenverwaltung im Bereich Gruppen" }
 
@@ -180,10 +181,17 @@ Für Systemadministrator:innen: [Systemweite Konfiguration der Einladung >](../.
 
 ## Weiterführende Informationen {: #further_information}
 
-[Gruppe erstellen >](Create_Groups.de.md)<br>
+**Auf dieser Seite erwähnt**<br>
+[Gruppen erstellen >](Create_Groups.de.md)<br>
+[Mitgliederverwaltung >](../learningresources/Members_management.de.md)<br>
+[Gruppenadministration >](Group_Administration/index.de.md)<br>
+[Kursbaustein "Einschreibung" >](../learningresources/Course_Element_Enrolment.de.md)<br>
+[Kursbaustein "Themenvergabe" >](../learningresources/Course_Element_Topic_Assignment.de.md)<br>
+[Modul Gruppen >](../../manual_admin/administration/Modules_Groups.de.md)
+
+**Weiterführend**<br>
 [Gruppenwerkzeuge >](Using_Group_Tools.de.md)<br>
 [Gruppe verlassen >](Leave_a_Group.de.md)<br>
-[LTI-Zugang zu einer Gruppe konfigurieren >](LTI_Share_groups.de.md)<br>
-Für Systemadministrator:innen: [Systemweite Konfiguration der Gruppen >](../../manual_admin/administration/Modules_Groups.de.md)
+[LTI-Zugang zu einer Gruppe konfigurieren >](LTI_Share_groups.de.md)
 
 [Zum Seitenanfang ^](#group_membership)

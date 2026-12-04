@@ -36,6 +36,8 @@ Als Betreuer:in können Sie im **Bewertungswerkzeug**:
 * Kommentare für Teilnehmer:innen und andere Betreuer:innen hinterlassen
 * Bewertungen einzeln oder per Sammelaktion abschliessen
 
+Mit dem Abschliessen erklären Sie eine Bewertung für fertig. Die Person erhält den Status "Bewertet". Ändern lässt sich die Bewertung danach erst wieder nach "Bewertung wieder eröffnen". Teilnehmende sehen das Resultat erst, wenn die Bewertung freigegeben ist, zum Beispiel mit "Bewertung abschliessen und freigeben".
+
 [Zum Seitenanfang ^](#assessing_tests)
 
 ---
@@ -214,7 +216,15 @@ Es kann damit auf 2 Arten korrigiert werden:
 1. Eine bestimmte **Frage auswählen** und diese Frage bei allen Teilnehmenden korrigieren.
 2. Einen **Teilnehmenden auswählen** und dann nacheinander alle Fragen dieses Teilnehmenden korrigieren, bevor Sie zum nächsten Teilnehmenden wechseln.
 
-Den Weg wählen Sie mit dem Umschalter "Fragen" oder "Teilnehmer:innen". Die Fragenliste zeigt je Frage, wie viele Antworten automatisch oder manuell korrigiert sind und wie viele noch zu korrigieren oder zu überprüfen sind. Die Tabs "Zu korrigieren", "Zu überprüfen", "Manuell" und "Angepasst" filtern die Liste. Mit "Als endgültiges Resultat speichern" schliessen Sie die Bewertungen ab.
+Den Weg wählen Sie mit dem Umschalter "Fragen" oder "Teilnehmer:innen". Die Fragenliste zeigt je Frage, wie viele Antworten automatisch oder manuell korrigiert sind und wie viele noch zu korrigieren oder zu überprüfen sind. Die Tabs über der Liste filtern sie:
+
+* **Alle**: alle Fragen des Tests
+* **Zu korrigieren**: Fragen, die manuell korrigiert werden müssen und noch unkorrigierte Antworten haben
+* **Zu überprüfen**: Fragen mit Antworten, die jemand mit "Zur Überprüfung markieren" gekennzeichnet hat
+* **Manuell**: Fragen, die manuell korrigiert werden müssen
+* **Angepasst**: automatisch bewertete Fragen, deren Punkte jemand mit "Punkte überschreiben" geändert hat
+
+Im Modus "Teilnehmer:innen" filtern dieselben Tabs die Liste der Personen. Mit dem Button "Als endgültiges Resultat speichern" unter der Liste schliessen Sie die Bewertungen ab.
 
 ![Umschalter Fragen und Teilnehmer:innen markiert, darunter die Fragenliste mit offener Korrektur bei der Freitextfrage](assets/assessing_tests_correction_tool_process1_v2_de.png){ class="shadow lightbox" title="Fragenliste im Korrekturwerkzeug · 2026.10.02" }
 
@@ -224,7 +234,7 @@ Im Bewertungsformular der Einzelfrage vergeben Sie die Punkte, schreiben einen K
 
 Ob das Korrekturwerkzeug die Namen der Teilnehmenden zeigt oder stattdessen die "Teilnehmendenkennung", legen Systemadministrator:innen in der System-Administration fest: `Administration > e-Assessment > Test > Tab "Korrektur"`. Voreingestellt ist die anonyme Anzeige mit der Teilnehmendenkennung. Mehr dazu: [e-Assessment Administration: Test](../../manual_admin/administration/e-Assessment_Test.de.md#tab_correction)
 
-Es ist möglich, Tests in OpenOlat auch anonym korrigieren zu lassen. Mehr darüber erfahren Sie im How-to [Wie macht man in OpenOlat eine anonyme Test-Korrektur? >](../../manual_how-to/assessing_tests_anonymously/assessing_tests_anonymously.de.md)
+Einen zweiten Weg zur anonymen Korrektur bieten die Korrekturaufträge: Im Korrektur-Workflow der Lernressource Test wählen die Besitzer:innen des Tests bei "Identität der Prüflinge" die Option "Anonym". Die Korrektor:innen korrigieren dann, ohne die Namen der Teilnehmenden zu sehen. Mehr darüber erfahren Sie im How-to [Wie macht man in OpenOlat eine anonyme Test-Korrektur? >](../../manual_how-to/assessing_tests_anonymously/assessing_tests_anonymously.de.md)
 
 [Zum Seitenanfang ^](#assessing_tests)
 
