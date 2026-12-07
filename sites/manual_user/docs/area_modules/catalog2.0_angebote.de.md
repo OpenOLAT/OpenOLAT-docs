@@ -59,7 +59,8 @@ Nur mit "Buchbare und offene Angebote" können Sie Angebote erstellen.
 
 Ein Angebot enthält die Bedingungen, zu denen der Kurs oder die Lernressource genutzt werden kann.
 
-Ein Angebot legt fest, wer den Kurs oder die Lernressource unter welchen Bedingungen buchen kann. Möglich ist eine Buchung mit Zugangscode, eine freie Buchung oder eine kostenpflichtige Buchung mit PayPal Checkout, sofern Systemadministrator:innen diese eingerichtet haben. Auch ein Zugang ohne Buchungsauftrag oder als Gast lässt sich einrichten. Buchen steht dabei für belegen, einschreiben oder einkaufen. Klicken Sie auf "Angebot hinzufügen", um ein Angebot zu erstellen.
+Ein Angebot legt fest, wer den Kurs oder die Lernressource unter welchen Bedingungen buchen kann. Möglich ist eine Buchung mit Zugangscode, eine freie Buchung oder eine kostenpflichtige Buchung mit PayPal Checkout, sofern Systemadministrator:innen diese eingerichtet haben. Auch ein Zugang ohne Buchungsauftrag oder als Gast lässt sich einrichten. Buchen steht dabei für belegen, einschreiben oder einkaufen. Ein Angebot erstellen Sie im Kurs mit dem Button "Angebot hinzufügen":<br>
+`Kurs > Administration > Einstellungen > Tab "Freigabe" > Abschnitt "Angebot" > Button "Angebot hinzufügen"`
 
 Bei Angeboten einer Durchführung im Course Planner kann ein Angebot zusätzlich Formulare verlangen, die beim Buchen als Schritte ausgefüllt werden. Bei Angeboten eines Kurses oder einer anderen Lernressource ist das nicht möglich. [Formulare für Buchungsaufträge >](Course_Planner_Implementations.de.md#booking_order_forms) [:octicons-tag-16:{ title="ab Release 21.1 (OO-9724)" }](https://track.frentix.com/issue/OO-9724){:target="_blank"}
 
@@ -71,7 +72,7 @@ Zu einem Kurs können Sie mehrere Angebote erstellen, etwa kostenlos für die ei
 
 ![Zwei Angebote desselben Kurses markiert: Zugangscode mit Zeitraum und Frei verfügbar, je für eine andere Organisation freigegeben](assets/catalog20_2angebote_v2_de.png){ class="shadow lightbox" title="Abschnitt Angebot im Tab Freigabe · 2026.10.20" }
 
-Im Tab "Freigabe" trägt der Abschnitt "Angebot" zwei Überschriften "Angebot". Unter der unteren steht jedes Angebot in einem eigenen Kasten. Ein Abzeichen zeigt seinen Status, zum Beispiel "Buchbar", "Geplant" oder "Nicht verfügbar". Unter der oberen zeigt die Übersicht, ob der Kurs im internen und im externen Katalog buchbar ist. Was unter welcher Überschrift steht, finden Sie unter [Abschnitt Angebot](../learningresources/Course_Settings_Share/index.de.md#section_offer).
+Im Tab "Freigabe" zeigt der Abschnitt "Angebot" zuerst die Übersicht und darunter die Angebote des Kurses. Die Übersicht zeigt, ob der Kurs im internen Katalog buchbar ist und, sofern Systemadministrator:innen ihn eingeschaltet haben, im externen Katalog, den man ohne Anmeldung erreicht. Jedes Angebot steht in einem eigenen Kasten, und ein Abzeichen zeigt seinen Status, zum Beispiel "Buchbar", "Nicht verfügbar" oder "Geplant", solange das Datum unter "Ab" noch nicht erreicht ist. Was Übersicht und Angebotskasten im Einzelnen zeigen, finden Sie unter [Abschnitt Angebot](../learningresources/Course_Settings_Share/index.de.md#section_offer).
 
 Ist das [Modul Organisationen](../../manual_admin/administration/Modules_Organisations.de.md) eingeschaltet, legen Sie im Feld "Freigegeben für" fest, für welche Organisationen ein Angebot gilt. Ist es ausgeschaltet, gibt es dieses Feld nicht, und der Katalog unterscheidet nicht nach Organisationen. Die folgenden Regeln betreffen Sie dann nicht. Systemadministrator:innen schalten das Modul in der System-Administration mit dem Schalter "Organisationen einschalten" ein:<br>
 `Administration > Module > Organisationen`
@@ -105,7 +106,7 @@ Wann ein Angebot verfügbar ist, legen Sie im Angebot unter "Verfügbar wenn" fe
 
 ![Verfügbar wenn mit Benutzerdefinierte Bedingung markiert: Status ist Veröffentlicht, Ab und Bis je mit einem absoluten Datum](assets/catalog20_zeitbeschraenkt_v2_de.png){ class="shadow lightbox" title="Dialog Zugangscode · 2026.10.20" }
 
-Unter "Veröffentlicht in" wählen Sie "Interner Katalog", damit das Angebot im OpenOlat-Katalog erscheint. Ist der externe Katalog eingeschaltet, steht zusätzlich "Externer Katalog" zur Wahl. Den Fachbereich wählen Sie nicht im Angebot, sondern im Tab "Metadaten" des Kurses. Die Übersicht unter der oberen Überschrift "Angebot" im Tab "Freigabe" zeigt ihn unter "Angebot in Fachbereichen", der Link "Metadaten öffnen" führt dorthin. Ist kein Fachbereich angegeben, kann das Angebot zwar z.B. über die Suchfunktion im Katalog gefunden werden, es wird jedoch in keinem Taxonomie-Launcher angezeigt, in dem Angebote mit gleichem Fachbereich zusammengefasst angezeigt werden.
+Unter "Veröffentlicht in" wählen Sie "Interner Katalog", damit das Angebot im OpenOlat-Katalog erscheint. Ist der externe Katalog eingeschaltet, steht zusätzlich "Externer Katalog" zur Wahl. Den Fachbereich wählen Sie nicht im Angebot, sondern im Tab "Metadaten" des Kurses, siehe [Metadaten, Fachbereich](#offer_metadata). Die Übersicht im Abschnitt "Angebot" des Tabs "Freigabe" zeigt ihn in der Zeile "Angebot in Fachbereichen", der Link "Metadaten öffnen" führt dorthin. Ist kein Fachbereich angegeben, kann das Angebot zwar z.B. über die Suchfunktion im Katalog gefunden werden, es wird jedoch in keinem Taxonomie-Launcher angezeigt, in dem Angebote mit gleichem Fachbereich zusammengefasst angezeigt werden.
 
 Je nach Angebotsart legen Sie weitere Angaben fest, bei "Zugangscode" zum Beispiel den Code selbst.
 

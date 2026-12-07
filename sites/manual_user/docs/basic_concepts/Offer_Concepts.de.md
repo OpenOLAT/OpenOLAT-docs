@@ -93,10 +93,10 @@ Die beiden Unterabschnitte zeigen die Wege für Kurs und Durchführung. Für Gru
 
 ### Angebotserstellung im Kurs [:octicons-tag-16:{ title="ab Release 17.0.0 (OO-6141)" }](https://track.frentix.com/issue/OO-6141){:target="_blank"} {: #create_offers_course}
 
-Um einen Kurs im Katalog anzubieten, öffnen Sie den Kurs und wählen:<br>
+Um einen Kurs im Katalog anzubieten, wählen Sie im Tab "Freigabe" bei "Zugang für Teilnehmer:innen" die Option "Buchbare und offene Angebote" und speichern. Danach erstellen Sie die Angebote:<br>
 `Kurs > Administration > Einstellungen > Tab "Freigabe" > Abschnitt "Angebot" > Button "Angebot hinzufügen"`
 
-Der Abschnitt "Angebot" trägt zwei Überschriften "Angebot": Die obere zeigt in der Übersicht, wo der Kurs angeboten wird, unter der unteren stehen der Button "Angebot hinzufügen" und die Angebote. Mehr dazu unter [Abschnitt Angebot](../learningresources/Course_Settings_Share/index.de.md#section_offer).
+Der Abschnitt "Angebot" zeigt zuerst die Übersicht, in welchem Katalog der Kurs buchbar ist, und darunter den Button "Angebot hinzufügen" und die Angebote. Hat der Kurs noch kein Angebot, stehen die Angebotsarten zusätzlich als eigene Buttons bereit. Mehr dazu unter [Abschnitt Angebot](../learningresources/Course_Settings_Share/index.de.md#section_offer).
 
 ![Im Abschnitt Angebot erstellen Sie das erste Angebot über den Button "Angebot hinzufügen" oder direkt über die Angebotsarten Ohne Buchung, Frei verfügbar, Zugangscode und PayPal Checkout](assets/offer_concepts_create_offer_course_v2_de.png){ class="shadow lightbox" title="Tab Freigabe der Kurseinstellungen · 2026.11.09" }
 

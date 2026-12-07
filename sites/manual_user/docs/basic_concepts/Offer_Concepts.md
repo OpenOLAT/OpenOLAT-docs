@@ -93,10 +93,10 @@ The two subsections show the ways for courses and implementations. For groups, t
 
 ### Create offers in courses [:octicons-tag-16:{ title="from Release 17.0.0 (OO-6141)" }](https://track.frentix.com/issue/OO-6141){:target="_blank"} {: #create_offers_course}
 
-To offer a course in the catalog, open the course and select:<br>
+To offer a course in the catalog, select the option "Bookable and open offers" under "Access for participants" in the "Share" tab and save. Then you create the offers:<br>
 `Course > Administration > Settings > Tab "Share" > Section "Offer" > Button "Add offer"`
 
-The "Offer" section carries two headings "Offer": the upper one shows in the overview where the course is offered, under the lower one you find the button "Add offer" and the offers. More on this under [Section Offer](../learningresources/Course_Settings_Share/index.md#section_offer).
+The "Offer" section first shows the overview of the catalogs in which the course is bookable, and below it the button "Add offer" and the offers. If the course has no offer yet, the offer types are also available as separate buttons. More on this under [Section Offer](../learningresources/Course_Settings_Share/index.md#section_offer).
 
 ![In the section Offer you create the first offer with the button "Add offer" or directly with the offer types Without booking, Freely available, Access code and PayPal Checkout](assets/offer_concepts_create_offer_course_v1_en.png){ class="shadow lightbox" title="Share tab of the course settings · 2026.11.09" }
 

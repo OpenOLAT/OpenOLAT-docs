@@ -59,7 +59,8 @@ Only with "Bookable and open offers" can you create offers.
 
 An offer contains the conditions under which the course or learning resource can be used.
 
-An offer defines who can book the course or the learning resource under which conditions. A booking with an access code, a free booking or a booking for a fee with PayPal Checkout is possible, provided system administrators have set it up. Access without a booking order or as a guest can also be set up. Booking stands for enrolling, registering or purchasing. Click "Add offer" to create an offer.
+An offer defines who can book the course or the learning resource under which conditions. A booking with an access code, a free booking or a booking for a fee with PayPal Checkout is possible, provided system administrators have set it up. Access without a booking order or as a guest can also be set up. Booking stands for enrolling, registering or purchasing. You create an offer in the course with the button "Add offer":<br>
+`Course > Administration > Settings > Tab "Share" > Section "Offer" > Button "Add offer"`
 
 For offers of an implementation in the Course Planner, an offer can additionally require forms that are filled in as steps when booking. This is not possible for offers of a course or another learning resource. [Booking order forms >](Course_Planner_Implementations.md#booking_order_forms) [:octicons-tag-16:{ title="from Release 21.1 (OO-9724)" }](https://track.frentix.com/issue/OO-9724){:target="_blank"}
 
@@ -71,7 +72,7 @@ You can create several offers for one course, for example free of charge for som
 
 ![Two offers of the same course highlighted: Access code with a period and Freely available, each released for a different organisation](assets/catalog20_2angebote_v2_en.png){ class="shadow lightbox" title="Section Offer in the Share tab · 2026.10.20" }
 
-In the tab "Share", the "Offer" section carries two headings "Offer". Under the lower one, each offer is in a box of its own. A badge shows its status, for example "Bookable", "Pending" or "Not available". Under the upper one, the overview shows whether the course is bookable in the internal and in the external catalog. What appears under which heading is described under [Section Offer](../learningresources/Course_Settings_Share/index.md#section_offer).
+In the "Share" tab, the "Offer" section shows the overview first and below it the offers of the course. The overview shows whether the course is bookable in the internal catalog and, if system administrators have switched it on, in the external catalog, which can be reached without signing in. Each offer stands in a box of its own, and a badge shows its status, for example "Bookable", "Not available" or "Planned", as long as the date under "From" has not yet been reached. What the overview and the offer boxes show in detail is described under [Section Offer](../learningresources/Course_Settings_Share/index.md#section_offer).
 
 If the [module Organisations](../../manual_admin/administration/Modules_Organisations.md) is enabled, you define in the field "Released for" which organisations an offer applies to. If it is disabled, this field does not exist, and the catalog does not distinguish between organisations. The following rules then do not concern you. System administrators enable the module in the system administration with the switch "Enable organisations":<br>
 `Administration > Modules > Organisations`
@@ -105,7 +106,7 @@ You define when an offer is available under "Available if" in the offer. With "C
 
 ![Available if with Custom condition highlighted: Status is Published, From and Until each with an absolute date](assets/catalog20_zeitbeschraenkt_v2_en.png){ class="shadow lightbox" title="Dialog Access code · 2026.10.20" }
 
-Under "Published in", select "Internal catalog" so that the offer appears in the OpenOlat catalog. If the external catalog is switched on, "External catalog" is also available. You do not select the subject in the offer but in the "Metadata" tab of the course. The overview under the upper heading "Offer" in the "Share" tab shows it under "Offered in subjects", and the link "Open metadata" leads there. If no subject is specified, the offer can be found via the search function in the catalog, for example, but it is not displayed in any taxonomy launcher in which offers with the same subject are displayed together.
+Under "Published in", select "Internal catalog" so that the offer appears in the OpenOlat catalog. If the external catalog is switched on, "External catalog" is also available. You do not select the subject in the offer but in the "Metadata" tab of the course, see [Metadata, subject](#offer_metadata). The overview in the "Offer" section of the "Share" tab shows it in the row "Offered in subjects", and the link "Open metadata" leads there. If no subject is specified, the offer can be found via the search function in the catalog, for example, but it is not displayed in any taxonomy launcher in which offers with the same subject are displayed together.
 
 Depending on the offer type, you define further details, for "Access code" for example the code itself.
 
