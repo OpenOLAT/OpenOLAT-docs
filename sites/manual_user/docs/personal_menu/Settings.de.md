@@ -44,27 +44,21 @@ Unter "Sprache" wählen Sie, in welcher Sprache OpenOlat Ihnen die Oberfläche z
 
 #### E-Mail-Benachrichtigung {: #notification_interval}
 
+Unter "E-Mail-Benachrichtigung" legen Sie fest, wie oft Sie höchstens eine E-Mail mit den Neuigkeiten aus Ihren Abonnements erhalten. Zur Auswahl stehen: "ausgeschaltet", "alle zwei Stunden", "alle vier Stunden", "alle zwölf Stunden", "täglich", "wöchentlich" und "monatlich". Treffen Sie keine Wahl, gilt "täglich". Je nach Konfiguration Ihrer OpenOlat-Instanz stehen weniger Intervalle zur Auswahl, oder das Feld erscheint gar nicht.<br>
+Die gewählte Häufigkeit ist eine Obergrenze: OpenOlat schickt Ihnen nur dann eine E-Mail, wenn es in Ihren Abonnements etwas Neues gibt. Mit "ausgeschaltet" erhalten Sie keine Benachrichtigungen per E-Mail mehr. Das gilt unabhängig vom Zeitplan der Instanz. Die Neuigkeiten gehen dabei nicht verloren: Ihre Abonnements bleiben bestehen, und Sie sehen die Neuigkeiten jederzeit selbst unter `Persönliches Menü > Abonnements > Tab "Neuigkeiten"` oder über das Glockensymbol im jeweiligen Kursbaustein. Mehr dazu: [Abonnements](Subscriptions.de.md#view_notifications)<br>
+Die E-Mail kommt nicht genau dann, wenn Ihr Intervall abläuft. OpenOlat verschickt Benachrichtigungen nur zu festen Zeiten, die für die ganze Instanz gelten, im Standard alle zwei Stunden. Zu jeder dieser Zeiten prüft OpenOlat, ob seit Ihrer letzten E-Mail die gewählte Zeit vergangen ist und ob es seither Neuigkeiten in Ihren Abonnements gibt. Nur wenn beides zutrifft, erhalten Sie eine E-Mail. Ein Beispiel: Sie haben "täglich" gewählt, und Ihre letzte E-Mail kam um 8:10 Uhr. Die nächste E-Mail kommt frühestens 24 Stunden später, mit dem ersten Versand danach. Mehr dazu: [Core-Konfiguration: Benachrichtigungen](../../manual_admin/administration/Core_functions/index.de.md#notifications)<br>
+![Benutzer:innen können die E-Mail mit «ausgeschaltet» unterdrücken, obwohl der Versand für die ganze Instanz eingerichtet ist](assets/notifications_delivery_v1_de.svg){ class="shadow lightbox" title="Wer bestimmt, ob eine Benachrichtigung ankommt? · 2026.11.12" }
+
 !!! info "Kontakt"
 
     Der Zeitplan, nach dem OpenOlat die Benachrichtigungen versendet, ist Teil der Serverkonfiguration. Für eine Änderung wenden Sie sich an Ihre Organisation.
 
-Unter "E-Mail-Benachrichtigung" legen Sie fest, wie oft Sie höchstens eine E-Mail mit den Neuigkeiten aus Ihren Abonnements erhalten. Zur Auswahl stehen: "ausgeschaltet", "alle zwei Stunden", "alle vier Stunden", "alle zwölf Stunden", "täglich", "wöchentlich" und "monatlich". Treffen Sie keine Wahl, gilt "täglich". Je nach Konfiguration Ihrer OpenOlat-Instanz stehen weniger Intervalle zur Auswahl, oder das Feld erscheint gar nicht.
-
-Die gewählte Häufigkeit ist eine Obergrenze: OpenOlat schickt Ihnen nur dann eine E-Mail, wenn es in Ihren Abonnements etwas Neues gibt. Mit "ausgeschaltet" erhalten Sie keine Benachrichtigungen per E-Mail mehr. Das gilt unabhängig vom Zeitplan der Instanz. Die Neuigkeiten gehen dabei nicht verloren: Ihre Abonnements bleiben bestehen, und Sie sehen die Neuigkeiten jederzeit selbst unter `Persönliches Menü > Abonnements > Tab "Neuigkeiten"` oder über das Glockensymbol im jeweiligen Kursbaustein. Mehr dazu: [Abonnements](Subscriptions.de.md#view_notifications)
-
-Die E-Mail kommt nicht genau dann, wenn Ihr Intervall abläuft. OpenOlat verschickt Benachrichtigungen nur zu festen Zeiten, die für die ganze Instanz gelten, im Standard alle zwei Stunden. Zu jeder dieser Zeiten prüft OpenOlat, ob seit Ihrer letzten E-Mail die gewählte Zeit vergangen ist und ob es seither Neuigkeiten in Ihren Abonnements gibt. Nur wenn beides zutrifft, erhalten Sie eine E-Mail. Ein Beispiel: Sie haben "täglich" gewählt, und Ihre letzte E-Mail kam um 8:10 Uhr. Die nächste E-Mail kommt frühestens 24 Stunden später, mit dem ersten Versand danach. Mehr dazu: [Core-Konfiguration: Benachrichtigungen](../../manual_admin/administration/Core_functions/index.de.md#notifications)
-
-![Benutzer:innen können die E-Mail mit «ausgeschaltet» unterdrücken, obwohl der Versand für die ganze Instanz eingerichtet ist](assets/notifications_delivery_v1_de.svg){ class="shadow lightbox" title="Wer bestimmt, ob eine Benachrichtigung ankommt? · 2026.11.12" }
-
 #### E-Mail Versand {: #mail_delivery}
 
-Unter "E-Mail Versand" legen Sie fest, wohin OpenOlat Ihre E-Mails zustellt. Das Feld erscheint nur, wenn Systemadministrator:innen das OpenOlat Postfach in der System-Administration eingeschaltet haben: `Administration > Core-Konfiguration > E-Mail`.
-
-  * "E-Mails an das interne OpenOlat Postfach zustellen": Die Nachrichten bleiben in OpenOlat. Sie lesen sie unter `Persönliches Menü > E-Mail`. In der Benachrichtigungsmail finden Sie zusätzlich einen Hinweis auf neue E-Mails im OpenOlat-Postfach.
-  * "E-Mails an das interne OpenOlat Postfach und die Adresse ... zustellen": OpenOlat legt jede Nachricht ins Postfach und leitet sie zusätzlich an die angezeigte Adresse weiter. Angezeigt wird die Adresse aus Ihrem Profil. Das ist die dauerhafte Weiterleitung.
-
-Ihre Wahl überschreibt die systemweite Standardeinstellung. Treffen Sie keine Wahl, gilt die Vorgabe der System-Administration: [E-Mail Einstellungen](../../manual_admin/administration/E-Mail_Settings.de.md#e-mail-inbox-and-outbox).
-
+Unter "E-Mail Versand" legen Sie fest, wohin OpenOlat Ihre E-Mails zustellt. Das Feld erscheint nur, wenn Systemadministrator:innen das OpenOlat Postfach in der System-Administration eingeschaltet haben: `Administration > Core-Konfiguration > E-Mail`.<br>
+**"E-Mails an das interne OpenOlat Postfach zustellen"**: Die Nachrichten bleiben in OpenOlat. Sie lesen sie unter `Persönliches Menü > E-Mail`. In der Benachrichtigungsmail finden Sie zusätzlich einen Hinweis auf neue E-Mails im OpenOlat-Postfach.<br>
+**"E-Mails an das interne OpenOlat Postfach und die Adresse ... zustellen"**: OpenOlat legt jede Nachricht ins Postfach und leitet sie zusätzlich an die angezeigte Adresse weiter. Angezeigt wird die Adresse aus Ihrem Profil. Das ist die dauerhafte Weiterleitung.<br>
+Ihre Wahl überschreibt die systemweite Standardeinstellung. Treffen Sie keine Wahl, gilt die Vorgabe der System-Administration: [E-Mail Einstellungen](../../manual_admin/administration/E-Mail_Settings.de.md#e-mail-inbox-and-outbox).<br>
 Eine einzelne Nachricht leiten Sie auch ohne diese Einstellung weiter: [Persönliche Werkzeuge: E-Mail](E-Mail.de.md#forward).
 
 #### Zeichensatz für Download {: #charset}
@@ -82,7 +76,7 @@ Damit Sie nach dem Login sofort dort weiterarbeiten, wo Ihre Arbeit liegt, legen
 
 ![Sitzung wiederherstellen steht auf Nein, im Feld Startseite ist der Link auf einen eigenen Filter-Tab der Kursliste im Coaching eingetragen](assets/pers_menu_settings_tab_system_special_landing_page_v1_de.png){ class="shadow lightbox" title="Abschnitt Spezielle Systemeinstellungen im Tab System · 2026.10.19" }
 
-#### Sitzung wiederherstellen {: #resume_session}
+### Sitzung wiederherstellen {: #resume_session}
 
 In der Auswahl "Sitzung wiederherstellen" legen Sie fest, was direkt nach dem Login passiert. Ihre Startseite ist die Seite, die Sie unten im Feld "Startseite" festlegen. Haben Sie dort keine festgelegt, ist es die Startseite, die Ihre Organisation für Ihre Rolle eingerichtet hat.
 
@@ -99,7 +93,7 @@ Gibt es noch keinen zuletzt besuchten Ort, etwa beim ersten Login, öffnet OpenO
 Fehlt die Auswahl "Sitzung wiederherstellen", ist die Funktion in der Serverkonfiguration Ihrer OpenOlat-Instanz ausgeschaltet. OpenOlat öffnet dann nach jedem Login Ihre Startseite.
 
 
-#### :o_icon_o_icon_landingpage: Startseite [:octicons-tag-16:{ title="ab Release 10.0 (OO-986)" }](https://track.frentix.com/issue/OO-986) {: #landing_page}
+### :o_icon_o_icon_landingpage: Startseite [:octicons-tag-16:{ title="ab Release 10.0 (OO-986)" }](https://track.frentix.com/issue/OO-986) {: #landing_page}
 
 Ihre Organisation kann für jede Rolle eine Startseite einrichten. Haben Sie mehrere Rollen, legt Ihre Organisation fest, welche davon Ihre Startseite bestimmt. Im Feld "Startseite" können Sie eine eigene Startseite festlegen. Sie hat Vorrang vor der Startseite Ihrer Organisation. Damit OpenOlat sie nach jedem Login öffnet, wählen Sie bei "Sitzung wiederherstellen" "Nein". Mehr dazu: [Startseiten nach Rolle](../../manual_admin/administration/Landing_pages.de.md#role_based) und [Was Vorrang vor der Startseite Ihrer Organisation hat](../../manual_admin/administration/Landing_pages.de.md#precedence)
 

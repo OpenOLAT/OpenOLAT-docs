@@ -20,7 +20,7 @@ The page has the title "Artificial intelligence" and is organised into four area
 * **"AI processing pools"**: control how many AI calls are processed simultaneously.
 * **"Usage log"**: review all AI calls on the instance with tokens and status.
 
-![The tabs AI providers, AI features, AI processing pools and Usage log highlighted, at the bottom right the button Add AI provider, so you find the areas of this page](assets/admin_external_tools_ai_tab_config_v2_en.png){ class="shadow lightbox" title="AI providers tab of the AI module · 2026.10.20" }
+![The tabs AI providers, AI features, AI processing pools and Usage log highlighted, at the bottom right the button Add AI provider, so you find the areas of this page](assets/admin_external_tools_ai_tab_config_v3_en.png){ class="shadow lightbox" title="AI providers tab of the AI module · 2026.12.07" }
 
 [To the top of the page ^](#ai)
 
@@ -95,7 +95,7 @@ You configure each AI feature separately. OpenOlat loads the available models di
 
 * Taxonomy Matching (Embeddings): assignment to the matching taxonomy level via embedding model, see [Module Taxonomy: Automatic assignment by AI >](Modules_Taxonomy.md#ai_matching) [:octicons-tag-16:{ title="from Release 21.0 (OO-9428)" }](https://track.frentix.com/issue/OO-9428){:target="_blank"}
 * MC Question Generator (creation of multiple-choice questions), used in [Question Bank: Create Questions >](../../manual_user/area_modules/Question_Bank_Create_Questions.md#create_with_AI) and on import into a page, see [Content Editor: Import >](../../manual_user/basic_concepts/Content_Editor/Editor_Import.md#import_ai_quiz)
-* Image Description Generator (creation of image descriptions, alternative text, and keywords), used in [Information and settings for items in the Media Center >](../../manual_user/basic_concepts/Media_Center_Items.md) [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9355)" }](https://track.frentix.com/issue/OO-9355){:target="_blank"}
+* Image Description Generator (creation of image descriptions, alt texts and keywords), used in [Information and settings for items in the Media Center >](../../manual_user/basic_concepts/Media_Center_Items.md) [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9355)" }](https://track.frentix.com/issue/OO-9355){:target="_blank"}
 * Essay Question Generator (creation of open-text questions with grading criteria), used in the same places as the MC Question Generator: in the question bank and on import into a page
 * Essay Grading (formative AI feedback on open-text answers), used in the question bank and in the quiz of a page, see [Content Editor: Quiz and AI feedback >](../../manual_user/basic_concepts/Content_Editor/Editor_Quiz.md#ai_feedback) [:octicons-tag-16:{ title="from Release 21.0 (OO-9496)" }](https://track.frentix.com/issue/OO-9496){:target="_blank"}
 
@@ -107,8 +107,12 @@ Authors use the MC Question Generator in the question bank and on import into a 
 
 For each feature except Taxonomy Matching, the "Run test" link shows an AI-generated sample. The link appears as soon as a provider and a model are selected.
 
+The dialog "MC Question Generator Test" shows the "Input text" and below it the "Generated question" with "Title", "Topic", "Keywords" and "Question" as well as the lists "Correct answers" and "Wrong answers".
+
 **Example MC Question Generator:**<br>
 ![From the input text the AI generates title, topic, keywords, question and correct and wrong answers.](assets/admin_external_tools_ai_functions_MC_v1_en.png){ class="shadow lightbox" title="MC Question Generator Test dialogue" }
+
+The dialog "Image Description Generator Test" shows the "Input image" and below it the "Generated description" with "Title", "Description", "Alt text", "Subject", "Orientation", "Colors", "Categories" and "Keywords".
 
 **Example Image Description Generator:**<br>
 ![From the input image the AI generates title, description, alt text and several tags.](assets/admin_external_tools_ai_functions_image_description_v1_en.png){ class="shadow lightbox" title="Image Description Generator Test dialogue" }
@@ -128,7 +132,7 @@ The switch can only be operated as long as "Enable feature" is switched on. For 
 A changed default only applies to persons without a stored choice. A person stores a choice by clicking "Always allow" in the dialog "AI correction" or by selecting "On" or "Off" in the personal settings; "Allow once" and "Not now" only apply to the current quiz. You cannot set a choice for a person, but you can delete stored choices in two places. After that the default applies, and the dialog "AI correction" asks again. The two places:
 
 * for one person in the user management in the tab "GUI preferences" of their user account, see [Manage user settings](../usermanagement/Configure_User.md),
-* for all persons in the system administration under `Administration > Core functions > GUI preferences`, with "Reset" in the row of the class `org.olat.core.commons.services.ai.AiUserPreferenceService`, see [Core functions](Core_functions/index.md).
+* for all persons in the system administration under `Administration > Core configuration > GUI preferences`, with "Reset" in the row of the class `org.olat.core.commons.services.ai.AiUserPreferenceService`, see [Core functions](Core_functions/index.md).
 
 
 ### Limits per feature [:octicons-tag-16:{ title="from Release 21.0.2 (OO-9677)" }](https://track.frentix.com/issue/OO-9677){:target="_blank"} {: #ai_function_limits}
@@ -188,7 +192,7 @@ Below the two fields, the load per pool shows how many calls are currently runni
 
 ### Usage log [:octicons-tag-16:{ title="from Release 21.0 (OO-9393)" }](https://track.frentix.com/issue/OO-9393){:target="_blank"} {: #ai_usage_log}
 
-The "Usage log" records every AI call on the instance, making it traceable which AI features are used how often and how many tokens are consumed. The table contains, among other things, date, AI feature, provider, model, status and duration as well as Input tokens, Output tokens and Total tokens.
+The "Usage log" records every AI call on the instance, making it traceable which AI features are used how often and how many tokens are consumed. By default, the table shows the columns "Date", "AI feature", "Duration (ms)", "Status", "Provider", "Request model" and "Total tokens". You show further columns such as "Input tokens", "Output tokens" and "Response model" via the gear icon of the table.
 
 The following are available for analysis:
 

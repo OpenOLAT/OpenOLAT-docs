@@ -271,16 +271,8 @@ Ist der Schalter "Hinweis-Box" eingeschaltet, legen Sie die folgenden Einstellun
 
 #### Typ {: #alert_box_type}
 
-Der Typ bestimmt, welche vorformatierte Box erscheint oder ob Sie die Box selbst gestalten. Zur Auswahl stehen:
-
-* Notiz
-* Information
-* Tipp
-* Wichtig
-* Warnung
-* Fehler
-* Erfolg
-* Benutzerdefiniert: Sie wählen selbst ein Icon und die Hintergrundfarbe der Box.
+Der Typ bestimmt, welche vorformatierte Box erscheint oder ob Sie die Box selbst gestalten. Zur Auswahl stehen "Notiz", "Information", "Tipp", "Wichtig", "Warnung", "Fehler" und "Erfolg".<br>
+Mit "Benutzerdefiniert" wählen Sie selbst ein Icon und die Hintergrundfarbe der Box.
 
 #### Titel {: #alert_box_title}
 

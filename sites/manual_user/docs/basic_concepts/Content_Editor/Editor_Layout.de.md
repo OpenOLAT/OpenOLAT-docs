@@ -8,11 +8,11 @@ Nach einem Klick auf "Neues Layout einfügen" wählen Sie eine Layoutvorlage. Di
 
 Falls nötig, lässt sich das Layout später jederzeit ändern. Klicken Sie dazu auf das Zahnrad-Symbol (Einstellungen bearbeiten) des Layouts. Es öffnet den Inspektor, das Einstellungsfenster des Content Editors. Wählen Sie dort im Tab "Layout" eine andere Vorlage aus.
 
-![Das Zahnrad öffnet den Inspektor mit den Layout-Vorlagen, die gewählte ist türkis markiert.](../assets/Lyout_Formular.jpg){ class="shadow lightbox" title="Inspektor eines Layouts im Formulareditor" }
+![Im Tab Layout des Inspektors wählen Sie eine andere Layoutvorlage, die aktuelle Vorlage mit zwei Spalten ist farbig hervorgehoben.](../assets/content_editor_layout_inspector_v1_de.png){ class="shadow lightbox" title="Inspektor eines Layouts im Kursbaustein Seite · 2026.12.07" }
 
 Sind mehrere Layouts vorhanden, können Sie die Reihenfolge der Layouts ändern. Zum Verschieben eines gesamten Layouts verwenden Sie die Pfeile.
 
-![Die türkis markierten Pfeile am rechten Rand verschieben das ganze Layout.](../assets/content_editor_layout_move_v1_de.png){ class="shadow lightbox" title="Layout einer Seite im Bearbeitungsmodus" }
+![Mit den gerahmten Pfeilen rechts in der Leiste eines Layouts verschieben Sie das ganze Layout samt Inhalt nach oben oder unten.](../assets/content_editor_layout_move_v2_de.png){ class="shadow lightbox" title="Layouts einer Seite im Bearbeitungsmodus · 2026.12.07" }
 
 ## Layout löschen [:octicons-tag-16:{ title="ab Release 21.0 (OO-9407)" }](https://track.frentix.com/issue/OO-9407){:target="_blank"} {: #delete_layout}
 
@@ -58,9 +58,11 @@ Ein Block lässt sich mit der Aktion "Duplizieren" kopieren, sowohl als Kurzakti
 ---
 
 
-### Layouts und Inhaltselemente formatieren: der Inspektor [:octicons-tag-16:{ title="ab Release 17.1.0 (OO-6198)" }](https://track.frentix.com/issue/OO-6198){:target="_blank"} {: #inspector}
+## Layouts und Inhaltselemente formatieren: der Inspektor [:octicons-tag-16:{ title="ab Release 17.1.0 (OO-6198)" }](https://track.frentix.com/issue/OO-6198){:target="_blank"} {: #inspector}
 
-#### Abstand {: #spacing}
+Der Inspektor ist das Einstellungsfenster des Content Editors. Er öffnet sich, wenn Sie ein Inhaltselement anklicken oder beim Layout auf das Zahnrad-Symbol klicken. Hier legen Sie fest, wie Layouts und Inhaltselemente erscheinen.
+
+### Abstand {: #spacing}
 
 Einheitliche Abstände machen eine Seite übersichtlich. Wie viel Raum ein Inhaltselement um sich lässt, legen Sie in seinem Inspektor im Tab "Layout" unter "Abstand" fest [:octicons-tag-16:{ title="ab Release 18.2.0 (OO-7505)" }](https://track.frentix.com/issue/OO-7505){:target="_blank"}. Zur Wahl stehen:
 
@@ -90,16 +92,16 @@ Für ein ganzes Layout im Kursbaustein "Seite" und im Portfolio 2.0 schalten Sie
 
 
 
-#### Hintergrund {: #background}
+### Hintergrund {: #background}
 
 Im Kursbaustein "Seite" und im Portfolio 2.0 legen Sie im Inspektor eines Layouts im Tab "Stil" unter "Hintergrund" den Hintergrund des Layouts fest [:octicons-tag-16:{ title="ab Release 18.2.5 (OO-7641)" }](https://track.frentix.com/issue/OO-7641){:target="_blank"}. Neben "Kein Hintergrund" steht eine vordefinierte Farbliste zur Auswahl, mit der sich einzelne Layouts farblich voneinander abheben lassen.
 
 
-#### Hinweis-Box {: #alert_box}
+### Hinweis-Box {: #alert_box}
 
 Layouts und verschiedene Inhaltselemente, etwa Text, Bild, Code-Beispiel oder Inhaltsverzeichnis, können als formatierte Hinweis-Box dargestellt werden [:octicons-tag-16:{ title="ab Release 18.2.3 (OO-7138)" }](https://track.frentix.com/issue/OO-7138){:target="_blank"}. Sie schalten sie im Inspektor im Tab "Stil" mit dem Schalter "Hinweis-Box" ein. Bei Auswahl eines vordefinierten Hinweis-Typs hebt die Box Informationen mit der passenden Farbe und dem passenden Icon hervor. Zur Auswahl stehen die Typen "Notiz", "Information", "Tipp", "Wichtig", "Warnung", "Fehler" und "Erfolg". Mit dem Typ "Benutzerdefiniert" gestalten Sie Farbe und Icon der Box selbst. Im Feld "Titel" geben Sie der Box eine Überschrift, "Mit Icon" blendet das Icon ein, und "Einklappbar" macht die Box einklappbar.
 
-![Die Hinweis-Box ist eingeschaltet, die Typenliste ist geöffnet.](../assets/content_editor_box_inspector_v1_de.png){ class="shadow lightbox" title="Tab Stil im Inspektor eines Layouts" }
+![Im Tab Stil schalten Sie die Hinweis-Box ein und legen Typ, Titel, Icon und Einklappbarkeit fest, hier eine Box vom Typ Tipp.](../assets/content_editor_box_inspector_v2_de.png){ class="shadow lightbox" title="Tab Stil im Inspektor eines Layouts · 2026.12.07" }
 
 Beispiel:
 
@@ -109,7 +111,7 @@ Beispiel:
 
 ---
 
-### Anker [:octicons-tag-16:{ title="ab Release 21.0 (OO-9411)" }](https://track.frentix.com/issue/OO-9411){:target="_blank"} {: #anchors}
+## Anker [:octicons-tag-16:{ title="ab Release 21.0 (OO-9411)" }](https://track.frentix.com/issue/OO-9411){:target="_blank"} {: #anchors}
 
 Um Lesende direkt zu einem Abschnitt springen zu lassen, beginnen Sie den Abschnitt mit einem Element "Titel" aus der Gruppe "Text" im Dialog "Inhalt hinzufügen". OpenOlat versieht jedes Titel-Element automatisch mit einem Anker, also einem Sprungziel. Andere Inhaltstypen erhalten keinen Anker.
 

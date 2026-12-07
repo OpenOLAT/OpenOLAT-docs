@@ -45,11 +45,11 @@ The switch "Edit mode" on the right above the page content turns editing of the 
 
 **In the course editor:**
 
-![Tab Page content with the button Edit page, below it the section Rights with the option for coaches](../../learningresources/assets/course_element_page_tab_page_content_v1_en.png){ class="shadow lightbox" title="Course element Page in the course editor" }
+![Tab Page content in the course editor with the button Edit page, below it the section User rights with the option Coaches, where you decide who else may edit the page](../../learningresources/assets/course_element_page_tab_page_content_v2_en.png){ class="shadow lightbox" title="Course element Page in the course editor · 2026.12.07" }
 
-In the tab "Page content" you define under "Rights" whether, in addition to course owners, coaches may also edit the page when the course editor is closed: option "Edit page" for "Coach". With "Show advanced configuration" you additionally grant the right to individual roles, groups or users, optionally with a start and end.
+In the tab "Page content" you define under "User rights" whether, in addition to course owners, coaches may also edit the page when the course editor is closed: option "Edit page" for "Coaches". With "Show advanced configuration" you additionally grant the right to individual roles, groups or users, optionally with a start and end.
 
-![Tab Page content in the course editor: under Rights, Edit page is ticked for Coach, so coaches can also edit the page when the course editor is closed](../assets/content_editor_page_edit_right_coach_v1_en.png){ class="shadow lightbox" title="Page content tab of the course element Page in the course editor · 2026.11.26" }
+![Tab Page content in the course editor: under User rights, Edit page is ticked for Coaches, so coaches can also edit the page when the course editor is closed](../assets/content_editor_page_edit_right_coach_v2_en.png){ class="shadow lightbox" title="Page content tab of the course element Page in the course editor · 2026.12.07" }
 
 OpenOlat stores the media content of the [course element "Page"](../../learningresources/Course_Element_Page.md) (images, audio, video, diagrams, citations, documents, etc.) in the [Media Center](../../personal_menu/Media_Center.md), not in the course’s storage folder as with the [course element "HTML page"](../../learningresources/Course_Element_HTML_Page.md).
 
@@ -64,9 +64,9 @@ The media of a binder in Portfolio 2.0 are also stored in the Media Center. The 
 
 You also put together the questions and texts of a [learning resource Form](../../learningresources/Form/index.md) in the Content Editor, under: `Form > Administration > Form editor`. This applies to every form, including one you later embed in a [course element "Form"](../../learningresources/Course_Element_Form.md) or ["Survey"](../../learningresources/Course_Element_Survey.md).
 
-The dialog "Add content" is adapted to the form: besides "Text", "Media" and "Other & design" it offers the groups "Question type" and "Organisational". Which elements a form holds is described on the page [Form elements](../../learningresources/Form_Elements/index.md).
+The dialog "Add content" is adapted to the form: besides "Text", "Media" and "Other & design" it offers the groups "Question types" and "Organisational". Which elements a form holds is described on the page [Form elements](../../learningresources/Form_Elements/index.md).
 
-![Dialog Add content with the additional groups Question type and Organisational, for example Rubric, Single choice and Terms of use](../../learningresources/assets/form_content_types_v2_en.png){ class="shadow lightbox" title="Add content dialog in the form editor" }
+![Dialog Add content with the groups Question types and Organisational framed, so you see which elements only a form offers, for example Rubric, Single choice and Terms of use](../../learningresources/assets/form_content_types_v3_en.png){ class="shadow lightbox" title="Add content dialog in the form editor · 2026.12.07" }
 
 [To the top of the page ^](#content_editor)
 

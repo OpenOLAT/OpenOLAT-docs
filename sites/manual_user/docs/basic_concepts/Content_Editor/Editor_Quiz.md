@@ -38,7 +38,7 @@ Depending on the AI model in use, grading takes a few seconds up to several minu
 
 The permitted number of words for the AI feedback is set by the system administration in the AI module, 400 words by default. For longer answers, learners receive a message with the configured value instead of the AI feedback. The answer remains saved.
 
-![Assessment wrong with 0 percent, overall appraisal and Feedback reliability high, Detailed feedback collapsed](../assets/content_editor_ai_feedback_v1_en.png){ class="shadow lightbox" title="AI feedback on a free-text answer in a quiz" }
+![Rating wrong with 0 percent, overall appraisal in German and Feedback reliability high, Detailed feedback collapsed](../assets/content_editor_ai_feedback_v1_en.png){ class="shadow lightbox" title="AI feedback on a free-text answer in a quiz" }
 
 
 ### Consent to the AI correction [:octicons-tag-16:{ title="from Release 21.1 (OO-9784)" }](https://track.frentix.com/issue/OO-9784){:target="_blank"} {: #ai_consent}

@@ -30,7 +30,7 @@ The Media Center is your personal area. You open it via your profile picture at 
 
 ![Profile picture at the top right of the main navigation: a click on it opens the personal menu with the Media Center](../assets/media_center_concept_access1_v1_en.png){ class="shadow lightbox" title="Main navigation, top right · 2026.11.27" }
 
-![Entry Media Center under User tools in the opened personal menu](../assets/media_center_concept_access2_v2_en.png){ class="shadow lightbox" title="Personal menu, User tools · 2026.11.27" }
+![Entry Media Center under User tools in the opened personal menu](../assets/media_center_concept_access2_v3_en.png){ class="shadow lightbox" title="Personal menu, User tools · 2026.12.07" }
 
 You can nevertheless share your personal media with other people and use them in various places in OpenOlat.<br>
 [More about sharing >](#share)
@@ -195,7 +195,7 @@ The storage space in the Media Center is limited. You can see exactly how much s
 Authors usually need more storage space, so a default value of its own applies to them as power users. Besides authors, learning resource managers and administrators also count as power users.
 
 System administrators define both default values, "Normal users" and "Power user (authors)", in the system administration, under:<br>
-`Administration > Core functions > Files and folders`, tab "Quotas"
+`Administration > Core configuration > Files and folders`, tab "Quotas"
 
 In the list of this tab, the two default values are called "::DEFAULT::USERS" and "::DEFAULT::POWERUSERS".
 
@@ -203,7 +203,7 @@ The same values also apply to the personal files. There is no separate default v
 
 If a single person needs more space, administrators, roles managers or user managers ([Roles and Rights](../Roles/index.md)) set a quota of its own for this person under `User management > "Name of the person" > Quota`, see [Manage user settings](../../../manual_admin/usermanagement/Configure_User.md#quota). Therefore, if you have any questions about storage requirements, please contact your administrators, roles managers or user managers.
 
-![Two ways to more space in the Media Center, for one person or for everyone in a role, with location and effect](../assets/media_center_quota_ways_v1_en.svg){ class="shadow lightbox" title="More storage space in the Media Center" }
+![Two ways to more space in the Media Center, for one person or for everyone in a role, with location and effect](../assets/media_center_quota_ways_v2_en.svg){ class="shadow lightbox" title="More storage space in the Media Center · 2026.12.07" }
 
 !!! note "Note"
 

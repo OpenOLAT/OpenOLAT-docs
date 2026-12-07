@@ -97,7 +97,7 @@ Sie konfigurieren jede KI-Funktion einzeln. Die verfügbaren Modelle lädt OpenO
 
 * Taxonomie-Zuordnung (Embeddings): Zuordnung zur passenden Taxonomieebene per Einbettungsmodell, siehe [Modul Taxonomie: Automatische Zuordnung per KI >](Modules_Taxonomy.de.md#ai_matching) [:octicons-tag-16:{ title="ab Release 21.0 (OO-9428)" }](https://track.frentix.com/issue/OO-9428){:target="_blank"}
 * MC Fragen Generator (Erstellung von MC-Fragen), genutzt im [Fragenpool: Fragen erstellen >](../../manual_user/area_modules/Question_Bank_Create_Questions.de.md#create_with_AI) und beim Import in eine Seite, siehe [Content Editor: Importieren >](../../manual_user/basic_concepts/Content_Editor/Editor_Import.de.md#import_ai_quiz)
-* Bildbeschreibungs-Generator (Erstellung von Bildbeschreibungen, Alternativ-Texten, Schlagwörtern), genutzt im [Media Center: Informationen und Einstellungen zu Einzelmedien >](../../manual_user/basic_concepts/Media_Center_Items.de.md) [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9355)" }](https://track.frentix.com/issue/OO-9355){:target="_blank"}
+* Bildbeschreibungs-Generator (Erstellung von Bildbeschreibungen, Alternativtexten, Schlüsselwörtern), genutzt im [Media Center: Informationen und Einstellungen zu Einzelmedien >](../../manual_user/basic_concepts/Media_Center_Items.de.md) [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9355)" }](https://track.frentix.com/issue/OO-9355){:target="_blank"}
 * Essay Fragen Generator (Erstellung von Freitextfragen samt Bewertungskriterien), genutzt an denselben Orten wie der MC Fragen Generator: im Fragenpool und beim Import in eine Seite
 * Essay Bewertung (formatives KI-Feedback zu Freitextantworten), genutzt im Fragenpool und im Quiz einer Seite, siehe [Content Editor: Quiz und KI-Feedback >](../../manual_user/basic_concepts/Content_Editor/Editor_Quiz.de.md#ai_feedback) [:octicons-tag-16:{ title="ab Release 21.0 (OO-9496)" }](https://track.frentix.com/issue/OO-9496){:target="_blank"}
 
@@ -109,8 +109,12 @@ Den MC Fragen Generator nutzen Autor:innen im Fragenpool und beim Import in eine
 
 Zu jeder Funktion ausser der Taxonomie-Zuordnung zeigt der Link "Test ausführen" ein KI-generiertes Muster. Der Link erscheint, sobald Anbieter und Modell gewählt sind.
 
+Der Dialog "MC Fragen Generator Test" zeigt den "Eingabetext" und darunter die "Generierte Frage" mit "Titel", "Thema", "Schlüsselwörter" und "Frage" sowie die Listen "Richtige Antworten" und "Falsche Antworten".
+
 **Beispiel MC Fragen Generator:**<br>
-![Zum Eingabetext erzeugt die KI Titel, Thema, Schlüsselwörter, Frage sowie richtige und falsche Antworten mit Begründung.](assets/admin_external_tools_ai_functions_MC_v1_de.png){ class="shadow lightbox" title="Dialog MC Fragen Generator Test" }
+![Zum Eingabetext erzeugt die KI Titel, Thema, Schlüsselwörter, Frage, richtige Antworten und falsche Antworten, jede falsche mit einer Begründung.](assets/admin_external_tools_ai_functions_MC_v1_de.png){ class="shadow lightbox" title="Dialog MC Fragen Generator Test" }
+
+Der Dialog "Bildbeschreibungs-Generator Test" zeigt das "Eingabebild" und darunter die "Generierte Beschreibung" mit "Titel", "Beschreibung", "Alternativtext", "Fachbereiche", "Orientierung", "Farben", "Kategorien" und "Schlüsselwörter".
 
 **Beispiel Bildbeschreibungs-Generator:**<br>
 ![Zum Eingabebild erzeugt die KI Titel, Beschreibung, Alt-Text und mehrere Tags.](assets/admin_external_tools_ai_functions_image_description_v1_de.png){ class="shadow lightbox" title="Dialog Bildbeschreibungs-Generator Test" }
@@ -182,7 +186,7 @@ Standardmässig stehen 8 Threads für "Interaktiv" und 2 Threads für "Batch" zu
 
 Unter den beiden Feldern zeigt die Auslastung je Pool, wie viele Aufrufe gerade laufen und wie viele warten. Der Button "Aktualisieren" liest diese Werte neu ein.
 
-![Felder für parallele Aufrufe, die Auslastung je Pool und der Button Aktualisieren.](assets/admin_external_tools_ai_pools_v1_de.png){ class="shadow lightbox" title="Tab KI-Verarbeitungs-Pools im KI-Modul" }
+![Markiert die Felder Pool Interaktiv und Pool Batch mit der Auslastung darunter, so legen Sie die parallelen KI-Aufrufe fest und sehen, wie viele gerade laufen und warten](assets/admin_external_tools_ai_pools_v2_de.png){ class="shadow lightbox" title="Tab KI-Verarbeitungs-Pools im KI-Modul · 2026.12.07" }
 
 [Zum Seitenanfang ^](#ai)
 
@@ -191,7 +195,7 @@ Unter den beiden Feldern zeigt die Auslastung je Pool, wie viele Aufrufe gerade 
 
 ### Nutzungsprotokoll [:octicons-tag-16:{ title="ab Release 21.0 (OO-9393)" }](https://track.frentix.com/issue/OO-9393){:target="_blank"} {: #ai_usage_log}
 
-Das "Nutzungsprotokoll" zeichnet jeden KI-Aufruf der Instanz auf und macht so nachvollziehbar, welche KI-Funktionen wie oft genutzt werden und wie viele Tokens dabei anfallen. Die Tabelle enthält unter anderem Datum, KI-Funktion, Anbieter, Modell, Status und Dauer sowie Eingabe Tokens, Ausgabe Tokens und Tokens Total.
+Das "Nutzungsprotokoll" zeichnet jeden KI-Aufruf der Instanz auf und macht so nachvollziehbar, welche KI-Funktionen wie oft genutzt werden und wie viele Tokens dabei anfallen. Im Standard zeigt die Tabelle die Spalten "Datum", "KI-Funktion", "Dauer (ms)", "Status", "Anbieter", "Anfrage-Modell" und "Tokens Total". Weitere Spalten wie "Eingabe-Tokens", "Ausgabe-Tokens" und "Antwort-Modell" blenden Sie über das Zahnrad-Symbol der Tabelle ein.
 
 Zur Auswertung stehen zur Verfügung:
 
@@ -201,7 +205,7 @@ Zur Auswertung stehen zur Verfügung:
 
 Das Widget "Tokens Total" über der Tabelle zeigt die Summe aller Tokens im gewählten Zeitbereich.
 
-![Widget mit den Total-Tokens über der Tabelle der KI-Aufrufe mit Dauer, Status und Modell.](assets/admin_external_tools_ai_usagelog_v1_de.png){ class="shadow lightbox" title="Tab Nutzungsprotokoll im KI-Modul" }
+![Markiert das Widget Tokens Total und die Tabelle der KI-Aufrufe mit Datum, KI-Funktion, Dauer, Status, Anbieter, Anfrage-Modell und Tokens Total, so sehen Sie den Verbrauch im gewählten Zeitbereich](assets/admin_external_tools_ai_usagelog_v2_de.png){ class="shadow lightbox" title="Tab Nutzungsprotokoll im KI-Modul · 2026.12.07" }
 
 [Zum Seitenanfang ^](#ai)
 

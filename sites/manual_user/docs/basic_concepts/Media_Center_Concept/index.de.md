@@ -28,7 +28,7 @@ Medien können...
 Das Media Center ist Ihr persönlicher Bereich. Sie öffnen es über Ihr Profilbild oben rechts im persönlichen Menü:<br>
 `Persönliches Menü > Media Center`
 
-![Markiertes Profilbild oben rechts in der Hauptnavigation öffnet das persönliche Menü](../assets/media_center_concept_access1_v1_de.png){ class="shadow lightbox" title="Hauptnavigation oben rechts" }
+![Profilbild oben rechts in der Hauptnavigation: Ein Klick darauf öffnet das persönliche Menü mit dem Media Center](../assets/media_center_concept_access1_v2_de.png){ class="shadow lightbox" title="Hauptnavigation oben rechts · 2026.12.07" }
 
 ![Eintrag Media Center unter Persönliche Werkzeuge im geöffneten persönlichen Menü](../assets/media_center_concept_access2_v2_de.png){ class="shadow lightbox" title="Persönliches Menü, Persönliche Werkzeuge · 2026.11.27" }
 

@@ -98,9 +98,9 @@ Each area of a layout has its own button "Add content". The new content element 
 
 ### Available content elements {: #content_elements}
 
-The dialog "Add content" arranges the content elements in the groups Text, Question type, Organisational, Media and Other & design.
+The dialog "Add content" arranges the content elements in the groups Text, Question types, Organisational, Media and Other & design.
 
-![Content elements in the groups Text, Question type, Organisational, Media and Other & design](../assets/form_content_types_v2_en.png){ class="shadow lightbox" title="Dialog Add content in the form editor · 2026.10.21" }
+![Content elements in the groups Text, Question types, Organisational, Media and Other & design, the groups only a form offers framed](../assets/form_content_types_v3_en.png){ class="shadow lightbox" title="Dialog Add content in the form editor · 2026.12.07" }
 
 What the individual content elements can do and how you configure them is described on the page [Form elements](../Form_Elements/index.md).
 

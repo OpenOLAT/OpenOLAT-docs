@@ -23,20 +23,20 @@ Jeder Titel erhält zusätzlich einen [Anker](Editor_Layout.de.md#anchors). Genu
 
 Mit dem Element "Text" fügen Sie formatierten Fliesstext ein. Die Formatierungsleiste bietet unter anderem Schriftschnitt, Ausrichtung, Schriftgrösse, Farben, Listen, Links und Formeln. Im Inspektor legen Sie unter "Spalten" fest, in wie vielen Spalten der Text erscheint.
 
-![Formatierungsleiste eines markierten Text-Blocks mit Schriftschnitt, Farben, Listen, Link und Formel.](../assets/Text-Element.png){ class="shadow lightbox" title="Formatierungsleiste eines Text-Blocks" }
+![Die Formatierungsleiste eines markierten Text-Blocks bietet Schriftschnitt, Ausrichtung, Grösse, Farben, Listen, Link und Formel, im Inspektor legen Sie die Spalten fest.](../assets/content_editor_content_text_v1_de.png){ class="shadow lightbox" title="Text-Block im Kursbaustein Seite · 2026.12.07" }
 
 ## Tabelle [:octicons-tag-16:{ title="ab Release 13.0 (OO-3619)" }](https://track.frentix.com/issue/OO-3619){:target="_blank"} {: #table}
 
 Mit dem Element "Tabelle" stellen Sie Inhalte in Zeilen und Spalten dar. Im Inspektor legen Sie unter "Zeile" und "Spalte" die Anzahl Zeilen und Spalten fest und bestimmen unter "Tabellenraster", ob die Tabelle eine "Kopfzeile" oder eine "Kopfspalte" hat. Unter "Zeilenstil" wählen Sie "Gestreift" oder "Umrandet", unter "Farbe" die Farbe der Tabelle. Über und unter der Tabelle können Sie eine Tabellenüberschrift und eine Tabellenunterschrift eintragen. Die Tabelle steht auch im Formulareditor zur Verfügung.
 
-![Felder für Zeile und Spalte, Kopfzeile und Kopfspalte sowie der Zeilenstil.](../assets/content_editor_content_table_v1_de.png){ class="shadow lightbox" title="Inspektor eines Tabellen-Blocks" }
+![Im Inspektor der markierten Tabelle legen Sie Zeilen und Spalten, Kopfzeile oder Kopfspalte, den Zeilenstil und die Farbe fest.](../assets/content_editor_content_table_v2_de.png){ class="shadow lightbox" title="Inspektor eines Tabellen-Blocks im Kursbaustein Seite · 2026.12.07" }
 
 
 ## Mathematische Formel [:octicons-tag-16:{ title="ab Release 16.2.0 (OO-6070)" }](https://track.frentix.com/issue/OO-6070){:target="_blank"} {: #formula}
 
 Für mathematische Formeln steht ein spezieller kleiner Editor zur Verfügung.
 
-![Eingabefeld im Inhaltsblock mit der Formeltastatur und ihren Registern.](../assets/content_editor_content_math_v1_de.png){ class="shadow lightbox" title="Formeleditor" }
+![Die Formel geben Sie im Block ein, die Formeltastatur darunter bietet in ihren Registern Zahlen, Operatoren, Symbole und griechische Buchstaben.](../assets/content_editor_content_math_v2_de.png){ class="shadow lightbox" title="Formeleditor im Kursbaustein Seite · 2026.12.07" }
 
 Dieses Element existiert nicht im Formulareditor.
 
@@ -44,7 +44,7 @@ Dieses Element existiert nicht im Formulareditor.
 
 Der Block "Code-Beispiel" zeigt Text in einer Schrift mit festen Abständen, auf Wunsch mit nummerierten Zeilen. Das hilft bei technischen Lerninhalten wie Programmierbeispielen. Im Inspektor wählen Sie im Tab "Stil" unter "Sprache des Codes" die Programmiersprache, voreingestellt ist "Automatisch". Dort schalten Sie auch die "Zeilennummern" ein und begrenzen die "Anzahl der anzuzeigenden Zeilen". Teilnehmende kopieren den Code mit "In die Zwischenablage kopieren", um ihn weiterzuverwenden.
 
-![Zwei Code-Blöcke in Java und C-Sharp mit Zeilennummern, Syntaxfarben und Kopier-Symbol.](../assets/content_editor_content_code_v1_de.png){ class="shadow lightbox" title="Code-Beispiele auf einer Seite" }
+![Ein Code-Block in Python mit Zeilennummern und Syntaxfarben, oben rechts die Sprache und das Symbol zum Kopieren des Codes.](../assets/content_editor_content_code_v2_de.png){ class="shadow lightbox" title="Code-Beispiel im Kursbaustein Seite · 2026.12.07" }
 
 Dieses Element existiert nicht im Formulareditor.
 
@@ -87,7 +87,7 @@ Der Bildvergleich legt zwei Bilder übereinander. Ein Schieberegler blendet zwis
 
 Ein Audio nehmen Sie direkt in OpenOlat auf, laden es hoch oder wählen ein vorhandenes Audio aus.
 
-![Buttons Audio aufnehmen und Audio hinzufügen über der Medienauswahl.](../assets/content_editor_content_audio_v1_de.png){ class="shadow lightbox" title="Dialog Audio auswählen" }
+![Mit Audio aufzeichnen oder Audio hinzufügen oben erstellen Sie ein neues Audio, darunter wählen Sie ein vorhandenes Audio aus dem Media Center aus.](../assets/content_editor_content_audio_v2_de.png){ class="shadow lightbox" title="Dialog Audio auswählen im Kursbaustein Seite · 2026.12.07" }
 
 
 ## Video [:octicons-tag-16:{ title="ab Release 18.0 (OO-7001)" }](https://track.frentix.com/issue/OO-7001){:target="_blank"} {: #video}
@@ -104,7 +104,7 @@ Dokumente in verschiedenen Formaten, etwa PDF- oder Word-Dateien, laden Sie per 
 
 Zusätzlich besteht im Bereich "Share" die Möglichkeit, für neu erstellte oder hochgeladene Dokumente direkt eine Freigabe zu erteilen.
 
-![Ablagefeld für die Datei, darunter Titel, Tags, Themen, Beschreibung und Lizenz.](../assets/content_editor_content_document_upload_v1_de.png){ class="shadow lightbox" title="Dialog Dokument hinzufügen" }
+![Die Datei ziehen Sie oben in das Feld, danach tragen Sie Titel, Tags, Themen/Fachbereiche, Beschreibung und Lizenz ein und geben das Dokument unter Share frei.](../assets/content_editor_content_document_upload_v2_de.png){ class="shadow lightbox" title="Dialog Dokument hinzufügen im Kursbaustein Seite · 2026.12.07" }
 
 
 ## Diagramm (draw.io) [:octicons-tag-16:{ title="ab Release 18.1.0 (OO-7092)" }](https://track.frentix.com/issue/OO-7092){:target="_blank"} {: #diagram}
@@ -162,7 +162,7 @@ Im Content Editor des Kursbausteins "Seite" und des Portfolio 2.0 führt im Dial
 
 Mit Klick auf den Button öffnen Sie die Dateien Ihres Media Centers. Hier wählen Sie eine Datei aus, OpenOlat fügt sie als Inhaltselement an der Stelle ein, an der Sie "Inhalt hinzufügen" angeklickt haben. Über das Menü "Mediendatei hinzufügen" erstellen Sie neue Medien oder laden sie hoch.
 
-![Geöffnetes Menü Mediendatei hinzufügen mit Dokument, Diagramm, Text, Video, Audio und Zitat.](../assets/content_editor_content_media_center_v2_de.png){ class="shadow lightbox" title="Menü Mediendatei hinzufügen" }
+![Das geöffnete Menü Mediendatei hinzufügen lädt eine Datei hoch oder erstellt direkt im Media Center ein Video, Audio, Dokument, draw.io-Diagramm, einen Text oder ein Zitat.](../assets/content_editor_content_media_center_v3_de.png){ class="shadow lightbox" title="Menü Mediendatei hinzufügen im Dialog Media Center · 2026.12.07" }
 
 [Media Center (Persönliche Werkzeuge) >](../../personal_menu/Media_Center.de.md)<br>
 [Ausführliche Informationen zum Media Center (Basiskonzept) >](../Media_Center_Concept/index.de.md)

@@ -7,7 +7,7 @@ You open the form editor in the learning resource "Form" itself, independently o
 
 You set the settings of an element in the inspector. It opens to the right of the form when you click on the element and then on the gear wheel that appears above the element.
 
-![Content elements in the groups Text, Question types, Organisational, Media and Other & design, from which you choose the element you need](../assets/form_content_types_v2_en.png){ class="shadow lightbox" title="Dialog Add content in the form editor · 2026.11.10" }
+![Content elements in the groups Text, Question types, Organisational, Media and Other & design, from which you choose the element you need](../assets/form_content_types_v3_en.png){ class="shadow lightbox" title="Dialog Add content in the form editor · 2026.12.07" }
 
 You set the elements of the group "Question types" to "Mandatory" or "Optional" under "Obligation" in the inspector, tab "General". Participants must fill in a mandatory element, only then can the form be finished. An optional element may stay empty.
 
@@ -275,16 +275,8 @@ If the switch "Alert box" is switched on, you define the following options.
 
 #### Type {: #alert_box_type}
 
-The type determines which pre-formatted box appears or whether you design the box yourself. The options are:
-
-* Note
-* Info
-* Tip
-* Important
-* Warning
-* Error
-* Success
-* Custom: you choose an icon and the background color of the box yourself.
+The type determines which pre-formatted box appears or whether you design the box yourself. The options are "Note", "Info", "Tip", "Important", "Warning", "Error" and "Success".<br>
+With "Custom" you choose an icon and the background color of the box yourself.
 
 #### Title {: #alert_box_title}
 

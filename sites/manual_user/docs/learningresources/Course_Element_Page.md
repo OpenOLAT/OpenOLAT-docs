@@ -32,7 +32,7 @@ Specialty / Note | Besides the course element Page, the block-based Content Edit
 You build the content of the page in the Content Editor. You open it in the course editor via the tab "Page content" of the course element:<br>
 `Course > Administration > Course editor > Course element "Page" > Tab "Page content" > Edit page`
 
-![Tab Page content in the course editor with the button Edit page, which opens the Content Editor, below the user right for coaches](assets/course_element_page_tab_page_content_v1_en.png){ class="shadow lightbox" title="Course element Page in the course editor · 2026.11.10" }
+![Tab Page content in the course editor with the button Edit page, which opens the Content Editor, below it the section User rights with the option Coaches](assets/course_element_page_tab_page_content_v2_en.png){ class="shadow lightbox" title="Course element Page in the course editor · 2026.12.07" }
 
 In the Content Editor you first create a layout: click "Add a new layout" and select one of the nine layout templates. A layout divides the page into areas, for example into three columns. You add further layouts below in the same way.
 
@@ -91,7 +91,7 @@ This allows content from external tools, plain text files or AI applications to 
 
 ## Edit page (Edit mode)
 
-You can also change an existing page without the course editor, directly in the course: open the course element and switch on "Edit mode" above the page. The switch is visible to course owners, and to coaches if the checkbox "Coach" is selected for "Edit page" under "Rights" in the tab "Page content" of the course editor. With "Show advanced configuration" you also grant this right to individual roles, groups or users. You then work in the same Content Editor as in the course editor. The page can be edited as long as the course does not have the status "Finished".
+You can also change an existing page without the course editor, directly in the course: open the course element and switch on "Edit mode" above the page. The switch is visible to course owners, and to coaches if the checkbox "Coaches" is selected for "Edit page" under "User rights" in the tab "Page content" of the course editor. With "Show advanced configuration" you also grant this right to individual roles, groups or users. You then work in the same Content Editor as in the course editor. The page can be edited as long as the course does not have the status "Finished".
 
 ### Edit layout
 

@@ -8,7 +8,7 @@ You set the properties of a piece of content in the inspector, the window that o
 
 Which elements are available depends on where you use the Content Editor. The image shows the dialog in the course element "Page". In Portfolio 2.0 the group "Knowledge" with the quiz is missing, in the form editor the dialog offers groups of its own ([Learning resource Form](index.md#form)).
 
-![The Add content dialog with the content types by group, at the bottom Media Center and Import.](../assets/content_editor_content_types_v1_de.png){ class="shadow lightbox" title="Add content dialog" }
+![The Add content dialog with the content types by group, at the bottom Media Center and Import.](../assets/content_editor_content_types_v1_en.png){ class="shadow lightbox" title="Add content dialog in the course element Page · 2026.12.07" }
 
 
 ## Title {: #title}
@@ -23,19 +23,19 @@ Every title additionally receives an [anchor](Editor_Layout.md#anchors). It is u
 
 With the element "Text" you insert formatted running text. The formatting bar offers, among other things, font style, alignment, font size, colours, lists, links and formulas. In the inspector you define under "Columns" in how many columns the text appears.
 
-![Formatting bar of a selected text block with font style, colours, lists, link and formula.](../assets/Text-Element.png){ class="shadow lightbox" title="Formatting bar of a text block" }
+![The formatting bar of a selected text block offers font style, alignment, size, colours, lists, link and formula, the inspector sets the columns.](../assets/content_editor_content_text_v1_en.png){ class="shadow lightbox" title="Text block in the course element Page · 2026.12.07" }
 
 ## Table [:octicons-tag-16:{ title="from Release 13.0 (OO-3619)" }](https://track.frentix.com/issue/OO-3619){:target="_blank"} {: #table}
 
 With the element "Table" you present content in rows and columns. In the inspector you define the number of rows and columns under "Row" and "Column" and under "Data grid" whether the table has a "Row header" or a "Column header". Under "Row style" you choose "Striped" or "Bordered", under "Color" the colour of the table. Above and below the table you can enter a table title and a table caption. The table is also available in the form editor.
 
-![Fields for row and column, row header and column header as well as the row style.](../assets/content_editor_content_table_v1_de.png){ class="shadow lightbox" title="Inspector of a table block" }
+![In the inspector of the selected table you set rows and columns, the header row or column, the row style and the color.](../assets/content_editor_content_table_v1_en.png){ class="shadow lightbox" title="Inspector of a table block in the course element Page · 2026.12.07" }
 
 ## Math formula [:octicons-tag-16:{ title="from Release 16.2.0 (OO-6070)" }](https://track.frentix.com/issue/OO-6070){:target="_blank"} {: #formula}
 
 A special small editor is available for mathematical formulas.
 
-![Input field in the content block with the formula keyboard and its registers.](../assets/content_editor_content_math_v1_de.png){ class="shadow lightbox" title="Formula editor" }
+![You enter the formula in the block, the formula keyboard below offers numbers, operators, symbols and Greek letters in its registers.](../assets/content_editor_content_math_v1_en.png){ class="shadow lightbox" title="Formula editor in the course element Page · 2026.12.07" }
 
 This element does not exist in the form editor.
 
@@ -43,7 +43,7 @@ This element does not exist in the form editor.
 
 The block "Code example" shows text in a font with fixed spacing, numbered lines on request. This helps with technical learning content such as programming examples. In the inspector you select the programming language in the tab "Style" under "Code language", the preset is "Automatic". There you also switch on the "Line numbers" and limit the "Number of lines to display". Participants copy the code with "Copy to clipboard" to reuse it.
 
-![Two code blocks in Java and C sharp with line numbers, syntax colours and a copy symbol.](../assets/content_editor_content_code_v1_de.png){ class="shadow lightbox" title="Code examples on a page" }
+![A code block in Python with line numbers and syntax colours, at the top right the language and the symbol for copying the code.](../assets/content_editor_content_code_v1_en.png){ class="shadow lightbox" title="Code example in the course element Page · 2026.12.07" }
 
 This element does not exist in the form editor.
 
@@ -86,7 +86,7 @@ The image comparison places two images on top of each other. A slider cross-fade
 
 You record an audio directly in OpenOlat, upload it or select an existing audio.
 
-![Buttons Record audio and Add audio above the media selection.](../assets/content_editor_content_audio_v1_de.png){ class="shadow lightbox" title="Choose audio dialog" }
+![With Record audio or Add audio at the top you create a new audio, below it you select an existing audio from the Media Center.](../assets/content_editor_content_audio_v1_en.png){ class="shadow lightbox" title="Choose audio dialog in the course element Page · 2026.12.07" }
 
 ## Video [:octicons-tag-16:{ title="from Release 18.0 (OO-7001)" }](https://track.frentix.com/issue/OO-7001){:target="_blank"} {: #video}
 
@@ -103,7 +103,7 @@ You can also access the Media Center via the Inspector menu to add additional in
 In addition, the "Share" section allows you to share newly created or uploaded documents directly.
 
 
-![Drop field for the file, below it title, tags, topics, description and licence.](../assets/content_editor_content_document_upload_v1_de.png){ class="shadow lightbox" title="Add document dialog" }
+![You drop the file into the field at the top, then enter title, tags, subjects, description and license and share the document under Share.](../assets/content_editor_content_document_upload_v1_en.png){ class="shadow lightbox" title="Add document dialog in the course element Page · 2026.12.07" }
 
 ## Diagram (draw.io) [:octicons-tag-16:{ title="from Release 18.1.0 (OO-7092)" }](https://track.frentix.com/issue/OO-7092){:target="_blank"} {: #diagram}
 
@@ -158,7 +158,7 @@ In the Content Editor of the course element "Page" and of Portfolio 2.0, a separ
 
 Click the button to open the files in your Media Center. Here you select a file, and OpenOlat inserts it as a content element at the place where you clicked "Add content". Via the menu "Add media file" you create new media or upload them.
 
-![Open Add media file menu with document, diagram, text, video, audio and citation.](../assets/content_editor_content_media_center_v2_de.png){ class="shadow lightbox" title="Add media file menu" }
+![The open menu Add media file uploads a file or creates a video, audio, document, draw.io diagram, text or citation directly in the Media Center.](../assets/content_editor_content_media_center_v2_en.png){ class="shadow lightbox" title="Add media file menu in the Media Center dialog · 2026.12.07" }
 
 [Media Center (User tools) >](../../personal_menu/Media_Center.md)<br>
 [Detailed information about the Media Center (Basic concept) >](../Media_Center_Concept/index.md)

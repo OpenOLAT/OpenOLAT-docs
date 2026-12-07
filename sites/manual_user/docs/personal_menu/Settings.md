@@ -1,6 +1,6 @@
 # Personal Configuration: Settings {: #personal_configuration_settings}
 
-![Entry Settings in the section Configuration of the personal menu, between the entries Profile and Password](assets/pers_menu_settings_v1_en.png){ class="aside-right lightbox"}
+![Entry Settings in the section Configuration of the personal menu, between the entries Profile and Password](assets/pers_menu_settings_v2_en.png){ width="242" class="aside-right lightbox" }
 
 ## Profile
 
@@ -23,7 +23,7 @@ The settings allow you to adapt OpenOlat according to your needs. You find the s
 You find the tab "System" in the personal menu under:<br>
 `Personal menu > Settings > Tab "System"`
 
-![The four sections of the tab System highlighted, from the general system settings to the reset of the configurations, so you find each section of this page in the tab](assets/pers_menu_settings_tab_system_v2_en.png){ class="shadow lightbox" title="System tab of the personal settings · 2026.10.20" }
+![The four sections of the tab System highlighted, from the general system settings to the reset of the configurations, so you find each section of this page in the tab](assets/pers_menu_settings_tab_system_v3_en.png){ class="shadow lightbox" title="System tab of the personal settings · 2026.12.07" }
 
 
 ### General system settings {: #general}
@@ -44,27 +44,21 @@ Under "Language" you select the language in which OpenOlat shows you the interfa
 
 #### E-mail notification {: #notification_interval}
 
+Under "E-mail notification" you set how often at most you receive an e-mail with the news from your subscriptions. You can choose between: "Never", "Every two hours", "Every four hours", "Every twelve hours", "Daily", "Weekly" and "Monthly". If you make no choice, "Daily" applies. Depending on the configuration of your OpenOlat instance, fewer intervals are available, or the field does not appear at all.<br>
+The chosen frequency is an upper limit: OpenOlat only sends you an e-mail if there is something new in your subscriptions. With "Never" you no longer receive notifications by e-mail. This applies regardless of the schedule of the instance. The news is not lost: your subscriptions remain, and you can see the news yourself at any time under `Personal menu > Subscriptions > Tab "News"` or via the bell icon in the respective course element. More about this: [Subscriptions](Subscriptions.md#view_notifications)<br>
+The e-mail does not arrive exactly when your interval expires. OpenOlat sends notifications only at fixed times that apply to the whole instance, by default every two hours. At each of these times, OpenOlat checks whether the selected time has passed since your last e-mail and whether there is news in your subscriptions since then. Only if both are true do you receive an e-mail. An example: you have selected "Daily", and your last e-mail arrived at 8:10 a.m. The next e-mail arrives 24 hours later at the earliest, with the first sending after that. More about this: [Core functions: Notifications](../../manual_admin/administration/Core_functions/index.md#notifications)<br>
+![Users can suppress the e-mail with «Never», even though the sending is set up for the whole instance](assets/notifications_delivery_v1_en.svg){ class="shadow lightbox" title="Who decides whether a notification arrives? · 2026.11.12" }
+
 !!! info "Contact"
 
     The schedule by which OpenOlat sends the notifications is part of the server configuration. For a change, contact your organisation.
 
-Under "E-mail notification" you set how often at most you receive an e-mail with the news from your subscriptions. You can choose between: "Never", "Every two hours", "Every four hours", "Every twelve hours", "Daily", "Weekly" and "Monthly". If you make no choice, "Daily" applies. Depending on the configuration of your OpenOlat instance, fewer intervals are available, or the field does not appear at all.
-
-The chosen frequency is an upper limit: OpenOlat only sends you an e-mail if there is something new in your subscriptions. With "Never" you no longer receive notifications by e-mail. This applies regardless of the schedule of the instance. The news is not lost: your subscriptions remain, and you can see the news yourself at any time under `Personal menu > Subscriptions > Tab "News"` or via the bell icon in the respective course element. More about this: [Subscriptions](Subscriptions.md#view_notifications)
-
-The e-mail does not arrive exactly when your interval expires. OpenOlat sends notifications only at fixed times that apply to the whole instance, by default every two hours. At each of these times, OpenOlat checks whether the selected time has passed since your last e-mail and whether there is news in your subscriptions since then. Only if both are true do you receive an e-mail. An example: you have selected "Daily", and your last e-mail arrived at 8:10 a.m. The next e-mail arrives 24 hours later at the earliest, with the first sending after that. More about this: [Core functions: Notifications](../../manual_admin/administration/Core_functions/index.md#notifications)
-
-![Users can suppress the e-mail with «Never», even though the sending is set up for the whole instance](assets/notifications_delivery_v1_en.svg){ class="shadow lightbox" title="Who decides whether a notification arrives? · 2026.11.12" }
-
 #### E-mail delivery {: #mail_delivery}
 
-Under "E-mail delivery" you set where OpenOlat delivers your e-mails. The field only appears when system administrators have switched on the OpenOlat inbox in the system administration: `Administration > Core functions > E-mail`.
-
-  * "Send e-mails to the OpenOlat internal inbox": The messages stay in OpenOlat. You read them under `Personal menu > E-mail`. In the notification mail you also find a note about new e-mails in the OpenOlat inbox.
-  * "Send e-mails to the OpenOlat internal inbox and the address ...": OpenOlat puts every message into the inbox and forwards it to the address shown as well. The address shown is the one from your profile. This is the permanent forwarding.
-
-Your choice overrides the system-wide default setting. If you make no choice, the default of the system administration applies: [Email Settings](../../manual_admin/administration/E-Mail_Settings.md#e-mail-inbox-and-outbox).
-
+Under "E-mail delivery" you set where OpenOlat delivers your e-mails. The field only appears when system administrators have switched on the OpenOlat inbox in the system administration: `Administration > Core configuration > E-mail`.<br>
+**"Send e-mails to the OpenOlat internal inbox"**: The messages stay in OpenOlat. You read them under `Personal menu > E-mail`. In the notification mail you also find a note about new e-mails in the OpenOlat inbox.<br>
+**"Send e-mails to the OpenOlat internal inbox and the address ..."**: OpenOlat puts every message into the inbox and forwards it to the address shown as well. The address shown is the one from your profile. This is the permanent forwarding.<br>
+Your choice overrides the system-wide default setting. If you make no choice, the default of the system administration applies: [Email Settings](../../manual_admin/administration/E-Mail_Settings.md#e-mail-inbox-and-outbox).<br>
 You can also forward a single message without this setting: [User tools: E-Mail](E-Mail.md#forward).
 
 #### Character set used in download {: #charset}
@@ -82,7 +76,7 @@ So that you can continue working right where your work lies after login, you def
 
 ![Resume last session is set to No, the field Landing page contains the link to a custom filter tab of the course list in Coaching](assets/pers_menu_settings_tab_system_special_landing_page_v1_en.png){ class="shadow lightbox" title="Section Specific system settings in the System tab · 2026.10.20" }
 
-#### Resume last session {: #resume_session}
+### Resume last session {: #resume_session}
 
 In the selection "Resume last session" you specify what happens immediately after login. Your landing page is the page you set below in the field "Landing page". If you have not set one there, it is the landing page your organisation has set up for your role.
 
@@ -99,7 +93,7 @@ If there is no location last visited yet, for example at the first login, OpenOl
 If the selection "Resume last session" is missing, the function is switched off in the server configuration of your OpenOlat instance. OpenOlat then opens your landing page after each login.
 
 
-#### :o_icon_o_icon_landingpage: Landing page [:octicons-tag-16:{ title="from Release 10.0 (OO-986)" }](https://track.frentix.com/issue/OO-986) {: #landing_page}
+### :o_icon_o_icon_landingpage: Landing page [:octicons-tag-16:{ title="from Release 10.0 (OO-986)" }](https://track.frentix.com/issue/OO-986) {: #landing_page}
 
 Your organisation can set up a landing page for each role. If you have several roles, your organisation determines which of them defines your landing page. In the field "Landing page" you can set your own landing page. It takes precedence over the landing page of your organisation. So that OpenOlat opens it after each login, select "No" for "Resume last session". More about this: [Landing pages by role](../../manual_admin/administration/Landing_pages.md#role_based) and [What takes precedence over the landing page of your organisation](../../manual_admin/administration/Landing_pages.md#precedence)
 
@@ -123,8 +117,8 @@ If you clear the field "Landing page" and click "Save", the landing page of your
 So that you reach frequently used tools with one click, you select here which user tools appear directly at the top in the main navigation, to the left of your profile picture.<br>
 Tools that are displayed as an icon in the main navigation are no longer listed in the personal menu.
 
-**Example: "Settings" and "Badges" have been moved from the personal menu to the main navigation**
-![Check boxes Settings and Badges marked in the section User tools, their icons appear in the main navigation and are missing in the opened personal menu](assets/pers_menu_settings_tab_system_pers_tools_v1_en.png){ class="shadow lightbox" title="Section User tools in the System tab · 2026.10.20" }
+**Example: "Calendar", "Booking orders", "Help" and "Print" have been moved from the personal menu to the main navigation**
+![Calendar, Booking orders, Help and Print are checked and appear as icons at the top right of the main navigation, so you see which check box creates which icon](assets/pers_menu_settings_tab_system_pers_tools_v2_en.png){ class="shadow lightbox" title="Section User tools in the System tab · 2026.12.07" }
 
 !!! tip "Tip"
 

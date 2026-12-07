@@ -8,11 +8,11 @@ After clicking "Add a new layout", you choose a layout template. The templates a
 
 If necessary, the layout can be changed later at any time. To do this, click on the gear icon (Edit settings) of the layout. It opens the inspector, the settings window of the Content Editor. Select a different template there in the tab "Layout".
 
-![The gear icon opens the inspector with the layout templates, the selected one is marked in turquoise.](../assets/Lyout_Formular.jpg){ class="shadow lightbox" title="Inspector of a layout in the form editor" }
+![In the tab Layout of the inspector you choose a different layout template, the current template with two columns is highlighted in colour.](../assets/content_editor_layout_inspector_v1_en.png){ class="shadow lightbox" title="Inspector of a layout in the course element Page · 2026.12.07" }
 
 If several layouts exist, you can change the order of the layouts. Use the arrows to move an entire layout.
 
-![The arrows marked in turquoise on the right edge move the whole layout.](../assets/content_editor_layout_move_v1_de.png){ class="shadow lightbox" title="Layout of a page in edit mode" }
+![With the framed arrows on the right of the bar of a layout you move the whole layout with its content up or down.](../assets/content_editor_layout_move_v2_en.png){ class="shadow lightbox" title="Layouts of a page in edit mode · 2026.12.07" }
 
 ## Deleting a layout [:octicons-tag-16:{ title="from Release 21.0 (OO-9407)" }](https://track.frentix.com/issue/OO-9407){:target="_blank"} {: #delete_layout}
 
@@ -57,9 +57,11 @@ A block can be copied with the "Duplicate" action, both as a short action on the
 ---
 
 
-### Formatting layouts and content elements: the Inspector [:octicons-tag-16:{ title="from Release 17.1.0 (OO-6198)" }](https://track.frentix.com/issue/OO-6198){:target="_blank"} {: #inspector}
+## Formatting layouts and content elements: the Inspector [:octicons-tag-16:{ title="from Release 17.1.0 (OO-6198)" }](https://track.frentix.com/issue/OO-6198){:target="_blank"} {: #inspector}
 
-#### Spacing {: #spacing}
+The inspector is the settings window of the Content Editor. It opens when you click a content element or the gear icon of a layout. Here you define how layouts and content elements appear.
+
+### Spacing {: #spacing}
 
 Consistent spacing makes a page easy to read. How much space a content element leaves around itself is defined in its inspector in the tab "Layout" under "Spacing" [:octicons-tag-16:{ title="from Release 18.2.0 (OO-7505)" }](https://track.frentix.com/issue/OO-7505){:target="_blank"}. You can choose:
 
@@ -88,16 +90,16 @@ For a whole layout in the course element "Page" and in Portfolio 2.0, switch on 
     ![Image, text and form elements are set far apart. Same example page with the spacing XL.](../assets/content_editor_layout_spacing_extra-large.jpg){ class="shadow lightbox" title="extra large spacing" }
 
 
-#### Background {: #background}
+### Background {: #background}
 
 In the course element "Page" and in Portfolio 2.0 you define the background of a layout in its inspector in the tab "Style" under "Background" [:octicons-tag-16:{ title="from Release 18.2.5 (OO-7641)" }](https://track.frentix.com/issue/OO-7641){:target="_blank"}. Besides "None", a predefined colour list is available, letting you set individual layouts apart visually.
 
 
-#### Alert box {: #alert_box}
+### Alert box {: #alert_box}
 
 Layouts and various content elements, for example text, image, code example or table of contents, can be displayed as a formatted alert box [:octicons-tag-16:{ title="from Release 18.2.3 (OO-7138)" }](https://track.frentix.com/issue/OO-7138){:target="_blank"}. You switch it on in the inspector in the tab "Style" with the toggle "Alert box". When a predefined type is selected, the box highlights information with the matching colour and the matching icon. The types "Note", "Info", "Tip", "Important", "Warning", "Error" and "Success" are available. With the type "Custom" you design the colour and icon of the box yourself. In the field "Title" you give the box a heading, "With icon" shows the icon, and "Collapsible" makes the box collapsible.
 
-![The alert box is switched on, the list of types is open.](../assets/content_editor_box_inspector_v1_de.png){ class="shadow lightbox" title="Style tab in the inspector of a layout" }
+![In the tab Style you switch on the alert box and set type, title, icon and whether it is collapsible, here a box of the type Tip.](../assets/content_editor_box_inspector_v2_en.png){ class="shadow lightbox" title="Style tab in the inspector of a layout · 2026.12.07" }
 
 Example:
 
@@ -107,7 +109,7 @@ Example:
 
 ---
 
-### Anchors [:octicons-tag-16:{ title="from Release 21.0 (OO-9411)" }](https://track.frentix.com/issue/OO-9411){:target="_blank"} {: #anchors}
+## Anchors [:octicons-tag-16:{ title="from Release 21.0 (OO-9411)" }](https://track.frentix.com/issue/OO-9411){:target="_blank"} {: #anchors}
 
 To let readers jump directly to a section, start the section with a "Title" element from the group "Text" in the dialog "Add content". OpenOlat automatically gives every title element an anchor, that is a jump target. Other content types do not receive an anchor.
 
