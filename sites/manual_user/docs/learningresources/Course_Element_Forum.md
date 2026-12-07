@@ -162,7 +162,7 @@ With "all (thread)" and "all (flat)", all posts appear one below the other, with
 
 For branched discussions, the view "one" is suitable: it shows the entire structure of the thread, and you show and hide individual branches. You recognise new posts there by the asterisk.
 
-![Nested discussion structure with a new post marked by an asterisk and the currently displayed post highlighted in green, view "one" in a forum](assets/Forum_Aufbau-1a.png){ class="shadow lightbox" title="Discussion topic in the forum" }
+![View "one" of a forum thread with the table of all posts framed: the indentation shows where the discussion branches, the asterisk marks new posts](assets/course_element_forum_structure_v1_en.png){ class="shadow lightbox" title="Forum thread, view one · 2026.12.07" }
 
 [To the top of the page ^](#forum)
 

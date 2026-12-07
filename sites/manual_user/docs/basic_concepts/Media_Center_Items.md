@@ -15,7 +15,7 @@ A view opens with the tabs described below:
 
 The tab "Overview" shows the details Type, Created by, Date and Size. Depending on the media item, further details follow, such as License, Tags and "Subjects". If the media item is embedded in pages or portfolios, the row "Used in" names these places. If it is shared, the row "Share" shows the users, groups, courses or organisations you share it with. Here you also view the activity log, create a new version or replace the image.
 
-![Overview tab of an image with Type, Created by, Date, Size, License and Used in, the version buttons and the collapsed activity log: the facts at a glance](assets/media_center_items_tab_overview_v1_en.png){ class="shadow lightbox" title="Overview tab of a media item · 2026.12.01" }
+![Overview tab of an image with Type, Created by, Date, Size, License, Tags, Subjects, Used in and Share, below it the collapsed activity log: the facts at a glance](assets/media_center_items_tab_overview_v2_en.png){ class="shadow lightbox" title="Overview tab of a media item · 2026.12.07" }
 
 
 ### Activity log {: #media_center_activitylog}
