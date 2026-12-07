@@ -6,7 +6,7 @@ Name | Topic broker
 ---------|----------
 Icon | :o_icon_o_icon_topicbroker:
 Available since | Release 19
-Functional group | Administration and organisation
+Functional group | [Administration and organisation](Course_Elements/Administration_and_Organisation/index.md)
 Purpose | Fair distribution of topics among the participants according to their priorities
 Assessable | no
 Specialty / Note | In the topic broker, the participants rank their topic requests by priorities, and OpenOlat creates the assignments from them after the selection period has ended. In the course element ["Topic assignment"](Course_Element_Topic_Assignment.md), participants can also select several topics depending on the configuration, and in the course element ["Enrolment"](Course_Element_Enrolment.md) several groups if "Allow multiple enrolments" is checked. There, however, they enrol themselves with their choice, without priorities.

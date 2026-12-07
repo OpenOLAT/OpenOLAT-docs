@@ -11,7 +11,7 @@ Name | Edubase
 ---------|----------
 Icon | ![Edubase Icon](assets/edubas_icon.png){ class=size24 }
 Available since | Release 12.2 (OO-2916)
-Functional group | Knowledge transfer
+Functional group | [Knowledge transfer](Course_Elements/Knowledge_Transfer/index.md)
 Purpose | Display of e-books from Edubase
 Assessable | no
 Specialty / Note |
@@ -33,6 +33,7 @@ In the tab "Book sections" you enter the "Edubase ID", the page range with "Page
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Knowledge transfer >](Course_Elements/Knowledge_Transfer/index.md)<br>
 [Edubase >](https://www.edubase.ch/)
 
 **Further reading**<br>

@@ -7,7 +7,7 @@ Name | Formular
 ---------|----------
 Icon | :o_icon_o_icon_form:
 Verfügbar seit | Release 15.5 (OO-5338)
-Funktionsgruppe | Wissensüberprüfung
+Funktionsgruppe | [Wissensüberprüfung](Course_Elements/Assessment/index.de.md)
 Verwendungszweck | Kursbaustein zur Integration der Lernressource "Formular"
 Bewertbar | nein
 Spezialität / Hinweis |
@@ -99,6 +99,7 @@ Mit "Speichern und abschliessen" geben Teilnehmende das fertig ausgefüllte Form
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Wissensüberprüfung >](Course_Elements/Assessment/index.de.md)<br>
 [Kursbaustein "Umfrage" >](../learningresources/Course_Element_Survey.de.md)<br>
 [Erinnerungen >](../learningresources/Course_Reminders.de.md)<br>
 [Wie erstelle ich eine Formular-Lernressource? >](../../manual_how-to/create_a_form/create_a_form.de.md)<br>

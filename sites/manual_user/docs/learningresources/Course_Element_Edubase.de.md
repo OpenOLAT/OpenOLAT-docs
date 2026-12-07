@@ -11,7 +11,7 @@ Name | Edubase
 ---------|----------
 Icon | ![Edubase Icon](assets/edubas_icon.png){ class=size24  }
 Verfügbar seit | Release 12.2 (OO-2916)
-Funktionsgruppe | Wissensvermittlung
+Funktionsgruppe | [Wissensvermittlung](Course_Elements/Knowledge_Transfer/index.de.md)
 Verwendungszweck | Anzeige der e-Books von Edubase
 Bewertbar | nein
 Spezialität / Hinweis |
@@ -33,6 +33,7 @@ Im Tab "Buchpassagen" erfassen Sie je Buchausschnitt die "Edubase ID", den Seite
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Wissensvermittlung >](Course_Elements/Knowledge_Transfer/index.de.md)<br>
 [Edubase >](https://www.edubase.ch/)
 
 **Weiterführend**<br>

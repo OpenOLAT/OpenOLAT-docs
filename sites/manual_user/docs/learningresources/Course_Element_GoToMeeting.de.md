@@ -7,7 +7,7 @@ Name | GoToMeeting
 ---------|----------
 Icon | :o_icon_o_gotomeeting_icon:
 Verfügbar seit | Release 10.5 (OO-1944)
-Funktionsgruppe | Kommunikation und Kollaboration
+Funktionsgruppe | [Kommunikation und Kollaboration](Course_Elements/Communication_and_Collaboration/index.de.md)
 Verwendungszweck | Integration der Webkonferenz-Software GoToMeeting
 Bewertbar | nein
 Spezialität / Hinweis | GoToMeeting ist eine kommerzielle Software. Um den Kursbaustein zu nutzen, ist eine separate Lizenz und ein Serverhosting erforderlich.
@@ -37,6 +37,7 @@ Im Kurs bei geschlossenem Kurseditor erstellen Sie im Bereich "Konfiguration" ei
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Kommunikation und Kollaboration >](Course_Elements/Communication_and_Collaboration/index.de.md)<br>
 [GoToMeeting (Anbieter-Website)](https://www.goto.com/meeting)
 
 **Weiterführend**<br>

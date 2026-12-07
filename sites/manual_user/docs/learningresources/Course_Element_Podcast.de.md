@@ -7,7 +7,7 @@ Name | Podcast
 ---------|----------
 Icon | :o_icon_o_podcast_icon:
 Verfügbar seit | Release 7.1 oder früher
-Funktionsgruppe | Wissensvermittlung
+Funktionsgruppe | [Wissensvermittlung](Course_Elements/Knowledge_Transfer/index.de.md)
 Verwendungszweck | Bereitstellung von abonnierbaren Audio- und Video-Episoden
 Bewertbar | nein
 Spezialität / Hinweis |

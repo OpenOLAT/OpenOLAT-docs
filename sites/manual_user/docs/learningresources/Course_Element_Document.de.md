@@ -6,7 +6,7 @@ Name | Dokument
 ---------|----------
 Icon | :o_icon_o_filetype_file:
 Verfügbar seit | Release 15.3
-Funktionsgruppe | Wissensvermittlung
+Funktionsgruppe | [Wissensvermittlung](Course_Elements/Knowledge_Transfer/index.de.md)
 Verwendungszweck | Bereitstellung verschiedener Dokumente, auch zur gemeinsamen Bearbeitung
 Bewertbar | nein
 Spezialität / Hinweis | Für Office-Dokumente sind entsprechende Lizenzen zur Bearbeitung erforderlich
@@ -31,21 +31,21 @@ Sie richten den Kursbaustein im Kurseditor im Tab "Dokument" ein. Eine Datei kom
 ![Drei Wege, einen Inhalt hinzuzufügen: Datei hochladen, aus Ablageordner oder Lernressourcenverwaltung verknüpfen, oder neu erstellen](assets/KB_Dokument.png){ class="lightbox" title="Tab Dokument im Kurseditor" }
 
 
-#### Datei hochladen
+### Datei hochladen {: #upload_file}
 
 Sie laden eine Datei auf einem von zwei Wegen hoch:
 
 * **Vom eigenen Computer**: Im Bereich "Von lokalem Computer übertragen" klicken Sie auf "Datei auswählen" oder ziehen die Datei per Drag & Drop in das Feld.
 * **Als Lernressource**: Unter "Bestehendes Dokument auswählen" klicken Sie auf "Aus Lernressourcenverwaltung" und dann auf "Datei importieren". Die Datei wird damit zur Lernressource, und der Kursbaustein zeigt sie an.
 
-#### Datei verknüpfen
+### Datei verknüpfen {: #link_file}
 
 Unter "Bestehendes Dokument auswählen" wählen Sie eine Datei, die schon vorhanden ist:
 
 * **Aus Ablageordner**: eine Datei, die im Ablageordner des Kurses liegt.
 * **Aus Lernressourcenverwaltung**: eine Datei, die als Lernressource hochgeladen ist.
 
-#### Datei erstellen
+### Datei erstellen {: #create_file}
 
 Für eine neue Datei klicken Sie auf "Dokument erstellen" und wählen im Dialog "Neues Dokument erstellen" das Format.
 
@@ -104,6 +104,7 @@ Mit diesen Berechtigungen setzen Sie unterschiedliche Szenarien um, auch solche 
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Wissensvermittlung >](Course_Elements/Knowledge_Transfer/index.de.md)<br>
 [Externe Werkzeuge: Übersicht >](../../manual_admin/administration/External_Tools_-_Administration/index.de.md)<br>
 [Kursbaustein "Video" >](../learningresources/Course_Element_Video.de.md)<br>
 [Kursbaustein "HTML-Seite" >](../learningresources/Course_Element_HTML_Page.de.md)<br>

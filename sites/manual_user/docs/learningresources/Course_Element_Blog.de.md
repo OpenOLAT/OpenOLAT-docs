@@ -6,7 +6,7 @@ Name | Blog
 ---------|----------
 Icon | :o_icon_o_blog_icon:
 Verfügbar seit | Release 8.0
-Funktionsgruppe | Wissensvermittlung
+Funktionsgruppe | [Wissensvermittlung](Course_Elements/Knowledge_Transfer/index.de.md)
 Verwendungszweck | Information von Teilnehmenden über aktuelle Themen
 Bewertbar | nein
 Spezialität / Hinweis |
@@ -43,6 +43,7 @@ Wer im Blog moderiert und wer Einträge erstellt, legen Sie im selben Tab im Ber
 
 ## Weiterführende Informationen {: #further_information}
 
+[Wissensvermittlung >](Course_Elements/Knowledge_Transfer/index.de.md)<br>
 [Blog erstellen >](../learningresources/Blog_Create.de.md)<br>
 [Wie erstelle ich einen Blog? >](../../manual_how-to/blog/blog.de.md)<br>
 [Blog im Kursbaustein konfigurieren >](../learningresources/Blog_Configuration.de.md)<br>

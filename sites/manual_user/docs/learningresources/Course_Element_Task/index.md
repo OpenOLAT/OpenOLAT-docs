@@ -6,7 +6,7 @@ Name | Task
 ---------|----------
 Icon | :o_icon_o_gta_icon:
 Available since | New edition with release 19
-Functional group | Assessment
+Functional group | [Assessment](../Course_Elements/Assessment/index.md)
 Purpose | Modeling of complex task workflows with configurable substeps such as submission of solution documents, feedback and revision loop, provision of sample solution and assessment
 Assessable | yes
 Specialty / Note | also available as [group task](../Course_Element_Grouptask.md)

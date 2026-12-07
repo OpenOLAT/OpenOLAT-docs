@@ -10,7 +10,7 @@ Name | Microsoft Teams
 ---------|----------
 Icon | :o_icon_o_vc_icon:
 Available since | Release 15.4
-Functional group | Communication and collaboration
+Functional group | [Communication and collaboration](Course_Elements/Communication_and_Collaboration/index.md)
 Purpose | Integration of the Microsoft Teams web conferencing software 
 Assessable | no
 Specialty / Note | Microsoft Teams is commercial software. To use the course element, a separate license and server hosting is required.
@@ -96,7 +96,7 @@ Each variant creates separate online meetings, for recurring meetings one per da
 
     The settings of an online meeting can only be changed as long as it has not been started. After that, the form only displays the settings. To apply different presenter settings, create a new online meeting.
 
-#### For online meetings with a date
+### For online meetings with a date {: #meeting_with_date}
 
   *  **Start**: Date and time at which the online meeting begins.
   *  **Prep time (min.)**: Time in minutes before the start during which owners and coaches can already start and enter the online meeting. For participants, the online meeting only opens at the start.
@@ -215,6 +215,7 @@ For questions about using Microsoft Teams, the Microsoft help provides support:
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Communication and collaboration >](Course_Elements/Communication_and_Collaboration/index.md)<br>
 [Microsoft Learn: Limits and specifications for Microsoft Teams](https://learn.microsoft.com/en-us/microsoftteams/limits-specifications-teams){:target="_blank"}<br>
 [Microsoft Teams module >](../../manual_admin/administration/Teams_module.md)<br>
 [Navigation >](../basic_concepts/Navigation.md)<br>

@@ -6,7 +6,7 @@ Name | Adobe Connect
 ---------|----------
 Icon | :o_icon_o_vc_icon:
 Available since | Release 14.0 (OO-3888)
-Functional group | Communication and collaboration
+Functional group | [Communication and collaboration](Course_Elements/Communication_and_Collaboration/index.md)
 Purpose | Integration of the Adobe Connect web conferencing software 
 Assessable | no
 Specialty / Note | Adobe Connect is commercial software. To use the course element, a separate license and server hosting is required.
@@ -58,6 +58,7 @@ In the "Meetings" tab, the overview of the virtual rooms set up is displayed in 
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Communication and collaboration >](Course_Elements/Communication_and_Collaboration/index.md)<br>
 [Adobe Connect (provider website)](https://www.adobe.com/de/products/adobeconnect.html)<br>
 [DFN server](https://www.conf.dfn.de/anleitungen-und-dokumentation/adobe-connect)
 

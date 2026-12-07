@@ -7,7 +7,7 @@ Name | edu-sharing
 ---------|----------
 Icon | ![edu-sharing Icon](assets/course_element_edu-sharing_icon.png){ class=size24  }
 Verfügbar seit | Release 15.1 (OO-4676)
-Funktionsgruppe | Wissensvermittlung
+Funktionsgruppe | [Wissensvermittlung](Course_Elements/Knowledge_Transfer/index.de.md)
 Verwendungszweck | Nutzung von Inhalten der Bildungscloud edu-sharing
 Bewertbar | nein
 Spezialität / Hinweis |

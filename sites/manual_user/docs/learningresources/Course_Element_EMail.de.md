@@ -7,7 +7,7 @@ Name | E-Mail
 ---------|----------
 Icon | :o_icon_o_co_icon:
 Verfügbar seit | Release 7.1 oder früher
-Funktionsgruppe | Verwaltung und Organisation
+Funktionsgruppe | [Verwaltung und Organisation](Course_Elements/Administration_and_Organisation/index.de.md)
 Verwendungszweck | Kontaktformular mit E-Mail-Versand
 Bewertbar | nein
 Spezialität / Hinweis |
@@ -66,6 +66,7 @@ Geben Sie durch einen geeigneten Kurztitel des Kursbausteins "E-Mail" Ihren Kurs
 
 ## Weiterführende Informationen {: #further_information}
 
+[Verwaltung und Organisation >](Course_Elements/Administration_and_Organisation/index.de.md)<br>
 [Gruppen >](../groups/index.de.md)<br>
 [Lernbereiche >](Learning_Areas.de.md)<br>
 [Toolbar >](Course_Settings_Toolbar.de.md)

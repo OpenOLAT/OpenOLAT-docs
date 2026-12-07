@@ -6,7 +6,7 @@ Name | Video live stream
 ---------|----------
 Icon | :o_icon_o_livestream_icon:
 Available since | Release 14.0 (OO-4043)
-Functional group | Knowledge transfer
+Functional group | [Knowledge transfer](Course_Elements/Knowledge_Transfer/index.md)
 Purpose | Display of a live video stream (set up by system administrators)
 Assessable | no
 Specialty / Note | 

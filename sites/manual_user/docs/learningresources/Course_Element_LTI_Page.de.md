@@ -7,7 +7,7 @@ Name | LTI-Seite
 ---------|----------
 Icon | :o_icon_o_lti_icon:
 Verfügbar seit | Release 7.1 oder früher
-Funktionsgruppe | Andere
+Funktionsgruppe | [Andere](Course_Elements/Other/index.de.md)
 Verwendungszweck | Integration externer Lernapplikationen
 Bewertbar | ja
 Spezialität / Hinweis |
@@ -39,20 +39,14 @@ Im Kurseditor legen Sie im Tab "Seiteninhalt" fest, welche Lernapplikation der K
 
 #### LTI Version {: #lti_version}
 
-Hier wählen Sie, wie OpenOlat die externe Lernapplikation anbindet. Zur Wahl stehen "LTI 1.0 / 1.1", "LTI 1.3" und die Tools, die Systemadministrator:innen in der System-Administration für alle Kurse vorkonfiguriert haben. Wir empfehlen "LTI 1.3", die ältere Version bleibt aus Kompatibilitätsgründen wählbar. "LTI 1.3" und die vorkonfigurierten Tools stehen zur Wahl, sobald das Modul "LTI 1.3" eingeschaltet ist: [LTI aktivieren](../../manual_admin/administration/LTI_Integrations/index.de.md#activate_lti)
-
-Wählen Sie ein vorkonfiguriertes Tool, übernimmt OpenOlat die Angaben zur Verbindung aus dessen Konfiguration und trägt die URL des Tools im Feld "URL" vor. Von den Angaben zur Verbindung zeigt der Tab dann nur die "Deployment-ID".
-
-Bei "LTI 1.3" zeigt der Tab statt "Schlüssel" und "Passwort" die Angaben, die OpenOlat und die Lernapplikation für eine sichere Verbindung austauschen. Einige tragen Sie vom Anbieter der Lernapplikation ein, die übrigen zeigt OpenOlat zum Weitergeben an den Anbieter:
-
-| Feld | Bedeutung |
-|---|---|
-| Client-ID, Deployment-ID | Mit diesen beiden Kennungen erkennt die Lernapplikation, dass ein Aufruf von dieser LTI-Seite in OpenOlat kommt. OpenOlat erzeugt beide beim ersten Speichern. Sie geben sie an den Anbieter der Lernapplikation weiter. |
-| Öffentlicher Schlüsseltyp | "RSA-Schlüssel" oder "Schlüsselsatz-URL". Im Feld darunter tragen Sie den öffentlichen Schlüssel der Lernapplikation ein oder die Adresse, unter der die Lernapplikation ihre Schlüssel bereitstellt. Sie erhalten beides vom Anbieter. |
-| URL zum Login-Start | Die Adresse der Lernapplikation, über die OpenOlat die Anmeldung startet. Sie erhalten sie vom Anbieter. |
-| Umleitungs-URI(s) | Die Adressen, die die Lernapplikation für die Anmeldung verwendet, eine pro Zeile. Mindestens eine muss eingetragen sein. Sie erhalten sie vom Anbieter. |
-| Plattform-ID, URL der Authentifizierungsanforderung, URL für Zugriffstoken, URL des öffentlichen Schlüsselbundes | Die Angaben von OpenOlat, nur lesbar. Sie geben sie an den Anbieter der Lernapplikation weiter. |
-
+Hier wählen Sie, wie OpenOlat die externe Lernapplikation anbindet. Zur Wahl stehen "LTI 1.0 / 1.1", "LTI 1.3" und die Tools, die Systemadministrator:innen in der System-Administration für alle Kurse vorkonfiguriert haben. Wir empfehlen "LTI 1.3", die ältere Version bleibt aus Kompatibilitätsgründen wählbar. "LTI 1.3" und die vorkonfigurierten Tools stehen zur Wahl, sobald das Modul "LTI 1.3" eingeschaltet ist: [LTI aktivieren](../../manual_admin/administration/LTI_Integrations/index.de.md#activate_lti)<br>
+Wählen Sie ein vorkonfiguriertes Tool, übernimmt OpenOlat die Angaben zur Verbindung aus dessen Konfiguration und trägt die URL des Tools im Feld "URL" vor. Von den Angaben zur Verbindung zeigt der Tab dann nur die "Deployment-ID".<br>
+Bei "LTI 1.3" zeigt der Tab statt "Schlüssel" und "Passwort" die Angaben, die OpenOlat und die Lernapplikation für eine sichere Verbindung austauschen. Einige tragen Sie vom Anbieter der Lernapplikation ein, die übrigen zeigt OpenOlat zum Weitergeben an den Anbieter:<br>
+**Client-ID, Deployment-ID**: Mit diesen beiden Kennungen erkennt die Lernapplikation, dass ein Aufruf von dieser LTI-Seite in OpenOlat kommt. OpenOlat erzeugt beide beim ersten Speichern. Sie geben sie an den Anbieter der Lernapplikation weiter.<br>
+**Öffentlicher Schlüsseltyp**: "RSA-Schlüssel" oder "Schlüsselsatz-URL". Im Feld darunter tragen Sie den öffentlichen Schlüssel der Lernapplikation ein oder die Adresse, unter der die Lernapplikation ihre Schlüssel bereitstellt. Sie erhalten beides vom Anbieter.<br>
+**URL zum Login-Start**: Die Adresse der Lernapplikation, über die OpenOlat die Anmeldung startet. Sie erhalten sie vom Anbieter.<br>
+**Umleitungs-URI(s)**: Die Adressen, die die Lernapplikation für die Anmeldung verwendet, eine pro Zeile. Mindestens eine muss eingetragen sein. Sie erhalten sie vom Anbieter.<br>
+**Plattform-ID, URL der Authentifizierungsanforderung, URL für Zugriffstoken, URL des öffentlichen Schlüsselbundes**: Die Angaben von OpenOlat, nur lesbar. Sie geben sie an den Anbieter der Lernapplikation weiter.<br>
 Welche LTI-Dienste OpenOlat als Plattform unterstützt, zeigt die Übersicht [Unterstützte LTI-Dienste](../../manual_admin/administration/LTI_Integrations/index.de.md#supported_services).
 
 #### URL {: #url}
@@ -85,8 +79,7 @@ Ist diese Checkbox angekreuzt, übermittelt OpenOlat beim Start den Vor- und Nac
 
 #### E-Mail-Adresse übertragen {: #transmit_email}
 
-Ist diese Checkbox angekreuzt, übermittelt OpenOlat beim Start die E-Mail-Adresse der teilnehmenden Person an die Lernapplikation. Ohne Häkchen übermittelt OpenOlat beim Start keine E-Mail-Adresse.
-
+Ist diese Checkbox angekreuzt, übermittelt OpenOlat beim Start die E-Mail-Adresse der teilnehmenden Person an die Lernapplikation. Ohne Häkchen übermittelt OpenOlat beim Start keine E-Mail-Adresse.<br>
 Beide Checkboxen gelten für den Start. Bei "LTI 1.3" und bei vorkonfigurierten Tools kann die Lernapplikation zusätzlich die Liste aller Teilnehmer:innen des Kurses abfragen. Diese Liste enthält immer Vorname, Nachname und E-Mail-Adresse: [Unterstützte LTI-Dienste](../../manual_admin/administration/LTI_Integrations/index.de.md#supported_services)
 
 #### Zusätzliche Attribute {: #additional_attributes}
@@ -95,8 +88,7 @@ Hier geben Sie weitere Parameter ein, die OpenOlat an die Lernapplikation überm
 
 #### OpenOlat Rollen {: #openolat_roles}
 
-In diesem Bereich legen Sie fest, welche LTI-Rolle eine Person erhält, wenn sie die Lernapplikation startet. Für jede der drei OpenOlat-Rollen "Besitzer:innen", "Betreuer:innen" und "Teilnehmer:in" wählen Sie die passenden LTI-Rollen: "Lerner", "Instruktor", "Administrator:in", "Assistent Lehrperson", "Inhaltsersteller" und "Mentor".
-
+In diesem Bereich legen Sie fest, welche LTI-Rolle eine Person erhält, wenn sie die Lernapplikation startet. Für jede der drei OpenOlat-Rollen "Besitzer:innen", "Betreuer:innen" und "Teilnehmer:in" wählen Sie die passenden LTI-Rollen: "Lerner", "Instruktor", "Administrator:in", "Assistent Lehrperson", "Inhaltsersteller" und "Mentor".<br>
 Welche dieser LTI-Rollen Sie als Kursbesitzer:in zuweisen dürfen, legen Systemadministrator:innen in der System-Administration fest: `Administration > Externe Werkzeuge > LTI`, Tab "Rollen-Mapping", siehe [LTI - Rollen-Mapping](../../manual_admin/administration/LTI_Role_Mapping.de.md#administration). Nicht freigegebene LTI-Rollen sind ausgegraut. Administrator:innen und Lernressourcenverwalter:innen der Organisation, der der Kurs zugeordnet ist, können immer alle LTI-Rollen zuweisen [:octicons-tag-16:{ title="ab Release 20.2 (OO-9003)" }](https://track.frentix.com/issue/OO-9003){:target="_blank"}.
 
 #### Anzeige {: #display}
@@ -121,19 +113,16 @@ In diesem Bereich legen Sie fest, ob die Lernapplikation Punkte an OpenOlat send
 
 #### Punkte übertragen {: #transfer_score}
 
-Mit diesem Schalter wird die LTI-Seite zum bewertbaren Kursbaustein: Die externe Lernapplikation sendet Punkte an OpenOlat. Die Punkte erscheinen im Bewertungswerkzeug, bei der teilnehmenden Person auf der Startseite des Kursbausteins und im Leistungsnachweis. Ist der Schalter ausgeschaltet, ist die LTI-Seite nicht bewertbar, und OpenOlat zeigt keine Punkte an. Wie die Lernapplikation die Punkte sendet, hängt von der "LTI Version" ab:
-
-* **LTI 1.3:** über den Bewertungsdienst (Assignment and Grade Services). OpenOlat bietet ihn der Lernapplikation nur an, wenn "Punkte übertragen" eingeschaltet ist. Die Lernapplikation kann darüber auch lesen, welche Punkte OpenOlat für den Kursbaustein schon gespeichert hat.
-* **LTI 1.0 / 1.1:** über Basic Outcomes, nach dem LTI-Standard als Wert von 0 bis 1.
-
+Mit diesem Schalter wird die LTI-Seite zum bewertbaren Kursbaustein: Die externe Lernapplikation sendet Punkte an OpenOlat. Die Punkte erscheinen im Bewertungswerkzeug, bei der teilnehmenden Person auf der Startseite des Kursbausteins und im Leistungsnachweis. Ist der Schalter ausgeschaltet, ist die LTI-Seite nicht bewertbar, und OpenOlat zeigt keine Punkte an. Wie die Lernapplikation die Punkte sendet, hängt von der "LTI Version" ab:<br>
+**LTI 1.3:** über den Bewertungsdienst (Assignment and Grade Services). OpenOlat bietet ihn der Lernapplikation nur an, wenn "Punkte übertragen" eingeschaltet ist. Die Lernapplikation kann darüber auch lesen, welche Punkte OpenOlat für den Kursbaustein schon gespeichert hat.<br>
+**LTI 1.0 / 1.1:** über Basic Outcomes, nach dem LTI-Standard als Wert von 0 bis 1.<br>
 Bei allen LTI-Versionen übernimmt OpenOlat Punkte nur für Teilnehmer:innen des Kurses. Besitzer:innen und Betreuer:innen, die im Kurs nicht zugleich Teilnehmer:innen sind, erhalten keine Punkte.
 
 #### Skalierungsfaktor {: #scaling_factor}
 
-Der Skalierungsfaktor rechnet den Wert, den die Lernapplikation sendet, in die Punkte des Kurses um. OpenOlat multipliziert den gesendeten Wert mit dem Faktor. Der Standard ist "1".
-
-* **LTI 1.0 / 1.1:** Die Lernapplikation sendet einen Wert von 0 bis 1. Möchten Sie in OpenOlat maximal 10 Punkte vergeben, tragen Sie als Skalierungsfaktor "10" ein. Der Skalierungsfaktor ist damit zugleich die höchste Punktzahl des Kursbausteins.
-* **LTI 1.3:** OpenOlat übernimmt den Punktwert, den die Lernapplikation sendet, und multipliziert ihn mit dem Faktor. Die maximale Punktzahl, die die Lernapplikation mitsendet, verwendet OpenOlat dabei nicht, und der Kursbaustein hat keine höchste Punktzahl. Das gilt auch für vorkonfigurierte Tools. Sendet die Lernapplikation 7 von 10 Punkten, ergibt der Faktor "1" in OpenOlat 7 Punkte.
+Der Skalierungsfaktor rechnet den Wert, den die Lernapplikation sendet, in die Punkte des Kurses um. OpenOlat multipliziert den gesendeten Wert mit dem Faktor. Der Standard ist "1".<br>
+**LTI 1.0 / 1.1:** Die Lernapplikation sendet einen Wert von 0 bis 1. Möchten Sie in OpenOlat maximal 10 Punkte vergeben, tragen Sie als Skalierungsfaktor "10" ein. Der Skalierungsfaktor ist damit zugleich die höchste Punktzahl des Kursbausteins.<br>
+**LTI 1.3:** OpenOlat übernimmt den Punktwert, den die Lernapplikation sendet, und multipliziert ihn mit dem Faktor. Die maximale Punktzahl, die die Lernapplikation mitsendet, verwendet OpenOlat dabei nicht, und der Kursbaustein hat keine höchste Punktzahl. Das gilt auch für vorkonfigurierte Tools. Sendet die Lernapplikation 7 von 10 Punkten, ergibt der Faktor "1" in OpenOlat 7 Punkte.
 
 #### Notwendige Punktzahl für 'bestanden' {: #score_needed_to_pass}
 
@@ -156,6 +145,7 @@ Haben Kursbesitzer:innen unter `Kurs > Administration > Einstellungen > Tab "Bew
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Andere >](Course_Elements/Other/index.de.md)<br>
 [LTI Projekthomepage (IMS Global Learning Consortium) >](http://www.imsglobal.org/lti/)<br>
 [LTI 1.3 Integrationen >](../../manual_admin/administration/LTI_Integrations/index.de.md)<br>
 [LTI - Deep Linking >](../../manual_admin/administration/LTI_Deeplinking.de.md)<br>

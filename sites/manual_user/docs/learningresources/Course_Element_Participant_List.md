@@ -6,7 +6,7 @@ Name | Participant list
 ---------|----------
 Icon | :o_icon_o_cmembers_icon:
 Available since | Release 8.0
-Functional group | Communication and collaboration
+Functional group | [Communication and collaboration](Course_Elements/Communication_and_Collaboration/index.md)
 Purpose | List of all course participants, grouped by roles
 Assessable | no
 Specialty / Note |

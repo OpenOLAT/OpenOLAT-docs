@@ -6,7 +6,7 @@ Name | SCORM 1.2
 ---------|----------
 Icon | :o_icon_o_scorm_icon:
 Verfügbar seit | Release 7.1 oder früher
-Funktionsgruppe | Wissensvermittlung
+Funktionsgruppe | [Wissensvermittlung](Course_Elements/Knowledge_Transfer/index.de.md)
 Verwendungszweck | Integration von SCORM-Paketen, die mit anderen Autorenwerkzeugen erstellt wurden
 Bewertbar | ja
 Spezialität / Hinweis |

@@ -7,7 +7,7 @@ Name | Selbsttest
 ---------|----------
 Icon | :o_icon_o_iqself_icon:
 Verfügbar seit | Release 7.1 oder früher
-Funktionsgruppe | Wissensüberprüfung
+Funktionsgruppe | [Wissensüberprüfung](Course_Elements/Assessment/index.de.md)
 Verwendungszweck | Kursbaustein zum Einbinden einer Test-Lernressource in einen Kurs
 Bewertbar | ja
 Spezialität / Hinweis |  vorkonfigurierter Kursbaustein "Test"

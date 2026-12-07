@@ -6,7 +6,7 @@ Name | Form
 ---------|----------
 Icon | :o_icon_o_icon_form:
 Available since | Release 15.5 (OO-5338)
-Functional group | Assessment
+Functional group | [Assessment](Course_Elements/Assessment/index.md)
 Purpose | Course element for integration of learning resource "Form"
 Assessable | no
 Specialty / Note | 
@@ -100,6 +100,7 @@ With "Save and finish" participants submit the completed form. After that they c
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Assessment >](Course_Elements/Assessment/index.md)<br>
 [Course Element "Survey" >](../learningresources/Course_Element_Survey.md)<br>
 [Course Reminders >](../learningresources/Course_Reminders.md)<br>
 [How do I create a form learning resource? >](../../manual_how-to/create_a_form/create_a_form.md)<br>

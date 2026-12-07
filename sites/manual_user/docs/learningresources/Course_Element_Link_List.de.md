@@ -7,7 +7,7 @@ Name | Linkliste
 ---------|----------
 Icon | :o_icon_o_ll_icon:
 Verfügbar seit | Release 7.1 oder früher
-Funktionsgruppe | Andere
+Funktionsgruppe | [Andere](Course_Elements/Other/index.de.md)
 Verwendungszweck | Linksammlungen innerhalb der Kursstruktur (Kursmenü)
 Bewertbar | nein
 Spezialität / Hinweis |
@@ -28,6 +28,9 @@ Mit dem Plus-Symbol fügen Sie einen weiteren Link hinzu, mit dem Papierkorb-Sym
 ![Drei ausgefüllte Linkzeilen zeigen, wo URL, Fenstermodus, Titel und Beschreibung hingehören und wo Sie Links entfernen oder hinzufügen](assets/course_element_link_list_configuration_v1_de.png){ class="shadow lightbox" title="Tab Konfiguration der Linkliste im Kurseditor · 2026.11.03" }
 
 ## Weiterführende Informationen {: #further_information}
+
+**Auf dieser Seite erwähnt**<br>
+[Andere >](Course_Elements/Other/index.de.md)
 
 **Weiterführend**<br>
 [Kursbaustein "Externe Seite" >](../learningresources/Course_Element_External_Page.de.md)<br>

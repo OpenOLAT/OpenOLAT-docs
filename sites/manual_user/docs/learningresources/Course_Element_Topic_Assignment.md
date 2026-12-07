@@ -7,7 +7,7 @@ Name | Topic assignment
 ---------|----------
 Icon | :o_icon_o_projectbroker_icon:
 Available since | Release 7.1 or earlier
-Functional group | Other
+Functional group | [Other](Course_Elements/Other/index.md)
 Purpose | Announcement, selection and supervision of topics to be worked on by the course participants
 Assessable | no
 Specialty / Note |

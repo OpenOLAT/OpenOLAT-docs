@@ -6,7 +6,7 @@ Name | Einschreibung
 ---------|----------
 Icon | :o_icon_o_en_icon:
 Verfügbar seit | Release 7.1 oder früher
-Funktionsgruppe | Verwaltung und Organisation
+Funktionsgruppe | [Verwaltung und Organisation](Course_Elements/Administration_and_Organisation/index.de.md)
 Verwendungszweck | eigenständige Eintragung der Teilnehmer:innen in Gruppen
 Bewertbar | nein
 Spezialität / Hinweis |
@@ -44,6 +44,7 @@ Ist das Austragen im Kursbaustein erlaubt, tragen Sie sich am selben Ort mit "Au
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Verwaltung und Organisation >](Course_Elements/Administration_and_Organisation/index.de.md)<br>
 [Mitgliederverwaltung >](../learningresources/Members_management.de.md)<br>
 [Gruppenadministration >](../groups/Group_Administration/index.de.md)
 

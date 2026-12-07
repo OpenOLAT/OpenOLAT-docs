@@ -8,7 +8,7 @@ Name | Multiple checklists
 ---------|----------
 Icon | :o_icon_o_icon_wizard:
 Available since | Release 9.4 (OO-937)
-Functional group | Assessment
+Functional group | [Assessment](Course_Elements/Assessment/index.md)
 Purpose | Wizard that creates up to 12 checklists from a common template in one step
 Creates | per checklist: course element ["Check list"](Course_Element_Checklist.md), up to 12<br>for all checklists together: one course element ["Structure"](Course_Element_Structure.md)
 

@@ -7,7 +7,7 @@ Name | CP-Lerninhalt
 ---------|----------
 Icon | :o_icon_o_cp_icon:
 Verfügbar seit | Neuauflage mit Release 16.2
-Funktionsgruppe | Wissensvermittlung
+Funktionsgruppe | [Wissensvermittlung](Course_Elements/Knowledge_Transfer/index.de.md)
 Verwendungszweck | Anzeige von Lerninhalt im IMS-CP-Format
 Bewertbar | nein
 Spezialität / Hinweis |
@@ -58,6 +58,7 @@ Darunter folgen dieselben Felder wie im Tab "Anzeige Inhalt" des Kursbausteins "
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Wissensvermittlung >](Course_Elements/Knowledge_Transfer/index.de.md)<br>
 [Wie erstelle ich ein Content Package? (Schritt-für-Schritt-Anleitung) >](../../manual_how-to/content_package/content_package.de.md)<br>
 [Inhaltsdomäne >](../basic_concepts/Content_Domain.de.md)<br>
 [CP-Lerninhalt: Administration >](CP_Administration/index.de.md)<br>

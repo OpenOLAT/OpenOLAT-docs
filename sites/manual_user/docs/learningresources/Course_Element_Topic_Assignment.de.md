@@ -6,7 +6,7 @@ Name | Themenvergabe
 ---------|----------
 Icon | :o_icon_o_projectbroker_icon:
 Verfügbar seit | Release 7.1 oder früher
-Funktionsgruppe | Andere
+Funktionsgruppe | [Andere](Course_Elements/Other/index.de.md)
 Verwendungszweck | Ausschreibung, Auswahl und Betreuung von Themen zur Bearbeitung durch die Kursteilnehmer:innen
 Bewertbar | nein
 Spezialität / Hinweis |

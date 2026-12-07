@@ -7,7 +7,7 @@ Name | Practice
 ---------|----------
 Icon | :o_icon_o_practice_icon:
 Available since | Release 17.0
-Functional group | Assessment
+Functional group | [Assessment](Course_Elements/Assessment/index.md)
 Purpose | Knowledge transfer and self-examination. A defined number of questions must be answered. Questions that are not answered correctly are asked again and repeated according to the flashcard principle. 
 Assessable | no
 Specialty / Note | Practice questions can be managed in the question bank
@@ -20,7 +20,7 @@ Specialty / Note | Practice questions can be managed in the question bank
 
 The course element "Practice" works according to the principle of a flashcard. The subjects correspond to levels.
 
-![Flashcard box with three compartments for levels 1 to 3](assets/course_element_practice_flashcardfile_v1_de.png){ class="shadow lightbox" }
+![Flashcard box with three compartments for levels 1 to 3](assets/course_element_practice_flashcardfile_v1_de.png){ class="shadow lightbox" title="Flashcard box with compartments for the levels" }
 
 !!! info "Important"
 
@@ -76,10 +76,10 @@ After completion of a challenge, detailed statistics on the learning status as w
 
 As with all course elements, the author selects the course element Practice in the course menu for configuration. Especially in the **tab "Configuration"** you will find the setting options and settings.
 
-![Configuration tab of the course element Practice with the sections Resources, Criteria, Practice settings and Used questions](assets/course_element_practice_config_v2_de.png){ class="shadow lightbox" }
+![Configuration tab of the course element Practice with the sections Resources, Criteria, Practice settings and Questions used](assets/course_element_practice_config_v2_de.png){ class="shadow lightbox" title="Tab Configuration in the course editor" }
 
 
-### ![1](assets/1_green_24.png) Ressources {: #resources}
+### Resources {: #resources}
 
 In contrast to most other course elements, the course element Practice allows you to integrate **several learning resources**. The questions used in the course element Practice come from the question bank or test learning resources.
 
@@ -92,7 +92,7 @@ Currently there are 2 ways to insert questions into the course element Practice:
 Later modification or addition of questions is possible.
 
 
-### ![2](assets/2_green_24.png) Criteria {: #criteria}
+### Criteria {: #criteria}
 
 By defining criteria for taxonomy and metadata, the desired questions can be specifically filtered out.
 
@@ -101,7 +101,7 @@ By defining criteria for taxonomy and metadata, the desired questions can be spe
 * The following metadata options are available for filtering: test type, keyword, language, and level. (Filter criteria based on this metadata can also be combined.)
 
 
-### ![3](assets/3_green_24.png) Practice settings {: #practice_settings}
+### Practice settings {: #practice_settings}
 
 In the practice settings, the author determines:
 
@@ -111,7 +111,7 @@ In the practice settings, the author determines:
 * Number of challenges required as completion criteria
 
 
-### ![4](assets/4_green_24.png) Used questions {: #questions}
+### Questions used {: #questions}
 
 An overview displays all questions available for review based on the criteria (grouped by subject area/taxonomy).
 
@@ -131,7 +131,7 @@ An overview displays all questions available for review based on the criteria (g
 
 In the configuration of the course element, coaches can control which questions are included in the automatically assembled practice series.
 
-![Home screen of the course element Practice with a practice series and the challenge status](assets/course_element_practice_ueben1_v1_de.png){ class="shadow lightbox" }
+![Home screen of the course element Practice with a practice series and the challenge status](assets/course_element_practice_ueben1_v1_de.png){ class="shadow lightbox" title="Course element Practice in the course view" }
 
 The filtering is done by the author in the course editor through the settings in the "Criteria" section:
 
@@ -142,7 +142,7 @@ The filtering is done by the author in the course editor through the settings in
 
 In addition, the participants can also practice by subject area, which will be offered according to the pre-selection of the authors.
 
-![Practice selection by subject area with the question status per level](assets/course_element_practice_ueben_fachbereich_v1_de.png){ class="shadow lightbox" }
+![Practice selection by subject area with the question status per level](assets/course_element_practice_ueben_fachbereich_v1_de.png){ class="shadow lightbox" title="Practice selection of the given practices" }
 
 
 ### Self compiled exercises {: #self_compiled_exercises}
@@ -160,7 +160,7 @@ For individual practice according to their own needs, participants can therefore
 
 **Individual series**: Practice with a series of questions you put together yourself
 
-![Individual practice with the modes New questions, My mistakes and Individual series](assets/course_element_individual_practice_v1_de.png){ class="shadow lightbox" }
+![Individual practice with the modes New questions, My mistakes and Individual series](assets/course_element_individual_practice_v1_de.png){ class="shadow lightbox" title="Individual practice in the course element Practice" }
 
 
 ### Feedbacks {: #feedbacks}

@@ -7,10 +7,10 @@ Name | Selection
 ---------|----------
 Icon | :o_icon_o_icon_cns:
 Available since | Release 19.1
-Functional group | Other
+Functional group | [Other](Course_Elements/Other/index.md)
 Purpose | Selection of a certain number of course elements within the course structure (course menu) by the participants
 Assessable | no
-Specialty / Note | The course element can only be used in learning path courses.
+Specialty / Note | The course element can only be used in [learning path courses](Learning_path_course/index.md).
 
 
 

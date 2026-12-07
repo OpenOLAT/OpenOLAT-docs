@@ -6,7 +6,7 @@ Name | Video
 ---------|----------
 Icon | :o_icon_o_icon_video:
 Verfügbar seit | Release 10.5 (OO-725)
-Funktionsgruppe | Wissensvermittlung
+Funktionsgruppe | [Wissensvermittlung](Course_Elements/Knowledge_Transfer/index.de.md)
 Verwendungszweck | Anzeige von mp4-Dateien, inkl. der Ergänzungen in OpenOlat (Quizzes, Kommentare, Segmente, Annotationen, Kapitel, Poster, Untertitel)
 Bewertbar | nein
 Spezialität / Hinweis |

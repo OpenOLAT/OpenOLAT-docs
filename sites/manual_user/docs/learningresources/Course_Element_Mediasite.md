@@ -6,7 +6,7 @@ Name | Mediasite
 ---------|----------
 Icon | ![Icon of the course element Mediasite](assets/course_element_mediasite_icon.png){ class=size24  }
 Available since | Release 16
-Functional group | Knowledge transfer
+Functional group | [Knowledge transfer](Course_Elements/Knowledge_Transfer/index.md)
 Purpose | Presentation of Mediasite content
 Assessable | no
 Specialty / Note | A documentation can be found at [mediasite.com](https://mediasite.com).
@@ -83,6 +83,7 @@ If the course element uses a custom Mediasite server with LTI 1.3, it receives i
 
 ## Further information {: #further_information}
 
+[Knowledge transfer >](Course_Elements/Knowledge_Transfer/index.md)<br>
 [mediasite.com >](https://mediasite.com)<br>
 [External Tools: Overview >](../../manual_admin/administration/External_Tools_-_Administration/index.md)<br>
 [LTI - Deep Linking >](../../manual_admin/administration/LTI_Deeplinking.md)<br>

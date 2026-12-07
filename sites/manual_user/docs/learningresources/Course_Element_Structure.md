@@ -6,7 +6,7 @@ Name | Structure
 ---------|----------
 Icon | :o_icon_o_st_icon:
 Available since | Release 7.1 or earlier
-Functional group | Knowledge transfer
+Functional group | [Knowledge transfer](Course_Elements/Knowledge_Transfer/index.md)
 Purpose | Structuring of the menu into chapters, summary of the assessments of freely selected assessable course elements of the course
 Assessable | yes
 Specialty / Note | Generation of automatic overviews
@@ -44,7 +44,7 @@ In the course editor, the tabs of the structure element appear in this order:
   3. "Overview", "Score" only in the conventional course, and "HighScore": the tabs of the structure element itself, described on this page.
   4. "Reminders" only on the course root node, "Badges" only if the awarding of badges is activated.
 
-#### Tab Overview {: #overview}
+### Tab Overview {: #overview}
 
 You define the central settings in the "Overview" tab. You choose between four display modes for the element: the automatic overview, the automatic overview with preview, your own HTML page or the first visible subordinate course element.
 
@@ -57,11 +57,11 @@ You define the central settings in the "Overview" tab. You choose between four d
 
     If you have chosen your own HTML page and this contains links to graphics or other files stored in OpenOlat, you must select the option "Allow links in the entire storage folder" under "Security settings". You can also allow coaches to edit the HTML page without access to the course editor.
 
-#### Tab HighScore [:octicons-tag-16:{ title="from Release 11.3 (OO-2133)" }](https://track.frentix.com/issue/OO-2133) {: #highscore}
+### Tab HighScore [:octicons-tag-16:{ title="from Release 11.3 (OO-2133)" }](https://track.frentix.com/issue/OO-2133) {: #highscore}
 
 Here you can activate and configure the high score display. You can display a congratulation title, a winner's podium, a histogram as well as a highscore list. An anonymized representation is also possible here.
 
-#### Tab Badges {: #badges}
+### Tab Badges {: #badges}
 
 If the owner of the course has activated the awarding of badges under `Course > Administration > Settings > Assessment` in the section "Badges", the course editor shows the tab "Badges" for this course element. There you create a badge specifically for this course element.
 
@@ -85,7 +85,7 @@ The page [Learning path course - Course editor](../learningresources/Learning_pa
 
 The conventional course has three tabs on the structure element that do not exist in the learning path course: "Visibility", "Access" and "Score". The page [Course elements in the course editor](../learningresources/General_Configuration_of_Course_Elements.md#access) explains the tab "Visibility", this section explains the tabs "Score" and "Access".
 
-#### Tab Score  {: #score}
+### Tab Score  {: #score}
 
 !!! note "Can't find the «Score» tab?"
 
@@ -95,11 +95,11 @@ Conventional courses have the "Score" tab. Here the structure element adds up th
 
 Under "Configuration" you define what the structure element outputs: "Score", "Passed" and, only on the course root node, "Levels/Grading". For each selected output, the following settings appear below.
 
-##### Score calculation {: #score_calculation}
+### Score calculation {: #score_calculation}
 
 With "Sum", OpenOlat adds up the points of the selected course elements, with "Average" it calculates the average value. The average makes sense, for example, if all course elements have the same maximum number of points. Under "Total score of", an overview of all assessable course elements of your course appears. Select all or specific course elements. Course elements that do not (yet) contain an assessment are not taken into account in the calculation. OpenOlat shows the calculated value to the participants after the assessment under "Score".
 
-##### Calculation "Passed" {: #passed_calculation}
+### Calculation "Passed" {: #passed_calculation}
 
 Pass or fail can refer to a minimum score that you define, or to passing selected course elements. If you select "As of minimum score", enter the value under "Minimum score". It refers to the course elements selected under "Total score of": The course element Structure shows "Passed" if their total score is greater than or equal to the minimum score. If the [wizard "Multiple checklists"](Course_Element_Multiple_Checklists.md#step_structure) has created the structure element, the "Passed cut value" from the wizard appears here as the minimum score.
 
@@ -112,7 +112,7 @@ If you select "Adopt from course element", OpenOlat shows the assessable course 
 
     Under "Total score of" and "Relevant course element", OpenOlat offers all assessable course elements of the course, regardless of where they are located in the menu. A structure element can therefore show "Failed" although all course elements below it are passed: for example, if a test from another chapter is also selected as relevant. In case of unexpected results, first check the selected course elements in the "Score" tab.
 
-##### Calculation "Not passed" {: #failed_calculation}
+### Calculation "Not passed" {: #failed_calculation}
 
 It is also possible to calculate "Not passed". The selection list offers two variants:
 
@@ -135,7 +135,7 @@ For participants, the performance summary is as follows:
 
     Use distinct short titles for all of your assessable course elements to be able to clearly distinguish them in the tab "Score".
 
-##### When the configuration is read-only {: #score_read_only}
+### When the configuration is read-only {: #score_read_only}
 
 The configuration in the tab "Score" cannot always be changed right away. As soon as assessments exist for the structure element, OpenOlat displays the whole area "Combined assessment" in the tab "Score" as read-only, that is the calculation of the score and of the passed status. [:octicons-tag-16:{ title="from Release 20.3.7 / 21.0.1 (OO-9646)" }](https://track.frentix.com/issue/OO-9646) [:octicons-tag-16:{ title="from Release 21.1 (OO-9647)" }](https://track.frentix.com/issue/OO-9647)
 
@@ -145,14 +145,14 @@ With the button "Enable edit mode" in the message above this area, you make the 
 
     In the learning path course, OpenOlat protects existing assessments differently. There the course assessment under `Course > Administration > Settings > Assessment` takes over the role of the tab "Score". If participants have already been assessed, this form is not read-only: instead OpenOlat opens the dialog "Save settings" when you save. With "Apply & recalculate" OpenOlat saves your changes and recalculates the assessments, with "Discard" it discards your changes.
 
-##### Recalculation when publishing {: #recalculation_on_publish}
+### Recalculation when publishing {: #recalculation_on_publish}
 
 If you publish a change that includes a structure element or the course root node, OpenOlat immediately recalculates the assessments of all affected participants: score, success status and, if a grading is configured, the grade. The evidence of achievement is updated as well.
 
 Coaches therefore see a consistent state directly after publishing. The participants do not have to open the course for this. The recalculation runs in the background, no manual action is needed.
 
 
-#### Tab Access {: #access}
+### Tab Access {: #access}
 
 In conventional courses, you protect the course element "Structure" and thus its subordinate course elements with a password. To do so, tick the box "Password" and enter the code you want.
 

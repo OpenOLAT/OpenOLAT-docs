@@ -6,7 +6,7 @@ Name | Externe Seite
 ---------|----------
 Icon | :o_icon_o_tu_icon:
 Verfügbar seit | Neuauflage mit Release 18
-Funktionsgruppe | Andere
+Funktionsgruppe | [Andere](Course_Elements/Other/index.de.md)
 Verwendungszweck | Anzeige von externen Webinhalten innerhalb eines OpenOlat-Kurses und Einbinden ins Kursmenü
 Bewertbar | nein
 Spezialität / Hinweis | Systemadministrator:innen schalten den Kursbaustein in der System-Administration ein. frentix empfiehlt den Einsatz nicht.
@@ -52,20 +52,14 @@ Im Pflichtfeld "URL" geben Sie die Webseite an, auf der die gewünschten externe
 
 #### Darstellung konfigurieren {: #display}
 
-Für die Darstellung wählen Sie eine von drei Optionen:
-
-*  **Eingebettet (Quelle verborgen):** OpenOlat ruft die externe Seite ab und zeigt sie in einem sog. «iframe» im Kursfenster an. Die Internet-Adresse der externen Seite ist für Teilnehmende nicht sichtbar. Damit die Seite vollständig auf diesem Weg angezeigt wird, dürfen die eingebundenen HTML-Seiten Ressourcen wie Bilder, Videos oder Links nur mit relativen Pfaden wie "bilder/foto.png" ansprechen. Inhalte hinter absoluten Pfaden wie "https://..." oder hinter Pfaden, die mit einem Schrägstrich beginnen, wie "/public", lädt der Browser der Teilnehmenden direkt bei der externen Seite; deren Adresse wird dabei sichtbar.<br>
-Beim Speichern ruft OpenOlat die Adresse testweise auf. Erreicht OpenOlat die Seite nicht, erscheint beim Feld "URL" die Meldung "Unerreichbare URL". Ursache ist entweder eine Seite, die nicht antwortet, oder eine Adresse im lokalen Netz, die der Schutz "SSRF Mitigation" der System-Administration abweist. Weist der Schutz die Adresse erst beim Aufruf im Kurs ab, zeigt der Kursbaustein statt der Seite nur "Error". Eine Adresse aus dem lokalen Netz lässt sich nur über eine Ausnahme in der Serverkonfiguration freigeben, siehe [Sicherheit](../../manual_admin/administration/Login_Security.de.md#ssrf). [:octicons-tag-16:{ title="ab Release 21.1 (OO-9310)" }](https://track.frentix.com/issue/OO-9310)
-
-*  **Eingebettet (Quelle sichtbar):** Der Browser der Teilnehmenden ruft die externe Seite direkt ab und zeigt sie ebenfalls in einem «iframe» an. Wer den Quellcode der OpenOlat-Seite ansieht, findet darin die Internet-Adresse der externen Seite. OpenOlat ruft die Adresse beim Speichern nicht auf.
-
-*  **Neues Browser-Fenster (Quelle sichtbar):** Der Kursbaustein zeigt eine Schaltfläche, die die externe Seite in einem neuen Browser-Fenster öffnet. OpenOlat ruft die Adresse beim Speichern nicht auf.
-
-Eingebettete Frames («iframe») verhalten sich wie eigene Browser-Fenster, die jedoch Bestandteil der HTML-Seite des Ursprungsfensters sind.
-
-Vorteil von «iframe»: Sie können beliebige Inhalte (komplexe Webseiten in verschachtelten Frames, mathML etc.) in OpenOlat anzeigen lassen.
-
-Nachteil von «iframe»: Die Inhalte erscheinen unter Umständen mit eigenen Scroll-Balken.
+Für die Darstellung wählen Sie eine von drei Optionen. Die ersten beiden zeigen die Seite in einem «iframe».<br>
+Eingebettete Frames («iframe») verhalten sich wie eigene Browser-Fenster, die jedoch Bestandteil der HTML-Seite des Ursprungsfensters sind.<br>
+Vorteil von «iframe»: Sie können beliebige Inhalte (komplexe Webseiten in verschachtelten Frames, mathML etc.) in OpenOlat anzeigen lassen.<br>
+Nachteil von «iframe»: Die Inhalte erscheinen unter Umständen mit eigenen Scroll-Balken.<br>
+**Eingebettet (Quelle verborgen):** OpenOlat ruft die externe Seite ab und zeigt sie in einem sog. «iframe» im Kursfenster an. Die Internet-Adresse der externen Seite ist für Teilnehmende nicht sichtbar. Damit die Seite vollständig auf diesem Weg angezeigt wird, dürfen die eingebundenen HTML-Seiten Ressourcen wie Bilder, Videos oder Links nur mit relativen Pfaden wie "bilder/foto.png" ansprechen. Inhalte hinter absoluten Pfaden wie "https://..." oder hinter Pfaden, die mit einem Schrägstrich beginnen, wie "/public", lädt der Browser der Teilnehmenden direkt bei der externen Seite; deren Adresse wird dabei sichtbar.<br>
+Bei dieser Option ruft OpenOlat die Adresse beim Speichern testweise auf. Erreicht OpenOlat die Seite nicht, erscheint beim Feld "URL" die Meldung "Unerreichbare URL". Ursache ist entweder eine Seite, die nicht antwortet, oder eine Adresse im lokalen Netz, die der Schutz "SSRF Mitigation" der System-Administration abweist. Weist der Schutz die Adresse erst beim Aufruf im Kurs ab, zeigt der Kursbaustein statt der Seite nur "Error". Eine Adresse aus dem lokalen Netz lässt sich nur über eine Ausnahme in der Serverkonfiguration freigeben, siehe [Sicherheit](../../manual_admin/administration/Login_Security.de.md#ssrf). [:octicons-tag-16:{ title="ab Release 21.1 (OO-9310)" }](https://track.frentix.com/issue/OO-9310)<br>
+**Eingebettet (Quelle sichtbar):** Der Browser der Teilnehmenden ruft die externe Seite direkt ab und zeigt sie ebenfalls in einem «iframe» an. Wer den Quellcode der OpenOlat-Seite ansieht, findet darin die Internet-Adresse der externen Seite. OpenOlat ruft die Adresse beim Speichern nicht auf.<br>
+**Neues Browser-Fenster (Quelle sichtbar):** Der Kursbaustein zeigt eine Schaltfläche, die die externe Seite in einem neuen Browser-Fenster öffnet. OpenOlat ruft die Adresse beim Speichern nicht auf.
 
 !!! tip "Wählen Sie die Variante nach Anzeige und Risiko"
 
@@ -89,6 +83,7 @@ Diese Option steht nur bei der Darstellung "Eingebettet (Quelle verborgen)" zur 
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Andere >](Course_Elements/Other/index.de.md)<br>
 [Inhaltsdomäne >](../basic_concepts/Content_Domain.de.md)<br>
 [Kursbaustein "Linkliste" >](Course_Element_Link_List.de.md)<br>
 [Modul Externe Seite >](../../manual_admin/administration/Modules_External_Page.de.md)<br>

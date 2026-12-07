@@ -6,7 +6,7 @@ Name | Survey
 ---------|----------
 Icon | :o_icon_o_survey_icon:
 Available since | Release 13.0 (OO-3676)
-Functional group | Assessment
+Functional group | [Assessment](Course_Elements/Assessment/index.md)
 Purpose | Course element for integration of learning resource "form"
 Assessable | no
 Specialty / Note | 
@@ -43,7 +43,7 @@ In the tabs "Title and description" and "Layout" you store general descriptions 
 
 Conventional courses have the tabs "Visibility" and "Access" instead. There you define who sees and edits the course element.
 
-#### Tab "Survey" {: #survey}
+### Tab "Survey" {: #survey}
 
 In the tab "Survey" you configure the survey. In the first step, you select an existing form or create a new one. As long as no form is selected, the tab offers three options:
 

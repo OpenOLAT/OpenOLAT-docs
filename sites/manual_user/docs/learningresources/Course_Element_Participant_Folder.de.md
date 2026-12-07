@@ -6,7 +6,7 @@ Name | Teilnehmer:innen Ordner
 ---------|----------
 Icon | :o_icon_o_pf_icon:
 Verfügbar seit | aktualisiert in Release 18.0
-Funktionsgruppe | Kommunikation und Kollaboration
+Funktionsgruppe | [Kommunikation und Kollaboration](Course_Elements/Communication_and_Collaboration/index.de.md)
 Verwendungszweck | Dateiaustausch zwischen Teilnehmenden und Betreuenden (je Teilnehmer:in ein Abgabeordner und ein Rückgabeordner)
 Bewertbar | ja
 Spezialität / Hinweis |

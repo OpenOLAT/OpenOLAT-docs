@@ -7,7 +7,7 @@ Name | JupyterHub
 ---------|----------
 Icon | ![JupyterHub Icon](assets/course_element_jupyterhub_icon.png){ class=size24 }
 Available since | Release 18
-Functional group | Knowledge transfer
+Functional group | [Knowledge transfer](Course_Elements/Knowledge_Transfer/index.md)
 Purpose | Provision of Jupyter images
 Assessable | no
 Specialty / Note | Beta version
@@ -31,6 +31,7 @@ Depending on how the hub is set up, the tab also shows an "Info text", the butto
 
 ## Further information {: #further_information}
 
+[Knowledge transfer >](Course_Elements/Knowledge_Transfer/index.md)<br>
 [External Tools: Overview >](../../manual_admin/administration/External_Tools_-_Administration/index.md)<br>
 [Jupyter.org >](https://jupyter.org/hub)<br>
 [Course elements at a glance >](Course_Elements/index.md)<br>

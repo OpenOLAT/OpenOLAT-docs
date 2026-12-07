@@ -6,7 +6,7 @@ Name | Übung
 ---------|----------
 Icon | :o_icon_o_practice_icon:
 Verfügbar seit | Release 17.0
-Funktionsgruppe | Wissensüberprüfung
+Funktionsgruppe | [Wissensüberprüfung](Course_Elements/Assessment/index.de.md)
 Verwendungszweck | Wissenstransfer und Selbstüberprüfung. Es muss eine definierte Anzahl von Fragen beantwortet werden. Nicht korrekt beantwortete Fragen werden nach dem Lernkarten-Prinzip erneut abgefragt und wiederholt. 
 Bewertbar | Nein
 Spezialität / Hinweis | Übungsfragen können im Fragenpool verwaltet werden
@@ -19,7 +19,7 @@ Spezialität / Hinweis | Übungsfragen können im Fragenpool verwaltet werden
 
 Der Kursbaustein "Übung" funktioniert nach dem Prinzip einer Lernkartei. Die Fächer entsprechen Levels.
 
-![Lernkartei mit drei Fächern für die Levels 1 bis 3](assets/course_element_practice_flashcardfile_v1_de.png){ class="shadow lightbox" }
+![Lernkartei mit drei Fächern für die Levels 1 bis 3](assets/course_element_practice_flashcardfile_v1_de.png){ class="shadow lightbox" title="Lernkartei mit Fächern für die Levels" }
 
 !!! info "Wichtig"
 
@@ -79,10 +79,10 @@ Nach Abschluss einer Challenge sind neben der Einordnung in Ranglisten detaillie
 
 Wie bei allen Kursbausteinen wird zur Konfiguration vom Autor der Kursbaustein Übung im Kursmenü ausgewählt. Vor allem im **Tab "Konfiguration"** finden sich dann die Einstellmöglichkeiten und Settings.
 
-![Tab Konfiguration des Kursbausteins Übung mit den Abschnitten Ressourcen, Kriterien, Übungssettings und Verwendete Fragen](assets/course_element_practice_config_v2_de.png){ class="shadow lightbox" }
+![Tab Konfiguration des Kursbausteins Übung mit den Abschnitten Ressourcen, Kriterien, Übungssettings und Verwendete Fragen](assets/course_element_practice_config_v2_de.png){ class="shadow lightbox" title="Tab Konfiguration im Kurseditor" }
 
 
-### ![1](assets/1_green_24.png) Ressourcen {: #resources}
+### Ressourcen {: #resources}
 
 Im Unterschied zu den meisten anderen Kursbausteinen, können im Kursbaustein Übung **mehrere Lernressourcen** eingebunden werden. Die im Kursbaustein Übung verwendeten Fragen entstammen dem Fragenpool oder Test-Lernressourcen. 
 
@@ -95,7 +95,7 @@ Aktuell gibt es 2 Möglichkeiten, Fragen in den Kursbaustein Übung einzufügen:
 Späteres Ändern oder Hinzufügen von Fragen ist möglich.
 
 
-### ![2](assets/2_green_24.png) Kriterien {: #criteria}
+### Kriterien {: #criteria}
 
 Durch die Festlegung von Kriterien für Fachbereiche (Taxonomie) und Metadaten lassen sich gezielt die gewünschten Fragen herausfiltern.
 
@@ -104,7 +104,7 @@ Durch die Festlegung von Kriterien für Fachbereiche (Taxonomie) und Metadaten l
 * Für die Filterung nach Metadaten können gewählt werden: Testart, Schlagwort, Sprache und Level. (Filterkriterien mit diesen Metadaten können auch kombiniert werden.)
 
 
-### ![3](assets/3_green_24.png) Übungssettings {: #practice_settings}
+### Übungssettings {: #practice_settings}
 
 In den Übungssettings wird von den Autor:innen festgelegt:
 
@@ -114,7 +114,7 @@ In den Übungssettings wird von den Autor:innen festgelegt:
 * Anzahl Challenges, deren Abschluss als Erledigungskriterium für den Kursbaustein erforderlich sind
 
 
-### ![4](assets/4_green_24.png) Verwendete Fragen {: #questions}
+### Verwendete Fragen {: #questions}
 
 In einer Übersicht sind alle gemäss der Kriterien zur Verfügung stehenden Fragen zur Kontrolle angezeigt (nach Fachbereichen/Taxonomie gruppiert).
 
@@ -135,7 +135,7 @@ In einer Übersicht sind alle gemäss der Kriterien zur Verfügung stehenden Fra
 
 Betreuer:innen können in der Konfiguration des Kursbausteins steuern, welche Fragen die automatisch zusammengesetzten Übungsserien enthalten.
 
-![Startseite des Kursbausteins Übung mit Übungsserie und Stand der Challenges](assets/course_element_practice_ueben1_v1_de.png){ class="shadow lightbox" }
+![Startseite des Kursbausteins Übung mit Übungsserie und Stand der Challenges](assets/course_element_practice_ueben1_v1_de.png){ class="shadow lightbox" title="Kursbaustein Übung in der Kursansicht" }
 
 Die Filterung nimmt der/die Autorin vor im Kurseditor durch die Einstellungen im Abschnitt "Kriterien":
 
@@ -146,7 +146,7 @@ Die Filterung nimmt der/die Autorin vor im Kurseditor durch die Einstellungen im
 
 Ausserdem können die Teilnehmer:innen auch nach Fachbereich üben, die entsprechend der Vorauswahl der Autor:innen angeboten werden.
 
-![Übungsauswahl nach Fachbereich mit dem Stand der Fragen pro Level](assets/course_element_practice_ueben_fachbereich_v1_de.png){ class="shadow lightbox" }
+![Übungsauswahl nach Fachbereich mit dem Stand der Fragen pro Level](assets/course_element_practice_ueben_fachbereich_v1_de.png){ class="shadow lightbox" title="Übungsauswahl der vorgegebenen Übungen" }
 
 
 ### Selbst zusammengestellte Übungen {: #self_compiled_exercises}
@@ -164,7 +164,7 @@ Für das individuelle Üben nach eigenen Bedürfnissen können die Teilnehmer:in
 
 **Eigene Serie**: Üben mit einer selbst zusammengestellten Fragenserie
 
-![Individuelles Üben mit den Modi Neue Fragen, Meine Fehler und Eigene Serie](assets/course_element_individual_practice_v1_de.png){ class="shadow lightbox" }
+![Individuelles Üben mit den Modi Neue Fragen, Meine Fehler und Eigene Serie](assets/course_element_individual_practice_v1_de.png){ class="shadow lightbox" title="Individuelles Üben im Kursbaustein Übung" }
 
 
 ### Feedbacks {: #feedbacks}

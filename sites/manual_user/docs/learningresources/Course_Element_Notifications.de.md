@@ -7,7 +7,7 @@ Name | Mitteilungen
 ---------|----------
 Icon | :o_icon_o_infomsg_icon:
 Verfügbar seit | Neuauflage mit Release 18
-Funktionsgruppe | Verwaltung und Organisation
+Funktionsgruppe | [Verwaltung und Organisation](Course_Elements/Administration_and_Organisation/index.de.md)
 Verwendungszweck | Mitteilungen innerhalb der Kursstruktur (Kursmenü)
 Bewertbar | nein
 Spezialität / Hinweis | Heisst in der englischen Oberfläche "Info messages"

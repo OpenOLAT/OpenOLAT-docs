@@ -6,7 +6,7 @@ Name | Blog
 ---------|----------
 Icon | :o_icon_o_blog_icon:
 Available since | Release 8.0
-Functional group | Knowledge transfer
+Functional group | [Knowledge transfer](Course_Elements/Knowledge_Transfer/index.md)
 Purpose | Information of participants about current topics
 Assessable | no
 Specialty / Note | 
@@ -42,6 +42,7 @@ You define who moderates the blog and who creates entries in the same tab in the
 
 ## Further information {: #further_information}
 
+[Knowledge transfer >](Course_Elements/Knowledge_Transfer/index.md)<br>
 [Create a blog >](../learningresources/Blog_Create.md)<br>
 [How do I create a blog? >](../../manual_how-to/blog/blog.md)<br>
 [Configure a blog in the course element >](../learningresources/Blog_Configuration.md)<br>

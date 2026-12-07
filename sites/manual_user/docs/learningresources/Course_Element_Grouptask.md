@@ -7,7 +7,7 @@ Name | Group task
 ---------|----------
 Icon | :o_icon_o_gta_icon:
 Available since | Release 10.3 (OO-991)
-Functional group | Assessment
+Functional group | [Assessment](Course_Elements/Assessment/index.md)
 Purpose | Modeling of complex task workflows with configurable substeps such as submission of solution documents, feedback and revision loop, provision of sample solution and assessment
 Assessable | yes
 Specialty / Note | similar to course element Task
@@ -57,6 +57,7 @@ All decisions and submissions in the workflow apply to the whole group. Therefor
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Assessment >](Course_Elements/Assessment/index.md)<br>
 [Course Element "Task" >](Course_Element_Task/index.md)<br>
 [Course elements at a glance >](Course_Elements/index.md)<br>
 [Supervise a task >](Course_Element_Task/Task_Coaching.md)<br>

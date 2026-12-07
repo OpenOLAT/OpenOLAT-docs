@@ -7,7 +7,7 @@ Name | Videoaufgabe
 ---------|----------
 Icon | ![Videoaufgabe Icon](assets/course_element_videotask_icon.png){ class=size24  }
 Verfügbar seit | Release 17.2
-Funktionsgruppe | Wissensüberprüfung
+Funktionsgruppe | [Wissensüberprüfung](Course_Elements/Assessment/index.de.md)
 Verwendungszweck | ermöglicht Beurteilungsaufgaben in einem Video
 Bewertbar | ja
 Spezialität / Hinweis | Zusätzliche im Video enthaltene Quizzes sind nicht bewertbar

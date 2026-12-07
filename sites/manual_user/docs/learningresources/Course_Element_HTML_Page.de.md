@@ -6,7 +6,7 @@ Name | HTML-Seite
 ---------|----------
 Icon | :o_icon_o_sp_icon:
 Verfügbar seit | Neuauflage mit Release 18
-Funktionsgruppe | Andere
+Funktionsgruppe | [Andere](Course_Elements/Other/index.de.md)
 Verwendungszweck | Darstellung verschiedener Inhalte (Texte, Bilder, Videos) innerhalb einer HTML-Seite
 Bewertbar | nein
 Spezialität / Hinweis | Für die Einbindung von Office-Dokumenten nutzen Sie bitte den Kursbaustein "Dokument". frentix empfiehlt den Einsatz nur mit separater Adresse für Inhalte ([Inhaltsdomäne](../basic_concepts/Content_Domain.de.md)).
@@ -295,6 +295,7 @@ Wie Sie ihn nutzen und was er anlegt, steht unter [Assistent "Mehrere HTML-Seite
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Andere >](Course_Elements/Other/index.de.md)<br>
 [Ablageordner >](../learningresources/Storage_folder.de.md)<br>
 [Inhaltsdomäne >](../basic_concepts/Content_Domain.de.md)<br>
 [Mitgliederverwaltung >](../learningresources/Members_management.de.md)<br>

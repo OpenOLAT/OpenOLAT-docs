@@ -6,7 +6,7 @@ Name | vitero
 ---------|----------
 Icon | :o_icon_o_vitero_icon:
 Available since | Release 8.0
-Functional group | Communication and collaboration
+Functional group | [Communication and collaboration](Course_Elements/Communication_and_Collaboration/index.md)
 Purpose | Integration of the vitero web conferencing software
 Assessable | no
 Specialty / Note | Commercial software, licence and server hosting required

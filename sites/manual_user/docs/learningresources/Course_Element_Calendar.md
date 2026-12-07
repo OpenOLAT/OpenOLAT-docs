@@ -6,7 +6,7 @@ Name | Calendar
 ---------|----------
 Icon | :o_icon_o_cal_icon:
 Available since | Release 7.1 or earlier
-Functional group | Administration and organisation
+Functional group | [Administration and organisation](Course_Elements/Administration_and_Organisation/index.md)
 Purpose | Embedding the course calendar into the course structure (course menu)
 Assessable | no
 Specialty / Note |
@@ -37,6 +37,7 @@ In many courses, especially in [learning path courses](Learning_path_course/inde
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Administration and organisation >](Course_Elements/Administration_and_Organisation/index.md)<br>
 [Toolbar >](Course_Settings_Toolbar.md)<br>
 [User tools: Calendar >](../personal_menu/Calendar.md)<br>
 [Learning path course - Overview >](Learning_path_course/index.md)

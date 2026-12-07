@@ -7,7 +7,7 @@ Name | Video Task
 ---------|----------
 Icon | ![Video Task Icon](assets/course_element_videotask_icon.png){ class=size24 }
 Available since | Release 17.2
-Functional group | Assessment
+Functional group | [Assessment](Course_Elements/Assessment/index.md)
 Purpose | Enables assessment tasks in a video
 Assessable | yes
 Specialty / Note | Additional quizzes included in the video are not assessable

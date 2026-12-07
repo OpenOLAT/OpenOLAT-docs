@@ -7,7 +7,7 @@ Name | Link list
 ---------|----------
 Icon | :o_icon_o_ll_icon:
 Available since | Release 7.1 or earlier
-Functional group | Other
+Functional group | [Other](Course_Elements/Other/index.md)
 Purpose | Link collections within the course structure (course menu)
 Assessable | no
 Specialty / Note |
@@ -28,6 +28,9 @@ With the plus icon you add another link, with the trash icon you remove a link.
 ![Three filled-in link rows show where URL, window mode, title and description go and where you remove or add links](assets/course_element_link_list_configuration_v1_en.png){ class="shadow lightbox" title="Tab Configuration of the link list in the course editor · 2026.11.03" }
 
 ## Further information {: #further_information}
+
+**Mentioned on this page**<br>
+[Other >](Course_Elements/Other/index.md)
 
 **Further reading**<br>
 [Course Element "External page" >](../learningresources/Course_Element_External_Page.md)<br>

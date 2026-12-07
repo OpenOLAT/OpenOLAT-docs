@@ -6,7 +6,7 @@ Name | External page
 ---------|----------
 Icon | :o_icon_o_tu_icon:
 Available since | New edition with release 18
-Functional group | Other
+Functional group | [Other](Course_Elements/Other/index.md)
 Purpose | Display external web content within an OpenOlat course and integration in the course menu
 Assessable | no
 Specialty / Note | System administrators switch the course element on in the system administration. frentix does not recommend its use.
@@ -52,20 +52,14 @@ In the mandatory field "URL" you indicate the web page on which the desired exte
 
 #### Configure display {: #display}
 
-For the display, you choose one of three options:
-
-*  **Embedded (source hidden):** OpenOlat calls up the external page and displays it in a so-called «iframe» in the course window. The external page's Internet address is not visible to participants. For the page to be displayed completely this way, the embedded HTML pages may only address resources such as images, videos or links with relative paths such as "images/photo.png". Content behind absolute paths such as "https://..." or behind paths that start with a slash, such as "/public", is loaded by the participants' browser directly from the external page; its address becomes visible in the process.<br>
-When you save, OpenOlat calls the address as a test. If OpenOlat cannot reach the page, the message "Unreachable URL" appears at the "URL" field. The cause is either a page that does not respond, or an address in the local network that the "SSRF mitigation" protection of the system administration rejects. If the protection only rejects the address when the page is called up in the course, the course element shows only "Error" instead of the page. An address from the local network can only be allowed through an exception in the server configuration, see [Security](../../manual_admin/administration/Login_Security.md#ssrf). [:octicons-tag-16:{ title="from Release 21.1 (OO-9310)" }](https://track.frentix.com/issue/OO-9310)
-
-*  **Embedded (source visible):** The participants' browser calls up the external page directly and also displays it in an «iframe». Whoever looks at the source code of the OpenOlat page finds the external page's Internet address in it. OpenOlat does not call the address when you save.
-
-*  **New browser window (source visible):** The course element displays a button that opens the external page in a new browser window. OpenOlat does not call the address when you save.
-
-Embedded frames («iframe») resemble single browser windows, however, they are part of the initial window's HTML page.
-
-Advantage of using an «iframe»: you can show any content in OpenOlat (e.g. complex web pages in nested frames, mathML etc.).
-
-Disadvantage of using an «iframe»: your content might appear along with its own scroll bar.
+For the display, you choose one of three options. The first two show the page in an «iframe».<br>
+Embedded frames («iframe») resemble single browser windows, however, they are part of the initial window's HTML page.<br>
+Advantage of using an «iframe»: you can show any content in OpenOlat (e.g. complex web pages in nested frames, mathML etc.).<br>
+Disadvantage of using an «iframe»: your content might appear along with its own scroll bar.<br>
+**Embedded (source hidden):** OpenOlat calls up the external page and displays it in a so-called «iframe» in the course window. The external page's Internet address is not visible to participants. For the page to be displayed completely this way, the embedded HTML pages may only address resources such as images, videos or links with relative paths such as "images/photo.png". Content behind absolute paths such as "https://..." or behind paths that start with a slash, such as "/public", is loaded by the participants' browser directly from the external page; its address becomes visible in the process.<br>
+With this option, OpenOlat calls the address as a test when you save. If OpenOlat cannot reach the page, the message "Unreachable URL" appears at the "URL" field. The cause is either a page that does not respond, or an address in the local network that the "SSRF mitigation" protection of the system administration rejects. If the protection only rejects the address when the page is called up in the course, the course element shows only "Error" instead of the page. An address from the local network can only be allowed through an exception in the server configuration, see [Security](../../manual_admin/administration/Login_Security.md#ssrf). [:octicons-tag-16:{ title="from Release 21.1 (OO-9310)" }](https://track.frentix.com/issue/OO-9310)<br>
+**Embedded (source visible):** The participants' browser calls up the external page directly and also displays it in an «iframe». Whoever looks at the source code of the OpenOlat page finds the external page's Internet address in it. OpenOlat does not call the address when you save.<br>
+**New browser window (source visible):** The course element displays a button that opens the external page in a new browser window. OpenOlat does not call the address when you save.
 
 !!! tip "Choose the variant by display and risk"
 
@@ -88,6 +82,7 @@ This option is only available with the display "Embedded (source hidden)". It su
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Other >](Course_Elements/Other/index.md)<br>
 [Content domain >](../basic_concepts/Content_Domain.md)<br>
 [Course Element "Link list" >](Course_Element_Link_List.md)<br>
 [Module External page >](../../manual_admin/administration/Modules_External_Page.md)<br>

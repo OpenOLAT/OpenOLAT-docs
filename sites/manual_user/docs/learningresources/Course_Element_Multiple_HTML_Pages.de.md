@@ -8,7 +8,7 @@ Name | Mehrere HTML-Seiten
 ---------|----------
 Icon | :o_icon_o_icon_wizard:
 Verfügbar seit | Release 8.0 (2011)
-Funktionsgruppe | Andere
+Funktionsgruppe | [Andere](Course_Elements/Other/index.de.md)
 Verwendungszweck | Assistent, der aus Dateien des Ablageordners in einem Schritt mehrere Kursbausteine "HTML-Seite" anlegt
 Legt an | je ausgewählte Datei: Kursbaustein ["HTML-Seite"](Course_Element_HTML_Page.de.md)<br>je ausgewählten Ordner: Kursbaustein ["Struktur"](Course_Element_Structure.de.md)
 
@@ -53,6 +53,7 @@ Wie Sie Inhalt und Anzeige der angelegten Seiten ändern, steht unter [Kursbaust
 
 **Auf dieser Seite erwähnt**<br>
 [Kursbaustein "Struktur" >](Course_Element_Structure.de.md)<br>
+[Andere >](Course_Elements/Other/index.de.md)<br>
 [Kursbaustein "HTML-Seite" >](Course_Element_HTML_Page.de.md)<br>
 [Mitgliederverwaltung >](../learningresources/Members_management.de.md)<br>
 [Ablageordner >](../learningresources/Storage_folder.de.md)<br>

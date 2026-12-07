@@ -6,7 +6,7 @@ Name | Themenbörse
 ---------|----------
 Icon | :o_icon_o_icon_topicbroker:
 Verfügbar seit | Release 19
-Funktionsgruppe | Verwaltung und Organisation
+Funktionsgruppe | [Verwaltung und Organisation](Course_Elements/Administration_and_Organisation/index.de.md)
 Verwendungszweck | faire Verteilung von Themen auf die Teilnehmer:innen nach ihren Prioritäten
 Bewertbar | nein
 Spezialität / Hinweis | In der Themenbörse ordnen die Teilnehmer:innen ihre Themenwünsche nach Prioritäten, und OpenOlat bildet daraus nach Ende des Auswahlzeitraums die Zuteilungen. Auch im Kursbaustein ["Themenvergabe"](Course_Element_Topic_Assignment.de.md) wählen Teilnehmer:innen je nach Konfiguration mehrere Themen, im Kursbaustein ["Einschreibung"](Course_Element_Enrolment.de.md) mehrere Gruppen, wenn "Mehrere Eintragungen erlauben" angehakt ist. Dort schreiben sie sich aber mit ihrer Wahl selbst ein, ohne Prioritäten.

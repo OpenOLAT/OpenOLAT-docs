@@ -7,7 +7,7 @@ Name | Liste der Teilnehmer:innen
 ---------|----------
 Icon | :o_icon_o_cmembers_icon:
 Verfügbar seit | Release 8.0
-Funktionsgruppe | Kommunikation und Kollaboration
+Funktionsgruppe | [Kommunikation und Kollaboration](Course_Elements/Communication_and_Collaboration/index.de.md)
 Verwendungszweck | Liste aller Kursmitglieder, gruppiert nach Rollen
 Bewertbar | nein
 Spezialität / Hinweis |

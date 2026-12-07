@@ -6,7 +6,7 @@ Name | Folder
 ---------|----------
 Icon | :o_icon_o_bc_icon:
 Available since | New edition with release 19.0 (OO-7490)
-Functional group | Knowledge transfer
+Functional group | [Knowledge transfer](Course_Elements/Knowledge_Transfer/index.md)
 Purpose | Provision of files for download (e.g. material for the course)
 Assessable | no
 Specialty / Note | A similar course element is the course element "Participant folder".
@@ -64,24 +64,19 @@ Here you determine how the course element is marked as "completed" in the course
 
 #### Select folder {: #select_folder}
 
-In the tab "Folder configuration" you define under "File destination" *where* the files of this folder are stored in the storage folder of the course. OpenOlat either creates a new folder automatically, or you select an existing folder in the storage folder of the course.
-
-With the option "Automatically generated folder", OpenOlat creates the subfolder "_courseelementdata" in the storage folder of the course and in it a subfolder with the name of the course element, along the course structure. OpenOlat saves all files of the course element there. You open the storage folder via `Course > Administration > Files > Storage folder`.
-
+In the tab "Folder configuration" you define under "File destination" *where* the files of this folder are stored in the storage folder of the course. OpenOlat either creates a new folder automatically, or you select an existing folder in the storage folder of the course.<br>
+With the option "Automatically generated folder", OpenOlat creates the subfolder "_courseelementdata" in the storage folder of the course and in it a subfolder with the name of the course element, along the course structure. OpenOlat saves all files of the course element there. You open the storage folder via `Course > Administration > Files > Storage folder`.<br>
 With the option "Choose folder from course storage", you select an existing folder from the storage folder of the course. This is worthwhile if you have already uploaded the files to the storage folder in an orderly structure. At this point you can also create a new folder in the storage folder. If a resource folder is linked to the course in the [Course settings](Course_Settings/index.md), you also select it here: it appears among the folders of the storage folder as "_sharedfolder".
 
 #### Transfer files {: #transfer_files}
 
-As soon as the storage location is selected, you upload your files or create new ones using the "Open folder" button in the "Transfer files" area.
-
+As soon as the storage location is selected, you upload your files or create new ones using the "Open folder" button in the "Transfer files" area.<br>
+You also work on the same files when the course editor is closed (see [View with closed course editor](#view_with_editor_closed)).<br>
 ![Marked menu at the arrow next to Upload files with Create folder, Add files, Create document, Create Word, Excel and PowerPoint as well as Record video and Record audio](assets/course_element_folder_upload_menu_v1_en.png){ class="shadow lightbox" title="Preview of the folder course element in the course editor · 2026.11.03" }
-
-You also work on the same files when the course editor is closed (see [View with closed course editor](#view_with_editor_closed)).
 
 #### User rights {: #user_rights}
 
-Under "User rights" you define who may upload and create files in the folder. By default, the coaches have "Full access" in addition to the owners, the participants do not.
-
+Under "User rights" you define who may upload and create files in the folder. By default, the coaches have "Full access" in addition to the owners, the participants do not.<br>
 With "Show advanced configuration" you also grant the right to specific groups or to individual persons.
 
 ---
@@ -137,6 +132,7 @@ Persons with editing rights can switch directly to editing mode for supported fi
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Knowledge transfer >](Course_Elements/Knowledge_Transfer/index.md)<br>
 [Course Settings >](Course_Settings/index.md)<br>
 [User tools: File Hub >](../personal_menu/File_Hub.md)<br>
 [User tools: Media Center >](../personal_menu/Media_Center.md)<br>

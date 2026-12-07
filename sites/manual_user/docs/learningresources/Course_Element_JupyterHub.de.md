@@ -7,7 +7,7 @@ Name | JupyterHub
 ---------|----------
 Icon | ![JupyterHub Icon](assets/course_element_jupyterhub_icon.png){ class=size24 }
 Verfügbar seit | Release 18
-Funktionsgruppe | Wissensvermittlung
+Funktionsgruppe | [Wissensvermittlung](Course_Elements/Knowledge_Transfer/index.de.md)
 Verwendungszweck | Bereitstellung von Jupyter-Images
 Bewertbar | nein
 Spezialität / Hinweis | Beta-Version
@@ -31,6 +31,7 @@ Je nach Einrichtung des Hubs zeigt der Tab zusätzlich einen "Info-Text", die Sc
 
 ## Weiterführende Informationen {: #further_information}
 
+[Wissensvermittlung >](Course_Elements/Knowledge_Transfer/index.de.md)<br>
 [Externe Werkzeuge: Übersicht >](../../manual_admin/administration/External_Tools_-_Administration/index.de.md)<br>
 [Jupyter.org >](https://jupyter.org/hub)<br>
 [Kursbausteine im Überblick >](Course_Elements/index.de.md)<br>

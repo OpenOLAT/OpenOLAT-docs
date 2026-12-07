@@ -8,7 +8,7 @@ Name | Multiple HTML pages
 ---------|----------
 Icon | :o_icon_o_icon_wizard:
 Available since | Release 8.0 (2011)
-Functional group | Other
+Functional group | [Other](Course_Elements/Other/index.md)
 Purpose | Wizard that creates several course elements "HTML page" in one step from files of the storage folder
 Creates | per selected file: course element ["HTML page"](Course_Element_HTML_Page.md)<br>per selected folder: course element ["Structure"](Course_Element_Structure.md)
 
@@ -53,6 +53,7 @@ How to change the content and display of the created pages is described under [C
 
 **Mentioned on this page**<br>
 [Course Element "Structure" >](Course_Element_Structure.md)<br>
+[Other >](Course_Elements/Other/index.md)<br>
 [Course Element "HTML page" >](Course_Element_HTML_Page.md)<br>
 [Members management >](../learningresources/Members_management.md)<br>
 [Storage folder >](../learningresources/Storage_folder.md)<br>

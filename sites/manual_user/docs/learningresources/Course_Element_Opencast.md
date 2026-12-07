@@ -7,7 +7,7 @@ Name | Opencast
 ---------|----------
 Icon | ![Opencast Icon](assets/course_element_opencast_icon.png){ class=size24 }
 Available since | Release 15.2
-Functional group | Knowledge transfer
+Functional group | [Knowledge transfer](Course_Elements/Knowledge_Transfer/index.md)
 Purpose | Display of video recordings stored on an Opencast server
 Assessable | no
 Specialty / Note | 

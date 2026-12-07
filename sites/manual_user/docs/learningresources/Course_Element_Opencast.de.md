@@ -6,7 +6,7 @@ Name | Opencast
 ---------|----------
 Icon | ![Opencast Icon](assets/course_element_opencast_icon.png){ class=size24  }
 Verfügbar seit | Release 15.2
-Funktionsgruppe | Wissensvermittlung
+Funktionsgruppe | [Wissensvermittlung](Course_Elements/Knowledge_Transfer/index.de.md)
 Verwendungszweck | Anzeige von Video-Aufzeichnungen, die auf einem Opencast-Server abgelegt sind
 Bewertbar | nein
 Spezialität / Hinweis |

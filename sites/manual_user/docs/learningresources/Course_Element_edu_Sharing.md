@@ -7,7 +7,7 @@ Name | edu-sharing
 ---------|----------
 Icon | ![edu-sharing Icon](assets/course_element_edu-sharing_icon.png){ class=size24 }
 Available since | Release 15.1 (OO-4676)
-Functional group | Knowledge transfer
+Functional group | [Knowledge transfer](Course_Elements/Knowledge_Transfer/index.md)
 Purpose | Use of content from the education cloud edu-sharing
 Assessable | no
 Specialty / Note | 

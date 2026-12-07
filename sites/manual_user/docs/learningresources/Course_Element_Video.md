@@ -6,7 +6,7 @@ Name | Video
 ---------|----------
 Icon | :o_icon_o_icon_video:
 Available since | Release 10.5 (OO-725)
-Functional group | Knowledge transfer
+Functional group | [Knowledge transfer](Course_Elements/Knowledge_Transfer/index.md)
 Purpose | Display of mp4 files, including the additions in OpenOlat (quizzes, comments, segments, annotations, chapters, posters, subtitles)
 Assessable | no
 Specialty / Note | 

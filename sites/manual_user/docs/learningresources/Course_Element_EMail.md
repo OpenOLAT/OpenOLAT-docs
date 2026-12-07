@@ -7,7 +7,7 @@ Name | E-mail
 ---------|----------
 Icon | :o_icon_o_co_icon:
 Available since | Release 7.1 or earlier
-Functional group | Administration and organisation
+Functional group | [Administration and organisation](Course_Elements/Administration_and_Organisation/index.md)
 Purpose | Contact form with e-mail sending
 Assessable | no
 Specialty / Note |
@@ -67,6 +67,7 @@ By means of a suitable short title for the course element "E-mail", you can prov
 
 ## Further information {: #further_information}
 
+[Administration and organisation >](Course_Elements/Administration_and_Organisation/index.md)<br>
 [Groups >](../groups/index.md)<br>
 [Learning areas >](Learning_Areas.md)<br>
 [Toolbar >](Course_Settings_Toolbar.md)

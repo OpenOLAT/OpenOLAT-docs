@@ -6,7 +6,7 @@ Name | SCORM 1.2
 ---------|----------
 Icon | :o_icon_o_scorm_icon:
 Available since | Release 7.1 or earlier
-Functional group | Knowledge transfer
+Functional group | [Knowledge transfer](Course_Elements/Knowledge_Transfer/index.md)
 Purpose | Integration of SCORM packages, created with other authoring tools
 Assessable | yes
 Specialty / Note | 

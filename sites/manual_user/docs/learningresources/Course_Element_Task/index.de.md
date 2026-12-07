@@ -6,7 +6,7 @@ Name | Aufgabe
 ---------|----------
 Icon | :o_icon_o_gta_icon:
 Verfügbar seit | Neuauflage mit Release 19
-Funktionsgruppe | Wissensüberprüfung
+Funktionsgruppe | [Wissensüberprüfung](../Course_Elements/Assessment/index.de.md)
 Verwendungszweck | Abbildung komplexer Aufgabenworkflows mit konfigurierbaren Teilschritten, wie Abgabe von Lösungsdokumenten, Feedback (auch als Peer-Review) und Überarbeitungsschlaufe, Bereitstellung der Musterlösung und Bewertung
 Bewertbar | ja
 Spezialität / Hinweis | auch als [Gruppenaufgabe](../Course_Element_Grouptask.de.md) verfügbar

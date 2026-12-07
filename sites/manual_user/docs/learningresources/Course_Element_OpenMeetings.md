@@ -6,7 +6,7 @@ Name | OpenMeetings
 ---------|----------
 Icon | :o_icon_o_openmeetings_icon:
 Available since | Release 8.3.0 (OO-407)
-Functional group | Communication and collaboration
+Functional group | [Communication and collaboration](Course_Elements/Communication_and_Collaboration/index.md)
 Purpose | Integration of the OpenMeetings web conferencing software 
 Assessable | no
 Specialty / Note | OpenMeetings is an open source software. Server hosting is required for use in OpenOlat (Open source license Apache 2.0).

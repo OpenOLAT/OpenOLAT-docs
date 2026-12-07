@@ -7,7 +7,7 @@ Name | Checkliste
 ---------|----------
 Icon | :o_icon_o_cl_icon:
 Verfügbar seit | Release 9.4
-Funktionsgruppe | Wissensüberprüfung
+Funktionsgruppe | [Wissensüberprüfung](Course_Elements/Assessment/index.de.md)
 Verwendungszweck | Checkliste mit Funktionen wie z.B. Sperrung der Bearbeitungsmöglichkeit nach Abgabedatum, ausgegraute Checkboxen, die nur Betreuer:innen abhaken können, usw.
 Bewertbar | ja
 Spezialität / Hinweis | 
@@ -164,6 +164,7 @@ Wie Sie ihn nutzen und was er anlegt, steht unter [Assistent "Mehrere Checkliste
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Wissensüberprüfung >](Course_Elements/Assessment/index.de.md)<br>
 [Assistent "Mehrere Checklisten" >](Course_Element_Multiple_Checklists.de.md)<br>
 [Bewertung von Kursbausteinen >](../learningresources/Assessment_of_course_modules.de.md)<br>
 [Kursbausteine im Überblick >](Course_Elements/index.de.md)<br>

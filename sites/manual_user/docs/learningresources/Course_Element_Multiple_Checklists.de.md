@@ -8,7 +8,7 @@ Name | Mehrere Checklisten
 ---------|----------
 Icon | :o_icon_o_icon_wizard:
 Verfügbar seit | Release 9.4 (OO-937)
-Funktionsgruppe | Wissensüberprüfung
+Funktionsgruppe | [Wissensüberprüfung](Course_Elements/Assessment/index.de.md)
 Verwendungszweck | Assistent, der nach einer gemeinsamen Vorlage in einem Schritt bis zu 12 Checklisten anlegt
 Legt an | je Checkliste: Kursbaustein ["Checkliste"](Course_Element_Checklist.de.md), bis zu 12<br>für alle Checklisten zusammen: ein Kursbaustein ["Struktur"](Course_Element_Structure.de.md)
 

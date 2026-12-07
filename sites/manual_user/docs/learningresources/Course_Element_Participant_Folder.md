@@ -6,7 +6,7 @@ Name | Participant Folder
 ---------|----------
 Icon | :o_icon_o_pf_icon:
 Available since | updated in release 18.0
-Functional group | Communication and collaboration
+Functional group | [Communication and collaboration](Course_Elements/Communication_and_Collaboration/index.md)
 Purpose | File exchange between participants and coaches (per participant a drop box and a return box)
 Assessable | yes
 Specialty / Note |

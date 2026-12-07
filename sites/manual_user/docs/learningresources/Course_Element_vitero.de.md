@@ -6,7 +6,7 @@ Name | vitero
 ---------|----------
 Icon | :o_icon_o_vitero_icon:
 Verfügbar seit | Release 8.0
-Funktionsgruppe | Kommunikation und Kollaboration
+Funktionsgruppe | [Kommunikation und Kollaboration](Course_Elements/Communication_and_Collaboration/index.de.md)
 Verwendungszweck | Integration der Webkonferenz-Software vitero
 Bewertbar | nein
 Spezialität / Hinweis | Kommerzielle Software, Lizenz und Serverhosting erforderlich

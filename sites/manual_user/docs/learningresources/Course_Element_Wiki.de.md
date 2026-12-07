@@ -6,7 +6,7 @@ Name | Wiki
 ---------|----------
 Icon | :o_icon_o_wiki_icon:
 Verfügbar seit | Release 7.1 oder früher
-Funktionsgruppe | Kommunikation und Kollaboration
+Funktionsgruppe | [Kommunikation und Kollaboration](Course_Elements/Communication_and_Collaboration/index.de.md)
 Verwendungszweck | Gemeinsames Erstellen von Inhalten
 Bewertbar | nein
 Spezialität / Hinweis |
@@ -84,7 +84,7 @@ OpenOlat wandelt externe Adressen automatisch in einen Link um, wenn Sie die vol
 
 ### Tabellen
 
-#### Einzeilig
+### Einzeilig
 
 === "Syntax"
 
@@ -99,7 +99,7 @@ OpenOlat wandelt externe Adressen automatisch in einen Link um, wenn Sie die vol
 
     Zelle 1 Zelle 2
 
-#### Mehrzeilig
+### Mehrzeilig
 
 === "Syntax"
 
@@ -118,7 +118,7 @@ OpenOlat wandelt externe Adressen automatisch in einen Link um, wenn Sie die vol
     Zelle 1 Zelle 2<br>
     Zelle 3 Zelle 4
 
-#### Mit Rahmen
+### Mit Rahmen
 
 === "Syntax"
 
@@ -152,7 +152,7 @@ Um zum Beispiel Bilder ins Wiki einzufügen, laden Sie diese zuerst mit dem Butt
 
 Beim Einfügen des Bildes bestehen folgende optionale Formatierungsmöglichkeiten:
 
-#### Bildlegende
+### Bildlegende
 
 === "Syntax"
 
@@ -163,7 +163,7 @@ Beim Einfügen des Bildes bestehen folgende optionale Formatierungsmöglichkeite
     ![OpenOlat Logo](assets/openolat_logo_72.png)<br>
     Das ist das OpenOlat-Logo.
 
-#### Ausrichtung
+### Ausrichtung
 
 Mit dem Zusatz "left" oder "right" geben Sie an, wie das Bild ausgerichtet werden soll.
 
@@ -175,7 +175,7 @@ Mit dem Zusatz "left" oder "right" geben Sie an, wie das Bild ausgerichtet werde
 
     ![OpenOlat Logo](assets/openolat_logo_72.png){ align=right }
 
-#### Bildgrösse
+### Bildgrösse
 
 Geben Sie in Pixeln an, wie gross das Bild angezeigt werden soll.
 
@@ -187,7 +187,7 @@ Geben Sie in Pixeln an, wie gross das Bild angezeigt werden soll.
 
     ![OpenOlat Logo](assets/openolat_logo_72.png){ width=120px }
 
-#### Miniaturbild
+### Miniaturbild
 
 Wenn Sie den Zusatz "thumb" und eine kleine Bildgrösse wählen, wird das Bild als Miniaturbild eingefügt. Mit Klick auf das Bild wird es in voller Grösse angezeigt.
 
@@ -199,7 +199,7 @@ Wenn Sie den Zusatz "thumb" und eine kleine Bildgrösse wählen, wird das Bild a
 
     ![OpenOlat Logo](assets/openolat_logo_72.png){ width=24px }
 
-#### Kombinierte Formatierungen
+### Kombinierte Formatierungen
 
 Mehrere Formatierungsmöglichkeiten können auch gleichzeitig verwendet werden.
 
@@ -227,13 +227,13 @@ OpenOlat stellt die Formeln im Browser mit MathJax dar.
 
 Die Syntax der in OpenOlat verwendeten mathematischen Notation finden Sie unter: [http://meta.wikimedia.org/wiki/Help:Formula](http://meta.wikimedia.org/wiki/Help:Formula)
 
-#### Syntax
+### Syntax
 
 ```html
 <math>Formel hier eingeben</math>
 ```
 
-#### Inline Modus
+### Inline Modus
 
 === "Syntax"
 

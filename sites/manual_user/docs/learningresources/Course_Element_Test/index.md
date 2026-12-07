@@ -7,7 +7,7 @@ Name | Test
 ---------|----------
 Icon | :o_icon_o_iqtest_icon:
 Available since | Release 7.1 or earlier
-Functional group | Assessment
+Functional group | [Assessment](../Course_Elements/Assessment/index.md)
 Purpose | Course element for integration of a learning resource test into a course
 Assessable | yes
 Specialty / Note |

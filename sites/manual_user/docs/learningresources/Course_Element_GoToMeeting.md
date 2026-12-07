@@ -7,7 +7,7 @@ Name | GoToMeeting
 ---------|----------
 Icon | :o_icon_o_gotomeeting_icon:
 Available since | Release 10.5 (OO-1944)
-Functional group | Communication and collaboration
+Functional group | [Communication and collaboration](Course_Elements/Communication_and_Collaboration/index.md)
 Purpose | Integration of the GoToMeeting web conferencing software
 Assessable | no
 Specialty / Note | GoToMeeting is commercial software. To use the course element, a separate license and server hosting is required.
@@ -37,6 +37,7 @@ In the course with the course editor closed, you create a new meeting in the "Co
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Communication and collaboration >](Course_Elements/Communication_and_Collaboration/index.md)<br>
 [GoToMeeting (provider website)](https://www.goto.com/meeting)
 
 **Further reading**<br>

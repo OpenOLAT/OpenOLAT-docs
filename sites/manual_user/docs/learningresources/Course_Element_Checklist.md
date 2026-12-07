@@ -7,7 +7,7 @@ Name | Check list
 ---------|----------
 Icon | :o_icon_o_cl_icon:
 Available since | Release 9.4
-Functional group | Assessment
+Functional group | [Assessment](Course_Elements/Assessment/index.md)
 Purpose | Check list with functions such as blocking the editing option after the deadline, grayed out checkboxes that only coaches can check off, etc.
 Assessable | yes
 Specialty / Note |
@@ -165,6 +165,7 @@ How to use it and what it creates is described under [Wizard "Multiple checklist
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Assessment >](Course_Elements/Assessment/index.md)<br>
 [Wizard "Multiple checklists" >](Course_Element_Multiple_Checklists.md)<br>
 [Assessment of course modules >](../learningresources/Assessment_of_course_modules.md)<br>
 [Course elements at a glance >](Course_Elements/index.md)<br>

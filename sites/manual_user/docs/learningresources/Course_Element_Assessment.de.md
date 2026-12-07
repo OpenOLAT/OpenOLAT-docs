@@ -7,7 +7,7 @@ Name | Bewertung
 ---------|----------
 Icon | :o_icon_o_ms_icon:
 Verfügbar seit | Release 7.1 oder früher
-Funktionsgruppe | Wissensüberprüfung
+Funktionsgruppe | [Wissensüberprüfung](Course_Elements/Assessment/index.de.md)
 Verwendungszweck | Bewertung von Leistungen, auch wenn sie ausserhalb von OpenOlat erbracht wurden (z.B. Präsenz-Referate, praktische Arbeiten)
 Bewertbar | ja
 Spezialität / Hinweis |
@@ -107,6 +107,7 @@ Der Tab "Erinnerungen" zeigt die [Erinnerungen](../learningresources/Course_Remi
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Wissensüberprüfung >](Course_Elements/Assessment/index.de.md)<br>
 [Das Formular-Element Rubrik >](../learningresources/Form_Element_Rubric.de.md)<br>
 [Kursbausteine im Überblick >](Course_Elements/index.de.md)<br>
 [Formular als Rubrik-Bewertung >](../learningresources/Forms_in_Rubric_Scoring.de.md)<br>

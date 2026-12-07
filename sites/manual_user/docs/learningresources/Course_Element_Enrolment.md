@@ -6,7 +6,7 @@ Name | Enrolment
 ---------|----------
 Icon | :o_icon_o_en_icon:
 Available since | Release 7.1 or earlier
-Functional group | Administration and organisation
+Functional group | [Administration and organisation](Course_Elements/Administration_and_Organisation/index.md)
 Purpose | self registration of participants in groups
 Assessable | no
 Specialty / Note |
@@ -44,6 +44,7 @@ If delisting is permitted in the course element, you delist at the same place wi
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Administration and organisation >](Course_Elements/Administration_and_Organisation/index.md)<br>
 [Members management >](../learningresources/Members_management.md)<br>
 [Group Administration >](../groups/Group_Administration/index.md)
 

@@ -7,7 +7,7 @@ Name | Info messages
 ---------|----------
 Icon | :o_icon_o_infomsg_icon:
 Available since | New edition with release 18
-Functional group | Administration and organisation
+Functional group | [Administration and organisation](Course_Elements/Administration_and_Organisation/index.md)
 Purpose | Info messages in the course structure (course menu)
 Assessable | no
 Specialty / Note | Called "Mitteilungen" in the German interface

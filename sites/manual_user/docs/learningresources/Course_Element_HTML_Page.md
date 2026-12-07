@@ -6,7 +6,7 @@ Name | HTML page
 ---------|----------
 Icon | :o_icon_o_sp_icon:
 Available since | New edition with release 18
-Functional group | Other
+Functional group | [Other](Course_Elements/Other/index.md)
 Purpose | Presentation of different content elements (text, images, videos) within an HTML page
 Assessable | no
 Specialty / Note | To integrate Office documents, please use the "Document" course element. frentix recommends its use only with a separate address for content ([content domain](../basic_concepts/Content_Domain.md)).
@@ -295,6 +295,7 @@ How to use it and what it creates is described under [Wizard "Multiple HTML page
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Other >](Course_Elements/Other/index.md)<br>
 [Storage folder >](../learningresources/Storage_folder.md)<br>
 [Content domain >](../basic_concepts/Content_Domain.md)<br>
 [Members management >](../learningresources/Members_management.md)<br>

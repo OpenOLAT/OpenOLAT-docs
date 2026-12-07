@@ -6,7 +6,7 @@ Name | Struktur
 ---------|----------
 Icon | :o_icon_o_st_icon:
 Verfügbar seit | Release 7.1 oder früher
-Funktionsgruppe | Wissensvermittlung
+Funktionsgruppe | [Wissensvermittlung](Course_Elements/Knowledge_Transfer/index.de.md)
 Verwendungszweck | Gliederung des Menüs in Kapitel, Zusammenfassung der Bewertungen frei gewählter bewertbarer Kursbausteine des Kurses
 Bewertbar | ja
 Spezialität / Hinweis | Generierung von automatischen Übersichten
@@ -45,7 +45,7 @@ Im Kurseditor erscheinen die Tabs des Strukturbausteins in dieser Reihenfolge:
   3. "Übersicht", "Punkte" nur im herkömmlichen Kurs, und "HighScore": die Tabs des Strukturbausteins selbst, auf dieser Seite beschrieben.
   4. "Erinnerungen" nur am Kurshauptknoten, "Badges" nur bei aktivierter Badge-Vergabe.
 
-#### Tab Übersicht {: #overview}
+### Tab Übersicht {: #overview}
 
 Die zentralen Einstellungen legen Sie im Tab "Übersicht" fest. Sie wählen zwischen vier Darstellungsarten für den Baustein: die automatische Übersicht, die automatische Übersicht mit Vorschau, eine eigene HTML-Seite oder den ersten sichtbaren untergeordneten Kursbaustein.
 
@@ -59,11 +59,11 @@ Die zentralen Einstellungen legen Sie im Tab "Übersicht" fest. Sie wählen zwis
 
     Wenn Sie sich für eine eigene HTML-Seite entschieden haben und diese Verknüpfungen zu in OpenOlat abgelegten Grafiken oder sonstigen Dateien beinhaltet, müssen Sie unter "Sicherheitseinstellungen" die Option "Link in gesamten Ablageordner erlauben" wählen. Ferner können Sie auch Betreuer:innen erlauben, die HTML-Seite ohne Zugriff auf den Kurseditor zu bearbeiten.
 
-#### Tab HighScore [:octicons-tag-16:{ title="ab Release 11.3 (OO-2133)" }](https://track.frentix.com/issue/OO-2133) {: #highscore}
+### Tab HighScore [:octicons-tag-16:{ title="ab Release 11.3 (OO-2133)" }](https://track.frentix.com/issue/OO-2133) {: #highscore}
 
 Hier können Sie die Anzeige der Highscore-Darstellung aktivieren und konfigurieren. Sie können einen Gratulationstitel, ein Siegertreppchen, ein Histogramm sowie eine Bestenliste anzeigen lassen. Auch eine anonymisierte Darstellung ist hier möglich.
 
-#### Tab Badges {: #badges}
+### Tab Badges {: #badges}
 
 Hat die Besitzer:in des Kurses unter `Kurs > Administration > Einstellungen > Bewertung` im Abschnitt "Badges" die Vergabe von Badges aktiviert, zeigt der Kurseditor zu diesem Kursbaustein den Tab "Badges". Dort erstellen Sie einen Badge eigens für diesen Kursbaustein.
 
@@ -87,7 +87,7 @@ Die übrigen Einstellungen des Tabs beschreibt die Seite [Lernpfadkurs - Kursedi
 
 Der herkömmliche Kurs kennt am Strukturbaustein drei Tabs, die es im Lernpfadkurs nicht gibt: "Sichtbarkeit", "Zugang" und "Punkte". Den Tab "Sichtbarkeit" erklärt die Seite [Kursbausteine im Kurseditor](../learningresources/General_Configuration_of_Course_Elements.de.md#access), die Tabs "Punkte" und "Zugang" erklärt dieser Abschnitt.
 
-#### Tab Punkte {: #score}
+### Tab Punkte {: #score}
 
 !!! note "Sie finden den Tab «Punkte» nicht?"
 
@@ -97,11 +97,11 @@ Herkömmliche Kurse verfügen über den Tab "Punkte". Hier zählt der Strukturba
 
 Unter "Konfiguration" legen Sie fest, was der Strukturbaustein ausgibt: "Punkte", "Bestanden" und, nur am Kurshauptknoten, "Bewertung mit Einstufung/Noten". Zu jeder gewählten Ausgabe erscheinen darunter die folgenden Einstellungen.
 
-##### Berechnung Punkte {: #score_calculation}
+### Berechnung Punkte {: #score_calculation}
 
 Mit "Summe" addiert OpenOlat die Punkte der gewählten Kursbausteine, mit "Durchschnitt" bildet es den Durchschnittswert. Der Durchschnitt ist zum Beispiel sinnvoll, wenn alle Kursbausteine dieselbe maximale Punktzahl haben. Unter "Punkte von" erscheint eine Übersicht aller bewertbaren Kursbausteine Ihres Kurses. Wählen Sie alle oder gezielt einzelne Kursbausteine aus. Kursbausteine, die (noch) keine Bewertung enthalten, bleiben bei der Berechnung unberücksichtigt. OpenOlat zeigt den Teilnehmenden den berechneten Wert nach der Bewertung unter "Punkte" an.
 
-##### Berechnung "Bestanden" {: #passed_calculation}
+### Berechnung "Bestanden" {: #passed_calculation}
 
 Bestanden bzw. nicht bestanden kann sich auf eine Mindestpunktzahl beziehen, die Sie definieren, oder auf das Bestehen ausgewählter Kursbausteine. Wenn Sie "Aus Punkteminimum" wählen, geben Sie unter "Punkteminimum" den Wert ein. Er bezieht sich auf die unter "Punkte von" gewählten Kursbausteine: Der Kursbaustein Struktur zeigt "Bestanden" an, wenn deren Punktesumme grösser oder gleich dem Punkteminimum ist. Hat der [Assistent "Mehrere Checklisten"](Course_Element_Multiple_Checklists.de.md#step_structure) den Strukturbaustein angelegt, steht hier die "Punkteschwelle für Bestanden" aus dem Assistenten als Punkteminimum.
 
@@ -114,7 +114,7 @@ Wenn Sie "Von Bausteinen übernehmen" wählen, zeigt OpenOlat unter "Relevante K
 
     Unter "Punkte von" und "Relevante Kursbausteine" bietet OpenOlat alle bewertbaren Kursbausteine des Kurses an, unabhängig davon, wo sie im Menü stehen. Ein Strukturbaustein kann darum "Nicht bestanden" anzeigen, obwohl alle Kursbausteine unterhalb bestanden sind: zum Beispiel, wenn ein Test aus einem anderen Kapitel ebenfalls als relevant gewählt ist. Prüfen Sie bei unerwarteten Ergebnissen zuerst die gewählten Kursbausteine im Tab "Punkte".
 
-##### Berechnung "Nicht bestanden" {: #failed_calculation}
+### Berechnung "Nicht bestanden" {: #failed_calculation}
 
 Es ist auch möglich, gezielt ein "Nicht bestanden" zu berechnen. Die Auswahlliste bietet zwei Varianten:
 
@@ -137,7 +137,7 @@ Für Teilnehmende zeigt sich die Leistungsübersicht wie folgt:
 
     Verwenden Sie für alle bewertbaren Kursbausteine eindeutige Kurztitel, um diese in der Auswahl im Tab "Punkte" rasch voneinander unterscheiden zu können.
 
-##### Wenn die Konfiguration schreibgeschützt ist {: #score_read_only}
+### Wenn die Konfiguration schreibgeschützt ist {: #score_read_only}
 
 Die Konfiguration im Tab "Punkte" lässt sich nicht immer sofort ändern. Sobald für den Strukturbaustein Bewertungen vorhanden sind, zeigt OpenOlat den ganzen Bereich "Zusammengefasste Bewertung" im Tab "Punkte" schreibgeschützt an, also die Berechnung der Punkte und des Bestanden-Status. [:octicons-tag-16:{ title="ab Release 20.3.7 / 21.0.1 (OO-9646)" }](https://track.frentix.com/issue/OO-9646) [:octicons-tag-16:{ title="ab Release 21.1 (OO-9647)" }](https://track.frentix.com/issue/OO-9647)
 
@@ -147,14 +147,14 @@ Mit der Schaltfläche "Bearbeitungsmodus aktivieren" im Hinweis über diesem Ber
 
     Im Lernpfadkurs schützt OpenOlat vorhandene Bewertungen anders. Die Aufgabe des Tabs "Punkte" übernimmt dort die Kursbewertung unter `Kurs > Administration > Einstellungen > Bewertung`. Sind Teilnehmende bereits bewertet, ist dieses Formular nicht schreibgeschützt: Stattdessen öffnet OpenOlat beim Speichern den Dialog "Einstellungen speichern". Mit "Übernehmen & neu berechnen" speichert OpenOlat Ihre Änderungen und berechnet die Bewertungen neu, mit "Verwerfen" verwirft es Ihre Änderungen.
 
-##### Neuberechnung beim Publizieren {: #recalculation_on_publish}
+### Neuberechnung beim Publizieren {: #recalculation_on_publish}
 
 Publizieren Sie eine Änderung, die einen Strukturbaustein oder den Kurshauptknoten einschliesst, berechnet OpenOlat die Bewertungen aller betroffenen Teilnehmenden sofort neu: Punkte, Bestanden-Status und, wenn eine Einstufung konfiguriert ist, die Note. Auch die Leistungsnachweise werden aktualisiert.
 
 Betreuer:innen sehen damit direkt nach dem Publizieren einen einheitlichen Stand. Die Teilnehmenden müssen den Kurs dafür nicht öffnen. Die Neuberechnung läuft im Hintergrund, eine manuelle Aktion ist dafür nicht nötig.
 
 
-#### Tab Zugang {: #access}
+### Tab Zugang {: #access}
 
 In herkömmlichen Kursen schützen Sie den Kursbaustein "Struktur" und damit seine untergeordneten Kursbausteine mit einem Passwort. Setzen Sie dafür den Haken bei "Passwort" und hinterlegen Sie den gewünschten Code.
 

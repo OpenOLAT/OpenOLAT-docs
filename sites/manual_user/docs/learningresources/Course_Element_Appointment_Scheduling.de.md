@@ -7,7 +7,7 @@ Name | Terminplanung
 ---------|----------
 Icon | :o_icon_o_appointment_icon:
 Verfügbar seit | Release 15.3
-Funktionsgruppe | Verwaltung und Organisation
+Funktionsgruppe | [Verwaltung und Organisation](Course_Elements/Administration_and_Organisation/index.de.md)
 Verwendungszweck | Terminfindung und Einschreibung für bestimmte gemeinsame Termine
 Bewertbar | nein
 Spezialität / Hinweis |
@@ -200,6 +200,21 @@ Der Kursbaustein Terminplanung informiert die Teilnehmenden automatisch per E-Ma
 Dieser Mailversand ist fester Bestandteil des Kursbausteins. Er lässt sich nicht deaktivieren: weder pro Aktion noch in der Konfiguration des Kursbausteins oder in der System-Administration.
 
 E-Mails an die Organisator:innen sind dagegen steuerbar: Sie werden nur versendet, wenn im Kurseditor die Option "Benachrichtigung an Organisatoren" aktiviert ist (siehe [Einrichtung im Kurseditor](#editor)).
+
+[Zum Seitenanfang ^](#appointment_scheduling)
+
+---
+
+## Weiterführende Informationen {: #further_information}
+
+**Auf dieser Seite erwähnt**<br>
+[Verwaltung und Organisation >](Course_Elements/Administration_and_Organisation/index.de.md)
+
+**Weiterführend**<br>
+[Kursbausteine im Überblick >](Course_Elements/index.de.md)<br>
+[Kursbaustein "Einschreibung" >](Course_Element_Enrolment.de.md)<br>
+[Kursbaustein "Kalender" >](Course_Element_Calendar.de.md)<br>
+[Virtuelle Klassenzimmer >](../basic_concepts/Virtual_classrooms.de.md)
 
 [Zum Seitenanfang ^](#appointment_scheduling)
 

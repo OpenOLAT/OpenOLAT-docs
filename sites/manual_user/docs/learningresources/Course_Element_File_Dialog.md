@@ -7,7 +7,7 @@ Name | File dialog
 ---------|----------
 Icon | ![File dialog icon](assets/file_dialog_icon.png){ class=size24  }
 Available since | New edition with Release 18.0
-Functional group | Communication and collaboration
+Functional group | [Communication and collaboration](Course_Elements/Communication_and_Collaboration/index.md)
 Purpose | Combination of forum and folder for discussing documents
 Assessable | no
 Specialty / Note |
@@ -168,3 +168,16 @@ Another way to automatically close all discussions of a course element is to lim
 Coaches and owners can also archive the discussion topics as a .zip file via the corresponding button.
 
 ![Button "Archive discussion topic" for a file dialog](assets/course_element_file_dialog_archivieren_v1_de.png){ class="shadow lightbox" title="Course element File dialog in the course view" }
+
+## Further information {: #further_information}
+
+**Mentioned on this page**<br>
+[Communication and collaboration >](Course_Elements/Communication_and_Collaboration/index.md)
+
+**Further reading**<br>
+[Course elements at a glance >](Course_Elements/index.md)<br>
+[Course Element "Forum" >](Course_Element_Forum.md)<br>
+[Course Element "Folder" >](Course_Element_Folder.md)<br>
+[Storage folder >](Storage_folder.md)
+
+[To the top of the page ^](#file_dialog)

@@ -7,7 +7,7 @@ Name | Appointment scheduling
 ---------|----------
 Icon | :o_icon_o_appointment_icon:
 Available since | Release 15.3
-Functional group | Administration and organisation
+Functional group | [Administration and organisation](Course_Elements/Administration_and_Organisation/index.md)
 Purpose | Appointment finding and enrolment for specific joint appointments
 Assessable | No
 Specialty / Note |
@@ -202,3 +202,18 @@ This mail dispatch is an integral part of the course element. It cannot be deact
 Emails to the organizers, on the other hand, are configurable: They are only sent if the "Notification to organizers" option is activated in the course editor (see [In the course editor](#editor)).
 
 [To the top ^](#appointment_scheduling)
+
+---
+
+## Further information {: #further_information}
+
+**Mentioned on this page**<br>
+[Administration and organisation >](Course_Elements/Administration_and_Organisation/index.md)
+
+**Further reading**<br>
+[Course elements at a glance >](Course_Elements/index.md)<br>
+[Course Element "Enrolment" >](Course_Element_Enrolment.md)<br>
+[Course Element "Calendar" >](Course_Element_Calendar.md)<br>
+[Virtual classrooms >](../basic_concepts/Virtual_classrooms.md)
+
+[To the top of the page ^](#appointment_scheduling)

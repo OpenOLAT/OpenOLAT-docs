@@ -6,7 +6,7 @@ Name | Wiki
 ---------|----------
 Icon | :o_icon_o_wiki_icon:
 Available since | Release 7.1 or earlier
-Functional group | Communication and collaboration
+Functional group | [Communication and collaboration](Course_Elements/Communication_and_Collaboration/index.md)
 Purpose | Collaborative content creation
 Assessable | no
 Specialty / Note |
@@ -84,7 +84,7 @@ OpenOlat automatically converts external addresses to a link if you provide the 
 
 ### Tables
 
-#### Single Row
+### Single Row
 
 === "Syntax"
 
@@ -99,7 +99,7 @@ OpenOlat automatically converts external addresses to a link if you provide the 
 
     Cell 1 Cell 2
 
-#### Multiple Rows
+### Multiple Rows
 
 === "Syntax"
 
@@ -118,7 +118,7 @@ OpenOlat automatically converts external addresses to a link if you provide the 
     Cell 1 Cell 2<br>
     Cell 3 Cell 4
 
-#### With frame
+### With frame
 
 === "Syntax"
 
@@ -152,7 +152,7 @@ For example, to add images to the wiki, first upload them to OpenOlat with the "
 
 When inserting the image, the following optional formatting options are available:
 
-#### Caption
+### Caption
 
 === "Syntax"
 
@@ -163,7 +163,7 @@ When inserting the image, the following optional formatting options are availabl
     ![OpenOlat Logo](assets/openolat_logo_72.png)<br>
     This is the OpenOlat logo.
 
-#### Alignment
+### Alignment
 
 Use the "left" or "right" addition to specify how the image should be aligned.
 
@@ -175,7 +175,7 @@ Use the "left" or "right" addition to specify how the image should be aligned.
 
     ![OpenOlat Logo](assets/openolat_logo_72.png){ align=right }
 
-#### Picture size
+### Picture size
 
 Specify in pixels how large the image should be displayed.
 
@@ -187,7 +187,7 @@ Specify in pixels how large the image should be displayed.
 
     ![OpenOlat Logo](assets/openolat_logo_72.png){ width=120px }
 
-#### Miniature picture
+### Miniature picture
 
 If you select the "thumb" addition and a small image size, the image will be inserted as a thumbnail. Clicking on the image will display it in full size.
 
@@ -199,7 +199,7 @@ If you select the "thumb" addition and a small image size, the image will be ins
 
     ![OpenOlat Logo](assets/openolat_logo_72.png){ width=24px }
 
-#### Combined formatting
+### Combined formatting
 
 Multiple formatting options can also be used simultaneously.
 
@@ -227,13 +227,13 @@ OpenOlat displays the formulas in the browser with MathJax.
 
 The syntax of the mathematical notation used in OpenOlat can be found at: [http://meta.wikimedia.org/wiki/Help:Formula](http://meta.wikimedia.org/wiki/Help:Formula)
 
-#### Syntax
+### Syntax
 
 ```html
 <math>Insert formula here</math>
 ```
 
-#### Inline Mode
+### Inline Mode
 
 === "Syntax"
 

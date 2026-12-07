@@ -7,7 +7,7 @@ Name | Podcast
 ---------|----------
 Icon | :o_icon_o_podcast_icon:
 Available since | Release 7.1 or earlier
-Functional group | Knowledge transfer
+Functional group | [Knowledge transfer](Course_Elements/Knowledge_Transfer/index.md)
 Purpose | Provision of subscribable audio and video episodes
 Assessable | no
 Specialty / Note | 

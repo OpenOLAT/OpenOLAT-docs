@@ -7,7 +7,7 @@ Name | CP learning content
 ---------|----------
 Icon | :o_icon_o_cp_icon:
 Available since | New edition with release 16.2
-Functional group | Knowledge transfer
+Functional group | [Knowledge transfer](Course_Elements/Knowledge_Transfer/index.md)
 Purpose | Display learning content in IMS CP format
 Assessable | no
 Specialty / Note | 
@@ -58,6 +58,7 @@ Below follow the same fields as in the "Display content" tab of the course eleme
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Knowledge transfer >](Course_Elements/Knowledge_Transfer/index.md)<br>
 [How do I create a content package? (Step-by-step instruction) >](../../manual_how-to/content_package/content_package.md)<br>
 [Content domain >](../basic_concepts/Content_Domain.md)<br>
 [CP learning content: Administration >](CP_Administration/index.md)<br>

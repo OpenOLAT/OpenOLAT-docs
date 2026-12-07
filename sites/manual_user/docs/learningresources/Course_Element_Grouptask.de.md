@@ -7,7 +7,7 @@ Name | Gruppenaufgabe
 ---------|----------
 Icon | :o_icon_o_gta_icon:
 Verfügbar seit | Release 10.3 (OO-991)
-Funktionsgruppe | Wissensüberprüfung
+Funktionsgruppe | [Wissensüberprüfung](Course_Elements/Assessment/index.de.md)
 Verwendungszweck | Abbildung komplexer Aufgabenworkflows mit konfigurierbaren Teilschritten wie Abgabe von Lösungsdokumenten, Feedback und Überarbeitungsschlaufe, Bereitstellung der Musterlösung und Bewertung
 Bewertbar | ja
 Spezialität / Hinweis | dem Kursbaustein Aufgabe ähnlich
@@ -57,6 +57,7 @@ Alle Entscheidungen und Abgaben im Workflow gelten für die ganze Gruppe. Stimme
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Wissensüberprüfung >](Course_Elements/Assessment/index.de.md)<br>
 [Kursbaustein "Aufgabe" >](Course_Element_Task/index.de.md)<br>
 [Kursbausteine im Überblick >](Course_Elements/index.de.md)<br>
 [Aufgabe betreuen >](Course_Element_Task/Task_Coaching.de.md)<br>

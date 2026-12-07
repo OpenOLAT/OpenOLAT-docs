@@ -7,7 +7,7 @@ Name | Dateidiskussion
 ---------|----------
 Icon | ![Dateidiskussion Icon](assets/file_dialog_icon.png){ class=size24  }
 Verfügbar seit | Neuauflage mit Release 18.0
-Funktionsgruppe | Kommunikation und Kollaboration
+Funktionsgruppe | [Kommunikation und Kollaboration](Course_Elements/Communication_and_Collaboration/index.de.md)
 Verwendungszweck | Kombination aus Forum und Ordner zur Diskussion von Dokumenten
 Bewertbar | nein
 Spezialität / Hinweis |
@@ -163,6 +163,19 @@ Das manuelle Beenden einer Diskussion erfolgt durch Betreuer:innen und Besitzer:
 
 Beendet wird jeweils nur der einzelne Diskussionsstrang zu einer Datei; er wird danach entsprechend markiert. Inhaltliche Änderungen sind dann nicht mehr möglich. Das Ausgangsdokument bleibt jedoch bestehen, und es können jederzeit neue Diskussionen dazu eröffnet werden.
 
-Eine weitere Möglichkeit, alle Diskussionen eines Kursbausteins automatisch abzuschliessen, besteht darin, im Kurseditor unter "Konfiguration" die Berechtigung zum Erstellen von Forenbeiträgen oder zum Anlegen neuer Diskussionsthemen inklusive Datei-Upload zeitlich zu begrenzen. Nach Ablauf der Frist ist die Bearbeitung für die jeweiligen Rollen automatisch deaktiviert. Für Teilnehmende und Betreuende kann dies getrennt festgelegt werden. Das Löschen oder Ändern bestehender Beiträge bleibt: abhängig von der Rolle: weiterhin möglich.
+Eine weitere Möglichkeit, alle Diskussionen eines Kursbausteins automatisch abzuschliessen, besteht darin, im Kurseditor unter "Konfiguration" die Berechtigung zum Erstellen von Forenbeiträgen oder zum Anlegen neuer Diskussionsthemen inklusive Datei-Upload zeitlich zu begrenzen. Nach Ablauf der Frist ist die Bearbeitung für die jeweiligen Rollen automatisch deaktiviert. Für Teilnehmende und Betreuende kann dies getrennt festgelegt werden. Das Löschen oder Ändern bestehender Beiträge bleibt, abhängig von der Rolle, weiterhin möglich.
 
 Ausserdem können Betreuer:innen und Kursbesitzer:innen die Diskussionsthemen über den entsprechenden Button als .zip-Datei archivieren.
+
+## Weiterführende Informationen {: #further_information}
+
+**Auf dieser Seite erwähnt**<br>
+[Kommunikation und Kollaboration >](Course_Elements/Communication_and_Collaboration/index.de.md)
+
+**Weiterführend**<br>
+[Kursbausteine im Überblick >](Course_Elements/index.de.md)<br>
+[Kursbaustein "Forum" >](Course_Element_Forum.de.md)<br>
+[Kursbaustein "Ordner" >](Course_Element_Folder.de.md)<br>
+[Ablageordner >](Storage_folder.de.md)
+
+[Zum Seitenanfang ^](#file_dialog)

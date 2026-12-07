@@ -6,7 +6,7 @@ Name | Ordner
 ---------|----------
 Icon | :o_icon_o_bc_icon:
 Verfügbar seit | Neuauflage mit Release 19.0 (OO-7490)
-Funktionsgruppe | Wissensvermittlung
+Funktionsgruppe | [Wissensvermittlung](Course_Elements/Knowledge_Transfer/index.de.md)
 Verwendungszweck | Bereitstellung von Dateien zum Download (z.B. Material zum Kurs)
 Bewertbar | nein
 Spezialität / Hinweis | Ein ähnlicher Kursbaustein ist der Kursbaustein "Teilnehmer:innen Ordner". 
@@ -62,24 +62,19 @@ Hier bestimmen Sie, wodurch der Kursbaustein im Kursmenü als "erledigt" markier
 
 #### Ordner wählen {: #select_folder}
 
-Im Tab "Ordnerkonfiguration" legen Sie unter "Ablageort" fest, *wo* die Dateien dieses Ordners im Ablageordner des Kurses liegen. OpenOlat erstellt dafür entweder automatisch einen neuen Ordner, oder Sie wählen einen vorhandenen Ordner im Ablageordner des Kurses.
-
-Mit der Option "Automatisch generierter Ordner" legt OpenOlat im Ablageordner des Kurses den Unterordner "_courseelementdata" an und darin einen Unterordner mit dem Namen des Kursbausteins, entlang der Kursstruktur. Dort speichert OpenOlat alle Dateien des Kursbausteins. Den Ablageordner öffnen Sie über `Kurs > Administration > Dateien > Ablageordner`.
-
+Im Tab "Ordnerkonfiguration" legen Sie unter "Ablageort" fest, *wo* die Dateien dieses Ordners im Ablageordner des Kurses liegen. OpenOlat erstellt dafür entweder automatisch einen neuen Ordner, oder Sie wählen einen vorhandenen Ordner im Ablageordner des Kurses.<br>
+Mit der Option "Automatisch generierter Ordner" legt OpenOlat im Ablageordner des Kurses den Unterordner "_courseelementdata" an und darin einen Unterordner mit dem Namen des Kursbausteins, entlang der Kursstruktur. Dort speichert OpenOlat alle Dateien des Kursbausteins. Den Ablageordner öffnen Sie über `Kurs > Administration > Dateien > Ablageordner`.<br>
 Mit der Option "Ordner aus Ablageordner des Kurses verwenden" wählen Sie einen vorhandenen Ordner aus dem Ablageordner des Kurses. Das lohnt sich, wenn Sie die Dateien bereits geordnet in den Ablageordner hochgeladen haben. Sie können an dieser Stelle auch einen neuen Ordner im Ablageordner erstellen. Ist mit dem Kurs in den [Kurseinstellungen](Course_Settings/index.de.md) ein Ressourcenordner verknüpft, wählen Sie ihn ebenfalls hier: Er erscheint unter den Ordnern des Ablageordners als "_sharedfolder".
 
 #### Dateien hochladen {: #transfer_files}
 
-Sobald der Ablageort gewählt ist, laden Sie über den Button "Ordner verwalten" im Bereich "Dateien hochladen" Ihre Dateien hoch oder erstellen neue.
-
+Sobald der Ablageort gewählt ist, laden Sie über den Button "Ordner verwalten" im Bereich "Dateien hochladen" Ihre Dateien hoch oder erstellen neue.<br>
+Dieselben Dateien bearbeiten Sie auch bei geschlossenem Kurseditor (siehe [Ansicht bei geschlossenem Kurseditor](#view_with_editor_closed)).<br>
 ![Markiertes Menü am Pfeil neben Dateien hochladen mit Ordner erstellen, Dateien hinzufügen, Dokument erstellen, Word, Excel und PowerPoint erstellen sowie Video und Audio aufzeichnen](assets/course_element_folder_upload_menu_v1_de.png){ class="shadow lightbox" title="Vorschau des Kursbausteins Ordner im Kurseditor · 2026.11.03" }
-
-Dieselben Dateien bearbeiten Sie auch bei geschlossenem Kurseditor (siehe [Ansicht bei geschlossenem Kurseditor](#view_with_editor_closed)).
 
 #### Berechtigungen {: #user_rights}
 
-Unter "Berechtigungen" bestimmen Sie, wer im Ordner Dateien hochladen und erstellen darf. Standardmässig haben neben den Besitzer:innen auch die Betreuer:innen "Vollzugriff", die Teilnehmer:innen nicht.
-
+Unter "Berechtigungen" bestimmen Sie, wer im Ordner Dateien hochladen und erstellen darf. Standardmässig haben neben den Besitzer:innen auch die Betreuer:innen "Vollzugriff", die Teilnehmer:innen nicht.<br>
 Mit "Erweiterte Konfiguration anzeigen" vergeben Sie das Recht auch an bestimmte Gruppen oder an einzelne Personen.
 
 ---
@@ -133,6 +128,7 @@ Personen mit Bearbeitungsrechten können bei unterstützten Dateiformaten wie do
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Wissensvermittlung >](Course_Elements/Knowledge_Transfer/index.de.md)<br>
 [Kurseinstellungen >](Course_Settings/index.de.md)<br>
 [Persönliche Werkzeuge: File Hub >](../personal_menu/File_Hub.de.md)<br>
 [Persönliche Werkzeuge: Das Media Center >](../personal_menu/Media_Center.de.md)<br>

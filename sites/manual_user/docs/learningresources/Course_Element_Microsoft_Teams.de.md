@@ -10,7 +10,7 @@ Name | Microsoft Teams
 ---------|----------
 Icon | :o_icon_o_vc_icon:
 Verfügbar seit | Release 15.4
-Funktionsgruppe | Kommunikation und Kollaboration
+Funktionsgruppe | [Kommunikation und Kollaboration](Course_Elements/Communication_and_Collaboration/index.de.md)
 Verwendungszweck | Integration der Webkonferenz-Software Microsoft Teams
 Bewertbar | nein
 Spezialität / Hinweis | Microsoft Teams ist eine kommerzielle Software. Um den Kursbaustein zu nutzen, ist eine separate Lizenz und ein Serverhosting erforderlich.
@@ -95,7 +95,7 @@ Jede Variante legt eigenständige Online-Termine an, bei wiederkehrenden Termine
 
     Die Einstellungen eines Online-Termins lassen sich nur ändern, solange er noch nicht gestartet wurde. Danach zeigt das Formular die Einstellungen nur noch an. Sollen andere Moderator-Einstellungen gelten, legen Sie einen neuen Online-Termin an.
 
-#### Bei Online-Terminen mit Datum
+### Bei Online-Terminen mit Datum {: #meeting_with_date}
 
   *  **Beginn**: Datum und Uhrzeit, zu der der Online-Termin beginnt.
   *  **Vorlaufzeit (Min.)**: Zeit in Minuten vor dem Beginn, in der Besitzer:innen und Betreuer:innen den Online-Termin bereits starten und betreten können. Für Teilnehmende öffnet der Online-Termin erst zum Beginn.
@@ -214,6 +214,7 @@ Bei Fragen zur Bedienung von Microsoft Teams hilft die Microsoft-Hilfe weiter:
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Kommunikation und Kollaboration >](Course_Elements/Communication_and_Collaboration/index.de.md)<br>
 [Microsoft Learn: Limits and specifications for Microsoft Teams (englisch)](https://learn.microsoft.com/en-us/microsoftteams/limits-specifications-teams){:target="_blank"}<br>
 [Modul Microsoft Teams >](../../manual_admin/administration/Teams_module.de.md)<br>
 [Navigation >](../basic_concepts/Navigation.de.md)<br>

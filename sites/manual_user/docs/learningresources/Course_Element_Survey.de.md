@@ -6,7 +6,7 @@ Name | Umfrage
 ---------|----------
 Icon | :o_icon_o_survey_icon:
 Verfügbar seit | Release 13.0 (OO-3676)
-Funktionsgruppe | Wissensüberprüfung
+Funktionsgruppe | [Wissensüberprüfung](Course_Elements/Assessment/index.de.md)
 Verwendungszweck | Kursbaustein zur Integration der Lernressource "Formular"
 Bewertbar | nein
 Spezialität / Hinweis |
@@ -43,7 +43,7 @@ In den Tabs "Titel und Beschreibung" und "Layout" hinterlegen Sie allgemeine Bes
 
 Herkömmliche Kurse haben stattdessen die Tabs "Sichtbarkeit" und "Zugang". Dort legen Sie fest, wer den Kursbaustein sieht und bearbeitet.
 
-#### Tab "Umfrage" {: #survey}
+### Tab "Umfrage" {: #survey}
 
 Im Tab "Umfrage" konfigurieren Sie die Umfrage. Im ersten Schritt wählen Sie ein bestehendes Formular aus oder legen ein neues an. Solange kein Formular gewählt ist, bietet der Tab drei Wege an:
 

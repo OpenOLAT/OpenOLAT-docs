@@ -6,7 +6,7 @@ Name | Document
 ---------|----------
 Icon | :o_icon_o_filetype_file:
 Available since | Release 15.3
-Functional group | Knowledge transfer
+Functional group | [Knowledge transfer](Course_Elements/Knowledge_Transfer/index.md)
 Purpose | Provision of various documents, also for joint editing
 Assessable | no
 Specialty / Note | For Office documents, appropriate licenses are required for editing
@@ -31,21 +31,21 @@ You set up the course element in the course editor in the "Document" tab. A file
 ![Three ways to add content: upload a file, link it from the storage folder or learning resource repository, or create it new](assets/KB_Dokument.png){ class="lightbox" title="Tab Document in the course editor" }
 
 
-#### Upload a file
+### Upload a file {: #upload_file}
 
 You upload a file in one of two ways:
 
 * **From your own computer**: In the area "Upload from local computer", click "Choose file" or drag and drop the file into the field.
 * **As a learning resource**: Under "Select existing document", click "From learning resource repository" and then "Import file". The file becomes a learning resource, and the course element displays it.
 
-#### Link a file
+### Link a file {: #link_file}
 
 Under "Select existing document", you select a file that already exists:
 
 * **From storage folder**: a file that is stored in the storage folder of the course.
 * **From learning resource repository**: a file that is uploaded as a learning resource.
 
-#### Create a file
+### Create a file {: #create_file}
 
 For a new file, click "Create document" and select the format in the dialog "Create new document".
 
@@ -104,6 +104,7 @@ With these permissions you implement various scenarios, including collaborative 
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Knowledge transfer >](Course_Elements/Knowledge_Transfer/index.md)<br>
 [External Tools: Overview >](../../manual_admin/administration/External_Tools_-_Administration/index.md)<br>
 [Course Element "Video" >](../learningresources/Course_Element_Video.md)<br>
 [Course Element "HTML page" >](../learningresources/Course_Element_HTML_Page.md)<br>

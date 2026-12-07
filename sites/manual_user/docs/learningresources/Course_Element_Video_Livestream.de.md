@@ -6,7 +6,7 @@ Name | Video Livestream
 ---------|----------
 Icon | :o_icon_o_livestream_icon:
 Verfügbar seit | Release 14.0 (OO-4043)
-Funktionsgruppe | Wissensvermittlung
+Funktionsgruppe | [Wissensvermittlung](Course_Elements/Knowledge_Transfer/index.de.md)
 Verwendungszweck | Anzeige eines Video-Livestreams (von Systemadministrator:innen eingerichtet)
 Bewertbar | nein
 Spezialität / Hinweis |

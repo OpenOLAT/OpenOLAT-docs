@@ -7,7 +7,7 @@ Name | Kalender
 ---------|----------
 Icon | :o_icon_o_cal_icon:
 Verfügbar seit | Release 7.1 oder früher
-Funktionsgruppe | Verwaltung und Organisation
+Funktionsgruppe | [Verwaltung und Organisation](Course_Elements/Administration_and_Organisation/index.de.md)
 Verwendungszweck | Einbettung des Kurskalenders in die Kursstruktur (Kursmenü)
 Bewertbar | nein
 Spezialität / Hinweis |
@@ -38,6 +38,7 @@ In vielen Kursen, besonders in [Lernpfadkursen](Learning_path_course/index.de.md
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Verwaltung und Organisation >](Course_Elements/Administration_and_Organisation/index.de.md)<br>
 [Toolbar >](Course_Settings_Toolbar.de.md)<br>
 [Persönliche Werkzeuge: Kalender >](../personal_menu/Calendar.de.md)<br>
 [Lernpfadkurs - Überblick >](Learning_path_course/index.de.md)

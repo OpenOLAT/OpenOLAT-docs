@@ -7,7 +7,7 @@ Name | Assessment
 ---------|----------
 Icon | :o_icon_o_ms_icon:
 Available since | Release 7.1 or earlier
-Functional group | Assessment
+Functional group | [Assessment](Course_Elements/Assessment/index.md)
 Purpose | Assessment of performances, even if they were performed outside OpenOlat (e.g. presence presentations, practical work)
 Assessable | yes
 Specialty / Note |
@@ -108,6 +108,7 @@ The tab "Reminders" shows the [reminders](../learningresources/Course_Reminders.
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Assessment >](Course_Elements/Assessment/index.md)<br>
 [The form element rubric >](../learningresources/Form_Element_Rubric.md)<br>
 [Course elements at a glance >](Course_Elements/index.md)<br>
 [Forms in Rubric Scoring >](../learningresources/Forms_in_Rubric_Scoring.md)<br>

@@ -6,7 +6,7 @@ Name | Mediasite
 ---------|----------
 Icon | ![Symbol des Kursbausteins Mediasite](assets/course_element_mediasite_icon.png){ class=size24  }
 Verfügbar seit | Release 16
-Funktionsgruppe | Wissensvermittlung
+Funktionsgruppe | [Wissensvermittlung](Course_Elements/Knowledge_Transfer/index.de.md)
 Verwendungszweck | Anzeige von Mediasite-Inhalten
 Bewertbar | nein
 Spezialität / Hinweis | Eine Dokumentation finden Sie auf [mediasite.com](https://mediasite.com).
@@ -83,6 +83,7 @@ Verwendet der Kursbaustein einen eigenen Mediasite Server mit LTI 1.3, erhält e
 
 ## Weiterführende Informationen {: #further_information}
 
+[Wissensvermittlung >](Course_Elements/Knowledge_Transfer/index.de.md)<br>
 [mediasite.com >](https://mediasite.com)<br>
 [Externe Werkzeuge: Übersicht >](../../manual_admin/administration/External_Tools_-_Administration/index.de.md)<br>
 [LTI - Deep Linking >](../../manual_admin/administration/LTI_Deeplinking.de.md)<br>
