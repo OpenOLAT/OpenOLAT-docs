@@ -10,7 +10,7 @@ Gruppen, die niemand mehr besucht, räumt der Gruppen-Lebenszyklus auf: Nach Fri
 
 Berechtigte Personen (Gruppenverwalter:innen, Administrator:innen) erhalten bei Klick auf "Gruppen" in der Hauptnavigation ein zusätzliches Tab "Gruppenverwaltung".
 
-![Drei Statuspfeile mit ihren Fristen und die Filterzeile darunter, Tab Gruppenverwaltung im Bereich Gruppen](assets/automatic_group_lifecycle_groupmanagement_v1_de.png){ class="shadow lightbox" title="Tab Gruppenverwaltung im Bereich Gruppen" }
+![Drei Statuspfeile mit Methode und Frist, darunter die Filter Aktiv, Länger ohne Aktivität, Zu inaktivieren und Innerhalb Reaktionsfrist, Tab Gruppenverwaltung](assets/automatic_group_lifecycle_groupmanagement_v1_de.png){ class="shadow lightbox" title="Tab Gruppenverwaltung im Bereich Gruppen" }
 
 Ein Klick auf einen der drei Pfeile listet die Gruppen des jeweiligen Status auf:
 
@@ -28,13 +28,13 @@ Die Zusatzinformationen in den drei Pfeilen beschreiben die Konfiguration, die S
 Systemadministrator:innen können den Verlauf des Gruppen-Lebenszyklus in der System-Administration konfigurieren unter:<br>
 `Administration > Lebenszyklen > Gruppen`
 
-![Menüpunkt Gruppen unter Lebenszyklen markiert, rechts die Statuspfeile und der erste Konfigurationsabschnitt, System-Administration](assets/automatic_group_lifecycle_admin_v1_de.png){ class="shadow lightbox" title="Menü Lebenszyklen der System-Administration" }
+![Menüpunkt Gruppen unter Lebenszyklen markiert, rechts die drei Statuspfeile, die die Konfiguration zusammenfassen](assets/automatic_group_lifecycle_admin_v1_de.png){ class="shadow lightbox" title="Menü Lebenszyklen der System-Administration" }
 
 Die drei Pfeile oben auf der Konfigurationsseite fassen die Einstellungen zusammen. Dieselben Pfeile sehen Gruppenverwalter:innen und Administrator:innen im Tab "Gruppenverwaltung" unter "Gruppen" in der Hauptnavigation.
 
 **Beispiel: Ansicht für Gruppenverwalter:innen**
 
-![Markierte Beispielwerte der drei Statuspfeile: 660, 6 und 2 Tage Frist, automatisch, Tab Gruppenverwaltung](assets/automatic_group_lifecycle_example1_v1_de.png){ class="shadow lightbox" title="Tab Gruppenverwaltung mit Beispielwerten" }
+![Drei Statuspfeile mit markierten Beispielwerten: Inaktivierung nach 660 Tagen ohne Besuch, Löschung nach 6 Tagen, unwiderrufliche Löschung nach 2 Tagen](assets/automatic_group_lifecycle_example1_v1_de.png){ class="shadow lightbox" title="Tab Gruppenverwaltung mit Beispielwerten" }
 
   *  **aktiv:** Die Gruppe wird benutzt und es hat sie jemand innerhalb der eingestellten Frist noch besucht. Im Beispiel sind es 660 Tage ohne Besuch, der Standardwert ist 400 Tage.
 
@@ -104,7 +104,7 @@ Die Beispiele rechnen mit 720 Tagen bis zum Statuswechsel und 10 Tagen Reaktions
 Gruppenbetreuer:innen haben die Möglichkeit, ihre Gruppe aus den automatischen Methoden explizit auszuschliessen. Das heisst, dass alle Aktionen im Gruppen-Lebenszyklus manuell angestossen werden müssen. Sie finden die Option unter:<br>
 `Gruppe > Administration > Gruppen-Lebenszyklus`
 
-![Markierte Checkbox Von den automatischen Methoden ausschliessen, darunter Status und Inaktivierungstermin, Tab Gruppen-Lebenszyklus](assets/automatic_group_lifecycle_groupcoach_v1_de.png){ class="shadow lightbox" title="Tab Gruppen-Lebenszyklus einer Gruppe" }
+![Markierte Checkbox Von den automatischen Methoden ausschliessen, darunter Status, Methode und Inaktivierungstermin, Tab Gruppen-Lebenszyklus](assets/automatic_group_lifecycle_groupcoach_v1_de.png){ class="shadow lightbox" title="Tab Gruppen-Lebenszyklus einer Gruppe" }
 
 !!! info "Wichtig"
 

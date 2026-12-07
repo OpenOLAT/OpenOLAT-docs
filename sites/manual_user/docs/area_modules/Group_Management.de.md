@@ -17,7 +17,7 @@ Im Menü Gruppen finden Sie alle Gruppen, in denen Sie Betreuer:in oder Teilnehm
 
 * **Suche**: Hier können Sie gezielt nach einer bestimmten Gruppe suchen.
 
-![Zwei ausgewählte Gruppen und darüber die Buttons Duplizieren, Zusammenführen, Konten verwalten, Konfigurieren, E-Mail versenden, Inaktivieren und Löschen](assets/group_management_my_groups_v1_de.png){ class="shadow lightbox" title="Tab Meine Gruppen im Menü Gruppen" }
+![Zwei ausgewählte Gruppen und darüber die Buttons Duplizieren, Zusammenführen, Konten verwalten, Konfigurieren, E-Mail versenden, Inaktivieren und Löschen](assets/group_management_my_groups_v2_de.png){ class="shadow lightbox" title="Tab Meine Gruppen im Menü Gruppen · 2026.12.07" }
 
 ## Werkzeuge zum Verwalten
 
@@ -47,7 +47,7 @@ Personen mit der Rolle Gruppenverwalter:in oder Administrator:in sehen im Menü 
 
 Die drei Pfeile oben im Tab zeigen die drei Schritte des Gruppen-Lebenszyklus: aktive, inaktive und gelöschte Gruppen. Jeder Pfeil nennt die eingestellte Methode, also automatisch oder manuell, mit oder ohne Reaktionsfrist (die Tage zwischen der Warnung per E-Mail und dem Schritt), und die Frist bis zum nächsten Schritt.
 
-![Die drei Schritte des Gruppen-Lebenszyklus, Aktive, Inaktive und Gelöschte Gruppen, je mit Methode und Frist](assets/group_management_menu2_groupmanager_v1_de.png){ class="shadow lightbox" title="Tab Gruppenverwaltung im Menü Gruppen" }
+![Die drei Schritte des Gruppen-Lebenszyklus, Aktive, Inaktive und Gelöschte Gruppen, je mit Methode und Frist](assets/group_management_menu2_groupmanager_v2_de.png){ class="shadow lightbox" title="Tab Gruppenverwaltung im Menü Gruppen · 2026.12.07" }
 
 Hier sehen Gruppenverwalter:innen zusätzlich alle Gruppen des Systems, veröffentlichte wie nicht veröffentlichte, und können diese Gruppen im selben Umfang verwalten, wie Gruppenbetreuer:innen ihre eigenen Gruppen.
 

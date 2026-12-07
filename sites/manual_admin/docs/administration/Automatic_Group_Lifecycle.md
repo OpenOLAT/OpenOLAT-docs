@@ -10,7 +10,7 @@ The group life cycle cleans up groups that nobody visits any more: after periods
 
 Authorized persons (group managers, administrators) receive the additional tab "Group management" when they click on "Groups" in the main navigation.
 
-![Three status arrows with their deadlines and the filter row below, Group management tab in the Groups area](assets/automatic_group_lifecycle_groupmanagement_v1_de.png){ class="shadow lightbox" title="Group management tab in the Groups area" }
+![Three status arrows with method and deadline, below them the filters Active, Longer without activity, To inactivate and Within reaction time, Group management tab](assets/automatic_group_lifecycle_groupmanagement_v1_en.png){ class="shadow lightbox" title="Group management tab in the Groups area · 2026.12.07" }
 
 A click on one of the three arrows lists the groups of the respective status:
 
@@ -28,13 +28,13 @@ The additional information in the three arrows describes the configuration set u
 System administrators can configure the progress of the group life cycle in the system administration under:<br>
 `Administration > Life cycles > Groups`
 
-![Menu item Groups under Life cycles highlighted, on the right the status arrows and the first configuration section, system administration](assets/automatic_group_lifecycle_admin_v1_de.png){ class="shadow lightbox" title="Life cycles menu of the system administration" }
+![Menu item Groups under Life cycles highlighted, on the right the three status arrows that summarize the configuration](assets/automatic_group_lifecycle_admin_v1_en.png){ class="shadow lightbox" title="Life cycles menu of the system administration · 2026.12.07" }
 
 The three arrows at the top of the configuration page summarize the settings. Group managers and administrators see the same arrows in the "Group management" tab under "Groups" in the main navigation.
 
 **Example: View for group managers**
 
-![Highlighted example values of the three status arrows: 660, 6 and 2 days, automatic, Group management tab](assets/automatic_group_lifecycle_example1_v1_de.png){ class="shadow lightbox" title="Group management tab with example values" }
+![Three status arrows with example values: inactivation after 660 days without visit, deletion after 6 days, permanent deletion after 2 days, Group management tab](assets/automatic_group_lifecycle_example1_v1_en.png){ class="shadow lightbox" title="Group management tab with example values · 2026.12.07" }
 
   *  **active:** The group is used and someone has visited it within the set period. In the example it is 660 days without a visit, the default value is 400 days.
 
@@ -102,9 +102,9 @@ The examples use 720 days until the status change and a reaction time of 10 days
 ## Exclusion of a group from the group life cycle [:octicons-tag-16:{ title="from Release 17.1 (OO-5887)" }](https://track.frentix.com/issue/OO-5887)
 
 Group coaches have the option of explicitly excluding their group from the automatic methods. This means that all actions in the group life cycle must be triggered manually. You will find the option under:<br>
-`Group > Administration > Group Life Cycle`
+`Group > Administration > Group life cycle`
 
-![Highlighted checkbox Exclude from the automatic methods, below it status and inactivation date, Group Life Cycle tab](assets/automatic_group_lifecycle_groupcoach_v1_de.png){ class="shadow lightbox" title="Group life cycle tab of a group" }
+![Highlighted checkbox Exclude from the automatic methods, below it status, method and inactivation date, Group life cycle tab](assets/automatic_group_lifecycle_groupcoach_v1_en.png){ class="shadow lightbox" title="Group life cycle tab of a group · 2026.12.07" }
 
 !!! info "Important"
 

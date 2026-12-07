@@ -2,7 +2,7 @@
 
 In the Groups menu, you find all groups in which you are a coach or participant, and the groups you can join. You open it by clicking "Groups" in the main navigation.
 
-![Tabs Favorites, My groups, Inactive groups, Published groups and Search, plus the button Create group](assets/group_management_menu_participants_v1_de.png){ class="shadow lightbox" title="Groups menu in the main navigation" }
+![Tabs Favorites, My groups, Inactive groups, Published groups and Search, plus the button Create group](assets/group_management_menu_participants_v1_en.png){ class="shadow lightbox" title="Groups menu in the main navigation · 2026.12.07" }
 
 
 With the tabs, you display your groups, your bookmarked groups, your inactive groups and all published groups, or search for a specific group. With the button "Create group" you create a new group, provided you are allowed to create groups, see [Who can create a group?](../groups/Create_Groups.md#found_a_group)
@@ -17,7 +17,7 @@ With the tabs, you display your groups, your bookmarked groups, your inactive gr
 
 * **Search**: Here you can search for a specific group.
 
-![Two selected groups and above them the buttons Duplicate, Merge, Manage members, Configure, Send E-mail, Inactivate and Delete](assets/group_management_my_groups_v1_de.png){ class="shadow lightbox" title="My groups tab in the Groups menu" }
+![Two selected groups and above them the buttons Duplicate, Merge, Manage members, Configure, Send E-mail, Inactivate and Delete](assets/group_management_my_groups_v1_en.png){ class="shadow lightbox" title="My groups tab in the Groups menu · 2026.12.07" }
 
 ## Management tools
 
@@ -47,7 +47,7 @@ Persons with the role group manager or administrator additionally see the tab "G
 
 The three arrows at the top of the tab show the three steps of the group life cycle: active, inactive and deleted groups. Each arrow names the configured method, i.e. automatic or manual, with or without reaction time (the days between the warning by e-mail and the step), and the period until the next step.
 
-![The three steps of the group life cycle, Active, Inactive and Deleted groups, each with method and period](assets/group_management_menu2_groupmanager_v1_de.png){ class="shadow lightbox" title="Group management tab in the Groups menu" }
+![The three steps of the group life cycle, Active, Inactive and Deleted groups, each with method and period](assets/group_management_menu2_groupmanager_v1_en.png){ class="shadow lightbox" title="Group management tab in the Groups menu · 2026.12.07" }
 
 Here, group managers additionally see all groups of the system, published and unpublished, and can manage these groups to the same extent as group coaches manage their own groups.
 

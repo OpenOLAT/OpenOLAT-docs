@@ -98,7 +98,7 @@ The dialog lists the elements alphabetically. The selection covers:
 * Subscriptions
 * Tasks
 
-![Mandatory field Export elements with 22 check boxes, above it the link to the data, below it Start export](assets/data_protection_export_dialog_v1_en.png){ class="shadow lightbox" title="Export user data dialog" }
+![Mandatory field Export elements with 22 check boxes, above it the link to the data, below it Start export](assets/data_protection_export_dialog_v2_en.png){ class="shadow lightbox" title="Export user data dialog · 2026.12.07" }
 
 [To the top of the page ^](#data_protection)
 

@@ -77,7 +77,7 @@ Dort schränken Sie die Selbstregistrierung bei Bedarf weiter ein, etwa auf best
 
 Konten, die niemand mehr braucht, löschen Administrator:innen über "Konten löschen". Die Ansicht zeigt in den Tabs "Konten ohne Aktivität", "Deaktivierte Konten" und "Bereit zu löschen" die Kandidaten für eine Löschung. In der Trefferliste der Kontosuche löschen Administrator:innen markierte Konten zusätzlich über den Button "Konto löschen".
 
-![Markierte Zeile in der Trefferliste, darüber der Button Konto löschen neben E-Mail versenden, Kontoeinstellungen ändern und Status ändern](assets/delete_user_var1_step2_v1_de.png){ class="shadow lightbox" title="Trefferliste der Kontosuche" }
+![Markierte Zeile in der Trefferliste, darüber der Button Konto löschen neben E-Mail versenden, Kontoeinstellungen ändern und Status ändern](assets/delete_user_var1_step2_v2_de.png){ class="shadow lightbox" title="Trefferliste der Kontosuche · 2026.12.07" }
 
 Beim Löschen ersetzt OpenOlat den Anmeldenamen durch eine anonyme Kennung und leert die Profildaten. Was genau gelöscht wird und was erhalten bleibt, beschreibt [Benutzer:in löschen](Delete_User.de.md).
 

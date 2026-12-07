@@ -47,12 +47,12 @@ Suchen Sie in der Kontosuche die Konten, die Sie löschen wollen:<br>
 **Schritt 2:**<br>
 Markieren Sie im Suchergebnis die zu löschenden Benutzer:innen in der Checkbox am Anfang der Zeile. Sobald mindestens 1 Person markiert ist, erscheint u.a. der Button "Konto löschen" über der Liste.
 
-![Kontrollkästchen einer Zeile angehakt, darüber erscheint der Button Konto löschen](assets/delete_user_var1_step2_v1_de.png){ class="shadow lightbox" title="Trefferliste der Kontosuche" }
+![Kontrollkästchen einer Zeile angehakt, darüber erscheint der Button Konto löschen](assets/delete_user_var1_step2_v2_de.png){ class="shadow lightbox" title="Trefferliste der Kontosuche · 2026.12.07" }
 
 **Schritt 3:**<br>
 Nach Klick auf diesen Button erscheint nochmals eine Sicherheitsabfrage, die Sie bestätigen müssen.
 
-![Sicherheitsabfrage Konto löschen mit Warnhinweis und Kontrollkästchen Bestätigung, das vor dem Löschen anzuhaken ist](assets/delete_user_var1_step3_v1_de.png){ class="shadow lightbox" title="Sicherheitsabfrage über der Kontosuche" }
+![Sicherheitsabfrage Konto löschen mit Warnhinweis und Kontrollkästchen Bestätigung, das vor dem Löschen anzuhaken ist](assets/delete_user_var1_step3_v2_de.png){ class="shadow lightbox" title="Sicherheitsabfrage über der Kontosuche · 2026.12.07" }
 
 [Zum Seitenanfang ^](#delete_user)
 
@@ -64,7 +64,7 @@ Nach Klick auf diesen Button erscheint nochmals eine Sicherheitsabfrage, die Sie
 Auch über den Link "Konten löschen" wählen Sie Konten aus und löschen sie:<br>
 `Benutzerverwaltung > Konten löschen`
 
-![Link Konten löschen in der Werkzeugleiste über dem Suchformular](assets/delete_user_var2_step1_v1_de.png){ class="shadow lightbox" title="Werkzeugleiste der Kontosuche" }
+![Link Konten löschen in der Werkzeugleiste über dem Suchformular](assets/delete_user_var2_step1_v2_de.png){ class="shadow lightbox" title="Werkzeugleiste der Kontosuche · 2026.12.07" }
 
 **Schritt 2:**<br>
 Die potenziellen Kandidat:innen für eine Löschung sind auf 3 Tabs vorsortiert. Sie zeigen die Konten vor der Deaktivierung, nach der Deaktivierung und vor der Löschung:
