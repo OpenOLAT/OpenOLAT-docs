@@ -149,9 +149,9 @@ The choice only applies to this exam. The setting "Safe Exam Browser - Type of u
 !!! tip "Prerequisite"
     The template selection "System" is only available if at least one active template exists in the System Administration under `Administration > e-Assessment > Assessment management > Tab "Safe Exam Browser configuration"`.
 
-**Template type**: Shows whether the template is a "Form" or a "SEB-File". Administrators fill in a form field by field in OpenOlat; a SEB-File they upload. For a form, the button "Create a copy and customise it" appears next to it: it takes the values of the template into a "Customised" configuration that you can change for this exam.
+**Template type**: Shows whether the template is a "Form" or a "SEB-File". System administrators fill in a form field by field in OpenOlat; a SEB-File they upload. For a form, the button "Create a copy and customise it" appears next to it: it takes the values of the template into a "Customised" configuration that you can change for this exam.
 
-**Information for authors**: If administrators have stored a note in the selected template for the persons who set up exams, it is displayed here.
+**Information for authors**: If system administrators have stored a note in the selected template for the persons who set up exams, it is displayed here.
 
 Under the heading "Assessment mode-specific configuration" you find the settings that apply to this specific exam:
 
@@ -221,11 +221,11 @@ An exam from an event also appears in the assessment management of the course an
 
 Participants who are assigned to an exam are informed about the start of the exam at the beginning of the exam or at the beginning of the prep time: OpenOlat shows them the window "Current exam". If OpenOlat is still blocked at the end of the exam due to a follow-up time, they are also informed of this.
 
-![Window "Current exam" with course, time period, lock notices and the request to use the Safe Exam Browser](assets/assessment_management_exam_info1_v1_en.png){ class="shadow lightbox" title="Window Current exam for participants" }
+![Window "Current exam" in the prep time: course, time period and lock notices, plus the countdown to the start of the exam and the not yet clickable button "Go to exam"](assets/assessment_management_exam_info1_v2_en.png){ class="shadow lightbox" title="Window Current exam for participants · 2026.12.07" }
 
 If the option "Manual" is selected under "Start / End mode", a person starts the exam themselves, for example the supervisor in the exam room as soon as everyone is ready. For this, the overview of the [assessment tool](Assessment_tool_overview/index.md) shows the button "Start exam" next to the exam in the area "Assessment mode". You open the assessment tool under: `Course > Administration > Assessment tool`. The button appears from the day on which the exam begins, not only at the configured time. Who sees it is described in the section [Who can start and finish an exam manually](#start_stop_rights).
 
-![Assessment tool and area Assessment mode marked, in it the line "0 of at most 1 participants are waiting for assessment start." above the button "Start exam"](assets/assessment_management_exam_coach_v2_en.png){ class="shadow lightbox" title="Overview of the assessment tool · 2026.11.18" }
+![Assessment tool and area Assessment mode in the prep time marked, in it the line "3 of at most 3 participants are waiting for assessment start." above the button "Start exam"](assets/assessment_management_exam_coach_v3_en.png){ class="shadow lightbox" title="Overview of the assessment tool · 2026.12.07" }
 
 With manual start, the exam begins as soon as someone clicks "Start exam", also before or after the planned time. OpenOlat moves the end by the same time, so the configured exam duration remains the same. If nobody clicks earlier, the prep time begins at the planned time before the configured start and lasts until someone clicks "Start exam". Until then, the participants see the window "Current exam", and they cannot click the button "Go to exam" in it yet. Without prep time, OpenOlat remains open until someone clicks "Start exam": the exam keeps the status "Scheduled", and the participants continue to work normally, also after the planned time. An exam with manual end only ends when someone clicks "Finish exam".
 
@@ -234,18 +234,19 @@ During the exam, coaches follow the assessment mode in the overview of the asses
 In the assessment tool, they also assess tasks and essay questions of tests directly and release the assessment for the participants. This allows the exam to be discussed right afterwards.
 
 
-### How many participants are already there [:octicons-tag-16:{ title="from Release 15.2 (OO-4766)" }](https://track.frentix.com/issue/OO-4766) {: #participant_count}
+### How many participants have already been in OpenOlat [:octicons-tag-16:{ title="from Release 15.2 (OO-4766)" }](https://track.frentix.com/issue/OO-4766) {: #participant_count}
 
-Before and during an exam, you want to know whether all participants are there. For this, the area "Assessment mode" of the assessment tool shows a line such as "3 of at most 20 participants are waiting for assessment start." next to the exam. In the image of the assessment tool overview above, it is directly above the button "Start exam", there with "0 of at most 1". When the assessment tool shows the area "Assessment mode" at all is described on the page [Assessment tool - overview](Assessment_tool_overview/index.md).
+Before and during an exam, you want to know whether all participants are there. For this, the area "Assessment mode" of the assessment tool shows a line such as "3 of at most 20 participants are waiting for assessment start." next to the exam. In the image of the assessment tool overview above, it is directly above the button "Start exam", there with "3 of at most 3": all three persons the exam applies to are counted. When the assessment tool shows the area "Assessment mode" at all is described on the page [Assessment tool - overview](Assessment_tool_overview/index.md).
 
 * The second number, after "at most", counts all persons the exam applies to: the participants you defined in the tab "Access" under "Participants", and with the option "Apply exam setting for coach" switched on also their coaches. For an exam from an [event](#exam_from_event), these are the participants of the event.
-* The first number counts how many of them are already in OpenOlat. As long as the exam has the status "Scheduled", it counts each of these persons who is currently logged in to OpenOlat, also outside the course. The exam has the status "Scheduled" before the prep time, and with manual start without prep time until someone clicks "Start exam". From the prep time on, it counts who waits for the start in the window "Current exam" or has already opened the exam with the button "Go to exam" in this window. If the exam requires the Safe Exam Browser, from the prep time on only those wait who have opened OpenOlat in the Safe Exam Browser with the configuration of the exam.
+* The first number counts how many of them have already been in OpenOlat. As long as the exam has the status "Scheduled", it counts each of these persons who is currently logged in to OpenOlat, also outside the course. The exam has the status "Scheduled" before the [prep time](#tab_general), without prep time until the start, and with manual start without prep time until someone clicks "Start exam". From the prep time on, it counts who waits for the start in the window "Current exam" or has already opened the exam with the button "Go to exam" in this window. If the exam requires the Safe Exam Browser, from the prep time on only those wait who have opened OpenOlat in the Safe Exam Browser with the configuration of the exam.
+* The first number does not drop when a counted person logs out again: once counted, a person stays in the number. Whoever was logged in before the prep time therefore also counts from the prep time on, without waiting in the window "Current exam".
 
-If both numbers match, all persons the exam applies to are there. Before the prep time, this only means that all of them are logged in to OpenOlat. If the second number is higher than the number of members of your group, the exam also applies to further participants of the course or of further groups, or the coaches are counted (next paragraph). Which reason applies is shown in the tab "Access" of the exam: the option under "Participants" and the option "Apply exam setting for coach". The line updates itself while the page is open.
+If both numbers match, all persons the exam applies to are counted. Before the prep time, this only means that all of them have logged in to OpenOlat once. If the second number is higher than the number of members of your group, the exam also applies to further participants of the course or of further groups, or the coaches are counted (next paragraph). Which reason applies is shown in the tab "Access" of the exam: the option under "Participants" and the option "Apply exam setting for coach". The line updates itself while the page is open.
 
 If the option "Apply exam setting for coach" is switched on in the tab "Access", both numbers also count the coaches, although the line says "participants". Owners are not counted. The numbers are the same for everyone who sees the line: coaches who only see the participants of their groups in the assessment tool also see all persons the exam applies to in the line.
 
-After the start, the line reads, for example, "18 of at most 20 participants are currently taking the exam." The first number still counts everyone who is there: also those who have not yet opened the exam with "Go to exam" and those who have already submitted it. So the line says who is there, not who is currently writing. How far the individual participants are with the test is shown by the assessment tool at the course element "Test" in the tab "Participants", in the column "Status", for example "Started": [View and assess tests](Course_Element_Test/Test_Results.md#assess)
+After the start, the line reads, for example, "18 of at most 20 participants are currently taking the exam." The first number still contains everyone counted so far: also those who have not yet opened the exam with "Go to exam", those who have already submitted it and those who have logged out again. So the line says who was there, not who is currently writing. How far the individual participants are with the test is shown by the assessment tool at the course element "Test" in the tab "Participants", in the column "Status", for example "Started": [View and assess tests](Course_Element_Test/Test_Results.md#assess)
 
 When the line appears depends on whether you may start the exam ([Who can start and finish an exam manually](#start_stop_rights)):
 
@@ -255,7 +256,7 @@ When the line appears depends on whether you may start the exam ([Who can start 
 The same line is also shown in:
 
 * the tab "Assessment mode" of the [course element "Test"](Course_Element_Test/Test_Results.md#assess), if you open the course element in the course itself, for owners and all coaches of the course
-* the info icon in the banner of the exam: persons with access to the assessment tool (owners, coaches and members with the right "Assessment tool") see this banner at the top of the course while the exam is running or in the prep or follow-up time. It shows the status and the title of the exam, the info icon is next to the title. If only one exam is active in the course, the banner also shows persons with the right to start the button "Start exam" and, after the start, "Finish exam".
+* the info icon in the banner of the exam: persons with access to the assessment tool (owners, coaches and members with the right "Assessment tool") see this banner at the top of the course while the exam is running or in the prep or follow-up time. It shows the status and the title of the exam, the info icon is next to the title. A click on the info icon opens a window with the time period, the prep time and follow-up, and the line. If only one exam is active in the course, the banner also shows persons with the right to start the button "Start exam" and, after the start, "Finish exam".
 
 
 ### Who can start and finish an exam manually {: #start_stop_rights}
@@ -268,7 +269,7 @@ The buttons "Start exam" and then "Finish exam" in the assessment tool are shown
 * members with the right "Assessment tool"
 * coaches who are selected under "Teacher" in the event of the exam (see [Assessment mode from an event](#exam_from_event))
 
-Members with the right "Assessment tool" and teachers of the event also find the same button in the [course element "Test"](Course_Element_Test/index.md) in the tab "Assessment mode".
+Members with the right "Assessment tool" and teachers of the event also find the same button in the [course element "Test"](Course_Element_Test/Test_Results.md#assess) in the tab "Assessment mode".
 
 In the assessment management, persons with owner rights and members with the right "Assessment mode" or "Course editor" start and finish the exam with the buttons "Start" and "Finish" in the list of exams:<br>
 `Course > Administration > Assessment management > Tab "Configuration assessment mode"`
@@ -306,7 +307,7 @@ If the exam ends manually, the persons who may also start the exam end it ([Who 
 
 All three open the same dialog "End the exam", described in the next section.
 
-![Banner of the running exam with button "Finish exam" and area Assessment mode with status In progress and the same button marked](assets/assessment_management_exam_stop_v1_en.png){ class="shadow lightbox" title="Overview of the assessment tool" }
+![Banner of the running exam with button "Finish exam" and area Assessment mode with status In progress, the line "3 of at most 3 participants are currently taking the exam." and the same button marked](assets/assessment_management_exam_stop_v2_en.png){ class="shadow lightbox" title="Overview of the assessment tool · 2026.12.07" }
 
 If the exam has a follow-up, the follow-up starts with the click on "End" in the dialog when the exam is ended manually. OpenOlat sets the end of the exam to the time of the click. The overview of the assessment tool then shows the status "Follow-up" and "Ends at" with the end of the follow-up. In the window "Current exam", participants see the period of the exam up to the click and the note that they must wait until the follow-up has expired. Without a follow-up, OpenOlat does not change the scheduled end.
 
@@ -341,14 +342,14 @@ If you leave the option empty, these persons continue writing while the exam end
 [Assessment tool - overview >](Assessment_tool_overview/index.md)<br>
 [Evaluate and manage tests >](Course_Element_Test/Test_Results.md)<br>
 [Roles and Rights: Which roles are available? >](../basic_concepts/Roles/index.md)<br>
-[Course Element "Test" >](Course_Element_Test/index.md)<br>
 [Members management >](Members_management.md)<br>
 [Assessment of course modules >](Assessment_of_course_modules.md)<br>
 [Assessing tests >](Assessing_tests.md)
 
 **Further reading**<br>
 [Assessment management: assessment inspection >](Assessment_inspection.md)<br>
-[Test: Settings >](Test_settings.md)
+[Test: Settings >](Test_settings.md)<br>
+[Course Element "Test" >](Course_Element_Test/index.md)
 
 [To the top of the page ^](#Assessment_mode)
 

@@ -150,9 +150,9 @@ Die Wahl gilt nur für diese Prüfung. Die Einstellung "Safe Exam Browser - Art 
 !!! tip "Voraussetzung"
     Die Vorlagenauswahl "System" steht nur zur Verfügung, wenn in der System-Administration unter `Administration > e-Assessment > Prüfungsverwaltung > Tab "Safe Exam Browser Konfiguration"` mindestens eine aktive Vorlage angelegt ist.
 
-**Vorlage Typ**: Zeigt, ob die Vorlage ein "Formular" oder eine "SEB-Datei" ist. Ein Formular haben Administrator:innen in OpenOlat Feld für Feld ausgefüllt, eine SEB-Datei haben sie hochgeladen. Bei einem Formular steht daneben der Button "Kopie erstellen und anpassen": Er übernimmt die Werte der Vorlage in eine Konfiguration "Benutzerdefiniert", die Sie für diese Prüfung ändern können.
+**Vorlage Typ**: Zeigt, ob die Vorlage ein "Formular" oder eine "SEB-Datei" ist. Ein Formular haben Systemadministrator:innen in OpenOlat Feld für Feld ausgefüllt, eine SEB-Datei haben sie hochgeladen. Bei einem Formular steht daneben der Button "Kopie erstellen und anpassen": Er übernimmt die Werte der Vorlage in eine Konfiguration "Benutzerdefiniert", die Sie für diese Prüfung ändern können.
 
-**Hinweis für Autoren**: Haben Administrator:innen in der gewählten Vorlage einen Hinweis für die Personen hinterlegt, die Prüfungen einrichten, erscheint er hier.
+**Hinweis für Autoren**: Haben Systemadministrator:innen in der gewählten Vorlage einen Hinweis für die Personen hinterlegt, die Prüfungen einrichten, erscheint er hier.
 
 Unter der Überschrift "Prüfungsmodus-spezifische Konfiguration" stehen die Einstellungen, die für genau diese Prüfung gelten:
 
@@ -222,11 +222,11 @@ Eine Prüfung aus einem Termin erscheint auch in der Prüfungsverwaltung des Kur
 
 Teilnehmende, die einer Prüfung zugeteilt sind, werden zu Beginn der Prüfung bzw. zu Beginn der Vorlaufzeit über den Start der Prüfung informiert: OpenOlat zeigt ihnen das Fenster "Aktuelle Prüfung". Sollte OpenOlat durch eine Nachlaufzeit am Ende der Prüfung noch gesperrt sein, werden sie ebenfalls darüber informiert.
 
-![Fenster "Aktuelle Prüfung" mit Kurs, Zeitraum, Sperrhinweisen und Countdown bis zum Prüfungsbeginn](assets/assessment_management_exam_info1_v1_de.png){ class="shadow lightbox" title="Fenster Aktuelle Prüfung für Teilnehmende" }
+![Fenster "Aktuelle Prüfung" in der Vorlaufzeit: Kurs, Zeitraum und Sperrhinweise, dazu der Countdown bis zum Prüfungsbeginn und der noch nicht klickbare Button "Zur Prüfung"](assets/assessment_management_exam_info1_v2_de.png){ class="shadow lightbox" title="Fenster Aktuelle Prüfung für Teilnehmende · 2026.12.07" }
 
 Ist bei "Art des Beginns/Endes" die Option "Manuell" gewählt, startet eine Person die Prüfung selbst, zum Beispiel die Aufsicht im Prüfungsraum, sobald alle bereit sind. Dafür zeigt die Übersicht des [Bewertungswerkzeugs](Assessment_tool_overview/index.de.md) im Bereich "Prüfungsmodus" bei der Prüfung den Button "Prüfung starten". Das Bewertungswerkzeug öffnen Sie unter: `Kurs > Administration > Bewertungswerkzeug`. Der Button erscheint ab dem Tag, an dem die Prüfung beginnt, und nicht erst zur konfigurierten Uhrzeit. Wer ihn sieht, beschreibt der Abschnitt [Wer eine Prüfung manuell starten und beenden kann](#start_stop_rights).
 
-![Bewertungswerkzeug und Bereich Prüfungsmodus markiert, darin die Zeile "0 von maximal 1 Teilnehmer:innen warten auf Prüfungsstart." über dem Button "Prüfung starten"](assets/assessment_management_exam_coach_v2_de.png){ class="shadow lightbox" title="Übersicht des Bewertungswerkzeugs · 2026.10.22" }
+![Bewertungswerkzeug und Bereich Prüfungsmodus in der Vorlaufzeit markiert, darin die Zeile "3 von maximal 3 Teilnehmer:innen warten auf Prüfungsstart." über dem Button "Prüfung starten"](assets/assessment_management_exam_coach_v3_de.png){ class="shadow lightbox" title="Übersicht des Bewertungswerkzeugs · 2026.12.07" }
 
 Bei manuellem Start beginnt die Prüfung, sobald jemand "Prüfung starten" klickt, auch vor oder nach der geplanten Uhrzeit. OpenOlat verschiebt das Ende um dieselbe Zeit, die konfigurierte Prüfungsdauer bleibt also gleich. Klickt niemand vorher, beginnt die Vorlaufzeit zur geplanten Zeit vor dem konfigurierten Beginn und dauert, bis jemand "Prüfung starten" klickt. Bis dahin sehen die Teilnehmenden das Fenster "Aktuelle Prüfung", den Button "Zur Prüfung" darin klicken sie noch nicht an. Ohne Vorlaufzeit bleibt OpenOlat bis zum Klick auf "Prüfung starten" offen: Die Prüfung behält den Status "Geplant", und die Teilnehmenden arbeiten normal weiter, auch nach der geplanten Uhrzeit. Beendet ist eine Prüfung mit manuellem Ende erst, wenn jemand "Prüfung beenden" klickt.
 
@@ -235,18 +235,19 @@ Während der Prüfung verfolgen Betreuer:innen den Prüfungsmodus in der Übersi
 Im Bewertungswerkzeug bewerten sie auch Aufgaben und Freitextfragen von Tests direkt und geben die Bewertung für die Teilnehmenden frei. So lässt sich eine Prüfung gleich im Anschluss besprechen.
 
 
-### Wie viele Teilnehmende schon da sind [:octicons-tag-16:{ title="ab Release 15.2 (OO-4766)" }](https://track.frentix.com/issue/OO-4766) {: #participant_count}
+### Wie viele Teilnehmende schon in OpenOlat waren [:octicons-tag-16:{ title="ab Release 15.2 (OO-4766)" }](https://track.frentix.com/issue/OO-4766) {: #participant_count}
 
-Vor und während einer Prüfung wollen Sie wissen, ob alle Teilnehmenden da sind. Dafür zeigt der Bereich "Prüfungsmodus" des Bewertungswerkzeugs bei der Prüfung eine Zeile wie "3 von maximal 20 Teilnehmer:innen warten auf Prüfungsstart." Im Bild der Übersicht des Bewertungswerkzeugs oben steht sie direkt über dem Button "Prüfung starten", dort mit "0 von maximal 1". Wann das Bewertungswerkzeug den Bereich "Prüfungsmodus" überhaupt zeigt, beschreibt die Seite [Bewertungswerkzeug - Übersicht](Assessment_tool_overview/index.de.md).
+Vor und während einer Prüfung wollen Sie wissen, ob alle Teilnehmenden da sind. Dafür zeigt der Bereich "Prüfungsmodus" des Bewertungswerkzeugs bei der Prüfung eine Zeile wie "3 von maximal 20 Teilnehmer:innen warten auf Prüfungsstart." Im Bild der Übersicht des Bewertungswerkzeugs oben steht sie direkt über dem Button "Prüfung starten", dort mit "3 von maximal 3": Alle drei Personen, für die die Prüfung gilt, sind gezählt. Wann das Bewertungswerkzeug den Bereich "Prüfungsmodus" überhaupt zeigt, beschreibt die Seite [Bewertungswerkzeug - Übersicht](Assessment_tool_overview/index.de.md).
 
 * Die zweite Zahl, nach "maximal", zählt alle Personen, für die die Prüfung gilt: die Teilnehmenden, die Sie im Tab "Zugang" unter "Teilnehmende" festgelegt haben, und bei eingeschalteter Option "Prüfungskonfiguration auch bei Betreuenden anwenden" auch deren Betreuer:innen. Bei einer Prüfung aus einem [Termin](#exam_from_event) sind es die Teilnehmenden des Termins.
-* Die erste Zahl zählt, wie viele davon schon in OpenOlat sind. Solange die Prüfung den Status "Geplant" hat, zählt jede dieser Personen mit, die gerade in OpenOlat eingeloggt ist, auch ausserhalb des Kurses. Den Status "Geplant" hat die Prüfung vor der Vorlaufzeit, bei manuellem Start ohne Vorlaufzeit bis zum Klick auf "Prüfung starten". Ab der Vorlaufzeit zählt, wer im Fenster "Aktuelle Prüfung" auf den Start wartet oder die Prüfung mit dem Button "Zur Prüfung" in diesem Fenster schon geöffnet hat. Verlangt die Prüfung den Safe Exam Browser, wartet ab der Vorlaufzeit nur, wer OpenOlat im Safe Exam Browser mit der Konfiguration der Prüfung geöffnet hat.
+* Die erste Zahl zählt, wie viele davon schon in OpenOlat waren. Solange die Prüfung den Status "Geplant" hat, zählt jede dieser Personen mit, die gerade in OpenOlat eingeloggt ist, auch ausserhalb des Kurses. Den Status "Geplant" hat die Prüfung vor der [Vorlaufzeit](#tab_general), ohne Vorlaufzeit bis zum Beginn und bei manuellem Start ohne Vorlaufzeit bis zum Klick auf "Prüfung starten". Ab der Vorlaufzeit zählt, wer im Fenster "Aktuelle Prüfung" auf den Start wartet oder die Prüfung mit dem Button "Zur Prüfung" in diesem Fenster schon geöffnet hat. Verlangt die Prüfung den Safe Exam Browser, wartet ab der Vorlaufzeit nur, wer OpenOlat im Safe Exam Browser mit der Konfiguration der Prüfung geöffnet hat.
+* Die erste Zahl sinkt nicht, wenn sich eine gezählte Person wieder abmeldet: Wer einmal gezählt ist, bleibt in der Zahl. Wer vor der Vorlaufzeit eingeloggt war, zählt deshalb auch ab der Vorlaufzeit mit, ohne im Fenster "Aktuelle Prüfung" zu warten.
 
-Stimmen beide Zahlen überein, sind alle Personen da, für die die Prüfung gilt. Vor der Vorlaufzeit heisst das nur, dass alle in OpenOlat eingeloggt sind. Ist die zweite Zahl höher, als Ihre Gruppe Mitglieder hat, gilt die Prüfung auch für weitere Teilnehmende des Kurses oder weiterer Gruppen, oder die Betreuer:innen zählen mit (nächster Absatz). Welcher Grund zutrifft, zeigt der Tab "Zugang" der Prüfung: die Option unter "Teilnehmende" und die Option "Prüfungskonfiguration auch bei Betreuenden anwenden". Die Zeile aktualisiert sich von selbst, solange die Seite offen ist.
+Stimmen beide Zahlen überein, sind alle Personen gezählt, für die die Prüfung gilt. Vor der Vorlaufzeit heisst das nur, dass alle einmal in OpenOlat eingeloggt waren. Ist die zweite Zahl höher, als Ihre Gruppe Mitglieder hat, gilt die Prüfung auch für weitere Teilnehmende des Kurses oder weiterer Gruppen, oder die Betreuer:innen zählen mit (nächster Absatz). Welcher Grund zutrifft, zeigt der Tab "Zugang" der Prüfung: die Option unter "Teilnehmende" und die Option "Prüfungskonfiguration auch bei Betreuenden anwenden". Die Zeile aktualisiert sich von selbst, solange die Seite offen ist.
 
 Ist im Tab "Zugang" die Option "Prüfungskonfiguration auch bei Betreuenden anwenden" eingeschaltet, zählen beide Zahlen auch die Betreuer:innen mit, obwohl die Zeile "Teilnehmer:innen" sagt. Besitzer:innen zählen nicht mit. Die Zahlen sind für alle gleich, die die Zeile sehen: Auch Betreuer:innen, die im Bewertungswerkzeug nur die Teilnehmenden ihrer Gruppen sehen, sehen in der Zeile alle Personen, für die die Prüfung gilt.
 
-Nach dem Start lautet die Zeile zum Beispiel "18 von maximal 20 Teilnehmer:innen nehmen aktuell an der Prüfung teil." Die erste Zahl zählt weiterhin alle, die da sind: auch wer die Prüfung noch nicht mit "Zur Prüfung" geöffnet hat und wer sie schon abgegeben hat. Die Zeile sagt also, wer da ist, nicht wer gerade schreibt. Wie weit die einzelnen Teilnehmenden mit dem Test sind, zeigt das Bewertungswerkzeug beim Kursbaustein "Test" im Tab "Teilnehmer:innen", in der Spalte "Status", zum Beispiel "Gestartet": [Tests einsehen und bewerten](Course_Element_Test/Test_Results.de.md#assess)
+Nach dem Start lautet die Zeile zum Beispiel "18 von maximal 20 Teilnehmer:innen nehmen aktuell an der Prüfung teil." Die erste Zahl enthält weiterhin alle, die bisher gezählt wurden: auch wer die Prüfung noch nicht mit "Zur Prüfung" geöffnet hat, wer sie schon abgegeben hat und wer sich wieder abgemeldet hat. Die Zeile sagt also, wer da war, nicht wer gerade schreibt. Wie weit die einzelnen Teilnehmenden mit dem Test sind, zeigt das Bewertungswerkzeug beim Kursbaustein "Test" im Tab "Teilnehmer:innen", in der Spalte "Status", zum Beispiel "Gestartet": [Tests einsehen und bewerten](Course_Element_Test/Test_Results.de.md#assess)
 
 Wann die Zeile erscheint, hängt davon ab, ob Sie die Prüfung starten dürfen ([Wer eine Prüfung manuell starten und beenden kann](#start_stop_rights)):
 
@@ -256,7 +257,7 @@ Wann die Zeile erscheint, hängt davon ab, ob Sie die Prüfung starten dürfen (
 Dieselbe Zeile zeigen auch:
 
 * der Tab "Prüfungsmodus" im [Kursbaustein "Test"](Course_Element_Test/Test_Results.de.md#assess), wenn Sie den Kursbaustein im Kurs selbst öffnen, für Besitzer:innen und alle Betreuer:innen des Kurses
-* das Info-Symbol im Banner der Prüfung: Personen mit Zugriff auf das Bewertungswerkzeug (Besitzer:innen, Betreuer:innen und Mitglieder mit dem Recht "Bewertungs-Werkzeug") sehen dieses Banner oben im Kurs, solange die Prüfung läuft oder in der Vor- oder Nachlaufzeit ist. Es nennt den Status und den Titel der Prüfung, das Info-Symbol steht neben dem Titel. Ist im Kurs nur eine Prüfung aktiv, zeigt das Banner Personen mit dem Recht zum Starten auch den Button "Prüfung starten" und nach dem Start "Prüfung beenden".
+* das Info-Symbol im Banner der Prüfung: Personen mit Zugriff auf das Bewertungswerkzeug (Besitzer:innen, Betreuer:innen und Mitglieder mit dem Recht "Bewertungs-Werkzeug") sehen dieses Banner oben im Kurs, solange die Prüfung läuft oder in der Vor- oder Nachlaufzeit ist. Es nennt den Status und den Titel der Prüfung, das Info-Symbol steht neben dem Titel. Ein Klick auf das Info-Symbol öffnet ein Fenster mit Zeitraum, Vor- und Nachlaufzeit und der Zeile. Ist im Kurs nur eine Prüfung aktiv, zeigt das Banner Personen mit dem Recht zum Starten auch den Button "Prüfung starten" und nach dem Start "Prüfung beenden".
 
 
 ### Wer eine Prüfung manuell starten und beenden kann {: #start_stop_rights}
@@ -269,7 +270,7 @@ Den Button "Prüfung starten" und danach "Prüfung beenden" sehen im Bewertungsw
 * Mitglieder mit dem Recht "Bewertungs-Werkzeug"
 * Betreuer:innen, die im Termin der Prüfung unter "Dozent:innen" ausgewählt sind (siehe [Prüfungsmodus aus einem Termin](#exam_from_event))
 
-Mitglieder mit dem Recht "Bewertungs-Werkzeug" und Dozent:innen des Termins finden denselben Button auch im [Kursbaustein "Test"](Course_Element_Test/index.de.md) im Tab "Prüfungsmodus".
+Mitglieder mit dem Recht "Bewertungs-Werkzeug" und Dozent:innen des Termins finden denselben Button auch im [Kursbaustein "Test"](Course_Element_Test/Test_Results.de.md#assess) im Tab "Prüfungsmodus".
 
 In der Prüfungsverwaltung starten und beenden Personen mit Besitzerrechten und Mitglieder mit dem Recht "Prüfungsmodus" oder "Kurseditor" die Prüfung, mit den Buttons "Starten" und "Beenden" in der Liste der Prüfungen:<br>
 `Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungsmodus"`
@@ -306,7 +307,7 @@ Endet die Prüfung manuell, beenden sie die Personen, die die Prüfung auch star
 
 Alle drei öffnen denselben Dialog "Prüfung beenden", den der nächste Abschnitt beschreibt.
 
-![Banner der laufenden Prüfung mit Button "Prüfung beenden" und Bereich Prüfungsmodus mit Status Laufend und demselben Button markiert](assets/assessment_management_exam_stop_v2_de.png){ class="shadow lightbox" title="Übersicht des Bewertungswerkzeugs · 2026.10.22" }
+![Button "Prüfung beenden" im Banner und im Bereich Prüfungsmodus markiert, dort Status Laufend und "0 von maximal 1 Teilnehmer:innen nehmen aktuell an der Prüfung teil."](assets/assessment_management_exam_stop_v2_de.png){ class="shadow lightbox" title="Übersicht des Bewertungswerkzeugs · 2026.10.22" }
 
 Hat die Prüfung eine Nachlaufzeit, beginnt die Nachlaufzeit beim manuellen Beenden mit dem Klick auf "Beenden" im Dialog. OpenOlat setzt das Ende der Prüfung auf den Zeitpunkt des Klicks. Die Übersicht des Bewertungswerkzeugs zeigt dann den Status "Nachlaufzeit" und "Endet um" mit dem Ende der Nachlaufzeit. Die Teilnehmenden sehen im Fenster "Aktuelle Prüfung" den Zeitraum der Prüfung bis zum Klick und den Hinweis, dass sie warten müssen, bis die Nachlaufzeit abgelaufen ist. Ohne Nachlaufzeit ändert OpenOlat das geplante Ende nicht.
 
@@ -341,13 +342,13 @@ Lassen Sie die Option leer, schreiben diese Personen weiter, während die Prüfu
 [Bewertungswerkzeug - Übersicht >](Assessment_tool_overview/index.de.md)<br>
 [Tests auswerten und verwalten >](Course_Element_Test/Test_Results.de.md)<br>
 [Rollen und Rechte: Welche Rollen gibt es? >](../basic_concepts/Roles/index.de.md)<br>
-[Kursbaustein "Test" >](Course_Element_Test/index.de.md)<br>
 [Mitgliederverwaltung >](Members_management.de.md)<br>
 [Bewertung von Kursbausteinen >](Assessment_of_course_modules.de.md)<br>
 [Tests bewerten >](Assessing_tests.de.md)
 
 **Weiterführend**<br>
 [Prüfungsverwaltung: Prüfungseinsicht >](Assessment_inspection.de.md)<br>
-[Test: Einstellungen >](Test_settings.de.md)
+[Test: Einstellungen >](Test_settings.de.md)<br>
+[Kursbaustein "Test" >](Course_Element_Test/index.de.md)
 
 [Zum Seitenanfang ^](#Assessment_mode)
