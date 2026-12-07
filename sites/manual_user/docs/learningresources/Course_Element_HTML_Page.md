@@ -9,21 +9,17 @@ Available since | New edition with release 18
 Functional group | Other
 Purpose | Presentation of different content elements (text, images, videos) within an HTML page
 Assessable | no
-Specialty / Note | To integrate Office documents, please use the "Document" course element. frentix does not recommend its use.
+Specialty / Note | To integrate Office documents, please use the "Document" course element. frentix recommends its use only with a separate address for content ([content domain](../basic_concepts/Content_Domain.md)).
 
 With the course element "HTML page" you show texts, images and videos in the course in the way known from websites.
 
 The course element displays an HTML file. You design it in the HTML editor, which you open in the tab "Page content". The HTML file and the files it uses are stored in the [storage folder](../learningresources/Storage_folder.md) of the course.
 
-!!! warning "frentix recommends keeping domains separate"
+!!! warning "frentix recommends the HTML page only with a content domain"
 
-    In the course element "HTML page" you store any HTML and JavaScript code,
-    including content of a foreign domain. OpenOlat delivers this code under your
-    own domain, unless a separate address for content ([content domain](../basic_concepts/Content_Domain.md)) is set up. This separate
-    address is set up by whoever operates your OpenOlat installation. Based on
-    modern security considerations, frentix recommends not
-    to mix different domains and therefore advises against the use of this course
-    element.
+    An HTML page can contain program code. Without a separate address for content ([content domain](../basic_concepts/Content_Domain.md)), this code could act in OpenOlat with the rights of every person who opens the page, including a person with administration rights. The content domain prevents this. Instances operated by frentix have a content domain. Without a content domain, frentix advises against the course element.
+
+    Do not embed fonts, scripts or images from other websites. System administrators can define from which websites a page may load content. Such content from other websites may then be missing.
 
 ## Example {: #example}
 
@@ -90,10 +86,8 @@ The following settings are available in the tab.
 
 #### Display mode {: #display_mode}
 
-Select the mode "Standard" to display the page unmodified. This mode is suitable for pages that are displayed incorrectly in the mode "Optimized for OpenOlat", above all for externally created HTML pages.
-
-Select the mode "Optimized for OpenOlat" if you want to embed the course layout in the page, use a JavaScript library, apply the course glossary to this page or adjust the height of the page automatically.
-
+Select the mode "Standard" to display the page unmodified. This mode is suitable for pages that are displayed incorrectly in the mode "Optimized for OpenOlat", above all for externally created HTML pages.<br>
+Select the mode "Optimized for OpenOlat" if you want to embed the course layout in the page, use a JavaScript library, apply the course glossary to this page or adjust the height of the page automatically.<br>
 For SCORM modules, the mode "Standard" is recommended.
 
 #### Embed Javascript library {: #javascript_library}

@@ -9,21 +9,17 @@ Verfügbar seit | Neuauflage mit Release 18
 Funktionsgruppe | Andere
 Verwendungszweck | Darstellung verschiedener Inhalte (Texte, Bilder, Videos) innerhalb einer HTML-Seite
 Bewertbar | nein
-Spezialität / Hinweis | Für die Einbindung von Office-Dokumenten nutzen Sie bitte den Kursbaustein "Dokument". frentix empfiehlt den Einsatz nicht.
+Spezialität / Hinweis | Für die Einbindung von Office-Dokumenten nutzen Sie bitte den Kursbaustein "Dokument". frentix empfiehlt den Einsatz nur mit separater Adresse für Inhalte ([Inhaltsdomäne](../basic_concepts/Content_Domain.de.md)).
 
 Mit dem Kursbaustein "HTML-Seite" zeigen Sie Texte, Bilder und Videos im Kurs so, wie man es von Websites kennt.
 
 Der Kursbaustein zeigt eine HTML-Datei an. Sie gestalten sie im HTML-Editor, den Sie im Tab "Seiteninhalt" öffnen. Die HTML-Datei und die Dateien, die sie verwendet, liegen im [Ablageordner](../learningresources/Storage_folder.de.md) des Kurses.
 
-!!! warning "frentix empfiehlt, Domänen getrennt zu halten"
+!!! warning "frentix empfiehlt die HTML-Seite nur mit Inhaltsdomäne"
 
-    Im Kursbaustein "HTML-Seite" hinterlegen Sie beliebigen HTML- und
-    JavaScript-Code, auch Inhalte einer fremden Domäne. OpenOlat liefert diesen
-    Code unter Ihrer eigenen Domäne aus, sofern keine separate Adresse für
-    Inhalte ([Inhaltsdomäne](../basic_concepts/Content_Domain.de.md)) eingerichtet ist. Diese separate Adresse richtet der Betrieb Ihrer
-    OpenOlat-Installation ein. Aus modernen Sicherheitsüberlegungen
-    empfiehlt frentix, verschiedene Domänen nicht zu vermischen, und rät deshalb
-    vom Einsatz dieses Kursbausteins ab.
+    Eine HTML-Seite kann Programmcode enthalten. Ohne separate Adresse für Inhalte ([Inhaltsdomäne](../basic_concepts/Content_Domain.de.md)) könnte dieser Code in OpenOlat mit den Rechten jeder Person handeln, die die Seite öffnet, auch einer Person mit Administrationsrechten. Die Inhaltsdomäne verhindert das. Instanzen, die frentix betreibt, haben eine Inhaltsdomäne. Ohne Inhaltsdomäne rät frentix vom Kursbaustein ab.
+
+    Binden Sie keine Schriften, Skripte oder Bilder von fremden Websites ein. Systemadministrator:innen können festlegen, von welchen Websites eine Seite Inhalte laden darf. Allenfalls fehlen dann solche Inhalte von anderen Websites.
 
 ## Beispiel {: #example}
 
@@ -91,10 +87,8 @@ Im Tab stehen die folgenden Einstellungen zur Wahl.
 
 #### Anzeigemodus {: #display_mode}
 
-Wählen Sie den Modus "Standard", um die Seite unverändert anzuzeigen. Dieser Modus eignet sich für Seiten, die im Modus "Optimiert für OpenOlat" fehlerhaft erscheinen, vor allem für extern erstellte HTML-Seiten.
-
-Wählen Sie den Modus "Optimiert für OpenOlat", wenn Sie das Kurslayout in der Seite einbinden, eine JavaScript-Bibliothek verwenden, das Glossar des Kurses auf dieser Seite anwenden oder die Höhe der Seite automatisch anpassen möchten.
-
+Wählen Sie den Modus "Standard", um die Seite unverändert anzuzeigen. Dieser Modus eignet sich für Seiten, die im Modus "Optimiert für OpenOlat" fehlerhaft erscheinen, vor allem für extern erstellte HTML-Seiten.<br>
+Wählen Sie den Modus "Optimiert für OpenOlat", wenn Sie das Kurslayout in der Seite einbinden, eine JavaScript-Bibliothek verwenden, das Glossar des Kurses auf dieser Seite anwenden oder die Höhe der Seite automatisch anpassen möchten.<br>
 Für SCORM-Module empfiehlt sich der Modus "Standard".
 
 #### JavaScript hinzufügen {: #javascript_library}
