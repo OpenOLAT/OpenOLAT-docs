@@ -103,7 +103,7 @@ If the forum allows aliases, you also publish your post under an alias.
 
 Mark a post to find it again more easily or to note it for a later reply. To do so, click the bookmark icon in the upper right corner of the post in the open thread. In the overview of the forum, you see how many posts per thread are marked.
 
-![Bookmark icon in the top right corner of a forum post to mark the post](assets/Posting_markieren.png){ class="shadow lightbox" title="Forum post in a discussion topic" }
+![Filled bookmark icon at the top right of a forum post: the post is marked and easy to find again later](assets/course_element_forum_mark_posting_v1_en.png){ class="shadow lightbox" title="Course element Forum, open thread · 2026.12.07" }
 
 ---
 
@@ -115,7 +115,7 @@ In the course element "Forum", you find the options "Filter for persons", "Expor
 
 With the "Filter for persons", you show the posts of a specific person, together with information such as the number of words and characters of their posts.
 
-![Filtered forum posts of a single person after applying the person filter in the course element Forum](assets/course_element_forum_export_person_v1_de.png){ class="shadow lightbox" title="Course element Forum" }
+![Highlighted heading Contributions by with the posts of a single person, shown with the Filter for persons in the course element Forum: all posts of this person at a glance](assets/course_element_forum_export_person_v1_en.png){ class="shadow lightbox" title="Course element Forum, Filter for persons · 2026.12.07" }
 
 The option "Excel report" creates an Excel file with statistical information on the posts, for example on authors and length, without the text of the posts. It contains one row per forum post. [:octicons-tag-16:{ title="from Release 18.1 (OO-6960)" }](https://track.frentix.com/issue/OO-6960)
 
@@ -128,9 +128,9 @@ You save a single thread as a ZIP archive. It contains the posts as a Word file 
 * Click the thread to open it.
 * Above the thread, click the button "Archive thread".
 
-![Discussion topics marked in the forum's topic overview, click to open for archiving](assets/course_element_forum_archive1_v1_de.png){ class="shadow lightbox" title="Topic overview of the forum" }
+![Highlighted topic title in the overview of topics of the course element Forum: click it to open the thread you want to archive](assets/course_element_forum_archive1_v1_en.png){ class="shadow lightbox" title="Course element Forum, overview of topics · 2026.12.07" }
 
-![Archive discussion topic button marked above an open discussion topic in the forum](assets/course_element_forum_archive2_v1_de.png){ class="shadow lightbox" title="Open discussion topic in the forum" }
+![Highlighted button Archive thread above the open thread in the course element Forum: saves the thread with its attachments as a ZIP file](assets/course_element_forum_archive2_v1_en.png){ class="shadow lightbox" title="Course element Forum, open thread · 2026.12.07" }
 
 
 ---

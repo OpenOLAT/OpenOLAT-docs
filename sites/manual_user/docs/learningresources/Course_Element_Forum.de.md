@@ -103,7 +103,7 @@ Erlaubt das Forum Pseudonyme, veröffentlichen Sie Ihren Beitrag auch unter eine
 
 Markieren Sie einen Beitrag, um ihn leichter wiederzufinden oder für eine spätere Antwort vorzumerken. Klicken Sie dazu im geöffneten Diskussionsthema auf das Lesezeichen-Symbol rechts oben im Beitrag. In der Übersicht des Forums sehen Sie, wie viele Beiträge je Diskussionsthema markiert sind.
 
-![Lesezeichen-Symbol oben rechts an einem Forumsbeitrag zum Markieren des Beitrags](assets/Posting_markieren.png){ class="shadow lightbox" title="Forumsbeitrag im Diskussionsthema" }
+![Gefülltes Lesezeichen-Symbol oben rechts an einem Forumsbeitrag: der Beitrag ist markiert und später leicht wiederzufinden](assets/course_element_forum_mark_posting_v1_de.png){ class="shadow lightbox" title="Kursbaustein Forum, geöffnetes Diskussionsthema · 2026.12.07" }
 
 ---
 

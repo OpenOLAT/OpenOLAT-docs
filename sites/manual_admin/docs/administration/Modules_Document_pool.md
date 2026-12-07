@@ -11,8 +11,9 @@
 
     The Document pool site is visible to administrators and principals (role with read
     access to the objects of their organisation). It is also visible to everyone with a
-    competence on a taxonomy level, provided that the "Access permissions" tab allows
-    access for this competence at the level type of the level. This can include learners.
+    competence on a taxonomy level, provided that in the "Access permissions" tab the
+    access for their competence is switched on for the level type of this level. This can
+    include learners.
 
     The documents are available in the Document pool site and, when
     [WebDAV](WebDAV.md) is switched on, also via WebDAV. They cannot be added into a
@@ -28,7 +29,7 @@ System administrators configure the document pool in the system administration u
 
 The document pool appears as a separate [site](../../manual_user/area_modules/index.md) in the main navigation as soon as it is switched on and the site is activated under `Administration > Customizing > Sites` (see [Tab Document pool](#tab_document_pool)).
 
-![Site Document pool in the main navigation with the taxonomy on the left and the documents of the selected level on the right, here the folders Grammatik and Texte](assets/Dokumentenpool_beispiel_DE.png){ class="shadow lightbox" title="Site Document pool in the main navigation" }
+![Site Document pool with the taxonomy on the left and the folders of the selected taxonomy level on the right, here the folders Grammar and Texts: how people find the documents ordered by subject](assets/modules_document_pool_site_v1_en.png){ class="shadow lightbox" title="Site Document pool in the main navigation · 2026.12.07" }
 
 ## Profile
 
@@ -37,7 +38,7 @@ Name | Document pool
 Available since | Release 12.2 (OO-3055)
 Default setting | enabled
 Controls | The [site](../../manual_user/area_modules/index.md) "Document pool" in the main navigation, with its folders from a taxonomy
-Specialty / Note | On instances operated by frentix, the default setting may differ. The site "Document pool" under `Administration > Customizing > Sites` is disabled in the default setting, and the mandatory field "Taxonomy" is empty.
+Specialty / Note | The module is enabled, but the site "Document pool" under `Administration > Customizing > Sites` is disabled in the default setting, and the mandatory field "Taxonomy" is empty. On instances operated by frentix, the default setting may differ.
 
 ## Tab Document pool {: #tab_document_pool}
 
@@ -75,7 +76,7 @@ A person gets access to the folders of a taxonomy level with a competence on thi
 
 Whoever opens the document pool sees the info page on the top level. Add, for example, instructions for using the document pool there. In the "Info page" tab, you create the page with "Create info page" and change it later with "Edit info page". If the info page is missing, the document pool shows in its place the notice to ask the system administrator for an info page.
 
-![Info page at the top level of the site Document pool with the welcome text](assets/Dokumentenpool_Infoseite.png){ class="shadow lightbox" title="Info page of the site Document pool" }
+![Info page with a welcome text to the right of the top level Taxonomy in the site Document pool: what people see first when they open the document pool](assets/modules_document_pool_info_page_v1_en.png){ class="shadow lightbox" title="Info page of the site Document pool · 2026.12.07" }
 
 ## Further information {: #further_information}
 

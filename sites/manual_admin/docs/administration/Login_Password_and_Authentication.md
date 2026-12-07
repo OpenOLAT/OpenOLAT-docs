@@ -13,22 +13,18 @@ In the "Authentication" tab you determine how the login page offers the OpenOlat
 
 #### OpenOlat Login {: #openolat_login}
 
-With the options "As input field" and "As login button" you define how the login page displays the OpenOlat login. With "As login button", the login page shows a button instead of the input field for the username, which opens the input field.
-
+With the options "As input field" and "As login button" you define how the login page displays the OpenOlat login. With "As login button", the login page shows a button instead of the input field for the username, which opens the input field.<br>
 **Purpose:**<br>
 If the primary login method is not the OpenOlat login, then the input field for the OpenOlat login should often not be displayed directly and prominently. An input field invites input, and users immediately enter their (incorrect) login name instead of considering the other login methods.<br>
-With a button next to other buttons (other login methods), the decision for a specific login method is more considered.
-
-![Input field for the user name compared with a button instead of the input field](assets/login_password_and_authentication_login_v1_de.png){ class="shadow lightbox" title="OpenOlat login page" }
+With a button next to other buttons (other login methods), the decision for a specific login method is more considered.<br>
+![Login page with the OpenOlat login as input field, next to it the same page with the button Login with an OpenOlat account above the other login methods](assets/login_password_and_authentication_login_v1_en.png){ class="shadow lightbox" title="OpenOlat login page · 2026.12.07" }
 
 ### One time code [:octicons-tag-16:{ title="from Release 21.0 (OO-9509)" }](https://track.frentix.com/issue/OO-9509) {: #one_time_code}
 
 #### Use one time code {: #use_one_time_code}
 
-With the "Use one time code" option, you activate an additional second security level by e-mail. After entering their username and password, account holders receive an 8-digit confirmation code by e-mail and complete the login with this code on a validation page.
-
-Without an active passkey, the one time code is the second security level for all local logins. If Passkey is also activated, the one time code serves as a fallback for account holders without a stored passkey.
-
+With the "Use one time code" option, you activate an additional second security level by e-mail. After entering their username and password, account holders receive an 8-digit confirmation code by e-mail and complete the login with this code on a validation page.<br>
+Without an active passkey, the one time code is the second security level for all local logins. If Passkey is also activated, the one time code serves as a fallback for account holders without a stored passkey.<br>
 A valid e-mail address on the account and a functioning e-mail dispatch configured in OpenOlat are required so that the code can be delivered.
 
 ### Security levels / Passkey [:octicons-tag-16:{ title="from Release 18.1 (OO-7180)" }](https://track.frentix.com/issue/OO-7180) {: #security_levels_passkey}

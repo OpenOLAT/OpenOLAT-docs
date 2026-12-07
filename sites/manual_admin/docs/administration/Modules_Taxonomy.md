@@ -18,17 +18,17 @@ In the Taxonomy module you build the taxonomies that the catalog, question bank,
 
     How the areas choose their taxonomy and how they differ is explained on the page [Taxonomy](../../manual_user/basic_concepts/Taxonomy_Concept.md) in the user manual.
 
-![Overview page of the taxonomies with activation status per area, menu item Taxonomy in the Modules menu of the system administration](assets/modules_taxonomy_entry_v1_en.png){ class="shadow lightbox" title="Taxonomy page in the Modules menu" }
+![Taxonomy overview page with the taxonomies Question pool and ABC, each with its number of entries and activation status per area: which area uses which taxonomy at a glance](assets/modules_taxonomy_entry_v2_en.png){ class="shadow lightbox" title="Taxonomy page in the Modules menu · 2026.12.07" }
 
 On the overview page you create a new taxonomy with "Create new taxonomy".
 
 You can create several taxonomies and activate them for different purposes. The overview shows per taxonomy for which areas it is activated: Learning resources / Catalog, Question bank, Document pool, ePortfolio, Course Planner and Media Center. [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9185)" }](https://track.frentix.com/issue/OO-9185){:target="_blank"}
 
-A taxonomy represents, for example, a subject, sphere of activity or competence structure. In addition, you assign competences to users that give them access to individual taxonomy levels.
+A taxonomy represents, for example, a structure of disciplines, fields of action or competences. In addition, you assign competences to users. In the question bank and in the document pool, the competences determine which taxonomy levels a person can access, see [Taxonomy: Competences](../../manual_user/basic_concepts/Taxonomy_Concept.md#competences).
 
-An example of an elaborated taxonomy structure, according to subjects for the document pool:
+An example is the taxonomy by discipline from the page [Taxonomy](../../manual_user/basic_concepts/Taxonomy_Concept.md#what_is_a_taxonomy), here with the title "Fächer" in the tab "Levels" and with the column "Level type" switched on:
 
-![Example taxonomy structure HFM with the subjects MINT, Sport and Sprachen (languages), Taxonomy tab](assets/Taxonomie_Struktur_DE.png){ class="shadow lightbox" title="Taxonomy tab of the taxonomy HFM" }
+![Taxonomy Fächer in the Levels tab, Languages and STEM of the level type HANDLUNGSFELD, the subjects below of the level type FACH: what a subject structure looks like in OpenOlat](assets/modules_taxonomy_structure_example_v1_en.png){ class="shadow lightbox" title="Levels tab of the taxonomy Fächer · 2026.12.07" }
 
 ## Profile
 
@@ -45,11 +45,11 @@ When you create a taxonomy, you enter a reference and a title; the description i
 
 ## Level types {: #level_types}
 
-With level types you distinguish kinds of taxonomy levels and control how levels of one kind are used in the document pool, in the ePortfolio and in the evidence of achievement. For example, you create the level types competence → sphere of activity → subject and assign them to each other as sub types. A level type does not have to be at the same place or on the same step of the taxonomy structure every time.
+With level types you distinguish kinds of taxonomy levels and control how levels of one kind are used in the document pool, in the ePortfolio and in the evidence of achievement. For example, you create the level types «Field of action» and «Discipline» and assign «Discipline» to «Field of action» as a sub type. A level type does not have to be at the same place or on the same step of the taxonomy structure every time.
 
 In the tab "Level types" you create a new type with "Add new level type". Each level type carries the following entries.
 
-![Level types tab with the list of level types and button "Add new level type"](assets/taxonomy-leveltypes.jpg){ class="shadow lightbox" title="Level types tab of a taxonomy" }
+![Level types tab of the taxonomy Fächer with the level types FACH and HANDLUNGSFELD and the button Add new level type: where you create level types and see their settings at a glance](assets/modules_taxonomy_level_types_v1_en.png){ class="shadow lightbox" title="Level types tab of a taxonomy · 2026.12.07" }
 
 #### Reference {: #level_type_identifier}
 
@@ -61,7 +61,7 @@ The title of the level type applies to all languages and is used in different pl
 
 #### CSS class {: #level_type_css_class}
 
-If a matching CSS class is stored in the theme, enter it here. The CSS class defines the icon with which taxonomy levels of this type appear in the document pool.
+If a matching CSS class is stored in the theme, enter it here. The CSS class defines the icon with which taxonomy levels of this type appear in the document pool. You get the name of the class from whoever maintains the theme of your instance. Without an entry, the document pool shows its default icon.
 
 #### Visible {: #level_type_visible}
 
@@ -81,7 +81,7 @@ A short description of the level type (optional).
 
 #### Sub types {: #level_type_sub_types}
 
-Here you select the sub types from the existing level types. This creates a hierarchical structure that becomes visible when you create the taxonomy levels.
+Here you select the sub types from the existing level types. The sub types take effect when you edit an existing taxonomy level: the field "Type" then only offers the sub types that the level type of the next superordinate level allows. If a level lies below a level of the type «Field of action», for example, the type «Discipline» is available for it. When you create a taxonomy level, all level types are available.
 
 ## Create taxonomy levels {: #taxonomy}
 
@@ -144,7 +144,7 @@ OpenOlat distinguishes four competence types:
 
 With the export you back up a taxonomy or edit many taxonomy levels in Excel. In the tab "Levels", open the three-dot menu and select "Export taxonomy levels". OpenOlat downloads a ZIP archive. It contains an Excel table with the hierarchical structure of the taxonomy levels and the folder "media". In it, each level has a folder with the subfolders "background" and "teaser" and the existing background and teaser images. The [Catalog 2.0](../../manual_user/area_modules/catalog2.0/index.md) shows the images with the respective taxonomy level.
 
-![Opened three-dot menu with the entries Export taxonomy levels and Import taxonomy levels, on the right above the list of taxonomy levels](assets/Taxonomie_exportieren.png){ class="shadow lightbox" title="Three-dot menu in the Levels tab" }
+![Opened three-dot menu on the right above the list of taxonomy levels with the entries Export taxonomy levels and Import taxonomy levels: where you start export and import](assets/modules_taxonomy_export_v1_en.png){ class="shadow lightbox" title="Three-dot menu in the Levels tab · 2026.12.07" }
 
 ### Import taxonomy [:octicons-tag-16:{ title="from Release 15.4 (OO-5177)" }](https://track.frentix.com/issue/OO-5177){:target="_blank"} {: #import}
 

@@ -18,17 +18,17 @@ Im Modul Taxonomie bauen Sie die Taxonomien auf, mit denen Katalog, Fragenpool, 
 
     Wie die Bereiche ihre Taxonomie wählen und worin sie sich unterscheiden, erklärt die Seite [Taxonomie](../../manual_user/basic_concepts/Taxonomy_Concept.de.md) im Benutzerhandbuch.
 
-![Übersichtsseite der Taxonomien mit Aktivierungsstatus je Bereich, Menüpunkt Taxonomie im Menü Module der System-Administration](assets/modules_taxonomy_entry_v1_de.png){ class="shadow lightbox" title="Seite Taxonomie im Menü Module" }
+![Übersichtsseite Taxonomie mit den Taxonomien Question pool und ABC, je mit Anzahl Einträge und Aktivierungsstatus je Bereich: auf einen Blick, welcher Bereich welche Taxonomie verwendet](assets/modules_taxonomy_entry_v2_de.png){ class="shadow lightbox" title="Seite Taxonomie im Menü Module · 2026.12.07" }
 
 Auf der Übersichtsseite legen Sie mit "Neue Taxonomie erstellen" eine neue Taxonomie an.
 
 Sie können mehrere Taxonomien erstellen und für verschiedene Zwecke aktivieren. Die Übersicht zeigt je Taxonomie, für welche Bereiche sie aktiviert ist: Lernressourcen / Katalog, Fragenpool, Dokumentenpool, ePortfolio, Course Planner und Media Center. [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9185)" }](https://track.frentix.com/issue/OO-9185){:target="_blank"}
 
-Eine Taxonomie bildet zum Beispiel eine Fächer-, Handlungsfeld- oder Kompetenzstruktur ab. Zusätzlich ordnen Sie Benutzer:innen Kompetenzen zu, die ihnen den Zugriff auf einzelne Taxonomieebenen erlauben.
+Eine Taxonomie bildet zum Beispiel eine Fächer-, Handlungsfeld- oder Kompetenzstruktur ab. Zusätzlich ordnen Sie Benutzer:innen Kompetenzen zu. Im Fragenpool und im Dokumentenpool bestimmen die Kompetenzen, auf welche Taxonomieebenen eine Person zugreift, siehe [Taxonomie: Kompetenzen](../../manual_user/basic_concepts/Taxonomy_Concept.de.md#competences).
 
-Ein Beispiel einer ausgearbeiteten Taxonomiestruktur, nach Fächern für den Dokumentenpool:
+Ein Beispiel ist die Taxonomie «Fächer» von der Seite [Taxonomie](../../manual_user/basic_concepts/Taxonomy_Concept.de.md#what_is_a_taxonomy), hier im Tab "Ebenen" mit eingeblendeter Spalte "Ebenentyp":
 
-![Beispielhafte Taxonomiestruktur HFM mit den Fächern MINT, Sport und Sprachen, Tab Taxonomie](assets/Taxonomie_Struktur_DE.png){ class="shadow lightbox" title="Tab Taxonomie der Taxonomie HFM" }
+![Taxonomie Fächer im Tab Ebenen, Sprachen und MINT vom Ebenentyp HANDLUNGSFELD, die Fächer darunter vom Ebenentyp FACH: wie eine Fächerstruktur in OpenOlat aussieht](assets/modules_taxonomy_structure_example_v1_de.png){ class="shadow lightbox" title="Tab Ebenen der Taxonomie Fächer · 2026.12.07" }
 
 ## Steckbrief
 
@@ -45,11 +45,11 @@ Beim Erstellen einer Taxonomie geben Sie Kennzeichen und Titel ein, die Beschrei
 
 ## Ebenentypen {: #level_types}
 
-Mit Ebenentypen unterscheiden Sie Arten von Taxonomieebenen und steuern, wie Ebenen einer Art im Dokumentenpool, im ePortfolio und in den Leistungsnachweisen eingesetzt werden. So legen Sie beispielsweise die Ebenentypen Kompetenz → Handlungsfeld → Fach an und ordnen sie einander als Untertypen zu. Ein Ebenentyp muss dabei nicht immer an derselben Stelle oder auf derselben Stufe der Taxonomiestruktur stehen.
+Mit Ebenentypen unterscheiden Sie Arten von Taxonomieebenen und steuern, wie Ebenen einer Art im Dokumentenpool, im ePortfolio und in den Leistungsnachweisen eingesetzt werden. So legen Sie beispielsweise die Ebenentypen Handlungsfeld und Fach an und ordnen Fach dem Handlungsfeld als Untertyp zu. Ein Ebenentyp muss dabei nicht immer an derselben Stelle oder auf derselben Stufe der Taxonomiestruktur stehen.
 
 Im Tab "Ebenentypen" erstellen Sie mit "Neuer Ebenentyp erstellen" einen neuen Typ. Jeder Ebenentyp trägt die folgenden Angaben.
 
-![Tab Ebenentypen mit der Liste der Ebenentypen und Button "Neuer Ebenentyp erstellen"](assets/taxonomy-leveltypes.de.jpg){ class="shadow lightbox" title="Tab Ebenentypen einer Taxonomie" }
+![Tab Ebenentypen der Taxonomie Fächer mit den Ebenentypen FACH und HANDLUNGSFELD und dem Button Neuer Ebenentyp erstellen: wo Sie Ebenentypen anlegen und ihre Einstellungen auf einen Blick sehen](assets/modules_taxonomy_level_types_v1_de.png){ class="shadow lightbox" title="Tab Ebenentypen einer Taxonomie · 2026.12.07" }
 
 #### Kennzeichen {: #level_type_identifier}
 
@@ -59,9 +59,9 @@ Pflichtfeld, Kürzel für den Ebenentyp. Dieses Kennzeichen wird in der Tabelle 
 
 Der Titel des Ebenentyps gilt für alle Sprachen und wird an unterschiedlichen Stellen verwendet: Katalog 2.0, Dokumentenpool, ePortfolio.
 
-#### CSS class {: #level_type_css_class}
+#### CSS-Klasse {: #level_type_css_class}
 
-Ist im Theme eine passende CSS-Klasse hinterlegt, tragen Sie sie hier ein. Die CSS-Klasse bestimmt das Icon, mit dem Taxonomieebenen dieses Typs im Dokumentenpool erscheinen.
+Ist im Theme eine passende CSS-Klasse hinterlegt, tragen Sie sie hier ein. Die CSS-Klasse bestimmt das Icon, mit dem Taxonomieebenen dieses Typs im Dokumentenpool erscheinen. Den Namen der Klasse erhalten Sie von der Stelle, die das Theme Ihrer Instanz pflegt. Ohne Eintrag zeigt der Dokumentenpool sein Standard-Icon.
 
 #### Sichtbar {: #level_type_visible}
 
@@ -81,7 +81,7 @@ Eine kurze Beschreibung des Ebenentyps (optional).
 
 #### Untertypen {: #level_type_sub_types}
 
-Hier wählen Sie aus den bestehenden Ebenentypen die Untertypen aus. So entsteht eine hierarchische Struktur, die beim Erstellen der Taxonomieebenen sichtbar wird.
+Hier wählen Sie aus den bestehenden Ebenentypen die Untertypen aus. Die Untertypen wirken, wenn Sie eine bestehende Taxonomieebene bearbeiten: Das Feld "Typ" bietet dann nur die Untertypen an, die der Ebenentyp der nächsten übergeordneten Ebene erlaubt. Liegt eine Ebene zum Beispiel unter einer Ebene vom Typ Handlungsfeld, steht für sie der Typ Fach zur Wahl. Beim Erstellen einer Taxonomieebene stehen alle Ebenentypen zur Wahl.
 
 ## Taxonomieebenen erstellen {: #taxonomy}
 
@@ -144,7 +144,7 @@ OpenOlat unterscheidet vier Kompetenztypen:
 
 Mit dem Export sichern Sie eine Taxonomie oder bearbeiten viele Taxonomieebenen in Excel. Öffnen Sie im Tab "Ebenen" das Drei-Punkte-Menü und wählen Sie "Taxonomieebenen exportieren". OpenOlat lädt ein ZIP-Archiv herunter. Es enthält eine Excel-Tabelle mit der hierarchischen Struktur der Taxonomieebenen und den Ordner "media". Darin liegt für jede Ebene ein Ordner mit den Unterordnern "background" und "teaser" und den vorhandenen Hintergrund- und Teaserbildern. Die Bilder zeigt der [Katalog 2.0](../../manual_user/area_modules/catalog2.0/index.de.md) bei der jeweiligen Taxonomieebene.
 
-![Geöffnetes Drei-Punkte-Menü mit den Einträgen Taxonomieebenen exportieren und Taxonomieebenen importieren, rechts über der Liste der Taxonomieebenen](assets/Taxonomie_exportieren.png){ class="shadow lightbox" title="Drei-Punkte-Menü im Tab Ebenen" }
+![Geöffnetes Drei-Punkte-Menü rechts über der Liste der Taxonomieebenen mit den Einträgen Taxonomieebenen exportieren und Taxonomieebenen importieren: wo Sie Export und Import starten](assets/modules_taxonomy_export_v1_de.png){ class="shadow lightbox" title="Drei-Punkte-Menü im Tab Ebenen · 2026.12.07" }
 
 ### Taxonomie importieren [:octicons-tag-16:{ title="ab Release 15.4 (OO-5177)" }](https://track.frentix.com/issue/OO-5177){:target="_blank"} {: #import}
 

@@ -13,7 +13,7 @@ A view opens with the tabs described below:
 
 ## Tab Overview {: #media_center_overview}
 
-The tab "Overview" shows the details Type, Created by, Date and Size. Depending on the media item, further details follow, such as License, Tags and "Used in". Here you also view the activity log, create a new version or replace the image.
+The tab "Overview" shows the details Type, Created by, Date and Size. Depending on the media item, further details follow, such as License, Tags and "Subjects". If the media item is embedded in pages or portfolios, the row "Used in" names these places. If it is shared, the row "Share" shows the users, groups, courses or organisations you share it with. Here you also view the activity log, create a new version or replace the image.
 
 ![Overview tab of an image with Type, Created by, Date, Size, License and Used in, the version buttons and the collapsed activity log: the facts at a glance](assets/media_center_items_tab_overview_v1_en.png){ class="shadow lightbox" title="Overview tab of a media item · 2026.12.01" }
 
@@ -61,6 +61,8 @@ With metadata you describe a media item so that you and others find it and use i
 * the person or organisation granting the license, in the field "Licensor". The field appears as soon as a license is selected.
 * a source reference
 
+The form shows the filename for information only, you cannot change it here.
+
 Which metadata are available depends on the media type. All entries can be changed later.
 
 ![Metadata form of an image with the fields Title, Filename, Tags, Subjects, Description, Alt-Text, License, Licensor and Source: everything that describes the media item in one form](assets/media_center_items_tab_metadata_v1_en.png){ class="shadow lightbox" title="Metadata tab of an image · 2026.12.01" }
@@ -103,7 +105,7 @@ Before you change or delete a media item, you see in the tab "Uses" where it is 
 In the tab "Shares" you define who may use a media item. With "Add share" you choose the target: User, Group, Course or Organisation. Which targets are available to you depends on your role and is defined by system administrators in the [module Media Center](../../manual_admin/administration/Modules_Media_Center.md#shares). In the default setting, persons who only have the role "User" share a media item with groups only. Authors and learning resource managers also share it with individual users and with courses, administrators also with organisations. If you switch on editing for a share in the column "Editable", several persons work on the media item together.
 
 
-![Highlighted button Add share with the targets User, Group, Course and Organisation and highlighted share row with the switch Share editable in the Shares tab](assets/media_center_items_tab_share_v1_de.png){ class="shadow lightbox" title="Shares tab of a media item" }
+![Shares tab with the targets User, Group, Course and Organisation and one share with Editable switched on: who may use and edit the media item](assets/media_center_items_tab_share_v1_en.png){ class="shadow lightbox" title="Shares tab of a media item · 2026.12.07" }
 
 
 [To the top of the page ^](#media_center_items)

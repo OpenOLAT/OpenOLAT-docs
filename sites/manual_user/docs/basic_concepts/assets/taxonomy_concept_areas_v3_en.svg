@@ -1,0 +1,84 @@
+<svg width="1000" height="560" viewBox="0 0 1000 560" xmlns="http://www.w3.org/2000/svg" font-family="'Roboto', Arial, sans-serif">
+  <title>Where a taxonomy takes effect</title>
+  <defs>
+    <marker id="arSea" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#126365"/></marker>
+    <marker id="arSpr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5F6E23"/></marker>
+  </defs>
+  <text x="500" y="32" text-anchor="middle" font-size="18" font-weight="bold" fill="#342C24">Where a taxonomy takes effect</text>
+  <rect x="220" y="50" width="560" height="102" rx="8" fill="#E6F0F0" stroke="#126365" stroke-width="1.5"/>
+  <rect x="220" y="50" width="560" height="34" rx="8" fill="#126365"/>
+  <rect x="220" y="70" width="560" height="14" fill="#126365"/>
+  <text x="500" y="73" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">Taxonomy</text>
+  <rect x="255.5" y="96" width="96" height="30" rx="6" fill="#FFFFFF" stroke="#126365"/>
+  <text x="303.5" y="116" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Taxonomy</text>
+  <text x="364.5" y="116" text-anchor="middle" font-size="16" font-weight="bold" fill="#126365">›</text>
+  <rect x="377.5" y="96" width="125" height="30" rx="6" fill="#FFFFFF" stroke="#126365"/>
+  <text x="440" y="116" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Taxonomy level</text>
+  <text x="515.5" y="116" text-anchor="middle" font-size="16" font-weight="bold" fill="#126365">›</text>
+  <rect x="528.5" y="96" width="92" height="30" rx="6" fill="#FFFFFF" stroke="#126365"/>
+  <text x="574.5" y="116" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Level type</text>
+  <text x="633.5" y="116" text-anchor="middle" font-size="16" font-weight="bold" fill="#126365">›</text>
+  <rect x="646.5" y="96" width="98" height="30" rx="6" fill="#FFFFFF" stroke="#126365"/>
+  <text x="695.5" y="116" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Competence</text>
+  <text x="500" y="140" text-anchor="middle" font-size="12" fill="#2D2926">several taxonomies side by side possible</text>
+  <line x1="500" y1="152" x2="500" y2="190" stroke="#126365" stroke-width="1.5" marker-end="url(#arSea)"/>
+  <text x="512" y="176" text-anchor="start" font-size="12" fill="#2D2926">takes effect only once system administrators select it in the area</text>
+  <rect x="20" y="192" width="960" height="142" rx="8" fill="#E6F0F0" stroke="#126365" stroke-width="1.5"/>
+  <text x="36" y="214" text-anchor="start" font-size="13" font-weight="bold" fill="#126365">In the overview of the module Taxonomy, with its own setting per area</text>
+  <rect x="36" y="228" width="134" height="88" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.2"/>
+  <text x="103" y="258" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Media Center</text>
+  <text x="103" y="278" text-anchor="middle" font-size="12" fill="#2D2926">Subjects</text>
+  <text x="103" y="294" text-anchor="middle" font-size="12" fill="#2D2926">of media</text>
+  <rect x="226" y="228" width="134" height="88" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.2"/>
+  <text x="293" y="250" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Learning resources</text>
+  <text x="293" y="266" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">/ Catalog</text>
+  <text x="293" y="286" text-anchor="middle" font-size="12" fill="#2D2926">Subjects,</text>
+  <text x="293" y="302" text-anchor="middle" font-size="12" fill="#2D2926">launchers and filters</text>
+  <rect x="376" y="228" width="134" height="88" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.2"/>
+  <text x="443" y="258" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Course Planner</text>
+  <text x="443" y="278" text-anchor="middle" font-size="12" fill="#2D2926">Subjects of</text>
+  <text x="443" y="294" text-anchor="middle" font-size="12" fill="#2D2926">implementations</text>
+  <rect x="526" y="228" width="134" height="88" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.2"/>
+  <text x="593" y="258" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">ePortfolio</text>
+  <text x="593" y="278" text-anchor="middle" font-size="12" fill="#2D2926">Competences in</text>
+  <text x="593" y="294" text-anchor="middle" font-size="12" fill="#2D2926">portfolio entries</text>
+  <rect x="676" y="228" width="134" height="88" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.2"/>
+  <text x="743" y="258" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Question bank</text>
+  <text x="743" y="278" text-anchor="middle" font-size="12" fill="#2D2926">own taxonomy,</text>
+  <text x="743" y="294" text-anchor="middle" font-size="12" fill="#2D2926">not replaceable</text>
+  <rect x="826" y="228" width="134" height="88" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.2"/>
+  <text x="893" y="258" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Document pool</text>
+  <text x="893" y="278" text-anchor="middle" font-size="12" fill="#2D2926">folder structure,</text>
+  <text x="893" y="294" text-anchor="middle" font-size="12" fill="#2D2926">folder per level</text>
+  <line x1="172" y1="280" x2="224" y2="280" stroke="#126365" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arSea)"/>
+  <text x="198" y="258" text-anchor="middle" font-size="11" fill="#2D2926">without</text>
+  <text x="198" y="271" text-anchor="middle" font-size="11" fill="#2D2926">selection</text>
+  <rect x="20" y="420" width="960" height="120" rx="8" fill="#F4F7EA" stroke="#5F6E23" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="36" y="454" text-anchor="start" font-size="13" font-weight="bold" fill="#5F6E23">Without own setting</text>
+  <text x="36" y="474" text-anchor="start" font-size="12" fill="#2D2926">take over the</text>
+  <text x="36" y="490" text-anchor="start" font-size="12" fill="#2D2926">taxonomies of an</text>
+  <text x="36" y="506" text-anchor="start" font-size="12" fill="#2D2926">area above</text>
+  <rect x="222" y="440" width="160" height="80" rx="6" fill="#FFFFFF" stroke="#5F6E23" stroke-width="1.2"/>
+  <text x="302" y="466" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Events</text>
+  <text x="302" y="486" text-anchor="middle" font-size="12" fill="#2D2926">depending on course</text>
+  <text x="302" y="502" text-anchor="middle" font-size="12" fill="#2D2926">or implementation</text>
+  <rect x="408" y="440" width="176" height="80" rx="6" fill="#FFFFFF" stroke="#5F6E23" stroke-width="1.2"/>
+  <text x="496" y="466" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Quality management</text>
+  <text x="496" y="486" text-anchor="middle" font-size="12" fill="#2D2926">Subjects of the course</text>
+  <text x="496" y="502" text-anchor="middle" font-size="12" fill="#2D2926">or of the element</text>
+  <rect x="668" y="440" width="150" height="80" rx="6" fill="#FFFFFF" stroke="#5F6E23" stroke-width="1.2"/>
+  <text x="743" y="458" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Course element</text>
+  <text x="743" y="474" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">«Practice»</text>
+  <text x="743" y="494" text-anchor="middle" font-size="12" fill="#2D2926">Subjects from</text>
+  <text x="743" y="510" text-anchor="middle" font-size="12" fill="#2D2926">the question bank</text>
+  <g stroke="#5F6E23" stroke-width="1.5" fill="none">
+    <line x1="293" y1="316" x2="293" y2="384"/>
+    <line x1="443" y1="316" x2="443" y2="384"/>
+    <line x1="293" y1="384" x2="496" y2="384"/>
+    <line x1="302" y1="384" x2="302" y2="438" marker-end="url(#arSpr)"/>
+    <line x1="496" y1="384" x2="496" y2="438" marker-end="url(#arSpr)"/>
+    <line x1="743" y1="316" x2="743" y2="438" marker-end="url(#arSpr)"/>
+  </g>
+  <circle cx="293" cy="384" r="3" fill="#5F6E23"/>
+  <circle cx="443" cy="384" r="3" fill="#5F6E23"/>
+</svg>

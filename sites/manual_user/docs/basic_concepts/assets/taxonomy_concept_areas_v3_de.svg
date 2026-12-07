@@ -1,0 +1,83 @@
+<svg width="1000" height="560" viewBox="0 0 1000 560" xmlns="http://www.w3.org/2000/svg" font-family="'Roboto', Arial, sans-serif">
+  <title>Wo eine Taxonomie wirkt</title>
+  <defs>
+    <marker id="arSea" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#126365"/></marker>
+    <marker id="arSpr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5F6E23"/></marker>
+  </defs>
+  <text x="500" y="32" text-anchor="middle" font-size="18" font-weight="bold" fill="#342C24">Wo eine Taxonomie wirkt</text>
+  <rect x="220" y="50" width="560" height="102" rx="8" fill="#E6F0F0" stroke="#126365" stroke-width="1.5"/>
+  <rect x="220" y="50" width="560" height="34" rx="8" fill="#126365"/>
+  <rect x="220" y="70" width="560" height="14" fill="#126365"/>
+  <text x="500" y="73" text-anchor="middle" font-size="15" font-weight="bold" fill="#FFFFFF">Taxonomie</text>
+  <rect x="255.5" y="96" width="96" height="30" rx="6" fill="#FFFFFF" stroke="#126365"/>
+  <text x="303.5" y="116" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Taxonomie</text>
+  <text x="364.5" y="116" text-anchor="middle" font-size="16" font-weight="bold" fill="#126365">›</text>
+  <rect x="377.5" y="96" width="125" height="30" rx="6" fill="#FFFFFF" stroke="#126365"/>
+  <text x="440" y="116" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Taxonomieebene</text>
+  <text x="515.5" y="116" text-anchor="middle" font-size="16" font-weight="bold" fill="#126365">›</text>
+  <rect x="528.5" y="96" width="92" height="30" rx="6" fill="#FFFFFF" stroke="#126365"/>
+  <text x="574.5" y="116" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Ebenentyp</text>
+  <text x="633.5" y="116" text-anchor="middle" font-size="16" font-weight="bold" fill="#126365">›</text>
+  <rect x="646.5" y="96" width="98" height="30" rx="6" fill="#FFFFFF" stroke="#126365"/>
+  <text x="695.5" y="116" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Kompetenz</text>
+  <text x="500" y="140" text-anchor="middle" font-size="12" fill="#2D2926">mehrere Taxonomien nebeneinander möglich</text>
+  <line x1="500" y1="152" x2="500" y2="190" stroke="#126365" stroke-width="1.5" marker-end="url(#arSea)"/>
+  <text x="512" y="176" text-anchor="start" font-size="12" fill="#2D2926">wirkt erst, wenn Systemadministrator:innen sie im Bereich auswählen</text>
+  <rect x="20" y="192" width="960" height="142" rx="8" fill="#E6F0F0" stroke="#126365" stroke-width="1.5"/>
+  <text x="36" y="214" text-anchor="start" font-size="13" font-weight="bold" fill="#126365">In der Übersicht des Moduls Taxonomie, mit eigener Einstellung je Bereich</text>
+  <rect x="36" y="228" width="134" height="88" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.2"/>
+  <text x="103" y="258" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Media Center</text>
+  <text x="103" y="278" text-anchor="middle" font-size="12" fill="#2D2926">Themen/Fachbereiche</text>
+  <text x="103" y="294" text-anchor="middle" font-size="12" fill="#2D2926">von Medien</text>
+  <rect x="226" y="228" width="134" height="88" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.2"/>
+  <text x="293" y="250" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Lernressourcen /</text>
+  <text x="293" y="266" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Katalog</text>
+  <text x="293" y="286" text-anchor="middle" font-size="12" fill="#2D2926">Fachbereiche,</text>
+  <text x="293" y="302" text-anchor="middle" font-size="12" fill="#2D2926">Launcher und Filter</text>
+  <rect x="376" y="228" width="134" height="88" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.2"/>
+  <text x="443" y="258" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Course Planner</text>
+  <text x="443" y="278" text-anchor="middle" font-size="12" fill="#2D2926">Fachbereiche von</text>
+  <text x="443" y="294" text-anchor="middle" font-size="12" fill="#2D2926">Durchführungen</text>
+  <rect x="526" y="228" width="134" height="88" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.2"/>
+  <text x="593" y="258" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">ePortfolio</text>
+  <text x="593" y="278" text-anchor="middle" font-size="12" fill="#2D2926">Kompetenzen in</text>
+  <text x="593" y="294" text-anchor="middle" font-size="12" fill="#2D2926">Portfolioeinträgen</text>
+  <rect x="676" y="228" width="134" height="88" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.2"/>
+  <text x="743" y="258" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Fragenpool</text>
+  <text x="743" y="278" text-anchor="middle" font-size="12" fill="#2D2926">eigene Taxonomie,</text>
+  <text x="743" y="294" text-anchor="middle" font-size="12" fill="#2D2926">nicht austauschbar</text>
+  <rect x="826" y="228" width="134" height="88" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.2"/>
+  <text x="893" y="258" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Dokumentenpool</text>
+  <text x="893" y="278" text-anchor="middle" font-size="12" fill="#2D2926">Ordnerstruktur,</text>
+  <text x="893" y="294" text-anchor="middle" font-size="12" fill="#2D2926">Ordner je Ebene</text>
+  <line x1="172" y1="280" x2="224" y2="280" stroke="#126365" stroke-width="1.5" stroke-dasharray="4 3" marker-end="url(#arSea)"/>
+  <text x="198" y="258" text-anchor="middle" font-size="11" fill="#2D2926">ohne</text>
+  <text x="198" y="271" text-anchor="middle" font-size="11" fill="#2D2926">Auswahl</text>
+  <rect x="20" y="420" width="960" height="120" rx="8" fill="#F4F7EA" stroke="#5F6E23" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="36" y="454" text-anchor="start" font-size="13" font-weight="bold" fill="#5F6E23">Ohne eigene Einstellung</text>
+  <text x="36" y="474" text-anchor="start" font-size="12" fill="#2D2926">übernehmen die</text>
+  <text x="36" y="490" text-anchor="start" font-size="12" fill="#2D2926">Taxonomien eines</text>
+  <text x="36" y="506" text-anchor="start" font-size="12" fill="#2D2926">Bereichs oben</text>
+  <rect x="222" y="440" width="160" height="80" rx="6" fill="#FFFFFF" stroke="#5F6E23" stroke-width="1.2"/>
+  <text x="302" y="466" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Termine</text>
+  <text x="302" y="486" text-anchor="middle" font-size="12" fill="#2D2926">je nach Kurs oder</text>
+  <text x="302" y="502" text-anchor="middle" font-size="12" fill="#2D2926">Durchführung</text>
+  <rect x="408" y="440" width="176" height="80" rx="6" fill="#FFFFFF" stroke="#5F6E23" stroke-width="1.2"/>
+  <text x="496" y="466" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Qualitätsmanagement</text>
+  <text x="496" y="486" text-anchor="middle" font-size="12" fill="#2D2926">Fachbereiche des Kurses</text>
+  <text x="496" y="502" text-anchor="middle" font-size="12" fill="#2D2926">oder des Elements</text>
+  <rect x="668" y="440" width="150" height="80" rx="6" fill="#FFFFFF" stroke="#5F6E23" stroke-width="1.2"/>
+  <text x="743" y="466" text-anchor="middle" font-size="13" font-weight="bold" fill="#2D2926">Kursbaustein «Übung»</text>
+  <text x="743" y="486" text-anchor="middle" font-size="12" fill="#2D2926">Fachbereiche aus</text>
+  <text x="743" y="502" text-anchor="middle" font-size="12" fill="#2D2926">dem Fragenpool</text>
+  <g stroke="#5F6E23" stroke-width="1.5" fill="none">
+    <line x1="293" y1="316" x2="293" y2="384"/>
+    <line x1="443" y1="316" x2="443" y2="384"/>
+    <line x1="293" y1="384" x2="496" y2="384"/>
+    <line x1="302" y1="384" x2="302" y2="438" marker-end="url(#arSpr)"/>
+    <line x1="496" y1="384" x2="496" y2="438" marker-end="url(#arSpr)"/>
+    <line x1="743" y1="316" x2="743" y2="438" marker-end="url(#arSpr)"/>
+  </g>
+  <circle cx="293" cy="384" r="3" fill="#5F6E23"/>
+  <circle cx="443" cy="384" r="3" fill="#5F6E23"/>
+</svg>

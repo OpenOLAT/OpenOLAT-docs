@@ -5,7 +5,7 @@ In the Media Center, everyone stores their media and reuses them in pages, forms
 System administrators configure the Media Center in the System Administration under:<br>
 `Administration > Modules > Media Center`
 
-![All settings of the Media Center module on one page, opened via the highlighted entry Media Center in the Modules menu of the System Administration](assets/modules_media_center_admin_v2_de.png){ class="shadow lightbox" title="Modules menu of the System Administration" }
+![All settings of the Media Center module on one page, Licenses, Taxonomy and Shares, opened via the highlighted entries Modules and Media Center in the menu of the System Administration](assets/modules_media_center_admin_v2_en.png){ class="shadow lightbox" title="Modules menu of the System Administration · 2026.12.07" }
 
 This module does not define the quota (storage space) of the Media Center itself. You set the quota in the System Administration under:<br>
 `Administration > Core functions > Files and folders > Tab "Quotas"`

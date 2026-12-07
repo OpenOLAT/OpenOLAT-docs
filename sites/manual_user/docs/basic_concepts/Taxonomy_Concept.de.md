@@ -35,7 +35,7 @@ Wer eine Taxonomie einrichtet oder in einem Bereich nutzt, trifft auf vier Begri
 |---|---|---|
 | Taxonomie | der ganze Baum, mit Titel und Kennzeichen | «Fächer» |
 | Taxonomieebene | ein einzelner Begriff im Baum, mit Titel, Beschreibung und optional Bildern | «Sprachen», darunter «Englisch» |
-| Ebenentyp | die Art einer Taxonomieebene. Er legt fest, ob Ebenen dieses Typs im Dokumentenpool erscheinen, als Kompetenz dienen und Leistungsnachweise gruppieren | «Handlungsfeld», «Fach» |
+| Ebenentyp | die Art einer Taxonomieebene. Er legt fest, ob Ebenen dieses Typs im Dokumentenpool erscheinen, im ePortfolio als Kompetenz wählbar sind und Leistungsnachweise gruppieren | «Handlungsfeld» (eine Gruppe verwandter Fächer), «Fach» |
 | Kompetenz | die Verbindung einer Person mit einer Taxonomieebene, mit einem von vier Kompetenztypen, siehe [Kompetenzen](#competences) | eine Person unterrichtet «Englisch» |
 
 Trotz ihres Namens ist eine Taxonomieebene keine Stufe des Baums, sondern ein einzelner Begriff darin. «Sprachen» und «MINT» sind zwei Taxonomieebenen auf derselben Stufe. «Deutsch» und «Englisch» stehen unter «Sprachen» und heissen deshalb Unterebenen von «Sprachen».
@@ -87,13 +87,13 @@ Drei weitere Funktionen haben keine eigene Einstellung. Sie verwenden die Taxono
 - **Kursbaustein "Übung"**: Er verwendet die Taxonomie des Fragenpools.
 - **Qualitätsmanagement**: Eine Datenerhebung übernimmt die Fachbereiche des Kurses oder des Elements im Course Planner, zu dem sie gehört.
 
-![Fünf Bereiche mit eigener Taxonomie-Einstellung und drei Bereiche, die deren Taxonomien übernehmen](assets/taxonomy_concept_areas_v2_de.svg){ class="shadow lightbox" title="Bereiche, die eine Taxonomie verwenden · 2026.11.05" }
+![Sechs Bereiche mit eigener Taxonomie-Einstellung und drei Funktionen, die deren Taxonomien übernehmen: wo eine Taxonomie wirkt, sobald sie ausgewählt ist](assets/taxonomy_concept_areas_v3_de.svg){ class="shadow lightbox" title="Bereiche, die eine Taxonomie verwenden · 2026.12.07" }
 
 Die Bereiche teilen ihre Auswahl nicht. Was für Lernressourcen / Katalog ausgewählt ist, steht im Course Planner nicht automatisch zur Verfügung. Wer Kurse, Durchführungen und Medien nach denselben Fächern ordnen will, wählt dieselbe Taxonomie in jedem dieser Bereiche aus.
 
 Zwei Bereiche verhalten sich anders:
 
-- <a id="question_pool"></a>**Fragenpool**: OpenOlat legt für den Fragenpool die Taxonomie "Question pool" an. Sie ist zunächst leer und lässt sich nicht gegen eine andere austauschen. Ihre Taxonomieebenen heissen im Fragenpool Fachbereiche. Mit "Neue Taxonomieebene erstellen" entstehen sie an drei Orten: Systemadministrator:innen erstellen sie in der System-Administration unter `Administration > Module > Taxonomie` in der Taxonomie "Question pool" und unter `Administration > e-Assessment > Fragenpool` im Tab "Fachbereiche", Administrator:innen im Fragenpool unter `Fragenpool > Administration > Fachbereich`. Im Fragenpool dürfen das auch Poolverwalter:innen, wenn Systemadministrator:innen ihnen erlauben, die Einstellungen "Fachbereiche" zu bearbeiten. Neue Fachbereiche lassen sich jederzeit hinzufügen. In den anderen Bereichen steht die Taxonomie "Question pool" wie jede andere Taxonomie zur Auswahl.
+- <a id="question_pool"></a>**Fragenpool**: OpenOlat legt für den Fragenpool die Taxonomie "Question pool" an. Sie ist zunächst leer und lässt sich nicht gegen eine andere austauschen. Ihre Taxonomieebenen heissen im Fragenpool Fachbereiche. Mit "Neue Taxonomieebene erstellen" entstehen sie an drei Orten: Systemadministrator:innen erstellen sie in der System-Administration unter `Administration > Module > Taxonomie` in der Taxonomie "Question pool" und unter `Administration > e-Assessment > Fragenpool` im Tab "Fachbereiche", Administrator:innen im Fragenpool unter `Fragenpool > Administration > Fachbereich`. Im Fragenpool dürfen das auch [Poolverwalter:innen](../../manual_admin/administration/eAssessment_Question_bank.de.md#pool_manager_rights), wenn Systemadministrator:innen ihnen erlauben, die Einstellungen "Fachbereiche" zu bearbeiten. Neue Fachbereiche lassen sich jederzeit hinzufügen. In den anderen Bereichen steht die Taxonomie "Question pool" wie jede andere Taxonomie zur Auswahl.
 - **Media Center**: Wenn die Übersicht in der System-Administration unter `Administration > Module > Taxonomie` beim Media Center "nicht aktiviert" zeigt, Medien aber trotzdem Fachbereiche erhalten, ist für das Media Center keine Taxonomie verknüpft. Es nutzt dann die Taxonomien von Lernressourcen / Katalog.
 
 [Zum Seitenanfang ^](#taxonomy_concept)
@@ -162,7 +162,7 @@ Im Katalog grenzen Personen die Angebote mit Filtern auf einen Fachbereich ein. 
 
 Wer Termine Fachbereichen zuordnet, wählt aus den Taxonomien des Bereichs, zu dem der Termin gehört. Beim Termin eines Kurses sind es die Taxonomien von Lernressourcen / Katalog, beim Termin einer Durchführung die Taxonomien des Course Planners. Gehört ein Termin zu beidem, stehen beide zur Wahl.
 
-In den Listen der Termine sind die Spalte "Fachbereiche" und der Filter "Fachbereich Pfade" zunächst ausgeblendet. Die Spalte blenden Sie über "Spalten auswählen" ein, den Filter über "Mehr...". Der Filter bietet die Taxonomieebenen der Taxonomien des Course Planners an. Wenn Sie beide auch dort nicht finden, ist für den Course Planner keine Taxonomie verknüpft. Das gilt auch für Termine von Kursen.
+In den Listen der Termine sind die Spalte "Fachbereiche" und der Filter "Fachbereich Pfade" zunächst ausgeblendet. Die Spalte blenden Sie über "Spalten auswählen" ein, den Filter über "Mehr...". Der Filter bietet immer die Taxonomieebenen der Taxonomien des Course Planners an, auch in den Terminen von Kursen. Fehlen Spalte und Filter auch unter "Spalten auswählen" und "Mehr...", ist für den Course Planner keine Taxonomie verknüpft.
 
 ![In der Terminliste einer Durchführung ist die Spalte Fachbereiche eingeblendet und der Filter Fachbereich Pfade mit dem Fachbereich Englisch geöffnet](assets/taxonomy_concept_events_v1_de.png){ class="shadow lightbox" title="Course Planner, Tab Termine einer Durchführung · 2026.10.09" }
 
@@ -188,7 +188,7 @@ Wer wissen will, wer ein Fach unterrichtet, verwaltet oder beherrscht, findet da
 
 Welche Fachbereiche eine Person im Fragenpool sieht, bestimmen ihre Kompetenzen Unterrichten und Verwalten. Ob sie Fragen nur diesen Fachbereichen zuordnen kann, regelt die Einstellung "Auswählbare Fachbereiche". Wer finale Fragen sieht, regelt die Einstellung "Sichtbarkeit von finalen Fragen". Beide Einstellungen beschreibt die Seite [e-Assessment Administration: Fragenpool](../../manual_admin/administration/eAssessment_Question_bank.de.md). Ist der Beurteilungsprozess eingeschaltet, erscheinen diese Fachbereiche zusätzlich im Menü des Fragenpools unter "Mein Fragenpool", "Beurteilung" und "Final".
 
-Für den Dokumentenpool legen Systemadministrator:innen je Ebenentyp fest, welche Kompetenztypen die Dokumente der Taxonomieebenen dieses Typs lesen, bearbeiten oder verwalten dürfen. Das geschieht in der System-Administration unter `Administration > Module > Dokumentenpool` im Tab "Zugangsberechtigungen", siehe [Modul Dokumentenpool](../../manual_admin/administration/Modules_Document_pool.de.md#tab_permissions).
+Für den Dokumentenpool legen Systemadministrator:innen je Ebenentyp fest, welche Kompetenztypen die Dokumente der Taxonomieebenen dieses Typs lesen, bearbeiten oder verwalten dürfen. Das geschieht in der System-Administration unter `Administration > Module > Dokumentenpool` im Tab "Zugangsberechtigungen". Die Blöcke dieses Tabs heissen dort Kompetenztyp, gemeint ist jeweils ein Ebenentyp. Mehr dazu: [Modul Dokumentenpool](../../manual_admin/administration/Modules_Document_pool.de.md#tab_permissions).
 
 ![Eine Person mit der Kompetenz Unterrichten auf dem Fachbereich Englisch sieht ihn im Menü des Fragenpools, die Liste zeigt die Fragen dieses Fachbereichs](assets/taxonomy_concept_question_bank_v1_de.png){ class="shadow lightbox" title="Fragenpool, Mein Fragenpool · 2026.10.09" }
 

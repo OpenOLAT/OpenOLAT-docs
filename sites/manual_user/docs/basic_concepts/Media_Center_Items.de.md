@@ -13,16 +13,16 @@ Es öffnet sich eine Ansicht mit den nachfolgend beschriebenen Tabs:
 
 ## Tab Übersicht {: #media_center_overview}
 
-Der Tab "Übersicht" zeigt die Details Typ, Erstellt von, Datum und Grösse. Je nach Medium kommen weitere Angaben dazu, etwa Lizenz, Tags und "Verwendet in". Ausserdem zeigen Sie hier den Aktivitätslog an, erstellen eine neue Version oder ersetzen das Bild.
+Der Tab "Übersicht" zeigt die Details Typ, Erstellt von, Datum und Grösse. Je nach Medium kommen weitere Angaben dazu, etwa Lizenz, Tags und "Themen/Fachbereiche". Ist das Medium in Seiten oder Portfolios eingebunden, nennt die Zeile "Verwendet in" diese Orte. Ist es freigegeben, zeigt die Zeile "Share" Personen, Gruppen, Kurse oder Organisationen, mit denen Sie es teilen. Ausserdem zeigen Sie hier den Aktivitätslog an, erstellen eine neue Version oder ersetzen das Bild.
 
-![Tab Übersicht eines Bildes mit Typ, Erstellt von, Datum, Grösse, Lizenz, Tags, Verwendet in, den Versions-Buttons und dem eingeklappten Aktivitätslog: die Angaben auf einen Blick](assets/media_center_items_tab_overview_v2_de.png){ class="shadow lightbox" title="Tab Übersicht eines Mediums · 2026.12.01" }
+![Tab Übersicht eines Bildes mit Typ, Erstellt von, Datum, Grösse, Lizenz, Tags, Themen/Fachbereiche, Verwendet in und Share, darunter der eingeklappte Aktivitätslog: die Angaben auf einen Blick](assets/media_center_items_tab_overview_v3_de.png){ class="shadow lightbox" title="Tab Übersicht eines Mediums · 2026.12.07" }
 
 
 ### Aktivitätslog {: #media_center_activitylog}
 
 Im Aktivitätslog sehen Sie, wer das Medium wann bearbeitet hat.
 
-![Markierter, aufgeklappter Aktivitätslog mit den Zeitraum-Tabs und einem Eintrag Hochgeladen mit Datum, Version und Benutzer:in, so sehen Sie, wer das Medium wann bearbeitet hat](assets/media_center_items_tab_overview_activity_v2_de.png){ class="shadow lightbox" title="Aktivitätslog im Tab Übersicht · 2026.12.01" }
+![Markierter, aufgeklappter Aktivitätslog mit den Zeitraum-Tabs, gewählt ist Alle, und einem Eintrag Hochgeladen mit Datum, Version und Person. So sehen Sie, wer das Medium wann bearbeitet hat](assets/media_center_items_tab_overview_activity_v3_de.png){ class="shadow lightbox" title="Aktivitätslog im Tab Übersicht · 2026.12.07" }
 
 
 ### "Neue Version erstellen" und "Bild ersetzen" [:octicons-tag-16:{ title="ab Release 18.0.0 (OO-6986)" }](https://track.frentix.com/issue/OO-6986){:target="_blank"} {: #media_center_versioning}
@@ -32,7 +32,7 @@ Möchten Sie Arbeitsschritte oder Zwischenstufen eines Mediums sichern, erstelle
 Mit "Bild ersetzen" tauschen Sie dagegen das Bild in der aktuellen Version aus. Alle sonstigen eingegebenen Metadaten und Einstellungen (z.B. Freigaben) bleiben dabei erhalten.
 
 
-![Markierte Buttons Neue Version erstellen und Bild ersetzen oben rechts im Tab Übersicht eines Bildes](assets/media_center_items_tab_overview_new_version_v1_de.png){ class="shadow lightbox" title="Tab Übersicht eines Bildes" }
+![Markierte Buttons Neue Version erstellen und Bild ersetzen oben rechts im Tab Übersicht eines Bildes: beide Wege, das Bild zu ändern](assets/media_center_items_tab_overview_new_version_v2_de.png){ class="shadow lightbox" title="Tab Übersicht eines Bildes · 2026.12.07" }
 
 
 
@@ -40,7 +40,7 @@ Mit "Bild ersetzen" tauschen Sie dagegen das Bild in der aktuellen Version aus. 
 
 Über das 3-Punkte-Menü rechts oben laden Sie das Medium aus dem Media Center herunter. Sind Sie Besitzer:in, können Sie Ihr Medium auch löschen.
 
-![Markiertes, geöffnetes 3-Punkte-Menü mit Herunterladen und Löschen oben rechts über den Tabs eines Mediums](assets/media_center_items_tab_overview_download_v1_de.png){ class="shadow lightbox" title="3-Punkte-Menü eines Mediums" }
+![Markiertes, geöffnetes 3-Punkte-Menü mit Herunterladen und Löschen oben rechts über den Tabs eines Mediums: wo Sie beide Aktionen finden](assets/media_center_items_tab_overview_download_v2_de.png){ class="shadow lightbox" title="3-Punkte-Menü eines Mediums · 2026.12.07" }
 
 
 [Zum Seitenanfang ^](#media_center_items)
@@ -61,9 +61,11 @@ Mit Metadaten beschreiben Sie ein Medium, damit Sie und andere es wiederfinden u
 * die Person oder Organisation, die die Lizenz vergibt, im Feld "Lizenzgeber". Das Feld erscheint, sobald eine Lizenz gewählt ist.
 * eine Quellenangabe
 
+Den Dateinamen zeigt das Formular nur zur Information, ändern lässt er sich hier nicht.
+
 Welche Metadaten zur Verfügung stehen, hängt vom Medientyp ab. Alle Angaben lassen sich später ändern.
 
-![Metadaten-Formular eines Bildes mit den Feldern Titel, Dateiname, Tags, Themen/Fachbereiche, Beschreibung, Alt-Text, Lizenz und Quelle](assets/media_center_items_tab_metadata_v1_de.png){ class="shadow lightbox" title="Tab Metadaten eines Bildes" }
+![Markiertes Formular im Tab Metadaten mit Titel, Dateiname, Tags, Themen/Fachbereiche, Beschreibung, Alt-Text, Lizenz, Lizenzgeber und Quelle: alles, was das Medium beschreibt](assets/media_center_items_tab_metadata_v2_de.png){ class="shadow lightbox" title="Tab Metadaten eines Bildes · 2026.12.07" }
 
 
 ### Metadaten mit KI generieren [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9355)" }](https://track.frentix.com/issue/OO-9355){:target="_blank"} {: #metadata_ai}
@@ -91,7 +93,7 @@ Beim [Markdown-Import in den Content Editor](Content_Editor/Editor_Import.de.md#
 
 Bevor Sie ein Medium ändern oder löschen, sehen Sie im Tab "Verwendungen", wo es eingebunden ist. Ein Klick auf den Eintrag in der Spalte "Verwendung" öffnet die Stelle, an der das Medium eingebunden ist, ein Klick auf den Eintrag in der Spalte "Ressource" die Lernressource.
 
-![Tabelle im Tab Verwendungen mit einem Eintrag: Verwendung Seite, Ressource Obstbau, Benutzer:in, Version Letzte, Status Gültig](assets/media_center_items_tab_uses_v1_de.png){ class="shadow lightbox" title="Tab Verwendungen eines Mediums" }
+![Markierte Tabelle im Tab Verwendungen mit einer Seite in einem Kurs, Version Letzte, Status Gültig: so sehen Sie, wo das Medium eingebunden ist, bevor Sie es ändern](assets/media_center_items_tab_uses_v2_de.png){ class="shadow lightbox" title="Tab Verwendungen eines Mediums · 2026.12.07" }
 
 [Zum Seitenanfang ^](#media_center_items)
 
@@ -103,7 +105,7 @@ Bevor Sie ein Medium ändern oder löschen, sehen Sie im Tab "Verwendungen", wo 
 Im Tab "Freigaben" legen Sie fest, wer ein Medium verwenden darf. Mit "Freigabe hinzufügen" wählen Sie das Ziel: Benutzer:in, Gruppe, Kurs oder Organisation. Welche Ziele Ihnen zur Wahl stehen, hängt von Ihrer Rolle ab und legen Systemadministrator:innen im [Modul Media Center](../../manual_admin/administration/Modules_Media_Center.de.md#shares) fest. In der Grundeinstellung geben Personen, die nur die Rolle "Benutzer:in" haben, ein Medium nur für Gruppen frei. Autor:innen und Lernressourcenverwalter:innen geben es zusätzlich für einzelne Benutzer:innen und für Kurse frei, Administrator:innen auch für Organisationen. Schalten Sie bei einer Freigabe in der Spalte "Bearbeitbar freigeben" die Bearbeitung ein, arbeiten mehrere Personen gemeinsam am Medium.
 
 
-![Markierter Button Freigabe hinzufügen mit den Zielen Benutzer:in, Gruppe, Kurs und Organisation sowie markierte Freigabezeile mit Schalter Bearbeitbar freigeben im Tab Freigaben](assets/media_center_items_tab_share_v1_de.png){ class="shadow lightbox" title="Tab Freigaben eines Mediums" }
+![Tab Freigaben mit den Zielen Benutzer:in, Gruppe und Kurs und einer Freigabe mit eingeschaltetem Bearbeitbar freigeben: wer das Medium verwenden und bearbeiten darf](assets/media_center_items_tab_share_v2_de.png){ class="shadow lightbox" title="Tab Freigaben eines Mediums · 2026.12.07" }
 
 
 [Zum Seitenanfang ^](#media_center_items)

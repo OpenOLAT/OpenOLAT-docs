@@ -68,7 +68,7 @@ OpenOlat selects the content of a launcher automatically according to the launch
 
 All launchers can be given a name in different languages. The name then appears as a header above the tiles. Launchers can also be released only for specific organizations. To do this, select "Restriction to organizations". In addition, you can specify separately whether a launcher is displayed in the internal and/or external catalog.
 
-![Dropdown menu Add launcher with all available launcher types, below a list of three already configured launchers](assets/modules_catalog_tab_settings_add_launcher_v1_de.png){ class="shadow lightbox" title="Launch page tab in the Catalog module" }
+![Highlighted, opened menu Add launcher with all available launcher types in the Launch page tab, beside it the list of three configured launchers: where you choose the type of a new launcher](assets/modules_catalog_tab_settings_add_launcher_v1_en.png){ class="shadow lightbox" title="Launch page tab in the Catalog module · 2026.12.07" }
 
 
 #### Launcher type "Static text"

@@ -12,9 +12,9 @@
 
     Den Bereich Dokumentenpool sehen Administrator:innen und Principals (Rolle mit
     lesendem Zugriff auf die Objekte ihrer Organisation). Ausserdem sehen ihn alle
-    Personen mit einer Kompetenz auf einer Taxonomieebene, sofern der Tab
-    "Zugangsberechtigungen" dieser Kompetenz beim Ebenentyp der Ebene den Zugriff
-    gestattet. Das können auch Lernende sein.
+    Personen mit einer Kompetenz auf einer Taxonomieebene, sofern im Tab
+    "Zugangsberechtigungen" für den Ebenentyp dieser Ebene der Zugriff für ihre
+    Kompetenz eingeschaltet ist. Das können auch Lernende sein.
 
     Die Dokumente stehen im Bereich Dokumentenpool zur Verfügung und, wenn
     [WebDAV](WebDAV.de.md) eingeschaltet ist, auch über WebDAV. In einen Kurs lassen
@@ -30,7 +30,7 @@ Systemadministrator:innen konfigurieren den Dokumentenpool in der System-Adminis
 
 Der Dokumentenpool erscheint als eigener [Bereich](../../manual_user/area_modules/index.de.md) in der Hauptnavigation, sobald er eingeschaltet und der Bereich unter `Administration > Customizing > Bereiche` aktiviert ist (siehe [Tab Dokumentenpool](#tab_document_pool)).
 
-![Bereich Dokumentenpool in der Hauptnavigation mit der Taxonomie links und den Dokumenten der ausgewählten Ebene rechts, hier die Ordner Grammatik und Texte](assets/Dokumentenpool_beispiel_DE.png){ class="shadow lightbox" title="Bereich Dokumentenpool in der Hauptnavigation" }
+![Bereich Dokumentenpool mit der Taxonomie links und den Ordnern der ausgewählten Taxonomieebene rechts, hier die Ordner Grammar und Texts: so finden Personen die Dokumente nach Fächern geordnet](assets/modules_document_pool_site_v1_de.png){ class="shadow lightbox" title="Bereich Dokumentenpool in der Hauptnavigation · 2026.12.07" }
 
 ## Steckbrief
 
@@ -39,7 +39,7 @@ Name | Dokumentenpool
 Verfügbar seit | Release 12.2 (OO-3055)
 Voreinstellung | eingeschaltet
 Steuert | Den [Bereich](../../manual_user/area_modules/index.de.md) "Dokumentenpool" in der Hauptnavigation, mit seinen Ordnern aus einer Taxonomie
-Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen. Der Bereich "Dokumentenpool" unter `Administration > Customizing > Bereiche` ist in der Voreinstellung ausgeschaltet, und das Pflichtfeld "Taxonomie" ist leer.
+Spezialität / Hinweis | Das Modul ist eingeschaltet, der Bereich "Dokumentenpool" unter `Administration > Customizing > Bereiche` ist in der Voreinstellung aber ausgeschaltet, und das Pflichtfeld "Taxonomie" ist leer. Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
 ## Tab Dokumentenpool {: #tab_document_pool}
 
@@ -77,7 +77,7 @@ Den Zugang zu den Ordnern einer Taxonomieebene erhält eine Person mit einer Kom
 
 Wer den Dokumentenpool öffnet, sieht auf der obersten Ebene die Infoseite. Hinterlegen Sie dort zum Beispiel eine Anleitung zum Gebrauch des Dokumentenpools. Im Tab "Infoseite" legen Sie die Seite mit "Infoseite erstellen" an und ändern sie später mit "Infoseite bearbeiten". Fehlt die Infoseite, zeigt der Dokumentenpool an ihrer Stelle den Hinweis, die Systemadministration um eine Infoseite zu bitten.
 
-![Infoseite auf der obersten Ebene des Bereichs Dokumentenpool mit dem Willkommenstext](assets/Dokumentenpool_Infoseite.png){ class="shadow lightbox" title="Infoseite des Bereichs Dokumentenpool" }
+![Infoseite mit einem Willkommenstext rechts neben der obersten Ebene Taxonomie im Bereich Dokumentenpool: was Personen beim Öffnen des Dokumentenpools zuerst sehen](assets/modules_document_pool_info_page_v1_de.png){ class="shadow lightbox" title="Infoseite des Bereichs Dokumentenpool · 2026.12.07" }
 
 ## Weiterführende Informationen {: #further_information}
 

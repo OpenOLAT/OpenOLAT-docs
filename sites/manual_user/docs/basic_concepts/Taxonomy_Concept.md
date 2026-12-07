@@ -35,7 +35,7 @@ Anyone who sets up a taxonomy or uses it in an area comes across four terms that
 |---|---|---|
 | Taxonomy | the whole tree, with title and reference | «Disciplines» |
 | Taxonomy level | a single term in the tree, with title, description and optional images | «Languages», below it «English» |
-| Level type | the kind of a taxonomy level. It defines whether levels of this type appear in the document pool, serve as a competence and group evidence of achievement | «Field of action», «Discipline» |
+| Level type | the kind of a taxonomy level. It defines whether levels of this type appear in the document pool, can be selected as a competence in the ePortfolio and group evidence of achievement | «Field of action» (a group of related disciplines), «Discipline» |
 | Competence | the link between a person and a taxonomy level, with one of four competence types, see [Competences](#competences) | a person teaches «English» |
 
 Despite its name, a taxonomy level is not a step of the tree, but a single term in it. «Languages» and «STEM» are two taxonomy levels on the same step. «German» and «English» are placed under «Languages» and are therefore called sublevels of «Languages».
@@ -87,13 +87,13 @@ Three further functions have no setting of their own. They use the taxonomy of a
 - **Course element "Practice"**: It uses the taxonomy of the question bank.
 - **Quality management**: A data collection takes over the subjects of the course or of the element in the Course Planner it belongs to.
 
-![Five areas with their own taxonomy setting and three areas that take over their taxonomies](assets/taxonomy_concept_areas_v2_en.svg){ class="shadow lightbox" title="Areas that use a taxonomy · 2026.11.05" }
+![Six areas with their own taxonomy setting and three functions that take over their taxonomies: where a taxonomy takes effect once it is selected](assets/taxonomy_concept_areas_v3_en.svg){ class="shadow lightbox" title="Areas that use a taxonomy · 2026.12.07" }
 
 The areas do not share their selection. What is selected for Learning resources / Catalog is not automatically available in the Course Planner. Anyone who wants to sort courses, implementations and media by the same disciplines selects the same taxonomy in each of these areas.
 
 Two areas behave differently:
 
-- <a id="question_pool"></a>**Question bank**: OpenOlat creates the taxonomy "Question pool" for the question bank. It is initially empty and cannot be replaced by another one. Its taxonomy levels are called subjects in the question bank. With "Create new taxonomy level" they are created in three places: system administrators create them in the system administration under `Administration > Modules > Taxonomy` in the taxonomy "Question pool" and under `Administration > e-Assessment > Question bank` in the tab "Subjects", administrators in the question bank under `Question bank > Administration > Subject`. In the question bank, question bank managers may also do this if system administrators allow them to edit the settings "Subjects". New subjects can be added at any time. In the other areas, the taxonomy "Question pool" is available for selection like any other taxonomy.
+- <a id="question_pool"></a>**Question bank**: OpenOlat creates the taxonomy "Question pool" for the question bank. It is initially empty and cannot be replaced by another one. Its taxonomy levels are called subjects in the question bank. With "Create new taxonomy level" they are created in three places: system administrators create them in the system administration under `Administration > Modules > Taxonomy` in the taxonomy "Question pool" and under `Administration > e-Assessment > Question bank` in the tab "Subjects", administrators in the question bank under `Question bank > Administration > Subject`. In the question bank, [question bank managers](../../manual_admin/administration/eAssessment_Question_bank.md#pool_manager_rights) may also do this if system administrators allow them to edit the settings "Subjects". New subjects can be added at any time. In the other areas, the taxonomy "Question pool" is available for selection like any other taxonomy.
 - **Media Center**: If the overview in the system administration under `Administration > Modules > Taxonomy` shows "disabled" for the Media Center, but media still receive subjects, no taxonomy is linked for the Media Center. It then uses the taxonomies of Learning resources / Catalog.
 
 [To the top of the page ^](#taxonomy_concept)
@@ -162,7 +162,7 @@ In the catalog, people narrow the offers down to a subject with filters. Which f
 
 Anyone who assigns events to subjects chooses from the taxonomies of the area the event belongs to. For an event of a course, these are the taxonomies of Learning resources / Catalog, for an event of an implementation the taxonomies of the Course Planner. If an event belongs to both, both are available for selection.
 
-In the lists of events, the column "Subjects" and the filter "Subject paths" are hidden at first. You show the column via "Customize columns", the filter via "More...". The filter offers the taxonomy levels of the taxonomies of the Course Planner. If you do not find them there either, no taxonomy is linked for the Course Planner. This also applies to events of courses.
+In the lists of events, the column "Subjects" and the filter "Subject paths" are hidden at first. You show the column via "Customize columns", the filter via "More...". The filter always offers the taxonomy levels of the taxonomies of the Course Planner, also for the events of courses. If the column and the filter are missing under "Customize columns" and "More..." as well, no taxonomy is linked for the Course Planner.
 
 ![In the list of events of an implementation, the column Subjects is shown and the filter Subject paths is open with the subject English](assets/taxonomy_concept_events_v1_en.png){ class="shadow lightbox" title="Course Planner, tab Events of an implementation · 2026.10.09" }
 
@@ -188,7 +188,7 @@ Anyone who wants to know who teaches, manages or masters a discipline finds this
 
 Which subjects a person sees in the question bank is determined by their Teach and Manage competences. Whether they can assign questions only to these subjects is controlled by the setting "Selectable subjects". Who sees final questions is controlled by the setting "Visibility of final questions". Both settings are described on the page [e-Assessment Administration: Question bank](../../manual_admin/administration/eAssessment_Question_bank.md). If the review process is switched on, these subjects also appear in the menu of the question bank under "My question bank", "Review" and "Final".
 
-For the document pool, system administrators define per level type which competence types may read, edit or manage the documents of the taxonomy levels of this type. They do this in the system administration under `Administration > Modules > Document pool` in the tab "Access permissions", see [Module Document pool](../../manual_admin/administration/Modules_Document_pool.md#tab_permissions).
+For the document pool, system administrators define per level type which competence types may read, edit or manage the documents of the taxonomy levels of this type. They do this in the system administration under `Administration > Modules > Document pool` in the tab "Access permissions". The blocks of this tab are called competence type there, each one stands for a level type. More about it: [Module Document pool](../../manual_admin/administration/Modules_Document_pool.md#tab_permissions).
 
 ![A person with the Teach competence on the subject Englisch sees it in the menu of the question bank, the list shows the questions of this subject](assets/taxonomy_concept_question_bank_v1_en.png){ class="shadow lightbox" title="Question bank, My question bank · 2026.10.09" }
 
