@@ -3,7 +3,7 @@
 Unter "Meine Einträge" haben Sie alle Ihre Einträge im Überblick, in der Regel in chronologischer Reihenfolge, und sehen am Status (z.B. Entwurf oder publiziert), wie weit ein Eintrag fortgeschritten ist. Sie öffnen den Bereich im persönlichen Menü:<br>
 `Persönliches Menü > Portfolio 2.0 > Zeige meine Einträge`
 
-![Liste Meine Einträge mit Suchfeld, Sortierung, Umschalter zwischen Kachel- und Tabellenansicht, Status-Badge je Eintrag und Zeitstrahl rechts](assets/Meine_Eintraege_portfolio.png){ class="shadow lightbox" title="Bereich Meine Einträge im Portfolio" }
+![Liste Meine Einträge mit Suchfeld, Sortierung, Umschalter zwischen Kachel- und Tabellenansicht, Kasten Neuen Eintrag erstellen, Status-Badge je Eintrag und Zeitstrahl rechts](assets/my_entries_overview_v1_de.png){ class="shadow lightbox" title="Bereich Meine Einträge im Portfolio · 2026.12.07" }
 
 Im Bereich "Meine Einträge" kommt es nicht darauf an, in welcher Mappe sich ein Eintrag befindet oder ob ein Eintrag überhaupt einer Mappe zugeordnet ist. Alle Einträge werden aufgelistet.
 

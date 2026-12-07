@@ -56,11 +56,11 @@ Under "Subscriptions" in the personal menu, you can view all your news in one pl
 
 On the overview page, in the **"News"** tab, you select the period under "Modifications since" and display the changes. With "Send news via e-mail" you also receive the list by e-mail.
 
-![Date field Modifications since, the button Send news via e-mail and the latest changes per subscribed project](assets/subscriptions_news_v1_en.png){ class="shadow lightbox" title="Tab News on the page Subscriptions" }
+![Framed date field Modifications since sets the period, below it the changes per subscription, on the right the button Send news via e-mail](assets/subscriptions_news_v2_en.png){ class="shadow lightbox" title="Tab News on the page Subscriptions · 2026.12.07" }
 
 All your subscriptions are listed in the **"Subscriptions"** tab. With the toggle in the "Status" column you suspend a subscription temporarily, with the trash icon you delete it.
 
-![Filter by section, the columns Section, Learning resource, Subscribed resource, Additional description and Status, and a toggle ON and a trash icon per row](assets/subscriptions_subscriptions_v1_en.png){ class="shadow lightbox" title="Tab Subscriptions on the page Subscriptions" }
+![List of all subscriptions with a filter by section; framed the Status column with the toggle ON or OFF and the trash icon per row to suspend or delete](assets/subscriptions_subscriptions_v2_en.png){ class="shadow lightbox" title="Tab Subscriptions on the page Subscriptions · 2026.12.07" }
 
 You can also use **RSS** to keep informed about the changes (see below).
 
@@ -121,7 +121,7 @@ Thanks to RSS, you are quickly and conveniently informed about changes in the fo
 
 Open the "RSS news Feed" tab and click the link with the icon ![Icon RSS](assets/icon_rss_small.png). A new browser window opens. Ignore the content of the page and copy the web address (URL) to the clipboard. Then paste the web address into your RSS reader.
 
-![Heading Personal RSS Feed with the personal link OpenOlat news and the RSS icon](assets/subscriptions_rss_v1_en.png){ class="shadow lightbox" title="Tab RSS news Feed on the page Subscriptions" }
+![Tab RSS news Feed with the personal link OpenOlat news and the RSS icon, whose web address goes into the RSS reader](assets/subscriptions_rss_v2_en.png){ class="shadow lightbox" title="Tab RSS news Feed on the page Subscriptions · 2026.12.07" }
 
 
 **How do I get an RSS reader?**

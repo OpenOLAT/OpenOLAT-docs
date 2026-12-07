@@ -9,37 +9,37 @@ Wer eine Mappe kommentieren oder bewerten darf, legt die Person fest, der die Ma
 
 ### 1. Portfolio öffnen {: #comment_open}
 
-Öffnen Sie das persönliche Menü und dort Ihr Portfolio.
+Öffnen Sie über Ihr Profilbild rechts oben das persönliche Menü und wählen Sie dort "Portfolio 2.0".
 
-![Profilsymbol rechts oben markiert zum Öffnen des persönlichen Menüs](assets/portfolio_assignment_grading_comment1a_v1_de.png){ class="shadow lightbox" title="Ansicht Kursübersicht" }
-
-![Eintrag "Portfolio 2.0" im geöffneten persönlichen Menü markiert](assets/portfolio_assignment_grading_comment1b_v1_de.png){ class="shadow lightbox" title="Persönliches Menü" }
+![Geöffnetes persönliches Menü, der Eintrag "Portfolio 2.0" ist hervorgehoben: Er führt zu Ihrem Portfolio und den an Sie freigegebenen Mappen](assets/portfolio_assignment_grading_comment1_v2_de.png){ class="shadow lightbox" title="Persönliches Menü, Persönliche Werkzeuge · 2026.12.07" }
 
 
 ### 2. "Zeige an mich freigegebene Mappen" wählen {: #comment_open_shared_binders}
 
-![Kachel "Zeige an mich freigegebene Mappen" im öffentlichen Bereich markiert](assets/portfolio_assignment_grading_comment2_v1_de.png){ class="shadow lightbox" title="Seite Mein Portfolio" }
+Die Kachel steht auf der Übersicht "Mein Portfolio" unter "Öffentlicher Bereich".
+
+![Kachel "Zeige an mich freigegebene Mappen" unter "Öffentlicher Bereich" hervorgehoben: Sie öffnet alle Mappen und Einträge, die an Sie freigegeben sind](assets/portfolio_assignment_grading_comment2_v2_de.png){ class="shadow lightbox" title="Portfolio, Übersicht Mein Portfolio · 2026.12.07" }
 
 
 ### 3. Eintrag wählen {: #comment_choose_entry}
 
-Wählen Sie im Tab "Einträge / To do" einen der Einträge aus.
+Wählen Sie im Tab "Einträge / To do" einen Eintrag, indem Sie auf seinen Titel klicken. Der Tab ist Ihre Arbeitsliste: Er zeigt die Einträge aller an Sie freigegebenen Mappen, die noch nicht abgeschlossen sind und die Sie noch nicht als "Erledigt" markiert haben. Vorausgewählt ist der Filter "publiziert".
 
-![Eintrag "Eintrag Pedro1" von Pedro Lenz im Tab Einträge / To do mit Status Neu](assets/portfolio_assignment_grading_comment3_v1_de.png){ class="shadow lightbox" title="Seite An mich freigegeben" }
+![Tab "Einträge / To do" mit den publizierten Einträgen, der Tab und der Titel "Lernziele festhalten" sind hervorgehoben: Ein Klick öffnet den Eintrag zum Lesen und Kommentieren](assets/portfolio_assignment_grading_comment3_v2_de.png){ class="shadow lightbox" title="Portfolio, An mich freigegeben · 2026.12.07" }
 
 
 ### 4. Eintrag ansehen {: #comment_view_entry}
 
 Der Eintrag zeigt oben den Inhalt, den die Teilnehmer:in publiziert hat, und darunter die Kommentare.
 
-![Inhalt des Eintrags markiert, darunter die Kommentare](assets/portfolio_assignment_grading_comment4_v1_de.png){ class="shadow lightbox" title="Seite Eintrag Pedro1 im Bereich An mich freigegeben" }
+![Geöffneter Eintrag, der publizierte Inhalt ist gerahmt, darunter die Kommentare: So sehen Sie, worauf sich Ihr Kommentar bezieht](assets/portfolio_assignment_grading_comment4_v2_de.png){ class="shadow lightbox" title="Eintrag, An mich freigegeben · 2026.12.07" }
 
 
 ### 5. Kommentartext einfügen {: #comment_add}
 
 Schreiben Sie Ihren Kommentar in das Feld unter dem Eintrag. Bei einem langen Eintrag scrollen Sie dafür nach unten.
 
-![Kommentarfeld unter "0 Kommentare" markiert](assets/portfolio_assignment_grading_comment5_v1_de.png){ class="shadow lightbox" title="Seite Eintrag Pedro1" }
+![Feld "Schreiben Sie einen Kommentar..." unter dem Eintrag gerahmt: Hier schreiben Sie Ihre Rückmeldung an die Teilnehmer:in](assets/portfolio_assignment_grading_comment5_v2_de.png){ class="shadow lightbox" title="Eintrag, Kommentare · 2026.12.07" }
 
 
 ### 6. Kommentar speichern {: #comment_save}
@@ -54,16 +54,16 @@ Mehr zum Löschen eines Kontos finden Sie hier:<br>
 
 ### 7. Eintrag schliessen {: #comment_close_entry}
 
-Als Betreuer:in finden Sie bei einem publizierten Eintrag oben den Button "Eintrag schliessen". Der Eintrag erhält damit den Status "abgeschlossen", für alle Personen mit Zugang. Die Teilnehmer:in kann ihn nicht mehr bearbeiten, die Kommentare bleiben lesbar, neue Kommentare sind nicht mehr möglich.
+Als Betreuer:in finden Sie bei einem publizierten Eintrag oben den Button "Eintrag schliessen". Bestätigen Sie die Rückfrage mit "Ja". Der Eintrag erhält damit den Status "abgeschlossen", für alle Personen mit Zugang. Die Teilnehmer:in kann ihn nicht mehr bearbeiten, die Kommentare bleiben lesbar, neue Kommentare sind nicht mehr möglich. Ihr Status der Begutachtung wechselt auf "Erledigt". Im Tab "Einträge / To do" erscheint der Eintrag danach nicht mehr, weil der Tab nur Einträge zeigt, die noch nicht abgeschlossen sind.
 
-![Button "Eintrag schliessen" markiert](assets/portfolio_assignment_grading_comment7_v1_de.png){ class="shadow lightbox" title="Seite Eintrag Pedro1" }
+![Button "Eintrag schliessen" oben beim publizierten Eintrag hervorgehoben: Damit beenden Sie die Arbeit an diesem Eintrag](assets/portfolio_assignment_grading_comment7_v2_de.png){ class="shadow lightbox" title="Eintrag, An mich freigegeben · 2026.12.07" }
 
 
 ### 8. Geschlossenen Eintrag wieder öffnen {: #comment_reopen}
 
-Einen abgeschlossenen Eintrag öffnen Sie als Betreuer:in mit dem Button "Neu eröffnen" wieder für Kommentare. Der Button steht an derselben Stelle wie "Eintrag schliessen", oben beim Eintrag.
+Einen abgeschlossenen Eintrag finden Sie in der Mappe: Wählen Sie im Tab "Mappen" die Mappe mit "Auswählen", öffnen Sie den Tab "Einträge" und dort den Eintrag mit "Den ganzen Eintrag lesen". Mit dem Button "Neu eröffnen" öffnen Sie ihn als Betreuer:in wieder für Kommentare. Der Button steht an derselben Stelle wie "Eintrag schliessen", oben beim Eintrag. Bestätigen Sie die Rückfrage mit "Ja". Der Eintrag hat danach wieder den Status "publiziert". War sein Bereich geschlossen (siehe [Bewertung abschliessen](#grading_close)), ist der Bereich damit ebenfalls wieder offen. Ihr Status der Begutachtung bleibt dabei unverändert.
 
-![Button "Neu eröffnen" bei Status "abgeschlossen" markiert](assets/portfolio_assignment_grading_comment8_v1_de.png){ class="shadow lightbox" title="Tab Einträge der Mappe Portfoliovorlage B" }
+![Abgeschlossener Eintrag im Tab "Einträge" der Mappe, Button "Neu eröffnen" hervorgehoben: Er gibt den Eintrag wieder für Kommentare frei](assets/portfolio_assignment_grading_comment8_v2_de.png){ class="shadow lightbox" title="Mappe, Tab Einträge · 2026.12.07" }
 
 
 ### 9. Status der Begutachtung eines Eintrags {: #comment_status}
@@ -74,14 +74,13 @@ Damit Sie bei vielen Einträgen den Überblick behalten, markieren Sie Ihren eig
 - "In Bearbeitung": Sie sind an der Begutachtung.
 - "Erledigt": Sie haben den Eintrag begutachtet oder kommentiert.
 
-Dieser Status der Begutachtung ist unabhängig vom Bearbeitungsstatus links, den die Teilnehmer:in mit ihrer Arbeit bestimmt: "Entwurf", "publiziert", "In Überarbeitung" oder "abgeschlossen".
+Dieser Status der Begutachtung ist unabhängig vom Bearbeitungsstatus links, den die Teilnehmer:in mit ihrer Arbeit bestimmt: "Entwurf", "publiziert", "In Überarbeitung" oder "abgeschlossen". OpenOlat setzt den Status der Begutachtung auch selbst: Öffnen Sie einen Eintrag mit dem Status "Neu", wechselt dieser auf "In Bearbeitung". Schliesst eine Betreuer:in den Eintrag, steht er für alle auf "Erledigt". Fordert eine Betreuer:in eine Überarbeitung an, wechselt "Erledigt" zurück auf "In Bearbeitung". Einträge mit Ihrem Status "Erledigt" zeigt der Tab "Einträge / To do" nicht mehr; Sie finden sie über den Tab "Mappen" in der Mappe, wie unter [Schritt 8](#comment_reopen) beschrieben.
 
-
-![Auswahlbutton für den Begutachtungsstatus rechts oben markiert](assets/portfolio_assignment_grading_comment9a_v1_de.png){ class="shadow lightbox" title="Seite Eintrag Pedro1" }
+![Auswahlfeld für den Status der Begutachtung rechts beim Eintrag gerahmt, hier "In Bearbeitung": So behalten Sie bei vielen Einträgen den Überblick](assets/portfolio_assignment_grading_comment9a_v2_de.png){ class="shadow lightbox" title="Eintrag, An mich freigegeben · 2026.12.07" }
 
 Im Tab "Überblick" der Mappe steht der Status der Begutachtung grau hinterlegt neben dem Bearbeitungsstatus des Eintrags. Ihren Status der Begutachtung sehen nur Sie selbst.
 
-![Grauer Zusatzstatus neben dem farbigen Bearbeitungsstatus je Eintrag](assets/portfolio_assignment_grading_comment9b_v1_de.png){ class="shadow lightbox" title="Tab Überblick der Mappe Portfoliovorlage B" }
+![Eintrag im Tab "Überblick" der Mappe gerahmt, neben dem Bearbeitungsstatus "publiziert" der grau hinterlegte Status der Begutachtung "Erledigt": Ihr Stand je Eintrag auf einen Blick](assets/portfolio_assignment_grading_comment9b_v2_de.png){ class="shadow lightbox" title="Mappe, Tab Überblick · 2026.12.07" }
 
 
 
@@ -96,7 +95,7 @@ In einer Mappe aus einer Portfolioaufgabe kann die Teilnehmer:in einen publizier
 
 ### 1. Portfolio öffnen {: #rework_open} 
 
-Öffnen Sie das persönliche Menü und dort Ihr Portfolio.<br>
+Öffnen Sie im persönlichen Menü "Portfolio 2.0".<br>
 [Siehe oben ^](#comment_open)
 
 
@@ -120,11 +119,11 @@ Wählen Sie im Tab "Einträge / To do" einen der Einträge aus.<br>
 
 Den Button "Überarbeitung anfordern" sehen Sie bei einem publizierten Eintrag, wenn die Teilnehmer:in Ihnen das Zugangsrecht als Betreuer:in gegeben hat.
 
-![Button "Überarbeitung anfordern" markiert](assets/portfolio_assignment_grading_rework5a_v1_de.png){ class="shadow lightbox" title="Seite Eintrag Pedro1" }
+![Publizierter Eintrag, der Button "Überarbeitung anfordern" neben "Eintrag schliessen" ist hervorgehoben: Damit geben Sie den Eintrag zur Nachbesserung zurück](assets/portfolio_assignment_grading_rework5a_v2_de.png){ class="shadow lightbox" title="Mappe, Tab Einträge · 2026.12.07" }
 
-Der Eintrag hat danach den Status "In Überarbeitung", für Sie wie für die Teilnehmer:in.
+Bestätigen Sie die Rückfrage mit "Ja". Der Eintrag hat danach den Status "In Überarbeitung", für Sie wie für die Teilnehmer:in. Stand Ihr Status der Begutachtung auf "Erledigt", steht er danach wieder auf "In Bearbeitung".
 
-![Status "In Überarbeitung" nach der Anforderung angezeigt](assets/portfolio_assignment_grading_rework5b_v1_de.png){ class="shadow lightbox" title="Seite Eintrag Pedro1" }
+![Status "In Überarbeitung" beim Eintrag gerahmt: Die Teilnehmer:in kann den Eintrag wieder bearbeiten und erneut publizieren](assets/portfolio_assignment_grading_rework5b_v2_de.png){ class="shadow lightbox" title="Mappe, Tab Einträge · 2026.12.07" }
 
 
 [Zum Seitenanfang ^](#portfolio_comment_grading)
@@ -147,7 +146,7 @@ Ist die Arbeit fertig, bewerten Sie als Betreuer:in die Mappe: Sie vergeben je B
 
 ### 1. Portfolio öffnen {: #grading_open} 
 
-Öffnen Sie das persönliche Menü und dort Ihr Portfolio.<br>
+Öffnen Sie im persönlichen Menü "Portfolio 2.0".<br>
 [Siehe oben ^](#comment_open)
 
 
@@ -160,20 +159,21 @@ Ist die Arbeit fertig, bewerten Sie als Betreuer:in die Mappe: Sie vergeben je B
 
 Klicken Sie auf den Tab "Mappen" und wählen Sie die Mappe, die Sie bewerten, mit "Auswählen".
 
-![Tab "Mappen" und Button "Auswählen" der Mappe Portfoliovorlage B markiert](assets/portfolio_assignment_grading_assess3_v1_de.png){ class="shadow lightbox" title="Seite An mich freigegeben" }
+![Tab "Mappen" und der Link "Auswählen" in der Zeile der Mappe hervorgehoben: Damit öffnen Sie die Mappe, die Sie bewerten](assets/portfolio_assignment_grading_assess3_v2_de.png){ class="shadow lightbox" title="Portfolio, An mich freigegeben · 2026.12.07" }
 
 
 ### 4. Tab "Bewertung" wählen {: #grading_tab_grading} 
 
 Wählen Sie in der Mappe den Tab "Bewertung". Er zeigt je Bereich eine Zeile mit dem Stand der Einträge und den Feldern für die Bewertung.
 
-![Tab "Bewertung" markiert](assets/portfolio_assignment_grading_assess4_v1_de.png){ class="shadow lightbox" title="Mappe Portfoliovorlage B mit Bereichsübersicht" }
+![Geöffnete Mappe mit dem Tab "Bewertung" hervorgehoben: Dort vergeben Sie Punkte und "Bestanden" je Bereich](assets/portfolio_assignment_grading_assess4_v2_de.png){ class="shadow lightbox" title="Mappe, An mich freigegeben · 2026.12.07" }
 
 
 ### 5. Begutachtung der Bereiche prüfen {: #grading_check_sections} 
 
 Prüfen Sie vor der Bewertung, ob die Einträge in den Bereichen der Mappe publiziert und von Ihnen erledigt sind. Die Bewertung ist auch vorher möglich, die Tabelle zeigt nur den Stand. Ihre Spalten zählen die Einträge je Bereich:
 
+- "# Einträge" alle Einträge des Bereichs.
 - "# Neu", "# In Bearbeitung" und "# Erledigt" nach Ihrem Status der Begutachtung.
 - "# Entwurf", "# Veröffentlicht", "# In Überarbeitung" und "# Beendet" nach dem Bearbeitungsstatus. "# Veröffentlicht" zählt die Einträge mit dem Status "publiziert", "# Beendet" die mit dem Status "abgeschlossen".
 
@@ -181,14 +181,14 @@ Mit dem Zahnrad rechts oben über der Tabelle blenden Sie Spalten ein oder aus.
 
 Mit "Öffnen" in der Spalte "Sektion öffnen" (gemeint ist der Bereich) wechseln Sie in den Tab "Einträge", gefiltert auf diesen Bereich.
 
-![Bereichstabelle mit der Zahl der Einträge je Status und Button "Öffnen" in der Spalte "Sektion öffnen" markiert](assets/portfolio_assignment_grading_assess5_v1_de.png){ class="shadow lightbox" title="Tab Bewertung der Mappe Portfoliovorlage B" }
+![Bereichstabelle im Tab "Bewertung" gerahmt, mit der Zahl der Einträge je Status und dem Button "Öffnen": Sie sehen vor der Bewertung, was noch offen ist](assets/portfolio_assignment_grading_assess5_v2_de.png){ class="shadow lightbox" title="Mappe, Tab Bewertung · 2026.12.07" }
 
 
 ### 6. Punkte vergeben und "Bestanden" {: #grading_give_points} 
 
 Tragen Sie je Bereich die Punkte ein und wählen Sie das Kontrollkästchen "Bestanden", wenn der Bereich bestanden ist. Ein Bereich ohne Häkchen gilt nach dem Speichern als nicht bestanden. Die Summe der Punkte aller Bereiche darf die maximale Punktzahl aus dem Tab "Bewertung" des Kursbausteins nicht übersteigen. Mit "Speichern" sichern Sie die Bewertung.
 
-![Felder "Bestanden" und "Punkte" je Bereich markiert](assets/portfolio_assignment_grading_assess6_v1_de.png){ class="shadow lightbox" title="Tab Bewertung der Mappe Portfoliovorlage B" }
+![Spalten "Bestanden" und "Punkte" der Bereichstabelle gerahmt, Button "Speichern" hervorgehoben: Hier bewerten Sie jeden Bereich und sichern die Bewertung](assets/portfolio_assignment_grading_assess6_v2_de.png){ class="shadow lightbox" title="Mappe, Tab Bewertung · 2026.12.07" }
 
 
 ### 7. Bewertung abschliessen {: #grading_close} 
@@ -197,7 +197,7 @@ Mit "Bereich schliessen" in der Spalte "Status" schliessen Sie einen Bereich ab.
 
 Sind alle Bereiche geschlossen, erscheint der Button "Speichern und in Status 'abgeschlossen' setzen". Er schliesst die Bewertung der ganzen Mappe ab, im Kurs gilt die Bewertung der Teilnehmer:in damit als abgeschlossen. Mit "Bewertung wieder eröffnen" nehmen Sie diesen Schritt zurück.
 
-![Button "Bereich schliessen" je Bereich und Button "Speichern" markiert](assets/portfolio_assignment_grading_assess7_v1_de.png){ class="shadow lightbox" title="Tab Bewertung der Mappe Portfoliovorlage B" }
+![Button "Bereich schliessen" in der Spalte "Status" hervorgehoben: Damit schliessen Sie einen bewerteten Bereich ab](assets/portfolio_assignment_grading_assess7_v2_de.png){ class="shadow lightbox" title="Mappe, Tab Bewertung · 2026.12.07" }
 
 
 Die Summe der Punkte sieht die Teilnehmer:in im Kursbaustein in der "Leistungsübersicht", schon nach dem Speichern.

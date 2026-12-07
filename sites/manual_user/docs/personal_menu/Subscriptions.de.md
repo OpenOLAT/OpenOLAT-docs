@@ -56,11 +56,11 @@ Unter "Abonnements" im persönlichen Menü können Sie alle Ihre Neuigkeiten ges
 
 Auf der Übersichtsseite, im **Tab "Neuigkeiten"**, wählen Sie unter "Änderungen seit" den Zeitraum und lassen sich die Änderungen anzeigen. Mit "Neuigkeiten per E-Mail verschicken" erhalten Sie die Liste zusätzlich per E-Mail.
 
-![Datumsfeld Änderungen seit, Button Neuigkeiten per E-Mail verschicken und die letzten Änderungen je abonniertem Projekt](assets/subscriptions_news_v1_de.png){ class="shadow lightbox" title="Tab Neuigkeiten auf der Seite Abonnements" }
+![Gerahmtes Datumsfeld Änderungen seit legt den Zeitraum fest, darunter die Änderungen je Abonnement, rechts der Button Neuigkeiten per E-Mail verschicken](assets/subscriptions_news_v2_de.png){ class="shadow lightbox" title="Tab Neuigkeiten auf der Seite Abonnements · 2026.12.07" }
 
 Alle Ihre Abonnements sind im **Tab "Abonnements"** aufgelistet. Mit dem Schalter in der Spalte "Status" setzen Sie ein Abonnement vorübergehend aus, mit dem Papierkorb-Symbol löschen Sie es.
 
-![Filter nach Bereich, die Spalten Bereich, Lernressource, Abonnierte Ressource, Zusatzbeschreibung und Status sowie Schalter EIN und Papierkorb je Zeile](assets/subscriptions_subscriptions_v1_de.png){ class="shadow lightbox" title="Tab Abonnements auf der Seite Abonnements" }
+![Liste aller Abonnements mit Filter nach Bereich; gerahmt die Spalte Status mit Schalter EIN oder AUS und der Papierkorb je Zeile zum Aussetzen oder Löschen](assets/subscriptions_subscriptions_v2_de.png){ class="shadow lightbox" title="Tab Abonnements auf der Seite Abonnements · 2026.12.07" }
 
 Sie können sich auch mittels **RSS** über den Änderungsverlauf informieren lassen (siehe unten).
 
@@ -121,7 +121,7 @@ Dank RSS sind Sie schnell und komfortabel über Änderungen in von Ihnen abonnie
 
 Öffnen Sie den Tab "RSS-News-Feed" und klicken Sie auf den Link mit dem Symbol ![Symbol RSS](assets/icon_rss_small.png). Ein neues Browser-Fenster öffnet sich. Ignorieren Sie den Inhalt der Seite und kopieren Sie die Webadresse (URL) in die Zwischenablage. Fügen Sie die Webadresse dann in Ihren RSS-Reader ein.
 
-![Überschrift Persönlicher RSS-Feed mit dem persönlichen Link OpenOlat-Neuigkeiten und dem RSS-Symbol](assets/subscriptions_rss_v1_de.png){ class="shadow lightbox" title="Tab RSS-News-Feed auf der Seite Abonnements" }
+![Tab RSS-News-Feed mit dem persönlichen Link OpenOlat-Neuigkeiten und RSS-Symbol, dessen Webadresse in den RSS-Reader kommt](assets/subscriptions_rss_v2_de.png){ class="shadow lightbox" title="Tab RSS-News-Feed auf der Seite Abonnements · 2026.12.07" }
 
 
 **Wie komme ich an einen RSS-Reader?**

@@ -3,7 +3,7 @@
 Under "My entries" you have an overview of all your entries, usually in chronological order, and you can see from the status (e.g. draft or published) how far an entry has progressed. You open the area in the personal menu:<br>
 `Personal menu > Portfolio 2.0 > Show my entries`
 
-![List My entries with search field, sorting, switch between tile and table view, status badge per entry and the timeline on the right](assets/my_entries_19.png){ class="shadow lightbox" title="My entries in the portfolio" }
+![List My entries with search field, sorting, switch between tile and table view, box Create a new portfolio entry, status badge per entry and the timeline on the right](assets/my_entries_overview_v1_en.png){ class="shadow lightbox" title="My entries in the portfolio · 2026.12.07" }
 
 In the "My entries" area, it does not matter in which binder an entry is located or whether an entry is assigned to a binder at all. All entries are listed.
 

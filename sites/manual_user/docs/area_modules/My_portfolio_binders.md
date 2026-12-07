@@ -3,7 +3,7 @@
 Under "My binders" you find all your binders in one place, those collected in a course as well as those you created yourself, and you also create new binders here. Every user reaches their own portfolio via the personal menu:<br>
 `Personal menu > Portfolio 2.0 > Go to my binders`
 
-![Area My binders with the link Create new binder, the box Create a new binder and the own binders as tiles with the last update, the number of sections and entries and the number of comments](assets/my_portfolio_binders_overview_v1_en.png){ class="shadow lightbox" title="My binders in the portfolio · 2026.10.26" }
+![Area My binders with the link Create new binder at the top right, the box Create a new binder and the own binders as tiles; collected binders show a red border and the course reference](assets/my_portfolio_binders_overview_v2_en.png){ class="shadow lightbox" title="My binders in the portfolio · 2026.12.07" }
 
 ## Two types of binders {: #binder_types}
 
@@ -40,7 +40,7 @@ This way, you quickly get a new, empty binder. In a binder you created yourself,
 
 In the box "Create a new binder", the button "Create new binder" opens a dropdown menu with all ways to a new binder.
 
-![Dropdown menu of the button Create new binder with four ways to a new binder: empty, from a template, from a portfolio task in a course, from entries](assets/my_portfolio_binders_create_menu_v1_en.png){ class="shadow lightbox" title="Box Create a new binder in My binders · 2026.10.26" }
+![Dropdown menu of the button Create new binder with four ways to a new binder: empty, from a template, from a portfolio task in a course, from entries](assets/my_portfolio_binders_create_menu_v2_en.png){ class="shadow lightbox" title="Box Create a new binder in My binders · 2026.12.07" }
 
 Besides "New empty binder", which leads to the same result as the way under a), there are the following options:
 

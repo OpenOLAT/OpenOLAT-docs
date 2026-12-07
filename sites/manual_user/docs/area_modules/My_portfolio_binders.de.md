@@ -3,7 +3,7 @@
 Unter "Meine Mappen" finden Sie alle Ihre Mappen an einer Stelle, die in einem Kurs abgeholten wie die selbst erstellten, und legen hier auch neue Mappen an. Jede Benutzer:in erreicht das eigene Portfolio über das persönliche Menü:<br>
 `Persönliches Menü > Portfolio 2.0 > Zu meinen Mappen`
 
-![Bereich Meine Mappen mit dem Link Neue Mappe erstellen, dem gleichnamigen Kasten und den eigenen Mappen als Kacheln; abgeholte Mappen tragen einen roten Randstreifen und den Kurshinweis](assets/Meine_Mappen.jpg){ class="shadow lightbox" title="Bereich Meine Mappen im Portfolio" }
+![Bereich Meine Mappen mit dem Link Neue Mappe erstellen rechts oben, dem gleichnamigen Kasten und den eigenen Mappen als Kacheln; abgeholte Mappen tragen einen roten Randstreifen und den Kurshinweis](assets/my_portfolio_binders_overview_v2_de.png){ class="shadow lightbox" title="Bereich Meine Mappen im Portfolio · 2026.12.07" }
 
 ## Zwei Arten von Mappen {: #binder_types}
 
@@ -40,7 +40,7 @@ Auf diesem Weg erhalten Sie rasch eine neue, leere Mappe. In einer selbst erstel
 
 Im Kasten "Neue Mappe erstellen" öffnet der gleichnamige Button ein Ausklappmenü mit allen Wegen zu einer neuen Mappe.
 
-![Ausklappmenü des Buttons Neue Mappe erstellen mit vier Wegen zur neuen Mappe: leer, aus einer Vorlage, aus einer Portfolioaufgabe im Kurs, aus Einträgen](assets/portfolio_mappe_erstellen2.jpg.png){ class="shadow lightbox" title="Kasten Neue Mappe erstellen in Meine Mappen" }
+![Ausklappmenü des Buttons Neue Mappe erstellen mit vier Wegen zur neuen Mappe: leer, aus einer Vorlage, aus einer Portfolioaufgabe im Kurs, aus Einträgen](assets/my_portfolio_binders_create_menu_v2_de.png){ class="shadow lightbox" title="Kasten Neue Mappe erstellen in Meine Mappen · 2026.12.07" }
 
 Neben "Leere Mappe erstellen", das zum selben Ergebnis führt wie der Weg unter a), gibt es folgende Optionen:
 

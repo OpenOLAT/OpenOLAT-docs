@@ -305,7 +305,7 @@ Einträge lassen sich mit **Kategorien** (frei gewählten Schlagworten zum Filte
 
 ![Icon Zeige meine Einträge markiert, daneben Zu meinen Mappen, Media Center öffnen und Neuen Eintrag erstellen](assets/portfolio_creating_an_entry1_v1_de.png){ class="shadow lightbox" title="Startseite Mein Portfolio" }
 
-- Hier finden Sie den Button **Neuen Eintrag erstellen** zweimal: oben rechts und im Kasten "Neuen Eintrag erstellen".
+- Hier finden Sie den Button "Neuen Eintrag erstellen" zweimal: oben rechts und im Kasten "Neuen Eintrag erstellen".
 
 ![Neuen Eintrag erstellen oben rechts und im Kasten markiert, rechts der Zeitstrahl der Einträge](assets/portfolio_creating_an_entry2_v1_de.png){ class="shadow lightbox" title="Seite Meine Einträge" }
 

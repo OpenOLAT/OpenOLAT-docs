@@ -7,13 +7,16 @@ A binder consist of sections, entries and contents. Here it is shown step by
 step how a binder is created.
 
 ## Step 1: Create binder
-1. Open landing page of the portfolio 2.0 and choose "My binders".
+1. Open "Portfolio 2.0" in the personal menu and choose "Go to my binders".
 
-![Button "Create new binder" top right, and the three options empty, from a template, or from a portfolio task](assets/portfolio_mappe_erstellen.png){ class="shadow lightbox" title="My binders overview" }
+![Area My binders, dropdown menu Create new binder with four options framed: here you choose what your new binder is based on](assets/three_steps_to_your_portfolio_binder_create_binder_v1_en.png){ class="shadow lightbox" title="Area My binders · 2026.12.07" }
 
-2. Click on "Create new binder". If you use the option below to create it,
-you can choose between an empty binder, a binder from a portfolio template,
-or a portfolio task from a course.
+2. Click on "Create new binder". The button at the top right directly opens
+the form for an empty binder. With the button in the box below, you choose
+between an empty binder, a binder from a portfolio template, a binder for a
+portfolio task from a course and a
+[binder from existing entries](../area_modules/Multiple_use_of_entries.md).
+Which of these options appear is defined by system administrators.
 
 3. If choosing an empty binder you can add a title and a summary and also upload
 a teaser image. The text of the summary appears on the overview page of the
@@ -23,11 +26,11 @@ from template or from course portfolio task you are not able to do so.
 ## Step 2: Create section
 1. As soon as a binder is created, sections can be created.
 
-![Button "Create new section" top right and in the box below](assets/create_new_section.jpg){ class="shadow lightbox" title="Overview tab of a binder" }
+![Overview tab of a binder, Create new section highlighted in the toolbar and in the box below: two ways to structure the binder into sections](assets/three_steps_to_your_portfolio_binder_create_section_v1_en.png){ class="shadow lightbox" title="Overview tab of a binder · 2026.12.07" }
 
 2. On the top right or with the button in the middle "Create new section".
 
-3. Insert a title and create section.
+3. Enter a short title and save with "Create section".
 4. Additionally a summary can be added.
 
 !!! info "Important"
@@ -38,9 +41,9 @@ from template or from course portfolio task you are not able to do so.
 ## Step 3: Create entry
 1. As soon as a section is created, entries can be created.
 
-![Button "Create new entry" top right and in the box within the section](assets/pf_entries_user_EN.png){ class="shadow lightbox" title="Entries tab of a binder" }
+![Entries tab of a binder, Create new entry highlighted in the toolbar and below the section: two ways to the first entry of a section](assets/three_steps_to_your_portfolio_binder_create_entry_v1_en.png){ class="shadow lightbox" title="Entries tab of a binder · 2026.12.07" }
 
-2. On the top right or with the button in the middle "Create new entry".
+2. Choose "Create new entry" at the top right in the toolbar or below the section.
 3. Insert a title and save with "Create entry".
 4. Additionally a summary, a teaser image and categories can be added.
 
@@ -54,6 +57,7 @@ or artifacts can be added.
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Multiple use of entries](../area_modules/Multiple_use_of_entries.md)<br>
 [The Portfolio Editor](../area_modules/The_portfolio_editor_17_1.md)
 
 [To the top of the page ^](#portfolio_binder_three_steps)

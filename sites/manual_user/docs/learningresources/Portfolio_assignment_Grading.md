@@ -8,33 +8,33 @@ The person who owns the binder decides who may comment on or assess it. They sha
 
 ### 1. Open portfolio {: #comment_open}
 
-Open the personal menu and then your portfolio.
+Open the personal menu with your profile picture at the top right and choose "Portfolio 2.0".
 
-![Profile icon at the top right marked to open the personal menu](assets/portfolio_assignment_grading_comment1a_v1_de.png){ class="shadow lightbox" title="Course overview" }
-
-![Entry "Portfolio 2.0" marked in the open personal menu](assets/portfolio_assignment_grading_comment1b_v1_de.png){ class="shadow lightbox" title="Personal menu" }
+![Open personal menu, the entry "Portfolio 2.0" is highlighted: it leads to your portfolio and to the binders shared with you](assets/portfolio_assignment_grading_comment1_v2_en.png){ class="shadow lightbox" title="Personal menu, User tools · 2026.12.07" }
 
 ### 2. Choose "Go to shared items" {: #comment_open_shared_binders}
 
-![Tile "Go to shared items" marked in the public area](assets/portfolio_assignment_grading_comment2_v1_de.png){ class="shadow lightbox" title="Page My portfolio" }
+The tile is on the "My portfolio" overview under "Public area".
+
+![Tile "Go to shared items" under "Public area" highlighted: it opens all binders and entries shared with you](assets/portfolio_assignment_grading_comment2_v2_en.png){ class="shadow lightbox" title="Portfolio, My portfolio overview · 2026.12.07" }
 
 ### 3. Choose entry {: #comment_choose_entry}
 
-Select one of the entries in the "Entries / To do" tab.
+In the "Entries / To do" tab, select an entry by clicking its title. The tab is your work list: it shows the entries of all binders shared with you that are not yet closed and that you have not yet marked as "Done". The filter "published" is preselected.
 
-![Entry "Eintrag Pedro1" by Pedro Lenz in the Entries / To do tab with status New](assets/portfolio_assignment_grading_comment3_v1_de.png){ class="shadow lightbox" title="Page Shared with me" }
+!["Entries / To do" tab with the published entries, the tab and the title "Lernziele festhalten" are highlighted: a click opens the entry for reading and commenting](assets/portfolio_assignment_grading_comment3_v2_en.png){ class="shadow lightbox" title="Portfolio, Shared with me · 2026.12.07" }
 
 ### 4. View entry {: #comment_view_entry}
 
 The entry shows at the top the content the participant has published and below it the comments.
 
-![Content of the entry marked, below it the comments](assets/portfolio_assignment_grading_comment4_v1_de.png){ class="shadow lightbox" title="Page Eintrag Pedro1 in the Shared with me area" }
+![Open entry, the published content is framed, below it the comments: this shows what your comment refers to](assets/portfolio_assignment_grading_comment4_v2_en.png){ class="shadow lightbox" title="Entry, Shared with me · 2026.12.07" }
 
 ### 5. Add a comment {: #comment_add}
 
 Write your comment in the field below the entry. For a long entry, scroll down to it.
 
-![Comment field below "0 comments" marked](assets/portfolio_assignment_grading_comment5_v1_de.png){ class="shadow lightbox" title="Page Eintrag Pedro1" }
+![Field "Leave a comment..." below the entry framed: here you write your feedback to the participant](assets/portfolio_assignment_grading_comment5_v2_en.png){ class="shadow lightbox" title="Entry, Comments · 2026.12.07" }
 
 ### 6. Save comment {: #comment_save}
 
@@ -47,15 +47,15 @@ More about deleting an account is available here:<br>
 
 ### 7. Close entry {: #comment_close_entry}
 
-As a coach, you find the button "Close entry" at the top of a published entry. The entry then has the status "closed", for all persons with access. The participant can no longer edit it, the comments remain readable, new comments are no longer possible.
+As a coach, you find the button "Close entry" at the top of a published entry. Confirm the prompt with "Yes". The entry then has the status "closed", for all persons with access. The participant can no longer edit it, the comments remain readable, new comments are no longer possible. Your review status changes to "Done". The entry then no longer appears in the "Entries / To do" tab, because the tab only shows entries that are not yet closed.
 
-![Button "Close entry" marked](assets/portfolio_assignment_grading_comment7_v1_de.png){ class="shadow lightbox" title="Page Eintrag Pedro1" }
+![Button "Close entry" at the top of the published entry highlighted: with it you end the work on this entry](assets/portfolio_assignment_grading_comment7_v2_en.png){ class="shadow lightbox" title="Entry, Shared with me · 2026.12.07" }
 
 ### 8. Reopen a closed entry {: #comment_reopen}
 
-As a coach, you open a closed entry for comments again with the button "Reopen". The button is in the same place as "Close entry", at the top of the entry.
+You find a closed entry in the binder: in the "Binders" tab, select the binder with "Select", open the "Entries" tab and there the entry with "Read the whole page". As a coach, you open it for comments again with the button "Reopen". The button is in the same place as "Close entry", at the top of the entry. Confirm the prompt with "Yes". The entry then has the status "published" again. If its section was closed (see [Close assessment](#grading_close)), the section is open again as well. Your review status stays unchanged.
 
-![Button "Reopen" marked at status "closed"](assets/portfolio_assignment_grading_comment8_v1_de.png){ class="shadow lightbox" title="Tab Entries of the binder Portfoliovorlage B" }
+![Closed entry in the "Entries" tab of the binder, button "Reopen" highlighted: it releases the entry for comments again](assets/portfolio_assignment_grading_comment8_v2_en.png){ class="shadow lightbox" title="Binder, Entries tab · 2026.12.07" }
 
 ### 9. Status of the review of an entry {: #comment_status}
 
@@ -65,13 +65,13 @@ To keep track of many entries, you mark your own review status. Coaches and revi
 - "In process": You are reviewing it.
 - "Done": You have reviewed or commented on the entry.
 
-This review status is independent of the editing status on the left, which the participant determines with their work: "Draft", "published", "In revision" or "closed".
+This review status is independent of the editing status on the left, which the participant determines with their work: "Draft", "published", "In revision" or "closed". OpenOlat also sets the review status itself: when you open an entry with the status "New", the status changes to "In process". When a coach closes the entry, it is set to "Done" for everyone. When a coach requests a revision, "Done" changes back to "In process". Entries with your status "Done" no longer appear in the "Entries / To do" tab; you find them in the binder via the "Binders" tab, as described in [step 8](#comment_reopen).
 
-![Selection button for the review status marked at the top right](assets/portfolio_assignment_grading_comment9a_v1_de.png){ class="shadow lightbox" title="Page Eintrag Pedro1" }
+![Selection field for the review status framed at the right of the entry, here "In process": it helps you keep track of many entries](assets/portfolio_assignment_grading_comment9a_v2_en.png){ class="shadow lightbox" title="Entry, Shared with me · 2026.12.07" }
 
 In the "Overview" tab of the binder, the review status is shown with a gray background next to the editing status of the entry. Only you see your review status.
 
-![Gray secondary status next to the colored processing status per entry](assets/portfolio_assignment_grading_comment9b_v1_de.png){ class="shadow lightbox" title="Overview tab of the binder Portfoliovorlage B" }
+![Entry framed in the "Overview" tab of the binder, next to the editing status "published" the review status "Done" with a gray background: your progress per entry at a glance](assets/portfolio_assignment_grading_comment9b_v2_en.png){ class="shadow lightbox" title="Binder, Overview tab · 2026.12.07" }
 
 [To the top of the page ^](#portfolio_comment_grading)
 
@@ -83,7 +83,7 @@ In a binder from a portfolio task, the participant can no longer change a publis
 
 ### 1. Open portfolio {: #rework_open} 
 
-Open the personal menu and then your portfolio.<br>
+Open "Portfolio 2.0" in the personal menu.<br>
 [See above ^](#comment_open)
 
 ### 2. Choose "Go to shared items" {: #rework_open_shared_binders} 
@@ -100,11 +100,11 @@ Select one of the entries in the "Entries / To do" tab.<br>
 
 You see the button "Request revision" on a published entry if the participant has given you the access right as a coach.
 
-![Button "Request revision" marked](assets/portfolio_assignment_grading_rework5a_v1_de.png){ class="shadow lightbox" title="Page Eintrag Pedro1" }
+![Published entry, the button "Request revision" next to "Close entry" is highlighted: with it you return the entry for improvement](assets/portfolio_assignment_grading_rework5a_v2_en.png){ class="shadow lightbox" title="Binder, Entries tab · 2026.12.07" }
 
-The entry then has the status "In revision", for you as well as for the participant.
+Confirm the prompt with "Yes". The entry then has the status "In revision", for you as well as for the participant. If your review status was "Done", it is then "In process" again.
 
-![Status "In revision" shown after the request](assets/portfolio_assignment_grading_rework5b_v1_de.png){ class="shadow lightbox" title="Page Eintrag Pedro1" }
+![Status "In revision" of the entry framed: the participant can edit the entry again and publish it once more](assets/portfolio_assignment_grading_rework5b_v2_en.png){ class="shadow lightbox" title="Binder, Entries tab · 2026.12.07" }
 
 [To the top of the page ^](#portfolio_comment_grading)
 
@@ -125,7 +125,7 @@ Once the work is finished, you assess the binder as a coach: you award points an
 
 ### 1. Open portfolio {: #grading_open} 
 
-Open the personal menu and select your portfolio.<br>
+Open "Portfolio 2.0" in the personal menu.<br>
 [See above ^](#comment_open)
 
 ### 2. Choose "Go to shared items" {: #grading_open_shared_binders} 
@@ -135,18 +135,19 @@ Open the personal menu and select your portfolio.<br>
 
 Click on the "Binders" tab and select the binder you are assessing with "Select".
 
-![Tab "Binders" and button "Select" of the binder Portfoliovorlage B marked](assets/portfolio_assignment_grading_assess3_v1_de.png){ class="shadow lightbox" title="Page Shared with me" }
+![Tab "Binders" and the link "Select" in the row of the binder highlighted: with it you open the binder you are assessing](assets/portfolio_assignment_grading_assess3_v2_en.png){ class="shadow lightbox" title="Portfolio, Shared with me · 2026.12.07" }
 
 ### 4. Select the "Grading" tab {: #grading_tab_grading} 
 
 In the binder, select the "Grading" tab. It shows one row per section with the status of the entries and the fields for the assessment.
 
-![Tab "Grading" marked](assets/portfolio_assignment_grading_assess4_v1_de.png){ class="shadow lightbox" title="Binder Portfoliovorlage B with section overview" }
+![Opened binder with the "Grading" tab highlighted: there you give points and "Passed" per section](assets/portfolio_assignment_grading_assess4_v2_en.png){ class="shadow lightbox" title="Binder, Shared with me · 2026.12.07" }
 
 ### 5. Review assessment of sections {: #grading_check_sections} 
 
 Before assessing, check whether the entries in the sections of the binder are published and done by you. You can also assess earlier; the table only shows the status. Its columns count the entries per section:
 
+- "# Entries" all entries of the section.
 - "# New", "# In progress" and "# Done" by your review status.
 - "# Draft", "# Published", "# In revision" and "# Closed" by the editing status. "# Published" counts the entries with the status "published", "# Closed" those with the status "closed".
 
@@ -154,13 +155,13 @@ With the gear icon at the top right above the table you show or hide columns.
 
 With "Open" in the "Open section" column you switch to the "Entries" tab, filtered to this section.
 
-![Section table with the number of entries per status and button "Open" in the column "Open section" marked](assets/portfolio_assignment_grading_assess5_v1_de.png){ class="shadow lightbox" title="Grading tab of the binder Portfoliovorlage B" }
+![Section table in the "Grading" tab framed, with the number of entries per status and the button "Open": before assessing you see what is still open](assets/portfolio_assignment_grading_assess5_v2_en.png){ class="shadow lightbox" title="Binder, Grading tab · 2026.12.07" }
 
 ### 6. Give out points and "Passed" {: #grading_give_points} 
 
 Enter the points for each section and select the checkbox "Passed" if the section is passed. A section without a tick counts as failed after saving. The sum of the points of all sections must not exceed the maximum score from the "Assessment" tab of the course element. Click "Save" to keep the assessment.
 
-![Fields "Passed" and "Points" per section marked](assets/portfolio_assignment_grading_assess6_v1_de.png){ class="shadow lightbox" title="Grading tab of the binder Portfoliovorlage B" }
+![Columns "Passed" and "Points" of the section table framed, button "Save" highlighted: here you assess each section and keep the assessment](assets/portfolio_assignment_grading_assess6_v2_en.png){ class="shadow lightbox" title="Binder, Grading tab · 2026.12.07" }
 
 ### 7. Close assessment {: #grading_close} 
 
@@ -168,7 +169,7 @@ With "Close section" in the "Status" column you close a section. The participant
 
 Once all sections are closed, the button "Save and set to 'done' status" appears. It closes the assessment of the whole binder; in the course, the participant's assessment is then considered done. With "Reopen assessment" you undo this step.
 
-![Button "Close section" per section and button "Save" marked](assets/portfolio_assignment_grading_assess7_v1_de.png){ class="shadow lightbox" title="Grading tab of the binder Portfoliovorlage B" }
+![Button "Close section" in the "Status" column highlighted: with it you close an assessed section](assets/portfolio_assignment_grading_assess7_v2_en.png){ class="shadow lightbox" title="Binder, Grading tab · 2026.12.07" }
 
 The participant sees the sum of the points in the course element in the "Performance summary", already after saving.
 

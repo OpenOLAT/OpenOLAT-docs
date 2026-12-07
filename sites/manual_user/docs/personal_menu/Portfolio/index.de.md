@@ -1,6 +1,6 @@
 # Persönliche Werkzeuge: Portfolio 2.0 {: #portfolio}
 
-![Eintrag Portfolio 2.0 im Menü Persönliche Werkzeuge: Zugang zu den eigenen Mappen, Einträgen, Freigaben und Portfolioaufgaben](../assets/pers_menu_portfolio_v3_de.png){ class="aside-right lightbox"}
+![Eintrag "Portfolio 2.0" gerahmt im Menü Persönliche Werkzeuge: Zugang zu den eigenen Mappen, Einträgen, Freigaben und Portfolioaufgaben](../assets/pers_menu_portfolio_v4_de.png){ width="250" class="aside-right lightbox" }
 
 ## Steckbrief
 
@@ -18,14 +18,14 @@ Lernergebnissen und Lernprozessen sowie zur Förderung der [Reflexion](../../are
 eigenen Entwicklungsprozess. 
 
 Lernprodukte können hier gesammelt und bei Bedarf
-bestimmten Personen zugänglich gemacht werden. Unter dem Menüeintrag "Portfolio 2.0" können Sie Portfoliomappen erstellen, diese bestimmten
+bestimmten Personen zugänglich gemacht werden. Unter dem Menüeintrag "Portfolio 2.0" können Sie Mappen erstellen, diese bestimmten
 Personen (OpenOlat-Benutzer:innen sowie Externen) [zugänglich machen](../../area_modules/Shared_by_me.de.md), die Mappen anderer Benutzer:innen [betrachten](../../area_modules/Shared_with_me.de.md) und auch
 [Portfolioaufgaben](../../learningresources/Course_Element_Portfolio_Task.de.md), die Lehrende im Rahmen eines OpenOlat-Kurses bereitgestellt haben, bearbeiten.
 
-Jede OpenOlat-Benutzer:in kann selbst eine Portfoliomappe erstellen, sofern die Administrator:innen dies freigegeben haben. Wie Sie eine eigene, kursunabhängige Mappe anlegen, zeigt die Anleitung [Drei Schritte zu Ihrer Mappe](../../portfolio/Three_steps_to_your_portfolio_binder.de.md).
+Jede OpenOlat-Benutzer:in kann selbst eine Mappe erstellen, sofern die Systemadministrator:innen dies freigegeben haben. Wie Sie eine eigene, kursunabhängige Mappe anlegen, zeigt die Anleitung [Drei Schritte zu Ihrer Mappe](../../portfolio/Three_steps_to_your_portfolio_binder.de.md).
 
 
-![Kacheln für Mappen, Einträge, Medien Center, Papierkorb, neuen Eintrag und Hilfe, darunter der Öffentliche Bereich mit den freigegebenen Mappen](../assets/pers_menu_portfolio_overview_v1_de.png){ class="shadow lightbox" title="Startseite Mein Portfolio" }
+![Startseite Mein Portfolio: Kacheln für Mappen, Einträge, Media Center, Papierkorb, neuen Eintrag und Hilfe, darunter der Öffentliche Bereich und die zuletzt benutzten Mappen und Einträge](../assets/pers_menu_portfolio_overview_v2_de.png){ class="shadow lightbox" title="Startseite Mein Portfolio · 2026.12.07" }
 
 ---
 
@@ -43,7 +43,7 @@ Die Vorlage erstellen Autor:innen im Autorenbereich als Lernressource "Portfolio
 
 ## Die Kapitel zum Portfolio 2.0 {: #chapters}
 
-In den folgenden Kapiteln erfahren Sie Generelles zum Thema ePortfolio, wie das OpenOlat Portfolio aufgebaut ist und welche Elemente dazu gehören, wie Sie selbst eine Portfoliomappe erstellen und organisieren und wie ein Bewertungsportfolio abläuft.
+In den folgenden Kapiteln erfahren Sie Generelles zum Thema ePortfolio, wie das OpenOlat Portfolio aufgebaut ist und welche Elemente dazu gehören, wie Sie selbst eine Mappe erstellen und organisieren und wie ein Bewertungsportfolio abläuft.
 
 * [Allgemeines zum Portfolio](../../area_modules/Portfolio_General_Information.de.md)
 * [Bestandteile des Portfolios](../../area_modules/Components_of_the_portfolio/index.de.md)

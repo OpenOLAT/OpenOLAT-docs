@@ -140,11 +140,11 @@ Portfolio content created in a **course element** or course is also shown on the
 Another way to access it is via the **assessment tool**: `Course > Administration > Assessment tool`. There too you can choose the relevant course element and then the participant. After choosing a person, the same assessment and commenting options are available as when choosing a course element in the course menu.
 
 In the **personal menu** too, coaches find the binders and entries to be assessed under `Portfolio 2.0 > Shared with me`.<br>
-As a coach, select the binder of the desired person in the "Binders" tab and assess in the "Assessment" tab with points and pass/fail per **section**. Individual entries are not assessed, only commented on.
+As a coach, select the binder of the desired person in the "Binders" tab and assess in the "Grading" tab with points and pass/fail per **section**. Individual entries are not assessed, only commented on.
 
 The result of an assessment flows into the course's assessment tool via the **Portfolio task** course element.
 
-![Table per section with the number of entries by status, the Passed checkbox and the Close section button](assets/portfolio_coaches_assess_v1_de.png){ class="shadow lightbox" title="Assessment tab of a shared binder" }
+![Table per section with the number of entries by status, the "Passed" checkbox, the "Points" field and the "Close section" button: here you assess each section of the binder](assets/portfolio_coaches_assess_v1_en.png){ class="shadow lightbox" title="Binder, Grading tab · 2026.12.07" }
 
 !!! info "Important"
 
@@ -274,11 +274,11 @@ This is how you reach the buttons for creating:
 - Click the menu item "Portfolio 2.0" there.
 - Click the "Go to my binders" icon.
 
-![Icon Go to my binders highlighted, next to it Show my entries, Open media center and Go to trash](assets/portfolio_creating_a_binder1_v1_de.png){ class="shadow lightbox" title="My portfolio start page" }
+![Icon "Go to my binders" highlighted, next to it "Show my entries", "Open media center" and "Go to trash": it opens the page with your binders](assets/portfolio_creating_a_binder1_v1_en.png){ class="shadow lightbox" title="Portfolio, My portfolio · 2026.12.07" }
 
-- Here you find the button "Create new binder" twice: at the top right and in the "Create new binder" box. The button at the top right directly creates an empty binder. In the box, you choose the kind of new binder in the dropdown menu; which kinds appear there is defined by the system administration.
+- Here you find the button "Create new binder" twice: at the top right and in the "Create a new binder" box. The button at the top right directly creates an empty binder. In the box, you choose the kind of new binder in the dropdown menu; which kinds appear there is defined by the system administration.
 
-![Create new binder highlighted at the top right and as a dropdown menu in the box, next to it an existing binder](assets/portfolio_creating_a_binder2_v1_de.png){ class="shadow lightbox" title="My binders page" }
+![Button "Create new binder" highlighted at the top right and as a dropdown menu in the box, next to it an existing binder: two ways to a new binder](assets/portfolio_creating_a_binder2_v1_en.png){ class="shadow lightbox" title="Portfolio, My binders · 2026.12.07" }
 
 If you open a binder with "Open" on its tile, its toolbar sits above the tabs of the binder ("Overview", "Entries" and so on):
 
@@ -303,11 +303,11 @@ Entries can be tagged with **categories** (freely chosen keywords for filtering 
 - Click the menu item "Portfolio 2.0" there.
 - Click the "Show my entries" icon.
 
-![Icon Show my entries highlighted, next to it Go to my binders, Open media center and Create new entry](assets/portfolio_creating_an_entry1_v1_de.png){ class="shadow lightbox" title="My portfolio start page" }
+![Icon "Show my entries" highlighted, next to it "Go to my binders", "Open media center" and "Create new entry": it opens the list of your entries](assets/portfolio_creating_an_entry1_v1_en.png){ class="shadow lightbox" title="Portfolio, My portfolio · 2026.12.07" }
 
-- Here you find the **Create new entry** button twice: at the top right and in the "Create new entry" box.
+- Here you find the button "Create new entry" twice: at the top right and in the "Create a new portfolio entry" box.
 
-![Create new entry highlighted at the top right and in the box, on the right the timeline of the entries](assets/portfolio_creating_an_entry2_v1_de.png){ class="shadow lightbox" title="My entries page" }
+![Button "Create new entry" highlighted at the top right and in the box, on the right the timeline of the entries: two ways to a new entry](assets/portfolio_creating_an_entry2_v1_en.png){ class="shadow lightbox" title="Portfolio, My entries · 2026.12.07" }
 
 [Back to top ^](#portfolio)
 

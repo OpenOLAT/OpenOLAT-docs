@@ -1,6 +1,6 @@
 # User tools: Portfolio 2.0 {: #portfolio}
 
-![Entry Portfolio 2.0 in the User tools menu: access to your own binders, entries, shares and portfolio tasks](../assets/pers_menu_portfolio_v3_de.png){ class="aside-right lightbox"}
+![Entry "Portfolio 2.0" framed in the User tools menu: access to your own binders, entries, shares and portfolio tasks](../assets/pers_menu_portfolio_v4_en.png){ width="250" class="aside-right lightbox" }
 
 ## Profile
 
@@ -17,10 +17,10 @@ A portfolio serves to collect and document (learning) artifacts, learning outcom
 
 Learning products can be collected here and, if required, be made accessible to specific persons. Under the menu item "Portfolio 2.0", you can create binders, make them [accessible](../../area_modules/Shared_by_me.md) to specific persons (OpenOlat users as well as external persons), [view](../../area_modules/Shared_with_me.md) the binders of other users, and edit [portfolio tasks](../../learningresources/Course_Element_Portfolio_Task.md) that teachers have provided as part of an OpenOlat course.
 
-Every OpenOlat user can create a binder themselves, if the administrators have enabled this. The guide [Three steps to your binder](../../portfolio/Three_steps_to_your_portfolio_binder.md) shows how you create your own, course-independent binder.
+Every OpenOlat user can create a binder themselves, if the system administrators have enabled this. The guide [Three steps to your binder](../../portfolio/Three_steps_to_your_portfolio_binder.md) shows how you create your own, course-independent binder.
 
 
-![Tiles for binders, entries, media center, trash, new entry and help, below them the opened sections with the shared binders and the last used items](../assets/my_portfolio_en.jpg){ class="shadow lightbox" title="Start page My portfolio" }
+![Start page My portfolio: tiles for binders, entries, media center, trash, new entry and help, below them the Public area and the last used binders and entries](../assets/pers_menu_portfolio_overview_v2_en.png){ class="shadow lightbox" title="Start page My portfolio · 2026.12.07" }
 
 ---
 
