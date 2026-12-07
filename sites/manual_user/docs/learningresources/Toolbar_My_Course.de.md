@@ -104,7 +104,7 @@ Das Bild zeigt das Menü in der Rolle Besitzer:in. "Vergebene Badges" steht an e
 
 ![Im Menü Mein Kurs einer Kursbesitzerin steht Vergebene Badges an erster Stelle, links davon zeigt die Toolbar die Rolle Besitzer:in](assets/toolbar_my_course_issued_badges_v1_de.png){ width="296" class="shadow lightbox" title="Menü Mein Kurs in der Toolbar, Sicht Besitzer:in · 2026.11.12" }
 
-[Mehr über das Vergeben von Kurs-Badges >](OpenBadges.de.md#award_a_course-badge)
+[Mehr über das Vergeben von Kurs-Badges >](OpenBadges/Award_Course_Badges.de.md)
 
 [Zum Seitenanfang ^](#my_course)
 
@@ -207,7 +207,7 @@ Der Dialog nennt unter "Kurs" den betroffenen Kurs. Um den Austritt abzuschliess
 [To-dos: Grundlagen >](../basic_concepts/To_Dos_Basics.de.md)<br>
 [To-dos im Kurs >](../learningresources/Course_todos.de.md)<br>
 [Persönliche Erfolge/Leistungen: Badges >](../personal_menu/OpenBadges.de.md)<br>
-[Badges >](OpenBadges.de.md)<br>
+[Kurs-Badges vergeben >](OpenBadges/Award_Course_Badges.de.md)<br>
 [Persönliche Werkzeuge: Notizen >](../personal_menu/Notes.de.md)<br>
 [Nutzungsbedingungen >](../basic_concepts/Terms_Of_Use.de.md)<br>
 [Allgemeine Funktionen: Infoseite >](General_Functions_Infopage.de.md)<br>
@@ -215,6 +215,7 @@ Der Dialog nennt unter "Kurs" den betroffenen Kurs. Um den Austritt abzuschliess
 [Kursbaustein "Einschreibung" >](Course_Element_Enrolment.de.md)
 
 **Weiterführend**<br>
+[Badges >](OpenBadges/index.de.md)<br>
 [Toolbar >](Course_Settings_Toolbar.de.md)<br>
 [Persönliche Werkzeuge >](../personal_menu/Personal_Tools/index.de.md)
 

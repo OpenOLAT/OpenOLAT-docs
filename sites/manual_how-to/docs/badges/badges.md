@@ -279,7 +279,7 @@ In the dialog, you confirm with a checkbox that you want to delete the badge per
 [Personal achievements/successes: Badges >](../../manual_user/personal_menu/OpenBadges.md)
 
 **Further reading**<br>
-[Badges >](../../manual_user/learningresources/OpenBadges.md)<br>
+[Badges >](../../manual_user/learningresources/OpenBadges/index.md)<br>
 [Course elements at a glance >](../../manual_user/learningresources/Course_Elements/index.md)<br>
 [Learning path course - Overview >](../../manual_user/learningresources/Learning_path_course/index.md)
 

@@ -212,7 +212,7 @@ There are basically three categories of badges that can be awarded:
 * **Badges for a specific course element**<br> (like course badges, with a condition for a specific course element)
 * and **global badges**<br> (cross-course, can only be created by system administrators)
 
-[More about badges >](../../manual_user/learningresources/OpenBadges.md)<br>
+[More about badges >](../../manual_user/learningresources/OpenBadges/index.md)<br>
 [To the top of the page ^](#achievements)
 
 ---
@@ -381,7 +381,7 @@ Points earned in a course element or course are also displayed on the course ele
 [Personal achievements/successes: Evidence of Achievements >](../../manual_user/personal_menu/Evidence_of_Achievements.md)<br>
 [Course Settings - Tab Assessment: Certificates and recertification >](../../manual_user/learningresources/Course_Settings_Assessment_Certificate.md)<br>
 [Course Planner: Certification programs >](../../manual_user/area_modules/Course_Planner_Certification_Programs.md)<br>
-[Badges >](../../manual_user/learningresources/OpenBadges.md)<br>
+[Badges >](../../manual_user/learningresources/OpenBadges/index.md)<br>
 [Course Element "Structure" >](../../manual_user/learningresources/Course_Element_Structure.md)<br>
 [Test: Settings >](../../manual_user/learningresources/Test_settings.md)<br>
 [Assessing tests >](../../manual_user/learningresources/Assessing_tests.md)<br>

@@ -246,7 +246,7 @@ Der erste Kurs läuft. Jetzt lohnt sich, was am Anfang noch nicht wichtig war: D
 - **Bewertung:** [Korrektur](../learningresources/Test_settings.de.md), [Bewertungsdokumente](../learningresources/The_assessment_form.de.md), [Freigabe Bewertung](../learningresources/The_assessment_form.de.md), Änderungsverlauf und weitere. Alle Einstellungen stehen auf der Seite [Lernende bewerten](../learningresources/Assessment_of_learners.de.md).
 - **Bewertungswerkzeug:** [Massenbewertung](../../manual_how-to/bulk_assessment/bulk_assessment.de.md), [Bewertungsformular](../learningresources/The_assessment_form.de.md), [Daten zurücksetzen](../learningresources/Assessment_tool_reset_data.de.md).
 - **Zertifikat:** [Zertifikatsvorlage](../learningresources/Course_Settings_Assessment_Certificate.de.md), [Rezertifizierung](../learningresources/Course_Settings_Assessment_Certificate.de.md). Alle Einstellungen stehen auf der Seite [Persönliche Erfolge/Leistungen: Zertifikate](../personal_menu/Certificates.de.md).
-- **Badge:** [Badge-Klasse](../learningresources/OpenBadges.de.md), [Vergebener Badge](../personal_menu/OpenBadges.de.md), [Vorlage](../../manual_admin/administration/e-Assessment_openBadges.de.md), [Vergabekriterien](../learningresources/OpenBadges.de.md) und weitere. Alle Einstellungen stehen auf der Seite [Persönliche Erfolge/Leistungen: Badges](../personal_menu/OpenBadges.de.md).
+- **Badge:** [Badge-Klasse](../learningresources/OpenBadges/index.de.md), [Vergebener Badge](../personal_menu/OpenBadges.de.md), [Vorlage](../../manual_admin/administration/e-Assessment_openBadges.de.md), [Vergabekriterien](../learningresources/OpenBadges/Award_Course_Badges.de.md#award_criteria) und weitere. Alle Einstellungen stehen auf der Seite [Persönliche Erfolge/Leistungen: Badges](../personal_menu/OpenBadges.de.md).
 
 ## Weiterführende Informationen {: #further_information}
 
@@ -270,8 +270,9 @@ Der erste Kurs läuft. Jetzt lohnt sich, was am Anfang noch nicht wichtig war: D
 [Wie und wo kann ich eine Massenbewertung vornehmen? >](../../manual_how-to/bulk_assessment/bulk_assessment.de.md)<br>
 [Bewertungswerkzeug - Daten zurücksetzen >](../learningresources/Assessment_tool_reset_data.de.md)<br>
 [Kurseinstellungen - Tab Bewertung: Zertifikate und Rezertifizierung >](../learningresources/Course_Settings_Assessment_Certificate.de.md)<br>
-[Badges >](../learningresources/OpenBadges.de.md)<br>
-[e-Assessment Administration: OpenBadges >](../../manual_admin/administration/e-Assessment_openBadges.de.md)
+[Badges >](../learningresources/OpenBadges/index.de.md)<br>
+[e-Assessment Administration: OpenBadges >](../../manual_admin/administration/e-Assessment_openBadges.de.md)<br>
+[Kurs-Badges vergeben >](../learningresources/OpenBadges/Award_Course_Badges.de.md)
 
 **Weiterführend**<br>
 [Kurseinstellungen - Tab Bewertung >](../learningresources/Course_Settings_Assessment/index.de.md)<br>

@@ -69,7 +69,7 @@ Suchen Sie einen Menüpunkt, sagt Ihnen die Übersicht in einem Satz, wozu er di
 |---|---|
 | [Bewertungswerkzeug](../Assessment_tool_overview/index.de.md) | Die Teilnehmenden in allen bewertbaren Kursbausteinen bewerten, zum Beispiel mit Punkten oder bestanden/nicht bestanden, und ihnen Feedback geben. Nicht zu verwechseln mit dem Kursbaustein "Bewertung". |
 | [To-dos](../Course_todos.de.md) | To-dos zum Kurs erstellen und an alle Teilnehmenden oder an einzelne Personen vergeben. |
-| [Badges](../OpenBadges.de.md) | Badges des Kurses erstellen, vergeben und anzeigen. Ein Badge ist ein digitales Lernabzeichen für ein erreichtes Ziel. Der Menüpunkt erscheint, wenn Badges in OpenOlat eingeschaltet sind und der Kurs Badges vergibt. |
+| [Badges](../OpenBadges/index.de.md) | Badges des Kurses erstellen, vergeben und anzeigen. Ein Badge ist ein digitales Lernabzeichen für ein erreichtes Ziel. Der Menüpunkt erscheint, wenn Badges in OpenOlat eingeschaltet sind und der Kurs Badges vergibt. |
 | [Unterlagen Betreuer:innen](../Coach_Files.de.md) | Dateien in einem gemeinsamen Ordner ablegen, auf den nur Betreuer:innen und Besitzer:innen zugreifen. Den Ordner schalten Sie in den Kurseinstellungen im [Tab "Optionen"](../Course_Settings_Options.de.md) ein. |
 | [Termine und Absenzen](../Events_and_absences.de.md) | Termine und Absenzen der Teilnehmenden verwalten. |
 | [Erinnerung](../Course_Reminders.de.md) | E-Mails an Personen im Kurs automatisch versenden, sobald Bedingungen zutreffen, die Sie festlegen. |

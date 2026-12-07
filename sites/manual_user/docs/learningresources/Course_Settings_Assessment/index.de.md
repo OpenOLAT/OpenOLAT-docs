@@ -225,7 +225,7 @@ Wer Teilnehmende im Kurs mit Badges auszeichnen will, schaltet hier "Badges verg
 Eine manuelle Vergabe von Badges durch Kursbesitzer:innen ist immer möglich, Betreuer:innen können wahlweise ebenfalls berechtigt werden.
 
 Weitere Infos zu Badges finden Sie hier:<br> 
-[Infos für Kursbesitzer:innen (Erstellen und Bearbeiten von Badges) >](../OpenBadges.de.md)<br>
+[Infos für Kursbesitzer:innen (Erstellen und Bearbeiten von Badges) >](../OpenBadges/Create_and_Edit_Badges.de.md)<br>
 [Infos für Benutzer:innen (Badges bei den "Persönlichen Werkzeugen") >](../../personal_menu/OpenBadges.de.md)<br> 
 [Infos für Systemadministrator:innen >](../../../manual_admin/administration/e-Assessment_openBadges.de.md)
 
@@ -245,11 +245,12 @@ Weitere Infos zu Badges finden Sie hier:<br>
 [Persönliche Erfolge/Leistungen: Leistungsnachweise >](../../personal_menu/Evidence_of_Achievements.de.md)<br>
 [e-Assessment Administration: Kreditpunkte >](../../../manual_admin/administration/e-Assessment_Credit_Points.de.md)<br>
 [Kurseinstellungen - Tab Bewertung: Zertifikate und Rezertifizierung >](../Course_Settings_Assessment_Certificate.de.md)<br>
-[Badges >](../OpenBadges.de.md)<br>
+[Badges erstellen und bearbeiten >](../OpenBadges/Create_and_Edit_Badges.de.md)<br>
 [Persönliche Erfolge/Leistungen: Badges >](../../personal_menu/OpenBadges.de.md)<br>
 [e-Assessment Administration: OpenBadges >](../../../manual_admin/administration/e-Assessment_openBadges.de.md)
 
 **Weiterführend**<br>
+[Badges >](../OpenBadges/index.de.md)<br>
 [Lernpfadkurs - Kurseditor >](../Learning_path_course_Course_editor.de.md)<br>
 [Toolbar >](../Course_Settings_Toolbar.de.md)
 

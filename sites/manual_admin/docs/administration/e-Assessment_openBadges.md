@@ -116,7 +116,7 @@ In this tab you see who has received which global badge. For each award, the tab
 
 !!! note "Note"
 
-    Coaches and owners see course badges in the assessment tool of the course under `Course > Administration > Assessment tool`. There they also award course badges manually, see [Badges in Assessment tool](../../manual_user/learningresources/OpenBadges.md).
+    Coaches and owners see course badges in the assessment tool of the course under `Course > Administration > Assessment tool`. There they also award course badges manually, see [Badges in Assessment tool](../../manual_user/learningresources/OpenBadges/Award_Course_Badges.md#award_in_assessment_tool).
 
 
 !!! note "Note"
@@ -139,7 +139,7 @@ In the "Verification" tab you check whether a badge is genuine. Upload the badge
 
 ## Further information {: #further_information}
 
-[Badges in Assessment tool >](../../manual_user/learningresources/OpenBadges.md)<br>
+[Award course badges >](../../manual_user/learningresources/OpenBadges/Award_Course_Badges.md)<br>
 [Personal achievements/successes: Badges >](../../manual_user/personal_menu/OpenBadges.md)<br>
 [How do I award badges in my course? >](../../manual_how-to/badges/badges.md)<br>
 [The OpenBadges standard >](https://www.imsglobal.org/activity/openbadges)<br>

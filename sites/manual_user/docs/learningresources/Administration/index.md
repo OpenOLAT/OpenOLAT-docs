@@ -69,7 +69,7 @@ If you are looking for a menu item, the overview tells you in one sentence what 
 |---|---|
 | [Assessment tool](../Assessment_tool_overview/index.md) | Assess the participants in all assessable course elements, for example with points or passed/failed, and give them feedback. Not to be confused with the course element "Assessment". |
 | [To-dos](../Course_todos.md) | Create to-dos for the course and assign them to all participants or to individual persons. |
-| [Badges](../OpenBadges.md) | Create, award and display the badges of the course. A badge is a digital learning badge for an achieved goal. The menu item appears if badges are switched on in OpenOlat and the course awards badges. |
+| [Badges](../OpenBadges/index.md) | Create, award and display the badges of the course. A badge is a digital learning badge for an achieved goal. The menu item appears if badges are switched on in OpenOlat and the course awards badges. |
 | [Coach files](../Coach_Files.md) | Store files in a shared folder that only coaches and owners can access. You switch the folder on in the course settings in the [tab "Options"](../Course_Settings_Options.md). |
 | [Events and Absences](../Events_and_absences.md) | Manage the events and absences of the participants. |
 | [Reminders](../Course_Reminders.md) | Automatically send e-mails to persons in the course as soon as conditions that you define apply. |

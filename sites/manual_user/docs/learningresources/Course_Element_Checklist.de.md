@@ -172,7 +172,7 @@ Wie Sie ihn nutzen und was er anlegt, steht unter [Assistent "Mehrere Checkliste
 [Kurseinstellungen - Tab Bewertung >](Course_Settings_Assessment/index.de.md)
 
 **Weiterführend**<br>
-[Badges >](../learningresources/OpenBadges.de.md)<br>
+[Badges erstellen und bearbeiten >](../learningresources/OpenBadges/Create_and_Edit_Badges.de.md)<br>
 [Kursbaustein "Struktur" >](Course_Element_Structure.de.md)
 
 [Zum Seitenanfang ^](#course_element_checklist)

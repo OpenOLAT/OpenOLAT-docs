@@ -233,6 +233,6 @@ If the awarding of badges is enabled in the course settings, the course editor s
 
 **Further reading**<br>
 [Course Reminders >](Course_Reminders.md)<br>
-[Badges >](OpenBadges.md)
+[Create and edit badges >](OpenBadges/Create_and_Edit_Badges.md)
 
 [To the top of the page ^](#course_element_scorm)

@@ -212,7 +212,7 @@ Es können grundsätzlich 3 Kategorien von Badges vergeben werden:
 * **Badges für einen bestimmten Kursbaustein**<br> (wie Kursbadges, mit einer Bedingung für einen bestimmten Kursbaustein)
 * und **globale Badges**<br> (kursübergreifend, können nur von Systemadministrator:innen erstellt werden)
 
-[Mehr zu Badges >](../../manual_user/learningresources/OpenBadges.de.md)<br>
+[Mehr zu Badges >](../../manual_user/learningresources/OpenBadges/index.de.md)<br>
 [Zum Seitenanfang ^](#achievements)
 
 ---
@@ -381,7 +381,7 @@ In einem Kursbaustein oder Kurs erworbene Punkte werden (je nach Voreinstellung 
 [Persönliche Erfolge/Leistungen: Leistungsnachweise >](../../manual_user/personal_menu/Evidence_of_Achievements.de.md)<br>
 [Kurseinstellungen - Tab Bewertung: Zertifikate und Rezertifizierung >](../../manual_user/learningresources/Course_Settings_Assessment_Certificate.de.md)<br>
 [Course Planner: Zertifikatsprogramme >](../../manual_user/area_modules/Course_Planner_Certification_Programs.de.md)<br>
-[Badges >](../../manual_user/learningresources/OpenBadges.de.md)<br>
+[Badges >](../../manual_user/learningresources/OpenBadges/index.de.md)<br>
 [Kursbaustein "Struktur" >](../../manual_user/learningresources/Course_Element_Structure.de.md)<br>
 [Test: Einstellungen >](../../manual_user/learningresources/Test_settings.de.md)<br>
 [Tests bewerten >](../../manual_user/learningresources/Assessing_tests.de.md)<br>

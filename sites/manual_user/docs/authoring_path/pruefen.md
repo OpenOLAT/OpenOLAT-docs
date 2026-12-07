@@ -244,7 +244,7 @@ The first course is running. Now the things that did not matter at the start pay
 - **Assessment:** [Correction](../learningresources/Test_settings.md), [Assessment documents](../learningresources/The_assessment_form.md), [Release assessment](../learningresources/The_assessment_form.md), Change log and more. All settings are on the page [Assessment of learners](../learningresources/Assessment_of_learners.md).
 - **Assessment tool:** [Bulk assessment](../../manual_how-to/bulk_assessment/bulk_assessment.md), [Assessment form](../learningresources/The_assessment_form.md), [Reset data](../learningresources/Assessment_tool_reset_data.md).
 - **Certificate:** [Certificate template](../learningresources/Course_Settings_Assessment_Certificate.md), [Recertification](../learningresources/Course_Settings_Assessment_Certificate.md). All settings are on the page [Personal achievements/successes: Certificates](../personal_menu/Certificates.md).
-- **Badge:** [Badge class](../learningresources/OpenBadges.md), [Awarded badge](../personal_menu/OpenBadges.md), [Template](../../manual_admin/administration/e-Assessment_openBadges.md), [Award criteria](../learningresources/OpenBadges.md) and more. All settings are on the page [Personal achievements/successes: Badges](../personal_menu/OpenBadges.md).
+- **Badge:** [Badge class](../learningresources/OpenBadges/index.md), [Awarded badge](../personal_menu/OpenBadges.md), [Template](../../manual_admin/administration/e-Assessment_openBadges.md), [Award criteria](../learningresources/OpenBadges/Award_Course_Badges.md#award_criteria) and more. All settings are on the page [Personal achievements/successes: Badges](../personal_menu/OpenBadges.md).
 
 ## Further information {: #further_information}
 
@@ -268,8 +268,9 @@ The first course is running. Now the things that did not matter at the start pay
 [How and where can I do a bulk assessment? >](../../manual_how-to/bulk_assessment/bulk_assessment.md)<br>
 [Assessment tool - reset data >](../learningresources/Assessment_tool_reset_data.md)<br>
 [Course Settings - Tab Assessment: Certificates and recertification >](../learningresources/Course_Settings_Assessment_Certificate.md)<br>
-[Badges >](../learningresources/OpenBadges.md)<br>
-[e-Assessment Administration: OpenBadges >](../../manual_admin/administration/e-Assessment_openBadges.md)
+[Badges >](../learningresources/OpenBadges/index.md)<br>
+[e-Assessment Administration: OpenBadges >](../../manual_admin/administration/e-Assessment_openBadges.md)<br>
+[Award course badges >](../learningresources/OpenBadges/Award_Course_Badges.md)
 
 **Further reading**<br>
 [Course Settings - Tab Assessment >](../learningresources/Course_Settings_Assessment/index.md)<br>

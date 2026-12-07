@@ -88,7 +88,7 @@ Ist in einem Kurs der Leistungsnachweis aktiviert, finden Teilnehmende in der To
 **Weiterführend**<br>
 [Persönliche Werkzeuge: Das Media Center >](Media_Center.de.md)<br>
 [Persönliche Erfolge/Leistungen: Badges >](OpenBadges.de.md)<br>
-[Badges >](../learningresources/OpenBadges.de.md)<br>
+[Badges >](../learningresources/OpenBadges/index.de.md)<br>
 [e-Assessment Administration: OpenBadges >](../../manual_admin/administration/e-Assessment_openBadges.de.md)<br>
 [Test: Einstellungen >](../learningresources/Test_settings.de.md)<br>
 [Tests bewerten >](../learningresources/Assessing_tests.de.md)

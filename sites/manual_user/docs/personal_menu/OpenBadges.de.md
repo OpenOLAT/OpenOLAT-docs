@@ -39,7 +39,7 @@ Unter "Öffentlicher Link" finden Sie die Adresse, mit der Sie die Badge-Details
 
 ## Weiterführende Informationen {: #further_information}
 
-[Badges im Bewertungswerkzeug >](../learningresources/OpenBadges.de.md)<br>
+[Kurs-Badges vergeben >](../learningresources/OpenBadges/Award_Course_Badges.de.md)<br>
 [Badges in der eAssessment-Administration >](../../manual_admin/administration/e-Assessment_openBadges.de.md)<br>
 [Wie vergebe ich in meinem Kurs Badges? >](../../manual_how-to/badges/badges.de.md)<br>
 [Kurseinstellungen - Tab Bewertung >](../learningresources/Course_Settings_Assessment/index.de.md)

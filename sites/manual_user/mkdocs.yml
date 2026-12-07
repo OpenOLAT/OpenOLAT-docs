@@ -314,7 +314,12 @@ nav:
           - Grading / Evaluation Scale: "learningresources/Assessment_translate_points_in_grades.md"
           - Reset data: "learningresources/Assessment_tool_reset_data.md"
         - To-dos: "learningresources/Course_todos.md"
-        - Badges: "learningresources/OpenBadges.md"
+        - Badges:
+          - learningresources/OpenBadges/index.md
+          - Create and edit badges: "learningresources/OpenBadges/Create_and_Edit_Badges.md"
+          - Award course badges: "learningresources/OpenBadges/Award_Course_Badges.md"
+          - View awarded badges: "learningresources/OpenBadges/View_Awarded_Badges.md"
+          - Verify badge authenticity: "learningresources/OpenBadges/Verify_Badges.md"
         - Coach files: "learningresources/Coach_Files.md"
         - Events and absences: "learningresources/Events_and_absences.md"
         - Reminders: "learningresources/Course_Reminders.md"

@@ -88,7 +88,7 @@ If the evidence of achievement is activated in a course, participants find the e
 **Further reading**<br>
 [User tools: Media Center >](Media_Center.md)<br>
 [Personal achievements/successes: Badges >](OpenBadges.md)<br>
-[Badges >](../learningresources/OpenBadges.md)<br>
+[Badges >](../learningresources/OpenBadges/index.md)<br>
 [e-Assessment Administration: OpenBadges >](../../manual_admin/administration/e-Assessment_openBadges.md)<br>
 [Test: Settings >](../learningresources/Test_settings.md)<br>
 [Assessing tests >](../learningresources/Assessing_tests.md)

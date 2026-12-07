@@ -283,7 +283,7 @@ Im Dialog bestätigen Sie mit einem Häkchen, dass Sie den Badge dauerhaft lösc
 [Persönliche Erfolge/Leistungen: Badges >](../../manual_user/personal_menu/OpenBadges.de.md)
 
 **Weiterführend**<br>
-[Badges >](../../manual_user/learningresources/OpenBadges.de.md)<br>
+[Badges >](../../manual_user/learningresources/OpenBadges/index.de.md)<br>
 [Kursbausteine im Überblick >](../../manual_user/learningresources/Course_Elements/index.de.md)<br>
 [Lernpfadkurs - Überblick >](../../manual_user/learningresources/Learning_path_course/index.de.md)
 

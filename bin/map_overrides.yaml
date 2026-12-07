@@ -212,3 +212,23 @@ overrides:
     field: man
     value: manual_admin/administration/Customizing_Sites
     register: 90
+  - key: evidence.badge_class
+    field: man
+    value: manual_user/learningresources/OpenBadges/index
+    register: 96
+  - key: evidence.award_criteria
+    field: man
+    value: manual_user/learningresources/OpenBadges/Award_Course_Badges#award_criteria
+    register: 96
+  - key: evidence.badge_issuer
+    field: man
+    value: manual_user/learningresources/OpenBadges/Create_and_Edit_Badges
+    register: 96
+  - key: evidence.badge_expiry
+    field: man
+    value: manual_user/learningresources/OpenBadges/Create_and_Edit_Badges
+    register: 96
+  - key: evidence.award_procedure
+    field: man
+    value: manual_user/learningresources/OpenBadges/Create_and_Edit_Badges
+    register: 96

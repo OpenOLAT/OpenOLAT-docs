@@ -163,6 +163,7 @@ plugins:
           Aufgabe  : Aufgabe
           Authorisation in courses : Rechte in Kursen
           Authoring : Autorenbereich
+          Award course badges : Kurs-Badges vergeben
           Badges: Badges
           Bookings and invoices : Buchungen und Rechnungen
           Certificate and recertification : Zertifikat und Rezertifizierung
@@ -247,6 +248,7 @@ plugins:
           CP learning content: CP-Lerninhalt
           Create : Erstellen
           Create a new project : Neues Projekt erstellen
+          Create and edit badges : Badges erstellen und bearbeiten
           Create courses and learning resources: Kurse und Lernressourcen erstellen
           Create questions : Fragen erstellen
           Create user : Konto erstellen
@@ -621,6 +623,7 @@ plugins:
           Using Course Tools : Einsatz der Kurswerkzeuge
           Using the questions : Fragen verwenden
           Using WebDAV : Einsatz von WebDAV
+          Verify badge authenticity : Echtheit eines Badges prüfen
           Video : Video
           Video/Audio : Video/Audio
           Video Collection : Video Collection
@@ -629,6 +632,7 @@ plugins:
           Video in course element HTML page : Video im Kursbaustein HTML-Seite
           Video task : Videoaufgabe
           View folders : Ordner ansehen
+          View awarded badges : Vergebene Badges ansehen
           vitero : vitero
           Virtual classrooms : Virtuelle Klassenzimmer
           WebDAV : WebDAV

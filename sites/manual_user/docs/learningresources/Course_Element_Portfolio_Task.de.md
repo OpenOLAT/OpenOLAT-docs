@@ -326,7 +326,7 @@ Wie Betreuer:innen eine Portfolioaufgabe kommentieren und bewerten, erfahren Sie
 [Formular in der Portfolio 2.0 Vorlage >](Forms_in_the_ePortfolio_template.de.md)<br>
 [Der Formulareditor >](Form_Editor/index.de.md)<br>
 [Formular-Elemente >](Form_Elements/index.de.md)<br>
-[Badges >](OpenBadges.de.md)<br>
+[Badges erstellen und bearbeiten >](OpenBadges/Create_and_Edit_Badges.de.md)<br>
 [Zugangskonfiguration / Freigabe >](Access_configuration.de.md)
 
 [Zum Seitenanfang ^](#course_element_portfolio)

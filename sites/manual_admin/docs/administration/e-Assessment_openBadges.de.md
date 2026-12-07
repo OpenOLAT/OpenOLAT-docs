@@ -114,7 +114,7 @@ In diesem Tab sehen Sie, wer welchen globalen Badge erhalten hat. Die Tabelle ze
 
 !!! note "Hinweis"
 
-    Kurs-Badges sehen Betreuer:innen und Besitzer:innen im Bewertungswerkzeug des Kurses unter `Kurs > Administration > Bewertungswerkzeug`. Dort vergeben sie Kurs-Badges auch manuell, siehe [Badges im Bewertungswerkzeug](../../manual_user/learningresources/OpenBadges.de.md).
+    Kurs-Badges sehen Betreuer:innen und Besitzer:innen im Bewertungswerkzeug des Kurses unter `Kurs > Administration > Bewertungswerkzeug`. Dort vergeben sie Kurs-Badges auch manuell, siehe [Badges im Bewertungswerkzeug](../../manual_user/learningresources/OpenBadges/Award_Course_Badges.de.md#award_in_assessment_tool).
 
 
 !!! note "Hinweis"
@@ -138,7 +138,7 @@ Im Tab "Verifizierung" prüfen Sie, ob ein Badge echt ist. Laden Sie die Badge-D
 
 ## Weiterführende Informationen {: #further_information}
 
-[Badges im Bewertungswerkzeug >](../../manual_user/learningresources/OpenBadges.de.md)<br>
+[Kurs-Badges vergeben >](../../manual_user/learningresources/OpenBadges/Award_Course_Badges.de.md)<br>
 [Persönliche Erfolge/Leistungen: Badges >](../../manual_user/personal_menu/OpenBadges.de.md)<br>
 [Wie vergebe ich in meinem Kurs Badges? >](../../manual_how-to/badges/badges.de.md)<br>
 [Der OpenBadges-Standard >](https://www.imsglobal.org/activity/openbadges)<br>

@@ -66,17 +66,11 @@ The field appears if the course assessment adds up the points with weighting and
 
 Under "Correction" you define who corrects the test runs and when the participants see their assessment. The correction is a step of the assessment: whoever corrects awards the points, and the assessment of the test results from them. The difference between assessment, correction and levels/grading is explained under [Assessment, correction and levels/grading](../../area_modules/Coaching_Assessment_Orders.md#assessment_terms).
 
+![Field Correction with three options marked, manual correction by course coach/owner selected, below it Release assessment](../assets/course_element_test_correction_v2_en.png){ class="shadow lightbox" title="Correction section in the Test configuration tab · 2026.10.02" }
+
 #### Correction {: #correction_mode}
 
-The correction is either automatic or manual. As soon as the test contains a [question type](../Test_question_types/index.md) to be evaluated manually, for example Essay, a manual correction is mandatory. With automatic correction, OpenOlat corrects all questions directly, the result is visible to the participants immediately.
-
-In case of manual correction, the visibility of the result is limited and the coach or corrector has to complete the correction manually. Questions to be edited manually include free text, upload file and draw. However, manual correction can also be set if required when the test consists only of automatically evaluable question types.
-
-Three options are available:
-
-* **Automatic**: OpenOlat corrects all questions directly.
-* **Manual by course coach/owner**: The coaches or owners of the course do the correction. For each completed attempt an order is created in the coaching under [Assessment orders](../../area_modules/Coaching_Assessment_Orders.md#tab_open_assessments), in the tab "Open reviews".
-* **Manual by correctors**: The correctors from the correction workflow of the learning resource Test do the correction. They can correct a test without being a member or even a coach of the course. Their orders appear in the coaching in the tab [Grading assignments](../../area_modules/Coaching_Assessment_Orders.md#tab_grading_assignments). This selection also activates the "Correctors" tab, and you can see who is assigned to the test as a corrector.
+The correction is either automatic or manual. As soon as the test contains a [question type](../Test_question_types/index.md) to be evaluated manually, for example Essay, a manual correction is mandatory. With automatic correction, OpenOlat corrects all questions directly, the result is visible to the participants immediately.<br><br>In case of manual correction, the visibility of the result is limited and the coach or corrector has to complete the correction manually. Questions to be edited manually include free text, upload file and draw. However, manual correction can also be set if required when the test consists only of automatically evaluable question types.<br><br>Three options are available:<br>"Automatic": OpenOlat corrects all questions directly.<br>"Manual by course coach/owner": The coaches or owners of the course do the correction. For each completed attempt an order is created in the coaching under [Assessment orders](../../area_modules/Coaching_Assessment_Orders.md#tab_open_assessments), in the tab "Open reviews".<br>"Manual by correctors": The correctors from the correction workflow of the learning resource Test do the correction. They can correct a test without being a member or even a coach of the course. Their orders appear in the coaching in the tab [Grading assignments](../../area_modules/Coaching_Assessment_Orders.md#tab_grading_assignments). This selection also activates the "Correctors" tab, and you can see who is assigned to the test as a corrector.
 
 !!! info "Important"
 
@@ -86,7 +80,6 @@ Three options are available:
 
 The field appears with the two manual options. With "Released", the participants see the assessment directly after the manual correction; with "Not released", only once you release the assessment. Until then the entry is in the coaching in the tab [Reviews to release](../../area_modules/Coaching_Assessment_Orders.md#tab_assessments_to_be_released).
 
-![Field Correction with three options marked, manual correction by course coach/owner selected, below it Release assessment](../assets/course_element_test_correction_v2_en.png){ class="shadow lightbox" title="Correction section in the Test configuration tab · 2026.10.02" }
 
 ### Section Report {: #section_report}
 
@@ -94,15 +87,11 @@ Here you define whether and in what form the participants see their test results
 
 #### Show performance summary on test homepage {: #show_score_info}
 
-If this option is selected, the participants see the points and further performance information such as success status, number of solution attempts and the level reached on the rating scale on the start page of the test.
-
-In addition to the performance summary, OpenOlat can also show the participants the specific test evaluation, permanently on the test homepage and directly after processing.
+If this option is selected, the participants see the points and further performance information such as success status, number of solution attempts and the level reached on the rating scale on the start page of the test.<br><br>In addition to the performance summary, OpenOlat can also show the participants the specific test evaluation, permanently on the test homepage and directly after processing.
 
 #### Show assessment on test homepage {: #show_results_on_homepage}
 
-In this drop-down list you define whether and under which conditions the test evaluation appears on the start page of the test. With "Always", the results are available immediately after the test is finished; with "No", they do not appear at all. With the other options you define with "From" and "Until" in which period the results appear: only if the test was not passed, only if it was passed, with different periods for both cases or with a common period.
-
-![Drop-down list Show assessment on test homepage with six options from No to If not passed or passed](../assets/course_element_test_report_results_homepage_v1_en.png){ class="shadow lightbox" title="Report section in the Test configuration tab · 2026.10.01" }
+In this drop-down list you define whether and under which conditions the test evaluation appears on the start page of the test. With "Always", the results are available immediately after the test is finished; with "No", they do not appear at all. With the other options you define with "From" and "Until" in which period the results appear: only if the test was not passed, only if it was passed, with different periods for both cases or with a common period.<br>![Drop-down list Show assessment on test homepage with six options from No to If not passed or passed](../assets/course_element_test_report_results_homepage_v1_en.png){ class="shadow lightbox" title="Report section in the Test configuration tab · 2026.10.01" }
 
 #### Show results after test has been submitted {: #show_results_on_finish}
 
@@ -110,17 +99,7 @@ If this checkbox is activated, the participants see the test evaluation directly
 
 #### Overview results {: #results_overview}
 
-Here you select in which form the results appear. The selection applies to both displays. The field appears as soon as "Show results after test has been submitted" is activated or an option other than "No" is selected under "Show assessment on test homepage".
-
-![Five checkboxes under Overview results marked, from Test summary to Solution](../assets/course_element_test_report_summary_v1_en.png){ class="shadow lightbox" title="Report section in the Test configuration tab · 2026.10.01" }
-
-* **Test summary**: shows, among other things, the percentage achieved, the time taken to complete the test, the number of questions worked on, the score achieved and the status.
-* **Section summary**: is only relevant if a test also contains [sections](../Configure_tests.md#section).
-* **Question summary**: shows the title of the question and the points achieved in each case or the matching percentage value, but not the question itself.
-* **Answer, submitted by participant**: shows the question, all answer options and the choice of the participants, but no rating of whether the answer is correct or incorrect. If this is desired, combine the option with other feedback options.
-* **Solution**: contains the correct answers.
-
-Depending on the combination of display options, the participants receive different types of feedback.
+Here you select in which form the results appear. The selection applies to both displays. The field appears as soon as "Show results after test has been submitted" is activated or an option other than "No" is selected under "Show assessment on test homepage".<br>![Five checkboxes under Overview results marked, from Test summary to Solution](../assets/course_element_test_report_summary_v1_en.png){ class="shadow lightbox" title="Report section in the Test configuration tab · 2026.10.01" }<br>"Test summary": shows, among other things, the percentage achieved, the time taken to complete the test, the number of questions worked on, the score achieved and the status.<br>"Section summary": is only relevant if a test also contains [sections](../Configure_tests.md#section).<br>"Question summary": shows the title of the question and the points achieved in each case or the matching percentage value, but not the question itself.<br>"Answer, submitted by participant": shows the question, all answer options and the choice of the participants, but no rating of whether the answer is correct or incorrect. If this is desired, combine the option with other feedback options.<br>"Solution": contains the correct answers.<br>Depending on the combination of display options, the participants receive different types of feedback.
 
 
 [To the top of the page ^](#config)
@@ -199,7 +178,7 @@ Here you configure reminders by e-mail according to certain criteria. How you se
 
 ## Tab "Badges" [:octicons-tag-16:{ title="from Release 18.0 (OO-7003)" }](https://track.frentix.com/issue/OO-7003) {: #tab_badges}
 
-If owners of the course have activated the awarding of badges under `Course > Administration > Settings > Tab "Assessment" > Section "Badges"`, the course editor shows the tab "Badges" for this course element. There you create a badge specifically for this course element. How badges are created and awarded is described on the page [Badges](../OpenBadges.md).
+If owners of the course have activated the awarding of badges under `Course > Administration > Settings > Tab "Assessment" > Section "Badges"`, the course editor shows the tab "Badges" for this course element. There you create a badge specifically for this course element. How badges are created and awarded is described on the page [Badges](../OpenBadges/index.md).
 
 
 [To the top of the page ^](#config)
@@ -225,9 +204,10 @@ If owners of the course have activated the awarding of badges under `Course > Ad
 [Test: Settings >](../Test_settings.md)<br>
 [Course Element "E-mail" >](../Course_Element_EMail.md)<br>
 [Course Reminders >](../Course_Reminders.md)<br>
-[Badges >](../OpenBadges.md)
+[Badges >](../OpenBadges/index.md)
 
 **Further reading**<br>
+[Create and edit badges >](../OpenBadges/Create_and_Edit_Badges.md)<br>
 [Tests at course level >](../Tests_at_course_level.md)<br>
 [Course Element "Self-test" >](../Course_Element_Self_Test.md)<br>
 [Configure test questions >](../Configure_test_questions.md)

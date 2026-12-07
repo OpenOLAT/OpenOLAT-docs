@@ -315,7 +315,7 @@ You can find out how coaches comment on and assess a portfolio task on the page 
 [Form in the Portfolio 2.0 template >](Forms_in_the_ePortfolio_template.md)<br>
 [The form editor >](Form_Editor/index.md)<br>
 [Form elements >](Form_Elements/index.md)<br>
-[Badges >](OpenBadges.md)<br>
+[Create and edit badges >](OpenBadges/Create_and_Edit_Badges.md)<br>
 [Access configuration >](Access_configuration.md)
 
 [To the top of the page ^](#course_element_portfolio)

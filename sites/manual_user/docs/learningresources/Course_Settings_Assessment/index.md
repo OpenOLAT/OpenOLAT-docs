@@ -220,7 +220,7 @@ If you want to award badges to participants in the course, switch on "Award badg
 Course owners can always award badges manually, and coaches can also be authorized to do so if desired.
 
 Further information about badges can be found here:<br> 
-[Infos for course owners (Creation and editing of badges) >](../OpenBadges.md)<br>
+[Infos for course owners (Creation and editing of badges) >](../OpenBadges/Create_and_Edit_Badges.md)<br>
 [Infos for users (Badges in "User tools") >](../../personal_menu/OpenBadges.md)<br>
 [Infos for system administrators >](../../../manual_admin/administration/e-Assessment_openBadges.md)
 
@@ -240,11 +240,12 @@ Further information about badges can be found here:<br>
 [Personal achievements/successes: Evidence of Achievements >](../../personal_menu/Evidence_of_Achievements.md)<br>
 [e-Assessment Administration: Credit points >](../../../manual_admin/administration/e-Assessment_Credit_Points.md)<br>
 [Course Settings - Tab Assessment: Certificates and recertification >](../Course_Settings_Assessment_Certificate.md)<br>
-[Badges >](../OpenBadges.md)<br>
+[Create and edit badges >](../OpenBadges/Create_and_Edit_Badges.md)<br>
 [Personal achievements/successes: Badges >](../../personal_menu/OpenBadges.md)<br>
 [e-Assessment Administration: OpenBadges >](../../../manual_admin/administration/e-Assessment_openBadges.md)
 
 **Further reading**<br>
+[Badges >](../OpenBadges/index.md)<br>
 [Learning path course - Course editor >](../Learning_path_course_Course_editor.md)<br>
 [Toolbar >](../Course_Settings_Toolbar.md)
 

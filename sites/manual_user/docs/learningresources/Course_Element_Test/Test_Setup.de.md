@@ -66,17 +66,11 @@ Das Feld erscheint, wenn die Kurs-Bewertung die Punkte mit Gewichtung zusammenz�
 
 Unter "Korrektur" legen Sie fest, wer die Testläufe korrigiert und wann die Teilnehmenden ihre Bewertung sehen. Die Korrektur ist ein Schritt der Bewertung: Wer korrigiert, vergibt die Punkte, daraus entsteht die Bewertung des Tests. Was Bewertung, Korrektur und Einstufung unterscheidet, steht unter [Bewertung, Korrektur und Einstufung](../../area_modules/Coaching_Assessment_Orders.de.md#assessment_terms).
 
+![Feld Korrektur mit drei Optionen markiert, gewählt ist die manuelle Korrektur durch Kursbetreuer:in oder -besitzer:in, darunter Freigabe Bewertung](../assets/course_element_test_correction_v1_de.png){ class="shadow lightbox" title="Abschnitt Korrektur im Tab Test-Konfiguration · 2026.10.01" }
+
 #### Korrektur {: #correction_mode}
 
-Die Korrektur läuft entweder automatisch oder manuell. Sobald der Test einen manuell auszuwertenden [Fragetyp](../Test_question_types/index.de.md) enthält, zum Beispiel Freitext, ist eine manuelle Korrektur zwingend. Bei der automatischen Korrektur korrigiert OpenOlat alle Fragen direkt, das Resultat ist sofort für die Teilnehmenden sichtbar.
-
-Bei einer manuellen Korrektur ist die Sichtbarkeit des Ergebnisses eingeschränkt, und die Betreuer:in oder Korrektor:in ergänzt die Korrektur manuell. Zu den manuell zu bearbeitenden Fragen gehören Freitext, Datei hochladen und Zeichnen. Eine manuelle Korrektur stellen Sie bei Bedarf auch ein, wenn der Test nur aus automatisch auswertbaren Fragetypen besteht.
-
-Drei Optionen stehen zur Auswahl:
-
-* **Automatisch**: OpenOlat korrigiert alle Fragen direkt.
-* **Manuell durch Kursbetreuer:in oder -besitzer:in**: Die Korrektur übernehmen die Betreuer:innen oder Besitzer:innen des Kurses. Für jede abgeschlossene Bearbeitung entsteht ein Auftrag im Coaching unter [Bewertungsaufträge](../../area_modules/Coaching_Assessment_Orders.de.md#tab_open_assessments), im Tab "Offene Bewertungen".
-* **Manuell durch Korrektor:innen**: Die Korrektur übernehmen die Korrektor:innen aus dem Korrektur-Workflow der Lernressource Test. Sie korrigieren einen Test, ohne Mitglied oder Betreuer:in des Kurses zu sein. Ihre Aufträge erscheinen im Coaching im Tab [Korrekturaufträge](../../area_modules/Coaching_Assessment_Orders.de.md#tab_grading_assignments). Mit dieser Wahl aktiviert OpenOlat auch den Tab "Korrektor:innen", der zeigt, wer dem Test als Korrektor:in zugeordnet ist.
+Die Korrektur läuft entweder automatisch oder manuell. Sobald der Test einen manuell auszuwertenden [Fragetyp](../Test_question_types/index.de.md) enthält, zum Beispiel Freitext, ist eine manuelle Korrektur zwingend. Bei der automatischen Korrektur korrigiert OpenOlat alle Fragen direkt, das Resultat ist sofort für die Teilnehmenden sichtbar.<br><br>Bei einer manuellen Korrektur ist die Sichtbarkeit des Ergebnisses eingeschränkt, und die Betreuer:in oder Korrektor:in ergänzt die Korrektur manuell. Zu den manuell zu bearbeitenden Fragen gehören Freitext, Datei hochladen und Zeichnen. Eine manuelle Korrektur stellen Sie bei Bedarf auch ein, wenn der Test nur aus automatisch auswertbaren Fragetypen besteht.<br><br>Drei Optionen stehen zur Auswahl:<br>"Automatisch": OpenOlat korrigiert alle Fragen direkt.<br>"Manuell durch Kursbetreuer:in oder -besitzer:in": Die Korrektur übernehmen die Betreuer:innen oder Besitzer:innen des Kurses. Für jede abgeschlossene Bearbeitung entsteht ein Auftrag im Coaching unter [Bewertungsaufträge](../../area_modules/Coaching_Assessment_Orders.de.md#tab_open_assessments), im Tab "Offene Bewertungen".<br>"Manuell durch Korrektor:innen": Die Korrektur übernehmen die Korrektor:innen aus dem Korrektur-Workflow der Lernressource Test. Sie korrigieren einen Test, ohne Mitglied oder Betreuer:in des Kurses zu sein. Ihre Aufträge erscheinen im Coaching im Tab [Korrekturaufträge](../../area_modules/Coaching_Assessment_Orders.de.md#tab_grading_assignments). Mit dieser Wahl aktiviert OpenOlat auch den Tab "Korrektor:innen", der zeigt, wer dem Test als Korrektor:in zugeordnet ist.
 
 !!! info "Wichtig"
 
@@ -86,7 +80,6 @@ Drei Optionen stehen zur Auswahl:
 
 Das Feld erscheint bei den beiden manuellen Optionen. Mit "Freigegeben" sehen die Teilnehmenden die Bewertung direkt nach der manuellen Korrektur, mit "Nicht freigegeben" erst, wenn Sie die Bewertung freigeben. Bis dahin steht der Eintrag im Coaching im Tab [Freizugebende Bewertungen](../../area_modules/Coaching_Assessment_Orders.de.md#tab_assessments_to_be_released).
 
-![Feld Korrektur mit drei Optionen markiert, gewählt ist die manuelle Korrektur durch Kursbetreuer:in oder -besitzer:in, darunter Freigabe Bewertung](../assets/course_element_test_correction_v1_de.png){ class="shadow lightbox" title="Abschnitt Korrektur im Tab Test-Konfiguration · 2026.10.01" }
 
 ### Abschnitt Report {: #section_report}
 
@@ -94,15 +87,11 @@ Hier legen Sie fest, ob und in welcher Form die Teilnehmenden ihre Testergebniss
 
 #### Leistungsübersicht auf Test-Startseite anzeigen {: #show_score_info}
 
-Wenn diese Option angewählt ist, sehen die Teilnehmenden auf der Startseite des Tests die Punkte und weitere Leistungsinformationen wie Erfolgsstatus, Anzahl der Lösungsversuche und die erreichte Stufe der Bewertungsskala.
-
-Neben der Leistungsübersicht zeigt OpenOlat den Teilnehmenden auf Wunsch auch die konkrete Testauswertung an, dauerhaft auf der Test-Startseite und direkt nach der Bearbeitung.
+Wenn diese Option angewählt ist, sehen die Teilnehmenden auf der Startseite des Tests die Punkte und weitere Leistungsinformationen wie Erfolgsstatus, Anzahl der Lösungsversuche und die erreichte Stufe der Bewertungsskala.<br><br>Neben der Leistungsübersicht zeigt OpenOlat den Teilnehmenden auf Wunsch auch die konkrete Testauswertung an, dauerhaft auf der Test-Startseite und direkt nach der Bearbeitung.
 
 #### Resultate auf Test-Startseite anzeigen {: #show_results_on_homepage}
 
-In dieser Auswahlliste legen Sie fest, ob und unter welchen Bedingungen die Testauswertung auf der Startseite des Tests erscheint. Bei "Immer" stehen die Resultate direkt nach Beenden des Tests zur Verfügung, bei "Nein" erscheinen sie gar nicht. Bei den übrigen Optionen legen Sie mit "Von" und "Bis" fest, in welchem Zeitraum die Resultate erscheinen: nur bei nicht bestandenem Test, nur bei bestandenem Test, mit verschiedenen Zeiträumen für beide Fälle oder mit einem gemeinsamen Zeitraum.
-
-![Auswahlliste Resultate auf Test-Startseite anzeigen mit sechs Optionen von Nein bis Wenn nicht bestanden oder bestanden](../assets/Test_Report_config.png){ class="shadow lightbox" title="Abschnitt Report im Tab Test-Konfiguration" }
+In dieser Auswahlliste legen Sie fest, ob und unter welchen Bedingungen die Testauswertung auf der Startseite des Tests erscheint. Bei "Immer" stehen die Resultate direkt nach Beenden des Tests zur Verfügung, bei "Nein" erscheinen sie gar nicht. Bei den übrigen Optionen legen Sie mit "Von" und "Bis" fest, in welchem Zeitraum die Resultate erscheinen: nur bei nicht bestandenem Test, nur bei bestandenem Test, mit verschiedenen Zeiträumen für beide Fälle oder mit einem gemeinsamen Zeitraum.<br>![Auswahlliste Resultate auf Test-Startseite anzeigen mit sechs Optionen von Nein bis Wenn nicht bestanden oder bestanden](../assets/Test_Report_config.png){ class="shadow lightbox" title="Abschnitt Report im Tab Test-Konfiguration" }
 
 #### Resultate nach Abgabe des Tests anzeigen {: #show_results_on_finish}
 
@@ -110,17 +99,7 @@ Ist dieses Kontrollkästchen aktiviert, sehen die Teilnehmenden die Testauswertu
 
 #### Übersicht Resultate {: #results_overview}
 
-Hier wählen Sie, in welcher Form die Ergebnisse erscheinen. Die Auswahl gilt für beide Anzeigen. Das Feld erscheint, sobald "Resultate nach Abgabe des Tests anzeigen" aktiviert oder unter "Resultate auf Test-Startseite anzeigen" eine andere Option als "Nein" gewählt ist.
-
-![Fünf Kontrollkästchen unter Übersicht Resultate markiert, von Testzusammenfassung bis Lösung](../assets/course_element_test_report_summary_v1_de.png){ class="shadow lightbox" title="Abschnitt Report im Tab Test-Konfiguration · 2026.10.01" }
-
-* **Testzusammenfassung**: zeigt unter anderem die erreichte Prozentzahl, die Bearbeitungsdauer, die Anzahl der bearbeiteten Fragen, die erreichte Punktzahl und den Status.
-* **Sektionszusammenfassung**: ist nur relevant, wenn ein Test auch [Sektionen](../Configure_tests.de.md#section) enthält.
-* **Fragezusammenfassung**: zeigt den Titel der Frage und die jeweils erreichten Punkte oder den passenden Prozentwert, aber nicht die Fragestellung selbst.
-* **Antwort, von Teilnehmer:in abgegeben**: zeigt die Frage, alle Antwortoptionen und die Wahl der Teilnehmenden, allerdings keine Bewertung, ob die Antwort richtig oder falsch ist. Ist dies gewünscht, kombinieren Sie die Option mit weiteren Feedback-Optionen.
-* **Lösung**: enthält die korrekten Antworten.
-
-Je nach Kombination der Anzeigeoptionen erhalten die Teilnehmenden unterschiedliche Arten von Feedback.
+Hier wählen Sie, in welcher Form die Ergebnisse erscheinen. Die Auswahl gilt für beide Anzeigen. Das Feld erscheint, sobald "Resultate nach Abgabe des Tests anzeigen" aktiviert oder unter "Resultate auf Test-Startseite anzeigen" eine andere Option als "Nein" gewählt ist.<br>![Fünf Kontrollkästchen unter Übersicht Resultate markiert, von Testzusammenfassung bis Lösung](../assets/course_element_test_report_summary_v1_de.png){ class="shadow lightbox" title="Abschnitt Report im Tab Test-Konfiguration · 2026.10.01" }<br>"Testzusammenfassung": zeigt unter anderem die erreichte Prozentzahl, die Bearbeitungsdauer, die Anzahl der bearbeiteten Fragen, die erreichte Punktzahl und den Status.<br>"Sektionszusammenfassung": ist nur relevant, wenn ein Test auch [Sektionen](../Configure_tests.de.md#section) enthält.<br>"Fragezusammenfassung": zeigt den Titel der Frage und die jeweils erreichten Punkte oder den passenden Prozentwert, aber nicht die Fragestellung selbst.<br>"Antwort, von Teilnehmer:in abgegeben": zeigt die Frage, alle Antwortoptionen und die Wahl der Teilnehmenden, allerdings keine Bewertung, ob die Antwort richtig oder falsch ist. Ist dies gewünscht, kombinieren Sie die Option mit weiteren Feedback-Optionen.<br>"Lösung": enthält die korrekten Antworten.<br>Je nach Kombination der Anzeigeoptionen erhalten die Teilnehmenden unterschiedliche Arten von Feedback.
 
 
 [Zum Seitenanfang ^](#config)
@@ -199,7 +178,7 @@ Hier konfigurieren Sie Erinnerungen per E-Mail nach bestimmten Kriterien. Wie Si
 
 ## Tab "Badges" [:octicons-tag-16:{ title="ab Release 18.0 (OO-7003)" }](https://track.frentix.com/issue/OO-7003) {: #tab_badges}
 
-Haben Besitzer:innen des Kurses unter `Kurs > Administration > Einstellungen > Tab "Bewertung" > Abschnitt "Badges"` die Vergabe von Badges aktiviert, zeigt der Kurseditor zu diesem Kursbaustein den Tab "Badges". Dort erstellen Sie einen Badge eigens für diesen Kursbaustein. Wie Badges entstehen und vergeben werden, beschreibt die Seite [Badges](../OpenBadges.de.md).
+Haben Besitzer:innen des Kurses unter `Kurs > Administration > Einstellungen > Tab "Bewertung" > Abschnitt "Badges"` die Vergabe von Badges aktiviert, zeigt der Kurseditor zu diesem Kursbaustein den Tab "Badges". Dort erstellen Sie einen Badge eigens für diesen Kursbaustein. Wie Badges entstehen und vergeben werden, beschreibt die Seite [Badges](../OpenBadges/index.de.md).
 
 
 [Zum Seitenanfang ^](#config)
@@ -225,9 +204,10 @@ Haben Besitzer:innen des Kurses unter `Kurs > Administration > Einstellungen > T
 [Test: Einstellungen >](../Test_settings.de.md)<br>
 [Kursbaustein "E-Mail" >](../Course_Element_EMail.de.md)<br>
 [Erinnerungen >](../Course_Reminders.de.md)<br>
-[Badges >](../OpenBadges.de.md)
+[Badges >](../OpenBadges/index.de.md)
 
 **Weiterführend**<br>
+[Badges erstellen und bearbeiten >](../OpenBadges/Create_and_Edit_Badges.de.md)<br>
 [Tests auf Kursebene >](../Tests_at_course_level.de.md)<br>
 [Kursbaustein "Selbsttest" >](../Course_Element_Self_Test.de.md)<br>
 [Testfragen konfigurieren >](../Configure_test_questions.de.md)

@@ -232,7 +232,7 @@ Ist in den Kurseinstellungen die Vergabe von Badges aktiviert, zeigt der Kursedi
 
 **Weiterführend**<br>
 [Erinnerungen >](Course_Reminders.de.md)<br>
-[Badges >](OpenBadges.de.md)
+[Badges erstellen und bearbeiten >](OpenBadges/Create_and_Edit_Badges.de.md)
 
 [Zum Seitenanfang ^](#course_element_scorm)
 

@@ -39,7 +39,7 @@ Under "Public link" you find the address with which you share the badge details 
 
 ## Further information {: #further_information}
 
-[Badges in the assessment tool >](../learningresources/OpenBadges.md)<br>
+[Award course badges >](../learningresources/OpenBadges/Award_Course_Badges.md)<br>
 [Badges in the e-Assessment Administration >](../../manual_admin/administration/e-Assessment_openBadges.md)<br>
 [How do I award badges in my course? >](../../manual_how-to/badges/badges.md)<br>
 [Course Settings - Tab Assessment >](../learningresources/Course_Settings_Assessment/index.md)

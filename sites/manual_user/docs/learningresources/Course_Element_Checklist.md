@@ -173,7 +173,7 @@ How to use it and what it creates is described under [Wizard "Multiple checklist
 [Course Settings - Tab Assessment >](Course_Settings_Assessment/index.md)
 
 **Further reading**<br>
-[Badges >](../learningresources/OpenBadges.md)<br>
+[Create and edit badges >](../learningresources/OpenBadges/Create_and_Edit_Badges.md)<br>
 [Course Element "Structure" >](Course_Element_Structure.md)
 
 [To the top of the page ^](#course_element_checklist)

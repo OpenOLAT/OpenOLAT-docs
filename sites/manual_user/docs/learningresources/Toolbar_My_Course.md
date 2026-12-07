@@ -99,7 +99,7 @@ The image shows the menu in the role owner. "Awarded badges" comes first; the en
 
 ![In the My course menu of a course owner, Awarded badges comes first, to the left the toolbar shows the role Owner](assets/toolbar_my_course_issued_badges_v1_en.png){ width="296" class="shadow lightbox" title="Menu My course in the toolbar, owner view · 2026.11.12" }
 
-[More about awarding course badges >](OpenBadges.md#award_a_course-badge)
+[More about awarding course badges >](OpenBadges/Award_Course_Badges.md)
 
 [To the top of the page ^](#my_course)
 
@@ -197,7 +197,7 @@ The dialog names the course concerned under "Course". To complete the withdrawal
 [To-dos: basics >](../basic_concepts/To_Dos_Basics.md)<br>
 [To-dos in the course >](../learningresources/Course_todos.md)<br>
 [Personal achievements/successes: Badges >](../personal_menu/OpenBadges.md)<br>
-[Badges >](OpenBadges.md)<br>
+[Award course badges >](OpenBadges/Award_Course_Badges.md)<br>
 [User tools: Notes >](../personal_menu/Notes.md)<br>
 [Terms of Use >](../basic_concepts/Terms_Of_Use.md)<br>
 [General Functions: Info Page >](General_Functions_Infopage.md)<br>
@@ -205,6 +205,7 @@ The dialog names the course concerned under "Course". To complete the withdrawal
 [Course Element "Enrolment" >](Course_Element_Enrolment.md)
 
 **Further reading**<br>
+[Badges >](OpenBadges/index.md)<br>
 [Toolbar >](Course_Settings_Toolbar.md)<br>
 [User tools >](../personal_menu/Personal_Tools/index.md)
 
