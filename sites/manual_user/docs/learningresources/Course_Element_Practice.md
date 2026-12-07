@@ -195,6 +195,8 @@ visible for coaches|  not visible for coaches | visible levels<br>learning statu
 
 ## Further information {: #further_information}
 
+[Assessment >](Course_Elements/Assessment/index.md)
+
 **youtube**<br>
 [The course element Practice](<https://www.youtube.com/embed/ljbqzYLn0Zs>)
 

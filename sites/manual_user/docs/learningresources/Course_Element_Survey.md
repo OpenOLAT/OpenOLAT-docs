@@ -127,6 +127,7 @@ Owners of the course reset a survey with "Reset" in the menu with the three dots
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Assessment >](Course_Elements/Assessment/index.md)<br>
 [How do I create a form learning resource? >](../../manual_how-to/create_a_form/create_a_form.md)<br>
 [The form editor >](Form_Editor/index.md)<br>
 [Forms - Overview >](Form/index.md)<br>

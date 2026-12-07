@@ -71,6 +71,7 @@ So geht eine Ankündigung, die nur den Kurs betrifft, mit "Alle Kursteilnehmer:i
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Verwaltung und Organisation >](Course_Elements/Administration_and_Organisation/index.de.md)<br>
 [Abonnements >](../personal_menu/Subscriptions.de.md)<br>
 [Toolbar >](Course_Settings_Toolbar.de.md)
 

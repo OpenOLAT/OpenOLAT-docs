@@ -278,6 +278,7 @@ Mit dem Link "Als CP exportieren" exportieren alle Beteiligten das Wiki als IMS-
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Kommunikation und Kollaboration >](Course_Elements/Communication_and_Collaboration/index.de.md)<br>
 [MediaWiki: Hilfe zu Formeln](http://meta.wikimedia.org/wiki/Help:Formula)<br>
 [MediaWiki: Hilfe zur Formatierung](https://www.mediawiki.org/wiki/Help:Formatting)
 

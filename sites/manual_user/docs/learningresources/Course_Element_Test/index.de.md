@@ -150,6 +150,7 @@ Wenn Ihnen weitere Versuche zur Bearbeitung des Tests zur Verfügung stehen, kö
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Wissensüberprüfung >](../Course_Elements/Assessment/index.de.md)<br>
 [Fragetypen >](../Test_question_types/index.de.md)<br>
 [Test einrichten >](Test_Setup.de.md)<br>
 [Tests auswerten und verwalten >](Test_Results.de.md)<br>

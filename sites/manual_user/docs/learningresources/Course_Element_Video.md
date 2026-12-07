@@ -67,6 +67,7 @@ A video that you embed with the course element "Video" enables, in contrast to a
 
 ## Further information {: #further_information}
 
+[Knowledge transfer >](Course_Elements/Knowledge_Transfer/index.md)<br>
 [Learning resource: Video >](../learningresources/Learning_resource_Video.md)<br>
 [Authoring - Overview >](../area_modules/Authoring/index.md)<br>
 [Videos in course element "HTML page" >](../basic_concepts/Video_in_HTML_Pages.md)<br>

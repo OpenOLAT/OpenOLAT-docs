@@ -248,6 +248,7 @@ Im Tab "Teilnehmer:innen" sehen Besitzer:innen und Betreuer:innen des Kurses die
 
 ## Weiterführende Informationen {: #further_information}
 
+[Wissensüberprüfung >](Course_Elements/Assessment/index.de.md)<br>
 [Lernressource: Video >](../../manual_user/learningresources/Learning_resource_Video.de.md)<br>
 [Kursbausteine im Überblick >](Course_Elements/index.de.md)<br>
 [Kursbaustein "Video" >](../../manual_user/learningresources/Course_Element_Video.de.md)<br>

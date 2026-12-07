@@ -36,6 +36,7 @@ Alle angemeldeten Personen, die den Podcast sehen, kommentieren die Episoden und
 
 ## Weiterführende Informationen {: #further_information}
 
+[Wissensvermittlung >](Course_Elements/Knowledge_Transfer/index.de.md)<br>
 [Podcast im Kursbaustein konfigurieren >](../learningresources/Podcast_Configuration.de.md)<br>
 [Wie erstelle ich einen Podcast? >](../../manual_how-to/podcast/podcast.de.md)<br>
 [Kursbausteine im Überblick >](Course_Elements/index.de.md)<br>

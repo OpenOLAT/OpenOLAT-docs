@@ -52,6 +52,7 @@ The wizard appends a course element "Structure" to the end of the course and cre
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Assessment >](Course_Elements/Assessment/index.md)<br>
 [Course Element "Check list" >](Course_Element_Checklist.md)<br>
 [Members management >](../learningresources/Members_management.md)<br>
 [Course elements in the Course editor >](General_Configuration_of_Course_Elements.md)<br>

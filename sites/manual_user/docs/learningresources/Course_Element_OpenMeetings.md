@@ -67,6 +67,7 @@ Via the link "Members" you see the persons who are currently in the room and can
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Communication and collaboration >](Course_Elements/Communication_and_Collaboration/index.md)<br>
 [incubator.apache.org/openmeetings](http://incubator.apache.org/openmeetings)
 
 [To the top of the page ^](#openmeetings)

@@ -43,6 +43,7 @@ With the "Download function" you define who may download the list as an Excel fi
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Communication and collaboration >](Course_Elements/Communication_and_Collaboration/index.md)<br>
 [Members management >](../learningresources/Members_management.md)
 
 **Further reading**<br>

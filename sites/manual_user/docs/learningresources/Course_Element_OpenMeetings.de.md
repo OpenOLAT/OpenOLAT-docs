@@ -67,6 +67,7 @@ Liegen Aufzeichnungen vor, rufen Sie diese über den Link "Aufzeichnungen" auf.
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Kommunikation und Kollaboration >](Course_Elements/Communication_and_Collaboration/index.de.md)<br>
 [incubator.apache.org/openmeetings](http://incubator.apache.org/openmeetings)
 
 [Zum Seitenanfang ^](#openmeetings)

@@ -52,6 +52,7 @@ Der Assistent hängt einen Kursbaustein "Struktur" ans Ende des Kurses und legt 
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Wissensüberprüfung >](Course_Elements/Assessment/index.de.md)<br>
 [Kursbaustein "Checkliste" >](Course_Element_Checklist.de.md)<br>
 [Mitgliederverwaltung >](../learningresources/Members_management.de.md)<br>
 [Kursbausteine im Kurseditor >](General_Configuration_of_Course_Elements.de.md)<br>

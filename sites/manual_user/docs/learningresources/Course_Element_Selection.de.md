@@ -166,6 +166,7 @@ Betreuer:innen und Besitzer:innen haben die Möglichkeit, die von Teilnehmer:inn
 
 ## Weiterführende Informationen {: #further_information}
 
+[Andere >](Course_Elements/Other/index.de.md)<br>
 [Wie verwende ich den Kursbaustein Auswahl?](../../manual_how-to/course_element_selection/course_element_selection.de.md)<br>
 [Kursbaustein "Struktur"](../learningresources/Course_Element_Structure.de.md)
 

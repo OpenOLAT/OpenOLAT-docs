@@ -7,7 +7,7 @@ Name | Portfolio task
 ---------|----------
 Icon | :o_icon_o_ep_icon:
 Available since | Release 7.1 or earlier
-Functional group | Assessment
+Functional group | [Assessment](Course_Elements/Assessment/index.md)
 Purpose | Provision of a binder for each participant to work on
 Assessable | yes
 Specialty / Note |
@@ -171,7 +171,7 @@ In the list view, select the assignment in the selection field "Choose an assign
 
 ![Assignment with the attached document for download, below it the buttons "Add a new layout", "Link content" and "Import" for the answer](assets/course_element_portfolio_task_solve3d_v2_en.png){ class="shadow lightbox" title="Binder, entry of the assignment · 2026.11.02" }
 
-#### Example: Answer in a layout block {: #answer_layout_block}
+### Example: Answer in a layout block {: #answer_layout_block}
 
 In the following example, you answer the assignment in a layout block that you fill with your own content.
 
@@ -194,20 +194,20 @@ In the following example, you answer the assignment in a layout block that you f
 
 ![Dialog "Media Center" with "Choose video" and the open menu next to "Add video", where "Record video" lets you record your answer directly](assets/course_element_portfolio_task_solve3h_v2_en.png){ class="shadow lightbox" title="Media Center in an entry · 2026.11.02" }
 
-#### Example: Link content {: #reference_content}
+### Example: Link content {: #reference_content}
 
 If you have already created suitable content in another entry, reference it instead of creating it again. The entry then includes the content as a link. The button "Link content" is shown below the assignment as long as the entry has no content yet.
 
 ![Dialog "Link content" with your previous entries, one of which you add to the empty entry with "Select"](assets/course_element_portfolio_task_solve3i_v2_en.png){ class="shadow lightbox" title="Dialog Link content · 2026.11.02" }
 
 
-#### Example: Fill in a form {: #fill_in_form}
+### Example: Fill in a form {: #fill_in_form}
 
 If the portfolio task contains a form prepared by the author, fill it in directly in the entry. Click "Save" to keep your answers. The entry stays in the status "Draft" until you publish it.
 
 ![Completed form in an entry of the type "Form", with one rating per statement, below it the button "Save"](assets/course_element_portfolio_task_solve3j_v2_en.png){ class="shadow lightbox" title="Form in an entry · 2026.11.02" }
 
-#### How do I keep track of the editing status? {: #editing_status}
+### How do I keep track of the editing status? {: #editing_status}
 
 In both the "Overview" tab and the "Entries" tab, symbols and status show you how far you have got with the individual sections and entries.
 
@@ -295,6 +295,7 @@ You can find out how coaches comment on and assess a portfolio task on the page 
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Assessment >](Course_Elements/Assessment/index.md)<br>
 [Portfolio template: Creation >](Portfolio_template_Creation.md)<br>
 [How do I create a form learning resource? >](../../manual_how-to/create_a_form/create_a_form.md)<br>
 [Course elements at a glance >](Course_Elements/index.md)<br>

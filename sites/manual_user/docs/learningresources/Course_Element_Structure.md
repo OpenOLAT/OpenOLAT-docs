@@ -163,6 +163,7 @@ In conventional courses, you protect the course element "Structure" and thus its
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Knowledge transfer >](Course_Elements/Knowledge_Transfer/index.md)<br>
 [Evidence of Achievements >](../personal_menu/Evidence_of_Achievements.md)<br>
 [Members management >](Members_management.md)<br>
 [Course Reminders >](../learningresources/Course_Reminders.md)<br>

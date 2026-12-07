@@ -6,7 +6,7 @@ Name | Forum
 ---------|----------
 Icon | :o_icon_o_fo_icon:
 Verfügbar seit | Neuauflage mit Release 18.0
-Funktionsgruppe | Kommunikation und Kollaboration
+Funktionsgruppe | [Kommunikation und Kollaboration](Course_Elements/Communication_and_Collaboration/index.de.md)
 Verwendungszweck | Asynchrone Online-Diskussionen
 Bewertbar | nein
 Spezialität / Hinweis |
@@ -187,6 +187,7 @@ c) Die [Dateidiskussion](../learningresources/Course_Element_File_Dialog.de.md) 
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Kommunikation und Kollaboration >](Course_Elements/Communication_and_Collaboration/index.de.md)<br>
 [Rollen und Rechte: Welche Rollen gibt es? >](../basic_concepts/Roles/index.de.md)<br>
 [Modul Forum >](../../manual_admin/administration/Modules_Forum.de.md)<br>
 [Persönliche Konfiguration: Profil >](../personal_menu/Profile/index.de.md)<br>

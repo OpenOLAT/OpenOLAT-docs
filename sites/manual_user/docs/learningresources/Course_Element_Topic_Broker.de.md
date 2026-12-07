@@ -499,6 +499,7 @@ Erlauben die Kursbesitzer:innen das Zurückziehen, tragen Sie sich bis zur angez
 
 ## Weiterführende Informationen {: #further_information}
 
+[Verwaltung und Organisation >](Course_Elements/Administration_and_Organisation/index.de.md)<br>
 [Kursbaustein "Themenvergabe" >](../learningresources/Course_Element_Topic_Assignment.de.md)<br>
 [Kursbaustein "Einschreibung" >](../learningresources/Course_Element_Enrolment.de.md)<br>
 [Kursbaustein "Auswahl" >](../learningresources/Course_Element_Selection.de.md)<br>

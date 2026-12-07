@@ -23,6 +23,7 @@ You can search for an existing video or series directly in the search field by e
 
 ## Further information {: #further_information}
 
+[Knowledge transfer >](Course_Elements/Knowledge_Transfer/index.md)<br>
 [External Tools: Overview >](../../manual_admin/administration/External_Tools_-_Administration/index.md)<br>
 [Course Element "Video live stream" >](Course_Element_Video_Livestream.md)
 

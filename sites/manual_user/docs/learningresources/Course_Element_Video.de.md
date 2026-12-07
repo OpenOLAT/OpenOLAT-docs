@@ -67,6 +67,7 @@ Ein Video, das Sie mit dem Kursbaustein "Video" einbinden, ermöglicht im Gegens
 
 ## Weiterführende Informationen {: #further_information}
 
+[Wissensvermittlung >](Course_Elements/Knowledge_Transfer/index.de.md)<br>
 [Lernressource: Video >](../learningresources/Learning_resource_Video.de.md)<br>
 [Autorenbereich - Übersicht >](../area_modules/Authoring/index.de.md)<br>
 [Videos im Kursbaustein "HTML-Seite" >](../basic_concepts/Video_in_HTML_Pages.de.md)<br>

@@ -59,6 +59,7 @@ If the owner has activated the awarding of badges under `Course > Administration
 
 ## Further information {: #further_information}
 
-[Course element "Task" >](Course_Element_Task/index.md)<br>
+[Communication and collaboration >](Course_Elements/Communication_and_Collaboration/index.md)<br>
+[Course element "Task" >](Course_Element_Task/index.md)
 
 [To the top of the page ^](#participant_folder)

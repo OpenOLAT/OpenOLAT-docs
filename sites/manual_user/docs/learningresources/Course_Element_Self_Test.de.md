@@ -24,6 +24,7 @@ Eine umfangreichere Alternative zum Selbsttest ist der [Kursbaustein "Übung"](C
 
 ## Weiterführende Informationen {: #further_information}
 
+[Wissensüberprüfung >](Course_Elements/Assessment/index.de.md)<br>
 [Kursbaustein "Test" >](Course_Element_Test/index.de.md)<br>
 [Kurs-Administration: Archivierung & Reports >](Course_Archiving/index.de.md)<br>
 [Wie gehe ich vor, wenn ich einen Test erstelle? >](../../manual_how-to/test_creation_procedure/test_creation_procedure.de.md)<br>

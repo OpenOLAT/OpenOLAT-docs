@@ -128,6 +128,7 @@ Besitzer:innen des Kurses setzen eine Umfrage im Menü mit den drei Punkten des 
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Wissensüberprüfung >](Course_Elements/Assessment/index.de.md)<br>
 [Wie erstelle ich eine Formular-Lernressource? >](../../manual_how-to/create_a_form/create_a_form.de.md)<br>
 [Der Formulareditor >](Form_Editor/index.de.md)<br>
 [Formulare - Übersicht >](Form/index.de.md)<br>

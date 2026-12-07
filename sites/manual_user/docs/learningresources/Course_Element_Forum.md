@@ -6,7 +6,7 @@ Name | Forum
 ---------|----------
 Icon | :o_icon_o_fo_icon:
 Available since | New edition with release 18.0
-Functional group | Communication and collaboration
+Functional group | [Communication and collaboration](Course_Elements/Communication_and_Collaboration/index.md)
 Purpose | Asynchronous online discussions
 Assessable | no
 Specialty / Note |
@@ -188,6 +188,7 @@ c) The [File dialog](../learningresources/Course_Element_File_Dialog.md) combine
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Communication and collaboration >](Course_Elements/Communication_and_Collaboration/index.md)<br>
 [Roles and Rights: Which roles are available? >](../basic_concepts/Roles/index.md)<br>
 [Module Forum >](../../manual_admin/administration/Modules_Forum.md)<br>
 [Personal Configuration: Profile >](../personal_menu/Profile/index.md)<br>

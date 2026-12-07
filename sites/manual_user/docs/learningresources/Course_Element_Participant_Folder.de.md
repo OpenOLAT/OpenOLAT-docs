@@ -57,6 +57,7 @@ Wurde von dem/der Kursbesitzer:in unter `Kurs > Administration > Einstellungen >
 
 ## Weiterführende Informationen {: #further_information}
 
-[Kursbaustein "Aufgabe" >](Course_Element_Task/index.de.md)<br>
+[Kommunikation und Kollaboration >](Course_Elements/Communication_and_Collaboration/index.de.md)<br>
+[Kursbaustein "Aufgabe" >](Course_Element_Task/index.de.md)
 
 [Zum Seitenanfang ^](#participant_folder)

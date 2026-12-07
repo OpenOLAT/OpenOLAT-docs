@@ -36,6 +36,7 @@ All logged-in persons who see the podcast comment on the episodes and rate them 
 
 ## Further information {: #further_information}
 
+[Knowledge transfer >](Course_Elements/Knowledge_Transfer/index.md)<br>
 [Configure a podcast in the course element >](../learningresources/Podcast_Configuration.md)<br>
 [How do I create a podcast? >](../../manual_how-to/podcast/podcast.md)<br>
 [Course elements at a glance >](Course_Elements/index.md)<br>

@@ -165,6 +165,7 @@ In herkömmlichen Kursen schützen Sie den Kursbaustein "Struktur" und damit sei
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Wissensvermittlung >](Course_Elements/Knowledge_Transfer/index.de.md)<br>
 [Leistungsnachweise >](../personal_menu/Evidence_of_Achievements.de.md)<br>
 [Mitgliederverwaltung >](Members_management.de.md)<br>
 [Erinnerungen >](../learningresources/Course_Reminders.de.md)<br>

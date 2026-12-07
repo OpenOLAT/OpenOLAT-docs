@@ -53,6 +53,7 @@ Owners and coaches also see the tab "Statistic". Under "Broadcast live streams" 
 
 ## Further information {: #further_information}
 
+[Knowledge transfer >](Course_Elements/Knowledge_Transfer/index.md)<br>
 [Course elements at a glance >](Course_Elements/index.md)<br>
 [Course Element "Opencast" >](Course_Element_Opencast.md)<br>
 [Course Element "Calendar" >](Course_Element_Calendar.md)<br>

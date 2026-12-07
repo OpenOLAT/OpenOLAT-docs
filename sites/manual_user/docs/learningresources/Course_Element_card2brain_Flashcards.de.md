@@ -37,6 +37,7 @@ Diese Einstellung können Sie im OpenOlat vornehmen. Nachdem Sie den Kurs publiz
 
 ## Weiterführende Informationen {: #further_information}
 
+[Wissensvermittlung >](Course_Elements/Knowledge_Transfer/index.de.md)<br>
 [card2brain >](http://card2brain.ch/info/contact)<br>
 [www.card2brain.ch >](http://www.card2brain.ch)
 

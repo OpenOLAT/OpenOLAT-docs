@@ -45,6 +45,7 @@ Mit der Option "Einschreibung durch Benutzer:innen" tragen sich alle Teilnehmend
 
 ## Weiterführende Informationen {: #further_information}
 
+[Kommunikation und Kollaboration >](Course_Elements/Communication_and_Collaboration/index.de.md)<br>
 [vitero GmbH](http://www.vitero.de/)<br>
 [Kursbausteine im Überblick >](Course_Elements/index.de.md)<br>
 [Kursbaustein "BigBlueButton" >](bigbluebutton/index.de.md)

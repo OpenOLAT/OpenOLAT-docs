@@ -7,7 +7,7 @@ Name | Portfolioaufgabe
 ---------|----------
 Icon | :o_icon_o_ep_icon:
 Verfügbar seit | Release 7.1 oder früher
-Funktionsgruppe | Wissensüberprüfung
+Funktionsgruppe | [Wissensüberprüfung](Course_Elements/Assessment/index.de.md)
 Verwendungszweck | Bereitstellung einer Mappe für jede Teilnehmer:in zur Bearbeitung
 Bewertbar | ja
 Spezialität / Hinweis |
@@ -176,7 +176,7 @@ In der Listenansicht wählen Sie die Aufgabe im Auswahlfeld "Wählen Sie eine Au
 
 ![Aufgabenstellung mit dem angehängten Dokument zum Herunterladen, darunter die Schaltflächen "Neues Layout einfügen", "Inhalt referenzieren" und "Importieren" für die Antwort](assets/course_element_portfolio_task_solve3d_v2_de.png){ class="shadow lightbox" title="Mappe, Eintrag zur Aufgabe · 2026.11.02" }
 
-#### Beispiel: Antwort in einem Layout-Block {: #answer_layout_block}
+### Beispiel: Antwort in einem Layout-Block {: #answer_layout_block}
 
 Im folgenden Beispiel beantworten Sie die Aufgabe in einem Layout-Block, den Sie mit eigenen Inhalten füllen.
 
@@ -199,20 +199,20 @@ Im folgenden Beispiel beantworten Sie die Aufgabe in einem Layout-Block, den Sie
 
 ![Dialog "Media Center" mit "Video auswählen" und dem geöffneten Menü neben "Video hinzufügen", in dem Sie mit "Video aufzeichnen" Ihre Antwort direkt aufnehmen](assets/course_element_portfolio_task_solve3h_v2_de.png){ class="shadow lightbox" title="Media Center in einem Eintrag · 2026.11.02" }
 
-#### Beispiel: Inhalt referenzieren {: #reference_content}
+### Beispiel: Inhalt referenzieren {: #reference_content}
 
 Haben Sie einen passenden Inhalt bereits in einem anderen Eintrag erstellt, referenzieren Sie ihn, statt ihn neu zu erstellen. Der Eintrag bindet den Inhalt dann als Verweis ein. Die Schaltfläche "Inhalt referenzieren" steht unter der Aufgabe, solange der Eintrag noch keinen Inhalt enthält.
 
 ![Dialog "Inhalt referenzieren" mit Ihren bisherigen Einträgen, von denen Sie einen mit "Auswählen" in den leeren Eintrag einbinden](assets/course_element_portfolio_task_solve3i_v2_de.png){ class="shadow lightbox" title="Dialog Inhalt referenzieren · 2026.11.02" }
 
 
-#### Beispiel: Formular ausfüllen {: #fill_in_form}
+### Beispiel: Formular ausfüllen {: #fill_in_form}
 
 Enthält die Portfolioaufgabe ein Formular, das die Autor:in vorbereitet hat, füllen Sie es direkt im Eintrag aus. Mit "Speichern" sichern Sie Ihre Antworten. Der Eintrag bleibt im Status "Entwurf", bis Sie ihn publizieren.
 
 ![Ausgefülltes Formular in einem Eintrag vom Typ "Formular", je Aussage eine Einschätzung von "trifft gar nicht zu" bis "trifft voll zu", darunter der Button "Speichern"](assets/course_element_portfolio_task_solve3j_v2_de.png){ class="shadow lightbox" title="Formular in einem Eintrag · 2026.11.02" }
 
-#### Wie behalte ich die Übersicht über den Bearbeitungsstand? {: #editing_status}
+### Wie behalte ich die Übersicht über den Bearbeitungsstand? {: #editing_status}
 
 Sowohl im Tab "Überblick" als auch im Tab "Einträge" zeigen Ihnen Symbole und Status, wie weit Sie mit den einzelnen Bereichen und Einträgen sind.
 
@@ -306,6 +306,7 @@ Wie Betreuer:innen eine Portfolioaufgabe kommentieren und bewerten, erfahren Sie
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Wissensüberprüfung >](Course_Elements/Assessment/index.de.md)<br>
 [Portfoliovorlage: Erstellung >](Portfolio_template_Creation.de.md)<br>
 [Wie erstelle ich eine Formular-Lernressource? >](../../manual_how-to/create_a_form/create_a_form.de.md)<br>
 [Kursbausteine im Überblick >](Course_Elements/index.de.md)<br>

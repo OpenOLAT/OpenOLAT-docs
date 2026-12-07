@@ -249,6 +249,7 @@ In the tab "Participants", owners and coaches of the course see the results of e
 
 ## Further information {: #further_information}
 
+[Assessment >](Course_Elements/Assessment/index.md)<br>
 [Learning resource: Video >](../../manual_user/learningresources/Learning_resource_Video.md)<br>
 [Course elements at a glance >](Course_Elements/index.md)<br>
 [Course Element "Video" >](../../manual_user/learningresources/Course_Element_Video.md)<br>

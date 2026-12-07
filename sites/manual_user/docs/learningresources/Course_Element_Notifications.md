@@ -71,6 +71,7 @@ This way, an announcement that only concerns the course goes with "All course pa
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Administration and organisation >](Course_Elements/Administration_and_Organisation/index.md)<br>
 [Subscriptions >](../personal_menu/Subscriptions.md)<br>
 [Toolbar >](Course_Settings_Toolbar.md)
 
