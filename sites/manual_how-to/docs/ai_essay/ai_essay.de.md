@@ -3,7 +3,7 @@
 ??? abstract "Ziel und Inhalt dieser Anleitung"
 
     Sie möchten Lernenden eine offene Frage stellen und ihnen sofort eine Rückmeldung geben, ohne jede Antwort selbst zu lesen?<br>
-    Die folgende Anleitung zeigt, wie Sie eine Freitextfrage anlegen, das Bewertungskit für die KI füllen und das Ergebnis vor dem Einsatz prüfen.
+    Die folgende Anleitung zeigt, wie Sie eine Freitextfrage anlegen, das Bewertungs-Kit für die KI füllen und das Ergebnis vor dem Einsatz prüfen.
 
 ??? abstract "Zielgruppe"
 
@@ -27,10 +27,10 @@ OpenOlat benennt die Funktion für jede Rolle mit dem Wort, das zu ihrer Aufgabe
 
 | Ziel | Wer | Wo | Wort in der Oberfläche |
 |---|---|---|---|
-| Das [Bewertungskit](#grading_kit) füllen: die Angaben, an denen die KI eine Antwort misst | Autor:in | Tab der Freitextfrage | "KI-Feedback" |
+| Das [Bewertungs-Kit](#grading_kit) füllen: die Angaben, an denen die KI eine Antwort misst | Autor:in | Tab der Freitextfrage | "KI-Feedback" |
 | Die Prüfung der Antwort durch die KI erlauben oder ablehnen | Lernende | Dialog beim Start des Quiz | "KI-Korrektur" |
 | Die Rückmeldung der KI auf die Antwort erhalten | Lernende | Hinweis während der KI-Korrektur<br>Block unter der Antwort | "Wartet auf KI-Korrektur"<br>"KI-Feedback" |
-| Festlegen, wie viele Freitextfragen die KI erzeugt, jede mit vorgefülltem Bewertungskit | Autor:in | Dialog "Importieren" im Content Editor<br>Dialog "KI-Fragen" im Fragenpool | "Essay-Frage mit KI-Korrektur"<br>"Essay-Fragen mit KI-Korrektur" |
+| Festlegen, wie viele Freitextfragen die KI erzeugt, jede mit vorgefülltem Bewertungs-Kit | Autor:in | Dialog "Importieren" im Content Editor<br>Dialog "KI-Fragen" im Fragenpool | "Essay-Frage mit KI-Korrektur"<br>"Essay-Fragen mit KI-Korrektur" |
 
 !!! info "frentix-Kund:innen"
 
@@ -94,9 +94,9 @@ Details zu diesen Feldern beschreibt [Externe Werkzeuge: KI-Modul](../../manual_
 
 ---
 
-## Schritt 2: Das Bewertungskit füllen {: #grading_kit}
+## Schritt 2: Das Bewertungs-Kit füllen {: #grading_kit}
 
-Das Bewertungskit im Tab **"KI-Feedback"** legt fest, woran die KI die Antworten misst. Erst mit gespeichertem Bewertungskit erhalten Lernende zu dieser Frage ein KI-Feedback. Dafür nutzt die KI den Quelltext-Auszug, die Musterantwort, die Schlüsselpunkte, die Bewertungskriterien, die Korrekturhinweise, den Schwierigkeitsgrad und die Sprache. Lernziel und Bloom-Stufe halten fest, was die Frage prüft, und beschreiben sie so für Sie und Ihre Kolleg:innen.
+Das Bewertungs-Kit im Tab **"KI-Feedback"** legt fest, woran die KI die Antworten misst. Erst mit gespeichertem Bewertungs-Kit erhalten Lernende zu dieser Frage ein KI-Feedback. Dafür nutzt die KI den Quelltext-Auszug, die Musterantwort, die Schlüsselpunkte, die Bewertungskriterien, die Korrekturhinweise, den Schwierigkeitsgrad und die Sprache. Lernziel und Bloom-Stufe halten fest, was die Frage prüft, und beschreiben sie so für Sie und Ihre Kolleg:innen.
 
 Fünf Angaben sind Pflicht und mit einem Stern markiert:
 
@@ -122,14 +122,14 @@ Die übrigen Felder sind optional:
 * **"Bewertungskriterien"**: Benannte Kriterien mit Beschreibung, Gewicht und dem Bereich "Inhalt" oder "Sprache". Der Bereich zeigt der KI, ob das Kriterium den Inhalt oder die Sprache der Antwort betrifft. Sind Zeilen ausgefüllt, muss auch hier die Summe der Gewichte 1.0 ergeben.
 ![Zwei Bewertungskriterien: Fachliche Richtigkeit mit Gewicht 0.7 im Bereich Inhalt und Klare Sprache mit Gewicht 0.3 im Bereich Sprache](assets/ai_essay_grading_kit_rubric_v1_de.png){ class="shadow lightbox" title="Abschnitt Bewertungskriterien im Tab KI-Feedback" }
 
-* **"Häufige Missverständnisse"**: Typische Falsch-Annahmen zur Frage, als Merkliste im Bewertungskit. Beim Erzeugen von Fragen füllt die KI sie vor. Soll das KI-Feedback auf eine Falsch-Annahme eingehen, nennen Sie sie zusätzlich in den Korrekturhinweisen.
+* **"Häufige Missverständnisse"**: Typische Falsch-Annahmen zur Frage, als Merkliste im Bewertungs-Kit. Beim Erzeugen von Fragen füllt die KI sie vor. Soll das KI-Feedback auf eine Falsch-Annahme eingehen, nennen Sie sie zusätzlich in den Korrekturhinweisen.
 ![Zwei Falsch-Annahmen erfasst, darüber ein einzelner Schlüsselpunkt mit Gewicht 1.0 und Schwierigkeitsgrad 5](assets/ai_essay_grading_kit_misconceptions_v1_de.png){ class="shadow lightbox" title="Abschnitt Häufige Missverständnisse im Tab KI-Feedback" }
 
 Eine weitere Zeile fügen Sie mit "Schlüsselpunkt hinzufügen", "Kriterium hinzufügen" oder, bei den häufigen Missverständnissen, mit "Typischen Fehler hinzufügen" an, "Entfernen" löscht eine Zeile.
 
-Duplizieren Sie eine Frage im Quiz, erhält die Kopie kein Bewertungskit. Füllen Sie es bei der Kopie neu aus.
+Duplizieren Sie eine Frage im Quiz, erhält die Kopie kein Bewertungs-Kit. Füllen Sie es bei der Kopie neu aus.
 
-Speichern Sie das Bewertungskit mit "Speichern". Lässt sich das Bewertungskit nicht speichern, zeigt OpenOlat den Fehler direkt am Feld oder an der Zeile der Tabelle. Ergeben die Gewichte nicht 1.0, steht die Meldung "Summe der Gewichte muss 1.0 ergeben (±0.01)." beim Gewicht der ersten Zeile.
+Speichern Sie das Bewertungs-Kit mit "Speichern". Lässt sich das Bewertungs-Kit nicht speichern, zeigt OpenOlat den Fehler direkt am Feld oder an der Zeile der Tabelle. Ergeben die Gewichte nicht 1.0, steht die Meldung "Summe der Gewichte muss 1.0 ergeben (±0.01)." beim Gewicht der ersten Zeile.
 
 [Zum Seitenanfang ^](#ai_essay)
 
@@ -137,7 +137,7 @@ Speichern Sie das Bewertungskit mit "Speichern". Lässt sich das Bewertungskit n
 
 ## Schritt 3: Das Feedback testen {: #test_feedback}
 
-Prüfen Sie das Bewertungskit, bevor Sie den Kurs publizieren und Lernende die Frage sehen.
+Prüfen Sie das Bewertungs-Kit, bevor Sie den Kurs publizieren und Lernende die Frage sehen.
 
 1. Klicken Sie im Tab "KI-Feedback" auf **"Feedback testen"**.
 2. Geben Sie eine Beispielantwort ein, am besten eine bewusst unvollständige.
@@ -145,7 +145,7 @@ Prüfen Sie das Bewertungskit, bevor Sie den Kurs publizieren und Lernende die F
 
 Die Vorschau zeigt unter "Bewertungssignale", wie die KI die Antwort liest.
 
-![Bewertungskit, Beispielantwort und die inhaltlichen Signale: drei abgedeckte Schlüsselpunkte, keine fehlenden, Roter Faden, Argumentation und Relevanz](assets/ai_essay_test_feedback_v1_de.png){ class="shadow lightbox" title="Dialog KI-Feedback testen" }
+![Bewertungs-Kit, Beispielantwort und die inhaltlichen Signale: drei abgedeckte Schlüsselpunkte, keine fehlenden, Roter Faden, Argumentation und Relevanz](assets/ai_essay_test_feedback_v1_de.png){ class="shadow lightbox" title="Dialog KI-Feedback testen" }
 
 * **"Inhaltliche Signale"**: abgedeckte und fehlende Schlüsselpunkte, dazu "Roter Faden", "Argumentation" und "Relevanz".
 * **"Sprachliche Signale"**: "Grammatik" und "Rechtschreibung".
@@ -162,11 +162,11 @@ Weicht das Feedback von Ihrer Erwartung ab, schärfen Sie die Musterantwort, die
 
 ---
 
-## Drei Beispiele für Fragen und Bewertungskits {: #examples}
+## Drei Beispiele für Fragen und Bewertungs-Kits {: #examples}
 
-Die Angaben im Bewertungskit richten sich nach dem Anspruch der Frage. Drei Muster:
+Die Angaben im Bewertungs-Kit richten sich nach dem Anspruch der Frage. Drei Muster:
 
-| Frage | Bloom-Stufe | Schwierigkeit | Schwerpunkt im Bewertungskit |
+| Frage | Bloom-Stufe | Schwierigkeit | Schwerpunkt im Bewertungs-Kit |
 |---|---|---|---|
 | "Erklären Sie in eigenen Worten, wie Wasser aus dem Meer in eine Wolke gelangt." | Verstehen | 2 | Drei Schlüsselpunkte mit den Gewichten 0.4, 0.3 und 0.3, Musterantwort, die genau diese drei Punkte enthält |
 | "In einer Region fällt drei Wochen lang kein Regen. Erklären Sie, welche Folgen für Boden und Flüsse zu erwarten sind." | Anwenden | 3 | Zwei Bewertungskriterien: "Fachliche Richtigkeit" im Bereich Inhalt mit 0.7, "Klare Sprache" im Bereich Sprache mit 0.3 |
@@ -195,7 +195,7 @@ Der Block beginnt mit der **"Beurteilung"** in fünf Stufen: "sehr gut", "gut", 
 
 Die Beurteilung ist eine Einschätzung der KI für die Lernenden. Auf der Ergebnisseite des Quiz zählt eine Freitextantwort als korrekt, wenn die KI ihren Erfüllungsgrad auf mindestens 50 Prozent schätzt. Punkte vergibt das Quiz dabei nicht.
 
-OpenOlat erkennt die Sprache der Antwort und vergleicht sie mit dem Feld "Sprache (BCP-47)" im Bewertungskit. Weicht sie ab, zeigt der Block "KI-Feedback" den Hinweis "Die Sprache deiner Antwort scheint nicht der erwarteten Sprache zu entsprechen." Die KI bewertet die Antwort trotzdem.
+OpenOlat erkennt die Sprache der Antwort und vergleicht sie mit dem Feld "Sprache (BCP-47)" im Bewertungs-Kit. Weicht sie ab, zeigt der Block "KI-Feedback" den Hinweis "Die Sprache deiner Antwort scheint nicht der erwarteten Sprache zu entsprechen." Die KI bewertet die Antwort trotzdem.
 
 Unter **"Detailliertes Feedback"** lassen sich weitere Abschnitte aufklappen: "Was gut gelungen ist", "Was fehlt noch" und "Nächster Schritt", dazu die abgedeckten und fehlenden Punkte sowie Rückmeldungen zu Grammatik und Rechtschreibung.
 
@@ -220,11 +220,11 @@ Statt die Frage von Hand zu schreiben, lassen Sie sie aus einem Lerntext erzeuge
 
 6. Starten Sie den Import mit "Importieren". Die Generierung läuft im Hintergrund und kann eine Minute dauern. OpenOlat übernimmt den Lerntext als Inhalt auf die Seite und fügt die Fragen direkt danach als Quiz-Element an.
 
-Die KI füllt das Bewertungskit der erzeugten Fragen vor. Prüfen Sie jede Frage inhaltlich und schärfen Sie das Bewertungskit im Tab "KI-Feedback" nach.
+Die KI füllt das Bewertungs-Kit der erzeugten Fragen vor. Prüfen Sie jede Frage inhaltlich und schärfen Sie das Bewertungs-Kit im Tab "KI-Feedback" nach.
 
-Freitextfragen und ihr Bewertungskit schreibt die KI in der Sprache Ihrer Benutzeroberfläche. Liegt Ihr Lerntext in einer anderen Sprache vor, stellen Sie vor dem Erzeugen die Sprache in Ihren [persönlichen Einstellungen](../../manual_user/personal_menu/Settings.de.md#language) auf die Sprache des Lerntexts um. Haben Sie die Fragen schon erzeugt, prüfen Sie im Tab "KI-Feedback" das Feld "Sprache (BCP-47)" und passen Sie die Texte des Bewertungskits an, auch den Quelltext-Auszug.
+Freitextfragen und ihr Bewertungs-Kit schreibt die KI in der Sprache Ihrer Benutzeroberfläche. Liegt Ihr Lerntext in einer anderen Sprache vor, stellen Sie vor dem Erzeugen die Sprache in Ihren [persönlichen Einstellungen](../../manual_user/personal_menu/Settings.de.md#language) auf die Sprache des Lerntexts um. Haben Sie die Fragen schon erzeugt, prüfen Sie im Tab "KI-Feedback" das Feld "Sprache (BCP-47)" und passen Sie die Texte des Bewertungs-Kits an, auch den Quelltext-Auszug.
 
-Fragen aus einem Lerntext erzeugen Sie auch im [Fragenpool](../../manual_user/area_modules/Question_Bank_Create_Questions.de.md#create_with_AI) über den Button "KI-Fragen". Die Anzahl der Freitextfragen legen Sie dort im Feld "Essay-Fragen mit KI-Korrektur" fest; der Dialog schlägt sie nach der Länge des Lerntexts vor. Im Fragenpool erzeugte Fragen erhalten den Status "Review", wenn der [Beurteilungsprozess](../../manual_user/area_modules/Question_Bank_Review_Process.de.md) ausgeschaltet ist, und "KI-Draft", wenn er eingeschaltet ist. In ein Quiz übernehmen Sie sie im Bearbeitungsmodus der Seite über das Menü des Quiz-Elements: `Weitere Aktionen > Fragen aus Pool importieren`. Das Bewertungskit kommt mit.
+Fragen aus einem Lerntext erzeugen Sie auch im [Fragenpool](../../manual_user/area_modules/Question_Bank_Create_Questions.de.md#create_with_AI) über den Button "KI-Fragen". Die Anzahl der Freitextfragen legen Sie dort im Feld "Essay-Fragen mit KI-Korrektur" fest; der Dialog schlägt sie nach der Länge des Lerntexts vor. Im Fragenpool erzeugte Fragen erhalten den Status "Review", wenn der [Beurteilungsprozess](../../manual_user/area_modules/Question_Bank_Review_Process.de.md) ausgeschaltet ist, und "KI-Draft", wenn er eingeschaltet ist. In ein Quiz übernehmen Sie sie im Bearbeitungsmodus der Seite über das Menü des Quiz-Elements: `Weitere Aktionen > Fragen aus Pool importieren`. Das Bewertungs-Kit kommt mit.
 
 [Zum Seitenanfang ^](#ai_essay)
 

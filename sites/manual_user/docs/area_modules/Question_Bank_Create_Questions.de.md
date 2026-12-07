@@ -51,13 +51,13 @@ Prüfen Sie jede erzeugte Frage auf inhaltliche Korrektheit, bevor Sie sie einse
 
 ## KI-Feedback einer Freitextfrage bearbeiten [:octicons-tag-16:{ title="ab Release 21.0 (OO-9498)" }](https://track.frentix.com/issue/OO-9498){:target="_blank"} {: #ai_grading}
 
-Bei Freitextfragen mit KI-Korrektur legt ein Bewertungskit fest, wie die KI die Antworten im Quiz einer Seite einschätzt. Die KI füllt dieses Bewertungskit bei der Generierung vor, auch das Lernziel und den Quelltext-Auszug; die Lernziele aus dem Dialog "KI-Fragen" lenken dabei, welche Lernziele sie einträgt. Sie können es in der [Detailansicht](Item_Detailed_View.de.md) der Frage im Tab "KI-Feedback" von Hand anpassen. Der Tab erscheint auch bei einer selbst erstellten Freitextfrage. So bauen Sie das Bewertungskit von Anfang an selbst auf.
+Bei Freitextfragen mit KI-Korrektur legt ein Bewertungs-Kit fest, wie die KI die Antworten im Quiz einer Seite einschätzt. Die KI füllt dieses Bewertungs-Kit bei der Generierung vor, auch das Lernziel und den Quelltext-Auszug; die Lernziele aus dem Dialog "KI-Fragen" lenken dabei, welche Lernziele sie einträgt. Sie können es in der [Detailansicht](Item_Detailed_View.de.md) der Frage im Tab "KI-Feedback" von Hand anpassen. Der Tab erscheint auch bei einer selbst erstellten Freitextfrage. So bauen Sie das Bewertungs-Kit von Anfang an selbst auf.
 
 !!! info "Wichtig"
 
     OpenOlat zeigt den Tab "KI-Feedback", sobald in der System-Administration im [KI-Modul](../../manual_admin/administration/External_Tools_AI.de.md) die KI-Funktion "Essay Bewertung" aktiviert und mit einem KI-Anbieter und einem Sprachmodell konfiguriert ist: `Administration > Externe Werkzeuge > KI-Modul > Tab "KI-Funktionen"`. Für die Aktivierung wenden Sie sich an Ihre Organisation.
 
-Erzeugte Freitextfragen und ihr Bewertungskit schreibt die KI in der Sprache Ihrer Benutzeroberfläche. Liegt Ihr Lerntext in einer anderen Sprache vor, stellen Sie vor dem Erzeugen die Sprache in Ihren [persönlichen Einstellungen](../personal_menu/Settings.de.md#language) auf die Sprache des Lerntexts um. Haben Sie die Fragen schon erzeugt, prüfen Sie im Tab "KI-Feedback" das Feld "Sprache (BCP-47)" und passen Sie die Texte des Bewertungskits an, auch den Quelltext-Auszug.
+Erzeugte Freitextfragen und ihr Bewertungs-Kit schreibt die KI in der Sprache Ihrer Benutzeroberfläche. Liegt Ihr Lerntext in einer anderen Sprache vor, stellen Sie vor dem Erzeugen die Sprache in Ihren [persönlichen Einstellungen](../personal_menu/Settings.de.md#language) auf die Sprache des Lerntexts um. Haben Sie die Fragen schon erzeugt, prüfen Sie im Tab "KI-Feedback" das Feld "Sprache (BCP-47)" und passen Sie die Texte des Bewertungs-Kits an, auch den Quelltext-Auszug.
 
 OpenOlat benennt diese Funktion für jede Rolle mit dem Wort, das zu ihrer Aufgabe passt: "Essay Bewertung" für die Systemadministration, "KI-Feedback" im Tab der Frage für Autor:innen, "KI-Korrektur" im Dialog, in dem Lernende die Prüfung ihrer Antwort erlauben. Beim Erzeugen legen Sie im Feld "Essay-Fragen mit KI-Korrektur" fest, wie viele Freitextfragen entstehen. Welches Ziel wer wo unter welchem Wort erreicht, zeigt die Tabelle im Abschnitt [Was das KI-Feedback leistet](../../manual_how-to/ai_essay/ai_essay.de.md#concept) der Anleitung zum KI-Feedback.
 
@@ -72,17 +72,17 @@ Fünf Angaben sind Pflicht und tragen einen Stern: "Lernziel", "Quelltext-Auszug
 * **"Schwierigkeitsgrad (1–5)"**: der Anspruch, den die KI beim Beurteilen anlegt, von 1 (sehr leicht) bis 5 (sehr schwer).
 * **"Schlüsselpunkte"**: was eine gute Antwort enthalten muss, je mit einer Beschreibung, einem Gewicht von 0.0 bis 1.0 und der Markierung "erforderlich".
 * **"Bewertungskriterien"**: nach welchen Gesichtspunkten die KI die Antwort beurteilt, je mit "Name", "Beschreibung", einem "Bereich" ("Inhalt" oder "Sprache") und einem Gewicht.
-* **"Häufige Missverständnisse"**: typische Falsch-Annahmen zur Frage, als Merkliste im Bewertungskit. Soll das KI-Feedback auf eine Falsch-Annahme eingehen, nennen Sie sie zusätzlich in den Korrekturhinweisen.
+* **"Häufige Missverständnisse"**: typische Falsch-Annahmen zur Frage, als Merkliste im Bewertungs-Kit. Soll das KI-Feedback auf eine Falsch-Annahme eingehen, nennen Sie sie zusätzlich in den Korrekturhinweisen.
 
 Eine Zeile gilt als ausgefüllt, sobald ihre Beschreibung, bei Bewertungskriterien ihr Name, eingetragen ist. Sind bei den Schlüsselpunkten oder den Bewertungskriterien Zeilen ausgefüllt, muss die Summe der Gewichte je Tabelle 1.0 ergeben. Den Hinweis dazu zeigt OpenOlat unter beiden Tabellen.
 
-Lässt sich das Bewertungskit nicht speichern, zeigt OpenOlat den Fehler direkt am Feld oder an der Zeile der Tabelle. Ergeben die Gewichte nicht 1.0, steht die Meldung "Summe der Gewichte muss 1.0 ergeben (±0.01)." beim Gewicht der ersten Zeile.
+Lässt sich das Bewertungs-Kit nicht speichern, zeigt OpenOlat den Fehler direkt am Feld oder an der Zeile der Tabelle. Ergeben die Gewichte nicht 1.0, steht die Meldung "Summe der Gewichte muss 1.0 ergeben (±0.01)." beim Gewicht der ersten Zeile.
 
-Mit dem Button "Feedback testen" geben Sie eine Beispielantwort ein und sehen in der Vorschau, welches KI-Feedback Lernende erhalten würden. Die Vorschau schreibt das Feedback in der Sprache aus dem Feld "Sprache (BCP-47)". So lässt sich das Bewertungskit vor dem Einsatz feinjustieren.
+Mit dem Button "Feedback testen" geben Sie eine Beispielantwort ein und sehen in der Vorschau, welches KI-Feedback Lernende erhalten würden. Die Vorschau schreibt das Feedback in der Sprache aus dem Feld "Sprache (BCP-47)". So lässt sich das Bewertungs-Kit vor dem Einsatz feinjustieren.
 
 !!! info "Wo Lernende das KI-Feedback erhalten"
 
-    Das Bewertungskit wirkt ausschliesslich im [Quiz-Element einer Seite](../basic_concepts/Content_Editor/Editor_Quiz.de.md#ai_feedback). Fügen Sie die Freitextfrage dort im Menü "Weitere Aktionen" (3-Punkte-Symbol) des Quiz-Elements mit "Fragen aus Pool importieren" ein. In den Kursbausteinen "Test" und "Selbsttest" wird das Bewertungskit nicht ausgeführt. Dort bleibt die Freitextantwort der manuellen Korrektur im Bewertungswerkzeug vorbehalten.
+    Das Bewertungs-Kit wirkt ausschliesslich im [Quiz-Element einer Seite](../basic_concepts/Content_Editor/Editor_Quiz.de.md#ai_feedback). Fügen Sie die Freitextfrage dort im Menü "Weitere Aktionen" (3-Punkte-Symbol) des Quiz-Elements mit "Fragen aus Pool importieren" ein. In den Kursbausteinen "Test" und "Selbsttest" wird das Bewertungs-Kit nicht ausgeführt. Dort bleibt die Freitextantwort der manuellen Korrektur im Bewertungswerkzeug vorbehalten.
 
 [Zum Seitenanfang ^](#create_questions)
 

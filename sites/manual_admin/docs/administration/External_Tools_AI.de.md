@@ -60,27 +60,22 @@ Wenn Sie die KI-Modelle von OpenAI benutzen wollen, hinterlegen Sie hier Ihren A
 
 #### Generischer KI-Anbieter {: #ai_provider_generic}
 
-In diesem Abschnitt konfigurieren Sie einen generischen OpenAI-kompatiblen KI-Anbieter, zum Beispiel vLLM, Ollama, LiteLLM oder NeuralMagic.
-
-Dafür stehen folgende Felder zur Verfügung:
-
-* **"Anbietername"**: der Name, unter dem der Anbieter in den KI-Funktionen zur Auswahl steht.
-* **"Basis-URL"**: die Adresse der OpenAI-kompatiblen Schnittstelle, zum Beispiel `https://mein-server:8000/v1/`.
-* **"API-Schlüssel (optional)"**: nur nötig, wenn der Server eine Authentifizierung verlangt.
-* **"Verfügbare Modelle"**: komma-getrennte Liste der Modellnamen auf diesem Server. Nötig, wenn die Modelle nicht automatisch erkennbar sind.
-
-Mit dem Button "Verbindung prüfen" testen Sie die Erreichbarkeit des Servers.
+Im Tab "KI-Anbieter" konfigurieren Sie auch einen generischen OpenAI-kompatiblen KI-Anbieter, zum Beispiel vLLM, Ollama, LiteLLM oder NeuralMagic. Dafür stehen folgende Felder zur Verfügung:<br>
+**"Anbietername"**: der Name, unter dem der Anbieter in den KI-Funktionen zur Auswahl steht.<br>
+**"Basis-URL"**: die Adresse der OpenAI-kompatiblen Schnittstelle, zum Beispiel `https://mein-server:8000/v1/`.<br>
+**"API-Schlüssel (optional)"**: nur nötig, wenn der Server eine Authentifizierung verlangt.<br>
+**"Verfügbare Modelle"**: komma-getrennte Liste der Modellnamen auf diesem Server. OpenOlat fragt die Modelle zuerst beim Server ab und nimmt diese Liste, wenn der Server keine liefert.<br>
+Nach dem Speichern testen Sie mit dem Button "Verbindung prüfen" die Erreichbarkeit des Servers.
 
 
 #### ONNX Einbettungsmodell [:octicons-tag-16:{ title="ab Release 21.0 (OO-9428)" }](https://track.frentix.com/issue/OO-9428){:target="_blank"} {: #onnx_embedding_model}
 
+Soll die Taxonomie-Zuordnung (Embeddings) ohne externen KI-Anbieter laufen, setzen Sie ein ONNX Einbettungsmodell ein: OpenOlat lädt es aus einem Modellverzeichnis auf dem eigenen Server, braucht keinen API Schlüssel, und kein Text verlässt den Server.<br>
+Sobald im Modellverzeichnis ein Modell liegt, zeigt die System-Administration unter `Administration > Externe Werkzeuge > KI-Modul` im Tab "KI-Anbieter" den Abschnitt "ONNX Einbettungsmodell" mit den erkannten Modellen. Dort erkennt "Neu einlesen" neu abgelegte Modelle, und "Validieren" prüft, ob jedes Modell korrekt geladen wird. Im Tab "KI-Funktionen" wählen Sie danach bei der Taxonomie-Zuordnung (Embeddings) den Anbieter "Local ONNX" und das Einbettungsmodell, siehe [Modul Taxonomie: Automatische Zuordnung per KI](Modules_Taxonomy.de.md#ai_matching).
+
 !!! info "frentix-Kund:innen"
 
-    Das Modellverzeichnis und die Dateien darin sind Teil der Serverkonfiguration. Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Änderung.
-
-Soll die Taxonomie-Zuordnung (Embeddings) ohne externen KI-Anbieter laufen, setzen Sie ein ONNX Einbettungsmodell ein: OpenOlat lädt es aus einem Modellverzeichnis auf dem eigenen Server, braucht keinen API Schlüssel, und kein Text verlässt den Server.
-
-Sobald im Modellverzeichnis ein Modell liegt, zeigt die System-Administration unter `Administration > Externe Werkzeuge > KI-Modul` im Tab "KI-Anbieter" den Abschnitt "ONNX Einbettungsmodell" mit den erkannten Modellen. Dort erkennt "Neu einlesen" neu abgelegte Modelle, und "Validieren" prüft, ob jedes Modell korrekt geladen wird. Im Tab "KI-Funktionen" wählen Sie danach bei der Taxonomie-Zuordnung (Embeddings) den Anbieter "Local ONNX" und das Einbettungsmodell, siehe [Modul Taxonomie: Automatische Zuordnung per KI](Modules_Taxonomy.de.md#ai_matching).
+    Das Modellverzeichnis und die Dateien darin sind Teil der Serverkonfiguration. Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Änderung am Modellverzeichnis.
 
 [Zum Seitenanfang ^](#ai)
 
@@ -121,42 +116,53 @@ Zu jeder Funktion ausser der Taxonomie-Zuordnung zeigt der Link "Test ausführen
 ![Zum Eingabebild erzeugt die KI Titel, Beschreibung, Alt-Text und mehrere Tags.](assets/admin_external_tools_ai_functions_image_description_v1_de.png){ class="shadow lightbox" title="Dialog Bildbeschreibungs-Generator Test" }
 
 
-#### Vorgabe für Personen [:octicons-tag-16:{ title="ab Release 21.1 (OO-9784)" }](https://track.frentix.com/issue/OO-9784){:target="_blank"} {: #ai_user_default}
+### Vorgabe für Personen [:octicons-tag-16:{ title="ab Release 21.1 (OO-9784)" }](https://track.frentix.com/issue/OO-9784){:target="_blank"} {: #ai_user_default}
 
-Zwei KI-Funktionen arbeiten mit Inhalten einer Person, ohne dass sie sie aufruft: der "Bildbeschreibungs-Generator" beschreibt jedes hochgeladene Bild, die "Essay Bewertung" korrigiert Freitextantworten in einem Quiz. Für diese beiden Funktionen legen Sie mit dem Schalter "Vorgabe für Personen" fest, was für Personen gilt, die selbst nichts gewählt haben. Jede Person kann die Vorgabe in ihren persönlichen Einstellungen im Tab "KI-Einstellungen" überschreiben, siehe [Persönliche Konfiguration: Einstellungen](../../manual_user/personal_menu/Settings.de.md#tab_ai_settings). Die übrigen KI-Funktionen ruft eine Person selbst auf, sie brauchen keine Vorgabe.
+Zwei KI-Funktionen arbeiten mit Inhalten einer Person, ohne dass die Person sie aufruft: der "Bildbeschreibungs-Generator" beschreibt jedes hochgeladene Bild, die "Essay Bewertung" korrigiert Freitextantworten in einem Quiz. Für diese beiden Funktionen legen Sie im Tab "KI-Funktionen" mit dem Schalter "Vorgabe für Personen" fest, was für Personen gilt, die selbst nichts gewählt haben. Jede Person kann die Vorgabe in ihren persönlichen Einstellungen im Tab "KI-Einstellungen" überschreiben, siehe [Persönliche Konfiguration: Einstellungen](../../manual_user/personal_menu/Settings.de.md#tab_ai_settings). Die übrigen KI-Funktionen ruft eine Person selbst auf, sie brauchen keine Vorgabe.
 
-* **"Ein"**: Die Funktion läuft für alle, die in ihren persönlichen Einstellungen nichts anderes gewählt haben.
+* **"Ein"**: Die Funktion läuft für alle, die in ihren persönlichen Einstellungen nichts anderes gewählt haben. Bei der "Essay Bewertung" fragt OpenOlat sie vorher im Dialog "KI-Korrektur", siehe unten.
 * **"Aus"**: Die Funktion läuft nur für Personen, die sie selbst eingeschaltet haben.
+
+![Schalter Vorgabe für Personen bei der Essay Bewertung, markiert direkt unter Funktion aktivieren](assets/admin_external_tools_ai_functions_grading_v2_de.png){ class="shadow lightbox" title="Tab KI-Funktionen im KI-Modul, unten · 2026.10.20" }
 
 Der Schalter lässt sich nur bedienen, solange "Funktion aktivieren" eingeschaltet ist. Bei der "Essay Bewertung" fragt OpenOlat Personen ohne eigene Wahl zu Beginn eines Quiz im Dialog "KI-Korrektur", ob die KI ihre Antworten korrigieren darf. Die Vorgabe bestimmt dort, welche Schaltfläche hervorgehoben ist: bei "Ein" "Einmal erlauben", bei "Aus" "Jetzt nicht". Der Dialog erscheint in beiden Fällen.
 
-Eine geänderte Vorgabe gilt nur für Personen ohne gespeicherte Wahl. Eine Wahl für eine Person setzen können Sie nicht, gespeicherte Wahlen aber löschen. Danach gilt die Vorgabe, und der Dialog "KI-Korrektur" fragt wieder nach:
+Eine geänderte Vorgabe gilt nur für Personen ohne gespeicherte Wahl. Eine Wahl speichert, wer im Dialog "KI-Korrektur" "Immer erlauben" klickt oder in den persönlichen Einstellungen "Ein" oder "Aus" wählt; "Einmal erlauben" und "Jetzt nicht" gelten nur für das laufende Quiz. Eine Wahl für eine Person setzen können Sie nicht, gespeicherte Wahlen aber an zwei Orten löschen. Danach gilt die Vorgabe, und der Dialog "KI-Korrektur" fragt wieder nach. Die beiden Orte:
 
 * für eine Person in der Benutzerverwaltung im Tab "GUI-Einstellungen" ihres Benutzerkontos, siehe [Kontoeinstellungen verwalten](../usermanagement/Configure_User.de.md),
-* für alle Personen in der System-Administration unter `Administration > Core-Konfiguration > GUI-Einstellungen`, mit "Zurücksetzen" in der Zeile der zugeordneten Klasse `org.olat.core.commons.services.ai.AiUserPreferenceService`, siehe [Core-Konfiguration](Core_functions/index.de.md).
+* für alle Personen in der System-Administration unter `Administration > Core-Konfiguration > GUI-Einstellungen`, mit "Zurücksetzen" in der Zeile der Klasse `org.olat.core.commons.services.ai.AiUserPreferenceService`, siehe [Core-Konfiguration](Core_functions/index.de.md).
 
 
-#### Limits pro Funktion [:octicons-tag-16:{ title="ab Release 21.0.2 (OO-9677)" }](https://track.frentix.com/issue/OO-9677){:target="_blank"} {: #ai_function_limits}
+### Limits pro Funktion [:octicons-tag-16:{ title="ab Release 21.0.2 (OO-9677)" }](https://track.frentix.com/issue/OO-9677){:target="_blank"} {: #ai_function_limits}
 
-Pro KI-Funktion legen Sie zusätzlich fest, wie viel Text an das Modell gesendet wird, wie viel Text das Modell erzeugen darf und wie lange OpenOlat auf die Antwort wartet. Die Standardwerte reichen auch für Reasoning-Modelle, also für Modelle, die vor der Antwort nachdenken.
+Pro KI-Funktion legen Sie zusätzlich fest, wie viel Text an das Modell gesendet wird, wie viel Text das Modell erzeugen darf und wie lange OpenOlat auf die Antwort wartet. Die Standardwerte sind auch auf Reasoning-Modelle ausgelegt, also auf Modelle, die vor der Antwort nachdenken.
 
-* **"Maximale Anzahl Ausgabe-Tokens"**: begrenzt, wie viel Text das Modell erzeugen darf. Ein Reasoning-Modell verbraucht einen Teil davon, um vor der Antwort nachzudenken. Ist der Wert zu klein, bleibt für die Antwort nichts übrig und der Aufruf schlägt fehl. Kleinster zulässiger Wert: 1024.
-* **"Timeout (Sekunden)"**: legt fest, wie lange OpenOlat auf die Antwort des KI-Anbieters wartet, bevor der Aufruf abgebrochen wird. Reasoning-Modelle und selbst gehostete Modelle brauchen deutlich länger als Modelle in der Cloud. Kleinster zulässiger Wert: 10.
-* **"Maximale Anzahl Eingabezeichen"**: begrenzt die Länge des Lerntexts ("Quelltext"), aus dem die KI Fragen erzeugt, also des Texts, den Autor:innen ihr als Grundlage geben. Kleinster zulässiger Wert: 1000.
-* **"Maximale Anzahl Eingabewörter"**: begrenzt die Anzahl Wörter einer Antwort, die zur Essay Bewertung angenommen wird. Längere Antworten lehnt OpenOlat mit einer Fehlermeldung ab, bevor es die KI aufruft. Die Meldung nennt den eingestellten Wert. Kleinster zulässiger Wert: 50.
+* **"Maximale Anzahl Ausgabe-Tokens"**: begrenzt, wie viel Text das Modell erzeugen darf. Ein Reasoning-Modell verbraucht einen Teil davon, um vor der Antwort nachzudenken. Ist der Wert zu klein, bleibt für die Antwort nichts übrig und der Aufruf schlägt fehl.
+* **"Timeout (Sekunden)"**: legt fest, wie lange OpenOlat auf die Antwort des KI-Anbieters wartet, bevor der Aufruf abgebrochen wird. Reasoning-Modelle und selbst gehostete Modelle brauchen deutlich länger als andere Modelle.
+* **"Maximale Anzahl Eingabezeichen"**: begrenzt die Länge des Lerntexts ("Quelltext"), aus dem die KI Fragen erzeugt, also des Texts, den Autor:innen ihr als Grundlage geben. Ist der Lerntext länger, lehnt OpenOlat ihn mit einer Fehlermeldung ab, bevor es die KI aufruft.
+* **"Maximale Anzahl Eingabewörter"**: begrenzt die Anzahl Wörter einer Freitextantwort, die zur Essay Bewertung angenommen wird. Längere Antworten lehnt OpenOlat mit einer Fehlermeldung ab, bevor es die KI aufruft. Die Meldung nennt den eingestellten Wert.
 
 Die Standardwerte je Funktion:
 
 | KI-Funktion | Maximale Anzahl Eingabezeichen / Eingabewörter | Maximale Anzahl Ausgabe-Tokens | Timeout (Sekunden) |
 |---|---|---|---|
 | MC Fragen Generator | 60000 Eingabezeichen | 16384 | 180 |
-| Bildbeschreibungs-Generator | keine | 8192 | 180 |
+| Bildbeschreibungs-Generator | kein Feld | 8192 | 180 |
 | Essay Fragen Generator | 60000 Eingabezeichen | 16384 | 180 |
 | Essay Bewertung | 400 Eingabewörter | 16384 | 600 |
 
-![MC Fragen Generator und Essay Fragen Generator, je mit KI-Anbieter, Sprachmodell, Eingabezeichen, Ausgabe-Tokens und Timeout, so sehen Sie die Grenzwerte beider Generatoren auf einen Blick](assets/admin_external_tools_ai_functions_generators_v2_de.png){ class="shadow lightbox" title="Tab KI-Funktionen im KI-Modul, Mitte · 2026.10.20" }
+Im Fragenpool und beim Import in eine Seite erzeugen Autor:innen MC- und Freitextfragen aus demselben Lerntext. Sind beide Fragen Generatoren aktiviert und haben je einen aktiven KI-Anbieter und ein Sprachmodell, gilt für den Lerntext der kleinere ihrer beiden Werte "Maximale Anzahl Eingabezeichen". Erhöhen Sie deshalb beide Werte gemeinsam. Ist nur ein Generator so eingerichtet, gilt sein Wert.
 
-![Essay Bewertung mit dem markierten Schalter Vorgabe für Personen unter Funktion aktivieren, so finden Sie die Vorgabe für das KI-Feedback zu Freitextantworten](assets/admin_external_tools_ai_functions_grading_v2_de.png){ class="shadow lightbox" title="Tab KI-Funktionen im KI-Modul, unten · 2026.10.20" }
+Wie weit Sie einen Wert senken können, legt eine Untergrenze je Feld fest. Sie nennt den kleinsten Wert, den Sie in das Feld eintragen können:
+
+* "Maximale Anzahl Ausgabe-Tokens": mindestens 1024 Tokens
+* "Timeout (Sekunden)": mindestens 10 Sekunden
+* "Maximale Anzahl Eingabezeichen": mindestens 1000 Zeichen
+* "Maximale Anzahl Eingabewörter": mindestens 50 Wörter
+
+Einen kleineren Wert nimmt OpenOlat beim Speichern nicht an und zeigt am Feld eine Fehlermeldung. Nach oben können Sie jeden Wert frei erhöhen.
+
+![MC Fragen Generator und Essay Fragen Generator, je mit KI-Anbieter, Sprachmodell, Eingabezeichen, Ausgabe-Tokens und Timeout, so sehen Sie die Grenzwerte beider Generatoren auf einen Blick](assets/admin_external_tools_ai_functions_generators_v2_de.png){ class="shadow lightbox" title="Tab KI-Funktionen im KI-Modul, Mitte · 2026.10.20" }
 
 Für ein Reasoning-Modell oder ein selbst gehostetes Modell belassen Sie die Standardwerte oder erhöhen sie. Reicht der Standard nicht, erhöhen Sie zuerst den Timeout und danach die Ausgabe-Tokens.
 
