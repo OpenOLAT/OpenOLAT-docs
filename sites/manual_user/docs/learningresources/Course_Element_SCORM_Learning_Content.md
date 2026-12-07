@@ -224,6 +224,7 @@ If the awarding of badges is enabled in the course settings, the course editor s
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Knowledge transfer >](Course_Elements/Knowledge_Transfer/index.md)<br>
 [Course Element "Test" >](Course_Element_Test/index.md)<br>
 [Assessment of course modules >](Assessment_of_course_modules.md)<br>
 [Course elements at a glance >](Course_Elements/index.md)<br>
