@@ -39,7 +39,7 @@ Once participants have passed the test, they cannot perform it again.
 
 #### Anonymous users (guests) allowed {: #guest}
 
-People without an OpenOlat account can also take the test. However, guests cannot interrupt the test. Only completed tests are counted. The results are also available in the test statistics.
+People without an OpenOlat account can also take the test if the course has an offer of the type "Guest", see [Guest access](../basic_concepts/guest_access.md#course_level). If "Allow to suspend" is ticked, guests can suspend the test as well. They can only resume it as long as they stay logged in as a guest. After logging out, a new test run starts. Guests receive no assessment in the course and do not appear in the assessment tool. After completion they see no results and receive no test receipt. Their completed test runs appear in the test statistics of the course under `Course > Administration > Test statistics` when you switch on the "Anonymous users" switch there, see [Test statistics](Statistics_Test.md#counted_runs). For each guest login, only the last test run counts, and only if it is completed.
 
 #### Display only module, hide LMS {: #hide_lms}
 
@@ -51,9 +51,9 @@ Select the checkbox to show participants the titles of the questions. If the tit
 
 #### Show menu navigation {: #show_menu}
 
-If the checkbox is selected, the participants see the menu navigation with all questions of the test next to the questions. Without menu navigation, how the participants get to another question depends on the "Navigation mode" setting in the test editor:<br>
-With "Non linear" they call up the navigation below the question via a button and select another question there.<br>
-With "Linear" the next question appears automatically after submitting an answer, and the participants cannot switch to other questions.
+If the checkbox is selected, the participants see the menu navigation with all questions of the test next to the questions. How the participants get to another question also depends on the "Navigation mode" setting in the [test editor](Configure_tests.md#expert):<br>
+With "Non linear" the next question appears automatically after "Submit answer". If the question shows a feedback, it stays on screen, and the participants move on with the "Next question" button. They choose another question in the menu navigation. If the menu navigation is switched off, the "Test question menu" button below the question leads to an overview of the questions, from which they choose another question.<br>
+With "Linear" the question stays on screen after "Submit answer". As long as the "Limit number of attempts" setting in the test editor allows further submissions, the participants can still change their answer there. With the "Next question" button they move on and cannot go back to earlier questions. The menu navigation then only shows the questions, a click on it does not open a question. Whether "Next question" appears before saving depends on the option "Allow skipping questions" in the test editor.
 
 #### Personal notes {: #notes}
 
@@ -77,7 +77,7 @@ If the checkbox is ticked, participants can interrupt the test. OpenOlat saves t
 
 #### Allow to cancel {: #allow_cancel}
 
-By ticking the checkbox, you allow participants to cancel the test without saving their answers.
+If the checkbox is ticked, the participants see the "Cancel test" button. With it they end the test and discard all answers of this test run, including those already saved with "Submit answer". A cancelled test does not count as an attempt (see [Limit number of test attempts](#limit_attempts)), and the participants can start it again.
 
 #### Generate a test receipt {: #digital_signature}
 
@@ -110,6 +110,8 @@ If the checkbox is ticked, the participants see their result after finishing the
 [Tests at course level >](Tests_at_course_level.md)<br>
 [Set up a test >](Course_Element_Test/Test_Setup.md)<br>
 [Configure tests >](Configure_tests.md)<br>
+[Roles and Rights: Guest access >](../basic_concepts/guest_access.md)<br>
+[Test statistics >](Statistics_Test.md)<br>
 [e-Assessment Administration: Test >](../../manual_admin/administration/e-Assessment_Test.md)
 
 **Further reading**<br>

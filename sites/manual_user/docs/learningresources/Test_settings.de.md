@@ -39,7 +39,7 @@ Haben Teilnehmende den Test bestanden, können sie ihn nicht noch einmal durchf�
 
 #### Anonyme Benutzer:innen (Gäste) erlauben {: #guest}
 
-Personen ohne OpenOlat-Konto können ebenfalls den Test absolvieren. Gäste können den Test jedoch nicht unterbrechen. Es werden nur abgeschlossene Tests gezählt. Die Resultate stehen ebenfalls in der Teststatistik zur Verfügung.
+Personen ohne OpenOlat-Konto können den Test ebenfalls absolvieren, wenn der Kurs ein Angebot der Art "Gastzugang" hat, siehe [Gastzugang](../basic_concepts/guest_access.de.md#course_level). Ist "Unterbrechen erlauben" angekreuzt, können auch Gäste den Test unterbrechen. Fortsetzen können sie ihn nur, solange sie als Gast angemeldet bleiben. Nach dem Abmelden beginnt ein neuer Testversuch. Gäste erhalten keine Bewertung im Kurs und erscheinen nicht im Bewertungswerkzeug. Nach dem Abschluss sehen sie keine Resultate und erhalten keine Testquittung. Ihre abgeschlossenen Testversuche zeigen die Teststatistiken des Kurses unter `Kurs > Administration > Teststatistiken`, wenn Sie dort den Schalter "Anonyme Benutzer:innen" einschalten, siehe [Teststatistiken](Statistics_Test.de.md#counted_runs). Je Anmeldung als Gast zählt nur der letzte Testversuch, und nur, wenn er abgeschlossen ist.
 
 #### Nur Modul anzeigen, LMS ausblenden {: #hide_lms}
 
@@ -51,9 +51,9 @@ Markieren Sie die Checkbox, um den Teilnehmenden die Titel der Fragen anzuzeigen
 
 #### Menu-Navigation anzeigen {: #show_menu}
 
-Ist die Checkbox markiert, sehen die Teilnehmenden neben den Fragen die Menu-Navigation mit allen Fragen des Tests. Ohne Menu-Navigation hängt es von der Einstellung "Navigation" im Testeditor ab, wie die Teilnehmenden zu einer anderen Frage gelangen:<br>
-Bei "Nicht linear" rufen sie die Navigation unterhalb der Frage über einen Button auf und wählen dort eine andere Frage aus.<br>
-Bei "Linear" erscheint nach dem Abschicken einer Antwort automatisch die nächste Frage, und die Teilnehmenden können nicht zu anderen Fragen wechseln.
+Ist die Checkbox markiert, sehen die Teilnehmenden neben den Fragen die Menu-Navigation mit allen Fragen des Tests. Wie die Teilnehmenden zu einer anderen Frage gelangen, hängt zudem von der Einstellung "Navigation" im [Testeditor](Configure_tests.de.md#expert) ab:<br>
+Bei "Nicht linear" erscheint nach "Antwort speichern" automatisch die nächste Frage. Zeigt die Frage ein Feedback, bleibt sie stehen, und die Teilnehmenden gehen mit dem Button "Nächste Frage" weiter. Eine andere Frage wählen sie in der Menu-Navigation. Ist die Menu-Navigation ausgeschaltet, führt der Button "Menu-Navigation Test" unterhalb der Frage auf eine Übersicht der Fragen, aus der sie eine andere Frage wählen.<br>
+Bei "Linear" bleibt die Frage nach "Antwort speichern" stehen. Solange die Einstellung "Anzahl Versuche einschränken" im Testeditor weitere Abgaben zulässt, ändern die Teilnehmenden ihre Antwort dort noch. Mit dem Button "Nächste Frage" gehen sie weiter und können nicht zu früheren Fragen zurück. Die Menu-Navigation zeigt die Fragen dann nur an, ein Klick darauf öffnet keine Frage. Ob "Nächste Frage" schon vor dem Speichern erscheint, hängt von der Option "Fragen überspringen erlauben" im Testeditor ab.
 
 #### Persönliche Notizen {: #notes}
 
@@ -77,7 +77,7 @@ Ist die Checkbox angekreuzt, können Teilnehmende den Test unterbrechen. OpenOla
 
 #### Abbrechen erlauben {: #allow_cancel}
 
-Mit dem Ankreuzen der Checkbox erlauben Sie den Teilnehmenden den Test abzubrechen, ohne dass die Antworten gespeichert werden.
+Ist die Checkbox angekreuzt, sehen die Teilnehmenden den Button "Test abbrechen". Damit beenden sie den Test und verwerfen alle Antworten dieses Testversuchs, auch die bereits mit "Antwort speichern" gesicherten. Ein abgebrochener Test zählt nicht als Versuch (siehe [Anzahl der Testversuche einschränken](#limit_attempts)), die Teilnehmenden können ihn neu starten.
 
 #### Testquittung erstellen {: #digital_signature}
 
@@ -110,6 +110,8 @@ Ist die Checkbox angekreuzt, sehen die Teilnehmenden nach dem Beenden des Tests 
 [Tests auf Kursebene >](Tests_at_course_level.de.md)<br>
 [Test einrichten >](Course_Element_Test/Test_Setup.de.md)<br>
 [Test konfigurieren >](Configure_tests.de.md)<br>
+[Rollen und Rechte: Gastzugang >](../basic_concepts/guest_access.de.md)<br>
+[Teststatistiken >](Statistics_Test.de.md)<br>
 [e-Assessment Administration: Test >](../../manual_admin/administration/e-Assessment_Test.de.md)
 
 **Weiterführend**<br>

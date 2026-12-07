@@ -16,6 +16,10 @@ A download of the raw data and a print version are also available here. The Exce
 
 Access to the test statistics is not only available to the course owners but also to all coaches of the course. Other members see the menu item if they have been granted the right "Statistics", see [Assignment of additional rights](Members_management.md#additional_rights).
 
+## Which test runs count {: #counted_runs}
+
+Anyone comparing the results of a test sees each person once: the test statistics count only the last test run of each person, and only if it is completed. Under `Course > Administration > Test statistics`, course owners choose whose test runs are included with the switches in the "Participants:" row above the key figures: "Member" for members of the course, "Non-member" for all other persons with a test run. Coaches see the statistics without these switches. If the test allows guests, the row also contains the "Anonymous users" switch. It is switched off at the start. When it is switched on, the test runs of guests count as well, again only the last one per guest login, if it is completed. The statistics you open with the "Test Statistics" button in the "Test" course element do not show these switches. How you admit guests to the test is described under [Anonymous users (guests) allowed](Test_settings.md#guest).
+
 ## Key figures on score adjustments [:octicons-tag-16:{ title="from Release 21.1 (OO-9599)" }](https://track.frentix.com/issue/OO-9599) {: #adjustment_figures}
 
 Whether a question works as a question also shows in how often its points had to be corrected afterwards. For an automatically corrected question, the key figures of the question therefore contain two additional values as soon as at least one answer has been adjusted. You find the key figures of a question by expanding the section on the left in the test statistics and selecting the question.
@@ -37,6 +41,7 @@ A high number of adjustments indicates that the question or its solution should 
 [Export tests >](Test_export.md)<br>
 [Test: Administration >](Test_administration/index.md)<br>
 [Members management >](Members_management.md)<br>
+[Test: Settings >](Test_settings.md)<br>
 [Assessing tests >](Assessing_tests.md)
 
 **Further reading**<br>

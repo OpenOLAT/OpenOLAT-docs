@@ -16,6 +16,10 @@ Ein Download der Rohdaten sowie eine Druckversion stehen hier ebenfalls zur Verf
 
 Zugang zu den Teststatistiken haben neben den Kursbesitzer:innen auch alle Betreuer:innen des Kurses. Weitere Mitglieder sehen den Menüpunkt, wenn ihnen das Recht "Statistiken" erteilt wurde, siehe [Vergabe zusätzlicher Rechte](Members_management.de.md#additional_rights).
 
+## Welche Testversuche zählen {: #counted_runs}
+
+Wer die Resultate eines Tests vergleicht, sieht jede Person einmal: Die Teststatistiken zählen je Person nur den letzten Testversuch, und nur, wenn er abgeschlossen ist. Unter `Kurs > Administration > Teststatistiken` wählen Kursbesitzer:innen über den Kennzahlen in der Zeile "Teilnehmer:innen:" mit Schaltern, wessen Testversuche einfliessen: "Mitglied" für Mitglieder des Kurses, "Nichtmitglied" für alle übrigen Personen mit Testversuch. Betreuer:innen sehen die Statistik ohne diese Schalter. Erlaubt der Test Gäste, steht dort zusätzlich der Schalter "Anonyme Benutzer:innen". Er ist zu Beginn ausgeschaltet. Eingeschaltet zählen auch die Testversuche von Gästen, je Anmeldung als Gast ebenfalls nur der letzte, wenn er abgeschlossen ist. Die Statistik, die Sie mit dem Button "Teststatistiken" im Kursbaustein "Test" öffnen, zeigt diese Schalter nicht. Wie Sie Gäste zum Test zulassen, steht unter [Anonyme Benutzer:innen (Gäste) erlauben](Test_settings.de.md#guest).
+
 ## Kennzahlen zu Punkteanpassungen [:octicons-tag-16:{ title="ab Release 21.1 (OO-9599)" }](https://track.frentix.com/issue/OO-9599) {: #adjustment_figures}
 
 Ob eine Frage als Frage taugt, zeigt sich auch daran, wie oft ihre Punkte nachträglich korrigiert werden mussten. Bei einer automatisch korrigierten Frage enthalten die Kennzahlen der Frage deshalb zusätzlich zwei Werte, sobald mindestens eine Antwort angepasst wurde. Sie finden die Kennzahlen einer Frage, wenn Sie in den Teststatistiken links die Sektion aufklappen und die Frage wählen.
@@ -37,6 +41,7 @@ Eine hohe Zahl von Anpassungen deutet darauf hin, dass die Frage oder ihre Lösu
 [Tests exportieren >](Test_export.de.md)<br>
 [Test: Administration >](Test_administration/index.de.md)<br>
 [Mitgliederverwaltung >](Members_management.de.md)<br>
+[Test: Einstellungen >](Test_settings.de.md)<br>
 [Tests bewerten >](Assessing_tests.de.md)
 
 **Weiterführend**<br>
