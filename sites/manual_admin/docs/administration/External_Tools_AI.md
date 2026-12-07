@@ -59,27 +59,22 @@ If you want to use OpenAI's AI models, enter your API key here. Please note that
 
 #### Generic AI Provider {: #ai_provider_generic}
 
-In this section, you configure a generic OpenAI-compatible AI provider, for example vLLM, Ollama, LiteLLM or NeuralMagic.
-
-The following fields are available:
-
-* **"Provider name"**: the name under which the provider is offered for selection in the AI features.
-* **"Base URL"**: the address of the OpenAI-compatible interface, for example `https://my-server:8000/v1/`.
-* **"API Key (optional)"**: only needed if the server requires authentication.
-* **"Available models"**: comma-separated list of the model names on this server. Needed if the models are not auto-detectable.
-
-Use the button "Check connection" to test whether the server can be reached.
+In the tab "AI providers" you also configure a generic OpenAI-compatible AI provider, for example vLLM, Ollama, LiteLLM or NeuralMagic. The following fields are available:<br>
+**"Provider name"**: the name under which the provider is offered for selection in the AI features.<br>
+**"Base URL"**: the address of the OpenAI-compatible interface, for example `https://my-server:8000/v1/`.<br>
+**"API Key (optional)"**: only needed if the server requires authentication.<br>
+**"Available models"**: comma-separated list of the model names on this server. OpenOlat first queries the models from the server and uses this list if the server returns none.<br>
+After saving, use the button "Check connection" to test whether the server can be reached.
 
 
 #### ONNX embedding model [:octicons-tag-16:{ title="from Release 21.0 (OO-9428)" }](https://track.frentix.com/issue/OO-9428){:target="_blank"} {: #onnx_embedding_model}
 
+If Taxonomy Matching (Embeddings) is to run without an external AI provider, use an ONNX embedding model: OpenOlat loads it from a model directory on its own server, needs no API key, and no text leaves the server.<br>
+As soon as a model is in the model directory, the system administration shows the section "ONNX embedding model" with the detected models under `Administration > External tools > AI module` in the tab "AI providers". There, "Rescan" detects newly placed models, and "Validate" checks whether each model loads correctly. Then, in the tab "AI features", select the provider "Local ONNX" and the embedding model for Taxonomy Matching (Embeddings), see [Module Taxonomy: Automatic assignment by AI](Modules_Taxonomy.md#ai_matching).
+
 !!! info "frentix customers"
 
-    The model directory and the files in it are part of the server configuration. For frentix customers, their customer advisor at frentix takes care of the change.
-
-If Taxonomy Matching (Embeddings) is to run without an external AI provider, use an ONNX embedding model: OpenOlat loads it from a model directory on its own server, needs no API key, and no text leaves the server.
-
-As soon as a model is in the model directory, the system administration shows the section "ONNX embedding model" with the detected models under `Administration > External tools > AI module` in the tab "AI providers". There, "Rescan" detects newly placed models, and "Validate" checks whether each model loads correctly. Then, in the tab "AI features", select the provider "Local ONNX" and the embedding model for Taxonomy Matching (Embeddings), see [Module Taxonomy: Automatic assignment by AI](Modules_Taxonomy.md#ai_matching).
+    The model directory and the files in it are part of the server configuration. For frentix customers, their customer advisor at frentix takes care of the change to the model directory.
 
 [To the top of the page ^](#ai)
 
@@ -119,42 +114,53 @@ For each feature except Taxonomy Matching, the "Run test" link shows an AI-gener
 ![From the input image the AI generates title, description, alt text and several tags.](assets/admin_external_tools_ai_functions_image_description_v1_en.png){ class="shadow lightbox" title="Image Description Generator Test dialogue" }
 
 
-#### Default for users [:octicons-tag-16:{ title="from Release 21.1 (OO-9784)" }](https://track.frentix.com/issue/OO-9784){:target="_blank"} {: #ai_user_default}
+### Default for users [:octicons-tag-16:{ title="from Release 21.1 (OO-9784)" }](https://track.frentix.com/issue/OO-9784){:target="_blank"} {: #ai_user_default}
 
-Two AI features work with the content of a person without the person calling them: the "Image Description Generator" describes every uploaded image, "Essay Grading" corrects free-text answers in a quiz. For these two features you use the switch "Default for users" to define what applies to persons who have not made a choice themselves. Every person can override the default in their personal settings in the tab "AI settings", see [Personal Configuration: Settings](../../manual_user/personal_menu/Settings.md#tab_ai_settings). The other AI features are called by a person themselves, they need no default.
+Two AI features work with the content of a person without the person calling them: the "Image Description Generator" describes every uploaded image, "Essay Grading" corrects free-text answers in a quiz. For these two features you use the switch "Default for users" in the tab "AI features" to define what applies to persons who have not made a choice themselves. Every person can override the default in their personal settings in the tab "AI settings", see [Personal Configuration: Settings](../../manual_user/personal_menu/Settings.md#tab_ai_settings). The other AI features are called by a person themselves, they need no default.
 
-* **"On"**: The feature runs for everyone who has not chosen otherwise in their personal settings.
+* **"On"**: The feature runs for everyone who has not chosen otherwise in their personal settings. For "Essay Grading", OpenOlat asks them beforehand in the dialog "AI correction", see below.
 * **"Off"**: The feature only runs for persons who have switched it on themselves.
+
+![Switch Default for users for Essay Grading, highlighted directly below Enable feature](assets/admin_external_tools_ai_functions_grading_v2_en.png){ class="shadow lightbox" title="AI features tab of the AI module, bottom · 2026.10.20" }
 
 The switch can only be operated as long as "Enable feature" is switched on. For "Essay Grading", OpenOlat asks persons without a choice of their own at the start of a quiz in the dialog "AI correction" whether the AI may correct their answers. There the default determines which button is highlighted: "Allow once" for "On", "Not now" for "Off". The dialog appears in both cases.
 
-A changed default only applies to persons without a stored choice. You cannot set a choice for a person, but you can delete stored choices. After that the default applies, and the dialog "AI correction" asks again:
+A changed default only applies to persons without a stored choice. A person stores a choice by clicking "Always allow" in the dialog "AI correction" or by selecting "On" or "Off" in the personal settings; "Allow once" and "Not now" only apply to the current quiz. You cannot set a choice for a person, but you can delete stored choices in two places. After that the default applies, and the dialog "AI correction" asks again. The two places:
 
 * for one person in the user management in the tab "GUI preferences" of their user account, see [Manage user settings](../usermanagement/Configure_User.md),
-* for all persons in the system administration under `Administration > Core functions > GUI preferences`, with "Reset" in the row of the attributed class `org.olat.core.commons.services.ai.AiUserPreferenceService`, see [Core functions](Core_functions/index.md).
+* for all persons in the system administration under `Administration > Core functions > GUI preferences`, with "Reset" in the row of the class `org.olat.core.commons.services.ai.AiUserPreferenceService`, see [Core functions](Core_functions/index.md).
 
 
-#### Limits per feature [:octicons-tag-16:{ title="from Release 21.0.2 (OO-9677)" }](https://track.frentix.com/issue/OO-9677){:target="_blank"} {: #ai_function_limits}
+### Limits per feature [:octicons-tag-16:{ title="from Release 21.0.2 (OO-9677)" }](https://track.frentix.com/issue/OO-9677){:target="_blank"} {: #ai_function_limits}
 
-For each AI feature you additionally define how much text is sent to the model, how much text the model may produce and how long OpenOlat waits for the response. The default values are also sufficient for reasoning models, that is, models that think before answering.
+For each AI feature you additionally define how much text is sent to the model, how much text the model may produce and how long OpenOlat waits for the response. The default values are also designed for reasoning models, that is, for models that think before answering.
 
-* **"Maximum output tokens"**: limits how much text the model may produce. A reasoning model uses part of it to think before answering. If the value is too small, nothing is left for the answer and the call fails. Smallest permitted value: 1024.
-* **"Timeout (seconds)"**: defines how long OpenOlat waits for the response of the AI provider before the call is cancelled. Reasoning models and self-hosted models take considerably longer than models in the cloud. Smallest permitted value: 10.
-* **"Maximum input characters"**: limits the length of the source text from which the AI generates questions, that is, the text authors give it as a basis. Smallest permitted value: 1000.
-* **"Maximum input words"**: limits the number of words of an answer that is accepted for essay grading. OpenOlat rejects longer answers with an error message before it calls the AI. The message states the configured value. Smallest permitted value: 50.
+* **"Maximum output tokens"**: limits how much text the model may produce. A reasoning model uses part of it to think before answering. If the value is too small, nothing is left for the answer and the call fails.
+* **"Timeout (seconds)"**: defines how long OpenOlat waits for the response of the AI provider before the call is cancelled. Reasoning models and self-hosted models take considerably longer than other models.
+* **"Maximum input characters"**: limits the length of the source text from which the AI generates questions, that is, the text authors give it as a basis. If the source text is longer, OpenOlat rejects it with an error message before it calls the AI.
+* **"Maximum input words"**: limits the number of words of a free-text answer that is accepted for essay grading. OpenOlat rejects longer answers with an error message before it calls the AI. The message states the configured value.
 
 The default values per feature:
 
 | AI feature | Maximum input characters / input words | Maximum output tokens | Timeout (seconds) |
 |---|---|---|---|
 | MC Question Generator | 60000 input characters | 16384 | 180 |
-| Image Description Generator | none | 8192 | 180 |
+| Image Description Generator | no field | 8192 | 180 |
 | Essay Question Generator | 60000 input characters | 16384 | 180 |
 | Essay Grading | 400 input words | 16384 | 600 |
 
-![MC Question Generator and Essay Question Generator, each with AI provider, language model, input characters, output tokens and timeout, so you see the limits of both generators at a glance](assets/admin_external_tools_ai_functions_generators_v2_en.png){ class="shadow lightbox" title="AI features tab of the AI module, middle · 2026.10.20" }
+In the question bank and on import into a page, authors generate MC and free-text questions from the same source text. If both question generators are enabled and each has an active AI provider and a language model, the smaller of their two "Maximum input characters" values applies to the source text. Therefore, increase both values together. If only one generator is set up this way, its value applies.
 
-![Essay Grading with the highlighted switch Default for users below Enable feature, so you find the default for AI feedback on free-text answers](assets/admin_external_tools_ai_functions_grading_v2_en.png){ class="shadow lightbox" title="AI features tab of the AI module, bottom · 2026.10.20" }
+How far you can lower a value is defined by a lower limit per field. It states the smallest value you can enter in the field:
+
+* "Maximum output tokens": at least 1024 tokens
+* "Timeout (seconds)": at least 10 seconds
+* "Maximum input characters": at least 1000 characters
+* "Maximum input words": at least 50 words
+
+OpenOlat does not accept a smaller value when saving and shows an error message at the field. You can increase any value freely.
+
+![MC Question Generator and Essay Question Generator, each with AI provider, language model, input characters, output tokens and timeout, so you see the limits of both generators at a glance](assets/admin_external_tools_ai_functions_generators_v2_en.png){ class="shadow lightbox" title="AI features tab of the AI module, middle · 2026.10.20" }
 
 For a reasoning model or a self-hosted model, keep the default values or increase them. If the default is not sufficient, increase the timeout first and the output tokens afterwards.
 
