@@ -334,7 +334,7 @@ nav:
         - Survey statistics: "learningresources/Statistics_Survey.md"
         - Archiving & Reporting:
           - learningresources/Course_Archiving/index.md
-          - Record of Course Activities: "learningresources/Record_of_Course_Activities.md"
+          - Log files: "learningresources/Record_of_Course_Activities.md"
         - Offer types: "learningresources/Offer_Types.md"
         - Copy: "learningresources/Course_Copy.md"
         - Copy with wizard: "learningresources/Course_Copy_Wizard.md"

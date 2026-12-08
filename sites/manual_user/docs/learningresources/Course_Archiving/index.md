@@ -185,7 +185,7 @@ All [topics assigned](../Course_Element_Topic_Assignment.md) to the course are d
 
 ### Log files
 
-The personalized log files of course owners and the pseudonymized log files of course participants can be saved here for a selected period of time. Depending on the scope, the creation may take some time. You will then find the log files as a ZIP file with an Excel table in your personal files, in the folder `private > archive > "Course title"`.
+The personalized log files of course owners and the pseudonymized log files of course participants can be saved here for a selected period of time. Depending on the scope, the creation may take some time. You will then find the log files as a ZIP file with an Excel table in your personal files, in the folder `private > archive > "Course title"`. Who may archive which log files and how to read the entries is described on the page [Log files: Record of Course Activities](../Record_of_Course_Activities.md).
 
 ### Forums
 
@@ -260,7 +260,7 @@ Here the chat history can be exported as an xlsx file and also deleted.
 [Course Element "Video task" >](../Course_Element_Video_Task.md)
 
 **Further reading**<br>
-[Record of Course Activities >](../Record_of_Course_Activities.md)<br>
+[Log files: Record of Course Activities >](../Record_of_Course_Activities.md)<br>
 [Delete (a course or learning resource) >](../Course_Delete.md)<br>
 [Assessment tool - overview >](../Assessment_tool_overview/index.md)
 

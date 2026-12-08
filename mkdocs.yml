@@ -416,6 +416,7 @@ plugins:
           Listen and watch : Anhören und ansehen
           Live stream : Livestream
           Local search : Lokale Suche
+          Log files : Logfiles
           Login : Login
           Login and registration : Login und Registrierung
           Login Concept : Login-Konzept
@@ -509,7 +510,6 @@ plugins:
           Question rules : Frageregeln
           Question types : Fragetypen
           Quiz and AI feedback : Quiz und KI-Feedback
-          Record of Course Activities : Aufzeichnung der Kursaktivitäten
           Recording : Aufnehmen
           Recording absences : Absenzen erfassen
           Reference glossary : Referenzglossar

@@ -182,7 +182,7 @@ Es werden alle [Themenvergaben](../Course_Element_Topic_Assignment.de.md) des Ku
 
 ### Logfiles
 
-Hier können die personalisierten Logfiles der Kursbesitzer:innen sowie die pseudonymisierten Logfiles der Teilnehmenden für einen gewählten Zeitraum gesichert werden. Je nach Umfang kann die Erstellung einige Zeit in Anspruch nehmen. Anschliessend finden Sie die Logfiles als ZIP-Datei mit Excel-Tabelle in Ihren persönlichen Dateien, im Ordner `private > archive > "Kurstitel"`.
+Hier können die personalisierten Logfiles der Kursbesitzer:innen sowie die pseudonymisierten Logfiles der Teilnehmenden für einen gewählten Zeitraum gesichert werden. Je nach Umfang kann die Erstellung einige Zeit in Anspruch nehmen. Anschliessend finden Sie die Logfiles als ZIP-Datei mit Excel-Tabelle in Ihren persönlichen Dateien, im Ordner `private > archive > "Kurstitel"`. Wer welche Logfiles archivieren darf und wie Sie die Einträge lesen, steht auf der Seite [Logfiles: Aufzeichnung der Kursaktivitäten](../Record_of_Course_Activities.de.md).
 
 ### Foren
 
@@ -258,7 +258,7 @@ Hier kann der Chatverlauf als xlsx-Datei exportiert und auch gelöscht werden.
 [Kursbaustein "Videoaufgabe" >](../Course_Element_Video_Task.de.md)
 
 **Weiterführend**<br>
-[Aufzeichnung der Kursaktivitäten >](../Record_of_Course_Activities.de.md)<br>
+[Logfiles: Aufzeichnung der Kursaktivitäten >](../Record_of_Course_Activities.de.md)<br>
 [Löschen (eines Kurses/einer Lernressource) >](../Course_Delete.de.md)<br>
 [Bewertungswerkzeug - Übersicht >](../Assessment_tool_overview/index.de.md)
 
