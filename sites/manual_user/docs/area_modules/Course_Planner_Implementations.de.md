@@ -464,7 +464,7 @@ Mit den Angaben im Tab "Infos" bestimmen Sie, wie sich die Durchführung im Kata
 
 - "Titelbild (jpg,png,gif)", der Schalter "Mit Teaser-Film", "Teaser" und "Beschreibung".
 - Abschnitt "Fakten": "Autor:innen / Durchführung mit", "Hauptsprache" und "Zeitaufwand".
-- Abschnitt "Anzeigeeinstellungen": Unter "Auf Infoseite anzeigen" wählen Sie, ob die Infoseite "Gliederung", "Termine", "Lernen Sie Ihre Dozent:innen kennen", "Zertifikat" und "Kreditpunkte" zeigt. Ist "Lernen Sie Ihre Dozent:innen kennen" gewählt, legen Sie unter "Als Dozenten angezeigte Mitglieder" fest, wer als Dozent:in erscheint: "Dozierende der Termine", "Betreuer:innen" oder "Kursbesitzer:innen". Mindestens eine Rolle ist dann Pflicht, die Zahl in Klammern nennt, wie viele Personen die Durchführung in dieser Rolle hat.
+- Abschnitt "Anzeigeeinstellungen": Unter "Auf Infoseite anzeigen" wählen Sie, ob die Infoseite "Gliederung", "Termine", "Lernen Sie Ihre Dozent:innen kennen", "Zertifikat" und "Kreditpunkte" zeigt. Ist "Lernen Sie Ihre Dozent:innen kennen" gewählt, legen Sie unter "Als Dozent:innen angezeigte Mitglieder" fest, wer als Dozent:in erscheint: "Dozierende der Termine", "Betreuer:innen" oder "Kursbesitzer:innen". Mindestens eine Rolle ist dann Pflicht, die Zahl in Klammern nennt, wie viele Personen die Durchführung in dieser Rolle hat.
 - Aufklappbarer Abschnitt "Erweiterte Informationen": "Lernziele", "Voraussetzungen" und "Bescheinigung".
 
 In den Anzeigeeinstellungen unterscheidet sich die Durchführung in drei Punkten vom Kurs:

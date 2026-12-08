@@ -27,8 +27,7 @@ Titelbild, Teaser und Beschreibung sind das Erste, was Interessierte auf der Inf
 
 #### Titelbild (jpg,png,gif) {: #cover_image}
 
-Das Titelbild wird im Katalog und auf der Infoseite angezeigt. Erlaubt sind die Formate jpg, png und gif bis 5 MB. Die besten Resultate erzielen Sie mit 570 × 380 Pixel bei 72 dpi, so steht es auch unter dem Feld. Sobald ein Bild gesetzt ist, verschwindet die Fläche "Datei hierher ziehen und loslassen oder" mit dem Button "Datei auswählen". Das Feld zeigt dann das Bild mit dem Button "Löschen".
-
+Das Titelbild wird im Katalog und auf der Infoseite angezeigt. Erlaubt sind die Formate jpg, png und gif bis 5 MB. Die besten Resultate erzielen Sie mit 570 × 380 Pixel bei 72 dpi, so steht es auch unter dem Feld. Sobald ein Bild gesetzt ist, verschwindet die Fläche "Datei hierher ziehen und loslassen oder" mit dem Button "Datei auswählen". Das Feld zeigt dann das Bild mit dem Button "Löschen".<br>
 Sie sollten unbedingt ein Titelbild oder einen Teaser-Film einstellen. Dadurch gewinnt die Beschreibung deutlich an Attraktivität. Achten Sie bei Bildern darauf, keine Texte oder nur kurze Schlagworte darzustellen und eine zum Kurs bzw. zur Lernressource passende Visualisierung zu verwenden.
 
 #### Mit Teaser-Film {: #with_teaser_movie}
@@ -49,7 +48,7 @@ Die Angaben dieses Abschnitts erscheinen auf der Infoseite unter "Fakten". Dort 
 
 #### Autor:innen / Durchführung mit {: #authors}
 
-Ein freies Textfeld für die Namen der Personen, die den Kurs verantworten oder durchführen. Das Feld ist unabhängig von der Auswahl unter "Als Dozenten angezeigte Mitglieder" in den Anzeigeeinstellungen: Hier schreiben Sie Namen von Hand, dort wählen Sie Rollen aus den Mitgliedern des Kurses.
+Ein freies Textfeld für die Namen der Personen, die den Kurs verantworten oder durchführen. Das Feld ist unabhängig von der Auswahl unter "Als Dozent:innen angezeigte Mitglieder" in den Anzeigeeinstellungen: Hier schreiben Sie Namen von Hand, dort wählen Sie Rollen aus den Mitgliedern des Kurses.
 
 #### Hauptsprache {: #main_language}
 
@@ -69,25 +68,20 @@ Ein neu erstellter Kurs startet mit den Standardwerten, die Systemadministrator:
 
 #### Auf Infoseite anzeigen {: #display_on_info_page}
 
-Jede gewählte Option blendet auf der Infoseite einen Abschnitt oder eine Angabe ein:
-
-- **Termine**: die Termine des Kurses. Die Option steht zur Wahl, wenn die [Termin- und Absenzenverwaltung](../learningresources/Course_Settings_Execution.de.md#lecture_enabled) für den Kurs eingeschaltet ist.
-- **Lernen Sie Ihre Dozent:innen kennen**: den Abschnitt mit den Personen, die den Kurs unterrichten. Wer dort erscheint, legen Sie unter "Als Dozenten angezeigte Mitglieder" fest.
-- **Zertifikat**: unter "Fakten" die Angabe, dass der Kurs ein Zertifikat ausstellt. Die Option steht zur Wahl, wenn im [Tab "Bewertung"](Course_Settings_Assessment/index.de.md#section_certificate) Zertifikate eingeschaltet sind.
-- **Kreditpunkte**: unter "Fakten" die Kreditpunkte, die der Kurs vergibt. Die Option steht zur Wahl, wenn im [Tab "Bewertung"](Course_Settings_Assessment/index.de.md#section_credit_points) Kreditpunkte eingeschaltet sind.
-
+Jede gewählte Option blendet auf der Infoseite einen Abschnitt oder eine Angabe ein:<br>
+**Termine**: die Termine des Kurses. Die Option steht zur Wahl, wenn die [Termin- und Absenzenverwaltung](../learningresources/Course_Settings_Execution.de.md#lecture_enabled) für den Kurs eingeschaltet ist.<br>
+**Lernen Sie Ihre Dozent:innen kennen**: den Abschnitt mit den Personen, die den Kurs unterrichten. Wer dort erscheint, legen Sie unter "Als Dozent:innen angezeigte Mitglieder" fest.<br>
+**Zertifikat**: unter "Fakten" die Angabe, dass der Kurs ein Zertifikat ausstellt. Die Option steht zur Wahl, wenn im [Tab "Bewertung"](Course_Settings_Assessment/index.de.md#section_certificate) Zertifikate eingeschaltet sind.<br>
+**Kreditpunkte**: unter "Fakten" die Kreditpunkte, die der Kurs vergibt. Die Option steht zur Wahl, wenn im [Tab "Bewertung"](Course_Settings_Assessment/index.de.md#section_credit_points) Kreditpunkte eingeschaltet sind.<br>
 Wird der Kurs von einem externen System verwaltet, können einzelne Optionen ausgegraut sein. Sie lassen sich dann nur im verwaltenden System ändern.
 
-#### Als Dozenten angezeigte Mitglieder {: #taught_by}
+#### Als Dozent:innen angezeigte Mitglieder {: #taught_by}
 
-Diese Auswahl erscheint erst, wenn "Lernen Sie Ihre Dozent:innen kennen" gewählt ist. Dann ist mindestens eine Rolle Pflicht: Ohne Auswahl lässt sich das Formular nicht speichern, und unter dem Feld steht "Bitte füllen Sie dieses Feld aus." Wählen Sie "Lernen Sie Ihre Dozent:innen kennen" neu aus, sind die Rollen vorgewählt, die Systemadministrator:innen in der System-Administration unter `Administration > Module > Kurs` als Standard festlegen.
-
-- **Dozierende der Termine**: die Personen, die in den Terminen des Kurses als Dozent:in eingetragen sind.
-- **Betreuer:innen**: die Mitglieder mit der Rolle Betreuer:in.
-- **Kursbesitzer:innen**: die Mitglieder mit der Rolle Besitzer:in.
-
-Die Zahl in Klammern nennt, wie viele Personen der Kurs in dieser Rolle hat. Steht dort 0, zeigt die Rolle auf der Infoseite niemanden an. Ohne eingeschaltete Termin- und Absenzenverwaltung steht bei "Dozierende der Termine" immer 0.
-
+Diese Auswahl erscheint erst, wenn "Lernen Sie Ihre Dozent:innen kennen" gewählt ist. Dann ist mindestens eine Rolle Pflicht: Ohne Auswahl lässt sich das Formular nicht speichern, und unter dem Feld steht "Bitte füllen Sie dieses Feld aus." Wählen Sie "Lernen Sie Ihre Dozent:innen kennen" neu aus, sind die Rollen vorgewählt, die Systemadministrator:innen in der System-Administration unter `Administration > Module > Kurs` als Standard festlegen.<br>
+**Dozierende der Termine**: die Personen, die in den Terminen des Kurses als Dozent:in eingetragen sind.<br>
+**Betreuer:innen**: die Mitglieder mit der Rolle Betreuer:in.<br>
+**Kursbesitzer:innen**: die Mitglieder mit der Rolle Besitzer:in.<br>
+Die Zahl in Klammern nennt, wie viele Personen der Kurs in dieser Rolle hat. Steht dort 0, zeigt die Rolle auf der Infoseite niemanden an. Ohne eingeschaltete Termin- und Absenzenverwaltung steht bei "Dozierende der Termine" immer 0.<br>
 Welche Abschnitte die Infoseite insgesamt zeigt und woher ihre Angaben stammen, zeigt die Tabelle unter [Informationen der Infoseite](../learningresources/General_Functions_Infopage.de.md#content).
 
 ### Erweiterte Informationen {: #additional_information}

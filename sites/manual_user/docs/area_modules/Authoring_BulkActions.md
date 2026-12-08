@@ -50,7 +50,7 @@ The sections in the order of the wizard:
 
 The wizard only offers "Execution" and "Toolbar" if at least one course is selected, and only applies the changes to courses.
 
-#### Section "Info" [:octicons-tag-16:{ title="from Release 21.1.0 (OO-9757)" }](https://track.frentix.com/issue/OO-9757){:target="_blank"} {: #bulk_info}
+### Section "Info" [:octicons-tag-16:{ title="from Release 21.1.0 (OO-9757)" }](https://track.frentix.com/issue/OO-9757){:target="_blank"} {: #bulk_info}
 
 If several courses are to show the same details on their info page, for example the events and the certificate, you define these details in the section "Info" for all of them at once instead of opening each course individually. What the display settings do on the info page is described in the section [Display settings](../learningresources/Course_Settings_Info.md#display_settings) of the course settings.
 
@@ -69,7 +69,7 @@ For the settings under "Display on info page" and "Members displayed as teacher"
 
     OpenOlat only applies the settings under "Display on info page" and "Members displayed as teacher" to courses. If there is no course among the selected learning resources, they remain locked. "Credit points" can only be changed if credit points are enabled in at least one selected course. Settings that are specified by an external management also remain locked.
 
-#### Section "Administrative access" {: #bulk_administrative_access}
+### Section "Administrative access" {: #bulk_administrative_access}
 
 If several learning resources are to be assigned to another organisation, for example after a restructuring, you adjust their Administrative access here for all of them at once. What the Administrative access does is described on the page [Course settings - Tab Share](../learningresources/Course_Settings_Share/index.md#section_share). The section is only available if the Organisations module is enabled.
 
@@ -89,7 +89,7 @@ An organisation that you add in the same run does not count here. If you select 
 
 System administrators can also assign courses to an organisation in the system administration in the "Learning resources" tab, described under [Module Organisations](../../manual_admin/administration/Modules_Organisations.md#edit_learning_resources).
 
-#### Step "Overview" {: #bulk_overview}
+### Step "Overview" {: #bulk_overview}
 
 Before OpenOlat changes anything, you check in the step "Overview" what the wizard will apply. The overview lists each marked change with its new value per section, in the section "Info" for example "Events: on". Next to it, it shows for which learning resources the change applies: "All", a number such as "1 learning resource", or "None" if nothing changes in any learning resource. A click on this entry shows the titles of the learning resources concerned. A setting left on "No change" does not appear in the overview. If a section has no marked change, it shows "No Changes made." OpenOlat only applies the changes with "Finish". With "Cancel" and then "Do not save data", you discard them.
 

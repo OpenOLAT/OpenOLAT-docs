@@ -50,7 +50,7 @@ Die Bereiche in der Reihenfolge des Assistenten:
 
 "Durchführung" und "Toolbar" bietet der Assistent nur an, wenn mindestens ein Kurs ausgewählt ist, und übernimmt die Änderungen nur bei Kursen.
 
-#### Bereich "Info" [:octicons-tag-16:{ title="ab Release 21.1.0 (OO-9757)" }](https://track.frentix.com/issue/OO-9757){:target="_blank"} {: #bulk_info}
+### Bereich "Info" [:octicons-tag-16:{ title="ab Release 21.1.0 (OO-9757)" }](https://track.frentix.com/issue/OO-9757){:target="_blank"} {: #bulk_info}
 
 Sollen mehrere Kurse auf ihrer Infoseite dieselben Angaben zeigen, etwa die Termine und das Zertifikat, legen Sie diese Angaben im Bereich "Info" für alle gleichzeitig fest, statt jeden Kurs einzeln zu öffnen. Was die Anzeigeeinstellungen auf der Infoseite bewirken, beschreibt der Abschnitt [Anzeigeeinstellungen](../learningresources/Course_Settings_Info.de.md#display_settings) in den Kurseinstellungen.
 
@@ -60,16 +60,16 @@ Jedes Feld und jede Gruppe trägt das Kontrollkästchen "Ändern". Erst wenn Sie
 
 * "Autor:innen / Durchführung mit", "Hauptsprache" und "Zeitaufwand": Textfelder für alle Arten von Lernressourcen. Der Eintrag ersetzt den bisherigen Wert bei allen ausgewählten Lernressourcen.
 * "Auf Infoseite anzeigen": "Termine", "Lernen Sie Ihre Dozent:innen kennen", "Zertifikat" und "Kreditpunkte".
-* "Als Dozenten angezeigte Mitglieder": "Dozierende der Termine", "Betreuer:innen" und "Kursbesitzer:innen".
+* "Als Dozent:innen angezeigte Mitglieder": "Dozierende der Termine", "Betreuer:innen" und "Kursbesitzer:innen".
 * "Freigabe OER-Kataloge und Suchmaschinen": "Ein" oder "Aus" für alle ausgewählten Lernressourcen. Das Feld erscheint nur, wenn das Modul OAI-PMH eingeschaltet ist.
 
-Bei den Einstellungen unter "Auf Infoseite anzeigen" und "Als Dozenten angezeigte Mitglieder" wählen Sie je Einstellung "Keine Änderung", "Ein" oder "Aus". "Keine Änderung" ist vorgewählt und lässt die Einstellung in jedem Kurs, wie sie ist. Setzen Sie "Lernen Sie Ihre Dozent:innen kennen" auf "Ein", verlangt der Assistent unter "Als Dozenten angezeigte Mitglieder" mindestens eine Rolle auf "Ein". Die Rollen ändert OpenOlat nur in Kursen, in denen "Lernen Sie Ihre Dozent:innen kennen" eingeschaltet ist oder mit diesem Durchgang eingeschaltet wird.
+Bei den Einstellungen unter "Auf Infoseite anzeigen" und "Als Dozent:innen angezeigte Mitglieder" wählen Sie je Einstellung "Keine Änderung", "Ein" oder "Aus". "Keine Änderung" ist vorgewählt und lässt die Einstellung in jedem Kurs, wie sie ist. Setzen Sie "Lernen Sie Ihre Dozent:innen kennen" auf "Ein", verlangt der Assistent unter "Als Dozent:innen angezeigte Mitglieder" mindestens eine Rolle auf "Ein". Die Rollen ändert OpenOlat nur in Kursen, in denen "Lernen Sie Ihre Dozent:innen kennen" eingeschaltet ist oder mit diesem Durchgang eingeschaltet wird.
 
 !!! info "Wichtig"
 
-    Die Einstellungen unter "Auf Infoseite anzeigen" und "Als Dozenten angezeigte Mitglieder" übernimmt OpenOlat nur bei Kursen. Ist unter den ausgewählten Lernressourcen kein Kurs, bleiben sie gesperrt. "Kreditpunkte" lässt sich nur ändern, wenn bei mindestens einem ausgewählten Kurs Kreditpunkte eingeschaltet sind. Einstellungen, die eine externe Verwaltung vorgibt, bleiben ebenfalls gesperrt.
+    Die Einstellungen unter "Auf Infoseite anzeigen" und "Als Dozent:innen angezeigte Mitglieder" übernimmt OpenOlat nur bei Kursen. Ist unter den ausgewählten Lernressourcen kein Kurs, bleiben sie gesperrt. "Kreditpunkte" lässt sich nur ändern, wenn bei mindestens einem ausgewählten Kurs Kreditpunkte eingeschaltet sind. Einstellungen, die eine externe Verwaltung vorgibt, bleiben ebenfalls gesperrt.
 
-#### Bereich "Administrative Freigabe" {: #bulk_administrative_access}
+### Bereich "Administrative Freigabe" {: #bulk_administrative_access}
 
 Sollen mehrere Lernressourcen einer anderen Organisation zugeordnet werden, etwa nach einer Umstrukturierung, passen Sie ihre Administrative Freigabe hier für alle gleichzeitig an. Was die Administrative Freigabe bewirkt, beschreibt die Seite [Kurseinstellungen - Tab Freigabe](../learningresources/Course_Settings_Share/index.de.md#section_share). Den Bereich gibt es nur, wenn das Modul Organisationen eingeschaltet ist.
 
@@ -89,7 +89,7 @@ Eine Organisation, die Sie im selben Durchlauf hinzufügen, zählt dabei nicht m
 
 Systemadministrator:innen ordnen Kurse zudem in der System-Administration im Tab "Lernressourcen" einer Organisation zu, beschrieben unter [Modul Organisationen](../../manual_admin/administration/Modules_Organisations.de.md#edit_learning_resources).
 
-#### Schritt "Übersicht" {: #bulk_overview}
+### Schritt "Übersicht" {: #bulk_overview}
 
 Bevor OpenOlat etwas ändert, prüfen Sie im Schritt "Übersicht", was der Assistent übernehmen wird. Die Übersicht listet je Bereich jede markierte Änderung mit ihrem neuen Wert auf, im Bereich "Info" etwa "Termine: ein". Daneben steht, für welche Lernressourcen die Änderung gilt: "Alle", eine Anzahl wie "1 Lernressource" oder "Keine", wenn sich bei keiner Lernressource etwas ändert. Ein Klick auf die Angabe zeigt die Titel der betroffenen Lernressourcen. Eine Einstellung auf "Keine Änderung" erscheint nicht in der Übersicht. Hat ein Bereich keine markierte Änderung, steht dort "Keine Änderungen vorgenommen." Erst mit "Fertigstellen" übernimmt OpenOlat die Änderungen. Mit "Abbrechen" und danach "Daten nicht speichern" verwerfen Sie sie.
 

@@ -29,8 +29,7 @@ The cover image, teaser and description are the first things interested parties 
 
 #### Cover image (jpg, png, gif) {: #cover_image}
 
-The cover image is displayed in the catalog and on the info page. The formats jpg, png and gif up to 5 MB are allowed. You get the best results with 570 × 380 pixels at 72 dpi, as also stated below the field. As soon as an image is set, the area "Drag and drop the file here or" with the "Choose file" button disappears. The field then shows the image with the "Delete" button.
-
+The cover image is displayed in the catalog and on the info page. The formats jpg, png and gif up to 5 MB are allowed. You get the best results with 570 × 380 pixels at 72 dpi, as also stated below the field. As soon as an image is set, the area "Drag and drop the file here or" with the "Choose file" button disappears. The field then shows the image with the "Delete" button.<br>
 You should definitely set a cover image or teaser movie. This makes the description much more attractive. Make sure that you do not display any text or just short keywords and that you use a visualization that matches the course or learning resource.
 
 #### With teaser movie {: #with_teaser_movie}
@@ -71,25 +70,20 @@ A newly created course starts with the default values that system administrators
 
 #### Display on info page {: #display_on_info_page}
 
-Each selected option shows a section or a detail on the info page:
-
-- **Events**: the events of the course. The option is available if the [Event & absence management](../learningresources/Course_Settings_Execution.md#lecture_enabled) is switched on for the course.
-- **Meet your teachers**: the section with the persons who teach the course. You define who appears there under "Members displayed as teacher".
-- **Certificate**: under "Facts", the information that the course issues a certificate. The option is available if certificates are switched on in the ["Assessment" tab](Course_Settings_Assessment/index.md#section_certificate).
-- **Credit points**: under "Facts", the credit points the course awards. The option is available if credit points are switched on in the ["Assessment" tab](Course_Settings_Assessment/index.md#section_credit_points).
-
+Each selected option shows a section or a detail on the info page:<br>
+**Events**: the events of the course. The option is available if the [Event & absence management](../learningresources/Course_Settings_Execution.md#lecture_enabled) is switched on for the course.<br>
+**Meet your teachers**: the section with the persons who teach the course. You define who appears there under "Members displayed as teacher".<br>
+**Certificate**: under "Facts", the information that the course issues a certificate. The option is available if certificates are switched on in the ["Assessment" tab](Course_Settings_Assessment/index.md#section_certificate).<br>
+**Credit points**: under "Facts", the credit points the course awards. The option is available if credit points are switched on in the ["Assessment" tab](Course_Settings_Assessment/index.md#section_credit_points).<br>
 If the course is managed by an external system, individual options can be greyed out. They can then only be changed in the managing system.
 
 #### Members displayed as teacher {: #taught_by}
 
-This selection only appears once "Meet your teachers" is selected. At least one role is then mandatory: without a selection the form cannot be saved, and "Please fill in this field." appears below the field. If you select "Meet your teachers" again, the roles that system administrators define as default in the system administration under `Administration > Modules > Course` are preselected.
-
-- **Teachers in events**: the persons who are entered as teachers in the events of the course.
-- **Coaches**: the members with the role coach.
-- **Course owners**: the members with the role owner.
-
-The number in brackets states how many persons the course has in this role. If it shows 0, the role shows nobody on the info page. Without Event & absence management switched on, "Teachers in events" always shows 0.
-
+This selection only appears once "Meet your teachers" is selected. At least one role is then mandatory: without a selection the form cannot be saved, and "Please fill in this field." appears below the field. If you select "Meet your teachers" again, the roles that system administrators define as default in the system administration under `Administration > Modules > Course` are preselected.<br>
+**Teachers in events**: the persons who are entered as teachers in the events of the course.<br>
+**Coaches**: the members with the role coach.<br>
+**Course owners**: the members with the role owner.<br>
+The number in brackets states how many persons the course has in this role. If it shows 0, the role shows nobody on the info page. Without Event & absence management switched on, "Teachers in events" always shows 0.<br>
 Which sections the info page shows overall and where their details come from is shown in the table under [Content of the info page](../learningresources/General_Functions_Infopage.md#content).
 
 ### Additional information {: #additional_information}
