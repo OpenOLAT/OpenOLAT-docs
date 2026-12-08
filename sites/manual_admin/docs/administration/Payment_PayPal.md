@@ -79,7 +79,7 @@ With the filters above the table, you narrow the list down by status, for exampl
 [Payment modules: Overview >](Payment_modules/index.md)
 
 **Further reading**<br>
-[Offer concepts >](../../manual_user/basic_concepts/Offer_Concepts.md)<br>
+[Offer concepts >](../../manual_user/basic_concepts/Offer_Concepts/index.md)<br>
 [Payment modules: Invoice >](Payment_Invoice.md)
 
 [To the top of the page ^](#PayPal)

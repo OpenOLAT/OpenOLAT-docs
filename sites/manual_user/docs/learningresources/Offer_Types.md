@@ -4,7 +4,7 @@
 Whoever offers a course or another learning resource through an offer in the catalog wants to know who booked it. OpenOlat lists every booking through an offer as a booking order. The menu item "Offer types" of the administration shows the booking orders of the learning resource, each with its [status](#order_status):<br>
 `Course > Administration > Offer types`
 
-Despite its name, the menu item does not list the offer types but the booking orders. The column "Offer type" shows through which offer type a booking came in. Which offer types exist and where they are available is described in [Offer concepts: Offer types](../basic_concepts/Offer_Concepts.md#offer_types).
+Despite its name, the menu item does not list the offer types but the booking orders. The column "Offer type" shows through which offer type a booking came in. Which offer types exist and where they are available is described in [Offer concepts: Offer types](../basic_concepts/Offer_Concepts/Offer_Create.md#offer_types).
 
 The administration of other learning resources shows the same menu item, for example of the learning resources "CP learning content", "SCORM 1.2", "Video" and "Podcast". These learning resources also have the tab "Share" with "Access for participants" and the section "Offer" in their settings, see [Access configuration](Access_configuration.md#offer).
 
@@ -50,13 +50,13 @@ The column "What to do" is addressed to the persons who manage bookings. As a pa
 | "Accepted but pending" | Only with "PayPal Checkout": PayPal has not completed the payment yet, but OpenOlat has already given the person access. This happens when system administrators accept pending transactions in the configuration of PayPal Checkout, see [Pending transactions](../../manual_admin/administration/Payment_PayPal.md#further_settings). | Wait. If the status remains, check the payment in your PayPal account. |
 | "Warning" | Only with payment via PayPal: The payment is not completed, and the response from PayPal matches none of the other statuses. | Check the payment in your PayPal account. |
 | "Error" | PayPal declined the payment during checkout. The person does not receive access through this booking. If the person already had access, OpenOlat revokes it. | Clarify with the person whether they book again. |
-| "Canceled" | The booking has been canceled. For an implementation, the person cancels with "Cancel booking" on the info page if the offer allows it (see [Offer concepts: Cancellation](../basic_concepts/Offer_Concepts.md#offer_cancellation)), or the management of the implementation cancels in the tab "Members". With "PayPal Checkout", the status also arises when the person aborts the payment at PayPal. If a person leaves a course or is removed from it, the status of their booking order stays unchanged. | Nothing. |
+| "Canceled" | The booking has been canceled. For an implementation, the person cancels with "Cancel booking" on the info page if the offer allows it (see [Offer concepts: Cancellation](../basic_concepts/Offer_Concepts/Offer_Cancellation.md#offer_cancellation)), or the management of the implementation cancels in the tab "Members". With "PayPal Checkout", the status also arises when the person aborts the payment at PayPal. If a person leaves a course or is removed from it, the status of their booking order stays unchanged. | Nothing. |
 | "Canceled with fee" | Only with "Invoice": The booking is canceled, and a cancellation fee is due. | Invoice the fee. If needed, adjust it with "Change cancellation fee". |
 | "Written off" | Only with "Invoice": The claim has been written off and is no longer collected. The person's membership remains. | Nothing. |
 
 You set the status "Written off" for an order with the status "Open" with "Write off booking order". OpenOlat asks for confirmation: «Only the booking order will be written off! The participant's membership remains valid.» With "Write off booking order" you confirm; with "Keep booking order" the order stays "Open". Writing off is final: a written-off order no longer has a menu at the end of the row, and the buttons for several selected orders skip it.
 
-The status of the booking order does not tell whether the person is already a member. If the person booked through an offer with the membership "With confirmation", see [Offer concepts: Further conditions for offers](../basic_concepts/Offer_Concepts.md#further_boundary_conditions), their membership remains pending until someone confirms it, even if the booking order shows "Done" or "Paid". Memberships are confirmed in the Course Planner in the [Tab Members](../area_modules/Course_Planner_Implementations.md#tab_members) or in coaching under [Confirm pending memberships](../area_modules/Coaching_People.md#linemanager_educationmanager_confirm_membership).
+The status of the booking order does not tell whether the person is already a member. If the person booked through an offer with the membership "With confirmation", see [Offer concepts: Further conditions for offers](../basic_concepts/Offer_Concepts/Offer_Create.md#further_boundary_conditions), their membership remains pending until someone confirms it, even if the booking order shows "Done" or "Paid". Memberships are confirmed in the Course Planner in the [Tab Members](../area_modules/Course_Planner_Implementations.md#tab_members) or in coaching under [Confirm pending memberships](../area_modules/Coaching_People.md#linemanager_educationmanager_confirm_membership).
 
 ### Tabs and filters {: #order_status_tabs}
 
@@ -91,7 +91,7 @@ Outside the Course Planner there is only one change: in the detail view of a boo
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Offer concepts >](../basic_concepts/Offer_Concepts.md)<br>
+[Offer concepts >](../basic_concepts/Offer_Concepts/index.md)<br>
 [Access configuration >](Access_configuration.md)<br>
 [Roles and Rights: Which roles are available? >](../basic_concepts/Roles/index.md)<br>
 [Reports: Booking orders >](../area_modules/Reports_BookingOrders.md)<br>

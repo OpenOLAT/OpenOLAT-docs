@@ -249,7 +249,7 @@ Different participants take part in each implementation of a product. Participan
 
 Above the member list you choose which people the list shows. "Active" shows the current members, "Pending" the people with a pending membership and "Members' history" every change to a membership with its date. "Non-members" shows people whose membership in this implementation has ended, for example because they were removed or their membership was declined or canceled. People with a pending membership are not listed there but under "Pending".
 
-If a person cannot take part after all, you cancel their booking with "Cancel booking" under the 3 dots at the end of their row. The action appears if the person has a booking order, and it works regardless of whether the offer allows participants to cancel, see [Offer concepts: Cancellation by the administration](../basic_concepts/Offer_Concepts.md#offer_cancellation_management).
+If a person cannot take part after all, you cancel their booking with "Cancel booking" under the 3 dots at the end of their row. The action appears if the person has a booking order, and it works regardless of whether the offer allows participants to cancel, see [Offer concepts: Cancellation by the administration](../basic_concepts/Offer_Concepts/Offer_Cancellation.md#offer_cancellation_management).
 
 In the member list, a note icon in the "Participant comment" column shows whether the participant has attached a comment to the booking; the column header also shows only the icon. A click on it opens the comment. The booking orders table in the Catalog tab lists the same information in the "Participant comment" column [:octicons-tag-16:{ title="from Release 21.1.0 (OO-9484)" }](https://track.frentix.com/issue/OO-9484){:target="_blank"}.
 
@@ -326,7 +326,7 @@ If you select the option "Without booking order" in the step "Booking order", yo
 
 If an implementation is to be bookable in the catalog, you create an [offer](../../manual_user/area_modules/catalog2.0_angebote.md) for it, as for every catalog entry.
 
-For the offer types "Freely available" and "Access code", you decide in the offer with the switch "Cancelable" whether participants may cancel their booking themselves, at any time or only until the begin date, see [Offer concepts: Cancellation](../basic_concepts/Offer_Concepts.md#offer_cancellation). [:octicons-tag-16:{ title="from Release 21.1.2 (OO-9977)" }](https://track.frentix.com/issue/OO-9977){:target="_blank"}
+For the offer types "Freely available" and "Access code", you decide in the offer with the switch "Cancelable" whether participants may cancel their booking themselves, at any time or only until the begin date, see [Offer concepts: Cancellation](../basic_concepts/Offer_Concepts/Offer_Cancellation.md#offer_cancellation). [:octicons-tag-16:{ title="from Release 21.1.2 (OO-9977)" }](https://track.frentix.com/issue/OO-9977){:target="_blank"}
 
 The "Offers" subsection shows, from top to bottom, the overview, the settings, the offers with the "Add offer" button and the booking order forms.
 
@@ -691,7 +691,7 @@ If you have already opened an implementation, you will also find the option to d
 [Course Planner: Products >](Course_Planner_Products.md)<br>
 [Course Planner: Events >](Course_Planner_Events.md)<br>
 [Course Settings - Tab Execution >](../learningresources/Course_Settings_Execution.md)<br>
-[Offer concepts >](../basic_concepts/Offer_Concepts.md)<br>
+[Offer concepts >](../basic_concepts/Offer_Concepts/index.md)<br>
 [Module Organisations (Administration manual) >](../../manual_admin/administration/Modules_Organisations.md)<br>
 [Module Groups (Administration manual) >](../../manual_admin/administration/Modules_Groups.md)<br>
 [Catalog 2.0 - Offers >](../../manual_user/area_modules/catalog2.0_angebote.md)<br>

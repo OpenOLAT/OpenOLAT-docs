@@ -4,7 +4,7 @@
 Wer einen Kurs oder eine andere Lernressource über ein Angebot im Katalog anbietet, will wissen, wer sie gebucht hat. Jede Buchung über ein Angebot führt OpenOlat als Buchungsauftrag. Der Menüpunkt "Angebotsarten" der Administration zeigt die Buchungsaufträge der Lernressource, jeden mit seinem [Status](#order_status):<br>
 `Kurs > Administration > Angebotsarten`
 
-Trotz seines Namens listet der Menüpunkt nicht die Angebotsarten auf, sondern die Buchungsaufträge. Über welche Angebotsart eine Buchung eingegangen ist, zeigt die Spalte "Angebotstyp". Welche Angebotsarten es gibt und wo sie zur Wahl stehen, beschreibt [Angebotskonzepte: Die Angebotsarten](../basic_concepts/Offer_Concepts.de.md#offer_types).
+Trotz seines Namens listet der Menüpunkt nicht die Angebotsarten auf, sondern die Buchungsaufträge. Über welche Angebotsart eine Buchung eingegangen ist, zeigt die Spalte "Angebotstyp". Welche Angebotsarten es gibt und wo sie zur Wahl stehen, beschreibt [Angebotskonzepte: Die Angebotsarten](../basic_concepts/Offer_Concepts/Offer_Create.de.md#offer_types).
 
 Denselben Menüpunkt zeigt auch die Administration anderer Lernressourcen, etwa der Lernressourcen "CP-Lerninhalt", "SCORM 1.2", "Video" und "Podcast". Auch diese Lernressourcen haben in ihren Einstellungen den Tab "Freigabe" mit "Zugang für Teilnehmer:innen" und dem Abschnitt "Angebot", siehe [Zugangskonfiguration / Freigabe](Access_configuration.de.md#offer).
 
@@ -50,13 +50,13 @@ Die Spalte "Was tun" richtet sich an die Personen, die Buchungen verwalten. Als 
 | "Akzeptiert aber ausstehend" | Nur bei "PayPal Checkout": PayPal hat die Zahlung noch nicht abgeschlossen, OpenOlat hat der Person den Zugang aber schon gegeben. Das geschieht, wenn Systemadministrator:innen in der Konfiguration von PayPal Checkout ausstehende Transaktionen akzeptieren, siehe [Ausstehende Transaktionen](../../manual_admin/administration/Payment_PayPal.de.md#further_settings). | Abwarten. Bleibt der Status, prüfen Sie die Zahlung in Ihrem PayPal-Konto. |
 | "Achtung" | Nur bei Zahlung über PayPal: Die Zahlung ist nicht abgeschlossen, und die Rückmeldung von PayPal passt zu keinem der übrigen Status. | Prüfen Sie die Zahlung in Ihrem PayPal-Konto. |
 | "Fehler" | PayPal hat die Zahlung beim Bezahlen abgelehnt. Die Person erhält über diese Buchung keinen Zugang. Hatte sie ihn schon, entzieht OpenOlat ihn wieder. | Klären Sie mit der Person, ob sie erneut bucht. |
-| "Storniert" | Die Buchung ist aufgehoben. Bei einer Durchführung storniert die Person selbst mit "Buchung stornieren" auf der Infoseite, wenn das Angebot es erlaubt (siehe [Angebotskonzepte: Stornierung](../basic_concepts/Offer_Concepts.de.md#offer_cancellation)), oder die Verwaltung der Durchführung storniert im Tab "Mitglieder". Bei "PayPal Checkout" entsteht der Status auch, wenn die Person die Zahlung bei PayPal abbricht. Verlässt eine Person einen Kurs oder wird sie ausgetragen, bleibt der Status ihres Buchungsauftrags unverändert. | Nichts. |
+| "Storniert" | Die Buchung ist aufgehoben. Bei einer Durchführung storniert die Person selbst mit "Buchung stornieren" auf der Infoseite, wenn das Angebot es erlaubt (siehe [Angebotskonzepte: Stornierung](../basic_concepts/Offer_Concepts/Offer_Cancellation.de.md#offer_cancellation)), oder die Verwaltung der Durchführung storniert im Tab "Mitglieder". Bei "PayPal Checkout" entsteht der Status auch, wenn die Person die Zahlung bei PayPal abbricht. Verlässt eine Person einen Kurs oder wird sie ausgetragen, bleibt der Status ihres Buchungsauftrags unverändert. | Nichts. |
 | "Storniert mit Gebühr" | Nur bei "Rechnung": Die Buchung ist storniert, und eine Stornogebühr ist fällig. | Stellen Sie die Gebühr in Rechnung. Bei Bedarf passen Sie sie mit "Stornogebühr ändern" an. |
 | "Ausgebucht" | Nur bei "Rechnung": Die Forderung ist abgeschrieben und wird nicht mehr eingefordert. Die Mitgliedschaft der Person bleibt bestehen. "Ausgebucht" heisst hier nicht, dass keine Plätze mehr frei sind. | Nichts. |
 
 Den Status "Ausgebucht" setzen Sie bei einem Auftrag im Status "Offen" mit "Buchungsauftrag ausbuchen". OpenOlat fragt dabei nach: «Es wird nur der Buchungsauftrag ausgebucht! Die Mitgliedschaft der teilnehmenden Person bleibt bestehen.» Mit "Buchungsauftrag ausbuchen" bestätigen Sie, mit "Buchungsauftrag beibehalten" bleibt der Auftrag auf "Offen". Ausbuchen ist endgültig: Ein ausgebuchter Auftrag hat am Ende der Zeile kein Menü mehr, und die Buttons für mehrere markierte Aufträge lassen ihn aus.
 
-Der Status des Buchungsauftrags sagt nichts darüber, ob die Person schon Mitglied ist. Hat sie über ein Angebot mit der Mitgliedschaft "Mit Bestätigung" gebucht, siehe [Angebotskonzepte: Weitere Randbedingungen für Angebote](../basic_concepts/Offer_Concepts.de.md#further_boundary_conditions), bleibt ihre Mitgliedschaft ausstehend, bis jemand sie bestätigt, auch wenn der Buchungsauftrag "Erledigt" oder "Bezahlt" zeigt. Bestätigt wird im Course Planner im [Tab Mitglieder](../area_modules/Course_Planner_Implementations.de.md#tab_members) oder im Coaching unter [Ausstehende Mitgliedschaften genehmigen](../area_modules/Coaching_People.de.md#linemanager_educationmanager_confirm_membership).
+Der Status des Buchungsauftrags sagt nichts darüber, ob die Person schon Mitglied ist. Hat sie über ein Angebot mit der Mitgliedschaft "Mit Bestätigung" gebucht, siehe [Angebotskonzepte: Weitere Randbedingungen für Angebote](../basic_concepts/Offer_Concepts/Offer_Create.de.md#further_boundary_conditions), bleibt ihre Mitgliedschaft ausstehend, bis jemand sie bestätigt, auch wenn der Buchungsauftrag "Erledigt" oder "Bezahlt" zeigt. Bestätigt wird im Course Planner im [Tab Mitglieder](../area_modules/Course_Planner_Implementations.de.md#tab_members) oder im Coaching unter [Ausstehende Mitgliedschaften genehmigen](../area_modules/Coaching_People.de.md#linemanager_educationmanager_confirm_membership).
 
 ### Reiter und Filter {: #order_status_tabs}
 
@@ -91,7 +91,7 @@ Ausserhalb des Course Planners gibt es nur eine Änderung: In der Detailansicht 
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
-[Angebotskonzepte >](../basic_concepts/Offer_Concepts.de.md)<br>
+[Angebotskonzepte >](../basic_concepts/Offer_Concepts/index.de.md)<br>
 [Zugangskonfiguration / Freigabe >](Access_configuration.de.md)<br>
 [Rollen und Rechte: Welche Rollen gibt es? >](../basic_concepts/Roles/index.de.md)<br>
 [Reports: Buchungsaufträge >](../area_modules/Reports_BookingOrders.de.md)<br>

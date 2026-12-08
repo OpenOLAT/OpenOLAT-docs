@@ -1,0 +1,83 @@
+# Stornierung {: #offer_cancellation}
+
+Kann eine Person an einer gebuchten Durchführung doch nicht teilnehmen, storniert sie ihre Buchung selbst, wenn das Angebot es erlaubt. Sie braucht dafür keine Hilfe der Verwaltung. [:octicons-tag-16:{ title="ab Release 20.0 (OO-8397)" }](https://track.frentix.com/issue/OO-8397){:target="_blank"} Stornieren lässt sich eine Buchung nur bei einem Angebot einer Durchführung. Bei Kursen und Gruppen treten Teilnehmende stattdessen aus, wenn der Kurs oder die Gruppe es erlaubt:
+
+| Angebot in | Was Teilnehmende tun | Wer es erlaubt | Wo Teilnehmende es finden |
+|---|---|---|---|
+| Durchführung im Course Planner | Buchung stornieren | Kursplaner:innen, Produktbesitzer:innen und Elementbesitzer:innen im Angebot der Durchführung, siehe die Abschnitte unten | Infoseite der Durchführung, je nach Durchführung Kasten "Mein Bildungsprodukt" oder, bei einer Durchführung vom Typ Einzelkurs, Kasten "Mein Kurs", siehe [Buchung stornieren](../../learningresources/General_Functions_Infopage.de.md#cancel_booking) |
+| Kurs | Kurs verlassen | Besitzer:innen des Kurses mit "Teilnehmer:innen können austreten" unter `Kurs > Administration > Einstellungen > Tab "Freigabe"` | Infoseite des Kurses, Kasten "Mein Kurs", siehe [Kurs verlassen](../../learningresources/General_Functions_Infopage.de.md#leave_course) |
+| Gruppe | Gruppe verlassen | Betreuer:innen der Gruppe mit "Teilnehmer:innen können Gruppe verlassen" unter `Gruppe > Administration > Tab "Mitglieder"` | Spalte "Verlassen" in der Liste unter `Gruppen`, siehe [Gruppe verlassen](../../groups/Leave_a_Group.de.md) |
+
+Die folgenden Abschnitte richten sich an Kursplaner:innen, Produktbesitzer:innen und Elementbesitzer:innen, die Rollen des Course Planners, siehe [Rollen und Rechte im Course Planner](../../area_modules/Course_Planner/index.de.md#roles_rights). Ob und bis wann Teilnehmende stornieren, hängt von der Angebotsart und ihrer Einstellung ab. Die Grafik zeigt die Fälle auf einer Zeitachse:
+
+![Zeitachse: wie lange Teilnehmende ihre Buchung je Angebotsart und Einstellung stornieren](../assets/offer_concepts_cancellation_timeline_v1_de.svg){ class="shadow lightbox" title="Stornierung je Angebotsart und Einstellung · 2026.11.11" }
+
+## Frei verfügbar und Zugangscode [:octicons-tag-16:{ title="ab Release 21.1.2 (OO-9977)" }](https://track.frentix.com/issue/OO-9977){:target="_blank"} {: #offer_cancellation_free_token}
+
+Mit dem Schalter "Stornierbar" entscheiden Sie bei den Angeboten "Frei verfügbar" und "Zugangscode" einer Durchführung, ob Teilnehmende ihre Buchung selbst zurückziehen dürfen. Ist der Schalter aus (Vorgabe), storniert nur die Verwaltung der Durchführung eine Buchung. Der Schalter steht im Angebot direkt unter "Angebotsbeschreibung":<br>
+`Course Planner > Durchführungen > "Ihre Durchführung" > Tab Katalog > Button Angebote > Link "Angebot editieren"`
+
+Ist er eingeschaltet, wählen Sie unter "Teilnehmende können stornieren":
+
+* **Jederzeit:** Teilnehmende stornieren auch nach dem Beginn und bei einer Durchführung ohne Beginndatum, etwa bei einem laufenden Selbstlernangebot. Diese Option ist vorausgewählt.
+* **Bis zum Beginndatum:** Teilnehmende stornieren bis zum Tag vor dem Beginndatum, am Tag des Beginns nicht mehr. So steht die Zahl der Teilnehmenden ab dem Start fest. Hat der Durchführungszeitraum kein Beginndatum, zeigt das Angebot die Warnung "Teilnehmende können nur stornieren, wenn beim Durchführungszeitraum ein Beginndatum angegeben ist!", und Teilnehmende stornieren nicht selbst.
+
+![Bei eingeschaltetem "Stornierbar" wählen Sie "Jederzeit" oder "Bis zum Beginndatum"; ohne Beginndatum im Durchführungszeitraum erscheint eine Warnung](../assets/offer_concepts_cancellation_v1_de.png){ class="shadow lightbox" title="Dialog Frei verfügbar einer Durchführung · 2026.11.09" }
+
+"Jederzeit" gibt es auch beim Durchführungszeitraum und meint dort etwas anderes: Die Durchführung ist an keinen Zeitraum gebunden und hat damit kein Beginndatum, siehe [Durchführung in den Einstellungen](../../area_modules/Course_Planner_Implementations.de.md#tab_settings_execution). Bei einer solchen Durchführung stornieren Teilnehmende nur mit der Option "Jederzeit" im Angebot.
+
+Es gilt immer die aktuelle Einstellung des Angebots, auch für Buchungen von früher. Schalten Sie "Stornierbar" aus, sehen auch Teilnehmende, die schon gebucht haben, die Schaltfläche "Buchung stornieren" nicht mehr. Mit dem Update, das diesen Schalter bei "Frei verfügbar" und "Zugangscode" einführt, schaltet OpenOlat "Stornierbar" bei allen bestehenden Angeboten ausser "Rechnung" aus. Sollen Teilnehmende bei einem bestehenden Angebot "Frei verfügbar" oder "Zugangscode" selbst stornieren, schalten Sie "Stornierbar" dort ein.
+
+Welche Angebote stornierbar sind, sehen Sie in der Liste der Angebote unter `Course Planner > Durchführungen > "Ihre Durchführung" > Tab Katalog > Button Angebote`. Ein stornierbares Angebot zeigt die Zeile "Stornierbar" mit der gewählten Option, "Jederzeit" oder "Bis zum Beginndatum". Fehlt die Zeile, ist "Stornierbar" ausgeschaltet.
+
+!!! tip "Tipp"
+
+    Ob ein Angebot "Frei verfügbar" oder "Zugangscode" stornierbar ist, zeigt der Katalog den Buchenden nicht. Schreiben Sie die Regel deshalb in die "Angebotsbeschreibung", zum Beispiel "Sie können Ihre Buchung bis zum Tag vor dem Beginn selbst stornieren."
+
+## Stornierungsbedingungen bei Rechnung [:octicons-tag-16:{ title="ab Release 21.0 (OO-9382)" }](https://track.frentix.com/issue/OO-9382){:target="_blank"} {: #offer_invoice_cancellation}
+
+Beim Angebot "Rechnung" legen Sie fest, ob Teilnehmende ihre Buchung stornieren dürfen und ob dafür eine Gebühr anfällt.
+
+![Mit eingeschaltetem "Stornierbar" und den Stornierungsbedingungen "Mit Gebühr" geben Sie die Stornierungsgebühr und die Zahl der Tage vor dem Start an, bis zu der Teilnehmende kostenlos stornieren](../assets/offer_concepts_invoice_cancellation_v1_de.png){ class="shadow lightbox" title="Dialog Rechnung einer Durchführung" }
+
+* **Kostenstelle:** Oberhalb der Stornierungsoptionen ordnen Sie dem Angebot bei Bedarf eine Kostenstelle zu.
+* **Stornierbar:** Mit diesem Schalter bestimmen Sie, ob Teilnehmende ihre Buchung stornieren dürfen. Standardmässig ist er eingeschaltet.
+* **Stornierungsbedingungen:** Ist das Angebot stornierbar, wählen Sie zwischen "Kostenlos" und "Mit Gebühr".
+* **Stornierungsgebühr:** Bei der Auswahl "Mit Gebühr" geben Sie die Höhe der Gebühr an. Mit "Kostenlos stornierbar bis \<Anzahl\> Tage vor Start" definieren Sie zusätzlich eine Frist, bis zu der ohne Gebühr storniert werden kann. Danach stornieren Teilnehmende bis zum Tag vor dem Beginndatum mit Gebühr. Damit die Frist zählt, braucht der Durchführungszeitraum ein "Beginndatum"; fehlt es, warnt das Angebot: "Damit die Frist berücksichtigt werden kann, muss beim Durchführungszeitraum ein Anfangsdatum angegeben werden!"
+
+Bei einem neuen Angebot übernimmt OpenOlat die Vorgaben des Bezahlungsmoduls Rechnung. Haben Systemadministrator:innen in der System-Administration unter `Administration > Bezahlungsmodule > Rechnung > Konfiguration` eine "Annullierungsgebühr", also eine vorgegebene Stornierungsgebühr, für die Währung hinterlegt, die das Feld "Währung" im neuen Angebot vorschlägt, ist "Mit Gebühr" mit diesem Betrag vorausgewählt, sonst "Kostenlos". Die Zahl der Tage bei "Kostenlos stornierbar bis" füllt OpenOlat ebenfalls aus den Vorgaben vor.
+
+Teilnehmende stornieren bis zum Tag vor dem Beginndatum der Durchführung. Ohne Beginndatum im Durchführungszeitraum stornieren sie nicht selbst. Für eine Buchung gelten der Schalter "Stornierbar" und die Stornierungsbedingungen so, wie sie bei der Buchung eingestellt waren; eine spätere Änderung am Angebot betrifft nur neue Buchungen.
+
+Bei "Mit Gebühr" zeigt der Katalog beim Angebot "Kostenlose Stornierung bis zu \<Anzahl\> Tage vor Beginn." oder, ohne Frist, "Nicht kostenlos stornierbar.", und der Dialog der Buchung nennt die Stornierungsgebühr. In der Liste der Angebote zeigt die Zeile "Stornierbar" bei einem stornierbaren Angebot "Kostenlos" oder "Mit Gebühr".
+
+## PayPal Checkout {: #offer_cancellation_paypal}
+
+Eine Buchung mit "PayPal Checkout" storniert die Verwaltung der Durchführung. Das Angebot hat keinen Schalter "Stornierbar", eine Stornierung durch Teilnehmende lässt sich deshalb nicht einstellen. Wie die Verwaltung storniert, steht unter [Stornieren durch die Verwaltung](#offer_cancellation_management).
+
+## Stornieren durch die Verwaltung {: #offer_cancellation_management}
+
+Wer die Mitglieder der Durchführung verwaltet, also Kursplaner:innen, Administrator:innen und Produktbesitzer:innen, storniert eine Buchung im Tab "Mitglieder" mit "Buchung stornieren" im Menü der Mitgliederzeile:<br>
+`Course Planner > Durchführungen > "Ihre Durchführung" > Tab Mitglieder`<br>
+Das geht bei jeder Angebotsart, auch bei "PayPal Checkout", und unabhängig vom Schalter "Stornierbar". Voraussetzung ist ein Buchungsauftrag der Person, siehe [Tab Mitglieder](../../area_modules/Course_Planner_Implementations.de.md#tab_members). Hat die Person keinen, etwa weil sie direkt eingetragen wurde, fehlt "Buchung stornieren" im Menü; Sie nehmen sie dann mit "Entfernen" aus der Durchführung.
+
+[zum Seitenanfang ^](#offer_cancellation)
+
+---
+
+
+## Weiterführende Informationen {: #further_information}
+
+**Auf dieser Seite erwähnt**<br>
+[Allgemeine Funktionen: Infoseite >](../../learningresources/General_Functions_Infopage.de.md)<br>
+[Gruppe verlassen >](../../groups/Leave_a_Group.de.md)<br>
+[Course Planner: Übersicht >](../../area_modules/Course_Planner/index.de.md)<br>
+[Course Planner: Durchführungen >](../../area_modules/Course_Planner_Implementations.de.md)
+
+**Weiterführend**<br>
+[Angebotskonzepte >](index.de.md)<br>
+[Bezahlung und Kreditpunkte >](Offer_Payment.de.md)<br>
+[Angebotsarten >](../../learningresources/Offer_Types.de.md)<br>
+[Kurseinstellungen - Tab Freigabe >](../../learningresources/Course_Settings_Share/index.de.md)
+
+[Zum Seitenanfang ^](#offer_cancellation)

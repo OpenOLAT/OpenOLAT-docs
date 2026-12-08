@@ -104,7 +104,7 @@ Select this option if no further restrictions apply. All OpenOlat users for whom
 
 ![Icon PayPal Checkout](assets/cc-paypal.png){ class="size24" } **PayPal Checkout**
 
-With "PayPal Checkout", the booking is subject to a fee. You define an amount that the booking person pays with a PayPal account or a credit card (Visa/Mastercard). The option appears as soon as system administrators have [set up](../../manual_admin/administration/Payment_PayPal.md) PayPal in the system administration: `Administration > Payment modules > PayPal`. Which role you need for an offer "PayPal Checkout" is described under [Offer concepts: PayPal](../basic_concepts/Offer_Concepts.md#offer_payed_paypal).
+With "PayPal Checkout", the booking is subject to a fee. You define an amount that the booking person pays with a PayPal account or a credit card (Visa/Mastercard). The option appears as soon as system administrators have [set up](../../manual_admin/administration/Payment_PayPal.md) PayPal in the system administration: `Administration > Payment modules > PayPal`. Which role you need for an offer "PayPal Checkout" is described under [Offer concepts: PayPal](../basic_concepts/Offer_Concepts/Offer_Payment.md#offer_payed_paypal).
 
 ![Icon Without booking](assets/notBooking.jpg){ class="size24" } **Without booking**
 
@@ -195,7 +195,7 @@ Under `Course > Administration > Delete` or via the action menu ![Icon action me
 [Learning path course - Overview >](Learning_path_course/index.md)<br>
 [Offer types >](Offer_Types.md)<br>
 [PayPal Configuration >](../../manual_admin/administration/Payment_PayPal.md)<br>
-[Offer concepts >](../basic_concepts/Offer_Concepts.md)<br>
+[Offer concepts >](../basic_concepts/Offer_Concepts/index.md)<br>
 [Navigation >](../basic_concepts/Navigation.md)<br>
 [Roles and Rights: Guest access >](../basic_concepts/guest_access.md)<br>
 [Course Settings - Tab Execution >](Course_Settings_Execution.md)<br>

@@ -203,7 +203,7 @@ Mit frentix: In der Schulung zeigen wir es. Für eine Schulung wenden Sie sich a
 
 Der erste Kurs läuft. Jetzt lohnt sich, was am Anfang noch nicht wichtig war: Die Begriffe dieser Station haben Teile und Einstellungen, die den Kurs genauer steuern.
 
-- **Angebot:** [Zugangscode](../basic_concepts/Offer_Concepts.de.md), Formulare für Buchungsaufträge. Alle Einstellungen stehen auf der Seite [Katalog 2.0 - Angebote](../area_modules/catalog2.0_angebote.de.md).
+- **Angebot:** [Zugangscode](../basic_concepts/Offer_Concepts/Offer_Create.de.md#offer_types), Formulare für Buchungsaufträge. Alle Einstellungen stehen auf der Seite [Katalog 2.0 - Angebote](../area_modules/catalog2.0_angebote.de.md).
 - **Katalog:** [Launcher](../../manual_admin/administration/Modules_Catalog_2.0.de.md), [Web-Katalog](../area_modules/catalog2.0_web.de.md). Alle Einstellungen stehen auf der Seite [Katalog 2.0: Übersicht](../area_modules/catalog2.0/index.de.md).
 - **Gruppe:** [Lerngruppen](../learningresources/Members_management.de.md), [Lernbereich](../learningresources/Learning_Areas.de.md), [Mitglieder](../learningresources/Members_management.de.md), [Kollaborative Werkzeuge](../groups/Group_Administration/index.de.md) und weitere. Alle Einstellungen stehen auf der Seite [Gruppen](../groups/index.de.md).
 
@@ -216,7 +216,7 @@ Der erste Kurs läuft. Jetzt lohnt sich, was am Anfang noch nicht wichtig war: D
 [Gruppen >](../groups/index.de.md)<br>
 [Rollen und Rechte: Welche Rollen gibt es? >](../basic_concepts/Roles/index.de.md)<br>
 [Wie erstelle ich meinen ersten OpenOlat-Kurs? >](../../manual_how-to/my_first_course/my_first_course.de.md)<br>
-[Angebotskonzepte >](../basic_concepts/Offer_Concepts.de.md)<br>
+[Angebote erstellen >](../basic_concepts/Offer_Concepts/Offer_Create.de.md)<br>
 [Modul Katalog >](../../manual_admin/administration/Modules_Catalog_2.0.de.md)<br>
 [Extern verfügbarer Katalog >](../area_modules/catalog2.0_web.de.md)<br>
 [Mitgliederverwaltung >](../learningresources/Members_management.de.md)<br>

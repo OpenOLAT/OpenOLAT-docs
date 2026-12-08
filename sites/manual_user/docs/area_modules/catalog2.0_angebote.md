@@ -225,7 +225,7 @@ A click on the tile in the taxonomy launcher opens the microsite of the subject.
 [Catalog 1.0 >](catalog1.0.md)
 
 **Further reading**<br>
-[Offer concepts >](../basic_concepts/Offer_Concepts.md)<br>
+[Offer concepts >](../basic_concepts/Offer_Concepts/index.md)<br>
 [Catalog 2.0: Overview >](catalog2.0/index.md)
 
 [To the top of the page ^](#offers)

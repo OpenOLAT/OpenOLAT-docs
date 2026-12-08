@@ -239,6 +239,6 @@ In a launcher, only offers that contain a specific taxonomy keyword are displaye
 [Catalog 2.0 - Offers >](../../manual_user/area_modules/catalog2.0_angebote.md)<br>
 [Catalog 2.0 - Design >](../../manual_user/area_modules/catalog2.0_design.md)<br>
 [Course Settings - Tab Metadata >](../../manual_user/learningresources/Course_Settings_Metadata.md)<br>
-[Offer concepts >](../../manual_user/basic_concepts/Offer_Concepts.md)
+[Offer concepts >](../../manual_user/basic_concepts/Offer_Concepts/index.md)
 
 [To the top of the page ^](#catalog)

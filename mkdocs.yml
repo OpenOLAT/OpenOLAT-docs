@@ -186,6 +186,7 @@ plugins:
           Booking orders : Buchungsaufträge
           Bulk actions : Sammelaktionen
           Calendar : Kalender
+          Cancellation : Stornierung
           card2brain flashcards : card2brain Lernkarten
           Catalog : Katalog
           Catalog 1.0: Katalog 1.0
@@ -250,6 +251,7 @@ plugins:
           Create a new project : Neues Projekt erstellen
           Create and edit badges : Badges erstellen und bearbeiten
           Create courses and learning resources: Kurse und Lernressourcen erstellen
+          Create offers : Angebote erstellen
           Create questions : Fragen erstellen
           Create user : Konto erstellen
           Creating Blogs : Blog erstellen
@@ -476,6 +478,7 @@ plugins:
           Passkey : Passkey
           Password : Passwort
           Password and Authentication : Passwort und Authentifizierung
+          Payment and credit points : Bezahlung und Kreditpunkte
           Payment modules : Bezahlungsmodule
           Peer review : Peer-Review
           People : Personen
@@ -637,6 +640,7 @@ plugins:
           Virtual classrooms : Virtuelle Klassenzimmer
           WebDAV : WebDAV
           Web Catalog : Web-Katalog
+          What can be offered : Was kann angeboten werden?
           Whiteboard : Whiteboard
           Wiki : Wiki
           Work on (participants) : Bearbeiten (Teilnehmende)

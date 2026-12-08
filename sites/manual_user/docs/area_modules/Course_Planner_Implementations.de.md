@@ -259,7 +259,7 @@ An jeder Durchführung eines Produkts nehmen andere Teilnehmer:innen teil. Desha
 
 Über der Mitgliederliste wählen Sie, welche Personen die Liste zeigt. "Aktiv" zeigt die heutigen Mitglieder, "Ausstehend" die Personen mit einer ausstehenden Mitgliedschaft und "Mitglieder-Historie" jede Änderung einer Mitgliedschaft mit Datum. "Nichtmitglieder" zeigt Personen, deren Mitgliedschaft in dieser Durchführung beendet ist, zum Beispiel weil sie entfernt wurden oder ihre Mitgliedschaft abgelehnt oder storniert wurde. Wer eine ausstehende Mitgliedschaft hat, steht nicht dort, sondern unter "Ausstehend".
 
-Kann eine Person doch nicht teilnehmen, stornieren Sie ihre Buchung mit "Buchung stornieren" unter den 3 Punkten am Ende ihrer Zeile. Die Aktion erscheint, wenn die Person einen Buchungsauftrag hat, und wirkt unabhängig davon, ob das Angebot Teilnehmenden das Stornieren erlaubt, siehe [Angebotskonzepte: Stornieren durch die Verwaltung](../basic_concepts/Offer_Concepts.de.md#offer_cancellation_management).
+Kann eine Person doch nicht teilnehmen, stornieren Sie ihre Buchung mit "Buchung stornieren" unter den 3 Punkten am Ende ihrer Zeile. Die Aktion erscheint, wenn die Person einen Buchungsauftrag hat, und wirkt unabhängig davon, ob das Angebot Teilnehmenden das Stornieren erlaubt, siehe [Angebotskonzepte: Stornieren durch die Verwaltung](../basic_concepts/Offer_Concepts/Offer_Cancellation.de.md#offer_cancellation_management).
 
 In der Mitgliederliste zeigt ein Notiz-Symbol in der Spalte "Teilnehmer:inkommentar", ob zur Buchung ein Kommentar der Teilnehmer:in vorliegt; auch der Spaltenkopf zeigt nur das Symbol. Ein Klick darauf öffnet den Kommentar. Dieselbe Angabe führt die Tabelle der Buchungsaufträge im Tab Katalog in der Spalte "Kommentar Teilnehmer:in" [:octicons-tag-16:{ title="ab Release 21.1.0 (OO-9484)" }](https://track.frentix.com/issue/OO-9484){:target="_blank"}.
 
@@ -336,7 +336,7 @@ Wählen Sie im Schritt "Buchungsauftrag" die Option "Ohne Buchungsauftrag", ents
 
 Soll man eine Durchführung im Katalog buchen können, erstellen Sie dafür ein [Angebot](../../manual_user/area_modules/catalog2.0_angebote.de.md), wie für jeden Katalogeintrag.
 
-Bei den Angebotsarten "Frei verfügbar" und "Zugangscode" legen Sie im Angebot mit dem Schalter "Stornierbar" fest, ob Teilnehmende ihre Buchung selbst stornieren dürfen, jederzeit oder nur bis zum Beginndatum, siehe [Angebotskonzepte: Stornierung](../basic_concepts/Offer_Concepts.de.md#offer_cancellation). [:octicons-tag-16:{ title="ab Release 21.1.2 (OO-9977)" }](https://track.frentix.com/issue/OO-9977){:target="_blank"}
+Bei den Angebotsarten "Frei verfügbar" und "Zugangscode" legen Sie im Angebot mit dem Schalter "Stornierbar" fest, ob Teilnehmende ihre Buchung selbst stornieren dürfen, jederzeit oder nur bis zum Beginndatum, siehe [Angebotskonzepte: Stornierung](../basic_concepts/Offer_Concepts/Offer_Cancellation.de.md#offer_cancellation). [:octicons-tag-16:{ title="ab Release 21.1.2 (OO-9977)" }](https://track.frentix.com/issue/OO-9977){:target="_blank"}
 
 
 Der Teilbereich "Angebote" zeigt von oben nach unten die Übersicht, die Einstellungen, die Angebote mit dem Button "Angebot hinzufügen" und die Formulare für Buchungsaufträge.
@@ -708,7 +708,7 @@ Haben Sie eine Durchführung bereits angezeigt, finden Sie die Option zum Lösch
 [Course Planner: Produkte >](Course_Planner_Products.de.md)<br>
 [Course Planner: Termine >](Course_Planner_Events.de.md)<br>
 [Kurseinstellungen - Tab Durchführung >](../learningresources/Course_Settings_Execution.de.md)<br>
-[Angebotskonzepte >](../basic_concepts/Offer_Concepts.de.md)<br>
+[Angebotskonzepte >](../basic_concepts/Offer_Concepts/index.de.md)<br>
 [Modul Organisationen (Administrationshandbuch) >](../../manual_admin/administration/Modules_Organisations.de.md)<br>
 [Modul Gruppen (Administrationshandbuch) >](../../manual_admin/administration/Modules_Groups.de.md)<br>
 [Katalog 2.0 - Angebote >](../../manual_user/area_modules/catalog2.0_angebote.de.md)<br>

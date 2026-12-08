@@ -80,7 +80,7 @@ Mit den Filtern über der Tabelle grenzen Sie die Liste nach dem Status ein, zum
 [Bezahlungsmodule: Übersicht >](Payment_modules/index.de.md)
 
 **Weiterführend**<br>
-[Angebotskonzepte >](../../manual_user/basic_concepts/Offer_Concepts.de.md)<br>
+[Angebotskonzepte >](../../manual_user/basic_concepts/Offer_Concepts/index.de.md)<br>
 [Bezahlungsmodule: Rechnung >](Payment_Invoice.de.md)
 
 [Zum Seitenanfang ^](#PayPal)

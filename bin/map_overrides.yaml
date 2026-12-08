@@ -232,3 +232,19 @@ overrides:
     field: man
     value: manual_user/learningresources/OpenBadges/Create_and_Edit_Badges
     register: 96
+  - key: catalog.offer_type
+    field: man
+    value: manual_user/basic_concepts/Offer_Concepts/Offer_Create#offer_types
+    register: 100
+  - key: catalog.access_code
+    field: man
+    value: manual_user/basic_concepts/Offer_Concepts/Offer_Create#offer_types
+    register: 100
+  - key: catalog.cancellation_policy
+    field: man
+    value: manual_user/basic_concepts/Offer_Concepts/Offer_Cancellation#offer_invoice_cancellation
+    register: 100
+  - key: catalog.membership_confirmation
+    field: man
+    value: manual_user/basic_concepts/Offer_Concepts/Offer_Create#further_boundary_conditions
+    register: 100

@@ -225,7 +225,7 @@ Ein Klick auf die Kachel im Taxonomie-Launcher öffnet die Microsite des Fachber
 [Katalog 1.0 >](catalog1.0.de.md)
 
 **Weiterführend**<br>
-[Angebotskonzepte >](../basic_concepts/Offer_Concepts.de.md)<br>
+[Angebotskonzepte >](../basic_concepts/Offer_Concepts/index.de.md)<br>
 [Katalog 2.0: Übersicht >](catalog2.0/index.de.md)
 
 [Zum Seitenanfang ^](#offers)

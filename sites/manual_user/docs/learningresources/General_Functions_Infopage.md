@@ -141,9 +141,9 @@ The button only appears if the offer allows cancellation and your booking meets 
 - **You were enrolled without a booking order:** The button needs a booking order with the status "Done", "Open" or "Paid", see [Offer types: Status of booking orders](Offer_Types.md#order_status). You have one if you booked in the catalog or if the administration of the implementation enrolled you with an offer. You can see whether a booking order exists under [Booking orders](../personal_menu/Bookings.md).
 - **You have another role:** Only participants of the implementation and persons whose membership is still waiting for confirmation after booking see the button.
 
-In these cases, contact your coaches or the person who enrolled you. Whoever manages the members of the implementation cancels your booking regardless of the setting of the offer, see [Offer concepts: Cancellation by the administration](../basic_concepts/Offer_Concepts.md#offer_cancellation_management). If there is no booking order, this person removes you from the implementation.
+In these cases, contact your coaches or the person who enrolled you. Whoever manages the members of the implementation cancels your booking regardless of the setting of the offer, see [Offer concepts: Cancellation by the administration](../basic_concepts/Offer_Concepts/Offer_Cancellation.md#offer_cancellation_management). If there is no booking order, this person removes you from the implementation.
 
-The settings of the offer and how long each offer type can be cancelled are described in [Offer concepts: Cancellation](../basic_concepts/Offer_Concepts.md#offer_cancellation).
+The settings of the offer and how long each offer type can be cancelled are described in [Offer concepts: Cancellation](../basic_concepts/Offer_Concepts/Offer_Cancellation.md#offer_cancellation).
 
 ### Cancel a single course {: #cancel_booking_single_course}
 
@@ -313,7 +313,7 @@ The details on usage, for example in which courses the learning resource is embe
 [User tools: Booking orders >](../personal_menu/Bookings.md)<br>
 [Catalog 2.0 - Offers >](../area_modules/catalog2.0_angebote.md)<br>
 [Course Planner: Implementations >](../area_modules/Course_Planner_Implementations.md)<br>
-[Offer concepts >](../basic_concepts/Offer_Concepts.md)<br>
+[Offer concepts >](../basic_concepts/Offer_Concepts/index.md)<br>
 [Course Settings - Tab Assessment >](Course_Settings_Assessment/index.md)<br>
 [Toolbar: My Course >](../learningresources/Toolbar_My_Course.md)<br>
 [Access configuration >](../learningresources/Access_configuration.md)

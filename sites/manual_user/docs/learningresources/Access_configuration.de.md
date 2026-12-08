@@ -104,7 +104,7 @@ Wählen Sie diese Option, wenn keine weiteren Einschränkungen gelten. Alle Open
 
 ![Symbol PayPal Checkout](assets/cc-paypal.png){ class="size24" } **PayPal Checkout**
 
-Mit "PayPal Checkout" ist die Buchung kostenpflichtig. Sie legen einen Betrag fest, den die buchende Person mit einem PayPal-Konto oder einer Kreditkarte (Visa/Mastercard) bezahlt. Die Option erscheint, sobald Systemadministrator:innen PayPal in der System-Administration [eingerichtet](../../manual_admin/administration/Payment_PayPal.de.md) haben: `Administration > Bezahlungsmodule > PayPal`. Welche Rolle Sie für ein Angebot "PayPal Checkout" brauchen, steht unter [Angebotskonzepte: PayPal](../basic_concepts/Offer_Concepts.de.md#offer_payed_paypal).
+Mit "PayPal Checkout" ist die Buchung kostenpflichtig. Sie legen einen Betrag fest, den die buchende Person mit einem PayPal-Konto oder einer Kreditkarte (Visa/Mastercard) bezahlt. Die Option erscheint, sobald Systemadministrator:innen PayPal in der System-Administration [eingerichtet](../../manual_admin/administration/Payment_PayPal.de.md) haben: `Administration > Bezahlungsmodule > PayPal`. Welche Rolle Sie für ein Angebot "PayPal Checkout" brauchen, steht unter [Angebotskonzepte: PayPal](../basic_concepts/Offer_Concepts/Offer_Payment.de.md#offer_payed_paypal).
 
 ![Symbol Ohne Buchung](assets/notBooking.jpg){ class="size24" } **Ohne Buchung**
 
@@ -195,7 +195,7 @@ Unter `Kurs > Administration > Löschen` bzw. über das 3-Punkte-Menü ![Symbol 
 [Lernpfadkurs - Überblick >](Learning_path_course/index.de.md)<br>
 [Angebotsarten >](Offer_Types.de.md)<br>
 [PayPal Konfiguration >](../../manual_admin/administration/Payment_PayPal.de.md)<br>
-[Angebotskonzepte >](../basic_concepts/Offer_Concepts.de.md)<br>
+[Angebotskonzepte >](../basic_concepts/Offer_Concepts/index.de.md)<br>
 [Navigation >](../basic_concepts/Navigation.de.md)<br>
 [Rollen und Rechte: Gastzugang >](../basic_concepts/guest_access.de.md)<br>
 [Kurseinstellungen - Tab Durchführung >](Course_Settings_Execution.de.md)<br>

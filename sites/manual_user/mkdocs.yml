@@ -36,7 +36,12 @@ nav:
         - Search other users: "basic_concepts/Search_Person.md"
         - Search in a course:  "basic_concepts/Search_in_Course.md"
         - Search in the file hub:  "basic_concepts/Search_in_FileHub.md"
-      - Offer concepts: "basic_concepts/Offer_Concepts.md"
+      - Offer concepts:
+        - basic_concepts/Offer_Concepts/index.md
+        - Create offers: "basic_concepts/Offer_Concepts/Offer_Create.md"
+        - What can be offered: "basic_concepts/Offer_Concepts/Offer_Objects.md"
+        - Payment and credit points: "basic_concepts/Offer_Concepts/Offer_Payment.md"
+        - Cancellation: "basic_concepts/Offer_Concepts/Offer_Cancellation.md"
       - Portal configuration: "basic_concepts/Portal_configuration.md"
       - Chat: "basic_concepts/Chat.md"
       - Table concept: "basic_concepts/Table_Concept.md"

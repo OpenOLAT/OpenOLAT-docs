@@ -117,7 +117,7 @@ Mit "In Zwischenablage kopieren" übernehmen Sie den Direktlink in eine E-Mail o
 
 !!! info "Wichtig"
 
-    Diese Einstellung gibt es nur bei Kursen mit dem Verwendungszweck "Eigenständig". Verwaltet stattdessen der Course Planner den Kurs (Verwendungszweck "Verwendung im Course Planner"), erscheint sie im Tab Freigabe nicht, und den Teilnehmenden steht die Funktion "Kurs verlassen" nicht zur Verfügung. Haben Teilnehmende eine Durchführung im Course Planner gebucht, stornieren sie die Buchung selbst mit der Schaltfläche "Buchung stornieren" auf der Infoseite der Durchführung, je nach Durchführung im Kasten "Mein Bildungsprodukt" oder, bei einer Durchführung vom Typ Einzelkurs (eine Durchführung mit genau einem Kurs), im Kasten "Mein Kurs", siehe [Buchung stornieren](../General_Functions_Infopage.de.md#cancel_booking). Fällt eine Stornogebühr an, heisst die Schaltfläche "Buchung kostenpflichtig stornieren", und der Bestätigungsdialog nennt den Betrag. Die Schaltfläche erscheint nur, wenn das Angebot die Stornierung erlaubt; ob nur bis zum Tag vor dem Beginn der Durchführung oder jederzeit, hängt von der Angebotsart und ihrer Einstellung ab, siehe [Stornierung](../../basic_concepts/Offer_Concepts.de.md#offer_cancellation). Erscheint die Schaltfläche nicht, storniert die Verwaltung der Durchführung die Buchung, also Kursplaner:innen, Administrator:innen und Produktbesitzer:innen, siehe [Stornieren durch die Verwaltung](../../basic_concepts/Offer_Concepts.de.md#offer_cancellation_management). [:octicons-tag-16:{ title="ab Release 20.0 (OO-8397)" }](https://track.frentix.com/issue/OO-8397)
+    Diese Einstellung gibt es nur bei Kursen mit dem Verwendungszweck "Eigenständig". Verwaltet stattdessen der Course Planner den Kurs (Verwendungszweck "Verwendung im Course Planner"), erscheint sie im Tab Freigabe nicht, und den Teilnehmenden steht die Funktion "Kurs verlassen" nicht zur Verfügung. Haben Teilnehmende eine Durchführung im Course Planner gebucht, stornieren sie die Buchung selbst mit der Schaltfläche "Buchung stornieren" auf der Infoseite der Durchführung, je nach Durchführung im Kasten "Mein Bildungsprodukt" oder, bei einer Durchführung vom Typ Einzelkurs (eine Durchführung mit genau einem Kurs), im Kasten "Mein Kurs", siehe [Buchung stornieren](../General_Functions_Infopage.de.md#cancel_booking). Fällt eine Stornogebühr an, heisst die Schaltfläche "Buchung kostenpflichtig stornieren", und der Bestätigungsdialog nennt den Betrag. Die Schaltfläche erscheint nur, wenn das Angebot die Stornierung erlaubt; ob nur bis zum Tag vor dem Beginn der Durchführung oder jederzeit, hängt von der Angebotsart und ihrer Einstellung ab, siehe [Stornierung](../../basic_concepts/Offer_Concepts/Offer_Cancellation.de.md#offer_cancellation). Erscheint die Schaltfläche nicht, storniert die Verwaltung der Durchführung die Buchung, also Kursplaner:innen, Administrator:innen und Produktbesitzer:innen, siehe [Stornieren durch die Verwaltung](../../basic_concepts/Offer_Concepts/Offer_Cancellation.de.md#offer_cancellation_management). [:octicons-tag-16:{ title="ab Release 20.0 (OO-8397)" }](https://track.frentix.com/issue/OO-8397)
 
 #### Administrative Freigabe {: #section_share_admin_access}
 
@@ -172,11 +172,11 @@ Unter dem Button steht jedes Angebot in einem eigenen Kasten. Sein Titel nennt d
 Ist "Buchbare und offene Angebote" gespeichert, erreichen Sie den Button "Angebot hinzufügen" so:<br>
 `Kurs > Administration > Einstellungen > Tab "Freigabe" > Abschnitt "Angebot" > Button "Angebot hinzufügen"`
 
-Eine Buchung über ein Angebot des Kurses beenden Teilnehmende, indem sie den Kurs verlassen. Ob und wann sie das dürfen, legen Sie weiter oben unter [Teilnehmer:innen können austreten](#section_share_leave) fest. Stornieren lässt sich eine Buchung nur bei einem Angebot einer Durchführung im Course Planner, siehe [Stornierung](../../basic_concepts/Offer_Concepts.de.md#offer_cancellation).
+Eine Buchung über ein Angebot des Kurses beenden Teilnehmende, indem sie den Kurs verlassen. Ob und wann sie das dürfen, legen Sie weiter oben unter [Teilnehmer:innen können austreten](#section_share_leave) fest. Stornieren lässt sich eine Buchung nur bei einem Angebot einer Durchführung im Course Planner, siehe [Stornierung](../../basic_concepts/Offer_Concepts/Offer_Cancellation.de.md#offer_cancellation).
 
 Mehr über Angebote und den Katalog finden Sie hier:<br>
 [Katalog >](../../area_modules/catalog2.0/index.de.md)<br>
-[Angebotskonzepte: Die Angebotsarten >](../../basic_concepts/Offer_Concepts.de.md#offer_types)<br>
+[Angebotskonzepte: Die Angebotsarten >](../../basic_concepts/Offer_Concepts/Offer_Create.de.md#offer_types)<br>
 [Angebote erstellen >](../../area_modules/catalog2.0_angebote.de.md)<br>
 [Anbieten von Durchführungen im Katalog >](../../area_modules/Course_Planner_Implementations.de.md#tab_catalog)
 
@@ -220,7 +220,7 @@ Ist der Kurs im Course Planner einem Produkt zugeordnet, zeigt der Block "Produk
 [Navigation >](../../basic_concepts/Navigation.de.md)<br>
 [Kurseinstellungen - Tab Durchführung >](../Course_Settings_Execution.de.md)<br>
 [Allgemeine Funktionen: Infoseite >](../General_Functions_Infopage.de.md)<br>
-[Angebotskonzepte >](../../basic_concepts/Offer_Concepts.de.md)<br>
+[Angebotskonzepte >](../../basic_concepts/Offer_Concepts/index.de.md)<br>
 [Rollen und Rechte: Welche Rollen gibt es? >](../../basic_concepts/Roles/index.de.md)<br>
 [Wie kann ich meine Kurse durch Suchmaschinen finden lassen? >](../../../manual_how-to/oai_pmh/oai_pmh.de.md)<br>
 [Modul SEO / OAI-PMH Metadaten >](../../../manual_admin/administration/Modules_OAI.de.md)<br>

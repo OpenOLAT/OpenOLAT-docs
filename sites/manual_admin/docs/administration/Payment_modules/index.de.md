@@ -58,6 +58,6 @@ Schalter, Option und Satz speichert OpenOlat sofort.
 ## Weiterführende Informationen {: #further_information}
 
 [Angebotsarten >](../../../manual_user/learningresources/Offer_Types.de.md)<br>
-[Angebotskonzepte >](../../../manual_user/basic_concepts/Offer_Concepts.de.md)
+[Angebotskonzepte >](../../../manual_user/basic_concepts/Offer_Concepts/index.de.md)
 
 [Zum Seitenanfang ^](#payment)

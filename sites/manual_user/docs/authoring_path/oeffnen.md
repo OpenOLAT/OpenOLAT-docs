@@ -203,7 +203,7 @@ With frentix: we show it in a training. For a training, contact your organisatio
 
 The first course is running. Now the things that did not matter at the start pay off: the terms of this station have parts and settings that control the course more precisely.
 
-- **Offer:** [Access code](../basic_concepts/Offer_Concepts.md), Booking order forms. All settings are on the page [Catalog 2.0 - Offers](../area_modules/catalog2.0_angebote.md).
+- **Offer:** [Access code](../basic_concepts/Offer_Concepts/Offer_Create.md#offer_types), Booking order forms. All settings are on the page [Catalog 2.0 - Offers](../area_modules/catalog2.0_angebote.md).
 - **Catalog:** [Launcher](../../manual_admin/administration/Modules_Catalog_2.0.md), [Web catalog](../area_modules/catalog2.0_web.md). All settings are on the page [Catalog 2.0: Overview](../area_modules/catalog2.0/index.md).
 - **Group:** [Learning groups](../learningresources/Members_management.md), [Learning area](../learningresources/Learning_Areas.md), [Members](../learningresources/Members_management.md), [Collaborative tools](../groups/Group_Administration/index.md) and more. All settings are on the page [Groups](../groups/index.md).
 
@@ -216,7 +216,7 @@ The first course is running. Now the things that did not matter at the start pay
 [Groups >](../groups/index.md)<br>
 [Roles and Rights: Which roles are available? >](../basic_concepts/Roles/index.md)<br>
 [How do I create my first OpenOlat course? >](../../manual_how-to/my_first_course/my_first_course.md)<br>
-[Offer concepts >](../basic_concepts/Offer_Concepts.md)<br>
+[Create offers >](../basic_concepts/Offer_Concepts/Offer_Create.md)<br>
 [Module Catalog >](../../manual_admin/administration/Modules_Catalog_2.0.md)<br>
 [Externally available catalog >](../area_modules/catalog2.0_web.md)<br>
 [Members management >](../learningresources/Members_management.md)<br>

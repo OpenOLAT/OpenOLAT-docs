@@ -58,6 +58,6 @@ OpenOlat saves the switch, the option and the rate immediately.
 ## Further information {: #further_information}
 
 [Offer types >](../../../manual_user/learningresources/Offer_Types.md)<br>
-[Offer concepts >](../../../manual_user/basic_concepts/Offer_Concepts.md)
+[Offer concepts >](../../../manual_user/basic_concepts/Offer_Concepts/index.md)
 
 [To the top of the page ^](#payment)

@@ -239,6 +239,6 @@ In einem Launcher werden (von den Systemadministrator:innen so festgelegt) nur A
 [Katalog 2.0 - Angebote >](../../manual_user/area_modules/catalog2.0_angebote.de.md)<br>
 [Katalog 2.0 - Design >](../../manual_user/area_modules/catalog2.0_design.de.md)<br>
 [Kurseinstellungen - Tab Metadaten >](../../manual_user/learningresources/Course_Settings_Metadata.de.md)<br>
-[Angebotskonzepte >](../../manual_user/basic_concepts/Offer_Concepts.de.md)
+[Angebotskonzepte >](../../manual_user/basic_concepts/Offer_Concepts/index.de.md)
 
 [zum Seitenanfang ^](#catalog)
