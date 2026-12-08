@@ -436,25 +436,24 @@ nav:
       - In courses: "learningresources/Tests_at_course_level.md"
       - Export: "learningresources/Test_export.md"
     - Test questions (QTI):
-      - Question types:
-        - learningresources/Test_question_types/index.md
-        - Single choice: "learningresources/Test_question_types/Single_choice.md"
-        - Multiple choice: "learningresources/Test_question_types/Multiple_choice.md"
-        - Kprim: "learningresources/Test_question_types/Kprim.md"
-        - Match: "learningresources/Test_question_types/Match.md"
-        - Drag and Drop: "learningresources/Test_question_types/Drag_and_drop.md"
-        - True/false: "learningresources/Test_question_types/True_false.md"
-        - Gap FIB text: "learningresources/Test_question_types/Gap_text.md"
-        - Gap FIB numerical: "learningresources/Test_question_types/Gap_numerical.md"
-        - Gap with dropdown: "learningresources/Test_question_types/Gap_dropdown.md"
-        - Gap mixed: "learningresources/Test_question_types/Gap_mixed.md"
-        - Hottext: "learningresources/Test_question_types/Hottext.md"
-        - Hotspot: "learningresources/Test_question_types/Hotspot.md"
-        - Order: "learningresources/Test_question_types/Order.md"
-        - Essay: "learningresources/Test_question_types/Essay.md"
-        - Upload file: "learningresources/Test_question_types/Upload_file.md"
-        - Drawing: "learningresources/Test_question_types/Drawing.md"
+      - learningresources/Test_question_types/index.md
       - Question configuration: "learningresources/Configure_test_questions.md"
+      - Single choice: "learningresources/Test_question_types/Single_choice.md"
+      - Multiple choice: "learningresources/Test_question_types/Multiple_choice.md"
+      - Kprim: "learningresources/Test_question_types/Kprim.md"
+      - Match: "learningresources/Test_question_types/Match.md"
+      - Drag and Drop: "learningresources/Test_question_types/Drag_and_drop.md"
+      - True/false: "learningresources/Test_question_types/True_false.md"
+      - Gap FIB text: "learningresources/Test_question_types/Gap_text.md"
+      - Gap FIB numerical: "learningresources/Test_question_types/Gap_numerical.md"
+      - Gap with dropdown: "learningresources/Test_question_types/Gap_dropdown.md"
+      - Gap mixed: "learningresources/Test_question_types/Gap_mixed.md"
+      - Hottext: "learningresources/Test_question_types/Hottext.md"
+      - Hotspot: "learningresources/Test_question_types/Hotspot.md"
+      - Order: "learningresources/Test_question_types/Order.md"
+      - Essay: "learningresources/Test_question_types/Essay.md"
+      - Upload file: "learningresources/Test_question_types/Upload_file.md"
+      - Drawing: "learningresources/Test_question_types/Drawing.md"
     - CP learning content:
       - Administration:
         - learningresources/CP_Administration/index.md
