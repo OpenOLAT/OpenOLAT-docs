@@ -46,9 +46,14 @@ try {
 				onShow: function() { document.addEventListener("keydown", onKey); },
 				onClose: function() { document.removeEventListener("keydown", onKey); }
 			});
+			/* SVG graphics stay sharp at any size, but would open at the width written in
+			   the file: stretch them to the window (08.12.2026) */
+			if (/\.svg([?#]|$)/i.test(event.target.src)) {
+				instance.element().querySelector("img").style.width = "95vw";
+			}
 			/* Screenshots of the old capture rule are stored at exactly 1150 px and would stay
 			   small in the lightbox: stretch them to the window, at most 1400 px (21.10.2026) */
-			if (event.target.naturalWidth === 1150) {
+			else if (event.target.naturalWidth === 1150) {
 				instance.element().querySelector("img").style.width = "min(95vw, 1400px)";
 			}
 			/* Small screenshots under 400 px would open at the size they already have on the
