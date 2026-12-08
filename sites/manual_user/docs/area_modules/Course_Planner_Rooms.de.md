@@ -43,7 +43,7 @@ Sie finden die Raumverwaltung im Course Planner unter<br>
 
 Unter «Raumplanung» sehen Sie jede Buchung, die aus den Terminen Ihrer Kurse entstanden ist.
 
-Eine Buchung entsteht, sobald Sie einem Termin einen Raum zuweisen. Sie entsteht ebenso, wenn Sie Termine kopieren: beim Kopieren einer Durchführung mitsamt ihren Terminen ([Raumbuchungen beim Kopieren übernehmen](Course_Planner_Implementations.de.md#copy_rooms)) [:octicons-tag-16:{ title="ab Release 21.0.2 (OO-9710)" }](https://track.frentix.com/issue/OO-9710){:target="_blank"} und beim Kopieren eines Kurses mit seinen Terminen ([Termine und Raumbuchungen](../learningresources/Course_Copy_Wizard.de.md#events_rooms)) [:octicons-tag-16:{ title="ab Release 21.0 (OO-9459)" }](https://track.frentix.com/issue/OO-9459){:target="_blank"}.
+Eine Buchung entsteht, sobald Sie einem Termin einen Raum zuweisen. Sie entsteht ebenso, wenn Sie Termine kopieren: beim Kopieren einzelner oder mehrerer Termine ([Termine kopieren](Course_Planner_Events.de.md#copy_events)) [:octicons-tag-16:{ title="ab Release 21.1.0 (OO-9744)" }](https://track.frentix.com/issue/OO-9744){:target="_blank"}, beim Kopieren einer Durchführung mitsamt ihren Terminen ([Raumbuchungen beim Kopieren übernehmen](Course_Planner_Implementations.de.md#copy_rooms)) [:octicons-tag-16:{ title="ab Release 21.0.2 (OO-9710)" }](https://track.frentix.com/issue/OO-9710){:target="_blank"} und beim Kopieren eines Kurses mit seinen Terminen ([Termine und Raumbuchungen](../learningresources/Course_Copy_Wizard.de.md#events_rooms)) [:octicons-tag-16:{ title="ab Release 21.0 (OO-9459)" }](https://track.frentix.com/issue/OO-9459){:target="_blank"}. Jede Kopie übernimmt nur die Buchungen aktiver Räume; beim Kopieren von Terminen und Kursen übernimmt sie zudem nur Räume, die Sie selbst buchen können. [:octicons-tag-16:{ title="ab Release 21.1.4 (OO-10070)" }](https://track.frentix.com/issue/OO-10070){:target="_blank"}
 
 Über der Tabelle wählen Sie den Zeitraum der Anzeige: «Heute und Bevorstehende», «Letzte 3 Monate» oder «Individuell» mit einer selbst gewählten Zeitspanne.
 
@@ -120,10 +120,10 @@ Auch im Kalender einer einzelnen Raumzeile öffnet ein Klick auf eine Buchung da
 ## Weiterführende Informationen {: #further_information}
 
 [Course Planner: Übersicht >](../area_modules/Course_Planner/index.de.md)<br>
+[Course Planner: Termine >](../area_modules/Course_Planner_Events.de.md)<br>
 [Course Planner: Durchführungen >](Course_Planner_Implementations.de.md)<br>
 [Kopieren eines Kurses mit Wizard >](../learningresources/Course_Copy_Wizard.de.md)<br>
 [Modul Räume (Administrationshandbuch) >](../../manual_admin/administration/Modules_Rooms.de.md)<br>
-[Course Planner: Termine >](../area_modules/Course_Planner_Events.de.md)<br>
 [Course Planner: Import / Export >](Course_Planner_Import_Export/index.de.md)
 
 [zum Seitenanfang ^](#course_planner_rooms)

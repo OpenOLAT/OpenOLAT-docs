@@ -143,13 +143,20 @@ Wiederholt sich ein Termin der Durchführung, kopieren Sie ihn, statt ihn neu zu
 
 Einen einzelnen Termin kopieren Sie mit "Kopieren" im 3-Punkte-Menü seiner Zeile, mehrere Termine mit Häkchen und dem Button "Kopieren" über der Liste. Was die Kopie übernimmt und wie sich die beiden Wege unterscheiden, beschreibt [Einen oder mehrere Termine kopieren](../learningresources/Events_and_absences.de.md#copy_events).
 
-Ist das Modul "Räume" aktiviert, übernimmt die Kopie auch die Räume des Ausgangstermins. Beim Kopieren eines einzelnen Termins sind die Räume im Dialog "Termin bearbeiten" im Feld "Räume" vorausgewählt und werden mit "Speichern" gebucht. Beim Kopieren mehrerer Termine bucht OpenOlat die Räume sofort.
+Ist das Modul "Räume" aktiviert, übernimmt die Kopie die Räume des Ausgangstermins, die Sie selbst buchen können. Es sind dieselben Räume, die Ihnen die Raumauswahl im Feld "Räume" anbietet: aktive Räume in Gebäuden, die allen offenstehen, und in Gebäuden mit [Organisationseinschränkung](../../manual_admin/administration/Modules_Rooms.de.md#building_org_restriction), die für eine Organisation freigegeben sind, der Sie angehören. So bucht eine Kopie nur Räume, die noch vergeben werden und für die Sie eine Freigabe haben. Kopieren Systemadministrator:innen, übernimmt die Kopie die aktiven Räume aller Gebäude, auch der Gebäude mit Organisationseinschränkung. [:octicons-tag-16:{ title="ab Release 21.1.4 (OO-10070)" }](https://track.frentix.com/issue/OO-10070){:target="_blank"}
+
+Fehlt in der Kopie ein Raum, hat das einen dieser Gründe:
+
+- Der Raum ist inaktiv und kann nicht mehr gebucht werden.
+- Die Organisationseinschränkung seines Gebäudes enthält keine Organisation, der Sie angehören.
+
+OpenOlat lässt einen solchen Raum stillschweigend weg. Beim Kopieren eines einzelnen Termins sehen Sie die übernommenen Räume im Dialog "Termin bearbeiten" im Feld "Räume"; sie sind dort vorausgewählt und werden mit "Speichern" gebucht. Beim Kopieren mehrerer Termine bucht OpenOlat die Räume sofort, und Sie prüfen sie in der Detailansicht jeder Kopie. Für einen fehlenden Raum weisen Sie im Feld "Räume" einen anderen zu, bei einer bereits angelegten Kopie mit "Bearbeiten"; die Raumauswahl bietet Ihnen nur Räume an, die Sie buchen können.
 
 ![Der Dialog Termin bearbeiten einer Kopie im Course Planner mit dem vom Ausgangstermin übernommenen Raum im Feld Räume](assets/course_planner_events_copy_event_rooms_v1_de.png){ class="shadow lightbox" title="Dialog Termin bearbeiten einer Kopie · 2026.10.21" }
 
 !!! warning "Raum doppelt belegt, bis Sie die Kopie umdatieren"
 
-    Die Kopie liegt auf demselben Datum und zur selben Zeit wie der Ausgangstermin. Bis Sie sie umdatieren, belegt sie dieselben Räume ein zweites Mal. In der Raumauswahl steht der Raum deshalb unter "Besetzt", und die Detailansicht der Kopie zeigt die Warnung zur Doppelbuchung. Ändern Sie beim Kopieren eines einzelnen Termins Datum und Zeit, bevor Sie speichern. Kopierte Termine einer Mehrfachauswahl datieren Sie danach einzeln mit "Bearbeiten" um.
+    Die Kopie liegt auf demselben Datum und zur selben Zeit wie der Ausgangstermin. Bis Sie sie umdatieren, belegt sie die übernommenen Räume ein zweites Mal. In der Raumauswahl steht der Raum deshalb unter "Besetzt", und die Detailansicht der Kopie zeigt die Warnung zur Doppelbuchung. Ändern Sie beim Kopieren eines einzelnen Termins Datum und Zeit, bevor Sie speichern. Kopierte Termine einer Mehrfachauswahl datieren Sie danach einzeln mit "Bearbeiten" um.
 
 Nach dem Kopieren mehrerer Termine gilt jede Kopie zunächst für niemanden: In ihrer Detailansicht zeigt die Tabelle zuunterst in der Spalte "Status" den Wert "Ausgeschlossen". Mit "Teilnehmer wieder einschliessen" im 3-Punkte-Menü der Zeile nehmen Sie die Teilnehmenden auf, siehe [Für wen ein Termin gilt](#event_elements).
 
@@ -178,7 +185,8 @@ Die Termine, die die Liste gerade zeigt, laden Sie mit dem Download-Button recht
 [Course Planner: Import / Export >](../../manual_user/area_modules/Course_Planner_Import_Export/index.de.md)<br>
 [Kurseinstellungen - Tab Durchführung >](../../manual_user/learningresources/Course_Settings_Execution.de.md)<br>
 [Course Planner: Raumverwaltung >](../../manual_user/area_modules/Course_Planner_Rooms.de.md)<br>
-[Termine und Absenzen >](../../manual_user/learningresources/Events_and_absences.de.md)
+[Termine und Absenzen >](../../manual_user/learningresources/Events_and_absences.de.md)<br>
+[Modul Räume >](../../manual_admin/administration/Modules_Rooms.de.md)
 
 **Weiterführend**<br>
 [Wie erstelle ich meinen ersten OpenOlat-Kurs? >](../../manual_how-to/my_first_course/my_first_course.de.md)<br>
@@ -189,8 +197,7 @@ Die Termine, die die Liste gerade zeigt, laden Sie mit dem Download-Button recht
 [Course Planner: Reports >](../../manual_user/area_modules/Course_Planner_Reports/index.de.md)<br>
 [Wie kann ich mit dem Course Planner einen Kurs in mehreren Durchführungen planen und durchführen? >](../../manual_how-to/course_planner_courses/course_planner_courses.de.md)<br>
 [Wie kann ich mit dem Course Planner ein Produkt aus mehreren Kursen planen und durchführen? >](../../manual_how-to/course_planner_curriculum/course_planner_curriculum.de.md)<br>
-[Modul Course Planner >](../../manual_admin/administration/Modules_Course_Planner.de.md)<br>
-[Modul Räume >](../../manual_admin/administration/Modules_Rooms.de.md)
+[Modul Course Planner >](../../manual_admin/administration/Modules_Course_Planner.de.md)
 
 [zum Seitenanfang ^](#events)
 

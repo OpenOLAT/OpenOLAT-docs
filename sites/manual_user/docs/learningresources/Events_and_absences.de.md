@@ -161,7 +161,7 @@ Einen einzelnen Termin kopieren oder löschen Sie auch über das 3-Punkte-Menü 
 
 ![Mit Häkchen bei einem Termin erscheinen über der Liste die Buttons "Kopieren" und "Löschen"; dieselben Optionen stehen im 3-Punkte-Menü am Ende der Zeile](assets/events_and_absences_tab_events_copy_v2_de.png){ class="shadow lightbox" title="Tab Termine in der Kurs-Administration · 2026.10.09" }
 
-#### Einen oder mehrere Termine kopieren [:octicons-tag-16:{ title="ab Release 21.1.0 (OO-9744)" }](https://track.frentix.com/issue/OO-9744){:target="_blank"} {: #copy_events}
+### Einen oder mehrere Termine kopieren [:octicons-tag-16:{ title="ab Release 21.1.0 (OO-9744)" }](https://track.frentix.com/issue/OO-9744){:target="_blank"} {: #copy_events}
 
 Findet derselbe Unterricht noch einmal statt, kopieren Sie den Termin und ändern danach nur noch Datum und Zeit. Die Kopie übernimmt die übrigen Angaben des Ausgangstermins. Sie kopieren Termine im Tab "Termine":<br>
 `Kurs > Administration > Termine und Absenzen > Tab Termine`
@@ -181,7 +181,7 @@ Die Kopie übernimmt vom Ausgangstermin:
 - **Fachbereiche**
 - **Dozenten**: dieselben Dozent:innen wie der Ausgangstermin. Hat der Ausgangstermin keine Dozent:innen, bleibt auch die Kopie ohne. Anders als bei einem neuen Termin sind dann nicht alle Kursbetreuer:innen vorgewählt.
 - **Beschreibung**, "Vorbereitung/Nachbereitung" und "Präsenz"
-- **Räume**, wenn der Termin im Course Planner geplant wird und das Modul "Räume" aktiviert ist: [Termine kopieren im Course Planner](../area_modules/Course_Planner_Events.de.md#copy_events)
+- **Räume**, wenn der Termin im Course Planner geplant wird und das Modul "Räume" aktiviert ist: nur die Räume, die Sie selbst buchen können, siehe [Termine kopieren im Course Planner](../area_modules/Course_Planner_Events.de.md#copy_events) [:octicons-tag-16:{ title="ab Release 21.1.4 (OO-10070)" }](https://track.frentix.com/issue/OO-10070){:target="_blank"}
 
 Nicht übernommen werden die erfassten Absenzen. Die Anwesenheitskontrolle der Kopie ist offen, auch wenn sie beim Ausgangstermin bereits abgeschlossen war.
 

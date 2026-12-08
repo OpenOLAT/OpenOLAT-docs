@@ -666,13 +666,13 @@ Die Auswahl ist nur aktiv, wenn überhaupt Termine kopiert werden, also wenn bei
     Der Abschnitt erscheint nur, wenn ein:e Systemadministrator:in das Modul "Räume" aktiviert hat.<br>
     [Räume verwalten (Administrationshandbuch) >](../../manual_admin/administration/Modules_Rooms.de.md#activation)
 
-Die Kopie übernimmt den Raum der ursprünglichen Buchung. Der Zeitraum der Buchung folgt dem kopierten Termin: Verschieben Sie mit "Alle Daten schieben" die Termine, verschieben sich die Buchungen mit. OpenOlat prüft beim Kopieren nicht, ob der Raum im neuen Zeitraum noch frei ist. Konflikte wie eine Doppelbuchung erscheinen erst danach als Warnung in der [Raumplanung](Course_Planner_Rooms.de.md#room_scheduling).
+Die Kopie übernimmt den Raum der ursprünglichen Buchung, wenn der Raum aktiv ist; Buchungen inaktiver Räume übernimmt sie nicht. [:octicons-tag-16:{ title="ab Release 21.1.4 (OO-10070)" }](https://track.frentix.com/issue/OO-10070){:target="_blank"} Der Zeitraum der Buchung folgt dem kopierten Termin: Verschieben Sie mit "Alle Daten schieben" die Termine, verschieben sich die Buchungen mit. OpenOlat prüft beim Kopieren nicht, ob der Raum im neuen Zeitraum noch frei ist. Konflikte wie eine Doppelbuchung erscheinen erst danach als Warnung in der [Raumplanung](Course_Planner_Rooms.de.md#room_scheduling).
 
 Im Schritt "Übersicht Elemente" erscheint bei aktivem Modul und gewählter Option "Kopieren" zusätzlich die Spalte "#Räume"; klappen Sie ein Element auf, führt die Tabelle "Termine" dort auch die Spalte "Räume" mit den gebuchten Räumen. Mit "Nicht kopieren" fehlen beide Spalten.
 
 Die Aktion "Element kopieren" steht Administrator:innen, Kursplaner:innen und Produktbesitzer:innen zur Verfügung. Die vollständige Übersicht finden Sie in der [Rechte-Matrix](Course_Planner/index.de.md#rights_matrix) des Course Planners.
 
-Einzelne Termine kopieren Sie stattdessen in der Terminliste einer Durchführung mit der Aktion "Kopieren". Markieren Sie dort mehrere Termine und kopieren Sie diese gemeinsam, übernimmt OpenOlat die Raumbuchungen sofort. Kopieren Sie einen einzelnen Termin, öffnet sich der Dialog "Termin bearbeiten" mit den Räumen des Ausgangstermins im Feld "Räume"; mit "Speichern" bucht OpenOlat sie. Mehr dazu unter [Termine kopieren](Course_Planner_Events.de.md#copy_events).
+Einzelne Termine kopieren Sie stattdessen in der Terminliste einer Durchführung mit der Aktion "Kopieren". Setzen Sie dort bei mehreren Terminen ein Häkchen und kopieren Sie diese gemeinsam, bucht OpenOlat die Räume sofort. Kopieren Sie einen einzelnen Termin, öffnet sich der Dialog "Termin bearbeiten" mit den Räumen des Ausgangstermins im Feld "Räume"; mit "Speichern" bucht OpenOlat sie. Auf beiden Wegen übernimmt die Kopie nur die Räume, die Sie selbst buchen können. Mehr dazu unter [Termine kopieren](Course_Planner_Events.de.md#copy_events).
 
 [zum Seitenanfang ^](#implementations)
 
