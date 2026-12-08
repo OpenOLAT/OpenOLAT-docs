@@ -97,7 +97,7 @@ Which participants have given their consent to the course-specific terms of use 
 
 ### Acceptance of terms of use when copying courses
 
-[Learning path courses](../learningresources/Creating_learning_path_courses.md) can be copied with the help of a wizard: `Course > Administration > Copy with wizard`. In the wizard, you specify before copying which [course settings](../learningresources/Course_Settings/index.md) the copy takes over, including the terms of use.
+You copy [learning path courses](../learningresources/Creating_learning_path_courses.md) with a wizard that you open with the menu item "Copy with wizard": `Course > Administration > Copy with wizard`. The menu item exists only in learning path courses. In the wizard, you specify before copying which [course settings](../learningresources/Course_Settings/index.md) the copy takes over, including the terms of use. With "Customize", the step "Disclaimer" follows, in which you edit the terms of use for the copy.
 
 ![In the step Copy options, the row Terms of use decides with Customize, Copy or Don't copy whether the copy takes over the terms of use](assets/terms_of_use_course_copy_v1_en.png){ class="shadow lightbox" title="Copy course wizard, Copy options step · 2026.11.27" }
 

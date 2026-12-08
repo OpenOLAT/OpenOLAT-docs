@@ -255,22 +255,19 @@ Open the binder (step 2) and select the "Access control" tab. The "Add access ri
 
 **Release to external users**
 
-To share with external persons without their own OpenOlat account, select "Add invitation". OpenOlat then sends an invitation by e-mail. External persons receive access for a maximum of 180 days.
+To share with external persons without their own OpenOlat account, select "Add invitation". OpenOlat then sends an invitation by e-mail. By default, the access of external persons ends 180 days after the invitation.
 
-[To the top of the page ^](#course_element_portfolio)
-
----
-
+<br>
 
 **The wizard for setting up the release**
 
-"Add access rights" guides you through a wizard. In it you define
+The button "Add access rights" opens a menu. The entries "Choose owner of course", "Choose coach of course", "Choose participant of course" and "Add member" guide you through a wizard. In it you define
 
 * to whom you release your binder.
 * whether the persons may comment, assess or both, separately for the sections of your binder. External persons can only comment, but not assess.
 * whether OpenOlat sends an e-mail with the link to the binder.
 
-![First step "Choose a user" in the wizard "Add access rights" with the user search, followed by "Overview", "Access rights" and "Send mail"](assets/course_element_portfolio_task_give_access_wizard1_v2_en.png){ class="shadow lightbox" title="Wizard Add access rights · 2026.11.02" }
+![First step "Choose a user" in the wizard "Add member" with the user search, followed by "Overview", "Access rights" and "Send mail"](assets/course_element_portfolio_task_give_access_wizard1_v2_en.png){ class="shadow lightbox" title="Wizard Add member · 2026.11.02" }
 
 
 !!! tip "Tip"

@@ -1,10 +1,10 @@
 # Assessment tool - reset data {: #reset_data}
 
-With the help of the **wizard** the data of participants of a course can be reset. The reset can be done for the whole course or only for selected course elements for all or selected participants.
+If participants are to work through a course or individual course elements again from the start, you reset their data. A wizard guides you step by step: you reset the data for the entire course or only for selected course elements, for all or only for selected participants.
 
-However, you can also reset data for specific participants or course elements selectively **without using the wizard**.
+You can also reset the data of [specific participants](#members) or [course elements](#course_elements) without using the wizard.
 
-Depending on the course element or course configuration, progress, number of attempts, points, success status, assessment approvals, and reminders, for example, are reset. 
+Depending on the course element and the course configuration, OpenOlat resets, for example, the progress, the number of attempts, points, the success status, the release of the assessment and reminders.
 
 
 ## Back up your data before resetting {: #backup}
@@ -49,11 +49,13 @@ The generated zip files are then listed at the bottom of the screen and can be d
 
 ## Reset data with Wizard {: #wizard}
 
+With the wizard, you reset the data of several participants and course elements in one go. You start it in the assessment tool with the "Reset data" button at the top right: `Course > Administration > Assessment tool`. The button of the same name above the table of participants only appears once you have selected people, and resets without the wizard, see [below](#members).
+
 ![Button "Reset data" at the top right](assets/assessment_tool_reset_data_wizard1_v1_de.png){ class="shadow lightbox" title="Overview of the assessment tool" }
 
 ![Choice between "Entire course"/"Selected course elements" and "All participants"/"Selected participants"](assets/assessment_tool_reset_data_wizard2_v1_de.png){ class="shadow lightbox" title="Wizard step General selection" }
 
-If you select the options "Selected participants" and "Selected course elements" in the wizard, you will be guided through the sub-steps in the wizard and asked again at the end whether you want to proceed with the reset.
+In the first step "General selection", "Entire course" and "All participants" are preselected. If you select "Selected course elements" or "Selected participants", the wizard also guides you through the steps "Selection of course elements" or "Selection of participants". In the last step "Confirmation", you tick the box to confirm that you understand the consequences. Only then does OpenOlat reset the data.
 
 ![List of course elements to check](assets/assessment_tool_reset_data_wizard3_v1_de.png){ class="shadow lightbox" title="Wizard step Select course elements" }
 
@@ -68,18 +70,17 @@ If you select the options "Selected participants" and "Selected course elements"
 
 ![Steps 1 to 4 marked: select course element, "Participants" tab, checkbox selection and "Reset data" button](assets/assessment_tool_reset_data_member1_v1_de.png){ class="shadow lightbox" title="Course element in the assessment tool" }
 
-1. Open course → Administration → Assessment tool → Select course element<br>
-(When you click on the root element of the course (top level), the following steps apply to all course elements.)
+1. Open the assessment tool under `Course > Administration > Assessment tool` and select the course element.<br>
+If you select the root element of the course (top level), the following steps apply to all course elements.
 2. Select tab participants
-3. Click on a participant in the table → Participant overview opens.<br>
-For multiple participants, select the corresponding checkboxes in the first column.
+3. In the first column, tick the checkboxes of the participants whose data you want to reset.
 4. As soon as at least one person is selected, additional buttons appear above the table.
 After clicking on the "Reset data" button, the data of the selected persons will be reset after a security prompt.
 
 
 ### Reset in the Learning Path Tool {: #members_learning_path}
 
-1. Open course → Administration → Select Learning Path Tool
+1. In the course, click "Learning path" in the toolbar. This entry only exists in [learning path courses](Learning_path_course/index.md).
 
 ![Menu item "Learning path" highlighted](assets/assessment_tool_reset_data_member2_v1_de.png){ class="shadow lightbox" title="Toolbar of the course" }
 
@@ -87,7 +88,7 @@ After clicking on the "Reset data" button, the data of the selected persons will
 
 ![List of participants with progress and pass status](assets/assessment_tool_reset_data_member3_v1_de.png){ class="shadow lightbox" title="Learning path tool of the course" }
 
-3. Click on the three-dot icon at the end of a line. There you will find the option "Reset data". You can reset data for individual course elements or for the course as a whole by selecting the top icon for the entire course.
+3. Click on the three-dot icon at the end of a line. There you will find the option "Reset data". You can reset this person's data for individual course elements or for the course as a whole by selecting the top icon for the entire course.
 
 ![Context menu of a participant with the "Reset data" option](assets/assessment_tool_reset_data_member4_v1_de.png){ class="shadow lightbox" title="Learning path detail view" }
 
@@ -252,9 +253,10 @@ If you have selected a course element "Test" in the assessment tool, you have th
 
 ## Further information {: #further_information}
 
+[Learning path course - Overview >](Learning_path_course/index.md)<br>
 [Assessment tool: Participants >](Assessment_tool_tab_Users.md)<br>
 [Delete course >](Course_Delete.md)<br>
-[Delete user >](../../manual_admin/usermanagement/Delete_User.md)<br>
+[Delete user >](../../manual_admin/usermanagement/Delete_User.md)
 
 [To the top of the page ^](#reset_data)
 

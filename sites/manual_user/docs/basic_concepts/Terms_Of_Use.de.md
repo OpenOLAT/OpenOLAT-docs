@@ -97,9 +97,9 @@ Welche Teilnehmer:innen ihre Zustimmung zu den kursspezifischen Nutzungsbedingun
 
 ### Übernahme von Nutzungsbedingungen beim Kopieren von Kursen
 
-[Lernpfadkurse](../learningresources/Creating_learning_path_courses.de.md) können mit Hilfe eines Wizards kopiert werden: `Kurs > Administration > Kopieren mit Wizard`. Im Wizard legen Sie vor dem Kopieren fest, welche [Kurseinstellungen](../learningresources/Course_Settings/index.de.md) die Kopie übernimmt, darunter die Nutzungsbedingungen.
+[Lernpfadkurse](../learningresources/Creating_learning_path_courses.de.md) kopieren Sie mit einem Assistenten, den Sie über den Menüpunkt "Kopieren mit Wizard" öffnen: `Kurs > Administration > Kopieren mit Wizard`. Den Menüpunkt gibt es nur in Lernpfadkursen. Im Assistenten legen Sie vor dem Kopieren fest, welche [Kurseinstellungen](../learningresources/Course_Settings/index.de.md) die Kopie übernimmt, darunter die Nutzungsbedingungen. Mit "Anpassen" folgt der Schritt "Nutzungsbedingungen", in dem Sie die Nutzungsbedingungen für die Kopie bearbeiten.
 
-![Zeile Nutzungsbedingungen mit den Optionen Anpassen, Kopieren und Nicht kopieren](assets/terms_of_use_course_copy_v1_de.png){ class="shadow lightbox" title="Wizard Kurs kopieren, Schritt Kopieroptionen" }
+![Zeile Nutzungsbedingungen mit den Optionen Anpassen, Kopieren und Nicht kopieren](assets/terms_of_use_course_copy_v1_de.png){ class="shadow lightbox" title="Assistent Kurs kopieren, Schritt Kopieroptionen" }
 
 [Zum Seitenanfang ^](#terms_of_use)
 

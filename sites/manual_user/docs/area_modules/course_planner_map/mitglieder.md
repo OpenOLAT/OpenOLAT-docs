@@ -3,7 +3,7 @@
 !!! warning "Concept study: possible new presentation"
     This page is part of an experiment exploring how the visual entry point to the Course Planner could look in the future. The content is deliberately abbreviated. The regular manual page [Course Planner](../../Course_Planner/) is authoritative.
 
-Participants pass through a traceable status workflow: pending, active, declined, removed. Wizards guide you through adding members (including the billing address), and bulk actions and the membership history keep even large groups under control.
+Participants pass through a traceable status workflow: pending, active, declined, removed. Wizards guide you through adding members, including the billing address. Bulk actions and the membership history keep even large groups under control.
 
 ## How do I do this?
 

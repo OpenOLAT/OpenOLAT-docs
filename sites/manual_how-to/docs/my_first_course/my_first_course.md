@@ -42,7 +42,7 @@ The button for creating new courses and other learning resources is located in t
 
 ![Menu Create opened, entry Course highlighted](assets/course_create_v1_en.png){ class="shadow lightbox" title="Button Create in Authoring" }
 
-You will be asked right at the beginning whether you want to create a <b>learning path course</b> or a <b>conventional course</b>.
+Right at the beginning you choose the course design: "With learning path", "With learning progress" or "Classic".
 
 ![Course design With learning path highlighted, next to With learning progress and Classic](assets/course_create_learning_path_v1_en.png){ class="shadow lightbox" title="Dialog Create course" }
 
@@ -59,11 +59,11 @@ By clicking on the help "Course designs in comparison" you can learn about the d
     It is possible to be guided through the creation of the course by a course wizard. In this manual, however, the procedure is presented in individual steps for better understanding.
 
 
-(Call the wizard in the lower right corner.)
+(You open the course wizard in the dialog "Create course" with the button in the lower right corner.)
 
 ![Button Create with course wizard opened, offering Simple course and Exam course](assets/course_create_wizard_v2_en.png){ class="shadow lightbox" title="Dialog Create course" }
 
-To complete this step, click on "<b>Create</b>".
+To complete this step, click on "Create".
 
 [To the top of the page ^](#my_first_course)
 

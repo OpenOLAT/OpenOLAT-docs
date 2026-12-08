@@ -15,7 +15,7 @@
 ??? abstract "Expected previous knowledge"
 
     * ["How do I create my first OpenOlat course?"](../my_first_course/my_first_course.md)
-    * Familiarity with basic concepts of OpenOlat: actions for several selected entries, filters, [tables](../../manual_user/basic_concepts/Table_Concept.md) (show/hide columns), wizards
+    * Familiarity with basic concepts of OpenOlat: actions for several selected entries, filters, [tables](../../manual_user/basic_concepts/Table_Concept.md) (show/hide columns), wizards that guide you step by step through a process
 
 
 ---
@@ -67,9 +67,9 @@ The following options are available for the image of a new badge:
 
 * upload your own image (SVG or PNG, created with an external graphics program)
 * use a template that system administrators provide in the system administration
-* take an existing badge as the starting point and copy its details. In addition, the action "Copy" in the badge list copies an existing badge.
+* take an existing badge as the starting point and copy its details. Independently of the wizard, the action "Copy" in the badge list copies an existing badge.
 
-As soon as awarding badges has been activated in a course, the course administration shows the entry "Badges":<br>
+As soon as awarding badges has been activated in a course (see [Activation of badges in the course](#activation_course)), the course administration shows the entry "Badges":<br>
 `Course > Administration > Badges`<br>
 There you add new badges to your course with the button "Create a new badge".
 
@@ -95,7 +95,7 @@ In this step you select a template or upload your own image with the tile "Own b
 
 ### Customize template {: #create_customization}
 
-This step only appears for an SVG template that was created taking variables into account. You can then change colors and text in the template, for example the background color.
+This step only appears for an SVG template with placeholders for background color or title. Such templates are provided by system administrators. You can then change colors and text in the template, for example the background color.
 
 ![Selection list Background color with gold, silver, bronze and further colors, next to it the preview of the badge](assets/badges_create_wizard_step2_v1_de.png){ class="shadow lightbox" title="Step Customization in the wizard" }
 
@@ -156,7 +156,7 @@ b) automatically on the basis of a condition and calculation<br>
 ### Manual assignment of badges {: #manual_award}
 
 Manual assignment is possible for course owners and authorized coaches:<br>
-a) **in the last step of the wizard**<br> (by course owners)<br>
+a) **in the last step of the wizard that creates the badge**<br> (by course owners)<br>
 b) **in the [assessment tool](../../manual_user/learningresources/Assessment_tool_overview/index.md)**<br>
     (in the participant list, select participants and then click on the button "Award badge")<br>
 c) **in the badge list**<br>
@@ -173,7 +173,7 @@ If an assessment changes in one of the assessable course elements, OpenOlat chec
 ### Examples {: #examples}
 
 **Example 1:**<br>
-The "Bronze" badge is awarded automatically when 40 to 60 points have been achieved. The "Silver" badge is awarded automatically when 60 to 80 points have been achieved and the "Gold" badge when 80 to 100 points have been achieved.
+The "Bronze" badge is awarded automatically when 40 to under 60 points have been achieved. The "Silver" badge is awarded automatically when 60 to under 80 points have been achieved and the "Gold" badge when 80 to 100 points have been achieved.
 
 **Procedure:**<br>
 3 badges are created. Each badge has a rule with the condition "Course score". The various point limits are entered there.
@@ -183,13 +183,13 @@ The "Gold" course badge is awarded automatically when 5 "Silver" badges have bee
 
 **Procedure:**<br>
 5 "Silver" badges are created, each containing the condition "Course element passed" or "Course element score".<br>
-Then a 6th badge is created, which contains 5 conditions (all "Silver" conditions that were also created individually).
+Then a 6th badge is created, which contains 5 conditions, one for each of the 5 "Silver" badges.
 To do this, 5 conditions are specified in the wizard at the award criteria, each with the criterion "Another badge has already been earned".
 
 
 ### Subsequent allocation of a new badge to authorized persons {: #subsequent_award}
 
-It is possible that course participants have already fulfilled the criteria for obtaining a badge before it is created. In this case, subsequent awarding can be triggered for this group of people in the last step of the wizard.
+It is possible that course participants have already fulfilled the criteria for obtaining a badge before it is created. In this case, subsequent awarding can be triggered for this group of people in the last step of the wizard that creates the badge: in the step [Recipients](#create_recipients) they receive the badge with "Finish".
 
 [To the top of the page ^](#badges)
 

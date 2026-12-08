@@ -58,7 +58,7 @@ In the "Course archives" tab, you filter the list with "All archives", "Complete
 
 ### Create a partial archive {: #partial_archive}
 
-You need a partial archive if only part of the course data is to be kept, for example the results of a single course element. When you create an archive in the course administration, the wizard first asks for the archive type: "Complete archive" or "Partial archive". The steps that follow depend on the archive type:
+You need a partial archive if only part of the course data is to be kept, for example the results of a single course element. When you create an archive in the course administration under `Course > Administration > Archiving & Reporting > Course archiving` with "Create archive", a wizard guides you step by step through the archiving. It first asks for the archive type: "Complete archive" or "Partial archive". The steps that follow depend on the archive type:
 
 * **Complete archive**: "Settings" and "Overview". The wizard shows the step "Settings" only to administrators and learning resource managers of the course's organisation, or if the course contains a test. Otherwise "Overview" follows directly.
 * **Partial archive**: "Select course elements", "Settings", "Other objects" and "Overview". Here the wizard shows the step "Settings" only if you select a test as a course element.
@@ -69,7 +69,7 @@ For a partial archive, you first select the course elements. In the wizard step 
 
 !!! tip "Tip"
 
-    If administrators or learning resource managers create a complete archive, they can decide in the wizard step "Settings" under "Log files of participants" whether participants appear "Anonymised" or "Personalised" in the log files. (Depending on data protection requirements.) Archives with personalised log files are then only accessible to administrative roles.
+    If administrators or learning resource managers create a complete archive, they can decide in the wizard step "Settings" under "Log files of participants" whether participants appear "Anonymised" or "Personalised" in the log files. (Depending on data protection requirements.) Afterwards, only administrators and learning resource managers see archives with personalised log files. Course owners see them neither in the course nor in the authoring area under "Course archive".
 
 ### Archive multiple courses in the authoring area
 
@@ -104,15 +104,15 @@ All course archives are listed in the "Course archive management" tab.
 
 ### Surveys
 
-All [surveys](../Course_Element_Survey.md) of the course are displayed according to their integration in the course structure. The desired surveys to be archived can be selected and saved as a ZIP file.
+[Surveys](../Course_Element_Survey.md) have no entry of their own under "Archiving & Reports". A complete archive contains all surveys of the course. For a [partial archive](#partial_archive), you select them in the step "Select course elements".
 
 ### Tests
 
-All [tests](../Course_Element_Test/index.md) of the course are displayed. Course elements "Self-test" are not included in the course archiving. The desired elements to be archived can be selected and saved as a ZIP file. The individual selected tests are then stored in a separate folder in the ZIP file.
+[Tests](../Course_Element_Test/index.md) also have no entry of their own under "Archiving & Reports". A complete archive contains all tests of the course. For a [partial archive](#partial_archive), you select them in the step "Select course elements". Course elements "Self-test" are not included in the course archiving. In the ZIP file, each test is stored in a folder of its own.
 
 Archived tests are saved on a personalized basis and contain all test results. Every Excel file with test results in the archive contains the sheet "Export information" with course, course element, time and the person who created the archive, see [Export tests](../Test_export.md#export_information). [:octicons-tag-16:{ title="from Release 21.1.1 (OO-9812)" }](https://track.frentix.com/issue/OO-9812)
 
-The archive contains test results as PDF files if you select "Customised" for "Course elements" in the wizard step "Settings" and "Advanced – with PDF" for the course element Test. The selection only appears if the [PDF service](../../../manual_admin/administration/External_Tools_-_Administration/index.md#pdf_generator) is switched on in the system administration under `Administration > External tools > PDF generator`. The option "All PDF files in one folder" is only offered by the export in the course element Test via the button "Export results". More on this under [Archiving test results](../Course_Element_Test/Test_Results.md#archive) and [Export tests](../Test_export.md#pdf_files). [:octicons-tag-16:{ title="from Release 21.1 (OO-9600)" }](https://track.frentix.com/issue/OO-9600)
+The archive contains test results as PDF files if, when [creating the archive](#partial_archive), you select "Customised" for "Course elements" in the wizard step "Settings" and "Advanced – with PDF" for the course element Test. The selection only appears if the [PDF service](../../../manual_admin/administration/External_Tools_-_Administration/index.md#pdf_generator) is switched on in the system administration under `Administration > External tools > PDF generator`. The option "All PDF files in one folder" is only offered by the export in the course element Test via the button "Export results". More on this under [Archiving test results](../Course_Element_Test/Test_Results.md#archive) and [Export tests](../Test_export.md#pdf_files). [:octicons-tag-16:{ title="from Release 21.1 (OO-9600)" }](https://track.frentix.com/issue/OO-9600)
 
 ![Finding the export of test results: course element Test in the course menu, tab Participants and button Export results marked](../assets/test_export_results1_v2_en.png){ class="shadow lightbox" title="Participants tab in the course element Test · 2026.10.22" }
 

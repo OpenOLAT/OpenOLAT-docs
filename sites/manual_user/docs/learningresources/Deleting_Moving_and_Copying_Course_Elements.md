@@ -35,7 +35,7 @@ The button opens a wizard with four steps.
 
 1. **Select course**: You select the course in which the course elements to be copied are located.
 2. **Select course elements**: You select the course elements you want to transfer. Subordinate course elements are selected automatically. If you do not need one of them, remove the check mark.
-3. **Confirm course elements**: The step shows all selected course elements once again. For some course elements, you define what happens during copying. For a folder, you choose between "Copy" and "Do not configure". For blog, wiki and podcast, you choose between "Reuse", "Create new" and "Do not configure". For task and group task, you choose between "Copy assignment and solution" and "Don't copy assignment and solution".
+3. **Confirm course elements**: The step shows all selected course elements once again. For some course elements, you define what happens during copying. For a folder, you choose between "Copy" and "Do not configure"; with "Do not configure", the import does not take over the files of the folder. For blog, wiki and podcast, you choose between "Reuse", "Create new" and "Do not configure": "Reuse" integrates the same learning resource as in the source course, "Create new" creates a new, empty learning resource with the same title, and with "Do not configure" the course element remains without a learning resource until you select one in the course editor. For task and group task, you choose between "Copy assignment and solution" and "Don't copy assignment and solution".
 4. **Select files**: The step shows the files in the storage folder of the course you import from. The files that belong to the selected course elements are preselected. You can change the selection here.
 
 **Please note:**

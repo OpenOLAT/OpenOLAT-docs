@@ -58,18 +58,18 @@ Im Tab "Kursarchive" filtern Sie die Liste mit "Alle Archive", "Gesamtarchive" u
 
 ### Ein Teilarchiv erstellen {: #partial_archive}
 
-Ein Teilarchiv brauchen Sie, wenn nur ein Teil der Kursdaten aufbewahrt werden soll, etwa die Ergebnisse eines einzelnen Kursbausteins. Erstellen Sie ein Archiv in der Kurs-Administration, fragt der Wizard als Erstes nach der Archivart: "Gesamtarchiv" oder "Teilarchiv". Die Schritte danach hängen von der Archivart ab:
+Ein Teilarchiv brauchen Sie, wenn nur ein Teil der Kursdaten aufbewahrt werden soll, etwa die Ergebnisse eines einzelnen Kursbausteins. Erstellen Sie ein Archiv in der Kurs-Administration unter `Kurs > Administration > Archivierung & Reports > Kursarchivierung` mit "Archiv erstellen", führt Sie ein Assistent Schritt für Schritt durch die Archivierung. Er fragt als Erstes nach der Archivart: "Gesamtarchiv" oder "Teilarchiv". Die Schritte danach hängen von der Archivart ab:
 
-* **Gesamtarchiv**: "Einstellungen" und "Übersicht". Den Schritt "Einstellungen" zeigt der Wizard nur Administrator:innen und Lernressourcenverwalter:innen der Organisation des Kurses oder wenn der Kurs einen Test enthält. Sonst folgt direkt die "Übersicht".
-* **Teilarchiv**: "Kursbausteine auswählen", "Einstellungen", "Weitere Objekte" und "Übersicht". Den Schritt "Einstellungen" zeigt der Wizard hier nur, wenn Sie einen Test als Kursbaustein auswählen.
+* **Gesamtarchiv**: "Einstellungen" und "Übersicht". Den Schritt "Einstellungen" zeigt der Assistent nur Administrator:innen und Lernressourcenverwalter:innen der Organisation des Kurses oder wenn der Kurs einen Test enthält. Sonst folgt direkt die "Übersicht".
+* **Teilarchiv**: "Kursbausteine auswählen", "Einstellungen", "Weitere Objekte" und "Übersicht". Den Schritt "Einstellungen" zeigt der Assistent hier nur, wenn Sie einen Test als Kursbaustein auswählen.
 
-![Wizard-Schritt Archivart mit gewähltem Gesamtarchiv neben Teilarchiv, oben folgen in dieser Ansicht die Schritte Einstellungen und Übersicht](../assets/course_archiving_create_partial_v1_de.png){ class="shadow lightbox" title="Dialog Kurs archivieren" }
+![Schritt Archivart im Assistenten mit gewähltem Gesamtarchiv neben Teilarchiv, oben folgen in dieser Ansicht die Schritte Einstellungen und Übersicht](../assets/course_archiving_create_partial_v1_de.png){ class="shadow lightbox" title="Dialog Kurs archivieren" }
 
-Beim Teilarchiv wählen Sie zuerst die Kursbausteine. Im Wizard-Schritt "Weitere Objekte" legen Sie unter "Weitere Archivobjekte" fest, was zusätzlich ins Archiv kommt: "Mitgliedschaften", "Log-Dateien", "Kursresultate" und "Kurs-Chat". Alle vier Kontrollkästchen sind vorausgewählt. Ein Gesamtarchiv enthält die Datei "Mitgliedschaften" immer, in der ZIP-Datei als `course_memberships.xlsx`. Was die Datei zeigt, steht unter [Mitgliedschaften](#memberships).
+Beim Teilarchiv wählen Sie zuerst die Kursbausteine. Im Schritt "Weitere Objekte" des Assistenten legen Sie unter "Weitere Archivobjekte" fest, was zusätzlich ins Archiv kommt: "Mitgliedschaften", "Log-Dateien", "Kursresultate" und "Kurs-Chat". Alle vier Kontrollkästchen sind vorausgewählt. Ein Gesamtarchiv enthält die Datei "Mitgliedschaften" immer, in der ZIP-Datei als `course_memberships.xlsx`. Was die Datei zeigt, steht unter [Mitgliedschaften](#memberships).
 
 !!! tip "Tipp"
 
-    Erstellen Administrator:innen oder Lernressourcenverwalter:innen ein Gesamtarchiv, können sie im Wizard-Schritt "Einstellungen" bei "Log-Dateien Teilnehmer:innen" entscheiden, ob die Teilnehmenden in den Logfiles "Anonymisiert" oder "Personalisiert" erscheinen. (Je nach Anforderungen des Datenschutzes.) Archive mit personalisierten Logfiles sind anschliessend nur für administrative Rollen zugänglich.
+    Erstellen Administrator:innen oder Lernressourcenverwalter:innen ein Gesamtarchiv, können sie im Schritt "Einstellungen" des Assistenten bei "Log-Dateien Teilnehmer:innen" je nach Anforderungen des Datenschutzes entscheiden, ob die Teilnehmenden in den Log-Dateien "Anonymisiert" oder "Personalisiert" erscheinen. Archive mit personalisierten Log-Dateien sehen anschliessend nur Administrator:innen und Lernressourcenverwalter:innen. Kursbesitzer:innen sehen sie weder im Kurs noch im Autorenbereich unter "Kursarchiv".
 
 ### Gesamtarchive mehrerer Kurse im Autorenbereich erstellen
 
@@ -105,15 +105,15 @@ Im Tab "Kursarchivmanagement" sind alle Kursarchive aufgelistet.
 
 ### Umfragen
 
-Es werden alle [Umfragen](../Course_Element_Survey.de.md) des Kurses entsprechend ihrer Einbindung in der Kursstruktur angezeigt. Die gewünschten zu archivierenden Umfragen können ausgewählt und als ZIP-Datei gespeichert werden.
+[Umfragen](../Course_Element_Survey.de.md) haben unter "Archivierung & Reports" keinen eigenen Eintrag. Ein Gesamtarchiv enthält alle Umfragen des Kurses, für ein [Teilarchiv](#partial_archive) wählen Sie sie im Schritt "Kursbausteine auswählen" aus.
 
 ### Tests
 
-Es werden alle [Tests](../Course_Element_Test/index.de.md) des Kurses angezeigt. Kursbausteine "Selbsttest" sind in der Kursarchivierung nicht enthalten. Die gewünschten zu archivierenden Elemente können ausgewählt und als ZIP-Datei gespeichert werden. In der ZIP-Datei liegen dann die einzelnen ausgewählten Tests in jeweils einem extra Ordner.
+Auch [Tests](../Course_Element_Test/index.de.md) haben unter "Archivierung & Reports" keinen eigenen Eintrag. Ein Gesamtarchiv enthält alle Tests des Kurses, für ein [Teilarchiv](#partial_archive) wählen Sie sie im Schritt "Kursbausteine auswählen" aus. Kursbausteine "Selbsttest" sind in der Kursarchivierung nicht enthalten. In der ZIP-Datei liegt jeder Test in einem eigenen Ordner.
 
 Archivierte Tests werden personalisiert gespeichert und enthalten alle Testergebnisse. Jede Excel-Datei mit Testresultaten im Archiv enthält das Sheet "Exportinformationen" mit Kurs, Kursbaustein, Zeitpunkt und der Person, die das Archiv erstellt hat, siehe [Tests exportieren](../Test_export.de.md#export_information). [:octicons-tag-16:{ title="ab Release 21.1.1 (OO-9812)" }](https://track.frentix.com/issue/OO-9812)
 
-Testergebnisse als PDF-Dateien enthält das Archiv, wenn Sie im Wizard-Schritt "Einstellungen" bei "Kursbausteine" die Option "Benutzerspezifisch" und beim Kursbaustein Test die Option "Erweitert – mit PDF" wählen. Die Auswahl erscheint nur, wenn in der System-Administration unter `Administration > Externe Werkzeuge > PDF Generator` der [PDF-Dienst](../../../manual_admin/administration/External_Tools_-_Administration/index.de.md#pdf_generator) eingeschaltet ist. Die Option "Alle PDF-Dateien in einem Ordner" bietet nur der Export im Kursbaustein Test über den Button "Resultate exportieren". Mehr dazu unter [Testergebnisse archivieren](../Course_Element_Test/Test_Results.de.md#archive) und [Tests exportieren](../Test_export.de.md#pdf_files). [:octicons-tag-16:{ title="ab Release 21.1 (OO-9600)" }](https://track.frentix.com/issue/OO-9600)
+Testergebnisse als PDF-Dateien enthält das Archiv, wenn Sie beim [Erstellen des Archivs](#partial_archive) im Schritt "Einstellungen" des Assistenten bei "Kursbausteine" die Option "Benutzerspezifisch" und beim Kursbaustein Test die Option "Erweitert – mit PDF" wählen. Die Auswahl erscheint nur, wenn in der System-Administration unter `Administration > Externe Werkzeuge > PDF Generator` der [PDF-Dienst](../../../manual_admin/administration/External_Tools_-_Administration/index.de.md#pdf_generator) eingeschaltet ist. Die Option "Alle PDF-Dateien in einem Ordner" bietet nur der Export im Kursbaustein Test über den Button "Resultate exportieren". Mehr dazu unter [Testergebnisse archivieren](../Course_Element_Test/Test_Results.de.md#archive) und [Tests exportieren](../Test_export.de.md#pdf_files). [:octicons-tag-16:{ title="ab Release 21.1 (OO-9600)" }](https://track.frentix.com/issue/OO-9600)
 
 ![Den Export der Testresultate finden: Kursbaustein Test im Kursmenü, Tab Teilnehmer:innen und Button Resultate exportieren markiert](../assets/test_export_results1_v2_de.png){ class="shadow lightbox" title="Tab Teilnehmer:innen im Kursbaustein Test · 2026.10.22" }
 

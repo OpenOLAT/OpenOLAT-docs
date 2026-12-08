@@ -73,14 +73,13 @@ Under this legend, the detailed settings taken from the selected template are di
 
 ## Planning of inspections by coaches
 
-As a coach, you use the **assessment tool** to organize the inspections for individual or multiple exam participants. (E.g. only for those examination participants who expressly wish to inspect the documents.)
+As a coach, you use the assessment tool under "Assessment inspection" to organize the inspections for individual or multiple exam participants, for example only for those who expressly wish to inspect the documents.
 
 ![Menu entry "Assessment inspections" and button "Add members" marked](assets/assessment_management_inspection_new_v1_en.png){ class="shadow lightbox" title="Assessment tool of a course" }
 
-A wizard guides you through the steps.
-For example, determine the date and select one of the flowcharts (configuration) predefined by the course owner. This ensures that the same conditions prevail for all inspectors.
+The button "Add members" opens the wizard "Grant assessment inspection", which guides you through the steps. For example, you determine the date and select one of the flowcharts (configuration) that course owners have prepared, as described in the section «Configuration of a flowchart for an inspection» above. This way, the same conditions apply to everyone who inspects.
 
-![Fields "Configuration" and "Inspection period" marked](assets/assessment_management_inspection_select_config_v1_en.png){ class="shadow lightbox" title="Wizard step Assessment inspection" }
+![Fields "Configuration" and "Inspection period" marked](assets/assessment_management_inspection_select_config_v1_en.png){ class="shadow lightbox" title="Wizard Grant assessment inspection" }
 
 The inspection dates can be scheduled before the audit is carried out.
 

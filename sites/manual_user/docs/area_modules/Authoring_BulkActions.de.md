@@ -34,13 +34,13 @@ Wechselt die Verantwortung für mehrere Lernressourcen, etwa beim Stellenwechsel
 
 ### Metadaten und Einstellungen [:octicons-tag-16:{ title="ab Release 17.2 (OO-6441)" }](https://track.frentix.com/issue/OO-6441){:target="_blank"} {: #metadata_settings}
 
-Gehören mehrere Lernressourcen zusammen, etwa die Kurse einer Weiterbildungsreihe, **vereinheitlichen** Sie ihre **Metadaten** und Einstellungen in einem Durchgang, statt jede Lernressource einzeln zu bearbeiten. Nach Klick auf "Metadaten und Einstellungen" öffnet sich der Assistent (Wizard) "Einstellungen bearbeiten". Er ändert nur die ausgewählten Lernressourcen, bei denen Sie Besitzer:in, Lernressourcenverwalter:in oder Administrator:in sind.
+Gehören mehrere Lernressourcen zusammen, etwa die Kurse einer Weiterbildungsreihe, vereinheitlichen Sie ihre Metadaten und Einstellungen in einem Durchgang, statt jede Lernressource einzeln zu bearbeiten. Nach Klick auf "Metadaten und Einstellungen" öffnet sich der Assistent "Einstellungen bearbeiten". Er ändert nur die ausgewählten Lernressourcen, bei denen Sie Besitzer:in, Lernressourcenverwalter:in oder Administrator:in sind.
 
 Im ersten Schritt "Bereiche" wählen Sie aus, was Sie bearbeiten wollen. Der Assistent führt danach nur durch die gewählten Bereiche und schliesst mit dem Schritt "Übersicht", der die geplanten Änderungen auflistet. In "Metadaten", "Info", "Autorenrechte", "Durchführung" und "Toolbar" übernimmt OpenOlat nur die Felder, bei denen Sie das Kontrollkästchen "Ändern" markieren. Lassen Sie in "Metadaten", "Info" oder "Durchführung" ein markiertes Feld leer, werden die bestehenden Daten gelöscht.
 
 Die Bereiche in der Reihenfolge des Assistenten:
 
-* "Metadaten": "Durchführungsformat" (nur bei Kursen, z.B. "Prüfungskurs") sowie "Lizenz" mit "Lizenzgeber" (bei eingeschalteten Lizenzen).
+* "Metadaten": "Durchführungsformat" (nur bei Kursen, z. B. "Prüfungskurs") sowie "Lizenz" mit "Lizenzgeber" (bei eingeschalteten Lizenzen).
 * "Info": "Autor:innen / Durchführung mit", "Hauptsprache", "Zeitaufwand", die Anzeigeeinstellungen der Infoseite und "Freigabe OER-Kataloge und Suchmaschinen", siehe [Bereich "Info"](#bulk_info).
 * "Fachbereiche": Fachbereiche hinzufügen oder entfernen. Bei eingeschaltetem Katalog heisst der Bereich "Fachbereiche / Katalog".
 * "Durchführung": "Durchführungszeitraum" und "Durchführungsort" einheitlich setzen. Beim Durchführungszeitraum stehen "Jederzeit", "Zeitabschnitt", "Beginn- und Enddatum" und "Eintägig" zur Wahl; was die Optionen bewirken, beschreiben die [Kurseinstellungen](../learningresources/Course_Settings_Execution.de.md#execution_period). Mit "Eintägig" tragen Sie im Feld "Datum" einen Tag ein, die "Übersicht" zeigt dann "Durchführungszeitraum: Eintägig:" mit diesem Datum. [:octicons-tag-16:{ title="ab Release 21.1.0 (OO-9807)" }](https://track.frentix.com/issue/OO-9807){:target="_blank"}

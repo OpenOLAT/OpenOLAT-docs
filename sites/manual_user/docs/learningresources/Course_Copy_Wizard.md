@@ -1,12 +1,12 @@
 # Copy a course with wizard {: #course_copy_wizard}
 
+If you prepare a learning path course for a new run, copy it with the wizard. It guides you step by step through the copy, and you select which course objects the copy takes over.
+
 ![Menu item Copy with wizard highlighted, directly above it the menu item Copy](assets/course_copy_with_wizard_v1_de.png){ class="shadow lightbox" title="Administration menu of a course" }
 
 You can find this option in the course under `Course > Administration > Copy with wizard`. It is available to course owners with the role Author, learning resource managers and administrators. Other authors get it if "copy" is checked under "Authors can" in `Course > Administration > Settings > Tab "Share"`.
 
-The wizard can be used to select the elements of a course to be copied. This makes it even more effective to transfer elements for a new course run.
-
-In the first step "General settings" you choose the copy mode "Automatic" or "Custom". In the copy mode "Custom", the course objects to be copied can be selected and further settings can be made, e.g. with regard to member administration and certain course elements. 
+In the first step "General settings" you choose the copy mode "Automatic" or "Custom". In the copy mode "Custom", you select the course objects the copy takes over and define further settings, for example for member management and individual course elements.
 
 This function is only available for [learning path courses](Learning_path_course/index.md). To copy a conventional course for the next run, use `Course > Administration > Copy`, see [Copy (a course)](Course_Copy.md).
 
@@ -17,11 +17,11 @@ This function is only available for [learning path courses](Learning_path_course
 
 !!! tip "Tip"
 
-    It also makes sense to create a course copy as a backup after the course has been completed and before the start of the course.
+    A course copy is also useful as a backup: create it when the course is finished and before the run begins.
 
 !!! tip "Tip"
 
-    Copying can also be called up in the list of the authoring area. There you will find the option after clicking on the 3 dots at the end of a line.
+    You can also start the wizard in the list of the authoring area: click the 3 dots at the end of the course's row and select "Copy with wizard".
 
 
 ## Events and room bookings [:octicons-tag-16:{ title="from Release 16.0 (OO-4416)" }](https://track.frentix.com/issue/OO-4416){:target="_blank"} {: #events_rooms}

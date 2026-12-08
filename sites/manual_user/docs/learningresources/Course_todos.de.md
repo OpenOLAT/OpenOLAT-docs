@@ -23,15 +23,15 @@ Mehr dazu unter [Kurseinstellungen - Tab Optionen](Course_Settings_Options.de.md
 
 Oft gilt ein Auftrag für alle Teilnehmer:innen eines Kurses. Den Button "To-do hinzufügen" finden Sie rechts oben über der Liste der To-dos.
 
-![Seite To-dos im Kurs mit dem hervorgehobenen Button "To-do hinzufügen" rechts oben, darunter ein To-do für drei Teilnehmer:innen mit seinen drei Einzel-To-dos](assets/course_todos_create_v3_de.png){ class="shadow lightbox" title="Seite To-dos im Kurs · 2026.11.06" }
+![Seite To-dos im Kurs mit dem hervorgehobenen Button "To-do hinzufügen" rechts oben, darunter ein To-do für drei Teilnehmer:innen mit seinen drei Einzel-To-dos, je eines pro Person](assets/course_todos_create_v3_de.png){ class="shadow lightbox" title="Seite To-dos im Kurs · 2026.11.06" }
 
-Der Button öffnet einen Wizard mit drei Schritten:
+Der Button öffnet einen Assistenten mit drei Schritten:
 
 - **To-do**: Sie erfassen Titel, Fälligkeitstermin und die weiteren Angaben. Die Felder beschreibt der Abschnitt [Die Felder eines To-dos](../basic_concepts/To_Dos_Basics.de.md#to_do_fields).
 - **Zuweisung**: Sie wählen zwischen "Alle Kursteilnehmer:innen" und "Einzelne Kursteilnehmer:in".
 - **Übersicht**: Sie sehen das To-do und die zugewiesenen Personen, bevor Sie mit "Fertigstellen" abschliessen.
 
-![Schritt Zuweisung im Wizard To-do hinzufügen, in dem Sie das To-do mit "Alle Kursteilnehmer:innen" allen zuweisen oder mit "Einzelne Kursteilnehmer:in" Personen auswählen](assets/course_todos_create_to_all_v2_de.png){ class="shadow lightbox" title="Schritt Zuweisung im Wizard To-do hinzufügen · 2026.11.06" }
+![Schritt Zuweisung im Assistenten To-do hinzufügen, in dem Sie das To-do mit "Alle Kursteilnehmer:innen" allen zuweisen oder mit "Einzelne Kursteilnehmer:in" Personen auswählen](assets/course_todos_create_to_all_v2_de.png){ class="shadow lightbox" title="Schritt Zuweisung im Assistenten To-do hinzufügen · 2026.11.06" }
 
 ## To-dos für Einzelpersonen
 

@@ -125,13 +125,13 @@ Above the posts of a file dialog, several buttons allow you to change how the po
 
 ### Moving posts
 
-Discussion posts can be moved to another place in a file dialog by authorised persons. This is also possible into another course element and even across courses.
+Persons with moderation rights can move discussion posts to another place in a file dialog. This is also possible into another course element and even across courses.
 
-A single post, an entire discussion thread, or part of a discussion thread with all replies attached below it, can be moved. The discussion participants affected can be informed by mail about the moving of their posts.
+A single post, an entire discussion thread, or part of a discussion thread with all replies attached below it, can be moved.
 
 ![Menu item "Move to another forum" on a discussion post](assets/course_element_file_dialog_beitrag_verschieben2_v1_de.png){ class="shadow lightbox" title="Post menu in the course view" }
 
-A wizard helps with moving.
+You open the wizard for moving in the menu of the post with "Move to another forum". In the step "Send mail", you decide whether the discussion participants affected receive a mail about the moving of their posts.
 
 ![Wizard for moving a discussion thread: select course, forum and discussion thread](assets/course_element_file_dialog_beitrag_verschieben_v1_de.png){ class="shadow lightbox" title="Move discussion thread wizard" }
 

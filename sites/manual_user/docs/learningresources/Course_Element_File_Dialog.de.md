@@ -125,15 +125,15 @@ Oberhalb der Beiträge einer Dateidiskussion ermöglichen verschiedene Buttons e
 
 ### Verschieben von Beiträgen
 
-Diskussionsbeiträge können von Berechtigten an eine andere Stelle in einer Dateidiskussion verschoben werden. Dies ist auch in einen anderen Kursbaustein und sogar kursübergreifend möglich.
+Personen mit Moderationsrecht können Diskussionsbeiträge an eine andere Stelle in einer Dateidiskussion verschieben. Dies ist auch in einen anderen Kursbaustein und sogar kursübergreifend möglich.
 
-Es kann ein einzelner Beitrag, ein ganzer Diskussionsfaden oder ein Teil eines Diskussionsfadens, mit allen darunter angehängten Antworten, verschoben werden. Die betroffenen Diskussionsteilnehmer:innen können per Mail über das Verschieben ihrer Beiträge informiert werden.
+Es kann ein einzelner Beitrag, ein ganzer Diskussionsfaden oder ein Teil eines Diskussionsfadens, mit allen darunter angehängten Antworten, verschoben werden.
 
 ![Menüpunkt "Verschieben in anderes Forum" bei einem Diskussionsbeitrag](assets/Dateidiskussion_verschieben.jpg){ class="shadow lightbox" title="Beitragsmenü in der Kursansicht" }
 
-Ein Wizard hilft beim Verschieben.
+Den Assistenten zum Verschieben öffnen Sie im Menü des Beitrags mit "Verschieben in anderes Forum". Im Schritt "Mail verschicken" entscheiden Sie, ob die betroffenen Diskussionsteilnehmer:innen eine Mail über das Verschieben ihrer Beiträge erhalten.
 
-![Wizard zum Verschieben eines Diskussionsfadens: Kurs, Forum und Diskussionsfaden auswählen](assets/course_element_file_dialog_beitrag_verschieben_v1_de.png){ class="shadow lightbox" title="Dialog Diskussionsfaden verschieben" }
+![Assistent zum Verschieben eines Diskussionsfadens: Kurs, Forum und Diskussionsfaden auswählen](assets/course_element_file_dialog_beitrag_verschieben_v1_de.png){ class="shadow lightbox" title="Assistent Diskussionsfaden verschieben" }
 
 
 !!! note "Hinweis"

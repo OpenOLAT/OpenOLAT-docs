@@ -163,7 +163,7 @@ Das Segment "Teilnehmer:innen" beschreibt die Seite ["Bewertungswerkzeug: Teilne
 
 ## Daten zurücksetzen [:octicons-tag-16:{ title="ab Release 17.2.4 (OO-6792)" }](https://track.frentix.com/issue/OO-6792) {: #course_reset}
 
-Mit dem Button "Daten zurücksetzen" oben rechts setzen Sie die Daten von Teilnehmer:innen zurück. Ein Wizard führt Sie durch die Auswahl: den ganzen Kurs oder einzelne Kursbausteine, alle oder ausgewählte Teilnehmer:innen.
+Mit dem Button "Daten zurücksetzen" oben rechts im Bewertungswerkzeug setzen Sie die Daten von Teilnehmer:innen zurück. Ein Assistent (in der Oberfläche "Wizard") führt Sie durch die Auswahl: den ganzen Kurs oder einzelne Kursbausteine, alle oder ausgewählte Teilnehmer:innen.
 
 [Mehr dazu >](../Assessment_tool_reset_data.de.md)
 
@@ -172,11 +172,11 @@ Mit dem Button "Daten zurücksetzen" oben rechts setzen Sie die Daten von Teilne
 
 Müssen Sie viele Teilnehmer:innen auf einmal bewerten, etwa nach einer Prüfung auf Papier, nehmen Sie die Massenbewertung. Sie übermitteln Punkte, Status, Kommentare und Rückgabedateien für mehrere Teilnehmer:innen in einem Schritt, statt jede Person einzeln zu öffnen.
 
-Sie öffnen die Massenbewertung mit dem Button "Massenbewertung" oben rechts im Bewertungswerkzeug. Die Seite "Geplante Massenbewertungen" listet die Massenbewertungen, die noch ausgeführt werden. Mit "Neue Massenbewertung starten" öffnen Sie den Wizard. Im Wizard wählen Sie den Kursbaustein, laden die Daten hoch und legen fest, ob OpenOlat die Bewertung "Sofort" oder "Später, nach Datum" ausführt. Zur Auswahl stehen die Kursbausteine "Bewertung", "Aufgabe", "Gruppenaufgabe" und "Videoaufgabe", wenn sie Punkte, Bestanden, einen Kommentar oder Rückgabedateien vorsehen.
+Der Button "Massenbewertung" oben rechts im Bewertungswerkzeug öffnet die Seite "Geplante Massenbewertungen". Sie listet die Massenbewertungen, die geplant sind und noch ausstehen. Mit "Neue Massenbewertung starten" öffnen Sie den Assistenten. Im Assistenten wählen Sie den Kursbaustein, laden die Daten hoch und legen fest, ob OpenOlat die Bewertung "Sofort" oder "Später, nach Datum" ausführt. Zur Auswahl stehen die Kursbausteine "Bewertung", "Aufgabe", "Gruppenaufgabe" und "Videoaufgabe", wenn sie Punkte, Bestanden, einen Kommentar oder Rückgabedateien vorsehen.
 
 Im Schritt "Bewertungsdaten" fügen Sie die Werte zeilenweise ein, getrennt durch Tabulator oder Komma, zum Beispiel aus Excel kopiert. Rückgabedateien sind Dateien, die Teilnehmende bei einer Aufgabe als Korrektur zurückerhalten. Sie laden sie als ZIP-Archiv mit einem Unterordner je Person hoch.
 
-Den Button sehen alle Personen, die das Bewertungswerkzeug öffnen. Ausgenommen sind Personen, die den Kurs nur in der Rolle [Principal](../../basic_concepts/Roles/index.de.md#org) öffnen, also nur lesend, ohne Mitglied zu sein oder den Kurs zu administrieren.
+Den Button "Massenbewertung" sehen alle Personen, die das Bewertungswerkzeug öffnen. Ausgenommen sind Personen, die den Kurs nur in der Rolle [Principal](../../basic_concepts/Roles/index.de.md#org) öffnen, also nur lesend, ohne Mitglied zu sein oder den Kurs zu administrieren.
 
 ![Erster Schritt "Kursbaustein auswählen" mit den bewertbaren Kursbausteinen des Kurses und dem Link "Wählen"](../assets/Massenbewertung_wizard.png){ class="shadow lightbox" title="Assistent Massenbewertung" }
 

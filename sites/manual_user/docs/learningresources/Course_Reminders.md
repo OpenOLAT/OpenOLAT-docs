@@ -44,27 +44,27 @@ As the course owner, you define
 * the **mail text**
 * to **whom** the reminder should be sent
 
-To create a reminder, click the "Add reminder" button. A wizard appears that guides you step by step through the creation process.
+To create a reminder, click the "Add reminder" button (where to find it is described under [Where are reminders created?](#access)). A wizard appears that guides you step by step through the creation process.
 
-![First step "Edit rules" with sending interval, description, condition and additional conditions: this is where you define when the reminder is triggered](assets/course_reminder_new_v2_en.png){ class="shadow lightbox" title="New reminder dialog · 2026.11.06" }
+![First step "Edit rules" with sending interval, description, condition and additional conditions: this is where you define when the reminder is triggered](assets/course_reminder_new_v2_en.png){ class="shadow lightbox" title="New reminder wizard · 2026.11.06" }
 
 **Step 1: Edit rules**
 
-At the top of the dialog, the "Sending interval" hint shows how often OpenOlat sends reminders, for example "Once a day". The info icon next to it lists the sending times of the day. Each person receives a reminder only once, at the first sending time at which all conditions apply to them.
+At the top of the wizard, the "Sending interval" hint shows how often OpenOlat sends reminders, for example "Once a day". The info icon next to it lists the sending times of the day. Each person receives a reminder only once, at the first sending time at which all conditions apply to them.
 
-First enter the description for the reminder. This description is only visible to the authors and is used for the clear and informative presentation of the reminders of a course. Then select the conditions for the dispatch. More on this below.
+First enter the description for the reminder. The description appears in the list of reminders of the course, not in the e-mail, and helps you tell the reminders apart. Then select the conditions for the dispatch, see [Conditions for sending reminders](#conditions).
 
 **Step 2: Rules overview**
 
-In the second step of the wizard, the conditions are checked and it is shown again to whom the reminder would be sent according to the configuration.
+In the second step of the wizard, OpenOlat checks the conditions and shows again to whom the reminder would go according to the configuration.
 
 **Step 3: E-mail message**
 
-In the last step, you enter the e-mail text to be sent. Under "To", select "According to the rules" if the reminder is to go to all persons in the course to whom the conditions apply. Optionally, a copy goes to course owners, coaches or persons with an external e-mail address.
+In the last step, you enter the e-mail text to be sent. Under "To", select "According to the rules" if the reminder is to go to all persons in the course to whom the conditions from step 1 apply. Optionally, a copy goes to the owners, to the assigned coaches, that is the coaches of the respective person, or to external e-mail addresses.
 
 With "Only to specific recipients", the reminder goes only to the owners, the responsible coaches or to external e-mail addresses. This option is particularly suitable for test reminders or specific reminders for teachers.
 
-As soon as the conditions for a reminder are met, the e-mails are automatically released for dispatch. System administrators set the sending interval and the sending times for all courses in the [Course reminders module](../../manual_admin/administration/Modules_Course_Reminders.md).
+As soon as the conditions for a reminder are met, OpenOlat sends the e-mails automatically at the next sending time. System administrators set the sending interval and the sending times for all courses in the [Course reminders module](../../manual_admin/administration/Modules_Course_Reminders.md).
 
 
 [To the top of the page ^](#course_reminders)

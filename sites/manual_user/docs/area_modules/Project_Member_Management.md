@@ -4,9 +4,9 @@ The project members are usually made project members by the project owner. (As a
 
 You open the members management in the project via the 3-dot menu at the top right: `Projects > Tab "My projects" > Select project > 3-dot menu > "Members management"`.
 
-![Entry Members management in the 3-dot menu at the top right of the cockpit of a project](assets/projekte_mitgliederverwaltung_aufrufen_v1_de.png){ class="shadow lightbox" }
+![Entry Members management in the 3-dot menu at the top right of the cockpit of a project](assets/projekte_mitgliederverwaltung_aufrufen_v1_de.png){ class="shadow lightbox" title="3-dot menu in the cockpit of a project" }
 
-![Member list with roles and the button Add members on the Members management page of a project](assets/projekte_mitgliederverwaltung_v1_de.png){ class="shadow lightbox" }
+![Member list with roles and the button Add members on the Members management page of a project](assets/projekte_mitgliederverwaltung_v1_de.png){ class="shadow lightbox" title="Members management page of a project" }
 
 !!! info "Important"
 
@@ -19,11 +19,9 @@ You open the members management in the project via the 3-dot menu at the top rig
 
 ## External members {: #external}
 
-If people who are not registered as users in OpenOlat are also to work on the project, they can be invited as external members. They can then use OpenOlat for a maximum of 180 days.
+If people who are not registered as users in OpenOlat are also to work on the project, invite them as external members: in the members management, select the option "Invite external members" in the pulldown of the "Add members" button. The invited person receives an e-mail with a link. When they open the link, a wizard first guides them through the registration, after which they are logged in. Their account is valid for a maximum of 180 days from the day of the invitation.
 
-As soon as a project member is registered, he or she receives a link. After calling up the link, a wizard guides the new project member through login and registration.
-
-![Option Invite external members in the pulldown of the button Add members on the Members management page](assets/projekte_mitgliederverwaltung_externe_einladen_v1_de.png){ class="shadow lightbox" }
+![Option Invite external members in the pulldown of the button Add members on the Members management page](assets/projekte_mitgliederverwaltung_externe_einladen_v1_de.png){ class="shadow lightbox" title="Add members button in the members management" }
 
 !!! info "Important"
 
@@ -52,6 +50,17 @@ As soon as a project member is registered, he or she receives a link. After call
 
 
 *Administrators can make themselves members, but this is recorded. This way, abusive access is to be curbed.
+
+[To the top of the page ^](#member_management)
+
+---
+
+
+## Further information {: #further_information}
+
+[Projects: Overview >](Project_Overview/index.md)<br>
+[Projects - Administration >](Project_Admin.md)<br>
+[Module Projects >](../../manual_admin/administration/Modules_Projects.md)
 
 [To the top of the page ^](#member_management)
 

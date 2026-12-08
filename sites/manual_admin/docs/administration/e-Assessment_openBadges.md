@@ -33,7 +33,7 @@ With the button "Upload template" you add your own template. In the dialog of th
 
 #### Name {: #name }
 
-The name appears in the list of templates and in the wizard. You enter it for each language via the link "Translation".
+The name appears in the list of templates and in the wizard used to create global badges and course badges. You enter it for each language via the link "Translation".
 
 #### Description {: #description }
 
@@ -76,7 +76,7 @@ The button "Create a new badge" above the table in the "Global badges" tab start
 
 1. **Image**: Select a template or upload your own image. OpenOlat supports the image formats SVG and PNG. For your own image, select "Own badge" and upload the file.
 ![Own badge selected, below it the field for uploading the file, next to it the templates of the category Motivation](assets/badges-wizard_step1_v2_en.png){ class="shadow lightbox" title="Step Image in the wizard for global badges · 2026.11.05" }
-2. **Customization**: This step appears if the selected template can be customized. Here you change, for example, the background color and title of the badge.
+2. **Customization**: This step appears if the selected template can be customized: an SVG image with the placeholder `$background` for the background color or `$title` for the title. Here you change, for example, the background color and title of the badge.
 ![Background color Gold and title Good job! with the preview of the finished badge](assets/badges-wizard_step2_v2_en.png){ class="shadow lightbox" title="Step Customization in the wizard for global badges · 2026.11.05" }
 3. **Award criteria**: Under "Criteria description" you explain what the badge is awarded for. Under "Award procedure" you choose "Award automatically" or "Award manually only", under "Criteria" the rules for automatic awarding. For global badges these are "Courses passed" (the selected courses are passed) and "Badges earned" (the selected other global badges have already been awarded). Unlike course badges, which authors award in a course, you can also award global badges across courses, for example for passing multiple courses.
 ![Criteria description, award procedure Award automatically or Award manually only and the selection of a new rule](assets/badges-wizard_step3_v2_en.png){ class="shadow lightbox" title="Step Award criteria in the wizard for global badges · 2026.11.05" }
@@ -96,7 +96,7 @@ You award a global badge manually in the system administration under:<br>
 
 ![Path to the button Award manually via e-Assessment, OpenBadges, tab Global badges, the selected badge and tab Overview](assets/badges_global_manually_v4_en.png){ class="shadow lightbox" title="Overview tab of a global badge under OpenBadges in the system administration · 2026.11.18" }
 
-You also find the same button in the list of the "Global badges" tab, in the details of a row and in the "More actions" menu. The button opens the wizard "Award global badge …". In the "User search" step you select the persons, in the "Review" step you check the selection. With "Finish" the selected persons receive the badge. You see who has already received the badge in the "Recipients" tab next to the "Overview" tab.
+You also find the same button in the list of the "Global badges" tab, in the details of a row and in the "More actions" menu. The button opens a separate wizard for awarding, which names the badge in its title ("Award global badge …"). In the "User search" step you select the persons, in the "Review" step you check the selection. With "Finish" the selected persons receive the badge. You see who has already received the badge in the "Recipients" tab next to the "Overview" tab.
 
 ### Award global badges automatically
 

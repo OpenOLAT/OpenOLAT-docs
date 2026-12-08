@@ -126,9 +126,9 @@ The menu item is visible to owners of the course, learning resource managers and
 
 ## Instantiate as course [:octicons-tag-16:{ title="from Release 20.2 (OO-8897)" }](https://track.frentix.com/issue/OO-8897){:target="_blank"} {: #instantiate_as_course}
 
-If you have prepared a template, use this menu item to create a new course from it. A wizard guides you through the creation.
+If you have prepared a template, use this menu item to create a new course from it. A wizard guides you through the creation: in the step "Settings", you enter the title, reference and execution period of the new course, among other things.
 
-The menu item only exists in courses with the usage "Template". There it takes the place of "Save as template". You see it if you are allowed to copy the course, that is if the menu also shows "Copy".
+The menu item only exists in courses with the usage "Template". In the "Administration" menu of such a course, it takes the place of "Save as template". You see it if you are allowed to copy the course, that is if the "Administration" menu also shows "Copy".
 
 [See the details >](../Creating_Course.md#purpose)<br>
 [To the top of the page ^](#course_administration)

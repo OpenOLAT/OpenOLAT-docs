@@ -3,7 +3,7 @@
 !!! warning "Konzeptstudie: mögliche neue Darstellung"
     Diese Seite ist Teil eines Versuchs, wie der visuelle Einstieg in den Course Planner künftig aussehen könnte. Die Inhalte sind bewusst verkürzt. Verbindlich ist die reguläre Handbuchseite [Course Planner](../../Course_Planner/).
 
-Teilnehmende durchlaufen einen nachvollziehbaren Status-Workflow: ausstehend, aktiv, abgelehnt, entfernt. Wizards führen durch das Hinzufügen (inklusive Rechnungsadresse), Massenaktionen und die Mitgliedschaftshistorie halten auch grosse Gruppen im Griff.
+Teilnehmende durchlaufen einen nachvollziehbaren Status-Workflow: ausstehend, aktiv, abgelehnt, entfernt. Assistenten führen durch das Hinzufügen, inklusive Rechnungsadresse. Massenaktionen und die Mitgliedschaftshistorie halten auch grosse Gruppen im Griff.
 
 ## Wie setze ich das um?
 

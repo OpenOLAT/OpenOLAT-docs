@@ -44,27 +44,27 @@ Als Kursbesitzer:in definieren Sie
 * den **Mailtext**
 * an **wen** die Erinnerung verschickt werden soll
 
-Um eine Erinnerung zu erstellen, klicken Sie auf den Button "Erinnerung hinzufügen". Es erscheint ein Wizard, der Sie Schritt für Schritt durch den Erstellungsprozess führt.
+Um eine Erinnerung zu erstellen, klicken Sie auf den Button "Erinnerung hinzufügen" (wo Sie ihn finden, steht unter [Wo werden Erinnerungen erstellt?](#access)). Es erscheint ein Assistent, der Sie Schritt für Schritt durch den Erstellungsprozess führt.
 
-![Erster Schritt "Bedingungen bearbeiten" mit Sendeintervall, Beschreibung, Bedingung und Zusatzbedingungen: Hier legen Sie fest, wann die Erinnerung ausgelöst wird](assets/course_reminder_new_v2_de.png){ class="shadow lightbox" title="Dialog Neue Erinnerung · 2026.11.06" }
+![Erster Schritt "Bedingungen bearbeiten" mit Sendeintervall, Beschreibung, Bedingung und Zusatzbedingungen: Hier legen Sie fest, wann die Erinnerung ausgelöst wird](assets/course_reminder_new_v2_de.png){ class="shadow lightbox" title="Assistent Neue Erinnerung · 2026.11.06" }
 
 **Schritt 1: Bedingungen bearbeiten**
 
-Oben im Dialog zeigt der Hinweis "Sendeintervall", wie oft OpenOlat Erinnerungen versendet, zum Beispiel "1 Mal pro Tag". Das Info-Symbol daneben listet die Sendezeiten des Tages. Jede Person erhält eine Erinnerung nur einmal, zur ersten Sendezeit, an der alle Bedingungen auf sie zutreffen.
+Oben im Assistenten zeigt der Hinweis "Sendeintervall", wie oft OpenOlat Erinnerungen versendet, zum Beispiel "1 Mal pro Tag". Das Info-Symbol daneben listet die Sendezeiten des Tages. Jede Person erhält eine Erinnerung nur einmal, zur ersten Sendezeit, an der alle Bedingungen auf sie zutreffen.
 
-Geben Sie als Erstes die Beschreibung für die Erinnerung ein. Diese Beschreibung ist nur für die Autor:innen sichtbar und dient der übersichtlichen und informativen Darstellung der Erinnerungen eines Kurses. Wählen Sie dann die Bedingungen für den Versand aus. Mehr dazu weiter unten.
+Geben Sie als Erstes die Beschreibung für die Erinnerung ein. Die Beschreibung erscheint in der Liste der Erinnerungen des Kurses, nicht in der E-Mail, und hilft Ihnen, die Erinnerungen auseinanderzuhalten. Wählen Sie dann die Bedingungen für den Versand aus, siehe [Bedingungen für den Versand von Erinnerungen](#conditions).
 
 **Schritt 2: Bedingungen überprüfen**
 
-Im zweiten Schritt des Wizards werden die Bedingungen überprüft und es wird noch einmal angezeigt, an wen gemäss der Konfiguration die Erinnerung versandt würde.
+Im zweiten Schritt des Assistenten prüft OpenOlat die Bedingungen und zeigt noch einmal, an wen die Erinnerung gemäss der Konfiguration gehen würde.
 
 **Schritt 3: E-Mail-Benachrichtigung**
 
-Im letzten Schritt geben Sie den zu versendenden E-Mail-Text ein. Unter "An" wählen Sie "Gemäss den Regeln", wenn die Erinnerung an alle Personen des Kurses gehen soll, auf die die Bedingungen zutreffen. Optional geht eine Kopie an Kursbesitzer:innen, Betreuende oder Personen mit einer externen E-Mail-Adresse.
+Im letzten Schritt geben Sie den zu versendenden E-Mail-Text ein. Unter "An" wählen Sie "Gemäss den Regeln", wenn die Erinnerung an alle Personen des Kurses gehen soll, auf die die Bedingungen aus Schritt 1 zutreffen. Optional geht eine Kopie an die Besitzer:innen, an die zuständigen Betreuer:innen, also die Betreuer:innen der jeweiligen Person, oder an externe E-Mail-Adressen.
 
 Mit "Nur an bestimmte Empfänger" geht die Erinnerung nur an die Besitzer:innen, die zuständigen Betreuer:innen oder an externe E-Mail-Adressen. Diese Option bietet sich vor allem für Test-Erinnerungen oder spezifische Erinnerungen für Lehrpersonen an.
 
-Sobald die Bedingungen für eine Erinnerung erfüllt sind, werden die Mails automatisch zum Versand freigegeben. Sendeintervall und Sendezeiten legen Systemadministrator:innen für alle Kurse im [Modul Kurserinnerungen](../../manual_admin/administration/Modules_Course_Reminders.de.md) fest.
+Sobald die Bedingungen für eine Erinnerung erfüllt sind, verschickt OpenOlat die Mails automatisch zur nächsten Sendezeit. Sendeintervall und Sendezeiten legen Systemadministrator:innen für alle Kurse im [Modul Kurserinnerungen](../../manual_admin/administration/Modules_Course_Reminders.de.md) fest.
 
 
 [Zum Seitenanfang ^](#course_reminders)

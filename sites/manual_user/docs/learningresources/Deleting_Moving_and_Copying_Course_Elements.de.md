@@ -27,15 +27,15 @@ Haben Sie in einem anderen Kurs bereits eine Kursstruktur aufgebaut, die Sie wei
 
 ![Button "Kursbausteine importieren" neben "Kursbausteine einfügen"](assets/KB_importieren.png){ class="shadow lightbox" title="Toolbar des Kurseditors" }
 
-Der Button öffnet einen Wizard mit vier Schritten.
+Der Button öffnet einen Assistenten mit vier Schritten.
 
-### Schritte im Wizard {: #import_steps}
+### Schritte im Assistenten {: #import_steps}
 
-![Vier Schritte des Wizards: Kurs auswählen, Kursbausteine auswählen, Kursbausteine bestätigen, Dateien auswählen](assets/Weg_importieren_KB.png){ class="shadow lightbox" title="Wizard Kursbausteine importieren" }
+![Vier Schritte des Assistenten: Kurs auswählen, Kursbausteine auswählen, Kursbausteine bestätigen, Dateien auswählen](assets/Weg_importieren_KB.png){ class="shadow lightbox" title="Assistent Kursbausteine importieren" }
 
 1. **Kurs auswählen**: Sie wählen den Kurs, in dem die zu kopierenden Kursbausteine liegen.
 2. **Kursbausteine auswählen**: Sie markieren die Kursbausteine, die Sie übernehmen wollen. Untergeordnete Kursbausteine sind automatisch mit ausgewählt. Brauchen Sie einen davon nicht, entfernen Sie den Haken.
-3. **Kursbausteine bestätigen**: Der Schritt zeigt alle gewählten Kursbausteine noch einmal. Bei einigen Kursbausteinen legen Sie fest, was beim Kopieren geschieht. Bei einem Ordner wählen Sie zwischen "Kopieren" und "Nicht konfigurieren". Bei Blog, Wiki und Podcast wählen Sie zwischen "Wiederverwenden", "Neu erstellen" und "Nicht konfigurieren". Bei Aufgabe und Gruppenaufgabe wählen Sie zwischen "Aufgabenstellung und Musterlösung kopieren" und "Aufgabenstellung und Musterlösung nicht kopieren".
+3. **Kursbausteine bestätigen**: Der Schritt zeigt alle gewählten Kursbausteine noch einmal. Bei einigen Kursbausteinen legen Sie fest, was beim Kopieren geschieht. Bei einem Ordner wählen Sie zwischen "Kopieren" und "Nicht konfigurieren"; mit "Nicht konfigurieren" übernimmt der Import die Dateien des Ordners nicht. Bei Blog, Wiki und Podcast wählen Sie zwischen "Wiederverwenden", "Neu erstellen" und "Nicht konfigurieren": "Wiederverwenden" bindet dieselbe Lernressource ein wie im Quellkurs, "Neu erstellen" legt eine neue, leere Lernressource mit demselben Titel an, und mit "Nicht konfigurieren" bleibt der Kursbaustein ohne Lernressource, bis Sie im Kurseditor eine wählen. Bei Aufgabe und Gruppenaufgabe wählen Sie zwischen "Aufgabenstellung und Musterlösung kopieren" und "Aufgabenstellung und Musterlösung nicht kopieren".
 4. **Dateien auswählen**: Der Schritt zeigt die Dateien im Ablageordner des Kurses, aus dem Sie importieren. Die Dateien, die zu den gewählten Kursbausteinen gehören, sind vorausgewählt. Die Auswahl können Sie hier ändern.
 
 **Bitte beachten:**

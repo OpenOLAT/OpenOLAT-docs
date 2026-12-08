@@ -1,13 +1,12 @@
 # Kopieren eines Kurses mit Wizard {: #course_copy_wizard}
 
+Bereiten Sie einen Lernpfadkurs für einen neuen Durchlauf vor, kopieren Sie ihn mit dem Assistenten (in OpenOlat "Wizard"). Er führt Sie Schritt für Schritt durch die Kopie, und Sie wählen dabei aus, welche Kursobjekte die Kopie übernimmt.
 
 ![Menüpunkt Kopieren mit Wizard markiert, direkt darüber der Menüpunkt Kopieren](assets/course_copy_with_wizard_v1_de.png){ class="shadow lightbox" title="Menü Administration eines Kurses" }
 
 Sie finden diese Option im Kurs unter `Kurs > Administration > Kopieren mit Wizard`. Sie steht Besitzer:innen des Kurses mit der Rolle Autor:in, Lernressourcenverwalter:innen und Administrator:innen zur Verfügung. Weitere Autor:innen erhalten sie, wenn unter `Kurs > Administration > Einstellungen > Tab "Freigabe"` bei «Autor:innen können» die Auswahl «kopieren» angekreuzt ist.
 
-Mit Hilfe des Wizards können die zu kopierenden Elemente eines Kurses ausgewählt werden. So kann noch effektiver eine Übertragung für einen neuen Kursdurchlauf erfolgen. 
-
-Im ersten Schritt «Allgemeine Einstellungen» wählen Sie den Kopiermodus «Automatisch» oder «Benutzerdefiniert». Im Kopiermodus «Benutzerdefiniert» können die zu kopierenden Kursobjekte ausgewählt und weitere Einstellungen, z.B. bezüglich der Mitgliederverwaltung und bestimmten Kursbausteinen vorgenommen werden. 
+Im ersten Schritt «Allgemeine Einstellungen» wählen Sie den Kopiermodus «Automatisch» oder «Benutzerdefiniert». Im Kopiermodus «Benutzerdefiniert» wählen Sie die Kursobjekte, die die Kopie übernimmt, und legen weitere Einstellungen fest, zum Beispiel zur Mitgliederverwaltung und zu einzelnen Kursbausteinen.
 
 Diese Funktion ist nur für [Lernpfadkurse](Learning_path_course/index.de.md) verfügbar. Einen herkömmlichen Kurs kopieren Sie für den nächsten Durchlauf unter `Kurs > Administration > Kopieren`, siehe [Kopieren (eines Kurses)](Course_Copy.de.md).
 
@@ -18,11 +17,11 @@ Diese Funktion ist nur für [Lernpfadkurse](Learning_path_course/index.de.md) ve
 
 !!! tip "Tipp"
 
-    Eine Kurs-Kopie kann auch sinnvollerweise nach Fertigstellung des Kurses und vor Beginn der Durchführung als Backup erstellt werden.
+    Eine Kurskopie eignet sich auch als Backup: Erstellen Sie sie, wenn der Kurs fertig ist und bevor die Durchführung beginnt.
 
 !!! tip "Tipp"
 
-    Das Kopieren kann auch in der Liste des Autorenbereichs aufgerufen werden. Dort finden Sie die Option nach Klick auf die 3 Punkte am Ende einer Zeile.
+    Den Assistenten starten Sie auch in der Liste des Autorenbereichs: Klicken Sie am Ende der Zeile des Kurses auf die 3 Punkte und wählen Sie «Kopieren mit Wizard».
 
 
 ## Termine und Raumbuchungen [:octicons-tag-16:{ title="ab Release 16.0 (OO-4416)" }](https://track.frentix.com/issue/OO-4416){:target="_blank"} {: #events_rooms}

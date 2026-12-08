@@ -264,29 +264,26 @@ Im Kursbaustein der Portfolioaufgabe steht unten der Abschnitt "Portfolio Überp
 
 **Freigabe an externe Benutzer:innen**
 
-Für die Freigabe an externe Personen ohne eigenes OpenOlat-Konto wählen Sie "Einladung hinzufügen". OpenOlat verschickt dann eine Einladung per E-Mail. Externe Personen erhalten den Zugang für höchstens 180 Tage.
+Für die Freigabe an externe Personen ohne eigenes OpenOlat-Konto wählen Sie "Einladung hinzufügen". OpenOlat verschickt dann eine Einladung per E-Mail. Der Zugang externer Personen endet standardmässig 180 Tage nach der Einladung.
 
-[Zum Seitenanfang ^](#course_element_portfolio)
+<br>
 
----
+**Der Assistent zur Einrichtung der Freigabe**
 
-
-**Der Wizard zur Einrichtung der Freigabe**
-
-"Zugangsrecht hinzufügen" führt Sie durch einen Wizard. Darin legen Sie fest,
+Der Button "Zugangsrecht hinzufügen" öffnet ein Menü. Die Einträge "Kursbesitzer:in auswählen", "Kursbetreuer:in auswählen", "Kursmitglieder auswählen" und "Mitglied hinzufügen" führen Sie durch einen Assistenten. Darin legen Sie fest,
 
 * für welche Personen Sie Ihre Mappe freigeben.
 * ob die Personen kommentieren, bewerten oder beides dürfen, getrennt nach Bereichen Ihrer Mappe. Externe Personen können nur kommentieren, aber nicht bewerten.
 * ob OpenOlat eine E-Mail mit dem Link zur Mappe verschickt.
 
 
-![Erster Schritt "Benutzer:in wählen" im Wizard "Zugangsrecht hinzufügen" mit der Kontosuche, danach folgen "Überblick", "Zugang" und "E-Mail senden"](assets/course_element_portfolio_task_give_access_wizard1_v2_de.png){ class="shadow lightbox" title="Wizard Zugangsrecht hinzufügen · 2026.11.02" }
+![Erster Schritt "Benutzer:in wählen" im Assistenten "Mitglied hinzufügen" mit der Kontosuche, danach folgen "Überblick", "Zugang" und "E-Mail senden"](assets/course_element_portfolio_task_give_access_wizard1_v2_de.png){ class="shadow lightbox" title="Assistent Mitglied hinzufügen · 2026.11.02" }
 
 
 
 !!! tip "Tipp"
 
-    Richten Sie die Freigabe für Ihre Betreuer:innen schon zu Beginn Ihrer Bearbeitung ein, begleiten diese Ihre Arbeit von Anfang an: Die Betreuer:innen sehen jeden Eintrag, den Sie publizieren. Einen publizierten Eintrag bearbeiten Sie allerdings erst wieder, wenn eine Betreuer:in eine Überarbeitung anfordert.
+    Richten Sie die Freigabe für Ihre Betreuer:innen schon zu Beginn Ihrer Bearbeitung ein, dann begleiten diese Ihre Arbeit von Anfang an: Die Betreuer:innen sehen jeden Eintrag, den Sie publizieren. Einen publizierten Eintrag bearbeiten Sie allerdings erst wieder, wenn eine Betreuer:in eine Überarbeitung anfordert.
 
 
 [Zum Seitenanfang ^](#course_element_portfolio)

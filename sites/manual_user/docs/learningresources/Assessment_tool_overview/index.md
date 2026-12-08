@@ -162,7 +162,7 @@ The segment "Participants" is described in detail on the page ["Assessment tool:
 
 ## Reset data [:octicons-tag-16:{ title="from Release 17.2.4 (OO-6792)" }](https://track.frentix.com/issue/OO-6792) {: #course_reset}
 
-With the button "Reset data" at the top right you reset the data of participants. A wizard guides you through the selection: the entire course or individual course elements, all or selected participants.
+With the button "Reset data" at the top right of the assessment tool you reset the data of participants. A wizard guides you through the selection: the entire course or individual course elements, all or selected participants.
 
 [Find out more >](../Assessment_tool_reset_data.md)
 
@@ -170,11 +170,11 @@ With the button "Reset data" at the top right you reset the data of participants
 
 If you have to assess many participants at once, for example after an exam on paper, use the bulk assessment. You submit points, status, comments and return files for several participants in one step instead of opening each person individually.
 
-You open the bulk assessment with the button "Bulk assessment" at the top right of the assessment tool. The page "Planned bulk assessments" lists the bulk assessments that are still to be executed. With "Start new bulk assessment" you open the wizard. In the wizard you select the course element, upload the data and define whether OpenOlat executes the assessment "Immediately" or "Later, scheduled by date". The course elements "Assessment", "Task", "Group task" and "Video task" are available if they provide for points, passed, a comment or return files.
+The button "Bulk assessment" at the top right of the assessment tool opens the page "Planned bulk assessments". It lists the bulk assessments that are scheduled and still pending. With "Start new bulk assessment" you open the wizard. In the wizard you select the course element, upload the data and define whether OpenOlat executes the assessment "Immediately" or "Later, scheduled by date". The course elements "Assessment", "Task", "Group task" and "Video task" are available if they provide for points, passed, a comment or return files.
 
 In the step "Assessment values" you paste the values line by line, separated by tab or comma, for example copied from Excel. Return files are files that participants receive back as a correction in a task. You upload them as a ZIP archive with one subfolder per person.
 
-The button is visible to all persons who open the assessment tool. Excepted are persons who open the course only in the role [Principal](../../basic_concepts/Roles/index.md#org), that is read-only, without being a member or administering the course.
+The button "Bulk assessment" is visible to all persons who open the assessment tool. Excepted are persons who open the course only in the role [Principal](../../basic_concepts/Roles/index.md#org), that is read-only, without being a member or administering the course.
 
 ![First step "Select course element" with the assessable course elements of the course and the link "Select"](../assets/assessment_tool_overview_bulk_assessment_wizard_v1_en.png){ class="shadow lightbox" title="Bulk assessment wizard · 2026.11.30" }
 

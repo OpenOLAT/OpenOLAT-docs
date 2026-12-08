@@ -88,9 +88,9 @@ Within a project, various roles can be assigned that only apply to the respectiv
 
 ## Project members {: #project_members}
 
-Project members are usually made project members by the leaders. (As a rule, the project leadership lies with the person who creates the new project.) The role in the project is assigned at the same time.
+As a rule, the leaders add the project members, in the project's "Members management" with "Add members". (As a rule, the project leadership lies with the person who creates the new project.) At the same time, they assign each member a role in the project.
 
-As soon as a project member is registered, they receive a link. After opening the link, a wizard guides the new project member through login and registration.
+"Add members" opens a wizard. In its last step "E-Mail notification" you decide whether the new project members receive an e-mail with the link to the project. External members receive a link with their invitation. After opening the link, a wizard guides them through the registration, see [External members](#external_members).
 
 ![Marked entry Member management in the opened 3-dot menu](assets/projects_membersmanagement_open_v1_de.png){ class="shadow lightbox" title="3-dot menu of a project" }
 

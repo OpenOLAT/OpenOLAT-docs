@@ -31,7 +31,7 @@ Mit dem Button "Vorlage hochladen" fügen Sie eine eigene Vorlage hinzu. Im glei
 
 #### Name {: #name }
 
-Der Name erscheint in der Liste der Vorlagen und im Wizard. Sie geben ihn über den Link "Übersetzung" für jede Sprache ein.
+Der Name erscheint in der Liste der Vorlagen und im Assistenten, mit dem globale Badges und Kurs-Badges erstellt werden. Sie geben ihn über den Link "Übersetzung" für jede Sprache ein.
 
 #### Beschreibung {: #description }
 
@@ -39,7 +39,7 @@ Auch die Beschreibung geben Sie über den Link "Übersetzung" für jede Sprache 
 
 #### Kategorien {: #categories }
 
-Mit Kategorien gruppieren Sie die Vorlagen. Im Schritt "Bild" des Wizards stehen die Kategorien über den Vorlagen. Ein Klick auf eine Kategorie zeigt nur noch deren Vorlagen.
+Mit Kategorien gruppieren Sie die Vorlagen. Im Schritt "Bild" des Assistenten stehen die Kategorien über den Vorlagen. Ein Klick auf eine Kategorie zeigt nur noch deren Vorlagen.
 
 #### Anwendungsbereich {: #scope }
 
@@ -68,22 +68,22 @@ Die Aktionen zu einem Badge erreichen Sie direkt in seiner Zeile, an zwei Stelle
 
 ### Erstellen und Bearbeiten eines globalen Badges
 
-Mit dem Button "Einen neuen Badge erstellen" über der Tabelle im Tab "Globale Badges" starten Sie den Wizard. Gibt es noch keinen globalen Badge, steht derselbe Button zusätzlich in der Mitte der leeren Tabelle. Der Wizard führt durch die folgenden Schritte:
+Mit dem Button "Einen neuen Badge erstellen" über der Tabelle im Tab "Globale Badges" starten Sie den Assistenten. Gibt es noch keinen globalen Badge, steht derselbe Button zusätzlich in der Mitte der leeren Tabelle. Der Assistent führt durch die folgenden Schritte:
 
 1. **Bild**: Wählen Sie eine Vorlage oder laden Sie ein eigenes Bild hoch. OpenOlat unterstützt die Bildformate SVG und PNG. Für ein eigenes Bild wählen Sie "Eigener Badge" und laden die Datei hoch.
-![Eigener Badge gewählt, darunter das Feld zum Hochladen der Datei, daneben die Vorlagen der Kategorie Motivation](assets/badges-wizard_step1_v2_de.png){ class="shadow lightbox" title="Schritt Bild im Wizard für globale Badges" }
-2. **Anpassung**: Dieser Schritt erscheint, wenn die gewählte Vorlage anpassbar ist. Hier ändern Sie zum Beispiel Hintergrundfarbe und Titel des Badges.
-![Hintergrundfarbe Gold und Titel Gut gemacht! mit der Vorschau des fertigen Badges](assets/badges-wizard_step2_v2_de.png){ class="shadow lightbox" title="Schritt Anpassung im Wizard für globale Badges" }
+![Eigener Badge gewählt, darunter das Feld zum Hochladen der Datei, daneben die Vorlagen der Kategorie Motivation](assets/badges-wizard_step1_v2_de.png){ class="shadow lightbox" title="Schritt Bild im Assistenten für globale Badges" }
+2. **Anpassung**: Dieser Schritt erscheint, wenn die gewählte Vorlage anpassbar ist: ein SVG-Bild mit dem Platzhalter `$background` für die Hintergrundfarbe oder `$title` für den Titel. Hier ändern Sie zum Beispiel Hintergrundfarbe und Titel des Badges.
+![Hintergrundfarbe Gold und Titel Gut gemacht! mit der Vorschau des fertigen Badges](assets/badges-wizard_step2_v2_de.png){ class="shadow lightbox" title="Schritt Anpassung im Assistenten für globale Badges" }
 3. **Vergabekriterien**: Unter "Kriterien-Beschreibung" erklären Sie, wofür der Badge vergeben wird. Unter "Vergabeverfahren" wählen Sie "Automatisch vergeben" oder "Nur manuell vergeben", unter "Kriterien" die Regeln für die automatische Vergabe. Für globale Badges sind das "Kurse bestanden" (die gewählten Kurse sind bestanden) und "Badges erworben" (die gewählten anderen globalen Badges sind schon vergeben). Anders als Kurs-Badges, die Autor:innen in einem Kurs vergeben, vergeben Sie globale Badges auch kursübergreifend, zum Beispiel für das Bestehen mehrerer Kurse.
-![Kriterien-Beschreibung, Vergabeverfahren Automatisch vergeben oder Nur manuell vergeben und die Auswahl einer neuen Regel](assets/badges-wizard_step3_v2_de.png){ class="shadow lightbox" title="Schritt Vergabekriterien im Wizard für globale Badges" }
+![Kriterien-Beschreibung, Vergabeverfahren Automatisch vergeben oder Nur manuell vergeben und die Auswahl einer neuen Regel](assets/badges-wizard_step3_v2_de.png){ class="shadow lightbox" title="Schritt Vergabekriterien im Assistenten für globale Badges" }
 4. **Details**: Pflichtangaben sind Name und Beschreibung des Badges sowie der Herausgeber. Unter "Sprache" wählen Sie die Sprache des Badges. Sie können zusätzlich eine Herausgeber-URL und eine Herausgeber-E-Mail hinzufügen. Sind im Tab "Konfiguration" LinkedIn-Organisationen hinzugefügt, wählen Sie unter "LinkedIn-Organisation" zusätzlich eine davon aus. [:octicons-tag-16:{ title="ab Release 19.0 (OO-7741)" }](https://track.frentix.com/issue/OO-7741) Unter "Verfall" wählen Sie "Nie" oder "Gültig für" mit einer Gültigkeitsdauer, z.B. 12 Monate.
-![Felder Sprache, Name, Beschreibung, Herausgeber, Herausgeber-URL, Herausgeber-E-Mail, LinkedIn-Organisation und Verfall mit der Wahl Nie](assets/badges-wizard_step4_v2_de.png){ class="shadow lightbox" title="Schritt Details im Wizard für globale Badges" }
+![Felder Sprache, Name, Beschreibung, Herausgeber, Herausgeber-URL, Herausgeber-E-Mail, LinkedIn-Organisation und Verfall mit der Wahl Nie](assets/badges-wizard_step4_v2_de.png){ class="shadow lightbox" title="Schritt Details im Assistenten für globale Badges" }
 5. **Zusammenfassung**: Zeigt zur Kontrolle Bild, Name, Sprache, Beschreibung, Ablauf des Badges (die Angabe unter "Verfall") und die Vergabekriterien.
-![Badge-Bild, Name, Sprache, Beschreibung, Ablauf des Badges Nie und die Regel, wenn der Kurs bestanden ist, dann wird der Badge vergeben](assets/badges-wizard_step5_v2_de.png){ class="shadow lightbox" title="Schritt Zusammenfassung im Wizard für globale Badges" }
+![Badge-Bild, Name, Sprache, Beschreibung, Ablauf des Badges Nie und die Regel, wenn der Kurs bestanden ist, dann wird der Badge vergeben](assets/badges-wizard_step5_v2_de.png){ class="shadow lightbox" title="Schritt Zusammenfassung im Assistenten für globale Badges" }
 6. **Empfänger**: Zeigt in einer Tabelle, welche Personen die gewählten Kriterien bereits erfüllen. Diese Personen erhalten den Badge, sobald Sie auf "Fertigstellen" klicken. Dieser Schritt erscheint nur, wenn Sie unter "Vergabeverfahren" die Option "Automatisch vergeben" gewählt haben.
-![Tabelle mit Anmeldename, Nachname und Vorname der Personen, die den Badge nach "Fertigstellen" erhalten](assets/badges-wizard_step6_v2_de.png){ class="shadow lightbox" title="Schritt Empfänger im Wizard für globale Badges" }
+![Tabelle mit Anmeldename, Nachname und Vorname der Personen, die den Badge nach "Fertigstellen" erhalten](assets/badges-wizard_step6_v2_de.png){ class="shadow lightbox" title="Schritt Empfänger im Assistenten für globale Badges" }
 
-Solange ein globaler Badge den Status "Vorbereitung" hat, bearbeiten Sie ihn im Tab "Globale Badges" mit "Badge bearbeiten". Hat er den Status "Aktiv", steht stattdessen "Neue Version erstellen und bearbeiten" zur Verfügung. Beide Aktionen öffnen den Wizard erneut. [:octicons-tag-16:{ title="ab Release 20.1 (OO-8287)" }](https://track.frentix.com/issue/OO-8287)
+Solange ein globaler Badge den Status "Vorbereitung" hat, bearbeiten Sie ihn im Tab "Globale Badges" mit "Badge bearbeiten". Hat er den Status "Aktiv", steht stattdessen "Neue Version erstellen und bearbeiten" zur Verfügung. Beide Aktionen öffnen den Assistenten erneut. [:octicons-tag-16:{ title="ab Release 20.1 (OO-8287)" }](https://track.frentix.com/issue/OO-8287)
 
 
 ### Globale Badges manuell vergeben
@@ -93,11 +93,11 @@ Einen globalen Badge vergeben Sie manuell in der System-Administration unter:<br
 
 ![Weg zum Button Manuell vergeben über e-Assessment, OpenBadges, Tab Globale Badges, den gewählten Badge und Tab Übersicht](assets/badges_global_manually_v4_de.png){ class="shadow lightbox" title="Tab Übersicht eines globalen Badges unter OpenBadges in der System-Administration · 2026.11.10" }
 
-Denselben Button finden Sie auch in der Liste des Tabs "Globale Badges", in den Details einer Zeile und im Menü "Weitere Aktionen". Der Button öffnet den Wizard "Globalen Badge … vergeben". Im Schritt "Benutzersuche" wählen Sie die Personen aus, im Schritt "Überprüfen" kontrollieren Sie die Auswahl. Mit "Fertigstellen" erhalten die gewählten Personen den Badge. Wer den Badge schon erhalten hat, sehen Sie im Tab "Empfänger" neben dem Tab "Übersicht".
+Denselben Button finden Sie auch in der Liste des Tabs "Globale Badges", in den Details einer Zeile und im Menü "Weitere Aktionen". Der Button öffnet einen eigenen Assistenten zum Vergeben, der im Titel den Namen des Badges nennt ("Globalen Badge … vergeben"). Im Schritt "Benutzersuche" wählen Sie die Personen aus, im Schritt "Überprüfen" kontrollieren Sie die Auswahl. Mit "Fertigstellen" erhalten die gewählten Personen den Badge. Wer den Badge schon erhalten hat, sehen Sie im Tab "Empfänger" neben dem Tab "Übersicht".
 
 ### Globale Badges automatisch vergeben
 
-Die automatische Vergabe richten Sie beim Erstellen im Wizard ein, im Schritt "Vergabekriterien". Personen, die die Regeln erst später erfüllen, erhalten den Badge ebenfalls automatisch, zum Beispiel sobald sie den letzten der gewählten Kurse bestanden haben.
+Die automatische Vergabe richten Sie beim Erstellen im Assistenten ein, im Schritt "Vergabekriterien". Personen, die die Regeln erst später erfüllen, erhalten den Badge ebenfalls automatisch, zum Beispiel sobald sie den letzten der gewählten Kurse bestanden haben.
 
 !!! note "Hinweis"
 

@@ -4,9 +4,9 @@ Die Projektmitglieder werden in der Regel durch den/die Projektbesitzer:in zu Pr
 
 Sie öffnen die Mitgliederverwaltung im Projekt über das 3-Punkte-Menü rechts oben: `Projekte > Tab "Meine Projekte" > Projekt wählen > 3-Punkte-Menü > "Mitgliederverwaltung"`.
 
-![Eintrag Mitgliederverwaltung im 3-Punkte-Menü rechts oben im Cockpit eines Projekts](assets/projekte_mitgliederverwaltung_aufrufen_v1_de.png){ class="shadow lightbox" }
+![Eintrag Mitgliederverwaltung im 3-Punkte-Menü rechts oben im Cockpit eines Projekts](assets/projekte_mitgliederverwaltung_aufrufen_v1_de.png){ class="shadow lightbox" title="3-Punkte-Menü im Cockpit eines Projekts" }
 
-![Mitgliederliste mit Rollen und dem Button Mitglieder hinzufügen auf der Seite Mitgliederverwaltung eines Projekts](assets/projekte_mitgliederverwaltung_v1_de.png){ class="shadow lightbox" }
+![Mitgliederliste mit Rollen und dem Button Mitglieder hinzufügen auf der Seite Mitgliederverwaltung eines Projekts](assets/projekte_mitgliederverwaltung_v1_de.png){ class="shadow lightbox" title="Seite Mitgliederverwaltung eines Projekts" }
 
 !!! info "Wichtig"
 
@@ -19,11 +19,9 @@ Sie öffnen die Mitgliederverwaltung im Projekt über das 3-Punkte-Menü rechts 
 
 ## Externe Mitglieder {: #external}
 
-Sollen auch Personen im Projekt mitarbeiten, die nicht in OpenOlat als Benutzer:innen registriert sind, können sie als externe Mitglieder eingeladen werden. Sie können OpenOlat dann für maximal 180 Tage nutzen.
+Sollen auch Personen im Projekt mitarbeiten, die nicht in OpenOlat als Benutzer:innen registriert sind, laden Sie sie als externe Mitglieder ein: In der Mitgliederverwaltung wählen Sie im Pulldown des Buttons "Mitglieder hinzufügen" die Option "Externe Mitglieder einladen". Die eingeladene Person erhält eine E-Mail mit einem Link. Öffnet sie den Link, führt ein Assistent sie zuerst durch die Registrierung, danach ist sie angemeldet. Ihr Konto gilt ab dem Tag der Einladung höchstens 180 Tage.
 
-Sobald ein Projektmitglied erfasst ist, erhält es einen Link. Nach Aufruf des Links führt ein Wizard das neue Projektmitglied durch Anmeldung und Registration.
-
-![Option Externe Mitglieder einladen im Pulldown des Buttons Mitglieder hinzufügen auf der Seite Mitgliederverwaltung](assets/projekte_mitgliederverwaltung_externe_einladen_v1_de.png){ class="shadow lightbox" }
+![Option Externe Mitglieder einladen im Pulldown des Buttons Mitglieder hinzufügen auf der Seite Mitgliederverwaltung](assets/projekte_mitgliederverwaltung_externe_einladen_v1_de.png){ class="shadow lightbox" title="Button Mitglieder hinzufügen in der Mitgliederverwaltung" }
 
 !!! info "Wichtig"
 
@@ -52,6 +50,17 @@ Sobald ein Projektmitglied erfasst ist, erhält es einen Link. Nach Aufruf des L
 
 
 *Administrator:innen können sich zwar selbst zum Mitglied machen, aber das ist dann protokolliert. Auf diese Art soll missbräuchlicher Zugriff eingedämmt werden.
+
+[Zum Seitenanfang ^](#member_management)
+
+---
+
+
+## Weiterführende Informationen {: #further_information}
+
+[Projekte: Überblick >](Project_Overview/index.de.md)<br>
+[Projekte - Administration >](Project_Admin.de.md)<br>
+[Modul Projekte >](../../manual_admin/administration/Modules_Projects.de.md)
 
 [Zum Seitenanfang ^](#member_management)
 

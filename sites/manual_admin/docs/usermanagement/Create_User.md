@@ -31,9 +31,9 @@ You create many accounts faster with an Excel list than one by one. In the user 
 
 In the first step "View examples and insert data", you download the template for your list via the link "Download Excel template". It contains the header row with the columns "Username", "Password" and "Language", then the fields that your OpenOlat instance provides for the import, and finally "Account expiration", plus a row with example values. The columns of the mandatory fields carry an asterisk (*), the username is always mandatory. Because the fields depend on the configuration of the instance, OpenOlat creates the template anew with every download. The wizard shows a filled-in example under "Sample image".
 
-Enter the accounts in the template, one row per account. If "Language" stays empty, the account receives the default language of the instance. If "Password" stays empty, you set the password later. Copy the rows without the header row and paste them into the field "Copied rows from Excel".
+Enter the accounts in the template, one row per account. If "Language" stays empty, the account receives the default language of the instance. If "Password" stays empty, you set the password later in the account, see [Password](Configure_User.md#password). Copy the rows without the header row and paste them into the field "Copied rows from Excel".
 
-In the following steps, the "Preview of user data" shows which accounts are new and which already exist. If existing accounts are in the list, you choose whether the import updates their data and their passwords. Under "Choose group(s)" you add the accounts to groups if required. With "Send E-Mail" in the step "E-Mail notification", new accounts receive an email with username and password.
+In the following steps, the "Preview of user data" shows which accounts are new and which already exist. If existing accounts are in the list, you choose whether the import updates their data and their passwords. Under "Choose group(s)" you add the accounts to groups if required. With "Send E-Mail" in the step "E-Mail notification", new accounts receive an email with username and the password from your list. If you import accounts without a password, leave "Send E-Mail" unchecked and give the persons their access data yourself after you have set the password.
 
 [To the top of the page ^](#create_user)
 

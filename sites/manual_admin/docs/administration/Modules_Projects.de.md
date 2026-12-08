@@ -90,9 +90,9 @@ Innerhalb eines Projektes können verschiedene Rollen vergeben werden, die nur f
 
 ## Projektmitglieder  {: #project_members}
 
-Die Projektmitglieder werden in der Regel durch die Leiter:innen zu Projektmitgliedern gemacht. (In der Regel liegt die Projektleitung bei der Person, die das neue Projekt anlegt.) Dabei wird auch die Rolle im Projekt zugewiesen.
+In der Regel fügen die Leiter:innen die Projektmitglieder hinzu, in der "Mitgliederverwaltung" des Projekts mit "Mitglieder hinzufügen". (In der Regel liegt die Projektleitung bei der Person, die das neue Projekt anlegt.) Dabei weisen sie jedem Mitglied auch seine Rolle im Projekt zu.
 
-Sobald ein Projektmitglied erfasst ist, erhält es einen Link. Nach Aufruf des Links führt ein Wizard das neue Projektmitglied durch Anmeldung und Registration.
+"Mitglieder hinzufügen" öffnet einen Assistenten. In seinem letzten Schritt "E-Mail-Benachrichtigung" legen Sie fest, ob die neuen Projektmitglieder eine E-Mail mit dem Link zum Projekt erhalten. Externe Mitglieder erhalten mit ihrer Einladung einen Link. Nach dem Aufruf des Links führt ein Assistent sie durch die Registrierung, siehe [Externe Mitglieder](#external_members).
 
 ![Markierter Eintrag Mitgliederverwaltung im geöffneten 3-Punkte-Menü](assets/projects_membersmanagement_open_v1_de.png){ class="shadow lightbox" title="3-Punkte-Menü eines Projekts" }
 

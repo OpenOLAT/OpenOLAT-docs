@@ -23,7 +23,7 @@ More on this under [Course Settings - Tab Options](Course_Settings_Options.md). 
 
 An assignment often applies to all participants of a course. You find the button "Create to-do" at the top right above the list of to-dos.
 
-![To-dos page in the course with the highlighted button "Create to-do" at the top right, below it a to-do for three participants with its three individual to-dos](assets/course_todos_create_v3_en.png){ class="shadow lightbox" title="To-dos page in the course · 2026.11.06" }
+![To-dos page in the course with the highlighted button "Create to-do" at the top right, below it a to-do for three participants with its three individual to-dos, one per person](assets/course_todos_create_v3_en.png){ class="shadow lightbox" title="To-dos page in the course · 2026.11.06" }
 
 The button opens a wizard with three steps:
 

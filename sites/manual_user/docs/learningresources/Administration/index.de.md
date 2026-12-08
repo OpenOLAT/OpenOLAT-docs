@@ -126,9 +126,9 @@ Den Menüpunkt sehen Besitzer:innen des Kurses, Lernressourcenverwalter:innen un
 
 ## Als Kurs instanziieren [:octicons-tag-16:{ title="ab Release 20.2 (OO-8897)" }](https://track.frentix.com/issue/OO-8897){:target="_blank"} {: #instantiate_as_course}
 
-Haben Sie ein Template vorbereitet, erstellen Sie daraus mit diesem Menüpunkt einen neuen Kurs. Ein Wizard führt Sie durch die Erstellung.
+Haben Sie ein Template vorbereitet, erstellen Sie daraus mit diesem Menüpunkt einen neuen Kurs. Ein Assistent führt Sie durch die Erstellung: Im Schritt "Einstellungen" geben Sie unter anderem Titel, Kennzeichen und Durchführungszeitraum des neuen Kurses an.
 
-Den Menüpunkt gibt es nur in Kursen mit dem Verwendungszweck "Template". Dort steht er an der Stelle von "Als Template speichern". Sie sehen ihn, wenn Sie den Kurs kopieren dürfen, also wenn das Menü auch "Kopieren" zeigt.
+Den Menüpunkt gibt es nur in Kursen mit dem Verwendungszweck "Template". Im Menü "Administration" eines solchen Kurses steht er an der Stelle von "Als Template speichern". Sie sehen ihn, wenn Sie den Kurs kopieren dürfen, also wenn das Menü "Administration" auch "Kopieren" zeigt.
 
 [Zu den Details >](../Creating_Course.de.md#purpose)<br>
 [Zum Seitenanfang ^](#course_administration)

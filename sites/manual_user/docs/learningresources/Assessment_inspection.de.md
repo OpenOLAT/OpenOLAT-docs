@@ -77,14 +77,13 @@ Unter dieser Legende werden die aus der gewählten Vorlage übernommenen Detaile
 
 ## Planung von Einsichtnahmen durch Betreuer:innen
 
-Als Betreuer:in organisieren Sie im **Bewertungswerkzeug** die Einsichtnahmen für einzelne oder mehrere Prüfungsteilnehmer. (Z.B nur für diejenigen Prüfungsteilnehmer, die ausdrücklich eine Einsichtnahme wünschen.)
+Als Betreuer:in organisieren Sie im Bewertungswerkzeug unter "Prüfungseinsicht" die Einsichtnahmen für einzelne oder mehrere Prüfungsteilnehmer:innen, zum Beispiel nur für jene, die ausdrücklich eine Einsichtnahme wünschen.
 
 ![Tab Prüfungseinsicht und Button "Teilnehmer:in hinzufügen" markiert](assets/assessment_management_inspection_new_v1_de.png){ class="shadow lightbox" title="Bewertungswerkzeug eines Kurses" }
 
-Ein Wizard führt Sie durch die Schritte.
-Bestimmen Sie z.B. den Termin und wählen Sie eines der von dem/der Kursbesitzer:in vordefinierten Ablaufschemata (Konfiguration). So wird sichergestellt, dass für alle Einsichtnehmenden die gleichen Bedingungen herrschen.
+Der Button "Teilnehmer:in hinzufügen" öffnet den Assistenten "Prüfungseinsicht gewähren", der Sie durch die Schritte führt. Sie bestimmen zum Beispiel den Termin und wählen eines der Ablaufschemata (Konfiguration), die Kursbesitzer:innen vorbereitet haben, wie im Abschnitt «Konfiguration eines Ablaufschemas für eine Einsichtnahme» oben beschrieben. So gelten für alle Einsichtnehmenden die gleichen Bedingungen.
 
-![Auswahl von Konfiguration und Einsichtszeitraum markiert](assets/assessment_management_inspection_select_config_v1_de.png){ class="shadow lightbox" title="Wizard-Schritt Prüfungseinsicht" }
+![Auswahl von Konfiguration und Einsichtszeitraum markiert](assets/assessment_management_inspection_select_config_v1_de.png){ class="shadow lightbox" title="Assistent Prüfungseinsicht gewähren" }
 
 
 Die Termine zur Einsichtnahme können bereits vor Durchführung der Prüfung geplant werden.

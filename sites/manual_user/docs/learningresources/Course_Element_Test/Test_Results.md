@@ -109,7 +109,7 @@ If the test contains essay questions and the option "Advanced – with PDF" is s
 
 ![Export as Standard or Advanced with PDF, plus a separate PDF file for each essay question](../assets/course_element_test_archive_export_v1_en.png){ class="shadow lightbox" title="Settings step in the Archive course dialog · 2026.10.01" }
 
-Course archiving does not offer the option "All PDF files in one folder". In the archive, each PDF file is located in the folder of the participant, named after the person, course element and test. You get the PDF files collected in one folder via the "Export results" button in the "Participants" tab of the course element. How the files are named and stored there is described on the page [Export tests](../Test_export.md#pdf_files). [:octicons-tag-16:{ title="from Release 21.1 (OO-9600)" }](https://track.frentix.com/issue/OO-9600)
+The option "All PDF files in one folder", which the export in the course element offers, is missing in course archiving. In the archive, each PDF file is located in the folder of the participant, named after the person, course element and test. You get the PDF files collected in one folder via the "Export results" button in the "Participants" tab of the course element. How the files are named and stored there is described on the page [Export tests](../Test_export.md#pdf_files). [:octicons-tag-16:{ title="from Release 21.1 (OO-9600)" }](https://track.frentix.com/issue/OO-9600)
 
 You can also download the raw data of tests via the [test statistics](../Statistics_Test.md): `Course > Administration > Test statistics`. There you will also find the graphical evaluation.
 

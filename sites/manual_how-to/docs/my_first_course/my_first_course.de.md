@@ -43,7 +43,7 @@ Der Button zum Erstellen neuer Kurse und anderer Lernressourcen befindet sich im
 
 ![Menü Erstellen geöffnet, Eintrag Kurs markiert](assets/kurs_erstellen_v1_de.png){ class="shadow lightbox" title="Button Erstellen im Autorenbereich" }
 
-Sie werden gleich zu Beginn gefragt, ob Sie einen <b>Lernpfadkurs</b> oder einen <b>herkömmlichen Kurs</b> erstellen wollen.
+Gleich zu Beginn wählen Sie das Kursdesign: "Mit Lernpfad", "Mit Lernfortschritt" oder "Klassisch".
 
 ![Kursdesign Mit Lernpfad markiert, daneben Mit Lernfortschritt und Klassisch](assets/kurs_erstellen_lernpfad_v1_de.png){ class="shadow lightbox" title="Dialog Kurs erstellen" }
 
@@ -58,14 +58,14 @@ Mit Klick auf die Hilfestellung "Kursdesigns im Vergleich" können Sie sich übe
 
 !!! note "Hinweis"
 
-    Es besteht die Möglichkeit, sich von einem Kursassistenten (Wizard) durch die Erstellung des Kurses führen zu lassen. In dieser Anleitung soll jedoch zum besseren Verständnis das Vorgehen in Einzelschritten dargestellt werden.
+    Es besteht die Möglichkeit, sich von einem Kursassistenten durch die Erstellung des Kurses führen zu lassen. In dieser Anleitung soll jedoch zum besseren Verständnis das Vorgehen in Einzelschritten dargestellt werden.
 
 
-(Den Assistenten rufen Sie rechts unten auf.)
+(Den Kursassistenten öffnen Sie im Dialog "Kurs erstellen" mit dem Button rechts unten.)
 
 ![Button Mit Kursassistent erstellen geöffnet, zur Wahl stehen Einfacher Kurs und Prüfungskurs](assets/kurs_erstellen_assistent_v2_de.png){ class="shadow lightbox" title="Dialog Kurs erstellen" }
 
-Klicken Sie zum Abschluss dieses Schritts auf "<b>Erstellen</b>".
+Klicken Sie zum Abschluss dieses Schritts auf "Erstellen".
 
 [Zum Seitenanfang ^](#my_first_course)
 

@@ -15,7 +15,7 @@
 ??? abstract "Erwartete Vorkenntnisse"
 
     * ["Wie erstelle ich meinen ersten OpenOlat-Kurs?"](../my_first_course/my_first_course.de.md)
-    * Vertrautheit mit Basiskonzepten von OpenOlat: Aktionen für mehrere markierte Einträge, Filter, [Tabellen](../../manual_user/basic_concepts/Table_Concept.de.md) (Spalten ein-/ausblenden), Wizards
+    * Vertrautheit mit Basiskonzepten von OpenOlat: Aktionen für mehrere markierte Einträge, Filter, [Tabellen](../../manual_user/basic_concepts/Table_Concept.de.md) (Spalten ein-/ausblenden), Assistenten, die Schritt für Schritt durch einen Vorgang führen
 
 
 ---
@@ -67,46 +67,46 @@ Für das Bild eines neuen Badges bestehen folgende Möglichkeiten:
 
 * ein eigenes Bild hochladen (SVG oder PNG, mit einem externen Grafikprogramm erstellt)
 * eine Vorlage verwenden, die Systemadministrator:innen in der System-Administration bereitstellen
-* einen vorhandenen Badge als Ausgangspunkt nehmen und dessen Details übernehmen. Zusätzlich kopiert die Aktion "Kopieren" in der Badge-Liste einen bestehenden Badge.
+* einen vorhandenen Badge als Ausgangspunkt nehmen und dessen Details übernehmen. Unabhängig vom Assistenten kopiert die Aktion "Kopieren" in der Badge-Liste einen bestehenden Badge.
 
-Sobald die Badge-Vergabe in einem Kurs aktiviert wurde, zeigt die Kurs-Administration den Eintrag "Badges":<br>
+Sobald die Badge-Vergabe in einem Kurs aktiviert ist (siehe [Aktivierung von Badges im Kurs](#activation_course)), zeigt die Kurs-Administration den Eintrag "Badges":<br>
 `Kurs > Administration > Badges`<br>
 Dort fügen Sie Ihrem Kurs mit dem Button "Einen neuen Badge erstellen" neue Badges hinzu.
 
-Es startet ein Wizard, der Sie Schritt für Schritt durch die Erstellung führt.
+Es startet ein Assistent, der Sie Schritt für Schritt durch die Erstellung führt.
 
 ![Menü Administration eines Kurses mit dem markierten Eintrag Badges](assets/badges_create_menu_v1_de.png){ class="shadow lightbox" title="Menü Administration im Kurs" }
 
 ![Leere Badge-Liste mit dem Button zum Erstellen eines neuen Badges](assets/badges_create_new_v1_de.png){ class="shadow lightbox" title="Seite Badges in der Kurs-Administration" }
 
-Der Wizard hat vier bis sieben Schritte. Welche Schritte erscheinen, hängt vom Ausgangspunkt, vom gewählten Bild und davon ab, ob der Kurs schon Teilnehmer:innen hat. Die folgenden Abschnitte stehen in der Reihenfolge des Wizards.
+Der Assistent hat vier bis sieben Schritte. Welche Schritte erscheinen, hängt vom Ausgangspunkt, vom gewählten Bild und davon ab, ob der Kurs schon Teilnehmer:innen hat. Die folgenden Abschnitte stehen in der Reihenfolge des Assistenten.
 
 
 ### Ausgangspunkt wählen {: #create_starting_point}
 
-Gibt es in Kursen, die Sie besitzen, bereits Badges, beginnt der Wizard mit der Wahl des Ausgangspunkts. Mit "Einen neuen Badge erstellen" beginnen Sie mit Bild und Kriterien von vorn. Mit "Von vorhandenem Badge erstellen" wählen Sie einen vorhandenen Badge und übernehmen dessen Details, der Wizard springt danach direkt zu den Vergabekriterien. Ohne vorhandene Badges beginnt der Wizard direkt mit dem Bild.
+Gibt es in Kursen, die Sie besitzen, bereits Badges, beginnt der Assistent mit der Wahl des Ausgangspunkts. Mit "Einen neuen Badge erstellen" beginnen Sie mit Bild und Kriterien von vorn. Mit "Von vorhandenem Badge erstellen" wählen Sie einen vorhandenen Badge und übernehmen dessen Details, der Assistent springt danach direkt zu den Vergabekriterien. Ohne vorhandene Badges beginnt der Assistent direkt mit dem Bild.
 
 
 ### Bild hochladen oder Vorlage auswählen {: #create_1}
 
 In diesem Schritt wählen Sie eine Vorlage oder laden über die Kachel "Eigener Badge" ein eigenes Bild hoch. Unterstützt werden die Formate SVG und PNG.
 
-![Kachel Eigener Badge und zwölf Vorlagen mit Daumen, Stern, Pokal und Häkchen auf Schild, Kreis oder Sechseck](assets/badges_create_wizard_step1_v1_de.png){ class="shadow lightbox" title="Schritt Bild im Wizard" }
+![Kachel Eigener Badge und zwölf Vorlagen mit Daumen, Stern, Pokal und Häkchen auf Schild, Kreis oder Sechseck](assets/badges_create_wizard_step1_v1_de.png){ class="shadow lightbox" title="Schritt Bild im Assistenten" }
 
 ### Vorlage anpassen {: #create_customization}
 
-Dieser Schritt erscheint nur bei einer SVG-Vorlage, die unter Berücksichtigung von Variablen erstellt wurde. Dann können Sie Farben und Text in der Vorlage ändern, zum Beispiel die Hintergrundfarbe.
+Dieser Schritt erscheint nur bei einer SVG-Vorlage mit Platzhaltern für Hintergrundfarbe oder Titel. Solche Vorlagen stellen Systemadministrator:innen bereit. Dann können Sie Farben und Text in der Vorlage ändern, zum Beispiel die Hintergrundfarbe.
 
-![Auswahlliste Hintergrundfarbe mit Gold, Silber, Bronze und weiteren Farben, daneben die Vorschau des Badges](assets/badges_create_wizard_step2_v1_de.png){ class="shadow lightbox" title="Schritt Anpassung im Wizard" }
+![Auswahlliste Hintergrundfarbe mit Gold, Silber, Bronze und weiteren Farben, daneben die Vorschau des Badges](assets/badges_create_wizard_step2_v1_de.png){ class="shadow lightbox" title="Schritt Anpassung im Assistenten" }
 
 
 ### Vergabekriterien festlegen {: #create_criteria}
 
 Geben Sie unter "Kriterien-Beschreibung" an, was die Person erreicht hat. Unter "Vergabeverfahren" wählen Sie "Automatisch vergeben" oder "Nur manuell vergeben". Badges, die auf Kriterien basieren, können auch manuell vergeben werden.
 
-![Pflichtfeld Kriterien-Beschreibung, Vergabeverfahren Automatisch vergeben oder Nur manuell vergeben, darunter die Bedingung Kurs bestanden](assets/badges_create_wizard_step3_v1_de.png){ class="shadow lightbox" title="Schritt Vergabekriterien im Wizard" }
+![Pflichtfeld Kriterien-Beschreibung, Vergabeverfahren Automatisch vergeben oder Nur manuell vergeben, darunter die Bedingung Kurs bestanden](assets/badges_create_wizard_step3_v1_de.png){ class="shadow lightbox" title="Schritt Vergabekriterien im Assistenten" }
 
-Während der Erstellung von Badges mit dem Wizard werden auch die Regeln für die Vergabe festgelegt. Kriterien/Bedingungen können sein
+Während der Erstellung von Badges mit dem Assistenten werden auch die Regeln für die Vergabe festgelegt. Kriterien/Bedingungen können sein
 
 * ein Kurs ist bestanden
 * ein bestimmter Kurs-Score wurde erreicht (Voraussetzung: der Kurs wird mit Punkten bewertet)
@@ -125,21 +125,21 @@ Für die Kriterien "Kurs bestanden" und "Kurs-Score" braucht der Kurs eine Bewer
 
 Obligatorische Details sind der Name und die Beschreibung des Badges sowie der Herausgeber. Unter "Sprache" legen Sie fest, in welcher Sprache der Badge ausgestellt wird. Zum Herausgeber können Sie zusätzlich eine Herausgeber-URL und eine Herausgeber-E-Mail angeben. Unter "Verfall" wählen Sie "Nie" oder "Gültig für" mit einer Gültigkeitsdauer, z.B. 12 Monate. Die Version des Badges vergibt OpenOlat selbst.
 
-![Pflichtfelder Name, Beschreibung und Herausgeber, dazu Sprache, Herausgeber-URL, Herausgeber-E-Mail und Verfall mit Gültigkeitsdauer](assets/badges_create_wizard_step4_v1_de.png){ class="shadow lightbox" title="Schritt Details im Wizard" }
+![Pflichtfelder Name, Beschreibung und Herausgeber, dazu Sprache, Herausgeber-URL, Herausgeber-E-Mail und Verfall mit Gültigkeitsdauer](assets/badges_create_wizard_step4_v1_de.png){ class="shadow lightbox" title="Schritt Details im Assistenten" }
 
 
 ### Zusammenfassung {: #create_summary}
 
 Zur Kontrolle erhalten Sie einen Bildschirm mit einer Zusammenfassung aller Details und der Regeln für die Vergabe.
 
-![Vorschau des Badges mit Name, Sprache, Beschreibung, Ablauf und der Regel: wenn der Kurs bestanden ist, dann wird der Badge vergeben](assets/badges_create_wizard_step5_v1_de.png){ class="shadow lightbox" title="Schritt Zusammenfassung im Wizard" }
+![Vorschau des Badges mit Name, Sprache, Beschreibung, Ablauf und der Regel: wenn der Kurs bestanden ist, dann wird der Badge vergeben](assets/badges_create_wizard_step5_v1_de.png){ class="shadow lightbox" title="Schritt Zusammenfassung im Assistenten" }
 
 
 ### Empfänger {: #create_recipients}
 
 Dieser letzte Schritt erscheint nur, wenn der Kurs bereits Teilnehmer:innen hat. Bei automatischer Vergabe zeigt die Tabelle, welche Teilnehmer:innen sich bereits gemäss der gewählten Kriterien für den Badge qualifiziert haben. Sie erhalten den Badge unmittelbar nach dem Klick auf "Fertigstellen". Bei manueller Vergabe wählen Sie hier die Teilnehmer:innen, die den Badge nach dem Klick auf "Fertigstellen" erhalten.
 
-![Empfänger-Vorschau mit der Person, die den Badge nach Fertigstellen sofort erhält](assets/badges_create_wizard_step6_v1_de.png){ class="shadow lightbox" title="Schritt Empfänger im Wizard" }
+![Empfänger-Vorschau mit der Person, die den Badge nach Fertigstellen sofort erhält](assets/badges_create_wizard_step6_v1_de.png){ class="shadow lightbox" title="Schritt Empfänger im Assistenten" }
 
 [Zum Seitenanfang ^](#badges)
 
@@ -156,7 +156,7 @@ b) automatisch auf Grund einer Bedingung und Berechnung<br>
 ### Manuelle Vergabe von Badges {: #manual_award}
 
 Die manuelle Vergabe ist für Kursbesitzer:innen und berechtigte Betreuer:innen möglich:<br>
-a) **im letzten Schritt des Wizards**<br> (durch Kursbesitzer:innen)<br>
+a) **im letzten Schritt des Assistenten, der den Badge erstellt**<br> (durch Kursbesitzer:innen)<br>
 b) **im [Bewertungswerkzeug](../../manual_user/learningresources/Assessment_tool_overview/index.de.md)**<br>
     (in der Teilnehmerliste Teilnehmer:innen markieren und dann auf den Button "Badge vergeben" klicken)<br>
 c) **in der Badge-Liste**<br>
@@ -165,7 +165,7 @@ c) **in der Badge-Liste**<br>
 
 ### Automatische Vergabe von Badges {: #automatic_award}
 
-Die automatische Vergabe richten Kursbesitzer:innen beim Erstellen im Wizard ein: mit dem Vergabeverfahren "Automatisch vergeben" und einer oder mehreren Bedingungen.
+Die automatische Vergabe richten Kursbesitzer:innen beim Erstellen im Assistenten ein: mit dem Vergabeverfahren "Automatisch vergeben" und einer oder mehreren Bedingungen.
 
 Ändert sich eine Bewertung in einem der bewertbaren Kursbausteine, prüft OpenOlat die Bedingungen für die Vergabe eines Badges für alle Teilnehmer:innen erneut.
 
@@ -173,7 +173,7 @@ Die automatische Vergabe richten Kursbesitzer:innen beim Erstellen im Wizard ein
 ### Beispiele {: #examples}
 
 **Beispiel 1:**<br>
-Der Badge "Bronze" wird automatisch vergeben, wenn 40 bis 60 Punkte erreicht wurden. Der Badge "Silber" wird automatisch vergeben, wenn 60 bis 80 Punkte erreicht wurden, der Badge "Gold", wenn 80 bis 100 Punkte erreicht wurden.
+Der Badge "Bronze" wird automatisch vergeben, wenn 40 bis unter 60 Punkte erreicht wurden. Der Badge "Silber" wird automatisch vergeben, wenn 60 bis unter 80 Punkte erreicht wurden, der Badge "Gold", wenn 80 bis 100 Punkte erreicht wurden.
 
 **Vorgehen:**<br>
 Es werden 3 Badges erstellt. Für jeden Badge gilt eine Regel mit der Bedingung "Kurs-Score". Dort werden die verschiedenen Punktgrenzen eingetragen.
@@ -183,13 +183,13 @@ Der Kursbadge "Gold" wird automatisch vergeben, wenn innerhalb eines Kurses 5 Ba
 
 **Vorgehen:**<br>
 Es werden 5 Badges "Silber" erstellt, die jeweils die Bedingung "Kursbaustein bestanden" oder "Kursbaustein-Score" enthalten.<br>
-Dann wird ein 6. Badge erstellt, der 5 Bedingungen enthält (alle "Silber"-Bedingungen die auch einzeln erstellt wurden).
-Dazu werden im Wizard bei den Vergabekriterien 5 Bedingungen angegeben, jeweils mit dem Kriterium "Ein anderer Badge wurde bereits erworben".
+Dann wird ein 6. Badge erstellt, der 5 Bedingungen enthält, je eine für jeden der 5 Badges "Silber".
+Dazu werden im Assistenten bei den Vergabekriterien 5 Bedingungen angegeben, jeweils mit dem Kriterium "Ein anderer Badge wurde bereits erworben".
 
 
 ### Nachträgliche Vergabe eines neuen Badges an Berechtigte {: #subsequent_award}
 
-Es kann sein, dass Kursteilnehmer:innen bereits vor Erstellung eines Badges die Kriterien zur Erlangung erfüllt hatten. In diesem Fall kann für diesen Personenkreis im letzten Schritt des Wizards die nachträgliche Vergabe ausgelöst werden.
+Es kann sein, dass Kursteilnehmer:innen bereits vor Erstellung eines Badges die Kriterien zur Erlangung erfüllt hatten. In diesem Fall kann für diesen Personenkreis im letzten Schritt des Assistenten, der den Badge erstellt, die nachträgliche Vergabe ausgelöst werden: Im Schritt [Empfänger](#create_recipients) erhalten sie den Badge mit "Fertigstellen".
 
 
 [Zum Seitenanfang ^](#badges)
@@ -260,7 +260,7 @@ Im Dialog bestätigen Sie mit einem Häkchen, dass Sie den Badge dauerhaft lösc
 - [x] Sind Badges generell von Systemadministrator:innen instanzweit aktiviert?
 - [x] Wurde im Kurs die Badge-Vergabe aktiviert?
 - [x] Soll für einen Badge ein selbst gestaltetes Bild verwendet werden? Liegt es als SVG oder PNG bereit?
-- [x] Wurde mit dem Wizard ein Badge erstellt?
+- [x] Wurde mit dem Assistenten ein Badge erstellt?
 - [x] Wurde kontrolliert (und ggf. widerrufen), ob rückwirkend vergebene Badges korrekt vergeben wurden?
 - [x] Haben Sie als Kursbesitzer:in/Betreuer:in die in Ihrem Kurs vergebenen Badges im Bewertungswerkzeug kontrolliert?
 - [x] Wurden die Kursteilnehmer:innen darüber informiert, wo sie ihre erworbenen Badges einsehen können?
