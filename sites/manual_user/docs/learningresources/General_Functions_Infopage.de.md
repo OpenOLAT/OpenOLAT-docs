@@ -107,18 +107,16 @@ Eine Buchung stornieren Sie im Kasten darunter, je nach Durchführung "Mein Bild
 
 ### Buchung stornieren [:octicons-tag-16:{ title="ab Release 20.0 (OO-8397)" }](https://track.frentix.com/issue/OO-8397){:target="_blank"} {: #cancel_booking}
 
-Können Sie an einer gebuchten Durchführung doch nicht teilnehmen, stornieren Sie die Buchung selbst, wenn das Angebot es erlaubt. Sie stornieren auf der Infoseite der Durchführung, die Sie über den Katalog erreichen:<br>
+Können Sie an einer gebuchten Durchführung doch nicht teilnehmen, stornieren Sie die Buchung selbst, wenn das Angebot es erlaubt. Das gilt für Buchungen über ein Angebot einer Durchführung im Course Planner. Einen Kurs, den Sie über ein Angebot des Kurses selbst gebucht haben, verlassen Sie stattdessen mit [Kurs verlassen](#leave_course).
+
+Die folgenden Abschnitte beschreiben den Normalfall. Für eine Durchführung vom Typ Einzelkurs gelten einige Abweichungen, sie stehen gesammelt unter [Einzelkurs stornieren](#cancel_booking_single_course).
+
+### Infoseite der Durchführung öffnen {: #cancel_booking_open}
+
+Sie stornieren auf der Infoseite der Durchführung, die Sie über den Katalog erreichen:<br>
 `Katalog > "Ihre Durchführung" > Mehr erfahren > Kasten "Mein Bildungsprodukt" > Buchung stornieren` [:octicons-tag-16:{ title="ab Release 21.1.2 (OO-9977)" }](https://track.frentix.com/issue/OO-9977){:target="_blank"}
 
-Der Kasten heisst je nach Durchführung "Mein Bildungsprodukt" oder, bei einer Durchführung vom Typ Einzelkurs, "Mein Kurs". Eine Durchführung vom Typ Einzelkurs besteht aus genau einem Kurs.
-
-Der Katalog zeigt die Durchführung, solange ihr Angebot gilt. Ist das Angebot abgelaufen, öffnen Sie die Infoseite unter `Kurse` über "Mehr erfahren": bei einer Durchführung vom Typ Einzelkurs unter `Kurse > Aktiv`, sonst unter `Kurse > Bildungsprodukte`. Haben Sie auf der Infoseite einer Durchführung, die nicht vom Typ Einzelkurs ist, "Bookmark setzen" geklickt, steht sie unter `Kurse` zusätzlich als eigener Bereich mit ihrem Titel vor "Bildungsprodukte". Bei einer Durchführung vom Typ Einzelkurs führt im geöffneten Kurs auch der Link "Infoseite" der Toolbar auf die Infoseite der Durchführung.
-
-Selbst stornieren lässt sich eine Buchung, die über ein Angebot einer Durchführung im Course Planner entstanden ist. Einen Kurs, den Sie direkt gebucht haben, verlassen Sie stattdessen mit [Kurs verlassen](#leave_course). Welcher Fall vorliegt, zeigt die Schaltfläche im Kasten "Mein Kurs": "Kurs verlassen" oder "Buchung stornieren".
-
-![Als Teilnehmer:in finden Sie die Schaltfläche "Buchung stornieren" im eigenen Kasten "Mein Bildungsprodukt" unter "Los geht's"](assets/general_functions_infopage_my_product_v1_de.png){ class="shadow lightbox" title="Infoseite einer Durchführung als Teilnehmer:in · 2026.11.09" }
-
-Bestätigen Sie im Dialog mit "Buchung stornieren". Fällt eine Stornogebühr an, heisst die Schaltfläche "Buchung kostenpflichtig stornieren", und der Bestätigungsdialog nennt die Gebühr. Nach der Stornierung erhalten Sie eine E-Mail, deren Betreff mit "Bestätigung Ihrer Stornierung" endet. Fällt eine Gebühr an, nennt die E-Mail sie in der Zeile "Stornogebühr".
+Der Katalog zeigt die Durchführung, solange ihr Angebot gilt. Ist das Angebot abgelaufen, öffnen Sie die Infoseite unter `Kurse > Bildungsprodukte` über "Mehr erfahren". Haben Sie auf der Infoseite "Bookmark setzen" geklickt, steht die Durchführung unter `Kurse` zusätzlich als eigener Bereich mit ihrem Titel vor "Bildungsprodukte".
 
 Haben Systemadministrator:innen in der System-Administration unter `Administration > Module > Lernressource` den Bereich "In Vorbereitung" unter "Kurse" eingeschaltet, erreichen Sie dieselbe Infoseite auch unter `Kurse > In Vorbereitung > Mehr erfahren`. Dort steht eine Durchführung nur, solange sie noch nicht läuft. Die Einstellung beschreibt das Administrationshandbuch unter [Modul Lernressource](../../manual_admin/administration/Modules_Learning_Resource.de.md).
 
@@ -126,7 +124,17 @@ Haben Systemadministrator:innen in der System-Administration unter `Administrati
 
     Haben Sie eine Durchführung gebucht und fehlt die Schaltfläche auf der Infoseite eines ihrer Kurse, öffnen Sie die Infoseite der Durchführung: im Katalog, unter `Kurse > Bildungsprodukte` oder, wenn Sie ein Bookmark gesetzt haben, im Bereich mit ihrem Titel unter `Kurse`, jeweils über "Mehr erfahren". Die [Buchungsaufträge](../personal_menu/Bookings.de.md) zeigen die Schaltfläche nicht.
 
-Die Schaltfläche erscheint nur, wenn das Angebot die Stornierung erlaubt und Ihre Buchung die Bedingungen unten erfüllt. Ohne Schaltfläche fehlt der Kasten "Mein Bildungsprodukt" ganz, der Kasten "Mein Kurs" bleibt. Die Einstellungen des Angebots sehen Sie als Teilnehmer:in nicht. Fehlt die Schaltfläche, hat das einen dieser Gründe:
+### Im Dialog stornieren {: #cancel_booking_dialog}
+
+![Als Teilnehmer:in finden Sie die Schaltfläche "Buchung stornieren" im eigenen Kasten "Mein Bildungsprodukt" unter "Los geht's"](assets/general_functions_infopage_my_product_v1_de.png){ class="shadow lightbox" title="Infoseite einer Durchführung als Teilnehmer:in · 2026.11.09" }
+
+Ein Klick auf die Schaltfläche öffnet einen Dialog mit demselben Titel. Ob eine Stornogebühr anfällt, legt das Angebot fest, über das Sie gebucht haben. Fällt eine an, heissen Schaltfläche und Dialog "Buchung kostenpflichtig stornieren", sonst "Buchung stornieren". Oben im Dialog warnt ein Text: Mit der Stornierung verlieren Sie Ihre Mitgliedschaft und den Zugriff auf das Bildungsprodukt. Fällt eine Stornogebühr an, nennt der Text auch ihren Betrag. Darunter zeigt das Feld "Bildungsprodukt" den Titel der Durchführung. Eintragen müssen Sie dort nichts. Kreuzen Sie unter "Bestätigung" das Kontrollkästchen an, das ebenfalls "Buchung stornieren" heisst. Mit Gebühr lautet es "Für … stornieren", und an der Stelle der Punkte steht der Betrag. Klicken Sie dann auf "Stornieren", mit und ohne Gebühr. Ohne Häkchen im Kontrollkästchen meldet der Dialog "Bestätigen Sie bitte.", und die Buchung bleibt bestehen. Mit "Abbrechen" behalten Sie die Buchung ebenfalls. [:octicons-tag-16:{ title="ab Release 21.1.2 (OO-9955)" }](https://track.frentix.com/issue/OO-9955){:target="_blank"}
+
+Die Stornierung gilt sofort. Danach erhalten Sie eine E-Mail, deren Betreff Typ und Titel der Durchführung nennt und mit "Bestätigung Ihrer Stornierung" endet. Fällt eine Gebühr an, nennt die E-Mail sie in der Zeile "Stornogebühr".
+
+### Wenn die Schaltfläche fehlt {: #cancel_booking_missing}
+
+Die Schaltfläche erscheint nur, wenn das Angebot die Stornierung erlaubt und Ihre Buchung die Bedingungen unten erfüllt. Ohne Schaltfläche fehlt der Kasten "Mein Bildungsprodukt" ganz. Die Einstellungen des Angebots sehen Sie als Teilnehmer:in nicht. Fehlt die Schaltfläche, hat das einen dieser Gründe:
 
 - **Das Angebot erlaubt keine Stornierung:** Das Angebot, über das Sie gebucht haben, lässt Teilnehmende nicht selbst stornieren. Bei Zahlung mit "PayPal Checkout" ist das immer so.
 - **Der Beginn ist erreicht:** Bei "Rechnung" und bei Angeboten, die nur bis zum Beginndatum stornierbar sind, stornieren Sie bis zum Tag vor dem Beginn der Durchführung. Ab dem Beginndatum fehlt die Schaltfläche. Hat die Durchführung kein Beginndatum, fehlt sie bei diesen Angeboten ganz. Erlaubt das Angebot das Stornieren jederzeit, stornieren Sie auch nach dem Beginn.
@@ -137,6 +145,17 @@ In diesen Fällen wenden Sie sich an Ihre Betreuer:innen oder an die Person, die
 
 Welche Einstellungen das Angebot dafür hat und bis wann welche Angebotsart stornierbar ist, beschreibt [Angebotskonzepte: Stornierung](../basic_concepts/Offer_Concepts.de.md#offer_cancellation).
 
+### Einzelkurs stornieren {: #cancel_booking_single_course}
+
+Eine Durchführung vom Typ Einzelkurs besteht aus genau einem Kurs. Sie stornieren sie wie oben beschrieben, mit diesen Unterschieden:
+
+- **Kasten:** Er heisst "Mein Kurs" statt "Mein Bildungsprodukt".
+- **Infoseite:** Ist das Angebot abgelaufen, finden Sie den Kurs unter `Kurse > Aktiv`. Im geöffneten Kurs führt auch der Link "Infoseite" der Toolbar auf die Infoseite. Ein Bookmark legt unter `Kurse` keinen eigenen Bereich an.
+- **Dialog:** Der Warntext spricht vom Kurs statt vom Bildungsprodukt, und das Feld darunter heisst "Kurs".
+- **Fehlende Schaltfläche:** Der Kasten "Mein Kurs" bleibt, nur ohne Schaltfläche.
+
+Steht im Kasten "Mein Kurs" die Schaltfläche "Kurs verlassen" statt "Buchung stornieren", sind Sie Mitglied des Kurses, nicht der Durchführung. Dann gilt [Kurs verlassen](#leave_course).
+
 ### Mein Kurs {: #my_course}
 
 Als Mitglied sehen Sie im Kasten "Mein Kurs" Ihren eigenen Stand, ohne den Kurs zu öffnen. Der Kasten zeigt nur die Angaben, die es für Sie gibt:
@@ -145,7 +164,7 @@ Als Mitglied sehen Sie im Kasten "Mein Kurs" Ihren eigenen Stand, ohne den Kurs 
 - **Status, Punkte und Note:** Ihr Ergebnis im Kurs. Dafür muss unter `Kurs > Administration > Einstellungen > Tab "Bewertung"` der Schalter "Leistungsnachweis den Teilnehmer:innen anzeigen" eingeschaltet sein, siehe [Kurseinstellungen - Tab Bewertung](Course_Settings_Assessment/index.de.md#section_evidence_of_achievements). Der Status erscheint, wenn der Kurs "Bestanden" oder "Nicht bestanden" vergibt, die Punkte, wenn er Punkte vergibt. Die Note setzt zusätzlich voraus, dass Systemadministrator:innen die Noten in der System-Administration eingeschaltet haben: `Administration > e-Assessment > Einstufung/Noten`.
 - **Gruppen:** die Gruppen des Kurses, in denen Sie Mitglied sind. Ein Klick auf den Namen öffnet die Gruppe.
 
-Unten im Kasten steht die Schaltfläche "Kurs verlassen", siehe [Kurs verlassen](#leave_course). Auf der Infoseite einer Durchführung, die wie ein einzelner Kurs angeboten wird, steht dort stattdessen "Buchung stornieren", wenn das Angebot es erlaubt, siehe [Buchung stornieren](#cancel_booking).
+Unten im Kasten steht die Schaltfläche "Kurs verlassen", siehe [Kurs verlassen](#leave_course). Sind Sie Teilnehmer:in einer Durchführung vom Typ Einzelkurs, steht dort stattdessen "Buchung stornieren", wenn Sie stornieren können, sonst keine Schaltfläche, siehe [Einzelkurs stornieren](#cancel_booking_single_course).
 
 Bei anderen Lernressourcen als Kursen zeigt der Kasten nur die Gruppen und die Schaltfläche zum Verlassen. Gibt es keine dieser Angaben, fehlt der Kasten "Mein Kurs" ganz.
 

@@ -107,18 +107,16 @@ You cancel a booking in the box below, depending on the implementation "My educa
 
 ### Cancel booking [:octicons-tag-16:{ title="from Release 20.0 (OO-8397)" }](https://track.frentix.com/issue/OO-8397){:target="_blank"} {: #cancel_booking}
 
-If you cannot take part in a booked implementation after all, you cancel the booking yourself if the offer allows it. You cancel on the info page of the implementation, which you reach via the catalog:<br>
+If you cannot take part in a booked implementation after all, you cancel the booking yourself if the offer allows it. This applies to bookings via an offer of an implementation in the Course Planner. You leave a course that you booked via an offer of the course itself with [Leave course](#leave_course) instead.
+
+The following sections describe the standard case. Some differences apply to an implementation of type Single course; they are collected under [Cancel a single course](#cancel_booking_single_course).
+
+### Open the info page of the implementation {: #cancel_booking_open}
+
+You cancel on the info page of the implementation, which you reach via the catalog:<br>
 `Catalog > "Your implementation" > Learn more > Box "My educational product" > Cancel booking` [:octicons-tag-16:{ title="from Release 21.1.2 (OO-9977)" }](https://track.frentix.com/issue/OO-9977){:target="_blank"}
 
-Depending on the implementation, the box is called "My educational product" or, for an implementation of type Single course, "My course". An implementation of type Single course consists of exactly one course.
-
-The catalog shows the implementation as long as its offer is valid. If the offer has expired, open the info page under `Courses` via "Learn more": for an implementation of type Single course under `Courses > Active`, otherwise under `Courses > Educational products`. If you have clicked "Set bookmark" on the info page of an implementation that is not of type Single course, it also appears under `Courses` as an area of its own with its title before "Educational products". For an implementation of type Single course, the link "Info page" in the toolbar of the open course also leads to the info page of the implementation.
-
-You can cancel a booking yourself if it was made via an offer of an implementation in the Course Planner. You leave a course that you booked directly with [Leave course](#leave_course) instead. Which case applies is shown by the button in the box "My course": "Leave course" or "Cancel booking".
-
-![As a participant you find the button "Cancel booking" in its own box "My educational product" below "Get started"](assets/general_functions_infopage_my_product_v1_en.png){ class="shadow lightbox" title="Info page of an implementation as a participant · 2026.11.09" }
-
-Confirm in the dialog with "Cancel booking". If a cancellation fee applies, the button is called "Cancel booking for a fee", and the confirmation dialog states the fee. After the cancellation, you receive an e-mail whose subject ends with "Confirmation of your cancellation". If a fee applies, the e-mail states it in the line "Cancellation fee".
+The catalog shows the implementation as long as its offer is valid. If the offer has expired, open the info page under `Courses > Educational products` via "Learn more". If you have clicked "Set bookmark" on the info page, the implementation also appears under `Courses` as an area of its own with its title before "Educational products".
 
 If system administrators have switched on the scope "In preparation" under "Courses" in the system administration at `Administration > Modules > Learning resource`, you also reach the same info page under `Courses > In preparation > Learn more`. An implementation is listed there only as long as it is not running yet. The administration manual describes the setting under [Module Learning resource](../../manual_admin/administration/Modules_Learning_Resource.md).
 
@@ -126,7 +124,17 @@ If system administrators have switched on the scope "In preparation" under "Cour
 
     If you booked an implementation and the button is missing on the info page of one of its courses, open the info page of the implementation: in the catalog, under `Courses > Educational products` or, if you have set a bookmark, in the area with its title under `Courses`, each via "Learn more". The [Booking orders](../personal_menu/Bookings.md) do not show the button.
 
-The button only appears if the offer allows cancellation and your booking meets the conditions below. Without the button, the box "My educational product" is missing completely, the box "My course" remains. As a participant, you do not see the settings of the offer. If the button is missing, one of these reasons applies:
+### Cancel in the dialog {: #cancel_booking_dialog}
+
+![As a participant you find the button "Cancel booking" in its own box "My educational product" below "Get started"](assets/general_functions_infopage_my_product_v1_en.png){ class="shadow lightbox" title="Info page of an implementation as a participant · 2026.11.09" }
+
+A click on the button opens a dialog with the same title. The offer you booked through determines whether a cancellation fee applies. If one applies, the button and the dialog are called "Cancel booking for a fee", otherwise "Cancel booking". At the top of the dialog, a text warns: With the cancellation, you lose your membership and access to the educational product. If a cancellation fee applies, the text also states its amount. Below it, the field "Educational product" shows the title of the implementation. You do not need to enter anything there. Under "Confirmation", tick the checkbox, which is also called "Cancel booking". With a fee, it reads "I cancel for …", and the amount appears in place of the dots. Then click the button "Cancel booking", with or without a fee. Without a tick in the checkbox, the dialog shows "Please confirm.", and the booking remains. With "Cancel", you also keep the booking. [:octicons-tag-16:{ title="from Release 21.1.2 (OO-9955)" }](https://track.frentix.com/issue/OO-9955){:target="_blank"}
+
+The cancellation takes effect immediately. Afterwards, you receive an e-mail whose subject names the type and title of the implementation and ends with "Confirmation of your cancellation". If a fee applies, the e-mail states it in the line "Cancellation fee".
+
+### If the button is missing {: #cancel_booking_missing}
+
+The button only appears if the offer allows cancellation and your booking meets the conditions below. Without the button, the box "My educational product" is missing completely. As a participant, you do not see the settings of the offer. If the button is missing, one of these reasons applies:
 
 - **The offer does not allow cancellation:** The offer you booked does not let participants cancel themselves. With payment via "PayPal Checkout", this is always the case.
 - **The start has been reached:** With "Invoice" and with offers that can only be cancelled until the begin date, you can cancel until the day before the start of the implementation. From the begin date on, the button is missing. If the implementation has no begin date, it is missing completely with these offers. If the offer allows cancelling at any time, you can also cancel after the start.
@@ -137,6 +145,17 @@ In these cases, contact your coaches or the person who enrolled you. Whoever man
 
 The settings of the offer and how long each offer type can be cancelled are described in [Offer concepts: Cancellation](../basic_concepts/Offer_Concepts.md#offer_cancellation).
 
+### Cancel a single course {: #cancel_booking_single_course}
+
+An implementation of type Single course consists of exactly one course. You cancel it as described above, with these differences:
+
+- **Box:** It is called "My course" instead of "My educational product".
+- **Info page:** If the offer has expired, you find the course under `Courses > Active`. In the open course, the link "Info page" in the toolbar also leads to the info page. A bookmark does not create an area of its own under `Courses`.
+- **Dialog:** The warning text refers to the course instead of the educational product, and the field below it is called "Course".
+- **Missing button:** The box "My course" remains, only without the button.
+
+If the box "My course" shows the button "Leave course" instead of "Cancel booking", you are a member of the course, not of the implementation. Then [Leave course](#leave_course) applies.
+
 ### My course {: #my_course}
 
 As a member, you see your own progress in the box "My course" without opening the course. The box only shows the details that exist for you:
@@ -145,7 +164,7 @@ As a member, you see your own progress in the box "My course" without opening th
 - **Status, score and grade:** your result in the course. For this, the switch "Show evidence of achievement to participants" must be switched on under `Course > Administration > Settings > Tab "Assessment"`, see [Course Settings - Tab Assessment](Course_Settings_Assessment/index.md#section_evidence_of_achievements). The status appears if the course assesses "Passed" or "Not passed", the score if it awards points. The grade additionally requires system administrators to have switched on grades in the system administration: `Administration > e-Assessment > Levels/Grading`.
 - **Groups:** the groups of the course in which you are a member. A click on the name opens the group.
 
-At the bottom of the box is the button "Leave Course", see [Leave course](#leave_course). On the info page of an implementation that is offered like a single course, "Cancel booking" appears there instead if the offer allows it, see [Cancel booking](#cancel_booking).
+At the bottom of the box is the button "Leave course", see [Leave course](#leave_course). If you are a participant of an implementation of type Single course, "Cancel booking" appears there instead if you can cancel, otherwise no button, see [Cancel a single course](#cancel_booking_single_course).
 
 For learning resources other than courses, the box only shows the groups and the button to leave. If none of these details exist, the box "My course" is missing completely.
 
