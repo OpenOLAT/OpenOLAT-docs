@@ -1,8 +1,9 @@
-# Login and Registration
+# Login and Registration {: #login_registration}
 
-??? note "Frequently asked questions"
+???+ note "Frequently asked questions"
 
     * [I have forgotten my password](Login_Page.md#forgot_password)
+    * [The link "Forgot password?" is missing on my login page](Login_Page.md#forgot_password)
     * [I do not receive an e-mail with the validation code](Login_Page.md#no_mail)
     * [I have not received any credentials from my institution](Login_Page.md#no_account)
     * [The login through my institution fails](Login_Page.md#external_login)
@@ -34,3 +35,9 @@ Your organisation determines how you get your account:
 Usually the procedure is visible directly on the login page. In the case of uncertainties or queries, contact your organisation, see [Who do I contact if none of this helps?](Login_Page.md#contact_support).
 
 After successful registration, OpenOlat shows the landing page that your organisation has defined. It can differ between authors and users.
+
+## Further information {: #further_information}
+
+[Login: Overview >](../../manual_admin/administration/Login/index.md)
+
+[To the top of the page ^](#login_registration)

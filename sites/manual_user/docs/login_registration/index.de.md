@@ -1,8 +1,9 @@
-# Login und Registrierung
+# Login und Registrierung {: #login_registration}
 
-??? note "Häufig gestellte Fragen"
+???+ note "Häufig gestellte Fragen"
 
     * [Ich habe mein Passwort vergessen](Login_Page.de.md#forgot_password)
+    * [Auf meiner Login-Seite fehlt der Link "Passwort vergessen?"](Login_Page.de.md#forgot_password)
     * [Ich erhalte keine E-Mail mit dem Validierungscode](Login_Page.de.md#no_mail)
     * [Ich habe von meiner Institution keine Zugangsdaten erhalten](Login_Page.de.md#no_account)
     * [Die Anmeldung über meine Institution schlägt fehl](Login_Page.de.md#external_login)
@@ -34,3 +35,9 @@ Wie Sie zu Ihrem Konto kommen, legt Ihre Organisation fest:
 Meist ist das Vorgehen direkt auf der Login-Seite erkennbar. Bei Unklarheiten oder Rückfragen wenden Sie sich an Ihre Organisation, siehe [An wen wende ich mich, wenn nichts davon hilft?](Login_Page.de.md#contact_support).
 
 Nach erfolgreicher Registrierung zeigt OpenOlat die Startseite, die Ihre Organisation festgelegt hat. Sie kann für Autor:innen und für Benutzer:innen unterschiedlich sein.
+
+## Weiterführende Informationen {: #further_information}
+
+[Login: Übersicht >](../../manual_admin/administration/Login/index.de.md)
+
+[Zum Seitenanfang ^](#login_registration)

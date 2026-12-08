@@ -40,7 +40,7 @@ Ein neues Passwort setzen Sie sich selbst, sofern Ihre Organisation das erlaubt 
 
 ![Gastzugang, Katalog und Hier registrieren, darunter markiert der Bereich Brauchen Sie Hilfe? mit den Links Passwort vergessen? und Häufig gestellte Fragen](assets/login_help_area_v1_de.png){ class="shadow lightbox" title="Unterer Teil der Anmeldebox auf der Login-Seite" }
 
-Ob und wohin der Link führt, hat Ihre Organisation eingerichtet. Er kann den OpenOlat-Assistenten öffnen, in einem neuen Fenster eine Seite Ihrer Organisation öffnen oder fehlen. Fehlt der Link, liegt Ihr Passwort nicht in OpenOlat. Das ist der Fall, wenn Sie sich mit einem der Buttons unter "Bitte wählen Sie Ihren Identitätsanbieter." anmelden. Ändern Sie das Passwort dann dort, wo Sie es auch für Ihre übrigen Dienste ändern, oder wenden Sie sich an [Ihre Organisation](#contact_support).
+Ob und wohin der Link führt, hat Ihre Organisation eingerichtet. Er kann den OpenOlat-Assistenten öffnen, in einem neuen Fenster eine Seite Ihrer Organisation öffnen oder fehlen. Fehlt der Link, können Sie Ihr Passwort nicht in OpenOlat neu setzen. Wenden Sie sich dann an [Ihre Organisation](#contact_support).
 
 ### Ich erhalte keine E-Mail mit dem Validierungscode {: #no_mail}
 

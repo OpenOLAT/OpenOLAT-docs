@@ -40,7 +40,7 @@ You set a new password yourself, provided that your organisation allows this and
 
 ![Guest access, Catalog and Register here, below it the highlighted area Do you need help? with the links Forgot password? and Frequently asked questions](assets/login_help_area_v1_en.png){ class="shadow lightbox" title="Lower part of the login box on the login page" }
 
-Your organisation has set up whether and where the link leads. It can open the OpenOlat wizard, open a page of your organisation in a new window, or be missing. If the link is missing, your password is not stored in OpenOlat. This is the case if you log in with one of the buttons below "Please select your identity provider.". Change the password where you also change it for your other services, or contact [your organisation](#contact_support).
+Your organisation has set up whether and where the link leads. It can open the OpenOlat wizard, open a page of your organisation in a new window, or be missing. If the link is missing, you cannot set a new password in OpenOlat. In that case, contact [your organisation](#contact_support).
 
 ### I do not receive an e-mail with the validation code {: #no_mail}
 
