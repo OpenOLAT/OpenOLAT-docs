@@ -140,13 +140,20 @@ If an event of the implementation recurs, copy it instead of entering it again. 
 
 Copy a single event with "Copy" in the 3-dot menu of its row, several events with ticks and the "Copy" button above the list. What the copy takes over and how the two ways differ is described under [Copying one or several events](../learningresources/Events_and_absences.md#copy_events).
 
-If the "Rooms" module is activated, the copy also takes over the rooms of the source event. When you copy a single event, the rooms are preselected in the "Rooms" field of the dialog "Edit event" and are booked with "Save". When you copy several events, OpenOlat books the rooms immediately.
+If the "Rooms" module is activated, the copy takes over those rooms of the source event that you can book yourself. These are the same rooms that the room selection in the "Rooms" field offers you: active rooms in buildings that are open to everyone, and in buildings with an [organisational restriction](../../manual_admin/administration/Modules_Rooms.md#building_org_restriction) that are available to an organisation you belong to. This way, a copy only books rooms that can still be booked and that you have access to. If system administrators copy, the copy takes over the active rooms of all buildings, including the buildings with an organisational restriction. [:octicons-tag-16:{ title="from Release 21.1.4 (OO-10070)" }](https://track.frentix.com/issue/OO-10070){:target="_blank"}
+
+If a room is missing in the copy, there is one of these reasons:
+
+- The room is inactive and can no longer be booked.
+- The organisational restriction of its building contains no organisation you belong to.
+
+OpenOlat silently leaves out such a room. When you copy a single event, you see the rooms taken over in the "Rooms" field of the dialog "Edit event"; they are preselected there and are booked with "Save". When you copy several events, OpenOlat books the rooms immediately, and you check them in the detail view of each copy. For a missing room, assign another one in the "Rooms" field, for a copy that has already been created with "Edit"; the room selection only offers you rooms that you can book.
 
 ![The dialog Edit event of a copy in the Course Planner with the room taken over from the source event in the Rooms field](assets/course_planner_events_copy_event_rooms_v1_en.png){ class="shadow lightbox" title="Dialog Edit event of a copy · 2026.10.21" }
 
 !!! warning "Room booked twice until you reschedule the copy"
 
-    The copy is on the same date and at the same time as the source event. Until you reschedule it, it occupies the same rooms a second time. In the room selection, the room is therefore listed under "Occupied", and the detail view of the copy shows the double booking warning. When you copy a single event, change the date and time before you save. Reschedule copies from a multiple selection afterwards, one by one, with "Edit".
+    The copy is on the same date and at the same time as the source event. Until you reschedule it, it occupies the rooms taken over a second time. In the room selection, the room is therefore listed under "Occupied", and the detail view of the copy shows the double booking warning. When you copy a single event, change the date and time before you save. Reschedule copies from a multiple selection afterwards, one by one, with "Edit".
 
 After copying several events, each copy initially applies to no one: in its detail view, the table at the very bottom shows the value "Excluded" in the column "Status". With "Include participants again" in the 3-dot menu of the row you add the participants, see [Who an event is for](#event_elements).
 
@@ -173,7 +180,8 @@ Use the download button at the top right above the list to download the events t
 [Course Planner: Import / Export >](../../manual_user/area_modules/Course_Planner_Import_Export/index.md)<br>
 [Course Settings - Tab Execution >](../../manual_user/learningresources/Course_Settings_Execution.md)<br>
 [Course Planner: Room management >](../../manual_user/area_modules/Course_Planner_Rooms.md)<br>
-[Events and absences >](../../manual_user/learningresources/Events_and_absences.md)
+[Events and absences >](../../manual_user/learningresources/Events_and_absences.md)<br>
+[Module Rooms >](../../manual_admin/administration/Modules_Rooms.md)
 
 **Further reading**<br>
 [How do I create my first OpenOlat course? >](../../manual_how-to/my_first_course/my_first_course.md)<br>
@@ -184,7 +192,6 @@ Use the download button at the top right above the list to download the events t
 [Course Planner: Reports >](../../manual_user/area_modules/Course_Planner_Reports/index.md)<br>
 [How do I plan and run a course in several implementations with the Course Planner? >](../../manual_how-to/course_planner_courses/course_planner_courses.md)<br>
 [How do I plan and run a product with several courses with the Course Planner? >](../../manual_how-to/course_planner_curriculum/course_planner_curriculum.md)<br>
-[Module Course Planner >](../../manual_admin/administration/Modules_Course_Planner.md)<br>
-[Module Rooms >](../../manual_admin/administration/Modules_Rooms.md)
+[Module Course Planner >](../../manual_admin/administration/Modules_Course_Planner.md)
 
 [To the top of the page ^](#events)

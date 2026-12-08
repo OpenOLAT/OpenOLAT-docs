@@ -652,13 +652,13 @@ The selection is only active if events are copied at all, that is if the "Copy" 
     The section only appears once a system administrator has activated the module "Rooms".<br>
     [Manage rooms (Administration manual) >](../../manual_admin/administration/Modules_Rooms.md#activation)
 
-The copy takes over the room of the original booking. The period of the booking follows the copied event: if you shift the events with "Shift all dates", the bookings move along with them. When copying, OpenOlat does not check whether the room is still free in the new period. Conflicts such as a double booking only appear afterwards as a warning in [Room Scheduling](Course_Planner_Rooms.md#room_scheduling).
+The copy takes over the room of the original booking if the room is active; it does not take over bookings of inactive rooms. [:octicons-tag-16:{ title="from Release 21.1.4 (OO-10070)" }](https://track.frentix.com/issue/OO-10070){:target="_blank"} The period of the booking follows the copied event: if you shift the events with "Shift all dates", the bookings move along with them. When copying, OpenOlat does not check whether the room is still free in the new period. Conflicts such as a double booking only appear afterwards as a warning in [Room Scheduling](Course_Planner_Rooms.md#room_scheduling).
 
 In the "Overview elements" step, the "#Rooms" column additionally appears if the module is active and the "Copy" option is selected; expand an element and the "Events" table there also lists the "Rooms" column with the booked rooms. With "Don't copy", both columns are missing.
 
 The "Copy element" action is available to administrators, course planners and product owners. You will find the complete overview in the [rights matrix](Course_Planner/index.md#rights_matrix) of the Course Planner.
 
-You copy individual events in the event list of an implementation instead, with the "Copy" action. If you mark several events there and copy them together, OpenOlat takes over the room bookings immediately. If you copy a single event, the dialog "Edit event" opens with the rooms of the source event in the "Rooms" field; with "Save" OpenOlat books them. More on this under [Copying events](Course_Planner_Events.md#copy_events).
+You copy individual events in the event list of an implementation instead, with the "Copy" action. If you tick several events there and copy them together, OpenOlat books the rooms immediately. If you copy a single event, the dialog "Edit event" opens with the rooms of the source event in the "Rooms" field; with "Save" OpenOlat books them. Either way, the copy only takes over the rooms that you can book yourself. More on this under [Copying events](Course_Planner_Events.md#copy_events).
 
 [To the top of the page ^](#implementations)
 

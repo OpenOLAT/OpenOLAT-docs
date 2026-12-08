@@ -161,7 +161,7 @@ You also copy or delete a single event via the 3-dot menu at the end of its row.
 
 ![With an event selected, the buttons "Copy" and "Delete" appear above the list; the same options are available in the 3-dot menu at the end of the line](assets/events_and_absences_tab_events_copy_v1_en.png){ class="shadow lightbox" title="Tab Events in the course administration" }
 
-#### Copying one or several events [:octicons-tag-16:{ title="from Release 21.1.0 (OO-9744)" }](https://track.frentix.com/issue/OO-9744){:target="_blank"} {: #copy_events}
+### Copying one or several events [:octicons-tag-16:{ title="from Release 21.1.0 (OO-9744)" }](https://track.frentix.com/issue/OO-9744){:target="_blank"} {: #copy_events}
 
 If the same lesson takes place again, copy the event and then only change the date and time. The copy takes over the other details of the source event. You copy events in the "Events" tab:<br>
 `Course > Administration > Events and Absences > Tab Events`
@@ -181,7 +181,7 @@ The copy takes over from the source event:
 - **Subjects**
 - **Teacher**: the same teachers as the source event. If the source event has no teachers, the copy has none either. Unlike with a new event, not all course coaches are preselected in this case.
 - **Description**, "Preparation/Follow up" and "Compulsory"
-- **Rooms**, if the event is planned in the Course Planner and the module "Rooms" is activated: [Copying events in the Course Planner](../area_modules/Course_Planner_Events.md#copy_events)
+- **Rooms**, if the event is planned in the Course Planner and the module "Rooms" is activated: only the rooms that you can book yourself, see [Copying events in the Course Planner](../area_modules/Course_Planner_Events.md#copy_events) [:octicons-tag-16:{ title="from Release 21.1.4 (OO-10070)" }](https://track.frentix.com/issue/OO-10070){:target="_blank"}
 
 The recorded absences are not taken over. The attendance check of the copy is open, even if it was already closed for the source event.
 
