@@ -5,7 +5,7 @@ If users are to be able to request the deletion of their own account, you allow 
 
 In the section "Request user account deletion", you select with "Allow request to delete user account" when users can request the deletion of their account:<br>
 **Anytime**: The tab "Terms of use" of the personal settings shows the button "Ask to delete your account".<br>
-**If the user doesn't accept the disclaimers**: If a person does not accept the terms of use, OpenOlat asks whether their data is to be deleted.
+**If the user doesn't accept the disclaimers**: If a person does not accept the terms of use, OpenOlat asks whether their data is to be deleted. If the person has never logged in and confirms the deletion, OpenOlat deletes their account at once and without any further message. A later login attempt ends with "Username or password wrong".
 
 By default, OpenOlat shows the dialog "Terms of use" to all users at their first login ([Terms of use of the OpenOlat platform](../../manual_user/basic_concepts/Terms_Of_Use.md#terms_of_use_platform)). You adapt its text with the [language adaptation tool](Customizing_Language_Adaption_Tool.md).
 

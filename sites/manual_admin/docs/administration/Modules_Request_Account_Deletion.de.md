@@ -5,7 +5,7 @@ Sollen Benutzer:innen die Löschung ihres eigenen Kontos beantragen können, erl
 
 Im Abschnitt "Konto löschen anfragen" wählen Sie bei "Anfragen zum Löschen des Kontos erlauben", wann Benutzer:innen die Löschung ihres Kontos beantragen können:<br>
 **Jederzeit**: Der Tab "Nutzungsbedingungen" der persönlichen Einstellungen zeigt den Button "Konto löschen beantragen".<br>
-**Wenn die Person die Nutzungsbedingungen nicht akzeptiert**: Akzeptiert eine Person die Nutzungsbedingungen nicht, fragt OpenOlat sie, ob ihre Daten gelöscht werden sollen.
+**Wenn die Person die Nutzungsbedingungen nicht akzeptiert**: Akzeptiert eine Person die Nutzungsbedingungen nicht, fragt OpenOlat sie, ob ihre Daten gelöscht werden sollen. Hat sich die Person noch nie angemeldet und bestätigt sie die Löschung, löscht OpenOlat ihr Konto sofort und ohne weitere Meldung. Ein späterer Anmeldeversuch endet mit "Anmeldename oder Passwort falsch".
 
 Den Dialog "Nutzungsbedingungen" zeigt OpenOlat ab Werk allen Benutzer:innen beim ersten Login ([Nutzungsbedingungen der OpenOlat-Plattform](../../manual_user/basic_concepts/Terms_Of_Use.de.md#terms_of_use_platform)). Seinen Text passen Sie mit dem [Sprachanpassungswerkzeug](Customizing_Language_Adaption_Tool.de.md) an.
 
