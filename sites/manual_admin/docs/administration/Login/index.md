@@ -18,11 +18,11 @@ Available since | Release 10.2 (2015)
 
 ## Login procedures {: #login_methods}
 
-Before people work with OpenOlat, you define how they log in. Besides the OpenOlat password, a connected system can take over the login, the people then need no OpenOlat password of their own. OpenOlat knows three such login procedures, which can be switched on side by side:
+Before people work with OpenOlat, you define how they log in. Besides the OpenOlat password, a connected system can take over the login, the people then need no OpenOlat password of their own. If they log in directly at the system of their organisation, with the account they also use for its other services, this is called SSO (single sign-on). OpenOlat knows three login procedures with a connected system, which can be switched on side by side:
 
-- **[Cloud login](../Login_Cloud_Login.md):** An identity provider such as Microsoft, Google, Keycloak or Switch edu-ID takes over the login.
-- **[LDAP](../Login_LDAP.md):** OpenOlat takes over the accounts from a directory such as Active Directory and checks the login against this directory.
-- **[Shibboleth](../Login_Shibboleth.md):** People log in at their university in a Shibboleth federation.
+- **[Cloud login](../Login_Cloud_Login.md):** An identity provider such as Microsoft, Google, Keycloak or Switch edu-ID takes over the login. If your organisation works with Microsoft 365, this is the way for SSO with Microsoft: in OpenOlat the integration is called [Microsoft Azure Active Directory](../Login_Cloud_Login.md#azure), at Microsoft now Microsoft Entra ID.
+- **[LDAP](../Login_LDAP.md):** OpenOlat takes over the accounts from a directory such as Active Directory and checks the login against this directory. The people log in on the login page of OpenOlat.
+- **[Shibboleth](../Login_Shibboleth.md):** People log in at their university in a Shibboleth federation. This is the way for SSO at universities.
 
 A directory such as Active Directory can be connected in two ways: via LDAP, OpenOlat takes over the accounts from the directory. Via the cloud login integrations ["Active Directory Federation Services"](../Login_Cloud_Login.md#adfs) and ["Microsoft Azure Active Directory"](../Login_Cloud_Login.md#azure) (at Microsoft now Microsoft Entra ID), a login service of Microsoft takes over the login, with AD FS on the organisation's own servers, with Microsoft Entra ID in the Microsoft cloud. OpenOlat only receives the confirmation. On the login page, the two entries are called "Microsoft ADFS" and "Microsoft Azure AD".
 

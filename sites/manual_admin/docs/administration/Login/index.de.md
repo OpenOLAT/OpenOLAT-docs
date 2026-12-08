@@ -19,11 +19,11 @@ Verfügbar seit | Release 10.2 (2015)
 
 ## Login-Verfahren {: #login_methods}
 
-Bevor Personen mit OpenOlat arbeiten, legen Sie fest, wie sie sich anmelden. Neben dem OpenOlat-Passwort kann ein angebundenes System die Anmeldung übernehmen, die Personen brauchen dann kein eigenes OpenOlat-Passwort. OpenOlat kennt drei solche Login-Verfahren, die nebeneinander eingeschaltet sein können:
+Bevor Personen mit OpenOlat arbeiten, legen Sie fest, wie sie sich anmelden. Neben dem OpenOlat-Passwort kann ein angebundenes System die Anmeldung übernehmen, die Personen brauchen dann kein eigenes OpenOlat-Passwort. Melden sie sich dabei direkt beim System ihrer Organisation an, mit dem Konto, das sie auch für deren übrige Dienste verwenden, heisst das SSO (Single Sign-on). OpenOlat kennt drei Login-Verfahren mit angebundenem System, die nebeneinander eingeschaltet sein können:
 
-- **[Cloud-Login](../Login_Cloud_Login.de.md):** Ein Identitätsanbieter wie Microsoft, Google, Keycloak oder Switch edu-ID übernimmt die Anmeldung.
-- **[LDAP](../Login_LDAP.de.md):** OpenOlat übernimmt die Konten aus einem Verzeichnis wie Active Directory und prüft die Anmeldung gegen dieses Verzeichnis.
-- **[Shibboleth](../Login_Shibboleth.de.md):** Personen melden sich bei ihrer Hochschule in einer Shibboleth-Föderation an.
+- **[Cloud-Login](../Login_Cloud_Login.de.md):** Ein Identitätsanbieter wie Microsoft, Google, Keycloak oder Switch edu-ID übernimmt die Anmeldung. Arbeitet Ihre Organisation mit Microsoft 365, ist das der Weg für SSO mit Microsoft: Die Anbindung heisst in OpenOlat [Microsoft Azure Active Directory](../Login_Cloud_Login.de.md#azure), bei Microsoft heute Microsoft Entra ID.
+- **[LDAP](../Login_LDAP.de.md):** OpenOlat übernimmt die Konten aus einem Verzeichnis wie Active Directory und prüft die Anmeldung gegen dieses Verzeichnis. Die Personen melden sich dabei auf der Login-Seite von OpenOlat an.
+- **[Shibboleth](../Login_Shibboleth.de.md):** Personen melden sich bei ihrer Hochschule in einer Shibboleth-Föderation an. Das ist der Weg für SSO an Hochschulen.
 
 Ein Verzeichnis wie Active Directory lässt sich auf zwei Wegen anbinden: Über LDAP übernimmt OpenOlat die Konten aus dem Verzeichnis. Über die Cloud-Login-Anbindungen ["Active Directory Federation Services"](../Login_Cloud_Login.de.md#adfs) und ["Microsoft Azure Active Directory"](../Login_Cloud_Login.de.md#azure) (bei Microsoft heute Microsoft Entra ID) übernimmt ein Anmeldedienst von Microsoft die Anmeldung, bei AD FS auf den eigenen Servern der Organisation, bei Microsoft Entra ID in der Cloud von Microsoft. OpenOlat erhält nur die Bestätigung. Auf der Login-Seite heissen die beiden Einträge "Microsoft ADFS" und "Microsoft Azure AD".
 

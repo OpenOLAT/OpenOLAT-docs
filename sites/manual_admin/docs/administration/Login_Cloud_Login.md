@@ -1,6 +1,6 @@
 # Cloud login {: #cloud_login}
 
-Many organisations already keep the accounts of their people with an identity provider, for example in Microsoft 365, at Google or in their own Keycloak. With the cloud login, these people log in to OpenOlat with their existing account and need no OpenOlat password of their own. The identity provider checks username and password, OpenOlat only receives the confirmation and the details about the person that the identity provider releases.
+Many organisations already keep the accounts of their people with an identity provider, for example in Microsoft 365, at Google or in their own Keycloak. With the cloud login, these people log in to OpenOlat with their existing account and need no OpenOlat password of their own. This is called SSO (single sign-on): the people log in at the identity provider of their organisation, with the account they also use for its other services. The identity provider checks username and password, OpenOlat only receives the confirmation and the details about the person that the identity provider releases. How to set up SSO with Microsoft 365 is described in the section [Microsoft Azure Active Directory](#azure). This is the name of the integration in OpenOlat, at Microsoft it is now called Microsoft Entra ID.
 
 System administrators set up the integrations in the system administration under:<br>
 `Administration > Login > Cloud login`
