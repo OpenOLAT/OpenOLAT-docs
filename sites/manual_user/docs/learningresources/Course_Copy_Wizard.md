@@ -34,7 +34,7 @@ If you copy a course for the next run, you can copy the events along with it ins
 
 In the copy mode "Automatic", the default setting of your OpenOlat instance applies; by default, no events are copied. The help at the "Copy mode" field shows which setting applies.
 
-If the ["Rooms" module](../../manual_admin/administration/Modules_Rooms.md) is activated, every copied event also adopts the room bookings of the original event, as far as you can book the rooms yourself. These are active rooms in buildings without an [organisational restriction](../../manual_admin/administration/Modules_Rooms.md#building_org_restriction) and in buildings whose organisational restriction contains an organisation you belong to. If system administrators copy, the copy takes over the active rooms of all buildings. [:octicons-tag-16:{ title="from Release 21.1.4 (OO-10070)" }](https://track.frentix.com/issue/OO-10070){:target="_blank"} The period of the room booking follows the copied event. The room booking always adopts the room from the original event, even if you change the "Location" field in the "Events" step. OpenOlat does not check during copying whether the room is still free in the new period. An overlap is shown as a warning in the [room scheduling in the Course Planner](../area_modules/Course_Planner_Rooms.md#warnings). [:octicons-tag-16:{ title="from Release 21.0 (OO-9459)" }](https://track.frentix.com/issue/OO-9459){:target="_blank"}
+If the ["Rooms" module](../../manual_admin/administration/Modules_Rooms.md) is activated, every copied event also adopts the room bookings of the original event, as far as you can book the rooms yourself, see [Copying events in the Course Planner](../area_modules/Course_Planner_Events.md#copy_events). [:octicons-tag-16:{ title="from Release 21.1.4 (OO-10070)" }](https://track.frentix.com/issue/OO-10070){:target="_blank"} The period of the room booking follows the copied event. The room booking always adopts the room from the original event, even if you change the "Location" field in the "Events" step. OpenOlat does not check during copying whether the room is still free in the new period. An overlap is shown as a warning in the [room scheduling in the Course Planner](../area_modules/Course_Planner_Rooms.md#warnings). [:octicons-tag-16:{ title="from Release 21.0 (OO-9459)" }](https://track.frentix.com/issue/OO-9459){:target="_blank"}
 
 
 ## Further information {: #further_information}
@@ -43,6 +43,7 @@ If the ["Rooms" module](../../manual_admin/administration/Modules_Rooms.md) is a
 [Learning path course - Overview >](Learning_path_course/index.md)<br>
 [Copy (a course) >](Course_Copy.md)<br>
 [Module Rooms (Administration manual) >](../../manual_admin/administration/Modules_Rooms.md)<br>
+[Course Planner: Events >](../area_modules/Course_Planner_Events.md)<br>
 [Course Planner: Room management >](../area_modules/Course_Planner_Rooms.md)
 
 **Further reading**<br>

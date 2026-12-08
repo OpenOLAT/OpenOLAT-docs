@@ -34,7 +34,7 @@ Wer einen Kurs für den nächsten Durchlauf kopiert, kann die Termine mitkopiere
 
 Im Kopiermodus "Automatisch" gilt die Voreinstellung Ihrer OpenOlat-Instanz, standardmässig werden dabei keine Termine kopiert. Welche Einstellung gilt, zeigt die Hilfe beim Feld "Kopiermodus".
 
-Ist das [Modul "Räume"](../../manual_admin/administration/Modules_Rooms.de.md) aktiviert, übernimmt jeder kopierte Termin auch die Raumbuchungen des ursprünglichen Termins, soweit Sie die Räume selbst buchen können. Das sind aktive Räume in Gebäuden ohne [Organisationseinschränkung](../../manual_admin/administration/Modules_Rooms.de.md#building_org_restriction) und in Gebäuden, deren Organisationseinschränkung eine Organisation enthält, der Sie angehören. Kopieren Systemadministrator:innen, übernimmt die Kopie die aktiven Räume aller Gebäude. [:octicons-tag-16:{ title="ab Release 21.1.4 (OO-10070)" }](https://track.frentix.com/issue/OO-10070){:target="_blank"} Der Zeitraum der Raumbuchung folgt dem kopierten Termin. Den Raum übernimmt die Raumbuchung immer vom ursprünglichen Termin, auch wenn Sie im Schritt "Termine" das Feld "Ort" ändern. OpenOlat prüft beim Kopieren nicht, ob der Raum im neuen Zeitraum noch frei ist. Eine Überschneidung zeigt die [Raumplanung im Course Planner](../area_modules/Course_Planner_Rooms.de.md#warnings) als Warnung an. [:octicons-tag-16:{ title="ab Release 21.0 (OO-9459)" }](https://track.frentix.com/issue/OO-9459){:target="_blank"}
+Ist das [Modul "Räume"](../../manual_admin/administration/Modules_Rooms.de.md) aktiviert, übernimmt jeder kopierte Termin auch die Raumbuchungen des ursprünglichen Termins, soweit Sie die Räume selbst buchen können, siehe [Termine kopieren im Course Planner](../area_modules/Course_Planner_Events.de.md#copy_events). [:octicons-tag-16:{ title="ab Release 21.1.4 (OO-10070)" }](https://track.frentix.com/issue/OO-10070){:target="_blank"} Der Zeitraum der Raumbuchung folgt dem kopierten Termin. Den Raum übernimmt die Raumbuchung immer vom ursprünglichen Termin, auch wenn Sie im Schritt "Termine" das Feld "Ort" ändern. OpenOlat prüft beim Kopieren nicht, ob der Raum im neuen Zeitraum noch frei ist. Eine Überschneidung zeigt die [Raumplanung im Course Planner](../area_modules/Course_Planner_Rooms.de.md#warnings) als Warnung an. [:octicons-tag-16:{ title="ab Release 21.0 (OO-9459)" }](https://track.frentix.com/issue/OO-9459){:target="_blank"}
 
 
 ## Weiterführende Informationen {: #further_information}
@@ -43,6 +43,7 @@ Ist das [Modul "Räume"](../../manual_admin/administration/Modules_Rooms.de.md) 
 [Lernpfadkurs - Überblick >](Learning_path_course/index.de.md)<br>
 [Kopieren (eines Kurses) >](Course_Copy.de.md)<br>
 [Modul Räume (Administrationshandbuch) >](../../manual_admin/administration/Modules_Rooms.de.md)<br>
+[Course Planner: Termine >](../area_modules/Course_Planner_Events.de.md)<br>
 [Course Planner: Raumverwaltung >](../area_modules/Course_Planner_Rooms.de.md)
 
 **Weiterführend**<br>
