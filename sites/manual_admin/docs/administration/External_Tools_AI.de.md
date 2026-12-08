@@ -109,15 +109,15 @@ Den MC Fragen Generator nutzen Autor:innen im Fragenpool und beim Import in eine
 
 Zu jeder Funktion ausser der Taxonomie-Zuordnung zeigt der Link "Test ausführen" ein KI-generiertes Muster. Der Link erscheint, sobald Anbieter und Modell gewählt sind.
 
-Der Dialog "MC Fragen Generator Test" zeigt den "Eingabetext" und darunter die "Generierte Frage" mit "Titel", "Thema", "Schlüsselwörter" und "Frage" sowie die Listen "Richtige Antworten" und "Falsche Antworten".
+Der Dialog "MC Fragen Generator Test" zeigt den "Eingabetext", einen festen Beispieltext über OpenOlat, und darunter die "Generierte Frage" mit "Titel", "Thema", "Schlüsselwörter" und "Frage" sowie die Listen "Richtige Antworten" und "Falsche Antworten". Unter jeder falschen Antwort erklärt die KI in einem Satz, warum sie falsch ist.
 
 **Beispiel MC Fragen Generator:**<br>
-![Zum Eingabetext erzeugt die KI Titel, Thema, Schlüsselwörter, Frage, richtige Antworten und falsche Antworten, jede falsche mit einer Begründung.](assets/admin_external_tools_ai_functions_MC_v1_de.png){ class="shadow lightbox" title="Dialog MC Fragen Generator Test" }
+![Zum Eingabetext erzeugt die KI Titel, Thema, Schlüsselwörter, Frage, richtige Antworten und falsche Antworten, jede falsche mit einer Begründung.](assets/admin_external_tools_ai_functions_MC_v2_de.png){ class="shadow lightbox" title="Dialog MC Fragen Generator Test · 2026.12.08" }
 
-Der Dialog "Bildbeschreibungs-Generator Test" zeigt das "Eingabebild" und darunter die "Generierte Beschreibung" mit "Titel", "Beschreibung", "Alternativtext", "Fachbereiche", "Orientierung", "Farben", "Kategorien" und "Schlüsselwörter".
+Der Dialog "Bildbeschreibungs-Generator Test" zeigt das "Eingabebild", ein festes Beispielbild, und darunter die "Generierte Beschreibung" mit "Titel", "Beschreibung", "Alternativtext", "Fachbereiche", "Orientierung", "Farben", "Kategorien" und "Schlüsselwörter".
 
 **Beispiel Bildbeschreibungs-Generator:**<br>
-![Zum Eingabebild erzeugt die KI Titel, Beschreibung, Alt-Text und mehrere Tags.](assets/admin_external_tools_ai_functions_image_description_v1_de.png){ class="shadow lightbox" title="Dialog Bildbeschreibungs-Generator Test" }
+![Zum Eingabebild erzeugt die KI Titel, Beschreibung, Alternativtext, Fachbereiche, Orientierung, Farben, Kategorien und Schlüsselwörter.](assets/admin_external_tools_ai_functions_image_description_v2_de.png){ class="shadow lightbox" title="Dialog Bildbeschreibungs-Generator Test · 2026.12.08" }
 
 
 ### Vorgabe für Personen [:octicons-tag-16:{ title="ab Release 21.1 (OO-9784)" }](https://track.frentix.com/issue/OO-9784){:target="_blank"} {: #ai_user_default}

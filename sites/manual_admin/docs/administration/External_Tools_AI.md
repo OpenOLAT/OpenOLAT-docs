@@ -107,15 +107,15 @@ Authors use the MC Question Generator in the question bank and on import into a 
 
 For each feature except Taxonomy Matching, the "Run test" link shows an AI-generated sample. The link appears as soon as a provider and a model are selected.
 
-The dialog "MC Question Generator Test" shows the "Input text" and below it the "Generated question" with "Title", "Topic", "Keywords" and "Question" as well as the lists "Correct answers" and "Wrong answers".
+The dialog "MC Question Generator Test" shows the "Input text", a fixed sample text about OpenOlat, and below it the "Generated question" with "Title", "Topic", "Keywords" and "Question" as well as the lists "Correct answers" and "Wrong answers". Below each wrong answer, the AI explains in one sentence why it is wrong.
 
 **Example MC Question Generator:**<br>
-![From the input text the AI generates title, topic, keywords, question and correct and wrong answers.](assets/admin_external_tools_ai_functions_MC_v1_en.png){ class="shadow lightbox" title="MC Question Generator Test dialogue" }
+![From the input text the AI generates title, topic, keywords, question, correct answers and wrong answers, each wrong answer with an explanation.](assets/admin_external_tools_ai_functions_MC_v2_en.png){ class="shadow lightbox" title="MC Question Generator Test dialog · 2026.12.08" }
 
-The dialog "Image Description Generator Test" shows the "Input image" and below it the "Generated description" with "Title", "Description", "Alt text", "Subject", "Orientation", "Colors", "Categories" and "Keywords".
+The dialog "Image Description Generator Test" shows the "Input image", a fixed sample image, and below it the "Generated description" with "Title", "Description", "Alt text", "Subject", "Orientation", "Colors", "Categories" and "Keywords".
 
 **Example Image Description Generator:**<br>
-![From the input image the AI generates title, description, alt text and several tags.](assets/admin_external_tools_ai_functions_image_description_v1_en.png){ class="shadow lightbox" title="Image Description Generator Test dialogue" }
+![From the input image the AI generates title, description, alt text, subject, orientation, colors, categories and keywords.](assets/admin_external_tools_ai_functions_image_description_v2_en.png){ class="shadow lightbox" title="Image Description Generator Test dialog · 2026.12.08" }
 
 
 ### Default for users [:octicons-tag-16:{ title="from Release 21.1 (OO-9784)" }](https://track.frentix.com/issue/OO-9784){:target="_blank"} {: #ai_user_default}

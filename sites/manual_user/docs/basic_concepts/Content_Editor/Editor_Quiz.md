@@ -32,13 +32,15 @@ This evaluation exists only in the quiz element of a page. In the course element
 
 The feedback begins with the "Assessment" of the answer in the levels "very good", "good", "mediocre", "insufficient" and "wrong", together with a short overall appraisal. Next to it is the estimated score of the answer in percent. The "Feedback reliability" indicator with the values "high", "medium" and "low" shows how reliable the AI rates its own assessment.
 
+Below the box with the assessment and "Feedback reliability", the learner's answer appears paragraph by paragraph, each with short feedback from the AI on that paragraph.
+
 Under "Detailed feedback" further sections can be expanded: "What went well", "What is missing" and "Next step", plus the points the answer covers and those it misses, and under "Language" feedback on "Grammar" and "Spelling". The area only appears when the AI has something to contribute.
 
 Depending on the AI model in use, grading takes a few seconds up to several minutes. Meanwhile the page reports progress in stages: first it waits for the AI correction, after a short while it points out that the page should be kept open, and after that it states that grading with this model can take several minutes. As soon as the result is ready, the page updates itself. If grading exceeds the waiting time configured in the [AI module](../../../manual_admin/administration/External_Tools_AI.md#ai_function_limits), OpenOlat cancels it and reports this [:octicons-tag-16:{ title="from Release 21.0.2 (OO-9677)" }](https://track.frentix.com/issue/OO-9677){:target="_blank"}.
 
 The permitted number of words for the AI feedback is set by the system administration in the AI module, 400 words by default. For longer answers, learners receive a message with the configured value instead of the AI feedback. The answer remains saved.
 
-![Rating wrong with 0 percent, overall appraisal in German and Feedback reliability high, Detailed feedback collapsed](../assets/content_editor_ai_feedback_v1_en.png){ class="shadow lightbox" title="AI feedback on a free-text answer in a quiz" }
+![Assessment very good with 95 percent, overall appraisal and Feedback reliability high, below them the answer with feedback on the paragraph, Detailed feedback collapsed](../assets/content_editor_ai_feedback_v2_en.png){ class="shadow lightbox" title="AI feedback on a free-text answer in a quiz · 2026.12.08" }
 
 
 ### Consent to the AI correction [:octicons-tag-16:{ title="from Release 21.1 (OO-9784)" }](https://track.frentix.com/issue/OO-9784){:target="_blank"} {: #ai_consent}

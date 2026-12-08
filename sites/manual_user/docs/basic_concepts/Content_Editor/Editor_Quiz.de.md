@@ -32,13 +32,15 @@ Diese Auswertung gibt es nur im Quiz-Element einer Seite. In den Kursbausteinen 
 
 Das Feedback beginnt mit der "Beurteilung" der Antwort in den Stufen "sehr gut", "gut", "mittelmässig", "ungenügend" und "falsch", ergänzt um eine kurze Gesamteinschätzung. Daneben steht der geschätzte Erfüllungsgrad der Antwort in Prozent. Die Angabe "Verlässlichkeit Feedback" mit den Werten "hoch", "mittel" und "niedrig" zeigt, wie verlässlich die KI ihre eigene Einschätzung einstuft.
 
+Unter dem Kasten mit Beurteilung und "Verlässlichkeit Feedback" steht die Antwort der Lernenden Absatz für Absatz, jeweils mit einem kurzen Feedback der KI zu diesem Absatz.
+
 Unter "Detailliertes Feedback" lassen sich weitere Abschnitte aufklappen: "Was gut gelungen ist", "Was fehlt noch" und "Nächster Schritt", dazu die abgedeckten und die fehlenden Punkte der Antwort sowie unter "Sprache" Rückmeldungen zu "Grammatik" und "Rechtschreibung". Der Bereich erscheint nur, wenn die KI dazu etwas beizutragen hat.
 
 Je nach eingesetztem KI-Modell dauert die Bewertung einige Sekunden bis mehrere Minuten. Die Seite informiert währenddessen gestuft über den Fortschritt: zuerst wartet sie auf die KI-Korrektur, nach kurzer Zeit weist sie darauf hin, die Seite geöffnet zu lassen, und danach darauf, dass die Bewertung mit diesem Modell mehrere Minuten dauern kann. Sobald das Ergebnis bereit ist, aktualisiert sich die Seite selbst. Überschreitet die Bewertung die im [KI-Modul](../../../manual_admin/administration/External_Tools_AI.de.md#ai_function_limits) eingestellte Wartezeit, bricht OpenOlat sie ab und meldet dies [:octicons-tag-16:{ title="ab Release 21.0.2 (OO-9677)" }](https://track.frentix.com/issue/OO-9677){:target="_blank"}.
 
 Die zulässige Wortzahl für das KI-Feedback legt die System-Administration im KI-Modul fest, standardmässig 400 Wörter. Bei längeren Antworten erhalten Lernende statt des KI-Feedbacks eine Meldung mit dem eingestellten Wert. Die Antwort bleibt gespeichert.
 
-![Beurteilung falsch mit 0 Prozent, Gesamteinschätzung und Verlässlichkeit hoch, Detailliertes Feedback eingeklappt](../assets/content_editor_ai_feedback_v1_de.png){ class="shadow lightbox" title="KI-Feedback zu einer Freitextantwort im Quiz" }
+![Beurteilung falsch mit 0 Prozent, Gesamteinschätzung und Verlässlichkeit Feedback hoch, darunter die Antwort mit einer Rückmeldung zum Absatz, Detailliertes Feedback eingeklappt](../assets/content_editor_ai_feedback_v1_de.png){ class="shadow lightbox" title="KI-Feedback zu einer Freitextantwort im Quiz" }
 
 
 ### Einwilligung zur KI-Korrektur [:octicons-tag-16:{ title="ab Release 21.1 (OO-9784)" }](https://track.frentix.com/issue/OO-9784){:target="_blank"} {: #ai_consent}
