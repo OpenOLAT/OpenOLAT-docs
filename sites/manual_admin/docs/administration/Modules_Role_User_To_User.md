@@ -18,7 +18,7 @@ Specialty / Note | On instances operated by frentix, the default setting may dif
 
 **Mentioned on this page**<br>
 [Roles and Rights: Which roles are available? >](../../manual_user/basic_concepts/Roles/index.md)<br>
-[Account search >](../usermanagement/Search_Users.md)
+[User search >](../usermanagement/Search_Users.md)
 
 **Further reading**<br>
 [Roles and Rights: Assign roles >](../../manual_user/basic_concepts/Assign_Roles.md)<br>

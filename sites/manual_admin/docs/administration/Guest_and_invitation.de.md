@@ -59,10 +59,9 @@ Die gewählten Rollen laden externe Benutzer:innen in Kurse ein. "Administrator:
 
 #### Besitzer:in mit Autorenrecht kann einladen {: #course_owner_invite}
 
-Hier legen Sie fest, wann Besitzer:innen eines Kurses selbst einladen, die zusätzlich die Rolle Autor:in haben:
-
-- **Für alle Kurse aktiviert**: in jedem Kurs, den sie besitzen.
-- **Muss pro Kurs aktiviert werden**: nur in Kursen, in denen eine Administrator:in oder Lernressourcenverwalter:in vorher die Option "Einladung externe Benutzer:innen für Kursbesitzer:innen mit Autorenrecht aktivieren" einschaltet. Sie steht unter `Kurs > Administration > Einstellungen > Optionen`, siehe [Kurseinstellungen - Tab Optionen](../../manual_user/learningresources/Course_Settings_Options.de.md).
+Hier legen Sie fest, wann Besitzer:innen eines Kurses selbst einladen, die zusätzlich die Rolle Autor:in haben:<br>
+**Für alle Kurse aktiviert**: in jedem Kurs, den sie besitzen.<br>
+**Muss pro Kurs aktiviert werden**: nur in Kursen, in denen eine Administrator:in oder Lernressourcenverwalter:in vorher die Option "Einladung externe Benutzer:innen für Kursbesitzer:innen mit Autorenrecht aktivieren" einschaltet. Sie steht unter `Kurs > Administration > Einstellungen > Optionen`, siehe [Kurseinstellungen - Tab Optionen](../../manual_user/learningresources/Course_Settings_Options.de.md).
 
 ### Gruppen
 
@@ -78,10 +77,9 @@ Die gewählten Rollen laden externe Benutzer:innen in Gruppen ein. "Administrato
 
 #### Betreuer:in mit Autorenrecht kann einladen {: #group_coach_invite}
 
-Hier legen Sie fest, wann Betreuer:innen einer Gruppe selbst einladen, die zusätzlich die Rolle Autor:in haben:
-
-- **Für alle Gruppen aktivieren**: in jeder Gruppe, die sie betreuen.
-- **Muss pro Gruppe aktiviert werden**: nur in Gruppen, in denen eine Administrator:in oder Gruppenverwalter:in vorher die Option "Einladung externer Benutzer:innen für Gruppenbetreuer:innen mit Autor:innen-Rolle aktivieren" einschaltet. Sie steht unter `Gruppen > "Gruppenname" > Administration > Optionen`, siehe [Gruppenadministration](../../manual_user/groups/Group_Administration/index.de.md#options).
+Hier legen Sie fest, wann Betreuer:innen einer Gruppe selbst einladen, die zusätzlich die Rolle Autor:in haben:<br>
+**Für alle Gruppen aktivieren**: in jeder Gruppe, die sie betreuen.<br>
+**Muss pro Gruppe aktiviert werden**: nur in Gruppen, in denen eine Administrator:in oder Gruppenverwalter:in vorher die Option "Einladung externer Benutzer:innen für Gruppenbetreuer:innen mit Autor:innen-Rolle aktivieren" einschaltet. Sie steht unter `Gruppen > "Gruppenname" > Administration > Optionen`, siehe [Gruppenadministration](../../manual_user/groups/Group_Administration/index.de.md#options).
 
 ### Portfolio [:octicons-tag-16:{ title="ab Release 11.2.3 (OO-2549)" }](https://track.frentix.com/issue/OO-2549)
 

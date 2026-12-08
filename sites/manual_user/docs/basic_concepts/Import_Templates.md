@@ -24,7 +24,7 @@ Whether you should download a template again after a change depends on its kind.
 
 OpenOlat creates these templates itself when you open the import or click the link. The template then contains the columns that the import expects on your instance:
 
-- **Import accounts**: The columns follow the user properties, that is the fields of an account such as first name or e-mail, that your instance provides for the import. The columns of the mandatory fields carry an asterisk (*).
+- **Import users**: The columns follow the user properties, that is the fields of an account such as first name or e-mail, that your instance provides for the import. The columns of the mandatory fields carry an asterisk (*).
 - **Import taxonomy levels**: The column names appear in the language of your user interface. For the background and teaser images of the taxonomy levels there is also a ZIP template with the folder structure.
 - **Import locations** in the Contact tracing module: The column names appear in the language of your user interface.
 - **Import topics** in the course element "Topic broker": The Excel template contains the columns of the custom fields with the input type "Text". The ZIP template for the files contains one folder per existing topic, in it one folder each for teaser image, teaser video and every custom field with the input type "File".
@@ -50,7 +50,7 @@ You are looking for the template for a specific import: the table names for each
 
 Template | Where in OpenOlat | Kind | File | Description in the manual
 ---|---|---|---|---
-Accounts | `User management > Import accounts > Start user import`<br>Step "View examples and insert data", link "Download Excel template"<br>For administrators, user managers and roles managers | created by OpenOlat for your instance | UserImportExample.xlsx | [Import accounts](../../manual_admin/usermanagement/Create_User.md#import_accounts)
+Accounts | `User management > Import users > Start user import`<br>Step "View examples and insert data", link "Download Excel template"<br>For administrators, user managers and roles managers | created by OpenOlat for your instance | UserImportExample.xlsx | [Import users](../../manual_admin/usermanagement/Create_User.md#import_accounts)
 Taxonomy levels | In the system administration: `Administration > Modules > Taxonomy > "your taxonomy" > Tab Levels > Three-dot menu > Import taxonomy levels`<br>For the taxonomies of the catalog also in the catalog management: `Catalog > Catalog management > "your taxonomy" > Tab Levels > Three-dot menu > Import taxonomy levels`<br>Step "Insert data", section "Import taxonomy structure", next to "Template" the link "Download Excel template"<br>In the system administration for system administrators, in the catalog management for administrators and the roles selected under "Taxonomy editable by" | created by OpenOlat for your instance | TaxonomyLevelsImportTemplate.xls | [Import taxonomy](../../manual_admin/administration/Modules_Taxonomy.md#import)
 Images of the taxonomy levels | as for taxonomy levels<br>Section "Import background/teaser images", next to "Template" the link "Download .zip-Template" | created by OpenOlat for your instance | ZIP file | [Import/add background/teaser image only](../../manual_admin/administration/Modules_Taxonomy.md#import_add_media)
 Contact tracing locations | In the system administration: `Administration > Modules > Contact tracing > Tab Locations > Import locations`<br>Step "Insert data", next to "Template" the link "Download Excel template"<br>For system administrators | created by OpenOlat for your instance | ContactTracingImportTemplate.xls | [Import locations](../../manual_admin/administration/Modules_Contact_Tracing.md#import_locations)
@@ -66,7 +66,7 @@ Products, implementations and memberships in the Course Planner | `Course Planne
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Create account >](../../manual_admin/usermanagement/Create_User.md)<br>
+[Create user >](../../manual_admin/usermanagement/Create_User.md)<br>
 [Module Taxonomy >](../../manual_admin/administration/Modules_Taxonomy.md)<br>
 [Module Contact tracing >](../../manual_admin/administration/Modules_Contact_Tracing.md)<br>
 [Course Element "Topic broker" >](../learningresources/Course_Element_Topic_Broker.md)<br>

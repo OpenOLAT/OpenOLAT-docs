@@ -22,7 +22,7 @@ Mit eingeschaltetem Modul "Organisationen" gliedert sich der Reiter "Rollen" in 
 
 Im Abschnitt "Zugehörigkeit" wählen Sie im Feld "Benutzer:in in", in welchen Organisationen die Person die Rolle Benutzer:in hat. Mindestens eine Organisation ist Pflicht.
 
-Im Abschnitt "Zusätzliche Rollen" steht für jede Organisation der Person eine eigene Auswahlliste "Rollen in "Organisation"". Hat die Person dort keine weitere Rolle, zeigt die Liste "Keine zusätzliche Rolle ausgewählt". Eine weitere Organisation nehmen Sie mit dem Button "Organisation hinzufügen" auf. Der Button erscheint, solange es Organisationen gibt, die Sie verwalten und die dem Konto noch fehlen.
+Im Abschnitt "Zusätzliche Rollen" steht für jede Organisation der Person eine eigene Auswahlliste "Rollen in "Organisation"". Hat die Person dort keine weitere Rolle, zeigt die Liste "Keine zusätzliche Rolle ausgewählt". Eine weitere Organisation nehmen Sie mit dem Button "Organisation hinzufügen" auf. Der Button erscheint, solange es Organisationen gibt, die Sie verwalten und die dem Konto noch fehlen. Neben ihm steht der Button "Hilfe", der nur zusammen mit ihm erscheint. Er öffnet in einem neuen Fenster die Handbuchseite [Rollen und ihre Arbeitsbereiche](../../manual_user/basic_concepts/Roles_Home_Areas.de.md), die zeigt, welche Bereiche der Hauptnavigation eine Rolle öffnet.
 
 Ist das Modul "Organisationen" ausgeschaltet, zeigt der Reiter nur den Abschnitt "Zusätzliche Rollen" mit einer einzigen Auswahlliste "Rollen".
 
@@ -49,7 +49,8 @@ Die Tabelle zeigt die Spalten "Datum", "Rolle", "Vererbung", "Aktivität", "Orig
 **Auf dieser Seite erwähnt**<br>
 [Rollen und Rechte: Übersicht >](../../manual_user/basic_concepts/Roles_Rights/index.de.md)<br>
 [Rollen und Rechte: Welche Rollen gibt es? >](../../manual_user/basic_concepts/Roles/index.de.md)<br>
-[Rollen und Rechte: Rechte in Kursen >](../../manual_user/basic_concepts/Authorisation_Concept.de.md)
+[Rollen und Rechte: Rechte in Kursen >](../../manual_user/basic_concepts/Authorisation_Concept.de.md)<br>
+[Rollen und ihre Arbeitsbereiche >](../../manual_user/basic_concepts/Roles_Home_Areas.de.md)
 
 **Weiterführend**<br>
 [Kontoeinstellungen verwalten >](Configure_User.de.md)<br>

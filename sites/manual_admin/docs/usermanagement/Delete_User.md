@@ -12,7 +12,7 @@ When an account is deleted, it is not removed from the database but anonymised: 
 
 ## Who may delete user accounts?
 
-Whoever wants to remove an account permanently needs the role administrator. Only for this role does user management show the "Delete account" button above the result list.
+Whoever wants to remove an account permanently needs the role administrator. Only for this role does user management show the "Delete users" button above the result list.
 
 User management itself is reached by several roles:
 
@@ -24,35 +24,35 @@ User management itself is reached by several roles:
 
 These roles search accounts. What they may change on an account is shown by the buttons above the result list as soon as an account is marked:
 
-* Administrators get "Change account settings", "Change status" and "Delete account".
-* Roles managers get "Change account settings" and "Change status".
-* User managers get "Change account settings". They change the status of an account in the "Account" tab of the single account.
+* Administrators get "Change user settings", "Change status" and "Delete users".
+* Roles managers get "Change user settings" and "Change status".
+* User managers get "Change user settings". They change the status of an account in the "Account" tab of the single account.
 * Principals and system administrators without the role administrator get none of these buttons and see no "Status" field in the "Account" tab.
 
 For accounts with the role administrator, system administrator or roles manager, the status cannot be changed in the "Account" tab.
 
-In the standard version of OpenOlat, only administrators see the "Delete accounts" area. Some OpenOlat versions also show it to user managers and roles managers, limited to the organisations in which they hold this role. This is not a setting of the system administration. Even there they do not get the "Delete account" button, so they do not delete accounts themselves. System administrators additionally trigger deletions via the automatic user lifecycle.
+In the standard version of OpenOlat, only administrators see the "Delete user" area. Some OpenOlat versions also show it to user managers and roles managers, limited to the organisations in which they hold this role. This is not a setting of the system administration. Even there they do not get the "Delete users" button, so they do not delete accounts themselves. System administrators additionally trigger deletions via the automatic user lifecycle.
 
 [To the top of the page ^](#delete_user)
 
 ---
 
 
-## Option 1: Via the account search {: #delete_user_var1}
+## Option 1: Via the user search {: #delete_user_var1}
 
 **Step 1:**<br>
-In the account search, find the accounts you want to delete:<br>
-`User management > Account search`
+In the user search, find the accounts you want to delete:<br>
+`User management > User search`
 
 **Step 2:**<br>
-In the search results, mark the users to be deleted using the checkbox at the beginning of the row. As soon as at least 1 person is marked, the "Delete account" button appears above the list, among others.
+In the search results, mark the users to be deleted using the checkbox at the beginning of the row. As soon as at least 1 person is marked, the "Delete users" button appears above the list, among others.
 
-![Checkbox of a row ticked, above it the Delete account button appears](assets/delete_user_var1_step2_v1_de.png){ class="shadow lightbox" title="Result list of the account search" }
+![Checkbox of a row ticked, above it the Delete users button appears](assets/delete_user_var1_step2_v2_en.png){ class="shadow lightbox" title="Result list of the user search · 2026.12.08" }
 
 **Step 3:**<br>
 After clicking this button, a confirmation dialog appears which you must confirm.
 
-![Confirmation dialog Delete account with a warning and the Confirmation checkbox that must be ticked before deleting](assets/delete_user_var1_step3_v1_de.png){ class="shadow lightbox" title="Confirmation dialog above the account search" }
+![Confirmation dialog Delete user with a warning and the Confirmation checkbox that must be ticked before deleting](assets/delete_user_var1_step3_v2_en.png){ class="shadow lightbox" title="Confirmation dialog above the user search · 2026.12.08" }
 
 [To the top of the page ^](#delete_user)
 
@@ -61,10 +61,10 @@ After clicking this button, a confirmation dialog appears which you must confirm
 ## Option 2: Search for inactive / deactivated accounts [:octicons-tag-16:{ title="from Release 15.1 (OO-4460)" }](https://track.frentix.com/issue/OO-4460){:target="_blank"} {: #delete_user_var2}
 
 **Step 1:**<br>
-You can also select accounts and delete them via the link "Delete accounts":<br>
-`User management > Delete accounts`
+You can also select accounts and delete them via the link "Delete user":<br>
+`User management > Delete user`
 
-![Delete accounts link in the toolbar above the search form](assets/delete_user_var2_step1_v1_de.png){ class="shadow lightbox" title="Toolbar of the account search" }
+![Marked link Delete user in the toolbar above the search form, next to Create user, Import users and Create temp. users](assets/delete_user_var2_step1_v2_en.png){ class="shadow lightbox" title="Toolbar of the user search · 2026.12.08" }
 
 **Step 2:**<br>
 Candidates for deletion are pre-sorted into 3 tabs. They show the accounts before the deactivation, after the deactivation and before the deletion:
@@ -73,22 +73,25 @@ Candidates for deletion are pre-sorted into 3 tabs. They show the accounts befor
 
 **Tab "Deactivated accounts":** Users whose account was deactivated automatically or manually and therefore has the status "Inactive".
 
-**Tab "Ready to delete":** Users with an inactive account whose last login lies further back than the number of days in the field "Num. of days before deactivation". If the toggle "Delete inactive accounts" is switched on, the accounts appear here, too, earlier by the reaction time. For this tab the last login counts, not the field "Num. of days before deletion": an account deactivated by the automatic user lifecycle is therefore usually listed here before the automatic deletion is due.
+**Tab "Ready to delete":** Users with an inactive account whose last login lies further back than the number of days in the field "Num. of days before deactivation". If the toggle "Delete inactive accounts" is switched on, the accounts appear here, too, earlier, namely by the reaction time of the deactivation. For this tab the last login counts, not the field "Num. of days before deletion": an account deactivated by the automatic user lifecycle is therefore usually listed here before the automatic deletion is due.
 
 If you clean up throwaway or imported accounts, you find accounts that nobody has ever logged in with in the tab "Deactivated accounts" as soon as they are inactive, whether they were deactivated manually with "Change status" or automatically. The tabs "Accounts without activity" and "Ready to delete" select by the last login and therefore never show such accounts. The automatic user lifecycle still covers them: if "Deactivate accounts after inactivity" is switched on, it deactivates them, counted from the creation date of the account. If "Delete inactive accounts" is switched on, it deletes them as soon as they have been inactive for as many days as the field "Num. of days before deletion" specifies, counted from the inactivation date. When the deletion is due is then shown in the field "Days until deletion" in the "Account" tab of the single account.
 
-On all three tabs, the filter "Inactivation" narrows the list by period, either to "Account expiration in the next" or to "Inactive since the last", in days, weeks, months or years.
+On all three tabs, the filter "Inactivation" narrows the list by period. When you open a tab, the filter is hidden. It appears after a click on the arrow below the tabs, which shows "Open search filters" when you hover over it with the mouse. In the filter, select one of the two options, enter a number, choose days, weeks, months or years and click "Apply":
+
+* "Account expiration in the next" shows accounts not yet deactivated with a stored expiry date whose deactivation falls within the selected period.
+* "Inactive since the last" shows accounts that were deactivated within the selected period.
 
 !!! info "Configuration of the automatic user lifecycle"
     The automatic user lifecycle runs in two steps: deactivation and deletion. Independently of this, the account expiration deactivates an account on its stored expiry date. The applicable deadlines and notifications are configured in the system administration: `Administration > Life cycles > User`<br>
     [Details on the automatic user lifecycle](../administration/Life_cycles_-_Administration/Account_Lifecycle.md)
 
-![Three tabs Accounts without activity, Deactivated accounts and Ready to delete, below them the opened Inactivation filter](assets/delete_user_var2_step2_v1_de.png){ class="shadow lightbox" title="View Delete accounts in the account search" }
+![Marked tabs Accounts without activity, Deactivated accounts and Ready to delete, below them the opened filter Inactivation with Apply](assets/delete_user_var2_step2_v2_en.png){ class="shadow lightbox" title="View Delete user in the user search · 2026.12.08" }
 
 **Step 3:**<br>
-Mark the users to be deleted using the checkbox at the beginning of the row. As soon as at least 1 person is marked, the "Delete account" button appears above the list, among others.
+Mark the users to be deleted using the checkbox at the beginning of the row. As soon as at least 1 person is marked, the "Delete users" button appears above the list, among others.
 
-![Marked row in the Deactivated accounts tab, above it the Delete account button next to Change account settings and Change status](assets/delete_user_var2_step3_v1_de.png){ class="shadow lightbox" title="View Delete accounts in the account search" }
+![Marked row in the Deactivated accounts tab, above it the Delete users button next to Change user settings and Change status](assets/delete_user_var2_step3_v2_en.png){ class="shadow lightbox" title="View Delete user in the user search · 2026.12.08" }
 
 **Step 4:**<br>
 After clicking this button, a confirmation dialog appears which you must confirm.
@@ -128,7 +131,7 @@ The most frequent question concerns the media items in the Media Center. There, 
 
 |Information|What happens to it?|
 |---| ---------------------------------------- |
-|`User management > Profile` :octicons-person-24: |**Deleted:** Login name, first name, last name, email, email signature, date of birth, gender, private phone, mobile phone, business phone, Skype ID, XING profile name, ICQ, homepage, street, address supplement, PO box, postal code, region/canton, city, country, institution, institution number (matriculation number), institution email, organisational unit, study group, field of study, personal text "About me", personal profile picture. **Exception:** For persons with an administrative role, first name and last name are retained, see [Whose name is retained?](#name_retention).|
+|`User management > User profile` :octicons-person-24: |**Deleted:** Login name, first name, last name, email, email signature, date of birth, gender, private phone, mobile phone, business phone, Skype ID, XING profile name, ICQ, homepage, street, address supplement, PO box, postal code, region/canton, city, country, institution, institution number (matriculation number), institution email, organisational unit, study group, field of study, personal text "About me", personal profile picture. **Exception:** For persons with an administrative role, first name and last name are retained, see [Whose name is retained?](#name_retention).|
 |`User management > Business card` :octicons-person-24:|All details on the business card are taken from the profile, so after the profile is deleted they are no longer available for the business card either. The person's business card is no longer displayed in OpenOlat (e.g. in forums or comments).|
 |`User management > System settings` :octicons-person-24: |All system settings are deleted: general system settings (e.g. language), special system settings (e.g. the start page) and user tools.|
 |`User management > Account` :octicons-person-24:| Account type, account creation date, last login and account expiry are deleted. The account is set to the status "deleted". |
@@ -136,7 +139,7 @@ The most frequent question concerns the media items in the Media Center. There, 
 |`User management > Password` :octicons-person-24: | The password of deleted users is irreversibly deleted.|
 |`User management > Authentications` :octicons-person-24: | All authentication options are deleted.|
 |`User management > Properties` :octicons-person-24: | Properties are completely deleted.|
-|`User management > GUI settings` :octicons-person-24: | GUI settings are completely deleted.|
+|`User management > GUI preferences` :octicons-person-24: | GUI preferences are completely deleted.|
 |**Booking orders** :octicons-person-24: :octicons-package-24: :octicons-infinity-24: |Booking orders are retained, including those of the type "Invoice". The name is not stored separately in the booking order but comes from the profile; after deletion it is therefore anonymised.|
 |**Billing address** :octicons-person-24: :octicons-package-24: :octicons-infinity-24: |To be able to trace payments (e.g. for tax authorities), billing addresses are retained, including the name lines of the address.|
 |**Reasonable adjustments** :octicons-person-24: | Recorded reasonable adjustments are not deleted; they remain linked to the anonymised account. |
@@ -222,7 +225,7 @@ For all other roles, the name is anonymised. These include:
 
 "Administrative" is therefore defined more narrowly here than when roles are assigned in the user management. Roles managers and quality managers also lose their name on deletion.
 
-Anyone who can access the user management finds the deleted accounts with first name, last name and roles in the [Account search, status "Deleted accounts"](Search_Users.md#status). The "Roles" column shows which roles the account held when it was deleted. Use the "Clear" action to delete the first name and last name of these accounts afterwards as well.
+Anyone who can access the user management finds the deleted accounts with first name, last name and roles in the [User search, status "Deleted users"](Search_Users.md#status). The "Roles" column shows which roles the account held when it was deleted. Use the "Clear" action to delete the first name and last name of these accounts afterwards as well.
 
 
 [To the top of the page ^](#delete_user)
@@ -233,7 +236,7 @@ Anyone who can access the user management finds the deleted accounts with first 
 
 ## When can an account not be deleted? {: #none_deleted_user}
 
-Accounts with the status **"Active and not deletable"** cannot be deleted, neither manually nor automatically. They do appear in the account search and can also be marked, but OpenOlat removes them from the selection when deleting. This status is typically assigned to system accounts such as the administrator account.
+Accounts with the status **"Active and not deletable"** cannot be deleted, neither manually nor automatically. They do appear in the user search and can also be marked, but OpenOlat removes them from the selection when deleting. This status is typically assigned to system accounts such as the administrator account.
 
 For **automatic deletion** via the automatic user lifecycle, an additional safeguard applies: if the proportion of accounts to be deleted at once, measured against all active and inactive accounts, would reach or exceed a percentage, the automatic deletion is aborted completely. The percentage is part of the server configuration, the default is 50 percent.
 
@@ -249,7 +252,7 @@ For **automatic deletion** via the automatic user lifecycle, an additional safeg
 [Automatic User Lifecycle >](../administration/Life_cycles_-_Administration/Account_Lifecycle.md)<br>
 [How do I manage life cycles of groups, courses or user accounts? >](../../manual_how-to/lifecycle/lifecycle.md)<br>
 [Test: Correction workflow >](../../manual_user/learningresources/Test_correction_workflow.md)<br>
-[Account search >](Search_Users.md)
+[User search >](Search_Users.md)
 
 **Further reading**<br>
 [User management >](index.md)<br>

@@ -63,7 +63,7 @@ Quality managers open the module via the entry "Quality management" in the main 
 
 ## The role "Quality manager" {: #role_quality_manager}
 
-The results concern several courses or a topic outside a course, for example an organisation. Course owners and coaches therefore do not evaluate them, because their rights only apply to their own course. The planning of the surveys and the cross-course evaluation is the task of a separate role, the quality manager. Quality managers create data collections and data collection generators, evaluate reports and analyses and create actions (to-dos). You find the role under this word in the user management as well, for example in the [account search](../../../manual_admin/usermanagement/Search_Users.md#organizational-roles). Administrators have the same rights in quality management.
+The results concern several courses or a topic outside a course, for example an organisation. Course owners and coaches therefore do not evaluate them, because their rights only apply to their own course. The planning of the surveys and the cross-course evaluation is the task of a separate role, the quality manager. Quality managers create data collections and data collection generators, evaluate reports and analyses and create actions (to-dos). You find the role under this word in the user management as well, for example in the [user search](../../../manual_admin/usermanagement/Search_Users.md#organizational-roles). Administrators have the same rights in quality management.
 
 The page [Roles and Rights](../../basic_concepts/Roles/index.md#org) describes which roles exist and how you limit a role to an organisation.
 

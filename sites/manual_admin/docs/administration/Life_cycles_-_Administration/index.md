@@ -29,7 +29,7 @@ If you are looking for a menu item, the overview tells you in one sentence what 
 ## Further information {: #further_information}
 
 **Further reading**<br>
-[Account search >](../../usermanagement/Search_Users.md)<br>
+[User search >](../../usermanagement/Search_Users.md)<br>
 [Create user >](../../usermanagement/Create_User.md)<br>
 [How do I manage life cycles of groups, courses or user accounts? >](../../../manual_how-to/lifecycle/lifecycle.md)<br>
 [Module Course Planner >](../Modules_Course_Planner.md)

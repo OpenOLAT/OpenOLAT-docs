@@ -88,7 +88,7 @@ Hier hinterlegen Sie das Datum, an dem OpenOlat das Konto deaktivieren soll. Das
 
 Ist ein Ablaufdatum gesetzt, zeigt dieses Feld die verbleibende Zeit im Format "In 14 Tagen". Liegt das Datum in der Vergangenheit, erscheint in Rot die Anzahl überfälliger Tage mit dem Hinweis, dass OpenOlat das Konto beim nächsten Durchlauf deaktiviert. Ohne Ablaufdatum entfällt das Feld.
 
-#### Automatischer Kontolebenszyklus {: #automatic_user_lifecycle }
+### Automatischer Kontolebenszyklus {: #automatic_user_lifecycle }
 
 Dieser Abschnitt zeigt, wie der systemweite automatische Kontolebenszyklus auf dieses Konto wirkt. Er entfällt bei Gastkonten. OpenOlat deaktiviert ein Konto, das sich in der eingestellten Frist nicht anmeldet. Die Oberfläche nennt diesen Schritt "Inaktivierung", das Konto trägt danach den Status "Inaktiv", siehe [Deaktivierung und Reaktivierung](../administration/Life_cycles_-_Administration/Account_Lifecycle.de.md#account_reactivation). Welche Angaben erscheinen, hängt vom Zustand des Kontos ab:
 
@@ -263,7 +263,7 @@ Der Reiter "Leistungsnachweise" zeigt die Leistungsnachweise, Punkte und den For
 
 Den Reiter erreichen Administrator:innen, Principals, Benutzerverwalter:innen und Rollenverwalter:innen.
 
-#### Leistungsnachweis löschen {: #delete_evidence }
+### Leistungsnachweis löschen {: #delete_evidence }
 
 Über das Aktionsmenü (drei Punkte) einer Zeile lässt sich ein einzelner Leistungsnachweis löschen [:octicons-tag-16:{ title="ab Release 21.0 (OO-9551)" }](https://track.frentix.com/issue/OO-9551). Ein Bestätigungsdialog erklärt die Folge: Ist die Person noch Teilnehmer:in des Kurses, wird der Leistungsnachweis automatisch neu erstellt; ist sie nicht mehr im Kurs, wird er endgültig gelöscht.
 

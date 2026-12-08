@@ -285,7 +285,7 @@ Unlike self-registration, an organisation without an active mapping restricts no
 [User tools: Booking orders >](../../manual_user/personal_menu/Bookings.md)<br>
 [Self-registration >](Login_Self-Registration.md)<br>
 [Cloud login >](Login_Cloud_Login.md)<br>
-[Create account >](../usermanagement/Create_User.md)
+[Create user >](../usermanagement/Create_User.md)
 
 **Further reading**<br>
 [User management >](../usermanagement/index.md)<br>

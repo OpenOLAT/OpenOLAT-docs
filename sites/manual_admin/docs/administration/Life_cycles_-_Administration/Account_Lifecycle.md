@@ -91,7 +91,7 @@ An account with the status "Active and not deletable" is excluded from deletion 
 
 **Further reading**<br>
 [Life cycles: Overview >](index.md)<br>
-[Account search >](../../usermanagement/Search_Users.md)<br>
+[User search >](../../usermanagement/Search_Users.md)<br>
 [Create user >](../../usermanagement/Create_User.md)<br>
 [How do I manage life cycles of groups, courses or user accounts? >](../../../manual_how-to/lifecycle/lifecycle.md)
 

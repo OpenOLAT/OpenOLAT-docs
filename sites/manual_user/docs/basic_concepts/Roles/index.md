@@ -400,7 +400,7 @@ There, each role and its contra-role appear as separate entries. Clicking an ent
 [Glossary >](../../learningresources/Glossary/index.md)<br>
 [Course statistics >](../../learningresources/Statistics_Course.md)<br>
 [Assessment management: Overview >](../../learningresources/Assessment_Management/index.md)<br>
-[Account search >](../../../manual_admin/usermanagement/Search_Users.md)
+[User search >](../../../manual_admin/usermanagement/Search_Users.md)
 
 **Further reading**<br>
 [Roles and Rights: Overview >](../Roles_Rights/index.md)<br>

@@ -72,8 +72,7 @@ Sie geben eine Beschreibung und eine Gültigkeitsdauer ein und klicken auf "Hinz
 
 Der Mandant (Tenant) ist die Microsoft-365-Umgebung Ihrer Organisation. Im Feld "Verzeichnis-ID (Mandant)" tragen Sie seine Kennung ein, damit sich nur Personen Ihrer Organisation anmelden. Bleibt das Feld leer, steht die Anmeldung allen Personen mit einem Microsoft-365-Konto offen. Ob OpenOlat für eine solche Person ein neues Konto anlegt, regelt "Kontoerstellung erlauben", siehe [Erster Login und neue Konten](#first_login). Microsoft nennt diese Kennung "Mandanten-ID" und zeigt sie laut [Microsoft](https://learn.microsoft.com/de-de/entra/fundamentals/how-to-find-tenant) im Microsoft Entra Admin Center unter:<br>
 `Entra ID > Übersicht > Eigenschaften`<br>
-Dafür brauchen Sie bei Microsoft mindestens die Rolle "Globaler Leser".
-
+Dafür brauchen Sie bei Microsoft mindestens die Rolle "Globaler Leser".<br>
 Sind das Modul "Microsoft Teams" und dessen Funktion "Terminaufzeichnung" eingeschaltet, fragt die Anmeldung über "Microsoft Azure AD" bei Microsoft eine zusätzliche Berechtigung ab, und dafür braucht es die Zustimmung der Administration Ihres Mandanten bei Microsoft. Fehlt sie, scheitert die Anmeldung für Personen ohne Administratorrechte im Mandanten, siehe [Modul Microsoft Teams: Funktion "Terminaufzeichnung"](Teams_module.de.md#recording_enabled). [:octicons-tag-16:{ title="ab Release 21.1.1 (OO-9888)" }](https://track.frentix.com/issue/OO-9888)
 
 ### Switch edu-ID [:octicons-tag-16:{ title="ab Release 16.2.6 (OO-6252)" }](https://track.frentix.com/issue/OO-6252) {: #switch_eduid}

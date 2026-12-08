@@ -1,6 +1,6 @@
 # Manage user settings {: #user_configuration}
 
-If a person needs help with their account, for example a new password, an additional role or more storage space, open their user settings: there you see in one place what belongs to this account, and you change it. You find the person with the [account search](Search_Users.md). Administrators, user managers, roles managers and principals reach the user settings.
+If a person needs help with their account, for example a new password, an additional role or more storage space, open their user settings: there you see in one place what belongs to this account, and you change it. You find the person with the [user search](Search_Users.md). Administrators, user managers, roles managers and principals reach the user settings.
 
 Administrators see all tabs described below, provided the related modules are switched on. The other roles see fewer tabs; which roles reach a tab is stated in the respective section.
 
@@ -88,7 +88,7 @@ Here you store the date on which OpenOlat should deactivate the account. This su
 
 If an expiry date is set, this field shows the remaining time in the format "In 14 days". If the date lies in the past, the number of overdue days appears in red, with the note that OpenOlat will deactivate the account in the next run. Without an expiry date the field is omitted.
 
-#### Automatic user lifecycle {: #automatic_user_lifecycle }
+### Automatic user lifecycle {: #automatic_user_lifecycle }
 
 This section shows how the system-wide automatic user lifecycle affects this account. It is omitted for guest accounts. OpenOlat deactivates an account that does not log in within the configured period. The interface calls this step "Inactivation", and the account then carries the status "Inactive", see [Deactivation and reactivation](../administration/Life_cycles_-_Administration/Account_Lifecycle.md#account_reactivation). Which entries appear depends on the state of the account:
 
@@ -263,7 +263,7 @@ The "Evidence of achievements" tab shows the evidence of achievements, score and
 
 The tab is available to administrators, principals, user managers and roles managers.
 
-#### Delete evidence of achievement {: #delete_evidence }
+### Delete evidence of achievement {: #delete_evidence }
 
 Via the actions menu (three dots) of a row, a single evidence of achievement can be deleted [:octicons-tag-16:{ title="from Release 21.0 (OO-9551)" }](https://track.frentix.com/issue/OO-9551). A confirmation dialog explains the effect: if the person is still a participant of the course, the evidence of achievement is automatically regenerated; if they are no longer enrolled, it is permanently deleted.
 
@@ -398,7 +398,7 @@ OpenOlat only shows the tab when the [correction workflow](../administration/e-A
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Account search >](Search_Users.md)<br>
+[User search >](Search_Users.md)<br>
 [Data protection >](Data_protection.md)<br>
 [Delete user >](Delete_User.md)<br>
 [Email Settings >](../administration/E-Mail_Settings.md)<br>
@@ -419,7 +419,7 @@ OpenOlat only shows the tab when the [correction workflow](../administration/e-A
 [e-Assessment Administration: Test >](../administration/e-Assessment_Test.md)
 
 **Further reading**<br>
-[Create account >](Create_User.md)<br>
+[Create user >](Create_User.md)<br>
 [Media Center Concept >](../../manual_user/basic_concepts/Media_Center_Concept/index.md)
 
 [To the top of the page ^](#user_configuration)

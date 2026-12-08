@@ -277,7 +277,7 @@ plugins:
           Deep Linking : Deep Linking
           Delete : Löschen
           Delete, move, duplicate : Löschen, verschieben, duplizieren
-          Delete User : Benutzer:in löschen
+          Delete user : Benutzer:in löschen
           Design : Design
           Detailed View of Learning Resources : Detailansicht einer Lernressource
           Details and metadata : Detailansicht und Metadaten
@@ -618,7 +618,7 @@ plugins:
           User tools : Persönliche Werkzeuge
           User types : Benutzertypen
           User view  : Sicht Benutzer
-          Account search : Kontosuche
+          User search : Kontosuche
           Using Additional Course Features : Einsatz weiterer Kursfunktionen der Toolbar
           Using Course Tools : Einsatz der Kurswerkzeuge
           Using the questions : Fragen verwenden

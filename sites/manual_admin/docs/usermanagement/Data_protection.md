@@ -110,15 +110,19 @@ The dialog lists the elements alphabetically. The selection covers:
 
 ### Printing the Terms of Use [:octicons-tag-16:{ title="from Release 12.5 (OO-3521)" }](https://track.frentix.com/issue/OO-3521) {: #print_terms_of_use}
 
-The terms of use can be printed both during the login process in the "Terms of Use" dialog and in the personal settings in the "Terms of Use" tab.
+Users print the terms of use in two places: when signing in, in the "Terms of use" dialog, as long as their consent is pending, and afterwards at any time in the personal settings:<br>
+`Personal menu > Settings > "Terms of use" tab`
 
-![Print link below the terms text on the right, below it a check box and the Accept and Reject buttons](assets/data_protection_terms_login_v1_de.png){ class="shadow lightbox" title="Terms of use dialog when signing in" }
+The link «Print "Terms of use"» is shown in both places on the right below the text of the terms of use.
 
 ![Highlighted print link below the terms text on the right, below it the date of consent and the Ask to delete your account button](assets/data_protection_terms_settings_v1_en.png){ class="shadow lightbox" title="Terms of use tab of the personal settings" }
 
 ### Ask to delete your own account [:octicons-tag-16:{ title="from Release 13.2 (OO-3520)" }](https://track.frentix.com/issue/OO-3520) {: #request_account_deletion}
 
-In the "Terms of Use" tab of the personal settings, the "Ask to delete your account" button is shown next to the date of consent. Users use it to file a request themselves when they no longer agree to the terms of use. The request is sent as an email to a configured address and states the account ID, the login name and the name. Only the user management can delete the account afterwards; the request does not trigger an automatic deletion.
+Users who no longer agree to the terms of use request the deletion of their account with the "Ask to delete your account" button. The button is shown next to the date of consent under:<br>
+`Personal menu > Settings > "Terms of use" tab`
+
+After the click, OpenOlat confirms with "The request was sent successfully." The request is sent as an email to a configured address and states the account ID, the login name and the name. Administrators then delete the account in the user management; the request itself does not trigger an automatic deletion.
 
 The button only appears if the system administration has enabled this option and configured a recipient address:<br>
 `Administration > Modules > Request account deletion`

@@ -72,8 +72,7 @@ You enter a description and an expiration and click "Add". Microsoft then shows 
 
 The tenant is the Microsoft 365 environment of your organisation. In the field "Directory (tenant) ID", enter its identifier so that only people of your organisation can log in. If the field stays empty, the login is open to all people with a Microsoft 365 account. Whether OpenOlat creates a new account for such a person is decided by "Allow registration", see [First login and new accounts](#first_login). Microsoft calls this identifier "Tenant ID" and, according to [Microsoft](https://learn.microsoft.com/en-us/entra/fundamentals/how-to-find-tenant), shows it in the Microsoft Entra admin center under:<br>
 `Entra ID > Overview > Properties`<br>
-For this, you need at least the role "Global Reader" at Microsoft.
-
+For this, you need at least the role "Global Reader" at Microsoft.<br>
 If the module "Microsoft Teams" and its function "Meeting recording" are switched on, the login via "Microsoft Azure AD" requests an additional permission from Microsoft, and this requires the consent of the administration of your tenant at Microsoft. Without it, the login fails for people without administrator rights in the tenant, see [Microsoft Teams module: Function "Meeting recording"](Teams_module.md#recording_enabled). [:octicons-tag-16:{ title="from Release 21.1.1 (OO-9888)" }](https://track.frentix.com/issue/OO-9888)
 
 ### Switch edu-ID [:octicons-tag-16:{ title="from Release 16.2.6 (OO-6252)" }](https://track.frentix.com/issue/OO-6252) {: #switch_eduid}
@@ -135,7 +134,7 @@ First, OpenOlat looks for an existing account: via the e-mail address that the i
 If OpenOlat finds no account, "Allow registration" decides:
 
 - **Switched on:** OpenOlat creates a new account. The person completes their details in a registration dialog.
-- **Switched off:** The person sees the message "Your account is not yet created on the OpenOlat service. This is required for being able to log in. Please contact the system administrator." You create the account beforehand in the user management, see [Create account](../usermanagement/Create_User.md).
+- **Switched off:** The person sees the message "Your account is not yet created on the OpenOlat service. This is required for being able to log in. Please contact the system administrator." You create the account beforehand in the user management, see [Create user](../usermanagement/Create_User.md).
 
 If "Allow registration" is switched on, two further options appear:
 
@@ -170,7 +169,7 @@ Which messages a person sees when the login via the identity provider fails is d
 [OAuth 2.0, RFC 6749 >](https://datatracker.ietf.org/doc/html/rfc6749)<br>
 [OpenID Connect Discovery >](https://openid.net/specs/openid-connect-discovery-1_0.html)<br>
 [OpenID Connect Core >](https://openid.net/specs/openid-connect-core-1_0.html)<br>
-[Create account >](../usermanagement/Create_User.md)<br>
+[Create user >](../usermanagement/Create_User.md)<br>
 [Manage user settings >](../usermanagement/Configure_User.md)<br>
 [Login Page >](../../manual_user/login_registration/Login_Page.md)
 

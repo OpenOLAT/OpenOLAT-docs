@@ -109,15 +109,19 @@ Der Dialog führt die Elemente alphabetisch auf. Die Auswahl umfasst:
 
 ### Drucken der Nutzungsbedingungen [:octicons-tag-16:{ title="ab Release 12.5 (OO-3521)" }](https://track.frentix.com/issue/OO-3521) {: #print_terms_of_use}
 
-Das Drucken der Nutzungsbedingungen ist sowohl während des Login-Prozesses im Dialog "Nutzungsbedingungen" als auch in den persönlichen Einstellungen im Tab "Nutzungsbedingungen" möglich.
+Benutzer:innen drucken die Nutzungsbedingungen an zwei Stellen aus: beim Anmelden im Dialog "Nutzungsbedingungen", solange ihre Zustimmung aussteht, und danach jederzeit in den persönlichen Einstellungen:<br>
+`Persönliches Menü > Einstellungen > Tab "Nutzungsbedingungen"`
 
-![Druck-Link rechts unter dem Bedingungstext, darunter Kontrollkästchen und die Schaltflächen Akzeptieren und Ablehnen](assets/data_protection_terms_login_v1_de.png){ class="shadow lightbox" title="Dialog Nutzungsbedingungen beim Anmelden" }
+Der Link «Drucken "Nutzungsbedingungen"» steht an beiden Stellen rechts unter dem Text der Nutzungsbedingungen.
 
 ![Markierter Druck-Link rechts unter dem Bedingungstext, darunter Zustimmungsdatum und Schaltfläche Konto löschen beantragen](assets/data_protection_terms_settings_v1_de.png){ class="shadow lightbox" title="Tab Nutzungsbedingungen der persönlichen Einstellungen" }
 
 ### Löschung des eigenen Kontos beantragen [:octicons-tag-16:{ title="ab Release 13.2 (OO-3520)" }](https://track.frentix.com/issue/OO-3520) {: #request_account_deletion}
 
-Im Tab "Nutzungsbedingungen" der persönlichen Einstellungen steht neben dem Zustimmungsdatum die Schaltfläche "Konto löschen beantragen". Benutzer:innen stellen damit selbst einen Antrag, wenn sie den Nutzungsbedingungen nicht mehr zustimmen. Der Antrag geht als E-Mail an eine hinterlegte Adresse und nennt Konto-ID, Anmeldename und Namen. Löschen kann das Konto danach nur die Benutzerverwaltung, der Antrag löst keine automatische Löschung aus.
+Benutzer:innen, die den Nutzungsbedingungen nicht mehr zustimmen, beantragen mit der Schaltfläche "Konto löschen beantragen" die Löschung ihres Kontos. Die Schaltfläche steht neben dem Zustimmungsdatum unter:<br>
+`Persönliches Menü > Einstellungen > Tab "Nutzungsbedingungen"`
+
+Nach dem Klick bestätigt OpenOlat mit "Die Anfrage wurde erfolgreich abgeschickt." Der Antrag geht als E-Mail an eine hinterlegte Adresse und nennt Konto-ID, Anmeldename und Namen. Das Konto löschen danach Administrator:innen in der Benutzerverwaltung, der Antrag selbst löst keine automatische Löschung aus.
 
 Die Schaltfläche erscheint nur, wenn die System-Administration diesen Weg freigegeben und eine Empfängeradresse hinterlegt hat:<br>
 `Administration > Module > Anfrage Konto löschen`

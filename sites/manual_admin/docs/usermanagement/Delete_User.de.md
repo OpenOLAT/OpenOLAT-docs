@@ -73,22 +73,25 @@ Die potenziellen Kandidat:innen für eine Löschung sind auf 3 Tabs vorsortiert.
 
 **Tab "Deaktivierte Konten":** Benutzer:innen, deren Konto automatisch oder manuell deaktiviert wurde und deshalb den Status "Inaktiv" trägt.
 
-**Tab "Bereit zu löschen":** Benutzer:innen mit inaktivem Konto, deren letzte Anmeldung länger zurückliegt als die Anzahl Tage im Feld "Anzahl Tage vor Deaktivierung". Ist der Schalter "Inaktive Konten löschen" eingeschaltet, erscheinen die Konten auch hier schon um die Reaktionsfrist früher. Massgebend ist für diesen Tab also die letzte Anmeldung, nicht das Feld "Anzahl Tage vor Löschung": Ein Konto, das der automatische Kontolebenszyklus deaktiviert hat, steht deshalb in der Regel schon hier, bevor die automatische Löschung fällig ist.
+**Tab "Bereit zu löschen":** Benutzer:innen mit inaktivem Konto, deren letzte Anmeldung länger zurückliegt als die Anzahl Tage im Feld "Anzahl Tage vor Deaktivierung". Ist der Schalter "Inaktive Konten löschen" eingeschaltet, erscheinen die Konten auch hier schon früher, und zwar um die Reaktionsfrist der Deaktivierung. Massgebend ist für diesen Tab also die letzte Anmeldung, nicht das Feld "Anzahl Tage vor Löschung": Ein Konto, das der automatische Kontolebenszyklus deaktiviert hat, steht deshalb in der Regel schon hier, bevor die automatische Löschung fällig ist.
 
 Räumen Sie Wegwerf- oder Importkonten auf, finden Sie Konten, mit denen sich nie jemand angemeldet hat, im Tab "Deaktivierte Konten", sobald sie inaktiv sind, gleich ob von Hand mit "Status ändern" oder automatisch deaktiviert. Die Tabs "Konten ohne Aktivität" und "Bereit zu löschen" wählen nach der letzten Anmeldung aus und zeigen solche Konten deshalb nie. Der automatische Kontolebenszyklus erfasst sie trotzdem: Ist "Konten nach Inaktivität deaktivieren" eingeschaltet, deaktiviert er sie, gerechnet ab dem Erstellungsdatum des Kontos. Ist "Inaktive Konten löschen" eingeschaltet, löscht er sie, sobald sie so viele Tage inaktiv waren, wie das Feld "Anzahl Tage vor Löschung" angibt, gerechnet ab dem Inaktivierungsdatum. Wann die Löschung fällig ist, zeigt dann im Tab "Konto" des einzelnen Kontos das Feld "Tage bis Löschung".
 
-Auf allen drei Tabs schränkt der Filter "Inaktivierung" die Liste nach Zeitraum ein, entweder auf "Kontoablauf in den nächsten" oder auf "Inaktiv seit den letzten", je in Tagen, Wochen, Monaten oder Jahren.
+Auf allen drei Tabs lässt sich die Liste mit dem Filter "Inaktivierung" nach Zeitraum einschränken. Beim Öffnen eines Tabs ist der Filter ausgeblendet. Er erscheint nach einem Klick auf den Pfeil unter den Tabs, der beim Darüberfahren mit der Maus "Suchfilter einblenden" anzeigt. Im Filter wählen Sie eine der beiden Optionen, geben eine Zahl ein, wählen Tage, Wochen, Monate oder Jahre und klicken auf "Übernehmen":
+
+* "Kontoablauf in den nächsten" zeigt noch nicht deaktivierte Konten mit hinterlegtem Ablaufdatum, deren Deaktivierung in den gewählten Zeitraum fällt.
+* "Inaktiv seit den letzten" zeigt Konten, die im gewählten Zeitraum deaktiviert wurden.
 
 !!! info "Konfiguration des automatischen Kontolebenszyklus"
     Der automatische Kontolebenszyklus läuft in zwei Schritten: Deaktivierung und Löschung. Unabhängig davon deaktiviert der Kontoablauf ein Konto an seinem hinterlegten Ablaufdatum. Welche Fristen und Benachrichtigungen gelten, wird in der System-Administration festgelegt: `Administration > Lebenszyklen > Konto`<br>
     [Details zum automatischen Kontolebenszyklus](../administration/Life_cycles_-_Administration/Account_Lifecycle.de.md)
 
-![Drei Tabs Konten ohne Aktivität, Deaktivierte Konten und Bereit zu löschen, darunter der geöffnete Filter Inaktivierung](assets/delete_user_var2_step2_v1_de.png){ class="shadow lightbox" title="Ansicht Konten löschen in der Kontosuche" }
+![Drei Tabs Konten ohne Aktivität, Deaktivierte Konten und Bereit zu löschen, darunter der geöffnete Filter Inaktivierung](assets/delete_user_var2_step2_v2_de.png){ class="shadow lightbox" title="Ansicht Konten löschen in der Kontosuche · 2026.12.08" }
 
 **Schritt 3:**<br>
 Markieren Sie die zu löschenden Benutzer:innen in der Checkbox am Anfang der Zeile. Sobald mindestens 1 Person markiert ist, erscheint u.a. der Button "Konto löschen" über der Liste.
 
-![Markierte Zeile im Tab Deaktivierte Konten, darüber der Button Konto löschen neben Kontoeinstellungen ändern und Status ändern](assets/delete_user_var2_step3_v1_de.png){ class="shadow lightbox" title="Ansicht Konten löschen in der Kontosuche" }
+![Markierte Zeile im Tab Deaktivierte Konten, darüber der Button Konto löschen neben Kontoeinstellungen ändern und Status ändern](assets/delete_user_var2_step3_v2_de.png){ class="shadow lightbox" title="Ansicht Konten löschen in der Kontosuche · 2026.12.08" }
 
 **Schritt 4:**<br>
 Nach Klick auf diesen Button erscheint nochmals eine Sicherheitsabfrage, die Sie bestätigen müssen.
