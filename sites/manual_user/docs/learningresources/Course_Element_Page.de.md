@@ -6,7 +6,7 @@ Name | Seite
 ---------|----------
 Icon | :o_icon_o_page_icon:
 Verfügbar seit | Release 18
-Funktionsgruppe | Wissensvermittlung
+Funktionsgruppe | [Wissensvermittlung](Course_Elements/Knowledge_Transfer/index.de.md)
 Verwendungszweck | Darstellung verschiedener Inhalte in einem blockbasierten Layout
 Bewertbar | nein
 Spezialität / Hinweis | Den blockbasierten Content Editor gibt es neben dem Kursbaustein Seite auch in der Lernressource Formular und in den Einträgen einer Mappe im Portfolio 2.0.
@@ -153,6 +153,7 @@ Beide Kursbausteine bringen eigene Inhalte als Seite in den Kurs. Die Tabelle ze
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Wissensvermittlung >](Course_Elements/Knowledge_Transfer/index.de.md)<br>
 [Mathematische Formel >](../basic_concepts/Math_formula.de.md)<br>
 [Fragenpool: Übersicht >](../area_modules/Question_Bank/index.de.md)<br>
 [Content Editor: Quiz und KI-Feedback >](../basic_concepts/Content_Editor/Editor_Quiz.de.md)<br>

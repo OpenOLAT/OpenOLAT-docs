@@ -6,7 +6,7 @@ Name | Page
 ---------|----------
 Icon | :o_icon_o_page_icon:
 Available since | Release 18
-Functional group | Knowledge transfer
+Functional group | [Knowledge transfer](Course_Elements/Knowledge_Transfer/index.md)
 Purpose | Display of different content in a block-based layout
 Assessable | no
 Specialty / Note | Besides the course element Page, the block-based Content Editor is also available in the learning resource Form and in the entries of a binder in Portfolio 2.0.
@@ -150,6 +150,7 @@ Both course elements bring your own content into the course as a page. The table
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Knowledge transfer >](Course_Elements/Knowledge_Transfer/index.md)<br>
 [Math formula >](../basic_concepts/Math_formula.md)<br>
 [Question Bank: Overview >](../area_modules/Question_Bank/index.md)<br>
 [Content Editor: Quiz and AI feedback >](../basic_concepts/Content_Editor/Editor_Quiz.md)<br>

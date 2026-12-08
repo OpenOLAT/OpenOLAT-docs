@@ -167,8 +167,6 @@ Another way to automatically close all discussions of a course element is to lim
 
 Coaches and owners can also archive the discussion topics as a .zip file via the corresponding button.
 
-![Button "Archive discussion topic" for a file dialog](assets/course_element_file_dialog_archivieren_v1_de.png){ class="shadow lightbox" title="Course element File dialog in the course view" }
-
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
