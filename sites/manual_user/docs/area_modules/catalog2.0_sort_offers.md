@@ -23,7 +23,7 @@ The order of the launchers (sections on the start page) is defined in the system
 
 The order can be set by clicking on the double arrows at the beginning of the lines.
 
-![Four launchers with double arrows in the Position column for re-ordering](assets/catalog20_sort_offers_startpage_launchers_v1_de.png){ class="shadow lightbox" title="Launch page tab of the catalog module" }
+![The double arrows in the Position column move a launcher up or down on the start page of the catalog](assets/catalog20_sort_offers_startpage_launchers_v2_en.png){ class="shadow lightbox" title="Launch page tab of the catalog module · 2026.12.09" }
 
 [To the top of the page ^](#catalog_sort)
 
@@ -53,7 +53,7 @@ The offers appear in random order.
 
 **Launcher type "Taxonomy level":**<br>
 A launcher of the type "Taxonomy level" does not show courses and learning resources directly. The taxonomy levels shown correspond to folders in which the courses and learning resources are found.<br>
-The offers are automatically selected based on the taxonomy and then listed alphabetically on a microsite that opens when you click on one of the taxonomy levels in a taxonomy launcher.
+The offers are automatically selected based on the taxonomy and then listed alphabetically on a microsite that opens when you click on one of the taxonomy levels in a launcher of the type "Taxonomy level".
 
 **Launcher type "Selected learning resources":**<br>
 The manually added learning resources can be sorted by clicking on the double arrows in front of the entries.
@@ -70,20 +70,20 @@ The manually added implementations can be sorted by clicking on the double arrow
 
 If a launcher is to display subcategories, a launcher of the "taxonomy level" type is used.
 
-![Launcher Course offerings with nine category tiles as sub-pages](assets/catalog20_sort_offers_microsites_taxonomy1_v1_de.png){ class="shadow lightbox" title="Start page of the catalog" }
+![The launcher of the type Taxonomy level shows its sub-pages as tiles in the order of the taxonomy levels](assets/catalog20_sort_offers_microsites_taxonomy1_v2_en.png){ class="shadow lightbox" title="Start page of the catalog · 2026.12.09" }
 
-The order of entries within the taxonomy launcher (order of subpages/categories in the catalog) is determined by the structure of the taxonomy. You therefore change it in the taxonomy, in the system administration under:<br>
+The order of entries within a launcher of the type "Taxonomy level" (order of subpages/categories in the catalog) is determined by the structure of the taxonomy. You therefore change it in the taxonomy, in the system administration under:<br>
 `Administration > Modules > Taxonomy > "Your taxonomy" > Tab "Levels"`
 
-Example: Taxonomy structure for the taxonomy launcher displayed above:
+Example: Taxonomy structure for the launcher displayed above:
 
-![Taxonomy levels of the catalog with the open row menu and the Edit option](assets/catalog20_sort_offers_microsites_taxonomy2_v1_de.png){ class="shadow lightbox" title="Levels tab of the taxonomy" }
+![The row menu of a taxonomy level opens the level for editing with Edit](assets/catalog20_sort_offers_microsites_taxonomy2_v2_en.png){ class="shadow lightbox" title="Levels tab of the taxonomy · 2026.12.09" }
 
-* Select the option to edit a taxonomy level from the 3 dots.<br>
-* In the "Metadata" tab, you will find the field for specifying the sorting order.<br>
-* The number specified here for the taxonomy also determines the position within the launcher. (In the example shown above: 0 = 1. Subpage/Category, 1 = 2. Subpage/Category, 2 = 3. Subpage/Category => third in the catalog)
+* In the row of the level, click the three dots and then "Edit".<br>
+* In the "Metadata" tab, the "Order" field specifies the sorting order.<br>
+* The number in the field "Order" of the level also determines the position within the launcher. The level with the smallest number comes first. With the same number, the name decides alphabetically, and levels without a number come last. In the example shown below, eAssessment carries the number 1 and appears second in the catalog.
 
-![The Sorting field with the value 2 determines the position of the sub-page](assets/catalog20_sort_offers_microsites_taxonomy3_v1_de.png){ class="shadow lightbox" title="Metadata tab of a taxonomy level" }
+![The Order field with the value 1 places the level eAssessment second in the launcher](assets/catalog20_sort_offers_microsites_taxonomy3_v2_en.png){ class="shadow lightbox" title="Metadata tab of a taxonomy level · 2026.12.09" }
 
 !!! info "Important"
 
@@ -100,14 +100,14 @@ Example: Taxonomy structure for the taxonomy launcher displayed above:
 
 ### Choosing the sort order {: #sorting_microsites_button}
 
-The sort button sits at the top right above the list of a category. It always carries the active criterion as its label, and the arrow symbol shows the direction. A click opens the list "Sorted by".
+The sort button sits at the top right above the list of a category. It has two parts. The left part names the active criterion, the arrow symbol shows the direction, and a click on it reverses the direction. The right part opens the menu. [:octicons-tag-16:{ title="from Release 21.2 (OO-9949)" }](https://track.frentix.com/issue/OO-9949){:target="_blank"}
 
-![Sort button Relevance and the open Sorted by list with all criteria](assets/catalog20_sort_offers_microsites_sort_button_v1_de.png){ class="shadow lightbox" title="Table view of a catalog category" }
+![The menu of the sort button lists Relevance above the separator line and below it all columns by which you can sort the offers](assets/catalog20_sort_offers_microsites_sort_button_v2_en.png){ class="shadow lightbox" title="Table view of a catalog category · 2026.12.09" }
 
-"Relevance" is available as well as all sortable columns of the list, among them "Time period" and "Time period desc.".
+At the top of the menu stands "Relevance". After the separator follow all sortable columns of the list, among them "Time period" and "Time period desc.". How the sort button works is described in [Working with tables](../basic_concepts/Table_Concept.md#sorting).
 
 !!! info "Important"
-    The sort button only appears when "Sorting by priority" is activated. Without this setting the list is sorted by title in ascending order and can only be re-sorted through the column titles. The section [Sorting by priority](#sorting_microsites_by_priority) describes the activation.
+    The sort button only appears when "Sorting by priority" is activated. Without this setting the list is sorted by title in ascending order and can only be re-sorted in the table view through the column titles. The section [Sorting by priority](#sorting_microsites_by_priority) describes the activation.
 
 !!! info "Module Time periods"
     The columns "Time period" and "Time period desc." appear in the list as soon as system administrators have switched on the "Time periods" module. The columns "Begin" and "End" are available regardless of it. [:octicons-tag-16:{ title="from Release 20.3.9 / 21.0.3 (OO-9295)" }](https://track.frentix.com/issue/OO-9295){:target="_blank"}<br>
@@ -139,9 +139,9 @@ System administrators activate "Sorting by priority" in the system administratio
 
 The sort button then appears at the top right above a list. Its default criterion is "Relevance".
 
-![Sort button with the default criterion Relevance above an offer list](assets/catalog20_sort_offers_microsites_button_relevance_v1_de.png){ class="shadow lightbox" title="Tile view of a catalog category" }
+![Unless you choose otherwise, the catalog sorts the offers by relevance, as the sort button above the list shows](assets/catalog20_sort_offers_microsites_button_relevance_v2_en.png){ class="shadow lightbox" title="Tile view of a catalog category · 2026.12.09" }
 
-When "Sorting by relevance" is selected, a multi-stage sorting takes place:<br>
+If the criterion "Relevance" is selected, the catalog sorts in several stages:<br>
 1. Criterion: Sorting by priority<br>
 2. Criterion: Sorting by start date<br>
 3. Criterion: Sorting by end date<br>
@@ -186,7 +186,7 @@ As a priority, you can select a preset boost value or enter your own boost value
 - Ultimate (boost value 4000)
 - Custom (your own boost value)
 
-![Priority selection High with the corresponding boost value 2000](assets/catalog20_sort_offers_microsites_boost_v1_de.png){ class="shadow lightbox" title="Dialog Change priority" }
+![Priority selection High with the corresponding boost value 2000](assets/catalog20_sort_offers_microsites_boost_v2_en.png){ class="shadow lightbox" title="Dialog Change priority · 2026.12.09" }
 
 !!! info "Important"
 
@@ -200,10 +200,14 @@ As a priority, you can select a preset boost value or enter your own boost value
 
 ## Further information {: #further_information}
 
+**Mentioned on this page**<br>
 [How do I present my courses in the OpenOlat catalog? >](../../manual_how-to/catalog/catalog.md)<br>
 [Module Catalog >](../../manual_admin/administration/Modules_Catalog_2.0.md)<br>
 [Module Time periods >](../../manual_admin/administration/Modules_Time_Period.md)<br>
 [Course Planner: Implementations >](Course_Planner_Implementations.md)<br>
+[Working with tables >](../basic_concepts/Table_Concept.md)
+
+**Further reading**<br>
 [Catalog 2.0 - Offers >](../../manual_user/area_modules/catalog2.0_angebote.md)<br>
 [Catalog 2.0 - Design >](../../manual_user/area_modules/catalog2.0_design.md)<br>
 [Externally available catalog >](../../manual_user/area_modules/catalog2.0_web.md)

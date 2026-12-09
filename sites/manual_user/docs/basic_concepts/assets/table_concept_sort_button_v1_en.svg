@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="470" viewBox="0 0 940 470" role="img" aria-label="Structure of the two-part sort button and its menu">
+  <rect x="0" y="0" width="940" height="470" fill="#FFFFFF"/>
+  <text x="30" y="40" font-family="'Roboto', sans-serif" font-size="20" font-weight="700" fill="#342C24">The two-part sort button</text>
+  <text x="30" y="64" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">At the top right above every list that offers sort criteria and has entries</text>
+
+  <!-- split button -->
+  <rect x="60" y="96" width="150" height="40" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="2"/>
+  <path d="M80 126 L80 106 M74 112 L80 105 L86 112" stroke="#126365" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="96" y="122" font-family="'Roboto', sans-serif" font-size="15" fill="#2D2926">Title</text>
+  <rect x="210" y="96" width="44" height="40" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="2"/>
+  <path d="M224 111 L232 120 L240 111" stroke="#126365" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- callout left part -->
+  <path d="M135 96 L135 84 L300 84" stroke="#0F5456" stroke-width="1.5" fill="none"/>
+  <!-- callouts right column -->
+  <rect x="330" y="80" width="580" height="62" rx="10" fill="rgba(18, 99, 101, 0.12)"/>
+  <text x="346" y="104" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">Left part: active criterion and direction</text>
+  <text x="346" y="126" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">The arrow symbol shows ascending or descending. A click reverses the direction.</text>
+  <path d="M300 84 L330 100" stroke="#0F5456" stroke-width="1.5" fill="none"/>
+
+  <rect x="330" y="156" width="580" height="62" rx="10" fill="rgba(18, 99, 101, 0.12)"/>
+  <text x="346" y="180" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">Right part (tooltip "Sort table")</text>
+  <text x="346" y="202" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Opens the menu with all criteria of the list.</text>
+  <path d="M254 116 L290 116 L290 186 L330 186" stroke="#0F5456" stroke-width="1.5" fill="none"/>
+
+  <!-- dropdown menu -->
+  <rect x="60" y="150" width="194" height="290" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="74" y="174" font-family="'Roboto', sans-serif" font-size="11" font-weight="700" fill="#126365">SECTION 1</text>
+  <text x="96" y="198" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Relevance</text>
+  <text x="96" y="224" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Last visited</text>
+  <line x1="70" y1="242" x2="244" y2="242" stroke="#8F1F40" stroke-width="2" stroke-dasharray="5 3"/>
+  <text x="74" y="266" font-family="'Roboto', sans-serif" font-size="11" font-weight="700" fill="#126365">SECTION 2</text>
+  <rect x="66" y="276" width="182" height="30" rx="6" fill="rgba(18, 99, 101, 0.12)"/>
+  <path d="M80 300 L80 284 M75 289 L80 283 L85 289" stroke="#126365" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="96" y="296" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#2D2926">Title</text>
+  <text x="96" y="330" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Begin</text>
+  <text x="96" y="356" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">End</text>
+  <text x="96" y="382" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Time period</text>
+  <text x="96" y="408" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">...</text>
+
+  <rect x="330" y="232" width="580" height="62" rx="10" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="346" y="256" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">Section 1, above the separator line</text>
+  <text x="346" y="278" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Criteria of the list that do not correspond to a column, such as "Relevance"</text>
+  <path d="M254 210 L300 210 L300 262 L330 262" stroke="#0F5456" stroke-width="1.5" fill="none"/>
+
+  <rect x="330" y="308" width="580" height="62" rx="10" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="346" y="332" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">Section 2, below the separator line</text>
+  <text x="346" y="354" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">All sortable columns of the list. The active criterion carries the arrow.</text>
+  <path d="M254 330 L330 338" stroke="#0F5456" stroke-width="1.5" fill="none"/>
+
+  <rect x="330" y="384" width="580" height="62" rx="10" fill="#F2AF40"/>
+  <text x="346" y="408" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#2D2926">Click in the menu</text>
+  <text x="346" y="430" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Other criterion: sort in ascending order. Active criterion: reverse the direction.</text>
+</svg>

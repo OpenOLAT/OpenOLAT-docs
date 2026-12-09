@@ -53,7 +53,7 @@ Die Angebote erscheinen in zufälliger Reihenfolge.
 
 **Launchertyp "Taxonomieebene":**<br>
 Ein Launcher vom Typ "Taxonomieebene" zeigt keine Kurse und Lernressourcen direkt. Die angezeigten Taxonomieebenen entsprechen Ordnern, in denen erst die Kurse und Lernressourcen zu finden sind.<br>
-Die Angebote werden nach der Taxonomie automatisch ausgewählt und dann alphabetisch geordnet in einer Microsite aufgelistet, die sich beim Klick auf eine der Taxonomieebenen in einem Taxonomie-Launcher öffnet.
+Die Angebote werden nach der Taxonomie automatisch ausgewählt und dann alphabetisch geordnet in einer Microsite aufgelistet, die sich beim Klick auf eine der Taxonomieebenen in einem Launcher vom Typ "Taxonomieebene" öffnet.
 
 **Launchertyp "Ausgewählte Lernressourcen":**<br>
 Die manuell hinzugefügten Lernressourcen können durch Klick auf Doppelpfeile vor den Einträgen geordnet werden.
@@ -70,20 +70,20 @@ Die manuell hinzugefügten Durchführungen können durch Klick auf Doppelpfeile 
 
 Soll ein Launcher Unterkategorien anzeigen, wird ein Launcher vom Typ "Taxonomieebene" verwendet.
 
-![Launcher Kursangebote mit neun Kategorie-Kacheln als Unterseiten](assets/catalog20_sort_offers_microsites_taxonomy1_v1_de.png){ class="shadow lightbox" title="Startseite des Katalogs" }
+![Der Launcher vom Typ Taxonomieebene zeigt seine Unterseiten als Kacheln in der Reihenfolge der Taxonomieebenen](assets/catalog20_sort_offers_microsites_taxonomy1_v2_de.png){ class="shadow lightbox" title="Startseite des Katalogs · 2026.12.09" }
 
-Die Reihenfolge der Einträge innerhalb des Taxonomie-Launchers (Reihenfolge der Unterseiten/Kategorien im Katalog) bestimmt die Struktur der Taxonomie. Sie ändern sie deshalb in der Taxonomie, in der System-Administration unter:<br>
+Die Reihenfolge der Einträge innerhalb eines Launchers vom Typ "Taxonomieebene" (Reihenfolge der Unterseiten/Kategorien im Katalog) bestimmt die Struktur der Taxonomie. Sie ändern sie deshalb in der Taxonomie, in der System-Administration unter:<br>
 `Administration > Module > Taxonomie > "Ihre Taxonomie" > Tab "Ebenen"`
 
-Beispiel: Taxonomiestruktur für den vorstehend angezeigten Taxonomie-Launcher:
+Beispiel: Taxonomiestruktur für den vorstehend angezeigten Launcher:
 
-![Taxonomieebenen des Katalogs mit dem offenen Zeilenmenü und der Option Bearbeiten](assets/catalog20_sort_offers_microsites_taxonomy2_v1_de.png){ class="shadow lightbox" title="Tab Ebenen der Taxonomie" }
+![Über Bearbeiten im Zeilenmenü öffnen Sie eine Taxonomieebene zum Bearbeiten](assets/catalog20_sort_offers_microsites_taxonomy2_v2_de.png){ class="shadow lightbox" title="Tab Ebenen der Taxonomie · 2026.12.09" }
 
-* Wählen Sie unter den 3 Punkten die Option zum Bearbeiten einer Taxonomieebene.<br>
-* Im Tab "Metadaten" finden Sie das Feld zur Angabe der Sortierung.<br>
-* Die hier für die Taxonomie angegebene Zahl bestimmt auch die Position innerhalb des Launchers. (Im oben gezeigten Beispiel: 0 = 1. Unterseite/Kategorie, 1 = 2. Unterseite/Kategorie, 2 = 3. Unterseite/Kategorie => im Katalog an dritter Position)
+* Klicken Sie in der Zeile der Ebene auf die drei Punkte und dann auf "Bearbeiten".<br>
+* Im Tab "Metadaten" bestimmt das Feld "Sortierung" die Reihenfolge.<br>
+* Die Zahl im Feld "Sortierung" der Ebene bestimmt auch die Position innerhalb des Launchers. Die Ebene mit der kleinsten Zahl steht zuerst. Bei gleicher Zahl entscheidet der Name alphabetisch, Ebenen ohne Zahl stehen am Ende. Im unten gezeigten Beispiel trägt eAssessment die Zahl 1 und erscheint im Katalog an zweiter Stelle.
 
-![Feld Sortierung mit dem Wert 2 bestimmt die Position der Unterseite](assets/catalog20_sort_offers_microsites_taxonomy3_v1_de.png){ class="shadow lightbox" title="Tab Metadaten einer Taxonomieebene" }
+![Das Feld Sortierung mit dem Wert 1 setzt die Ebene eAssessment an die zweite Stelle im Launcher](assets/catalog20_sort_offers_microsites_taxonomy3_v2_de.png){ class="shadow lightbox" title="Tab Metadaten einer Taxonomieebene · 2026.12.09" }
 
 !!! info "Wichtig"
 
@@ -100,14 +100,14 @@ Beispiel: Taxonomiestruktur für den vorstehend angezeigten Taxonomie-Launcher:
 
 ### Sortierreihenfolge selbst wählen {: #sorting_microsites_button}
 
-Über der Liste einer Kategorie sitzt rechts oben der Sortier-Button. Er trägt immer das aktive Kriterium als Beschriftung, das Pfeilsymbol zeigt die Richtung. Ein Klick öffnet die Liste "Sortierreihenfolge".
+Über der Liste einer Kategorie sitzt rechts oben der Sortier-Button. Er hat zwei Teile. Der linke Teil nennt das aktive Kriterium, das Pfeilsymbol zeigt die Richtung, und ein Klick darauf kehrt die Richtung um. Der rechte Teil öffnet das Menü. [:octicons-tag-16:{ title="ab Release 21.2 (OO-9949)" }](https://track.frentix.com/issue/OO-9949){:target="_blank"}
 
-![Sortier-Button Relevanz und offene Liste Sortierreihenfolge mit allen Kriterien](assets/catalog20_sort_offers_microsites_sort_button_v1_de.png){ class="shadow lightbox" title="Tabellenansicht einer Katalogkategorie" }
+![Das Menü des Sortier-Buttons nennt über dem Trennstrich Relevanz, darunter alle Spalten, nach denen Sie die Angebote sortieren können](assets/catalog20_sort_offers_microsites_sort_button_v2_de.png){ class="shadow lightbox" title="Tabellenansicht einer Katalogkategorie · 2026.12.09" }
 
-Zur Auswahl stehen "Relevanz" sowie alle sortierbaren Spalten der Liste, darunter "Zeitabschnitt" und "Zeitabschnitt Beschr.".
+Oben im Menü steht "Relevanz". Nach dem Trennstrich folgen alle sortierbaren Spalten der Liste, darunter "Zeitabschnitt" und "Zeitabschnitt Beschr.". Wie der Sortier-Button funktioniert, beschreibt [Mit Tabellen arbeiten](../basic_concepts/Table_Concept.de.md#sorting).
 
 !!! info "Wichtig"
-    Der Sortier-Button erscheint nur, wenn die "Sortierung nach Priorität" aktiviert ist. Ohne diese Einstellung ist die Liste fest nach dem Titel aufsteigend sortiert und lässt sich nur über die Spaltentitel umsortieren. Die Aktivierung beschreibt der Abschnitt [Sortierung nach Priorität](#sorting_microsites_by_priority).
+    Der Sortier-Button erscheint nur, wenn die "Sortierung nach Priorität" aktiviert ist. Ohne diese Einstellung ist die Liste fest nach dem Titel aufsteigend sortiert und lässt sich nur in der Tabellenansicht über die Spaltentitel umsortieren. Die Aktivierung beschreibt der Abschnitt [Sortierung nach Priorität](#sorting_microsites_by_priority).
 
 !!! info "Modul Zeitabschnitte"
     Die Spalten "Zeitabschnitt" und "Zeitabschnitt Beschr." erscheinen in der Liste, sobald Systemadministrator:innen das Modul "Zeitabschnitte" eingeschaltet haben. Die Spalten "Beginn" und "Ende" stehen unabhängig davon zur Verfügung. [:octicons-tag-16:{ title="ab Release 20.3.9 / 21.0.3 (OO-9295)" }](https://track.frentix.com/issue/OO-9295){:target="_blank"}<br>
@@ -139,9 +139,9 @@ Die "Sortierung nach Priorität" aktivieren Systemadministrator:innen in der Sys
 
 Danach erscheint der Sortier-Button rechts oben über einer Auflistung. Sein Standardkriterium ist "Relevanz".
 
-![Sortier-Button mit dem Standardkriterium Relevanz über einer Angebotsliste](assets/catalog20_sort_offers_microsites_button_relevance_v1_de.png){ class="shadow lightbox" title="Kachelansicht einer Katalogkategorie" }
+![Ohne eigene Wahl sortiert der Katalog die Angebote nach Relevanz, das zeigt der Sortier-Button über der Liste](assets/catalog20_sort_offers_microsites_button_relevance_v2_de.png){ class="shadow lightbox" title="Kachelansicht einer Katalogkategorie · 2026.12.09" }
 
-Bei gewählter "Sortierung nach Relevanz" findet eine mehrstufige Sortierung statt:<br>
+Ist das Kriterium "Relevanz" gewählt, sortiert der Katalog in mehreren Stufen:<br>
 1. Kriterium: Sortierung nach Priorität<br>
 2. Kriterium: Sortierung nach Beginndatum<br>
 3. Kriterium: Sortierung nach Enddatum<br>
@@ -201,10 +201,14 @@ Je höher der Boost-Wert, umso weiter vorne wird ein Angebot im Katalog angezeig
 
 ## Weiterführende Informationen {: #further_information}
 
+**Auf dieser Seite erwähnt**<br>
 [Wie zeige ich meine Kurse im OpenOlat-Katalog? >](../../manual_how-to/catalog/catalog.de.md)<br>
 [Modul Katalog >](../../manual_admin/administration/Modules_Catalog_2.0.de.md)<br>
 [Modul Zeitabschnitte >](../../manual_admin/administration/Modules_Time_Period.de.md)<br>
 [Course Planner: Durchführungen >](Course_Planner_Implementations.de.md)<br>
+[Mit Tabellen arbeiten >](../basic_concepts/Table_Concept.de.md)
+
+**Weiterführend**<br>
 [Katalog 2.0 - Angebote >](../../manual_user/area_modules/catalog2.0_angebote.de.md)<br>
 [Katalog 2.0 - Design >](../../manual_user/area_modules/catalog2.0_design.de.md)<br>
 [Extern verfügbarer Katalog >](../../manual_user/area_modules/catalog2.0_web.de.md)

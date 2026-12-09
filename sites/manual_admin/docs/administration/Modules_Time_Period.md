@@ -16,13 +16,13 @@ Specialty / Note | On instances operated by frentix, the default setting may dif
 
 ## Time periods help with filtering and sorting [:octicons-tag-16:{ title="from Release 20.3 (OO-9218)" }](https://track.frentix.com/issue/OO-9218){:target="_blank"}
 
-![Switch Module Time periods set to On, button Add time period, tabs All, Relevant, Default and Past, list with begin, end, default mark and number of uses](assets/Modules_Time_Period_v2_de.png){ class="shadow lightbox" title="Time periods page in the Modules menu" }
+![With the switch Module Time periods on, you add time periods and see in the #Uses column how many learning resources use each one, the tabs All, Relevant, Default and Past restrict the list](assets/Modules_Time_Period_v3_en.png){ class="shadow lightbox" title="Time periods page in the Modules menu · 2026.12.09" }
 
 The "#Uses" column shows how many learning resources use the time period. Use the tabs "All", "Relevant", "Default" and "Past" to restrict the list.
 
 The time periods appear in the course lists as the column "Time period" and can be sorted there, for example in the [Authoring area](../../manual_user/area_modules/Authoring/index.md):
 
-![Time period column sorted in ascending order, the sort button carries the same criterion, next to it the columns Begin and End](assets/Modules_Time_Period_authoring_filter_v1_en.png){ class="shadow lightbox" title="Search tab in the Authoring area" }
+![A click on the column title Time period sorts the courses by time period, and the sort button takes over the same criterion; next to it are the columns Begin and End](assets/Modules_Time_Period_authoring_filter_v2_en.png){ class="shadow lightbox" title="Search form tab in Authoring · 2026.12.09" }
 
 
 ## Switching the module on and off [:octicons-tag-16:{ title="from Release 20.1 (OO-8545)" }](https://track.frentix.com/issue/OO-8545){:target="_blank"} {: #module_switch}
@@ -47,7 +47,7 @@ As long as a learning resource uses a time period, the module cannot be switched
 
 Click "Add time period" to create a time period. Use the pencil symbol in the row to edit an existing time period.
 
-![Time period field with the mandatory asterisk, Description without one, plus Begin, End and the switch Set as default for courses](assets/Modules_Time_Period_edit_v1_de.png){ class="shadow lightbox" title="Dialog Add time period" }
+![Time period field with the mandatory asterisk, Description without one, plus Begin, End and the switch Set as default for courses](assets/Modules_Time_Period_edit_v2_en.png){ class="shadow lightbox" title="Dialog Add time period · 2026.12.09" }
 
 The dialog contains the following fields:
 

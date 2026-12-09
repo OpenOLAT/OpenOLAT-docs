@@ -53,7 +53,7 @@ The "My courses" tab shows courses only. There, this step is not needed.
 
 The Excel list created in step 5 contains the lines in the same order as they are displayed in OpenOlat. Therefore, prepare the list in OpenOlat accordingly.
 
-Click on the column titles to sort the displayed list in ascending or descending order. Alternatively, choose the sort criterion with the sort button at the top right above the list. It shows the active criterion, for example "Title of learning resource".
+Click on the column titles to sort the displayed list in ascending or descending order. Alternatively, choose the sort criterion with the sort button at the top right above the list: Its right part opens the menu with all criteria. The left part shows the active criterion, for example "Title of learning resource", and a click on it reverses the direction. More on this under [Working with tables](../../manual_user/basic_concepts/Table_Concept.md#sorting).
 
 If you require a different sorting, it may help to show additional columns and sort by them. To show additional columns, click on the cogwheel icon "Customize columns" at the top right above the list.
 
@@ -71,11 +71,11 @@ Click on the "Download" button (icon with an arrow pointing down) at the top rig
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[How do I create my first OpenOlat course? >](../my_first_course/my_first_course.md)
+[How do I create my first OpenOlat course? >](../my_first_course/my_first_course.md)<br>
+[Working with tables >](../../manual_user/basic_concepts/Table_Concept.md)
 
 **Further reading**<br>
 [Authoring - Overview >](../../manual_user/area_modules/Authoring/index.md)<br>
-[Working with tables >](../../manual_user/basic_concepts/Table_Concept.md)<br>
 [Delete (a course or learning resource) >](../../manual_user/learningresources/Course_Delete.md)
 
 [To the top of the page ^](#course_list)

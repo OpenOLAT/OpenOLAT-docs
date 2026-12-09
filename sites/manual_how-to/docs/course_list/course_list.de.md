@@ -36,7 +36,7 @@ Kurse im Papierkorb stehen im Tab "Gelöscht".
 
 ![Tabs Favoriten, Meine Kurse, Meine Einträge, Suche und Gelöscht sowie das Suchfeld darunter markiert](assets/course_list_tabs_v1_de.png){ class="shadow lightbox" title="Tab Suche im Autorenbereich" }
 
-[zum Seitenanfang ^](#course_list)
+[Zum Seitenanfang ^](#course_list)
 
 ## Schritt 3: Filtern der Suchergebnisse {: #filter_results}
 
@@ -47,17 +47,17 @@ Der Tab "Meine Kurse" zeigt ausschliesslich Kurse. Dort entfällt dieser Schritt
 
 ![Geöffneter Filter Typ mit angekreuztem Eintrag Kurs, darunter der Button Übernehmen](assets/course_list_filter_typ_v1_de.png){ class="shadow lightbox" title="Filter Typ im Autorenbereich" }
 
-[zum Seitenanfang ^](#course_list)
+[Zum Seitenanfang ^](#course_list)
 
 ## Schritt 4: Reihenfolge festlegen {: #set_order}
 
 Die im Schritt 5 erzeugte Excel-Liste enthält die Zeilen in der gleichen Reihenfolge, wie sie in OpenOlat angezeigt werden. Bereiten Sie deshalb die Liste in OpenOlat entsprechend vor.
 
-Klicken Sie auf die Spaltentitel, um die angezeigte Liste auf- oder absteigend zu sortieren. Alternativ wählen Sie das Sortierkriterium über den Sortier-Button rechts oben über der Liste. Er zeigt das aktive Kriterium an, etwa "Titel der Lernressource".
+Klicken Sie auf die Spaltentitel, um die angezeigte Liste auf- oder absteigend zu sortieren. Alternativ wählen Sie das Sortierkriterium über den Sortier-Button rechts oben über der Liste: Sein rechter Teil öffnet das Menü mit allen Kriterien. Der linke Teil zeigt das aktive Kriterium an, etwa "Titel der Lernressource", und ein Klick darauf kehrt die Richtung um. Mehr dazu unter [Mit Tabellen arbeiten](../../manual_user/basic_concepts/Table_Concept.de.md#sorting).
 
 Wenn Sie eine andere Sortierung benötigen, hilft es Ihnen vielleicht, weitere Spalten einzublenden und nach diesen zu sortieren. Für das Einblenden weiterer Spalten klicken Sie auf das Zahnrad-Symbol "Spalten auswählen" rechts oben über der Liste.
 
-[zum Seitenanfang ^](#course_list)
+[Zum Seitenanfang ^](#course_list)
 
 ## Schritt 5: Erstellen einer Excel-Liste {: #create_list}
 
@@ -65,17 +65,17 @@ Klicken Sie auf den Button "Herunterladen" (Symbol mit Pfeil nach unten) rechts 
 
 ![Nach Typ Kurs gefilterte Liste, rechts oben über der Liste der Button Herunterladen markiert](assets/course_list_download_v1_de.png){ class="shadow lightbox" title="Gefilterte Kursliste im Autorenbereich" }
 
-[zum Seitenanfang ^](#course_list)
+[Zum Seitenanfang ^](#course_list)
 
 
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
-[Wie erstelle ich meinen ersten OpenOlat-Kurs? >](../my_first_course/my_first_course.de.md)
+[Wie erstelle ich meinen ersten OpenOlat-Kurs? >](../my_first_course/my_first_course.de.md)<br>
+[Mit Tabellen arbeiten >](../../manual_user/basic_concepts/Table_Concept.de.md)
 
 **Weiterführend**<br>
 [Autorenbereich - Übersicht >](../../manual_user/area_modules/Authoring/index.de.md)<br>
-[Mit Tabellen arbeiten >](../../manual_user/basic_concepts/Table_Concept.de.md)<br>
 [Löschen (eines Kurses/einer Lernressource) >](../../manual_user/learningresources/Course_Delete.de.md)
 
-[zum Seitenanfang ^](#course_list)
+[Zum Seitenanfang ^](#course_list)

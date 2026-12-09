@@ -234,7 +234,7 @@ Via "More..." you show further filters:
 * "Source": a search text in the source details of citations and images
 * "Platform": the video portal that a video via URL comes from
 
-OpenOlat remembers which filters you have shown. They are back in the filter bar on your next visit. That is why the images on this page already show "Shared with" and "Without creator" directly in the bar.
+OpenOlat remembers which filters you have shown, as in all lists that save your settings (see [Working with tables](../Table_Concept.md#add_filters)). They are back in the filter bar on your next visit. That is why the images on this page already show "Shared with" and "Without creator" directly in the bar.
 
 In "My Media Center" and in the dialog "Media Center", the tab "Search form" is on the far right. There you search the title and description of all media items via a large search field, regardless of the tab selected before, and the filters are already expanded. The search field "Enter search term" above the list, by contrast, only searches the media items of the selected tab, for example in "My media".
 
@@ -293,7 +293,8 @@ You cannot add media items in the media management, the "Add media file" button 
 [Delete user >](../../../manual_admin/usermanagement/Delete_User.md)<br>
 [Files and folders >](../../../manual_admin/administration/Files_and_Folders.md)<br>
 [Manage user settings >](../../../manual_admin/usermanagement/Configure_User.md)<br>
-[User tools: Portfolio 2.0 >](../../personal_menu/Portfolio/index.md)
+[User tools: Portfolio 2.0 >](../../personal_menu/Portfolio/index.md)<br>
+[Working with tables >](../Table_Concept.md)
 
 **Further reading**<br>
 [User tools: Media Center >](../../personal_menu/Media_Center.md)<br>

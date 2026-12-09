@@ -20,7 +20,7 @@ On a new installation, Catalog V2 is preset, and Catalog V1 including its catalo
 
 If [Catalog V2](#config_catalog_v2) is activated, additional settings appear: under "Taxonomy", the [taxonomies](Modules_Taxonomy.md) of the catalog as links (you select them in the [Learning resource module](Modules_Learning_Resource.md#taxonomy)), the option "Taxonomy editable by" with the role Learning resource manager, the switch "Sorting by priority" and the switch [Web catalog](#config_web-catalog).
 
-The switch "Sorting by priority" adds a sort button to the lists of the catalog. Its default criterion "Relevance" orders the offers first by their priority, then by start date, end date and title. The page [Catalog 2.0 - Sorting/order](../../manual_user/area_modules/catalog2.0_sort_offers.md#sorting_microsites_by_priority) describes the effect. [:octicons-tag-16:{ title="from Release 20.2 (OO-9039)" }](https://track.frentix.com/issue/OO-9039)
+The switch "Sorting by priority" adds the sort button to the lists of the catalog, as described in [Working with tables](../../manual_user/basic_concepts/Table_Concept.md#sorting). Its default criterion "Relevance" orders the offers first by their priority, then by start date, end date and title. The page [Catalog 2.0 - Sorting/order](../../manual_user/area_modules/catalog2.0_sort_offers.md#sorting_microsites_by_priority) describes the effect. [:octicons-tag-16:{ title="from Release 20.2 (OO-9039)" }](https://track.frentix.com/issue/OO-9039)
 
 ![Highlighted switch Sorting by priority with Catalog V2 active, web catalog switched on](assets/modules_catalog_tab_settings_v2_en.png){ class="shadow lightbox" title="Settings tab in the Catalog module" }
 
@@ -225,10 +225,12 @@ You enter the name of your organisation for the page titles of the web catalog i
 [Catalog 2.0 - Sorting/order >](../../manual_user/area_modules/catalog2.0_sort_offers.md)<br>
 [Sites and modules >](../../manual_user/area_modules/index.md)<br>
 [Roles and Rights: Which roles are available? >](../../manual_user/basic_concepts/Roles/index.md)<br>
-[Module SEO / OAI-PMH metadata >](Modules_OAI.md)
+[Module SEO / OAI-PMH metadata >](Modules_OAI.md)<br>
+[Module Learning resource >](Modules_Learning_Resource.md)<br>
+[Catalog 2.0 - Offers >](../../manual_user/area_modules/catalog2.0_angebote.md)<br>
+[Working with tables >](../../manual_user/basic_concepts/Table_Concept.md)
 
 **Further reading**<br>
-[Module Learning resource >](Modules_Learning_Resource.md)<br>
 [Modules: Overview >](Modules/index.md)
 
 [To the top of the page ^](#modul_catalog)

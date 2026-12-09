@@ -27,7 +27,7 @@ In the folder view, the [bread-crumb navigation](../../learningresources/Design_
 
 ## Tile or table view {: #display}
 
-How much you see about each file, you choose on the right above the list with two icons. To the left of them, you define how the list is sorted, for example by "Title". The left icon with the four squares opens the tile view (on hover "List view"). It is preset and shows each file as a tile with a preview image or icon. The 3-dot menu of a tile is below the preview image, to the right of the title. The tile view shows no checkboxes for selecting; for [mass actions](Folder_Files.md#bulk_actions), switch to the table view. The right icon opens the table view (on hover "Table view"). It shows the entries in columns, for example with type, size and "File status". Which columns appear, you choose in the table view using the gear. OpenOlat remembers your choice.
+How much you see about each file, you choose on the right above the list with two icons. To the left of them is the sort button. Its left part shows how the list is sorted, for example by "Title", and a click on it reverses the direction. Its right part opens the menu with all sort criteria, see [Working with tables](../Table_Concept.md#sorting). The left icon with the four squares opens the tile view (on hover "List view"). It is preset and shows each file as a tile with a preview image or icon. The 3-dot menu of a tile is below the preview image, to the right of the title. The tile view shows no checkboxes for selecting; for [mass actions](Folder_Files.md#bulk_actions), switch to the table view. The right icon opens the table view (on hover "Table view"). It shows the entries in columns, for example with type, size and "File status". Which columns appear, you choose in the table view using the gear. OpenOlat remembers your choice.
 
 
 ## Search [:octicons-tag-16:{ title="from Release 19.0 (OO-7552)" }](https://track.frentix.com/issue/OO-7552){:target="_blank"} {: #search}
@@ -57,7 +57,8 @@ A newly uploaded file first has the label "New". This way you find it again imme
 **Mentioned on this page**<br>
 [Folder concept >](index.md)<br>
 [Files in folders >](Folder_Files.md)<br>
-[Design possibilities of courses and course elements >](../../learningresources/Design_possibilities_of_courses_and_course_elements.md)
+[Design possibilities of courses and course elements >](../../learningresources/Design_possibilities_of_courses_and_course_elements.md)<br>
+[Working with tables >](../Table_Concept.md)
 
 **Further reading**<br>
 [Trash >](Folder_Trash.md)<br>

@@ -19,7 +19,7 @@ With the Course Planner, an extended, general course planning function is integr
 
 ## Where are products used? {: #usage_of_products}
 
-Products are used in **Course Planner** to plan an educational program with several courses and learning resources ("course package"). A product can then be offered in several implementations on different dates.
+Products are used in the Course Planner to plan an educational program with several courses and learning resources ("course package"). A product can then be offered in several implementations on different dates.
 
 The implementations of a product can be offered in the [catalog](../../manual_user/area_modules/catalog2.0_angebote.md).
 
@@ -52,7 +52,7 @@ After the activation, system administrators activate the module in the system ad
 
 To create a product, open the Course Planner and then the "Products" subsection. Course planners and administrators see the "Create product" button.
 
-![With the Create product button at the top right above the list you add a product, the table shows reference, organisation and the number of implementations by status per product](assets/course_planner_products2_v3_en.png){ class="shadow lightbox" title="Products page in the Course Planner · 2026.10.09" }
+![With the Create product button at the top right above the list you add a product, the table shows reference, organisation and the number of implementations by status per product](assets/course_planner_products2_v4_en.png){ class="shadow lightbox" title="Products page in the Course Planner · 2026.12.09" }
 
 ![Title, Reference and Organisation as mandatory fields, plus the Absences selection and the editor for the description](assets/course_planner_products3_v3_en.png){ class="shadow lightbox" title="Create product dialog · 2026.10.09" }
 
@@ -84,13 +84,16 @@ In this editor for the description, you can insert videos in addition to text, i
 
 ## Filter and sort the product overview [:octicons-tag-16:{ title="from Release 21.0 (OO-9398)" }](https://track.frentix.com/issue/OO-9398){:target="_blank"} {: #product_overview}
 
-The list of products is sorted by relevance: first products with ongoing implementations (Preparation, Provisional or Confirmed), then products with cancelled or finished implementations, and finally products without implementations. Within these groups, sorting is alphabetical. This keeps the currently relevant products at the top.
+The list of products is sorted by relevance: first products with ongoing implementations (Preparation, Provisional or Confirmed), then products with cancelled or finished implementations, and finally products without implementations. Within these groups, sorting is alphabetical. This keeps the currently relevant products at the top. You choose another criterion via the sort button, see [Working with tables](../basic_concepts/Table_Concept.md#sorting).
 
-With **"Save filter"**, frequently used filter combinations can be saved as your own preset and reused.
+A filter combination you need more often you save with "Save filter" as your own filter tab, see [Working with tables](../basic_concepts/Table_Concept.md#save_filter).
 
-Course planners work with the "All" view, which shows the active products. Administrators additionally have the predefined filters **"Active"** (selected by default) and **"Deleted"** available.
+Which filter tabs stand above the list depends on your role:
 
-![Tabs All, Active and Deleted, the Organisation and More filters on the left, the Save filter menu item and the sorting by relevance on the right](assets/course_planner_products_overview_filter_v1_en.png){ class="shadow lightbox" title="Product list in the Course Planner" }
+- **Course planners** see the tab "All". It shows all products that are not deleted.
+- **Administrators** see the tabs "All", "Active" and "Deleted". "Active" is preselected and shows the products that are not deleted. "Deleted" shows the deleted products. Unlike for course planners, "All" here also shows the deleted products. In the tab "All", administrators additionally filter via the filter "Status".
+
+![The Organisation and More... filters on the left, on the right the menu with Save filter above the sort button with the criterion Relevance](assets/course_planner_products_overview_filter_v2_en.png){ class="shadow lightbox" title="Products page in the Course Planner · 2026.12.09" }
 
 [To the top of the page ^](#products)
 
@@ -99,10 +102,10 @@ Course planners work with the "All" view, which shows the active products. Admin
 
 ## Overview tab of a product {: #tab_overview}
 
-When you open a product, the tab **Overview** shows three widgets, each limited to this product:
+When you open a product, the tab "Overview" shows three widgets, each limited to this product:
 
-- **Implementations**: the implementations of this product, with key figures as a preselection. **"Show all"** opens the complete list.
-- **Events**: the events of the current week from this product. The widget only appears if the module **Events and absences** is active system-wide.
+- **Implementations**: the implementations of this product, with key figures as a preselection. "Show all" opens the complete list.
+- **Events**: the events of the current week from this product. The widget only appears if the module "Events and absences" is active system-wide.
 - **To-do**: the open and overdue tasks of this product.
 
 How an overview page is structured, which controls the tiles have in common and how you arrange the tiles is described centrally: [Overview pages and widgets >](../basic_concepts/Dashboard_Concept.md)
@@ -130,15 +133,15 @@ You download an example file with one product and two implementations in the fir
 ## Settings in the courses of a product [:octicons-tag-16:{ title="from Release 20.0 (OO-8104)" }](https://track.frentix.com/issue/OO-8104){:target="_blank"} {: #course_settings}
 
 A product normally comprises several courses.
-In the settings of each course, the **Usage** field defines how the course is used. Three usages are available for a course:
+In the settings of each course, the field "Usage" defines how the course is used. Three usages are available for a course:
 
 * **Standalone**: independent learning resource with member management
 * **Use in Course Planner**: administered by the Course Planner, without standalone member management
 * **Template**: template for course content, without standalone member management
 
-The fourth usage **Embedding** (reusable learning resource, without standalone member management) is only available for learning resources other than courses.
+The fourth usage "Embedding" (reusable learning resource, without standalone member management) is only available for learning resources other than courses.
 
-If a course is managed via the Course Planner, the usage is **"Use in Course Planner"**. The course then has no independent member administration. In this case, the member administration takes place in the member administration of [Implementation](../../manual_how-to/course_planner_courses/course_planner_courses.md#add_members). The "Add course" dialog of an implementation only offers courses with this usage.
+If a course is managed via the Course Planner, the usage is "Use in Course Planner". The course then has no independent member administration. In this case, the member administration takes place in the member administration of [Implementation](../../manual_how-to/course_planner_courses/course_planner_courses.md#add_members). The "Add course" dialog of an implementation only offers courses with this usage.
 
 In the selected course you will find the usage under:<br>
 `Course > Administration > Settings > Tab "Share" > Section "Usage"`
@@ -158,6 +161,7 @@ If a course already has coaches or participants, its usage can no longer be chan
 **Mentioned on this page**<br>
 [Catalog 2.0 - Offers >](../../manual_user/area_modules/catalog2.0_angebote.md)<br>
 [Course Planner: Implementations >](../../manual_user/area_modules/Course_Planner_Implementations.md)<br>
+[Working with tables >](../basic_concepts/Table_Concept.md)<br>
 [Overview pages and widgets >](../basic_concepts/Dashboard_Concept.md)<br>
 [Course Planner: Import / Export >](Course_Planner_Import_Export/index.md)<br>
 [How do I plan and run a course in several implementations with the Course Planner? >](../../manual_how-to/course_planner_courses/course_planner_courses.md)

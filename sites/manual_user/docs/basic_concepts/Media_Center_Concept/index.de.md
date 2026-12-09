@@ -234,7 +234,7 @@ Mit den Filtern finden Sie die gesuchten Medien schnell. Dieselbe Filterleiste s
 * "Quelle": ein Suchtext in der Quellenangabe von Zitaten und Bildern
 * "Plattform": das Videoportal, aus dem ein Video per URL stammt
 
-OpenOlat merkt sich, welche Filter Sie eingeblendet haben. Sie stehen beim nächsten Besuch wieder in der Filterleiste. Deshalb zeigen die Bilder auf dieser Seite "Geteilt mit" und "Ohne Ersteller:in" schon direkt in der Leiste.
+OpenOlat merkt sich, welche Filter Sie eingeblendet haben, wie in allen Listen, die Ihre Einstellungen speichern (siehe [Mit Tabellen arbeiten](../Table_Concept.de.md#add_filters)). Sie stehen beim nächsten Besuch wieder in der Filterleiste. Deshalb zeigen die Bilder auf dieser Seite "Geteilt mit" und "Ohne Ersteller:in" schon direkt in der Leiste.
 
 In "Mein Media Center" und im Dialog "Media Center" steht ganz rechts der Tab "Suche". Dort durchsuchen Sie Titel und Beschreibung aller Medien über ein grosses Suchfeld, unabhängig vom zuvor gewählten Tab, und die Filter sind gleich aufgeklappt. Das Suchfeld "Suchbegriff eingeben" über der Liste sucht dagegen nur in den Medien des gewählten Tabs, etwa in "Meine Medien".
 
@@ -293,7 +293,8 @@ Medien hinzufügen können Sie in der Medienverwaltung nicht, der Button "Medien
 [Benutzer:in löschen >](../../../manual_admin/usermanagement/Delete_User.de.md)<br>
 [Dateien und Ordner >](../../../manual_admin/administration/Files_and_Folders.de.md)<br>
 [Kontoeinstellungen verwalten >](../../../manual_admin/usermanagement/Configure_User.de.md)<br>
-[Persönliche Werkzeuge: Portfolio 2.0 >](../../personal_menu/Portfolio/index.de.md)
+[Persönliche Werkzeuge: Portfolio 2.0 >](../../personal_menu/Portfolio/index.de.md)<br>
+[Mit Tabellen arbeiten >](../Table_Concept.de.md)
 
 **Weiterführend**<br>
 [Persönliche Werkzeuge: Das Media Center >](../../personal_menu/Media_Center.de.md)<br>

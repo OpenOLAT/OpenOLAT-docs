@@ -20,7 +20,7 @@ Bei einer neuen Installation ist der Katalog V2 voreingestellt, der Katalog V1 s
 
 Ist der [Katalog V2](#config_catalog_v2) aktiviert, erscheinen zusätzliche Einstellungen: unter "Taxonomie" die [Taxonomien](Modules_Taxonomy.de.md) des Katalogs als Links (gewählt werden sie im [Modul Lernressource](Modules_Learning_Resource.de.md#taxonomy)), die Option "Taxonomie bearbeitbar von" mit der Rolle Lernressourcenverwalter:in, der Schalter "Sortierung nach Priorität" und der Schalter [Web-Katalog](#config_web-catalog).
 
-Der Schalter "Sortierung nach Priorität" blendet in den Auflistungen des Katalogs einen Sortier-Button ein. Sein Standardkriterium "Relevanz" ordnet die Angebote zuerst nach ihrer Priorität, dann nach Beginndatum, Enddatum und Titel. Die Wirkung beschreibt die Seite [Katalog 2.0 - Sortierung/Reihenfolge](../../manual_user/area_modules/catalog2.0_sort_offers.de.md#sorting_microsites_by_priority). [:octicons-tag-16:{ title="ab Release 20.2 (OO-9039)" }](https://track.frentix.com/issue/OO-9039)
+Der Schalter "Sortierung nach Priorität" blendet in den Auflistungen des Katalogs den Sortier-Button ein, wie ihn [Mit Tabellen arbeiten](../../manual_user/basic_concepts/Table_Concept.de.md#sorting) beschreibt. Sein Standardkriterium "Relevanz" ordnet die Angebote zuerst nach ihrer Priorität, dann nach Beginndatum, Enddatum und Titel. Die Wirkung beschreibt die Seite [Katalog 2.0 - Sortierung/Reihenfolge](../../manual_user/area_modules/catalog2.0_sort_offers.de.md#sorting_microsites_by_priority). [:octicons-tag-16:{ title="ab Release 20.2 (OO-9039)" }](https://track.frentix.com/issue/OO-9039)
 
 ![Markierter Schalter Sortierung nach Priorität bei aktivem Katalog V2, Web-Katalog eingeschaltet](assets/modules_catalog_tab_settings_v2_de.png){ class="shadow lightbox" title="Tab Einstellungen im Modul Katalog" }
 
@@ -233,10 +233,12 @@ Den Namen Ihrer Organisation in den Seitentiteln des Web-Katalogs tragen Sie im 
 [Katalog 2.0 - Sortierung/Reihenfolge >](../../manual_user/area_modules/catalog2.0_sort_offers.de.md)<br>
 [Bereiche und Module >](../../manual_user/area_modules/index.de.md)<br>
 [Rollen und Rechte: Welche Rollen gibt es? >](../../manual_user/basic_concepts/Roles/index.de.md)<br>
-[Modul SEO / OAI-PMH Metadaten >](Modules_OAI.de.md)
+[Modul SEO / OAI-PMH Metadaten >](Modules_OAI.de.md)<br>
+[Modul Lernressource >](Modules_Learning_Resource.de.md)<br>
+[Katalog 2.0 - Angebote >](../../manual_user/area_modules/catalog2.0_angebote.de.md)<br>
+[Mit Tabellen arbeiten >](../../manual_user/basic_concepts/Table_Concept.de.md)
 
 **Weiterführend**<br>
-[Modul Lernressource >](Modules_Learning_Resource.de.md)<br>
 [Module: Übersicht >](Modules/index.de.md)
 
 [Zum Seitenanfang ^](#modul_catalog)

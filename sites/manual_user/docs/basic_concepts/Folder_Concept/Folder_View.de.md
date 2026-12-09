@@ -27,7 +27,7 @@ In der Ordneransicht zeigt die [Krümelnavigation](../../learningresources/Desig
 
 ## Kachel- oder Tabellenansicht {: #display}
 
-Wie viel Sie zu jeder Datei sehen, wählen Sie rechts über der Liste mit zwei Symbolen. Links davon legen Sie fest, wonach die Liste sortiert ist, zum Beispiel nach "Titel". Das linke Symbol mit den vier Quadraten öffnet die Kachelansicht (beim Darüberfahren "Listenansicht"). Sie ist voreingestellt und zeigt jede Datei als Kachel mit Vorschaubild oder Symbol. Das 3-Punkte-Menü einer Kachel steht unter dem Vorschaubild rechts neben dem Titel. Checkboxen zum Auswählen zeigt die Kachelansicht nicht; für [Massenaktionen](Folder_Files.de.md#bulk_actions) wechseln Sie in die Tabellenansicht. Das rechte Symbol öffnet die Tabellenansicht (beim Darüberfahren "Tabellenansicht"). Sie zeigt die Einträge in Spalten, zum Beispiel mit Typ, Grösse und "Dateistatus". Welche Spalten erscheinen, wählen Sie in der Tabellenansicht über das Zahnrad. OpenOlat merkt sich Ihre Wahl.
+Wie viel Sie zu jeder Datei sehen, wählen Sie rechts über der Liste mit zwei Symbolen. Links davon steht der Sortier-Button. Sein linker Teil zeigt, wonach die Liste sortiert ist, zum Beispiel nach "Titel", und ein Klick darauf kehrt die Richtung um. Sein rechter Teil öffnet das Menü mit allen Sortierkriterien, siehe [Mit Tabellen arbeiten](../Table_Concept.de.md#sorting). Das linke Symbol mit den vier Quadraten öffnet die Kachelansicht (beim Darüberfahren "Listenansicht"). Sie ist voreingestellt und zeigt jede Datei als Kachel mit Vorschaubild oder Symbol. Das 3-Punkte-Menü einer Kachel steht unter dem Vorschaubild rechts neben dem Titel. Checkboxen zum Auswählen zeigt die Kachelansicht nicht; für [Massenaktionen](Folder_Files.de.md#bulk_actions) wechseln Sie in die Tabellenansicht. Das rechte Symbol öffnet die Tabellenansicht (beim Darüberfahren "Tabellenansicht"). Sie zeigt die Einträge in Spalten, zum Beispiel mit Typ, Grösse und "Dateistatus". Welche Spalten erscheinen, wählen Sie in der Tabellenansicht über das Zahnrad. OpenOlat merkt sich Ihre Wahl.
 
 
 ## Suche [:octicons-tag-16:{ title="ab Release 19.0 (OO-7552)" }](https://track.frentix.com/issue/OO-7552){:target="_blank"} {: #search}
@@ -57,7 +57,8 @@ Eine neu hochgeladene Datei trägt zunächst das Label "Neu". So finden Sie sie 
 **Auf dieser Seite erwähnt**<br>
 [Ordnerkonzept >](index.de.md)<br>
 [Dateien in Ordner >](Folder_Files.de.md)<br>
-[Gestalterische Möglichkeiten von Kursen und Kursbausteinen >](../../learningresources/Design_possibilities_of_courses_and_course_elements.de.md)
+[Gestalterische Möglichkeiten von Kursen und Kursbausteinen >](../../learningresources/Design_possibilities_of_courses_and_course_elements.de.md)<br>
+[Mit Tabellen arbeiten >](../Table_Concept.de.md)
 
 **Weiterführend**<br>
 [Papierkorb >](Folder_Trash.de.md)<br>

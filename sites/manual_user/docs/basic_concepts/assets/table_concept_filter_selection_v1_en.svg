@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="400" viewBox="0 0 940 400" role="img" aria-label="Saved filter selection: added filters stay on the next visit and when switching tabs">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0F5456"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="940" height="400" fill="#FFFFFF"/>
+  <text x="30" y="40" font-family="'Roboto', sans-serif" font-size="20" font-weight="700" fill="#342C24">Added filters stay saved</text>
+  <text x="30" y="64" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Applies to lists that save your table settings (columns, sorting, custom filter tabs)</text>
+
+  <rect x="30" y="96" width="170" height="80" rx="10" fill="#126365"/>
+  <text x="115" y="128" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">"More..."</text>
+  <text x="115" y="152" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#FFFFFF">in the filter bar</text>
+
+  <rect x="250" y="96" width="190" height="80" rx="10" fill="#126365"/>
+  <text x="345" y="128" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Select filters</text>
+  <text x="345" y="152" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#FFFFFF">"Save" or "Reset"</text>
+
+  <rect x="490" y="96" width="190" height="80" rx="10" fill="#FFFFFF" stroke="#126365" stroke-width="2"/>
+  <text x="585" y="128" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#126365">Personal settings</text>
+  <text x="585" y="150" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#126365">of the list</text>
+
+  <rect x="730" y="80" width="180" height="62" rx="10" fill="#B2CF42"/>
+  <text x="820" y="106" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#2D2926">Next visit</text>
+  <text x="820" y="126" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Filters are back</text>
+
+  <rect x="730" y="154" width="180" height="62" rx="10" fill="#B2CF42"/>
+  <text x="820" y="180" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#2D2926">Tab switch</text>
+  <text x="820" y="200" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Filters stay visible</text>
+
+  <line x1="200" y1="136" x2="246" y2="136" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="440" y1="136" x2="486" y2="136" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <path d="M680 126 L705 126 L705 111 L726 111" stroke="#0F5456" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+  <path d="M680 146 L705 146 L705 185 L726 185" stroke="#0F5456" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+
+  <text x="490" y="200" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">What is saved is which filters</text>
+  <text x="490" y="216" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">are in the bar, not their values.</text>
+
+  <rect x="30" y="260" width="880" height="110" rx="10" fill="rgba(18, 99, 101, 0.12)"/>
+  <text x="50" y="290" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#342C24">For comparison, unchanged: "Save filter"</text>
+  <rect x="50" y="306" width="230" height="46" rx="8" fill="#FFFFFF" stroke="#11624F" stroke-width="1.5"/>
+  <text x="165" y="334" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Filters set with values</text>
+  <line x1="280" y1="329" x2="336" y2="329" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="340" y="306" width="230" height="46" rx="8" fill="#FFFFFF" stroke="#11624F" stroke-width="1.5"/>
+  <text x="455" y="334" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">"Save filter"</text>
+  <line x1="570" y1="329" x2="626" y2="329" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="630" y="306" width="260" height="46" rx="8" fill="#FFFFFF" stroke="#11624F" stroke-width="1.5"/>
+  <text x="760" y="334" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Custom filter tab with the values</text>
+</svg>

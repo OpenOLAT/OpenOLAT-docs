@@ -19,20 +19,24 @@ Learning resources in which you are a coach or owner are found in the "Coaching"
 !!! info "Important"
     If you are a participant in the same learning resource and at the same time a coach or owner, it appears in both places: under "My courses" and in the "Coaching" area.
 
-You can also filter your courses. In the tab "Active", the filters "Favourites", "Execution period", "Membership", "Result", "Author / owner" and "Implementation format" stand above the list. Under "Membership" you choose the role in which you are entered in the learning resource, for example "Booked as participant". Under "Result" you choose "Passed", "Not passed" or "No assessment". Via "More..." you show or hide individual filters. The small arrow below the filters ("Hide search filters") hides the filters and shows them again.
+You can also filter your courses. In the tab "Active", by default the filters "Favourites", "Execution period", "Membership", "Result", "Author / owner" and "Implementation format" stand above the list. Under "Membership" you choose the role in which you are entered in the learning resource, for example "Booked as participant". Under "Result" you choose "Passed", "Not passed" or "No assessment". Via "More..." you show or hide individual filters. The small arrow below the filters ("Hide search filters") hides the filters and shows them again.
 
-![Marked: menu with Save filter, arrow Hide search filters and gear Customize columns above the table](assets/courses_my_courses_filter_v2_en.png){ class="shadow lightbox" title="Tab Active in the My courses area · 2026.10.02" }
+![Marked: menu with Save filter, arrow Hide search filters and gear Customize columns above the table](assets/courses_my_courses_filter_v3_en.png){ class="shadow lightbox" title="Tab Active in the My courses area · 2026.12.09" }
 
 Filters can be combined. A combination you need more often you save via the menu with the three dots to the right of the filters: "Save filter". The saved filter appears under its name as an additional tab. You choose which columns the table shows via the gear "Customize columns" at the top right above the table.
 
-### Filter by execution period [:octicons-tag-16:{ title="from Release 20.3 (OO-9218)" }](https://track.frentix.com/issue/OO-9218)
+### Filter and sort by execution period [:octicons-tag-16:{ title="from Release 20.3 (OO-9218)" }](https://track.frentix.com/issue/OO-9218) {: #execution_period}
 
-The filter "Execution period" shows the courses whose execution period is "Current", "Upcoming" or "Finished". You can also choose the execution period as a sort criterion. To do so, click the button at the top right above the list and select the entry "Execution period" in the list "Sorted by". The same list offers further criteria, for example "Relevance", "Last visited", "Progress" or "Title". The button always carries the active criterion as its label, and the arrow symbol shows the direction.
+The filter "Execution period" shows the courses whose execution period is "Current", "Upcoming" or "Finished".
 
-![Marked sort button with the active criterion Execution period, below it the open Sorted by list](assets/courses_sort_order_v1_en.png){ class="shadow lightbox" title="My courses area in the Courses menu · 2026.10.02" }
+The sort button stands at the top right above the list. Its right part opens the menu: At the top of the menu stand the criteria of the list, after the separator the sortable columns. [:octicons-tag-16:{ title="from Release 21.2 (OO-9949)" }](https://track.frentix.com/issue/OO-9949)
+
+The menu has no criterion "Execution period" of its own. You sort by execution period via the columns "Begin" and "End": Select the column in the menu below the separator, or click its column title in the table view. The left part of the sort button then shows the column as the active criterion, and the arrow symbol shows the direction. A click on the left part reverses the direction. How the sort button works is described under [Working with tables](../basic_concepts/Table_Concept.md#sorting).
+
+![The left part of the sort button shows the active criterion Begin, the right part opens the menu: Most used, Newest and Relevance at the top, the sortable columns below the separator line](assets/courses_sort_order_v2_en.png){ class="shadow lightbox" title="Tab Active in the My courses area · 2026.12.09" }
 
 !!! info "Important"
-    Sorted by execution period, the list is chronological by the begin date and not alphabetical by the label. With the same begin date, it sorts alphabetically by the title. Courses without a begin date, including courses without an execution period, always appear at the end of the list.
+    Sorted by "Begin", the list is chronological by the begin date of the execution period, sorted by "End" by the end date. With the same date, it sorts alphabetically by the title. Courses without this date, including courses without an execution period, appear at the end of the list in both directions.
 
 A time period is not another word for the execution period, but a span such as a semester or quarter that system administrators set up centrally. Authors can choose it as the execution period of a course instead of entering a "Begin and end date". How system administrators manage the time periods is described on the page [Module Time periods](../../manual_admin/administration/Modules_Time_Period.md). How you filter your view is described under [Working with tables](../basic_concepts/Table_Concept.md).
 
@@ -42,7 +46,7 @@ The courses can be displayed in the table view or in the list view. In the table
 
 Use the search function to find all the learning resources you have access to. Enter a keyword or the course title and have the matching courses or learning resources displayed. If you do not know the exact spelling, use the asterisk `*` as a wildcard for any number of characters: `Blog*` finds courses whose title begins with "Blog", `ab*cd` courses whose title begins with "ab" and ends with "cd". If you put the search term in quotation marks, for example `"Blog"`, the search only finds courses whose title reads exactly like that.
 
-![Marked path Courses, My courses and Search, with a keyword, the active filter My resources and one hit as a tile](assets/courses_search_v2_en.png){ class="shadow lightbox" title="Tab Search in the My courses area · 2026.10.02" }
+![In the Search tab, a keyword and filters such as My resources and Status narrow down the hits, the sort button with the criterion Begin sorts the table](assets/courses_search_v3_en.png){ class="shadow lightbox" title="Tab Search in the My courses area · 2026.12.09" }
 
 In the tab "Search", the filters are already shown. Unlike in the tabs "Active" and "Finished", the filters "My resources" and "Status" are also available here. "My resources" limits the hits to learning resources in which you are a member. Under "Status" you choose "In preparation", "Active" or "Finished".
 
@@ -50,7 +54,7 @@ If you do not find a course, check whether an unwanted filter is still active, f
 
 Once you have found the course, you can also mark it as a favourite. To do this, click the flag symbol with the hint "Set bookmark": in the list view at the top right of the course row, in the table view in the first column. The empty flag with the red outline fills red, and the course appears in the tab "Favourites". A second click removes the bookmark again. On the info page of a course, the button "Set bookmark" serves the same purpose. The next time you log in, you will find the course directly in your favourites.
 
-![Marked flag symbols at the right of the row: empty for setting the bookmark, filled red for a marked favourite](assets/courses_bookmark_v1_en.png){ class="shadow lightbox" title="Tab Active in the My courses area · 2026.10.02" }
+![Marked flag symbols at the right of the row: empty for setting the bookmark, filled red for a marked favourite](assets/courses_bookmark_v2_en.png){ class="shadow lightbox" title="Tab Active in the My courses area · 2026.12.09" }
 
 ## Educational products
 
@@ -83,11 +87,14 @@ Owners open the course already in the status "Preparation", coaches from the sta
 
 ## Further information {: #further_information}
 
+**Mentioned on this page**<br>
 [Module Time periods >](../../manual_admin/administration/Modules_Time_Period.md)<br>
 [Working with tables >](../basic_concepts/Table_Concept.md)<br>
 [Course Planner: Overview >](../area_modules/Course_Planner/index.md)<br>
 [Module Course Planner >](../../manual_admin/administration/Modules_Course_Planner.md)<br>
-[Coaching - Educational products >](../area_modules/Coaching_Educational_Products.md)<br>
+[Coaching - Educational products >](../area_modules/Coaching_Educational_Products.md)
+
+**Further reading**<br>
 [Catalog 2.0: Overview >](../area_modules/catalog2.0/index.md)<br>
 [Coaching - Overview >](../area_modules/Coaching/index.md)
 

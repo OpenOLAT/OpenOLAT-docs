@@ -12,14 +12,14 @@ Im Kontext von Unternehmen wird statt von "Curriculum" öfter von (Bildungs-)"Pr
 
 Mit dem Course Planner ist in OpenOlat eine erweiterte, allgemeine Kursplanung integriert. 
 
-[zum Seitenanfang ^](#products)
+[Zum Seitenanfang ^](#products)
 
 ---
 
 
 ## Wo werden Produkte verwendet? {: #usage_of_products}
 
-Produkte werden im **Course Planner** für die Planung eines Bildungsgangs mit mehreren Kursen und Lernressourcen ("Kurspaket") verwendet. Ein Produkt kann dann in mehreren Durchführungen zu verschiedenen Terminen angeboten werden.    
+Produkte werden im Course Planner für die Planung eines Bildungsgangs mit mehreren Kursen und Lernressourcen ("Kurspaket") verwendet. Ein Produkt kann dann in mehreren Durchführungen zu verschiedenen Terminen angeboten werden.    
 
 Die Durchführungen eines Produkts können im [Katalog](../../manual_user/area_modules/catalog2.0_angebote.de.md) angeboten werden.
 
@@ -29,7 +29,7 @@ Kurse, die einem Produkt zugeordnet sind, erscheinen dort im Bereich "Bildungspr
 ![Unter dem Button Bildungsprodukte finden Teilnehmende die Kurse ihrer Durchführungen, als Favorit markierte Durchführungen stehen als eigene Buttons daneben](assets/course_planner_products_education_programs_v2_de.png){ class="shadow lightbox" title="Bereich Kurse · 2026.10.09" }
 
 
-[zum Seitenanfang ^](#products)
+[Zum Seitenanfang ^](#products)
 
 ---
 
@@ -46,7 +46,7 @@ Nach der Freischaltung aktivieren Systemadministrator:innen das Modul in der Sys
 `Administration > Module > Course Planner`
 
 
-[zum Seitenanfang ^](#products)
+[Zum Seitenanfang ^](#products)
 
 ---
 
@@ -55,7 +55,7 @@ Nach der Freischaltung aktivieren Systemadministrator:innen das Modul in der Sys
 
 Zum Erstellen eines Produkts öffnen Sie den Course Planner und dort den Unterbereich "Produkte". Den Button "Produkt erstellen" sehen Kursplaner:innen und Administrator:innen.
 
-![Mit dem Button Produkt erstellen rechts über der Liste legen Sie ein Produkt an, die Tabelle zeigt je Produkt Kennzeichen, Organisation und die Anzahl Durchführungen nach Status](assets/course_planner_products2_v3_de.png){ class="shadow lightbox" title="Seite Produkte im Course Planner · 2026.10.09" }
+![Mit dem Button Produkt erstellen rechts über der Liste legen Sie ein Produkt an, die Tabelle zeigt je Produkt Kennzeichen, Organisation und die Anzahl Durchführungen nach Status](assets/course_planner_products2_v4_de.png){ class="shadow lightbox" title="Seite Produkte im Course Planner · 2026.12.09" }
 
 ![Titel, Kennzeichen und Organisation als Pflichtfelder, dazu die Auswahl Absenzmanagement und der Editor für die Beschreibung](assets/course_planner_products3_v3_de.png){ class="shadow lightbox" title="Dialog Produkt erstellen · 2026.10.09" }
 
@@ -81,37 +81,40 @@ Mit der Auswahl "Ein" oder "Aus" bestimmen Sie, ob das Absenzmanagement für die
 In diesem Editor für die Beschreibung können Sie neben Text, Bildern und Links auch Videos einfügen oder direkt durch Klick auf den Mikrofon-Button ein Audio aufnehmen.
 
 
-[zum Seitenanfang ^](#products)
+[Zum Seitenanfang ^](#products)
 
 ---
 
 
 ## Produktübersicht filtern und sortieren [:octicons-tag-16:{ title="ab Release 21.0 (OO-9398)" }](https://track.frentix.com/issue/OO-9398){:target="_blank"} {: #product_overview}
 
-Die Liste der Produkte ist nach Relevanz sortiert: zuerst Produkte mit laufenden Durchführungen (in Vorbereitung, provisorisch oder bestätigt), danach Produkte mit abgebrochenen oder beendeten Durchführungen, zuletzt Produkte ohne Durchführungen. Innerhalb dieser Gruppen wird alphabetisch sortiert. So stehen die aktuell relevanten Produkte immer zuoberst.
+Die Liste der Produkte ist nach Relevanz sortiert: zuerst Produkte mit laufenden Durchführungen (in Vorbereitung, provisorisch oder bestätigt), danach Produkte mit abgebrochenen oder beendeten Durchführungen, zuletzt Produkte ohne Durchführungen. Innerhalb dieser Gruppen wird alphabetisch sortiert. So stehen die aktuell relevanten Produkte immer zuoberst. Ein anderes Kriterium wählen Sie über den Sortier-Button, siehe [Mit Tabellen arbeiten](../basic_concepts/Table_Concept.de.md#sorting).
 
-Mit **"Filter speichern"** können häufig verwendete Filterkombinationen als eigene Voreinstellung gespeichert und wiederverwendet werden.
+Eine Filterkombination, die Sie öfter brauchen, speichern Sie mit "Filter speichern" als eigenen Filter-Tab, siehe [Mit Tabellen arbeiten](../basic_concepts/Table_Concept.de.md#save_filter).
 
-Kursplaner:innen arbeiten mit der Ansicht "Alle", die die aktiven Produkte zeigt. Administrator:innen stehen zusätzlich die vordefinierten Filter **"Aktiv"** (standardmässig ausgewählt) und **"Gelöscht"** zur Verfügung.
+Welche Filter-Tabs über der Liste stehen, hängt von Ihrer Rolle ab:
 
-![Tabs Alle, Aktiv und Gelöscht, links die Filter Organisation und Mehr, rechts der Menüpunkt Filter speichern sowie die Sortierung nach Relevanz](assets/course_planner_products_overview_filter_v1_de.png){ class="shadow lightbox" title="Produktliste im Course Planner" }
+- **Kursplaner:innen** sehen den Tab "Alle". Er zeigt alle Produkte, die nicht gelöscht sind.
+- **Administrator:innen** sehen die Tabs "Alle", "Aktiv" und "Gelöscht". Vorausgewählt ist "Aktiv" mit den Produkten, die nicht gelöscht sind. "Gelöscht" zeigt die gelöschten Produkte. Anders als bei Kursplaner:innen zeigt "Alle" hier auch die gelöschten Produkte. Im Tab "Alle" filtern Administrator:innen zusätzlich über den Filter "Status".
 
-[zum Seitenanfang ^](#products)
+![Links die Filter Organisation und Mehr..., rechts das Menü mit Filter speichern über dem Sortier-Button mit dem Kriterium Relevanz](assets/course_planner_products_overview_filter_v2_de.png){ class="shadow lightbox" title="Seite Produkte im Course Planner · 2026.12.09" }
+
+[Zum Seitenanfang ^](#products)
 
 ---
 
 
 ## Tab Übersicht eines Produkts {: #tab_overview}
 
-Öffnen Sie ein Produkt, zeigt der Tab **Übersicht** drei Widgets, jeweils eingeschränkt auf dieses Produkt:
+Öffnen Sie ein Produkt, zeigt der Tab "Übersicht" drei Widgets, jeweils eingeschränkt auf dieses Produkt:
 
-- **Durchführungen**: die Durchführungen dieses Produkts, mit Kennzahlen als Vorauswahl. **"Alle anzeigen"** öffnet die vollständige Liste.
-- **Termine**: die Termine der laufenden Woche aus diesem Produkt. Das Widget erscheint nur, wenn das Modul **Termin- und Absenzenverwaltung** systemweit aktiv ist.
+- **Durchführungen**: die Durchführungen dieses Produkts, mit Kennzahlen als Vorauswahl. "Alle anzeigen" öffnet die vollständige Liste.
+- **Termine**: die Termine der laufenden Woche aus diesem Produkt. Das Widget erscheint nur, wenn das Modul "Termin- und Absenzenverwaltung" systemweit aktiv ist.
 - **To-do**: die offenen und überfälligen Aufgaben dieses Produkts.
 
 Wie eine Übersichtsseite aufgebaut ist, welche Bedienelemente die Kacheln gemeinsam haben und wie Sie die Kacheln anordnen, ist einmal zentral beschrieben: [Übersichtsseiten und Widgets >](../basic_concepts/Dashboard_Concept.de.md)
 
-[zum Seitenanfang ^](#products)
+[Zum Seitenanfang ^](#products)
 
 ---
 
@@ -126,7 +129,7 @@ Eine Beispieldatei mit einem Produkt und zwei Durchführungen laden Sie im erste
 
     Eine ausführliche Beschreibung finden Sie unter [Course Planner: Import / Export](Course_Planner_Import_Export/index.de.md).
 
-[zum Seitenanfang ^](#products)
+[Zum Seitenanfang ^](#products)
 
 ---
 
@@ -134,15 +137,15 @@ Eine Beispieldatei mit einem Produkt und zwei Durchführungen laden Sie im erste
 ## Einstellung in den Kursen des Produkts [:octicons-tag-16:{ title="ab Release 20.0 (OO-8104)" }](https://track.frentix.com/issue/OO-8104){:target="_blank"} {: #course_settings}
 
 Zu einem Produkt gehören im Normalfall mehrere Kurse.
-In den Einstellungen jedes Kurses legt das Feld **Verwendungszweck** fest, wie der Kurs eingesetzt wird. Für einen Kurs stehen drei Verwendungszwecke zur Wahl:
+In den Einstellungen jedes Kurses legt das Feld "Verwendungszweck" fest, wie der Kurs eingesetzt wird. Für einen Kurs stehen drei Verwendungszwecke zur Wahl:
 
 * **Eigenständig**: eigenständige Lernressource mit Mitgliederverwaltung
 * **Verwendung im Course Planner**: verwaltet durch den Course Planner, ohne eigenständige Mitgliederverwaltung
 * **Template**: Template für Kursinhalte, ohne eigenständige Mitgliederverwaltung
 
-Der vierte Verwendungszweck **Einbindung** (wiederverwendbare Lernressource, ohne eigenständige Mitgliederverwaltung) steht nur anderen Lernressourcen als Kursen zur Verfügung.
+Der vierte Verwendungszweck "Einbindung" (wiederverwendbare Lernressource, ohne eigenständige Mitgliederverwaltung) steht nur anderen Lernressourcen als Kursen zur Verfügung.
 
-Wird ein Kurs über den Course Planner verwaltet, ist der Verwendungszweck **"Verwendung im Course Planner"**. Der Kurs hat dann keine eigenständige Mitgliederverwaltung. Die Mitgliederverwaltung geschieht in diesem Fall in der Mitgliederverwaltung der [Durchführung](../../manual_how-to/course_planner_courses/course_planner_courses.de.md#add_members). Nur Kurse mit diesem Verwendungszweck bietet der Dialog "Kurs hinzufügen" einer Durchführung an.
+Wird ein Kurs über den Course Planner verwaltet, ist der Verwendungszweck "Verwendung im Course Planner". Der Kurs hat dann keine eigenständige Mitgliederverwaltung. Die Mitgliederverwaltung geschieht in diesem Fall in der Mitgliederverwaltung der [Durchführung](../../manual_how-to/course_planner_courses/course_planner_courses.de.md#add_members). Nur Kurse mit diesem Verwendungszweck bietet der Dialog "Kurs hinzufügen" einer Durchführung an.
 
 Sie finden den Verwendungszweck im gewählten Kurs unter:<br>
 `Kurs > Administration > Einstellungen > Tab "Freigabe" > Abschnitt "Verwendung"`
@@ -152,7 +155,7 @@ Sie finden den Verwendungszweck im gewählten Kurs unter:<br>
 Hat ein Kurs schon Betreuer:innen oder Teilnehmer:innen, lässt sich der Verwendungszweck nicht mehr auf "Verwendung im Course Planner" umstellen. Welche Gründe den Wechsel sperren und wie Sie trotzdem zum Ziel kommen, finden Sie hier:<br>
 [Wenn sich der Verwendungszweck nicht ändern lässt >](../../manual_how-to/course_planner_courses/course_planner_courses.de.md#embedding_locked)
 
-[zum Seitenanfang ^](#products)
+[Zum Seitenanfang ^](#products)
 
 ---
 
@@ -162,6 +165,7 @@ Hat ein Kurs schon Betreuer:innen oder Teilnehmer:innen, lässt sich der Verwend
 **Auf dieser Seite erwähnt**<br>
 [Katalog 2.0 - Angebote >](../../manual_user/area_modules/catalog2.0_angebote.de.md)<br>
 [Course Planner: Durchführungen >](../../manual_user/area_modules/Course_Planner_Implementations.de.md)<br>
+[Mit Tabellen arbeiten >](../basic_concepts/Table_Concept.de.md)<br>
 [Übersichtsseiten und Widgets >](../basic_concepts/Dashboard_Concept.de.md)<br>
 [Course Planner: Import / Export >](Course_Planner_Import_Export/index.de.md)<br>
 [Wie kann ich mit dem Course Planner einen Kurs in mehreren Durchführungen planen und durchführen? >](../../manual_how-to/course_planner_courses/course_planner_courses.de.md)
@@ -179,4 +183,4 @@ Hat ein Kurs schon Betreuer:innen oder Teilnehmer:innen, lässt sich der Verwend
 [Modul Course Planner (Administrationshandbuch) >](../../manual_admin/administration/Modules_Course_Planner.de.md)<br>
 [Importvorlagen >](../basic_concepts/Import_Templates.de.md)
 
-[zum Seitenanfang ^](#products)
+[Zum Seitenanfang ^](#products)

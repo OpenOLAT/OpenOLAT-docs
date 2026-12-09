@@ -22,7 +22,7 @@ Die Spalte "#Verwendungen" zeigt, wie viele Lernressourcen den Zeitabschnitt nut
 
 Die Zeitabschnitte erscheinen in den Kurslisten als Spalte "Zeitabschnitt" und lassen sich dort sortieren, zum Beispiel im [Autorenbereich](../../manual_user/area_modules/Authoring/index.de.md):
 
-![Spalte Zeitabschnitt aufsteigend sortiert, der Sortier-Button trägt dasselbe Kriterium, daneben die Spalten Beginn und Ende](assets/Modules_Time_Period_authoring_filter_v1_de.png){ class="shadow lightbox" title="Tab Suche im Autorenbereich" }
+![Mit einem Klick auf den Spaltentitel Zeitabschnitt sortieren Sie die Kurse nach Zeitabschnitt, der Sortier-Button übernimmt dasselbe Kriterium; daneben stehen die Spalten Beginn und Ende](assets/Modules_Time_Period_authoring_filter_v2_de.png){ class="shadow lightbox" title="Tab Suche im Autorenbereich · 2026.12.09" }
 
 
 ## Modul ein- und ausschalten [:octicons-tag-16:{ title="ab Release 20.1 (OO-8545)" }](https://track.frentix.com/issue/OO-8545){:target="_blank"} {: #module_switch}
