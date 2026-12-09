@@ -1,6 +1,6 @@
 # Glossary
 
-A reference glossary of product-specific terms used in OpenOlat. These terms have specific meaning within the OpenOlat LMS. The glossary is generated automatically from the OpenOlat term model and holds 740 terms.
+A reference glossary of product-specific terms used in OpenOlat. These terms have specific meaning within the OpenOlat LMS. The glossary is generated automatically from the OpenOlat term model and holds 763 terms.
 
 ## A
 
@@ -44,7 +44,7 @@ A committee member's explicit refusal to judge an application.
 
 An offer type in which only people with the right code can book. The code is handed out outside OpenOlat.
 
-*German: Zugangscode* · *Domain: Catalogue, booking and payment* · [Manual](../../manual_user/basic_concepts/Offer_Concepts.md)
+*German: Zugangscode* · *Domain: Catalogue, booking and payment* · [Manual](../../manual_user/basic_concepts/Offer_Concepts/index.md)
 
 ### Access configuration
 
@@ -93,6 +93,12 @@ The measures that follow from the results of a data collection, kept as to-dos w
 The connection to Active Directory Federation Services for signing in with the organisation's Windows account.
 
 *German: Active Directory Federation Services* · *Domain: Platform*
+
+### Active sessions
+
+The Administration page under System that shows the signed-in sessions and ends them one by one or all at once. The Configuration tab holds the session timeout, the maximum number of sessions and the block on new logins. Since 21.2 the segment MCP sessions and, in the segment Details, the sessions per channel are added.
+
+*German: Aktive Sitzungen* · *Domain: Platform* · [Manual](../../manual_admin/administration/System.md)
 
 ### Activities
 
@@ -164,7 +170,7 @@ The correction of free text answers by the AI in the quiz of a page, as the answ
 
 One place of use of AI in the product, for example the MC question generator. Every feature is switched on individually and is given a provider, a model, an upper limit for input and output, and a timeout.
 
-*German: KI Funktion* · *Domain: Artificial intelligence* · [Manual](../../manual_admin/administration/External_Tools_AI.md)
+*German: KI-Funktion* · *Domain: Artificial intelligence* · [Manual](../../manual_admin/administration/External_Tools_AI.md)
 
 ### AI feedback
 
@@ -176,7 +182,7 @@ The formative feedback learners fetch on their free text answer in the quiz of a
 
 The module that manages the connection to AI services: which providers are available, which features are active, which model each feature uses and how many calls may run at the same time. It provides no feature for learners itself but serves the features of other modules.
 
-*German: KI Modul* · *Domain: Artificial intelligence* · [Manual](../../manual_admin/administration/External_Tools_AI.md)
+*German: KI-Modul* · *Domain: Artificial intelligence* · [Manual](../../manual_admin/administration/External_Tools_AI.md)
 
 ### AI processing pool
 
@@ -188,7 +194,7 @@ The quota of simultaneous AI calls per server node. The AI module keeps two pool
 
 The service whose models an AI feature uses. Several providers can be set up at the same time, and each feature picks one of them. A provider is only ready for use once its API key has been checked.
 
-*German: KI Anbieter* · *Domain: Artificial intelligence* · [Manual](../../manual_admin/administration/External_Tools_AI.md)
+*German: KI-Anbieter* · *Domain: Artificial intelligence* · [Manual](../../manual_admin/administration/External_Tools_AI.md)
 
 ### AI settings
 
@@ -212,7 +218,7 @@ The area where the answers of several data collections are analysed together, wi
 
 The module that embeds an external service for analysing usage behaviour: where people spend their time, which browsers and devices they use. Google Analytics and Matomo are available. The operator must inform people about the service.
 
-*German: Analytics Modul* · *Domain: Integrations and standards* · [Manual](../../manual_admin/administration/Analytics_module.md)
+*German: Analytics-Modul* · *Domain: Integrations and standards* · [Manual](../../manual_admin/administration/Analytics_module.md)
 
 ### Animation
 
@@ -276,7 +282,7 @@ The site for applicants. It shows the published calls and leads through the appl
 
 ### Appointment
 
-A single selectable time slot in an occasion of the appointment scheduling, with a start, an end, a location, an optional limit of participants, an enrolment deadline and an online room. Participants enter and withdraw themselves.
+A single selectable time slot in an occasion of the appointment scheduling, with a start, an end, a location, an optional limit of participants, an enrollment deadline and an online room. Participants enter and withdraw themselves.
 
 *German: Termin* · *Domain: Course* · [Manual](../../manual_user/learningresources/Course_Element_Appointment_Scheduling.md)
 
@@ -300,7 +306,7 @@ A course element that groups appointments into occasions. As an appointment book
 
 ### Archiving & Reporting
 
-The course tool with which owners create a complete or a partial archive of the course and generate reports such as the forum report.
+The course tool with which owners create a complete or a partial archive of the course and generate reports such as the forum report or the file Memberships.
 
 *German: Archivierung & Reports* · *Domain: Course* · [Manual](../../manual_user/learningresources/Course_Archiving/index.md)
 
@@ -408,9 +414,9 @@ A course element for handing out single dates, for example exam or consultation 
 
 ### Assignments
 
-The section of the Coaching entry page with one's own work: Assessment orders, Reports and Order management. Which buttons appear depends on role and modules.
+The section of the Coaching entry page up to 21.1 with one's own work: Assessment orders, Reports and Order management. Which buttons appear depends on role and modules.
 
-*German: Aufgaben* · *Domain: Coaching* · [Manual](../../manual_user/area_modules/Coaching/index.md)
+*German: Aufgaben* · *Deprecated since release 21.2* · *Domain: Coaching* · [Manual](../../manual_user/area_modules/Coaching/index.md)
 
 ### Assistant professor
 
@@ -450,7 +456,7 @@ The module with which people record audio and video directly in the browser: in 
 
 ### Audit log
 
-The record of the calls to the REST API, in the Audit log segment of the REST API page. It records all write calls (PUT, POST, DELETE) and all denied calls, read calls only with an option of their own. Every entry names, among other things, the person, IP address, path, status and duration.
+The record of the calls to the REST API and to the MCP server. It records all write calls and all denied calls, read calls only with an option of their own. Every entry names, among other things, the channel, person, IP address, path or tool, status and duration. The REST API and the MCP server each show their audit log in a segment of their own.
 
 *German: Audit-Log* · *Domain: Platform*
 
@@ -458,7 +464,7 @@ The record of the calls to the REST API, in the Audit log segment of the REST AP
 
 A single recorded call in the audit log. It holds the date, channel, method, path, status, duration, IP address, person, authentication and user agent, on request also the request body.
 
-*German: Audit-Log Eintrag* · *Domain: Platform*
+*German: Audit-Log-Eintrag* · *Domain: Platform*
 
 ### Authentication
 
@@ -500,7 +506,7 @@ A single rule of the automation. It consists of a trigger, either a status chang
 
 The conditions under which a badge is awarded, for example a passed course or a score that has been reached.
 
-*German: Vergabekriterien* · *Domain: Evidence* · [Manual](../../manual_user/learningresources/OpenBadges.md)
+*German: Vergabekriterien* · *Domain: Evidence* · [Manual](../../manual_user/learningresources/OpenBadges/index.md)
 
 ### Awarded badge
 
@@ -520,7 +526,7 @@ A digital credential following the Open Badges standard, with an image, criteria
 
 The kind of a badge, with an image, a description, an issuer and award criteria. The single credential is one issue of this class to a person. A badge class can exist in several versions; recipients keep the version that was awarded.
 
-*German: Badge-Klasse* · *Domain: Evidence* · [Manual](../../manual_user/learningresources/OpenBadges.md)
+*German: Badge-Klasse* · *Domain: Evidence* · [Manual](../../manual_user/learningresources/OpenBadges/index.md)
 
 ### BigBlueButton (Course)
 
@@ -544,7 +550,7 @@ The address the invoice goes to. It can differ from the address of the person bo
 
 The collection in which a person organises their portfolio work: a binder is divided into sections, and every section holds entries and assignments. It comes into being empty, from a template, from existing entries or by collecting a portfolio task in a course. The owning person shares it, wholly or in parts, for commenting and assessment.
 
-*German: Mappe* · *Formerly: Sammelmappe* · *Domain: ePortfolio* · [Manual](../../manual_user/portfolio/Three_steps_to_your_portfolio_binder.md)
+*German: Mappe* · *Formerly: Sammelmappe, Portfolio Mappe* · *Domain: ePortfolio* · [Manual](../../manual_user/portfolio/Three_steps_to_your_portfolio_binder.md)
 
 ### Black list
 
@@ -742,9 +748,9 @@ Evidence of an applicant's clinical experience. It is required for medical profe
 
 ### Cloud login
 
-The collective term for the sign-in methods in which a third-party provider handles the sign-in and OpenOlat only receives the confirmation. In the interface the area is called Cloud Login.
+The collective term for the sign-in methods in which a third-party provider handles the sign-in and OpenOlat only receives the confirmation. In the interface the area is called Cloud login.
 
-*German: Cloud Login* · *Domain: Platform* · [Manual](../../manual_admin/administration/Login/index.md)
+*German: Cloud-Login* · *Domain: Platform* · [Manual](../../manual_admin/administration/Login/index.md)
 
 ### Coach
 
@@ -874,7 +880,7 @@ An ability attributed to a person, named through a taxonomy level. It comes abou
 
 ### Complete archive
 
-A course archive with all course elements, course results, course chat and log files. It can be created for one course or as a bulk action for several courses in the authoring area.
+A course archive with all course elements, course results, memberships, course chat and log files. It can be created for one course or as a bulk action for several courses in the authoring area.
 
 *German: Gesamtarchiv* · *Domain: Course* · [Manual](../../manual_user/learningresources/Course_Archiving/index.md)
 
@@ -934,9 +940,9 @@ The question mark icon on pages and in forms that opens the matching page of the
 
 ### Contexts
 
-A usage context of a user property, for example the profile, the registration or the visiting card. Per context and property there are four switches: include, Mandatory, Admin only and User readonly.
+A usage context of a user property, for example the profile, the registration or the visiting card. Per context and property there are four switches: Include, Mandatory, Admin only and User: readonly.
 
-*German: Contexts* · *Domain: Platform* · [Manual](../../manual_admin/administration/E-Mail_Settings.md)
+*German: Verwendungskontexte* · *Domain: Platform* · [Manual](../../manual_admin/administration/E-Mail_Settings.md)
 
 ### Conventional course
 
@@ -944,11 +950,11 @@ A course design in which the participants navigate the course menu freely. Acces
 
 *German: Herkömmlicher Kurs* · *Domain: Course* · [Manual](../../manual_user/learningresources/Creating_Course.md)
 
-### Core functions
+### Core configuration
 
-The Administration section with the basic functions of the platform: e-mail, files and folders, landing pages, REST API, WebDAV, calendar, notifications and more.
+The Administration section with the basic functions of the platform: e-mail, files and folders, landing pages, REST API, MCP server, WebDAV, WebSocket, calendar, notifications and more.
 
-*German: Core Konfiguration* · *Domain: Platform* · [Manual](../../manual_admin/administration/Core_functions/index.md)
+*German: Core-Konfiguration* · *Domain: Platform* · [Manual](../../manual_admin/administration/Core_functions/index.md)
 
 ### Correction
 
@@ -967,6 +973,12 @@ The coaches' request to revise a submitted solution. It starts another round of 
 The tool in which coaches or correctors correct the manually assessed questions of a test: award points and leave comments, question by question or person by person.
 
 *German: Korrekturwerkzeug* · *Domain: Testing and question bank* · [Manual](../../manual_user/learningresources/Assessing_tests.md)
+
+### Correction workflow
+
+The procedure in which correctors correct manually assessed tests through personal grading assignments, with deadline, notifications and reminders. The system administration switches it on under e-Assessment, Test, the owners of a test set it up in the test.
+
+*German: Korrektur-Workflow* · *Domain: Assessment* · [Manual](../../manual_user/learningresources/Test_correction_workflow.md)
 
 ### Corrector
 
@@ -1004,6 +1016,12 @@ All the data of a course assembled into a file for keeping, with assessments, su
 
 *German: Kursarchiv* · *Domain: Course* · [Manual](../../manual_user/learningresources/Course_Archiving/index.md)
 
+### Course calendar
+
+The calendar of a course that the members open from the toolbar. It shows the events of the course. The course owners edit the events and, when the option is switched on, the coaches.
+
+*German: Kurskalender* · *Domain: Course* · [Manual](../../manual_user/learningresources/Course_Settings_Toolbar.md)
+
 ### Course editor
 
 The area where the structure of a course is edited: creating, arranging and configuring elements. Changes only take effect once they are published.
@@ -1016,15 +1034,21 @@ An element that can be added to the course structure in the course editor.
 
 *German: Kursbaustein* · *Domain: Course* · [Manual](../../manual_user/learningresources/Course_Elements/index.md)
 
+### Course elements
+
+The administration page under Modules on which the system administration sets the start values of new course elements. A course element takes them when someone newly inserts it into a course; existing elements keep their values. Defaults exist for task, participant folder, test, survey and structure.
+
+*German: Kursbausteine* · *Domain: Course* · [Manual](../../manual_admin/administration/Modules_Course_Elements.md)
+
 ### Course execution
 
 The counter of how often a person has run through the same course: the first run or a repetition for recertification.
 
 *German: Kursdurchführung* · *Domain: Course* · [Manual](../../manual_user/learningresources/Learning_path_course_Course_editor.md)
 
-### Course life cycle
+### Course lifecycle
 
-The process with which OpenOlat automatically sets courses to finished after the course end, later moves them to the trash and finally deletes them definitively. The trigger is the end of the execution period. The owners can be informed about each step.
+The process with which OpenOlat automatically sets courses to finished after the course end, later to deleted and finally deletes them definitively. The trigger is the end of the execution period. The owners can be informed about each step.
 
 *German: Kurs-Lebenszyklus* · *Domain: Course* · [Manual](../../manual_admin/administration/Life_cycles_-_Administration/index.md)
 
@@ -1050,7 +1074,7 @@ Organisation role. An administrative organisation role. It creates products, ele
 
 The roles that hang on a product or an element of the Course Planner and reach from there into the courses.
 
-*German: Course-Planner-Rollen* · *Domain: Roles* · [Manual](../../manual_user/area_modules/Course_Planner/index.md)
+*German: Course-Planner-Rollen* · *Formerly: Course Planner Rollen* · *Domain: Roles* · [Manual](../../manual_user/area_modules/Course_Planner/index.md)
 
 ### Course reminders
 
@@ -1076,17 +1100,11 @@ The overview of the courses a person is a member of, with the progress and the l
 
 *German: Kurse* · *Domain: Platform* · [Manual](../../manual_user/area_modules/Courses.md)
 
-### Courses - As coach
-
-The widget of the Coaching overview with the coached courses: figures Relevant, Favourites, Published, Coach access and Finished above a course list with progress and success status. Show all opens the Courses area.
-
-*German: Kurse - Als Betreuer:in* · *Domain: Coaching* · [Manual](../../manual_user/area_modules/Coaching/index.md)
-
 ### Course statistics
 
 The course tool that counts the accesses to the course elements and shows them as a table and a chart: per hour, per day, per weekday and per week. Counted is the click on an element in the course menu, not the click inside its content.
 
-*German: Kurs Statistiken* · *Domain: Course* · [Manual](../../manual_user/learningresources/Statistics_Course.md)
+*German: Kursstatistiken* · *Domain: Course* · [Manual](../../manual_user/learningresources/Statistics_Course.md)
 
 ### Course template
 
@@ -1164,7 +1182,7 @@ The option of the layout template with which a course sets its own style. For te
 
 The Administration section for the appearance and adaptation of the platform: Sites, Help, User Properties, Imprint, Terms of use and languages.
 
-*German: Customizing* · *Domain: Platform* · [Manual](../../manual_admin/administration/Customizing.md)
+*German: Customizing* · *Domain: Platform* · [Manual](../../manual_admin/administration/Customizing/index.md)
 
 ## D
 
@@ -1203,6 +1221,12 @@ The participation of a single person in a data collection. It records whether so
 The overview of the upcoming data collections that generators are going to create. It is available in quality management, in the course administration and in the Course Planner and must be switched on in the administration.
 
 *German: Datenerhebungsvorschau* · *Domain: Quality management and forms* · [Manual](../../manual_user/area_modules/Quality_Management_Data_Collection_Preview.md)
+
+### Date
+
+A single date of a topic of the topic broker, with a day, a begin and an end, optionally with a location and a description. OpenOlat enters the dates of prioritized topics into the personal calendar of the participant as a provisional reservation. After the enrollment only the dates of the allocated topics stay there.
+
+*German: Termin* · *Domain: Course*
 
 ### Datenlotsen
 
@@ -1246,17 +1270,29 @@ A service of LTI 1.3 with which authors pick a specific content of the external 
 
 *German: Deep Linking* · *Domain: Integrations and standards* · [Manual](../../manual_admin/administration/LTI_Deeplinking.md)
 
+### Default organisation
+
+The organisation with the identifier default-org that OpenOlat creates at its first start. Its identifier is locked, and it can be neither moved nor deleted. The Organisations module names it in the Status section and warns when accounts with global roles are in other organisations.
+
+*German: Standardorganisation* · *Domain: Platform* · [Manual](../../manual_admin/administration/Modules_Organisations.md)
+
 ### Degree certificates
 
 The certificates of the academic degrees reached.
 
 *German: Abschlusszertifikate* · *Domain: Selectus*
 
+### Deleted
+
+The status a learning resource gets first when it is deleted. In this status it can be restored until it is deleted for good.
+
+*German: Gelöscht* · *Formerly: Papierkorb, Trash* · *Domain: Course* · [Manual](../../manual_user/learningresources/Access_configuration.md)
+
 ### Deployment
 
 The configured connection to an LTI tool or an LTI platform, with keys, addresses and the statement of which data is transferred. A deployment applies to a single course or group (local) or to the whole system (global, with shared deployment).
 
-*German: Deployment* · *Domain: Integrations and standards* · [Manual](../../manual_admin/administration/LTI_External_tools.md)
+*German: Deployment* · *Domain: Integrations and standards* · [Manual](../../manual_admin/administration/LTI_External_tools/index.md)
 
 ### Diagram
 
@@ -1388,7 +1424,7 @@ A course element that shows a content item from the edu-sharing education cloud 
 
 ### edu-sharing (Integrations and standards)
 
-The connection to the edu-sharing repository. Content stays in the education cloud and is referenced in the course.
+The connection to the edu-sharing repository. Content stays in the education cloud and is referenced in the course. OpenOlat detects the version of the repository and signs its requests to match; edu-sharing 8.x, 9.x and 10.0.6 or later are supported.
 
 *German: edu-sharing* · *Domain: Integrations and standards* · [Manual](../../manual_user/learningresources/Course_Element_edu_Sharing.md)
 
@@ -1430,9 +1466,9 @@ A course element with a contact form. Participants write through it to recipient
 
 ### E-mail inbox and outbox
 
-The Administration page under Core functions, E-mail. It switches the OpenOlat inbox on and decides whether e-mails go only to the inbox or also to the personal e-mail address; plus the e-mail template.
+The Administration page under Core configuration, E-mail. It switches the internal inbox on and decides whether e-mails go only to the inbox or also to the personal e-mail address; plus the e-mail template.
 
-*German: E-Mail Postfach und Versand* · *Domain: Platform* · [Manual](../../manual_admin/administration/E-Mail_Settings.md)
+*German: E-Mail-Postfach und Versand* · *Formerly: OpenOlat Postfach* · *Domain: Platform* · [Manual](../../manual_admin/administration/E-Mail_Settings.md)
 
 ### Email log
 
@@ -1464,19 +1500,19 @@ The highlighting of the glossary terms in the course text. A dotted underline ma
 
 *German: Glossarbegriffe einbinden* · *Domain: Learning resources* · [Manual](../../manual_user/learningresources/Glossary_usage.md)
 
-### Enrolment (course element)
+### Enrollment (course element)
 
 A course element participants use to enter themselves into course groups. It can limit places and keep a waiting list.
 
 *German: Einschreibung* · *Domain: Course* · [Manual](../../manual_user/learningresources/Course_Element_Enrolment.md)
 
-### Enrolment (concept)
+### Enrollment (concept)
 
 The binding allocation of a topic to a participant in the topic broker. It follows the selection period, triggered automatically or by hand, and is calculated with a fair algorithm from selections and priorities.
 
 *German: Einschreibung* · *Domain: Course* · [Manual](../../manual_user/learningresources/Course_Element_Topic_Broker.md)
 
-### Enrolment process
+### Enrollment process
 
 One run of the allocation algorithm. Started by hand, several runs can be calculated and compared; the coaches accept one of them.
 
@@ -1516,13 +1552,13 @@ A question type with a free text field. The candidate writes the answer themselv
 
 The AI feature that produces formative feedback on the free text answers of learners. It supplies hints on the answer, no grade and no status. It works only in the quiz of a page, not in the course elements test and self-test. The assessment stays with the coaches.
 
-*German: Essay Bewertung* · *Domain: Artificial intelligence* · [Manual](../../manual_admin/administration/External_Tools_AI.md)
+*German: Essay-Bewertung* · *Domain: Artificial intelligence* · [Manual](../../manual_admin/administration/External_Tools_AI.md)
 
 ### Essay Question Generator
 
 The AI feature that produces free text questions together with grading criteria from a source text or an uploaded file. The criteria are the basis essay grading later produces feedback from.
 
-*German: Essay Fragen Generator* · *Domain: Artificial intelligence* · [Manual](../../manual_admin/administration/External_Tools_AI.md)
+*German: Essay-Fragen-Generator* · *Domain: Artificial intelligence* · [Manual](../../manual_admin/administration/External_Tools_AI.md)
 
 ### Evaluation (ePortfolio)
 
@@ -1626,6 +1662,12 @@ The list of the exports of a course or a person, with status, progress, Availabl
 
 *German: Exportverlauf* · *Domain: Platform*
 
+### External course tool
+
+A link to an external web application in the toolbar of a course, for example to a timetable or a school portal. Every course has four such slots with name, URL, icon and the choice of who sees the link. The link opens a new browser window and passes on no data about the person.
+
+*German: Externes Kurstool* · *Domain: Course* · [Manual](../../manual_user/learningresources/Course_Settings_Toolbar.md)
+
 ### External evaluation
 
 The evaluation a shared person gives on another person's assignment. It is only possible if the assignment allows it, and it can be anonymous.
@@ -1681,6 +1723,12 @@ Feedback on an application collected from faculty members who do not belong to t
 Selectus role. A member of the faculty who is asked for feedback on an application without belonging to the appointment committee.
 
 *German: Fakultätsmitglied* · *Domain: Roles*
+
+### Fair use
+
+The rules for access with a personal MCP token or API key: the access belongs to the personal account and counts like a login. Automated mass queries, continuous polling in the background and passing on a token or key are not permitted; the terms of use of the institution apply.
+
+*German: Faire Nutzung* · *Domain: Integrations and standards*
 
 ### Feedback
 
@@ -1832,7 +1880,7 @@ The Excel file a report template has produced. It stays available for download f
 
 An AI provider connected through an OpenAI-compatible interface, for example vLLM, Ollama or LiteLLM. It allows a model to be run in the institution's own data centre, so that no data leaves the house. Every installation carries such a provider under the fixed identifier Generic_0.
 
-*German: Generischer KI Anbieter* · *Domain: Artificial intelligence* · [Manual](../../manual_admin/administration/External_Tools_AI.md)
+*German: Generischer KI-Anbieter* · *Domain: Artificial intelligence* · [Manual](../../manual_admin/administration/External_Tools_AI.md)
 
 ### Glossary
 
@@ -1866,7 +1914,7 @@ The connection to GoToMeeting and GoToTraining for virtual sessions.
 
 ### Grace period
 
-The number of days after a reactivation during which the life cycle does not inactivate an account or a group again. It gives the person time to sign in or to use the group again.
+The number of days after a reactivation during which the lifecycle does not inactivate an account or a group again. It gives the person time to sign in or to use the group again.
 
 *German: Karenzfrist* · *Domain: Platform* · [Manual](../../manual_admin/administration/Life_cycles_-_Administration/index.md)
 
@@ -1894,7 +1942,7 @@ A group of people who work together, with members, tools and a lifecycle of thei
 
 *German: Gruppe* · *Domain: Collaboration* · [Manual](../../manual_user/groups/index.md)
 
-### Group life cycle
+### Group lifecycle
 
 The scheduling of a group. It sets when a group automatically becomes inactive, when it is deleted and who is warned beforehand.
 
@@ -2048,7 +2096,7 @@ The concrete run of an educational offering, with a period, a location, members 
 
 *German: Durchführung* · *Domain: Course Planner* · [Manual](../../manual_user/area_modules/Course_Planner_Implementations.md)
 
-### Implementation life cycle
+### Implementation lifecycle
 
 The course of an implementation through its statuses, from preparation through confirmed to finished. The automation sets the statuses at points in time that refer to the execution period. The element type provides the rules, and the implementation can override them.
 
@@ -2058,11 +2106,11 @@ The course of an implementation through its statuses, from preparation through c
 
 The legally required statement of who operates the platform. The text is set per installation.
 
-*German: Impressum* · *Domain: Platform* · [Manual](../../manual_admin/administration/Customizing.md)
+*German: Impressum* · *Domain: Platform* · [Manual](../../manual_admin/administration/Customizing/index.md)
 
 ### Inactivation
 
-The step of a life cycle that sets an account or a group to the status Inactive. An inactive account can no longer sign in, an inactive group is read-only. The data is kept, and a reactivation is possible.
+The step of a lifecycle that sets an account or a group to the status Inactive. An inactive account can no longer sign in, an inactive group is read-only. The data is kept, and a reactivation is possible.
 
 *German: Inaktivierung* · *Domain: Platform* · [Manual](../../manual_admin/administration/Life_cycles_-_Administration/index.md)
 
@@ -2070,7 +2118,7 @@ The step of a life cycle that sets an account or a group to the status Inactive.
 
 A message that appears on the login page, that is before signing in. It announces maintenance work, for example, or explains an outage.
 
-*German: Info Meldung* · *Domain: Platform* · [Manual](../../manual_admin/administration/System.md)
+*German: Info-Meldung* · *Domain: Platform* · [Manual](../../manual_admin/administration/System.md)
 
 ### Info messages (Course)
 
@@ -2082,13 +2130,13 @@ A course element for course info messages. Coaches publish short messages, optio
 
 The Administration page under System where the info message for the login page and the maintenance message for all pages are set, each with an optional start and end date.
 
-*German: Info messages* · *Domain: Platform* · [Manual](../../manual_admin/administration/System.md)
+*German: Info-Meldungen* · *Domain: Platform* · [Manual](../../manual_admin/administration/System.md)
 
 ### Info page (Course)
 
 The page that describes a learning resource before a person enters it, with the description, the period, the coaches and the option to book. It sums up the facts in an overview, shows events, teachers, certificate and credit points on request and can be downloaded as a PDF.
 
-*German: Infoseite* · *Formerly: Kursinfo, Infopage, Infos page, Detailansicht* · *Domain: Course* · [Manual](../../manual_user/learningresources/Info_page.md)
+*German: Infoseite* · *Formerly: Kursinfo, Infopage, Infos page, Detailansicht, Info-Seite, Informationsseite, Course info* · *Domain: Course* · [Manual](../../manual_user/learningresources/Info_page.md)
 
 ### Info page (Platform)
 
@@ -2248,7 +2296,7 @@ A named grouping of several course groups. A condition in the course then addres
 
 ### Learning groups
 
-A group inside a course. It steers who sees which course elements and is the unit participants enter themselves into through the enrolment.
+A group inside a course. It steers who sees which course elements and is the unit participants enter themselves into through the enrollment.
 
 *German: Lerngruppen* · *Domain: Collaboration* · [Manual](../../manual_user/learningresources/Members_management.md)
 
@@ -2302,9 +2350,9 @@ The module where the rating systems and their scales are maintained. It sets whi
 
 ### Level type
 
-The kind of a taxonomy level. The level type sets whether levels of this type are visible, can serve as a competence and may group evidence of achievement.
+The kind of a taxonomy level. The level type sets whether levels of this type are visible, can serve as a competence and may group evidence of achievement. It also sets the allowed sub types, the CSS class and the rights in the document pool.
 
-*German: Ebenentyp* · *Domain: Learning resources* · [Manual](../../manual_admin/administration/Modules_Taxonomy.md)
+*German: Ebenentyp* · *Formerly: Leveltyp* · *Domain: Learning resources* · [Manual](../../manual_admin/administration/Modules_Taxonomy.md)
 
 ### Library (Collaboration)
 
@@ -2318,9 +2366,9 @@ The area for a shared document collection of the whole system, with a release st
 
 *German: Bibliothek* · *Domain: Platform* · [Manual](../../manual_user/area_modules/Library.md)
 
-### Life cycle
+### Lifecycle
 
-The scheduled course of an object from its creation to the end of its use. OpenOlat knows four life cycles with their own triggers and steps: for accounts, groups, courses and implementations.
+The scheduled course of an object from its creation to the end of its use. OpenOlat knows four lifecycles with their own triggers and steps: for accounts, groups, courses and implementations.
 
 *German: Lebenszyklus* · *Domain: Platform* · [Manual](../../manual_admin/administration/Life_cycles_-_Administration/index.md)
 
@@ -2440,11 +2488,41 @@ The connection to Matomo through a site ID and a Matomo URL. Matomo runs on the 
 
 *German: Matomo (Piwik)* · *Domain: Integrations and standards* · [Manual](../../manual_admin/administration/Analytics_module.md)
 
+### MCP profile
+
+The administration's setting of which MCP tools a group of people gets. A profile applies in the selected organisations and in all organisations below them and works only while it is active. If several active profiles apply, the person gets the tools of all profiles together; without an active profile the person has no MCP access.
+
+*German: MCP-Profil* · *Domain: Integrations and standards* · [Manual](../../manual_admin/administration/Core_functions/index.md)
+
+### MCP server
+
+The module through which AI clients such as Claude Code access OpenOlat. A client signs in with a personal MCP token and calls MCP tools; every tool checks the rights of the person in OpenOlat. MCP profiles define which tools a person gets.
+
+*German: MCP-Server* · *Domain: Integrations and standards* · [Manual](../../manual_admin/administration/Core_functions/index.md)
+
+### MCP sessions
+
+The MCP tokens currently in use, one session per account and token. An MCP session ends a few minutes after the last request; it is not a session of the web interface. Active sessions show them in the segment MCP sessions, per node.
+
+*German: MCP-Sitzungen* · *Domain: Integrations and standards*
+
+### MCP token
+
+The personal key with which an AI client signs in to the MCP server. It belongs to exactly one account and gives the client only what this account may see and do. OpenOlat shows it only once, when it is created, and does not store it.
+
+*German: MCP-Token* · *Domain: Integrations and standards* · [Manual](../../manual_admin/administration/Core_functions/index.md)
+
+### MCP tool
+
+A function of OpenOlat that an AI client calls through the MCP server, for example listing the own courses or creating a note in a project. A tool reads data or changes it and checks the rights of the person at every call. OpenOlat does not offer the tools of a switched-off module.
+
+*German: MCP-Tool* · *Domain: Integrations and standards* · [Manual](../../manual_admin/administration/Core_functions/index.md)
+
 ### MC Question Generator
 
 The AI feature that produces suggestions for multiple choice questions from a source text or an uploaded file, in the question pool and in the quiz of a page. The generation runs in the background. The suggestions are drafts: generated questions get the status Review, and every question must be checked for correctness one by one.
 
-*German: MC Fragen Generator* · *Domain: Artificial intelligence* · [Manual](../../manual_admin/administration/External_Tools_AI.md)
+*German: MC-Fragen-Generator* · *Domain: Artificial intelligence* · [Manual](../../manual_admin/administration/External_Tools_AI.md)
 
 ### Media Center (Content and media)
 
@@ -2457,6 +2535,12 @@ The module in which each person stores and manages their media: images, videos, 
 The personal place to store images, videos, quotations and other media that are reused in pages and portfolios.
 
 *German: Media Center* · *Domain: Platform* · [Manual](../../manual_admin/administration/Modules_Media_Center.md)
+
+### Media management
+
+The second segment in the Media Center next to My Media Center. Only administrators and learning resource managers see it. It lists media of other people and shows where they are embedded and with whom they are shared.
+
+*German: Medienverwaltung* · *Domain: Content and media* · [Manual](../../manual_user/basic_concepts/Media_Center_Concept/index.md)
 
 ### Media server
 
@@ -2478,9 +2562,9 @@ The connection to the video platform Mediasite for lecture recording, video mana
 
 ### Meeting recording
 
-The recording of an online meeting in Microsoft Teams that OpenOlat downloads in the background after the meeting and stores itself. The recording starts automatically with the meeting or by hand through the meeting host. OpenOlat publishes it automatically for the chosen roles or later by hand. When a deletion period is set, OpenOlat deletes it after this number of days.
+The feature for online meetings in Microsoft Teams with which OpenOlat downloads the recording in the background after the meeting and stores it with the online meeting. The recording starts automatically with the meeting or by hand through the meeting host. OpenOlat publishes it automatically for the chosen roles or later by hand. When a number of days is set under "Delete recordings automatically", OpenOlat deletes recordings after this number of days, unless they carry the flag "Will not be automatically deleted".
 
-*German: Terminaufzeichnung* · *Domain: Integrations and standards*
+*German: Terminaufzeichnung* · *Domain: Integrations and standards* · [Manual](../../manual_user/learningresources/Course_Element_Microsoft_Teams.md)
 
 ### Members
 
@@ -2500,6 +2584,12 @@ A person's affiliation with a certification program. Candidates take part in a l
 
 *German: Mitgliedschaft* · *Domain: Evidence* · [Manual](../../manual_user/area_modules/Course_Planner_Certification_Programs.md)
 
+### Memberships
+
+The Excel file with all participants, coaches and owners of a course and their role in the course, in every group and in every linked element of the Course Planner. It can be downloaded directly under Archiving & Reporting and is part of every complete archive; in the partial archive it is an object to choose.
+
+*German: Mitgliedschaften* · *Domain: Course* · [Manual](../../manual_user/learningresources/Course_Archiving/index.md)
+
 ### Message
 
 The text of a message or e-mail that OpenOlat sends.
@@ -2510,7 +2600,7 @@ The text of a message or e-mail that OpenOlat sends.
 
 The describing entries on a file in a folder: title, description, author, publisher, source, language, pages, URL, date of publication and license, plus the switch Locked. The additional metadata show who created the file and who last modified it.
 
-*German: Metadaten* · *Domain: Platform* · [Manual](../../manual_user/basic_concepts/Folder_Concept.md)
+*German: Metadaten* · *Domain: Platform* · [Manual](../../manual_user/basic_concepts/Folder_Concept/index.md)
 
 ### Metadata (Learning resources)
 
@@ -2652,7 +2742,7 @@ An eight-digit confirmation code OpenOlat sends by e-mail after the username and
 
 The link between an event and an online session in BigBlueButton, in Microsoft Teams or through the meeting link of another provider. Participants enter the session straight from the event.
 
-*German: Online Meeting* · *Domain: Events and absences* · [Manual](../../manual_user/learningresources/Events_and_absences.md)
+*German: Online-Meeting* · *Domain: Events and absences* · [Manual](../../manual_user/learningresources/Events_and_absences.md)
 
 ### Online meeting (Integrations and standards)
 
@@ -2670,7 +2760,7 @@ The connection to ONLYOFFICE. It allows Office documents to be edited in the bro
 
 An embedding model in the ONNX format that OpenOlat loads from a model directory on its own server. It supplies embeddings for taxonomy matching only and no language model. It needs no API key, and no text leaves the server.
 
-*German: ONNX Einbettungsmodell* · *Domain: Artificial intelligence*
+*German: ONNX-Einbettungsmodell* · *Domain: Artificial intelligence*
 
 ### OpenAI
 
@@ -2700,7 +2790,7 @@ The connection to the free video management system Opencast. Recordings and seri
 
 The OpenID Connect standard. It extends OAuth 2.0 with the proof of identity and is the method Keycloak, Microsoft Entra ID and similar providers are connected through.
 
-*German: OpenID Connect* · *Domain: Platform* · [Manual](../../manual_admin/administration/Login/index.md)
+*German: OpenID Connect* · *Formerly: Open ID Connect* · *Domain: Platform* · [Manual](../../manual_admin/administration/Login/index.md)
 
 ### OpenMeetings (Course)
 
@@ -2718,7 +2808,7 @@ The connection to the free web conferencing system Apache OpenMeetings. Every co
 
 The help entry that opens the manual at docs.openolat.org. The URL is configurable, for example for a manual of your own.
 
-*German: OpenOlat Handbuch* · *Domain: Platform* · [Manual](../../manual_user/help/index.md)
+*German: OpenOlat-Handbuch* · *Domain: Platform* · [Manual](../../manual_user/help/index.md)
 
 ### Order
 
@@ -2768,9 +2858,15 @@ A learning resource for an uploaded file whose format matches none of the other 
 
 *German: Andere Datei* · *Domain: Learning resources* · [Manual](../../manual_user/learningresources/index.md)
 
+### Oversight
+
+The second group of the navigation on the Coaching entry page, with the tools of one's own coaching work: Events / Absences, Assessment orders, Pending memberships and Reports. Each button appears only if role and modules allow it.
+
+*German: Steuerung* · *Formerly: Aufgaben, Assignments* · *Domain: Coaching* · [Manual](../../manual_user/area_modules/Coaching/index.md)
+
 ### Overview
 
-The widget area of the Coaching entry page below the buttons, with the widgets Courses - As coach and Events. Customise overview lets the person arrange, remove and restore the widgets; system administration sets the system default.
+The widget area of the Coaching entry page below the buttons, with the widgets Courses and Events. Customise overview lets the person arrange, remove and restore the widgets; system administration sets the system default.
 
 *German: Übersicht* · *Domain: Coaching* · [Manual](../../manual_user/area_modules/Coaching/index.md)
 
@@ -2860,23 +2956,35 @@ The step in which participants review the work of other participants and give th
 
 *German: Peer-Review* · *Domain: Tasks and practice* · [Manual](../../manual_how-to/peer_review/peer_review.md)
 
-### Pending confirmations
+### Pending memberships (area)
 
 The Coaching area with the bookings of implementations that still need a confirmation. It appears when Course Planner and invoices are on and the person holds the right Pending course bookings.
 
-*German: Ausstehende Bestätigungen* · *Domain: Coaching* · [Manual](../../manual_user/area_modules/Coaching_People.md)
+*German: Ausstehende Mitgliedschaften* · *Formerly: Ausstehende Bestätigungen, Pending confirmations* · *Domain: Coaching* · [Manual](../../manual_user/area_modules/Coaching_People.md)
 
-### Pending memberships
+### Pending memberships (concept)
 
 A person's memberships in implementations that need approval by a line manager or education manager. The person's detail view in Coaching offers Accept and Decline.
 
 *German: Ausstehende Mitgliedschaften* · *Domain: Coaching* · [Manual](../../manual_user/area_modules/Coaching_People.md)
 
-### People
+### People (Coaching)
 
 The area of the coaching site that lists all participants a person coaches across all courses, grouped by the role one holds towards them. From there one click leads to the person's assessment tool.
 
 *German: Personen* · *Domain: Coaching* · [Manual](../../manual_user/area_modules/Coaching_People.md)
+
+### People (Course Planner)
+
+The Course Planner area with all persons who hold a role in an implementation of the managed products, with the number of implementations, roles and pending memberships. A click opens the person with the tabs Product implementations, Bookings and Credit points.
+
+*German: Personen* · *Domain: Course Planner*
+
+### People and courses
+
+The first group of the navigation on the Coaching entry page. It leads to the people and things a person coaches: People, Courses, Educational products and Groups. Each button appears only if the person has the matching role and the module is switched on.
+
+*German: Personen und Kurse* · *Domain: Coaching* · [Manual](../../manual_user/area_modules/Coaching/index.md)
 
 ### Performance class
 
@@ -2895,6 +3003,12 @@ The block with status, score, grade and comment of an assessment. Participants s
 An RSS feed with the news from all subscriptions of a person. An RSS reader fetches it through a personal address, without signing in to OpenOlat.
 
 *German: Persönlicher RSS-Feed* · *Domain: Collaboration* · [Manual](../../manual_user/personal_menu/Subscriptions.md)
+
+### Person profile
+
+An MCP profile that applies only to the people entered as members. A member also needs the role user in an organisation of the profile. The administration enters members in the profile, managers also in the tab MCP of user management.
+
+*German: Personenprofil* · *Domain: Integrations and standards* · [Manual](../../manual_admin/administration/Core_functions/index.md)
 
 ### Platform
 
@@ -3040,6 +3154,12 @@ The top level in the Course Planner. A product describes an educational offering
 
 *German: Produkt* · *Formerly: Curriculum* · *Domain: Course Planner* · [Manual](../../manual_user/area_modules/Course_Planner_Products.md)
 
+### Product implementations
+
+The list of a person's implementations, with their role and the status per implementation, including single courses and implementations in preparation. It is a tab in user management and in the person view of the Course Planner.
+
+*German: Produktdurchführungen* · *Formerly: Bildungsprodukte, Educational products* · *Domain: Course Planner*
+
 ### Product owner
 
 Curriculum role. Manages a whole product in the Course Planner with all elements and implementations below it.
@@ -3142,7 +3262,7 @@ The module for assessing an institution's own offerings and processes. It plans 
 
 Organisation role. An administrative organisation role. It plans the data collections of quality management, runs them and analyses the results.
 
-*German: Qualitätsverwalter:in* · *Domain: Roles* · [Manual](../../manual_user/basic_concepts/Roles/index.md)
+*German: Qualitätsverwalter:in* · *Formerly: Qualityverwalter:in* · *Domain: Roles* · [Manual](../../manual_user/basic_concepts/Roles/index.md)
 
 ### Question
 
@@ -3250,7 +3370,7 @@ A named system of grade values, for example the Swiss scale from 1 to 6. It sets
 
 ### Reaction time
 
-The number of days between the warning before a step of the life cycle and the step itself. If nobody reacts within this time, OpenOlat carries out the step.
+The number of days between the warning before a step of the lifecycle and the step itself. If nobody reacts within this time, OpenOlat carries out the step.
 
 *German: Reaktionsfrist* · *Domain: Platform* · [Manual](../../manual_admin/administration/Automatic_Group_Lifecycle.md)
 
@@ -3322,19 +3442,19 @@ The evaluation of a single data collection: the answers and key figures of the f
 
 ### Reporting
 
-The area in Selectus for the statistical evaluation of closed calls. A call in the status Reporting is only accessible here; the staff completes the data for the statistics and produces the Excel report of the procedure.
+The area in Selectus for the statistical evaluation of closed calls. A call in the status Reporting is only accessible here; the staff completes the data for the statistics and produces the Excel report of the procedure. The standard report counts per call the applications received and the applications with an A, B and C decision, split into female, male, other and not stated.
 
 *German: Reporting* · *Domain: Selectus*
 
 ### Reports (Coaching)
 
-The area of the coaching site where authorised roles produce Excel files about the coached persons from report templates, for example about issued certificates, absences or open booking orders. It evaluates the operation, not single learners.
+The area of the coaching site where authorised roles produce Excel files about the coached persons from report templates, for example about issued certificates, absences or booking orders, for a date range they choose at the start. It evaluates the operation, not single learners.
 
 *German: Reports* · *Domain: Coaching* · [Manual](../../manual_user/area_modules/Coaching_Reports/index.md)
 
 ### Reports (Course Planner)
 
-The area of the Course Planner with ready-made analyses of the booking orders, produced as Excel files from report templates. It is available in the overview for all implementations and as a tab on every product and every implementation for their own.
+The area of the Course Planner with the report Booking orders, produced as an Excel file for a chosen date range. It is available in the overview for all implementations and as a tab on every product and every implementation for their own.
 
 *German: Reports* · *Domain: Course Planner* · [Manual](../../manual_user/area_modules/Course_Planner_Reports/index.md)
 
@@ -3344,9 +3464,15 @@ The Administration section with system-wide evaluations: Certificates, Questions
 
 *German: Reports* · *Domain: Platform* · [Manual](../../manual_admin/administration/Reports.md)
 
+### Reports via REST
+
+The tab in the Course Planner administration with the list of accounts that start the Course Planner reports only through the REST API. These accounts see the data of all products and certification programs of the system, change nothing and do not log in to OpenOlat.
+
+*German: Reports über REST* · *Domain: Course Planner*
+
 ### Report templates
 
-A predefined query a report is produced from, with name, category, description and type. OpenOlat ships seven templates in the categories absences, booking orders and certificates; only those the role is authorised for are shown.
+A predefined query a report is produced from, with name, category, description and type. The person chooses the date range at the start. Coaching offers the templates Booking orders, Absences and Certificates, the Course Planner the template Booking orders; only those the role is authorised for are shown.
 
 *German: Reportvorlagen* · *Domain: Coaching* · [Manual](../../manual_user/area_modules/Coaching_Reports/index.md)
 
@@ -3358,7 +3484,7 @@ Up to five publications in full text that the applicant picks themselves as thei
 
 ### Request limit
 
-The limitation of the requests to the REST API per person and per IP address. A request above the limit receives the HTTP status 429 with the header Retry-After. The administration sets three values: requests per minute per person, parallel requests per person and requests per minute per IP address without authentication.
+The limitation of the requests to the REST API and to the MCP server per account, per IP address without authentication and, for the MCP server, also for the whole node. A request above the limit receives the HTTP status 429 with the header Retry-After. The REST API and the MCP server each have values of their own on their page of the administration.
 
 *German: Limite für Anfragen* · *Domain: Platform*
 
@@ -3388,9 +3514,9 @@ The group of a topic in the topic assignment that lists the coaches responsible 
 
 ### REST API
 
-A programming interface following the REST pattern. Third-party systems use it to create accounts, courses and enrolments without going through the interface.
+A programming interface following the REST pattern. Third-party systems use it to create accounts, courses and enrollments without going through the interface.
 
-*German: REST API* · *Domain: Integrations and standards* · [Manual](../../manual_admin/administration/REST_API.md)
+*German: REST-API* · *Domain: Integrations and standards* · [Manual](../../manual_admin/administration/REST_API.md)
 
 ### Results
 
@@ -3470,17 +3596,23 @@ The step in which the participant revises their solution after feedback and subm
 
 *German: Überarbeitung* · *Domain: Tasks and practice* · [Manual](../../manual_user/learningresources/Course_Element_Task/index.md)
 
+### Role manager
+
+Organisation role. An administrative organisation role. It grants and withdraws roles on the accounts of its own organisation.
+
+*German: Rollenverwalter:in* · *Domain: Roles* · [Manual](../../manual_user/basic_concepts/Roles/index.md)
+
 ### Role mapping
 
 The mapping of the OpenOlat course roles onto the roles of the LTI tool. It decides who may assess in the external tool and who may only work in it.
 
 *German: Rollen-Mapping* · *Domain: Integrations and standards* · [Manual](../../manual_admin/administration/LTI_Role_Mapping.md)
 
-### Roles manager
+### Role profile
 
-Organisation role. An administrative organisation role. It grants and withdraws roles on the accounts of its own organisation.
+An MCP profile that applies to all people who hold one of its roles in one of its organisations. Who is covered follows from the roles; nobody enters the people one by one.
 
-*German: Rollenverwalter:in* · *Domain: Roles* · [Manual](../../manual_user/basic_concepts/Roles/index.md)
+*German: Rollenprofil* · *Domain: Integrations and standards* · [Manual](../../manual_admin/administration/Core_functions/index.md)
 
 ### Roll call
 
@@ -3500,17 +3632,17 @@ The occupancy of a room by an event, with start, end and an optional buffer befo
 
 *German: Raumbuchung* · *Domain: Events and absences* · [Manual](../../manual_user/area_modules/Course_Planner_Rooms.md)
 
-### Room management
-
-The Room management area in the Course Planner: a read-only view of room scheduling and of the rooms of one's own organisations. Buildings and rooms are not maintained here but in the administration in the Rooms module.
-
-*German: Raumverwaltung* · *Domain: Events and absences* · [Manual](../../manual_user/area_modules/Course_Planner_Rooms.md)
-
-### Rooms
+### Rooms (module)
 
 The module for the physical rooms: buildings, rooms with a number of seats and their booking by events. The administration maintains buildings and rooms, room scheduling shows all bookings; without the module no rooms can be booked on events.
 
 *German: Räume* · *Domain: Events and absences* · [Manual](../../manual_admin/administration/Modules_Rooms.md)
+
+### Rooms (area)
+
+The Rooms area in the Course Planner: a read-only view of room scheduling and of the rooms of one's own organisations. Buildings and rooms are maintained by the administration in the Rooms module, not here.
+
+*German: Räume* · *Formerly: Raumverwaltung, Room management* · *Domain: Events and absences* · [Manual](../../manual_user/area_modules/Course_Planner_Rooms.md)
 
 ### Room scheduling
 
@@ -3550,7 +3682,7 @@ A form with a rubric that coaches fill in while assessing. It makes the criteria
 
 ### Rule
 
-A criterion that must be met before a reminder goes out, for example the enrolment date or the course status. Several rules are always joined with "and".
+A criterion that must be met before a reminder goes out, for example the enrollment date or the course status. Several rules are always joined with "and".
 
 *German: Bedingung* · *Domain: Course* · [Manual](../../manual_user/learningresources/Course_Reminders.md)
 
@@ -3566,7 +3698,7 @@ The connection to the Safe Exam Browser. The assessment mode requires this brows
 
 A template with settings of the Safe Exam Browser that the administration creates under e-Assessment and that authors select in the assessment mode or in the assessment inspection. It is a form that is maintained in OpenOlat, or an imported SEB file whose settings are read-only. One active template is the default and is preselected.
 
-*German: Safe Exam Browser Konfigurationsvorlage* · *Domain: Assessment* · [Manual](../../manual_admin/administration/e-Assessment_AssessmentMgmt.md)
+*German: Safe-Exam-Browser-Konfigurationsvorlage* · *Formerly: Safe Exam Browser Konfigurationsvorlage* · *Domain: Assessment* · [Manual](../../manual_admin/administration/e-Assessment_AssessmentMgmt.md)
 
 ### Sample solution
 
@@ -3582,7 +3714,7 @@ The schedule of a project with single events, recurring events and milestones. T
 
 ### Scope
 
-The switches above the lists People, Courses and Events / Absences with which a person picks one of their roles: As coach, As course owner, As master coach, As principal, As line manager, As education manager or As role of a user relation. The list then shows only whom they coach in that role.
+The selection with which a person picks one of their roles in the lists of Coaching. The list then shows only whom or what they coach in that role. People offers Participants, As principal, As Line manager, As Education manager and As "…" with the role of a user relation. Courses offers As course owner, As master coach and As coach in the filter Roles. Events / Absences offers As teacher and As master coach.
 
 *German: Fokus* · *Domain: Coaching* · [Manual](../../manual_user/area_modules/Coaching/index.md)
 
@@ -3660,7 +3792,7 @@ A course element with which participants pick a set number of course elements be
 
 ### Selection (concept)
 
-The choice of a topic by a participant in the topic broker, with a priority. From the selections of all persons OpenOlat calculates the enrolment.
+The choice of a topic by a participant in the topic broker, with a priority. From the selections of all persons OpenOlat calculates the enrollment.
 
 *German: Auswahl* · *Domain: Course* · [Manual](../../manual_user/learningresources/Course_Element_Topic_Broker.md)
 
@@ -3717,6 +3849,12 @@ The log entry for a reminder that actually went out, with recipient, send time a
 A horizontal line that separates two sections of a page.
 
 *German: Separator* · *Domain: Content and media* · [Manual](../../manual_user/basic_concepts/Content_Editor/index.md)
+
+### Settings
+
+The page in the personal menu with the preferences of an account, in the tabs System, WebDAV, Instant Messaging, Terms of use, User data and GUI preferences. When an AI feature is available for persons, the tab AI settings is added.
+
+*German: Einstellungen* · *Domain: Platform* · [Manual](../../manual_user/personal_menu/Settings.md)
 
 ### Shared by me
 
@@ -3782,13 +3920,13 @@ An entry of the main navigation in the top row, for example Courses, Groups, Cat
 
 The Administration page that manages the tabs of the main navigation: order, enabled, access per site and an alternative when access is denied. Plus the configuration of the info pages 1 to 4 and the external sites 1 and 2.
 
-*German: Bereiche* · *Domain: Platform* · [Manual](../../manual_admin/administration/Customizing.md)
+*German: Bereiche* · *Domain: Platform* · [Manual](../../manual_admin/administration/Customizing/index.md)
 
 ### SMS reminders
 
 Reminders as a text message instead of an e-mail. They depend on an SMS provider and are switched on separately in the administration.
 
-*German: SMS Erinnerungen* · *Domain: Course*
+*German: SMS-Erinnerungen* · *Domain: Course*
 
 ### Sponsor / Client
 
@@ -3902,7 +4040,7 @@ System role. A system role. It opens the Administration area and thereby the sys
 
 The theme that sets the look and colours of the whole OpenOlat instance, including the background image of the login page. The administration chooses it under Customizing on the page Darstellung. A theme can bring its own layout templates for courses, which appear in the course as System template.
 
-*German: Systemlayout* · *Domain: Platform* · [Manual](../../manual_admin/administration/Customizing.md)
+*German: Systemlayout* · *Domain: Platform* · [Manual](../../manual_admin/administration/Customizing/index.md)
 
 ### System roles
 
@@ -3910,13 +4048,7 @@ The three roles that apply to the whole system and belong to no organisation: sy
 
 *German: Systemrollen* · *Domain: Roles*
 
-### System settings (area)
-
-The page in the personal menu with the preferences of an account, in the tabs System, WebDAV, Instant Messaging, Terms of use, User data and GUI preferences. When an AI feature is available for persons, the tab AI settings is added.
-
-*German: Einstellungen* · *Domain: Platform* · [Manual](../../manual_user/personal_menu/Settings.md)
-
-### System settings (concept)
+### System settings
 
 The preferences of an account in the System tab of the settings: language, e-mail notification, character set for downloads, document editor, session resume and the personal landing page. In user management the tab of the same name shows and changes them.
 
@@ -3977,6 +4109,12 @@ The AI feature that assigns a text to the right taxonomy level using an embeddin
 Course role. A person who holds an event. They record the attendance and close the event. The role belongs to the event and not to the course.
 
 *German: Dozent:in* · *Domain: Roles* · [Manual](../../manual_user/learningresources/Events_and_absences.md)
+
+### Teachers / master coaches permissions
+
+The system-wide switches in the events and absences module that set what teachers and master coaches may do with absences, notices and appeals, for example authorise absences or authorise appeals. They apply to all courses alike.
+
+*German: Dozent:innen / Klassenlehrer:innen Berechtigungen* · *Domain: Events and absences* · [Manual](../../manual_admin/administration/Modules_Events_and_Absences.md)
 
 ### Teaching assessment
 
@@ -4072,7 +4210,7 @@ One person's run through a test, from the first question to the submission. It h
 
 The analysis of a test that has been taken: figures per question, discrimination index, difficulty and the distribution of the results.
 
-*German: Test Statistiken* · *Domain: Testing and question bank* · [Manual](../../manual_user/learningresources/Statistics_Test.md)
+*German: Teststatistiken* · *Domain: Testing and question bank* · [Manual](../../manual_user/learningresources/Statistics_Test.md)
 
 ### Text
 
@@ -4112,7 +4250,7 @@ The time axis below the video. It shows every event in its place: chapter, annot
 
 ### Time period
 
-A centrally maintained, named period such as a semester or a quarter that a course can choose as its execution period. It serves filtering and sorting in the authoring area and in the Course Planner lists.
+A centrally maintained, named period such as a semester or a quarter that a course can choose as its execution period. It serves filtering and sorting in the authoring area and in the Course Planner lists. Since 21.2 it is also a date range of a report, a filter in the authoring area and a column of the course list in Coaching.
 
 *German: Zeitabschnitt* · *Domain: Course Planner* · [Manual](../../manual_admin/administration/Modules_Time_Period.md)
 
@@ -4144,11 +4282,17 @@ An open item with a due date, a responsible person and a status. To-dos come int
 
 The external application connected through LTI.
 
-*German: Tool* · *Domain: Integrations and standards* · [Manual](../../manual_admin/administration/LTI_External_tools.md)
+*German: Tool* · *Domain: Integrations and standards* · [Manual](../../manual_admin/administration/LTI_External_tools/index.md)
+
+### Toolbar
+
+The bar with the tools of a course, for example course search, glossary, course chat, course calendar, participant list, e-mail, blog, wiki, forum, documents and the external course tools. The course owners switch each tool on separately in the Toolbar tab of the course settings. Whoever switches off "Toolbar visible for participants" also switches off all tools on saving.
+
+*German: Toolbar* · *Domain: Course* · [Manual](../../manual_user/learningresources/Course_Settings_Toolbar.md)
 
 ### Topic
 
-A selectable topic in the topic broker, with a title, a description, a minimum and maximum number of participants, an optional execution period and a group restriction. Participants pick several topics and rank them by priority.
+A selectable topic in the topic broker, with a title, a description, a minimum and maximum number of participants, a group restriction and an execution with a fixed period or with specific dates. Participants pick several topics and rank them by priority.
 
 *German: Thema* · *Domain: Course* · [Manual](../../manual_user/learningresources/Course_Element_Topic_Broker.md)
 
@@ -4176,17 +4320,11 @@ The conversion of an uploaded video file into several resolutions, so that playb
 
 *German: Transkodierung* · *Domain: Learning resources* · [Manual](../../manual_admin/administration/Modules_Video.md)
 
-### Trash (Course)
-
-The area deleted learning resources are moved to first. From there they can be restored, until they are deleted for good.
-
-*German: Papierkorb* · *Domain: Course* · [Manual](../../manual_user/learningresources/Access_configuration.md)
-
 ### Trash (Platform)
 
 The trash of a folder. Deleted files and subfolders land there first and can be restored; after 30 days the system deletes them for good. The administration sets the period or switches the automatic deletion off.
 
-*German: Papierkorb* · *Domain: Platform* · [Manual](../../manual_user/basic_concepts/Folder_Concept.md)
+*German: Papierkorb* · *Domain: Platform* · [Manual](../../manual_user/basic_concepts/Folder_Concept/index.md)
 
 ### Trash (ePortfolio)
 
@@ -4260,7 +4398,7 @@ Organisation role. An administrative organisation role. It manages the accounts 
 
 The fields of an account such as first name, e-mail or institution. The administration decides per property and per usage context whether it is used, whether it is mandatory, whether only administrators see it and whether the person may change it themselves.
 
-*German: Benutzer:innen-Attribute* · *Domain: Platform* · [Manual](../../manual_admin/administration/Customizing.md)
+*German: Benutzer:innen-Attribute* · *Domain: Platform* · [Manual](../../manual_admin/administration/Customizing/index.md)
 
 ### User relations
 
@@ -4273,12 +4411,6 @@ The people list in Coaching for a relation role, such as mentor to mentee: it sh
 The search form of the coaching site that finds a coached person by name, username or further attributes. Without input it returns the whole list of coached persons.
 
 *German: Personensuche* · *Domain: Coaching* · [Manual](../../manual_user/area_modules/Coaching_User_Search.md)
-
-### User sessions
-
-The Administration page under System that shows the signed-in sessions and ends them one by one or all at once. The Configuration tab holds the session timeout, the maximum number of sessions and the block on new logins.
-
-*German: Aktive Sitzungen* · *Domain: Platform* · [Manual](../../manual_admin/administration/System.md)
 
 ### User tools
 
@@ -4340,7 +4472,7 @@ The working surface of the video learning resource. Chapters, annotations, comme
 
 A course element that shows up to two live streams in a set time window, single or side by side. The administration sets up the stream addresses as URL templates.
 
-*German: Video Livestream* · *Domain: Course* · [Manual](../../manual_user/learningresources/Course_Element_Video_Livestream.md)
+*German: Video-Livestream* · *Formerly: Video Livestream* · *Domain: Course* · [Manual](../../manual_user/learningresources/Course_Element_Video_Livestream.md)
 
 ### Video task (Course)
 
@@ -4364,7 +4496,7 @@ A room for a session in real time, with video, audio, a shared screen and a reco
 
 A model that can read images. The image description generator needs it, because a pure language model does not see an image.
 
-*German: Vision Modell* · *Domain: Artificial intelligence* · [Manual](../../manual_admin/administration/External_Tools_AI.md)
+*German: Vision-Modell* · *Domain: Artificial intelligence* · [Manual](../../manual_admin/administration/External_Tools_AI.md)
 
 ### Visiting card
 
@@ -4403,6 +4535,12 @@ The mirror of the catalog outside the login: people without an account see offer
 A separate password for file access through WebDAV. It is kept apart from the sign-in password, because WebDAV programs store the password permanently.
 
 *German: WebDAV* · *Domain: Platform* · [Manual](../../manual_admin/administration/WebDAV.md)
+
+### WebSocket
+
+The switch that turns on a permanent connection between the browser window and the server. Through it the server reports changes of the page at once, for example new messages in the chat. Without it, or when the connection fails, the browser asks the server at intervals.
+
+*German: WebSocket* · *Domain: Platform* · [Manual](../../manual_admin/administration/Core_functions/index.md)
 
 ### Whiteboard
 

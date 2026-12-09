@@ -1,6 +1,6 @@
 # Glossar
 
-Ein Referenzglossar produktspezifischer Begriffe in OpenOlat. Diese Begriffe haben innerhalb des OpenOlat-LMS eine bestimmte Bedeutung. Das Glossar wird automatisch aus dem OpenOlat-Begriffsmodell generiert und umfasst 740 Begriffe.
+Ein Referenzglossar produktspezifischer Begriffe in OpenOlat. Diese Begriffe haben innerhalb des OpenOlat-LMS eine bestimmte Bedeutung. Das Glossar wird automatisch aus dem OpenOlat-Begriffsmodell generiert und umfasst 763 Begriffe.
 
 ## A
 
@@ -114,9 +114,9 @@ Anbindung des Webkonferenzsystems Adobe Connect.
 
 ### Aktive Sitzungen
 
-Die Seite der Administration unter System, die die angemeldeten Sitzungen zeigt und sie einzeln oder alle beendet. Im Tab Konfiguration stehen Session-Timeout, maximale Anzahl Sessions und die Sperre neuer Logins.
+Die Seite der Administration unter System, die die angemeldeten Sitzungen zeigt und sie einzeln oder alle beendet. Im Tab Konfiguration stehen Session-Timeout, maximale Anzahl Sessions und die Sperre neuer Logins. Seit 21.2 kommen das Segment MCP-Sitzungen und im Segment Details die Sitzungen pro Kanal dazu.
 
-*Englisch: User sessions* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/System.de.md)
+*Englisch: Active sessions* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/System.de.md)
 
 ### Aktivität
 
@@ -142,7 +142,7 @@ Der Bereich, in dem die Antworten mehrerer Datenerhebungen gemeinsam ausgewertet
 
 *Englisch: Analysis* · *Bereich: Qualitätsmanagement und Formulare* · [Handbuch](../../manual_user/area_modules/Quality_Management_Analysis.de.md)
 
-### Analytics Modul
+### Analytics-Modul
 
 Das Modul, das einen externen Dienst zur Auswertung des Nutzungsverhaltens einbindet: wo Personen ihre Zeit verbringen, welche Browser und Geräte sie verwenden. Zur Wahl stehen Google Analytics und Matomo. Die Betreiberin muss die Personen auf den Dienst hinweisen.
 
@@ -216,7 +216,7 @@ Das Begleitschreiben einer Bewerbung, in dem die bewerbende Person ihr Interesse
 
 ### Anthropic Claude
 
-Der KI Anbieter Anthropic Claude, angebunden über einen API Schlüssel. Die Nutzung verursacht Kosten im Konto der Betreiberin.
+Der KI-Anbieter Anthropic Claude, angebunden über einen API-Schlüssel. Die Nutzung verursacht Kosten im Konto der Betreiberin.
 
 *Englisch: Anthropic Claude* · *Bereich: Künstliche Intelligenz* · [Handbuch](../../manual_admin/administration/External_Tools_AI.de.md)
 
@@ -240,13 +240,13 @@ Die Erfassung der Anwesenheit je Teilnehmende und je Einheit eines Termins durch
 
 ### API-Key
 
-Ein Paar aus Client ID und Client Secret, mit dem sich ein Fremdsystem an der REST API anmeldet. Die Kontoverwaltung legt es unter Authentifizierung an; das Secret ist nur einmal lesbar. Die Administration kann den API-Zugriff auf Konten mit API-Key beschränken.
+Ein Paar aus Client ID und Client Secret, mit dem sich ein Fremdsystem an der REST-API anmeldet. Die Kontoverwaltung legt es unter Authentifizierung an; das Secret ist nur einmal lesbar. Die Administration kann den API-Zugriff auf Konten mit API-Key beschränken.
 
 *Englisch: API Key* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/REST_API.de.md)
 
 ### Archivierung & Reports
 
-Das Kurswerkzeug, mit dem Besitzende ein Gesamtarchiv oder ein Teilarchiv des Kurses erstellen und Berichte wie den Forenbericht erzeugen.
+Das Kurswerkzeug, mit dem Besitzende ein Gesamtarchiv oder ein Teilarchiv des Kurses erstellen und Berichte wie den Forenbericht oder die Datei Mitgliedschaften erzeugen.
 
 *Englisch: Archiving & Reporting* · *Bereich: Kurs* · [Handbuch](../../manual_user/learningresources/Course_Archiving/index.de.md)
 
@@ -282,11 +282,11 @@ Modul, mit dem Personen Audio und Video direkt im Browser aufnehmen: im Media Ce
 
 ### Audit-Log
 
-Das Protokoll der Aufrufe der REST API, im Segment Audit-Log der Seite REST API. Es hält alle schreibenden Aufrufe (PUT, POST, DELETE) und alle abgelehnten Aufrufe fest, lesende Aufrufe nur mit einer eigenen Option. Jeder Eintrag nennt unter anderem Person, IP-Adresse, Pfad, Status und Dauer.
+Das Protokoll der Aufrufe der REST-API und des MCP-Servers. Es hält alle schreibenden und alle abgelehnten Aufrufe fest, lesende Aufrufe nur mit einer eigenen Option. Jeder Eintrag nennt unter anderem Kanal, Person, IP-Adresse, Pfad oder Tool, Status und Dauer. REST-API und MCP-Server zeigen ihr Audit-Log je in einem eigenen Segment.
 
 *Englisch: Audit log* · *Bereich: Plattform*
 
-### Audit-Log Eintrag
+### Audit-Log-Eintrag
 
 Ein einzelner protokollierter Aufruf im Audit-Log. Er hält Datum, Kanal, Methode, Pfad, Status, Dauer, IP-Adresse, Person, Authentifizierung und User-Agent fest, auf Wunsch auch den Request-Body.
 
@@ -306,9 +306,9 @@ Kursbaustein für einen Aufgabenworkflow mit konfigurierbaren Teilschritten: Auf
 
 ### Aufgaben
 
-Der Abschnitt der Coaching-Einstiegsseite mit der eigenen Arbeit: Bewertungsaufträge, Reports und Auftragsverwaltung. Welche Buttons erscheinen, hängt von Rolle und Modulen ab.
+Der Abschnitt der Coaching-Einstiegsseite bis 21.1 mit der eigenen Arbeit: Bewertungsaufträge, Reports und Auftragsverwaltung. Welche Buttons erscheinen, hängt von Rolle und Modulen ab.
 
-*Englisch: Assignments* · *Bereich: Coaching* · [Handbuch](../../manual_user/area_modules/Coaching/index.de.md)
+*Englisch: Assignments* · *Veraltet seit Release 21.2* · *Bereich: Coaching* · [Handbuch](../../manual_user/area_modules/Coaching/index.de.md)
 
 ### Aufgabenstellung
 
@@ -340,13 +340,13 @@ Eine ausgeschriebene Professur in Selectus. Sie enthält den Ausschreibungstext,
 
 *Englisch: Position* · *Bereich: Selectus*
 
-### Ausstehende Bestätigungen
+### Ausstehende Mitgliedschaften (Bereich)
 
 Der Bereich des Coaching mit den Buchungen von Durchführungen, die noch eine Bestätigung brauchen. Er erscheint, wenn Course Planner und Rechnungen eingeschaltet sind und die Person das Recht Ausstehende Kursbuchungen hat.
 
-*Englisch: Pending confirmations* · *Bereich: Coaching* · [Handbuch](../../manual_user/area_modules/Coaching_People.de.md)
+*Englisch: Pending memberships* · *Früher: Ausstehende Bestätigungen, Pending confirmations* · *Bereich: Coaching* · [Handbuch](../../manual_user/area_modules/Coaching_People.de.md)
 
-### Ausstehende Mitgliedschaften
+### Ausstehende Mitgliedschaften (Begriff)
 
 Die Mitgliedschaften einer Person in Durchführungen, die eine Genehmigung durch Linienvorgesetzte oder Ausbildungsverantwortliche brauchen. In der Detailansicht der Person im Coaching stehen dazu Akzeptieren und Ablehnen.
 
@@ -418,7 +418,7 @@ Eine digitale Auszeichnung nach dem Standard Open Badges, mit Bild, Kriterien un
 
 Die Art eines Badges, mit Bild, Beschreibung, Herausgeber und Vergabekriterien. Die einzelne Auszeichnung ist eine Ausgabe dieser Klasse an eine Person. Eine Badge-Klasse kann in mehreren Versionen vorliegen; Empfangende behalten die vergebene Version.
 
-*Englisch: Badge class* · *Bereich: Nachweise* · [Handbuch](../../manual_user/learningresources/OpenBadges.de.md)
+*Englisch: Badge class* · *Bereich: Nachweise* · [Handbuch](../../manual_user/learningresources/OpenBadges/index.de.md)
 
 ### Barrierefreiheit
 
@@ -484,7 +484,7 @@ Grundrolle jedes Kontos, auch Home Base genannt. Sie legt fest, was eine Person 
 
 Die Felder eines Kontos wie Vorname, E-Mail oder Institution. Die Administration bestimmt je Attribut und je Verwendungskontext, ob es verwendet wird, ob es zwingend ist, ob nur Administrierende es sehen und ob die Person es selbst ändern darf.
 
-*Englisch: User Properties* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/Customizing.de.md)
+*Englisch: User Properties* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/Customizing/index.de.md)
 
 ### Benutzerverwalter:in
 
@@ -514,7 +514,7 @@ Ein Kapitel einer Mappe. Ein Bereich trägt einen Titel, eine Zusammenfassung, e
 
 Die Seite der Administration, die die Bereiche der Hauptnavigation verwaltet: Reihenfolge, Aktiviert, Zugang je Bereich und eine Alternative bei verwehrtem Zugang. Dazu die Konfiguration der Infoseiten 1 bis 4 und der Externen Seiten 1 und 2.
 
-*Englisch: Sites* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/Customizing.de.md)
+*Englisch: Sites* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/Customizing/index.de.md)
 
 ### Besitzer:in
 
@@ -632,7 +632,7 @@ Das Formular im Bewertungswerkzeug, in dem Betreuende für eine Person Status, P
 
 ### Bewertungs-Kit (Referenz + Musterantwort)
 
-Die Vorgabe, an der die Essay Bewertung eine Antwort misst: Lernziel, Quelltext-Auszug, Musterantwort, Schlüsselpunkte, Bewertungskriterien und häufige Missverständnisse. Der Essay Fragen Generator füllt es vor, die Autorin pflegt es im Tab "KI-Feedback" der Frage. Ohne Kit hat die KI keinen Massstab.
+Die Vorgabe, an der die Essay-Bewertung eine Antwort misst: Lernziel, Quelltext-Auszug, Musterantwort, Schlüsselpunkte, Bewertungskriterien und häufige Missverständnisse. Der Essay-Fragen-Generator füllt es vor, die Autorin pflegt es im Tab "KI-Feedback" der Frage. Ohne Kit hat die KI keinen Massstab.
 
 *Englisch: Grading kit (reference + model answer)* · *Bereich: Künstliche Intelligenz* · [Handbuch](../../manual_user/area_modules/Question_Bank_Create_Questions.de.md)
 
@@ -692,7 +692,7 @@ Lernressource für eine einzelne Bilddatei.
 
 ### Bildbeschreibungs-Generator
 
-KI Funktion, die für hochgeladene Bilder Titel, Beschreibung, Alt-Text und Schlagwörter erzeugt. Der Alt-Text ist der Teil, der für die Barrierefreiheit zählt. Im Media Center startet sie per Button, beim Markdown-Import in den Content Editor läuft sie im Hintergrund. Für SVG-Bilder steht sie nicht zur Verfügung.
+KI-Funktion, die für hochgeladene Bilder Titel, Beschreibung, Alt-Text und Schlagwörter erzeugt. Der Alt-Text ist der Teil, der für die Barrierefreiheit zählt. Im Media Center startet sie per Button, beim Markdown-Import in den Content Editor läuft sie im Hintergrund. Für SVG-Bilder steht sie nicht zur Verfügung.
 
 *Englisch: Image Description Generator* · *Bereich: Künstliche Intelligenz* · [Handbuch](../../manual_admin/administration/External_Tools_AI.de.md)
 
@@ -800,9 +800,9 @@ Der Nachweis der operativen Erfahrung einer bewerbenden Person, mit Art und Anza
 
 *Englisch: Surgical expertise* · *Bereich: Selectus*
 
-### Cloud Login
+### Cloud-Login
 
-Sammelbegriff für die Anmeldeverfahren, bei denen ein Fremdanbieter die Anmeldung übernimmt und OpenOlat nur die Bestätigung erhält. In der Oberfläche heisst der Bereich Cloud Login.
+Sammelbegriff für die Anmeldeverfahren, bei denen ein Fremdanbieter die Anmeldung übernimmt und OpenOlat nur die Bestätigung erhält. In der Oberfläche heisst der Bereich Cloud-Login.
 
 *Englisch: Cloud login* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/Login/index.de.md)
 
@@ -830,17 +830,11 @@ Der blockbasierte Editor, mit dem Inhalte aus Absätzen, Bildern, Tabellen und F
 
 *Englisch: Content editor* · *Bereich: Inhalte und Medien* · [Handbuch](../../manual_user/basic_concepts/Content_Editor/index.de.md)
 
-### Contexts
+### Core-Konfiguration
 
-Ein Verwendungskontext eines Benutzerattributs, zum Beispiel das Profil, die Registrierung oder die Visitenkarte. Je Kontext und Attribut gibt es vier Schalter: Verwenden, Zwingend, Admin only und User readonly.
+Der Abschnitt der Administration mit den Grundfunktionen der Plattform: E-Mail, Dateien und Ordner, Startseite, REST-API, MCP-Server, WebDAV, WebSocket, Kalender, Benachrichtigungen und weitere.
 
-*Englisch: Contexts* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/E-Mail_Settings.de.md)
-
-### Core Konfiguration
-
-Der Abschnitt der Administration mit den Grundfunktionen der Plattform: E-Mail, Dateien und Ordner, Startseite, REST API, WebDAV, Kalender, Benachrichtigungen und weitere.
-
-*Englisch: Core functions* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/Core_functions/index.de.md)
+*Englisch: Core configuration* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/Core_functions/index.de.md)
 
 ### Course Planner (Course Planner)
 
@@ -858,7 +852,7 @@ Der Bereich für die Planung des Bildungsangebots: Produkte, deren Elemente, die
 
 Die Rollen, die an einem Produkt oder einem Element des Course Planner hängen und von dort in die Kurse wirken.
 
-*Englisch: Course Planner roles* · *Bereich: Rollen* · [Handbuch](../../manual_user/area_modules/Course_Planner/index.de.md)
+*Englisch: Course Planner roles* · *Früher: Course Planner Rollen* · *Bereich: Rollen* · [Handbuch](../../manual_user/area_modules/Course_Planner/index.de.md)
 
 ### COVID-Zertifikat
 
@@ -882,7 +876,7 @@ Lernressource im Format IMS Content Packaging. Sie enthält fertigen Lerninhalt 
 
 Der Abschnitt der Administration für das Erscheinungsbild und die Anpassung der Plattform: Bereiche, Hilfe, Benutzer:innen-Attribute, Impressum, Nutzungsbedingungen und Sprachen.
 
-*Englisch: Customizing* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/Customizing.de.md)
+*Englisch: Customizing* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/Customizing/index.de.md)
 
 ## D
 
@@ -992,7 +986,7 @@ Dienst von LTI 1.3, mit dem Autor:innen im Kursbaustein LTI-Seite einen bestimmt
 
 Die eingerichtete Verbindung zu einem LTI-Tool oder einer LTI-Plattform, mit Schlüsseln, Adressen und der Angabe, welche Daten übertragen werden. Ein Deployment gilt für einen einzelnen Kurs oder eine Gruppe (lokal) oder für das ganze System (global, mit Shared Deployment).
 
-*Englisch: Deployment* · *Bereich: Integrationen und Standards* · [Handbuch](../../manual_admin/administration/LTI_External_tools.de.md)
+*Englisch: Deployment* · *Bereich: Integrationen und Standards* · [Handbuch](../../manual_admin/administration/LTI_External_tools/index.de.md)
 
 ### Diagramm
 
@@ -1060,6 +1054,12 @@ Kursrolle. Person, die einen Termin hält. Sie erfasst die Anwesenheit und schli
 
 *Englisch: Teacher* · *Bereich: Rollen* · [Handbuch](../../manual_user/learningresources/Events_and_absences.de.md)
 
+### Dozent:innen / Klassenlehrer:innen Berechtigungen
+
+Die systemweiten Schalter im Modul Termine und Absenzen, die festlegen, was Dozent:innen und Klassenlehrer:innen mit Absenzen, Meldungen und Rekursen tun dürfen, etwa Absenzen entschuldigen oder Rekurse bewilligen. Sie gelten für alle Kurse gleich.
+
+*Englisch: Teachers / master coaches permissions* · *Bereich: Termine und Absenzen* · [Handbuch](../../manual_admin/administration/Modules_Events_and_Absences.de.md)
+
 ### Drag and Drop
 
 Fragetyp wie die Matrix, aber mit Ziehen statt Ankreuzen. Die Testperson zieht die Begriffe in die passenden Kategorien.
@@ -1088,15 +1088,15 @@ Der konkrete Durchgang eines Bildungsangebots, mit Zeitraum, Ort, Mitgliedern un
 
 Der Ablauf einer Durchführung durch ihre Status, von Vorbereitung über Bestätigt bis Beendet. Die Automatisierung setzt die Status zu Zeitpunkten, die sich auf den Durchführungszeitraum beziehen. Der Elementtyp gibt die Regeln vor, die Durchführung kann sie überschreiben.
 
-*Englisch: Implementation life cycle* · *Bereich: Course Planner* · [Handbuch](../../manual_user/area_modules/Course_Planner_Implementations.de.md)
+*Englisch: Implementation lifecycle* · *Bereich: Course Planner* · [Handbuch](../../manual_user/area_modules/Course_Planner_Implementations.de.md)
 
 ## E
 
 ### Ebenentyp
 
-Die Art einer Taxonomieebene. Der Ebenentyp legt fest, ob Ebenen dieses Typs sichtbar sind, als Kompetenz taugen und Leistungsnachweise gruppieren dürfen.
+Die Art einer Taxonomieebene. Der Ebenentyp legt fest, ob Ebenen dieses Typs sichtbar sind, als Kompetenz taugen und Leistungsnachweise gruppieren dürfen. Er bestimmt auch die erlaubten Untertypen, die CSS-Klasse und die Rechte im Dokumentenpool.
 
-*Englisch: Level type* · *Bereich: Lernressourcen* · [Handbuch](../../manual_admin/administration/Modules_Taxonomy.de.md)
+*Englisch: Level type* · *Früher: Leveltyp* · *Bereich: Lernressourcen* · [Handbuch](../../manual_admin/administration/Modules_Taxonomy.de.md)
 
 ### Edubase (Kurs)
 
@@ -1118,7 +1118,7 @@ Kursbaustein, der einen Inhalt aus der Bildungscloud edu-sharing im Kurs anzeigt
 
 ### edu-sharing (Integrationen und Standards)
 
-Anbindung des Repositoriums edu-sharing. Inhalte bleiben in der Bildungscloud und werden im Kurs referenziert.
+Anbindung des Repositoriums edu-sharing. Inhalte bleiben in der Bildungscloud und werden im Kurs referenziert. OpenOlat erkennt die Version des Repositoriums und signiert die Anfragen passend; unterstützt sind edu-sharing 8.x, 9.x und ab 10.0.6.
 
 *Englisch: edu-sharing* · *Bereich: Integrationen und Standards* · [Handbuch](../../manual_user/learningresources/Course_Element_edu_Sharing.de.md)
 
@@ -1174,25 +1174,25 @@ Das ausgefüllte Formular zu einer Aufgabe vom Typ Formular. Die Person schätzt
 
 Ein Durchlauf des Zuteilungsalgorithmus. Von Hand gestartet, lassen sich mehrere Durchläufe rechnen und vergleichen; die Betreuenden akzeptieren einen davon.
 
-*Englisch: Enrolment process* · *Bereich: Kurs* · [Handbuch](../../manual_user/learningresources/Course_Element_Topic_Broker.de.md)
+*Englisch: Enrollment process* · *Bereich: Kurs* · [Handbuch](../../manual_user/learningresources/Course_Element_Topic_Broker.de.md)
 
 ### Einschreibung (Kursbaustein)
 
 Kursbaustein, über den sich Teilnehmende selbst in Kursgruppen eintragen. Er kann Plätze begrenzen und eine Warteliste führen.
 
-*Englisch: Enrolment* · *Bereich: Kurs* · [Handbuch](../../manual_user/learningresources/Course_Element_Enrolment.de.md)
+*Englisch: Enrollment* · *Bereich: Kurs* · [Handbuch](../../manual_user/learningresources/Course_Element_Enrolment.de.md)
 
 ### Einschreibung (Begriff)
 
 Die verbindliche Zuteilung eines Themas an eine teilnehmende Person in der Themenbörse. Sie folgt auf den Auswahlzeitraum, automatisch oder von Hand ausgelöst, und berechnet sich mit einem fairen Algorithmus aus Auswahlen und Prioritäten.
 
-*Englisch: Enrolment* · *Bereich: Kurs* · [Handbuch](../../manual_user/learningresources/Course_Element_Topic_Broker.de.md)
+*Englisch: Enrollment* · *Bereich: Kurs* · [Handbuch](../../manual_user/learningresources/Course_Element_Topic_Broker.de.md)
 
 ### Einstellungen
 
 Die Seite im persönlichen Menü mit den Voreinstellungen eines Kontos, in den Tabs System, WebDAV, Instant-Messaging, Nutzungsbedingungen, Personendaten und GUI-Einstellungen. Ist eine KI-Funktion für Personen verfügbar, kommt der Tab KI-Einstellungen dazu.
 
-*Englisch: System settings* · *Bereich: Plattform* · [Handbuch](../../manual_user/personal_menu/Settings.de.md)
+*Englisch: Settings* · *Bereich: Plattform* · [Handbuch](../../manual_user/personal_menu/Settings.de.md)
 
 ### Einstufung/Noten
 
@@ -1266,11 +1266,11 @@ Der Text, den eine Erinnerung versendet: Betreff und Inhalt, mit Variablen für 
 
 *Englisch: E-mail message* · *Bereich: Kurs* · [Handbuch](../../manual_user/learningresources/Course_Reminders.de.md)
 
-### E-Mail Postfach und Versand
+### E-Mail-Postfach und Versand
 
-Die Seite der Administration unter Core Konfiguration, E-Mail. Sie schaltet das OpenOlat Postfach ein und entscheidet, ob E-Mails nur ins Postfach oder zusätzlich an die persönliche E-Mail-Adresse gehen; dazu die E-Mail Vorlage.
+Die Seite der Administration unter Core-Konfiguration, E-Mail. Sie schaltet das interne Postfach ein und entscheidet, ob E-Mails nur ins Postfach oder zusätzlich an die persönliche E-Mail-Adresse gehen; dazu die E-Mail-Vorlage.
 
-*Englisch: E-mail inbox and outbox* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/E-Mail_Settings.de.md)
+*Englisch: E-mail inbox and outbox* · *Früher: OpenOlat Postfach* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/E-Mail_Settings.de.md)
 
 ### E-Mail-Protokoll
 
@@ -1362,15 +1362,15 @@ Eine frühere Erhebung zum selben Gegenstand, die als Vergleichswert dient. Ohne
 
 *Englisch: Previous survey* · *Bereich: Qualitätsmanagement und Formulare*
 
-### Essay Bewertung
+### Essay-Bewertung
 
-KI Funktion, die zu Freitextantworten der Lernenden ein formatives Feedback erzeugt. Sie liefert Hinweise zur Antwort, keine Note und keinen Status. Sie wirkt nur im Quiz einer Seite, nicht in den Kursbausteinen Test und Selbsttest. Die Bewertung bleibt bei den Betreuenden.
+KI-Funktion, die zu Freitextantworten der Lernenden ein formatives Feedback erzeugt. Sie liefert Hinweise zur Antwort, keine Note und keinen Status. Sie wirkt nur im Quiz einer Seite, nicht in den Kursbausteinen Test und Selbsttest. Die Bewertung bleibt bei den Betreuenden.
 
 *Englisch: Essay Grading* · *Bereich: Künstliche Intelligenz* · [Handbuch](../../manual_admin/administration/External_Tools_AI.de.md)
 
-### Essay Fragen Generator
+### Essay-Fragen-Generator
 
-KI Funktion, die aus einem Quelltext oder einer hochgeladenen Datei Freitextfragen samt Bewertungskriterien erstellt. Die Kriterien sind die Grundlage, auf der die Essay Bewertung später Feedback erzeugt.
+KI-Funktion, die aus einem Quelltext oder einer hochgeladenen Datei Freitextfragen samt Bewertungskriterien erstellt. Die Kriterien sind die Grundlage, auf der die Essay Bewertung später Feedback erzeugt.
 
 *Englisch: Essay Question Generator* · *Bereich: Künstliche Intelligenz* · [Handbuch](../../manual_admin/administration/External_Tools_AI.de.md)
 
@@ -1422,6 +1422,12 @@ Ein Tab der Hauptnavigation, der eine fremde Webadresse öffnet, eingebettet als
 
 *Englisch: External site* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/Modules_External_Page.de.md)
 
+### Externes Kurstool
+
+Ein Link auf eine externe Webanwendung in der Toolbar eines Kurses, zum Beispiel auf einen Stundenplan oder ein Schulportal. Jeder Kurs hat vier solche Plätze mit Name, URL, Icon und der Wahl, wer den Link sieht. Der Link öffnet ein neues Browserfenster und überträgt keine Angaben zur Person.
+
+*Englisch: External course tool* · *Bereich: Kurs* · [Handbuch](../../manual_user/learningresources/Course_Settings_Toolbar.de.md)
+
 ### Extern verwaltete Gruppen
 
 Gruppen, die ein externes System anlegt und pflegt, zum Beispiel der fxSyncher über die REST-Schnittstelle. Verwaltete Merkmale wie Titel, Mitglieder oder Werkzeuge sind in OpenOlat gesperrt; Administrator:innen können die Sperre übergehen.
@@ -1435,6 +1441,12 @@ Gruppen, die ein externes System anlegt und pflegt, zum Beispiel der fxSyncher �
 Anbindung an Facebook für die Anmeldung mit dem Facebook-Konto über OAuth 2.0.
 
 *Englisch: Facebook* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/Login/index.de.md)
+
+### Faire Nutzung
+
+Die Regeln für den Zugriff mit einem persönlichen MCP-Token oder API-Key: Der Zugriff gehört zum persönlichen Konto und zählt wie eine Anmeldung. Automatisierte Massenabfragen, dauerndes Abfragen im Hintergrund und die Weitergabe eines Tokens oder Keys sind nicht erlaubt; es gelten die Nutzungsbedingungen der Institution.
+
+*Englisch: Fair use* · *Bereich: Integrationen und Standards*
 
 ### Fakultätsfeedback
 
@@ -1474,7 +1486,7 @@ Ein Eintrag, der keiner Mappe zugeordnet ist. Er entsteht unter Meine Einträge,
 
 ### Fokus
 
-Die Schalter über den Listen Personen, Kurse und Termine / Absenzen, mit denen eine Person eine ihrer Rollen wählt: Als Betreuer:in, Als Kursbesitzer:in, Als Klassenlehrer, Als Principal, Als Linienvorgesetzte:r, Als Ausbildungsverantwortliche:r oder Als Rolle einer Personenbeziehung. Die Liste zeigt dann nur, wen sie in dieser Rolle betreut.
+Die Auswahl, mit der eine Person in den Listen des Coachings eine ihrer Rollen wählt. Die Liste zeigt dann nur, wen oder was sie in dieser Rolle betreut. Personen bietet Teilnehmer:innen, Als Principal, Als Linienvorgesetzte:r, Als Ausbildungsverantwortliche:r und Als "…" mit der Rolle einer Personenbeziehung. Kurse bietet im Filter Rollen Als Kursbesitzer:in, Als Klassenlehrer:in und Als Betreuer:in. Termine / Absenzen bietet Als Dozent:in und Als Klassenlehrer:in.
 
 *Englisch: Scope* · *Bereich: Coaching* · [Handbuch](../../manual_user/area_modules/Coaching/index.de.md)
 
@@ -1630,21 +1642,27 @@ Ein Gebäude, dem Räume zugeordnet sind. Es trägt Kennzeichen, Adresse mit Kar
 
 *Englisch: Building* · *Bereich: Termine und Absenzen* · [Handbuch](../../manual_admin/administration/Modules_Rooms.de.md)
 
+### Gelöscht
+
+Der Status, den eine Lernressource beim Löschen zuerst erhält. In diesem Status lässt sie sich wiederherstellen, bis sie endgültig gelöscht wird.
+
+*Englisch: Deleted* · *Früher: Papierkorb, Trash* · *Bereich: Kurs* · [Handbuch](../../manual_user/learningresources/Access_configuration.de.md)
+
 ### Generierter Report
 
 Die Excel-Datei, die eine Reportvorlage erzeugt hat. Sie liegt zehn Tage zum Herunterladen bereit, zeigt die verbleibende Zeit an und lässt sich kopieren oder löschen.
 
 *Englisch: Generated report* · *Bereich: Coaching* · [Handbuch](../../manual_user/area_modules/Coaching_Reports/index.de.md)
 
-### Generischer KI Anbieter
+### Generischer KI-Anbieter
 
-Ein KI Anbieter, der über eine OpenAI-kompatible Schnittstelle angebunden wird, zum Beispiel vLLM, Ollama oder LiteLLM. Damit lässt sich ein Modell im eigenen Rechenzentrum betreiben, sodass keine Daten das Haus verlassen. Auf jeder Installation ist ein solcher Anbieter unter der festen Kennung Generic_0 vorhanden.
+Ein KI-Anbieter, der über eine OpenAI-kompatible Schnittstelle angebunden wird, zum Beispiel vLLM, Ollama oder LiteLLM. Damit lässt sich ein Modell im eigenen Rechenzentrum betreiben, sodass keine Daten das Haus verlassen. Auf jeder Installation ist ein solcher Anbieter unter der festen Kennung Generic_0 vorhanden.
 
 *Englisch: Generic AI Provider* · *Bereich: Künstliche Intelligenz* · [Handbuch](../../manual_admin/administration/External_Tools_AI.de.md)
 
 ### Gesamtarchiv
 
-Ein Kursarchiv mit allen Kursbausteinen, Kursresultaten, Kurs-Chat und Log-Dateien. Es lässt sich für einen Kurs oder als Massenaktion für mehrere Kurse im Autorenbereich erstellen.
+Ein Kursarchiv mit allen Kursbausteinen, Kursresultaten, Mitgliedschaften, Kurs-Chat und Log-Dateien. Es lässt sich für einen Kurs oder als Massenaktion für mehrere Kurse im Autorenbereich erstellen.
 
 *Englisch: Complete archive* · *Bereich: Kurs* · [Handbuch](../../manual_user/learningresources/Course_Archiving/index.de.md)
 
@@ -1712,7 +1730,7 @@ Kursbaustein mit demselben Aufgabenworkflow wie die Aufgabe, aber für Gruppen. 
 
 Die zeitliche Steuerung einer Gruppe. Sie legt fest, wann eine Gruppe automatisch inaktiv wird, wann sie gelöscht wird und wer vorher gewarnt wird.
 
-*Englisch: Group life cycle* · *Bereich: Zusammenarbeit* · [Handbuch](../../manual_admin/administration/Automatic_Group_Lifecycle.de.md)
+*Englisch: Group lifecycle* · *Bereich: Zusammenarbeit* · [Handbuch](../../manual_admin/administration/Automatic_Group_Lifecycle.de.md)
 
 ### Gruppenverwalter:in
 
@@ -1766,7 +1784,7 @@ Kursdesign, bei dem die Teilnehmenden frei im Kursmenü navigieren. Der Zugang z
 
 ### Hilfe
 
-Das Hilfemenü in der Kopfzeile mit Links zum OpenOlat Handbuch, zur OpenOlat Academy und zur Onlineschulung, wahlweise mit E-Mail Support, einem Hilfekurs und drei frei definierbaren URLs. Die Administration wählt die Einträge unter Customizing, Hilfe.
+Das Hilfemenü in der Kopfzeile mit Links zum OpenOlat-Handbuch, zur OpenOlat Academy und zur Onlineschulung, wahlweise mit E-Mail Support, einem Hilfekurs und drei frei definierbaren URLs. Die Administration wählt die Einträge unter Customizing, Hilfe.
 
 *Englisch: Help* · *Bereich: Plattform* · [Handbuch](../../manual_user/help/index.de.md)
 
@@ -1818,7 +1836,7 @@ Die persönliche Adresse, unter der ein OpenOlat-Kalender im Format iCal abrufba
 
 Die gesetzlich vorgeschriebene Angabe darüber, wer die Plattform betreibt. Der Text wird je Installation hinterlegt.
 
-*Englisch: Imprint* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/Customizing.de.md)
+*Englisch: Imprint* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/Customizing/index.de.md)
 
 ### Inaktivierung
 
@@ -1826,15 +1844,15 @@ Der Schritt eines Lebenszyklus, der ein Konto oder eine Gruppe auf den Status In
 
 *Englisch: Inactivation* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/Life_cycles_-_Administration/index.de.md)
 
-### Info Meldung
+### Info-Meldung
 
 Eine Meldung, die auf der Anmeldeseite erscheint, also vor der Anmeldung. Sie kündigt zum Beispiel Wartungsarbeiten an oder erklärt eine Störung.
 
 *Englisch: Info message* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/System.de.md)
 
-### Info messages
+### Info-Meldungen
 
-Die Seite der Administration unter System, auf der die Info Meldung für die Anmeldeseite und die Wartungsmeldung für alle Seiten gesetzt werden, je mit optionalem Start- und Enddatum.
+Die Seite der Administration unter System, auf der die Info-Meldung für die Anmeldeseite und die Wartungsmeldung für alle Seiten gesetzt werden, je mit optionalem Start- und Enddatum.
 
 *Englisch: Info messages* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/System.de.md)
 
@@ -1848,7 +1866,7 @@ Das Gruppenwerkzeug für Mitteilungen an alle Mitglieder einer Gruppe. Betreuend
 
 Die Seite, die eine Lernressource beschreibt, bevor eine Person sie betritt, mit Beschreibung, Zeitraum, Betreuenden und Buchungsmöglichkeit. Sie fasst die Fakten in einer Übersicht zusammen, zeigt auf Wunsch Termine, Dozent:innen, Zertifikat und Kreditpunkte und lässt sich als PDF herunterladen.
 
-*Englisch: Info page* · *Früher: Kursinfo, Infopage, Infos page, Detailansicht* · *Bereich: Kurs* · [Handbuch](../../manual_user/learningresources/Info_page.de.md)
+*Englisch: Info page* · *Früher: Kursinfo, Infopage, Infos page, Detailansicht, Info-Seite, Informationsseite, Course info* · *Bereich: Kurs* · [Handbuch](../../manual_user/learningresources/Info_page.de.md)
 
 ### Infoseite (Plattform)
 
@@ -1968,9 +1986,9 @@ Anbindung an Keycloak, einen freien Identitätsanbieter, über OpenID Connect.
 
 *Englisch: Keycloak* · *Bereich: Plattform*
 
-### KI Anbieter
+### KI-Anbieter
 
-Der Dienst, dessen Modelle eine KI Funktion verwendet. Mehrere Anbieter lassen sich gleichzeitig einrichten, und jede Funktion wählt einen davon. Ein Anbieter ist erst betriebsbereit, wenn sein API Schlüssel geprüft ist.
+Der Dienst, dessen Modelle eine KI-Funktion verwendet. Mehrere Anbieter lassen sich gleichzeitig einrichten, und jede Funktion wählt einen davon. Ein Anbieter ist erst betriebsbereit, wenn sein API-Schlüssel geprüft ist.
 
 *Englisch: AI Provider* · *Bereich: Künstliche Intelligenz* · [Handbuch](../../manual_admin/administration/External_Tools_AI.de.md)
 
@@ -1982,7 +2000,7 @@ Eine einzelne Anfrage von OpenOlat an ein KI-Modell, ausgelöst durch eine KI-Fu
 
 ### KI-Einstellungen
 
-Der Tab in den persönlichen Einstellungen, in dem eine Person für jede KI Funktion, die ohne ihren Auftrag arbeitet, entscheidet, ob OpenOlat sie für sie nutzen darf: das KI-Feedback zu Freitextantworten und die KI-Bildbeschreibungen. Vorgabe folgt der Vorgabe der Administration, Ein und Aus gelten vor ihr.
+Der Tab in den persönlichen Einstellungen, in dem eine Person für jede KI-Funktion, die ohne ihren Auftrag arbeitet, entscheidet, ob OpenOlat sie für sie nutzen darf: das KI-Feedback zu Freitextantworten und die KI-Bildbeschreibungen. Vorgabe folgt der Vorgabe der Administration, Ein und Aus gelten vor ihr.
 
 *Englisch: AI settings* · *Bereich: Künstliche Intelligenz*
 
@@ -1992,9 +2010,9 @@ Das formative Feedback, das Lernende im Quiz einer Seite zu ihrer Freitextantwor
 
 *Englisch: AI feedback* · *Bereich: Künstliche Intelligenz* · [Handbuch](../../manual_user/basic_concepts/Content_Editor/index.de.md)
 
-### KI Funktion
+### KI-Funktion
 
-Ein Einsatzbereich der KI im Produkt, zum Beispiel der MC Fragen Generator. Jede Funktion wird einzeln aktiviert und erhält einen Anbieter, ein Modell, eine Obergrenze für Ein- und Ausgabe sowie ein Timeout.
+Ein Einsatzbereich der KI im Produkt, zum Beispiel der MC-Fragen-Generator. Jede Funktion wird einzeln aktiviert und erhält einen Anbieter, ein Modell, eine Obergrenze für Ein- und Ausgabe sowie ein Timeout.
 
 *Englisch: AI Feature* · *Bereich: Künstliche Intelligenz* · [Handbuch](../../manual_admin/administration/External_Tools_AI.de.md)
 
@@ -2004,7 +2022,7 @@ Die Korrektur von Freitextantworten durch die KI im Quiz einer Seite, so wie die
 
 *Englisch: AI correction* · *Bereich: Künstliche Intelligenz* · [Handbuch](../../manual_user/basic_concepts/Content_Editor/index.de.md)
 
-### KI Modul
+### KI-Modul
 
 Das Modul, das die Anbindung an KI-Dienste verwaltet: welche Anbieter zur Verfügung stehen, welche Funktionen aktiv sind, welches Modell jede Funktion verwendet und wie viele Aufrufe gleichzeitig laufen dürfen. Es liefert selbst keine Funktion für Lernende, sondern bedient die Funktionen anderer Module.
 
@@ -2012,7 +2030,7 @@ Das Modul, das die Anbindung an KI-Dienste verwaltet: welche Anbieter zur Verfü
 
 ### KI-Verarbeitungs-Pool
 
-Das Kontingent gleichzeitiger KI-Aufrufe je Serverknoten. Das KI Modul führt zwei Pools getrennt, damit ein langer Auftrag nicht die Aufrufe blockiert, auf die jemand wartet.
+Das Kontingent gleichzeitiger KI-Aufrufe je Serverknoten. Das KI-Modul führt zwei Pools getrennt, damit ein langer Auftrag nicht die Aufrufe blockiert, auf die jemand wartet.
 
 *Englisch: AI processing pool* · *Bereich: Künstliche Intelligenz* · [Handbuch](../../manual_admin/administration/External_Tools_AI.de.md)
 
@@ -2126,7 +2144,7 @@ Das Modul, mit dem sich Personen an Standorten mit QR-Code als anwesend registri
 
 ### Kontexthilfe
 
-Das Fragezeichen-Symbol auf Seiten und in Formularen, das die passende Seite des OpenOlat Handbuchs öffnet. Sie funktioniert nur, wenn das Handbuch als Hilfe-Eintrag aktiv ist.
+Das Fragezeichen-Symbol auf Seiten und in Formularen, das die passende Seite des OpenOlat-Handbuchs öffnet. Sie funktioniert nur, wenn das Handbuch als Hilfe-Eintrag aktiv ist.
 
 *Englisch: Context help* · *Bereich: Plattform* · [Handbuch](../../manual_user/help/index.de.md)
 
@@ -2172,6 +2190,12 @@ Das Werkzeug, in dem Betreuende oder Korrigierende die manuell zu bewertenden Fr
 
 *Englisch: Correction tool* · *Bereich: Test und Fragenpool* · [Handbuch](../../manual_user/learningresources/Assessing_tests.de.md)
 
+### Korrektur-Workflow
+
+Der Ablauf, in dem Korrektor:innen manuell zu bewertende Tests über persönliche Korrekturaufträge korrigieren, mit Frist, Benachrichtigungen und Erinnerungen. Die Systemadministration schaltet ihn unter e-Assessment, Test ein, die Besitzenden eines Tests richten ihn im Test ein.
+
+*Englisch: Correction workflow* · *Bereich: Bewertung* · [Handbuch](../../manual_user/learningresources/Test_correction_workflow.de.md)
+
 ### Kostenstelle
 
 Die Stelle im Rechnungswesen der Organisation, welche die Kosten einer Buchung trägt.
@@ -2204,7 +2228,7 @@ Ein benanntes System von Kreditpunkten mit eigener Einheit und eigenen Regeln, z
 
 ### Kurs
 
-Ein Kurs ist eine Lernressource, aber eine besondere: er ist die einzige, die Mitglieder, Rollen und Bewertungen führt. Alle anderen Lernressourcen haben davon nichts und werden in einen Kurs eingebunden, um vor Teilnehmende zu kommen. Der Kurs verbindet Inhalte, Aktivitäten und Bewertung zu einem strukturierten Ablauf.
+Ein Kurs ist eine Lernressource, aber eine besondere: Er ist die einzige, die Mitglieder, Rollen und Bewertungen führt. Alle anderen Lernressourcen haben davon nichts und werden in einen Kurs eingebunden, um vor Teilnehmende zu kommen. Der Kurs verbindet Inhalte, Aktivitäten und Bewertung zu einem strukturierten Ablauf.
 
 *Englisch: Course* · *Bereich: Kurs* · [Handbuch](../../manual_user/learningresources/index.de.md)
 
@@ -2219,6 +2243,12 @@ Die Zusammenstellung aller Daten eines Kurses als Datei zur Aufbewahrung, mit Be
 Ein Baustein, der im Kurseditor zur Kursstruktur hinzugefügt werden kann.
 
 *Englisch: Course element* · *Bereich: Kurs* · [Handbuch](../../manual_user/learningresources/Course_Elements/index.de.md)
+
+### Kursbausteine
+
+Die Seite der Administration unter Module, auf der die Systemadministration die Startwerte neuer Kursbausteine festlegt. Ein Kursbaustein übernimmt sie, wenn ihn jemand neu in einen Kurs einfügt; bestehende Bausteine behalten ihre Werte. Vorgaben gibt es für Aufgabe, Teilnehmer:innen Ordner, Test, Umfrage und Struktur.
+
+*Englisch: Course elements* · *Bereich: Kurs* · [Handbuch](../../manual_admin/administration/Modules_Course_Elements.de.md)
 
 ### Kursdurchführung
 
@@ -2238,12 +2268,6 @@ Die Übersicht über die Kurse, in denen eine Person Mitglied ist, mit Fortschri
 
 *Englisch: Courses* · *Bereich: Plattform* · [Handbuch](../../manual_user/area_modules/Courses.de.md)
 
-### Kurse - Als Betreuer:in
-
-Das Widget der Coaching-Übersicht mit den betreuten Kursen: Kennzahlen Relevant, Favoriten, Veröffentlicht, Freigabe Betreuer:innen und Beendet über einer Kursliste mit Fortschritt und Erfolgsstatus. Alle anzeigen öffnet den Bereich Kurse.
-
-*Englisch: Courses - As coach* · *Bereich: Coaching* · [Handbuch](../../manual_user/area_modules/Coaching/index.de.md)
-
 ### Kurseditor
 
 Der Bereich, in dem der Aufbau eines Kurses bearbeitet wird: Bausteine anlegen, anordnen und konfigurieren. Änderungen wirken erst nach der Veröffentlichung.
@@ -2256,11 +2280,17 @@ Automatische E-Mails an Teilnehmende, ausgelöst durch eine Bedingung im Kurs, z
 
 *Englisch: Course reminders* · *Bereich: Kurs* · [Handbuch](../../manual_user/learningresources/Course_Reminders.de.md)
 
+### Kurskalender
+
+Der Kalender eines Kurses, den die Mitglieder aus der Toolbar öffnen. Er zeigt die Termine des Kurses. Termine bearbeiten die Kursbesitzenden und, wenn die Option eingeschaltet ist, die Betreuenden.
+
+*Englisch: Course calendar* · *Bereich: Kurs* · [Handbuch](../../manual_user/learningresources/Course_Settings_Toolbar.de.md)
+
 ### Kurs-Lebenszyklus
 
-Der Ablauf, mit dem OpenOlat Kurse nach dem Kursende automatisch auf Beendet setzt, später in den Papierkorb verschiebt und zuletzt endgültig löscht. Auslöser ist das Ende des Durchführungszeitraums. Die Besitzer:innen können über jeden Schritt informiert werden.
+Der Ablauf, mit dem OpenOlat Kurse nach dem Kursende automatisch auf Beendet setzt, später auf Gelöscht und zuletzt endgültig löscht. Auslöser ist das Ende des Durchführungszeitraums. Die Besitzer:innen können über jeden Schritt informiert werden.
 
-*Englisch: Course life cycle* · *Bereich: Kurs* · [Handbuch](../../manual_admin/administration/Life_cycles_-_Administration/index.de.md)
+*Englisch: Course lifecycle* · *Bereich: Kurs* · [Handbuch](../../manual_admin/administration/Life_cycles_-_Administration/index.de.md)
 
 ### Kursplaner:in
 
@@ -2274,7 +2304,7 @@ Die neun Rechtepakete, die Besitzende in der Mitgliederverwaltung an Betreuende,
 
 *Englisch: Course rights* · *Bereich: Rollen* · [Handbuch](../../manual_user/learningresources/Members_management.de.md)
 
-### Kurs Statistiken
+### Kursstatistiken
 
 Das Kurswerkzeug, das die Zugriffe auf die Kursbausteine zählt und als Tabelle und Grafik zeigt: pro Stunde, pro Tag, pro Wochentag und pro Woche. Gezählt wird der Klick auf einen Baustein im Kursmenü, nicht der Klick in dessen Inhalt.
 
@@ -2328,7 +2358,7 @@ Der Lebenslauf einer bewerbenden Person mit Ausbildung, Stellen und wissenschaft
 
 Der zeitlich gesteuerte Ablauf eines Objekts von der Erstellung bis zum Ende seiner Nutzung. OpenOlat kennt vier Lebenszyklen mit eigenen Auslösern und Schritten: für Konten, Gruppen, Kurse und Durchführungen.
 
-*Englisch: Life cycle* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/Life_cycles_-_Administration/index.de.md)
+*Englisch: Lifecycle* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/Life_cycles_-_Administration/index.de.md)
 
 ### Lehransatz
 
@@ -2422,7 +2452,7 @@ Das Fach der Lernkartei in der Übung. Jede richtige Antwort hebt eine Frage um 
 
 ### Limite für Anfragen
 
-Die Begrenzung der Anfragen an die REST API je Person und je IP-Adresse. Eine Anfrage über der Limite erhält den HTTP-Status 429 mit dem Header Retry-After. Die Administration stellt drei Werte ein: Anfragen pro Minute pro Person, parallele Anfragen pro Person und Anfragen pro Minute pro IP-Adresse ohne Authentifizierung.
+Die Begrenzung der Anfragen an die REST-API und an den MCP-Server je Konto, je IP-Adresse ohne Authentifizierung und beim MCP-Server auch für den ganzen Knoten. Eine Anfrage über der Limite erhält den HTTP-Status 429 mit dem Header Retry-After. REST-API und MCP-Server haben je eigene Werte auf ihrer Seite der Administration.
 
 *Englisch: Request limit* · *Bereich: Plattform*
 
@@ -2464,7 +2494,7 @@ Kursbaustein, der die Mitglieder des Kurses nach Rollen gruppiert anzeigt. Welch
 
 ### Login
 
-Der Abschnitt der Administration für Anmeldung und Zugang: Password und Authentifizierung, Selbstregistrierung, Gäste und externe Personen, Sicherheit, Cloud Login, LDAP, Shibboleth und Passkey.
+Der Abschnitt der Administration für Anmeldung und Zugang: Passwort und Authentifizierung, Selbstregistrierung, Gäste und externe Personen, Sicherheit, Cloud-Login, LDAP, Shibboleth und Passkey.
 
 *Englisch: Login* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/Login/index.de.md)
 
@@ -2482,7 +2512,7 @@ Der Ablageordner einer Taxonomie für die Dokumente gelöschter Taxonomieebenen,
 
 ### LTI
 
-Standard Learning Tools Interoperability. Er verbindet eine Lernplattform mit einer externen Anwendung: die angemeldete Person braucht dort keine zweite Anmeldung, und die Anwendung kann Punkte zurückmelden. OpenOlat ist dabei Plattform, wenn es ein Tool im Kurs einbindet, und Tool, wenn es einen Kurs oder eine Gruppe für eine andere Plattform bereitstellt.
+Standard Learning Tools Interoperability. Er verbindet eine Lernplattform mit einer externen Anwendung: Die angemeldete Person braucht dort keine zweite Anmeldung, und die Anwendung kann Punkte zurückmelden. OpenOlat ist dabei Plattform, wenn es ein Tool im Kurs einbindet, und Tool, wenn es einen Kurs oder eine Gruppe für eine andere Plattform bereitstellt.
 
 *Englisch: LTI* · *Bereich: Integrationen und Standards* · [Handbuch](../../manual_admin/administration/LTI_Integrations/index.de.md)
 
@@ -2534,7 +2564,7 @@ Der Bereich für die Serienkorrespondenz mit Bewerbenden, mit einer Vorlage je E
 
 Die Sammlung, in der eine Person ihre Portfolioarbeit ordnet: Eine Mappe gliedert sich in Bereiche, und jeder Bereich enthält Einträge und Aufgaben. Sie entsteht leer, aus einer Vorlage, aus bestehenden Einträgen oder durch das Abholen einer Portfolioaufgabe im Kurs. Die besitzende Person gibt sie ganz oder in Teilen zum Kommentieren und Bewerten frei.
 
-*Englisch: Binder* · *Früher: Sammelmappe* · *Bereich: ePortfolio* · [Handbuch](../../manual_user/portfolio/Three_steps_to_your_portfolio_binder.de.md)
+*Englisch: Binder* · *Früher: Sammelmappe, Portfolio Mappe* · *Bereich: ePortfolio* · [Handbuch](../../manual_user/portfolio/Three_steps_to_your_portfolio_binder.de.md)
 
 ### Massenbewertung
 
@@ -2566,11 +2596,41 @@ Fragetyp mit Zeilen und Spalten. Die Testperson kreuzt je Zeile an, welche Spalt
 
 *Englisch: Match* · *Bereich: Test und Fragenpool* · [Handbuch](../../manual_user/learningresources/Test_question_types/index.de.md)
 
-### MC Fragen Generator
+### MC-Fragen-Generator
 
-KI Funktion, die aus einem Quelltext oder einer hochgeladenen Datei Vorschläge für Multiple-Choice-Fragen erstellt, im Fragenpool und im Quiz einer Seite. Die Generierung läuft im Hintergrund. Die Vorschläge sind Entwürfe: erzeugte Fragen erhalten den Status Review, und jede Frage muss einzeln auf inhaltliche Korrektheit geprüft werden.
+KI-Funktion, die aus einem Quelltext oder einer hochgeladenen Datei Vorschläge für Multiple-Choice-Fragen erstellt, im Fragenpool und im Quiz einer Seite. Die Generierung läuft im Hintergrund. Die Vorschläge sind Entwürfe: Erzeugte Fragen erhalten den Status Review, und jede Frage muss einzeln auf inhaltliche Korrektheit geprüft werden.
 
 *Englisch: MC Question Generator* · *Bereich: Künstliche Intelligenz* · [Handbuch](../../manual_admin/administration/External_Tools_AI.de.md)
+
+### MCP-Profil
+
+Die Vorgabe der Administration, welche MCP-Tools eine Gruppe von Personen erhält. Ein Profil gilt in den gewählten Organisationen und allen Organisationen darunter und wirkt nur, solange es aktiv ist. Gelten mehrere aktive Profile, erhält die Person die Tools aller Profile zusammen; ohne aktives Profil hat sie keinen MCP-Zugang.
+
+*Englisch: MCP profile* · *Bereich: Integrationen und Standards* · [Handbuch](../../manual_admin/administration/Core_functions/index.de.md)
+
+### MCP-Server
+
+Das Modul, über das KI-Clients wie Claude Code auf OpenOlat zugreifen. Ein Client meldet sich mit einem persönlichen MCP-Token an und ruft MCP-Tools auf; jedes Tool prüft die Rechte der Person in OpenOlat. MCP-Profile legen fest, welche Tools eine Person erhält.
+
+*Englisch: MCP server* · *Bereich: Integrationen und Standards* · [Handbuch](../../manual_admin/administration/Core_functions/index.de.md)
+
+### MCP-Sitzungen
+
+Die MCP-Tokens, die gerade in Verwendung sind, eine Sitzung pro Konto und Token. Eine MCP-Sitzung endet einige Minuten nach der letzten Anfrage; sie ist keine Sitzung der Weboberfläche. Die Aktiven Sitzungen zeigen sie im Segment MCP-Sitzungen, je Knoten.
+
+*Englisch: MCP sessions* · *Bereich: Integrationen und Standards*
+
+### MCP-Token
+
+Der persönliche Schlüssel, mit dem sich ein KI-Client beim MCP-Server anmeldet. Er gehört genau einem Konto und gibt dem Client nur, was dieses Konto sehen und tun darf. OpenOlat zeigt ihn nur einmal beim Erstellen an und speichert ihn nicht.
+
+*Englisch: MCP token* · *Bereich: Integrationen und Standards* · [Handbuch](../../manual_admin/administration/Core_functions/index.de.md)
+
+### MCP-Tool
+
+Eine Funktion von OpenOlat, die ein KI-Client über den MCP-Server aufruft, zum Beispiel die eigenen Kurse auflisten oder eine Notiz in einem Projekt anlegen. Ein Tool liest Daten oder ändert sie und prüft bei jedem Aufruf die Rechte der Person. Tools eines ausgeschalteten Moduls bietet OpenOlat nicht an.
+
+*Englisch: MCP tool* · *Bereich: Integrationen und Standards* · [Handbuch](../../manual_admin/administration/Core_functions/index.de.md)
 
 ### Media Center (Inhalte und Medien)
 
@@ -2601,6 +2661,12 @@ Anbindung der Videoplattform Mediasite für Vorlesungsaufzeichnung, Videoverwalt
 Eine externe Videoplattform, deren Videos OpenOlat per URL einbetten darf: YouTube, Vimeo, nanoo.tv und frei definierte Server. Die Administration gibt die Server in den Sicherheitseinstellungen frei; gesperrte Domänen werden nicht abgespielt.
 
 *Englisch: Media server* · *Bereich: Lernressourcen* · [Handbuch](../../manual_user/learningresources/Single_Page_Add_edit_video.de.md)
+
+### Medienverwaltung
+
+Das zweite Segment im Media Center neben Mein Media Center. Nur Administrator:innen und Lernressourcenverwalter:innen sehen es. Es listet Medien anderer Personen und zeigt, wo sie eingebunden und an wen sie freigegeben sind.
+
+*Englisch: Media management* · *Bereich: Inhalte und Medien* · [Handbuch](../../manual_user/basic_concepts/Media_Center_Concept/index.de.md)
 
 ### Mehrfachauswahl
 
@@ -2642,7 +2708,7 @@ Der Eintrag, mit dem eine Abwesenheit für einen Zeitraum oder für bestimmte Te
 
 Die beschreibenden Angaben zu einer Datei in einem Ordner: Titel, Beschreibung, Verfasser, Herausgeber, Quelle, Sprache, Seiten, URL, Erscheinungsdatum und Lizenz, dazu der Schalter Gesperrt. Die erweiterten Metadaten zeigen, wer die Datei erstellt und zuletzt geändert hat.
 
-*Englisch: Metadata* · *Bereich: Plattform* · [Handbuch](../../manual_user/basic_concepts/Folder_Concept.de.md)
+*Englisch: Metadata* · *Bereich: Plattform* · [Handbuch](../../manual_user/basic_concepts/Folder_Concept/index.de.md)
 
 ### Metadaten (Lernressourcen)
 
@@ -2691,6 +2757,12 @@ Die Zugehörigkeit einer Person zu einem Kurs, einer Gruppe oder einem Element d
 Die Zugehörigkeit einer Person zu einem Zertifikatsprogramm. Kandidat:innen nehmen an einer verknüpften Durchführung teil und haben noch kein Zertifikat; aktive Mitglieder besitzen eines; Alumni sind aus dem Programm ausgeschieden.
 
 *Englisch: Membership* · *Bereich: Nachweise* · [Handbuch](../../manual_user/area_modules/Course_Planner_Certification_Programs.de.md)
+
+### Mitgliedschaften
+
+Die Excel-Datei mit allen Teilnehmer:innen, Betreuer:innen und Besitzer:innen eines Kurses und ihrer Rolle im Kurs, in jeder Gruppe und in jedem verknüpften Element des Course Planner. Sie lässt sich unter Archivierung & Reports direkt herunterladen und steht in jedem Gesamtarchiv; im Teilarchiv ist sie ein wählbares Objekt.
+
+*Englisch: Memberships* · *Bereich: Kurs* · [Handbuch](../../manual_user/learningresources/Course_Archiving/index.de.md)
 
 ### Mitteilungen
 
@@ -2810,7 +2882,7 @@ Ein achtstelliger Bestätigungscode, den OpenOlat nach der Eingabe von Anmeldena
 
 *Englisch: One time code* · *Bereich: Plattform* · [Handbuch](../../manual_user/login_registration/One_Time_Code.de.md)
 
-### Online Meeting
+### Online-Meeting
 
 Die Verbindung eines Termins mit einer Onlinesitzung in BigBlueButton, in Microsoft Teams oder über den Sitzungs-Link eines anderen Anbieters. Teilnehmende betreten die Sitzung direkt aus dem Termin.
 
@@ -2828,15 +2900,15 @@ Anbindung von ONLYOFFICE. Sie erlaubt das Bearbeiten von Office-Dokumenten im Br
 
 *Englisch: ONLYOFFICE* · *Bereich: Integrationen und Standards* · [Handbuch](../../manual_user/area_modules/Project_Files.de.md)
 
-### ONNX Einbettungsmodell
+### ONNX-Einbettungsmodell
 
-Ein Einbettungsmodell im Format ONNX, das OpenOlat aus einem Modellverzeichnis auf dem eigenen Server lädt. Es liefert nur Einbettungen für die Taxonomie-Zuordnung und kein Sprachmodell. Es braucht keinen API Schlüssel, und kein Text verlässt den Server.
+Ein Einbettungsmodell im Format ONNX, das OpenOlat aus einem Modellverzeichnis auf dem eigenen Server lädt. Es liefert nur Einbettungen für die Taxonomie-Zuordnung und kein Sprachmodell. Es braucht keinen API-Schlüssel, und kein Text verlässt den Server.
 
 *Englisch: ONNX embedding model* · *Bereich: Künstliche Intelligenz*
 
 ### OpenAI
 
-Der KI Anbieter OpenAI, angebunden über einen API Schlüssel. Die Nutzung verursacht Kosten im Konto der Betreiberin.
+Der KI-Anbieter OpenAI, angebunden über einen API-Schlüssel. Die Nutzung verursacht Kosten im Konto der Betreiberin.
 
 *Englisch: OpenAI* · *Bereich: Künstliche Intelligenz* · [Handbuch](../../manual_admin/administration/External_Tools_AI.de.md)
 
@@ -2862,7 +2934,7 @@ Anbindung des freien Videoverwaltungssystems Opencast. Aufzeichnungen und Serien
 
 Standard OpenID Connect. Er erweitert OAuth 2.0 um den Identitätsnachweis und ist das Verfahren, über das Keycloak, Microsoft Entra ID und ähnliche Anbieter angebunden werden.
 
-*Englisch: OpenID Connect* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/Login/index.de.md)
+*Englisch: OpenID Connect* · *Früher: Open ID Connect* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/Login/index.de.md)
 
 ### OpenMeetings (Kurs)
 
@@ -2876,7 +2948,7 @@ Anbindung des freien Webkonferenzsystems Apache OpenMeetings. Jeder Kursbaustein
 
 *Englisch: OpenMeetings* · *Bereich: Integrationen und Standards* · [Handbuch](../../manual_user/learningresources/Course_Element_OpenMeetings.de.md)
 
-### OpenOlat Handbuch
+### OpenOlat-Handbuch
 
 Der Hilfe-Eintrag, der das Handbuch unter docs.openolat.org öffnet. Die URL ist einstellbar, zum Beispiel für ein eigenes Handbuch.
 
@@ -2926,17 +2998,11 @@ Kursrolle. Die Person, die einen Anlass verantwortet und den Teilnehmenden angez
 
 ## P
 
-### Papierkorb (Kurs)
-
-Der Bereich, in den gelöschte Lernressourcen zuerst verschoben werden. Von dort lassen sie sich wiederherstellen, bis sie endgültig gelöscht werden.
-
-*Englisch: Trash* · *Bereich: Kurs* · [Handbuch](../../manual_user/learningresources/Access_configuration.de.md)
-
 ### Papierkorb (Plattform)
 
 Der Papierkorb eines Ordners. Gelöschte Dateien und Unterordner landen zuerst dort und lassen sich wiederherstellen; nach 30 Tagen löscht das System sie endgültig. Die Administration stellt die Frist ein oder schaltet das automatische Löschen aus.
 
-*Englisch: Trash* · *Bereich: Plattform* · [Handbuch](../../manual_user/basic_concepts/Folder_Concept.de.md)
+*Englisch: Trash* · *Bereich: Plattform* · [Handbuch](../../manual_user/basic_concepts/Folder_Concept/index.de.md)
 
 ### Papierkorb (ePortfolio)
 
@@ -2980,23 +3046,41 @@ Der Mensch hinter einem Konto. Der Begriff steht dort, wo es um die Person geht 
 
 *Englisch: User* · *Bereich: Plattform*
 
-### Personen
+### Personen (Coaching)
 
 Der Bereich des Coaching, der alle von einer Person betreuten Teilnehmenden über alle Kurse hinweg auflistet, gruppiert nach der Rolle, die man ihnen gegenüber hat. Von dort führt ein Klick zum Bewertungswerkzeug der Person.
 
 *Englisch: People* · *Bereich: Coaching* · [Handbuch](../../manual_user/area_modules/Coaching_People.de.md)
 
+### Personen (Course Planner)
+
+Der Bereich des Course Planner mit allen Personen, die in einer Durchführung der verwalteten Produkte eine Rolle haben, mit Anzahl Durchführungen, Rollen und ausstehenden Mitgliedschaften. Ein Klick öffnet die Person mit den Tabs Produktdurchführungen, Buchungen und Kreditpunkte.
+
+*Englisch: People* · *Bereich: Course Planner*
+
 ### Personenbeziehungen
 
-Die Personenliste im Coaching für eine Beziehungsrolle, etwa Mentor:in zu Mentee: sie zeigt die Personen, zu denen die angemeldete Person diese Beziehung als Quelle hat, und erlaubt, was die Rechte der Rolle freigeben.
+Die Personenliste im Coaching für eine Beziehungsrolle, etwa Mentor:in zu Mentee: Sie zeigt die Personen, zu denen die angemeldete Person diese Beziehung als Quelle hat, und erlaubt, was die Rechte der Rolle freigeben.
 
 *Englisch: User relations* · *Bereich: Coaching* · [Handbuch](../../manual_user/area_modules/Coaching_People.de.md)
+
+### Personenprofil
+
+Ein MCP-Profil, das nur für die Personen gilt, die als Mitglieder eingetragen sind. Ein Mitglied braucht zusätzlich die Rolle Benutzer:in in einer Organisation des Profils. Mitglieder trägt die Administration im Profil ein, Verwaltende auch im Tab MCP der Benutzerverwaltung.
+
+*Englisch: Person profile* · *Bereich: Integrationen und Standards* · [Handbuch](../../manual_admin/administration/Core_functions/index.de.md)
 
 ### Personensuche
 
 Das Suchformular des Coaching, mit dem eine betreute Person über Name, Anmeldename oder weitere Merkmale gefunden wird. Ohne Eingabe liefert es die ganze Liste der betreuten Personen.
 
 *Englisch: User search* · *Bereich: Coaching* · [Handbuch](../../manual_user/area_modules/Coaching_User_Search.de.md)
+
+### Personen und Kurse
+
+Die erste Gruppe der Navigation auf der Coaching-Einstiegsseite. Sie führt zu den Betreuten: Personen, Kurse, Bildungsprodukte und Gruppen. Jeder Button erscheint nur, wenn die Person die passende Rolle hat und das Modul eingeschaltet ist.
+
+*Englisch: People and courses* · *Bereich: Coaching* · [Handbuch](../../manual_user/area_modules/Coaching/index.de.md)
 
 ### Persönlicher RSS-Feed
 
@@ -3124,6 +3208,12 @@ Curriculum-Rolle. Verwaltet ein ganzes Produkt im Course Planner mit allen Eleme
 
 *Englisch: Product owner* · *Früher: Curriculumbesitzer:in* · *Bereich: Rollen* · [Handbuch](../../manual_user/area_modules/Course_Planner/index.de.md)
 
+### Produktdurchführungen
+
+Die Liste der Durchführungen einer Person, mit ihrer Rolle und dem Status je Durchführung, auch Einzelkurse und Durchführungen in Vorbereitung. Sie steht als Tab in der Benutzerverwaltung und in der Personenansicht des Course Planner.
+
+*Englisch: Product implementations* · *Früher: Bildungsprodukte, Educational products* · *Bereich: Course Planner*
+
 ### Profil
 
 Die Seite im persönlichen Menü, auf der eine Person ihre eigenen Angaben pflegt: Name, E-Mail, Adresse, Institution, Portrait und den Text Über mich. Der Tab Meine Visitenkarte darin legt fest, welche Angaben andere sehen.
@@ -3220,7 +3310,7 @@ Modul für die Beurteilung der eigenen Angebote und Abläufe. Es plant Datenerhe
 
 Administrative Organisationsrolle. Sie plant die Datenerhebungen des Qualitätsmanagements, führt sie durch und wertet die Ergebnisse aus.
 
-*Englisch: Quality manager* · *Bereich: Rollen* · [Handbuch](../../manual_user/basic_concepts/Roles/index.de.md)
+*Englisch: Quality manager* · *Früher: Qualityverwalter:in* · *Bereich: Rollen* · [Handbuch](../../manual_user/basic_concepts/Roles/index.de.md)
 
 ### Quiz (Inhalte und Medien)
 
@@ -3260,23 +3350,23 @@ Die Belegung eines Raums durch einen Termin, mit Beginn, Ende und optionaler Puf
 
 *Englisch: Room booking* · *Bereich: Termine und Absenzen* · [Handbuch](../../manual_user/area_modules/Course_Planner_Rooms.de.md)
 
-### Räume
+### Räume (Modul)
 
 Das Modul für die physischen Räume: Gebäude, Räume mit Platzzahl und ihre Buchung durch Termine. Die Administration pflegt Gebäude und Räume, die Raumplanung zeigt alle Buchungen; ohne das Modul lassen sich an Terminen keine Räume buchen.
 
 *Englisch: Rooms* · *Bereich: Termine und Absenzen* · [Handbuch](../../manual_admin/administration/Modules_Rooms.de.md)
+
+### Räume (Bereich)
+
+Der Bereich Räume im Course Planner: eine schreibgeschützte Sicht auf die Raumplanung und auf die Räume der eigenen Organisationen. Gebäude und Räume pflegt die Administration im Modul Räume, nicht hier.
+
+*Englisch: Rooms* · *Früher: Raumverwaltung, Room management* · *Bereich: Termine und Absenzen* · [Handbuch](../../manual_user/area_modules/Course_Planner_Rooms.de.md)
 
 ### Raumplanung
 
 Die Übersicht über alle Raumbuchungen, mit Filtern und Kalenderansicht. Sie meldet Doppelbuchungen, zu wenig Plätze und inaktive Räume als Warnung.
 
 *Englisch: Room scheduling* · *Bereich: Termine und Absenzen* · [Handbuch](../../manual_user/area_modules/Course_Planner_Rooms.de.md)
-
-### Raumverwaltung
-
-Der Bereich Raumverwaltung im Course Planner: eine schreibgeschützte Sicht auf die Raumplanung und auf die Räume der eigenen Organisationen. Gebäude und Räume werden nicht hier, sondern in der Administration im Modul Räume gepflegt.
-
-*Englisch: Room management* · *Bereich: Termine und Absenzen* · [Handbuch](../../manual_user/area_modules/Course_Planner_Rooms.de.md)
 
 ### Raumvorlage
 
@@ -3358,31 +3448,37 @@ Die Auswertung einer einzelnen Datenerhebung: die Antworten und Kennzahlen des F
 
 ### Reporting
 
-Der Bereich in Selectus für die statistische Auswertung abgeschlossener Ausschreibungen. Eine Ausschreibung im Status Reporting ist nur noch hier zugänglich; die Sachbearbeitung ergänzt die Angaben für die Statistik und erzeugt den Excel-Report des Verfahrens.
+Der Bereich in Selectus für die statistische Auswertung abgeschlossener Ausschreibungen. Eine Ausschreibung im Status Reporting ist nur noch hier zugänglich; die Sachbearbeitung ergänzt die Angaben für die Statistik und erzeugt den Excel-Report des Verfahrens. Der Standard-Report zählt je Ausschreibung die eingegangenen Bewerbungen und die Bewerbungen mit A-, B- und C-Entscheid, getrennt nach Frauen, Männern, Divers und ohne Angabe.
 
 *Englisch: Reporting* · *Bereich: Selectus*
 
 ### Reports (Coaching)
 
-Der Bereich des Coaching, in dem berechtigte Rollen aus Reportvorlagen Excel-Dateien über die betreuten Personen erzeugen, etwa über ausgestellte Zertifikate, Absenzen oder offene Buchungsaufträge. Er wertet den Betrieb aus, nicht einzelne Lernende.
+Der Bereich des Coaching, in dem berechtigte Rollen aus Reportvorlagen Excel-Dateien über die betreuten Personen erzeugen, etwa über ausgestellte Zertifikate, Absenzen oder Buchungsaufträge, für einen Zeitraum, den sie beim Start wählen. Er wertet den Betrieb aus, nicht einzelne Lernende.
 
 *Englisch: Reports* · *Bereich: Coaching* · [Handbuch](../../manual_user/area_modules/Coaching_Reports/index.de.md)
 
 ### Reports (Course Planner)
 
-Der Bereich des Course Planner mit vorgefertigten Auswertungen zu den Buchungsaufträgen, erzeugt als Excel-Datei aus Report-Vorlagen. Er steht in der Übersicht für alle Durchführungen und als Tab auf jedem Produkt und jeder Durchführung für deren eigene.
+Der Bereich des Course Planner mit dem Report Buchungsaufträge, erzeugt als Excel-Datei für einen gewählten Zeitraum. Er steht in der Übersicht für alle Durchführungen und als Tab auf jedem Produkt und jeder Durchführung für deren eigene.
 
 *Englisch: Reports* · *Bereich: Course Planner* · [Handbuch](../../manual_user/area_modules/Course_Planner_Reports/index.de.md)
 
 ### Reports (Plattform)
 
-Der Abschnitt der Administration mit systemweiten Auswertungen: Zertifikate, Fragen in Tests und Kurs Mitgliedschaften. Er durchsucht das ganze System und liefert die Ergebnisse als Tabelle oder Excel-Datei.
+Der Abschnitt der Administration mit systemweiten Auswertungen: Zertifikate, Fragen in Tests und Kursmitgliedschaften. Er durchsucht das ganze System und liefert die Ergebnisse als Tabelle oder Excel-Datei.
 
 *Englisch: Reports* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/Reports.de.md)
 
+### Reports über REST
+
+Der Tab in der Administration des Course Planner mit der Liste der Konten, die die Reports des Course Planner nur über die REST-API starten. Diese Konten sehen die Daten aller Produkte und Zertifikatsprogramme des Systems, ändern nichts und melden sich nicht in OpenOlat an.
+
+*Englisch: Reports via REST* · *Bereich: Course Planner*
+
 ### Reportvorlagen
 
-Eine vorgegebene Abfrage, aus der ein Report entsteht, mit Name, Kategorie, Beschreibung und Typ. OpenOlat liefert sieben Vorlagen in den Kategorien Absenzen, Buchungsaufträge und Zertifikate; angezeigt werden nur die, für die die Rolle berechtigt ist.
+Eine vorgegebene Abfrage, aus der ein Report entsteht, mit Name, Kategorie, Beschreibung und Typ. Den Zeitraum wählt die Person beim Start. Das Coaching bietet die Vorlagen Buchungsaufträge, Absenzen und Zertifikate, der Course Planner die Vorlage Buchungsaufträge; angezeigt werden nur die, für die die Rolle berechtigt ist.
 
 *Englisch: Report templates* · *Bereich: Coaching* · [Handbuch](../../manual_user/area_modules/Coaching_Reports/index.de.md)
 
@@ -3392,7 +3488,7 @@ Lernressource, die Dateien für mehrere Kurse an einem Ort ablegt. Statt dieselb
 
 *Englisch: Resource folder* · *Bereich: Kurs* · [Handbuch](../../manual_user/learningresources/Resource_Folder.de.md)
 
-### REST API
+### REST-API
 
 Programmierschnittstelle nach dem REST-Muster. Fremdsysteme legen darüber Konten, Kurse und Einschreibungen an, ohne die Oberfläche zu bedienen.
 
@@ -3458,6 +3554,12 @@ Die Zuordnung der Kursrollen von OpenOlat zu den Rollen des LTI-Werkzeugs. Sie e
 
 *Englisch: Role mapping* · *Bereich: Integrationen und Standards* · [Handbuch](../../manual_admin/administration/LTI_Role_Mapping.de.md)
 
+### Rollenprofil
+
+Ein MCP-Profil, das für alle Personen gilt, die eine seiner Rollen in einer seiner Organisationen haben. Wer darunter fällt, ergibt sich aus den Rollen; niemand trägt die Personen einzeln ein.
+
+*Englisch: Role profile* · *Bereich: Integrationen und Standards* · [Handbuch](../../manual_admin/administration/Core_functions/index.de.md)
+
 ### Rollenrechte der Kommission
 
 Die Einstellung, welche Kommissionsrolle in einer Ausschreibung was darf: bewerten, Notizen führen, Reviews sehen, Kommentare lesen. Pro Recht wählt die Selectusverwaltung die zugelassenen Rollen aus Mitglied, Präsidium, Sekretariat und Ex-Officio.
@@ -3468,7 +3570,7 @@ Die Einstellung, welche Kommissionsrolle in einer Ausschreibung was darf: bewert
 
 Administrative Organisationsrolle. Sie vergibt und entzieht Rollen an den Konten der eigenen Organisation.
 
-*Englisch: Roles manager* · *Bereich: Rollen* · [Handbuch](../../manual_user/basic_concepts/Roles/index.de.md)
+*Englisch: Role manager* · *Bereich: Rollen* · [Handbuch](../../manual_user/basic_concepts/Roles/index.de.md)
 
 ### Rubrik (Qualitätsmanagement und Formulare)
 
@@ -3522,15 +3624,15 @@ Selectus-Rolle. Administrative Stelle, die Ausschreibungen erstellt, die Bewerbu
 
 ### Safe Exam Browser
 
-Anbindung des Safe Exam Browser. Der Prüfungsmodus verlangt diesen Browser und sperrt damit während der Prüfung alle anderen Programme des Geräts.
+Anbindung des Safe Exam Browsers. Der Prüfungsmodus verlangt diesen Browser und sperrt damit während der Prüfung alle anderen Programme des Geräts.
 
 *Englisch: Safe Exam Browser* · *Bereich: Bewertung* · [Handbuch](../../manual_how-to/SEB/SEB.de.md)
 
-### Safe Exam Browser Konfigurationsvorlage
+### Safe-Exam-Browser-Konfigurationsvorlage
 
-Eine Vorlage mit Einstellungen des Safe Exam Browser, welche die Administration unter e-Assessment anlegt und die Autorinnen und Autoren im Prüfungsmodus oder in der Prüfungseinsicht auswählen. Sie ist ein Formular, das in OpenOlat gepflegt wird, oder eine importierte SEB-Datei, deren Einstellungen schreibgeschützt sind. Eine aktive Vorlage ist der Standard und wird vorausgewählt.
+Eine Vorlage mit Einstellungen des Safe Exam Browsers, welche die Administration unter e-Assessment anlegt und die Autorinnen und Autoren im Prüfungsmodus oder in der Prüfungseinsicht auswählen. Sie ist ein Formular, das in OpenOlat gepflegt wird, oder eine importierte SEB-Datei, deren Einstellungen schreibgeschützt sind. Eine aktive Vorlage ist der Standard und wird vorausgewählt.
 
-*Englisch: Safe Exam Browser configuration template* · *Bereich: Bewertung* · [Handbuch](../../manual_admin/administration/e-Assessment_AssessmentMgmt.de.md)
+*Englisch: Safe Exam Browser configuration template* · *Früher: Safe Exam Browser Konfigurationsvorlage* · *Bereich: Bewertung* · [Handbuch](../../manual_admin/administration/e-Assessment_AssessmentMgmt.de.md)
 
 ### Schnellzugriff
 
@@ -3654,7 +3756,7 @@ Anbindung an eine Shibboleth-Föderation. Die Anmeldung erfolgt bei der Heimatho
 
 ### Sicherheit
 
-Die Seite der Administration unter Login mit den Sicherheitseinstellungen: HTTP-Header gegen Einbettung in Frames, HTTPS-Downgrade und Content-Type-Raten, SameSite-Cookie, CSRF-Schutz, Content Security Policy mit Log, die freigegebenen Medien-Server und seit 21.1 die SSRF Mitigation.
+Die Seite der Administration unter Login mit den Sicherheitseinstellungen: HTTP-Header gegen Einbettung in Frames, HTTPS-Downgrade und Content-Type-Raten, SameSite-Cookie, CSRF-Schutz, Content Security Policy mit Log, die freigegebenen Medien-Server und seit 21.1 die SSRF-Mitigation.
 
 *Englisch: Security* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/Login_Security.de.md)
 
@@ -3664,7 +3766,7 @@ Fragetyp mit mehreren Antwortmöglichkeiten, von denen genau eine gewählt werde
 
 *Englisch: Single choice* · *Bereich: Test und Fragenpool* · [Handbuch](../../manual_user/learningresources/Test_question_types/index.de.md)
 
-### SMS Erinnerungen
+### SMS-Erinnerungen
 
 Erinnerungen als Kurznachricht statt als E-Mail. Sie sind an einen SMS-Anbieter gebunden und in der Administration einzeln einzuschalten.
 
@@ -3690,15 +3792,27 @@ Rolle im Projekt für die auftraggebende Stelle. Sie liest den Stand des Projekt
 
 ### Sprachmodell
 
-Das Modell eines Anbieters, das eine KI Funktion aufruft. Je Funktion wird ein eigenes Modell gewählt, damit teure Modelle nur dort laufen, wo sie nötig sind.
+Das Modell eines Anbieters, das eine KI-Funktion aufruft. Je Funktion wird ein eigenes Modell gewählt, damit teure Modelle nur dort laufen, wo sie nötig sind.
 
 *Englisch: Language model* · *Bereich: Künstliche Intelligenz* · [Handbuch](../../manual_admin/administration/External_Tools_AI.de.md)
+
+### Standardorganisation
+
+Die Organisation mit der Bezeichnung default-org, die OpenOlat beim ersten Start anlegt. Ihre Bezeichnung ist gesperrt, und sie lässt sich weder verschieben noch löschen. Das Modul Organisationen nennt sie im Abschnitt Status und warnt, wenn Konten mit globalen Rollen in anderen Organisationen liegen.
+
+*Englisch: Default organisation* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/Modules_Organisations.de.md)
 
 ### Startseite
 
 Die Seite, die eine Person nach der Anmeldung sieht. Die Administration legt Regeln nach Rolle oder nach Wert eines Benutzerattributs fest; die erste zutreffende Regel gilt. Eine Person überschreibt sie in den Einstellungen mit ihrer eigenen Startseite.
 
 *Englisch: Landing page* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/Landing_pages.de.md)
+
+### Steuerung
+
+Die zweite Gruppe der Navigation auf der Coaching-Einstiegsseite, mit den Werkzeugen der eigenen Betreuungsarbeit: Termine / Absenzen, Bewertungsaufträge, Ausstehende Mitgliedschaften und Reports. Jeder Button erscheint nur, wenn Rolle und Module ihn zulassen.
+
+*Englisch: Oversight* · *Früher: Aufgaben, Assignments* · *Bereich: Coaching* · [Handbuch](../../manual_user/area_modules/Coaching/index.de.md)
 
 ### Struktur
 
@@ -3726,13 +3840,13 @@ Anbindung an Switch edu-ID, die schweizerische Hochschulidentität. Sie bleibt e
 
 ### System
 
-Der Abschnitt der Administration für den Betrieb: Systeminformation, Info messages, Aktive Sitzungen, Errors, Caches, Locks, Database ORM, Java VM Infos und Scheduler.
+Der Abschnitt der Administration für den Betrieb: Systeminformationen, Info-Meldungen, Aktive Sitzungen, Errors, Caches, Locks, Database ORM, Java VM Infos und Scheduler.
 
 *Englisch: System* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/System.de.md)
 
 ### Systemadministrator:in
 
-Systemrolle. Sie öffnet den Bereich Administration und damit die Systemkonfiguration. Sie erteilt keine Rechte an Objekten: ohne zusätzliche Organisationsrolle sieht eine systemadministrierende Person weder Kurse noch Konten.
+Systemrolle. Sie öffnet den Bereich Administration und damit die Systemkonfiguration. Sie erteilt keine Rechte an Objekten: Ohne zusätzliche Organisationsrolle sieht eine systemadministrierende Person weder Kurse noch Konten.
 
 *Englisch: System administrator* · *Bereich: Rollen* · [Handbuch](../../manual_user/basic_concepts/Roles/index.de.md)
 
@@ -3746,7 +3860,7 @@ Die Voreinstellungen eines Kontos im Tab System der Einstellungen: Sprache, E-Ma
 
 Das Theme, das Aussehen und Farben der ganzen OpenOlat-Instanz festlegt, samt dem Hintergrundbild der Anmeldeseite. Die Administration wählt es unter Customizing auf der Seite Darstellung. Ein Theme kann eigene Layoutvorlagen für Kurse mitbringen, die im Kurs als Systemvorlage zur Auswahl stehen.
 
-*Englisch: System layout* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/Customizing.de.md)
+*Englisch: System layout* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/Customizing/index.de.md)
 
 ### Systemrollen
 
@@ -3788,7 +3902,7 @@ Ein Knoten in einer Taxonomie. Er ordnet Lernressourcen, Fragen und Dokumente ei
 
 ### Taxonomie-Zuordnung (Embeddings)
 
-KI Funktion, die einen Text per Einbettungsmodell der passenden Taxonomieebene zuordnet. Sie schlägt eine Einordnung vor, statt sie von Hand suchen zu lassen.
+KI-Funktion, die einen Text per Einbettungsmodell der passenden Taxonomieebene zuordnet. Sie schlägt eine Einordnung vor, statt sie von Hand suchen zu lassen.
 
 *Englisch: Taxonomy Matching (Embeddings)* · *Bereich: Künstliche Intelligenz* · [Handbuch](../../manual_admin/administration/External_Tools_AI.de.md)
 
@@ -3840,7 +3954,13 @@ Ein Eintrag in einem Kalender mit Titel, Beginn, Ende, Ort, Beschreibung und Lin
 
 *Englisch: Event* · *Bereich: Zusammenarbeit* · [Handbuch](../../manual_user/personal_menu/Calendar.de.md)
 
-### Termin (Kurs)
+### Termin (Date)
+
+Ein einzelner Termin eines Themas der Themenbörse, mit Datum, Beginn und Ende, auf Wunsch mit Ort und Beschreibung. OpenOlat trägt die Termine priorisierter Themen als provisorische Reservation in den persönlichen Kalender der teilnehmenden Person ein. Nach der Einschreibung bleiben dort nur die Termine der zugeteilten Themen.
+
+*Englisch: Date* · *Bereich: Kurs*
+
+### Termin (Appointment)
 
 Ein einzelner wählbarer Zeitslot in einem Anlass der Terminplanung, mit Start, Ende, Ort, optional begrenzter Teilnehmerzahl, Einschreibefrist und Online-Raum. Teilnehmende tragen sich ein und aus.
 
@@ -3848,9 +3968,9 @@ Ein einzelner wählbarer Zeitslot in einem Anlass der Terminplanung, mit Start, 
 
 ### Terminaufzeichnung
 
-Die Aufzeichnung eines Online-Termins in Microsoft Teams, die OpenOlat nach dem Termin im Hintergrund herunterlädt und selbst ablegt. Die Aufzeichnung startet automatisch mit dem Termin oder von Hand durch die Sitzungsleitung. OpenOlat veröffentlicht sie automatisch für die gewählten Rollen oder später von Hand. Ist eine Löschfrist gesetzt, löscht OpenOlat sie nach dieser Zahl Tage.
+Die Funktion für Online-Termine in Microsoft Teams, mit der OpenOlat die Aufzeichnung nach dem Termin im Hintergrund herunterlädt und beim Online-Termin ablegt. Die Aufzeichnung startet automatisch mit dem Termin oder von Hand durch die Sitzungsleitung. OpenOlat veröffentlicht sie automatisch für die gewählten Rollen oder später von Hand. Ist bei "Aufzeichnungen automatisch löschen" eine Zahl Tage gesetzt, löscht OpenOlat Aufzeichnungen nach dieser Zahl Tage, ausser sie tragen die Markierung "Wird nicht automatisch gelöscht".
 
-*Englisch: Meeting recording* · *Bereich: Integrationen und Standards*
+*Englisch: Meeting recording* · *Bereich: Integrationen und Standards* · [Handbuch](../../manual_user/learningresources/Course_Element_Microsoft_Teams.de.md)
 
 ### Terminbuchung
 
@@ -3936,7 +4056,7 @@ Eine digital signierte Bestätigung über einen abgeschlossenen Testversuch. Sie
 
 *Englisch: Test receipt* · *Bereich: Test und Fragenpool* · [Handbuch](../../manual_how-to/achievements/achievements.de.md)
 
-### Test Statistiken
+### Teststatistiken
 
 Die Auswertung eines durchgeführten Tests: Kennzahlen je Frage, Trennschärfe, Schwierigkeit und die Verteilung der Ergebnisse.
 
@@ -3962,7 +4082,7 @@ Ein Eingabefeld im Formular für eine frei formulierte Antwort, ein- oder mehrze
 
 ### Thema
 
-Ein wählbares Thema in der Themenbörse, mit Titel, Beschreibung, Mindest- und Höchstzahl Teilnehmender, optionalem Durchführungszeitraum und Gruppeneinschränkung. Teilnehmende wählen mehrere Themen und ordnen sie nach Priorität.
+Ein wählbares Thema in der Themenbörse, mit Titel, Beschreibung, Mindest- und Höchstzahl Teilnehmender, Gruppeneinschränkung und einer Durchführung mit Zeitraum oder mit Einzelterminen. Teilnehmende wählen mehrere Themen und ordnen sie nach Priorität.
 
 *Englisch: Topic* · *Bereich: Kurs* · [Handbuch](../../manual_user/learningresources/Course_Element_Topic_Broker.de.md)
 
@@ -4012,7 +4132,13 @@ Eine Pendenz mit Fälligkeit, verantwortlicher Person und Status. To-dos entsteh
 
 Die externe Anwendung, die über LTI angebunden ist.
 
-*Englisch: Tool* · *Bereich: Integrationen und Standards* · [Handbuch](../../manual_admin/administration/LTI_External_tools.de.md)
+*Englisch: Tool* · *Bereich: Integrationen und Standards* · [Handbuch](../../manual_admin/administration/LTI_External_tools/index.de.md)
+
+### Toolbar
+
+Die Leiste mit den Werkzeugen eines Kurses, zum Beispiel Kurssuche, Glossar, Kurs-Chat, Kurskalender, Liste der Teilnehmer:innen, E-Mail, Blog, Wiki, Forum, Dokumente und die Externen Kurstools. Die Kursbesitzenden schalten jedes Werkzeug im Tab Toolbar der Kurseinstellungen einzeln ein. Wer "Toolbar sichtbar für Teilnehmer:innen" ausschaltet, schaltet beim Speichern auch alle Werkzeuge aus.
+
+*Englisch: Toolbar* · *Bereich: Kurs* · [Handbuch](../../manual_user/learningresources/Course_Settings_Toolbar.de.md)
 
 ### Transaktion
 
@@ -4054,7 +4180,7 @@ Das Fenster mit den automatisch erzeugten Angaben zu einer Lernressource: Techni
 
 ### Übersicht
 
-Der Widget-Bereich der Coaching-Einstiegsseite unterhalb der Buttons, mit den Widgets Kurse - Als Betreuer:in und Termine. Über Übersicht anpassen ordnet die Person die Widgets, entfernt sie oder holt sie zurück; Systemadministration setzt den Systemstandard.
+Der Widget-Bereich der Coaching-Einstiegsseite unterhalb der Buttons, mit den Widgets Kurse und Termine. Über Übersicht anpassen ordnet die Person die Widgets, entfernt sie oder holt sie zurück; Systemadministration setzt den Systemstandard.
 
 *Englisch: Overview* · *Bereich: Coaching* · [Handbuch](../../manual_user/area_modules/Coaching/index.de.md)
 
@@ -4118,7 +4244,7 @@ Die Weitergabe einer administrativen Organisationsrolle an die Unterorganisation
 
 Die Bedingungen, unter denen ein Badge vergeben wird, zum Beispiel ein bestandener Kurs oder eine erreichte Punktzahl.
 
-*Englisch: Award criteria* · *Bereich: Nachweise* · [Handbuch](../../manual_user/learningresources/OpenBadges.de.md)
+*Englisch: Award criteria* · *Bereich: Nachweise* · [Handbuch](../../manual_user/learningresources/OpenBadges/index.de.md)
 
 ### Vergebener Badge
 
@@ -4174,6 +4300,12 @@ Einstellung, die eine Abgabe nach der Frist bis zu einem zweiten Termin zulässt
 
 *Englisch: Late submission* · *Bereich: Aufgaben und Üben* · [Handbuch](../../manual_user/learningresources/Course_Element_Task/index.de.md)
 
+### Verwendungskontexte
+
+Ein Verwendungskontext eines Benutzerattributs, zum Beispiel das Profil, die Registrierung oder die Visitenkarte. Je Kontext und Attribut gibt es vier Schalter: Verwenden, Zwingend, Nur Administrator:innen und Benutzer:innen: nur lesend.
+
+*Englisch: Contexts* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/E-Mail_Settings.de.md)
+
 ### Video (Inhalte und Medien)
 
 Ein Video auf einer Seite, als Datei aus dem Media Center oder über eine Adresse von YouTube oder Vimeo.
@@ -4216,11 +4348,11 @@ Die Arbeitsfläche der Lernressource Video. Hier entstehen Kapitel, Annotationen
 
 *Englisch: Video editor* · *Bereich: Lernressourcen* · [Handbuch](../../manual_user/learningresources/Learning_resource_Video.de.md)
 
-### Video Livestream
+### Video-Livestream
 
 Kursbaustein, der bis zu zwei Livestreams in einem festgelegten Zeitfenster anzeigt, einzeln oder nebeneinander. Die Stream-Adressen richtet die Administration als URL-Vorlagen ein.
 
-*Englisch: Video live stream* · *Bereich: Kurs* · [Handbuch](../../manual_user/learningresources/Course_Element_Video_Livestream.de.md)
+*Englisch: Video live stream* · *Früher: Video Livestream* · *Bereich: Kurs* · [Handbuch](../../manual_user/learningresources/Course_Element_Video_Livestream.de.md)
 
 ### Virtuelles Klassenzimmer
 
@@ -4228,7 +4360,7 @@ Ein Raum für eine Sitzung in Echtzeit, mit Bild, Ton, geteiltem Bildschirm und 
 
 *Englisch: Virtual classroom* · *Bereich: Integrationen und Standards* · [Handbuch](../../manual_user/basic_concepts/Virtual_classrooms.de.md)
 
-### Vision Modell
+### Vision-Modell
 
 Ein Modell, das Bilder auswerten kann. Der Bildbeschreibungs-Generator braucht es, weil ein reines Sprachmodell ein Bild nicht liest.
 
@@ -4308,6 +4440,12 @@ Die Spiegelung des Katalogs ausserhalb der Anmeldung: Personen ohne Konto sehen 
 
 *Englisch: Web catalog* · *Bereich: Katalog, Buchung und Bezahlung* · [Handbuch](../../manual_user/area_modules/catalog2.0_web.de.md)
 
+### WebSocket
+
+Der Schalter, der eine ständige Verbindung zwischen Browserfenster und Server einschaltet. Über sie meldet der Server Änderungen der Seite sofort, zum Beispiel neue Nachrichten im Chat. Ohne sie oder wenn die Verbindung nicht zustande kommt, fragt der Browser in Abständen beim Server nach.
+
+*Englisch: WebSocket* · *Bereich: Plattform* · [Handbuch](../../manual_admin/administration/Core_functions/index.de.md)
+
 ### Weitere Bewerbungen
 
 Die Liste der anderen Ausschreibungen, auf die sich dieselbe Person beworben hat. Ob Mehrfachbewerbungen erlaubt sind, legt die Konfiguration fest.
@@ -4374,7 +4512,7 @@ Anbindung an X, früher Twitter, für die Anmeldung mit dem X-Konto über OAuth.
 
 ### YouTube API
 
-Anbindung der YouTube-Programmierschnittstelle über einen API Schlüssel. Sie holt beim Einbinden eines YouTube-Videos Titel, Beschreibung, Lizenz, Dauer und Vorschaubild.
+Anbindung der YouTube-Programmierschnittstelle über einen API-Schlüssel. Sie holt beim Einbinden eines YouTube-Videos Titel, Beschreibung, Lizenz, Dauer und Vorschaubild.
 
 *Englisch: YouTube API* · *Bereich: Integrationen und Standards* · [Handbuch](../../manual_admin/administration/External_Tools_-_Administration/index.de.md)
 
@@ -4388,7 +4526,7 @@ Fragetyp, bei dem die Testperson ein vorgegebenes Hintergrundbild mit Zeichenwer
 
 ### Zeitabschnitt
 
-Ein zentral gepflegter, benannter Zeitraum wie ein Semester oder ein Quartal, den ein Kurs als Durchführungszeitraum wählen kann. Er dient dem Filtern und Sortieren im Autorenbereich und in den Listen des Course Planner.
+Ein zentral gepflegter, benannter Zeitraum wie ein Semester oder ein Quartal, den ein Kurs als Durchführungszeitraum wählen kann. Er dient dem Filtern und Sortieren im Autorenbereich und in den Listen des Course Planner. Seit 21.2 ist er auch ein Zeitraum eines Reports, ein Filter im Autorenbereich und eine Spalte der Kursliste im Coaching.
 
 *Englisch: Time period* · *Bereich: Course Planner* · [Handbuch](../../manual_admin/administration/Modules_Time_Period.de.md)
 
@@ -4412,7 +4550,7 @@ Ein Programm, das mehrere Kurse zu einer Zertifizierung verbindet und deren Gül
 
 ### Zertifikatsprogrammbesitzer:in
 
-Rolle im Course Planner. Zertifikatsprogrammbesitzende verwalten ein Zertifikatsprogramm: sie nehmen Mitglieder auf, erneuern oder widerrufen Zertifikate und pflegen die Einstellungen und Meldungen.
+Rolle im Course Planner. Zertifikatsprogrammbesitzende verwalten ein Zertifikatsprogramm: Sie nehmen Mitglieder auf, erneuern oder widerrufen Zertifikate und pflegen die Einstellungen und Meldungen.
 
 *Englisch: Certification program owner* · *Bereich: Rollen* · [Handbuch](../../manual_user/area_modules/Course_Planner_Certification_Programs.de.md)
 
@@ -4450,7 +4588,7 @@ Die Verbindung von OpenOlat zu einem Zoom-Konto über ein Zoom LTI Pro Credentia
 
 Eine Angebotsart, bei der nur Personen mit dem richtigen Code buchen können. Der Code wird ausserhalb von OpenOlat verteilt.
 
-*Englisch: Access code* · *Bereich: Katalog, Buchung und Bezahlung* · [Handbuch](../../manual_user/basic_concepts/Offer_Concepts.de.md)
+*Englisch: Access code* · *Bereich: Katalog, Buchung und Bezahlung* · [Handbuch](../../manual_user/basic_concepts/Offer_Concepts/index.de.md)
 
 ### Zugangskonfiguration
 
