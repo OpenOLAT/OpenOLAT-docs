@@ -98,7 +98,7 @@ The "Content" and "Catalog" widgets offer the "Details" button [:octicons-tag-16
 
 ![The Events widget with the week bar, today's event and the Show all button, next to it the widgets Members, Content with the Details button and To-do](assets/course_planner_implementations_tab_overview_v3_en.png){ class="shadow lightbox" title="Overview tab of an implementation · 2026.09.30" }
 
-#### Events widget [:octicons-tag-16:{ title="from Release 20.3 (OO-8865)" }](https://track.frentix.com/issue/OO-8865){:target="_blank"} {: #widget_events}
+### Events widget [:octicons-tag-16:{ title="from Release 20.3 (OO-8865)" }](https://track.frentix.com/issue/OO-8865){:target="_blank"} {: #widget_events}
 
 The widget "Events" shows the events of the current week from the selected day onwards, from today when it opens, limited to this implementation and its subordinate elements. It only appears if the module "Events and absences" is active system-wide.
 
@@ -106,7 +106,7 @@ The week bar runs from Monday to Sunday, a dot below the day figure marks the da
 
 Use the button "Show all" to go directly to the tab "Events" of this implementation.
 
-#### Member widget [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9243)" }](https://track.frentix.com/issue/OO-9243){:target="_blank"} {: #widget_members}
+### Member widget [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9243)" }](https://track.frentix.com/issue/OO-9243){:target="_blank"} {: #widget_members}
 
 The "Members" widget shows the "Participants" key figure of this implementation, broken down into "Active" and "Pending". If no course staff has been added yet, the widget shows the note "No course staff yet." Use the "Details" button to go directly to the Members tab of this implementation. [:octicons-tag-16:{ title="from Release 21.0 (OO-9405)" }](https://track.frentix.com/issue/OO-9405){:target="_blank"}
 
@@ -122,7 +122,7 @@ If a maximum or minimum number of participants is defined, an additional note te
 
 ![Seats left and the distance to the minimum number below the participant count, plus the course staff with their role](assets/course_planner_implementations_widget_members2_v2_en.png){ class="shadow lightbox" title="Members widget in the Overview tab · 2026.10.02" }
 
-#### To-do widget [:octicons-tag-16:{ title="from Release 21.0 (OO-9422)" }](https://track.frentix.com/issue/OO-9422){:target="_blank"} {: #widget_todos}
+### To-do widget [:octicons-tag-16:{ title="from Release 21.0 (OO-9422)" }](https://track.frentix.com/issue/OO-9422){:target="_blank"} {: #widget_todos}
 
 The "To-do" widget shows you which tasks are pending in this implementation. The key figures "My to-dos", "Open" and "Overdue" each lead to the matching view of the to-dos. Use the "Show all" button to go to the ["To-dos" tab](Course_Planner_Todos.md#element_tab_todos) of this implementation.
 
@@ -152,7 +152,7 @@ The table in the "Structure" tab offers the following functions:
 
 ![The menu of the three dots with all actions on an element, from opening in a new tab to deleting](assets/course_planner_implementations_tab_structure2_v2_en.png){ class="shadow lightbox" title="Menu of the 3 dots in the Structure tab" }
 
-#### Move an element [:octicons-tag-16:{ title="from Release 20.3 (OO-8841)" }](https://track.frentix.com/issue/OO-8841){:target="_blank"}
+### Move an element [:octicons-tag-16:{ title="from Release 20.3 (OO-8841)" }](https://track.frentix.com/issue/OO-8841){:target="_blank"}
 
 Use the "Move element" action under the 3 dots to open the dialog for moving. The element to be moved is highlighted in colour together with its sub-elements; these rows cannot be chosen as a target.
 
@@ -190,13 +190,13 @@ To remove several courses, select them with the checkboxes in the first column. 
 
 ![Two selected courses with the Change status and Remove buttons above them, at the top right the Add course button](assets/course_planner_implementations_tab_content_v2_en.png){ class="shadow lightbox" title="Content tab of an implementation · 2026.09.30" }
 
-#### Automatically controlled course content {: #content_automation}
+### Automatically controlled course content [:octicons-tag-16:{ title="from Release 20.0 (OO-8467)" }](https://track.frentix.com/issue/OO-8467){:target="_blank"} {: #content_automation}
 
 If automation rules control the content of this implementation, the "Automation overview" section appears above the list. Only active rules that concern the content are listed. For each rule you see the type of rule, either "Instantiation" or the target status, plus the date of the planned execution and the condition that triggers the execution. Use the "Settings" link to switch directly to the [automation configuration](#tab_settings_automation).
 
 ![The Automation overview info box with type, planned execution date and triggering condition per rule as well as the Settings link](assets/course_planner_implementations_tab_content_automation_v1_en.png){ class="shadow lightbox" title="Content tab of an implementation" }
 
-#### Course template as course content [:octicons-tag-16:{ title="from Release 20.0 (OO-8424)" }](https://track.frentix.com/issue/OO-8424){:target="_blank"} {: #content_course_templates}
+### Course template as course content [:octicons-tag-16:{ title="from Release 20.0 (OO-8424)" }](https://track.frentix.com/issue/OO-8424){:target="_blank"} {: #content_course_templates}
 
 If "Content" is set to "Single course" for the element type of the implementation, you can also add a course template that is only instantiated later. During planning in the Course Planner, the course is thus only announced but not yet added. Only when the implementation actually takes place, for example because there are enough booking orders, is the course created from the template and added to the implementation (instantiation).
 
@@ -249,13 +249,15 @@ Different participants take part in each implementation of a product. Participan
 
 Above the member list you choose which people the list shows. "Active" shows the current members, "Pending" the people with a pending membership and "Members' history" every change to a membership with its date. "Non-members" shows people whose membership in this implementation has ended, for example because they were removed or their membership was declined or canceled. People with a pending membership are not listed there but under "Pending".
 
-If a person cannot take part after all, you cancel their booking with "Cancel booking" under the 3 dots at the end of their row. The action appears if the person has a booking order, and it works regardless of whether the offer allows participants to cancel, see [Offer concepts: Cancellation by the administration](../basic_concepts/Offer_Concepts/Offer_Cancellation.md#offer_cancellation_management).
+If a person cannot take part after all, you cancel their booking with "Cancel booking" under the 3 dots at the end of their row. The action appears if the person has a booking order, that is only in the implementation itself, and it works regardless of whether the offer allows participants to cancel, see [Offer concepts: Cancellation by the administration](../basic_concepts/Offer_Concepts/Offer_Cancellation.md#offer_cancellation_management).
 
 In the member list, a note icon in the "Participant comment" column shows whether the participant has attached a comment to the booking; the column header also shows only the icon. A click on it opens the comment. The booking orders table in the Catalog tab lists the same information in the "Participant comment" column [:octicons-tag-16:{ title="from Release 21.1.0 (OO-9484)" }](https://track.frentix.com/issue/OO-9484){:target="_blank"}.
 
 The member list also shows you under which number the accounting keeps a person. The "Customer number" column is hidden by default; you show it via "Displayed columns". The column only shows values if the [customer number](../../manual_admin/administration/Modules_Organisations.md#customer_number) is switched on in the Organisations module. If a customer number is recorded for a person, the details of their membership also show the number. [:octicons-tag-16:{ title="from Release 21.1 (OO-9736)" }](https://track.frentix.com/issue/OO-9736){:target="_blank"}
 
-To see what a person entered when booking, open the details of their membership in the member list. If the person booked an offer with [booking order forms](#booking_order_forms), the detail view shows the section "Booking order forms" below the booking orders. The table lists title, reference, step name, booking order, status and submission date for each form. "View form" opens the answers, "Edit form" lets you correct them as long as the form has the status "Open" or "Completed".
+To check the booking of a person, open the details of their membership in the member list. For participants, the details show their booking orders, that is their bookings through an offer. If the membership is pending and the booking order is neither canceled nor written off, the "Cancel booking" button is also available there. Both only appear if you have opened the implementation itself. Offers only exist for the whole implementation, so it is always the implementation that is booked. A membership in an element below it, in contrast, you assign yourself, without a booking order. If you have opened an element, for example a module, switch to the implementation with [Go to…](#navigation).
+
+If the person booked an offer with [booking order forms](#booking_order_forms), the detail view shows the section "Booking order forms" below the booking orders. The table lists title, reference, step name, booking order, status and submission date for each form. "View form" opens the answers, "Edit form" lets you correct them as long as the form has the status "Open" or "Completed".
 
 ![The section Booking order forms below the booking orders, with two completed forms including step name, booking order and submission date](assets/course_planner_implementations_member_details_forms_v1_en.png){ class="shadow lightbox" title="Detail view of a membership in the Members tab · 2026.09.28" }
 
@@ -267,10 +269,7 @@ As members of the product, participants would be present in all implementations 
 
 A course with this usage has no member administration of its own. You manage its members exclusively in the implementation in the Course Planner.
 
-<br>
-
-#### Tab Members > Add members {: #add_members}
-
+### Tab Members > Add members {: #add_members}
 
 To add participants to an implementation as members, use:<br>
 `Course Planner > Implementations > "your implementation" > Tab Members > Button "Add participants"`
@@ -283,9 +282,7 @@ In the "Booking order" step, you choose the offer through which the participants
 
 ![Two steps for forms between the Booking order and Membership steps](assets/course_planner_implementations_add_member_forms_v2_en.png){ class="shadow lightbox" title="Step of a form in the Add participants wizard · 2026.10.20" }
 
-<br>
-
-#### Tab Members > Invitation and membership requests [:octicons-tag-16:{ title="from Release 20.3 (OO-9156)" }](https://track.frentix.com/issue/OO-9156){:target="_blank"} {: #invitation_flow}
+### Tab Members > Invitation and membership requests [:octicons-tag-16:{ title="from Release 20.3 (OO-9156)" }](https://track.frentix.com/issue/OO-9156){:target="_blank"} {: #invitation_flow}
 
 When participants are assigned to an implementation, they receive a system notification by email depending on the context:
 
@@ -303,10 +300,7 @@ The notification box "Accept membership requests" appears in the course area, in
 
 For system administrators: [System-wide configuration of the invitation >](../../manual_admin/administration/Modules_Groups.md#accept_membership)
 
-<br>
-
-#### Tab Members > Confirmation of membership {: #confirm_membership}
-
+### Tab Members > Confirmation of membership {: #confirm_membership}
 
 If line managers or education managers are to decide on a participation, a booking via an offer is required. In the [offer](../../manual_user/area_modules/catalog2.0_angebote.md) of the implementation, select the option "With confirmation" under "Membership". Anyone booked via this offer receives a pending membership. Line managers and education managers with the necessary rights accept or decline it in Coaching, see [Confirm pending memberships](../../manual_user/area_modules/Coaching_People.md#linemanager_educationmanager_confirm_membership). This option is not available for payment with PayPal: there the booking is completed immediately with the payment.
 
@@ -336,7 +330,7 @@ To draw the attention of potential participants to an offer in the catalog, you 
 
 ![Links dialog with one direct link each for the external and the internal catalog, each with the buttons for copying and for the QR code; the QR code of the external catalog is shown](assets/course_planner_implementations_tab_catalog3_v3_en.png){ class="shadow lightbox" title="Links dialog in the Catalog tab · 2026.11.09" }
 
-#### Tab Catalog > Settings {: #tab_catalog_settings}
+### Tab Catalog > Settings {: #tab_catalog_settings}
 
 In the "Settings" section below the overview, you define whether every participation in this implementation must be booked through an offer and how high up the implementation appears in the catalog.
 
@@ -345,7 +339,7 @@ In the "Settings" section below the overview, you define whether every participa
 
 ![The Booking selection with Allowed without booking order and Requires booking order, below it the Catalog priority when sorting with the Edit button](assets/course_planner_implementations_tab_catalog_settings_v1_en.png){ class="shadow lightbox" title="Settings section in the Catalog tab · 2026.09.28" }
 
-#### Tab Catalog > Booking order forms [:octicons-tag-16:{ title="from Release 21.1 (OO-9724)" }](https://track.frentix.com/issue/OO-9724){:target="_blank"} {: #booking_order_forms}
+### Tab Catalog > Booking order forms [:octicons-tag-16:{ title="from Release 21.1 (OO-9724)" }](https://track.frentix.com/issue/OO-9724){:target="_blank"} {: #booking_order_forms}
 
 If an implementation needs more than a name and a billing address at booking, for example dietary requirements, prior knowledge or a membership number, forms collect the information needed when booking an offer. For each offer, you define which forms are used and in what order. An offer for working professionals can thus ask different questions than an offer of the same implementation for students. The answers are then available in three places: with the form in the implementation, with the booking order and with the membership of the person.
 
@@ -353,7 +347,7 @@ A [form learning resource](../learningresources/Form/index.md) serves as the for
 
 A form is used in two stages. First you add it to the implementation, then you switch it on in the individual offer. A form that has only been added is not yet required at booking.
 
-##### Add form {: #booking_order_forms_add}
+### Add form {: #booking_order_forms_add}
 
 You will find the section "Booking order forms" below the offers:<br>
 `Course Planner > Implementations > "your implementation" > Tab Catalog > Offers > Button "Add form"`
@@ -371,7 +365,7 @@ The table lists for each form:
 
 The views "Used" and "Not used" narrow the list down to forms that at least one offer uses or that no offer uses. Under the 3 dots at the end of the row, "Open form" opens the form learning resource and "Remove form" takes the form out of the implementation.
 
-##### Use a form in an offer {: #booking_order_forms_offer}
+### Use a form in an offer {: #booking_order_forms_offer}
 
 For a form to be required at booking, switch it on in the offer. To do this, open the offer for editing. If the implementation has forms, the dialog shows the section "Booking order forms". There you determine which forms are used for the offer and in what order.
 
@@ -385,11 +379,11 @@ OpenOlat applies the changes when you save the offer.
 
 If persons have already booked the offer, OpenOlat creates one form with the status "Open" for each of their booking orders when you switch it on. These persons count under "#Open" until someone fills in the form via "Edit form".
 
-##### Forms when booking [:octicons-tag-16:{ title="from Release 21.1 (OO-9742)" }](https://track.frentix.com/issue/OO-9742){:target="_blank"} {: #booking_order_forms_booking}
+### Forms when booking [:octicons-tag-16:{ title="from Release 21.1 (OO-9742)" }](https://track.frentix.com/issue/OO-9742){:target="_blank"} {: #booking_order_forms_booking}
 
 When a person books an offer that uses forms, OpenOlat guides them through a wizard. Each form is a separate step, labelled with the step name and in the order of the position. This applies to the offer types Freely available, Access code and Invoice. The booking is only completed once all forms have been filled in; the answers are then stored with the booking order with the status "Completed". The forms of the chosen offer also appear as steps when [adding participants](#add_members) in the Members tab. How the booking person goes through the wizard is described in [Booking with forms as a wizard](catalog2.0_angebote.md#offer_booking_wizard).
 
-##### View and export answers {: #booking_order_forms_answers}
+### View and export answers {: #booking_order_forms_answers}
 
 If you expand the row of a form in the table of the implementation, all persons appear with offer, booking order, status and submission date. The views "Open", "Completed" and "Cancelled" and the "Status" filter narrow the list down. "Open form" opens the form learning resource in a new browser tab, "Export" downloads the answers of this one form.
 
@@ -403,7 +397,7 @@ If you expand the row of a form in the table of the implementation, all persons 
 
 The detail view of a [booking order](#tab_catalog_booking_orders) and the detail view of a [membership](#tab_members) list the same forms with status and submission date.
 
-##### Disable or remove a form {: #booking_order_forms_remove}
+### Disable or remove a form {: #booking_order_forms_remove}
 
 There are two ways to take a form out of booking. They differ in what happens to the submitted forms:
 
@@ -413,7 +407,7 @@ There are two ways to take a form out of booking. They differ in what happens to
 !!! danger "Attention"
     "Remove form" deletes all submitted forms of this form. If the answers are to be kept, switch off "Use" in the offers instead or export the data beforehand.
 
-#### Tab Catalog > Booking orders [:octicons-tag-16:{ title="from Release 20.0 (OO-8318)" }](https://track.frentix.com/issue/OO-8318){:target="_blank"} {: #tab_catalog_booking_orders}
+### Tab Catalog > Booking orders [:octicons-tag-16:{ title="from Release 20.0 (OO-8318)" }](https://track.frentix.com/issue/OO-8318){:target="_blank"} {: #tab_catalog_booking_orders}
 
 If the implementation has offers, you find the booking orders and their details in the "Catalog" tab in the "Booking orders" subsection.
 
@@ -437,7 +431,7 @@ If a booking order has a billing address with a recorded customer number, its de
 
 Everything that describes and controls an implementation is set in the sub-tabs of the settings. The sub-tabs "Metadata", "Infos", "Execution" and "Options" are always available, "Automation" and "Assessment" only under the conditions named in their sections below. For the implementation itself, not for its subordinate elements, the "Preview info page" button shows how the info page of the implementation appears.
 
-#### Metadata of the settings
+### Metadata of the settings
 
 The metadata makes it easier, among other things, to find the implementation.
 
@@ -446,7 +440,7 @@ Mandatory fields are "Title", "Reference" and "Type". For an implementation, the
 ![The mandatory fields Title, Reference and Type as well as the fields Implementation format and Subjects / Catalog](assets/course_planner_implementations_tab_settings_metadata_v2_en.png){ class="shadow lightbox" title="Metadata sub-tab of the settings of an implementation · 2026.09.30" }
 
 
-#### Infos in the settings [:octicons-tag-16:{ title="from Release 21.1 (OO-9756)" }](https://track.frentix.com/issue/OO-9756){:target="_blank"} {: #tab_settings_infos}
+### Infos in the settings [:octicons-tag-16:{ title="from Release 21.1 (OO-9756)" }](https://track.frentix.com/issue/OO-9756){:target="_blank"} {: #tab_settings_infos}
 
 With the details in the "Infos" tab you determine how the implementation appears in the catalog and on its info page. The tab is structured in the same way as the ["Info" tab of a course](../learningresources/Course_Settings_Info.md), where the individual fields are described. For an implementation, the tab contains the following details, for a subordinate element only the cover image:
 
@@ -464,7 +458,7 @@ In the display settings, the implementation differs from the course in three poi
 ![Five options from Outline to Credit points, the roles with their number of people and the Credit points field with amount and credit point system](assets/course_planner_implementations_tab_settings_infos_v3_en.png){ class="shadow lightbox" title="Infos sub-tab of the settings of an implementation · 2026.10.09" }
 
 
-#### Execution in the settings {: #tab_settings_execution}
+### Execution in the settings {: #tab_settings_execution}
 
 When and where the implementation takes place and how many people can participate is set in the sub-tab "Execution": with the fields "Execution period", "Location" and "Number of participants". The execution period appears on the info page of the implementation under "Facts", and time-controlled [automations](#tab_settings_automation) calculate with it. "Number of participants" is only available for the implementation itself, not for its subordinate elements.
 
@@ -479,7 +473,7 @@ Unlike the [course](../learningresources/Course_Settings_Execution.md#execution_
 ![The execution period with begin and end date, the location and the number of participants with min. and max.](assets/course_planner_implementations_tab_settings_execution_v2_en.png){ class="shadow lightbox" title="Execution sub-tab of the settings · 2026.09.30" }
 
 
-#### Configure automation [:octicons-tag-16:{ title="from Release 21.0 (OO-9578)" }](https://track.frentix.com/issue/OO-9578){:target="_blank"} {: #tab_settings_automation}
+### Configure automation [:octicons-tag-16:{ title="from Release 21.0 (OO-9578)" }](https://track.frentix.com/issue/OO-9578){:target="_blank"} {: #tab_settings_automation}
 
 If a course is to be used multiple times and always in the same way, create it as a template. OpenOlat then creates the courses from the template for each implementation. The [instantiation](#tab_content) can be set automatically to a specific time and controlled role-specifically, for example accessible to coaches a few days before an implementation starts. Until then, the template owners still work on the template while the organizational planning in the Course Planner is already under way.
 
@@ -524,7 +518,7 @@ Below the configuration, a table lists the rules of the element. The tabs "All",
 [To the to-dos on CPL elements >](Course_Planner_Todos.md)
 
 
-#### Assessment in the settings [:octicons-tag-16:{ title="from Release 21.0 (OO-9499)" }](https://track.frentix.com/issue/OO-9499){:target="_blank"} {: #tab_settings_assessment}
+### Assessment in the settings [:octicons-tag-16:{ title="from Release 21.0 (OO-9499)" }](https://track.frentix.com/issue/OO-9499){:target="_blank"} {: #tab_settings_assessment}
 
 The sub-tab "Assessment" requires certification programs to be switched on in the OpenOlat instance, which is the default. It then appears for implementations of type Single course and for every implementation that is already assigned to a certification program. Here you link the implementation directly to a certification program, without going through the program itself.
 
@@ -545,7 +539,7 @@ You can also add an implementation directly in the [certification program](Cours
 When [copying an implementation](#copy), OpenOlat applies the link to the certification program, provided you have permission for the program. If the permission is missing, the wizard shows the warning "The certification program cannot be applied due to a lack of permissions." Copying creates an entry in the program's activity log.
 
 
-#### Options in the settings
+### Options in the settings
 
 For each implementation you define separately here:
 
@@ -579,9 +573,9 @@ You switch on the absences in the settings of the implementation:<br>
 
 ### Tab Reports [:octicons-tag-16:{ title="from Release 20.0 (OO-8387)" }](https://track.frentix.com/issue/OO-8387){:target="_blank"} {: #tab_reports}
 
-The reports in this tab relate to the open implementation.
+The reports in this tab relate to the open implementation. Only the implementation itself, at the top level, has the "Reports" tab. If you have opened an element below it, for example a module, switch to the implementation with [Go to…](#navigation) for the reports. [:octicons-tag-16:{ title="from Release 21.2 (OO-10111)" }](https://track.frentix.com/issue/OO-10111){:target="_blank"}
 
-The reports you create in the [Overview](../../manual_user/area_modules/Course_Planner_Reports/index.md) of the Course Planner, in contrast, cover all implementations. The columns of the Excel files and the procedure are the same for both.
+The reports you create on the start page of the Course Planner with the [Reports](../../manual_user/area_modules/Course_Planner_Reports/index.md) button, in contrast, cover all implementations. The columns of the Excel files and the procedure are the same for both.
 
 ![The report templates with the Run column and below them a generated report as an Excel file with Info, Copy to, Delete and Download](assets/course_planner_implementations_tab_reports1_v2_en.png){ class="shadow lightbox" title="Reports tab of an implementation · 2026.09.30" }
 
