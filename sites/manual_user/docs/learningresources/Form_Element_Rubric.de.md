@@ -63,9 +63,9 @@ Geben Sie in den Zeilen die Kriterien, Aussagen oder Fragen ein. Weitere Zeilen 
 
 In einem Kurs kann eine Rubrik automatisch eine Punktzahl ergeben. Das nutzen der Kursbaustein "[Bewertung](../learningresources/Course_Element_Assessment.de.md)" und die Peer-Reviews im Kursbaustein "[Aufgabe](../learningresources/Course_Element_Task/index.de.md)".
 
-Mit dem waagrechten Doppelpfeil rechts neben der Spaltenbeschriftung erstellen Sie eine Rubrik mit zwei Enden. Jede Zeile hat dann links und rechts eine eigene Beschriftung, etwa "in Präsenz" und "Online", und die Skala liegt dazwischen.
+Sollen Personen zwischen zwei Gegensätzen wählen, klicken Sie rechts neben der Spaltenbeschriftung auf den waagrechten Doppelpfeil "Ende einblenden". Jede Zeile hat dann links und rechts eine eigene Beschriftung, etwa "in Präsenz" und "Online", und die Skala liegt dazwischen. Mit "Ende ausblenden" entfernen Sie die rechte Beschriftung wieder.
 
-![Rubrik mit zwei Enden je Zeile und je einem eigenen Zeilenlabel wie "Audio Qualität", aktiviert über den Pfeil oben rechts](assets/Rubrik_2_enden.jpg){ class="shadow lightbox" title="Konfiguration einer Rubrik mit zwei Enden" }
+![Rubrik mit einer Beschriftung an beiden Enden jeder Zeile und je einem eigenen Zeilenlabel wie "Audio Qualität", aktiviert über den Pfeil oben rechts](assets/Rubrik_2_enden.jpg){ class="shadow lightbox" title="Konfiguration einer Rubrik mit Beschriftung an beiden Enden" }
 
 
 !!! info "Wichtig"
@@ -88,7 +88,7 @@ Im Tab "Generell" legen Sie fest, wie die Person je Zeile bewertet und welche An
 
 * **Diskret mit Radio**: Je Zeile wählt die Person genau einen Radio-Button. Die Spaltenbeschriftung wird angezeigt. Nur bei diesem Typ können Sie die Kriterien für einzelne Bewertungsfelder genauer beschreiben.
 * **Diskret mit Sternen**: Je Zeile vergibt die Person Sterne. Die Spaltenbeschriftung erscheint nur, wenn auch "Keine Antwort möglich" eingeschaltet ist.
-* **Diskret mit Slider**: Die Person schiebt einen Regler auf eine Stufe der Skala. Die Spaltenbeschriftung wird angezeigt. Dieser Typ eignet sich besonders für eine Rubrik mit zwei Enden.
+* **Diskret mit Slider**: Die Person schiebt einen Regler auf eine Stufe der Skala. Die Spaltenbeschriftung wird angezeigt. Dieser Typ eignet sich besonders für Zeilen mit einer Beschriftung an beiden Enden.
 * **Kontinuierlich**: Wie "Diskret mit Slider", aber ohne Stufen. Eine Spaltenbeschriftung gibt es nicht.
 
 #### Schritte {: #rubric_steps}
@@ -97,8 +97,7 @@ Das Feld "Schritte" legt die Anzahl der Spalten fest, beim Typ "Diskret mit Ster
 
 #### Beschreibung der Kriterien {: #rubric_criteria_description}
 
-Den Schalter "Beschreibung der Kriterien" gibt es nur beim Typ "Diskret mit Radio". Ist er eingeschaltet, öffnet das Stiftsymbol ein Eingabefeld, in dem Sie für jedes Kriterium eine genauere Beschreibung hinterlegen. So sieht die Person beim Ausfüllen, was eine Stufe bedeutet.
-
+Den Schalter "Beschreibung der Kriterien" gibt es nur beim Typ "Diskret mit Radio". Ist er eingeschaltet, öffnet das Stiftsymbol ein Eingabefeld, in dem Sie für jedes Kriterium eine genauere Beschreibung hinterlegen. So sieht die Person beim Ausfüllen, was eine Stufe bedeutet.<br>
 ![Das Stiftsymbol der Zeile öffnet ein Eingabefeld, in dem Sie je Wert der Skala beschreiben, was die Stufe bedeutet](assets/form_element_rubric_criteria_description_v1_de.png){ class="shadow lightbox" title="Rubrik mit Beschreibung der Kriterien · 2026.11.09" }
 
 #### Kommentar pro Frage {: #rubric_comment_per_question}
@@ -148,6 +147,22 @@ Im Tab "Stil" stellen Sie die Rubrik in eine [Hinweis-Box](Form_Elements/index.d
 ### Layout {: #rubric_layout}
 
 Im Tab "Layout" legen Sie den Abstand der Rubrik zu den übrigen Elementen des Formulars fest.
+
+
+## Bewertungen im Radar-Diagramm vergleichen {: #rubric_radar}
+
+Haben mehrere Personen dieselbe Rubrik ausgefüllt, zeigt das Radar-Diagramm auf einen Blick, wo ihre Bewertungen übereinstimmen und wo sie auseinandergehen. So sehen Sie zum Beispiel, bei welchem Kriterium eine Person deutlich strenger urteilt als die anderen. Im Peer-Review heissen die Bewertungen "Beurteilungen", im Portfolio "Einschätzungen".
+
+Jedes Kriterium der Rubrik, also jede Zeile, bildet eine Achse des Diagramms und ist mit dem Text der Zeile beschriftet. Je weiter aussen ein Punkt auf der Achse liegt, desto weiter rechts auf der Skala hat die Person gewählt. Hat eine Zeile an [beiden Enden einen Text](#rubric_configuration), etwa links "in Präsenz" und rechts "Online", heisst die Achse "Online": Ein Punkt weit aussen bedeutet eine Bewertung nahe bei "Online". Jede Bewertung erscheint als farbige Fläche, die Legende nennt die Person dazu. Die Skala reicht bis zur Zahl, die im Feld "Schritte" steht, beim Typ "Kontinuierlich" bis 100.
+
+Das Diagramm braucht mindestens drei Zeilen. Hat die Rubrik nur eine oder zwei, zeigt OpenOlat die Bewertungen stattdessen als farbige Punkte auf der Skala jeder Zeile.
+
+![Radar-Diagramm mit vier Kriterien als Achsen und je einer farbigen Fläche pro Reviewer:in. Wo sich die Flächen kreuzen, urteilen die beiden unterschiedlich](assets/form_element_rubric_radar_v1_de.png){ class="shadow lightbox" title="Peer-Review, Fenster Beurteilung - Alle Reviewer:innen · 2026.12.09" }
+
+Das Radar-Diagramm steht an zwei Orten zur Verfügung:
+
+* **Peer-Review im Kursbaustein "Aufgabe"**: Teilnehmende klicken im Schritt "Peer-Review - Erhaltene Beurteilungen" auf "Alle Beurteilungen anzeigen". Betreuer:innen öffnen im Tab "Teilnehmer:innen" eine Person und wählen im Schritt "Peer-Review" im Reiter "Erhaltene Beurteilungen" im Drei-Punkte-Menü "Beurteilungen anzeigen". Das Fenster "Beurteilung - Alle Reviewer:innen" zeigt jede Rubrik zuerst als Tabelle. Rechts über der Tabelle wechseln Sie mit dem Button "Radar-Diagramm" :o_icon_o_icon_radar_chart: zum Diagramm und mit "Tabellenansicht" :o_icon_o_icon_table: zurück. Beide Buttons zeigen nur ein Symbol, ihren Namen sehen Sie, wenn Sie mit der Maus darauf zeigen. Mehr dazu unter [Ergebnisse des Peer-Reviews ansehen](Course_Element_Task/Task_Peer_Review.de.md#process_task_view_reviews).
+* **Formular in einer Portfolio 2.0 Vorlage**, wenn die Autor:in in der Aufgabe die Einschätzung "Selbsteinschätzung und Fremdeinschätzung" gewählt hat: Über dem Formular stehen Buttons mit den Namen der Personen, die es ausgefüllt haben, und der Button "Auswertung". "Auswertung" zeigt jede Rubrik des Formulars als Radar-Diagramm. Die Besitzer:in des Portfolios sieht diese Buttons, sobald sie den Eintrag mit dem Formular publiziert und Personen für die Fremdeinschätzung freigegeben hat. Wer eine Fremdeinschätzung abgibt, sieht die Buttons nur, wenn die Autor:in in der Aufgabe die Option "Selbsteinschätzung an eingeladenen Benutzer:innen anzeigen" eingeschaltet hat, und erst nach Abschluss der eigenen Einschätzung. Das Diagramm zeigt dann die eigene Einschätzung neben der Selbsteinschätzung der Besitzer:in. Mehr dazu unter [Formular in der Portfolio 2.0 Vorlage](Forms_in_the_ePortfolio_template.de.md).
 
 
 ## Weiterführende Informationen {: #further_information}

@@ -4,17 +4,17 @@
 
 Wenn Sie eine Portfolio 2.0 Vorlage neu erstellt haben, enthält diese bereits einen "Bereich", den Sie umbenennen und weiter ausgestalten können.
 
-![Bereich bearbeiten oder löschen im Tab Überblick](assets/Portfolioe_Bereich_bearbeiten_20.png){ class="shadow lightbox" }
+![Bereich bearbeiten oder löschen im Tab Überblick](assets/Portfolioe_Bereich_bearbeiten_20.png){ class="shadow lightbox" title="Tab Überblick der Portfolio 2.0 Vorlage" }
 
 Ferner können Sie neue Bereiche und Aufgaben für diese Bereiche erstellen.
 
 ## Bereich erstellen
 
 1. Wählen Sie "Neuen Bereich erstellen" entweder über die Menüleiste oder den Erstellungsblock.
-![Neuen Bereich erstellen über Menüleiste oder Erstellungsblock](assets/Portfolio_neuer_Bereich_20.jpg){ class="shadow lightbox" }
+![Neuen Bereich erstellen über Menüleiste oder Erstellungsblock](assets/Portfolio_neuer_Bereich_20.jpg){ class="shadow lightbox" title="Toolbar und Tab Überblick der Portfolio 2.0 Vorlage" }
 
 2. Vergeben Sie einen Titel für diesen Bereich.
-![Dialog Neuen Bereich erstellen mit Titel, Zusammenfassung, Beginn und Enddatum](assets/Portfolio_neuer_bereich.jpg){ class="shadow lightbox" }
+![Dialog Neuen Bereich erstellen mit Titel, Zusammenfassung, Beginn und Enddatum](assets/Portfolio_neuer_bereich.jpg){ class="shadow lightbox" title="Dialog Neuen Bereich erstellen" }
 
 3. Optional kann noch eine Zusammenfassung für einen kurzen Überblick hinzugefügt sowie ein Beginn und Enddatum für die Sichtbarkeit dieses Bereichs eingerichtet werden.
 
@@ -30,10 +30,10 @@ Ferner können Sie neue Bereiche und Aufgaben für diese Bereiche erstellen.
 Öffnen Sie die gewünschte Portfolio 2.0 Vorlage.
 
 1. Wählen Sie im Tab "Überblick" den gewünschten Bereich aus und klicken Sie auf "Neue Aufgabe" erstellen oder wählen Sie direkt den Link "Neue Aufgabe" aus und ordnen Sie anschliessend die Aufgabe einem Bereich zu.
-![Neue Aufgabe erstellen im Tab Überblick, Bereich für die Zuordnung wählen](assets/Portfolio_neue_Aufgabe_20.jpg){ class="shadow lightbox" }
+![Neue Aufgabe erstellen im Tab Überblick, Bereich für die Zuordnung wählen](assets/Portfolio_neue_Aufgabe_20.jpg){ class="shadow lightbox" title="Tab Überblick der Portfolio 2.0 Vorlage" }
 
 2. Kurzen Titel eingeben und möglichst auch eine Zusammenfassung zur besseren Übersicht für die Benutzer:innen ergänzen.
-![Aufgabe vom Typ Freitext anlegen mit Titel, Zusammenfassung, Aufgabenstellung und Bereich](assets/17_Portfolioaufgabe_de.png){ class="shadow lightbox" }
+![Aufgabe vom Typ Freitext anlegen mit Titel, Zusammenfassung, Aufgabenstellung und Bereich](assets/17_Portfolioaufgabe_de.png){ class="shadow lightbox" title="Formular einer neuen Aufgabe" }
 
 3. Unter Typ "Freitext" auswählen. Der Typ "Formular" wird im nächsten Abschnitt beschrieben.
 
@@ -81,9 +81,9 @@ Im Tab "Einträge" können bestehende Aufgaben bearbeitet, verschoben oder gelö
 
 !!! info "Hinweis"
 
-    Damit eine Fremdeinschätzung erfolgen kann, muss die Benutzer:in, nachdem sie die Portfolioaufgabe abgeholt hat, im Tab "Freigabe" Personen für die Bewertung freischalten, z.B. alle Kursmitglieder oder Kursbetreuer:innen oder bestimmte einzelne Personen. ![Personen für die Fremdeinschätzung freischalten im Tab Freigabe](assets/Portfolio_Freigabe_20.png){ class="shadow lightbox" }
+    Damit eine Fremdeinschätzung erfolgen kann, muss die Benutzer:in, nachdem sie die Portfolioaufgabe mit "Portfolioaufgabe abholen" in ihre Mappe übernommen hat, im Tab "Freigabe" Personen für die Bewertung freischalten, z.B. alle Kursmitglieder oder Kursbetreuer:innen oder bestimmte einzelne Personen. ![Personen für die Fremdeinschätzung freischalten im Tab Freigabe](assets/Portfolio_Freigabe_20.png){ class="shadow lightbox" }
 
-    Anschliessend können diese Personen das Formular nutzen und Bewertungen vornehmen. Mehrere Bewertungen können darüber hinaus auch in einer Art Spinnennetz dargestellt werden.
+    Anschliessend können diese Personen das Formular nutzen und Bewertungen vornehmen. Sobald die Benutzer:in den Eintrag publiziert hat, vergleicht sie mit dem Button "Auswertung" über dem Formular die Einschätzungen: Jede Rubrik des Formulars erscheint als Radar-Diagramm, siehe [Bewertungen im Radar-Diagramm vergleichen](Form_Element_Rubric.de.md#rubric_radar).
 
 !!! info "Hinweis"
 
@@ -101,11 +101,23 @@ In der "Administration" können im Menü "Einstellungen" weitere Konfigurationen
 
 + Benutzer:innen erlauben, die eigene Mappe zu löschen. Wählen Sie diese Option nicht, haben die Benutzer:innen keine Chance, die Portfoliomappe wieder zu löschen.
 
-+ Benutzer:innen erlauben, einen Vorlageordner mit weiteren Dateien und/oder Formularen zur Auswahl zur Verfügung zu stellen. Aktivieren Sie den Vorlagenordner, können Sie zusätzlich definieren, ob die Benutzer neue Einträge nur basierend auf dem Vorlagenordner erstellen können.
++ Benutzer:innen erlauben, einen Vorlageordner mit weiteren Dateien und/oder Formularen zur Auswahl zur Verfügung zu stellen. Aktivieren Sie den Vorlagenordner, können Sie zusätzlich definieren, ob die Teilnehmenden neue Einträge nur basierend auf dem Vorlagenordner erstellen können.
 
 ### Toolbar
 
 Im Tab "Überblick" der Toolbar können die Metadaten der Portfoliovorlage bearbeitet werden.
 
-![Metadaten bearbeiten über die Toolbar im Tab Überblick](assets/Portfolioe_Metadaten_20.jpg){ class="shadow lightbox" }
+![Metadaten bearbeiten über die Toolbar im Tab Überblick](assets/Portfolioe_Metadaten_20.jpg){ class="shadow lightbox" title="Toolbar der Portfolio 2.0 Vorlage" }
+
+
+## Weiterführende Informationen {: #further_information}
+
+**Auf dieser Seite erwähnt**<br>
+[Das Formular-Element Rubrik >](Form_Element_Rubric.de.md)
+
+**Weiterführend**<br>
+[Portfoliovorlage: Erstellung >](Portfolio_template_Creation.de.md)<br>
+[Formular in der Portfolio 2.0 Vorlage >](Forms_in_the_ePortfolio_template.de.md)
+
+[Zum Seitenanfang ^](#portfoliovorlage-administration-und-bearbeitung)
 

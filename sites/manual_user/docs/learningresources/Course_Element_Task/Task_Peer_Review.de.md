@@ -103,9 +103,13 @@ Haben Sie alle Reviews erledigt, schliessen Sie den Schritt mit dem Button "Revi
 
 ## Ergebnisse des Peer-Reviews ansehen {: #process_task_view_reviews}
 
-In den Schritten "Peer-Review - Vergebene Beurteilungen" und "Peer-Review - Erhaltene Beurteilungen" sehen Sie als Teilnehmer:in, welche Beurteilungen Sie abgegeben und welche Sie erhalten haben.
+In den Schritten "Peer-Review - Vergebene Beurteilungen" und "Peer-Review - Erhaltene Beurteilungen" sehen Sie als Teilnehmer:in, welche Beurteilungen Sie abgegeben und welche Sie erhalten haben. Die erhaltenen Beurteilungen sehen Sie, sobald Sie Ihre eigenen Reviews mit "Review abschliessen" abgegeben haben und ein allfälliger Peer-Review-Zeitraum abgelaufen ist.
 
 ![Vergebene und erhaltene Beurteilungen stehen in zwei Schritten; die erhaltenen zeigen Gesamtbeurteilung, Anzahl Reviewer:innen und jede Beurteilung: Sicht der Teilnehmenden](../assets/course_element_task_participant_peer2_v2_de.png){ class="shadow lightbox" title="Kursbaustein Aufgabe, Sicht der Teilnehmenden · 2026.11.03" }
+
+Im Schritt "Peer-Review - Erhaltene Beurteilungen" öffnet der Button "Alle Beurteilungen anzeigen" im Bereich "Beurteilungen" alle erhaltenen Beurteilungen in einem Fenster. Für jede Rubrik zeigt dort eine Tabelle, wie die Reviewer:innen jedes Kriterium bewertet haben. Rechts über der Tabelle stehen zwei Buttons: Mit "Radar-Diagramm" :o_icon_o_icon_radar_chart: wechseln Sie zu einem Diagramm, mit "Tabellenansicht" :o_icon_o_icon_table: zurück zur Tabelle. Es zeigt auf einen Blick, bei welchen Kriterien die Reviewer:innen ähnlich urteilen und bei welchen nicht. Die Buttons zeigen nur das Symbol; ihren Namen sehen Sie, wenn Sie mit der Maus darauf zeigen. Wie Sie das Diagramm lesen, steht unter [Bewertungen im Radar-Diagramm vergleichen](../Form_Element_Rubric.de.md#rubric_radar). Betreuer:innen öffnen dieselbe Ansicht im Reiter "Erhaltene Beurteilungen" (siehe [Peer-Review betreuen](#coach_task_peer_review_supervise)) im Drei-Punkte-Menü mit "Beurteilungen anzeigen".
+
+![Radar-Diagramm mit je einer farbigen Fläche pro Reviewer:in. Wo sich die Flächen kreuzen, urteilen die beiden unterschiedlich; rechts oben der Umschalter Tabelle oder Diagramm](../assets/form_element_rubric_radar_v1_de.png){ class="shadow lightbox" title="Peer-Review, Fenster Beurteilung - Alle Reviewer:innen · 2026.12.09" }
 
 [zum Seitenanfang ^](#task_peer_review)
 

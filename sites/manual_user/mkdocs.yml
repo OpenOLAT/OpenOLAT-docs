@@ -478,13 +478,12 @@ nav:
     - Resource folder: "learningresources/Resource_Folder.md"
     - Form:
       - learningresources/Form/index.md
-      - Administration:
-        - Form editor:
-          - learningresources/Form_Editor/index.md
-          - Elements:
-            - learningresources/Form_Elements/index.md
-            - Rubric: "learningresources/Form_Element_Rubric.md"
-          - Question rules: "learningresources/Form_Question_Rules.md"
+      - Form editor:
+        - learningresources/Form_Editor/index.md
+        - Elements:
+          - learningresources/Form_Elements/index.md
+          - Rubric: "learningresources/Form_Element_Rubric.md"
+        - Question rules: "learningresources/Form_Question_Rules.md"
       - In courses: "learningresources/Forms_in_Courses.md"
     - Portfolio 2.0 Template:
       - Create: "learningresources/Portfolio_template_Creation.md"
