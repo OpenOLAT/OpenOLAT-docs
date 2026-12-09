@@ -35,6 +35,32 @@
   stripped), so widget and API are same-origin. No host to configure here.
 #}
 {% block extrahead %}
+{# Search language filter: the search index holds both languages (mkdocs.yml,
+   search plugin after i18n). Material sends the index to its search worker as
+   {type: 0, data: {docs}}. We keep only the entries of the page language.
+   Depends on Material internals (checked on 9.1.20+insiders-4.37.0). #}
+<script>
+(function () {
+  var isDe = location.pathname.indexOf('/de/') === 0;
+  var NativeWorker = window.Worker;
+  if (!NativeWorker) return;
+  window.Worker = function (url, opts) {
+    var w = new NativeWorker(url, opts);
+    if (String(url).indexOf('workers/search') === -1) return w;
+    var post = w.postMessage.bind(w);
+    w.postMessage = function (msg) {
+      if (msg && msg.type === 0 && msg.data && Array.isArray(msg.data.docs)) {
+        msg.data.docs = msg.data.docs.filter(function (d) {
+          return (d.location.indexOf('de/') === 0) === isDe;
+        });
+      }
+      return post(msg);
+    };
+    return w;
+  };
+  window.Worker.prototype = NativeWorker.prototype;
+})();
+</script>
 <script>try{var fxkSt=JSON.parse(sessionStorage.getItem('fxk-sophia-v1')||'{}');if(fxkSt.open){document.documentElement.classList.add('fxk-sidebar-open');if(fxkSt.w)document.documentElement.style.setProperty('--fxk-sbw',fxkSt.w+'px')}}catch(e){}</script>
 <style>@media(min-width:1100px){html.fxk-sidebar-open body{padding-right:var(--fxk-sbw,400px)}}</style>
 
