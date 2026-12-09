@@ -30,7 +30,7 @@ Teilnehmende kennen den Elementtyp einer Durchführung nicht. Sie sehen rechts a
 
 Was Teilnehmende auf der Infoseite tun, beschreibt [Allgemeine Funktionen: Infoseite](../learningresources/General_Functions_Infopage.de.md#get_started_my_course).
 
-[zum Seitenanfang ^](#implementations)
+[Zum Seitenanfang ^](#implementations)
 
 ---
 
@@ -62,7 +62,7 @@ Dieselbe Aktion steht in der Suche des Course Planners und im Tab "Struktur" ein
 ![Drei markierte Durchführungen mit der eingeblendeten Aktion «Typ ändern» und dem Dialog zur Auswahl des neuen Elementtyps](assets/course_planner_implementations_change_type_v1_de.png){ class="shadow lightbox" title="Dialog Typ ändern auf der Seite Durchführungen" }
 
 
-[zum Seitenanfang ^](#implementations)
+[Zum Seitenanfang ^](#implementations)
 
 ---
 
@@ -83,7 +83,7 @@ Haben Sie in der Liste eine Durchführung geöffnet, bewegen Sie sich so in ihr 
 ![Button Gehe zu…, vier Buttons mit Pfeilen zum Wechsel zwischen Elementen und Durchführungen, die Tabs von Übersicht bis Reports und die Widget-Überschriften als Sprungziele](assets/course_planner_implementations_navigation_v3_de.png){ class="shadow lightbox" title="Kopfbereich einer geöffneten Durchführung · 2026.10.02" }
 
 
-[zum Seitenanfang ^](#implementations)
+[Zum Seitenanfang ^](#implementations)
 
 
 ---
@@ -105,7 +105,7 @@ Die Widgets "Kursinhalt" und "Katalog" bieten den Button "Details" [:octicons-ta
 
 ![Das Widget Termine mit Wochenleiste, dem Termin des heutigen Tages und dem Button Alle anzeigen, daneben die Widgets Mitglieder, Kursinhalt mit dem Button Details und To-do](assets/course_planner_implementations_tab_overview_v3_de.png){ class="shadow lightbox" title="Tab Übersicht einer Durchführung · 2026.09.30" }
 
-#### Termine-Widget [:octicons-tag-16:{ title="ab Release 20.3 (OO-8865)" }](https://track.frentix.com/issue/OO-8865){:target="_blank"} {: #widget_events}
+### Termine-Widget [:octicons-tag-16:{ title="ab Release 20.3 (OO-8865)" }](https://track.frentix.com/issue/OO-8865){:target="_blank"} {: #widget_events}
 
 Das Widget "Termine" zeigt die Termine der laufenden Woche ab dem gewählten Tag, beim Öffnen ab heute, eingeschränkt auf diese Durchführung und ihre untergeordneten Elemente. Es erscheint nur, wenn das Modul "Termine und Absenzen" systemweit aktiv ist.
 
@@ -113,7 +113,7 @@ Die Wochenleiste läuft von Montag bis Sonntag, ein Punkt unter der Tagesziffer 
 
 Über den Button "Alle anzeigen" gelangen Sie direkt zum Tab "Termine" dieser Durchführung.
 
-#### Mitglieder-Widget [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9243)" }](https://track.frentix.com/issue/OO-9243){:target="_blank"} {: #widget_members}
+### Mitglieder-Widget [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9243)" }](https://track.frentix.com/issue/OO-9243){:target="_blank"} {: #widget_members}
 
 Das Widget "Mitglieder" zeigt die Kennzahl "Teilnehmer:innen" dieser Durchführung, aufgeschlüsselt nach "Aktiv" und "Ausstehend". Sind noch keine Kursverantwortlichen erfasst, zeigt das Widget den Hinweis "Noch keine Kursverantwortlichen." Über den Button "Details" gelangen Sie direkt zum Tab Mitglieder dieser Durchführung. [:octicons-tag-16:{ title="ab Release 21.0 (OO-9405)" }](https://track.frentix.com/issue/OO-9405){:target="_blank"}
 
@@ -129,11 +129,11 @@ Ist eine maximale bzw. minimale Teilnehmerzahl definiert, ergänzt ein zusätzli
 
 ![Verbleibende Plätze und Abstand zur Mindestanzahl unter der Teilnehmerzahl, dazu die Kursverantwortlichen mit ihrer Rolle](assets/course_planner_implementations_widget_members2_v2_de.png){ class="shadow lightbox" title="Mitglieder-Widget im Tab Übersicht · 2026.10.02" }
 
-#### To-do-Widget [:octicons-tag-16:{ title="ab Release 21.0 (OO-9422)" }](https://track.frentix.com/issue/OO-9422){:target="_blank"} {: #widget_todos}
+### To-do-Widget [:octicons-tag-16:{ title="ab Release 21.0 (OO-9422)" }](https://track.frentix.com/issue/OO-9422){:target="_blank"} {: #widget_todos}
 
 Das Widget "To-do" zeigt Ihnen, welche Aufgaben in dieser Durchführung anstehen. Die Kennzahlen "Meine To-dos", "Offen" und "Überfällig" führen je zur passenden Ansicht der To-dos. Über den Button "Alle anzeigen" gelangen Sie zum [Tab "To-dos"](Course_Planner_Todos.de.md#element_tab_todos) dieser Durchführung.
 
-[zum Seitenanfang ^](#implementations)
+[Zum Seitenanfang ^](#implementations)
 
 ---
 
@@ -159,7 +159,7 @@ Die Tabelle im Tab "Struktur" bietet folgende Funktionen:
 
 ![Das Menü der drei Punkte mit allen Aktionen zu einem Element, vom Öffnen in neuem Tab bis zum Löschen](assets/course_planner_implementations_tab_structure2_v2_de.png){ class="shadow lightbox" title="Menü der drei Punkte im Tab Struktur" }
 
-#### Ein Element verschieben [:octicons-tag-16:{ title="ab Release 20.3 (OO-8841)" }](https://track.frentix.com/issue/OO-8841){:target="_blank"}
+### Ein Element verschieben [:octicons-tag-16:{ title="ab Release 20.3 (OO-8841)" }](https://track.frentix.com/issue/OO-8841){:target="_blank"}
 
 Über die Aktion "Element verschieben" unter den 3 Punkten öffnen Sie den Dialog zum Verschieben. Das zu verschiebende Element ist darin zusammen mit seinen Unterelementen farblich hervorgehoben; diese Zeilen lassen sich nicht als Ziel auswählen.
 
@@ -175,7 +175,7 @@ Ein Klick auf "Element verschieben" verschiebt das Element.
 
 ![Die möglichen Zielpositionen als Radiobuttons mit den Aktionen Oben, Unten und Unterelement, das zu verschiebende Element farbig hervorgehoben](assets/course_planner_implementations_move_element_v2_de.png){ class="shadow lightbox" title="Dialog Element verschieben" }
 
-[zum Seitenanfang ^](#implementations)
+[Zum Seitenanfang ^](#implementations)
 
 ---
 
@@ -197,13 +197,13 @@ Um mehrere Kurse zu entfernen, markieren Sie sie mit den Checkboxen der ersten S
 
 ![Zwei markierte Kurse und darüber die Buttons Status ändern und Entfernen, rechts oben der Button Kurs hinzufügen](assets/course_planner_implementations_tab_content_v2_de.png){ class="shadow lightbox" title="Tab Kursinhalt einer Durchführung · 2026.09.30" }
 
-#### Automatisch gesteuerte Kursinhalte {: #content_automation}
+### Automatisch gesteuerte Kursinhalte [:octicons-tag-16:{ title="ab Release 20.0 (OO-8467)" }](https://track.frentix.com/issue/OO-8467){:target="_blank"} {: #content_automation}
 
 Steuern Automatisierungsregeln den Inhalt dieser Durchführung, erscheint oberhalb der Liste der Abschnitt "Übersicht Automatisierung". Aufgeführt sind nur aktive Regeln, die den Inhalt betreffen. Zu jeder Regel sehen Sie die Art der Regel, also "Instanziierung" oder den Zielstatus, dazu das Datum der geplanten Ausführung und die Bedingung, die die Ausführung auslöst. Über den Link "Einstellungen" wechseln Sie direkt zur [Konfiguration der Automatisierung](#tab_settings_automation).
 
 ![Die Infobox Übersicht Automatisierung mit Art, geplantem Ausführungsdatum und auslösender Bedingung je Regel sowie dem Link Einstellungen](assets/course_planner_implementations_tab_content_automation_v1_de.png){ class="shadow lightbox" title="Tab Kursinhalt einer Durchführung" }
 
-#### Kurstemplates als Kursinhalt [:octicons-tag-16:{ title="ab Release 20.0 (OO-8424)" }](https://track.frentix.com/issue/OO-8424){:target="_blank"} {: #content_course_templates}
+### Kurstemplates als Kursinhalt [:octicons-tag-16:{ title="ab Release 20.0 (OO-8424)" }](https://track.frentix.com/issue/OO-8424){:target="_blank"} {: #content_course_templates}
 
 Steht beim Elementtyp der Durchführung "Inhalt" auf "Einzelkurs", können Sie auch ein Kurstemplate hinzufügen, das erst später instanziiert wird. Während der Planung im Course Planner ist der Kurs damit nur angekündigt, aber noch nicht hinzugefügt. Erst wenn die Durchführung tatsächlich stattfindet, zum Beispiel weil genügend Buchungsaufträge vorliegen, entsteht der Kurs aus dem Template und kommt zur Durchführung hinzu (Instanziierung).
 
@@ -224,7 +224,7 @@ Ein Template hat keine eigene Mitgliederverwaltung, weil Sie die Mitglieder je D
 
     OpenOlat kopiert das Template. Ändern Sie das Template später, bleiben die bereits erstellten Kopien unverändert.
 
-[zum Seitenanfang ^](#implementations)
+[Zum Seitenanfang ^](#implementations)
 
 ---
 
@@ -246,7 +246,7 @@ Wird ein Termin einem Kurs zugeordnet, schaltet OpenOlat im Kurs die Termin- und
 ![Die Umschalter Alle Ebenen und Diese Ebene über der Terminliste, rechts der Button Termin hinzufügen mit dem Pfeil für den Import](assets/course_planner_implementations_tab_events_v2_de.png){ class="shadow lightbox" title="Tab Termine · 2026.09.30" }
 
 
-[zum Seitenanfang ^](#implementations)
+[Zum Seitenanfang ^](#implementations)
 
 ---
 
@@ -259,13 +259,15 @@ An jeder Durchführung eines Produkts nehmen andere Teilnehmer:innen teil. Desha
 
 Über der Mitgliederliste wählen Sie, welche Personen die Liste zeigt. "Aktiv" zeigt die heutigen Mitglieder, "Ausstehend" die Personen mit einer ausstehenden Mitgliedschaft und "Mitglieder-Historie" jede Änderung einer Mitgliedschaft mit Datum. "Nichtmitglieder" zeigt Personen, deren Mitgliedschaft in dieser Durchführung beendet ist, zum Beispiel weil sie entfernt wurden oder ihre Mitgliedschaft abgelehnt oder storniert wurde. Wer eine ausstehende Mitgliedschaft hat, steht nicht dort, sondern unter "Ausstehend".
 
-Kann eine Person doch nicht teilnehmen, stornieren Sie ihre Buchung mit "Buchung stornieren" unter den 3 Punkten am Ende ihrer Zeile. Die Aktion erscheint, wenn die Person einen Buchungsauftrag hat, und wirkt unabhängig davon, ob das Angebot Teilnehmenden das Stornieren erlaubt, siehe [Angebotskonzepte: Stornieren durch die Verwaltung](../basic_concepts/Offer_Concepts/Offer_Cancellation.de.md#offer_cancellation_management).
+Kann eine Person doch nicht teilnehmen, stornieren Sie ihre Buchung mit "Buchung stornieren" unter den 3 Punkten am Ende ihrer Zeile. Die Aktion erscheint, wenn die Person einen Buchungsauftrag hat, also nur in der Durchführung selbst, und wirkt unabhängig davon, ob das Angebot Teilnehmenden das Stornieren erlaubt, siehe [Angebotskonzepte: Stornieren durch die Verwaltung](../basic_concepts/Offer_Concepts/Offer_Cancellation.de.md#offer_cancellation_management).
 
 In der Mitgliederliste zeigt ein Notiz-Symbol in der Spalte "Teilnehmer:inkommentar", ob zur Buchung ein Kommentar der Teilnehmer:in vorliegt; auch der Spaltenkopf zeigt nur das Symbol. Ein Klick darauf öffnet den Kommentar. Dieselbe Angabe führt die Tabelle der Buchungsaufträge im Tab Katalog in der Spalte "Kommentar Teilnehmer:in" [:octicons-tag-16:{ title="ab Release 21.1.0 (OO-9484)" }](https://track.frentix.com/issue/OO-9484){:target="_blank"}.
 
 In der Mitgliederliste sehen Sie auch, unter welcher Nummer die Buchhaltung eine Person führt. Die Spalte "Debitorennummer" ist standardmässig ausgeblendet, Sie blenden sie über "Spalten auswählen" ein. Werte zeigt die Spalte nur, wenn die [Debitorennummer](../../manual_admin/administration/Modules_Organisations.de.md#customer_number) im Modul Organisationen eingeschaltet ist. Ist für eine Person eine Debitorennummer erfasst, zeigen auch die Details ihrer Mitgliedschaft die Nummer. [:octicons-tag-16:{ title="ab Release 21.1 (OO-9736)" }](https://track.frentix.com/issue/OO-9736){:target="_blank"}
 
-Wer wissen will, was eine Person beim Buchen angegeben hat, öffnet die Details ihrer Mitgliedschaft in der Mitgliederliste. Hat die Person ein Angebot mit [Formularen für Buchungsaufträge](#booking_order_forms) gebucht, zeigt die Detailansicht unterhalb der Buchungsaufträge den Abschnitt "Formulare für Buchungsaufträge". Die Tabelle führt je Formular Titel, Kennzeichen, Schrittname, Buchungsauftrag, Status und Abgabedatum. Mit "Formular ansehen" öffnen Sie die Antworten, mit "Formular bearbeiten" korrigieren Sie sie, solange das Formular den Status "Offen" oder "Abgeschlossen" hat.
+Wer die Buchung einer Person prüfen will, öffnet die Details ihrer Mitgliedschaft in der Mitgliederliste. Bei Teilnehmer:innen zeigen die Details ihre Buchungsaufträge, also ihre Buchungen über ein Angebot. Ist die Mitgliedschaft ausstehend und der Buchungsauftrag weder storniert noch ausgebucht, steht dort zudem der Button "Buchung stornieren". Beides erscheint nur, wenn Sie die Durchführung selbst geöffnet haben: Angebote gibt es nur für die ganze Durchführung, deshalb wird immer sie gebucht. Eine Mitgliedschaft in einem Element darunter weisen Sie dagegen selbst zu, ohne Buchungsauftrag. Haben Sie ein Element geöffnet, etwa ein Modul, wechseln Sie mit [Gehe zu…](#navigation) zur Durchführung.
+
+Hat die Person ein Angebot mit [Formularen für Buchungsaufträge](#booking_order_forms) gebucht, zeigt die Detailansicht unterhalb der Buchungsaufträge den Abschnitt "Formulare für Buchungsaufträge". Die Tabelle führt je Formular Titel, Kennzeichen, Schrittname, Buchungsauftrag, Status und Abgabedatum. Mit "Formular ansehen" öffnen Sie die Antworten, mit "Formular bearbeiten" korrigieren Sie sie, solange das Formular den Status "Offen" oder "Abgeschlossen" hat.
 
 ![Der Abschnitt Formulare für Buchungsaufträge unterhalb der Buchungsaufträge, mit zwei abgeschlossenen Formularen samt Schrittname, Buchungsauftrag und Abgabedatum](assets/course_planner_implementations_member_details_forms_v1_de.png){ class="shadow lightbox" title="Detailansicht einer Mitgliedschaft im Tab Mitglieder · 2026.09.28" }
 
@@ -277,10 +279,7 @@ Als Mitglieder des Produkts wären Teilnehmer:innen in allen Durchführungen die
 
 Ein Kurs mit diesem Verwendungszweck hat keine eigene Mitgliederverwaltung. Seine Mitglieder verwalten Sie ausschliesslich in der Durchführung im Course Planner.
 
-<br>
-
-#### Tab Mitglieder > Mitglieder hinzufügen {: #add_members}
-
+### Tab Mitglieder > Mitglieder hinzufügen {: #add_members}
 
 Um Teilnehmer:innen zu einer Durchführung als Mitglieder hinzuzufügen, verwenden Sie:<br>
 `Course Planner > Durchführungen > "Ihre Durchführung" > Tab Mitglieder > Button "Teilnehmer:innen hinzufügen"`
@@ -293,9 +292,7 @@ Im Schritt "Buchungsauftrag" wählen Sie das Angebot, über das die Teilnehmer:i
 
 ![Zwei Schritte für Formulare zwischen den Schritten Buchungsauftrag und Mitgliedschaft](assets/course_planner_implementations_add_member_forms_v1_de.png){ class="shadow lightbox" title="Schritt eines Formulars im Assistenten Teilnehmer:innen hinzufügen · 2026.10.02" }
 
-<br>
-
-#### Tab Mitglieder > Einladung und Mitgliedschaftsanfragen [:octicons-tag-16:{ title="ab Release 20.3 (OO-9156)" }](https://track.frentix.com/issue/OO-9156){:target="_blank"} {: #invitation_flow}
+### Tab Mitglieder > Einladung und Mitgliedschaftsanfragen [:octicons-tag-16:{ title="ab Release 20.3 (OO-9156)" }](https://track.frentix.com/issue/OO-9156){:target="_blank"} {: #invitation_flow}
 
 Wenn Teilnehmer:innen einer Durchführung zugewiesen werden, erhalten sie je nach Kontext eine Systembenachrichtigung per E-Mail:
 
@@ -313,10 +310,7 @@ Im Kursbereich, im Gruppenbereich sowie direkt auf der Infoseite des Kurses oder
 
 Für Systemadministrator:innen: [Systemweite Konfiguration der Einladung >](../../manual_admin/administration/Modules_Groups.de.md#accept_membership)
 
-<br>
-
-#### Tab Mitglieder > Bestätigung der Mitgliedschaft {: #confirm_membership}
-
+### Tab Mitglieder > Bestätigung der Mitgliedschaft {: #confirm_membership}
 
 Sollen Linienvorgesetzte oder Ausbildungsverantwortliche über eine Teilnahme entscheiden, braucht es eine Buchung über ein Angebot. Wählen Sie im [Angebot](../../manual_user/area_modules/catalog2.0_angebote.de.md) der Durchführung unter "Mitgliedschaft" die Option "Mit Bestätigung". Wer über dieses Angebot gebucht wird, erhält eine ausstehende Mitgliedschaft. Linienvorgesetzte und Ausbildungsverantwortliche mit den nötigen Rechten akzeptieren sie im Coaching oder lehnen sie ab, siehe [Ausstehende Mitgliedschaften genehmigen](../../manual_user/area_modules/Coaching_People.de.md#linemanager_educationmanager_confirm_membership). Bei Bezahlung mit PayPal gibt es diese Option nicht: Dort ist die Buchung mit der Zahlung sofort abgeschlossen.
 
@@ -327,7 +321,7 @@ Wählen Sie im Schritt "Buchungsauftrag" die Option "Ohne Buchungsauftrag", ents
 ![Die Wahl zwischen Standard und Mit Bestätigung, dazu Bestätigung durch administrative Rollen und das Feld Bestätigung bis](assets/course_planner_implementations_confirm_member_v1_de.png){ class="shadow lightbox" title="Schritt Mitgliedschaft des Assistenten Teilnehmer:innen hinzufügen" }
 
 
-[zum Seitenanfang ^](#implementations)
+[Zum Seitenanfang ^](#implementations)
 
 ---
 
@@ -347,7 +341,7 @@ Um potenzielle Teilnehmer:innen auf ein Angebot im Katalog aufmerksam zu machen,
 
 ![Dialog Links mit je einem Direktlink für den externen und den internen Katalog, je mit den Schaltflächen zum Kopieren und für den QR-Code; beim externen Katalog ist der QR-Code eingeblendet](assets/course_planner_implementations_tab_catalog3_v3_de.png){ class="shadow lightbox" title="Dialog Links im Tab Katalog · 2026.11.09" }
 
-#### Tab Katalog > Einstellungen {: #tab_catalog_settings}
+### Tab Katalog > Einstellungen {: #tab_catalog_settings}
 
 Im Abschnitt "Einstellungen" unter der Übersicht legen Sie fest, ob jede Teilnahme an dieser Durchführung über ein Angebot gebucht sein muss und wie weit vorne die Durchführung im Katalog erscheint.
 
@@ -356,7 +350,7 @@ Im Abschnitt "Einstellungen" unter der Übersicht legen Sie fest, ob jede Teilna
 
 ![Die Auswahl Buchung mit Ohne Buchungsauftrag zulässig und Buchungsauftrag erforderlich, darunter die Katalog-Priorität bei Sortierung mit dem Button Bearbeiten](assets/course_planner_implementations_tab_catalog_settings_v1_de.png){ class="shadow lightbox" title="Abschnitt Einstellungen im Tab Katalog · 2026.09.28" }
 
-#### Tab Katalog > Formulare für Buchungsaufträge [:octicons-tag-16:{ title="ab Release 21.1 (OO-9724)" }](https://track.frentix.com/issue/OO-9724){:target="_blank"} {: #booking_order_forms}
+### Tab Katalog > Formulare für Buchungsaufträge [:octicons-tag-16:{ title="ab Release 21.1 (OO-9724)" }](https://track.frentix.com/issue/OO-9724){:target="_blank"} {: #booking_order_forms}
 
 Braucht eine Durchführung beim Buchen mehr als Name und Rechnungsadresse, etwa Essenswünsche, Vorkenntnisse oder eine Mitgliedernummer, holen Formulare diese Informationen beim Buchen eines Angebots ein. Pro Angebot legen Sie fest, welche Formulare zum Einsatz kommen und in welcher Reihenfolge. So kann ein Angebot für Berufstätige andere Fragen stellen als ein Angebot derselben Durchführung für Studierende. Die Antworten liegen danach an drei Orten: beim Formular in der Durchführung, beim Buchungsauftrag und bei der Mitgliedschaft der Person.
 
@@ -364,7 +358,7 @@ Als Formular dient eine [Formular-Lernressource](../learningresources/Form/index
 
 Ein Formular kommt in zwei Stufen zum Einsatz. Zuerst fügen Sie es der Durchführung hinzu, danach schalten Sie es im einzelnen Angebot ein. Ein hinzugefügtes Formular allein wird beim Buchen noch nicht verlangt.
 
-##### Formular hinzufügen {: #booking_order_forms_add}
+### Formular hinzufügen {: #booking_order_forms_add}
 
 Den Abschnitt "Formulare für Buchungsaufträge" finden Sie unterhalb der Angebote:<br>
 `Course Planner > Durchführungen > "Ihre Durchführung" > Tab Katalog > Angebote > Button "Formular hinzufügen"`
@@ -382,7 +376,7 @@ Die Tabelle führt je Formular:
 
 Die Ansichten "Verwendet" und "Nicht verwendet" grenzen die Liste auf Formulare ein, die mindestens ein Angebot verwendet oder keines. Unter den 3 Punkten am Zeilenende öffnet "Formular öffnen" die Formular-Lernressource, "Formular entfernen" nimmt das Formular aus der Durchführung.
 
-##### Formular im Angebot verwenden {: #booking_order_forms_offer}
+### Formular im Angebot verwenden {: #booking_order_forms_offer}
 
 Damit ein Formular beim Buchen verlangt wird, schalten Sie es im Angebot ein. Öffnen Sie dazu das Angebot zum Bearbeiten. Hat die Durchführung Formulare, zeigt der Dialog den Abschnitt "Formulare für Buchungsaufträge". Dort legen Sie fest, welche Formulare für das Angebot verwendet werden und in welcher Reihenfolge.
 
@@ -396,11 +390,11 @@ OpenOlat übernimmt die Änderungen, wenn Sie das Angebot speichern.
 
 Haben bereits Personen das Angebot gebucht, legt OpenOlat beim Einschalten für ihre Buchungsaufträge je ein Formular mit dem Status "Offen" an. Diese Personen zählen unter "#Offen", bis jemand das Formular über "Formular bearbeiten" ausfüllt.
 
-##### Formulare beim Buchen [:octicons-tag-16:{ title="ab Release 21.1 (OO-9742)" }](https://track.frentix.com/issue/OO-9742){:target="_blank"} {: #booking_order_forms_booking}
+### Formulare beim Buchen [:octicons-tag-16:{ title="ab Release 21.1 (OO-9742)" }](https://track.frentix.com/issue/OO-9742){:target="_blank"} {: #booking_order_forms_booking}
 
 Bucht eine Person ein Angebot, das Formulare verwendet, führt OpenOlat sie durch einen Assistenten. Jedes Formular ist ein eigener Schritt, beschriftet mit dem Schrittnamen und in der Reihenfolge der Position. Das gilt für die Angebotsarten Frei verfügbar, Zugangscode und Rechnung. Die Buchung ist erst abgeschlossen, wenn alle Formulare ausgefüllt sind; die Antworten stehen danach mit dem Status "Abgeschlossen" beim Buchungsauftrag. Auch beim [Hinzufügen von Teilnehmer:innen](#add_members) im Tab Mitglieder erscheinen die Formulare des gewählten Angebots als Schritte. Wie die buchende Person den Assistenten durchläuft, beschreibt [Buchung mit Formularen als Assistent](catalog2.0_angebote.de.md#offer_booking_wizard).
 
-##### Antworten ansehen und exportieren {: #booking_order_forms_answers}
+### Antworten ansehen und exportieren {: #booking_order_forms_answers}
 
 Klappen Sie in der Tabelle der Durchführung die Zeile eines Formulars auf, erscheinen alle Personen mit Angebot, Buchungsauftrag, Status und Abgabedatum. Die Ansichten "Offen", "Abgeschlossen" und "Storniert" und der Filter "Status" grenzen die Liste ein. "Formular öffnen" öffnet die Formular-Lernressource in einem neuen Browser-Tab, "Exportieren" lädt die Antworten dieses einen Formulars herunter.
 
@@ -414,7 +408,7 @@ Klappen Sie in der Tabelle der Durchführung die Zeile eines Formulars auf, ersc
 
 Dieselben Formulare mit Status und Abgabedatum führen auch die Detailansicht eines [Buchungsauftrags](#tab_catalog_booking_orders) und die Detailansicht einer [Mitgliedschaft](#tab_members).
 
-##### Formular deaktivieren oder entfernen {: #booking_order_forms_remove}
+### Formular deaktivieren oder entfernen {: #booking_order_forms_remove}
 
 Ein Formular lässt sich auf zwei Arten aus dem Buchen nehmen. Sie unterscheiden sich darin, was mit den abgegebenen Formularen geschieht:
 
@@ -424,7 +418,7 @@ Ein Formular lässt sich auf zwei Arten aus dem Buchen nehmen. Sie unterscheiden
 !!! danger "Achtung"
     "Formular entfernen" löscht alle abgegebenen Formulare dieses Formulars. Sollen die Antworten erhalten bleiben, schalten Sie stattdessen "Verwenden" in den Angeboten aus oder exportieren Sie die Daten vorher.
 
-#### Tab Katalog > Buchungsaufträge [:octicons-tag-16:{ title="ab Release 20.0 (OO-8318)" }](https://track.frentix.com/issue/OO-8318){:target="_blank"} {: #tab_catalog_booking_orders}
+### Tab Katalog > Buchungsaufträge [:octicons-tag-16:{ title="ab Release 20.0 (OO-8318)" }](https://track.frentix.com/issue/OO-8318){:target="_blank"} {: #tab_catalog_booking_orders}
 
 Hat die Durchführung Angebote, finden Sie die Buchungsaufträge und ihre Details im Tab "Katalog" im Teilbereich "Buchungsaufträge".
 
@@ -440,7 +434,7 @@ Hat ein Buchungsauftrag eine Rechnungsadresse mit erfasster Debitorennummer, zei
 
 
 
-[zum Seitenanfang ^](#implementations)
+[Zum Seitenanfang ^](#implementations)
 
 ---
 
@@ -449,7 +443,7 @@ Hat ein Buchungsauftrag eine Rechnungsadresse mit erfasster Debitorennummer, zei
 
 Alles, was eine Durchführung beschreibt und steuert, legen Sie in den Unter-Tabs der Einstellungen fest. Die Unter-Tabs "Metadaten", "Infos", "Durchführung" und "Optionen" stehen immer zur Verfügung, "Automatisierung" und "Bewertung" nur unter den Bedingungen, die ihre Abschnitte weiter unten nennen. Bei der Durchführung selbst, nicht bei ihren untergeordneten Elementen, zeigt der Button "Vorschau Infoseite", wie die Infoseite der Durchführung erscheint.
 
-#### Metadaten der Einstellungen
+### Metadaten der Einstellungen
 
 Die Metadaten erleichtern unter anderem die Suche nach der Durchführung.
 
@@ -458,7 +452,7 @@ Pflichtfelder sind "Titel", "Kennzeichen" und "Typ". Bei einer Durchführung kom
 ![Die Pflichtfelder Titel, Kennzeichen und Typ sowie die Felder Durchführungsformat und Fachbereiche / Katalog](assets/course_planner_implementations_tab_settings_metadata_v2_de.png){ class="shadow lightbox" title="Unter-Tab Metadaten der Einstellungen einer Durchführung · 2026.09.30" }
 
 
-#### Infos in den Einstellungen [:octicons-tag-16:{ title="ab Release 21.1 (OO-9756)" }](https://track.frentix.com/issue/OO-9756){:target="_blank"} {: #tab_settings_infos}
+### Infos in den Einstellungen [:octicons-tag-16:{ title="ab Release 21.1 (OO-9756)" }](https://track.frentix.com/issue/OO-9756){:target="_blank"} {: #tab_settings_infos}
 
 Mit den Angaben im Tab "Infos" bestimmen Sie, wie sich die Durchführung im Katalog und auf ihrer Infoseite zeigt. Der Tab ist gleich aufgebaut wie der [Tab "Info" eines Kurses](../learningresources/Course_Settings_Info.de.md), dort sind die einzelnen Felder beschrieben. Bei einer Durchführung umfasst der Tab folgende Angaben, bei einem untergeordneten Element nur das Titelbild:
 
@@ -475,7 +469,7 @@ In den Anzeigeeinstellungen unterscheidet sich die Durchführung in drei Punkten
 
 ![Fünf Optionen von Gliederung bis Kreditpunkte, die Rollen mit ihrer Personenzahl und das Feld Kreditpunkte mit Anzahl und Kreditpunktesystem](assets/course_planner_implementations_tab_settings_infos_v3_de.png){ class="shadow lightbox" title="Unter-Tab Infos der Einstellungen einer Durchführung · 2026.10.09" }
 
-#### Durchführung in den Einstellungen {: #tab_settings_execution}
+### Durchführung in den Einstellungen {: #tab_settings_execution}
 
 Wann und wo die Durchführung stattfindet und wie viele Personen teilnehmen können, legen Sie im Unter-Tab "Durchführung" fest: mit den Feldern "Durchführungszeitraum", "Durchführungsort" und "Anzahl Teilnehmer:innen". Der Durchführungszeitraum erscheint auf der Infoseite der Durchführung unter "Fakten", und zeitgesteuerte [Automatisierungen](#tab_settings_automation) rechnen mit ihm. "Anzahl Teilnehmer:innen" gibt es nur bei der Durchführung selbst, nicht bei ihren untergeordneten Elementen.
 
@@ -490,7 +484,7 @@ Anders als beim [Kurs](../learningresources/Course_Settings_Execution.de.md#exec
 ![Der Durchführungszeitraum mit Beginn- und Enddatum, der Durchführungsort und die Anzahl Teilnehmer:innen mit Min. und Max.](assets/course_planner_implementations_tab_settings_execution_v2_de.png){ class="shadow lightbox" title="Unter-Tab Durchführung der Einstellungen · 2026.09.30" }
 
 
-#### Automatisierung konfigurieren [:octicons-tag-16:{ title="ab Release 21.0 (OO-9578)" }](https://track.frentix.com/issue/OO-9578){:target="_blank"} {: #tab_settings_automation}
+### Automatisierung konfigurieren [:octicons-tag-16:{ title="ab Release 21.0 (OO-9578)" }](https://track.frentix.com/issue/OO-9578){:target="_blank"} {: #tab_settings_automation}
 
 Soll ein Kurs mehrfach und dabei immer gleich verwendet werden, legen Sie ihn als Template an. OpenOlat erstellt die Kurse dann für jede Durchführung aus dem Template. Die [Instanziierung](#tab_content) lässt sich automatisch auf einen bestimmten Zeitpunkt legen und rollenspezifisch steuern, zum Beispiel einige Tage vor Beginn einer Durchführung zugänglich für Betreuer:innen. Bis dahin arbeiten die Templatebesitzer:innen noch am Template, während die organisatorische Planung im Course Planner bereits läuft.
 
@@ -535,7 +529,7 @@ Unter der Konfiguration listet eine Tabelle die Regeln des Elements. Die Tabs "A
 [Zu den To-dos auf CPL-Elementen >](Course_Planner_Todos.de.md)
 
 
-#### Bewertung in den Einstellungen [:octicons-tag-16:{ title="ab Release 21.0 (OO-9499)" }](https://track.frentix.com/issue/OO-9499){:target="_blank"} {: #tab_settings_assessment}
+### Bewertung in den Einstellungen [:octicons-tag-16:{ title="ab Release 21.0 (OO-9499)" }](https://track.frentix.com/issue/OO-9499){:target="_blank"} {: #tab_settings_assessment}
 
 Der Unter-Tab "Bewertung" setzt voraus, dass die Zertifikatsprogramme auf der OpenOlat-Instanz eingeschaltet sind, was standardmässig der Fall ist. Er erscheint dann bei Durchführungen vom Typ Einzelkurs und bei jeder Durchführung, die bereits einem Zertifikatsprogramm zugeordnet ist. Hier verknüpfen Sie die Durchführung direkt mit einem Zertifikatsprogramm, ohne den Weg über das Programm selbst zu gehen.
 
@@ -556,7 +550,7 @@ Sie können eine Durchführung auch direkt im [Zertifikatsprogramm](Course_Plann
 Beim [Kopieren einer Durchführung](#copy) übernimmt OpenOlat die Verknüpfung zum Zertifikatsprogramm, sofern Sie die Berechtigung für das Programm besitzen. Fehlt die Berechtigung, zeigt der Assistent die Warnung "Das Zertifikatsprogramm kann aufgrund fehlender Berechtigungen nicht übernommen werden." Beim Kopieren entsteht ein Eintrag im Aktivitätslog des Programms.
 
 
-#### Optionen in den Einstellungen
+### Optionen in den Einstellungen
 
 Für jede Durchführung legen Sie hier separat fest:
 
@@ -570,7 +564,7 @@ Für jede Durchführung legen Sie hier separat fest:
 ![Kalender-, Absenzen- und Fortschrittskonfiguration, je vom Typ übernommen oder überschrieben, mit den Schaltern Stundenplan, Absenzmanagement und Fortschritt](assets/course_planner_implementations_tab_settings_options_v2_de.png){ class="shadow lightbox" title="Unter-Tab Optionen · 2026.09.30" }
 
 
-[zum Seitenanfang ^](#implementations)
+[Zum Seitenanfang ^](#implementations)
 
 ---
 
@@ -585,16 +579,16 @@ Sie schalten die Absenzen in den Einstellungen der Durchführung ein:<br>
 ![Je Teilnehmer:in die Einheiten, anwesend, unentschuldigt, entschuldigt und dispensiert, dazu die Spalte Fortschritt mit Balken und % Anwesend, darunter die Zeile Total und die Farblegende](assets/course_planner_implementations_tab_absences_v2_de.png){ class="shadow lightbox" title="Tab Absenzen einer Durchführung · 2026.09.30" }
 
 
-[zum Seitenanfang ^](#implementations)
+[Zum Seitenanfang ^](#implementations)
 
 ---
 
 
 ### Tab Reports [:octicons-tag-16:{ title="ab Release 20.0 (OO-8387)" }](https://track.frentix.com/issue/OO-8387){:target="_blank"} {: #tab_reports}
 
-Die Reports in diesem Tab beziehen sich auf die geöffnete Durchführung.
+Die Reports in diesem Tab beziehen sich auf die geöffnete Durchführung. Den Tab "Reports" hat nur die Durchführung selbst, auf der obersten Ebene. Haben Sie ein Element darunter geöffnet, etwa ein Modul, wechseln Sie für die Reports mit [Gehe zu…](#navigation) zur Durchführung. [:octicons-tag-16:{ title="ab Release 21.2 (OO-10111)" }](https://track.frentix.com/issue/OO-10111){:target="_blank"}
 
-Die Reports, die Sie in der [Übersicht](../../manual_user/area_modules/Course_Planner_Reports/index.de.md) des Course Planners erstellen, umfassen dagegen alle Durchführungen. Die Spalten der Excel-Dateien und das Vorgehen sind bei beiden gleich.
+Die Reports, die Sie auf der Startseite des Course Planners mit dem Button [Reports](../../manual_user/area_modules/Course_Planner_Reports/index.de.md) erstellen, umfassen dagegen alle Durchführungen. Die Spalten der Excel-Dateien und das Vorgehen sind bei beiden gleich.
 
 ![Die Reportvorlagen mit der Spalte Ausführen und darunter ein generierter Report als Excel-Datei mit Info, Kopieren nach, Löschen und Herunterladen](assets/course_planner_implementations_tab_reports1_v2_de.png){ class="shadow lightbox" title="Tab Reports einer Durchführung · 2026.09.30" }
 
@@ -604,7 +598,7 @@ Ein Klick auf das Symbol in der Spalte "Ausführen" erzeugt aus der Vorlage dies
 Die erstellten Excel-Dateien stehen darunter in einer eigenen Liste. Dort kopieren Sie sie oder laden sie herunter.
 
 
-[zum Seitenanfang ^](#implementations)
+[Zum Seitenanfang ^](#implementations)
 
 ---
 
@@ -674,7 +668,7 @@ Die Aktion "Element kopieren" steht Administrator:innen, Kursplaner:innen und Pr
 
 Einzelne Termine kopieren Sie stattdessen in der Terminliste einer Durchführung mit der Aktion "Kopieren". Setzen Sie dort bei mehreren Terminen ein Häkchen und kopieren Sie diese gemeinsam, bucht OpenOlat die Räume sofort. Kopieren Sie einen einzelnen Termin, öffnet sich der Dialog "Termin bearbeiten" mit den Räumen des Ausgangstermins im Feld "Räume"; mit "Speichern" bucht OpenOlat sie. Auf beiden Wegen übernimmt die Kopie nur die Räume, die Sie selbst buchen können. Mehr dazu unter [Termine kopieren](Course_Planner_Events.de.md#copy_events).
 
-[zum Seitenanfang ^](#implementations)
+[Zum Seitenanfang ^](#implementations)
 
 ---
 
@@ -690,7 +684,7 @@ Haben Sie eine Durchführung bereits angezeigt, finden Sie die Option zum Lösch
 ![Die Aktion Löschen im Menü der drei Punkte rechts oben, oberhalb der Tabs](assets/course_planner_implementations_delete2_v2_de.png){ class="shadow lightbox" title="Kopfbereich einer geöffneten Durchführung · 2026.09.30" }
 
 
-[zum Seitenanfang ^](#implementations)
+[Zum Seitenanfang ^](#implementations)
 
 ---
 
@@ -731,4 +725,4 @@ Haben Sie eine Durchführung bereits angezeigt, finden Sie die Option zum Lösch
 [Wie erstelle ich meinen ersten OpenOlat-Kurs? >](../../manual_how-to/my_first_course/my_first_course.de.md)<br>
 [Wie kann ich mit dem Course Planner ein Produkt aus mehreren Kursen planen und durchführen? >](../../manual_how-to/course_planner_curriculum/course_planner_curriculum.de.md)
 
-[zum Seitenanfang ^](#implementations)
+[Zum Seitenanfang ^](#implementations)
