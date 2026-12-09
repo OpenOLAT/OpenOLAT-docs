@@ -30,7 +30,7 @@ How accounts and memberships belong together and what the import does with them 
 You start the import wizard on the Course Planner dashboard via the more-menu (⋮) at the top right:<br>
 `Course Planner > More-menu (⋮) > Import`
 
-![Import entry in the more menu at the top right](../assets/course_planner_import_v1_en.png){ class="shadow lightbox" title="Course Planner start page" }
+![Import entry in the more menu at the top right](../assets/course_planner_import_v1_en.png){ class="shadow lightbox" title="Course Planner entry page" }
 
 [To the top of the page ^](#import_export)
 
@@ -63,9 +63,9 @@ An export at implementation level always contains all related data including mem
 ##### Navigation under Members
 ![Export action in the menu of the three dots at the top right of an implementation](../assets/course_planner_export_member_v1_en.png){ class="shadow lightbox" title="Members tab of an implementation" }
 
-The file name of the exported Excel file follows the pattern "CPL_Products_\<date and time\>".
-
 ### Structure of the Excel file {: #export_file_structure}
+
+The file name of the exported Excel file follows the pattern "CPL_Products_\<date and time\>".
 
 The exported Excel file contains up to four sheets with data:
 
@@ -156,7 +156,7 @@ The complete list of all error and warning codes can be found in the [Import/Exp
 
 Before the import creates or changes anything, you check the content of the file sheet by sheet. Steps 2 to 5 each show one sheet with the import status of every row, in this order: "Products", "Implementations", "Users" and "Memberships". You exclude rows you do not want to import with the "Ignored" checkbox.
 
-#### Step 1: Select file {: #step1}
+### Step 1: Select file {: #step1}
 
 Upload the Excel file with the data to be imported in the field "Import file".
 
@@ -170,7 +170,7 @@ As a pattern for the structure of the file, an example file is available for dow
 
     In addition, the file needs at least four sheets. If it has fewer, the wizard reports: "The Excel file does not appear to be in the correct format for importing a product."
 
-#### Step 2: Review products {: #step2}
+### Step 2: Review products {: #step2}
 
 The table shows all products from the Excel file with their import status: "No changes", "Modified", or "New". Predefined filters ("All", "Modified", "New", "Ignored", "With errors", "With warnings", "With changes") allow the list to be narrowed down.
 
@@ -178,7 +178,7 @@ If a row contains an error, it is automatically excluded from the import and hig
 
 ![Filters from All to With changes and a new product with an error in ORG - Reference, automatically marked as Ignored](../assets/course_planner_import_products_v2_en.png){ class="shadow lightbox" title="Review products step of the import wizard · 2026.10.07" }
 
-#### Step 3: Review implementations {: #step3}
+### Step 3: Review implementations {: #step3}
 
 Similar to step 2, but for the implementation structure (elements, templates, courses, events). An additional "Object type" filter allows narrowing down by kind of object [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9210)" }](https://track.frentix.com/issue/OO-9210){:target="_blank"}.
 
@@ -192,7 +192,7 @@ If the module "Events / Absences" is deactivated on the instance, events are aut
 
 ![Error message for 38 elements, rows with error symbols automatically marked as Ignored](../assets/course_planner_import_implementations_v2_en.png){ class="shadow lightbox" title="Review implementations step of the import wizard · 2026.10.07" }
 
-#### Step 4: Review users {: #step4}
+### Step 4: Review users {: #step4}
 
 The table shows the accounts from the "Users" sheet with username, first and last name, e-mail, ORG - Reference and account expiration. The import only creates new accounts and does not change existing ones, see [Accounts and memberships](#accounts_memberships). The filters are therefore limited to "All", "New", "Ignored", "With errors" and "With warnings".
 
@@ -202,7 +202,7 @@ The table shows the accounts from the "Users" sheet with username, first and las
 
 ![Columns from Username to account expiration and an existing account with import status No changes and a warning for the account expiration](../assets/course_planner_import_users_v2_en.png){ class="shadow lightbox" title="Review users step of the import wizard · 2026.10.07" }
 
-#### Step 5: Review memberships {: #step5}
+### Step 5: Review memberships {: #step5}
 
 The table shows the memberships from the "Memberships" sheet with the references of product, implementation and element, the role and the username. The import only adds new memberships; it does not change or remove existing ones. The filters are limited to "All", "New", "Ignored" and "With errors", and the column with the error symbol counts errors only.
 
@@ -218,7 +218,7 @@ The table shows the memberships from the "Memberships" sheet with the references
 [Import/Export: Reference >](../Course_Planner_Import_Export_Reference.md)<br>
 [Modules: Overview (Administration manual) >](../../../manual_admin/administration/Modules/index.md)<br>
 [Module Rooms (Administration manual) >](../../../manual_admin/administration/Modules_Rooms.md)<br>
-[Course Planner: Room management >](../Course_Planner_Rooms.md)<br>
+[Course Planner: Rooms >](../Course_Planner_Rooms.md)<br>
 [Email Settings (Administration manual) >](../../../manual_admin/administration/E-Mail_Settings.md)
 
 **Further reading**<br>

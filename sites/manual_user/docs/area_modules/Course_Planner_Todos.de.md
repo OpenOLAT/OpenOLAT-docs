@@ -4,7 +4,7 @@ Im Course Planner gehört jede Aufgabe (To-do) zu einem Element, etwa zu einer D
 
 Die To-dos im Course Planner sehen Administrator:innen, Kursplaner:innen, Produktbesitzer:innen, Elementbesitzer:innen und Principals. Was welche Rolle damit tun darf, steht unter [Berechtigungen](#todo_permissions).
 
-![Der Button "To-dos" im Bereich Produktivität und das To-do-Widget mit den Kennzahlen Meine To-dos, Offen und Überfällig, beide hervorgehoben](assets/course_planner_todos_entry_v2_de.png){ class="shadow lightbox" title="Startseite des Course Planners · 2026.10.02" }
+![Der Eintrag To-dos in der Gruppe Steuerung führt zur Liste aller To-dos, das hervorgehobene To-do-Widget zeigt mit Meine To-dos, Offen und Überfällig, was zuerst zu erledigen ist](assets/course_planner_todos_entry_v3_de.png){ class="shadow lightbox" title="Einstiegsseite des Course Planners · 2026.12.09" }
 
 
 [Zum Seitenanfang ^](#course_planner_todos)
@@ -14,7 +14,7 @@ Die To-dos im Course Planner sehen Administrator:innen, Kursplaner:innen, Produk
 
 ## To-do-Widget [:octicons-tag-16:{ title="ab Release 21.0 (OO-9422)" }](https://track.frentix.com/issue/OO-9422){:target="_blank"} {: #todo_widget}
 
-Das To-do-Widget zeigt auf einen Blick, welche Aufgaben Ihre unmittelbare Aufmerksamkeit erfordern. Es steht im Abschnitt "Übersicht" der Startseite des Course Planners, unterhalb der Bereiche Produkte, Produktivität und Tools. Dasselbe Widget finden Sie im Tab "Übersicht" eines Produkts und eines Elements. Dort zeigt es nur die To-dos dieses Produkts beziehungsweise dieses Elements.
+Das To-do-Widget zeigt auf einen Blick, welche Aufgaben Ihre unmittelbare Aufmerksamkeit erfordern. Es steht auf der Einstiegsseite des Course Planners unterhalb der Navigation. Dasselbe Widget finden Sie im Tab "Übersicht" eines Produkts und eines Elements. Dort zeigt es nur die To-dos dieses Produkts beziehungsweise dieses Elements.
 
 Drei Kennzahlen fassen den Stand zusammen:
 
@@ -41,7 +41,8 @@ Das Widget zeigt die To-dos des Course Planners. Alle Ihre To-dos, gleich woher 
 
 ## Zentrale To-do-Übersicht [:octicons-tag-16:{ title="ab Release 21.0 (OO-9418)" }](https://track.frentix.com/issue/OO-9418){:target="_blank"} {: #central_overview}
 
-Die zentrale To-do-Übersicht fasst die To-dos aller Produkte und Elemente, auf die Sie im Course Planner Zugriff haben, in einer Tabelle zusammen. Sie öffnen sie über den Button "To-dos" im Bereich "Produktivität" auf der Startseite des Course Planners.
+Die zentrale To-do-Übersicht fasst die To-dos aller Produkte und Elemente, auf die Sie im Course Planner Zugriff haben, in einer Tabelle zusammen. Sie öffnen sie auf der Einstiegsseite des Course Planners über den Eintrag "To-dos" in der Gruppe "Steuerung":<br>
+`Course Planner > To-dos`
 
 In der Übersicht bearbeiten, löschen und wiederherstellen Sie To-dos. Neue To-dos erstellen Sie auf einem Element (siehe [Tab "To-dos" auf einem Element](#element_tab_todos)) oder für mehrere Durchführungen zugleich (siehe [To-dos direkt für mehrere Durchführungen erstellen](#bulk_create)).
 

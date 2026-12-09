@@ -44,7 +44,7 @@ If the ["Rooms" module](../../manual_admin/administration/Modules_Rooms.md) is a
 [Copy (a course) >](Course_Copy.md)<br>
 [Module Rooms (Administration manual) >](../../manual_admin/administration/Modules_Rooms.md)<br>
 [Course Planner: Events >](../area_modules/Course_Planner_Events.md)<br>
-[Course Planner: Room management >](../area_modules/Course_Planner_Rooms.md)
+[Course Planner: Rooms >](../area_modules/Course_Planner_Rooms.md)
 
 **Further reading**<br>
 [Save (a course) as template >](Course_Copy_Template.md)<br>

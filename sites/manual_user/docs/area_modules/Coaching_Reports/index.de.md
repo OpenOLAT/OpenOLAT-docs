@@ -13,8 +13,8 @@ Die Reportvorlagen der Kategorie "Zertifikate" stehen folgenden Rollen zur Verf�
 
 Der Report enthält die Zertifikatsdaten der Personen, für die Sie in dieser Rolle zuständig sind.
 
-!!! note "Sie sehen den Button Reports nicht?"
-    Den Button "Reports" zeigt das Coaching Tool Betreuer:innen von Kursen, Besitzer:innen von Lernressourcen, Linienvorgesetzten und Ausbildungsverantwortlichen. Wann der Eintrag "Coaching" im Hauptmenü erscheint, beschreibt die Seite [Coaching - Übersicht](../Coaching/index.de.md#availability). Wie Rollen vergeben werden, zeigt die Seite [Rollen zuweisen](../../basic_concepts/Assign_Roles.de.md).
+!!! note "Sie sehen den Eintrag Reports nicht?"
+    Den Eintrag "Reports" zeigt das Coaching Tool Betreuer:innen von Kursen, Besitzer:innen von Lernressourcen, Linienvorgesetzten und Ausbildungsverantwortlichen. Wann der Eintrag "Coaching" im Hauptmenü erscheint, beschreibt die Seite [Coaching - Übersicht](../Coaching/index.de.md#availability). Wie Rollen vergeben werden, zeigt die Seite [Rollen zuweisen](../../basic_concepts/Assign_Roles.de.md).
 
 [Zum Seitenanfang ^](#reports)
 
@@ -22,12 +22,12 @@ Der Report enthält die Zertifikatsdaten der Personen, für die Sie in dieser Ro
 
 ## So erstellen Sie einen Excel-Report [:octicons-tag-16:{ title="ab Release 20.0 (OO-8368)" }](https://track.frentix.com/issue/OO-8368) {: #create_report}
 
-1. Öffnen Sie im Hauptmenü `Coaching > Reports`. Der Button "Reports" steht im Abschnitt "Aufgaben".
+1. Öffnen Sie im Hauptmenü `Coaching > Reports`. Der Eintrag "Reports" steht auf der Einstiegsseite in der Gruppe "Steuerung".
 2. Klicken Sie in der Tabelle "Reportvorlagen" bei der gewünschten Vorlage auf das Symbol "Report generieren" in der Spalte "Ausführen".
 3. OpenOlat erzeugt den Report als Excel-Datei (.xlsx) und listet ihn im Abschnitt "Exportverlauf" auf.
 4. Klicken Sie beim erzeugten Report auf "Herunterladen".
 
-![Markierter Button Reports im Abschnitt Aufgaben öffnet die Reportvorlagen.](../assets/coaching_reports1_v2_de.png){ class="shadow lightbox" title="Startseite des Coaching Tools" }
+![Der Eintrag Reports in der Gruppe Steuerung der Einstiegsseite Coaching öffnet die Reportvorlagen](../assets/coaching_reports1_v3_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.12.09" }
 
 [Zum Seitenanfang ^](#reports)
 

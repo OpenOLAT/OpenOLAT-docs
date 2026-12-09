@@ -1,7 +1,7 @@
 # Coaching - Auftragsverwaltung {: #order_management}
 
 
-![Markierter Eintrag Auftragsverwaltung unter Administration führt zur Verwaltung der Korrektor:innen, ihrer Korrekturaufträge und der offenen Zuweisungen von Betreuenden.](assets/coaching_order_management1_v1_de.png){ class="shadow lightbox" title="Startseite Coaching" }
+![Der Eintrag Auftragsverwaltung in der Gruppe Administration der Einstiegsseite Coaching führt zur Verwaltung der Korrektor:innen, ihrer Korrekturaufträge und der offenen Zuweisungen von Betreuenden](assets/coaching_order_management1_v2_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.12.09" }
 
 Wenn mehrere Personen Tests von Hand korrigieren oder wenn Teilnehmende auf betreuende Personen verteilt werden, behalten Sie in der Auftragsverwaltung den Überblick darüber, wer was noch zu erledigen hat. Das Menü fasst dafür zwei Bereiche zusammen: den Korrektur-Workflow für die manuelle Bewertung von OpenOlat Tests und die offenen Zuweisungen von Betreuenden zu Teilnehmenden.
 

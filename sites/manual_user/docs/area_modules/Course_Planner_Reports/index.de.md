@@ -1,6 +1,9 @@
 # Course Planner: Reports [:octicons-tag-16:{ title="ab Release 20.3 (OO-9209)" }](https://track.frentix.com/issue/OO-9209) {: #reports}
 
-Der Course Planner bietet im Bereich «Reports» vorgefertigte Auswertungen zu den Buchungsaufträgen Ihrer Produkte und Durchführungen. Damit erhalten Sie auf einen Klick einen Überblick über eingegangene Buchungen, ohne die Daten manuell zusammenstellen zu müssen. Die erzeugten Excel-Dateien eignen sich zum Beispiel für die Übergabe an eine externe Rechnungsstellung oder für die interne Auswertung.
+Der Course Planner bietet im Bereich "Reports" vorgefertigte Auswertungen zu den Buchungsaufträgen Ihrer Produkte und Durchführungen. Damit erhalten Sie auf einen Klick einen Überblick über eingegangene Buchungen, ohne die Daten manuell zusammenstellen zu müssen. Die erzeugten Excel-Dateien eignen sich zum Beispiel für die Übergabe an eine externe Rechnungsstellung oder für die interne Auswertung.
+
+Sie öffnen den Bereich auf der Einstiegsseite des Course Planners über den Eintrag "Reports" in der Gruppe "Steuerung":<br>
+`Course Planner > Reports`
 
 Folgende Rollen können Reports erstellen:
 
@@ -12,7 +15,7 @@ Folgende Rollen können Reports erstellen:
 !!! info "Wichtig"
     Die Reports beziehen sich jeweils auf die Organisation der ausführenden Person und sind damit nicht organisationsübergreifend.
 
-![Der Button Reports, hervorgehoben](../assets/course_planner_reports1_v3_de.png){ class="shadow lightbox" title="Startseite des Course Planners" }
+![Der Eintrag Reports in der Gruppe Steuerung der Einstiegsseite des Course Planners öffnet die Reportvorlagen](../assets/course_planner_reports1_v4_de.png){ class="shadow lightbox" title="Einstiegsseite des Course Planners · 2026.12.09" }
 
 Für die Erstellung von Reports stehen folgende Vorlagen zur Verfügung:
 
@@ -41,7 +44,7 @@ Sie können kopiert und heruntergeladen werden.
 
 Der Buchungsbericht enthält alle Buchungsarten. Der erzeugte Excel-Export ist in mehrere Arbeitsblätter gegliedert:
 
-- Arbeitsblatt «Alle»: sämtliche Buchungen des gewählten Zeitraums, unabhängig vom Angebotstyp.
+- Arbeitsblatt "Alle": sämtliche Buchungen des gewählten Zeitraums, unabhängig vom Angebotstyp.
 - Ein zusätzliches Arbeitsblatt pro Angebotstyp (zum Beispiel Rechnung, Frei, Zugangscode).
 
 Felder, die nur bei bestimmten Angebotstypen zutreffen (zum Beispiel die Rechnungsadresse bei Rechnungsbuchungen), bleiben bei Buchungen anderer Angebotstypen leer.
@@ -49,7 +52,7 @@ Felder, die nur bei bestimmten Angebotstypen zutreffen (zum Beispiel die Rechnun
 Die vollständige Spaltenübersicht zeigt die Seite [Reports: Buchungsaufträge](../../area_modules/Reports_BookingOrders.de.md).
 
 
-[zum Seitenanfang ^](#reports)
+[Zum Seitenanfang ^](#reports)
 
 ---
 
@@ -70,4 +73,4 @@ Die vollständige Spaltenübersicht zeigt die Seite [Reports: Buchungsaufträge]
 [Wie kann ich mit dem Course Planner ein Produkt aus mehreren Kursen planen und durchführen? >](../../../manual_how-to/course_planner_curriculum/course_planner_curriculum.de.md)<br>
 [Modul Course Planner (Administrationshandbuch) >](../../../manual_admin/administration/Modules_Course_Planner.de.md)
 
-[zum Seitenanfang ^](#reports)
+[Zum Seitenanfang ^](#reports)

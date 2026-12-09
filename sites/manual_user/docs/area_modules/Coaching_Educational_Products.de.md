@@ -3,9 +3,9 @@
 
 Ein Bildungsprodukt fasst mehrere Kurse und/oder Kursdurchführungen zu einem übergeordneten Angebot zusammen.
 
-Als Betreuer:in können Sie auch für Bildungsprodukte zuständig sein, die aus mehreren Kursen und/oder aus mehreren Durchführungen bestehen. Eine Übersicht über alle Bildungsprodukte, in denen Sie Betreuer:in sind, erhalten Sie im Coaching Tool über den Button "Bildungsprodukte".
+Als Betreuer:in können Sie auch für Bildungsprodukte zuständig sein, die aus mehreren Kursen und/oder aus mehreren Durchführungen bestehen. Eine Übersicht über alle Bildungsprodukte, in denen Sie Betreuer:in sind, erhalten Sie im Coaching Tool über den Eintrag "Bildungsprodukte" in der Gruppe "Personen und Kurse" der Einstiegsseite.
 
-![Markierter Button Bildungsprodukte in der Gruppe Coaching führt zu den Durchführungen, die Sie betreuen, auf der Einstiegsseite Coaching.](assets/coaching_educational_products1_v1_de.png){ class="shadow lightbox" title="Einstiegsseite des Coachings" }
+![Der Eintrag Bildungsprodukte in der Gruppe Personen und Kurse der Einstiegsseite Coaching führt zu den Durchführungen, die Sie betreuen](assets/coaching_educational_products1_v2_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.12.09" }
 
 
 ## Woher kommt ein Bildungsprodukt? {: #origin}
@@ -23,9 +23,9 @@ Im Coaching Tool arbeiten Sie mit dem Ergebnis dieser Planung. Sie sehen die Dur
 
 ---
 
-## Wann erscheint der Button "Bildungsprodukte"? {: #availability}
+## Wann erscheint der Eintrag "Bildungsprodukte"? {: #availability}
 
-Der Button erscheint, wenn beide Bedingungen erfüllt sind:
+Der Eintrag erscheint, wenn beide Bedingungen erfüllt sind:
 
 * Systemadministrator:innen haben das [Modul Course Planner](../../manual_admin/administration/Modules_Course_Planner.de.md) aktiviert.
 * Sie sind in mindestens einem Kurs Betreuer:in oder Besitzer:in.

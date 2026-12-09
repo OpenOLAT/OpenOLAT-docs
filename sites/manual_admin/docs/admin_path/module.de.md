@@ -37,7 +37,7 @@ Das Modul, das Lernressourcen und Durchführungen mit einem Angebot zum Buchen a
 
     **Englisch:** Catalog
 
-    **Wie Nutzende es nennen:** Kursangebot, Angebotsübersicht, Kurskatalog, Programm, Kursverzeichnis, Marktplatz, Kursportal, Angebotsverzeichnis, Kursdatenbank, Kurspool, Angebotskatalog, Buchbarer Kurskatalog, Bildungskatalog
+    **Wie Nutzende es nennen:** Kursangebot, Angebotsübersicht, Kurskatalog, Programm, Kursverzeichnis, Marktplatz, Kursportal, Angebotsverzeichnis, Kursdatenbank, Kurspool, Angebotskatalog, buchbarer Kurskatalog, Bildungskatalog
 
     [Im Handbuch lesen](../../manual_user/area_modules/catalog2.0/index.de.md) · [Sophia fragen](?sophia=Was%20ist%20%22Katalog%22%20in%20OpenOlat%20und%20wie%20richte%20ich%20das%20ein%3F)
 
@@ -57,7 +57,7 @@ Das Modul für die physischen Räume: Gebäude, Räume mit Platzzahl und ihre Bu
 
     **Wie Nutzende es nennen:** Raummodul, Räume und Gebäude, Raumbewirtschaftung
 
-    **Nicht verwechseln mit «[Raumverwaltung](../../manual_user/area_modules/Course_Planner_Rooms.de.md)»:** Das Modul Räume ist der Schalter mit der Pflege in der Administration, die Raumverwaltung die schreibgeschützte Sicht darauf im Course Planner.
+    **Nicht verwechseln mit «[Räume](../../manual_user/area_modules/Course_Planner_Rooms.de.md)»:** Das Modul Räume ist der Schalter in der Administration, unter dem Gebäude und Räume gepflegt werden. Der Eintrag Räume im Course Planner ist die schreibgeschützte Sicht darauf.
 
     [Im Handbuch lesen](../administration/Modules_Rooms.de.md) · [Sophia fragen](?sophia=Was%20ist%20%22R%C3%A4ume%22%20in%20OpenOlat%20und%20wie%20richte%20ich%20das%20ein%3F)
 
@@ -109,13 +109,13 @@ Die Installation läuft. Jetzt lohnt sich, was am Anfang noch nicht wichtig war:
 
 - **Katalog:** [Launcher](../administration/Modules_Catalog_2.0.de.md), [Web-Katalog](../../manual_user/area_modules/catalog2.0_web.de.md). Mehr dazu auf der Seite [Katalog 2.0: Übersicht](../../manual_user/area_modules/catalog2.0/index.de.md).
 - **Räume:** [Gebäude](../administration/Modules_Rooms.de.md), [Raumplanung](../../manual_user/area_modules/Course_Planner_Rooms.de.md).
-- **Course Planner:** [Produkt](../../manual_user/area_modules/Course_Planner_Products.de.md), [Elementtyp](../administration/Modules_Course_Planner.de.md), [Kurstemplate](../../manual_user/area_modules/Course_Planner_Implementations.de.md), [Reports](../../manual_user/area_modules/Course_Planner_Reports/index.de.md). Mehr dazu auf der Seite [Modul Course Planner](../administration/Modules_Course_Planner.de.md).
+- **Course Planner:** [Produkt](../../manual_user/area_modules/Course_Planner_Products.de.md), [Elementtyp](../administration/Modules_Course_Planner.de.md), [Kurstemplate](../../manual_user/area_modules/Course_Planner_Implementations.de.md), [Reports](../../manual_user/area_modules/Course_Planner_Reports/index.de.md) und weitere. Mehr dazu auf der Seite [Modul Course Planner](../administration/Modules_Course_Planner.de.md).
 
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
 [Katalog 2.0: Übersicht >](../../manual_user/area_modules/catalog2.0/index.de.md)<br>
-[Course Planner: Raumverwaltung >](../../manual_user/area_modules/Course_Planner_Rooms.de.md)<br>
+[Course Planner: Räume >](../../manual_user/area_modules/Course_Planner_Rooms.de.md)<br>
 [Modul Räume >](../administration/Modules_Rooms.de.md)<br>
 [Course Planner: Übersicht >](../../manual_user/area_modules/Course_Planner/index.de.md)<br>
 [Modul Course Planner >](../administration/Modules_Course_Planner.de.md)<br>

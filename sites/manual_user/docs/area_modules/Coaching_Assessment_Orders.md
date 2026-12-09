@@ -1,6 +1,6 @@
 # Coaching - Assessment Orders {: #assessment_orders}
 
-![Entry Assessment orders under Tasks marked, it leads to the open reviews, levels/gradings and grading assignments](assets/coaching_assessment_orders1_v1_de.png){ class="shadow lightbox" title="Coaching start page" }
+![The entry Assessment orders in the group Oversight on the Coaching entry page leads to the open reviews, levels/gradings and grading assignments](assets/coaching_assessment_orders1_v2_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.12.09" }
 
 
 Here you can see where specific coaching actions such as assessments or gradings still need to be carried out, or whether they still need to be released.
@@ -104,7 +104,7 @@ The "Grade" link takes you directly to the test to be corrected, where you make 
 
 You work in the same interface as the correction tool of the course. The status of a question, the tabs, the columns and the action "Adjust score" work the same way and are described on the page [Assessing tests](../learningresources/Assessing_tests.md#adjust_score). [:octicons-tag-16:{ title="from Release 21.1 (OO-9599)" }](https://track.frentix.com/issue/OO-9599)
 
-#### Who sets up a grading assignment {: #create_grading_assignment}
+### Who sets up a grading assignment {: #create_grading_assignment}
 
 A grading assignment is created in five steps. Three roles set it up, the submission of a participant triggers it. It reaches the corrector as soon as all five steps have taken place.
 

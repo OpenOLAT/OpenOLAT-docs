@@ -22,7 +22,7 @@ Jedes Widget lässt sich persönlich ein- und ausblenden und in der Reihenfolge 
 | Coaching, Übersicht | Kurse - Als Betreuer:in, Termine | [Coaching - Übersicht >](../area_modules/Coaching/index.de.md) |
 | Zertifikatsprogramm, Übersicht | Aktive Mitglieder | [Course Planner: Zertifikatsprogramme >](../area_modules/Course_Planner_Certification_Programs.de.md) |
 
-Welche Widgets Sie tatsächlich sehen, hängt von Ihren Rollen und von den aktivierten Modulen ab. Das Widget "Termine" zum Beispiel erscheint nur, wenn das Modul "Termin- und Absenzenverwaltung" systemweit aktiv ist.
+Welche Widgets Sie tatsächlich sehen, hängt von Ihren Rollen und von den aktivierten Modulen ab. Das Widget "Termine" zum Beispiel erscheint nur, wenn das Modul "Termine und Absenzen" systemweit eingeschaltet ist.
 
 !!! info "Wichtig"
 
@@ -36,13 +36,15 @@ Beide Widgets zeigen Termine aus einer bestimmten Rolle heraus. Alle Termine, an
 
 ## Aufbau einer Übersichtsseite [:octicons-tag-16:{ title="ab Release 20.3 (OO-9305)" }](https://track.frentix.com/issue/OO-9305){:target="_blank"} {: #structure}
 
-Eine Übersichtsseite ist von oben nach unten gleich aufgebaut:
+Die Einstiegsseiten des Course Planners und des Coachings sind Übersichtsseiten mit einer Navigation. Oben finden Sie den Weg in die Bereiche, darunter die Daten, die gerade zählen. Beide Seiten sind von oben nach unten gleich aufgebaut:
 
-- **Schaltflächen (Launcher)**, in Gruppen zusammengefasst. Sie führen in die Bereiche.
-- **Trennbereich "Übersicht"**. Er grenzt die Daten von der Navigation darüber ab.
+- **Navigation** mit den Einträgen in Gruppen, etwa "Produkte & Durchführungen", "Steuerung" und "Akkreditierung" im Course Planner. Die Einträge führen in die Bereiche. Mit dem Button "Reduzieren" verkleinern Sie die Navigation auf eine kompakte Liste, mit "Erweitern" zeigt sie wieder unter jedem Eintrag einen Satz zum Inhalt. [:octicons-tag-16:{ title="ab Release 21.2 (OO-10039)" }](https://track.frentix.com/issue/OO-10039){:target="_blank"}
 - **Widgets** in einem responsiven Kachel-Layout. Je nach Bildschirmbreite ordnen sich die Kacheln neu an.
+- **Übersicht anpassen**: der Button am Schluss, beschrieben unter [Übersicht anpassen](#customize).
 
-![Schaltflächen in den Gruppen Produkte, Produktivität und Tools, darunter der Trennbereich Übersicht mit den Kacheln Durchführungen, Termine und To-do](assets/dashboard_concept_structure_v1_de.png){ class="shadow lightbox" title="Startseite des Course Planners" }
+Die Tabs "Übersicht" eines Produkts, einer Durchführung und eines Zertifikatsprogramms zeigen die Widgets ohne Navigation.
+
+![Oben die Navigation der Einstiegsseite mit ihren drei Gruppen, darunter die Widgets als Kacheln und am Schluss der Button Übersicht anpassen](assets/dashboard_concept_structure_v2_de.png){ class="shadow lightbox" title="Einstiegsseite des Course Planners · 2026.12.09" }
 
 ## Wiederkehrende Bedienelemente [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9244)" }](https://track.frentix.com/issue/OO-9244){:target="_blank"} {: #controls}
 
@@ -73,7 +75,7 @@ Unterhalb der Widgets steht der Button "Übersicht anpassen". Er wechselt in den
 - **Aktive Widgets**: die Kacheln, die die Seite zeigt. Über "Kachel bewegen" ordnen Sie sie per Drag & Drop neu an, über "Vom Dashboard entfernen" blenden Sie eine Kachel aus.
 - **Verfügbare Widgets**: die ausgeblendeten Kacheln. Über "Zum Dashboard hinzufügen" holen Sie eine zurück. Sie erscheint am Ende der aktiven Widgets.
 
-![Die Bereiche Aktive Widgets und Verfügbare Widgets mit Kachel bewegen, Zum Dashboard hinzufügen und dem Menü Als Systemstandard speichern](../area_modules/assets/course_planner_overview_customize_v1_de.png){ class="shadow lightbox" title="Bearbeitungsmodus einer Übersichtsseite" }
+![Im Bereich Aktive Widgets ordnen Sie die Kacheln über Kachel bewegen neu an oder entfernen sie, unter Verfügbare Widgets holen Sie eine ausgeblendete Kachel mit Zum Dashboard hinzufügen zurück](../area_modules/assets/course_planner_overview_customize_v2_de.png){ class="shadow lightbox" title="Bearbeitungsmodus der Einstiegsseite des Course Planners · 2026.12.09" }
 
 Mit "Speichern" übernehmen Sie die Anordnung und verlassen den Bearbeitungsmodus, mit "Abbrechen" verwerfen Sie die Änderungen. Der Button "Dashboard zurücksetzen" stellt die Standardanordnung wieder her.
 

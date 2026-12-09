@@ -13,8 +13,8 @@ The report templates of the category "Certificates" are available to the followi
 
 The report contains the certificate data of the persons you are responsible for in this role.
 
-!!! note "You do not see the Reports button?"
-    The Coaching Tool shows the "Reports" button to coaches of courses, owners of learning resources, line managers and education managers. The page [Coaching - Overview](../Coaching/index.md#availability) describes when the "Coaching" entry appears in the main menu. The page [Assign roles](../../basic_concepts/Assign_Roles.md) explains how roles are assigned.
+!!! note "You do not see the Reports entry?"
+    The Coaching Tool shows the "Reports" entry to coaches of courses, owners of learning resources, line managers and education managers. The page [Coaching - Overview](../Coaching/index.md#availability) describes when the "Coaching" entry appears in the main menu. The page [Assign roles](../../basic_concepts/Assign_Roles.md) explains how roles are assigned.
 
 [To the top of the page ^](#reports)
 
@@ -22,12 +22,12 @@ The report contains the certificate data of the persons you are responsible for 
 
 ## How to create an Excel report [:octicons-tag-16:{ title="from Release 20.0 (OO-8368)" }](https://track.frentix.com/issue/OO-8368) {: #create_report}
 
-1. Open `Coaching > Reports` in the main menu. The "Reports" button is in the "Assignments" section.
+1. Open `Coaching > Reports` in the main menu. The "Reports" entry is in the group "Oversight" of the entry page.
 2. In the "Report templates" table, click the "Generate report" icon in the "Run" column of the desired template.
 3. OpenOlat generates the report as an Excel file (.xlsx) and lists it in the "Export history" section.
 4. Click "Download" next to the generated report.
 
-![Marked button Reports in the Assignments section opens the report templates.](../assets/coaching_reports1_v2_en.png){ class="shadow lightbox" title="Start page of the Coaching Tool" }
+![The entry Reports in the group Oversight on the Coaching entry page opens the report templates](../assets/coaching_reports1_v3_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.12.09" }
 
 [To the top of the page ^](#reports)
 

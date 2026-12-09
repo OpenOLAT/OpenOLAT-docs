@@ -53,13 +53,13 @@ Sie können natürlich auch ohne Course Planner OpenOlat-Kurse erstellen. Mit de
 
 Wenn Sie die **Rolle Kursplaner:in** besitzen, finden Sie den Course Planner als Bereich in der **Hauptnavigation**.
 
-![Der Bereich Course Planner in der Hauptnavigation öffnet die Startseite mit den Buttons Produkte, Durchführungen, Termine, To-dos, Reports, Zertifikatsprogramme und Raumverwaltung](assets/course_planner_menu_v2_de.png){ class="shadow lightbox" title="Hauptnavigation und Startseite des Course Planners · 2026.10.09" }
+![Der Bereich Course Planner in der Hauptnavigation öffnet die Einstiegsseite mit ihrer Navigation in den Gruppen Produkte & Durchführungen, Steuerung und Akkreditierung](assets/course_planner_menu_v3_de.png){ class="shadow lightbox" title="Hauptnavigation und Einstiegsseite des Course Planners · 2026.12.09" }
 
 !!! info "Voraussetzung"
 
     Um den Course Planner verwenden zu können, muss ihn eine Systemadministrator:in aktiviert haben. Steht der Bereich nicht in der Hauptnavigation zur Verfügung, wenden Sie sich bitte an Ihre Systemadministration.
 
-[zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
+[Zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
 
 ---
 
@@ -72,7 +72,7 @@ Beispiel:<br>
 - Als Produkt wird ein Sprachkurs "Spanisch für Anfänger" erstellt und geplant.
 - Durchführungen finden dann statt als "Spanisch für Anfänger, Frühjahr 2025", "Spanisch für Anfänger, Herbst 2025", usw.
 
-Öffnen Sie den Course Planner und wählen Sie dort den Button "Produkte". Sie können dort ein bereits vorhandenes Produkt aus der Liste auswählen oder eines neu erstellen. Dieses soll dann mehrfach in verschiedenen Durchführungen angeboten werden.
+Öffnen Sie den Course Planner und wählen Sie auf seiner Einstiegsseite den Eintrag "Produkte" in der Gruppe "Produkte & Durchführungen". Sie können dort ein bereits vorhandenes Produkt aus der Liste auswählen oder eines neu erstellen. Dieses soll dann mehrfach in verschiedenen Durchführungen angeboten werden.
 
 Mehr dazu finden Sie im Benutzerhandbuch unter:<br>
 [Produkte >](../../manual_user/area_modules/Course_Planner_Products.de.md#create_product)
@@ -82,7 +82,7 @@ Mehr dazu finden Sie im Benutzerhandbuch unter:<br>
     In der nachstehenden Anleitung beschränken wir uns zunächst auf einen einzelnen Kurs. Es ist darüber hinaus auch möglich, in einer Durchführung mehrere Kurse einzubinden. Wie das geht, zeigt die Anleitung [Wie kann ich mit dem Course Planner ein Produkt aus mehreren Kursen planen und durchführen?](../course_planner_curriculum/course_planner_curriculum.de.md)
 
 
-[zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
+[Zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
 
 ---
 
@@ -107,7 +107,7 @@ Besitzer:innen haben das Recht, das Produkt (die "Originalversion", die "Kopierv
     **Besitzer:innen** eines Produkts haben dagegen nur Zugriff auf ihr jeweiliges Produkt.
 
 
-[zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
+[Zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
 
 ---
 
@@ -129,7 +129,7 @@ Statt neue Durchführungen mit dem Button über der Liste zu erstellen, können 
 ![Das Menü der drei Punkte am Zeilenende einer Durchführung enthält den Eintrag Element kopieren, mit dem Sie eine geplante Durchführung als Vorlage weiterverwenden](assets/course_planner_curriculum_implementations3_v2_de.png){ class="shadow lightbox" title="Liste der Durchführungen eines Produkts · 2026.10.09" }
 
 
-[zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
+[Zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
 
 ---
 
@@ -148,7 +148,7 @@ Unter "Durchführungszeitraum" wählen Sie "Jederzeit", "Beginn- und Enddatum" o
 
 ![Im Tab Einstellungen, Unter-Tab Durchführung, wählen Sie beim Durchführungszeitraum Jederzeit, Beginn- und Enddatum oder Eintägig und tragen im Feld Zeitraum die Daten ein](assets/course_planner_courses_implementation_settings_v2_de.png){ class="shadow lightbox" title="Tab Einstellungen einer Durchführung · 2026.10.09" }
 
-[zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
+[Zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
 
 ---
 
@@ -166,7 +166,7 @@ Mit dem Button "Termin hinzufügen" rechts über der Tabelle fügen Sie weitere 
 
     Solange noch keine Kurse eingebunden sind, hängen die Termine jeweils an einer Durchführung. Sobald ein Kurs zur Durchführung hinzugefügt wurde (Schritt 7, Schritt 10), werden die Termine den Kursen zugeordnet.
 
-[zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
+[Zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
 
 ---
 
@@ -184,6 +184,9 @@ Der Termin kann sich auf die gesamte Durchführung eines Produkts beziehen oder 
 Nachdem das zu terminierende Element der Durchführung gewählt ist, konfigurieren Sie den Termin im Schritt "Einstellungen", d.h. Sie nehmen die entsprechenden Einstellungen vor.
 
 ![Im Schritt Einstellungen erfassen Sie alle Angaben zum Termin, von Titel, Datum, Zeit und Einheit über Ort, Räume, Online Meeting und Fachbereiche bis zu Dozenten und Präsenz](assets/course_planner_curriculum_events3_v2_de.png){ class="shadow lightbox" title="Dialog Termin hinzufügen · 2026.10.09" }
+
+Mehr zu den Terminen finden Sie im Benutzerhandbuch:<br>
+[Course Planner: Termine >](../../manual_user/area_modules/Course_Planner_Events.de.md)
 
 #### Titel {: #event_title}
 
@@ -235,11 +238,7 @@ Im hier eingegebenen Text können Aufgaben zur Vor- und Nachbereitung des Termin
 Wird bestimmt, dass eine Präsenzpflicht besteht, kann später im Absenzmanagement verwaltet werden, ob eine Person anwesend war oder entschuldigt bzw. unentschuldigt gefehlt hat.
 
 
-Mehr zu den Terminen finden Sie im Benutzerhandbuch:<br>
-[Course Planner: Termine >](../../manual_user/area_modules/Course_Planner_Events.de.md)
-
-
-[zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
+[Zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
 
 ---
 
@@ -258,7 +257,7 @@ Sie können bereits in der Planungsphase einen Kurs im Katalog anbieten und z.B.
 Im selben Tab legen Sie unter "Einstellungen" mit "Buchung" fest, ob Sie Teilnehmer:innen auch ohne Angebot aufnehmen können ("Ohne Buchungsauftrag zulässig") oder ob jede Aufnahme über ein Angebot läuft ("Buchungsauftrag erforderlich"). [Einstellungen im Tab Katalog >](../../manual_user/area_modules/Course_Planner_Implementations.de.md#tab_catalog_settings)
 
 
-[zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
+[Zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
 
 ---
 
@@ -323,7 +322,7 @@ Mehr zum Kopieren finden Sie im Benutzerhandbuch unter:<br>
 [Kopieren (eines Kurses) >](../../manual_user/learningresources/Course_Copy.de.md)
 
 
-[zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
+[Zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
 
 
 ---
@@ -359,7 +358,7 @@ Suchen Sie im Dialog "Kurs hinzufügen" einen Kurs, der nicht in der Liste steht
     - Sind Sie Besitzer:in des Kurses, oder enthält seine Administrative Freigabe die Organisation des Produkts oder eine ihrer Unterorganisationen?
     - Haben Sie für Kurse anderer Besitzer:innen in den Tab "Suche" gewechselt?
 
-[zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
+[Zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
 
 ---
 
@@ -375,7 +374,7 @@ Die Mitgliederverwaltung finden Sie deshalb im **Tab "Durchführungen"** des Pro
 ![Das Menü der drei Punkte am Zeilenende einer Durchführung führt mit dem Eintrag Mitgliederverwaltung zu den Teilnehmer:innen dieser Durchführung](assets/course_planner_curriculum_add_members1_v2_de.png){ class="shadow lightbox" title="Liste der Durchführungen eines Produkts · 2026.10.09" }
 
 
-[zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
+[Zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
 
 ---
 
@@ -384,7 +383,7 @@ Die Mitgliederverwaltung finden Sie deshalb im **Tab "Durchführungen"** des Pro
 
 ### Report-Dateien erstellen
 
-Wählen Sie in der Übersicht des Course Planners den Button "Reports".
+Wählen Sie auf der Einstiegsseite des Course Planners den Eintrag "Reports" in der Gruppe "Steuerung".
 
 Sie können dort aus verschiedenen Vorlagen auswählen, anhand derer Sie Excel-Dateien mit den aktuellen Daten zu den eingegangenen Buchungsaufträgen erstellen können.
 
@@ -404,7 +403,7 @@ Eine Excel-Datei mit allen Buchungsaufträgen, die über den Katalog eingegangen
 
 ![Im Tab Katalog einer Durchführung zeigt der Bereich Buchungsaufträge alle eingegangenen Buchungsaufträge, mit dem Button Buchungsaufträge herunterladen erhalten Sie sie als Excel-Datei](assets/course_planner_courses_reports4_v2_de.png){ class="shadow lightbox" title="Tab Katalog einer Durchführung · 2026.10.09" }
 
-[zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
+[Zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
 
 ---
 
@@ -429,7 +428,7 @@ Mehr zur Automatisierung finden Sie im Benutzerhandbuch unter:<br>
 [Course Planner: Durchführungen >](../../manual_user/area_modules/Course_Planner_Implementations.de.md#tab_settings_automation)
 
 
-[zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
+[Zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
 
 ---
 
@@ -452,5 +451,5 @@ Mehr zur Automatisierung finden Sie im Benutzerhandbuch unter:<br>
 [Course Planner: Übersicht >](../../manual_user/area_modules/Course_Planner/index.de.md)<br>
 [Course Planner: Reports >](../../manual_user/area_modules/Course_Planner_Reports/index.de.md)
 
-[zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
+[Zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
 

@@ -3,9 +3,9 @@
 
 An educational product groups several courses and/or course implementations into one overarching offering.
 
-As a coach, you may also be responsible for educational products that consist of several courses and/or several implementations. You can find an overview of all educational products for which you are a coach in the Coaching Tool via the "Educational products" button.
+As a coach, you may also be responsible for educational products that consist of several courses and/or several implementations. You can find an overview of all educational products for which you are a coach in the Coaching Tool via the entry "Educational products" in the group "People and courses" of the entry page.
 
-![Marked button Educational products in the Coaching group leads to the implementations you coach, on the Coaching entry page.](assets/coaching_educational_products1_v1_en.png){ class="shadow lightbox" title="Coaching entry page" }
+![The entry Educational products in the group People and courses on the Coaching entry page leads to the implementations you coach](assets/coaching_educational_products1_v2_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.12.09" }
 
 
 ## Where does an educational product come from? {: #origin}
@@ -23,9 +23,9 @@ In the Coaching Tool you work with the result of this planning. You see the impl
 
 ---
 
-## When does the "Educational products" button appear? {: #availability}
+## When does the "Educational products" entry appear? {: #availability}
 
-The button appears when both conditions are met:
+The entry appears when both conditions are met:
 
 * System administrators have activated the [Course Planner module](../../manual_admin/administration/Modules_Course_Planner.md).
 * You are a coach or an owner in at least one course.

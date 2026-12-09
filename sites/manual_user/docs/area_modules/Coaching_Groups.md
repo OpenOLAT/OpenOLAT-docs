@@ -1,7 +1,7 @@
 # Coaching - Groups {: #groups}
 
 
-![Marked button Groups in the Coaching group leads to the list of your coached groups.](assets/coaching_groups1_v1_de.png){ class="shadow lightbox" title="Coaching entry page" }
+![The entry Groups in the group People and courses on the Coaching entry page leads to the list of your coached groups](assets/coaching_groups1_v2_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.12.09" }
 
 ![Group list with the columns Name, number of courses, number of participants, Logged in with traffic light colour, Passed as a bar and average points.](assets/coaching_groups2_v1_de.png){ class="shadow lightbox" title="Groups tool of the Coaching Tool" }
 

@@ -1,6 +1,6 @@
 # Course Planner: Certification programs {: #certification_programs}
 
-![Certification programs button in the Tools area highlighted: the entry point to all certification programs](assets/course_planner_certification_programs_v2_en.png){ class="shadow lightbox" title="Course Planner start page" }
+![The Certification programs entry in the group Accreditation on the Course Planner entry page leads to all certification programs](assets/course_planner_certification_programs_v3_en.png){ class="shadow lightbox" title="Entry page of the Course Planner · 2026.12.09" }
 
 
 ## What is a certification program? [:octicons-tag-16:{ title="from Release 20.2 (OO-8559)" }](https://track.frentix.com/issue/OO-8559){:target="_blank"} {: #description}
@@ -118,7 +118,7 @@ The "Export certificate" button above the list exports the certificates of the p
 
 ![Tiles Active, Candidates and Alumni, button Certify new users, row menu with Contact, Renew, Revoke and Export certificate](assets/course_planner_certification_programs_config_members_v2_en.png){ class="shadow lightbox" title="Members tab of a certification program" }
 
-#### Certificate file status [:octicons-tag-16:{ title="from Release 21.1 (OO-9128)" }](https://track.frentix.com/issue/OO-9128){:target="_blank"} {: #certificate_status}
+### Certificate file status [:octicons-tag-16:{ title="from Release 21.1 (OO-9128)" }](https://track.frentix.com/issue/OO-9128){:target="_blank"} {: #certificate_status}
 
 After certifying many persons, you want to know whether every certificate is already available as a PDF file. The certificate file status answers this for each certificate, independently of the membership status of the person.
 

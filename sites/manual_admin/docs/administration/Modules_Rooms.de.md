@@ -9,7 +9,7 @@ Name | Räume
 ---------|----------
 Verfügbar seit | Release 21.0 (OO-9460)
 Voreinstellung | ausgeschaltet
-Steuert | Gebäude, Räume und Raumbuchungen an Terminen im Course Planner: [Course Planner: Raumverwaltung](../../manual_user/area_modules/Course_Planner_Rooms.de.md)
+Steuert | Gebäude, Räume und Raumbuchungen an Terminen im Course Planner: [Course Planner: Räume](../../manual_user/area_modules/Course_Planner_Rooms.de.md)
 Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
 ## Modul aktivieren {: #activation}
@@ -17,7 +17,7 @@ Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinste
 Systemadministrator:innen schalten das Modul in der System-Administration ein:<br>
 `Administration > Module > Räume > Einstellungen`
 
-Mit dem Schalter Modul "Räume" schalten Sie das Modul ein. Danach erscheinen die Tabs "Raumplanung", "Räume" und "Gebäude" sowie im Course Planner unter "Tools" die schreibgeschützte "Raumverwaltung".
+Mit dem Schalter Modul "Räume" schalten Sie das Modul ein. Danach erscheinen die Tabs "Raumplanung", "Räume" und "Gebäude" sowie im Course Planner in der Gruppe "Steuerung" der schreibgeschützte Bereich "Räume".
 
 !!! info "Termine ohne Räume"
     Ist das Modul ausgeschaltet, sind diese Ansichten ausgeblendet und an Terminen lassen sich keine Räume buchen.
@@ -26,7 +26,7 @@ Mit dem Schalter Modul "Räume" schalten Sie das Modul ein. Danach erscheinen di
 
 Der Abschnitt "Modulabhängigkeiten" zeigt den Zustand der beiden Module, die Raumbuchungen brauchen: "Course Planner" und "Termine / Absenzen". Räume werden an Terminen im Course Planner gebucht, und diese Termine stellt das Modul "Termine / Absenzen" bereit. Die Raumauswahl erscheint nur an Terminen, die zu einer Durchführung oder einem Element im Course Planner gehören. Je Modul steht dort "Aktiviert" oder "Deaktiviert". Beim Course Planner steht zusätzlich, welche Rollen den Bereich "Course Planner" in der Hauptnavigation erreichen, zum Beispiel "Kursplaner:innen, Produkt- und Elementbesitzer:innen, Zertifikatsprogrammbesitzer:innen". Diese Rollen legen Sie fest unter: [Customizing: Bereiche >](Customizing_Sites.de.md#sites)
 
-Ist eines der beiden Module deaktiviert, entstehen dort keine Raumbuchungen. Die Raumverwaltung bleibt bedienbar, die Raumplanung führt dann aber keine Buchungen aus diesem Modul.
+Ist eines der beiden Module deaktiviert, entstehen dort keine Raumbuchungen. Gebäude und Räume lassen sich weiter pflegen, die Raumplanung führt dann aber keine Buchungen aus diesem Modul.
 
 
 ## Gebäude [:octicons-tag-16:{ title="ab Release 21.0 (OO-9522)" }](https://track.frentix.com/issue/OO-9522){:target="_blank"} {: #buildings}
@@ -74,7 +74,7 @@ Im Tab "Räume" legen Sie die einzelnen Räume an und ordnen sie einem Gebäude 
 
 In der Raumliste sehen Sie zu jedem Raum unter anderem den "Nächsten Termin" und die "Belegung" (Auslastung des laufenden Monats). Ein Symbol öffnet den "Kalender" des Raums mit seiner Belegung, über "Details" rufen Sie die Vorschau des Raums mit Standort und Karte auf. Neben der Tabellen- steht auch eine Kalenderansicht zur Verfügung.
 
-Ein Klick auf einen Kalendereintrag öffnet das Fenster "Buchung" mit den Angaben zur Raumbuchung. Es steht in jeder Kalenderansicht der Raumverwaltung zur Verfügung, auch im Kalender einer einzelnen Raumzeile. [:octicons-tag-16:{ title="ab Release 21.0.3 (OO-9715)" }](https://track.frentix.com/issue/OO-9715){:target="_blank"} Was im Fenster steht, beschreibt der Abschnitt [Buchung im Kalender ansehen >](../../manual_user/area_modules/Course_Planner_Rooms.de.md#booking_callout).
+Ein Klick auf einen Kalendereintrag öffnet das Fenster "Buchung" mit den Angaben zur Raumbuchung. Es steht in jeder Kalenderansicht der Raumplanung und der Raumliste zur Verfügung, hier wie im Course Planner, auch im Kalender einer einzelnen Raumzeile. [:octicons-tag-16:{ title="ab Release 21.0.3 (OO-9715)" }](https://track.frentix.com/issue/OO-9715){:target="_blank"} Was im Fenster steht, beschreibt der Abschnitt [Buchung im Kalender ansehen >](../../manual_user/area_modules/Course_Planner_Rooms.de.md#booking_callout).
 
 Wie beim Gebäude hat ein Raum den Status "Aktiv", "Inaktiv" oder "Gelöscht". Ein inaktiver Raum kann nicht mehr gebucht werden; bereits vorgenommene Buchungen behalten ihre Gültigkeit. Ein Raum lässt sich nicht löschen, solange für ihn aktive Buchungen bestehen.
 
@@ -112,7 +112,9 @@ Die Raumplanung finden Sie in der System-Administration unter:<br>
 
 Der Tab "Raumplanung" bündelt alle Raumbuchungen als Übersicht. Filter sowie eine Kalenderansicht stehen zur Verfügung.
 
-Dieselbe Ansicht erreichen Kursplaner:innen im Course Planner unter `Course Planner > Tools > Raumverwaltung`. Sie unterscheidet sich nur durch den Hinweis, der hier über der Tabelle steht. Die Warnungen, die Filter, die aufklappbare Detailansicht einer Buchung und das Fenster "Buchung" in der Kalenderansicht sind dort beschrieben: [Raumplanung im Course Planner: Details >](../../manual_user/area_modules/Course_Planner_Rooms.de.md#room_scheduling)
+Dieselbe Ansicht erreichen Kursplaner:innen und Administrator:innen im Course Planner über den Eintrag "Räume" in der Gruppe "Steuerung":<br>
+`Course Planner > Räume`<br>
+Sie unterscheidet sich nur durch den Hinweis "Hier können Sie alle Raumbuchungen einsehen.", der allein in der System-Administration über der Tabelle steht. Die Warnungen, die Filter, die aufklappbare Detailansicht einer Buchung und das Fenster "Buchung" in der Kalenderansicht sind dort beschrieben: [Raumplanung im Course Planner: Details >](../../manual_user/area_modules/Course_Planner_Rooms.de.md#room_scheduling)
 
 
 ---
@@ -120,7 +122,7 @@ Dieselbe Ansicht erreichen Kursplaner:innen im Course Planner unter `Course Plan
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
-[Course Planner: Raumverwaltung >](../../manual_user/area_modules/Course_Planner_Rooms.de.md)<br>
+[Course Planner: Räume >](../../manual_user/area_modules/Course_Planner_Rooms.de.md)<br>
 [Customizing: Bereiche >](Customizing_Sites.de.md)
 
 **Weiterführend**<br>

@@ -12,30 +12,51 @@ Das Coaching Tool dient der kursübergreifenden Organisation und Verwaltung von 
 
 Mit dem Coaching Tool haben Kursbesitzer:innen, Kursbetreuer:innen, Gruppenbetreuer:innen, Ausbildungsverantwortliche und andere Berechtigte die Möglichkeit, alle ihnen zugewiesenen Kurs- oder Gruppenteilnehmenden auf einen Blick zu sehen und zu verwalten. Sie gelangen von diesen Übersichten dann schnell auf unterschiedlichen Wegen zum Bewertungswerkzeug für einzelne Teilnehmende.
 
-![Einstiegsseite Coaching: Buttons von Personen bis Gruppen führen zu den Betreuten, die Aufgaben von Ausstehende Bestätigungen bis Reports zu den Werkzeugen, darunter die Widgets Kurse und Termine](../assets/coaching_tools_v3_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.11.02" }
+![Einstiegsseite Coaching, erweitert: Personen und Kurse führt zu den Betreuten, Steuerung zu den Werkzeugen, jeder Eintrag mit einem Satz zum Inhalt; darunter die Widgets Kurse und Termine](../assets/coaching_tools_v4_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.12.09" }
 
 ---
 
 
-## Die Werkzeuge [:octicons-tag-16:{ title="ab Release 20.0 (OO-8374)" }](https://track.frentix.com/issue/OO-8374) {: #tools}
+## Navigation der Einstiegsseite [:octicons-tag-16:{ title="ab Release 21.2 (OO-10039)" }](https://track.frentix.com/issue/OO-10039) {: #tools}
 
-Den Zugang zu den Daten der betreuten Personen und die Werkzeuge finden Sie im Suchfeld und unter den Buttons der Bereiche "Coaching", "Aufgaben" und "Administration":
+Die Einstiegsseite des Coachings zeigt Ihnen auf einen Blick, wohin Sie für Ihre Betreuungsarbeit wechseln. Die Navigation ordnet die Einträge in die drei Gruppen "Personen und Kurse", "Steuerung" und "Administration". In der erweiterten Darstellung steht unter jedem Eintrag ein kurzer Satz, der sagt, was dahinter liegt. Bis Release 21.1 standen dieselben Ziele als Buttons in Bereichen: Was im Bereich "Coaching" stand, finden Sie jetzt unter "Personen und Kurse", was unter "Aufgaben" stand, unter "Steuerung". "Administration" heisst gleich wie bisher. Der Eintrag "Ausstehende Mitgliedschaften" hiess "Ausstehende Bestätigungen".
 
-* [Personensuche](../Coaching_People.de.md#user_search) (Suchfeld über den Bereichen)
-* Personen
-* Kurse
-* Bildungsprodukte
-* Gruppen
-* Ausstehende Bestätigungen
-* Termine / Absenzen
-* Bewertungsaufträge
-* Reports
-* Auftragsverwaltung
+Sie sehen nur die Einträge, die zu Ihren Rollen und zu den eingeschalteten Modulen passen. Eine Gruppe ohne passenden Eintrag fehlt ganz. Deshalb sieht die Einstiegsseite bei Kolleg:innen mit anderen Rollen anders aus. Die Gruppe "Administration" erscheint zum Beispiel nur mit der entsprechenden Rolle, etwa als Administrator:in. Die Tabellen unten nennen alle Einträge.
 
+**Personen und Kurse: die Personen, Kurse, Bildungsprodukte und Gruppen, die Sie betreuen**
 
-!!! note "Hinweis"
+| Eintrag | Wozu |
+|---|---|
+| [Personen](../Coaching_People.de.md) | Teilnehmende, die Sie betreuen, mit ihren Kursen und ihrer Detailansicht |
+| [Kurse](../Coaching_Courses.de.md) | Kurse, die Sie betreuen |
+| [Bildungsprodukte](../Coaching_Educational_Products.de.md) | Bildungsprodukte, die Sie betreuen, mit ihren Durchführungen |
+| [Gruppen](../Coaching_Groups.de.md) | Gruppen in Kursen, die Sie betreuen |
 
-    Ihr Menü wird oft nicht alle hier gezeigten Optionen enthalten. Je nach aktivierten Modulen und Rollen wird eine andere Zusammensetzung angezeigt. Das Handbuch beschreibt zur Erklärung die maximale Auswahl.
+**Steuerung: die Werkzeuge für die tägliche Betreuungsarbeit**
+
+| Eintrag | Wozu |
+|---|---|
+| [Termine / Absenzen](../Coaching_Events_Absences.de.md) | Termine, Anwesenheiten und Absenzmeldungen über alle Kurse, für die Sie zuständig sind |
+| [Bewertungsaufträge](../Coaching_Assessment_Orders.de.md) | Bewertungen, die Ihnen zugewiesen sind |
+| [Ausstehende Mitgliedschaften](../Coaching_People.de.md#linemanager_educationmanager_confirm_membership) | Mitgliedschaftsanfragen, die auf Ihre Bestätigung warten |
+| [Reports](../Coaching_Reports/index.de.md) | Reports erstellen und herunterladen |
+
+**Administration: die Verwaltung der Korrektor:innen und ihrer Aufträge**
+
+| Eintrag | Wozu |
+|---|---|
+| [Auftragsverwaltung](../Coaching_Order_Management.de.md) | Korrektor:innen, ihre Korrekturaufträge und die offenen Zuweisungen von Betreuenden |
+
+Neben dem Titel "Coaching" steht über der Navigation das Suchfeld "Wen möchten Sie coachen?". Damit finden Sie eine betreute Person direkt: OpenOlat öffnet die Liste "Personen" gleich mit den Treffern, siehe [Personensuche](#user_search).
+
+### Darstellung erweitern oder reduzieren {: #tools_display}
+
+Die Sätze unter den Einträgen helfen, solange Sie die Einstiegsseite kennenlernen. Kennen Sie die Einträge, reduzieren Sie die Navigation auf eine kompakte Liste mit Symbol und Titel; die Gruppenüberschriften bleiben. Die Widgets rücken dann weiter nach oben.<br>
+Der Button "Reduzieren" am unteren Rand der Navigation wechselt in die kompakte Darstellung, der Button "Erweitern" holt die Sätze zurück. OpenOlat merkt sich Ihre Wahl für diese Einstiegsseite, auch für die nächste Anmeldung. Die Einstiegsseite des Course Planners merkt sich ihre Darstellung getrennt davon.
+
+![Markierte Navigation in der reduzierten Darstellung: die Einträge stehen als kurze Liste unter den Gruppen Personen und Kurse und Steuerung, der Button Erweitern blendet die Beschreibungen wieder ein](../assets/coaching_tools_collapsed_v1_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching, reduzierte Darstellung · 2026.12.09" }
+
+Auf einem schmalen Bildschirm, etwa auf dem Handy, steht an der Stelle der Navigation der Button "Menü". Er klappt die Einträge als Liste auf, ohne Gruppentitel und ohne Sätze. Den Button "Reduzieren" gibt es dort nicht.
 
 [Zum Seitenanfang ^](#coaching)
 
@@ -57,7 +78,7 @@ Der Eintrag "Coaching" erscheint, sobald mindestens einer dieser Punkte auf Sie 
 
 Gäste sehen den Eintrag nie. Wer in Kursen nur Teilnehmer:in ist, sieht ihn ebenfalls nicht.
 
-Welche Buttons das Coaching Ihnen danach zeigt, beschreibt der Abschnitt [Die Werkzeuge](#tools).
+Welche Einträge die Einstiegsseite Ihnen danach zeigt, beschreibt der Abschnitt [Navigation der Einstiegsseite](#tools).
 
 
 [Zum Seitenanfang ^](#coaching)
@@ -97,7 +118,7 @@ Mit den Fokus-Elementen über der Liste können Sie eine Ihrer Rollen wählen. D
 
 ## Personensuche {: #user_search}
 
-Suchen Sie eine bestimmte Person, die Sie betreuen, geben Sie ihren Namen im Suchfeld über den Bereichen der Einstiegsseite ein. OpenOlat öffnet die Liste "Personen" direkt mit den Treffern. Administrator:innen, Lernressourcenverwalter:innen und Principals suchen über den Link "Suchformular" zusätzlich nach dem Anmeldenamen und weiteren Kontoangaben. Wie die Suche funktioniert, beschreibt der Abschnitt [Personen suchen](../Coaching_People.de.md#user_search).
+Suchen Sie eine bestimmte Person, die Sie betreuen, geben Sie ihren Namen im Suchfeld neben dem Titel der Einstiegsseite ein. OpenOlat öffnet die Liste "Personen" direkt mit den Treffern. Administrator:innen, Lernressourcenverwalter:innen und Principals suchen über den Link "Suchformular" zusätzlich nach dem Anmeldenamen und weiteren Kontoangaben. Wie die Suche funktioniert, beschreibt der Abschnitt [Personen suchen](../Coaching_People.de.md#user_search).
 
 [Zum Seitenanfang ^](#coaching)
 
@@ -105,35 +126,32 @@ Suchen Sie eine bestimmte Person, die Sie betreuen, geben Sie ihren Namen im Suc
 
 ## Widgets {: #widgets}
 
-Unter den Buttons grenzt ein Trennbereich mit der Bezeichnung "Übersicht" die Widgets optisch ab [:octicons-tag-16:{ title="ab Release 20.3 (OO-9305)" }](https://track.frentix.com/issue/OO-9305){:target="_blank"}. Die Widgets zeigen Termine und Kurse auf einen Blick, ohne dass Sie ein Werkzeug öffnen.
-
-![Markierter Trennbereich Übersicht: er trennt die Buttons der Bereiche Coaching und Aufgaben von den Widgets darunter](../assets/coaching_overview_v2_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.11.02" }
+Unter der Navigation folgen die Widgets. Sie zeigen Termine und Kurse auf einen Blick, ohne dass Sie ein Werkzeug öffnen. Haben Sie die Navigation reduziert, stehen sie weiter oben.
 
 ---
 
 ### Das Termine-Widget [:octicons-tag-16:{ title="ab Release 20.3 (OO-8865)" }](https://track.frentix.com/issue/OO-8865) {: #widget_events}
 
-Das Widget **Termine** erscheint als Kachel auf der Coaching-Übersicht und zeigt die anstehenden Termine ab dem heutigen Tag bis zum Ende der aktuellen Woche auf einen Blick.
+Das Widget "Termine" erscheint als Kachel auf der Einstiegsseite des Coachings und zeigt die anstehenden Termine ab dem heutigen Tag bis zum Ende der aktuellen Woche auf einen Blick.
 
 Angezeigt werden nur Termine, in denen Sie selbst als Dozent:in eingetragen sind, und nur aus Kursen mit eigener Terminkonfiguration. Termine aus Bildungsprodukten erscheinen hier nicht.
 
 !!! info "Wichtig"
 
-    Das gleichnamige Widget **Termine** im Course Planner zeigt andere Termine: dort erscheinen Termine aus Bildungsprodukten, für die Sie als Administrator:in, Absenzenverwalter:in, Besitzer:in oder Betreuer:in zuständig sind. Siehe [Course Planner: Dashboard](../Course_Planner_Dashboard.de.md#widget_events).
+    Das gleichnamige Widget "Termine" im Course Planner zeigt andere Termine: dort erscheinen Termine aus Bildungsprodukten, für die Sie als Administrator:in, Absenzenverwalter:in, Besitzer:in oder Betreuer:in zuständig sind. Siehe [Course Planner: Dashboard](../Course_Planner_Dashboard.de.md#widget_events).
 
 Das Widget erscheint nur, wenn das Modul Termine und Absenzen systemweit eingeschaltet ist.
 
 #### Kopfbereich und Tagesanzeige
 
-Der Kopfbereich des Widgets zeigt das aktuelle Datum mit Monat, Jahr und der Beschriftung **Heute, \<Wochentag\>**. Der heutige Tag ist hervorgehoben. Das Wochenende wird optisch zurückgenommen (gedämpft dargestellt).
+Der Kopfbereich des Widgets zeigt den Zeitraum der angezeigten Woche mit Monat, Jahr und Kalenderwoche, zum Beispiel "KW 50". Daneben führt der Button "Heute" mit der heutigen Tagesziffer zurück zum aktuellen Tag. Der heutige Tag ist hervorgehoben. Das Wochenende wird optisch zurückgenommen (gedämpft dargestellt).
 
 #### Wochennavigation
 
-Mit den Schaltflächen `<` und `>` navigieren Sie wochenweise durch die Termine. Eine Woche läuft immer von Montag bis Sonntag. Initial wird die aktuelle Woche ab dem heutigen Tag angezeigt.
-
+Mit den Schaltflächen `<` und `>` navigieren Sie wochenweise durch die Termine. Eine Woche läuft immer von Montag bis Sonntag. Initial wird die aktuelle Woche ab dem heutigen Tag angezeigt.<br>
 Ein Punkt unter der Tagesziffer markiert die Tage, an denen Termine stattfinden. Die Tagesspalte bleibt beim Scrollen stehen, auch wenn die Woche viele Termine enthält. [:octicons-tag-16:{ title="ab Release 21.0 (OO-9515)" }](https://track.frentix.com/issue/OO-9515)
 
-#### Terminliste
+### Terminliste {: #widget_events_list}
 
 Pro Termin werden folgende Informationen angezeigt:
 
@@ -141,26 +159,26 @@ Pro Termin werden folgende Informationen angezeigt:
 - Status-Indikator
 - Kennzeichen und Titel
 - Ort (mit Ortssymbol)
-- Zeit und Dauer (mit Uhrsymbol)
+- Beginn als Uhrzeit
 
 !!! note "Hinweis"
-    In der schmalen (mobilen) Ansicht entfällt die Ortsspalte. Es wird nur die Uhrzeit angezeigt.
+    In der schmalen (mobilen) Ansicht entfällt die Ortsspalte.
 
-![Markiertes Widget Termine mit Wochenleiste, Kalenderwoche und hervorgehobenem heutigem Tag, zwei Termine mit Beginn und Dauer und der Button Alle anzeigen](../assets/coaching_widget_events_v2_de.png){ class="shadow lightbox" title="Übersicht auf der Einstiegsseite Coaching · 2026.11.02" }
+![Markiertes Widget Termine unter der Navigation der Einstiegsseite: Wochenleiste mit Kalenderwoche und hervorgehobenem heutigem Tag, zwei Termine mit Beginn und Ort und der Button Alle anzeigen](../assets/coaching_widget_events_v3_de.png){ class="shadow lightbox" title="Widgets auf der Einstiegsseite Coaching · 2026.12.09" }
 
 #### Leerer Zustand
 
 Sind in der angezeigten Woche keine Termine vorhanden, erscheint der Hinweis "Keine Termine bis Ende der Woche". Über die Schaltflächen "Vorheriger Termin" und "Nächster Termin" springen Sie zum nächstgelegenen Termin in der Vergangenheit oder Zukunft.
 
 !!! info "Wichtig"
-    Das Widget fehlt ganz, wenn Sie auf keinem einzigen Termin als Dozent:in eingetragen und nicht Klassenlehrer:in sind. Liegt in der angezeigten Woche kein Termin, erscheint dagegen der Leerzustand.
+    Das Widget fehlt ganz, wenn Sie bei keinem Termin als Dozent:in eingetragen sind. Als Dozent:in sehen Sie es nur, wenn Sie zudem Betreuer:in eines Kurses, Besitzer:in einer Lernressource oder Klassenlehrer:in sind. Liegt in der angezeigten Woche kein Termin, erscheint dagegen der Leerzustand.
 
 #### Zur Vollansicht
 
-Über den Button **Alle anzeigen** [:octicons-tag-16:{ title="ab Release 20.3 (OO-9244)" }](https://track.frentix.com/issue/OO-9244) gelangen Sie in das Werkzeug **Termine / Absenzen**.
+Über den Button "Alle anzeigen" [:octicons-tag-16:{ title="ab Release 20.3 (OO-9244)" }](https://track.frentix.com/issue/OO-9244) gelangen Sie in das Werkzeug "Termine / Absenzen".
 
 !!! note "Hinweis"
-    Das Widget ist eine Schnellübersicht der aktuellen Woche. Das vollständige Werkzeug **Termine / Absenzen** bietet zusätzlich die Tabs Cockpit, Absenzen, Meldungen, Rekurse und Personensuche.
+    Das Widget ist eine Schnellübersicht der aktuellen Woche. Das vollständige Werkzeug "Termine / Absenzen" bietet zusätzlich die Tabs Cockpit, Absenzen, Meldungen, Rekurse und Personensuche.
 
 [Zum Seitenanfang ^](#coaching)
 
@@ -168,11 +186,11 @@ Sind in der angezeigten Woche keine Termine vorhanden, erscheint der Hinweis "Ke
 
 ### Das Kurs-Widget [:octicons-tag-16:{ title="ab Release 20.2 (OO-8863)" }](https://track.frentix.com/issue/OO-8863) {: #widget_courses}
 
-Das Widget **Kurse - Als Betreuer:in** zeigt die von Ihnen betreuten Kurse.
+Das Widget "Kurse - Als Betreuer:in" zeigt die von Ihnen betreuten Kurse.
 
-![Markiertes Widget Kurse mit den Kennzahlen Relevant, Favoriten, Veröffentlicht und Freigabe Betreuer:innen, darunter die betreuten Kurse mit Fortschrittsbalken und der Button Alle anzeigen](../assets/coaching_widget_courses_v2_de.png){ class="shadow lightbox" title="Übersicht auf der Einstiegsseite Coaching · 2026.11.02" }
+![Markiertes Widget Kurse mit den Kennzahlen Relevant, Favoriten, Veröffentlicht und Freigabe Betreuer:innen, darunter die betreuten Kurse und der Button Alle anzeigen](../assets/coaching_widget_courses_v3_de.png){ class="shadow lightbox" title="Widgets auf der Einstiegsseite Coaching · 2026.12.09" }
 
-Über den definierten Filter **"Relevant"** (standardmässig ausgewählt) oder eine der weiteren Filtervarianten erhalten Sie eine entsprechende Vorauswahl [:octicons-tag-16:{ title="ab Release 20.3 (OO-9195)" }](https://track.frentix.com/issue/OO-9195):
+Über den definierten Filter "Relevant" (standardmässig ausgewählt) oder eine der weiteren Filtervarianten erhalten Sie eine entsprechende Vorauswahl [:octicons-tag-16:{ title="ab Release 20.3 (OO-9195)" }](https://track.frentix.com/issue/OO-9195):
 
 * **Favoriten** (standardmässig ausgewählt)
 * **Alle** (nicht standardmässig ausgewählt)
@@ -181,7 +199,7 @@ Das Widget **Kurse - Als Betreuer:in** zeigt die von Ihnen betreuten Kurse.
 * **Freigabe Betreuer:innen** (standardmässig ausgewählt)
 * **Beendet** (nicht standardmässig ausgewählt)
 
-Über den Button **Alle anzeigen** gelangen Sie zur vollständigen Kursliste im Werkzeug **Kurse**.
+Über den Button "Alle anzeigen" gelangen Sie zur vollständigen Kursliste im Werkzeug "Kurse".
 
 [Zum Seitenanfang ^](#coaching)
 
@@ -189,7 +207,7 @@ Das Widget **Kurse - Als Betreuer:in** zeigt die von Ihnen betreuten Kurse.
 
 ### Übersicht anpassen [:octicons-tag-16:{ title="ab Release 20.3 (OO-9273)" }](https://track.frentix.com/issue/OO-9273) {: #overview_customize}
 
-Unterhalb der Widgets steht der Button **"Übersicht anpassen"**. Damit ordnen Sie die Kacheln neu an, blenden sie aus und holen sie zurück. Die Bedienung ist auf allen Übersichtsseiten gleich und dort einmal beschrieben: [Übersichtsseiten und Widgets >](../../basic_concepts/Dashboard_Concept.de.md#customize)
+Unterhalb der Widgets steht der Button "Übersicht anpassen". Damit ordnen Sie die Kacheln neu an, blenden sie aus und holen sie zurück. Die Bedienung ist auf allen Übersichtsseiten gleich und dort einmal beschrieben: [Übersichtsseiten und Widgets >](../../basic_concepts/Dashboard_Concept.de.md#customize)
 
 [Zum Seitenanfang ^](#coaching)
 
@@ -198,13 +216,8 @@ Unterhalb der Widgets steht der Button **"Übersicht anpassen"**. Damit ordnen S
 ## Weiterführende Informationen {: #further_information}
 
 **Weiterführend**<br>
-[Coaching: Personen >](../../area_modules/Coaching_People.de.md)<br>
-[Coaching: Kurse >](../../area_modules/Coaching_Courses.de.md)<br>
-[Coaching: Bildungsprodukte >](../../area_modules/Coaching_Educational_Products.de.md)<br>
-[Coaching: Termine / Absenzen >](../../area_modules/Coaching_Events_Absences.de.md)<br>
-[Coaching: Bewertungsaufträge >](../../area_modules/Coaching_Assessment_Orders.de.md)<br>
-[Coaching: Reports >](../../area_modules/Coaching_Reports/index.de.md)<br>
-[Coaching: Gruppen >](../../area_modules/Coaching_Groups.de.md)<br>
-[Coaching: Auftragsverwaltung >](../../area_modules/Coaching_Order_Management.de.md)
+[Übersichtsseiten und Widgets >](../../basic_concepts/Dashboard_Concept.de.md)<br>
+[Course Planner: Dashboard >](../Course_Planner_Dashboard.de.md)<br>
+[Modul Termine / Absenzen >](../../../manual_admin/administration/Modules_Events_and_Absences.de.md)
 
 [Zum Seitenanfang ^](#coaching)

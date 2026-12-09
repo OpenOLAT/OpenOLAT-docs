@@ -7,7 +7,7 @@ Aus einer Durchführung entstehen laufend Aufgaben: den Raum bestätigen, Unterl
 
 ## Wie setze ich das um?
 
-Auf einem Element im Tab «To-dos» über «To-do erstellen» eine Aufgabe anlegen (Titel ist Pflichtfeld, «Zugewiesen» kann leer bleiben), oder für mehrere Durchführungen zugleich über die Sammelaktion «To-dos erstellen». Die zentrale Übersicht über alle Produkte öffnen Sie über den Button «To-dos» im Bereich «Produktivität» auf der Startseite des Course Planners.
+Auf einem Element im Tab "To-dos" über "To-do erstellen" eine Aufgabe anlegen (Titel ist Pflichtfeld, "Zugewiesen" kann leer bleiben), oder für mehrere Durchführungen zugleich über die Sammelaktion "To-dos erstellen". Die zentrale Übersicht über alle Produkte öffnen Sie auf der Einstiegsseite des Course Planners über den Eintrag "To-dos" in der Gruppe "Steuerung".
 
 ## Vorbedingungen
 
@@ -16,11 +16,11 @@ Course Planner aktiviert. Für relative Fälligkeits-/Startdaten muss ein Durchf
 ## Wo finde ich die Einstellung
 
 `Course Planner > Produkte > "Ihr Element" > Tab To-dos`<br>
-`Course Planner > Produktivität > To-dos`
+`Course Planner > To-dos`
 
 ## Zusammenhänge
 
-Jedes To-do gehört zu einem Element; die zentrale Übersicht und der Tab «To-dos» eines Produkts fassen die To-dos zusammen. Administrator:innen, Kursplaner:innen, Produktbesitzer:innen und Elementbesitzer:innen erstellen und bearbeiten To-dos, Principals sehen sie nur ein. Zugewiesene und delegierte Personen, auch Kursbesitzer:innen, ändern in der persönlichen To-do-Liste nur den Status. Beim Kopieren einer Durchführung werden To-dos übernommen.
+Jedes To-do gehört zu einem Element; die zentrale Übersicht und der Tab "To-dos" eines Produkts fassen die To-dos zusammen. Administrator:innen, Kursplaner:innen, Produktbesitzer:innen und Elementbesitzer:innen erstellen und bearbeiten To-dos, Principals sehen sie nur ein. Zugewiesene und delegierte Personen, auch Kursbesitzer:innen, ändern in der persönlichen To-do-Liste nur den Status. Beim Kopieren einer Durchführung werden To-dos übernommen.
 
 ## Weiterführende Informationen {: #further_information}
 

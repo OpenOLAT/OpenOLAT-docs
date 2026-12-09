@@ -1,6 +1,6 @@
 # Coaching - Bewertungsaufträge {: #assessment_orders}
 
-![Eintrag Bewertungsaufträge unter Aufgaben markiert, er führt zu den offenen Bewertungen, Einstufungen und Korrekturaufträgen](assets/coaching_assessment_orders1_v1_de.png){ class="shadow lightbox" title="Startseite Coaching" }
+![Der Eintrag Bewertungsaufträge in der Gruppe Steuerung der Einstiegsseite Coaching führt zu den offenen Bewertungen, Einstufungen und Korrekturaufträgen](assets/coaching_assessment_orders1_v2_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.12.09" }
 
 
 Hier sehen Sie, an welchen Stellen noch konkrete Coaching-Aktionen wie Bewertungen oder Einstufungen vorgenommen werden müssen, bzw. ob diese noch freigegeben werden müssen.
@@ -104,7 +104,7 @@ Im Beispiel ist die Korrektur anonym eingestellt. Deshalb zeigen die Spalten "Vo
 
 Sie arbeiten dabei in derselben Oberfläche wie das Korrekturwerkzeug des Kurses. Status einer Frage, Registerkarten, Spalten und die Aktion "Punkte anpassen" funktionieren gleich und sind auf der Seite [Tests bewerten](../learningresources/Assessing_tests.de.md#adjust_score) beschrieben. [:octicons-tag-16:{ title="ab Release 21.1 (OO-9599)" }](https://track.frentix.com/issue/OO-9599)
 
-#### Wer einen Korrekturauftrag einrichtet {: #create_grading_assignment}
+### Wer einen Korrekturauftrag einrichtet {: #create_grading_assignment}
 
 Ein Korrekturauftrag entsteht in fünf Schritten. Drei Rollen richten ihn ein, die Abgabe einer teilnehmenden Person löst ihn aus. Er erreicht die Korrektor:in, sobald alle fünf Schritte erfolgt sind.
 

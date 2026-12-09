@@ -3,7 +3,7 @@
 !!! warning "Concept study: possible new presentation"
     This page is part of an experiment exploring how the visual entry point to the Course Planner could look in the future. The content is deliberately abbreviated. The regular manual page [Course Planner](../../Course_Planner/) is authoritative.
 
-Events are attached directly to the element: with management of the teachers by bulk action, automatically created online meetings (BigBlueButton, MS Teams) and taxonomy assignment. For physical events, room management is added. [:octicons-tag-16:{ title="from Release 21.0 (OO-9570)" }](https://track.frentix.com/issue/OO-9570)
+Events are attached directly to the element: with management of the teachers by bulk action, automatically created online meetings (BigBlueButton, MS Teams) and taxonomy assignment. For physical events, room bookings are added, with an overview in the "Rooms" area. [:octicons-tag-16:{ title="from Release 21.0 (OO-9570)" }](https://track.frentix.com/issue/OO-9570)
 
 ## How do I do this?
 

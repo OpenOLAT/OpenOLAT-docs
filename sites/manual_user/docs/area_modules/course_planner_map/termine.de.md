@@ -3,7 +3,7 @@
 !!! warning "Konzeptstudie: mögliche neue Darstellung"
     Diese Seite ist Teil eines Versuchs, wie der visuelle Einstieg in den Course Planner künftig aussehen könnte. Die Inhalte sind bewusst verkürzt. Verbindlich ist die reguläre Handbuchseite [Course Planner](../../Course_Planner/).
 
-Termine hängen direkt am Element: mit Verwaltung der Dozent:innen per Massenaktion, automatisch erstellten Online Meetings (BigBlueButton, MS Teams) und Taxonomie-Zuordnung. Für physische Termine kommt die Raumverwaltung dazu. [:octicons-tag-16:{ title="ab Release 21.0 (OO-9570)" }](https://track.frentix.com/issue/OO-9570)
+Termine hängen direkt am Element: mit Verwaltung der Dozent:innen per Massenaktion, automatisch erstellten Online Meetings (BigBlueButton, MS Teams) und Taxonomie-Zuordnung. Für physische Termine kommen Raumbuchungen dazu, mit dem Überblick im Bereich «Räume». [:octicons-tag-16:{ title="ab Release 21.0 (OO-9570)" }](https://track.frentix.com/issue/OO-9570)
 
 ## Wie setze ich das um?
 

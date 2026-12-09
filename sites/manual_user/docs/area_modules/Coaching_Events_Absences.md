@@ -1,12 +1,12 @@
 # Coaching - Events and Absences {: #events}
 
-![Marked button Events / Absences under Assignments leads to the cross-course event and absence management](assets/coaching_events_absences1_v2_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.10.09" }
+![The entry Events / Absences in the group Oversight on the Coaching entry page leads to the cross-course event and absence management](assets/coaching_events_absences1_v3_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.12.09" }
 
 !!! info "Prerequisites"
 
     This tool appears in Coaching if system administrators have activated the [Module Events / Absences](../../manual_admin/administration/Modules_Events_and_Absences.md) and if ["Event & absence management" is switched on](../learningresources/Course_Settings_Execution.md#config_event_and_absence_management) in at least one course.
 
-You already see the upcoming events of the current week on the Coaching entry page in the "Events" widget. The "Events / Absences" button opens the complete management with the tabs "Cockpit", "Events", "Absences", "Notices", "Appeals" and "User search".
+You already see the upcoming events of the current week on the Coaching entry page in the "Events" widget. The entry "Events / Absences" in the group "Oversight" of the entry page opens the complete management with the tabs "Cockpit", "Events", "Absences", "Notices", "Appeals" and "User search".
 
 Here you see the events and absences across all courses you are responsible for. If you are looking for the events of a single person, for example as a line manager, you find them in the detail view of the person in the tab [Events & Absences](Coaching_People.md#tab_lectures). Separate prerequisites apply there.
 

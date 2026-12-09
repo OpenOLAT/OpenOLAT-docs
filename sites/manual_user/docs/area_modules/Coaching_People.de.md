@@ -1,7 +1,7 @@
 # Coaching - Personen {: #people}
 
 
-![Markierter Button Personen in der Gruppe Coaching führt zur Liste aller betreuten Personen.](assets/coaching_people1_v2_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.10.26" }
+![Der Eintrag Personen in der Gruppe Personen und Kurse der Einstiegsseite Coaching führt zur Liste aller betreuten Personen](assets/coaching_people1_v3_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.12.09" }
 
 
 ![Markierte Fokus-Buttons Als Betreuer:in und Linienvorgesetzte:r über der Personenliste mit Kursen, Besuchen, Fortschritt und Erfolgsstatus; welche Fokus-Buttons erscheinen, hängt von Ihren Rollen ab](assets/coaching_people_who_v2_de.png){ class="shadow lightbox" title="Personenliste im Coaching · 2026.10.26" }
@@ -11,7 +11,7 @@
 
 Suchen Sie eine bestimmte Person, die Sie betreuen, müssen Sie die Liste nicht durchblättern. Das Suchfeld auf der Einstiegsseite des Coachings führt direkt zu ihr und zu ihren Kursen.
 
-![Markiertes Suchfeld mit dem Platzhalter Wen möchten Sie coachen?, dem Button Suchen und dem Link Suchformular](assets/coaching_user_search1_v3_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.10.22" }
+![Markiertes Suchfeld neben dem Titel der Einstiegsseite mit dem Platzhalter Wen möchten Sie coachen?, dem Button Suchen und dem Link Suchformular](assets/coaching_user_search1_v4_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.12.09" }
 
 Geben Sie einen Namen oder einen Teil davon ein und klicken Sie auf "Suchen". OpenOlat öffnet die Liste "Personen" mit den Treffern. Mehrere Suchbegriffe trennen Sie mit Leerzeichen oder Komma; eine Person erscheint, wenn alle Begriffe auf sie zutreffen. Der Stern `*` steht für beliebig viele beliebige Zeichen, zum Beispiel `Mei*` für alle Namen, die mit "Mei" beginnen. Der Stern verhält sich gleich wie in der Kurssuche im Coaching [:octicons-tag-16:{ title="ab Release 20.3.7 (OO-9630)" }](https://track.frentix.com/issue/OO-9630){:target="_blank"}.
 
@@ -126,7 +126,7 @@ Sind Sie für eine Person als Linienvorgesetzte:r, als Ausbildungsverantwortlich
 
 Hier sehen Sie, wie weit die Person in ihren Kursen ist. Je nach den Rechten Ihrer Rolle zeigt die Liste Fortschritt, Bestanden und Punkte und, bei eingeschaltetem Modul Termine und Absenzen, die Zahl der Einheiten und Absenzen je Kurs. Der Tab zeigt den Lernstand, nicht den Zeitplan: Wann ein Termin stattfindet, steht im Tab "Termine & Abwesenheiten", wann die Person eingebucht wurde, im Tab "Buchungen". Ist das Modul Course Planner eingeschaltet, wechseln Sie mit dem Umschalter "Bildungsprodukte" zu den Durchführungen der Person, siehe [Die Bildungsprodukte einer Person](#linemanager_educationmanager_products). Voraussetzung für den Tab ist das Recht "Kurse und CPL-Produkte anzeigen".
 
-#### Termine & Abwesenheiten {: #tab_lectures}
+### Termine & Abwesenheiten {: #tab_lectures}
 
 Hier sehen Sie, wann die Person an einem Kurs ist. Die erste Liste nennt je Kurs die geplanten und die besuchten Einheiten (Spalten "Einheiten" und "Anwesend") sowie die Absenzen. Klicken Sie auf einen Kurs, sehen Sie die einzelnen Termine mit "Datum", "Von", "Bis", "Termin" und "Dozenten". Das ist die einzige Stelle der Detailansicht, die Datum und Uhrzeit eines Termins nennt.
 
@@ -156,7 +156,7 @@ Hier sehen Sie, welche Zertifikate die Person erhalten hat. Der Tab erscheint mi
 
 Hier sehen Sie, welche Badges die Person erhalten hat. Voraussetzung ist das Recht "Badges anzeigen".
 
-#### Kreditpunkte [:octicons-tag-16:{ title="ab Release 21.1.0 (OO-9490)" }](https://track.frentix.com/issue/OO-9490){:target="_blank"} {: #tab_credit_points}
+### Kreditpunkte [:octicons-tag-16:{ title="ab Release 21.1.0 (OO-9490)" }](https://track.frentix.com/issue/OO-9490){:target="_blank"} {: #tab_credit_points}
 
 Hier sehen Sie, wie viele Kreditpunkte die Person in jedem Kreditpunktesystem hat und aus welchen Buchungen sie stammen. Der Tab zeigt dieselbe Ansicht wie die Seite [Meine Kreditpunkte](../personal_menu/Credit_Points.de.md) der Person: je Kreditpunktesystem die Kachel "Kreditpunkteguthaben", bei einem Kreditpunktesystem mit Gültigkeitsdauer zusätzlich die Kachel "Nächster Kreditpunkteverfall", und darunter die Tabelle "Transaktionen".
 
@@ -166,7 +166,7 @@ Der Tab ist nur lesend. Die Buttons "Kreditpunkte hinzufügen" und "Kreditpunkte
 
 Voraussetzung sind das eingeschaltete [Modul Kreditpunkte](../../manual_admin/administration/e-Assessment_Credit_Points.de.md) und das Recht "Kreditpunkte anzeigen", das Systemadministrator:innen [an der Organisation](../../manual_admin/administration/Modules_Organisations.de.md#edit_linemanager) oder an einer [eigenen Rolle](../../manual_user/basic_concepts/Assign_Roles.de.md#role_assignment_relations) setzen. Ab Werk ist das Recht aus. Fehlt eine der beiden Voraussetzungen, fehlt der Tab ganz, ohne Hinweis.
 
-#### Buchungen {: #tab_bookings}
+### Buchungen {: #tab_bookings}
 
 Hier sehen Sie, wann und über welches Angebot die Person einen Kurs oder eine Durchführung gebucht hat und wie weit jede Buchung ist, auch bei stornierten Buchungen. Die Liste der Buchungsaufträge nennt je Buchung die "Buchungsnummer", den "Status", den "Angebotstyp", das "Angebot", den "Inhalt", das "Auftragsdatum" und den "Preis". Was die Status bedeuten, beschreibt [Angebotsarten: Status der Buchungsaufträge](../learningresources/Offer_Types.de.md#order_status). Die Liste ist nur zum Lesen. Voraussetzung sind das eingeschaltete [Modul Katalog](../../manual_admin/administration/Modules_Catalog_2.0.de.md) und das Recht "Buchungen anzeigen", das Systemadministrator:innen Ihrer Rolle erteilen (siehe [Voraussetzungen](#linemanager_educationmanager_conditions)).
 
@@ -179,7 +179,7 @@ Je nach Konfiguration stehen über der Liste Umschalter. Der erste, "Buchungsauf
 
 Hier sehen Sie, in welchen Gruppen die Person Mitglied ist. Voraussetzung ist das Recht "Gruppen anzeigen".
 
-#### Kalender {: #tab_calendar}
+### Kalender {: #tab_calendar}
 
 Hier sehen Sie auf einen Blick, wann die Person verplant ist. Der Kalender führt ihren persönlichen Kalender, die Kurskalender der Kurse, in denen sie Teilnehmer:in ist, und die Kalender ihrer Gruppen mit dem Werkzeug Kalender zusammen. Welche davon erscheinen, hängt davon ab, welche Kalender Systemadministrator:innen in der [Core-Konfiguration](../../manual_admin/administration/Core_functions/index.de.md#calendar_administration) eingeschaltet haben. Ein Termin aus der Termin- und Absenzenverwaltung erscheint nur, wenn er an einem Kurs hängt und der Kurs seine Termine mit dem Kurskalender synchronisiert. Voraussetzung für den Tab ist das Recht "Kurskalender anzeigen".
 
@@ -290,7 +290,7 @@ Wählen Sie dazu im Coaching Tool die betreffende Person. Hat sie eine ausstehen
 
 Rechts oben in den aufgeklappten Details entscheiden Sie mit den Buttons "Akzeptieren" und "Ablehnen" über die Mitgliedschaft.
 
-Alternativ benutzen Sie den Link in der Benachrichtigung. Sind das Modul Course Planner und die Angebotsart "Rechnung" eingeschaltet, führt zusätzlich der Button "Ausstehende Bestätigungen" auf der Coaching-Übersicht zu einer Liste aller offenen Mitgliedschaften; ihr Suchfeld kennt den Stern `*` als Platzhalter.
+Alternativ benutzen Sie den Link in der Benachrichtigung. Sind das Modul Course Planner und die Angebotsart "Rechnung" eingeschaltet, führt zusätzlich der Eintrag "Ausstehende Mitgliedschaften" in der Gruppe "Steuerung" der Einstiegsseite des Coachings zu einer Liste aller offenen Mitgliedschaften; ihr Suchfeld kennt den Stern `*` als Platzhalter.
 
 ![Weg zur Entscheidung über eine ausstehende Mitgliedschaft: Link Zur Bestätigung gehen, Tab Buchungen mit Ausstehende Mitgliedschaften und die Buttons Akzeptieren und Ablehnen, alle markiert](assets/coaching_people_line_manager4_v2_de.png){ class="shadow lightbox" title="Tab Buchungen einer Person im Coaching · 2026.10.26" }
 

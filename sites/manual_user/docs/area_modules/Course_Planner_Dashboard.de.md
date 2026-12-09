@@ -1,25 +1,24 @@
 # Course Planner: Dashboard [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9173)" }](https://track.frentix.com/issue/OO-9173){:target="_blank"} {: #dashboard}
 
-Beim Öffnen des Course Planners gelangen Sie direkt auf das Dashboard. Es zeigt auf einen Blick die für Sie relevanten Durchführungen, Ihre nächsten Termine sowie weitere Kennzahlen, ohne dass Sie zuerst in die einzelnen Bereiche wechseln müssen. Die Anordnung und Auswahl der Widgets (Kacheln) lässt sich persönlich anpassen, sodass jede Person die für sie wichtigen Informationen als Erstes sieht.
+Beim Öffnen des Course Planners gelangen Sie direkt auf seine Einstiegsseite. Ihr unterer Teil, das Dashboard, zeigt in Widgets auf einen Blick die für Sie relevanten Durchführungen, Ihre nächsten Termine sowie weitere Kennzahlen, ohne dass Sie zuerst in die einzelnen Bereiche wechseln müssen. Die Anordnung und Auswahl der Widgets (Kacheln) lässt sich persönlich anpassen, sodass jede Person die für sie wichtigen Informationen als Erstes sieht.
 
-Die Übersicht zeigt zum Beispiel:
+Die Einstiegsseite ist von oben nach unten so aufgebaut:
 
-- die nächsten anstehenden Termine,
-- die Buttons zum Zugriff auf die nachstehend beschriebenen Bereiche/Funktionen,
-- sowie die Suche.
+- neben dem Titel das Suchfeld "Was möchten Sie planen?",
+- die Navigation mit den Einträgen zu den Funktionen, in den Gruppen "Produkte & Durchführungen", "Steuerung" und "Akkreditierung", beschrieben unter [Navigation der Einstiegsseite](Course_Planner/index.de.md#start_page) und [Darstellung erweitern oder reduzieren](Course_Planner/index.de.md#start_page_display),
+- die Widgets, etwa zu Durchführungen, Terminen und To-dos,
+- am Schluss der Button ["Übersicht anpassen"](#overview_customize).
 
-![Das Dashboard des Course Planners mit Suche, den Zugriffs-Buttons in drei Bereichen und den Widgets Durchführungen und To-do mit ihren Kennzahlen](assets/course_planner_overview_v5_de.png){ class="shadow lightbox" title="Dashboard des Course Planners" }
+![Das Dashboard des Course Planners mit der Suche neben dem Titel, der Navigation der Einstiegsseite und den Widgets Durchführungen, Termine und To-do mit ihren Kennzahlen](assets/course_planner_overview_v6_de.png){ class="shadow lightbox" title="Einstiegsseite des Course Planners · 2026.12.09" }
 
 Kursplaner:innen und Administrator:innen sehen oben rechts zusätzlich das Mehr-Menü (⋮) mit dem Eintrag "Importieren". Er startet den [Import-Assistenten](Course_Planner_Import_Export/index.de.md#import_wizard), der Produkte, Durchführungen, Benutzer:innen und Mitgliedschaften aus einer Excel-Datei einliest.
 
 Über das Suchfeld finden Sie Durchführungen, Kurse und Termine.<br>
 Wie bei anderen Suchen grenzen Sie das Suchergebnis mit Filtern ein.
 
-![Das Suchresultat mit dem geöffneten Filter Status von In Vorbereitung bis Gelöscht](assets/course_planner_search_v1_de.png){ class="shadow lightbox" title="Suchresultat im Course Planner" }
+![Suchresultat mit hell markiertem Suchfeld und hervorgehobenem Filter Status, der die Status von Vorbereitung bis Gelöscht zur Auswahl anbietet](assets/course_planner_search_v2_de.png){ class="shadow lightbox" title="Suchresultat im Course Planner · 2026.12.09" }
 
-Unterhalb der Buttons und der Suche zeigt die Übersichtsseite einen Bereich mit Widgets (Kacheln) in einem responsiven Layout: Je nach Bildschirmbreite passt sich die Anordnung der Kacheln automatisch an.
-
-Ein Trennbereich mit der Bezeichnung "Übersicht" [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9305)" }](https://track.frentix.com/issue/OO-9305){:target="_blank"} grenzt diesen Widget-Bereich optisch von den darüberliegenden Buttons ab.
+Unterhalb der Navigation stehen die Widgets. Je nach Bildschirmbreite ordnet OpenOlat sie anders an.
 
 [Zum Seitenanfang ^](#dashboard)
 
@@ -41,7 +40,7 @@ Im Kopfbereich wählen Sie über die Hauptkennzahl "Relevant" oder eine der weit
 
 ## Termine-Widget [:octicons-tag-16:{ title="ab Release 20.3 (OO-8865)" }](https://track.frentix.com/issue/OO-8865){:target="_blank"} {: #widget_events}
 
-Das Widget "Termine" zeigt die Termine der laufenden Woche ab dem gewählten Tag. Es erscheint nur, wenn das Modul "Termin- und Absenzenverwaltung" systemweit aktiv ist.
+Das Widget "Termine" zeigt die Termine der laufenden Woche ab dem gewählten Tag. Es erscheint nur, wenn das Modul "Termine und Absenzen" systemweit eingeschaltet ist.
 
 Angezeigt werden Termine aus Produkten, für die Sie als Administrator:in, Absenzenverwalter:in, Besitzer:in oder Betreuer:in zuständig sind.
 
@@ -98,12 +97,12 @@ Unterhalb der Widgets steht der Button "Übersicht anpassen". Damit ordnen Sie d
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Course Planner: Übersicht >](../area_modules/Course_Planner/index.de.md)<br>
 [Course Planner: Import / Export >](../area_modules/Course_Planner_Import_Export/index.de.md)<br>
 [Coaching - Übersicht >](../area_modules/Coaching/index.de.md)<br>
 [Übersichtsseiten und Widgets >](../basic_concepts/Dashboard_Concept.de.md)
 
 **Weiterführend**<br>
-[Course Planner: Übersicht >](../area_modules/Course_Planner/index.de.md)<br>
 [Course Planner: Produkte >](../area_modules/Course_Planner_Products.de.md)<br>
 [Course Planner: Durchführungen >](../area_modules/Course_Planner_Implementations.de.md)<br>
 [Course Planner: Termine >](../area_modules/Course_Planner_Events.de.md)<br>

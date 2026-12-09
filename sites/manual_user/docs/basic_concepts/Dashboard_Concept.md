@@ -22,7 +22,7 @@ Overview pages with widgets exist in five places:
 | Coaching, overview | Courses - As coach, Events | [Coaching - Overview >](../area_modules/Coaching/index.md) |
 | Certification program, overview | Active members | [Course Planner: Certification programs >](../area_modules/Course_Planner_Certification_Programs.md) |
 
-Which widgets you actually see depends on your roles and on the activated modules. The widget "Events", for example, only appears if the module "Event & absence management" is active system-wide.
+Which widgets you actually see depends on your roles and on the activated modules. The widget "Events", for example, only appears if the module "Events and absences" is switched on system-wide.
 
 !!! info "Important"
 
@@ -36,13 +36,15 @@ Both widgets show events from one specific role. All events in which you yoursel
 
 ## Structure of an overview page [:octicons-tag-16:{ title="from Release 20.3 (OO-9305)" }](https://track.frentix.com/issue/OO-9305){:target="_blank"} {: #structure}
 
-An overview page has the same structure from top to bottom:
+The entry pages of the Course Planner and of Coaching are overview pages with a navigation. At the top you find the way into the areas, below it the data that matters right now. Both pages have the same structure from top to bottom:
 
-- **Buttons (launchers)**, combined in groups. They take you into the areas.
-- **Separator "Overview"**. It separates the data from the navigation above it.
+- **Navigation** with the entries in groups, such as "Products & implementations", "Oversight" and "Accreditation" in the Course Planner. The entries take you into the areas. With the "Collapse" button you reduce the navigation to a compact list, with "Expand" it shows a sentence on the content below each entry again. [:octicons-tag-16:{ title="from Release 21.2 (OO-10039)" }](https://track.frentix.com/issue/OO-10039){:target="_blank"}
 - **Widgets** in a responsive tile layout. The tiles rearrange themselves depending on the screen width.
+- **Edit overview**: the button at the end, described under [Edit overview](#customize).
 
-![Buttons in the groups Products, Productivity and Tools, below them the separator Overview with the tiles Implementations, Events and To-do](assets/dashboard_concept_structure_v1_en.png){ class="shadow lightbox" title="Start page of the Course Planner" }
+The "Overview" tabs of a product, an implementation and a certification program show the widgets without navigation.
+
+![At the top the navigation of the entry page with its three groups, below it the widgets as tiles and at the end the Edit overview button](assets/dashboard_concept_structure_v2_en.png){ class="shadow lightbox" title="Entry page of the Course Planner · 2026.12.09" }
 
 ## Recurring controls [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9244)" }](https://track.frentix.com/issue/OO-9244){:target="_blank"} {: #controls}
 
@@ -73,7 +75,7 @@ The button "Edit overview" is below the widgets. It switches to the edit mode wi
 - **Active widgets**: the tiles the page shows. Use "Move widget" to rearrange them by drag & drop, use "Remove from dashboard" to hide a tile.
 - **Available widgets**: the hidden tiles. Use "Add to dashboard" to bring one back. It appears at the end of the active widgets.
 
-![The Active widgets and Available widgets areas with Move widget, Add to dashboard and the Save as system default menu](../area_modules/assets/course_planner_overview_customize_v1_en.png){ class="shadow lightbox" title="Edit mode of an overview page" }
+![In the Active widgets area you rearrange the tiles with Move widget or remove them, under Available widgets you bring back a hidden tile with Add to dashboard](../area_modules/assets/course_planner_overview_customize_v2_en.png){ class="shadow lightbox" title="Edit mode of the Course Planner entry page · 2026.12.09" }
 
 "Save" applies the arrangement and leaves the edit mode, "Cancel" discards the changes. The button "Reset dashboard" restores the default arrangement.
 

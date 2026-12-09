@@ -1,7 +1,7 @@
 # Course Planner: Events [:octicons-tag-16:{ title="from Release 20.0 (OO-7834)" }](https://track.frentix.com/issue/OO-7834){:target="_blank"} {: #events}
 
 
-![The way to the events: the Course Planner entry in the main navigation and the Events button, both highlighted](assets/course_planner_events_access_v4_en.png){ class="shadow lightbox" title="Start page of the Course Planner" }
+![The way to the events: the Course Planner entry in the main navigation and the Events entry in the group Products & implementations](assets/course_planner_events_access_v5_en.png){ class="shadow lightbox" title="Entry page of the Course Planner · 2026.12.09" }
 
 ## Which events does the Course Planner cover? {: #type_of_events}
 
@@ -15,9 +15,9 @@ In the Course Planner you see and plan the events of your implementations, for e
 
 ### Selection of current events [:octicons-tag-16:{ title="from Release 20.0 (OO-8067)" }](https://track.frentix.com/issue/OO-8067){:target="_blank"}
 
-You see the events of the current week on the start page of the Course Planner in the "Events" widget.
+You see the events of the current week on the entry page of the Course Planner in the "Events" widget.
 
-![Course Planner entry in the main navigation and Events widget with the week bar and the events of the selected day, both highlighted](assets/course_planner_events_display1_v4_en.png){ class="shadow lightbox" title="Start page of the Course Planner" }
+![Highlighted Events widget with the events of the current week, each with time, title and room, and the Course Planner entry in the main navigation shown bright](assets/course_planner_events_display1_v5_en.png){ class="shadow lightbox" title="Entry page of the Course Planner · 2026.12.09" }
 
 
 ### List of all events {: #event_list}
@@ -172,7 +172,7 @@ Use the download button at the top right above the list to download the events t
 [Members management >](../../manual_user/learningresources/Members_management.md)<br>
 [Course Planner: Import / Export >](../../manual_user/area_modules/Course_Planner_Import_Export/index.md)<br>
 [Course Settings - Tab Execution >](../../manual_user/learningresources/Course_Settings_Execution.md)<br>
-[Course Planner: Room management >](../../manual_user/area_modules/Course_Planner_Rooms.md)<br>
+[Course Planner: Rooms >](../../manual_user/area_modules/Course_Planner_Rooms.md)<br>
 [Events and absences >](../../manual_user/learningresources/Events_and_absences.md)
 
 **Further reading**<br>

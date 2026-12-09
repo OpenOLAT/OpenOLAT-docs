@@ -1,7 +1,7 @@
 # Coaching - Gruppen {: #groups}
 
 
-![Markierter Button Gruppen in der Gruppe Coaching führt zur Liste Ihrer betreuten Gruppen.](assets/coaching_groups1_v1_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching" }
+![Der Eintrag Gruppen in der Gruppe Personen und Kurse der Einstiegsseite Coaching führt zur Liste Ihrer betreuten Gruppen](assets/coaching_groups1_v2_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.12.09" }
 
 ![Gruppenliste mit den Spalten Name, Anzahl Kurse, Anzahl Teilnehmer:innen, Eingeloggt mit Ampelfarbe, Bestanden als Balken und durchschnittliche Punkte.](assets/coaching_groups2_v1_de.png){ class="shadow lightbox" title="Werkzeug Gruppen des Coaching Tools" }
 

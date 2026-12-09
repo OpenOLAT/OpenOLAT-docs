@@ -1,13 +1,13 @@
 # Course Planner: Termine [:octicons-tag-16:{ title="ab Release 20.0 (OO-7834)" }](https://track.frentix.com/issue/OO-7834){:target="_blank"} {: #events}
 
 
-![Der Weg zu den Terminen: der Eintrag Course Planner in der Hauptnavigation und der Button Termine, beide hervorgehoben](assets/course_planner_events_access_v4_de.png){ class="shadow lightbox" title="Startseite des Course Planners" }
+![Der Weg zu den Terminen: der Eintrag Course Planner in der Hauptnavigation und der Eintrag Termine in der Gruppe Produkte & Durchführungen](assets/course_planner_events_access_v5_de.png){ class="shadow lightbox" title="Einstiegsseite des Course Planners · 2026.12.09" }
 
 ## Um welche Termine geht es im Course Planner? {: #type_of_events}
 
 Im Course Planner sehen und planen Sie die Termine Ihrer Durchführungen, zum Beispiel die Kurstage eines Moduls. Termine aus anderen Bereichen, etwa aus Projekten, erscheinen hier nicht.
 
-[zum Seitenanfang ^](#events)
+[Zum Seitenanfang ^](#events)
 
 ---
 
@@ -16,9 +16,9 @@ Im Course Planner sehen und planen Sie die Termine Ihrer Durchführungen, zum Be
 
 ### Auswahl aktueller Termine [:octicons-tag-16:{ title="ab Release 20.0 (OO-8067)" }](https://track.frentix.com/issue/OO-8067){:target="_blank"}
 
-Die Termine der laufenden Woche sehen Sie auf der Startseite des Course Planners im Widget "Termine".
+Die Termine der laufenden Woche sehen Sie auf der Einstiegsseite des Course Planners im Widget "Termine".
 
-![Eintrag Course Planner in der Hauptnavigation und Widget Termine mit Wochenleiste und den Terminen des gewählten Tages, beide hervorgehoben](assets/course_planner_events_display1_v4_de.png){ class="shadow lightbox" title="Startseite des Course Planners" }
+![Hervorgehobenes Widget Termine mit den Terminen der laufenden Woche, je mit Uhrzeit, Titel und Raum, und der hell markierte Eintrag Course Planner in der Hauptnavigation](assets/course_planner_events_display1_v5_de.png){ class="shadow lightbox" title="Einstiegsseite des Course Planners · 2026.12.09" }
 
 
 
@@ -82,7 +82,7 @@ Sollen die Teilnehmenden eines Elements nicht an diesem Termin teilnehmen, öffn
 ![Unten in der Detailansicht die Tabelle Für Teilnehmer:innen von, im 3-Punkte-Menü Produkt öffnen und Teilnehmer ausschliessen](assets/course_planner_events_event_elements_v2_de.png){ class="shadow lightbox" title="Detailansicht eines Termins · 2026.10.08" }
 
 
-[zum Seitenanfang ^](#events)
+[Zum Seitenanfang ^](#events)
 
 
 ---
@@ -110,7 +110,7 @@ Erstellen Sie mit "Termin hinzufügen" einen Termin für einen Kurs, schaltet Op
     `Kurs > Administration > Einstellungen > Tab Durchführung > Kurs Kalender synchronisieren`<br>
     Mehr dazu unter [Kurseinstellungen, Tab Durchführung](../learningresources/Course_Settings_Execution.de.md#course_calendar_sync).
 
-[zum Seitenanfang ^](#events)
+[Zum Seitenanfang ^](#events)
 
 
 ---
@@ -131,7 +131,7 @@ Ist ein Raum im Zeitraum des Termins doppelt gebucht, steht die Warnung "Der Rau
 !!! note "Rolle Systemadministrator:in erforderlich"
     Räume und Gebäude verwalten Systemadministrator:innen in der System-Administration unter `Administration > Module > Räume`. Brauchen Sie neue Räume oder sollen Angaben zu einem Raum angepasst werden, wenden Sie sich an Ihre Systemadministrator:innen.
 
-[zum Seitenanfang ^](#events)
+[Zum Seitenanfang ^](#events)
 
 
 ---
@@ -153,7 +153,7 @@ Ist das Modul "Räume" aktiviert, übernimmt die Kopie die Räume des Ausgangste
 
 Nach dem Kopieren mehrerer Termine gilt jede Kopie zunächst für niemanden: In ihrer Detailansicht zeigt die Tabelle zuunterst in der Spalte "Status" den Wert "Ausgeschlossen". Mit "Teilnehmer wieder einschliessen" im 3-Punkte-Menü der Zeile nehmen Sie die Teilnehmenden auf, siehe [Für wen ein Termin gilt](#event_elements).
 
-[zum Seitenanfang ^](#events)
+[Zum Seitenanfang ^](#events)
 
 
 ---
@@ -165,7 +165,7 @@ Die Termine, die die Liste gerade zeigt, laden Sie mit dem Download-Button recht
 ![Der Download-Button rechts über der Terminliste hervorgehoben](assets/course_planner_events_download_v2_de.png){ class="shadow lightbox" title="Bereich Termine im Course Planner · 2026.10.07" }
 
 
-[zum Seitenanfang ^](#events)
+[Zum Seitenanfang ^](#events)
 
 
 ---
@@ -177,7 +177,7 @@ Die Termine, die die Liste gerade zeigt, laden Sie mit dem Download-Button recht
 [Mitgliederverwaltung >](../../manual_user/learningresources/Members_management.de.md)<br>
 [Course Planner: Import / Export >](../../manual_user/area_modules/Course_Planner_Import_Export/index.de.md)<br>
 [Kurseinstellungen - Tab Durchführung >](../../manual_user/learningresources/Course_Settings_Execution.de.md)<br>
-[Course Planner: Raumverwaltung >](../../manual_user/area_modules/Course_Planner_Rooms.de.md)<br>
+[Course Planner: Räume >](../../manual_user/area_modules/Course_Planner_Rooms.de.md)<br>
 [Termine und Absenzen >](../../manual_user/learningresources/Events_and_absences.de.md)
 
 **Weiterführend**<br>
@@ -192,5 +192,5 @@ Die Termine, die die Liste gerade zeigt, laden Sie mit dem Download-Button recht
 [Modul Course Planner >](../../manual_admin/administration/Modules_Course_Planner.de.md)<br>
 [Modul Räume >](../../manual_admin/administration/Modules_Rooms.de.md)
 
-[zum Seitenanfang ^](#events)
+[Zum Seitenanfang ^](#events)
 

@@ -1,6 +1,6 @@
 # Course Planner: Übersicht [:octicons-tag-16:{ title="ab Release 20.0 (OO-7834)" }](https://track.frentix.com/issue/OO-7834){:target="_blank"} {: #course_planner}
 
-Wozu jeder Button der Startseite dient und wo er beschrieben ist, zeigt der Abschnitt [Startseite und Bereiche](#start_page).
+Wozu jeder Eintrag der Einstiegsseite dient und wo er beschrieben ist, zeigt der Abschnitt [Navigation der Einstiegsseite](#start_page).
 
 
 ## Steckbrief
@@ -11,44 +11,62 @@ Verfügbar seit | Release 13.0 (2018)
 Umbau | Release 20.0 (OO-7834)
 
 
-## Startseite und Bereiche [:octicons-tag-16:{ title="ab Release 21.0 (OO-9418)" }](https://track.frentix.com/issue/OO-9418){:target="_blank"} {: #start_page}
+## Navigation der Einstiegsseite [:octicons-tag-16:{ title="ab Release 21.2 (OO-10039)" }](https://track.frentix.com/issue/OO-10039){:target="_blank"} {: #start_page}
 
-Öffnen Sie den Course Planner, gelangen Sie auf seine Startseite. Oben stehen die Suche und die Buttons zu den Funktionen, gegliedert in die drei Bereiche "Produkte", "Produktivität" und "Tools". Darunter zeigt der Abschnitt "Übersicht" Widgets zu Durchführungen, Terminen und To-dos.
+Öffnen Sie den Course Planner, zeigt Ihnen seine Einstiegsseite auf einen Blick, wohin Sie für Ihre Planungsarbeit wechseln. Oben steht neben dem Titel das Suchfeld "Was möchten Sie planen?". Darunter ordnet die Navigation die Einträge in die drei Gruppen "Produkte & Durchführungen", "Steuerung" und "Akkreditierung". In der erweiterten Darstellung steht unter jedem Eintrag ein kurzer Satz, der sagt, was dahinter liegt. Unter der Navigation folgen Widgets, etwa zu Durchführungen, Terminen und To-dos.
 
-![Die Startseite des Course Planners mit den Zugriffs-Buttons in den drei Bereichen Produkte, Produktivität und Tools und den Widgets Durchführungen und To-do im Abschnitt Übersicht](../assets/course_planner_overview_v5_de.png){ class="shadow lightbox" title="Startseite des Course Planners" }
+![Die Einstiegsseite des Course Planners mit den Gruppen Produkte & Durchführungen, Steuerung und Akkreditierung, darunter die Widgets Durchführungen, Termine und To-do](../assets/course_planner_overview_v6_de.png){ class="shadow lightbox" title="Einstiegsseite des Course Planners · 2026.12.09" }
 
-Suchen Sie eine Funktion, sagt Ihnen die Übersicht in einem Satz, wozu sie dient, und führt Sie mit dem Link zu ihrer Beschreibung. Die Tabellen folgen der Startseite: Jede Tabelle entspricht einem Bereich, mit dessen Titel aus der Oberfläche und in derselben Reihenfolge. Welche Buttons Sie sehen, hängt von Ihrer Rolle ab und davon, welche Module die System-Administration eingeschaltet hat.
+Bis Release 21.1 standen dieselben Ziele als Buttons in den Bereichen "Produkte", "Produktivität" und "Tools". "To-dos" und "Reports" aus "Produktivität" finden Sie in der Gruppe "Steuerung". Aus "Tools" steht dort auch der Eintrag "Räume", der "Raumverwaltung" hiess, und die Zertifikatsprogramme stehen in der Gruppe "Akkreditierung".
 
-**Produkte**
+Sie sehen nur die Einträge, die zu Ihren Rollen und zu den eingeschalteten Modulen passen. Eine Gruppe ohne passenden Eintrag fehlt ganz. Deshalb sieht die Einstiegsseite bei Kolleg:innen mit anderen Rollen anders aus. Die Tabellen unten nennen alle Einträge in der Reihenfolge der Oberfläche, je mit einem Satz, wozu er dient, und dem Link zu seiner Beschreibung.
 
-| Button | Wozu |
+**Produkte & Durchführungen: die Bildungsangebote, ihre Durchführungen, Termine und Personen**
+
+| Eintrag | Wozu |
 |---|---|
 | [Produkte](../Course_Planner_Products.de.md) | Bildungsprodukte anlegen und verwalten. Ein Produkt ist ein Lernangebot, das Sie in einer oder mehreren Durchführungen anbieten. |
 | [Durchführungen](../Course_Planner_Implementations.de.md) | Die Durchführungen aller Produkte anlegen und verwalten. Jede Durchführung findet zu einer eigenen Zeit und mit eigenen Teilnehmer:innen statt. |
 | [Termine](../Course_Planner_Events.de.md) | Die Termine Ihrer Durchführungen sehen und planen, zum Beispiel die Kurstage eines Moduls. |
+| Personen [:octicons-tag-16:{ title="ab Release 21.2 (OO-9985)" }](https://track.frentix.com/issue/OO-9985){:target="_blank"} | Alle Personen, die in den Durchführungen Ihrer Produkte eine Rolle haben, an einem Ort. |
 
-**Produktivität**
+**Steuerung: die Werkzeuge, mit denen Sie die Planung verfolgen**
 
-| Button | Wozu |
+| Eintrag | Wozu |
 |---|---|
 | [To-dos](../Course_Planner_Todos.de.md) | Die To-dos aller Elemente an einem Ort verfolgen, etwa die Ihnen zugewiesenen und die überfälligen. |
+| [Räume](../Course_Planner_Rooms.de.md) | Die Raumplanung und die Räume Ihrer Organisation lesen, etwa welche Räume für Termine gebucht sind und wo sich Buchungen überschneiden. Räume und Gebäude pflegen Systemadministrator:innen in der System-Administration unter `Administration > Module > Räume`. |
 | [Reports](../Course_Planner_Reports/index.de.md) | Aus Vorlagen Excel-Reports zu den Buchungsaufträgen Ihrer Produkte und Durchführungen erzeugen. |
 
-**Tools**
+**Akkreditierung: die Programme, die zu einem Zertifikat führen**
 
-| Button | Wozu |
+| Eintrag | Wozu |
 |---|---|
 | [Zertifikatsprogramme](../Course_Planner_Certification_Programs.de.md) | Ein Zertifikat für den Besuch einer Durchführung oder mehrerer Kurse vergeben und die Rezertifizierung der Mitglieder verwalten. |
-| [Raumverwaltung](../Course_Planner_Rooms.de.md) | Die Raumplanung und die Räume Ihrer Organisation lesen, etwa welche Räume für Termine gebucht sind und wo sich Buchungen überschneiden. Räume und Gebäude pflegen Systemadministrator:innen in der System-Administration unter `Administration > Module > Räume`. |
 
-Die folgenden zwei Funktionen stehen ausserhalb der drei Bereiche. Ihre Tabelle trägt deshalb einen Titel, den die Oberfläche nicht zeigt.
+Die Einträge hängen an einem Modul oder an einer Rolle. Nur den Eintrag "To-dos" zeigt die Einstiegsseite immer.
 
-**Weitere Funktionen der Startseite**
+* **Produkte** und **Durchführungen**: Sie sind Kursplaner:in, Administrator:in, Principal, Produktbesitzer:in oder Elementbesitzer:in.
+* **Termine**: Das Modul Termine und Absenzen ist eingeschaltet, und Sie haben eine der Rollen für Produkte und Durchführungen.
+* **Personen** und **Reports**: Sie sind Kursplaner:in, Administrator:in, Principal oder Produktbesitzer:in.
+* **Räume**: Das Modul Räume ist eingeschaltet, und Sie sind Kursplaner:in oder Administrator:in.
+* **Zertifikatsprogramme**: Sie sind Kursplaner:in, Administrator:in, Principal oder Zertifikatsprogrammbesitzer:in.
+
+Die folgenden zwei Funktionen stehen ausserhalb der Navigation.
+
+**Weitere Funktionen der Einstiegsseite**
 
 | Funktion | Wozu |
 |---|---|
-| [Suche und Übersicht](../Course_Planner_Dashboard.de.md) | Durchführungen, Kurse und Termine suchen und die Widgets im Abschnitt "Übersicht" nach Ihren Bedürfnissen anpassen. |
-| [Importieren](../Course_Planner_Import_Export/index.de.md) | Produkte, Durchführungen und Mitgliedschaften aus einer Excel-Datei einlesen, über den Eintrag "Importieren" im Mehr-Menü (⋮) oben rechts. Den Export starten Sie in den Listen "Produkte", "Durchführungen" und "Termine". |
+| [Suche und Dashboard](../Course_Planner_Dashboard.de.md) | Durchführungen, Kurse und Termine suchen und die Widgets unter der Navigation nach Ihren Bedürfnissen anpassen. |
+| [Importieren](../Course_Planner_Import_Export/index.de.md) | Produkte, Durchführungen, Benutzer:innen und Mitgliedschaften aus einer Excel-Datei einlesen, über den Eintrag "Importieren" im Mehr-Menü (⋮) oben rechts. Das Mehr-Menü sehen Kursplaner:innen und Administrator:innen. Den Export starten Sie in den Listen "Produkte", "Durchführungen" und "Termine". |
+
+### Darstellung erweitern oder reduzieren {: #start_page_display}
+
+Die Sätze unter den Einträgen helfen, solange Sie die Einstiegsseite kennenlernen. Kennen Sie die Einträge, reduzieren Sie die Navigation auf eine kompakte Liste mit Symbol und Titel; die Gruppenüberschriften bleiben. Die Widgets rücken dann weiter nach oben.<br>
+Der Button "Reduzieren" am unteren Rand der Navigation wechselt in die kompakte Darstellung, der Button "Erweitern" holt die Sätze zurück. OpenOlat merkt sich Ihre Wahl für diese Einstiegsseite, auch für die nächste Anmeldung. Die Einstiegsseite des Coachings merkt sich ihre Darstellung getrennt davon.
+
+Auf einem schmalen Bildschirm, etwa auf dem Handy, steht an der Stelle der Navigation der Button "Menü". Er klappt die Einträge als Liste auf, ohne Gruppentitel und ohne Sätze.
 
 [Zum Seitenanfang ^](#course_planner)
 
@@ -213,14 +231,14 @@ Legende: :material-check: Zugang beziehungsweise Aktion verfügbar · :material-
 | Zugang zum Course Planner | :material-check: | :material-check: | :material-check: | :material-check: | :material-check: | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
 | Produkt (aktiv) | Erstellen, Lesen, Bearbeiten, Löschen | Erstellen, Lesen, Bearbeiten, Löschen | Lesen, Bearbeiten | Lesen | Lesen | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
 | Produkt (gelöscht) | Lesen | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
-| Durchführung | Erstellen, Lesen, Bearbeiten, Löschen | Erstellen, Lesen, Bearbeiten, Löschen | Erstellen, Lesen, Bearbeiten, Löschen | Lesen | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
+| Durchführung | Erstellen, Lesen, Bearbeiten, Löschen | Erstellen, Lesen, Bearbeiten, Löschen | Erstellen, Lesen, Bearbeiten, Löschen | Lesen | Lesen (nur die Durchführung des eigenen Elements) | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
 | Element | Erstellen, Lesen, Bearbeiten, Löschen | Erstellen, Lesen, Bearbeiten, Löschen | Erstellen, Lesen, Bearbeiten, Löschen | Lesen | Lesen, Bearbeiten | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
 | Termin | Erstellen, Lesen, Bearbeiten, Löschen | Erstellen, Lesen, Bearbeiten, Löschen | Erstellen, Lesen, Bearbeiten, Löschen | Lesen | Erstellen, Lesen, Bearbeiten, Löschen | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
 | Template | Hinzufügen, Lesen, Instanzieren, Entfernen | Hinzufügen, Lesen, Instanzieren, Entfernen | Hinzufügen, Lesen, Instanzieren, Entfernen | Lesen | Hinzufügen, Lesen, Instanzieren, Entfernen | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
 | Kurs | Hinzufügen, Lesen, Entfernen | Hinzufügen, Lesen, Entfernen | Hinzufügen, Lesen, Entfernen | Lesen | Hinzufügen, Lesen, Entfernen | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
 | To-do | Erstellen, Lesen, Bearbeiten, Löschen | Erstellen, Lesen, Bearbeiten, Löschen | Erstellen, Lesen, Bearbeiten, Löschen | Lesen | Erstellen, Lesen, Bearbeiten, Löschen | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
 | To-do (zugewiesen oder delegiert) | :material-check: | :material-check: | :material-check: | :material-cancel: | :material-check: | :material-check: | :material-cancel: | :material-cancel: | :material-cancel: |
-| Raumverwaltung [:octicons-tag-16:{ title="ab Release 21.0.3 (OO-9721)" }](https://track.frentix.com/issue/OO-9721){:target="_blank"} | Lesen | Lesen | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
+| Räume [:octicons-tag-16:{ title="ab Release 21.0.3 (OO-9721)" }](https://track.frentix.com/issue/OO-9721){:target="_blank"} | Lesen | Lesen | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
 
 !!! info "Kurs- und Gruppenrollen im Course Planner"
     Kursbesitzer:in, Klassenlehrer:in, Betreuer:in und Teilnehmer:in sind Kurs- beziehungsweise Gruppenrollen. Im Course Planner selbst haben sie keine eigenen Verwaltungsrechte; ihre Aufgaben liegen in der Durchführung des Kurses. Eine Ausnahme bilden To-dos: Kursbesitzer:innen lassen sich einem To-do zuweisen oder als delegierte Person eintragen. In der persönlichen To-do-Liste ändern sie dann dessen Status, alle übrigen Angaben bearbeiten die Rollen mit Bearbeitungsrecht im Course Planner.
@@ -232,7 +250,7 @@ Legende: :material-check: Zugang beziehungsweise Aktion verfügbar · :material-
 
 ## Wo finde ich den Course Planner? {: #access}
 
-Wenn Sie die Rolle und Rechte eines/einer Kursplaner:in besitzen, finden Sie den Course Planner in der Hauptnavigation.
+Haben Sie eine der Rollen aus dem Abschnitt [Wer kann den Course Planner nutzen?](#users), finden Sie den Course Planner in der Hauptnavigation.
 
 !!! tip "Voraussetzung"
 

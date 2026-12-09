@@ -57,7 +57,7 @@ The module for the physical rooms: buildings, rooms with a number of seats and t
 
     **What users call it:** room module, rooms and buildings
 
-    **Not to be confused with [Room management](../../manual_user/area_modules/Course_Planner_Rooms.md):** The Rooms module is the switch with the maintenance in the administration, room management the read-only view of it in the Course Planner.
+    **Not to be confused with [Rooms](../../manual_user/area_modules/Course_Planner_Rooms.md):** The Rooms module is the switch in the administration under which buildings and rooms are maintained. The Rooms entry in the Course Planner is the read-only view of them.
 
     [Read in the manual](../administration/Modules_Rooms.md) · [Ask Sophia](?sophia=What%20is%20%22Rooms%22%20in%20OpenOlat%20and%20how%20do%20I%20set%20it%20up%3F)
 
@@ -109,13 +109,13 @@ The installation is running. Now the things that did not matter at the start pay
 
 - **Catalog:** [Launcher](../administration/Modules_Catalog_2.0.md), [Web catalog](../../manual_user/area_modules/catalog2.0_web.md). More on the page [Catalog 2.0: Overview](../../manual_user/area_modules/catalog2.0/index.md).
 - **Rooms:** [Building](../administration/Modules_Rooms.md), [Room scheduling](../../manual_user/area_modules/Course_Planner_Rooms.md).
-- **Course Planner:** [Product](../../manual_user/area_modules/Course_Planner_Products.md), [Element type](../administration/Modules_Course_Planner.md), [Course template](../../manual_user/area_modules/Course_Planner_Implementations.md), [Reports](../../manual_user/area_modules/Course_Planner_Reports/index.md). More on the page [Module Course Planner](../administration/Modules_Course_Planner.md).
+- **Course Planner:** [Product](../../manual_user/area_modules/Course_Planner_Products.md), [Element type](../administration/Modules_Course_Planner.md), [Course template](../../manual_user/area_modules/Course_Planner_Implementations.md), [Reports](../../manual_user/area_modules/Course_Planner_Reports/index.md) and more. More on the page [Module Course Planner](../administration/Modules_Course_Planner.md).
 
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
 [Catalog 2.0: Overview >](../../manual_user/area_modules/catalog2.0/index.md)<br>
-[Course Planner: Room management >](../../manual_user/area_modules/Course_Planner_Rooms.md)<br>
+[Course Planner: Rooms >](../../manual_user/area_modules/Course_Planner_Rooms.md)<br>
 [Module Rooms >](../administration/Modules_Rooms.md)<br>
 [Course Planner: Overview >](../../manual_user/area_modules/Course_Planner/index.md)<br>
 [Module Course Planner >](../administration/Modules_Course_Planner.md)<br>

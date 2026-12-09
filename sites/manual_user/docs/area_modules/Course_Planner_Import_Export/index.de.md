@@ -30,7 +30,7 @@ Wie Konten und Mitgliedschaften zusammenhängen und was der Import mit ihnen tut
 Den Import-Assistenten starten Sie auf dem Course-Planner-Dashboard über das Mehr-Menü (⋮) oben rechts:<br>
 `Course Planner > Mehr-Menü (⋮) > Importieren`
 
-![Eintrag Importieren im Mehr-Menü oben rechts](../assets/course_planner_import_v1_de.png){ class="shadow lightbox" title="Startseite des Course Planners" }
+![Eintrag Importieren im Mehr-Menü oben rechts](../assets/course_planner_import_v1_de.png){ class="shadow lightbox" title="Einstiegsseite des Course Planners" }
 
 [zum Seitenanfang ^](#import_export)
 
@@ -63,9 +63,9 @@ Ein Export auf Ebene der Durchführung enthält immer alle zugehörigen Angaben 
 ##### Navigation unter Mitglieder
 ![Aktion Export im Menü der drei Punkte oben rechts einer Durchführung](../assets/course_planner_export_mitglieder_v1_de.png){ class="shadow lightbox" title="Tab Mitglieder einer Durchführung" }
 
-Der Dateiname der exportierten Excel-Datei folgt dem Muster "CPL_Produkte_\<Datum und Zeit\>".
-
 ### Aufbau der Excel-Datei {: #export_file_structure}
+
+Der Dateiname der exportierten Excel-Datei folgt dem Muster "CPL_Produkte_\<Datum und Zeit\>".
 
 Die exportierte Excel-Datei enthält bis zu vier Sheets mit Daten:
 
@@ -156,7 +156,7 @@ Die vollständige Liste aller Fehler- und Warnungscodes finden Sie in der [Impor
 
 Bevor der Import etwas anlegt oder ändert, prüfen Sie den Inhalt der Datei Sheet für Sheet. Die Schritte 2 bis 5 zeigen je ein Sheet mit dem Importstatus jeder Zeile, in dieser Reihenfolge: "Produkte", "Durchführungen", "Konten" und "Mitgliedschaft". Zeilen, die Sie nicht importieren wollen, schliessen Sie über die Checkbox "Ignoriert" aus.
 
-#### Schritt 1: Datei auswählen {: #step1}
+### Schritt 1: Datei auswählen {: #step1}
 
 Laden Sie im Feld "Datei auswählen" die Excel-Datei mit den zu importierenden Daten hoch.
 
@@ -170,7 +170,7 @@ Als Muster für den Aufbau der Datei steht darüber unter "Importbeispiel" über
 
     Ausserdem braucht die Datei mindestens vier Sheets. Hat sie weniger, meldet der Assistent: "Die Excel-Datei scheint nicht den Anforderungen für den Import eines Produkts zu entsprechen."
 
-#### Schritt 2: Produkte überprüfen {: #step2}
+### Schritt 2: Produkte überprüfen {: #step2}
 
 Die Tabelle zeigt alle Produkte aus der Excel-Datei mit ihrem Importstatus: "Keine Änderungen", "Geändert" oder "Neu". Über vordefinierte Filter ("Alle", "Geändert", "Neu", "Ignoriert", "Mit Fehlern", "Mit Warnungen", "Mit Änderungen") lässt sich die Liste einschränken.
 
@@ -178,7 +178,7 @@ Enthält eine Zeile einen Fehler, wird sie automatisch vom Import ausgeschlossen
 
 ![Filter von Alle bis Mit Änderungen und ein neues Produkt mit Fehler beim ORG - Kennzeichen, automatisch als Ignoriert markiert](../assets/course_planner_import_products_v2_de.png){ class="shadow lightbox" title="Schritt Produkte überprüfen des Import-Assistenten · 2026.10.07" }
 
-#### Schritt 3: Durchführungen überprüfen {: #step3}
+### Schritt 3: Durchführungen überprüfen {: #step3}
 
 Analog zu Schritt 2, hier für die Durchführungsstruktur (Elemente, Templates, Kurse, Termine). Ein zusätzlicher Filter "Objekttyp" erlaubt das Einschränken nach Art des Objekts [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9210)" }](https://track.frentix.com/issue/OO-9210){:target="_blank"}.
 
@@ -192,7 +192,7 @@ Ist das Modul "Termine / Absenzen" auf der Instanz deaktiviert, werden Termine b
 
 ![Fehlermeldung zu 38 Elementen, Zeilen mit Fehlersymbolen automatisch als Ignoriert markiert](../assets/course_planner_import_implementations_v2_de.png){ class="shadow lightbox" title="Schritt Durchführungen überprüfen des Import-Assistenten · 2026.10.07" }
 
-#### Schritt 4: Benutzer:innen überprüfen {: #step4}
+### Schritt 4: Benutzer:innen überprüfen {: #step4}
 
 Die Tabelle zeigt die Konten aus dem Sheet "Konten" mit Anmeldename, Vor- und Nachname, E-Mail, ORG - Kennzeichen und Kontoablauf. Der Import legt nur neue Konten an und ändert bestehende nicht, siehe [Konten und Mitgliedschaften](#accounts_memberships). Die Filter beschränken sich deshalb auf "Alle", "Neu", "Ignoriert", "Mit Fehlern" und "Mit Warnungen".
 
@@ -202,7 +202,7 @@ Die Tabelle zeigt die Konten aus dem Sheet "Konten" mit Anmeldename, Vor- und Na
 
 ![Spalten von Anmeldename bis Kontoablauf und ein bestehendes Konto mit Importstatus Keine Änderungen und einer Warnung beim Kontoablauf](../assets/course_planner_import_users_v2_de.png){ class="shadow lightbox" title="Schritt Benutzer:innen überprüfen des Import-Assistenten · 2026.10.07" }
 
-#### Schritt 5: Mitgliedschaften überprüfen {: #step5}
+### Schritt 5: Mitgliedschaften überprüfen {: #step5}
 
 Die Tabelle zeigt die Mitgliedschaften aus dem Sheet "Mitgliedschaft" mit den Kennzeichen von Produkt, Durchführung und Element, der Rolle und dem Anmeldenamen. Der Import fügt nur neue Mitgliedschaften hinzu; bestehende ändert oder entfernt er nicht. Die Filter beschränken sich auf "Alle", "Neu", "Ignoriert" und "Mit Fehlern", und die Spalte mit dem Fehlersymbol zählt nur Fehler.
 
@@ -218,7 +218,7 @@ Die Tabelle zeigt die Mitgliedschaften aus dem Sheet "Mitgliedschaft" mit den Ke
 [Import/Export: Referenz >](../Course_Planner_Import_Export_Reference.de.md)<br>
 [Module: Übersicht (Administrationshandbuch) >](../../../manual_admin/administration/Modules/index.de.md)<br>
 [Modul Räume (Administrationshandbuch) >](../../../manual_admin/administration/Modules_Rooms.de.md)<br>
-[Course Planner: Raumverwaltung >](../Course_Planner_Rooms.de.md)<br>
+[Course Planner: Räume >](../Course_Planner_Rooms.de.md)<br>
 [E-Mail Einstellungen (Administrationshandbuch) >](../../../manual_admin/administration/E-Mail_Settings.de.md)
 
 **Weiterführend**<br>

@@ -1,7 +1,7 @@
 # Coaching - Order management {: #order_management}
 
 
-![Marked entry Order management under Administration leads to the management of the correctors, their grading assignments and the open coach assignments.](assets/coaching_order_management1_v1_de.png){ class="shadow lightbox" title="Coaching start page" }
+![The entry Order management in the group Administration on the Coaching entry page leads to the management of the correctors, their grading assignments and the open coach assignments](assets/coaching_order_management1_v2_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.12.09" }
 
 If several people correct tests by hand, or if participants are distributed among coaches, the Order management keeps track of who still has what to do. The menu combines two areas: the correction workflow for the manual assessment of OpenOlat tests, and the open assignments of coaches to participants.
 

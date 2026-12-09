@@ -1,6 +1,6 @@
 # Course Planner: Overview [:octicons-tag-16:{ title="from Release 20.0 (OO-7834)" }](https://track.frentix.com/issue/OO-7834){:target="_blank"} {: #course_planner}
 
-The section [Start page and areas](#start_page) shows what each button on the start page is for and where it is described.
+The section [Navigation of the entry page](#start_page) shows what each entry on the entry page is for and where it is described.
 
 
 ## Profile
@@ -11,44 +11,62 @@ Available since | Release 13.0 (2018)
 Redesign | Release 20.0 (OO-7834)
 
 
-## Start page and areas [:octicons-tag-16:{ title="from Release 21.0 (OO-9418)" }](https://track.frentix.com/issue/OO-9418){:target="_blank"} {: #start_page}
+## Navigation of the entry page [:octicons-tag-16:{ title="from Release 21.2 (OO-10039)" }](https://track.frentix.com/issue/OO-10039){:target="_blank"} {: #start_page}
 
-When you open the Course Planner, you are taken to its start page. At the top are the search and the buttons to the functions, divided into the three areas "Products", "Productivity" and "Tools". Below, the "Overview" section shows widgets on implementations, events and to-dos.
+When you open the Course Planner, its entry page shows you at a glance where to go for your planning work. At the top, next to the title, is the search field "What do you want to plan?". Below it, the navigation arranges the entries in the three groups "Products & implementations", "Oversight" and "Accreditation". In the expanded display, a short sentence under each entry says what lies behind it. Below the navigation follow widgets, for example on implementations, events and to-dos.
 
-![The Course Planner start page with the access buttons in the three areas Products, Productivity and Tools and the Implementations and To-do widgets in the Overview section](../assets/course_planner_overview_v5_en.png){ class="shadow lightbox" title="Start page of the Course Planner" }
+![The Course Planner entry page with the groups Products & implementations, Oversight and Accreditation, below it the Implementations, Events and To-do widgets](../assets/course_planner_overview_v6_en.png){ class="shadow lightbox" title="Entry page of the Course Planner · 2026.12.09" }
 
-If you are looking for a function, the overview tells you in one sentence what it is for and takes you to its description with the link. The tables follow the start page: each table corresponds to one area, with its title from the user interface and in the same order. Which buttons you see depends on your role and on which modules the system administration has switched on.
+Until Release 21.1, the same destinations were buttons in the areas "Products", "Productivity" and "Tools". "To-dos" and "Reports" from "Productivity" are in the group "Oversight". From "Tools", the entry "Rooms", which was called "Room management", is also there, and the certification programs are in the group "Accreditation".
 
-**Products**
+You only see the entries that match your roles and the switched-on modules. A group without a matching entry is missing entirely. This is why the entry page looks different for colleagues with other roles. The tables below list all entries in the order of the user interface, each with a sentence on what it is for and the link to its description.
 
-| Button | What for |
+**Products & implementations: the educational offerings, their implementations, events and people**
+
+| Entry | What for |
 |---|---|
-| [Products](../Course_Planner_Products.md) | Create and manage educational products. A product is a learning offer that you offer in one or more implementations. |
+| [Products](../Course_Planner_Products.md) | Create and manage educational products. A product is a learning offer that you run in one or more implementations. |
 | [Implementations](../Course_Planner_Implementations.md) | Create and manage the implementations of all products. Each implementation takes place at its own time and with its own participants. |
 | [Events](../Course_Planner_Events.md) | View and plan the events of your implementations, for example the course days of a module. |
+| People [:octicons-tag-16:{ title="from Release 21.2 (OO-9985)" }](https://track.frentix.com/issue/OO-9985){:target="_blank"} | All people who hold a role in the implementations of your products, in one place. |
 
-**Productivity**
+**Oversight: the tools you use to follow the planning**
 
-| Button | What for |
+| Entry | What for |
 |---|---|
 | [To-dos](../Course_Planner_Todos.md) | Track the to-dos of all elements in one place, for example those assigned to you and the overdue ones. |
+| [Rooms](../Course_Planner_Rooms.md) | Read the room scheduling and the rooms of your organisation, for example which rooms are booked for events and where bookings overlap. System administrators maintain rooms and buildings in the system administration under `Administration > Modules > Rooms`. |
 | [Reports](../Course_Planner_Reports/index.md) | Generate Excel reports on the booking orders of your products and implementations from templates. |
 
-**Tools**
+**Accreditation: the programs that lead to a certificate**
 
-| Button | What for |
+| Entry | What for |
 |---|---|
 | [Certification programs](../Course_Planner_Certification_Programs.md) | Award a certificate for attending an implementation or several courses and manage the recertification of the members. |
-| [Room management](../Course_Planner_Rooms.md) | Read the room scheduling and the rooms of your organisation, for example which rooms are booked for events and where bookings overlap. System administrators maintain rooms and buildings in the system administration under `Administration > Modules > Rooms`. |
 
-The following two functions are located outside the three areas. Their table therefore has a title that the user interface does not show.
+The entries depend on a module or a role. Only the entry "To-dos" is always shown on the entry page.
 
-**Further functions of the start page**
+* **Products** and **Implementations**: You are a course planner, administrator, principal, product owner or element owner.
+* **Events**: The module Events and absences is switched on, and you have one of the roles for products and implementations.
+* **People** and **Reports**: You are a course planner, administrator, principal or product owner.
+* **Rooms**: The module Rooms is switched on, and you are a course planner or administrator.
+* **Certification programs**: You are a course planner, administrator, principal or certification program owner.
+
+The following two functions are located outside the navigation.
+
+**Further functions of the entry page**
 
 | Function | What for |
 |---|---|
-| [Search and overview](../Course_Planner_Dashboard.md) | Search for implementations, courses and events and adapt the widgets in the "Overview" section to your needs. |
-| [Import](../Course_Planner_Import_Export/index.md) | Read in products, implementations and memberships from an Excel file, via the entry "Import" in the more menu (⋮) at the top right. You start the export in the lists "Products", "Implementations" and "Events". |
+| [Search and dashboard](../Course_Planner_Dashboard.md) | Search for implementations, courses and events and adapt the widgets below the navigation to your needs. |
+| [Import](../Course_Planner_Import_Export/index.md) | Read in products, implementations, users and memberships from an Excel file, via the entry "Import" in the more menu (⋮) at the top right. Course planners and administrators see the more menu. You start the export in the lists "Products", "Implementations" and "Events". |
+
+### Expand or collapse the display {: #start_page_display}
+
+The sentences under the entries help while you get to know the entry page. Once you know the entries, collapse the navigation to a compact list with icon and title; the group headings remain. The widgets then move further up.<br>
+The "Collapse" button at the bottom of the navigation switches to the compact display, the "Expand" button brings the sentences back. OpenOlat remembers your choice for this entry page, also for the next login. The entry page of Coaching remembers its display separately.
+
+On a narrow screen, for example on a mobile phone, the "Menu" button takes the place of the navigation. It opens the entries as a list, without group titles and without sentences.
 
 [To the top of the page ^](#course_planner)
 
@@ -205,14 +223,14 @@ Legend: :material-check: access or action available · :material-cancel: no acce
 | Access to the Course Planner | :material-check: | :material-check: | :material-check: | :material-check: | :material-check: | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
 | Product (active) | Create, Read, Edit, Delete | Create, Read, Edit, Delete | Read, Edit | Read | Read | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
 | Product (deleted) | Read | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
-| Implementation | Create, Read, Edit, Delete | Create, Read, Edit, Delete | Create, Read, Edit, Delete | Read | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
+| Implementation | Create, Read, Edit, Delete | Create, Read, Edit, Delete | Create, Read, Edit, Delete | Read | Read (only the implementation of their own element) | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
 | Element | Create, Read, Edit, Delete | Create, Read, Edit, Delete | Create, Read, Edit, Delete | Read | Read, Edit | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
 | Event | Create, Read, Edit, Delete | Create, Read, Edit, Delete | Create, Read, Edit, Delete | Read | Create, Read, Edit, Delete | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
 | Template | Add, Read, Instantiate, Remove | Add, Read, Instantiate, Remove | Add, Read, Instantiate, Remove | Read | Add, Read, Instantiate, Remove | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
 | Course | Add, Read, Remove | Add, Read, Remove | Add, Read, Remove | Read | Add, Read, Remove | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
 | To-do | Create, Read, Edit, Delete | Create, Read, Edit, Delete | Create, Read, Edit, Delete | Read | Create, Read, Edit, Delete | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
 | To-do (assigned or delegated) | :material-check: | :material-check: | :material-check: | :material-cancel: | :material-check: | :material-check: | :material-cancel: | :material-cancel: | :material-cancel: |
-| Room management [:octicons-tag-16:{ title="from Release 21.0.3 (OO-9721)" }](https://track.frentix.com/issue/OO-9721){:target="_blank"} | Read | Read | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
+| Rooms [:octicons-tag-16:{ title="from Release 21.0.3 (OO-9721)" }](https://track.frentix.com/issue/OO-9721){:target="_blank"} | Read | Read | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
 
 !!! info "Course and group roles in the Course Planner"
     Course owner, Master coach, Coach and Participant are course or group roles. They have no management rights in the Course Planner itself; their tasks lie in running the course. One exception are to-dos: course owners can be assigned to a to-do or entered as a delegated person. In the personal to-do list they then change its status; all other details are edited by the roles with editing rights in the Course Planner.
@@ -223,7 +241,7 @@ Legend: :material-check: access or action available · :material-cancel: no acce
 
 ## Where can I find the Course Planner? {: #access}
 
-If you have the role and rights of a course planner, you will find the Course Planner in the main navigation.
+If you have one of the roles from the section [Who can use the Course Planner?](#users), you will find the Course Planner in the main navigation.
 
 !!! tip "Requirement"
 

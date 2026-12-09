@@ -9,7 +9,7 @@ Name | Rooms
 ---------|----------
 Available since | Release 21.0 (OO-9460)
 Default setting | disabled
-Controls | Buildings, rooms and room bookings for events in the Course Planner: [Course Planner: Room management](../../manual_user/area_modules/Course_Planner_Rooms.md)
+Controls | Buildings, rooms and room bookings for events in the Course Planner: [Course Planner: Rooms](../../manual_user/area_modules/Course_Planner_Rooms.md)
 Specialty / Note | On instances operated by frentix, the default setting may differ.
 
 ## Activate the module {: #activation}
@@ -17,7 +17,7 @@ Specialty / Note | On instances operated by frentix, the default setting may dif
 System administrators switch on the module in the system administration:<br>
 `Administration > Modules > Rooms > Settings`
 
-Use the switch Module "Rooms" to switch on the module. Then the tabs "Room Scheduling", "Rooms" and "Buildings" appear, as well as the read-only "Room management" under "Tools" in the Course Planner.
+Use the switch Module "Rooms" to switch on the module. Then the tabs "Room Scheduling", "Rooms" and "Buildings" appear, as well as the read-only "Rooms" area in the group "Oversight" in the Course Planner.
 
 !!! info "Events without rooms"
     If the module is switched off, these views are hidden and no rooms can be booked for events.
@@ -26,7 +26,7 @@ Use the switch Module "Rooms" to switch on the module. Then the tabs "Room Sched
 
 The section "Module dependencies" shows the state of the two modules that room bookings need: "Course Planner" and "Events / Absences". Rooms are booked for events in the Course Planner, and these events are provided by the module "Events / Absences". The room selection only appears for events that belong to an implementation or an element in the Course Planner. For each module it says "Enabled" or "Disabled". For the Course Planner it also says which roles reach the site "Course Planner" in the main navigation, for example "Course planners, product and element owners, certification program owners". You set these roles under: [Customizing: Sites >](Customizing_Sites.md#sites)
 
-If one of the two modules is disabled, no room bookings arise there. Room management stays usable, but the room scheduling then lists no bookings from that module.
+If one of the two modules is disabled, no room bookings arise there. Buildings and rooms can still be maintained, but the room scheduling then lists no bookings from that module.
 
 
 ## Buildings [:octicons-tag-16:{ title="from Release 21.0 (OO-9522)" }](https://track.frentix.com/issue/OO-9522){:target="_blank"} {: #buildings}
@@ -74,7 +74,7 @@ In the tab "Rooms" you create the individual rooms and assign them to a building
 
 In the room list you see for each room, among other things, the "Next event" and the "Occupancy rate" (utilisation of the current month). An icon opens the "Calendar" of the room with its occupancy, and "Details" opens the preview of the room with location and map. In addition to the table view, a calendar view is available.
 
-A click on a calendar entry opens the "Booking" window with the details of the room booking. It is available in every calendar view of the room management, including the calendar of a single room row. [:octicons-tag-16:{ title="from Release 21.0.3 (OO-9715)" }](https://track.frentix.com/issue/OO-9715){:target="_blank"} What the window contains is described in the section [View a booking in the calendar >](../../manual_user/area_modules/Course_Planner_Rooms.md#booking_callout).
+A click on a calendar entry opens the "Booking" window with the details of the room booking. It is available in every calendar view of the room scheduling and the room list, here as in the Course Planner, including the calendar of a single room row. [:octicons-tag-16:{ title="from Release 21.0.3 (OO-9715)" }](https://track.frentix.com/issue/OO-9715){:target="_blank"} What the window contains is described in the section [View a booking in the calendar >](../../manual_user/area_modules/Course_Planner_Rooms.md#booking_callout).
 
 As with the building, a room has the status "Active", "Inactive" or "Deleted". An inactive room can no longer be booked; bookings that have already been made remain valid. A room cannot be deleted as long as it still has active bookings.
 
@@ -112,7 +112,9 @@ You find the room scheduling in the system administration under:<br>
 
 The tab "Room Scheduling" bundles all room bookings as an overview. Filters and a calendar view are available.
 
-Course planners reach the same view in the Course Planner under `Course Planner > Tools > Room management`. It differs only in the note that appears above the table here. The warnings, the filters, the expandable detail view of a booking and the "Booking" window in the calendar view are described there: [Room Scheduling in the Course Planner: details >](../../manual_user/area_modules/Course_Planner_Rooms.md#room_scheduling)
+Course planners and administrators reach the same view in the Course Planner via the entry "Rooms" in the group "Oversight":<br>
+`Course Planner > Rooms`<br>
+It differs only in the note "Here you can view all room bookings.", which appears above the table in the system administration only. The warnings, the filters, the expandable detail view of a booking and the "Booking" window in the calendar view are described there: [Room Scheduling in the Course Planner: details >](../../manual_user/area_modules/Course_Planner_Rooms.md#room_scheduling)
 
 
 ---
@@ -120,7 +122,7 @@ Course planners reach the same view in the Course Planner under `Course Planner 
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Course Planner: Room management >](../../manual_user/area_modules/Course_Planner_Rooms.md)<br>
+[Course Planner: Rooms >](../../manual_user/area_modules/Course_Planner_Rooms.md)<br>
 [Customizing: Sites >](Customizing_Sites.md)
 
 **Further reading**<br>

@@ -1,25 +1,24 @@
 # Course Planner: Dashboard [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9173)" }](https://track.frentix.com/issue/OO-9173){:target="_blank"} {: #dashboard}
 
-When you open the Course Planner, you are taken directly to the Dashboard. It shows the implementations relevant to you, your upcoming events, and other key figures at a glance, without you first having to switch to the individual areas. The arrangement and selection of widgets (tiles) can be personalized, so each person sees the information that matters to them first.
+When you open the Course Planner, you are taken directly to its entry page. Its lower part, the Dashboard, uses widgets to show the implementations relevant to you, your upcoming events, and other key figures at a glance, without you first having to switch to the individual areas. The arrangement and selection of widgets (tiles) can be personalized, so each person sees the information that matters to them first.
 
-The overview shows, for example:
+From top to bottom, the entry page is structured as follows:
 
-- upcoming events,
-- the buttons for accessing the areas/functions described below,
-- as well as the search.
+- next to the title the search field "What do you want to plan?",
+- the navigation with the entries to the functions, in the groups "Products & implementations", "Oversight" and "Accreditation", described under [Navigation of the entry page](Course_Planner/index.md#start_page) and [Expand or collapse the display](Course_Planner/index.md#start_page_display),
+- the widgets, for example on implementations, events and to-dos,
+- at the end the button ["Edit overview"](#overview_customize).
 
-![The Course Planner dashboard with search, the access buttons in three areas and the Implementations and To-do widgets with their key figures](assets/course_planner_overview_v5_en.png){ class="shadow lightbox" title="Dashboard of the Course Planner" }
+![The Course Planner dashboard with the search next to the title, the navigation of the entry page and the Implementations, Events and To-do widgets with their key figures](assets/course_planner_overview_v6_en.png){ class="shadow lightbox" title="Entry page of the Course Planner · 2026.12.09" }
 
 Course planners and administrators also see the more menu (⋮) at the top right with the entry "Import". It starts the [import wizard](Course_Planner_Import_Export/index.md#import_wizard), which reads products, implementations, users and memberships from an Excel file.
 
 Use the search field to find implementations, courses and events.<br>
 As with other searches, you narrow down the search result with filters.
 
-![The search result with the open Status filter from Preparation to Deleted](assets/course_planner_search_v1_de.png){ class="shadow lightbox" title="Search result in the Course Planner" }
+![Search result with the search field shown bright and the highlighted Status filter that offers the statuses from Preparation to Deleted](assets/course_planner_search_v2_en.png){ class="shadow lightbox" title="Search result in the Course Planner · 2026.12.09" }
 
-Below the buttons and the search, the overview page shows an area with widgets (tiles) in a responsive layout: depending on the screen width, the arrangement of the tiles adjusts automatically.
-
-A separator area labelled "Overview" [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9305)" }](https://track.frentix.com/issue/OO-9305){:target="_blank"} visually separates this widget area from the buttons above it.
+Below the navigation are the widgets. Depending on the screen width, OpenOlat arranges them differently.
 
 [To the top of the page ^](#dashboard)
 
@@ -41,7 +40,7 @@ Use the "Show all" button [:octicons-tag-16:{ title="from Release 20.3.0 (OO-924
 
 ## Events widget [:octicons-tag-16:{ title="from Release 20.3 (OO-8865)" }](https://track.frentix.com/issue/OO-8865){:target="_blank"} {: #widget_events}
 
-The widget "Events" shows the events of the current week from the selected day. It only appears if the module "Event & absence management" is active system-wide.
+The widget "Events" shows the events of the current week from the selected day. It only appears if the module "Events and absences" is switched on system-wide.
 
 Displayed are events from products for which you are administrator, absence manager, owner or coach.
 
@@ -98,12 +97,12 @@ The button "Edit overview" is below the widgets. Use it to rearrange the tiles, 
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Course Planner: Overview >](../area_modules/Course_Planner/index.md)<br>
 [Course Planner: Import / Export >](../area_modules/Course_Planner_Import_Export/index.md)<br>
 [Coaching - Overview >](../area_modules/Coaching/index.md)<br>
 [Overview pages and widgets >](../basic_concepts/Dashboard_Concept.md)
 
 **Further reading**<br>
-[Course Planner: Overview >](../area_modules/Course_Planner/index.md)<br>
 [Course Planner: Products >](../area_modules/Course_Planner_Products.md)<br>
 [Course Planner: Implementations >](../area_modules/Course_Planner_Implementations.md)<br>
 [Course Planner: Events >](../area_modules/Course_Planner_Events.md)<br>

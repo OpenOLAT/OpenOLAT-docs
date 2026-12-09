@@ -1,11 +1,11 @@
-# Course Planner: Room management [:octicons-tag-16:{ title="from Release 21.0 (OO-9570)" }](https://track.frentix.com/issue/OO-9570){:target="_blank"} {: #course_planner_rooms}
+# Course Planner: Rooms [:octicons-tag-16:{ title="from Release 21.0 (OO-9570)" }](https://track.frentix.com/issue/OO-9570){:target="_blank"} {: #course_planner_rooms}
 
 
-## What's the purpose of Room management in the Course Planner? {: #purpose}
+## What's the purpose of the "Rooms" area in the Course Planner? {: #purpose}
 
-You see at a glance which rooms are booked for the events of your courses and where bookings overlap.
+You see at a glance which rooms are booked for the events of your implementations and where bookings overlap.
 
-The "Room management" area shows you the room scheduling and the rooms your organisation is responsible for. The information is available to you for reading in the Course Planner, without visiting the system administration.
+The "Rooms" area shows you the room scheduling and the rooms your organisation is responsible for. The information is available to you for reading in the Course Planner. You do not need access to the system administration for this.
 
 [To the top of the page ^](#course_planner_rooms)
 
@@ -13,7 +13,7 @@ The "Room management" area shows you the room scheduling and the rooms your orga
 
 ## Who has access? [:octicons-tag-16:{ title="from Release 21.0.3 (OO-9721)" }](https://track.frentix.com/issue/OO-9721){:target="_blank"} {: #access_roles}
 
-Room management in the Course Planner is available to two roles:
+The "Rooms" area in the Course Planner is available to two roles:
 
 * Administrator
 * Course planner
@@ -26,14 +26,16 @@ Both roles read the information. System administrators create and change rooms a
 
 ---
 
-## Where can I find Room management? {: #access}
+## Where can I find the "Rooms" area? {: #access}
 
-You will find Room management in the Course Planner under<br>
-`Course Planner > Tools > Room management`
+You will find the "Rooms" area on the entry page of the Course Planner in the group "Oversight":<br>
+`Course Planner > Rooms` [:octicons-tag-16:{ title="from Release 21.2 (OO-10039)" }](https://track.frentix.com/issue/OO-10039){:target="_blank"}
+
+Until Release 21.1, the entry was called "Room management" and was located in the "Tools" area.
 
 !!! tip "Requirement"
 
-    Room management is only available if a system administrator has activated the module "Rooms". If the area is not available, please contact your system administrator or the support of your OpenOlat instance.
+    The "Rooms" area is only available if a system administrator has switched on the module "Rooms". If the area is not available, please contact your system administrator or the support of your OpenOlat instance.
 
 [To the top of the page ^](#course_planner_rooms)
 
@@ -49,7 +51,7 @@ Above the table you select the period of the display: "Today and upcoming", "Las
 
 Use the pre-defined tabs "All", "Today", "Upcoming" and "With warnings" as well as the filters by building and room to narrow down the display. A full-text search is also available. Above the table on the right you switch between table and calendar; the calendar offers the views "Month", "Week", "Day" and "Year". The switch appears as soon as the display holds at least one booking. Via "Open in Course Planner" you jump from a booking to the corresponding event in the Course Planner; the event opens in a new browser tab. [:octicons-tag-16:{ title="from Release 21.0.2 (OO-9641)" }](https://track.frentix.com/issue/OO-9641){:target="_blank"}
 
-![The room bookings with Date, From, To, Reference, Description, Building, Event, #Participants and #Seats, warnings as a triangle at the start of the row](assets/course_planner_rooms_scheduling_table_v3_en.png){ class="shadow lightbox" title="Room scheduling of Room management · 2026.09.30" }
+![The room bookings of the last 3 months with Date, From, To, Reference, Description, Building, Event, #Participants and #Seats, warnings as a triangle at the start of the row](assets/course_planner_rooms_scheduling_table_v4_en.png){ class="shadow lightbox" title="Room scheduling in the Rooms area · 2026.12.09" }
 
 ### Details of a booking {: #booking_details}
 
@@ -65,7 +67,7 @@ A click on a booking in the calendar shows you which event occupies the room.
 
 In the calendar, every booking appears as a calendar entry labelled with the reference of the room and the title of the event, preceded by the time. Its colour is the colour of the building. A click on the calendar entry opens the "Booking" window with the reference of the room and, if recorded, its description, the title of the event with its reference, the date and the time. Via "Open in Course Planner" you reach the event in the Course Planner.
 
-The window is available in every calendar view of the room management: in the room scheduling, in the room list and in the calendar of a single room row. In the table view, the expanded row leads to the [details of a booking](#booking_details) instead.
+The window is available in every calendar view of the "Rooms" area: in the room scheduling, in the room list and in the calendar of a single room row. In the table view, the expanded row leads to the [details of a booking](#booking_details) instead.
 
 ![The Booking window shows the room, the event with its reference, the date and the time of the clicked booking, plus the Open in Course Planner action](assets/course_planner_rooms_scheduling_callout_v4_en.png){ width="354" class="shadow lightbox" title="Month view in the calendar of the room scheduling · 2026.10.30" }
 
@@ -95,11 +97,11 @@ For each room you see, among other things, the building, the "Occupancy rate" (u
 
 In the calendar of a single room row, too, a click on a booking opens the ["Booking" window](#booking_callout).
 
-![A room with Reference, Description, Status, #Seats, Building, Occupancy rate and Next event, plus a calendar and a details icon](assets/course_planner_rooms_list_v2_en.png){ class="shadow lightbox" title="Rooms in Room management · 2026.09.30" }
+![The rooms with Reference, Description, Status, #Seats, Building, Occupancy rate and Next event, each with a calendar and a details icon](assets/course_planner_rooms_list_v3_en.png){ class="shadow lightbox" title="List of rooms in the Rooms area · 2026.12.09" }
 
 !!! info "Deleted rooms in the system administration"
 
-    Room management of the Course Planner holds the active and the inactive rooms. Deleted rooms appear in the system administration under:<br>
+    The "Rooms" area of the Course Planner holds the active and the inactive rooms. Deleted rooms appear in the system administration under:<br>
     `Administration > Modules > Rooms > Rooms`<br>
     There, the "Deleted" tab lists the deleted rooms.
 

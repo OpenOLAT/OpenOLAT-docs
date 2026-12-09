@@ -1,6 +1,6 @@
 # Course Planner: Durchführungen [:octicons-tag-16:{ title="ab Release 20.0 (OO-7834)" }](https://track.frentix.com/issue/OO-7834){:target="_blank"} {: #implementations}
 
-![Der Einstieg zu den Durchführungen im Bereich Produkte, daneben Produkte und Termine, rechts Produktivität mit To-dos und Reports, darunter Tools mit Zertifikatsprogrammen und Raumverwaltung](assets/course_planner_implementations_v6_de.png){ class="shadow lightbox" title="Startseite des Course Planners · 2026.10.21" }
+![Der Eintrag Durchführungen in der Gruppe Produkte & Durchführungen der Einstiegsseite des Course Planners führt zur Liste aller Durchführungen](assets/course_planner_implementations_v7_de.png){ class="shadow lightbox" title="Einstiegsseite des Course Planners · 2026.12.09" }
 
 
 ## Was ist eine Durchführung? {: #definition}
@@ -37,7 +37,7 @@ Was Teilnehmende auf der Infoseite tun, beschreibt [Allgemeine Funktionen: Infos
 
 ## Die Liste der Durchführungen {: #listing}
 
-Haben Sie in der Übersicht des Course Planners den Button "Durchführungen" gewählt, gelangen Sie zu einer Liste der Durchführungen aller Produkte. Die Spalte "Produkt" zeigt, zu welchem Produkt eine Durchführung gehört.
+Haben Sie auf der Einstiegsseite des Course Planners den Eintrag "Durchführungen" gewählt, gelangen Sie zu einer Liste der Durchführungen aller Produkte. Die Spalte "Produkt" zeigt, zu welchem Produkt eine Durchführung gehört.
 
 Die Liste öffnet mit dem Tab "Relevant". Der Tab "Ausstehende Mitgliedschaften" zeigt die Durchführungen mit ausstehenden Mitgliedschaften, die Tabs "Vorbereitung", "Provisorisch", "Bestätigt", "Abgebrochen" und "Beendet" je einen Status und der Tab "Alle" die ganze Liste. Mit Filtern wie "Produkt", "Typ", "Durchführungszeitraum" oder "Belegungsstatus" grenzen Sie die Auswahl weiter ein.
 
@@ -588,7 +588,7 @@ Sie schalten die Absenzen in den Einstellungen der Durchführung ein:<br>
 
 Die Reports in diesem Tab beziehen sich auf die geöffnete Durchführung. Den Tab "Reports" hat nur die Durchführung selbst, auf der obersten Ebene. Haben Sie ein Element darunter geöffnet, etwa ein Modul, wechseln Sie für die Reports mit [Gehe zu…](#navigation) zur Durchführung. [:octicons-tag-16:{ title="ab Release 21.2 (OO-10111)" }](https://track.frentix.com/issue/OO-10111){:target="_blank"}
 
-Die Reports, die Sie auf der Startseite des Course Planners mit dem Button [Reports](../../manual_user/area_modules/Course_Planner_Reports/index.de.md) erstellen, umfassen dagegen alle Durchführungen. Die Spalten der Excel-Dateien und das Vorgehen sind bei beiden gleich.
+Die Reports, die Sie auf der Einstiegsseite des Course Planners mit dem Eintrag [Reports](../../manual_user/area_modules/Course_Planner_Reports/index.de.md) erstellen, umfassen dagegen alle Durchführungen. Die Spalten der Excel-Dateien und das Vorgehen sind bei beiden gleich.
 
 ![Die Reportvorlagen mit der Spalte Ausführen und darunter ein generierter Report als Excel-Datei mit Info, Kopieren nach, Löschen und Herunterladen](assets/course_planner_implementations_tab_reports1_v2_de.png){ class="shadow lightbox" title="Tab Reports einer Durchführung · 2026.09.30" }
 
@@ -719,7 +719,7 @@ Haben Sie eine Durchführung bereits angezeigt, finden Sie die Option zum Lösch
 [Course Planner: Reports >](../../manual_user/area_modules/Course_Planner_Reports/index.de.md)<br>
 [To-dos: Grundlagen >](../basic_concepts/To_Dos_Basics.de.md)<br>
 [Modul Räume (Administrationshandbuch) >](../../manual_admin/administration/Modules_Rooms.de.md)<br>
-[Course Planner: Raumverwaltung >](Course_Planner_Rooms.de.md)
+[Course Planner: Räume >](Course_Planner_Rooms.de.md)
 
 **Weiterführend**<br>
 [Wie erstelle ich meinen ersten OpenOlat-Kurs? >](../../manual_how-to/my_first_course/my_first_course.de.md)<br>

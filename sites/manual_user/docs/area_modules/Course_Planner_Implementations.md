@@ -1,6 +1,6 @@
 # Course Planner: Implementations [:octicons-tag-16:{ title="from Release 20.0 (OO-7834)" }](https://track.frentix.com/issue/OO-7834){:target="_blank"} {: #implementations}
 
-![The entry point to the implementations in the Products area next to Products and Events, on the right Productivity with To-dos and Reports, below Tools with Certification programs and Room management](assets/course_planner_implementations_v6_en.png){ class="shadow lightbox" title="Start page of the Course Planner · 2026.10.21" }
+![The Implementations entry in the group Products & implementations on the Course Planner entry page leads to the list of all implementations](assets/course_planner_implementations_v7_en.png){ class="shadow lightbox" title="Entry page of the Course Planner · 2026.12.09" }
 
 ## What is an implementation? {: #definition}
 
@@ -36,7 +36,7 @@ What participants do on the info page is described in [General functions: Info p
 
 ## The list of implementations {: #listing}
 
-If you have selected the "Implementations" button in the Course Planner overview, you are taken to a list of the implementations of all products. The "Product" column shows which product an implementation belongs to.
+If you have selected the entry "Implementations" on the entry page of the Course Planner, you are taken to a list of the implementations of all products. The "Product" column shows which product an implementation belongs to.
 
 The list opens with the "Relevant" tab. The "Pending memberships" tab shows the implementations with pending memberships, the tabs "Preparation", "Provisional", "Confirmed", "Cancelled" and "Finished" one status each and the "All" tab the whole list. Use filters such as "Product", "Type", "Execution period" or "Occupancy status" to narrow down the selection further.
 
@@ -575,7 +575,7 @@ You switch on the absences in the settings of the implementation:<br>
 
 The reports in this tab relate to the open implementation. Only the implementation itself, at the top level, has the "Reports" tab. If you have opened an element below it, for example a module, switch to the implementation with [Go to…](#navigation) for the reports. [:octicons-tag-16:{ title="from Release 21.2 (OO-10111)" }](https://track.frentix.com/issue/OO-10111){:target="_blank"}
 
-The reports you create on the start page of the Course Planner with the [Reports](../../manual_user/area_modules/Course_Planner_Reports/index.md) button, in contrast, cover all implementations. The columns of the Excel files and the procedure are the same for both.
+The reports you create on the entry page of the Course Planner with the entry [Reports](../../manual_user/area_modules/Course_Planner_Reports/index.md), in contrast, cover all implementations. The columns of the Excel files and the procedure are the same for both.
 
 ![The report templates with the Run column and below them a generated report as an Excel file with Info, Copy to, Delete and Download](assets/course_planner_implementations_tab_reports1_v2_en.png){ class="shadow lightbox" title="Reports tab of an implementation · 2026.09.30" }
 
@@ -702,7 +702,7 @@ If you have already opened an implementation, you will also find the option to d
 [Course Planner: Reports >](../../manual_user/area_modules/Course_Planner_Reports/index.md)<br>
 [To-dos: basics >](../basic_concepts/To_Dos_Basics.md)<br>
 [Module Rooms (Administration manual) >](../../manual_admin/administration/Modules_Rooms.md)<br>
-[Course Planner: Room management >](Course_Planner_Rooms.md)
+[Course Planner: Rooms >](Course_Planner_Rooms.md)
 
 **Further reading**<br>
 [How do I create my first OpenOlat course? >](../../manual_how-to/my_first_course/my_first_course.md)<br>

@@ -44,7 +44,7 @@ Ist das [Modul "Räume"](../../manual_admin/administration/Modules_Rooms.de.md) 
 [Kopieren (eines Kurses) >](Course_Copy.de.md)<br>
 [Modul Räume (Administrationshandbuch) >](../../manual_admin/administration/Modules_Rooms.de.md)<br>
 [Course Planner: Termine >](../area_modules/Course_Planner_Events.de.md)<br>
-[Course Planner: Raumverwaltung >](../area_modules/Course_Planner_Rooms.de.md)
+[Course Planner: Räume >](../area_modules/Course_Planner_Rooms.de.md)
 
 **Weiterführend**<br>
 [Speichern (eines Kurses) als Template >](Course_Copy_Template.de.md)<br>

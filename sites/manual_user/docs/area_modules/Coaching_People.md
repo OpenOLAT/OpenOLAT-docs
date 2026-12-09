@@ -1,7 +1,7 @@
 # Coaching - People {: #people}
 
 
-![Marked button People in the Coaching group leads to the list of all people you coach.](assets/coaching_people1_v2_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.10.26" }
+![The entry People in the group People and courses on the Coaching entry page leads to the list of all people you coach](assets/coaching_people1_v3_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.12.09" }
 
 
 ![Marked scope buttons As coach, As course owner and Line manager above the people list with courses, visits, progress and success status; which scope buttons appear depends on your roles](assets/coaching_people_who_v2_en.png){ class="shadow lightbox" title="People list in Coaching · 2026.10.26" }
@@ -11,7 +11,7 @@
 
 If you are looking for a specific person you coach, you do not have to browse the list. The search field on the entry page of Coaching takes you directly to them and to their courses.
 
-![Marked search field with the placeholder Who do you want to coach?, the Search button and the Search form link](assets/coaching_user_search1_v3_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.10.22" }
+![Marked search field next to the title of the entry page with the placeholder Who do you want to coach?, the Search button and the Search form link](assets/coaching_user_search1_v4_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.12.09" }
 
 Enter a name or a part of it and click "Search". OpenOlat opens the "People" list with the matches. Separate several search terms with a space or a comma; a person appears when all terms apply to them. The asterisk `*` stands for any number of characters, for example `Mei*` for all names beginning with "Mei". The asterisk behaves in the same way as in the course search in Coaching [:octicons-tag-16:{ title="from Release 20.3.7 (OO-9630)" }](https://track.frentix.com/issue/OO-9630){:target="_blank"}.
 
@@ -126,7 +126,7 @@ If you are responsible for a person as line manager, as education manager or in 
 
 Here you see how far the person has got in their courses. Depending on the rights of your role, the list shows progress, passed and score and, if the module Events and Absences is switched on, the number of units and absences per course. The tab shows the learning progress, not the schedule: when an event takes place is shown in the tab "Events & Absences", when the person was booked in is shown in the tab "Bookings". If the Course Planner module is switched on, you switch to the implementations of the person with the switch "Educational products", see [The educational products of a person](#linemanager_educationmanager_products). The prerequisite for the tab is the right "View courses and CPL products".
 
-#### Events & Absences {: #tab_lectures}
+### Events & Absences {: #tab_lectures}
 
 Here you see when the person attends a course. The first list shows the planned and the attended units per course (columns "Units" and "Attended") as well as the absences. If you click on a course, you see the individual events with "Date", "From", "To", "Event" and "Teachers". This is the only place in the detail view that shows the date and time of an event.
 
@@ -156,7 +156,7 @@ Here you see which certificates the person has received. The tab appears with th
 
 Here you see which badges the person has received. The prerequisite is the right "View badges".
 
-#### Credit points [:octicons-tag-16:{ title="from Release 21.1.0 (OO-9490)" }](https://track.frentix.com/issue/OO-9490){:target="_blank"} {: #tab_credit_points}
+### Credit points [:octicons-tag-16:{ title="from Release 21.1.0 (OO-9490)" }](https://track.frentix.com/issue/OO-9490){:target="_blank"} {: #tab_credit_points}
 
 Here you see how many credit points the person has in each credit point system and which bookings they come from. The tab shows the same view as the page [My credit points](../personal_menu/Credit_Points.md) of the person: per credit point system the tile "Credit point balance", for a credit point system with a validity period additionally the tile "Next credit point expiry", and below it the table "Transactions".
 
@@ -166,7 +166,7 @@ The tab is read-only. The buttons "Add credit points" and "Remove credit points"
 
 The prerequisites are the activated [credit points module](../../manual_admin/administration/e-Assessment_Credit_Points.md) and the right "View credit points", which system administrators set [on the organisation](../../manual_admin/administration/Modules_Organisations.md#edit_linemanager) or on an [own role](../../manual_user/basic_concepts/Assign_Roles.md#role_assignment_relations). By default, the right is off. If one of the two prerequisites is missing, the tab is missing completely, without a notice.
 
-#### Bookings {: #tab_bookings}
+### Bookings {: #tab_bookings}
 
 Here you see when and via which offer the person booked a course or an implementation and how far each booking has got, also for canceled bookings. The list of booking orders shows per booking the "Booking number", the "Status", the "Offer type", the "Offer", the "Content", the "Order date" and the "Price". What the statuses mean is described in [Offer types: Status of booking orders](../learningresources/Offer_Types.md#order_status). The list is read-only. The prerequisites are the activated [Module Catalog](../../manual_admin/administration/Modules_Catalog_2.0.md) and the right "View bookings", which system administrators grant your role (see [Requirements](#linemanager_educationmanager_conditions)).
 
@@ -179,7 +179,7 @@ Depending on the configuration, switches appear above the list. The first one, "
 
 Here you see in which groups the person is a member. The prerequisite is the right "View groups".
 
-#### Calendar {: #tab_calendar}
+### Calendar {: #tab_calendar}
 
 Here you see at a glance when the person is scheduled. The calendar combines their personal calendar, the course calendars of the courses in which they are a participant, and the calendars of their groups with the tool Calendar. Which of these appear depends on which calendars system administrators have switched on in the [Core functions](../../manual_admin/administration/Core_functions/index.md#calendar_administration). An event from the event and absence management only appears if it is linked to a course and the course synchronises its events with the course calendar. The prerequisite for the tab is the right "View course calendar".
 
@@ -290,7 +290,7 @@ To do this, select the relevant person in the Coaching Tool. If the person has a
 
 At the top right of the expanded details, you decide on the membership with the buttons "Accept" and "Decline".
 
-Alternatively, use the link in the notification. If the Course Planner module and the offer type "Invoice" are switched on, the button "Pending confirmations" on the Coaching overview additionally leads to a list of all open memberships; its search field knows the asterisk `*` as a wildcard.
+Alternatively, use the link in the notification. If the Course Planner module and the offer type "Invoice" are switched on, the entry "Pending memberships" in the group "Oversight" of the Coaching entry page additionally leads to a list of all open memberships; its search field knows the asterisk `*` as a wildcard.
 
 ![Path to the decision on a pending membership: link Go to confirmation in the notice, tab Bookings with the list Pending memberships and the buttons Accept and Decline in the expanded row, all marked](assets/coaching_people_line_manager4_v2_en.png){ class="shadow lightbox" title="Tab Bookings of a person in Coaching · 2026.10.26" }
 

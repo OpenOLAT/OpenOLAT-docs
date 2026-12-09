@@ -52,7 +52,7 @@ Of course, you can also create OpenOlat courses without Course Planner. However,
 
 If you have the **role of Course planner**, you will find the Course Planner as a site in the **main navigation**.
 
-![The Course Planner site in the main navigation opens the start page with the buttons Products, Implementations, Events, To-dos, Reports, Certification programs and Room management](assets/course_planner_menu_v2_en.png){ class="shadow lightbox" title="Main navigation and start page of the Course Planner · 2026.10.09" }
+![The Course Planner site in the main navigation opens the entry page with its navigation in the groups Products & implementations, Oversight and Accreditation](assets/course_planner_menu_v3_en.png){ class="shadow lightbox" title="Main navigation and entry page of the Course Planner · 2026.12.09" }
 
 !!! info "Requirement"
 
@@ -71,7 +71,7 @@ Example:<br>
 - A language course entitled "Spanish for Beginners" is created and planned as a product.
 - Implementations will then take place as "Spanish for Beginners, Spring 2025," "Spanish for Beginners, Fall 2025," etc.
 
-Open the Course Planner and select the "Products" button. There you can select an existing product from the list or create a new one. This product will then be offered multiple times in different implementations.
+Open the Course Planner and select the entry "Products" in the group "Products & implementations" on its entry page. There you can select an existing product from the list or create a new one. This product will then be offered multiple times in different implementations.
 
 You can find out more about this in the user manual under:<br>
 [Products >](../../manual_user/area_modules/Course_Planner_Products.md#create_product)
@@ -184,6 +184,9 @@ Once the element of the implementation to be scheduled has been selected, config
 
 ![In the Settings step, you enter all details of the event, from title, date, time and unit through location, rooms, online meeting and subjects to teacher and compulsory attendance](assets/course_planner_curriculum_events3_v2_en.png){ class="shadow lightbox" title="Add event dialog · 2026.10.09" }
 
+You can find more information about the events in the user manual:<br>
+[Course Planner: Events >](../../manual_user/area_modules/Course_Planner_Events.md)
+
 #### Title {: #event_title}
 
 This title is used to display the event in various locations.
@@ -232,10 +235,6 @@ The text entered here can be used to describe tasks for preparing for and follow
 #### Compulsory {: #event_compulsory}
 
 If attendance is determined to be mandatory, the absence management can be used later to manage whether a person was present or absent with or without excuse.
-
-
-You can find more information about the events in the user manual:<br>
-[Course Planner: Events >](../../manual_user/area_modules/Course_Planner_Events.md)
 
 
 [To the top of the page ^](#plan_and_run_courses_with_course_planner)
@@ -383,7 +382,7 @@ You can therefore find the member management in the **"Implementations" tab** of
 
 ### Creating report files
 
-Select the "Reports" button in the Course Planner overview.
+Select the entry "Reports" in the group "Oversight" on the entry page of the Course Planner.
 
 There you can choose from various templates that you can use to create Excel files with the current data on the booking orders received.
 

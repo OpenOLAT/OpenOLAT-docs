@@ -225,11 +225,11 @@ nav:
       - Implementations: "area_modules/Course_Planner_Implementations.md"
       - Events: "area_modules/Course_Planner_Events.md"
       - To-dos: "area_modules/Course_Planner_Todos.md"
+      - Rooms: "area_modules/Course_Planner_Rooms.md"
       - Reports:
         - "area_modules/Course_Planner_Reports/index.md"
         - Booking orders: "area_modules/Reports_BookingOrders.md"
       - Certification programs: "area_modules/Course_Planner_Certification_Programs.md"
-      - Room management: "area_modules/Course_Planner_Rooms.md"
       - Dashboard: "area_modules/Course_Planner_Dashboard.md"
     - Absence management: "area_modules/Absence_Management.md"
     - Quality management:

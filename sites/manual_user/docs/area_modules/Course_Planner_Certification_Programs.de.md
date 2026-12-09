@@ -1,6 +1,6 @@
 # Course Planner: Zertifikatsprogramme {: #certification_programs}
 
-![Button Zertifikatsprogramme im Bereich Tools hervorgehoben: der Einstieg zu allen Zertifikatsprogrammen](assets/course_planner_certification_programs_v2_de.png){ class="shadow lightbox" title="Startseite des Course Planners" }
+![Der Eintrag Zertifikatsprogramme in der Gruppe Akkreditierung der Einstiegsseite des Course Planners führt zu allen Zertifikatsprogrammen](assets/course_planner_certification_programs_v3_de.png){ class="shadow lightbox" title="Einstiegsseite des Course Planners · 2026.12.09" }
 
 
 ## Was ist ein Zertifikatsprogramm? [:octicons-tag-16:{ title="ab Release 20.2 (OO-8559)" }](https://track.frentix.com/issue/OO-8559){:target="_blank"} {: #description}
@@ -127,7 +127,7 @@ Der Button "Zertifikat exportieren" über der Liste exportiert die Zertifikate d
 
 ![Kacheln Aktive, Kandidat:innen und Alumni, Button Neue Person zertifizieren, Zeilenmenü mit Kontakt, Zertifikat erneuern, widerrufen und exportieren](assets/course_planner_certification_programs_config_members_v3_de.png){ class="shadow lightbox" title="Tab Mitglieder eines Zertifikatsprogramms · 2026.10.07" }
 
-#### Zertifikat-Status [:octicons-tag-16:{ title="ab Release 21.1 (OO-9128)" }](https://track.frentix.com/issue/OO-9128){:target="_blank"} {: #certificate_status}
+### Zertifikat-Status [:octicons-tag-16:{ title="ab Release 21.1 (OO-9128)" }](https://track.frentix.com/issue/OO-9128){:target="_blank"} {: #certificate_status}
 
 Nach einer Zertifizierung vieler Personen wollen Sie wissen, ob jedes Zertifikat schon als PDF-Datei bereitsteht. Der Zertifikat-Status beantwortet das je Zertifikat, unabhängig vom Mitgliedschaftsstatus der Person.
 
