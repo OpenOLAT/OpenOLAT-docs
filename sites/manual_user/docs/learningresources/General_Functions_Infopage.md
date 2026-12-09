@@ -6,7 +6,7 @@ Anyone deciding whether a course is the right one finds everything that matters 
 
 In a course, you open the info page via the link "Info page" in the toolbar, in the course overview and in the catalog via "Learn more". The ways to open it are described under [How do you access the info page?](#access).
 
-![Info page of a course with actions, facts, sections, Get started with booking, events, license, rating and comment](assets/general_functions_infopage_course_example_v1_en.png){ class="shadow lightbox" title="Info page of a course · 2026.09.29" }
+![Info page of a course with actions, facts, sections, Get started with booking, events, license, rating and comment](assets/general_functions_infopage_course_example_v2_en.png){ class="shadow lightbox" title="Info page of a course in the catalog · 2026.12.09" }
 
 [To the top of the page ^](#general_functions_info)
 
@@ -35,7 +35,7 @@ The table shows what the info page consists of, from top to bottom. The column "
 | Cover image or teaser movie | yes | Tab "Info" | no |
 | [Get started](#get_started) with booking or opening [:octicons-tag-16:{ title="from Release 20.2 (OO-9042)" }](https://track.frentix.com/issue/OO-9042){:target="_blank"} | yes | automatic, offers under Tab "Share" | no |
 | My educational product with [Cancel booking](#cancel_booking) | no | implementation only: automatic for participants if the offer allows cancellation | no |
-| [My course](#my_course): progress, status, score, grade, groups and [Leave Course](#leave_course), for an implementation of type Single course "Cancel booking" | no | automatic for members; progress, status, score and grade course only | no |
+| [My course](#my_course): progress, status, score, grade, groups and [Leave course](#leave_course), for an implementation of type Single course "Cancel booking" | no | automatic for members; progress, status, score and grade course only | no |
 | Events | yes | course only: Tab "Info", "Display on info page" | Events / Absences |
 | **Facts** | | | |
 | Execution period | yes | course only: Tab "Execution" | no |
@@ -70,7 +70,7 @@ The info page does not show technical details such as the ID, the external link 
 
 On a smartphone or in a browser window narrower than 992 pixels, all boxes are shown in one column, one below the other. The order is fixed: cover image, header, "Get started", "My course", facts, sections, events, license and rating. From a width of 768 pixels, the cover image is next to the title, as in the following image.
 
-![Info page in a narrow window in one column: title with the cover image next to it, below it Get started, My course and Facts one after the other](assets/general_functions_infopage_narrow_v1_en.png){ class="shadow lightbox" title="Info page in a narrow window · 2026.10.20" }
+![Info page in a narrow window in one column: title with the cover image next to it, below it Get started and Facts one after the other](assets/general_functions_infopage_narrow_v2_en.png){ class="shadow lightbox" title="Info page in a narrow window · 2026.12.09" }
 
 [To the top of the page ^](#general_functions_info)
 
@@ -79,9 +79,9 @@ On a smartphone or in a browser window narrower than 992 pixels, all boxes are s
 
 ## Get started and My course {: #get_started_my_course}
 
-The right column of the info page shows what you can do next and how far you have got in the course. The box "Get started" takes you into the course or to the booking, the box "My course" shows your own progress. OpenOlat fills both boxes itself, depending on your role and the settings of the course.
+The right column of the info page shows what you can do next and how far you have got in the course. The box "Get started" takes you into the course or to the booking, the box "My course" shows your own progress. OpenOlat fills both boxes itself, depending on your role and the settings of the course. If you open the info page inside the course, you are already there: the right column then shows only "My course", as in the following image.
 
-![Right column of the info page of a learning path course for participants: Get started with Open Course, below it My course with progress, status, score, groups and Leave Course](assets/general_functions_infopage_my_course_v1_en.png){ class="shadow lightbox" title="Info page of a learning path course as a participant · 2026.10.20" }
+![On the right of the info page of a learning path course, participants see progress, status, score, groups and "Leave course" in the box "My course"](assets/general_functions_infopage_my_course_v2_en.png){ class="shadow lightbox" title="Info page of a learning path course as a participant · 2026.12.09" }
 
 You also leave again on the info page. The right column shows one of two boxes, with the button for leaving at its bottom:
 
@@ -126,7 +126,7 @@ If system administrators have switched on the scope "In preparation" under "Cour
 
 ### Cancel in the dialog {: #cancel_booking_dialog}
 
-![As a participant you find the button "Cancel booking" in its own box "My educational product" below "Get started"](assets/general_functions_infopage_my_product_v1_en.png){ class="shadow lightbox" title="Info page of an implementation as a participant · 2026.11.09" }
+![As a participant you find the button "Cancel booking" in its own box "My educational product" below "Get started"](assets/general_functions_infopage_my_product_v2_en.png){ class="shadow lightbox" title="Info page of an implementation as a participant · 2026.12.09" }
 
 A click on the button opens a dialog with the same title. The offer you booked through determines whether a cancellation fee applies. If one applies, the button and the dialog are called "Cancel booking for a fee", otherwise "Cancel booking". At the top of the dialog, a text warns: With the cancellation, you lose your membership and access to the educational product. If a cancellation fee applies, the text also states its amount. Below it, the field "Educational product" shows the title of the implementation. You do not need to enter anything there. Under "Confirmation", tick the checkbox, which is also called "Cancel booking". With a fee, it reads "I cancel for …", and the amount appears in place of the dots. Then click the button "Cancel booking", with or without a fee. Without a tick in the checkbox, the dialog shows "Please confirm.", and the booking remains. With "Cancel", you also keep the booking. [:octicons-tag-16:{ title="from Release 21.1.2 (OO-9955)" }](https://track.frentix.com/issue/OO-9955){:target="_blank"}
 
@@ -146,6 +146,8 @@ In these cases, contact your coaches or the person who enrolled you. Whoever man
 The settings of the offer and how long each offer type can be cancelled are described in [Offer concepts: Cancellation](../basic_concepts/Offer_Concepts/Offer_Cancellation.md#offer_cancellation).
 
 ### Cancel a single course {: #cancel_booking_single_course}
+
+![For an implementation of type Single course, you find the button "Cancel booking" in the box "My course" below "Get started"](assets/general_functions_infopage_single_course_v1_en.png){ class="shadow lightbox" title="Info page of an implementation of type Single course as a participant · 2026.12.09" }
 
 An implementation of type Single course consists of exactly one course. You cancel it as described above, with these differences:
 
@@ -223,7 +225,7 @@ The printout leaves out what only makes sense on screen: Set bookmark, Share and
 
 Anyone booking an implementation in the catalog first sees the same info page as for a course, with facts, sections, events and "Get started". Printing and "Download as PDF" work the same way.
 
-![Info page of an implementation with reference and element type, actions, facts, description, teachers, Get started with price and events](assets/general_functions_infopage_example_v2_en.png){ class="shadow lightbox" title="Info page of an implementation · 2026.09.29" }
+![Info page of an implementation with reference and element type, actions, facts, description, teachers, Get started with price and events](assets/general_functions_infopage_example_v3_en.png){ class="shadow lightbox" title="Info page of an implementation in the catalog · 2026.12.09" }
 
 Some elements differ:
 

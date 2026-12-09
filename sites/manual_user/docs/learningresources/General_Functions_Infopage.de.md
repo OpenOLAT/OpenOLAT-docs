@@ -6,7 +6,7 @@ Wer überlegt, ob ein Kurs der richtige ist, findet auf der Infoseite alles, was
 
 Sie rufen die Infoseite im Kurs über den Link "Infoseite" in der Toolbar auf, in der Kursübersicht und im Katalog über "Mehr erfahren". Die Aufrufwege finden Sie unter [Wo findet man die Infoseite?](#access).
 
-![Infoseite eines Kurses mit Aktionen, Fakten, Abschnitten, Los geht's mit Buchen, Terminen, Lizenz, Bewertung und Kommentar](assets/general_functions_infopage_course_example_v1_de.png){ class="shadow lightbox" title="Infoseite eines Kurses · 2026.09.29" }
+![Infoseite eines Kurses mit Aktionen, Fakten, Abschnitten, Los geht's mit Buchen, Terminen, Lizenz, Bewertung und Kommentar](assets/general_functions_infopage_course_example_v2_de.png){ class="shadow lightbox" title="Infoseite eines Kurses im Katalog · 2026.12.09" }
 
 [Zum Seitenanfang ^](#general_functions_info)
 
@@ -70,7 +70,7 @@ Technische Angaben wie die ID, den externen Link und die Verantwortlichen zeigt 
 
 Auf dem Smartphone oder in einem Browserfenster, das schmaler als 992 Pixel ist, stehen alle Kästen in einer Spalte untereinander. Die Reihenfolge ist fest: Titelbild, Kopf, "Los geht's", "Mein Kurs", Fakten, Abschnitte, Termine, Lizenz und Bewertung. Ab 768 Pixel Breite steht das Titelbild neben dem Titel, wie im folgenden Bild.
 
-![Infoseite in schmalem Fenster in einer Spalte: Titel mit Titelbild daneben, darunter untereinander Los geht's, Mein Kurs und Fakten](assets/general_functions_infopage_narrow_v1_de.png){ class="shadow lightbox" title="Infoseite in schmalem Fenster · 2026.10.20" }
+![Infoseite in schmalem Fenster in einer Spalte: Titel mit Titelbild daneben, darunter untereinander Los geht's und Fakten](assets/general_functions_infopage_narrow_v2_de.png){ class="shadow lightbox" title="Infoseite in schmalem Fenster · 2026.12.09" }
 
 [Zum Seitenanfang ^](#general_functions_info)
 
@@ -79,9 +79,9 @@ Auf dem Smartphone oder in einem Browserfenster, das schmaler als 992 Pixel ist,
 
 ## Los geht's und Mein Kurs {: #get_started_my_course}
 
-In der rechten Spalte der Infoseite sehen Sie, was Sie als Nächstes tun können und wie weit Sie im Kurs sind. Der Kasten "Los geht's" führt Sie in den Kurs oder zur Buchung, der Kasten "Mein Kurs" zeigt Ihren eigenen Stand. Beide Kästen füllt OpenOlat selbst, je nach Ihrer Rolle und den Einstellungen des Kurses.
+In der rechten Spalte der Infoseite sehen Sie, was Sie als Nächstes tun können und wie weit Sie im Kurs sind. Der Kasten "Los geht's" führt Sie in den Kurs oder zur Buchung, der Kasten "Mein Kurs" zeigt Ihren eigenen Stand. Beide Kästen füllt OpenOlat selbst, je nach Ihrer Rolle und den Einstellungen des Kurses. Öffnen Sie die Infoseite im Kurs, sind Sie schon dort: Rechts steht dann nur "Mein Kurs", wie im folgenden Bild.
 
-![Rechte Spalte der Infoseite eines Lernpfadkurses für Teilnehmende: Los geht's mit Kurs öffnen, darunter Mein Kurs mit Fortschritt, Status, Punkten, Gruppen und Kurs verlassen](assets/general_functions_infopage_my_course_v1_de.png){ class="shadow lightbox" title="Infoseite eines Lernpfadkurses als Teilnehmer:in · 2026.10.20" }
+![Rechts auf der Infoseite eines Lernpfadkurses sehen Teilnehmende im Kasten "Mein Kurs" Fortschritt, Status, Punkte, Gruppen und "Kurs verlassen"](assets/general_functions_infopage_my_course_v2_de.png){ class="shadow lightbox" title="Infoseite eines Lernpfadkurses als Teilnehmer:in · 2026.12.09" }
 
 Auf der Infoseite treten Sie auch wieder aus. In der rechten Spalte steht einer von zwei Kästen, unten darin die Schaltfläche zum Austreten:
 
@@ -126,7 +126,7 @@ Haben Systemadministrator:innen in der System-Administration unter `Administrati
 
 ### Im Dialog stornieren {: #cancel_booking_dialog}
 
-![Als Teilnehmer:in finden Sie die Schaltfläche "Buchung stornieren" im eigenen Kasten "Mein Bildungsprodukt" unter "Los geht's"](assets/general_functions_infopage_my_product_v1_de.png){ class="shadow lightbox" title="Infoseite einer Durchführung als Teilnehmer:in · 2026.11.09" }
+![Als Teilnehmer:in finden Sie die Schaltfläche "Buchung stornieren" im eigenen Kasten "Mein Bildungsprodukt" unter "Los geht's"](assets/general_functions_infopage_my_product_v2_de.png){ class="shadow lightbox" title="Infoseite einer Durchführung als Teilnehmer:in · 2026.12.09" }
 
 Ein Klick auf die Schaltfläche öffnet einen Dialog mit demselben Titel. Ob eine Stornogebühr anfällt, legt das Angebot fest, über das Sie gebucht haben. Fällt eine an, heissen Schaltfläche und Dialog "Buchung kostenpflichtig stornieren", sonst "Buchung stornieren". Oben im Dialog warnt ein Text: Mit der Stornierung verlieren Sie Ihre Mitgliedschaft und den Zugriff auf das Bildungsprodukt. Fällt eine Stornogebühr an, nennt der Text auch ihren Betrag. Darunter zeigt das Feld "Bildungsprodukt" den Titel der Durchführung. Eintragen müssen Sie dort nichts. Kreuzen Sie unter "Bestätigung" das Kontrollkästchen an, das ebenfalls "Buchung stornieren" heisst. Mit Gebühr lautet es "Für … stornieren", und an der Stelle der Punkte steht der Betrag. Klicken Sie dann auf "Stornieren", mit und ohne Gebühr. Ohne Häkchen im Kontrollkästchen meldet der Dialog "Bestätigen Sie bitte.", und die Buchung bleibt bestehen. Mit "Abbrechen" behalten Sie die Buchung ebenfalls. [:octicons-tag-16:{ title="ab Release 21.1.2 (OO-9955)" }](https://track.frentix.com/issue/OO-9955){:target="_blank"}
 
@@ -146,6 +146,8 @@ In diesen Fällen wenden Sie sich an Ihre Betreuer:innen oder an die Person, die
 Welche Einstellungen das Angebot dafür hat und bis wann welche Angebotsart stornierbar ist, beschreibt [Angebotskonzepte: Stornierung](../basic_concepts/Offer_Concepts/Offer_Cancellation.de.md#offer_cancellation).
 
 ### Einzelkurs stornieren {: #cancel_booking_single_course}
+
+![Bei einer Durchführung vom Typ Einzelkurs finden Sie die Schaltfläche "Buchung stornieren" im Kasten "Mein Kurs" unter "Los geht's"](assets/general_functions_infopage_single_course_v1_de.png){ class="shadow lightbox" title="Infoseite einer Durchführung vom Typ Einzelkurs als Teilnehmer:in · 2026.12.09" }
 
 Eine Durchführung vom Typ Einzelkurs besteht aus genau einem Kurs. Sie stornieren sie wie oben beschrieben, mit diesen Unterschieden:
 
@@ -223,7 +225,7 @@ Der Ausdruck lässt weg, was nur am Bildschirm Sinn ergibt: Bookmark setzen, Tei
 
 Wer eine Durchführung im Katalog bucht, sieht vorher dieselbe Infoseite wie bei einem Kurs, mit Fakten, Abschnitten, Terminen und "Los geht's". Drucken und "Als PDF herunterladen" funktionieren gleich.
 
-![Infoseite einer Durchführung mit Kennzeichen und Elementtyp, Aktionen, Fakten, Beschreibung, Dozent:innen, Los geht's mit Preis und Terminen](assets/general_functions_infopage_example_v2_de.png){ class="shadow lightbox" title="Infoseite einer Durchführung · 2026.09.29" }
+![Infoseite einer Durchführung mit Kennzeichen und Elementtyp, Aktionen, Fakten, Beschreibung, Dozent:innen, Los geht's mit Preis und Terminen](assets/general_functions_infopage_example_v3_de.png){ class="shadow lightbox" title="Infoseite einer Durchführung im Katalog · 2026.12.09" }
 
 Einige Elemente unterscheiden sich:
 
