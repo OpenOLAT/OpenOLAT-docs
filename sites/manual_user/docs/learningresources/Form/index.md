@@ -32,15 +32,49 @@ In the editor, you build the form from layouts that define the columns and rows 
 
 A form collects answers where you use it: in a course, in a Portfolio 2.0 template, in a data collection of quality management or when booking in the Course Planner (see [Places of use](#usage)). When booking in the Course Planner, the form collects the information directly when an offer is booked, without any course. If you open the form learning resource directly, for example by clicking its title in the authoring area, you see the form and can fill it in to try it out. OpenOlat does not save your answers there, and the form cannot be submitted. If you want to collect answers, use the form in one of the places of use, usually in a course, see [Forms in courses](../Forms_in_Courses.md).
 
+## Menu "Administration" {: #administration}
+
+In the "Administration" menu of the form learning resource, you open the form editor and manage the form as a whole. The menu is visible to owners of the form learning resource and to people with the [organisational role](../../basic_concepts/Roles/index.md#org) learning resource manager or administrator. "Copy" and "Delete" are visible only to people who have the role author, learning resource manager or administrator in the organisation the form is assigned to. An owner without one of these roles does not see the two menu items.
+
+The tables follow the menu: each table corresponds to a group that the menu separates with a line, in the same order as there. In the menu, the groups have no title; the titles above the tables say what the menu items of a group are for.
+
+**Set up the form and manage members**
+
+Menu item | Purpose
+---------|----------
+[Settings](../Form_Editor/index.md#config) | Set the title and description of the form and determine who may use it in courses and portfolios.
+[Members management](../Members_management.md) | Determine who co-manages the form learning resource, for example further owners.
+
+**Build and share the form**
+
+Menu item | Purpose
+---------|----------
+[Form editor](../Form_Editor/index.md) | Build the form from elements such as texts and questions.
+[Offer types](../Offer_Types.md) | See who booked the form via an offer in the catalog. The menu item is active only if such an offer exists.
+[Copy](../Course_Copy.md) | Create a copy of the form with all elements, for example as a starting point for a similar form.
+[Export content](../Export_Content.md) | Download the form as a ZIP file, as a backup or for import into another OpenOlat instance.
+
+**Look up details of the form**
+
+Menu item | Purpose
+---------|----------
+[About this form](../Technical_Information_on_Resources_and_Usage.md) | Look up the ID of the form, who owns it and where it is used.
+
+**Delete the form**
+
+Menu item | Purpose
+---------|----------
+[Delete](../Course_Delete.md) | Move the form to the recycle bin of the authoring area. If you open a form from the recycle bin, the menu item "Restore" appears in this place.
+
 ## Pages on the form learning resource {: #pages}
 
-These pages describe the form learning resource itself, in the order of the navigation:
+These pages describe the form learning resource itself, in the order in which they appear in the navigation of the manual:
 
 Topic | Purpose
 ---------|----------
 [Form editor](../Form_Editor/index.md) | How you open the editor, also from a course element, and how you build a form from layouts and elements.
 [Elements](../Form_Elements/index.md) | All content elements and question types you insert into a layout, with their settings.
-[Rubric](../Form_Element_Rubric.md) | Have several questions answered or rated on the same rating scale.
+[Rubric](../Form_Element_Rubric.md) | Have several questions answered or rated on the same rating scale and compare the ratings of several people in the [radar diagram](../Form_Element_Rubric.md#rubric_radar).
 [Question rules](../Form_Question_Rules.md) | Show an area of the form only if it matches the selected answer.
 [In courses](../Forms_in_Courses.md) | Which course elements let a form collect answers in a course.
 

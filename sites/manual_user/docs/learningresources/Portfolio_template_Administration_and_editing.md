@@ -4,17 +4,17 @@ Open the desired Portfolio 2.0 template in the authoring area under "My entries"
 
 If you have created a new Portfolio 2.0 template, it already contains a "section", which you can rename and further develop.
 
-![Edit or delete section in the Overview tab](assets/Portfolio_template_edit_section20_en.png){ class="shadow lightbox" }
+![Edit or delete section in the Overview tab](assets/Portfolio_template_edit_section20_en.png){ class="shadow lightbox" title="Overview tab of the Portfolio 2.0 template" }
 
 You can also create new sections and assignments for these sections.
 
 ## Create a section
 
 1. Choose "Create new section" via the menu bar or the creation block.
-![Create new section via menu bar or creation block](assets/Portffolio_create_scetion_20.jpg){ class="shadow lightbox" }
+![Create new section via menu bar or creation block](assets/Portffolio_create_scetion_20.jpg){ class="shadow lightbox" title="Toolbar and Overview tab of the Portfolio 2.0 template" }
 
 2. Enter a title for the section.
-![Dialog for creating a new section with title, summary, start and end date](assets/portfolio_new_section.jpg){ class="shadow lightbox" }
+![Dialog for creating a new section with title, summary, start and end date](assets/portfolio_new_section.jpg){ class="shadow lightbox" title="Dialog Create new section" }
 
 3. In addition, you can write a summary for a short overview and set a start and end date for the visibility of the section.
 
@@ -29,10 +29,10 @@ You can also create new sections and assignments for these sections.
 Open the desired Portfolio 2.0 template.
 
 1. Select the desired section in the "Overview" tab and click "New assignment" to create it, or select the link "New assignment" directly and then assign it to a section.
-![Create new assignment in the Overview tab, select section for the assignment](assets/Portffolio_new_assignment_20_en.jpg){ class="shadow lightbox" }
+![Create new assignment in the Overview tab, select section for the assignment](assets/Portffolio_new_assignment_20_en.jpg){ class="shadow lightbox" title="Overview tab of the Portfolio 2.0 template" }
 
 2. Enter a short title and, if possible, also add a summary for a better overview for the users.
-![Create assignment of type Essay with title, summary, task description and section](assets/portfolio_new_assigment.jpg){ class="shadow lightbox" }
+![Create assignment of type Essay with title, summary, task description and section](assets/portfolio_new_assigment.jpg){ class="shadow lightbox" title="Form of a new assignment" }
 
 3. Under type, select "Essay". The "Form" type is described in the next section.
 
@@ -78,9 +78,9 @@ In the "Entries" tab, existing assignments can be edited, moved or deleted.
 
 !!! info "Note"
 
-    For an external evaluation to take place, the user must activate people for the assessment in the "Release" tab after collecting the portfolio assignment, e.g. all course members, course coaches or specific individual people. ![Activate people for the external evaluation in the Release tab](assets/Portfolio_Freigabe_20.png){ class="shadow lightbox" }
+    For an external evaluation to take place, the user must activate people for the assessment in the "Release" tab after taking the portfolio task into their binder with "Collect portfolio task", e.g. all course members, course coaches or specific individual people. ![Activate people for the external evaluation in the Release tab](assets/Portfolio_Freigabe_20.png){ class="shadow lightbox" }
 
-    These people can then use the form and submit evaluations. Several evaluations can also be displayed in a kind of spider diagram.
+    These people can then use the form and submit evaluations. As soon as the user has published the entry, they compare the evaluations with the button "Evaluation" above the form: each rubric of the form appears as a radar diagram, see [Compare ratings in the radar diagram](Form_Element_Rubric.md#rubric_radar).
 
 !!! info "Note"
 
@@ -98,10 +98,22 @@ Further settings can be made in the "Administration" menu in the "Settings" menu
 
   * Allow users to delete their own binder. If you do not select this option, the users have no chance to delete the portfolio binder again.
 
-  * Allow users to provide a template folder with additional files and/or forms for selection. If you activate the template folder, you can also define whether users can only create new entries based on the template folder.
+  * Allow users to provide a template folder with additional files and/or forms for selection. If you activate the template folder, you can also define whether participants can only create new entries based on the template folder.
 
 ### Toolbar
 
 In the "Overview" tab of the toolbar, you can edit the metadata of the portfolio template.
 
-![Edit metadata via the toolbar in the Overview tab](assets/portfolio_metadata_20_en.jpg){ class="shadow lightbox" }
+![Edit metadata via the toolbar in the Overview tab](assets/portfolio_metadata_20_en.jpg){ class="shadow lightbox" title="Toolbar of the Portfolio 2.0 template" }
+
+
+## Further information {: #further_information}
+
+**Mentioned on this page**<br>
+[The form element rubric >](Form_Element_Rubric.md)
+
+**Further reading**<br>
+[Portfolio template: Creation >](Portfolio_template_Creation.md)<br>
+[Form in the Portfolio 2.0 template >](Forms_in_the_ePortfolio_template.md)
+
+[To the top of the page ^](#portfolio-template-administration-and-editing)

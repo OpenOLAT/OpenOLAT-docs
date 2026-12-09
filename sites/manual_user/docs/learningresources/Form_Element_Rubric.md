@@ -63,9 +63,9 @@ Enter the criteria, statements or questions in the rows. You add further rows wi
 
 In a course, a rubric can automatically result in a score. The course element "[Assessment](../learningresources/Course_Element_Assessment.md)" and the peer reviews in the course element "[Task](../learningresources/Course_Element_Task/index.md)" use this.
 
-With the horizontal double arrow to the right of the column label, you create a rubric with two ends. Each row then has its own label on the left and on the right, for example "In person" and "Online", and the scale lies in between.
+If people are to choose between two opposites, click the horizontal double arrow "Show end" to the right of the column label. Each row then has its own label on the left and on the right, for example "In person" and "Online", and the scale lies in between. With "Hide end" you remove the right label again.
 
-![Horizontal double arrow button highlighted at the top right of the column label, used to turn the rubric into one with two ends](assets/Rubric_scale_EN.png){ class="shadow lightbox" title="Configuration of a rubric with two ends" }
+![Horizontal double arrow button highlighted at the top right of the column label, used to give each row a label at both ends](assets/Rubric_scale_EN.png){ class="shadow lightbox" title="Configuration of a rubric with labels at both ends" }
 
 !!! info "Important"
 
@@ -87,7 +87,7 @@ In the "General" tab, you set how the person rates each row and which informatio
 
 * **Discrete with radio**: In each row, the person selects exactly one radio button. The column label is displayed. Only with this type can you describe the criteria for individual rating fields in more detail.
 * **Discrete with stars**: In each row, the person awards stars. The column label only appears if "No answer" is also switched on.
-* **Discrete with slider**: The person moves a slider to a level of the scale. The column label is displayed. This type is particularly suitable for a rubric with two ends.
+* **Discrete with slider**: The person moves a slider to a level of the scale. The column label is displayed. This type is particularly suitable for rows with a label at both ends.
 * **Continuous**: Like "Discrete with slider", but without levels. There is no column label.
 
 #### Steps {: #rubric_steps}
@@ -96,8 +96,7 @@ The "Steps" field sets the number of columns, for the type "Discrete with stars"
 
 #### Criteria description {: #rubric_criteria_description}
 
-The switch "Criteria description" is only available for the type "Discrete with radio". If it is switched on, the pencil symbol opens an input field in which you enter a more detailed description for each criterion. This way, the person filling in the form sees what a level means.
-
+The switch "Criteria description" is only available for the type "Discrete with radio". If it is switched on, the pencil symbol opens an input field in which you enter a more detailed description for each criterion. This way, the person filling in the form sees what a level means.<br>
 ![The pencil icon of the row opens an input field in which you describe, per value of the scale, what the level means](assets/form_element_rubric_criteria_description_v1_en.png){ class="shadow lightbox" title="Rubric with criteria description · 2026.11.09" }
 
 #### Comment per question {: #rubric_comment_per_question}
@@ -147,6 +146,23 @@ In the "Style" tab, you place the rubric in an [alert box](Form_Elements/index.m
 ### Layout {: #rubric_layout}
 
 In the "Layout" tab, you set the distance between the rubric and the other elements of the form.
+
+
+## Compare ratings in the radar diagram {: #rubric_radar}
+
+If several people have filled in the same rubric, the radar diagram shows at a glance where their ratings agree and where they differ. For example, you see on which criterion one person judges much more strictly than the others. In the peer review, the ratings are called "ratings", in the portfolio "evaluations".
+
+Each criterion of the rubric, that is each row, forms an axis of the diagram and is labelled with the text of the row. The further out a point lies on the axis, the further to the right on the scale the person has chosen. If a row has [a text at both ends](#rubric_configuration), for example "In person" on the left and "Online" on the right, the axis is called "Online": a point far out means a rating close to "Online". Each rating appears as a coloured area; the legend names the person. The scale goes up to the number in the "Steps" field, for the type "Continuous" up to 100.
+
+The diagram needs at least three rows. If the rubric has only one or two, OpenOlat shows the ratings instead as coloured dots on the scale of each row.
+
+![Radar diagram with four criteria as axes and one coloured area per reviewer. Where the areas cross, the two judge differently](assets/form_element_rubric_radar_v1_en.png){ class="shadow lightbox" title="Peer review, window Rating - All reviewers · 2026.12.09" }
+
+The radar diagram is available in two places:
+
+* **Peer review in the course element "Task"**: Participants click "View all assessments" in the step "Peer review - Received ratings". Coaches open a person in the tab "Participants" and, in the step "Peer review", in the tab "Ratings received", select "Show ratings" in the three-dot menu. The window "Rating - All reviewers" first shows each rubric as a table. Above the table on the right, you switch with the button "Radar diagram" :o_icon_o_icon_radar_chart: to the diagram and with "Table view" :o_icon_o_icon_table: back. Both buttons show only an icon; you see their name when you point at them with the mouse. More on this under [View results of a peer review](Course_Element_Task/Task_Peer_Review.md#process_task_view_reviews).
+* **Form in a Portfolio 2.0 template**, if the author has selected the evaluation "Self and external evaluation" in the assignment: Above the form are buttons with the names of the people who filled it in, and the button "Evaluation". "Evaluation" shows each rubric of the form as a radar diagram. The owner of the portfolio sees these buttons as soon as they have published the entry with the form and released people for the external evaluation. Whoever gives an external evaluation sees the buttons only if the author has switched on the option "Invitee can see self evaluation" in the assignment, and only after completing their own evaluation. The diagram then shows the own evaluation next to the self evaluation of the owner. More on this under [Form in the Portfolio 2.0 template](Forms_in_the_ePortfolio_template.md).
+
 
 
 ## Further information {: #further_information}

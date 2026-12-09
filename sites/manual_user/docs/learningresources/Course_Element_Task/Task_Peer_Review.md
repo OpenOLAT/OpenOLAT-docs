@@ -103,9 +103,13 @@ Once you have completed all reviews, finish the step with the button "Complete r
 
 ## View results of a peer review {: #process_task_view_reviews}
 
-In the steps "Peer review - Awarded ratings" and "Peer review - Ratings received" you see as a participant which ratings you have given and which you have received.
+In the steps "Peer review - Awarded ratings" and "Peer review - Received ratings" you see as a participant which ratings you have given and which you have received. You see the received ratings as soon as you have submitted your own reviews with "Complete review" and any peer review period has ended.
 
 ![Awarded ratings and received ratings stand in two steps; the received ratings show the overall assessment, the number of reviewers and each rating: course element Task in the participants' view](../assets/course_element_task_participant_peer2_v2_en.png){ class="shadow lightbox" title="Course element Task, participants' view · 2026.11.03" }
+
+In the step "Peer review - Received ratings", the button "View all assessments" in the "Assessments" area opens all received ratings in a window. For each rubric, a table there shows how the reviewers rated each criterion. Above the table on the right are two buttons: With "Radar diagram" :o_icon_o_icon_radar_chart: you switch to a diagram, with "Table view" :o_icon_o_icon_table: back to the table. It shows at a glance on which criteria the reviewers judge alike and on which they do not. The buttons show only the icon; you see their name when you point at them with the mouse. How to read the diagram is described under [Compare ratings in the radar diagram](../Form_Element_Rubric.md#rubric_radar). Coaches open the same view in the tab "Ratings received" (see [Supervise peer review](#coach_task_peer_review_supervise)) in the three-dot menu with "Show ratings".
+
+![Radar diagram with one coloured area per reviewer. Where the areas cross, the two judge differently; at the top right the switch between table and diagram](../assets/form_element_rubric_radar_v1_en.png){ class="shadow lightbox" title="Peer review, window Rating - All reviewers · 2026.12.09" }
 
 [To the top of the page ^](#task_peer_review)
 

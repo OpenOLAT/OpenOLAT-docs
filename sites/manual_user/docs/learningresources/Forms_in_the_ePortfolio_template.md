@@ -21,6 +21,8 @@ A newly created form does not yet contain any elements. You add them directly in
 
 Under "Evaluation", you set who fills in the form: "Only self evaluation" or "Self and external evaluation", in which invited people also fill in the form. How participants invite people to their binder is described on the page [Roles and Rights: Assign roles](../basic_concepts/Assign_Roles.md#role_assignment_invitee). With "Self and external evaluation", two further options are available: With "Invitee can see self evaluation", the invited people also see the self evaluation. With "Anonymous external evaluation", the external evaluation stays anonymous.
 
+Once the owner of the portfolio has published the entry with the form and released people for the external evaluation, the button "Evaluation" appears above the form. With it you compare the evaluations. Each rubric appears there as a radar diagram, see [Compare ratings in the radar diagram](Form_Element_Rubric.md#rubric_radar).
+
 Under "Document", you attach a file to the assignment if needed.
 
 Via the course element "[Portfolio task](../learningresources/Creating_Portfolio_Tasks.md)", you include the Portfolio 2.0 template in a course.
@@ -39,6 +41,7 @@ The following form shows a self-assessment as participants see it when filling i
 [Authoring - Overview >](../area_modules/Authoring/index.md)<br>
 [The form editor >](Form_Editor/index.md)<br>
 [Roles and Rights: Assign roles >](../basic_concepts/Assign_Roles.md)<br>
+[The form element rubric >](Form_Element_Rubric.md)<br>
 [Creating Portfolio Tasks >](../learningresources/Creating_Portfolio_Tasks.md)
 
 **Further reading**<br>
