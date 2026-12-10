@@ -89,11 +89,9 @@ In the event lists, the status is shown in the "Status" column.
 
 !!! info "General note"
 
-    Which of these options are available is defined by system administrators in the system administration: `Administration > Modules > Events and absences`, tab "Configuration". More on this in [Module Events / Absences](../../manual_admin/administration/Modules_Events_and_Absences.md). If any of the options described are not available to you, please contact your system administrators.
-
-!!! info "General note"
-
     In OpenOlat, absences are recorded as a matter of principle, not attendance.
+
+    Which of the following options are available is defined by system administrators in the system administration: `Administration > Modules > Events and absences`, tab "Configuration". More on this in [Module Events / Absences](../../manual_admin/administration/Modules_Events_and_Absences.md). If any of the options described are not available to you, please contact your system administrators.
 
 
 ### Absences [:octicons-tag-16:{ title="from Release 12.0 (OO-2637)" }](https://track.frentix.com/issue/OO-2637) {: #absences_categories}
