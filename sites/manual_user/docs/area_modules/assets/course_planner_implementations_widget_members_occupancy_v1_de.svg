@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="545" viewBox="0 0 940 545" role="img" aria-label="Belegungsbalken und Statustext im Widget Mitglieder: vier Beispielzustände mit Maximum 20 und Minimum 12">
+<rect x="0" y="0" width="940" height="545" fill="#FFFFFF"/>
+<text x="30" y="42" font-family="'Roboto', sans-serif" font-size="22" font-weight="700" fill="#342C24">Widget &quot;Mitglieder&quot;: Belegungsbalken und Statustext</text>
+<text x="30" y="68" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Beispiel mit Minimum 12 und Maximum 20. Die Kennzahl zählt aktive und ausstehende Teilnehmer:innen.</text>
+<text x="30" y="104" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#126365">Zustand und Kennzahl</text>
+<text x="250" y="104" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#126365">Belegungsbalken</text>
+<text x="680" y="104" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#126365">Statustext</text>
+<line x1="30" y1="114" x2="910" y2="114" stroke="#126365" stroke-opacity="0.25" stroke-width="1"/>
+<text x="30" y="148" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#342C24">Mindestanzahl nicht erreicht</text>
+<text x="30" y="170" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">9/20 Teilnehmer:innen</text>
+<clipPath id="b0"><rect x="250" y="148" width="400" height="16" rx="8"/></clipPath>
+  <rect x="250" y="148" width="400" height="16" rx="8" fill="#FFFFFF" stroke="#126365" stroke-opacity="0.35"/>
+  <g clip-path="url(#b0)">
+  <rect x="250.0" y="148" width="120.0" height="16" fill="#B2CF42"/>
+  <rect x="370.0" y="148" width="60.0" height="16" fill="#F2AF40"/>
+  </g>
+<rect x="488.0" y="141" width="4" height="30" fill="#126365"/>
+<text x="490.0" y="186" font-family="'Roboto', sans-serif" font-size="12" fill="#126365" text-anchor="middle">Mindestanzahl</text>
+<circle cx="690" cy="156" r="9" fill="#126365"/><text x="690" y="161" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">i</text>
+<text x="706" y="161" font-family="'Roboto', sans-serif" font-size="15" fill="#2D2926">3 bis Mindestanzahl</text>
+<text x="30" y="238" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#342C24">Plätze frei</text>
+<text x="30" y="260" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">15/20 Teilnehmer:innen</text>
+<clipPath id="b1"><rect x="250" y="238" width="400" height="16" rx="8"/></clipPath>
+  <rect x="250" y="238" width="400" height="16" rx="8" fill="#FFFFFF" stroke="#126365" stroke-opacity="0.35"/>
+  <g clip-path="url(#b1)">
+  <rect x="250.0" y="238" width="240.0" height="16" fill="#B2CF42"/>
+  <rect x="490.0" y="238" width="60.0" height="16" fill="#F2AF40"/>
+  </g>
+<text x="680" y="251" font-family="'Roboto', sans-serif" font-size="15" fill="#2D2926">5 verbleibende Plätze</text>
+<text x="30" y="328" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#342C24">Ausgebucht</text>
+<text x="30" y="350" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">20/20 Teilnehmer:innen</text>
+<clipPath id="b2"><rect x="250" y="328" width="400" height="16" rx="8"/></clipPath>
+  <rect x="250" y="328" width="400" height="16" rx="8" fill="#FFFFFF" stroke="#126365" stroke-opacity="0.35"/>
+  <g clip-path="url(#b2)">
+  <rect x="250.0" y="328" width="340.0" height="16" fill="#B2CF42"/>
+  <rect x="590.0" y="328" width="60.0" height="16" fill="#F2AF40"/>
+  </g>
+<text x="680" y="341" font-family="'Roboto', sans-serif" font-size="15" fill="#2D2926">Ausgebucht</text>
+<text x="30" y="418" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#342C24">Überbucht</text>
+<text x="30" y="440" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">23/20 Teilnehmer:innen</text>
+<clipPath id="b3"><rect x="250" y="418" width="400" height="16" rx="8"/></clipPath>
+  <rect x="250" y="418" width="400" height="16" rx="8" fill="#FFFFFF" stroke="#126365" stroke-opacity="0.35"/>
+  <g clip-path="url(#b3)">
+  <rect x="250.0" y="418" width="313.0" height="16" fill="#B2CF42"/>
+  <rect x="563.0" y="418" width="34.8" height="16" fill="#F2AF40"/>
+  <rect x="597.8" y="418" width="52.2" height="16" fill="#8F1F40"/>
+  </g>
+<rect x="595.8" y="411" width="4" height="30" fill="#8F1F40"/>
+<text x="597.8" y="456" font-family="'Roboto', sans-serif" font-size="12" fill="#8F1F40" text-anchor="middle">Maximalanzahl</text>
+<circle cx="690" cy="426" r="9" fill="#8F1F40"/><text x="690" y="431" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">!</text>
+<text x="706" y="431" font-family="'Roboto', sans-serif" font-size="15" fill="#2D2926">3 überbucht</text>
+<line x1="30" y1="474" x2="910" y2="474" stroke="#126365" stroke-opacity="0.25" stroke-width="1"/>
+<rect x="30" y="486" width="16" height="12" rx="3" fill="#B2CF42"/>
+<text x="52" y="497" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">aktiv</text>
+<rect x="117.5" y="486" width="16" height="12" rx="3" fill="#F2AF40"/>
+<text x="139.5" y="497" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">ausstehend</text>
+<rect x="242.5" y="486" width="16" height="12" rx="3" fill="#8F1F40"/>
+<text x="264.5" y="497" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Überbucht</text>
+<rect x="360.0" y="486" width="16" height="12" rx="3" fill="#FFFFFF" stroke="#126365" stroke-opacity="0.35"/>
+<text x="382.0" y="497" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">frei</text>
+<text x="30" y="527" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Es erscheint immer nur ein Statustext, in dieser Rangfolge: bis Mindestanzahl, überbucht, Ausgebucht, verbleibende Plätze.</text>
+</svg>

@@ -90,13 +90,11 @@ Once you have opened an implementation in the list, you move within it and to it
 
 When you open an implementation, the "Overview" tab shows you at a glance how things stand with the members, events, course content, to-dos and catalog offers of this implementation. From every widget you go directly to the corresponding tab.
 
-The "Events" widget only appears if the module "Events and absences" is active system-wide, switched on in the system administration under `Administration > Modules > Events / Absences`. The "Catalog" widget only appears at the top level of an implementation, not for its subordinate elements, and only if the catalog is switched on.
+The "Events" widget only appears if the module "Events and absences" is active system-wide, switched on in the system administration under `Administration > Modules > Events / Absences`. When the "Content" and "Catalog" widgets appear is described under [Content widget](#widget_courses) and [Catalog widget](#widget_offers).
 
-How an overview page is structured and how you arrange the tiles is described centrally: [Overview pages and widgets >](../basic_concepts/Dashboard_Concept.md)
+How an overview page is structured and how you arrange the widgets is described centrally: [Overview pages and widgets >](../basic_concepts/Dashboard_Concept.md)
 
-The "Content" and "Catalog" widgets offer the "Details" button [:octicons-tag-16:{ title="from Release 20.3 (OO-9244)" }](https://track.frentix.com/issue/OO-9244){:target="_blank"}, which takes you directly to the Content tab or the Catalog tab.
-
-![The Events widget with the week bar, today's event and the Show all button, next to it the widgets Members, Content with the Details button and To-do](assets/course_planner_implementations_tab_overview_v3_en.png){ class="shadow lightbox" title="Overview tab of an implementation · 2026.09.30" }
+![Overview tab of an implementation with the widgets Members, Events, Content, To-do and Catalog, which show the state of the implementation at a glance](assets/course_planner_implementations_tab_overview_v4_en.png){ class="shadow lightbox" title="Overview tab of an implementation · 2026.12.10" }
 
 ### Events widget [:octicons-tag-16:{ title="from Release 20.3 (OO-8865)" }](https://track.frentix.com/issue/OO-8865){:target="_blank"} {: #widget_events}
 
@@ -108,19 +106,75 @@ Use the button "Show all" to go directly to the tab "Events" of this implementat
 
 ### Member widget [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9243)" }](https://track.frentix.com/issue/OO-9243){:target="_blank"} {: #widget_members}
 
-The "Members" widget shows the "Participants" key figure of this implementation, broken down into "Active" and "Pending". If no course staff has been added yet, the widget shows the note "No course staff yet." Use the "Details" button to go directly to the Members tab of this implementation. [:octicons-tag-16:{ title="from Release 21.0 (OO-9405)" }](https://track.frentix.com/issue/OO-9405){:target="_blank"}
+The "Members" widget shows at a glance how full the implementation is, whether the minimum has been reached, who still has to be confirmed and who looks after the implementation. If you allocate seats, you see whether there is something to do without switching to the "Members" tab. [:octicons-tag-16:{ title="from Release 21.2 (OO-10052)" }](https://track.frentix.com/issue/OO-10052){:target="_blank"}
 
-![The Participants key figure with Active and Pending as well as the note No course staff yet](assets/course_planner_implementations_widget_members_v1_en.png){ class="shadow lightbox" title="Members widget in the Overview tab of an implementation" }
+![The Members widget shows 8 of 12 seats taken with the occupancy bar, one row each for active and pending participants and the other roles, and the button 2 to confirm](assets/course_planner_implementations_widget_members2_v3_en.png){ class="shadow lightbox" title="Members widget in the Overview tab · 2026.12.10" }
 
-If course staff has been added, they appear instead of the note, with their role (e.g. coaches, master coaches, course owners, element owners).
+At the top you see the key figure "Participants". It counts the active and the pending participants together, that is also the people whose membership still has to be confirmed. They take up a seat as well. If a maximum is set for the implementation, it appears as a fraction, for example "8/12 Participants". Next to it on the right there is exactly one status text, namely the first that applies, in this order:
 
-If a maximum or minimum number of participants is defined, an additional note text supplements the "Participants" key figure:
+1. "\<number\> to minimum" with an info icon: this many participants are still missing to reach the minimum. This text also appears without a maximum.
+2. "\<number\> overbooked" with a warning icon: there are this many more participants than the implementation has seats.
+3. "Fully booked": all seats are taken.
+4. "\<number\> seats left" or "1 seat left": this many seats are still free.
 
-* If a maximum is set: "\<number\> seats left"
-* If a minimum is set: "\<number\> to minimum"
-* For fully booked or overbooked implementations, "Fully booked" or "Overbooked" appears instead.
+Without a maximum, a status text only appears if the minimum has not been reached yet.
 
-![Seats left and the distance to the minimum number below the participant count, plus the course staff with their role](assets/course_planner_implementations_widget_members2_v2_en.png){ class="shadow lightbox" title="Members widget in the Overview tab · 2026.10.02" }
+If a maximum is set, a bar below the key figure shows the occupancy: active participants in green, pending participants in yellow, free seats stay empty. As long as the minimum has not been reached, a line marks where it lies. If the implementation is overbooked, the excess appears as a red section behind a red line at the maximum. From the bar you can read how far the implementation still is from the minimum and how many seats are only taken by pending memberships. These seats can still become free if a membership is not confirmed.
+
+![Four states of the occupancy bar with the status text shown for each: to minimum, seats left, Fully booked and overbooked](assets/course_planner_implementations_widget_members_occupancy_v1_en.svg){ class="shadow lightbox" title="Occupancy bar and status text in the Members widget · 2026.12.10" }
+
+You set the minimum and maximum in the settings of the implementation in the field "Number of participants", with one input each for "Min." and "Max.", see [Execution in the settings](#tab_settings_execution). The field only exists for the implementation itself, not for its subordinate elements.
+
+Below, the widget lists the people by role, one row per role with the number: "Active participants", "Pending participants", "Coaches", "Master coaches", "Course owners" and "Element owners". Each row shows up to 5 profile pictures, "+\<number\>" sums up the further people, from 100 further people "99+". A check mark identifies the active participants, an hourglass the pending participants. The widget only counts people with a role in the implementation itself. Someone who is, for example, a coach only in a subordinate element does not appear in the widget.
+
+The row "Active participants" is always in the list, with a grey icon at 0. The roles "Coaches", "Master coaches", "Course owners" and "Element owners" only appear with at least one person. The row "Pending participants" appears as soon as there are pending participants or the implementation has an offer in which the option "With confirmation" is selected under "Membership", see [Confirmation of membership](#confirm_membership); in the second case also with 0 and a grey icon. If the implementation has neither participants nor people in one of the other roles, the widget shows "No members yet" instead of the list, even if there is an offer with confirmation.
+
+A click on a row opens the "Members" tab with exactly this group of people: the pending participants in the "Pending" view, all other rows in the "Active" view, filtered on the role.
+
+If there are pending participants, the button "\<number\> to confirm" appears in the footer. It opens the "Pending" view in the "Members" tab with the people whose membership still has to be confirmed. Who confirms them is described under [Confirmation of membership](#confirm_membership). Use the "Details" button next to it to go directly to the "Members" tab of this implementation. [:octicons-tag-16:{ title="from Release 21.0 (OO-9405)" }](https://track.frentix.com/issue/OO-9405){:target="_blank"}
+
+### Content widget [:octicons-tag-16:{ title="from Release 21.2 (OO-10100)" }](https://track.frentix.com/issue/OO-10100){:target="_blank"} {: #widget_courses}
+
+The "Content" widget shows at a glance whether the implementation already has its courses and which status they are in. At the top you see the key figure "\<number\> Courses" or "1 Course". For an [implementation of type Single course](#definition), it appears as a fraction, "0/1 Course" or "1/1 Course", and so shows whether the one course is already there.
+
+![The Content widget shows the two courses of the implementation, each with its status and execution period](assets/course_planner_implementations_widget_courses_v1_en.png){ class="shadow lightbox" title="Content widget in the Overview tab · 2026.12.10" }
+
+Below, there is one row per course with thumbnail, reference, the kind of course (for example "Learning path"), title, status and execution period. A click on the row opens the course.
+
+If an implementation of type Single course has no course yet, but a [course template](#content_course_templates), the row shows the course template with the label "Template" and the button "Instantiate". Instantiating means: OpenOlat creates the course of the implementation from the template. The button opens the dialog "Instantiate course from template". There you set the title, reference and execution period of the new course and confirm with "Instantiate". The existing events are assigned to the new course: afterwards they are in the course under "Events" and still in the ["Events" tab](#tab_events) of the implementation. Administrators, course planners, product owners and element owners see the button. Principals see the row without the button.
+
+![For an implementation of type Single course without a course, the Content widget shows the course template with the label Template and the button Instantiate](assets/course_planner_implementations_widget_courses_template_v1_en.png){ class="shadow lightbox" title="Content widget of an implementation of type Single course · 2026.12.10" }
+
+If the implementation has no course, the widget shows "No course yet". For an implementation of type Single course without a course and without a course template, it shows "No course or course template yet".
+
+The footer states the number of courses, for an implementation of type Single course as "0 of 1 Course" or "1 of 1 Course". Use the "Details" button to go directly to the ["Content" tab](#tab_content) of this implementation. [:octicons-tag-16:{ title="from Release 20.3 (OO-9244)" }](https://track.frentix.com/issue/OO-9244){:target="_blank"}
+
+Everyone who may see the courses of the implementation sees the widget: administrators, course planners, product owners, element owners and principals. If the element type of the implementation does not allow courses, the widget only appears if a course is assigned to it anyway. This happens when system administrators later switch the content of the element type to "No content", under `Administration > Modules > Course Planner > Tab "Element types"`. Neither the bulk action ["Change type"](#change_type) nor the field "Type" in the settings offers a type without courses for an implementation with a course.
+
+### Catalog widget [:octicons-tag-16:{ title="from Release 21.2 (OO-10101)" }](https://track.frentix.com/issue/OO-10101){:target="_blank"} {: #widget_offers}
+
+The "Catalog" widget shows at a glance whether the implementation is bookable in the internal and the external catalog and which offers are running. At the top there is a card for each catalog with the status of the implementation in this catalog. The "Internal catalog" card always appears, the "External catalog" card only if the external catalog (web catalog) is switched on, in the system administration under `Administration > Modules > Catalog > Tab "Settings"`. A card shows one of these statuses:
+
+- "Bookable": at least one offer published in this catalog can be booked now.
+- "Not available": no offer in this catalog can be booked now, for example because there is none yet or all offers are "Planned" or "Finished".
+- "Fully booked": the maximum under "Number of participants" has been reached, pending memberships included. This status takes precedence over all others.
+
+![The Catalog widget shows that the implementation is bookable in the internal and the external catalog, below it two offers with offer type, status and timing, one of them with a price](assets/course_planner_implementations_widget_offers_v1_en.png){ class="shadow lightbox" title="Catalog widget in the Overview tab · 2026.12.10" }
+
+Below, there is one row per offer. At the top, in grey, you see the internal label of the offer, below it the offer type, for example "Freely available", "Access code" or "Invoice". For offers without booking or for guests, it shows "Offer without booking" or "Offer for guests". The widget only shows the price for offer types with payment, that is "Invoice", "PayPal Checkout" and "PayPal (legacy)", and only if a price has been entered.
+
+On the right of the row you see the status of the offer:
+
+- "Bookable": the offer can be booked now.
+- "Planned": the period of the offer has not started yet.
+- "Finished": the period of the offer has expired.
+- "Not available": the status of the implementation does not match the condition selected in the offer under "Available if".
+
+If the offer has a period, a time indication follows below the status: "Starts in \<number\> days", "Ends in \<number\> days", "Ends today" or "Ended on" with the date. How you create offers, in which catalog they appear and when they are available is described under [Tab Catalog](#tab_catalog) and under [Publish offers](catalog2.0_angebote.md#offer_publish).
+
+If the implementation has no offer yet, the widget shows "No offers available yet". The footer states the number of offers. Use the "Details" button to go directly to the "Catalog" tab of this implementation.
+
+The widget only appears for the implementation itself, not for its subordinate elements. In addition, Catalog V2 and [access control](../../manual_admin/administration/Core_functions/index.md#access_control) must be switched on in the system administration, access control under `Administration > Core configuration > Access control`. The same people see it as the "Catalog" tab: administrators, course planners, product owners and principals.
 
 ### To-do widget [:octicons-tag-16:{ title="from Release 21.0 (OO-9422)" }](https://track.frentix.com/issue/OO-9422){:target="_blank"} {: #widget_todos}
 
@@ -500,7 +554,7 @@ Two modes are available for the individual element:
 | On status change | OpenOlat triggers an action as soon as the implementation or element status reaches a certain value. |
 | Time-controlled | OpenOlat triggers an action relative to the start or end of the implementation period. |
 
-Time-controlled rules calculate from the begin or the end in the [execution period](#tab_settings_execution). If an element has no such date itself, the date of the nearest superordinate element that has one applies. If it is missing there too, OpenOlat does not execute the rule. For a one-day implementation, the day of the implementation is both the begin and the end. [:octicons-tag-16:{ title="from Release 21.1.0 (OO-9807)" }](https://track.frentix.com/issue/OO-9807){:target="_blank"}
+Time-controlled rules calculate from the begin or the end in the [execution period](#tab_settings_execution). If an element has no such date itself, the date of the nearest superordinate element that has one applies. If it is missing there too, OpenOlat does not execute the rule. For a one-day implementation, the day of the implementation is both the begin and the end.
 
 **Execution of the rules:**
 

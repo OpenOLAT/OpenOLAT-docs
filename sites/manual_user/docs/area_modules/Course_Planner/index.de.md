@@ -136,9 +136,9 @@ Diese administrative Planungsarbeit kann von einem/einer Kursplaner:in auch scho
 
 Unabhängig von diesen administrativen Aufgaben (durchgeführt von einem/einer Kursplaner:in) kann ein Kurs von Autor:innen als Template erstellt und dann in alle Durchführungen eingebunden werden. 
 
-Die Instanzierung der Kurse kann auch automatisch auf einen bestimmbaren Termin vorgenommen werden.
+Die Instanziierung der Kurse kann auch automatisch auf einen bestimmbaren Termin vorgenommen werden.
 
-![Der Template-Kurs A aus der Content-Erstellung wird in jede der drei Durchführungen instanziert](../assets/course_planner_planning_single_course2_v2_de.png){ class="shadow lightbox" title="Planung für Einzelkurse" }
+![Der Template-Kurs A aus der Content-Erstellung wird in jede der drei Durchführungen instanziiert](../assets/course_planner_planning_single_course2_v2_de.png){ class="shadow lightbox" title="Planung für Einzelkurse" }
 
 Die Mitglieder können z.B. direkt durch Selbstbuchung eines Angebots im Katalog zu den einzelnen Durchführungen hinzugefügt werden.
 
@@ -191,7 +191,7 @@ Nach der Aktivierung des Course Planners durch einen/eine Systemadministrator:in
 
 Administrator:innen und Principals haben ebenfalls Zugriff. (Auch diese Rollen sind evtl. auf Organisationseinheiten beschränkt.)
 
-Principals haben dabei ausschliesslich lesenden Zugriff auf den gesamten Course Planner: Aktionen wie "Status ändern", "Entfernen" oder "Instanzieren" stehen ihnen nicht zur Verfügung. Öffnen Principals einen Kurs direkt aus dem Course Planner heraus, gilt dieselbe Leserechte-Beschränkung auch für die Kursansicht.
+Principals haben dabei ausschliesslich lesenden Zugriff auf den gesamten Course Planner: Aktionen wie "Status ändern", "Entfernen" oder "Instanziieren" stehen ihnen nicht zur Verfügung. Öffnen Principals einen Kurs direkt aus dem Course Planner heraus, gilt dieselbe Leserechte-Beschränkung auch für die Kursansicht.
 
 !!! info "Hinweis für die Einschränkung als Principal"
     Die Lese-Einschränkung ist dann aktiv, wenn der Principal auch nur diese Rolle ausübt. Es kann Querverbindungen geben, wenn ein User z.B. mehrere Rollen in einem Produkt hat. Dann kann dieser User aktiv werden, wo es die Rolle entsprechend zulässt. z.B. in einem To-do welches "ihm" zugewiesen ist.
@@ -238,7 +238,7 @@ Legende: :material-check: Zugang beziehungsweise Aktion verfügbar · :material-
 | Durchführung | Erstellen, Lesen, Bearbeiten, Löschen | Erstellen, Lesen, Bearbeiten, Löschen | Erstellen, Lesen, Bearbeiten, Löschen | Lesen | Lesen (nur die Durchführung des eigenen Elements) | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
 | Element | Erstellen, Lesen, Bearbeiten, Löschen | Erstellen, Lesen, Bearbeiten, Löschen | Erstellen, Lesen, Bearbeiten, Löschen | Lesen | Lesen, Bearbeiten | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
 | Termin | Erstellen, Lesen, Bearbeiten, Löschen | Erstellen, Lesen, Bearbeiten, Löschen | Erstellen, Lesen, Bearbeiten, Löschen | Lesen | Erstellen, Lesen, Bearbeiten, Löschen | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
-| Template | Hinzufügen, Lesen, Instanzieren, Entfernen | Hinzufügen, Lesen, Instanzieren, Entfernen | Hinzufügen, Lesen, Instanzieren, Entfernen | Lesen | Hinzufügen, Lesen, Instanzieren, Entfernen | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
+| Template | Hinzufügen, Lesen, Instanziieren, Entfernen | Hinzufügen, Lesen, Instanziieren, Entfernen | Hinzufügen, Lesen, Instanziieren, Entfernen | Lesen | Hinzufügen, Lesen, Instanziieren, Entfernen | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
 | Kurs | Hinzufügen, Lesen, Entfernen | Hinzufügen, Lesen, Entfernen | Hinzufügen, Lesen, Entfernen | Lesen | Hinzufügen, Lesen, Entfernen | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
 | To-do | Erstellen, Lesen, Bearbeiten, Löschen | Erstellen, Lesen, Bearbeiten, Löschen | Erstellen, Lesen, Bearbeiten, Löschen | Lesen | Erstellen, Lesen, Bearbeiten, Löschen | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
 | To-do (zugewiesen oder delegiert) | :material-check: | :material-check: | :material-check: | :material-cancel: | :material-check: | :material-check: | :material-cancel: | :material-cancel: | :material-cancel: |

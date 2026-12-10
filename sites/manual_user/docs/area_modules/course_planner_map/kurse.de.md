@@ -3,7 +3,7 @@
 !!! warning "Konzeptstudie: mögliche neue Darstellung"
     Diese Seite ist Teil eines Versuchs, wie der visuelle Einstieg in den Course Planner künftig aussehen könnte. Die Inhalte sind bewusst verkürzt. Verbindlich ist die reguläre Handbuchseite [Course Planner](../../Course_Planner/).
 
-Kurse werden eingebunden statt dupliziert: Bestehende Kurse erhalten den Verwendungszweck «Verwendung im Course Planner», Kurstemplates werden erst bei Bedarf zu echten Kursen instanziert. Titel, Kennzeichen und Daten bleiben mit dem Element synchron.
+Kurse werden eingebunden statt dupliziert: Bestehende Kurse erhalten den Verwendungszweck «Verwendung im Course Planner», Kurstemplates werden erst bei Bedarf zu echten Kursen instanziiert. Titel, Kennzeichen und Daten bleiben mit dem Element synchron.
 
 ## Wie setze ich das um?
 
@@ -19,7 +19,7 @@ Kurs bzw. Kurstemplate als Lernressource vorhanden und auf den Verwendungszweck 
 
 ## Zusammenhänge
 
-Eingebundene Kurse haben keine eigenständige Mitgliederverwaltung: Diese läuft über die Durchführung. Kurstemplates werden je Durchführung instanziert (kopiert) und bleiben danach unabhängig vom Original.
+Eingebundene Kurse haben keine eigenständige Mitgliederverwaltung: Diese läuft über die Durchführung. Kurstemplates werden je Durchführung instanziiert (kopiert) und bleiben danach unabhängig vom Original.
 
 ## Weiterführende Informationen {: #further_information}
 
