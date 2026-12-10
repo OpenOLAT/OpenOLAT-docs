@@ -3,12 +3,12 @@
 
 ![The entry Groups in the group People and courses on the Coaching entry page leads to the list of your coached groups](assets/coaching_groups1_v2_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.12.09" }
 
-![Group list with the columns Name, number of courses, number of participants, Logged in with traffic light colour, Passed as a bar and average points.](assets/coaching_groups2_v1_de.png){ class="shadow lightbox" title="Groups tool of the Coaching Tool" }
+![Marked group list: for each group the columns Name, #Courses, #Participants, Logged in with traffic light colour, Passed as a bar and ø Score](assets/coaching_groups2_v2_en.png){ class="shadow lightbox" title="Group list in Coaching · 2026.12.09" }
 
 
-### WHOM does the list show? {: #groups_who}
+## WHOM does the list show? {: #groups_who}
 
-The menu item "Groups" shows the list of all groups you coach, but only groups from courses that are in the Coaching Tool.
+The entry "Groups" shows the list of all groups you coach, that is, groups in courses you coach.
 
 Unlike the people and course overview, the group overview only shows the OpenOlat users who are registered in one of the course-related groups.
 
@@ -18,13 +18,13 @@ Unlike the people and course overview, the group overview only shows the OpenOla
 ---
 
 
-### WHAT does the list show? {: #groups_what}
+## WHAT does the list show? {: #groups_what}
 
 You see at a glance,
 
-* in how many courses the respective group is involved,
-* whether all group members have already logged into the group at least once,
-* how many participants the group has in total,
+* in how many courses the respective group is involved (column "#Courses"),
+* how many participants the group has (column "#Participants"). Only group members with the role participant are counted, no coaches. If the group is involved in several courses, each person counts once per course,
+* how many participants have already started the course at least once (column "Logged in"). Here, too, each person counts once per course,
 * how many group members have already passed the associated course (if passing has been configured in the course)
 * and which average score the group members have achieved.
 
@@ -40,6 +40,7 @@ When you then click on a username, the assessment tool for that person opens and
 
 ## Further information {: #further_information}
 
+**Further reading**<br>
 [Coaching: People >](../area_modules/Coaching_People.md)<br>
 [Coaching: Courses >](../area_modules/Coaching_Courses.md)<br>
 [Coaching: Educational products >](../area_modules/Coaching_Educational_Products.md)<br>

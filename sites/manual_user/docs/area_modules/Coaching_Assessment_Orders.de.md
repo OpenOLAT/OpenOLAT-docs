@@ -7,7 +7,7 @@ Hier sehen Sie, an welchen Stellen noch konkrete Coaching-Aktionen wie Bewertung
 
 Je nach Rolle sind neben Ihren eigenen Bewertungsaufträgen auch die übrigen angezeigt und Sie können sich einen Überblick verschaffen.
 
-![Liste mit Anmeldename, Name, Betreuer:in, Kursname, Baustein, letzter Aktualisierung und dem Link Bewerten](assets/coaching_assessment_orders_open_assessments_v1_de.png){ class="shadow lightbox" title="Tab Offene Bewertungen unter Bewertungsaufträge" }
+![Je offene Bewertung Nachname, Vorname, Betreuer:in, Kursname, Baustein, Letzte Benutzer:in Aktualisierung und der Link Bewerten](assets/coaching_assessment_orders_open_assessments_v2_de.png){ class="shadow lightbox" title="Tab Offene Bewertungen unter Bewertungsaufträge · 2026.12.09" }
 
 ---
 
@@ -56,6 +56,8 @@ Zwei weitere Wege führen zu einem Bewertungsauftrag:
 ### Tab Offene Bewertungen [:octicons-tag-16:{ title="ab Release 16.1 (OO-5851)" }](https://track.frentix.com/issue/OO-5851) {: #tab_open_assessments}
 
 Hier haben Sie Zugriff auf alle Kursbausteine, die noch zu bewerten sind. Diese können entsprechend der Spalten sortiert und dann einzeln ausgewählt und bewertet werden. Mit Klick auf den Link "Bewerten" gelangt man in das entsprechende Bewertungsformular.
+
+Je Zeile sehen Sie "Nachname", "Vorname", "Betreuer:in", "Kursname", "Baustein" und "Letzte Benutzer:in Aktualisierung", also den Zeitpunkt, zu dem die teilnehmende Person zuletzt selbst am Kursbaustein gearbeitet hat. Personen, die administrative Benutzerattribute sehen dürfen, sehen zusätzlich die Spalte "Anmeldename".
 
 Eine Zeile erscheint, sobald der Bewertungseintrag der teilnehmenden Person auf dem Status "Korrigieren" steht. Diesen Status erzeugen die manuelle Korrektur eines [Tests](../learningresources/Course_Element_Test/Test_Setup.de.md#section_correction), die Schritte "Feedback", "Korrektur", "Peer-Review" und "Bewertung" beim Kursbaustein [Aufgabe](../learningresources/Course_Element_Task/index.de.md) sowie der Schalter "Status Korrigieren setzen, wenn Zugriff gewährt" beim Kursbaustein [Bewertung](../learningresources/Course_Element_Assessment.de.md). Betreuende sehen diese Schritte in der Spalte "Schritt", wenn sie die Aufgabe im Kurs öffnen.
 

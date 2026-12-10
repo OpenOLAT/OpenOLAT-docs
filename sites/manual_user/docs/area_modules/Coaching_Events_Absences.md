@@ -11,16 +11,16 @@ You already see the upcoming events of the current week on the Coaching entry pa
 Here you see the events and absences across all courses you are responsible for. If you are looking for the events of a single person, for example as a line manager, you find them in the detail view of the person in the tab [Events & Absences](Coaching_People.md#tab_lectures). Separate prerequisites apply there.
 
 
-## As coach - As master coach [:octicons-tag-16:{ title="from Release 14.1 (OO-4216)" }](https://track.frentix.com/issue/OO-4216) {: #tabs_coach-master_coach}
+## As teacher - As master coach [:octicons-tag-16:{ title="from Release 14.1 (OO-4216)" }](https://track.frentix.com/issue/OO-4216) {: #tabs_coach-master_coach}
 
-![Marked buttons As coach and As master coach above the tab bar switch the role for which you see events and absences](assets/coaching_events_absences_events_coach-master_v2_en.png){ class="shadow lightbox" title="Events tool of Coaching · 2026.10.09" }
+![Marked buttons As teacher and As master coach above the tab bar switch the role for which you see events and absences](assets/coaching_events_absences_events_coach-master_v3_en.png){ class="shadow lightbox" title="Events tool of Coaching · 2026.12.09" }
 
-If you are a teacher of events and at the same time master coach of an implementation, you choose above the tab bar for which role you see the events and absences:
+If you are a teacher of events and at the same time master coach of an implementation, you use the scope buttons above the tab bar to choose for which role you see the events and absences:
 
-* **As coach** shows the events where you are entered as teacher.
+* **As teacher** shows the events where you are entered as teacher.
 * **As master coach** shows the events and absences of your classes, that is, of the implementations where you are master coach.
 
-If you have only one of the two roles, the buttons are missing and you see the events of this role directly. Who is master coach is set in the [Course Planner](../../manual_user/area_modules/Course_Planner/index.md) for each implementation separately. This requires the Course Planner module to be switched on.
+If you have only one of the two roles, the scope selection is missing and you see the events of this role directly. Who is master coach is set in the [Course Planner](../../manual_user/area_modules/Course_Planner/index.md) for each implementation separately. This requires the Course Planner module to be switched on.
 
 [To the top of the page ^](#events)
 
@@ -29,11 +29,11 @@ If you have only one of the two roles, the buttons are missing and you see the e
 
 ## Tab Cockpit [:octicons-tag-16:{ title="from Release 14.1 (OO-4215)" }](https://track.frentix.com/issue/OO-4215) {: #tab_cockpit}
 
-In the "Cockpit" tab you see the "Daily overview" with the sections "Events", "Absences" and "Notices" for today. What they contain depends on whether you have chosen "As coach" or "As master coach" above. In the role "As master coach", the section "Events" is missing. Use the arrows and the date field on the right to switch to another day.
+In the "Cockpit" tab you see the "Daily overview" with the sections "Events", "Absences" and "Notices" for today. What they contain depends on whether you have chosen the scope "As teacher" or "As master coach" above. In the scope "As master coach", the section "Events" is missing. Use the arrows and the date field on the right to switch to another day.
 
 If events of past days are not closed yet, a notice above the list names these days. A click on a day shows its daily overview.
 
-![Marked date selection, event with counters and button to close the absence recording in the daily overview, below it the absences and notices of the day](assets/coaching_events_absences_tab_events_cockpit_v2_en.png){ class="shadow lightbox" title="Tab Cockpit in the Events tool of Coaching · 2026.10.09" }
+![Marked date selection switches the day, the event row shows its counters, button Close events for 12/9/2026 closes the day; below it the absences and notices](assets/coaching_events_absences_tab_events_cockpit_v3_en.png){ class="shadow lightbox" title="Tab Cockpit in the Events tool of Coaching · 2026.12.09" }
 
 A click on the book icon in the row of an event lets you record the absences.
 
@@ -41,7 +41,7 @@ In the 3-dot menu at the end of the row, you export the event as an Excel file w
 
 A click on the course title opens the events of this course.
 
-If system administrators allow the [Daily recording of absences](../../manual_admin/administration/Modules_Events_and_Absences.md#daily_absence_recording) for all events of the current day, the button "Close events for ..." appears below the list in the role "As coach". After a confirmation, it closes all events of this day. The setting is in the system administration under: `Administration > Modules > Events / Absences > Configuration`
+If system administrators allow the [Daily recording of absences](../../manual_admin/administration/Modules_Events_and_Absences.md#daily_absence_recording) for all events of the current day, the button "Close events for ..." appears below the list in the scope "As teacher". After a confirmation, it closes all events of this day. The setting is in the system administration under: `Administration > Modules > Events and absences > Configuration`
 
 [To the top of the page ^](#events)
 
@@ -54,7 +54,7 @@ In the "Events" tab you see all events you are responsible for. Use the buttons 
 
 If absences still need to be recorded for events, a notice above the buttons shows their number. The link "Show event(s) with open absences" shows only these events.
 
-![Period buttons, filter tabs and filters Product, Execution, Teachers and Absences narrow down the event list with status, book icon and asterisk symbol](assets/coaching_events_absences_tab_events_events_v2_en.png){ class="shadow lightbox" title="Tab Events in the Events tool of Coaching · 2026.10.09" }
+![Marked period buttons, filter tabs All, Relevant, Pending, Closed and filters Status, Teachers, Absences and More... narrow down the event list](assets/coaching_events_absences_tab_events_events_v3_en.png){ class="shadow lightbox" title="Tab Events in the Events tool of Coaching · 2026.12.09" }
 
 With the gear icon at the top right above the list, you choose which columns the list shows. In the row of an event you find:
 
@@ -79,11 +79,11 @@ In the "Absences" tab you then see the recorded absences. Use the fields above t
 * **Date**: the period the absences fall in.
 * **Display**: "All" or only "Unauthorized".
 
-![Marked search field with date range and marked display All or Unauthorized narrow down the list of recorded absences with date, course, event, location, absent and authorized](assets/coaching_events_absences_tab_absences1_v2_en.png){ class="shadow lightbox" title="Tab Absences in the Events tool of Coaching · 2026.10.09" }
+![Marked search form with Search, Date and Display All or Unauthorized narrows down the list of recorded absences](assets/coaching_events_absences_tab_absences1_v3_en.png){ class="shadow lightbox" title="Tab Absences in the Events tool of Coaching · 2026.12.09" }
 
 To excuse an absence, tick the absence in the first column. The "Authorize absence" button then appears above the list.
 
-![Marked button Authorize absence appears above the list as soon as an absence is ticked](assets/coaching_events_absences_authorize_v2_en.png){ class="shadow lightbox" title="Tab Absences in the Events tool of Coaching · 2026.10.09" }
+![As soon as the marked row is ticked, the button Authorize absence with 1 selected entry appears above the list](assets/coaching_events_absences_authorize_v3_en.png){ class="shadow lightbox" title="Tab Absences in the Events tool of Coaching · 2026.12.09" }
 
 [To the top of the page ^](#events)
 
@@ -94,7 +94,7 @@ To excuse an absence, tick the absence in the first column. The "Authorize absen
 
 In the "Notices" tab, all notices on absences and dispensations are listed under "Notices of absence / dispensations".
 
-![Marked filters narrow down the list of notices, the marked buttons record a new absence, a new dispensation or a new notice of absence](assets/coaching_events_absences_tab_notices_v2_en.png){ class="shadow lightbox" title="Tab Notices in the Events tool of Coaching · 2026.10.09" }
+![Marked filters Search, Type of notice, Reason and Date narrow down the notices; the buttons Record new absence, Record new dispensation and Record new notice of absence add a new notice](assets/coaching_events_absences_tab_notices_v3_en.png){ class="shadow lightbox" title="Tab Notices in the Events tool of Coaching · 2026.12.09" }
 
 Use the fields above the list to narrow down the notices:
 
@@ -114,17 +114,17 @@ You record a new notice with the buttons "Record new absence", "Record new dispe
 
 ## Tab Appeals {: #tab_appeals}
 
-In this tab you see the appeals submitted for your events. The tab only exists if system administrators have [enabled appeals](../../manual_admin/administration/Modules_Events_and_Absences.md#appeal_enabled) and your role may see appeals: as coach with the option ["Teachers can see appeals"](../../manual_admin/administration/Modules_Events_and_Absences.md#teacher_see_appeal), as master coach with ["Master coaches can see appeals"](../../manual_admin/administration/Modules_Events_and_Absences.md#mastercoach_see_appeal). As a rule, absence managers process the appeals in the cross-course [Absence management](../area_modules/Absence_Management.md).
+In this tab you see the appeals submitted for your events. The tab only exists if system administrators have [enabled appeals](../../manual_admin/administration/Modules_Events_and_Absences.md#appeal_enabled) and your role may see appeals: as teacher with the option ["Teachers can see appeals"](../../manual_admin/administration/Modules_Events_and_Absences.md#teacher_see_appeal), as master coach with ["Master coaches can see appeals"](../../manual_admin/administration/Modules_Events_and_Absences.md#mastercoach_see_appeal). As a rule, absence managers process the appeals in the cross-course [Absence management](../area_modules/Absence_Management.md).
 
 Use the fields above the list to narrow down the appeals:
 
-* **Search**: for users, coaches and events.
+* **Search**: for users, teachers and events.
 * **Status**: "Pending", "Rejected" or "Approved", one or several together. "Pending" is preselected.
 * **Date**: the period the appeals fall in.
 
 If there are pending appeals, a notice above the list shows their number.
 
-![Marked search field with status filter set to Pending and date range above the appeal list with one pending appeal, above it the notice about one pending appeal](assets/coaching_events_absences_tab_appeals_v2_en.png){ class="shadow lightbox" title="Tab Appeals in the Events tool of Coaching · 2026.10.09" }
+![Marked are the notice, the search form and the list with one pending appeal for the event of 12/2/2026: pending appeals are visible at once and can be edited directly](assets/coaching_events_absences_tab_appeals_v3_en.png){ class="shadow lightbox" title="Tab Appeals in the Events tool of Coaching · 2026.12.10" }
 
 [To the top of the page ^](#events)
 
@@ -140,9 +140,9 @@ You can also reach the people via a course or a product. For this, two links sta
 * **Search by courses** lists your courses. A click on a course shows its participants.
 * **Search by products** lists the elements of your products, for example implementations. A click on an element shows its participants.
 
-With the link "Search by participants" you return to the person search. In the role "As master coach", "Search by teachers" is also available.
+With the link "Search by participants" you return to the person search. In the scope "As master coach", "Search by teachers" is also available.
 
-![The large title shows the selected Search by participants, next to it two links switch to the search by courses or by products](assets/coaching_events_absences_tab_user_search_v2_en.png){ class="shadow lightbox" title="Tab User search in the Events tool of Coaching · 2026.10.08" }
+![Marked title Search by participants shows the selected search, the links Search by courses and Search by products switch it; below it a search result](assets/coaching_events_absences_tab_user_search_v3_en.png){ class="shadow lightbox" title="Tab User search in the Events tool of Coaching · 2026.12.09" }
 
 [To the top of the page ^](#events)
 

@@ -1,25 +1,33 @@
 # Coaching - Courses {: #courses}
 
 
-![Courses in Coaching, scope Other resources: learning resources that you own and that are embedded in courses, tabs Favourites, All and Finished, at the right the info icon for the Info page](assets/coaching_courses2_v4_en.png){ class="shadow lightbox" title="Courses in Coaching, scope Other resources · 2026.10.27" }
+![Next to the scope Courses, the scope Other resources lists your own learning resources, here a wiki, a form and a test, with filter tabs, filters and status](assets/coaching_courses2_v5_en.png){ class="shadow lightbox" title="Courses in Coaching, scope Other resources · 2026.12.09" }
 
 
 ### WHICH courses does the list show? {: #courses_which}
 
-The menu item "Courses" in the Coaching Tool shows the learning resources you are responsible for. Above the list, you use the scope to choose which resources the list loads:
+The menu item "Courses" in the Coaching Tool shows the learning resources you are responsible for. You see it if you are master coach or coach in at least one course, or if you own at least one learning resource in the status "Preparation" to "Finished". This can also be a test or a wiki, not only a course. The list has two scopes:
 
-* **As coach**: courses in which you are coach.
-* **As owner**: courses with the usage "Standalone" or "Use in Course Planner" that you own.
+* **Courses** [:octicons-tag-16:{ title="from Release 21.2 (OO-9946)" }](https://track.frentix.com/issue/OO-9946){:target="_blank"}: courses with the usage "Standalone" or "Use in Course Planner" that you own or in which you are master coach or coach.
 * **Other resources** [:octicons-tag-16:{ title="from Release 20.1.5 (OO-8870)" }](https://track.frentix.com/issue/OO-8870){:target="_blank"}: learning resources with the usage "Embedding" or "Template" that you own, for example a test, a wiki or a course template.
 
-"As coach" is always available. The scopes "As owner" and "Other resources" only appear if you own at least one matching learning resource with a status from "Preparation" to "Finished". The scope selection itself becomes visible as soon as more than one scope applies to you. In the example shown above, all three scopes are available, "Other resources" is selected.
+The scope selection above the list only appears if the scope "Other resources" is offered to you as well. Otherwise the page shows the list "Courses" directly. In the image at the top of the page, both scopes are available, "Other resources" is selected.
 
-* Under "As coach", the list only shows courses with the status "Access for coach", "Published" or "Finished".
-* Under "As owner", the list shows your courses in every status from "Preparation" to "Finished".
+Up to Release 21.1, the two scopes "As coach" and "As owner" stood in place of the scope "Courses". Today you distinguish by role with the filter "Roles", see [Predefined filter tabs and filters](#courses_filters).
+
+![Up to 21.1 three scopes, from 21.2 the scope Courses with the sources owner, master coach and coach, each with its starting status and counting rule, plus Other resources unchanged](assets/coaching_courses_scope_v1_de.svg){ class="shadow lightbox" title="Scopes of the course list in Coaching up to 21.1 and from 21.2 · 2026.12.09" }
+
+In the scope "Courses", OpenOlat brings together the courses from three roles in one list:
+
+* **Owner**: courses you own, in every status from "Preparation" to "Finished".
+* **Master coach** [:octicons-tag-16:{ title="from Release 21.2 (OO-9111)" }](https://track.frentix.com/issue/OO-9111){:target="_blank"}: courses of Course Planner [implementations](Course_Planner_Implementations.md) in which you are master coach, in the status "Access for coach", "Published" and "Finished". This role only exists if the Course Planner is switched on.
+* **Coach**: courses in which you are coach, in the status "Access for coach", "Published" and "Finished".
+
+Each course appears only once in the list. If you have several of these roles in a course, the first one in the order owner, master coach, coach applies. This role also determines whom the numbers of the row count. In courses you own, the columns count all participants of the course. In courses in which you are master coach or coach, they only count the participants you coach in this role: if, for example, you only coach one group of the course, only its participants count. The column "Participants" can therefore show fewer people than are enrolled in the course.
 
 !!! tip "This is where you find your embedded resources and your templates"
 
-    The scope "Other resources" is intended for people without author rights. You see it if you have neither the role Author nor Learning resource manager nor Administrator. With one of these roles, you manage the same resources in [Authoring](Authoring/index.md); the scope is then not offered to you. For all other owners, it is the only way to a learning resource that is embedded in someone else's course.
+    The scope "Other resources" is intended for people without author rights. You see it if you own at least one such learning resource with a status from "Preparation" to "Finished" and have neither the role Author nor Learning resource manager nor Administrator. With one of these roles, you manage the same resources in [Authoring](Authoring/index.md); the scope is then not offered to you. For all other owners, it is the only way to a learning resource that is embedded in someone else's course.
 
 
 [To the top of the page ^](#courses)
@@ -28,20 +36,22 @@ The menu item "Courses" in the Coaching Tool shows the learning resources you ar
 
 ### Predefined filter tabs and filters [:octicons-tag-16:{ title="from Release 20.0.4 (OO-8677)" }](https://track.frentix.com/issue/OO-8677) {: #courses_filters}
 
-Predefined filter tabs are available above the list. They narrow down which courses are displayed. In the scopes "As coach" and "As owner", six tabs are available:
+Predefined filter tabs are available above the list. They narrow down which courses are displayed. In the scope "Courses", six tabs are available:
 
 * **Favourites**: only the courses you have marked as a favourite.
 * **All**: all courses regardless of status.
-* **Relevant** [:octicons-tag-16:{ title="from Release 20.2.2 (OO-9167)" }](https://track.frentix.com/issue/OO-9167) (selected by default when opening): courses with the status "Published" and "Access for coach", i.e. the currently active courses that may require action.
+* **Relevant** [:octicons-tag-16:{ title="from Release 20.2.2 (OO-9167)" }](https://track.frentix.com/issue/OO-9167) (selected by default when opening): courses with the status "Published" and "Access for coach", i.e. the currently active courses that may require action. If you own courses, the tab also shows the status "Preparation" and "Review" [:octicons-tag-16:{ title="from Release 21.2 (OO-10075)" }](https://track.frentix.com/issue/OO-10075){:target="_blank"}.
 * **Published**: only courses with the status "Published".
 * **Access for coach**: only courses with the status "Access for coach".
 * **Finished**: only courses with the status "Finished".
 
-In the scope "Other resources", only the three tabs "Favourites", "All" and "Finished" are available. The default when opening is "All" here. The tabs "Relevant", "Published" and "Access for coach" are not available here, because OpenOlat does not load course statistics for embedded resources and templates. For the same reason, the filters for visits, assessments, number of participants and certificates are missing. Available here are the filters "Favourites", "Execution period", "Status", "Implementation format" and "Type". If your resources belong to educational products, the filter "Products" is added. Only courses carry an implementation format, course templates included. Tests, wikis and other learning resources drop out of the list when the filter "Implementation format" is active.
+In the scope "Courses", the filter "Status" offers the status "Preparation" and "Review" as soon as you own courses. If you have more than one of the three roles, the filter "Roles" appears as well, with the values "As course owner", "As master coach" and "As coach". With it you narrow down the list to the courses of one role, for example to the courses you only coach. A course counts towards the role with which it appears in the list [:octicons-tag-16:{ title="from Release 21.2 (OO-9946)" }](https://track.frentix.com/issue/OO-9946){:target="_blank"}.
 
-If you coach many courses, the filter "Implementation format" brings together the courses with a similar coaching effort, for example the self-study courses whose progress you check continuously. The filter is available in all scopes and narrows down the list to courses of one or more formats, for example to all lectures [:octicons-tag-16:{ title="from Release 21.0.6 (OO-9879)" }](https://track.frentix.com/issue/OO-9879){:target="_blank"}. All formats that are defined in the system administration under `Administration > Modules > Course`, tab "Implementation formats" are available for selection, see [Module Course](../../manual_admin/administration/Modules_Course.md#implementation_formats). The format of a course is selected in the course under `Course > Administration > Settings`, tab "Metadata", see [Implementation format](../learningresources/Course_Settings_Metadata.md#educational_type). Courses without a selected format do not appear when the filter is active.
+In the scope "Other resources", the same six tabs are available [:octicons-tag-16:{ title="from Release 21.2 (OO-10075)" }](https://track.frentix.com/issue/OO-10075){:target="_blank"}. Because you own these resources, "Relevant" covers the status "Preparation", "Review", "Access for coach" and "Published" here. The default when opening is "All" here. OpenOlat does not load course statistics for embedded resources and templates. That is why the filters for visits, assessments, number of participants and certificates are missing here. Available here are the filters "Favourites", "Execution period", "Status", "Implementation format" and "Type". If your resources belong to educational products, the filter "Products" is added. Only courses carry an implementation format, course templates included. Tests, wikis and other learning resources drop out of the list when the filter "Implementation format" is active.
 
-![Filter Implementation format with Blended-learning and Lecture selected, the list shows only courses of these formats, the column Implementation format names the format per course](assets/coaching_courses_educational_type_filter_v1_en.png){ class="shadow lightbox" title="Courses in Coaching, filter Implementation format · 2026.10.27" }
+If you coach many courses, the filter "Implementation format" brings together the courses with a similar coaching effort, for example the self-study courses whose progress you check continuously. The filter is available in both scopes and narrows down the list to courses of one or more formats, for example to all lectures [:octicons-tag-16:{ title="from Release 21.0.6 (OO-9879)" }](https://track.frentix.com/issue/OO-9879){:target="_blank"}. All formats that are defined in the system administration under `Administration > Modules > Course`, tab "Implementation formats" are available for selection, see [Module Course](../../manual_admin/administration/Modules_Course.md#implementation_formats). The format of a course is selected in the course under `Course > Administration > Settings`, tab "Metadata", see [Implementation format](../learningresources/Course_Settings_Metadata.md#educational_type). Courses without a selected format do not appear when the filter is active.
+
+![Filter Implementation format set to Blended-learning and Self-study, the column Implementation format shows only these formats](assets/coaching_courses_educational_type_filter_v2_en.png){ class="shadow lightbox" title="Courses in Coaching, filter Implementation format · 2026.12.09" }
 
 For more information on working with filters and filter tabs in general, see [Working with tables](../basic_concepts/Table_Concept.md). A tab of this view can also be set as a [personal landing page](../personal_menu/Settings.md#landing_page).
 
@@ -71,13 +81,13 @@ The wildcard thus behaves in the same way as in the [Courses](Courses.md) area.
 
     By clicking on the small buttons at the top right above the list, you can switch between list view and table view at any time.
 
-![Course list in table view: per course participants, visits, progress, success status, score and certificates, at the right the icons for the Assessment tool and the Info page](assets/coaching_courses3_v4_en.png){ class="shadow lightbox" title="Courses in Coaching in table view · 2026.11.02" }
+![Table view, chosen with the two view buttons: per course Time period, Begin, End, Status, Participants, Not visited and Last visit](assets/coaching_courses3_v5_en.png){ class="shadow lightbox" title="Courses in Coaching in table view · 2026.12.09" }
 
 
 You see at a glance, for example,
 
-* in which courses (learning resources) you are coach,
-* how many participants are in these courses
+* which courses you own and in which you are master coach or coach,
+* how many participants you accompany in these courses
 * and how far the processing of these courses has progressed overall.
 
 From this list, you can switch directly to a course and its assessment tool.<br>
@@ -92,12 +102,14 @@ You can choose which columns are displayed by clicking on the gear icon at the t
 * **Title**
 * **Ext. ID** (external ID, which may follow a different system than the ID automatically assigned by OpenOlat)
 * **Reference**
+* **Time period** (time period the course uses as its implementation period, for example a semester) [:octicons-tag-16:{ title="from Release 21.2 (OO-10075)" }](https://track.frentix.com/issue/OO-10075){:target="_blank"}
+* **Time period desc.** (description of this time period) [:octicons-tag-16:{ title="from Release 21.2 (OO-10075)" }](https://track.frentix.com/issue/OO-10075){:target="_blank"}
 * **Begin** (begin of the implementation period of this course)
 * **End** (end of the implementation period of this course)
 * **Implementation format** (format selected in the course under `Course > Administration > Settings`, tab "Metadata", for example "Lecture"; hidden by default)
-* **Ref.** (number of references, only with an active Course Planner)
+* **Ref.** (number of products whose implementations use this course, only with the Course Planner switched on. A click on the number opens a window with these products and a link to each product. As owner you see all products, in the other roles only the products in whose implementations you have this role.)
 * **Status** (status of the learning resource, for example "Access for coach", "Published" or "Finished")
-* **Participants** (number of all participants)
+* **Participants** (number of participants, counted according to your role in the course, see [WHICH courses does the list show?](#courses_which))
 * **Visited** (number of participants who have already visited this course)
 * **Not visited** (number of participants who have never visited this course)
 * **Last visit** (time when participants last visited the course)
@@ -111,9 +123,13 @@ You can choose which columns are displayed by clicking on the gear icon at the t
 * **Assessment tool** (clickable icon that leads directly to the assessment tool of this course)
 * **Info page** (clickable info icon, a circle with "i". A click opens the info page of the course in this row with the details entered in the course under `Course > Administration > Settings`.) [:octicons-tag-16:{ title="from Release 21.1 (OO-9758)" }](https://track.frentix.com/issue/OO-9758){:target="_blank"}
 
+Hidden by default are the columns ID, Technical Type, Ext. ID, Time period desc., Implementation format, Visited, Passed, Not passed and Undefined. The columns "Time period" and "Time period desc." only exist if the [Module Time periods](../../manual_admin/administration/Modules_Time_Period.md) is switched on.
+
+The list only shows the success status for courses that have a success status. If the top course element, in the course editor the entry with the course title, delivers no success status, the columns "Success status", "Passed" and "Not passed" stay empty. The column "Undefined" keeps counting [:octicons-tag-16:{ title="from Release 21.2 (OO-10092)" }](https://track.frentix.com/issue/OO-10092){:target="_blank"}.
+
 At the right edge of each row, the three-dot menu opens the actions for this entry: "Assessment tool", "Info page" and "Open in new tab". The menu contains the entry "Assessment tool" only for courses and tests.
 
-In the scope "Other resources", the list shows no participant, progress and certificate columns and no assessment tool, neither as a column nor in the three-dot menu. Available here are the columns ID, Bookmark, Type, Technical Type, Title, Ext. ID, Reference, Begin, End, Implementation format, Ref., Status and Info page.
+In the scope "Other resources", the list shows no participant, progress and certificate columns and no assessment tool, neither as a column nor in the three-dot menu. Available here are the columns ID, Bookmark, Type, Technical Type, Title, Ext. ID, Reference, Time period, Time period desc., Begin, End, Implementation format, Ref., Status and Info page.
 
 !!! tip "Exact numbers for the success status"
 
@@ -130,6 +146,7 @@ In the scope "Other resources", the list shows no participant, progress and cert
 **Mentioned on this page**<br>
 [Authoring - Overview >](Authoring/index.md)<br>
 [Module Course >](../../manual_admin/administration/Modules_Course.md)<br>
+[Module Time periods >](../../manual_admin/administration/Modules_Time_Period.md)<br>
 [Course Settings - Tab Metadata >](../learningresources/Course_Settings_Metadata.md)<br>
 [Working with tables >](../basic_concepts/Table_Concept.md)<br>
 [Personal Configuration: Settings >](../personal_menu/Settings.md)<br>

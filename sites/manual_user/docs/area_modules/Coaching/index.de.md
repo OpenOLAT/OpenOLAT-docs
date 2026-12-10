@@ -104,12 +104,11 @@ Daneben haben auch administrative Rollen Zugriff.
 
 ## Die Fokus-Elemente {: #focus_elements}
 
-Im Coaching Tool wird Ihnen oft eine Liste mit den von Ihnen betreuten Personen angezeigt.
-Sind Sie z.B. nur in einem Kurs direkt Betreuer:in, aber daneben Ausbildungsverantwortliche:r, dann können Sie auf Grund dieser Rolle auch auf alle anderen Teilnehmenden zugreifen.
+Im Coaching Tool sehen Sie oft eine Liste der Personen, die Sie betreuen. Betreuen Sie Personen in mehreren Rollen, sind Sie zum Beispiel in einem Kurs Betreuer:in und daneben Ausbildungsverantwortliche:r, wählen Sie die Rolle mit den Fokus-Elementen über der Liste. Die Liste zeigt dann nur die Personen, die Sie in dieser Rolle betreuen.
 
-Mit den Fokus-Elementen über der Liste können Sie eine Ihrer Rollen wählen. Damit erhalten Sie eine Vorauswahl. In der Liste befinden sich dann nur noch von Ihnen betreute Personen, die Sie in dieser Rolle betreuen.
+Über der Liste "Personen" stehen die Fokus-Elemente in dieser Reihenfolge, jedes nur mit der passenden Rolle: "Teilnehmer:innen" für die Teilnehmenden der Kurse, in denen Sie Betreuer:in, Besitzer:in oder Klassenlehrer:in sind, dann "Als Principal", "Als Linienvorgesetzte:r", "Als Ausbildungsverantwortliche:r" und "Als" mit dem Namen jeder eigenen Rolle einer Personenbeziehung. Haben Sie nur eine dieser Rollen, fehlen die Fokus-Elemente, und die Liste zeigt gleich Ihre Personen. "Teilnehmer:innen" zählt dabei als ein Fokus, auch wenn Sie in einem Kurs Betreuer:in und in einem anderen Besitzer:in sind. Die Einzelheiten beschreibt [Coaching - Personen](../Coaching_People.de.md#people_who). [:octicons-tag-16:{ title="ab Release 21.2 (OO-9946)" }](https://track.frentix.com/issue/OO-9946)
 
-![Markierte Fokus-Buttons über der Personenliste: gewählt ist Als Betreuer:in, daneben Linienvorgesetzte:r; welche Fokus-Buttons erscheinen, hängt von Ihren Rollen ab](../assets/coaching_focus_elements_v2_de.png){ class="shadow lightbox" title="Personenliste im Coaching · 2026.11.02" }
+![Markierte Fokus-Buttons über der Personenliste: gewählt ist Teilnehmer:innen, daneben Als Linienvorgesetzte:r; welche Fokus-Buttons erscheinen, hängt von Ihren Rollen ab](../assets/coaching_focus_elements_v3_de.png){ class="shadow lightbox" title="Personenliste im Coaching · 2026.12.09" }
 
 
 [Zum Seitenanfang ^](#coaching)
@@ -134,35 +133,31 @@ Unter der Navigation folgen die Widgets. Sie zeigen Termine und Kurse auf einen 
 
 Das Widget "Termine" erscheint als Kachel auf der Einstiegsseite des Coachings und zeigt die anstehenden Termine ab dem heutigen Tag bis zum Ende der aktuellen Woche auf einen Blick.
 
-Angezeigt werden nur Termine, in denen Sie selbst als Dozent:in eingetragen sind, und nur aus Kursen mit eigener Terminkonfiguration. Termine aus Bildungsprodukten erscheinen hier nicht.
+Angezeigt werden nur Termine, bei denen Sie selbst als Dozent:in eingetragen sind, und nur Termine eines Kurses mit eingeschalteter Termin- und Absenzenverwaltung. Ein Termin, der nur an einer Durchführung hängt und zu keinem Kurs gehört, erscheint hier nicht.
 
 !!! info "Wichtig"
 
-    Das gleichnamige Widget "Termine" im Course Planner zeigt andere Termine: dort erscheinen Termine aus Bildungsprodukten, für die Sie als Administrator:in, Absenzenverwalter:in, Besitzer:in oder Betreuer:in zuständig sind. Siehe [Course Planner: Dashboard](../Course_Planner_Dashboard.de.md#widget_events).
+    Das gleichnamige Widget "Termine" im Course Planner wählt die Termine anders aus: dort erscheinen Termine aus Bildungsprodukten, für die Sie als Administrator:in, Absenzenverwalter:in, Besitzer:in oder Betreuer:in zuständig sind. Siehe [Course Planner: Dashboard](../Course_Planner_Dashboard.de.md#widget_events).
 
 Das Widget erscheint nur, wenn das Modul Termine und Absenzen systemweit eingeschaltet ist.
 
-#### Kopfbereich und Tagesanzeige
+#### Kopfbereich und Tagesanzeige [:octicons-tag-16:{ title="ab Release 21.2 (OO-9950)" }](https://track.frentix.com/issue/OO-9950)
 
-Der Kopfbereich des Widgets zeigt den Zeitraum der angezeigten Woche mit Monat, Jahr und Kalenderwoche, zum Beispiel "KW 50". Daneben führt der Button "Heute" mit der heutigen Tagesziffer zurück zum aktuellen Tag. Der heutige Tag ist hervorgehoben. Das Wochenende wird optisch zurückgenommen (gedämpft dargestellt).
+Der Kopfbereich des Widgets zeigt den Zeitraum der angezeigten Woche mit Monat, Jahr und Kalenderwoche, zum Beispiel "KW 50". Daneben führt der Button "Heute" mit der heutigen Tagesziffer zurück zum aktuellen Tag. Der heutige Tag ist hervorgehoben, das Wochenende erscheint gedämpft.
 
 #### Wochennavigation
 
-Mit den Schaltflächen `<` und `>` navigieren Sie wochenweise durch die Termine. Eine Woche läuft immer von Montag bis Sonntag. Initial wird die aktuelle Woche ab dem heutigen Tag angezeigt.<br>
-Ein Punkt unter der Tagesziffer markiert die Tage, an denen Termine stattfinden. Die Tagesspalte bleibt beim Scrollen stehen, auch wenn die Woche viele Termine enthält. [:octicons-tag-16:{ title="ab Release 21.0 (OO-9515)" }](https://track.frentix.com/issue/OO-9515)
+Mit den Schaltflächen `<` und `>` navigieren Sie wochenweise durch die Termine. Eine Woche läuft immer von Montag bis Sonntag. Beim Öffnen zeigt das Widget die aktuelle Woche ab heute.<br>
+Ein Punkt unter der Tagesziffer markiert die Tage, an denen Termine stattfinden. Enthält die Woche viele Termine, scrollen Sie in der Terminliste. Wochentag und Datum links neben den Terminen bleiben dabei stehen, solange Termine dieses Tages sichtbar sind. Kopfbereich und Wochenleiste mit den Tagesziffern liegen ausserhalb des Scrollbereichs. [:octicons-tag-16:{ title="ab Release 21.0 (OO-9515)" }](https://track.frentix.com/issue/OO-9515)
 
-### Terminliste {: #widget_events_list}
+### Terminliste [:octicons-tag-16:{ title="ab Release 21.2 (OO-10081)" }](https://track.frentix.com/issue/OO-10081) {: #widget_events_list}
 
-Pro Termin werden folgende Informationen angezeigt:
+Die Termine stehen nach Tagen geordnet, Wochentag und Datum vor dem ersten Termin eines Tages. In der ersten Zeile eines Termins stehen der Beginn, die Stunde gross und die Minuten klein, und der Titel, in der zweiten Zeile der Ort. Ein Klick auf einen Termin öffnet den Kurs, dort das Kurswerkzeug "Termine" mit dem Termin aufgeklappt.
 
-- Wochentag und Datum
-- Status-Indikator
-- Kennzeichen und Titel
-- Ort (mit Ortssymbol)
-- Beginn als Uhrzeit
-
-!!! note "Hinweis"
-    In der schmalen (mobilen) Ansicht entfällt die Ortsspalte.
+- **Ort**: der Ort des Termins mit dem Ortssymbol. Sind für den Termin im Modul "Räume" Räume gebucht, folgen sie nach einem Punkt, zum Beispiel "Campus Nord · SR". Mehrere Räume stehen durch Komma getrennt. Ein Raum erscheint mit seinem Kennzeichen. Hat der Termin einen Raum, aber keinen Ort, steht nach dem Ortssymbol nur der Raum.
+- **Online-Meeting**: Hat der Termin ein Online-Meeting, steht statt des Ortssymbols das Symbol für Online-Meetings. Ohne Ort steht dann der Titel des Meetings oder "Online-Meeting".
+- **Markierung**: Der nächste geplante Termin ist links mit einem gelben Balken markiert. Auch ein Termin, der gerade läuft, ist markiert.
+- **Anwesenheitskontrolle**: Bei einem begonnenen Termin aus einem Kurs mit eingeschalteter Anwesenheitskontrolle steht rechts das Buchsymbol mit dem Tooltip "Absenz editieren". Es öffnet die Anwesenheitskontrolle des Termins im Werkzeug "Termine / Absenzen".
 
 ![Markiertes Widget Termine unter der Navigation der Einstiegsseite: Wochenleiste mit Kalenderwoche und hervorgehobenem heutigem Tag, zwei Termine mit Beginn und Ort und der Button Alle anzeigen](../assets/coaching_widget_events_v3_de.png){ class="shadow lightbox" title="Widgets auf der Einstiegsseite Coaching · 2026.12.09" }
 
@@ -171,11 +166,12 @@ Pro Termin werden folgende Informationen angezeigt:
 Sind in der angezeigten Woche keine Termine vorhanden, erscheint der Hinweis "Keine Termine bis Ende der Woche". Über die Schaltflächen "Vorheriger Termin" und "Nächster Termin" springen Sie zum nächstgelegenen Termin in der Vergangenheit oder Zukunft.
 
 !!! info "Wichtig"
-    Das Widget fehlt ganz, wenn Sie bei keinem Termin als Dozent:in eingetragen sind. Als Dozent:in sehen Sie es nur, wenn Sie zudem Betreuer:in eines Kurses, Besitzer:in einer Lernressource oder Klassenlehrer:in sind. Liegt in der angezeigten Woche kein Termin, erscheint dagegen der Leerzustand.
+    Das Widget erscheint nur, wenn Sie bei mindestens einem Termin als Dozent:in eingetragen sind und zudem Betreuer:in eines Kurses, Besitzer:in einer Lernressource oder Klassenlehrer:in sind. Fehlt eine der beiden Bedingungen, fehlt das Widget ganz. Liegt in der angezeigten Woche kein Termin, erscheint dagegen der Leerzustand.
 
-#### Zur Vollansicht
+#### Fusszeile und Vollansicht
 
-Über den Button "Alle anzeigen" [:octicons-tag-16:{ title="ab Release 20.3 (OO-9244)" }](https://track.frentix.com/issue/OO-9244) gelangen Sie in das Werkzeug "Termine / Absenzen".
+Unten im Widget steht, wie viele Termine die angezeigte Woche hat und welche Kalenderwoche es ist, zum Beispiel "7 Termine – Woche 50". Über den Button "Alle anzeigen" [:octicons-tag-16:{ title="ab Release 20.3 (OO-9244)" }](https://track.frentix.com/issue/OO-9244) gelangen Sie in das Werkzeug "Termine / Absenzen".<br>
+Haben vergangene Termine, bei denen Sie Dozent:in sind, eine Anwesenheitskontrolle, die noch offen oder wieder geöffnet ist, steht daneben ein Button mit ihrer Anzahl, zum Beispiel "3 zu prüfen". Er öffnet im Werkzeug "Termine / Absenzen" den [Tab "Termine"](../Coaching_Events_Absences.de.md#tab_events) mit dem Filter-Tab "Pendent", bei zwei Rollen im Fokus "Als Dozent:in". Der Zeitraum steht dann auf "Individuell" und reicht vom ersten dieser Termine bis heute.
 
 !!! note "Hinweis"
     Das Widget ist eine Schnellübersicht der aktuellen Woche. Das vollständige Werkzeug "Termine / Absenzen" bietet zusätzlich die Tabs Cockpit, Absenzen, Meldungen, Rekurse und Personensuche.
@@ -186,20 +182,26 @@ Sind in der angezeigten Woche keine Termine vorhanden, erscheint der Hinweis "Ke
 
 ### Das Kurs-Widget [:octicons-tag-16:{ title="ab Release 20.2 (OO-8863)" }](https://track.frentix.com/issue/OO-8863) {: #widget_courses}
 
-Das Widget "Kurse - Als Betreuer:in" zeigt die von Ihnen betreuten Kurse.
+Das Widget "Kurse" zeigt die Kurse, in denen Sie Betreuer:in, Besitzer:in oder Klassenlehrer:in sind. Klassenlehrer:innen betreuen die Teilnehmenden einer Durchführung im Course Planner über alle ihre Kurse. Das Widget erscheint, sobald Sie eine dieser Rollen haben, und zeigt dieselben Kurse wie die Kursliste unter dem Eintrag [Kurse](../Coaching_Courses.de.md) der Navigation; nur die Karte "Relevant" zählt anders, siehe unten. Fehlt das Widget trotzdem, haben Sie es vielleicht über [Übersicht anpassen](#overview_customize) ausgeblendet. [:octicons-tag-16:{ title="ab Release 21.2 (OO-9946)" }](https://track.frentix.com/issue/OO-9946)
 
-![Markiertes Widget Kurse mit den Kennzahlen Relevant, Favoriten, Veröffentlicht und Freigabe Betreuer:innen, darunter die betreuten Kurse und der Button Alle anzeigen](../assets/coaching_widget_courses_v3_de.png){ class="shadow lightbox" title="Widgets auf der Einstiegsseite Coaching · 2026.12.09" }
+![Markiertes Widget Kurse mit den Kennzahlen Relevant, Favoriten, Veröffentlicht und Freigabe Betreuer:innen, darunter die betreuten Kurse mit der Zahl der Teilnehmenden und der Button Alle anzeigen](../assets/coaching_widget_courses_v4_de.png){ class="shadow lightbox" title="Widgets auf der Einstiegsseite Coaching · 2026.12.09" }
 
-Über den definierten Filter "Relevant" (standardmässig ausgewählt) oder eine der weiteren Filtervarianten erhalten Sie eine entsprechende Vorauswahl [:octicons-tag-16:{ title="ab Release 20.3 (OO-9195)" }](https://track.frentix.com/issue/OO-9195):
+Über der Tabelle stehen die Kennzahlen als Karten [:octicons-tag-16:{ title="ab Release 20.3 (OO-9195)" }](https://track.frentix.com/issue/OO-9195). In den Einstellungen des Widgets, Zahnrad "Einstellungen ändern", stehen zur Wahl:
 
-* **Favoriten** (standardmässig ausgewählt)
-* **Alle** (nicht standardmässig ausgewählt)
-* **Relevant** (standardmässig ausgewählt, Hauptkennzahl)
-* **Veröffentlicht** (standardmässig ausgewählt)
-* **Freigabe Betreuer:innen** (standardmässig ausgewählt)
-* **Beendet** (nicht standardmässig ausgewählt)
+* "Favoriten"
+* "Alle"
+* "Relevant"
+* "Veröffentlicht"
+* "Freigabe Betreuer:innen"
+* "Beendet"
 
-Über den Button "Alle anzeigen" gelangen Sie zur vollständigen Kursliste im Werkzeug "Kurse".
+Standardmässig ist "Relevant" die Hauptkennzahl, dazu zeigt das Widget "Favoriten", "Veröffentlicht" und "Freigabe Betreuer:innen". Die Tabelle zeigt die Kurse der Hauptkennzahl, standardmässig bis zu 10. Unten steht zum Beispiel "10 von 23" mit "Relevant". Gibt es unter der Hauptkennzahl keine Kurse, steht dort: Keine Kurse unter "Relevant". Ein Klick auf eine Karte öffnet die Kursliste mit dem gleichnamigen Tab. Wie Karten, Hauptkennzahl und Einstellungen zusammenspielen, beschreibt [Übersichtsseiten und Widgets](../../basic_concepts/Dashboard_Concept.de.md#key_figures). [:octicons-tag-16:{ title="ab Release 21.2 (OO-9955)" }](https://track.frentix.com/issue/OO-9955)
+
+Die Karte "Relevant" zählt die Kurse mit dem Status "Freigabe Betreuer:innen" und "Veröffentlicht". Der Tab "Relevant" der Kursliste zeigt Besitzer:innen zusätzlich Kurse mit dem Status "Vorbereitung" und "Review". Die Liste kann deshalb mehr Kurse enthalten, als die Karte nennt.
+
+Jede Zeile zeigt Bild und Titel des Kurses, darüber sein Kennzeichen und seinen Typ. Darunter zeigt ein Balken ohne Zahl den durchschnittlichen Fortschritt der Teilnehmenden. Hat der Kurs einen Erfolgsstatus, bewertet er also mit "Bestanden" oder "Nicht bestanden", zeigt ein zweiter Balken das Verhältnis von "Bestanden", "Nicht bestanden" und "Keine Angabe". Rechts steht die Zahl der Teilnehmenden mit dem Gruppensymbol. Bei Kursen mit Erfolgsstatus öffnet ein Klick auf die Zahl ein Fenster mit "Bestanden", "Nicht bestanden" und "Keine Angabe", je mit Anzahl und Prozent. Ein Klick auf Bild, Titel oder Balken öffnet den Kurs. [:octicons-tag-16:{ title="ab Release 21.2 (OO-10091)" }](https://track.frentix.com/issue/OO-10091)
+
+Über den Button "Alle anzeigen" gelangen Sie zur vollständigen Kursliste im Werkzeug "Kurse", Tab "Alle".
 
 [Zum Seitenanfang ^](#coaching)
 

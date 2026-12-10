@@ -28,9 +28,11 @@ Below the navigation are the widgets. Depending on the screen width, OpenOlat ar
 
 The "Implementations" widget shows you the implementations relevant to you at a glance.
 
-In the header area, you select a preselection via the main key figure "Relevant" or one of the other key figures ("Preparation", "Provisional", "Confirmed", "Pending memberships"). The table lists the corresponding implementations with reference, title, structure, status as well as start and end date, sorted by start date.
+The key figures appear as cards above the table. The following are available: "All", "Relevant", "Pending memberships" and one card each for the status "Preparation", "Provisional", "Confirmed", "Canceled" and "Finished". "Relevant" covers the implementations with the status "Preparation", "Provisional", "Confirmed" and "Active". By default, "Relevant" is the main figure, and the widget also shows "Preparation", "Provisional", "Confirmed" and "Pending memberships". The table shows the implementations of the main figure, by default up to 10. A click on a card opens the list of implementations with the matching tab. How cards, main figure and settings work together is described in [Overview pages and widgets](../basic_concepts/Dashboard_Concept.md#key_figures). [:octicons-tag-16:{ title="from Release 21.2 (OO-9955)" }](https://track.frentix.com/issue/OO-9955){:target="_blank"}
 
-Using the "Pending memberships" filter, you can quickly find implementations for which memberships still need to be confirmed.
+The table lists the implementations with reference, title, structure, status as well as start and end date, sorted by start date. Status and execution period share one column, with a two-digit year. If the main figure is a status, for example "Confirmed", the rows show no status, because all implementations in the list share it. A click on the title opens the implementation. [:octicons-tag-16:{ title="from Release 21.2 (OO-10091)" }](https://track.frentix.com/issue/OO-10091){:target="_blank"}
+
+Using the card "Pending memberships", you can quickly find implementations for which memberships still need to be confirmed.
 
 Use the "Show all" button [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9244)" }](https://track.frentix.com/issue/OO-9244){:target="_blank"} to go to the full list of implementations.
 
@@ -40,23 +42,30 @@ Use the "Show all" button [:octicons-tag-16:{ title="from Release 20.3.0 (OO-924
 
 ## Events widget [:octicons-tag-16:{ title="from Release 20.3 (OO-8865)" }](https://track.frentix.com/issue/OO-8865){:target="_blank"} {: #widget_events}
 
-The widget "Events" shows the events of the current week from the selected day. It only appears if the module "Events and absences" is switched on system-wide.
+The widget "Events" shows the events of the displayed week from the selected day. It only appears if the module "Events and absences" is switched on system-wide.
 
-Displayed are events from products for which you are administrator, absence manager, owner or coach.
+Displayed are events from products you are responsible for:
+
+* as product owner, element owner or owner of the course,
+* as administrator, principal or absence manager in the organisation of the product or of the course,
+* as course planner in the organisation of the product,
+* as learning resource manager in the organisation of the course.
 
 !!! info "Important"
 
-    The widget with the same name "Events" in Coaching shows different events: there you only see events in which you are entered as a lecturer yourself, and no events from products. See [Coaching - Overview](Coaching/index.md#widget_events).
+    The widget with the same name "Events" in Coaching shows different events: there you only see events in which you are entered as a teacher yourself. Events without a course are missing there, as are events from courses in which the event and absence management is switched off in the course. See [Coaching - Overview](Coaching/index.md#widget_events).
 
 ### Week bar and event list {: #widget_events_week}
 
-The week bar runs from Monday to Sunday. A dot below the day figure marks the days on which events take place [:octicons-tag-16:{ title="from Release 21.0 (OO-9515)" }](https://track.frentix.com/issue/OO-9515){:target="_blank"}. A click on a day sets the starting point of the list, the arrow buttons change the week. The day column stays in place while you scroll, even if the week holds many events.
+The header shows the period of the displayed week with month, year and calendar week, for example "WK 50". Next to it, the "Today" button takes you back to the current day. If the widget is narrow, OpenOlat hides the calendar week and shows today's day number in the button instead of "Today". [:octicons-tag-16:{ title="from Release 21.2 (OO-9950)" }](https://track.frentix.com/issue/OO-9950){:target="_blank"}
 
-The list shows the events from the selected day to Sunday, sorted by start. Each entry shows weekday, date, reference, title, location, start and duration. A click on the row opens the event.
+The week bar runs from Monday to Sunday. A dot below the day figure marks the days on which events take place [:octicons-tag-16:{ title="from Release 21.0 (OO-9515)" }](https://track.frentix.com/issue/OO-9515){:target="_blank"}. A click on a day sets the starting point of the list, the arrow buttons change the week. If the week holds many events, you scroll in the list. Weekday and date of a day stay in place as long as events of that day are visible. The header and the week bar lie outside the scroll area.
+
+The list shows the events from the selected day to Sunday, sorted by start. Weekday and date appear before the first event of a day. The first line of an event shows the start, the hour large and the minutes small, and the title, the second line shows the location. If rooms are booked via the module Rooms, they follow after a dot; a room appears with its reference. If the event has an online meeting, the online meeting icon replaces the location icon, and without a location the title of the meeting or "Online meeting" appears. A click on the row opens the event in the event list of the Course Planner. [:octicons-tag-16:{ title="from Release 21.2 (OO-10081)" }](https://track.frentix.com/issue/OO-10081){:target="_blank"}
 
 A coloured stripe at the left edge of a row places the event in time: it marks the next scheduled event and the one currently running. Screen readers additionally read "Scheduled next" and "Running".
 
-![Week bar with dots below the days with events, below it three events with reference, title, location and duration](assets/course_planner_widget_events_week_v1_en.png){ class="shadow lightbox" title="Events widget of the Course Planner" }
+![Header with WK 50 and Today, week bar with dots on the days with events, five events with start, title and location, a yellow stripe at the next event](assets/course_planner_widget_events_week_v2_en.png){ class="shadow lightbox" title="Events widget of the Course Planner · 2026.12.09" }
 
 ### Empty state {: #widget_events_empty}
 
@@ -64,7 +73,7 @@ If no event is left from the selected day until Sunday, the message "No events u
 
 ![Message No events until the end of the week with the greyed out buttons Previous event and Next event](assets/course_planner_widget_events_empty_v1_en.png){ class="shadow lightbox" title="Events widget of the Course Planner" }
 
-Use the button "Show all" to get to the complete event list of the Course Planner.
+At the bottom, the widget states how many events the displayed week has and which calendar week it is, for example "2 events" and "Week 50". Use the button "Show all" to get to the complete event list of the Course Planner.
 
 [To the top of the page ^](#dashboard)
 
@@ -72,13 +81,7 @@ Use the button "Show all" to get to the complete event list of the Course Planne
 
 ## Configure table widget [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9132)" }](https://track.frentix.com/issue/OO-9132){:target="_blank"} {: #widget_table_settings}
 
-You can individually configure widgets (e.g. the implementation widget) via :o_icon_o_icon_customize: in the widget:
-
-* **Main figure**: Determines which key figure is displayed in the widget's title row.
-* **Key figures**: A checkbox group lets you determine which other key figures are visible. The main key figure is always selected and cannot be deselected.
-* **Number of entries**: Determines how many rows the table displays (5 to 15).
-
-Use "Save" to apply the settings, use "Cancel" to discard them.
+You set up the widgets "Implementations" and "To-do" for yourself via :o_icon_o_icon_customize: "Change settings": main figure, further key figures and number of entries, by default 10. The settings are the same on all overview pages and are described there once: [Overview pages and widgets: Change tile settings >](../basic_concepts/Dashboard_Concept.md#widget_settings)
 
 ![The Settings popover with the main figure Relevant and the selectable key figures, opened via the gear symbol of the implementation widget](assets/course_planner_widget_settings_v1_en.png){ class="shadow lightbox" title="Settings of the implementation widget" }
 

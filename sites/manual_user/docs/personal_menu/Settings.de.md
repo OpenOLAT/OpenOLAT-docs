@@ -107,7 +107,7 @@ Am einfachsten öffnen Sie die gewünschte Seite und klicken links unten in der 
 
 Auch einen eigenen Filter-Tab einer Liste können Sie als persönliche Startseite festlegen, zum Beispiel einen gespeicherten Filter der Kursliste im Coaching. Öffnen Sie den Tab und klicken Sie auf das Startseiten-Icon :o_icon_o_icon_landingpage: in der Fusszeile. Wie Sie einen Filter als eigenen Tab speichern, beschreibt die Seite [Mit Tabellen arbeiten](../basic_concepts/Table_Concept.de.md).
 
-![Eigener Filter-Tab ohne Teilnehmer:innen unter Als Besitzer:in, ein Pfeil führt zum Startseiten-Icon links unten in der Fusszeile](assets/pers_menu_settings_landing_page_icon_v1_de.png){ class="shadow lightbox" title="Seite Kurse im Coaching · 2026.10.19" }
+![Eigener Filter-Tab in der Kursliste im Coaching, markiert das Startseiten-Icon in der Fusszeile: ein Klick macht diese gefilterte Liste zur persönlichen Startseite](assets/pers_menu_settings_landing_page_icon_v2_de.png){ class="shadow lightbox" title="Seite Kurse im Coaching · 2026.12.10" }
 
 Leeren Sie das Feld "Startseite" und klicken Sie auf "Speichern", gilt wieder die Startseite Ihrer Organisation.
 

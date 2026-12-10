@@ -4,7 +4,7 @@
 ![Der Eintrag Personen in der Gruppe Personen und Kurse der Einstiegsseite Coaching führt zur Liste aller betreuten Personen](assets/coaching_people1_v3_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.12.09" }
 
 
-![Markierte Fokus-Buttons Als Betreuer:in und Linienvorgesetzte:r über der Personenliste mit Kursen, Besuchen, Fortschritt und Erfolgsstatus; welche Fokus-Buttons erscheinen, hängt von Ihren Rollen ab](assets/coaching_people_who_v2_de.png){ class="shadow lightbox" title="Personenliste im Coaching · 2026.10.26" }
+![Markierte Fokus-Buttons Teilnehmer:innen und Als Linienvorgesetzte:r über der Personenliste mit Kursen, Besuchen, Fortschritt und Erfolgsstatus; welche Buttons erscheinen, hängt von Ihrer Rolle ab](assets/coaching_people_who_v3_de.png){ class="shadow lightbox" title="Personenliste im Coaching · 2026.12.09" }
 
 
 ## Personen suchen {: #user_search}
@@ -33,16 +33,17 @@ Den Link "Suchformular" unter dem Suchfeld sehen nur Administrator:innen, Lernre
 
 ## WEN zeigt die Liste? [:octicons-tag-16:{ title="ab Release 20.0.0 (OO-8374)" }](https://track.frentix.com/issue/OO-8374){:target="_blank"} {: #people_who}
 
-Der Menüpunkt "Personen" im Coaching Tool zeigt die Liste aller Teilnehmenden, die Sie betreuen.
+Der Eintrag "Personen" im Coaching Tool zeigt die Liste der Personen, die Sie betreuen.
 
   * Die Liste zeigt die Teilnehmenden aus allen betreuten Kursen. Das [Bewertungswerkzeug](../learningresources/Assessment_tool_overview/index.de.md) eines Kurses zeigt dagegen nur die Teilnehmenden dieses Kurses.
   * Betreuer:innen sehen nur die von ihnen betreuten Teilnehmenden.
-  * Die betreuten Teilnehmenden sind nach den Rollen gruppiert, die Sie gegenüber der Person haben.<br>
-  Je nach Ihren Rollen rufen Sie über die Fokus-Buttons vorsortierte Listen ab:
-    * als Betreuer:in
-    * als Kursbesitzer:in
-    * als Linienvorgesetzte:r
-    * als Ausbildungsverantwortliche:r
+  * Die betreuten Personen sind nach den Rollen gruppiert, die Sie gegenüber der Person haben. Je nach Ihren Rollen rufen Sie über die Fokus-Buttons vorsortierte Listen ab, in dieser Reihenfolge [:octicons-tag-16:{ title="ab Release 21.2 (OO-9946)" }](https://track.frentix.com/issue/OO-9946){:target="_blank"}:
+    * "Teilnehmer:innen": die Teilnehmenden der Kurse, in denen Sie Betreuer:in, Besitzer:in oder Klassenlehrer:in sind
+    * "Als Principal"
+    * "Als Linienvorgesetzte:r"
+    * "Als Ausbildungsverantwortliche:r"
+    * "Als" mit dem Namen jeder eigenen Rolle, in der Ihnen Personen zugeordnet sind, zum Beispiel Als "Mentor:in"
+  * Haben Sie nur eine dieser Rollen, fehlen die Fokus-Buttons, und die Liste zeigt gleich die Personen dieser Rolle.
 
 
 !!! info "Hinweis zu den Rollen Linienvorgesetzte:r und Ausbildungsverantwortliche:r"
@@ -53,7 +54,7 @@ Der Menüpunkt "Personen" im Coaching Tool zeigt die Liste aller Teilnehmenden, 
 
 !!! info "Hinweis zu weiteren Personenbeziehungen"
 
-    Haben Sie zusätzlich [eigene Rollen und Beziehungen](../../manual_user/basic_concepts/Assign_Roles.de.md#role_assignment_relations) definiert, erscheinen auch diese hier als eigene, vorgruppierte Liste.
+    Sind Ihnen über [eigene Rollen und Beziehungen](../../manual_user/basic_concepts/Assign_Roles.de.md#role_assignment_relations) Personen zugeordnet, erscheinen auch diese hier als eigene, vorgruppierte Liste.
 
 
 [Zum Seitenanfang ^](#people)
@@ -100,7 +101,7 @@ Um einer bestimmten Person eine E-Mail zu schreiben, klicken Sie auf die 3 Punkt
 
 Um eine E-Mail an mehrere Personen zu schreiben, markieren Sie die betreffenden Personen in der ersten Spalte. Anschliessend erscheint über der Liste ein Button "Kontaktieren".
 
-![Markiert: Button Kontaktieren über der Liste nach dem Auswählen zweier Personen, die Auswahlspalte und der Eintrag Kontaktieren im Zeilenmenü](assets/coaching_people_contact_v2_de.png){ class="shadow lightbox" title="Personenliste im Coaching · 2026.10.26" }
+![Markiert: Button Kontaktieren mit dem Hinweis 2 ausgewählte Einträge über der Liste; hervorgehoben die zwei angekreuzten Personen und der Eintrag Kontaktieren im Zeilenmenü](assets/coaching_people_contact_v3_de.png){ class="shadow lightbox" title="Personenliste im Coaching · 2026.12.09" }
 
 [Zum Seitenanfang ^](#people)
 
@@ -110,13 +111,13 @@ Um eine E-Mail an mehrere Personen zu schreiben, markieren Sie die betreffenden 
 
 Wollen Sie wissen, wie weit eine betreute Person in ihren Kursen ist, wann sie an einem Kurs teilnimmt oder seit wann sie in einen Kurs eingebucht ist, finden Sie die Antwort in ihrer Detailansicht. Sie öffnen die Detailansicht in der Personenliste mit einem Klick auf den Namen oder den Anmeldenamen der Person. Wie die Detailansicht aufgebaut ist, hängt vom Fokus-Button ab, unter dem Sie die Person geöffnet haben.
 
-### Unter "Als Betreuer:in" und "Als Kursbesitzer:in" [:octicons-tag-16:{ title="ab Release 20.1.2 (OO-8775)" }](https://track.frentix.com/issue/OO-8775){:target="_blank"} {: #person_detail_view_coach}
+### Unter "Teilnehmer:innen" [:octicons-tag-16:{ title="ab Release 20.1.2 (OO-8775)" }](https://track.frentix.com/issue/OO-8775){:target="_blank"} {: #person_detail_view_coach}
 
-Betreuen Sie eine Person in Ihren Kursen, zeigt Ihnen die Detailansicht vor allem ihre Kurse, damit Sie von dort direkt in Leistungsnachweis und Bewertungswerkzeug eines Kurses springen. Tabs gibt es in dieser Ansicht nicht. Ist das Modul Course Planner eingeschaltet, stehen unter den Angaben zur Person die Umschalter "Alle Kurse" und "Bildungsprodukte"; "Bildungsprodukte" zeigt die Durchführungen der Person. In dieser Rolle sehen Sie dort auch Durchführungen in Vorbereitung im eigenen Tab "Vorbereitung", und die Spalten "Fortschritt" und "Stundenplan" erscheinen immer.
+Betreuen Sie eine Person in Ihren Kursen als Betreuer:in, Besitzer:in oder Klassenlehrer:in, zeigt Ihnen die Detailansicht vor allem ihre Kurse, damit Sie von dort direkt in Leistungsnachweis und Bewertungswerkzeug eines Kurses springen. Tabs gibt es in dieser Ansicht nicht. Ist das Modul Course Planner eingeschaltet, stehen unter den Angaben zur Person die Umschalter "Alle Kurse" und "Bildungsprodukte"; "Bildungsprodukte" zeigt die Durchführungen der Person. Unter diesem Fokus sehen Sie dort auch Durchführungen in Vorbereitung im eigenen Tab "Vorbereitung", und die Spalten "Fortschritt" und "Stundenplan" erscheinen immer.
 
-Termine und Absenzen der Personen, die Sie betreuen, finden Sie in dieser Rolle im Werkzeug [Coaching - Termine und Absenzen](Coaching_Events_Absences.de.md). Es zeigt die Termine aller Ihrer betreuten Kurse, nicht die einer einzelnen Person.
+Termine und Absenzen der Personen, die Sie betreuen, finden Sie unter diesem Fokus im Werkzeug [Coaching - Termine und Absenzen](Coaching_Events_Absences.de.md). Es zeigt die Termine aller Ihrer betreuten Kurse, nicht die einer einzelnen Person.
 
-### Unter "Linienvorgesetzte:r", "Ausbildungsverantwortliche:r" und eigenen Rollen [:octicons-tag-16:{ title="ab Release 20.0.4 (OO-8687)" }](https://track.frentix.com/issue/OO-8687){:target="_blank"} {: #person_detail_view_tabs}
+### Unter "Als Linienvorgesetzte:r", "Als Ausbildungsverantwortliche:r" und eigenen Rollen [:octicons-tag-16:{ title="ab Release 20.0.4 (OO-8687)" }](https://track.frentix.com/issue/OO-8687){:target="_blank"} {: #person_detail_view_tabs}
 
 Sind Sie für eine Person als Linienvorgesetzte:r, als Ausbildungsverantwortliche:r oder in einer [eigenen Rolle](../../manual_user/basic_concepts/Assign_Roles.de.md#role_assignment_relations) zuständig, ordnet die Detailansicht alle Auskünfte über die Person nach Themen in Tabs. So finden Sie Lernstand, Termine und Buchungen der Person, ohne in die einzelnen Kurse zu wechseln. Jeder Tab erscheint nur, wenn Systemadministrator:innen Ihrer Rolle das zugehörige Recht erteilt haben; die Rechte zeigt der Abschnitt [Kontrollaufgaben](#linemanager_educationmanager_observe). Die Tabs stehen unter den Angaben zur Person in der folgenden Reihenfolge.
 
@@ -213,13 +214,13 @@ Hier sehen Sie, wann das Konto der Person angelegt wurde und wann sie sich zulet
 
 Linienvorgesetzte und Ausbildungsverantwortliche finden im Coaching Tool unter Personen einen zusätzlichen Button, unter dem sie alle Personen finden, für die sie in ihrer Rolle zuständig sind.
 
-![Markierter Fokus-Button Linienvorgesetzte:r neben Als Betreuer:in; für Ausbildungsverantwortliche erscheint an derselben Stelle der Button Ausbildungsverantwortliche:r](assets/coaching_people_line_manager1_v2_de.png){ class="shadow lightbox" title="Personenliste im Coaching · 2026.10.26" }
+![Markierter Fokus-Button Als Linienvorgesetzte:r neben Teilnehmer:innen; für Ausbildungsverantwortliche erscheint an derselben Stelle der Button Als Ausbildungsverantwortliche:r](assets/coaching_people_line_manager1_v3_de.png){ class="shadow lightbox" title="Personenliste im Coaching · 2026.12.09" }
 
 ### Erweiterte Personensicht [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9168)" }](https://track.frentix.com/issue/OO-9168){:target="_blank"} {: #linemanager_educationmanager_extended_view}
 
-In der Personenliste unter dem Fokus "Linienvorgesetzte:r" bzw. "Ausbildungsverantwortliche:r" werden alle Benutzer:innen der Organisation angezeigt, unabhängig von deren Rolle.
+In der Personenliste unter dem Fokus "Als Linienvorgesetzte:r" bzw. "Als Ausbildungsverantwortliche:r" werden alle Benutzer:innen der Organisation angezeigt, standardmässig einschliesslich ihrer Unterorganisationen, unabhängig von deren Rolle. Ausgenommen sind Personen mit der Rolle Gast oder Einladung.
 
-Hat eine Person zusätzliche Rollen (mehr als die Rolle Autor:in), erscheint in der Detailansicht ein Hinweis mit Icon: "Aufgrund zusätzlicher organisatorischer Rollen ist die Verwaltung für diese Person eingeschränkt." In diesem Fall gilt:
+Hat eine Person ausser der Rolle Autor:in weitere Rollen, erscheint in der Detailansicht ein Hinweis mit Icon: "Aufgrund zusätzlicher organisatorischer Rollen ist die Verwaltung für diese Person eingeschränkt." In diesem Fall gilt:
 
 * Die Tabs "Profil" und "Konto" sind nur lesend zugänglich.
 * Die Aktion "Passwort zurücksetzen" steht nicht zur Verfügung.
@@ -231,17 +232,17 @@ Hat eine Person zusätzliche Rollen (mehr als die Rolle Autor:in), erscheint in 
 
 ### Voraussetzungen {: #linemanager_educationmanager_conditions}
 
-Den zusätzlichen Button "Linienvorgesetzte:r" bzw. "Ausbildungsverantwortliche:r" sehen Sie, wenn die Voraussetzungen 1 und 2 erfüllt sind. Was Sie unter dem Button sehen und tun können, bestimmt Voraussetzung 3.
+Den zusätzlichen Fokus-Button "Als Linienvorgesetzte:r" bzw. "Als Ausbildungsverantwortliche:r" sehen Sie, wenn die Voraussetzungen 1 und 2 erfüllt sind. Was Sie unter dem Button sehen und tun können, bestimmt Voraussetzung 3.
 
 **Voraussetzung 1:**
 Das Modul "Organisationen" muss in der System-Administration aktiviert sein.<br> `Administration > Module > Organisationen`
 
 **Voraussetzung 2:**
-Die betreffende Person muss die Rolle zugewiesen bekommen haben.<br> `Benutzerverwaltung > Person auswählen > Tab Rollen`
+Ihnen selbst muss die Rolle zugewiesen sein. Das erledigen Administrator:innen in der Benutzerverwaltung:<br> `Benutzerverwaltung > Person auswählen > Tab Rollen`
 
 **Voraussetzung 3:**
 Systemadministrator:innen erteilen Ihrer Rolle in der System-Administration die Rechte, die Sie brauchen. Ohne Recht fehlt der zugehörige Tab oder Button. Um ausstehende Mitgliedschaften zu genehmigen, braucht Ihre Rolle das Recht "Buchungen anzeigen" und das darunter eingerückte Recht "Ausstehende Kursbuchungen". Das zweite lässt sich erst setzen, wenn das erste gesetzt ist:<br>
-`Administration > Module > Organisationen > Tab Organisationsstruktur > "Organisationseinheit (oberste Ebene)" > Tab Linienvorgesetzte:r bzw. Ausbildungsverantwortliche > Optionen "Buchungen anzeigen" und "Ausstehende Kursbuchungen"`<br>
+`Administration > Module > Organisationen > Tab Organisationsstruktur > "Organisationseinheit (oberste Ebene)" > Tab Linienvorgesetzte bzw. Ausbildungsverantwortliche > Optionen "Buchungen anzeigen" und "Ausstehende Kursbuchungen"`<br>
 Was jedes Recht bewirkt, beschreibt [Modul Organisationen: Die Rechte im Einzelnen](../../manual_admin/administration/Modules_Organisations.de.md#rights_linemanager).
 
 ---
@@ -250,12 +251,12 @@ Was jedes Recht bewirkt, beschreibt [Modul Organisationen: Die Rechte im Einzeln
 
 Im Coaching Tool finden Sie als Linienvorgesetzte:r bzw. Ausbildungsverantwortliche:r rechts oben den Button "Konto erstellen". Sie öffnen damit ein Formular zum Erfassen der notwendigen Angaben, um noch nicht registrierte Personen in OpenOlat aufzunehmen.
 
-Ob dieser Button zur Verfügung steht, wird in der System-Administration festgelegt:<br>
-`Administration > Module > Organisationen > Tab Organisationsstruktur > "Organisationseinheit (oberste Ebene)" > Tab Linienvorgesetzte:r bzw. Ausbildungsverantwortliche > Option "Konten erstellen"`
+Ob dieser Button zur Verfügung steht, wird in der System-Administration festgelegt. Die Option "Konten erstellen" ist unter "Profil editieren" eingerückt, das unter "Profil anzeigen" eingerückt ist. Sie lässt sich erst setzen, wenn diese beiden Rechte gesetzt sind:<br>
+`Administration > Module > Organisationen > Tab Organisationsstruktur > "Organisationseinheit (oberste Ebene)" > Tab Linienvorgesetzte bzw. Ausbildungsverantwortliche > Option "Konten erstellen"`
 
 Ein durch Linienvorgesetzte oder Ausbildungsverantwortliche angelegtes Konto enthält automatisch eine Zuordnung der neu registrierten Person zur Organisationseinheit der Linienvorgesetzten bzw. Ausbildungsverantwortlichen.
 
-![Markierter Button Konto erstellen rechts oben, Fokus Linienvorgesetzte:r mit den Filter-Tabs Alle, Relevant, Ohne Kurse und Noch zu bestätigen](assets/coaching_people_line_manager2_v2_de.png){ class="shadow lightbox" title="Personenliste im Coaching · 2026.11.02" }
+![Markierter Button Konto erstellen rechts oben; gewählt ist der Fokus Als Linienvorgesetzte:r mit den Filter-Tabs Alle, Relevant, Ohne Kurse und Noch zu bestätigen](assets/coaching_people_line_manager2_v3_de.png){ class="shadow lightbox" title="Personenliste im Coaching · 2026.12.09" }
 
 ---
 
@@ -263,8 +264,8 @@ Ein durch Linienvorgesetzte oder Ausbildungsverantwortliche angelegtes Konto ent
 
 Möchten Sie als Linienvorgesetzte:r bzw. Ausbildungsverantwortliche:r eine bereits in OpenOlat registrierte Person in eine Durchführung einbuchen, wählen Sie die Person im Coaching Tool und klicken auf den Button "Buchen im Namen von". Dort wählen Sie die Durchführung, an der die Person teilnehmen soll. Zur Wahl stehen nur Durchführungen, keine Kurse oder anderen Lernressourcen. Angebote mit PayPal oder PayPal Checkout erscheinen dort nicht.
 
-Ob dieser Button zur Verfügung steht, wird in der System-Administration festgelegt:<br>
-`Administration > Module > Organisationen > Tab Organisationsstruktur > "Organisationseinheit (oberste Ebene)" > Tab Linienvorgesetzte:r bzw. Ausbildungsverantwortliche > Option "Im Namen von jemandem buchen"`
+Ob dieser Button zur Verfügung steht, wird in der System-Administration festgelegt. Die Option "Im Namen von jemandem buchen" ist unter "Buchungen anzeigen" eingerückt und lässt sich erst setzen, wenn "Buchungen anzeigen" gesetzt ist:<br>
+`Administration > Module > Organisationen > Tab Organisationsstruktur > "Organisationseinheit (oberste Ebene)" > Tab Linienvorgesetzte bzw. Ausbildungsverantwortliche > Option "Im Namen von jemandem buchen"`
 
 Personen mit einer [eigenen Rolle](../../manual_user/basic_concepts/Assign_Roles.de.md#role_assignment_relations) sehen den Button ebenfalls, wenn der Rolle dasselbe Recht zugeteilt ist.
 

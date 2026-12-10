@@ -16,17 +16,19 @@ The to-dos in the Course Planner are visible to administrators, course planners,
 
 The To-do widget shows at a glance which tasks require your immediate attention. It is located on the entry page of the Course Planner below the navigation. You find the same widget in the "Overview" tab of a product and of an element. There it shows only the to-dos of this product or of this element.
 
-Three key figures summarise the current state:
+Above the table, three key figures appear as cards by default:
 
 * **My to-dos**: to-dos with status "Open" or "In progress" for which you are assigned or delegated.
 * **Open**: to-dos with status "Open".
 * **Overdue**: to-dos with status "Open" or "In progress" whose due date has passed.
 
-A click on a key figure opens the to-do list with the matching filter.
+A click on a card opens the to-do list with the matching filter.
 
-Below that, the widget lists the to-dos of the main figure, by default "My to-dos", with the columns Title, Priority, Due date and Due; dates that have passed appear in red. A click on the title opens the to-do. With the circle in front of the title you mark a to-do as done directly in the widget. The circle can be clicked if you are allowed to edit the to-do. If no to-dos exist, the note "No to-dos available." appears. The "Show all" button opens the to-do list with the "All" filter.
+The first card is the main figure, by default "My to-dos". It determines which to-dos the table below lists. By default, the table shows 10 to-dos; if not all rows fit into the tile, scroll within the table. The columns are Title, Priority, Due date and Due; dates that have passed appear in red. A click on the title opens the to-do. With the circle in front of the title you mark a to-do as done directly in the widget. The circle can be clicked if you are allowed to edit the to-do.
 
-How an overview page is structured and how you choose the main figure, the key figures and the number of entries via "Change settings" is described centrally: [Overview pages and widgets >](../basic_concepts/Dashboard_Concept.md)
+Below the table, the widget states for example "10 of 14 – My to-dos": it shows 10 of the 14 to-dos of the main figure. If the main figure has no to-dos, it states: No to-dos in "My to-dos", with the hint that you set the main figure in the settings. For "My to-dos" this means: no to-do with status "Open" or "In progress" is assigned or delegated to you. If you want to see all open to-dos, for example, choose "Open" as the main figure. The "Show all" button opens the to-do list with the "All" filter. [:octicons-tag-16:{ title="from Release 21.2 (OO-9955)" }](https://track.frentix.com/issue/OO-9955){:target="_blank"}
+
+You set the main figure, the further key figures and the number of entries, 5 to 15, via the gear :o_icon_o_icon_customize: "Change settings". The settings apply only to you; for another person, the same widget can show more or fewer entries. How cards, main figure and settings work together is described in [Overview pages and widgets](../basic_concepts/Dashboard_Concept.md#key_figures), the settings themselves in [Change tile settings](../basic_concepts/Dashboard_Concept.md#widget_settings).
 
 The widget shows the to-dos of the Course Planner. All your to-dos, wherever they come from, are in the personal tool [To-dos](../personal_menu/To-Dos.md). It combines personal to-dos, to-dos from courses and from the course element Task, from implementations of the Course Planner, from projects and from quality management in one list. Listed are the to-dos for which you are assigned or delegated. For to-dos of the Course Planner you only change the status there; you edit all other details in the Course Planner.
 

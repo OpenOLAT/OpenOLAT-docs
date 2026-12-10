@@ -38,7 +38,7 @@ Wenn Sie einen Link aus der Adresszeile des Browsers verwenden, kürzen Sie ihn 
 
 Der Link zeigt, wohin er führt: Jeder Teil steht für einen Bereich, eine Ansicht oder einen Tab, so wie Sie ihn in der Oberfläche anklicken.
 
-![Pfeile vom Link CoachSite/0/Courses/0/coach/0/All/0 zum Pfad Coaching > Kurse und zum Tab Alle unter Als Betreuer:in](assets/admin_landing_pages_link_v1_de.png){ class="shadow lightbox" title="Seite Kurse im Coaching mit der Adresszeile · 2026.10.19" }
+![Markierter Link CoachSite/0/Courses/0/owner/0/All/0 in der Adresszeile, hell Coaching, Kurse und Tab Alle: so lesen Sie ab, wohin eine Regel führt](assets/admin_landing_pages_link_v2_de.png){ class="shadow lightbox" title="Seite Kurse im Coaching mit der Adresszeile · 2026.12.10" }
 
 !!! info "Wichtig"
 
@@ -65,9 +65,9 @@ Die Regel für Kursplaner:innen führt nur dann in den Course Planner, wenn das 
 
 Solange Ihre Organisation keine eigenen Regeln gespeichert hat, verwendet OpenOlat vier dieser Regeln als Standard: für Kursplaner:innen, Kursautor:innen, Kursbetreuer:innen und alle übrigen Personen. Die Regel für Kursbesitzer:innen gehört nicht dazu. Ergänzen Sie sie, damit auch Besitzer:innen, die weder Autor:in noch Betreuer:in sind, im Coaching landen. Hat Ihre Organisation die Regeln schon einmal gespeichert, bleiben ihre Regeln unverändert. Vergleichen Sie sie dann mit der Tabelle oben [:octicons-tag-16:{ title="ab Release 21.1 (OO-9777)" }](https://track.frentix.com/issue/OO-9777).
 
-Eine Regel kann auch tiefer führen als auf die Einstiegsseite eines Bereichs. Mit `/CoachSite/0/Courses/0` statt `/CoachSite/0` öffnet sich direkt die Kursliste im Coaching, ohne die Einstiegsseite mit ihren Buttons und Widgets. Ebenso lässt sich ein bestimmter Tab einer Liste als Ziel eintragen. Die Tabs im Link heissen `All` für "Alle", `Bookmarks` für "Favoriten" und `Relevant` für "Relevant". Ohne Tab öffnet die Kursliste im Coaching den Tab "Relevant". Das Bild zeigt solche Ziele an einem Beispiel, nicht die empfohlene Konfiguration:
+Eine Regel kann auch tiefer führen als auf die Einstiegsseite eines Bereichs. Mit `/CoachSite/0/Courses/0` statt `/CoachSite/0` öffnet sich direkt die Kursliste im Coaching, ohne die Einstiegsseite mit ihrer Navigation und ihren Widgets. Ebenso lässt sich ein bestimmter Tab einer Liste als Ziel eintragen, für die Kursliste im Coaching zum Beispiel mit `/CoachSite/0/Courses/0/owner/0/All/0`. Der Teil `owner` steht dabei für den Fokus "Kurse" der [Kursliste im Coaching](../../manual_user/area_modules/Coaching_Courses.de.md). Er umfasst auch Kurse, die eine Person nur betreut. Die Tabs im Link heissen `All` für "Alle", `Bookmarks` für "Favoriten", `Relevant` für "Relevant", `Published` für "Veröffentlicht", `AccessForCoach` für "Freigabe Betreuer:innen" und `Finished` für "Beendet". Ohne Tab öffnet die Kursliste im Coaching den Tab "Relevant". Das Bild zeigt solche Ziele an einem Beispiel, nicht die empfohlene Konfiguration:
 
-![Fünf Regeln von Administrator:innen bis Kursbetreuer:innen, in den Pfaden der Spalte Startseite sind Ansicht und Tab markiert](assets/admin_landing_pages_rules_v1_de.png){ class="shadow lightbox" title="Beispiel auf der Seite Startseite in der Core-Konfiguration · 2026.10.19" }
+![Fünf Regeln mit markierter Spalte Startseite; Position 3 und 5 enden auf owner/0/All/0 und öffnen die Kursliste im Coaching im Tab Alle](assets/admin_landing_pages_rules_v2_de.png){ class="shadow lightbox" title="Beispiel auf der Seite Startseite in der Core-Konfiguration · 2026.12.10" }
 
 !!! info "Mehrere Rollen: Die erste zutreffende Regel entscheidet"
 

@@ -4,7 +4,7 @@
 ![The entry People in the group People and courses on the Coaching entry page leads to the list of all people you coach](assets/coaching_people1_v3_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.12.09" }
 
 
-![Marked scope buttons As coach, As course owner and Line manager above the people list with courses, visits, progress and success status; which scope buttons appear depends on your roles](assets/coaching_people_who_v2_en.png){ class="shadow lightbox" title="People list in Coaching · 2026.10.26" }
+![Marked scope buttons Participants and As line manager above the people list with courses, visits, progress and success status; which scope buttons appear depends on your roles](assets/coaching_people_who_v3_en.png){ class="shadow lightbox" title="People list in Coaching · 2026.12.09" }
 
 
 ## Search for people {: #user_search}
@@ -33,16 +33,17 @@ Only administrators, learning resource managers and principals see the "Search f
 
 ## WHOM does the list show? [:octicons-tag-16:{ title="from Release 20.0.0 (OO-8374)" }](https://track.frentix.com/issue/OO-8374){:target="_blank"} {: #people_who}
 
-The menu item "People" in the Coaching Tool shows the list of all participants you coach.
+The entry "People" in the Coaching Tool shows the list of the people you coach.
 
   * The list shows the participants from all coached courses. The [assessment tool](../learningresources/Assessment_tool_overview/index.md) of a course, in contrast, only shows the participants of this course.
   * Coaches only see the participants they coach.
-  * The participants you coach are grouped by the roles you have in relation to the person.<br>
-  Depending on your roles, you call up presorted lists with the scope buttons:
-    * as coach
-    * as course owner
-    * as line manager
-    * as education manager
+  * The people you coach are grouped by the roles you have in relation to the person. Depending on your roles, you call up presorted lists with the scope buttons, in this order [:octicons-tag-16:{ title="from Release 21.2 (OO-9946)" }](https://track.frentix.com/issue/OO-9946){:target="_blank"}:
+    * "Participants": the participants of the courses in which you are coach, owner or master coach
+    * "As principal"
+    * "As line manager"
+    * "As education manager"
+    * "As" with the name of each own role in which people are assigned to you, for example As "Mentor"
+  * If you only have one of these roles, the scope buttons are absent and the list directly shows the people of this role.
 
 
 !!! info "Note on the roles line manager and education manager"
@@ -53,7 +54,7 @@ The menu item "People" in the Coaching Tool shows the list of all participants y
 
 !!! info "Note on other person relations"
 
-    If you have additionally defined your [own roles and relations](../../manual_user/basic_concepts/Assign_Roles.md#role_assignment_relations), these also appear here as a separate, pre-grouped list.
+    If people are assigned to you via [own roles and relations](../../manual_user/basic_concepts/Assign_Roles.md#role_assignment_relations), these also appear here as a separate, pre-grouped list.
 
 
 [To the top of the page ^](#people)
@@ -100,7 +101,7 @@ To send an e-mail to a specific person, click on the 3 dots at the end of their 
 
 To write an e-mail to several people, select the relevant people in the first column. A "Contact" button then appears above the list.
 
-![Marked: button Contact above the list after selecting two people, the selection column and the entry Contact in the row menu](assets/coaching_people_contact_v2_en.png){ class="shadow lightbox" title="People list in Coaching · 2026.10.26" }
+![Marked: button Contact with the note 2 selected entries above the list; highlighted are the two checked people and the entry Contact in the row menu](assets/coaching_people_contact_v3_en.png){ class="shadow lightbox" title="People list in Coaching · 2026.12.09" }
 
 [To the top of the page ^](#people)
 
@@ -110,13 +111,13 @@ To write an e-mail to several people, select the relevant people in the first co
 
 If you want to know how far a coached person has got in their courses, when they attend a course or since when they have been booked into a course, you find the answer in their detail view. You open the detail view in the people list by clicking on the name or the username of the person. How the detail view is structured depends on the scope button under which you opened the person.
 
-### Under "As coach" and "As course owner" [:octicons-tag-16:{ title="from Release 20.1.2 (OO-8775)" }](https://track.frentix.com/issue/OO-8775){:target="_blank"} {: #person_detail_view_coach}
+### Under "Participants" [:octicons-tag-16:{ title="from Release 20.1.2 (OO-8775)" }](https://track.frentix.com/issue/OO-8775){:target="_blank"} {: #person_detail_view_coach}
 
-If you coach a person in your courses, the detail view mainly shows you their courses, so that you can jump from there directly to the evidence of achievement and the assessment tool of a course. There are no tabs in this view. If the Course Planner module is switched on, the switches "All courses" and "Educational products" appear below the details of the person; "Educational products" shows the implementations of the person. In this role, you also see implementations in preparation there in a separate tab "Preparation", and the columns "Progress" and "Timetable" always appear.
+If you coach a person in your courses as coach, owner or master coach, the detail view mainly shows you their courses, so that you can jump from there directly to the evidence of achievement and the assessment tool of a course. There are no tabs in this view. If the Course Planner module is switched on, the switches "All courses" and "Educational products" appear below the details of the person; "Educational products" shows the implementations of the person. Under this scope, you also see implementations in preparation there in a separate tab "Preparation", and the columns "Progress" and "Timetable" always appear.
 
-In this role, you find the events and absences of the people you coach in the tool [Coaching - Events and Absences](Coaching_Events_Absences.md). It shows the events of all the courses you coach, not those of a single person.
+Under this scope, you find the events and absences of the people you coach in the tool [Coaching - Events and Absences](Coaching_Events_Absences.md). It shows the events of all the courses you coach, not those of a single person.
 
-### Under "Line manager", "Education manager" and own roles [:octicons-tag-16:{ title="from Release 20.0.4 (OO-8687)" }](https://track.frentix.com/issue/OO-8687){:target="_blank"} {: #person_detail_view_tabs}
+### Under "As line manager", "As education manager" and own roles [:octicons-tag-16:{ title="from Release 20.0.4 (OO-8687)" }](https://track.frentix.com/issue/OO-8687){:target="_blank"} {: #person_detail_view_tabs}
 
 If you are responsible for a person as line manager, as education manager or in an [own role](../../manual_user/basic_concepts/Assign_Roles.md#role_assignment_relations), the detail view arranges all information about the person by topic in tabs. This way you find the learning progress, events and bookings of the person without switching to the individual courses. Each tab only appears if system administrators have granted your role the corresponding right; the rights are shown in the section [Observational tasks](#linemanager_educationmanager_observe). The tabs are located below the details of the person in the following order.
 
@@ -213,13 +214,13 @@ Here you see when the account of the person was created and when they last logge
 
 Line managers and education managers find an additional button under People in the Coaching Tool, under which they find all people they are responsible for in their role.
 
-![Marked scope button Line manager next to As coach and As course owner; for education managers, the button Education manager appears in the same place](assets/coaching_people_line_manager1_v2_en.png){ class="shadow lightbox" title="People list in Coaching · 2026.10.26" }
+![Marked scope button As line manager next to Participants; for education managers, the button As education manager appears in the same place](assets/coaching_people_line_manager1_v3_en.png){ class="shadow lightbox" title="People list in Coaching · 2026.12.09" }
 
 ### Extended people view [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9168)" }](https://track.frentix.com/issue/OO-9168){:target="_blank"} {: #linemanager_educationmanager_extended_view}
 
-In the people list under the scope "Line manager" or "Education manager", all users of the organisation are displayed, regardless of their role.
+In the people list under the scope "As line manager" or "As education manager", all users of the organisation are displayed, by default including its sub-organisations, regardless of their role. People with the role Guest or Invitee are excluded.
 
-If a person has additional roles (more than the author role), an info message with an icon appears in the detail view: "Due to additional organisational roles, administration is restricted for this person." In this case:
+If a person has further roles besides the author role, an info message with an icon appears in the detail view: "Due to additional organisational roles, administration is restricted for this person." In this case:
 
 * The tabs "Profile" and "Account" are read-only.
 * The action "Reset password" is not available.
@@ -231,13 +232,13 @@ If a person has additional roles (more than the author role), an info message wi
 
 ### Requirements {: #linemanager_educationmanager_conditions}
 
-You see the additional button "Line manager" or "Education manager" if requirements 1 and 2 are met. What you can see and do under the button is determined by requirement 3.
+You see the additional scope button "As line manager" or "As education manager" if requirements 1 and 2 are met. What you can see and do under the button is determined by requirement 3.
 
 **Requirement 1:**
 The module "Organisations" must be activated in the system administration.<br> `Administration > Modules > Organisations`
 
 **Requirement 2:**
-The person in question must have been assigned the role.<br> `User management > Select person > Tab Roles`
+The role must be assigned to you yourself. Administrators do this in the user management:<br> `User management > Select person > Tab Roles`
 
 **Requirement 3:**
 System administrators grant your role the rights you need in the system administration. Without a right, the corresponding tab or button is missing. To confirm pending memberships, your role needs the right "View bookings" and the right "Pending course booking orders" indented below it. The second can only be set once the first is set:<br>
@@ -250,12 +251,12 @@ What each right does is described in [Module Organisations: The rights in detail
 
 As a line manager or education manager, you will find the button "Create account" at the top right of the Coaching Tool. It opens a form for entering the necessary details to add people not yet registered to OpenOlat.
 
-Whether this button is available is defined in the system administration:<br>
+Whether this button is available is defined in the system administration. The option "Create accounts" is indented below "Edit profile", which is indented below "View profile". It can only be set once both of these rights are set:<br>
 `Administration > Modules > Organisations > Tab Organisations structures > "Organisation unit (top level)" > Tab Line managers or Education managers > Option "Create accounts"`
 
 An account created by line managers or education managers automatically contains an assignment of the newly registered person to the organisation unit of the line manager or education manager.
 
-![Marked button Create account at the top right, scope Line manager with the filter tabs All, Relevant, Without courses and To be confirmed.](assets/coaching_people_line_manager2_v2_en.png){ class="shadow lightbox" title="People list in Coaching · 2026.10.26" }
+![Marked button Create account at the top right; the scope As line manager is selected, with the filter tabs All, Relevant, Without courses and To be confirmed](assets/coaching_people_line_manager2_v3_en.png){ class="shadow lightbox" title="People list in Coaching · 2026.12.09" }
 
 ---
 
@@ -263,7 +264,7 @@ An account created by line managers or education managers automatically contains
 
 If you, as a line manager or education manager, want to book a person already registered in OpenOlat into an implementation, select the person in the Coaching Tool and click the button "Book on behalf of". There you select the implementation in which the person should participate. Only implementations are available for selection, no courses or other learning resources. Offers with PayPal or PayPal Checkout do not appear there.
 
-Whether this button is available is defined in the system administration:<br>
+Whether this button is available is defined in the system administration. The option "Create booking on behalf of" is indented below "View bookings" and can only be set once "View bookings" is set:<br>
 `Administration > Modules > Organisations > Tab Organisations structures > "Organisation unit (top level)" > Tab Line managers or Education managers > Option "Create booking on behalf of"`
 
 People with an [own role](../../manual_user/basic_concepts/Assign_Roles.md#role_assignment_relations) also see the button if the same right is assigned to the role.

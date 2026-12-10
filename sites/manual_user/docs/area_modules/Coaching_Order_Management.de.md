@@ -5,7 +5,7 @@
 
 Wenn mehrere Personen Tests von Hand korrigieren oder wenn Teilnehmende auf betreuende Personen verteilt werden, behalten Sie in der Auftragsverwaltung den Überblick darüber, wer was noch zu erledigen hat. Das Menü fasst dafür zwei Bereiche zusammen: den Korrektur-Workflow für die manuelle Bewertung von OpenOlat Tests und die offenen Zuweisungen von Betreuenden zu Teilnehmenden.
 
-In der Lernressource Test kann der [Korrektur-Workflow](../learningresources/Test_correction_workflow.de.md) aktiviert werden. Sie können dann Tests zu einer oder mehreren Personen als Korrektor:innen zuordnen. Die beiden Tabs zum Korrektur-Workflow sehen Administrator:innen, Lernressourcenverwalter:innen und Besitzer:innen eines Tests, bei dem diese Option aktiviert wurde. Der Tab "Offene Zuweisungen" hat eigene Voraussetzungen, sie stehen in dessen Abschnitt.
+In der Lernressource Test kann der [Korrektur-Workflow](../learningresources/Test_correction_workflow.de.md) aktiviert werden. Sie können dann einem Test eine oder mehrere Personen als Korrektor:innen zuordnen. Die beiden Tabs zum Korrektur-Workflow sehen Administrator:innen, Lernressourcenverwalter:innen und Besitzer:innen eines Tests, bei dem diese Option aktiviert wurde, sofern der Korrektur-Workflow in der System-Administration eingeschaltet ist. Der Tab "Offene Zuweisungen" hat eigene Voraussetzungen, sie stehen in dessen Abschnitt.
 
 [Zum Seitenanfang ^](#order_management)
 
@@ -14,7 +14,7 @@ In der Lernressource Test kann der [Korrektur-Workflow](../learningresources/Tes
 
 ## Tab "Korrektor:innen" [:octicons-tag-16:{ title="ab Release 15.0 (OO-4446)" }](https://track.frentix.com/issue/OO-4446) {: #tab_correctors}
 
-![Filter Status, Test, Korrektor:in und Korrekturzeitraum, Button Korrektor:in hinzufügen und die Liste mit Total, Erledigt, Offen, Überfällig, Korrekturzeiten und Urlaub.](assets/coaching_order_management_tab_correctors_v1_de.png){ class="shadow lightbox" title="Tab Korrektor:innen der Auftragsverwaltung" }
+![Je Korrektor:in Status, Anzahl Total, Erledigt, Offen und Überfällig, die älteste Zuweisung und Urlaub, dazu Filter und der Button Korrektor:in hinzufügen](assets/coaching_order_management_tab_correctors_v2_de.png){ class="shadow lightbox" title="Tab Korrektor:innen der Auftragsverwaltung · 2026.12.09" }
 
 Hier erhalten Sie einen Überblick über alle Ihre Korrektor:innen und deren Bewertungsstand. Sie können die Korrektor:innen nach verschiedenen Kriterien filtern, z.B. nach bestimmten Kursen, konkreten Tests oder noch offenen Bewertungen.
 
@@ -52,7 +52,7 @@ Wollen Sie wissen, welcher Test gerade bei wem liegt und was davon überfällig 
 
 Über den Button "Bericht" erzeugen Sie den Excel-Report über die angezeigten Korrekturaufträge. Aufbau und Filter des Reports beschreibt der Abschnitt [Test: Korrektur-Workflow, Report / Excel-Export](../learningresources/Test_correction_workflow.de.md#report_export).
 
-![Zu ausgewählten Korrekturaufträgen die Aktionen Korrektor:in wählen, wechseln, kontaktieren, Frist verlängern und Entfernen.](assets/coaching_order_management_tab_grading_assignments_v1_de.png){ class="shadow lightbox" title="Tab Korrekturaufträge der Auftragsverwaltung" }
+![Für zwei ausgewählte Korrekturaufträge die Aktionen Korrektor:in wählen, wechseln, kontaktieren, Frist verlängern und Entfernen, darüber der Button Bericht](assets/coaching_order_management_tab_grading_assignments_v2_de.png){ class="shadow lightbox" title="Tab Korrekturaufträge der Auftragsverwaltung · 2026.12.09" }
 
 Wählen Sie einzelne Korrekturaufträge aus, erscheinen die Aktionen "Korrektor:in wählen", "Korrektor:in wechseln", "Korrektor:in kontaktieren", "Frist verlängern" und "Entfernen". "Entfernen" hebt nur die Zuordnung zur Korrektor:in auf, der Korrekturauftrag selbst bleibt bestehen.
 
@@ -67,11 +67,11 @@ Ihre eigenen Korrekturaufträge als Korrektor:in finden Sie nicht hier, sondern 
 
 ## Tab "Offene Zuweisungen" [:octicons-tag-16:{ title="ab Release 17.2.1 (OO-6698)" }](https://track.frentix.com/issue/OO-6698) {: #tab_open_grading_assignments}
 
-![Je Zeile Kurs, Kursbaustein und Anzahl offener Zuweisungen mit dem Link Zuweisen.](assets/coaching_order_management_tab_open_grading_assignments_v1_de.png){ class="shadow lightbox" title="Tab Offene Zuweisungen der Auftragsverwaltung" }
+![Je Kurs und Kursbaustein die Anzahl offener Zuweisungen, hier 4 beim Kursbaustein Projektarbeit, und der Link Zuweisen](assets/coaching_order_management_tab_open_grading_assignments_v2_de.png){ class="shadow lightbox" title="Tab Offene Zuweisungen der Auftragsverwaltung · 2026.12.09" }
 
-Verteilen Sie die Teilnehmenden einer Aufgabe auf mehrere betreuende Personen, sehen Sie hier über alle Ihre Kurse hinweg, wo diese Verteilung noch nicht vollständig ist. Dieser Tab gehört deshalb nicht zum Korrektur-Workflow, sondern zur Zuweisung der Betreuenden. Ihn sehen Administrator:innen, Lernressourcenverwalter:innen, Principals und Autor:innen; aufgeführt sind die Kurse, in denen Sie Besitzer:in sind oder in denen Sie eine dieser Rollen innehaben.
+Verteilen Sie die Teilnehmenden einer Aufgabe auf mehrere betreuende Personen, sehen Sie hier über alle Ihre Kurse hinweg, wo diese Verteilung noch nicht vollständig ist. Dieser Tab gehört deshalb nicht zum Korrektur-Workflow, sondern zur Zuweisung der Betreuenden. Die Liste sehen Administrator:innen, Lernressourcenverwalter:innen und Principals. Aufgeführt sind die Kurse, die Sie besitzen, und die Kurse der Organisationen, in denen Sie eine dieser Rollen haben. Als eigener Tab erscheint die Liste nur, wenn Sie auch die beiden Tabs zum Korrektur-Workflow sehen. Sonst zeigt die Auftragsverwaltung direkt diese Liste, ohne Tabs. Wer die Tabs zum Korrektur-Workflow als Besitzer:in eines Tests sieht, sieht auch diesen Tab, mit den Kursen, die er oder sie besitzt.
 
-Angezeigt werden die Kursbausteine "Aufgabe", bei denen die "Zuweisung Betreuende/Teilnehmende" eingeschaltet ist und teilnehmende Personen noch keiner betreuenden Person zugewiesen sind. Die Spalte "Offene Zuweisungen" nennt deren Anzahl. Über den Namen des Kursbausteins oder über die Anzahl öffnen Sie ihn direkt, über den Link "Zuweisen" nehmen Sie die Zuordnung vor.
+Angezeigt werden die Kursbausteine "Aufgabe", bei denen die "Zuweisung Betreuende/Teilnehmende" eingeschaltet ist und teilnehmende Personen noch keiner betreuenden Person zugewiesen sind. Die Spalte "Offene Zuweisungen" zeigt, wie viele Zuweisungen in diesem Kursbaustein noch offen sind. Über den Namen des Kursbausteins oder über die Anzahl öffnen Sie ihn direkt, über den Link "Zuweisen" nehmen Sie die Zuordnung vor.
 
 
 [Zum Seitenanfang ^](#order_management)

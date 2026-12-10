@@ -5,9 +5,9 @@
 
 ## What do we mean by a product in OpenOlat? {: #definition}
 
-An educational product is an inwardly or outwardly directed learning offer with implementations. In most cases, there are multiple implementations, i.e. learning opportunities of the same "type" (-> product).
+An educational product is an inwardly or outwardly directed learning offer with implementations. In most cases, a product is carried out several times: each implementation is a learning offer of the same kind.
 
-Products often consist of several courses and have a specific structure/sequence in which the courses they contain are combined (structured products). The courses and learning resources are mapped in chronological order in a tree structure.
+Products often consist of several courses and have a specific structure or sequence in which the courses they contain are combined (structured products). The courses and learning resources are mapped in chronological order in a tree structure.
 
 In the context of companies, the term (educational) "product" is often used instead of "curriculum". For this reason, the term "product" is generally used in OpenOlat.
 
@@ -62,7 +62,7 @@ The specification of a title is mandatory.
 
 #### Reference {: #create_product_reference}
 
-The reference is also a mandatory field. (It is used as an identifier to differentiate between elements with the same title).
+The reference is also a mandatory field. It distinguishes products with the same title.
 
 #### Organisation {: #create_product_organisation}
 
@@ -71,7 +71,7 @@ If the "Organisations" module is activated, the organisation is a mandatory fiel
 #### Absences {: #create_product_absence_management}
 
 With the selection "On" or "Off", you determine whether absence management should be used for this product. The prerequisite is that system administrators have activated the module and made it available to the course authors, in the system administration under:<br>
-`Administration > Modules > Events / Absences`
+`Administration > Modules > Events and absences`
 
 #### Description {: #create_product_description}
 
@@ -104,11 +104,11 @@ Which filter tabs stand above the list depends on your role:
 
 When you open a product, the tab "Overview" shows three widgets, each limited to this product:
 
-- **Implementations**: the implementations of this product, with key figures as a preselection. "Show all" opens the complete list.
-- **Events**: the events of the current week from this product. The widget only appears if the module "Events and absences" is active system-wide.
-- **To-do**: the open and overdue tasks of this product.
+- **Implementations**: the implementations of this product, with key figures that open the list of implementations with the matching tab. "Show all" opens the complete list. [:octicons-tag-16:{ title="from Release 21.2 (OO-9955)" }](https://track.frentix.com/issue/OO-9955){:target="_blank"}
+- **Events**: the events of the current week from this product. The widget only appears if the module "Events and absences" is switched on system-wide.
+- **To-do**: the to-dos of this product, described in [Course Planner: To-dos](Course_Planner_Todos.md#todo_widget).
 
-How an overview page is structured, which controls the tiles have in common and how you arrange the tiles is described centrally: [Overview pages and widgets >](../basic_concepts/Dashboard_Concept.md)
+How cards, main figure and settings work together, which controls the tiles have in common and how you arrange the tiles is described centrally: [Overview pages and widgets >](../basic_concepts/Dashboard_Concept.md#key_figures)
 
 [To the top of the page ^](#products)
 
@@ -163,6 +163,7 @@ If a course already has coaches or participants, its usage can no longer be chan
 [Course Planner: Implementations >](../../manual_user/area_modules/Course_Planner_Implementations.md)<br>
 [Working with tables >](../basic_concepts/Table_Concept.md)<br>
 [Overview pages and widgets >](../basic_concepts/Dashboard_Concept.md)<br>
+[Course Planner: To-dos >](../../manual_user/area_modules/Course_Planner_Todos.md)<br>
 [Course Planner: Import / Export >](Course_Planner_Import_Export/index.md)<br>
 [How do I plan and run a course in several implementations with the Course Planner? >](../../manual_how-to/course_planner_courses/course_planner_courses.md)
 
@@ -173,7 +174,6 @@ If a course already has coaches or participants, its usage can no longer be chan
 [Course Planner: Certification programs >](../../manual_user/area_modules/Course_Planner_Certification_Programs.md)<br>
 [Course Planner: Reports >](../../manual_user/area_modules/Course_Planner_Reports/index.md)<br>
 [Course Planner: Dashboard >](../../manual_user/area_modules/Course_Planner_Dashboard.md)<br>
-[Course Planner: To-dos >](../../manual_user/area_modules/Course_Planner_Todos.md)<br>
 [Coaching - Educational products >](../../manual_user/area_modules/Coaching_Educational_Products.md)<br>
 [How do I plan and run a product with several courses with the Course Planner? >](../../manual_how-to/course_planner_curriculum/course_planner_curriculum.md)<br>
 [Module Course Planner (Administration manual) >](../../manual_admin/administration/Modules_Course_Planner.md)<br>

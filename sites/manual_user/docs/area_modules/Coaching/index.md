@@ -104,12 +104,11 @@ Additionally, administrative roles have access.
 
 ## The scopes {: #focus_elements}
 
-The Coaching Tool often displays a list of the people you are coaching.
-If, for example, you are only a direct coach in one course but also an education manager, you can access all other participants based on this role.
+The Coaching Tool often shows a list of the people you coach. If you coach people in several roles, for example as a coach in one course and also as an education manager, you select the role with the scopes above the list. The list then only shows the people you coach in this role.
 
-You can select one of your roles using the scopes above the list. This will give you a preselection. The list will then only contain people you are responsible for in this role.
+Above the "People" list, the scopes appear in this order, each only with the matching role: "Participants" for the participants of the courses in which you are coach, owner or master coach, then "As principal", "As line manager", "As education manager" and "As" with the name of each own role of a person relationship. If you only have one of these roles, the scopes are absent and the list directly shows your people. "Participants" counts as one scope, even if you are a coach in one course and an owner in another. The details are described in [Coaching - People](../Coaching_People.md#people_who). [:octicons-tag-16:{ title="from Release 21.2 (OO-9946)" }](https://track.frentix.com/issue/OO-9946)
 
-![Marked scope buttons above the people list: As coach is selected, next to it Line manager; which scope buttons appear depends on your roles](../assets/coaching_focus_elements_v2_en.png){ class="shadow lightbox" title="People list in Coaching · 2026.11.02" }
+![Marked scope buttons above the people list: Participants is selected, next to it As line manager; which scope buttons appear depends on your roles](../assets/coaching_focus_elements_v3_en.png){ class="shadow lightbox" title="People list in Coaching · 2026.12.09" }
 
 
 [To the top of the page ^](#coaching)
@@ -134,35 +133,31 @@ The widgets follow below the navigation. They show events and courses at a glanc
 
 The "Events" widget appears as a tile on the Coaching entry page and shows the upcoming events from today until the end of the current week at a glance.
 
-Displayed are only events in which you are entered as a lecturer yourself, and only from courses with their own event configuration. Events from educational products do not appear here.
+Displayed are only events for which you are entered as a teacher yourself, and only events of a course with event and absence management switched on. An event that only belongs to an implementation and to no course does not appear here.
 
 !!! info "Important"
 
-    The widget with the same name "Events" in the Course Planner shows different events: there you see events from educational products for which you are administrator, absence manager, owner or coach. See [Course Planner: Dashboard](../Course_Planner_Dashboard.md#widget_events).
+    The widget with the same name "Events" in the Course Planner selects the events differently: there you see events from educational products for which you are administrator, absence manager, owner or coach. See [Course Planner: Dashboard](../Course_Planner_Dashboard.md#widget_events).
 
 The widget only appears if the module Events and absences is switched on system-wide.
 
-#### Header and day display
+#### Header and day display [:octicons-tag-16:{ title="from Release 21.2 (OO-9950)" }](https://track.frentix.com/issue/OO-9950)
 
-The widget header shows the period of the displayed week with month, year and calendar week, for example "WK 50". Next to it, the "Today" button with today's day figure takes you back to the current day. Today's date is highlighted. The weekend is visually toned down.
+The widget header shows the period of the displayed week with month, year and calendar week, for example "WK 50". Next to it, the "Today" button with today's day figure takes you back to the current day. Today's date is highlighted, the weekend appears dimmed.
 
 #### Week navigation
 
-Use the `<` and `>` buttons to navigate through the events week by week. A week always runs from Monday to Sunday. Initially, the current week from today onwards is displayed.<br>
-A dot below the day figure marks the days on which events take place. The day column stays in place while you scroll, even if the week holds many events. [:octicons-tag-16:{ title="from Release 21.0 (OO-9515)" }](https://track.frentix.com/issue/OO-9515)
+Use the `<` and `>` buttons to navigate through the events week by week. A week always runs from Monday to Sunday. When opened, the widget shows the current week from today onwards.<br>
+A dot below the day figure marks the days on which events take place. If the week holds many events, you scroll in the event list. Weekday and date to the left of the events stay in place as long as events of that day are visible. The header and the week bar with the day figures lie outside the scroll area. [:octicons-tag-16:{ title="from Release 21.0 (OO-9515)" }](https://track.frentix.com/issue/OO-9515)
 
-### Event list {: #widget_events_list}
+### Event list [:octicons-tag-16:{ title="from Release 21.2 (OO-10081)" }](https://track.frentix.com/issue/OO-10081) {: #widget_events_list}
 
-Each event shows the following information:
+The events are ordered by day, with weekday and date before the first event of a day. The first line of an event shows the start, the hour large and the minutes small, and the title, the second line shows the location. A click on an event opens the course, there the course tool "Events" with the event expanded.
 
-- Weekday and date
-- Status indicator
-- Reference and title
-- Location (with location icon)
-- Start as time of day
-
-!!! note "Note"
-    In the narrow (mobile) view, the location column is omitted.
+- **Location**: the location of the event with the location icon. If rooms are booked for the event in the module "Rooms", they follow after a dot, for example "Campus Nord · SR". Several rooms are separated by commas. A room appears with its reference. If the event has a room but no location, only the room follows the location icon.
+- **Online meeting**: If the event has an online meeting, the online meeting icon replaces the location icon. Without a location, the title of the meeting or "Online meeting" appears.
+- **Marking**: The next scheduled event is marked with a yellow bar on the left. An event that is currently running is also marked.
+- **Roll call**: For a started event from a course with roll call switched on, the book icon with the tooltip "Edit absence" appears on the right. It opens the roll call of the event in the tool "Events / Absences".
 
 ![Marked widget Events below the navigation of the entry page: week bar with calendar week and today highlighted, two events with start time and location and the Show all button](../assets/coaching_widget_events_v3_en.png){ class="shadow lightbox" title="Widgets on the Coaching entry page · 2026.12.09" }
 
@@ -171,11 +166,12 @@ Each event shows the following information:
 If there are no events in the displayed week, the message "No events until the end of the week" appears. Use the "Previous event" and "Next event" buttons to jump to the nearest event in the past or future.
 
 !!! info "Important"
-    The widget is absent entirely if you are not entered as a lecturer on any event. As a lecturer, you only see it if you are also a coach of a course, an owner of a learning resource or a master coach. If the displayed week holds no event, the empty state appears instead.
+    The widget only appears if you are entered as a teacher on at least one event and are also a coach of a course, an owner of a learning resource or a master coach. If one of the two conditions is missing, the widget is absent entirely. If the displayed week holds no event, the empty state appears instead.
 
-#### Full view
+#### Footer and full view
 
-Use the "Show all" button [:octicons-tag-16:{ title="from Release 20.3 (OO-9244)" }](https://track.frentix.com/issue/OO-9244) to go to the "Events / Absences" tool.
+At the bottom, the widget states how many events the displayed week has and which calendar week it is, for example "7 events – Week 50". Use the "Show all" button [:octicons-tag-16:{ title="from Release 20.3 (OO-9244)" }](https://track.frentix.com/issue/OO-9244) to go to the "Events / Absences" tool.<br>
+If past events for which you are a teacher have a roll call that is still open or has been reopened, a button with their number appears next to it, for example "3 to check". It opens the ["Events" tab](../Coaching_Events_Absences.md#tab_events) in the "Events / Absences" tool with the filter tab "Pending", with two roles in the scope "As teacher". The period is then set to "Custom" and runs from the first of these events until today.
 
 !!! note "Note"
     The widget is a quick overview of the current week. The full "Events / Absences" tool additionally offers the tabs Cockpit, Absences, Notices, Appeals and User search.
@@ -186,20 +182,26 @@ Use the "Show all" button [:octicons-tag-16:{ title="from Release 20.3 (OO-9244)
 
 ### The Course widget [:octicons-tag-16:{ title="from Release 20.2 (OO-8863)" }](https://track.frentix.com/issue/OO-8863) {: #widget_courses}
 
-The "Courses - As coach" widget shows the courses you coach.
+The "Courses" widget shows the courses in which you are coach, owner or master coach. Master coaches coach the participants of an implementation in the Course Planner across all its courses. The widget appears as soon as you have one of these roles and shows the same courses as the course list under the entry [Courses](../Coaching_Courses.md) of the navigation; only the card "Relevant" counts differently, see below. If the widget is still missing, you may have hidden it via [Edit overview](#overview_customize). [:octicons-tag-16:{ title="from Release 21.2 (OO-9946)" }](https://track.frentix.com/issue/OO-9946)
 
-![Marked widget Courses with the key figures Relevant, Favorites, Published and Access for coach, below them the coached courses and the Show all button](../assets/coaching_widget_courses_v3_en.png){ class="shadow lightbox" title="Widgets on the Coaching entry page · 2026.12.09" }
+![Marked widget Courses with the key figures Relevant, Favorites, Published and Access for coach, below them the coached courses with their number of participants and the Show all button](../assets/coaching_widget_courses_v4_en.png){ class="shadow lightbox" title="Widgets on the Coaching entry page · 2026.12.09" }
 
-Use the defined filter "Relevant" (selected by default) or one of the other filter variants to get a corresponding preselection [:octicons-tag-16:{ title="from Release 20.3 (OO-9195)" }](https://track.frentix.com/issue/OO-9195):
+The key figures appear as cards above the table [:octicons-tag-16:{ title="from Release 20.3 (OO-9195)" }](https://track.frentix.com/issue/OO-9195). In the settings of the widget, gear "Change settings", the following are available:
 
-* **Favourites** (selected by default)
-* **All** (not selected by default)
-* **Relevant** (selected by default, main key figure)
-* **Published** (selected by default)
-* **Access for coach** (selected by default)
-* **Finished** (not selected by default)
+* "Favorites"
+* "All"
+* "Relevant"
+* "Published"
+* "Access for coach"
+* "Finished"
 
-Use the "Show all" button to go to the full course list in the "Courses" tool.
+By default, "Relevant" is the main figure, and the widget also shows "Favorites", "Published" and "Access for coach". The table shows the courses of the main figure, by default up to 10. At the bottom, it says for example "10 of 23" with "Relevant". If there are no courses under the main figure, it says: No courses in "Relevant". A click on a card opens the course list with the tab of the same name. How cards, main figure and settings work together is described in [Overview pages and widgets](../../basic_concepts/Dashboard_Concept.md#key_figures). [:octicons-tag-16:{ title="from Release 21.2 (OO-9955)" }](https://track.frentix.com/issue/OO-9955)
+
+The card "Relevant" counts the courses with the status "Access for coach" and "Published". For owners, the tab "Relevant" of the course list also shows courses with the status "Preparation" and "Review". The list can therefore contain more courses than the card states.
+
+Each row shows the image and title of the course, above them its reference and its type. Below, a bar without a number shows the average progress of the participants. If the course has a success status, that is, it assesses with "Passed" or "Not passed", a second bar shows the ratio of "Passed", "Not passed" and "Undefined". On the right is the number of participants with the group icon. For courses with a success status, a click on the number opens a window with "Passed", "Not passed" and "Undefined", each with number and percentage. A click on the image, title or bar opens the course. [:octicons-tag-16:{ title="from Release 21.2 (OO-10091)" }](https://track.frentix.com/issue/OO-10091)
+
+Use the "Show all" button to go to the full course list in the "Courses" tool, tab "All".
 
 [To the top of the page ^](#coaching)
 

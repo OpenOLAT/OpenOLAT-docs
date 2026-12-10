@@ -7,7 +7,7 @@ Here you can see where specific coaching actions such as assessments or gradings
 
 Depending on your role, in addition to your own assessment orders, the others are also displayed and you can get an overview.
 
-![List with username, name, coach, course name, course element, last update and the Assess link](assets/coaching_assessment_orders_open_assessments_v1_de.png){ class="shadow lightbox" title="Tab Open reviews under Assessment orders" }
+![Per open review Last name, First name, Coach, Course name, Course element, Last user update and the link Assess](assets/coaching_assessment_orders_open_assessments_v2_en.png){ class="shadow lightbox" title="Tab Open reviews under Assessment orders · 2026.12.09" }
 
 ---
 
@@ -56,6 +56,8 @@ Two further ways lead to an assessment order:
 ### Tab Open reviews [:octicons-tag-16:{ title="from Release 16.1 (OO-5851)" }](https://track.frentix.com/issue/OO-5851) {: #tab_open_assessments}
 
 Here you have access to all course elements that still need to be assessed. These can be sorted according to the columns and then selected and assessed individually. Clicking on the "Assess" link takes you to the corresponding assessment form.
+
+Each row shows "Last name", "First name", "Coach", "Course name", "Course element" and "Last user update", i.e. the time when the participant last worked on the course element themselves. People who may see administrative user attributes also see the column "Username".
 
 A row appears as soon as the assessment entry of the participant is in the status "To review". This status is created by the manual correction of a [test](../learningresources/Course_Element_Test/Test_Setup.md#section_correction), by the steps "Review", "Correction", "Peer review" and "Grading" in the course element [Task](../learningresources/Course_Element_Task/index.md), and by the switch "Set status To review if accessible" in the course element [Assessment](../learningresources/Course_Element_Assessment.md). Coaches see these steps in the column "Step" when they open the task in the course.
 

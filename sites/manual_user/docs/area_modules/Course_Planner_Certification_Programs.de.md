@@ -7,11 +7,11 @@
 
 Als Bestätigung für den Besuch eines Kurses bzw. der Erreichung von bestimmten kursbezogenen Aktivitäten kann ein Zertifikat ausgestellt werden. Es ist auch möglich, ohne die Verwendung eines Leistungsnachweises ein Zertifikat auszustellen.
 
-Zertifikate für einen **einzelnen Kurs** werden in der `Kurs > Administration > Einstellungen > Bewertung` aktiviert und konfiguriert.
+Zertifikate für einen einzelnen Kurs werden in der `Kurs > Administration > Einstellungen > Bewertung` aktiviert und konfiguriert.
 
 ![Lernphase im Status in Vorbereitung, nach dem Zertifikat die Ausübungsphase im Status zertifiziert](assets/course_planner_certification_programs_process1_v1_de.png){ class="shadow lightbox" title="Lernphase und Ausübungsphase eines Zertifikats" }
 
-Ein Zertifikat für den Besuch einer Durchführung oder den Besuch mehrerer Kurse hingegen kann mit dem Zertifikatsprogramm ausgestellt werden. Solche Zertifikate werden innerhalb des Course Planners (Durchführung) vergeben. Die Personen können in ein Zertifikatsprogramm aufgenommen werden und erforderliche Rezertifizierungen können dort gemanaged werden: `Course Planner > Zertifikatsprogramme`
+Ein Zertifikat für den Besuch einer Durchführung oder den Besuch mehrerer Kurse hingegen kann mit dem Zertifikatsprogramm ausgestellt werden. Solche Zertifikate werden innerhalb des Course Planners (Durchführung) vergeben. Die Personen können in ein Zertifikatsprogramm aufgenommen werden und erforderliche Rezertifizierungen werden dort verwaltet: `Course Planner > Zertifikatsprogramme`
 
 
 ![Aufnahme ins Programm mit dem Zertifikat, Rezertifizierung 1 bestanden, Mitgliedschaft läuft weiter](assets/course_planner_certification_programs_process2_v1_de.png){ class="shadow lightbox" title="Mitgliedschaft mit bestandener Rezertifizierung" }
@@ -52,7 +52,7 @@ Andererseits ist die Mitgliedschaft in einem Zertifikatsprogramm auch bereits f�
 
 ## Zertifikatsprogramm erstellen [:octicons-tag-16:{ title="ab Release 20.2 (OO-8559)" }](https://track.frentix.com/issue/OO-8559){:target="_blank"} {: #create}
 
-Um ein neues Zertifikatsprogramm zu erstellen, klicken Sie im<br>
+Ein neues Zertifikatsprogramm erstellen Sie mit dem Button "Zertifikatsprogramm erstellen":<br>
 `Course Planner > Zertifikatsprogramme > Zertifikatsprogramm erstellen`
 
 [Zum Seitenanfang ^](#certification_programs)
@@ -83,18 +83,20 @@ Ein Zertifikatsprogramm kann vom Status "Aktiv" auf "Inaktiv" gesetzt werden. Di
 
 ### Tab Übersicht [:octicons-tag-16:{ title="ab Release 20.2 (OO-8816)" }](https://track.frentix.com/issue/OO-8816){:target="_blank"} {: #config_tab_overview}
 
-Die Übersichtsseite des Zertifikatsprogramms zeigt ein Widget **Aktive Mitglieder**. Es nennt die Anzahl der Mitglieder nach Status:
+Die Übersichtsseite des Zertifikatsprogramms zeigt das Widget "Aktive Mitglieder". Über der Tabelle nennen Kennzahlen als Karten die Anzahl der Mitglieder nach Status:
 
 * Aktive
 * Zertifiziert
 * Läuft bald ab
 * In Rezertifizierung
 
-"Läuft bald ab" erscheint nur, wenn die Gültigkeit eingeschaltet ist, "In Rezertifizierung" nur mit eingeschalteter Rezertifizierung. Ein Klick auf eine Kennzahl öffnet den Tab "Mitglieder" mit der passenden Auswahl: "Aktive" mit allen aktiven Mitgliedern, die übrigen Kennzahlen mit dem gleichnamigen Tab über der Liste.
+"Läuft bald ab" erscheint nur, wenn die Gültigkeit eingeschaltet ist, "In Rezertifizierung" nur mit eingeschalteter Rezertifizierung. Ein Klick auf eine Karte öffnet den Tab "Mitglieder" mit der passenden Auswahl: "Aktive" mit allen aktiven Mitgliedern, die übrigen Karten mit dem gleichnamigen Tab über der Liste.
 
-Darunter listet das Widget bis zu fünf zertifizierte Mitglieder mit den Spalten "Mitglied", "Saldo" (nur wenn das Zertifikatsprogramm Kreditpunkte verlangt) und "Gültig bis" (nur mit eingeschalteter Gültigkeit). Mit eingeschalteter Gültigkeit stehen die Mitglieder zuoberst, deren nächste Rezertifizierung zuerst fällig ist. Der Button "Alle anzeigen" öffnet die vollständige Liste im Tab "Mitglieder". Wie eine Übersichtsseite aufgebaut ist und wie Sie die Kacheln anordnen, ist einmal zentral beschrieben: [Übersichtsseiten und Widgets >](../basic_concepts/Dashboard_Concept.de.md)
+Darunter listet das Widget bis zu fünf zertifizierte Mitglieder mit den Spalten "Mitglied", "Saldo" (nur wenn das Zertifikatsprogramm Kreditpunkte verlangt) und "Gültig bis" (nur mit eingeschalteter Gültigkeit). Mit eingeschalteter Gültigkeit stehen die Mitglieder zuoberst, deren nächste Rezertifizierung zuerst fällig ist. Unter der Tabelle steht, wie viele Mitglieder das Widget zeigt und wie viele aktiv sind, zum Beispiel "5 von 40 – Aktive": 5 zertifizierte Mitglieder in der Liste, 40 aktive Mitglieder insgesamt. Der Button "Alle anzeigen" öffnet die vollständige Liste im Tab "Mitglieder". [:octicons-tag-16:{ title="ab Release 21.2 (OO-9955)" }](https://track.frentix.com/issue/OO-9955){:target="_blank"}
 
-![Kennzahlen Aktive, Zertifiziert, Läuft bald ab und In Rezertifizierung, darunter die zertifizierten Mitglieder mit Saldo und Gültig bis und der Button Alle anzeigen](assets/course_planner_certification_programs_config_overview_v3_de.png){ class="shadow lightbox" title="Tab Übersicht eines Zertifikatsprogramms · 2026.10.07" }
+Das Widget hat kein Zahnrad "Einstellungen ändern": Es zählt immer die aktiven Mitglieder, Hauptkennzahl und Anzahl Einträge sind deshalb fest. Wie Karten und Hauptkennzahl zusammenspielen und wie Sie die Kacheln anordnen, ist einmal zentral beschrieben: [Übersichtsseiten und Widgets >](../basic_concepts/Dashboard_Concept.de.md#key_figures)
+
+![Markiertes Widget mit vier Kennzahl-Karten und drei zertifizierten Mitgliedern mit Gültig bis: zeigt auf einen Blick, wer zertifiziert ist und wann die Rezertifizierung fällig wird](assets/course_planner_certification_programs_config_overview_v4_de.png){ class="shadow lightbox" title="Tab Übersicht eines Zertifikatsprogramms · 2026.12.10" }
 
 
 [Zum Seitenanfang ^](#certification_programs)
@@ -105,9 +107,9 @@ Darunter listet das Widget bis zu fünf zertifizierte Mitglieder mit den Spalten
 ### Tab Mitglieder {: #config_tab_members}
 
 
-Um weitere Personen in das Zertifikatsprogramm aufzunehmen und ihnen die Möglichkeit zum Erwerb eines Zertifikats zu ermöglichen, verwenden Sie den **Button "Neue Person zertifizieren"**.
+Um weitere Personen in das Zertifikatsprogramm aufzunehmen und ihnen die Möglichkeit zum Erwerb eines Zertifikats zu ermöglichen, verwenden Sie den Button "Neue Person zertifizieren".
 
-Jede Person im Zertifikatsprogramm hat einen **Mitgliedschaftsstatus**:
+Jede Person im Zertifikatsprogramm hat einen Mitgliedschaftsstatus:
 
 * **Aktives Mitglied**: Die Person besitzt in diesem Zertifikatsprogramm ein Zertifikat und ist damit zertifiziertes, aktives Mitglied.
 * **Kandidat:in**: Die Person nimmt an einer mit dem Zertifikatsprogramm verknüpften Durchführung teil, besitzt aber in diesem Programm noch kein Zertifikat. Die Mitgliedschaft kann so bereits vor der ersten Zertifizierung beginnen.
@@ -153,7 +155,7 @@ Meldungen und Erinnerungen beziehen sich immer auf die aktuelle Konfiguration. I
 ![Konfigurationsübersicht, fünf Benachrichtigungen mit Schalter und der Bereich Erinnerungen zur Rezertifizierung](assets/course_planner_certification_programs_config_messages_v2_de.png){ class="shadow lightbox" title="Tab Meldungen eines Zertifikatsprogramms" }
 
 **Benachrichtigungen**<br>
-Im Abschnitt Benachrichtigungen finden Sie **vorbereitete Benachrichtigungen** zum Zertifikatsprogramm gemäss der aktuellen Konfiguration. Sie können diese Benachrichtigungen nach Bedarf aktivieren/deaktivieren und die Standardvorlagen für die Nachrichten anpassen. (Sie finden den Button zur Anpassung einer Vorlage unter den 3 Punkten oder wenn Sie die Detailansicht geöffnet haben.)
+Im Abschnitt "Benachrichtigungen" finden Sie vorbereitete Benachrichtigungen zum Zertifikatsprogramm gemäss der aktuellen Konfiguration. Sie können diese Benachrichtigungen nach Bedarf aktivieren/deaktivieren und die Standardvorlagen für die Nachrichten anpassen. (Sie finden den Button zur Anpassung einer Vorlage unter den 3 Punkten oder wenn Sie die Detailansicht geöffnet haben.)
 
 **Erinnerungen zur Rezertifizierung**<br>
 Zusätzlich können Sie in einem weiteren Abschnitt eigene Erinnerungen anlegen, die dann automatisch gemäss Ihrer Konfiguration verschickt werden.
@@ -174,11 +176,11 @@ Durchführungen vom Typ Einzelkurs können auch direkt in der Durchführung mit 
 
 Die Liste zeigt je Durchführung unter anderem die Spalten "#Teilnehmer:innen" und "#Bestanden": Sie sehen, wie viele Personen teilnehmen und wie viele davon bestanden haben. Mit den Tabs "Alle", "Relevant", "Abgebrochen" und "Beendet" grenzen Sie die Liste ein.
 
-Mit Klick auf das Plus-Zeichen vor einem Listeneintrag zeigen Sie die Details dieser Durchführung an. (Bzw. Sie schliessen mit Klick auf das Minus-Zeichen die Details.) Im Bereich "Kurs" sehen Sie den verknüpften Kurs als Kachel, bei mehreren Kursen heisst der Bereich "Kurse". Die Kachel zeigt den Titel und den technischen Typ des Kurses, den Zeitraum und den Stand der Teilnehmenden: den durchschnittlichen Fortschritt, wie viele Personen bestanden, nicht bestanden oder keine Angabe haben, die durchschnittlichen Punkte und die Zahl der Teilnehmer:innen.
+Mit Klick auf das Plus-Zeichen vor einem Listeneintrag zeigen Sie die Details dieser Durchführung an, mit dem Minus-Zeichen schliessen Sie sie wieder. Im Bereich "Kurs" sehen Sie den verknüpften Kurs als Kachel, bei mehreren Kursen heisst der Bereich "Kurse". Die Kachel zeigt den Titel und den technischen Typ des Kurses, den Zeitraum und den Stand der Teilnehmenden: den durchschnittlichen Fortschritt, wie viele Personen bestanden, nicht bestanden oder keine Angabe haben, die durchschnittlichen Punkte und die Zahl der Teilnehmer:innen.
 
 ![Der verknüpfte Kurs als Kachel mit Zeitraum, Stand der Teilnehmenden und den Buttons Mehr erfahren und Öffnen](assets/course_planner_certification_programs_config_implementations_details1_v2_de.png){ class="shadow lightbox" title="Details einer Durchführung im Tab Durchführungen" }
 
-Mit Klick auf **Mehr erfahren** öffnen Sie die Infoseite des Kurses. Mit Klick auf **Öffnen** gelangen Sie direkt in den Kurs.
+Mit Klick auf "Mehr erfahren" öffnen Sie die Infoseite des Kurses. Mit Klick auf "Öffnen" gelangen Sie direkt in den Kurs.
 
 !!! tip "Empfehlung"
 
@@ -269,7 +271,7 @@ Die Tabs "Alle", "Letzte 7 Tage", "Letzte 4 Wochen" und "Letzte 12 Monate" grenz
 ## Zertifikatsprogramm und Kreditpunkte [:octicons-tag-16:{ title="ab Release 20.2 (OO-8559)" }](https://track.frentix.com/issue/OO-8559){:target="_blank"} {: #credit_points}
 
 **Kreditpunkte als Voraussetzung**<br>
-Wie bereits weiter oben erklärt, können Sie für eine Rezertifizierung zur Voraussetzung machen, dass eine bestimmte Anzahl Kreditpunkte vorher erworben wurde. Wieviele Kreditpunkte für eine Rezertifizierung erforderlich sind, wird eingestellt unter<br>
+Wie bereits weiter oben erklärt, können Sie für eine Rezertifizierung zur Voraussetzung machen, dass eine bestimmte Anzahl Kreditpunkte vorher erworben wurde. Wie viele Kreditpunkte für eine Rezertifizierung erforderlich sind, wird eingestellt unter<br>
 `Course Planner > Zertifikatsprogramme > "Programmtitel" > Tab Einstellungen > Button "Konfiguration"` 
 
 **Kreditpunkte als Zahlungsmittel**<br>
@@ -286,7 +288,7 @@ Erneuert das Zertifikatsprogramm ein Zertifikat, zieht es die benötigten Kredit
 Wer hat wann welches Zertifikat erhalten? Diese Frage stellen sich sowohl Besitzer:innen eines Zertifikatsprogramms, wie auch Betreuer:innen und die Teilnehmenden selbst. Je nach Rolle gibt es verschiedene Wege zu einem Überblick. 
 
 ### Übersicht für Zertifikatsprogrammbesitzer:innen 
-Im `Course Planner > Zertifikatsprogramme > "Programmtitel" > Tab Mitglieder` finden Sie alle Teilnehmenden des Zertifikatsprogramms aufgelistet. Durch **Klick auf das Plus-Zeichen** vor einem Listeneintrag öffnen Sie die Detailansicht.
+Im `Course Planner > Zertifikatsprogramme > "Programmtitel" > Tab Mitglieder` finden Sie alle Teilnehmenden des Zertifikatsprogramms aufgelistet. Mit Klick auf das Plus-Zeichen vor einem Listeneintrag öffnen Sie die Detailansicht.
 Die Tabelle "Zertifikate" zeigt dort alle Zertifikate der gewählten Person, auch abgelaufene und archivierte Zertifikate, mit den Spalten "Zertifikat", "Erstellt am", "Status", "Gültig bis", "Nächste Rezertifizierung", "Rezertifizierung Deadline" und "Widerrufen am". Fehlt die PDF-Datei eines Zertifikats noch, lässt sich der Dateiname nicht anklicken, und daneben steht der Vermerk "Hängig" oder "Fehler": [Zertifikat-Status >](#certificate_status)<br>
 Die Tabelle "Kurse" darunter zeigt je Kurs der verknüpften Durchführungen "Kennzeichen", "Fortschritt", "Punkte" und "Bestanden" der Person.
 
@@ -298,8 +300,8 @@ Die Kacheln "Aktive", "Kandidat:innen" und "Alumni" und die Tabs über der Liste
 ### Übersicht für Betreuer:innen
 Als Betreuer:in behalten Sie den Überblick über die Zertifikate Ihrer betreuten Teilnehmer:innen weiterhin am einfachsten
 
-* für einzelne Kurse im **Bewertungswerkzeug**
-* für mehrere Kurse im **Coachingtool**
+* für einzelne Kurse im Bewertungswerkzeug
+* für mehrere Kurse im Coaching Tool
 
 
 ### Übersicht für Ausbildungsverantwortliche
@@ -309,7 +311,7 @@ Ausbildungsverantwortliche sehen alle Zertifikate aus unterschiedlichen Zertifik
 
 
 ### Übersicht für Teilnehmer:innen [:octicons-tag-16:{ title="ab Release 20.2 (OO-8818)" }](https://track.frentix.com/issue/OO-8818){:target="_blank"}
-Teilnehmende finden ihre Zertifikate im **persönlichen Menü** aufgeführt. Es spielt dabei keine Rolle, ob ein Zertifikat von einem Zertifikatsprogramm oder einem einzelnen Kurs stammt.
+Teilnehmende finden ihre Zertifikate im persönlichen Menü aufgeführt. Es spielt dabei keine Rolle, ob ein Zertifikat von einem Zertifikatsprogramm oder einem einzelnen Kurs stammt.
 
 Ein eben ausgestelltes Zertifikat erscheint dort zuerst ohne Vorschaubild. In der Detailansicht trägt es den Vermerk "Hängig", und der Button "Zertifikat herunterladen" ist deaktiviert, bis die PDF-Datei bereitsteht. Teilnehmende sehen "Hängig" auch dann, wenn die Erzeugung gescheitert ist.<br>
 [Mehr zu den Zertifikaten im persönlichen Menü >](../personal_menu/Certificates.de.md)
@@ -368,16 +370,16 @@ Ausserdem haben auch Benutzer:innen mit den Rollen "Administrator:in" und "Kursp
 Abgelaufene Zertifikate werden in OpenOlat nicht einfach gelöscht, sondern in der Datenbank abgelegt. Sie sind weiterhin für berechtigte Personen abrufbar.
 
 **Zugriff durch Teilnehmer:innen**<br>
-Teilnehmer:innen finden alle einmal erworbenen Zertifikate weiterhin im **persönlichen Menü**.
+Teilnehmer:innen finden alle einmal erworbenen Zertifikate weiterhin im persönlichen Menü.
 
 **Zugriff durch Betreuer:innen**<br>
-Betreuer:innen sehen abgelaufene Zertifikate ihrer betreuten Personen im **Bewertungswerkzeug** oder im **Coachingtool**.
+Betreuer:innen sehen abgelaufene Zertifikate ihrer betreuten Personen im Bewertungswerkzeug oder im Coaching Tool.
 
 **Zugriff durch Besitzer:innen**<br>
 Besitzer:innen eines Zertifikatsprogramms finden alle abgelaufenen Zertifikate eines Zertifikatsprogramms weiterhin unter<br> `Course Planner > Zertifikatsprogramme > "Programmtitel" > Tab Mitglieder > Button Alumni` in den Details der einzelnen Mitglieder (Klick auf Plus-Symbol vor einer Zeile).<br> Die PDF-Zertifikate (auch abgelaufene) können dort einzeln angesehen und heruntergeladen werden.
 
 **Zugriff durch Benutzerverwalter:innen**<br>
-Wird eine Teilnehmer:in in der Benutzerverwaltung ausgewählt, befindet sich dort ein **Tab "Zertifikate"**, unter dem alle Zertifikate dieser Person aufgelistet sind.
+Wird eine Teilnehmer:in in der Benutzerverwaltung ausgewählt, befindet sich dort ein Tab "Zertifikate", unter dem alle Zertifikate dieser Person aufgelistet sind.
 
 [Zum Seitenanfang ^](#certification_programs)
 

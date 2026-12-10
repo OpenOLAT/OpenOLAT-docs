@@ -7,8 +7,8 @@ In OpenOlat gibt es grundsätzlich 2 Arten von Terminen:
 
 - einfache Termine (Einträge in Kalendern)
 - Termine mit Zusatzoptionen: Sie erscheinen in [Kursen](../learningresources/Events_and_absences.de.md), im [Course Planner](../area_modules/Course_Planner/index.de.md) und der [Absenzenverwaltung](../area_modules/Absence_Management.de.md).
-Diese Termine können mit Online-Meetings verknüpft werden und es besteht die Möglichkeit zur Erfassung von Absenzen. Auch Dozent:innen können auf diese Termine gebucht werden. (Hinweis: Nur Betreuer:innen können zu Dozent:innen gemacht werden.)<br>
-Termine mit Zusatzoptionen können den Status "Geplant", "Am laufen", "Erledigt" oder "Abgesagt" haben.<br>
+Diese Termine können mit Online-Meetings verknüpft werden und es besteht die Möglichkeit zur Erfassung von Absenzen. Auch Dozent:innen können auf diese Termine gebucht werden. Als Dozent:in eines Termins tragen Sie Betreuer:innen des Kurses ein.<br>
+Termine mit Zusatzoptionen können den Status "Geplant", "Am Laufen", "Erledigt" oder "Abgesagt" haben.<br>
 Besteht keine Berechtigung, kann die Sicht auf Termine auch eingeschränkt sein.
 
 
@@ -20,7 +20,7 @@ Besteht keine Berechtigung, kann die Sicht auf Termine auch eingeschränkt sein.
 |[Termine in der Absenzenverwaltung](#access_absences)|   |x|
 |[Terminplan in Projekten](../area_modules/Project_Schedule.de.md)| x |  | 
 |[Termine in (Projekt-)To-dos](../area_modules/Project_Schedule.de.md)| x |  | 
-|[Termine im persönlichen Menü](../personal_menu/To-Dos.de.md)| x | x | 
+|[Termine im persönlichen Menü](../personal_menu/Absences.de.md)| x | x | 
 |[Termine in Kalendern](../personal_menu/Calendar.de.md#create_entry)| x |  | 
 |[Termine in BigBlueButton](../../manual_admin/administration/BigBlueButton_module.de.md#tab_online-meetings)| x |  | 
 |[Termine in Microsoft Teams](../learningresources/Course_Element_Microsoft_Teams.de.md#closed_editor_configuration)| x |  | 
@@ -34,7 +34,7 @@ Besteht keine Berechtigung, kann die Sicht auf Termine auch eingeschränkt sein.
 
 Fehlt ein Termin, obwohl er erfasst ist, finden Sie die Ursache mit dieser Liste. Die Reihenfolge ist die Prüfreihenfolge, von der übergeordneten Einstellung bis zur einzelnen Rolle. Die Sichtbarkeit von Terminen hängt davon ab,
 
-- ob das Modul "Termine / Absenzen" in der System-Administration global aktiviert ist: `Administration > Module > Termine / Absenzen`
+- ob das Modul "Termine und Absenzen" in der System-Administration global aktiviert ist: `Administration > Module > Termine und Absenzen`
 - ob im betroffenen Kurs die [Termin- und Absenzenverwaltung](../learningresources/Course_Settings_Execution.de.md#lecture_enabled) eingeschaltet ist: `Kurs > Administration > Einstellungen > Tab "Durchführung"`
 - ob das Fokuselement "Termine" eingeblendet ist
 - ob es tatsächlich relevante Termine gibt
@@ -46,7 +46,7 @@ Fehlt ein Termin, obwohl er erfasst ist, finden Sie die Ursache mit dieser Liste
 
     - **Termin- und Absenzenverwaltung im Kurs ausgeschaltet**: Der Termin erscheint in keiner Terminliste, weder im Kurs noch im Coaching noch in der Absenzenverwaltung. Im Course Planner bleibt er an der Durchführung sichtbar.
     - **Durchführung ohne Kurs**: Der Termin hängt an einer Durchführung, aber an keinem Kurs. Er erscheint dann nur im Course Planner.
-    - **Modul ausgeschaltet**: Das Modul "Termine / Absenzen" ist in der System-Administration ausgeschaltet.
+    - **Modul ausgeschaltet**: Das Modul "Termine und Absenzen" ist in der System-Administration ausgeschaltet.
     - **Rolle ohne Sicht auf den Termin**: Die eigene Rolle darf den Termin nicht sehen.
 
 [Zum Seitenanfang ^](#events_and_absences)
@@ -55,17 +55,15 @@ Fehlt ein Termin, obwohl er erfasst ist, finden Sie die Ursache mit dieser Liste
 
 ### Wo werden die Termine mit Zusatzoptionen angezeigt? {: #event_display}
 
-Teilnehmer:innen erhalten eine Sicht auf ihre Termine in der **Toolbar** des Kurses unter dem Icon "Termine". Sie sehen dort nur ihre eigenen Termine und können keine Absenzen erfassen.
+Teilnehmer:innen sehen ihre Termine in der Toolbar des Kurses unter dem Icon "Termine". Sie sehen dort nur ihre eigenen Termine und können keine Absenzen erfassen.
 
-Auch auf den verschiedenen **Dashboards** der Betreuer:innen werden Termine angezeigt.
-
-Auf den Übersichtsseiten, z.B. im Coaching und im Course Planner, stehen **Termin-Widgets** zur Verfügung.
+Auf den Übersichtsseiten im [Coaching](../area_modules/Coaching/index.de.md#widget_events) und im [Course Planner](../area_modules/Course_Planner_Dashboard.de.md#widget_events) zeigt das Widget "Termine" die Termine der laufenden Woche.
 
 Welche Angaben eine Terminliste enthält, hängt vom Bereich ab:
 
-- Im **Course Planner** dient die Liste der Planung. Ein Absenzenmanagement gibt es dort nicht.
-- Im **Coaching** sehen Betreuer:innen die Termine aller ihrer Kurse und erfassen dort auch die Absenzen.
-- In der **Toolbar eines Kurses** sehen Teilnehmer:innen nur ihre eigenen Termine mit den für sie relevanten Angaben.
+- **Course Planner**: Die Liste dient der Planung. Absenzen erfassen Sie dort nicht.
+- **Coaching**: Dozent:innen sehen die Termine, bei denen sie eingetragen sind, Klassenlehrer:innen die Termine ihrer Durchführungen. Dort erfassen sie auch die Absenzen.
+- **Toolbar eines Kurses**: Teilnehmer:innen sehen nur ihre eigenen Termine mit den für sie relevanten Angaben.
 
 [Zum Seitenanfang ^](#events_and_absences)
 
@@ -76,11 +74,11 @@ Welche Angaben eine Terminliste enthält, hängt vom Bereich ab:
 Termine mit Zusatzoptionen (z.B. im Course Planner oder im Coaching) haben einen der folgenden Status-Werte:
 
 - Geplant
-- Am laufen
+- Am Laufen
 - Erledigt
 - Abgesagt
 
-Der jeweils nächste anstehende Termin trägt statt "Geplant" das Label "Als nächstes geplant".
+Der jeweils nächste anstehende Termin trägt statt "Geplant" das Label "Als Nächstes geplant".
 
 In den Terminlisten steht der Status in der Spalte "Status".
 
@@ -93,7 +91,7 @@ In den Terminlisten steht der Status in der Spalte "Status".
 
 !!! info "Allgemeiner Hinweis"
 
-    Welche dieser Möglichkeiten zur Verfügung stehen, legen Systemadministrator:innen in der System-Administration fest: `Administration > Module > Termine / Absenzen`, Tab "Konfiguration". Mehr dazu im [Modul Termine / Absenzen](../../manual_admin/administration/Modules_Events_and_Absences.de.md). Sollte eine der beschriebenen Möglichkeiten bei Ihnen nicht zur Verfügung stehen, wenden Sie sich bitte an Ihre Systemadministrator:innen.
+    Welche dieser Möglichkeiten zur Verfügung stehen, legen Systemadministrator:innen in der System-Administration fest: `Administration > Module > Termine und Absenzen`, Tab "Konfiguration". Mehr dazu im [Modul Termine / Absenzen](../../manual_admin/administration/Modules_Events_and_Absences.de.md). Sollte eine der beschriebenen Möglichkeiten bei Ihnen nicht zur Verfügung stehen, wenden Sie sich bitte an Ihre Systemadministrator:innen.
 
 !!! info "Allgemeiner Hinweis"
 
@@ -109,11 +107,11 @@ Die Anwesenheit bzw. Absenz von Teilnehmenden kann in folgenden Kategorien erfas
 - Unentschuldigte Abwesenheit
 - Dispensiert
 
-Absenzen werden in der Regel bei einer Anwesenheitskontrolle durch die **Betreuer:innen** erfasst.
+Absenzen erfassen in der Regel die Betreuer:innen bei einer Anwesenheitskontrolle.
 
-**Teilnehmer:innen** finden ihre erfassten Absenzen im [persönlichen Menü](../personal_menu/Absences.de.md).
+Teilnehmer:innen finden ihre erfassten Absenzen im [persönlichen Menü](../personal_menu/Absences.de.md).
 
-Aus den erfassten Absenzen wird eine **Anwesenheitsrate** berechnet. Durch Abgleich mit einer vorgegebenen erlaubten **Absenzquote** (z.B. 80%) kann daraus berechnet werden, ob ein Kurs als besucht gelten kann.
+Aus den erfassten Absenzen berechnet OpenOlat die Anwesenheitsquote. Liegt sie unter der geforderten Quote, zum Beispiel 80 %, weist OpenOlat darauf hin.
 
 ### Abmeldungen [:octicons-tag-16:{ title="ab Release 14.1 (OO-4217)" }](https://track.frentix.com/issue/OO-4217) {: #abcenses_cancellations}
 
@@ -121,7 +119,7 @@ Es kann den Teilnehmer:innen erlaubt werden, dass sie sich im [persönlichen Men
 
 ### Entschuldigte Absenzen {: #excused_absences}
 
-Es kann systemweit eingestellt werden, dass entschuldigte Absenzen für die Berechnung der Anwesenheitsrate als "anwesend" gezählt werden.
+Systemadministrator:innen können einstellen, dass entschuldigte Absenzen bei der Berechnung der Anwesenheitsquote als anwesend zählen.
 
 ### Dispense {: #dispensations}
 
@@ -138,41 +136,41 @@ Teilnehmer:innen haben die Möglichkeit, gegen eine von Betreuer:innen z.B. verm
 
 ## Wo finde ich die Absenzenverwaltung?  {: #access_absences}
 
-Es ist zu unterscheiden zwischen 
+Je nach Aufgabe und Rolle finden Sie die Absenzenverwaltung an sieben Stellen:
 
-1. der **generellen Aktivierung und Konfiguration** des Absenzenmanagements durch Systemadministrator:innen in der System-Administration unter:<br>
-   `Administration > Module > Termine / Absenzen`<br>
+1. **Aktivierung und Konfiguration des Moduls** durch Systemadministrator:innen in der System-Administration unter:<br>
+   `Administration > Module > Termine und Absenzen`<br>
    [Mehr dazu >](../../manual_admin/administration/Modules_Events_and_Absences.de.md)
 
 
-2. der **Konfiguration** der Absenzenverwaltung in einem **Kurs**<br>
+2. **Konfiguration in einem Kurs**<br>
     Kursbesitzer:innen konfigurieren die Termin- und Absenzenverwaltung für ihren Kurs in der Kurs-Administration:<br>
     `Kurs > Administration > Einstellungen > Tab "Durchführung" > Abschnitt "Konfiguration Termin- und Absenzenverwaltung im Kurs"`<br>
     [Mehr dazu >](../learningresources/Course_Settings_Execution.de.md#config_event_and_absence_management)
 
 
-3. der **Erfassung und Verwaltung** der Absenzen in einem Kurs durch Kursbesitzer:innen<br>
-    Kursbesitzer:innen erfassen und verwalten die Absenzen im Run Mode (also zur Laufzeit, nicht im Editor) unter:<br>
-    `Kurs > Administration > Termine und Absenzen > Tab "Teilnehmer"`<br>
+3. **Erfassung und Verwaltung in einem Kurs durch Kursbesitzer:innen**<br>
+    Kursbesitzer:innen erfassen und verwalten die Absenzen im Kurs selbst, nicht im Kurseditor, unter:<br>
+    `Kurs > Administration > Termine und Absenzen > Tab "Teilnehmer:innen"`<br>
     [Mehr dazu >](../learningresources/Events_and_absences.de.md)
 
-4. der **Erfassung und Verwaltung** der Absenzen in einem Kurs durch Betreuer:innen<br>
+4. **Erfassung und Verwaltung in einem Kurs durch Betreuer:innen**<br>
     Betreuer:innen erfassen und verwalten die Absenzen unter:<br>
     `Toolbar > Termine`<br>
     [Mehr dazu >](../learningresources/Toolbar_Events.de.md)
 
-5. der Übersicht über die **persönlichen Absenzen**<br>
-    Die persönlichen Absenzen finden Sie und alle Teilnehmer:innen jeweils im persönlichen Menü. Hier ist die Verwaltung nur in begrenztem Rahmen und für sich persönlich möglich, z.B. in Form einer Abmeldung.<br>
+5. **Persönliche Absenzen**<br>
+    Die persönlichen Absenzen finden Sie und alle Teilnehmer:innen jeweils im persönlichen Menü. Hier ist die Verwaltung nur in begrenztem Rahmen und für sich persönlich möglich, zum Beispiel in Form einer Abmeldung.<br>
     [Mehr dazu >](../personal_menu/Absences.de.md)
 
 
-6. der **kursübergreifenden Absenzenerfassung** durch Betreuer:innen<br>
+6. **Kursübergreifende Absenzenerfassung durch Betreuer:innen**<br>
     Die Möglichkeit zur Erfassung von Absenzen in verschiedenen Kursen finden Betreuer:innen unter:<br>
     `Coaching > Termine / Absenzen`<br>
-    [Mehr dazu >](../area_modules/Coaching/index.de.md)
+    [Mehr dazu >](../area_modules/Coaching_Events_Absences.de.md)
 
 
-7. der **kursübergreifenden Absenzenverwaltung** durch Berechtigte mit der Rolle Absenzenverwalter:in.<br>
+7. **Kursübergreifende Absenzenverwaltung** durch Berechtigte mit der Rolle Absenzenverwalter:in.<br>
     Zur Verwaltung gehört z.B. die Bearbeitung von Dispensen und Rekursen. Diese Verwaltungsaufgabe geht über die einfache Erfassung hinaus und ist deshalb einer gesonderten Rolle zugeordnet. Berechtigte finden die Werkzeuge in der Hauptnavigation unter:<br>
    `Absenzenverwaltung`<br>
    [Mehr dazu >](../area_modules/Absence_Management.de.md)
@@ -200,10 +198,11 @@ Es ist zu unterscheiden zwischen
 [Persönliche Werkzeuge: Absenzen >](../personal_menu/Absences.de.md)<br>
 [Modul Termine / Absenzen >](../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
 [Toolbar: Termine >](../learningresources/Toolbar_Events.de.md)<br>
-[Coaching - Übersicht >](../area_modules/Coaching/index.de.md)
+[Coaching - Übersicht >](../area_modules/Coaching/index.de.md)<br>
+[Course Planner: Dashboard >](../area_modules/Course_Planner_Dashboard.de.md)<br>
+[Coaching - Termine und Absenzen >](../area_modules/Coaching_Events_Absences.de.md)
 
 **Weiterführend**<br>
-[Coaching - Termine und Absenzen >](../area_modules/Coaching_Events_Absences.de.md)<br>
 [Coaching - Personen >](../area_modules/Coaching_People.de.md)
 
 [Zum Seitenanfang ^](#events_and_absences)

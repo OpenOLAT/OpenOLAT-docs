@@ -3,12 +3,12 @@
 
 ![Der Eintrag Gruppen in der Gruppe Personen und Kurse der Einstiegsseite Coaching führt zur Liste Ihrer betreuten Gruppen](assets/coaching_groups1_v2_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.12.09" }
 
-![Gruppenliste mit den Spalten Name, Anzahl Kurse, Anzahl Teilnehmer:innen, Eingeloggt mit Ampelfarbe, Bestanden als Balken und durchschnittliche Punkte.](assets/coaching_groups2_v1_de.png){ class="shadow lightbox" title="Werkzeug Gruppen des Coaching Tools" }
+![Markierte Gruppenliste: je Gruppe die Spalten Name, #Kurs, #Teilnehmer:innen, Eingeloggt mit Ampelfarbe, Bestanden als Balken und ø Punkte](assets/coaching_groups2_v2_de.png){ class="shadow lightbox" title="Gruppenliste im Coaching · 2026.12.09" }
 
 
-### WEN zeigt die Liste? {: #groups_who}
+## WEN zeigt die Liste? {: #groups_who}
 
-Der Menüpunkt "Gruppen" zeigt die Liste aller von Ihnen betreuten Gruppen, jedoch nur Gruppen aus Kursen, die sich im Coaching Tool befinden.
+Der Eintrag "Gruppen" zeigt die Liste aller von Ihnen betreuten Gruppen, also Gruppen in Kursen, die Sie betreuen.
 
 Im Unterschied zur Personen- und Kursübersicht erscheinen in der Gruppenübersicht nur die OpenOlat-Benutzer:innen, die in einer der kursbezogenen Gruppen eingetragen sind.
 
@@ -18,13 +18,13 @@ Im Unterschied zur Personen- und Kursübersicht erscheinen in der Gruppenübersi
 ---
 
 
-### WAS zeigt die Liste? {: #groups_what}
+## WAS zeigt die Liste? {: #groups_what}
 
 Sie sehen auf einen Blick,
 
-* in wie vielen Kursen die jeweilige Gruppe eingebunden ist,
-* ob sich alle Gruppenmitglieder schon mindestens einmal in die Gruppe eingeloggt haben,
-* wie viele Teilnehmende die Gruppe insgesamt hat,
+* in wie vielen Kursen die jeweilige Gruppe eingebunden ist (Spalte "#Kurs"),
+* wie viele Teilnehmende die Gruppe hat (Spalte "#Teilnehmer:innen"). Gezählt werden nur Gruppenmitglieder mit der Rolle Teilnehmer:in, keine Betreuer:innen. Ist die Gruppe in mehrere Kurse eingebunden, zählt jede Person einmal je Kurs,
+* wie viele Teilnehmende den Kurs schon mindestens einmal gestartet haben (Spalte "Eingeloggt"). Auch hier zählt jede Person einmal je Kurs,
 * wie viele Gruppenmitglieder den dazugehörigen Kurs bereits bestanden haben (sofern ein Bestehen im Kurs konfiguriert wurde)
 * und welche durchschnittliche Punktzahl die Gruppenmitglieder erreicht haben.
 
@@ -40,6 +40,7 @@ Wenn Sie dann auf einen Benutzernamen klicken, öffnet sich wiederum das Bewertu
 
 ## Weiterführende Informationen {: #further_information}
 
+**Weiterführend**<br>
 [Coaching: Personen >](../area_modules/Coaching_People.de.md)<br>
 [Coaching: Kurse >](../area_modules/Coaching_Courses.de.md)<br>
 [Coaching: Bildungsprodukte >](../area_modules/Coaching_Educational_Products.de.md)<br>

@@ -107,7 +107,7 @@ The easiest way is to open the desired page and click the landing page icon :o_i
 
 You can also set a custom filter tab of a list as your personal landing page, for example a saved filter of the course list in Coaching. Open the tab and click the landing page icon :o_icon_o_icon_landingpage: in the footer. The page [Working with tables](../basic_concepts/Table_Concept.md) describes how to save a filter as a custom tab.
 
-![Custom filter tab without participants under As owner, an arrow leads to the landing page icon at the bottom left of the footer](assets/pers_menu_settings_landing_page_icon_v1_en.png){ class="shadow lightbox" title="Page Courses in Coaching · 2026.10.20" }
+![Custom filter tab in the course list in Coaching, the landing page icon in the footer is marked: one click makes this filtered list the personal landing page](assets/pers_menu_settings_landing_page_icon_v2_en.png){ class="shadow lightbox" title="Page Courses in Coaching · 2026.12.10" }
 
 If you clear the field "Landing page" and click "Save", the landing page of your organisation applies again.
 

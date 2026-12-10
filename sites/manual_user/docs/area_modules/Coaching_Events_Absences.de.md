@@ -11,16 +11,16 @@ Die anstehenden Termine der laufenden Woche sehen Sie schon auf der Einstiegssei
 Hier sehen Sie die Termine und Absenzen über alle Kurse hinweg, für die Sie zuständig sind. Suchen Sie die Termine einer einzelnen Person, etwa als Linienvorgesetzte:r, finden Sie diese in der Detailansicht der Person im Tab [Termine & Abwesenheiten](Coaching_People.de.md#tab_lectures). Dort gelten eigene Voraussetzungen.
 
 
-## Als Betreuer:in - Als Klassenlehrer [:octicons-tag-16:{ title="ab Release 14.1 (OO-4216)" }](https://track.frentix.com/issue/OO-4216) {: #tabs_coach-master_coach}
+## Als Dozent:in - Als Klassenlehrer:in [:octicons-tag-16:{ title="ab Release 14.1 (OO-4216)" }](https://track.frentix.com/issue/OO-4216) {: #tabs_coach-master_coach}
 
-![Markierte Buttons Als Betreuer:in und Als Klassenlehrer über der Tab-Leiste wechseln die Rolle, für die Sie Termine und Absenzen sehen](assets/coaching_events_absences_events_coach-master_v2_de.png){ class="shadow lightbox" title="Werkzeug Termine des Coachings · 2026.10.09" }
+![Markierte Buttons Als Dozent:in und Als Klassenlehrer:in über der Tab-Leiste wechseln die Rolle, für die Sie Termine und Absenzen sehen](assets/coaching_events_absences_events_coach-master_v3_de.png){ class="shadow lightbox" title="Werkzeug Termine des Coachings · 2026.12.09" }
 
-Sind Sie Dozent:in von Terminen und zugleich Klassenlehrer:in einer Durchführung, wählen Sie über der Tab-Leiste, für welche Rolle Sie die Termine und Absenzen sehen:
+Sind Sie Dozent:in von Terminen und zugleich Klassenlehrer:in einer Durchführung, wählen Sie über der Tab-Leiste mit den Fokus-Buttons, für welche Rolle Sie die Termine und Absenzen sehen:
 
-* **Als Betreuer:in** zeigt die Termine, bei denen Sie als Dozent:in eingetragen sind.
-* **Als Klassenlehrer** zeigt die Termine und Absenzen Ihrer Klassen, also der Durchführungen, in denen Sie Klassenlehrer:in sind.
+* **Als Dozent:in** zeigt die Termine, bei denen Sie als Dozent:in eingetragen sind.
+* **Als Klassenlehrer:in** zeigt die Termine und Absenzen Ihrer Klassen, also der Durchführungen, in denen Sie Klassenlehrer:in sind.
 
-Haben Sie nur eine der beiden Rollen, fehlen die Buttons, und Sie sehen direkt die Termine dieser Rolle. Wer Klassenlehrer:in ist, wird im [Course Planner](../../manual_user/area_modules/Course_Planner/index.de.md) für jede Durchführung einzeln festgelegt. Dafür muss das Modul Course Planner eingeschaltet sein.
+Haben Sie nur eine der beiden Rollen, fehlt die Wahl des Fokus, und Sie sehen direkt die Termine dieser Rolle. Wer Klassenlehrer:in ist, wird im [Course Planner](../../manual_user/area_modules/Course_Planner/index.de.md) für jede Durchführung einzeln festgelegt. Dafür muss das Modul Course Planner eingeschaltet sein.
 
 [Zum Seitenanfang ^](#events)
 
@@ -29,11 +29,11 @@ Haben Sie nur eine der beiden Rollen, fehlen die Buttons, und Sie sehen direkt d
 
 ## Tab Cockpit [:octicons-tag-16:{ title="ab Release 14.1 (OO-4215)" }](https://track.frentix.com/issue/OO-4215) {: #tab_cockpit}
 
-Im Tab "Cockpit" sehen Sie die "Tagesübersicht" mit den Abschnitten "Termine", "Absenzen" und "Meldungen" für heute. Was darin steht, hängt davon ab, ob Sie oben "Als Betreuer:in" oder "Als Klassenlehrer" gewählt haben. In der Rolle "Als Klassenlehrer" fehlt der Abschnitt "Termine". Mit den Pfeilen und dem Datumsfeld rechts wechseln Sie zu einem anderen Tag.
+Im Tab "Cockpit" sehen Sie die "Tagesübersicht" mit den Abschnitten "Termine", "Absenzen" und "Meldungen" für heute. Was darin steht, hängt davon ab, ob Sie oben den Fokus "Als Dozent:in" oder "Als Klassenlehrer:in" gewählt haben. Im Fokus "Als Klassenlehrer:in" fehlt der Abschnitt "Termine". Mit den Pfeilen und dem Datumsfeld rechts wechseln Sie zu einem anderen Tag.
 
 Sind Termine vergangener Tage noch nicht abgeschlossen, nennt ein Hinweis über der Liste diese Tage. Ein Klick auf einen Tag zeigt seine Tagesübersicht.
 
-![Markierte Datumswahl, Termin mit Zählern und Button zum Abschliessen der Absenzenerfassung in der Tagesübersicht, darunter die Absenzen und Meldungen des Tages](assets/coaching_events_absences_tab_events_cockpit_v2_de.png){ class="shadow lightbox" title="Tab Cockpit im Werkzeug Termine des Coachings · 2026.10.09" }
+![Markierte Datumswahl wechselt den Tag, die Terminzeile zeigt ihre Zähler, Button Absenzenerfassung für 09.12.2026 abschliessen schliesst den Tag ab; darunter Absenzen und Meldungen](assets/coaching_events_absences_tab_events_cockpit_v3_de.png){ class="shadow lightbox" title="Tab Cockpit im Werkzeug Termine des Coachings · 2026.12.09" }
 
 Mit einem Klick auf das Buchsymbol in der Zeile eines Termins erfassen Sie die Absenzen.
 
@@ -41,7 +41,7 @@ Im 3-Punkte-Menü am Ende der Zeile exportieren Sie den Termin mit "Export" als 
 
 Ein Klick auf den Kurstitel öffnet die Termine dieses Kurses.
 
-Erlauben Systemadministrator:innen die [Tageserfassung Absenzen](../../manual_admin/administration/Modules_Events_and_Absences.de.md#daily_absence_recording) für alle Termine des aktuellen Tages, erscheint in der Rolle "Als Betreuer:in" unter der Liste der Button "Absenzenerfassung für ... abschliessen". Er schliesst nach einer Bestätigung alle Termine dieses Tages ab. Die Einstellung liegt in der System-Administration unter: `Administration > Module > Termine / Absenzen > Konfiguration`
+Erlauben Systemadministrator:innen die [Tageserfassung Absenzen](../../manual_admin/administration/Modules_Events_and_Absences.de.md#daily_absence_recording) für alle Termine des aktuellen Tages, erscheint im Fokus "Als Dozent:in" unter der Liste der Button "Absenzenerfassung für ... abschliessen". Er schliesst nach einer Bestätigung alle Termine dieses Tages ab. Die Einstellung liegt in der System-Administration unter: `Administration > Module > Termine und Absenzen > Konfiguration`
 
 [Zum Seitenanfang ^](#events)
 
@@ -54,7 +54,7 @@ Im Tab "Termine" sehen Sie alle Termine, für die Sie zuständig sind. Mit den B
 
 Sind für Termine noch Absenzen zu erfassen, nennt ein Hinweis über den Buttons deren Anzahl. Der Link "Termin(e) mit offenen Abwesenheiten anzeigen" zeigt nur diese Termine.
 
-![Zeitraum-Buttons, Filter-Tabs und Filter Produkt, Durchführung, Dozenten und Absenzen grenzen die Terminliste mit Status, Buchsymbol und Stern-Symbol ein](assets/coaching_events_absences_tab_events_events_v2_de.png){ class="shadow lightbox" title="Tab Termine im Werkzeug Termine des Coachings · 2026.10.09" }
+![Markierte Zeitraum-Buttons, Filter-Tabs Alle, Relevant, Pendent, Abgeschlossene und Filter Status, Dozent:innen, Absenzen und Mehr... grenzen die Terminliste ein](assets/coaching_events_absences_tab_events_events_v3_de.png){ class="shadow lightbox" title="Tab Termine im Werkzeug Termine des Coachings · 2026.12.09" }
 
 Mit dem Zahnrad rechts über der Liste wählen Sie, welche Spalten die Liste zeigt. In der Zeile eines Termins finden Sie:
 
@@ -79,11 +79,11 @@ Im Tab "Absenzen" sehen Sie danach die erfassten Absenzen. Mit den Feldern über
 * **Datum**: der Zeitraum, in dem die Absenzen liegen.
 * **Anzeige**: "Alle" oder nur "Unentschuldigt".
 
-![Markiertes Suchfeld mit Datumsbereich und markierte Anzeige Alle oder Unentschuldigt grenzen die Liste der erfassten Absenzen mit Datum, Kurs, Termin, Ort, Abwesend und Entschuldigt ein](assets/coaching_events_absences_tab_absences1_v2_de.png){ class="shadow lightbox" title="Tab Absenzen im Werkzeug Termine des Coachings · 2026.10.09" }
+![Markiertes Suchformular mit Suche, Datum und Anzeige Alle oder Unentschuldigt grenzt die Liste der erfassten Absenzen ein](assets/coaching_events_absences_tab_absences1_v3_de.png){ class="shadow lightbox" title="Tab Absenzen im Werkzeug Termine des Coachings · 2026.12.09" }
 
 Um eine Absenz zu entschuldigen, setzen Sie in der ersten Spalte ein Häkchen bei der Absenz. Über der Liste erscheint dann der Button "Absenz entschuldigen".
 
-![Markierter Button Absenz entschuldigen erscheint über der Liste, sobald bei einer Absenz ein Häkchen gesetzt ist](assets/coaching_events_absences_authorize_v2_de.png){ class="shadow lightbox" title="Tab Absenzen im Werkzeug Termine des Coachings · 2026.10.09" }
+![Sobald in der markierten Zeile ein Häkchen gesetzt ist, erscheint über der Liste der Button Absenz entschuldigen mit 1 ausgewählter Eintrag](assets/coaching_events_absences_authorize_v3_de.png){ class="shadow lightbox" title="Tab Absenzen im Werkzeug Termine des Coachings · 2026.12.09" }
 
 [Zum Seitenanfang ^](#events)
 
@@ -94,7 +94,7 @@ Um eine Absenz zu entschuldigen, setzen Sie in der ersten Spalte ein Häkchen be
 
 Im Tab "Meldungen" stehen unter "Abmeldungen und Dispense" alle Meldungen zu Absenzen und Dispensen.
 
-![Markierte Filter grenzen die Liste der Meldungen ein, die markierten Buttons erfassen eine neue Absenzmeldung, eine neue Dispens oder eine Abmeldung](assets/coaching_events_absences_tab_notices_v2_de.png){ class="shadow lightbox" title="Tab Meldungen im Werkzeug Termine des Coachings · 2026.10.09" }
+![Markierte Filter Suche, Art der Meldung, Grund und Datum grenzen die Meldungen ein; die Buttons Neue Absenzmeldung erfassen, Neue Dispens erfassen und Abmeldung legen eine neue Meldung an](assets/coaching_events_absences_tab_notices_v3_de.png){ class="shadow lightbox" title="Tab Meldungen im Werkzeug Termine des Coachings · 2026.12.09" }
 
 Mit den Feldern über der Liste grenzen Sie die Meldungen ein:
 
@@ -114,7 +114,7 @@ Eine neue Meldung erfassen Sie mit den Buttons "Neue Absenzmeldung erfassen", "N
 
 ## Tab Rekurse {: #tab_appeals}
 
-In diesem Tab sehen Sie die eingereichten Rekurse zu Ihren Terminen. Den Tab gibt es nur, wenn Systemadministrator:innen die [Rekursmöglichkeit gewährt](../../manual_admin/administration/Modules_Events_and_Absences.de.md#appeal_enabled) haben und Ihre Rolle Rekurse einsehen darf: als Betreuer:in mit der Option ["Dozenten dürfen Rekurse einsehen"](../../manual_admin/administration/Modules_Events_and_Absences.de.md#teacher_see_appeal), als Klassenlehrer:in mit ["Klassenlehrer dürfen Rekurse einsehen"](../../manual_admin/administration/Modules_Events_and_Absences.de.md#mastercoach_see_appeal). In der Regel bearbeiten Absenzenverwalter:innen die Rekurse in der kursübergreifenden [Absenzenverwaltung](../area_modules/Absence_Management.de.md).
+In diesem Tab sehen Sie die eingereichten Rekurse zu Ihren Terminen. Den Tab gibt es nur, wenn Systemadministrator:innen die [Rekursmöglichkeit gewährt](../../manual_admin/administration/Modules_Events_and_Absences.de.md#appeal_enabled) haben und Ihre Rolle Rekurse einsehen darf: als Dozent:in mit der Option ["Dozent:innen dürfen Rekurse einsehen"](../../manual_admin/administration/Modules_Events_and_Absences.de.md#teacher_see_appeal), als Klassenlehrer:in mit ["Klassenlehrer:innen dürfen Rekurse einsehen"](../../manual_admin/administration/Modules_Events_and_Absences.de.md#mastercoach_see_appeal). In der Regel bearbeiten Absenzenverwalter:innen die Rekurse in der kursübergreifenden [Absenzenverwaltung](../area_modules/Absence_Management.de.md).
 
 Mit den Feldern über der Liste grenzen Sie die Rekurse ein:
 
@@ -124,7 +124,7 @@ Mit den Feldern über der Liste grenzen Sie die Rekurse ein:
 
 Liegen offene Rekurse vor, nennt ein Hinweis über der Liste deren Anzahl.
 
-![Markiertes Suchfeld mit Statusfilter auf Pendent und Datumsbereich über der Rekursliste mit einem pendenten Rekurs, darüber der Hinweis auf einen offenen Rekurs](assets/coaching_events_absences_tab_appeals_v2_de.png){ class="shadow lightbox" title="Tab Rekurse im Werkzeug Termine des Coachings · 2026.10.09" }
+![Markiert Hinweis, Suchformular und Rekursliste mit einem pendenten Rekurs zum Termin vom 02.12.2026: offene Rekurse sind sofort sichtbar und direkt bearbeitbar](assets/coaching_events_absences_tab_appeals_v3_de.png){ class="shadow lightbox" title="Tab Rekurse im Werkzeug Termine des Coachings · 2026.12.10" }
 
 [Zum Seitenanfang ^](#events)
 
@@ -140,9 +140,9 @@ Sie können auch über einen Kurs oder ein Produkt zu den Personen gelangen. Daf
 * **Suche nach Kurs** listet Ihre Kurse. Ein Klick auf einen Kurs zeigt seine Teilnehmenden.
 * **Suche nach Produkt** listet die Elemente Ihrer Produkte, zum Beispiel Durchführungen. Ein Klick auf ein Element zeigt seine Teilnehmenden.
 
-Mit dem Link "Suche nach Teilnehmer:innen" kehren Sie zur Personensuche zurück. In der Rolle "Als Klassenlehrer" steht zusätzlich "Suche nach Dozenten" zur Wahl.
+Mit dem Link "Suche nach Teilnehmer:innen" kehren Sie zur Personensuche zurück. Im Fokus "Als Klassenlehrer:in" steht zusätzlich "Suche nach Dozent:innen" zur Wahl.
 
-![Der grosse Titel zeigt die gewählte Suche nach Teilnehmer:innen, daneben wechseln zwei Links zur Suche nach Kurs oder nach Produkt](assets/coaching_events_absences_tab_user_search_v2_de.png){ class="shadow lightbox" title="Tab Personensuche im Werkzeug Termine des Coachings · 2026.10.08" }
+![Markierter Titel Suche nach Teilnehmer:innen zeigt die gewählte Suche, die Links Suche nach Kurs und Suche nach Produkt wechseln sie; darunter ein Suchergebnis](assets/coaching_events_absences_tab_user_search_v3_de.png){ class="shadow lightbox" title="Tab Personensuche im Werkzeug Termine des Coachings · 2026.12.09" }
 
 [Zum Seitenanfang ^](#events)
 

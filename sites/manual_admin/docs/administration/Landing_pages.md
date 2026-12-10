@@ -38,7 +38,7 @@ If you use a link from the browser address bar, always shorten it according to t
 
 The link shows where it leads: each part stands for an area, a view or a tab, just as you click it in the interface.
 
-![Arrows from the link CoachSite/0/Courses/0/coach/0/All/0 to the path Coaching > Courses and to the tab All under As coach](assets/admin_landing_pages_link_v1_en.png){ class="shadow lightbox" title="Page Courses in Coaching with the address bar · 2026.10.22" }
+![Marked link CoachSite/0/Courses/0/owner/0/All/0 in the address bar, Coaching, Courses and the tab All stay bright: this is how you read where a rule leads](assets/admin_landing_pages_link_v2_en.png){ class="shadow lightbox" title="Page Courses in Coaching with the address bar · 2026.12.10" }
 
 !!! info "Important"
 
@@ -65,9 +65,9 @@ The rule for Course planners only leads to Course Planner if the [module Course 
 
 As long as your organisation has not saved any rules of its own, OpenOlat uses four of these rules as default: for Course planners, Course authors, Course coaches and all other persons. The rule for Course owners is not one of them. Add it so that owners who are neither author nor coach also land in Coaching. If your organisation has already saved the rules once, its rules remain unchanged. In that case, compare them with the table above [:octicons-tag-16:{ title="from Release 21.1 (OO-9777)" }](https://track.frentix.com/issue/OO-9777).
 
-A rule can also lead deeper than the entry page of an area. With `/CoachSite/0/Courses/0` instead of `/CoachSite/0`, the course list in Coaching opens directly, without the entry page with its buttons and widgets. In the same way, a specific tab of a list can be entered as the target. The tabs in the link are called `All` for "All", `Bookmarks` for "Favourites" and `Relevant` for "Relevant". Without a tab, the course list in Coaching opens the tab "Relevant". The image shows such targets in an example, not the recommended configuration:
+A rule can also lead deeper than the entry page of an area. With `/CoachSite/0/Courses/0` instead of `/CoachSite/0`, the course list in Coaching opens directly, without the entry page with its navigation and widgets. In the same way, a specific tab of a list can be entered as the target, for the course list in Coaching for example with `/CoachSite/0/Courses/0/owner/0/All/0`. The part `owner` stands for the scope "Courses" of the [course list in Coaching](../../manual_user/area_modules/Coaching_Courses.md). It also covers courses a person only coaches. The tabs in the link are called `All` for "All", `Bookmarks` for "Favorites", `Relevant` for "Relevant", `Published` for "Published", `AccessForCoach` for "Access for coach" and `Finished` for "Finished". Without a tab, the course list in Coaching opens the tab "Relevant". The image shows such targets in an example, not the recommended configuration:
 
-![Five rules from Administrators to Course coaches, with the view and the tab marked in the paths of the column Landing page](assets/admin_landing_pages_rules_v1_en.png){ class="shadow lightbox" title="Example on the page Landing pages in the Core functions · 2026.10.22" }
+![Five rules with the column Landing page marked; positions 3 and 5 end with owner/0/All/0 and open the course list in Coaching in the tab All](assets/admin_landing_pages_rules_v2_en.png){ class="shadow lightbox" title="Example on the page Landing pages in the Core functions · 2026.12.10" }
 
 !!! info "Multiple roles: the first matching rule decides"
 

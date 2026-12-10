@@ -16,10 +16,10 @@ Overview pages with widgets exist in five places:
 
 | Overview page | Widgets | Described on |
 |---|---|---|
-| Course Planner, start page | Implementations, Events, To-do | [Course Planner: Dashboard >](../area_modules/Course_Planner_Dashboard.md) |
+| Course Planner, entry page | Implementations, Events, To-do | [Course Planner: Dashboard >](../area_modules/Course_Planner_Dashboard.md) |
 | Product, Overview tab | Implementations, Events, To-do | [Course Planner: Products >](../area_modules/Course_Planner_Products.md) |
 | Implementation, Overview tab | Members, Events, Content, To-do, Catalog | [Course Planner: Implementations >](../area_modules/Course_Planner_Implementations.md) |
-| Coaching, overview | Courses - As coach, Events | [Coaching - Overview >](../area_modules/Coaching/index.md) |
+| Coaching, entry page | Courses, Events | [Coaching - Overview >](../area_modules/Coaching/index.md) |
 | Certification program, overview | Active members | [Course Planner: Certification programs >](../area_modules/Course_Planner_Certification_Programs.md) |
 
 Which widgets you actually see depends on your roles and on the activated modules. The widget "Events", for example, only appears if the module "Events and absences" is switched on system-wide.
@@ -48,25 +48,33 @@ The "Overview" tabs of a product, an implementation and a certification program 
 
 ## Recurring controls [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9244)" }](https://track.frentix.com/issue/OO-9244){:target="_blank"} {: #controls}
 
-All widgets use the same buttons. What they do is the same everywhere:
+The widgets use the same buttons, as far as they have any. What they do is the same everywhere:
 
 - **"Show all"** opens the complete area behind the widget. Where exactly depends on the widget.
-- **"Details"** opens the corresponding tab of the object that is currently open.
+- **"Details"** opens, in the widgets "Members", "Content" and "Catalog" of an implementation, the corresponding tab of the implementation.
 - **Gear "Change settings"** opens the configuration of a table widget.
 
-### Key figures row {: #key_figures}
+### Key figures row [:octicons-tag-16:{ title="from Release 21.2 (OO-9955)" }](https://track.frentix.com/issue/OO-9955){:target="_blank"} {: #key_figures}
 
-Table widgets show a row with key figures above the table. The main figure is in the title row of the widget. A click on a key figure filters the table below it to the corresponding entries.
+Table widgets show key figures as cards above the table. Each card gives a number and what it stands for, for example "23 Relevant". The first card is the main figure. It determines which entries the table below shows.
+
+Below the table, the widget states how many entries it shows and how many belong to the main figure, for example "10 of 23" followed by the name of the main figure. The line also appears when there are no entries. If there are more entries than displayed, "Show all" takes you to the complete list.
+
+A click on a card opens the complete list in the area behind the widget, with the matching tab selected. The table in the widget does not change. You set which entries it shows via the main figure in the [settings](#widget_settings).
+
+If the main figure has no entries, the widget names the main figure, for example: No courses in "Relevant". The table then stays empty until you choose another main figure in the settings or new entries are added.
+
+![The main figure is the first card, determines the entries of the table and appears at the bottom with the count; a click on a card opens the complete list](assets/dashboard_concept_table_widget_key_figure_v1_de.svg){ class="shadow lightbox" title="Structure of a table widget · 2026.12.09" }
 
 ### Change tile settings [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9132)" }](https://track.frentix.com/issue/OO-9132){:target="_blank"} {: #widget_settings}
 
-Use the gear "Change settings" to set up a table widget for yourself:
+Use the gear "Change settings" to set up a table widget for yourself. The gear is shown on widgets where you choose the main figure yourself: "Implementations", "To-do" and "Courses" in Coaching. On widgets without a gear, such as "Active members", the main figure is fixed.
 
-- **Main figure**: the key figure that is in the title row of the widget.
-- **Key figures**: the further key figures the widget shows. The main figure is always selected and cannot be deselected.
-- **Number of entries**: how many rows the table shows, 5 to 15.
+- **Main figure**: the key figure that is the first card and determines the entries of the table.
+- **Key figures**: the further cards the widget shows. The main figure is always selected and cannot be deselected.
+- **Number of entries**: how many rows the table shows, 5 to 15. The default is 10 entries. If not all rows fit into the tile, scroll within the table. [:octicons-tag-16:{ title="from Release 21.2 (OO-9955)" }](https://track.frentix.com/issue/OO-9955){:target="_blank"}
 
-"Save" applies the settings, "Cancel" discards them.
+"Save" applies the settings. They apply only to you and remain until you change them again. This is why the same widget can show more or fewer entries for another person. "Reset" sets the fields back to the default values of the widget; "Save" applies them. If you close the dialog without saving, everything stays as it was.
 
 ## Edit overview [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9273)" }](https://track.frentix.com/issue/OO-9273){:target="_blank"} {: #customize}
 

@@ -4,9 +4,9 @@
 
 ## Was verstehen wir in OpenOlat unter einem Produkt? {: #definition}
 
-Ein Bildungsprodukt ist ein nach innen oder aussen gerichtetes Lernangebot mit Durchführungen. Meistens sind es mehrfache Durchführungen, also von Lernangeboten der gleichen "Art" (-> Produkt). 
+Ein Bildungsprodukt ist ein nach innen oder aussen gerichtetes Lernangebot mit Durchführungen. Meist wird ein Produkt mehrfach durchgeführt: Jede Durchführung ist ein Lernangebot derselben Art.
 
-Oft bestehen Produkte aus mehreren Kursen und haben eine bestimmte Struktur/Abfolge, in der die enthaltenen Kurse kombiniert sind (strukturierte Produkte). Die Kurse und Lernressourcen werden in zeitlicher Abfolge in einer Baumstruktur abgebildet.
+Oft bestehen Produkte aus mehreren Kursen und haben eine bestimmte Struktur oder Abfolge, in der die enthaltenen Kurse kombiniert sind (strukturierte Produkte). Die Kurse und Lernressourcen werden in zeitlicher Abfolge in einer Baumstruktur abgebildet.
 
 Im Kontext von Unternehmen wird statt von "Curriculum" öfter von (Bildungs-)"Produkt" gesprochen. Deshalb wird in OpenOlat in der Regel der Begriff "Produkt" verwendet.
 
@@ -65,7 +65,7 @@ Die Angabe eines Titels ist zwingend erforderlich.
 
 #### Kennzeichen {: #create_product_reference}
 
-Das Kennzeichen ist ebenfalls ein Pflichtfeld. (Es wird als Identifier zur Unterscheidung bei Elementen mit gleichem Titel verwendet.)
+Das Kennzeichen ist ebenfalls ein Pflichtfeld. Es unterscheidet Produkte mit gleichem Titel.
 
 #### Organisation {: #create_product_organisation}
 
@@ -74,7 +74,7 @@ Ist bei Ihnen das Modul "Organisationen" aktiviert, ist die Organisation ein Pfl
 #### Absenzmanagement {: #create_product_absence_management}
 
 Mit der Auswahl "Ein" oder "Aus" bestimmen Sie, ob das Absenzmanagement für dieses Produkt verwendet werden soll. Voraussetzung ist, dass Systemadministrator:innen das Modul aktiviert und für die Kursautor:innen verfügbar gemacht haben, in der System-Administration unter:<br>
-`Administration > Module > Termine / Absenzen`
+`Administration > Module > Termine und Absenzen`
 
 #### Beschreibung {: #create_product_description}
 
@@ -108,11 +108,11 @@ Welche Filter-Tabs über der Liste stehen, hängt von Ihrer Rolle ab:
 
 Öffnen Sie ein Produkt, zeigt der Tab "Übersicht" drei Widgets, jeweils eingeschränkt auf dieses Produkt:
 
-- **Durchführungen**: die Durchführungen dieses Produkts, mit Kennzahlen als Vorauswahl. "Alle anzeigen" öffnet die vollständige Liste.
-- **Termine**: die Termine der laufenden Woche aus diesem Produkt. Das Widget erscheint nur, wenn das Modul "Termin- und Absenzenverwaltung" systemweit aktiv ist.
-- **To-do**: die offenen und überfälligen Aufgaben dieses Produkts.
+- **Durchführungen**: die Durchführungen dieses Produkts, mit Kennzahlen, die die Liste der Durchführungen mit dem passenden Tab öffnen. "Alle anzeigen" öffnet die vollständige Liste. [:octicons-tag-16:{ title="ab Release 21.2 (OO-9955)" }](https://track.frentix.com/issue/OO-9955){:target="_blank"}
+- **Termine**: die Termine der laufenden Woche aus diesem Produkt. Das Widget erscheint nur, wenn das Modul "Termine und Absenzen" systemweit eingeschaltet ist.
+- **To-do**: die To-dos dieses Produkts, beschrieben unter [Course Planner: To-dos](Course_Planner_Todos.de.md#todo_widget).
 
-Wie eine Übersichtsseite aufgebaut ist, welche Bedienelemente die Kacheln gemeinsam haben und wie Sie die Kacheln anordnen, ist einmal zentral beschrieben: [Übersichtsseiten und Widgets >](../basic_concepts/Dashboard_Concept.de.md)
+Wie Karten, Hauptkennzahl und Einstellungen zusammenspielen, welche Bedienelemente die Kacheln gemeinsam haben und wie Sie die Kacheln anordnen, ist einmal zentral beschrieben: [Übersichtsseiten und Widgets >](../basic_concepts/Dashboard_Concept.de.md#key_figures)
 
 [Zum Seitenanfang ^](#products)
 
@@ -167,6 +167,7 @@ Hat ein Kurs schon Betreuer:innen oder Teilnehmer:innen, lässt sich der Verwend
 [Course Planner: Durchführungen >](../../manual_user/area_modules/Course_Planner_Implementations.de.md)<br>
 [Mit Tabellen arbeiten >](../basic_concepts/Table_Concept.de.md)<br>
 [Übersichtsseiten und Widgets >](../basic_concepts/Dashboard_Concept.de.md)<br>
+[Course Planner: To-dos >](../../manual_user/area_modules/Course_Planner_Todos.de.md)<br>
 [Course Planner: Import / Export >](Course_Planner_Import_Export/index.de.md)<br>
 [Wie kann ich mit dem Course Planner einen Kurs in mehreren Durchführungen planen und durchführen? >](../../manual_how-to/course_planner_courses/course_planner_courses.de.md)
 
@@ -177,7 +178,6 @@ Hat ein Kurs schon Betreuer:innen oder Teilnehmer:innen, lässt sich der Verwend
 [Course Planner: Zertifikatsprogramme >](../../manual_user/area_modules/Course_Planner_Certification_Programs.de.md)<br>
 [Course Planner: Reports >](../../manual_user/area_modules/Course_Planner_Reports/index.de.md)<br>
 [Course Planner: Dashboard >](../../manual_user/area_modules/Course_Planner_Dashboard.de.md)<br>
-[Course Planner: To-dos >](../../manual_user/area_modules/Course_Planner_Todos.de.md)<br>
 [Coaching - Bildungsprodukte >](../../manual_user/area_modules/Coaching_Educational_Products.de.md)<br>
 [Wie kann ich mit dem Course Planner ein Produkt aus mehreren Kursen planen und durchführen? >](../../manual_how-to/course_planner_curriculum/course_planner_curriculum.de.md)<br>
 [Modul Course Planner (Administrationshandbuch) >](../../manual_admin/administration/Modules_Course_Planner.de.md)<br>

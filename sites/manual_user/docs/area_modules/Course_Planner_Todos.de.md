@@ -16,17 +16,19 @@ Die To-dos im Course Planner sehen Administrator:innen, Kursplaner:innen, Produk
 
 Das To-do-Widget zeigt auf einen Blick, welche Aufgaben Ihre unmittelbare Aufmerksamkeit erfordern. Es steht auf der Einstiegsseite des Course Planners unterhalb der Navigation. Dasselbe Widget finden Sie im Tab "Übersicht" eines Produkts und eines Elements. Dort zeigt es nur die To-dos dieses Produkts beziehungsweise dieses Elements.
 
-Drei Kennzahlen fassen den Stand zusammen:
+Über der Tabelle stehen standardmässig drei Kennzahlen als Karten:
 
 * **Meine To-dos**: To-dos mit Status "Offen" oder "In Bearbeitung", bei denen Sie zugewiesen oder delegiert sind.
 * **Offen**: To-dos mit Status "Offen".
 * **Überfällig**: To-dos mit Status "Offen" oder "In Bearbeitung", deren Fälligkeitstermin überschritten ist.
 
-Ein Klick auf eine Kennzahl öffnet die To-do-Liste mit dem passenden Filter.
+Ein Klick auf eine Karte öffnet die To-do-Liste mit dem passenden Filter.
 
-Darunter listet das Widget die To-dos der Hauptkennzahl, standardmässig "Meine To-dos", mit den Spalten Titel, Priorität, Fälligkeitstermin und Fälligkeit; überschrittene Termine erscheinen in Rot. Ein Klick auf den Titel öffnet das To-do. Mit dem Kreis vor dem Titel markieren Sie ein To-do direkt im Widget als erledigt. Der Kreis lässt sich anklicken, wenn Sie das To-do bearbeiten dürfen. Sind keine To-dos vorhanden, erscheint der Hinweis "Keine To-dos verfügbar." Der Button "Alle anzeigen" öffnet die To-do-Liste mit dem Filter "Alle".
+Die erste Karte ist die Hauptkennzahl, standardmässig "Meine To-dos". Sie bestimmt, welche To-dos die Tabelle darunter auflistet. Standardmässig zeigt die Tabelle 10 To-dos; passen nicht alle Zeilen in die Kachel, scrollen Sie in der Tabelle. Die Spalten sind Titel, Priorität, Fälligkeitstermin und Fälligkeit; überschrittene Termine erscheinen in Rot. Ein Klick auf den Titel öffnet das To-do. Mit dem Kreis vor dem Titel markieren Sie ein To-do direkt im Widget als erledigt. Der Kreis lässt sich anklicken, wenn Sie das To-do bearbeiten dürfen.
 
-Wie eine Übersichtsseite aufgebaut ist und wie Sie über "Einstellungen ändern" Hauptkennzahl, Kennzahlen und Anzahl Einträge wählen, ist einmal zentral beschrieben: [Übersichtsseiten und Widgets >](../basic_concepts/Dashboard_Concept.de.md)
+Unter der Tabelle steht zum Beispiel "10 von 14 – Meine To-dos": das Widget zeigt 10 der 14 To-dos der Hauptkennzahl. Gibt es unter der Hauptkennzahl keine To-dos, steht dort: Keine To-dos unter "Meine To-dos", mit dem Hinweis, dass Sie die Hauptkennzahl in den Einstellungen festlegen. Bei "Meine To-dos" heisst das: Ihnen ist kein To-do mit Status "Offen" oder "In Bearbeitung" zugewiesen oder delegiert. Wollen Sie etwa alle offenen To-dos sehen, wählen Sie "Offen" als Hauptkennzahl. Der Button "Alle anzeigen" öffnet die To-do-Liste mit dem Filter "Alle". [:octicons-tag-16:{ title="ab Release 21.2 (OO-9955)" }](https://track.frentix.com/issue/OO-9955){:target="_blank"}
+
+Hauptkennzahl, weitere Kennzahlen und Anzahl Einträge, 5 bis 15, stellen Sie über das Zahnrad :o_icon_o_icon_customize: "Einstellungen ändern" ein. Die Einstellungen gelten nur für Sie, bei einer anderen Person kann dasselbe Widget mehr oder weniger Einträge zeigen. Wie Karten, Hauptkennzahl und Einstellungen zusammenspielen, beschreibt [Übersichtsseiten und Widgets](../basic_concepts/Dashboard_Concept.de.md#key_figures), die Einstellungen selbst [Kachel-Einstellungen ändern](../basic_concepts/Dashboard_Concept.de.md#widget_settings).
 
 Das Widget zeigt die To-dos des Course Planners. Alle Ihre To-dos, gleich woher sie stammen, finden Sie dagegen im persönlichen Werkzeug [To-dos](../personal_menu/To-Dos.de.md). Es führt persönliche To-dos, To-dos aus Kursen und aus dem Kursbaustein Aufgabe, aus Durchführungen des Course Planners, aus Projekten und aus dem Qualitätsmanagement in einer Liste zusammen. Aufgeführt sind die To-dos, bei denen Sie zugewiesen oder delegiert sind. Bei To-dos des Course Planners ändern Sie dort nur den Status; alle übrigen Angaben bearbeiten Sie im Course Planner.
 

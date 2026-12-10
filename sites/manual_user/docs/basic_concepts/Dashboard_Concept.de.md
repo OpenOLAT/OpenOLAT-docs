@@ -16,10 +16,10 @@ Jedes Widget lässt sich persönlich ein- und ausblenden und in der Reihenfolge 
 
 | Übersichtsseite | Widgets | Beschrieben auf |
 |---|---|---|
-| Course Planner, Startseite | Durchführungen, Termine, To-do | [Course Planner: Dashboard >](../area_modules/Course_Planner_Dashboard.de.md) |
+| Course Planner, Einstiegsseite | Durchführungen, Termine, To-do | [Course Planner: Dashboard >](../area_modules/Course_Planner_Dashboard.de.md) |
 | Produkt, Tab Übersicht | Durchführungen, Termine, To-do | [Course Planner: Produkte >](../area_modules/Course_Planner_Products.de.md) |
 | Durchführung, Tab Übersicht | Mitglieder, Termine, Kursinhalt, To-do, Katalog | [Course Planner: Durchführungen >](../area_modules/Course_Planner_Implementations.de.md) |
-| Coaching, Übersicht | Kurse - Als Betreuer:in, Termine | [Coaching - Übersicht >](../area_modules/Coaching/index.de.md) |
+| Coaching, Einstiegsseite | Kurse, Termine | [Coaching - Übersicht >](../area_modules/Coaching/index.de.md) |
 | Zertifikatsprogramm, Übersicht | Aktive Mitglieder | [Course Planner: Zertifikatsprogramme >](../area_modules/Course_Planner_Certification_Programs.de.md) |
 
 Welche Widgets Sie tatsächlich sehen, hängt von Ihren Rollen und von den aktivierten Modulen ab. Das Widget "Termine" zum Beispiel erscheint nur, wenn das Modul "Termine und Absenzen" systemweit eingeschaltet ist.
@@ -48,25 +48,33 @@ Die Tabs "Übersicht" eines Produkts, einer Durchführung und eines Zertifikatsp
 
 ## Wiederkehrende Bedienelemente [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9244)" }](https://track.frentix.com/issue/OO-9244){:target="_blank"} {: #controls}
 
-Alle Widgets verwenden dieselben Schaltflächen. Was sie bewirken, ist überall gleich:
+Die Widgets verwenden dieselben Schaltflächen, soweit sie welche haben. Was sie bewirken, ist überall gleich:
 
 - **"Alle anzeigen"** öffnet den vollständigen Bereich hinter dem Widget. Wohin genau, hängt vom Widget ab.
-- **"Details"** öffnet den zugehörigen Tab des gerade geöffneten Objekts.
+- **"Details"** öffnet in den Widgets "Mitglieder", "Kursinhalt" und "Katalog" einer Durchführung den zugehörigen Tab der Durchführung.
 - **Zahnrad "Einstellungen ändern"** öffnet die Konfiguration eines Tabellen-Widgets.
 
-### Kennzahlenzeile {: #key_figures}
+### Kennzahlenzeile [:octicons-tag-16:{ title="ab Release 21.2 (OO-9955)" }](https://track.frentix.com/issue/OO-9955){:target="_blank"} {: #key_figures}
 
-Tabellen-Widgets zeigen über der Tabelle eine Zeile mit Kennzahlen. Die Hauptkennzahl steht in der Titelzeile des Widgets. Ein Klick auf eine Kennzahl filtert die Tabelle darunter auf die entsprechenden Einträge.
+Tabellen-Widgets zeigen über der Tabelle Kennzahlen als Karten. Jede Karte nennt eine Zahl und wofür sie steht, zum Beispiel "23 Relevant". Die erste Karte ist die Hauptkennzahl. Sie bestimmt, welche Einträge die Tabelle darunter zeigt.
+
+Unter der Tabelle steht, wie viele Einträge das Widget zeigt und wie viele zur Hauptkennzahl gehören, zum Beispiel "10 von 23" mit dem Namen der Hauptkennzahl dahinter. Die Zeile steht auch dann, wenn keine Einträge vorhanden sind. Gibt es mehr Einträge als angezeigt, führt "Alle anzeigen" zur vollständigen Liste.
+
+Ein Klick auf eine Karte öffnet die vollständige Liste im Bereich hinter dem Widget, mit dem passenden Tab gewählt. Die Tabelle im Widget ändert sich dadurch nicht. Welche Einträge sie zeigt, legen Sie über die Hauptkennzahl in den [Einstellungen](#widget_settings) fest.
+
+Gehören zur Hauptkennzahl keine Einträge, nennt das Widget die Hauptkennzahl, zum Beispiel: Keine Kurse unter "Relevant". Die Tabelle bleibt dann leer, bis Sie in den Einstellungen eine andere Hauptkennzahl wählen oder wieder Einträge dazukommen.
+
+![Die Hauptkennzahl steht als erste Karte, bestimmt die Einträge der Tabelle und steht unten bei der Anzahl; ein Klick auf eine Karte öffnet die vollständige Liste](assets/dashboard_concept_table_widget_key_figure_v1_de.svg){ class="shadow lightbox" title="Aufbau eines Tabellen-Widgets · 2026.12.09" }
 
 ### Kachel-Einstellungen ändern [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9132)" }](https://track.frentix.com/issue/OO-9132){:target="_blank"} {: #widget_settings}
 
-Über das Zahnrad "Einstellungen ändern" stellen Sie ein Tabellen-Widget für sich ein:
+Über das Zahnrad "Einstellungen ändern" stellen Sie ein Tabellen-Widget für sich ein. Das Zahnrad tragen die Widgets, bei denen Sie die Hauptkennzahl selbst wählen: "Durchführungen", "To-do" und "Kurse" im Coaching. Bei Widgets ohne Zahnrad, etwa "Aktive Mitglieder", ist die Hauptkennzahl fest.
 
-- **Hauptkennzahl**: die Kennzahl, die in der Titelzeile des Widgets steht.
-- **Kennzahlen**: die weiteren Kennzahlen, die das Widget zeigt. Die Hauptkennzahl ist immer ausgewählt und lässt sich nicht abwählen.
-- **Anzahl Einträge**: wie viele Zeilen die Tabelle zeigt, 5 bis 15.
+- **Hauptkennzahl**: die Kennzahl, die als erste Karte steht und die Einträge der Tabelle bestimmt.
+- **Kennzahlen**: die weiteren Karten, die das Widget zeigt. Die Hauptkennzahl ist immer ausgewählt und lässt sich nicht abwählen.
+- **Anzahl Einträge**: wie viele Zeilen die Tabelle zeigt, 5 bis 15. Standard sind 10 Einträge. Passen nicht alle Zeilen in die Kachel, scrollen Sie in der Tabelle. [:octicons-tag-16:{ title="ab Release 21.2 (OO-9955)" }](https://track.frentix.com/issue/OO-9955){:target="_blank"}
 
-Mit "Speichern" übernehmen Sie die Einstellungen, mit "Abbrechen" verwerfen Sie sie.
+Mit "Speichern" übernehmen Sie die Einstellungen. Sie gelten nur für Sie und bleiben, bis Sie sie wieder ändern. Deshalb kann dasselbe Widget bei einer anderen Person mehr oder weniger Einträge zeigen. "Zurücksetzen" setzt die Felder auf die Standardwerte des Widgets zurück; mit "Speichern" übernehmen Sie diese. Schliessen Sie den Dialog ohne zu speichern, bleibt alles, wie es war.
 
 ## Übersicht anpassen [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9273)" }](https://track.frentix.com/issue/OO-9273){:target="_blank"} {: #customize}
 
