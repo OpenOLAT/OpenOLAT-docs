@@ -1,14 +1,14 @@
 # Coaching - Groups {: #groups}
 
 
-![The entry Groups in the group People and courses on the Coaching entry page leads to the list of your coached groups](assets/coaching_groups1_v2_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.12.09" }
+![The button Groups in the group People and courses on the Coaching entry page leads to the list of your coached groups](assets/coaching_groups1_v2_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.12.09" }
 
 ![Marked group list: for each group the columns Name, #Courses, #Participants, Logged in with traffic light colour, Passed as a bar and ø Score](assets/coaching_groups2_v2_en.png){ class="shadow lightbox" title="Group list in Coaching · 2026.12.09" }
 
 
 ## WHOM does the list show? {: #groups_who}
 
-The entry "Groups" shows the list of all groups you coach, that is, groups in courses you coach.
+The button "Groups" appears if you are a coach of a group linked to a course, or the owner of a course to which a group is linked. The list shows the groups you coach and, as a course owner, the groups of your courses. It only shows groups in which participants are registered. If none of these groups has participants, the list stays empty although the button appears. The section [Who sees which button?](Coaching/index.md#visibility) shows with which roles you see the other buttons. [:octicons-tag-16:{ title="from Release 21.2.0 (OO-9652)" }](https://track.frentix.com/issue/OO-9652){:target="_blank"}
 
 Unlike the people and course overview, the group overview only shows the OpenOlat users who are registered in one of the course-related groups.
 

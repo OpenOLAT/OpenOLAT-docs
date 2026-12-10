@@ -1,11 +1,13 @@
 # Coaching - Assessment Orders {: #assessment_orders}
 
-![The entry Assessment orders in the group Oversight on the Coaching entry page leads to the open reviews, levels/gradings and grading assignments](assets/coaching_assessment_orders1_v2_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.12.09" }
+![The button Assessment orders in the group Oversight on the Coaching entry page leads to the open reviews, levels/gradings and grading assignments](assets/coaching_assessment_orders1_v2_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.12.09" }
 
 
 Here you can see where specific coaching actions such as assessments or gradings still need to be carried out, or whether they still need to be released.
 
 Depending on your role, in addition to your own assessment orders, the others are also displayed and you can get an overview.
+
+The "Assessment orders" button is seen by owners and coaches of a course or another learning resource and by correctors of a test. The section [Who sees which button?](Coaching/index.md#visibility) shows the exact conditions of all buttons.
 
 ![Per open review Last name, First name, Coach, Course name, Course element, Last user update and the link Assess](assets/coaching_assessment_orders_open_assessments_v2_en.png){ class="shadow lightbox" title="Tab Open reviews under Assessment orders · 2026.12.09" }
 

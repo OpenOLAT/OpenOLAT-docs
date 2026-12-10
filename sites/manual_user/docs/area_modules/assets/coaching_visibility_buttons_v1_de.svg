@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 970" role="img" aria-label="Welche Rolle welchen Button und welches Widget der Coaching-Übersicht sieht, nach dem Code von OpenOlat 21.2">
+<rect x="0" y="0" width="1120" height="970" fill="#F3F4EF"/>
+<g font-family="'Roboto', sans-serif" fill="#2D2926">
+<text x="40" y="44" font-size="22" font-weight="700" fill="#135E5F">Wer sieht welchen Button der Coaching-Übersicht</text>
+<text x="40" y="68" font-size="13" fill="#5A5550">OpenOlat 21.2. Es genügt eine Rolle, die die Bedingung erfüllt. Eine Person kann mehrere Rollen zugleich tragen.</text>
+<rect x="40" y="86" width="1040" height="40" rx="8" fill="#FFFFFF" stroke="#135E5F" stroke-width="2"/>
+<text x="58" y="111" font-size="14" font-weight="700">Stufe darüber: Der Menüeintrag «Coaching» muss erscheinen. Erst dann gelten die Regeln unten.</text>
+<text x="40" y="168" font-size="13" font-weight="700" fill="#135E5F">BUTTON</text>
+<rect x="262" y="144" width="170" height="20" rx="4" fill="#209D9E" opacity="0.15"/>
+<text x="347" y="159" font-size="12" font-weight="700" fill="#135E5F" text-anchor="middle">Kursrollen</text>
+<text x="475" y="159" font-size="12" font-weight="700" fill="#8F1F40" text-anchor="middle">Course Planner</text>
+<rect x="518" y="144" width="186" height="20" rx="4" fill="#F2AF40" opacity="0.25"/>
+<text x="611" y="159" font-size="12" font-weight="700" fill="#8A5A00" text-anchor="middle">Organisationsrollen</text>
+<text x="305" y="180" font-size="12" font-weight="700" text-anchor="middle">Besitzer:in</text>
+<text x="305" y="195" font-size="11" fill="#5A5550" text-anchor="middle">Kurs,</text>
+<text x="305" y="209" font-size="11" fill="#5A5550" text-anchor="middle">Durchführung</text>
+<text x="390" y="180" font-size="12" font-weight="700" text-anchor="middle">Betreuer:in</text>
+<text x="390" y="195" font-size="11" fill="#5A5550" text-anchor="middle">Kurs, Gruppe,</text>
+<text x="390" y="209" font-size="11" fill="#5A5550" text-anchor="middle">Durchführung</text>
+<text x="475" y="180" font-size="12" font-weight="700" text-anchor="middle">Klassen-</text>
+<text x="475" y="195" font-size="11" fill="#5A5550" text-anchor="middle">lehrer:in</text>
+<text x="565" y="180" font-size="12" font-weight="700" text-anchor="middle">Fokus</text>
+<text x="565" y="195" font-size="11" fill="#5A5550" text-anchor="middle">Coaching</text>
+<text x="660" y="180" font-size="12" font-weight="700" text-anchor="middle">Fokus</text>
+<text x="660" y="195" font-size="11" fill="#5A5550" text-anchor="middle">Administration</text>
+<text x="750" y="180" font-size="12" font-weight="700" text-anchor="middle">Weitere</text>
+<text x="750" y="195" font-size="11" fill="#5A5550" text-anchor="middle">Rollen</text>
+<text x="805" y="180" font-size="13" font-weight="700" fill="#135E5F">BEDINGUNG</text>
+<text x="40" y="244" font-size="12" font-weight="700" fill="#135E5F" letter-spacing="1">PERSONEN UND KURSE</text>
+<line x1="40" y1="250" x2="1080" y2="250" stroke="#209D9E" stroke-width="1"/>
+<rect x="40" y="258" width="1040" height="40" rx="6" fill="#FFFFFF"/>
+<text x="54" y="283" font-size="14" font-weight="700">Personen</text>
+<circle cx="305" cy="278" r="8" fill="#B2CF42" stroke="#135E5F" stroke-width="1.5"/>
+<circle cx="390" cy="278" r="8" fill="#B2CF42" stroke="#135E5F" stroke-width="1.5"/>
+<circle cx="475" cy="278" r="8" fill="#B2CF42" stroke="#135E5F" stroke-width="1.5"/>
+<circle cx="565" cy="278" r="8" fill="#B2CF42" stroke="#135E5F" stroke-width="1.5"/>
+<circle cx="660" cy="278" r="8" fill="#FFFFFF" stroke="#F2AF40" stroke-width="2.5"/>
+<path d="M 660 270 A 8 8 0 0 1 660 286 Z" fill="#F2AF40"/>
+<line x1="744" y1="278" x2="756" y2="278" stroke="#A6A6A6" stroke-width="2"/>
+<text x="805" y="275" font-size="12">Fokus Administration: nur Principal.</text>
+<text x="805" y="291" font-size="12">Das Suchfeld erscheint nur mit diesem Button.</text>
+<rect x="40" y="304" width="1040" height="40" rx="6" fill="#FFFFFF"/>
+<text x="54" y="329" font-size="14" font-weight="700">Kurse</text>
+<circle cx="305" cy="324" r="8" fill="#B2CF42" stroke="#135E5F" stroke-width="1.5"/>
+<circle cx="390" cy="324" r="8" fill="#B2CF42" stroke="#135E5F" stroke-width="1.5"/>
+<circle cx="475" cy="324" r="8" fill="#B2CF42" stroke="#135E5F" stroke-width="1.5"/>
+<line x1="559" y1="324" x2="571" y2="324" stroke="#A6A6A6" stroke-width="2"/>
+<line x1="654" y1="324" x2="666" y2="324" stroke="#A6A6A6" stroke-width="2"/>
+<line x1="744" y1="324" x2="756" y2="324" stroke="#A6A6A6" stroke-width="2"/>
+<text x="805" y="329" font-size="12">keine</text>
+<rect x="40" y="350" width="1040" height="40" rx="6" fill="#FFFFFF"/>
+<text x="54" y="375" font-size="14" font-weight="700">Bildungsprodukte</text>
+<circle cx="305" cy="370" r="8" fill="#FFFFFF" stroke="#F2AF40" stroke-width="2.5"/>
+<path d="M 305 362 A 8 8 0 0 1 305 378 Z" fill="#F2AF40"/>
+<circle cx="390" cy="370" r="8" fill="#FFFFFF" stroke="#F2AF40" stroke-width="2.5"/>
+<path d="M 390 362 A 8 8 0 0 1 390 378 Z" fill="#F2AF40"/>
+<circle cx="475" cy="370" r="8" fill="#FFFFFF" stroke="#F2AF40" stroke-width="2.5"/>
+<path d="M 475 362 A 8 8 0 0 1 475 378 Z" fill="#F2AF40"/>
+<line x1="559" y1="370" x2="571" y2="370" stroke="#A6A6A6" stroke-width="2"/>
+<line x1="654" y1="370" x2="666" y2="370" stroke="#A6A6A6" stroke-width="2"/>
+<line x1="744" y1="370" x2="756" y2="370" stroke="#A6A6A6" stroke-width="2"/>
+<text x="805" y="367" font-size="12">Rolle in einer Durchführung, die kein</text>
+<text x="805" y="383" font-size="12">Einzelkurs ist; Modul Course Planner ein.</text>
+<rect x="40" y="396" width="1040" height="40" rx="6" fill="#FFFFFF"/>
+<text x="54" y="421" font-size="14" font-weight="700">Gruppen</text>
+<circle cx="305" cy="416" r="8" fill="#FFFFFF" stroke="#F2AF40" stroke-width="2.5"/>
+<path d="M 305 408 A 8 8 0 0 1 305 424 Z" fill="#F2AF40"/>
+<circle cx="390" cy="416" r="8" fill="#FFFFFF" stroke="#F2AF40" stroke-width="2.5"/>
+<path d="M 390 408 A 8 8 0 0 1 390 424 Z" fill="#F2AF40"/>
+<line x1="469" y1="416" x2="481" y2="416" stroke="#A6A6A6" stroke-width="2"/>
+<line x1="559" y1="416" x2="571" y2="416" stroke="#A6A6A6" stroke-width="2"/>
+<line x1="654" y1="416" x2="666" y2="416" stroke="#A6A6A6" stroke-width="2"/>
+<line x1="744" y1="416" x2="756" y2="416" stroke="#A6A6A6" stroke-width="2"/>
+<text x="805" y="413" font-size="12">Eine Gruppe ist mit dem Kurs verknüpft. Die Liste</text>
+<text x="805" y="429" font-size="12">zeigt nur Gruppen mit Teilnehmenden.</text>
+<text x="40" y="458" font-size="12" font-weight="700" fill="#135E5F" letter-spacing="1">STEUERUNG</text>
+<line x1="40" y1="464" x2="1080" y2="464" stroke="#209D9E" stroke-width="1"/>
+<rect x="40" y="472" width="1040" height="40" rx="6" fill="#FFFFFF"/>
+<text x="54" y="497" font-size="14" font-weight="700">Termine / Absenzen</text>
+<line x1="299" y1="492" x2="311" y2="492" stroke="#A6A6A6" stroke-width="2"/>
+<line x1="384" y1="492" x2="396" y2="492" stroke="#A6A6A6" stroke-width="2"/>
+<circle cx="475" cy="492" r="8" fill="#FFFFFF" stroke="#F2AF40" stroke-width="2.5"/>
+<path d="M 475 484 A 8 8 0 0 1 475 500 Z" fill="#F2AF40"/>
+<line x1="559" y1="492" x2="571" y2="492" stroke="#A6A6A6" stroke-width="2"/>
+<line x1="654" y1="492" x2="666" y2="492" stroke="#A6A6A6" stroke-width="2"/>
+<circle cx="750" cy="492" r="8" fill="#FFFFFF" stroke="#F2AF40" stroke-width="2.5"/>
+<path d="M 750 484 A 8 8 0 0 1 750 500 Z" fill="#F2AF40"/>
+<text x="805" y="489" font-size="12">Weitere: Dozent:in eines Termins.</text>
+<text x="805" y="505" font-size="12">Modul Termine und Absenzen ein.</text>
+<rect x="40" y="518" width="1040" height="40" rx="6" fill="#FFFFFF"/>
+<text x="54" y="543" font-size="14" font-weight="700">Bewertungsaufträge</text>
+<circle cx="305" cy="538" r="8" fill="#B2CF42" stroke="#135E5F" stroke-width="1.5"/>
+<circle cx="390" cy="538" r="8" fill="#B2CF42" stroke="#135E5F" stroke-width="1.5"/>
+<line x1="469" y1="538" x2="481" y2="538" stroke="#A6A6A6" stroke-width="2"/>
+<line x1="559" y1="538" x2="571" y2="538" stroke="#A6A6A6" stroke-width="2"/>
+<line x1="654" y1="538" x2="666" y2="538" stroke="#A6A6A6" stroke-width="2"/>
+<circle cx="750" cy="538" r="8" fill="#FFFFFF" stroke="#F2AF40" stroke-width="2.5"/>
+<path d="M 750 530 A 8 8 0 0 1 750 546 Z" fill="#F2AF40"/>
+<text x="805" y="535" font-size="12">Weitere: Korrektor:in, wenn der</text>
+<text x="805" y="551" font-size="12">Korrektur-Workflow systemweit ein ist.</text>
+<rect x="40" y="564" width="1040" height="40" rx="6" fill="#FFFFFF"/>
+<text x="54" y="589" font-size="14" font-weight="700">Ausstehende Mitgliedschaften</text>
+<line x1="299" y1="584" x2="311" y2="584" stroke="#A6A6A6" stroke-width="2"/>
+<line x1="384" y1="584" x2="396" y2="584" stroke="#A6A6A6" stroke-width="2"/>
+<line x1="469" y1="584" x2="481" y2="584" stroke="#A6A6A6" stroke-width="2"/>
+<circle cx="565" cy="584" r="8" fill="#FFFFFF" stroke="#F2AF40" stroke-width="2.5"/>
+<path d="M 565 576 A 8 8 0 0 1 565 592 Z" fill="#F2AF40"/>
+<line x1="654" y1="584" x2="666" y2="584" stroke="#A6A6A6" stroke-width="2"/>
+<line x1="744" y1="584" x2="756" y2="584" stroke="#A6A6A6" stroke-width="2"/>
+<text x="805" y="581" font-size="12">Recht «Ausstehende Kursbuchungen»;</text>
+<text x="805" y="597" font-size="12">Course Planner und Angebotsart «Rechnung» ein.</text>
+<rect x="40" y="610" width="1040" height="40" rx="6" fill="#FFFFFF"/>
+<text x="54" y="635" font-size="14" font-weight="700">Reports</text>
+<circle cx="305" cy="630" r="8" fill="#B2CF42" stroke="#135E5F" stroke-width="1.5"/>
+<circle cx="390" cy="630" r="8" fill="#B2CF42" stroke="#135E5F" stroke-width="1.5"/>
+<circle cx="475" cy="630" r="8" fill="#B2CF42" stroke="#135E5F" stroke-width="1.5"/>
+<circle cx="565" cy="630" r="8" fill="#FFFFFF" stroke="#F2AF40" stroke-width="2.5"/>
+<path d="M 565 622 A 8 8 0 0 1 565 638 Z" fill="#F2AF40"/>
+<line x1="654" y1="630" x2="666" y2="630" stroke="#A6A6A6" stroke-width="2"/>
+<line x1="744" y1="630" x2="756" y2="630" stroke="#A6A6A6" stroke-width="2"/>
+<text x="805" y="627" font-size="12">Fokus Coaching nur mit Recht «Absenzen-</text>
+<text x="805" y="643" font-size="12">Report» oder «Buchungsaufträge-Report».</text>
+<text x="40" y="672" font-size="12" font-weight="700" fill="#135E5F" letter-spacing="1">ADMINISTRATION</text>
+<line x1="40" y1="678" x2="1080" y2="678" stroke="#209D9E" stroke-width="1"/>
+<rect x="40" y="686" width="1040" height="40" rx="6" fill="#FFFFFF"/>
+<text x="54" y="711" font-size="14" font-weight="700">Auftragsverwaltung</text>
+<line x1="299" y1="706" x2="311" y2="706" stroke="#A6A6A6" stroke-width="2"/>
+<line x1="384" y1="706" x2="396" y2="706" stroke="#A6A6A6" stroke-width="2"/>
+<line x1="469" y1="706" x2="481" y2="706" stroke="#A6A6A6" stroke-width="2"/>
+<line x1="559" y1="706" x2="571" y2="706" stroke="#A6A6A6" stroke-width="2"/>
+<circle cx="660" cy="706" r="8" fill="#B2CF42" stroke="#135E5F" stroke-width="1.5"/>
+<circle cx="750" cy="706" r="8" fill="#FFFFFF" stroke="#F2AF40" stroke-width="2.5"/>
+<path d="M 750 698 A 8 8 0 0 1 750 714 Z" fill="#F2AF40"/>
+<text x="805" y="703" font-size="12">Weitere: Besitzer:in eines Tests mit</text>
+<text x="805" y="719" font-size="12">eingeschaltetem Korrektur-Workflow.</text>
+<text x="40" y="748" font-size="12" font-weight="700" fill="#135E5F" letter-spacing="1">WIDGETS</text>
+<line x1="40" y1="754" x2="1080" y2="754" stroke="#209D9E" stroke-width="1"/>
+<rect x="40" y="762" width="1040" height="40" rx="6" fill="#FFFFFF"/>
+<text x="54" y="787" font-size="14" font-weight="700">Widget Kurse</text>
+<circle cx="305" cy="782" r="8" fill="#B2CF42" stroke="#135E5F" stroke-width="1.5"/>
+<circle cx="390" cy="782" r="8" fill="#B2CF42" stroke="#135E5F" stroke-width="1.5"/>
+<circle cx="475" cy="782" r="8" fill="#B2CF42" stroke="#135E5F" stroke-width="1.5"/>
+<line x1="559" y1="782" x2="571" y2="782" stroke="#A6A6A6" stroke-width="2"/>
+<line x1="654" y1="782" x2="666" y2="782" stroke="#A6A6A6" stroke-width="2"/>
+<line x1="744" y1="782" x2="756" y2="782" stroke="#A6A6A6" stroke-width="2"/>
+<text x="805" y="787" font-size="12">keine</text>
+<rect x="40" y="808" width="1040" height="40" rx="6" fill="#FFFFFF"/>
+<text x="54" y="833" font-size="14" font-weight="700">Widget Termine</text>
+<circle cx="305" cy="828" r="8" fill="#FFFFFF" stroke="#F2AF40" stroke-width="2.5"/>
+<path d="M 305 820 A 8 8 0 0 1 305 836 Z" fill="#F2AF40"/>
+<circle cx="390" cy="828" r="8" fill="#FFFFFF" stroke="#F2AF40" stroke-width="2.5"/>
+<path d="M 390 820 A 8 8 0 0 1 390 836 Z" fill="#F2AF40"/>
+<circle cx="475" cy="828" r="8" fill="#FFFFFF" stroke="#F2AF40" stroke-width="2.5"/>
+<path d="M 475 820 A 8 8 0 0 1 475 836 Z" fill="#F2AF40"/>
+<line x1="559" y1="828" x2="571" y2="828" stroke="#A6A6A6" stroke-width="2"/>
+<line x1="654" y1="828" x2="666" y2="828" stroke="#A6A6A6" stroke-width="2"/>
+<line x1="744" y1="828" x2="756" y2="828" stroke="#A6A6A6" stroke-width="2"/>
+<text x="805" y="825" font-size="12">Nur zusammen mit einem Termin als Dozent:in;</text>
+<text x="805" y="841" font-size="12">Modul Termine und Absenzen ein.</text>
+<circle cx="52" cy="872" r="8" fill="#B2CF42" stroke="#135E5F" stroke-width="1.5"/><text x="68" y="877" font-size="13">sieht den Button</text>
+<circle cx="222" cy="872" r="8" fill="#FFFFFF" stroke="#F2AF40" stroke-width="2.5"/><path d="M 222 864 A 8 8 0 0 1 222 880 Z" fill="#F2AF40"/><text x="238" y="877" font-size="13">nur mit der Bedingung rechts</text>
+<line x1="456" y1="872" x2="468" y2="872" stroke="#A6A6A6" stroke-width="2"/><text x="478" y="877" font-size="13">sieht ihn nie</text>
+<text x="40" y="904" font-size="12" fill="#5A5550">Kursrollen zählen bei Besitzer:innen ab Status «Vorbereitung», bei Betreuer:innen ab «Freigabe Betreuer:innen», jeweils bis «Beendet».</text>
+<text x="40" y="922" font-size="12" fill="#5A5550">Fokus Coaching: Linienvorgesetzte:r, Ausbildungsverantwortliche:r, Personenbeziehung. Fokus Administration: Administrator:in, Lernressourcenverwalter:in, Principal.</text>
+<text x="40" y="948" font-size="11" fill="#5A5550">OpenOlat 21.2.0  ·  OO-9652  ·  Code-Stand 08.12.2026</text>
+</g></svg>

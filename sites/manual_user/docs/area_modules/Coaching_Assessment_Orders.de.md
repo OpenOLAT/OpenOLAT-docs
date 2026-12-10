@@ -1,11 +1,13 @@
 # Coaching - Bewertungsaufträge {: #assessment_orders}
 
-![Der Eintrag Bewertungsaufträge in der Gruppe Steuerung der Einstiegsseite Coaching führt zu den offenen Bewertungen, Einstufungen und Korrekturaufträgen](assets/coaching_assessment_orders1_v2_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.12.09" }
+![Der Button Bewertungsaufträge in der Gruppe Steuerung der Einstiegsseite Coaching führt zu den offenen Bewertungen, Einstufungen und Korrekturaufträgen](assets/coaching_assessment_orders1_v2_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.12.09" }
 
 
 Hier sehen Sie, an welchen Stellen noch konkrete Coaching-Aktionen wie Bewertungen oder Einstufungen vorgenommen werden müssen, bzw. ob diese noch freigegeben werden müssen.
 
 Je nach Rolle sind neben Ihren eigenen Bewertungsaufträgen auch die übrigen angezeigt und Sie können sich einen Überblick verschaffen.
+
+Den Button "Bewertungsaufträge" sehen Besitzer:innen und Betreuer:innen eines Kurses oder einer anderen Lernressource sowie Korrektor:innen eines Tests. Die genauen Bedingungen aller Buttons zeigt der Abschnitt [Wer sieht welchen Button?](Coaching/index.de.md#visibility).
 
 ![Je offene Bewertung Nachname, Vorname, Betreuer:in, Kursname, Baustein, Letzte Benutzer:in Aktualisierung und der Link Bewerten](assets/coaching_assessment_orders_open_assessments_v2_de.png){ class="shadow lightbox" title="Tab Offene Bewertungen unter Bewertungsaufträge · 2026.12.09" }
 

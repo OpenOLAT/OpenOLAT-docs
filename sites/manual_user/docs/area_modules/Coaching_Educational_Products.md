@@ -3,9 +3,9 @@
 
 An educational product groups several courses and/or course implementations into one overarching offering.
 
-As a coach, you may also be responsible for educational products that consist of several courses and/or several implementations. You can find an overview of all educational products for which you are a coach in the Coaching Tool via the entry "Educational products" in the group "People and courses" of the entry page.
+As a master coach, coach or course owner of an implementation, you may also be responsible for educational products that consist of several courses and/or several implementations. You can find an overview of all educational products in which you have one of these roles in the Coaching Tool via the button "Educational products" in the group "People and courses" of the entry page.
 
-![The entry Educational products in the group People and courses on the Coaching entry page leads to the implementations you coach](assets/coaching_educational_products1_v2_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.12.09" }
+![The button Educational products in the group People and courses on the Coaching entry page leads to the implementations you coach](assets/coaching_educational_products1_v2_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.12.09" }
 
 
 ## Where does an educational product come from? {: #origin}
@@ -17,20 +17,22 @@ They then plan one or more [implementations](../area_modules/Course_Planner_Impl
 
 The Course Planner calls this object "product", the Coaching Tool calls it "educational product". Both refer to the offering to which the courses and the implementations belong.
 
-In the Coaching Tool you work with the result of this planning. You see the implementations in which you are a coach or an owner. You change the structure of a product in the Course Planner.
+In the Coaching Tool you work with the result of this planning. You see the implementations in which you are a master coach, coach or course owner. You change the structure of a product in the Course Planner.
 
 [To the top of the page ^](#educational_products)
 
 ---
 
-## When does the "Educational products" entry appear? {: #availability}
+## When does the "Educational products" button appear? [:octicons-tag-16:{ title="from Release 21.2.0 (OO-9652)" }](https://track.frentix.com/issue/OO-9652){:target="_blank"} {: #availability}
 
-The entry appears when both conditions are met:
+The button appears when both conditions are met:
 
 * System administrators have activated the [Course Planner module](../../manual_admin/administration/Modules_Course_Planner.md).
-* You are a coach or an owner in at least one course.
+* You are a master coach, coach or course owner in at least one implementation.
 
-The section [When is the Coaching Tool available?](../area_modules/Coaching/index.md#availability) shows which conditions govern access to the Coaching Tool as a whole.
+A role only in the course is not enough. An implementation of type [Single course](../area_modules/Course_Planner_Implementations.md#definition) does not count either; you find its course under the "Courses" button.
+
+The table in the section [Who sees which button?](../area_modules/Coaching/index.md#visibility) shows which role opens which button of the entry page. The section [When is the Coaching Tool available?](../area_modules/Coaching/index.md#availability) shows which conditions govern access to the Coaching Tool as a whole.
 
 [To the top of the page ^](#educational_products)
 

@@ -1,12 +1,17 @@
 # Coaching - Events and Absences {: #events}
 
-![The entry Events / Absences in the group Oversight on the Coaching entry page leads to the cross-course event and absence management](assets/coaching_events_absences1_v3_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.12.09" }
+![The button Events / Absences in the group Oversight on the Coaching entry page leads to the cross-course event and absence management](assets/coaching_events_absences1_v3_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.12.09" }
 
 !!! info "Prerequisites"
 
-    This tool appears in Coaching if system administrators have activated the [Module Events / Absences](../../manual_admin/administration/Modules_Events_and_Absences.md) and if ["Event & absence management" is switched on](../learningresources/Course_Settings_Execution.md#config_event_and_absence_management) in at least one course.
+    You see the "Events / Absences" button if system administrators have activated the [Module Events / Absences](../../manual_admin/administration/Modules_Events_and_Absences.md) and you have one of these roles:
 
-You already see the upcoming events of the current week on the Coaching entry page in the "Events" widget. The entry "Events / Absences" in the group "Oversight" of the entry page opens the complete management with the tabs "Cockpit", "Events", "Absences", "Notices", "Appeals" and "User search".
+    * You are entered as a teacher for at least one event.
+    * You are a master coach in an implementation, and the Course Planner module is switched on.
+
+    A role as owner or coach of a course is not enough. The section [Who sees which button?](Coaching/index.md#visibility) compares all buttons. [:octicons-tag-16:{ title="from Release 21.2.0 (OO-9652)" }](https://track.frentix.com/issue/OO-9652){:target="_blank"}
+
+If you are also an owner, coach or master coach, you already see the upcoming events of the current week on the Coaching entry page in the "Events" widget. The button "Events / Absences" in the group "Oversight" of the entry page opens the complete management with the tabs "Cockpit", "Events", "Absences", "Notices", "Appeals" and "User search".
 
 Here you see the events and absences across all courses you are responsible for. If you are looking for the events of a single person, for example as a line manager, you find them in the detail view of the person in the tab [Events & Absences](Coaching_People.md#tab_lectures). Separate prerequisites apply there.
 

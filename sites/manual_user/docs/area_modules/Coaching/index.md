@@ -12,20 +12,22 @@ The Coaching Tool is used for the cross-course organisation and administration o
 
 With the Coaching Tool, course owners, course coaches, group coaches, education managers and other authorised persons have the possibility to see and manage all course or group participants assigned to them at a glance. They can then quickly go from these overviews to the assessment tool for individual participants in different ways.
 
-![Coaching entry page, expanded: People and courses leads to the people you coach, Oversight to the tools, each entry with a sentence on its content; below them the widgets Courses and Events](../assets/coaching_tools_v4_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.12.09" }
+![Coaching entry page, expanded: People and courses leads to the people you coach, Oversight to the tools, each button with a sentence on its content; below them the widgets Courses and Events](../assets/coaching_tools_v4_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.12.09" }
 
 ---
 
 
 ## Navigation of the entry page [:octicons-tag-16:{ title="from Release 21.2 (OO-10039)" }](https://track.frentix.com/issue/OO-10039) {: #tools}
 
-The Coaching entry page shows you at a glance where to go for your coaching work. The navigation arranges the entries in the three groups "People and courses", "Oversight" and "Administration". In the expanded view, a short sentence below each entry says what lies behind it. Up to Release 21.1, the same destinations were buttons in sections: what was in the section "Coaching" is now under "People and courses", what was under "Assignments" is now under "Oversight". "Administration" has kept its name. The entry "Pending memberships" was called "Pending confirmations".
+The Coaching entry page shows you at a glance where to go for your coaching work. The navigation arranges the buttons in the three groups "People and courses", "Oversight" and "Administration". In the expanded view, a short sentence below each button says what lies behind it. Up to Release 21.1, the same buttons were in sections: what was in the section "Coaching" is now under "People and courses", what was under "Assignments" is now under "Oversight". "Administration" has kept its name. The button "Pending memberships" was called "Pending confirmations".
 
-You only see the entries that match your roles and the modules switched on. A group without a matching entry is left out entirely. This is why the entry page looks different for colleagues with other roles. The group "Administration", for example, only appears with the corresponding role, such as administrator. The tables below name all entries.
+You only see the buttons that match your roles and the modules switched on. A group without a matching button is left out entirely. This is why the entry page looks different for colleagues with other roles. The group "Administration", for example, only appears with the corresponding role, such as administrator or owner of a test with correction workflow. The tables below name all buttons; which role opens which button is shown in the section [Who sees which button?](#visibility).
+
+![If you only coach courses, the navigation stays short: People and Courses, under Oversight only Assessment orders and Reports, no Administration; below it only the widget Courses](../assets/coaching_tools_coach_v1_en.png){ class="shadow lightbox" title="Coaching entry page of a course coach · 2026.12.10" }
 
 **People and courses: the people, courses, educational products and groups you coach**
 
-| Entry | Purpose |
+| Button | Purpose |
 |---|---|
 | [People](../Coaching_People.md) | Participants you coach, with their courses and their detail view |
 | [Courses](../Coaching_Courses.md) | Courses you coach |
@@ -34,7 +36,7 @@ You only see the entries that match your roles and the modules switched on. A gr
 
 **Oversight: the tools for your daily coaching work**
 
-| Entry | Purpose |
+| Button | Purpose |
 |---|---|
 | [Events / Absences](../Coaching_Events_Absences.md) | Events, attendance and absence notices across all courses you are responsible for |
 | [Assessment orders](../Coaching_Assessment_Orders.md) | Assessments assigned to you |
@@ -43,20 +45,53 @@ You only see the entries that match your roles and the modules switched on. A gr
 
 **Administration: the management of graders and their orders**
 
-| Entry | Purpose |
+| Button | Purpose |
 |---|---|
 | [Order management](../Coaching_Order_Management.md) | Graders, their grading orders and the open coach assignments |
 
 Next to the title "Coaching", above the navigation, there is the search field "Who do you want to coach?". Use it to find a person you coach directly: OpenOlat opens the "People" list right away with the matches, see [User search](#user_search).
 
+### Who sees which button? [:octicons-tag-16:{ title="from Release 21.2.0 (OO-9652)" }](https://track.frentix.com/issue/OO-9652){:target="_blank"} {: #visibility}
+
+Which buttons and widgets the entry page shows depends on your roles. These rules only apply once you see the "Coaching" entry in the main menu at all. When that is the case is described in the section [When is the Coaching Tool available?](#availability).
+
+The roles that open a button come from four families:
+
+* **Course roles**: You are the owner or a coach of a course or of another learning resource. You also count as a coach if you coach the course through a group or an [implementation](../Course_Planner_Implementations.md#definition). Owners count in every status from "Preparation" to "Finished", coaches from "Access for coach" to "Finished".
+* **Roles in the Course Planner**: You are a master coach, coach or course owner of an implementation in the [Course Planner](../Course_Planner/index.md), the area for planning educational products. These roles only count if the Course Planner module is switched on.
+* **Organisation roles**: You are a [line manager or an education manager](../../basic_concepts/Roles/index.md#org), or you have a role from a [user relation](../../basic_concepts/Roles/index.md#relations), for example as a mentor. The administrative roles administrator, learning resource manager and principal also belong here.
+* **Other roles**: You are a teacher of an event, a corrector of a test or the owner of a test with correction workflow.
+
+One role that meets the condition of a button is enough. You can have several roles at the same time, for example coach in a course and line manager in your organisation. You then see the buttons of all your roles together. What the individual roles mean is described in [Roles and Rights](../../basic_concepts/Roles/index.md); which people you coach in which role is described in [Coaching - People](../Coaching_People.md#people_who).
+
+![Buttons and widgets against the roles: Educational products only with a role in an implementation, Pending memberships only with an organisation role and right](../assets/coaching_visibility_buttons_v1_de.svg){ class="shadow lightbox" title="Who sees which button and which widget · 2026.12.10" }
+
+| Button | Who sees it | Additional condition |
+|---|---|---|
+| "People" | You see it as an owner, coach or master coach, as a line manager or education manager, with a role from a user relation or as a principal. Administrators and learning resource managers without one of these roles do not see it. | The search field "Who do you want to coach?" only appears together with this button. |
+| "Courses" | You see it as an owner, coach or master coach. As a line manager or education manager alone, it does not appear; you then find your people under "People". | none |
+| "Educational products" | You see it as a master coach, coach or course owner of an implementation. A role only in a course is not enough. | Course Planner module switched on. Implementations of type Single course do not count. |
+| "Groups" | You see it as a coach of a group linked to a course, and as the owner of a course to which a group is linked. | The list behind it only shows groups with participants, see [Coaching - Groups](../Coaching_Groups.md). |
+| "Events / Absences" | You see it as a teacher of an event or as a master coach. | Module Events / Absences switched on. |
+| "Assessment orders" | You see it as an owner or coach and as a corrector of a test. | For correctors, the correction workflow must be switched on system-wide. |
+| "Pending memberships" | You see it as a line manager, as an education manager or with a role from a user relation, in each case only with the right "Pending course booking orders". | Course Planner module and offer type "Invoice" switched on. |
+| "Reports" | You see it as an owner, coach or master coach. Line managers, education managers and roles from a user relation need the right "Absence report" or "Booking orders report" for it. | none |
+| "Order management" | You see it as an administrator, learning resource manager or principal, and as the owner of a test with the correction workflow switched on. | For owners of a test, the correction workflow must be switched on system-wide. |
+| Widget "Courses" | You see it as an owner, coach or master coach. | none |
+| Widget "Events" | You see it as a teacher of an event if you are also an owner, coach or master coach. | Module Events / Absences switched on. |
+
+The rights of line managers and education managers only apply to the organisations in which they have this role. Which rights exist is described in [The rights in detail](../../../manual_admin/administration/Modules_Organisations.md#rights_linemanager). Roles from a user relation receive their rights with the role, see [Module Role user to user](../../../manual_admin/administration/Modules_Role_User_To_User.md).
+
+You cannot show a missing button yourself. It appears as soon as you receive a matching role, for example when someone enters you as a coach in a course. Widgets, on the other hand, you hide and show again yourself via [Edit overview](#overview_customize).
+
 ### Expand or collapse the view {: #tools_display}
 
-The sentences below the entries help while you get to know the entry page. Once you know the entries, collapse the navigation to a compact list with icon and title; the group headings remain. The widgets then move further up.<br>
+The sentences below the buttons help while you get to know the entry page. Once you know the buttons, collapse the navigation to a compact list with icon and title; the group headings remain. The widgets then move further up.<br>
 The "Collapse" button at the bottom edge of the navigation switches to the compact view, the "Expand" button brings the sentences back. OpenOlat remembers your choice for this entry page, also for your next login. The Course Planner entry page remembers its view separately.
 
-![Marked navigation in the collapsed view: the entries form a short list under the groups People and courses and Oversight, the Expand button shows the descriptions again](../assets/coaching_tools_collapsed_v1_en.png){ class="shadow lightbox" title="Coaching entry page, collapsed view · 2026.12.09" }
+![Marked navigation in the collapsed view: the buttons form a short list under the groups People and courses and Oversight, the Expand button shows the descriptions again](../assets/coaching_tools_collapsed_v1_en.png){ class="shadow lightbox" title="Coaching entry page, collapsed view · 2026.12.09" }
 
-On a narrow screen, for example on a mobile phone, the "Menu" button takes the place of the navigation. It opens the entries as a list, without group headings and without sentences. The "Collapse" button is not available there.
+On a narrow screen, for example on a mobile phone, the "Menu" button takes the place of the navigation. It opens the buttons as a list, without group headings and without sentences. The "Collapse" button is not available there.
 
 [To the top of the page ^](#coaching)
 
@@ -71,14 +106,15 @@ The "Coaching" entry appears as soon as at least one of these points applies to 
 * **Coaching in a course**: You are a coach in a course with the status "Access for coach", "Published" or "Finished".
 * **Ownership of a learning resource**: You are the owner of a course or of another learning resource. The status does not matter; only learning resources in the trash are excluded.
 * **Organisation role**: You are a line manager or an education manager, and the Organisations module is switched on.
-* **Events**: You are entered as a teacher for an event or are a master coach in an implementation of the Course Planner, and the Events and absences module is switched on.
+* **Events**: You are entered as a teacher for an event, and the module Events / Absences is switched on.
+* **Course Planner**: You are a master coach in an implementation, and the Course Planner module is switched on.
 * **User relation**: A user relation assigns another person to you, for example as a mentor.
 * **Correction workflow**: You are entered as a corrector for a test, and the correction workflow is switched on system-wide.
 * **Administrative role**: You are an administrator, principal, learning resource manager or absence manager.
 
 Guests never see the entry. Anyone who is only a participant in courses does not see it either.
 
-Which entries the entry page then shows you is described in the section [Navigation of the entry page](#tools).
+This section decides whether you see Coaching at all. Which buttons the entry page then shows you is described in the section [Who sees which button?](#visibility).
 
 
 [To the top of the page ^](#coaching)
@@ -117,7 +153,7 @@ Above the "People" list, the scopes appear in this order, each only with the mat
 
 ## User search {: #user_search}
 
-If you are looking for a specific person you coach, enter their name in the search field next to the title of the entry page. OpenOlat opens the "People" list directly with the matches. Administrators, learning resource managers and principals can also search by username and further account details via the "Search form" link. The section [Search for people](../Coaching_People.md#user_search) describes how the search works.
+If you are looking for a specific person you coach, enter their name in the search field next to the title of the entry page. OpenOlat opens the "People" list directly with the matches. The search field only appears if you also see the "People" button, see [Who sees which button?](#visibility). Administrators, learning resource managers and principals can also search by username and further account details via the "Search form" link below the search field. Administrators and learning resource managers without a further coaching role see neither the search field nor the link. The section [Search for people](../Coaching_People.md#user_search) describes how the search works.
 
 [To the top of the page ^](#coaching)
 
@@ -125,7 +161,7 @@ If you are looking for a specific person you coach, enter their name in the sear
 
 ## Widgets {: #widgets}
 
-The widgets follow below the navigation. They show events and courses at a glance without you having to open a tool. If you have collapsed the navigation, they appear further up.
+The widgets follow below the navigation. They show events and courses at a glance without you having to open a tool. If you have collapsed the navigation, they appear further up. Which role opens which widget is shown in the table in the section [Who sees which button?](#visibility).
 
 ---
 
@@ -139,7 +175,7 @@ Displayed are only events for which you are entered as a teacher yourself, and o
 
     The widget with the same name "Events" in the Course Planner selects the events differently: there you see events from educational products for which you are administrator, absence manager, owner or coach. See [Course Planner: Dashboard](../Course_Planner_Dashboard.md#widget_events).
 
-The widget only appears if the module Events and absences is switched on system-wide.
+The widget only appears if the module Events / Absences is switched on system-wide.
 
 #### Header and day display [:octicons-tag-16:{ title="from Release 21.2 (OO-9950)" }](https://track.frentix.com/issue/OO-9950)
 
@@ -182,7 +218,7 @@ If past events for which you are a teacher have a roll call that is still open o
 
 ### The Course widget [:octicons-tag-16:{ title="from Release 20.2 (OO-8863)" }](https://track.frentix.com/issue/OO-8863) {: #widget_courses}
 
-The "Courses" widget shows the courses in which you are coach, owner or master coach. Master coaches coach the participants of an implementation in the Course Planner across all its courses. The widget appears as soon as you have one of these roles and shows the same courses as the course list under the entry [Courses](../Coaching_Courses.md) of the navigation; only the card "Relevant" counts differently, see below. If the widget is still missing, you may have hidden it via [Edit overview](#overview_customize). [:octicons-tag-16:{ title="from Release 21.2 (OO-9946)" }](https://track.frentix.com/issue/OO-9946)
+The "Courses" widget shows the courses in which you are coach, owner or master coach. Master coaches coach the participants of an implementation in the Course Planner across all its courses. The widget appears as soon as you have one of these roles and shows the same courses as the course list under the button [Courses](../Coaching_Courses.md) of the navigation; only the card "Relevant" counts differently, see below. If the widget is still missing, you may have hidden it via [Edit overview](#overview_customize). [:octicons-tag-16:{ title="from Release 21.2 (OO-9946)" }](https://track.frentix.com/issue/OO-9946)
 
 ![Marked widget Courses with the key figures Relevant, Favorites, Published and Access for coach, below them the coached courses with their number of participants and the Show all button](../assets/coaching_widget_courses_v4_en.png){ class="shadow lightbox" title="Widgets on the Coaching entry page · 2026.12.09" }
 
@@ -218,6 +254,7 @@ Below the widgets, the button "Edit overview" takes you to the edit mode. Use it
 ## Further information {: #further_information}
 
 **Further reading**<br>
+[Roles and Rights >](../../basic_concepts/Roles/index.md)<br>
 [Overview pages and widgets >](../../basic_concepts/Dashboard_Concept.md)<br>
 [Course Planner: Dashboard >](../Course_Planner_Dashboard.md)<br>
 [Module Events / Absences >](../../../manual_admin/administration/Modules_Events_and_Absences.md)

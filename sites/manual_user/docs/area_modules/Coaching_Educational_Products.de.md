@@ -3,9 +3,9 @@
 
 Ein Bildungsprodukt fasst mehrere Kurse und/oder Kursdurchführungen zu einem übergeordneten Angebot zusammen.
 
-Als Betreuer:in können Sie auch für Bildungsprodukte zuständig sein, die aus mehreren Kursen und/oder aus mehreren Durchführungen bestehen. Eine Übersicht über alle Bildungsprodukte, in denen Sie Betreuer:in sind, erhalten Sie im Coaching Tool über den Eintrag "Bildungsprodukte" in der Gruppe "Personen und Kurse" der Einstiegsseite.
+Als Klassenlehrer:in, Betreuer:in oder Kursbesitzer:in einer Durchführung können Sie auch für Bildungsprodukte zuständig sein, die aus mehreren Kursen und/oder aus mehreren Durchführungen bestehen. Eine Übersicht über alle Bildungsprodukte, in denen Sie eine dieser Rollen haben, erhalten Sie im Coaching Tool über den Button "Bildungsprodukte" in der Gruppe "Personen und Kurse" der Einstiegsseite.
 
-![Der Eintrag Bildungsprodukte in der Gruppe Personen und Kurse der Einstiegsseite Coaching führt zu den Durchführungen, die Sie betreuen](assets/coaching_educational_products1_v2_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.12.09" }
+![Der Button Bildungsprodukte in der Gruppe Personen und Kurse der Einstiegsseite Coaching führt zu den Durchführungen, die Sie betreuen](assets/coaching_educational_products1_v2_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.12.09" }
 
 
 ## Woher kommt ein Bildungsprodukt? {: #origin}
@@ -17,20 +17,22 @@ Danach planen sie zu diesem Produkt eine oder mehrere [Durchführungen](../area_
 
 Der Course Planner nennt dasselbe Objekt "Produkt", das Coaching Tool nennt es "Bildungsprodukt". Gemeint ist beide Male das Angebot, zu dem die Kurse und die Durchführungen gehören.
 
-Im Coaching Tool arbeiten Sie mit dem Ergebnis dieser Planung. Sie sehen die Durchführungen, in denen Sie Betreuer:in oder Besitzer:in sind. Die Struktur eines Produkts ändern Sie im Course Planner.
+Im Coaching Tool arbeiten Sie mit dem Ergebnis dieser Planung. Sie sehen die Durchführungen, in denen Sie Klassenlehrer:in, Betreuer:in oder Kursbesitzer:in sind. Die Struktur eines Produkts ändern Sie im Course Planner.
 
 [Zum Seitenanfang ^](#educational_products)
 
 ---
 
-## Wann erscheint der Eintrag "Bildungsprodukte"? {: #availability}
+## Wann erscheint der Button "Bildungsprodukte"? [:octicons-tag-16:{ title="ab Release 21.2.0 (OO-9652)" }](https://track.frentix.com/issue/OO-9652){:target="_blank"} {: #availability}
 
-Der Eintrag erscheint, wenn beide Bedingungen erfüllt sind:
+Der Button erscheint, wenn beide Bedingungen erfüllt sind:
 
 * Systemadministrator:innen haben das [Modul Course Planner](../../manual_admin/administration/Modules_Course_Planner.de.md) aktiviert.
-* Sie sind in mindestens einem Kurs Betreuer:in oder Besitzer:in.
+* Sie sind in mindestens einer Durchführung Klassenlehrer:in, Betreuer:in oder Kursbesitzer:in.
 
-Welche Bedingungen den Zugang zum Coaching Tool insgesamt steuern, zeigt der Abschnitt [Wann ist das Coaching Tool verfügbar?](../area_modules/Coaching/index.de.md#availability).
+Eine Rolle nur im Kurs genügt nicht. Auch eine Durchführung vom Typ [Einzelkurs](../area_modules/Course_Planner_Implementations.de.md#definition) zählt nicht; ihren Kurs finden Sie unter dem Button "Kurse".
+
+Welche Rolle welchen Button der Einstiegsseite öffnet, zeigt die Tabelle im Abschnitt [Wer sieht welchen Button?](../area_modules/Coaching/index.de.md#visibility). Welche Bedingungen den Zugang zum Coaching Tool insgesamt steuern, zeigt der Abschnitt [Wann ist das Coaching Tool verfügbar?](../area_modules/Coaching/index.de.md#availability).
 
 [Zum Seitenanfang ^](#educational_products)
 

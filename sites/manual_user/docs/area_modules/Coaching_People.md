@@ -1,9 +1,9 @@
 # Coaching - People {: #people}
 
-You see the people you coach in Coaching under the entry "People": the people from all courses you own or coach, and from your responsibilities as line manager or education manager, in one list. You find "Coaching" in the main navigation. From there you search for a person, write them an e-mail and open their detail view to see how far they have got in their courses. You open the list under:<br>
+You see the people you coach in Coaching under the button "People": the people from all courses you own or coach, and from your responsibilities as line manager or education manager, in one list. You find "Coaching" in the main navigation. From there you search for a person, write them an e-mail and open their detail view to see how far they have got in their courses. You open the list under:<br>
 `Coaching > People`
 
-![The entry People in the group People and courses on the Coaching entry page leads to the list of all people you coach](assets/coaching_people1_v3_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.12.09" }
+![The button People in the group People and courses on the Coaching entry page leads to the list of all people you coach](assets/coaching_people1_v3_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.12.09" }
 
 
 ![Marked scope buttons Participants and As line manager above the people list with courses, visits, progress and success status; which scope buttons appear depends on your roles](assets/coaching_people_who_v3_en.png){ class="shadow lightbox" title="People list in Coaching · 2026.12.09" }
@@ -25,7 +25,8 @@ Enter a name or a part of it and click "Search". OpenOlat opens the "People" lis
 
 ### Search form {: #search_form}
 
-Only administrators, learning resource managers and principals see the "Search form" link below the search field. It opens the user search, where you search by username and further account details. In these fields, too, the asterisk `*` stands for any number of characters.
+Only administrators, learning resource managers and principals see the "Search form" link below the search field, and only if the search field appears. The search field only appears together with the "People" button, see [Who sees which button?](Coaching/index.md#visibility). Administrators and learning resource managers without a further coaching role therefore see neither the search field nor the link. [:octicons-tag-16:{ title="from Release 21.2.0 (OO-9652)" }](https://track.frentix.com/issue/OO-9652){:target="_blank"}<br>
+The link opens the user search, where you search by username and further account details. In these fields, too, the asterisk `*` stands for any number of characters.
 
 ![Search form with fields from Username to Title, the checkbox Only active and the button Search](assets/coaching_user_search3_v2_en.png){ class="shadow lightbox" title="User search in Coaching · 2026.10.22" }
 
@@ -35,7 +36,7 @@ Only administrators, learning resource managers and principals see the "Search f
 
 ## WHOM does the list show? [:octicons-tag-16:{ title="from Release 20.0.0 (OO-8374)" }](https://track.frentix.com/issue/OO-8374){:target="_blank"} {: #people_who}
 
-The entry "People" in the Coaching Tool shows the list of the people you coach.
+The button "People" in the Coaching Tool shows the list of the people you coach. The section [Who sees which button?](Coaching/index.md#visibility) shows with which roles you see the button.
 
   * The list shows the participants from all coached courses. The [assessment tool](../learningresources/Assessment_tool_overview/index.md) of a course, in contrast, only shows the participants of this course.
   * Coaches only see the participants they coach.
@@ -196,7 +197,7 @@ Depending on the configuration, switches appear above the list. The first one, "
 
 Here you see in which groups the person is a member. The prerequisite is the right "View groups".
 
-### Calendar {: #tab_calendar}
+### Calendar [:octicons-tag-16:{ title="from Release 15.3 (OO-4683)" }](https://track.frentix.com/issue/OO-4683){:target="_blank"} {: #tab_calendar}
 
 Here you see at a glance when the person is scheduled. The calendar combines their personal calendar, the course calendars of the courses in which they are a participant, and the calendars of their groups with the tool Calendar. Which of these appear depends on which calendars system administrators have switched on in the [Core functions](../../manual_admin/administration/Core_functions/index.md#calendar_administration). An event from the event and absence management only appears if it is linked to a course and the course synchronises its events with the course calendar. The prerequisite for the tab is the right "View course calendar".
 
@@ -307,7 +308,7 @@ To do this, select the relevant person in the Coaching Tool. If the person has a
 
 At the top right of the expanded details, you decide on the membership with the buttons "Accept" and "Decline".
 
-Alternatively, use the link in the notification. If the Course Planner module and the offer type "Invoice" are switched on, the entry "Pending memberships" in the group "Oversight" of the Coaching entry page additionally leads to a list of all open memberships; its search field knows the asterisk `*` as a wildcard.
+Alternatively, use the link in the notification. If the Course Planner module and the offer type "Invoice" are switched on and you have the right "Pending course booking orders", the button "Pending memberships" in the group "Oversight" of the Coaching entry page additionally leads to a list of all open memberships; its search field knows the asterisk `*` as a wildcard.
 
 ![Path to the decision on a pending membership: link Go to confirmation in the notice, tab Bookings with the list Pending memberships and the buttons Accept and Decline in the expanded row, all marked](assets/coaching_people_line_manager4_v2_en.png){ class="shadow lightbox" title="Tab Bookings of a person in Coaching · 2026.10.26" }
 

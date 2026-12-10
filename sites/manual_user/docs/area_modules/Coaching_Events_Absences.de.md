@@ -1,12 +1,17 @@
 # Coaching - Termine und Absenzen {: #events}
 
-![Der Eintrag Termine / Absenzen in der Gruppe Steuerung der Einstiegsseite Coaching führt zur kursübergreifenden Termin- und Absenzenverwaltung](assets/coaching_events_absences1_v3_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.12.09" }
+![Der Button Termine / Absenzen in der Gruppe Steuerung der Einstiegsseite Coaching führt zur kursübergreifenden Termin- und Absenzenverwaltung](assets/coaching_events_absences1_v3_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.12.09" }
 
 !!! info "Voraussetzungen"
 
-    Dieses Werkzeug erscheint im Coaching, wenn Systemadministrator:innen das [Modul Termine / Absenzen](../../manual_admin/administration/Modules_Events_and_Absences.de.md) aktiviert haben und in mindestens einem Kurs die [Termin- und Absenzenverwaltung eingeschaltet](../learningresources/Course_Settings_Execution.de.md#config_event_and_absence_management) ist.
+    Den Button "Termine / Absenzen" sehen Sie, wenn Systemadministrator:innen das [Modul Termine / Absenzen](../../manual_admin/administration/Modules_Events_and_Absences.de.md) aktiviert haben und Sie eine dieser Rollen haben:
 
-Die anstehenden Termine der laufenden Woche sehen Sie schon auf der Einstiegsseite des Coachings im Widget "Termine". Über den Eintrag "Termine / Absenzen" in der Gruppe "Steuerung" der Einstiegsseite öffnen Sie die ganze Verwaltung mit den Tabs "Cockpit", "Termine", "Absenzen", "Meldungen", "Rekurse" und "Personensuche".
+    * Sie sind bei mindestens einem Termin als Dozent:in eingetragen.
+    * Sie sind in einer Durchführung Klassenlehrer:in, und das Modul Course Planner ist eingeschaltet.
+
+    Eine Rolle als Besitzer:in oder Betreuer:in eines Kurses genügt nicht. Alle Buttons im Vergleich zeigt der Abschnitt [Wer sieht welchen Button?](Coaching/index.de.md#visibility). [:octicons-tag-16:{ title="ab Release 21.2.0 (OO-9652)" }](https://track.frentix.com/issue/OO-9652){:target="_blank"}
+
+Sind Sie zugleich Besitzer:in, Betreuer:in oder Klassenlehrer:in, sehen Sie die anstehenden Termine der laufenden Woche schon auf der Einstiegsseite des Coachings im Widget "Termine". Über den Button "Termine / Absenzen" in der Gruppe "Steuerung" der Einstiegsseite öffnen Sie die ganze Verwaltung mit den Tabs "Cockpit", "Termine", "Absenzen", "Meldungen", "Rekurse" und "Personensuche".
 
 Hier sehen Sie die Termine und Absenzen über alle Kurse hinweg, für die Sie zuständig sind. Suchen Sie die Termine einer einzelnen Person, etwa als Linienvorgesetzte:r, finden Sie diese in der Detailansicht der Person im Tab [Termine & Abwesenheiten](Coaching_People.de.md#tab_lectures). Dort gelten eigene Voraussetzungen.
 

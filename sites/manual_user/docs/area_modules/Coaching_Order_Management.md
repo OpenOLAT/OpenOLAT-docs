@@ -1,11 +1,11 @@
 # Coaching - Order management {: #order_management}
 
 
-![The entry Order management in the group Administration on the Coaching entry page leads to the management of the correctors, their grading assignments and the open coach assignments](assets/coaching_order_management1_v2_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.12.09" }
+![The button Order management in the group Administration on the Coaching entry page leads to the management of the correctors, their grading assignments and the open coach assignments](assets/coaching_order_management1_v2_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.12.09" }
 
 If several people correct tests by hand, or if participants are distributed among coaches, the Order management keeps track of who still has what to do. The menu combines two areas: the correction workflow for the manual assessment of OpenOlat tests, and the open assignments of coaches to participants.
 
-The [Correction workflow](../learningresources/Test_correction_workflow.md) can be activated in the learning resource Test. You can then assign one or more people to a test as correctors. The two tabs of the correction workflow are seen by administrators, learning resource managers and owners of a test for which this option has been activated, provided the correction workflow is switched on in the system administration. The tab "Open assignments" has its own requirements, they are described in its section.
+The [Correction workflow](../learningresources/Test_correction_workflow.md) can be activated in the learning resource Test. You can then assign one or more people to a test as correctors. The two tabs of the correction workflow are seen by administrators, learning resource managers and owners of a test for which this option has been activated, provided the correction workflow is switched on in the system administration. The tab "Open assignments" has its own requirements, they are described in its section. The section [Who sees which button?](Coaching/index.md#visibility) shows who sees the "Order management" button on the entry page.
 
 [To the top of the page ^](#order_management)
 

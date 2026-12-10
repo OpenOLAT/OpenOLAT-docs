@@ -1,9 +1,9 @@
 # Coaching - Personen {: #people}
 
-Wen Sie betreuen, sehen Sie im Coaching unter dem Eintrag "Personen": die Personen aus allen Kursen, die Sie besitzen oder betreuen, und aus Ihren Zuständigkeiten als Linienvorgesetzte:r oder Ausbildungsverantwortliche:r, in einer Liste. "Coaching" finden Sie in der Hauptnavigation. Von dort suchen Sie eine Person, schreiben ihr eine E-Mail und öffnen ihre Detailansicht, um zu sehen, wie weit sie in ihren Kursen ist. Sie öffnen die Liste unter:<br>
+Wen Sie betreuen, sehen Sie im Coaching unter dem Button "Personen": die Personen aus allen Kursen, die Sie besitzen oder betreuen, und aus Ihren Zuständigkeiten als Linienvorgesetzte:r oder Ausbildungsverantwortliche:r, in einer Liste. "Coaching" finden Sie in der Hauptnavigation. Von dort suchen Sie eine Person, schreiben ihr eine E-Mail und öffnen ihre Detailansicht, um zu sehen, wie weit sie in ihren Kursen ist. Sie öffnen die Liste unter:<br>
 `Coaching > Personen`
 
-![Der Eintrag Personen in der Gruppe Personen und Kurse der Einstiegsseite Coaching führt zur Liste aller betreuten Personen](assets/coaching_people1_v3_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.12.09" }
+![Der Button Personen in der Gruppe Personen und Kurse der Einstiegsseite Coaching führt zur Liste aller betreuten Personen](assets/coaching_people1_v3_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.12.09" }
 
 
 ![Markierte Fokus-Buttons Teilnehmer:innen und Als Linienvorgesetzte:r über der Personenliste mit Kursen, Besuchen, Fortschritt und Erfolgsstatus; welche Buttons erscheinen, hängt von Ihrer Rolle ab](assets/coaching_people_who_v3_de.png){ class="shadow lightbox" title="Personenliste im Coaching · 2026.12.09" }
@@ -25,7 +25,8 @@ Geben Sie einen Namen oder einen Teil davon ein und klicken Sie auf "Suchen". Op
 
 ### Suchformular {: #search_form}
 
-Den Link "Suchformular" unter dem Suchfeld sehen nur Administrator:innen, Lernressourcenverwalter:innen und Principals. Er öffnet die Personensuche, in der Sie nach dem Anmeldenamen und weiteren Kontoangaben suchen. Auch in diesen Feldern steht der Stern `*` für beliebig viele Zeichen.
+Den Link "Suchformular" unter dem Suchfeld sehen nur Administrator:innen, Lernressourcenverwalter:innen und Principals, und nur, wenn das Suchfeld erscheint. Das Suchfeld erscheint nur zusammen mit dem Button "Personen", siehe [Wer sieht welchen Button?](Coaching/index.de.md#visibility). Administrator:innen und Lernressourcenverwalter:innen ohne weitere Coaching-Rolle sehen deshalb weder das Suchfeld noch den Link. [:octicons-tag-16:{ title="ab Release 21.2.0 (OO-9652)" }](https://track.frentix.com/issue/OO-9652){:target="_blank"}<br>
+Der Link öffnet die Personensuche, in der Sie nach dem Anmeldenamen und weiteren Kontoangaben suchen. Auch in diesen Feldern steht der Stern `*` für beliebig viele Zeichen.
 
 ![Suchformular mit Feldern von Anmeldename bis Titel, dem Häkchen Nur aktive und dem Button Suchen](assets/coaching_user_search3_v2_de.png){ class="shadow lightbox" title="Personensuche im Coaching · 2026.10.22" }
 
@@ -35,7 +36,7 @@ Den Link "Suchformular" unter dem Suchfeld sehen nur Administrator:innen, Lernre
 
 ## WEN zeigt die Liste? [:octicons-tag-16:{ title="ab Release 20.0.0 (OO-8374)" }](https://track.frentix.com/issue/OO-8374){:target="_blank"} {: #people_who}
 
-Der Eintrag "Personen" im Coaching Tool zeigt die Liste der Personen, die Sie betreuen.
+Der Button "Personen" im Coaching Tool zeigt die Liste der Personen, die Sie betreuen. Mit welchen Rollen Sie den Button sehen, zeigt der Abschnitt [Wer sieht welchen Button?](Coaching/index.de.md#visibility).
 
   * Die Liste zeigt die Teilnehmenden aus allen betreuten Kursen. Das [Bewertungswerkzeug](../learningresources/Assessment_tool_overview/index.de.md) eines Kurses zeigt dagegen nur die Teilnehmenden dieses Kurses.
   * Betreuer:innen sehen nur die von ihnen betreuten Teilnehmenden.
@@ -196,7 +197,7 @@ Je nach Konfiguration stehen über der Liste Umschalter. Der erste, "Buchungsauf
 
 Hier sehen Sie, in welchen Gruppen die Person Mitglied ist. Voraussetzung ist das Recht "Gruppen anzeigen".
 
-### Kalender {: #tab_calendar}
+### Kalender [:octicons-tag-16:{ title="ab Release 15.3 (OO-4683)" }](https://track.frentix.com/issue/OO-4683){:target="_blank"} {: #tab_calendar}
 
 Hier sehen Sie auf einen Blick, wann die Person verplant ist. Der Kalender führt ihren persönlichen Kalender, die Kurskalender der Kurse, in denen sie Teilnehmer:in ist, und die Kalender ihrer Gruppen mit dem Werkzeug Kalender zusammen. Welche davon erscheinen, hängt davon ab, welche Kalender Systemadministrator:innen in der [Core-Konfiguration](../../manual_admin/administration/Core_functions/index.de.md#calendar_administration) eingeschaltet haben. Ein Termin aus der Termin- und Absenzenverwaltung erscheint nur, wenn er an einem Kurs hängt und der Kurs seine Termine mit dem Kurskalender synchronisiert. Voraussetzung für den Tab ist das Recht "Kurskalender anzeigen".
 
@@ -307,7 +308,7 @@ Wählen Sie dazu im Coaching Tool die betreffende Person. Hat sie eine ausstehen
 
 Rechts oben in den aufgeklappten Details entscheiden Sie mit den Buttons "Akzeptieren" und "Ablehnen" über die Mitgliedschaft.
 
-Alternativ benutzen Sie den Link in der Benachrichtigung. Sind das Modul Course Planner und die Angebotsart "Rechnung" eingeschaltet, führt zusätzlich der Eintrag "Ausstehende Mitgliedschaften" in der Gruppe "Steuerung" der Einstiegsseite des Coachings zu einer Liste aller offenen Mitgliedschaften; ihr Suchfeld kennt den Stern `*` als Platzhalter.
+Alternativ benutzen Sie den Link in der Benachrichtigung. Sind das Modul Course Planner und die Angebotsart "Rechnung" eingeschaltet und haben Sie das Recht "Ausstehende Kursbuchungen", führt zusätzlich der Button "Ausstehende Mitgliedschaften" in der Gruppe "Steuerung" der Einstiegsseite des Coachings zu einer Liste aller offenen Mitgliedschaften; ihr Suchfeld kennt den Stern `*` als Platzhalter.
 
 ![Weg zur Entscheidung über eine ausstehende Mitgliedschaft: Link Zur Bestätigung gehen, Tab Buchungen mit Ausstehende Mitgliedschaften und die Buttons Akzeptieren und Ablehnen, alle markiert](assets/coaching_people_line_manager4_v2_de.png){ class="shadow lightbox" title="Tab Buchungen einer Person im Coaching · 2026.10.26" }
 

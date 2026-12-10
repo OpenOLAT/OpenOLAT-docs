@@ -12,20 +12,22 @@ Das Coaching Tool dient der kursübergreifenden Organisation und Verwaltung von 
 
 Mit dem Coaching Tool haben Kursbesitzer:innen, Kursbetreuer:innen, Gruppenbetreuer:innen, Ausbildungsverantwortliche und andere Berechtigte die Möglichkeit, alle ihnen zugewiesenen Kurs- oder Gruppenteilnehmenden auf einen Blick zu sehen und zu verwalten. Sie gelangen von diesen Übersichten dann schnell auf unterschiedlichen Wegen zum Bewertungswerkzeug für einzelne Teilnehmende.
 
-![Einstiegsseite Coaching, erweitert: Personen und Kurse führt zu den Betreuten, Steuerung zu den Werkzeugen, jeder Eintrag mit einem Satz zum Inhalt; darunter die Widgets Kurse und Termine](../assets/coaching_tools_v4_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.12.09" }
+![Einstiegsseite Coaching, erweitert: Personen und Kurse führt zu den Betreuten, Steuerung zu den Werkzeugen, jeder Button mit einem Satz zum Inhalt; darunter die Widgets Kurse und Termine](../assets/coaching_tools_v4_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.12.09" }
 
 ---
 
 
 ## Navigation der Einstiegsseite [:octicons-tag-16:{ title="ab Release 21.2 (OO-10039)" }](https://track.frentix.com/issue/OO-10039) {: #tools}
 
-Die Einstiegsseite des Coachings zeigt Ihnen auf einen Blick, wohin Sie für Ihre Betreuungsarbeit wechseln. Die Navigation ordnet die Einträge in die drei Gruppen "Personen und Kurse", "Steuerung" und "Administration". In der erweiterten Darstellung steht unter jedem Eintrag ein kurzer Satz, der sagt, was dahinter liegt. Bis Release 21.1 standen dieselben Ziele als Buttons in Bereichen: Was im Bereich "Coaching" stand, finden Sie jetzt unter "Personen und Kurse", was unter "Aufgaben" stand, unter "Steuerung". "Administration" heisst gleich wie bisher. Der Eintrag "Ausstehende Mitgliedschaften" hiess "Ausstehende Bestätigungen".
+Die Einstiegsseite des Coachings zeigt Ihnen auf einen Blick, wohin Sie für Ihre Betreuungsarbeit wechseln. Die Navigation ordnet die Buttons in die drei Gruppen "Personen und Kurse", "Steuerung" und "Administration". In der erweiterten Darstellung steht unter jedem Button ein kurzer Satz, der sagt, was dahinter liegt. Bis Release 21.1 standen dieselben Buttons in Bereichen: Was im Bereich "Coaching" stand, finden Sie jetzt unter "Personen und Kurse", was unter "Aufgaben" stand, unter "Steuerung". "Administration" heisst gleich wie bisher. Der Button "Ausstehende Mitgliedschaften" hiess "Ausstehende Bestätigungen".
 
-Sie sehen nur die Einträge, die zu Ihren Rollen und zu den eingeschalteten Modulen passen. Eine Gruppe ohne passenden Eintrag fehlt ganz. Deshalb sieht die Einstiegsseite bei Kolleg:innen mit anderen Rollen anders aus. Die Gruppe "Administration" erscheint zum Beispiel nur mit der entsprechenden Rolle, etwa als Administrator:in. Die Tabellen unten nennen alle Einträge.
+Sie sehen nur die Buttons, die zu Ihren Rollen und zu den eingeschalteten Modulen passen. Eine Gruppe ohne passenden Button fehlt ganz. Deshalb sieht die Einstiegsseite bei Kolleg:innen mit anderen Rollen anders aus. Die Gruppe "Administration" erscheint zum Beispiel nur mit der entsprechenden Rolle, etwa als Administrator:in oder als Besitzer:in eines Tests mit Korrektur-Workflow. Die Tabellen unten nennen alle Buttons; welche Rolle welchen Button öffnet, zeigt der Abschnitt [Wer sieht welchen Button?](#visibility).
+
+![Wer nur Kurse betreut, sieht eine kurze Navigation: Personen und Kurse, unter Steuerung nur Bewertungsaufträge und Reports, keine Administration; darunter nur das Widget Kurse](../assets/coaching_tools_coach_v1_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching einer Kursbetreuer:in · 2026.12.10" }
 
 **Personen und Kurse: die Personen, Kurse, Bildungsprodukte und Gruppen, die Sie betreuen**
 
-| Eintrag | Wozu |
+| Button | Wozu |
 |---|---|
 | [Personen](../Coaching_People.de.md) | Teilnehmende, die Sie betreuen, mit ihren Kursen und ihrer Detailansicht |
 | [Kurse](../Coaching_Courses.de.md) | Kurse, die Sie betreuen |
@@ -34,7 +36,7 @@ Sie sehen nur die Einträge, die zu Ihren Rollen und zu den eingeschalteten Modu
 
 **Steuerung: die Werkzeuge für die tägliche Betreuungsarbeit**
 
-| Eintrag | Wozu |
+| Button | Wozu |
 |---|---|
 | [Termine / Absenzen](../Coaching_Events_Absences.de.md) | Termine, Anwesenheiten und Absenzmeldungen über alle Kurse, für die Sie zuständig sind |
 | [Bewertungsaufträge](../Coaching_Assessment_Orders.de.md) | Bewertungen, die Ihnen zugewiesen sind |
@@ -43,20 +45,53 @@ Sie sehen nur die Einträge, die zu Ihren Rollen und zu den eingeschalteten Modu
 
 **Administration: die Verwaltung der Korrektor:innen und ihrer Aufträge**
 
-| Eintrag | Wozu |
+| Button | Wozu |
 |---|---|
 | [Auftragsverwaltung](../Coaching_Order_Management.de.md) | Korrektor:innen, ihre Korrekturaufträge und die offenen Zuweisungen von Betreuenden |
 
 Neben dem Titel "Coaching" steht über der Navigation das Suchfeld "Wen möchten Sie coachen?". Damit finden Sie eine betreute Person direkt: OpenOlat öffnet die Liste "Personen" gleich mit den Treffern, siehe [Personensuche](#user_search).
 
+### Wer sieht welchen Button? [:octicons-tag-16:{ title="ab Release 21.2.0 (OO-9652)" }](https://track.frentix.com/issue/OO-9652){:target="_blank"} {: #visibility}
+
+Welche Buttons und Widgets die Einstiegsseite zeigt, hängt von Ihren Rollen ab. Diese Regeln greifen erst, wenn Sie den Menüeintrag "Coaching" überhaupt sehen. Wann das der Fall ist, beschreibt der Abschnitt [Wann ist das Coaching Tool verfügbar?](#availability).
+
+Die Rollen, die einen Button öffnen, stammen aus vier Familien:
+
+* **Kursrollen**: Sie sind Besitzer:in oder Betreuer:in eines Kurses oder einer anderen Lernressource. Als Betreuer:in zählen Sie auch, wenn Sie den Kurs über eine Gruppe oder eine [Durchführung](../Course_Planner_Implementations.de.md#definition) betreuen. Besitzer:innen zählen in jedem Status von "Vorbereitung" bis "Beendet", Betreuer:innen ab "Freigabe Betreuer:innen" bis "Beendet".
+* **Rollen im Course Planner**: Sie sind Klassenlehrer:in, Betreuer:in oder Kursbesitzer:in einer Durchführung im [Course Planner](../Course_Planner/index.de.md), dem Bereich für die Planung von Bildungsprodukten. Diese Rollen zählen nur, wenn das Modul Course Planner eingeschaltet ist.
+* **Organisationsrollen**: Sie sind [Linienvorgesetzte:r oder Ausbildungsverantwortliche:r](../../basic_concepts/Roles/index.de.md#org), oder Sie haben eine Rolle aus einer [Personenbeziehung](../../basic_concepts/Roles/index.de.md#relations), zum Beispiel als Mentor:in. Dazu gehören auch die administrativen Rollen Administrator:in, Lernressourcenverwalter:in und Principal.
+* **Weitere Rollen**: Sie sind Dozent:in eines Termins, Korrektor:in eines Tests oder Besitzer:in eines Tests mit Korrektur-Workflow.
+
+Es genügt eine Rolle, die die Bedingung eines Buttons erfüllt. Sie können mehrere Rollen zugleich haben, etwa in einem Kurs Betreuer:in und in Ihrer Organisation Linienvorgesetzte:r. Dann sehen Sie die Buttons aller Ihrer Rollen zusammen. Was die einzelnen Rollen bedeuten, beschreibt [Rollen und Rechte](../../basic_concepts/Roles/index.de.md); welche Personen Sie in welcher Rolle betreuen, beschreibt [Coaching - Personen](../Coaching_People.de.md#people_who).
+
+![Buttons und Widgets gegen die Rollen: Bildungsprodukte nur mit einer Rolle in einer Durchführung, Ausstehende Mitgliedschaften nur mit Organisationsrolle und Recht](../assets/coaching_visibility_buttons_v1_de.svg){ class="shadow lightbox" title="Wer welchen Button und welches Widget sieht · 2026.12.10" }
+
+| Button | Wer sieht ihn | Zusätzliche Bedingung |
+|---|---|---|
+| "Personen" | Sie sehen ihn als Besitzer:in, Betreuer:in oder Klassenlehrer:in, als Linienvorgesetzte:r oder Ausbildungsverantwortliche:r, mit einer Rolle aus einer Personenbeziehung oder als Principal. Administrator:innen und Lernressourcenverwalter:innen ohne eine dieser Rollen sehen ihn nicht. | Das Suchfeld "Wen möchten Sie coachen?" erscheint nur zusammen mit diesem Button. |
+| "Kurse" | Sie sehen ihn als Besitzer:in, Betreuer:in oder Klassenlehrer:in. Als Linienvorgesetzte:r oder Ausbildungsverantwortliche:r allein erscheint er nicht; Ihre Personen finden Sie dann unter "Personen". | keine |
+| "Bildungsprodukte" | Sie sehen ihn als Klassenlehrer:in, Betreuer:in oder Kursbesitzer:in einer Durchführung. Eine Rolle nur im Kurs genügt nicht. | Modul Course Planner eingeschaltet. Durchführungen vom Typ Einzelkurs zählen nicht. |
+| "Gruppen" | Sie sehen ihn als Betreuer:in einer Gruppe, die mit einem Kurs verknüpft ist, und als Besitzer:in eines Kurses, mit dem eine Gruppe verknüpft ist. | Die Liste dahinter zeigt nur Gruppen mit Teilnehmenden, siehe [Coaching - Gruppen](../Coaching_Groups.de.md). |
+| "Termine / Absenzen" | Sie sehen ihn als Dozent:in eines Termins oder als Klassenlehrer:in. | Modul Termine / Absenzen eingeschaltet. |
+| "Bewertungsaufträge" | Sie sehen ihn als Besitzer:in oder Betreuer:in und als Korrektor:in eines Tests. | Bei Korrektor:innen muss der Korrektur-Workflow systemweit eingeschaltet sein. |
+| "Ausstehende Mitgliedschaften" | Sie sehen ihn als Linienvorgesetzte:r, als Ausbildungsverantwortliche:r oder mit einer Rolle aus einer Personenbeziehung, jeweils nur mit dem Recht "Ausstehende Kursbuchungen". | Modul Course Planner und Angebotsart "Rechnung" eingeschaltet. |
+| "Reports" | Sie sehen ihn als Besitzer:in, Betreuer:in oder Klassenlehrer:in. Linienvorgesetzte, Ausbildungsverantwortliche und Rollen aus einer Personenbeziehung brauchen dafür das Recht "Absenzen-Report" oder "Buchungsaufträge-Report". | keine |
+| "Auftragsverwaltung" | Sie sehen ihn als Administrator:in, Lernressourcenverwalter:in oder Principal und als Besitzer:in eines Tests mit eingeschaltetem Korrektur-Workflow. | Bei Besitzer:innen eines Tests muss der Korrektur-Workflow systemweit eingeschaltet sein. |
+| Widget "Kurse" | Sie sehen es als Besitzer:in, Betreuer:in oder Klassenlehrer:in. | keine |
+| Widget "Termine" | Sie sehen es als Dozent:in eines Termins, wenn Sie zugleich Besitzer:in, Betreuer:in oder Klassenlehrer:in sind. | Modul Termine / Absenzen eingeschaltet. |
+
+Die Rechte der Linienvorgesetzten und Ausbildungsverantwortlichen gelten nur für die Organisationen, in denen sie diese Rolle haben. Welche Rechte es gibt, beschreibt [Die Rechte im Einzelnen](../../../manual_admin/administration/Modules_Organisations.de.md#rights_linemanager). Rollen aus einer Personenbeziehung erhalten ihre Rechte mit der Rolle, siehe [Modul Rolle Person zu Person](../../../manual_admin/administration/Modules_Role_User_To_User.de.md).
+
+Einen fehlenden Button können Sie nicht selbst einblenden. Er erscheint, sobald Sie eine passende Rolle erhalten, etwa wenn Sie jemand in einem Kurs als Betreuer:in einträgt. Widgets dagegen blenden Sie über [Übersicht anpassen](#overview_customize) selbst aus und wieder ein.
+
 ### Darstellung erweitern oder reduzieren {: #tools_display}
 
-Die Sätze unter den Einträgen helfen, solange Sie die Einstiegsseite kennenlernen. Kennen Sie die Einträge, reduzieren Sie die Navigation auf eine kompakte Liste mit Symbol und Titel; die Gruppenüberschriften bleiben. Die Widgets rücken dann weiter nach oben.<br>
+Die Sätze unter den Buttons helfen, solange Sie die Einstiegsseite kennenlernen. Kennen Sie die Buttons, reduzieren Sie die Navigation auf eine kompakte Liste mit Symbol und Titel; die Gruppenüberschriften bleiben. Die Widgets rücken dann weiter nach oben.<br>
 Der Button "Reduzieren" am unteren Rand der Navigation wechselt in die kompakte Darstellung, der Button "Erweitern" holt die Sätze zurück. OpenOlat merkt sich Ihre Wahl für diese Einstiegsseite, auch für die nächste Anmeldung. Die Einstiegsseite des Course Planners merkt sich ihre Darstellung getrennt davon.
 
-![Markierte Navigation in der reduzierten Darstellung: die Einträge stehen als kurze Liste unter den Gruppen Personen und Kurse und Steuerung, der Button Erweitern blendet die Beschreibungen wieder ein](../assets/coaching_tools_collapsed_v1_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching, reduzierte Darstellung · 2026.12.09" }
+![Markierte Navigation in der reduzierten Darstellung: die Buttons stehen als kurze Liste unter den Gruppen Personen und Kurse und Steuerung, der Button Erweitern blendet die Beschreibungen wieder ein](../assets/coaching_tools_collapsed_v1_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching, reduzierte Darstellung · 2026.12.09" }
 
-Auf einem schmalen Bildschirm, etwa auf dem Handy, steht an der Stelle der Navigation der Button "Menü". Er klappt die Einträge als Liste auf, ohne Gruppentitel und ohne Sätze. Den Button "Reduzieren" gibt es dort nicht.
+Auf einem schmalen Bildschirm, etwa auf dem Handy, steht an der Stelle der Navigation der Button "Menü". Er klappt die Buttons als Liste auf, ohne Gruppentitel und ohne Sätze. Den Button "Reduzieren" gibt es dort nicht.
 
 [Zum Seitenanfang ^](#coaching)
 
@@ -71,14 +106,15 @@ Der Eintrag "Coaching" erscheint, sobald mindestens einer dieser Punkte auf Sie 
 * **Betreuung im Kurs**: Sie sind Betreuer:in in einem Kurs mit dem Status "Freigabe Betreuer:innen", "Veröffentlicht" oder "Beendet".
 * **Besitz einer Lernressource**: Sie sind Besitzer:in eines Kurses oder einer anderen Lernressource. Der Status spielt keine Rolle, ausgenommen sind nur Lernressourcen im Papierkorb.
 * **Organisationsrolle**: Sie sind Linienvorgesetzte:r oder Ausbildungsverantwortliche:r, und das Modul Organisationen ist eingeschaltet.
-* **Termine**: Sie sind bei einem Termin als Dozent:in eingetragen oder in einer Durchführung des Course Planner Klassenlehrer:in, und das Modul Termine und Absenzen ist eingeschaltet.
+* **Termine**: Sie sind bei einem Termin als Dozent:in eingetragen, und das Modul Termine / Absenzen ist eingeschaltet.
+* **Course Planner**: Sie sind in einer Durchführung Klassenlehrer:in, und das Modul Course Planner ist eingeschaltet.
 * **Personenbeziehung**: Ihnen ist über eine Personenbeziehung eine andere Person zugeordnet, zum Beispiel als Mentor:in.
 * **Korrektur-Workflow**: Sie sind bei einem Test als Korrektor:in eingetragen, und der Korrektur-Workflow ist systemweit eingeschaltet.
 * **Administrative Rolle**: Sie sind Administrator:in, Principal, Lernressourcenverwalter:in oder Absenzenverwalter:in.
 
 Gäste sehen den Eintrag nie. Wer in Kursen nur Teilnehmer:in ist, sieht ihn ebenfalls nicht.
 
-Welche Einträge die Einstiegsseite Ihnen danach zeigt, beschreibt der Abschnitt [Navigation der Einstiegsseite](#tools).
+Dieser Abschnitt entscheidet, ob Sie das Coaching überhaupt sehen. Welche Buttons die Einstiegsseite Ihnen danach zeigt, beschreibt der Abschnitt [Wer sieht welchen Button?](#visibility).
 
 
 [Zum Seitenanfang ^](#coaching)
@@ -117,7 +153,7 @@ Im Coaching Tool sehen Sie oft eine Liste der Personen, die Sie betreuen. Betreu
 
 ## Personensuche {: #user_search}
 
-Suchen Sie eine bestimmte Person, die Sie betreuen, geben Sie ihren Namen im Suchfeld neben dem Titel der Einstiegsseite ein. OpenOlat öffnet die Liste "Personen" direkt mit den Treffern. Administrator:innen, Lernressourcenverwalter:innen und Principals suchen über den Link "Suchformular" zusätzlich nach dem Anmeldenamen und weiteren Kontoangaben. Wie die Suche funktioniert, beschreibt der Abschnitt [Personen suchen](../Coaching_People.de.md#user_search).
+Suchen Sie eine bestimmte Person, die Sie betreuen, geben Sie ihren Namen im Suchfeld neben dem Titel der Einstiegsseite ein. OpenOlat öffnet die Liste "Personen" direkt mit den Treffern. Das Suchfeld erscheint nur, wenn Sie auch den Button "Personen" sehen, siehe [Wer sieht welchen Button?](#visibility). Administrator:innen, Lernressourcenverwalter:innen und Principals suchen über den Link "Suchformular" unter dem Suchfeld zusätzlich nach dem Anmeldenamen und weiteren Kontoangaben. Administrator:innen und Lernressourcenverwalter:innen ohne weitere Coaching-Rolle sehen weder das Suchfeld noch den Link. Wie die Suche funktioniert, beschreibt der Abschnitt [Personen suchen](../Coaching_People.de.md#user_search).
 
 [Zum Seitenanfang ^](#coaching)
 
@@ -125,7 +161,7 @@ Suchen Sie eine bestimmte Person, die Sie betreuen, geben Sie ihren Namen im Suc
 
 ## Widgets {: #widgets}
 
-Unter der Navigation folgen die Widgets. Sie zeigen Termine und Kurse auf einen Blick, ohne dass Sie ein Werkzeug öffnen. Haben Sie die Navigation reduziert, stehen sie weiter oben.
+Unter der Navigation folgen die Widgets. Sie zeigen Termine und Kurse auf einen Blick, ohne dass Sie ein Werkzeug öffnen. Haben Sie die Navigation reduziert, stehen sie weiter oben. Welche Rolle welches Widget öffnet, zeigt die Tabelle im Abschnitt [Wer sieht welchen Button?](#visibility).
 
 ---
 
@@ -139,7 +175,7 @@ Angezeigt werden nur Termine, bei denen Sie selbst als Dozent:in eingetragen sin
 
     Das gleichnamige Widget "Termine" im Course Planner wählt die Termine anders aus: dort erscheinen Termine aus Bildungsprodukten, für die Sie als Administrator:in, Absenzenverwalter:in, Besitzer:in oder Betreuer:in zuständig sind. Siehe [Course Planner: Dashboard](../Course_Planner_Dashboard.de.md#widget_events).
 
-Das Widget erscheint nur, wenn das Modul Termine und Absenzen systemweit eingeschaltet ist.
+Das Widget erscheint nur, wenn das Modul Termine / Absenzen systemweit eingeschaltet ist.
 
 #### Kopfbereich und Tagesanzeige [:octicons-tag-16:{ title="ab Release 21.2 (OO-9950)" }](https://track.frentix.com/issue/OO-9950)
 
@@ -182,7 +218,7 @@ Haben vergangene Termine, bei denen Sie Dozent:in sind, eine Anwesenheitskontrol
 
 ### Das Kurs-Widget [:octicons-tag-16:{ title="ab Release 20.2 (OO-8863)" }](https://track.frentix.com/issue/OO-8863) {: #widget_courses}
 
-Das Widget "Kurse" zeigt die Kurse, in denen Sie Betreuer:in, Besitzer:in oder Klassenlehrer:in sind. Klassenlehrer:innen betreuen die Teilnehmenden einer Durchführung im Course Planner über alle ihre Kurse. Das Widget erscheint, sobald Sie eine dieser Rollen haben, und zeigt dieselben Kurse wie die Kursliste unter dem Eintrag [Kurse](../Coaching_Courses.de.md) der Navigation; nur die Karte "Relevant" zählt anders, siehe unten. Fehlt das Widget trotzdem, haben Sie es vielleicht über [Übersicht anpassen](#overview_customize) ausgeblendet. [:octicons-tag-16:{ title="ab Release 21.2 (OO-9946)" }](https://track.frentix.com/issue/OO-9946)
+Das Widget "Kurse" zeigt die Kurse, in denen Sie Betreuer:in, Besitzer:in oder Klassenlehrer:in sind. Klassenlehrer:innen betreuen die Teilnehmenden einer Durchführung im Course Planner über alle ihre Kurse. Das Widget erscheint, sobald Sie eine dieser Rollen haben, und zeigt dieselben Kurse wie die Kursliste unter dem Button [Kurse](../Coaching_Courses.de.md) der Navigation; nur die Karte "Relevant" zählt anders, siehe unten. Fehlt das Widget trotzdem, haben Sie es vielleicht über [Übersicht anpassen](#overview_customize) ausgeblendet. [:octicons-tag-16:{ title="ab Release 21.2 (OO-9946)" }](https://track.frentix.com/issue/OO-9946)
 
 ![Markiertes Widget Kurse mit den Kennzahlen Relevant, Favoriten, Veröffentlicht und Freigabe Betreuer:innen, darunter die betreuten Kurse mit der Zahl der Teilnehmenden und der Button Alle anzeigen](../assets/coaching_widget_courses_v4_de.png){ class="shadow lightbox" title="Widgets auf der Einstiegsseite Coaching · 2026.12.09" }
 
@@ -218,6 +254,7 @@ Unterhalb der Widgets steht der Button "Übersicht anpassen". Damit ordnen Sie d
 ## Weiterführende Informationen {: #further_information}
 
 **Weiterführend**<br>
+[Rollen und Rechte >](../../basic_concepts/Roles/index.de.md)<br>
 [Übersichtsseiten und Widgets >](../../basic_concepts/Dashboard_Concept.de.md)<br>
 [Course Planner: Dashboard >](../Course_Planner_Dashboard.de.md)<br>
 [Modul Termine / Absenzen >](../../../manual_admin/administration/Modules_Events_and_Absences.de.md)

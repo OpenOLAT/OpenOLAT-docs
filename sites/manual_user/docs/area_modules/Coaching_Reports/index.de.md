@@ -13,8 +13,9 @@ Die Reportvorlagen der Kategorie "Zertifikate" stehen folgenden Rollen zur Verf�
 
 Der Report enthält die Zertifikatsdaten der Personen, für die Sie in dieser Rolle zuständig sind.
 
-!!! note "Sie sehen den Eintrag Reports nicht?"
-    Den Eintrag "Reports" zeigt das Coaching Tool Betreuer:innen von Kursen, Besitzer:innen von Lernressourcen, Linienvorgesetzten und Ausbildungsverantwortlichen. Wann der Eintrag "Coaching" im Hauptmenü erscheint, beschreibt die Seite [Coaching - Übersicht](../Coaching/index.de.md#availability). Wie Rollen vergeben werden, zeigt die Seite [Rollen zuweisen](../../basic_concepts/Assign_Roles.de.md).
+!!! note "Sie sehen den Button Reports nicht?"
+    Den Button "Reports" zeigt das Coaching Tool Besitzer:innen und Betreuer:innen von Kursen und anderen Lernressourcen sowie Klassenlehrer:innen. Linienvorgesetzte, Ausbildungsverantwortliche und Rollen aus einer Personenbeziehung sehen ihn nur mit dem Recht "Absenzen-Report" oder "Buchungsaufträge-Report". Ohne eines dieser Rechte fehlt ihnen der Button und damit auch der Weg zu den Vorlagen der Kategorie "Zertifikate". Alle Buttons im Vergleich zeigt der Abschnitt [Wer sieht welchen Button?](../Coaching/index.de.md#visibility). [:octicons-tag-16:{ title="ab Release 21.2.0 (OO-9652)" }](https://track.frentix.com/issue/OO-9652){:target="_blank"}<br>
+    Wann der Eintrag "Coaching" im Hauptmenü erscheint, beschreibt die Seite [Coaching - Übersicht](../Coaching/index.de.md#availability). Wie Rollen vergeben werden, zeigt die Seite [Rollen zuweisen](../../basic_concepts/Assign_Roles.de.md).
 
 [Zum Seitenanfang ^](#reports)
 
@@ -22,12 +23,12 @@ Der Report enthält die Zertifikatsdaten der Personen, für die Sie in dieser Ro
 
 ## So erstellen Sie einen Excel-Report [:octicons-tag-16:{ title="ab Release 20.0 (OO-8368)" }](https://track.frentix.com/issue/OO-8368) {: #create_report}
 
-1. Öffnen Sie im Hauptmenü `Coaching > Reports`. Der Eintrag "Reports" steht auf der Einstiegsseite in der Gruppe "Steuerung".
+1. Öffnen Sie im Hauptmenü `Coaching > Reports`. Der Button "Reports" steht auf der Einstiegsseite in der Gruppe "Steuerung".
 2. Klicken Sie in der Tabelle "Reportvorlagen" bei der gewünschten Vorlage auf das Symbol "Report generieren" in der Spalte "Ausführen".
 3. OpenOlat erzeugt den Report als Excel-Datei (.xlsx) und listet ihn im Abschnitt "Exportverlauf" auf.
 4. Klicken Sie beim erzeugten Report auf "Herunterladen".
 
-![Der Eintrag Reports in der Gruppe Steuerung der Einstiegsseite Coaching öffnet die Reportvorlagen](../assets/coaching_reports1_v3_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.12.09" }
+![Der Button Reports in der Gruppe Steuerung der Einstiegsseite Coaching öffnet die Reportvorlagen](../assets/coaching_reports1_v3_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.12.09" }
 
 [Zum Seitenanfang ^](#reports)
 

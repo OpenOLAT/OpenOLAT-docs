@@ -1,14 +1,14 @@
 # Coaching - Gruppen {: #groups}
 
 
-![Der Eintrag Gruppen in der Gruppe Personen und Kurse der Einstiegsseite Coaching führt zur Liste Ihrer betreuten Gruppen](assets/coaching_groups1_v2_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.12.09" }
+![Der Button Gruppen in der Gruppe Personen und Kurse der Einstiegsseite Coaching führt zur Liste Ihrer betreuten Gruppen](assets/coaching_groups1_v2_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.12.09" }
 
 ![Markierte Gruppenliste: je Gruppe die Spalten Name, #Kurs, #Teilnehmer:innen, Eingeloggt mit Ampelfarbe, Bestanden als Balken und ø Punkte](assets/coaching_groups2_v2_de.png){ class="shadow lightbox" title="Gruppenliste im Coaching · 2026.12.09" }
 
 
 ## WEN zeigt die Liste? {: #groups_who}
 
-Der Eintrag "Gruppen" zeigt die Liste aller von Ihnen betreuten Gruppen, also Gruppen in Kursen, die Sie betreuen.
+Der Button "Gruppen" erscheint, wenn Sie Betreuer:in einer Gruppe sind, die mit einem Kurs verknüpft ist, oder Besitzer:in eines Kurses, mit dem eine Gruppe verknüpft ist. Die Liste zeigt die Gruppen, die Sie betreuen, und als Kursbesitzer:in die Gruppen Ihrer Kurse. Sie zeigt nur Gruppen, in denen Teilnehmende eingetragen sind. Hat keine dieser Gruppen Teilnehmende, bleibt die Liste leer, obwohl der Button erscheint. Mit welchen Rollen Sie die übrigen Buttons sehen, zeigt der Abschnitt [Wer sieht welchen Button?](Coaching/index.de.md#visibility). [:octicons-tag-16:{ title="ab Release 21.2.0 (OO-9652)" }](https://track.frentix.com/issue/OO-9652){:target="_blank"}
 
 Im Unterschied zur Personen- und Kursübersicht erscheinen in der Gruppenübersicht nur die OpenOlat-Benutzer:innen, die in einer der kursbezogenen Gruppen eingetragen sind.
 
