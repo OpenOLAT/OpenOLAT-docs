@@ -56,7 +56,7 @@ If you are looking for the courses you visited last, choose "Most used". Besides
 
 As long as you do not choose another criterion, the list is sorted by "Title". OpenOlat remembers your choice for your next visit to the list.
 
-[Authoring](Authoring/index.md#sort_columns) offers the same three criteria in the sort button; there, too, the title applies as long as you do not choose another criterion. The widget "Courses" on the [Coaching overview](Coaching/index.md#widget_courses) always orders its courses by relevance. You sort the list "In preparation" in the table view via the column titles.
+[Authoring](Authoring/index.md#sort_columns) offers the same three criteria in the sort button; there, too, the title applies as long as you do not choose another criterion. The widget "Courses" on the [Coaching entry page](Coaching/Widgets.md#widget_courses) always orders its courses by relevance. You sort the list "In preparation" in the table view via the column titles.
 
 ![Which course list offers which sorting and how it is sorted when opened](assets/courses_sort_per_list_v1_de.svg){ class="shadow lightbox" title="Sorting per course list · 2026.12.10" }
 
@@ -111,7 +111,7 @@ You sort this list in the table view via the column titles, for example "Title o
 [Working with tables >](../basic_concepts/Table_Concept.md)<br>
 [Module Time periods >](../../manual_admin/administration/Modules_Time_Period.md)<br>
 [Authoring - Overview >](../area_modules/Authoring/index.md)<br>
-[Coaching - Overview >](../area_modules/Coaching/index.md)<br>
+[Coaching - Widgets >](../area_modules/Coaching/Widgets.md)<br>
 [Course Planner: Overview >](../area_modules/Course_Planner/index.md)<br>
 [Module Course Planner >](../../manual_admin/administration/Modules_Course_Planner.md)<br>
 [Coaching - Educational products >](../area_modules/Coaching_Educational_Products.md)

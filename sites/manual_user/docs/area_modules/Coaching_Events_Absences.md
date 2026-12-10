@@ -9,7 +9,7 @@
     * You are entered as a teacher for at least one event.
     * You are a master coach in an implementation, and the Course Planner module is switched on.
 
-    A role as owner or coach of a course is not enough. The section [Who sees which button?](Coaching/index.md#visibility) compares all buttons. [:octicons-tag-16:{ title="from Release 21.2.0 (OO-9652)" }](https://track.frentix.com/issue/OO-9652){:target="_blank"}
+    A role as owner or coach of a course is not enough. The section [Who sees which button?](Coaching/Who_Sees_What.md#visibility) compares all buttons. [:octicons-tag-16:{ title="from Release 21.2.0 (OO-9652)" }](https://track.frentix.com/issue/OO-9652){:target="_blank"}
 
 If you are also an owner, coach or master coach, you already see the upcoming events of the current week on the Coaching entry page in the "Events" widget. The button "Events / Absences" in the group "Oversight" of the entry page opens the complete management with the tabs "Cockpit", "Events", "Absences", "Notices", "Appeals" and "User search".
 
@@ -156,6 +156,7 @@ With the link "Search by participants" you return to the person search. In the s
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Coaching - Who sees what? >](Coaching/Who_Sees_What.md)<br>
 [Module Events / Absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
 [Course Settings - Tab Execution >](../learningresources/Course_Settings_Execution.md)<br>
 [Coaching - People >](Coaching_People/index.md)<br>

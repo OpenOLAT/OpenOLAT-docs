@@ -32,7 +32,7 @@ Der Button erscheint, wenn beide Bedingungen erfüllt sind:
 
 Eine Rolle nur im Kurs genügt nicht. Auch eine Durchführung vom Typ [Einzelkurs](../area_modules/Course_Planner_Implementations.de.md#definition) zählt nicht; ihren Kurs finden Sie unter dem Button "Kurse".
 
-Welche Rolle welchen Button der Einstiegsseite öffnet, zeigt die Tabelle im Abschnitt [Wer sieht welchen Button?](../area_modules/Coaching/index.de.md#visibility). Welche Bedingungen den Zugang zum Coaching Tool insgesamt steuern, zeigt der Abschnitt [Wann ist das Coaching Tool verfügbar?](../area_modules/Coaching/index.de.md#availability).
+Welche Rolle welchen Button der Einstiegsseite öffnet, zeigt die Tabelle im Abschnitt [Wer sieht welchen Button?](../area_modules/Coaching/Who_Sees_What.de.md#visibility). Welche Bedingungen den Zugang zum Coaching insgesamt steuern, zeigt der Abschnitt [Wann ist Coaching verfügbar?](../area_modules/Coaching/Who_Sees_What.de.md#availability).
 
 [Zum Seitenanfang ^](#educational_products)
 
@@ -125,7 +125,7 @@ Wo ein Teil im Tab "In Vorbereitung" landet, hängt davon ab, was in der Zeile s
 [Course Planner: Produkte >](../../manual_user/area_modules/Course_Planner_Products.de.md)<br>
 [Course Planner: Durchführungen >](../../manual_user/area_modules/Course_Planner_Implementations.de.md)<br>
 [Modul Course Planner >](../../manual_admin/administration/Modules_Course_Planner.de.md)<br>
-[Coaching: Übersicht >](../../manual_user/area_modules/Coaching/index.de.md)<br>
+[Coaching - Wer sieht was? >](Coaching/Who_Sees_What.de.md)<br>
 [Mit Tabellen arbeiten >](../basic_concepts/Table_Concept.de.md)<br>
 [Kontoeinstellungen verwalten >](../../manual_admin/usermanagement/Configure_User.de.md)<br>
 [Toolbar: Infoseite >](../learningresources/Info_page.de.md)

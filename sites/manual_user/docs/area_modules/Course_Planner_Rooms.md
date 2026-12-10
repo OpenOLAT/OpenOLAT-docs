@@ -75,13 +75,13 @@ The window is available in every calendar view of the "Rooms" area: in the room 
 
 ### Warnings {: #warnings}
 
-You can tell from a booking whether room and event match.
+A warning shows you that something is wrong with the room of a booking. There are three warnings:
 
-In the table, a warning triangle in the "Warnings" column at the start of the row points this out. In the calendar, the calendar entry carries a warning triangle in addition to the colour of its building. There are three warnings:
+* "The room "..." is double-booked during this period!": Two bookings of the same room overlap in time.
+* "There aren't enough seats!": The event has more participants than all rooms booked for it have seats together.
+* "The room "..." is inactive!": The booked room is set to inactive in the system administration.
 
-* "The room "..." is double-booked during this period!" if two bookings of the same room overlap.
-* "There aren't enough seats!" if the number of participants exceeds the number of seats.
-* "The room "..." is inactive!" if the booked room is set to inactive.
+You recognise a booking with a warning by the warning triangle. In the table, it is at the start of the row, and the row is highlighted in colour. The column itself shows a warning triangle in its header; when you point at it with the mouse, its name "Warnings" appears. A click on the warning triangle of a row shows the warnings of this booking. In the calendar, the calendar entry carries the warning triangle before the time, in addition to the colour of its building; the table shows which warning it is. The tab "With warnings" above the table shows only the bookings with a warning, also in the calendar.
 
 [To the top of the page ^](#course_planner_rooms)
 

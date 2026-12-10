@@ -33,7 +33,7 @@ Geben Sie einen Namen oder einen Teil davon ein und klicken Sie auf "Suchen". Op
 
 ### Suchformular {: #search_form}
 
-Den Link "Suchformular" unter dem Suchfeld sehen nur Administrator:innen, Lernressourcenverwalter:innen und Principals, und nur, wenn das Suchfeld erscheint. Das Suchfeld erscheint nur zusammen mit dem Button "Personen", siehe [Wer sieht welchen Button?](../Coaching/index.de.md#visibility). Administrator:innen und Lernressourcenverwalter:innen ohne weitere Coaching-Rolle sehen deshalb weder das Suchfeld noch den Link. [:octicons-tag-16:{ title="ab Release 21.2.0 (OO-9652)" }](https://track.frentix.com/issue/OO-9652){:target="_blank"}<br>
+Den Link "Suchformular" unter dem Suchfeld sehen nur Administrator:innen, Lernressourcenverwalter:innen und Principals, und nur, wenn das Suchfeld erscheint. Das Suchfeld erscheint nur zusammen mit dem Button "Personen", siehe [Wer sieht welchen Button?](../Coaching/Who_Sees_What.de.md#visibility). Administrator:innen und Lernressourcenverwalter:innen ohne weitere Coaching-Rolle sehen deshalb weder das Suchfeld noch den Link. [:octicons-tag-16:{ title="ab Release 21.2.0 (OO-9652)" }](https://track.frentix.com/issue/OO-9652){:target="_blank"}<br>
 Der Link öffnet die Personensuche, in der Sie nach dem Anmeldenamen und weiteren Kontoangaben suchen. Auch in diesen Feldern steht der Stern `*` für beliebig viele Zeichen.
 
 ![Suchformular mit Feldern von Anmeldename bis Titel, dem Häkchen Nur aktive und dem Button Suchen](../assets/coaching_user_search3_v2_de.png){ class="shadow lightbox" title="Personensuche im Coaching · 2026.10.22" }
@@ -44,7 +44,7 @@ Der Link öffnet die Personensuche, in der Sie nach dem Anmeldenamen und weitere
 
 ## WEN zeigt die Liste? [:octicons-tag-16:{ title="ab Release 20.0.0 (OO-8374)" }](https://track.frentix.com/issue/OO-8374){:target="_blank"} {: #people_who}
 
-Der Button "Personen" im Coaching zeigt die Liste der Personen, die Sie betreuen. Mit welchen Rollen Sie den Button sehen, zeigt der Abschnitt [Wer sieht welchen Button?](../Coaching/index.de.md#visibility).
+Der Button "Personen" im Coaching zeigt die Liste der Personen, die Sie betreuen. Mit welchen Rollen Sie den Button sehen, zeigt der Abschnitt [Wer sieht welchen Button?](../Coaching/Who_Sees_What.de.md#visibility).
 
   * Die Liste zeigt die Teilnehmenden aus allen betreuten Kursen. Das [Bewertungswerkzeug](../../learningresources/Assessment_tool_overview/index.de.md) eines Kurses zeigt dagegen nur die Teilnehmenden dieses Kurses.
   * Betreuer:innen sehen nur die von ihnen betreuten Teilnehmenden.

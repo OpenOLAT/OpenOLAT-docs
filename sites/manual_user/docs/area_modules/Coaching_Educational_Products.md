@@ -32,7 +32,7 @@ The button appears when both conditions are met:
 
 A role only in the course is not enough. An implementation of type [Single course](../area_modules/Course_Planner_Implementations.md#definition) does not count either; you find its course under the "Courses" button.
 
-The table in the section [Who sees which button?](../area_modules/Coaching/index.md#visibility) shows which role opens which button of the entry page. The section [When is the Coaching Tool available?](../area_modules/Coaching/index.md#availability) shows which conditions govern access to the Coaching Tool as a whole.
+The table in the section [Who sees which button?](../area_modules/Coaching/Who_Sees_What.md#visibility) shows which role opens which button of the entry page. The section [When is Coaching available?](../area_modules/Coaching/Who_Sees_What.md#availability) shows which conditions govern access to Coaching as a whole.
 
 [To the top of the page ^](#educational_products)
 
@@ -126,7 +126,7 @@ Where a part lands in the tab "In preparation" depends on what stands in the row
 [Course Planner: Products >](../../manual_user/area_modules/Course_Planner_Products.md)<br>
 [Course Planner: Implementations >](../../manual_user/area_modules/Course_Planner_Implementations.md)<br>
 [Module Course Planner >](../../manual_admin/administration/Modules_Course_Planner.md)<br>
-[Coaching: Overview >](../../manual_user/area_modules/Coaching/index.md)<br>
+[Coaching - Who sees what? >](Coaching/Who_Sees_What.md)<br>
 [Working with tables >](../basic_concepts/Table_Concept.md)<br>
 [Manage user settings >](../../manual_admin/usermanagement/Configure_User.md)<br>
 [Info page >](../learningresources/Info_page.md)

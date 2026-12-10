@@ -161,6 +161,8 @@ nav:
     - Library: "area_modules/Library.md"
     - Coaching:
       - "area_modules/Coaching/index.md"
+      - Who sees what?: "area_modules/Coaching/Who_Sees_What.md"
+      - Widgets: "area_modules/Coaching/Widgets.md"
       - People:
         - "area_modules/Coaching_People/index.md"
         - Participants: "area_modules/Coaching_People/Participants.md"

@@ -17,9 +17,9 @@ When you open the Course Planner, its entry page shows you at a glance where to 
 
 ![The Course Planner entry page with the groups Products & implementations, Oversight and Accreditation, below it the Implementations, Events and To-do widgets](../assets/course_planner_overview_v6_en.png){ class="shadow lightbox" title="Entry page of the Course Planner · 2026.12.09" }
 
-Until Release 21.1, the same buttons were in the areas "Products", "Productivity" and "Tools". "To-dos" and "Reports" from "Productivity" are in the group "Oversight". From "Tools", the button "Rooms", which was called "Room management", is also there, and the certification programs are in the group "Accreditation".
+Until Release 21.1, the buttons were in the areas "Products", "Productivity" and "Tools". The buttons from "Products" are in the group "Products & implementations", "To-dos" and "Reports" from "Productivity" in the group "Oversight". From "Tools", the button "Rooms", which was called "Room management", is also in the group "Oversight". The certification programs from "Tools" are in the group "Accreditation".
 
-You only see the buttons that match your roles and the switched-on modules. A group without a matching button is missing entirely. This is why the entry page looks different for colleagues with other roles. The tables below list all buttons in the order of the user interface, each with a sentence on what it is for and the link to its description.
+On the entry page you see the buttons that match your roles and the modules switched on. You do not see groups without one of these buttons. This is why the entry page looks different for colleagues with other roles, and also when someone has collapsed the display or adapted the widgets. The tables below list all buttons in the order of the user interface, each with a sentence on what it is for and, where available, the link to its description.
 
 **Products & implementations: the educational offerings, their implementations, events and people**
 
@@ -44,13 +44,15 @@ You only see the buttons that match your roles and the switched-on modules. A gr
 |---|---|
 | [Certification programs](../Course_Planner_Certification_Programs.md) | Award a certificate for attending an implementation or several courses and manage the recertification of the members. |
 
-The buttons depend on a module or a role. Only the button "To-dos" is always shown on the entry page.
+Most buttons depend on a role, some also on a module that a system administrator has switched on. The entry page shows a button when its condition is met:
 
 * **Products** and **Implementations**: You are a course planner, administrator, principal, product owner or element owner.
 * **Events**: The module Events and absences is switched on, and you have one of the roles for products and implementations.
 * **People** and **Reports**: You are a course planner, administrator, principal or product owner.
 * **Rooms**: The module Rooms is switched on, and you are a course planner or administrator.
 * **Certification programs**: You are a course planner, administrator, principal or certification program owner.
+
+The entry page always shows the button "To-dos", without a condition. What the individual roles may do in the Course Planner is described in the section [Roles and rights in the Course Planner](#roles_rights).
 
 The following two functions are located outside the navigation.
 
@@ -64,9 +66,11 @@ The following two functions are located outside the navigation.
 ### Expand or collapse the display {: #start_page_display}
 
 The sentences under the buttons help while you get to know the entry page. Once you know the buttons, collapse the navigation to a compact list with icon and title; the group headings remain. The widgets then move further up.<br>
-The "Collapse" button at the bottom of the navigation switches to the compact display, the "Expand" button brings the sentences back. OpenOlat remembers your choice for this entry page, also for the next login. The entry page of Coaching remembers its display separately.
+The "Collapse" button at the bottom of the navigation switches to the compact display, the "Expand" button brings the sentences back. OpenOlat remembers your choice for this entry page, also for the next login and on other devices. The entry page of Coaching remembers its display separately.
 
-On a narrow screen, for example on a mobile phone, the "Menu" button takes the place of the navigation. It opens the buttons as a list, without group titles and without sentences.
+![Highlighted navigation in the collapsed display: buttons with icon and title only, below them the Expand button, directly followed by the widgets](../assets/course_planner_overview_collapsed_v1_en.png){ class="shadow lightbox" title="Entry page of the Course Planner, collapsed display · 2026.12.10" }
+
+On a narrow screen, for example on a mobile phone, the "Menu" button takes the place of the navigation. It opens the buttons as a list, without group titles and without sentences, regardless of the display you have chosen.
 
 [To the top of the page ^](#course_planner)
 

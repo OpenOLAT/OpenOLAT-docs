@@ -17,7 +17,7 @@ Den Button sehen Sie bei einer Person, die in mindestens einem Kurs Teilnehmer:i
 
 Den Status eines Kurses sehen und setzen Besitzer:innen in der Kurs-Toolbar, siehe [Kurs veröffentlichen](../../learningresources/General_Information/index.de.md#stage4).
 
-Ein Kurs in Vorbereitung zählt also nur für Besitzer:innen. Der Button richtet sich allein nach Besitz, Betreuung und der Rolle Klassenlehrer:in; Zuständigkeiten als Linienvorgesetzte:r, als Ausbildungsverantwortliche:r oder in einer eigenen Rolle zählen dafür nicht. Neben Ihrem eigenen Namen fehlt der Button, ebenso in der Detailansicht im Coaching, weil Sie dort schon sind. Zudem muss "Coaching" in Ihrer Hauptnavigation stehen, siehe [Wann ist das Coaching Tool verfügbar?](../Coaching/index.de.md#availability)
+Ein Kurs in Vorbereitung zählt also nur für Besitzer:innen. Der Button richtet sich allein nach Besitz, Betreuung und der Rolle Klassenlehrer:in; Zuständigkeiten als Linienvorgesetzte:r, als Ausbildungsverantwortliche:r oder in einer eigenen Rolle zählen dafür nicht. Neben Ihrem eigenen Namen fehlt der Button, ebenso in der Detailansicht im Coaching, weil Sie dort schon sind. Zudem muss "Coaching" in Ihrer Hauptnavigation stehen, siehe [Wann ist Coaching verfügbar?](../Coaching/Who_Sees_What.de.md#availability)
 
 ![Prüfweg zum Button In Coaching öffnen: nicht Sie selbst, Coaching in der Navigation, eine der drei Bedingungen Besitz, Betreuung oder Klassenlehrer:in](../assets/coaching_people_open_in_coaching_v1_de.svg){ class="shadow lightbox" title="Wann der Button In Coaching öffnen erscheint · 2026.12.10" }
 
@@ -45,7 +45,7 @@ Die Termine einer Person erreichen Sie je Kurs in ihrer Detailansicht. Alle Term
 [Coaching - Personen: Detailansicht einer Person >](Person_Detail_View.de.md)<br>
 [Mitgliederverwaltung >](../../learningresources/Members_management.de.md)<br>
 [Allgemeines zu Kursen >](../../learningresources/General_Information/index.de.md)<br>
-[Coaching - Übersicht >](../Coaching/index.de.md)<br>
+[Coaching - Wer sieht was? >](../Coaching/Who_Sees_What.de.md)<br>
 [Coaching: Termine / Absenzen >](../Coaching_Events_Absences.de.md)
 
 **Weiterführend**<br>

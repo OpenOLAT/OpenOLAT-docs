@@ -33,7 +33,7 @@ Enter a name or a part of it and click "Search". OpenOlat opens the "People" lis
 
 ### Search form {: #search_form}
 
-Only administrators, learning resource managers and principals see the "Search form" link below the search field, and only if the search field appears. The search field only appears together with the "People" button, see [Who sees which button?](../Coaching/index.md#visibility). Administrators and learning resource managers without a further coaching role therefore see neither the search field nor the link. [:octicons-tag-16:{ title="from Release 21.2.0 (OO-9652)" }](https://track.frentix.com/issue/OO-9652){:target="_blank"}<br>
+Only administrators, learning resource managers and principals see the "Search form" link below the search field, and only if the search field appears. The search field only appears together with the "People" button, see [Who sees which button?](../Coaching/Who_Sees_What.md#visibility). Administrators and learning resource managers without a further coaching role therefore see neither the search field nor the link. [:octicons-tag-16:{ title="from Release 21.2.0 (OO-9652)" }](https://track.frentix.com/issue/OO-9652){:target="_blank"}<br>
 The link opens the user search, where you search by username and further account details. In these fields, too, the asterisk `*` stands for any number of characters.
 
 ![Search form with fields from Username to Title, the checkbox Only active and the button Search](../assets/coaching_user_search3_v2_en.png){ class="shadow lightbox" title="User search in Coaching · 2026.10.22" }
@@ -44,7 +44,7 @@ The link opens the user search, where you search by username and further account
 
 ## WHOM does the list show? [:octicons-tag-16:{ title="from Release 20.0.0 (OO-8374)" }](https://track.frentix.com/issue/OO-8374){:target="_blank"} {: #people_who}
 
-The button "People" in Coaching shows the list of the people you coach. The section [Who sees which button?](../Coaching/index.md#visibility) shows with which roles you see the button.
+The button "People" in Coaching shows the list of the people you coach. The section [Who sees which button?](../Coaching/Who_Sees_What.md#visibility) shows with which roles you see the button.
 
   * The list shows the participants from all coached courses. The [assessment tool](../../learningresources/Assessment_tool_overview/index.md) of a course, in contrast, only shows the participants of this course.
   * Coaches only see the participants they coach.

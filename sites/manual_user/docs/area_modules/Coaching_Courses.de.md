@@ -6,7 +6,7 @@
 
 ### WELCHE Kurse zeigt die Liste? {: #courses_which}
 
-Der Button "Kurse" im Coaching Tool zeigt die Lernressourcen, für die Sie zuständig sind. Sie sehen ihn als Besitzer:in, Betreuer:in oder Klassenlehrer:in. Als Besitzer:in genügt auch eine andere Lernressource als ein Kurs, etwa ein Test oder ein Wiki. Die genauen Bedingungen aller Buttons zeigt der Abschnitt [Wer sieht welchen Button?](Coaching/index.de.md#visibility). Die Liste kennt zwei Fokus-Einträge:
+Der Button "Kurse" im Coaching Tool zeigt die Lernressourcen, für die Sie zuständig sind. Sie sehen ihn als Besitzer:in, Betreuer:in oder Klassenlehrer:in. Als Besitzer:in genügt auch eine andere Lernressource als ein Kurs, etwa ein Test oder ein Wiki. Die genauen Bedingungen aller Buttons zeigt der Abschnitt [Wer sieht welchen Button?](Coaching/Who_Sees_What.de.md#visibility). Die Liste kennt zwei Fokus-Einträge:
 
 * **Kurse** [:octicons-tag-16:{ title="ab Release 21.2 (OO-9946)" }](https://track.frentix.com/issue/OO-9946){:target="_blank"}: Kurse mit dem Verwendungszweck "Eigenständig" oder "Verwendung im Course Planner", die Sie besitzen oder in denen Sie Klassenlehrer:in oder Betreuer:in sind.
 * **Weitere Ressourcen** [:octicons-tag-16:{ title="ab Release 20.1.5 (OO-8870)" }](https://track.frentix.com/issue/OO-8870){:target="_blank"}: Lernressourcen mit dem Verwendungszweck "Einbindung" oder "Template", die Sie besitzen, zum Beispiel ein Test, ein Wiki oder eine Kursvorlage.
@@ -144,6 +144,7 @@ Im Fokus "Weitere Ressourcen" zeigt die Liste keine Teilnehmenden-, Fortschritts
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Coaching - Wer sieht was? >](Coaching/Who_Sees_What.de.md)<br>
 [Autorenbereich - Übersicht >](Authoring/index.de.md)<br>
 [Modul Kurs >](../../manual_admin/administration/Modules_Course.de.md)<br>
 [Modul Zeitabschnitte >](../../manual_admin/administration/Modules_Time_Period.de.md)<br>

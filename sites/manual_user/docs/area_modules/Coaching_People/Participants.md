@@ -17,7 +17,7 @@ You see the button for a person who is a participant in at least one course in w
 
 Owners see and set the status of a course in the course toolbar, see [Publish course](../../learningresources/General_Information/index.md#stage4).
 
-A course in preparation therefore only counts for owners. The button depends only on ownership, coaching and the role master coach; responsibilities as line manager, as education manager or in an own role do not count for it. The button is missing next to your own name, and also in the detail view in Coaching, because you are already there. In addition, "Coaching" must be in your main navigation, see [When is the Coaching Tool available?](../Coaching/index.md#availability)
+A course in preparation therefore only counts for owners. The button depends only on ownership, coaching and the role master coach; responsibilities as line manager, as education manager or in an own role do not count for it. The button is missing next to your own name, and also in the detail view in Coaching, because you are already there. In addition, "Coaching" must be in your main navigation, see [When is Coaching available?](../Coaching/Who_Sees_What.md#availability)
 
 ![Check path for the button Open in Coaching: not yourself, Coaching in the navigation, one of the three conditions ownership, coaching or master coach](../assets/coaching_people_open_in_coaching_v1_de.svg){ class="shadow lightbox" title="When the button Open in Coaching appears · 2026.12.10" }
 
@@ -45,7 +45,7 @@ You reach the events of a person per course in their detail view. All events and
 [Coaching - People: Person detail view >](Person_Detail_View.md)<br>
 [Members management >](../../learningresources/Members_management.md)<br>
 [General Information on courses >](../../learningresources/General_Information/index.md)<br>
-[Coaching - Overview >](../Coaching/index.md)<br>
+[Coaching - Who sees what? >](../Coaching/Who_Sees_What.md)<br>
 [Coaching: Events / Absences >](../Coaching_Events_Absences.md)
 
 **Further reading**<br>

@@ -8,7 +8,7 @@
 
 ## WEN zeigt die Liste? {: #groups_who}
 
-Der Button "Gruppen" erscheint, wenn Sie Betreuer:in einer Gruppe sind, die mit einem Kurs verknüpft ist, oder Besitzer:in eines Kurses, mit dem eine Gruppe verknüpft ist. Die Liste zeigt die Gruppen, die Sie betreuen, und als Kursbesitzer:in die Gruppen Ihrer Kurse. Sie zeigt nur Gruppen, in denen Teilnehmende eingetragen sind. Hat keine dieser Gruppen Teilnehmende, bleibt die Liste leer, obwohl der Button erscheint. Mit welchen Rollen Sie die übrigen Buttons sehen, zeigt der Abschnitt [Wer sieht welchen Button?](Coaching/index.de.md#visibility). [:octicons-tag-16:{ title="ab Release 21.2.0 (OO-9652)" }](https://track.frentix.com/issue/OO-9652){:target="_blank"}
+Der Button "Gruppen" erscheint, wenn Sie Betreuer:in einer Gruppe sind, die mit einem Kurs verknüpft ist, oder Besitzer:in eines Kurses, mit dem eine Gruppe verknüpft ist. Die Liste zeigt die Gruppen, die Sie betreuen, und als Kursbesitzer:in die Gruppen Ihrer Kurse. Sie zeigt nur Gruppen, in denen Teilnehmende eingetragen sind. Hat keine dieser Gruppen Teilnehmende, bleibt die Liste leer, obwohl der Button erscheint. Mit welchen Rollen Sie die übrigen Buttons sehen, zeigt der Abschnitt [Wer sieht welchen Button?](Coaching/Who_Sees_What.de.md#visibility). [:octicons-tag-16:{ title="ab Release 21.2.0 (OO-9652)" }](https://track.frentix.com/issue/OO-9652){:target="_blank"}
 
 Im Unterschied zur Personen- und Kursübersicht erscheinen in der Gruppenübersicht nur die OpenOlat-Benutzer:innen, die in einer der kursbezogenen Gruppen eingetragen sind.
 
@@ -41,6 +41,7 @@ Wenn Sie dann auf einen Benutzernamen klicken, öffnet sich wiederum das Bewertu
 ## Weiterführende Informationen {: #further_information}
 
 **Weiterführend**<br>
+[Coaching - Wer sieht was? >](Coaching/Who_Sees_What.de.md)<br>
 [Coaching: Personen >](../area_modules/Coaching_People/index.de.md)<br>
 [Coaching: Kurse >](../area_modules/Coaching_Courses.de.md)<br>
 [Coaching: Bildungsprodukte >](../area_modules/Coaching_Educational_Products.de.md)<br>

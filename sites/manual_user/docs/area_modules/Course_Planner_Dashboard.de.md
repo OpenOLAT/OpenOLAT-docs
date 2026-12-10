@@ -53,7 +53,7 @@ Angezeigt werden Termine aus Produkten, für die Sie zuständig sind:
 
 !!! info "Wichtig"
 
-    Das gleichnamige Widget "Termine" im Coaching zeigt andere Termine: dort erscheinen nur Termine, in denen Sie selbst als Dozent:in eingetragen sind. Termine ohne Kurs fehlen dort, ebenso Termine aus Kursen, in denen die Termin- und Absenzenverwaltung im Kurs ausgeschaltet ist. Siehe [Coaching - Übersicht](Coaching/index.de.md#widget_events).
+    Das gleichnamige Widget "Termine" im Coaching zeigt andere Termine: dort erscheinen nur Termine, in denen Sie selbst als Dozent:in eingetragen sind. Termine ohne Kurs fehlen dort, ebenso Termine aus Kursen, in denen die Termin- und Absenzenverwaltung im Kurs ausgeschaltet ist. Siehe [Coaching - Widgets](Coaching/Widgets.de.md#widget_events).
 
 ### Wochenleiste und Terminliste {: #widget_events_week}
 
@@ -102,7 +102,7 @@ Unterhalb der Widgets steht der Button "Übersicht anpassen". Damit ordnen Sie d
 **Auf dieser Seite erwähnt**<br>
 [Course Planner: Übersicht >](../area_modules/Course_Planner/index.de.md)<br>
 [Course Planner: Import / Export >](../area_modules/Course_Planner_Import_Export/index.de.md)<br>
-[Coaching - Übersicht >](../area_modules/Coaching/index.de.md)<br>
+[Coaching - Widgets >](../area_modules/Coaching/Widgets.de.md)<br>
 [Übersichtsseiten und Widgets >](../basic_concepts/Dashboard_Concept.de.md)
 
 **Weiterführend**<br>

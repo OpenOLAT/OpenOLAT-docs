@@ -55,7 +55,7 @@ If an event is missing although it has been entered, this list helps you find th
 
 Participants see their events in the toolbar of the course under the "Events" icon. They only see their own events and cannot record absences.
 
-On the overview pages in [Coaching](../area_modules/Coaching/index.md#widget_events) and in the [Course Planner](../area_modules/Course_Planner_Dashboard.md#widget_events), the "Events" widget shows the events of the current week.
+On the overview pages in [Coaching](../area_modules/Coaching/Widgets.md#widget_events) and in the [Course Planner](../area_modules/Course_Planner_Dashboard.md#widget_events), the "Events" widget shows the events of the current week.
 
 Which information an event list contains depends on the area:
 
@@ -193,7 +193,7 @@ Depending on the task and the role, you find the absence management in seven pla
 [User tools: Absences >](../personal_menu/Absences.md)<br>
 [Module Events / Absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
 [Toolbar: Events >](../learningresources/Toolbar_Events.md)<br>
-[Coaching - Overview >](../area_modules/Coaching/index.md)<br>
+[Coaching - Widgets >](../area_modules/Coaching/Widgets.md)<br>
 [Course Planner: Dashboard >](../area_modules/Course_Planner_Dashboard.md)<br>
 [Coaching - Events and Absences >](../area_modules/Coaching_Events_Absences.md)
 

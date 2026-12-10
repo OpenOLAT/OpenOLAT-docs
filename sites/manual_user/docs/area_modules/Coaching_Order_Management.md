@@ -5,7 +5,7 @@
 
 If several people correct tests by hand, or if participants are distributed among coaches, the Order management keeps track of who still has what to do. The menu combines two areas: the correction workflow for the manual assessment of OpenOlat tests, and the open assignments of coaches to participants.
 
-The [Correction workflow](../learningresources/Test_correction_workflow.md) can be activated in the learning resource Test. You can then assign one or more people to a test as correctors. The two tabs of the correction workflow are seen by administrators, learning resource managers and owners of a test for which this option has been activated, provided the correction workflow is switched on in the system administration. The tab "Open assignments" has its own requirements, they are described in its section. The section [Who sees which button?](Coaching/index.md#visibility) shows who sees the "Order management" button on the entry page.
+The [Correction workflow](../learningresources/Test_correction_workflow.md) can be activated in the learning resource Test. You can then assign one or more people to a test as correctors. The two tabs of the correction workflow are seen by administrators, learning resource managers and owners of a test for which this option has been activated, provided the correction workflow is switched on in the system administration. The tab "Open assignments" has its own requirements, they are described in its section. The section [Who sees which button?](Coaching/Who_Sees_What.md#visibility) shows who sees the "Order management" button on the entry page.
 
 [To the top of the page ^](#order_management)
 
@@ -82,6 +82,7 @@ The tab displays the course elements "Task" for which the "Assignment coaches/pa
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Coaching - Who sees what? >](Coaching/Who_Sees_What.md)<br>
 [Test: Correction workflow >](../learningresources/Test_correction_workflow.md)<br>
 [Coaching: Assessment orders >](../area_modules/Coaching_Assessment_Orders.md)
 

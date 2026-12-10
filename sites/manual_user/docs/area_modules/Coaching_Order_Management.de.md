@@ -5,7 +5,7 @@
 
 Wenn mehrere Personen Tests von Hand korrigieren oder wenn Teilnehmende auf betreuende Personen verteilt werden, behalten Sie in der Auftragsverwaltung den Überblick darüber, wer was noch zu erledigen hat. Das Menü fasst dafür zwei Bereiche zusammen: den Korrektur-Workflow für die manuelle Bewertung von OpenOlat Tests und die offenen Zuweisungen von Betreuenden zu Teilnehmenden.
 
-In der Lernressource Test kann der [Korrektur-Workflow](../learningresources/Test_correction_workflow.de.md) aktiviert werden. Sie können dann einem Test eine oder mehrere Personen als Korrektor:innen zuordnen. Die beiden Tabs zum Korrektur-Workflow sehen Administrator:innen, Lernressourcenverwalter:innen und Besitzer:innen eines Tests, bei dem diese Option aktiviert wurde, sofern der Korrektur-Workflow in der System-Administration eingeschaltet ist. Der Tab "Offene Zuweisungen" hat eigene Voraussetzungen, sie stehen in dessen Abschnitt. Wer den Button "Auftragsverwaltung" auf der Einstiegsseite sieht, zeigt der Abschnitt [Wer sieht welchen Button?](Coaching/index.de.md#visibility).
+In der Lernressource Test kann der [Korrektur-Workflow](../learningresources/Test_correction_workflow.de.md) aktiviert werden. Sie können dann einem Test eine oder mehrere Personen als Korrektor:innen zuordnen. Die beiden Tabs zum Korrektur-Workflow sehen Administrator:innen, Lernressourcenverwalter:innen und Besitzer:innen eines Tests, bei dem diese Option aktiviert wurde, sofern der Korrektur-Workflow in der System-Administration eingeschaltet ist. Der Tab "Offene Zuweisungen" hat eigene Voraussetzungen, sie stehen in dessen Abschnitt. Wer den Button "Auftragsverwaltung" auf der Einstiegsseite sieht, zeigt der Abschnitt [Wer sieht welchen Button?](Coaching/Who_Sees_What.de.md#visibility).
 
 [Zum Seitenanfang ^](#order_management)
 
@@ -82,6 +82,7 @@ Angezeigt werden die Kursbausteine "Aufgabe", bei denen die "Zuweisung Betreuend
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Coaching - Wer sieht was? >](Coaching/Who_Sees_What.de.md)<br>
 [Test: Korrektur-Workflow >](../learningresources/Test_correction_workflow.de.md)<br>
 [Coaching: Bewertungsaufträge >](../area_modules/Coaching_Assessment_Orders.de.md)
 

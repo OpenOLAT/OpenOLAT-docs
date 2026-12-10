@@ -9,7 +9,7 @@
     * Sie sind bei mindestens einem Termin als Dozent:in eingetragen.
     * Sie sind in einer Durchführung Klassenlehrer:in, und das Modul Course Planner ist eingeschaltet.
 
-    Eine Rolle als Besitzer:in oder Betreuer:in eines Kurses genügt nicht. Alle Buttons im Vergleich zeigt der Abschnitt [Wer sieht welchen Button?](Coaching/index.de.md#visibility). [:octicons-tag-16:{ title="ab Release 21.2.0 (OO-9652)" }](https://track.frentix.com/issue/OO-9652){:target="_blank"}
+    Eine Rolle als Besitzer:in oder Betreuer:in eines Kurses genügt nicht. Alle Buttons im Vergleich zeigt der Abschnitt [Wer sieht welchen Button?](Coaching/Who_Sees_What.de.md#visibility). [:octicons-tag-16:{ title="ab Release 21.2.0 (OO-9652)" }](https://track.frentix.com/issue/OO-9652){:target="_blank"}
 
 Sind Sie zugleich Besitzer:in, Betreuer:in oder Klassenlehrer:in, sehen Sie die anstehenden Termine der laufenden Woche schon auf der Einstiegsseite des Coachings im Widget "Termine". Über den Button "Termine / Absenzen" in der Gruppe "Steuerung" der Einstiegsseite öffnen Sie die ganze Verwaltung mit den Tabs "Cockpit", "Termine", "Absenzen", "Meldungen", "Rekurse" und "Personensuche".
 
@@ -156,6 +156,7 @@ Mit dem Link "Suche nach Teilnehmer:innen" kehren Sie zur Personensuche zurück.
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Coaching - Wer sieht was? >](Coaching/Who_Sees_What.de.md)<br>
 [Modul Termine / Absenzen >](../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
 [Kurseinstellungen - Tab Durchführung >](../learningresources/Course_Settings_Execution.de.md)<br>
 [Coaching - Personen >](Coaching_People/index.de.md)<br>

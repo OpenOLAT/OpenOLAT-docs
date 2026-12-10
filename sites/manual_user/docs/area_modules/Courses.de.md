@@ -56,7 +56,7 @@ Suchen Sie die Kurse, die Sie zuletzt besucht haben, wählen Sie "Meistgenutzte"
 
 Solange Sie kein anderes Kriterium wählen, ist die Liste nach "Titel" sortiert. OpenOlat merkt sich Ihre Wahl für Ihren nächsten Besuch der Liste.
 
-Dieselben drei Kriterien bietet der [Autorenbereich](Authoring/index.de.md#sort_columns) im Sortier-Button an; auch dort gilt der Titel, solange Sie kein anderes Kriterium wählen. Das Widget "Kurse" auf der [Übersicht des Coachings](Coaching/index.de.md#widget_courses) ordnet seine Kurse fest nach Relevanz. Die Liste "In Vorbereitung" sortieren Sie in der Tabellenansicht über die Spaltentitel.
+Dieselben drei Kriterien bietet der [Autorenbereich](Authoring/index.de.md#sort_columns) im Sortier-Button an; auch dort gilt der Titel, solange Sie kein anderes Kriterium wählen. Das Widget "Kurse" auf der [Einstiegsseite des Coachings](Coaching/Widgets.de.md#widget_courses) ordnet seine Kurse fest nach Relevanz. Die Liste "In Vorbereitung" sortieren Sie in der Tabellenansicht über die Spaltentitel.
 
 ![Welche Kursliste welche Sortierung anbietet und wonach sie beim Öffnen sortiert ist](assets/courses_sort_per_list_v1_de.svg){ class="shadow lightbox" title="Sortierung je Kursliste · 2026.12.10" }
 
@@ -111,7 +111,7 @@ Sortieren lässt sich diese Liste in der Tabellenansicht über die Spaltentitel,
 [Mit Tabellen arbeiten >](../basic_concepts/Table_Concept.de.md)<br>
 [Modul Zeitabschnitte >](../../manual_admin/administration/Modules_Time_Period.de.md)<br>
 [Autorenbereich - Übersicht >](../area_modules/Authoring/index.de.md)<br>
-[Coaching - Übersicht >](../area_modules/Coaching/index.de.md)<br>
+[Coaching - Widgets >](../area_modules/Coaching/Widgets.de.md)<br>
 [Course Planner: Übersicht >](../area_modules/Course_Planner/index.de.md)<br>
 [Modul Course Planner >](../../manual_admin/administration/Modules_Course_Planner.de.md)<br>
 [Coaching - Bildungsprodukte >](../area_modules/Coaching_Educational_Products.de.md)

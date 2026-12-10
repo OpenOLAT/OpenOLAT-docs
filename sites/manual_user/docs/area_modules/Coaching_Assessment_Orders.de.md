@@ -7,7 +7,7 @@ Hier sehen Sie, an welchen Stellen noch konkrete Coaching-Aktionen wie Bewertung
 
 Je nach Rolle sind neben Ihren eigenen Bewertungsaufträgen auch die übrigen angezeigt und Sie können sich einen Überblick verschaffen.
 
-Den Button "Bewertungsaufträge" sehen Besitzer:innen und Betreuer:innen eines Kurses oder einer anderen Lernressource sowie Korrektor:innen eines Tests. Die genauen Bedingungen aller Buttons zeigt der Abschnitt [Wer sieht welchen Button?](Coaching/index.de.md#visibility).
+Den Button "Bewertungsaufträge" sehen Besitzer:innen und Betreuer:innen eines Kurses oder einer anderen Lernressource sowie Korrektor:innen eines Tests. Die genauen Bedingungen aller Buttons zeigt der Abschnitt [Wer sieht welchen Button?](Coaching/Who_Sees_What.de.md#visibility).
 
 ![Je offene Bewertung Nachname, Vorname, Betreuer:in, Kursname, Baustein, Letzte Benutzer:in Aktualisierung und der Link Bewerten](assets/coaching_assessment_orders_open_assessments_v2_de.png){ class="shadow lightbox" title="Tab Offene Bewertungen unter Bewertungsaufträge · 2026.12.09" }
 
@@ -138,6 +138,7 @@ Die Verwaltung aller Korrektor:innen und ihrer Aufträge liegt dagegen in der [A
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Coaching - Wer sieht was? >](Coaching/Who_Sees_What.de.md)<br>
 [Das Bewertungsformular >](../../manual_user/learningresources/The_assessment_form.de.md)<br>
 [Bewertungswerkzeug - Übersicht >](../learningresources/Assessment_tool_overview/index.de.md)<br>
 [Tests bewerten >](../../manual_user/learningresources/Assessing_tests.de.md)<br>

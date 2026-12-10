@@ -75,13 +75,13 @@ Das Fenster steht in jeder Kalenderansicht des Bereichs "Räume" zur Verfügung:
 
 ### Warnungen {: #warnings}
 
-Sie sehen einer Buchung an, ob Raum und Termin zusammenpassen.
+Eine Warnung zeigt Ihnen, dass mit dem Raum einer Buchung etwas nicht stimmt. Es gibt drei Warnungen:
 
-In der Tabelle weist ein Warndreieck in der Spalte "Warnungen" am Zeilenanfang darauf hin. Im Kalender trägt der Kalendereintrag zusätzlich zur Farbe seines Gebäudes ein Warndreieck. Es gibt drei Warnungen:
+* "Der Raum "..." ist in diesem Zeitraum doppelt gebucht!": Zwei Buchungen desselben Raums überschneiden sich zeitlich.
+* "Es gibt nicht genug Plätze!": Der Termin hat mehr Teilnehmer:innen, als alle für ihn gebuchten Räume zusammen Plätze haben.
+* "Der Raum "..." ist inaktiv!": Der gebuchte Raum ist in der System-Administration inaktiv gesetzt.
 
-* "Der Raum "..." ist in diesem Zeitraum doppelt gebucht!", wenn sich zwei Buchungen desselben Raums überschneiden.
-* "Es gibt nicht genug Plätze!", wenn die Teilnehmerzahl die Anzahl Sitzplätze übersteigt.
-* "Der Raum "..." ist inaktiv!", wenn der gebuchte Raum inaktiv gesetzt ist.
+Eine Buchung mit Warnung erkennen Sie am Warndreieck. In der Tabelle steht es am Zeilenanfang, und die Zeile ist farbig hinterlegt. Die Spalte zeigt im Kopf selbst ein Warndreieck; zeigen Sie mit der Maus darauf, erscheint ihr Name "Warnungen". Ein Klick auf das Warndreieck einer Zeile zeigt die Warnungen dieser Buchung. Im Kalender trägt der Kalendereintrag das Warndreieck vor der Uhrzeit, zusätzlich zur Farbe seines Gebäudes; welche Warnung es ist, zeigt die Tabelle. Der Tab "Mit Warnungen" über der Tabelle zeigt nur die Buchungen mit Warnung, auch im Kalender.
 
 [Zum Seitenanfang ^](#course_planner_rooms)
 

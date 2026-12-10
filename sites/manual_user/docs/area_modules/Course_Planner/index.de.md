@@ -17,9 +17,9 @@ Umbau | Release 20.0 (OO-7834)
 
 ![Die Einstiegsseite des Course Planners mit den Gruppen Produkte & Durchführungen, Steuerung und Akkreditierung, darunter die Widgets Durchführungen, Termine und To-do](../assets/course_planner_overview_v6_de.png){ class="shadow lightbox" title="Einstiegsseite des Course Planners · 2026.12.09" }
 
-Bis Release 21.1 standen dieselben Buttons in den Bereichen "Produkte", "Produktivität" und "Tools". "To-dos" und "Reports" aus "Produktivität" finden Sie in der Gruppe "Steuerung". Aus "Tools" steht dort auch der Button "Räume", der "Raumverwaltung" hiess, und die Zertifikatsprogramme stehen in der Gruppe "Akkreditierung".
+Bis Release 21.1 standen die Buttons in den Bereichen "Produkte", "Produktivität" und "Tools". Die Buttons aus "Produkte" finden Sie in der Gruppe "Produkte & Durchführungen", "To-dos" und "Reports" aus "Produktivität" in der Gruppe "Steuerung". Aus "Tools" steht der Button "Räume", der "Raumverwaltung" hiess, ebenfalls in der Gruppe "Steuerung". Die Zertifikatsprogramme aus "Tools" stehen in der Gruppe "Akkreditierung".
 
-Sie sehen nur die Buttons, die zu Ihren Rollen und zu den eingeschalteten Modulen passen. Eine Gruppe ohne passenden Button fehlt ganz. Deshalb sieht die Einstiegsseite bei Kolleg:innen mit anderen Rollen anders aus. Die Tabellen unten nennen alle Buttons in der Reihenfolge der Oberfläche, je mit einem Satz, wozu er dient, und dem Link zu seiner Beschreibung.
+Auf der Einstiegsseite sehen Sie die Buttons, die zu Ihren Rollen und zu den eingeschalteten Modulen passen. Gruppen ohne einen dieser Buttons sehen Sie nicht. Deshalb sieht die Einstiegsseite bei Kolleg:innen mit anderen Rollen anders aus, ebenso wenn jemand die Darstellung reduziert oder die Widgets angepasst hat. Die Tabellen unten nennen alle Buttons in der Reihenfolge der Oberfläche, je mit einem Satz, wozu er dient, und, wo vorhanden, dem Link zu seiner Beschreibung.
 
 **Produkte & Durchführungen: die Bildungsangebote, ihre Durchführungen, Termine und Personen**
 
@@ -44,13 +44,15 @@ Sie sehen nur die Buttons, die zu Ihren Rollen und zu den eingeschalteten Module
 |---|---|
 | [Zertifikatsprogramme](../Course_Planner_Certification_Programs.de.md) | Ein Zertifikat für den Besuch einer Durchführung oder mehrerer Kurse vergeben und die Rezertifizierung der Mitglieder verwalten. |
 
-Die Buttons hängen an einem Modul oder an einer Rolle. Nur den Button "To-dos" zeigt die Einstiegsseite immer.
+Die meisten Buttons hängen an einer Rolle, manche zusätzlich an einem Modul, das ein:e Systemadministrator:in eingeschaltet hat. Die Einstiegsseite zeigt einen Button, wenn seine Bedingung erfüllt ist:
 
 * **Produkte** und **Durchführungen**: Sie sind Kursplaner:in, Administrator:in, Principal, Produktbesitzer:in oder Elementbesitzer:in.
 * **Termine**: Das Modul Termine und Absenzen ist eingeschaltet, und Sie haben eine der Rollen für Produkte und Durchführungen.
 * **Personen** und **Reports**: Sie sind Kursplaner:in, Administrator:in, Principal oder Produktbesitzer:in.
 * **Räume**: Das Modul Räume ist eingeschaltet, und Sie sind Kursplaner:in oder Administrator:in.
 * **Zertifikatsprogramme**: Sie sind Kursplaner:in, Administrator:in, Principal oder Zertifikatsprogrammbesitzer:in.
+
+Den Button "To-dos" zeigt die Einstiegsseite immer, ohne Bedingung. Was die einzelnen Rollen im Course Planner dürfen, beschreibt der Abschnitt [Rollen und Rechte im Course Planner](#roles_rights).
 
 Die folgenden zwei Funktionen stehen ausserhalb der Navigation.
 
@@ -64,9 +66,11 @@ Die folgenden zwei Funktionen stehen ausserhalb der Navigation.
 ### Darstellung erweitern oder reduzieren {: #start_page_display}
 
 Die Sätze unter den Buttons helfen, solange Sie die Einstiegsseite kennenlernen. Kennen Sie die Buttons, reduzieren Sie die Navigation auf eine kompakte Liste mit Symbol und Titel; die Gruppenüberschriften bleiben. Die Widgets rücken dann weiter nach oben.<br>
-Der Button "Reduzieren" am unteren Rand der Navigation wechselt in die kompakte Darstellung, der Button "Erweitern" holt die Sätze zurück. OpenOlat merkt sich Ihre Wahl für diese Einstiegsseite, auch für die nächste Anmeldung. Die Einstiegsseite des Coachings merkt sich ihre Darstellung getrennt davon.
+Der Button "Reduzieren" am unteren Rand der Navigation wechselt in die kompakte Darstellung, der Button "Erweitern" holt die Sätze zurück. OpenOlat merkt sich Ihre Wahl für diese Einstiegsseite, auch für die nächste Anmeldung und auf anderen Geräten. Die Einstiegsseite des Coachings merkt sich ihre Darstellung getrennt davon.
 
-Auf einem schmalen Bildschirm, etwa auf dem Handy, steht an der Stelle der Navigation der Button "Menü". Er klappt die Buttons als Liste auf, ohne Gruppentitel und ohne Sätze.
+![Markierte Navigation in reduzierter Darstellung: Buttons nur mit Symbol und Titel, darunter der Button Erweitern, gleich danach die Widgets](../assets/course_planner_overview_collapsed_v1_de.png){ class="shadow lightbox" title="Einstiegsseite des Course Planners, reduzierte Darstellung · 2026.12.10" }
+
+Auf einem schmalen Bildschirm, etwa auf dem Handy, steht an der Stelle der Navigation der Button "Menü". Er klappt die Buttons als Liste auf, ohne Gruppentitel und ohne Sätze, unabhängig von der gewählten Darstellung.
 
 [Zum Seitenanfang ^](#course_planner)
 

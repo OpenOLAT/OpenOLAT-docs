@@ -14,8 +14,8 @@ Die Reportvorlagen der Kategorie "Zertifikate" stehen folgenden Rollen zur Verf�
 Der Report enthält die Zertifikatsdaten der Personen, für die Sie in dieser Rolle zuständig sind.
 
 !!! note "Sie sehen den Button Reports nicht?"
-    Den Button "Reports" zeigt das Coaching Tool Besitzer:innen und Betreuer:innen von Kursen und anderen Lernressourcen sowie Klassenlehrer:innen. Linienvorgesetzte, Ausbildungsverantwortliche und Rollen aus einer Personenbeziehung sehen ihn nur mit dem Recht "Absenzen-Report" oder "Buchungsaufträge-Report". Ohne eines dieser Rechte fehlt ihnen der Button und damit auch der Weg zu den Vorlagen der Kategorie "Zertifikate". Alle Buttons im Vergleich zeigt der Abschnitt [Wer sieht welchen Button?](../Coaching/index.de.md#visibility). [:octicons-tag-16:{ title="ab Release 21.2.0 (OO-9652)" }](https://track.frentix.com/issue/OO-9652){:target="_blank"}<br>
-    Wann der Eintrag "Coaching" im Hauptmenü erscheint, beschreibt die Seite [Coaching - Übersicht](../Coaching/index.de.md#availability). Wie Rollen vergeben werden, zeigt die Seite [Rollen zuweisen](../../basic_concepts/Assign_Roles.de.md).
+    Den Button "Reports" zeigt das Coaching Tool Besitzer:innen und Betreuer:innen von Kursen und anderen Lernressourcen sowie Klassenlehrer:innen. Linienvorgesetzte, Ausbildungsverantwortliche und Rollen aus einer Personenbeziehung sehen ihn nur mit dem Recht "Absenzen-Report" oder "Buchungsaufträge-Report". Ohne eines dieser Rechte fehlt ihnen der Button und damit auch der Weg zu den Vorlagen der Kategorie "Zertifikate". Alle Buttons im Vergleich zeigt der Abschnitt [Wer sieht welchen Button?](../Coaching/Who_Sees_What.de.md#visibility). [:octicons-tag-16:{ title="ab Release 21.2.0 (OO-9652)" }](https://track.frentix.com/issue/OO-9652){:target="_blank"}<br>
+    Wann der Eintrag "Coaching" im Hauptmenü erscheint, beschreibt die Seite [Coaching - Wer sieht was?](../Coaching/Who_Sees_What.de.md#availability). Wie Rollen vergeben werden, zeigt die Seite [Rollen zuweisen](../../basic_concepts/Assign_Roles.de.md).
 
 [Zum Seitenanfang ^](#reports)
 
@@ -80,7 +80,7 @@ Im Abschnitt "Exportverlauf" finden Sie die Excel-Dateien, die Sie erzeugt haben
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
-[Coaching - Übersicht >](../Coaching/index.de.md)<br>
+[Coaching - Wer sieht was? >](../Coaching/Who_Sees_What.de.md)<br>
 [Rollen zuweisen >](../../basic_concepts/Assign_Roles.de.md)<br>
 [Reports: Zertifikate >](../../area_modules/Reports_Certficates.de.md)<br>
 [Modul Organisationen >](../../../manual_admin/administration/Modules_Organisations.de.md)<br>

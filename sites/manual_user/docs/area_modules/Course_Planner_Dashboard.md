@@ -53,7 +53,7 @@ Displayed are events from products you are responsible for:
 
 !!! info "Important"
 
-    The widget with the same name "Events" in Coaching shows different events: there you only see events in which you are entered as a teacher yourself. Events without a course are missing there, as are events from courses in which the event and absence management is switched off in the course. See [Coaching - Overview](Coaching/index.md#widget_events).
+    The widget with the same name "Events" in Coaching shows different events: there you only see events in which you are entered as a teacher yourself. Events without a course are missing there, as are events from courses in which the event and absence management is switched off in the course. See [Coaching - Widgets](Coaching/Widgets.md#widget_events).
 
 ### Week bar and event list {: #widget_events_week}
 
@@ -102,7 +102,7 @@ The button "Edit overview" is below the widgets. Use it to rearrange the tiles, 
 **Mentioned on this page**<br>
 [Course Planner: Overview >](../area_modules/Course_Planner/index.md)<br>
 [Course Planner: Import / Export >](../area_modules/Course_Planner_Import_Export/index.md)<br>
-[Coaching - Overview >](../area_modules/Coaching/index.md)<br>
+[Coaching - Widgets >](../area_modules/Coaching/Widgets.md)<br>
 [Overview pages and widgets >](../basic_concepts/Dashboard_Concept.md)
 
 **Further reading**<br>

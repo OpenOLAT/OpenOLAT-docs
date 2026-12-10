@@ -14,8 +14,8 @@ The report templates of the category "Certificates" are available to the followi
 The report contains the certificate data of the persons you are responsible for in this role.
 
 !!! note "You do not see the Reports button?"
-    The Coaching Tool shows the "Reports" button to owners and coaches of courses and other learning resources and to master coaches. Line managers, education managers and roles from a user relation only see it with the right "Absence report" or "Booking orders report". Without one of these rights, the button is missing, and with it the way to the templates of the category "Certificates". The section [Who sees which button?](../Coaching/index.md#visibility) compares all buttons. [:octicons-tag-16:{ title="from Release 21.2.0 (OO-9652)" }](https://track.frentix.com/issue/OO-9652){:target="_blank"}<br>
-    The page [Coaching - Overview](../Coaching/index.md#availability) describes when the "Coaching" entry appears in the main menu. The page [Assign roles](../../basic_concepts/Assign_Roles.md) explains how roles are assigned.
+    The Coaching Tool shows the "Reports" button to owners and coaches of courses and other learning resources and to master coaches. Line managers, education managers and roles from a user relation only see it with the right "Absence report" or "Booking orders report". Without one of these rights, the button is missing, and with it the way to the templates of the category "Certificates". The section [Who sees which button?](../Coaching/Who_Sees_What.md#visibility) compares all buttons. [:octicons-tag-16:{ title="from Release 21.2.0 (OO-9652)" }](https://track.frentix.com/issue/OO-9652){:target="_blank"}<br>
+    The page [Coaching - Who sees what?](../Coaching/Who_Sees_What.md#availability) describes when the "Coaching" entry appears in the main menu. The page [Assign roles](../../basic_concepts/Assign_Roles.md) explains how roles are assigned.
 
 [To the top of the page ^](#reports)
 
@@ -80,7 +80,7 @@ The "Export history" section contains the Excel files you have generated. Each f
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Coaching - Overview >](../Coaching/index.md)<br>
+[Coaching - Who sees what? >](../Coaching/Who_Sees_What.md)<br>
 [Assign roles >](../../basic_concepts/Assign_Roles.md)<br>
 [Reports: Certificates >](../../area_modules/Reports_Certficates.md)<br>
 [Module Organisations >](../../../manual_admin/administration/Modules_Organisations.md)<br>

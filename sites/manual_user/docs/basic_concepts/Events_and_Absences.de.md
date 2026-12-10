@@ -57,7 +57,7 @@ Fehlt ein Termin, obwohl er erfasst ist, finden Sie die Ursache mit dieser Liste
 
 Teilnehmer:innen sehen ihre Termine in der Toolbar des Kurses unter dem Icon "Termine". Sie sehen dort nur ihre eigenen Termine und können keine Absenzen erfassen.
 
-Auf den Übersichtsseiten im [Coaching](../area_modules/Coaching/index.de.md#widget_events) und im [Course Planner](../area_modules/Course_Planner_Dashboard.de.md#widget_events) zeigt das Widget "Termine" die Termine der laufenden Woche.
+Auf den Übersichtsseiten im [Coaching](../area_modules/Coaching/Widgets.de.md#widget_events) und im [Course Planner](../area_modules/Course_Planner_Dashboard.de.md#widget_events) zeigt das Widget "Termine" die Termine der laufenden Woche.
 
 Welche Angaben eine Terminliste enthält, hängt vom Bereich ab:
 
@@ -196,7 +196,7 @@ Je nach Aufgabe und Rolle finden Sie die Absenzenverwaltung an sieben Stellen:
 [Persönliche Werkzeuge: Absenzen >](../personal_menu/Absences.de.md)<br>
 [Modul Termine / Absenzen >](../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
 [Toolbar: Termine >](../learningresources/Toolbar_Events.de.md)<br>
-[Coaching - Übersicht >](../area_modules/Coaching/index.de.md)<br>
+[Coaching - Widgets >](../area_modules/Coaching/Widgets.de.md)<br>
 [Course Planner: Dashboard >](../area_modules/Course_Planner_Dashboard.de.md)<br>
 [Coaching - Termine und Absenzen >](../area_modules/Coaching_Events_Absences.de.md)
 
