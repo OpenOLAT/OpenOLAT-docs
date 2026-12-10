@@ -43,7 +43,7 @@ Sie können in der Zeile mit den Filter-Tabs "Favoriten" bis "Gelöscht" auch ei
 
 ### Buttons zum Filtern {: #filter_buttons}
 In der zweiten Zeile sind bereits mehrere Buttons mit Filteroptionen angezeigt, zum Beispiel "Technischer Typ", "Durchführungsformat", "Status" und "Typ". Unter "Mehr..." können Sie weitere Buttons anzeigen. Klicken Sie zur weiteren Filterung auf den kleinen Pfeil nach unten und es werden die Filtermöglichkeiten zur Auswahl angezeigt.<br>
-Der Filter "Autor:in / Besitzer:in" durchsucht den Vornamen, den Nachnamen, den Benutzernamen und die E-Mail-Adresse der Besitzer:innen. Die Suche nach der E-Mail-Adresse ist besonders nützlich, wenn mehrere Autor:innen denselben Nachnamen haben.
+Der Filter "Autor:in / Besitzer:in" durchsucht den Vornamen, den Nachnamen, den Benutzernamen und die E-Mail-Adresse der Besitzer:innen sowie das Feld "Autor:innen / Durchführung mit" der Lernressource. Die Suche nach der E-Mail-Adresse ist besonders nützlich, wenn mehrere Autor:innen denselben Nachnamen haben. [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-8508)" }](https://track.frentix.com/issue/OO-8508){:target="_blank"}
 
 ### Suchfeld {: #search_field}
 Im Suchfeld können Sie direkt nach dem Titel suchen. Auch Teile des Titels liefern bereits ein Suchergebnis.
@@ -57,7 +57,7 @@ Weitere Details zu den Filteroptionen und zum Tabellenkonzept finden Sie auf der
 
 ### Spalten konfigurieren {: #configure_columns}
 
-Über das Zahnrad-Icon kann ausgewählt werden, welche Spalten in der Tabelle angezeigt werden. Sie können so individuell die relevanten Informationen zusammenstellen.
+Über das Zahnrad "Spalten auswählen" legen Sie fest, welche Spalten die Tabelle zeigt. So stellen Sie die Informationen zusammen, die Sie brauchen.
 
 ![Zahnrad öffnet die Liste Spalten auswählen, hervorgehoben die Einträge Einstellungen, Mitgliederverwaltung und Inhalt editieren am Ende der Liste](../assets/authoring_select_columns_v2_de.png){ class="shadow lightbox" title="Liste Spalten auswählen im Autorenbereich · 2026.10.09" }
 
@@ -66,12 +66,12 @@ In der Spalte "Ref." ist angezeigt, ob bzw. wie oft eine Lernressource in OpenOl
 
 ![Zahl in der Spalte Ref. öffnet die Liste Wird in folgenden Kursen eingesetzt mit dem Kurs, der den Test einsetzt](../assets/autorenbereich_spalten_auswaehlen2_v2_de.png){ class="shadow lightbox" title="Spalte Ref. in der Tabelle des Autorenbereichs · 2026.09.28" }
 
-#### Spalten für häufige Aktionen [:octicons-tag-16:{ title="ab Release 21.1 (OO-9780)" }](https://track.frentix.com/issue/OO-9780){:target="_blank"} {: #action_columns}
+### Spalten für häufige Aktionen [:octicons-tag-16:{ title="ab Release 21.1 (OO-9780)" }](https://track.frentix.com/issue/OO-9780){:target="_blank"} {: #action_columns}
 
-Brauchen Sie dieselbe Aktion oft, etwa bei vielen Kursen nacheinander die Mitglieder, sparen Sie sich mit einer Symbolspalte den Weg über das Menü unter den 3 Punkten. Drei solche Spalten blenden Sie über das Zahnrad ein:
+Brauchen Sie dieselbe Aktion oft, etwa bei vielen Kursen nacheinander die Mitglieder, sparen Sie sich mit einer Symbolspalte den Weg über das Menü unter den 3 Punkten. Drei solche Spalten blenden Sie über das Zahnrad "Spalten auswählen" ein:
 
 * **Einstellungen:** Das Zahnradsymbol öffnet die Einstellungen der Lernressource im Tab "Metadaten".
-* **Mitgliederverwaltung:** Das Symbol öffnet die Mitgliederverwaltung der Lernressource.
+* **Mitgliederverwaltung:** Das Personensymbol öffnet die Mitgliederverwaltung der Lernressource.
 * **Inhalt editieren:** Das Stiftsymbol öffnet den Editor der Lernressource. Der Tooltip nennt ihn beim Namen, etwa "Kurseditor" oder "Testeditor". Bei Lernressourcen, die sich nicht bearbeiten lassen oder die beendet oder im Papierkorb sind, bleibt die Zelle leer.
 
 Die drei Spalten sind ab Werk ausgeblendet. Die Spaltenauswahl bietet sie Autor:innen, Lernressourcenverwalter:innen und Administrator:innen an.
@@ -79,24 +79,26 @@ Die drei Spalten sind ab Werk ausgeblendet. Die Spaltenauswahl bietet sie Autor:
 ### Tabelle downloaden {: #download_table}
 Sie können die gesamte Tabelle in dem aktuell angezeigten Zustand herunterladen.
 
-### Spalten sortieren [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9204)" }](https://track.frentix.com/issue/OO-9204){:target="_blank"} {: #sort_columns}
-Durch Klick auf einen Spaltentitel werden alle Einträge der Tabelle alphabetisch, nach Datum, usw. sortiert. Leere Einträge erscheinen dabei unabhängig von der Sortierrichtung immer am Ende der Liste.
+### Tabelle sortieren [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9204)" }](https://track.frentix.com/issue/OO-9204){:target="_blank"} {: #sort_columns}
+Die Tabelle sortieren Sie über die Spaltentitel oder über den Sortier-Button rechts oben über der Tabelle. Ein Klick auf einen Spaltentitel sortiert alle Einträge nach dieser Spalte, alphabetisch, nach Datum oder nach Zahl. Leere Einträge erscheinen dabei unabhängig von der Sortierrichtung immer am Ende der Liste.
 
-**Beispiel**: Klick auf Spaltentitel "Titel der Lernressource" sortiert die Tabelle alphabetisch nach dem Titel. Bei nochmaligem Klick umgekehrt alphabetisch.
+**Beispiel**: Ein Klick auf den Spaltentitel "Titel der Lernressource" sortiert die Tabelle alphabetisch nach dem Titel, ein zweiter Klick umgekehrt alphabetisch.
 
 Die Spalte "Status" wird immer in folgender fester Reihenfolge sortiert: Vorbereitung, Review, Freigabe Betreuer:innen, Veröffentlicht, Beendet, Papierkorb.
 
-#### Sortierung nach Zeitabschnitt [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9218)" }](https://track.frentix.com/issue/OO-9218){:target="_blank"}
+Im Menü des Sortier-Buttons stehen über dem Trennstrich die Kriterien "Meistgenutzte", "Neueste" und "Relevanz", darunter die sortierbaren Spalten. Mit den drei Kriterien holen Sie die Lernressourcen nach oben, mit denen Sie gerade arbeiten oder in denen Sie neu Mitglied sind. Sie richten sich nach Ihren eigenen Besuchen und Mitgliedschaften; als Besuch zählt jedes Öffnen der Lernressource. Lernressourcen, in denen Sie nicht Mitglied sind, etwa Treffer im Tab "Suche", stehen deshalb bei "Neueste" am Ende. Was die drei Kriterien genau bedeuten, beschreibt [Kurse finden: Kurse sortieren](../Courses.de.md#sort). Solange Sie kein anderes Kriterium wählen, ist die Tabelle nach dem Titel sortiert. [:octicons-tag-16:{ title="ab Release 21.2 (OO-9943)" }](https://track.frentix.com/issue/OO-9943){:target="_blank"}
+
+### Sortierung nach Zeitabschnitt [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9218)" }](https://track.frentix.com/issue/OO-9218){:target="_blank"} {: #sort_time_period}
 
 !!! note "Hinweis"
-    Die Spalte "Zeitabschnitt" sortiert Einträge chronologisch nach dem Zeitrahmen und nicht alphabetisch nach der Kurzbezeichnung. Die Reihenfolge ist:
+    Die Spalte "Zeitabschnitt" sortiert Einträge chronologisch nach Beginn- und Enddatum des Zeitabschnitts und nicht alphabetisch nach seiner Kurzbezeichnung. Die Reihenfolge ist:
 
     1. nach Beginndatum
     2. ohne Beginndatum: nach Enddatum
-    3. ohne Zeitrahmen: ans Ende der Liste
-    4. innerhalb desselben Zeitraums: alphabetisch
+    3. Zeitabschnitt ohne Beginn- und Enddatum: ans Ende der Liste
+    4. bei gleichem Datum: alphabetisch nach dem Titel
 
-    Einträge ohne Zeitabschnitt erscheinen immer am Ende der Liste.
+    Einträge ohne Zeitabschnitt erscheinen ebenfalls immer am Ende der Liste.
 
 ![Spalte Zeitabschnitt aufsteigend sortiert, zuerst nach Beginndatum, dann Einträge nur mit Enddatum, Einträge ohne Zeitabschnitt am Listenende](../assets/authoring_sort_time_period_v1_de.png){ class="shadow lightbox" title="Spalte Zeitabschnitt in der Tabelle des Autorenbereichs · 2026.10.08" }
 
@@ -122,6 +124,7 @@ Der Filter "Typ" bietet unter anderem die folgenden Bezeichnungen an: "Audio" so
 [Rollen und Rechte: Rollen zuweisen >](../../basic_concepts/Assign_Roles.de.md)<br>
 [Automatischer Kurs-Lebenszyklus >](../../../manual_admin/administration/Automatic_Course_Lifecycle.de.md)<br>
 [Mit Tabellen arbeiten >](../../basic_concepts/Table_Concept.de.md)<br>
+[Kurse finden >](../Courses.de.md)<br>
 [Modul Zeitabschnitte >](../../../manual_admin/administration/Modules_Time_Period.de.md)
 
 **Weiterführend**<br>

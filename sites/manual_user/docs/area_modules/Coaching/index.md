@@ -235,6 +235,8 @@ By default, "Relevant" is the main figure, and the widget also shows "Favorites"
 
 The card "Relevant" counts the courses with the status "Access for coach" and "Published". For owners, the tab "Relevant" of the course list also shows courses with the status "Preparation" and "Review". The list can therefore contain more courses than the card states.
 
+Whichever main figure you choose, the widget orders the courses by relevance: the courses you have opened often and recently and the courses you have just been added to stand at the top. With equal relevance, the title decides. This order is fixed in the widget and is not related to the card "Relevant", which selects courses by their status. How the relevance of a course comes about is described in [Finding courses: Sorting courses](../Courses.md#sort). [:octicons-tag-16:{ title="from Release 21.2 (OO-9943)" }](https://track.frentix.com/issue/OO-9943)
+
 Each row shows the image and title of the course, above them its reference and its type. Below, a bar without a number shows the average progress of the participants. If the course has a success status, that is, it assesses with "Passed" or "Not passed", a second bar shows the ratio of "Passed", "Not passed" and "Undefined". On the right is the number of participants with the group icon. For courses with a success status, a click on the number opens a window with "Passed", "Not passed" and "Undefined", each with number and percentage. A click on the image, title or bar opens the course. [:octicons-tag-16:{ title="from Release 21.2 (OO-10091)" }](https://track.frentix.com/issue/OO-10091)
 
 Use the "Show all" button to go to the full course list in the "Courses" tool, tab "All".

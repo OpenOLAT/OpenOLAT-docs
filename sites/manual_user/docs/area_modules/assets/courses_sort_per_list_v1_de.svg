@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="440" viewBox="0 0 940 440" role="img" aria-label="Welche Kursliste welche Sortierung bietet: Meine Kurse, Coaching-Kursliste und Autorenbereich bieten Meistgenutzte, Neueste und Relevanz; das Kurs-Widget ordnet immer nach Relevanz; In Vorbereitung hat keinen Sortier-Button.">
+  <rect x="0" y="0" width="940" height="440" fill="#FFFFFF"/>
+  <text x="30" y="32" font-family="'Roboto', sans-serif" font-size="20" font-weight="bold" fill="#342C24">Welche Liste welche Sortierung bietet</text>
+  <text x="30" y="54" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Ab Release 21.2. Die Bedienung des Sortier-Buttons ist in allen Listen gleich.</text>
+
+  <!-- Spaltenköpfe -->
+  <g font-family="'Roboto', sans-serif" font-size="13" font-weight="bold" fill="#342C24">
+    <text x="30" y="86">Liste</text>
+    <text x="300" y="86">"Meistgenutzte", "Neueste", "Relevanz"</text>
+    <text x="680" y="86">Beim Öffnen sortiert nach</text>
+  </g>
+  <line x1="30" y1="96" x2="910" y2="96" stroke="#126365" stroke-width="1.5"/>
+
+  <!-- Zeile 1 -->
+  <rect x="30" y="108" width="250" height="44" rx="8" fill="#126365"/>
+  <text x="44" y="135" font-family="'Roboto', sans-serif" font-size="14" fill="#FFFFFF">Kurse &gt; Meine Kurse</text>
+  <rect x="300" y="114" width="360" height="32" rx="8" fill="#B2CF42"/>
+  <text x="314" y="135" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">wählbar, über dem Trennstrich im Menü</text>
+  <text x="680" y="135" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Titel (unverändert)</text>
+
+  <!-- Zeile 2 -->
+  <rect x="30" y="164" width="250" height="44" rx="8" fill="#126365"/>
+  <text x="44" y="191" font-family="'Roboto', sans-serif" font-size="14" fill="#FFFFFF">Coaching &gt; Kurse</text>
+  <rect x="300" y="170" width="360" height="32" rx="8" fill="#B2CF42"/>
+  <text x="314" y="191" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">wählbar, Sortier-Button neu in dieser Liste</text>
+  <rect x="676" y="170" width="234" height="32" rx="8" fill="#F2AF40"/>
+  <text x="690" y="191" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">"Meistgenutzte" (neu)</text>
+
+  <!-- Zeile 3 -->
+  <rect x="30" y="220" width="250" height="44" rx="8" fill="#126365"/>
+  <text x="44" y="247" font-family="'Roboto', sans-serif" font-size="14" fill="#FFFFFF">Autorenbereich</text>
+  <rect x="300" y="226" width="360" height="32" rx="8" fill="#B2CF42"/>
+  <text x="314" y="247" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">wählbar, über dem Trennstrich im Menü</text>
+  <text x="680" y="247" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Titel (unverändert)</text>
+
+  <!-- Zeile 4 -->
+  <rect x="30" y="276" width="250" height="44" rx="8" fill="rgba(18, 99, 101, 0.12)" stroke="#126365" stroke-width="1.5"/>
+  <text x="44" y="303" font-family="'Roboto', sans-serif" font-size="14" fill="#126365">Coaching: Kurs-Widget</text>
+  <rect x="300" y="282" width="360" height="32" rx="8" fill="rgba(18, 99, 101, 0.12)"/>
+  <text x="314" y="303" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">nicht wählbar, feste Reihenfolge</text>
+  <text x="680" y="303" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">immer "Relevanz"</text>
+
+  <!-- Zeile 5 -->
+  <rect x="30" y="332" width="250" height="44" rx="8" fill="rgba(18, 99, 101, 0.12)" stroke="#126365" stroke-width="1.5"/>
+  <text x="44" y="359" font-family="'Roboto', sans-serif" font-size="14" fill="#126365">Kurse &gt; In Vorbereitung</text>
+  <rect x="300" y="338" width="360" height="32" rx="8" fill="#FFFFFF" stroke="#8F1F40" stroke-width="1.5"/>
+  <text x="314" y="359" font-family="'Roboto', sans-serif" font-size="13" fill="#8F1F40">kein Sortier-Button mehr</text>
+  <text x="680" y="359" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Spaltentitel in der Tabellenansicht</text>
+
+  <!-- Hinweis -->
+  <rect x="30" y="394" width="880" height="34" rx="8" fill="rgba(18, 99, 101, 0.12)"/>
+  <text x="44" y="416" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Nicht mehr im Menü von "Meine Kurse": "Zuletzt besucht" (ersetzt durch "Meistgenutzte"), "Erstellungsdatum" (ersetzt durch "Neueste"), "Zuletzt geändert".</text>
+</svg>

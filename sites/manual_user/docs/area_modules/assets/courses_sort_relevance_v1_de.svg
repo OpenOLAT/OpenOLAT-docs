@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="430" viewBox="0 0 940 430" role="img" aria-label="Wie die Sortierung Relevanz einen Kurs einordnet: Ein neuer, noch nie geöffneter Kurs startet über einem täglich genutzten Kurs, liegt nach etwa einer Woche gleichauf und sinkt danach ab. Ein selten genutzter Kurs bleibt unten.">
+  <rect x="0" y="0" width="940" height="430" fill="#FFFFFF"/>
+  <text x="30" y="32" font-family="'Roboto', sans-serif" font-size="20" font-weight="bold" fill="#342C24">Wie "Relevanz" einen Kurs einordnet</text>
+  <text x="30" y="54" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Weiter oben in der Grafik heisst weiter oben in der Kursliste. Verlauf in der Standardeinstellung.</text>
+
+  <!-- Phase des Neuheitsbonus -->
+  <rect x="110" y="70" width="128.3" height="260" fill="rgba(18, 99, 101, 0.12)"/>
+  <text x="174" y="86" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="12" fill="#126365">neuer Kurs oben</text>
+
+  <!-- Achsen -->
+  <line x1="110" y1="70" x2="110" y2="330" stroke="#2D2926" stroke-width="1.5"/>
+  <line x1="110" y1="330" x2="890" y2="330" stroke="#2D2926" stroke-width="1.5"/>
+  <polygon points="104,76 110,64 116,76" fill="#2D2926"/>
+  <text x="96" y="80" text-anchor="end" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">weiter</text>
+  <text x="96" y="95" text-anchor="end" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">oben</text>
+  <text x="96" y="318" text-anchor="end" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">weiter</text>
+  <text x="96" y="333" text-anchor="end" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">unten</text>
+
+  <!-- Tage -->
+  <g font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926" text-anchor="middle">
+    <line x1="110" y1="330" x2="110" y2="336" stroke="#2D2926"/><text x="110" y="352">0</text>
+    <line x1="238.3" y1="330" x2="238.3" y2="336" stroke="#2D2926"/><text x="238.3" y="352">7</text>
+    <line x1="366.7" y1="330" x2="366.7" y2="336" stroke="#2D2926"/><text x="366.7" y="352">14</text>
+    <line x1="495" y1="330" x2="495" y2="336" stroke="#2D2926"/><text x="495" y="352">21</text>
+    <line x1="623.3" y1="330" x2="623.3" y2="336" stroke="#2D2926"/><text x="623.3" y="352">28</text>
+    <line x1="751.7" y1="330" x2="751.7" y2="336" stroke="#2D2926"/><text x="751.7" y="352">35</text>
+    <line x1="880" y1="330" x2="880" y2="336" stroke="#2D2926"/><text x="880" y="352">42</text>
+  </g>
+  <text x="495" y="376" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Tage seit der Aufnahme in den neuen Kurs</text>
+
+  <!-- Kurs, täglich genutzt -->
+  <line x1="110" y1="200" x2="880" y2="200" stroke="#11624F" stroke-width="3"/>
+  <text x="880" y="190" text-anchor="end" font-family="'Roboto', sans-serif" font-size="13" font-weight="bold" fill="#11624F">Kurs, täglich genutzt</text>
+
+  <!-- Kurs, einmal pro Woche genutzt -->
+  <polyline fill="none" stroke="#916926" stroke-width="2.5" points="110,317 238.2,320.8 238.3,317 366.5,320.8 366.7,317 494.8,320.8 495,317 623.2,320.8 623.3,317 751.5,320.8 751.7,317 879.8,320.8"/>
+  <text x="880" y="308" text-anchor="end" font-family="'Roboto', sans-serif" font-size="13" font-weight="bold" fill="#916926">Kurs, einmal pro Woche genutzt</text>
+
+  <!-- Neuer Kurs, nie geöffnet -->
+  <polyline fill="none" stroke="#126365" stroke-width="3" points="110.0,70.0 128.3,94.5 146.7,116.7 165.0,136.8 183.3,155.0 201.7,171.5 220.0,186.5 238.3,200.0 256.7,212.3 275.0,223.4 293.3,233.4 311.7,242.5 330.0,250.8 348.3,258.2 366.7,265.0 385.0,271.1 403.3,276.7 421.7,281.7 440.0,286.3 458.3,290.4 476.7,294.1 495.0,297.5 513.3,300.6 531.7,303.3 550.0,305.9 568.3,308.1 586.7,310.2 605.0,312.1 623.3,313.8 641.7,315.3 660.0,316.7 678.3,317.9 696.7,319.1 715.0,320.1 733.3,321.0 751.7,321.9 770.0,322.6 788.3,323.3 806.7,324.0 825.0,324.5 843.3,325.0 861.7,325.5 880.0,325.9"/>
+  <text x="182" y="122" font-family="'Roboto', sans-serif" font-size="13" font-weight="bold" fill="#126365">Neuer Kurs, noch nie geöffnet</text>
+
+  <!-- Schnittpunkt -->
+  <circle cx="238.3" cy="200" r="6" fill="#F2AF40" stroke="#0F5456" stroke-width="2"/>
+  <text x="262" y="166" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">nach etwa einer Woche gleichauf,</text>
+  <text x="262" y="181" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">danach sinkt der neue Kurs ab</text>
+
+  <!-- Hinweis -->
+  <rect x="30" y="392" width="880" height="30" rx="8" fill="rgba(18, 99, 101, 0.12)"/>
+  <text x="44" y="412" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Öffnen Sie den neuen Kurs zum dritten Mal, entfällt der Bonus für neue Kurse. Ab dann zählt nur, wie oft und wie kürzlich Sie ihn nutzen.</text>
+</svg>

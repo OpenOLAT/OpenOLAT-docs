@@ -29,7 +29,7 @@ Filter lassen sich kombinieren. Eine Kombination, die Sie öfter brauchen, speic
 
 Der Filter "Durchführungszeitraum" zeigt die Kurse, deren Durchführungszeitraum "Aktuell", "Zukünftig" oder "Vergangen" ist.
 
-Rechts oben über der Liste steht der Sortier-Button. Sein rechter Teil öffnet das Menü: Oben im Menü stehen die Kriterien der Liste, nach dem Trennstrich die sortierbaren Spalten. [:octicons-tag-16:{ title="ab Release 21.2 (OO-9949)" }](https://track.frentix.com/issue/OO-9949)
+Rechts oben über der Liste steht der Sortier-Button. Sein rechter Teil öffnet das Menü: Oben im Menü stehen die Kriterien der Liste, nach dem Trennstrich die sortierbaren Spalten. Welche Kriterien das sind und was sie bedeuten, beschreibt der Abschnitt [Kurse sortieren](#sort). [:octicons-tag-16:{ title="ab Release 21.2 (OO-9949)" }](https://track.frentix.com/issue/OO-9949)
 
 Ein eigenes Kriterium "Durchführungszeitraum" hat das Menü nicht. Nach dem Durchführungszeitraum sortieren Sie über die Spalten "Beginn" und "Ende": Wählen Sie die Spalte im Menü unter dem Trennstrich, oder klicken Sie in der Tabellenansicht auf ihren Spaltentitel. Der linke Teil des Sortier-Buttons zeigt danach die Spalte als aktives Kriterium, das Pfeilsymbol zeigt die Richtung. Ein Klick auf den linken Teil kehrt die Richtung um. Wie der Sortier-Button funktioniert, lesen Sie unter [Mit Tabellen arbeiten](../basic_concepts/Table_Concept.de.md#sorting).
 
@@ -41,6 +41,24 @@ Ein eigenes Kriterium "Durchführungszeitraum" hat das Menü nicht. Nach dem Dur
 Ein Zeitabschnitt ist kein zweiter Begriff für den Durchführungszeitraum, sondern ein Zeitraum wie ein Semester oder Quartal, den Systemadministrator:innen zentral anlegen. Autor:innen können ihn als Durchführungszeitraum eines Kurses wählen, statt "Beginn- und Enddatum" einzutragen. Wie Systemadministrator:innen die Zeitabschnitte verwalten, beschreibt die Seite [Modul Zeitabschnitte](../../manual_admin/administration/Modules_Time_Period.de.md). Wie Sie Ihre Ansicht filtern, lesen Sie unter [Mit Tabellen arbeiten](../basic_concepts/Table_Concept.de.md).
 
 Die Kurse lassen sich in der Tabellen- oder in der Listenansicht anzeigen. In der Tabellenansicht zeigen die Spalten "Beginn" und "Ende", wann ein Kurs stattfindet. Über das Zahnrad "Spalten auswählen" blenden Sie die beiden Spalten ein oder aus, auch wenn Ihre Organisation das Modul "Zeitabschnitte" nicht nutzt. Die Spalten "Zeitabschnitt" und "Zeitabschnitt Beschr." erscheinen dagegen nur, wenn Systemadministrator:innen das Modul eingeschaltet haben. [:octicons-tag-16:{ title="ab Release 20.3.9 / 21.0.3 (OO-9295)" }](https://track.frentix.com/issue/OO-9295){:target="_blank"}
+
+### Kurse sortieren [:octicons-tag-16:{ title="ab Release 21.2 (OO-9943)" }](https://track.frentix.com/issue/OO-9943){:target="_blank"} {: #sort}
+
+Haben Sie in "Meine Kurse" viele Kurse, holen Sie mit drei Kriterien die Kurse nach oben, mit denen Sie gerade arbeiten oder in die Sie eben aufgenommen wurden. Wählen Sie dazu im Menü des Sortier-Buttons über dem Trennstrich "Meistgenutzte", "Neueste" oder "Relevanz". Die Kriterien richten sich nach Ihren eigenen Besuchen und Mitgliedschaften und stehen ohne weitere Einstellung zur Verfügung. Als Besuch zählt jedes Öffnen eines Kurses.
+
+* **Meistgenutzte:** Oben stehen die Kurse, die Sie oft und vor kurzem geöffnet haben. Jedes Öffnen zählt, ältere Besuche zählen mit der Zeit immer weniger. Ein Kurs, den Sie vor Monaten oft genutzt haben, rutscht deshalb unter einen Kurs, den Sie diese Woche täglich öffnen. Kurse, die Sie nie geöffnet haben, stehen am Ende.
+* **Neueste:** Oben stehen die Kurse, in die Sie zuletzt aufgenommen wurden, auch wenn Sie sie noch nie geöffnet haben. Massgebend ist der Tag, an dem Sie zum ersten Mal als Besitzer:in, Betreuer:in oder Teilnehmer:in in den Kurs eingetragen wurden, auch über eine Gruppe oder eine Durchführung im [Course Planner](Course_Planner/index.de.md). Das Erstellungsdatum des Kurses zählt dabei nicht, und nach ihm sortiert die Liste auch nicht. Kurse, in denen Sie nicht Mitglied sind, etwa weitere Treffer im Tab "Suche", stehen am Ende.
+* **Relevanz:** verbindet beides. Ein Kurs, in den Sie neu aufgenommen wurden, erhält einen Vorsprung und steht in den ersten Tagen oben, auch bevor Sie ihn zum ersten Mal öffnen. Gegenüber einem Kurs, den Sie täglich nutzen, liegt er nach etwa einer Woche gleichauf. Öffnen Sie ihn nicht, sinkt er danach ab und steht nach etwa zwei Wochen deutlich tiefer. Der Vorsprung endet, sobald Sie den Kurs zum dritten Mal öffnen. Danach zählt nur noch, wie oft und wie kürzlich Sie ihn nutzen.
+
+![Neuer, nie geöffneter Kurs startet über einem täglich genutzten, liegt nach etwa einer Woche gleichauf und sinkt dann ab](assets/courses_sort_relevance_v1_de.svg){ class="shadow lightbox" title="Verlauf der Sortierung Relevanz · 2026.12.10" }
+
+Suchen Sie die Kurse, die Sie zuletzt besucht haben, wählen Sie "Meistgenutzte". Das Kriterium berücksichtigt neben der Häufigkeit, wie kürzlich Sie einen Kurs geöffnet haben: Ein Besuch von gestern zählt mehr als einer vom letzten Monat. Einen Kurs, den Sie gestern nur einmal geöffnet haben, finden Sie deshalb unter Umständen unter einem Kurs, den Sie diese Woche täglich nutzen.
+
+Solange Sie kein anderes Kriterium wählen, ist die Liste nach "Titel" sortiert. OpenOlat merkt sich Ihre Wahl für Ihren nächsten Besuch der Liste.
+
+Dieselben drei Kriterien bietet der [Autorenbereich](Authoring/index.de.md#sort_columns) im Sortier-Button an; auch dort gilt der Titel, solange Sie kein anderes Kriterium wählen. Das Widget "Kurse" auf der [Übersicht des Coachings](Coaching/index.de.md#widget_courses) ordnet seine Kurse fest nach Relevanz. Die Liste "In Vorbereitung" sortieren Sie in der Tabellenansicht über die Spaltentitel.
+
+![Welche Kursliste welche Sortierung anbietet und wonach sie beim Öffnen sortiert ist](assets/courses_sort_per_list_v1_de.svg){ class="shadow lightbox" title="Sortierung je Kursliste · 2026.12.10" }
 
 ### Suchen
 
@@ -82,21 +100,25 @@ Hier sehen Sie die Lernressourcen, in denen Sie schon als Mitglied eingetragen s
 
 Besitzer:innen öffnen den Kurs bereits im Status "Vorbereitung", Betreuer:innen ab dem Status "Freigabe Betreuer:innen".
 
+Sortieren lässt sich diese Liste in der Tabellenansicht über die Spaltentitel, etwa "Titel der Lernressource" oder "Beginn". In die Tabellenansicht wechseln Sie über den Button "Tabellenansicht" über der Liste. Einen Sortier-Button hat die Liste nicht.
+
 ---
 
 
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
-[Modul Zeitabschnitte >](../../manual_admin/administration/Modules_Time_Period.de.md)<br>
 [Mit Tabellen arbeiten >](../basic_concepts/Table_Concept.de.md)<br>
+[Modul Zeitabschnitte >](../../manual_admin/administration/Modules_Time_Period.de.md)<br>
+[Autorenbereich - Übersicht >](../area_modules/Authoring/index.de.md)<br>
+[Coaching - Übersicht >](../area_modules/Coaching/index.de.md)<br>
 [Course Planner: Übersicht >](../area_modules/Course_Planner/index.de.md)<br>
 [Modul Course Planner >](../../manual_admin/administration/Modules_Course_Planner.de.md)<br>
 [Coaching - Bildungsprodukte >](../area_modules/Coaching_Educational_Products.de.md)
 
 **Weiterführend**<br>
 [Katalog 2.0: Übersicht >](../area_modules/catalog2.0/index.de.md)<br>
-[Coaching - Übersicht >](../area_modules/Coaching/index.de.md)
+[Coaching - Kurse >](../area_modules/Coaching_Courses.de.md)
 
 **youtube**<br>
 [Wo finde ich meine Kurse?](<https://www.youtube.com/embed/2sN32vLD9UY>)
