@@ -151,7 +151,7 @@ Each form is a separate step, labelled with its step name. The offer determines 
 
 The booking order is only created with this last click. If you cancel the wizard beforehand with "Cancel" or the close icon, you are not booked, and OpenOlat does not save any answers. If OpenOlat asks with the dialog "Unsaved form data", "Do not save data" closes the wizard and "Back to form" returns you to the step.
 
-If another person books for you, for example with [Book on behalf of](Coaching_People.md#linemanager_educationmanager_book_participants) in Coaching or when [adding participants](Course_Planner_Implementations.md#add_members) in the Course Planner, this person fills in the forms. The answers belong to your booking order. You see your completed forms under [Booking orders](../personal_menu/Bookings.md) in the dialog "Booking" of the booking order.
+If another person books for you, for example with [Book on behalf of](Coaching_People/Line_Managers.md#linemanager_educationmanager_book_participants) in Coaching or when [adding participants](Course_Planner_Implementations.md#add_members) in the Course Planner, this person fills in the forms. The answers belong to your booking order. You see your completed forms under [Booking orders](../personal_menu/Bookings.md) in the dialog "Booking" of the booking order.
 
 Forms in offers only exist for implementations in the Course Planner, not for offers of individual courses and not for the offer type PayPal Checkout. How to use a form in an offer is described in [Use a form in an offer](Course_Planner_Implementations.md#booking_order_forms_offer).
 
@@ -219,7 +219,7 @@ A click on the tile in the taxonomy launcher opens the microsite of the subject.
 [Module Organisations (administration manual) >](../../manual_admin/administration/Modules_Organisations.md)<br>
 [User management (administration manual) >](../../manual_admin/usermanagement/index.md)<br>
 [Access configuration >](../learningresources/Access_configuration.md)<br>
-[Coaching - People >](Coaching_People.md)<br>
+[Coaching - People >](Coaching_People/index.md)<br>
 [User tools: Booking orders >](../personal_menu/Bookings.md)<br>
 [General Functions: Info Page >](../learningresources/General_Functions_Infopage.md)<br>
 [Catalog 1.0 >](catalog1.0.md)

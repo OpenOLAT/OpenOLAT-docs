@@ -131,7 +131,7 @@ Wo ein Teil im Tab "In Vorbereitung" landet, hängt davon ab, was in der Zeile s
 [Toolbar: Infoseite >](../learningresources/Info_page.de.md)
 
 **Weiterführend**<br>
-[Coaching: Personen >](../../manual_user/area_modules/Coaching_People.de.md)<br>
+[Coaching: Personen >](Coaching_People/index.de.md)<br>
 [Coaching: Kurse >](../../manual_user/area_modules/Coaching_Courses.de.md)<br>
 [Coaching: Termine / Absenzen >](../../manual_user/area_modules/Coaching_Events_Absences.de.md)<br>
 [Coaching: Bewertungsaufträge >](../../manual_user/area_modules/Coaching_Assessment_Orders.de.md)<br>

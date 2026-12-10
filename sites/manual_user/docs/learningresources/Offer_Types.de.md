@@ -56,7 +56,7 @@ Die Spalte "Was tun" richtet sich an die Personen, die Buchungen verwalten. Als 
 
 Den Status "Ausgebucht" setzen Sie bei einem Auftrag im Status "Offen" mit "Buchungsauftrag ausbuchen". OpenOlat fragt dabei nach: «Es wird nur der Buchungsauftrag ausgebucht! Die Mitgliedschaft der teilnehmenden Person bleibt bestehen.» Mit "Buchungsauftrag ausbuchen" bestätigen Sie, mit "Buchungsauftrag beibehalten" bleibt der Auftrag auf "Offen". Ausbuchen ist endgültig: Ein ausgebuchter Auftrag hat am Ende der Zeile kein Menü mehr, und die Buttons für mehrere markierte Aufträge lassen ihn aus.
 
-Der Status des Buchungsauftrags sagt nichts darüber, ob die Person schon Mitglied ist. Hat sie über ein Angebot mit der Mitgliedschaft "Mit Bestätigung" gebucht, siehe [Angebotskonzepte: Weitere Randbedingungen für Angebote](../basic_concepts/Offer_Concepts/Offer_Create.de.md#further_boundary_conditions), bleibt ihre Mitgliedschaft ausstehend, bis jemand sie bestätigt, auch wenn der Buchungsauftrag "Erledigt" oder "Bezahlt" zeigt. Bestätigt wird im Course Planner im [Tab Mitglieder](../area_modules/Course_Planner_Implementations.de.md#tab_members) oder im Coaching unter [Ausstehende Mitgliedschaften genehmigen](../area_modules/Coaching_People.de.md#linemanager_educationmanager_confirm_membership).
+Der Status des Buchungsauftrags sagt nichts darüber, ob die Person schon Mitglied ist. Hat sie über ein Angebot mit der Mitgliedschaft "Mit Bestätigung" gebucht, siehe [Angebotskonzepte: Weitere Randbedingungen für Angebote](../basic_concepts/Offer_Concepts/Offer_Create.de.md#further_boundary_conditions), bleibt ihre Mitgliedschaft ausstehend, bis jemand sie bestätigt, auch wenn der Buchungsauftrag "Erledigt" oder "Bezahlt" zeigt. Bestätigt wird im Course Planner im [Tab Mitglieder](../area_modules/Course_Planner_Implementations.de.md#tab_members) oder im Coaching unter [Ausstehende Mitgliedschaften genehmigen](../area_modules/Coaching_People/Line_Managers.de.md#linemanager_educationmanager_confirm_membership).
 
 ### Reiter und Filter {: #order_status_tabs}
 
@@ -97,7 +97,7 @@ Ausserhalb des Course Planners gibt es nur eine Änderung: In der Detailansicht 
 [Reports: Buchungsaufträge >](../area_modules/Reports_BookingOrders.de.md)<br>
 [PayPal Konfiguration >](../../manual_admin/administration/Payment_PayPal.de.md)<br>
 [Course Planner: Durchführungen >](../area_modules/Course_Planner_Implementations.de.md)<br>
-[Coaching - Personen >](../area_modules/Coaching_People.de.md)<br>
+[Coaching - Personen >](../area_modules/Coaching_People/index.de.md)<br>
 [Bezahlungsmodule: Rechnung >](../../manual_admin/administration/Payment_Invoice.de.md)
 
 **Weiterführend**<br>

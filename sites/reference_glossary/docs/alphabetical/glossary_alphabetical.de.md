@@ -344,13 +344,13 @@ Eine ausgeschriebene Professur in Selectus. Sie enthält den Ausschreibungstext,
 
 Der Bereich des Coaching mit den Buchungen von Durchführungen, die noch eine Bestätigung brauchen. Er erscheint, wenn Course Planner und Rechnungen eingeschaltet sind und die Person das Recht Ausstehende Kursbuchungen hat.
 
-*Englisch: Pending memberships* · *Früher: Ausstehende Bestätigungen, Pending confirmations* · *Bereich: Coaching* · [Handbuch](../../manual_user/area_modules/Coaching_People.de.md)
+*Englisch: Pending memberships* · *Früher: Ausstehende Bestätigungen, Pending confirmations* · *Bereich: Coaching* · [Handbuch](../../manual_user/area_modules/Coaching_People/index.de.md)
 
 ### Ausstehende Mitgliedschaften (Begriff)
 
 Die Mitgliedschaften einer Person in Durchführungen, die eine Genehmigung durch Linienvorgesetzte oder Ausbildungsverantwortliche brauchen. In der Detailansicht der Person im Coaching stehen dazu Akzeptieren und Ablehnen.
 
-*Englisch: Pending memberships* · *Bereich: Coaching* · [Handbuch](../../manual_user/area_modules/Coaching_People.de.md)
+*Englisch: Pending memberships* · *Bereich: Coaching* · [Handbuch](../../manual_user/area_modules/Coaching_People/index.de.md)
 
 ### Auswahl (Kursbaustein)
 
@@ -3050,7 +3050,7 @@ Der Mensch hinter einem Konto. Der Begriff steht dort, wo es um die Person geht 
 
 Der Bereich des Coaching, der alle von einer Person betreuten Teilnehmenden über alle Kurse hinweg auflistet, gruppiert nach der Rolle, die man ihnen gegenüber hat. Von dort führt ein Klick zum Bewertungswerkzeug der Person.
 
-*Englisch: People* · *Bereich: Coaching* · [Handbuch](../../manual_user/area_modules/Coaching_People.de.md)
+*Englisch: People* · *Bereich: Coaching* · [Handbuch](../../manual_user/area_modules/Coaching_People/index.de.md)
 
 ### Personen (Course Planner)
 
@@ -3062,7 +3062,7 @@ Der Bereich des Course Planner mit allen Personen, die in einer Durchführung de
 
 Die Personenliste im Coaching für eine Beziehungsrolle, etwa Mentor:in zu Mentee: Sie zeigt die Personen, zu denen die angemeldete Person diese Beziehung als Quelle hat, und erlaubt, was die Rechte der Rolle freigeben.
 
-*Englisch: User relations* · *Bereich: Coaching* · [Handbuch](../../manual_user/area_modules/Coaching_People.de.md)
+*Englisch: User relations* · *Bereich: Coaching* · [Handbuch](../../manual_user/area_modules/Coaching_People/index.de.md)
 
 ### Personenprofil
 

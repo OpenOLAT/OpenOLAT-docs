@@ -130,7 +130,7 @@ Wie Sie die Metadaten einer Datei in einem Ordner öffnen, eine Datei sperren un
 
 **Weiterführend**<br>
 [Kontosuche >](../../../manual_admin/usermanagement/Search_Users.de.md)<br>
-[Coaching - Personen >](../../area_modules/Coaching_People.de.md)<br>
+[Coaching - Personen >](../../area_modules/Coaching_People/index.de.md)<br>
 [Katalog 2.0: Übersicht >](../../area_modules/catalog2.0/index.de.md)<br>
 [Course Planner: Übersicht >](../../area_modules/Course_Planner/index.de.md)<br>
 [Kursbaustein "Ordner" >](../../learningresources/Course_Element_Folder.de.md)<br>

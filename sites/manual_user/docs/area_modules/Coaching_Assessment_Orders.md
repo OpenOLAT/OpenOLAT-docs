@@ -151,7 +151,7 @@ The management of all correctors and their assignments, on the other hand, is do
 [External Tools: Overview >](../../manual_admin/administration/External_Tools_-_Administration/index.md)
 
 **Further reading**<br>
-[Coaching: People >](../../manual_user/area_modules/Coaching_People.md)<br>
+[Coaching: People >](Coaching_People/index.md)<br>
 [Coaching: Courses >](../../manual_user/area_modules/Coaching_Courses.md)<br>
 [Coaching: Educational products >](../../manual_user/area_modules/Coaching_Educational_Products.md)<br>
 [Coaching: Events / Absences >](../../manual_user/area_modules/Coaching_Events_Absences.md)<br>

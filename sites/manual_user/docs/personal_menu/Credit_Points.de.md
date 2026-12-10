@@ -38,7 +38,7 @@ Im zweiten Fall ist die Tabelle "Transaktionen" leer und zeigt "Noch keine Trans
 Ausser Ihnen sehen Ihre Kreditpunkte nur Personen, denen OpenOlat dafür eine Rolle oder ein Recht gibt:
 
 * **In der Benutzerverwaltung** sehen Administrator:innen, Principals, Benutzerverwalter:innen und Rollenverwalter:innen Ihrer Organisation Ihre Kreditpunkte. Gutschreiben, abziehen und stornieren können dort nur Administrator:innen.
-* **Im Coaching Tool** sehen Linienvorgesetzte und Ausbildungsverantwortliche Ihrer Organisation sowie Personen, die über eine eigene Rolle für Sie zuständig sind, Ihre Kreditpunkte im Tab [Kreditpunkte](../area_modules/Coaching_People.de.md#tab_credit_points). Das gilt nur, wenn Systemadministrator:innen ihrer Rolle das Recht "Kreditpunkte anzeigen" erteilt haben; ab Werk ist es aus. Diese Personen sehen nur, sie ändern nichts.
+* **Im Coaching Tool** sehen Linienvorgesetzte und Ausbildungsverantwortliche Ihrer Organisation sowie Personen, die über eine eigene Rolle für Sie zuständig sind, Ihre Kreditpunkte im Tab [Kreditpunkte](../area_modules/Coaching_People/Person_Detail_View.de.md#tab_credit_points). Das gilt nur, wenn Systemadministrator:innen ihrer Rolle das Recht "Kreditpunkte anzeigen" erteilt haben; ab Werk ist es aus. Diese Personen sehen nur, sie ändern nichts.
 
 Ist ein Kreditpunktesystem auf Organisationen beschränkt, sieht eine andere Person es nur, wenn sie selbst einer dieser Organisationen angehört.
 
@@ -65,7 +65,7 @@ Es kann z.B. eingerichtet werden, dass Sie "Sicherheitspunkte" (= Währung der O
 
 [Kurseinstellungen - Tab Bewertung >](../learningresources/Course_Settings_Assessment/index.de.md)<br>
 [e-Assessment Administration: Kreditpunkte >](../../manual_admin/administration/e-Assessment_Credit_Points.de.md)<br>
-[Coaching - Personen >](../area_modules/Coaching_People.de.md)<br>
+[Coaching - Personen >](../area_modules/Coaching_People/index.de.md)<br>
 [Wie mache ich Erfolge und Leistungen sichtbar? >](../../manual_how-to/achievements/achievements.de.md)
 
 [Zum Seitenanfang ^](#credit_points)

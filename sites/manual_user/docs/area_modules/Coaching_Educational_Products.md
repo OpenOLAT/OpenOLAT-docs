@@ -132,7 +132,7 @@ Where a part lands in the tab "In preparation" depends on what stands in the row
 [Info page >](../learningresources/Info_page.md)
 
 **Further reading**<br>
-[Coaching: People >](../../manual_user/area_modules/Coaching_People.md)<br>
+[Coaching: People >](Coaching_People/index.md)<br>
 [Coaching: Courses >](../../manual_user/area_modules/Coaching_Courses.md)<br>
 [Coaching: Events / Absences >](../../manual_user/area_modules/Coaching_Events_Absences.md)<br>
 [Coaching: Assessment orders >](../../manual_user/area_modules/Coaching_Assessment_Orders.md)<br>

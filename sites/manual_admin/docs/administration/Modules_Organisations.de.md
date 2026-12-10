@@ -155,7 +155,7 @@ Linienvorgesetzte sehen im Coaching den Lernfortschritt ihrer Mitarbeitenden. We
 
 ### Die Rechte im Einzelnen [:octicons-tag-16:{ title="ab Release 21.1 (OO-9490)" }](https://track.frentix.com/issue/OO-9490){:target="_blank"} {: #rights_linemanager}
 
-Ab Werk ist kein Recht gesetzt. Ein eingerücktes Recht setzen Sie erst, wenn das Recht darüber gesetzt ist; nehmen Sie das obere Recht weg, entfernt OpenOlat auch die eingerückten. Ist ein Recht nicht gesetzt, fehlt der zugehörige Tab oder Button im Coaching ganz. Wie die Tabs für Linienvorgesetzte aussehen, zeigt [Coaching - Personen](../../manual_user/area_modules/Coaching_People.de.md#person_detail_view_tabs).
+Ab Werk ist kein Recht gesetzt. Ein eingerücktes Recht setzen Sie erst, wenn das Recht darüber gesetzt ist; nehmen Sie das obere Recht weg, entfernt OpenOlat auch die eingerückten. Ist ein Recht nicht gesetzt, fehlt der zugehörige Tab oder Button im Coaching ganz. Wie die Tabs für Linienvorgesetzte aussehen, zeigt [Coaching - Personen: Detailansicht einer Person](../../manual_user/area_modules/Coaching_People/Person_Detail_View.de.md#person_detail_view_tabs).
 
 * **Kurse und CPL-Produkte anzeigen**: In der Detailansicht einer Person erscheint der Tab "Kurse".
     * **Kursfortschritt und Status anzeigen**: Die Personenliste und der Tab "Kurse" zeigen zusätzlich Fortschritt und Erfolgsstatus.
@@ -166,7 +166,7 @@ Ab Werk ist kein Recht gesetzt. Ein eingerücktes Recht setzen Sie erst, wenn da
 * **Badges anzeigen**: Der Tab "Badges" erscheint.
 * **Kreditpunkte anzeigen**: Der Tab "Kreditpunkte" erscheint, mit Kreditpunkteguthaben und Transaktionen der Person, nur lesend. Das Recht wirkt nur, wenn zusätzlich das [Modul Kreditpunkte](e-Assessment_Credit_Points.de.md) eingeschaltet ist.
 * **Buchungen anzeigen**: Der Tab "Buchungen" erscheint, wenn auch das Modul Katalog eingeschaltet ist.
-    * **Ausstehende Kursbuchungen**: Linienvorgesetzte sehen ausstehende Mitgliedschaften der Person und können sie akzeptieren oder ablehnen. Das gilt für Mitgliedschaften aus einer Buchung über ein Angebot mit der Option "Mit Bestätigung", siehe [Coaching - Personen](../../manual_user/area_modules/Coaching_People.de.md#linemanager_educationmanager_confirm_membership).
+    * **Ausstehende Kursbuchungen**: Linienvorgesetzte sehen ausstehende Mitgliedschaften der Person und können sie akzeptieren oder ablehnen. Das gilt für Mitgliedschaften aus einer Buchung über ein Angebot mit der Option "Mit Bestätigung", siehe [Coaching - Personen: Linienvorgesetzte und Ausbildungsverantwortliche](../../manual_user/area_modules/Coaching_People/Line_Managers.de.md#linemanager_educationmanager_confirm_membership).
     * **Buchungsaufträge-Report**: Unter `Coaching > Reports` stehen die Reports der Kategorie "Buchungsaufträge" zur Verfügung.
     * **Im Namen von jemandem buchen**: Der Button "Buchen im Namen von" erscheint.
 * **Gruppen anzeigen**: Der Tab "Gruppen" erscheint.
@@ -175,7 +175,7 @@ Ab Werk ist kein Recht gesetzt. Ein eingerücktes Recht setzen Sie erst, wenn da
     * **Profil editieren**: Im Tab "Profil" können Linienvorgesetzte die Angaben der Person bearbeiten.
         * **Konten erstellen**: In der Personenliste erscheint der Button "Konto erstellen".
         * **Administrative Eigenschaften editieren**: Der Tab "Profil" zeigt zusätzlich die Benutzerattribute, die in der Konfiguration der Benutzerattribute mit "Nur Administrator:innen" markiert sind.
-    * **Aktivieren von Konten**: In der Personenliste erscheint der Button "Ausstehende Konten aktivieren", sobald ausstehende Konten vorliegen.
+    * **Aktivieren von Konten**: In der Personenliste erscheint der Button "Ausstehende Konten aktivieren", sobald ausstehende Konten vorliegen, siehe [Coaching - Personen: Linienvorgesetzte und Ausbildungsverantwortliche](../../manual_user/area_modules/Coaching_People/Line_Managers.de.md#linemanager_educationmanager_activate_accounts).
     * **Konten deaktivieren**: Der Tab "Konto" erscheint, mit dem sich der Status des Kontos ändern lässt.
 * **"Kontaktieren" Aktion anzeigen**: Im Menü "Weitere Aktionen" der Detailansicht erscheint "Kontaktieren".
 * **"Passwort zurücksetzen" Aktion anzeigen**: Im Menü "Weitere Aktionen" erscheint "Passwort zurücksetzen", ausser bei Personen mit der Rolle Autor:in oder einer höheren Rolle.
@@ -290,7 +290,7 @@ Anders als bei der Selbstregistrierung schränkt eine Organisation ohne aktive Z
 [Rollen zuweisen >](../usermanagement/Assign_roles.de.md)<br>
 [Kurseinstellungen - Tab Freigabe >](../../manual_user/learningresources/Course_Settings_Share/index.de.md)<br>
 [Autorenbereich - Sammelaktionen >](../../manual_user/area_modules/Authoring_BulkActions.de.md)<br>
-[Coaching - Personen >](../../manual_user/area_modules/Coaching_People.de.md)<br>
+[Coaching - Personen >](../../manual_user/area_modules/Coaching_People/index.de.md)<br>
 [e-Assessment Administration: Kreditpunkte >](e-Assessment_Credit_Points.de.md)<br>
 [Rollen und Rechte: Rollen zuweisen >](../../manual_user/basic_concepts/Assign_Roles.de.md)<br>
 [Core-Konfiguration: Übersicht >](Core_functions/index.de.md)<br>

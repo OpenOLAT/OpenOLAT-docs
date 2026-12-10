@@ -312,7 +312,7 @@ Für Systemadministrator:innen: [Systemweite Konfiguration der Einladung >](../.
 
 ### Tab Mitglieder > Bestätigung der Mitgliedschaft {: #confirm_membership}
 
-Sollen Linienvorgesetzte oder Ausbildungsverantwortliche über eine Teilnahme entscheiden, braucht es eine Buchung über ein Angebot. Wählen Sie im [Angebot](../../manual_user/area_modules/catalog2.0_angebote.de.md) der Durchführung unter "Mitgliedschaft" die Option "Mit Bestätigung". Wer über dieses Angebot gebucht wird, erhält eine ausstehende Mitgliedschaft. Linienvorgesetzte und Ausbildungsverantwortliche mit den nötigen Rechten akzeptieren sie im Coaching oder lehnen sie ab, siehe [Ausstehende Mitgliedschaften genehmigen](../../manual_user/area_modules/Coaching_People.de.md#linemanager_educationmanager_confirm_membership). Bei Bezahlung mit PayPal gibt es diese Option nicht: Dort ist die Buchung mit der Zahlung sofort abgeschlossen.
+Sollen Linienvorgesetzte oder Ausbildungsverantwortliche über eine Teilnahme entscheiden, braucht es eine Buchung über ein Angebot. Wählen Sie im [Angebot](../../manual_user/area_modules/catalog2.0_angebote.de.md) der Durchführung unter "Mitgliedschaft" die Option "Mit Bestätigung". Wer über dieses Angebot gebucht wird, erhält eine ausstehende Mitgliedschaft. Linienvorgesetzte und Ausbildungsverantwortliche mit den nötigen Rechten akzeptieren sie im Coaching oder lehnen sie ab, siehe [Ausstehende Mitgliedschaften genehmigen](Coaching_People/Line_Managers.de.md#linemanager_educationmanager_confirm_membership). Bei Bezahlung mit PayPal gibt es diese Option nicht: Dort ist die Buchung mit der Zahlung sofort abgeschlossen.
 
 Fügen Sie Teilnehmer:innen selbst hinzu, gilt dasselbe, wenn Sie im Assistenten im Schritt "Buchungsauftrag" ein solches Angebot wählen. Der Schritt "Mitgliedschaft" bietet dann keine eigene Wahl zur Bestätigung.
 
@@ -706,7 +706,7 @@ Haben Sie eine Durchführung bereits angezeigt, finden Sie die Option zum Lösch
 [Modul Organisationen (Administrationshandbuch) >](../../manual_admin/administration/Modules_Organisations.de.md)<br>
 [Modul Gruppen (Administrationshandbuch) >](../../manual_admin/administration/Modules_Groups.de.md)<br>
 [Katalog 2.0 - Angebote >](../../manual_user/area_modules/catalog2.0_angebote.de.md)<br>
-[Coaching - Personen >](Coaching_People.de.md)<br>
+[Coaching - Personen >](Coaching_People/index.de.md)<br>
 [Navigation >](../basic_concepts/Navigation.de.md)<br>
 [Katalog 2.0 - Sortierung/Reihenfolge >](catalog2.0_sort_offers.de.md)<br>
 [Formulare - Übersicht >](../learningresources/Form/index.de.md)<br>

@@ -56,7 +56,7 @@ The column "What to do" is addressed to the persons who manage bookings. As a pa
 
 You set the status "Written off" for an order with the status "Open" with "Write off booking order". OpenOlat asks for confirmation: «Only the booking order will be written off! The participant's membership remains valid.» With "Write off booking order" you confirm; with "Keep booking order" the order stays "Open". Writing off is final: a written-off order no longer has a menu at the end of the row, and the buttons for several selected orders skip it.
 
-The status of the booking order does not tell whether the person is already a member. If the person booked through an offer with the membership "With confirmation", see [Offer concepts: Further conditions for offers](../basic_concepts/Offer_Concepts/Offer_Create.md#further_boundary_conditions), their membership remains pending until someone confirms it, even if the booking order shows "Done" or "Paid". Memberships are confirmed in the Course Planner in the [Tab Members](../area_modules/Course_Planner_Implementations.md#tab_members) or in coaching under [Confirm pending memberships](../area_modules/Coaching_People.md#linemanager_educationmanager_confirm_membership).
+The status of the booking order does not tell whether the person is already a member. If the person booked through an offer with the membership "With confirmation", see [Offer concepts: Further conditions for offers](../basic_concepts/Offer_Concepts/Offer_Create.md#further_boundary_conditions), their membership remains pending until someone confirms it, even if the booking order shows "Done" or "Paid". Memberships are confirmed in the Course Planner in the [Tab Members](../area_modules/Course_Planner_Implementations.md#tab_members) or in coaching under [Confirm pending memberships](../area_modules/Coaching_People/Line_Managers.md#linemanager_educationmanager_confirm_membership).
 
 ### Tabs and filters {: #order_status_tabs}
 
@@ -97,7 +97,7 @@ Outside the Course Planner there is only one change: in the detail view of a boo
 [Reports: Booking orders >](../area_modules/Reports_BookingOrders.md)<br>
 [PayPal Configuration >](../../manual_admin/administration/Payment_PayPal.md)<br>
 [Course Planner: Implementations >](../area_modules/Course_Planner_Implementations.md)<br>
-[Coaching - People >](../area_modules/Coaching_People.md)<br>
+[Coaching - People >](../area_modules/Coaching_People/index.md)<br>
 [Payment modules: Invoice >](../../manual_admin/administration/Payment_Invoice.md)
 
 **Further reading**<br>

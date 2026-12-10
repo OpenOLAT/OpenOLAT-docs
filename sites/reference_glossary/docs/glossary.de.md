@@ -1992,13 +1992,13 @@ Der Bereich des Coaching für den Korrektur-Workflow der Tests. Besitzende eines
 
 Der Bereich des Coaching mit den Buchungen von Durchführungen, die noch eine Bestätigung brauchen. Er erscheint, wenn Course Planner und Rechnungen eingeschaltet sind und die Person das Recht Ausstehende Kursbuchungen hat.
 
-*Englisch: Pending memberships* · *Früher: Ausstehende Bestätigungen, Pending confirmations* · [Handbuch](../manual_user/area_modules/Coaching_People.de.md)
+*Englisch: Pending memberships* · *Früher: Ausstehende Bestätigungen, Pending confirmations* · [Handbuch](../manual_user/area_modules/Coaching_People/index.de.md)
 
 ### Ausstehende Mitgliedschaften (Begriff)
 
 Die Mitgliedschaften einer Person in Durchführungen, die eine Genehmigung durch Linienvorgesetzte oder Ausbildungsverantwortliche brauchen. In der Detailansicht der Person im Coaching stehen dazu Akzeptieren und Ablehnen.
 
-*Englisch: Pending memberships* · [Handbuch](../manual_user/area_modules/Coaching_People.de.md)
+*Englisch: Pending memberships* · [Handbuch](../manual_user/area_modules/Coaching_People/index.de.md)
 
 ### Betreuer:innen Benachrichtigungen
 
@@ -2064,13 +2064,13 @@ Der Bereich des Coaching, der alle Kurse auflistet, in denen die Person Betreuer
 
 Der Bereich des Coaching, der alle von einer Person betreuten Teilnehmenden über alle Kurse hinweg auflistet, gruppiert nach der Rolle, die man ihnen gegenüber hat. Von dort führt ein Klick zum Bewertungswerkzeug der Person.
 
-*Englisch: People* · [Handbuch](../manual_user/area_modules/Coaching_People.de.md)
+*Englisch: People* · [Handbuch](../manual_user/area_modules/Coaching_People/index.de.md)
 
 ### Personenbeziehungen
 
 Die Personenliste im Coaching für eine Beziehungsrolle, etwa Mentor:in zu Mentee: Sie zeigt die Personen, zu denen die angemeldete Person diese Beziehung als Quelle hat, und erlaubt, was die Rechte der Rolle freigeben.
 
-*Englisch: User relations* · [Handbuch](../manual_user/area_modules/Coaching_People.de.md)
+*Englisch: User relations* · [Handbuch](../manual_user/area_modules/Coaching_People/index.de.md)
 
 ### Personensuche
 

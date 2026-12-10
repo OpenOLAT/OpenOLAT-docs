@@ -18,7 +18,7 @@ Which areas of the main navigation a role opens is shown on the page [Roles and 
 
 * **Author**: Authors create courses and other learning resources such as tests, videos and portfolio templates. For this they open Authoring in the main navigation. There they find all courses and learning resources they have access to. Teachers or e-learning managers often receive this role.
 * **Learning resource manager**: Learning resource managers manage the courses and learning resources of their organisation, even without being entered there as owner. They automatically have owner rights (full access) for all courses and learning resources belonging to their own organisation (see [Administrative access](../../learningresources/Access_configuration.md#administrative-release)). In the status "Finished", "Trash" or "Deleted" they only have read access. In Authoring they find these courses and learning resources and can copy and export them.
-* **Line manager**: Line managers follow the learning progress of the people in their organisation [in Coaching](../../area_modules/Coaching_People.md#linemanager_educationmanager): `Coaching > People`. What they may see and do there, for example accept pending course booking orders or book a person into an implementation, is set by system administrators per organisation in the system administration with [rights](../../../manual_admin/administration/Modules_Organisations.md#edit_linemanager). Line managers do not design courses themselves; that remains reserved for course owners, while coaches accompany and assess the participants. In addition, OpenOlat can notify them automatically when a person in their organisation receives a certificate.
+* **Line manager**: Line managers follow the learning progress of the people in their organisation [in Coaching](../../area_modules/Coaching_People/Line_Managers.md#linemanager_educationmanager): `Coaching > People`. What they may see and do there, for example accept pending course booking orders or book a person into an implementation, is set by system administrators per organisation in the system administration with [rights](../../../manual_admin/administration/Modules_Organisations.md#edit_linemanager). Line managers do not design courses themselves; that remains reserved for course owners, while coaches accompany and assess the participants. In addition, OpenOlat can notify them automatically when a person in their organisation receives a certificate.
 * **Education manager**: Education managers have rights for their organisation and all organisations below it. They have rights in Coaching, even if they are not entered there as coach, and take on administrative tasks, for example checking booking orders or blocking accounts.
 * **Principal**: Principals see many areas of the system, but read-only. They cannot change anything and cannot edit objects.
 * **Absence manager**: Absence managers manage the absences of their organisation. For this they open the menu item "Absence management" in the main navigation.
@@ -327,7 +327,7 @@ With this right, members open "Course DB" in the "Administration" menu of the co
 
 If one person supports another beyond individual courses, for example as mentor, learning guide or superior, you map this with a relation between the two accounts. System administrators create the roles for this themselves in the system administration:<br>
 `Administration > Modules > Role user to user`<br>
-Each of these roles has a contra-role that names the other side of the relation. System administrators equip the roles with rights of their own. How supporters accompany their people in Coaching is described on the page [Coaching - People](../../area_modules/Coaching_People.md).
+Each of these roles has a contra-role that names the other side of the relation. System administrators equip the roles with rights of their own. How supporters accompany their people in Coaching is described on the page [Coaching - People](../../area_modules/Coaching_People/index.md).
 
 Once the roles are set up, you connect two accounts in the user management via one of these roles. How to do this is described on the page [Define relations](../Assign_Roles.md#role_assignment_relations).
 
@@ -348,7 +348,7 @@ There, each role and its contra-role appear as separate entries. Clicking an ent
 [Course Planner: Overview >](../../area_modules/Course_Planner/index.md)<br>
 [Roles and their working areas >](../Roles_Home_Areas.md)<br>
 [Access configuration >](../../learningresources/Access_configuration.md)<br>
-[Coaching - People >](../../area_modules/Coaching_People.md)<br>
+[Coaching - People >](../../area_modules/Coaching_People/index.md)<br>
 [Module Organisations >](../../../manual_admin/administration/Modules_Organisations.md)<br>
 [User management >](../../../manual_admin/usermanagement/index.md)<br>
 [Group Management >](../../area_modules/Group_Management.md)<br>

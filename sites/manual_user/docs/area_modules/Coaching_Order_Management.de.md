@@ -86,7 +86,7 @@ Angezeigt werden die Kursbausteine "Aufgabe", bei denen die "Zuweisung Betreuend
 [Coaching: Bewertungsaufträge >](../area_modules/Coaching_Assessment_Orders.de.md)
 
 **Weiterführend**<br>
-[Coaching: Personen >](../area_modules/Coaching_People.de.md)<br>
+[Coaching: Personen >](../area_modules/Coaching_People/index.de.md)<br>
 [Coaching: Kurse >](../area_modules/Coaching_Courses.de.md)<br>
 [Coaching: Bildungsprodukte >](../area_modules/Coaching_Educational_Products.de.md)<br>
 [Coaching: Termine / Absenzen >](../area_modules/Coaching_Events_Absences.de.md)<br>

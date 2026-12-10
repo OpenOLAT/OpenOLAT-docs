@@ -13,7 +13,7 @@
 
 Sind Sie zugleich Besitzer:in, Betreuer:in oder Klassenlehrer:in, sehen Sie die anstehenden Termine der laufenden Woche schon auf der Einstiegsseite des Coachings im Widget "Termine". Über den Button "Termine / Absenzen" in der Gruppe "Steuerung" der Einstiegsseite öffnen Sie die ganze Verwaltung mit den Tabs "Cockpit", "Termine", "Absenzen", "Meldungen", "Rekurse" und "Personensuche".
 
-Hier sehen Sie die Termine und Absenzen über alle Kurse hinweg, für die Sie zuständig sind. Suchen Sie die Termine einer einzelnen Person, etwa als Linienvorgesetzte:r, finden Sie diese in der Detailansicht der Person im Tab [Termine & Abwesenheiten](Coaching_People.de.md#tab_lectures). Dort gelten eigene Voraussetzungen.
+Hier sehen Sie die Termine und Absenzen über alle Kurse hinweg, für die Sie zuständig sind. Suchen Sie die Termine einer einzelnen Person, etwa als Linienvorgesetzte:r, finden Sie diese in der Detailansicht der Person im Tab [Termine & Abwesenheiten](Coaching_People/Person_Detail_View.de.md#tab_lectures). Dort gelten eigene Voraussetzungen.
 
 
 ## Als Dozent:in - Als Klassenlehrer:in [:octicons-tag-16:{ title="ab Release 14.1 (OO-4216)" }](https://track.frentix.com/issue/OO-4216) {: #tabs_coach-master_coach}
@@ -158,7 +158,7 @@ Mit dem Link "Suche nach Teilnehmer:innen" kehren Sie zur Personensuche zurück.
 **Auf dieser Seite erwähnt**<br>
 [Modul Termine / Absenzen >](../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
 [Kurseinstellungen - Tab Durchführung >](../learningresources/Course_Settings_Execution.de.md)<br>
-[Coaching - Personen >](../../manual_user/area_modules/Coaching_People.de.md)<br>
+[Coaching - Personen >](Coaching_People/index.de.md)<br>
 [Course Planner: Übersicht >](../../manual_user/area_modules/Course_Planner/index.de.md)<br>
 [Absenzenverwaltung >](../area_modules/Absence_Management.de.md)
 

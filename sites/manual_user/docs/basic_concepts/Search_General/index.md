@@ -130,7 +130,7 @@ How you open the metadata of a file in a folder, lock a file and what the field 
 
 **Further reading**<br>
 [User search >](../../../manual_admin/usermanagement/Search_Users.md)<br>
-[Coaching - People >](../../area_modules/Coaching_People.md)<br>
+[Coaching - People >](../../area_modules/Coaching_People/index.md)<br>
 [Catalog 2.0: Overview >](../../area_modules/catalog2.0/index.md)<br>
 [Course Planner: Overview >](../../area_modules/Course_Planner/index.md)<br>
 [Course Element "Folder" >](../../learningresources/Course_Element_Folder.md)<br>

@@ -40,7 +40,7 @@ OpenOlat records every booking through an offer as a booking order. The booking 
 * **In the Course Planner:** Whoever manages the members of the implementation selects "Pending" above the member list and decides with "Accept" or "Decline", for all persons at once with "Accept all":<br>
 `Course Planner > Implementations > "your implementation" > Tab Members`<br>
 See [Tab Members](../../area_modules/Course_Planner_Implementations.md#tab_members).
-* **In Coaching:** If the payment module Invoice is switched on, line managers and education managers with the rights "View bookings" and "Pending course booking orders" also decide in the detail view of the booking person in the tab "Bookings", see [Confirm pending memberships](../../area_modules/Coaching_People.md#linemanager_educationmanager_confirm_membership).
+* **In Coaching:** If the payment module Invoice is switched on, line managers and education managers with the rights "View bookings" and "Pending course booking orders" also decide in the detail view of the booking person in the tab "Bookings", see [Confirm pending memberships](../../area_modules/Coaching_People/Line_Managers.md#linemanager_educationmanager_confirm_membership).
 
 With the option "Standard", the membership is active right after the booking.
 
@@ -96,7 +96,7 @@ Adapt the metadata and description of this course to the learning resource it co
 [Catalog 2.0 - Offers >](../../area_modules/catalog2.0_angebote.md)<br>
 [Payment and credit points >](Offer_Payment.md)<br>
 [Course Planner: Implementations >](../../area_modules/Course_Planner_Implementations.md)<br>
-[Coaching - People >](../../area_modules/Coaching_People.md)<br>
+[Coaching - People >](../../area_modules/Coaching_People/index.md)<br>
 [Cancellation >](Offer_Cancellation.md)<br>
 [Become a group member >](../../groups/Group_Membership.md)<br>
 [Group Administration >](../../groups/Group_Administration/index.md)

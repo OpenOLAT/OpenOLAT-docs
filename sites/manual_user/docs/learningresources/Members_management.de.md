@@ -49,7 +49,7 @@ Die Spalte "Herkunft" zeigt, über welchen Weg eine Person Mitglied des Kurses w
 
 Wollen Sie mehr über ein Mitglied wissen, etwa seit wann es im Kurs ist oder über welche Gruppe es dazukam, öffnen Sie seine Detailansicht. Klicken Sie dazu auf den Vor- oder Nachnamen der Person oder auf das Plus-Symbol am Anfang ihrer Zeile. Die Zeile klappt auf und zeigt die Detailansicht direkt in der Tabelle.
 
-Oben stehen Profilbild und Name der Person, daneben kleine Buttons, etwa für die Visitenkarte und für eine E-Mail. Betreuen Sie die Person als Besitzer:in, Betreuer:in oder Klassenlehrer:in, öffnen Sie mit dem Button mit dem Coaching-Symbol ("In Coaching öffnen") ihre Detailansicht im Coaching in einem neuen Browser-Tab. Unter welchen Bedingungen der Button erscheint, beschreibt [Coaching - Personen](../area_modules/Coaching_People.de.md#person_detail_view). [:octicons-tag-16:{ title="ab Release 21.2 (OO-9951)" }](https://track.frentix.com/issue/OO-9951){:target="_blank"}
+Oben stehen Profilbild und Name der Person, daneben kleine Buttons, etwa für die Visitenkarte und für eine E-Mail. Betreuen Sie die Person als Besitzer:in, Betreuer:in oder Klassenlehrer:in, öffnen Sie mit dem Button mit dem Coaching-Symbol ("In Coaching öffnen") ihre Detailansicht im Coaching in einem neuen Browser-Tab. Unter welchen Bedingungen der Button erscheint, beschreibt [Coaching - Personen: Teilnehmer:innen](../area_modules/Coaching_People/Participants.de.md#person_detail_view). [:octicons-tag-16:{ title="ab Release 21.2 (OO-9951)" }](https://track.frentix.com/issue/OO-9951){:target="_blank"}
 
 Zu den Angaben zur Person gehört der "Kontotyp". Hat die Person den Kurs schon einmal geöffnet, kommt "Kurs Beitritt" dazu: das Datum, an dem sie den Kurs zum ersten Mal geöffnet hat. Darf Ihre Rolle den letzten Besuch anderer Personen sehen, was die Administration im [Modul Datenschutz](../../manual_admin/administration/Modules_Privacy.de.md#settings) festlegt, zeigt die Detailansicht bei diesen Personen ausserdem "Zuletzt geöffnet" und "Anzahl Kursaufrufe". Mit dem Button "Mitglied bearbeiten" ändern Sie die Kursrollen der Person, siehe [Mitglied bearbeiten](#edit_user_info). Darunter folgen, sofern zutreffend, bis zu drei Herkunfts-Abschnitte:
 
@@ -71,7 +71,7 @@ Brauchen Sie die Rolle einer Person in jeder einzelnen Gruppe und in jedem Eleme
 
 ### Mitglied bearbeiten {: #edit_user_info}
 
-Soll eine Person im Kurs eine weitere Rolle erhalten oder eine Rolle abgeben, öffnen Sie in ihrer [Detailansicht](#member_details) mit dem Button "Mitglied bearbeiten" den gleichnamigen Dialog. Oben zeigt er die Angaben zur Person mit den kleinen Buttons neben dem Namen, bei einer von Ihnen betreuten Person auch mit "In Coaching öffnen" (Bedingungen siehe [Coaching - Personen](../area_modules/Coaching_People.de.md#person_detail_view)). Darunter setzen oder entfernen Sie die Häkchen bei den Kursrollen.
+Soll eine Person im Kurs eine weitere Rolle erhalten oder eine Rolle abgeben, öffnen Sie in ihrer [Detailansicht](#member_details) mit dem Button "Mitglied bearbeiten" den gleichnamigen Dialog. Oben zeigt er die Angaben zur Person mit den kleinen Buttons neben dem Namen, bei einer von Ihnen betreuten Person auch mit "In Coaching öffnen" (Bedingungen siehe [Coaching - Personen: Teilnehmer:innen](../area_modules/Coaching_People/Participants.de.md#person_detail_view)). Darunter setzen oder entfernen Sie die Häkchen bei den Kursrollen.
 
 ![Kontotyp, Kurs Beitritt, Zuletzt geöffnet und Anzahl Kursaufrufe der Person, darunter Checkboxen für die Kursrollen Besitzer:in, Betreuer:in und Teilnehmer:in](assets/members_management_edit_member_v1_de.png){ class="shadow lightbox" title="Dialog Mitglied bearbeiten in der Mitgliederverwaltung des Kurses · 2026.12.10" }
 
@@ -271,7 +271,7 @@ Sind kursbezogene Nutzungsbedingungen oder die kursbezogene Datenschutzerklärun
 
 **Auf dieser Seite erwähnt**<br>
 [Rollen und Rechte: Welche Rollen gibt es? >](../basic_concepts/Roles/index.de.md)<br>
-[Coaching - Personen >](../area_modules/Coaching_People.de.md)<br>
+[Coaching - Personen >](../area_modules/Coaching_People/index.de.md)<br>
 [Modul Datenschutz >](../../manual_admin/administration/Modules_Privacy.de.md)<br>
 [Kurs-Administration: Archivierung & Reports >](Course_Archiving/index.de.md)<br>
 [Kurs-Administration: Übersicht >](Administration/index.de.md)<br>

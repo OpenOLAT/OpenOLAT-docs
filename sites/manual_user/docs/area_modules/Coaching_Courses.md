@@ -154,7 +154,7 @@ In the scope "Other resources", the list shows no participant, progress and cert
 
 **Further reading**<br>
 [Assessment tool - overview >](../learningresources/Assessment_tool_overview/index.md)<br>
-[Coaching: People >](../../manual_user/area_modules/Coaching_People.md)<br>
+[Coaching: People >](Coaching_People/index.md)<br>
 [Coaching: Educational products >](../../manual_user/area_modules/Coaching_Educational_Products.md)<br>
 [Coaching: Events / Absences >](../../manual_user/area_modules/Coaching_Events_Absences.md)<br>
 [Coaching: Assessment orders >](../area_modules/Coaching_Assessment_Orders.md)<br>

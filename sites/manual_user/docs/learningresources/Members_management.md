@@ -48,7 +48,7 @@ The column "Origin" shows the way a person became a member of the course (course
 
 If you want to know more about a member, for example since when they have been in the course or through which group they joined, open their detail view. To do so, click on the first or last name of the person or on the plus icon at the start of their row. The row expands and shows the detail view directly in the table.
 
-At the top you see the profile picture and the name of the person, next to them small buttons, for example for the visiting card and for an e-mail. If you coach the person as owner, coach or master coach, you open their detail view in Coaching in a new browser tab with the button with the Coaching icon ("Open in Coaching"). The conditions under which the button appears are described in [Coaching - People](../area_modules/Coaching_People.md#person_detail_view). [:octicons-tag-16:{ title="from Release 21.2 (OO-9951)" }](https://track.frentix.com/issue/OO-9951){:target="_blank"}
+At the top you see the profile picture and the name of the person, next to them small buttons, for example for the visiting card and for an e-mail. If you coach the person as owner, coach or master coach, you open their detail view in Coaching in a new browser tab with the button with the Coaching icon ("Open in Coaching"). The conditions under which the button appears are described in [Coaching - People: Participants](../area_modules/Coaching_People/Participants.md#person_detail_view). [:octicons-tag-16:{ title="from Release 21.2 (OO-9951)" }](https://track.frentix.com/issue/OO-9951){:target="_blank"}
 
 The details of the person include the "User type". If the person has already opened the course, the "Added date" is added: the date on which they opened the course for the first time. If your role may see the last visit of other people, which the administration defines in the [Privacy module](../../manual_admin/administration/Modules_Privacy.md#settings), the detail view also shows "Last usage" and "Visits" for these people. With the button "Edit member" you change the course roles of the person, see [Edit member](#edit_user_info). Below, where applicable, up to three origin sections follow:
 
@@ -70,7 +70,7 @@ If you need the role of a person in each individual group and in each element of
 
 ### Edit member {: #edit_user_info}
 
-If a person in the course is to receive another role or give up a role, open the dialog of the same name in their [detail view](#member_details) with the button "Edit member". At the top it shows the details of the person with the small buttons next to the name, for a person you coach also with "Open in Coaching" (conditions see [Coaching - People](../area_modules/Coaching_People.md#person_detail_view)). Below, you set or remove the checkmarks for the course roles.
+If a person in the course is to receive another role or give up a role, open the dialog of the same name in their [detail view](#member_details) with the button "Edit member". At the top it shows the details of the person with the small buttons next to the name, for a person you coach also with "Open in Coaching" (conditions see [Coaching - People: Participants](../area_modules/Coaching_People/Participants.md#person_detail_view)). Below, you set or remove the checkmarks for the course roles.
 
 ![User type, Added date, Last usage and Visits of the person, below them checkboxes for the course roles Owner, Coach and Participant](assets/members_management_edit_member_v1_en.png){ class="shadow lightbox" title="Edit member dialog in the members management of the course · 2026.12.10" }
 
@@ -270,7 +270,7 @@ If course-related terms of use or the course-related privacy policy are [activat
 
 **Mentioned on this page**<br>
 [Roles and Rights: Which roles are available? >](../basic_concepts/Roles/index.md)<br>
-[Coaching - People >](../area_modules/Coaching_People.md)<br>
+[Coaching - People >](../area_modules/Coaching_People/index.md)<br>
 [Module Privacy >](../../manual_admin/administration/Modules_Privacy.md)<br>
 [Course Administration: Archiving & Reports >](Course_Archiving/index.md)<br>
 [Course Administration: Overview >](Administration/index.md)<br>

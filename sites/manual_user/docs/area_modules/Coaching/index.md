@@ -30,7 +30,7 @@ You only see the buttons that match your roles and the modules switched on. A gr
 
 | Button | Purpose |
 |---|---|
-| [People](../Coaching_People.md) | Participants you coach, with their courses and their detail view |
+| [People](../Coaching_People/index.md) | Participants you coach, with their courses and their detail view |
 | [Courses](../Coaching_Courses.md) | Courses you coach |
 | [Educational products](../Coaching_Educational_Products.md) | Educational products you coach, with their implementations |
 | [Groups](../Coaching_Groups.md) | Groups linked in courses you coach |
@@ -41,7 +41,7 @@ You only see the buttons that match your roles and the modules switched on. A gr
 |---|---|
 | [Events / Absences](../Coaching_Events_Absences.md) | Events, attendance and absence notices across all courses you are responsible for |
 | [Assessment orders](../Coaching_Assessment_Orders.md) | Assessments assigned to you |
-| [Pending memberships](../Coaching_People.md#linemanager_educationmanager_confirm_membership) | Membership requests awaiting your confirmation |
+| [Pending memberships](../Coaching_People/Line_Managers.md#linemanager_educationmanager_confirm_membership) | Membership requests awaiting your confirmation |
 | [Reports](../Coaching_Reports/index.md) | Create and download reports |
 
 **Administration: the management of graders and their orders**
@@ -63,7 +63,7 @@ The roles that open a button come from four families:
 * **Organisation roles**: You are a [line manager or an education manager](../../basic_concepts/Roles/index.md#org), or you have a role from a [user relation](../../basic_concepts/Roles/index.md#relations), for example as a mentor. The administrative roles administrator, learning resource manager and principal also belong here.
 * **Other roles**: You are a teacher of an event, a corrector of a test or the owner of a test with correction workflow.
 
-One role that meets the condition of a button is enough. You can have several roles at the same time, for example coach in a course and line manager in your organisation. You then see the buttons of all your roles together. What the individual roles mean is described in [Roles and Rights](../../basic_concepts/Roles/index.md); which people you coach in which role is described in [Coaching - People](../Coaching_People.md#people_who).
+One role that meets the condition of a button is enough. You can have several roles at the same time, for example coach in a course and line manager in your organisation. You then see the buttons of all your roles together. What the individual roles mean is described in [Roles and Rights](../../basic_concepts/Roles/index.md); which people you coach in which role is described in [Coaching - People](../Coaching_People/index.md#people_who).
 
 ![Buttons and widgets against the roles: Educational products only with a role in an implementation, Pending memberships only with an organisation role and right](../assets/coaching_visibility_buttons_v1_de.svg){ class="shadow lightbox" title="Who sees which button and which widget · 2026.12.10" }
 
@@ -143,7 +143,7 @@ Additionally, administrative roles have access.
 
 The Coaching Tool often shows a list of the people you coach. If you coach people in several roles, for example as a coach in one course and also as an education manager, you select the role with the scopes above the list. The list then only shows the people you coach in this role.
 
-Above the "People" list, the scopes appear in this order, each only with the matching role: "Participants" for the participants of the courses in which you are coach, owner or master coach, then "As principal", "As line manager", "As education manager" and "As" with the name of each own role of a person relationship. If you only have one of these roles, the scopes are absent and the list directly shows your people. "Participants" counts as one scope, even if you are a coach in one course and an owner in another. The details are described in [Coaching - People](../Coaching_People.md#people_who). [:octicons-tag-16:{ title="from Release 21.2 (OO-9946)" }](https://track.frentix.com/issue/OO-9946)
+Above the "People" list, the scopes appear in this order, each only with the matching role: "Participants" for the participants of the courses in which you are coach, owner or master coach, then "As principal", "As line manager", "As education manager" and "As" with the name of each own role of a person relationship. If you only have one of these roles, the scopes are absent and the list directly shows your people. "Participants" counts as one scope, even if you are a coach in one course and an owner in another. The details are described in [Coaching - People](../Coaching_People/index.md#people_who). [:octicons-tag-16:{ title="from Release 21.2 (OO-9946)" }](https://track.frentix.com/issue/OO-9946)
 
 ![Marked scope buttons above the people list: Participants is selected, next to it As line manager; which scope buttons appear depends on your roles](../assets/coaching_focus_elements_v3_en.png){ class="shadow lightbox" title="People list in Coaching · 2026.12.09" }
 
@@ -154,7 +154,7 @@ Above the "People" list, the scopes appear in this order, each only with the mat
 
 ## User search {: #user_search}
 
-If you are looking for a specific person you coach, enter their name in the search field next to the title of the entry page. OpenOlat opens the "People" list directly with the matches. The search field only appears if you also see the "People" button, see [Who sees which button?](#visibility). Administrators, learning resource managers and principals can also search by username and further account details via the "Search form" link below the search field. Administrators and learning resource managers without a further coaching role see neither the search field nor the link. The section [Search for people](../Coaching_People.md#user_search) describes how the search works.
+If you are looking for a specific person you coach, enter their name in the search field next to the title of the entry page. OpenOlat opens the "People" list directly with the matches. The search field only appears if you also see the "People" button, see [Who sees which button?](#visibility). Administrators, learning resource managers and principals can also search by username and further account details via the "Search form" link below the search field. Administrators and learning resource managers without a further coaching role see neither the search field nor the link. The section [Search for people](../Coaching_People/index.md#user_search) describes how the search works.
 
 [To the top of the page ^](#coaching)
 

@@ -41,7 +41,7 @@ When you then click on a username, the assessment tool for that person opens and
 ## Further information {: #further_information}
 
 **Further reading**<br>
-[Coaching: People >](../area_modules/Coaching_People.md)<br>
+[Coaching: People >](../area_modules/Coaching_People/index.md)<br>
 [Coaching: Courses >](../area_modules/Coaching_Courses.md)<br>
 [Coaching: Educational products >](../area_modules/Coaching_Educational_Products.md)<br>
 [Coaching: Events / Absences >](../area_modules/Coaching_Events_Absences.md)<br>

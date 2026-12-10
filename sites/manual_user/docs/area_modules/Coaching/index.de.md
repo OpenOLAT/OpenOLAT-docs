@@ -30,7 +30,7 @@ Sie sehen nur die Buttons, die zu Ihren Rollen und zu den eingeschalteten Module
 
 | Button | Wozu |
 |---|---|
-| [Personen](../Coaching_People.de.md) | Teilnehmende, die Sie betreuen, mit ihren Kursen und ihrer Detailansicht |
+| [Personen](../Coaching_People/index.de.md) | Teilnehmende, die Sie betreuen, mit ihren Kursen und ihrer Detailansicht |
 | [Kurse](../Coaching_Courses.de.md) | Kurse, die Sie betreuen |
 | [Bildungsprodukte](../Coaching_Educational_Products.de.md) | Bildungsprodukte, die Sie betreuen, mit ihren Durchführungen |
 | [Gruppen](../Coaching_Groups.de.md) | Gruppen in Kursen, die Sie betreuen |
@@ -41,7 +41,7 @@ Sie sehen nur die Buttons, die zu Ihren Rollen und zu den eingeschalteten Module
 |---|---|
 | [Termine / Absenzen](../Coaching_Events_Absences.de.md) | Termine, Anwesenheiten und Absenzmeldungen über alle Kurse, für die Sie zuständig sind |
 | [Bewertungsaufträge](../Coaching_Assessment_Orders.de.md) | Bewertungen, die Ihnen zugewiesen sind |
-| [Ausstehende Mitgliedschaften](../Coaching_People.de.md#linemanager_educationmanager_confirm_membership) | Mitgliedschaftsanfragen, die auf Ihre Bestätigung warten |
+| [Ausstehende Mitgliedschaften](../Coaching_People/Line_Managers.de.md#linemanager_educationmanager_confirm_membership) | Mitgliedschaftsanfragen, die auf Ihre Bestätigung warten |
 | [Reports](../Coaching_Reports/index.de.md) | Reports erstellen und herunterladen |
 
 **Administration: die Verwaltung der Korrektor:innen und ihrer Aufträge**
@@ -63,7 +63,7 @@ Die Rollen, die einen Button öffnen, stammen aus vier Familien:
 * **Organisationsrollen**: Sie sind [Linienvorgesetzte:r oder Ausbildungsverantwortliche:r](../../basic_concepts/Roles/index.de.md#org), oder Sie haben eine Rolle aus einer [Personenbeziehung](../../basic_concepts/Roles/index.de.md#relations), zum Beispiel als Mentor:in. Dazu gehören auch die administrativen Rollen Administrator:in, Lernressourcenverwalter:in und Principal.
 * **Weitere Rollen**: Sie sind Dozent:in eines Termins, Korrektor:in eines Tests oder Besitzer:in eines Tests mit Korrektur-Workflow.
 
-Es genügt eine Rolle, die die Bedingung eines Buttons erfüllt. Sie können mehrere Rollen zugleich haben, etwa in einem Kurs Betreuer:in und in Ihrer Organisation Linienvorgesetzte:r. Dann sehen Sie die Buttons aller Ihrer Rollen zusammen. Was die einzelnen Rollen bedeuten, beschreibt [Rollen und Rechte](../../basic_concepts/Roles/index.de.md); welche Personen Sie in welcher Rolle betreuen, beschreibt [Coaching - Personen](../Coaching_People.de.md#people_who).
+Es genügt eine Rolle, die die Bedingung eines Buttons erfüllt. Sie können mehrere Rollen zugleich haben, etwa in einem Kurs Betreuer:in und in Ihrer Organisation Linienvorgesetzte:r. Dann sehen Sie die Buttons aller Ihrer Rollen zusammen. Was die einzelnen Rollen bedeuten, beschreibt [Rollen und Rechte](../../basic_concepts/Roles/index.de.md); welche Personen Sie in welcher Rolle betreuen, beschreibt [Coaching - Personen](../Coaching_People/index.de.md#people_who).
 
 ![Buttons und Widgets gegen die Rollen: Bildungsprodukte nur mit einer Rolle in einer Durchführung, Ausstehende Mitgliedschaften nur mit Organisationsrolle und Recht](../assets/coaching_visibility_buttons_v1_de.svg){ class="shadow lightbox" title="Wer welchen Button und welches Widget sieht · 2026.12.10" }
 
@@ -143,7 +143,7 @@ Daneben haben auch administrative Rollen Zugriff.
 
 Im Coaching Tool sehen Sie oft eine Liste der Personen, die Sie betreuen. Betreuen Sie Personen in mehreren Rollen, sind Sie zum Beispiel in einem Kurs Betreuer:in und daneben Ausbildungsverantwortliche:r, wählen Sie die Rolle mit den Fokus-Elementen über der Liste. Die Liste zeigt dann nur die Personen, die Sie in dieser Rolle betreuen.
 
-Über der Liste "Personen" stehen die Fokus-Elemente in dieser Reihenfolge, jedes nur mit der passenden Rolle: "Teilnehmer:innen" für die Teilnehmenden der Kurse, in denen Sie Betreuer:in, Besitzer:in oder Klassenlehrer:in sind, dann "Als Principal", "Als Linienvorgesetzte:r", "Als Ausbildungsverantwortliche:r" und "Als" mit dem Namen jeder eigenen Rolle einer Personenbeziehung. Haben Sie nur eine dieser Rollen, fehlen die Fokus-Elemente, und die Liste zeigt gleich Ihre Personen. "Teilnehmer:innen" zählt dabei als ein Fokus, auch wenn Sie in einem Kurs Betreuer:in und in einem anderen Besitzer:in sind. Die Einzelheiten beschreibt [Coaching - Personen](../Coaching_People.de.md#people_who). [:octicons-tag-16:{ title="ab Release 21.2 (OO-9946)" }](https://track.frentix.com/issue/OO-9946)
+Über der Liste "Personen" stehen die Fokus-Elemente in dieser Reihenfolge, jedes nur mit der passenden Rolle: "Teilnehmer:innen" für die Teilnehmenden der Kurse, in denen Sie Betreuer:in, Besitzer:in oder Klassenlehrer:in sind, dann "Als Principal", "Als Linienvorgesetzte:r", "Als Ausbildungsverantwortliche:r" und "Als" mit dem Namen jeder eigenen Rolle einer Personenbeziehung. Haben Sie nur eine dieser Rollen, fehlen die Fokus-Elemente, und die Liste zeigt gleich Ihre Personen. "Teilnehmer:innen" zählt dabei als ein Fokus, auch wenn Sie in einem Kurs Betreuer:in und in einem anderen Besitzer:in sind. Die Einzelheiten beschreibt [Coaching - Personen](../Coaching_People/index.de.md#people_who). [:octicons-tag-16:{ title="ab Release 21.2 (OO-9946)" }](https://track.frentix.com/issue/OO-9946)
 
 ![Markierte Fokus-Buttons über der Personenliste: gewählt ist Teilnehmer:innen, daneben Als Linienvorgesetzte:r; welche Fokus-Buttons erscheinen, hängt von Ihren Rollen ab](../assets/coaching_focus_elements_v3_de.png){ class="shadow lightbox" title="Personenliste im Coaching · 2026.12.09" }
 
@@ -154,7 +154,7 @@ Im Coaching Tool sehen Sie oft eine Liste der Personen, die Sie betreuen. Betreu
 
 ## Personensuche {: #user_search}
 
-Suchen Sie eine bestimmte Person, die Sie betreuen, geben Sie ihren Namen im Suchfeld neben dem Titel der Einstiegsseite ein. OpenOlat öffnet die Liste "Personen" direkt mit den Treffern. Das Suchfeld erscheint nur, wenn Sie auch den Button "Personen" sehen, siehe [Wer sieht welchen Button?](#visibility). Administrator:innen, Lernressourcenverwalter:innen und Principals suchen über den Link "Suchformular" unter dem Suchfeld zusätzlich nach dem Anmeldenamen und weiteren Kontoangaben. Administrator:innen und Lernressourcenverwalter:innen ohne weitere Coaching-Rolle sehen weder das Suchfeld noch den Link. Wie die Suche funktioniert, beschreibt der Abschnitt [Personen suchen](../Coaching_People.de.md#user_search).
+Suchen Sie eine bestimmte Person, die Sie betreuen, geben Sie ihren Namen im Suchfeld neben dem Titel der Einstiegsseite ein. OpenOlat öffnet die Liste "Personen" direkt mit den Treffern. Das Suchfeld erscheint nur, wenn Sie auch den Button "Personen" sehen, siehe [Wer sieht welchen Button?](#visibility). Administrator:innen, Lernressourcenverwalter:innen und Principals suchen über den Link "Suchformular" unter dem Suchfeld zusätzlich nach dem Anmeldenamen und weiteren Kontoangaben. Administrator:innen und Lernressourcenverwalter:innen ohne weitere Coaching-Rolle sehen weder das Suchfeld noch den Link. Wie die Suche funktioniert, beschreibt der Abschnitt [Personen suchen](../Coaching_People/index.de.md#user_search).
 
 [Zum Seitenanfang ^](#coaching)
 

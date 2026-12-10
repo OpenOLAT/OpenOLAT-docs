@@ -2070,19 +2070,19 @@ The widget area of the Coaching entry page below the buttons, with the widgets C
 
 The Coaching area with the bookings of implementations that still need a confirmation. It appears when Course Planner and invoices are on and the person holds the right Pending course bookings.
 
-*German: Ausstehende Mitgliedschaften* · *Formerly: Ausstehende Bestätigungen, Pending confirmations* · [Manual](../manual_user/area_modules/Coaching_People.md)
+*German: Ausstehende Mitgliedschaften* · *Formerly: Ausstehende Bestätigungen, Pending confirmations* · [Manual](../manual_user/area_modules/Coaching_People/index.md)
 
 ### Pending memberships (concept)
 
 A person's memberships in implementations that need approval by a line manager or education manager. The person's detail view in Coaching offers Accept and Decline.
 
-*German: Ausstehende Mitgliedschaften* · [Manual](../manual_user/area_modules/Coaching_People.md)
+*German: Ausstehende Mitgliedschaften* · [Manual](../manual_user/area_modules/Coaching_People/index.md)
 
 ### People (Coaching)
 
 The area of the coaching site that lists all participants a person coaches across all courses, grouped by the role one holds towards them. From there one click leads to the person's assessment tool.
 
-*German: Personen* · [Manual](../manual_user/area_modules/Coaching_People.md)
+*German: Personen* · [Manual](../manual_user/area_modules/Coaching_People/index.md)
 
 ### People and courses
 
@@ -2112,7 +2112,7 @@ The selection with which a person picks one of their roles in the lists of Coach
 
 The people list in Coaching for a relation role, such as mentor to mentee: it shows the persons to whom the signed-in person holds this relation as source, and allows what the role's rights grant.
 
-*German: Personenbeziehungen* · [Manual](../manual_user/area_modules/Coaching_People.md)
+*German: Personenbeziehungen* · [Manual](../manual_user/area_modules/Coaching_People/index.md)
 
 ### User search
 

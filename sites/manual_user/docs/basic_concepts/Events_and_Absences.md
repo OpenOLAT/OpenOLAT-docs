@@ -198,7 +198,7 @@ Depending on the task and the role, you find the absence management in seven pla
 [Coaching - Events and Absences >](../area_modules/Coaching_Events_Absences.md)
 
 **Further reading**<br>
-[Coaching - People >](../area_modules/Coaching_People.md)
+[Coaching - People >](../area_modules/Coaching_People/index.md)
 
 [To the top of the page ^](#events_and_absences)
 

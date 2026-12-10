@@ -201,7 +201,7 @@ Je nach Aufgabe und Rolle finden Sie die Absenzenverwaltung an sieben Stellen:
 [Coaching - Termine und Absenzen >](../area_modules/Coaching_Events_Absences.de.md)
 
 **Weiterführend**<br>
-[Coaching - Personen >](../area_modules/Coaching_People.de.md)
+[Coaching - Personen >](../area_modules/Coaching_People/index.de.md)
 
 [Zum Seitenanfang ^](#events_and_absences)
 

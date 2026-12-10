@@ -13,7 +13,7 @@
 
 If you are also an owner, coach or master coach, you already see the upcoming events of the current week on the Coaching entry page in the "Events" widget. The button "Events / Absences" in the group "Oversight" of the entry page opens the complete management with the tabs "Cockpit", "Events", "Absences", "Notices", "Appeals" and "User search".
 
-Here you see the events and absences across all courses you are responsible for. If you are looking for the events of a single person, for example as a line manager, you find them in the detail view of the person in the tab [Events & Absences](Coaching_People.md#tab_lectures). Separate prerequisites apply there.
+Here you see the events and absences across all courses you are responsible for. If you are looking for the events of a single person, for example as a line manager, you find them in the detail view of the person in the tab [Events & Absences](Coaching_People/Person_Detail_View.md#tab_lectures). Separate prerequisites apply there.
 
 
 ## As teacher - As master coach [:octicons-tag-16:{ title="from Release 14.1 (OO-4216)" }](https://track.frentix.com/issue/OO-4216) {: #tabs_coach-master_coach}
@@ -158,7 +158,7 @@ With the link "Search by participants" you return to the person search. In the s
 **Mentioned on this page**<br>
 [Module Events / Absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
 [Course Settings - Tab Execution >](../learningresources/Course_Settings_Execution.md)<br>
-[Coaching - People >](../../manual_user/area_modules/Coaching_People.md)<br>
+[Coaching - People >](Coaching_People/index.md)<br>
 [Course Planner: Overview >](../../manual_user/area_modules/Course_Planner/index.md)<br>
 [Absence management >](../area_modules/Absence_Management.md)
 

@@ -147,7 +147,7 @@ Line managers see the learning progress of their staff in Coaching. In this tab,
 
 ### The rights in detail [:octicons-tag-16:{ title="from Release 21.1 (OO-9490)" }](https://track.frentix.com/issue/OO-9490){:target="_blank"} {: #rights_linemanager}
 
-By default, no right is set. You can only set an indented right once the right above it is set; if you remove the upper right, OpenOlat also removes the indented ones. If a right is not set, the corresponding tab or button is missing completely in Coaching. What the tabs for line managers look like is shown in [Coaching - People](../../manual_user/area_modules/Coaching_People.md#person_detail_view_tabs).
+By default, no right is set. You can only set an indented right once the right above it is set; if you remove the upper right, OpenOlat also removes the indented ones. If a right is not set, the corresponding tab or button is missing completely in Coaching. What the tabs for line managers look like is shown in [Coaching - People: Person detail view](../../manual_user/area_modules/Coaching_People/Person_Detail_View.md#person_detail_view_tabs).
 
 * **View courses and CPL products**: The tab "Courses" appears in the detail view of a person.
     * **View course progress and status**: The people list and the tab "Courses" additionally show progress and success status.
@@ -158,7 +158,7 @@ By default, no right is set. You can only set an indented right once the right a
 * **View badges**: The tab "Badges" appears.
 * **View credit points**: The tab "Credit points" appears, with the credit point balance and the transactions of the person, read-only. The right only takes effect if the [credit points module](e-Assessment_Credit_Points.md) is also switched on.
 * **View bookings**: The tab "Bookings" appears if the module Catalog is also switched on.
-    * **Pending course booking orders**: Line managers see pending memberships of the person and can accept or decline them. This applies to memberships from a booking via an offer with the option "With confirmation", see [Coaching - People](../../manual_user/area_modules/Coaching_People.md#linemanager_educationmanager_confirm_membership).
+    * **Pending course booking orders**: Line managers see pending memberships of the person and can accept or decline them. This applies to memberships from a booking via an offer with the option "With confirmation", see [Coaching - People: Line managers and education managers](../../manual_user/area_modules/Coaching_People/Line_Managers.md#linemanager_educationmanager_confirm_membership).
     * **Booking orders report**: The reports of the category "Booking orders" are available under `Coaching > Reports`.
     * **Create booking on behalf of**: The button "Book on behalf of" appears.
 * **View groups**: The tab "Groups" appears.
@@ -167,7 +167,7 @@ By default, no right is set. You can only set an indented right once the right a
     * **Edit profile**: In the tab "Profile", line managers can edit the details of the person.
         * **Create accounts**: The button "Create account" appears in the people list.
         * **Edit administrative properties**: The tab "Profile" additionally shows the user properties that are marked with "Admin only" in the configuration of the user properties.
-    * **Pending account activation**: The button "Activate pending accounts" appears in the people list as soon as there are pending accounts.
+    * **Pending account activation**: The button "Activate pending accounts" appears in the people list as soon as there are pending accounts, see [Coaching - People: Line managers and education managers](../../manual_user/area_modules/Coaching_People/Line_Managers.md#linemanager_educationmanager_activate_accounts).
     * **Deactivate accounts**: The tab "Account" appears, in which the status of the account can be changed.
 * **View "Contact" action**: "Contact" appears in the menu "More actions" of the detail view.
 * **View "Reset password" action**: "Reset password" appears in the menu "More actions", except for people with the role author or a higher role.
@@ -278,7 +278,7 @@ Unlike self-registration, an organisation without an active mapping restricts no
 [Assign roles >](../usermanagement/Assign_roles.md)<br>
 [Course settings - Tab Share >](../../manual_user/learningresources/Course_Settings_Share/index.md)<br>
 [Authoring - Bulk Actions >](../../manual_user/area_modules/Authoring_BulkActions.md)<br>
-[Coaching - People >](../../manual_user/area_modules/Coaching_People.md)<br>
+[Coaching - People >](../../manual_user/area_modules/Coaching_People/index.md)<br>
 [e-Assessment Administration: Credit points >](e-Assessment_Credit_Points.md)<br>
 [Roles and Rights: Assign roles >](../../manual_user/basic_concepts/Assign_Roles.md)<br>
 [Core functions: Overview >](Core_functions/index.md)<br>

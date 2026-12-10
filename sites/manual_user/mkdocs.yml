@@ -161,7 +161,11 @@ nav:
     - Library: "area_modules/Library.md"
     - Coaching:
       - "area_modules/Coaching/index.md"
-      - People: "area_modules/Coaching_People.md"
+      - People:
+        - "area_modules/Coaching_People/index.md"
+        - Participants: "area_modules/Coaching_People/Participants.md"
+        - Line managers and education managers: "area_modules/Coaching_People/Line_Managers.md"
+        - Person detail view: "area_modules/Coaching_People/Person_Detail_View.md"
       - Courses: "area_modules/Coaching_Courses.md"
       - Educational products: "area_modules/Coaching_Educational_Products.md"
       - Groups: "area_modules/Coaching_Groups.md"

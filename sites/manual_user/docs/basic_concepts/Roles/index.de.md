@@ -18,7 +18,7 @@ Welche Bereiche der Hauptnavigation eine Rolle öffnet, zeigt die Seite [Rollen 
 
 * **Autor:in**: Autor:innen erstellen Kurse und weitere Lernressourcen wie Tests, Videos und Portfoliovorlagen. Dafür öffnen sie den Autorenbereich in der Hauptnavigation. Dort finden sie alle Kurse und Lernressourcen, auf die sie Zugriff haben. Die Rolle erhalten häufig Lehrende oder E-Learning-Verantwortliche.
 * **Lernressourcenverwalter:in**: Lernressourcenverwalter:innen verwalten die Kurse und Lernressourcen ihrer Organisation, auch ohne dort als Besitzer:in eingetragen zu sein. Sie haben automatisch Besitzerrechte (Vollzugriff) für alle Kurse und Lernressourcen, die der eigenen Organisation angehören (siehe [Administrative Freigabe](../../learningresources/Access_configuration.de.md#administrative-release)). Im Status "Beendet", "Papierkorb" oder "Gelöscht" haben sie nur Lesezugriff. Im Autorenbereich finden sie diese Kurse und Lernressourcen und können sie kopieren und exportieren.
-* **Linienvorgesetzte:r**: Linienvorgesetzte verfolgen [im Coaching](../../area_modules/Coaching_People.de.md#linemanager_educationmanager) den Lernfortschritt der Personen ihrer Organisation: `Coaching > Personen`. Was sie dort sehen und tun dürfen, zum Beispiel ausstehende Kursbuchungen akzeptieren oder eine Person in eine Durchführung einbuchen, legen Systemadministrator:innen je Organisation in der System-Administration mit [Rechten](../../../manual_admin/administration/Modules_Organisations.de.md#edit_linemanager) fest. Kurse selbst gestalten Linienvorgesetzte nicht, das bleibt Kursbesitzer:innen vorbehalten; die Teilnehmenden begleiten und bewerten die Betreuer:innen. Zusätzlich kann OpenOlat sie automatisch benachrichtigen, wenn eine Person ihrer Organisation ein Zertifikat erhält.
+* **Linienvorgesetzte:r**: Linienvorgesetzte verfolgen [im Coaching](../../area_modules/Coaching_People/Line_Managers.de.md#linemanager_educationmanager) den Lernfortschritt der Personen ihrer Organisation: `Coaching > Personen`. Was sie dort sehen und tun dürfen, zum Beispiel ausstehende Kursbuchungen akzeptieren oder eine Person in eine Durchführung einbuchen, legen Systemadministrator:innen je Organisation in der System-Administration mit [Rechten](../../../manual_admin/administration/Modules_Organisations.de.md#edit_linemanager) fest. Kurse selbst gestalten Linienvorgesetzte nicht, das bleibt Kursbesitzer:innen vorbehalten; die Teilnehmenden begleiten und bewerten die Betreuer:innen. Zusätzlich kann OpenOlat sie automatisch benachrichtigen, wenn eine Person ihrer Organisation ein Zertifikat erhält.
 * **Ausbildungsverantwortliche:r**: Ausbildungsverantwortliche haben Rechte für ihre Organisation und alle Organisationen darunter. Sie haben Rechte im Coaching, auch wenn sie dort nicht als Betreuer:in eingetragen sind, und übernehmen administrative Aufgaben, zum Beispiel Buchungsaufträge kontrollieren oder Konten sperren.
 * **Principal**: Principals sehen viele Bereiche des Systems, aber nur lesend. Sie können nichts ändern und keine Objekte bearbeiten.
 * **Absenzenverwalter:in**: Absenzenverwalter:innen verwalten die Absenzen ihrer Organisation. Dafür öffnen sie in der Hauptnavigation den Menüpunkt "Absenzenverwaltung".
@@ -327,7 +327,7 @@ Mit diesem Recht öffnen Mitglieder "Kurs DB" im Menü "Administration" des Kurs
 
 Betreut eine Person eine andere über einzelne Kurse hinaus, zum Beispiel als Mentor:in, Lernbegleiter:in oder Vorgesetzte:r, bilden Sie das mit einer Beziehung zwischen den beiden Konten ab. Die Rollen dafür legen Systemadministrator:innen in der System-Administration selbst an:<br>
 `Administration > Module > Rolle Person zu Person`<br>
-Jede dieser Rollen hat eine Gegenrolle, welche die andere Seite der Beziehung benennt. Systemadministrator:innen statten die Rollen mit eigenen Rechten aus. Wie Betreuende ihre Personen im Coaching begleiten, beschreibt die Seite [Coaching - Personen](../../area_modules/Coaching_People.de.md).
+Jede dieser Rollen hat eine Gegenrolle, welche die andere Seite der Beziehung benennt. Systemadministrator:innen statten die Rollen mit eigenen Rechten aus. Wie Betreuende ihre Personen im Coaching begleiten, beschreibt die Seite [Coaching - Personen](../../area_modules/Coaching_People/index.de.md).
 
 Sind die Rollen eingerichtet, verbinden Sie in der Benutzerverwaltung zwei Konten über eine dieser Rollen. Wie das geht, beschreibt die Seite [Beziehungen definieren](../Assign_Roles.de.md#role_assignment_relations).
 
@@ -348,7 +348,7 @@ Dort stehen jede Rolle und ihre Gegenrolle als eigene Einträge. Ein Klick auf e
 [Course Planner: Übersicht >](../../area_modules/Course_Planner/index.de.md)<br>
 [Rollen und ihre Arbeitsbereiche >](../Roles_Home_Areas.de.md)<br>
 [Zugangskonfiguration / Freigabe >](../../learningresources/Access_configuration.de.md)<br>
-[Coaching - Personen >](../../area_modules/Coaching_People.de.md)<br>
+[Coaching - Personen >](../../area_modules/Coaching_People/index.de.md)<br>
 [Modul Organisationen >](../../../manual_admin/administration/Modules_Organisations.de.md)<br>
 [Benutzerverwaltung >](../../../manual_admin/usermanagement/index.de.md)<br>
 [Gruppenverwaltung >](../../area_modules/Group_Management.de.md)<br>

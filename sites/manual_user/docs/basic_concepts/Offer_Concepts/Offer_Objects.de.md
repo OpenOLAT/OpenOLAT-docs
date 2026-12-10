@@ -40,7 +40,7 @@ Jede Buchung über ein Angebot hält OpenOlat als Buchungsauftrag fest. Der Buch
 * **Im Course Planner:** Wer die Mitglieder der Durchführung verwaltet, wählt über der Mitgliederliste "Ausstehend" und entscheidet mit "Akzeptieren" oder "Ablehnen", für alle Personen auf einmal mit "Alle akzeptieren":<br>
 `Course Planner > Durchführungen > "Ihre Durchführung" > Tab Mitglieder`<br>
 Siehe [Tab Mitglieder](../../area_modules/Course_Planner_Implementations.de.md#tab_members).
-* **Im Coaching:** Ist das Bezahlungsmodul Rechnung eingeschaltet, entscheiden auch Linienvorgesetzte und Ausbildungsverantwortliche mit den Rechten "Buchungen anzeigen" und "Ausstehende Kursbuchungen" in der Detailansicht der buchenden Person im Tab "Buchungen", siehe [Ausstehende Mitgliedschaften genehmigen](../../area_modules/Coaching_People.de.md#linemanager_educationmanager_confirm_membership).
+* **Im Coaching:** Ist das Bezahlungsmodul Rechnung eingeschaltet, entscheiden auch Linienvorgesetzte und Ausbildungsverantwortliche mit den Rechten "Buchungen anzeigen" und "Ausstehende Kursbuchungen" in der Detailansicht der buchenden Person im Tab "Buchungen", siehe [Ausstehende Mitgliedschaften genehmigen](../../area_modules/Coaching_People/Line_Managers.de.md#linemanager_educationmanager_confirm_membership).
 
 Mit der Option "Standard" ist die Mitgliedschaft gleich nach der Buchung aktiv.
 
@@ -96,7 +96,7 @@ Passen Sie Metadaten und Beschreibung dieses Kurses an die enthaltene Lernressou
 [Katalog 2.0 - Angebote >](../../area_modules/catalog2.0_angebote.de.md)<br>
 [Bezahlung und Kreditpunkte >](Offer_Payment.de.md)<br>
 [Course Planner: Durchführungen >](../../area_modules/Course_Planner_Implementations.de.md)<br>
-[Coaching - Personen >](../../area_modules/Coaching_People.de.md)<br>
+[Coaching - Personen >](../../area_modules/Coaching_People/index.de.md)<br>
 [Stornierung >](Offer_Cancellation.de.md)<br>
 [Gruppenmitglied werden >](../../groups/Group_Membership.de.md)<br>
 [Gruppenadministration >](../../groups/Group_Administration/index.de.md)
