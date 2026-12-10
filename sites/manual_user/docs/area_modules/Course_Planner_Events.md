@@ -1,7 +1,7 @@
 # Course Planner: Events [:octicons-tag-16:{ title="from Release 20.0 (OO-7834)" }](https://track.frentix.com/issue/OO-7834){:target="_blank"} {: #events}
 
 
-![The way to the events: the Course Planner entry in the main navigation and the Events entry in the group Products & implementations](assets/course_planner_events_access_v5_en.png){ class="shadow lightbox" title="Entry page of the Course Planner · 2026.12.09" }
+![The way to the events: the Course Planner entry in the main navigation and the Events button in the group Products & implementations](assets/course_planner_events_access_v5_en.png){ class="shadow lightbox" title="Entry page of the Course Planner · 2026.12.09" }
 
 ## Which events does the Course Planner cover? {: #type_of_events}
 

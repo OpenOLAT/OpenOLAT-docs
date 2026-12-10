@@ -1,6 +1,6 @@
 # Course Planner: Implementations [:octicons-tag-16:{ title="from Release 20.0 (OO-7834)" }](https://track.frentix.com/issue/OO-7834){:target="_blank"} {: #implementations}
 
-![The Implementations entry in the group Products & implementations on the Course Planner entry page leads to the list of all implementations](assets/course_planner_implementations_v7_en.png){ class="shadow lightbox" title="Entry page of the Course Planner · 2026.12.09" }
+![The Implementations button in the group Products & implementations on the Course Planner entry page leads to the list of all implementations](assets/course_planner_implementations_v7_en.png){ class="shadow lightbox" title="Entry page of the Course Planner · 2026.12.09" }
 
 ## What is an implementation? {: #definition}
 
@@ -36,7 +36,7 @@ What participants do on the info page is described in [General functions: Info p
 
 ## The list of implementations {: #listing}
 
-If you have selected the entry "Implementations" on the entry page of the Course Planner, you are taken to a list of the implementations of all products. The "Product" column shows which product an implementation belongs to.
+If you have selected the button "Implementations" on the entry page of the Course Planner, you are taken to a list of the implementations of all products. The "Product" column shows which product an implementation belongs to.
 
 The list opens with the "Relevant" tab. The "Pending memberships" tab shows the implementations with pending memberships, the tabs "Preparation", "Provisional", "Confirmed", "Cancelled" and "Finished" one status each and the "All" tab the whole list. Use filters such as "Product", "Type", "Execution period" or "Occupancy status" to narrow down the selection further.
 
@@ -575,7 +575,7 @@ You switch on the absences in the settings of the implementation:<br>
 
 The reports in this tab relate to the open implementation. Only the implementation itself, at the top level, has the "Reports" tab. If you have opened an element below it, for example a module, switch to the implementation with [Go to…](#navigation) for the reports. [:octicons-tag-16:{ title="from Release 21.2 (OO-10111)" }](https://track.frentix.com/issue/OO-10111){:target="_blank"}
 
-The reports you create on the entry page of the Course Planner with the entry [Reports](../../manual_user/area_modules/Course_Planner_Reports/index.md), in contrast, cover all implementations. The columns of the Excel files and the procedure are the same for both.
+The reports you create on the entry page of the Course Planner with the button [Reports](../../manual_user/area_modules/Course_Planner_Reports/index.md), in contrast, cover all implementations. The columns of the Excel files and the procedure are the same for both.
 
 ![The report templates with the Run column and below them a generated report as an Excel file with Info, Copy to, Delete and Download](assets/course_planner_implementations_tab_reports1_v2_en.png){ class="shadow lightbox" title="Reports tab of an implementation · 2026.09.30" }
 
@@ -634,14 +634,14 @@ In the overview of the elements, the "#To-dos" column shows how many to-dos an e
 
 ### Adopt room bookings when copying [:octicons-tag-16:{ title="from Release 21.0.2 (OO-9710)" }](https://track.frentix.com/issue/OO-9710){:target="_blank"} {: #copy_rooms}
 
-If the module "Rooms" is activated, the first step of the wizard additionally shows the "Room management" section. The "Room scheduling" selection there determines whether the room bookings of the events are copied as well:
+If the module "Rooms" is activated, the first step of the wizard additionally shows the section "Rooms" ("Room management"). The "Room scheduling" selection there determines whether the room bookings of the events are copied as well:
 
 * **Copy:** The room bookings are copied along with the events. This option is preselected.
 * **Don't copy:** The room bookings are not copied.
 
 The selection is only active if events are copied at all, that is if the "Copy" option is selected for "Content" or for "Standalone events". Otherwise it is greyed out and no bookings are created.
 
-!!! note "You cannot see the Room management section?"
+!!! note "You cannot see the section «Rooms» («Room management»)?"
 
     The section only appears once a system administrator has activated the module "Rooms".<br>
     [Manage rooms (Administration manual) >](../../manual_admin/administration/Modules_Rooms.md#activation)

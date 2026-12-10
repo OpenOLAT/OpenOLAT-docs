@@ -5,7 +5,7 @@ Beim Öffnen des Course Planners gelangen Sie direkt auf seine Einstiegsseite. I
 Die Einstiegsseite ist von oben nach unten so aufgebaut:
 
 - neben dem Titel das Suchfeld "Was möchten Sie planen?",
-- die Navigation mit den Einträgen zu den Funktionen, in den Gruppen "Produkte & Durchführungen", "Steuerung" und "Akkreditierung", beschrieben unter [Navigation der Einstiegsseite](Course_Planner/index.de.md#start_page) und [Darstellung erweitern oder reduzieren](Course_Planner/index.de.md#start_page_display),
+- die Navigation mit den Buttons zu den Funktionen, in den Gruppen "Produkte & Durchführungen", "Steuerung" und "Akkreditierung", beschrieben unter [Navigation der Einstiegsseite](Course_Planner/index.de.md#start_page) und [Darstellung erweitern oder reduzieren](Course_Planner/index.de.md#start_page_display),
 - die Widgets, etwa zu Durchführungen, Terminen und To-dos,
 - am Schluss der Button ["Übersicht anpassen"](#overview_customize).
 

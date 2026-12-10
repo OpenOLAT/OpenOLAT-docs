@@ -1,6 +1,6 @@
 # Course Planner: Overview [:octicons-tag-16:{ title="from Release 20.0 (OO-7834)" }](https://track.frentix.com/issue/OO-7834){:target="_blank"} {: #course_planner}
 
-The section [Navigation of the entry page](#start_page) shows what each entry on the entry page is for and where it is described.
+The section [Navigation of the entry page](#start_page) shows what each button on the entry page is for and where it is described.
 
 
 ## Profile
@@ -13,17 +13,17 @@ Redesign | Release 20.0 (OO-7834)
 
 ## Navigation of the entry page [:octicons-tag-16:{ title="from Release 21.2 (OO-10039)" }](https://track.frentix.com/issue/OO-10039){:target="_blank"} {: #start_page}
 
-When you open the Course Planner, its entry page shows you at a glance where to go for your planning work. At the top, next to the title, is the search field "What do you want to plan?". Below it, the navigation arranges the entries in the three groups "Products & implementations", "Oversight" and "Accreditation". In the expanded display, a short sentence under each entry says what lies behind it. Below the navigation follow widgets, for example on implementations, events and to-dos.
+When you open the Course Planner, its entry page shows you at a glance where to go for your planning work. At the top, next to the title, is the search field "What do you want to plan?". Below it, the navigation arranges the buttons in the three groups "Products & implementations", "Oversight" and "Accreditation". In the expanded display, a short sentence under each button says what lies behind it. Below the navigation follow widgets, for example on implementations, events and to-dos.
 
 ![The Course Planner entry page with the groups Products & implementations, Oversight and Accreditation, below it the Implementations, Events and To-do widgets](../assets/course_planner_overview_v6_en.png){ class="shadow lightbox" title="Entry page of the Course Planner · 2026.12.09" }
 
-Until Release 21.1, the same destinations were buttons in the areas "Products", "Productivity" and "Tools". "To-dos" and "Reports" from "Productivity" are in the group "Oversight". From "Tools", the entry "Rooms", which was called "Room management", is also there, and the certification programs are in the group "Accreditation".
+Until Release 21.1, the same buttons were in the areas "Products", "Productivity" and "Tools". "To-dos" and "Reports" from "Productivity" are in the group "Oversight". From "Tools", the button "Rooms", which was called "Room management", is also there, and the certification programs are in the group "Accreditation".
 
-You only see the entries that match your roles and the switched-on modules. A group without a matching entry is missing entirely. This is why the entry page looks different for colleagues with other roles. The tables below list all entries in the order of the user interface, each with a sentence on what it is for and the link to its description.
+You only see the buttons that match your roles and the switched-on modules. A group without a matching button is missing entirely. This is why the entry page looks different for colleagues with other roles. The tables below list all buttons in the order of the user interface, each with a sentence on what it is for and the link to its description.
 
 **Products & implementations: the educational offerings, their implementations, events and people**
 
-| Entry | What for |
+| Button | What for |
 |---|---|
 | [Products](../Course_Planner_Products.md) | Create and manage educational products. A product is a learning offer that you run in one or more implementations. |
 | [Implementations](../Course_Planner_Implementations.md) | Create and manage the implementations of all products. Each implementation takes place at its own time and with its own participants. |
@@ -32,7 +32,7 @@ You only see the entries that match your roles and the switched-on modules. A gr
 
 **Oversight: the tools you use to follow the planning**
 
-| Entry | What for |
+| Button | What for |
 |---|---|
 | [To-dos](../Course_Planner_Todos.md) | Track the to-dos of all elements in one place, for example those assigned to you and the overdue ones. |
 | [Rooms](../Course_Planner_Rooms.md) | Read the room scheduling and the rooms of your organisation, for example which rooms are booked for events and where bookings overlap. System administrators maintain rooms and buildings in the system administration under `Administration > Modules > Rooms`. |
@@ -40,11 +40,11 @@ You only see the entries that match your roles and the switched-on modules. A gr
 
 **Accreditation: the programs that lead to a certificate**
 
-| Entry | What for |
+| Button | What for |
 |---|---|
 | [Certification programs](../Course_Planner_Certification_Programs.md) | Award a certificate for attending an implementation or several courses and manage the recertification of the members. |
 
-The entries depend on a module or a role. Only the entry "To-dos" is always shown on the entry page.
+The buttons depend on a module or a role. Only the button "To-dos" is always shown on the entry page.
 
 * **Products** and **Implementations**: You are a course planner, administrator, principal, product owner or element owner.
 * **Events**: The module Events and absences is switched on, and you have one of the roles for products and implementations.
@@ -63,10 +63,10 @@ The following two functions are located outside the navigation.
 
 ### Expand or collapse the display {: #start_page_display}
 
-The sentences under the entries help while you get to know the entry page. Once you know the entries, collapse the navigation to a compact list with icon and title; the group headings remain. The widgets then move further up.<br>
+The sentences under the buttons help while you get to know the entry page. Once you know the buttons, collapse the navigation to a compact list with icon and title; the group headings remain. The widgets then move further up.<br>
 The "Collapse" button at the bottom of the navigation switches to the compact display, the "Expand" button brings the sentences back. OpenOlat remembers your choice for this entry page, also for the next login. The entry page of Coaching remembers its display separately.
 
-On a narrow screen, for example on a mobile phone, the "Menu" button takes the place of the navigation. It opens the entries as a list, without group titles and without sentences.
+On a narrow screen, for example on a mobile phone, the "Menu" button takes the place of the navigation. It opens the buttons as a list, without group titles and without sentences.
 
 [To the top of the page ^](#course_planner)
 

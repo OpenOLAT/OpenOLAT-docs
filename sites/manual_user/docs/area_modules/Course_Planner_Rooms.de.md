@@ -31,7 +31,7 @@ Beide Rollen lesen die Angaben. Räume und Gebäude legen Systemadministrator:in
 Sie finden den Bereich "Räume" auf der Einstiegsseite des Course Planners in der Gruppe "Steuerung":<br>
 `Course Planner > Räume` [:octicons-tag-16:{ title="ab Release 21.2 (OO-10039)" }](https://track.frentix.com/issue/OO-10039){:target="_blank"}
 
-Bis Release 21.1 hiess der Eintrag "Raumverwaltung" und stand im Bereich "Tools".
+Bis Release 21.1 hiess der Button "Raumverwaltung" und stand im Bereich "Tools".
 
 !!! tip "Voraussetzung"
 

@@ -2,7 +2,7 @@
 
 Der Course Planner bietet im Bereich "Reports" vorgefertigte Auswertungen zu den Buchungsaufträgen Ihrer Produkte und Durchführungen. Damit erhalten Sie auf einen Klick einen Überblick über eingegangene Buchungen, ohne die Daten manuell zusammenstellen zu müssen. Die erzeugten Excel-Dateien eignen sich zum Beispiel für die Übergabe an eine externe Rechnungsstellung oder für die interne Auswertung.
 
-Sie öffnen den Bereich auf der Einstiegsseite des Course Planners über den Eintrag "Reports" in der Gruppe "Steuerung":<br>
+Sie öffnen den Bereich auf der Einstiegsseite des Course Planners über den Button "Reports" in der Gruppe "Steuerung":<br>
 `Course Planner > Reports`
 
 Folgende Rollen können Reports erstellen:
@@ -15,7 +15,7 @@ Folgende Rollen können Reports erstellen:
 !!! info "Wichtig"
     Die Reports beziehen sich jeweils auf die Organisation der ausführenden Person und sind damit nicht organisationsübergreifend.
 
-![Der Eintrag Reports in der Gruppe Steuerung der Einstiegsseite des Course Planners öffnet die Reportvorlagen](../assets/course_planner_reports1_v4_de.png){ class="shadow lightbox" title="Einstiegsseite des Course Planners · 2026.12.09" }
+![Der Button Reports in der Gruppe Steuerung der Einstiegsseite des Course Planners öffnet die Reportvorlagen](../assets/course_planner_reports1_v4_de.png){ class="shadow lightbox" title="Einstiegsseite des Course Planners · 2026.12.09" }
 
 Für die Erstellung von Reports stehen folgende Vorlagen zur Verfügung:
 

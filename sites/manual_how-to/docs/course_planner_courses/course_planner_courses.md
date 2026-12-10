@@ -71,7 +71,7 @@ Example:<br>
 - A language course entitled "Spanish for Beginners" is created and planned as a product.
 - Implementations will then take place as "Spanish for Beginners, Spring 2025," "Spanish for Beginners, Fall 2025," etc.
 
-Open the Course Planner and select the entry "Products" in the group "Products & implementations" on its entry page. There you can select an existing product from the list or create a new one. This product will then be offered multiple times in different implementations.
+Open the Course Planner and select the button "Products" in the group "Products & implementations" on its entry page. There you can select an existing product from the list or create a new one. This product will then be offered multiple times in different implementations.
 
 You can find out more about this in the user manual under:<br>
 [Products >](../../manual_user/area_modules/Course_Planner_Products.md#create_product)
@@ -382,7 +382,7 @@ You can therefore find the member management in the **"Implementations" tab** of
 
 ### Creating report files
 
-Select the entry "Reports" in the group "Oversight" on the entry page of the Course Planner.
+Select the button "Reports" in the group "Oversight" on the entry page of the Course Planner.
 
 There you can choose from various templates that you can use to create Excel files with the current data on the booking orders received.
 

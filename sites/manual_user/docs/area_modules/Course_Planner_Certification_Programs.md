@@ -1,6 +1,6 @@
 # Course Planner: Certification programs {: #certification_programs}
 
-![The Certification programs entry in the group Accreditation on the Course Planner entry page leads to all certification programs](assets/course_planner_certification_programs_v3_en.png){ class="shadow lightbox" title="Entry page of the Course Planner · 2026.12.09" }
+![The Certification programs button in the group Accreditation on the Course Planner entry page leads to all certification programs](assets/course_planner_certification_programs_v3_en.png){ class="shadow lightbox" title="Entry page of the Course Planner · 2026.12.09" }
 
 
 ## What is a certification program? [:octicons-tag-16:{ title="from Release 20.2 (OO-8559)" }](https://track.frentix.com/issue/OO-8559){:target="_blank"} {: #description}

@@ -38,7 +38,7 @@ Beide Widgets zeigen Termine aus einer bestimmten Rolle heraus. Alle Termine, an
 
 Die Einstiegsseiten des Course Planners und des Coachings sind Übersichtsseiten mit einer Navigation. Oben finden Sie den Weg in die Bereiche, darunter die Daten, die gerade zählen. Beide Seiten sind von oben nach unten gleich aufgebaut:
 
-- **Navigation** mit den Einträgen in Gruppen, etwa "Produkte & Durchführungen", "Steuerung" und "Akkreditierung" im Course Planner. Die Einträge führen in die Bereiche. Mit dem Button "Reduzieren" verkleinern Sie die Navigation auf eine kompakte Liste, mit "Erweitern" zeigt sie wieder unter jedem Eintrag einen Satz zum Inhalt. [:octicons-tag-16:{ title="ab Release 21.2 (OO-10039)" }](https://track.frentix.com/issue/OO-10039){:target="_blank"}
+- **Navigation** mit den Buttons in Gruppen, etwa "Produkte & Durchführungen", "Steuerung" und "Akkreditierung" im Course Planner. Die Buttons führen in die Bereiche. Mit dem Button "Reduzieren" verkleinern Sie die Navigation auf eine kompakte Liste, mit "Erweitern" zeigt sie wieder unter jedem Button einen Satz zum Inhalt. [:octicons-tag-16:{ title="ab Release 21.2 (OO-10039)" }](https://track.frentix.com/issue/OO-10039){:target="_blank"}
 - **Widgets** in einem responsiven Kachel-Layout. Je nach Bildschirmbreite ordnen sich die Kacheln neu an.
 - **Übersicht anpassen**: der Button am Schluss, beschrieben unter [Übersicht anpassen](#customize).
 

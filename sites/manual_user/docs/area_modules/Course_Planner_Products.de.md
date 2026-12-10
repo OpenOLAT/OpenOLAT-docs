@@ -1,6 +1,6 @@
 # Course Planner: Produkte [:octicons-tag-16:{ title="ab Release 20.0 (OO-7834)" }](https://track.frentix.com/issue/OO-7834){:target="_blank"} {: #products}
 
-![Auf der Einstiegsseite des Course Planners führt der Eintrag Produkte in der Gruppe Produkte & Durchführungen zur Liste aller Produkte](assets/course_planner_products_v6_de.png){ class="shadow lightbox" title="Einstiegsseite des Course Planners · 2026.12.09" }
+![Auf der Einstiegsseite des Course Planners führt der Button Produkte in der Gruppe Produkte & Durchführungen zur Liste aller Produkte](assets/course_planner_products_v6_de.png){ class="shadow lightbox" title="Einstiegsseite des Course Planners · 2026.12.09" }
 
 ## Was verstehen wir in OpenOlat unter einem Produkt? {: #definition}
 

@@ -38,7 +38,7 @@ Both widgets show events from one specific role. All events in which you yoursel
 
 The entry pages of the Course Planner and of Coaching are overview pages with a navigation. At the top you find the way into the areas, below it the data that matters right now. Both pages have the same structure from top to bottom:
 
-- **Navigation** with the entries in groups, such as "Products & implementations", "Oversight" and "Accreditation" in the Course Planner. The entries take you into the areas. With the "Collapse" button you reduce the navigation to a compact list, with "Expand" it shows a sentence on the content below each entry again. [:octicons-tag-16:{ title="from Release 21.2 (OO-10039)" }](https://track.frentix.com/issue/OO-10039){:target="_blank"}
+- **Navigation** with the buttons in groups, such as "Products & implementations", "Oversight" and "Accreditation" in the Course Planner. The buttons take you into the areas. With the "Collapse" button you reduce the navigation to a compact list, with "Expand" it shows a sentence on the content below each button again. [:octicons-tag-16:{ title="from Release 21.2 (OO-10039)" }](https://track.frentix.com/issue/OO-10039){:target="_blank"}
 - **Widgets** in a responsive tile layout. The tiles rearrange themselves depending on the screen width.
 - **Edit overview**: the button at the end, described under [Edit overview](#customize).
 

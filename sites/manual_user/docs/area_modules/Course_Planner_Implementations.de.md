@@ -1,6 +1,6 @@
 # Course Planner: Durchführungen [:octicons-tag-16:{ title="ab Release 20.0 (OO-7834)" }](https://track.frentix.com/issue/OO-7834){:target="_blank"} {: #implementations}
 
-![Der Eintrag Durchführungen in der Gruppe Produkte & Durchführungen der Einstiegsseite des Course Planners führt zur Liste aller Durchführungen](assets/course_planner_implementations_v7_de.png){ class="shadow lightbox" title="Einstiegsseite des Course Planners · 2026.12.09" }
+![Der Button Durchführungen in der Gruppe Produkte & Durchführungen der Einstiegsseite des Course Planners führt zur Liste aller Durchführungen](assets/course_planner_implementations_v7_de.png){ class="shadow lightbox" title="Einstiegsseite des Course Planners · 2026.12.09" }
 
 
 ## Was ist eine Durchführung? {: #definition}
@@ -37,7 +37,7 @@ Was Teilnehmende auf der Infoseite tun, beschreibt [Allgemeine Funktionen: Infos
 
 ## Die Liste der Durchführungen {: #listing}
 
-Haben Sie auf der Einstiegsseite des Course Planners den Eintrag "Durchführungen" gewählt, gelangen Sie zu einer Liste der Durchführungen aller Produkte. Die Spalte "Produkt" zeigt, zu welchem Produkt eine Durchführung gehört.
+Haben Sie auf der Einstiegsseite des Course Planners den Button "Durchführungen" gewählt, gelangen Sie zu einer Liste der Durchführungen aller Produkte. Die Spalte "Produkt" zeigt, zu welchem Produkt eine Durchführung gehört.
 
 Die Liste öffnet mit dem Tab "Relevant". Der Tab "Ausstehende Mitgliedschaften" zeigt die Durchführungen mit ausstehenden Mitgliedschaften, die Tabs "Vorbereitung", "Provisorisch", "Bestätigt", "Abgebrochen" und "Beendet" je einen Status und der Tab "Alle" die ganze Liste. Mit Filtern wie "Produkt", "Typ", "Durchführungszeitraum" oder "Belegungsstatus" grenzen Sie die Auswahl weiter ein.
 
@@ -588,7 +588,7 @@ Sie schalten die Absenzen in den Einstellungen der Durchführung ein:<br>
 
 Die Reports in diesem Tab beziehen sich auf die geöffnete Durchführung. Den Tab "Reports" hat nur die Durchführung selbst, auf der obersten Ebene. Haben Sie ein Element darunter geöffnet, etwa ein Modul, wechseln Sie für die Reports mit [Gehe zu…](#navigation) zur Durchführung. [:octicons-tag-16:{ title="ab Release 21.2 (OO-10111)" }](https://track.frentix.com/issue/OO-10111){:target="_blank"}
 
-Die Reports, die Sie auf der Einstiegsseite des Course Planners mit dem Eintrag [Reports](../../manual_user/area_modules/Course_Planner_Reports/index.de.md) erstellen, umfassen dagegen alle Durchführungen. Die Spalten der Excel-Dateien und das Vorgehen sind bei beiden gleich.
+Die Reports, die Sie auf der Einstiegsseite des Course Planners mit dem Button [Reports](../../manual_user/area_modules/Course_Planner_Reports/index.de.md) erstellen, umfassen dagegen alle Durchführungen. Die Spalten der Excel-Dateien und das Vorgehen sind bei beiden gleich.
 
 ![Die Reportvorlagen mit der Spalte Ausführen und darunter ein generierter Report als Excel-Datei mit Info, Kopieren nach, Löschen und Herunterladen](assets/course_planner_implementations_tab_reports1_v2_de.png){ class="shadow lightbox" title="Tab Reports einer Durchführung · 2026.09.30" }
 
@@ -648,14 +648,14 @@ In der Übersicht der Elemente zeigt die Spalte "#To-dos", wie viele To-dos ein 
 
 ### Raumbuchungen beim Kopieren übernehmen [:octicons-tag-16:{ title="ab Release 21.0.2 (OO-9710)" }](https://track.frentix.com/issue/OO-9710){:target="_blank"} {: #copy_rooms}
 
-Ist das Modul "Räume" aktiviert, zeigt der erste Schritt des Assistenten zusätzlich den Abschnitt "Raumverwaltung". Mit der Auswahl "Raumplanung" bestimmen Sie dort, ob die Raumbuchungen der Termine mitkopiert werden:
+Ist das Modul "Räume" aktiviert, zeigt der erste Schritt des Assistenten zusätzlich den Abschnitt "Räume" ("Raumverwaltung"). Mit der Auswahl "Raumplanung" bestimmen Sie dort, ob die Raumbuchungen der Termine mitkopiert werden:
 
 * **Kopieren:** Die Raumbuchungen werden zusammen mit den Terminen kopiert. Diese Option ist vorausgewählt.
 * **Nicht kopieren:** Die Raumbuchungen werden nicht kopiert.
 
 Die Auswahl ist nur aktiv, wenn überhaupt Termine kopiert werden, also wenn bei "Kursinhalt" oder bei "Eigenständige Termine" die Option "Kopieren" gewählt ist. Andernfalls ist sie ausgegraut und es entstehen keine Buchungen.
 
-!!! note "Sie sehen den Abschnitt «Raumverwaltung» nicht?"
+!!! note "Sie sehen den Abschnitt «Räume» («Raumverwaltung») nicht?"
 
     Der Abschnitt erscheint nur, wenn ein:e Systemadministrator:in das Modul "Räume" aktiviert hat.<br>
     [Räume verwalten (Administrationshandbuch) >](../../manual_admin/administration/Modules_Rooms.de.md#activation)

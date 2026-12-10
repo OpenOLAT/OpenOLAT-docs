@@ -7,7 +7,7 @@ Aus einer Durchführung entstehen laufend Aufgaben: den Raum bestätigen, Unterl
 
 ## Wie setze ich das um?
 
-Auf einem Element im Tab "To-dos" über "To-do erstellen" eine Aufgabe anlegen (Titel ist Pflichtfeld, "Zugewiesen" kann leer bleiben), oder für mehrere Durchführungen zugleich über die Sammelaktion "To-dos erstellen". Die zentrale Übersicht über alle Produkte öffnen Sie auf der Einstiegsseite des Course Planners über den Eintrag "To-dos" in der Gruppe "Steuerung".
+Auf einem Element im Tab "To-dos" über "To-do erstellen" eine Aufgabe anlegen (Titel ist Pflichtfeld, "Zugewiesen" kann leer bleiben), oder für mehrere Durchführungen zugleich über die Sammelaktion "To-dos erstellen". Die zentrale Übersicht über alle Produkte öffnen Sie auf der Einstiegsseite des Course Planners über den Button "To-dos" in der Gruppe "Steuerung".
 
 ## Vorbedingungen
 

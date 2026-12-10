@@ -5,7 +5,7 @@ When you open the Course Planner, you are taken directly to its entry page. Its 
 From top to bottom, the entry page is structured as follows:
 
 - next to the title the search field "What do you want to plan?",
-- the navigation with the entries to the functions, in the groups "Products & implementations", "Oversight" and "Accreditation", described under [Navigation of the entry page](Course_Planner/index.md#start_page) and [Expand or collapse the display](Course_Planner/index.md#start_page_display),
+- the navigation with the buttons to the functions, in the groups "Products & implementations", "Oversight" and "Accreditation", described under [Navigation of the entry page](Course_Planner/index.md#start_page) and [Expand or collapse the display](Course_Planner/index.md#start_page_display),
 - the widgets, for example on implementations, events and to-dos,
 - at the end the button ["Edit overview"](#overview_customize).
 

@@ -7,7 +7,7 @@ An implementation continuously produces tasks: confirm the room, print the docum
 
 ## How do I do this?
 
-On an element, create a task in the "To-dos" tab via "Create to-do" (the title is mandatory, "Assigned" can stay empty), or for several implementations at once with the bulk action "Create to-dos". Open the central overview of all products on the entry page of the Course Planner via the entry "To-dos" in the group "Oversight".
+On an element, create a task in the "To-dos" tab via "Create to-do" (the title is mandatory, "Assigned" can stay empty), or for several implementations at once with the bulk action "Create to-dos". Open the central overview of all products on the entry page of the Course Planner via the button "To-dos" in the group "Oversight".
 
 ## Prerequisites
 

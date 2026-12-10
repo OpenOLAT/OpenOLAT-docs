@@ -1,6 +1,6 @@
 # Course Planner: Übersicht [:octicons-tag-16:{ title="ab Release 20.0 (OO-7834)" }](https://track.frentix.com/issue/OO-7834){:target="_blank"} {: #course_planner}
 
-Wozu jeder Eintrag der Einstiegsseite dient und wo er beschrieben ist, zeigt der Abschnitt [Navigation der Einstiegsseite](#start_page).
+Wozu jeder Button der Einstiegsseite dient und wo er beschrieben ist, zeigt der Abschnitt [Navigation der Einstiegsseite](#start_page).
 
 
 ## Steckbrief
@@ -13,17 +13,17 @@ Umbau | Release 20.0 (OO-7834)
 
 ## Navigation der Einstiegsseite [:octicons-tag-16:{ title="ab Release 21.2 (OO-10039)" }](https://track.frentix.com/issue/OO-10039){:target="_blank"} {: #start_page}
 
-Öffnen Sie den Course Planner, zeigt Ihnen seine Einstiegsseite auf einen Blick, wohin Sie für Ihre Planungsarbeit wechseln. Oben steht neben dem Titel das Suchfeld "Was möchten Sie planen?". Darunter ordnet die Navigation die Einträge in die drei Gruppen "Produkte & Durchführungen", "Steuerung" und "Akkreditierung". In der erweiterten Darstellung steht unter jedem Eintrag ein kurzer Satz, der sagt, was dahinter liegt. Unter der Navigation folgen Widgets, etwa zu Durchführungen, Terminen und To-dos.
+Öffnen Sie den Course Planner, zeigt Ihnen seine Einstiegsseite auf einen Blick, wohin Sie für Ihre Planungsarbeit wechseln. Oben steht neben dem Titel das Suchfeld "Was möchten Sie planen?". Darunter ordnet die Navigation die Buttons in die drei Gruppen "Produkte & Durchführungen", "Steuerung" und "Akkreditierung". In der erweiterten Darstellung steht unter jedem Button ein kurzer Satz, der sagt, was dahinter liegt. Unter der Navigation folgen Widgets, etwa zu Durchführungen, Terminen und To-dos.
 
 ![Die Einstiegsseite des Course Planners mit den Gruppen Produkte & Durchführungen, Steuerung und Akkreditierung, darunter die Widgets Durchführungen, Termine und To-do](../assets/course_planner_overview_v6_de.png){ class="shadow lightbox" title="Einstiegsseite des Course Planners · 2026.12.09" }
 
-Bis Release 21.1 standen dieselben Ziele als Buttons in den Bereichen "Produkte", "Produktivität" und "Tools". "To-dos" und "Reports" aus "Produktivität" finden Sie in der Gruppe "Steuerung". Aus "Tools" steht dort auch der Eintrag "Räume", der "Raumverwaltung" hiess, und die Zertifikatsprogramme stehen in der Gruppe "Akkreditierung".
+Bis Release 21.1 standen dieselben Buttons in den Bereichen "Produkte", "Produktivität" und "Tools". "To-dos" und "Reports" aus "Produktivität" finden Sie in der Gruppe "Steuerung". Aus "Tools" steht dort auch der Button "Räume", der "Raumverwaltung" hiess, und die Zertifikatsprogramme stehen in der Gruppe "Akkreditierung".
 
-Sie sehen nur die Einträge, die zu Ihren Rollen und zu den eingeschalteten Modulen passen. Eine Gruppe ohne passenden Eintrag fehlt ganz. Deshalb sieht die Einstiegsseite bei Kolleg:innen mit anderen Rollen anders aus. Die Tabellen unten nennen alle Einträge in der Reihenfolge der Oberfläche, je mit einem Satz, wozu er dient, und dem Link zu seiner Beschreibung.
+Sie sehen nur die Buttons, die zu Ihren Rollen und zu den eingeschalteten Modulen passen. Eine Gruppe ohne passenden Button fehlt ganz. Deshalb sieht die Einstiegsseite bei Kolleg:innen mit anderen Rollen anders aus. Die Tabellen unten nennen alle Buttons in der Reihenfolge der Oberfläche, je mit einem Satz, wozu er dient, und dem Link zu seiner Beschreibung.
 
 **Produkte & Durchführungen: die Bildungsangebote, ihre Durchführungen, Termine und Personen**
 
-| Eintrag | Wozu |
+| Button | Wozu |
 |---|---|
 | [Produkte](../Course_Planner_Products.de.md) | Bildungsprodukte anlegen und verwalten. Ein Produkt ist ein Lernangebot, das Sie in einer oder mehreren Durchführungen anbieten. |
 | [Durchführungen](../Course_Planner_Implementations.de.md) | Die Durchführungen aller Produkte anlegen und verwalten. Jede Durchführung findet zu einer eigenen Zeit und mit eigenen Teilnehmer:innen statt. |
@@ -32,7 +32,7 @@ Sie sehen nur die Einträge, die zu Ihren Rollen und zu den eingeschalteten Modu
 
 **Steuerung: die Werkzeuge, mit denen Sie die Planung verfolgen**
 
-| Eintrag | Wozu |
+| Button | Wozu |
 |---|---|
 | [To-dos](../Course_Planner_Todos.de.md) | Die To-dos aller Elemente an einem Ort verfolgen, etwa die Ihnen zugewiesenen und die überfälligen. |
 | [Räume](../Course_Planner_Rooms.de.md) | Die Raumplanung und die Räume Ihrer Organisation lesen, etwa welche Räume für Termine gebucht sind und wo sich Buchungen überschneiden. Räume und Gebäude pflegen Systemadministrator:innen in der System-Administration unter `Administration > Module > Räume`. |
@@ -40,11 +40,11 @@ Sie sehen nur die Einträge, die zu Ihren Rollen und zu den eingeschalteten Modu
 
 **Akkreditierung: die Programme, die zu einem Zertifikat führen**
 
-| Eintrag | Wozu |
+| Button | Wozu |
 |---|---|
 | [Zertifikatsprogramme](../Course_Planner_Certification_Programs.de.md) | Ein Zertifikat für den Besuch einer Durchführung oder mehrerer Kurse vergeben und die Rezertifizierung der Mitglieder verwalten. |
 
-Die Einträge hängen an einem Modul oder an einer Rolle. Nur den Eintrag "To-dos" zeigt die Einstiegsseite immer.
+Die Buttons hängen an einem Modul oder an einer Rolle. Nur den Button "To-dos" zeigt die Einstiegsseite immer.
 
 * **Produkte** und **Durchführungen**: Sie sind Kursplaner:in, Administrator:in, Principal, Produktbesitzer:in oder Elementbesitzer:in.
 * **Termine**: Das Modul Termine und Absenzen ist eingeschaltet, und Sie haben eine der Rollen für Produkte und Durchführungen.
@@ -63,10 +63,10 @@ Die folgenden zwei Funktionen stehen ausserhalb der Navigation.
 
 ### Darstellung erweitern oder reduzieren {: #start_page_display}
 
-Die Sätze unter den Einträgen helfen, solange Sie die Einstiegsseite kennenlernen. Kennen Sie die Einträge, reduzieren Sie die Navigation auf eine kompakte Liste mit Symbol und Titel; die Gruppenüberschriften bleiben. Die Widgets rücken dann weiter nach oben.<br>
+Die Sätze unter den Buttons helfen, solange Sie die Einstiegsseite kennenlernen. Kennen Sie die Buttons, reduzieren Sie die Navigation auf eine kompakte Liste mit Symbol und Titel; die Gruppenüberschriften bleiben. Die Widgets rücken dann weiter nach oben.<br>
 Der Button "Reduzieren" am unteren Rand der Navigation wechselt in die kompakte Darstellung, der Button "Erweitern" holt die Sätze zurück. OpenOlat merkt sich Ihre Wahl für diese Einstiegsseite, auch für die nächste Anmeldung. Die Einstiegsseite des Coachings merkt sich ihre Darstellung getrennt davon.
 
-Auf einem schmalen Bildschirm, etwa auf dem Handy, steht an der Stelle der Navigation der Button "Menü". Er klappt die Einträge als Liste auf, ohne Gruppentitel und ohne Sätze.
+Auf einem schmalen Bildschirm, etwa auf dem Handy, steht an der Stelle der Navigation der Button "Menü". Er klappt die Buttons als Liste auf, ohne Gruppentitel und ohne Sätze.
 
 [Zum Seitenanfang ^](#course_planner)
 

@@ -1,6 +1,6 @@
 # Course Planner: Zertifikatsprogramme {: #certification_programs}
 
-![Der Eintrag Zertifikatsprogramme in der Gruppe Akkreditierung der Einstiegsseite des Course Planners führt zu allen Zertifikatsprogrammen](assets/course_planner_certification_programs_v3_de.png){ class="shadow lightbox" title="Einstiegsseite des Course Planners · 2026.12.09" }
+![Der Button Zertifikatsprogramme in der Gruppe Akkreditierung der Einstiegsseite des Course Planners führt zu allen Zertifikatsprogrammen](assets/course_planner_certification_programs_v3_de.png){ class="shadow lightbox" title="Einstiegsseite des Course Planners · 2026.12.09" }
 
 
 ## Was ist ein Zertifikatsprogramm? [:octicons-tag-16:{ title="ab Release 20.2 (OO-8559)" }](https://track.frentix.com/issue/OO-8559){:target="_blank"} {: #description}

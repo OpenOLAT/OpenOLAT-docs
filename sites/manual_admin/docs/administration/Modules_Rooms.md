@@ -112,7 +112,7 @@ You find the room scheduling in the system administration under:<br>
 
 The tab "Room Scheduling" bundles all room bookings as an overview. Filters and a calendar view are available.
 
-Course planners and administrators reach the same view in the Course Planner via the entry "Rooms" in the group "Oversight":<br>
+Course planners and administrators reach the same view in the Course Planner via the button "Rooms" in the group "Oversight":<br>
 `Course Planner > Rooms`<br>
 It differs only in the note "Here you can view all room bookings.", which appears above the table in the system administration only. The warnings, the filters, the expandable detail view of a booking and the "Booking" window in the calendar view are described there: [Room Scheduling in the Course Planner: details >](../../manual_user/area_modules/Course_Planner_Rooms.md#room_scheduling)
 

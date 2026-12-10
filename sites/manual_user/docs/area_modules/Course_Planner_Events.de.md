@@ -1,7 +1,7 @@
 # Course Planner: Termine [:octicons-tag-16:{ title="ab Release 20.0 (OO-7834)" }](https://track.frentix.com/issue/OO-7834){:target="_blank"} {: #events}
 
 
-![Der Weg zu den Terminen: der Eintrag Course Planner in der Hauptnavigation und der Eintrag Termine in der Gruppe Produkte & Durchführungen](assets/course_planner_events_access_v5_de.png){ class="shadow lightbox" title="Einstiegsseite des Course Planners · 2026.12.09" }
+![Der Weg zu den Terminen: der Eintrag Course Planner in der Hauptnavigation und der Button Termine in der Gruppe Produkte & Durchführungen](assets/course_planner_events_access_v5_de.png){ class="shadow lightbox" title="Einstiegsseite des Course Planners · 2026.12.09" }
 
 ## Um welche Termine geht es im Course Planner? {: #type_of_events}
 

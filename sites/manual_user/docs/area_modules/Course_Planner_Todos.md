@@ -4,7 +4,7 @@ In the Course Planner, every task (to-do) belongs to an element, for example to 
 
 The to-dos in the Course Planner are visible to administrators, course planners, product owners, element owners and principals. What each role may do with them is described under [Permissions](#todo_permissions).
 
-![The To-dos entry in the group Oversight leads to the list of all to-dos, the highlighted to-do widget shows with My to-dos, Open and Overdue what needs to be done first](assets/course_planner_todos_entry_v3_en.png){ class="shadow lightbox" title="Entry page of the Course Planner · 2026.12.09" }
+![The To-dos button in the group Oversight leads to the list of all to-dos, the highlighted to-do widget shows with My to-dos, Open and Overdue what needs to be done first](assets/course_planner_todos_entry_v3_en.png){ class="shadow lightbox" title="Entry page of the Course Planner · 2026.12.09" }
 
 
 [To the top of the page ^](#course_planner_todos)
@@ -43,7 +43,7 @@ The widget shows the to-dos of the Course Planner. All your to-dos, wherever the
 
 ## Central to-do overview [:octicons-tag-16:{ title="from Release 21.0 (OO-9418)" }](https://track.frentix.com/issue/OO-9418){:target="_blank"} {: #central_overview}
 
-The central to-do overview brings together the to-dos of all products and elements to which you have access in the Course Planner in one table. You open it on the entry page of the Course Planner with the entry "To-dos" in the group "Oversight":<br>
+The central to-do overview brings together the to-dos of all products and elements to which you have access in the Course Planner in one table. You open it on the entry page of the Course Planner with the button "To-dos" in the group "Oversight":<br>
 `Course Planner > To-dos`
 
 In the overview you edit, delete and restore to-dos. You create new to-dos on an element (see ["To-dos" tab on an element](#element_tab_todos)) or for several implementations at once (see [Create to-dos directly for several implementations](#bulk_create)).

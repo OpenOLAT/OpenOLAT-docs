@@ -2,7 +2,7 @@
 
 In the "Reports" area, the Course Planner offers ready-made evaluations of the booking orders for your products and implementations. This gives you an overview of received bookings at a glance, without having to compile the data manually. The generated Excel files are suitable, for example, for handover to external invoicing or for internal evaluation.
 
-You open the area on the entry page of the Course Planner with the entry "Reports" in the group "Oversight":<br>
+You open the area on the entry page of the Course Planner with the button "Reports" in the group "Oversight":<br>
 `Course Planner > Reports`
 
 The following roles can create reports:
@@ -15,7 +15,7 @@ The following roles can create reports:
 !!! info "Important"
     The reports each relate to the organisation of the executing person and are therefore not cross-organisational.
 
-![The Reports entry in the group Oversight on the Course Planner entry page opens the report templates](../assets/course_planner_reports1_v4_en.png){ class="shadow lightbox" title="Entry page of the Course Planner · 2026.12.09" }
+![The Reports button in the group Oversight on the Course Planner entry page opens the report templates](../assets/course_planner_reports1_v4_en.png){ class="shadow lightbox" title="Entry page of the Course Planner · 2026.12.09" }
 
 The following templates are available for creating reports:
 

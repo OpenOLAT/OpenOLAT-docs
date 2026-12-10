@@ -72,7 +72,7 @@ Beispiel:<br>
 - Als Produkt wird ein Sprachkurs "Spanisch für Anfänger" erstellt und geplant.
 - Durchführungen finden dann statt als "Spanisch für Anfänger, Frühjahr 2025", "Spanisch für Anfänger, Herbst 2025", usw.
 
-Öffnen Sie den Course Planner und wählen Sie auf seiner Einstiegsseite den Eintrag "Produkte" in der Gruppe "Produkte & Durchführungen". Sie können dort ein bereits vorhandenes Produkt aus der Liste auswählen oder eines neu erstellen. Dieses soll dann mehrfach in verschiedenen Durchführungen angeboten werden.
+Öffnen Sie den Course Planner und wählen Sie auf seiner Einstiegsseite den Button "Produkte" in der Gruppe "Produkte & Durchführungen". Sie können dort ein bereits vorhandenes Produkt aus der Liste auswählen oder eines neu erstellen. Dieses soll dann mehrfach in verschiedenen Durchführungen angeboten werden.
 
 Mehr dazu finden Sie im Benutzerhandbuch unter:<br>
 [Produkte >](../../manual_user/area_modules/Course_Planner_Products.de.md#create_product)
@@ -383,7 +383,7 @@ Die Mitgliederverwaltung finden Sie deshalb im **Tab "Durchführungen"** des Pro
 
 ### Report-Dateien erstellen
 
-Wählen Sie auf der Einstiegsseite des Course Planners den Eintrag "Reports" in der Gruppe "Steuerung".
+Wählen Sie auf der Einstiegsseite des Course Planners den Button "Reports" in der Gruppe "Steuerung".
 
 Sie können dort aus verschiedenen Vorlagen auswählen, anhand derer Sie Excel-Dateien mit den aktuellen Daten zu den eingegangenen Buchungsaufträgen erstellen können.
 

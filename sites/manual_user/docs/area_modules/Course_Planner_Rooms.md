@@ -31,7 +31,7 @@ Both roles read the information. System administrators create and change rooms a
 You will find the "Rooms" area on the entry page of the Course Planner in the group "Oversight":<br>
 `Course Planner > Rooms` [:octicons-tag-16:{ title="from Release 21.2 (OO-10039)" }](https://track.frentix.com/issue/OO-10039){:target="_blank"}
 
-Until Release 21.1, the entry was called "Room management" and was located in the "Tools" area.
+Until Release 21.1, the button was called "Room management" and was located in the "Tools" area.
 
 !!! tip "Requirement"
 

@@ -112,7 +112,7 @@ Die Raumplanung finden Sie in der System-Administration unter:<br>
 
 Der Tab "Raumplanung" bündelt alle Raumbuchungen als Übersicht. Filter sowie eine Kalenderansicht stehen zur Verfügung.
 
-Dieselbe Ansicht erreichen Kursplaner:innen und Administrator:innen im Course Planner über den Eintrag "Räume" in der Gruppe "Steuerung":<br>
+Dieselbe Ansicht erreichen Kursplaner:innen und Administrator:innen im Course Planner über den Button "Räume" in der Gruppe "Steuerung":<br>
 `Course Planner > Räume`<br>
 Sie unterscheidet sich nur durch den Hinweis "Hier können Sie alle Raumbuchungen einsehen.", der allein in der System-Administration über der Tabelle steht. Die Warnungen, die Filter, die aufklappbare Detailansicht einer Buchung und das Fenster "Buchung" in der Kalenderansicht sind dort beschrieben: [Raumplanung im Course Planner: Details >](../../manual_user/area_modules/Course_Planner_Rooms.de.md#room_scheduling)
 
