@@ -26,8 +26,8 @@
   <!-- dropdown menu -->
   <rect x="60" y="150" width="194" height="290" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
   <text x="74" y="174" font-family="'Roboto', sans-serif" font-size="11" font-weight="700" fill="#126365">BEREICH 1</text>
-  <text x="96" y="198" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Relevanz</text>
-  <text x="96" y="224" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Zuletzt besucht</text>
+  <text x="96" y="198" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Meistgenutzte</text>
+  <text x="96" y="224" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Relevanz</text>
   <line x1="70" y1="242" x2="244" y2="242" stroke="#8F1F40" stroke-width="2" stroke-dasharray="5 3"/>
   <text x="74" y="266" font-family="'Roboto', sans-serif" font-size="11" font-weight="700" fill="#126365">BEREICH 2</text>
   <rect x="66" y="276" width="182" height="30" rx="6" fill="rgba(18, 99, 101, 0.12)"/>
