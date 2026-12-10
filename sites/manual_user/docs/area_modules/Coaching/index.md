@@ -5,6 +5,7 @@
 Name | Coaching Tool
 ---------|----------
 Available since | Release 10.0 (2014)
+Redesign | Release 20.0: new navigation concept (OO-8374)<br>Release 21.0: courses you coach or own only in Coaching instead of "Courses" (OO-9576)<br>Release 21.2: one course list for all roles, navigation in groups, new sort options (OO-9945)
 
 ## What is the Coaching Tool for? {: #purpose}
 
