@@ -45,7 +45,13 @@ Im erweiterten Filterpanel (Pfeil-Symbol) lässt sich die Auswahl zusätzlich mo
 
 Die Spalte "Herkunft" zeigt, über welchen Weg eine Person Mitglied des Kurses wurde (Kurs, Gruppe oder Course Planner). Die Spalte "Beitritt" nennt das Datum, an dem die Person Mitglied wurde. Die Spalte "Letzter Besuch" gibt es nur, wenn Ihre Rolle den letzten Besuch anderer Personen sehen darf. Die Liste zeigt diese Spalten von Anfang an; über das Zahnrad-Menü blenden Sie sie aus und wieder ein.
 
-**Detailansicht:** Klicken Sie auf eine Zeile, um die Detailansicht einer Person zu öffnen. Sie zeigt oben die Angaben zur Person (Kontotyp, Beitrittsdatum, ggf. letzter Besuch) mit der Aktion "Bearbeiten" und darunter, sofern zutreffend, bis zu drei Herkunfts-Abschnitte:
+### Detailansicht einer Person {: #member_details}
+
+Wollen Sie mehr über ein Mitglied wissen, etwa seit wann es im Kurs ist oder über welche Gruppe es dazukam, öffnen Sie seine Detailansicht. Klicken Sie dazu auf den Vor- oder Nachnamen der Person oder auf das Plus-Symbol am Anfang ihrer Zeile. Die Zeile klappt auf und zeigt die Detailansicht direkt in der Tabelle.
+
+Oben stehen Profilbild und Name der Person, daneben kleine Buttons, etwa für die Visitenkarte und für eine E-Mail. Betreuen Sie die Person als Besitzer:in, Betreuer:in oder Klassenlehrer:in, öffnen Sie mit dem Button mit dem Coaching-Symbol ("In Coaching öffnen") ihre Detailansicht im Coaching in einem neuen Browser-Tab. Unter welchen Bedingungen der Button erscheint, beschreibt [Coaching - Personen](../area_modules/Coaching_People.de.md#person_detail_view). [:octicons-tag-16:{ title="ab Release 21.2 (OO-9951)" }](https://track.frentix.com/issue/OO-9951){:target="_blank"}
+
+Zu den Angaben zur Person gehört der "Kontotyp". Hat die Person den Kurs schon einmal geöffnet, kommt "Kurs Beitritt" dazu: das Datum, an dem sie den Kurs zum ersten Mal geöffnet hat. Darf Ihre Rolle den letzten Besuch anderer Personen sehen, was die Administration im [Modul Datenschutz](../../manual_admin/administration/Modules_Privacy.de.md#settings) festlegt, zeigt die Detailansicht bei diesen Personen ausserdem "Zuletzt geöffnet" und "Anzahl Kursaufrufe". Mit dem Button "Mitglied bearbeiten" ändern Sie die Kursrollen der Person, siehe [Mitglied bearbeiten](#edit_user_info). Darunter folgen, sofern zutreffend, bis zu drei Herkunfts-Abschnitte:
 
 * **Herkunft: Kurs**: Spalten Rolle, Erstellt
 * **Herkunft: Gruppe**: Spalten Rolle, Gruppe, Erstellt
@@ -54,18 +60,20 @@ Die Spalte "Herkunft" zeigt, über welchen Weg eine Person Mitglied des Kurses w
 !!! info "Wichtig"
     Jeder Abschnitt erscheint nur, wenn für die betreffende Person tatsächlich eine entsprechende Herkunft vorliegt.
 
-#### Excel-Export der Herkunft [:octicons-tag-16:{ title="ab Release 20.3.1 (OO-9435)" }](https://track.frentix.com/issue/OO-9435){:target="_blank"} {: #origin_export}
+![Button In Coaching öffnen in der aufgeklappten Zeile einer Person, neben den Symbolen für Visitenkarte, E-Mail und Chat](assets/members_management_detail_coaching_v1_de.png){ class="shadow lightbox" title="Detailansicht einer Person in der Mitgliederverwaltung des Kurses · 2026.12.10" }
+
+### Excel-Export der Herkunft [:octicons-tag-16:{ title="ab Release 20.3.1 (OO-9435)" }](https://track.frentix.com/issue/OO-9435){:target="_blank"} {: #origin_export}
 
 Im Excel-Export der Mitgliederliste werden in der Spalte "Herkunft" alle zugehörigen Gruppen und Course-Planner-Elemente vollständig namentlich (kommagetrennt) ausgegeben. Jede Person steht dort in einer Zeile.
 
 Brauchen Sie die Rolle einer Person in jeder einzelnen Gruppe und in jedem Element des Course Planner, etwa um den Einsatz der Betreuer:innen abzurechnen, nutzen Sie den Export "Mitgliedschaften". Er trennt die Rollen in eigene Blätter und hat für jede Gruppe und jedes Element eine eigene Spalte mit der Rolle. Mehr dazu unter [Mitgliedschaften](Course_Archiving/index.de.md#memberships).
 
 
-### Benutzerinformationen bearbeiten {: #edit_user_info}
+### Mitglied bearbeiten {: #edit_user_info}
 
-Mit der Aktion "Bearbeiten" in der Detailansicht einer Person öffnen Sie den Dialog "Mitglied bearbeiten". Er zeigt weitere Angaben zur Person, zum Beispiel die "Anzahl Kursaufrufe", und Sie ordnen der Person dort weitere Rollen zu.
+Soll eine Person im Kurs eine weitere Rolle erhalten oder eine Rolle abgeben, öffnen Sie in ihrer [Detailansicht](#member_details) mit dem Button "Mitglied bearbeiten" den gleichnamigen Dialog. Oben zeigt er die Angaben zur Person mit den kleinen Buttons neben dem Namen, bei einer von Ihnen betreuten Person auch mit "In Coaching öffnen" (Bedingungen siehe [Coaching - Personen](../area_modules/Coaching_People.de.md#person_detail_view)). Darunter setzen oder entfernen Sie die Häkchen bei den Kursrollen.
 
-![Dialog Mitglied bearbeiten mit Kontoinformationen, Kursrollen-Checkboxen und Tabelle der Gruppenmitgliedschaften](assets/Benutzerinfos_20.png){ class="shadow lightbox" title="Dialog Mitglied bearbeiten" }
+![Kontotyp, Kurs Beitritt, Zuletzt geöffnet und Anzahl Kursaufrufe der Person, darunter Checkboxen für die Kursrollen Besitzer:in, Betreuer:in und Teilnehmer:in](assets/members_management_edit_member_v1_de.png){ class="shadow lightbox" title="Dialog Mitglied bearbeiten in der Mitgliederverwaltung des Kurses · 2026.12.10" }
 
 Es gibt drei spezifische Kursrollen:
 
@@ -83,7 +91,7 @@ Ein Kursmitglied kann in einem Kurs mehrere Rollen gleichzeitig besitzen. In die
 
 ![Rollenwechsel-Menü in der Toolbar mit den verfügbaren Rollen Besitzer:in, Betreuer:in und Kursplaner:in](assets/Rollenwechsel_20.jpg){ class="shadow lightbox" title="Rollenwechsel-Menü in der Toolbar" }
 
-Besitzt die Person noch darüber hinausgehende [System-Rollen](../basic_concepts/Roles/index.de.md#org), wie Lernressourcenverwalter:in oder Administrator:in, werden diese ebenfalls als Auswahlelement für die entsprechende Perspektive angezeigt.
+Besitzt die Person noch darüber hinausgehende [System-Rollen](../basic_concepts/Roles/index.de.md#org), wie Lernressourcenverwalter:in, Kursplaner:in oder Administrator:in, stehen auch diese unter "Rolle" zur Wahl, und die Person sieht den Kurs aus der Perspektive dieser Rolle.
 
 
 ### Mitglieder hinzufügen {: #add_members}
@@ -97,7 +105,7 @@ Personen können auf verschiedene Arten einem Kurs hinzugefügt werden:
 * über eine Durchführung im Course Planner, die den Kurs verwendet
 
 
-#### Manuelles Eintragen durch Kursbesitzer:innen {: #add_members_manually}
+### Manuelles Eintragen durch Kursbesitzer:innen {: #add_members_manually}
 
 Mit dem Button "Mitglied hinzufügen" suchen Sie nach bestimmten Personen mit einem OpenOlat-Konto oder verwenden die Massensuche. Ein Assistent führt Sie durch die Schritte zum Hinzufügen neuer Kursmitglieder.
 
@@ -121,7 +129,7 @@ Für Systemadministrator:innen: [Systemweite Konfiguration der Einladung (E-Mail
 
 ## Bereich "Gruppen" {: #section_groups}
 
-Hier sehen Sie die Gruppen des Kurses und können sich schnell einen Überblick über bestimmte Aspekte wie Teilnehmerzahl, Warteliste oder Zugang machen. Sie können dem Kurs bereits bestehende OpenOlat-Gruppen hinzufügen oder neue Gruppen erstellen. Vorhandene Gruppen können auch wieder aus dem Kurs entfernt werden.
+Hier sehen Sie die Gruppen des Kurses und verschaffen sich schnell einen Überblick über Teilnehmerzahl, Warteliste oder Zugang. Sie können dem Kurs bereits bestehende OpenOlat-Gruppen hinzufügen oder neue Gruppen erstellen. Vorhandene Gruppen können auch wieder aus dem Kurs entfernt werden.
 
 Ein Klick auf einen Gruppennamen oder auf "Ändern" öffnet die Gruppe. Sie gelangen damit direkt in die Administration der Gruppe und bearbeiten die Gruppe dort.
 
@@ -187,7 +195,7 @@ Statt jemanden als Besitzer:in einzutragen, vergeben Sie besser gezielt einzelne
 
 !!! warning "Achtung"
 
-    Gruppenbetreuer:innen erhalten grundsätzlich auch Zugang zum [Bewertungswerkzeug](Assessment_tool_overview/index.de.md) und können alle Mitglieder der Gruppe auch bewerten. Ferner dürfen sie Änderungen an den betreuten Gruppen vornehmen und haben Zugriff auf alles, was im Kurs für Betreuende freigegeben ist.
+    Gruppenbetreuer:innen erhalten grundsätzlich auch Zugang zum [Bewertungswerkzeug](Assessment_tool_overview/index.de.md) und können alle Mitglieder der Gruppe auch bewerten. Ferner dürfen sie die betreuten Gruppen ändern und haben Zugriff auf alles, was im Kurs für Betreuende freigegeben ist.
 
 
 ### Vergabe zusätzlicher Rechte {: #additional_rights}
@@ -207,21 +215,18 @@ Wer dieses Recht hat, sieht zusätzlich das Menü "Administration" des Kurses. D
 
 #### Kurseditor {: #right_course_editor}
 
-Wer dieses Recht hat, sieht zusätzlich das Menü "Administration" des Kurses.
-
-Mit diesem Recht können auch Personen ohne Autorenrolle den Kurseditor mit allen dazu gehörenden Funktionalitäten verwenden. Darüber hinaus stehen ihnen weitere Menüs wie "Dateien", "Erinnerung", "Prüfungsverwaltung", "Lernbereich" u.a. zur Verfügung. In der Prüfungsverwaltung starten und beenden Mitglieder mit diesem Recht auch eine Prüfung mit manuellem Start.
+Wer dieses Recht hat, sieht zusätzlich das Menü "Administration" des Kurses.<br>
+Mit diesem Recht können auch Personen ohne Autorenrolle den Kurseditor mit allen dazu gehörenden Funktionalitäten verwenden. Darüber hinaus stehen ihnen weitere Menüs wie "Dateien", "Erinnerung", "Prüfungsverwaltung" und "Lernbereich" zur Verfügung. In der Prüfungsverwaltung starten und beenden Mitglieder mit diesem Recht auch eine Prüfung mit manuellem Start.
 
 #### Datenarchivierung {: #right_archiving}
 
-Wer dieses Recht hat, sieht zusätzlich das Menü "Administration" des Kurses mit dem Eintrag "Archivierung & Reports": `Kurs > Administration > Archivierung & Reports`. Mitglieder haben Zugriff auf alle Bereiche der [Archivierung](Course_Archiving/index.de.md) und damit auf sämtliche Kursdaten. Sie können Kursinhalte wie Forenbeiträge oder Testergebnisse aller Teilnehmenden archivieren.
-
-Die Vergabe dieser Berechtigung sollte aus Datenschutzgründen sorgfältig abgewogen werden.
+Wer dieses Recht hat, sieht zusätzlich das Menü "Administration" des Kurses mit dem Eintrag "Archivierung & Reports": `Kurs > Administration > Archivierung & Reports`. Mitglieder haben Zugriff auf alle Bereiche der [Archivierung](Course_Archiving/index.de.md) und damit auf sämtliche Kursdaten. Sie können Kursinhalte wie Forenbeiträge oder Testergebnisse aller Teilnehmenden archivieren.<br>
+Wägen Sie die Vergabe dieses Rechts aus Datenschutzgründen sorgfältig ab.
 
 
 #### Bewertungs-Werkzeug {: #right_assessment_tool}
 
-Es erscheint zusätzlich das Menü "Administration" des Kurses mit dem [Bewertungswerkzeug](Assessment_tool_overview/index.de.md).
-
+Es erscheint zusätzlich das Menü "Administration" des Kurses mit dem [Bewertungswerkzeug](Assessment_tool_overview/index.de.md).<br>
 Auch ohne als Betreuer:in im Kurs eingetragen zu sein, können so Mitglieder sämtliche Leistungen der Teilnehmenden bewerten und kommentieren. Mit diesem Recht starten und beenden sie im Bewertungswerkzeug auch eine Prüfung mit manuellem Start, siehe [Wer eine Prüfung manuell starten und beenden kann](../learningresources/Assessment_mode.de.md#start_stop_rights).
 
 !!! info "Wichtig"
@@ -236,21 +241,18 @@ Dieses Recht erlaubt es den Mitgliedern, das Glossar des Kurses zu bearbeiten. D
 
 #### Statistiken {: #right_statistics}
 
-Wer dieses Recht hat, sieht zusätzlich das Menü "Administration" des Kurses.
-
+Wer dieses Recht hat, sieht zusätzlich das Menü "Administration" des Kurses.<br>
 Mitglieder mit diesem Recht erhalten Zugriff auf alle für diesen Kurs zur Verfügung stehenden Statistikbereiche, also Kursstatistiken, Fragebogen Statistiken und Teststatistiken. Die Daten können angezeigt und heruntergeladen werden.
 
 #### Prüfungsmodus {: #right_assessment_mode}
 
-Wer dieses Recht hat, sieht zusätzlich das Menü "Administration" des Kurses mit der Prüfungsverwaltung.
-
+Wer dieses Recht hat, sieht zusätzlich das Menü "Administration" des Kurses mit der Prüfungsverwaltung.<br>
 Mitglieder dürfen neue [Prüfungskonfigurationen](../learningresources/Assessment_mode.de.md) einrichten, bearbeiten und löschen. In der Prüfungsverwaltung starten und beenden sie auch eine Prüfung mit manuellem Start, siehe [Wer eine Prüfung manuell starten und beenden kann](../learningresources/Assessment_mode.de.md#start_stop_rights).
 
 #### Kurs Datenbank {: #right_course_db}
 
-Wer dieses Recht hat, sieht zusätzlich das Menü "Administration" des Kurses.
-
-Mitglieder können hier Kursdatenbanken erstellen, zurücksetzen, löschen und exportieren.
+Wer dieses Recht hat, sieht zusätzlich das Menü "Administration" des Kurses.<br>
+Mitglieder können dort Kursdatenbanken erstellen, zurücksetzen, löschen und exportieren.
 
 [Zum Seitenanfang ^](#members_management)
 
@@ -269,6 +271,8 @@ Sind kursbezogene Nutzungsbedingungen oder die kursbezogene Datenschutzerklärun
 
 **Auf dieser Seite erwähnt**<br>
 [Rollen und Rechte: Welche Rollen gibt es? >](../basic_concepts/Roles/index.de.md)<br>
+[Coaching - Personen >](../area_modules/Coaching_People.de.md)<br>
+[Modul Datenschutz >](../../manual_admin/administration/Modules_Privacy.de.md)<br>
 [Kurs-Administration: Archivierung & Reports >](Course_Archiving/index.de.md)<br>
 [Kurs-Administration: Übersicht >](Administration/index.de.md)<br>
 [Lernpfadkurs - Überblick >](Learning_path_course/index.de.md)<br>

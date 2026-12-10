@@ -1,5 +1,7 @@
 # Coaching - Personen {: #people}
 
+Wen Sie betreuen, sehen Sie im Coaching unter dem Eintrag "Personen": die Personen aus allen Kursen, die Sie besitzen oder betreuen, und aus Ihren Zuständigkeiten als Linienvorgesetzte:r oder Ausbildungsverantwortliche:r, in einer Liste. "Coaching" finden Sie in der Hauptnavigation. Von dort suchen Sie eine Person, schreiben ihr eine E-Mail und öffnen ihre Detailansicht, um zu sehen, wie weit sie in ihren Kursen ist. Sie öffnen die Liste unter:<br>
+`Coaching > Personen`
 
 ![Der Eintrag Personen in der Gruppe Personen und Kurse der Einstiegsseite Coaching führt zur Liste aller betreuten Personen](assets/coaching_people1_v3_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.12.09" }
 
@@ -110,6 +112,20 @@ Um eine E-Mail an mehrere Personen zu schreiben, markieren Sie die betreffenden 
 ## Die Detailansicht einer Person {: #person_detail_view}
 
 Wollen Sie wissen, wie weit eine betreute Person in ihren Kursen ist, wann sie an einem Kurs teilnimmt oder seit wann sie in einen Kurs eingebucht ist, finden Sie die Antwort in ihrer Detailansicht. Sie öffnen die Detailansicht in der Personenliste mit einem Klick auf den Namen oder den Anmeldenamen der Person. Wie die Detailansicht aufgebaut ist, hängt vom Fokus-Button ab, unter dem Sie die Person geöffnet haben.
+
+Haben Sie eine betreute Person an anderer Stelle in OpenOlat vor sich, etwa in der aufgeklappten Zeile einer Person in der [Mitgliederverwaltung](../learningresources/Members_management.de.md#member_details) oder oben in der Bewertung einer einzelnen Person im Bewertungswerkzeug eines Kurses, öffnen Sie ihre Detailansicht von dort aus mit einem Klick. Neben dem Namen der Person stehen kleine Buttons, etwa für die Visitenkarte und für eine E-Mail. Der Button mit dem Coaching-Symbol, einer Person vor einer Wandtafel, trägt keine Beschriftung; zeigen Sie mit der Maus darauf, erscheint "In Coaching öffnen". Ein Klick öffnet die Detailansicht unter dem Fokus-Button ["Teilnehmer:innen"](#person_detail_view_coach) in einem neuen Browser-Tab, und Ihre bisherige Ansicht bleibt offen. [:octicons-tag-16:{ title="ab Release 21.2 (OO-9951)" }](https://track.frentix.com/issue/OO-9951){:target="_blank"}
+
+Den Button sehen Sie bei einer Person, die in mindestens einem Kurs Teilnehmer:in ist, in dem eine dieser Bedingungen auf Sie zutrifft:
+
+* **Besitzer:in**: Sie sind Besitzer:in des Kurses, und der Kurs hat den Status "Vorbereitung", "Review", "Freigabe Betreuer:innen", "Veröffentlicht" oder "Beendet".
+* **Betreuer:in**: Sie sind Betreuer:in dort, wo die Person Teilnehmer:in ist: im Kurs selbst, in derselben Gruppe des Kurses oder in derselben Durchführung. Der Kurs hat den Status "Freigabe Betreuer:innen", "Veröffentlicht" oder "Beendet".
+* **Klassenlehrer:in**: Sie sind [Klassenlehrer:in](Course_Planner/index.de.md#roles_rights) in einer Durchführung des Course Planners, in der die Person Teilnehmer:in ist, und die Administration hat den Course Planner eingeschaltet. Für den Kurs gelten dieselben Status wie bei Betreuer:innen.
+
+Den Status eines Kurses sehen und setzen Besitzer:innen in der Kurs-Toolbar, siehe [Kurs veröffentlichen](../learningresources/General_Information/index.de.md#stage4).
+
+Ein Kurs in Vorbereitung zählt also nur für Besitzer:innen. Der Button richtet sich allein nach Besitz, Betreuung und der Rolle Klassenlehrer:in; Zuständigkeiten als Linienvorgesetzte:r, als Ausbildungsverantwortliche:r oder in einer eigenen Rolle zählen dafür nicht. Bei Ihnen selbst fehlt der Button, ebenso in der Detailansicht im Coaching, weil Sie dort schon sind. Zudem muss "Coaching" in Ihrer Hauptnavigation stehen, siehe [Wann ist das Coaching Tool verfügbar?](Coaching/index.de.md#availability)
+
+![Prüfweg zum Button In Coaching öffnen: nicht Sie selbst, Coaching in der Navigation, eine der drei Bedingungen Besitz, Betreuung oder Klassenlehrer:in](assets/coaching_people_open_in_coaching_v1_de.svg){ class="shadow lightbox" title="Wann der Button In Coaching öffnen erscheint · 2026.12.10" }
 
 ### Unter "Teilnehmer:innen" [:octicons-tag-16:{ title="ab Release 20.1.2 (OO-8775)" }](https://track.frentix.com/issue/OO-8775){:target="_blank"} {: #person_detail_view_coach}
 
@@ -310,18 +326,18 @@ Alternativ benutzen Sie den Link in der Benachrichtigung. Sind das Modul Course 
 
 Sind Sie Linienvorgesetzte:r oder Ausbildungsverantwortliche:r, können Sie sich über die Lernfortschritte innerhalb Ihrer Organisationseinheit jederzeit im Coaching Tool informieren. Auch eine automatische Benachrichtigung über alle erhaltenen Zertifikate ist möglich.
 
-Grundsätzlich werden Ihnen als Linienvorgesetzte:r oder Ausbildungsverantwortliche:r Leserechte gewährt, die Bearbeitung ist jedoch eingeschränkt und bleibt den Betreuenden und Kursbesitzer:innen vorbehalten.
+Als Linienvorgesetzte:r oder Ausbildungsverantwortliche:r erhalten Sie grundsätzlich Leserechte. Bearbeiten dürfen in den Kursen die Betreuenden und Kursbesitzer:innen.
 
 **Beispiele:**<br>
 
 * Sie sehen, wer welche Kurse besucht, können aber nicht auf Checklisten, Aufgaben usw. innerhalb der Kurse zugreifen, um die Eintragungen der Teilnehmenden zu sehen.
 * Sie können sich erhaltene Badges und andere Leistungsdaten anzeigen lassen, aber selbst keine Badges vergeben.
-* Sie können sich Absenzen anzeigen lassen, aber nicht selbst erfassen. Das übernehmen die Kursbesitzer:innen und Betreuer:innen. Das Erstellen von Absenzenreports ist dagegen möglich.
+* Sie können sich Absenzen anzeigen lassen, aber nicht selbst erfassen. Das übernehmen die Kursbesitzer:innen und Betreuer:innen. Absenzenreports erstellen Sie dagegen selbst, sofern Ihre Organisation das Recht dazu hat, siehe [Coaching - Reports](Coaching_Reports/index.de.md#booking_absence_templates).
 * Sie können das Kreditpunkteguthaben und die Transaktionen einer Person einsehen, aber keine Kreditpunkte gutschreiben, abziehen oder stornieren. So sehen Sie zum Beispiel, ob jemand genug Kreditpunkte für die Rezertifizierung in einem Zertifikatsprogramm gesammelt hat. [:octicons-tag-16:{ title="ab Release 21.1 (OO-9490)" }](https://track.frentix.com/issue/OO-9490){:target="_blank"}
 
-In der Detailansicht einer Person finden Sie diese Angaben in eigenen Tabs: die besuchten Kurse im Tab [Kurse](#tab_courses), die erhaltenen Badges im Tab [Badges](#tab_badges), die Absenzen im Tab [Termine & Abwesenheiten](#tab_lectures) und die Kreditpunkte im Tab [Kreditpunkte](#tab_credit_points). Welcher Tab zu welchem Recht gehört, beschreibt der Abschnitt [Die Detailansicht einer Person](#person_detail_view_tabs).
+In der Detailansicht einer Person finden Sie diese Angaben in eigenen Tabs: die besuchten Kurse im Tab [Kurse](#tab_courses), die erhaltenen Badges im Tab [Badges](#tab_badges), die Absenzen im Tab [Termine & Abwesenheiten](#tab_lectures) und die Kreditpunkte im Tab [Kreditpunkte](#tab_credit_points). Welcher Tab zu welchem Recht gehört, beschreibt die [Detailansicht einer Person](#person_detail_view_tabs) bei jedem Tab.
 
-Möchten Sie als Linienvorgesetzte:r oder Ausbildungsverantwortliche:r bestimmte Rechte, können Sie diese von Systemadministrator:innen einrichten lassen. Der nachstehende Screenshot zeigt, welche Optionen Systemadministrator:innen dort setzen können. (Für Ausbildungsverantwortliche bestehen die gleichen Optionen.)
+Möchten Sie als Linienvorgesetzte:r oder Ausbildungsverantwortliche:r bestimmte Rechte, können Sie diese von Systemadministrator:innen einrichten lassen. Der nachstehende Screenshot zeigt, welche Optionen Systemadministrator:innen im Tab "Linienvorgesetzte:r" einer Organisation setzen können. (Für Ausbildungsverantwortliche bestehen die gleichen Optionen.)
 
 ![Rechte der Rolle Linienvorgesetzte:r als Checkbox-Liste, von Kurse und CPL-Produkte anzeigen bis "Passwort zurücksetzen" Aktion anzeigen, alle gesetzt](assets/coaching_people_line_manager5_v2_de.png){ class="shadow lightbox" title="Tab Linienvorgesetzte:r einer Organisation · 2026.10.26" }
 
@@ -348,6 +364,10 @@ Was jedes dieser Rechte bewirkt, beschreibt das Administrationshandbuch unter [M
 [Modul Organisationen >](../../manual_admin/administration/Modules_Organisations.de.md)<br>
 [Rollen und Rechte: Rollen zuweisen >](../../manual_user/basic_concepts/Assign_Roles.de.md)<br>
 [Coaching: Kurse >](../../manual_user/area_modules/Coaching_Courses.de.md)<br>
+[Mitgliederverwaltung >](../learningresources/Members_management.de.md)<br>
+[Course Planner: Übersicht >](Course_Planner/index.de.md)<br>
+[Allgemeines zu Kursen >](../learningresources/General_Information/index.de.md)<br>
+[Coaching - Übersicht >](Coaching/index.de.md)<br>
 [Coaching: Termine / Absenzen >](../area_modules/Coaching_Events_Absences.de.md)<br>
 [Modul Termine / Absenzen >](../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
 [Kurseinstellungen - Tab Durchführung >](../learningresources/Course_Settings_Execution.de.md)<br>
@@ -359,11 +379,11 @@ Was jedes dieser Rechte bewirkt, beschreibt das Administrationshandbuch unter [M
 [Core-Konfiguration: Übersicht >](../../manual_admin/administration/Core_functions/index.de.md)<br>
 [Katalog 2.0 - Angebote >](../area_modules/catalog2.0_angebote.de.md)<br>
 [Course Planner: Durchführungen >](../../manual_user/area_modules/Course_Planner_Implementations.de.md)<br>
+[Coaching: Reports >](../../manual_user/area_modules/Coaching_Reports/index.de.md)<br>
 [Coaching: Bildungsprodukte >](../area_modules/Coaching_Educational_Products.de.md)
 
 **Weiterführend**<br>
 [Coaching: Bewertungsaufträge >](../area_modules/Coaching_Assessment_Orders.de.md)<br>
-[Coaching: Reports >](../../manual_user/area_modules/Coaching_Reports/index.de.md)<br>
 [Coaching: Gruppen >](../../manual_user/area_modules/Coaching_Groups.de.md)<br>
 [Coaching: Auftragsverwaltung >](../../manual_user/area_modules/Coaching_Order_Management.de.md)<br>
 [Rollen und Rechte: Welche Rollen gibt es? >](../basic_concepts/Roles/index.de.md)

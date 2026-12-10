@@ -44,7 +44,13 @@ In the extended filter panel (arrow icon), the selection can also be modified by
 
 The column "Origin" shows the way a person became a member of the course (course, group, or Course Planner). The column "Registration" shows the date on which the person became a member. The column "Last visit" only exists if your role may see the last visit of other people. The list shows these columns from the start; you hide and show them again via the cogwheel menu.
 
-**Detail view:** Click on a row to open the detail view of a person. At the top, it shows the details of the person (user type, join date, last visit if applicable) with the "Edit" action and below, where applicable, up to three origin sections:
+### Detail view of a person {: #member_details}
+
+If you want to know more about a member, for example since when they have been in the course or through which group they joined, open their detail view. To do so, click on the first or last name of the person or on the plus icon at the start of their row. The row expands and shows the detail view directly in the table.
+
+At the top you see the profile picture and the name of the person, next to them small buttons, for example for the visiting card and for an e-mail. If you coach the person as owner, coach or master coach, you open their detail view in Coaching in a new browser tab with the button with the Coaching icon ("Open in Coaching"). The conditions under which the button appears are described in [Coaching - People](../area_modules/Coaching_People.md#person_detail_view). [:octicons-tag-16:{ title="from Release 21.2 (OO-9951)" }](https://track.frentix.com/issue/OO-9951){:target="_blank"}
+
+The details of the person include the "User type". If the person has already opened the course, the "Added date" is added: the date on which they opened the course for the first time. If your role may see the last visit of other people, which the administration defines in the [Privacy module](../../manual_admin/administration/Modules_Privacy.md#settings), the detail view also shows "Last usage" and "Visits" for these people. With the button "Edit member" you change the course roles of the person, see [Edit member](#edit_user_info). Below, where applicable, up to three origin sections follow:
 
 * **Origin: Course**: columns Role, Created
 * **Origin: Group**: columns Role, Group, Created
@@ -53,18 +59,20 @@ The column "Origin" shows the way a person became a member of the course (course
 !!! info "Important"
     Each section only appears if the person concerned actually has a corresponding origin.
 
-#### Excel export of the origin [:octicons-tag-16:{ title="from Release 20.3.1 (OO-9435)" }](https://track.frentix.com/issue/OO-9435){:target="_blank"} {: #origin_export}
+![Open in Coaching button in the expanded row of a person, next to the icons for visiting card, e-mail and chat](assets/members_management_detail_coaching_v1_en.png){ class="shadow lightbox" title="Detail view of a person in the members management of the course · 2026.12.10" }
+
+### Excel export of the origin [:octicons-tag-16:{ title="from Release 20.3.1 (OO-9435)" }](https://track.frentix.com/issue/OO-9435){:target="_blank"} {: #origin_export}
 
 In the Excel export of the member list, the "Origin" column lists all associated groups and Course Planner elements in full by name (comma-separated). Each person appears there in one row.
 
 If you need the role of a person in each individual group and in each element of the Course Planner, for example to settle the work of the coaches, use the export "Memberships". It separates the roles into sheets of their own and has a column of its own with the role for each group and each element. More on this under [Memberships](Course_Archiving/index.md#memberships).
 
 
-### Edit user information {: #edit_user_info}
+### Edit member {: #edit_user_info}
 
-With the action "Edit" in the detail view of a person, you open the dialog "Edit member". It shows further details about the person, for example the number of "Visits", and you assign additional roles to the person there.
+If a person in the course is to receive another role or give up a role, open the dialog of the same name in their [detail view](#member_details) with the button "Edit member". At the top it shows the details of the person with the small buttons next to the name, for a person you coach also with "Open in Coaching" (conditions see [Coaching - People](../area_modules/Coaching_People.md#person_detail_view)). Below, you set or remove the checkmarks for the course roles.
 
-![Edit member dialog with account information, course role checkboxes, and a table of group memberships](assets/Benutzerinfos_20.png){ class="shadow lightbox" title="Edit member dialog" }
+![User type, Added date, Last usage and Visits of the person, below them checkboxes for the course roles Owner, Coach and Participant](assets/members_management_edit_member_v1_en.png){ class="shadow lightbox" title="Edit member dialog in the members management of the course · 2026.12.10" }
 
 There are three specific course roles:
 
@@ -82,7 +90,7 @@ A course member can hold multiple roles in a course at the same time. In this ca
 
 ![Role switch menu in the toolbar with the available roles Owner, Coach, and Course planner](assets/Rollenwechsel_20.jpg){ class="shadow lightbox" title="Role switch menu in the toolbar" }
 
-If the person has additional [system roles](../basic_concepts/Roles/index.md#org), such as learning resource manager or administrator, these are also displayed as selection elements for the corresponding perspective.
+If the person has additional [system roles](../basic_concepts/Roles/index.md#org), such as learning resource manager, course planner or administrator, these are also available under "Role", and the person sees the course from the perspective of this role.
 
 
 ### Adding members {: #add_members}
@@ -96,7 +104,7 @@ People can be added to a course in several ways:
 * via an implementation in the Course Planner that uses the course
 
 
-#### Manual entry by course owners {: #add_members_manually}
+### Manual entry by course owners {: #add_members_manually}
 
 With the button "Add member", you search for specific people with an OpenOlat account or use the bulk search. A wizard guides you through the steps for adding new course members.
 
@@ -120,7 +128,7 @@ For system administrators: [System-wide configuration of the invitation (e-mail,
 
 ## Groups {: #section_groups}
 
-Here you see the groups of the course and can quickly get an overview of certain aspects such as number of participants, waiting list, or access. You can add existing OpenOlat groups to the course or create new groups. Existing groups can also be removed from the course again.
+Here you see the groups of the course and quickly get an overview of the number of participants, waiting list or access. You can add existing OpenOlat groups to the course or create new groups. Existing groups can also be removed from the course again.
 
 Clicking on a group name or on "Edit" opens the group. This takes you directly to the administration of the group, where you edit the group.
 
@@ -186,7 +194,7 @@ Instead of entering someone as an owner, you better assign individual rights in 
 
 !!! warning "Attention"
 
-    Group coaches basically also get access to the [assessment tool](Assessment_tool_overview/index.md) and can also assess all members of the group. Furthermore, they are allowed to make changes to the coached groups and have access to everything shared for coaches in the course.
+    Group coaches basically also get access to the [assessment tool](Assessment_tool_overview/index.md) and can also assess all members of the group. Furthermore, they may change the coached groups and have access to everything shared for coaches in the course.
 
 
 ### Assignment of additional rights {: #additional_rights}
@@ -206,21 +214,18 @@ Anyone with this right also sees the "Administration" menu of the course. They h
 
 #### Course editor {: #right_course_editor}
 
-Anyone with this right also sees the "Administration" menu of the course.
-
-With this right, even persons without the author role can use the course editor with all its associated functionalities. In addition, they have access to further menus such as "Files", "Reminder", "Assessment management", "Learning area", and others. In the assessment management, members with this right also start and finish an exam with manual start.
+Anyone with this right also sees the "Administration" menu of the course.<br>
+With this right, even persons without the author role can use the course editor with all its associated functionalities. In addition, they have access to further menus such as "Files", "Reminder", "Assessment management" and "Learning area". In the assessment management, members with this right also start and finish an exam with manual start.
 
 #### Archive tool {: #right_archiving}
 
-Anyone with this right also sees the "Administration" menu of the course, with the entry "Archiving & Reporting": `Course > Administration > Archiving & Reporting`. Members have access to all areas of [Archiving](Course_Archiving/index.md) and thus to all course data. They can archive course content such as forum posts or test results of all participants.
-
-The granting of this permission should be carefully weighed for data protection reasons.
+Anyone with this right also sees the "Administration" menu of the course, with the entry "Archiving & Reporting": `Course > Administration > Archiving & Reporting`. Members have access to all areas of [Archiving](Course_Archiving/index.md) and thus to all course data. They can archive course content such as forum posts or test results of all participants.<br>
+Weigh up granting this right carefully for data protection reasons.
 
 
 #### Assessment tool {: #right_assessment_tool}
 
-The "Administration" menu of the course with the [assessment tool](Assessment_tool_overview/index.md) also appears.
-
+The "Administration" menu of the course with the [assessment tool](Assessment_tool_overview/index.md) also appears.<br>
 Even without being entered as a coach in the course, members can assess and comment on all achievements of the participants this way. With this right, they also start and finish an exam with manual start in the assessment tool, see [Who can start and finish an exam manually](../learningresources/Assessment_mode.md#start_stop_rights).
 
 !!! info "Important"
@@ -235,21 +240,18 @@ This right allows members to edit the glossary of the course. This only makes se
 
 #### Statistics {: #right_statistics}
 
-Anyone with this right also sees the "Administration" menu of the course.
-
+Anyone with this right also sees the "Administration" menu of the course.<br>
 Members with this right get access to all statistics areas available for this course, i.e. course statistics, survey statistics, and test statistics. The data can be displayed and downloaded.
 
 #### Assessment mode {: #right_assessment_mode}
 
-Anyone with this right also sees the "Administration" menu of the course, with assessment management.
-
+Anyone with this right also sees the "Administration" menu of the course, with assessment management.<br>
 Members may set up, edit, and delete new [assessment configurations](../learningresources/Assessment_mode.md). In the assessment management, they also start and finish an exam with manual start, see [Who can start and finish an exam manually](../learningresources/Assessment_mode.md#start_stop_rights).
 
 #### Course database {: #right_course_db}
 
-Anyone with this right also sees the "Administration" menu of the course.
-
-Members can create, reset, delete, and export course databases here.
+Anyone with this right also sees the "Administration" menu of the course.<br>
+Members can create, reset, delete, and export course databases there.
 
 [To the top of the page ^](#members_management)
 
@@ -268,6 +270,8 @@ If course-related terms of use or the course-related privacy policy are [activat
 
 **Mentioned on this page**<br>
 [Roles and Rights: Which roles are available? >](../basic_concepts/Roles/index.md)<br>
+[Coaching - People >](../area_modules/Coaching_People.md)<br>
+[Module Privacy >](../../manual_admin/administration/Modules_Privacy.md)<br>
 [Course Administration: Archiving & Reports >](Course_Archiving/index.md)<br>
 [Course Administration: Overview >](Administration/index.md)<br>
 [Learning path course - Overview >](Learning_path_course/index.md)<br>

@@ -1,5 +1,7 @@
 # Coaching - People {: #people}
 
+You see the people you coach in Coaching under the entry "People": the people from all courses you own or coach, and from your responsibilities as line manager or education manager, in one list. You find "Coaching" in the main navigation. From there you search for a person, write them an e-mail and open their detail view to see how far they have got in their courses. You open the list under:<br>
+`Coaching > People`
 
 ![The entry People in the group People and courses on the Coaching entry page leads to the list of all people you coach](assets/coaching_people1_v3_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.12.09" }
 
@@ -110,6 +112,20 @@ To write an e-mail to several people, select the relevant people in the first co
 ## The detail view of a person {: #person_detail_view}
 
 If you want to know how far a coached person has got in their courses, when they attend a course or since when they have been booked into a course, you find the answer in their detail view. You open the detail view in the people list by clicking on the name or the username of the person. How the detail view is structured depends on the scope button under which you opened the person.
+
+If you have a coached person in front of you elsewhere in OpenOlat, for example in the expanded row of a person in the [members management](../learningresources/Members_management.md#member_details) or at the top of the assessment of a single person in the assessment tool of a course, you open their detail view from there with one click. Next to the name of the person there are small buttons, for example for the visiting card and for an e-mail. The button with the Coaching icon, a person in front of a blackboard, has no label; if you point at it with the mouse, "Open in Coaching" appears. One click opens the detail view under the scope button ["Participants"](#person_detail_view_coach) in a new browser tab, and your previous view stays open. [:octicons-tag-16:{ title="from Release 21.2 (OO-9951)" }](https://track.frentix.com/issue/OO-9951){:target="_blank"}
+
+You see the button for a person who is a participant in at least one course in which one of these conditions applies to you:
+
+* **Owner**: You are an owner of the course, and the course has the status "Preparation", "Review", "Access for coach", "Published" or "Finished".
+* **Coach**: You are a coach where the person is a participant: in the course itself, in the same group of the course or in the same implementation. The course has the status "Access for coach", "Published" or "Finished".
+* **Master coach**: You are a [master coach](Course_Planner/index.md#roles_rights) in an implementation of the Course Planner in which the person is a participant, and the administration has switched on the Course Planner. The same statuses apply to the course as for coaches.
+
+Owners see and set the status of a course in the course toolbar, see [Publish course](../learningresources/General_Information/index.md#stage4).
+
+A course in preparation therefore only counts for owners. The button depends only on ownership, coaching and the role master coach; responsibilities as line manager, as education manager or in an own role do not count for it. The button is missing for yourself, and also in the detail view in Coaching, because you are already there. In addition, "Coaching" must be in your main navigation, see [When is the Coaching Tool available?](Coaching/index.md#availability)
+
+![Check path for the button Open in Coaching: not yourself, Coaching in the navigation, one of the three conditions ownership, coaching or master coach](assets/coaching_people_open_in_coaching_v1_de.svg){ class="shadow lightbox" title="When the button Open in Coaching appears · 2026.12.10" }
 
 ### Under "Participants" [:octicons-tag-16:{ title="from Release 20.1.2 (OO-8775)" }](https://track.frentix.com/issue/OO-8775){:target="_blank"} {: #person_detail_view_coach}
 
@@ -310,20 +326,20 @@ Alternatively, use the link in the notification. If the Course Planner module an
 
 If you are a line manager or education manager, you can inform yourself about the learning progress within your organisation unit in the Coaching Tool at any time. Automatic notification about all certificates received is also possible.
 
-As a line manager or education manager, you are generally granted read access, but editing is restricted and reserved for coaches and course owners.
+As a line manager or education manager, you generally receive read access. In the courses, the coaches and course owners edit.
 
 **Examples:**<br>
 
 * You can see who is attending which courses, but you cannot access checklists, tasks etc. within the courses to view the entries of the participants.
 * You can view received badges and other performance data, but you cannot award badges yourself.
-* You can view absences, but you cannot record them yourself. The course owners and coaches do this. Creating absence reports, however, is possible.
+* You can view absences, but you cannot record them yourself. The course owners and coaches do this. You do create absence reports yourself, provided your organisation has the right for it, see [Coaching - Reports](Coaching_Reports/index.md#booking_absence_templates).
 * You can view the credit point balance and the transactions of a person, but you cannot credit, remove or cancel credit points. This way you see, for example, whether someone has collected enough credit points for the recertification in a certification program. [:octicons-tag-16:{ title="from Release 21.1 (OO-9490)" }](https://track.frentix.com/issue/OO-9490){:target="_blank"}
 
-In the detail view of a person, you find this information in separate tabs: the courses attended in the tab [Courses](#tab_courses), the badges received in the tab [Badges](#tab_badges), the absences in the tab [Events & Absences](#tab_lectures) and the credit points in the tab [Credit points](#tab_credit_points). Which tab belongs to which right is described in the section [The detail view of a person](#person_detail_view_tabs).
+In the detail view of a person, you find this information in separate tabs: the courses attended in the tab [Courses](#tab_courses), the badges received in the tab [Badges](#tab_badges), the absences in the tab [Events & Absences](#tab_lectures) and the credit points in the tab [Credit points](#tab_credit_points). Which tab belongs to which right is described in the [detail view of a person](#person_detail_view_tabs) for each tab.
 
-If you, as a line manager or education manager, want certain rights, you can have them set up by system administrators. The screenshot below shows which options system administrators can set there. (The same options exist for education managers.)
+If you, as a line manager or education manager, want certain rights, you can have them set up by system administrators. The screenshot below shows which options system administrators can set in the tab "Line manager" of an organisation. (The same options exist for education managers.)
 
-![Rights of the role Line manager as a checkbox list, from View courses and CPL products to View "Reset password" action, all set](assets/coaching_people_line_manager5_v2_en.png){ class="shadow lightbox" title="Tab Line managers of an organisation · 2026.10.26" }
+![Rights of the role Line manager as a checkbox list, from View courses and CPL products to View "Reset password" action, all set](assets/coaching_people_line_manager5_v2_en.png){ class="shadow lightbox" title="Tab Line manager of an organisation · 2026.10.26" }
 
 What each of these rights does is described in the administration manual under [Module Organisations: Line managers](../../manual_admin/administration/Modules_Organisations.md#edit_linemanager).
 
@@ -348,6 +364,10 @@ Open a person and switch to "Educational products". The list shows the implement
 [Module Organisations >](../../manual_admin/administration/Modules_Organisations.md)<br>
 [Roles and Rights: Assign roles >](../../manual_user/basic_concepts/Assign_Roles.md)<br>
 [Coaching: Courses >](../../manual_user/area_modules/Coaching_Courses.md)<br>
+[Members management >](../learningresources/Members_management.md)<br>
+[Course Planner: Overview >](Course_Planner/index.md)<br>
+[General Information on courses >](../learningresources/General_Information/index.md)<br>
+[Coaching - Overview >](Coaching/index.md)<br>
 [Coaching: Events / Absences >](../area_modules/Coaching_Events_Absences.md)<br>
 [Module Events / Absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
 [Course Settings - Tab Execution >](../learningresources/Course_Settings_Execution.md)<br>
@@ -359,11 +379,11 @@ Open a person and switch to "Educational products". The list shows the implement
 [Core functions: Overview >](../../manual_admin/administration/Core_functions/index.md)<br>
 [Catalog 2.0 - Offers >](../area_modules/catalog2.0_angebote.md)<br>
 [Course Planner: Implementations >](../../manual_user/area_modules/Course_Planner_Implementations.md)<br>
+[Coaching: Reports >](../../manual_user/area_modules/Coaching_Reports/index.md)<br>
 [Coaching: Educational products >](../area_modules/Coaching_Educational_Products.md)
 
 **Further reading**<br>
 [Coaching: Assessment orders >](../area_modules/Coaching_Assessment_Orders.md)<br>
-[Coaching: Reports >](../../manual_user/area_modules/Coaching_Reports/index.md)<br>
 [Coaching: Groups >](../../manual_user/area_modules/Coaching_Groups.md)<br>
 [Coaching: Order management >](../../manual_user/area_modules/Coaching_Order_Management.md)<br>
 [Roles and Rights: Which roles are available? >](../basic_concepts/Roles/index.md)

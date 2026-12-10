@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="520" viewBox="0 0 940 520" role="img" aria-label="Wann der Button In Coaching öffnen in den Benutzerinformationen erscheint">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0F5456"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="940" height="520" fill="#FFFFFF"/>
+  <text x="30" y="40" font-family="'Roboto', sans-serif" font-size="20" font-weight="700" fill="#342C24">Wann erscheint "In Coaching öffnen"?</text>
+  <text x="30" y="64" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Button mit dem Coaching-Symbol in den Benutzerinformationen einer Person</text>
+
+  <rect x="30" y="90" width="250" height="54" rx="10" fill="#126365"/>
+  <text x="155" y="122" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Benutzerinformationen</text>
+
+  <rect x="30" y="176" width="250" height="54" rx="10" fill="#FFFFFF" stroke="#126365" stroke-width="2"/>
+  <text x="155" y="200" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Zeigt die Karte eine andere</text>
+  <text x="155" y="218" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Person als Sie selbst?</text>
+
+  <rect x="30" y="262" width="250" height="54" rx="10" fill="#FFFFFF" stroke="#126365" stroke-width="2"/>
+  <text x="155" y="286" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Steht "Coaching" in Ihrer</text>
+  <text x="155" y="304" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Navigation?</text>
+
+  <line x1="155" y1="144" x2="155" y2="172" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="155" y1="230" x2="155" y2="258" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="165" y="252" font-family="'Roboto', sans-serif" font-size="12" font-weight="700" fill="#11624F">ja</text>
+
+  <!-- no branches -->
+  <rect x="30" y="440" width="250" height="54" rx="10" fill="#8F1F40"/>
+  <text x="155" y="466" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">kein Button</text>
+  <text x="155" y="484" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="12" fill="#FFFFFF">auch nicht innerhalb des Coachings</text>
+  <path d="M30 203 L14 203 L14 467 L26 467" stroke="#8F1F40" stroke-width="1.5" fill="none" marker-end="url(#arr)"/>
+  <path d="M30 289 L14 289" stroke="#8F1F40" stroke-width="1.5" fill="none"/>
+  <text x="34" y="250" font-family="'Roboto', sans-serif" font-size="12" font-weight="700" fill="#8F1F40">nein</text>
+
+  <!-- condition group -->
+  <rect x="330" y="90" width="580" height="300" rx="10" fill="rgba(18, 99, 101, 0.12)"/>
+  <text x="350" y="118" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#342C24">Die Person ist Teilnehmer:in in mindestens einem Kurs, in dem Sie ...</text>
+  <text x="350" y="138" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">gleiche Regel wie die Liste Coaching &gt; Personen &gt; Teilnehmer:innen; eine Bedingung genügt</text>
+
+  <rect x="350" y="154" width="540" height="62" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="366" y="180" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">Besitzer:in sind</text>
+  <text x="366" y="202" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Kursstatus "Vorbereitung", "Review", "Freigabe Betreuer:innen", "Veröffentlicht", "Beendet"</text>
+
+  <rect x="350" y="226" width="540" height="62" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="366" y="252" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">Betreuer:in in derselben Gruppe sind (Kurs, Gruppe, Durchführung)</text>
+  <text x="366" y="274" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Kursstatus "Freigabe Betreuer:innen", "Veröffentlicht", "Beendet"</text>
+
+  <rect x="350" y="298" width="540" height="72" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="366" y="324" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">Klassenlehrer:in in derselben Gruppe sind</text>
+  <text x="366" y="346" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">nur mit eingeschaltetem Modul Course Planner;</text>
+  <text x="366" y="362" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Kursstatus wie bei Betreuer:innen</text>
+
+  <path d="M280 289 L305 289 L305 240 L326 240" stroke="#0F5456" stroke-width="2" fill="none" marker-end="url(#arr)"/>
+  <text x="288" y="282" font-family="'Roboto', sans-serif" font-size="12" font-weight="700" fill="#11624F">ja</text>
+
+  <rect x="330" y="420" width="580" height="74" rx="10" fill="#B2CF42"/>
+  <text x="350" y="448" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#2D2926">Button "In Coaching öffnen"</text>
+  <text x="350" y="472" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">öffnet in einem neuen Browser-Tab: Coaching &gt; Personen &gt; Teilnehmer:innen &gt; Person</text>
+  <line x1="620" y1="390" x2="620" y2="416" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+</svg>
