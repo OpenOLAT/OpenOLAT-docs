@@ -51,11 +51,11 @@ The Administration section for operations: system information, info messages, us
 
 ### Core configuration {: #platform_admin_core_config}
 
-The Administration section with the basic functions of the platform: e-mail, files and folders, landing pages, REST API, WebDAV, calendar, notifications and more.
+The Administration section with the basic functions of the platform: e-mail, files and folders, landing pages, REST API, MCP server, WebDAV, WebSocket, calendar, notifications and more.
 
 ??? note "Core configuration in detail"
 
-    The Administration section with the basic functions of the platform: e-mail, files and folders, landing pages, REST API, WebDAV, calendar, notifications and more.
+    The Administration section with the basic functions of the platform: e-mail, files and folders, landing pages, REST API, MCP server, WebDAV, WebSocket, calendar, notifications and more.
 
     **German:** Core-Konfiguration
 
@@ -126,7 +126,7 @@ Your customer advisor at frentix supports you with the setup through support and
 The installation is running. Now the things that did not matter at the start pay off: the terms of this station have parts and settings that control the installation more precisely.
 
 - **System:** [Info messages](../administration/System.md), [Active sessions](../administration/System.md).
-- **Core configuration:** [Files and folders](../administration/Files_and_Folders.md), Audit log, Request limit, [E-mail inbox and outbox](../administration/E-Mail_Settings.md).
+- **Core configuration:** [Files and folders](../administration/Files_and_Folders.md), Audit log, Request limit, [E-mail inbox and outbox](../administration/E-Mail_Settings.md) and more.
 - **Customizing:** [System layout](../administration/Customizing_Layout.md), [Sites](../administration/Customizing_Sites.md).
 
 ## Further information {: #further_information}

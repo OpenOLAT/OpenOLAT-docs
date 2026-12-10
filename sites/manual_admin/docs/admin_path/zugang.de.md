@@ -31,11 +31,11 @@ Vor dem Start entscheiden Sie, wer Ihre Installation erreicht und wie sich Perso
 
 ### Login {: #platform_admin_login}
 
-Der Abschnitt der Administration für Anmeldung und Zugang: Password und Authentifizierung, Selbstregistrierung, Gäste und externe Personen, Sicherheit, Cloud Login, LDAP, Shibboleth und Passkey.
+Der Abschnitt der Administration für Anmeldung und Zugang: Passwort und Authentifizierung, Selbstregistrierung, Gäste und externe Personen, Sicherheit, Cloud-Login, LDAP, Shibboleth und Passkey.
 
 ??? note "Login im Detail"
 
-    Der Abschnitt der Administration für Anmeldung und Zugang: Password und Authentifizierung, Selbstregistrierung, Gäste und externe Personen, Sicherheit, Cloud Login, LDAP, Shibboleth und Passkey.
+    Der Abschnitt der Administration für Anmeldung und Zugang: Passwort und Authentifizierung, Selbstregistrierung, Gäste und externe Personen, Sicherheit, Cloud-Login, LDAP, Shibboleth und Passkey.
 
     **Englisch:** Login
 

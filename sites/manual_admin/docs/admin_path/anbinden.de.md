@@ -53,15 +53,15 @@ Die Verwaltung von Prüfungsmodus und Prüfungseinsicht.
 
 ### Safe Exam Browser {: #assessment_safe_exam_browser}
 
-Anbindung des Safe Exam Browser. Der Prüfungsmodus verlangt diesen Browser und sperrt damit während der Prüfung alle anderen Programme des Geräts.
+Anbindung des Safe Exam Browsers. Der Prüfungsmodus verlangt diesen Browser und sperrt damit während der Prüfung alle anderen Programme des Geräts.
 
 ??? note "Safe Exam Browser im Detail"
 
-    Anbindung des Safe Exam Browser. Der Prüfungsmodus verlangt diesen Browser und sperrt damit während der Prüfung alle anderen Programme des Geräts.
+    Anbindung des Safe Exam Browsers. Der Prüfungsmodus verlangt diesen Browser und sperrt damit während der Prüfung alle anderen Programme des Geräts.
 
     **Englisch:** Safe Exam Browser
 
-    **Wie Nutzende es nennen:** SEB, Sichere Prüfungssoftware, Klausur-Browser, Prüfungsbrowser, Lockdown-Browser, Prüfungsschutz, Exam-Sicherheitsbrowser
+    **Wie Nutzende es nennen:** SEB, sichere Prüfungssoftware, Klausur-Browser, Prüfungsbrowser, Lockdown-Browser, Prüfungsschutz, Exam-Sicherheitsbrowser
 
     [Im Handbuch lesen](../../manual_how-to/SEB/SEB.de.md) · [Sophia fragen](?sophia=Was%20ist%20%22Safe%20Exam%20Browser%22%20in%20OpenOlat%20und%20wie%20richte%20ich%20das%20ein%3F)
 
@@ -97,7 +97,7 @@ Standard Learning Tools Interoperability.
 
 ??? note "LTI im Detail"
 
-    Standard Learning Tools Interoperability. Er verbindet eine Lernplattform mit einer externen Anwendung: die angemeldete Person braucht dort keine zweite Anmeldung, und die Anwendung kann Punkte zurückmelden. OpenOlat ist dabei Plattform, wenn es ein Tool im Kurs einbindet, und Tool, wenn es einen Kurs oder eine Gruppe für eine andere Plattform bereitstellt.
+    Standard Learning Tools Interoperability. Er verbindet eine Lernplattform mit einer externen Anwendung: Die angemeldete Person braucht dort keine zweite Anmeldung, und die Anwendung kann Punkte zurückmelden. OpenOlat ist dabei Plattform, wenn es ein Tool im Kurs einbindet, und Tool, wenn es einen Kurs oder eine Gruppe für eine andere Plattform bereitstellt.
 
     **Englisch:** LTI
 
@@ -111,11 +111,11 @@ Standard Learning Tools Interoperability.
 
 <p class="oo-mh-kind">Modul</p>
 
-### REST API {: #integrations_rest_api}
+### REST-API {: #integrations_rest_api}
 
 Programmierschnittstelle nach dem REST-Muster.
 
-??? note "REST API im Detail"
+??? note "REST-API im Detail"
 
     Programmierschnittstelle nach dem REST-Muster. Fremdsysteme legen darüber Konten, Kurse und Einschreibungen an, ohne die Oberfläche zu bedienen.
 
@@ -123,7 +123,7 @@ Programmierschnittstelle nach dem REST-Muster.
 
     **Wie Nutzende es nennen:** Schnittstelle, API-Integration, Systemanbindung, API-Schnittstelle, Webservice
 
-    [Im Handbuch lesen](../administration/REST_API.de.md) · [Sophia fragen](?sophia=Was%20ist%20%22REST%20API%22%20in%20OpenOlat%20und%20wie%20richte%20ich%20das%20ein%3F)
+    [Im Handbuch lesen](../administration/REST_API.de.md) · [Sophia fragen](?sophia=Was%20ist%20%22REST-API%22%20in%20OpenOlat%20und%20wie%20richte%20ich%20das%20ein%3F)
 
 </div>
 
@@ -151,7 +151,7 @@ Bei der Einrichtung begleitet Sie die zuständige Kundenberatung bei frentix mit
 
 Die Installation läuft. Jetzt lohnt sich, was am Anfang noch nicht wichtig war: Die Begriffe dieser Station haben Teile und Einstellungen, die die Installation genauer steuern.
 
-- **Safe Exam Browser:** [Safe Exam Browser Konfigurationsvorlage](../administration/e-Assessment_AssessmentMgmt.de.md). Mehr dazu auf der Seite [Wie bereite ich eine Prüfung mit dem Safe Exam Browser (SEB) vor?](../../manual_how-to/SEB/SEB.de.md).
+- **Safe Exam Browser:** [Safe-Exam-Browser-Konfigurationsvorlage](../administration/e-Assessment_AssessmentMgmt.de.md). Mehr dazu auf der Seite [Wie bereite ich eine Prüfung mit dem Safe Exam Browser (SEB) vor?](../../manual_how-to/SEB/SEB.de.md).
 - **KI-Modul:** [KI-Anbieter](../administration/External_Tools_AI.de.md), [KI-Funktion](../administration/External_Tools_AI.de.md), KI-Einstellungen, [KI-Verarbeitungs-Pool](../administration/External_Tools_AI.de.md) und weitere.
 - **LTI:** [Plattform](../administration/LTI_External_platforms.de.md), [Deployment](../administration/LTI_External_tools/index.de.md), [Tool](../administration/LTI_External_tools/index.de.md), [Deep Linking](../administration/LTI_Deeplinking.de.md) und weitere. Mehr dazu auf der Seite [LTI 1.3 Integrationen](../administration/LTI_Integrations/index.de.md).
 

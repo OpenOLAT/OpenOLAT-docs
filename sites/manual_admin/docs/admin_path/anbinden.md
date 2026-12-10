@@ -115,9 +115,9 @@ A programming interface following the REST pattern.
 
 ??? note "REST API in detail"
 
-    A programming interface following the REST pattern. Third-party systems use it to create accounts, courses and enrolments without going through the interface.
+    A programming interface following the REST pattern. Third-party systems use it to create accounts, courses and enrollments without going through the interface.
 
-    **German:** REST API
+    **German:** REST-API
 
     [Read in the manual](../administration/REST_API.md) · [Ask Sophia](?sophia=What%20is%20%22REST%20API%22%20in%20OpenOlat%20and%20how%20do%20I%20set%20it%20up%3F)
 

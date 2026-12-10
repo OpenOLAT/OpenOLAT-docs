@@ -83,17 +83,17 @@ An administrative organisation role. It manages the accounts of its own organisa
 
 <p class="oo-mh-kind">Role</p>
 
-### Roles manager {: #roles_role_rolesmanager}
+### Role manager {: #roles_role_rolesmanager}
 
 An administrative organisation role. It grants and withdraws roles on the accounts of its own organisation.
 
-??? note "Roles manager in detail"
+??? note "Role manager in detail"
 
     An administrative organisation role. It grants and withdraws roles on the accounts of its own organisation.
 
     **German:** Rollenverwalter:in
 
-    [Read in the manual](../../manual_user/basic_concepts/Roles/index.md) · [Ask Sophia](?sophia=What%20is%20%22Roles%20manager%22%20in%20OpenOlat%20and%20how%20do%20I%20set%20it%20up%3F)
+    [Read in the manual](../../manual_user/basic_concepts/Roles/index.md) · [Ask Sophia](?sophia=What%20is%20%22Role%20manager%22%20in%20OpenOlat%20and%20how%20do%20I%20set%20it%20up%3F)
 
 </div>
 
@@ -157,7 +157,7 @@ Your customer advisor at frentix supports you with the setup through support and
 
 The installation is running. Now the things that did not matter at the start pay off: the terms of this station have parts and settings that control the installation more precisely.
 
-This station has no deeper parts. The next station is waiting.
+- **Organisation:** [Default organisation](../administration/Modules_Organisations.md).
 
 ## Further information {: #further_information}
 

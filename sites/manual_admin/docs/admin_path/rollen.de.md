@@ -35,7 +35,7 @@ Systemrolle. Sie öffnet den Bereich Administration und damit die Systemkonfigur
 
 ??? note "Systemadministrator:in im Detail"
 
-    Systemrolle. Sie öffnet den Bereich Administration und damit die Systemkonfiguration. Sie erteilt keine Rechte an Objekten: ohne zusätzliche Organisationsrolle sieht eine systemadministrierende Person weder Kurse noch Konten.
+    Systemrolle. Sie öffnet den Bereich Administration und damit die Systemkonfiguration. Sie erteilt keine Rechte an Objekten: Ohne zusätzliche Organisationsrolle sieht eine systemadministrierende Person weder Kurse noch Konten.
 
     **Englisch:** System administrator
 
@@ -97,7 +97,7 @@ Administrative Organisationsrolle. Sie vergibt und entzieht Rollen an den Konten
 
     Administrative Organisationsrolle. Sie vergibt und entzieht Rollen an den Konten der eigenen Organisation.
 
-    **Englisch:** Roles manager
+    **Englisch:** Role manager
 
     **Wie Nutzende es nennen:** Rechteverwalter:in, Berechtigungsmanager:in
 
@@ -169,7 +169,7 @@ Bei der Einrichtung begleitet Sie die zuständige Kundenberatung bei frentix mit
 
 Die Installation läuft. Jetzt lohnt sich, was am Anfang noch nicht wichtig war: Die Begriffe dieser Station haben Teile und Einstellungen, die die Installation genauer steuern.
 
-Diese Station hat keine tieferen Teile. Die nächste Station wartet.
+- **Organisation:** [Standardorganisation](../administration/Modules_Organisations.de.md).
 
 ## Weiterführende Informationen {: #further_information}
 

@@ -31,11 +31,11 @@ Vor dem Start klären Sie, wer die Installation betreibt, Ihre Organisation selb
 
 ### System {: #platform_admin_system}
 
-Der Abschnitt der Administration für den Betrieb: Systeminformation, Info messages, Aktive Sitzungen, Errors, Caches, Locks, Database ORM, Java VM Infos und Scheduler.
+Der Abschnitt der Administration für den Betrieb: Systeminformationen, Info-Meldungen, Aktive Sitzungen, Errors, Caches, Locks, Database ORM, Java VM Infos und Scheduler.
 
 ??? note "System im Detail"
 
-    Der Abschnitt der Administration für den Betrieb: Systeminformation, Info messages, Aktive Sitzungen, Errors, Caches, Locks, Database ORM, Java VM Infos und Scheduler.
+    Der Abschnitt der Administration für den Betrieb: Systeminformationen, Info-Meldungen, Aktive Sitzungen, Errors, Caches, Locks, Database ORM, Java VM Infos und Scheduler.
 
     **Englisch:** System
 
@@ -51,11 +51,11 @@ Der Abschnitt der Administration für den Betrieb: Systeminformation, Info messa
 
 ### Core-Konfiguration {: #platform_admin_core_config}
 
-Der Abschnitt der Administration mit den Grundfunktionen der Plattform: E-Mail, Dateien und Ordner, Startseite, REST API, WebDAV, Kalender, Benachrichtigungen und weitere.
+Der Abschnitt der Administration mit den Grundfunktionen der Plattform: E-Mail, Dateien und Ordner, Startseite, REST-API, MCP-Server, WebDAV, WebSocket, Kalender, Benachrichtigungen und weitere.
 
 ??? note "Core-Konfiguration im Detail"
 
-    Der Abschnitt der Administration mit den Grundfunktionen der Plattform: E-Mail, Dateien und Ordner, Startseite, REST API, WebDAV, Kalender, Benachrichtigungen und weitere.
+    Der Abschnitt der Administration mit den Grundfunktionen der Plattform: E-Mail, Dateien und Ordner, Startseite, REST-API, MCP-Server, WebDAV, WebSocket, Kalender, Benachrichtigungen und weitere.
 
     **Englisch:** Core configuration
 
@@ -125,8 +125,8 @@ Bei der Einrichtung begleitet Sie die zuständige Kundenberatung bei frentix mit
 
 Die Installation läuft. Jetzt lohnt sich, was am Anfang noch nicht wichtig war: Die Begriffe dieser Station haben Teile und Einstellungen, die die Installation genauer steuern.
 
-- **System:** [Info messages](../administration/System.de.md), [Aktive Sitzungen](../administration/System.de.md).
-- **Core-Konfiguration:** [Dateien und Ordner](../administration/Files_and_Folders.de.md), Audit-Log, Limite für Anfragen, [E-Mail-Postfach und Versand](../administration/E-Mail_Settings.de.md).
+- **System:** [Info-Meldungen](../administration/System.de.md), [Aktive Sitzungen](../administration/System.de.md).
+- **Core-Konfiguration:** [Dateien und Ordner](../administration/Files_and_Folders.de.md), Audit-Log, Limite für Anfragen, [E-Mail-Postfach und Versand](../administration/E-Mail_Settings.de.md) und weitere.
 - **Customizing:** [Systemlayout](../administration/Customizing_Layout.de.md), [Bereiche](../administration/Customizing_Sites.de.md).
 
 ## Weiterführende Informationen {: #further_information}
