@@ -45,7 +45,7 @@ Bis Release 21.1 hiess der Button "Raumverwaltung" und stand im Bereich "Tools".
 
 Unter "Raumplanung" sehen Sie jede Buchung, die aus den Terminen Ihrer Kurse entstanden ist.
 
-Eine Buchung entsteht, sobald Sie einem Termin einen Raum zuweisen. Sie entsteht ebenso, wenn Sie Termine kopieren: beim Kopieren einzelner oder mehrerer Termine ([Termine kopieren](Course_Planner_Events.de.md#copy_events)) [:octicons-tag-16:{ title="ab Release 21.1.0 (OO-9744)" }](https://track.frentix.com/issue/OO-9744){:target="_blank"}, beim Kopieren einer Durchführung mitsamt ihren Terminen ([Raumbuchungen beim Kopieren übernehmen](Course_Planner_Implementations/Copy.de.md#copy_rooms)) [:octicons-tag-16:{ title="ab Release 21.0.2 (OO-9710)" }](https://track.frentix.com/issue/OO-9710){:target="_blank"} und beim Kopieren eines Kurses mit seinen Terminen ([Termine und Raumbuchungen](../learningresources/Course_Copy_Wizard.de.md#events_rooms)) [:octicons-tag-16:{ title="ab Release 21.0 (OO-9459)" }](https://track.frentix.com/issue/OO-9459){:target="_blank"}. Jede Kopie übernimmt nur die Buchungen aktiver Räume; beim Kopieren von Terminen und Kursen übernimmt sie zudem nur Räume, die Sie selbst buchen können. [:octicons-tag-16:{ title="ab Release 21.1.4 (OO-10070)" }](https://track.frentix.com/issue/OO-10070){:target="_blank"}
+Eine Buchung entsteht, sobald Sie einem Termin einen Raum zuweisen. Sie entsteht ebenso, wenn Sie Termine kopieren: beim Kopieren einzelner oder mehrerer Termine ([Termine kopieren](Course_Planner_Events.de.md#copy_events)) [:octicons-tag-16:{ title="ab Release 21.1.0 (OO-9744)" }](https://track.frentix.com/issue/OO-9744){:target="_blank"}, beim Kopieren einer Durchführung mitsamt ihren Terminen ([Raumbuchungen beim Kopieren übernehmen](Course_Planner_Implementations/Copy.de.md#copy_rooms)) [:octicons-tag-16:{ title="ab Release 21.0.2 (OO-9710)" }](https://track.frentix.com/issue/OO-9710){:target="_blank"} und beim Kopieren eines Kurses mit seinen Terminen ([Termine und Raumbuchungen](../learningresources/Course_Copy_Wizard.de.md#events_rooms)) [:octicons-tag-16:{ title="ab Release 21.0 (OO-9459)" }](https://track.frentix.com/issue/OO-9459){:target="_blank"}. Jede Kopie übernimmt nur die Buchungen aktiver Räume; beim Kopieren von Terminen und Kursen übernimmt sie zudem nur Räume, die Sie selbst buchen können. [:octicons-tag-16:{ title="ab Release 21.1.4 (OO-10070)" }](https://track.frentix.com/issue/OO-10070){:target="_blank"} Dasselbe gilt beim Kopieren einer Durchführung. [:octicons-tag-16:{ title="ab Release 21.1.5 / 21.2.1 (OO-10205)" }](https://track.frentix.com/issue/OO-10205){:target="_blank"}
 
 Über der Tabelle wählen Sie den Zeitraum der Anzeige: "Heute und Bevorstehende", "Letzte 3 Monate" oder "Individuell" mit einer selbst gewählten Zeitspanne.
 
@@ -53,25 +53,25 @@ Mit den vordefinierten Tabs "Alle", "Heute", "Bevorstehend" und "Mit Warnungen" 
 
 ![Die Raumbuchungen der letzten 3 Monate mit Datum, Von, Bis, Kennzeichen, Beschreibung, Gebäude, Termin, #Teilnehmer und #Plätze, Warnungen als Dreieck am Zeilenanfang](assets/course_planner_rooms_scheduling_table_v4_de.png){ class="shadow lightbox" title="Raumplanung im Bereich Räume · 2026.12.09" }
 
+![Der Umschalter zwischen Tabelle und Kalender mit den Ansichten Monat, Woche, Tag und Jahr, darunter ein Ausschnitt der Monatsansicht](assets/course_planner_rooms_scheduling_calendar_v3_de.png){ class="shadow lightbox" title="Kalender der Raumplanung · 2026.10.30" }
+
 ### Details einer Buchung {: #booking_details}
 
 Zu jeder Buchung sehen Sie, welcher Kurs, welche Dozent:innen und welche Räume dazugehören.
 
-Klicken Sie dazu die Zeile der Tabelle auf. Die Detailansicht zeigt den Titel und das Kennzeichen des Termins mit seinem Statusabzeichen, allfällige Warnungen hervorgehoben, die Fachbereiche sowie Datum, Zeit, Teilnehmerzahl, Absenzen und "Präsenz", also ob die Anwesenheit obligatorisch ist. Ein Ort erscheint, wenn er am Termin erfasst ist. Darunter stehen die Dozent:innen, der zugehörige Kurs als Kurskarte und die gebuchten Räume als Raumkarten. Ist mehr als ein Raum gebucht, steht der Raum der aufgeklappten Zeile unter "Raum", die übrigen unter "Weitere Räume für diese Buchung".
+Jede Buchung steht in der Tabelle in einer eigenen Zeile; klappen Sie die Zeile dazu auf. Die Detailansicht zeigt den Titel und das Kennzeichen des Termins mit seinem Statusabzeichen, allfällige Warnungen hervorgehoben, die Fachbereiche sowie Datum, Zeit, "Teilnehmer:innen" mit ihrer Anzahl, Absenzen und "Präsenz", also ob die Anwesenheit obligatorisch ist. Ein Ort erscheint, wenn am Termin zusätzlich ein Ort als Text erfasst ist. Darunter stehen die "Dozent:innen" als Profilkarten, je nach Ihren Rechten mit Aktionen wie "Visitenkarte", "E-Mail" und "Chat". Gehört der Termin zu einem Kurs, folgt der Kurs als Kurskarte. Zuletzt stehen die gebuchten Räume als Raumkarten. Ist mehr als ein Raum gebucht, steht der Raum der aufgeklappten Zeile unter "Raum", die übrigen unter "Weitere Räume für diese Buchung".
 
-![Die Angaben zum Termin, Dozenten und zwei Raumkarten, die erste unter Raum, die zweite unter Weitere Räume für diese Buchung](assets/course_planner_rooms_scheduling_details_v1_de.png){ class="shadow lightbox" title="Aufgeklappte Buchung in der Raumplanung" }
+![Die Angaben zu einem Termin ohne Kurs, die Dozent:innen und zwei Raumkarten, die erste unter Raum, die zweite unter Weitere Räume für diese Buchung](assets/course_planner_rooms_scheduling_details_v2_de.png){ class="shadow lightbox" title="Aufgeklappte Buchung in der Raumplanung · 2026.12.11" }
 
 ### Buchung im Kalender ansehen [:octicons-tag-16:{ title="ab Release 21.0.3 (OO-9715)" }](https://track.frentix.com/issue/OO-9715){:target="_blank"} {: #booking_callout}
 
 Ein Klick auf eine Buchung im Kalender zeigt Ihnen, welcher Termin den Raum belegt.
 
-Im Kalender steht jede Buchung als Kalendereintrag, beschriftet mit dem Kennzeichen des Raums und dem Titel des Termins, davor die Uhrzeit. Seine Farbe ist die des Gebäudes. Ein Klick auf den Kalendereintrag öffnet das Fenster "Buchung" mit dem Kennzeichen des Raums und, falls erfasst, seiner Beschreibung, dem Titel des Termins mit seinem Kennzeichen, dem Datum und der Uhrzeit. Über "Im Course Planner öffnen" gelangen Sie zum Termin im Course Planner.
-
-Das Fenster steht in jeder Kalenderansicht des Bereichs "Räume" zur Verfügung: in der Raumplanung, in der Raumliste und im Kalender einer einzelnen Raumzeile. In der Tabellenansicht führt stattdessen die aufgeklappte Zeile zu den [Details einer Buchung](#booking_details).
+Im Kalender steht jede Buchung als Kalendereintrag, beschriftet mit dem Kennzeichen des Raums und dem Titel des Termins, davor die Uhrzeit und die Dauer der Buchung, etwa "9:00, 1h". Seine Farbe ist die Farbe, die beim Gebäude festgelegt ist. Ein Klick auf den Kalendereintrag öffnet das Fenster "Buchung" mit dem Kennzeichen des Raums und, falls erfasst, seiner Beschreibung, dem Titel des Termins mit seinem Kennzeichen, dem Datum und der Uhrzeit. Über "Im Course Planner öffnen" gelangen Sie zum Termin im Course Planner.
 
 ![Das Fenster Buchung zeigt zur angeklickten Buchung den Raum, den Termin mit Kennzeichen, Datum und Uhrzeit sowie die Aktion Im Course Planner öffnen](assets/course_planner_rooms_scheduling_callout_v4_de.png){ width="354" class="shadow lightbox" title="Monatsansicht im Kalender der Raumplanung · 2026.10.30" }
 
-![Der Umschalter zwischen Tabelle und Kalender mit den Ansichten Monat, Woche, Tag und Jahr, darunter ein Ausschnitt der Monatsansicht](assets/course_planner_rooms_scheduling_calendar_v3_de.png){ class="shadow lightbox" title="Kalender der Raumplanung · 2026.10.30" }
+Das Fenster steht in jeder Kalenderansicht des Bereichs "Räume" zur Verfügung: in der Raumplanung, in der Raumliste und im Kalender einer einzelnen Raumzeile. In der Tabellenansicht führt stattdessen die aufgeklappte Zeile zu den [Details einer Buchung](#booking_details).
 
 ### Warnungen {: #warnings}
 
