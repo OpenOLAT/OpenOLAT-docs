@@ -101,7 +101,7 @@ Das Widget "Termine" erscheint nur, wenn das Modul "Termine und Absenzen" system
 
 Wie eine Übersichtsseite aufgebaut ist und wie Sie die Widgets anordnen, ist einmal zentral beschrieben: [Übersichtsseiten und Widgets >](../basic_concepts/Dashboard_Concept.de.md)
 
-![Tab Übersicht einer Durchführung mit den Widgets Mitglieder, Termine, Kursinhalt, To-do und Katalog, die den Stand der Durchführung auf einen Blick zeigen](assets/course_planner_implementations_tab_overview_v4_de.png){ class="shadow lightbox" title="Tab Übersicht einer Durchführung · 2026.12.10" }
+![Tab Übersicht einer Durchführung mit den Widgets Mitglieder, Termine, Kursinhalt, To-do und Katalog, die den Stand der Durchführung auf einen Blick zeigen](assets/course_planner_implementations_tab_overview_v5_de.png){ class="shadow lightbox" title="Tab Übersicht einer Durchführung · 2026.12.11" }
 
 ### Termine-Widget [:octicons-tag-16:{ title="ab Release 20.3 (OO-8865)" }](https://track.frentix.com/issue/OO-8865){:target="_blank"} {: #widget_events}
 
@@ -115,7 +115,7 @@ Die Wochenleiste läuft von Montag bis Sonntag, ein Punkt unter der Tagesziffer 
 
 Das Widget "Mitglieder" zeigt auf einen Blick, wie voll die Durchführung ist, ob die Mindestanzahl erreicht ist, wer noch bestätigt werden muss und wer die Durchführung betreut. Wer Plätze vergibt, sieht so ohne Wechsel in den Tab "Mitglieder", ob etwas zu tun ist. [:octicons-tag-16:{ title="ab Release 21.2 (OO-10052)" }](https://track.frentix.com/issue/OO-10052){:target="_blank"}
 
-![Das Widget Mitglieder zeigt 8 von 12 Plätzen belegt mit dem Belegungsbalken, je eine Zeile für aktive und ausstehende Teilnehmer:innen und die übrigen Rollen sowie den Button 2 zu bestätigen](assets/course_planner_implementations_widget_members2_v3_de.png){ class="shadow lightbox" title="Mitglieder-Widget im Tab Übersicht · 2026.12.10" }
+![Das Widget Mitglieder zeigt 8 von 12 Plätzen belegt mit dem Belegungsbalken, je eine Zeile für aktive und ausstehende Teilnehmer:innen und die übrigen Rollen sowie den Button 2 zu bestätigen](assets/course_planner_implementations_widget_members2_v4_de.png){ class="shadow lightbox" title="Mitglieder-Widget im Tab Übersicht · 2026.12.11" }
 
 Oben steht die Kennzahl "Teilnehmer:innen". Sie zählt die aktiven und die ausstehenden Teilnehmer:innen zusammen, also auch die Personen, deren Mitgliedschaft noch bestätigt werden muss. Auch sie belegen einen Platz. Ist für die Durchführung ein Maximum gesetzt, erscheint sie als Bruch, zum Beispiel "8/12 Teilnehmer:innen". Rechts daneben steht genau ein Statustext, und zwar der erste, der zutrifft, in dieser Rangfolge:
 
@@ -142,15 +142,17 @@ Gibt es ausstehende Teilnehmer:innen, erscheint in der Fusszeile der Button "\<A
 
 ### Kursinhalt-Widget [:octicons-tag-16:{ title="ab Release 21.2 (OO-10100)" }](https://track.frentix.com/issue/OO-10100){:target="_blank"} {: #widget_courses}
 
-Das Widget "Kursinhalt" zeigt auf einen Blick, ob die Durchführung ihre Kurse schon hat und in welchem Status sie stehen. Oben steht die Kennzahl "\<Anzahl\> Kurse" bzw. "1 Kurs". Bei einer [Durchführung vom Typ Einzelkurs](#definition) erscheint sie als Bruch, "0/1 Kurs" oder "1/1 Kurs", und zeigt so, ob der eine Kurs schon da ist.
+Das Widget "Kursinhalt" zeigt auf einen Blick, ob die Durchführung ihre Kurse schon hat und in welchem Status die Kurse stehen, etwa "Vorbereitung" oder "Veröffentlicht". Oben steht die Kennzahl "\<Anzahl\> Kurse" bzw. "1 Kurs". Das Bild zeigt eine Durchführung mit zwei Kursen. Ihren Typ sehen Sie im Kopf der Durchführung unter dem Titel, hier "Lehrgang".
 
-![Das Widget Kursinhalt zeigt die zwei Kurse der Durchführung, je mit Status und Durchführungszeitraum](assets/course_planner_implementations_widget_courses_v1_de.png){ class="shadow lightbox" title="Kursinhalt-Widget im Tab Übersicht · 2026.12.10" }
+![Das Widget Kursinhalt zeigt die zwei Kurse einer Durchführung vom Typ Lehrgang, je mit Status und Durchführungszeitraum](assets/course_planner_implementations_widget_courses_v3_de.png){ class="shadow lightbox" title="Kursinhalt-Widget einer Durchführung vom Typ Lehrgang · 2026.12.11" }
 
 Darunter steht je Kurs eine Zeile mit Vorschaubild, Kennzeichen, der Art des Kurses (zum Beispiel "Lernpfad"), Titel, Status und Durchführungszeitraum. Ein Klick auf die Zeile öffnet den Kurs.
 
-Hat eine Durchführung vom Typ Einzelkurs noch keinen Kurs, aber ein [Kurstemplate](#content_course_templates), zeigt die Zeile das Kurstemplate mit dem Label "Template" und dem Button "Instanziieren". Instanziieren heisst: OpenOlat erstellt aus dem Template den Kurs der Durchführung. Der Button öffnet den Dialog "Kurs aus Template instanziieren". Dort legen Sie Titel, Kennzeichen und Durchführungszeitraum des neuen Kurses fest und bestätigen mit "Instanziieren". Die vorhandenen Termine werden dem neuen Kurs zugewiesen: Sie stehen danach im Kurs unter "Termine" und weiterhin im [Tab "Termine"](#tab_events) der Durchführung. Den Button sehen Administrator:innen, Kursplaner:innen, Produktbesitzer:innen und Elementbesitzer:innen. Principals sehen die Zeile ohne Button.
+Eine Durchführung kann schon geplant und im Katalog angeboten werden, bevor es ihren Kurs gibt. Arbeitet eine [Durchführung vom Typ Einzelkurs](#definition) mit einem [Kurstemplate (Kursvorlage)](#content_course_templates), erstellt OpenOlat ihren Kurs erst später aus dieser Vorlage, zum Beispiel wenn genügend Buchungsaufträge vorliegen. In OpenOlat heisst dieser Schritt "Instanziieren". Bis dahin steht im Widget die Kennzahl "0/1 Kurs": Der Kurs ist noch nicht aus der Vorlage erstellt. Die Zeile darunter zeigt das Kurstemplate mit dem Label "Template" und dem Button "Instanziieren". Sobald der Kurs da ist, steht "1/1 Kurs". Das Bild zeigt dafür eine zweite Durchführung: Unter ihrem Titel steht der Typ "Einzelkurs".
 
-![Bei einer Durchführung vom Typ Einzelkurs ohne Kurs zeigt das Widget Kursinhalt das Kurstemplate mit dem Label Template und dem Button Instanziieren](assets/course_planner_implementations_widget_courses_template_v1_de.png){ class="shadow lightbox" title="Kursinhalt-Widget einer Durchführung vom Typ Einzelkurs · 2026.12.10" }
+![Bei einer Durchführung vom Typ Einzelkurs ohne Kurs zeigt das Widget Kursinhalt das Kurstemplate mit dem Label Template und dem Button Instanziieren](assets/course_planner_implementations_widget_courses_template_v3_de.png){ class="shadow lightbox" title="Kursinhalt-Widget einer Durchführung vom Typ Einzelkurs · 2026.12.11" }
+
+Der Button "Instanziieren" öffnet den Dialog "Kurs aus Template instanziieren". Dort legen Sie Titel, Kennzeichen und Durchführungszeitraum des neuen Kurses fest und bestätigen mit "Instanziieren". Die vorhandenen Termine werden dem neuen Kurs zugewiesen: Sie stehen danach im Kurs unter "Termine" und weiterhin im [Tab "Termine"](#tab_events) der Durchführung. Den Button sehen Administrator:innen, Kursplaner:innen, Produktbesitzer:innen und Elementbesitzer:innen. Principals sehen die Zeile ohne Button.
 
 Hat die Durchführung keinen Kurs, zeigt das Widget "Noch kein Kurs". Bei einer Durchführung vom Typ Einzelkurs ohne Kurs und ohne Kurstemplate steht "Noch kein Kurs oder Kurstemplate".
 
@@ -166,7 +168,7 @@ Das Widget "Katalog" zeigt auf einen Blick, ob die Durchführung im internen und
 - "Nicht verfügbar": Kein Angebot in diesem Katalog lässt sich jetzt buchen, zum Beispiel weil es noch keines gibt oder alle Angebote "Geplant" oder "Beendet" sind.
 - "Ausgebucht": Die Maximalanzahl unter "Anzahl Teilnehmer:innen" ist erreicht, ausstehende Mitgliedschaften mitgezählt. Dieser Status geht allen anderen vor.
 
-![Das Widget Katalog zeigt, dass die Durchführung im internen und im externen Katalog buchbar ist, darunter zwei Angebote mit Angebotsart, Status und Zeitangabe, eines mit Preis](assets/course_planner_implementations_widget_offers_v1_de.png){ class="shadow lightbox" title="Katalog-Widget im Tab Übersicht · 2026.12.10" }
+![Das Widget Katalog zeigt, dass die Durchführung im internen und im externen Katalog buchbar ist, darunter zwei Angebote mit Angebotsart, Status und Zeitangabe, eines mit Preis](assets/course_planner_implementations_widget_offers_v2_de.png){ class="shadow lightbox" title="Katalog-Widget im Tab Übersicht · 2026.12.11" }
 
 Darunter steht je Angebot eine Zeile. Grau steht oben die interne Bezeichnung des Angebots, darunter die Angebotsart, zum Beispiel "Frei verfügbar", "Zugangscode" oder "Rechnung". Bei Angeboten ohne Buchung oder für Gäste steht dort "Angebot ohne Buchung" bzw. "Angebot für Gäste". Den Preis zeigt das Widget nur bei Angebotsarten mit Zahlung, also "Rechnung", "PayPal Checkout" und "PayPal (veraltet)", und nur, wenn ein Preis erfasst ist.
 

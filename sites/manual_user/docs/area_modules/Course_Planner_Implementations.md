@@ -94,7 +94,7 @@ The "Events" widget only appears if the module "Events and absences" is active s
 
 How an overview page is structured and how you arrange the widgets is described centrally: [Overview pages and widgets >](../basic_concepts/Dashboard_Concept.md)
 
-![Overview tab of an implementation with the widgets Members, Events, Content, To-do and Catalog, which show the state of the implementation at a glance](assets/course_planner_implementations_tab_overview_v4_en.png){ class="shadow lightbox" title="Overview tab of an implementation · 2026.12.10" }
+![Overview tab of an implementation with the widgets Members, Events, Content, To-do and Catalog, which show the state of the implementation at a glance](assets/course_planner_implementations_tab_overview_v5_en.png){ class="shadow lightbox" title="Overview tab of an implementation · 2026.12.11" }
 
 ### Events widget [:octicons-tag-16:{ title="from Release 20.3 (OO-8865)" }](https://track.frentix.com/issue/OO-8865){:target="_blank"} {: #widget_events}
 
@@ -108,7 +108,7 @@ Use the button "Show all" to go directly to the tab "Events" of this implementat
 
 The "Members" widget shows at a glance how full the implementation is, whether the minimum has been reached, who still has to be confirmed and who looks after the implementation. If you allocate seats, you see whether there is something to do without switching to the "Members" tab. [:octicons-tag-16:{ title="from Release 21.2 (OO-10052)" }](https://track.frentix.com/issue/OO-10052){:target="_blank"}
 
-![The Members widget shows 8 of 12 seats taken with the occupancy bar, one row each for active and pending participants and the other roles, and the button 2 to confirm](assets/course_planner_implementations_widget_members2_v3_en.png){ class="shadow lightbox" title="Members widget in the Overview tab · 2026.12.10" }
+![The Members widget shows 8 of 12 seats taken with the occupancy bar, one row each for active and pending participants and the other roles, and the button 2 to confirm](assets/course_planner_implementations_widget_members2_v4_en.png){ class="shadow lightbox" title="Members widget in the Overview tab · 2026.12.11" }
 
 At the top you see the key figure "Participants". It counts the active and the pending participants together, that is also the people whose membership still has to be confirmed. They take up a seat as well. If a maximum is set for the implementation, it appears as a fraction, for example "8/12 Participants". Next to it on the right there is exactly one status text, namely the first that applies, in this order:
 
@@ -135,15 +135,17 @@ If there are pending participants, the button "\<number\> to confirm" appears in
 
 ### Content widget [:octicons-tag-16:{ title="from Release 21.2 (OO-10100)" }](https://track.frentix.com/issue/OO-10100){:target="_blank"} {: #widget_courses}
 
-The "Content" widget shows at a glance whether the implementation already has its courses and which status they are in. At the top you see the key figure "\<number\> Courses" or "1 Course". For an [implementation of type Single course](#definition), it appears as a fraction, "0/1 Course" or "1/1 Course", and so shows whether the one course is already there.
+The "Content" widget shows at a glance whether the implementation already has its courses and which status the courses are in, for example "Preparation" or "Published". At the top you see the key figure "\<number\> Courses" or "1 Course". The image shows an implementation with two courses. You see its type in the header of the implementation below the title, here "Lehrgang".
 
-![The Content widget shows the two courses of the implementation, each with its status and execution period](assets/course_planner_implementations_widget_courses_v1_en.png){ class="shadow lightbox" title="Content widget in the Overview tab · 2026.12.10" }
+![The Content widget shows the two courses of an implementation of type Lehrgang, each with its status and execution period](assets/course_planner_implementations_widget_courses_v3_en.png){ class="shadow lightbox" title="Content widget of an implementation of type Lehrgang · 2026.12.11" }
 
 Below, there is one row per course with thumbnail, reference, the kind of course (for example "Learning path"), title, status and execution period. A click on the row opens the course.
 
-If an implementation of type Single course has no course yet, but a [course template](#content_course_templates), the row shows the course template with the label "Template" and the button "Instantiate". Instantiating means: OpenOlat creates the course of the implementation from the template. The button opens the dialog "Instantiate course from template". There you set the title, reference and execution period of the new course and confirm with "Instantiate". The existing events are assigned to the new course: afterwards they are in the course under "Events" and still in the ["Events" tab](#tab_events) of the implementation. Administrators, course planners, product owners and element owners see the button. Principals see the row without the button.
+An implementation can already be planned and offered in the catalog before its course exists. If an [implementation of type Single course](#definition) works with a [course template](#content_course_templates), OpenOlat creates its course from this template only later, for example when there are enough booking orders. In OpenOlat this step is called "Instantiate". Until then, the widget shows the key figure "0/1 Course": the course has not yet been created from the template. The row below shows the course template with the label "Template" and the button "Instantiate". As soon as the course exists, it shows "1/1 Course". The image shows a second implementation for this case: below its title, the type is "Einzelkurs".
 
-![For an implementation of type Single course without a course, the Content widget shows the course template with the label Template and the button Instantiate](assets/course_planner_implementations_widget_courses_template_v1_en.png){ class="shadow lightbox" title="Content widget of an implementation of type Single course · 2026.12.10" }
+![For an implementation of type Single course without a course, the Content widget shows the course template with the label Template and the button Instantiate](assets/course_planner_implementations_widget_courses_template_v3_en.png){ class="shadow lightbox" title="Content widget of an implementation of type Single course · 2026.12.11" }
+
+The button "Instantiate" opens the dialog "Instantiate course from template". There you set the title, reference and execution period of the new course and confirm with "Instantiate". The existing events are assigned to the new course: afterwards they are in the course under "Events" and still in the ["Events" tab](#tab_events) of the implementation. Administrators, course planners, product owners and element owners see the button. Principals see the row without the button.
 
 If the implementation has no course, the widget shows "No course yet". For an implementation of type Single course without a course and without a course template, it shows "No course or course template yet".
 
@@ -159,7 +161,7 @@ The "Catalog" widget shows at a glance whether the implementation is bookable in
 - "Not available": no offer in this catalog can be booked now, for example because there is none yet or all offers are "Planned" or "Finished".
 - "Fully booked": the maximum under "Number of participants" has been reached, pending memberships included. This status takes precedence over all others.
 
-![The Catalog widget shows that the implementation is bookable in the internal and the external catalog, below it two offers with offer type, status and timing, one of them with a price](assets/course_planner_implementations_widget_offers_v1_en.png){ class="shadow lightbox" title="Catalog widget in the Overview tab · 2026.12.10" }
+![The Catalog widget shows that the implementation is bookable in the internal and the external catalog, below it two offers with offer type, status and timing, one of them with a price](assets/course_planner_implementations_widget_offers_v2_en.png){ class="shadow lightbox" title="Catalog widget in the Overview tab · 2026.12.11" }
 
 Below, there is one row per offer. At the top, in grey, you see the internal label of the offer, below it the offer type, for example "Freely available", "Access code" or "Invoice". For offers without booking or for guests, it shows "Offer without booking" or "Offer for guests". The widget only shows the price for offer types with payment, that is "Invoice", "PayPal Checkout" and "PayPal (legacy)", and only if a price has been entered.
 
