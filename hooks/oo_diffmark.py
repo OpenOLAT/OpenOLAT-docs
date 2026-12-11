@@ -15,6 +15,9 @@ tree). Changes of other commits on the same file, before or after the issue,
 stay unmarked, and so does a line of the issue that a later commit rewrote.
 The red text is what the issue commits rewrote or removed, without the
 intermediate text an earlier commit of the same issue had added.
+Uncommitted changes on a page of the issue (a page its commits touched, or one
+stage_issues.sh lists for it) count as the issue's last step, so a page keeps
+its marks while the issue is discussed and changed before the next commit.
 
 The red text is stripped of link targets, images and emphasis marks, and it is
 carried in a data attribute that CSS shows (::before), so it never enters the
@@ -87,6 +90,15 @@ def _issue_files(issue):
 	for commit in commits:
 		for path in _git("diff-tree", "--no-commit-id", "--name-only", "-r", commit, "--", "*.md").split():
 			files.setdefault(path, []).append(commit)
+	# pages staged for the issue (stage_issues.sh) belong to it before their first commit
+	tsv = os.path.join(_git("rev-parse", "--git-path", "info/stage-issues.tsv").strip())
+	tsv = tsv if os.path.isabs(tsv) else os.path.join(_root, tsv)
+	if os.path.exists(tsv):
+		with open(tsv, encoding="utf-8") as fh:
+			for row in fh:
+				parts = row.rstrip("\n").split("\t")
+				if len(parts) >= 3 and parts[0] == issue and parts[2].endswith(".md"):
+					files.setdefault(parts[2], [])
 	log.info(f"oo_diffmark: {issue}: {len(commits)} commits, {len(files)} pages")
 	return files
 
@@ -106,8 +118,12 @@ def _issue_changes(rel, commits, new):
 		text = fh.read()
 	body = _strip_meta(text).splitlines()
 	offset = len(text.splitlines()) - len(body)
-	wanted = set(commits)
+	# lines not committed yet on a page of the issue are work on the issue: they stay marked
+	# while the issue is discussed and changed, instead of losing their mark until the commit
+	wanted = set(commits) | {"0" * 40}
 	own = set()
+	if subprocess.run(["git", "-C", _root, "ls-files", "--error-unmatch", "--", rel], capture_output=True).returncode:
+		own = set(range(len(body)))  # page not in git yet: all of it is new
 	for line in _git("blame", "--porcelain", "--", rel).splitlines():
 		m = re.match(r"^([0-9a-f]{40}) \d+ (\d+)", line)
 		if m and m.group(1) in wanted:
@@ -117,9 +133,13 @@ def _issue_changes(rel, commits, new):
 
 	deleted = {}
 	introduced = set()  # text the issue itself added: removing it again is no change to show
-	for commit in commits:
-		before = _strip_meta(_git("show", f"{commit}^:{rel}")).splitlines()
-		after = _strip_meta(_git("show", f"{commit}:{rel}")).splitlines()
+	# the uncommitted state counts as one more step of the issue, after its last commit
+	steps = [(f"{c}^", c) for c in commits]
+	if _strip_meta(_git("show", f"HEAD:{rel}")) != _strip_meta(text):
+		steps.append(("HEAD", None))
+	for prev, commit in steps:
+		before = _strip_meta(_git("show", f"{prev}:{rel}")).splitlines()
+		after = _strip_meta(_git("show", f"{commit}:{rel}")).splitlines() if commit else body
 		after_to_new = _equal_map(after, new)
 		for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, before, after, autojunk=False).get_opcodes():
 			# a rewrite counts only while the issue's new text still stands on the page
