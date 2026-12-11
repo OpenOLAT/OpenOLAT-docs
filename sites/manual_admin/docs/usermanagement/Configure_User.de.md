@@ -372,7 +372,7 @@ Die Liste führt Durchführungen, nicht einzelne Kurse. Ein Kurs erscheint hier 
 
 ![Markierte Spalte Alle Rollen: Bei einer Durchführung ist Rollen leer, Alle Rollen nennt Klassenlehrer:in und Elementbesitzer:in](assets/user_management_educational_products_v2_de.png){ class="shadow lightbox" title="Reiter Bildungsprodukte in der Benutzerverwaltung · 2026.11.16" }
 
-Als Filter-Tabs stehen "Alle", "Relevant" und "Beendet" zur Verfügung, "Relevant" ist vorausgewählt. Die Liste ist auf die Rollen der Person ausgerichtet: Statt der Spalten "Favorit" und "Status" und der Tabs "Favoriten" und "Vorbereitung" aus dem Coaching Tool zeigt sie zwei Spalten, die je Durchführung ausweisen, in welcher Rolle die Person beteiligt ist:
+Als Filter-Tabs stehen "Alle", "Relevant" und "Beendet" zur Verfügung, "Relevant" ist vorausgewählt. Die Liste ist auf die Rollen der Person ausgerichtet: Statt der Spalten "Favorit" und "Status" und der Tabs "Favoriten" und "Vorbereitung" aus dem Coaching zeigt sie zwei Spalten, die je Durchführung ausweisen, in welcher Rolle die Person beteiligt ist:
 
 * **Rollen**<br>Die Rollen der Person in der Durchführung selbst. Hat die Person nur in einem Element darunter eine Rolle, etwa in einem Modul, bleibt diese Spalte leer, und die Spalte "Alle Rollen" nennt ihre Rolle.
 * **Alle Rollen** [:octicons-tag-16:{ title="ab Release 21.1.3 (OO-10009)" }](https://track.frentix.com/issue/OO-10009){:target="_blank"}<br>Alle Rollen der Person in der ganzen Durchführung, also in der Durchführung selbst und in jedem Element darunter, zum Beispiel in einem Modul. Jede Rolle steht einmal, auch wenn die Person sie in mehreren Elementen hat.

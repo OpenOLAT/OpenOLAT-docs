@@ -63,9 +63,9 @@ The generated Excel file contains the worksheets "Correctors", "Assignments" and
 
 ![Columns "Course", "Reference", "Correction (minutes)", "Correction (real minutes)" and "Close date", preceded by name and username of corrector and examinee](assets/grading_report_archive_v1_de.png){ class="shadow lightbox" title="Archive worksheet of the Excel file" }
 
-!!! note "Coaching Tool"
+!!! note "Coaching"
     More information on cross-course correction.<br>
-    [Coaching Tool](../area_modules/Coaching/index.md)
+    [Coaching - Overview](../area_modules/Coaching/index.md)
 
 [To the top of the page ^](#correction-workflow)
 

@@ -1,6 +1,6 @@
 # Coaching - Reports {: #reports}
 
-Sie möchten auswerten, welche der Personen, die Sie betreuen, ein Zertifikat erhalten haben, oder ihre Absenzen und offenen Buchungsaufträge überblicken? Im Bereich "Reports" des Coaching Tools erzeugen Sie dafür aus einer Reportvorlage eine Excel-Datei. Die Vorlagen sind nach Kategorien gegliedert, etwa Zertifikate, Absenzen und Buchungsaufträge, und Sie sehen nur die Vorlagen, die Sie ausführen dürfen.
+Sie möchten auswerten, welche der Personen, die Sie betreuen, ein Zertifikat erhalten haben, oder ihre Absenzen und offenen Buchungsaufträge überblicken? Im Coaching erzeugen Sie dafür im Bereich "Reports" aus einer Reportvorlage eine Excel-Datei. Die Vorlagen sind nach Kategorien gegliedert, etwa Zertifikate, Absenzen und Buchungsaufträge, und Sie sehen nur die Vorlagen, die Sie ausführen dürfen.
 
 ## Wer kann Zertifikats-Reports ausführen? [:octicons-tag-16:{ title="ab Release 20.0 (OO-8371)" }](https://track.frentix.com/issue/OO-8371) {: #access}
 
@@ -14,7 +14,7 @@ Die Reportvorlagen der Kategorie "Zertifikate" stehen folgenden Rollen zur Verf�
 Der Report enthält die Zertifikatsdaten der Personen, für die Sie in dieser Rolle zuständig sind.
 
 !!! note "Sie sehen den Button Reports nicht?"
-    Den Button "Reports" zeigt das Coaching Tool Besitzer:innen und Betreuer:innen von Kursen und anderen Lernressourcen sowie Klassenlehrer:innen. Linienvorgesetzte, Ausbildungsverantwortliche und Rollen aus einer Personenbeziehung sehen ihn nur mit dem Recht "Absenzen-Report" oder "Buchungsaufträge-Report". Ohne eines dieser Rechte fehlt ihnen der Button und damit auch der Weg zu den Vorlagen der Kategorie "Zertifikate". Alle Buttons im Vergleich zeigt der Abschnitt [Wer sieht welchen Button?](../Coaching/Who_Sees_What.de.md#visibility). [:octicons-tag-16:{ title="ab Release 21.2.0 (OO-9652)" }](https://track.frentix.com/issue/OO-9652){:target="_blank"}<br>
+    Den Button "Reports" im Coaching sehen Besitzer:innen und Betreuer:innen von Kursen und anderen Lernressourcen sowie Klassenlehrer:innen. Linienvorgesetzte, Ausbildungsverantwortliche und Rollen aus einer Personenbeziehung sehen ihn nur mit dem Recht "Absenzen-Report" oder "Buchungsaufträge-Report". Ohne eines dieser Rechte fehlt ihnen der Button und damit auch der Weg zu den Vorlagen der Kategorie "Zertifikate". Alle Buttons im Vergleich zeigt der Abschnitt [Wer sieht welchen Button?](../Coaching/Who_Sees_What.de.md#visibility). [:octicons-tag-16:{ title="ab Release 21.2.0 (OO-9652)" }](https://track.frentix.com/issue/OO-9652){:target="_blank"}<br>
     Wann der Eintrag "Coaching" im Hauptmenü erscheint, beschreibt die Seite [Coaching - Wer sieht was?](../Coaching/Who_Sees_What.de.md#availability). Wie Rollen vergeben werden, zeigt die Seite [Rollen zuweisen](../../basic_concepts/Assign_Roles.de.md).
 
 [Zum Seitenanfang ^](#reports)

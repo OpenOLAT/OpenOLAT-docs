@@ -301,7 +301,7 @@ Die Kacheln "Aktive", "Kandidat:innen" und "Alumni" und die Tabs über der Liste
 Als Betreuer:in behalten Sie den Überblick über die Zertifikate Ihrer betreuten Teilnehmer:innen weiterhin am einfachsten
 
 * für einzelne Kurse im Bewertungswerkzeug
-* für mehrere Kurse im Coaching Tool
+* für mehrere Kurse im Coaching
 
 
 ### Übersicht für Ausbildungsverantwortliche
@@ -373,7 +373,7 @@ Abgelaufene Zertifikate werden in OpenOlat nicht einfach gelöscht, sondern in d
 Teilnehmer:innen finden alle einmal erworbenen Zertifikate weiterhin im persönlichen Menü.
 
 **Zugriff durch Betreuer:innen**<br>
-Betreuer:innen sehen abgelaufene Zertifikate ihrer betreuten Personen im Bewertungswerkzeug oder im Coaching Tool.
+Betreuer:innen sehen abgelaufene Zertifikate ihrer betreuten Personen im Bewertungswerkzeug oder im Coaching.
 
 **Zugriff durch Besitzer:innen**<br>
 Besitzer:innen eines Zertifikatsprogramms finden alle abgelaufenen Zertifikate eines Zertifikatsprogramms weiterhin unter<br> `Course Planner > Zertifikatsprogramme > "Programmtitel" > Tab Mitglieder > Button Alumni` in den Details der einzelnen Mitglieder (Klick auf Plus-Symbol vor einer Zeile).<br> Die PDF-Zertifikate (auch abgelaufene) können dort einzeln angesehen und heruntergeladen werden.

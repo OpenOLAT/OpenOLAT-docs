@@ -131,7 +131,7 @@ Für Teilnehmende zeigt sich die Leistungsübersicht wie folgt:
 
 !!! tip "Tipp"
 
-    Wenn Sie Leistungsnachweise verwenden oder den Bestanden-Status des Kurses zum Beispiel im Coaching Tool überprüfen wollen, wählen Sie im Tab "Punkte" des Kurshauptknotens unter "Konfiguration" die Option "Bestanden".
+    Wenn Sie Leistungsnachweise verwenden oder den Bestanden-Status des Kurses zum Beispiel im Coaching überprüfen wollen, wählen Sie im Tab "Punkte" des Kurshauptknotens unter "Konfiguration" die Option "Bestanden".
 
 !!! tip "Tipp"
 

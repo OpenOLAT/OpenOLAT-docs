@@ -1,6 +1,6 @@
 # Coaching - Reports {: #reports}
 
-Do you want to evaluate which of the persons you coach have received a certificate, or get an overview of their absences and open booking orders? In the "Reports" area of the Coaching Tool, you generate an Excel file from a report template for this purpose. The templates are grouped into categories, such as Certificates, Absences and Booking orders, and you only see the templates you are allowed to run.
+Do you want to evaluate which of the persons you coach have received a certificate, or get an overview of their absences and open booking orders? In the "Reports" area of Coaching, you generate an Excel file from a report template for this purpose. The templates are grouped into categories, such as Certificates, Absences and Booking orders, and you only see the templates you are allowed to run.
 
 ## Who can run certificate reports? [:octicons-tag-16:{ title="from Release 20.0 (OO-8371)" }](https://track.frentix.com/issue/OO-8371) {: #access}
 
@@ -14,7 +14,7 @@ The report templates of the category "Certificates" are available to the followi
 The report contains the certificate data of the persons you are responsible for in this role.
 
 !!! note "You do not see the Reports button?"
-    The Coaching Tool shows the "Reports" button to owners and coaches of courses and other learning resources and to master coaches. Line managers, education managers and roles from a user relation only see it with the right "Absence report" or "Booking orders report". Without one of these rights, the button is missing, and with it the way to the templates of the category "Certificates". The section [Who sees which button?](../Coaching/Who_Sees_What.md#visibility) compares all buttons. [:octicons-tag-16:{ title="from Release 21.2.0 (OO-9652)" }](https://track.frentix.com/issue/OO-9652){:target="_blank"}<br>
+    In Coaching, the "Reports" button is shown to owners and coaches of courses and other learning resources and to master coaches. Line managers, education managers and roles from a user relation only see it with the right "Absence report" or "Booking orders report". Without one of these rights, the button is missing, and with it the way to the templates of the category "Certificates". The section [Who sees which button?](../Coaching/Who_Sees_What.md#visibility) compares all buttons. [:octicons-tag-16:{ title="from Release 21.2.0 (OO-9652)" }](https://track.frentix.com/issue/OO-9652){:target="_blank"}<br>
     The page [Coaching - Who sees what?](../Coaching/Who_Sees_What.md#availability) describes when the "Coaching" entry appears in the main menu. The page [Assign roles](../../basic_concepts/Assign_Roles.md) explains how roles are assigned.
 
 [To the top of the page ^](#reports)

@@ -286,7 +286,7 @@ The tiles "Active", "Candidates" and "Alumni" and the tabs above the list narrow
 As a coach, you still keep track of the certificates of your participants most easily
 
 * for single courses in the assessment tool
-* for multiple courses in the Coaching Tool
+* for multiple courses in Coaching
 
 
 ### Overview for education managers
@@ -356,7 +356,7 @@ Expired certificates are not simply deleted in OpenOlat, but stored in the datab
 Participants can still find all certificates they have acquired in their personal menu.
 
 **Access by coaches**<br>
-Coaches can view expired certificates of the persons they coach in the assessment tool or in the Coaching Tool.
+Coaches can view expired certificates of the persons they coach in the assessment tool or in Coaching.
 
 **Access by owners**<br>
 Owners of a certification program can still find all expired certificates of a certification program under<br> `Course Planner > Certification programs > "Program title" > Tab Members > Button Alumni` in the details of the individual members (click on the plus symbol in front of a line).<br> The PDF certificates (including expired ones) can be viewed and downloaded individually there.

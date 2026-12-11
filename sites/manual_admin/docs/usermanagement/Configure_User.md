@@ -372,7 +372,7 @@ The list carries implementations, not single courses. A course appears here as p
 
 ![Marked column All roles: for one implementation Roles is empty, All roles names Master coach and Element owner](assets/user_management_educational_products_v2_en.png){ class="shadow lightbox" title="Educational products tab in User management · 2026.11.16" }
 
-The filter tabs available are "All", "Relevant" and "Finished", "Relevant" is preselected. The list is geared to the roles of the person: instead of the columns "Favourite" and "Status" and the tabs "Favourites" and "Preparation" from the Coaching Tool, it shows two columns that state for each implementation in which role the person takes part:
+The filter tabs available are "All", "Relevant" and "Finished", "Relevant" is preselected. The list is geared to the roles of the person: instead of the columns "Favourite" and "Status" and the tabs "Favourites" and "Preparation" from Coaching, it shows two columns that state for each implementation in which role the person takes part:
 
 * **Roles**<br>The roles of the person in the implementation itself. If the person holds a role only in an element below it, for example in a module, this column stays empty, and the column "All roles" names their role.
 * **All roles** [:octicons-tag-16:{ title="from Release 21.1.3 (OO-10009)" }](https://track.frentix.com/issue/OO-10009){:target="_blank"}<br>All roles of the person in the whole implementation, that is in the implementation itself and in every element below it, for example in a module. Each role appears once, even if the person holds it in several elements.

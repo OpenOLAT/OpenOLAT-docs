@@ -3,21 +3,21 @@
 
 Ein Bildungsprodukt fasst mehrere Kurse und/oder Kursdurchführungen zu einem übergeordneten Angebot zusammen.
 
-Als Klassenlehrer:in, Betreuer:in oder Kursbesitzer:in einer Durchführung können Sie auch für Bildungsprodukte zuständig sein, die aus mehreren Kursen und/oder aus mehreren Durchführungen bestehen. Eine Übersicht über alle Bildungsprodukte, in denen Sie eine dieser Rollen haben, erhalten Sie im Coaching Tool über den Button "Bildungsprodukte" in der Gruppe "Personen und Kurse" der Einstiegsseite.
+Als Klassenlehrer:in, Betreuer:in oder Kursbesitzer:in einer Durchführung können Sie auch für Bildungsprodukte zuständig sein, die aus mehreren Kursen und/oder aus mehreren Durchführungen bestehen. Eine Übersicht über alle Bildungsprodukte, in denen Sie eine dieser Rollen haben, erhalten Sie im Coaching über den Button "Bildungsprodukte" in der Gruppe "Personen und Kurse" der Einstiegsseite.
 
 ![Der Button Bildungsprodukte in der Gruppe Personen und Kurse der Einstiegsseite Coaching führt zu den Durchführungen, die Sie betreuen](assets/coaching_educational_products1_v2_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.12.09" }
 
 
 ## Woher kommt ein Bildungsprodukt? {: #origin}
 
-Bildungsprodukte entstehen im [Course Planner](../area_modules/Course_Planner/index.de.md), nicht im Coaching Tool. Kursplaner:innen legen zuerst das [Produkt](../area_modules/Course_Planner_Products.de.md#create_product) an unter:<br>
+Bildungsprodukte entstehen im [Course Planner](../area_modules/Course_Planner/index.de.md), nicht im Coaching. Kursplaner:innen legen zuerst das [Produkt](../area_modules/Course_Planner_Products.de.md#create_product) an unter:<br>
 `Course Planner > Produkte`
 
 Danach planen sie zu diesem Produkt eine oder mehrere [Durchführungen](../area_modules/Course_Planner_Implementations.de.md).
 
-Der Course Planner nennt dasselbe Objekt "Produkt", das Coaching Tool nennt es "Bildungsprodukt". Gemeint ist beide Male das Angebot, zu dem die Kurse und die Durchführungen gehören.
+Der Course Planner nennt dasselbe Objekt "Produkt", das Coaching nennt es "Bildungsprodukt". Gemeint ist beide Male das Angebot, zu dem die Kurse und die Durchführungen gehören.
 
-Im Coaching Tool arbeiten Sie mit dem Ergebnis dieser Planung. Sie sehen die Durchführungen, in denen Sie Klassenlehrer:in, Betreuer:in oder Kursbesitzer:in sind. Die Struktur eines Produkts ändern Sie im Course Planner.
+Im Coaching arbeiten Sie mit dem Ergebnis dieser Planung. Sie sehen die Durchführungen, in denen Sie Klassenlehrer:in, Betreuer:in oder Kursbesitzer:in sind. Die Struktur eines Produkts ändern Sie im Course Planner.
 
 [Zum Seitenanfang ^](#educational_products)
 
@@ -42,7 +42,7 @@ Welche Rolle welchen Button der Einstiegsseite öffnet, zeigt die Tabelle im Abs
 
 Die Liste zeigt Ihre Durchführungen. Die Spalte "Produkt" nennt zu jeder Durchführung das Bildungsprodukt, zu dem sie gehört. Wählen Sie im ersten Schritt eine Durchführung aus.
 
-![Fünf Filter-Tabs über der Liste, je Zeile eine Durchführung mit Kennzeichen, Produkt, Beginn und Ende, in den Bildungsprodukten des Coaching Tools.](assets/coaching_educational_products2_v1_de.png){ class="shadow lightbox" title="Liste der Bildungsprodukte im Coaching" }
+![Fünf Filter-Tabs über der Liste, je Zeile eine Durchführung mit Kennzeichen, Produkt, Beginn und Ende.](assets/coaching_educational_products2_v1_de.png){ class="shadow lightbox" title="Liste der Bildungsprodukte im Coaching" }
 
 Als Betreuer:in oder Kursbesitzer:in begegnet Ihnen dieselbe Liste an einer zweiten Stelle: unter `Coaching > Personen > "Person" > Bildungsprodukte` sehen Sie die Durchführungen einer einzelnen Person. Diese Liste arbeitet mit derselben Filterlogik. Der Tab "Favoriten" fehlt dort, weil Sie eine Durchführung nur in Ihrer eigenen Liste markieren können.
 
@@ -80,7 +80,7 @@ Welche Spalten die Liste zeigt, bestimmen Sie über das Zahnrad-Icon rechts übe
 * **Status**<br>Der Status der Durchführung, also "Vorbereitung", "Provisorisch", "Bestätigt", "Aktiv", "Abgebrochen" oder "Beendet". Diese Spalte ist zu Beginn ausgeblendet.
 * **Kalender**<br>Der Link "Stundenplan" führt zu den Terminen der Durchführung.
 
-In den anderen Bereichen weicht die Spaltenwahl ab. Die Benutzerverwaltung zeigt zusätzlich die Spalten "Rollen" und "Alle Rollen" und bietet den Filter "Rollen" [:octicons-tag-16:{ title="ab Release 21.1.3 (OO-10009)" }](https://track.frentix.com/issue/OO-10009){:target="_blank"}, beschrieben unter [Kontoeinstellungen verwalten](../../manual_admin/usermanagement/Configure_User.de.md) im Administrationshandbuch. Die Bildungsprodukte unter "Kurse" und die Personenansicht im Coaching Tool zeigen zusätzlich die Spalte "Fortschritt".
+In den anderen Bereichen weicht die Spaltenwahl ab. Die Benutzerverwaltung zeigt zusätzlich die Spalten "Rollen" und "Alle Rollen" und bietet den Filter "Rollen" [:octicons-tag-16:{ title="ab Release 21.1.3 (OO-10009)" }](https://track.frentix.com/issue/OO-10009){:target="_blank"}, beschrieben unter [Kontoeinstellungen verwalten](../../manual_admin/usermanagement/Configure_User.de.md) im Administrationshandbuch. Die Bildungsprodukte unter "Kurse" und die Personenansicht im Coaching zeigen zusätzlich die Spalte "Fortschritt".
 
 [Zum Seitenanfang ^](#educational_products)
 

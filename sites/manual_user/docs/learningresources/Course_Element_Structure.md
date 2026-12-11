@@ -129,7 +129,7 @@ For participants, the performance summary is as follows:
 
 !!! tip "Tip"
 
-    If you use evidence of achievement or want to check the passed status of the course, for example in the Coaching tool, select the option "Passed" under "Configuration" in the tab "Score" of the course root node.
+    If you use evidence of achievement or want to check the passed status of the course, for example in Coaching, select the option "Passed" under "Configuration" in the tab "Score" of the course root node.
 
 !!! tip "Tip"
 

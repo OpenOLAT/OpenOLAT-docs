@@ -63,9 +63,9 @@ Die erzeugte Excel-Datei enthält die Worksheets "Korrektoren", "Assignments" un
 
 ![Spalten "Kurs", "Kennzeichen", "Korrektur (Minuten)", "Korrektur (echte Minuten)" und "Erledigt am", davor Name und Anmeldename von Korrektor:in und Prüfling](assets/grading_report_archive_v1_de.png){ class="shadow lightbox" title="Worksheet Archive der Excel-Datei" }
 
-!!! note "Coaching Tool"
+!!! note "Coaching"
     Weitere Informationen zur kursübergreifenden Korrektur.<br>
-    [Coaching Tool](../area_modules/Coaching/index.de.md)
+    [Coaching - Übersicht](../area_modules/Coaching/index.de.md)
 
 [Zum Seitenanfang ^](#correction-workflow)
 

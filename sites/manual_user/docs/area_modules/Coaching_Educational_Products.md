@@ -3,21 +3,21 @@
 
 An educational product groups several courses and/or course implementations into one overarching offering.
 
-As a master coach, coach or course owner of an implementation, you may also be responsible for educational products that consist of several courses and/or several implementations. You can find an overview of all educational products in which you have one of these roles in the Coaching Tool via the button "Educational products" in the group "People and courses" of the entry page.
+As a master coach, coach or course owner of an implementation, you may also be responsible for educational products that consist of several courses and/or several implementations. You can find an overview of all educational products in which you have one of these roles in Coaching via the button "Educational products" in the group "People and courses" of the entry page.
 
 ![The button Educational products in the group People and courses on the Coaching entry page leads to the implementations you coach](assets/coaching_educational_products1_v2_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.12.09" }
 
 
 ## Where does an educational product come from? {: #origin}
 
-Educational products are created in the [Course Planner](../area_modules/Course_Planner/index.md), not in the Coaching Tool. Course planners first create the [product](../area_modules/Course_Planner_Products.md#create_product) in:<br>
+Educational products are created in the [Course Planner](../area_modules/Course_Planner/index.md), not in Coaching. Course planners first create the [product](../area_modules/Course_Planner_Products.md#create_product) in:<br>
 `Course Planner > Products`
 
 They then plan one or more [implementations](../area_modules/Course_Planner_Implementations.md) for this product.
 
-The Course Planner calls this object "product", the Coaching Tool calls it "educational product". Both refer to the offering to which the courses and the implementations belong.
+The Course Planner calls this object "product", Coaching calls it "educational product". Both refer to the offering to which the courses and the implementations belong.
 
-In the Coaching Tool you work with the result of this planning. You see the implementations in which you are a master coach, coach or course owner. You change the structure of a product in the Course Planner.
+In Coaching you work with the result of this planning. You see the implementations in which you are a master coach, coach or course owner. You change the structure of a product in the Course Planner.
 
 [To the top of the page ^](#educational_products)
 
@@ -42,7 +42,7 @@ The table in the section [Who sees which button?](../area_modules/Coaching/Who_S
 
 The list shows your implementations. The "Product" column names the educational product each implementation belongs to. In the first step, select an implementation.
 
-![Five filter tabs above the list, one implementation per row with reference, product, begin and end, in the Educational products of the Coaching Tool.](assets/coaching_educational_products2_v1_en.png){ class="shadow lightbox" title="List of educational products in Coaching" }
+![Five filter tabs above the list, one implementation per row with reference, product, begin and end.](assets/coaching_educational_products2_v1_en.png){ class="shadow lightbox" title="List of educational products in Coaching" }
 
 As a coach or a course owner, you meet the same list in a second place: under `Coaching > People > "Person" > Educational products` you see the implementations of a single person. This list works with the same filter logic. The tab "Favourites" is missing there, because you can only mark an implementation in your own list.
 
@@ -81,7 +81,7 @@ Which columns the list shows, you determine with the gear icon to the right abov
 * **Status**<br>The status of the implementation, that is "Preparation", "Provisional", "Confirmed", "Active", "Cancelled" or "Finished". This column is hidden at the start.
 * **Calendar**<br>The link "Timetable" leads to the events of the implementation.
 
-In the other areas the choice of columns differs. The user management additionally shows the columns "Roles" and "All roles" and offers the filter "Roles" [:octicons-tag-16:{ title="from Release 21.1.3 (OO-10009)" }](https://track.frentix.com/issue/OO-10009){:target="_blank"}, described under [Manage user settings](../../manual_admin/usermanagement/Configure_User.md) in the administration manual. The educational products under "Courses" and the person view in the Coaching Tool show the additional column "Progress".
+In the other areas the choice of columns differs. The user management additionally shows the columns "Roles" and "All roles" and offers the filter "Roles" [:octicons-tag-16:{ title="from Release 21.1.3 (OO-10009)" }](https://track.frentix.com/issue/OO-10009){:target="_blank"}, described under [Manage user settings](../../manual_admin/usermanagement/Configure_User.md) in the administration manual. The educational products under "Courses" and the person view in Coaching show the additional column "Progress".
 
 [To the top of the page ^](#educational_products)
 

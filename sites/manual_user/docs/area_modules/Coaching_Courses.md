@@ -6,7 +6,7 @@
 
 ### WHICH courses does the list show? {: #courses_which}
 
-The button "Courses" in the Coaching Tool shows the learning resources you are responsible for. You see it as an owner, coach or master coach. As an owner, a learning resource other than a course is also enough, for example a test or a wiki. The section [Who sees which button?](Coaching/Who_Sees_What.md#visibility) shows the exact conditions of all buttons. The list has two scopes:
+The button "Courses" in Coaching shows the learning resources you are responsible for. You see it as an owner, coach or master coach. As an owner, a learning resource other than a course is also enough, for example a test or a wiki. The section [Who sees which button?](Coaching/Who_Sees_What.md#visibility) shows the exact conditions of all buttons. The list has two scopes:
 
 * **Courses** [:octicons-tag-16:{ title="from Release 21.2 (OO-9946)" }](https://track.frentix.com/issue/OO-9946){:target="_blank"}: courses with the usage "Standalone" or "Use in Course Planner" that you own or in which you are master coach or coach.
 * **Other resources** [:octicons-tag-16:{ title="from Release 20.1.5 (OO-8870)" }](https://track.frentix.com/issue/OO-8870){:target="_blank"}: learning resources with the usage "Embedding" or "Template" that you own, for example a test, a wiki or a course template.
