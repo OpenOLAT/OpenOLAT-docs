@@ -58,7 +58,7 @@ Auf der Einstiegsseite sehen Sie die Buttons, die zu Ihren Rollen und zu den ein
 |---|---|
 | [Termine / Absenzen](../Coaching_Events_Absences.de.md) | Termine, Anwesenheiten und Absenzmeldungen über alle Kurse, für die Sie zuständig sind |
 | [Bewertungsaufträge](../Coaching_Assessment_Orders.de.md) | Bewertungen, die Ihnen zugewiesen sind |
-| [Ausstehende Mitgliedschaften](../Coaching_People/Line_Managers.de.md#linemanager_educationmanager_confirm_membership) | Mitgliedschaftsanfragen, die auf Ihre Bestätigung warten |
+| [Ausstehende Mitgliedschaften](../Coaching_Pending_Memberships.de.md) | Mitgliedschaftsanfragen, die auf Ihre Bestätigung warten |
 | [Reports](../Coaching_Reports/index.de.md) | Reports erstellen und herunterladen |
 
 **Administration: die Verwaltung der Korrektor:innen und ihrer Aufträge**

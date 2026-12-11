@@ -166,7 +166,7 @@ Ab Werk ist kein Recht gesetzt. Ein eingerücktes Recht setzen Sie erst, wenn da
 * **Badges anzeigen**: Der Tab "Badges" erscheint.
 * **Kreditpunkte anzeigen**: Der Tab "Kreditpunkte" erscheint, mit Kreditpunkteguthaben und Transaktionen der Person, nur lesend. Das Recht wirkt nur, wenn zusätzlich das [Modul Kreditpunkte](e-Assessment_Credit_Points.de.md) eingeschaltet ist.
 * **Buchungen anzeigen**: Der Tab "Buchungen" erscheint, wenn auch das Modul Katalog eingeschaltet ist.
-    * **Ausstehende Kursbuchungen**: Linienvorgesetzte sehen ausstehende Mitgliedschaften der Person und können sie akzeptieren oder ablehnen. Das gilt für Mitgliedschaften aus einer Buchung über ein Angebot mit der Option "Mit Bestätigung", siehe [Coaching - Personen: Linienvorgesetzte und Ausbildungsverantwortliche](../../manual_user/area_modules/Coaching_People/Line_Managers.de.md#linemanager_educationmanager_confirm_membership).
+    * **Ausstehende Kursbuchungen**: Linienvorgesetzte sehen ausstehende Mitgliedschaften der Person und können sie akzeptieren oder ablehnen. Das gilt für Mitgliedschaften aus einer Buchung über ein Angebot mit der Option "Mit Bestätigung", siehe [Coaching - Ausstehende Mitgliedschaften](../../manual_user/area_modules/Coaching_Pending_Memberships.de.md#linemanager_educationmanager_confirm_membership).
     * **Buchungsaufträge-Report**: Unter `Coaching > Reports` stehen die Reports der Kategorie "Buchungsaufträge" zur Verfügung.
     * **Im Namen von jemandem buchen**: Der Button "Buchen im Namen von" erscheint.
 * **Gruppen anzeigen**: Der Tab "Gruppen" erscheint.
@@ -291,6 +291,7 @@ Anders als bei der Selbstregistrierung schränkt eine Organisation ohne aktive Z
 [Kurseinstellungen - Tab Freigabe >](../../manual_user/learningresources/Course_Settings_Share/index.de.md)<br>
 [Autorenbereich - Sammelaktionen >](../../manual_user/area_modules/Authoring_BulkActions.de.md)<br>
 [Coaching - Personen >](../../manual_user/area_modules/Coaching_People/index.de.md)<br>
+[Coaching - Ausstehende Mitgliedschaften >](../../manual_user/area_modules/Coaching_Pending_Memberships.de.md)<br>
 [e-Assessment Administration: Kreditpunkte >](e-Assessment_Credit_Points.de.md)<br>
 [Rollen und Rechte: Rollen zuweisen >](../../manual_user/basic_concepts/Assign_Roles.de.md)<br>
 [Core-Konfiguration: Übersicht >](Core_functions/index.de.md)<br>

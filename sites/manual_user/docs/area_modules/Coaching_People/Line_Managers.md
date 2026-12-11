@@ -106,25 +106,9 @@ Your employees are required to take safety or compliance courses. As you are res
 
 ---
 
-## Confirm pending memberships [:octicons-tag-16:{ title="from Release 20.1.5 (OO-8892)" }](https://track.frentix.com/issue/OO-8892){:target="_blank"} {: #linemanager_educationmanager_confirm_membership}
+## Confirm pending memberships [:octicons-tag-16:{ title="from Release 20.1.5 (OO-8892)" }](https://track.frentix.com/issue/OO-8892){:target="_blank"} {: #linemanager_educationmanager_pending_memberships}
 
-Line managers and education managers often decide whether learners can participate in a training measure. With the necessary rights (see [Requirements](#linemanager_educationmanager_conditions)), they accept or decline pending memberships in Coaching.
-
-To do this, select the relevant person in Coaching. If the person has a pending membership, their detail view shows a notice with the link "Go to confirmation". It opens the list "Pending memberships" in the tab "Bookings". A click on the plus symbol at the beginning of a row expands the details of the membership.
-
-At the top right of the expanded details, you decide on the membership with the buttons "Accept" and "Decline".
-
-Alternatively, use the link in the notification. If the Course Planner module and the offer type "Invoice" are switched on and you have the right "Pending course booking orders", the button "Pending memberships" in the group "Oversight" of the Coaching entry page additionally leads to a list of all open memberships; its search field knows the asterisk `*` as a wildcard.
-
-![Path to the decision on a pending membership: link Go to confirmation in the notice, tab Bookings with the list Pending memberships and the buttons Accept and Decline in the expanded row, all marked](../assets/coaching_people_line_manager4_v2_en.png){ class="shadow lightbox" title="Tab Bookings of a person in Coaching · 2026.10.26" }
-
-!!! info "How do pending memberships arise?"
-
-    Coaching shows pending memberships in implementations that were booked via an offer for which the option "With confirmation" is selected under "Membership". The booking was made either by the person in the catalog, by you with "Book on behalf of", or by someone in the Course Planner who selected such an offer in the step "Booking order" when adding the person.
-
-    If someone adds the person in the Course Planner with "Without booking order" and selects the option "With confirmation" in the step "Membership", the membership is pending. However, it appears in Coaching neither in the notice nor in the list, because there is no booking order for it.
-
-    More about that: [Confirmation of the membership in the Course Planner >](../Course_Planner_Implementations.md#confirm_membership)
+Line managers and education managers often decide whether learners can participate in a training measure. With the right "Pending course booking orders" (see [Requirements](#linemanager_educationmanager_conditions)), you accept or decline pending memberships in Coaching: for all your people via the button "Pending memberships" on the entry page, for a single person in their detail view. Both are described in [Coaching - Pending memberships](../Coaching_Pending_Memberships.md).
 
 [To the top of the page ^](#line_managers)
 
@@ -186,7 +170,7 @@ As under "As line manager", the detail view of a person shows the tabs for which
 [Self-registration >](../../../manual_admin/administration/Login_Self-Registration.md)<br>
 [Roles and Rights: Assign roles >](../../basic_concepts/Assign_Roles.md)<br>
 [Catalog 2.0 - Offers >](../catalog2.0_angebote.md)<br>
-[Course Planner: Implementations >](../Course_Planner_Implementations.md)<br>
+[Coaching - Pending memberships >](../Coaching_Pending_Memberships.md)<br>
 [Coaching: Reports >](../Coaching_Reports/index.md)
 
 **Further reading**<br>

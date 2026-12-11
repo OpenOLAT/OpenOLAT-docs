@@ -173,6 +173,7 @@ nav:
       - Groups: "area_modules/Coaching_Groups.md"
       - Events / Absences: "area_modules/Coaching_Events_Absences.md"
       - Assessment orders: "area_modules/Coaching_Assessment_Orders.md"
+      - Pending memberships: "area_modules/Coaching_Pending_Memberships.md"
       - Reports:
         - "area_modules/Coaching_Reports/index.md"
         - Certificates: "area_modules/Reports_Certficates.md"

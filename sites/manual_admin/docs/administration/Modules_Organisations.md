@@ -158,7 +158,7 @@ By default, no right is set. You can only set an indented right once the right a
 * **View badges**: The tab "Badges" appears.
 * **View credit points**: The tab "Credit points" appears, with the credit point balance and the transactions of the person, read-only. The right only takes effect if the [credit points module](e-Assessment_Credit_Points.md) is also switched on.
 * **View bookings**: The tab "Bookings" appears if the module Catalog is also switched on.
-    * **Pending course booking orders**: Line managers see pending memberships of the person and can accept or decline them. This applies to memberships from a booking via an offer with the option "With confirmation", see [Coaching - People: Line managers and education managers](../../manual_user/area_modules/Coaching_People/Line_Managers.md#linemanager_educationmanager_confirm_membership).
+    * **Pending course booking orders**: Line managers see pending memberships of the person and can accept or decline them. This applies to memberships from a booking via an offer with the option "With confirmation", see [Coaching - Pending memberships](../../manual_user/area_modules/Coaching_Pending_Memberships.md#linemanager_educationmanager_confirm_membership).
     * **Booking orders report**: The reports of the category "Booking orders" are available under `Coaching > Reports`.
     * **Create booking on behalf of**: The button "Book on behalf of" appears.
 * **View groups**: The tab "Groups" appears.
@@ -279,6 +279,7 @@ Unlike self-registration, an organisation without an active mapping restricts no
 [Course settings - Tab Share >](../../manual_user/learningresources/Course_Settings_Share/index.md)<br>
 [Authoring - Bulk Actions >](../../manual_user/area_modules/Authoring_BulkActions.md)<br>
 [Coaching - People >](../../manual_user/area_modules/Coaching_People/index.md)<br>
+[Coaching - Pending memberships >](../../manual_user/area_modules/Coaching_Pending_Memberships.md)<br>
 [e-Assessment Administration: Credit points >](e-Assessment_Credit_Points.md)<br>
 [Roles and Rights: Assign roles >](../../manual_user/basic_concepts/Assign_Roles.md)<br>
 [Core functions: Overview >](Core_functions/index.md)<br>

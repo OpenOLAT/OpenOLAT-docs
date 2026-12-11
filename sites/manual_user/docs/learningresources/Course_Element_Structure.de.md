@@ -14,7 +14,7 @@ Spezialität / Hinweis | Generierung von automatischen Übersichten
 
 Verwenden Sie diesen Kursbaustein, um Ihre Kursbausteine zu gliedern, zu strukturieren und/oder Bereiche klar zu trennen. Legen Sie zum Beispiel je einen Bereich für die Kommunikation, für Kursaktivitäten und für Inhalte an.
 
-Der Kursbaustein "Struktur", im Folgenden kurz Strukturbaustein, bietet unter anderem eine automatische Übersicht über alle ihm untergeordneten Kursbausteine mit deren "Titel im Kursmenü", Titel und Beschreibungen. Zur automatischen Übersicht gehört auch eine Leistungsübersicht mit Punkten, Bestanden-Status und Link zum [Leistungsnachweis](../personal_menu/Evidence_of_Achievements.de.md), sofern diese für den Kursbaustein oder den Kurs aktiviert sind.
+Der Kursbaustein "Struktur", im Folgenden kurz Strukturbaustein, bietet unter anderem eine automatische Übersicht über alle ihm untergeordneten Kursbausteine mit deren "Titel im Kursmenü", Titel und Beschreibungen. Zur automatischen Übersicht gehört auch eine Leistungsübersicht mit Punkten, Erfolgsstatus und Link zum [Leistungsnachweis](../personal_menu/Evidence_of_Achievements.de.md), sofern diese für den Kursbaustein oder den Kurs aktiviert sind.
 
 Die Einstellungen des Kursbausteins legen Besitzer:innen des Kurses im Kurseditor fest: `Kurs > Administration > Kurseditor`. Betreuer:innen erreichen den Kurseditor nur, wenn ihnen im Kurs das Recht "Kurseditor" erteilt ist, siehe [Vergabe zusätzlicher Rechte](Members_management.de.md#additional_rights).
 
@@ -105,14 +105,14 @@ Mit "Summe" addiert OpenOlat die Punkte der gewählten Kursbausteine, mit "Durch
 
 Bestanden bzw. nicht bestanden kann sich auf eine Mindestpunktzahl beziehen, die Sie definieren, oder auf das Bestehen ausgewählter Kursbausteine. Wenn Sie "Aus Punkteminimum" wählen, geben Sie unter "Punkteminimum" den Wert ein. Er bezieht sich auf die unter "Punkte von" gewählten Kursbausteine: Der Kursbaustein Struktur zeigt "Bestanden" an, wenn deren Punktesumme grösser oder gleich dem Punkteminimum ist. Hat der [Assistent "Mehrere Checklisten"](Course_Element_Multiple_Checklists.de.md#step_structure) den Strukturbaustein angelegt, steht hier die "Punkteschwelle für Bestanden" aus dem Assistenten als Punkteminimum.
 
-Wenn Sie "Von Bausteinen übernehmen" wählen, zeigt OpenOlat unter "Relevante Kursbausteine" die bewertbaren Kursbausteine Ihres Kurses an. Wählen Sie diejenigen aus, deren Bestanden-Wert zählen soll. Unter "Bestanden, wenn" legen Sie fest, wie viele davon bestanden sein müssen: [:octicons-tag-16:{ title="ab Release 19.0.3 (OO-7484)" }](https://track.frentix.com/issue/OO-7484)
+Wenn Sie "Von Bausteinen übernehmen" wählen, zeigt OpenOlat unter "Relevante Kursbausteine" die bewertbaren Kursbausteine Ihres Kurses an. Wählen Sie diejenigen aus, deren Erfolgsstatus zählen soll. Unter "Bestanden, wenn" legen Sie fest, wie viele davon bestanden sein müssen: [:octicons-tag-16:{ title="ab Release 19.0.3 (OO-7484)" }](https://track.frentix.com/issue/OO-7484)
 
   * **Alle relevanten Kursbausteine bestanden**: Der Kursbaustein Struktur zeigt erst "Bestanden" an, wenn jeder gewählte Kursbaustein bestanden ist.
   * **Eine bestimmte Anzahl der relevanten Kursbausteine bestanden**: Geben Sie unter "Anzahl Kursbausteine" ein, wie viele der gewählten Kursbausteine bestanden sein müssen. Die Zahl muss kleiner sein als die Anzahl der gewählten Kursbausteine. So bilden Sie zum Beispiel eine Wahlpflicht ab: Drei von fünf Tests müssen bestanden sein.
 
 !!! tip "Die Auswahl umfasst die ganze Lernressource"
 
-    Unter "Punkte von" und "Relevante Kursbausteine" bietet OpenOlat alle bewertbaren Kursbausteine des Kurses an, unabhängig davon, wo sie im Menü stehen. Ein Strukturbaustein kann darum "Nicht bestanden" anzeigen, obwohl alle Kursbausteine unterhalb bestanden sind: zum Beispiel, wenn ein Test aus einem anderen Kapitel ebenfalls als relevant gewählt ist. Prüfen Sie bei unerwarteten Ergebnissen zuerst die gewählten Kursbausteine im Tab "Punkte".
+    Unter "Punkte von" und "Relevante Kursbausteine" bietet OpenOlat alle bewertbaren Kursbausteine des Kurses an, unabhängig davon, wo sie im Menü stehen. Ein Strukturbaustein kann darum "Nicht bestanden" anzeigen, obwohl alle Kursbausteine unterhalb bestanden sind: zum Beispiel, wenn ein Test aus einem anderen Kapitel ebenfalls als relevant gewählt ist. Prüfen Sie bei unerwarteten Ergebnissen zuerst die gewählten Kursbausteine im Tab "Punkte". Die Auswahl führt jeden Kursbaustein unter seinem "Titel im Kursmenü" auf, den Sie im [Tab "Titel und Beschreibung"](General_Configuration_of_Course_Elements.de.md#desc) des Kursbausteins festlegen. Ein eindeutiger Titel je bewertbarem Kursbaustein hilft darum, die Kursbausteine rasch zu unterscheiden.
 
 ### Berechnung "Nicht bestanden" {: #failed_calculation}
 
@@ -123,23 +123,15 @@ Es ist auch möglich, gezielt ein "Nicht bestanden" zu berechnen. Die Auswahllis
   * OpenOlat zeigt "Nicht bestanden" so lange an, bis die Anforderungen für das Bestehen erfüllt sind.
   * OpenOlat zeigt "Nicht bestanden" erst dann an, wenn die Anforderungen an das Bestehen nicht erfüllt sind _und_ das Enddatum des Kurses erreicht ist. Sind die Bedingungen für "Bestanden" schon vor Kursende erfüllt, zeigt OpenOlat "Bestanden" schon während der Kurslaufzeit an.
 
-Sollen für einen Kurs Leistungsnachweise ausgestellt werden, passen Sie die Einstellungen im Tab "Punkte" an.
+Soll der ganze Kurs einen Erfolgsstatus ("Bestanden" oder "Nicht bestanden") erhalten, etwa für den [Leistungsnachweis](../personal_menu/Evidence_of_Achievements.de.md) oder zur Kontrolle in der [Kursliste des Coachings](../area_modules/Coaching_Courses.de.md), wählen Sie im Tab "Punkte" des Kurshauptknotens unter "Konfiguration" die Option "Bestanden". Darunter legen Sie die [Berechnung "Bestanden"](#passed_calculation) fest, wie oben beschrieben.
 
 Für Teilnehmende zeigt sich die Leistungsübersicht wie folgt:
 
 ![Leistungsübersicht mit Erfolgsstatus "Bestanden", Punkten und Link zum Leistungsnachweis, links das Kursmenü](assets/course_element_structure_overview_conventional_v1_de.png){ class="shadow lightbox" title="Strukturbaustein im laufenden herkömmlichen Kurs · 2026.11.06" }
 
-!!! tip "Tipp"
-
-    Wenn Sie Leistungsnachweise verwenden oder den Bestanden-Status des Kurses zum Beispiel im Coaching überprüfen wollen, wählen Sie im Tab "Punkte" des Kurshauptknotens unter "Konfiguration" die Option "Bestanden".
-
-!!! tip "Tipp"
-
-    Verwenden Sie für alle bewertbaren Kursbausteine eindeutige Kurztitel, um diese in der Auswahl im Tab "Punkte" rasch voneinander unterscheiden zu können.
-
 ### Wenn die Konfiguration schreibgeschützt ist {: #score_read_only}
 
-Die Konfiguration im Tab "Punkte" lässt sich nicht immer sofort ändern. Sobald für den Strukturbaustein Bewertungen vorhanden sind, zeigt OpenOlat den ganzen Bereich "Zusammengefasste Bewertung" im Tab "Punkte" schreibgeschützt an, also die Berechnung der Punkte und des Bestanden-Status. [:octicons-tag-16:{ title="ab Release 20.3.7 / 21.0.1 (OO-9646)" }](https://track.frentix.com/issue/OO-9646) [:octicons-tag-16:{ title="ab Release 21.1 (OO-9647)" }](https://track.frentix.com/issue/OO-9647)
+Die Konfiguration im Tab "Punkte" lässt sich nicht immer sofort ändern. Sobald für den Strukturbaustein Bewertungen vorhanden sind, zeigt OpenOlat den ganzen Bereich "Zusammengefasste Bewertung" im Tab "Punkte" schreibgeschützt an, also die Berechnung der Punkte und des Erfolgsstatus. [:octicons-tag-16:{ title="ab Release 20.3.7 / 21.0.1 (OO-9646)" }](https://track.frentix.com/issue/OO-9646) [:octicons-tag-16:{ title="ab Release 21.1 (OO-9647)" }](https://track.frentix.com/issue/OO-9647)
 
 Mit der Schaltfläche "Bearbeitungsmodus aktivieren" im Hinweis über diesem Bereich machen Sie die Einstellungen wieder bearbeitbar. Der Schreibschutz gilt so in allen bewertbaren Kursbausteinen. Wann er greift, welche Meldungen OpenOlat zeigt und wie lange der Bearbeitungsmodus gilt, beschreibt der Abschnitt [Schreibschutz der Bewertungskonfiguration](Course_Elements/index.de.md#assessment_config_read_only).
 
@@ -149,7 +141,7 @@ Mit der Schaltfläche "Bearbeitungsmodus aktivieren" im Hinweis über diesem Ber
 
 ### Neuberechnung beim Publizieren {: #recalculation_on_publish}
 
-Publizieren Sie eine Änderung, die einen Strukturbaustein oder den Kurshauptknoten einschliesst, berechnet OpenOlat die Bewertungen aller betroffenen Teilnehmenden sofort neu: Punkte, Bestanden-Status und, wenn eine Einstufung konfiguriert ist, die Note. Auch die Leistungsnachweise werden aktualisiert.
+Publizieren Sie eine Änderung, die einen Strukturbaustein oder den Kurshauptknoten einschliesst, berechnet OpenOlat die Bewertungen aller betroffenen Teilnehmenden sofort neu: Punkte, Erfolgsstatus und, wenn eine Einstufung konfiguriert ist, die Note. Auch die Leistungsnachweise werden aktualisiert.
 
 Betreuer:innen sehen damit direkt nach dem Publizieren einen einheitlichen Stand. Die Teilnehmenden müssen den Kurs dafür nicht öffnen. Die Neuberechnung läuft im Hintergrund, eine manuelle Aktion ist dafür nicht nötig.
 

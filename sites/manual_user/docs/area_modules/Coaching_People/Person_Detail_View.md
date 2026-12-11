@@ -59,7 +59,7 @@ Here you see when and via which offer the person booked a course or an implement
 
 Depending on the configuration, switches appear above the list. The first one, "Booking orders", shows the list of booking orders; in addition:
 
-* "Pending memberships" shows the memberships of the person that are waiting for a confirmation, see [Confirm pending memberships](Line_Managers.md#linemanager_educationmanager_confirm_membership). The switch appears if you additionally hold the right "Pending course booking orders" and the Course Planner module and the offer type "Invoice" are switched on.
+* "Pending memberships" shows the memberships of the person that are waiting for a confirmation, see [Coaching - Pending memberships: A single person](../Coaching_Pending_Memberships.md#pending_memberships_person). The switch appears if you additionally hold the right "Pending course booking orders" and the Course Planner module and the offer type "Invoice" are switched on.
 * "Pre-orders" shows the pre-orders of the person: bookings entered before the person had an account, which OpenOlat carries out as soon as they log in via Shibboleth or the self-registration. The switch appears if system administrators have switched on the offer type "Automatic booking" in the [Core functions under Access control](../../../manual_admin/administration/Core_functions/index.md#access_control).
 
 ### Groups {: #tab_groups}
@@ -115,6 +115,7 @@ Open a person and switch to "Educational products". The list shows the implement
 [Coaching - People: Participants >](Participants.md)<br>
 [Roles and Rights: Assign roles >](../../basic_concepts/Assign_Roles.md)<br>
 [Coaching - People: Line managers and education managers >](Line_Managers.md)<br>
+[Coaching - Pending memberships >](../Coaching_Pending_Memberships.md)<br>
 [Module Events / Absences >](../../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
 [Course Settings - Tab Execution >](../../learningresources/Course_Settings_Execution.md)<br>
 [Events and absences >](../../learningresources/Events_and_absences.md)<br>

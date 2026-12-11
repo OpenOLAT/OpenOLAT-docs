@@ -58,7 +58,7 @@ On the entry page you see the buttons that match your roles and the modules swit
 |---|---|
 | [Events / Absences](../Coaching_Events_Absences.md) | Events, attendance and absence notices across all courses you are responsible for |
 | [Assessment orders](../Coaching_Assessment_Orders.md) | Assessments assigned to you |
-| [Pending memberships](../Coaching_People/Line_Managers.md#linemanager_educationmanager_confirm_membership) | Membership requests awaiting your confirmation |
+| [Pending memberships](../Coaching_Pending_Memberships.md) | Membership requests awaiting your confirmation |
 | [Reports](../Coaching_Reports/index.md) | Create and download reports |
 
 **Administration: the management of graders and their orders**

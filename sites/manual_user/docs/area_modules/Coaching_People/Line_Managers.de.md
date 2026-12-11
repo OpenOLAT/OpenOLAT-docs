@@ -106,25 +106,9 @@ Ihre Mitarbeiter:innen sind verpflichtet, Sicherheitskurse oder Compliancekurse 
 
 ---
 
-## Ausstehende Mitgliedschaften genehmigen [:octicons-tag-16:{ title="ab Release 20.1.5 (OO-8892)" }](https://track.frentix.com/issue/OO-8892){:target="_blank"} {: #linemanager_educationmanager_confirm_membership}
+## Ausstehende Mitgliedschaften genehmigen [:octicons-tag-16:{ title="ab Release 20.1.5 (OO-8892)" }](https://track.frentix.com/issue/OO-8892){:target="_blank"} {: #linemanager_educationmanager_pending_memberships}
 
-Oft entscheiden Linienvorgesetzte und Ausbildungsverantwortliche, ob Lernende an einer Bildungsmassnahme teilnehmen können. Mit den nötigen Rechten (siehe [Voraussetzungen](#linemanager_educationmanager_conditions)) akzeptieren sie ausstehende Mitgliedschaften im Coaching oder lehnen sie ab.
-
-Wählen Sie dazu im Coaching die betreffende Person. Hat sie eine ausstehende Mitgliedschaft, zeigt ihre Detailansicht einen Hinweis mit dem Link "Zur Bestätigung gehen". Er öffnet im Tab "Buchungen" die Liste "Ausstehende Mitgliedschaften". Ein Klick auf das Plus-Symbol am Anfang einer Zeile klappt die Details der Mitgliedschaft auf.
-
-Rechts oben in den aufgeklappten Details entscheiden Sie mit den Buttons "Akzeptieren" und "Ablehnen" über die Mitgliedschaft.
-
-Alternativ benutzen Sie den Link in der Benachrichtigung. Sind das Modul Course Planner und die Angebotsart "Rechnung" eingeschaltet und haben Sie das Recht "Ausstehende Kursbuchungen", führt zusätzlich der Button "Ausstehende Mitgliedschaften" in der Gruppe "Steuerung" der Einstiegsseite des Coachings zu einer Liste aller offenen Mitgliedschaften; ihr Suchfeld kennt den Stern `*` als Platzhalter.
-
-![Weg zur Entscheidung über eine ausstehende Mitgliedschaft: Link Zur Bestätigung gehen, Tab Buchungen mit Ausstehende Mitgliedschaften und die Buttons Akzeptieren und Ablehnen, alle markiert](../assets/coaching_people_line_manager4_v2_de.png){ class="shadow lightbox" title="Tab Buchungen einer Person im Coaching · 2026.10.26" }
-
-!!! info "Wie kommt es zu ausstehenden Mitgliedschaften?"
-
-    Im Coaching erscheinen ausstehende Mitgliedschaften in Durchführungen, die über ein Angebot gebucht wurden, bei dem unter "Mitgliedschaft" die Option "Mit Bestätigung" gewählt ist. Gebucht hat entweder die Person selbst im Katalog, Sie mit "Buchen im Namen von" oder jemand im Course Planner, der beim Hinzufügen der Person im Schritt "Buchungsauftrag" ein solches Angebot gewählt hat.
-
-    Fügt jemand die Person im Course Planner mit "Ohne Buchungsauftrag" hinzu und wählt im Schritt "Mitgliedschaft" die Option "Mit Bestätigung", ist die Mitgliedschaft zwar ausstehend. Im Coaching erscheint sie aber weder im Hinweis noch in der Liste, weil kein Buchungsauftrag dazu besteht.
-
-    Mehr dazu: [Bestätigung der Mitgliedschaft im Course Planner >](../Course_Planner_Implementations.de.md#confirm_membership)
+Oft entscheiden Linienvorgesetzte und Ausbildungsverantwortliche, ob Lernende an einer Bildungsmassnahme teilnehmen können. Mit dem Recht "Ausstehende Kursbuchungen" (siehe [Voraussetzungen](#linemanager_educationmanager_conditions)) akzeptieren Sie ausstehende Mitgliedschaften im Coaching oder lehnen sie ab: für alle Ihre Personen über den Button "Ausstehende Mitgliedschaften" der Einstiegsseite, für eine einzelne Person in ihrer Detailansicht. Wie beides geht, beschreibt [Coaching - Ausstehende Mitgliedschaften](../Coaching_Pending_Memberships.de.md).
 
 [Zum Seitenanfang ^](#line_managers)
 
@@ -186,7 +170,7 @@ Die Detailansicht einer Person zeigt wie unter "Als Linienvorgesetzte:r" die Tab
 [Selbstregistration >](../../../manual_admin/administration/Login_Self-Registration.de.md)<br>
 [Rollen und Rechte: Rollen zuweisen >](../../basic_concepts/Assign_Roles.de.md)<br>
 [Katalog 2.0 - Angebote >](../catalog2.0_angebote.de.md)<br>
-[Course Planner: Durchführungen >](../Course_Planner_Implementations.de.md)<br>
+[Coaching - Ausstehende Mitgliedschaften >](../Coaching_Pending_Memberships.de.md)<br>
 [Coaching: Reports >](../Coaching_Reports/index.de.md)
 
 **Weiterführend**<br>

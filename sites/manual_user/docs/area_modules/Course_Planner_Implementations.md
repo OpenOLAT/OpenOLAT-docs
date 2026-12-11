@@ -356,7 +356,7 @@ For system administrators: [System-wide configuration of the invitation >](../..
 
 ### Tab Members > Confirmation of membership {: #confirm_membership}
 
-If line managers or education managers are to decide on a participation, a booking via an offer is required. In the [offer](../../manual_user/area_modules/catalog2.0_angebote.md) of the implementation, select the option "With confirmation" under "Membership". Anyone booked via this offer receives a pending membership. Line managers and education managers with the necessary rights accept or decline it in Coaching, see [Confirm pending memberships](Coaching_People/Line_Managers.md#linemanager_educationmanager_confirm_membership). This option is not available for payment with PayPal: there the booking is completed immediately with the payment.
+If line managers or education managers are to decide on a participation, a booking via an offer is required. In the [offer](../../manual_user/area_modules/catalog2.0_angebote.md) of the implementation, select the option "With confirmation" under "Membership". Anyone booked via this offer receives a pending membership. Line managers and education managers with the necessary rights accept or decline it in Coaching, see [Confirm pending memberships](Coaching_Pending_Memberships.md#linemanager_educationmanager_confirm_membership). This option is not available for payment with PayPal: there the booking is completed immediately with the payment.
 
 If you add participants yourself, the same applies when you select such an offer in the step "Booking order" of the wizard. The step "Membership" then offers no separate choice for confirmation.
 
@@ -744,6 +744,7 @@ If you have already opened an implementation, you will also find the option to d
 [Module Groups (Administration manual) >](../../manual_admin/administration/Modules_Groups.md)<br>
 [Catalog 2.0 - Offers >](../../manual_user/area_modules/catalog2.0_angebote.md)<br>
 [Coaching - People >](Coaching_People/index.md)<br>
+[Coaching - Pending memberships >](Coaching_Pending_Memberships.md)<br>
 [Navigation >](../basic_concepts/Navigation.md)<br>
 [Catalog 2.0 - Sorting/order >](catalog2.0_sort_offers.md)<br>
 [Forms - Overview >](../learningresources/Form/index.md)<br>

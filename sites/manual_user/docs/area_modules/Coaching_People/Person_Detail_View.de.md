@@ -59,7 +59,7 @@ Hier sehen Sie, wann und über welches Angebot die Person einen Kurs oder eine D
 
 Je nach Konfiguration stehen über der Liste Umschalter. Der erste, "Buchungsaufträge", zeigt die Liste der Buchungsaufträge; dazu kommen:
 
-* "Ausstehende Mitgliedschaften" zeigt die Mitgliedschaften der Person, die auf eine Bestätigung warten, siehe [Ausstehende Mitgliedschaften genehmigen](Line_Managers.de.md#linemanager_educationmanager_confirm_membership). Der Umschalter erscheint, wenn Sie zusätzlich das Recht "Ausstehende Kursbuchungen" tragen und das Modul Course Planner und die Angebotsart "Rechnung" eingeschaltet sind.
+* "Ausstehende Mitgliedschaften" zeigt die Mitgliedschaften der Person, die auf eine Bestätigung warten, siehe [Coaching - Ausstehende Mitgliedschaften: Eine Person](../Coaching_Pending_Memberships.de.md#pending_memberships_person). Der Umschalter erscheint, wenn Sie zusätzlich das Recht "Ausstehende Kursbuchungen" tragen und das Modul Course Planner und die Angebotsart "Rechnung" eingeschaltet sind.
 * "Vorbestellungen" zeigt die Vorbestellungen der Person: Buchungen, die eingetragen wurden, bevor die Person ein Konto hatte, und die OpenOlat ausführt, sobald sie sich über Shibboleth oder die Selbstregistrierung anmeldet. Der Umschalter erscheint, wenn Systemadministrator:innen in der [Core-Konfiguration unter Zugangskontrolle](../../../manual_admin/administration/Core_functions/index.de.md#access_control) die Angebotsart "Automatische Buchungen" eingeschaltet haben.
 
 ### Gruppen {: #tab_groups}
@@ -115,6 +115,7 @@ Hier sehen Sie, wann das Konto der Person angelegt wurde und wann sie sich zulet
 [Coaching - Personen: Teilnehmer:innen >](Participants.de.md)<br>
 [Rollen und Rechte: Rollen zuweisen >](../../basic_concepts/Assign_Roles.de.md)<br>
 [Coaching - Personen: Linienvorgesetzte und Ausbildungsverantwortliche >](Line_Managers.de.md)<br>
+[Coaching - Ausstehende Mitgliedschaften >](../Coaching_Pending_Memberships.de.md)<br>
 [Modul Termine / Absenzen >](../../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
 [Kurseinstellungen - Tab Durchführung >](../../learningresources/Course_Settings_Execution.de.md)<br>
 [Termine und Absenzen >](../../learningresources/Events_and_absences.de.md)<br>

@@ -13,7 +13,7 @@ Specialty / Note | Generation of automatic overviews
 
 Use this course element to organize and structure your course elements and/or to clearly separate areas. For example, create one area each for communication, for course activities and for content.
 
-The course element "Structure", in short the structure element, offers, among other things, an automatic overview of all course elements subordinate to it with their "Title in course menu", titles and descriptions. The automatic overview also includes a performance summary with score, passed status and link to the [evidence of achievement](../personal_menu/Evidence_of_Achievements.md), provided these are activated for the course element or the course.
+The course element "Structure", in short the structure element, offers, among other things, an automatic overview of all course elements subordinate to it with their "Title in course menu", titles and descriptions. The automatic overview also includes a performance summary with score, success status and link to the [evidence of achievement](../personal_menu/Evidence_of_Achievements.md), provided these are activated for the course element or the course.
 
 The owners of the course define the settings of the course element in the course editor: `Course > Administration > Course editor`. Coaches only reach the course editor if they are granted the "Course editor" right in the course, see [Assignment of additional rights](Members_management.md#additional_rights).
 
@@ -91,7 +91,7 @@ The conventional course has three tabs on the structure element that do not exis
 
     Then you are working in a learning path course. There you set the assessment of the course in a different place: `Course > Administration > Settings > Assessment`, section "Assessment settings". You find the description under [Course settings - Assessment tab](Course_Settings_Assessment/index.md#section_assessment_settings).
 
-Conventional courses have the "Score" tab. Here the structure element adds up the points of other assessable course elements, for example from Assessment, Task, Group task, SCORM 1.2, Check list, LTI page, Portfolio task and Test, and displays "Passed" or "Failed". The summarized results appear when you click on the course element Structure in the running course.
+Conventional courses have the "Score" tab. Here the structure element adds up the points of other assessable course elements, for example from Assessment, Task, Group task, SCORM 1.2, Check list, LTI page, Portfolio task and Test, and displays "Passed" or "Not passed". The summarized results appear when you click on the course element Structure in the running course.
 
 Under "Configuration" you define what the structure element outputs: "Score", "Passed" and, only on the course root node, "Levels/Grading". For each selected output, the following settings appear below.
 
@@ -103,14 +103,14 @@ With "Sum", OpenOlat adds up the points of the selected course elements, with "A
 
 Pass or fail can refer to a minimum score that you define, or to passing selected course elements. If you select "As of minimum score", enter the value under "Minimum score". It refers to the course elements selected under "Total score of": The course element Structure shows "Passed" if their total score is greater than or equal to the minimum score. If the [wizard "Multiple checklists"](Course_Element_Multiple_Checklists.md#step_structure) has created the structure element, the "Passed cut value" from the wizard appears here as the minimum score.
 
-If you select "Adopt from course element", OpenOlat shows the assessable course elements of your course under "Relevant course element". Select those whose "Passed" value should count. Under "Passed if" you define how many of them have to be passed: [:octicons-tag-16:{ title="from Release 19.0.3 (OO-7484)" }](https://track.frentix.com/issue/OO-7484)
+If you select "Adopt from course element", OpenOlat shows the assessable course elements of your course under "Relevant course element". Select those whose success status should count. Under "Passed if" you define how many of them have to be passed: [:octicons-tag-16:{ title="from Release 19.0.3 (OO-7484)" }](https://track.frentix.com/issue/OO-7484)
 
   * **All relevant course elements passed**: The course element Structure shows "Passed" only when every selected course element is passed.
   * **A certain number of the relevant course elements passed**: Under "Number of course elements", enter how many of the selected course elements have to be passed. The number must be smaller than the number of selected course elements. This is how you model an elective requirement, for example: Three out of five tests must be passed.
 
 !!! tip "The selection covers the whole learning resource"
 
-    Under "Total score of" and "Relevant course element", OpenOlat offers all assessable course elements of the course, regardless of where they are located in the menu. A structure element can therefore show "Failed" although all course elements below it are passed: for example, if a test from another chapter is also selected as relevant. In case of unexpected results, first check the selected course elements in the "Score" tab.
+    Under "Total score of" and "Relevant course element", OpenOlat offers all assessable course elements of the course, regardless of where they are located in the menu. A structure element can therefore show "Not passed" although all course elements below it are passed: for example, if a test from another chapter is also selected as relevant. In case of unexpected results, first check the selected course elements in the "Score" tab. The selection lists each course element under its "Title in course menu", which you define in the [tab "Title and description"](General_Configuration_of_Course_Elements.md#desc) of the course element. A distinct title for each assessable course element therefore helps you tell the course elements apart quickly.
 
 ### Calculation "Not passed" {: #failed_calculation}
 
@@ -118,26 +118,18 @@ It is also possible to calculate "Not passed". The selection list offers two var
 
 ![Selection list Calculation "Not passed" under "Passed", the variant after the end date of the course is selected](assets/course_element_structure_failed_calculation_v1_en.png){ class="shadow lightbox" title="Tab Score of the structure element, area Passed · 2026.11.02" }
 
-  * OpenOlat shows "Failed" until the requirements for passing are fulfilled.
-  * OpenOlat only shows "Failed" when the requirements for passing are not fulfilled _and_ the end date of the course is reached. If the conditions for "Passed" are already fulfilled before the end of the course, OpenOlat already shows "Passed" during the course duration.
+  * OpenOlat shows "Not passed" until the requirements for passing are fulfilled.
+  * OpenOlat only shows "Not passed" when the requirements for passing are not fulfilled _and_ the end date of the course is reached. If the conditions for "Passed" are already fulfilled before the end of the course, OpenOlat already shows "Passed" during the course duration.
 
-If evidence of achievement is to be issued for a course, adjust the settings in the "Score" tab.
+If the whole course is to receive a success status ("Passed" or "Not passed"), for example for the [evidence of achievement](../personal_menu/Evidence_of_Achievements.md) or for checking in the [course list of Coaching](../area_modules/Coaching_Courses.md), select the option "Passed" under "Configuration" in the tab "Score" of the course root node. Below it, you define the [calculation "Passed"](#passed_calculation) as described above.
 
 For participants, the performance summary is as follows:
 
 ![Performance summary with the success status "Passed", the score and the link Show evidence of achievement, the course menu on the left](assets/course_element_structure_overview_conventional_v1_en.png){ class="shadow lightbox" title="Structure element in the running conventional course · 2026.11.03" }
 
-!!! tip "Tip"
-
-    If you use evidence of achievement or want to check the passed status of the course, for example in Coaching, select the option "Passed" under "Configuration" in the tab "Score" of the course root node.
-
-!!! tip "Tip"
-
-    Use distinct short titles for all of your assessable course elements to be able to clearly distinguish them in the tab "Score".
-
 ### When the configuration is read-only {: #score_read_only}
 
-The configuration in the tab "Score" cannot always be changed right away. As soon as assessments exist for the structure element, OpenOlat displays the whole area "Combined assessment" in the tab "Score" as read-only, that is the calculation of the score and of the passed status. [:octicons-tag-16:{ title="from Release 20.3.7 / 21.0.1 (OO-9646)" }](https://track.frentix.com/issue/OO-9646) [:octicons-tag-16:{ title="from Release 21.1 (OO-9647)" }](https://track.frentix.com/issue/OO-9647)
+The configuration in the tab "Score" cannot always be changed right away. As soon as assessments exist for the structure element, OpenOlat displays the whole area "Combined assessment" in the tab "Score" as read-only, that is the calculation of the score and of the success status. [:octicons-tag-16:{ title="from Release 20.3.7 / 21.0.1 (OO-9646)" }](https://track.frentix.com/issue/OO-9646) [:octicons-tag-16:{ title="from Release 21.1 (OO-9647)" }](https://track.frentix.com/issue/OO-9647)
 
 With the button "Enable edit mode" in the message above this area, you make the settings editable again. The read-only mode works this way in all assessable course elements. When it applies, which messages OpenOlat displays and how long the edit mode lasts is described in the section [Read-only assessment configuration](Course_Elements/index.md#assessment_config_read_only).
 

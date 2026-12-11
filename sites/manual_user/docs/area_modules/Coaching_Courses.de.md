@@ -4,14 +4,20 @@
 ![Neben dem Fokus Kurse listet der Fokus Weitere Ressourcen Ihre eigenen Lernressourcen, hier ein Wiki, ein Formular und einen Test, mit Filter-Tabs, Filtern und Status](assets/coaching_courses2_v5_de.png){ class="shadow lightbox" title="Kurse im Coaching, Fokus Weitere Ressourcen · 2026.12.09" }
 
 
-### WELCHE Kurse zeigt die Liste? {: #courses_which}
+### WELCHE Kurse und Lernressourcen zeigt die Kursliste? {: #courses_which}
 
-Der Button "Kurse" im Coaching zeigt die Lernressourcen, für die Sie zuständig sind. Sie sehen ihn als Besitzer:in, Betreuer:in oder Klassenlehrer:in. Als Besitzer:in genügt auch eine andere Lernressource als ein Kurs, etwa ein Test oder ein Wiki. Die genauen Bedingungen aller Buttons zeigt der Abschnitt [Wer sieht welchen Button?](Coaching/Who_Sees_What.de.md#visibility). Die Liste kennt zwei Fokus-Einträge:
+Die Kursliste öffnen Sie auf der [Einstiegsseite des Coachings](Coaching/index.de.md) mit dem Button "Kurse". Sie zeigt die Kurse und Lernressourcen, für die Sie zuständig sind, aufgeteilt in zwei Fokus-Einträge:
 
-* **Kurse** [:octicons-tag-16:{ title="ab Release 21.2 (OO-9946)" }](https://track.frentix.com/issue/OO-9946){:target="_blank"}: Kurse mit dem Verwendungszweck "Eigenständig" oder "Verwendung im Course Planner", die Sie besitzen oder in denen Sie Klassenlehrer:in oder Betreuer:in sind.
+* **Kurse** [:octicons-tag-16:{ title="ab Release 21.2 (OO-9946)" }](https://track.frentix.com/issue/OO-9946){:target="_blank"}: Kurse mit dem [Verwendungszweck](../learningresources/General_Functions_Concept.de.md#usage) "Eigenständig" oder "Verwendung im Course Planner", die Sie besitzen oder in denen Sie Klassenlehrer:in oder Betreuer:in sind. Dazu kommen Lernressourcen mit dem Verwendungszweck "Eigenständig", die keine Kurse sind, zum Beispiel ein Test, wenn Sie sie besitzen oder in ihnen Betreuer:in sind.
 * **Weitere Ressourcen** [:octicons-tag-16:{ title="ab Release 20.1.5 (OO-8870)" }](https://track.frentix.com/issue/OO-8870){:target="_blank"}: Lernressourcen mit dem Verwendungszweck "Einbindung" oder "Template", die Sie besitzen, zum Beispiel ein Test, ein Wiki oder eine Kursvorlage.
 
-Die Fokus-Auswahl über der Liste erscheint nur, wenn Ihnen zusätzlich der Fokus "Weitere Ressourcen" angeboten wird. Sonst zeigt die Seite direkt die Liste "Kurse". Im Bild am Seitenanfang stehen beide Fokus-Einträge zur Verfügung, gewählt ist "Weitere Ressourcen".
+Den Button "Kurse" sehen Sie als Besitzer:in, Betreuer:in oder Klassenlehrer:in. Als Besitzer:in genügt auch eine andere Lernressource als ein Kurs, etwa ein Test oder ein Wiki. Die genauen Bedingungen aller Buttons zeigt der Abschnitt [Wer sieht welchen Button?](Coaching/Who_Sees_What.de.md#visibility).
+
+Die Fokus-Auswahl über der Liste erscheint nur, wenn Ihnen zusätzlich der Fokus "Weitere Ressourcen" angeboten wird; wann das der Fall ist, steht im Tipp darunter. Sonst zeigt die Kursliste direkt den Fokus "Kurse". Im Bild am Seitenanfang stehen beide Fokus-Einträge zur Verfügung, gewählt ist "Weitere Ressourcen".
+
+!!! tip "Hier finden Sie Ihre eingebundenen Ressourcen und Ihre Vorlagen"
+
+    Der Fokus "Weitere Ressourcen" richtet sich an Personen ohne Autor:innenrechte. Sie sehen ihn, wenn Sie mindestens eine Lernressource mit dem Verwendungszweck "Einbindung" oder "Template" im Status "Vorbereitung" bis "Beendet" besitzen und weder die Rolle Autor:in noch Lernressourcenverwalter:in noch Administrator:in besitzen. Mit einer dieser Rollen verwalten Sie dieselben Ressourcen im [Autorenbereich](Authoring/index.de.md); der Fokus wird Ihnen dann nicht angeboten. Für alle anderen Besitzer:innen ist er der einzige Weg zu einer Lernressource, die in einem fremden Kurs eingebunden ist.
 
 Bis Release 21.1 standen an Stelle des Fokus "Kurse" die beiden Fokus-Einträge "Als Betreuer:in" und "Als Besitzer:in". Nach der Rolle unterscheiden Sie heute mit dem Filter "Rollen", siehe [Vordefinierte Filter-Tabs und Filter](#courses_filters).
 
@@ -24,11 +30,6 @@ Im Fokus "Kurse" führt OpenOlat die Kurse aus drei Rollen in einer Liste zusamm
 * **Betreuer:in**: Kurse, in denen Sie Betreuer:in sind, in den Status "Freigabe Betreuer:innen", "Veröffentlicht" und "Beendet".
 
 Jeder Kurs steht nur einmal in der Liste. Haben Sie in einem Kurs mehrere dieser Rollen, gilt die erste in der Reihenfolge Besitzer:in, Klassenlehrer:in, Betreuer:in. Diese Rolle bestimmt auch, wen die Zahlen der Zeile zählen. In Kursen, die Sie besitzen, zählen die Spalten alle Teilnehmenden des Kurses. In Kursen, in denen Sie Klassenlehrer:in oder Betreuer:in sind, zählen sie nur die Teilnehmenden, die Sie in dieser Rolle betreuen: Betreuen Sie zum Beispiel nur eine Gruppe des Kurses, zählen nur deren Teilnehmende. Die Spalte "Teilnehmer:innen" kann deshalb weniger Personen nennen, als im Kurs eingeschrieben sind.
-
-!!! tip "Hier finden Sie Ihre eingebundenen Ressourcen und Ihre Vorlagen"
-
-    Der Fokus "Weitere Ressourcen" richtet sich an Personen ohne Autor:innenrechte. Sie sehen ihn, wenn Sie mindestens eine solche Lernressource im Status "Vorbereitung" bis "Beendet" besitzen und weder die Rolle Autor:in noch Lernressourcenverwalter:in noch Administrator:in besitzen. Mit einer dieser Rollen verwalten Sie dieselben Ressourcen im [Autorenbereich](Authoring/index.de.md); der Fokus wird Ihnen dann nicht angeboten. Für alle anderen Besitzer:innen ist er der einzige Weg zu einer Lernressource, die in einem fremden Kurs eingebunden ist.
-
 
 [Zum Seitenanfang ^](#courses)
 
@@ -109,7 +110,7 @@ Welche Spalten angezeigt werden, können Sie selbst festlegen, indem Sie rechts 
 * **Durchführungsformat** (Format, das im Kurs unter `Kurs > Administration > Einstellungen`, Tab "Metadaten" gewählt ist, zum Beispiel "Präsenzveranstaltung"; standardmässig ausgeblendet)
 * **Ref.** (Anzahl der Produkte, deren Durchführungen diesen Kurs verwenden, nur bei eingeschaltetem Course Planner. Ein Klick auf die Zahl öffnet ein Fenster mit diesen Produkten und einem Link zu jedem Produkt. Als Besitzer:in sehen Sie alle Produkte, in den übrigen Rollen nur die Produkte, in deren Durchführungen Sie diese Rolle haben.)
 * **Status** (Status der Lernressource, zum Beispiel "Freigabe Betreuer:innen", "Veröffentlicht" oder "Beendet")
-* **Teilnehmer:innen** (Anzahl der Teilnehmenden, gezählt nach Ihrer Rolle im Kurs, siehe [WELCHE Kurse zeigt die Liste?](#courses_which))
+* **Teilnehmer:innen** (Anzahl der Teilnehmenden, gezählt nach Ihrer Rolle im Kurs, siehe [WELCHE Kurse und Lernressourcen zeigt die Kursliste?](#courses_which))
 * **Besucht** (Anzahl der Teilnehmenden, die diesen Kurs schon einmal besucht haben)
 * **Nicht besucht** (Anzahl der Teilnehmenden, die diesen Kurs noch nie besucht haben)
 * **Letzter Besuch** (Zeitpunkt, zu dem zuletzt Teilnehmende den Kurs besucht haben)
@@ -144,7 +145,10 @@ Im Fokus "Weitere Ressourcen" zeigt die Liste keine Teilnehmenden-, Fortschritts
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Coaching - Übersicht >](Coaching/index.de.md)<br>
+[Funktionskonzept Kurse und Lernressourcen >](../learningresources/General_Functions_Concept.de.md)<br>
 [Coaching - Wer sieht was? >](Coaching/Who_Sees_What.de.md)<br>
+[Course Planner: Durchführungen >](Course_Planner_Implementations.de.md)<br>
 [Autorenbereich - Übersicht >](Authoring/index.de.md)<br>
 [Modul Kurs >](../../manual_admin/administration/Modules_Course.de.md)<br>
 [Modul Zeitabschnitte >](../../manual_admin/administration/Modules_Time_Period.de.md)<br>

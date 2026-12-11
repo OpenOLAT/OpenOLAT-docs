@@ -4,14 +4,20 @@
 ![Next to the scope Courses, the scope Other resources lists your own learning resources, here a wiki, a form and a test, with filter tabs, filters and status](assets/coaching_courses2_v5_en.png){ class="shadow lightbox" title="Courses in Coaching, scope Other resources · 2026.12.09" }
 
 
-### WHICH courses does the list show? {: #courses_which}
+### WHICH courses and learning resources does the course list show? {: #courses_which}
 
-The button "Courses" in Coaching shows the learning resources you are responsible for. You see it as an owner, coach or master coach. As an owner, a learning resource other than a course is also enough, for example a test or a wiki. The section [Who sees which button?](Coaching/Who_Sees_What.md#visibility) shows the exact conditions of all buttons. The list has two scopes:
+You open the course list on the [entry page of Coaching](Coaching/index.md) with the button "Courses". It shows the courses and learning resources you are responsible for, divided into two scopes:
 
-* **Courses** [:octicons-tag-16:{ title="from Release 21.2 (OO-9946)" }](https://track.frentix.com/issue/OO-9946){:target="_blank"}: courses with the usage "Standalone" or "Use in Course Planner" that you own or in which you are master coach or coach.
+* **Courses** [:octicons-tag-16:{ title="from Release 21.2 (OO-9946)" }](https://track.frentix.com/issue/OO-9946){:target="_blank"}: courses with the [usage](../learningresources/General_Functions_Concept.md#usage) "Standalone" or "Use in Course Planner" that you own or in which you are master coach or coach. In addition, learning resources with the usage "Standalone" that are not courses, for example a test, if you own them or are coach in them.
 * **Other resources** [:octicons-tag-16:{ title="from Release 20.1.5 (OO-8870)" }](https://track.frentix.com/issue/OO-8870){:target="_blank"}: learning resources with the usage "Embedding" or "Template" that you own, for example a test, a wiki or a course template.
 
-The scope selection above the list only appears if the scope "Other resources" is offered to you as well. Otherwise the page shows the list "Courses" directly. In the image at the top of the page, both scopes are available, "Other resources" is selected.
+You see the button "Courses" as an owner, coach or master coach. As an owner, a learning resource other than a course is also enough, for example a test or a wiki. The section [Who sees which button?](Coaching/Who_Sees_What.md#visibility) shows the exact conditions of all buttons.
+
+The scope selection above the list only appears if the scope "Other resources" is offered to you as well; the tip below says when that is the case. Otherwise the course list shows the scope "Courses" directly. In the image at the top of the page, both scopes are available; "Other resources" is selected.
+
+!!! tip "This is where you find your embedded resources and your templates"
+
+    The scope "Other resources" is intended for people without author rights. You see it if you own at least one learning resource with the usage "Embedding" or "Template" with a status from "Preparation" to "Finished" and have neither the role Author nor Learning resource manager nor Administrator. With one of these roles, you manage the same resources in [Authoring](Authoring/index.md); the scope is then not offered to you. For all other owners, it is the only way to a learning resource that is embedded in someone else's course.
 
 Up to Release 21.1, the two scopes "As coach" and "As owner" stood in place of the scope "Courses". Today you distinguish by role with the filter "Roles", see [Predefined filter tabs and filters](#courses_filters).
 
@@ -24,11 +30,6 @@ In the scope "Courses", OpenOlat brings together the courses from three roles in
 * **Coach**: courses in which you are coach, in the status "Access for coach", "Published" and "Finished".
 
 Each course appears only once in the list. If you have several of these roles in a course, the first one in the order owner, master coach, coach applies. This role also determines whom the numbers of the row count. In courses you own, the columns count all participants of the course. In courses in which you are master coach or coach, they only count the participants you coach in this role: if, for example, you only coach one group of the course, only its participants count. The column "Participants" can therefore show fewer people than are enrolled in the course.
-
-!!! tip "This is where you find your embedded resources and your templates"
-
-    The scope "Other resources" is intended for people without author rights. You see it if you own at least one such learning resource with a status from "Preparation" to "Finished" and have neither the role Author nor Learning resource manager nor Administrator. With one of these roles, you manage the same resources in [Authoring](Authoring/index.md); the scope is then not offered to you. For all other owners, it is the only way to a learning resource that is embedded in someone else's course.
-
 
 [To the top of the page ^](#courses)
 
@@ -109,7 +110,7 @@ You can choose which columns are displayed by clicking on the gear icon at the t
 * **Implementation format** (format selected in the course under `Course > Administration > Settings`, tab "Metadata", for example "Lecture"; hidden by default)
 * **Ref.** (number of products whose implementations use this course, only with the Course Planner switched on. A click on the number opens a window with these products and a link to each product. As owner you see all products, in the other roles only the products in whose implementations you have this role.)
 * **Status** (status of the learning resource, for example "Access for coach", "Published" or "Finished")
-* **Participants** (number of participants, counted according to your role in the course, see [WHICH courses does the list show?](#courses_which))
+* **Participants** (number of participants, counted according to your role in the course, see [WHICH courses and learning resources does the course list show?](#courses_which))
 * **Visited** (number of participants who have already visited this course)
 * **Not visited** (number of participants who have never visited this course)
 * **Last visit** (time when participants last visited the course)
@@ -144,7 +145,10 @@ In the scope "Other resources", the list shows no participant, progress and cert
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Coaching - Overview >](Coaching/index.md)<br>
+[Function concept courses and learning resources >](../learningresources/General_Functions_Concept.md)<br>
 [Coaching - Who sees what? >](Coaching/Who_Sees_What.md)<br>
+[Course Planner: Implementations >](Course_Planner_Implementations.md)<br>
 [Authoring - Overview >](Authoring/index.md)<br>
 [Module Course >](../../manual_admin/administration/Modules_Course.md)<br>
 [Module Time periods >](../../manual_admin/administration/Modules_Time_Period.md)<br>
