@@ -45,7 +45,7 @@ Until Release 21.1, the button was called "Room management" and was located in t
 
 Under "Room Scheduling" you see every booking that has arisen from the events of your courses.
 
-A booking arises as soon as you assign a room to an event. It also arises when you copy events: when copying one or several events ([Copying events](Course_Planner_Events.md#copy_events)) [:octicons-tag-16:{ title="from Release 21.1.0 (OO-9744)" }](https://track.frentix.com/issue/OO-9744){:target="_blank"}, when copying an implementation together with its events ([Adopt room bookings when copying](Course_Planner_Implementations.md#copy_rooms)) [:octicons-tag-16:{ title="from Release 21.0.2 (OO-9710)" }](https://track.frentix.com/issue/OO-9710){:target="_blank"} and when copying a course with its events ([Events and room bookings](../learningresources/Course_Copy_Wizard.md#events_rooms)) [:octicons-tag-16:{ title="from Release 21.0 (OO-9459)" }](https://track.frentix.com/issue/OO-9459){:target="_blank"}. Every copy only takes over bookings of active rooms; when copying events and courses, it also only takes over rooms that you can book yourself. [:octicons-tag-16:{ title="from Release 21.1.4 (OO-10070)" }](https://track.frentix.com/issue/OO-10070){:target="_blank"}
+A booking arises as soon as you assign a room to an event. It also arises when you copy events: when copying one or several events ([Copying events](Course_Planner_Events.md#copy_events)) [:octicons-tag-16:{ title="from Release 21.1.0 (OO-9744)" }](https://track.frentix.com/issue/OO-9744){:target="_blank"}, when copying an implementation together with its events ([Adopt room bookings when copying](Course_Planner_Implementations/Copy.md#copy_rooms)) [:octicons-tag-16:{ title="from Release 21.0.2 (OO-9710)" }](https://track.frentix.com/issue/OO-9710){:target="_blank"} and when copying a course with its events ([Events and room bookings](../learningresources/Course_Copy_Wizard.md#events_rooms)) [:octicons-tag-16:{ title="from Release 21.0 (OO-9459)" }](https://track.frentix.com/issue/OO-9459){:target="_blank"}. Every copy only takes over bookings of active rooms; when copying events and courses, it also only takes over rooms that you can book yourself. [:octicons-tag-16:{ title="from Release 21.1.4 (OO-10070)" }](https://track.frentix.com/issue/OO-10070){:target="_blank"}
 
 Above the table you select the period of the display: "Today and upcoming", "Last 3 months" or "Custom" with a timerange of your own.
 
@@ -123,7 +123,7 @@ In the calendar of a single room row, too, a click on a booking opens the ["Book
 
 [Course Planner: Overview >](../area_modules/Course_Planner/index.md)<br>
 [Course Planner: Events >](../area_modules/Course_Planner_Events.md)<br>
-[Course Planner: Implementations >](Course_Planner_Implementations.md)<br>
+[Implementations: Copy element >](Course_Planner_Implementations/Copy.md)<br>
 [Copy a course with wizard >](../learningresources/Course_Copy_Wizard.md)<br>
 [Module Rooms (Administration manual) >](../../manual_admin/administration/Modules_Rooms.md)<br>
 [Course Planner: Import / Export >](Course_Planner_Import_Export/index.md)

@@ -31,7 +31,7 @@ What the printout contains and what it leaves out: [Print the info page or downl
 
 **Further reading**<br>
 [Course Settings >](Course_Settings/index.md)<br>
-[Course Planner: Implementations >](../area_modules/Course_Planner_Implementations.md)<br>
+[Course Planner: Implementations >](../area_modules/Course_Planner_Implementations/index.md)<br>
 [Access configuration >](../learningresources/Access_configuration.md)
 
 [To the top of the page ^](#toolbar_infopage)

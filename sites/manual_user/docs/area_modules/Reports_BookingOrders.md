@@ -72,6 +72,6 @@ The report only contains the columns on course progress and absences if system a
 [Module Course Planner >](../../manual_admin/administration/Modules_Course_Planner.md)<br>
 [Offer types >](../learningresources/Offer_Types.md)<br>
 [Payment modules: Invoice >](../../manual_admin/administration/Payment_Invoice.md)<br>
-[Course Planner: Implementations >](Course_Planner_Implementations.md)
+[Course Planner: Implementations >](Course_Planner_Implementations/index.md)
 
 [To the top of the page ^](#booking_orders_report)

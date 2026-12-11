@@ -107,7 +107,7 @@ Unterhalb der Widgets steht der Button "Übersicht anpassen". Damit ordnen Sie d
 
 **Weiterführend**<br>
 [Course Planner: Produkte >](../area_modules/Course_Planner_Products.de.md)<br>
-[Course Planner: Durchführungen >](../area_modules/Course_Planner_Implementations.de.md)<br>
+[Course Planner: Durchführungen >](../area_modules/Course_Planner_Implementations/index.de.md)<br>
 [Course Planner: Termine >](../area_modules/Course_Planner_Events.de.md)<br>
 [Course Planner: Zertifikatsprogramme >](../area_modules/Course_Planner_Certification_Programs.de.md)<br>
 [Course Planner: Reports >](../area_modules/Course_Planner_Reports/index.de.md)

@@ -112,6 +112,14 @@ overrides:
     field: man
     value: manual_user/area_modules/Course_Planner_Reports/index
     register: 47
+  - key: curriculum.course_template
+    field: man
+    value: manual_user/area_modules/Course_Planner_Implementations/Content#content_course_templates
+    register: 107
+  - key: curriculum.implementation
+    field: man
+    value: manual_user/area_modules/Course_Planner_Implementations/index
+    register: 107
   - key: platform.oauth
     field: man
     value: manual_admin/administration/Login_Cloud_Login

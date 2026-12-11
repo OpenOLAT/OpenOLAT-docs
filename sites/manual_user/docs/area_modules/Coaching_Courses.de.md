@@ -26,7 +26,7 @@ Bis Release 21.1 standen an Stelle des Fokus "Kurse" die beiden Fokus-Einträge 
 Im Fokus "Kurse" führt OpenOlat die Kurse aus drei Rollen in einer Liste zusammen:
 
 * **Besitzer:in**: Kurse, die Sie besitzen, in allen Status von "Vorbereitung" bis "Beendet".
-* **Klassenlehrer:in** [:octicons-tag-16:{ title="ab Release 21.2 (OO-9111)" }](https://track.frentix.com/issue/OO-9111){:target="_blank"}: Kurse von [Durchführungen](Course_Planner_Implementations.de.md) des Course Planners, in denen Sie Klassenlehrer:in sind, in den Status "Freigabe Betreuer:innen", "Veröffentlicht" und "Beendet". Diese Rolle gibt es nur, wenn der Course Planner eingeschaltet ist.
+* **Klassenlehrer:in** [:octicons-tag-16:{ title="ab Release 21.2 (OO-9111)" }](https://track.frentix.com/issue/OO-9111){:target="_blank"}: Kurse von [Durchführungen](Course_Planner_Implementations/index.de.md) des Course Planners, in denen Sie Klassenlehrer:in sind, in den Status "Freigabe Betreuer:innen", "Veröffentlicht" und "Beendet". Diese Rolle gibt es nur, wenn der Course Planner eingeschaltet ist.
 * **Betreuer:in**: Kurse, in denen Sie Betreuer:in sind, in den Status "Freigabe Betreuer:innen", "Veröffentlicht" und "Beendet".
 
 Jeder Kurs steht nur einmal in der Liste. Haben Sie in einem Kurs mehrere dieser Rollen, gilt die erste in der Reihenfolge Besitzer:in, Klassenlehrer:in, Betreuer:in. Diese Rolle bestimmt auch, wen die Zahlen der Zeile zählen. In Kursen, die Sie besitzen, zählen die Spalten alle Teilnehmenden des Kurses. In Kursen, in denen Sie Klassenlehrer:in oder Betreuer:in sind, zählen sie nur die Teilnehmenden, die Sie in dieser Rolle betreuen: Betreuen Sie zum Beispiel nur eine Gruppe des Kurses, zählen nur deren Teilnehmende. Die Spalte "Teilnehmer:innen" kann deshalb weniger Personen nennen, als im Kurs eingeschrieben sind.
@@ -148,7 +148,7 @@ Im Fokus "Weitere Ressourcen" zeigt die Liste keine Teilnehmenden-, Fortschritts
 [Coaching - Übersicht >](Coaching/index.de.md)<br>
 [Funktionskonzept Kurse und Lernressourcen >](../learningresources/General_Functions_Concept.de.md)<br>
 [Coaching - Wer sieht was? >](Coaching/Who_Sees_What.de.md)<br>
-[Course Planner: Durchführungen >](Course_Planner_Implementations.de.md)<br>
+[Course Planner: Durchführungen >](Course_Planner_Implementations/index.de.md)<br>
 [Autorenbereich - Übersicht >](Authoring/index.de.md)<br>
 [Modul Kurs >](../../manual_admin/administration/Modules_Course.de.md)<br>
 [Modul Zeitabschnitte >](../../manual_admin/administration/Modules_Time_Period.de.md)<br>

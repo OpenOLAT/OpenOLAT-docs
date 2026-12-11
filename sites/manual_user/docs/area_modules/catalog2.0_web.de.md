@@ -60,7 +60,7 @@ Sollen sich internes und externes Angebot unterscheiden (z.B. intern kostenlos, 
 
     Auch Durchführungen aus dem Course Planner bieten Sie im externen Katalog an. Beim Kurs einer solchen Durchführung ist unter `Kurs > Administration > Einstellungen > Tab "Freigabe" > Abschnitt "Verwendung"` die Option "Verwendung im Course Planner" gewählt. Das Angebot legen Sie dann in der Durchführung an, nicht im Kurs.
 
-    Mehr dazu unter [Course Planner: Durchführungen](Course_Planner_Implementations.de.md#tab_catalog).
+    Mehr dazu unter [Course Planner: Durchführungen](Course_Planner_Implementations/Catalog.de.md#tab_catalog).
 
 
 ### Direktlink zu einem Angebot {: #web_catalog_direct_link}
@@ -85,7 +85,7 @@ Teilen Sie den Link zum externen Katalog auf LinkedIn, in Teams oder einem ander
 
 ## Weiterführende Informationen {: #further_information}
 
-[Course Planner: Durchführungen >](Course_Planner_Implementations.de.md)<br>
+[Durchführungen: Katalog >](Course_Planner_Implementations/Catalog.de.md)<br>
 [Navigation >](../basic_concepts/Navigation.de.md)<br>
 [Modul SEO / OAI-PMH Metadaten >](../../manual_admin/administration/Modules_OAI.de.md)<br>
 [Modul Katalog >](../../manual_admin/administration/Modules_Catalog_2.0.de.md)<br>

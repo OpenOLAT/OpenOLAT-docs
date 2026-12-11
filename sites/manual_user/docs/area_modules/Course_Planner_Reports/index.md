@@ -38,7 +38,7 @@ They can be copied and downloaded.
 
 !!! note "Note"
 
-    If you have already selected an implementation, you can also create reports there using the same procedure. You can find them there under the [Tab Reports](../../../manual_user/area_modules/Course_Planner_Implementations.md#tab_reports). The reports then only refer to the selected implementation. Every opened [product](../../../manual_user/area_modules/Course_Planner_Products.md) also contains a "Reports" tab; the reports there only refer to the selected product and its implementations.
+    If you have already selected an implementation, you can also create reports there using the same procedure. You can find them there under the [Tab Reports](../../../manual_user/area_modules/Course_Planner_Implementations/Reports.md#tab_reports). The reports then only refer to the selected implementation. Every opened [product](../../../manual_user/area_modules/Course_Planner_Products.md) also contains a "Reports" tab; the reports there only refer to the selected product and its implementations.
 
 ## Content of the booking report [:octicons-tag-16:{ title="from Release 20.3.2 (OO-9476)" }](https://track.frentix.com/issue/OO-9476) {: #inhalt_buchungsbericht}
 
@@ -59,7 +59,7 @@ The complete column overview is shown on the page [Reports: Booking orders](../.
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Course Planner: Implementations >](../../../manual_user/area_modules/Course_Planner_Implementations.md)<br>
+[Implementations: Reports >](../../../manual_user/area_modules/Course_Planner_Implementations/Reports.md)<br>
 [Course Planner: Products >](../../../manual_user/area_modules/Course_Planner_Products.md)<br>
 [Reports: Booking orders >](../../../manual_user/area_modules/Reports_BookingOrders.md)
 

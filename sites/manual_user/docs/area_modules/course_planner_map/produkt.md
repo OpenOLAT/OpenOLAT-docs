@@ -5,7 +5,7 @@
 
 Course planners create a product and build its structure of elements below it, for example semesters, modules and courses. The product describes what is offered; an implementation is the concrete run with its period, members and courses. Each implementation passes through the status values "Preparation", "Provisional" and "Confirmed" to "Finished" or "Canceled". For the elements within an implementation, the status "Active" is available instead of "Provisional" and "Confirmed". The status sequences of the implementation and its elements together are called the implementation life cycle. [:octicons-tag-16:{ title="from Release 20.0 (OO-8092)" }](https://track.frentix.com/issue/OO-8092)
 
-The implementation life cycle only sets status values and does not delete anything. This is what distinguishes it from the automatic user lifecycle, the group life cycle and the course life cycle: these three take accounts, groups and courses through deadlines up to deletion, and system administrators configure them in the system administration under `Administration > Life cycles`. You can set the status values manually or via [automation](../Course_Planner_Implementations.md#tab_settings_automation): the [element type](../../../manual_admin/administration/Modules_Course_Planner.md#automation_rules) specifies the rules, and the individual implementation can override them. [:octicons-tag-16:{ title="from Release 21.0 (OO-9452)" }](https://track.frentix.com/issue/OO-9452)
+The implementation life cycle only sets status values and does not delete anything. This is what distinguishes it from the automatic user lifecycle, the group life cycle and the course life cycle: these three take accounts, groups and courses through deadlines up to deletion, and system administrators configure them in the system administration under `Administration > Life cycles`. You can set the status values manually or via [automation](../Course_Planner_Implementations/Settings/Automation.md#tab_settings_automation): the [element type](../../../manual_admin/administration/Modules_Course_Planner.md#automation_rules) specifies the rules, and the individual implementation can override them. [:octicons-tag-16:{ title="from Release 21.0 (OO-9452)" }](https://track.frentix.com/issue/OO-9452)
 
 ## How do I do this?
 
@@ -28,7 +28,7 @@ The product is the central copy template on which the implementations are based.
 
 [Course Planner: Overview >](../Course_Planner/index.md)<br>
 [Course Planner: Application map >](../course_planner_map/index.md)<br>
-[Course Planner: Implementations >](../Course_Planner_Implementations.md)<br>
+[Implementations: Settings - Automation >](../Course_Planner_Implementations/Settings/Automation.md)<br>
 [Course Planner: Products >](../Course_Planner_Products.md)<br>
 [Course Planner: Import / Export >](../Course_Planner_Import_Export/index.md)<br>
 [Module Course Planner >](../../../manual_admin/administration/Modules_Course_Planner.md)<br>

@@ -71,7 +71,7 @@ The image at the top of the page shows the status circles and the expanded detai
 
 ## Who may edit a to-do
 
-Editing permissions are held by the person who created the to-do, by the assigned and by the delegated person. Which roles may edit in addition is determined by the module: in the [project](../area_modules/Project_Todos.md) the project management. In the [Course Planner](../area_modules/Course_Planner_Todos.md#todo_permissions), administrators, course planners, product owners and element owners edit the to-dos; assigned and delegated persons only change the status there.
+Editing permissions are held by the person who created the to-do, by the assigned and by the delegated person. Which roles may edit in addition is determined by the module: in the [project](../area_modules/Project_Todos.md) the project management. In the [Course Planner](../area_modules/Course_Planner_Implementations/Todos.md#todo_permissions), administrators, course planners, product owners and element owners edit the to-dos; assigned and delegated persons only change the status there.
 
 You delete to-dos where they were created. In the personal to-do list you delete your personal to-dos and the to-dos for which the module allows the assigned person to delete them.
 
@@ -87,7 +87,7 @@ In the Course Planner, in the project, in quality management and for personal to
 
 In the Course Planner, OpenOlat combines the assignments of one operation. If a copy with "Copy element" or the bulk action "Create to-dos" assigns several to-dos to the same person, that person receives a single e-mail "New to-dos". It states the number of to-dos and lists one line with title and link per to-do. With more than 20 to-dos it shows the first 20 and below them the line "… and N more", where N stands for the number of remaining to-dos. If a person receives only one to-do from the operation, the e-mail "New to-do" is sent. OpenOlat sends the e-mails only once the operation is completed. [:octicons-tag-16:{ title="from Release 21.1 (OO-9731)" }](https://track.frentix.com/issue/OO-9731){:target="_blank"}
 
-There is no setting that switches off e-mails about to-dos. When copying an implementation, no e-mails are sent if you choose the option "To-dos only" or "Don't copy" under "To-dos": [Adopt to-dos when copying](../area_modules/Course_Planner_Implementations.md#copy_todos)
+There is no setting that switches off e-mails about to-dos. When copying an implementation, no e-mails are sent if you choose the option "To-dos only" or "Don't copy" under "To-dos": [Adopt to-dos when copying](../area_modules/Course_Planner_Implementations/Copy.md#copy_todos)
 
 [To the top of the page ^](#to_dos_basics)
 
@@ -103,7 +103,7 @@ There is no setting that switches off e-mails about to-dos. When copying an impl
 [Course Element "Task" >](../learningresources/Course_Element_Task/index.md)<br>
 [Course Planner: To-dos >](../area_modules/Course_Planner_Todos.md)<br>
 [Quality Management: Actions (To-dos) >](../area_modules/Quality_Management_To-dos.md)<br>
-[Course Planner: Implementations >](../area_modules/Course_Planner_Implementations.md)
+[Implementations: Copy element >](../area_modules/Course_Planner_Implementations/Copy.md)
 
 **Further reading**<br>
 [Module To-do (Administration manual) >](../../manual_admin/administration/Modules_ToDo.md)<br>

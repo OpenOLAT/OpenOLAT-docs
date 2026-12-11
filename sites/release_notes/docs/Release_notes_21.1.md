@@ -28,7 +28,7 @@ Since release 21.0, around 80 new features and improvements have been added to O
 
 Until now, the booking process only asked for the information required for the booking, such as the billing address. Now additional information can be collected when an offer is booked, for example personal details or meal preferences for a course day with catering.
 
-For this purpose, one or more **[Booking order forms](https://docs.openolat.org/en/manual_user/area_modules/Course_Planner_Implementations/#booking_order_forms){:target="_blank"}** are assigned to an offer of an implementation.
+For this purpose, one or more **[Booking order forms](https://docs.openolat.org/en/manual_user/area_modules/Course_Planner_Implementations/Catalog/#booking_order_forms){:target="_blank"}** are assigned to an offer of an implementation.
 
 ![Booking order forms in an offer](assets/211/Booking_order_forms_in_offer_EN.png){ class="shadow lightbox" title="Booking order forms in an offer" }
 
@@ -38,7 +38,7 @@ A [wizard](https://docs.openolat.org/en/manual_user/area_modules/catalog2.0_ange
 
 The answers can be viewed in the booking order and exported as an Excel file.
 
-Also new is the setting **[Booking](https://docs.openolat.org/en/manual_user/area_modules/Course_Planner_Implementations/#tab_catalog_settings){:target="_blank"}** on the offer: with «Requires booking order», participants can only be added in the Course Planner via an offer; with «Allowed without booking order», adding them directly remains possible as well.
+Also new is the setting **[Booking](https://docs.openolat.org/en/manual_user/area_modules/Course_Planner_Implementations/Catalog/#tab_catalog_settings){:target="_blank"}** on the offer: with «Requires booking order», participants can only be added in the Course Planner via an offer; with «Allowed without booking order», adding them directly remains possible as well.
 
 ![Booking settings](assets/211/Booking_order_requirenments_EN.png){ class="shadow lightbox" title="Booking settings" }
 
@@ -102,7 +102,7 @@ Until now, when an implementation was copied, OpenOlat sent a separate mail for 
 
 ### Further improvements
 
-* **[Participant comment](https://docs.openolat.org/en/manual_user/area_modules/Course_Planner_Implementations/#tab_members){:target="_blank"}:** The members table shows comments from the booking directly with a note icon, without each person having to be opened individually.
+* **[Participant comment](https://docs.openolat.org/en/manual_user/area_modules/Course_Planner_Implementations/Members/#tab_members){:target="_blank"}:** The members table shows comments from the booking directly with a note icon, without each person having to be opened individually.
 * **Copy events:** Copies take over all details such as location, online meeting, room, teachers and topics. Single and bulk actions behave the same.
 * **[Events and absences](https://docs.openolat.org/en/manual_user/learningresources/Course_Settings_Execution/#lecture_enabled){:target="_blank"}:** If an event for a course is created or assigned in the Course Planner, OpenOlat automatically switches the function on in the course.
 * **Cancellation:** «Freely available» and «Access code» offers of implementations can be set as «Cancelable», at any time or until the begin date. Previously only for «Invoice» (:octicons-tag-24: Release 21.1.2)

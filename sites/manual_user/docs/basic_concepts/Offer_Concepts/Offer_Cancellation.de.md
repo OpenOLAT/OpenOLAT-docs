@@ -24,7 +24,7 @@ Ist er eingeschaltet, wählen Sie unter "Teilnehmende können stornieren":
 
 ![Bei eingeschaltetem "Stornierbar" wählen Sie "Jederzeit" oder "Bis zum Beginndatum"; ohne Beginndatum im Durchführungszeitraum erscheint eine Warnung](../assets/offer_concepts_cancellation_v1_de.png){ class="shadow lightbox" title="Dialog Frei verfügbar einer Durchführung · 2026.11.09" }
 
-"Jederzeit" gibt es auch beim Durchführungszeitraum und meint dort etwas anderes: Die Durchführung ist an keinen Zeitraum gebunden und hat damit kein Beginndatum, siehe [Durchführung in den Einstellungen](../../area_modules/Course_Planner_Implementations.de.md#tab_settings_execution). Bei einer solchen Durchführung stornieren Teilnehmende nur mit der Option "Jederzeit" im Angebot.
+"Jederzeit" gibt es auch beim Durchführungszeitraum und meint dort etwas anderes: Die Durchführung ist an keinen Zeitraum gebunden und hat damit kein Beginndatum, siehe [Durchführung in den Einstellungen](../../area_modules/Course_Planner_Implementations/Settings/Execution.de.md#tab_settings_execution). Bei einer solchen Durchführung stornieren Teilnehmende nur mit der Option "Jederzeit" im Angebot.
 
 Es gilt immer die aktuelle Einstellung des Angebots, auch für Buchungen von früher. Schalten Sie "Stornierbar" aus, sehen auch Teilnehmende, die schon gebucht haben, die Schaltfläche "Buchung stornieren" nicht mehr. Mit dem Update, das diesen Schalter bei "Frei verfügbar" und "Zugangscode" einführt, schaltet OpenOlat "Stornierbar" bei allen bestehenden Angeboten ausser "Rechnung" aus. Sollen Teilnehmende bei einem bestehenden Angebot "Frei verfügbar" oder "Zugangscode" selbst stornieren, schalten Sie "Stornierbar" dort ein.
 
@@ -59,7 +59,7 @@ Eine Buchung mit "PayPal Checkout" storniert die Verwaltung der Durchführung. D
 
 Wer die Mitglieder der Durchführung verwaltet, also Kursplaner:innen, Administrator:innen und Produktbesitzer:innen, storniert eine Buchung im Tab "Mitglieder" mit "Buchung stornieren" im Menü der Mitgliederzeile:<br>
 `Course Planner > Durchführungen > "Ihre Durchführung" > Tab Mitglieder`<br>
-Das geht bei jeder Angebotsart, auch bei "PayPal Checkout", und unabhängig vom Schalter "Stornierbar". Voraussetzung ist ein Buchungsauftrag der Person, siehe [Tab Mitglieder](../../area_modules/Course_Planner_Implementations.de.md#tab_members). Hat die Person keinen, etwa weil sie direkt eingetragen wurde, fehlt "Buchung stornieren" im Menü; Sie nehmen sie dann mit "Entfernen" aus der Durchführung.
+Das geht bei jeder Angebotsart, auch bei "PayPal Checkout", und unabhängig vom Schalter "Stornierbar". Voraussetzung ist ein Buchungsauftrag der Person, siehe [Tab Mitglieder](../../area_modules/Course_Planner_Implementations/Members.de.md#tab_members). Hat die Person keinen, etwa weil sie direkt eingetragen wurde, fehlt "Buchung stornieren" im Menü; Sie nehmen sie dann mit "Entfernen" aus der Durchführung.
 
 [zum Seitenanfang ^](#offer_cancellation)
 
@@ -72,7 +72,8 @@ Das geht bei jeder Angebotsart, auch bei "PayPal Checkout", und unabhängig vom 
 [Allgemeine Funktionen: Infoseite >](../../learningresources/General_Functions_Infopage.de.md)<br>
 [Gruppe verlassen >](../../groups/Leave_a_Group.de.md)<br>
 [Course Planner: Übersicht >](../../area_modules/Course_Planner/index.de.md)<br>
-[Course Planner: Durchführungen >](../../area_modules/Course_Planner_Implementations.de.md)
+[Durchführungen: Mitglieder >](../../area_modules/Course_Planner_Implementations/Members.de.md)<br>
+[Durchführungen: Einstellungen - Durchführung >](../../area_modules/Course_Planner_Implementations/Settings/Execution.de.md)
 
 **Weiterführend**<br>
 [Angebotskonzepte >](index.de.md)<br>

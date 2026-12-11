@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 650" width="760" height="650" role="img" aria-label="Buchungen und Rechnungen: vom Buchen im Katalog über die Formulare zu Mitgliedschaft und Buchungsauftrag mit seinen Status">
+  <title>Buchungen und Rechnungen</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0F5456"/>
+    </marker>
+    <marker id="arrow-small" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0F5456"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="650" fill="#FFFFFF"/>
+
+  <text x="24" y="40" font-family="'Roboto', sans-serif" font-size="20" font-weight="700" fill="#342C24">Buchungen und Rechnungen</text>
+  <text x="24" y="66" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Course Planner &gt; Durchführungen &gt; «Durchführung» &gt; Tab «Katalog» &gt; Buchungsaufträge</text>
+
+  <!-- 1 Buchen -->
+  <rect x="24" y="92" width="344" height="130" rx="10" fill="#126365"/>
+  <text x="42" y="122" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">1  Buchen im Katalog</text>
+  <text x="42" y="150" font-family="'Roboto', sans-serif" font-size="13.5" fill="#FFFFFF">Die Person wählt ein Angebot und</text>
+  <text x="42" y="171" font-family="'Roboto', sans-serif" font-size="13.5" fill="#FFFFFF">klickt «Buchen», bei der Angebotsart</text>
+  <text x="42" y="192" font-family="'Roboto', sans-serif" font-size="13.5" fill="#FFFFFF">«Rechnung» «Kostenpflichtig buchen».</text>
+
+  <!-- 2 Formulare (optional) -->
+  <rect x="392" y="92" width="344" height="130" rx="10" fill="#FFFFFF" stroke="#126365" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <rect x="652" y="81" width="72" height="22" rx="11" fill="#FFFFFF" stroke="#916926" stroke-width="1.2"/>
+  <text x="688" y="96" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="12" fill="#916926">optional</text>
+  <text x="410" y="122" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#126365">2  Formulare für Buchungsaufträge</text>
+  <text x="410" y="150" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">Nur wenn das Angebot Formulare</text>
+  <text x="410" y="171" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">verwendet: Jedes Formular ist ein</text>
+  <text x="410" y="192" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">eigener Schritt im Assistenten.</text>
+
+  <!-- Verzweigung -->
+  <path d="M368 157 L390 157" stroke="#0F5456" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M564 222 L564 250" stroke="#0F5456" stroke-width="2" fill="none"/>
+  <path d="M196 250 L564 250" stroke="#0F5456" stroke-width="2" fill="none"/>
+  <path d="M196 250 L196 290" stroke="#0F5456" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M564 250 L564 290" stroke="#0F5456" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <text x="380" y="274" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" font-style="italic" fill="#126365">gleichzeitig</text>
+
+  <!-- 3 Mitgliedschaft -->
+  <rect x="24" y="292" width="344" height="270" rx="10" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="42" y="322" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#126365">3  Mitgliedschaft</text>
+  <text x="42" y="350" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">Im Angebot unter «Mitgliedschaft»</text>
+  <text x="42" y="371" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">festgelegt:</text>
+  <rect x="42" y="386" width="308" height="62" rx="8" fill="#126365" fill-opacity="0.12"/>
+  <text x="56" y="410" font-family="'Roboto', sans-serif" font-size="13.5" font-weight="700" fill="#126365">«Standard»</text>
+  <text x="56" y="432" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">Die Mitgliedschaft ist sofort aktiv.</text>
+  <rect x="42" y="458" width="308" height="84" rx="8" fill="#126365" fill-opacity="0.12"/>
+  <text x="56" y="482" font-family="'Roboto', sans-serif" font-size="13.5" font-weight="700" fill="#126365">«Mit Bestätigung»</text>
+  <text x="56" y="504" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">«Ausstehend», bis eine administrative</text>
+  <text x="56" y="525" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">Rolle die Reservierung bestätigt.</text>
+
+  <!-- 4 Buchungsauftrag -->
+  <rect x="392" y="292" width="344" height="270" rx="10" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="410" y="322" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#126365">4  Buchungsauftrag und Status</text>
+
+  <rect x="410" y="338" width="86" height="24" rx="12" fill="#B2CF42"/>
+  <text x="453" y="355" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Erledigt</text>
+  <text x="508" y="355" font-family="'Roboto', sans-serif" font-size="12.5" fill="#2D2926">«Frei verfügbar», «Zugangscode»</text>
+
+  <rect x="410" y="378" width="70" height="24" rx="12" fill="#F2AF40"/>
+  <text x="445" y="395" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Offen</text>
+  <path d="M484 390 L526 390" stroke="#0F5456" stroke-width="1.5" fill="none" marker-end="url(#arrow-small)"/>
+  <rect x="530" y="378" width="86" height="24" rx="12" fill="#B2CF42"/>
+  <text x="573" y="395" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Bezahlt</text>
+  <text x="626" y="395" font-family="'Roboto', sans-serif" font-size="12.5" fill="#2D2926">«Rechnung»</text>
+  <text x="410" y="422" font-family="'Roboto', sans-serif" font-size="12.5" fill="#2D2926">mit der Aktion «Auf "Bezahlt" setzen»</text>
+
+  <rect x="410" y="440" width="86" height="24" rx="12" fill="#FFFFFF" stroke="#8F1F40" stroke-width="1.2"/>
+  <text x="453" y="457" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#8F1F40">Storniert</text>
+  <rect x="504" y="440" width="160" height="24" rx="12" fill="#FFFFFF" stroke="#8F1F40" stroke-width="1.2"/>
+  <text x="584" y="457" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#8F1F40">Storniert mit Gebühr</text>
+  <text x="410" y="484" font-family="'Roboto', sans-serif" font-size="12.5" fill="#2D2926">nach «Mitglied stornieren» oder</text>
+  <text x="410" y="502" font-family="'Roboto', sans-serif" font-size="12.5" fill="#2D2926">«Buchung stornieren»</text>
+
+  <rect x="410" y="518" width="96" height="24" rx="12" fill="#126365" fill-opacity="0.12"/>
+  <text x="458" y="535" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#126365">Ausgebucht</text>
+  <text x="516" y="535" font-family="'Roboto', sans-serif" font-size="12.5" fill="#2D2926">«Buchungsauftrag ausbuchen»</text>
+
+  <!-- Merksatz -->
+  <rect x="24" y="590" width="6" height="34" fill="#F2AF40"/>
+  <text x="42" y="604" font-family="'Roboto', sans-serif" font-size="13.5" font-weight="700" fill="#2D2926">Mitgliedschaft und Buchungsauftrag entstehen mit der Buchung, nicht erst mit der Zahlung.</text>
+  <text x="42" y="622" font-family="'Roboto', sans-serif" font-size="12.5" fill="#2D2926">Bei «Rechnung» bleibt der Buchungsauftrag «Offen», bis ihn jemand auf «Bezahlt» setzt.</text>
+</svg>

@@ -25,7 +25,7 @@ The membership exists at implementation level, not at course or product level. O
 
 [Course Planner: Overview >](../Course_Planner/index.md)<br>
 [Course Planner: Application map >](../course_planner_map/index.md)<br>
-[Course Planner: Implementations >](../Course_Planner_Implementations.md)<br>
+[Implementations: Members >](../Course_Planner_Implementations/Members.md)<br>
 [Course Planner: Products >](../Course_Planner_Products.md)<br>
 [Course Planner: Import / Export >](../Course_Planner_Import_Export/index.md)<br>
 [How do I plan and run a course in several implementations with the Course Planner? >](../../../manual_how-to/course_planner_courses/course_planner_courses.md)

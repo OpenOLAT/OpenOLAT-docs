@@ -27,6 +27,6 @@ Element types determine which elements a product may contain and their hierarchy
 [Course Planner: Application map >](../course_planner_map/index.md)<br>
 [Module Course Planner >](../../../manual_admin/administration/Modules_Course_Planner.md)<br>
 [Course Planner: Products >](../Course_Planner_Products.md)<br>
-[Course Planner: Implementations >](../Course_Planner_Implementations.md)
+[Course Planner: Implementations >](../Course_Planner_Implementations/index.md)
 
 [To the top of the page ^](#element_types)

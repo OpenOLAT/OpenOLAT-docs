@@ -25,6 +25,8 @@ Elements structure the implementation hierarchically. Elements "With content" ca
 
 [Course Planner: Overview >](../Course_Planner/index.md)<br>
 [Course Planner: Application map >](../course_planner_map/index.md)<br>
-[Course Planner: Implementations >](../Course_Planner_Implementations.md)<br>
+[Implementations: Structure >](../Course_Planner_Implementations/Structure.md)<br>
 [Module Course Planner >](../../../manual_admin/administration/Modules_Course_Planner.md)<br>
 [Course Planner: Products >](../Course_Planner_Products.md)
+
+[To the top of the page ^](#elements)

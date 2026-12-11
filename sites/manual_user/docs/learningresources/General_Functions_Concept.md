@@ -94,7 +94,7 @@ You can find the usage setting in the selected learning resource under:<br>
 
 ![In the Share tab, the Usage section shows the usage Embedding with the Change button; below it, under Authors can, you allow others to embed the resource](assets/general_functions_concept_use_of_resources_v2_en.png){ class="shadow lightbox" title="Share tab of a form · 2026.10.21" }
 
-A learning resource with the usage "Embedding" is reusable and is embedded elsewhere: in a course element of a course or, for a form, also in a data collection of the quality management and as a [booking order form](../area_modules/Course_Planner_Implementations.md#booking_order_forms) in an implementation of the Course Planner. A course is only one of these places, which is why the name of the usage names no place. To allow other authors to embed your learning resource, tick "embed" under "Authors can" in the same tab.
+A learning resource with the usage "Embedding" is reusable and is embedded elsewhere: in a course element of a course or, for a form, also in a data collection of the quality management and as a [booking order form](../area_modules/Course_Planner_Implementations/Catalog.md#booking_order_forms) in an implementation of the Course Planner. A course is only one of these places, which is why the name of the usage names no place. To allow other authors to embed your learning resource, tick "embed" under "Authors can" in the same tab.
 
 "Change" opens the "Change usage" dialog. It shows the current value under "Current usage" and below it, under "Change usage to", the usages you can switch to. Learning resources that are not courses only have "Embedding" and "Standalone", so the dialog offers exactly one option. The help icon next to "Change usage to" leads to the description of all usages in the [Usage section of the Share tab](Course_Settings_Share/index.md#section_usage).
 
@@ -115,7 +115,7 @@ A course cannot be embedded in another course. If the Course Planner is enabled,
 [Course Element "Video" >](../learningresources/Course_Element_Video.md)<br>
 [Course Element "Test" >](../learningresources/Course_Element_Test/index.md)<br>
 [Course Element "Check list" >](../learningresources/Course_Element_Checklist.md)<br>
-[Course Planner: Implementations >](../area_modules/Course_Planner_Implementations.md)<br>
+[Implementations: Catalog >](../area_modules/Course_Planner_Implementations/Catalog.md)<br>
 [Course settings - Tab Share >](Course_Settings_Share/index.md)<br>
 [Course Planner: Products >](../area_modules/Course_Planner_Products.md)
 

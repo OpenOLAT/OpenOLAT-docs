@@ -26,7 +26,7 @@ On the entry page you see the buttons that match your roles and the modules swit
 | Button | What for |
 |---|---|
 | [Products](../Course_Planner_Products.md) | Create and manage educational products. A product is a learning offer that you run in one or more implementations. |
-| [Implementations](../Course_Planner_Implementations.md) | Create and manage the implementations of all products. Each implementation takes place at its own time and with its own participants. |
+| [Implementations](../Course_Planner_Implementations/index.md) | Create and manage the implementations of all products. Each implementation takes place at its own time and with its own participants. |
 | [Events](../Course_Planner_Events.md) | View and plan the events of your implementations, for example the course days of a module. |
 | People [:octicons-tag-16:{ title="from Release 21.2 (OO-9985)" }](https://track.frentix.com/issue/OO-9985){:target="_blank"} | All people who hold a role in the implementations of your products, in one place. |
 

@@ -4,7 +4,7 @@
 
 Groups, courses and accounts that nobody uses any more pile up over time. The life cycles clean them up after periods that you define once, instead of someone checking each object individually. Under `Administration > Life cycles`, you set up three of the four life cycles of OpenOlat in the system administration: the group life cycle, the course life cycle and the automatic user lifecycle. Each has its own trigger: for groups the time without a visit, for courses the course end, for accounts the time without a login. You see the menu with the role system administrator.
 
-The fourth, the implementation life cycle, is not in this menu. It takes the implementations of the Course Planner through their status values and does not delete anything. The element type specifies its rules, and the individual implementation can override these rules, see [Configure automation](../../../manual_user/area_modules/Course_Planner_Implementations.md#tab_settings_automation). [:octicons-tag-16:{ title="from Release 21.0 (OO-9452)" }](https://track.frentix.com/issue/OO-9452)
+The fourth, the implementation life cycle, is not in this menu. It takes the implementations of the Course Planner through their status values and does not delete anything. The element type specifies its rules, and the individual implementation can override these rules, see [Configure automation](../../../manual_user/area_modules/Course_Planner_Implementations/Settings/Automation.md#tab_settings_automation). [:octicons-tag-16:{ title="from Release 21.0 (OO-9452)" }](https://track.frentix.com/issue/OO-9452)
 
 ## Profile
 

@@ -191,7 +191,7 @@ Jedes Konto im Sheet "Konten" braucht mindestens eine Zeile im Sheet "Mitgliedsc
 [Modul Course Planner >](../../manual_admin/administration/Modules_Course_Planner.de.md)<br>
 [E-Mail Einstellungen >](../../manual_admin/administration/E-Mail_Settings.de.md)<br>
 [Passwort und Authentifizierung >](../../manual_admin/administration/Login_Password_and_Authentication.de.md)<br>
-[Course Planner: Durchführungen >](Course_Planner_Implementations.de.md)<br>
+[Course Planner: Durchführungen >](Course_Planner_Implementations/index.de.md)<br>
 [Importvorlagen >](../basic_concepts/Import_Templates.de.md)
 
 [zum Seitenanfang ^](#import_export_reference)

@@ -159,7 +159,7 @@ In addition, you can create your own reminders in another section, which will th
 The condition for obtaining a certificate is the successful completion of one of the implementations listed here (OR link, one of the implementations listed here is sufficient). It does not matter whether the implementations are of exactly the same product or course. Therefore, the selection must be made carefully to ensure equivalence.
 
 Implementations of type single course can also be linked to the certification program directly in the implementation: in the settings of the implementation, in the sub-tab "Assessment". [:octicons-tag-16:{ title="from Release 21.0 (OO-9499)" }](https://track.frentix.com/issue/OO-9499){:target="_blank"}<br>
-[More details >](Course_Planner_Implementations.md#tab_settings_assessment)
+[More details >](Course_Planner_Implementations/Settings/Assessment.md#tab_settings_assessment)
 
 ![Linked implementation with type, number of participants, #Passed column and status, plus the Add implementation button](assets/course_planner_certification_programs_config_implementations_v3_en.png){ class="shadow lightbox" title="Implementations tab of a certification program · 2026.10.07" }
 
@@ -375,7 +375,7 @@ If a participant is selected in user management, there is a tab "Certificates" w
 [How can I create certification programs with the Course Planner? >](../../manual_how-to/certification_programs/certification_programs.md)<br>
 [Overview pages and widgets >](../basic_concepts/Dashboard_Concept.md)<br>
 [e-Assessment Administration: Certificates >](../../manual_admin/administration/e-Assessment_Certificates.md)<br>
-[Course Planner: Implementations >](../area_modules/Course_Planner_Implementations.md)<br>
+[Course Planner: Implementations >](../area_modules/Course_Planner_Implementations/index.md)<br>
 [Course Settings - Tab Assessment: Certificates and recertification >](../learningresources/Course_Settings_Assessment_Certificate.md)<br>
 [Personal achievements/successes: Certificates >](../personal_menu/Certificates.md)
 

@@ -147,6 +147,6 @@ OpenOlat creates the membership automatically when the person opens the course. 
 **Further reading**<br>
 [Cancellation >](Offer_Cancellation.md)<br>
 [Catalog 2.0 - Offers >](../../area_modules/catalog2.0_angebote.md)<br>
-[Course Planner: Implementations >](../../area_modules/Course_Planner_Implementations.md)
+[Course Planner: Implementations >](../../area_modules/Course_Planner_Implementations/index.md)
 
 [To the top of the page ^](#offer_create)

@@ -25,7 +25,7 @@ Eingebundene Kurse haben keine eigenständige Mitgliederverwaltung: Diese läuft
 
 [Course Planner: Übersicht >](../Course_Planner/index.de.md)<br>
 [Course Planner: Anwendungsmap >](../course_planner_map/index.de.md)<br>
-[Course Planner: Durchführungen >](../Course_Planner_Implementations.de.md)<br>
+[Durchführungen: Kursinhalt >](../Course_Planner_Implementations/Content.de.md)<br>
 [Course Planner: Produkte >](../Course_Planner_Products.de.md)<br>
 [Wie kann ich mit dem Course Planner einen Kurs in mehreren Durchführungen planen und durchführen? >](../../../manual_how-to/course_planner_courses/course_planner_courses.de.md)<br>
 [Modul Course Planner >](../../../manual_admin/administration/Modules_Course_Planner.de.md)

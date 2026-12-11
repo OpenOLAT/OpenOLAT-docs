@@ -156,7 +156,7 @@ Das Vorschaubild für Startseite, Suche und Microsites ohne eigenes Bild gehört
 <a id="web_catalog_course_code"></a>
 Für ein Angebot gibt OpenOlat Suchmaschinen zusätzlich strukturierte Daten weiter: maschinenlesbare Angaben im Code der Seite, die Suchmaschinen für ihre Trefferanzeige auswerten. Sie nennen unter anderem den Anbieter, also den Namen der Organisation, und das Kennzeichen des Kurses oder der Durchführung. Ein Kennzeichen, das nur intern verständlich ist, erscheint damit auch in diesen Daten. Das Kennzeichen eines Kurses legen Besitzer:innen fest unter:<br>
 `Kurs > Administration > Einstellungen > Tab "Metadaten"`<br>
-Das Kennzeichen einer [Durchführung](../../manual_user/area_modules/Course_Planner_Implementations.de.md#tab_settings) steht im Pflichtfeld "Kennzeichen" ihrer Einstellungen unter:<br>
+Das Kennzeichen einer [Durchführung](../../manual_user/area_modules/Course_Planner_Implementations/Settings/index.de.md#tab_settings) steht im Pflichtfeld "Kennzeichen" ihrer Einstellungen unter:<br>
 `Course Planner > Durchführungen > "Titel der Durchführung" > Tab "Einstellungen" > Metadaten`
 
 [Zum Seitenanfang ^](#oai_pmh)
@@ -177,7 +177,7 @@ Das Kennzeichen einer [Durchführung](../../manual_user/area_modules/Course_Plan
 [Modul Taxonomie >](Modules_Taxonomy.de.md)<br>
 [Customizing: Sprachanpassungswerkzeug >](Customizing_Language_Adaption_Tool.de.md)<br>
 [Customizing: Darstellung >](Customizing_Layout.de.md)<br>
-[Course Planner: Durchführungen >](../../manual_user/area_modules/Course_Planner_Implementations.de.md)
+[Durchführungen: Einstellungen >](../../manual_user/area_modules/Course_Planner_Implementations/Settings/index.de.md)
 
 **Weiterführend**<br>
 [Extern verfügbarer Katalog >](../../manual_user/area_modules/catalog2.0_web.de.md)

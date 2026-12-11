@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 660" width="760" height="660" role="img" aria-label="Im Katalog anbieten: vom Angebot im Tab Katalog einer Durchführung über die Einstellungen und die Formulare für Buchungsaufträge bis zur Sichtbarkeit im Katalog">
+  <title>Im Katalog anbieten</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0F5456"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="660" fill="#FFFFFF"/>
+
+  <text x="24" y="40" font-family="'Roboto', sans-serif" font-size="20" font-weight="700" fill="#342C24">Im Katalog anbieten</text>
+  <text x="24" y="66" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Course Planner &gt; Durchführungen &gt; «Durchführung» &gt; Tab «Katalog» &gt; Angebote</text>
+
+  <!-- 1 Angebot hinzufügen -->
+  <rect x="24" y="92" width="344" height="184" rx="10" fill="#126365"/>
+  <text x="42" y="122" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">1  Angebot hinzufügen</text>
+  <text x="42" y="150" font-family="'Roboto', sans-serif" font-size="13.5" fill="#FFFFFF">Im Teilbereich «Angebote» den Button</text>
+  <text x="42" y="171" font-family="'Roboto', sans-serif" font-size="13.5" fill="#FFFFFF">«Angebot hinzufügen» klicken und die</text>
+  <text x="42" y="192" font-family="'Roboto', sans-serif" font-size="13.5" fill="#FFFFFF">Angebotsart wählen, etwa</text>
+  <text x="42" y="213" font-family="'Roboto', sans-serif" font-size="13.5" fill="#FFFFFF">«Frei verfügbar», «Zugangscode»</text>
+  <text x="42" y="234" font-family="'Roboto', sans-serif" font-size="13.5" fill="#FFFFFF">oder «Rechnung».</text>
+
+  <!-- 2 Abschnitt Katalog im Angebot -->
+  <rect x="392" y="92" width="344" height="184" rx="10" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="410" y="122" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#126365">2  Abschnitt «Katalog» im Angebot</text>
+  <text x="410" y="150" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">«Veröffentlicht in»:</text>
+  <text x="410" y="171" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">«Interner Katalog», «Externer Katalog» ²</text>
+  <text x="410" y="192" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">«Freigegeben für»: Organisationen</text>
+  <text x="410" y="213" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">«Verfügbar wenn»: Durchführungsstatus</text>
+  <text x="410" y="234" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">"Provisorisch" und "Bestätigt" oder</text>
+  <text x="410" y="255" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">«Benutzerdefinierte Bedingung»</text>
+
+  <!-- 3 Einstellungen -->
+  <rect x="392" y="316" width="344" height="168" rx="10" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="410" y="346" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#126365">3  Einstellungen</text>
+  <text x="410" y="374" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">«Buchung»:</text>
+  <text x="410" y="395" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">«Ohne Buchungsauftrag zulässig» oder</text>
+  <text x="410" y="416" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">«Buchungsauftrag erforderlich»,</text>
+  <text x="410" y="437" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">gilt für die ganze Durchführung.</text>
+  <text x="410" y="458" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">«Katalog-Priorität bei Sortierung» ¹</text>
+
+  <!-- 4 Formulare für Buchungsaufträge (optional) -->
+  <rect x="24" y="316" width="344" height="168" rx="10" fill="#FFFFFF" stroke="#126365" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <rect x="284" y="305" width="72" height="22" rx="11" fill="#FFFFFF" stroke="#916926" stroke-width="1.2"/>
+  <text x="320" y="320" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="12" fill="#916926">optional</text>
+  <text x="42" y="346" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#126365">4  Formulare für Buchungsaufträge</text>
+  <text x="42" y="374" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">Erst in der Durchführung</text>
+  <text x="42" y="395" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">«Formular hinzufügen», dann im Angebot</text>
+  <text x="42" y="416" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">den Schalter «Verwenden» einschalten.</text>
+  <text x="42" y="437" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">Jedes verwendete Formular wird beim</text>
+  <text x="42" y="458" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">Buchen ein eigener Schritt.</text>
+
+  <!-- Ergebnis -->
+  <rect x="24" y="516" width="712" height="72" rx="10" fill="#B2CF42"/>
+  <text x="42" y="546" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#2D2926">Angebot im Katalog sichtbar und buchbar</text>
+  <text x="42" y="570" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">solange die Bedingung unter «Verfügbar wenn» erfüllt ist.</text>
+
+  <!-- Pfeile -->
+  <path d="M368 184 L390 184" stroke="#0F5456" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M564 276 L564 314" stroke="#0F5456" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M392 400 L370 400" stroke="#0F5456" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M196 484 L196 514" stroke="#0F5456" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+
+  <text x="24" y="618" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">¹ Nur sichtbar, wenn in der Administration «Sortierung nach Priorität» eingeschaltet ist.</text>
+  <text x="24" y="638" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">² Nur, wenn in der Administration «Web-Katalog» eingeschaltet ist.</text>
+</svg>

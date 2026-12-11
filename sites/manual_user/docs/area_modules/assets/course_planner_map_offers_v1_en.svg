@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 660" width="760" height="660" role="img" aria-label="Offering in the catalog: from the offer in the Catalog tab of an implementation via the settings and the booking order forms to the visibility in the catalog">
+  <title>Offering in the catalog</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0F5456"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="660" fill="#FFFFFF"/>
+
+  <text x="24" y="40" font-family="'Roboto', sans-serif" font-size="20" font-weight="700" fill="#342C24">Offering in the catalog</text>
+  <text x="24" y="66" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Course Planner &gt; Implementations &gt; "Implementation" &gt; Tab "Catalog" &gt; Offers</text>
+
+  <!-- 1 Add offer -->
+  <rect x="24" y="92" width="344" height="184" rx="10" fill="#126365"/>
+  <text x="42" y="122" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">1  Add offer</text>
+  <text x="42" y="150" font-family="'Roboto', sans-serif" font-size="13.5" fill="#FFFFFF">In the "Offers" subsection, click the</text>
+  <text x="42" y="171" font-family="'Roboto', sans-serif" font-size="13.5" fill="#FFFFFF">"Add offer" button and choose the</text>
+  <text x="42" y="192" font-family="'Roboto', sans-serif" font-size="13.5" fill="#FFFFFF">offer type, for example</text>
+  <text x="42" y="213" font-family="'Roboto', sans-serif" font-size="13.5" fill="#FFFFFF">"Freely available", "Access code"</text>
+  <text x="42" y="234" font-family="'Roboto', sans-serif" font-size="13.5" fill="#FFFFFF">or "Invoice".</text>
+
+  <!-- 2 Section Catalog in the offer -->
+  <rect x="392" y="92" width="344" height="184" rx="10" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="410" y="122" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#126365">2  Section "Catalog" in the offer</text>
+  <text x="410" y="150" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">"Published in":</text>
+  <text x="410" y="171" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">"Internal catalog", "External catalog" ²</text>
+  <text x="410" y="192" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">"Released for": organisations</text>
+  <text x="410" y="213" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">"Available if": implementation status</text>
+  <text x="410" y="234" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">"Provisional" and "Confirmed" or</text>
+  <text x="410" y="255" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">"Custom condition"</text>
+
+  <!-- 3 Settings -->
+  <rect x="392" y="316" width="344" height="168" rx="10" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="410" y="346" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#126365">3  Settings</text>
+  <text x="410" y="374" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">"Booking":</text>
+  <text x="410" y="395" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">"Allowed without booking order" or</text>
+  <text x="410" y="416" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">"Requires booking order",</text>
+  <text x="410" y="437" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">applies to the whole implementation.</text>
+  <text x="410" y="458" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">"Catalog priority when sorting" ¹</text>
+
+  <!-- 4 Booking order forms (optional) -->
+  <rect x="24" y="316" width="344" height="168" rx="10" fill="#FFFFFF" stroke="#126365" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <rect x="284" y="305" width="72" height="22" rx="11" fill="#FFFFFF" stroke="#916926" stroke-width="1.2"/>
+  <text x="320" y="320" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="12" fill="#916926">optional</text>
+  <text x="42" y="346" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#126365">4  Booking order forms</text>
+  <text x="42" y="374" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">First in the implementation</text>
+  <text x="42" y="395" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">"Add form", then in the offer</text>
+  <text x="42" y="416" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">switch on the "Use" toggle.</text>
+  <text x="42" y="437" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">Every form used becomes a separate</text>
+  <text x="42" y="458" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">step when booking.</text>
+
+  <!-- Result -->
+  <rect x="24" y="516" width="712" height="72" rx="10" fill="#B2CF42"/>
+  <text x="42" y="546" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#2D2926">Offer visible and bookable in the catalog</text>
+  <text x="42" y="570" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">as long as the condition under "Available if" is met.</text>
+
+  <!-- Arrows -->
+  <path d="M368 184 L390 184" stroke="#0F5456" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M564 276 L564 314" stroke="#0F5456" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M392 400 L370 400" stroke="#0F5456" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M196 484 L196 514" stroke="#0F5456" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+
+  <text x="24" y="618" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">¹ Only visible if "Sorting by priority" is switched on in the administration.</text>
+  <text x="24" y="638" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">² Only if "Web catalog" is switched on in the administration.</text>
+</svg>

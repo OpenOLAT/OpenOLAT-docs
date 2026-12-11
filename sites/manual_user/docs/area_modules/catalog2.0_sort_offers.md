@@ -164,7 +164,7 @@ You set the priority with the offer, in the "Settings" section below the overvie
 **In the Course Planner:**<br>
 `Course Planner > Implementations > "your implementation" > Tab Catalog > Offers > Section "Settings" > Row "Catalog priority when sorting" > Button "Edit"`
 
-For an implementation, the section also contains the "Booking" setting, which is described in the [manual page on implementations](Course_Planner_Implementations.md#tab_catalog_settings).
+For an implementation, the section also contains the "Booking" setting, which is described in the [manual page on implementations](Course_Planner_Implementations/Catalog.md#tab_catalog_settings).
 
 Example Course Planner:
 
@@ -204,7 +204,7 @@ As a priority, you can select a preset boost value or enter your own boost value
 [How do I present my courses in the OpenOlat catalog? >](../../manual_how-to/catalog/catalog.md)<br>
 [Module Catalog >](../../manual_admin/administration/Modules_Catalog_2.0.md)<br>
 [Module Time periods >](../../manual_admin/administration/Modules_Time_Period.md)<br>
-[Course Planner: Implementations >](Course_Planner_Implementations.md)<br>
+[Implementations: Catalog >](Course_Planner_Implementations/Catalog.md)<br>
 [Working with tables >](../basic_concepts/Table_Concept.md)
 
 **Further reading**<br>

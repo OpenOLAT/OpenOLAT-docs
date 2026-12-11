@@ -85,7 +85,7 @@ Hier legen Sie fest, welche Abschnitte die Infoseite einer neuen Durchführung z
 #### Als Dozent:innen angezeigte Mitglieder {: #default_taught_by}
 
 Hier legen Sie fest, welche Rollen eine neue Durchführung im Abschnitt "Lernen Sie Ihre Dozent:innen kennen" zeigt: "Dozierende der Termine", "Betreuer:innen" oder "Kursbesitzer:innen". Dieselben Rollen sind vorgewählt, wenn jemand an einer bestehenden Durchführung "Lernen Sie Ihre Dozent:innen kennen" neu auswählt. Ab Werk sind "Dozierende der Termine" und "Betreuer:innen" gewählt.<br>
-Wie die Anzeigeeinstellungen einer einzelnen Durchführung geändert werden, beschreibt [Course Planner: Durchführungen](../../manual_user/area_modules/Course_Planner_Implementations.de.md#tab_settings_infos).
+Wie die Anzeigeeinstellungen einer einzelnen Durchführung geändert werden, beschreibt [Course Planner: Durchführungen](../../manual_user/area_modules/Course_Planner_Implementations/Settings/Infos.de.md#tab_settings_infos).
 
 !!! info "Standardwerte für die Infoseite wirken nur auf neue Durchführungen"
 
@@ -213,7 +213,7 @@ Bei einem bestehenden Typ bestimmen Sie hier, unter welchen Typen er eingesetzt 
 
 ### Automatisierungsregeln je Elementtyp [:octicons-tag-16:{ title="ab Release 21.0 (OO-9452)" }](https://track.frentix.com/issue/OO-9452){:target="_blank"} {: #automation_rules}
 
-Für jeden Elementtyp lassen sich Automatisierungsregeln hinterlegen. Diese Regeln gelten als Vorlage für alle Elemente dieses Typs: Elemente können die Vorlage übernehmen oder individuell überschreiben (siehe [Automatisierung in den Einstellungen einer Durchführung](../../manual_user/area_modules/Course_Planner_Implementations.de.md#tab_settings_automation)).
+Für jeden Elementtyp lassen sich Automatisierungsregeln hinterlegen. Diese Regeln gelten als Vorlage für alle Elemente dieses Typs: Elemente können die Vorlage übernehmen oder individuell überschreiben (siehe [Automatisierung in den Einstellungen einer Durchführung](../../manual_user/area_modules/Course_Planner_Implementations/Settings/Automation.de.md#tab_settings_automation)).
 
 **Automatisierungsregeln konfigurieren**
 
@@ -252,7 +252,8 @@ Wie der Assistent die Datei Schritt für Schritt prüft und was er anlegt oder �
 
 **Auf dieser Seite erwähnt**<br>
 [Course Planner: Übersicht >](../../manual_user/area_modules/Course_Planner/index.de.md)<br>
-[Course Planner: Durchführungen >](../../manual_user/area_modules/Course_Planner_Implementations.de.md)<br>
+[Durchführungen: Einstellungen - Infos >](../../manual_user/area_modules/Course_Planner_Implementations/Settings/Infos.de.md)<br>
+[Durchführungen: Einstellungen - Automatisierung >](../../manual_user/area_modules/Course_Planner_Implementations/Settings/Automation.de.md)<br>
 [Modul Kurs >](Modules_Course.de.md)<br>
 [Reports: Buchungsaufträge >](../../manual_user/area_modules/Reports_BookingOrders.de.md)<br>
 [Modul Termine / Absenzen >](Modules_Events_and_Absences.de.md)<br>

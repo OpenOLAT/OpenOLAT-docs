@@ -90,7 +90,7 @@ Place of use | Purpose
 [Peer review in the task](../Course_Element_Task/Task_Peer_Review.md#peer_review_rubric) | Participants of a task assess each other's submissions with a rubric form.
 [Portfolio 2.0 template](../Forms_in_the_ePortfolio_template.md) | Participants reflect on their work or assess their own performance in an assignment of the template.
 [Data collection in quality management](../../area_modules/Quality_Management_Data_Collections.md) | Quality managers and administrators survey a defined group of people within a defined period, for example on the quality of courses; quality management analyses the answers.
-[Booking orders in the Course Planner](../../area_modules/Course_Planner_Implementations.md#booking_order_forms) [:octicons-tag-16:{ title="from Release 21.1 (OO-9724)" }](https://track.frentix.com/issue/OO-9724){:target="_blank"} | When an offer is booked, a form collects additional information, for example dietary requirements or prior knowledge.
+[Booking orders in the Course Planner](../../area_modules/Course_Planner_Implementations/Catalog.md#booking_order_forms) [:octicons-tag-16:{ title="from Release 21.1 (OO-9724)" }](https://track.frentix.com/issue/OO-9724){:target="_blank"} | When an offer is booked, a form collects additional information, for example dietary requirements or prior knowledge.
 
 ## Further information {: #further_information}
 

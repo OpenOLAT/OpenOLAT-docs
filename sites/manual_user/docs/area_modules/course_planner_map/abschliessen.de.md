@@ -25,6 +25,8 @@ Der Status steuert Automatisierungsregeln (Aktion bei Statuswechsel) sowie den Z
 
 [Course Planner: Übersicht >](../Course_Planner/index.de.md)<br>
 [Course Planner: Anwendungsmap >](../course_planner_map/index.de.md)<br>
-[Course Planner: Durchführungen >](../Course_Planner_Implementations.de.md)<br>
+[Course Planner: Durchführungen >](../Course_Planner_Implementations/index.de.md)<br>
 [Course Planner: Produkte >](../Course_Planner_Products.de.md)<br>
 [Modul Course Planner >](../../../manual_admin/administration/Modules_Course_Planner.de.md)
+
+[Zum Seitenanfang ^](#finish_implementation)

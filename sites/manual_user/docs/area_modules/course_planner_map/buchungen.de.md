@@ -9,6 +9,8 @@ Buchungsaufträge laufen direkt an der Durchführung auf: bestätigen, storniere
 
 Buchungsaufträge einer Durchführung im Tab «Katalog» im Teilbereich «Buchungsaufträge» einsehen. Auswertungen als Excel über den Bereich «Reports» erzeugen.
 
+![Buchen im Katalog, optional mit Formularen, führt gleichzeitig zur Mitgliedschaft (Standard oder mit Bestätigung) und zum Buchungsauftrag mit seinen Status bis Bezahlt, Storniert oder Ausgebucht](../assets/course_planner_map_bookings_v1_de.svg){ class="shadow lightbox" title="Ablauf: was eine Buchung auslöst" }
+
 ## Vorbedingungen
 
 Ein Angebot mit Buchungsmöglichkeit im Katalog muss vorhanden sein.
@@ -26,6 +28,8 @@ Buchungsaufträge entstehen aus Katalogbuchungen; der Angebotstyp «Rechnung» l
 [Course Planner: Übersicht >](../Course_Planner/index.de.md)<br>
 [Course Planner: Anwendungsmap >](../course_planner_map/index.de.md)<br>
 [Reports: Buchungsaufträge >](../Reports_BookingOrders.de.md)<br>
-[Course Planner: Durchführungen >](../Course_Planner_Implementations.de.md)<br>
+[Durchführungen: Katalog >](../Course_Planner_Implementations/Catalog.de.md)<br>
 [Katalog 2.0 - Angebote >](../catalog2.0_angebote.de.md)<br>
 [Course Planner: Reports >](../Course_Planner_Reports/index.de.md)
+
+[Zum Seitenanfang ^](#bookings)

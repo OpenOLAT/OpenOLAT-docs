@@ -66,7 +66,7 @@ Wenn Sie die **Rolle Kursplaner:in** besitzen, finden Sie den Course Planner als
 
 ## Schritt 1: Produkt erstellen  {: #create_product}
 
-Wir unterscheiden ein [Produkt](../../manual_user/area_modules/Course_Planner_Products.de.md#create_product) (z.B. einen Kurs, der mehrfach angeboten werden kann) von einer [Durchführung](../../manual_user/area_modules/Course_Planner_Implementations.de.md).
+Wir unterscheiden ein [Produkt](../../manual_user/area_modules/Course_Planner_Products.de.md#create_product) (z.B. einen Kurs, der mehrfach angeboten werden kann) von einer [Durchführung](../../manual_user/area_modules/Course_Planner_Implementations/index.de.md).
 
 Beispiel:<br>
 - Als Produkt wird ein Sprachkurs "Spanisch für Anfänger" erstellt und geplant.
@@ -254,7 +254,7 @@ Sie können bereits in der Planungsphase einen Kurs im Katalog anbieten und z.B.
 
 ![Im Tab Katalog einer Durchführung öffnen Sie den Bereich Angebote und legen mit dem Button Angebot hinzufügen ein Angebot an, das Menü daneben listet die verfügbaren Angebotsarten](assets/course_planner_courses_implementation_catalog_v2_de.png){ class="shadow lightbox" title="Tab Katalog einer Durchführung · 2026.10.09" }
 
-Im selben Tab legen Sie unter "Einstellungen" mit "Buchung" fest, ob Sie Teilnehmer:innen auch ohne Angebot aufnehmen können ("Ohne Buchungsauftrag zulässig") oder ob jede Aufnahme über ein Angebot läuft ("Buchungsauftrag erforderlich"). [Einstellungen im Tab Katalog >](../../manual_user/area_modules/Course_Planner_Implementations.de.md#tab_catalog_settings)
+Im selben Tab legen Sie unter "Einstellungen" mit "Buchung" fest, ob Sie Teilnehmer:innen auch ohne Angebot aufnehmen können ("Ohne Buchungsauftrag zulässig") oder ob jede Aufnahme über ein Angebot läuft ("Buchungsauftrag erforderlich"). [Einstellungen im Tab Katalog >](../../manual_user/area_modules/Course_Planner_Implementations/Catalog.de.md#tab_catalog_settings)
 
 
 [Zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
@@ -425,7 +425,7 @@ Den Unter-Tab gibt es nur, wenn der Elementtyp der Durchführung unter "Verwendu
 Unter "Konfiguration" wählen Sie, ob die Durchführung die Regeln ihres Elementtyps übernimmt oder ob Sie sie mit "Überschreiben" eigens festlegen. Die Regeln im Kontext "Inhalt" bestimmen, wann der Kurs aus dem Kurstemplate instanziiert wird und wann sich sein Kursstatus automatisch ändert. Die Regeln im Kontext "Durchführung" ändern den Status der Durchführung selbst, etwa auf "Bestätigt" vor dem Beginn oder auf "Beendet" zum Ende des Durchführungszeitraums.
 
 Mehr zur Automatisierung finden Sie im Benutzerhandbuch unter:<br>
-[Course Planner: Durchführungen >](../../manual_user/area_modules/Course_Planner_Implementations.de.md#tab_settings_automation)
+[Durchführungen: Einstellungen - Automatisierung >](../../manual_user/area_modules/Course_Planner_Implementations/Settings/Automation.de.md#tab_settings_automation)
 
 
 [Zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
@@ -440,7 +440,7 @@ Mehr zur Automatisierung finden Sie im Benutzerhandbuch unter:<br>
 [Basiskonzepte >](../../manual_user/basic_concepts/index.de.md)<br>
 [Wie kann ich mit dem Course Planner ein Produkt aus mehreren Kursen planen und durchführen? >](../course_planner_curriculum/course_planner_curriculum.de.md)<br>
 [Course Planner: Produkte >](../../manual_user/area_modules/Course_Planner_Products.de.md)<br>
-[Course Planner: Durchführungen >](../../manual_user/area_modules/Course_Planner_Implementations.de.md)<br>
+[Course Planner: Durchführungen >](../../manual_user/area_modules/Course_Planner_Implementations/index.de.md)<br>
 [Modul Course Planner >](../../manual_admin/administration/Modules_Course_Planner.de.md)<br>
 [Course Planner: Termine >](../../manual_user/area_modules/Course_Planner_Events.de.md)<br>
 [Katalog 2.0 - Angebote >](../../manual_user/area_modules/catalog2.0_angebote.de.md)<br>

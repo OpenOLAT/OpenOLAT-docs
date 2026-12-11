@@ -26,7 +26,7 @@ Up to Release 21.1, the two scopes "As coach" and "As owner" stood in place of t
 In the scope "Courses", OpenOlat brings together the courses from three roles in one list:
 
 * **Owner**: courses you own, in every status from "Preparation" to "Finished".
-* **Master coach** [:octicons-tag-16:{ title="from Release 21.2 (OO-9111)" }](https://track.frentix.com/issue/OO-9111){:target="_blank"}: courses of Course Planner [implementations](Course_Planner_Implementations.md) in which you are master coach, in the status "Access for coach", "Published" and "Finished". This role only exists if the Course Planner is switched on.
+* **Master coach** [:octicons-tag-16:{ title="from Release 21.2 (OO-9111)" }](https://track.frentix.com/issue/OO-9111){:target="_blank"}: courses of Course Planner [implementations](Course_Planner_Implementations/index.md) in which you are master coach, in the status "Access for coach", "Published" and "Finished". This role only exists if the Course Planner is switched on.
 * **Coach**: courses in which you are coach, in the status "Access for coach", "Published" and "Finished".
 
 Each course appears only once in the list. If you have several of these roles in a course, the first one in the order owner, master coach, coach applies. This role also determines whom the numbers of the row count. In courses you own, the columns count all participants of the course. In courses in which you are master coach or coach, they only count the participants you coach in this role: if, for example, you only coach one group of the course, only its participants count. The column "Participants" can therefore show fewer people than are enrolled in the course.
@@ -148,7 +148,7 @@ In the scope "Other resources", the list shows no participant, progress and cert
 [Coaching - Overview >](Coaching/index.md)<br>
 [Function concept courses and learning resources >](../learningresources/General_Functions_Concept.md)<br>
 [Coaching - Who sees what? >](Coaching/Who_Sees_What.md)<br>
-[Course Planner: Implementations >](Course_Planner_Implementations.md)<br>
+[Course Planner: Implementations >](Course_Planner_Implementations/index.md)<br>
 [Authoring - Overview >](Authoring/index.md)<br>
 [Module Course >](../../manual_admin/administration/Modules_Course.md)<br>
 [Module Time periods >](../../manual_admin/administration/Modules_Time_Period.md)<br>

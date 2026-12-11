@@ -109,7 +109,7 @@ The installation is running. Now the things that did not matter at the start pay
 
 - **Catalog:** [Launcher](../administration/Modules_Catalog_2.0.md), [Web catalog](../../manual_user/area_modules/catalog2.0_web.md). More on the page [Catalog 2.0: Overview](../../manual_user/area_modules/catalog2.0/index.md).
 - **Rooms:** [Building](../administration/Modules_Rooms.md), [Room scheduling](../../manual_user/area_modules/Course_Planner_Rooms.md).
-- **Course Planner:** [Product](../../manual_user/area_modules/Course_Planner_Products.md), [Element type](../administration/Modules_Course_Planner.md), [Course template](../../manual_user/area_modules/Course_Planner_Implementations.md), [Reports](../../manual_user/area_modules/Course_Planner_Reports/index.md) and more. More on the page [Module Course Planner](../administration/Modules_Course_Planner.md).
+- **Course Planner:** [Product](../../manual_user/area_modules/Course_Planner_Products.md), [Element type](../administration/Modules_Course_Planner.md), [Course template](../../manual_user/area_modules/Course_Planner_Implementations/Content.md#content_course_templates), [Reports](../../manual_user/area_modules/Course_Planner_Reports/index.md) and more. More on the page [Module Course Planner](../administration/Modules_Course_Planner.md).
 
 ## Further information {: #further_information}
 
@@ -123,7 +123,7 @@ The installation is running. Now the things that did not matter at the start pay
 [Module Catalog >](../administration/Modules_Catalog_2.0.md)<br>
 [Externally available catalog >](../../manual_user/area_modules/catalog2.0_web.md)<br>
 [Course Planner: Products >](../../manual_user/area_modules/Course_Planner_Products.md)<br>
-[Course Planner: Implementations >](../../manual_user/area_modules/Course_Planner_Implementations.md)<br>
+[Implementations: Content >](../../manual_user/area_modules/Course_Planner_Implementations/Content.md)<br>
 [Course Planner: Reports >](../../manual_user/area_modules/Course_Planner_Reports/index.md)
 
 **Further reading**<br>

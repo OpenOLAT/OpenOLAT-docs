@@ -109,7 +109,7 @@ Die Installation läuft. Jetzt lohnt sich, was am Anfang noch nicht wichtig war:
 
 - **Katalog:** [Launcher](../administration/Modules_Catalog_2.0.de.md), [Web-Katalog](../../manual_user/area_modules/catalog2.0_web.de.md). Mehr dazu auf der Seite [Katalog 2.0: Übersicht](../../manual_user/area_modules/catalog2.0/index.de.md).
 - **Räume:** [Gebäude](../administration/Modules_Rooms.de.md), [Raumplanung](../../manual_user/area_modules/Course_Planner_Rooms.de.md).
-- **Course Planner:** [Produkt](../../manual_user/area_modules/Course_Planner_Products.de.md), [Elementtyp](../administration/Modules_Course_Planner.de.md), [Kurstemplate](../../manual_user/area_modules/Course_Planner_Implementations.de.md), [Reports](../../manual_user/area_modules/Course_Planner_Reports/index.de.md) und weitere. Mehr dazu auf der Seite [Modul Course Planner](../administration/Modules_Course_Planner.de.md).
+- **Course Planner:** [Produkt](../../manual_user/area_modules/Course_Planner_Products.de.md), [Elementtyp](../administration/Modules_Course_Planner.de.md), [Kurstemplate](../../manual_user/area_modules/Course_Planner_Implementations/Content.de.md#content_course_templates), [Reports](../../manual_user/area_modules/Course_Planner_Reports/index.de.md) und weitere. Mehr dazu auf der Seite [Modul Course Planner](../administration/Modules_Course_Planner.de.md).
 
 ## Weiterführende Informationen {: #further_information}
 
@@ -123,7 +123,7 @@ Die Installation läuft. Jetzt lohnt sich, was am Anfang noch nicht wichtig war:
 [Modul Katalog >](../administration/Modules_Catalog_2.0.de.md)<br>
 [Extern verfügbarer Katalog >](../../manual_user/area_modules/catalog2.0_web.de.md)<br>
 [Course Planner: Produkte >](../../manual_user/area_modules/Course_Planner_Products.de.md)<br>
-[Course Planner: Durchführungen >](../../manual_user/area_modules/Course_Planner_Implementations.de.md)<br>
+[Durchführungen: Kursinhalt >](../../manual_user/area_modules/Course_Planner_Implementations/Content.de.md)<br>
 [Course Planner: Reports >](../../manual_user/area_modules/Course_Planner_Reports/index.de.md)
 
 **Weiterführend**<br>

@@ -40,7 +40,7 @@ You decide on a pending membership in two ways: for all your people in one list 
 
     If someone adds the person in the Course Planner with "Without booking order" and selects the option "With confirmation" in the step "Membership", the membership is pending. However, it appears in Coaching neither in the notice nor in the list, because there is no booking order for it.
 
-    More about that: [Confirmation of the membership in the Course Planner >](Course_Planner_Implementations.md#confirm_membership)
+    More about that: [Confirmation of the membership in the Course Planner >](Course_Planner_Implementations/Members.md#confirm_membership)
 
 ### All people: via the button "Pending memberships" [:octicons-tag-16:{ title="from Release 20.2 (OO-8894)" }](https://track.frentix.com/issue/OO-8894){:target="_blank"} {: #pending_memberships_list}
 
@@ -89,7 +89,7 @@ After the decision, the row disappears from the list, and OpenOlat confirms it w
 [Coaching - Who sees what? >](Coaching/Who_Sees_What.md)<br>
 [Module Organisations >](../../manual_admin/administration/Modules_Organisations.md)<br>
 [Module Role user to user >](../../manual_admin/administration/Modules_Role_User_To_User.md)<br>
-[Course Planner: Implementations >](Course_Planner_Implementations.md)<br>
+[Course Planner: Implementations >](Course_Planner_Implementations/index.md)<br>
 [Coaching - People: Person detail view >](Coaching_People/Person_Detail_View.md)
 
 **Further reading**<br>

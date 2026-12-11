@@ -191,7 +191,7 @@ Each account in the "Users" sheet needs at least one row in the "Memberships" sh
 [Module Course Planner >](../../manual_admin/administration/Modules_Course_Planner.md)<br>
 [Email Settings >](../../manual_admin/administration/E-Mail_Settings.md)<br>
 [Password and Authentication >](../../manual_admin/administration/Login_Password_and_Authentication.md)<br>
-[Course Planner: Implementations >](Course_Planner_Implementations.md)<br>
+[Course Planner: Implementations >](Course_Planner_Implementations/index.md)<br>
 [Import templates >](../basic_concepts/Import_Templates.md)
 
 [To the top of the page ^](#import_export_reference)

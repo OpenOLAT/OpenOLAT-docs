@@ -71,7 +71,7 @@ Das Bild am Seitenanfang zeigt die Statuskreise und den aufgeklappten Detailbere
 
 ## Wer ein To-do bearbeiten darf
 
-Bearbeitungsrechte haben die Person, die das To-do erstellt hat, die zugewiesene und die delegierte Person. Welche Rollen darüber hinaus bearbeiten dürfen, legt das Modul fest: im [Projekt](../area_modules/Project_Todos.de.md) die Projektleitung. Im [Course Planner](../area_modules/Course_Planner_Todos.de.md#todo_permissions) bearbeiten Administrator:innen, Kursplaner:innen, Produktbesitzer:innen und Elementbesitzer:innen die To-dos; zugewiesene und delegierte Personen ändern dort nur den Status.
+Bearbeitungsrechte haben die Person, die das To-do erstellt hat, die zugewiesene und die delegierte Person. Welche Rollen darüber hinaus bearbeiten dürfen, legt das Modul fest: im [Projekt](../area_modules/Project_Todos.de.md) die Projektleitung. Im [Course Planner](../area_modules/Course_Planner_Implementations/Todos.de.md#todo_permissions) bearbeiten Administrator:innen, Kursplaner:innen, Produktbesitzer:innen und Elementbesitzer:innen die To-dos; zugewiesene und delegierte Personen ändern dort nur den Status.
 
 To-dos löschen Sie dort, wo sie erstellt wurden. In der persönlichen To-do-Liste löschen Sie Ihre persönlichen To-dos und die To-dos, bei denen das Modul der zugewiesenen Person das Löschen erlaubt.
 
@@ -87,7 +87,7 @@ Im Course Planner, im Projekt, im Qualitätsmanagement und bei persönlichen To-
 
 Im Course Planner fasst OpenOlat die Zuweisungen eines Vorgangs zusammen. Weist eine Kopie mit «Element kopieren» oder die Sammelaktion «To-dos erstellen» derselben Person mehrere To-dos zu, erhält sie eine einzige E-Mail «Neue To-dos». Diese nennt die Anzahl der To-dos und führt je To-do eine Zeile mit Titel und Link. Bei mehr als 20 To-dos zeigt sie die ersten 20 und darunter die Zeile «… und N weitere», wobei N für die Zahl der übrigen To-dos steht. Erhält eine Person aus dem Vorgang nur ein To-do, kommt die E-Mail «Neues To-do». OpenOlat verschickt die E-Mails erst, wenn der Vorgang abgeschlossen ist. [:octicons-tag-16:{ title="ab Release 21.1 (OO-9731)" }](https://track.frentix.com/issue/OO-9731){:target="_blank"}
 
-Eine Einstellung, die E-Mails zu To-dos abschaltet, gibt es nicht. Beim Kopieren einer Durchführung entstehen keine E-Mails, wenn Sie bei «To-dos» die Option «Nur To-dos» oder «Nicht kopieren» wählen: [To-dos beim Kopieren übernehmen](../area_modules/Course_Planner_Implementations.de.md#copy_todos)
+Eine Einstellung, die E-Mails zu To-dos abschaltet, gibt es nicht. Beim Kopieren einer Durchführung entstehen keine E-Mails, wenn Sie bei «To-dos» die Option «Nur To-dos» oder «Nicht kopieren» wählen: [To-dos beim Kopieren übernehmen](../area_modules/Course_Planner_Implementations/Copy.de.md#copy_todos)
 
 [Zum Seitenanfang ^](#to_dos_basics)
 
@@ -103,7 +103,7 @@ Eine Einstellung, die E-Mails zu To-dos abschaltet, gibt es nicht. Beim Kopieren
 [Kursbaustein "Aufgabe" >](../learningresources/Course_Element_Task/index.de.md)<br>
 [Course Planner: To-dos >](../area_modules/Course_Planner_Todos.de.md)<br>
 [Qualitätsmanagement: Massnahmen (To-dos) >](../area_modules/Quality_Management_To-dos.de.md)<br>
-[Course Planner: Durchführungen >](../area_modules/Course_Planner_Implementations.de.md)
+[Durchführungen: Element kopieren >](../area_modules/Course_Planner_Implementations/Copy.de.md)
 
 **Weiterführend**<br>
 [Modul To-do (Administrationshandbuch) >](../../manual_admin/administration/Modules_ToDo.de.md)<br>

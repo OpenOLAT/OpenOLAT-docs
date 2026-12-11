@@ -13,7 +13,7 @@ Als Klassenlehrer:in, Betreuer:in oder Kursbesitzer:in einer Durchführung könn
 Bildungsprodukte entstehen im [Course Planner](../area_modules/Course_Planner/index.de.md), nicht im Coaching. Kursplaner:innen legen zuerst das [Produkt](../area_modules/Course_Planner_Products.de.md#create_product) an unter:<br>
 `Course Planner > Produkte`
 
-Danach planen sie zu diesem Produkt eine oder mehrere [Durchführungen](../area_modules/Course_Planner_Implementations.de.md).
+Danach planen sie zu diesem Produkt eine oder mehrere [Durchführungen](../area_modules/Course_Planner_Implementations/index.de.md).
 
 Der Course Planner nennt dasselbe Objekt "Produkt", das Coaching nennt es "Bildungsprodukt". Gemeint ist beide Male das Angebot, zu dem die Kurse und die Durchführungen gehören.
 
@@ -30,7 +30,7 @@ Der Button erscheint, wenn beide Bedingungen erfüllt sind:
 * Systemadministrator:innen haben das [Modul Course Planner](../../manual_admin/administration/Modules_Course_Planner.de.md) aktiviert.
 * Sie sind in mindestens einer Durchführung Klassenlehrer:in, Betreuer:in oder Kursbesitzer:in.
 
-Eine Rolle nur im Kurs genügt nicht. Auch eine Durchführung vom Typ [Einzelkurs](../area_modules/Course_Planner_Implementations.de.md#definition) zählt nicht; ihren Kurs finden Sie unter dem Button "Kurse".
+Eine Rolle nur im Kurs genügt nicht. Auch eine Durchführung vom Typ [Einzelkurs](../area_modules/Course_Planner_Implementations/index.de.md#definition) zählt nicht; ihren Kurs finden Sie unter dem Button "Kurse".
 
 Welche Rolle welchen Button der Einstiegsseite öffnet, zeigt die Tabelle im Abschnitt [Wer sieht welchen Button?](../area_modules/Coaching/Who_Sees_What.de.md#visibility). Welche Bedingungen den Zugang zum Coaching insgesamt steuern, zeigt der Abschnitt [Wann ist Coaching verfügbar?](../area_modules/Coaching/Who_Sees_What.de.md#availability).
 
@@ -121,7 +121,7 @@ Wo ein Teil im Tab "In Vorbereitung" landet, hängt davon ab, was in der Zeile s
 **Auf dieser Seite erwähnt**<br>
 [Course Planner: Übersicht >](../../manual_user/area_modules/Course_Planner/index.de.md)<br>
 [Course Planner: Produkte >](../../manual_user/area_modules/Course_Planner_Products.de.md)<br>
-[Course Planner: Durchführungen >](../../manual_user/area_modules/Course_Planner_Implementations.de.md)<br>
+[Course Planner: Durchführungen >](../../manual_user/area_modules/Course_Planner_Implementations/index.de.md)<br>
 [Modul Course Planner >](../../manual_admin/administration/Modules_Course_Planner.de.md)<br>
 [Coaching - Wer sieht was? >](Coaching/Who_Sees_What.de.md)<br>
 [Mit Tabellen arbeiten >](../basic_concepts/Table_Concept.de.md)<br>

@@ -27,6 +27,6 @@ Elementtypen bestimmen, welche Elemente ein Produkt enthalten darf und ihre Hier
 [Course Planner: Anwendungsmap >](../course_planner_map/index.de.md)<br>
 [Modul Course Planner >](../../../manual_admin/administration/Modules_Course_Planner.de.md)<br>
 [Course Planner: Produkte >](../Course_Planner_Products.de.md)<br>
-[Course Planner: Durchführungen >](../Course_Planner_Implementations.de.md)
+[Course Planner: Durchführungen >](../Course_Planner_Implementations/index.de.md)
 
 [Zum Seitenanfang ^](#element_types)

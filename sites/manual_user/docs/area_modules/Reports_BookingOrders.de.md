@@ -72,6 +72,6 @@ Die Spalten zu Kursfortschritt und Absenzen enthält der Report nur, wenn System
 [Modul Course Planner >](../../manual_admin/administration/Modules_Course_Planner.de.md)<br>
 [Angebotsarten >](../learningresources/Offer_Types.de.md)<br>
 [Bezahlungsmodule: Rechnung >](../../manual_admin/administration/Payment_Invoice.de.md)<br>
-[Course Planner: Durchführungen >](Course_Planner_Implementations.de.md)
+[Course Planner: Durchführungen >](Course_Planner_Implementations/index.de.md)
 
 [Zum Seitenanfang ^](#booking_orders_report)

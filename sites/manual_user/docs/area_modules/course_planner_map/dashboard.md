@@ -26,7 +26,7 @@ The widgets (implementations, events, participants, to-dos) bundle key figures a
 [Course Planner: Overview >](../Course_Planner/index.md)<br>
 [Course Planner: Application map >](../course_planner_map/index.md)<br>
 [Course Planner: Dashboard >](../Course_Planner_Dashboard.md)<br>
-[Course Planner: Implementations >](../Course_Planner_Implementations.md)<br>
+[Course Planner: Implementations >](../Course_Planner_Implementations/index.md)<br>
 [Course Planner: To-dos >](../Course_Planner_Todos.md)
 
 [To the top of the page ^](#dashboard)

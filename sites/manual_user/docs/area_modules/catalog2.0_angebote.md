@@ -62,7 +62,7 @@ An offer contains the conditions under which the course or learning resource can
 An offer defines who can book the course or the learning resource under which conditions. A booking with an access code, a free booking or a booking for a fee with PayPal Checkout is possible, provided system administrators have set it up. Access without a booking order or as a guest can also be set up. Booking stands for enrolling, registering or purchasing. You create an offer in the course with the button "Add offer":<br>
 `Course > Administration > Settings > Tab "Share" > Section "Offer" > Button "Add offer"`
 
-For offers of an implementation in the Course Planner, an offer can additionally require forms that are filled in as steps when booking. This is not possible for offers of a course or another learning resource. [Booking order forms >](Course_Planner_Implementations.md#booking_order_forms) [:octicons-tag-16:{ title="from Release 21.1 (OO-9724)" }](https://track.frentix.com/issue/OO-9724){:target="_blank"}
+For offers of an implementation in the Course Planner, an offer can additionally require forms that are filled in as steps when booking. This is not possible for offers of a course or another learning resource. [Booking order forms >](Course_Planner_Implementations/Catalog.md#booking_order_forms) [:octicons-tag-16:{ title="from Release 21.1 (OO-9724)" }](https://track.frentix.com/issue/OO-9724){:target="_blank"}
 
 ![Offer types Without booking, Freely available, Access code and PayPal Checkout, grouped by membership, each with its short description for selection](assets/catalog20_auswahl_art_v2_en.png){ class="shadow lightbox" title="Dialog Add offer · 2026.10.20" }
 
@@ -151,9 +151,9 @@ Each form is a separate step, labelled with its step name. The offer determines 
 
 The booking order is only created with this last click. If you cancel the wizard beforehand with "Cancel" or the close icon, you are not booked, and OpenOlat does not save any answers. If OpenOlat asks with the dialog "Unsaved form data", "Do not save data" closes the wizard and "Back to form" returns you to the step.
 
-If another person books for you, for example with [Book on behalf of](Coaching_People/Line_Managers.md#linemanager_educationmanager_book_participants) in Coaching or when [adding participants](Course_Planner_Implementations.md#add_members) in the Course Planner, this person fills in the forms. The answers belong to your booking order. You see your completed forms under [Booking orders](../personal_menu/Bookings.md) in the dialog "Booking" of the booking order.
+If another person books for you, for example with [Book on behalf of](Coaching_People/Line_Managers.md#linemanager_educationmanager_book_participants) in Coaching or when [adding participants](Course_Planner_Implementations/Members.md#add_members) in the Course Planner, this person fills in the forms. The answers belong to your booking order. You see your completed forms under [Booking orders](../personal_menu/Bookings.md) in the dialog "Booking" of the booking order.
 
-Forms in offers only exist for implementations in the Course Planner, not for offers of individual courses and not for the offer type PayPal Checkout. How to use a form in an offer is described in [Use a form in an offer](Course_Planner_Implementations.md#booking_order_forms_offer).
+Forms in offers only exist for implementations in the Course Planner, not for offers of individual courses and not for the offer type PayPal Checkout. How to use a form in an offer is described in [Use a form in an offer](Course_Planner_Implementations/Catalog.md#booking_order_forms_offer).
 
 [To the top of the page ^](#offers)
 
@@ -214,7 +214,8 @@ A click on the tile in the taxonomy launcher opens the microsite of the subject.
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Course Planner: Implementations >](Course_Planner_Implementations.md)<br>
+[Implementations: Members >](Course_Planner_Implementations/Members.md)<br>
+[Implementations: Catalog >](Course_Planner_Implementations/Catalog.md)<br>
 [Course settings - Tab Share >](../learningresources/Course_Settings_Share/index.md)<br>
 [Module Organisations (administration manual) >](../../manual_admin/administration/Modules_Organisations.md)<br>
 [User management (administration manual) >](../../manual_admin/usermanagement/index.md)<br>

@@ -237,7 +237,7 @@ Einige Elemente unterscheiden sich:
 Sie stellen die Angaben nicht in einem Kurs ein, sondern in den Einstellungen der Durchführung, in den Unter-Tabs "Metadaten", "Infos" und "Durchführung":<br>
 `Course Planner > Durchführungen > "Ihre Durchführung" > Tab "Einstellungen"`
 
-Mehr dazu unter [Course Planner: Durchführungen](../area_modules/Course_Planner_Implementations.de.md#tab_settings).
+Mehr dazu unter [Course Planner: Durchführungen](../area_modules/Course_Planner_Implementations/Settings/index.de.md#tab_settings).
 
 [Zum Seitenanfang ^](#general_functions_info)
 
@@ -314,7 +314,7 @@ Die Angaben zur Verwendung, etwa in welchen Kursen die Lernressource eingebunden
 [Angebotsarten >](Offer_Types.de.md)<br>
 [Persönliche Werkzeuge: Buchungsaufträge >](../personal_menu/Bookings.de.md)<br>
 [Katalog 2.0 - Angebote >](../area_modules/catalog2.0_angebote.de.md)<br>
-[Course Planner: Durchführungen >](../area_modules/Course_Planner_Implementations.de.md)<br>
+[Durchführungen: Einstellungen >](../area_modules/Course_Planner_Implementations/Settings/index.de.md)<br>
 [Angebotskonzepte >](../basic_concepts/Offer_Concepts/index.de.md)<br>
 [Kurseinstellungen - Tab Bewertung >](Course_Settings_Assessment/index.de.md)<br>
 [Toolbar: Mein Kurs >](../learningresources/Toolbar_My_Course.de.md)<br>

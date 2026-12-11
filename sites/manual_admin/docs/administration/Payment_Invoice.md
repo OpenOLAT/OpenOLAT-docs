@@ -26,7 +26,7 @@ The bookings apply to the implementation, not to a course. You can therefore als
 The booking orders of an implementation are in the Course Planner under:<br>
 `Course Planner > Implementations > "your implementation" > Tab Catalog > Booking orders`
 
-With "Export booking orders" you download them as an Excel file. The list and its actions are described in [Course Planner: Implementations](../../manual_user/area_modules/Course_Planner_Implementations.md#tab_catalog_booking_orders).
+With "Export booking orders" you download them as an Excel file. The list and its actions are described in [Course Planner: Implementations](../../manual_user/area_modules/Course_Planner_Implementations/Catalog.md#tab_catalog_booking_orders).
 
 If the [customer number](Modules_Organisations.md#customer_number) is switched on in the Organisations module, the Excel file contains three customer numbers: that of the person, that of the billing address and that of the organisation to which the billing address belongs. This way, your accounting assigns each booking directly to the right account. The file has the same columns as the Booking orders report; all columns are described on the page [Reports: Booking orders](../../manual_user/area_modules/Reports_BookingOrders.md). [:octicons-tag-16:{ title="from Release 21.1 (OO-9736)" }](https://track.frentix.com/issue/OO-9736){:target="_blank"}
 
@@ -42,7 +42,7 @@ If the [customer number](Modules_Organisations.md#customer_number) is switched o
 [Catalog 2.0 - Offers >](../../manual_user/area_modules/catalog2.0_angebote.md)<br>
 [Module Organisations >](Modules_Organisations.md)<br>
 [Offer types >](../../manual_user/learningresources/Offer_Types.md)<br>
-[Course Planner: Implementations >](../../manual_user/area_modules/Course_Planner_Implementations.md)<br>
+[Implementations: Catalog >](../../manual_user/area_modules/Course_Planner_Implementations/Catalog.md)<br>
 [Reports: Booking orders >](../../manual_user/area_modules/Reports_BookingOrders.md)
 
 [To the top of the page ^](#invoice)

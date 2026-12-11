@@ -90,7 +90,7 @@ Einsatzort | Wozu
 [Peer-Review in der Aufgabe](../Course_Element_Task/Task_Peer_Review.de.md#peer_review_rubric) | Teilnehmende einer Aufgabe beurteilen ihre Abgaben gegenseitig mit einem Rubrik-Formular.
 [Portfolio 2.0 Vorlage](../Forms_in_the_ePortfolio_template.de.md) | Teilnehmende reflektieren in einer Aufgabe der Vorlage ihre Arbeit oder schätzen ihre Leistung ein.
 [Datenerhebung im Qualitätsmanagement](../../area_modules/Quality_Management_Data_Collections.de.md) | Qualitätsverwalter:innen und Administrator:innen befragen einen festgelegten Personenkreis in einem festgelegten Zeitraum, etwa zur Qualität von Kursen; die Antworten wertet das Qualitätsmanagement aus.
-[Buchungsaufträge im Course Planner](../../area_modules/Course_Planner_Implementations.de.md#booking_order_forms) [:octicons-tag-16:{ title="ab Release 21.1 (OO-9724)" }](https://track.frentix.com/issue/OO-9724){:target="_blank"} | Beim Buchen eines Angebots holt ein Formular zusätzliche Angaben ein, etwa Essenswünsche oder Vorkenntnisse.
+[Buchungsaufträge im Course Planner](../../area_modules/Course_Planner_Implementations/Catalog.de.md#booking_order_forms) [:octicons-tag-16:{ title="ab Release 21.1 (OO-9724)" }](https://track.frentix.com/issue/OO-9724){:target="_blank"} | Beim Buchen eines Angebots holt ein Formular zusätzliche Angaben ein, etwa Essenswünsche oder Vorkenntnisse.
 
 ## Weiterführende Informationen {: #further_information}
 

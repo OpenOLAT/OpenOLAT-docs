@@ -32,7 +32,7 @@ Die Einstiegsseite zeigt Ihnen die Buttons und Widgets, die zu Ihren Rollen pass
 
 Die Rollen, die einen Button öffnen, stammen aus vier Familien:
 
-* **Kursrollen**: Sie sind Besitzer:in oder Betreuer:in eines Kurses oder einer anderen Lernressource. Als Betreuer:in zählen Sie auch, wenn Sie den Kurs über eine Gruppe oder eine [Durchführung](../Course_Planner_Implementations.de.md#definition) betreuen. Besitzer:innen zählen in jedem Status von "Vorbereitung" bis "Beendet", Betreuer:innen ab "Freigabe Betreuer:innen" bis "Beendet".
+* **Kursrollen**: Sie sind Besitzer:in oder Betreuer:in eines Kurses oder einer anderen Lernressource. Als Betreuer:in zählen Sie auch, wenn Sie den Kurs über eine Gruppe oder eine [Durchführung](../Course_Planner_Implementations/index.de.md#definition) betreuen. Besitzer:innen zählen in jedem Status von "Vorbereitung" bis "Beendet", Betreuer:innen ab "Freigabe Betreuer:innen" bis "Beendet".
 * **Rollen im Course Planner**: Sie sind Klassenlehrer:in, Betreuer:in oder Kursbesitzer:in einer Durchführung im [Course Planner](../Course_Planner/index.de.md), dem Bereich für die Planung von Bildungsprodukten. Diese Rollen zählen nur, wenn das Modul Course Planner eingeschaltet ist.
 * **Organisationsrollen**: Sie sind [Linienvorgesetzte:r oder Ausbildungsverantwortliche:r](../../basic_concepts/Roles/index.de.md#org), oder Sie haben eine Rolle aus einer [Personenbeziehung](../../basic_concepts/Roles/index.de.md#relations), zum Beispiel als Mentor:in. Dazu gehören auch die administrativen Rollen Administrator:in, Lernressourcenverwalter:in und Principal.
 * **Weitere Rollen**: Sie sind Dozent:in eines Termins, Korrektor:in eines Tests oder Besitzer:in eines Tests mit Korrektur-Workflow.
@@ -68,7 +68,7 @@ Einen fehlenden Button können Sie nicht selbst einblenden. Er erscheint, sobald
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
-[Course Planner: Durchführungen >](../Course_Planner_Implementations.de.md)<br>
+[Course Planner: Durchführungen >](../Course_Planner_Implementations/index.de.md)<br>
 [Course Planner: Übersicht >](../Course_Planner/index.de.md)<br>
 [Rollen und Rechte: Welche Rollen gibt es? >](../../basic_concepts/Roles/index.de.md)<br>
 [Coaching - Personen >](../Coaching_People/index.de.md)<br>

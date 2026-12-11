@@ -242,7 +242,7 @@ At the top, the "Configuration overview" summarizes what you set in steps 3 to 5
 [Course Planner: Certification programs >](../../manual_user/area_modules/Course_Planner_Certification_Programs.md)<br>
 [e-Assessment Administration: Credit points >](../../manual_admin/administration/e-Assessment_Credit_Points.md)<br>
 [Course Settings - Tab Assessment: Certificates and recertification >](../../manual_user/learningresources/Course_Settings_Assessment_Certificate.md)<br>
-[Course Planner: Implementations >](../../manual_user/area_modules/Course_Planner_Implementations.md)<br>
+[Course Planner: Implementations >](../../manual_user/area_modules/Course_Planner_Implementations/index.md)<br>
 [Personal achievements/successes: Certificates >](../../manual_user/personal_menu/Certificates.md)<br>
 [Personal achievements/successes: Credit points >](../../manual_user/personal_menu/Credit_Points.md)
 

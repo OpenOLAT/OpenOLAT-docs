@@ -56,7 +56,7 @@ The column "What to do" is addressed to the persons who manage bookings. As a pa
 
 You set the status "Written off" for an order with the status "Open" with "Write off booking order". OpenOlat asks for confirmation: «Only the booking order will be written off! The participant's membership remains valid.» With "Write off booking order" you confirm; with "Keep booking order" the order stays "Open". Writing off is final: a written-off order no longer has a menu at the end of the row, and the buttons for several selected orders skip it.
 
-The status of the booking order does not tell whether the person is already a member. If the person booked through an offer with the membership "With confirmation", see [Offer concepts: Further conditions for offers](../basic_concepts/Offer_Concepts/Offer_Create.md#further_boundary_conditions), their membership remains pending until someone confirms it, even if the booking order shows "Done" or "Paid". Memberships are confirmed in the Course Planner in the [Tab Members](../area_modules/Course_Planner_Implementations.md#tab_members) or in coaching under [Confirm pending memberships](../area_modules/Coaching_Pending_Memberships.md#linemanager_educationmanager_confirm_membership).
+The status of the booking order does not tell whether the person is already a member. If the person booked through an offer with the membership "With confirmation", see [Offer concepts: Further conditions for offers](../basic_concepts/Offer_Concepts/Offer_Create.md#further_boundary_conditions), their membership remains pending until someone confirms it, even if the booking order shows "Done" or "Paid". Memberships are confirmed in the Course Planner in the [Tab Members](../area_modules/Course_Planner_Implementations/Members.md#tab_members) or in coaching under [Confirm pending memberships](../area_modules/Coaching_Pending_Memberships.md#linemanager_educationmanager_confirm_membership).
 
 ### Tabs and filters {: #order_status_tabs}
 
@@ -79,7 +79,7 @@ The filter "Status" partly names the statuses differently from the column. "In p
 
 ### Change the status manually {: #order_status_change}
 
-OpenOlat sets most statuses itself, when booking or on the response from PayPal. You change the status manually mainly for bookings via "Invoice" in the Course Planner: in the menu at the end of a row or for several selected orders at once, see [Tab Catalog > Booking orders](../area_modules/Course_Planner_Implementations.md#tab_catalog_booking_orders).
+OpenOlat sets most statuses itself, when booking or on the response from PayPal. You change the status manually mainly for bookings via "Invoice" in the Course Planner: in the menu at the end of a row or for several selected orders at once, see [Tab Catalog > Booking orders](../area_modules/Course_Planner_Implementations/Catalog.md#tab_catalog_booking_orders).
 
 Outside the Course Planner there is only one change: in the detail view of a booking order whose payment is still in progress, there is the button «Set as "Paid"». You open the detail view with the plus at the beginning of the row. The menu item "Offer types" and the booking orders of a group show this button. In the members management, OpenOlat shows it to owners, learning resource managers, administrators and persons with the right to manage members; principals see the booking orders there read-only. In a course, payments in progress exist only with "PayPal Checkout", because "Invoice" is reserved for implementations. The system administration, coaching and your own booking orders in the personal menu show the statuses read-only.
 
@@ -96,7 +96,8 @@ Outside the Course Planner there is only one change: in the detail view of a boo
 [Roles and Rights: Which roles are available? >](../basic_concepts/Roles/index.md)<br>
 [Reports: Booking orders >](../area_modules/Reports_BookingOrders.md)<br>
 [PayPal Configuration >](../../manual_admin/administration/Payment_PayPal.md)<br>
-[Course Planner: Implementations >](../area_modules/Course_Planner_Implementations.md)<br>
+[Implementations: Members >](../area_modules/Course_Planner_Implementations/Members.md)<br>
+[Implementations: Catalog >](../area_modules/Course_Planner_Implementations/Catalog.md)<br>
 [Coaching - People >](../area_modules/Coaching_People/index.md)<br>
 [Coaching - Pending memberships >](../area_modules/Coaching_Pending_Memberships.md)<br>
 [Payment modules: Invoice >](../../manual_admin/administration/Payment_Invoice.md)

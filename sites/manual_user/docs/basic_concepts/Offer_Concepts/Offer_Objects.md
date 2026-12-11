@@ -39,14 +39,14 @@ OpenOlat records every booking through an offer as a booking order. The booking 
 
 * **In the Course Planner:** Whoever manages the members of the implementation selects "Pending" above the member list and decides with "Accept" or "Decline", for all persons at once with "Accept all":<br>
 `Course Planner > Implementations > "your implementation" > Tab Members`<br>
-See [Tab Members](../../area_modules/Course_Planner_Implementations.md#tab_members).
+See [Tab Members](../../area_modules/Course_Planner_Implementations/Members.md#tab_members).
 * **In Coaching:** If the payment module Invoice is switched on, line managers and education managers with the rights "View bookings" and "Pending course booking orders" also decide in the detail view of the booking person in the tab "Bookings", see [Confirm pending memberships](../../area_modules/Coaching_Pending_Memberships.md#linemanager_educationmanager_confirm_membership).
 
 With the option "Standard", the membership is active right after the booking.
 
 Whether participants may cancel a booked implementation themselves is defined in the offer, see [Cancellation](Offer_Cancellation.md#offer_cancellation).
 
-If an implementation needs further details at booking, for example dietary requirements or prior knowledge, an offer of the implementation can require forms. The booking person fills them in as steps when booking, and the answers are then available with the booking order. This is only possible for offers of implementations in the Course Planner, not for course offers and not for the offer type PayPal Checkout. [Booking order forms >](../../area_modules/Course_Planner_Implementations.md#booking_order_forms) [:octicons-tag-16:{ title="from Release 21.1 (OO-9724)" }](https://track.frentix.com/issue/OO-9724){:target="_blank"}
+If an implementation needs further details at booking, for example dietary requirements or prior knowledge, an offer of the implementation can require forms. The booking person fills them in as steps when booking, and the answers are then available with the booking order. This is only possible for offers of implementations in the Course Planner, not for course offers and not for the offer type PayPal Checkout. [Booking order forms >](../../area_modules/Course_Planner_Implementations/Catalog.md#booking_order_forms) [:octicons-tag-16:{ title="from Release 21.1 (OO-9724)" }](https://track.frentix.com/issue/OO-9724){:target="_blank"}
 
 With forms, the booking becomes a wizard with several steps, and the booking order is only created in the last step. [Booking with forms as a wizard >](../../area_modules/catalog2.0_angebote.md#offer_booking_wizard) [:octicons-tag-16:{ title="from Release 21.1 (OO-9742)" }](https://track.frentix.com/issue/OO-9742){:target="_blank"}
 
@@ -54,7 +54,7 @@ You create offers for implementations in the Course Planner under:<br>
 `Course Planner > Implementations > "your implementation" > Tab Catalog > Button Offers`<br>
 Which offer types an implementation offers is shown in [Offer types for implementations](Offer_Create.md#offer_types_implementations).
 
-[More about offering implementations in the catalog >](../../area_modules/Course_Planner_Implementations.md#tab_catalog)
+[More about offering implementations in the catalog >](../../area_modules/Course_Planner_Implementations/Catalog.md#tab_catalog)
 
 [To the top of the page ^](#what_is_offered)
 
@@ -95,7 +95,7 @@ Adapt the metadata and description of this course to the learning resource it co
 [Create offers >](Offer_Create.md)<br>
 [Catalog 2.0 - Offers >](../../area_modules/catalog2.0_angebote.md)<br>
 [Payment and credit points >](Offer_Payment.md)<br>
-[Course Planner: Implementations >](../../area_modules/Course_Planner_Implementations.md)<br>
+[Implementations: Members >](../../area_modules/Course_Planner_Implementations/Members.md)<br>
 [Coaching - People >](../../area_modules/Coaching_People/index.md)<br>
 [Coaching - Pending memberships >](../../area_modules/Coaching_Pending_Memberships.md)<br>
 [Cancellation >](Offer_Cancellation.md)<br>

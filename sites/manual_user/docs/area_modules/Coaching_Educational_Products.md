@@ -13,7 +13,7 @@ As a master coach, coach or course owner of an implementation, you may also be r
 Educational products are created in the [Course Planner](../area_modules/Course_Planner/index.md), not in Coaching. Course planners first create the [product](../area_modules/Course_Planner_Products.md#create_product) in:<br>
 `Course Planner > Products`
 
-They then plan one or more [implementations](../area_modules/Course_Planner_Implementations.md) for this product.
+They then plan one or more [implementations](../area_modules/Course_Planner_Implementations/index.md) for this product.
 
 The Course Planner calls this object "product", Coaching calls it "educational product". Both refer to the offering to which the courses and the implementations belong.
 
@@ -30,7 +30,7 @@ The button appears when both conditions are met:
 * System administrators have activated the [Course Planner module](../../manual_admin/administration/Modules_Course_Planner.md).
 * You are a master coach, coach or course owner in at least one implementation.
 
-A role only in the course is not enough. An implementation of type [Single course](../area_modules/Course_Planner_Implementations.md#definition) does not count either; you find its course under the "Courses" button.
+A role only in the course is not enough. An implementation of type [Single course](../area_modules/Course_Planner_Implementations/index.md#definition) does not count either; you find its course under the "Courses" button.
 
 The table in the section [Who sees which button?](../area_modules/Coaching/Who_Sees_What.md#visibility) shows which role opens which button of the entry page. The section [When is Coaching available?](../area_modules/Coaching/Who_Sees_What.md#availability) shows which conditions govern access to Coaching as a whole.
 
@@ -121,7 +121,7 @@ Where a part lands in the tab "In preparation" depends on what stands in the row
 **Mentioned on this page**<br>
 [Course Planner: Overview >](../../manual_user/area_modules/Course_Planner/index.md)<br>
 [Course Planner: Products >](../../manual_user/area_modules/Course_Planner_Products.md)<br>
-[Course Planner: Implementations >](../../manual_user/area_modules/Course_Planner_Implementations.md)<br>
+[Course Planner: Implementations >](../../manual_user/area_modules/Course_Planner_Implementations/index.md)<br>
 [Module Course Planner >](../../manual_admin/administration/Modules_Course_Planner.md)<br>
 [Coaching - Who sees what? >](Coaching/Who_Sees_What.md)<br>
 [Working with tables >](../basic_concepts/Table_Concept.md)<br>

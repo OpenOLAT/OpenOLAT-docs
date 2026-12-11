@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 760" width="760" height="760" role="img" aria-label="Copying instead of rebuilding: the Copy element wizard with the steps General settings, Overview elements and Offers up to the new implementation">
+  <title>Copying instead of rebuilding</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0F5456"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="760" height="760" fill="#FFFFFF"/>
+
+  <text x="24" y="40" font-family="'Roboto', sans-serif" font-size="20" font-weight="700" fill="#342C24">Copying instead of rebuilding</text>
+  <text x="24" y="66" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Course Planner &gt; Implementations &gt; 3 dots at the end of the row &gt; "Copy element"</text>
+
+  <!-- Step 1 -->
+  <rect x="24" y="92" width="712" height="336" rx="10" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <path d="M34 92 H726 A10 10 0 0 1 736 102 V136 H24 V102 A10 10 0 0 1 34 92 Z" fill="#126365"/>
+  <text x="42" y="120" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Step 1  "General settings"</text>
+  <text x="718" y="120" text-anchor="end" font-family="'Roboto', sans-serif" font-size="12.5" fill="#FFFFFF">bold = preselected</text>
+
+  <!-- Metadata -->
+  <rect x="40" y="150" width="332" height="78" rx="8" fill="#126365" fill-opacity="0.12"/>
+  <text x="54" y="172" font-family="'Roboto', sans-serif" font-size="13.5" font-weight="700" fill="#126365">Metadata</text>
+  <text x="54" y="194" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">"Title" and "Reference" of the original</text>
+  <text x="54" y="213" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">with the addition "(Copy)"</text>
+
+  <!-- Options -->
+  <rect x="40" y="240" width="332" height="172" rx="8" fill="#126365" fill-opacity="0.12"/>
+  <text x="54" y="262" font-family="'Roboto', sans-serif" font-size="13.5" font-weight="700" fill="#126365">Options</text>
+  <text x="54" y="286" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">"Content"</text>
+  <text x="54" y="305" font-family="'Roboto', sans-serif" font-size="12.5" fill="#2D2926"><tspan font-weight="700">Copy</tspan> · Reuse · Don't copy</text>
+  <text x="54" y="331" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">"Standalone events"</text>
+  <text x="54" y="350" font-family="'Roboto', sans-serif" font-size="12.5" fill="#2D2926"><tspan font-weight="700">Copy</tspan> · Don't copy</text>
+  <text x="54" y="376" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">"To-dos"</text>
+  <text x="54" y="395" font-family="'Roboto', sans-serif" font-size="12.5" fill="#2D2926"><tspan font-weight="700">Standard</tspan> · To-dos only · Don't copy</text>
+
+  <!-- Rooms -->
+  <rect x="388" y="150" width="332" height="98" rx="8" fill="#126365" fill-opacity="0.12"/>
+  <text x="402" y="172" font-family="'Roboto', sans-serif" font-size="13.5" font-weight="700" fill="#126365">Rooms ("Room management") ¹</text>
+  <text x="402" y="196" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">"Room scheduling"</text>
+  <text x="402" y="215" font-family="'Roboto', sans-serif" font-size="12.5" fill="#2D2926"><tspan font-weight="700">Copy</tspan> · Don't copy</text>
+  <text x="402" y="236" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">active only if events are copied as well</text>
+
+  <!-- Members -->
+  <rect x="388" y="260" width="332" height="152" rx="8" fill="#126365" fill-opacity="0.12"/>
+  <text x="402" y="282" font-family="'Roboto', sans-serif" font-size="13.5" font-weight="700" fill="#126365">Members</text>
+  <text x="402" y="306" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">"Coaches"</text>
+  <text x="402" y="325" font-family="'Roboto', sans-serif" font-size="12.5" fill="#2D2926"><tspan font-weight="700">Standard</tspan> · Membership only · Don't copy</text>
+  <text x="402" y="351" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">"Master coaches / Course owners /</text>
+  <text x="402" y="369" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Element owners"</text>
+  <text x="402" y="388" font-family="'Roboto', sans-serif" font-size="12.5" fill="#2D2926"><tspan font-weight="700">Including membership</tspan> · Don't copy</text>
+
+  <!-- Step 2 -->
+  <rect x="24" y="464" width="344" height="156" rx="10" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="42" y="494" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#126365">Step 2  "Overview elements"</text>
+  <text x="42" y="522" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">Check and adjust courses, events and</text>
+  <text x="42" y="543" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">to-dos per element.</text>
+  <text x="42" y="568" font-family="'Roboto', sans-serif" font-size="13.5" font-weight="700" fill="#2D2926">"Shift all dates"</text>
+  <text x="42" y="589" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">"Shift by" "Date" or "Days"</text>
+
+  <!-- Step 3 -->
+  <rect x="392" y="464" width="344" height="156" rx="10" fill="#FFFFFF" stroke="#126365" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <rect x="582" y="453" width="140" height="22" rx="11" fill="#FFFFFF" stroke="#916926" stroke-width="1.2"/>
+  <text x="652" y="468" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="12" fill="#916926">only with offers</text>
+  <text x="410" y="494" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#126365">Step 3  "Offers"</text>
+  <text x="410" y="522" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">All offers of the original are</text>
+  <text x="410" y="543" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">selected. Their period shifts as</text>
+  <text x="410" y="564" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">with "Shift all dates" and can be</text>
+  <text x="410" y="585" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">adjusted per row.</text>
+
+  <!-- Result -->
+  <rect x="24" y="652" width="712" height="64" rx="10" fill="#B2CF42"/>
+  <text x="42" y="680" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#2D2926">New implementation with the status "Preparation"</text>
+  <text x="42" y="702" font-family="'Roboto', sans-serif" font-size="13.5" fill="#2D2926">with the selected course content, events, to-dos and memberships.</text>
+
+  <!-- Arrows -->
+  <path d="M196 428 L196 462" stroke="#0F5456" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M368 542 L390 542" stroke="#0F5456" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M196 620 L196 650" stroke="#0F5456" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M564 620 L564 650" stroke="#0F5456" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+
+  <text x="24" y="742" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">¹ Only if the module "Rooms" is switched on.</text>
+</svg>

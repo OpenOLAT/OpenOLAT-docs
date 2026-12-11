@@ -24,7 +24,7 @@ If it is switched on, you choose under "Participants can cancel":
 
 ![If "Cancelable" is switched on, you define whether participants can cancel at any time or only until the begin date; without a begin date in the execution period, OpenOlat warns at "Until begin date"](../assets/offer_concepts_cancellation_v1_en.png){ class="shadow lightbox" title="Dialog Freely available of an implementation · 2026.11.09" }
 
-The execution period has a similar option, "Anytime", which means something else: the implementation is not bound to a period and therefore has no begin date, see [Execution in the settings](../../area_modules/Course_Planner_Implementations.md#tab_settings_execution). For such an implementation, participants only cancel with the option "At any time" in the offer.
+The execution period has a similar option, "Anytime", which means something else: the implementation is not bound to a period and therefore has no begin date, see [Execution in the settings](../../area_modules/Course_Planner_Implementations/Settings/Execution.md#tab_settings_execution). For such an implementation, participants only cancel with the option "At any time" in the offer.
 
 The current setting of the offer always applies, also to earlier bookings. If you switch "Cancelable" off, participants who have already booked no longer see the button "Cancel booking" either. With the update that introduces this toggle for "Freely available" and "Access code", OpenOlat switches "Cancelable" off for all existing offers except "Invoice". If participants are to cancel an existing offer "Freely available" or "Access code" themselves, switch "Cancelable" on there.
 
@@ -59,7 +59,7 @@ A booking with "PayPal Checkout" is cancelled by the administration of the imple
 
 Whoever manages the members of the implementation, that is course planners, administrators and product owners, cancels a booking in the tab "Members" with "Cancel booking" in the menu of the member row:<br>
 `Course Planner > Implementations > "your implementation" > Tab Members`<br>
-This works for every offer type, also for "PayPal Checkout", and regardless of the toggle "Cancelable". It requires a booking order of the person, see [Tab Members](../../area_modules/Course_Planner_Implementations.md#tab_members). If the person has none, for example because they were entered directly, "Cancel booking" is missing from the menu; you then take the person out of the implementation with "Remove".
+This works for every offer type, also for "PayPal Checkout", and regardless of the toggle "Cancelable". It requires a booking order of the person, see [Tab Members](../../area_modules/Course_Planner_Implementations/Members.md#tab_members). If the person has none, for example because they were entered directly, "Cancel booking" is missing from the menu; you then take the person out of the implementation with "Remove".
 
 [To the top of the page ^](#offer_cancellation)
 
@@ -72,7 +72,8 @@ This works for every offer type, also for "PayPal Checkout", and regardless of t
 [General Functions: Info Page >](../../learningresources/General_Functions_Infopage.md)<br>
 [Leave a group >](../../groups/Leave_a_Group.md)<br>
 [Course Planner: Overview >](../../area_modules/Course_Planner/index.md)<br>
-[Course Planner: Implementations >](../../area_modules/Course_Planner_Implementations.md)
+[Implementations: Members >](../../area_modules/Course_Planner_Implementations/Members.md)<br>
+[Implementations: Settings - Execution >](../../area_modules/Course_Planner_Implementations/Settings/Execution.md)
 
 **Further reading**<br>
 [Offer concepts >](index.md)<br>

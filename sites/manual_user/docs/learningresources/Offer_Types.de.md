@@ -56,7 +56,7 @@ Die Spalte "Was tun" richtet sich an die Personen, die Buchungen verwalten. Als 
 
 Den Status "Ausgebucht" setzen Sie bei einem Auftrag im Status "Offen" mit "Buchungsauftrag ausbuchen". OpenOlat fragt dabei nach: «Es wird nur der Buchungsauftrag ausgebucht! Die Mitgliedschaft der teilnehmenden Person bleibt bestehen.» Mit "Buchungsauftrag ausbuchen" bestätigen Sie, mit "Buchungsauftrag beibehalten" bleibt der Auftrag auf "Offen". Ausbuchen ist endgültig: Ein ausgebuchter Auftrag hat am Ende der Zeile kein Menü mehr, und die Buttons für mehrere markierte Aufträge lassen ihn aus.
 
-Der Status des Buchungsauftrags sagt nichts darüber, ob die Person schon Mitglied ist. Hat sie über ein Angebot mit der Mitgliedschaft "Mit Bestätigung" gebucht, siehe [Angebotskonzepte: Weitere Randbedingungen für Angebote](../basic_concepts/Offer_Concepts/Offer_Create.de.md#further_boundary_conditions), bleibt ihre Mitgliedschaft ausstehend, bis jemand sie bestätigt, auch wenn der Buchungsauftrag "Erledigt" oder "Bezahlt" zeigt. Bestätigt wird im Course Planner im [Tab Mitglieder](../area_modules/Course_Planner_Implementations.de.md#tab_members) oder im Coaching unter [Ausstehende Mitgliedschaften genehmigen](../area_modules/Coaching_Pending_Memberships.de.md#linemanager_educationmanager_confirm_membership).
+Der Status des Buchungsauftrags sagt nichts darüber, ob die Person schon Mitglied ist. Hat sie über ein Angebot mit der Mitgliedschaft "Mit Bestätigung" gebucht, siehe [Angebotskonzepte: Weitere Randbedingungen für Angebote](../basic_concepts/Offer_Concepts/Offer_Create.de.md#further_boundary_conditions), bleibt ihre Mitgliedschaft ausstehend, bis jemand sie bestätigt, auch wenn der Buchungsauftrag "Erledigt" oder "Bezahlt" zeigt. Bestätigt wird im Course Planner im [Tab Mitglieder](../area_modules/Course_Planner_Implementations/Members.de.md#tab_members) oder im Coaching unter [Ausstehende Mitgliedschaften genehmigen](../area_modules/Coaching_Pending_Memberships.de.md#linemanager_educationmanager_confirm_membership).
 
 ### Reiter und Filter {: #order_status_tabs}
 
@@ -79,7 +79,7 @@ Der Filter "Status" nennt die Status zum Teil anders als die Spalte. "In Zahlung
 
 ### Status von Hand ändern {: #order_status_change}
 
-Die meisten Status setzt OpenOlat selbst, beim Buchen oder auf die Rückmeldung von PayPal. Von Hand ändern Sie den Status vor allem bei Buchungen über "Rechnung" im Course Planner: im Menü am Ende einer Zeile oder für mehrere markierte Aufträge auf einmal, siehe [Tab Katalog > Buchungsaufträge](../area_modules/Course_Planner_Implementations.de.md#tab_catalog_booking_orders).
+Die meisten Status setzt OpenOlat selbst, beim Buchen oder auf die Rückmeldung von PayPal. Von Hand ändern Sie den Status vor allem bei Buchungen über "Rechnung" im Course Planner: im Menü am Ende einer Zeile oder für mehrere markierte Aufträge auf einmal, siehe [Tab Katalog > Buchungsaufträge](../area_modules/Course_Planner_Implementations/Catalog.de.md#tab_catalog_booking_orders).
 
 Ausserhalb des Course Planners gibt es nur eine Änderung: In der Detailansicht eines Buchungsauftrags, dessen Zahlung noch läuft, steht der Button «Auf "Bezahlt" setzen». Die Detailansicht klappen Sie mit dem Plus am Anfang der Zeile auf. Diesen Button zeigen der Menüpunkt "Angebotsarten" und die Buchungsaufträge einer Gruppe. In der Mitgliederverwaltung zeigt ihn OpenOlat Besitzer:innen, Lernressourcenverwalter:innen, Administrator:innen und Personen mit dem Recht zur Mitgliederverwaltung; Principals sehen die Buchungsaufträge dort nur zum Lesen. Im Kurs gibt es laufende Zahlungen nur bei "PayPal Checkout", weil "Rechnung" Durchführungen vorbehalten ist. Die System-Administration, das Coaching und die eigenen Buchungsaufträge im persönlichen Menü zeigen die Status nur zum Lesen.
 
@@ -96,7 +96,8 @@ Ausserhalb des Course Planners gibt es nur eine Änderung: In der Detailansicht 
 [Rollen und Rechte: Welche Rollen gibt es? >](../basic_concepts/Roles/index.de.md)<br>
 [Reports: Buchungsaufträge >](../area_modules/Reports_BookingOrders.de.md)<br>
 [PayPal Konfiguration >](../../manual_admin/administration/Payment_PayPal.de.md)<br>
-[Course Planner: Durchführungen >](../area_modules/Course_Planner_Implementations.de.md)<br>
+[Durchführungen: Mitglieder >](../area_modules/Course_Planner_Implementations/Members.de.md)<br>
+[Durchführungen: Katalog >](../area_modules/Course_Planner_Implementations/Catalog.de.md)<br>
 [Coaching - Personen >](../area_modules/Coaching_People/index.de.md)<br>
 [Coaching - Ausstehende Mitgliedschaften >](../area_modules/Coaching_Pending_Memberships.de.md)<br>
 [Bezahlungsmodule: Rechnung >](../../manual_admin/administration/Payment_Invoice.de.md)

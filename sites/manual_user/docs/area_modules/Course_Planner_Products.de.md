@@ -23,7 +23,7 @@ Produkte werden im Course Planner für die Planung eines Bildungsgangs mit mehre
 
 Die Durchführungen eines Produkts können im [Katalog](../../manual_user/area_modules/catalog2.0_angebote.de.md) angeboten werden.
 
-Werden Teilnehmer:innen nicht nur einem einzelnen Kurs als Mitglieder zugeordnet, sondern der [Durchführung](../../manual_user/area_modules/Course_Planner_Implementations.de.md) eines Produkts, ist die Mitgliedschaft für die Teilnehmer:innen ersichtlich, wenn sie im Hauptmenü die Option "Kurse" wählen.<br>
+Werden Teilnehmer:innen nicht nur einem einzelnen Kurs als Mitglieder zugeordnet, sondern der [Durchführung](../../manual_user/area_modules/Course_Planner_Implementations/index.de.md) eines Produkts, ist die Mitgliedschaft für die Teilnehmer:innen ersichtlich, wenn sie im Hauptmenü die Option "Kurse" wählen.<br>
 Kurse, die einem Produkt zugeordnet sind, erscheinen dort im Bereich "Bildungsprodukte". Durchführungen, die Sie als Favorit markiert haben, stehen dort zusätzlich als eigene Buttons neben "Meine Kurse".
 
 ![Unter dem Button Bildungsprodukte finden Teilnehmende die Kurse ihrer Durchführungen, als Favorit markierte Durchführungen stehen als eigene Buttons daneben](assets/course_planner_products_education_programs_v2_de.png){ class="shadow lightbox" title="Bereich Kurse · 2026.10.09" }
@@ -164,7 +164,7 @@ Hat ein Kurs schon Betreuer:innen oder Teilnehmer:innen, lässt sich der Verwend
 
 **Auf dieser Seite erwähnt**<br>
 [Katalog 2.0 - Angebote >](../../manual_user/area_modules/catalog2.0_angebote.de.md)<br>
-[Course Planner: Durchführungen >](../../manual_user/area_modules/Course_Planner_Implementations.de.md)<br>
+[Course Planner: Durchführungen >](../../manual_user/area_modules/Course_Planner_Implementations/index.de.md)<br>
 [Mit Tabellen arbeiten >](../basic_concepts/Table_Concept.de.md)<br>
 [Übersichtsseiten und Widgets >](../basic_concepts/Dashboard_Concept.de.md)<br>
 [Course Planner: To-dos >](../../manual_user/area_modules/Course_Planner_Todos.de.md)<br>

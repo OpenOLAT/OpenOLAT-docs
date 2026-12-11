@@ -128,7 +128,7 @@ Wenn der erste Kurs läuft: Einstellungen ausreizen, weitere Kursbausteine einse
 
 <div class="oo-mh-new" markdown>
 
-[Formulare für Buchungsaufträge](../area_modules/Course_Planner_Implementations.de.md#booking_order_forms){ .oo-mh-new__title }
+[Formulare für Buchungsaufträge](../area_modules/Course_Planner_Implementations/Catalog.de.md#booking_order_forms){ .oo-mh-new__title }
 
 Beim Buchen zusätzliche Angaben einholen.
 

@@ -17,7 +17,7 @@ The "Info" tab is divided into four parts, in this order: "Information" with cov
 
 !!! info "Important"
 
-    If the course belongs to exactly one implementation of type Single course in the Course Planner, the course shows the information of this implementation under "Info page". The details from the "Info" tab of the course then do not appear there. Maintain the details in the settings of the implementation, see [Course Planner: Implementations](../area_modules/Course_Planner_Implementations.md#tab_settings_infos).
+    If the course belongs to exactly one implementation of type Single course in the Course Planner, the course shows the information of this implementation under "Info page". The details from the "Info" tab of the course then do not appear there. Maintain the details in the settings of the implementation, see [Course Planner: Implementations](../area_modules/Course_Planner_Implementations/Settings/Infos.md#tab_settings_infos).
 
 If the learning resource is managed by an external system, this system maintains the details, and individual fields are locked. Depending on the scope of the management, the fields for cover image and teaser movie are also missing, and the "Save" button does not appear. Changes then go through the people responsible for the managing system.
 
@@ -64,7 +64,7 @@ The workload that participants have to expect. The example below the field shows
 
 With the display settings you determine which sections the info page of your course shows and who appears there as teacher. This way the info page shows exactly what interested parties need for their decision.
 
-A newly created course starts with the default values that system administrators define in the system administration in the [Module Course](../../manual_admin/administration/Modules_Course.md#default_settings). A copy adopts the display settings of the original. The default values in the [Module Course Planner](../../manual_admin/administration/Modules_Course_Planner.md#default_settings) only apply to implementations, not to courses. Implementations in the Course Planner have the same display settings, the differences are described in [Course Planner: Implementations](../area_modules/Course_Planner_Implementations.md#tab_settings_infos).
+A newly created course starts with the default values that system administrators define in the system administration in the [Module Course](../../manual_admin/administration/Modules_Course.md#default_settings). A copy adopts the display settings of the original. The default values in the [Module Course Planner](../../manual_admin/administration/Modules_Course_Planner.md#default_settings) only apply to implementations, not to courses. Implementations in the Course Planner have the same display settings, the differences are described in [Course Planner: Implementations](../area_modules/Course_Planner_Implementations/Settings/Infos.md#tab_settings_infos).
 
 ![The four options under Display on info page and below them the roles with their number of people who appear as teachers](assets/course_settings_info_form_v1_en.png){ class="shadow lightbox" title="Info tab of the course settings · 2026.10.09" }
 
@@ -109,7 +109,7 @@ Here you can explain whether or which certification the participants receive aft
 **Mentioned on this page**<br>
 [General Functions: Info Page >](../learningresources/General_Functions_Infopage.md)<br>
 [Course Settings - Tab Metadata >](../learningresources/Course_Settings_Metadata.md)<br>
-[Course Planner: Implementations >](../area_modules/Course_Planner_Implementations.md)<br>
+[Implementations: Settings - Infos >](../area_modules/Course_Planner_Implementations/Settings/Infos.md)<br>
 [Delete (a course or learning resource) >](../learningresources/Course_Delete.md)<br>
 [Module Course >](../../manual_admin/administration/Modules_Course.md)<br>
 [Module Course Planner >](../../manual_admin/administration/Modules_Course_Planner.md)<br>

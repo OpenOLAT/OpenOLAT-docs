@@ -40,7 +40,7 @@ Mehr dazu: [Modul Rolle Person zu Person](../../manual_admin/administration/Modu
 
     Fügt jemand die Person im Course Planner mit "Ohne Buchungsauftrag" hinzu und wählt im Schritt "Mitgliedschaft" die Option "Mit Bestätigung", ist die Mitgliedschaft zwar ausstehend. Im Coaching erscheint sie aber weder im Hinweis noch in der Liste, weil kein Buchungsauftrag dazu besteht.
 
-    Mehr dazu: [Bestätigung der Mitgliedschaft im Course Planner >](Course_Planner_Implementations.de.md#confirm_membership)
+    Mehr dazu: [Bestätigung der Mitgliedschaft im Course Planner >](Course_Planner_Implementations/Members.de.md#confirm_membership)
 
 ### Alle Personen: über den Button "Ausstehende Mitgliedschaften" [:octicons-tag-16:{ title="ab Release 20.2 (OO-8894)" }](https://track.frentix.com/issue/OO-8894){:target="_blank"} {: #pending_memberships_list}
 
@@ -89,7 +89,7 @@ Nach dem Entscheid verschwindet die Zeile aus der Liste, und OpenOlat bestätigt
 [Coaching - Wer sieht was? >](Coaching/Who_Sees_What.de.md)<br>
 [Modul Organisationen >](../../manual_admin/administration/Modules_Organisations.de.md)<br>
 [Modul Rolle Person zu Person >](../../manual_admin/administration/Modules_Role_User_To_User.de.md)<br>
-[Course Planner: Durchführungen >](Course_Planner_Implementations.de.md)<br>
+[Course Planner: Durchführungen >](Course_Planner_Implementations/index.de.md)<br>
 [Coaching - Personen: Detailansicht einer Person >](Coaching_People/Person_Detail_View.de.md)
 
 **Weiterführend**<br>

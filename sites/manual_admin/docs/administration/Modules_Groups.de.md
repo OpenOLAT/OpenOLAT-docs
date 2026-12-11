@@ -88,7 +88,7 @@ Diese Funktion legt fest, ob Mitglieder "ihre" Gruppen selbstständig verlassen 
 [Gruppen erstellen >](../../manual_user/groups/Create_Groups.de.md)<br>
 [Gruppenmitglied werden >](../../manual_user/groups/Group_Membership.de.md)<br>
 [Gruppe verlassen >](../../manual_user/groups/Leave_a_Group.de.md)<br>
-[Mitgliedschaftsanfragen im Course Planner >](../../manual_user/area_modules/Course_Planner_Implementations.de.md)<br>
+[Durchführungen: Mitglieder >](../../manual_user/area_modules/Course_Planner_Implementations/Members.de.md)<br>
 [Modul Lernressource >](Modules_Learning_Resource.de.md)
 
 [Zum Seitenanfang ^](#groups)

@@ -155,7 +155,7 @@ The preview image for the start page, the search and microsites without their ow
 <a id="web_catalog_course_code"></a>
 For an offer, OpenOlat additionally passes on structured data to search engines: machine-readable details in the code of the page that search engines evaluate for their results. Among other things, they name the provider, that is the organisation name, and the reference of the course or the implementation. A reference that is only understandable internally thus also appears in this data. Owners define the reference of a course under:<br>
 `Course > Administration > Settings > Tab "Metadata"`<br>
-The reference of an [implementation](../../manual_user/area_modules/Course_Planner_Implementations.md#tab_settings) is in the mandatory field "Reference" of its settings under:<br>
+The reference of an [implementation](../../manual_user/area_modules/Course_Planner_Implementations/Settings/index.md#tab_settings) is in the mandatory field "Reference" of its settings under:<br>
 `Course Planner > Implementations > "Title of the implementation" > Tab "Settings" > Metadata`
 
 [To the top of the page ^](#oai_pmh)
@@ -176,7 +176,7 @@ The reference of an [implementation](../../manual_user/area_modules/Course_Plann
 [Module Taxonomy >](Modules_Taxonomy.md)<br>
 [Customizing: Language adaptation tool >](Customizing_Language_Adaption_Tool.md)<br>
 [Customizing: Layout >](Customizing_Layout.md)<br>
-[Course Planner: Implementations >](../../manual_user/area_modules/Course_Planner_Implementations.md)
+[Implementations: Settings >](../../manual_user/area_modules/Course_Planner_Implementations/Settings/index.md)
 
 **Further reading**<br>
 [Externally available catalog >](../../manual_user/area_modules/catalog2.0_web.md)

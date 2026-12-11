@@ -28,7 +28,7 @@ Seit Release 21.0 wurden rund 80 neue Funktionen und Verbesserungen zu OpenOlat 
 
 Bisher fragte der Buchungsprozess nur die Angaben ab, die für die Buchung nötig sind, etwa die Rechnungsadresse. Neu lassen sich beim Buchen eines Angebots zusätzliche Informationen einholen, zum Beispiel persönliche Angaben oder Essenswünsche für einen Kurstag mit Verpflegung.
 
-Dazu werden einem Angebot einer Durchführung ein oder mehrere **[Formulare für Buchungsaufträge](https://docs.openolat.org/de/manual_user/area_modules/Course_Planner_Implementations/#booking_order_forms){:target="_blank"}** zugeordnet.
+Dazu werden einem Angebot einer Durchführung ein oder mehrere **[Formulare für Buchungsaufträge](https://docs.openolat.org/de/manual_user/area_modules/Course_Planner_Implementations/Catalog/#booking_order_forms){:target="_blank"}** zugeordnet.
 
 ![Formulare für Buchungsaufträge in einem Angebot](assets/211/Booking_order_forms_in_offer_DE.png){ class="shadow lightbox" title="Formulare für Buchungsaufträge in einem Angebot" }
 
@@ -38,7 +38,7 @@ Ein [Wizard](https://docs.openolat.org/de/manual_user/area_modules/catalog2.0_an
 
 Die Antworten sind beim Buchungsauftrag einsehbar und lassen sich als Excel-Datei exportieren.
 
-Neu ist ausserdem die Einstellung **[Buchung](https://docs.openolat.org/de/manual_user/area_modules/Course_Planner_Implementations/#tab_catalog_settings){:target="_blank"}** am Angebot: Mit «Buchungsauftrag erforderlich» lassen sich Teilnehmende im Course Planner nur noch über ein Angebot hinzufügen, mit «Ohne Buchungsauftrag zulässig» bleibt auch das direkte Hinzufügen möglich.
+Neu ist ausserdem die Einstellung **[Buchung](https://docs.openolat.org/de/manual_user/area_modules/Course_Planner_Implementations/Catalog/#tab_catalog_settings){:target="_blank"}** am Angebot: Mit «Buchungsauftrag erforderlich» lassen sich Teilnehmende im Course Planner nur noch über ein Angebot hinzufügen, mit «Ohne Buchungsauftrag zulässig» bleibt auch das direkte Hinzufügen möglich.
 
 ![Einstellungen zur Buchung](assets/211/Booking_order_requirenments_DE.png){ class="shadow lightbox" title="Einstellungen zur Buchung" }
 
@@ -102,7 +102,7 @@ Beim Kopieren einer Durchführung verschickte OpenOlat bisher für jedes kopiert
 
 ### Weitere Verbesserungen
 
-* **[Kommentar Teilnehmer:in](https://docs.openolat.org/de/manual_user/area_modules/Course_Planner_Implementations/#tab_members){:target="_blank"}:** Kommentare aus der Buchung zeigt die Mitgliedertabelle direkt mit einem Notizsymbol, ohne dass jede Person einzeln geöffnet werden muss.
+* **[Kommentar Teilnehmer:in](https://docs.openolat.org/de/manual_user/area_modules/Course_Planner_Implementations/Members/#tab_members){:target="_blank"}:** Kommentare aus der Buchung zeigt die Mitgliedertabelle direkt mit einem Notizsymbol, ohne dass jede Person einzeln geöffnet werden muss.
 * **Termine kopieren:** Kopien übernehmen alle Angaben wie Ort, Online-Termin, Raum, Dozierende und Themen. Einzel- und Sammelaktion verhalten sich gleich.
 * **[Termine und Absenzen](https://docs.openolat.org/de/manual_user/learningresources/Course_Settings_Execution/#lecture_enabled){:target="_blank"}:** Wird im Course Planner ein Termin für einen Kurs erstellt oder zugewiesen, schaltet OpenOlat die Funktion im Kurs automatisch ein.
 * **Stornierung:** Angebote «Frei verfügbar» und «Zugangscode» von Durchführungen lassen sich als «Stornierbar» einstellen, jederzeit oder bis zum Beginndatum. Bisher nur bei «Rechnung» (:octicons-tag-24: Release 21.1.2)

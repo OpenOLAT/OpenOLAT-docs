@@ -158,7 +158,7 @@ If a type is missing from these menus, it is not permitted below this element. T
 If an element is in the wrong place, choose "Move element" in the menu of the 3 dots. In the dialog, you choose the target position and there "Above", "Below" or "Sub-element", then click "Move element".
 
 You can find more about the "Structure" tab in the user manual under:<br>
-[Tab Structure >](../../manual_user/area_modules/Course_Planner_Implementations.md#tab_structure)
+[Tab Structure >](../../manual_user/area_modules/Course_Planner_Implementations/Structure.md#tab_structure)
 
 [To the top of the page ^](#plan_and_run_curriculum_with_course_planner)
 
@@ -190,7 +190,7 @@ You plan in-person days and exams on the element they belong to, so that they ap
 With "All levels", the implementation also shows the events of its elements, with "This level" only its own. The "Relevant" filter is preselected and hides past events. If the table appears empty, select the "All" filter.
 
 How you set up an event is shown in step 4 of the guide [Plan a course in several implementations](../course_planner_courses/course_planner_courses.md#events). You can find more about the "Events" tab in the user manual under:<br>
-[Tab Events >](../../manual_user/area_modules/Course_Planner_Implementations.md#tab_events)
+[Tab Events >](../../manual_user/area_modules/Course_Planner_Implementations/Events.md#tab_events)
 
 [To the top of the page ^](#plan_and_run_curriculum_with_course_planner)
 
@@ -224,7 +224,7 @@ The instantiation therefore depends on the status "Confirmed", not on a date. Be
 Each rule acts on the element in which it is defined. The instantiation of the implementation only creates courses from the course templates of the implementation itself. If the course template is attached to a module, the rules of the module apply, in the module under `Tab "Settings" > Automation`. With the predefined rules, an element instantiates as soon as it has the status "Active". The predefined rule sets this status on the day the execution period of the element begins. The course of a module is therefore only created on the first day of the module, not a week before. If it should be available earlier, select "Override" in the module and adjust the rule.
 
 You can find more about the automation in the user manual under:<br>
-[Configure automation >](../../manual_user/area_modules/Course_Planner_Implementations.md#tab_settings_automation)
+[Configure automation >](../../manual_user/area_modules/Course_Planner_Implementations/Settings/Automation.md#tab_settings_automation)
 
 [To the top of the page ^](#plan_and_run_curriculum_with_course_planner)
 
@@ -258,7 +258,7 @@ In the last step "Notification", the "E-mail notification" switch is switched on
 For a single element, there is a second way: in the "Structure" tab, the entry "Members management" in the menu of the 3 dots opens the element with its "Members" tab. The same wizard is available there.
 
 You can find more about the "Members" tab in the user manual under:<br>
-[Tab Members >](../../manual_user/area_modules/Course_Planner_Implementations.md#tab_members)
+[Tab Members >](../../manual_user/area_modules/Course_Planner_Implementations/Members.md#tab_members)
 
 [To the top of the page ^](#plan_and_run_curriculum_with_course_planner)
 
@@ -300,7 +300,7 @@ If you plan many implementations at once, you can create them with the Excel imp
 [How do I plan and run a course in several implementations with the Course Planner? >](../course_planner_courses/course_planner_courses.md)<br>
 [Course Planner: Overview >](../../manual_user/area_modules/Course_Planner/index.md)<br>
 [Module Course Planner >](../../manual_admin/administration/Modules_Course_Planner.md)<br>
-[Course Planner: Implementations >](../../manual_user/area_modules/Course_Planner_Implementations.md)<br>
+[Course Planner: Implementations >](../../manual_user/area_modules/Course_Planner_Implementations/index.md)<br>
 [Course Planner: Import / Export >](../../manual_user/area_modules/Course_Planner_Import_Export/index.md)
 
 **Further reading**<br>

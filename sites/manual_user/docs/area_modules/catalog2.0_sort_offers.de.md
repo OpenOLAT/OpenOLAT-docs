@@ -164,7 +164,7 @@ Die Priorität legen Sie beim Angebot fest, im Abschnitt "Einstellungen" unter d
 **Im Course Planner:**<br>
 `Course Planner > Durchführungen > "Ihre Durchführung" > Tab Katalog > Angebote > Abschnitt "Einstellungen" > Zeile "Katalog-Priorität bei Sortierung" > Button "Bearbeiten"`
 
-Bei einer Durchführung enthält der Abschnitt zusätzlich die Einstellung "Buchung", die das [Handbuch zu den Durchführungen](Course_Planner_Implementations.de.md#tab_catalog_settings) beschreibt.
+Bei einer Durchführung enthält der Abschnitt zusätzlich die Einstellung "Buchung", die das [Handbuch zu den Durchführungen](Course_Planner_Implementations/Catalog.de.md#tab_catalog_settings) beschreibt.
 
 Beispiel Course Planner:
 
@@ -205,7 +205,7 @@ Je höher der Boost-Wert, umso weiter vorne wird ein Angebot im Katalog angezeig
 [Wie zeige ich meine Kurse im OpenOlat-Katalog? >](../../manual_how-to/catalog/catalog.de.md)<br>
 [Modul Katalog >](../../manual_admin/administration/Modules_Catalog_2.0.de.md)<br>
 [Modul Zeitabschnitte >](../../manual_admin/administration/Modules_Time_Period.de.md)<br>
-[Course Planner: Durchführungen >](Course_Planner_Implementations.de.md)<br>
+[Durchführungen: Katalog >](Course_Planner_Implementations/Catalog.de.md)<br>
 [Mit Tabellen arbeiten >](../basic_concepts/Table_Concept.de.md)
 
 **Weiterführend**<br>

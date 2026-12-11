@@ -31,7 +31,7 @@ Was der Ausdruck enthält und was er weglässt: [Infoseite drucken oder als PDF 
 
 **Weiterführend**<br>
 [Kurseinstellungen >](Course_Settings/index.de.md)<br>
-[Course Planner: Durchführungen >](../area_modules/Course_Planner_Implementations.de.md)<br>
+[Course Planner: Durchführungen >](../area_modules/Course_Planner_Implementations/index.de.md)<br>
 [Zugangskonfiguration / Freigabe >](../learningresources/Access_configuration.de.md)
 
 [Zum Seitenanfang ^](#toolbar_infopage)

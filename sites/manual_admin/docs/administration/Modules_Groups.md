@@ -88,7 +88,7 @@ This function defines whether members are allowed to leave "their" groups on the
 [Create Groups >](../../manual_user/groups/Create_Groups.md)<br>
 [Become a group member >](../../manual_user/groups/Group_Membership.md)<br>
 [Leave a group >](../../manual_user/groups/Leave_a_Group.md)<br>
-[Membership requests in the Course Planner >](../../manual_user/area_modules/Course_Planner_Implementations.md)<br>
+[Implementations: Members >](../../manual_user/area_modules/Course_Planner_Implementations/Members.md)<br>
 [Module Learning resource >](Modules_Learning_Resource.md)
 
 [To the top of the page ^](#groups)

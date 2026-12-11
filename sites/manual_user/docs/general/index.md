@@ -128,7 +128,7 @@ Once the first course is running: make full use of the settings, add further cou
 
 <div class="oo-mh-new" markdown>
 
-[Booking order forms](../area_modules/Course_Planner_Implementations.md#booking_order_forms){ .oo-mh-new__title }
+[Booking order forms](../area_modules/Course_Planner_Implementations/Catalog.md#booking_order_forms){ .oo-mh-new__title }
 
 Collect additional information when booking.
 

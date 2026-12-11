@@ -85,7 +85,7 @@ Here you define which sections the info page of a new implementation shows: "Out
 #### Members displayed as teacher {: #default_taught_by}
 
 Here you define which roles a new implementation shows in the "Meet your teachers" section: "Teachers in events", "Coaches" or "Course owners". The same roles are preselected when someone selects "Meet your teachers" again in an existing implementation. By default, "Teachers in events" and "Coaches" are selected.<br>
-How the display settings of an individual implementation are changed is described in [Course Planner: Implementations](../../manual_user/area_modules/Course_Planner_Implementations.md#tab_settings_infos).
+How the display settings of an individual implementation are changed is described in [Course Planner: Implementations](../../manual_user/area_modules/Course_Planner_Implementations/Settings/Infos.md#tab_settings_infos).
 
 !!! info "Default values for the info page only affect new implementations"
 
@@ -214,7 +214,7 @@ For an existing type you determine here under which types it may be used and whi
 
 ### Automation rules per element type [:octicons-tag-16:{ title="from Release 21.0 (OO-9452)" }](https://track.frentix.com/issue/OO-9452){:target="_blank"} {: #automation_rules}
 
-Automation rules can be defined for each element type. These rules serve as a template for all elements of this type: elements can adopt the template or override it individually (see [Automation in the settings of an implementation](../../manual_user/area_modules/Course_Planner_Implementations.md#tab_settings_automation)).
+Automation rules can be defined for each element type. These rules serve as a template for all elements of this type: elements can adopt the template or override it individually (see [Automation in the settings of an implementation](../../manual_user/area_modules/Course_Planner_Implementations/Settings/Automation.md#tab_settings_automation)).
 
 **Configuring automation rules**
 
@@ -253,7 +253,8 @@ How the wizard checks the file step by step and what it creates or changes is de
 
 **Mentioned on this page**<br>
 [Course Planner: Overview >](../../manual_user/area_modules/Course_Planner/index.md)<br>
-[Course Planner: Implementations >](../../manual_user/area_modules/Course_Planner_Implementations.md)<br>
+[Implementations: Settings - Infos >](../../manual_user/area_modules/Course_Planner_Implementations/Settings/Infos.md)<br>
+[Implementations: Settings - Automation >](../../manual_user/area_modules/Course_Planner_Implementations/Settings/Automation.md)<br>
 [Module Course >](Modules_Course.md)<br>
 [Reports: Booking orders >](../../manual_user/area_modules/Reports_BookingOrders.md)<br>
 [Module Events / Absences >](Modules_Events_and_Absences.md)<br>

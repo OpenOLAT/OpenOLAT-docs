@@ -4,7 +4,7 @@
 
 Gruppen, Kurse und Konten, die niemand mehr nutzt, sammeln sich mit der Zeit an. Die Lebenszyklen räumen sie nach Fristen auf, die Sie einmal festlegen, statt dass jemand jedes Objekt einzeln prüft. Unter `Administration > Lebenszyklen` stellen Sie in der System-Administration drei der vier Lebenszyklen von OpenOlat ein: den Gruppen-Lebenszyklus, den Kurs-Lebenszyklus und den automatischen Kontolebenszyklus. Jeder hat einen eigenen Auslöser: bei Gruppen die Zeit ohne Besuch, bei Kursen das Kursende, bei Konten die Zeit ohne Anmeldung. Das Menü sehen Sie mit der Rolle Systemadministrator:in.
 
-Der vierte, der Durchführungs-Lebenszyklus, steht nicht in diesem Menü. Er führt die Durchführungen des Course Planners durch ihre Status und löscht nichts. Seine Regeln legt der Elementtyp fest, die einzelne Durchführung kann diese Regeln überschreiben, siehe [Automatisierung konfigurieren](../../../manual_user/area_modules/Course_Planner_Implementations.de.md#tab_settings_automation). [:octicons-tag-16:{ title="ab Release 21.0 (OO-9452)" }](https://track.frentix.com/issue/OO-9452)
+Der vierte, der Durchführungs-Lebenszyklus, steht nicht in diesem Menü. Er führt die Durchführungen des Course Planners durch ihre Status und löscht nichts. Seine Regeln legt der Elementtyp fest, die einzelne Durchführung kann diese Regeln überschreiben, siehe [Automatisierung konfigurieren](../../../manual_user/area_modules/Course_Planner_Implementations/Settings/Automation.de.md#tab_settings_automation). [:octicons-tag-16:{ title="ab Release 21.0 (OO-9452)" }](https://track.frentix.com/issue/OO-9452)
 
 ## Steckbrief
 

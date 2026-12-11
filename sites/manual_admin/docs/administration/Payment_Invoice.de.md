@@ -27,7 +27,7 @@ Die Buchungen gelten der Durchführung, nicht einem Kurs. Den zugehörigen OpenO
 Die Buchungsaufträge einer Durchführung stehen im Course Planner unter:<br>
 `Course Planner > Durchführungen > "Ihre Durchführung" > Tab Katalog > Buchungsaufträge`
 
-Mit "Buchungsaufträge herunterladen" laden Sie sie als Excel-Datei herunter. Die Liste und ihre Aktionen beschreibt [Course Planner: Durchführungen](../../manual_user/area_modules/Course_Planner_Implementations.de.md#tab_catalog_booking_orders).
+Mit "Buchungsaufträge herunterladen" laden Sie sie als Excel-Datei herunter. Die Liste und ihre Aktionen beschreibt [Course Planner: Durchführungen](../../manual_user/area_modules/Course_Planner_Implementations/Catalog.de.md#tab_catalog_booking_orders).
 
 Ist die [Debitorennummer](Modules_Organisations.de.md#customer_number) im Modul Organisationen eingeschaltet, enthält die Excel-Datei drei Debitorennummern: die der Person, die der Rechnungsadresse und die der Organisation, zu der die Rechnungsadresse gehört. So ordnet Ihre Buchhaltung jede Buchung direkt dem richtigen Konto zu. Die Datei hat dieselben Spalten wie der Report Buchungsaufträge; alle Spalten beschreibt die Seite [Reports: Buchungsaufträge](../../manual_user/area_modules/Reports_BookingOrders.de.md). [:octicons-tag-16:{ title="ab Release 21.1 (OO-9736)" }](https://track.frentix.com/issue/OO-9736){:target="_blank"}
 
@@ -43,7 +43,7 @@ Ist die [Debitorennummer](Modules_Organisations.de.md#customer_number) im Modul 
 [Katalog 2.0 - Angebote >](../../manual_user/area_modules/catalog2.0_angebote.de.md)<br>
 [Modul Organisationen >](Modules_Organisations.de.md)<br>
 [Angebotsarten >](../../manual_user/learningresources/Offer_Types.de.md)<br>
-[Course Planner: Durchführungen >](../../manual_user/area_modules/Course_Planner_Implementations.de.md)<br>
+[Durchführungen: Katalog >](../../manual_user/area_modules/Course_Planner_Implementations/Catalog.de.md)<br>
 [Reports: Buchungsaufträge >](../../manual_user/area_modules/Reports_BookingOrders.de.md)
 
 [Zum Seitenanfang ^](#invoice)

@@ -158,7 +158,7 @@ Fehlt ein Typ in diesen Menüs, ist er unter diesem Element nicht erlaubt. Ände
 Steht ein Element an der falschen Stelle, wählen Sie im Menü der 3 Punkte "Element verschieben". Im Dialog wählen Sie die Zielposition und dort "Oben", "Unten" oder "Unterelement", dann klicken Sie auf "Element verschieben".
 
 Mehr zum Tab "Struktur" finden Sie im Benutzerhandbuch unter:<br>
-[Tab Struktur >](../../manual_user/area_modules/Course_Planner_Implementations.de.md#tab_structure)
+[Tab Struktur >](../../manual_user/area_modules/Course_Planner_Implementations/Structure.de.md#tab_structure)
 
 [zum Seitenanfang ^](#plan_and_run_curriculum_with_course_planner)
 
@@ -190,7 +190,7 @@ Präsenztage und Prüfungen planen Sie am Element, zu dem sie gehören, damit si
 Mit "Alle Ebenen" zeigt die Durchführung auch die Termine ihrer Elemente, mit "Diese Ebene" nur ihre eigenen. Der Filter "Relevant" ist vorgewählt und blendet vergangene Termine aus. Wirkt die Tabelle leer, wählen Sie den Filter "Alle".
 
 Wie Sie einen Termin einrichten, zeigt Schritt 4 der Anleitung [Einen Kurs in mehreren Durchführungen planen](../course_planner_courses/course_planner_courses.de.md#events). Mehr zum Tab "Termine" finden Sie im Benutzerhandbuch unter:<br>
-[Tab Termine >](../../manual_user/area_modules/Course_Planner_Implementations.de.md#tab_events)
+[Tab Termine >](../../manual_user/area_modules/Course_Planner_Implementations/Events.de.md#tab_events)
 
 [zum Seitenanfang ^](#plan_and_run_curriculum_with_course_planner)
 
@@ -224,7 +224,7 @@ Die Instanziierung hängt also am Status "Bestätigt", nicht an einem Datum. Wei
 Jede Regel wirkt auf das Element, in dem sie steht. Die Instanziierung der Durchführung erstellt nur Kurse aus den Kurstemplates der Durchführung selbst. Hängt das Kurstemplate an einem Modul, gelten die Regeln des Moduls, im Modul unter `Tab "Einstellungen" > Automatisierung`. Ein Element instanziiert mit den vorgegebenen Regeln, sobald es den Status "Aktiv" hat. Diesen Status setzt die vorgegebene Regel am Tag, an dem der Durchführungszeitraum des Elements beginnt. Der Kurs eines Moduls entsteht also erst am ersten Tag des Moduls, nicht eine Woche davor. Soll er früher bereitstehen, wählen Sie im Modul "Überschreiben" und passen die Regel an.
 
 Mehr zur Automatisierung finden Sie im Benutzerhandbuch unter:<br>
-[Automatisierung konfigurieren >](../../manual_user/area_modules/Course_Planner_Implementations.de.md#tab_settings_automation)
+[Automatisierung konfigurieren >](../../manual_user/area_modules/Course_Planner_Implementations/Settings/Automation.de.md#tab_settings_automation)
 
 [zum Seitenanfang ^](#plan_and_run_curriculum_with_course_planner)
 
@@ -258,7 +258,7 @@ Im letzten Schritt "Benachrichtigung" ist der Schalter "E-Mail Benachrichtigung"
 Für ein einzelnes Element gibt es einen zweiten Weg: Im Tab "Struktur" öffnet der Eintrag "Mitgliederverwaltung" im Menü der 3 Punkte das Element mit seinem Tab "Mitglieder". Dort steht derselbe Assistent zur Verfügung.
 
 Mehr zum Tab "Mitglieder" finden Sie im Benutzerhandbuch unter:<br>
-[Tab Mitglieder >](../../manual_user/area_modules/Course_Planner_Implementations.de.md#tab_members)
+[Tab Mitglieder >](../../manual_user/area_modules/Course_Planner_Implementations/Members.de.md#tab_members)
 
 [zum Seitenanfang ^](#plan_and_run_curriculum_with_course_planner)
 
@@ -300,7 +300,7 @@ Planen Sie viele Durchführungen auf einmal, legen Sie sie alternativ mit dem Ex
 [Wie kann ich mit dem Course Planner einen Kurs in mehreren Durchführungen planen und durchführen? >](../course_planner_courses/course_planner_courses.de.md)<br>
 [Course Planner: Übersicht >](../../manual_user/area_modules/Course_Planner/index.de.md)<br>
 [Modul Course Planner >](../../manual_admin/administration/Modules_Course_Planner.de.md)<br>
-[Course Planner: Durchführungen >](../../manual_user/area_modules/Course_Planner_Implementations.de.md)<br>
+[Course Planner: Durchführungen >](../../manual_user/area_modules/Course_Planner_Implementations/index.de.md)<br>
 [Course Planner: Import / Export >](../../manual_user/area_modules/Course_Planner_Import_Export/index.de.md)
 
 **Weiterführend**<br>

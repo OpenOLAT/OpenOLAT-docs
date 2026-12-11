@@ -65,7 +65,7 @@ If you have the **role of Course planner**, you will find the Course Planner as 
 
 ## Step 1: Create product  {: #create_product}
 
-We distinguish between a [product](../../manual_user/area_modules/Course_Planner_Products.md#create_product) (e.g., a course that can be offered multiple times) and an [implementation](../../manual_user/area_modules/Course_Planner_Implementations.md).
+We distinguish between a [product](../../manual_user/area_modules/Course_Planner_Products.md#create_product) (e.g., a course that can be offered multiple times) and an [implementation](../../manual_user/area_modules/Course_Planner_Implementations/index.md).
 
 Example:<br>
 - A language course entitled "Spanish for Beginners" is created and planned as a product.
@@ -253,7 +253,7 @@ You can offer a course in the catalog as early as the planning phase and, for ex
 
 ![In the Catalog tab of an implementation, you open the Offers section and create an offer with the Add offer button, the menu next to it lists the available offer types](assets/course_planner_courses_implementation_catalog_v2_en.png){ class="shadow lightbox" title="Catalog tab of an implementation · 2026.10.09" }
 
-In the same tab, under "Settings", you use "Booking" to determine whether you can also add participants without an offer ("Allowed without booking order") or whether every addition goes through an offer ("Requires booking order"). [Settings in the Catalog tab >](../../manual_user/area_modules/Course_Planner_Implementations.md#tab_catalog_settings)
+In the same tab, under "Settings", you use "Booking" to determine whether you can also add participants without an offer ("Allowed without booking order") or whether every addition goes through an offer ("Requires booking order"). [Settings in the Catalog tab >](../../manual_user/area_modules/Course_Planner_Implementations/Catalog.md#tab_catalog_settings)
 
 
 [To the top of the page ^](#plan_and_run_courses_with_course_planner)
@@ -424,7 +424,7 @@ The sub-tab is only available if the element type of the implementation is set t
 Under "Configuration", you choose whether the implementation adopts the rules of its element type or whether you define them yourself with "Override". The rules in the "Content" context determine when the course is instantiated from the course template and when its course status changes automatically. The rules in the "Implementation" context change the status of the implementation itself, for example to "Confirmed" before the begin or to "Finished" at the end of the execution period.
 
 You can find more about the automation in the user manual under:<br>
-[Course Planner: Implementations >](../../manual_user/area_modules/Course_Planner_Implementations.md#tab_settings_automation)
+[Implementations: Settings - Automation >](../../manual_user/area_modules/Course_Planner_Implementations/Settings/Automation.md#tab_settings_automation)
 
 
 [To the top of the page ^](#plan_and_run_courses_with_course_planner)
@@ -439,7 +439,7 @@ You can find more about the automation in the user manual under:<br>
 [Basic concepts >](../../manual_user/basic_concepts/index.md)<br>
 [How do I plan and run a product with several courses with the Course Planner? >](../course_planner_curriculum/course_planner_curriculum.md)<br>
 [Course Planner: Products >](../../manual_user/area_modules/Course_Planner_Products.md)<br>
-[Course Planner: Implementations >](../../manual_user/area_modules/Course_Planner_Implementations.md)<br>
+[Course Planner: Implementations >](../../manual_user/area_modules/Course_Planner_Implementations/index.md)<br>
 [Module Course Planner >](../../manual_admin/administration/Modules_Course_Planner.md)<br>
 [Course Planner: Events >](../../manual_user/area_modules/Course_Planner_Events.md)<br>
 [Catalog 2.0 - Offers >](../../manual_user/area_modules/catalog2.0_angebote.md)<br>

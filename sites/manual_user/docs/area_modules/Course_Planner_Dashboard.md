@@ -107,7 +107,7 @@ The button "Edit overview" is below the widgets. Use it to rearrange the tiles, 
 
 **Further reading**<br>
 [Course Planner: Products >](../area_modules/Course_Planner_Products.md)<br>
-[Course Planner: Implementations >](../area_modules/Course_Planner_Implementations.md)<br>
+[Course Planner: Implementations >](../area_modules/Course_Planner_Implementations/index.md)<br>
 [Course Planner: Events >](../area_modules/Course_Planner_Events.md)<br>
 [Course Planner: Certification programs >](../area_modules/Course_Planner_Certification_Programs.md)<br>
 [Course Planner: Reports >](../area_modules/Course_Planner_Reports/index.md)

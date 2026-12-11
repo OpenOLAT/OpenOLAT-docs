@@ -209,7 +209,7 @@ OpenOlat opens the list in a new browser window and opens your browser's print d
 
 The list contains the appointments of all calendars that you have switched on in the "Show" column of the calendar list. For appointments of which you may only see the time information, "(Calendar details hidden)" appears instead of the subject.
 
-You find the "Print" icon in the personal calendar, in the course calendar, in the group calendar and in the timetable of an [implementation](../area_modules/Course_Planner_Implementations.md) in the Course Planner. The calendars in the [Rooms](../area_modules/Course_Planner_Rooms.md) area of the Course Planner, the [schedule of a project](../area_modules/Project_Schedule.md) and the "Show room bookings" view of the [BigBlueButton](../learningresources/bigbluebutton/index.md) and [Microsoft Teams](../learningresources/Course_Element_Microsoft_Teams.md) course elements have no "Print" icon. [:octicons-tag-16:{ title="from Release 21.1.1 (OO-9931)" }](https://track.frentix.com/issue/OO-9931)
+You find the "Print" icon in the personal calendar, in the course calendar, in the group calendar and in the timetable of an [implementation](../area_modules/Course_Planner_Implementations/index.md) in the Course Planner. The calendars in the [Rooms](../area_modules/Course_Planner_Rooms.md) area of the Course Planner, the [schedule of a project](../area_modules/Project_Schedule.md) and the "Show room bookings" view of the [BigBlueButton](../learningresources/bigbluebutton/index.md) and [Microsoft Teams](../learningresources/Course_Element_Microsoft_Teams.md) course elements have no "Print" icon. [:octicons-tag-16:{ title="from Release 21.1.1 (OO-9931)" }](https://track.frentix.com/issue/OO-9931)
 
 [To the top of the page ^](#calendar)
 
@@ -247,7 +247,7 @@ Other systems, for example PerformX, can write appointments into OpenOlat calend
 [Personal menu >](../personal_menu/index.md)<br>
 [User tools >](Personal_Tools/index.md)<br>
 [Security >](../../manual_admin/administration/Login_Security.md)<br>
-[Course Planner: Implementations >](../area_modules/Course_Planner_Implementations.md)<br>
+[Course Planner: Implementations >](../area_modules/Course_Planner_Implementations/index.md)<br>
 [Course Planner: Rooms >](../area_modules/Course_Planner_Rooms.md)<br>
 [Projects - Schedule >](../area_modules/Project_Schedule.md)<br>
 [Course Element "BigBlueButton" >](../learningresources/bigbluebutton/index.md)<br>

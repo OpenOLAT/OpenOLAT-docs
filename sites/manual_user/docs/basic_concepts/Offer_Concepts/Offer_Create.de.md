@@ -147,6 +147,6 @@ OpenOlat erstellt die Mitgliedschaft automatisch, wenn die Person den Kurs öffn
 **Weiterführend**<br>
 [Stornierung >](Offer_Cancellation.de.md)<br>
 [Katalog 2.0 - Angebote >](../../area_modules/catalog2.0_angebote.de.md)<br>
-[Course Planner: Durchführungen >](../../area_modules/Course_Planner_Implementations.de.md)
+[Course Planner: Durchführungen >](../../area_modules/Course_Planner_Implementations/index.de.md)
 
 [Zum Seitenanfang ^](#offer_create)

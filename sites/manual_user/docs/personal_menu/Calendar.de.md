@@ -209,7 +209,7 @@ OpenOlat öffnet die Liste in einem neuen Browserfenster und darin den Druckdial
 
 Die Liste enthält die Termine aller Kalender, die Sie in der Kalenderliste in der Spalte "Anzeigen" eingeschaltet haben. Bei Terminen, von denen Sie nur die Zeitangabe sehen dürfen, steht statt des Titels "(Kalenderdetails verborgen)".
 
-Das Symbol "Drucken" finden Sie im persönlichen Kalender, im Kurskalender, im Gruppenkalender und im Stundenplan einer [Durchführung](../area_modules/Course_Planner_Implementations.de.md) im Course Planner. Kein Symbol "Drucken" haben die Kalender im Bereich [Räume](../area_modules/Course_Planner_Rooms.de.md) des Course Planners, der [Terminplan eines Projekts](../area_modules/Project_Schedule.de.md) und die Ansicht "Raumbuchungen anzeigen" der Kursbausteine [BigBlueButton](../learningresources/bigbluebutton/index.de.md) und [Microsoft Teams](../learningresources/Course_Element_Microsoft_Teams.de.md). [:octicons-tag-16:{ title="ab Release 21.1.1 (OO-9931)" }](https://track.frentix.com/issue/OO-9931)
+Das Symbol "Drucken" finden Sie im persönlichen Kalender, im Kurskalender, im Gruppenkalender und im Stundenplan einer [Durchführung](../area_modules/Course_Planner_Implementations/index.de.md) im Course Planner. Kein Symbol "Drucken" haben die Kalender im Bereich [Räume](../area_modules/Course_Planner_Rooms.de.md) des Course Planners, der [Terminplan eines Projekts](../area_modules/Project_Schedule.de.md) und die Ansicht "Raumbuchungen anzeigen" der Kursbausteine [BigBlueButton](../learningresources/bigbluebutton/index.de.md) und [Microsoft Teams](../learningresources/Course_Element_Microsoft_Teams.de.md). [:octicons-tag-16:{ title="ab Release 21.1.1 (OO-9931)" }](https://track.frentix.com/issue/OO-9931)
 
 [Zum Seitenanfang ^](#calendar)
 
@@ -247,7 +247,7 @@ Andere Systeme, zum Beispiel PerformX, können über die REST-Schnittstelle Term
 [Persönliches Menü >](../personal_menu/index.de.md)<br>
 [Persönliche Werkzeuge >](Personal_Tools/index.de.md)<br>
 [Sicherheit >](../../manual_admin/administration/Login_Security.de.md)<br>
-[Course Planner: Durchführungen >](../area_modules/Course_Planner_Implementations.de.md)<br>
+[Course Planner: Durchführungen >](../area_modules/Course_Planner_Implementations/index.de.md)<br>
 [Course Planner: Räume >](../area_modules/Course_Planner_Rooms.de.md)<br>
 [Projekte - Terminplan >](../area_modules/Project_Schedule.de.md)<br>
 [Kursbaustein "BigBlueButton" >](../learningresources/bigbluebutton/index.de.md)<br>

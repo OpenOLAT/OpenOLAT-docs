@@ -18,7 +18,7 @@ Jedes Widget lässt sich persönlich ein- und ausblenden und in der Reihenfolge 
 |---|---|---|
 | Course Planner, Einstiegsseite | Durchführungen, Termine, To-do | [Course Planner: Dashboard >](../area_modules/Course_Planner_Dashboard.de.md) |
 | Produkt, Tab Übersicht | Durchführungen, Termine, To-do | [Course Planner: Produkte >](../area_modules/Course_Planner_Products.de.md) |
-| Durchführung, Tab Übersicht | Mitglieder, Termine, Kursinhalt, To-do, Katalog | [Course Planner: Durchführungen >](../area_modules/Course_Planner_Implementations.de.md) |
+| Durchführung, Tab Übersicht | Mitglieder, Termine, Kursinhalt, To-do, Katalog | [Durchführungen: Übersicht >](../area_modules/Course_Planner_Implementations/Overview.de.md) |
 | Coaching, Einstiegsseite | Kurse, Termine | [Coaching - Übersicht >](../area_modules/Coaching/index.de.md) |
 | Zertifikatsprogramm, Übersicht | Aktive Mitglieder | [Course Planner: Zertifikatsprogramme >](../area_modules/Course_Planner_Certification_Programs.de.md) |
 
@@ -110,7 +110,7 @@ Als Systemadministrator:in legen Sie den Systemstandard im Bearbeitungsmodus üb
 **Auf dieser Seite erwähnt**<br>
 [Course Planner: Dashboard >](../area_modules/Course_Planner_Dashboard.de.md)<br>
 [Course Planner: Produkte >](../area_modules/Course_Planner_Products.de.md)<br>
-[Course Planner: Durchführungen >](../area_modules/Course_Planner_Implementations.de.md)<br>
+[Course Planner: Durchführungen >](../area_modules/Course_Planner_Implementations/index.de.md)<br>
 [Coaching - Übersicht >](../area_modules/Coaching/index.de.md)<br>
 [Course Planner: Zertifikatsprogramme >](../area_modules/Course_Planner_Certification_Programs.de.md)<br>
 [Persönliche Werkzeuge: Absenzen >](../personal_menu/Absences.de.md)

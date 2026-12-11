@@ -170,7 +170,7 @@ Zusätzlich können Sie in einem weiteren Abschnitt eigene Erinnerungen anlegen,
 Bedingung für die Erlangung eines Zertifikates ist das erfolgreiche Absolvieren einer der hier aufgelisteten Durchführungen (ODER-Verknüpfung, es genügt eine der hier aufgelisteten Durchführungen). Ob es sich um Durchführungen des genau gleichen Produkts oder Kurses handelt, spielt keine Rolle. Deshalb ist die Auswahl mit Bedacht zu treffen um eine Gleichwertigkeit zu gewährleisten.
 
 Durchführungen vom Typ Einzelkurs können auch direkt in der Durchführung mit dem Zertifikatsprogramm verknüpft werden: in den Einstellungen der Durchführung im Unter-Tab "Bewertung". [:octicons-tag-16:{ title="ab Release 21.0 (OO-9499)" }](https://track.frentix.com/issue/OO-9499){:target="_blank"}<br>
-[Mehr dazu >](Course_Planner_Implementations.de.md#tab_settings_assessment)
+[Mehr dazu >](Course_Planner_Implementations/Settings/Assessment.de.md#tab_settings_assessment)
 
 ![Verknüpfte Durchführung mit Typ, Zahl der Teilnehmer:innen, Spalte #Bestanden und Status, dazu der Button Durchführung hinzufügen](assets/course_planner_certification_programs_config_implementations_v3_de.png){ class="shadow lightbox" title="Tab Durchführungen eines Zertifikatsprogramms · 2026.10.07" }
 
@@ -392,7 +392,7 @@ Wird eine Teilnehmer:in in der Benutzerverwaltung ausgewählt, befindet sich dor
 [Wie kann ich mit dem Course Planner Zertifikatsprogramme erstellen? >](../../manual_how-to/certification_programs/certification_programs.de.md)<br>
 [Übersichtsseiten und Widgets >](../basic_concepts/Dashboard_Concept.de.md)<br>
 [e-Assessment Administration: Zertifikate >](../../manual_admin/administration/e-Assessment_Certificates.de.md)<br>
-[Course Planner: Durchführungen >](../area_modules/Course_Planner_Implementations.de.md)<br>
+[Course Planner: Durchführungen >](../area_modules/Course_Planner_Implementations/index.de.md)<br>
 [Kurseinstellungen - Tab Bewertung: Zertifikate und Rezertifizierung >](../learningresources/Course_Settings_Assessment_Certificate.de.md)<br>
 [Persönliche Erfolge/Leistungen: Zertifikate >](../personal_menu/Certificates.de.md)
 

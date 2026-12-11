@@ -14,7 +14,7 @@ Hierzu zählen:
 
 Grundsätzlich können Formulare auch direkt im Kurs über den jeweiligen Kursbaustein erstellt werden.
 
-Ausserhalb von Kursen setzt der Course Planner Formulare beim Buchen ein: Ein Angebot einer Durchführung kann Formulare verlangen, die die buchende Person als Schritte ausfüllt. [Formulare für Buchungsaufträge >](../area_modules/Course_Planner_Implementations.de.md#booking_order_forms) [:octicons-tag-16:{ title="ab Release 21.1 (OO-9724)" }](https://track.frentix.com/issue/OO-9724){:target="_blank"}
+Ausserhalb von Kursen setzt der Course Planner Formulare beim Buchen ein: Ein Angebot einer Durchführung kann Formulare verlangen, die die buchende Person als Schritte ausfüllt. [Formulare für Buchungsaufträge >](../area_modules/Course_Planner_Implementations/Catalog.de.md#booking_order_forms) [:octicons-tag-16:{ title="ab Release 21.1 (OO-9724)" }](https://track.frentix.com/issue/OO-9724){:target="_blank"}
 
 !!! tip "Tipp"
 
@@ -34,7 +34,7 @@ Zu beachten ist, dass sobald ein Formular im Kurs eingebunden und aufgerufen wur
 [Kursbaustein "Aufgabe" >](../learningresources/Course_Element_Task/index.de.md)<br>
 [Formular in der Portfolio 2.0 Vorlage >](../learningresources/Forms_in_the_ePortfolio_template.de.md)<br>
 [Kursbaustein "Portfolioaufgabe" >](../learningresources/Course_Element_Portfolio_Task.de.md)<br>
-[Course Planner: Durchführungen >](../area_modules/Course_Planner_Implementations.de.md)<br>
+[Course Planner: Durchführungen >](../area_modules/Course_Planner_Implementations/index.de.md)<br>
 [Autorenbereich - Übersicht >](../area_modules/Authoring/index.de.md)
 
 [Zum Seitenanfang ^](#forms_in_courses)

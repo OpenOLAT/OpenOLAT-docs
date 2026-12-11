@@ -60,7 +60,7 @@ If the internal and external offer should differ (e.g. internal free of charge, 
 
     You can also offer implementations from the Course Planner in the external catalog. For the course of such an implementation, the option "Use in Course Planner" is selected under `Course > Administration > Settings > Tab "Share" > Section "Usage"`. You then create the offer in the implementation, not in the course.
 
-    More on this under [Course Planner: Implementations](Course_Planner_Implementations.md#tab_catalog).
+    More on this under [Course Planner: Implementations](Course_Planner_Implementations/Catalog.md#tab_catalog).
 
 
 ### Direct link to an offer {: #web_catalog_direct_link}
@@ -85,7 +85,7 @@ If you share the link to the external catalog on LinkedIn, in Teams or another n
 
 ## Further information {: #further_information}
 
-[Course Planner: Implementations >](Course_Planner_Implementations.md)<br>
+[Implementations: Catalog >](Course_Planner_Implementations/Catalog.md)<br>
 [Navigation >](../basic_concepts/Navigation.md)<br>
 [Module SEO / OAI-PMH metadata >](../../manual_admin/administration/Modules_OAI.md)<br>
 [Module Catalog >](../../manual_admin/administration/Modules_Catalog_2.0.md)<br>

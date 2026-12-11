@@ -163,6 +163,7 @@ plugins:
           Aufgabe  : Aufgabe
           Authorisation in courses : Rechte in Kursen
           Authoring : Autorenbereich
+          Automation : Automatisierung
           Award course badges : Kurs-Badges vergeben
           Badges: Badges
           Bookings and invoices : Buchungen und Rechnungen
@@ -209,10 +210,12 @@ plugins:
           Components : Bestandteile
           Configuration : Konfiguration
           Contact tracing : Kontaktverfolgung
+          Content : Kursinhalt
           Content domain : Inhaltsdomäne
           Content Editor : Content Editor
           Convert to learning path course : In Lernpfad-Kurs konvertieren
           Copy : Kopieren
+          Copy element : Element kopieren
           Copy with wizard : Kopieren mit Wizard
           Core functions : Core-Konfiguration
           Correction workflow : Korrektur-Workflow
@@ -381,6 +384,7 @@ plugins:
           Info : Info
           Info messages : Mitteilungen
           Info page : Infoseite
+          Infos : Infos
           Information on OpenOlat : Informationen zu OpenOlat
           Instant Messaging : Instant-Messaging
           Introduction for authors : Einführung für Autor:innen
@@ -437,7 +441,7 @@ plugins:
           Media Center : Media Center
           Media items : Einzelmedien
           Mediasite : Mediasite
-          Members : Teilnehmer:innen
+          Members : Mitglieder
           Metadata : Metadaten
           Members management : Mitgliederverwaltung
           Microsoft Teams : Microsoft Teams

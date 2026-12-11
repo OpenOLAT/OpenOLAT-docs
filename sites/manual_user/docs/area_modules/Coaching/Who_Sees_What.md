@@ -32,7 +32,7 @@ The entry page shows you the buttons and widgets that match your roles. Some als
 
 The roles that open a button come from four families:
 
-* **Course roles**: You are the owner or a coach of a course or of another learning resource. You also count as a coach if you coach the course through a group or an [implementation](../Course_Planner_Implementations.md#definition). Owners count in every status from "Preparation" to "Finished", coaches from "Access for coach" to "Finished".
+* **Course roles**: You are the owner or a coach of a course or of another learning resource. You also count as a coach if you coach the course through a group or an [implementation](../Course_Planner_Implementations/index.md#definition). Owners count in every status from "Preparation" to "Finished", coaches from "Access for coach" to "Finished".
 * **Roles in the Course Planner**: You are a master coach, coach or course owner of an implementation in the [Course Planner](../Course_Planner/index.md), the area for planning educational products. These roles only count if the Course Planner module is switched on.
 * **Organisation roles**: You are a [line manager or an education manager](../../basic_concepts/Roles/index.md#org), or you have a role from a [user relation](../../basic_concepts/Roles/index.md#relations), for example as a mentor. The administrative roles administrator, learning resource manager and principal also belong here.
 * **Other roles**: You are a teacher of an event, a corrector of a test or the owner of a test with correction workflow.
@@ -68,7 +68,7 @@ You cannot show a missing button yourself. It appears as soon as you meet the co
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Course Planner: Implementations >](../Course_Planner_Implementations.md)<br>
+[Course Planner: Implementations >](../Course_Planner_Implementations/index.md)<br>
 [Course Planner: Overview >](../Course_Planner/index.md)<br>
 [Roles and Rights: Which roles are available? >](../../basic_concepts/Roles/index.md)<br>
 [Coaching - People >](../Coaching_People/index.md)<br>

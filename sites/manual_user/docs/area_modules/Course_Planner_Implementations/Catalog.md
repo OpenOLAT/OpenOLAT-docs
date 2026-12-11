@@ -1,0 +1,127 @@
+# Implementations: Catalog [:octicons-tag-16:{ title="from Release 20.0 (OO-8236)" }](https://track.frentix.com/issue/OO-8236){:target="_blank"} {: #tab_catalog}
+
+If an implementation is to be bookable in the catalog, you create an [offer](../catalog2.0_angebote.md) for it, as for every catalog entry.
+
+You find the tab under:<br>
+`Course Planner > Implementations > "your implementation" > Tab "Catalog"`<br>
+The tab only appears for the implementation itself, not for its subordinate elements. In addition, access control and Catalog V2 must be switched on in the system administration.
+
+For the offer types "Freely available" and "Access code", you decide in the offer with the switch "Cancelable" whether participants may cancel their booking themselves, at any time or only until the begin date, see [Offer concepts: Cancellation](../../basic_concepts/Offer_Concepts/Offer_Cancellation.md#offer_cancellation). [:octicons-tag-16:{ title="from Release 21.1.2 (OO-9977)" }](https://track.frentix.com/issue/OO-9977){:target="_blank"}
+
+The "Offers" subsection shows, from top to bottom, the overview, the settings, the offers with the "Add offer" button and the booking order forms.
+
+![The overview, the Settings section and the offers of an implementation with the Add offer button](../assets/course_planner_implementations_tab_catalog1_v2_en.png){ class="shadow lightbox" title="Offers subsection in the Catalog tab · 2026.09.28" }
+
+To draw the attention of potential participants to an offer in the catalog, you send a direct link to the offer, for example by e-mail. You will find the links in the overview of the offers, row "Access", link "Links" (per implementation in the Catalog tab). The "Links" dialog lists one direct link each for the external and the internal catalog. Next to each link are the buttons "Copy to clipboard" and "Show QR code", see [Copy links and pass them on as a QR code](../../basic_concepts/Navigation.md#url_field). [:octicons-tag-16:{ title="from Release 21.1.2 (OO-9982)" }](https://track.frentix.com/issue/OO-9982){:target="_blank"}
+
+![Links dialog with one direct link each for the external and the internal catalog, each with the buttons for copying and for the QR code; the QR code of the external catalog is shown](../assets/course_planner_implementations_tab_catalog3_v3_en.png){ class="shadow lightbox" title="Links dialog in the Catalog tab · 2026.11.09" }
+
+## Settings {: #tab_catalog_settings}
+
+In the "Settings" section below the overview, you define whether every participation in this implementation must be booked through an offer and how high up the implementation appears in the catalog.
+
+- **Booking**: The setting determines whether adding a participant in the Course Planner requires a booking through an offer. With "Allowed without booking order" (default), the wizard in the Members tab also offers adding participants without an offer. With "Requires booking order", this option is missing and every addition goes through an offer. The setting applies to the whole implementation, not to a single offer.
+- **Catalog priority when sorting**: Priority determines how high up an offer appears in the catalog. Use the "Edit" button next to the value to change it. The row only appears if "Sorting by priority" is switched on in the system administration: `Administration > Modules > Catalog > Tab "Settings"`. [More about sorting by priority >](../catalog2.0_sort_offers.md#sorting_microsites_define_priority)
+
+![The Booking selection with Allowed without booking order and Requires booking order, below it the Catalog priority when sorting with the Edit button](../assets/course_planner_implementations_tab_catalog_settings_v1_en.png){ class="shadow lightbox" title="Settings section in the Catalog tab · 2026.09.28" }
+
+## Booking order forms [:octicons-tag-16:{ title="from Release 21.1 (OO-9724)" }](https://track.frentix.com/issue/OO-9724){:target="_blank"} {: #booking_order_forms}
+
+If an implementation needs more than a name and a billing address at booking, for example dietary requirements, prior knowledge or a membership number, forms collect the information needed when booking an offer. For each offer, you define which forms are used and in what order. An offer for working professionals can thus ask different questions than an offer of the same implementation for students. The answers are then available in three places: with the form in the implementation, with the booking order and with the membership of the person.
+
+A [form learning resource](../../learningresources/Form/index.md) serves as the form. The section only exists for implementations in the Course Planner, not for offers of a course or another learning resource. Offers of the offer type PayPal Checkout do not use forms. Everyone who may edit the implementation can add, use and remove forms; the roles are listed in the [rights matrix](../Course_Planner/index.md#rights_matrix).
+
+A form is used in two stages. First you add it to the implementation, then you switch it on in the individual offer. A form that has only been added is not yet required at booking.
+
+### Add form {: #booking_order_forms_add}
+
+You will find the section "Booking order forms" below the offers:<br>
+`Course Planner > Implementations > "your implementation" > Tab Catalog > Offers > Button "Add form"`
+
+You can choose form learning resources with the usage "Embedding" that you can access in the authoring area. The dialog opens with your "Favourites"; you find all other forms under "My entries" or "Search form". The chosen form is then available to all offers of the implementation, but no offer uses it yet.
+
+![The forms with step name, position per offer and the counters per status, plus Export data and Add form](../assets/course_planner_implementations_tab_catalog_forms_v1_en.png){ class="shadow lightbox" title="Booking order forms section in the Catalog tab · 2026.09.28" }
+
+The table lists for each form:
+
+- **Title** and "Reference" of the form learning resource.
+- **Step name**: the label under which the form appears as a step when booking. When the form is added, OpenOlat takes over the title of the form. A click on the step name opens "Edit step name"; the field must not be left empty.
+- **Offer**: one column for each offer of the implementation, labelled with the internal label of the offer or, if none is set, with its offer type. If the offer uses the form, the column shows its position.
+- **#Open, #Completed, #Cancelled**: the number of forms per status. "Open" is a form that belongs to a booking order but has not been filled in yet. "Completed" is a filled-in form. A form becomes "Cancelled" when its booking order is cancelled.
+
+The views "Used" and "Not used" narrow the list down to forms that at least one offer uses or that no offer uses. Under the 3 dots at the end of the row, "Open form" opens the form learning resource and "Remove form" takes the form out of the implementation.
+
+### Use a form in an offer {: #booking_order_forms_offer}
+
+For a form to be required at booking, switch it on in the offer. To do this, open the offer for editing. If the implementation has forms, the dialog shows the section "Booking order forms". There you determine which forms are used for the offer and in what order.
+
+- **Use**: The toggle adds the form to this offer. It is switched off at first.
+- **Position**: Use the arrows to set the order of the forms used and thus the order of the steps when booking.
+- **Title, Reference and Step name** are for orientation. You change the step name in the table of the implementation.
+
+OpenOlat applies the changes when you save the offer.
+
+![Two forms in use with the Use toggle switched on and the arrows for the position, below them a form that is not used](../assets/course_planner_implementations_offer_forms_v1_en.png){ class="shadow lightbox" title="Booking order forms section in the dialog of an offer · 2026.09.28" }
+
+If persons have already booked the offer, OpenOlat creates one form with the status "Open" for each of their booking orders when you switch it on. These persons count under "#Open" until someone fills in the form via "Edit form".
+
+### Forms when booking [:octicons-tag-16:{ title="from Release 21.1 (OO-9742)" }](https://track.frentix.com/issue/OO-9742){:target="_blank"} {: #booking_order_forms_booking}
+
+When a person books an offer that uses forms, OpenOlat guides them through a wizard. Each form is a separate step, labelled with the step name and in the order of the position. This applies to the offer types Freely available, Access code and Invoice. The booking is only completed once all forms have been filled in; the answers are then stored with the booking order with the status "Completed". The forms of the chosen offer also appear as steps when [adding participants](Members.md#add_members) in the Members tab. How the booking person goes through the wizard is described in [Booking with forms as a wizard](../catalog2.0_angebote.md#offer_booking_wizard).
+
+### View and export answers {: #booking_order_forms_answers}
+
+If you expand the row of a form in the table of the implementation, all persons appear with offer, booking order, status and submission date. The views "Open", "Completed" and "Cancelled" and the "Status" filter narrow the list down. "Open form" opens the form learning resource in a new browser tab, "Export" downloads the answers of this one form.
+
+![The expanded row of a form with the persons, their offer, booking order, status and submission date and the views Open, Completed and Cancelled](../assets/course_planner_implementations_tab_catalog_forms_details_v1_en.png){ class="shadow lightbox" title="Expanded form in the Booking order forms section · 2026.09.28" }
+
+"View form" shows the filled-in form. Above it you see the implementation and the person as well as offer, booking order, submission date and status. "Edit form" under the 3 dots corrects the answers as long as the form has the status "Open" or "Completed". A cancelled form can only be viewed.
+
+![A filled-in form, above it the implementation and the person as well as offer, booking order, submission date and status](../assets/course_planner_implementations_form_view_v1_en.png){ class="shadow lightbox" title="View of a filled-in form · 2026.09.28" }
+
+"Export data" above the table downloads the answers of all forms shown. For each form, OpenOlat creates an Excel file with the sheets "Response - Completed" and "Response - All". With several forms, with a form that contains the element "Upload file" or with a configured PDF service, you receive a ZIP file. It contains the Excel files, the uploaded files and, with a configured PDF service, each form as a PDF.
+
+The detail view of a [booking order](#tab_catalog_booking_orders) and the detail view of a [membership](Members.md#tab_members) list the same forms with status and submission date.
+
+### Disable or remove a form {: #booking_order_forms_remove}
+
+There are two ways to take a form out of booking. They differ in what happens to the submitted forms:
+
+- **Switching off Use** in the dialog of the offer: The form is no longer used when booking this offer. The submitted forms remain. If submitted forms already exist, you confirm the step in the "Disable form" dialog.
+- **Remove form** in the table of the implementation: The form leaves the implementation and all its offers. OpenOlat deletes the submitted forms.
+
+!!! danger "Attention"
+    "Remove form" deletes all submitted forms of this form. If the answers are to be kept, switch off "Use" in the offers instead or export the data beforehand.
+
+## Booking orders [:octicons-tag-16:{ title="from Release 20.0 (OO-8318)" }](https://track.frentix.com/issue/OO-8318){:target="_blank"} {: #tab_catalog_booking_orders}
+
+If the implementation has offers, you find the booking orders and their details in the "Catalog" tab in the "Booking orders" subsection.
+
+The tabs "All", "Open", "Done", "Paid", "Canceled" and "Error" as well as the filters "Status", "Offer type" and "Offer" narrow down the list. If the offer type Invoice is available, the tabs "Adjusted amount" and "Address proposal" are added. "Adjusted amount" shows the orders whose price or cancellation fee differs from the offer, for example after "Change price". "Address proposal" shows the orders whose billing address the person entered themselves with "Other organisation address" when booking, instead of choosing a stored address of their organisation. What the statuses mean, which tab shows which statuses and what to do with which status is described in [Offer types: Status of booking orders](../../learningresources/Offer_Types.md#order_status). "Export booking orders" gives you the booking orders of the implementation as an Excel file. It contains the same columns as the [Booking orders report](../Reports_BookingOrders.md), so with the [customer number](../../../manual_admin/administration/Modules_Organisations.md#customer_number) switched on also the three customer number columns.
+
+The menu at the end of a row is available for orders via "Invoice" and offers different actions depending on the status of the order. For an order with the status "Open" and a price these are «Set as "Paid"» and "Change price", for an order with the status "Paid" «Set as "Open"». If the order has no price, these actions are missing. If there is a billing address or an address proposal, you change the address of an order with the status "Open" with "Change billing address". "Write off booking order" is available for every order with the status "Open", "Change cancellation fee" for a canceled order with a cancellation fee. If you select several orders, you set the orders via "Invoice" among them at once with the buttons «Set as "Paid"» or «Set as "Open"».
+
+![The Export booking orders button, tabs and filters by Status, Offer type and Offer, plus a note icon for the participant's comment](../assets/course_planner_implementations_tab_catalog2_v2_en.png){ class="shadow lightbox" title="Booking orders subsection of the Catalog tab · 2026.09.30" }
+
+If the booked offer requires forms, the detail view of a booking order shows the section "Booking order forms" with title, reference, step name, status and submission date. There, the forms can be viewed and, as long as their status is "Open" or "Completed", edited.
+
+If a booking order has a billing address with a recorded customer number, its detail view shows the number as the first line of the billing address.
+
+## Further information {: #further_information}
+
+**Mentioned on this page**<br>
+[Catalog 2.0 - Offers >](../catalog2.0_angebote.md)<br>
+[Cancellation >](../../basic_concepts/Offer_Concepts/Offer_Cancellation.md)<br>
+[Navigation >](../../basic_concepts/Navigation.md)<br>
+[Catalog 2.0 - Sorting/order >](../catalog2.0_sort_offers.md)<br>
+[Forms - Overview >](../../learningresources/Form/index.md)<br>
+[Course Planner: Overview >](../Course_Planner/index.md)<br>
+[Implementations: Members >](Members.md)<br>
+[Offer types >](../../learningresources/Offer_Types.md)<br>
+[Reports: Booking orders >](../Reports_BookingOrders.md)<br>
+[Module Organisations (Administration manual) >](../../../manual_admin/administration/Modules_Organisations.md)
+
+**Further reading**<br>
+[Course Planner: Implementations >](index.md)
+
+[To the top of the page ^](#tab_catalog)

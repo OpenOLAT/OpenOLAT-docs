@@ -39,14 +39,14 @@ Jede Buchung über ein Angebot hält OpenOlat als Buchungsauftrag fest. Der Buch
 
 * **Im Course Planner:** Wer die Mitglieder der Durchführung verwaltet, wählt über der Mitgliederliste "Ausstehend" und entscheidet mit "Akzeptieren" oder "Ablehnen", für alle Personen auf einmal mit "Alle akzeptieren":<br>
 `Course Planner > Durchführungen > "Ihre Durchführung" > Tab Mitglieder`<br>
-Siehe [Tab Mitglieder](../../area_modules/Course_Planner_Implementations.de.md#tab_members).
+Siehe [Tab Mitglieder](../../area_modules/Course_Planner_Implementations/Members.de.md#tab_members).
 * **Im Coaching:** Ist das Bezahlungsmodul Rechnung eingeschaltet, entscheiden auch Linienvorgesetzte und Ausbildungsverantwortliche mit den Rechten "Buchungen anzeigen" und "Ausstehende Kursbuchungen" in der Detailansicht der buchenden Person im Tab "Buchungen", siehe [Ausstehende Mitgliedschaften genehmigen](../../area_modules/Coaching_Pending_Memberships.de.md#linemanager_educationmanager_confirm_membership).
 
 Mit der Option "Standard" ist die Mitgliedschaft gleich nach der Buchung aktiv.
 
 Ob Teilnehmende eine gebuchte Durchführung selbst stornieren dürfen, legen Sie im Angebot fest, siehe [Stornierung](Offer_Cancellation.de.md#offer_cancellation).
 
-Braucht eine Durchführung beim Buchen weitere Angaben, etwa Essenswünsche oder Vorkenntnisse, kann ein Angebot der Durchführung Formulare verlangen. Die buchende Person füllt sie als Schritte beim Buchen aus, die Antworten stehen danach beim Buchungsauftrag. Das ist nur bei Angeboten von Durchführungen im Course Planner möglich, nicht bei Kursangeboten und nicht bei der Angebotsart PayPal Checkout. [Formulare für Buchungsaufträge >](../../area_modules/Course_Planner_Implementations.de.md#booking_order_forms) [:octicons-tag-16:{ title="ab Release 21.1 (OO-9724)" }](https://track.frentix.com/issue/OO-9724){:target="_blank"}
+Braucht eine Durchführung beim Buchen weitere Angaben, etwa Essenswünsche oder Vorkenntnisse, kann ein Angebot der Durchführung Formulare verlangen. Die buchende Person füllt sie als Schritte beim Buchen aus, die Antworten stehen danach beim Buchungsauftrag. Das ist nur bei Angeboten von Durchführungen im Course Planner möglich, nicht bei Kursangeboten und nicht bei der Angebotsart PayPal Checkout. [Formulare für Buchungsaufträge >](../../area_modules/Course_Planner_Implementations/Catalog.de.md#booking_order_forms) [:octicons-tag-16:{ title="ab Release 21.1 (OO-9724)" }](https://track.frentix.com/issue/OO-9724){:target="_blank"}
 
 Mit Formularen wird die Buchung zu einem Assistenten mit mehreren Schritten, und der Buchungsauftrag entsteht erst im letzten Schritt. [Buchung mit Formularen als Assistent >](../../area_modules/catalog2.0_angebote.de.md#offer_booking_wizard) [:octicons-tag-16:{ title="ab Release 21.1 (OO-9742)" }](https://track.frentix.com/issue/OO-9742){:target="_blank"}
 
@@ -54,7 +54,7 @@ Angebote für Durchführungen erstellen Sie im Course Planner unter:<br>
 `Course Planner > Durchführungen > "Ihre Durchführung" > Tab Katalog > Button Angebote`<br>
 Welche Angebotsarten eine Durchführung bietet, zeigt [Angebotsarten für Durchführungen](Offer_Create.de.md#offer_types_implementations).
 
-[Mehr über das Anbieten von Durchführungen im Katalog >](../../area_modules/Course_Planner_Implementations.de.md#tab_catalog)
+[Mehr über das Anbieten von Durchführungen im Katalog >](../../area_modules/Course_Planner_Implementations/Catalog.de.md#tab_catalog)
 
 [zum Seitenanfang ^](#what_is_offered)
 
@@ -95,7 +95,7 @@ Passen Sie Metadaten und Beschreibung dieses Kurses an die enthaltene Lernressou
 [Angebote erstellen >](Offer_Create.de.md)<br>
 [Katalog 2.0 - Angebote >](../../area_modules/catalog2.0_angebote.de.md)<br>
 [Bezahlung und Kreditpunkte >](Offer_Payment.de.md)<br>
-[Course Planner: Durchführungen >](../../area_modules/Course_Planner_Implementations.de.md)<br>
+[Durchführungen: Mitglieder >](../../area_modules/Course_Planner_Implementations/Members.de.md)<br>
 [Coaching - Personen >](../../area_modules/Coaching_People/index.de.md)<br>
 [Coaching - Ausstehende Mitgliedschaften >](../../area_modules/Coaching_Pending_Memberships.de.md)<br>
 [Stornierung >](Offer_Cancellation.de.md)<br>

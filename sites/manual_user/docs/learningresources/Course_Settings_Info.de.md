@@ -15,7 +15,7 @@ Der Tab "Info" ist in vier Teile gegliedert, in dieser Reihenfolge: "Information
 
 !!! info "Wichtig"
 
-    Gehört der Kurs zu genau einer Durchführung vom Typ Einzelkurs im Course Planner, zeigt der Kurs unter "Infoseite" die Infos dieser Durchführung. Die Angaben aus dem Tab "Info" des Kurses erscheinen dann dort nicht. Pflegen Sie die Angaben in den Einstellungen der Durchführung, siehe [Course Planner: Durchführungen](../area_modules/Course_Planner_Implementations.de.md#tab_settings_infos).
+    Gehört der Kurs zu genau einer Durchführung vom Typ Einzelkurs im Course Planner, zeigt der Kurs unter "Infoseite" die Infos dieser Durchführung. Die Angaben aus dem Tab "Info" des Kurses erscheinen dann dort nicht. Pflegen Sie die Angaben in den Einstellungen der Durchführung, siehe [Course Planner: Durchführungen](../area_modules/Course_Planner_Implementations/Settings/Infos.de.md#tab_settings_infos).
 
 Wird die Lernressource von einem externen System verwaltet, pflegt dieses System die Angaben, und einzelne Felder sind gesperrt. Je nach Umfang der Verwaltung fehlen auch die Felder für Titelbild und Teaser-Film, und der Button "Speichern" erscheint nicht. Änderungen laufen dann über die Stelle, die das verwaltende System betreut.
 
@@ -62,7 +62,7 @@ Der Aufwand, mit dem Teilnehmer:innen rechnen müssen. Das Beispiel unter dem Fe
 
 Mit den Anzeigeeinstellungen bestimmen Sie, welche Abschnitte die Infoseite Ihres Kurses zeigt und wer dort als Dozent:in erscheint. So zeigt die Infoseite genau das, was Interessierte für ihre Entscheidung brauchen.
 
-Ein neu erstellter Kurs startet mit den Standardwerten, die Systemadministrator:innen in der System-Administration im [Modul Kurs](../../manual_admin/administration/Modules_Course.de.md#default_settings) festlegen. Eine Kopie übernimmt die Anzeigeeinstellungen des Originals. Die Standardwerte im [Modul Course Planner](../../manual_admin/administration/Modules_Course_Planner.de.md#default_settings) gelten nur für Durchführungen, nicht für Kurse. Durchführungen im Course Planner haben dieselben Anzeigeeinstellungen, die Unterschiede beschreibt [Course Planner: Durchführungen](../area_modules/Course_Planner_Implementations.de.md#tab_settings_infos).
+Ein neu erstellter Kurs startet mit den Standardwerten, die Systemadministrator:innen in der System-Administration im [Modul Kurs](../../manual_admin/administration/Modules_Course.de.md#default_settings) festlegen. Eine Kopie übernimmt die Anzeigeeinstellungen des Originals. Die Standardwerte im [Modul Course Planner](../../manual_admin/administration/Modules_Course_Planner.de.md#default_settings) gelten nur für Durchführungen, nicht für Kurse. Durchführungen im Course Planner haben dieselben Anzeigeeinstellungen, die Unterschiede beschreibt [Course Planner: Durchführungen](../area_modules/Course_Planner_Implementations/Settings/Infos.de.md#tab_settings_infos).
 
 ![Die vier Optionen unter Auf Infoseite anzeigen und darunter die Rollen mit ihrer Personenzahl, die als Dozent:innen erscheinen](assets/course_settings_info_form_v1_de.png){ class="shadow lightbox" title="Tab Info der Kurseinstellungen · 2026.10.09" }
 
@@ -107,7 +107,7 @@ Hier können Sie erläutern ob bzw. welche Bescheinigung die Teilnehmer:innen na
 **Auf dieser Seite erwähnt**<br>
 [Allgemeine Funktionen: Infoseite >](../learningresources/General_Functions_Infopage.de.md)<br>
 [Kurseinstellungen - Tab Metadaten >](../learningresources/Course_Settings_Metadata.de.md)<br>
-[Course Planner: Durchführungen >](../area_modules/Course_Planner_Implementations.de.md)<br>
+[Durchführungen: Einstellungen - Infos >](../area_modules/Course_Planner_Implementations/Settings/Infos.de.md)<br>
 [Löschen (eines Kurses/einer Lernressource) >](../learningresources/Course_Delete.de.md)<br>
 [Modul Kurs >](../../manual_admin/administration/Modules_Course.de.md)<br>
 [Modul Course Planner >](../../manual_admin/administration/Modules_Course_Planner.de.md)<br>

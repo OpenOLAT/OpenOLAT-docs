@@ -237,7 +237,7 @@ Some elements differ:
 You do not enter the details in a course, but in the settings of the implementation, in the sub-tabs "Metadata", "Infos" and "Execution":<br>
 `Course Planner > Implementations > "your implementation" > Tab "Settings"`
 
-More on this under [Course Planner: Implementations](../area_modules/Course_Planner_Implementations.md#tab_settings).
+More on this under [Course Planner: Implementations](../area_modules/Course_Planner_Implementations/Settings/index.md#tab_settings).
 
 [To the top of the page ^](#general_functions_info)
 
@@ -314,7 +314,7 @@ The details on usage, for example in which courses the learning resource is embe
 [Offer types >](Offer_Types.md)<br>
 [User tools: Booking orders >](../personal_menu/Bookings.md)<br>
 [Catalog 2.0 - Offers >](../area_modules/catalog2.0_angebote.md)<br>
-[Course Planner: Implementations >](../area_modules/Course_Planner_Implementations.md)<br>
+[Implementations: Settings >](../area_modules/Course_Planner_Implementations/Settings/index.md)<br>
 [Offer concepts >](../basic_concepts/Offer_Concepts/index.md)<br>
 [Course Settings - Tab Assessment >](Course_Settings_Assessment/index.md)<br>
 [Toolbar: My Course >](../learningresources/Toolbar_My_Course.md)<br>

@@ -178,7 +178,7 @@ Mehr über Angebote und den Katalog finden Sie hier:<br>
 [Katalog >](../../area_modules/catalog2.0/index.de.md)<br>
 [Angebotskonzepte: Die Angebotsarten >](../../basic_concepts/Offer_Concepts/Offer_Create.de.md#offer_types)<br>
 [Angebote erstellen >](../../area_modules/catalog2.0_angebote.de.md)<br>
-[Anbieten von Durchführungen im Katalog >](../../area_modules/Course_Planner_Implementations.de.md#tab_catalog)
+[Anbieten von Durchführungen im Katalog >](../../area_modules/Course_Planner_Implementations/Catalog.de.md#tab_catalog)
 
 [Zum Seitenanfang ^](#tab_share)
 
@@ -228,7 +228,7 @@ Ist der Kurs im Course Planner einem Produkt zugeordnet, zeigt der Block "Produk
 [Katalog 2.0 - Sortierung/Reihenfolge >](../../area_modules/catalog2.0_sort_offers.de.md)<br>
 [Katalog 2.0: Übersicht >](../../area_modules/catalog2.0/index.de.md)<br>
 [Katalog 2.0 - Angebote >](../../area_modules/catalog2.0_angebote.de.md)<br>
-[Course Planner: Durchführungen >](../../area_modules/Course_Planner_Implementations.de.md)<br>
+[Course Planner: Durchführungen >](../../area_modules/Course_Planner_Implementations/index.de.md)<br>
 [Kurseinstellungen - Tab Freigabe: LTI-Zugang zu einem Kurs konfigurieren >](../LTI_Share_courses.de.md)
 
 **Weiterführend**<br>

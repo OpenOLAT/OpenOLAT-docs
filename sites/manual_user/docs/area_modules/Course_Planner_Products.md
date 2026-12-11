@@ -23,7 +23,7 @@ Products are used in the Course Planner to plan an educational program with seve
 
 The implementations of a product can be offered in the [catalog](../../manual_user/area_modules/catalog2.0_angebote.md).
 
-If participants are not only assigned to a single course as members, but to the [Implementation](../../manual_user/area_modules/Course_Planner_Implementations.md) of a product, the membership is visible to the participants when they select the "Courses" option in the main menu.<br>
+If participants are not only assigned to a single course as members, but to the [Implementation](../../manual_user/area_modules/Course_Planner_Implementations/index.md) of a product, the membership is visible to the participants when they select the "Courses" option in the main menu.<br>
 Courses that are assigned to a product appear there in the "Educational products" section. Implementations that you have marked as favourites also appear there as separate buttons next to "My courses".
 
 ![Under the Educational products button participants find the courses of their implementations, implementations marked as favourites appear as separate buttons next to it](assets/course_planner_products_education_programs_v2_en.png){ class="shadow lightbox" title="Courses area · 2026.10.09" }
@@ -160,7 +160,7 @@ If a course already has coaches or participants, its usage can no longer be chan
 
 **Mentioned on this page**<br>
 [Catalog 2.0 - Offers >](../../manual_user/area_modules/catalog2.0_angebote.md)<br>
-[Course Planner: Implementations >](../../manual_user/area_modules/Course_Planner_Implementations.md)<br>
+[Course Planner: Implementations >](../../manual_user/area_modules/Course_Planner_Implementations/index.md)<br>
 [Working with tables >](../basic_concepts/Table_Concept.md)<br>
 [Overview pages and widgets >](../basic_concepts/Dashboard_Concept.md)<br>
 [Course Planner: To-dos >](../../manual_user/area_modules/Course_Planner_Todos.md)<br>
