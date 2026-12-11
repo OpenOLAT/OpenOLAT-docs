@@ -149,7 +149,7 @@ Der Tab "Zugang" enthält die Abschnitte Zugang und Status "Beendet".
 
 Wer in einem Kurs (einer Lernressource) Besitzer:in oder Betreuer:in ist, findet diese Lernressource im Bereich "Coaching". Unter "Meine Kurse" stehen nur die Lernressourcen, in denen die Person Teilnehmer:in ist. Im Abschnitt "Zugang" sehen Sie, wie die beiden Bereiche eingestellt sind, und blenden bei Bedarf einen Hinweis dazu ein.
 
-![Meine Kurse und Coaching Werkzeug je aktiviert für registrierte Konten, darunter der Button Bereichseinstellungen öffnen](assets/modules_learning_resource_tab_access_v3_de.png){ class="shadow lightbox" title="Tab Zugang im Modul Lernressource · 2026.10.09" }
+![Meine Kurse und Coaching (Coaching-Werkzeug) je aktiviert für registrierte Konten, darunter der Button Bereichseinstellungen öffnen](assets/modules_learning_resource_tab_access_v3_de.png){ class="shadow lightbox" title="Tab Zugang im Modul Lernressource · 2026.10.09" }
 
 ### Hinweis in "Kurse" anzeigen {: #coaching_hint}
 
@@ -161,7 +161,7 @@ Ist dieser Schalter eingeschaltet, erhalten Besitzer:innen und Betreuer:innen un
 
 ### Übersicht Zugangseinstellungen für Bereiche {: #site_access_overview}
 
-Ob die Bereiche "Meine Kurse" und "Coaching" in der Hauptnavigation erscheinen und wer sie sieht, lesen Sie in der "Übersicht Zugangseinstellungen für Bereiche" ab. Sie zeigt in den Zeilen "Meine Kurse" und "Coaching Werkzeug", ob der Bereich aktiviert ist und welche Konten ihn erreichen, zum Beispiel "Aktiviert | Registrierte Konten ohne Gäste/externe Benutzer:innen". Was ein Bereich ist, beschreibt die Seite [Bereiche und Module >](../../manual_user/area_modules/index.de.md).
+Ob die Bereiche "Meine Kurse" und "Coaching" in der Hauptnavigation erscheinen und wer sie sieht, lesen Sie in der "Übersicht Zugangseinstellungen für Bereiche" ab. Sie zeigt in den Zeilen "Meine Kurse" und "Coaching" ("Coaching-Werkzeug"), ob der Bereich aktiviert ist und welche Konten ihn erreichen, zum Beispiel "Aktiviert | Registrierte Konten ohne Gäste/externe Benutzer:innen". Was ein Bereich ist, beschreibt die Seite [Bereiche und Module >](../../manual_user/area_modules/index.de.md).
 
 Über den Button "Bereichseinstellungen öffnen" gelangen Sie direkt zur Seite "Bereiche" der System-Administration:<br>
 `Administration > Customizing > Bereiche`

@@ -149,7 +149,7 @@ The "Access" tab contains the sections Access and Status "Finished".
 
 Anyone who is an owner or coach in a course (a learning resource) finds that learning resource in the "Coaching" site. Under "My courses", only the learning resources in which the person is a participant are listed. In the "Access" section, you see how the two sites are set up, and you can show a notice about it.
 
-![My courses and Coaching Tool each enabled for registered users, below them the button Open site settings](assets/modules_learning_resource_tab_access_v3_en.png){ class="shadow lightbox" title="Access tab in the Learning resource module · 2026.10.09" }
+![My courses and Coaching (Coaching Tool) each enabled for registered users, below them the button Open site settings](assets/modules_learning_resource_tab_access_v3_en.png){ class="shadow lightbox" title="Access tab in the Learning resource module · 2026.10.09" }
 
 ### Show hint in "Courses" {: #coaching_hint}
 
@@ -161,7 +161,7 @@ If this switch is on, owners and coaches receive a notice under "Courses" about 
 
 ### Overview of access settings for sites {: #site_access_overview}
 
-Whether the sites "My courses" and "Coaching" appear in the main navigation and who sees them can be read in the "Overview of access settings for sites". In the rows "My courses" and "Coaching Tool", it shows whether the site is enabled and which accounts can reach it, for example "Enabled | Registered users without guests/external users". The page [Sites and modules >](../../manual_user/area_modules/index.md) describes what a site is.
+Whether the sites "My courses" and "Coaching" appear in the main navigation and who sees them can be read in the "Overview of access settings for sites". In the rows "My courses" and "Coaching" ("Coaching Tool"), it shows whether the site is enabled and which accounts can reach it, for example "Enabled | Registered users without guests/external users". The page [Sites and modules >](../../manual_user/area_modules/index.md) describes what a site is.
 
 Via the button "Open site settings" you go directly to the "Sites" page of the system administration:<br>
 `Administration > Customizing > Sites`

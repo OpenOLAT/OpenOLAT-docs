@@ -9,9 +9,9 @@ What a site is and what decides whether a person sees it is explained in the use
 
 In the "Order" tab, you enable the sites for the whole instance and arrange them. The "Enabled" checkbox enables a site, and the "Up" and "Down" arrows set the order. Some entries in the list are named differently from the site in the main navigation. The entry "My courses" appears there as "Courses".
 
-The "Coaching tool" entry cannot be deactivated, because coaches and owners reach their learning resources through Coaching. The "Enabled" checkbox is greyed out. Order and access remain adjustable. [:octicons-tag-16:{ title="from Release 21.0.1 (OO-9661)" }](https://track.frentix.com/issue/OO-9661)
+The "Coaching" ("Coaching tool") entry cannot be deactivated, because coaches and owners reach their learning resources through Coaching. The "Enabled" checkbox is greyed out. Order and access remain adjustable. [:octicons-tag-16:{ title="from Release 21.0.1 (OO-9661)" }](https://track.frentix.com/issue/OO-9661)
 
-![Enabled checkbox of the Coaching tool entry greyed out, access and the Up and Down arrows remain adjustable](assets/admin_customizing_sites_v3_en.png){ class="shadow lightbox" title="Order tab on the Sites page · 2026.10.09" }
+![Enabled checkbox of the Coaching (Coaching tool) entry greyed out, access and the Up and Down arrows remain adjustable](assets/admin_customizing_sites_v3_en.png){ class="shadow lightbox" title="Order tab on the Sites page · 2026.10.09" }
 
 The list applies to the whole instance. Three further points decide together whether a person sees a site.
 
