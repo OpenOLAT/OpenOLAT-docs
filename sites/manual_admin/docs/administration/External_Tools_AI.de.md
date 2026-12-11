@@ -35,6 +35,8 @@ Aktivieren und konfigurieren Sie die KI-Anbieter, die Sie verwenden möchten, mi
 
 Als Betreiberin der Plattform sind Sie verpflichtet, Ihre Benutzer:innen auf die Verwendung eines KI-Dienstes hinzuweisen.
 
+Welche Daten Ihren Server verlassen, hängt vom gewählten KI-Anbieter ab. Der Bildbeschreibungs-Generator überträgt jedes Bild an den Anbieter, den Sie für diese Funktion wählen: `Administration > Externe Werkzeuge > KI-Modul > Tab "KI-Funktionen"`. Ist eine Seite des Bildes länger als 1024 Pixel, verkleinert OpenOlat das Bild vorher. Betreiben Sie einen [generischen KI-Anbieter](#ai_provider_generic) mit einem Vision-Modell auf Ihrem eigenen Server, verlassen die Bilder Ihre Infrastruktur nicht.
+
 !!! warning "Achtung"
 
     Der Tab "KI-Anbieter" weist darauf hin, dass sich die KI-Funktionalität in einer Versuchsphase befindet. Bei der Verwendung können Fehler auftreten.
@@ -90,7 +92,7 @@ Sie konfigurieren jede KI-Funktion einzeln. Die verfügbaren Modelle lädt OpenO
 
 * ob KI verwendet werden soll (Schalter "Funktion aktivieren"),
 * welcher KI-Anbieter (Feld "KI-Anbieter"),
-* welches Modell verwendet werden soll (Feld "Sprachmodell"; beim Bildbeschreibungs-Generator "Vision Modell", bei der Taxonomie-Zuordnung "Einbettungsmodell"),
+* welches Modell verwendet werden soll (Feld "Sprachmodell"; beim Bildbeschreibungs-Generator "Vision-Modell", bei der Taxonomie-Zuordnung "Einbettungsmodell"),
 * und ob die Funktion für Personen ohne eigene Wahl läuft (Schalter "Vorgabe für Personen", nur bei "Bildbeschreibungs-Generator" und "Essay Bewertung", siehe [Vorgabe für Personen](#ai_user_default)).
 
 **KI lässt sich in die folgenden Funktionen einbinden**:

@@ -34,6 +34,8 @@ Enable and configure the AI providers you want to use with the button "Add AI pr
 
 As the operator of the platform you are obliged to inform your users about the usage of an AI service.
 
+Which data leaves your server depends on the AI provider you choose. The Image Description Generator sends every image to the provider you choose for this feature: `Administration > External tools > AI module > Tab "AI features"`. If one side of the image is longer than 1024 pixels, OpenOlat scales the image down first. If you run a [generic AI provider](#ai_provider_generic) with a vision model on your own server, the images do not leave your infrastructure.
+
 !!! warning "Attention"
 
     The "AI providers" tab points out that the AI functionality is a beta feature. Using it may result in unexpected behaviour.
