@@ -8,7 +8,7 @@ The section [Navigation of the entry page](#start_page) shows what each button o
 Name | Course Planner
 ---------|----------
 Available since | Release 13.0 (2018)
-Redesign | Release 20.0 (OO-7834)
+Redesign | Release 20.0: new Course Planner module (OO-7834)<br>Release 21.2: entry page with navigation in groups (OO-10039)
 
 
 ## Navigation of the entry page [:octicons-tag-16:{ title="from Release 21.2 (OO-10039)" }](https://track.frentix.com/issue/OO-10039){:target="_blank"} {: #start_page}

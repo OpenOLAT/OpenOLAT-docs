@@ -8,7 +8,7 @@ Wozu jeder Button der Einstiegsseite dient und wo er beschrieben ist, zeigt der 
 Name | Course Planner
 ---------|----------
 Verfügbar seit | Release 13.0 (2018)
-Umbau | Release 20.0 (OO-7834)
+Umbau | Release 20.0: neues Modul Course Planner (OO-7834)<br>Release 21.2: Einstiegsseite mit Navigation in Gruppen (OO-10039)
 
 
 ## Navigation der Einstiegsseite [:octicons-tag-16:{ title="ab Release 21.2 (OO-10039)" }](https://track.frentix.com/issue/OO-10039){:target="_blank"} {: #start_page}
