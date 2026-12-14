@@ -16,9 +16,11 @@ The "Coaching" entry appears as soon as at least one of these points applies to 
 * **Course Planner**: You are a master coach in an implementation, and the Course Planner module is switched on.
 * **User relation**: A user relation assigns another person to you, for example as a mentor.
 * **Correction workflow**: You are entered as a corrector for a test, and the correction workflow is switched on system-wide.
-* **Administrative role**: You are an administrator, principal, learning resource manager or absence manager.
+* **Administrative role**: You are an administrator, principal or learning resource manager.
 
 Guests never see the entry. Anyone who is only a participant in courses does not see it either.
+
+For absence managers, their role opens the "Absence management" entry in the main menu. There they manage events and absences across all courses, see [Absence management](../Absence_Management.md). They see the "Coaching" entry as soon as one of the points above also applies to them, for example as the owner of a course. [:octicons-tag-16:{ title="from Release 21.2.1 (OO-10230)" }](https://track.frentix.com/issue/OO-10230){:target="_blank"}
 
 These points only determine whether you see Coaching. Which buttons the entry page then shows you is described in the section [Who sees which button?](#visibility).
 
@@ -57,8 +59,6 @@ One role that meets the condition of a button is enough. You can have several ro
 
 The rights of line managers and education managers only apply to the organisations in which they have this role. System administrators set these rights in the Organisations module; which rights exist is described in [The rights in detail](../../../manual_admin/administration/Modules_Organisations.md#rights_linemanager). Roles from a user relation receive their rights with the role, see [Module Role user to user](../../../manual_admin/administration/Modules_Role_User_To_User.md).
 
-Absence managers without one of the roles from the table see the "Coaching" entry, but no button.
-
 You cannot show a missing button yourself. It appears as soon as you meet the conditions in the table, for example when someone enters you as a coach in a course. Widgets, on the other hand, you hide and show again yourself via [Edit overview](Widgets.md#overview_customize).
 
 [To the top of the page ^](#who_sees_what)
@@ -68,6 +68,7 @@ You cannot show a missing button yourself. It appears as soon as you meet the co
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Absence management >](../Absence_Management.md)<br>
 [Course Planner: Implementations >](../Course_Planner_Implementations/index.md)<br>
 [Course Planner: Overview >](../Course_Planner/index.md)<br>
 [Roles and Rights: Which roles are available? >](../../basic_concepts/Roles/index.md)<br>
