@@ -53,11 +53,9 @@ Nach der Freischaltung aktivieren Systemadministrator:innen das Modul in der Sys
 
 ## Produkt erstellen {: #create_product}
 
-Zum Erstellen eines Produkts öffnen Sie den Course Planner und dort den Unterbereich "Produkte". Den Button "Produkt erstellen" sehen Kursplaner:innen und Administrator:innen.
+Zum Erstellen eines Produkts öffnen Sie den Course Planner und dort den Unterbereich "Produkte". Den Button "Produkt erstellen" sehen Kursplaner:innen und Administrator:innen. Die Felder des Dialogs ändern Sie später im Tab "Metadaten" des geöffneten Produkts. Dort speichern Kursplaner:innen, Administrator:innen und die Produktbesitzer:innen dieses Produkts.
 
 ![Mit dem Button Produkt erstellen rechts über der Liste legen Sie ein Produkt an, die Tabelle zeigt je Produkt Kennzeichen, Organisation und die Anzahl Durchführungen nach Status](assets/course_planner_products2_v4_de.png){ class="shadow lightbox" title="Seite Produkte im Course Planner · 2026.12.09" }
-
-![Titel, Kennzeichen und Organisation als Pflichtfelder, dazu die Auswahl Absenzmanagement und der Editor für die Beschreibung](assets/course_planner_products3_v3_de.png){ class="shadow lightbox" title="Dialog Produkt erstellen · 2026.10.09" }
 
 #### Titel {: #create_product_title}
 
@@ -69,12 +67,19 @@ Das Kennzeichen ist ebenfalls ein Pflichtfeld. Es unterscheidet Produkte mit gle
 
 #### Organisation {: #create_product_organisation}
 
-Ist bei Ihnen das Modul "Organisationen" aktiviert, ist die Organisation ein Pflichtfeld: Sie beschränken das neue Produkt damit auf die Verwendung innerhalb einer bestimmten Organisationseinheit. Die Organisation des Produkts entscheidet auch, welche Kurse der Dialog "Kurs hinzufügen" einer Durchführung anbietet: Kurse, die für diese Organisation oder eine ihrer Unterorganisationen freigegeben sind (siehe [Einstellung in den Kursen des Produkts](#course_settings)).
+Ist bei Ihnen das Modul "Organisationen" aktiviert, ist die Organisation ein Pflichtfeld: Sie beschränken das neue Produkt damit auf die Verwendung innerhalb einer bestimmten Organisation. Die Organisation des Produkts entscheidet auch, welche Kurse der Dialog "Kurs hinzufügen" einer Durchführung anbietet. Er zeigt Kurse mit dem Verwendungszweck "Verwendung im Course Planner" (siehe [Einstellung in den Kursen des Produkts](#course_settings)). Darunter sind alle Kurse, deren [Administrative Freigabe](../learningresources/Course_Settings_Share/index.de.md#section_share_admin_access) diese Organisation oder eine ihrer Unterorganisationen nennt, auch wenn Sie nicht Mitglied des Kurses sind.
 
 #### Absenzmanagement {: #create_product_absence_management}
 
-Mit der Auswahl "Ein" oder "Aus" bestimmen Sie, ob das Absenzmanagement für dieses Produkt verwendet werden soll. Voraussetzung ist, dass Systemadministrator:innen das Modul aktiviert und für die Kursautor:innen verfügbar gemacht haben, in der System-Administration unter:<br>
+Mit der Auswahl "Ein" oder "Aus" bestimmen Sie, ob das Absenzmanagement für dieses Produkt verwendet werden soll. Das Feld erscheint, wenn Systemadministrator:innen das Modul "Termin- und Absenzenverwaltung" eingeschaltet haben, in der System-Administration unter:<br>
 `Administration > Module > Termine und Absenzen`
+
+#### Farbe [:octicons-tag-16:{ title="ab Release 21.2 (OO-8355)" }](https://track.frentix.com/issue/OO-8355){:target="_blank"} {: #create_product_color}
+
+Mit einer Farbe erkennen Sie das Produkt auf einen Blick, auch wenn Sie in einer seiner Durchführungen arbeiten. Das Feld mit dem Kennzeichen des Produkts links neben dem Titel erscheint in dieser Farbe: im Kopfbereich des Produkts und im Kopfbereich jeder Durchführung und jedes Elements, das zum Produkt gehört. Durchführungen und Elemente tragen immer die Farbe ihres Produkts.<br>
+Die Farbe wählen Sie im Feld "Farbe" des Dialogs "Produkt erstellen" oder später im Tab "Metadaten" des Produkts. Das Feld steht in jedem Produkt bereit. Ein Klick auf das Feld "Farbe" öffnet die Auswahl. Sie zeigt jede Farbe in fünf Abstufungen, von hell nach dunkel geordnet: "Blau sehr hell", "Blau hell", "Blau mittel", "Blau" und "Blau dunkel". Rechts daneben stehen die "Themefarben", die Farben aus dem Erscheinungsbild Ihrer OpenOlat-Instanz.<br>
+Ohne Farbe erscheint das Feld mit dem Kennzeichen in der Grundfarbe Ihrer OpenOlat-Instanz. Eine gewählte Farbe entfernen Sie mit dem Button "Keine Farbe" unter der Auswahl. In den Listen und Widgets des Course Planners erkennen Sie das Produkt an seinem Titel oder Kennzeichen.<br>
+![Mit dem Feld Farbe wählen Sie eine Farbe aus dem Raster mit fünf Abstufungen je Farbe und den Themefarben rechts daneben, Keine Farbe lässt das Produkt in der Grundfarbe](assets/course_planner_products3_v4_de.png){ class="shadow lightbox" title="Dialog Produkt erstellen · 2026.12.14" }
 
 #### Beschreibung {: #create_product_description}
 
@@ -125,6 +130,8 @@ Produkte, Durchführungen und Mitgliedschaften lassen sich auch über eine Excel
 
 Eine Beispieldatei mit einem Produkt und zwei Durchführungen laden Sie im ersten Schritt des Import-Assistenten unter "Importbeispiel" über den Link "Excel Vorlage" herunter, siehe [Schritt 1: Datei auswählen](Course_Planner_Import_Export/index.de.md#step1).
 
+Import und Export übertragen die Angaben eines Produkts ohne seine [Farbe](#create_product_color). Ein importiertes Produkt hat deshalb keine Farbe. Die Farbe wählen Sie nach dem Import im Tab "Metadaten" des Produkts.
+
 !!! note "Import / Export"
 
     Eine ausführliche Beschreibung finden Sie unter [Course Planner: Import / Export](Course_Planner_Import_Export/index.de.md).
@@ -143,14 +150,16 @@ In den Einstellungen jedes Kurses legt das Feld "Verwendungszweck" fest, wie der
 * **Verwendung im Course Planner**: verwaltet durch den Course Planner, ohne eigenständige Mitgliederverwaltung
 * **Template**: Template für Kursinhalte, ohne eigenständige Mitgliederverwaltung
 
-Der vierte Verwendungszweck "Einbindung" (wiederverwendbare Lernressource, ohne eigenständige Mitgliederverwaltung) steht nur anderen Lernressourcen als Kursen zur Verfügung.
-
 Wird ein Kurs über den Course Planner verwaltet, ist der Verwendungszweck "Verwendung im Course Planner". Der Kurs hat dann keine eigenständige Mitgliederverwaltung. Die Mitgliederverwaltung geschieht in diesem Fall in der Mitgliederverwaltung der [Durchführung](../../manual_how-to/course_planner_courses/course_planner_courses.de.md#add_members). Nur Kurse mit diesem Verwendungszweck bietet der Dialog "Kurs hinzufügen" einer Durchführung an.
 
 Sie finden den Verwendungszweck im gewählten Kurs unter:<br>
 `Kurs > Administration > Einstellungen > Tab "Freigabe" > Abschnitt "Verwendung"`
 
-![Verwendungszweck Verwendung im Course Planner, damit ohne eigenständige Mitgliederverwaltung](assets/course_planner_products_share_v3_de.png){ class="shadow lightbox" title="Abschnitt Verwendung im Tab Freigabe" }
+Verwenden Durchführungen oder Elemente den Kurs, führt die "Freigabeübersicht" weiter unten im selben Tab sie im Block "Produkt" auf.
+
+![Der Verwendungszweck Verwendung im Course Planner zeigt, dass Sie die Mitglieder dieses Kurses in der Durchführung verwalten, nicht im Kurs](assets/course_planner_products_share_v4_de.png){ class="shadow lightbox" title="Abschnitt Verwendung im Tab Freigabe · 2026.12.14" }
+
+Der vierte Verwendungszweck "Einbindung" (wiederverwendbare Lernressource, ohne eigenständige Mitgliederverwaltung) steht nur anderen Lernressourcen als Kursen zur Verfügung.
 
 Hat ein Kurs schon Betreuer:innen oder Teilnehmer:innen, lässt sich der Verwendungszweck nicht mehr auf "Verwendung im Course Planner" umstellen. Welche Gründe den Wechsel sperren und wie Sie trotzdem zum Ziel kommen, finden Sie hier:<br>
 [Wenn sich der Verwendungszweck nicht ändern lässt >](../../manual_how-to/course_planner_courses/course_planner_courses.de.md#embedding_locked)
@@ -165,6 +174,7 @@ Hat ein Kurs schon Betreuer:innen oder Teilnehmer:innen, lässt sich der Verwend
 **Auf dieser Seite erwähnt**<br>
 [Katalog 2.0 - Angebote >](../../manual_user/area_modules/catalog2.0_angebote.de.md)<br>
 [Course Planner: Durchführungen >](../../manual_user/area_modules/Course_Planner_Implementations/index.de.md)<br>
+[Kurseinstellungen - Tab Freigabe >](../learningresources/Course_Settings_Share/index.de.md)<br>
 [Mit Tabellen arbeiten >](../basic_concepts/Table_Concept.de.md)<br>
 [Übersichtsseiten und Widgets >](../basic_concepts/Dashboard_Concept.de.md)<br>
 [Course Planner: To-dos >](../../manual_user/area_modules/Course_Planner_Todos.de.md)<br>

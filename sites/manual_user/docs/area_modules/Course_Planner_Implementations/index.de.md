@@ -62,17 +62,19 @@ Dieselbe Aktion steht in der Suche des Course Planners und im Tab "Struktur" ein
 
 ## Navigation in den Durchführungen [:octicons-tag-16:{ title="ab Release 20.0 (OO-8128)" }](https://track.frentix.com/issue/OO-8128){:target="_blank"} {: #navigation}
 
-Haben Sie in der Liste eine Durchführung geöffnet, bewegen Sie sich so in ihr und zu ihren Nachbarn:
+Haben Sie eine Durchführung geöffnet, bewegen Sie sich so in ihr, zu ihren Nachbarn und zu ihrem Produkt:
+
+- **Produkt**: Das Feld mit dem Kennzeichen des Produkts links neben dem Titel führt mit einem Klick zum Produkt. Hat das Produkt eine [Farbe](../Course_Planner_Products.de.md#create_product_color), erscheint das Feld in dieser Farbe, im Kopfbereich der Durchführung und jedes ihrer Elemente. [:octicons-tag-16:{ title="ab Release 21.2 (OO-8355)" }](https://track.frentix.com/issue/OO-8355){:target="_blank"}
 
 - **Gehe zu…**: Mit dem Button rechts oben springen Sie innerhalb der Durchführung zu einem Element.
 
-- **Pfeile**: Mit den vier Buttons mit Pfeilen rechts oben wechseln Sie. Die beiden äusseren führen zur vorherigen oder nächsten Durchführung, die beiden inneren zum vorherigen oder nächsten Element innerhalb der Durchführung. Zeigen Sie auf einen Pfeil, erscheint seine Beschriftung, etwa "Nächste Durchführung" oder "Nächstes Element".
+- **Pfeile**: Mit den vier Buttons mit Pfeilen rechts oben wechseln Sie zwischen Durchführungen und Elementen. Die beiden äusseren führen zur vorherigen oder nächsten Durchführung, die beiden inneren zum vorherigen oder nächsten Element innerhalb der Durchführung. Zeigen Sie auf einen Pfeil, erscheint seine Beschriftung, etwa "Nächste Durchführung" oder "Nächstes Element".
 
 - **Tabs**: In den Tabs konfigurieren Sie die Durchführung. Wozu jeder Tab dient, zeigt die Tabelle [Tabs einer Durchführung](#tabs).
 
 - **Überschriften**: Ein Klick auf die Überschrift eines Widgets führt direkt zum zugehörigen Tab.
 
-![Button Gehe zu…, vier Buttons mit Pfeilen zum Wechsel zwischen Elementen und Durchführungen, die Tabs von Übersicht bis Reports und die Widget-Überschriften als Sprungziele](../assets/course_planner_implementations_navigation_v3_de.png){ class="shadow lightbox" title="Kopfbereich einer geöffneten Durchführung · 2026.10.02" }
+![Das farbige Feld mit dem Kennzeichen führt zum Produkt, Gehe zu… und die Pfeil-Buttons wechseln zwischen Elementen und Durchführungen, Tabs und Widget-Überschriften führen zu den Bereichen](../assets/course_planner_implementations_navigation_v4_de.png){ class="shadow lightbox" title="Kopfbereich einer geöffneten Durchführung · 2026.12.14" }
 
 
 ## Tabs einer Durchführung {: #tabs}
@@ -108,7 +110,8 @@ Aktion | Wozu
 **Auf dieser Seite erwähnt**<br>
 [Allgemeine Funktionen: Infoseite >](../../learningresources/General_Functions_Infopage.de.md)<br>
 [Course Planner: Übersicht >](../Course_Planner/index.de.md)<br>
-[Course Planner: Import / Export >](../Course_Planner_Import_Export/index.de.md)
+[Course Planner: Import / Export >](../Course_Planner_Import_Export/index.de.md)<br>
+[Course Planner: Produkte >](../Course_Planner_Products.de.md)
 
 **Weiterführend**<br>
 [Durchführungen: Übersicht >](Overview.de.md)<br>
