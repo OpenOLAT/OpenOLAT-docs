@@ -74,7 +74,7 @@ Brauchen Sie dieselbe Aktion oft, etwa bei vielen Kursen nacheinander die Mitgli
 * **Mitgliederverwaltung:** Das Personensymbol öffnet die Mitgliederverwaltung der Lernressource.
 * **Inhalt editieren:** Das Stiftsymbol öffnet den Editor der Lernressource. Der Tooltip nennt ihn beim Namen, etwa "Kurseditor" oder "Testeditor". Bei Lernressourcen, die sich nicht bearbeiten lassen oder die beendet oder im Papierkorb sind, bleibt die Zelle leer.
 
-Die drei Spalten sind ab Werk ausgeblendet. Die Spaltenauswahl bietet sie Autor:innen, Lernressourcenverwalter:innen und Administrator:innen an.
+Die drei Spalten sind standardmässig ausgeblendet. Die Spaltenauswahl bietet sie Autor:innen, Lernressourcenverwalter:innen und Administrator:innen an.
 
 ### Tabelle downloaden {: #download_table}
 Sie können die gesamte Tabelle in dem aktuell angezeigten Zustand herunterladen.

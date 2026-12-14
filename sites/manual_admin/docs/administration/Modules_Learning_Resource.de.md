@@ -166,7 +166,7 @@ Ob die Bereiche "Meine Kurse" und "Coaching" in der Hauptnavigation erscheinen u
 Über den Button "Bereichseinstellungen öffnen" gelangen Sie direkt zur Seite "Bereiche" der System-Administration:<br>
 `Administration > Customizing > Bereiche`
 
-Dort legen Sie die Reihenfolge der Bereiche in der Hauptnavigation fest und bestimmen, für welche Rollen sie sichtbar sind. Den Bereich "Meine Kurse" können Sie dort auch deaktivieren. Der Bereich "Coaching" bleibt dort eingeschaltet, solange "Meine Kurse" nur die Lernressourcen zeigt, in denen die Person Teilnehmer:in ist. So ist OpenOlat ab Werk eingestellt: Besitzer:innen und Betreuer:innen finden ihre Lernressourcen dann nur im Coaching, darum ist beim Bereich "Coaching" die Checkbox "Aktiviert" ausgegraut. Diese Grundeinstellung gehört zur Serverkonfiguration der Instanz, nicht zur System-Administration. Mehr dazu: [Customizing: Bereiche >](Customizing_Sites.de.md#sites)
+Dort legen Sie die Reihenfolge der Bereiche in der Hauptnavigation fest und bestimmen, für welche Rollen sie sichtbar sind. Den Bereich "Meine Kurse" können Sie dort auch deaktivieren. Der Bereich "Coaching" bleibt dort eingeschaltet, solange "Meine Kurse" nur die Lernressourcen zeigt, in denen die Person Teilnehmer:in ist. So ist OpenOlat standardmässig eingestellt: Besitzer:innen und Betreuer:innen finden ihre Lernressourcen dann nur im Coaching, darum ist beim Bereich "Coaching" die Checkbox "Aktiviert" ausgegraut. Diese Grundeinstellung gehört zur Serverkonfiguration der Instanz, nicht zur System-Administration. Mehr dazu: [Customizing: Bereiche >](Customizing_Sites.de.md#sites)
 
 !!! note "Zugang zur Einstellung"
     Nur Systemadministrator:innen können diese Seite aufrufen und ändern.

@@ -51,12 +51,12 @@ Hier legen Sie fest, ob der Leistungsnachweis in neuen Kursen eingeschaltet ist.
 
 #### Auf Infoseite anzeigen {: #default_display_on_info_page}
 
-Hier legen Sie fest, welche Abschnitte die Infoseite eines neuen Kurses zeigt: "Termine", "Lernen Sie Ihre Dozent:innen kennen" und "Zertifikat". Ab Werk sind alle drei Optionen gewählt. Für "Kreditpunkte" gibt es keinen Standardwert, die Option wird in jedem Kurs einzeln gewählt.<br>
+Hier legen Sie fest, welche Abschnitte die Infoseite eines neuen Kurses zeigt: "Termine", "Lernen Sie Ihre Dozent:innen kennen" und "Zertifikat". Standardmässig sind alle drei Optionen gewählt. Für "Kreditpunkte" gibt es keinen Standardwert, die Option wird in jedem Kurs einzeln gewählt.<br>
 "Lernen Sie Ihre Dozent:innen kennen" gilt für neue Kurse als gewählt, solange unter "Als Dozent:innen angezeigte Mitglieder" mindestens eine Rolle gewählt ist. Sollen neue Kurse ohne diesen Abschnitt starten, wählen Sie dort keine Rolle.
 
 #### Als Dozent:innen angezeigte Mitglieder {: #default_taught_by}
 
-Hier legen Sie fest, welche Rollen ein neuer Kurs im Abschnitt "Lernen Sie Ihre Dozent:innen kennen" zeigt: "Dozierende der Termine", "Betreuer:innen" oder "Kursbesitzer:innen". Dieselben Rollen sind vorgewählt, wenn jemand in einem bestehenden Kurs "Lernen Sie Ihre Dozent:innen kennen" neu auswählt. Ab Werk sind "Dozierende der Termine" und "Betreuer:innen" gewählt.<br>
+Hier legen Sie fest, welche Rollen ein neuer Kurs im Abschnitt "Lernen Sie Ihre Dozent:innen kennen" zeigt: "Dozierende der Termine", "Betreuer:innen" oder "Kursbesitzer:innen". Dieselben Rollen sind vorgewählt, wenn jemand in einem bestehenden Kurs "Lernen Sie Ihre Dozent:innen kennen" neu auswählt. Standardmässig sind "Dozierende der Termine" und "Betreuer:innen" gewählt.<br>
 Wie Kursbesitzer:innen die Anzeigeeinstellungen eines einzelnen Kurses ändern, beschreibt [Kurseinstellungen - Tab Info](../../manual_user/learningresources/Course_Settings_Info.de.md#display_settings). Für Durchführungen im Course Planner gelten eigene Standardwerte, siehe [Modul Course Planner](Modules_Course_Planner.de.md#default_settings).
 
 ### Kursbezogene Konfiguration {: #course_related_configuration}

@@ -79,7 +79,7 @@ Der Abschnitt erscheint erst, wenn das Modul eingeschaltet ist. Die vier Einstel
 
 #### Funktion "Terminaufzeichnung" {: #recording_enabled}
 
-Schaltet die Terminaufzeichnung für die ganze Instanz ein oder aus. Ist sie ausgeschaltet, fehlen die Einstellungen zur Aufzeichnung in jedem Online-Termin, und OpenOlat holt keine Aufzeichnung ab, auch für Online-Termine, die früher mit eingeschalteter Terminaufzeichnung gespeichert wurden. Bereits abgeholte Aufzeichnungen bleiben gespeichert, die Online-Termine zeigen sie aber nicht an, und die automatische Löschung ruht, bis die Funktion wieder eingeschaltet ist. Ab Werk ist die Funktion ausgeschaltet. [:octicons-tag-16:{ title="ab Release 21.1.2 (OO-9953)" }](https://track.frentix.com/issue/OO-9953)
+Schaltet die Terminaufzeichnung für die ganze Instanz ein oder aus. Ist sie ausgeschaltet, fehlen die Einstellungen zur Aufzeichnung in jedem Online-Termin, und OpenOlat holt keine Aufzeichnung ab, auch für Online-Termine, die früher mit eingeschalteter Terminaufzeichnung gespeichert wurden. Bereits abgeholte Aufzeichnungen bleiben gespeichert, die Online-Termine zeigen sie aber nicht an, und die automatische Löschung ruht, bis die Funktion wieder eingeschaltet ist. Standardmässig ist die Funktion ausgeschaltet. [:octicons-tag-16:{ title="ab Release 21.1.2 (OO-9953)" }](https://track.frentix.com/issue/OO-9953)
 
 Zum Einschalten braucht OpenOlat in der Serverkonfiguration einen Schlüssel zum Schutz der Zugriffs-Token. Fehlt er, zeigt der Abschnitt eine Warnung, der Schalter lässt sich nicht einschalten, und OpenOlat lädt keine Aufzeichnungen herunter.
 
@@ -99,11 +99,11 @@ Verlangt Microsoft bei der Anmeldung über "Microsoft Azure AD" unerwartet die G
 
 #### Terminaufzeichnung (Standard) {: #recording_default}
 
-Standardwert für neue Online-Termine, "Ein" oder "Aus". Ab Werk ist "Aus" gewählt. Besitzer:innen und Betreuer:innen können den Standardwert je Online-Termin ändern.
+Standardwert für neue Online-Termine, "Ein" oder "Aus". Standardmässig ist "Aus" gewählt. Besitzer:innen und Betreuer:innen können den Standardwert je Online-Termin ändern.
 
 #### Aufnahme starten (Standard) {: #recording_auto_start}
 
-Standardwert, wann die Aufzeichnung beginnt: "Automatisch, sobald das Meeting beginnt" oder "Manuell durch die Sitzungsleitung". Sitzungsleitung ist die Person, die den Online-Termin eröffnet. Ab Werk ist "Manuell durch die Sitzungsleitung" gewählt.
+Standardwert, wann die Aufzeichnung beginnt: "Automatisch, sobald das Meeting beginnt" oder "Manuell durch die Sitzungsleitung". Sitzungsleitung ist die Person, die den Online-Termin eröffnet. Standardmässig ist "Manuell durch die Sitzungsleitung" gewählt.
 
 #### Aufnahme automatisch veröffentlichen für (Standard) {: #recording_publishing}
 

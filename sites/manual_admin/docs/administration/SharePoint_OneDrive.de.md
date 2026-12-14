@@ -58,7 +58,7 @@ Zeigt den Button "OneDrive" mit dem persönlichen OneDrive der Person. Ihn sehen
 
 #### SharePoint aktivieren für… {: #roles}
 
-Bestimmt, welche Rollen SharePoint nutzen: "Systemadministrator:in", "Administrator:in", "Lernressourcenverwalter:in", "Autor:in" und "Benutzer:in". Eine der angekreuzten Rollen genügt. Ab Werk sind "Administrator:in", "Lernressourcenverwalter:in" und "Autor:in" angekreuzt. Massgebend sind die Rollen der Person in OpenOlat, nicht ihre Rolle in einem Kurs. Kreuzen Sie zum Beispiel "Autor:in" an und lassen "Benutzer:in" leer, nutzen Autor:innen SharePoint, Teilnehmende mit der Rolle "Benutzer:in" allein dagegen nicht. Eine Person mit beiden Rollen nutzt SharePoint, weil eine angekreuzte Rolle genügt. Die Auswahl gilt für SharePoint; OneDrive steht allen angemeldeten Personen offen.
+Bestimmt, welche Rollen SharePoint nutzen: "Systemadministrator:in", "Administrator:in", "Lernressourcenverwalter:in", "Autor:in" und "Benutzer:in". Eine der angekreuzten Rollen genügt. Standardmässig sind "Administrator:in", "Lernressourcenverwalter:in" und "Autor:in" angekreuzt. Massgebend sind die Rollen der Person in OpenOlat, nicht ihre Rolle in einem Kurs. Kreuzen Sie zum Beispiel "Autor:in" an und lassen "Benutzer:in" leer, nutzen Autor:innen SharePoint, Teilnehmende mit der Rolle "Benutzer:in" allein dagegen nicht. Eine Person mit beiden Rollen nutzt SharePoint, weil eine angekreuzte Rolle genügt. Die Auswahl gilt für SharePoint; OneDrive steht allen angemeldeten Personen offen.
 
 #### Liste von erlaubten Sites und Drives {: #allowed_sites}
 

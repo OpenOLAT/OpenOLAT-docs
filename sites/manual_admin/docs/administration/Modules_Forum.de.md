@@ -8,7 +8,7 @@ Im Abschnitt "Konfiguration Forum" erlaubt "Schreiben mit einem Pseudonym gestat
 * "Standardeinstellung für Kursforum" bestimmt, ob im neuen Forum die Option "Beiträge mit Pseudonym zulassen" eingeschaltet ist.
 * "Standardeinstellung im einzelnen Forum-Post" bestimmt, ob im neuen Forum die Option "Pseudonym im einzelnen Forum-Post aktiviert" eingeschaltet ist. Dann ist beim Verfassen jedes Beitrags "Pseudonym verwenden" bereits gewählt.
 
-Ab Werk stehen beide Vorgaben auf "Pseudonym deaktiviert". Eine geänderte Vorgabe gilt nur für neu erstellte Foren; bestehende Foren behalten ihre Einstellung. Die beiden Optionen im Forum beschreibt das Benutzerhandbuch: [Foren mit Pseudonym](../../manual_user/learningresources/Course_Element_Forum.de.md#pseudonym)
+Standardmässig stehen beide Vorgaben auf "Pseudonym deaktiviert". Eine geänderte Vorgabe gilt nur für neu erstellte Foren; bestehende Foren behalten ihre Einstellung. Die beiden Optionen im Forum beschreibt das Benutzerhandbuch: [Foren mit Pseudonym](../../manual_user/learningresources/Course_Element_Forum.de.md#pseudonym)
 
 Im Abschnitt "Pseudonym verwalten" legen Sie mit "Neues geschütztes Pseudonym erstellen" ein Pseudonym an, das durch ein Passwort geschützt ist.
 
