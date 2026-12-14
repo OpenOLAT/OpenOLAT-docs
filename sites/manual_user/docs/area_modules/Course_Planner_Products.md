@@ -50,11 +50,9 @@ After the activation, system administrators activate the module in the system ad
 
 ## Create product {: #create_product}
 
-To create a product, open the Course Planner and then the "Products" subsection. Course planners and administrators see the "Create product" button.
+To create a product, open the Course Planner and then the "Products" subsection. Course planners and administrators see the "Create product" button. You change the fields of the dialog later in the "Metadata" tab of the opened product. Course planners, administrators and the product owners of this product save the changes there.
 
 ![With the Create product button at the top right above the list you add a product, the table shows reference, organisation and the number of implementations by status per product](assets/course_planner_products2_v4_en.png){ class="shadow lightbox" title="Products page in the Course Planner · 2026.12.09" }
-
-![Title, Reference and Organisation as mandatory fields, plus the Absences selection and the editor for the description](assets/course_planner_products3_v3_en.png){ class="shadow lightbox" title="Create product dialog · 2026.10.09" }
 
 #### Title {: #create_product_title}
 
@@ -66,12 +64,19 @@ The reference is also a mandatory field. It distinguishes products with the same
 
 #### Organisation {: #create_product_organisation}
 
-If the "Organisations" module is activated, the organisation is a mandatory field: it restricts the new product to use within a specific organisational unit. The organisation of the product also decides which courses the "Add course" dialog of an implementation offers: courses shared with this organisation or one of its sub-organisations (see [Setting in the courses of the product](#course_settings)).
+If the "Organisations" module is activated, the organisation is a mandatory field: it restricts the new product to use within a specific organisation. The organisation of the product also decides which courses the "Add course" dialog of an implementation offers. It shows courses with the usage "Use in Course Planner" (see [Setting in the courses of the product](#course_settings)). These include all courses whose [Administrative access](../learningresources/Course_Settings_Share/index.md#section_share_admin_access) names this organisation or one of its sub-organisations, even if you are not a member of the course.
 
 #### Absences {: #create_product_absence_management}
 
-With the selection "On" or "Off", you determine whether absence management should be used for this product. The prerequisite is that system administrators have activated the module and made it available to the course authors, in the system administration under:<br>
+With the selection "On" or "Off", you determine whether absence management should be used for this product. The field appears if system administrators have switched on the module "Event & absence management", in the system administration under:<br>
 `Administration > Modules > Events and absences`
+
+#### Color [:octicons-tag-16:{ title="from Release 21.2 (OO-8355)" }](https://track.frentix.com/issue/OO-8355){:target="_blank"} {: #create_product_color}
+
+A color lets you recognise the product at a glance, even when you work in one of its implementations. The field with the reference of the product to the left of the title appears in this color: in the header of the product and in the header of every implementation and every element that belongs to the product. Implementations and elements always carry the color of their product.<br>
+You choose the color in the "Color" field of the "Create product" dialog or later in the "Metadata" tab of the product. The field is available in every product. A click on the "Color" field opens the selection. It shows each color in five shades, ordered from light to dark: "Blue soft", "Blue light", "Blue tint", "Blue" and "Blue dark". To the right are the "Theme colors", the colors from the appearance of your OpenOlat instance.<br>
+Without a color, the field with the reference appears in the default color of your OpenOlat instance. You remove a selected color with the "No color" button below the selection. In the lists and widgets of the Course Planner, you recognise the product by its title or reference.<br>
+![With the Color field you choose a color from the grid with five shades per color and the Theme colors to the right, No color leaves the product in the default color](assets/course_planner_products3_v4_en.png){ class="shadow lightbox" title="Create product dialog · 2026.12.14" }
 
 #### Description {: #create_product_description}
 
@@ -121,6 +126,8 @@ Products, implementations and memberships can also be imported or exported via a
 
 You download an example file with one product and two implementations in the first step of the import wizard, under "Import example" via the link "Excel template", see [Step 1: Select file](Course_Planner_Import_Export/index.md#step1).
 
+Import and export transfer the details of a product without its [color](#create_product_color). An imported product therefore has no color. You choose the color after the import in the "Metadata" tab of the product.
+
 !!! note "Import / Export"
 
     A detailed description can be found under [Course Planner: Import / Export](Course_Planner_Import_Export/index.md).
@@ -139,14 +146,16 @@ In the settings of each course, the field "Usage" defines how the course is used
 * **Use in Course Planner**: administered by the Course Planner, without standalone member management
 * **Template**: template for course content, without standalone member management
 
-The fourth usage "Embedding" (reusable learning resource, without standalone member management) is only available for learning resources other than courses.
-
 If a course is managed via the Course Planner, the usage is "Use in Course Planner". The course then has no independent member administration. In this case, the member administration takes place in the member administration of [Implementation](../../manual_how-to/course_planner_courses/course_planner_courses.md#add_members). The "Add course" dialog of an implementation only offers courses with this usage.
 
 In the selected course you will find the usage under:<br>
 `Course > Administration > Settings > Tab "Share" > Section "Usage"`
 
-![Usage Use in Course Planner, hence without standalone member management](assets/course_planner_products_share_v3_en.png){ class="shadow lightbox" title="Usage section in the Share tab" }
+If implementations or elements use the course, the "Share overview" further down in the same tab lists them in the "Product" block.
+
+![The usage Use in Course Planner shows that you manage the members of this course in the implementation, not in the course](assets/course_planner_products_share_v4_en.png){ class="shadow lightbox" title="Usage section in the Share tab · 2026.12.14" }
+
+The fourth usage "Embedding" (reusable learning resource, without standalone member management) is only available for learning resources other than courses.
 
 If a course already has coaches or participants, its usage can no longer be changed to "Use in Course Planner". The reasons that block the change and how you still reach your goal are described here:<br>
 [If the usage cannot be changed >](../../manual_how-to/course_planner_courses/course_planner_courses.md#embedding_locked)
@@ -161,6 +170,7 @@ If a course already has coaches or participants, its usage can no longer be chan
 **Mentioned on this page**<br>
 [Catalog 2.0 - Offers >](../../manual_user/area_modules/catalog2.0_angebote.md)<br>
 [Course Planner: Implementations >](../../manual_user/area_modules/Course_Planner_Implementations/index.md)<br>
+[Course settings - Tab Share >](../learningresources/Course_Settings_Share/index.md)<br>
 [Working with tables >](../basic_concepts/Table_Concept.md)<br>
 [Overview pages and widgets >](../basic_concepts/Dashboard_Concept.md)<br>
 [Course Planner: To-dos >](../../manual_user/area_modules/Course_Planner_Todos.md)<br>

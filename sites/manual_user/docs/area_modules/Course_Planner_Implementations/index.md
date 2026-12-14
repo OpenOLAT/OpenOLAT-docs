@@ -62,17 +62,19 @@ The same action is available in the search of the Course Planner and in the "Str
 
 ## Navigation in the implementations [:octicons-tag-16:{ title="from Release 20.0 (OO-8128)" }](https://track.frentix.com/issue/OO-8128){:target="_blank"} {: #navigation}
 
-Once you have opened an implementation in the list, you move within it and to its neighbours as follows:
+Once you have opened an implementation, you move within it, to its neighbours and to its product as follows:
+
+- **Product**: The field with the reference of the product to the left of the title leads to the product with one click. If the product has a [color](../Course_Planner_Products.md#create_product_color), the field appears in this color, in the header of the implementation and of each of its elements. [:octicons-tag-16:{ title="from Release 21.2 (OO-8355)" }](https://track.frentix.com/issue/OO-8355){:target="_blank"}
 
 - **Go to…**: With the button at the top right you jump to an element within the implementation.
 
-- **Arrows**: With the four buttons with arrows at the top right you switch. The two outer ones lead to the previous or next implementation, the two inner ones to the previous or next element within the implementation. When you point at an arrow, its label appears, for example "Next implementation" or "Next element".
+- **Arrows**: With the four buttons with arrows at the top right you switch between implementations and elements. The two outer ones lead to the previous or next implementation, the two inner ones to the previous or next element within the implementation. When you point at an arrow, its label appears, for example "Next implementation" or "Next element".
 
 - **Tabs**: In the tabs you configure the implementation. What each tab is for is shown in the table [Tabs of an implementation](#tabs).
 
 - **Headings**: A click on the heading of a widget leads directly to the corresponding tab.
 
-![The Go to… button, four buttons with arrows for switching between elements and implementations, the tabs from Overview to Reports and the widget headings as jump targets](../assets/course_planner_implementations_navigation_v3_en.png){ class="shadow lightbox" title="Header of an opened implementation · 2026.10.02" }
+![The colored field with the reference leads to the product, Go to… and the arrow buttons switch between elements and implementations, tabs and widget headings lead to the sections](../assets/course_planner_implementations_navigation_v4_en.png){ class="shadow lightbox" title="Header of an opened implementation · 2026.12.14" }
 
 
 ## Tabs of an implementation {: #tabs}
@@ -108,7 +110,8 @@ Action | What for
 **Mentioned on this page**<br>
 [General Functions: Info Page >](../../learningresources/General_Functions_Infopage.md)<br>
 [Course Planner: Overview >](../Course_Planner/index.md)<br>
-[Course Planner: Import / Export >](../Course_Planner_Import_Export/index.md)
+[Course Planner: Import / Export >](../Course_Planner_Import_Export/index.md)<br>
+[Course Planner: Products >](../Course_Planner_Products.md)
 
 **Further reading**<br>
 [Implementations: Overview >](Overview.md)<br>
