@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="580" viewBox="0 0 940 580" font-family="'Roboto', sans-serif" role="img" aria-label="Wer welche Personen unter Course Planner, Personen sieht">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0F5456"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="940" height="580" fill="#FFFFFF"/>
+  <text x="40" y="34" font-family="'Roboto', sans-serif" font-size="20" font-weight="700" fill="#342C24">Course Planner &gt; Personen: wer welche Personen sieht</text>
+  <text x="40" y="56" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Die Liste zeigt die Mitglieder der Produkte, die Sie verwalten</text>
+
+  <!-- Row 1: roles -->
+  <rect x="40" y="80" width="400" height="56" rx="8" fill="#126365"/>
+  <text x="240" y="104" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#FFFFFF">Kursplaner:in, Administrator:in, Principal</text>
+  <text x="240" y="124" font-family="'Roboto', sans-serif" font-size="12" text-anchor="middle" fill="#FFFFFF">Rolle in einer oder mehreren Organisationen</text>
+  <rect x="500" y="80" width="400" height="56" rx="8" fill="#126365"/>
+  <text x="700" y="104" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#FFFFFF">Produktbesitzer:in</text>
+  <text x="700" y="124" font-family="'Roboto', sans-serif" font-size="12" text-anchor="middle" fill="#FFFFFF">mindestens ein eigenes Produkt</text>
+
+  <line x1="240" y1="136" x2="240" y2="166" stroke="#0F5456" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="700" y1="136" x2="700" y2="166" stroke="#0F5456" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Row 2: products -->
+  <rect x="40" y="170" width="400" height="50" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="240" y="200" font-family="'Roboto', sans-serif" font-size="14" text-anchor="middle" fill="#126365">Alle Produkte der eigenen Organisation(en)</text>
+  <rect x="500" y="170" width="400" height="50" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="700" y="200" font-family="'Roboto', sans-serif" font-size="14" text-anchor="middle" fill="#126365">Eigene Produkte</text>
+
+  <line x1="240" y1="220" x2="240" y2="250" stroke="#0F5456" stroke-width="1.5" marker-end="url(#arr)"/>
+  <line x1="700" y1="220" x2="700" y2="250" stroke="#0F5456" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Row 3: elements and their people -->
+  <rect x="40" y="254" width="860" height="96" rx="10" fill="rgba(18, 99, 101, 0.12)"/>
+  <text x="60" y="279" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#342C24">Elemente dieser Produkte</text>
+  <rect x="60" y="292" width="400" height="40" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="260" y="317" font-family="'Roboto', sans-serif" font-size="14" text-anchor="middle" fill="#126365">Mitglieder mit ihren Rollen</text>
+  <rect x="480" y="292" width="400" height="40" rx="8" fill="#F2AF40"/>
+  <text x="680" y="317" font-family="'Roboto', sans-serif" font-size="14" text-anchor="middle" fill="#2D2926">Personen mit ausstehender Mitgliedschaft</text>
+
+  <line x1="170" y1="350" x2="170" y2="386" stroke="#0F5456" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- Row 4: list and detail view -->
+  <rect x="40" y="390" width="260" height="110" rx="8" fill="#126365"/>
+  <text x="170" y="420" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" text-anchor="middle" fill="#FFFFFF">Liste "Personen"</text>
+  <text x="170" y="446" font-family="'Roboto', sans-serif" font-size="12" text-anchor="middle" fill="#FFFFFF">#Durchführungen</text>
+  <text x="170" y="464" font-family="'Roboto', sans-serif" font-size="12" text-anchor="middle" fill="#FFFFFF">Rolle</text>
+  <text x="170" y="482" font-family="'Roboto', sans-serif" font-size="12" text-anchor="middle" fill="#FFFFFF">#Ausstehende Mitgliedschaften</text>
+
+  <line x1="300" y1="445" x2="376" y2="445" stroke="#0F5456" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="338" y="466" font-family="'Roboto', sans-serif" font-size="12" text-anchor="middle" fill="#2D2926">Klick</text>
+  <text x="338" y="481" font-family="'Roboto', sans-serif" font-size="12" text-anchor="middle" fill="#2D2926">auf Namen</text>
+
+  <rect x="380" y="390" width="520" height="110" rx="10" fill="rgba(18, 99, 101, 0.12)"/>
+  <text x="400" y="415" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#342C24">Detailansicht einer Person</text>
+  <rect x="400" y="432" width="180" height="40" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="490" y="457" font-family="'Roboto', sans-serif" font-size="13" text-anchor="middle" fill="#126365">Produktdurchführungen</text>
+  <rect x="592" y="432" width="130" height="40" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="657" y="457" font-family="'Roboto', sans-serif" font-size="13" text-anchor="middle" fill="#126365">Buchungen</text>
+  <rect x="734" y="432" width="150" height="40" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="809" y="457" font-family="'Roboto', sans-serif" font-size="13" text-anchor="middle" fill="#126365">Kreditpunkte</text>
+  <text x="809" y="490" font-family="'Roboto', sans-serif" font-size="11" text-anchor="middle" fill="#2D2926">nur unter Bedingungen</text>
+
+  <!-- Footnotes -->
+  <rect x="40" y="522" width="28" height="16" rx="4" fill="#FFFFFF" stroke="#126365" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="78" y="535" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">"Kreditpunkte": nur für Kursplaner:innen, mit Modul Kreditpunkte und Recht "Kreditpunkte anzeigen".</text>
+  <text x="40" y="562" font-family="'Roboto', sans-serif" font-size="12" fill="#8F1F40">Elementbesitzer:innen ohne eine der Rollen oben sehen den Button "Personen" nicht.</text>
+</svg>

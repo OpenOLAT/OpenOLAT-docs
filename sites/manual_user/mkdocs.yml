@@ -251,6 +251,7 @@ nav:
         - Copy element: "area_modules/Course_Planner_Implementations/Copy.md"
         - Delete: "area_modules/Course_Planner_Implementations/Delete.md"
       - Events: "area_modules/Course_Planner_Events.md"
+      - People: "area_modules/Course_Planner_People.md"
       - To-dos: "area_modules/Course_Planner_Todos.md"
       - Rooms: "area_modules/Course_Planner_Rooms.md"
       - Reports:

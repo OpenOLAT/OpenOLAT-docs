@@ -97,18 +97,20 @@ Wie die Anzeigeeinstellungen einer einzelnen Durchführung geändert werden, bes
 
 ## Tab Kursplaner:in {: #tab_course_planner_role}
 
-Im Tab "Kursplaner:in" stehen die Rechte der Organisationsrolle Kursplaner:in. Der Tab zeigt oben die "Organisationsrolle" mit dem festen Wert "Kursplaner:in", darunter die Liste der Rechte. Er erscheint, sobald das Modul eingeschaltet ist.
+Im Tab "Kursplaner:in" legen Sie fest, was Kursplaner:innen im Course Planner über die Mitglieder ihrer Produkte sehen: welche Spalten ihre Reports enthalten und ob sie die Kreditpunkte einer Person lesen. Der Tab zeigt oben die "Organisationsrolle" mit dem festen Wert "Kursplaner:in", darunter die Liste "Rechte". Er erscheint, sobald das Modul eingeschaltet ist.
 
-![Organisationsrolle Kursplaner:in und die Liste der Rechte, eingerückt die Unterrechte je Bereich](assets/modules_course_planner_planner_rights_v1_de.png){ class="shadow lightbox" title="Tab Kursplaner:in im Modul Course Planner · 2026.10.09" }
+### Rechte [:octicons-tag-16:{ title="ab Release 21.2 (OO-9985)" }](https://track.frentix.com/issue/OO-9985){:target="_blank"} {: #user_overview }
 
-### Rechte {: #user_overview }
+Die Liste "Rechte" führt drei Häkchen: "Kursfortschritt und Status anzeigen", "Termine und Absenzen anzeigen" und "Kreditpunkte anzeigen". Ab Werk sind die ersten beiden gesetzt, "Kreditpunkte anzeigen" nicht.
 
-Die Liste führt die Bereiche, eingerückt darunter ihre einzelnen Angaben. Zwei Rechte bestimmen, welche Spalten der [Report Buchungsaufträge](../../manual_user/area_modules/Reports_BookingOrders.de.md) im Course Planner enthält:
+Die ersten beiden Rechte bestimmen, welche Spalten der [Report Buchungsaufträge](../../manual_user/area_modules/Reports_BookingOrders.de.md) im Course Planner enthält:
 
 - **Kursfortschritt und Status anzeigen**: die Spalten von "Punkte" bis "Letzter Besuch", darunter "Erfolgsstatus", "Fortschritt" und "Zertifikat".
 - **Termine und Absenzen anzeigen**: die Spalten "Einheiten", "Anwesend", "Unentschuldigt", "Entschuldigt" und "Dispensiert".
 
 Ist eines der beiden Rechte nicht gewählt, fehlen seine Spalten in allen Reports der Kategorie Buchungsaufträge.
+
+Ist "Kreditpunkte anzeigen" gesetzt, sehen Kursplaner:innen unter `Course Planner > Personen` in der Detailansicht einer Person den Tab "Kreditpunkte" und lesen dort ihre Kreditpunkte. Voraussetzung ist das eingeschaltete [Modul Kreditpunkte](e-Assessment_Credit_Points.de.md). Ohne Häkchen fehlt der Tab. Produktbesitzer:innen ohne die Rolle Kursplaner:in sehen den Tab auch mit Häkchen nicht. Das Häkchen gilt nur im Course Planner; das gleichnamige Recht für Betreuende im Coaching setzen Sie an der Organisation oder an einer Rolle. Mehr dazu unter [Course Planner: Personen](../../manual_user/area_modules/Course_Planner_People.de.md#tab_credit_points).
 
 [Zum Seitenanfang ^](#module_course_planner)
 
@@ -256,6 +258,8 @@ Wie der Assistent die Datei Schritt für Schritt prüft und was er anlegt oder �
 [Durchführungen: Einstellungen - Automatisierung >](../../manual_user/area_modules/Course_Planner_Implementations/Settings/Automation.de.md)<br>
 [Modul Kurs >](Modules_Course.de.md)<br>
 [Reports: Buchungsaufträge >](../../manual_user/area_modules/Reports_BookingOrders.de.md)<br>
+[e-Assessment Administration: Kreditpunkte >](e-Assessment_Credit_Points.de.md)<br>
+[Course Planner: Personen >](../../manual_user/area_modules/Course_Planner_People.de.md)<br>
 [Modul Termine / Absenzen >](Modules_Events_and_Absences.de.md)<br>
 [Course Planner: Import / Export >](../../manual_user/area_modules/Course_Planner_Import_Export/index.de.md)<br>
 [Course Planner: Import/Export - Referenz >](../../manual_user/area_modules/Course_Planner_Import_Export_Reference.de.md)

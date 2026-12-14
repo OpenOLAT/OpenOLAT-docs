@@ -45,13 +45,15 @@ Hier sehen Sie, welche Badges die Person erhalten hat. Voraussetzung ist das Rec
 
 ### Kreditpunkte [:octicons-tag-16:{ title="ab Release 21.1.0 (OO-9490)" }](https://track.frentix.com/issue/OO-9490){:target="_blank"} {: #tab_credit_points}
 
-Hier sehen Sie, wie viele Kreditpunkte die Person in jedem Kreditpunktesystem hat und aus welchen Buchungen sie stammen. Der Tab zeigt dieselbe Ansicht wie die Seite [Meine Kreditpunkte](../../personal_menu/Credit_Points.de.md) der Person: je Kreditpunktesystem die Kachel "Kreditpunkteguthaben", bei einem Kreditpunktesystem mit Gültigkeitsdauer zusätzlich die Kachel "Nächster Kreditpunkteverfall", und darunter die Tabelle "Transaktionen".
+Hier sehen Sie, wie viele Kreditpunkte die Person in jedem Kreditpunktesystem hat und aus welchen Transaktionen sie stammen. Der Tab zeigt dieselbe Ansicht wie die Seite [Meine Kreditpunkte](../../personal_menu/Credit_Points.de.md) der Person: je Kreditpunktesystem die Kachel "Kreditpunkteguthaben", bei einem Kreditpunktesystem mit Gültigkeitsdauer zusätzlich die Kachel "Nächster Kreditpunkteverfall", und darunter die Tabelle "Transaktionen".
 
 ![Tab Kreditpunkte zwischen Badges und Buchungen, darunter Kreditpunkteguthaben und Transaktionen einer betreuten Person, ohne Buttons zum Buchen](../assets/coaching_people_detail_credit_points_v1_de.png){ class="shadow lightbox" title="Tab Kreditpunkte einer Person im Coaching · 2026.10.26" }
 
 Der Tab ist nur lesend. Die Buttons "Kreditpunkte hinzufügen" und "Kreditpunkte entfernen" fehlen, und im Menü einer Transaktion steht nur "Detail der Transaktion". Kreditpunkte gutschreiben, abziehen oder stornieren können Administrator:innen in der Benutzerverwaltung. Ist ein Kreditpunktesystem auf Organisationen beschränkt, sehen Sie es nur, wenn Sie selbst einer dieser Organisationen angehören.
 
 Voraussetzung sind das eingeschaltete [Modul Kreditpunkte](../../../manual_admin/administration/e-Assessment_Credit_Points.de.md) und das Recht "Kreditpunkte anzeigen", das Systemadministrator:innen [an der Organisation](../../../manual_admin/administration/Modules_Organisations.de.md#edit_linemanager) oder an einer [eigenen Rolle](../../basic_concepts/Assign_Roles.de.md#role_assignment_relations) setzen. Ab Werk ist das Recht aus. Fehlt eine der beiden Voraussetzungen, fehlt der Tab ganz, ohne Hinweis.
+
+Kursplaner:innen sehen die Kreditpunkte einer Person auch unter `Course Planner > Personen`, beschränkt auf die Mitglieder der Produkte, die sie verwalten, siehe [Course Planner: Personen](../Course_Planner_People.de.md#tab_credit_points).
 
 ### Buchungen {: #tab_bookings}
 
@@ -61,6 +63,8 @@ Je nach Konfiguration stehen über der Liste Umschalter. Der erste, "Buchungsauf
 
 * "Ausstehende Mitgliedschaften" zeigt die Mitgliedschaften der Person, die auf eine Bestätigung warten, siehe [Coaching - Ausstehende Mitgliedschaften: Eine Person](../Coaching_Pending_Memberships.de.md#pending_memberships_person). Der Umschalter erscheint, wenn Sie zusätzlich das Recht "Ausstehende Kursbuchungen" tragen und das Modul Course Planner und die Angebotsart "Rechnung" eingeschaltet sind.
 * "Vorbestellungen" zeigt die Vorbestellungen der Person: Buchungen, die eingetragen wurden, bevor die Person ein Konto hatte, und die OpenOlat ausführt, sobald sie sich über Shibboleth oder die Selbstregistrierung anmeldet. Der Umschalter erscheint, wenn Systemadministrator:innen in der [Core-Konfiguration unter Zugangskontrolle](../../../manual_admin/administration/Core_functions/index.de.md#access_control) die Angebotsart "Automatische Buchungen" eingeschaltet haben.
+
+Kursplaner:innen, Administrator:innen, Principals und Produktbesitzer:innen sehen die Buchungen einer Person auch unter `Course Planner > Personen`, beschränkt auf die Produkte, die sie verwalten, siehe [Course Planner: Personen](../Course_Planner_People.de.md#tab_bookings).
 
 ### Gruppen {: #tab_groups}
 
@@ -125,7 +129,8 @@ Hier sehen Sie, wann das Konto der Person angelegt wurde und wann sie sich zulet
 [Angebotsarten >](../../learningresources/Offer_Types.de.md)<br>
 [Modul Katalog >](../../../manual_admin/administration/Modules_Catalog_2.0.de.md)<br>
 [Core-Konfiguration: Übersicht >](../../../manual_admin/administration/Core_functions/index.de.md)<br>
-[Coaching: Bildungsprodukte >](../Coaching_Educational_Products.de.md)
+[Coaching: Bildungsprodukte >](../Coaching_Educational_Products.de.md)<br>
+[Course Planner: Personen >](../Course_Planner_People.de.md)
 
 **Weiterführend**<br>
 [Coaching - Personen >](index.de.md)<br>
