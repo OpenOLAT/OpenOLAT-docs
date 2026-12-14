@@ -97,18 +97,20 @@ How the display settings of an individual implementation are changed is describe
 
 ## Tab Course planner {: #tab_course_planner_role}
 
-The "Course planner" tab contains the rights of the organisation role course planner. At the top, the tab shows the "Organisation role" with the fixed value "Course planner", below it the list of rights. It appears as soon as the module is switched on.
+In the "Course planner" tab you define what course planners see about the members of their products in the Course Planner: which columns their reports contain and whether they can read the credit points of a person. At the top, the tab shows the "Organisation role" with the fixed value "Course planner", below it the list "Rights". It appears as soon as the module is switched on.
 
-![Organisation role Course planner and the list of rights, with the sub-rights of each area indented](assets/modules_course_planner_planner_rights_v1_en.png){ class="shadow lightbox" title="Course planner tab in the Course Planner module · 2026.10.09" }
+### Rights [:octicons-tag-16:{ title="from Release 21.2 (OO-9985)" }](https://track.frentix.com/issue/OO-9985){:target="_blank"} {: #user_overview }
 
-### Rights {: #user_overview }
+The list "Rights" contains three checkboxes: "View course progress and status", "View events and absences" and "View credit points". By default, the first two are set, "View credit points" is not.
 
-The list shows the areas, with their individual entries indented below. Two rights determine which columns the [Booking orders report](../../manual_user/area_modules/Reports_BookingOrders.md) in the Course Planner contains:
+The first two rights determine which columns the [Booking orders report](../../manual_user/area_modules/Reports_BookingOrders.md) in the Course Planner contains:
 
 - **View course progress and status**: the columns from "Score" to "Last visit", including "Success status", "Progress" and "Certificate".
 - **View events and absences**: the columns "Units", "Attended", "Not excused", "Authorized" and "Dispensed".
 
 If one of these two rights is not selected, its columns are missing in all reports of the category Booking orders.
+
+If "View credit points" is set, course planners see the tab "Credit points" in the detail view of a person under `Course Planner > People` and read their credit points there. The prerequisite is the activated [credit points module](e-Assessment_Credit_Points.md). Without the checkbox, the tab is missing. Product owners without the role course planner do not see the tab even with the checkbox. The checkbox only applies in the Course Planner; you set the right of the same name for coaches in Coaching on the organisation or on a role. More about this under [Course Planner: People](../../manual_user/area_modules/Course_Planner_People.md#tab_credit_points).
 
 [To the top of the page ^](#module_course_planner)
 
@@ -257,6 +259,8 @@ How the wizard checks the file step by step and what it creates or changes is de
 [Implementations: Settings - Automation >](../../manual_user/area_modules/Course_Planner_Implementations/Settings/Automation.md)<br>
 [Module Course >](Modules_Course.md)<br>
 [Reports: Booking orders >](../../manual_user/area_modules/Reports_BookingOrders.md)<br>
+[e-Assessment Administration: Credit points >](e-Assessment_Credit_Points.md)<br>
+[Course Planner: People >](../../manual_user/area_modules/Course_Planner_People.md)<br>
 [Module Events / Absences >](Modules_Events_and_Absences.md)<br>
 [Course Planner: Import / Export >](../../manual_user/area_modules/Course_Planner_Import_Export/index.md)<br>
 [Course Planner: Import/Export - Reference >](../../manual_user/area_modules/Course_Planner_Import_Export_Reference.md)

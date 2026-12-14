@@ -28,7 +28,7 @@ On the entry page you see the buttons that match your roles and the modules swit
 | [Products](../Course_Planner_Products.md) | Create and manage educational products. A product is a learning offer that you run in one or more implementations. |
 | [Implementations](../Course_Planner_Implementations/index.md) | Create and manage the implementations of all products. Each implementation takes place at its own time and with its own participants. |
 | [Events](../Course_Planner_Events.md) | View and plan the events of your implementations, for example the course days of a module. |
-| People [:octicons-tag-16:{ title="from Release 21.2 (OO-9985)" }](https://track.frentix.com/issue/OO-9985){:target="_blank"} | All people who hold a role in the implementations of your products, in one place. |
+| [People](../Course_Planner_People.md) [:octicons-tag-16:{ title="from Release 21.2 (OO-9985)" }](https://track.frentix.com/issue/OO-9985){:target="_blank"} | All people who hold a role in the implementations of your products, in one place, with their implementations, bookings and pending memberships. |
 
 **Oversight: the tools you use to follow the planning**
 
@@ -235,6 +235,7 @@ Legend: :material-check: access or action available · :material-cancel: no acce
 | To-do | Create, Read, Edit, Delete | Create, Read, Edit, Delete | Create, Read, Edit, Delete | Read | Create, Read, Edit, Delete | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
 | To-do (assigned or delegated) | :material-check: | :material-check: | :material-check: | :material-cancel: | :material-check: | :material-check: | :material-cancel: | :material-cancel: | :material-cancel: |
 | Rooms [:octicons-tag-16:{ title="from Release 21.0.3 (OO-9721)" }](https://track.frentix.com/issue/OO-9721){:target="_blank"} | Read | Read | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
+| [People](../Course_Planner_People.md) [:octicons-tag-16:{ title="from Release 21.2 (OO-9985)" }](https://track.frentix.com/issue/OO-9985){:target="_blank"} | Read | Read | Read | Read | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: | :material-cancel: |
 
 !!! info "Course and group roles in the Course Planner"
     Course owner, Master coach, Coach and Participant are course or group roles. They have no management rights in the Course Planner itself; their tasks lie in running the course. One exception are to-dos: course owners can be assigned to a to-do or entered as a delegated person. In the personal to-do list they then change its status; all other details are edited by the roles with editing rights in the Course Planner.

@@ -45,13 +45,15 @@ Here you see which badges the person has received. The prerequisite is the right
 
 ### Credit points [:octicons-tag-16:{ title="from Release 21.1.0 (OO-9490)" }](https://track.frentix.com/issue/OO-9490){:target="_blank"} {: #tab_credit_points}
 
-Here you see how many credit points the person has in each credit point system and which bookings they come from. The tab shows the same view as the page [My credit points](../../personal_menu/Credit_Points.md) of the person: per credit point system the tile "Credit point balance", for a credit point system with a validity period additionally the tile "Next credit point expiry", and below it the table "Transactions".
+Here you see how many credit points the person has in each credit point system and which transactions they come from. The tab shows the same view as the page [My credit points](../../personal_menu/Credit_Points.md) of the person: per credit point system the tile "Credit point balance", for a credit point system with a validity period additionally the tile "Next credit point expiry", and below it the table "Transactions".
 
 ![Tab Credit points between Badges and Bookings, below it the credit point balance and transactions of a coached person, without buttons for booking](../assets/coaching_people_detail_credit_points_v1_en.png){ class="shadow lightbox" title="Tab Credit points of a person in Coaching · 2026.10.26" }
 
 The tab is read-only. The buttons "Add credit points" and "Remove credit points" are missing, and the menu of a transaction only contains "Transaction detail". Administrators can credit, remove or cancel credit points in the user management. If a credit point system is restricted to organisations, you only see it if you belong to one of these organisations yourself.
 
 The prerequisites are the activated [credit points module](../../../manual_admin/administration/e-Assessment_Credit_Points.md) and the right "View credit points", which system administrators set [on the organisation](../../../manual_admin/administration/Modules_Organisations.md#edit_linemanager) or on an [own role](../../basic_concepts/Assign_Roles.md#role_assignment_relations). By default, the right is off. If one of the two prerequisites is missing, the tab is missing completely, without a notice.
+
+Course planners also see the credit points of a person under `Course Planner > People`, restricted to the members of the products they manage, see [Course Planner: People](../Course_Planner_People.md#tab_credit_points).
 
 ### Bookings {: #tab_bookings}
 
@@ -61,6 +63,8 @@ Depending on the configuration, switches appear above the list. The first one, "
 
 * "Pending memberships" shows the memberships of the person that are waiting for a confirmation, see [Coaching - Pending memberships: A single person](../Coaching_Pending_Memberships.md#pending_memberships_person). The switch appears if you additionally hold the right "Pending course booking orders" and the Course Planner module and the offer type "Invoice" are switched on.
 * "Pre-orders" shows the pre-orders of the person: bookings entered before the person had an account, which OpenOlat carries out as soon as they log in via Shibboleth or the self-registration. The switch appears if system administrators have switched on the offer type "Automatic booking" in the [Core functions under Access control](../../../manual_admin/administration/Core_functions/index.md#access_control).
+
+Course planners, administrators, principals and product owners also see the bookings of a person under `Course Planner > People`, restricted to the products they manage, see [Course Planner: People](../Course_Planner_People.md#tab_bookings).
 
 ### Groups {: #tab_groups}
 
@@ -125,7 +129,8 @@ Open a person and switch to "Educational products". The list shows the implement
 [Offer types >](../../learningresources/Offer_Types.md)<br>
 [Module Catalog >](../../../manual_admin/administration/Modules_Catalog_2.0.md)<br>
 [Core functions: Overview >](../../../manual_admin/administration/Core_functions/index.md)<br>
-[Coaching: Educational products >](../Coaching_Educational_Products.md)
+[Coaching: Educational products >](../Coaching_Educational_Products.md)<br>
+[Course Planner: People >](../Course_Planner_People.md)
 
 **Further reading**<br>
 [Coaching - People >](index.md)<br>
