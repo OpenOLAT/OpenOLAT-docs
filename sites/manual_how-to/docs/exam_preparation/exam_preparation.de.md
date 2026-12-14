@@ -63,6 +63,23 @@ Auf Ebene einer Frage werden z.B. Feedbacks definiert.<br>
 ---
 
 
+## Wie melden sich die Teilnehmenden zur Prüfung an? {: #exam_registration}
+
+Melden sich die Teilnehmenden selbst zur Prüfung oder zu einem von mehreren Prüfungsterminen an, verbinden Sie den Kursbaustein "Einschreibung" mit dem Prüfungsmodus. Mit der Anmeldung wird die Person Teilnehmer:in einer Gruppe, und der Prüfungsmodus gilt für genau diese Gruppe.
+
+1. Fügen Sie den Kursbaustein [Einschreibung](../../manual_user/learningresources/Course_Element_Enrolment.de.md) in den Kurs ein: `Kurs > Administration > Kurseditor > Kursbausteine einfügen`.
+2. Legen Sie im Tab "Konfiguration" unter "Lerngruppen" mit "Erstellen" je Prüfungstermin eine Gruppe an.
+3. Begrenzen Sie bei jeder Gruppe die Plätze mit "Vorgesehene Anzahl Teilnehmende", bei Bedarf mit "Warteliste": `Gruppe > Administration > Beschreibung`.
+4. Publizieren Sie den Kurs. Die Teilnehmenden melden sich im Kursbaustein mit "Einschreiben" an.
+5. Wählen Sie im [Prüfungsmodus](../../manual_user/learningresources/Assessment_mode.de.md) im Tab "Zugang" unter "Teilnehmende" die Option "Nur Gruppenteilnehmende" und über "Gruppen auswählen" die Gruppe des Termins: `Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungsmodus"`.
+
+Finden mehrere Prüfungstermine gleichzeitig statt, legen Sie je Gruppe einen eigenen Prüfungsmodus an.
+
+[zum Seitenanfang ^](#exam_preparation)
+
+---
+
+
 ## Kann ich die Prüfung zur Probe einmal durchspielen? {: #test_run}
 
 Als Autor:in möchten Sie verständlicherweise einen fertiggestellten Test zunächst selbst einmal probeweise aufrufen oder durch jemanden kontrollieren lassen. Dies führt jedoch zu einem Problem:
@@ -372,6 +389,7 @@ Betreuer:innen können dann im Bewertungswerkzeug mit diesen Vorgaben für einze
 - [x] Verfahren zum Starten und Beenden der Prüfung vorab geklärt? (Automatisch? Manuell? Durch wen, mit welchem Recht?)
 - [x] Instruktion zum Beenden der Prüfung gegeben? 
 - [x] Probeklausur durchgeführt? Mit allen Prüfungsteilnehmer:innen?
+- [x] Anmeldung zur Prüfung eingerichtet? (Kursbaustein "Einschreibung", eine Gruppe je Prüfungstermin)
 - [x] Prüfungsmodus konfiguriert?
 - [x] Safe Exam Browser konfiguriert?
 - [x] Bei sehr grosser Teilnehmerzahl: Ihre Organisation vorab über den Prüfungstermin informiert?
@@ -387,8 +405,9 @@ Betreuer:innen können dann im Bewertungswerkzeug mit diesen Vorgaben für einze
 **Auf dieser Seite erwähnt**<br>
 [Wie erstelle ich meinen ersten OpenOlat-Kurs? >](../my_first_course/my_first_course.de.md)<br>
 [Wie gehe ich vor, wenn ich einen Test erstelle? >](../test_creation_procedure/test_creation_procedure.de.md)<br>
-[Wie wechsle ich einen Test aus? >](../../manual_how-to/exchange_tests/exchange_tests.de.md)<br>
+[Kursbaustein "Einschreibung" >](../../manual_user/learningresources/Course_Element_Enrolment.de.md)<br>
 [Prüfungsverwaltung: Prüfungsmodus >](../../manual_user/learningresources/Assessment_mode.de.md)<br>
+[Wie wechsle ich einen Test aus? >](../../manual_how-to/exchange_tests/exchange_tests.de.md)<br>
 [Betriebsstatus >](https://www.openolat.com/betriebsstatus/)<br>
 [Kommunikation während einer Prüfung >](../../manual_how-to/communication_during_exam/communication_during_exam.de.md)<br>
 [Lernende bewerten >](../../manual_user/learningresources/Assessment_of_learners.de.md)<br>

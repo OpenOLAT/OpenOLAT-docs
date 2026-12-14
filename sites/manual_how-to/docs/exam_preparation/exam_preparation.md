@@ -65,6 +65,23 @@ On the level of a question you define, for example, feedback.<br>
 ---
 
 
+## How do participants register for the exam? {: #exam_registration}
+
+If participants register themselves for the exam or for one of several exam dates, combine the course element "Enrollment" with the assessment mode. With the registration, the person becomes a participant of a group, and the assessment mode applies to exactly this group.
+
+1. Insert the course element [Enrollment](../../manual_user/learningresources/Course_Element_Enrolment.md) in the course: `Course > Administration > Course editor > Insert course elements`.
+2. In the tab "Configuration", under "Learning groups", create one group per exam date with "Create".
+3. For each group, limit the places with "Maximum number of participants", if needed with "Waiting list": `Group > Administration > Description`.
+4. Publish the course. The participants register in the course element with "Enroll".
+5. In the [assessment mode](../../manual_user/learningresources/Assessment_mode.md), in the tab "Access" under "Participants", select the option "Group participants only" and, with "Select groups", the group of the date: `Course > Administration > Assessment management > Tab "Configuration assessment mode"`.
+
+If several exam dates take place at the same time, create a separate assessment mode for each group.
+
+[Go to the top of the page ^](#exam_preparation)
+
+---
+
+
 ## Can I run through the exam once as a trial? {: #test_run}
 
 As an author, you understandably want to first call up a completed test yourself as a trial or have someone check it. However, this leads to a problem:
@@ -374,6 +391,7 @@ Coaches can then schedule inspections for individual participants in the assessm
 - [x] Procedure for starting and ending the exam clarified in advance? (Automatic? Manual? By whom, with which right?)
 - [x] Instruction given on how to end the exam?
 - [x] Mock exam conducted? With all exam participants?
+- [x] Registration for the exam set up? (Course element "Enrollment", one group per exam date)
 - [x] Assessment mode configured?
 - [x] Safe Exam Browser configured?
 - [x] For very large numbers of participants: your organisation informed in advance about the exam date?
@@ -389,8 +407,9 @@ Coaches can then schedule inspections for individual participants in the assessm
 **Mentioned on this page**<br>
 [How do I create my first OpenOlat course? >](../my_first_course/my_first_course.md)<br>
 [How do I proceed when I create a test? >](../test_creation_procedure/test_creation_procedure.md)<br>
-[How do I exchange a test? >](../../manual_how-to/exchange_tests/exchange_tests.md)<br>
+[Course Element "Enrolment" >](../../manual_user/learningresources/Course_Element_Enrolment.md)<br>
 [Assessment management: Assessment mode >](../../manual_user/learningresources/Assessment_mode.md)<br>
+[How do I exchange a test? >](../../manual_how-to/exchange_tests/exchange_tests.md)<br>
 [Operating status >](https://www.openolat.com/betriebsstatus/)<br>
 [Communication during an exam >](../../manual_how-to/communication_during_exam/communication_during_exam.md)<br>
 [Assessment of learners >](../../manual_user/learningresources/Assessment_of_learners.md)<br>
