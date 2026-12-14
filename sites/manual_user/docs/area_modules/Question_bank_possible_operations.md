@@ -121,9 +121,9 @@ With the button "Change metadata" you change individual pieces of information fo
 
 ![Dialog Change metadata for 2 selected questions with a checkbox per field in General, Item analysis, Rights and Technical, so you see which fields you change at once](assets/question_bank_use_questions_metadata1_v1_en.png){ class="shadow lightbox" title="Dialog Change metadata · 2026.10.29" }
 
-For further adjustments, open each question individually.
+You change the content of a question, such as its text or an image in it, in the editor of the question. To do so, click the title of the question in the question list: its [detailed view](Item_Detailed_View.md) opens with the editor.
 
-Click on the "+" icon at the beginning of a row in the question list. The preview of the question and the sections of its metadata open.
+With the icon :o_icon_o_icon_table_details_expand: "Show the details of this row" at the beginning of a row in the question list, you see a question directly in the list: the preview of the question and the sections of its metadata expand.
 
 ![Highlighted plus icons and a row expanded with them, with the preview of the question and the metadata sections on the right, so you check a question without opening it](assets/question_bank_use_questions_metadata2_v1_en.png){ class="shadow lightbox" title="Expanded row in the question list · 2026.10.29" }
 

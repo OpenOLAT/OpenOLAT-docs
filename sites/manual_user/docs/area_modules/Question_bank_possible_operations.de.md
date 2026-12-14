@@ -121,9 +121,9 @@ Mit dem Button "Metadaten ändern" ändern Sie einzelne Angaben bei mehreren Fra
 
 ![Dialog Metadaten ändern für 2 ausgewählte Fragen mit einer Checkbox je Metadatum in den Bereichen Allgemein, Itemanalyse, Rechte und Technik, so sehen Sie, welche Felder Sie gemeinsam ändern](assets/question_bank_use_questions_metadata1_v2_de.png){ class="shadow lightbox" title="Dialog Metadaten ändern · 2026.11.02" }
 
-Für weitere Anpassungen öffnen Sie jede Frage einzeln.
+Den Inhalt einer Frage, etwa ihren Text oder ein Bild darin, ändern Sie im Editor der Frage. Klicken Sie dazu in der Fragenliste auf den Titel der Frage: Es öffnet sich ihre [Detailansicht](Item_Detailed_View.de.md) mit dem Editor.
 
-Klicken Sie auf das "+"-Icon zu Beginn einer Zeile der Fragenliste. Es öffnen sich die Vorschau der Frage und die Bereiche ihrer Metadaten.
+Mit dem Icon :o_icon_o_icon_table_details_expand: "Details dieser Zeile anzeigen" zu Beginn einer Zeile der Fragenliste sehen Sie eine Frage direkt in der Liste: Es klappt die Vorschau der Frage und die Bereiche ihrer Metadaten auf.
 
 ![Markierte Plus-Icons und eine damit aufgeklappte Zeile mit der Vorschau der Frage und rechts den Metadatenbereichen, so prüfen Sie eine Frage, ohne sie zu öffnen](assets/question_bank_use_questions_metadata2_v2_de.png){ class="shadow lightbox" title="Aufgeklappte Zeile in der Fragenliste · 2026.11.02" }
 
