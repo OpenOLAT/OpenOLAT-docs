@@ -16,9 +16,11 @@ Der Eintrag "Coaching" erscheint, sobald mindestens einer dieser Punkte auf Sie 
 * **Course Planner**: Sie sind in einer Durchführung Klassenlehrer:in, und das Modul Course Planner ist eingeschaltet.
 * **Personenbeziehung**: Ihnen ist über eine Personenbeziehung eine andere Person zugeordnet, zum Beispiel als Mentor:in.
 * **Korrektur-Workflow**: Sie sind bei einem Test als Korrektor:in eingetragen, und der Korrektur-Workflow ist systemweit eingeschaltet.
-* **Administrative Rolle**: Sie sind Administrator:in, Principal, Lernressourcenverwalter:in oder Absenzenverwalter:in.
+* **Administrative Rolle**: Sie sind Administrator:in, Principal oder Lernressourcenverwalter:in.
 
 Gäste sehen den Eintrag nie. Wer in Kursen nur Teilnehmer:in ist, sieht ihn ebenfalls nicht.
+
+Für Absenzenverwalter:innen öffnet ihre Rolle den Eintrag "Absenzenverwaltung" im Hauptmenü. Dort verwalten sie Termine und Absenzen über alle Kurse hinweg, siehe [Absenzenverwaltung](../Absence_Management.de.md). Den Eintrag "Coaching" sehen sie, sobald zusätzlich einer der Punkte oben auf sie zutrifft, etwa als Besitzer:in eines Kurses. [:octicons-tag-16:{ title="ab Release 21.2.1 (OO-10230)" }](https://track.frentix.com/issue/OO-10230){:target="_blank"}
 
 Diese Punkte bestimmen nur, ob Sie das Coaching sehen. Welche Buttons die Einstiegsseite Ihnen danach zeigt, beschreibt der Abschnitt [Wer sieht welchen Button?](#visibility).
 
@@ -57,8 +59,6 @@ Es genügt eine Rolle, die die Bedingung eines Buttons erfüllt. Sie können meh
 
 Die Rechte der Linienvorgesetzten und Ausbildungsverantwortlichen gelten nur für die Organisationen, in denen sie diese Rolle haben. Diese Rechte setzen Systemadministrator:innen im Modul Organisationen; welche es gibt, beschreibt [Die Rechte im Einzelnen](../../../manual_admin/administration/Modules_Organisations.de.md#rights_linemanager). Rollen aus einer Personenbeziehung erhalten ihre Rechte mit der Rolle, siehe [Modul Rolle Person zu Person](../../../manual_admin/administration/Modules_Role_User_To_User.de.md).
 
-Absenzenverwalter:innen ohne eine der Rollen aus der Tabelle sehen den Eintrag "Coaching", aber keinen Button.
-
 Einen fehlenden Button können Sie nicht selbst einblenden. Er erscheint, sobald Sie die Bedingungen in der Tabelle erfüllen, etwa wenn Sie jemand in einem Kurs als Betreuer:in einträgt. Widgets dagegen blenden Sie über [Übersicht anpassen](Widgets.de.md#overview_customize) selbst aus und wieder ein.
 
 [Zum Seitenanfang ^](#who_sees_what)
@@ -68,6 +68,7 @@ Einen fehlenden Button können Sie nicht selbst einblenden. Er erscheint, sobald
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Absenzenverwaltung >](../Absence_Management.de.md)<br>
 [Course Planner: Durchführungen >](../Course_Planner_Implementations/index.de.md)<br>
 [Course Planner: Übersicht >](../Course_Planner/index.de.md)<br>
 [Rollen und Rechte: Welche Rollen gibt es? >](../../basic_concepts/Roles/index.de.md)<br>
