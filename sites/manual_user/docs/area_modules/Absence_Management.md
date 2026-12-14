@@ -8,7 +8,7 @@ Available since | Release 14.1 (OO-4214)
 
 ## What does absence management enable?  {: #purpose}
 
-The absence management displayed in the main navigation refers to **cross-course absence management** by authorized persons with the **role of absence manager**. You open it in the main navigation under:<br>
+Absence management is where authorized persons with the role of absence manager process absences across courses. You open it in the main navigation under:<br>
 `Absence management`
 
 Users with this role process dispensations and appeals, for example. This administrative task goes beyond the simple recording that takes place in a specific course, and is therefore assigned to a separate role.
