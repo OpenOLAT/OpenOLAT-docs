@@ -8,7 +8,8 @@ Verfügbar seit | Release 14.1 (OO-4214)
 
 ## Was ermöglicht die Absenzenverwaltung?  {: #purpose}
 
-Die in der Hauptnavigation angezeigte Absenzenverwaltung bezieht sich auf die **kursübergreifende Absenzenverwaltung** durch Berechtigte mit der **Rolle Absenzenverwalter:in**.
+Die in der Hauptnavigation angezeigte Absenzenverwaltung bezieht sich auf die **kursübergreifende Absenzenverwaltung** durch Berechtigte mit der **Rolle Absenzenverwalter:in**. Sie öffnen sie in der Hauptnavigation unter:<br>
+`Absenzenverwaltung`
 
 Berechtigte mit dieser Rolle bearbeiten z. B. Dispensen und Rekurse. Diese Verwaltungsaufgabe geht über die einfache Erfassung hinaus, die in einem bestimmten Kurs stattfindet, und ist deshalb einer gesonderten Rolle zugeordnet.
 
