@@ -79,12 +79,12 @@ Ein Kurs ist entweder eigenständig oder für die Einbindung in ein Produkt vorg
 
 #### Auf Infoseite anzeigen {: #default_display_on_info_page}
 
-Hier legen Sie fest, welche Abschnitte die Infoseite einer neuen Durchführung zeigt: "Gliederung", "Termine", "Lernen Sie Ihre Dozent:innen kennen" und "Zertifikat". Ab Werk sind alle vier Optionen gewählt. Für "Kreditpunkte" gibt es keinen Standardwert, die Option wird an jeder Durchführung einzeln gewählt.<br>
+Hier legen Sie fest, welche Abschnitte die Infoseite einer neuen Durchführung zeigt: "Gliederung", "Termine", "Lernen Sie Ihre Dozent:innen kennen" und "Zertifikat". Standardmässig sind alle vier Optionen gewählt. Für "Kreditpunkte" gibt es keinen Standardwert, die Option wird an jeder Durchführung einzeln gewählt.<br>
 "Lernen Sie Ihre Dozent:innen kennen" gilt für neue Durchführungen als gewählt, solange unter "Als Dozent:innen angezeigte Mitglieder" mindestens eine Rolle gewählt ist. Sollen neue Durchführungen ohne diesen Abschnitt starten, wählen Sie dort keine Rolle.
 
 #### Als Dozent:innen angezeigte Mitglieder {: #default_taught_by}
 
-Hier legen Sie fest, welche Rollen eine neue Durchführung im Abschnitt "Lernen Sie Ihre Dozent:innen kennen" zeigt: "Dozierende der Termine", "Betreuer:innen" oder "Kursbesitzer:innen". Dieselben Rollen sind vorgewählt, wenn jemand an einer bestehenden Durchführung "Lernen Sie Ihre Dozent:innen kennen" neu auswählt. Ab Werk sind "Dozierende der Termine" und "Betreuer:innen" gewählt.<br>
+Hier legen Sie fest, welche Rollen eine neue Durchführung im Abschnitt "Lernen Sie Ihre Dozent:innen kennen" zeigt: "Dozierende der Termine", "Betreuer:innen" oder "Kursbesitzer:innen". Dieselben Rollen sind vorgewählt, wenn jemand an einer bestehenden Durchführung "Lernen Sie Ihre Dozent:innen kennen" neu auswählt. Standardmässig sind "Dozierende der Termine" und "Betreuer:innen" gewählt.<br>
 Wie die Anzeigeeinstellungen einer einzelnen Durchführung geändert werden, beschreibt [Course Planner: Durchführungen](../../manual_user/area_modules/Course_Planner_Implementations/Settings/Infos.de.md#tab_settings_infos).
 
 !!! info "Standardwerte für die Infoseite wirken nur auf neue Durchführungen"
@@ -101,7 +101,7 @@ Im Tab "Kursplaner:in" legen Sie fest, was Kursplaner:innen im Course Planner ü
 
 ### Rechte [:octicons-tag-16:{ title="ab Release 21.2 (OO-9985)" }](https://track.frentix.com/issue/OO-9985){:target="_blank"} {: #user_overview }
 
-Die Liste "Rechte" führt drei Häkchen: "Kursfortschritt und Status anzeigen", "Termine und Absenzen anzeigen" und "Kreditpunkte anzeigen". Ab Werk sind die ersten beiden gesetzt, "Kreditpunkte anzeigen" nicht.
+Die Liste "Rechte" führt drei Häkchen: "Kursfortschritt und Status anzeigen", "Termine und Absenzen anzeigen" und "Kreditpunkte anzeigen". Standardmässig sind die ersten beiden gesetzt, "Kreditpunkte anzeigen" nicht.
 
 Die ersten beiden Rechte bestimmen, welche Spalten der [Report Buchungsaufträge](../../manual_user/area_modules/Reports_BookingOrders.de.md) im Course Planner enthält:
 

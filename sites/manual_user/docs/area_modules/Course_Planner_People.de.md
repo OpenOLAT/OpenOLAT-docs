@@ -15,8 +15,6 @@ Die Liste zeigt nicht alle Personen der Plattform, sondern die Mitglieder der Pr
 
 Mitglied ist, wer in einer Durchführung oder in einem Element darunter eine Rolle hat. Personen, die in diesen Produkten nur eine ausstehende Mitgliedschaft haben, stehen ebenfalls in der Liste. Massgebend ist die Organisation des Produkts, nicht die der Person: Die Mitglieder selbst können anderen Organisationen angehören.
 
-Die Rolle Produktbesitzer:in gilt für das ganze Produkt und ist keine Mitgliedschaft in einer Durchführung. Produktbesitzer:innen stehen deshalb nur in der Liste, wenn sie zusätzlich eine Rolle in einer Durchführung oder einem Element haben.
-
 Den Button "Personen" sehen Kursplaner:innen, Administrator:innen, Principals und Produktbesitzer:innen. Sind Sie nur Elementbesitzer:in, fehlt der Button auf Ihrer Einstiegsseite.
 
 ![Die Rollen bestimmen die Produkte, deren Mitglieder und ausstehende Mitglieder die Liste zeigt; die Detailansicht hat drei Tabs, Kreditpunkte nur unter Bedingungen](assets/course_planner_people_visibility_v1_de.svg){ class="shadow lightbox" title="Sichtbereich der Liste Personen · 2026.12.14" }
@@ -27,7 +25,7 @@ Den Button "Personen" sehen Kursplaner:innen, Administrator:innen, Principals un
 
 ## Liste Personen {: #people_list}
 
-Die Liste beantwortet auf einen Blick, wer in Ihren Produkten mitwirkt, wie oft und in welcher Rolle. Ab Werk ist sie nach dem Nachnamen sortiert.
+Die Liste beantwortet auf einen Blick, wer in Ihren Produkten mitwirkt, wie oft und in welcher Rolle. Standardmässig ist sie nach dem Nachnamen sortiert.
 
 ### Reiter über der Tabelle {: #people_list_tabs}
 
@@ -70,9 +68,9 @@ Hat die Person Mitgliedschaften, die noch bestätigt werden müssen, steht unter
 
 Hier sehen Sie alle Durchführungen, in denen die Person Mitglied ist, direkt an der Durchführung oder an einem Element darunter.
 
-* Reiter: "Alle", "Relevant" und "Beendet". Ab Werk ist "Relevant" gewählt; es zeigt Durchführungen mit dem Status "Vorbereitung", "Provisorisch", "Bestätigt" oder "Aktiv". "Beendet" zeigt die beendeten Durchführungen, "Alle" zusätzlich die abgebrochenen.
+* Reiter: "Alle", "Relevant" und "Beendet". Standardmässig ist "Relevant" gewählt; es zeigt Durchführungen mit dem Status "Vorbereitung", "Provisorisch", "Bestätigt" oder "Aktiv". "Beendet" zeigt die beendeten Durchführungen, "Alle" zusätzlich die abgebrochenen.
 * Filter: "Produkt", "Typ", "Rollen", "Status" und "Durchführungszeitraum".
-* Sortierung: Ab Werk sortiert die Liste nach "Relevanz", also nach dem Durchführungszeitraum und dem Status.
+* Sortierung: Standardmässig sortiert die Liste nach "Relevanz", also nach dem Durchführungszeitraum und dem Status.
 * Spalten: "Titel" öffnet die Durchführung, "Struktur" öffnet die Struktur ihrer Elemente. Es folgen "Kennzeichen", "Produkt", "Beginn", "Ende", "Typ", "Status", "Rolle", "Alle Rollen" und "Kalender", der den Stundenplan der Durchführung öffnet. Ausgeblendet sind "ID" und "Externe ID". Die letzte Spalte öffnet die Durchführung in einem neuen Tab des Browsers.
 
 Die beiden Rollenspalten beantworten verschiedene Fragen. "Rolle" nennt die Rollen der Person an der Durchführung selbst. "Alle Rollen" nennt zusätzlich die Rollen an den Elementen darunter. Ist eine Person an der Durchführung Teilnehmer:in und in einem Element darunter Betreuer:in, steht unter "Rolle" Teilnehmer:in und unter "Alle Rollen" Teilnehmer:in und Betreuer:in. Bei Durchführungen eines Einzelkurses gibt es keine Elemente darunter; dort bleibt die Spalte "Struktur" leer.
@@ -92,7 +90,7 @@ Hier sehen Sie, wie viele Kreditpunkte die Person hat und aus welchen Transaktio
 Den Tab sehen Sie, wenn alle drei Bedingungen erfüllt sind:
 
 * Das [Modul Kreditpunkte](../../manual_admin/administration/e-Assessment_Credit_Points.de.md) ist eingeschaltet.
-* Systemadministrator:innen haben im [Modul Course Planner, Tab "Kursplaner:in"](../../manual_admin/administration/Modules_Course_Planner.de.md#tab_course_planner_role) das Recht "Kreditpunkte anzeigen" gesetzt. Ab Werk ist es nicht gesetzt. Es ist ein eigenes Recht des Course Planners, getrennt vom gleichnamigen Recht für Betreuende im Coaching, das an der Organisation oder an einer Rolle gesetzt wird.
+* Systemadministrator:innen haben im [Modul Course Planner, Tab "Kursplaner:in"](../../manual_admin/administration/Modules_Course_Planner.de.md#tab_course_planner_role) das Recht "Kreditpunkte anzeigen" gesetzt. Standardmässig ist es nicht gesetzt. Es ist ein eigenes Recht des Course Planners, getrennt vom gleichnamigen Recht für Betreuende im Coaching, das an der Organisation oder an einer Rolle gesetzt wird.
 * Sie haben die Organisationsrolle Kursplaner:in.
 
 Fehlt eine Bedingung, fehlt der Tab ohne Hinweis. Produktbesitzer:innen ohne die Rolle Kursplaner:in sehen ihn deshalb nie.

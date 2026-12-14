@@ -15,8 +15,6 @@ The list does not show all people of the platform, but the members of the produc
 
 A member is anyone who holds a role in an implementation or in an element below it. People who only have a pending membership in these products are also in the list. The organisation of the product is decisive, not that of the person: the members themselves can belong to other organisations.
 
-The role product owner applies to the whole product and is not a membership in an implementation. Product owners are therefore only in the list if they additionally hold a role in an implementation or an element.
-
 Course planners, administrators, principals and product owners see the button "People". If you are only an element owner, the button is missing on your entry page.
 
 ![The roles determine the products whose members and pending members the list shows; the detail view has three tabs, Credit points only under conditions](assets/course_planner_people_visibility_v1_en.svg){ class="shadow lightbox" title="Scope of the list People · 2026.12.14" }

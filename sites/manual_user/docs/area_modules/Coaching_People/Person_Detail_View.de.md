@@ -51,7 +51,7 @@ Hier sehen Sie, wie viele Kreditpunkte die Person in jedem Kreditpunktesystem ha
 
 Der Tab ist nur lesend. Die Buttons "Kreditpunkte hinzufügen" und "Kreditpunkte entfernen" fehlen, und im Menü einer Transaktion steht nur "Detail der Transaktion". Kreditpunkte gutschreiben, abziehen oder stornieren können Administrator:innen in der Benutzerverwaltung. Ist ein Kreditpunktesystem auf Organisationen beschränkt, sehen Sie es nur, wenn Sie selbst einer dieser Organisationen angehören.
 
-Voraussetzung sind das eingeschaltete [Modul Kreditpunkte](../../../manual_admin/administration/e-Assessment_Credit_Points.de.md) und das Recht "Kreditpunkte anzeigen", das Systemadministrator:innen [an der Organisation](../../../manual_admin/administration/Modules_Organisations.de.md#edit_linemanager) oder an einer [eigenen Rolle](../../basic_concepts/Assign_Roles.de.md#role_assignment_relations) setzen. Ab Werk ist das Recht aus. Fehlt eine der beiden Voraussetzungen, fehlt der Tab ganz, ohne Hinweis.
+Voraussetzung sind das eingeschaltete [Modul Kreditpunkte](../../../manual_admin/administration/e-Assessment_Credit_Points.de.md) und das Recht "Kreditpunkte anzeigen", das Systemadministrator:innen [an der Organisation](../../../manual_admin/administration/Modules_Organisations.de.md#edit_linemanager) oder an einer [eigenen Rolle](../../basic_concepts/Assign_Roles.de.md#role_assignment_relations) setzen. Standardmässig ist das Recht aus. Fehlt eine der beiden Voraussetzungen, fehlt der Tab ganz, ohne Hinweis.
 
 Kursplaner:innen sehen die Kreditpunkte einer Person auch unter `Course Planner > Personen`, beschränkt auf die Mitglieder der Produkte, die sie verwalten, siehe [Course Planner: Personen](../Course_Planner_People.de.md#tab_credit_points).
 
