@@ -42,14 +42,15 @@ They can be copied and downloaded.
 
 ## Content of the booking report [:octicons-tag-16:{ title="from Release 20.3.2 (OO-9476)" }](https://track.frentix.com/issue/OO-9476) {: #inhalt_buchungsbericht}
 
-The booking report contains all booking types. The generated Excel export is organised into several worksheets:
+The Booking orders report contains the booking orders of all offer types. The generated Excel export is organised into several worksheets:
 
 - Worksheet "All": all bookings of the selected period, regardless of the offer type.
-- One additional worksheet per offer type (for example invoice, free, access code).
+- One additional worksheet per offer type in a fixed order, for example "Invoice", "Access code", "Freely available".
+- Finally the worksheet "Additional information": where the file comes from, who exported it when and which date range was selected. [:octicons-tag-16:{ title="from Release 21.2 (OO-10118)" }](https://track.frentix.com/issue/OO-10118)
 
 Fields that only apply to certain offer types (for example the billing address for invoice bookings) remain empty for bookings of other offer types.
 
-The complete column overview is shown on the page [Reports: Booking orders](../../area_modules/Reports_BookingOrders.md).
+The page [Reports: Booking orders](../../area_modules/Reports_BookingOrders.md) shows the columns, the order of the worksheets and the sorting of the rows.
 
 
 [To the top of the page ^](#reports)

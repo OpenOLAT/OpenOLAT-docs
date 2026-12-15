@@ -1,6 +1,6 @@
 # Coaching - Reports {: #reports}
 
-Do you want to evaluate which of the persons you coach have received a certificate, or get an overview of their absences and open booking orders? In the "Reports" area of Coaching, you generate an Excel file from a report template for this purpose. The templates are grouped into categories, such as Certificates, Absences and Booking orders, and you only see the templates you are allowed to run.
+Do you want to evaluate which of the persons you coach have received a certificate, or get an overview of their absences and booking orders? In the "Reports" area of Coaching, you generate an Excel file from a report template for this purpose. The templates are grouped into categories, such as Certificates, Absences and Booking orders, and you only see the templates you are allowed to run.
 
 ## Who can run certificate reports? [:octicons-tag-16:{ title="from Release 20.0 (OO-8371)" }](https://track.frentix.com/issue/OO-8371) {: #access}
 
@@ -56,12 +56,12 @@ These templates are shown to line managers and education managers for whose orga
 
 | Name | Description |
 |------|-------------|
-| Open booking orders - Last 4 weeks | Contains the open booking orders of the last 4 weeks. |
-| Open booking orders - Last 12 months | Contains the open booking orders of the last 12 months. |
+| Open booking orders - Last 4 weeks | Contains the booking orders of the last 4 weeks. |
+| Open booking orders - Last 12 months | Contains the booking orders of the last 12 months. |
 | Absences - Last 4 weeks | Contains the absences of the last 4 weeks. |
 | Absences - Last 12 months | Contains the absences of the last 12 months. |
 
-The page [Reports: Booking orders](../Reports_BookingOrders.md) describes the columns of the booking orders report.
+The booking orders report contains all booking orders, including canceled and paid ones, via offers of implementations, courses and groups. It lists the persons of the organisations in which you are line manager or education manager. It always contains the columns on course progress and absences. The page [Coaching - Reports: Booking orders](../Coaching_Reports_BookingOrders.md) describes the columns and worksheets. [:octicons-tag-16:{ title="from Release 21.2 (OO-10118)" }](https://track.frentix.com/issue/OO-10118)
 
 [To the top of the page ^](#reports)
 

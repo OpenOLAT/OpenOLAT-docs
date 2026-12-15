@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="470" viewBox="0 0 940 470" role="img" aria-label="Structure of the Excel file of the Booking orders report: worksheets in a fixed order, the columns Identity key and Last modified, the three sources of the last modification and the sorting of the rows.">
+  <rect x="0" y="0" width="940" height="470" fill="#FFFFFF"/>
+
+  <text x="30" y="36" font-family="'Roboto', sans-serif" font-size="20" font-weight="700" fill="#342C24">Structure of the Excel file</text>
+  <text x="30" y="60" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Worksheets in a fixed order. Only the offer types that occur in the data appear.</text>
+
+  <!-- Sheet tabs -->
+  <g font-family="'Roboto', sans-serif" font-size="11">
+    <rect x="30" y="80" width="44" height="30" rx="6" fill="#126365"/>
+    <text x="52" y="99" fill="#FFFFFF" text-anchor="middle" font-weight="700">All</text>
+    <rect x="78" y="80" width="66" height="30" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+    <text x="111" y="99" fill="#2D2926" text-anchor="middle">Invoice</text>
+    <rect x="148" y="80" width="104" height="30" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+    <text x="200" y="99" fill="#2D2926" text-anchor="middle">PayPal (legacy)</text>
+    <rect x="256" y="80" width="100" height="30" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+    <text x="306" y="99" fill="#2D2926" text-anchor="middle">PayPal Checkout</text>
+    <rect x="360" y="80" width="78" height="30" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+    <text x="399" y="99" fill="#2D2926" text-anchor="middle">Access code</text>
+    <rect x="442" y="80" width="94" height="30" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+    <text x="489" y="99" fill="#2D2926" text-anchor="middle">Freely available</text>
+    <rect x="540" y="80" width="116" height="30" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+    <text x="598" y="99" fill="#2D2926" text-anchor="middle">Self-registration</text>
+    <rect x="660" y="80" width="70" height="30" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+    <text x="695" y="99" fill="#2D2926" text-anchor="middle">Shibboleth</text>
+    <rect x="734" y="80" width="24" height="30" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <text x="746" y="99" fill="#2D2926" text-anchor="middle">…</text>
+    <rect x="762" y="80" width="128" height="30" rx="6" fill="rgba(18, 99, 101, 0.12)" stroke="#126365" stroke-width="1.5"/>
+    <text x="826" y="99" fill="#126365" text-anchor="middle" font-weight="700">Additional information</text>
+  </g>
+  <text x="30" y="132" font-family="'Roboto', sans-serif" font-size="11" fill="#2D2926">… further offer types.</text>
+  <text x="826" y="128" font-family="'Roboto', sans-serif" font-size="11" fill="#2D2926" text-anchor="middle">When, by whom, date range,</text>
+  <text x="826" y="142" font-family="'Roboto', sans-serif" font-size="11" fill="#2D2926" text-anchor="middle">not in the button export</text>
+
+  <!-- Column header row -->
+  <text x="30" y="182" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#342C24">Columns of each worksheet (excerpt)</text>
+  <g font-family="'Roboto', sans-serif" font-size="12">
+    <rect x="30" y="194" width="96" height="34" fill="#F2AF40" stroke="#126365" stroke-width="1"/>
+    <text x="78" y="216" fill="#2D2926" text-anchor="middle" font-weight="700">Identity key</text>
+    <rect x="126" y="194" width="110" height="34" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+    <text x="181" y="216" fill="#2D2926" text-anchor="middle">User data</text>
+    <rect x="236" y="194" width="150" height="34" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+    <text x="311" y="216" fill="#2D2926" text-anchor="middle">Membership status</text>
+    <rect x="386" y="194" width="130" height="34" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+    <text x="451" y="216" fill="#2D2926" text-anchor="middle">Product … Location</text>
+    <rect x="516" y="194" width="140" height="34" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+    <text x="586" y="216" fill="#2D2926" text-anchor="middle">Booking number …</text>
+    <rect x="656" y="194" width="104" height="34" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+    <text x="708" y="216" fill="#2D2926" text-anchor="middle">Order date</text>
+    <rect x="760" y="194" width="120" height="34" fill="#F2AF40" stroke="#126365" stroke-width="1"/>
+    <text x="820" y="216" fill="#2D2926" text-anchor="middle" font-weight="700">Last modified</text>
+    <rect x="880" y="194" width="30" height="34" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+    <text x="895" y="216" fill="#2D2926" text-anchor="middle">…</text>
+  </g>
+  <text x="30" y="248" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Highlighted: new from Release 21.2. The identity key assigns each row reliably to a person, it never changes.</text>
+
+  <!-- Last modified sources -->
+  <rect x="30" y="270" width="430" height="176" rx="10" fill="rgba(18, 99, 101, 0.12)"/>
+  <text x="46" y="296" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">"Last modified" is the most recent date of</text>
+  <g font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">
+    <rect x="46" y="310" width="398" height="34" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="1.2"/>
+    <text x="60" y="332">Change to the booking order</text>
+    <rect x="46" y="352" width="398" height="34" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="1.2"/>
+    <text x="60" y="374">Change to the billing address</text>
+    <rect x="46" y="394" width="398" height="40" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="1.2"/>
+    <text x="60" y="412">Change to the user data or the account status</text>
+    <text x="60" y="428">of the person, also their deletion</text>
+  </g>
+
+  <!-- Sorting -->
+  <rect x="480" y="270" width="430" height="176" rx="10" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="496" y="296" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">Sorting of the rows</text>
+  <text x="496" y="318" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">1. Order date, newest first</text>
+  <text x="496" y="336" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">2. Same date: booking number, highest first</text>
+  <g font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">
+    <rect x="496" y="350" width="398" height="26" fill="rgba(18, 99, 101, 0.12)"/>
+    <text x="508" y="368" font-weight="700">Order date</text>
+    <text x="700" y="368" font-weight="700">Booking number</text>
+    <text x="508" y="392">05.12.2026</text>
+    <text x="700" y="392">4712</text>
+    <text x="508" y="414">05.12.2026</text>
+    <text x="700" y="414">4705</text>
+    <text x="508" y="436">02.12.2026</text>
+    <text x="700" y="436">4718</text>
+    <line x1="496" y1="398" x2="894" y2="398" stroke="#126365" stroke-width="0.6" opacity="0.4"/>
+    <line x1="496" y1="420" x2="894" y2="420" stroke="#126365" stroke-width="0.6" opacity="0.4"/>
+  </g>
+
+  <text x="910" y="462" font-family="'Roboto', sans-serif" font-size="11" fill="#126365" text-anchor="end" opacity="0.6">OpenOlat 21.2</text>
+</svg>
