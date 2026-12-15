@@ -42,14 +42,15 @@ Sie können kopiert und heruntergeladen werden.
 
 ## Inhalt des Buchungsberichts [:octicons-tag-16:{ title="ab Release 20.3.2 (OO-9476)" }](https://track.frentix.com/issue/OO-9476) {: #inhalt_buchungsbericht}
 
-Der Buchungsbericht enthält alle Buchungsarten. Der erzeugte Excel-Export ist in mehrere Arbeitsblätter gegliedert:
+Der Report Buchungsaufträge enthält die Buchungsaufträge aller Angebotsarten. Der erzeugte Excel-Export ist in mehrere Arbeitsblätter gegliedert:
 
-- Arbeitsblatt "Alle": sämtliche Buchungen des gewählten Zeitraums, unabhängig vom Angebotstyp.
-- Ein zusätzliches Arbeitsblatt pro Angebotstyp (zum Beispiel Rechnung, Frei, Zugangscode).
+- Arbeitsblatt "Alle": sämtliche Buchungen des gewählten Zeitraums, unabhängig von der Angebotsart.
+- Ein zusätzliches Arbeitsblatt pro Angebotsart in fester Reihenfolge, zum Beispiel "Rechnung", "Zugangscode", "Frei verfuegbar".
+- Zuletzt das Arbeitsblatt "Zusatzinformationen": woher die Datei stammt, wer sie wann exportiert hat und welcher Zeitraum gewählt war. [:octicons-tag-16:{ title="ab Release 21.2 (OO-10118)" }](https://track.frentix.com/issue/OO-10118)
 
-Felder, die nur bei bestimmten Angebotstypen zutreffen (zum Beispiel die Rechnungsadresse bei Rechnungsbuchungen), bleiben bei Buchungen anderer Angebotstypen leer.
+Felder, die nur bei bestimmten Angebotsarten zutreffen (zum Beispiel die Rechnungsadresse bei Rechnungsbuchungen), bleiben bei Buchungen anderer Angebotsarten leer.
 
-Die vollständige Spaltenübersicht zeigt die Seite [Reports: Buchungsaufträge](../../area_modules/Reports_BookingOrders.de.md).
+Die Spalten, die Reihenfolge der Arbeitsblätter und die Sortierung der Zeilen zeigt die Seite [Reports: Buchungsaufträge](../../area_modules/Reports_BookingOrders.de.md).
 
 
 [Zum Seitenanfang ^](#reports)

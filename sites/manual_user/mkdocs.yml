@@ -177,6 +177,7 @@ nav:
       - Reports:
         - "area_modules/Coaching_Reports/index.md"
         - Certificates: "area_modules/Reports_Certficates.md"
+        - Booking orders: "area_modules/Coaching_Reports_BookingOrders.md"
       - Order management: "area_modules/Coaching_Order_Management.md"
     - Authoring:
       - "area_modules/Authoring/index.md"

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="470" viewBox="0 0 940 470" role="img" aria-label="Aufbau der Excel-Datei des Reports Buchungsaufträge: Arbeitsblätter in fester Reihenfolge, die Spalten Identity-Key und Letzte Änderung, die drei Quellen der letzten Änderung und die Sortierung der Zeilen.">
+  <rect x="0" y="0" width="940" height="470" fill="#FFFFFF"/>
+
+  <text x="30" y="36" font-family="'Roboto', sans-serif" font-size="20" font-weight="700" fill="#342C24">Aufbau der Excel-Datei</text>
+  <text x="30" y="60" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Arbeitsblätter in fester Reihenfolge. Es erscheinen nur die Angebotsarten, die in den Daten vorkommen.</text>
+
+  <!-- Sheet tabs -->
+  <g font-family="'Roboto', sans-serif" font-size="11">
+    <rect x="30" y="80" width="44" height="30" rx="6" fill="#126365"/>
+    <text x="52" y="99" fill="#FFFFFF" text-anchor="middle" font-weight="700">Alle</text>
+    <rect x="78" y="80" width="66" height="30" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+    <text x="111" y="99" fill="#2D2926" text-anchor="middle">Rechnung</text>
+    <rect x="148" y="80" width="104" height="30" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+    <text x="200" y="99" fill="#2D2926" text-anchor="middle">PayPal (veraltet)</text>
+    <rect x="256" y="80" width="100" height="30" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+    <text x="306" y="99" fill="#2D2926" text-anchor="middle">PayPal Checkout</text>
+    <rect x="360" y="80" width="78" height="30" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+    <text x="399" y="99" fill="#2D2926" text-anchor="middle">Zugangscode</text>
+    <rect x="442" y="80" width="94" height="30" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+    <text x="489" y="99" fill="#2D2926" text-anchor="middle">Frei verfuegbar</text>
+    <rect x="540" y="80" width="116" height="30" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+    <text x="598" y="99" fill="#2D2926" text-anchor="middle">Selbstregistrierung</text>
+    <rect x="660" y="80" width="70" height="30" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+    <text x="695" y="99" fill="#2D2926" text-anchor="middle">Shibboleth</text>
+    <rect x="734" y="80" width="24" height="30" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <text x="746" y="99" fill="#2D2926" text-anchor="middle">…</text>
+    <rect x="762" y="80" width="128" height="30" rx="6" fill="rgba(18, 99, 101, 0.12)" stroke="#126365" stroke-width="1.5"/>
+    <text x="826" y="99" fill="#126365" text-anchor="middle" font-weight="700">Zusatzinformationen</text>
+  </g>
+  <text x="30" y="132" font-family="'Roboto', sans-serif" font-size="11" fill="#2D2926">… weitere Angebotsarten. Umlaute im Blattnamen werden ausgeschrieben.</text>
+  <text x="826" y="128" font-family="'Roboto', sans-serif" font-size="11" fill="#2D2926" text-anchor="middle">Wann, von wem, Zeitraum,</text>
+  <text x="826" y="142" font-family="'Roboto', sans-serif" font-size="11" fill="#2D2926" text-anchor="middle">nicht beim Button</text>
+
+  <!-- Column header row -->
+  <text x="30" y="182" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#342C24">Spalten jedes Arbeitsblatts (Auszug)</text>
+  <g font-family="'Roboto', sans-serif" font-size="12">
+    <rect x="30" y="194" width="96" height="34" fill="#F2AF40" stroke="#126365" stroke-width="1"/>
+    <text x="78" y="216" fill="#2D2926" text-anchor="middle" font-weight="700">Identity-Key</text>
+    <rect x="126" y="194" width="110" height="34" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+    <text x="181" y="216" fill="#2D2926" text-anchor="middle">Benutzerdaten</text>
+    <rect x="236" y="194" width="150" height="34" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+    <text x="311" y="216" fill="#2D2926" text-anchor="middle">Mitgliedschaftsstatus</text>
+    <rect x="386" y="194" width="130" height="34" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+    <text x="451" y="216" fill="#2D2926" text-anchor="middle">Produkt … Ort</text>
+    <rect x="516" y="194" width="140" height="34" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+    <text x="586" y="216" fill="#2D2926" text-anchor="middle">Buchungsnummer …</text>
+    <rect x="656" y="194" width="104" height="34" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+    <text x="708" y="216" fill="#2D2926" text-anchor="middle">Auftragsdatum</text>
+    <rect x="760" y="194" width="120" height="34" fill="#F2AF40" stroke="#126365" stroke-width="1"/>
+    <text x="820" y="216" fill="#2D2926" text-anchor="middle" font-weight="700">Letzte Änderung</text>
+    <rect x="880" y="194" width="30" height="34" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+    <text x="895" y="216" fill="#2D2926" text-anchor="middle">…</text>
+  </g>
+  <text x="30" y="248" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Hervorgehoben: neu ab Release 21.2. Der Identity-Key ordnet jede Zeile sicher einer Person zu, er ändert sich nie.</text>
+
+  <!-- Last modified sources -->
+  <rect x="30" y="270" width="430" height="176" rx="10" fill="rgba(18, 99, 101, 0.12)"/>
+  <text x="46" y="296" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">"Letzte Änderung" ist das jüngste Datum von</text>
+  <g font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">
+    <rect x="46" y="310" width="398" height="34" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="1.2"/>
+    <text x="60" y="332">Änderung des Buchungsauftrags</text>
+    <rect x="46" y="352" width="398" height="34" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="1.2"/>
+    <text x="60" y="374">Änderung der Rechnungsadresse</text>
+    <rect x="46" y="394" width="398" height="40" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="1.2"/>
+    <text x="60" y="412">Änderung der Benutzerdaten oder des Kontostatus</text>
+    <text x="60" y="428">der Person, auch ihre Löschung</text>
+  </g>
+
+  <!-- Sorting -->
+  <rect x="480" y="270" width="430" height="176" rx="10" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="496" y="296" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">Sortierung der Zeilen</text>
+  <text x="496" y="318" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">1. Auftragsdatum, neueste zuerst</text>
+  <text x="496" y="336" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">2. bei gleichem Datum: Buchungsnummer, höchste zuerst</text>
+  <g font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">
+    <rect x="496" y="350" width="398" height="26" fill="rgba(18, 99, 101, 0.12)"/>
+    <text x="508" y="368" font-weight="700">Auftragsdatum</text>
+    <text x="700" y="368" font-weight="700">Buchungsnummer</text>
+    <text x="508" y="392">05.12.2026</text>
+    <text x="700" y="392">4712</text>
+    <text x="508" y="414">05.12.2026</text>
+    <text x="700" y="414">4705</text>
+    <text x="508" y="436">02.12.2026</text>
+    <text x="700" y="436">4718</text>
+    <line x1="496" y1="398" x2="894" y2="398" stroke="#126365" stroke-width="0.6" opacity="0.4"/>
+    <line x1="496" y1="420" x2="894" y2="420" stroke="#126365" stroke-width="0.6" opacity="0.4"/>
+  </g>
+
+  <text x="910" y="462" font-family="'Roboto', sans-serif" font-size="11" fill="#126365" text-anchor="end" opacity="0.6">OpenOlat 21.2</text>
+</svg>

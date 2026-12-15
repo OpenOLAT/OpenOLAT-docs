@@ -1,6 +1,6 @@
 # Coaching - Reports {: #reports}
 
-Sie möchten auswerten, welche der Personen, die Sie betreuen, ein Zertifikat erhalten haben, oder ihre Absenzen und offenen Buchungsaufträge überblicken? Im Coaching erzeugen Sie dafür im Bereich "Reports" aus einer Reportvorlage eine Excel-Datei. Die Vorlagen sind nach Kategorien gegliedert, etwa Zertifikate, Absenzen und Buchungsaufträge, und Sie sehen nur die Vorlagen, die Sie ausführen dürfen.
+Sie möchten auswerten, welche der Personen, die Sie betreuen, ein Zertifikat erhalten haben, oder ihre Absenzen und Buchungsaufträge überblicken? Im Coaching erzeugen Sie dafür im Bereich "Reports" aus einer Reportvorlage eine Excel-Datei. Die Vorlagen sind nach Kategorien gegliedert, etwa Zertifikate, Absenzen und Buchungsaufträge, und Sie sehen nur die Vorlagen, die Sie ausführen dürfen.
 
 ## Wer kann Zertifikats-Reports ausführen? [:octicons-tag-16:{ title="ab Release 20.0 (OO-8371)" }](https://track.frentix.com/issue/OO-8371) {: #access}
 
@@ -56,12 +56,12 @@ Diese Vorlagen sehen Linienvorgesetzte und Ausbildungsverantwortliche, für dere
 
 | Name | Beschreibung |
 |------|--------------|
-| Offene Buchungsaufträge - letzte 4 Wochen | Enthält die offenen Buchungsaufträge der letzten 4 Wochen. |
-| Offene Buchungsaufträge - letzte 12 Monate | Enthält die offenen Buchungsaufträge der letzten 12 Monate. |
+| Offene Buchungsaufträge - letzte 4 Wochen | Enthält die Buchungsaufträge der letzten 4 Wochen. |
+| Offene Buchungsaufträge - letzte 12 Monate | Enthält die Buchungsaufträge der letzten 12 Monate. |
 | Absenzen - letzte 4 Wochen | Enthält die Absenzen der letzten 4 Wochen. |
 | Absenzen - letzte 12 Monate | Enthält die Absenzen der letzten 12 Monate. |
 
-Die Spalten des Reports zu den Buchungsaufträgen beschreibt die Seite [Reports: Buchungsaufträge](../Reports_BookingOrders.de.md).
+Der Report zu den Buchungsaufträgen enthält alle Buchungsaufträge, auch stornierte und bezahlte, über Angebote von Durchführungen, Kursen und Gruppen. Er führt die Personen der Organisationen, in denen Sie Linienvorgesetzte:r oder Ausbildungsverantwortliche:r sind. Die Spalten zu Kursfortschritt und Absenzen enthält er immer. Spalten und Arbeitsblätter beschreibt die Seite [Coaching - Reports: Buchungsaufträge](../Coaching_Reports_BookingOrders.de.md). [:octicons-tag-16:{ title="ab Release 21.2 (OO-10118)" }](https://track.frentix.com/issue/OO-10118)
 
 [Zum Seitenanfang ^](#reports)
 
