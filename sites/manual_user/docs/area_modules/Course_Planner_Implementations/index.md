@@ -27,10 +27,10 @@ Participants do not know the element type of an implementation. They see one of 
 
 | Box on the right | Appears on the info page | Button for leaving | Where participants open the info page |
 |---|---|---|---|
-| "My course" | of a course or of an implementation of type Single course | Participants who are not members of the course via an implementation: [Leave course](../../learningresources/General_Functions_Infopage.md#leave_course), if the course allows it. Participants of an implementation of type Single course: [Cancel booking](../../learningresources/General_Functions_Infopage.md#cancel_booking), if the offer allows it. Participants of another implementation that uses the course: none; they open the implementation in the catalog or under "Educational products". | in the catalog or under `Courses > Active` via "Learn more", in the course via the link "Info page" in the toolbar. If a course belongs to an implementation of type Single course and to no other element in the Course Planner, the last two ways open the info page of the implementation. |
-| "My educational product" | of an implementation that is not of type Single course, only if participants can cancel | [Cancel booking](../../learningresources/General_Functions_Infopage.md#cancel_booking), if the offer allows it | in the catalog, under `Courses > Educational products` or in the scope with the name of the implementation under `Courses`, each via "Learn more" |
+| "My course" | of a course or of an implementation of type Single course | Participants who are not members of the course via an implementation: [Leave course](../../learningresources/General_Functions_Infopage/My_Course.md#leave_course), if the course allows it. Participants of an implementation of type Single course: [Cancel booking](../../learningresources/General_Functions_Infopage/My_Educational_Product.md#cancel_booking), if the offer allows it. Participants of another implementation that uses the course: none; they open the implementation in the catalog or under "Educational products". | in the catalog or under `Courses > Active` via "Learn more", in the course via the link "Info page" in the toolbar. If a course belongs to an implementation of type Single course and to no other element in the Course Planner, the last two ways open the info page of the implementation. |
+| "My educational product" | of an implementation that is not of type Single course, only if participants can cancel | [Cancel booking](../../learningresources/General_Functions_Infopage/My_Educational_Product.md#cancel_booking), if the offer allows it | in the catalog, under `Courses > Educational products` or in the scope with the name of the implementation under `Courses`, each via "Learn more" |
 
-What participants do on the info page is described in [General functions: Info page](../../learningresources/General_Functions_Infopage.md#get_started_my_course).
+What participants do on the info page is described in [General functions: Info page](../../learningresources/General_Functions_Infopage/index.md#get_started_my_course).
 
 
 ## The list of implementations {: #listing}
@@ -108,7 +108,9 @@ Action | What for
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[General Functions: Info Page >](../../learningresources/General_Functions_Infopage.md)<br>
+[General Functions: Info Page >](../../learningresources/General_Functions_Infopage/index.md)<br>
+[Info page: My course >](../../learningresources/General_Functions_Infopage/My_Course.md)<br>
+[Info page: My educational product >](../../learningresources/General_Functions_Infopage/My_Educational_Product.md)<br>
 [Course Planner: Overview >](../Course_Planner/index.md)<br>
 [Course Planner: Import / Export >](../Course_Planner_Import_Export/index.md)<br>
 [Course Planner: Products >](../Course_Planner_Products.md)

@@ -4,8 +4,8 @@ Kann eine Person an einer gebuchten Durchführung doch nicht teilnehmen, stornie
 
 | Angebot in | Was Teilnehmende tun | Wer es erlaubt | Wo Teilnehmende es finden |
 |---|---|---|---|
-| Durchführung im Course Planner | Buchung stornieren | Kursplaner:innen, Produktbesitzer:innen und Elementbesitzer:innen im Angebot der Durchführung, siehe die Abschnitte unten | Infoseite der Durchführung, je nach Durchführung Kasten "Mein Bildungsprodukt" oder, bei einer Durchführung vom Typ Einzelkurs, Kasten "Mein Kurs", siehe [Buchung stornieren](../../learningresources/General_Functions_Infopage.de.md#cancel_booking) |
-| Kurs | Kurs verlassen | Besitzer:innen des Kurses mit "Teilnehmer:innen können austreten" unter `Kurs > Administration > Einstellungen > Tab "Freigabe"` | Infoseite des Kurses, Kasten "Mein Kurs", siehe [Kurs verlassen](../../learningresources/General_Functions_Infopage.de.md#leave_course) |
+| Durchführung im Course Planner | Buchung stornieren | Kursplaner:innen, Produktbesitzer:innen und Elementbesitzer:innen im Angebot der Durchführung, siehe die Abschnitte unten | Infoseite der Durchführung, je nach Durchführung Kasten "Mein Bildungsprodukt" oder, bei einer Durchführung vom Typ Einzelkurs, Kasten "Mein Kurs", siehe [Buchung stornieren](../../learningresources/General_Functions_Infopage/My_Educational_Product.de.md#cancel_booking) |
+| Kurs | Kurs verlassen | Besitzer:innen des Kurses mit "Teilnehmer:innen können austreten" unter `Kurs > Administration > Einstellungen > Tab "Freigabe"` | Infoseite des Kurses, Kasten "Mein Kurs", siehe [Kurs verlassen](../../learningresources/General_Functions_Infopage/My_Course.de.md#leave_course) |
 | Gruppe | Gruppe verlassen | Betreuer:innen der Gruppe mit "Teilnehmer:innen können Gruppe verlassen" unter `Gruppe > Administration > Tab "Mitglieder"` | Spalte "Verlassen" in der Liste unter `Gruppen`, siehe [Gruppe verlassen](../../groups/Leave_a_Group.de.md) |
 
 Die folgenden Abschnitte richten sich an Kursplaner:innen, Produktbesitzer:innen und Elementbesitzer:innen, die Rollen des Course Planners, siehe [Rollen und Rechte im Course Planner](../../area_modules/Course_Planner/index.de.md#roles_rights). Ob und bis wann Teilnehmende stornieren, hängt von der Angebotsart und ihrer Einstellung ab. Die Grafik zeigt die Fälle auf einer Zeitachse:
@@ -69,7 +69,8 @@ Das geht bei jeder Angebotsart, auch bei "PayPal Checkout", und unabhängig vom 
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
-[Allgemeine Funktionen: Infoseite >](../../learningresources/General_Functions_Infopage.de.md)<br>
+[Infoseite: Mein Bildungsprodukt >](../../learningresources/General_Functions_Infopage/My_Educational_Product.de.md)<br>
+[Infoseite: Mein Kurs >](../../learningresources/General_Functions_Infopage/My_Course.de.md)<br>
 [Gruppe verlassen >](../../groups/Leave_a_Group.de.md)<br>
 [Course Planner: Übersicht >](../../area_modules/Course_Planner/index.de.md)<br>
 [Durchführungen: Einstellungen - Durchführung >](../../area_modules/Course_Planner_Implementations/Settings/Execution.de.md)<br>

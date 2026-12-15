@@ -169,7 +169,7 @@ Anyone who clicks "Learn more" for an offer in the catalog sees the info page of
 
 ![Info page of a course in the catalog under Search results: title, facts, cover image and Get started with the button Book](assets/catalog20_infoseite_v2_en.png){ class="shadow lightbox" title="Info page in the catalog · 2026.10.20" }
 
-What the info page consists of and what the boxes "Get started" and "My course" show is described in [General Functions: Info Page](../learningresources/General_Functions_Infopage.md#content).
+What the info page consists of and what the boxes "Get started" and "My course" show is described in [General Functions: Info Page](../learningresources/General_Functions_Infopage/index.md#content).
 
 [To the top of the page ^](#offers)
 
@@ -222,7 +222,7 @@ A click on the tile in the taxonomy launcher opens the microsite of the subject.
 [Access configuration >](../learningresources/Access_configuration.md)<br>
 [Coaching - People >](Coaching_People/index.md)<br>
 [User tools: Booking orders >](../personal_menu/Bookings.md)<br>
-[General Functions: Info Page >](../learningresources/General_Functions_Infopage.md)<br>
+[General Functions: Info Page >](../learningresources/General_Functions_Infopage/index.md)<br>
 [Catalog 1.0 >](catalog1.0.md)
 
 **Further reading**<br>

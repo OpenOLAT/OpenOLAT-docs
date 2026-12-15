@@ -51,7 +51,7 @@ The **Info page** of courses and implementations has been redesigned. Previously
 
 ![Info page of an implementation](assets/211/general_functions_infopage_example_v2_en.png){ class="shadow lightbox" title="Info page of an implementation" }
 
-With the action **[«Download as PDF»](https://docs.openolat.org/en/manual_user/learningresources/General_Functions_Infopage/#print){:target="_blank"}**, the Info page becomes a flyer with logo, event overview and a QR code that leads directly to the offer. This helps, for example, employees who need the approval of their supervisor for a course booking and present a printed course announcement for this purpose. Bookmark and Share are available as further actions in the page header.
+With the action **[«Download as PDF»](https://docs.openolat.org/en/manual_user/learningresources/General_Functions_Infopage/Download_PDF/#print){:target="_blank"}**, the Info page becomes a flyer with logo, event overview and a QR code that leads directly to the offer. This helps, for example, employees who need the approval of their supervisor for a course booking and present a printed course announcement for this purpose. Bookmark and Share are available as further actions in the page header.
 
 ![PDF flyer of an Info page](assets/211/general_functions_infopage_print_v1_en.png){ class="shadow lightbox" title="PDF flyer of an Info page" }
 

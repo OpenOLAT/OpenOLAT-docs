@@ -51,7 +51,7 @@ Die **Infoseite** von Kursen und Durchführungen wurde neu gestaltet. Bisher wir
 
 ![Infoseite einer Durchführung](assets/211/general_functions_infopage_example_v2_de.png){ class="shadow lightbox" title="Infoseite einer Durchführung" }
 
-Über die Aktion **[«Als PDF herunterladen»](https://docs.openolat.org/de/manual_user/learningresources/General_Functions_Infopage/#print){:target="_blank"}** wird die Infoseite zum Flyer mit Logo, Terminübersicht und QR-Code, der direkt zum Angebot führt. Das unterstützt zum Beispiel Mitarbeitende, die für eine Kursbuchung die Zustimmung ihrer vorgesetzten Person brauchen und dafür eine Ausschreibung auf Papier vorlegen. Lesezeichen und Teilen stehen als weitere Aktionen im Kopf der Seite.
+Über die Aktion **[«Als PDF herunterladen»](https://docs.openolat.org/de/manual_user/learningresources/General_Functions_Infopage/Download_PDF/#print){:target="_blank"}** wird die Infoseite zum Flyer mit Logo, Terminübersicht und QR-Code, der direkt zum Angebot führt. Das unterstützt zum Beispiel Mitarbeitende, die für eine Kursbuchung die Zustimmung ihrer vorgesetzten Person brauchen und dafür eine Ausschreibung auf Papier vorlegen. Lesezeichen und Teilen stehen als weitere Aktionen im Kopf der Seite.
 
 ![PDF-Flyer einer Infoseite](assets/211/general_functions_infopage_print_v1_de.png){ class="shadow lightbox" title="PDF-Flyer einer Infoseite" }
 

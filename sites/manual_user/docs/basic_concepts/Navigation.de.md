@@ -55,7 +55,7 @@ Wer den Link öffnet, braucht selbst Zugriff auf die Seite. Ein geteilter Link e
 
 Neben "Teilen" steht das Symbol "Aktuelle Seite im Profil als persönliche Startseite festlegen". Es macht die geöffnete Seite zu Ihrer persönlichen Startseite, siehe [Einstellungen: Startseite](../personal_menu/Settings.de.md#landing_page). Gäste sehen dieses Symbol nicht.
 
-Auf der Infoseite einer Lernressource oder einer Durchführung steht dieselbe Aktion als beschriftete Schaltfläche "Teilen". Sie teilt den Link auf die Infoseite, aus dem Katalog und bei einer Durchführung teilt sie den Link auf das Angebot. Mehr dazu: [Allgemeine Funktionen: Infoseite](../learningresources/General_Functions_Infopage.de.md#content)
+Auf der Infoseite einer Lernressource oder einer Durchführung steht dieselbe Aktion als beschriftete Schaltfläche "Teilen". Sie teilt den Link auf die Infoseite, aus dem Katalog und bei einer Durchführung teilt sie den Link auf das Angebot. Mehr dazu: [Allgemeine Funktionen: Infoseite](../learningresources/General_Functions_Infopage/index.de.md#content)
 
 !!! note "Hinweis"
 
@@ -94,7 +94,7 @@ Eingaben in einem Formular übernimmt OpenOlat erst, wenn Sie auf den Button zum
 [Chat >](Chat.de.md)<br>
 [Allgemeines zur Suche >](Search_General/index.de.md)<br>
 [Persönliches Menü >](../personal_menu/index.de.md)<br>
-[Allgemeine Funktionen: Infoseite >](../learningresources/General_Functions_Infopage.de.md)<br>
+[Allgemeine Funktionen: Infoseite >](../learningresources/General_Functions_Infopage/index.de.md)<br>
 [Kurseinstellungen - Tab Freigabe >](../learningresources/Course_Settings_Share/index.de.md)
 
 **Weiterführend**<br>

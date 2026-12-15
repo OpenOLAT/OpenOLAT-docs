@@ -1,11 +1,11 @@
 # Kurseinstellungen - Tab Info {: #tab_info}
 
-Jede Lernressource verfügt über eine [Infoseite](../learningresources/General_Functions_Infopage.de.md). Diese kann von den Besitzer:innen der Lernressource inhaltlich gefüllt werden und steht Interessierten nach Veröffentlichung der Lernressource, unabhängig von einer Buchung, bereits vor Betreten der Lernressource zur Verfügung. Das ist z.B. sinnvoll, wenn man die Zielgruppe bereits im Vorfeld informieren möchte.<br>
+Jede Lernressource verfügt über eine [Infoseite](../learningresources/General_Functions_Infopage/index.de.md). Diese kann von den Besitzer:innen der Lernressource inhaltlich gefüllt werden und steht Interessierten nach Veröffentlichung der Lernressource, unabhängig von einer Buchung, bereits vor Betreten der Lernressource zur Verfügung. Das ist z.B. sinnvoll, wenn man die Zielgruppe bereits im Vorfeld informieren möchte.<br>
 Die Angaben im Tab "Info" unter `Kurs > Administration > Einstellungen` sind die wesentlichen Bestandteile der Infoseite. Weitere Angaben der Infoseite kommen dann noch aus den Tabs "Metadaten" und "Durchführung" oder werden automatisch generiert. 
 
 ## Infoseite einrichten {: #configure_info}
 
-Je ausführlicher Sie die Lernressource beschreiben, desto leichter finden Interessierte sie und desto besser sind sie und spätere Teilnehmer:innen informiert. Die [Infoseite](../learningresources/General_Functions_Infopage.de.md) richten Sie unter `Kurs > Administration > Einstellungen` in den Tabs "Metadaten", "Info" und "Durchführung" ein.
+Je ausführlicher Sie die Lernressource beschreiben, desto leichter finden Interessierte sie und desto besser sind sie und spätere Teilnehmer:innen informiert. Die [Infoseite](../learningresources/General_Functions_Infopage/index.de.md) richten Sie unter `Kurs > Administration > Einstellungen` in den Tabs "Metadaten", "Info" und "Durchführung" ein.
 
 Den **Titel** (Pflichtfeld, höchstens 100 Zeichen) und das **Kennzeichen**, z.B. die Bezeichnung aus dem Vorlesungsverzeichnis oder einem gedruckten Kurskatalog, legen Sie im [Tab "Metadaten"](../learningresources/Course_Settings_Metadata.de.md) fest.
 
@@ -82,7 +82,7 @@ Diese Auswahl erscheint erst, wenn "Lernen Sie Ihre Dozent:innen kennen" gewähl
 **Betreuer:innen**: die Mitglieder mit der Rolle Betreuer:in.<br>
 **Kursbesitzer:innen**: die Mitglieder mit der Rolle Besitzer:in.<br>
 Die Zahl in Klammern nennt, wie viele Personen der Kurs in dieser Rolle hat. Steht dort 0, zeigt die Rolle auf der Infoseite niemanden an. Ohne eingeschaltete Termin- und Absenzenverwaltung steht bei "Dozierende der Termine" immer 0.<br>
-Welche Abschnitte die Infoseite insgesamt zeigt und woher ihre Angaben stammen, zeigt die Tabelle unter [Informationen der Infoseite](../learningresources/General_Functions_Infopage.de.md#content).
+Welche Abschnitte die Infoseite insgesamt zeigt und woher ihre Angaben stammen, zeigt die Tabelle unter [Informationen der Infoseite](../learningresources/General_Functions_Infopage/index.de.md#content).
 
 ### Erweiterte Informationen {: #additional_information}
 
@@ -105,7 +105,7 @@ Hier können Sie erläutern ob bzw. welche Bescheinigung die Teilnehmer:innen na
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
-[Allgemeine Funktionen: Infoseite >](../learningresources/General_Functions_Infopage.de.md)<br>
+[Allgemeine Funktionen: Infoseite >](../learningresources/General_Functions_Infopage/index.de.md)<br>
 [Kurseinstellungen - Tab Metadaten >](../learningresources/Course_Settings_Metadata.de.md)<br>
 [Durchführungen: Einstellungen - Infos >](../area_modules/Course_Planner_Implementations/Settings/Infos.de.md)<br>
 [Löschen (eines Kurses/einer Lernressource) >](../learningresources/Course_Delete.de.md)<br>

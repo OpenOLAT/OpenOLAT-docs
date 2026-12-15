@@ -138,7 +138,7 @@ Collect additional information when booking.
 
 <div class="oo-mh-new" markdown>
 
-[Info page as PDF](../learningresources/General_Functions_Infopage.md#print){ .oo-mh-new__title }
+[Info page as PDF](../learningresources/General_Functions_Infopage/Download_PDF.md#print){ .oo-mh-new__title }
 
 Redesigned, as a flyer with QR code.
 

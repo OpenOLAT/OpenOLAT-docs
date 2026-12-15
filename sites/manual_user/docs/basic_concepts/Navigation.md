@@ -55,7 +55,7 @@ Anyone who opens the link needs access to the page themselves. A shared link doe
 
 Next to "Share" is the icon "Set current page as personal start page in profile". It makes the open page your personal landing page, see [Settings: Landing page](../personal_menu/Settings.md#landing_page). Guests do not see this icon.
 
-On the info page of a learning resource or an implementation, the same action is available as the labelled button "Share". It shares the link to the info page, from the catalog and for an implementation it shares the link to the offer. More about this: [General Functions: Info Page](../learningresources/General_Functions_Infopage.md#content)
+On the info page of a learning resource or an implementation, the same action is available as the labelled button "Share". It shares the link to the info page, from the catalog and for an implementation it shares the link to the offer. More about this: [General Functions: Info Page](../learningresources/General_Functions_Infopage/index.md#content)
 
 !!! note "Note"
 
@@ -94,7 +94,7 @@ OpenOlat applies your input in a form only when you click the button to save it.
 [Chat >](Chat.md)<br>
 [General information on the search >](Search_General/index.md)<br>
 [Personal menu >](../personal_menu/index.md)<br>
-[General Functions: Info Page >](../learningresources/General_Functions_Infopage.md)<br>
+[General Functions: Info Page >](../learningresources/General_Functions_Infopage/index.md)<br>
 [Course settings - Tab Share >](../learningresources/Course_Settings_Share/index.md)
 
 **Further reading**<br>

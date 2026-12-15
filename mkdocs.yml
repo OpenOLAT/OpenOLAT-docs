@@ -289,6 +289,7 @@ plugins:
           Developer cookbook: Developer Cookbook
           Document : Dokument
           Document pool : Dokumentenpool
+          Download as PDF : Als PDF herunterladen
           Drawing : Zeichnen
           e-Assessment Administration : e-Assessment Administration
           E-mail : E-Mail
@@ -360,6 +361,7 @@ plugins:
           General functions : Allgemeine Funktionen
           General Information : Allgemeines
           General Information on Tests : Allgemeines zu Tests
+          Get started : Los geht's
           Global search : Globale Suche
           Glossary : Glossar
           Glossary alphabetical : Glossar alphabetisch
@@ -452,6 +454,7 @@ plugins:
           Multiple HTML pages : Mehrere HTML-Seiten
           Multiple use of entries : Mehrfachverwendung von Einträgen
           My course : Mein Kurs
+          My educational product : Mein Bildungsprodukt
           My entries : Meine Einträge
           My binders : Meine Mappen
           Navigation : Navigation

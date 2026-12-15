@@ -143,7 +143,7 @@ If you are in the course via a group, as a group participant or group coach, the
 
 ### Leave course [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9272)" }](https://track.frentix.com/issue/OO-9272) {: #leave_course}
 
-If you no longer need a course, you remove yourself with "Leave course". OpenOlat immediately ends your course or group membership, depending on how you are in the course. After that, you no longer have access to the course. If the course has an open offer, book it again on its [info page](General_Functions_Infopage.md). For renewed access without an open offer, contact the coaches of the course or the group.
+If you no longer need a course, you remove yourself with "Leave course". OpenOlat immediately ends your course or group membership, depending on how you are in the course. After that, you no longer have access to the course. If the course has an open offer, book it again on its [info page](General_Functions_Infopage/index.md). For renewed access without an open offer, contact the coaches of the course or the group.
 
 Only participants can leave, not coaches or owners. The owners of the course allow leaving with the setting "Participants can leave": `Course > Administration > Settings > Tab "Share"`.
 
@@ -160,7 +160,7 @@ Only participants can leave, not coaches or owners. The owners of the course all
 
 If the option "After course end date or status "Finished"" is selected, "Leave course" already appears but is greyed out until the execution period has ended or the course has the status "Finished".
 
-If you are in the course through a booked implementation in the Course Planner, you cancel the booking instead on the info page of the implementation if the offer allows it. The button "Cancel booking" is there, depending on the implementation, in the box "My educational product" or, for an implementation of type Single course, in the box "My course" of the info page, see [Info page: Cancel booking](General_Functions_Infopage.md#cancel_booking). [:octicons-tag-16:{ title="from Release 20.0 (OO-8397)" }](https://track.frentix.com/issue/OO-8397) An implementation of type Single course consists of exactly one course. For it, the link "Info page" in the toolbar opens the info page of the implementation directly. [:octicons-tag-16:{ title="from Release 21.1.2 (OO-9977)" }](https://track.frentix.com/issue/OO-9977)
+If you are in the course through a booked implementation in the Course Planner, you cancel the booking instead on the info page of the implementation if the offer allows it. The button "Cancel booking" is there, depending on the implementation, in the box "My educational product" or, for an implementation of type Single course, in the box "My course" of the info page, see [Info page: Cancel booking](General_Functions_Infopage/My_Educational_Product.md#cancel_booking). [:octicons-tag-16:{ title="from Release 20.0 (OO-8397)" }](https://track.frentix.com/issue/OO-8397) An implementation of type Single course consists of exactly one course. For it, the link "Info page" in the toolbar opens the info page of the implementation directly. [:octicons-tag-16:{ title="from Release 21.1.2 (OO-9977)" }](https://track.frentix.com/issue/OO-9977)
 
 **Additional conditions for a group membership**
 
@@ -200,7 +200,8 @@ The dialog names the course concerned under "Course". To complete the withdrawal
 [Award course badges >](OpenBadges/Award_Course_Badges.md)<br>
 [User tools: Notes >](../personal_menu/Notes.md)<br>
 [Terms of Use >](../basic_concepts/Terms_Of_Use.md)<br>
-[General Functions: Info Page >](General_Functions_Infopage.md)<br>
+[General Functions: Info Page >](General_Functions_Infopage/index.md)<br>
+[Info page: My educational product >](General_Functions_Infopage/My_Educational_Product.md)<br>
 [Course settings - Tab Share >](Course_Settings_Share/index.md)<br>
 [Course Element "Enrollment" >](Course_Element_Enrolment.md)
 

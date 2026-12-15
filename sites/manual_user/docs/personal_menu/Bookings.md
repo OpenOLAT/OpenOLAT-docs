@@ -25,7 +25,7 @@ Use the download icon to the right of the cogwheel to download all booking order
 You cancel a booking and leave a course on the info page, not in the booking orders. To cancel, open the info page of the implementation, for example in the catalog:<br>
 `Catalog > "Your implementation" > Learn more > Box "My educational product" > Cancel booking`
 
-Depending on the implementation, the box is called "My educational product" or, for an implementation of type Single course, "My course". Whether the button appears is set by the offer. Further ways to the info page and the conditions are described in [Info page: Cancel booking](../learningresources/General_Functions_Infopage.md#cancel_booking). You leave a course in the box "My course" of its info page, see [Info page: Leave course](../learningresources/General_Functions_Infopage.md#leave_course).
+Depending on the implementation, the box is called "My educational product" or, for an implementation of type Single course, "My course". Whether the button appears is set by the offer. Further ways to the info page and the conditions are described in [Info page: Cancel booking](../learningresources/General_Functions_Infopage/My_Educational_Product.md#cancel_booking). You leave a course in the box "My course" of its info page, see [Info page: Leave course](../learningresources/General_Functions_Infopage/My_Course.md#leave_course).
 
 If system administrators have switched on the offer type "Invoice" in the system administration under `Administration > Core functions > Access control`, the additional tab "Billing addresses" appears. There you see the billing addresses stored for your bookings. [System administrators](../../manual_admin/administration/Modules_Organisations.md) maintain the billing addresses of organisations.
 
@@ -35,7 +35,8 @@ You book in the [catalog](../area_modules/catalog2.0_angebote.md#offers_create) 
 
 [Access configuration >](../learningresources/Access_configuration.md)<br>
 [Offer types >](../learningresources/Offer_Types.md)<br>
-[General Functions: Info Page >](../learningresources/General_Functions_Infopage.md)<br>
+[Info page: My educational product >](../learningresources/General_Functions_Infopage/My_Educational_Product.md)<br>
+[Info page: My course >](../learningresources/General_Functions_Infopage/My_Course.md)<br>
 [Module Organisations >](../../manual_admin/administration/Modules_Organisations.md)<br>
 [Catalog 2.0 - Offers >](../area_modules/catalog2.0_angebote.md)<br>
 [Members management >](../learningresources/Members_management.md)

@@ -24,7 +24,7 @@ Die Liste gilt für die ganze Instanz. Drei weitere Punkte entscheiden mit darü
 
 ## Übrige Tabs [:octicons-tag-16:{ title="ab Release 9.1 (OO-715)" }](https://track.frentix.com/issue/OO-715){:target="_blank"}
 
-In den Tabs "Infoseite n°1" bis "Infoseite n°4" binden Sie je einen Kurs als eigenen Bereich in die Hauptnavigation ein, zum Beispiel für Informationen an alle Personen der Instanz. Ein solcher Bereich "Infoseite" ist ein ganzer Kurs mit eigenem Eintrag in der Hauptnavigation. Er ist nicht dasselbe wie die [Infoseite einer Lernressource](../../manual_user/learningresources/General_Functions_Infopage.de.md), die einen Kurs beschreibt, bevor eine Person ihn betritt.
+In den Tabs "Infoseite n°1" bis "Infoseite n°4" binden Sie je einen Kurs als eigenen Bereich in die Hauptnavigation ein, zum Beispiel für Informationen an alle Personen der Instanz. Ein solcher Bereich "Infoseite" ist ein ganzer Kurs mit eigenem Eintrag in der Hauptnavigation. Er ist nicht dasselbe wie die [Infoseite einer Lernressource](../../manual_user/learningresources/General_Functions_Infopage/index.de.md), die einen Kurs beschreibt, bevor eine Person ihn betritt.
 
 ![Je Sprache ein eigener Titel und eine eigene Lernressource, hervorgehoben die Zeile für Deutsch, darüber Kurs-Toolbar für alle anzeigen und Icon CSS Class](assets/admin_customizing_infopage_v2_de.png){ class="shadow lightbox" title="Tab Infoseite n°1 auf der Seite Bereiche · 2026.10.09" }
 
@@ -56,7 +56,7 @@ Das Portal ist ein Bereich der Hauptnavigation, auf dem Personen Schnellzugänge
 **Auf dieser Seite erwähnt**<br>
 [Bereiche und Module >](../../manual_user/area_modules/index.de.md)<br>
 [Modul Katalog >](Modules_Catalog_2.0.de.md)<br>
-[Allgemeine Funktionen: Infoseite >](../../manual_user/learningresources/General_Functions_Infopage.de.md)<br>
+[Allgemeine Funktionen: Infoseite >](../../manual_user/learningresources/General_Functions_Infopage/index.de.md)<br>
 [Sicherheit >](Login_Security.de.md)<br>
 [Portal konfigurieren >](../../manual_user/basic_concepts/Portal_configuration.de.md)
 

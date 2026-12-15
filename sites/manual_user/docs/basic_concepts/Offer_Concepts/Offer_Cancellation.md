@@ -4,8 +4,8 @@ If a person cannot attend a booked implementation after all, they cancel their b
 
 | Offer in | What participants do | Who allows it | Where participants find it |
 |---|---|---|---|
-| Implementation in the Course Planner | Cancel booking | Course planners, product owners and element owners in the offer of the implementation, see the sections below | Info page of the implementation, depending on the implementation box "My educational product" or, for an implementation of type Single course, box "My course", see [Cancel booking](../../learningresources/General_Functions_Infopage.md#cancel_booking) |
-| Course | Leave course | Course owners with "Participants can leave" under `Course > Administration > Settings > Tab "Share"` | Info page of the course, box "My course", see [Leave course](../../learningresources/General_Functions_Infopage.md#leave_course) |
+| Implementation in the Course Planner | Cancel booking | Course planners, product owners and element owners in the offer of the implementation, see the sections below | Info page of the implementation, depending on the implementation box "My educational product" or, for an implementation of type Single course, box "My course", see [Cancel booking](../../learningresources/General_Functions_Infopage/My_Educational_Product.md#cancel_booking) |
+| Course | Leave course | Course owners with "Participants can leave" under `Course > Administration > Settings > Tab "Share"` | Info page of the course, box "My course", see [Leave course](../../learningresources/General_Functions_Infopage/My_Course.md#leave_course) |
 | Group | Leave group | Group coaches with "Participants can leave the group" under `Group > Administration > Tab "Members"` | Column "Leave" in the list under `Groups`, see [Leave a group](../../groups/Leave_a_Group.md) |
 
 The following sections address course planners, product owners and element owners, the roles of the Course Planner, see [Roles and rights in the Course Planner](../../area_modules/Course_Planner/index.md#roles_rights). Whether and until when participants can cancel depends on the offer type and its setting. The graphic shows the cases on a timeline:
@@ -69,7 +69,8 @@ This works for every offer type, also for "PayPal Checkout", and regardless of t
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[General Functions: Info Page >](../../learningresources/General_Functions_Infopage.md)<br>
+[Info page: My educational product >](../../learningresources/General_Functions_Infopage/My_Educational_Product.md)<br>
+[Info page: My course >](../../learningresources/General_Functions_Infopage/My_Course.md)<br>
 [Leave a group >](../../groups/Leave_a_Group.md)<br>
 [Course Planner: Overview >](../../area_modules/Course_Planner/index.md)<br>
 [Implementations: Settings - Execution >](../../area_modules/Course_Planner_Implementations/Settings/Execution.md)<br>

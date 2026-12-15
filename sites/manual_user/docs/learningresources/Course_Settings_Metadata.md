@@ -83,6 +83,6 @@ In the list in Authoring, the "License" column shows the license of each learnin
 
 **Further reading**<br>
 [Course Settings >](Course_Settings/index.md)<br>
-[General Functions: Info Page >](../learningresources/General_Functions_Infopage.md)
+[General Functions: Info Page >](../learningresources/General_Functions_Infopage/index.md)
 
 [To the top of the page ^](#tab_metadata)

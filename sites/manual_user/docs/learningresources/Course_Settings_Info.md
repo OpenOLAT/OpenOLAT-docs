@@ -1,13 +1,13 @@
 # Course Settings - Tab Info {: #tab_info}
 
 
-Each learning resource has an [info page](../learningresources/General_Functions_Infopage.md). The owner of the learning resource can fill this page with content, and once the learning resource has been published, it is available to interested parties even before they access the learning resource, regardless of whether they have booked it. This is useful, for example, if you want to inform the target group in advance.<br>
+Each learning resource has an [info page](../learningresources/General_Functions_Infopage/index.md). The owner of the learning resource can fill this page with content, and once the learning resource has been published, it is available to interested parties even before they access the learning resource, regardless of whether they have booked it. This is useful, for example, if you want to inform the target group in advance.<br>
 The information in the "Info" tab under `Course > Administration > Settings` is the essential content of the info page. Additional information for the info page comes from the "Metadata" and "Execution" tabs or is generated automatically.
 
 
 ## Set up info page {: #configure_info}
 
-The more thoroughly you describe the learning resource, the more easily interested parties find it and the better informed they and later participants are. You set up the [info page](../learningresources/General_Functions_Infopage.md) under `Course > Administration > Settings` in the tabs "Metadata", "Info" and "Execution".
+The more thoroughly you describe the learning resource, the more easily interested parties find it and the better informed they and later participants are. You set up the [info page](../learningresources/General_Functions_Infopage/index.md) under `Course > Administration > Settings` in the tabs "Metadata", "Info" and "Execution".
 
 You define the **Title** (mandatory field, maximum 100 characters) and the **Reference**, for example the name from the course catalog or a printed course catalog, in the ["Metadata" tab](../learningresources/Course_Settings_Metadata.md).
 
@@ -84,7 +84,7 @@ This selection only appears once "Meet your teachers" is selected. At least one 
 **Coaches**: the members with the role coach.<br>
 **Course owners**: the members with the role owner.<br>
 The number in brackets states how many persons the course has in this role. If it shows 0, the role shows nobody on the info page. Without Event & absence management switched on, "Teachers in events" always shows 0.<br>
-Which sections the info page shows overall and where their details come from is shown in the table under [Content of the info page](../learningresources/General_Functions_Infopage.md#content).
+Which sections the info page shows overall and where their details come from is shown in the table under [Content of the info page](../learningresources/General_Functions_Infopage/index.md#content).
 
 ### Additional information {: #additional_information}
 
@@ -107,7 +107,7 @@ Here you can explain whether or which certification the participants receive aft
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[General Functions: Info Page >](../learningresources/General_Functions_Infopage.md)<br>
+[General Functions: Info Page >](../learningresources/General_Functions_Infopage/index.md)<br>
 [Course Settings - Tab Metadata >](../learningresources/Course_Settings_Metadata.md)<br>
 [Implementations: Settings - Infos >](../area_modules/Course_Planner_Implementations/Settings/Infos.md)<br>
 [Delete (a course or learning resource) >](../learningresources/Course_Delete.md)<br>

@@ -279,7 +279,7 @@ In the system administration under `Administration > External tools > Analytics`
 
 ## PDF Generator [:octicons-tag-16:{ title="from Release 13.2 (OO-3784)" }](https://track.frentix.com/issue/OO-3784){:target="_blank"} {: #pdf_generator}
 
-In OpenOlat PDFs can be created in various places, e.g. certificates, test results, member lists, [info pages of learning resources and implementations](../../../manual_user/learningresources/General_Functions_Infopage.md#print) or similar.
+In OpenOlat PDFs can be created in various places, e.g. certificates, test results, member lists, [info pages of learning resources and implementations](../../../manual_user/learningresources/General_Functions_Infopage/Download_PDF.md#print) or similar.
 These functions are only available if the switch "PDF Service" is turned on and a service is configured under "Generator" in the system administration under `Administration > External tools > PDF generator`. Without a PDF service, the button "Download as PDF" is missing on the info page. [:octicons-tag-16:{ title="from Release 21.1 (OO-9299)" }](https://track.frentix.com/issue/OO-9299){:target="_blank"}
 
 
@@ -319,7 +319,7 @@ the [installation manual](../../installation/athenaPdf.md).
 [Documentation for Mediasite >](https://mediasite.com/)<br>
 [Website edu-sharing >](https://edu-sharing.com/)<br>
 [Website draw.io >](https://www.drawio.com)<br>
-[General Functions: Info Page >](../../../manual_user/learningresources/General_Functions_Infopage.md)<br>
+[Info page: Download as PDF >](../../../manual_user/learningresources/General_Functions_Infopage/Download_PDF.md)<br>
 [Website Gotenberg >](https://gotenberg.dev/docs/getting-started/introduction)<br>
 [GitHub: Gotenberg >](https://github.com/gotenberg/gotenberg)<br>
 [Install Gotenberg PDF >](../../installation/gotenbergPdf.md)<br>

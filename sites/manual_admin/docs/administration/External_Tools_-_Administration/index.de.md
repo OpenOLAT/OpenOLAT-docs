@@ -288,7 +288,7 @@ In der System-Administration unter `Administration > Externe Werkzeuge > Analyti
 
 ## PDF Generator [:octicons-tag-16:{ title="ab Release 13.2 (OO-3784)" }](https://track.frentix.com/issue/OO-3784){:target="_blank"} {: #pdf_generator}
 
-In OpenOlat können an verschiedenen Orten PDFs erzeugt werden, z.B. Zertifikate, Testresultate, Mitgliederlisten, [Infoseiten von Lernressourcen und Durchführungen](../../../manual_user/learningresources/General_Functions_Infopage.de.md#print) oder ähnliches.
+In OpenOlat können an verschiedenen Orten PDFs erzeugt werden, z.B. Zertifikate, Testresultate, Mitgliederlisten, [Infoseiten von Lernressourcen und Durchführungen](../../../manual_user/learningresources/General_Functions_Infopage/Download_PDF.de.md#print) oder ähnliches.
 Diese Funktionen stehen nur zur Verfügung, wenn in der System-Administration unter `Administration > Externe Werkzeuge > PDF Generator` der Schalter "PDF Dienst" eingeschaltet und unter "Generator" ein Dienst konfiguriert ist. Ohne PDF-Dienst fehlt auf der Infoseite die Schaltfläche "Als PDF herunterladen". [:octicons-tag-16:{ title="ab Release 21.1 (OO-9299)" }](https://track.frentix.com/issue/OO-9299){:target="_blank"}
 
 
@@ -328,7 +328,7 @@ Wie Sie den PDF-Dienst AthenaPDF installieren und konfigurieren, erfahren Sie im
 [Dokumentation zu Mediasite >](https://mediasite.com/)<br>
 [Website edu-sharing >](https://edu-sharing.com/)<br>
 [Website draw.io >](https://www.drawio.com)<br>
-[Allgemeine Funktionen: Infoseite >](../../../manual_user/learningresources/General_Functions_Infopage.de.md)<br>
+[Infoseite: Als PDF herunterladen >](../../../manual_user/learningresources/General_Functions_Infopage/Download_PDF.de.md)<br>
 [Website Gotenberg >](https://gotenberg.dev/docs/getting-started/introduction)<br>
 [GitHub: Gotenberg >](https://github.com/gotenberg/gotenberg)<br>
 [Install Gotenberg PDF >](../../installation/gotenbergPdf.md)<br>

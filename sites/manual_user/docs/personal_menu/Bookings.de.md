@@ -25,7 +25,7 @@ Lernressourcen, in die Besitzer:innen Sie direkt eintragen oder in die Sie über
 Eine Buchung stornieren und einen Kurs verlassen Sie auf der Infoseite, nicht in den Buchungsaufträgen. Für die Stornierung öffnen Sie die Infoseite der Durchführung, zum Beispiel im Katalog:<br>
 `Katalog > "Ihre Durchführung" > Mehr erfahren > Kasten "Mein Bildungsprodukt" > Buchung stornieren`
 
-Je nach Durchführung heisst der Kasten "Mein Bildungsprodukt" oder, bei einer Durchführung vom Typ Einzelkurs, "Mein Kurs". Ob die Schaltfläche erscheint, legt das Angebot fest. Weitere Wege zur Infoseite und die Bedingungen nennt [Infoseite: Buchung stornieren](../learningresources/General_Functions_Infopage.de.md#cancel_booking). Einen Kurs verlassen Sie im Kasten "Mein Kurs" seiner Infoseite, siehe [Infoseite: Kurs verlassen](../learningresources/General_Functions_Infopage.de.md#leave_course).
+Je nach Durchführung heisst der Kasten "Mein Bildungsprodukt" oder, bei einer Durchführung vom Typ Einzelkurs, "Mein Kurs". Ob die Schaltfläche erscheint, legt das Angebot fest. Weitere Wege zur Infoseite und die Bedingungen nennt [Infoseite: Buchung stornieren](../learningresources/General_Functions_Infopage/My_Educational_Product.de.md#cancel_booking). Einen Kurs verlassen Sie im Kasten "Mein Kurs" seiner Infoseite, siehe [Infoseite: Kurs verlassen](../learningresources/General_Functions_Infopage/My_Course.de.md#leave_course).
 
 Haben Systemadministrator:innen die Angebotsart "Rechnung" in der System-Administration unter `Administration > Core-Konfiguration > Zugangskontrolle` eingeschaltet, erscheint zusätzlich der Tab "Rechnungsadressen". Dort sehen Sie die Rechnungsadressen, die für Ihre Buchungen hinterlegt sind. Rechnungsadressen von Organisationen pflegen [Systemadministrator:innen](../../manual_admin/administration/Modules_Organisations.de.md).
 
@@ -35,7 +35,8 @@ Buchen können Sie im [Katalog](../area_modules/catalog2.0_angebote.de.md#offers
 
 [Zugangskonfiguration / Freigabe >](../learningresources/Access_configuration.de.md)<br>
 [Angebotsarten >](../learningresources/Offer_Types.de.md)<br>
-[Allgemeine Funktionen: Infoseite >](../learningresources/General_Functions_Infopage.de.md)<br>
+[Infoseite: Mein Bildungsprodukt >](../learningresources/General_Functions_Infopage/My_Educational_Product.de.md)<br>
+[Infoseite: Mein Kurs >](../learningresources/General_Functions_Infopage/My_Course.de.md)<br>
 [Modul Organisationen >](../../manual_admin/administration/Modules_Organisations.de.md)<br>
 [Katalog 2.0 - Angebote >](../area_modules/catalog2.0_angebote.de.md)<br>
 [Mitgliederverwaltung >](../learningresources/Members_management.de.md)

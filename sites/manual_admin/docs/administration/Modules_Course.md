@@ -115,6 +115,6 @@ Authors use the images listed here in the course editor in the "Layout" tab for 
 
 **Further reading**<br>
 [Module Time periods >](Modules_Time_Period.md)<br>
-[General Functions: Info Page >](../../manual_user/learningresources/General_Functions_Infopage.md)
+[General Functions: Info Page >](../../manual_user/learningresources/General_Functions_Infopage/index.md)
 
 [To the top of the page ^](#course)

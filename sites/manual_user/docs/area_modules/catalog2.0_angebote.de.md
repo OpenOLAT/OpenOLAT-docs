@@ -169,7 +169,7 @@ Wer im Katalog bei einem Angebot auf "Mehr erfahren" klickt, sieht die Infoseite
 
 ![Infoseite eines Kurses im Katalog unter Suchergebnisse: Titel, Fakten, Titelbild und Los geht's mit dem Button Buchen](assets/catalog20_infoseite_v2_de.png){ class="shadow lightbox" title="Infoseite im Katalog · 2026.10.20" }
 
-Woraus die Infoseite besteht und was die Kästen "Los geht's" und "Mein Kurs" zeigen, beschreibt [Allgemeine Funktionen: Infoseite](../learningresources/General_Functions_Infopage.de.md#content).
+Woraus die Infoseite besteht und was die Kästen "Los geht's" und "Mein Kurs" zeigen, beschreibt [Allgemeine Funktionen: Infoseite](../learningresources/General_Functions_Infopage/index.de.md#content).
 
 [Zum Seitenanfang ^](#offers)
 
@@ -222,7 +222,7 @@ Ein Klick auf die Kachel im Taxonomie-Launcher öffnet die Microsite des Fachber
 [Zugangskonfiguration / Freigabe >](../learningresources/Access_configuration.de.md)<br>
 [Coaching - Personen >](Coaching_People/index.de.md)<br>
 [Persönliche Werkzeuge: Buchungsaufträge >](../personal_menu/Bookings.de.md)<br>
-[Allgemeine Funktionen: Infoseite >](../learningresources/General_Functions_Infopage.de.md)<br>
+[Allgemeine Funktionen: Infoseite >](../learningresources/General_Functions_Infopage/index.de.md)<br>
 [Katalog 1.0 >](catalog1.0.de.md)
 
 **Weiterführend**<br>

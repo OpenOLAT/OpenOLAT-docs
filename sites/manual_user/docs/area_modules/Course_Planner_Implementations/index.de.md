@@ -27,10 +27,10 @@ Teilnehmende kennen den Elementtyp einer Durchführung nicht. Sie sehen rechts a
 
 | Kasten rechts | Erscheint auf der Infoseite | Schaltfläche zum Austreten | Wo Teilnehmende die Infoseite öffnen |
 |---|---|---|---|
-| "Mein Kurs" | eines Kurses oder einer Durchführung vom Typ Einzelkurs | Teilnehmende, die nicht über eine Durchführung Mitglied des Kurses sind: [Kurs verlassen](../../learningresources/General_Functions_Infopage.de.md#leave_course), wenn der Kurs es erlaubt. Teilnehmende einer Durchführung vom Typ Einzelkurs: [Buchung stornieren](../../learningresources/General_Functions_Infopage.de.md#cancel_booking), wenn das Angebot es erlaubt. Teilnehmende einer anderen Durchführung, die den Kurs verwendet: keine; sie öffnen die Durchführung im Katalog oder unter "Bildungsprodukte". | im Katalog oder unter `Kurse > Aktiv` über "Mehr erfahren", im Kurs über den Link "Infoseite" der Toolbar. Gehört ein Kurs zu einer Durchführung vom Typ Einzelkurs und zu keinem weiteren Element im Course Planner, öffnen die beiden letzten Wege die Infoseite der Durchführung. |
-| "Mein Bildungsprodukt" | einer Durchführung, die nicht vom Typ Einzelkurs ist, nur wenn Teilnehmende stornieren können | [Buchung stornieren](../../learningresources/General_Functions_Infopage.de.md#cancel_booking), wenn das Angebot es erlaubt | im Katalog, unter `Kurse > Bildungsprodukte` oder im Bereich mit dem Namen der Durchführung unter `Kurse`, jeweils über "Mehr erfahren" |
+| "Mein Kurs" | eines Kurses oder einer Durchführung vom Typ Einzelkurs | Teilnehmende, die nicht über eine Durchführung Mitglied des Kurses sind: [Kurs verlassen](../../learningresources/General_Functions_Infopage/My_Course.de.md#leave_course), wenn der Kurs es erlaubt. Teilnehmende einer Durchführung vom Typ Einzelkurs: [Buchung stornieren](../../learningresources/General_Functions_Infopage/My_Educational_Product.de.md#cancel_booking), wenn das Angebot es erlaubt. Teilnehmende einer anderen Durchführung, die den Kurs verwendet: keine; sie öffnen die Durchführung im Katalog oder unter "Bildungsprodukte". | im Katalog oder unter `Kurse > Aktiv` über "Mehr erfahren", im Kurs über den Link "Infoseite" der Toolbar. Gehört ein Kurs zu einer Durchführung vom Typ Einzelkurs und zu keinem weiteren Element im Course Planner, öffnen die beiden letzten Wege die Infoseite der Durchführung. |
+| "Mein Bildungsprodukt" | einer Durchführung, die nicht vom Typ Einzelkurs ist, nur wenn Teilnehmende stornieren können | [Buchung stornieren](../../learningresources/General_Functions_Infopage/My_Educational_Product.de.md#cancel_booking), wenn das Angebot es erlaubt | im Katalog, unter `Kurse > Bildungsprodukte` oder im Bereich mit dem Namen der Durchführung unter `Kurse`, jeweils über "Mehr erfahren" |
 
-Was Teilnehmende auf der Infoseite tun, beschreibt [Allgemeine Funktionen: Infoseite](../../learningresources/General_Functions_Infopage.de.md#get_started_my_course).
+Was Teilnehmende auf der Infoseite tun, beschreibt [Allgemeine Funktionen: Infoseite](../../learningresources/General_Functions_Infopage/index.de.md#get_started_my_course).
 
 
 ## Die Liste der Durchführungen {: #listing}
@@ -108,7 +108,9 @@ Aktion | Wozu
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
-[Allgemeine Funktionen: Infoseite >](../../learningresources/General_Functions_Infopage.de.md)<br>
+[Allgemeine Funktionen: Infoseite >](../../learningresources/General_Functions_Infopage/index.de.md)<br>
+[Infoseite: Mein Kurs >](../../learningresources/General_Functions_Infopage/My_Course.de.md)<br>
+[Infoseite: Mein Bildungsprodukt >](../../learningresources/General_Functions_Infopage/My_Educational_Product.de.md)<br>
 [Course Planner: Übersicht >](../Course_Planner/index.de.md)<br>
 [Course Planner: Import / Export >](../Course_Planner_Import_Export/index.de.md)<br>
 [Course Planner: Produkte >](../Course_Planner_Products.de.md)

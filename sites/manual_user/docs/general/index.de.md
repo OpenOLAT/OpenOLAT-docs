@@ -138,7 +138,7 @@ Beim Buchen zusätzliche Angaben einholen.
 
 <div class="oo-mh-new" markdown>
 
-[Infoseite als PDF](../learningresources/General_Functions_Infopage.de.md#print){ .oo-mh-new__title }
+[Infoseite als PDF](../learningresources/General_Functions_Infopage/Download_PDF.de.md#print){ .oo-mh-new__title }
 
 Neu gestaltet, als Flyer mit QR-Code.
 

@@ -153,7 +153,7 @@ Sind Sie über eine Gruppe im Kurs, als Gruppenteilnehmer:in oder Gruppenbetreue
 
 ### Kurs verlassen [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9272)" }](https://track.frentix.com/issue/OO-9272) {: #leave_course}
 
-Brauchen Sie einen Kurs nicht mehr, tragen Sie sich mit "Kurs verlassen" selbst aus. OpenOlat beendet sofort Ihre Kurs- oder Gruppenmitgliedschaft, je nachdem, worüber Sie im Kurs sind. Danach haben Sie keinen Zugriff mehr auf den Kurs. Hat der Kurs ein offenes Angebot, buchen Sie ihn auf seiner [Infoseite](General_Functions_Infopage.de.md) erneut. Für einen erneuten Zugriff ohne offenes Angebot wenden Sie sich an die Betreuer:innen des Kurses oder der Gruppe.
+Brauchen Sie einen Kurs nicht mehr, tragen Sie sich mit "Kurs verlassen" selbst aus. OpenOlat beendet sofort Ihre Kurs- oder Gruppenmitgliedschaft, je nachdem, worüber Sie im Kurs sind. Danach haben Sie keinen Zugriff mehr auf den Kurs. Hat der Kurs ein offenes Angebot, buchen Sie ihn auf seiner [Infoseite](General_Functions_Infopage/index.de.md) erneut. Für einen erneuten Zugriff ohne offenes Angebot wenden Sie sich an die Betreuer:innen des Kurses oder der Gruppe.
 
 Austreten können nur Teilnehmende, nicht Betreuer:innen oder Besitzer:innen. Die Besitzer:innen des Kurses lassen das Austreten mit der Einstellung "Teilnehmer:innen können austreten" zu: `Kurs > Administration > Einstellungen > Tab "Freigabe"`.
 
@@ -170,7 +170,7 @@ Austreten können nur Teilnehmende, nicht Betreuer:innen oder Besitzer:innen. Di
 
 Ist die Option "Nach Kursenddatum oder Status "Beendet"" gewählt, erscheint "Kurs verlassen" schon, ist aber ausgegraut, bis der Durchführungszeitraum abgelaufen ist oder der Kurs den Status "Beendet" hat.
 
-Sind Sie über eine gebuchte Durchführung im Course Planner im Kurs, stornieren Sie stattdessen die Buchung auf der Infoseite der Durchführung, wenn das Angebot es erlaubt. Die Schaltfläche "Buchung stornieren" steht dort je nach Durchführung im Kasten "Mein Bildungsprodukt" oder, bei einer Durchführung vom Typ Einzelkurs, im Kasten "Mein Kurs" der Infoseite, siehe [Infoseite: Buchung stornieren](General_Functions_Infopage.de.md#cancel_booking). [:octicons-tag-16:{ title="ab Release 20.0 (OO-8397)" }](https://track.frentix.com/issue/OO-8397) Eine Durchführung vom Typ Einzelkurs besteht aus genau einem Kurs. Bei ihr öffnet der Link "Infoseite" in der Toolbar die Infoseite der Durchführung direkt. [:octicons-tag-16:{ title="ab Release 21.1.2 (OO-9977)" }](https://track.frentix.com/issue/OO-9977)
+Sind Sie über eine gebuchte Durchführung im Course Planner im Kurs, stornieren Sie stattdessen die Buchung auf der Infoseite der Durchführung, wenn das Angebot es erlaubt. Die Schaltfläche "Buchung stornieren" steht dort je nach Durchführung im Kasten "Mein Bildungsprodukt" oder, bei einer Durchführung vom Typ Einzelkurs, im Kasten "Mein Kurs" der Infoseite, siehe [Infoseite: Buchung stornieren](General_Functions_Infopage/My_Educational_Product.de.md#cancel_booking). [:octicons-tag-16:{ title="ab Release 20.0 (OO-8397)" }](https://track.frentix.com/issue/OO-8397) Eine Durchführung vom Typ Einzelkurs besteht aus genau einem Kurs. Bei ihr öffnet der Link "Infoseite" in der Toolbar die Infoseite der Durchführung direkt. [:octicons-tag-16:{ title="ab Release 21.1.2 (OO-9977)" }](https://track.frentix.com/issue/OO-9977)
 
 **Zusätzliche Bedingungen bei einer Gruppenmitgliedschaft**
 
@@ -210,7 +210,8 @@ Der Dialog nennt unter "Kurs" den betroffenen Kurs. Um den Austritt abzuschliess
 [Kurs-Badges vergeben >](OpenBadges/Award_Course_Badges.de.md)<br>
 [Persönliche Werkzeuge: Notizen >](../personal_menu/Notes.de.md)<br>
 [Nutzungsbedingungen >](../basic_concepts/Terms_Of_Use.de.md)<br>
-[Allgemeine Funktionen: Infoseite >](General_Functions_Infopage.de.md)<br>
+[Allgemeine Funktionen: Infoseite >](General_Functions_Infopage/index.de.md)<br>
+[Infoseite: Mein Bildungsprodukt >](General_Functions_Infopage/My_Educational_Product.de.md)<br>
 [Kurseinstellungen - Tab Freigabe >](Course_Settings_Share/index.de.md)<br>
 [Kursbaustein "Einschreibung" >](Course_Element_Enrolment.de.md)
 

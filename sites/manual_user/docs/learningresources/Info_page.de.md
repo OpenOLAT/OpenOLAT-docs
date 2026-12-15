@@ -6,7 +6,7 @@ Wer in einem Kurs nachsehen möchte, worum es geht, wann die Termine sind oder w
 
 Ist der Kurs die einzige Lernressource einer Durchführung im Course Planner, öffnet der Link die Infoseite dieser Durchführung. [:octicons-tag-16:{ title="ab Release 20.0 (OO-8511)" }](https://track.frentix.com/issue/OO-8511){:target="_blank"}
 
-Welche Elemente die Infoseite zeigt und wo Sie sie einstellen, beschreibt [Allgemeine Funktionen: Infoseite](../learningresources/General_Functions_Infopage.de.md#content).
+Welche Elemente die Infoseite zeigt und wo Sie sie einstellen, beschreibt [Allgemeine Funktionen: Infoseite](../learningresources/General_Functions_Infopage/index.de.md#content).
 
 [Zum Seitenanfang ^](#toolbar_infopage)
 
@@ -17,7 +17,7 @@ Welche Elemente die Infoseite zeigt und wo Sie sie einstellen, beschreibt [Allge
 
 Die Infoseite lässt sich drucken, etwa um eine Kursbuchung von der vorgesetzten Person bewilligen zu lassen. Klicken Sie im Kopf der Infoseite auf **Als PDF herunterladen**. OpenOlat erzeugt einen einspaltigen Flyer ohne Schaltflächen, mit einem QR-Code, der zum Angebot führt. Den gleichen Ausdruck erhalten Sie über den Befehl "Drucken" Ihres Browsers. Die Schaltfläche erscheint nur, wenn Systemadministrator:innen in der System-Administration unter `Administration > Externe Werkzeuge > PDF Generator` einen PDF-Dienst eingerichtet haben; das Drucken über den Browser funktioniert immer.
 
-Was der Ausdruck enthält und was er weglässt: [Infoseite drucken oder als PDF herunterladen](../learningresources/General_Functions_Infopage.de.md#print)
+Was der Ausdruck enthält und was er weglässt: [Infoseite: Als PDF herunterladen](../learningresources/General_Functions_Infopage/Download_PDF.de.md#print)
 
 [Zum Seitenanfang ^](#toolbar_infopage)
 
@@ -27,7 +27,8 @@ Was der Ausdruck enthält und was er weglässt: [Infoseite drucken oder als PDF 
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
-[Allgemeine Funktionen: Infoseite >](../learningresources/General_Functions_Infopage.de.md)
+[Allgemeine Funktionen: Infoseite >](../learningresources/General_Functions_Infopage/index.de.md)<br>
+[Infoseite: Als PDF herunterladen >](../learningresources/General_Functions_Infopage/Download_PDF.de.md)
 
 **Weiterführend**<br>
 [Kurseinstellungen >](Course_Settings/index.de.md)<br>

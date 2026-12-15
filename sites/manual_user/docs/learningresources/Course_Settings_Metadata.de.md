@@ -83,6 +83,6 @@ In der Liste des Autorenbereichs zeigt die Spalte "Lizenz" die Lizenz jeder Lern
 
 **Weiterführend**<br>
 [Kurseinstellungen >](Course_Settings/index.de.md)<br>
-[Allgemeine Funktionen: Infoseite >](../learningresources/General_Functions_Infopage.de.md)
+[Allgemeine Funktionen: Infoseite >](../learningresources/General_Functions_Infopage/index.de.md)
 
 [Zum Seitenanfang ^](#tab_metadata)

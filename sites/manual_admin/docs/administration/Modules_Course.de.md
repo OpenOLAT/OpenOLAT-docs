@@ -115,7 +115,7 @@ Die Bilder, die hier aufgelistet sind, verwenden Autor:innen im Kurseditor im Ta
 
 **Weiterführend**<br>
 [Modul Zeitabschnitte >](Modules_Time_Period.de.md)<br>
-[Allgemeine Funktionen: Infoseite >](../../manual_user/learningresources/General_Functions_Infopage.de.md)
+[Allgemeine Funktionen: Infoseite >](../../manual_user/learningresources/General_Functions_Infopage/index.de.md)
 
 [Zum Seitenanfang ^](#course)
 
