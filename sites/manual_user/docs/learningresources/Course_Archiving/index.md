@@ -119,11 +119,11 @@ The archive contains test results as PDF files if, when [creating the archive](#
 
 ### Course results
 
-The *final results* of all assessment modules integrated in the course, such as [tests](../Course_Element_Test/index.md), [assessments](../Course_Element_Assessment.md), [portfolio tasks](../Course_Element_Portfolio_Task.md), [checklists](../Course_Element_Checklist.md), [tasks](../Course_Element_Task/index.md), etc., are archived here as a ZIP file for all course participants. The ZIP file can be downloaded and saved directly. In addition, OpenOlat stores it in the [personal files](../../personal_menu/File_Hub.md#personal_files) of the person who creates it, in the folder `private > archive > "Course title"`.
+The *final results* of all assessable course elements, such as [tests](../Course_Element_Test/index.md), [assessments](../Course_Element_Assessment.md), [portfolio tasks](../Course_Element_Portfolio_Task.md), [checklists](../Course_Element_Checklist.md), [tasks](../Course_Element_Task/index.md), etc., are archived here as a ZIP file for all course participants. The ZIP file can be downloaded and saved directly. In addition, OpenOlat stores it in the [personal files](../../personal_menu/File_Hub.md#personal_files) of the person who creates it, in the folder `private > archive > "Course title"`.
 
 The ZIP file contains an xlsx file with information on the course participants and any documents submitted by the participants. These documents are bundled per course element and contain subfolders with the names of the participants who have submitted documents.
 
-Course results contain the summarized overall assessment of a course, _not_ individual elements.
+The xlsx file shows the final result for each person and each assessable course element: score, grade, "Passed", comments and number of attempts, as far as the course element records them. It does not contain the individual answers or form entries.
 
 ### Memberships [:octicons-tag-16:{ title="from Release 21.1.1 (OO-9787)" }](https://track.frentix.com/issue/OO-9787) {: #memberships}
 

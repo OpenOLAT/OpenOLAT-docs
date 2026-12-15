@@ -119,11 +119,11 @@ Testergebnisse als PDF-Dateien enthält das Archiv, wenn Sie beim [Erstellen des
 
 ### Kursresultate
 
-Hier werden die *Endresultate* von allen im Kurs integrierten Assessment Bausteinen wie [Tests](../Course_Element_Test/index.de.md), [Bewertungen](../Course_Element_Assessment.de.md), [Portfolioaufgaben](../Course_Element_Portfolio_Task.de.md), [Checklisten](../Course_Element_Checklist.de.md), [Aufgaben](../Course_Element_Task/index.de.md) usw. von allen Teilnehmenden gebündelt als ZIP-Datei archiviert. Die ZIP-Datei kann direkt heruntergeladen und gespeichert werden. Zusätzlich legt OpenOlat sie in den [persönlichen Dateien](../../personal_menu/File_Hub.de.md#personal_files) der Person ab, die sie erstellt, im Ordner `private > archive > "Kurstitel"`.
+Hier werden die *Endresultate* von allen bewertbaren Kursbausteinen wie [Tests](../Course_Element_Test/index.de.md), [Bewertungen](../Course_Element_Assessment.de.md), [Portfolioaufgaben](../Course_Element_Portfolio_Task.de.md), [Checklisten](../Course_Element_Checklist.de.md), [Aufgaben](../Course_Element_Task/index.de.md) usw. von allen Teilnehmenden gebündelt als ZIP-Datei archiviert. Die ZIP-Datei kann direkt heruntergeladen und gespeichert werden. Zusätzlich legt OpenOlat sie in den [persönlichen Dateien](../../personal_menu/File_Hub.de.md#personal_files) der Person ab, die sie erstellt, im Ordner `private > archive > "Kurstitel"`.
 
 In der ZIP-Datei findet man eine xlsx-Datei mit Informationen zu den Teilnehmenden sowie eventuell von den Teilnehmenden abgegebene Dokumente. Diese Dokumente werden pro Kursbaustein gebündelt und enthalten Unterordner mit den Namen der Teilnehmenden, die Dokumente eingereicht haben.
 
-Kursresultate beinhalten die zusammengefasste Gesamtauswertung eines Kurses, _nicht_ einzelne Elemente.
+Die xlsx-Datei zeigt je Person und je bewertbarem Kursbaustein das Endresultat: Punkte, Note, "Bestanden", Kommentare und Anzahl Versuche, soweit der Kursbaustein sie erfasst. Die einzelnen Antworten oder Formulareingaben enthält sie nicht.
 
 ### Mitgliedschaften [:octicons-tag-16:{ title="ab Release 21.1.1 (OO-9787)" }](https://track.frentix.com/issue/OO-9787) {: #memberships}
 

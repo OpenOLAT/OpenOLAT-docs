@@ -82,20 +82,16 @@ Während einer mündlichen Prüfung bewerten die Prüfer:innen direkt, eine spä
 
 #### Rubrik-Bewertung {: #rubric_assessment}
 
-Das Rubrik-Element ist zentraler Bestandteil für die Bewertung einer mündlichen Prüfung.
-Schalten Sie diesen Schalter ein und wählen, importieren oder erstellen Sie im Anschluss ein Rubrik-Formular.
-
-Wenn Sie zunächst noch kein Formular erstellen wollen, können Sie dies auch erst im Autorenbereich tun (Schritt 3) und anschliessend einbinden (Schritt 4).
-
-![Dialog Rubrik-Formular auswählen mit den Buttons Erstellen und Datei importieren über der Liste der Einträge](assets/oral_exam_step2_form_v1_de.png){ class="shadow lightbox" title="Dialog Rubrik-Formular auswählen" } 
+Das Rubrik-Element ist zentraler Bestandteil für die Bewertung einer mündlichen Prüfung. Schalten Sie diesen Schalter ein und wählen, importieren oder erstellen Sie im Anschluss ein Rubrik-Formular.<br>
+![Dialog Rubrik-Formular auswählen mit den Buttons Erstellen und Datei importieren über der Liste der Einträge](assets/oral_exam_step2_form_v1_de.png){ class="shadow lightbox" title="Dialog Rubrik-Formular auswählen" }<br>
+Wenn Sie zunächst noch kein Formular erstellen wollen, können Sie dies auch erst im Autorenbereich tun ([Schritt 3](#step_3)) und anschliessend einbinden ([Schritt 4](#step_4)).
 
 #### Punkte vergeben {: #score_granted}
 
-Da wir für die mündlichen Prüfungen ein Rubrik-Formular verwenden, können die Punkte aus der Rubrik übernommen werden.
-
-Verwenden Sie mehrere Kursbausteine "Bewertung" innerhalb einer mündlichen Prüfung (eines Kurses), können Sie den **Skalierungsfaktor** z.B. dazu benutzen, um separat bewertete Teile der mündlichen Prüfung für die Gesamtbewertung anzupassen.
-
-Beispiel: Die mündliche Prüfung besteht aus 3 Teilen, die je zu einem Drittel zur Gesamtbewertung zählen. Wenn es im Formular zu einem Prüfungsteil max. 50 Punkte gibt, im Formular der anderen Prüfungsteile dagegen je max. 100 Punkte, müssen die Punkte des ersten Prüfungsteils verdoppelt werden, damit er in der Gesamtbewertung das gleiche Gewicht erhält.
+Da wir für die mündlichen Prüfungen ein Rubrik-Formular verwenden, übernimmt OpenOlat die Punkte aus der Rubrik: Wählen Sie unter "Punkte" die Option "Summe aus Rubrik-Formular übernehmen" oder "Durchschnitt aus Rubrik-Formular übernehmen".<br>
+Verwenden Sie mehrere Kursbausteine "Bewertung" innerhalb einer mündlichen Prüfung (eines Kurses), passen Sie mit dem "Skalierungsfaktor" separat bewertete Teile der mündlichen Prüfung für die Gesamtbewertung an.<br>
+**Beispiel:**<br>
+Die mündliche Prüfung besteht aus 3 Teilen, die je zu einem Drittel zur Gesamtbewertung zählen. Wenn es im Formular zu einem Prüfungsteil max. 50 Punkte gibt, im Formular der anderen Prüfungsteile dagegen je max. 100 Punkte, müssen die Punkte des ersten Prüfungsteils verdoppelt werden (Skalierungsfaktor 2), damit er in der Gesamtbewertung das gleiche Gewicht erhält.
 
 #### Bewertung mit Einstufung/Noten {: #grading}
 
@@ -105,16 +101,14 @@ Standardmässig werden Ergebnisse in OpenOlat mit Punkten bewertet. Durch Aktivi
 
 #### Bewertungsskala {: #rating_scale}
 
-Klicken Sie auf "Bewertungsskala bearbeiten", um eine Skala auszuwählen und eventuell weitere Einstellungen vorzunehmen. In der Skala ist auch definiert, ob bzw. ab wann eine Bewertungsskala mit einem bestanden/nicht bestanden verbunden ist.
-
-Unter **Zuweisung** definieren Sie, ob die Zuweisung zur gewählten Bewertungsskala manuell durch die Betreuenden oder automatisch durch die Zuordnung der erreichten Punktzahl erfolgen soll.
+Klicken Sie auf "Bewertungsskala bearbeiten", um eine Skala auszuwählen und bei Bedarf weitere Einstellungen festzulegen. In der Skala ist auch definiert, ob bzw. ab wann eine Bewertungsskala mit einem bestanden/nicht bestanden verbunden ist.<br>
+Unter "Zuweisung" legen Sie fest, wer die Stufe der Bewertungsskala zuweist: mit "Manuell durch Betreuer:in" die Betreuenden, mit "Automatisch bei Punktänderungen" OpenOlat aus der erreichten Punktzahl.
 
 #### Bestanden/Nicht bestanden ausgeben oder Erfolgskriterium {: #display_passed}
 
-Welche Einstellung an dieser Stelle erscheint, hängt von der Option "Bewertung mit Einstufung/Noten" ab:
-
-- **Mit Einstufung/Noten:** Das Feld "Erfolgskriterium" zeigt, ab welcher Note oder Stufe die Prüfung bestanden ist, z.B. "Bestanden mit 4 (Note)". Den Wert legt die gewählte [Bewertungsskala](#rating_scale) fest, an dieser Stelle können Sie ihn nicht ändern. Sieht die Skala kein Bestehen vor, fehlt das Feld, und der Kursbaustein vergibt kein Bestanden oder Nicht bestanden.
-- **Ohne Einstufung/Noten:** Mit dem Schalter "Bestanden/Nicht bestanden ausgeben" legen Sie fest, ob der Kursbaustein ein Bestanden oder Nicht bestanden vergibt und den Teilnehmer:innen anzeigt. Unter "Art der Ausgabe" wählen Sie "Manuell durch Betreuer:in" oder "Automatisch durch Punkteschwelle". Die automatische Ausgabe setzt voraus, dass "Punkte vergeben" eingeschaltet ist. Sie tragen dann die "Punkteschwelle für Bestanden" ein.
+Welche Einstellung an dieser Stelle erscheint, hängt von der Option "Bewertung mit Einstufung/Noten" ab:<br>
+**Mit Einstufung/Noten:** Das Feld "Erfolgskriterium" zeigt, ab welcher Note oder Stufe die Prüfung bestanden ist, z.B. "Bestanden mit 4 (Note)". Den Wert legt die gewählte [Bewertungsskala](#rating_scale) fest, an dieser Stelle können Sie ihn nicht ändern. Sieht die Skala kein Bestehen vor, fehlt das Feld, und der Kursbaustein vergibt kein Bestanden oder Nicht bestanden.<br>
+**Ohne Einstufung/Noten:** Mit dem Schalter "Bestanden/Nicht bestanden ausgeben" legen Sie fest, ob der Kursbaustein ein Bestanden oder Nicht bestanden vergibt und den Teilnehmer:innen anzeigt. Unter "Art der Ausgabe" wählen Sie "Manuell durch Betreuer:in" oder "Automatisch durch Punkteschwelle". Die automatische Ausgabe setzt voraus, dass "Punkte vergeben" eingeschaltet ist. Sie tragen dann die "Punkteschwelle für Bestanden" ein.
 
 #### Bei Kurs-Bewertung berücksichtigen {: #course_assessment}
 
@@ -133,9 +127,9 @@ Aktivieren Sie diese Checkbox, damit die Prüfer:innen individuelle Dokumente z.
 
 Generelle Informationen für die Prüfer:innen (Rolle Betreuer:innen) hinterlegen Sie im Tab "Titel und Beschreibung" des Kursbausteins unter dem Link "Erweiterte Informationen eingeben (Lernziele, Anweisungen, Hinweise für die Betreuer:innen)". Sie können so z.B. alle Prüfer:innen an allgemeine Grundsätze der mündlichen Prüfung erinnern.
 
+#### Ansicht der Prüfer:innen {: #coach_view}
 
-**Ergebnis, wie es die Prüfer:innen später sehen:**
-
+So sehen die Prüfer:innen später die Bewertung einer Person:<br>
 ![Bewertung einer Person mit dem Abschnitt Rubrik-Bewertung und Feldern für Punkte, Bestanden, Kommentare und Bewertungsdokumente](assets/oral_exam_step2_result_v1_de.png){ class="shadow lightbox" title="Bewertung einer Teilnehmer:in aus Sicht der Betreuenden" } 
 
 ---
@@ -316,12 +310,16 @@ Sollen mehrere Personen gemeinsam bewertet werden, z.B. wenn die Präsentation e
 
 ### Daten exportieren (Export der Prüfungsergebnisse) {: #step_7_export}
 
-Auch einen Button zum Export der Prüfungsergebnisse finden Sie über der Liste der Teilnehmer:innen. Hier werden die Ergebnisse aller Teilnehmer:innen exportiert.<br>
-Wenn Sie Ergebnisse einzelner Teilnehmer:innen exportieren möchten, selektieren Sie die betreffenden Personen in der ersten Spalte. Dann erscheint ein weiterer Button zum Export über der Liste.
+Den Button "Daten exportieren" finden Sie über der Liste der Teilnehmer:innen. Er exportiert die Ergebnisse aller Teilnehmer:innen.<br>
+Wenn Sie Ergebnisse einzelner Teilnehmer:innen exportieren möchten, selektieren Sie die betreffenden Personen in der ersten Spalte. Dann erscheint ein weiterer Button "Daten exportieren" über der Auswahl.
 
-Sie erhalten die Ergebnisse als Excel-Datei mit den Rohdaten und auf Wunsch zusätzlich als PDF-Datei mit detaillierten Angaben.
+![Button Daten exportieren über der Liste und nach Auswahl von Personen ein zweiter Button über der Auswahl](assets/oral_exam_step7c_v1_de.png){ class="shadow lightbox" title="Export der Prüfungsergebnisse" }
 
-![Button Daten exportieren über der Liste und nach Auswahl von Personen ein zweiter Button über der Auswahl](assets/oral_exam_step7c_v1_de.png){ class="shadow lightbox" title="Export der Prüfungsergebnisse" } 
+Sie erhalten eine ZIP-Datei mit einer Excel-Datei: je Person eine Zeile mit dem Ergebnis jedes Rubrik-Elements und dem Total des Rubrik-Formulars. Mit der Option "Erweitert – mit PDF" kommt je Person ein PDF des ausgefüllten Rubrik-Formulars dazu, sobald es abgeschlossen ist. Das PDF zeigt im Kopfbereich den Kurs, den Kursbaustein und die Angaben zur Person, darunter den Status des Rubrik-Formulars und das Formular mit allen Eingaben der Prüfer:innen: die gewählte Stufe jeder Frage der Rubrik und die Kommentare, die die Prüfer:innen eingetragen haben. Was die ZIP-Datei enthält, beschreibt die Seite [Bewertung von Kursbausteinen](../../manual_user/learningresources/Assessment_of_course_modules.de.md#export_data).
+
+Mehr Details zur Prüfung, wie Punkte, Note, "Bestanden", die Kommentare für Teilnehmende und Betreuende und die Anzahl Versuche, liefert der zusätzliche Report "Kursresultate":<br>
+`Kurs > Administration > Archivierung & Reports > Reports > Kursresultate`<br>
+Der Report ist eine Excel-Datei (`Course_results.xlsx`) in einer ZIP-Datei, mit einer Zeile je Person und Spalten je bewertbarem Kursbaustein. Mehr dazu auf der Seite [Kurs-Administration: Archivierung & Reports](../../manual_user/learningresources/Course_Archiving/index.de.md#kursresultate).
 
 
 ### Statistik {: #step_7_statistics}
@@ -378,7 +376,7 @@ Alternativ sind die gleichen Buttons auch im Bewertungswerkzeug zu finden:<br>
 Ja. Als Betreuer:in oder Besitzer:in öffnen Sie den/die Teilnehmer:in erneut im Bewertungswerkzeug und überschreiben die Werte. Alle Änderungen werden in einem Audit-Log erfasst.
 
 **Wie exportiere ich die Ergebnisse?**<br>
-Über der Liste der Teilnehmer:innen im Kursbaustein "Bewertung" und im Bewertungswerkzeug finden Sie den Button "Daten exportieren". Sie erhalten eine Excel-Datei mit den Rohdaten und auf Wunsch zusätzlich eine PDF-Datei mit detaillierten Angaben für jede Teilnehmer:in (siehe [Daten exportieren](#step_7_export)).
+Über der Liste der Teilnehmer:innen im Kursbaustein "Bewertung" und im Bewertungswerkzeug finden Sie den Button "Daten exportieren". Sie erhalten eine Excel-Datei mit den Ergebnissen des Rubrik-Formulars und auf Wunsch je Teilnehmer:in ein PDF des ausgefüllten Rubrik-Formulars. Punkte, Note und "Bestanden" für die Archivierung liefert der Report "Kursresultate" (siehe [Daten exportieren](#step_7_export)).
 
 **Was tun, wenn eine Teilnehmer:in nicht erschienen ist?**<br>
 Tragen Sie im Kursbaustein "Bewertung" "0 Punkte" und "Nicht bestanden" ein und halten Sie im Feld "Kommentar für andere Betreuende" fest, dass die Person nicht erschienen ist.
@@ -406,6 +404,8 @@ Ja. Kombinieren Sie den Kurs mit einem Videokonferenz-System (z. B. dem integrie
 [Formular als Rubrik-Bewertung >](../../manual_user/learningresources/Forms_in_Rubric_Scoring.de.md)<br>
 [Der Formulareditor >](../../manual_user/learningresources/Form_Editor/index.de.md)<br>
 [Mitgliederverwaltung >](../../manual_user/learningresources/Members_management.de.md)<br>
+[Bewertung von Kursbausteinen >](../../manual_user/learningresources/Assessment_of_course_modules.de.md)<br>
+[Kurs-Administration: Archivierung & Reports >](../../manual_user/learningresources/Course_Archiving/index.de.md)<br>
 [Kurseinstellungen - Tab Bewertung >](../../manual_user/learningresources/Course_Settings_Assessment/index.de.md)<br>
 [Kurseinstellungen - Tab Bewertung: Zertifikate und Rezertifizierung >](../../manual_user/learningresources/Course_Settings_Assessment_Certificate.de.md)
 

@@ -66,6 +66,25 @@ If a [rubric](Form_Element_Rubric.md) is stored as the basis for the assessment,
 
 For the course element "Assessment", the [bulk assessment](Assessment_tool_overview/index.md#mass_assessment) is also available.
 
+### Export data [:octicons-tag-16:{ title="from Release 20.2.1 (OO-9080)" }](https://track.frentix.com/issue/OO-9080) {: #export_data}
+
+With "Export data" you save the rubric assessments of the course element in a ZIP file, for example to archive an oral exam. The button above the list exports all participants. If you select persons in the first column, the button above the selection exports only these persons.
+
+In the form "Export" you choose what the ZIP file contains:
+
+* **Standard:** an Excel file with one row per person. Next to the details of the person, each rubric element of the form has a column with its result. The column "Total" shows the result of the entire rubric form, calculated with the [scaling factor](Course_Element_Assessment.md#tab_assessment) of the course element.
+* **Advanced:** additionally, for each person a PDF of the rubric form with all entries of the coaches. In the user interface, the option is called "Advanced – with PDF". OpenOlat creates the PDF for each person whose rubric form is completed: in the participant list, the column "Rubric" then shows "Completed".
+
+!!! info "PDF service switched on as a prerequisite"
+
+    The option "Advanced – with PDF" only appears if the [PDF service](../../manual_admin/administration/External_Tools_-_Administration/index.md#pdf_generator) is switched on in the system administration. If the option is missing, contact your administration.
+
+With "Start export", OpenOlat creates the ZIP file in the background. It appears below the form in the list of exports, where you download it.
+
+The report "Course results" contains, for each person, the score, the grade and "Passed" of every assessable course element, including scores awarded by hand:<br>
+`Course > Administration > Archiving & Reporting > Reports > Course results`<br>
+The page [Course Administration: Archiving & Reports](Course_Archiving/index.md#course-results) describes what the report contains. For a complete exam archive, store both files together: the ZIP file with the rubric forms and the report with score, grade and "Passed".
+
 ## Portfolio task [:octicons-tag-16:{ title="from Release 12.0 (OO-2923)" }](https://track.frentix.com/issue/OO-2923)
 For the course element "[Portfolio task](Creating_Portfolio_Tasks.md)", the 3-point menu offers the actions described above:
 
@@ -145,12 +164,13 @@ When the switch is on, the fields "Scaling factor" and "Score needed to pass" al
 [Course Element "Check list" >](Course_Element_Checklist.md)<br>
 [The form element rubric >](Form_Element_Rubric.md)<br>
 [Assessment tool - overview >](Assessment_tool_overview/index.md)<br>
+[Course Element "Assessment" >](Course_Element_Assessment.md)<br>
+[Course Administration: Archiving & Reports >](Course_Archiving/index.md)<br>
 [Creating Portfolio Tasks >](Creating_Portfolio_Tasks.md)<br>
 [Portfolio assignment: Grading >](Portfolio_assignment_Grading.md)<br>
 [Course Element "SCORM 1.2" >](Course_Element_SCORM_Learning_Content.md)<br>
 [Course Element "Test" >](Course_Element_Test/index.md)<br>
 [Assessment of learners >](Assessment_of_learners.md)<br>
-[Course Administration: Archiving & Reports >](Course_Archiving/index.md)<br>
 [Course Element "LTI page" >](Course_Element_LTI_Page.md)
 
 **Further**<br>

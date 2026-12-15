@@ -82,20 +82,16 @@ During an oral exam, the examiners assess on the spot, a later review as with wr
 
 #### Rubric assessment {: #rubric_assessment}
 
-The rubric element is a key component of the assessment of an oral exam.
-Switch on this switch, and then select, import, or create a rubric form.
-
-If you don't want to create a form right away, you can do so later in the authoring area (Step 3) and then embed it (Step 4).
-
-![Dialog for choosing the rubric form with the buttons Create and Import file above the list of entries](assets/oral_exam_step2_form_v1_de.png){ class="shadow lightbox" title="Dialog for choosing the rubric form" } 
+The rubric element is a key component of the assessment of an oral exam. Switch on this switch, and then select, import, or create a rubric form.<br>
+![Dialog for choosing the rubric form with the buttons Create and Import file above the list of entries](assets/oral_exam_step2_form_v1_de.png){ class="shadow lightbox" title="Dialog for choosing the rubric form" }<br>
+If you don't want to create a form right away, you can do so later in the authoring area ([Step 3](#step_3)) and then embed it ([Step 4](#step_4)).
 
 #### Score granted {: #score_granted}
 
-Since we use a rubric form for the oral exams, the points can be taken from the rubric.
-
-If you use multiple course elements "Assessment" within an oral exam (a course), you can use the **scaling factor**, for example, to adjust separately assessed parts of the oral exam for the overall assessment.
-
-Example: The oral exam consists of 3 parts, each of which accounts for one third of the overall assessment. If the form for one part of the exam allows for a maximum of 50 points, while the forms for the other parts allow for a maximum of 100 points each, the points for the first part must be doubled so that it carries the same weight in the overall assessment.
+Since we use a rubric form for the oral exams, OpenOlat takes the points from the rubric: under "Score", select the option "Transfer sum from rubric form" or "Transfer average from rubric form".<br>
+If you use multiple course elements "Assessment" within an oral exam (a course), adjust separately assessed parts of the oral exam for the overall assessment with the "Scaling factor".<br>
+**Example:**<br>
+The oral exam consists of 3 parts, each of which accounts for one third of the overall assessment. If the form for one part of the exam allows for a maximum of 50 points, while the forms for the other parts allow for a maximum of 100 points each, the points for the first part must be doubled (scaling factor 2) so that it carries the same weight in the overall assessment.
 
 #### Levels/Grading {: #grading}
 
@@ -105,16 +101,14 @@ By default, results in OpenOlat are assessed using points. By enabling this opti
 
 #### Rating scale {: #rating_scale}
 
-Click "Edit rating scale" to select a scale and make any additional settings. The scale also specifies whether and from which point a rating scale is associated with a passed/not passed.
-
-Under **Assignment**, you define whether the assignment to the selected rating scale should be done manually by the coaches or automatically based on the score achieved.
+Click "Edit rating scale" to select a scale and make further settings if required. The scale also specifies whether and from which point a rating scale is associated with a passed/not passed.<br>
+Under "Assignment", you define who assigns the level of the rating scale: with "Manually by coach" the coaches, with "Automatically on score change" OpenOlat based on the score achieved.
 
 #### Display passed / not passed or Success criterion {: #display_passed}
 
-Which setting appears here depends on the option "Levels/Grading":
-
-- **With levels/grading:** The field "Success criterion" shows from which grade or level on the exam is passed, e.g. "Passed with 4 (Grade)". The selected [rating scale](#rating_scale) sets the value, you cannot change it at this point. If the scale has no passing, the field is missing, and the course element does not award passed or not passed.
-- **Without levels/grading:** With the switch "Display passed / not passed" you define whether the course element awards passed or not passed and displays it to the participants. Under "Type of display" you select "Manually by coach" or "Automatic (using cut value)". The automatic display requires that "Score granted" is switched on. You then enter the "Passed cut value".
+Which setting appears here depends on the option "Levels/Grading":<br>
+**With levels/grading:** The field "Success criterion" shows from which grade or level on the exam is passed, e.g. "Passed with 4 (Grade)". The selected [rating scale](#rating_scale) sets the value, you cannot change it at this point. If the scale has no passing, the field is missing, and the course element does not award passed or not passed.<br>
+**Without levels/grading:** With the switch "Display passed / not passed" you define whether the course element awards passed or not passed and displays it to the participants. Under "Type of display" you select "Manually by coach" or "Automatic (using cut value)". The automatic display requires that "Score granted" is switched on. You then enter the "Passed cut value".
 
 #### Include in course assessment {: #course_assessment}
 
@@ -133,9 +127,9 @@ Check this box to allow the examiners to provide individual documents, e.g. as f
 
 You store general information for the examiners (role Coach) in the tab "Title and description" of the course element under the link "Insert additional information (Objectives, instructions, instructions for the coach)". For example, you can use this to remind all examiners of the general guidelines for the oral exam.
 
+#### Examiners' view {: #coach_view}
 
-**The result as the examiners will see it later:**
-
+This is how the examiners later see the assessment of a person:<br>
 ![Assessment of a person with the section Rubric assessment and fields for score, passed, comments and assessment documents](assets/oral_exam_step2_result_v1_de.png){ class="shadow lightbox" title="Assessment of a participant as seen by the coaches" } 
 
 ---
@@ -316,12 +310,16 @@ If several persons are to be assessed together, for example when the presentatio
 
 ### Export data (export of the exam results) {: #step_7_export}
 
-You will also find a button to export the exam results above the list of participants. It exports the results of all participants.<br>
-If you want to export results of individual participants, select the relevant persons in the first column. An additional export button then appears above the list.
+You find the button "Export data" above the list of participants. It exports the results of all participants.<br>
+If you want to export results of individual participants, select the relevant persons in the first column. An additional button "Export data" then appears above the selection.
 
-You receive the results as an Excel file containing the raw data and, on request, additionally as a PDF file with detailed information.
+![Button Export data above the list and, after selecting persons, a second button above the selection](assets/oral_exam_step7c_v1_de.png){ class="shadow lightbox" title="Export of the exam results" }
 
-![Button Export data above the list and, after selecting persons, a second button above the selection](assets/oral_exam_step7c_v1_de.png){ class="shadow lightbox" title="Export of the exam results" } 
+You receive a ZIP file with an Excel file: one row per person with the result of each rubric element and the total of the rubric form. With the option "Advanced – with PDF", a PDF of the filled-in rubric form is added for each person as soon as the form is completed. In its header, the PDF shows the course, the course element and the details of the person, below that the status of the rubric form and the form with all entries of the examiners: the selected level of each question of the rubric and the comments the examiners have entered. The page [Assessment of course modules](../../manual_user/learningresources/Assessment_of_course_modules.md#export_data) describes what the ZIP file contains.
+
+More details on the exam, such as score, grade, "Passed", the comments for participants and coaches and the number of attempts, are provided by the additional report "Course results":<br>
+`Course > Administration > Archiving & Reporting > Reports > Course results`<br>
+The report is an Excel file (`Course_results.xlsx`) in a ZIP file, with one row per person and columns per assessable course element. More on this on the page [Course Administration: Archiving & Reports](../../manual_user/learningresources/Course_Archiving/index.md#course-results).
 
 
 ### Statistic {: #step_7_statistics}
@@ -378,7 +376,7 @@ Alternatively, the same buttons can also be found in the assessment tool:<br>
 Yes. As a coach or owner, open the participant again in the assessment tool and overwrite the values. All changes are recorded in an audit log.
 
 **How do I export the results?**<br>
-Above the list of participants in the course element "Assessment" and in the assessment tool, you find the button "Export data". You receive an Excel file with the raw data and, if required, an additional PDF file with detailed data for each participant (see [Export data](#step_7_export)).
+Above the list of participants in the course element "Assessment" and in the assessment tool, you find the button "Export data". You receive an Excel file with the results of the rubric form and, if required, a PDF of the filled-in rubric form for each participant. The report "Course results" provides score, grade and "Passed" for archiving (see [Export data](#step_7_export)).
 
 **What should I do if a participant doesn't show up?**<br>
 Enter "0 points" and "Not passed" in the course element "Assessment" and note in the field "Comment for other coaches" that the person did not attend.
@@ -406,6 +404,8 @@ Yes. Combine the course with a video conferencing system (e.g. the integrated Bi
 [Forms in Rubric Scoring >](../../manual_user/learningresources/Forms_in_Rubric_Scoring.md)<br>
 [The form editor >](../../manual_user/learningresources/Form_Editor/index.md)<br>
 [Members management >](../../manual_user/learningresources/Members_management.md)<br>
+[Assessment of course modules >](../../manual_user/learningresources/Assessment_of_course_modules.md)<br>
+[Course Administration: Archiving & Reports >](../../manual_user/learningresources/Course_Archiving/index.md)<br>
 [Course Settings - Tab Assessment >](../../manual_user/learningresources/Course_Settings_Assessment/index.md)<br>
 [Course Settings - Tab Assessment: Certificates and recertification >](../../manual_user/learningresources/Course_Settings_Assessment_Certificate.md)
 

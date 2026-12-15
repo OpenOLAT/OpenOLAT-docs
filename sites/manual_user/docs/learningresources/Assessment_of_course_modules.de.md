@@ -68,6 +68,25 @@ Ist eine [Rubrik](Form_Element_Rubric.de.md) als Bewertungsgrundlage hinterlegt,
 
 Für den Kursbaustein "Bewertung" steht zusätzlich die [Massenbewertung](Assessment_tool_overview/index.de.md#mass_assessment) zur Verfügung.
 
+### Daten exportieren [:octicons-tag-16:{ title="ab Release 20.2.1 (OO-9080)" }](https://track.frentix.com/issue/OO-9080) {: #export_data}
+
+Mit "Daten exportieren" sichern Sie die Rubrik-Bewertungen des Kursbausteins in einer ZIP-Datei, etwa um eine mündliche Prüfung zu archivieren. Der Button über der Liste exportiert alle Teilnehmenden. Wählen Sie Personen in der ersten Spalte aus, exportiert der Button über der Auswahl nur diese Personen.
+
+Im Formular "Export" wählen Sie, was die ZIP-Datei enthält:
+
+* **Standard:** eine Excel-Datei mit einer Zeile je Person. Neben den Angaben zur Person steht für jedes Rubrik-Element des Formulars eine Spalte mit seinem Ergebnis. Die Spalte "Total" zeigt das Ergebnis, das sich aus dem ganzen Rubrik-Formular ergibt, verrechnet mit dem [Skalierungsfaktor](Course_Element_Assessment.de.md#tab_assessment) des Kursbausteins.
+* **Erweitert:** zusätzlich je Person ein PDF des Rubrik-Formulars mit allen Eingaben der Betreuenden. Die Option heisst in der Oberfläche "Erweitert – mit PDF". OpenOlat erstellt das PDF für jede Person, deren Rubrik-Formular abgeschlossen ist: In der Teilnehmerliste steht in der Spalte "Rubrik" dann "Abgeschlossen".
+
+!!! info "Eingeschalteter PDF-Dienst als Voraussetzung"
+
+    Die Option "Erweitert – mit PDF" erscheint nur, wenn in der System-Administration der [PDF-Dienst](../../manual_admin/administration/External_Tools_-_Administration/index.de.md#pdf_generator) eingeschaltet ist. Fehlt die Option, wenden Sie sich an Ihre Administration.
+
+Mit "Export starten" erstellt OpenOlat die ZIP-Datei im Hintergrund. Unter dem Formular erscheint sie in der Liste der Exporte, dort laden Sie sie herunter.
+
+Der Report "Kursresultate" enthält je Person die Punkte, die Note und "Bestanden" jedes bewertbaren Kursbausteins, auch von Hand vergebene Punkte:<br>
+`Kurs > Administration > Archivierung & Reports > Reports > Kursresultate`<br>
+Was der Report enthält, beschreibt die Seite [Kurs-Administration: Archivierung & Reports](Course_Archiving/index.de.md#kursresultate). Für ein vollständiges Prüfungsarchiv legen Sie beide Dateien zusammen ab: die ZIP-Datei mit den Rubrik-Formularen und den Report mit Punkten, Note und "Bestanden".
+
 ## Portfolioaufgabe [:octicons-tag-16:{ title="ab Release 12.0 (OO-2923)" }](https://track.frentix.com/issue/OO-2923)
 Für den Kursbaustein "[Portfolioaufgabe](Creating_Portfolio_Tasks.de.md)" bietet das 3-Punkte-Menü die oben genannten Aktionen:
 
@@ -147,12 +166,13 @@ Ist der Schalter eingeschaltet, erscheinen dort zusätzlich die Felder "Skalieru
 [Kursbaustein "Checkliste" >](Course_Element_Checklist.de.md)<br>
 [Das Formular-Element Rubrik >](Form_Element_Rubric.de.md)<br>
 [Bewertungswerkzeug - Übersicht >](Assessment_tool_overview/index.de.md)<br>
+[Kursbaustein "Bewertung" >](Course_Element_Assessment.de.md)<br>
+[Kurs-Administration: Archivierung & Reports >](Course_Archiving/index.de.md)<br>
 [Portfolioaufgabe erstellen >](Creating_Portfolio_Tasks.de.md)<br>
 [Portfolioaufgabe: kommentieren und bewerten >](Portfolio_assignment_Grading.de.md)<br>
 [Kursbaustein "SCORM 1.2" >](Course_Element_SCORM_Learning_Content.de.md)<br>
 [Kursbaustein "Test" >](Course_Element_Test/index.de.md)<br>
 [Lernende bewerten >](Assessment_of_learners.de.md)<br>
-[Kurs-Administration: Archivierung & Reports >](Course_Archiving/index.de.md)<br>
 [Kursbaustein "LTI-Seite" >](Course_Element_LTI_Page.de.md)
 
 **Weiterführend**<br>
