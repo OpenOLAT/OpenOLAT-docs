@@ -124,6 +124,15 @@ Wie Karten, Hauptkennzahl und Einstellungen zusammenspielen, welche Bedienelemen
 ---
 
 
+## Tab Besitzer:innen eines Produkts {: #tab_owners}
+
+Im Tab "Besitzer:innen" eines Produkts fügen Sie mit "Produktbesitzer:in hinzufügen" weitere Produktbesitzer:innen hinzu, mit "Entfernen" nehmen Sie sie wieder heraus. Teilnehmer:innen fügen Sie in der Durchführung hinzu: Jede Durchführung hat andere Teilnehmer:innen, als Mitglieder des Produkts wären sie in allen Durchführungen dabei. Wie Sie Teilnehmer:innen aufnehmen, beschreibt [Durchführungen: Mitglieder](Course_Planner_Implementations/Members.de.md#add_members).
+
+[Zum Seitenanfang ^](#products)
+
+---
+
+
 ## Produkte importieren und exportieren {: #import_product}
 
 Produkte, Durchführungen und Mitgliedschaften lassen sich auch über eine Excel-Datei importieren oder exportieren. Der Import-Assistent prüft die Daten in mehreren Schritten und zeigt vor der Ausführung genau an, was neu erstellt, geändert oder ignoriert wird [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9083)" }](https://track.frentix.com/issue/OO-9083){:target="_blank"}.

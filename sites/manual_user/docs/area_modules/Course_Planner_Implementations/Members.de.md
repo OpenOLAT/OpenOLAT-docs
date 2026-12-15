@@ -13,21 +13,33 @@ In der Mitgliederliste zeigt ein Notiz-Symbol in der Spalte "Teilnehmer:inkommen
 
 ![Ein Notiz-Symbol in der Mitgliederliste zeigt, bei welcher Teilnehmer:in ein Kommentar zur Buchung vorliegt](../assets/course_planner_implementations_tab_members_v2_de.png){ class="shadow lightbox" title="Tab Mitglieder · 2026.09.30" }
 
-In der Mitgliederliste sehen Sie auch, unter welcher Nummer die Buchhaltung eine Person führt. Die Spalte "Debitorennummer" ist standardmässig ausgeblendet, Sie blenden sie über "Spalten auswählen" ein. Werte zeigt die Spalte nur, wenn die [Debitorennummer](../../../manual_admin/administration/Modules_Organisations.de.md#customer_number) im Modul Organisationen eingeschaltet ist. Ist für eine Person eine Debitorennummer erfasst, zeigen auch die Details ihrer Mitgliedschaft die Nummer. [:octicons-tag-16:{ title="ab Release 21.1 (OO-9736)" }](https://track.frentix.com/issue/OO-9736){:target="_blank"}
-
 Wer die Buchung einer Person prüfen will, öffnet die Details ihrer Mitgliedschaft in der Mitgliederliste. Bei Teilnehmer:innen zeigen die Details ihre Buchungsaufträge, also ihre Buchungen über ein Angebot. Ist die Mitgliedschaft ausstehend und der Buchungsauftrag weder storniert noch ausgebucht, steht dort zudem der Button "Buchung stornieren". Beides erscheint nur, wenn Sie die Durchführung selbst geöffnet haben: Angebote gibt es nur für die ganze Durchführung, deshalb wird immer sie gebucht. Eine Mitgliedschaft in einem Element darunter weisen Sie dagegen selbst zu, ohne Buchungsauftrag. Haben Sie ein Element geöffnet, etwa ein Modul, wechseln Sie mit [Gehe zu…](index.de.md#navigation) zur Durchführung.
 
 Hat die Person ein Angebot mit [Formularen für Buchungsaufträge](Catalog.de.md#booking_order_forms) gebucht, zeigt die Detailansicht unterhalb der Buchungsaufträge den Abschnitt "Formulare für Buchungsaufträge". Die Tabelle führt je Formular Titel, Kennzeichen, Schrittname, Buchungsauftrag, Status und Abgabedatum. Mit "Formular ansehen" öffnen Sie die Antworten, mit "Formular bearbeiten" korrigieren Sie sie, solange das Formular den Status "Offen" oder "Abgeschlossen" hat.
 
 ![Der Abschnitt Formulare für Buchungsaufträge unterhalb der Buchungsaufträge, mit zwei abgeschlossenen Formularen samt Schrittname, Buchungsauftrag und Abgabedatum](../assets/course_planner_implementations_member_details_forms_v1_de.png){ class="shadow lightbox" title="Detailansicht einer Mitgliedschaft im Tab Mitglieder · 2026.09.28" }
 
-Als Mitglieder des Produkts wären Teilnehmer:innen in allen Durchführungen dieses Produkts dabei. Deshalb nimmt ein Produkt nur Besitzer:innen als Mitglieder auf, keine Teilnehmer:innen.
+In der Mitgliederliste sehen Sie auch, unter welcher Nummer die Buchhaltung eine Person führt: in der Spalte "Benutzer:in Deb.-Nr.". Die Spalte steht zur Wahl, wenn Systemadministrator:innen die [Debitorennummer](../../../manual_admin/administration/Modules_Organisations.de.md#customer_number) im Modul Organisationen eingeschaltet haben. Sie ist standardmässig ausgeblendet, Sie blenden sie über "Spalten auswählen" ein. Ist für eine Person eine Debitorennummer erfasst, zeigen auch die Details ihrer Mitgliedschaft die Nummer, beschriftet mit "Debitorennummer Benutzer:in". Welche Nummer eine Spalte meint, beschreibt [Drei Debitorennummern](#customer_numbers). [:octicons-tag-16:{ title="ab Release 21.1 (OO-9736)" }](https://track.frentix.com/issue/OO-9736){:target="_blank"}
 
 !!! info "Mitgliederverwaltung im Course Planner"
     Weil Sie die Mitglieder im Course Planner in der Durchführung verwalten, gibt es in den Einstellungen der Kurse den Verwendungszweck "Verwendung im Course Planner":<br>
     `Kurs > Administration > Einstellungen > Tab Freigabe > Abschnitt Verwendung`
 
 Ein Kurs mit diesem Verwendungszweck hat keine eigene Mitgliederverwaltung. Seine Mitglieder verwalten Sie ausschliesslich in der Durchführung im Course Planner.
+
+## Drei Debitorennummern [:octicons-tag-16:{ title="ab Release 21.2 (OO-9877)" }](https://track.frentix.com/issue/OO-9877){:target="_blank"} {: #customer_numbers}
+
+Ein Buchungsauftrag kann bis zu drei Debitorennummern tragen: die der Person, die der Rechnungsadresse und die der Organisation, zu der die Rechnungsadresse gehört. Damit Ihre Buchhaltung beim Erstellen der Rechnung die richtige Nummer übernimmt, sagt der Anfang jeder Beschriftung, welche Nummer in der Spalte steht: "Benutzer:in", "Rechnung" oder "Org."; "Deb.-Nr." steht kurz für Debitorennummer.
+
+| Debitorennummer | in Tabellen | in der Rechnungsadresse | im Export |
+|---|---|---|---|
+| der Person | "Benutzer:in Deb.-Nr." | | "Debitorennummer Benutzer:in" |
+| der Rechnungsadresse | "Rechnung Deb.-Nr." | erste Zeile "Deb.-Nr.:" | "Rechnung Deb.-Nr." |
+| der Organisation, zu der die Rechnungsadresse gehört | "Org. Deb.-Nr." (nur im Schritt "Übersicht" beim [Hinzufügen](#add_members)) | | "Org. Deb.-Nr. (Rechnungsadresse)" |
+
+Alle Spalten zur Debitorennummer stehen zur Wahl, wenn Systemadministrator:innen die [Debitorennummer](../../../manual_admin/administration/Modules_Organisations.de.md#customer_number) im Modul Organisationen eingeschaltet haben. Sie sind standardmässig ausgeblendet, Sie blenden sie über "Spalten auswählen" ein. Die Nummer der Rechnungsadresse und die der Organisation gibt es nur bei Buchungen mit der Angebotsart Rechnung, denn nur dort hat ein Buchungsauftrag eine Rechnungsadresse. Steht "Benutzer:in Deb.-Nr." in einer Tabelle nicht zur Wahl, fehlt das Attribut Debitorennummer im Verwendungskontext dieser Tabelle, siehe [Benutzer:innen-Attribute: Verwendungskontexte](../../../manual_admin/administration/Customizing_User_Properties.de.md#user_properties_context_edit). Den Export erhalten Sie mit "Buchungsaufträge herunterladen" im [Tab Katalog](Catalog.de.md#tab_catalog_booking_orders) oder als [Report Buchungsaufträge](../Reports_BookingOrders.de.md).
+
+In den Details einer Mitgliedschaft führt die Tabelle der Buchungsaufträge die Spalten "Rechnungsadresse" und "Rechnung Deb.-Nr.". Beide sind ausgeblendet und stehen zur Wahl, wenn die Angebotsart Rechnung in der System-Administration verfügbar ist.
 
 ## Mitglieder hinzufügen {: #add_members}
 
@@ -38,9 +50,18 @@ Um Teilnehmer:innen zu einer Durchführung als Mitglieder hinzuzufügen, verwend
 
 Der Assistent führt durch die Schritte "Benutzersuche", "Buchungsauftrag", "Mitgliedschaft", "Übersicht" und "Benachrichtigung". Den Schritt "Buchungsauftrag" gibt es nur, wenn die Durchführung Angebote hat.
 
-Im Schritt "Buchungsauftrag" wählen Sie das Angebot, über das die Teilnehmer:innen aufgenommen werden. Verwendet dieses Angebot Formulare, folgt für jedes Formular ein eigener Schritt, beschriftet mit seinem Schrittnamen. Diese Schritte liegen zwischen den Schritten "Buchungsauftrag" und "Mitgliedschaft" und erscheinen, sobald Sie den Schritt "Buchungsauftrag" mit "Weiter" verlassen. Sie füllen die Formulare einmal aus, OpenOlat speichert die Antworten für jede ausgewählte Person an deren eigenem Buchungsauftrag. Die Option "Ohne Buchungsauftrag" erscheint nur, wenn die Durchführung im Tab Katalog auf [Ohne Buchungsauftrag zulässig](Catalog.de.md#tab_catalog_settings) steht. Mit dieser Option entsteht kein Buchungsauftrag, und es folgen keine Schritte für Formulare.
+Im Schritt "Buchungsauftrag" wählen Sie das Angebot, über das die Teilnehmer:innen aufgenommen werden. Hat das Angebot die Angebotsart Rechnung, legt der Schritt auch die Rechnungsadresse fest:
+
+- Gehören alle ausgewählten Personen denselben Organisationen an, zeigt der Schritt das Feld "Rechnungsadresse". Gibt es für diese Organisationen genau eine Rechnungsadresse, ist sie schon eingetragen. Mit "Rechnungsadresse auswählen" wählen Sie eine Adresse oder wechseln sie. Ist für die Adresse eine Debitorennummer erfasst, steht sie unter dem Identifikator der Adresse als erste Zeile mit "Deb.-Nr.:".
+- Gehören die Personen unterschiedlichen Organisationen an, setzt OpenOlat die Rechnungsadresse für jede Person automatisch. Sie passen sie bei Bedarf im Schritt "Übersicht" an.
+
+![Schritt Buchungsauftrag mit dem gewählten Angebot Rechnung, darunter das Feld Rechnungsadresse mit der Debitorennummer als erster Adresszeile und dem Button Rechnungsadresse auswählen](../assets/course_planner_implementations_add_member_billing_address_v1_de.png){ class="shadow lightbox" title="Schritt Buchungsauftrag im Assistenten Teilnehmer:innen hinzufügen · 2026.12.15" }
+
+Verwendet das Angebot Formulare, folgt für jedes Formular ein eigener Schritt, beschriftet mit seinem Schrittnamen. Diese Schritte liegen zwischen den Schritten "Buchungsauftrag" und "Mitgliedschaft" und erscheinen, sobald Sie den Schritt "Buchungsauftrag" mit "Weiter" verlassen. Sie füllen die Formulare einmal aus, OpenOlat speichert die Antworten für jede ausgewählte Person an deren eigenem Buchungsauftrag. Die Option "Ohne Buchungsauftrag" erscheint nur, wenn die Durchführung im Tab Katalog auf [Ohne Buchungsauftrag zulässig](Catalog.de.md#tab_catalog_settings) steht. Mit dieser Option entsteht kein Buchungsauftrag, und es folgen keine Schritte für Formulare.
 
 ![Zwei Schritte für Formulare zwischen den Schritten Buchungsauftrag und Mitgliedschaft](../assets/course_planner_implementations_add_member_forms_v1_de.png){ class="shadow lightbox" title="Schritt eines Formulars im Assistenten Teilnehmer:innen hinzufügen · 2026.10.02" }
+
+Im Schritt "Übersicht" prüfen Sie vor dem Abschluss, ob jede Person über die richtige Rechnungsadresse gebucht wird. Bei einem Angebot mit der Angebotsart Rechnung zeigt die Tabelle die Spalten "Organisationen" und "Rechnungsadresse". Gehört die gewählte Rechnungsadresse zu einer Organisation, zeigt "Organisationen" nur diese Organisation. Bei einer persönlichen Rechnungsadresse oder ohne Rechnungsadresse zeigt die Spalte alle Organisationen der Person, und "Org. Deb.-Nr." bleibt leer. Ist die Debitorennummer eingeschaltet, blenden Sie über "Spalten auswählen" zusätzlich "Benutzer:in Deb.-Nr.", "Org. Deb.-Nr." und "Rechnung Deb.-Nr." ein, siehe [Drei Debitorennummern](#customer_numbers).
 
 ## Einladung und Mitgliedschaftsanfragen [:octicons-tag-16:{ title="ab Release 20.3 (OO-9156)" }](https://track.frentix.com/issue/OO-9156){:target="_blank"} {: #invitation_flow}
 
@@ -75,9 +96,11 @@ Wählen Sie im Schritt "Buchungsauftrag" die Option "Ohne Buchungsauftrag", ents
 **Auf dieser Seite erwähnt**<br>
 [Durchführungen: Struktur >](Structure.de.md)<br>
 [Stornierung >](../../basic_concepts/Offer_Concepts/Offer_Cancellation.de.md)<br>
-[Modul Organisationen (Administrationshandbuch) >](../../../manual_admin/administration/Modules_Organisations.de.md)<br>
 [Course Planner: Durchführungen >](index.de.md)<br>
 [Durchführungen: Katalog >](Catalog.de.md)<br>
+[Modul Organisationen (Administrationshandbuch) >](../../../manual_admin/administration/Modules_Organisations.de.md)<br>
+[Customizing: Benutzer:innen-Attribute (Administrationshandbuch) >](../../../manual_admin/administration/Customizing_User_Properties.de.md)<br>
+[Reports: Buchungsaufträge >](../Reports_BookingOrders.de.md)<br>
 [Modul Gruppen (Administrationshandbuch) >](../../../manual_admin/administration/Modules_Groups.de.md)<br>
 [Katalog 2.0 - Angebote >](../catalog2.0_angebote.de.md)<br>
 [Coaching - Ausstehende Mitgliedschaften >](../Coaching_Pending_Memberships.de.md)

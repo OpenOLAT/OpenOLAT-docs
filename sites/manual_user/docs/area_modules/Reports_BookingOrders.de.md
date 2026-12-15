@@ -7,7 +7,7 @@ Die Spalten zu Kursfortschritt und Absenzen enthält der Report nur, wenn System
 | Attribut                    | Quelle                 | Beschreibung                                                             | Voraussetzung                                                            |
 |-----------------------------|------------------------|--------------------------------------------------------------------------|--------------------------------------------------------------------------|
 | Benutzerdaten               | Person                 | Gemäss Konfiguration in der System-Administration unter `Administration > Customizing > Benutzer:innen-Attribute` |                                                                          |
-| Debitorennummer             | Person                 | Debitorennummer der Person                                               | Debitorennummer eingeschaltet                                            |
+| Debitorennummer Benutzer:in | Person                 | Debitorennummer der Person                                               | Debitorennummer eingeschaltet                                            |
 | Mitgliedschaftsstatus       | Person                 | Status in Durchführung oder Kurs (eigenständig)                          |                                                                          |
 | Produkt	                  | Produkt                | Titel des Produkts                                                       |                                                                          |
 | Kennzeichen                 | Produkt                | Kennzeichen des Produkts                                                 |                                                                          |
@@ -33,7 +33,7 @@ Die Spalten zu Kursfortschritt und Absenzen enthält der Report nur, wenn System
 | Preis	                      | Buchungsauftrag        | Preis beim Zeitpunkt der Buchung                                         |                                                                          |
 | Stornogebühr	              | Buchungsauftrag        | Stornogebühr beim Zeitpunkt der Buchung                                  |                                                                          |
 | Rechnungsadresse            | Rechnungsadresse       | Identifikator der Rechnungsadresse                                       |                                                                          |
-| Debitorennummer Rechnungsadresse | Rechnungsadresse       | Debitorennummer der Rechnungsadresse                                     | Debitorennummer eingeschaltet                                            |
+| Rechnung Deb.-Nr.           | Rechnungsadresse       | Debitorennummer der Rechnungsadresse                                     | Debitorennummer eingeschaltet                                            |
 | Name / Firma                | Rechnungsadresse       | Rechnungsadresse                                                         |                                                                          |
 | Zusatz / Abteilung          | Rechnungsadresse       | Rechnungsadresse                                                         |                                                                          |
 | Adresszeile 1               | Rechnungsadresse       | Rechnungsadresse                                                         |                                                                          |
@@ -47,7 +47,7 @@ Die Spalten zu Kursfortschritt und Absenzen enthält der Report nur, wenn System
 | Land                        | Rechnungsadresse       | Rechnungsadresse                                                         |                                                                          |
 | Org ID (Rechnungsadresse)   | Rechnungsadresse       | Organisationsidentifikator der Rechnungsadresse                           |                                                                          |
 | Org name (Rechnungsadresse) | Rechnungsadresse       | Organisationsname der Rechnungsadresse                                   |                                                                          |
-| Debitorennummer Organisation | Rechnungsadresse       | Debitorennummer der Organisation, zu der die Rechnungsadresse gehört     | Debitorennummer eingeschaltet                                            |
+| Org. Deb.-Nr. (Rechnungsadresse) | Rechnungsadresse       | Debitorennummer der Organisation, zu der die Rechnungsadresse gehört     | Debitorennummer eingeschaltet                                            |
 | Punkte                      | Kursfortschritt/Status | Punktetotal der Durchführung / des Kurses (eigenständig)                 | :material-checkbox-marked-outline: "Kursfortschritt und Status anzeigen" |
 | Erfolgsstatus               | Kursfortschritt/Status | Kumulierter Status der Durchführung oder des Kurses (eigenständig)      | :material-checkbox-marked-outline: "Kursfortschritt und Status anzeigen" |
 | Bestanden                   | Kursfortschritt/Status | Anzahl Kurse der Durchführung mit "Bestanden"                            | :material-checkbox-marked-outline: "Kursfortschritt und Status anzeigen" |
