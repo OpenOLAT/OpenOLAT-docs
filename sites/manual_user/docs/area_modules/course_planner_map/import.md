@@ -15,11 +15,12 @@ Role course planner or administrator. The Excel file must contain the sheet "Pro
 
 ## Where do I find the setting
 
-`Course Planner > Dashboard > more-menu (⋮) > Import` or `Course Planner > Dashboard > more-menu (⋮) > Export`
+Import: `Course Planner > More-menu (⋮) > Import`<br>
+Export: on the "Products" and "Implementations" pages in the more-menu (⋮) at the end of a row or as a bulk action
 
 ## Connections
 
-Products and implementations can be created or updated; users and memberships can only be newly created. Rows containing errors are automatically excluded from the import.
+Products and implementations can be created or updated. The import only creates new accounts and memberships; it uses existing ones unchanged. If a row contains an error, the import can only be started once the Excel file has been corrected.
 
 ## Further information {: #further_information}
 
@@ -28,3 +29,5 @@ Products and implementations can be created or updated; users and memberships ca
 [Course Planner: Import / Export >](../Course_Planner_Import_Export/index.md)<br>
 [Course Planner: Import/Export - Reference >](../Course_Planner_Import_Export_Reference.md)<br>
 [Course Planner: Products >](../Course_Planner_Products.md)
+
+[To the top of the page ^](#import_export)

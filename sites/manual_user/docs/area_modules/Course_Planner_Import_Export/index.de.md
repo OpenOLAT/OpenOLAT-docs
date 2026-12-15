@@ -133,7 +133,7 @@ Die Tabelle zeigt alle Produkte aus der Excel-Datei mit ihrem Importstatus: "Kei
 
 Eine Zeile mit Fehler hebt der Assistent farblich hervor und setzt ihre Checkbox "Ignoriert" automatisch. Der Import lässt sich erst starten, wenn die Datei korrigiert ist, siehe [Umgang mit Fehlern und Warnungen](#errors_warnings).
 
-![Meldung, dass 1 Produkt fehlerhafte Daten enthält, darunter die Spalte Ignoriert: gesetzte und gesperrte Checkbox beim Produkt mit Fehler, leere Checkbox beim fehlerfreien neuen Produkt, keine Checkbox beim Produkt mit dem Importstatus Keine Änderungen](../assets/course_planner_import_products_v3_de.png){ class="shadow lightbox" title="Schritt Produkte überprüfen des Import-Assistenten · 2026.12.15" }
+![Meldung zu 1 Produkt mit Fehler, darunter die Spalte Ignoriert: Checkbox gesetzt und gesperrt beim Produkt mit Fehler, leer beim fehlerfreien neuen Produkt, keine beim Status Keine Änderungen](../assets/course_planner_import_products_v3_de.png){ class="shadow lightbox" title="Schritt Produkte überprüfen des Import-Assistenten · 2026.12.15" }
 
 In der Spalte "Ignoriert" hat jede Zeile mit dem Importstatus "Neu" oder "Geändert" eine Checkbox. Bei einer Zeile mit Fehler ist sie bereits gesetzt und lässt sich nicht ändern. Bei einer fehlerfreien Zeile ist sie leer, und Sie können sie setzen. Zeilen mit dem Importstatus "Keine Änderungen" haben keine Checkbox, denn der Import ändert sie ohnehin nicht.
 

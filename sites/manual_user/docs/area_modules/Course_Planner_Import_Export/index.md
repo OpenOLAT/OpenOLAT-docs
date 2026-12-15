@@ -42,26 +42,25 @@ You start the import wizard on the Course Planner dashboard via the more-menu (�
 
 Export is available to course planners and administrators for all products and implementations, to product owners for their products and the implementations of these products, and to element owners for the implementations they own. You find it at several places in the Course Planner:
 
-* On the Course Planner dashboard, in the "Products", "Implementations", or "Events" area: via the more-menu or as a bulk action for several selected entries
-* On the page of a single product: as a global action, as well as in the "Implementation" tab via the more-menu or bulk action
-* On the page of a single implementation: as a global action
+* On the "Products" and "Implementations" pages, which you open via the navigation of the Course Planner dashboard: in the more-menu (⋮) at the end of a row or as a bulk action: as soon as you have selected several entries, the "Export" button appears above the table
+* On the page of a single product: in the more-menu (⋮) at the top right, as well as in the "Implementations" tab in the more-menu at the end of a row or as a bulk action
+* On the page of a single implementation: in the more-menu (⋮) at the top right, regardless of which tab is open
 
-An export at implementation level always contains all related data including membership data, even for a bulk export of several selected implementations.
+Element owners export their implementations individually, via the more-menu at the end of the row or on the page of the implementation. The bulk action "Export" is available to course planners, administrators and product owners.
 
-##### Navigation under Product
+An export at implementation level contains the implementation with all elements, courses, templates and events below it, even when you export several selected implementations. Whether the memberships and accounts are included depends on your rights, see [Structure of the Excel file](#export_file_structure).
+
+##### Products page, row menu
 ![Export action in the menu of the three dots at the end of a product row](../assets/course_planner_export_product_v2_en.png){ class="shadow lightbox" title="Product list of the Course Planner · 2026.12.15" }
 
-##### Bulk action under Product
+##### Products page, bulk action
 ![Two selected products and the Export button above the list](../assets/course_planner_export_product_bulk_v2_en.png){ class="shadow lightbox" title="Product list with two selected products · 2026.12.15" }
 
-##### Navigation under Implementation
+##### Implementations page
 ![Two selected implementations with the Export button above the list, plus the Export action in the row menu](../assets/course_planner_export_implementation_v2_en.png){ class="shadow lightbox" title="List of implementations in the Course Planner · 2026.12.15" }
 
-##### Navigation under Events
-![Export action in the row menu of an event](../assets/course_planner_export_event_v2_en.png){ class="shadow lightbox" title="Event list of the Course Planner · 2026.12.15" }
-
-##### Navigation under Members
-![Export action in the menu of the three dots at the top right of an implementation](../assets/course_planner_export_members_v2_en.png){ class="shadow lightbox" title="Members tab of an implementation · 2026.12.15" }
+##### Page of an implementation
+![Export action in the menu of the three dots at the top right of an implementation](../assets/course_planner_export_members_v2_en.png){ class="shadow lightbox" title="Page of an implementation · 2026.12.15" }
 
 ### Structure of the Excel file {: #export_file_structure}
 
@@ -88,9 +87,9 @@ In addition, every export file contains an "Export information" sheet with URL, 
 
 ## Import wizard {: #import_wizard}
 
-Only users with the role "Course planner" or "Administrator" see the "Import" entry in the more-menu of the Course Planner dashboard.
+Only users with the role "Course planner" or "Administrator" may import. Only they see the "Import" entry in the more-menu of the Course Planner dashboard.
 
-The import wizard opens as the dialog "Import/update elements of the Course Planner" and guides you through the review and execution of the import in five steps. If the data contains errors, the wizard cannot be completed until the affected rows are ignored [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9191)" }](https://track.frentix.com/issue/OO-9191){:target="_blank"}.
+The import wizard opens as the dialog "Import/update elements of the Course Planner" and guides you through the review and execution of the import in five steps [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9191)" }](https://track.frentix.com/issue/OO-9191){:target="_blank"}. The "Start Import" button in the last step runs the import. It is only active if no row in steps 2 to 5 shows an error. How to find and correct errors is described in the section [Handling errors and warnings](#errors_warnings).
 
 ### The reference links file and system {: #identifier_matching}
 
@@ -98,7 +97,7 @@ The import uses the reference to recognise whether a row updates an existing obj
 
 The search area depends on the object:
 
-* **Product:** among all active products
+* **Product:** among all products that are not deleted
 * **Implementation:** within the specified product
 * **Element:** within the specified implementation
 * **Event:** in the whole system, by the reference of the event
@@ -107,6 +106,76 @@ The search area depends on the object:
 !!! warning "Attention"
 
     A reference cannot be renamed via the import. If the reference of an existing product, implementation, element, or event is changed in the Excel file, the import creates an additional object. The existing object remains unchanged. To update existing entries, keep the references from the export unchanged.
+
+### Steps of the import wizard {: #import_steps}
+
+Before the import creates or changes anything, you check the content of the file sheet by sheet. Steps 2 to 5 each show one sheet with the import status of every row: step 2 the "Products" sheet, step 3 "Implementations", step 4 "Users" and step 5 "Memberships". "Next" leads to the next step even if there are errors. The wizard shows the "Start Import" button at the bottom right in every step. It can only become active in the last step "Review memberships".
+
+Every table has an "Ignored" column. The import does not apply a row whose "Ignored" checkbox is set: it does not create the object and does not change an existing one. It imports all other rows.
+
+### Step 1: Select file {: #step1}
+
+Upload the Excel file with the data to be imported in the field "Import file".
+
+You download an example file as a pattern for the structure via the link "Excel template". The link is located at "Import example", directly above the field "Import file". The example file shows a product with two implementations including elements, courses, templates and events, plus memberships and accounts. In the example file, sheets and columns have English names. This does not matter for the import, because it reads sheets and columns by their position.
+
+![Conditions for the Excel file and the Excel template link under Import example](../assets/course_planner_import_excel_v3_en.png){ class="shadow lightbox" title="Select file step of the import wizard · 2026.12.15" }
+
+!!! info "Important"
+
+    The Excel file must meet the following conditions: the "Products" sheet must be present, all mandatory fields marked with an asterisk (\*) must be filled in, references must be unique across the entire system, and organisations, element types, and subjects must already exist in the system. Only certain attributes can be updated, the import ignores all others. The column "Updatable" in the [reference](../Course_Planner_Import_Export_Reference.md#attribute_rules) shows which ones.
+
+    In addition, the file needs at least four sheets, in the order of the export: the first for products, the second for implementations, the third for memberships and the fourth for accounts. The import reads the sheets by this order, not by their name. If the file has fewer than four sheets, the wizard reports: "The Excel file does not appear to be in the correct format for importing a product."
+
+### Step 2: Review products {: #step2}
+
+The table shows all products from the Excel file with their import status: "No changes", "Modified", or "New". Predefined filters next to "All" allow the list to be narrowed down: by import status ("Modified", "New"), to ignored rows ("Ignored") or by the messages of a row ("With errors", "With warnings", "With changes").
+
+The wizard highlights a row with an error and sets its "Ignored" checkbox automatically. The import can only be started once the file has been corrected, see [Handling errors and warnings](#errors_warnings).
+
+![Message that 1 product contains invalid data, below it the Ignored column: checked and locked for the product with an error, empty for the error-free new product, no checkbox for the status No changes](../assets/course_planner_import_products_v3_en.png){ class="shadow lightbox" title="Review products step of the import wizard · 2026.12.15" }
+
+In the "Ignored" column, every row with the import status "New" or "Modified" has a checkbox. For a row with an error, the checkbox is already set and cannot be changed. For an error-free row, it is empty, and you can set it. Rows with the import status "No changes" have no checkbox, because the import does not change them anyway.
+
+The checkbox is only suitable for rows that no membership in the file refers to. If the "Memberships" sheet lists a user in this product, step 5 shows an error for this user, and the import remains blocked. If such a product is not to be imported, delete its row and all related memberships in the Excel file and upload the file again, see [Handling errors and warnings](#errors_warnings).
+
+### Step 3: Review implementations {: #step3}
+
+Similar to step 2, but for the implementation structure (implementations, elements, templates, courses, events).
+
+![Message that 3 elements contain invalid data, the rows with an error symbol automatically marked as Ignored](../assets/course_planner_import_implementations_v3_en.png){ class="shadow lightbox" title="Review implementations step of the import wizard · 2026.12.15" }
+
+An additional "Object type" filter allows narrowing down by kind of object [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9210)" }](https://track.frentix.com/issue/OO-9210){:target="_blank"}.
+
+In this step, the rows depend on each other: an element belongs to an implementation or to another element, a course, a template or an event belongs to an element. If you set the "Ignored" checkbox for an implementation, for example, the wizard also sets it for all rows below it, and there it can no longer be removed. The import then does not apply the implementation with its elements, courses, templates and events. Likewise, all rows below a row with an error count as ignored.
+
+If the module "Events and absences" is switched off in the system administration, the wizard automatically marks events as "Ignored", and the import does not apply them. System administrators find the module under: `Administration > Modules > Events and absences`, see [Module Events and absences](../../../manual_admin/administration/Modules_Events_and_Absences.md#module_events_and_absences).
+
+!!! info "Important"
+
+    If a course is configured with the usage "Standalone", the wizard exceptionally shows administrators only a warning instead of an error. This way, older courses that have not yet been converted to the Course Planner can also be imported. For all other users, it is an error, and the import remains blocked. Therefore, it is best to only use courses with the usage "Use in Course Planner" [:octicons-tag-16:{ title="from Release 20.3.1 (OO-9424)" }](https://track.frentix.com/issue/OO-9424){:target="_blank"}. Where the usage of a course is shown is described in [Creating Courses](../../learningresources/Creating_Course.md#purpose).
+
+### Step 4: Review users {: #step4}
+
+The table shows the accounts from the "Users" sheet with username, first and last name, e-mail, ORG - Reference and account expiration. The import only creates new accounts and does not change existing ones. The filters are therefore limited to "All", "New", "Ignored", "With errors" and "With warnings". If the first and last name, organisation membership or account expiration of an existing account differ in the file, the import does not apply this data and shows a warning.
+
+![Columns from Username to account expiration and an existing account with import status No changes and a warning for the account expiration](../assets/course_planner_import_users_v3_en.png){ class="shadow lightbox" title="Review users step of the import wizard · 2026.12.15" }
+
+Every account needs at least one membership in the "Memberships" sheet, otherwise the username shows an error. How the two sheets belong together is described in the section [Accounts and memberships](#accounts_memberships).
+
+!!! info "Important"
+
+    If the option "Mandatory" is switched off in the system administration under `Administration > Core functions > E-mail`, the e-mail field can be left empty, see [Email Settings](../../../manual_admin/administration/E-Mail_Settings.md#email_address).
+
+### Step 5: Review memberships {: #step5}
+
+The table shows the memberships from the "Memberships" sheet with the references of product, implementation and element, the role and the username. The import only adds new memberships; it does not change or remove existing ones. A user who is a member in the system and is missing from the file remains a member. The filters are limited to "All", "New", "Ignored" and "With errors", and a column with the error symbol counts the errors per row.
+
+A membership shows an error if its product, implementation, element or account is missing from the file, contains an error or is ignored, see [Handling errors and warnings](#errors_warnings).
+
+With "Start Import", the import creates the new objects and applies the changes of all steps. The button is only active if no row in steps 2 to 5 contains an error.
+
+![Message that 3 memberships contain invalid data, and the inactive Start Import button](../assets/course_planner_import_memberships_v3_en.png){ class="shadow lightbox" title="Review memberships step of the import wizard · 2026.12.15" }
 
 ### Accounts and memberships [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9224)" }](https://track.frentix.com/issue/OO-9224){:target="_blank"} {: #accounts_memberships}
 
@@ -122,13 +191,7 @@ An example: Anna Muster is to take part in two implementations. In the "Users" s
 | Import status "New" | The username does not yet exist in the system. The import creates the account. | The user does not yet have this role in the element. The import adds them as a member. |
 | Import status "No changes" | The account exists. The import uses it but does not change it. | The user already has this role in the element. |
 
-Step 4 "Review users" shows the rows of the "Users" sheet, one row per account.
-
-The two sheets are linked by the username. Every username in the "Memberships" sheet must appear in the "Users" sheet, and every account in the "Users" sheet needs at least one membership. If the counterpart is missing, the import reports an error for the username. If an account is ignored or contains an error, the import also excludes all memberships of this user.
-
-The import does not change an existing account. It does not apply differing data from the file; for first and last name, organisation membership and account expiration it shows a warning. Likewise, the import does not remove any membership: a user who is a member in the system and is missing from the file remains a member.
-
-The import reads the sheets by their order, not by their name: the third sheet as memberships, the fourth as users. Therefore, keep the order from the export unchanged.
+The two sheets are linked by the username. Every username in the "Memberships" sheet must appear in the "Users" sheet, and every account in the "Users" sheet needs at least one membership. If the counterpart is missing, the import reports an error for the username. If a user is not to be imported, remove their rows from both sheets, see [Handling errors and warnings](#errors_warnings).
 
 ### Rooms of events [:octicons-tag-16:{ title="from Release 21.0.1 (OO-9303)" }](https://track.frentix.com/issue/OO-9303){:target="_blank"} {: #import_rooms}
 
@@ -144,69 +207,23 @@ The import does not check whether a room is free at the time of the event, and i
 
 ### Handling errors and warnings {: #errors_warnings}
 
-Every erroneous cell is shown directly in the table with the column name and reason, for example "Reference: Value required" or "ORG - Reference: \<value\> does not exist". If a row contains at least one error, it is automatically excluded from the import.
+The wizard shows every erroneous cell directly in the table with the column name and reason, for example "Reference: Value required" or "ORG - Reference: \<value\> does not exist". It highlights a row with an error and sets its "Ignored" checkbox automatically. This does not resolve the error, however, because the error blocks the whole import: as long as a row in one of the steps contains an error, the "Start Import" button remains inactive. The import then creates nothing, not even the error-free rows.
 
-Above the table, an error message states how many rows of the step contain errors. A click on this number selects the filter "With errors". The column with the symbols for errors, warnings and changes counts them per row, for example "1/0/0". A click on the numbers lists the messages of the row, a click on a marked cell shows its message.
+Above the table, a message states how many rows of the step are affected, for example "The import could not be completed: 3 products contain invalid data." The filter "With errors" shows the rows themselves. The column with the symbols for errors, warnings and changes counts them per row, for example "1/0/0". A click on the numbers lists the messages of the row, a click on a marked cell shows its message.
 
 Warnings do not prevent the import but indicate possible issues, for example when a value is too long and therefore gets shortened, or when an element has already been changed since the last export.
 
+An error-free row that you exclude with the "Ignored" checkbox can also block the import: if memberships refer to an ignored product, implementation, element or account, the step "Review memberships" shows an error for these memberships, for example "Username: Has been ignored in "Users"". In this case, remove what is not to be imported from the Excel file, together with its memberships.
+
+How to correct the errors of a file:
+
+1. Go through steps 2 to 5 with "Next", and in every step note the rows with errors using the filter "With errors".
+2. In the Excel file, correct the erroneous values, or remove rows you do not want to import, together with their memberships.
+3. Click "Back" until the step "Select file" is open, select the corrected file and click "Next". The wizard checks the new file from the beginning.
+
+Alternatively, you can close the wizard with "Cancel" and start the import again with the corrected file. Cancelling changes nothing in the Course Planner.
+
 The complete list of all error and warning codes can be found in the [Import/Export: Reference](../Course_Planner_Import_Export_Reference.md#errors_warnings_reference).
-
-### Steps of the import wizard {: #import_steps}
-
-Before the import creates or changes anything, you check the content of the file sheet by sheet. Steps 2 to 5 each show one sheet with the import status of every row, in this order: "Products", "Implementations", "Users" and "Memberships". You exclude rows you do not want to import with the "Ignored" checkbox.
-
-### Step 1: Select file {: #step1}
-
-Upload the Excel file with the data to be imported in the field "Import file".
-
-As a pattern for the structure of the file, an example file is available for download above it, under "Import example" via the link "Excel template". It shows a product with two implementations including elements, courses, templates and events, plus memberships and users. In the example file, sheets and columns have English names. This does not matter for the import, because it reads sheets and columns by their position.
-
-![Conditions for the Excel file and the Excel template link under Import example](../assets/course_planner_import_excel_v3_en.png){ class="shadow lightbox" title="Select file step of the import wizard · 2026.12.15" }
-
-!!! info "Important"
-
-    The Excel file must meet the following conditions: the "Products" sheet must be present, all mandatory fields marked with an asterisk (\*) must be filled in, references must be unique across the entire system, and organisations, element types, and subjects must already exist in the system. Only certain attributes can be updated, the import ignores all others. The column "Updatable" in the [reference](../Course_Planner_Import_Export_Reference.md#attribute_rules) shows which ones.
-
-    In addition, the file needs at least four sheets. If it has fewer, the wizard reports: "The Excel file does not appear to be in the correct format for importing a product."
-
-### Step 2: Review products {: #step2}
-
-The table shows all products from the Excel file with their import status: "No changes", "Modified", or "New". Predefined filters ("All", "Modified", "New", "Ignored", "With errors", "With warnings", "With changes") allow the list to be narrowed down.
-
-If a row contains an error, it is automatically excluded from the import and highlighted. Using the "Ignored" checkbox, error-free rows can also be deliberately excluded from the import. Rows with the import status "No changes" have no such checkbox, because the import does not change them anyway.
-
-![Message that 1 product contains invalid data, below it the Ignored column: a checked and locked checkbox for the product with an error, an empty checkbox for the error-free new product, no checkbox for the product with the import status No changes](../assets/course_planner_import_products_v3_en.png){ class="shadow lightbox" title="Review products step of the import wizard · 2026.12.15" }
-
-### Step 3: Review implementations {: #step3}
-
-Similar to step 2, but for the implementation structure (elements, templates, courses, events). An additional "Object type" filter allows narrowing down by kind of object [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9210)" }](https://track.frentix.com/issue/OO-9210){:target="_blank"}.
-
-If a parent element is ignored or contains an error, all child objects are automatically excluded from the import as well.
-
-If the module "Events and absences" is deactivated on the instance, events are automatically set to "Ignored" during the import.
-
-!!! info "Important"
-
-    If a course is configured with the usage "Standalone", administrators exceptionally see only a warning instead of an error, so that older courses not yet converted to the Course Planner can still be imported. It is recommended to only use courses with the usage "Use in Course Planner" [:octicons-tag-16:{ title="from Release 20.3.1 (OO-9424)" }](https://track.frentix.com/issue/OO-9424){:target="_blank"}.
-
-![Message that 3 elements contain invalid data, the rows with an error symbol automatically marked as Ignored](../assets/course_planner_import_implementations_v3_en.png){ class="shadow lightbox" title="Review implementations step of the import wizard · 2026.12.15" }
-
-### Step 4: Review users {: #step4}
-
-The table shows the accounts from the "Users" sheet with username, first and last name, e-mail, ORG - Reference and account expiration. The import only creates new accounts and does not change existing ones, see [Accounts and memberships](#accounts_memberships). The filters are therefore limited to "All", "New", "Ignored", "With errors" and "With warnings".
-
-!!! info "Important"
-
-    If the option "Mandatory" is switched off in the system administration under `Administration > Core functions > E-mail`, the e-mail field can be left empty, see [Email Settings](../../../manual_admin/administration/E-Mail_Settings.md#email_address).
-
-![Columns from Username to account expiration and an existing account with import status No changes and a warning for the account expiration](../assets/course_planner_import_users_v3_en.png){ class="shadow lightbox" title="Review users step of the import wizard · 2026.12.15" }
-
-### Step 5: Review memberships {: #step5}
-
-The table shows the memberships from the "Memberships" sheet with the references of product, implementation and element, the role and the username. The import only adds new memberships; it does not change or remove existing ones. The filters are limited to "All", "New", "Ignored" and "With errors", and the column with the error symbol counts errors only.
-
-![Message that 3 memberships contain invalid data, and the inactive Start Import button](../assets/course_planner_import_memberships_v3_en.png){ class="shadow lightbox" title="Review memberships step of the import wizard · 2026.12.15" }
 
 [To the top of the page ^](#import_export)
 
@@ -216,12 +233,15 @@ The table shows the memberships from the "Memberships" sheet with the references
 
 **Mentioned on this page**<br>
 [Import/Export: Reference >](../Course_Planner_Import_Export_Reference.md)<br>
-[Modules: Overview (Administration manual) >](../../../manual_admin/administration/Modules/index.md)<br>
+[Module Privacy (Administration manual) >](../../../manual_admin/administration/Modules_Privacy.md)<br>
 [Module Rooms (Administration manual) >](../../../manual_admin/administration/Modules_Rooms.md)<br>
 [Course Planner: Rooms >](../Course_Planner_Rooms.md)<br>
+[Module Events and absences (Administration manual) >](../../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
+[Creating Courses >](../../learningresources/Creating_Course.md)<br>
 [Email Settings (Administration manual) >](../../../manual_admin/administration/E-Mail_Settings.md)
 
 **Further reading**<br>
+[Modules: Overview (Administration manual) >](../../../manual_admin/administration/Modules/index.md)<br>
 [Course Planner: Overview >](../Course_Planner/index.md)<br>
 [Course Planner: Products >](../Course_Planner_Products.md)<br>
 [Course Planner: Implementations >](../Course_Planner_Implementations/index.md)<br>
