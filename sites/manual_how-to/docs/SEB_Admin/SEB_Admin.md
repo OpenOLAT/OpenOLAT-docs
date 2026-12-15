@@ -179,17 +179,17 @@ Clicking on a three-dot icon shows the options
 ---
 
 
-### Step 7: Activate the Events / Absences module if necessary {: #SEB_module_events}
+### Step 7: Activate the Events and absences module if necessary {: #SEB_module_events}
 
 For anyone working with the [“Events / Absences” module](../../manual_admin/administration/Modules_Events_and_Absences.md):<br>
 Exam mode and SEB configuration can also be set directly on an event.
 
-As a system administrator, you enable the module "Events / Absences" in the system administration under: `Administration > Modules > Events / Absences > Configuration tab`.<br>
+As a system administrator, you enable the module "Events and absences" in the system administration under: `Administration > Modules > Events and absences > Configuration tab`.<br>
 In this tab, in the section "Course-level configuration", you use the setting ["Safe Exam Browser - Type of use"](../../manual_admin/administration/Modules_Events_and_Absences.md#seb_type_of_use) to define where exams from events take the Safe Exam Browser settings from: "With manual keys" or "From template (recommended)". You also specify there whether a downloadable configuration file is available.
 
 Course owners typically activate or create the SEB configuration under<br>
 `Course > Administration > Assessment management > Tab "Assessment mode configuration" > Select mode and click the edit icon > Tab "Safe Exam Browser"`<br> See [Creating the Configuration File >](#create_config_file)<br>
-Via `Course > Administration > Events and Absences > Tab Events`, an assessment mode is created from an event. Its dialog is shorter and has no choice "SEB configuration": [Assessment mode from an event](../../manual_user/learningresources/Assessment_mode.md#exam_from_event)
+Via `Course > Administration > Events and absences > Tab Events`, an assessment mode is created from an event. Its dialog is shorter and has no choice "SEB configuration": [Assessment mode from an event](../../manual_user/learningresources/Assessment_mode.md#exam_from_event)
 
 - After you've created an event, select the “Mark as Exam” option from the three-dot menu.
 (If the event has already been marked as an exam, you'll see the “Edit Exam” option in the three-dot menu.)
@@ -252,12 +252,12 @@ An event can be marked as an exam by
 
 Principals see the event list but do not receive the entry.
 
-You find the entry "Mark as exam" in the 3-dot menu of an event, in three places: in the course toolbar with the icon "Events", under `Course > Administration > Events and Absences` and, for teachers, also under `Coaching > Events / Absences > Tab "Events"`.
+You find the entry "Mark as exam" in the 3-dot menu of an event, in three places: in the course toolbar with the icon "Events", under `Course > Administration > Events and absences` and, for teachers, also under `Coaching > Events / Absences > Tab "Events"`.
 
 The following requirements must be met for this option to appear:
 
 - Exam mode must be enabled system-wide, in the system administration under: `Administration > e-Assessment > Assessment management`. Without this activation, the option will not appear for anyone.
-- The option "Event can be marked as an exam" must apply to the course: in the course settings under `Course > Administration > Settings > Tab Execution` if the course overrides the default configuration, otherwise as default in the system administration under `Administration > Modules > Events / Absences`.
+- The option "Event can be marked as an exam" must apply to the course: in the course settings under `Course > Administration > Settings > Tab Execution` if the course overrides the default configuration, otherwise as default in the system administration under `Administration > Modules > Events and absences`.
 - The event is not an online meeting. (For BBB/Teams events, "Mark as exam" is hidden.)
 
 The complete description is in the user manual: [If "Mark as exam" is missing](../../manual_user/learningresources/Toolbar_Events.md#mark_as_exam_missing)
@@ -294,13 +294,13 @@ To ensure that only the correct, locked-down browser can access the exam, proof 
 
 **Option A, "With manual keys":**<br>
 A key is entered manually. This is a type of password or checksum. Only those who know this key can access the exam.<br>
-A system-wide default value can be entered in the system administration under `Administration > Modules > Events / Absences > Configuration tab > in the “Safe Exam Browser Key” field`. (This field appears as soon as “manual keys” is selected as the usage type.)<br>
+A system-wide default value can be entered in the system administration under `Administration > Modules > Events and absences > Configuration tab > in the “Safe Exam Browser Key” field`. (This field appears as soon as “manual keys” is selected as the usage type.)<br>
 Course owners can then find this key in the course under `Course > Administration > Settings > Execution tab > in the "Safe Exam Browser Key" field`. (This field appears as soon as a manual key has been specified system-wide.)<br>
 
 
 **Option B, "From template (recommended)":**<br>
 A configuration template can also include the key. Instead of a manually entered key, a key contained in a pre-built configuration template is used. This is the more convenient method recommended by OpenOlat.<br>
-Whether the key should be included in the template is specified in the system administration under `Administration > Modules > Events / Absences > Configuration tab > “Safe Exam Browser - Type of use”`
+Whether the key should be included in the template is specified in the system administration under `Administration > Modules > Events and absences > Configuration tab > “Safe Exam Browser - Type of use”`
 
 [See Step 7 ^](#SEB_module_events)
 
@@ -331,7 +331,7 @@ As a rule, no further intervention should be made while the assessment mode is r
 - [x] Configuration file for distribution to participants created by the course owner?
 - [x] Have all exam participants been asked to install the SEB on their computer?
 - [x] If separate computers are provided for the exam: are all computers equipped with an SEB?
-- [x] Is the "Events / Absences" module being used?
+- [x] Is the "Events and absences" module being used?
 - [x] Has it been defined whether the Safe Exam Browser should be used with manual keys or keys in the SEB config?
 
 [To the top of the page ^](#SEB_admin)

@@ -159,12 +159,12 @@ Der Name des Elementtyps, der bei der Auswahl beim Anlegen eines Elements angeze
 
 Ein eindeutiger Wert, der Elemente mit gleichem Titel unterscheidet. Erscheint bei der Erstellung eines neuen Elements als Auswahloption.
 
-#### CSS class {: #element_type_css_class }
+#### CSS-Klasse {: #element_type_css_class }
 
 !!! info "frentix-Kund:innen"
     Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Erstellung eigener Layouts.
 
-Über das Feld "CSS class" hinterlegen Sie ein eigenes Layout für Elemente dieses Typs.
+Über das Feld "CSS-Klasse" hinterlegen Sie ein eigenes Layout für Elemente dieses Typs.
 
 #### Beschreibung {: #element_type_description }
 

@@ -185,7 +185,7 @@ An element with "Course bundle" carries several courses, but no course template.
 
 ## Step 6: Plan events {: #plan_events}
 
-You plan in-person days and exams on the element they belong to, so that they appear in the right module. Every implementation and every element has an "Events" tab, provided that the module "Events / Absences" is switched on in the system administration. You create an event with the "Add event" button. If the element has a course, you choose in the dialog under "Carried out in" the course in which the event takes place.
+You plan in-person days and exams on the element they belong to, so that they appear in the right module. Every implementation and every element has an "Events" tab, provided that the module "Events and absences" is switched on in the system administration. You create an event with the "Add event" button. If the element has a course, you choose in the dialog under "Carried out in" the course in which the event takes place.
 
 With "All levels", the implementation also shows the events of its elements, with "This level" only its own. The "Relevant" filter is preselected and hides past events. If the table appears empty, select the "All" filter.
 

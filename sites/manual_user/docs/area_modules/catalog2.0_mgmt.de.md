@@ -126,14 +126,14 @@ Mit dem Button "Neuer Ebenentyp erstellen" legen Sie einen weiteren Ebenentyp an
 
 ![Liste der Ebenentypen mit Kompetenz- und Leistungsnachweis-Freigabe und der Button Neuer Ebenentyp erstellen](assets/catalog20_mgmt_tab_leveltype_v1_de.png){ class="shadow lightbox" title="Tab Ebenentypen einer Taxonomie" }
 
-![Kennzeichen und Titel als Pflichtfelder, dazu CSS class, Sichtbar, Kompetenzen, Leistungsnachweise und Untertypen](assets/catalog20_mgmt_tab_leveltype_edit_v1_de.png){ class="shadow lightbox" title="Dialog Bearbeiten eines Ebenentyps" }
+![Kennzeichen und Titel als Pflichtfelder, dazu CSS-Klasse, Sichtbar, Kompetenzen, Leistungsnachweise und Untertypen](assets/catalog20_mgmt_tab_leveltype_edit_v1_de.png){ class="shadow lightbox" title="Dialog Bearbeiten eines Ebenentyps" }
 
 
 **Kennzeichen:** Zusätzlich zum Titel muss ein Kennzeichen angegeben werden.
 
 **Titel:** Formulieren Sie einen zutreffenden Titel zur Beschreibung des Ebenentyps.
 
-**CSS class:** Sofern eine entsprechende CSS class im Theme hinterlegt ist, kann sie hier ausgewählt werden.
+**CSS-Klasse:** Sofern eine entsprechende CSS-Klasse im Theme hinterlegt ist, kann sie hier ausgewählt werden.
 
 **Sichtbar:** Hier wird definiert, ob alle Taxonomieebenen dieses Typs sichtbar sein sollen.
 

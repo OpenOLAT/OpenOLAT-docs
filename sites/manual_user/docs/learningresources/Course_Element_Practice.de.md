@@ -101,7 +101,7 @@ Durch die Festlegung von Kriterien für Fachbereiche (Taxonomie) und Metadaten l
 
 * Es können mehrere Fachbereiche der Taxonomie vorgegeben werden, denen die Fragen zugeordnet sein müssen.
 * Da nicht immer alle Fragen einem Fachbereich zugeordnet sind, kann auch erlaubt werden, zusätzlich die Fragen ohne Fachbereich mit einzubeziehen.
-* Für die Filterung nach Metadaten können gewählt werden: Testart, Schlagwort, Sprache und Level. (Filterkriterien mit diesen Metadaten können auch kombiniert werden.)
+* Für die Filterung nach Metadaten können gewählt werden: Testart, Schlagwort, Sprache und Stufe. (Filterkriterien mit diesen Metadaten können auch kombiniert werden.)
 
 
 ### Übungssettings {: #practice_settings}

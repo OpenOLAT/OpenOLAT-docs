@@ -39,7 +39,7 @@ If you are looking for a menu item, the overview tells you in one sentence what 
 | [Library](../Modules_Library.md) | Switch on the menu "Library" and select its resource folder. |
 | [Forum](../Modules_Forum.md) | Allow pseudonymized forum posts and define the default configuration for forums. |
 | [Course](../Modules_Course.md) | Define with which default settings new courses start, for example learning path course or conventional course, and manage implementation formats, color categories and style images. |
-| [Course elements](../Modules_Course_Elements.md) | Define with which values the course elements "Task", "Grouptask", "Participant Folder", "Test" and "Survey" start when authors newly insert them. |
+| [Course elements](../Modules_Course_Elements.md) | Define with which values the course elements "Task", "Group task", "Participant folder", "Test" and "Survey" start when authors newly insert them. |
 | [Catalog](../Modules_Catalog_2.0.md) | Define whether users see a catalog and which one, and configure the catalog. |
 | [Learning resource](../Modules_Learning_Resource.md) | Define system-wide settings and defaults for courses and other learning resources. |
 | [Organisations](../Modules_Organisations.md) | Map organisational structures in OpenOlat in order to restrict roles and access permissions to individual organisational units. |

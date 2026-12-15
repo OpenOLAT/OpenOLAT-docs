@@ -154,7 +154,7 @@ Einen neuen Termin erstellen Sie mit Klick auf das gewünschte Datum. Danach leg
 
 Den Kurskalender sehen die Kursmitglieder automatisch auch in ihrem persönlichen OpenOlat-Kalender. Gleiches gilt für Gruppenkalender. Wer in einem Gruppenkalender Termine eintragen darf, legen Sie in der Gruppe unter "Kalender Schreibberechtigung" fest: `Gruppe > Administration > Tab "Werkzeuge"`.
 
-Im Kalender der Toolbar erstellen und bearbeiten Besitzer:innen des Kurses Termine. Betreuer:innen fügen Termine hinzu, ändern und löschen sie, wenn im Tab "Toolbar" die Option "Betreuer:innen dürfen den Kalender bearbeiten" eingeschaltet ist, siehe [Werkzeuge in Toolbar aktivieren](#activate_tools). So tragen die Betreuer:innen, die die Termine planen, diese selbst ein, ohne dass Sie dafür einen Kursbaustein "Kalender" einfügen. Teilnehmer:innen lesen die Termine. Die Option gilt auch für die Termine des Kurskalenders im [Kursbaustein "Video Livestream"](../learningresources/Course_Element_Video_Livestream.de.md#events). [:octicons-tag-16:{ title="ab Release 21.2 (OO-9968)" }](https://track.frentix.com/issue/OO-9968)
+Im Kalender der Toolbar erstellen und bearbeiten Besitzer:innen des Kurses Termine. Betreuer:innen fügen Termine hinzu, ändern und löschen sie, wenn im Tab "Toolbar" die Option "Betreuer:innen dürfen den Kalender bearbeiten" eingeschaltet ist, siehe [Werkzeuge in Toolbar aktivieren](#activate_tools). So tragen die Betreuer:innen, die die Termine planen, diese selbst ein, ohne dass Sie dafür einen Kursbaustein "Kalender" einfügen. Teilnehmer:innen lesen die Termine. Die Option gilt auch für die Termine des Kurskalenders im [Kursbaustein "Video-Livestream"](../learningresources/Course_Element_Video_Livestream.de.md#events). [:octicons-tag-16:{ title="ab Release 21.2 (OO-9968)" }](https://track.frentix.com/issue/OO-9968)
 
 Im Kursbaustein "Kalender" regeln Sie die Rechte getrennt davon: Im Kurseditor legen Sie im Tab "Kalender-Konfiguration" unter "Termine bearbeiten" fest, ob dort auch Betreuer:innen und Teilnehmende Termine bearbeiten. Das ist der Weg für einen Kurs ohne Toolbar.<br>
 [Mehr dazu >](../learningresources/Course_Element_Calendar.de.md)
@@ -347,7 +347,7 @@ Das Icon "Termine" erscheint automatisch in der Toolbar, sobald das Termin- und 
 [Kursbaustein "Kalender" >](Course_Element_Calendar.de.md)<br>
 [Persönliche Werkzeuge: Kalender >](../personal_menu/Calendar.de.md)<br>
 [Gruppenwerkzeuge >](../groups/Using_Group_Tools.de.md)<br>
-[Kursbaustein "Video Livestream" >](Course_Element_Video_Livestream.de.md)<br>
+[Kursbaustein "Video-Livestream" >](Course_Element_Video_Livestream.de.md)<br>
 [Core-Konfiguration: Übersicht >](../../manual_admin/administration/Core_functions/index.de.md)<br>
 [Kursbaustein "Liste der Teilnehmer:innen" >](Course_Element_Participant_List.de.md)<br>
 [Kursbaustein "Mitteilungen" >](Course_Element_Notifications.de.md)<br>

@@ -255,10 +255,10 @@ Returns TRUE as soon as the person has completed the test with the specified ID 
 Returns TRUE if the last test attempt was more than 24 hours ago.
 
 **getInitialEnrollmentDate("70323786958847") <= date("26.5.2018 18:00")**<br>
-Returns TRUE if the person enrolled in a group for the first time by 26 May 2018, 6 p.m., via the course element "Enrolment" with the specified ID.
+Returns TRUE if the person enrolled in a group for the first time by 26 May 2018, 6 p.m., via the course element "Enrollment" with the specified ID.
 
 **getInitialEnrollmentDate("70323786958847") + 2h > now**<br>
-Returns TRUE during the first two hours after the person has enrolled in a group via the course element "Enrolment" with the specified ID. This way each person works on a script, for example, only during a fixed period of time.
+Returns TRUE during the first two hours after the person has enrolled in a group via the course element "Enrollment" with the specified ID. This way each person works on a script, for example, only during a fixed period of time.
 
 **(getInitialCourseLaunchDate(0) >= never) | (getInitialCourseLaunchDate(0) +
 2h > now)**<br>

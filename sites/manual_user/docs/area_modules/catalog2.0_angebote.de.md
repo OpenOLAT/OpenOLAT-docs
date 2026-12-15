@@ -139,7 +139,7 @@ Welche Schritte der Assistent zeigt, hängt von der Angebotsart ab:
 | Zugangscode | zuerst der Schritt "Zugangscode", danach die Formulare |
 | Rechnung | zuerst der Schritt "Buchungsdetails", danach die Formulare |
 
-Im Schritt "Zugangscode" geben Sie den Zugangscode ein, den Sie erhalten haben. Im Schritt "Buchungsdetails" wählen Sie über "Rechnungsadresse auswählen" die Rechnungsadresse, sie ist Pflicht. Die "Bestellnummer (PO-Nummer)" und der "Kommentar" sind freiwillig. Hat das Angebot einen Preis oder eine Stornierungsgebühr, zeigt der Schritt diese Angaben an.
+Im Schritt "Zugangscode" geben Sie den Zugangscode ein, den Sie erhalten haben. Im Schritt "Buchungsdetails" wählen Sie über "Rechnungsadresse auswählen" die Rechnungsadresse, sie ist Pflicht. Die "Bestellnummer (PO-Nummer)" und der "Kommentar" sind freiwillig. Hat das Angebot einen Preis oder eine Stornogebühr, zeigt der Schritt diese Angaben an.
 
 ![Button Rechnungsadresse auswählen für das Pflichtfeld, dazu Bestellnummer, Kommentar und Preis, danach der Schritt des Formulars](assets/catalog20_booking_wizard_invoice_details_v1_de.png){ class="shadow lightbox" title="Schritt Buchungsdetails im Assistenten Buchung auf Rechnung · 2026.10.02" }
 

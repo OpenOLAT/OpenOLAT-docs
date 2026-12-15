@@ -14,13 +14,13 @@ After that, further settings are available there, and the "Events" icon appears 
 ## "Events" in the toolbar {: #toolbar_events}
 
 As a course owner, you create events here and manage the absences. You find largely the same options in the Administration menu of the course:<br>
-`Course > Administration > Events and Absences`
+`Course > Administration > Events and absences`
 
-![The menu entry "Events and Absences" opens the event and absence management for course owners](assets/events_and_absences_adminmenu_v2_en.png){ class="shadow lightbox" title="Menu Administration of a course · 2026.10.09" }
+![The menu entry "Events and absences" opens the event and absence management for course owners](assets/events_and_absences_adminmenu_v2_en.png){ class="shadow lightbox" title="Menu Administration of a course · 2026.10.09" }
 
-As a coach, you open the events only via the "Events" icon in the toolbar; the Administration menu has no entry "Events and Absences". You do not create new events. You see the existing events and, if switched on in the course, record the absences. With "Show only mine" you see only the events where you are entered as teacher.
+As a coach, you open the events only via the "Events" icon in the toolbar; the Administration menu has no entry "Events and absences". You do not create new events. You see the existing events and, if switched on in the course, record the absences. With "Show only mine" you see only the events where you are entered as teacher.
 
-![Coaches reach the events only via the toolbar icon "Events"; for them the Administration menu contains no entry "Events and Absences"](assets/events_and_absences_toolbar_for_coach_v1_en.png){ class="shadow lightbox" title="Course toolbar in the coaches' view" }
+![Coaches reach the events only via the toolbar icon "Events"; for them the Administration menu contains no entry "Events and absences"](assets/events_and_absences_toolbar_for_coach_v1_en.png){ class="shadow lightbox" title="Course toolbar in the coaches' view" }
 
 Participants open their events in the course via the "Events" icon in the toolbar, on site as well as online, for example in a blended learning course.
 
@@ -164,7 +164,7 @@ You also copy or delete a single event via the 3-dot menu at the end of its row.
 ### Copying one or several events [:octicons-tag-16:{ title="from Release 21.1.0 (OO-9744)" }](https://track.frentix.com/issue/OO-9744){:target="_blank"} {: #copy_events}
 
 If the same lesson takes place again, copy the event and then only change the date and time. The copy takes over the other details of the source event. You copy events in the "Events" tab:<br>
-`Course > Administration > Events and Absences > Tab Events`
+`Course > Administration > Events and absences > Tab Events`
 
 **Copying one event:** Select "Copy" in the 3-dot menu of the event. OpenOlat does not create the copy yet, but opens the dialog "Edit event" with all details taken over. Title and reference carry the suffix "(Copy)", date and time are still those of the source event. Adjust the date and time and click "Save". Only then is the new event created; with "Cancel", none is created. The "Copy" button above the list behaves the same way if you have ticked exactly one event.
 
@@ -303,7 +303,7 @@ Units for which the person is marked as authorized. A reason can be specified.
 
 **Dispensed**<br>
 Units for which the person is dispensed. System administrators define in the system administration whether dispensations count as attended, with the option "Count dispensation as attendant":<br>
-`Administration > Modules > Events / Absences > Tab Configuration`
+`Administration > Modules > Events and absences > Tab Configuration`
 
 **Progress**<br>
 The bar shows the attendance graphically. Green stands for attended, orange for authorized, red for absent or not excused, and blue for dispensed units.

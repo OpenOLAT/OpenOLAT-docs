@@ -38,18 +38,18 @@ Welche Angebote stornierbar sind, sehen Sie in der Liste der Angebote unter `Cou
 
 Beim Angebot "Rechnung" legen Sie fest, ob Teilnehmende ihre Buchung stornieren dürfen und ob dafür eine Gebühr anfällt.
 
-![Mit eingeschaltetem "Stornierbar" und den Stornierungsbedingungen "Mit Gebühr" geben Sie die Stornierungsgebühr und die Zahl der Tage vor dem Start an, bis zu der Teilnehmende kostenlos stornieren](../assets/offer_concepts_invoice_cancellation_v1_de.png){ class="shadow lightbox" title="Dialog Rechnung einer Durchführung" }
+![Mit eingeschaltetem "Stornierbar" und den Stornierungsbedingungen "Mit Gebühr" geben Sie die Stornogebühr und die Zahl der Tage vor dem Start an, bis zu der Teilnehmende kostenlos stornieren](../assets/offer_concepts_invoice_cancellation_v1_de.png){ class="shadow lightbox" title="Dialog Rechnung einer Durchführung" }
 
 * **Kostenstelle:** Oberhalb der Stornierungsoptionen ordnen Sie dem Angebot bei Bedarf eine Kostenstelle zu.
 * **Stornierbar:** Mit diesem Schalter bestimmen Sie, ob Teilnehmende ihre Buchung stornieren dürfen. Standardmässig ist er eingeschaltet.
 * **Stornierungsbedingungen:** Ist das Angebot stornierbar, wählen Sie zwischen "Kostenlos" und "Mit Gebühr".
-* **Stornierungsgebühr:** Bei der Auswahl "Mit Gebühr" geben Sie die Höhe der Gebühr an. Mit "Kostenlos stornierbar bis \<Anzahl\> Tage vor Start" definieren Sie zusätzlich eine Frist, bis zu der ohne Gebühr storniert werden kann. Danach stornieren Teilnehmende bis zum Tag vor dem Beginndatum mit Gebühr. Damit die Frist zählt, braucht der Durchführungszeitraum ein "Beginndatum"; fehlt es, warnt das Angebot: "Damit die Frist berücksichtigt werden kann, muss beim Durchführungszeitraum ein Anfangsdatum angegeben werden!"
+* **Stornogebühr:** Bei der Auswahl "Mit Gebühr" geben Sie die Höhe der Gebühr an. Mit "Kostenlos stornierbar bis \<Anzahl\> Tage vor Start" definieren Sie zusätzlich eine Frist, bis zu der ohne Gebühr storniert werden kann. Danach stornieren Teilnehmende bis zum Tag vor dem Beginndatum mit Gebühr. Damit die Frist zählt, braucht der Durchführungszeitraum ein "Beginndatum"; fehlt es, warnt das Angebot: "Damit die Frist berücksichtigt werden kann, muss beim Durchführungszeitraum ein Anfangsdatum angegeben werden!"
 
-Bei einem neuen Angebot übernimmt OpenOlat die Vorgaben des Bezahlungsmoduls Rechnung. Haben Systemadministrator:innen in der System-Administration unter `Administration > Bezahlungsmodule > Rechnung > Konfiguration` eine "Annullierungsgebühr", also eine vorgegebene Stornierungsgebühr, für die Währung hinterlegt, die das Feld "Währung" im neuen Angebot vorschlägt, ist "Mit Gebühr" mit diesem Betrag vorausgewählt, sonst "Kostenlos". Die Zahl der Tage bei "Kostenlos stornierbar bis" füllt OpenOlat ebenfalls aus den Vorgaben vor.
+Bei einem neuen Angebot übernimmt OpenOlat die Vorgaben des Bezahlungsmoduls Rechnung. Haben Systemadministrator:innen in der System-Administration unter `Administration > Bezahlungsmodule > Rechnung > Konfiguration` eine "Annullierungsgebühr", also eine vorgegebene Stornogebühr, für die Währung hinterlegt, die das Feld "Währung" im neuen Angebot vorschlägt, ist "Mit Gebühr" mit diesem Betrag vorausgewählt, sonst "Kostenlos". Die Zahl der Tage bei "Kostenlos stornierbar bis" füllt OpenOlat ebenfalls aus den Vorgaben vor.
 
 Teilnehmende stornieren bis zum Tag vor dem Beginndatum der Durchführung. Ohne Beginndatum im Durchführungszeitraum stornieren sie nicht selbst. Für eine Buchung gelten der Schalter "Stornierbar" und die Stornierungsbedingungen so, wie sie bei der Buchung eingestellt waren; eine spätere Änderung am Angebot betrifft nur neue Buchungen.
 
-Bei "Mit Gebühr" zeigt der Katalog beim Angebot "Kostenlose Stornierung bis zu \<Anzahl\> Tage vor Beginn." oder, ohne Frist, "Nicht kostenlos stornierbar.", und der Dialog der Buchung nennt die Stornierungsgebühr. In der Liste der Angebote zeigt die Zeile "Stornierbar" bei einem stornierbaren Angebot "Kostenlos" oder "Mit Gebühr".
+Bei "Mit Gebühr" zeigt der Katalog beim Angebot "Kostenlose Stornierung bis zu \<Anzahl\> Tage vor Beginn." oder, ohne Frist, "Nicht kostenlos stornierbar.", und der Dialog der Buchung nennt die Stornogebühr. In der Liste der Angebote zeigt die Zeile "Stornierbar" bei einem stornierbaren Angebot "Kostenlos" oder "Mit Gebühr".
 
 ## PayPal Checkout {: #offer_cancellation_paypal}
 

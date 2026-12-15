@@ -5,7 +5,7 @@ When you open an implementation, the "Overview" tab shows you at a glance how th
 The "Overview" tab is the first to open as soon as you open an implementation:<br>
 `Course Planner > Implementations > "your implementation" > Tab "Overview"`
 
-The "Events" widget only appears if the module "Events and absences" is active system-wide, switched on in the system administration under `Administration > Modules > Events / Absences`. When the "Content" and "Catalog" widgets appear is described under [Content widget](#widget_courses) and [Catalog widget](#widget_offers).
+The "Events" widget only appears if the module "Events and absences" is active system-wide, switched on in the system administration under `Administration > Modules > Events and absences`. When the "Content" and "Catalog" widgets appear is described under [Content widget](#widget_courses) and [Catalog widget](#widget_offers).
 
 How an overview page is structured and how you arrange the widgets is described centrally: [Overview pages and widgets >](../../basic_concepts/Dashboard_Concept.md)
 

@@ -1,8 +1,8 @@
-# Kursbaustein "Video Livestream" {: #livestream}
+# Kursbaustein "Video-Livestream" {: #livestream}
 
 ## Steckbrief
 
-Name | Video Livestream
+Name | Video-Livestream
 ---------|----------
 Icon | :o_icon_o_livestream_icon:
 Verfügbar seit | Release 14.0 (OO-4043)
@@ -12,7 +12,7 @@ Bewertbar | nein
 Spezialität / Hinweis |
 
 
-Mit dem Kursbaustein "Video Livestream" zeigen Sie Ihren Teilnehmenden Livestreams direkt im Kurs, zum Beispiel einen Livestream von YouTube. Während eines festgelegten Zeitfensters zeigt der Kursbaustein bis zu zwei Livestreams gleichzeitig, einzeln oder nebeneinander.
+Mit dem Kursbaustein "Video-Livestream" zeigen Sie Ihren Teilnehmenden Livestreams direkt im Kurs, zum Beispiel einen Livestream von YouTube. Während eines festgelegten Zeitfensters zeigt der Kursbaustein bis zu zwei Livestreams gleichzeitig, einzeln oder nebeneinander.
 
 **Anwendungsbeispiele:**
 

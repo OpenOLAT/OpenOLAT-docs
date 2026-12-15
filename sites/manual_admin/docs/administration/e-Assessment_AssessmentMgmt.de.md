@@ -8,7 +8,7 @@ Wer Prüfungen für die ganze Instanz betreut, schaltet hier Prüfungsmodus und 
 
 Die Prüfungsverwaltung umfasst die Konfiguration des **Prüfungsmodus** und die Konfiguration der **Prüfungseinsicht**. Beides kann hier separat aktiviert/deaktiviert werden.
 
-Die übrigen Tabs hängen von diesen beiden Schaltern ab: Der Tab "Prüfungsmodus" erscheint nur bei eingeschaltetem Prüfungsmodus. Die Tabs "Safe Exam Browser Konfiguration" und "Safe Exam Browser Versionen" erscheinen, sobald der Prüfungsmodus oder die Prüfungseinsicht eingeschaltet ist.
+Die übrigen Tabs hängen von diesen beiden Schaltern ab: Der Tab "Prüfungsmodus" erscheint nur bei eingeschaltetem Prüfungsmodus. Die Tabs "Safe-Exam-Browser-Konfiguration" und "Safe-Exam-Browser-Versionen" erscheinen, sobald der Prüfungsmodus oder die Prüfungseinsicht eingeschaltet ist.
 
 ![Schalter Prüfungsmodus einschalten und Prüfungseinsicht einschalten, beide eingeschaltet](assets/e-assessment_mgmt_tab_config_v1_de.png){ class="shadow lightbox" title="Tab Prüfungsverwaltung Konfiguration in der System-Administration" }
 
@@ -30,13 +30,13 @@ Die Suche filtert nach "ID", "Name", "Beginn Datum" und "End Datum". Die Tabelle
 ---
 
 
-## Tab Safe Exam Browser Konfiguration [:octicons-tag-16:{ title="ab Release 20.3 (OO-9159)" }](https://track.frentix.com/issue/OO-9159)  {: #tab_seb}
+## Tab Safe-Exam-Browser-Konfiguration [:octicons-tag-16:{ title="ab Release 20.3 (OO-9159)" }](https://track.frentix.com/issue/OO-9159)  {: #tab_seb}
 
-Verwalten Sie Safe-Exam-Browser Konfigurationsvorlagen, die auf Prüfungsmodi angewendet werden können.
+Verwalten Sie Safe-Exam-Browser-Konfigurationsvorlagen, die auf Prüfungsmodi angewendet werden können.
 
 ![Tab Safe Exam Browser Konfiguration mit den Buttons Vorlage erstellen und SEB-Datei importieren sowie der Vorlagenliste](assets/e-assessment_mgmt_tab_seb_v2_de.png){ class="shadow lightbox" title="Prüfungsverwaltung in der System-Administration · 2026.10.07" }
 
-### Die Vorlagenliste im Tab *Safe Exam Browser Konfiguration*
+### Die Vorlagenliste im Tab *Safe-Exam-Browser-Konfiguration*
 
 Die Vorlagenliste zeigt alle angelegten SEB-Konfigurationsvorlagen mit verschiedenen, über das Zahnradsymbol, persönlich konfigurierbaren Spalten.
 
@@ -98,7 +98,7 @@ Deaktivierte Vorlagen stehen bei der Konfiguration eines Prüfungsmodus nicht me
 ---
 
 
-## Tab Safe Exam Browser Versionen [:octicons-tag-16:{ title="ab Release 20.3.7 (OO-9660)" }](https://track.frentix.com/issue/OO-9660)  {: #tab_seb_versions}
+## Tab Safe-Exam-Browser-Versionen [:octicons-tag-16:{ title="ab Release 20.3.7 (OO-9660)" }](https://track.frentix.com/issue/OO-9660)  {: #tab_seb_versions}
 
 #### Mindest SEB Version erzwingen {: #enforce_min_seb_version }
 

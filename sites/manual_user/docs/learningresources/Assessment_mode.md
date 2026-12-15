@@ -199,7 +199,7 @@ The dialog is shorter than that of a directly created assessment mode and has no
 OpenOlat takes the prep time, the follow-up and the admissible IP addresses from the default values when the event is marked. Where these are located depends on the setting "Override default configuration". It is located in the course settings in the section "Configuration of Event & Absence management in course" under `Course > Administration > Settings > Tab "Execution"`:
 
 - **"Yes"**: The fields "Prep time", "Follow-up" and "Admissible IP addresses" in the same section apply. More on this under [Event can be marked as an exam](Course_Settings_Execution.md#event_as_exam).
-- **"No"**: The defaults of the system administration apply, under `Administration > Modules > Events / Absences`, see [Module Events / Absences](../../manual_admin/administration/Modules_Events_and_Absences.md#event_as_exam).
+- **"No"**: The defaults of the system administration apply, under `Administration > Modules > Events and absences`, see [Module Events and absences](../../manual_admin/administration/Modules_Events_and_Absences.md#event_as_exam).
 
 If you change the default values later, exams already created keep their values.
 

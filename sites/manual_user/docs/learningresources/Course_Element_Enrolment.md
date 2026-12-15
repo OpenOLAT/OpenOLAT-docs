@@ -1,8 +1,8 @@
-# Course Element "Enrolment" {: #enrolment}
+# Course Element "Enrollment" {: #enrolment}
 
 ## Profile
 
-Name | Enrolment
+Name | Enrollment
 ---------|----------
 Icon | :o_icon_o_en_icon:
 Available since | Release 7.1 or earlier
@@ -12,14 +12,14 @@ Assessable | no
 Specialty / Note |
 
 
-With the course element "Enrolment" the participants enrol themselves in one or more groups of the course, for example in an exercise group. You then do not have to distribute the persons to the groups by hand.
+With the course element "Enrollment" the participants enrol themselves in one or more groups of the course, for example in an exercise group. You then do not have to distribute the persons to the groups by hand.
 
 In the tab "Configuration", under "Learning groups", you define between which groups the participants choose:<br>
-`Course > Administration > Course editor > Course element "Enrolment" > Tab "Configuration"`
+`Course > Administration > Course editor > Course element "Enrollment" > Tab "Configuration"`
 
 With "Select" you add existing groups, with "Create" you create new groups directly in the tab. With "Allow custom order" you determine the order in which the participants see the groups; you then set the order with the arrows in the table of the groups. You edit existing and newly created groups in the [member management](../learningresources/Members_management.md).
 
-With "Allow multiple enrolments" you define whether participants may enrol in several groups. Under "Number of groups" you then enter how many.
+With "Allow multiple enrollments" you define whether participants may enrol in several groups. Under "Number of groups" you then enter how many.
 
 With "Delisting permitted" you define whether enrolled participants can delist from a group again. How many places a group has, whether it keeps a waiting list and whether persons move up from the waiting list automatically, you define in the group itself: `Group > Administration > Description`, settings "Maximum number of participants", "Waiting list" and "Moving up automatically".
 
@@ -33,7 +33,7 @@ With "Delisting permitted" you define whether enrolled participants can delist f
 
 ## Participant view
 
-With "Enrol" you become a member of a group. Depending on the configuration, you enrol in only one group or in several groups. After enrolling, you find your groups on the right in the menu "My course".
+With "Enroll" you become a member of a group. Depending on the configuration, you enrol in only one group or in several groups. After enrolling, you find your groups on the right in the menu "My course".
 
 Before enrolling, you take a closer look at each group: the name of the group in the list is a link and opens the visiting card of the group with the "Group information". If the display of members for all users is switched on in the group, the visiting card also shows the entry "Members" with the coaches, participants or the waiting list of the group. If you are already a coach or participant of the group, the link opens the group itself. [:octicons-tag-16:{ title="from Release 9.2 (OO-867)" }](https://track.frentix.com/issue/OO-867)
 

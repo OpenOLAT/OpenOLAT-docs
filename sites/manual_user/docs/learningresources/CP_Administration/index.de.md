@@ -46,7 +46,7 @@ Die Seiten zu den Kurseinstellungen gelten für alle Lernressourcen. Einzelne Fe
 
 ### Tab "Quota" {: #tab_quota}
 
-Bilder, Videos und PDF-Dateien lassen einen CP-Lerninhalt schnell wachsen. Im Tab "Quota" legen Sie fest, wie viel Speicherplatz er höchstens belegen darf: "Quota (KB)" begrenzt den ganzen Lerninhalt, "Upload Limite (KB)" eine einzelne hochgeladene Datei.
+Bilder, Videos und PDF-Dateien lassen einen CP-Lerninhalt schnell wachsen. Im Tab "Quota" legen Sie fest, wie viel Speicherplatz er höchstens belegen darf: "Quota (KB)" begrenzt den ganzen Lerninhalt, "Upload-Limite (KB)" eine einzelne hochgeladene Datei.
 
 Unter den Feldern listet der Tab die systemweiten "Default Quotas" und hebt die Zeile "Lernressourcen" hervor. Dieser Standardwert gilt, solange der CP-Lerninhalt keine eigene Quota hat. Mit "Auf Default Quota zurücksetzen" gilt wieder der Standardwert. Die Standardwerte legen Systemadministrator:innen fest, siehe [Dateien und Ordner](../../../manual_admin/administration/Files_and_Folders.de.md#files_and_folders_quotas).
 

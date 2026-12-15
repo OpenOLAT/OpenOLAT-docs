@@ -37,7 +37,7 @@ When authors submit their questions to the [review process](Question_Bank_Review
 
 With subjects you tag questions (items) by their subject. OpenOlat shows the subjects in a hierarchical structure. In educational organizations, for example, this represents possible courses of study, in the private sector possibly organizational units.
 
-A [taxonomy](../../manual_admin/administration/Modules_Taxonomy.md) is behind the subjects: each subject is a level of this taxonomy. You add new subjects with the button "Create new taxonomy level" or with "Import taxonomy levels". You also edit existing subjects here.
+A [taxonomy](../../manual_admin/administration/Modules_Taxonomy.md) is behind the subjects: each subject is a level of this taxonomy. You add new subjects with the button "Create new taxonomy level" or with "Import taxonomy". You also edit existing subjects here.
 
 A question only enters the review process with a subject. Authors choose it when they create the question, in its metadata or in the dialog with which they start the review process. The question may be reviewed by all persons who have the competence "Teach" or "Manage" in the same subject. You assign these competences to the persons here: select a subject and open the tab "Competences". Through the subject, OpenOlat thus finds the persons who review each question.
 

@@ -51,7 +51,7 @@ You create online-meetings in the course element itself, with the course editor 
 
 ### Tab "Meeting management"
 
-In the tab "Meeting management" the owners and coaches of the course create and configure new online-meetings. Online-meetings that already exist can also be copied or deleted here. The tab is missing as long as no enabled room template is released for their role. System administrators set the release in the room template in the field "Room-template activated for" ([BigBlueButton module](../../../manual_admin/administration/BigBlueButton_module.md#room_config)).
+In the tab "Meeting management" the owners and coaches of the course create and configure new online-meetings. Online-meetings that already exist can also be copied or deleted here. The tab is missing as long as no enabled room template is released for their role. System administrators set the release in the room template in the field "Room template activated for" ([BigBlueButton module](../../../manual_admin/administration/BigBlueButton_module.md#room_config)).
 
 ![Button "Add online-meeting" above the list of online-meetings, each row with start date, end date, room-template and the link "Edit" or "View"](../assets/bigbluebutton_meeting_management_v1_en.png){ class="shadow lightbox" title="Tab Meeting management in the course element BigBlueButton · 2026.11.02" }
 
@@ -82,7 +82,7 @@ The settings in detail:
 * **Welcome message**: The text is displayed in the BigBlueButton room as a welcome message in the chat area for all participants.
 * **Main presenter**: The name of a person can be entered here.
 * **Upload slides**: Upload your slides before the meeting, by drag and drop or by selecting a file. Slides that have already been uploaded can also be deleted here.
-* **Room-template**: Selection of the configured room templates. The room template determines the number of participants and various default settings in the online meeting. The details depend on the configuration of the BigBlueButton server.
+* **Room template**: Selection of the configured room templates. The room template determines the number of participants and various default settings in the online meeting. The details depend on the configuration of the BigBlueButton server.
 * **Preferred server**: Set to "Automatically (best performance)". Only people with the role administrator can choose a specific server.
 * **Allow meeting recording**: yes or no
 * **Publish recording automatically for**: Select the roles to which OpenOlat provides the recording after the meeting: "Owners and coaches", "Course / group participants", "All meeting's attendees (without guests)" and "Guests". If no role is selected, OpenOlat does not publish the recording automatically. It can then be published manually after the meeting.

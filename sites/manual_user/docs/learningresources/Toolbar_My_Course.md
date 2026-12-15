@@ -202,7 +202,7 @@ The dialog names the course concerned under "Course". To complete the withdrawal
 [Terms of Use >](../basic_concepts/Terms_Of_Use.md)<br>
 [General Functions: Info Page >](General_Functions_Infopage.md)<br>
 [Course settings - Tab Share >](Course_Settings_Share/index.md)<br>
-[Course Element "Enrolment" >](Course_Element_Enrolment.md)
+[Course Element "Enrollment" >](Course_Element_Enrolment.md)
 
 **Further reading**<br>
 [Badges >](OpenBadges/index.md)<br>

@@ -138,7 +138,7 @@ Am häufigsten gefragt wird nach den Medien im Media Center. Dort entscheidet ei
 |**Rollen** :octicons-person-24: :octicons-package-24: | Die in der Benutzerverwaltung zugeteilten Rollen und Berechtigungen werden gelöscht. |
 |`Benutzerverwaltung > Passwort` :octicons-person-24: | Das Passwort gelöschter Benutzer:innen wird unwiederbringlich gelöscht.|
 |`Benutzerverwaltung > Authentifizierungen` :octicons-person-24: | Alle Authentifizierungsmöglichkeiten werden gelöscht.|
-|`Benutzerverwaltung > Properties` :octicons-person-24: | Properties werden komplett gelöscht.|
+|`Benutzerverwaltung > Attribute` :octicons-person-24: | Attribute werden komplett gelöscht.|
 |`Benutzerverwaltung > GUI-Einstellungen` :octicons-person-24: | Die GUI-Einstellungen werden komplett gelöscht.|
 |**Buchungsaufträge** :octicons-person-24: :octicons-package-24: :octicons-infinity-24: |Buchungsaufträge bleiben erhalten, auch solche vom Typ "Rechnung". Der Name wird nicht separat im Buchungsauftrag gespeichert, sondern stammt aus dem Profil; nach dem Löschen ist er daher anonymisiert.|
 |**Rechnungsadresse** :octicons-person-24: :octicons-package-24: :octicons-infinity-24: |Um Zahlungen nachvollziehen zu können (z.B. für Steuerbehörden), bleiben die Rechnungsadressen erhalten, samt den Namenszeilen der Adresse.|
@@ -147,7 +147,7 @@ Am häufigsten gefragt wird nach den Medien im Media Center. Dort entscheidet ei
 |**Beziehungen** :octicons-person-24: | Beziehungen zu anderen Benutzer:innen werden nicht aufgelöst. Sie bleiben bestehen und verweisen auf das anonymisierte Konto.|
 |**Zugehörigkeit zu Organisationen** :octicons-person-24: | Die Mitgliedschaft in Organisationen wird gelöscht. |
 |**Quota** :octicons-person-24: | Der persönliche Speicherplatz (Quota) samt zugehöriger Einstellungen wird gelöscht. |
-|**Termine / Absenzen** :octicons-person-24: | Die Anwesenheitskontrollen und die Absenzen der Person werden gelöscht, ebenso ihre Anwesenheitsquote je Kurs.|
+|**Termine und Absenzen** :octicons-person-24: | Die Anwesenheitskontrollen und die Absenzen der Person werden gelöscht, ebenso ihre Anwesenheitsquote je Kurs.|
 |**Kompetenzen** :octicons-person-24: | Kompetenzen werden gelöscht.|
 |**Course-Planner-Rollen** :octicons-person-24: | Die Course-Planner-Rollen werden als Mitgliedschaften mit dem Konto gelöscht. |
 |**Persönlicher Kalender** :octicons-person-24: | Der persönliche Kalender wird gelöscht.|

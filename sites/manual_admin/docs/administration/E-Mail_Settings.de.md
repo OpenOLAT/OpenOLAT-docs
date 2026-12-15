@@ -3,11 +3,11 @@
 In den E-Mail Einstellungen legen Sie fest, ob jedes Konto eine eindeutige E-Mail-Adresse braucht, wohin OpenOlat E-Mails zustellt und wie die E-Mails aussehen. Sie liegen in der System-Administration unter:<br>
 `Administration > Core-Konfiguration > E-Mail`
 
-Die Seite hat zwei Segmente: "Einstellungen" mit den Vorgaben zur E-Mail-Adresse und zum OpenOlat Postfach, und "E-Mail Vorlage" mit dem Aussehen der versendeten E-Mails.
+Die Seite hat zwei Segmente: "Einstellungen" mit den Vorgaben zur E-Mail-Adresse und zum OpenOlat Postfach, und "E-Mail-Vorlage" mit dem Aussehen der versendeten E-Mails.
 
-## E-Mail Adresse [:octicons-tag-16:{ title="ab Release 12.2 (OO-2981)" }](https://track.frentix.com/issue/OO-2981) {: #email_address}
+## E-Mail-Adresse [:octicons-tag-16:{ title="ab Release 12.2 (OO-2981)" }](https://track.frentix.com/issue/OO-2981) {: #email_address}
 
-Im Abschnitt "E-Mail Adresse" definieren Sie, welche Einschränkungen für die E-Mail-Adresse der Benutzer:innen gelten. Unter jeder der beiden Optionen nennt ein Link die Anzahl der Konten ohne E-Mail-Adresse bzw. ohne eindeutige E-Mail-Adresse. Der Link öffnet die Liste dieser Konten in der Benutzerverwaltung. Sind die E-Mail-Adresse oder ihre Eindeutigkeit optional, stehen einige Funktionen von OpenOlat nicht zur Verfügung, zum Beispiel die Selbstregistrierung, Vitero und WebDAV.
+Im Abschnitt "E-Mail-Adresse" definieren Sie, welche Einschränkungen für die E-Mail-Adresse der Benutzer:innen gelten. Unter jeder der beiden Optionen nennt ein Link die Anzahl der Konten ohne E-Mail-Adresse bzw. ohne eindeutige E-Mail-Adresse. Der Link öffnet die Liste dieser Konten in der Benutzerverwaltung. Sind die E-Mail-Adresse oder ihre Eindeutigkeit optional, stehen einige Funktionen von OpenOlat nicht zur Verfügung, zum Beispiel die Selbstregistrierung, Vitero und WebDAV.
 
 ![Unter Obligatorisch und Eindeutig zählt je ein Link die betroffenen Konten und öffnet ihre Liste](assets/e-mail_settings_email_address_v1_de.png){ class="shadow lightbox" title="Abschnitt E-Mail Adresse im Segment Einstellungen · 2026.11.26" }
 
@@ -54,9 +54,9 @@ Unabhängig von beiden Einstellungen leitet jede Person einzelne Nachrichten aus
 Für den Posteingang und den Postausgang legen Sie getrennt fest, was eine Person über die weiteren Empfänger:innen einer E-Mail sieht. In beiden Bereichen stehen dieselben zwei Kontrollkästchen zur Verfügung:
 
   * "Namen der Empfänger anzeigen"
-  * "E-Mail Adressen anzeigen"
+  * "E-Mail-Adressen anzeigen"
 
-## E-Mail Vorlage {: #template}
+## E-Mail-Vorlage {: #template}
 
 OpenOlat versendet für verschiedene Ereignisse E-Mails, und zwar als HTML-Mails mit Formatierung. Mit der E-Mail Vorlage passen Sie das allgemeine Aussehen dieser E-Mails an, etwa an das Erscheinungsbild Ihrer Organisation.
 

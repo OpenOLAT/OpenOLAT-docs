@@ -14,7 +14,7 @@ Im Tab "Anonyme:r Benutzer:in (Gast)" entscheiden Sie, auf welchen Wegen Gäste 
 
 ![Tab Anonyme:r Benutzer:in (Gast): drei Häkchen entscheiden, ob Gäste sich auf der Login-Seite anmelden, Kurslinks öffnen und die Volltextsuche nutzen](assets/login_anonymous_external_user_tab1_v2_de.png){ class="shadow lightbox" title="Tab Anonyme:r Benutzer:in (Gast) im Menü Login · 2026.12.01" }
 
-#### Gastlogin auf Login Seite {: #guest_login}
+#### Gastlogin auf Login-Seite {: #guest_login}
 
 Mit diesem Häkchen zeigt die Login-Seite den Button "Gastzugang". Darüber melden sich Gäste ohne Konto an.
 

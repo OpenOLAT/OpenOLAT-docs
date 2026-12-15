@@ -1,6 +1,6 @@
 # Module Course elements {: #course_elements}
 
-For the course elements "Task", "Grouptask", "Participant Folder", "Test" and "Survey", you define here the values with which they start when authors newly insert them into a course. This way authors do not have to set the settings that are usual in your organisation in each course element themselves. Existing course elements keep their values.
+For the course elements "Task", "Group task", "Participant folder", "Test" and "Survey", you define here the values with which they start when authors newly insert them into a course. This way authors do not have to set the settings that are usual in your organisation in each course element themselves. Existing course elements keep their values.
 
 The list in the system administration under `Administration > Modules > Course elements` shows the course elements with their functional group. The column "Enabled" only shows whether a course element is switched on. If a course element has adjustable defaults, the column "Info" opens its manual page, and the column "Settings" contains the link "Edit". In each set of defaults, "Reset all values to default" restores the values set by default.
 
@@ -9,19 +9,19 @@ The list in the system administration under `Administration > Modules > Course e
 Name | Course elements
 ---------|----------
 Available since | Release 18.2 (OO-7031)
-Controls | Start values of new course elements "Task", "Grouptask", "Participant Folder", "Test" and "Survey", for example in the tab "Workflow" when [setting up a task](../../manual_user/learningresources/Course_Element_Task/Task_Setup.md#workflow)
+Controls | Start values of new course elements "Task", "Group task", "Participant folder", "Test" and "Survey", for example in the tab "Workflow" when [setting up a task](../../manual_user/learningresources/Course_Element_Task/Task_Setup.md#workflow)
 
-## Course elements "Task" and "Grouptask" {: #course_element_task}
+## Course elements "Task" and "Group task" {: #course_element_task}
 
-Whoever inserts a new course element "Task" or "Grouptask" finds the values you define here in the tab "Workflow". The group task has no row of its own in the list, it takes over the defaults of the task. You open the defaults in the row "Task" with "Edit".
+Whoever inserts a new course element "Task" or "Group task" finds the values you define here in the tab "Workflow". The group task has no row of its own in the list, it takes over the defaults of the task. You open the defaults in the row "Task" with "Edit".
 
 Under "Workflow steps" you use "Obligation" to define whether the course element is "mandatory" or "optional". The tab "Workflow" shows the field "Obligation" only in conventional courses. Below, you switch on the steps of the workflow: "Task assignment", "Submission", "Return and feedback", "Revision", "Sample solution" and "Grading". "Revision" is only available if "Return and feedback" is switched on. At least one step must be switched on. Under "Documents configuration" you define whether "Coaches can add and edit documents" applies. Under "Coaching" you switch on "Assignment coaches/participants" with "Activate assignment". This default only takes effect in the task.
 
 By default, "Obligation" is set to "mandatory", and all steps are switched on. The two options for coaches are switched off. The page [Set up a task, tab "Workflow"](../../manual_user/learningresources/Course_Element_Task/Task_Setup.md#workflow) describes the settings in detail.
 
-## Course element "Participant Folder" {: #course_element_participant_folder}
+## Course element "Participant folder" {: #course_element_participant_folder}
 
-Whoever inserts a new course element "Participant Folder" finds the values you define here in the tab "Folder settings". You open the defaults in the row "Participant Folder" with "Edit".
+Whoever inserts a new course element "Participant folder" finds the values you define here in the tab "Folder settings". You open the defaults in the row "Participant folder" with "Edit".
 
 Under "Drop Box and Return Box configuration" you find "Enable Coach Return Box", "Enable Participant Drop Box", "Enable overwrite/delete of uploaded documents" and "Limit number of uploadable documents" with the number in the field "Limit". At least one of the two boxes must be switched on.
 

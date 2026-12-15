@@ -69,7 +69,7 @@ You can also select accounts and delete them via the link "Delete user":<br>
 **Step 2:**<br>
 Candidates for deletion are pre-sorted into 3 tabs. They show the accounts before the deactivation, after the deactivation and before the deletion:
 
-**Tab "Accounts without activity":** Users who have not logged in for a configured number of days and whose account is not inactive yet. System administrators set the number of days in the system administration in the field "Num. of days before deactivation": `Administration > Life cycles > User`. If the toggle "Deactivate accounts after inactivity" is switched off there, the accounts appear as soon as this number of days has passed. If it is switched on, they already appear at the start of the reaction time. The reaction time is the time between the warning by email and the deactivation. How many days before the deactivation the warning comes is set in the field "Num. of days before mail notification".
+**Tab "Accounts without activity":** Users who have not logged in for a configured number of days and whose account is not inactive yet. System administrators set the number of days in the system administration in the field "Num. of days before deactivation": `Administration > Lifecycles > User`. If the toggle "Deactivate accounts after inactivity" is switched off there, the accounts appear as soon as this number of days has passed. If it is switched on, they already appear at the start of the reaction time. The reaction time is the time between the warning by email and the deactivation. How many days before the deactivation the warning comes is set in the field "Num. of days before mail notification".
 
 **Tab "Deactivated accounts":** Users whose account was deactivated automatically or manually and therefore has the status "Inactive".
 
@@ -83,7 +83,7 @@ On all three tabs, the filter "Inactivation" narrows the list by period. When yo
 * "Inactive since the last" shows accounts that were deactivated within the selected period.
 
 !!! info "Configuration of the automatic user lifecycle"
-    The automatic user lifecycle runs in two steps: deactivation and deletion. Independently of this, the account expiration deactivates an account on its stored expiry date. The applicable deadlines and notifications are configured in the system administration: `Administration > Life cycles > User`<br>
+    The automatic user lifecycle runs in two steps: deactivation and deletion. Independently of this, the account expiration deactivates an account on its stored expiry date. The applicable deadlines and notifications are configured in the system administration: `Administration > Lifecycles > User`<br>
     [Details on the automatic user lifecycle](../administration/Life_cycles_-_Administration/Account_Lifecycle.md)
 
 ![Marked tabs Accounts without activity, Deactivated accounts and Ready to delete, below them the opened filter Inactivation with Apply](assets/delete_user_var2_step2_v2_en.png){ class="shadow lightbox" title="View Delete user in the user search · 2026.12.08" }
@@ -147,7 +147,7 @@ The most frequent question concerns the media items in the Media Center. There, 
 |**Relationships** :octicons-person-24: | Relationships to other users are not dissolved. They remain and refer to the anonymised account.|
 |**Organisational membership** :octicons-person-24: | Membership in organisations is deleted. |
 |**Quota** :octicons-person-24: | The personal storage space (quota) and its associated settings are deleted. |
-|**Events / Absences** :octicons-person-24: | The attendance records and the absences of the person are deleted, as well as their attendance rate per course.|
+|**Events and absences** :octicons-person-24: | The attendance records and the absences of the person are deleted, as well as their attendance rate per course.|
 |**Competences** :octicons-person-24: | Competences are deleted.|
 |**Course Planner roles** :octicons-person-24: | The Course Planner roles are deleted together with the account, as they are memberships. |
 |**Personal calendar** :octicons-person-24: | The personal calendar is deleted.|

@@ -37,12 +37,12 @@ Für alle, die mit Ordnern arbeiten, ändert das Häkchen den Klick auf den Date
 **SameSite cookie**: Bestimmt, bei welchen Aufrufen von anderen Webseiten das Sitzungscookie mitgesendet wird. Zur Wahl stehen `Strict`, `Lax` und `None`, wobei `Strict` die restriktivste Einstellung ist.
 
 
-### SSRF Mitigation [:octicons-tag-16:{ title="ab Release 21.1 (OO-9310)" }](https://track.frentix.com/issue/OO-9310) {: #ssrf}
+### SSRF-Mitigation [:octicons-tag-16:{ title="ab Release 21.1 (OO-9310)" }](https://track.frentix.com/issue/OO-9310) {: #ssrf}
 
 !!! info "frentix-Kund:innen"
     Ausnahmen vom Schutz für einzelne IP-Adressen, Adressbereiche und Hostnamen sind Teil der Serverkonfiguration. Die Serverkonfiguration ist die Konfigurationsdatei der Installation. Diese Datei pflegt die Stelle, die OpenOlat betreibt. Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Änderung.
 
-An mehreren Stellen tragen Personen in OpenOlat eine Internetadresse ein, die danach der Server selbst abruft, etwa beim Import eines Kalenders via URL oder beim Einbinden eines externen Blogs. Die Checkbox "SSRF Mitigation" (Server-Side Request Forgery) verhindert, dass jemand über eine solche Adresse den Server dazu bringt, Dienste im internen Netz Ihrer Organisation abzurufen, die von aussen nicht erreichbar sind. Über der Checkbox steht der Hinweis "Lokale Adressen sind in Kalender-URLs, externen Seiten, LTI, Badges… nicht erlaubt." Sie finden die Checkbox im Tab "Konfiguration" in einem eigenen Abschnitt, unter "SameSite cookie" und über "Content Security Policy (CSP)":<br>
+An mehreren Stellen tragen Personen in OpenOlat eine Internetadresse ein, die danach der Server selbst abruft, etwa beim Import eines Kalenders via URL oder beim Einbinden eines externen Blogs. Die Checkbox "SSRF-Mitigation" (Server-Side Request Forgery) verhindert, dass jemand über eine solche Adresse den Server dazu bringt, Dienste im internen Netz Ihrer Organisation abzurufen, die von aussen nicht erreichbar sind. Über der Checkbox steht der Hinweis "Lokale Adressen sind in Kalender-URLs, externen Seiten, LTI, Badges… nicht erlaubt." Sie finden die Checkbox im Tab "Konfiguration" in einem eigenen Abschnitt, unter "SameSite cookie" und über "Content Security Policy (CSP)":<br>
 `Administration > Login > Sicherheit > Tab "Konfiguration"`
 
 **Eingeschaltet**: OpenOlat löst jede eingegebene Adresse auf und ruft nur Adressen im öffentlichen Internet ab. Adressen des Servers selbst (Loopback), lokale und private Netzbereiche sowie ihre IPv6-Entsprechungen weist OpenOlat ab. Die Prüfung gilt für jede Weiterleitung, nicht nur für den ersten Aufruf. Zugelassen sind nur die Protokolle HTTP und HTTPS.
@@ -50,7 +50,7 @@ An mehreren Stellen tragen Personen in OpenOlat eine Internetadresse ein, die da
 **Ausgeschaltet**: OpenOlat ruft jede eingegebene Adresse ab, auch eine Adresse im internen Netz.
 
 !!! warning "Standardwert nach Neuinstallation und Update"
-    Bei einer Neuinstallation ist "SSRF Mitigation" eingeschaltet. Bei einer bestehenden Instanz schaltet das Update auf Release 21.1.0 den Schutz aus, damit eingerichtete Kalender und Feeds aus dem internen Netz weiter funktionieren. Ausgenommen sind Instanzen, deren Serverkonfiguration den Wert ausdrücklich festlegt. Prüfen Sie nach dem Update, ob die Checkbox gewählt ist, und schalten Sie den Schutz bei Bedarf ein.
+    Bei einer Neuinstallation ist "SSRF-Mitigation" eingeschaltet. Bei einer bestehenden Instanz schaltet das Update auf Release 21.1.0 den Schutz aus, damit eingerichtete Kalender und Feeds aus dem internen Netz weiter funktionieren. Ausgenommen sind Instanzen, deren Serverkonfiguration den Wert ausdrücklich festlegt. Prüfen Sie nach dem Update, ob die Checkbox gewählt ist, und schalten Sie den Schutz bei Bedarf ein.
 
 Der Schutz prüft die Adressen, die Personen selbst eingeben:
 

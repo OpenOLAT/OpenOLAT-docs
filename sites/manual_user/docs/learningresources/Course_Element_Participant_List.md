@@ -24,7 +24,7 @@ For coaches and participants, you also choose who exactly appears in the list:
 - "All coaches of the course" or "All participants of the course": the members of the course, including those from the Course Planner, but not the members of the groups
 - "All coaches of the selected groups" or "All participants of the selected groups": only the members of the groups you select, individually or via a learning area that combines several groups
 
-If the course is integrated in the Course Planner, the option "All coaches of the selected product" or "All participants of the selected product" is also available.
+If the course is integrated in the Course Planner, the option "All coaches of the selected element" or "All participants of the selected element" is also available.
 
 ![Checkboxes for three roles define who appears in the list; below, unlock the e-mail and download function](assets/course_element_participant_list_configuration_v1_en.png){ class="shadow lightbox" title="Configuration of the course element Participant list in the course editor · 2026.11.03" }
 

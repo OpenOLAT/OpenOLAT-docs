@@ -36,7 +36,7 @@ If the responsibility for several learning resources changes, for example when a
 
 If several learning resources belong together, for example the courses of a continuing education series, you standardize their metadata and settings in one pass instead of editing each learning resource individually. After clicking "Metadata and settings", the wizard "Change settings" opens. It only changes the selected learning resources for which you are owner, learning resource manager or administrator.
 
-In the first step "Sections", you select what you want to edit. The wizard then only guides you through the selected sections and ends with the step "Overview", which lists the planned changes. In "Metadata", "Info", "Authors rights", "Execution" and "Toolbar", OpenOlat only applies the fields for which you tick the checkbox "Change". If you leave a ticked field empty in "Metadata", "Info" or "Execution", the existing data is deleted.
+In the first step "Sections", you select what you want to edit. The wizard then only guides you through the selected sections and ends with the step "Overview", which lists the planned changes. In "Metadata", "Info", "Author rights", "Execution" and "Toolbar", OpenOlat only applies the fields for which you tick the checkbox "Change". If you leave a ticked field empty in "Metadata", "Info" or "Execution", the existing data is deleted.
 
 The sections in the order of the wizard:
 
@@ -45,7 +45,7 @@ The sections in the order of the wizard:
 * "Subjects": add or remove subjects. When the catalog is enabled, the section is called "Subjects / Catalog".
 * "Execution": set "Execution period" and "Location" uniformly. For the execution period, "Anytime", "Time period", "Begin and end date" and "One-day" are available; what the options do is described in the [course settings](../learningresources/Course_Settings_Execution.md#execution_period). With "One-day", you enter a day in the field "Date", and the "Overview" then shows "Execution period: One-day:" with this date. [:octicons-tag-16:{ title="from Release 21.1.0 (OO-9807)" }](https://track.frentix.com/issue/OO-9807){:target="_blank"}
 * "Administrative access": add or remove organisations, see [Section "Administrative access"](#bulk_administrative_access).
-* "Authors rights": add or remove the rights "embed" ("Reference"), "copy" and "export content" ("Download") for all other authors.
+* "Author rights": add or remove the rights "embed" ("Embed"), "copy" and "export content" ("Export content") for all other authors.
 * "Toolbar": switch tools of the toolbar on or off.
 
 The wizard only offers "Execution" and "Toolbar" if at least one course is selected, and only applies the changes to courses.

@@ -57,7 +57,7 @@ For more information, see the page [Access configuration](../Access_configuratio
 
 ### 5. Run and assess the course {: #stage5}
 
-While the course is running, you assess the participants in the assessment tool and give them feedback: `Course > Administration > Assessment tool`. In addition, you coach the course, for example with posts in the forum. You manage the events and absences of the participants in the same menu under "Events and Absences". The menu shows this entry as soon as you have switched on the "Event & absence management" in the course:<br>
+While the course is running, you assess the participants in the assessment tool and give them feedback: `Course > Administration > Assessment tool`. In addition, you coach the course, for example with posts in the forum. You manage the events and absences of the participants in the same menu under "Events and absences". The menu shows this entry as soon as you have switched on the "Event & absence management" in the course:<br>
 `Course > Administration > Settings > Tab "Execution"`
 
 ![Entry Assessment tool below Course editor and Files, further down Events and Absences](../assets/course_assessment_tool_v1_en.png){ class="shadow lightbox" title="Administration menu in the course toolbar · 2026.11.18" }
@@ -140,14 +140,14 @@ If you no longer need the membership, remove yourself again in the members manag
 
 
 <details>
-    <summary>Special case: Behaviour when enrolling in a group (course element "Enrolment")</summary>
+    <summary>Special case: Behaviour when enrolling in a group (course element "Enrollment")</summary>
 
     <b>Situation:</b> <br>
-    - Your course contains the course element "Enrolment". As owner, you switch to the participant view via the "Role" menu. Below the toolbar, the note "You are in the participant view. Activities in the course elements are saved." then appears with the button "Leave participant view".<br>
-    - You enrol in a group in the course element "Enrolment" and thereby take a place in the group.<br>
+    - Your course contains the course element "Enrollment". As owner, you switch to the participant view via the "Role" menu. Below the toolbar, the note "You are in the participant view. Activities in the course elements are saved." then appears with the button "Leave participant view".<br>
+    - You enrol in a group in the course element "Enrollment" and thereby take a place in the group.<br>
     <b>-></b> OpenOlat immediately switches to the "Owner" role, and the note disappears (explanation below). The "Role" menu now shows the role "Participant" instead of the participant view. If you switch to this role, no note appears, because you are now actually a participant of the course.<br>
     - If you call up the course again, nothing changes: OpenOlat opens it in the "Owner" role, and the participant view is missing from the "Role" menu.<br>
-    - The participant view is only available again when you are no longer a member of the group and call up the course again. You leave the group in the course element "Enrolment" with "Delist", provided that the checkbox "Delisting permitted" is selected: <code>Course > Administration > Course editor > Course element "Enrolment" > Tab "Configuration"</code><br>
+    - The participant view is only available again when you are no longer a member of the group and call up the course again. You leave the group in the course element "Enrollment" with "Delist", provided that the checkbox "Delisting permitted" is selected: <code>Course > Administration > Course editor > Course element "Enrollment" > Tab "Configuration"</code><br>
     Otherwise, you remove your membership in the group in the members management of the course: <code>Course > Administration > Members management</code><br>
     If the number of participants of a group is limited and the group is full, further persons enter themselves on its waiting list, provided that the group offers a waiting list. Whether someone then moves up from the waiting list is defined by the group itself, with the options "Waiting list" and "Moving up automatically": <code>Course > Administration > Members management > Groups > "Group name" > Administration > Tab "Description"</code><br>
     In the table of groups, the link "Edit" in the row of the group opens the tab "Description" directly.
@@ -162,7 +162,7 @@ If you no longer need the membership, remove yourself again in the members manag
 **Further reading**<br>
 [Learning path course - Overview >](../Learning_path_course/index.md)<br>
 [Members management >](../Members_management.md)<br>
-[Course Element "Enrolment" >](../Course_Element_Enrolment.md)<br>
+[Course Element "Enrollment" >](../Course_Element_Enrolment.md)<br>
 [Course Administration: Overview >](../Administration/index.md)
 
 [To the top of the page ^](#general_information)

@@ -91,11 +91,11 @@ Required field. The largest number of characters a password may have.
 
 #### Letters {: #letters}
 
-Defines how many letters a password must contain: "Permitted", "At least 1", "At least 2", "At least 3" or "Forbidden". With "Separat definition of uppercase and lowercase letters", the fields "Uppercase letters" and "Lowercase letters" appear with the same values.
+Defines how many letters a password must contain: "Permitted", "At least 1", "At least 2", "At least 3" or "Forbidden". With "Separate definition of uppercase and lowercase letters", the fields "Uppercase letters" and "Lowercase letters" appear with the same values.
 
 #### Digits and special signs {: #digits_and_special_signs}
 
-Defines how many digits or special signs a password must contain, with the same values as for "Letters". With "Separat definition of digits and special signs", the fields "Digits" and "Special signs" appear.
+Defines how many digits or special signs a password must contain, with the same values as for "Letters". With "Separate definition of digits and special signs", the fields "Digits" and "Special signs" appear.
 
 #### Forbidden values {: #forbidden_values}
 

@@ -18,9 +18,9 @@
 
     * Experience as administrator and/or system administrator
 
-OpenOlat knows four life cycles. System administrators set up three of them in the system administration under `Administration > Life cycles`:
+OpenOlat knows four life cycles. System administrators set up three of them in the system administration under `Administration > Lifecycles`:
 
-* **Group life cycle**
+* **Group lifecycle**
 * **Course life cycle**
 * **Automatic user lifecycle**
 
@@ -59,11 +59,11 @@ When a group is permanently deleted, it is completely removed.
 ### General activation and setting {: #lifecycle_activation}
 
 System administrators activate the life cycles and define which notifications and steps OpenOlat carries out automatically. You find the settings in the system administration under:<br>
-`Administration > Life cycles`
+`Administration > Lifecycles`
 
 These presets apply to the whole system. Group coaches exclude individual groups with "Exclude from the automatic methods" under `Group > Administration > Group Life Cycle`, and the status "Active and not deletable" protects individual accounts from deletion.
 
-The image shows as an example the area "Account expiration" on the page `Administration > Life cycles > User`.
+The image shows as an example the area "Account expiration" on the page `Administration > Lifecycles > User`.
 
 ![Marked area Account expiration with explanatory text and daily run time, below it the Yes/No choice for the notification](assets/lifecycle_user_admin_v2_en.png){ class="shadow lightbox" title="Area Account expiration on the page User" }
 
@@ -72,7 +72,7 @@ The image shows as an example the area "Account expiration" on the page `Adminis
 ---
 
 
-### Group life cycle [:octicons-tag-16:{ title="from Release 16.1 (OO-5190)" }](https://track.frentix.com/issue/OO-5190) {: #group_lifestyle}
+### Group lifecycle [:octicons-tag-16:{ title="from Release 16.1 (OO-5190)" }](https://track.frentix.com/issue/OO-5190) {: #group_lifestyle}
 
 Group managers manage the group life cycle based on the default settings in the system administration, under:<br>
 `Groups > Tab "Group management"`
@@ -89,7 +89,7 @@ Under `Groups > Tab "Group management"`, click on the big arrows with the descri
 <br>
 
 * In the second step, the arrow "II. Inactive groups", you will find all already inactive groups listed.
-* You activate inactive groups again here with "Reactivate", no matter whether OpenOlat or a person inactivated them. Coaches also reactivate their group themselves, in the tab "Group life cycle" in the administration of the group.
+* You activate inactive groups again here with "Reactivate", no matter whether OpenOlat or a person inactivated them. Coaches also reactivate their group themselves, in the tab "Group lifecycle" in the administration of the group.
 
 ![Second arrow Inactive groups active, the list shows Inactivated on and Deletion date, the button Reactivate is on the right](assets/lifecycle_groups_inactive_v1_en.png){ class="shadow lightbox" title="Step Inactive groups in the tab Group management" }
 
@@ -109,7 +109,7 @@ Under `Groups > Tab "Group management"`, click on the big arrows with the descri
 
 Anyone who has access to the authoring area can use the course life cycle.
 
-The basis is the default settings in the system administration under `Administration > Life cycles > Courses`:
+The basis is the default settings in the system administration under `Administration > Lifecycles > Courses`:
 
 ![The three steps Finished, Delete (Trash) and Delete permanently with period and unit, below them the enforced notification of the owners](assets/lifecycle_course_admin_v1_en.png){ class="shadow lightbox" title="Page Courses in the system administration" }
 
@@ -157,7 +157,7 @@ How far a single account has progressed through these steps is shown in the "Acc
 !!! info "Configuration in the system administration"
 
     The email notifications for all three steps as well as the periods and the automation of deactivation and deletion are configured in the system administration under:<br>
-    `Administration > Life cycles > User`<br>
+    `Administration > Lifecycles > User`<br>
     [Details about the automatic user lifecycle](../../manual_admin/administration/Life_cycles_-_Administration/Account_Lifecycle.md)
 
 [To the top of the page ^](#lifecycles)
@@ -167,7 +167,7 @@ How far a single account has progressed through these steps is shown in the "Acc
 
 ### Implementation life cycle [:octicons-tag-16:{ title="from Release 20.0 (OO-8092)" }](https://track.frentix.com/issue/OO-8092) {: #implementation_lifecycle}
 
-Anyone who plans implementations in the Course Planner wants an implementation to start and finish at the right time without setting every status change by hand. For this, an implementation passes through the status values "Preparation", "Provisional" and "Confirmed" to "Finished" or "Cancelled". For its elements, for example semesters or modules, the status "Active" is available instead of "Provisional" and "Confirmed". If you change the status of an implementation, you can change the contained elements in the same step. "Confirmed" then becomes "Active" for the elements. Both sequences together are the implementation life cycle. Unlike the other three life cycles, it does not delete anything, and it is not in the system administration under `Administration > Life cycles`.
+Anyone who plans implementations in the Course Planner wants an implementation to start and finish at the right time without setting every status change by hand. For this, an implementation passes through the status values "Preparation", "Provisional" and "Confirmed" to "Finished" or "Cancelled". For its elements, for example semesters or modules, the status "Active" is available instead of "Provisional" and "Confirmed". If you change the status of an implementation, you can change the contained elements in the same step. "Confirmed" then becomes "Active" for the elements. Both sequences together are the implementation life cycle. Unlike the other three life cycles, it does not delete anything, and it is not in the system administration under `Administration > Lifecycles`.
 
 You can set the status values manually or via the automation. Time-controlled rules of the automation refer to the begin or the end of the execution period, other rules take effect on a status change. System administrators store the rules per element type in the system administration under:<br>
 `Administration > Modules > Course Planner > Tab Element types` [:octicons-tag-16:{ title="from Release 21.0 (OO-9452)" }](https://track.frentix.com/issue/OO-9452)
@@ -209,21 +209,21 @@ For accounts, the first step is called deactivation. In addition, accounts have 
 
 ## Checklist {: #checklist}
 
-**Group life cycle**
+**Group lifecycle**
 
-- [x] By system administrators: general activation and configuration in the system administration under `Administration > Life cycles > Groups`
+- [x] By system administrators: general activation and configuration in the system administration under `Administration > Lifecycles > Groups`
 - [x] By group managers: inactivate, reactivate, delete and restore groups under `Groups > Tab "Group management"`
 - [x] Configure the notification of the affected persons
 
 **Course life cycle**
 
-- [x] By system administrators: general activation and configuration in the system administration under `Administration > Life cycles > Courses`
+- [x] By system administrators: general activation and configuration in the system administration under `Administration > Lifecycles > Courses`
 - [x] By administrators and learning resource managers: mark courses under `Authoring > Tab "Deleted"` and delete them permanently
 - [x] Enforce the notification of the owners when someone finishes or deletes a course by hand
 
 **Automatic user lifecycle**
 
-- [x] By system administrators: general activation and configuration in the system administration under `Administration > Life cycles > User`
+- [x] By system administrators: general activation and configuration in the system administration under `Administration > Lifecycles > User`
 - [x] By anyone who has access to the user management: find accounts without a login under `User management > Delete user > Tab "Accounts without activity"`, deactivate them manually under `User management > "Account of the person" > Tab "Account"`, delete them manually under `User management > Delete user`
 - [x] Configure the notification of the affected persons
 

@@ -1,16 +1,16 @@
-# Module Events / Absences {: #module_events_and_absences}
+# Module Events and absences {: #module_events_and_absences}
 
 !!! info "frentix customers"
     For frentix customers, their customer advisor at frentix takes care of the activation.
 
-With the module "Events / Absences", courses record their events as well as the attendance and the absences of the participants. After a new installation, the module is switched off; it can be used as soon as it is activated in the system administration. System administrators find the configuration under:<br>
-`Administration > Modules > Events / Absences`
+With the module "Events and absences", courses record their events as well as the attendance and the absences of the participants. After a new installation, the module is switched off; it can be used as soon as it is activated in the system administration. System administrators find the configuration under:<br>
+`Administration > Modules > Events and absences`
 
 After activation, additional settings for the system-wide configuration are available. If your OpenOlat is not operated by frentix, system administrators switch the module on there themselves.
 
 ## Profile
 
-Name | Events / Absences
+Name | Events and absences
 ---------|----------
 Available since | Release 12.0 (OO-2636)
 Default setting | disabled

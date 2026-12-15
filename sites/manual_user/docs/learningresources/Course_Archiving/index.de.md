@@ -204,7 +204,7 @@ Es werden alle [Wikis](../Course_Element_Wiki.de.md) des Kurses aufgelistet. Die
 
 Beim Wiki werden alle Seiten und alle hochgeladenen Dateien in eine ZIP-Datei verpackt.
 
-### SCORM Resultate
+### SCORM-Resultate
 
 Es werden alle [SCORM](../Course_Element_SCORM_Learning_Content.de.md) Kursbausteine des Kurses aufgelistet. Die gewünschten zu archivierenden SCORM Kursbausteine können ausgewählt und die Ergebnisse als ZIP-Datei gespeichert werden.
 

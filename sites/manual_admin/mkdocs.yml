@@ -46,7 +46,7 @@ nav:
       - Privacy: "administration/Modules_Privacy.md"
       - Bookings: "administration/Modules_Bookings.md"
       - Groups: "administration/Modules_Groups.md"
-      - Events / Absences: "administration/Modules_Events_and_Absences.md"
+      - Events and absences: "administration/Modules_Events_and_Absences.md"
       - Library: "administration/Modules_Library.md"
       - Forum: "administration/Modules_Forum.md"
       - Course: "administration/Modules_Course.md"
@@ -62,7 +62,7 @@ nav:
       - Projects: "administration/Modules_Projects.md"
       - Quality management: "administration/Modules_Quality_Management.md"
       - SEO / OAI-PMH metadata: "administration/Modules_OAI.md"
-    - Life cycles:
+    - Lifecycles:
       - "administration/Life_cycles_-_Administration/index.md"
       - Groups: "administration/Automatic_Group_Lifecycle.md"
       - Courses: "administration/Automatic_Course_Lifecycle.md"

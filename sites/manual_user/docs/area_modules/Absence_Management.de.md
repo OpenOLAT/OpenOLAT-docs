@@ -53,7 +53,7 @@ Die in der Hauptnavigation angezeigte und nachstehend beschriebene Absenzenverwa
 ## Aktivierung des Moduls "Termine und Absenzen" {: #activation}
 
 Wie alle Module schalten Systemadministrator:innen auch dieses Modul ein. Damit die Absenzenverwaltung in der Hauptnavigation verfügbar ist, muss das Modul "Termine und Absenzen" in der System-Administration eingeschaltet sein:<br>
-`Administration > Module > Termine / Absenzen`<br>
+`Administration > Module > Termine und Absenzen`<br>
 Mehr dazu finden Sie unter [Modul Termine / Absenzen](../../manual_admin/administration/Modules_Events_and_Absences.de.md).
 
 In einem bestimmten Kurs schaltet OpenOlat die Termin- und Absenzenverwaltung selbst ein, sobald für den Kurs ein Termin mit "Termin hinzufügen" erstellt wird, zum Beispiel im Course Planner. Von Hand ein- und ausschalten und für den Kurs konfigurieren können Kursbesitzer:innen sie in der Kurs-Administration:<br>
@@ -86,7 +86,7 @@ Nach dem Aufruf der Absenzenverwaltung werden Ihnen die Hauptfunktionen als Tabs
 
 Im Cockpit werden in zwei untereinanderliegenden Abschnitten die **Absenzen** und die **Meldungen** eines Tages angezeigt. Standardmässig wird der aktuelle Tag angezeigt, es kann jedoch rechts oben ein beliebiger anderer Tag gewählt werden.
 
-In beiden Abschnitten wählen Sie unter "Anzeige", ob die Liste alle Einträge zeigt ("Alle") oder nur die unentschuldigten ("Unentschuldigt"). Diesen Umschalter gibt es, wenn in der System-Administration die Option [Entschuldigte Absenzen](../../manual_admin/administration/Modules_Events_and_Absences.de.md#authorized_absences) eingeschaltet ist: `Administration > Module > Termine / Absenzen`, Tab "Konfiguration". Das gilt auch für die Tabs Absenzen und Meldungen.
+In beiden Abschnitten wählen Sie unter "Anzeige", ob die Liste alle Einträge zeigt ("Alle") oder nur die unentschuldigten ("Unentschuldigt"). Diesen Umschalter gibt es, wenn in der System-Administration die Option [Entschuldigte Absenzen](../../manual_admin/administration/Modules_Events_and_Absences.de.md#authorized_absences) eingeschaltet ist: `Administration > Module > Termine und Absenzen`, Tab "Konfiguration". Das gilt auch für die Tabs Absenzen und Meldungen.
 
 ![Tagesübersicht mit zwei Absenzen und leerem Abschnitt Meldungen, je mit dem Umschalter Anzeige, rechts oben die Datumswahl](assets/absence_mgmt_cockpit1_v1_de.png){ class="shadow lightbox" title="Tab Cockpit der Absenzenverwaltung" }
 
@@ -136,7 +136,7 @@ Mit dem Suchfeld können Sie nach Benutzer:innen, Dozent:innen, Kurstiteln und T
 
 ![Rekursliste mit dem Statusfilter Pendent, Abgelehnt und Angenommen und einem angenommenen Rekurs](assets/absence_mgmt_appeals1_v1_de.png){ class="shadow lightbox" title="Tab Rekurse der Absenzenverwaltung" }
 
-Ein Rekurs muss innerhalb der vorgegebenen **Rekursfrist** erfolgen. Die Rekursfrist legen Systemadministrator:innen systemweit in der System-Administration fest: `Administration > Module > Termine / Absenzen`, Tab "Konfiguration".
+Ein Rekurs muss innerhalb der vorgegebenen **Rekursfrist** erfolgen. Die Rekursfrist legen Systemadministrator:innen systemweit in der System-Administration fest: `Administration > Module > Termine und Absenzen`, Tab "Konfiguration".
 
 Mit dem Suchfeld können Sie nach Benutzer:innen, Dozent:innen und Terminen suchen. Der Filter **Status** zeigt die Rekurse nach ihrem Stand: pendent, abgelehnt oder angenommen. Mit **Datum** grenzen Sie den Zeitraum ein.
 

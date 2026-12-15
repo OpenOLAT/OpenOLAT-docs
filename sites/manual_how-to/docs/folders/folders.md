@@ -35,7 +35,7 @@ At the end of this article you will find [decision aids](#decision_aid) and poss
 Each folder type belongs to a context:
 
 - **Personal:** Personal folder (containing a private and a public subfolder).
-- **Course:** Storage folder · Course element "Folder" · Participant Folder · Folder in the "Task" element · Coach folder · Course archive.
+- **Course:** Storage folder · Course element "Folder" · Participant folder · Folder in the "Task" element · Coach folder · Course archive.
 - **Group:** Group folder (access is bound to group membership)
 - **Cross-course:** Resource folder (shared folder): maintain once, up to date everywhere.
 - **System-wide:** Document pool (with taxonomy and competence control)
@@ -48,8 +48,8 @@ Each folder type belongs to a context:
 | Folder | Purpose | Where to set up / open | Visible to | Upload by participants | Cross-course |
 |--------|---------|------------------------|------------|------------------------|--------------|
 | **Course element "Folder"** | Provide files for download; optional bulk upload | Course editor, "Folder" element | all participants | optional | no |
-| **Participant Folder** | Submission & return of files per participant | Course editor, "Participant Folder" element | each participant only their own folder, plus the coaches | yes | no |
-| **Folder in the "Task" element** | Files in the task workflow (submission, return, solution …) | Course editor, "Task"/"Grouptask" element | only within the element | yes | no |
+| **Participant folder** | Submission & return of files per participant | Course editor, "Participant folder" element | each participant only their own folder, plus the coaches | yes | no |
+| **Folder in the "Task" element** | Files in the task workflow (submission, return, solution …) | Course editor, "Task"/"Group task" element | only within the element | yes | no |
 | **Coach folder** | Storage area accessible only to coaches/owners | `Course > Administration > Settings > Options` | only coaches & owners | no | no |
 | **Storage folder** | Background storage of all files used in the course | `Course > Administration > Files` | only course owners (participants only indirectly) | no | no |
 | **Resource folder** | Central files for multiple courses (shared folder) | Authoring + `Course > Administration > Settings > Options` | depending on course/sharing permission | no | yes |
@@ -81,7 +81,7 @@ Cross-context access path, depending on permission:
 
 ### Opening a folder in the course
 
-In the course, select a "Folder", "Participant Folder" or Task course element.
+In the course, select a "Folder", "Participant folder" or Task course element.
 
 ### Opening a folder in the author or coach role
 
@@ -176,7 +176,7 @@ The classic way to provide material for download (slides, scripts). Optionally c
 More on the [Folder course element >](../../manual_user/learningresources/Course_Element_Folder.md)
 
 
-### 2. Participant Folder course element
+### 2. Participant folder course element
 
 *Course · Communication & collaboration*
 
@@ -194,9 +194,9 @@ More on the [Participant Folder course element >](../../manual_user/learningreso
 
 *Course · Task workflow*
 
-Within the "Task" and "Grouptask" elements, several folders are available for the workflow: task description, submitted, returned and revised documents as well as the sample solution. They are accessible only within the element.
+Within the "Task" and "Group task" elements, several folders are available for the workflow: task description, submitted, returned and revised documents as well as the sample solution. They are accessible only within the element.
 
-- **Set up:** In the course editor, "Task" / "Grouptask" element.
+- **Set up:** In the course editor, "Task" / "Group task" element.
 - **When:** For more complex submission processes than with the Participant Folder.
 
 More on the [Task course element >](../../manual_user/learningresources/Course_Element_Task/index.md)<br>

@@ -1,12 +1,12 @@
-# REST API {: #REST-API}
+# REST-API {: #REST-API}
 
 !!! info "frentix-Kund:innen"
     Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix diese Konfiguration.
 
 Andere Systeme wie eine Schülerverwaltung, eine externe Kursverwaltung oder eine externe Verwaltung von Lerngruppen tauschen ihre Daten über die REST API mit OpenOlat aus. Die REST API ist eine Programmierschnittstelle nach dem Architekturstil Representational State Transfer. Über sie verwalten diese Systeme Benutzer:innen und Lerngruppen, importieren Kurse, stellen Kataloge zusammen oder legen viele Objekte auf einmal an, ohne dass jemand diese Schritte in der Benutzeroberfläche ausführt.
 
-Die REST API schalten Sie in der System-Administration mit dem Schalter "REST API Zugang" ein und aus, unter:<br>
-`Administration > Core-Konfiguration > REST API`
+Die REST API schalten Sie in der System-Administration mit dem Schalter "REST-API-Zugang" ein und aus, unter:<br>
+`Administration > Core-Konfiguration > REST-API`
 
 Die Seite REST API steht Systemadministrator:innen zur Verfügung. Sie hat zwei Tabs:
 
@@ -39,8 +39,8 @@ Der API-Schlüssel kann nicht zur Anmeldung in der OpenOlat-Webanwendung verwend
 API-Schlüssel werden in der Benutzerverwaltung erzeugt, mit der Schaltfläche "API-Key hinzufügen" im Tab "Authentifizierungen" eines Kontos, siehe [Kontoeinstellungen verwalten](../usermanagement/Configure_User.de.md):<br>
 `Benutzerverwaltung > "Konto der Person" > Tab "Authentifizierungen"`
 
-Soll es auch Benutzer:innen erlaubt sein, selbst einen Schlüssel zu erzeugen, aktivieren Sie in der System-Administration die Option "Erzeugen von API Key durch Benutzer:in" (standardmässig deaktiviert):<br>
-`Administration > Core-Konfiguration > REST API > Tab "Konfiguration"`
+Soll es auch Benutzer:innen erlaubt sein, selbst einen Schlüssel zu erzeugen, aktivieren Sie in der System-Administration die Option "Erzeugen von API-Key durch Benutzer:in" (standardmässig deaktiviert):<br>
+`Administration > Core-Konfiguration > REST-API > Tab "Konfiguration"`
 
 Die Benutzer:innen erzeugen ihren Schlüssel danach selbst unter:<br>
 `Persönliches Menü > Passwort`
@@ -55,10 +55,10 @@ Die Benutzer:innen erzeugen ihren Schlüssel danach selbst unter:<br>
 Ist die REST API aktiviert, kann sie grundsätzlich von allen Benutzer:innen mit einer authentifizierten Sitzung verwendet werden. Häufig soll der Zugriff jedoch auf bestimmte Personen beschränkt bleiben.
 
 Wer die REST API nutzen darf, legen Sie in der System-Administration mit der Auswahl "API Zugriff" fest, unter:<br>
-`Administration > Core-Konfiguration > REST API > Tab "Konfiguration"`
+`Administration > Core-Konfiguration > REST-API > Tab "Konfiguration"`
 
 * **für alle Benutzer:innen**: der Zugriff steht allen authentifizierten Personen offen.
-* **nur für Benutzer:in mit API Key**: der Zugriff ist auf Personen mit einem API-Schlüssel beschränkt.
+* **nur für Benutzer:in mit API-Key**: der Zugriff ist auf Personen mit einem API-Schlüssel beschränkt.
 
 In Kombination mit der Erzeugung der Schlüssel ausschliesslich durch die Benutzerverwaltung lässt sich der Zugriff auf die REST API so gezielt einzelnen Personen gewähren.
 
@@ -116,9 +116,9 @@ Bauen Sie ein externes Portal mit einem eigenen Single-Sign-on-Prozess, kann Ihr
 Ein einzelnes Fremdsystem kann tausende Aufrufe pro Minute oder viele Aufrufe gleichzeitig an die REST API senden, etwa wenn eine Synchronisation aus dem Ruder läuft. Diese Last erreicht die Datenbank und verlangsamt die Benutzeroberfläche für alle, die in OpenOlat arbeiten. Die Limite für Anfragen begrenzt die Aufrufe und schützt so die Benutzeroberfläche vor der Last eines Fremdsystems. Fremdsysteme mit einem eigenen Konto arbeiten unterdessen weiter.
 
 Die Einstellungen finden Sie in der System-Administration im Abschnitt "Limite für Anfragen (Rate Limiting)", unter:<br>
-`Administration > Core-Konfiguration > REST API > Tab "Konfiguration"`
+`Administration > Core-Konfiguration > REST-API > Tab "Konfiguration"`
 
-Der Abschnitt erscheint, sobald der Schalter "REST API Zugang" auf "Ein" steht. Er steht Systemadministrator:innen zur Verfügung.
+Der Abschnitt erscheint, sobald der Schalter "REST-API-Zugang" auf "Ein" steht. Er steht Systemadministrator:innen zur Verfügung.
 
 ![Schalter Limite für Anfragen eingeschaltet, darunter 600 Anfragen pro Minute pro Benutzer:in, 4 parallele Anfragen und 60 Anfragen pro Minute pro IP-Adresse ohne Anmeldung](assets/admin_core_config_rest_api_rate_limit_v1_de.png){ class="shadow lightbox" title="Abschnitt Limite für Anfragen im Tab Konfiguration · 2026.10.21" }
 
@@ -179,7 +179,7 @@ Anzahl Aufrufe ohne Anmeldung, die von einer IP-Adresse in einer Minute kommen d
 
 Im Auslieferungszustand ist die Limite für Anfragen ausgeschaltet. Nach dem Update auf Release 21.1.0 bleibt sie ausgeschaltet, auch wenn die REST API eingeschaltet ist. Schalten Sie sie bei Bedarf selbst ein.
 
-Schalten Sie die REST API mit dem Schalter "REST API Zugang" ein, stellt OpenOlat den Schalter "Limite für Anfragen" ebenfalls auf "Ein" und zeigt die drei Felder mit ihren Werten. Wirksam wird die Limite mit "Speichern". Schalten Sie die REST API aus und speichern, schaltet OpenOlat auch die Limite aus.
+Schalten Sie die REST API mit dem Schalter "REST-API-Zugang" ein, stellt OpenOlat den Schalter "Limite für Anfragen" ebenfalls auf "Ein" und zeigt die drei Felder mit ihren Werten. Wirksam wird die Limite mit "Speichern". Schalten Sie die REST API aus und speichern, schaltet OpenOlat auch die Limite aus.
 
 ### Abweisungen im Audit-Log {: #rate_limit_audit_log}
 
@@ -211,21 +211,21 @@ Weist die [Limite für Anfragen](#rate-limit) ein Fremdsystem mit dem Status 429
 ### Einträge auswerten {: #audit_log_evaluation}
 
 Die Tabelle des Audit-Logs finden Sie in der System-Administration unter:<br>
-`Administration > Core-Konfiguration > REST API > Tab "Audit-Log"`
+`Administration > Core-Konfiguration > REST-API > Tab "Audit-Log"`
 
 Die neusten Einträge stehen zuoberst. Zur Auswertung stehen zur Verfügung:
 
 * **Zeitraum**: "Heute", "Letzte 7 Tage" (Vorauswahl), "Dieser Monat", "Letzter Monat" sowie "Individuell" für eine eigene Zeitspanne.
 * **Filter**: "Benutzer:in", "Methode", "Ressource" und "Status". Der Filter "Status" fasst die Antworten in Gruppen zusammen: "Erfolgreich (2xx, 3xx)", "Abgelehnt (401, 403)", "Limite für Anfragen (429)", "Client-Fehler (4xx)" und "Server-Fehler (5xx)". Den Filter "Kanal" fügen Sie über "Mehr..." hinzu.
 * **Spalten**: Die Tabelle zeigt "Datum", "Benutzer:in", "Authentifizierung", "IP-Adresse", "Methode", "Pfad", "Ressource", "Status" und "Dauer (ms)". Weitere Spalten wie "Request-Body" oder "Login-Versuch" blenden Sie ein unter: `Tabelleneinstellungen > Spalten auswählen`
-* **Details**: Der Link "Details" in jeder Zeile öffnet den Dialog "Audit-Log Eintrag" mit allen Angaben des Aufrufs.
+* **Details**: Der Link "Details" in jeder Zeile öffnet den Dialog "Audit-Log-Eintrag" mit allen Angaben des Aufrufs.
 * **Herunterladen**: Das Symbol "Herunterladen" über der Tabelle lädt die gefilterte Tabelle als Excel-Datei herunter.
 
 ![Filter Benutzer:in, Kanal, Methode, Ressource und Status über der Tabelle, darin schreibende Aufrufe mit Status 200 und ein abgelehnter Aufruf mit Status 401](assets/admin_core_config_rest_api_audit_log_v1_de.png){ class="shadow lightbox" title="Tab Audit-Log der Seite REST API · 2026.10.20" }
 
 ### Angaben eines Eintrags {: #audit_log_entry}
 
-Ein Eintrag sagt, wer einen Aufruf geschickt hat, was der Aufruf verlangt hat und wie OpenOlat geantwortet hat. Der Dialog "Audit-Log Eintrag" zeigt alle Angaben:
+Ein Eintrag sagt, wer einen Aufruf geschickt hat, was der Aufruf verlangt hat und wie OpenOlat geantwortet hat. Der Dialog "Audit-Log-Eintrag" zeigt alle Angaben:
 
 ![Aufruf, der ein Konto anlegt: im Request-Body ist das Passwort durch drei Sterne ersetzt](assets/admin_core_config_rest_api_audit_log_details_v1_de.png){ class="shadow lightbox" title="Dialog Audit-Log Eintrag · 2026.10.20" }
 
@@ -255,9 +255,9 @@ Passwörter und andere geheime Werte stehen nicht im Klartext im Audit-Log. Im R
 ### Einstellungen {: #audit_log_settings}
 
 Was das Audit-Log festhält und wie lange, legen Sie in der System-Administration fest, unter:<br>
-`Administration > Core-Konfiguration > REST API > Tab "Konfiguration"`
+`Administration > Core-Konfiguration > REST-API > Tab "Konfiguration"`
 
-Der Abschnitt "Audit-Log" erscheint, sobald der Schalter "REST API Zugang" auf "Ein" steht. Ihre Änderungen übernehmen Sie mit "Speichern" am Ende der Seite. Die Vorgaben dieser Einstellungen lassen sich auch in der Serverkonfiguration festlegen.
+Der Abschnitt "Audit-Log" erscheint, sobald der Schalter "REST-API-Zugang" auf "Ein" steht. Ihre Änderungen übernehmen Sie mit "Speichern" am Ende der Seite. Die Vorgaben dieser Einstellungen lassen sich auch in der Serverkonfiguration festlegen.
 
 ![Schalter Audit-Log eingeschaltet, lesende Aufrufe aus, Request-Body speichern ein, maximale Body-Grösse 16384 Bytes und Aufbewahrung 365 Tage](assets/admin_core_config_rest_api_audit_log_settings_v1_de.png){ class="shadow lightbox" title="Abschnitt Audit-Log im Tab Konfiguration · 2026.10.20" }
 
@@ -327,7 +327,7 @@ Das Beispiel erstellt eine Benutzer:in und fügt sie einer Lerngruppe als Teilne
 Wer ein Fremdsystem an OpenOlat anbindet, findet alle Endpunkte der REST API in ihrer Dokumentation. Die Dokumentation basiert auf der OpenAPI-Spezifikation (früher Swagger-Spezifikation), einem Beschreibungsformat für REST-Schnittstellen. Sie beschreibt die verfügbaren Endpunkte, die Operationen je Endpunkt mit Parametern, Input und Output sowie die Objekte, die die REST API benutzt.
 
 Die Links zur Dokumentation stehen unter "Dokumentation OpenAPI 3.0", sobald die REST API eingeschaltet ist, in der System-Administration unter:<br>
-`Administration > Core-Konfiguration > REST API > Tab "Konfiguration"`
+`Administration > Core-Konfiguration > REST-API > Tab "Konfiguration"`
 
 Zwei Links stehen dort zur Wahl:
 
@@ -343,7 +343,7 @@ In der SwaggerUI wählen Sie ein Server-Prefix und führen die gelisteten Anfrag
 ## Extern verwaltete (managed) Objekte {: #managed}
 
 Kurse, Gruppen und weitere Objekte lassen sich über die REST API erstellen. Solche extern erstellten Objekte heissen "managed", weil ein externes System das datenführende System ist. Diese Funktion schalten Sie in der System-Administration je Objektart im Abschnitt "Managed Objekte" ein und aus, unter:<br>
-`Administration > Core-Konfiguration > REST API > Tab "Konfiguration"`
+`Administration > Core-Konfiguration > REST-API > Tab "Konfiguration"`
 
 Einen Schalter haben dort "Managed Gruppen", "Managed Lernressourcen", "Managed Prüfungsmodus", "Managed Termine", "Managed Produkte", "Managed Kalender", "Managed Person zu Person Beziehungen", "Managed Zertifikate" und "Managed Profilbild".
 

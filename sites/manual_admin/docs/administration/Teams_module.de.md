@@ -38,7 +38,7 @@ Bleibt das Modul ausgeschaltet, weil Ihre Organisation Microsoft Teams in OpenOl
 
 Im Tab "Konfiguration" schalten Sie Microsoft Teams für die Instanz ein und bestimmen, wo und mit welchen Varianten Online-Termine entstehen dürfen und ob OpenOlat ihre Aufzeichnungen übernimmt.
 
-### Konfiguration von Microsoft Teams Integration {: #teams_config}
+### Konfiguration der Microsoft-Teams-Integration {: #teams_config}
 
 Die Felder "Aktivieren für" und "Online-Termine ohne Datum/permanent" erscheinen erst, wenn das Modul eingeschaltet ist.
 
@@ -101,15 +101,15 @@ Verlangt Microsoft bei der Anmeldung über "Microsoft Azure AD" unerwartet die G
 
 Standardwert für neue Online-Termine, "Ein" oder "Aus". Standardmässig ist "Aus" gewählt. Besitzer:innen und Betreuer:innen können den Standardwert je Online-Termin ändern.
 
-#### Aufnahme starten (Standard) {: #recording_auto_start}
+#### Aufzeichnung starten (Standard) {: #recording_auto_start}
 
-Standardwert, wann die Aufzeichnung beginnt: "Automatisch, sobald das Meeting beginnt" oder "Manuell durch die Sitzungsleitung". Sitzungsleitung ist die Person, die den Online-Termin eröffnet. Standardmässig ist "Manuell durch die Sitzungsleitung" gewählt.
+Standardwert, wann die Aufzeichnung beginnt: "Automatisch, sobald der Online-Termin beginnt" oder "Manuell durch die Sitzungsleitung". Sitzungsleitung ist die Person, die den Online-Termin eröffnet. Standardmässig ist "Manuell durch die Sitzungsleitung" gewählt.
 
-#### Aufnahme automatisch veröffentlichen für (Standard) {: #recording_publishing}
+#### Aufzeichnung automatisch veröffentlichen für (Standard) {: #recording_publishing}
 
-Standardwert, für welche Rollen eine Aufzeichnung nach dem Online-Termin sichtbar ist: "Besitzer:innen / Betreuer:innen", "Teilnehmer:innen des Kurses / der Gruppe", "Alle Teilnehmer:innen des Meetings (ausser Gäste)" und "Gäste". Ist keine Rolle angekreuzt, veröffentlicht OpenOlat neue Aufzeichnungen nicht automatisch. Besitzer:innen und Betreuer:innen veröffentlichen sie dann nach dem Online-Termin von Hand mit "Publizieren".
+Standardwert, für welche Rollen eine Aufzeichnung nach dem Online-Termin sichtbar ist: "Besitzer:innen / Betreuer:innen", "Teilnehmer:innen des Kurses / der Gruppe", "Alle Teilnehmer:innen des Online-Termins (ausser Gäste)" und "Gäste". Ist keine Rolle angekreuzt, veröffentlicht OpenOlat neue Aufzeichnungen nicht automatisch. Besitzer:innen und Betreuer:innen veröffentlichen sie dann nach dem Online-Termin von Hand mit "Veröffentlichen".
 
-#### Terminaufzeichnung automatisch löschen {: #recording_deletion}
+#### Aufzeichnungen automatisch löschen {: #recording_deletion}
 
 Anzahl Tage, nach denen OpenOlat eine Aufzeichnung löscht. Die Oberfläche nennt die Frist "Tage nach Termin-Ende", OpenOlat zählt die Tage ab dem Ende der Aufzeichnung. So gilt die Frist auch für Aufzeichnungen aus permanenten Reservierungen, die kein Termin-Ende haben. OpenOlat prüft das einmal täglich in der Nacht. Bleibt das Feld leer oder steht dort 0, löscht OpenOlat keine Aufzeichnung automatisch.
 

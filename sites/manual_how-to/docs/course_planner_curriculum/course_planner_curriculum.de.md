@@ -185,7 +185,7 @@ Ein Element mit "Kurs-Bundle" trägt mehrere Kurse, aber kein Kurstemplate. Ein 
 
 ## Schritt 6: Termine planen {: #plan_events}
 
-Präsenztage und Prüfungen planen Sie am Element, zu dem sie gehören, damit sie im richtigen Modul erscheinen. Jede Durchführung und jedes Element hat ein Tab "Termine", sofern in der System-Administration das Modul "Termine / Absenzen" eingeschaltet ist. Mit dem Button "Termin hinzufügen" legen Sie einen Termin an. Hat das Element einen Kurs, wählen Sie im Dialog unter "Durchführen in" den Kurs, in dem der Termin stattfindet.
+Präsenztage und Prüfungen planen Sie am Element, zu dem sie gehören, damit sie im richtigen Modul erscheinen. Jede Durchführung und jedes Element hat ein Tab "Termine", sofern in der System-Administration das Modul "Termine und Absenzen" eingeschaltet ist. Mit dem Button "Termin hinzufügen" legen Sie einen Termin an. Hat das Element einen Kurs, wählen Sie im Dialog unter "Durchführen in" den Kurs, in dem der Termin stattfindet.
 
 Mit "Alle Ebenen" zeigt die Durchführung auch die Termine ihrer Elemente, mit "Diese Ebene" nur ihre eigenen. Der Filter "Relevant" ist vorgewählt und blendet vergangene Termine aus. Wirkt die Tabelle leer, wählen Sie den Filter "Alle".
 
@@ -253,7 +253,7 @@ Im Menü neben dem Button fügen Sie Betreuer:innen, Klassenlehrer:innen, Kursbe
 - **Standard oder Mit Bestätigung**: "Standard" macht die Mitgliedschaft sofort aktiv, "Mit Bestätigung" legt sie als ausstehend an.
 - **Anwenden auf**: Die Option mit dem Titel der Durchführung und dem Zusatz "und enthaltene Elemente" nimmt die Person in die ganze Durchführung auf. Mit "einzelne Elemente" wählen Sie einen Teilbereich, zum Beispiel ein Modul.
 
-Im letzten Schritt "Benachrichtigung" ist der Schalter "E-Mail Benachrichtigung" eingeschaltet. Soll die Person keine E-Mail erhalten, schalten Sie ihn dort aus.
+Im letzten Schritt "Benachrichtigung" ist der Schalter "E-Mail-Benachrichtigung" eingeschaltet. Soll die Person keine E-Mail erhalten, schalten Sie ihn dort aus.
 
 Für ein einzelnes Element gibt es einen zweiten Weg: Im Tab "Struktur" öffnet der Eintrag "Mitgliederverwaltung" im Menü der 3 Punkte das Element mit seinem Tab "Mitglieder". Dort steht derselbe Assistent zur Verfügung.
 

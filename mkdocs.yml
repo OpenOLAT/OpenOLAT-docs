@@ -305,7 +305,7 @@ plugins:
           edu-sharing: edu-sharing
           Edubase: Edubase
           Educational products : Bildungsprodukte
-          Enrolment: Einschreibung
+          Enrollment: Einschreibung
           Evaluate and manage : Auswerten und verwalten
           Events : Termine
           Events and absences : Termine und Absenzen
@@ -367,7 +367,7 @@ plugins:
           Grading / Evaluation Scale : Noten / Bewertungsskala
           Group management : Gruppenverwaltung
           Groups : Gruppen
-          Grouptask : Gruppenaufgabe
+          Group task : Gruppenaufgabe
           Guest access : Gastzugang
           Guest and invitation : Gast und Einladung
           Häufig gestellte Fragen  : Häufig gestellte Fragen
@@ -416,7 +416,7 @@ plugins:
           Library : Bibliothek
           License: Lizenz
           Licenses : Lizenzen
-          Life cycles  : Lebenszyklen
+          Lifecycles  : Lebenszyklen
           Line manager : Linienvorgesetzte(r)
           Line managers and education managers : Linienvorgesetzte und Ausbildungsverantwortliche
           Link list : Linkliste
@@ -478,7 +478,7 @@ plugins:
           Participant : Teilnehmer:in
           Participant view : Teilnehmeransicht
           Participants : Teilnehmer:innen
-          Participant Folder : Teilnehmer Ordner
+          Participant folder : Teilnehmer Ordner
           Participant list : Liste der Teilnehmer:innen
           Passkey : Passkey
           Password : Passwort
@@ -533,7 +533,7 @@ plugins:
           Requirements : Voraussetzungen
           Requirements when Working with OpenOlat : Voraussetzungen für die Arbeit mit OpenOlat
           Reset data : Daten zurücksetzen
-          REST API : REST API
+          REST API : REST-API
           Resource folder : Ressourcenordner
           Review Process : Beurteilungsprozess
           Role mapping : Rollen-Mapping
@@ -636,7 +636,7 @@ plugins:
           Video : Video
           Video/Audio : Video/Audio
           Video Collection : Video Collection
-          Video live stream : Video Livestream
+          Video live stream : Video-Livestream
           Video in the single page : Video in der Einzelseite
           Video in course element HTML page : Video im Kursbaustein HTML-Seite
           Video task : Videoaufgabe

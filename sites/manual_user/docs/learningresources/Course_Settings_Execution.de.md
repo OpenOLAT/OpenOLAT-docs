@@ -99,7 +99,7 @@ Soll dieser Kurs anders arbeiten als die Vorgabe der System-Administration, setz
 
 Steht die Option auf "Nein", gilt die Voreinstellung der System-Administration. Die Checkboxen und Eingabefelder darunter bleiben inaktiv und zeigen den voreingestellten Wert. Die voreingestellten Funktionen wirken im Kurs trotzdem.
 
-Ob Sie das Überschreiben überhaupt einschalten können, legen Systemadministrator:innen in der System-Administration mit der Einstellung "Standardkonfiguration" fest: `Administration > Module > Termine / Absenzen`, Tab "Konfiguration", Abschnitt "Konfiguration auf Kursebene". Bei der Auswahlkarte "Überschreibbar" können Sie diesen Punkt frei wählen. Bei "Schreibgeschützt" bleibt er auf "Nein" und ist ausgegraut, sofern das Überschreiben in diesem Kurs nicht schon vorher eingeschaltet war.
+Ob Sie das Überschreiben überhaupt einschalten können, legen Systemadministrator:innen in der System-Administration mit der Einstellung "Standardkonfiguration" fest: `Administration > Module > Termine und Absenzen`, Tab "Konfiguration", Abschnitt "Konfiguration auf Kursebene". Bei der Auswahlkarte "Überschreibbar" können Sie diesen Punkt frei wählen. Bei "Schreibgeschützt" bleibt er auf "Nein" und ist ausgegraut, sofern das Überschreiben in diesem Kurs nicht schon vorher eingeschaltet war.
 
 !!! note "Sie können die Einstellungen in Ihrem Kurs nicht bearbeiten?"
 
@@ -132,7 +132,7 @@ Ein Termin besteht aus 10 Einheiten. An einer der Einheiten war der/die Teilnehm
 
 Ist die Option gewählt, trägt OpenOlat die Termine des Kurses in den persönlichen Kalender der Dozent:innen ein. Gemeint sind die Termine, bei denen Absenzen erfasst werden.
 
-#### Kurs Kalender synchronisieren {: #course_calendar_sync }
+#### Kurskalender synchronisieren {: #course_calendar_sync }
 
 Ist die Option gewählt, trägt OpenOlat die Termine, bei denen Absenzen erfasst werden, in den Kurskalender ein. Ohne die Option fehlen sie dort, die übrigen Einträge des Kurskalenders bleiben.
 
@@ -165,11 +165,11 @@ Die hier erfassten IP-Adressen werden in den Prüfungsmodus übernommen, wenn ei
 Dieses Feld ist der kursweite Vorgabewert für die Art "Mit manuellen Keys". Der hinterlegte Key wird übernommen, wenn ein Termin "als Prüfung markiert" wird und im Prüfungsmodus des Termins der Schalter "Safe Exam Browser verwenden" eingeschaltet ist. Dort wird der Key zur Information angezeigt und nicht bearbeitet.
 
 Das Feld erscheint nur, wenn Systemadministrator:innen bei "Safe Exam Browser - Art der Benutzung" die Art "Mit manuellen Keys" gewählt haben. Diese Art gilt für alle Kurse und lässt sich im Kurs nicht überschreiben. Sie finden die Einstellung in der System-Administration unter:<br>
-`Administration > Module > Termine / Absenzen`, Tab "Konfiguration".
+`Administration > Module > Termine und Absenzen`, Tab "Konfiguration".
 
 Bleibt das Feld bei zugelassenem Überschreiben leer, erhalten die Prüfungsmodi dieses Kurses keinen Key; der Key aus der System-Administration wird in diesem Fall nicht verwendet.
 
-Ist "Aus Vorlage (empfohlen)" aktiv, wird der Safe Exam Browser pro Prüfung über [Konfigurationsvorlagen](../learningresources/Assessment_mode.de.md) konfiguriert und dieses Feld wird nicht angezeigt. Beim Markieren als Prüfung steht im Prüfungsmodus des Termins das Feld "Konfiguration" mit den aktiven Vorlagen zur Verfügung, wobei die Standardvorlage vorausgewählt ist. Ob die Konfigurationsdatei heruntergeladen werden kann, legen in diesem Fall Systemadministrator:innen in der System-Administration mit der Option "Herunterladbare Konfigurationsdatei" fest: `Administration > Module > Termine / Absenzen`, Tab "Konfiguration".
+Ist "Aus Vorlage (empfohlen)" aktiv, wird der Safe Exam Browser pro Prüfung über [Konfigurationsvorlagen](../learningresources/Assessment_mode.de.md) konfiguriert und dieses Feld wird nicht angezeigt. Beim Markieren als Prüfung steht im Prüfungsmodus des Termins das Feld "Konfiguration" mit den aktiven Vorlagen zur Verfügung, wobei die Standardvorlage vorausgewählt ist. Ob die Konfigurationsdatei heruntergeladen werden kann, legen in diesem Fall Systemadministrator:innen in der System-Administration mit der Option "Herunterladbare Konfigurationsdatei" fest: `Administration > Module > Termine und Absenzen`, Tab "Konfiguration".
 
 Prüfungsmodi, die direkt über die [Prüfungsverwaltung](../learningresources/Assessment_mode.de.md) erstellt werden, verwenden diesen kursweiten Key nicht. Dort wird die Art pro Prüfungsmodus im Feld "SEB-Konfiguration" gewählt.
 

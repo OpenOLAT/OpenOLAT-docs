@@ -53,7 +53,7 @@ In the second and last step, you choose between two options under "Notification"
 - **Subscription**: OpenOlat notifies only the subscribers of the info messages.
 - **Subscription & E-Mail**: OpenOlat also notifies the subscribers and additionally sends an e-mail on publication.
 
-The selection "E-Mail recipient" only appears with "Subscription & E-Mail":
+The selection "E-mail recipients" only appears with "Subscription & E-Mail":
 
 - **All members**: The e-mail goes to all owners, coaches and participants of the course, including the members of assigned groups and elements of the Course Planner (CPL). The number in brackets shows how many people that is.
 - **Individual members**: You select the recipients yourself. The selection "Subscribers" stands on its own: with "All subscribers", everyone who has subscribed to the info messages receives the e-mail, regardless of their role in the course.

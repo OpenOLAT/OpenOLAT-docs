@@ -165,7 +165,7 @@ Under the menu "Predefined searches" you find frequently used searches:
 * New since last month
 * New since the last six months
 * New users
-* Global roles outside default org
+* Global roles outside default organisation
 
 Only administrators and roles managers see the entries "Users without email", "Users without organisation" and "User email duplicates".
 
@@ -220,7 +220,7 @@ OpenOlat deactivates an account that does not log in within the configured perio
 | Days until deletion | Remaining days until the automatic deletion. Only available for selection when the toggle "Delete inactive accounts" is switched on. |
 
 You set both toggles in the system administration under:<br>
-`Administration > Life cycles > User`, see [Automatic User Lifecycle](../administration/Life_cycles_-_Administration/Account_Lifecycle.md)
+`Administration > Lifecycles > User`, see [Automatic User Lifecycle](../administration/Life_cycles_-_Administration/Account_Lifecycle.md)
 
 All five columns are hidden by default. Show them with the gear symbol above the table on the right.
 

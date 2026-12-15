@@ -190,12 +190,12 @@ The list shows the largest files. A click on the entry in the column "Context" s
 
 ---
 
-## Measure 6: Life cycles
+## Measure 6: Lifecycles
 
 Life cycles clean up groups, courses and accounts that nobody uses any more according to fixed periods, and finally delete them together with their files. This frees storage space without anyone having to handle each object individually.
 
 You set up life cycles in the system administration, under:<br>
-`Administration > Life cycles`
+`Administration > Lifecycles`
 
 There is one entry each for:
 

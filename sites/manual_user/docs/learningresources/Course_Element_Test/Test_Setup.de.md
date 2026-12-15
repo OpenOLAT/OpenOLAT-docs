@@ -156,7 +156,7 @@ Der Tab ist aktiv, wenn im Abschnitt "Korrektur" die Option "Manuell durch Korre
 
 
 
-## Tab "E-Mail Bestätigung" [:octicons-tag-16:{ title="ab Release 17.2.0 (OO-6672)" }](https://track.frentix.com/issue/OO-6672) {: #tab_email_confirmation}
+## Tab "E-Mail-Bestätigung" [:octicons-tag-16:{ title="ab Release 17.2.0 (OO-6672)" }](https://track.frentix.com/issue/OO-6672) {: #tab_email_confirmation}
 
 Aktivieren Sie die E-Mail Bestätigung, wenn die Teilnehmenden nach Abgabe des Tests eine Bestätigung erhalten sollen. Eine Kopie der E-Mail geht auf Wunsch auch an die Besitzer:innen des Kurses, die zuständigen Betreuer:innen oder an externe E-Mail-Adressen.
 

@@ -8,7 +8,7 @@ werden. Sie finden die Einstellungen in der System-Administration unter:<br>
 
 Die folgenden Konfigurationen können vorgenommen werden:
 
-#### WebDAV Zugang {: #webdav_access}
+#### WebDAV-Zugang {: #webdav_access}
 
 Schalten Sie den WebDAV Zugang systemweit ein oder aus. Wenn das Modul eingeschaltet ist, können alle OpenOlat Benutzer:innen das System über WebDAV nutzen (empfohlen).
 

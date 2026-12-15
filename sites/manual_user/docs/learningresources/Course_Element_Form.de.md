@@ -66,9 +66,9 @@ In manchen Fällen füllen Teilnehmende ein Formular nur einmal aus, zum Beispie
 
 Unter "Teilnahme bis ..." legen Sie fest, bis wann Teilnehmende das Formular ausfüllen können. Sie wählen ein festes oder ein relatives Datum, zum Beispiel x Tage nach dem ersten Kursbesuch. Sobald ein Enddatum gesetzt ist, steht auch der Tab "[Erinnerungen](../learningresources/Course_Reminders.de.md)" zur Verfügung. Damit erinnern Sie die Teilnehmenden zum Beispiel wenige Tage vor dem Abgabetermin per E-Mail an das Ausfüllen des Formulars.
 
-#### E-Mail Bestätigung {: #confirmation_email}
+#### E-Mail-Bestätigung {: #confirmation_email}
 
-Unter "E-Mail Bestätigung" wählen Sie, wer nach einer Abgabe eine Bestätigung per E-Mail erhält: "Besitzer:innen", "Betreuer:innen", "Teilnehmer:innen" und "Externe E-Mail-Adressen". Teilnehmende erhalten ihr ausgefülltes Formular als PDF im Anhang, die übrigen Empfänger:innen nach jeder Abgabe das jeweils ausgefüllte Formular, ebenfalls als PDF.
+Unter "E-Mail-Bestätigung" wählen Sie, wer nach einer Abgabe eine Bestätigung per E-Mail erhält: "Besitzer:innen", "Betreuer:innen", "Teilnehmer:innen" und "Externe E-Mail-Adressen". Teilnehmende erhalten ihr ausgefülltes Formular als PDF im Anhang, die übrigen Empfänger:innen nach jeder Abgabe das jeweils ausgefüllte Formular, ebenfalls als PDF.
 
 !!! warning "Achtung"
 

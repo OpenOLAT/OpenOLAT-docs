@@ -10,7 +10,7 @@ Deep Linking ist ein Dienst von LTI 1.3. Damit wählen Autor:innen im Kursbauste
 **Beispiel:**<br>
 Statt im Kursbaustein einen Link zu einem Buch anzugeben und die Lernenden ein empfohlenes Kapitel selbst suchen zu lassen (Scrollen), kann direkt ein bestimmtes Kapitel angezeigt werden.
 
-Wählen Autor:innen im Kursbaustein unter "LTI Version" den Eintrag "LTI 1.3", steht die Inhaltsauswahl immer zur Verfügung. Bei einem vorkonfigurierten Tool steht sie nur zur Verfügung, wenn Systemadministrator:innen beim Tool "Deep-Linking aktivieren" eingeschaltet haben. Die Angaben zur Verbindung übernimmt der Kursbaustein dann aus der Konfiguration des Tools, und Autor:innen wählen nur noch den Inhalt aus.
+Wählen Autor:innen im Kursbaustein unter "LTI-Version" den Eintrag "LTI 1.3", steht die Inhaltsauswahl immer zur Verfügung. Bei einem vorkonfigurierten Tool steht sie nur zur Verfügung, wenn Systemadministrator:innen beim Tool "Deep-Linking aktivieren" eingeschaltet haben. Die Angaben zur Verbindung übernimmt der Kursbaustein dann aus der Konfiguration des Tools, und Autor:innen wählen nur noch den Inhalt aus.
 
 ## Unterstützte Inhaltstypen {: #available_features}
 
@@ -45,7 +45,7 @@ Den Schalter "Deep-Linking aktivieren" finden Sie in der System-Administration u
 
 ### Konfiguration im Kurs {: #course_configuration}
 
-Im Kursbaustein wählen Autor:innen unter "LTI Version" "LTI 1.3" oder eines der vorkonfigurierten Tools:<br>
+Im Kursbaustein wählen Autor:innen unter "LTI-Version" "LTI 1.3" oder eines der vorkonfigurierten Tools:<br>
 `Kurs > Kurseditor > Kursbaustein "LTI-Seite" > Tab "Seiteninhalt"`
 
 Wählen Sie ein vorkonfiguriertes Tool, übernimmt OpenOlat die Angaben zur Verbindung aus dessen Konfiguration und trägt die URL des Tools selbst ein.
@@ -59,7 +59,7 @@ Beim Speichern erzeugt OpenOlat bei "LTI 1.3" die Client-ID und die Deployment-I
 
 !!! tip "Tipp"
 
-    Damit die Deployment-ID erzeugt wird, muss eine Änderung im Tab "Seiteninhalt" zuerst gespeichert werden. Das gilt für "LTI 1.3" und für ein vorkonfiguriertes Tool unter "LTI Version".
+    Damit die Deployment-ID erzeugt wird, muss eine Änderung im Tab "Seiteninhalt" zuerst gespeichert werden. Das gilt für "LTI 1.3" und für ein vorkonfiguriertes Tool unter "LTI-Version".
 
 Der Button "Inhalt auswählen" erscheint bei "LTI 1.3" und bei einem vorkonfigurierten Tool, bei dem "Deep-Linking aktivieren" eingeschaltet ist. Nutzbar wird er, sobald Client-ID und Deployment-ID vorliegen. Er öffnet die Inhaltsauswahl des externen Tools. Die dort gewählten Inhalte erscheinen anschliessend im Feld "Ressourcen". [:octicons-tag-16:{ title="ab Release 18.1 (OO-7173)" }](https://track.frentix.com/issue/OO-7173)
 

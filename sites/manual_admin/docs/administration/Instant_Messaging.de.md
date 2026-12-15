@@ -17,7 +17,7 @@ Voreinstellung | eingeschaltet
 Steuert | Den [Chat](../../manual_user/basic_concepts/Chat.de.md) und die Kurznachrichten zwischen Benutzer:innen
 Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
-## Instant-Messaging Modul {: #im_module }
+## Instant-Messaging-Modul {: #im_module }
 
 Hier entscheiden Sie, ob Chat und Kurznachrichten in OpenOlat überhaupt zur
 Verfügung stehen.

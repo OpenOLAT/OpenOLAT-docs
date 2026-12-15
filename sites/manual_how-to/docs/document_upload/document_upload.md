@@ -24,7 +24,7 @@ There are various options for where and how participants can upload a file (e.g.
 * [Course Element Participant Folder >](../../manual_user/learningresources/Course_Element_Participant_Folder.md) (Folder accessible only to the individual participant and the coaches)
 * [Course Element Folder >](../../manual_user/learningresources/Course_Element_Folder.md) (Folder contents visible to all participants. Upload by participants only if this has been permitted in the "User rights" section: `Course > Administration > Course editor > Course element "Folder" > Tab "Folder configuration"`)
 * [Course Element Task >](../../manual_user/learningresources/Course_Element_Task/index.md)
-* [Course Element Grouptask >](../../manual_user/learningresources/Course_Element_Grouptask.md)
+* [Course Element Group task >](../../manual_user/learningresources/Course_Element_Grouptask.md)
 * [Course Element Portfolio task >](../../manual_user/learningresources/Course_Element_Portfolio_Task.md)
 * [Course Element E-mail >](../../manual_user/learningresources/Course_Element_EMail.md) (E.g. responsible coaches configured as recipients, file as attachment)
 * [Course Element File dialog >](../../manual_user/learningresources/Course_Element_File_Dialog.md) (If upload by participants has been permitted.)
@@ -36,7 +36,7 @@ There are various options for where and how participants can upload a file (e.g.
 
 ### Comparison {: #comparison}
 
-| | **Task / Grouptask** | **Participant Folder** | **Folder** |
+| | **Task / Grouptask** | **Participant folder** | **Folder** |
 |---|---|---|---|
 | Integrated workflow with task selection, submission deadline, feedback, assessment | Yes | No | No |
 | Notifications (subscription) | Yes, on the steps of the workflow | Yes, on new and changed documents | Yes, on changes in the folder |

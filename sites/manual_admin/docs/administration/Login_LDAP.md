@@ -39,9 +39,9 @@ More on this under [Manage user settings](../usermanagement/Configure_User.md).
 [To the top of the page ^](#ldap)
 
 
-## Life cycle user {: #account_lifecycle}
+## User lifecycle {: #account_lifecycle}
 
-If a person leaves your organisation, they disappear from the directory. In the default configuration, their account in OpenOlat remains until you remove it. For this, you choose one of the two actions in the area "Life cycle user":
+If a person leaves your organisation, they disappear from the directory. In the default configuration, their account in OpenOlat remains until you remove it. For this, you choose one of the two actions in the area "User lifecycle":
 
 - **Deactivate:** The person can no longer log in, the account remains with all data. More on this under [Deactivation and reactivation](Life_cycles_-_Administration/Account_Lifecycle.md#account_reactivation). [:octicons-tag-16:{ title="from Release 17.1.5 (OO-6649)" }](https://track.frentix.com/issue/OO-6649)
 - **Delete account:** OpenOlat deletes the accounts, see [Delete user](../usermanagement/Delete_User.md).
@@ -50,7 +50,7 @@ After a click on one of the two actions, a wizard lists the accounts that are mi
 
 Until you remove an account, the person can continue to log in with the password last used if OpenOlat keeps a copy of the LDAP password, even when the directory server can be reached. You remove the copies of all LDAP accounts with "Delete cached fallback-authentications", see [Maintenance](#maintenance).
 
-The server configuration can also define that the synchronization deletes or deactivates such accounts itself. So that a fault in the directory does not affect all accounts, the synchronization then removes none of these accounts if the entry in the directory is missing for half or more of the OpenOlat accounts with LDAP login. This limit is the default value of the server configuration. If it is reached, you remove the accounts by hand in the area "Life cycle user".
+The server configuration can also define that the synchronization deletes or deactivates such accounts itself. So that a fault in the directory does not affect all accounts, the synchronization then removes none of these accounts if the entry in the directory is missing for half or more of the OpenOlat accounts with LDAP login. This limit is the default value of the server configuration. If it is reached, you remove the accounts by hand in the area "User lifecycle".
 
 [To the top of the page ^](#ldap)
 

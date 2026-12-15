@@ -1,4 +1,4 @@
-# Coaching - Events and Absences {: #events}
+# Coaching - Events and absences {: #events}
 
 ![The button Events / Absences in the group Oversight on the Coaching entry page leads to the cross-course event and absence management](assets/coaching_events_absences1_v3_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.12.09" }
 
@@ -138,7 +138,7 @@ If there are pending appeals, a notice above the list shows their number.
 
 ## Tab User search {: #tab_user_search}
 
-In this tab you find the participants of your events. It starts with "Search by participants": enter a name or click the magnifier to see all participants. A click on a person opens their overview with "Daily overview", "Events and Absences", "Notices / Dispensation" and "Appeals".
+In this tab you find the participants of your events. It starts with "Search by participants": enter a name or click the magnifier to see all participants. A click on a person opens their overview with "Daily overview", "Events and absences", "Notices / Dispensation" and "Appeals".
 
 You can also reach the people via a course or a product. For this, two links stand next to the large title. A click on a link switches the search; the large title then shows which search applies:
 

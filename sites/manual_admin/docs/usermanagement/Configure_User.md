@@ -103,7 +103,7 @@ Besides the number of days, both periods also name the date on which the step fa
 "Last login", "Reactivation date" and "Inactivation date" also appear further up in the tab, there with the time. This section gives them with the date only.
 
 "Days until inactivation" only appears when the toggle "Deactivate accounts after inactivity" is active, "Days until deletion" only when the toggle "Delete inactive accounts" is active. System administrators find both toggles in the system administration under:<br>
-`Administration > Life cycles > User`
+`Administration > Lifecycles > User`
 
 If the toggles are off, no automatic process takes effect and the periods are omitted.
 
@@ -176,7 +176,7 @@ Only administrators reach the tab.
 
 ### MCP [:octicons-tag-16:{ title="from Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912) {: #mcp}
 
-If a person works via the [MCP server](../administration/Core_functions/index.md#mcp_server) with an AI client such as Claude Code, the "MCP" tab shows their profiles, under "Effective tools" the tools they get through them, and the tokens with which their AI client logs in; here you create a token for them with "Create token" and invalidate one with "Revoke".
+If a person works via the [MCP server](../administration/Core_functions/index.md#mcp_server) with an AI client such as Claude Code, the "MCP" tab shows their profiles, under "Activated tools" the tools they get through them, and the tokens with which their AI client logs in; here you create a token for them with "Create token" and invalidate one with "Revoke".
 
 OpenOlat only shows the tab if the MCP server is switched on, and not for invited accounts and guest accounts. System administrators reach it, as well as administrators and user managers, provided the person is a user in their organisation.
 
@@ -341,7 +341,7 @@ Which default value applies depends on the role. Authors, learning resource mana
 
 The "Events" tab shows the events and absences of the person, for example to trace their attendance in a course.
 
-OpenOlat only shows the tab when the "Events / Absences" module is switched on, in the system administration under `Administration > Modules > Events / Absences`. Administrators, user managers, roles managers and principals reach it.
+OpenOlat only shows the tab when the "Events and absences" module is switched on, in the system administration under `Administration > Modules > Events and absences`. Administrators, user managers, roles managers and principals reach it.
 
 [To the top of the page ^](#user_configuration)
 

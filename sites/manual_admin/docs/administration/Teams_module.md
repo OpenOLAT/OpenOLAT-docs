@@ -26,7 +26,7 @@ Which permissions OpenOlat requests from Microsoft at this login depends on the 
 
 - **Always:** the basic permissions of every login, that is profile, e-mail address and reading the own account.
 - **Module "Microsoft Teams" switched on:** additionally the permission to create online meetings (`OnlineMeetings.ReadWrite`). According to [Microsoft](https://learn.microsoft.com/en-us/graph/permissions-reference), this permission does not need admin consent.
-- **Function "Meeting recording" switched on as well:** in addition the permission to read recordings (`OnlineMeetingRecording.Read.All`). According to [Microsoft](https://learn.microsoft.com/en-us/graph/permissions-reference), it needs the consent of the administration of your tenant. If it is missing, the login fails for persons without administrator rights in the tenant, see [Function "Meeting recording"](#recording_enabled).
+- **Feature "Meeting recording" switched on as well:** in addition the permission to read recordings (`OnlineMeetingRecording.Read.All`). According to [Microsoft](https://learn.microsoft.com/en-us/graph/permissions-reference), it needs the consent of the administration of your tenant. If it is missing, the login fails for persons without administrator rights in the tenant, see [Feature "Meeting recording"](#recording_enabled).
 
 If the module stays switched off because your organisation does not use Microsoft Teams in OpenOlat, the login only requests the basic permissions.
 
@@ -77,7 +77,7 @@ The section only appears when the module is switched on. The four settings after
 
 ![Meeting recording section with the function switched on, highlighting the four default settings for recording, recording start, automatic publishing and deletion period](assets/teams_module_recording_v1_en.png){ class="shadow lightbox" title="Section Meeting recording in the Configuration tab of the Microsoft Teams module · 2026.10.02" }
 
-#### Function "Meeting recording" {: #recording_enabled}
+#### Feature "Meeting recording" {: #recording_enabled}
 
 Switches meeting recording on or off for the whole instance. If it is switched off, the recording settings are missing in every online meeting, and OpenOlat does not fetch any recording, also for online meetings that were saved earlier with meeting recording switched on. Recordings that were already fetched stay stored, but the online meetings do not show them, and the automatic deletion pauses until the function is switched on again. By default, the function is switched off. [:octicons-tag-16:{ title="from Release 21.1.2 (OO-9953)" }](https://track.frentix.com/issue/OO-9953)
 

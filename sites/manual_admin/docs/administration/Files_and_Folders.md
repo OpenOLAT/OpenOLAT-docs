@@ -74,7 +74,7 @@ System-wide quotas | Scope
 ::DEFAULT::COURSEFOLDERS | Storage folder of the course (without subfolders of course elements) and Resource folder (Shared folder)
 ::DEFAULT::GROUPS | Folders in groups
 ::DEFAULT::NODEFOLDERS | Course element "Folder"
-::DEFAULT::NODEPARTFOLDERS | Course element "Participant Folder"
+::DEFAULT::NODEPARTFOLDERS | Course element "Participant folder"
 ::DEFAULT::POWERUSERS | "Personal files" and Media Center of authors, learning resource managers and administrators
 ::DEFAULT::REPOSITORY | Learning resources like content package or tests
 ::DEFAULT::USERS | "Personal files" and Media Center of all other users

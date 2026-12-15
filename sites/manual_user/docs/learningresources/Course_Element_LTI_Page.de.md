@@ -20,7 +20,7 @@ Mit dem Kursbaustein "LTI-Seite" binden Sie eine externe Lernapplikation (in LTI
 
 So läuft der Start einer LTI-Seite ab:
 
-* Im Kurseditor wählen Sie im Tab "Seiteninhalt" die "LTI Version" und geben die Adresse der Lernapplikation und die Angaben zur Verbindung ein: bei "LTI 1.0 / 1.1" den Schlüssel und das Passwort des Anbieters, bei "LTI 1.3" die Angaben, die OpenOlat und die Lernapplikation miteinander austauschen.
+* Im Kurseditor wählen Sie im Tab "Seiteninhalt" die "LTI-Version" und geben die Adresse der Lernapplikation und die Angaben zur Verbindung ein: bei "LTI 1.0 / 1.1" den Schlüssel und das Passwort des Anbieters, bei "LTI 1.3" die Angaben, die OpenOlat und die Lernapplikation miteinander austauschen.
 * Wählt eine teilnehmende Person die LTI-Seite in der Kursnavigation, fragt OpenOlat zuerst nach ihrer Zustimmung, wenn der Kursbaustein persönliche Daten überträgt: Vor- und Nachname, E-Mail-Adresse oder Benutzerattribute. Erst danach übermittelt OpenOlat die Daten und die Kursinformationen geschützt an die Lernapplikation. Diese Frage lässt sich abschalten, siehe [Zustimmung "Datenübertragung" unterdrücken](#suppress_consent).
 * OpenOlat fragt später nur dann erneut nach der Zustimmung, wenn sich die übermittelten Daten ändern.
 * Danach zeigt OpenOlat die Startseite des Kursbausteins mit dem Button "LTI-Lerninhalt anzeigen". Nach dem Klick prüft die Lernapplikation die Anfrage und erscheint im Kurs. Mit der Option "Inhalt automatisch starten" entfällt dieser Zwischenschritt.
@@ -31,13 +31,13 @@ So läuft der Start einer LTI-Seite ab:
 
     Für "LTI 1.3" muss das Modul "LTI 1.3" in der System-Administration eingeschaltet sein. Vorkonfigurierte Tools richten Systemadministrator:innen ebenfalls dort ein. "LTI 1.0 / 1.1" steht immer zur Wahl.
 
-Im Kurseditor legen Sie im Tab "Seiteninhalt" fest, welche Lernapplikation der Kursbaustein startet, welche Daten OpenOlat dabei übermittelt und ob die Lernapplikation Punkte an OpenOlat zurückgibt. Der Tab hat zwei Bereiche: "Konfiguration LTI Seite" und "Konfiguration Bewertung". Welche Felder erscheinen, hängt von der gewählten "LTI Version" ab.
+Im Kurseditor legen Sie im Tab "Seiteninhalt" fest, welche Lernapplikation der Kursbaustein startet, welche Daten OpenOlat dabei übermittelt und ob die Lernapplikation Punkte an OpenOlat zurückgibt. Der Tab hat zwei Bereiche: "Konfiguration LTI Seite" und "Konfiguration Bewertung". Welche Felder erscheinen, hängt von der gewählten "LTI-Version" ab.
 
 ![LTI Version LTI 1.3 mit Button Inhalt auswählen und den Angaben zur Verbindung, unten der Bereich Konfiguration Bewertung mit Punkte übertragen und Skalierungsfaktor](assets/course_element_lti_page_content_v3_de.png){ class="shadow lightbox" title="Tab Seiteninhalt im Kurseditor · 2026.11.04" }
 
 ### Konfiguration LTI Seite {: #lti_configuration}
 
-#### LTI Version {: #lti_version}
+#### LTI-Version {: #lti_version}
 
 Hier wählen Sie, wie OpenOlat die externe Lernapplikation anbindet. Zur Wahl stehen "LTI 1.0 / 1.1", "LTI 1.3" und die Tools, die Systemadministrator:innen in der System-Administration für alle Kurse vorkonfiguriert haben. Wir empfehlen "LTI 1.3", die ältere Version bleibt aus Kompatibilitätsgründen wählbar. "LTI 1.3" und die vorkonfigurierten Tools stehen zur Wahl, sobald das Modul "LTI 1.3" eingeschaltet ist: [LTI aktivieren](../../manual_admin/administration/LTI_Integrations/index.de.md#activate_lti)<br>
 Wählen Sie ein vorkonfiguriertes Tool, übernimmt OpenOlat die Angaben zur Verbindung aus dessen Konfiguration und trägt die URL des Tools im Feld "URL" vor. Von den Angaben zur Verbindung zeigt der Tab dann nur die "Deployment-ID".<br>
@@ -113,7 +113,7 @@ In diesem Bereich legen Sie fest, ob die Lernapplikation Punkte an OpenOlat send
 
 #### Punkte übertragen {: #transfer_score}
 
-Mit diesem Schalter wird die LTI-Seite zum bewertbaren Kursbaustein: Die externe Lernapplikation sendet Punkte an OpenOlat. Die Punkte erscheinen im Bewertungswerkzeug, bei der teilnehmenden Person auf der Startseite des Kursbausteins und im Leistungsnachweis. Ist der Schalter ausgeschaltet, ist die LTI-Seite nicht bewertbar, und OpenOlat zeigt keine Punkte an. Wie die Lernapplikation die Punkte sendet, hängt von der "LTI Version" ab:<br>
+Mit diesem Schalter wird die LTI-Seite zum bewertbaren Kursbaustein: Die externe Lernapplikation sendet Punkte an OpenOlat. Die Punkte erscheinen im Bewertungswerkzeug, bei der teilnehmenden Person auf der Startseite des Kursbausteins und im Leistungsnachweis. Ist der Schalter ausgeschaltet, ist die LTI-Seite nicht bewertbar, und OpenOlat zeigt keine Punkte an. Wie die Lernapplikation die Punkte sendet, hängt von der "LTI-Version" ab:<br>
 **LTI 1.3:** über den Bewertungsdienst (Assignment and Grade Services). OpenOlat bietet ihn der Lernapplikation nur an, wenn "Punkte übertragen" eingeschaltet ist. Die Lernapplikation kann darüber auch lesen, welche Punkte OpenOlat für den Kursbaustein schon gespeichert hat.<br>
 **LTI 1.0 / 1.1:** über Basic Outcomes, nach dem LTI-Standard als Wert von 0 bis 1.<br>
 Bei allen LTI-Versionen übernimmt OpenOlat Punkte nur für Teilnehmer:innen des Kurses. Besitzer:innen und Betreuer:innen, die im Kurs nicht zugleich Teilnehmer:innen sind, erhalten keine Punkte.

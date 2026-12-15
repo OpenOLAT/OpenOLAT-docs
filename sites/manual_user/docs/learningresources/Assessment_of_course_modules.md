@@ -6,7 +6,7 @@ In the assessment tool, owners and coaches of a course assess the performance of
 * Assessment
 * Portfolio task
 * Course element "Structure" and the overall course assessment
-* Course element "Participant Folder"
+* Course element "Participant folder"
 * Integrated external modules such as SCORM and LTI
 * [Task and group task](Assessing_tasks_and_group_tasks.md)
 * [Tests](Assessing_tests.md)

@@ -37,7 +37,7 @@ Geben Autor:innen ihre Fragen in den [Beurteilungsprozess](Question_Bank_Review_
 
 Mit Fachbereichen verschlagworten Sie Fragen (Items) nach ihrem Fach. OpenOlat zeigt die Fachbereiche in einer hierarchischen Struktur. Diese bildet zum Beispiel in Ausbildungsorganisationen mögliche Studiengänge ab, in der Privatwirtschaft eventuell Organisationseinheiten.
 
-Hinter den Fachbereichen steht eine [Taxonomie](../../manual_admin/administration/Modules_Taxonomy.de.md): Jeder Fachbereich ist eine Ebene dieser Taxonomie. Neue Fachbereiche fügen Sie mit der Schaltfläche "Neue Taxonomieebene erstellen" oder mit "Taxonomieebenen importieren" hinzu. Bestehende Fachbereiche bearbeiten Sie ebenfalls hier.
+Hinter den Fachbereichen steht eine [Taxonomie](../../manual_admin/administration/Modules_Taxonomy.de.md): Jeder Fachbereich ist eine Ebene dieser Taxonomie. Neue Fachbereiche fügen Sie mit der Schaltfläche "Neue Taxonomieebene erstellen" oder mit "Taxonomie importieren" hinzu. Bestehende Fachbereiche bearbeiten Sie ebenfalls hier.
 
 Eine Frage kommt nur mit einem Fachbereich in den Beurteilungsprozess. Autor:innen wählen ihn beim Erstellen der Frage, in ihren Metadaten oder im Dialog, mit dem sie den Beurteilungsprozess starten. Beurteilen dürfen die Frage alle Personen, die im selben Fachbereich die Kompetenz "Unterrichten" oder "Verwalten" haben. Diese Kompetenzen ordnen Sie den Personen hier zu: Wählen Sie einen Fachbereich und öffnen Sie den Tab "Kompetenzen". Über den Fachbereich findet OpenOlat so zu jeder Frage die Personen, die sie beurteilen.
 

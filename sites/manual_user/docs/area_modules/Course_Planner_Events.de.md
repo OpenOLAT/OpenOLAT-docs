@@ -107,7 +107,7 @@ Erstellen Sie mit "Termin hinzufügen" einen Termin für einen Kurs, schaltet Op
 !!! tip "Damit ein Termin auch im Kalender erscheint"
 
     Ein Termin wird nur dann im Kurskalender eingetragen, wenn die Durchführung mit einem Kurs verknüpft ist und für diesen Kurs die Kalendersynchronisation eingeschaltet ist. Ist kein Kurs verknüpft, bleibt der Termin im Course Planner sichtbar, erscheint aber in keinem Kalender. Die Synchronisation schalten Sie im Kurs ein unter<br>
-    `Kurs > Administration > Einstellungen > Tab Durchführung > Kurs Kalender synchronisieren`<br>
+    `Kurs > Administration > Einstellungen > Tab Durchführung > Kurskalender synchronisieren`<br>
     Mehr dazu unter [Kurseinstellungen, Tab Durchführung](../learningresources/Course_Settings_Execution.de.md#course_calendar_sync).
 
 [Zum Seitenanfang ^](#events)

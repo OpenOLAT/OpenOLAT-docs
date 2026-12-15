@@ -3,7 +3,7 @@
 Accounts that nobody has logged in to for a long time are deactivated by the automatic user lifecycle and deleted after a further period. This way only accounts that are still needed stay active, without anyone checking each account individually. Both steps only run once you switch them on with the toggles "Deactivate accounts after inactivity" and "Delete inactive accounts". [:octicons-tag-16:{ title="from Release 15.1 (OO-4460)" }](https://track.frentix.com/issue/OO-4460)
 
 If an account carries an expiry date, OpenOlat deactivates it once the date is reached. You define the notifications for this on the same page in the area "Account expiration". You see the menu item with the role system administrator. You configure both there in the system administration under:<br>
-`Administration > Life cycles > User`
+`Administration > Lifecycles > User`
 
 ## Account expiration and automatic user lifecycle [:octicons-tag-16:{ title="from Release 21.1 (OO-8382)" }](https://track.frentix.com/issue/OO-8382) {: #account_expiration_and_lifecycle}
 
@@ -28,8 +28,8 @@ Three steps end the use of an account: the account expiration, the deactivation 
 | Step | Trigger | Where you set it | Mail notification | Version |
 |------|---------|------------------|-------------------|---------|
 | Account expiration | The expiry date stored for the account is reached. | You set the date per account in the user management: when creating it under `User management > Create user` or subsequently under `User management > "Account of the person" > Tab "Account"`. The actions "Import users" and "Create temp. users" in the user management and the action "Change user settings" for selected accounts in the account search set it as well. | Before and after the account expiration, in the area "Account expiration" | :octicons-tag-16:{ title="from Release 15.4" } |
-| Deactivation | The person does not log in for the configured number of days. | Automatically: toggle "Deactivate accounts after inactivity" and field "Num. of days before deactivation" in the system administration under `Administration > Life cycles > User`. Manually: status "Inactive" under `User management > "Account of the person" > Tab "Account"`. | Before and after the deactivation, in the area "Automatic user lifecycle" | :octicons-tag-16:{ title="from Release 15.1" } |
-| Deletion | The account stays inactive for the configured time after the deactivation. | Automatically: toggle "Delete inactive accounts" and field "Num. of days before deletion" in the system administration under `Administration > Life cycles > User`. Manually: action "Delete user" under `User management > Delete user`. | Before and after the deletion, in the area "Automatic user lifecycle" | :octicons-tag-16:{ title="from Release 15.1" } |
+| Deactivation | The person does not log in for the configured number of days. | Automatically: toggle "Deactivate accounts after inactivity" and field "Num. of days before deactivation" in the system administration under `Administration > Lifecycles > User`. Manually: status "Inactive" under `User management > "Account of the person" > Tab "Account"`. | Before and after the deactivation, in the area "Automatic user lifecycle" | :octicons-tag-16:{ title="from Release 15.1" } |
+| Deletion | The account stays inactive for the configured time after the deactivation. | Automatically: toggle "Delete inactive accounts" and field "Num. of days before deletion" in the system administration under `Administration > Lifecycles > User`. Manually: action "Delete user" under `User management > Delete user`. | Before and after the deletion, in the area "Automatic user lifecycle" | :octicons-tag-16:{ title="from Release 15.1" } |
 
 !!! info "Important"
     The area "Account expiration" only configures the notifications. There is no system-wide expiry date: each account carries the date individually.

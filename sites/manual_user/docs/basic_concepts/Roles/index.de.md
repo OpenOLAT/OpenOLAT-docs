@@ -390,7 +390,7 @@ Dort stehen jede Rolle und ihre Gegenrolle als eigene Einträge. Ein Klick auf e
 [Kursbaustein "Themenbörse" >](../../learningresources/Course_Element_Topic_Broker.de.md)<br>
 [Kursbaustein "Übung" >](../../learningresources/Course_Element_Practice.de.md)<br>
 [Kursbaustein "Umfrage" >](../../learningresources/Course_Element_Survey.de.md)<br>
-[Kursbaustein "Video Livestream" >](../../learningresources/Course_Element_Video_Livestream.de.md)<br>
+[Kursbaustein "Video-Livestream" >](../../learningresources/Course_Element_Video_Livestream.de.md)<br>
 [Kursbaustein "Videoaufgabe" >](../../learningresources/Course_Element_Video_Task.de.md)<br>
 [Prüfungsverwaltung: Prüfungsmodus >](../../learningresources/Assessment_mode.de.md)<br>
 [Gruppen >](../../groups/index.de.md)<br>

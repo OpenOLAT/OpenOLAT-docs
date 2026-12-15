@@ -21,7 +21,7 @@ Für jedes externe Tool wird eine eigene Konfiguration angelegt. Verwenden Sie d
 
 !!! info "Wichtig"
 
-    Wird ein externes Tool in mehreren OpenOlat-Kursen genutzt, genügt es, das Tool in der System-Administration einmal zu konfigurieren. Die weitere Konfiguration pro Kurs legen die Kursbesitzer:innen im Kurseditor fest, im [Kursbaustein "LTI-Seite"](../../../manual_user/learningresources/Course_Element_LTI_Page.de.md), Tab "Seiteninhalt". Ein Tool für einen einzelnen Kurs richten Kursbesitzer:innen auch ohne die System-Administration direkt im Kursbaustein ein, mit der "LTI Version" "LTI 1.3".
+    Wird ein externes Tool in mehreren OpenOlat-Kursen genutzt, genügt es, das Tool in der System-Administration einmal zu konfigurieren. Die weitere Konfiguration pro Kurs legen die Kursbesitzer:innen im Kurseditor fest, im [Kursbaustein "LTI-Seite"](../../../manual_user/learningresources/Course_Element_LTI_Page.de.md), Tab "Seiteninhalt". Ein Tool für einen einzelnen Kurs richten Kursbesitzer:innen auch ohne die System-Administration direkt im Kursbaustein ein, mit der "LTI-Version" "LTI 1.3".
 
 ## Konfiguration {: #config}
 

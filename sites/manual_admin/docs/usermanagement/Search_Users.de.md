@@ -164,7 +164,7 @@ Unter dem Menü "Vordefinierte Suchabfragen" finden Sie oft benutzte Suchabfrage
 * Neu seit 1 Monat
 * Neu seit 6 Monaten
 * Neue Konten
-* Globale Rollen ausserhalb der Standard-org
+* Globale Rollen ausserhalb der Standardorganisation
 
 Die Einträge "Konten ohne E-Mail", "Benutzer:innen ohne Organisation" und "Konten E-Mail-Duplikate" sehen nur Administrator:innen und Rollenverwalter:innen.
 

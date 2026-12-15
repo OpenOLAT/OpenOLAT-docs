@@ -403,7 +403,7 @@ nav:
           - Work on (participants): "learningresources/Course_Element_Task/Task_Participants.md"
           - Supervise: "learningresources/Course_Element_Task/Task_Coaching.md"
           - Peer review: "learningresources/Course_Element_Task/Task_Peer_Review.md"
-        - Grouptask: "learningresources/Course_Element_Grouptask.md"
+        - Group task: "learningresources/Course_Element_Grouptask.md"
         - Portfolio task: "learningresources/Course_Element_Portfolio_Task.md"
         - Test:
           - "learningresources/Course_Element_Test/index.md"
@@ -421,7 +421,7 @@ nav:
         - Wiki: "learningresources/Course_Element_Wiki.md"
         - Forum: "learningresources/Course_Element_Forum.md"
         - File dialog: "learningresources/Course_Element_File_Dialog.md"
-        - Participant Folder: "learningresources/Course_Element_Participant_Folder.md"
+        - Participant folder: "learningresources/Course_Element_Participant_Folder.md"
         - Participant list: "learningresources/Course_Element_Participant_List.md"
         - Adobe Connect: "learningresources/Course_Element_Adobe_Connect.md"
         - BigBlueButton:
@@ -436,7 +436,7 @@ nav:
           - FAQ: "learningresources/zoom/faq.md"
       - Administration and organisation:
         - learningresources/Course_Elements/Administration_and_Organisation/index.md
-        - Enrolment: "learningresources/Course_Element_Enrolment.md"
+        - Enrollment: "learningresources/Course_Element_Enrolment.md"
         - Info messages: "learningresources/Course_Element_Notifications.md"
         - E-mail: "learningresources/Course_Element_EMail.md"
         - Topic broker: "learningresources/Course_Element_Topic_Broker.md"

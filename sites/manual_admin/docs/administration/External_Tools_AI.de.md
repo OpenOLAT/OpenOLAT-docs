@@ -70,10 +70,10 @@ Im Tab "KI-Anbieter" konfigurieren Sie auch einen generischen OpenAI-kompatiblen
 Nach dem Speichern testen Sie mit dem Button "Verbindung prüfen" die Erreichbarkeit des Servers.
 
 
-#### ONNX Einbettungsmodell [:octicons-tag-16:{ title="ab Release 21.0 (OO-9428)" }](https://track.frentix.com/issue/OO-9428){:target="_blank"} {: #onnx_embedding_model}
+#### ONNX-Einbettungsmodell [:octicons-tag-16:{ title="ab Release 21.0 (OO-9428)" }](https://track.frentix.com/issue/OO-9428){:target="_blank"} {: #onnx_embedding_model}
 
 Soll die Taxonomie-Zuordnung (Embeddings) ohne externen KI-Anbieter laufen, setzen Sie ein ONNX Einbettungsmodell ein: OpenOlat lädt es aus einem Modellverzeichnis auf dem eigenen Server, braucht keinen API Schlüssel, und kein Text verlässt den Server.<br>
-Sobald im Modellverzeichnis ein Modell liegt, zeigt die System-Administration unter `Administration > Externe Werkzeuge > KI-Modul` im Tab "KI-Anbieter" den Abschnitt "ONNX Einbettungsmodell" mit den erkannten Modellen. Dort erkennt "Neu einlesen" neu abgelegte Modelle, und "Validieren" prüft, ob jedes Modell korrekt geladen wird. Im Tab "KI-Funktionen" wählen Sie danach bei der Taxonomie-Zuordnung (Embeddings) den Anbieter "Local ONNX" und das Einbettungsmodell, siehe [Modul Taxonomie: Automatische Zuordnung per KI](Modules_Taxonomy.de.md#ai_matching).
+Sobald im Modellverzeichnis ein Modell liegt, zeigt die System-Administration unter `Administration > Externe Werkzeuge > KI-Modul` im Tab "KI-Anbieter" den Abschnitt "ONNX-Einbettungsmodell" mit den erkannten Modellen. Dort erkennt "Neu einlesen" neu abgelegte Modelle, und "Validieren" prüft, ob jedes Modell korrekt geladen wird. Im Tab "KI-Funktionen" wählen Sie danach bei der Taxonomie-Zuordnung (Embeddings) den Anbieter "Local ONNX" und das Einbettungsmodell, siehe [Modul Taxonomie: Automatische Zuordnung per KI](Modules_Taxonomy.de.md#ai_matching).
 
 !!! info "frentix-Kund:innen"
 
@@ -93,7 +93,7 @@ Sie konfigurieren jede KI-Funktion einzeln. Die verfügbaren Modelle lädt OpenO
 * ob KI verwendet werden soll (Schalter "Funktion aktivieren"),
 * welcher KI-Anbieter (Feld "KI-Anbieter"),
 * welches Modell verwendet werden soll (Feld "Sprachmodell"; beim Bildbeschreibungs-Generator "Vision-Modell", bei der Taxonomie-Zuordnung "Einbettungsmodell"),
-* und ob die Funktion für Personen ohne eigene Wahl läuft (Schalter "Vorgabe für Personen", nur bei "Bildbeschreibungs-Generator" und "Essay Bewertung", siehe [Vorgabe für Personen](#ai_user_default)).
+* und ob die Funktion für Personen ohne eigene Wahl läuft (Schalter "Vorgabe für Personen", nur bei "Bildbeschreibungs-Generator" und "Essay-Bewertung", siehe [Vorgabe für Personen](#ai_user_default)).
 
 **KI lässt sich in die folgenden Funktionen einbinden**:
 
@@ -124,14 +124,14 @@ Der Dialog "Bildbeschreibungs-Generator Test" zeigt das "Eingabebild", ein feste
 
 ### Vorgabe für Personen [:octicons-tag-16:{ title="ab Release 21.1 (OO-9784)" }](https://track.frentix.com/issue/OO-9784){:target="_blank"} {: #ai_user_default}
 
-Zwei KI-Funktionen arbeiten mit Inhalten einer Person, ohne dass die Person sie aufruft: der "Bildbeschreibungs-Generator" beschreibt jedes hochgeladene Bild, die "Essay Bewertung" korrigiert Freitextantworten in einem Quiz. Für diese beiden Funktionen legen Sie im Tab "KI-Funktionen" mit dem Schalter "Vorgabe für Personen" fest, was für Personen gilt, die selbst nichts gewählt haben. Jede Person kann die Vorgabe in ihren persönlichen Einstellungen im Tab "KI-Einstellungen" überschreiben, siehe [Persönliche Konfiguration: Einstellungen](../../manual_user/personal_menu/Settings.de.md#tab_ai_settings). Die übrigen KI-Funktionen ruft eine Person selbst auf, sie brauchen keine Vorgabe.
+Zwei KI-Funktionen arbeiten mit Inhalten einer Person, ohne dass die Person sie aufruft: der "Bildbeschreibungs-Generator" beschreibt jedes hochgeladene Bild, die "Essay-Bewertung" korrigiert Freitextantworten in einem Quiz. Für diese beiden Funktionen legen Sie im Tab "KI-Funktionen" mit dem Schalter "Vorgabe für Personen" fest, was für Personen gilt, die selbst nichts gewählt haben. Jede Person kann die Vorgabe in ihren persönlichen Einstellungen im Tab "KI-Einstellungen" überschreiben, siehe [Persönliche Konfiguration: Einstellungen](../../manual_user/personal_menu/Settings.de.md#tab_ai_settings). Die übrigen KI-Funktionen ruft eine Person selbst auf, sie brauchen keine Vorgabe.
 
-* **"Ein"**: Die Funktion läuft für alle, die in ihren persönlichen Einstellungen nichts anderes gewählt haben. Bei der "Essay Bewertung" fragt OpenOlat sie vorher im Dialog "KI-Korrektur", siehe unten.
+* **"Ein"**: Die Funktion läuft für alle, die in ihren persönlichen Einstellungen nichts anderes gewählt haben. Bei der "Essay-Bewertung" fragt OpenOlat sie vorher im Dialog "KI-Korrektur", siehe unten.
 * **"Aus"**: Die Funktion läuft nur für Personen, die sie selbst eingeschaltet haben.
 
 ![Schalter Vorgabe für Personen bei der Essay Bewertung, markiert direkt unter Funktion aktivieren](assets/admin_external_tools_ai_functions_grading_v2_de.png){ class="shadow lightbox" title="Tab KI-Funktionen im KI-Modul, unten · 2026.10.20" }
 
-Der Schalter lässt sich nur bedienen, solange "Funktion aktivieren" eingeschaltet ist. Bei der "Essay Bewertung" fragt OpenOlat Personen ohne eigene Wahl zu Beginn eines Quiz im Dialog "KI-Korrektur", ob die KI ihre Antworten korrigieren darf. Die Vorgabe bestimmt dort, welche Schaltfläche hervorgehoben ist: bei "Ein" "Einmal erlauben", bei "Aus" "Jetzt nicht". Der Dialog erscheint in beiden Fällen.
+Der Schalter lässt sich nur bedienen, solange "Funktion aktivieren" eingeschaltet ist. Bei der "Essay-Bewertung" fragt OpenOlat Personen ohne eigene Wahl zu Beginn eines Quiz im Dialog "KI-Korrektur", ob die KI ihre Antworten korrigieren darf. Die Vorgabe bestimmt dort, welche Schaltfläche hervorgehoben ist: bei "Ein" "Einmal erlauben", bei "Aus" "Jetzt nicht". Der Dialog erscheint in beiden Fällen.
 
 Eine geänderte Vorgabe gilt nur für Personen ohne gespeicherte Wahl. Eine Wahl speichert, wer im Dialog "KI-Korrektur" "Immer erlauben" klickt oder in den persönlichen Einstellungen "Ein" oder "Aus" wählt; "Einmal erlauben" und "Jetzt nicht" gelten nur für das laufende Quiz. Eine Wahl für eine Person setzen können Sie nicht, gespeicherte Wahlen aber an zwei Orten löschen. Danach gilt die Vorgabe, und der Dialog "KI-Korrektur" fragt wieder nach. Die beiden Orte:
 
@@ -224,7 +224,7 @@ Verwalten Sie Ihre Instanzen zentral (z.B. mit Ansible oder Docker-Images) und s
 
 * die KI-Anbieter OpenAI und Anthropic Claude mit ihrem API-Schlüssel und ob sie aktiviert sind,
 * ein generischer KI-Anbieter mit Anbietername, Basis-URL, API-Schlüssel und verfügbaren Modellen,
-* pro KI-Funktion, ob sie aktiviert ist und welchen KI-Anbieter und welches Modell sie verwendet, beim "Bildbeschreibungs-Generator" und bei der "Essay Bewertung" zusätzlich die [Vorgabe für Personen](#ai_user_default),
+* pro KI-Funktion, ob sie aktiviert ist und welchen KI-Anbieter und welches Modell sie verwendet, beim "Bildbeschreibungs-Generator" und bei der "Essay-Bewertung" zusätzlich die [Vorgabe für Personen](#ai_user_default),
 * die [Limits pro Funktion](#ai_function_limits),
 * die Grösse der [KI-Verarbeitungs-Pools](#ai_pools),
 * die Taxonomie-Zuordnung mit KI-Anbieter, Modell und der minimalen Übereinstimmung, ab der OpenOlat eine Taxonomieebene zuordnet, siehe [Modul Taxonomie: Automatische Zuordnung per KI](Modules_Taxonomy.de.md#ai_matching).

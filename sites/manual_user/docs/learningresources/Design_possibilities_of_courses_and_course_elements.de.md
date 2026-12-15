@@ -18,7 +18,7 @@ Im Bereich "Navigation" kann die Sichtbarkeit des Menüs und der Krümelnavigati
 ![Statussymbole an einer Linie links, vor jedem Titel das Symbol des Kursbausteins](assets/lp_icons_DE.png){ class="shadow lightbox" title="Kursmenü mit Pfad und Icons" }
 ![Nur die Titel der Kursbausteine, Statussymbole rechts](assets/no_lp_no_icons_DE.png){ class="shadow lightbox" title="Kursmenü ohne Pfad und Icons" }
 
-Im Bereich "Standard Stil Kursbausteine" legen Sie die Basisdarstellung der Kursbausteine fest: die Auswahl eines Hintergrundbildes, die Definition des Stils sowie die Zuordnung einer Farbkategorie. In der Vorschau sehen Sie die Auswirkungen.
+Im Bereich "Standardstil für Kursbausteine" legen Sie die Basisdarstellung der Kursbausteine fest: die Auswahl eines Hintergrundbildes, die Definition des Stils sowie die Zuordnung einer Farbkategorie. In der Vorschau sehen Sie die Auswirkungen.
 
 Kursbesitzer:innen können für die Darstellung der Kursbausteine ein eigenes Bild hochladen (maximal 4 MB), ein Bild aus der Bibliothek wählen oder auf ein Bild ganz verzichten. Das Bild kann rechts oder links positioniert, als Verlauf rechts oder vollflächig dargestellt werden.
 

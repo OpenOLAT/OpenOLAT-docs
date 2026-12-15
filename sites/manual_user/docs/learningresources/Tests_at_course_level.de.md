@@ -19,7 +19,7 @@ Den Kurseditor öffnen Besitzer:innen des Kurses, Lernressourcenverwalter:innen 
 * Tab ["Kommunikation"](Course_Element_Test/Test_Setup.de.md#tab_communication): ob Teilnehmende während des Tests Chat-Anfragen an die Betreuer:innen oder Besitzer:innen des Kurses senden.
 * Tab ["HighScore"](Course_Element_Test/Test_Setup.de.md#tab_highscore): eine Rangliste der Testergebnisse.
 * Tab ["Korrektor:innen"](Course_Element_Test/Test_Setup.de.md#tab_correctors): die Korrektor:innen aus dem Korrektur-Workflow der Lernressource Test.
-* Tab ["E-Mail Bestätigung"](Course_Element_Test/Test_Setup.de.md#tab_email_confirmation): eine E-Mail an die Teilnehmenden nach der Abgabe des Tests.
+* Tab ["E-Mail-Bestätigung"](Course_Element_Test/Test_Setup.de.md#tab_email_confirmation): eine E-Mail an die Teilnehmenden nach der Abgabe des Tests.
 * Tab ["Erinnerungen"](Course_Element_Test/Test_Setup.de.md#tab_reminders): Erinnerungen per E-Mail nach bestimmten Kriterien.
 * Tab ["Badges"](Course_Element_Test/Test_Setup.de.md#tab_badges): ein Badge für diesen Kursbaustein.
 

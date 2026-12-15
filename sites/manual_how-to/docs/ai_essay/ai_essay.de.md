@@ -34,7 +34,7 @@ OpenOlat benennt die Funktion für jede Rolle mit dem Wort, das zu ihrer Aufgabe
 
 !!! info "frentix-Kund:innen"
 
-    Die Funktion "Essay Bewertung" setzt bei frentix-Kund:innen eine Vereinbarung mit frentix voraus. Danach schaltet die zuständige Kundenberatung bei frentix die Funktion frei.
+    Die Funktion "Essay-Bewertung" setzt bei frentix-Kund:innen eine Vereinbarung mit frentix voraus. Danach schaltet die zuständige Kundenberatung bei frentix die Funktion frei.
 
 Drei Punkte bestimmen den Einsatz:
 
@@ -54,14 +54,14 @@ Für eine bewertete Prüfung nutzen Sie weiterhin den [Kursbaustein Test](../../
 
     Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Einstellungen in den Tabs "KI-Anbieter", "KI-Funktionen" und "KI-Verarbeitungs-Pools".
 
-Die Freitextfrage im Quiz erscheint nur, wenn die KI-Funktion "Essay Bewertung" in der System-Administration aktiviert ist. Die Einstellung prüft eine Person mit der Rolle Systemadministrator:in. Für die Aktivierung wenden Sie sich an Ihre Organisation.
+Die Freitextfrage im Quiz erscheint nur, wenn die KI-Funktion "Essay-Bewertung" in der System-Administration aktiviert ist. Die Einstellung prüft eine Person mit der Rolle Systemadministrator:in. Für die Aktivierung wenden Sie sich an Ihre Organisation.
 
 1. Öffnen Sie als Systemadministrator:in die System-Administration: `Administration > Externe Werkzeuge > KI-Modul`.
 2. Wählen Sie den Tab "KI-Funktionen".
-3. Prüfen Sie die Funktion "Essay Bewertung": Der Schalter "Funktion aktivieren" steht auf "EIN", ein KI-Anbieter und ein Sprachmodell sind gewählt. Den Anbieter richten Sie vorher im Tab [KI-Anbieter](../../manual_admin/administration/External_Tools_AI.de.md#ai_provider) ein.
-4. Für [erzeugte Fragen](#import) prüfen Sie zusätzlich die Funktion "Essay Fragen Generator": Nur mit ihr bietet der Import den Schalter "KI-generiertes Quiz hinzufügen" an. Multiple-Choice-Fragen entstehen beim Import nur, wenn auch die Funktion "MC Fragen Generator" eingerichtet ist. Der Button "KI-Fragen" im Fragenpool erscheint ebenfalls nur mit der Funktion "MC Fragen Generator".
+3. Prüfen Sie die Funktion "Essay-Bewertung": Der Schalter "Funktion aktivieren" steht auf "EIN", ein KI-Anbieter und ein Sprachmodell sind gewählt. Den Anbieter richten Sie vorher im Tab [KI-Anbieter](../../manual_admin/administration/External_Tools_AI.de.md#ai_provider) ein.
+4. Für [erzeugte Fragen](#import) prüfen Sie zusätzlich die Funktion "Essay-Fragen-Generator": Nur mit ihr bietet der Import den Schalter "KI-generiertes Quiz hinzufügen" an. Multiple-Choice-Fragen entstehen beim Import nur, wenn auch die Funktion "MC-Fragen-Generator" eingerichtet ist. Der Button "KI-Fragen" im Fragenpool erscheint ebenfalls nur mit der Funktion "MC-Fragen-Generator".
 
-Zwei Grenzwerte der Funktion "Essay Bewertung" wirken direkt auf Lernende und Autor:innen:
+Zwei Grenzwerte der Funktion "Essay-Bewertung" wirken direkt auf Lernende und Autor:innen:
 
 | Feld | Standardwert | Wirkung |
 |---|---|---|
@@ -88,7 +88,7 @@ Details zu diesen Feldern beschreibt [Externe Werkzeuge: KI-Modul](../../manual_
 
 !!! info "Wichtig"
 
-    Der Eintrag "Freitext" erscheint im Menü "Hinzufügen" nur, wenn die KI-Funktion "Essay Bewertung" aktiviert und mit einem KI-Anbieter und einem Sprachmodell verbunden ist. Fehlt der Eintrag, prüfen Sie die Voraussetzungen im KI-Modul.
+    Der Eintrag "Freitext" erscheint im Menü "Hinzufügen" nur, wenn die KI-Funktion "Essay-Bewertung" aktiviert und mit einem KI-Anbieter und einem Sprachmodell verbunden ist. Fehlt der Eintrag, prüfen Sie die Voraussetzungen im KI-Modul.
 
 [Zum Seitenanfang ^](#ai_essay)
 
@@ -195,7 +195,7 @@ Der Block beginnt mit der **"Beurteilung"** in fünf Stufen: "sehr gut", "gut", 
 
 Die Beurteilung ist eine Einschätzung der KI für die Lernenden. Auf der Ergebnisseite des Quiz zählt eine Freitextantwort als korrekt, wenn die KI ihren Erfüllungsgrad auf mindestens 50 Prozent schätzt. Punkte vergibt das Quiz dabei nicht.
 
-OpenOlat erkennt die Sprache der Antwort und vergleicht sie mit dem Feld "Sprache (BCP-47)" im Bewertungs-Kit. Weicht sie ab, zeigt der Block "KI-Feedback" den Hinweis "Die Sprache deiner Antwort scheint nicht der erwarteten Sprache zu entsprechen." Die KI bewertet die Antwort trotzdem.
+OpenOlat erkennt die Sprache der Antwort und vergleicht sie mit dem Feld "Sprache (BCP-47)" im Bewertungs-Kit. Weicht sie ab, zeigt der Block "KI-Feedback" den Hinweis "Die Sprache Ihrer Antwort scheint nicht der erwarteten Sprache zu entsprechen." Die KI bewertet die Antwort trotzdem.
 
 Unter **"Detailliertes Feedback"** lassen sich weitere Abschnitte aufklappen: "Was gut gelungen ist", "Was fehlt noch" und "Nächster Schritt", dazu die abgedeckten und fehlenden Punkte sowie Rückmeldungen zu Grammatik und Rechtschreibung.
 
@@ -232,7 +232,7 @@ Fragen aus einem Lerntext erzeugen Sie auch im [Fragenpool](../../manual_user/ar
 
 ## Checkliste {: #checklist}
 
-- [x] Ist im KI-Modul die Funktion "Essay Bewertung" aktiv und mit einem Modell verbunden?
+- [x] Ist im KI-Modul die Funktion "Essay-Bewertung" aktiv und mit einem Modell verbunden?
 - [x] Erscheint im Quiz unter "Hinzufügen" der Eintrag "Freitext"?
 - [x] Sind Lernziel, Quelltext-Auszug, Musterantwort, Bloom-Stufe und Sprache erfasst?
 - [x] Ergeben die Gewichte ausgefüllter Schlüsselpunkte und Bewertungskriterien je 1.0?

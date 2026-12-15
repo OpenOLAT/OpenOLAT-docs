@@ -28,7 +28,7 @@ Suchen Sie einen Menüpunkt, sagt Ihnen die Übersicht in einem Satz, wozu er di
 | [Dokumentenpool](../Modules_Document_pool.de.md) | Eine Dokumentenbibliothek bereitstellen, die sich automatisch nach einer Taxonomie und ihren Kompetenzen gliedert. |
 | [COVID-Zertifikat](../Modules_COVID_Certificate.de.md) | Das COVID-Zertifikat mit Gültigkeitsdauer, Erinnerungen und Scan-Einstellungen einschalten. |
 | [Taxonomie](../Modules_Taxonomy.de.md) | Taxonomien für verschiedene Bereiche von OpenOlat erstellen und bearbeiten. |
-| [Livestream](../Modules_Livestream.de.md) | Den Kursbaustein "Video Livestream" verfügbar machen, URL Vorlagen anlegen und den Paella Player konfigurieren. |
+| [Livestream](../Modules_Livestream.de.md) | Den Kursbaustein "Video-Livestream" verfügbar machen, URL Vorlagen anlegen und den Paella Player konfigurieren. |
 | [Zeitabschnitte](../Modules_Time_Period.de.md) | Zeitabschnitte wie Semester anlegen, auf die der Durchführungszeitraum eines Kurses statt auf ein Datum verweist, zum Beispiel "SoSe26" für das Sommersemester 2026. |
 | [Media Center](../Modules_Media_Center.de.md) | Festlegen, welche Rollen Medien im Media Center für andere freigeben dürfen und welche Taxonomien mit dem Media Center verbunden sind. |
 | [Externe Seite](../Modules_External_Page.de.md) | Den Kursbaustein "Externe Seite" einrichten, der Inhalte einer fremden Domäne innerhalb Ihrer OpenOlat-Domäne anzeigt; frentix rät vom Einsatz ab. |

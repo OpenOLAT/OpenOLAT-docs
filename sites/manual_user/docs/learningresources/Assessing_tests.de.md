@@ -131,13 +131,13 @@ War eine Frage fehlerhaft gestellt, behandeln Sie alle Teilnehmenden gleich, ohn
 
 Beide Aktionen öffnen einen Dialog mit demselben Ablauf:
 
-1. Tragen Sie im Pflichtfeld "Zu addierende Punktzahl" bzw. "Neue Punktezahl" den Wert ein. Er muss zwischen der minimalen und der maximalen Punktzahl der Frage liegen. Beim Addieren muss er grösser als 0 sein.
+1. Tragen Sie im Pflichtfeld "Zu addierende Punktzahl" bzw. "Neue Punktzahl" den Wert ein. Er muss zwischen der minimalen und der maximalen Punktzahl der Frage liegen. Beim Addieren muss er grösser als 0 sein.
 2. Erklären Sie im Feld "Kommentar", warum sich die Punkte ändern. OpenOlat hängt den Text bei jeder Person am Ende ihres bestehenden Kommentars an, ein vorhandener Kommentar bleibt erhalten. Das Feld ist freiwillig. [:octicons-tag-16:{ title="ab Release 21.1.1 (OO-9825)" }](https://track.frentix.com/issue/OO-9825)
-3. Bestätigen Sie mit "Punkte addieren" bzw. "Punktezahl setzen". OpenOlat speichert die Punkte und den Kommentar sofort bei allen Teilnehmenden, ein zusätzliches Speichern ist nicht nötig.
+3. Bestätigen Sie mit "Punkte addieren" bzw. "Punktzahl setzen". OpenOlat speichert die Punkte und den Kommentar sofort bei allen Teilnehmenden, ein zusätzliches Speichern ist nicht nötig.
 
 Ist die Frage automatisch korrigiert, weist der Dialog darauf hin, dass die Frage automatisch bewertet wurde, und bittet um einen Kommentar, der den Teilnehmenden die Anpassung erklärt. Halten Sie diese Erklärung bereit, bevor Sie den Dialog öffnen: Ohne sie sehen die Teilnehmenden eine Punktzahl, die nicht zu ihrer Antwort passt.
 
-![Hinweis auf die automatische Bewertung der Frage, Pflichtfeld Neue Punktezahl und Feld Kommentar, der bei allen Teilnehmenden am bestehenden Kommentar angehängt wird](assets/assessing_tests_set_score_all_v1_de.png){ class="shadow lightbox" title="Dialog Punkte für alle Teilnehmenden setzen · 2026.10.22" }
+![Hinweis auf die automatische Bewertung der Frage, Pflichtfeld Neue Punktzahl und Feld Kommentar, der bei allen Teilnehmenden am bestehenden Kommentar angehängt wird](assets/assessing_tests_set_score_all_v1_de.png){ class="shadow lightbox" title="Dialog Punkte für alle Teilnehmenden setzen · 2026.10.22" }
 
 Bei einer automatisch korrigierten Frage gelten diese Punkte als Anpassung, genau wie eine [einzelne Punkteanpassung](#adjust_score). Die Frage trägt danach den Status "Manuell angepasst", auch bei Personen, die keine Antwort abgegeben oder die Frage nicht gelesen haben. Bei einer Frage, die von Hand korrigiert wird, gelten die Punkte als manuelle Korrektur, die Frage trägt den Status "Manuell korrigiert".
 
@@ -147,10 +147,10 @@ Stellt sich nach der Durchführung eines Tests heraus, dass eine automatisch kor
 
 Öffnen Sie im Korrekturwerkzeug die Antwort einer Person auf eine automatisch korrigierte Frage. Das Feld "Punkte" ist schreibgeschützt. Daneben steht der Button "Punkte anpassen".
 
-![Geöffnetes Eingabefenster Punkte anpassen mit dem Pflichtfeld Neue Punktezahl und dem Feld Kommentar für die Erklärung an die Person](assets/assessing_tests_adjust_score_v2_de.png){ class="shadow lightbox" title="Antwort auf eine automatisch korrigierte Frage im Korrekturwerkzeug · 2026.10.22" }
+![Geöffnetes Eingabefenster Punkte anpassen mit dem Pflichtfeld Neue Punktzahl und dem Feld Kommentar für die Erklärung an die Person](assets/assessing_tests_adjust_score_v2_de.png){ class="shadow lightbox" title="Antwort auf eine automatisch korrigierte Frage im Korrekturwerkzeug · 2026.10.22" }
 
 1. Klicken Sie auf "Punkte anpassen". Es öffnet sich ein kleines Eingabefenster.
-2. Tragen Sie im Pflichtfeld "Neue Punktezahl" den neuen Punktwert der Frage ein, nicht die Differenz. Der Wert muss zwischen der minimalen und der maximalen Punktzahl der Frage liegen.
+2. Tragen Sie im Pflichtfeld "Neue Punktzahl" den neuen Punktwert der Frage ein, nicht die Differenz. Der Wert muss zwischen der minimalen und der maximalen Punktzahl der Frage liegen.
 3. Erklären Sie bei Bedarf im Feld "Kommentar", warum Sie die Punkte anpassen. OpenOlat hängt den Text am Ende des Feldes "Kommentar" der Antwort an.
 4. Bestätigen Sie mit "Punkte anpassen".
 5. Speichern Sie die Korrektur mit "Speichern", "Speichern und weiter" oder "Speichern und zur Übersicht". Erst damit sind Punkte und Kommentar gespeichert.
@@ -178,13 +178,13 @@ Die Teilnehmenden sehen in ihren Resultaten nur den Endwert der Frage, nicht die
 
 Wenn Sie die Antwort einer Person öffnen, zeigt der Status auf einen Blick, wie die Frage bewertet ist und ob noch etwas zu tun bleibt:
 
-* **Keine Antwort**: Die Person hat keine Antwort abgegeben oder die Frage nicht gelesen, und es sind keine Punkte von Hand vergeben.
+* **Nicht beantwortet**: Die Person hat keine Antwort abgegeben oder die Frage nicht gelesen, und es sind keine Punkte von Hand vergeben.
 * **Automatisch korrigiert**: OpenOlat hat die Antwort automatisch bewertet.
 * **Manuell angepasst**: Die Punkte einer automatisch korrigierten Frage wurden von Hand geändert, mit "Punkte anpassen" oder mit einer Aktion für alle Teilnehmenden. Das gilt auch, wenn die Person keine Antwort abgegeben hat.
 * **Zu korrigieren**: Die Frage wird von Hand korrigiert und hat noch keine Punkte.
 * **Manuell korrigiert**: Die Frage wird von Hand korrigiert und hat Punkte. Das gilt auch, wenn die Person keine Antwort abgegeben hat.
 
-Hat die Person keine Antwort abgegeben, steht über der Antwort der Hinweis "Diese Frage wurde von der teilnehmenden Person nicht beantwortet." Hat sie die Frage gar nicht geöffnet, lautet er "Diese Frage wurde von der teilnehmenden Person nicht gelesen." Eine nicht gelesene oder nicht beantwortete Frage trägt den Status "Keine Antwort", solange niemand Punkte von Hand vergeben hat. Danach zeigt der Status den Eingriff: "Manuell angepasst" oder "Manuell korrigiert". Den eigenen Wert "Nicht gelesen" zeigt die Markierung rechts neben dem Namen der Person über der Antwort, dort stehen auch "Beantwortet" und "Nicht beantwortet". Denselben Wert zeigt die Fragenliste eines einzelnen Testversuchs, siehe [c) Manuelle Bewertung ausgehend von einer einzelnen Person](#test_runs).
+Hat die Person keine Antwort abgegeben, steht über der Antwort der Hinweis "Diese Frage wurde von der teilnehmenden Person nicht beantwortet." Hat sie die Frage gar nicht geöffnet, lautet er "Diese Frage wurde von der teilnehmenden Person nicht gelesen." Eine nicht gelesene oder nicht beantwortete Frage trägt den Status "Nicht beantwortet", solange niemand Punkte von Hand vergeben hat. Danach zeigt der Status den Eingriff: "Manuell angepasst" oder "Manuell korrigiert". Den eigenen Wert "Nicht gelesen" zeigt die Markierung rechts neben dem Namen der Person über der Antwort, dort stehen auch "Beantwortet" und "Nicht beantwortet". Denselben Wert zeigt die Fragenliste eines einzelnen Testversuchs, siehe [c) Manuelle Bewertung ausgehend von einer einzelnen Person](#test_runs).
 
 Spalten und Registerkarten des Korrekturwerkzeugs verwenden kürzere Bezeichnungen als der Status über der Antwort: die Spalten "#Auto", "#Manuell" und "#Angepasst" sowie die Registerkarten "Manuell" und "Angepasst".
 

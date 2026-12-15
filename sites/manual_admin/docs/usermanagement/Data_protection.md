@@ -23,7 +23,7 @@ Entries in the audit log of the REST API that concern a deleted person are kept 
 ## Automatic user lifecycle [:octicons-tag-16:{ title="from Release 15.1 (OO-4460)" }](https://track.frentix.com/issue/OO-4460) {: #account_lifecycle}
 
 The automatic user lifecycle is the instrument for deletion within a defined period. It runs in two steps: deactivation and deletion. The deactivation depends on the last login, the deletion on the time since the deactivation. Independently of this, the account expiration deactivates an account on its stored expiry date. The deadlines and the notifications for each step are configured in the system administration:<br>
-`Administration > Life cycles > User`
+`Administration > Lifecycles > User`
 
 Deactivation only blocks the login. The account is retained with all its data and can be reactivated. Only deletion anonymises the account and removes data. Whether OpenOlat also carries out the deletion automatically or administrators trigger it manually is set by the toggle "Delete inactive accounts". How the manual deletion works is described on the page [Delete user](Delete_User.md#delete_user_var2).
 

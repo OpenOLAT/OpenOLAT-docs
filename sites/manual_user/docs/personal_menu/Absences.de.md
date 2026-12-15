@@ -10,7 +10,7 @@ Icon | :o_icon_o_icon_lecture:
 Verfügbar seit | Release 12.0 (OO-2636)
 Funktionsgruppe | Persönliche Werkzeuge
 Verwendungszweck | Ihre Termine und Absenzen aus Kursen mit Absenzenmanagement einsehen
-Spezialität / Hinweis | Erscheint nur, wenn die Administration das Modul "Termine / Absenzen" einschaltet
+Spezialität / Hinweis | Erscheint nur, wenn die Administration das Modul "Termine und Absenzen" einschaltet
 
 Ist das Modul Termine und Absenzen eingeschaltet, sehen Sie im persönlichen Menü unter "Absenzen" die Kurse, in denen das Absenzenmanagement verwendet wird. Alle Benutzer:innen können dort ihre eigenen Absenzen ansehen und, soweit erlaubt, bearbeiten.
 
@@ -46,7 +46,7 @@ Die Liste ist vollständig: Sie führt Ihre Termine unabhängig davon, woher der
 
 ## Tab Abmeldung / Dispense {: #tab_notices_dispensation}
 
-Systemadministrator:innen können in der System-Administration unter `Administration > Module > Termine / Absenzen`, Tab "Berechtigungen", die Option "Teilnehmer:innen dürfen sich abmelden" einschalten. Dann erscheint rechts oben der Button "Abmeldung", über den Sie sich selbst von Terminen abmelden. Ansonsten zeigt diese Liste nur die Abmeldungen und Dispense, die Dozent:innen oder Absenzenverwalter:innen für Sie erfasst haben.
+Systemadministrator:innen können in der System-Administration unter `Administration > Module > Termine und Absenzen`, Tab "Berechtigungen", die Option "Teilnehmer:innen dürfen sich abmelden" einschalten. Dann erscheint rechts oben der Button "Abmeldung", über den Sie sich selbst von Terminen abmelden. Ansonsten zeigt diese Liste nur die Abmeldungen und Dispense, die Dozent:innen oder Absenzenverwalter:innen für Sie erfasst haben.
 
 ![Erfasste Abmeldungen und Dispense je Kurs mit Einheiten, Dozenten, Datum, Von, Bis, Begründung und Art, dazu der Filter Anzeige mit Alle oder Unentschuldigt](assets/Abmeldung_Dispense.jpg){ class="shadow lightbox" title="Tab Abmeldung / Dispense in den persönlichen Werkzeugen" }
 
@@ -56,11 +56,11 @@ Systemadministrator:innen können in der System-Administration unter `Administra
 
 ## Tab Rekurse {: #tab_appeals}
 
-Hier sind die eigenen Rekurse aufgelistet. Wer ausser Ihnen sonst noch Ihre Rekurse einsehen darf (Dozent:innen, Klassenlehrer:innen), legen Systemadministrator:innen in der System-Administration fest: `Administration > Module > Termine / Absenzen`, Tab "Berechtigungen".
+Hier sind die eigenen Rekurse aufgelistet. Wer ausser Ihnen sonst noch Ihre Rekurse einsehen darf (Dozent:innen, Klassenlehrer:innen), legen Systemadministrator:innen in der System-Administration fest: `Administration > Module > Termine und Absenzen`, Tab "Berechtigungen".
 
 ![Leere Rekursliste mit der Meldung, dass kein Rekurs den Kriterien entspricht, rechts oben das Filter-Icon](assets/pers_menu_absences_appeals_v2_de.png){ class="shadow lightbox" title="Tab Rekurse in den persönlichen Werkzeugen" }
 
-Sind Sie mit einer eingetragenen Absenz nicht einverstanden, können Sie einen Rekurs einreichen. Nach dem Ende des Termins erscheint das Datum, ab dem der Rekurs möglich ist: die Endzeit des Termins plus die Tage der Sperrfrist. Sobald der Termin automatisch (nach Ablauf der Sperrfrist) oder manuell durch die Dozent:innen auf "Erledigt" gesetzt ist, erscheint das Datum, bis zu dem der Rekurs eingereicht werden kann (Rekursfrist). Anschliessend wird "Geschlossen" angezeigt. Sperrfrist und Rekursfrist legen Systemadministrator:innen systemweit fest, in der System-Administration unter `Administration > Module > Termine / Absenzen`, Tab "Konfiguration". Der Rekurs wird an die Dozent:innen des Termins gesendet.
+Sind Sie mit einer eingetragenen Absenz nicht einverstanden, können Sie einen Rekurs einreichen. Nach dem Ende des Termins erscheint das Datum, ab dem der Rekurs möglich ist: die Endzeit des Termins plus die Tage der Sperrfrist. Sobald der Termin automatisch (nach Ablauf der Sperrfrist) oder manuell durch die Dozent:innen auf "Erledigt" gesetzt ist, erscheint das Datum, bis zu dem der Rekurs eingereicht werden kann (Rekursfrist). Anschliessend wird "Geschlossen" angezeigt. Sperrfrist und Rekursfrist legen Systemadministrator:innen systemweit fest, in der System-Administration unter `Administration > Module > Termine und Absenzen`, Tab "Konfiguration". Der Rekurs wird an die Dozent:innen des Termins gesendet.
 
 [Zum Seitenanfang ^](#pers_tools_absences)
 

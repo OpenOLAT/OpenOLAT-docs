@@ -21,7 +21,7 @@ In der Werkzeugleiste über dem Kopfbereich stehen zwei Aktionen. "Daten exporti
 
 OpenOlat führt jedes Benutzerkonto für sich; Konten lassen sich nicht zusammenführen. Was eine Person in OpenOlat erarbeitet hat, also Kursmitgliedschaften, Testresultate, Leistungsnachweise, Zertifikate und Badges, bleibt dauerhaft mit dem Konto verbunden, auf dem es entstanden ist. So bleibt jeder Nachweis eindeutig einer Anmeldung zugeordnet und später überprüfbar, und die personenbezogenen Daten bleiben auf ein Konto begrenzt.
 
-Ist die Option "Eindeutig" in der System-Administration aktiviert, entstehen keine zwei Konten mit derselben E-Mail-Adresse. Systemadministrator:innen finden die Option im Abschnitt "E-Mail Adresse" unter:<br>
+Ist die Option "Eindeutig" in der System-Administration aktiviert, entstehen keine zwei Konten mit derselben E-Mail-Adresse. Systemadministrator:innen finden die Option im Abschnitt "E-Mail-Adresse" unter:<br>
 `Administration > Core-Konfiguration > E-Mail`, Segment "Einstellungen", siehe [E-Mail Einstellungen](../administration/E-Mail_Settings.de.md#email_address).
 
 !!! tip "Zwei Konten derselben Person"
@@ -176,16 +176,16 @@ Den Reiter erreichen nur Administrator:innen.
 
 ### MCP [:octicons-tag-16:{ title="ab Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912) {: #mcp}
 
-Arbeitet eine Person über den [MCP-Server](../administration/Core_functions/index.de.md#mcp_server) mit einem KI-Client wie Claude Code, zeigt der Reiter "MCP" ihre Profile, unter "Wirksame Tools" die Tools, die sie damit erhält, und die Tokens, mit denen sich ihr KI-Client anmeldet; hier erstellen Sie mit "Token erstellen" ein Token für sie und machen eines mit "Widerrufen" ungültig.
+Arbeitet eine Person über den [MCP-Server](../administration/Core_functions/index.de.md#mcp_server) mit einem KI-Client wie Claude Code, zeigt der Reiter "MCP" ihre Profile, unter "Aktivierte Tools" die Tools, die sie damit erhält, und die Tokens, mit denen sich ihr KI-Client anmeldet; hier erstellen Sie mit "Token erstellen" ein Token für sie und machen eines mit "Widerrufen" ungültig.
 
 Den Reiter zeigt OpenOlat nur bei eingeschaltetem MCP-Server und nicht bei eingeladenen Konten und Gastkonten. Ihn erreichen Systemadministrator:innen, dazu Administrator:innen und Benutzerverwalter:innen, sofern die Person in ihrer Organisation Benutzer:in ist.
 
 [zum Seitenanfang ^](#user_configuration)
 
 
-### Properties
+### Attribute
 
-Der Reiter "Properties" listet die technischen Einträge, die OpenOlat zu diesem Konto speichert, mit den Spalten "Kategorie", "Gruppe", "Ressource", "Name", "Wert", "Erstellt" und "Geändert". Die Tabelle laden Sie bei Bedarf herunter, einen einzelnen Eintrag löschen Sie mit "Löschen".
+Der Reiter "Attribute" listet die technischen Einträge, die OpenOlat zu diesem Konto speichert, mit den Spalten "Kategorie", "Gruppe", "Ressource", "Name", "Wert", "Erstellt" und "Geändert". Die Tabelle laden Sie bei Bedarf herunter, einen einzelnen Eintrag löschen Sie mit "Löschen".
 
 Den Reiter erreichen nur Administrator:innen.
 
@@ -328,9 +328,9 @@ Den Reiter zeigt OpenOlat nur, wenn Rollen für Person zu Person eingeschaltet s
 
 Braucht eine Person mehr Speicherplatz, als der systemweite Standardwert vorsieht, etwa weil sie als Autor:in viele Videos in ihre Kurse einbindet, erhöhen Sie hier ihre Quota, ohne den Wert für alle anderen zu verändern. Den Reiter erreichen Administrator:innen, Benutzerverwalter:innen und Rollenverwalter:innen.
 
-Der Reiter zeigt eine Tabelle mit zwei Zeilen, "Persönliche Dateien" und "Media Center". Je Zeile stehen "Anzahl Dateien", "Grösse", "Quota", "Upload Limite" und unter "Derzeit verwendet" ein Balken für den belegten Anteil der Quota. [:octicons-tag-16:{ title="ab Release 18.1 (OO-7024)" }](https://track.frentix.com/issue/OO-7024)
+Der Reiter zeigt eine Tabelle mit zwei Zeilen, "Persönliche Dateien" und "Media Center". Je Zeile stehen "Anzahl Dateien", "Grösse", "Quota", "Upload-Limite" und unter "Derzeit verwendet" ein Balken für den belegten Anteil der Quota. [:octicons-tag-16:{ title="ab Release 18.1 (OO-7024)" }](https://track.frentix.com/issue/OO-7024)
 
-Die Aktion "Quota editieren" am Ende einer Zeile öffnet den gleichnamigen Dialog mit den Feldern "Pfad", "Quota (KB)" und "Upload Limite (KB)". Darunter listet der Dialog unter "Default Quotas" die Standardwerte und hebt die Zeile hervor, die für diese Person gilt. Eine hier gesetzte Quota gilt nur für diese Person und übersteuert den Standardwert. Öffnen Sie den Dialog aus der Zeile "Media Center" des Reiters, trägt das Feld "Pfad" den Pfad des Media Centers: Die neue Quota vergrössert nur das Media Center, die persönlichen Dateien behalten ihren Wert. Mit "Auf Default Quota zurücksetzen" gilt wieder der Standardwert.
+Die Aktion "Quota editieren" am Ende einer Zeile öffnet den gleichnamigen Dialog mit den Feldern "Pfad", "Quota (KB)" und "Upload-Limite (KB)". Darunter listet der Dialog unter "Default Quotas" die Standardwerte und hebt die Zeile hervor, die für diese Person gilt. Eine hier gesetzte Quota gilt nur für diese Person und übersteuert den Standardwert. Öffnen Sie den Dialog aus der Zeile "Media Center" des Reiters, trägt das Feld "Pfad" den Pfad des Media Centers: Die neue Quota vergrössert nur das Media Center, die persönlichen Dateien behalten ihren Wert. Mit "Auf Default Quota zurücksetzen" gilt wieder der Standardwert.
 
 Welcher Standardwert gilt, hängt von der Rolle ab: Autor:innen, Lernressourcenverwalter:innen und Administrator:innen erhalten den Wert für Poweruser, alle übrigen den Wert für normale Benutzer:innen. Derselbe Wert gilt zugleich für die persönlichen Dateien und das Media Center. Einen eigenen Standardwert nur für das Media Center gibt es nicht. Die Werte und ihre Bedeutung beschreibt [Dateien und Ordner](../administration/Files_and_Folders.de.md#files_and_folders_quotas).
 
@@ -341,7 +341,7 @@ Welcher Standardwert gilt, hängt von der Rolle ab: Autor:innen, Lernressourcenv
 
 Der Reiter "Termine" zeigt die Termine und Absenzen der Person, etwa um ihre Anwesenheit in einem Kurs nachzuvollziehen.
 
-Den Reiter zeigt OpenOlat nur bei eingeschaltetem Modul "Termine / Absenzen", in der System-Administration unter `Administration > Module > Termine / Absenzen`. Ihn erreichen Administrator:innen, Benutzerverwalter:innen, Rollenverwalter:innen und Principals.
+Den Reiter zeigt OpenOlat nur bei eingeschaltetem Modul "Termine und Absenzen", in der System-Administration unter `Administration > Module > Termine und Absenzen`. Ihn erreichen Administrator:innen, Benutzerverwalter:innen, Rollenverwalter:innen und Principals.
 
 [zum Seitenanfang ^](#user_configuration)
 

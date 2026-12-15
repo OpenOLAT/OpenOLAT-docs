@@ -42,7 +42,7 @@ an Suchmaschinen übergeben werden.
 ## Wie wird diese Funktion generell aktiviert?
 
 Systemadministrator:innen schalten das Modul in der System-Administration ein, unter:<br>
-`Administration > Module > SEO / OAI-PMH Metadaten`
+`Administration > Module > SEO / OAI-PMH-Metadaten`
 
 Standardmässig ist dieses Modul auf jeder Instanz deaktiviert.
 
@@ -100,7 +100,7 @@ erfasst werden. Je mehr Angaben die Autoren also hier einpflegen und je besser d
 *Search Engine Optimization
 
 Optionen zur SEO finden Sie als Systemadministrator:in auf derselben Seite, auf der Sie auch die Funktion generell einschalten, in der System-Administration unter:<br>
-`Administration > Module > SEO / OAI-PMH Metadaten`
+`Administration > Module > SEO / OAI-PMH-Metadaten`
 
 Weitere Informationen finden Sie im Administrationshandbuch: [Modul SEO / OAI-PMH Metadaten](../../manual_admin/administration/Modules_OAI.de.md)
 

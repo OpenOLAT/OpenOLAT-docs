@@ -5,7 +5,7 @@ Wer eine Durchführung öffnet, sieht im Tab "Übersicht" auf einen Blick, wie e
 Der Tab "Übersicht" öffnet sich als erster, sobald Sie eine Durchführung öffnen:<br>
 `Course Planner > Durchführungen > "Ihre Durchführung" > Tab "Übersicht"`
 
-Das Widget "Termine" erscheint nur, wenn das Modul "Termine und Absenzen" systemweit aktiv ist, eingeschaltet in der System-Administration unter `Administration > Module > Termine / Absenzen`. Wann die Widgets "Kursinhalt" und "Katalog" erscheinen, steht beim [Kursinhalt-Widget](#widget_courses) und beim [Katalog-Widget](#widget_offers).
+Das Widget "Termine" erscheint nur, wenn das Modul "Termine und Absenzen" systemweit aktiv ist, eingeschaltet in der System-Administration unter `Administration > Module > Termine und Absenzen`. Wann die Widgets "Kursinhalt" und "Katalog" erscheinen, steht beim [Kursinhalt-Widget](#widget_courses) und beim [Katalog-Widget](#widget_offers).
 
 Wie eine Übersichtsseite aufgebaut ist und wie Sie die Widgets anordnen, ist einmal zentral beschrieben: [Übersichtsseiten und Widgets >](../../basic_concepts/Dashboard_Concept.de.md)
 

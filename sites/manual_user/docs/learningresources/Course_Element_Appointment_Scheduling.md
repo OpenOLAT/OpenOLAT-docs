@@ -212,7 +212,7 @@ Emails to the organizers, on the other hand, are configurable: They are only sen
 
 **Further reading**<br>
 [Course elements at a glance >](Course_Elements/index.md)<br>
-[Course Element "Enrolment" >](Course_Element_Enrolment.md)<br>
+[Course Element "Enrollment" >](Course_Element_Enrolment.md)<br>
 [Course Element "Calendar" >](Course_Element_Calendar.md)<br>
 [Virtual classrooms >](../basic_concepts/Virtual_classrooms.md)
 

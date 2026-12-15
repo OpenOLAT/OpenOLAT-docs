@@ -2,7 +2,7 @@
 
 ## Profile
 
-Name | Participant Folder
+Name | Participant folder
 ---------|----------
 Icon | :o_icon_o_pf_icon:
 Available since | updated in release 18.0

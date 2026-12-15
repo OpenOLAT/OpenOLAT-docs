@@ -203,7 +203,7 @@ Without additional rights, coaches do not open:
 
 * "Settings" with all tabs, from "Metadata" to "Options"
 * "Members management", "Course editor", "Files", "Learning areas", "Reminders", "Assessment management", "Archiving & Reporting", "Course statistics" and "Course DB"
-* "Events and Absences" and "Offer types"
+* "Events and absences" and "Offer types"
 * the status of the course and the actions "Copy", "Duplicate as learning path" and "Delete"
 * "Export content". Exception: if the person also has the role Author in the organisation of the course and the course allows downloading, they see this action.
 
@@ -278,7 +278,7 @@ The right "Members management" includes group management, even if the right "Gro
 
 #### Course editor {: #course_editor}
 
-With this right, members open the course editor in the "Administration" menu of the course. Course members such as coaches use it to edit the course and to configure or add course elements. They cannot create new courses or learning resources with it. In the same menu they also open "Settings", "Files", "Learning areas", "Assessment management", "Reminders" and "Events and Absences", the last three only if the respective function is switched on.<br>
+With this right, members open the course editor in the "Administration" menu of the course. Course members such as coaches use it to edit the course and to configure or add course elements. They cannot create new courses or learning resources with it. In the same menu they also open "Settings", "Files", "Learning areas", "Assessment management", "Reminders" and "Events and absences", the last three only if the respective function is switched on.<br>
 A course that a person edits via this right without being its owner does not appear in their Authoring, even if they otherwise have author rights. Instead, they open the course in the main navigation under "Courses" and find the course editor in the "Administration" menu. In this case, too, coaches and participants only see the course once the owners have published it.<br>
 [More about the course editor >](../../learningresources/General_Configuration_of_Course_Elements.md)
 

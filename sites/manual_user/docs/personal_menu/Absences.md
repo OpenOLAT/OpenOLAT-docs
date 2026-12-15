@@ -10,7 +10,7 @@ Icon | :o_icon_o_icon_lecture:
 Available since | Release 12.0 (OO-2636)
 Functional group | User tools
 Purpose | View your events and absences from courses with absence management
-Specialty / Note | Appears only if the administration enables the module "Events / Absences"
+Specialty / Note | Appears only if the administration enables the module "Events and absences"
 
 If the module Events and Absences is enabled, you see under "Absences" in the personal menu the courses in which absence management is used. All users can view their own absences there and, if permitted, edit them.
 
@@ -32,7 +32,7 @@ In the "Daily overview" tab, you see the events and any absences of the current 
 
 ---
 
-## Tab Events and Absences {: #tab_events_absences}
+## Tab Events and absences {: #tab_events_absences}
 
 Here you find out how many events are recorded per course and how your attendance or absence per course is actually distributed. The progress to date is also displayed. Green stands for attendance in a unit, orange for "excused", red for "unexcused absence" and grey for "dispensed". In addition, further details can be displayed using the "Details" option. A red exclamation mark appears in the column with the warning triangle if the attendance rate falls below the required minimum. Above the table you find the buttons "Print" and "Log".
 
@@ -46,7 +46,7 @@ The list is complete: it holds your events regardless of where the course comes 
 
 ## Tab Notices / Dispensation {: #tab_notices_dispensation}
 
-System administrators can enable the option "Participants are allowed to notify an absence" in the system administration under `Administration > Modules > Events / Absences`, tab "Permissions". The button "Record new notice of absence" then appears at the top right, via which you notify your own absence from events. Otherwise, this list only shows the notices of absence and dispensations that teachers or absence managers have recorded for you.
+System administrators can enable the option "Participants are allowed to notify an absence" in the system administration under `Administration > Modules > Events and absences`, tab "Permissions". The button "Record new notice of absence" then appears at the top right, via which you notify your own absence from events. Otherwise, this list only shows the notices of absence and dispensations that teachers or absence managers have recorded for you.
 
 ![Recorded notices of absence and dispensations per course with units, teachers, date, from, to, reason and type, plus the display filter with All or Not excused](assets/Abmeldung_Dispense.jpg){ class="shadow lightbox" title="Notices / Dispensation tab in the user tools" }
 
@@ -56,11 +56,11 @@ System administrators can enable the option "Participants are allowed to notify 
 
 ## Tab Appeals {: #tab_appeals}
 
-Your own appeals are listed here. Who else is allowed to view your appeals (teachers, master coaches) is determined by system administrators in the system administration: `Administration > Modules > Events / Absences`, tab "Permissions".
+Your own appeals are listed here. Who else is allowed to view your appeals (teachers, master coaches) is determined by system administrators in the system administration: `Administration > Modules > Events and absences`, tab "Permissions".
 
 ![Empty appeal list with the message that no appeal matches the criteria, at the top right the filter icon](assets/pers_menu_absences_appeals_v2_de.png){ class="shadow lightbox" title="Appeals tab in the user tools" }
 
-If you disagree with a recorded absence, you can lodge an appeal. After the end of the event, the date from which the appeal is possible appears: the end time of the event plus the days of the auto-close period. As soon as the event has been set to "Closed" automatically (after the auto-close period has expired) or manually by the teachers, the date by which the appeal can be lodged appears (appeal period). Subsequently, "Closed" is displayed. System administrators set the auto-close period and the appeal period system-wide, in the system administration under `Administration > Modules > Events / Absences`, tab "Configuration". The appeal is sent to the teachers of the event.
+If you disagree with a recorded absence, you can lodge an appeal. After the end of the event, the date from which the appeal is possible appears: the end time of the event plus the days of the auto-close period. As soon as the event has been set to "Closed" automatically (after the auto-close period has expired) or manually by the teachers, the date by which the appeal can be lodged appears (appeal period). Subsequently, "Closed" is displayed. System administrators set the auto-close period and the appeal period system-wide, in the system administration under `Administration > Modules > Events and absences`, tab "Configuration". The appeal is sent to the teachers of the event.
 
 [To the top of the page ^](#pers_tools_absences)
 

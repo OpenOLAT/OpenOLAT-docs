@@ -148,7 +148,7 @@ Die Wahl gilt nur für diese Prüfung. Die Einstellung "Safe Exam Browser - Art 
 - **Eigenes**: Laden Sie mit "Hochladen" eine eigene SEB-Datei hoch. Eine SEB-Datei erstellen Sie mit dem Safe Exam Browser selbst: unter Windows mit seinem Konfigurationswerkzeug, unter macOS in seinen Einstellungen. OpenOlat liest die Einstellungen aus der Datei, berechnet den Konfigurationsschlüssel und zeigt die Einstellungen schreibgeschützt an. Die Datei darf nicht verschlüsselt sein. Ist sie verschlüsselt oder mit einem Passwort geschützt, meldet OpenOlat beim Hochladen: "Die Konfigurationsdatei kann nicht gelesen werden. Bitte stellen Sie sicher, dass die Datei nicht verschlüsselt oder passwortgeschützt ist."
 
 !!! tip "Voraussetzung"
-    Die Vorlagenauswahl "System" steht nur zur Verfügung, wenn in der System-Administration unter `Administration > e-Assessment > Prüfungsverwaltung > Tab "Safe Exam Browser Konfiguration"` mindestens eine aktive Vorlage angelegt ist.
+    Die Vorlagenauswahl "System" steht nur zur Verfügung, wenn in der System-Administration unter `Administration > e-Assessment > Prüfungsverwaltung > Tab "Safe-Exam-Browser-Konfiguration"` mindestens eine aktive Vorlage angelegt ist.
 
 **Vorlage Typ**: Zeigt, ob die Vorlage ein "Formular" oder eine "SEB-Datei" ist. Ein Formular haben Systemadministrator:innen in OpenOlat Feld für Feld ausgefüllt, eine SEB-Datei haben sie hochgeladen. Bei einem Formular steht daneben der Button "Kopie erstellen und anpassen": Er übernimmt die Werte der Vorlage in eine Konfiguration "Benutzerdefiniert", die Sie für diese Prüfung ändern können.
 
@@ -200,7 +200,7 @@ Der Dialog ist kürzer als der eines direkt angelegten Prüfungsmodus und hat ke
 Vorlaufzeit, Nachlaufzeit und die zulässigen IP-Adressen übernimmt OpenOlat beim Markieren des Termins aus den Vorgabewerten. Wo diese stehen, hängt von der Einstellung "Standardkonfiguration überschreiben" ab. Sie steht in den Kurseinstellungen im Abschnitt "Konfiguration Termin- und Absenzenverwaltung im Kurs" unter `Kurs > Administration > Einstellungen > Tab "Durchführung"`:
 
 - **"Ja"**: Es gelten die Felder "Vorlaufzeit", "Nachlaufzeit" und "Erlaubte IP-Adressen" in demselben Abschnitt; "Erlaubte IP-Adressen" erscheint im Dialog als "Zulässige IP-Adressen". Mehr dazu unter [Termin kann als Prüfung markiert werden](Course_Settings_Execution.de.md#event_as_exam).
-- **"Nein"**: Es gelten die Vorgaben der System-Administration unter `Administration > Module > Termine / Absenzen`, siehe [Modul Termine / Absenzen](../../manual_admin/administration/Modules_Events_and_Absences.de.md#event_as_exam).
+- **"Nein"**: Es gelten die Vorgaben der System-Administration unter `Administration > Module > Termine und Absenzen`, siehe [Modul Termine und Absenzen](../../manual_admin/administration/Modules_Events_and_Absences.de.md#event_as_exam).
 
 Ändern Sie die Vorgabewerte später, behalten bereits erstellte Prüfungen ihre Werte.
 

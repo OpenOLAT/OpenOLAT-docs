@@ -184,7 +184,7 @@ Similar to step 2, but for the implementation structure (elements, templates, co
 
 If a parent element is ignored or contains an error, all child objects are automatically excluded from the import as well.
 
-If the module "Events / Absences" is deactivated on the instance, events are automatically set to "Ignored" during the import.
+If the module "Events and absences" is deactivated on the instance, events are automatically set to "Ignored" during the import.
 
 !!! info "Important"
 

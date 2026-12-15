@@ -142,17 +142,17 @@ OpenOlat distinguishes four competence types:
 
 ### Export taxonomy [:octicons-tag-16:{ title="from Release 17.2.0 (OO-6417)" }](https://track.frentix.com/issue/OO-6417){:target="_blank"} {: #export}
 
-With the export you back up a taxonomy or edit many taxonomy levels in Excel. In the tab "Levels", open the three-dot menu and select "Export taxonomy levels". OpenOlat downloads a ZIP archive. It contains an Excel table with the hierarchical structure of the taxonomy levels and the folder "media". In it, each level has a folder with the subfolders "background" and "teaser" and the existing background and teaser images. The [Catalog 2.0](../../manual_user/area_modules/catalog2.0/index.md) shows the images with the respective taxonomy level.
+With the export you back up a taxonomy or edit many taxonomy levels in Excel. In the tab "Levels", open the three-dot menu and select "Export taxonomy". OpenOlat downloads a ZIP archive. It contains an Excel table with the hierarchical structure of the taxonomy levels and the folder "media". In it, each level has a folder with the subfolders "background" and "teaser" and the existing background and teaser images. The [Catalog 2.0](../../manual_user/area_modules/catalog2.0/index.md) shows the images with the respective taxonomy level.
 
-![Opened three-dot menu on the right above the list of taxonomy levels with the entries Export taxonomy levels and Import taxonomy levels: where you start export and import](assets/modules_taxonomy_export_v1_en.png){ class="shadow lightbox" title="Three-dot menu in the Levels tab · 2026.12.07" }
+![Opened three-dot menu on the right above the list of taxonomy levels with the entries Export taxonomy and Import taxonomy: where you start export and import](assets/modules_taxonomy_export_v1_en.png){ class="shadow lightbox" title="Three-dot menu in the Levels tab · 2026.12.07" }
 
 ### Import taxonomy [:octicons-tag-16:{ title="from Release 15.4 (OO-5177)" }](https://track.frentix.com/issue/OO-5177){:target="_blank"} {: #import}
 
-You enter or change many taxonomy levels faster in an Excel list than one by one. In the tab "Levels", open the import via the three-dot menu with "Import taxonomy levels". The wizard leads through three steps: "Insert data", "Review changes" and "Select update mode".
+You enter or change many taxonomy levels faster in an Excel list than one by one. In the tab "Levels", open the import via the three-dot menu with "Import taxonomy". The wizard leads through three steps: "Insert data", "Review changes" and "Select update mode".
 
 **Insert data**
 
-![Sections "Import taxonomy structure" and "Import background/teaser images", each with a link to the template](assets/taxonomy-import-overview.png){ class="shadow lightbox" title="Import taxonomy levels, step Insert data" }
+![Sections "Import taxonomy structure" and "Import background/teaser images", each with a link to the template](assets/taxonomy-import-overview.png){ class="shadow lightbox" title="Import taxonomy, step Insert data" }
 
 The step has two sections. In the section "Import taxonomy structure" you insert taxonomy levels or change existing ones. In the section "Import background/teaser images" you upload images for the taxonomy levels as a ZIP file.
 
@@ -163,31 +163,31 @@ Next to the label "Template", each section offers a template for download:
 
 **Review changes**
 
-![Step "Review changes" with a warning icon per row when the taxonomy level already exists and can be updated](assets/taxonomy-import-step2.jpg){ class="shadow lightbox" title="Import taxonomy levels, step Review changes" }
+![Step "Review changes" with a warning icon per row when the taxonomy level already exists and can be updated](assets/taxonomy-import-step2.jpg){ class="shadow lightbox" title="Import taxonomy, step Review changes" }
 
 In this step OpenOlat lists each taxonomy level from the import with its entries. The columns "Background Image" and "Teaser Image" show whether an image belongs to it. A warning triangle marks taxonomy levels that already exist and can be updated.
 
 **Select update mode**
 
-![Step "Select update mode" with checkbox "Update taxonomies" and the number of affected taxonomy levels](assets/taxonomy-import-step3.jpg){ class="shadow lightbox" title="Import taxonomy levels, step Select update mode" }
+![Step "Select update mode" with checkbox "Update taxonomies" and the number of affected taxonomy levels](assets/taxonomy-import-step3.jpg){ class="shadow lightbox" title="Import taxonomy, step Select update mode" }
 
 Here you decide with the checkmark at "Update taxonomies" whether OpenOlat overwrites the existing taxonomy levels or only adds new ones. Next to it is the number of affected levels. OpenOlat only takes over images when the checkmark is set.
 
 ### Import/add taxonomy structure only {: #import_add_structure}
 
-1. Export the current taxonomy with "Export taxonomy levels", or download the template in the step "Insert data" via "Download Excel template".
+1. Export the current taxonomy with "Export taxonomy", or download the template in the step "Insert data" via "Download Excel template".
 
 2. Add new levels in the Excel table or change existing ones. Enter the complete path, otherwise OpenOlat marks the row with an error message. A parent level must already exist or be in a row before its sublevel.
 
     If you have activated several languages in OpenOlat and use the [Catalog 2.0](../../manual_user/area_modules/catalog2.0/index.md), it is best to maintain title and description in every language. For a further language, copy the columns "Language", "Title" and "Description", append them at the end and enter for each taxonomy level the code of an activated language, such as "EN", with title and description.
 
-3. Select the modified table _without_ the header row, copy it and paste it into the field "Import taxonomy levels". With "Next", OpenOlat checks the cells. Error messages appear directly at the field.
+3. Select the modified table _without_ the header row, copy it and paste it into the field "Import taxonomy". With "Next", OpenOlat checks the cells. Error messages appear directly at the field.
 
 ### Import/add background/teaser image only {: #import_add_media}
 
 ![Folder structure of the unpacked taxonomy export with the subfolders "background" and "teaser" per taxonomy level](assets/taxonomy-media-folder-structure.jpg){ class="shadow lightbox" title="Unpacked export archive of a taxonomy" }
 
-1. If you want to add background or teaser images to an existing taxonomy, first export it with "Export taxonomy levels".
+1. If you want to add background or teaser images to an existing taxonomy, first export it with "Export taxonomy".
 2. Unpack the archive and place the images in the folder "media" in the subfolders "background" and "teaser" of the matching level. A background image may be at most 5 MB, a teaser image at most 2 MB.
 3. Pack the archive again as a ZIP file and upload it in the step "Insert data" in the field "Import background/teaser images (.zip)".
 4. In the step "Select update mode", set the checkmark at "Update taxonomies".

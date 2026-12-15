@@ -53,7 +53,7 @@ The absence management displayed in the main navigation and described below is a
 ## Activation of the "Events and absences" module {: #activation}
 
 As with all modules, system administrators switch this module on. For absence management to be available in the main navigation, the "Events and absences" module must be switched on in the system administration:<br>
-`Administration > Modules > Events / Absences`<br>
+`Administration > Modules > Events and absences`<br>
 Find out more under [Module Events / Absences](../../manual_admin/administration/Modules_Events_and_Absences.md).
 
 In a specific course, OpenOlat switches on the Event & absence management itself as soon as an event is created for the course with "Add event", for example in the Course Planner. Course owners can switch it on and off manually and configure it for the course in the course administration:<br>
@@ -86,7 +86,7 @@ After opening the absence management, the main functions are displayed as tabs:
 
 The cockpit displays the **absences** and **notices** of a day in two sections below each other. The current day is displayed by default, but any other day can be selected in the top right corner.
 
-In both sections, under "Display" you choose whether the list shows all entries ("All") or only the unauthorized ones ("Unauthorized"). This switch is available if the option [Authorized absences](../../manual_admin/administration/Modules_Events_and_Absences.md#authorized_absences) is switched on in the system administration: `Administration > Modules > Events / Absences`, tab "Configuration". This also applies to the tabs Absences and Notices.
+In both sections, under "Display" you choose whether the list shows all entries ("All") or only the unauthorized ones ("Unauthorized"). This switch is available if the option [Authorized absences](../../manual_admin/administration/Modules_Events_and_Absences.md#authorized_absences) is switched on in the system administration: `Administration > Modules > Events and absences`, tab "Configuration". This also applies to the tabs Absences and Notices.
 
 ![Daily overview with two absences and an empty Notices section, each with the Display switch, date selection in the top right corner](assets/absence_mgmt_cockpit1_v1_de.png){ class="shadow lightbox" title="Tab Cockpit of the absence management" }
 
@@ -136,7 +136,7 @@ You can use the search field to search for users, teachers, course titles and ev
 
 ![List of appeals with the status filter pending, rejected and accepted and one accepted appeal](assets/absence_mgmt_appeals1_v1_de.png){ class="shadow lightbox" title="Tab Appeals of the absence management" }
 
-An appeal must be lodged within the specified **appeal period**. System administrators set the appeal period system-wide in the system administration: `Administration > Modules > Events / Absences`, tab "Configuration".
+An appeal must be lodged within the specified **appeal period**. System administrators set the appeal period system-wide in the system administration: `Administration > Modules > Events and absences`, tab "Configuration".
 
 You can use the search field to search for users, teachers and events. The **Status** filter shows the appeals by their state: pending, rejected or accepted. Use **Date** to narrow down the period.
 

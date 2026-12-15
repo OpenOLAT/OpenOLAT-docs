@@ -110,7 +110,7 @@ In der Konfiguration eines Online-Termins öffnet der Link "Raumbuchungen anzeig
 
 ## Terminaufzeichnung [:octicons-tag-16:{ title="ab Release 21.1 (OO-9665)" }](https://track.frentix.com/issue/OO-9665) {: #meeting_recording}
 
-Wer einen Online-Termin aufzeichnet, will die Aufzeichnung danach den Teilnehmenden zeigen, ohne Dateien zu verschicken. Mit der Terminaufzeichnung holt OpenOlat die fertige Aufzeichnung aus Microsoft Teams ab, legt sie beim Online-Termin ab und zeigt sie dort an. Wer sie sehen darf, bestimmen Sie über Rollen. Ist in der System-Administration bei "Terminaufzeichnung automatisch löschen" eine Zahl Tage eingetragen, löscht OpenOlat die Aufzeichnung danach automatisch.
+Wer einen Online-Termin aufzeichnet, will die Aufzeichnung danach den Teilnehmenden zeigen, ohne Dateien zu verschicken. Mit der Terminaufzeichnung holt OpenOlat die fertige Aufzeichnung aus Microsoft Teams ab, legt sie beim Online-Termin ab und zeigt sie dort an. Wer sie sehen darf, bestimmen Sie über Rollen. Ist in der System-Administration bei "Aufzeichnungen automatisch löschen" eine Zahl Tage eingetragen, löscht OpenOlat die Aufzeichnung danach automatisch.
 
 Die Terminaufzeichnung gehört zum Online-Termin, nicht zum Kursbaustein. Sie wirkt darum an allen Orten gleich, an denen Online-Termine mit Microsoft Teams entstehen: Kursbaustein "Microsoft Teams", "Kurs Termine", Kursbaustein "Terminplanung", Gruppen und Betreuer:innen-Chat.
 
@@ -121,14 +121,14 @@ Voraussetzung ist, dass die System-Administration die Funktion "Terminaufzeichnu
 Beim Anlegen oder Bearbeiten eines Online-Termins legen Sie fest, ob und wie er aufgezeichnet wird. Die Standardwerte kommen aus der System-Administration, Sie können sie je Online-Termin ändern.
 
   *  **Terminaufzeichnung**: Mit "Ein" darf der Online-Termin aufgezeichnet werden. Alle Personen müssen dann vor dem Betreten auf der Seite des Online-Termins "Ich bin einverstanden" ankreuzen, und die Auswahl "Teilnehmer:innen können den Termin eröffnen" steht fest auf "Nicht erlaubt". OpenOlat merkt sich die Zustimmung beim Beitritt für diesen Online-Termin und kreuzt sie beim nächsten Aufruf vor. Für Personen, die als Gast angemeldet sind, gilt das nicht. Mit "Aus" wird nichts aufgezeichnet, und die Seite des Online-Termins zeigt keine Aufzeichnungen.
-  *  **Aufnahme starten**: "Automatisch, sobald das Meeting beginnt" oder "Manuell durch die Sitzungsleitung". Die Einstellung wirkt beim ersten Start des Online-Termins. Wer ihn zum ersten Mal startet, sieht neben dem Button "Online-Termin starten" das Kontrollkästchen "Aufzeichnung automatisch starten". Es ist nach dieser Einstellung vorbelegt und lässt sich vor dem Start ändern. Danach zeigt die Seite allen Personen den Button "Meeting beitreten" und kein Kontrollkästchen mehr, auch wenn das Meeting in Microsoft Teams schon beendet ist.
-  *  **Aufnahme automatisch veröffentlichen für**: Die Rollen, die die Aufzeichnung nach dem Online-Termin sehen: "Besitzer:innen / Betreuer:innen", "Teilnehmer:innen des Kurses / der Gruppe", "Alle Teilnehmer:innen des Meetings (ausser Gäste)" und "Gäste". Ist keine Rolle angekreuzt, veröffentlicht OpenOlat die Aufzeichnung nicht automatisch. Sie publizieren sie dann nach dem Online-Termin von Hand.
+  *  **Aufzeichnung starten**: "Automatisch, sobald der Online-Termin beginnt" oder "Manuell durch die Sitzungsleitung". Die Einstellung wirkt beim ersten Start des Online-Termins. Wer ihn zum ersten Mal startet, sieht neben dem Button "Online-Termin starten" das Kontrollkästchen "Aufzeichnung automatisch starten". Es ist nach dieser Einstellung vorbelegt und lässt sich vor dem Start ändern. Danach zeigt die Seite allen Personen den Button "Meeting beitreten" und kein Kontrollkästchen mehr, auch wenn das Meeting in Microsoft Teams schon beendet ist.
+  *  **Aufzeichnung automatisch veröffentlichen für**: Die Rollen, die die Aufzeichnung nach dem Online-Termin sehen: "Besitzer:innen / Betreuer:innen", "Teilnehmer:innen des Kurses / der Gruppe", "Alle Teilnehmer:innen des Online-Termins (ausser Gäste)" und "Gäste". Ist keine Rolle angekreuzt, veröffentlicht OpenOlat die Aufzeichnung nicht automatisch. Sie publizieren sie dann nach dem Online-Termin von Hand.
 
-Die beiden Felder "Aufnahme starten" und "Aufnahme automatisch veröffentlichen für" erscheinen erst, wenn die Terminaufzeichnung eingeschaltet ist.
+Die beiden Felder "Aufzeichnung starten" und "Aufzeichnung automatisch veröffentlichen für" erscheinen erst, wenn die Terminaufzeichnung eingeschaltet ist.
 
 Das Bild zeigt nur den unteren Teil des Formulars. Die übrigen Felder, zum Beispiel den Link "Raumbuchungen anzeigen", beschreibt der Abschnitt [Online-Termin hinzufügen: Die Einstellungen im Detail](#add_meeting).
 
-![Terminaufzeichnung auf Ein, darunter Aufnahme starten und vier Rollen zum Veröffentlichen, die Karte Nicht erlaubt fest gewählt](assets/course_element_microsoft_teams_recording_settings_v1_de.png){ class="shadow lightbox" title="Unterer Teil des Dialogs Online-Termin hinzufügen · 2026.10.05" }
+![Terminaufzeichnung auf Ein, darunter Aufzeichnung starten und vier Rollen zum Veröffentlichen, die Karte Nicht erlaubt fest gewählt](assets/course_element_microsoft_teams_recording_settings_v1_de.png){ class="shadow lightbox" title="Unterer Teil des Dialogs Online-Termin hinzufügen · 2026.10.05" }
 
 ### Aufzeichnungen nach dem Online-Termin {: #recordings_list}
 
@@ -142,9 +142,9 @@ Das Bild zeigt die Seite eines Online-Termins kurz nach dem Ende: Die Aufzeichnu
 
 ![Hinweis Aufzeichnungen mit Ich bin einverstanden über dem Button Meeting beitreten, darunter eine Aufzeichnung noch ohne Link Öffnen](assets/course_element_microsoft_teams_recording_start_page_v1_de.png){ class="shadow lightbox" title="Seite eines Online-Termins mit Terminaufzeichnung · 2026.10.05" }
 
-Besitzer:innen und Betreuer:innen sehen zusätzlich die Spalte "Publizieren" und je Aufzeichnung das Menü "Weitere Aktionen" am Zeilenende. Ist in der System-Administration bei "Terminaufzeichnung automatisch löschen" eine Zahl Tage eingetragen, zeigt ihnen die Spalte "Wird nicht automatisch gelöscht" (Schloss-Symbol), welche Aufzeichnungen davon ausgenommen sind.
+Besitzer:innen und Betreuer:innen sehen zusätzlich die Spalte "Veröffentlichen" und je Aufzeichnung das Menü "Weitere Aktionen" am Zeilenende. Ist in der System-Administration bei "Aufzeichnungen automatisch löschen" eine Zahl Tage eingetragen, zeigt ihnen die Spalte "Wird nicht automatisch gelöscht" (Schloss-Symbol), welche Aufzeichnungen davon ausgenommen sind.
 
-"Publizieren" öffnet das Fenster "Publizieren für:" mit denselben vier Rollen wie im Online-Termin. Angekreuzt sind die Rollen, für die die Aufzeichnung bereits veröffentlicht ist. Der Button "Publizieren" übernimmt die Auswahl. So geben Sie eine Aufzeichnung nachträglich frei oder ziehen die Freigabe zurück.
+"Veröffentlichen" öffnet das Fenster "Veröffentlichen für:" mit denselben vier Rollen wie im Online-Termin. Angekreuzt sind die Rollen, für die die Aufzeichnung bereits veröffentlicht ist. Der Button "Veröffentlichen" übernimmt die Auswahl. So geben Sie eine Aufzeichnung nachträglich frei oder ziehen die Freigabe zurück.
 
 ![Vier Rollen zum Publizieren, angekreuzt nur Besitzer:innen / Betreuer:innen, darunter der Button Publizieren](assets/course_element_microsoft_teams_recording_publish_v1_de.png){ class="shadow lightbox" title="Fenster Publizieren für in der Liste Aufzeichnungen · 2026.10.05" }
 

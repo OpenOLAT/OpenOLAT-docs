@@ -1,16 +1,16 @@
-# Modul Termine / Absenzen {: #module_events_and_absences}
+# Modul Termine und Absenzen {: #module_events_and_absences}
 
 !!! info "frentix-Kund:innen"
     Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Aktivierung.
 
-Mit dem Modul "Termine / Absenzen" erfassen Kurse ihre Termine sowie die Anwesenheit und die Absenzen der Teilnehmenden. Nach einer Neuinstallation ist das Modul ausgeschaltet; nutzbar ist es, sobald es in der System-Administration aktiviert ist. Systemadministrator:innen finden die Konfiguration unter:<br>
-`Administration > Module > Termine / Absenzen`
+Mit dem Modul "Termine und Absenzen" erfassen Kurse ihre Termine sowie die Anwesenheit und die Absenzen der Teilnehmenden. Nach einer Neuinstallation ist das Modul ausgeschaltet; nutzbar ist es, sobald es in der System-Administration aktiviert ist. Systemadministrator:innen finden die Konfiguration unter:<br>
+`Administration > Module > Termine und Absenzen`
 
 Nach der Aktivierung stehen zusätzliche Einstellungen für die systemweite Konfiguration zur Verfügung. Läuft Ihr OpenOlat nicht bei frentix, schalten Systemadministrator:innen das Modul dort selbst ein.
 
 ## Steckbrief
 
-Name | Termine / Absenzen
+Name | Termine und Absenzen
 ---------|----------
 Verfügbar seit | Release 12.0 (OO-2636)
 Voreinstellung | ausgeschaltet
@@ -59,7 +59,7 @@ Trotz der Beschriftung "Absenzenquote" tragen Sie hier die geforderte Anwesenhei
 
 Dozierende sind Betreuer:innen des Kurses, die Kursbesitzende einem Termin zuweisen ([Dozent:innen verwalten](../../manual_user/learningresources/Events_and_absences.de.md#manage_teachers)). Mit dieser Option bekommen sie Einträge in ihrem persönlichen Kalender (nicht im Kurskalender) für diejenigen Termine, bei welchen sie als Dozierende zugewiesen sind.
 
-#### Kurs Kalender synchronisieren {: #course_calendar_sync }
+#### Kurskalender synchronisieren {: #course_calendar_sync }
 
 Mit dieser Option zeigt der Kurskalender die erfassten Termine direkt an, für alle Teilnehmenden, Dozierenden und Kursbesitzer:innen.
 
@@ -75,7 +75,7 @@ Die Felder setzen die Vorgabewerte für den Prüfungsmodus, der entsteht, wenn e
 #### Safe Exam Browser - Art der Benutzung {: #seb_type_of_use }
 
 Legt fest, woher Prüfungsmodi aus Terminen die Einstellungen des Safe Exam Browser beziehen: aus einer Konfigurationsvorlage oder aus manuell erfassten Keys. Die gewählte Art gilt für alle Kurse. Kurse können sie nicht überschreiben, auch nicht bei "Überschreibbar". Wirksam wird die Art im Dialog, der beim Markieren eines Termins als Prüfung erscheint.<br>
-**Aus Vorlage (empfohlen)**: Im Dialog steht nach dem Einschalten von "Safe Exam Browser verwenden" das Feld "Konfiguration" mit den aktiven Vorlagen. Die [Konfigurationsvorlagen](e-Assessment_AssessmentMgmt.de.md#tab_seb) pflegen Systemadministrator:innen in der System-Administration unter `Administration > e-Assessment > Prüfungsverwaltung`, Tab "Safe Exam Browser Konfiguration".<br>
+**Aus Vorlage (empfohlen)**: Im Dialog steht nach dem Einschalten von "Safe Exam Browser verwenden" das Feld "Konfiguration" mit den aktiven Vorlagen. Die [Konfigurationsvorlagen](e-Assessment_AssessmentMgmt.de.md#tab_seb) pflegen Systemadministrator:innen in der System-Administration unter `Administration > e-Assessment > Prüfungsverwaltung`, Tab "Safe-Exam-Browser-Konfiguration".<br>
 **Mit manuellen Keys**: Im Dialog steht das schreibgeschützte Feld "Safe Exam Browser Keys". Den systemweiten Vorgabewert erfassen Sie direkt unter dieser Einstellung im Feld "Safe Exam Browser Key". Kursweit lässt er sich überschreiben im Feld ["Safe Exam Browser Key"](../../manual_user/learningresources/Course_Settings_Execution.de.md#seb_key) unter `Kurs > Administration > Einstellungen > Durchführung`.
 
 !!! note "Hinweis: Wirkung im Kurs"

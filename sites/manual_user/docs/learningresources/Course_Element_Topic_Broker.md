@@ -9,7 +9,7 @@ Available since | Release 19
 Functional group | [Administration and organisation](Course_Elements/Administration_and_Organisation/index.md)
 Purpose | Fair distribution of topics among the participants according to their priorities
 Assessable | no
-Specialty / Note | In the topic broker, the participants rank their topic requests by priorities, and OpenOlat creates the assignments from them after the selection period has ended. In the course element ["Topic assignment"](Course_Element_Topic_Assignment.md), participants can also select several topics depending on the configuration, and in the course element ["Enrolment"](Course_Element_Enrolment.md) several groups if "Allow multiple enrolments" is checked. There, however, they enrol themselves with their choice, without priorities.
+Specialty / Note | In the topic broker, the participants rank their topic requests by priorities, and OpenOlat creates the assignments from them after the selection period has ended. In the course element ["Topic assignment"](Course_Element_Topic_Assignment.md), participants can also select several topics depending on the configuration, and in the course element ["Enrollment"](Course_Element_Enrolment.md) several groups if "Allow multiple enrollments" is checked. There, however, they enrol themselves with their choice, without priorities.
 
 With the course element "Topic broker" you distribute topics fairly among the participants of a course. The topic broker works in two steps:<br>
 1. Step: All participants select the topics they would like to work on and set their priority.<br>
@@ -43,7 +43,7 @@ The assignment of topics in the course element "Topic broker" therefore takes pl
 - After the selection period has ended, OpenOlat assigns the topics. If a topic was requested with first priority more often than there are places available, the fair algorithm distributes the places based on the second priority.
 
 
-![Timeline of the three phases Selection in progress, Final enrolment pending and Enrolment done](assets/course_element_topic_broker_periods_v1_en.png){ class="shadow lightbox" title="Phases of the topic broker" }
+![Timeline of the three phases Selection in progress, Final enrolment pending and Enrollment done](assets/course_element_topic_broker_periods_v1_en.png){ class="shadow lightbox" title="Phases of the topic broker" }
 
 
 !!! info "Important"
@@ -78,7 +78,7 @@ Before the participants make their choice, you define the rules of the topic bro
 
 In the "Configuration" tab you define when and how many topics the participants select, how OpenOlat enrols them afterwards and who may edit topics and participants besides the course owners. The form is divided into the sections "Topic selection", "Enrollment" and "User rights".
 
-![Form with the sections Topic selection, Enrolment and User rights, the fields marked with the numbers 1 to 8](assets/Themenboerse_20.jpg){ class="shadow lightbox" title="Configuration tab in the course editor" }
+![Form with the sections Topic selection, Enrollment and User rights, the fields marked with the numbers 1 to 8](assets/Themenboerse_20.jpg){ class="shadow lightbox" title="Configuration tab in the course editor" }
 
 
 #### Topic selection {: #topic_broker_config_topic_selection}
@@ -394,7 +394,7 @@ To do so, select the course element and click the plus icon in front of a name i
 
 Using the three dots at the end of a row, you enrol the person in this topic with "Enroll", withdraw an enrolment with "Withdraw enrollment" or remove the topic from their selection with "Reset selection".
 
-![Detail view of a person with an open three-dot menu of a topic and the options Enrol and Remove](assets/course_element_topic_broker_enrollment_manually_v2_de.png){ class="shadow lightbox" title="Participants tab in the course view" }
+![Detail view of a person with an open three-dot menu of a topic and the options Enroll and Remove](assets/course_element_topic_broker_enrollment_manually_v2_de.png){ class="shadow lightbox" title="Participants tab in the course view" }
 
 
 [To the top of the page ^](#topic_broker)<br>
@@ -420,7 +420,7 @@ Even in the phase "Enrollment done", course owners and coaches with the right "E
 
 To do so, select the "Topics" tab and open a topic by clicking the "+" in the first column. Then click "Edit enrollments".
 
-![Expanded topic in the status Enrolment done with the button Edit enrolments marked](assets/course_element_topic_broker_modify_enrollment1_v2_de.png){ class="shadow lightbox" title="Topics tab in the course view" }
+![Expanded topic in the status Enrollment done with the button Edit enrolments marked](assets/course_element_topic_broker_modify_enrollment1_v2_de.png){ class="shadow lightbox" title="Topics tab in the course view" }
 
 Every enrolment can be cancelled again, including one created automatically. To do so, click "Withdraw" in the dialog "Edit enrollments" in the row of the person concerned.
 
@@ -491,7 +491,7 @@ As soon as the status is "Enrollment done", you see in the list "My topics" for 
 
 If the course owners allow withdrawing, you withdraw from a topic with "Withdraw" until the displayed withdraw deadline.
 
-![Status Enrolment done with both topics in the status Enrolled](assets/course_element_topic_broker_participant_enrolled_v1_de.png){ class="shadow lightbox" title="Course element Topic broker in the participant view" }
+![Status Enrollment done with both topics in the status Enrolled](assets/course_element_topic_broker_participant_enrolled_v1_de.png){ class="shadow lightbox" title="Course element Topic broker in the participant view" }
 
 
 [To the top of the page ^](#topic_broker)<br>
@@ -503,7 +503,7 @@ If the course owners allow withdrawing, you withdraw from a topic with "Withdraw
 
 [Administration and organisation >](Course_Elements/Administration_and_Organisation/index.md)<br>
 [Course element "Topic assignment" >](../learningresources/Course_Element_Topic_Assignment.md)<br>
-[Course element "Enrolment" >](../learningresources/Course_Element_Enrolment.md)<br>
+[Course element "Enrollment" >](../learningresources/Course_Element_Enrolment.md)<br>
 [Course element "Selection" >](../learningresources/Course_Element_Selection.md)<br>
 [Import templates >](../basic_concepts/Import_Templates.md)
 

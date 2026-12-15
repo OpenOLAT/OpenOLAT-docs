@@ -195,7 +195,7 @@ The **assessment tool** can be used to assess various **assessable course elemen
 * Assessment
 * Portfolio task
 * Course element "Structure", as well as the entire course
-* Course element "Participant Folder"
+* Course element "Participant folder"
 * Integrated external components such as SCORM
 * Task and group task
 * Tests
@@ -218,7 +218,7 @@ It allows two ways of correcting:
 You choose the way with the switch "Questions" or "Participants". The question list shows for each question how many answers are corrected automatically or manually and how many are still to correct or to review. The tabs above the list filter it:
 
 * **All**: all questions of the test
-* **To correct**: questions that must be corrected manually and still have uncorrected answers
+* **To be corrected**: questions that must be corrected manually and still have uncorrected answers
 * **To review**: questions with answers that someone has marked with "Mark for review"
 * **Manual**: questions that must be corrected manually
 * **Adjusted**: automatically assessed questions whose points someone has changed with "Override score"

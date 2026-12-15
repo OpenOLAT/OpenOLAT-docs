@@ -59,7 +59,7 @@ If you want to plan events and record attendance in the course, switch on the Ev
 
 #### Event & absence management {: #lecture_enabled }
 
-This switch is available if the module "Events and Absences" is [activated system-wide](../../manual_admin/administration/Modules_Events_and_Absences.md). Without the activated module, the whole section "Configuration of Event & Absence management in course" is missing in the "Execution" tab.
+This switch is available if the module "Events and absences" is [activated system-wide](../../manual_admin/administration/Modules_Events_and_Absences.md). Without the activated module, the whole section "Configuration of Event & Absence management in course" is missing in the "Execution" tab.
 
 You do not have to set the switch yourself in every case. In three cases, OpenOlat switches on the Event & absence management if it is still switched off:
 
@@ -78,15 +78,15 @@ Only the switch itself is switched on; the other settings of this section keep t
 
 If the Event & absence management is switched on for the current course, the remaining settings of this section appear. The fields "Prep time", "Follow-up" and "Admissible IP addresses" are only added once "Event can be marked as an exam" is switched on. The field "Safe Exam Browser Keys" additionally only appears with the Safe Exam Browser type "With manual keys" (see [Safe Exam Browser Keys](#seb_key)).
 
-In addition, the menu "Events and Absences" appears in the course administration. There, as a course owner, you enter events and absences once the configuration is complete:<br>
-`Course > Administration > Events and Absences`
+In addition, the menu "Events and absences" appears in the course administration. There, as a course owner, you enter events and absences once the configuration is complete:<br>
+`Course > Administration > Events and absences`
 
 !!! note "Note"
 
     Unlike owners, coaches record the absences with the "Events" tool in the toolbar.<br>
     Participants find their absences in the [personal menu](../personal_menu/Absences.md).
 
-If you switch off the Event & absence management, the events and absences already entered remain saved. However, they no longer appear in any event list, neither in the course nor in Coaching nor in [Absence management](../area_modules/Absence_Management.md). The menu "Events and Absences" in the course administration and the "Events" tool in the toolbar disappear. In the Course Planner, the events stay visible at the implementation. When switching off, OpenOlat also resets "Override default configuration" to "No", and the values entered for this course are lost. If you switch the Event & absence management on again, the defaults of the system administration apply at first.
+If you switch off the Event & absence management, the events and absences already entered remain saved. However, they no longer appear in any event list, neither in the course nor in Coaching nor in [Absence management](../area_modules/Absence_Management.md). The menu "Events and absences" in the course administration and the "Events" tool in the toolbar disappear. In the Course Planner, the events stay visible at the implementation. When switching off, OpenOlat also resets "Override default configuration" to "No", and the values entered for this course are lost. If you switch the Event & absence management on again, the defaults of the system administration apply at first.
 
 Which other conditions decide whether an event appears is described under [Which events (with additional options) are displayed?](../basic_concepts/Events_and_Absences.md#event_conditions)
 
@@ -97,7 +97,7 @@ If this course is to work differently from the default of the system administrat
 
 If the option is set to "No", the default setting of the system administration applies. The checkboxes and input fields below remain inactive and show the default value. The preset functions are nevertheless effective in the course.
 
-Whether you can switch on overwriting at all is set by system administrators in the system administration with the setting "Default configuration": `Administration > Modules > Events / Absences`, tab "Configuration", section "Course-level configuration". With the selection card "Overridable" you can choose this option freely. With "Read-only" it stays on "No" and is greyed out, unless overwriting was already switched on in this course before.
+Whether you can switch on overwriting at all is set by system administrators in the system administration with the setting "Default configuration": `Administration > Modules > Events and absences`, tab "Configuration", section "Course-level configuration". With the selection card "Overridable" you can choose this option freely. With "Read-only" it stays on "No" and is greyed out, unless overwriting was already switched on in this course before.
 
 !!! note "You cannot edit the settings in your course?"
 
@@ -160,11 +160,11 @@ The IP addresses entered here are applied to the assessment mode when an event i
 This field is the course-wide default value for the type "With manual keys". The stored key is applied when an event is "marked as exam" and the switch "Use Safe Exam Browser" is enabled in the assessment mode of the event. There, the key is displayed for information and cannot be edited.
 
 The field only appears if system administrators have selected the type "With manual keys" for "Safe Exam Browser - Type of use". This type applies to all courses and cannot be overridden in the course. You find the setting in the system administration under:<br>
-`Administration > Modules > Events / Absences`, tab "Configuration".
+`Administration > Modules > Events and absences`, tab "Configuration".
 
 If the field is left empty while overwriting is permitted, the assessment modes of this course receive no key; the key from the system administration is not used in that case.
 
-If "From template (recommended)" is active, the Safe Exam Browser is configured per exam via [configuration templates](../learningresources/Assessment_mode.md) and this field is not shown. When marking an event as an exam, the field "Configuration" with the active templates is available in the assessment mode of the event, with the default template preselected. Whether the configuration file can be downloaded is defined in this case by system administrators in the system administration with the option "Downloadable configuration file": `Administration > Modules > Events / Absences`, tab "Configuration".
+If "From template (recommended)" is active, the Safe Exam Browser is configured per exam via [configuration templates](../learningresources/Assessment_mode.md) and this field is not shown. When marking an event as an exam, the field "Configuration" with the active templates is available in the assessment mode of the event, with the default template preselected. Whether the configuration file can be downloaded is defined in this case by system administrators in the system administration with the option "Downloadable configuration file": `Administration > Modules > Events and absences`, tab "Configuration".
 
 Assessment modes created directly via the [assessment management](../learningresources/Assessment_mode.md) do not use this course-wide key. There, the type is chosen per assessment mode in the field "SEB configuration".
 

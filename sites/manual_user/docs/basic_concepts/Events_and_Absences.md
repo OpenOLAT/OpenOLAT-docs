@@ -1,4 +1,4 @@
-# Events and Absences {: #events_and_absences}
+# Events and absences {: #events_and_absences}
 
 ## What types of events are there in OpenOlat? {: #event_types}
 

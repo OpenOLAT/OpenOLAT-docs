@@ -28,7 +28,7 @@ Zum Beispiel können alle Fragen bestimmter Autor:innen oder mit einem bestimmte
 
 
 
-## Kurs Mitgliedschaften {: #course_memberships}
+## Kursmitgliedschaften {: #course_memberships}
 
 Systemadministrator:innen können hier Excel-Tabellen exportieren, in denen zusammengestellt ist, wer in welchen Kursen Mitglied ist. Es können Tabellen für Teilnehmer:innen, Betreuer:innen und Besitzer:innen erstellt werden (in einer zusammengefassten Tabelle oder einzeln).
 

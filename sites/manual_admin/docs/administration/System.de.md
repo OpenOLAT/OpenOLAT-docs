@@ -1,6 +1,6 @@
 # System {: #system}
 
-![Menü System in der System-Administration mit zehn Bereichen, darunter Info messages, Errors, Caches und Scheduler, für Systeminformationen, Wartung und Diagnose](assets/admin_system_overview_v1_de.png){ class="shadow lightbox aside-left-lg" }
+![Menü System in der System-Administration mit zehn Bereichen, darunter Info-Meldungen, Errors, Caches und Scheduler, für Systeminformationen, Wartung und Diagnose](assets/admin_system_overview_v1_de.png){ class="shadow lightbox aside-left-lg" }
 
 Im Bereich "System" der System-Administration erhalten Systemadministrator:innen allgemeine Informationen zum laufenden OpenOlat, etwa zum genutzten Speicher, zu den aktuellen Klickzahlen oder zu den Verzeichnissen. Sie öffnen den Bereich unter `Administration > System`.
 
@@ -8,7 +8,7 @@ Das nebenstehende Bild zeigt die Einträge des Menüs. Jeder Eintrag hat auf die
 
 ---
 
-## Info messages {: #info_message}
+## Info-Meldungen {: #info_message}
 
 Mit einer Meldung informieren Systemadministrator:innen alle Personen, die OpenOlat aufrufen, zum Beispiel über Wartungsarbeiten. Zwei Meldungen stehen zur Wahl:
 

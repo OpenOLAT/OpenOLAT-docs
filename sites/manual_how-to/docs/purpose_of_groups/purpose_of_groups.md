@@ -510,6 +510,6 @@ Administrators and group managers create groups. Authors and users with no addit
 [Question types >](../../manual_user/learningresources/Test_question_types/index.md)<br>
 [Groups >](../../manual_user/groups/index.md)<br>
 [Group tools >](../../manual_user/groups/Using_Group_Tools.md)<br>
-[Course Element "Enrolment" >](../../manual_user/learningresources/Course_Element_Enrolment.md)
+[Course Element "Enrollment" >](../../manual_user/learningresources/Course_Element_Enrolment.md)
 
 [To the top of the page ^](#purpose_of_groups)

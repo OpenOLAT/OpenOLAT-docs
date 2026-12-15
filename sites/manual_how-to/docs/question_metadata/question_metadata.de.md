@@ -30,12 +30,12 @@ Fünf Angaben aus dem Bereich "Allgemein" der Metadaten wirken auf die Auswahl. 
 | Metadaten der Frage | Suchfilter im Fragenpool | Kriterium im Kursbaustein "Übung" |
 |---|---|---|
 | "Fachbereich" | "Fachbereich" | "Fachbereich" |
-| "Stufe" | "Stufe" | "Level" |
+| "Stufe" | "Stufe" | "Stufe" |
 | "Schlagworte" | "Schlagworte" | "Schlagwort" |
 | "Sprache" | "Sprache" | "Sprache" |
 | "Testart" | "Testart" | "Testart" |
 
-Dieselbe Angabe heisst im Fragenpool "Stufe" und im Kursbaustein "Übung" "Level". Gemeint ist in beiden Fällen die Stufe, die Sie der Frage in den Metadaten zuweisen, zum Beispiel eine Schwierigkeitsstufe. Mit den Levels der Lernkartei, die in der Übung den Lernstand der Teilnehmenden zeigen, hat dieses Kriterium nichts zu tun.
+Dieselbe Angabe heisst im Fragenpool "Stufe" und im Kursbaustein "Übung" "Stufe". Gemeint ist in beiden Fällen die Stufe, die Sie der Frage in den Metadaten zuweisen, zum Beispiel eine Schwierigkeitsstufe. Mit den Levels der Lernkartei, die in der Übung den Lernstand der Teilnehmenden zeigen, hat dieses Kriterium nichts zu tun.
 
 Die Felder "Fachbereich" und "Stufe" erscheinen nur, wenn Systemadministrator:innen sie für den Fragenpool eingeschaltet haben. Welche Fachbereiche und Stufen zur Wahl stehen, legen die Poolverwalter:innen fest, siehe [Fragenpool: Administration](../../manual_user/area_modules/Question_Bank_Administration.de.md).
 
@@ -89,7 +89,7 @@ Die Kriterien stehen in der Konfiguration des Kursbausteins:<br>
 
 2\. Wählen Sie unter "Kriterien" die Fachbereiche, aus denen die Fragen stammen sollen. Sollen auch Fragen ohne Fachbereich vorkommen, setzen Sie das Häkchen bei "Fragen ohne Fachbereich miteinbeziehen".
 
-3\. Wählen Sie unter "Metadaten" in der Auswahlliste "Neues Kriterium wählen" eine Angabe: "Testart", "Schlagwort", "Sprache" oder "Level". Legen Sie in der neuen Zeile fest, ob die Angabe dem Wert entsprechen soll ("=") oder nicht ("!="), und geben Sie den Wert an.
+3\. Wählen Sie unter "Metadaten" in der Auswahlliste "Neues Kriterium wählen" eine Angabe: "Testart", "Schlagwort", "Sprache" oder "Stufe". Legen Sie in der neuen Zeile fest, ob die Angabe dem Wert entsprechen soll ("=") oder nicht ("!="), und geben Sie den Wert an.
 
 ![Kriterien der Übung mit dem Fachbereich Kaffee und den Zeilen Testart gleich Formative und Schlagwort gleich Röstung, darunter Verwendete Fragen: 2 von 3 Fragen erfüllen die Kriterien](assets/question_metadata_practice_criteria_v1_de.png){ class="shadow lightbox" title="Kursbaustein Übung im Kurseditor, Tab Konfiguration · 2026.11.02" }
 
@@ -103,7 +103,7 @@ Beachten Sie beim Festlegen der Kriterien:
 * **Schlagwort:** Das Kriterium trifft jede Frage, deren Schlagworte den eingegebenen Text enthalten. "Anatomie" trifft also auch eine Frage mit dem Schlagwort "Anatomie Grundlagen".
 * **Sprache:** Das Kriterium vergleicht genau. Geben Sie den Wert so ein, wie er in den Metadaten der Fragen steht, zum Beispiel "de".
 * **Testart:** "Beide" ist ein eigener Wert. Eine Frage mit der Testart "Beide" erfüllt das Kriterium "Testart = Summative" nicht.
-* **Kriterium "!=":** Bei "Testart", "Sprache" und "Level" kommen damit auch Fragen vor, bei denen die Angabe fehlt.
+* **Kriterium "!=":** Bei "Testart", "Sprache" und "Stufe" kommen damit auch Fragen vor, bei denen die Angabe fehlt.
 
 Die Übung wählt die Fragen bei jeder Übungsserie neu aus. Ergänzen oder ändern Sie später die Metadaten einer Frage im Fragenpool, wirkt das ohne weiteren Schritt auf die nächste Übungsserie. Weitere Einstellungen der Übung beschreibt die Seite [Kursbaustein "Übung"](../../manual_user/learningresources/Course_Element_Practice.de.md#criteria).
 

@@ -32,7 +32,7 @@ Den Tab "Katalog" sehen Sie nur, wenn in Ihrer Instanz der Katalog in der Versio
 
 ### Quota {: #tab_quota}
 
-Audio- und Videoepisoden belegen schnell viel Speicherplatz. Hier legen Sie fest, wie viel Speicherplatz die Podcast-Lernressource höchstens belegen darf: "Quota (KB)" begrenzt die ganze Lernressource, "Upload Limite (KB)" eine einzelne hochgeladene Datei. Ohne eigenen Wert gilt der systemweite Standardwert für Blogs und Podcasts, siehe [Dateien und Ordner](../../manual_admin/administration/Files_and_Folders.de.md#files_and_folders_quotas).
+Audio- und Videoepisoden belegen schnell viel Speicherplatz. Hier legen Sie fest, wie viel Speicherplatz die Podcast-Lernressource höchstens belegen darf: "Quota (KB)" begrenzt die ganze Lernressource, "Upload-Limite (KB)" eine einzelne hochgeladene Datei. Ohne eigenen Wert gilt der systemweite Standardwert für Blogs und Podcasts, siehe [Dateien und Ordner](../../manual_admin/administration/Files_and_Folders.de.md#files_and_folders_quotas).
 
 Den Tab "Quota" sehen nur Administrator:innen, Systemadministrator:innen, Lernressourcenverwalter:innen, Benutzerverwalter:innen und Rollenverwalter:innen.
 

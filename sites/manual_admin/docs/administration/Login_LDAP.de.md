@@ -9,7 +9,7 @@ Dafür genügt das gewohnte Feld "Anmeldename" der Login-Seite. Manche Installat
 
 ![Gerahmt das Feld Anmeldename mit dem Button LDAP Login: hier melden sich Personen mit den Zugangsdaten aus dem Verzeichnis an](assets/login_ldap_login_page_v1_de.png){ class="shadow lightbox" title="Beispiel einer Anmeldebox mit LDAP-Login · 2026.11.27" }
 
-Ist LDAP eingeschaltet, finden Systemadministrator:innen die Seite "LDAP Verwaltung" in der System-Administration unter:<br>
+Ist LDAP eingeschaltet, finden Systemadministrator:innen die Seite "LDAP-Verwaltung" in der System-Administration unter:<br>
 `Administration > Login > LDAP`
 
 
@@ -39,9 +39,9 @@ Mehr dazu unter [Kontoeinstellungen verwalten](../usermanagement/Configure_User.
 [Zum Seitenanfang ^](#ldap)
 
 
-## Lebenszyklus Konten {: #account_lifecycle}
+## Lebenszyklus der Konten {: #account_lifecycle}
 
-Verlässt eine Person Ihre Organisation, verschwindet sie aus dem Verzeichnis. Ihr Konto in OpenOlat bleibt in der Standardkonfiguration bestehen, bis Sie es entfernen. Dafür wählen Sie im Bereich "Lebenszyklus Konten" eine der beiden Aktionen:
+Verlässt eine Person Ihre Organisation, verschwindet sie aus dem Verzeichnis. Ihr Konto in OpenOlat bleibt in der Standardkonfiguration bestehen, bis Sie es entfernen. Dafür wählen Sie im Bereich "Lebenszyklus der Konten" eine der beiden Aktionen:
 
 - **Inaktivieren:** Die Person kann sich nicht mehr anmelden, das Konto bleibt mit allen Daten erhalten. Mehr dazu unter [Deaktivierung und Reaktivierung](Life_cycles_-_Administration/Account_Lifecycle.de.md#account_reactivation). [:octicons-tag-16:{ title="ab Release 17.1.5 (OO-6649)" }](https://track.frentix.com/issue/OO-6649)
 - **Löschen:** OpenOlat löscht die Konten, siehe [Benutzer:in löschen](../usermanagement/Delete_User.de.md).
@@ -50,7 +50,7 @@ Nach dem Klick auf eine der beiden Aktionen listet ein Assistent die Konten, die
 
 Bis Sie ein Konto entfernen, kann sich die Person mit dem zuletzt verwendeten Passwort weiter anmelden, wenn OpenOlat eine Kopie des LDAP-Passworts speichert, auch bei erreichbarem Verzeichnisserver. Die Kopien aller LDAP-Konten entfernen Sie mit "Authentifizierungen aus Cache löschen", siehe [Wartungsfunktionen](#maintenance).
 
-Die Serverkonfiguration kann auch festlegen, dass die Synchronisation solche Konten selbst löscht oder inaktiviert. Damit eine Störung im Verzeichnis nicht alle Konten trifft, entfernt die Synchronisation keines dieser Konten, wenn bei der Hälfte oder mehr der OpenOlat-Konten mit LDAP-Anmeldung der Eintrag im Verzeichnis fehlt. Diese Grenze ist der Standardwert der Serverkonfiguration. Wird sie erreicht, entfernen Sie die Konten im Bereich "Lebenszyklus Konten" von Hand.
+Die Serverkonfiguration kann auch festlegen, dass die Synchronisation solche Konten selbst löscht oder inaktiviert. Damit eine Störung im Verzeichnis nicht alle Konten trifft, entfernt die Synchronisation keines dieser Konten, wenn bei der Hälfte oder mehr der OpenOlat-Konten mit LDAP-Anmeldung der Eintrag im Verzeichnis fehlt. Diese Grenze ist der Standardwert der Serverkonfiguration. Wird sie erreicht, entfernen Sie die Konten im Bereich "Lebenszyklus der Konten" von Hand.
 
 [Zum Seitenanfang ^](#ldap)
 

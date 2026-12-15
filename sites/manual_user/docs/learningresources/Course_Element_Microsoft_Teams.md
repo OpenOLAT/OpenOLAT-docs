@@ -133,7 +133,7 @@ The image only shows the lower part of the form. The other fields, for example t
 
 ### Recordings after the online meeting {: #recordings_list}
 
-If you want to view or release the recording after the online meeting, you find it on the page of the online meeting in the list "Recordings". OpenOlat fetches recordings from Microsoft Teams once per hour, at the earliest 15 minutes after the end of the online meeting. Online meetings without a date are included in every fetch. Until a recording is in the list, the list shows "There is no recording available for this online-meeting at this time".
+If you want to view or release the recording after the online meeting, you find it on the page of the online meeting in the list "Recordings". OpenOlat fetches recordings from Microsoft Teams once per hour, at the earliest 15 minutes after the end of the online meeting. Online meetings without a date are included in every fetch. Until a recording is in the list, the list shows "There is no recording available for this online meeting at this time".
 
 It is faster for the Organizer, that is the person who started the online meeting first (see [Roles in MS Teams](#teams_roles)). When they open the page with their Microsoft login, OpenOlat asks Microsoft Teams right away and enters existing recordings in the list immediately. A recording entered this way can only be opened after the hourly fetch, because OpenOlat stores the file at that point.
 

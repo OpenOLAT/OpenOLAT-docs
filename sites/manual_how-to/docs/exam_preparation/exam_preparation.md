@@ -407,7 +407,7 @@ Coaches can then schedule inspections for individual participants in the assessm
 **Mentioned on this page**<br>
 [How do I create my first OpenOlat course? >](../my_first_course/my_first_course.md)<br>
 [How do I proceed when I create a test? >](../test_creation_procedure/test_creation_procedure.md)<br>
-[Course Element "Enrolment" >](../../manual_user/learningresources/Course_Element_Enrolment.md)<br>
+[Course Element "Enrollment" >](../../manual_user/learningresources/Course_Element_Enrolment.md)<br>
 [Assessment management: Assessment mode >](../../manual_user/learningresources/Assessment_mode.md)<br>
 [How do I exchange a test? >](../../manual_how-to/exchange_tests/exchange_tests.md)<br>
 [Operating status >](https://www.openolat.com/betriebsstatus/)<br>

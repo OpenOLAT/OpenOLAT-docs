@@ -39,7 +39,7 @@ Wer ein To-do anlegt, findet in jedem Modul dieselben Felder vor. Zwei Angaben g
 | Zeitaufwand | Der geschätzte Aufwand in Wochen (w), Tagen (d) und Stunden (h), Eingabeformat `3w 1d 6h`. Standardmässig zählt ein Tag 8 Stunden und eine Woche 5 Tage. OpenOlat rechnet die Eingabe danach um: `10h` erscheint als `1d 2h` | überall |
 | Tags | Frei vergebbare Schlagwörter | überall |
 | Beschreibung | Ergänzende Informationen zur Aufgabe | überall |
-| Kontext | Modul und Objekt, aus dem das To-do stammt. In der Liste als Spalten «Kontext Typ» und «Kontext» | überall |
+| Kontext | Modul und Objekt, aus dem das To-do stammt. In der Liste als Spalten «Kontexttyp» und «Kontext» | überall |
 | Metadaten | «Erstellt» und «Letzte Änderung», je mit Datum und Person. Der aufklappbare Abschnitt erscheint im Dialog, sobald das To-do besteht. Im Projekt und im Qualitätsmanagement führt er zusätzlich alle Änderungen auf | überall |
 | Links | Verknüpfung des To-dos mit Dateien, Terminen und Entscheidungen | nur im Projekt |
 | Relative Datumsangaben | Startdatum und Fälligkeitstermin bezogen auf den Durchführungszeitraum statt als festes Kalenderdatum | nur im [Course Planner](../area_modules/Course_Planner_Todos.de.md#relative_date) |

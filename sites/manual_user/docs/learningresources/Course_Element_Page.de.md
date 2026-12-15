@@ -73,7 +73,7 @@ Unter "Medien":
 
 Unter "Wissen":
 
-* **Quiz:** Bindet Quizfragen in die Seite ein, neu erstellt oder aus dem [Fragenpool](../area_modules/Question_Bank/index.de.md) importiert [:octicons-tag-16:{ title="ab Release 19.0.0 (OO-7145)" }](https://track.frentix.com/issue/OO-7145){:target="_blank"}. Hat die Administration die KI-Funktion "Essay Bewertung" eingerichtet, erhalten Lernende bei Freitextfragen hier ein [KI-Feedback zu ihrer Antwort](../basic_concepts/Content_Editor/Editor_Quiz.de.md#ai_feedback) [:octicons-tag-16:{ title="ab Release 21.0 (OO-9497)" }](https://track.frentix.com/issue/OO-9497){:target="_blank"}
+* **Quiz:** Bindet Quizfragen in die Seite ein, neu erstellt oder aus dem [Fragenpool](../area_modules/Question_Bank/index.de.md) importiert [:octicons-tag-16:{ title="ab Release 19.0.0 (OO-7145)" }](https://track.frentix.com/issue/OO-7145){:target="_blank"}. Hat die Administration die KI-Funktion "Essay-Bewertung" eingerichtet, erhalten Lernende bei Freitextfragen hier ein [KI-Feedback zu ihrer Antwort](../basic_concepts/Content_Editor/Editor_Quiz.de.md#ai_feedback) [:octicons-tag-16:{ title="ab Release 21.0 (OO-9497)" }](https://track.frentix.com/issue/OO-9497){:target="_blank"}
 
 Unter "Andere & Design":
 

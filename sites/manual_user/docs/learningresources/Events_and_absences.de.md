@@ -4,7 +4,7 @@ Mit den Terminen und Absenzen führen Sie Anwesenheitslisten online und dokument
 
 Dazu legen Sie im Kurs Termine an und teilen jeden Termin in Einheiten. Ein Vormittag ist zum Beispiel ein Termin mit vier Einheiten zu je einer Stunde. Fehlt eine Person nur eine Stunde, erfassen Sie die Absenz für diese eine Einheit und nicht für den ganzen Termin.
 
-Die Termine legen Kursbesitzer:innen selbst an, oder sie kommen aus einem externen Verwaltungssystem Ihrer Organisation. Im Kurskalender erscheinen die Termine, wenn für den Kurs "Kurs Kalender synchronisieren" eingeschaltet ist: [Kurseinstellungen - Tab Durchführung](../learningresources/Course_Settings_Execution.de.md#course_calendar_sync).
+Die Termine legen Kursbesitzer:innen selbst an, oder sie kommen aus einem externen Verwaltungssystem Ihrer Organisation. Im Kurskalender erscheinen die Termine, wenn für den Kurs "Kurskalender synchronisieren" eingeschaltet ist: [Kurseinstellungen - Tab Durchführung](../learningresources/Course_Settings_Execution.de.md#course_calendar_sync).
 
 Damit Sie Termine und Absenzen im Kurs nutzen können, schalten Sie als Kursbesitzer:in die "Termin- und Absenzenverwaltung" ein:<br>
 `Kurs > Administration > Einstellungen > Tab Durchführung`<br>
@@ -45,7 +45,7 @@ Im Tab "Termine" fügen Sie dem Kurs Termine hinzu und grenzen die Liste mit den
 Im 3-Punkte-Menü am Ende jeder Zeile finden Sie die Aktionen zu einem Termin:
 
 - **Bearbeiten** und "Kopieren"
-- **Ändere in Online Meeting** oder "Ändere in vor Ort Termin", bei einem Termin mit Online Meeting zusätzlich "Online Meeting beitreten"
+- **Ändere in Online-Meeting** oder "Ändere in vor Ort Termin", bei einem Termin mit Online Meeting zusätzlich "Online-Meeting beitreten"
 - **Als Prüfung markieren**, bei einem bereits markierten Termin stattdessen "Prüfung editieren" und "Prüfung löschen", siehe [Termin als Prüfung markieren](#mark_event_as_exam)
 - **Absenzenliste** und "Präsenzliste" als PDF, "Log" und "Export" als Excel-Datei
 - **Termin wiederöffnen** bei einem abgeschlossenen oder abgesagten Termin, siehe [Termine wiederöffnen](#reopen_events)
@@ -84,7 +84,7 @@ Danach folgen die Dozent:innen als Personenkarten mit Visitenkarte, E-Mail und C
 
 Die übrigen Angaben erscheinen nur, wenn sie am Termin gepflegt sind:
 
-* **Online Meeting**: "Online Meeting beitreten" als hervorgehobene Schaltfläche, dazu der Link auf eine hinterlegte Aufzeichnung.
+* **Online-Meeting**: "Online-Meeting beitreten" als hervorgehobene Schaltfläche, dazu der Link auf eine hinterlegte Aufzeichnung.
 * **Raum**: die Raumkarte unter dem Label "Raum", bei mehreren Räumen unter "Räume". Ist ein Raum im Zeitraum des Termins doppelt gebucht, steht die Warnung unterhalb der Raumkarte und die Karte erhält einen gelben Rand. [:octicons-tag-16:{ title="ab Release 21.0.2 (OO-9641)" }](https://track.frentix.com/issue/OO-9641){:target="_blank"}
 * **Beschreibung** und "Vorbereitung/Nachbereitung" als eigene Absätze.
 
@@ -132,11 +132,11 @@ Beispiel: Ein Termin dauert 2 Stunden und ist in 4 thematische Einheiten geglied
 
 **Ort**: Hier geben Sie an, wo der Termin stattfindet, zum Beispiel den Präsenzort oder die genaue Zimmerbezeichnung.
 
-**Online Meeting**: Soll der Termin online stattfinden, schalten Sie "Online Meeting" ein. Zur Auswahl stehen BigBlueButton, Microsoft Teams und "Sitzungs-Link". Der Sitzungs-Link deckt weitere Anbieter ab, zum Beispiel Zoom. Geben Sie dafür den "Name des Sitzungsanbieters" und die "URL für Sitzungsteilnahme" an.<br>
-Das Online Meeting übernimmt Titel, Zeit und Personen aus dem Termin. Später öffnen Sie es in der Terminliste über "Online Meeting beitreten".
+**Online-Meeting**: Soll der Termin online stattfinden, schalten Sie "Online-Meeting" ein. Zur Auswahl stehen BigBlueButton, Microsoft Teams und "Sitzungs-Link". Der Sitzungs-Link deckt weitere Anbieter ab, zum Beispiel Zoom. Geben Sie dafür den "Name des Sitzungsanbieters" und die "URL für Sitzungsteilnahme" an.<br>
+Das Online Meeting übernimmt Titel, Zeit und Personen aus dem Termin. Später öffnen Sie es in der Terminliste über "Online-Meeting beitreten".
 Teilnehmende erreichen es über den Kalender oder das Icon "Termine" in der Toolbar.
 
-**URL für Aufzeichnung**: Hier hinterlegen Sie eine beliebige URL, unter der die Aufzeichnung des Meetings abrufbar ist. Das Feld steht auch zur Verfügung, wenn der Schalter "Online Meeting" ausgeschaltet ist.
+**URL für Aufzeichnung**: Hier hinterlegen Sie eine beliebige URL, unter der die Aufzeichnung des Meetings abrufbar ist. Das Feld steht auch zur Verfügung, wenn der Schalter "Online-Meeting" ausgeschaltet ist.
 
 **Fachbereiche**: Hier ordnen Sie den Termin einem oder mehreren Begriffen einer hinterlegten Taxonomie zu. So finden Sie den Termin schneller.
 
@@ -177,7 +177,7 @@ Die Kopie übernimmt vom Ausgangstermin:
 - **Titel** und "Kennzeichen", je mit dem Zusatz "(Kopie)". Hat der Ausgangstermin kein Kennzeichen, bleibt das Feld leer.
 - **Datum**, "Zeit" und "Einheit"
 - **Ort** und "URL für Aufzeichnung"
-- **Online Meeting**: Einen Sitzungs-Link übernimmt die Kopie mit Anbietername und URL. Bei BigBlueButton und Microsoft Teams erhält die Kopie ein eigenes Meeting mit denselben Einstellungen. So treffen sich die Teilnehmenden zweier Termine nicht im selben Meeting.
+- **Online-Meeting**: Einen Sitzungs-Link übernimmt die Kopie mit Anbietername und URL. Bei BigBlueButton und Microsoft Teams erhält die Kopie ein eigenes Meeting mit denselben Einstellungen. So treffen sich die Teilnehmenden zweier Termine nicht im selben Meeting.
 - **Fachbereiche**
 - **Dozenten**: dieselben Dozent:innen wie der Ausgangstermin. Hat der Ausgangstermin keine Dozent:innen, bleibt auch die Kopie ohne. Anders als bei einem neuen Termin sind dann nicht alle Kursbetreuer:innen vorgewählt.
 - **Beschreibung**, "Vorbereitung/Nachbereitung" und "Präsenz"
@@ -303,7 +303,7 @@ Einheiten, bei denen die Person als entschuldigt gekennzeichnet ist. Ein Grund l
 
 **Dispensiert**<br>
 Einheiten, für die die Person dispensiert ist. Ob Dispense als anwesend zählen, legen Systemadministrator:innen in der System-Administration mit der Option "Dispense als anwesend zählen" fest:<br>
-`Administration > Module > Termine / Absenzen > Tab Konfiguration`
+`Administration > Module > Termine und Absenzen > Tab Konfiguration`
 
 **Fortschritt**<br>
 Der Balken zeigt die Anwesenheit grafisch. Grün steht für anwesende, orange für entschuldigte, rot für abwesende bzw. unentschuldigte und blau für dispensierte Einheiten.

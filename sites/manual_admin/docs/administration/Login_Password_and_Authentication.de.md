@@ -107,7 +107,7 @@ Legt fest, von wie vielen früheren Passwörtern sich ein neues Passwort untersc
 
 #### Vorschau {: #preview}
 
-Die Schaltfläche öffnet den Dialog "Passwort Syntax Validierung". Dort prüfen Sie ein Beispielpasswort mit "Validieren" gegen die Regeln, die im Formular eingestellt sind, auch vor dem Speichern.
+Die Schaltfläche öffnet den Dialog "Validierung der Passwort-Syntax". Dort prüfen Sie ein Beispielpasswort mit "Validieren" gegen die Regeln, die im Formular eingestellt sind, auch vor dem Speichern.
 
 ## Tab "Richtlinie zur Passwortänderung" [:octicons-tag-16:{ title="ab Release 12.4.1 (OO-3417)" }](https://track.frentix.com/issue/OO-3417) {: #tab-password-change-policy}
 

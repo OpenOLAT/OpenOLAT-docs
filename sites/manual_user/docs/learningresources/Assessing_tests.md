@@ -90,7 +90,7 @@ Select the desired test in the left navigation and click "Correction tool". The 
 The tabs above the table take you directly to the questions where work is still pending or where a change was made afterwards, without having to sort the list:
 
 * **All**: all questions of the test.
-* **To correct**: questions that are corrected by hand and have at least one answer without points.
+* **To be corrected**: questions that are corrected by hand and have at least one answer without points.
 * **To review**: questions with at least one answer that is marked for review.
 * **Manual**: all questions that are corrected by hand.
 * **Adjusted**: automatically corrected questions with at least one score adjustment.
@@ -178,13 +178,13 @@ The participants only see the final score of the question in their results, not 
 
 When you open the answer of a person, the status shows at a glance how the question is assessed and whether anything still needs to be done:
 
-* **No answer**: the person did not submit an answer or did not read the question, and no points have been assigned by hand.
+* **Not answered**: the person did not submit an answer or did not read the question, and no points have been assigned by hand.
 * **Auto-corrected**: OpenOlat scored the answer automatically.
 * **Adjusted manually**: the points of an automatically corrected question were changed by hand, with "Adjust score" or with an action for all participants. This also applies if the person did not submit an answer.
 * **To be corrected**: the question is corrected by hand and has no points yet.
 * **Corrected manually**: the question is corrected by hand and has points. This also applies if the person did not submit an answer.
 
-If the person did not submit an answer, the note "This question has not been answered by the participant." appears above the answer. If the person did not open the question at all, it reads "This question has not been read by the participant." An unread or unanswered question carries the status "No answer" as long as nobody has assigned points by hand. After that, the status shows the intervention: "Adjusted manually" or "Corrected manually". The separate value "Unread" is shown by the label to the right of the person's name above the answer, which also shows "Answered" and "Not answered". The question list of a single test run shows the same value, see [c) Manual assessment starting from a single person](#test_runs).
+If the person did not submit an answer, the note "This question has not been answered by the participant." appears above the answer. If the person did not open the question at all, it reads "This question has not been read by the participant." An unread or unanswered question carries the status "Not answered" as long as nobody has assigned points by hand. After that, the status shows the intervention: "Adjusted manually" or "Corrected manually". The separate value "Unread" is shown by the label to the right of the person's name above the answer, which also shows "Answered" and "Not answered". The question list of a single test run shows the same value, see [c) Manual assessment starting from a single person](#test_runs).
 
 Columns and tabs of the correction tool use shorter labels than the status above the answer: the columns "#Auto", "#Manual" and "#Adjusted" and the tabs "Manual" and "Adjusted".
 
@@ -194,7 +194,7 @@ Select the desired test in the left navigation, click "Correction tool" and sele
 
 ![Tabs above the list of persons with the columns Score, #Answered, #Auto, #Manual, #Adjusted, #To correct and #To review](assets/assessing_tests_participants_tab_v1_en.png){ class="shadow lightbox" title="Tab Participants in the correction tool · 2026.09.28" }
 
-Above the table are the same tabs as in the "Questions" tab: "All", "To correct", "To review", "Manual" and "Adjusted". They show the persons whose answers are to be corrected, marked for review, corrected by hand or adjusted.
+Above the table are the same tabs as in the "Questions" tab: "All", "To be corrected", "To review", "Manual" and "Adjusted". They show the persons whose answers are to be corrected, marked for review, corrected by hand or adjusted.
 
 The table shows for each person:
 
@@ -243,7 +243,7 @@ Only for the most recent test run are the values in "#To correct" and "#To revie
 
 Via the "Correct" icon you reach the question list of the test run. For each question it shows the columns "Section", "Question", "Question type", "Answered", "Score", "Score (Auto)", "Score (Manual)", "#To correct" and "#To review". The "Answered" column shows "Answered", "Not answered" or "Unread" for each question.
 
-The tabs "All", "To correct", "To review", "Answered", "Manual" and "Adjusted" take you directly to the questions you are looking for. In addition, the "Status" filter restricts the list to the values "Answered", "Not answered" or "Unread". From here you open each question and assess it as described under a).
+The tabs "All", "To be corrected", "To review", "Answered", "Manual" and "Adjusted" take you directly to the questions you are looking for. In addition, the "Status" filter restricts the list to the values "Answered", "Not answered" or "Unread". From here you open each question and assess it as described under a).
 
 
 ### Downloading essay answers as PDF [:octicons-tag-16:{ title="from Release 19.1 (OO-8963)" }](https://track.frentix.com/issue/OO-8963)

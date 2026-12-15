@@ -26,7 +26,7 @@ The additional information in the three arrows describes the configuration set u
 ## Configuration
 
 System administrators can configure the progress of the group life cycle in the system administration under:<br>
-`Administration > Life cycles > Groups`
+`Administration > Lifecycles > Groups`
 
 ![Menu item Groups under Life cycles highlighted, on the right the three status arrows that summarize the configuration](assets/automatic_group_lifecycle_admin_v1_en.png){ class="shadow lightbox" title="Life cycles menu of the system administration · 2026.12.07" }
 
@@ -55,7 +55,7 @@ Here you can define groups that are included or explicitly excluded from the aut
 
 ### Inactivation {: #inactivation}
 
-Upon inactivation, the status of the group is set from "Active" to "Inactive" and members can only access the group in read-only mode. Inactive groups can be fully reactivated. Besides the group managers in the tab "Group management", the coaches of a group also reactivate it themselves: `Groups > "Your group" > Administration > Tab "Group life cycle" > "Reactivate"`.
+Upon inactivation, the status of the group is set from "Active" to "Inactive" and members can only access the group in read-only mode. Inactive groups can be fully reactivated. Besides the group managers in the tab "Group management", the coaches of a group also reactivate it themselves: `Groups > "Your group" > Administration > Tab "Group lifecycle" > "Reactivate"`.
 
 **Options:**
 
@@ -102,13 +102,13 @@ The examples use 720 days until the status change and a reaction time of 10 days
 ## Exclusion of a group from the group life cycle [:octicons-tag-16:{ title="from Release 17.1 (OO-5887)" }](https://track.frentix.com/issue/OO-5887)
 
 Group coaches have the option of explicitly excluding their group from the automatic methods. This means that all actions in the group life cycle must be triggered manually. You will find the option under:<br>
-`Group > Administration > Group life cycle`
+`Group > Administration > Group lifecycle`
 
 ![Highlighted checkbox Exclude from the automatic methods, below it status, method and inactivation date, Group life cycle tab](assets/automatic_group_lifecycle_groupcoach_v1_en.png){ class="shadow lightbox" title="Group life cycle tab of a group · 2026.12.07" }
 
 !!! info "Important"
 
-    If the option is already activated and read-only, the group belongs to a specific group type (externally managed or with included courses), which has already been globally excluded in the system administration under `Administration > Life cycles > Groups`.
+    If the option is already activated and read-only, the group belongs to a specific group type (externally managed or with included courses), which has already been globally excluded in the system administration under `Administration > Lifecycles > Groups`.
 
 
 

@@ -107,7 +107,7 @@ The exam takes the date and time as well as the participants from the event. Pre
 
 After saving, the column "Exam" of the event list shows a symbol, and the 3-dot menu offers "Edit exam" and "Delete exam".
 
-**Who can mark an event as an exam:** In the toolbar, coaches and the teachers of an event receive the entry, as do course owners. Master coaches, course planners and persons with the course right "Course editor" mark events via `Course > Administration > Events and Absences`. Principals see the event list but do not receive the entry.
+**Who can mark an event as an exam:** In the toolbar, coaches and the teachers of an event receive the entry, as do course owners. Master coaches, course planners and persons with the course right "Course editor" mark events via `Course > Administration > Events and absences`. Principals see the event list but do not receive the entry.
 
 #### If "Mark as exam" is missing {: #mark_as_exam_missing}
 
@@ -138,7 +138,7 @@ As a rule, absence managers process the appeals, for all courses together in the
 
 ## Call as owner {: #call_as_owner}
 
-Course owners also have access to the icon. For them, the view for recording and managing events and absences opens, which largely corresponds to the view under `Course > Administration > Events and Absences`.<br>
+Course owners also have access to the icon. For them, the view for recording and managing events and absences opens, which largely corresponds to the view under `Course > Administration > Events and absences`.<br>
 See [Recording and managing absences in a course by course owners >](../learningresources/Events_and_absences.md)<br>
 
 Here you work with the events themselves: you create events and record absences. Whether the course has events at all and how absences count, you set in the [course settings](../learningresources/Course_Settings_Execution.md#config_event_and_absence_management) instead.

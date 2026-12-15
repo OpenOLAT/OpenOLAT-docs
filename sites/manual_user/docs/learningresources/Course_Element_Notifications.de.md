@@ -53,7 +53,7 @@ Im zweiten und letzten Schritt wählen Sie unter "Benachrichtigung" zwischen zwe
 - **Abonnement**: OpenOlat benachrichtigt nur die Abonnent:innen der Mitteilungen.
 - **Abonnement & E-Mail**: OpenOlat benachrichtigt ebenfalls die Abonnent:innen und versendet mit der Veröffentlichung zusätzlich eine E-Mail.
 
-Nur bei "Abonnement & E-Mail" erscheint die Auswahl "E-Mail Empfänger:innen":
+Nur bei "Abonnement & E-Mail" erscheint die Auswahl "E-Mail-Empfänger:innen":
 
 - **Alle Mitglieder**: Die E-Mail geht an alle Besitzer:innen, Betreuer:innen und Teilnehmenden des Kurses, einschliesslich der Mitglieder zugeordneter Gruppen und Elemente des Course Planner (CPL). Die Zahl in Klammern nennt, wie viele Personen das sind.
 - **Individuelle Mitglieder**: Sie wählen die Empfänger:innen selbst aus. Die Auswahl "Abonnent:innen" steht dabei für sich: Mit "Alle Abonnent:innen" erhalten alle, die die Mitteilungen abonniert haben, die E-Mail, unabhängig von ihrer Rolle im Kurs.

@@ -214,13 +214,13 @@ Hier finden Sie Ihre gespeicherten Anpassungen, etwa ausgeblendete Tabellenspalt
 Einige KI-Funktionen von OpenOlat arbeiten automatisch, ohne dass Sie sie aufrufen. Im Tab "KI-Einstellungen" entscheiden Sie für jede dieser Funktionen, ob OpenOlat sie für Ihre Antworten und Bilder nutzen darf. Sie finden den Tab unter:<br>
 `Persönliches Menü > Einstellungen > Tab "KI-Einstellungen"`
 
-Der Tab erscheint nur, wenn Systemadministrator:innen in der System-Administration mindestens eine der beiden KI-Funktionen "Essay Bewertung" oder "Bildbeschreibungs-Generator" eingerichtet und aktiviert haben: `Administration > Externe Werkzeuge > KI-Modul > Tab "KI-Funktionen"`. Er zeigt nur die Zeilen der aktivierten Funktionen. Gäste sehen den Tab nicht, für sie gilt immer die Vorgabe der System-Administration.
+Der Tab erscheint nur, wenn Systemadministrator:innen in der System-Administration mindestens eine der beiden KI-Funktionen "Essay-Bewertung" oder "Bildbeschreibungs-Generator" eingerichtet und aktiviert haben: `Administration > Externe Werkzeuge > KI-Modul > Tab "KI-Funktionen"`. Er zeigt nur die Zeilen der aktivierten Funktionen. Gäste sehen den Tab nicht, für sie gilt immer die Vorgabe der System-Administration.
 
 ![Tab KI-Einstellungen mit den markierten Zeilen KI-Feedback zu Freitextantworten und KI-Bildbeschreibungen, je mit den Werten Vorgabe (ein), Ein und Aus, so sehen Sie, welche Wahl für Sie gilt](assets/pers_menu_settings_tab_ai_settings_v1_de.png){ class="shadow lightbox" title="Tab KI-Einstellungen der persönlichen Einstellungen · 2026.10.20" }
 
 Je Funktion steht eine Zeile im Tab:
 
-* **"KI-Feedback zu Freitextantworten"** (KI-Funktion "Essay Bewertung"): Ihre Antwort auf eine Freitextfrage (Essay-Frage) in einem Quiz geht an die KI, und Sie erhalten ein formatives Feedback, also eine Rückmeldung für Ihr Lernen. Es vergibt keine Punkte und ist keine Note. Mehr dazu: [KI-Feedback zu Freitextantworten](../basic_concepts/Content_Editor/Editor_Quiz.de.md#ai_feedback)
+* **"KI-Feedback zu Freitextantworten"** (KI-Funktion "Essay-Bewertung"): Ihre Antwort auf eine Freitextfrage (Essay-Frage) in einem Quiz geht an die KI, und Sie erhalten ein formatives Feedback, also eine Rückmeldung für Ihr Lernen. Es vergibt keine Punkte und ist keine Note. Mehr dazu: [KI-Feedback zu Freitextantworten](../basic_concepts/Content_Editor/Editor_Quiz.de.md#ai_feedback)
 * **"KI-Bildbeschreibungen"** (KI-Funktion "Bildbeschreibungs-Generator"): Für ein Bild, das Sie hochladen, erzeugt OpenOlat mit der KI Titel, Beschreibung, Alternativtext und Tags. Mehr dazu: [Metadaten mit KI generieren](../basic_concepts/Media_Center_Items.de.md#metadata_ai)
 
 In jeder Zeile wählen Sie einen von drei Werten und klicken danach auf "Speichern":

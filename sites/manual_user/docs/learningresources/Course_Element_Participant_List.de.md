@@ -25,7 +25,7 @@ Für Betreuer:innen und Teilnehmer:innen wählen Sie zusätzlich, wer genau in d
 - "Alle Kursbetreuer:innen" bzw. "Alle Kursteilnehmer:innen": die Mitglieder des Kurses, auch die aus dem Course Planner, aber nicht die Mitglieder der Gruppen
 - "Alle Betreuer:innen der selektierten Gruppen" bzw. "Alle Teilnehmer:innen der selektierten Gruppen": nur die Mitglieder der Gruppen, die Sie auswählen, einzeln oder über einen Lernbereich, der mehrere Gruppen zusammenfasst
 
-Ist der Kurs im Course Planner eingebunden, steht zusätzlich die Option "Alle Betreuer:innen des ausgewählten Produkts" bzw. "Alle Teilnehmer:innen des ausgewählten Produkts" zur Wahl.
+Ist der Kurs im Course Planner eingebunden, steht zusätzlich die Option "Alle Betreuer:innen des ausgewählten Elements" bzw. "Alle Teilnehmer:innen des ausgewählten Elements" zur Wahl.
 
 ![Checkboxen für drei Rollen legen fest, wer in der Liste erscheint; darunter E-Mail- und Downloadfunktion freischalten](assets/course_element_participant_list_configuration_v1_de.png){ class="shadow lightbox" title="Konfiguration des Kursbausteins Liste der Teilnehmer:innen im Kurseditor · 2026.10.22" }
 

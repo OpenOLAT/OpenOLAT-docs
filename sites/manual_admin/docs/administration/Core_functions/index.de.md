@@ -96,7 +96,7 @@ Nutzt eine Organisation den Kalender nicht oder nur an einzelnen Orten, schalten
 
 Schreibt jemand im Chat eine Nachricht oder beenden Betreuer:innen einen Prüfungsmodus, sollen die anderen Personen das sofort sehen und nicht erst nach dem nächsten Klick. WebSocket ist eine ständige Verbindung zwischen dem Browserfenster und dem Server. Über sie meldet OpenOlat dem Browser eine Änderung, und die Ansicht aktualisiert sich ohne Zutun der Person. Davon profitieren unter anderem der Chat, der Prüfungsmodus, Tests, SCORM, BigBlueButton, Microsoft Teams und LTI.
 
-Der Schalter "WebSocket" auf der Seite "WebSocket Konfiguration" schaltet die Verbindung für das ganze System ein. Im Standard ist er ausgeschaltet. Kommt die Verbindung nicht zustande, zum Beispiel weil ein Proxy sie nicht durchlässt, arbeitet OpenOlat wie ohne WebSocket weiter: Der Browser fragt in Abständen beim Server nach und zeigt die Änderung bei der nächsten Abfrage.
+Der Schalter "WebSocket" auf der Seite "WebSocket-Konfiguration" schaltet die Verbindung für das ganze System ein. Im Standard ist er ausgeschaltet. Kommt die Verbindung nicht zustande, zum Beispiel weil ein Proxy sie nicht durchlässt, arbeitet OpenOlat wie ohne WebSocket weiter: Der Browser fragt in Abständen beim Server nach und zeigt die Änderung bei der nächsten Abfrage.
 
 [Zum Seitenanfang ^](#core_config)
 

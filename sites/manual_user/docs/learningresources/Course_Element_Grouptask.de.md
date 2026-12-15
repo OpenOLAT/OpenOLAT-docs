@@ -32,7 +32,7 @@ Bei der Gruppenaufgabe wählt jede Gruppe _eine_ Aufgabe. Sobald ein Gruppenmitg
 
 ## Tab Abgabe {: #tab_submission}
 
-Ist die Option "E-Mail Bestätigung" aktiviert, erhalten alle Teilnehmenden der Gruppe eine Bestätigung per E-Mail, unabhängig davon, wer die Dateien erstellt, hochgeladen oder abgegeben hat.
+Ist die Option "E-Mail-Bestätigung" aktiviert, erhalten alle Teilnehmenden der Gruppe eine Bestätigung per E-Mail, unabhängig davon, wer die Dateien erstellt, hochgeladen oder abgegeben hat.
 
 ## Tab Bewertung {: #tab_assessment}
 Sind für die Gruppenaufgabe bereits Bewertungen vorhanden, zeigt OpenOlat im Tab "Bewertung" die Einstellungen unter "Konfiguration Bewertung" schreibgeschützt an. Bearbeitbar bleibt der Bereich "Bewertungsformular". Mit "Bearbeitungsmodus aktivieren" machen Sie die Einstellungen wieder bearbeitbar, siehe [Schreibschutz der Bewertungskonfiguration](Course_Elements/index.de.md#assessment_config_read_only). [:octicons-tag-16:{ title="ab Release 21.1 (OO-9647)" }](https://track.frentix.com/issue/OO-9647)

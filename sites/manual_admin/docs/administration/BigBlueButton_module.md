@@ -85,11 +85,11 @@ Online meetings assigned to a disabled server show the message "Server is curren
 
 ---
 
-## Tab "Room-templates" {: #tab_room-templates}
+## Tab "Room templates" {: #tab_room-templates}
 
 !!! info "frentix customers"
 
-    For frentix customers, their customer advisor at frentix takes care of the settings in the tab "Room-templates".
+    For frentix customers, their customer advisor at frentix takes care of the settings in the tab "Room templates".
 
 The room templates are available for selection when creating a new online meeting. The templates control:
 
@@ -108,14 +108,14 @@ Use the "New room template" button to create a new room template. The system tem
   *  **Description:** Description of the room template (e.g. learning scenario, field of application)
   *  **Number of participants:** Maximum number of participants (viewers)
   *  **Duration (minutes):** Maximum length of the online meetings
-  *  **Enable room-template:** Activated room templates are available in courses/groups for new online meetings and can be chosen by course owners
+  *  **Enable room template:** Activated room templates are available in courses/groups for new online meetings and can be chosen by course owners
   *  **Number of rooms:** Maximum number of concurrent rooms of this room template
   *  **Open for external users:** OpenOlat automatically generates a direct link for external users so that they can enter the BigBlueButton room without calling OpenOlat first. The link is displayed in the room configuration and can be changed by course owners or coaches if necessary and passed on to guests.
   *  **Accept joining users:**
      * Disabled (Everyone can enter immediately.)
      * All users (Every entry must be confirmed.)
      * Only guests and external users (Only the entry of guests and external users must be confirmed.)
-  *  **Room-template activated for:** Determines which roles can use the room template for new online meetings. If the "Group user" option is activated, the template can also be used and further configured in OpenOlat [groups](../../manual_user/groups/Using_Group_Tools.md).
+  *  **Room template activated for:** Determines which roles can use the room template for new online meetings. If the "Group user" option is activated, the template can also be used and further configured in OpenOlat [groups](../../manual_user/groups/Using_Group_Tools.md).
 
 ![Room name, participants and duration define the room, the list at the bottom releases the template per role](assets/bbb_admin_room-template_config_v1_en.png){ class="shadow lightbox" title="Room template form · 2026.11.02" }
 

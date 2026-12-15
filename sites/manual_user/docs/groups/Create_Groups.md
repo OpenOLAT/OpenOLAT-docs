@@ -52,7 +52,7 @@ OpenOlat authors also have the option of creating course-specific groups directl
 [Group tools >](Using_Group_Tools.md)<br>
 [Become a group member >](Group_Membership.md)<br>
 [Members management >](../learningresources/Members_management.md)<br>
-[Course element "Enrolment" >](../learningresources/Course_Element_Enrolment.md)<br>
+[Course element "Enrollment" >](../learningresources/Course_Element_Enrolment.md)<br>
 [Course element "Group task" >](../learningresources/Course_Element_Grouptask.md)<br>
 [Course elements in the course editor >](../learningresources/General_Configuration_of_Course_Elements.md)
 

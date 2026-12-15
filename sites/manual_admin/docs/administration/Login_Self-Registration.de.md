@@ -67,7 +67,7 @@ Ist im [Modul Organisationen](Modules_Organisations.de.md) die E-Mail-Domänen-Z
 
 **Aktiv:** Nach der Selbstregistrierung steht OpenOlat sofort zur Verfügung.<br>
 **Ausstehend:** Eine Administrator:in oder Benutzerverwalter:in schaltet das Konto nach der Selbstregistrierung noch frei.<br>
-**Ausstehend, wenn eines der folgenden Kontoattribute zutrifft:** Liegt eine der Bedingungen vor, legt OpenOlat das Konto mit dem Status "Ausstehend" an. Trifft keine zu, erhält das Konto den Status "Aktiv". Die Bedingungen legen Sie in bis zu fünf Paaren "Konto-Attributename" und "Konto-Attributewert" fest. Wählen Sie ein Kontoattribut, ist der Wert Pflicht. Eine Bedingung trifft zu, wenn das Kontoattribut der neuen Person genau diesen Wert hat, ohne Unterscheidung von Gross- und Kleinschreibung. Bei den Kontoattributen "E-Mail" und "Institutions E-Mail" genügt es, wenn die Adresse den Wert enthält, zum Beispiel eine Domäne.
+**Ausstehend, wenn eines der folgenden Kontoattribute zutrifft:** Liegt eine der Bedingungen vor, legt OpenOlat das Konto mit dem Status "Ausstehend" an. Trifft keine zu, erhält das Konto den Status "Aktiv". Die Bedingungen legen Sie in bis zu fünf Paaren "Konto-Attributename" und "Konto-Attributewert" fest. Wählen Sie ein Kontoattribut, ist der Wert Pflicht. Eine Bedingung trifft zu, wenn das Kontoattribut der neuen Person genau diesen Wert hat, ohne Unterscheidung von Gross- und Kleinschreibung. Bei den Kontoattributen "E-Mail" und "Institutions-E-Mail" genügt es, wenn die Adresse den Wert enthält, zum Beispiel eine Domäne.
 
 #### E-Mail Benachrichtigung für ausstehende Konten {: #pending_account_notification }
 

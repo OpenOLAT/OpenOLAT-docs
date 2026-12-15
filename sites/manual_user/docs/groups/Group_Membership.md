@@ -84,12 +84,12 @@ Courses and groups can be linked to each other. Linked means that the group is a
 
 If a group is linked to a course, people can also add themselves to a group at certain points within the course.
 
-Specifically, this works via the course elements ["Enrolment"](../learningresources/Course_Element_Enrolment.md) and ["Topic assignment"](../learningresources/Course_Element_Topic_Assignment.md). The two course elements work differently:
+Specifically, this works via the course elements ["Enrollment"](../learningresources/Course_Element_Enrolment.md) and ["Topic assignment"](../learningresources/Course_Element_Topic_Assignment.md). The two course elements work differently:
 
-- **Enrolment**: Participants choose from groups that already exist before the enrolment. The author selects them from the groups of the course in the tab "Configuration" of the course element or creates new ones there. Participants enrol in one of these groups with "Enrol" and are then members.
+- **Enrollment**: Participants choose from groups that already exist before the enrolment. The author selects them from the groups of the course in the tab "Configuration" of the course element or creates new ones there. Participants enrol in one of these groups with "Enroll" and are then members.
 - **Topic assignment**: OpenOlat automatically creates a group for each new topic. Whoever receives a topic becomes a member of this group, depending on the configuration either immediately or only when the topic authors accept the person. Topic authors are the people who are responsible for a topic and accept the applications for it.
 
-![List of learning groups with occupied places, status and an "Enrol" link per group](assets/Kurs_Einschreibung.png){ class="shadow lightbox" title="Enrolment course element in the course" }
+![List of learning groups with occupied places, status and an "Enroll" link per group](assets/Kurs_Einschreibung.png){ class="shadow lightbox" title="Enrollment course element in the course" }
 
 [To the top of the page ^](#group_membership)
 
@@ -185,7 +185,7 @@ For system administrators: [System-wide configuration of the invitation >](../..
 [Create Groups >](Create_Groups.md)<br>
 [Members management >](../learningresources/Members_management.md)<br>
 [Group Administration >](Group_Administration/index.md)<br>
-[Course Element "Enrolment" >](../learningresources/Course_Element_Enrolment.md)<br>
+[Course Element "Enrollment" >](../learningresources/Course_Element_Enrolment.md)<br>
 [Course Element "Topic assignment" >](../learningresources/Course_Element_Topic_Assignment.md)<br>
 [Module Groups >](../../manual_admin/administration/Modules_Groups.md)
 

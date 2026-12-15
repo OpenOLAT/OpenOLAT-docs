@@ -1,6 +1,6 @@
 # Modul Livestream {: #livestream}
 
-Wollen Autor:innen Veranstaltungen live in einen Kurs übertragen, machen Sie hier den Kursbaustein "Video Livestream" verfügbar und richten den Player ein. Systemadministrator:innen finden die Einstellungen in der System-Administration unter:<br>
+Wollen Autor:innen Veranstaltungen live in einen Kurs übertragen, machen Sie hier den Kursbaustein "Video-Livestream" verfügbar und richten den Player ein. Systemadministrator:innen finden die Einstellungen in der System-Administration unter:<br>
 `Administration > Module > Livestream`
 
 ## Steckbrief
@@ -9,12 +9,12 @@ Name | Livestream
 ---------|----------
 Verfügbar seit | Release 14.0 (OO-4043)
 Voreinstellung | ausgeschaltet
-Steuert | Den [Kursbaustein "Video Livestream"](../../manual_user/learningresources/Course_Element_Video_Livestream.de.md)
+Steuert | Den [Kursbaustein "Video-Livestream"](../../manual_user/learningresources/Course_Element_Video_Livestream.de.md)
 Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
 ## Tab Einstellungen {: #livestream_settings}
 
-Die Seite hat drei Tabs. Im Tab "Einstellungen" schalten Sie den Kursbaustein und die Option "Multistream" ein und legen die Initialwerte für neue Kursbausteine fest. Die Einstellungen im Einzelnen beschreibt die Seite [Kursbaustein "Video Livestream"](../../manual_user/learningresources/Course_Element_Video_Livestream.de.md).
+Die Seite hat drei Tabs. Im Tab "Einstellungen" schalten Sie den Kursbaustein und die Option "Multistream" ein und legen die Initialwerte für neue Kursbausteine fest. Die Einstellungen im Einzelnen beschreibt die Seite [Kursbaustein "Video-Livestream"](../../manual_user/learningresources/Course_Element_Video_Livestream.de.md).
 
 ## URL Vorlagen [:octicons-tag-16:{ title="ab Release 15.3 (OO-5163)" }](https://track.frentix.com/issue/OO-5163){:target="_blank"} {: #livestream_url_templates}
 
@@ -30,7 +30,7 @@ OpenOlat spielt die Livestreams im Paella Player ab. Im Feld "Player config (JSO
 
 ## Weiterführende Informationen {: #further_information}
 
-[Kursbaustein "Video Livestream" >](../../manual_user/learningresources/Course_Element_Video_Livestream.de.md)<br>
+[Kursbaustein "Video-Livestream" >](../../manual_user/learningresources/Course_Element_Video_Livestream.de.md)<br>
 [Module: Übersicht >](Modules/index.de.md)
 
 [Zum Seitenanfang ^](#livestream)

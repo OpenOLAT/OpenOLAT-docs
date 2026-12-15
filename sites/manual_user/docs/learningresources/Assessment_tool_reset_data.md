@@ -216,7 +216,7 @@ Wiki | Entries remain
 
 The following items will not be deleted during the reset process:
 
-* Membership data (exception: group membership from the course element "Enrolment")
+* Membership data (exception: group membership from the course element "Enrollment")
 * Logging data
 * Notification subscriptions
 * Chat logs

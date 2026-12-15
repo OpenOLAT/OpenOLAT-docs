@@ -142,17 +142,17 @@ OpenOlat unterscheidet vier Kompetenztypen:
 
 ### Taxonomie exportieren [:octicons-tag-16:{ title="ab Release 17.2.0 (OO-6417)" }](https://track.frentix.com/issue/OO-6417){:target="_blank"} {: #export}
 
-Mit dem Export sichern Sie eine Taxonomie oder bearbeiten viele Taxonomieebenen in Excel. Öffnen Sie im Tab "Ebenen" das Drei-Punkte-Menü und wählen Sie "Taxonomieebenen exportieren". OpenOlat lädt ein ZIP-Archiv herunter. Es enthält eine Excel-Tabelle mit der hierarchischen Struktur der Taxonomieebenen und den Ordner "media". Darin liegt für jede Ebene ein Ordner mit den Unterordnern "background" und "teaser" und den vorhandenen Hintergrund- und Teaserbildern. Die Bilder zeigt der [Katalog 2.0](../../manual_user/area_modules/catalog2.0/index.de.md) bei der jeweiligen Taxonomieebene.
+Mit dem Export sichern Sie eine Taxonomie oder bearbeiten viele Taxonomieebenen in Excel. Öffnen Sie im Tab "Ebenen" das Drei-Punkte-Menü und wählen Sie "Taxonomie exportieren". OpenOlat lädt ein ZIP-Archiv herunter. Es enthält eine Excel-Tabelle mit der hierarchischen Struktur der Taxonomieebenen und den Ordner "media". Darin liegt für jede Ebene ein Ordner mit den Unterordnern "background" und "teaser" und den vorhandenen Hintergrund- und Teaserbildern. Die Bilder zeigt der [Katalog 2.0](../../manual_user/area_modules/catalog2.0/index.de.md) bei der jeweiligen Taxonomieebene.
 
-![Geöffnetes Drei-Punkte-Menü rechts über der Liste der Taxonomieebenen mit den Einträgen Taxonomieebenen exportieren und Taxonomieebenen importieren: wo Sie Export und Import starten](assets/modules_taxonomy_export_v1_de.png){ class="shadow lightbox" title="Drei-Punkte-Menü im Tab Ebenen · 2026.12.07" }
+![Geöffnetes Drei-Punkte-Menü rechts über der Liste der Taxonomieebenen mit den Einträgen Taxonomie exportieren und Taxonomie importieren: wo Sie Export und Import starten](assets/modules_taxonomy_export_v1_de.png){ class="shadow lightbox" title="Drei-Punkte-Menü im Tab Ebenen · 2026.12.07" }
 
 ### Taxonomie importieren [:octicons-tag-16:{ title="ab Release 15.4 (OO-5177)" }](https://track.frentix.com/issue/OO-5177){:target="_blank"} {: #import}
 
-Viele Taxonomieebenen erfassen oder ändern Sie schneller in einer Excel-Liste als einzeln. Den Import öffnen Sie im Tab "Ebenen" über das Drei-Punkte-Menü mit "Taxonomieebenen importieren". Der Assistent führt durch drei Schritte: "Daten einfügen", "Änderungen überprüfen" und "Updatemodus auswählen".
+Viele Taxonomieebenen erfassen oder ändern Sie schneller in einer Excel-Liste als einzeln. Den Import öffnen Sie im Tab "Ebenen" über das Drei-Punkte-Menü mit "Taxonomie importieren". Der Assistent führt durch drei Schritte: "Daten einfügen", "Änderungen überprüfen" und "Updatemodus auswählen".
 
 **Daten einfügen**
 
-![Bereiche "Taxonomiestruktur importieren" und "Hintergrund-/Teaserbild importieren", beide mit einem Link zur Vorlage](assets/taxonomy-import-overview.de.jpg){ class="shadow lightbox" title="Taxonomieebenen importieren, Schritt Daten einfügen" }
+![Bereiche "Taxonomiestruktur importieren" und "Hintergrund-/Teaserbild importieren", beide mit einem Link zur Vorlage](assets/taxonomy-import-overview.de.jpg){ class="shadow lightbox" title="Taxonomie importieren, Schritt Daten einfügen" }
 
 Der Schritt hat zwei Bereiche. Im Bereich "Taxonomiestruktur importieren" fügen Sie Taxonomieebenen ein oder ändern bestehende. Im Bereich "Hintergrund-/Teaserbild importieren" laden Sie Bilder zu den Taxonomieebenen als ZIP-Datei hoch.
 
@@ -163,31 +163,31 @@ Neben der Beschriftung "Vorlage" bietet jeder Bereich eine Vorlage zum Herunterl
 
 **Änderungen überprüfen**
 
-![Schritt "Änderungen überprüfen" mit Warnsymbol je Zeile, wenn die Taxonomieebene bereits vorhanden ist und aktualisiert werden kann](assets/taxonomy-import-step2.de.jpg){ class="shadow lightbox" title="Taxonomieebenen importieren, Schritt Änderungen überprüfen" }
+![Schritt "Änderungen überprüfen" mit Warnsymbol je Zeile, wenn die Taxonomieebene bereits vorhanden ist und aktualisiert werden kann](assets/taxonomy-import-step2.de.jpg){ class="shadow lightbox" title="Taxonomie importieren, Schritt Änderungen überprüfen" }
 
 In diesem Schritt listet OpenOlat jede Taxonomieebene aus dem Import mit ihren Angaben auf. Die Spalten "Hintergrundbild" und "Teaserbild" zeigen, ob ein Bild dazugehört. Ein Warndreieck markiert Taxonomieebenen, die bereits vorhanden sind und aktualisiert werden können.
 
 **Updatemodus auswählen**
 
-![Schritt "Updatemodus auswählen" mit Checkbox "Taxonomien aktualisieren" und Anzahl betroffener Taxonomieebenen](assets/taxonomy-import-step3.de.jpg){ class="shadow lightbox" title="Taxonomieebenen importieren, Schritt Updatemodus auswählen" }
+![Schritt "Updatemodus auswählen" mit Checkbox "Taxonomien aktualisieren" und Anzahl betroffener Taxonomieebenen](assets/taxonomy-import-step3.de.jpg){ class="shadow lightbox" title="Taxonomie importieren, Schritt Updatemodus auswählen" }
 
 Hier entscheiden Sie mit dem Häkchen bei "Taxonomien aktualisieren", ob OpenOlat die vorhandenen Taxonomieebenen überschreibt oder nur neue hinzufügt. Daneben steht die Zahl der betroffenen Ebenen. Bilder übernimmt OpenOlat nur, wenn das Häkchen gesetzt ist.
 
 ### Nur Taxonomiestruktur importieren/hinzufügen {: #import_add_structure}
 
-1. Exportieren Sie die aktuelle Taxonomie mit "Taxonomieebenen exportieren", oder laden Sie im Schritt "Daten einfügen" über "Download Excel-Vorlage" die Vorlage herunter.
+1. Exportieren Sie die aktuelle Taxonomie mit "Taxonomie exportieren", oder laden Sie im Schritt "Daten einfügen" über "Download Excel-Vorlage" die Vorlage herunter.
 
 2. Ergänzen Sie in der Excel-Tabelle neue Ebenen oder ändern Sie bestehende. Geben Sie den Pfad vollständig an, sonst markiert OpenOlat die Zeile mit einer Fehlermeldung. Eine übergeordnete Ebene muss bereits existieren oder in einer Zeile vor ihrer Unterebene stehen.
 
     Haben Sie mehrere Sprachen in OpenOlat aktiviert und benutzen den [Katalog 2.0](../../manual_user/area_modules/catalog2.0/index.de.md), pflegen Sie Titel und Beschreibung am besten in jeder Sprache. Für eine weitere Sprache kopieren Sie die Spalten "Sprache", "Titel" und "Beschreibung", hängen sie hinten an und tragen für jede Taxonomieebene den Code einer aktivierten Sprache, etwa "EN", mit Titel und Beschreibung ein.
 
-3. Markieren Sie die geänderte Tabelle _ohne_ die Kopfzeile, kopieren Sie sie und fügen Sie sie in das Feld "Taxonomieebenen importieren" ein. Mit "Weiter" prüft OpenOlat die Zellen. Fehlermeldungen erscheinen direkt am Feld.
+3. Markieren Sie die geänderte Tabelle _ohne_ die Kopfzeile, kopieren Sie sie und fügen Sie sie in das Feld "Taxonomie importieren" ein. Mit "Weiter" prüft OpenOlat die Zellen. Fehlermeldungen erscheinen direkt am Feld.
 
 ### Nur Hintergrund-/Teaserbild importieren/hinzufügen {: #import_add_media}
 
 ![Ordnerstruktur des entpackten Taxonomie-Exports mit Unterordnern "background" und "teaser" je Taxonomieebene](assets/taxonomy-media-folder-structure.jpg){ class="shadow lightbox" title="Entpacktes Export-Archiv einer Taxonomie" }
 
-1. Wenn Sie Hintergrund- oder Teaserbilder zu einer vorhandenen Taxonomie hinzufügen möchten, exportieren Sie diese zuerst mit "Taxonomieebenen exportieren".
+1. Wenn Sie Hintergrund- oder Teaserbilder zu einer vorhandenen Taxonomie hinzufügen möchten, exportieren Sie diese zuerst mit "Taxonomie exportieren".
 2. Entpacken Sie das Archiv und legen Sie die Bilder im Ordner "media" in die Unterordner "background" und "teaser" der passenden Ebene. Ein Hintergrundbild darf höchstens 5 MB gross sein, ein Teaserbild höchstens 2 MB.
 3. Packen Sie das Archiv wieder als ZIP-Datei und laden Sie es im Schritt "Daten einfügen" im Feld "Hintergrund-/Teaserbilder importieren (.zip)" hoch.
 4. Setzen Sie im Schritt "Updatemodus auswählen" das Häkchen bei "Taxonomien aktualisieren".

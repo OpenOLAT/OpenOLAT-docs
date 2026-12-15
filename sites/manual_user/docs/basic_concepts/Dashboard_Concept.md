@@ -28,7 +28,7 @@ Which widgets you actually see depends on your roles and on the activated module
 
     The widget "Events" has the same name and the same symbol in the Course Planner and in Coaching, but it shows different events. In the Course Planner you see events from educational products for which you are administrator, absence manager, owner or coach. In Coaching you only see events in which you are entered as a lecturer yourself, and explicitly no events from educational products.
 
-Both widgets show events from one specific role. All events in which you yourself are entered as a participant, in contrast, are complete in one place: in the personal tool [Absences](../personal_menu/Absences.md#tab_events_absences), tab "Events and Absences". The list separates them into "Absences within a product" and "Absences outside of a product". Whether an event comes from an educational product of the Course Planner or from a single course makes no difference to the completeness of this list.
+Both widgets show events from one specific role. All events in which you yourself are entered as a participant, in contrast, are complete in one place: in the personal tool [Absences](../personal_menu/Absences.md#tab_events_absences), tab "Events and absences". The list separates them into "Absences within a product" and "Absences outside of a product". Whether an event comes from an educational product of the Course Planner or from a single course makes no difference to the completeness of this list.
 
 !!! note "Note"
 

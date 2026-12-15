@@ -13,8 +13,8 @@ Im Course Planner den Bereich "Produkte" öffnen und ein Produkt anlegen. Titel 
 
 ## Vorbedingungen
 
-Systemadministrator:innen haben den Course Planner in der System-Administration eingeschaltet: `Administration > Module > Course Planner`. Das Feld "Organisation" erscheint nur, wenn das Modul "Organisationen" eingeschaltet ist. Das Feld "Absenzmanagement" erscheint nur, wenn die System-Administration das Modul "Termine / Absenzen" eingeschaltet hat:<br>
-`Administration > Module > Termine / Absenzen`
+Systemadministrator:innen haben den Course Planner in der System-Administration eingeschaltet: `Administration > Module > Course Planner`. Das Feld "Organisation" erscheint nur, wenn das Modul "Organisationen" eingeschaltet ist. Das Feld "Absenzmanagement" erscheint nur, wenn die System-Administration das Modul "Termine und Absenzen" eingeschaltet hat:<br>
+`Administration > Module > Termine und Absenzen`
 
 ## Wo finde ich die Einstellung
 

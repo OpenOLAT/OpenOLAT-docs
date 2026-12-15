@@ -1,15 +1,15 @@
-# Modul SEO / OAI-PMH Metadaten {: #oai_pmh}
+# Modul SEO / OAI-PMH-Metadaten {: #oai_pmh}
 
 Mit diesem Modul finden Interessierte Ihre veröffentlichten Lernressourcen auch ausserhalb von OpenOlat: OpenOlat gibt deren Metadaten an Portale, Kataloge und Suchmaschinen weiter. Portale und Kataloge holen die Metadaten über eine Schnittstelle nach dem Standard "Open Archives Initiative - Protocol for Metadata Harvesting" (OAI-PMH) ab, Suchmaschinen meldet OpenOlat die Lernressourcen aktiv. Weitergehende Informationen zum Standard finden Sie auf der [Open Archives Webseite](https://www.openarchives.org).
 
 ![Alle Einstellungen des Moduls auf einer Seite: OAI-PMH Schnittstelle mit API Endpunkt, Identifier Format und Set Typen, Lizenz als Einschränkung, Suchmaschinenoptimierung mit Name der Organisation](assets/modules_oai_v2_de.png){ class="shadow lightbox" title="Seite SEO / OAI-PMH Metadaten in der System-Administration · 2026.11.25" }
 
 Sie finden das Modul in der System-Administration unter:<br>
-`Administration > Module > SEO / OAI-PMH Metadaten`
+`Administration > Module > SEO / OAI-PMH-Metadaten`
 
 ## Steckbrief
 
-Name | SEO / OAI-PMH Metadaten
+Name | SEO / OAI-PMH-Metadaten
 ---------|----------
 Verfügbar seit | Release 17.2 (OO-6579)
 Voreinstellung | ausgeschaltet
@@ -68,7 +68,7 @@ Metadaten | OAI OpenOlat | OAI Dublin Core
 
 ## Administration {: #administration}
 
-Sie schalten das Modul mit dem Schalter "OAI-PMH Schnittstelle" ein, der zuoberst auf der Seite des Moduls steht. Auf einer neuen Instanz ist der Schalter ausgeschaltet. Erst bei eingeschalteter Schnittstelle zeigt die Seite den API Endpunkt und die Abschnitte "API Konfiguration", "Einschränkungen" und "Suchmaschinenoptimierung".
+Sie schalten das Modul mit dem Schalter "OAI-PMH-Schnittstelle" ein, der zuoberst auf der Seite des Moduls steht. Auf einer neuen Instanz ist der Schalter ausgeschaltet. Erst bei eingeschalteter Schnittstelle zeigt die Seite den API Endpunkt und die Abschnitte "API Konfiguration", "Einschränkungen" und "Suchmaschinenoptimierung".
 
 ### API Endpunkt [:octicons-tag-16:{ title="ab Release 17.2 (OO-6580)" }](https://track.frentix.com/issue/OO-6580) {: #endpoint}
 
@@ -122,7 +122,7 @@ Damit Suchmaschinen Ihre veröffentlichten Lernressourcen finden, meldet OpenOla
 
 ![Markiertes Feld Name der Organisation unter dem eingeschalteten Schalter Suchmaschine veröffentlichen](assets/modules_oai_search_engine_optimization_v2_de.png){ class="shadow lightbox" title="Abschnitt Suchmaschinenoptimierung im Modul SEO / OAI-PMH Metadaten · 2026.11.25" }
 
-Den Schalter "Suchmaschine veröffentlichen" zeigt OpenOlat, sobald die "OAI-PMH Schnittstelle" eingeschaltet ist. Ist "Suchmaschine veröffentlichen" eingeschaltet, erscheint das Feld "Name der Organisation". [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9306)" }](https://track.frentix.com/issue/OO-9306){:target="_blank"}
+Den Schalter "Suchmaschine veröffentlichen" zeigt OpenOlat, sobald die "OAI-PMH-Schnittstelle" eingeschaltet ist. Ist "Suchmaschine veröffentlichen" eingeschaltet, erscheint das Feld "Name der Organisation". [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9306)" }](https://track.frentix.com/issue/OO-9306){:target="_blank"}
 
 Darunter stehen bei "Mit sitemap.xml" die Optionen "Google" und "Frei wählbar", bei "Mit indexNow" die Optionen "Bing", "Yandex" und "Frei wählbar", dazu je ein gleichnamiges Feld für die Adresse der Suchmaschine. Die Felder "Google", "Bing" und "Yandex" sind mit deren Adressen vorbelegt, die Felder "Frei wählbar" mit einer Vorlage, die den Platzhalter `<searchengine>` enthält. OpenOlat meldet die Lernressourcen an jede gewählte Suchmaschine. Für eine Suchmaschine, die nicht aufgeführt ist, wählen Sie "Frei wählbar" bei dem Verfahren, das diese Suchmaschine unterstützt, und ersetzen im zugehörigen Feld `<searchengine>` durch ihre Adresse. OpenOlat verwendet nur Adressen, die mit "https" beginnen und "sitemap" oder "indexnow" enthalten.
 
@@ -145,7 +145,7 @@ Je Seite des Web-Katalogs stammen die Angaben aus diesen Quellen. In den Beispie
 - **Microsite einer Taxonomieebene:** Eine Microsite ist die eigene Seite einer Taxonomieebene im Web-Katalog; im Katalog erscheinen die Taxonomieebenen als Fachbereiche. Eine Microsite öffnet sich über die Kachel einer Taxonomieebene in einem Launcher vom Typ "Taxonomieebene". Der Seitentitel lautet "Ebene - Katalog | Ihre Organisation". Die Beschreibung stammt aus dem Feld "[Beschreibung](Modules_Taxonomy.de.md#level_description)" der Taxonomieebene, das Bild aus dem Feld "[Teaserbild](Modules_Taxonomy.de.md#level_teaser_image)". Fehlt eines davon, nimmt OpenOlat den Text der Startseite oder das Vorschaubild des Themes.
 - **Angebot:** Der Seitentitel lautet "Angebot - Katalog | Ihre Organisation". Die Beschreibung beginnt mit dem Teaser des Kurses oder der Durchführung im Course Planner, ohne Teaser mit deren Beschreibung. Dazu kommen, sofern vorhanden, Durchführungszeitraum und Fachbereiche. Fehlt all das, steht dort "Angebot: ein Angebot von Ihre Organisation. Informieren Sie sich und buchen Sie online.". Als Bild dient das Titelbild des Kurses oder das Bild der Durchführung. Ein Angebot ohne eigenes Bild erscheint in der Vorschau ohne Bild.
 
-Der Name der Organisation erscheint, wenn "Suchmaschine veröffentlichen" eingeschaltet und das Feld "Name der Organisation" ausgefüllt ist. Den Schalter "Suchmaschine veröffentlichen" zeigt OpenOlat, sobald die "OAI-PMH Schnittstelle" eingeschaltet ist. Mit dem Schalter meldet OpenOlat zugleich die Lernressourcen an die Suchmaschinen, die Sie darunter wählen; ist keine gewählt, meldet es keine. Ohne Namen lauten die Seitentitel "Katalog", "Ebene - Katalog" und "Angebot - Katalog", die Beschreibungen "Entdecken Sie unsere Angebote und buchen Sie online." und "Angebot: Informieren Sie sich über das Angebot und buchen Sie online.".
+Der Name der Organisation erscheint, wenn "Suchmaschine veröffentlichen" eingeschaltet und das Feld "Name der Organisation" ausgefüllt ist. Den Schalter "Suchmaschine veröffentlichen" zeigt OpenOlat, sobald die "OAI-PMH-Schnittstelle" eingeschaltet ist. Mit dem Schalter meldet OpenOlat zugleich die Lernressourcen an die Suchmaschinen, die Sie darunter wählen; ist keine gewählt, meldet es keine. Ohne Namen lauten die Seitentitel "Katalog", "Ebene - Katalog" und "Angebot - Katalog", die Beschreibungen "Entdecken Sie unsere Angebote und buchen Sie online." und "Angebot: Informieren Sie sich über das Angebot und buchen Sie online.".
 
 Diese Seitentitel gelten im Web-Katalog. Der Katalog nach dem Login trägt die Titel "Katalog", "Katalog - Ebene" und "Katalog - Angebot", auch mit eingetragenem Namen der Organisation.
 
