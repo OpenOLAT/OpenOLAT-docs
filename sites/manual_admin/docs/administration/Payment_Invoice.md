@@ -7,7 +7,59 @@ OpenOlat itself does not create invoices. Accordingly, reminders can neither be 
 You find the payment module in the system administration under:<br>
 `Administration > Payment modules > Invoice`
 
-The menu item has the tabs "Configuration", with the section "Defaults" for the cancellation fee, and "Cost centers". The invoice is switched on in the [Access control](Core_functions/index.md#access_control) of the core functions: if the offer type "Invoice" is selected there under "Available offer types", it is available in the offers of implementations.
+The invoice is switched on in the [Access control](Core_functions/index.md#access_control) of the core functions: if the offer type "Invoice" is selected there under "Available offer types", it is available in the offers of implementations. The menu item "Invoice" has two tabs: in the tab [Configuration](#tab_configuration) you define the cancellation conditions with which new offers start. In the tab [Cost centers](#tab_cost_centers) you manage the cost centers that are assigned to the offers.
+
+---
+
+## Configuration {: #tab_configuration}
+
+!!! info "frentix customers"
+
+    Which currencies are available for invoices and which one a new offer proposes is part of the server configuration and only takes effect after the next restart following a change. For frentix customers, their customer advisor at frentix takes care of the change.
+
+In the tab "Configuration" you define once with which deadline and which fee new offers with the offer type "Invoice" start. Whoever creates an offer then does not have to enter these values each time.
+
+The section "Defaults" contains the defaults:
+
+* **Cancelable free of charge until (days before start):** A whole number from 1, counted before the begin date of the implementation. OpenOlat uses it to fill in the deadline "Cancelable free of charge until … days before start" in the new offer. The offer only shows the deadline with "With fee". If the field stays empty, there is no default.
+* **Cancellation fee (CHF) and further currencies:** There is a separate field for each currency available for invoices, for example "Cancellation fee (EUR)". By default these are 22 currencies from AUD to USD, and a new offer proposes CHF. If there is an amount for the proposed currency, "With fee" with this amount is selected in the new offer, otherwise "Free of charge". If someone changes the currency in the offer while the field "Cancellation fee" of the offer still contains the default of the previous currency, OpenOlat inserts the default of the new currency. An amount must not be negative.
+
+The defaults only take effect when an offer is newly created. Existing offers keep their values when you change the defaults. If you copy an implementation with its offers, the copied offers take over the deadline, fee and cost center of the original. How the deadline and fee work in the offer is described in [Cancellation policy for Invoice](../../manual_user/basic_concepts/Offer_Concepts/Offer_Cancellation.md#offer_invoice_cancellation).
+
+In the section "Additional invoice-related settings", the link "Payment modules" next to "VAT" leads to the VAT information that applies to all payment modules, see [Payment modules: VAT](Payment_modules/index.md#payment_VAT).
+
+[To the top of the page ^](#invoice)
+
+---
+
+## Cost centers {: #tab_cost_centers}
+
+A cost center is the unit in the accounting of your organisation to which your accounting assigns a booking. If you assign a cost center to an "Invoice" offer, your accounting recognises on each booking order to which unit it assigns the revenue. The name and account of the cost center appear in the lists of booking orders (columns "Cost center" and "Account", hidden by default, shown via the table settings with the gear icon), in the Excel file of the booking orders and in the [Booking orders report](../../manual_user/area_modules/Reports_BookingOrders.md).
+
+The list in the tab "Cost centers" shows the columns "Name", "Account", "Activated" (checkmark) and "Number of offers". Persons who also have the role Administrator can show the column "ID" in the table settings as well.
+
+![List of cost centers with account, checkmark Activated and number of offers, the menu of the row with Edit, Deactivate and Delete](assets/payment_invoice_cost_centers_v1_en.png){ class="shadow lightbox" title="Tab Cost centers in the payment module Invoice · 2026.12.15" }
+
+With "Create" you open the dialog "Edit cost center", the same dialog as for editing. Fill in the fields and click "Save":
+
+* **Name:** Mandatory field. Under this name the cost center appears in the selection in the offer and in the booking orders.
+* **Account:** Optional, for example the account number of your accounting.
+* **Activated:** Switch with "On" and "Off", set to "On" by default. It only takes effect when creating. When editing, the dialog shows it greyed out; you then change the state via the menu of the row.
+
+The menu of the row contains "Edit", "Deactivate" or "Activate" and "Delete":
+
+* **Deactivate:** The cost center is no longer available for new assignments. Offers that already carry it keep it; the selection in the offer then shows its name with the addition "(deactivated)". If the cost center has offers, the dialog "Deactivate cost center" asks for confirmation with the number of offers.
+* **Delete:** Only appears if "Number of offers" is 0. The dialog "Delete cost center" points out that the deletion cannot be undone.
+
+!!! info "Important"
+
+    Booking orders, lists, the Excel file and reports only read the name and account from the cost center of the offer when they are displayed or downloaded. If you change the name or account of a cost center or the cost center of an offer, earlier booking orders of this offer also show the new value. If earlier bookings are to keep their details, leave the existing offers with their cost center: create a new cost center for new offers and deactivate the old one.
+
+You assign the cost center in the "Invoice" offer of an implementation in the field "Cost center":<br>
+`Course Planner > Implementations > "your implementation" > Tab Catalog > Button Offers`<br>
+The field appears as soon as at least one cost center is activated. More on this in [Cancellation: Cancellation policy for Invoice](../../manual_user/basic_concepts/Offer_Concepts/Offer_Cancellation.md#offer_invoice_cancellation).
+
+[To the top of the page ^](#invoice)
 
 ---
 
@@ -28,7 +80,7 @@ The booking orders of an implementation are in the Course Planner under:<br>
 
 With "Export booking orders" you download them as an Excel file. The list and its actions are described in [Course Planner: Implementations](../../manual_user/area_modules/Course_Planner_Implementations/Catalog.md#tab_catalog_booking_orders).
 
-If the [customer number](Modules_Organisations.md#customer_number) is switched on in the Organisations module, the Excel file contains three customer numbers: that of the person, that of the billing address and that of the organisation to which the billing address belongs. This way, your accounting assigns each booking directly to the right account. The file has the same columns as the Booking orders report; all columns are described on the page [Reports: Booking orders](../../manual_user/area_modules/Reports_BookingOrders.md). [:octicons-tag-16:{ title="from Release 21.1 (OO-9736)" }](https://track.frentix.com/issue/OO-9736){:target="_blank"}
+If the [customer number](Modules_Organisations.md#customer_number) is switched on in the Organisations module, the Excel file contains three customer numbers: that of the person, that of the billing address and that of the organisation to which the billing address belongs. This way, your accounting assigns each booking directly to the right account. All columns of the file are described on the page [Reports: Booking orders](../../manual_user/area_modules/Reports_BookingOrders.md#columns). [:octicons-tag-16:{ title="from Release 21.1 (OO-9736)" }](https://track.frentix.com/issue/OO-9736){:target="_blank"}
 
 
 [To the top of the page ^](#invoice)
@@ -37,12 +89,20 @@ If the [customer number](Modules_Organisations.md#customer_number) is switched o
 
 ## Further information {: #further_information}
 
+**Mentioned on this page**<br>
 [Core functions: Overview >](Core_functions/index.md)<br>
+[Cancellation >](../../manual_user/basic_concepts/Offer_Concepts/Offer_Cancellation.md)<br>
+[Payment modules: Overview >](Payment_modules/index.md)<br>
+[Reports: Booking orders >](../../manual_user/area_modules/Reports_BookingOrders.md)<br>
 [Course Planner: Overview >](../../manual_user/area_modules/Course_Planner/index.md)<br>
 [Catalog 2.0 - Offers >](../../manual_user/area_modules/catalog2.0_angebote.md)<br>
 [Module Organisations >](Modules_Organisations.md)<br>
 [Offer types >](../../manual_user/learningresources/Offer_Types.md)<br>
-[Implementations: Catalog >](../../manual_user/area_modules/Course_Planner_Implementations/Catalog.md)<br>
-[Reports: Booking orders >](../../manual_user/area_modules/Reports_BookingOrders.md)
+[Implementations: Catalog >](../../manual_user/area_modules/Course_Planner_Implementations/Catalog.md)
+
+**Further reading**<br>
+[PayPal Configuration >](Payment_PayPal.md)<br>
+[Payment and credit points >](../../manual_user/basic_concepts/Offer_Concepts/Offer_Payment.md)<br>
+[Offer concepts >](../../manual_user/basic_concepts/Offer_Concepts/index.md)
 
 [To the top of the page ^](#invoice)

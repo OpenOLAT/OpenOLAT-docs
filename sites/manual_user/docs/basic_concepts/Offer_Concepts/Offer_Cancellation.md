@@ -40,16 +40,16 @@ For the offer "Invoice", you define whether participants may cancel their bookin
 
 ![With "Cancelable" switched on and the cancellation policy "With fee", you enter the cancellation fee and the number of days before the start until which participants cancel free of charge](../assets/offer_concepts_invoice_cancellation_v2_en.png){ class="shadow lightbox" title="Dialog Invoice of an implementation · 2026.11.30" }
 
-* **Cost center:** Above the cancellation options, you can assign a cost center to the offer if required.
+* **Cost center:** Above the cancellation options, you can assign a cost center to the offer if required. The field only appears if at least one activated cost center exists in the payment module Invoice or if the offer already carries one. With "No cost center" the offer remains without. System administrators manage the cost centers, see [Payment modules: Invoice, Cost centers (Administration manual)](../../../manual_admin/administration/Payment_Invoice.md#tab_cost_centers).
 * **Cancelable:** This toggle determines whether participants may cancel their booking. It is switched on by default.
 * **Cancellation Policy:** If the offer is cancelable, choose between "Free of charge" and "With fee".
-* **Cancellation fee:** If "With fee" is selected, you enter the amount of the fee. With "Cancellable free of charge until \<number\> days before start" you additionally define a period during which cancellation is free of charge. After that, participants cancel with a fee until the day before the begin date. For the deadline to count, the execution period needs a "Start date"; if it is missing, the offer warns: "In order for the deadline to be taken into account, a start date must be specified in the execution period!"
+* **Cancellation fee:** If "With fee" is selected, you enter the amount of the fee. With "Cancelable free of charge until \<number\> days before start" you additionally define a period during which cancellation is free of charge. After that, participants cancel with a fee until the day before the begin date. For the deadline to count, the execution period needs a "Start date"; if it is missing, the offer warns: "In order for the deadline to be taken into account, a start date must be specified in the execution period!"
 
-For a new offer, OpenOlat takes the defaults of the payment module Invoice. If system administrators have entered a "Cancellation fee", that is a default cancellation fee, for the currency that the field "Currency" proposes in the new offer in the system administration under `Administration > Payment modules > Invoice > Configuration`, "With fee" is preselected with this amount, otherwise "Free of charge". OpenOlat also prefills the number of days for "Cancellable free of charge until" from the defaults.
+For a new offer, OpenOlat takes the defaults of the payment module Invoice. If a cancellation fee is stored there for the currency that the field "Currency" proposes in the new offer, "With fee" is preselected with this amount, otherwise "Free of charge". OpenOlat also prefills the number of days for "Cancelable free of charge until" from the defaults. With or without a default, you enter or change the fee and the deadline in the offer yourself. System administrators define the defaults in the system administration under `Administration > Payment modules > Invoice > Tab Configuration`, see [Payment modules: Invoice, Configuration (Administration manual)](../../../manual_admin/administration/Payment_Invoice.md#tab_configuration).
 
-Participants cancel until the day before the begin date of the implementation. Without a begin date in the execution period, they do not cancel themselves. For a booking, the toggle "Cancelable" and the cancellation policy apply as they were set at the time of booking; a later change to the offer only affects new bookings.
+Participants cancel until the day before the begin date of the implementation. Without a begin date in the execution period, they do not cancel themselves; the administration then cancels the booking, see [Cancellation by the administration](#offer_cancellation_management). For a booking, the toggle "Cancelable" and the cancellation policy apply as they were set at the time of booking; a later change to the offer only affects new bookings.
 
-With "With fee", the catalog shows with the offer "Cancellation free of charge up to \<number\> days before start." or, without a deadline, "Not cancelable free of charge.", and the booking dialog states the cancellation fee. In the list of offers, the row "Cancelable" shows "Free of charge" or "With fee" for a cancelable offer.
+With "With fee", the catalog shows with the offer "Cancellation free of charge up to \<number\> days before start." or, without a deadline, "Not cancelable free of charge.", and the booking dialog states the cancellation fee. In the list of offers under `Course Planner > Implementations > "your implementation" > Tab Catalog > Button Offers`, the row "Cancelable" shows "Free of charge" or "With fee" for a cancelable offer.
 
 ## PayPal Checkout {: #offer_cancellation_paypal}
 
@@ -72,8 +72,9 @@ This works for every offer type, also for "PayPal Checkout", and regardless of t
 [General Functions: Info Page >](../../learningresources/General_Functions_Infopage.md)<br>
 [Leave a group >](../../groups/Leave_a_Group.md)<br>
 [Course Planner: Overview >](../../area_modules/Course_Planner/index.md)<br>
-[Implementations: Members >](../../area_modules/Course_Planner_Implementations/Members.md)<br>
-[Implementations: Settings - Execution >](../../area_modules/Course_Planner_Implementations/Settings/Execution.md)
+[Implementations: Settings - Execution >](../../area_modules/Course_Planner_Implementations/Settings/Execution.md)<br>
+[Payment modules: Invoice (Administration manual) >](../../../manual_admin/administration/Payment_Invoice.md)<br>
+[Implementations: Members >](../../area_modules/Course_Planner_Implementations/Members.md)
 
 **Further reading**<br>
 [Offer concepts >](index.md)<br>

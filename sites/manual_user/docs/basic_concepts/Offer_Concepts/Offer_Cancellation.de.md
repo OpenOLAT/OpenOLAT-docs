@@ -38,18 +38,18 @@ Welche Angebote stornierbar sind, sehen Sie in der Liste der Angebote unter `Cou
 
 Beim Angebot "Rechnung" legen Sie fest, ob Teilnehmende ihre Buchung stornieren dürfen und ob dafür eine Gebühr anfällt.
 
-![Mit eingeschaltetem "Stornierbar" und den Stornierungsbedingungen "Mit Gebühr" geben Sie die Stornogebühr und die Zahl der Tage vor dem Start an, bis zu der Teilnehmende kostenlos stornieren](../assets/offer_concepts_invoice_cancellation_v1_de.png){ class="shadow lightbox" title="Dialog Rechnung einer Durchführung" }
+![Mit eingeschaltetem "Stornierbar" und den Stornierungsbedingungen "Mit Gebühr" geben Sie die Stornogebühr und die Zahl der Tage vor dem Start an, bis zu der Teilnehmende kostenlos stornieren](../assets/offer_concepts_invoice_cancellation_v2_de.png){ class="shadow lightbox" title="Dialog Rechnung einer Durchführung · 2026.12.15" }
 
-* **Kostenstelle:** Oberhalb der Stornierungsoptionen ordnen Sie dem Angebot bei Bedarf eine Kostenstelle zu.
+* **Kostenstelle:** Oberhalb der Stornierungsoptionen ordnen Sie dem Angebot bei Bedarf eine Kostenstelle zu. Das Feld erscheint nur, wenn im Bezahlungsmodul Rechnung mindestens eine aktivierte Kostenstelle besteht oder das Angebot schon eine trägt. Mit "Ohne Kostenstelle" bleibt das Angebot ohne. Die Kostenstellen verwalten Systemadministrator:innen, siehe [Bezahlungsmodule: Rechnung, Kostenstellen (Administrationshandbuch)](../../../manual_admin/administration/Payment_Invoice.de.md#tab_cost_centers).
 * **Stornierbar:** Mit diesem Schalter bestimmen Sie, ob Teilnehmende ihre Buchung stornieren dürfen. Standardmässig ist er eingeschaltet.
 * **Stornierungsbedingungen:** Ist das Angebot stornierbar, wählen Sie zwischen "Kostenlos" und "Mit Gebühr".
 * **Stornogebühr:** Bei der Auswahl "Mit Gebühr" geben Sie die Höhe der Gebühr an. Mit "Kostenlos stornierbar bis \<Anzahl\> Tage vor Start" definieren Sie zusätzlich eine Frist, bis zu der ohne Gebühr storniert werden kann. Danach stornieren Teilnehmende bis zum Tag vor dem Beginndatum mit Gebühr. Damit die Frist zählt, braucht der Durchführungszeitraum ein "Beginndatum"; fehlt es, warnt das Angebot: "Damit die Frist berücksichtigt werden kann, muss beim Durchführungszeitraum ein Anfangsdatum angegeben werden!"
 
-Bei einem neuen Angebot übernimmt OpenOlat die Vorgaben des Bezahlungsmoduls Rechnung. Haben Systemadministrator:innen in der System-Administration unter `Administration > Bezahlungsmodule > Rechnung > Konfiguration` eine "Annullierungsgebühr", also eine vorgegebene Stornogebühr, für die Währung hinterlegt, die das Feld "Währung" im neuen Angebot vorschlägt, ist "Mit Gebühr" mit diesem Betrag vorausgewählt, sonst "Kostenlos". Die Zahl der Tage bei "Kostenlos stornierbar bis" füllt OpenOlat ebenfalls aus den Vorgaben vor.
+Bei einem neuen Angebot übernimmt OpenOlat die Vorgaben des Bezahlungsmoduls Rechnung. Ist dort für die Währung, die das Feld "Währung" im neuen Angebot vorschlägt, eine Stornogebühr hinterlegt, ist "Mit Gebühr" mit diesem Betrag vorausgewählt, sonst "Kostenlos". Die Zahl der Tage bei "Kostenlos stornierbar bis" füllt OpenOlat ebenfalls aus den Vorgaben vor. Mit oder ohne Vorgabe tragen Sie Gebühr und Frist im Angebot selbst ein oder ändern sie. Die Vorgaben legen Systemadministrator:innen in der System-Administration unter `Administration > Bezahlungsmodule > Rechnung > Tab Konfiguration` fest, siehe [Bezahlungsmodule: Rechnung, Konfiguration (Administrationshandbuch)](../../../manual_admin/administration/Payment_Invoice.de.md#tab_configuration).
 
-Teilnehmende stornieren bis zum Tag vor dem Beginndatum der Durchführung. Ohne Beginndatum im Durchführungszeitraum stornieren sie nicht selbst. Für eine Buchung gelten der Schalter "Stornierbar" und die Stornierungsbedingungen so, wie sie bei der Buchung eingestellt waren; eine spätere Änderung am Angebot betrifft nur neue Buchungen.
+Teilnehmende stornieren bis zum Tag vor dem Beginndatum der Durchführung. Ohne Beginndatum im Durchführungszeitraum stornieren sie nicht selbst; die Buchung storniert dann die Verwaltung, siehe [Stornieren durch die Verwaltung](#offer_cancellation_management). Für eine Buchung gelten der Schalter "Stornierbar" und die Stornierungsbedingungen so, wie sie bei der Buchung eingestellt waren; eine spätere Änderung am Angebot betrifft nur neue Buchungen.
 
-Bei "Mit Gebühr" zeigt der Katalog beim Angebot "Kostenlose Stornierung bis zu \<Anzahl\> Tage vor Beginn." oder, ohne Frist, "Nicht kostenlos stornierbar.", und der Dialog der Buchung nennt die Stornogebühr. In der Liste der Angebote zeigt die Zeile "Stornierbar" bei einem stornierbaren Angebot "Kostenlos" oder "Mit Gebühr".
+Bei "Mit Gebühr" zeigt der Katalog beim Angebot "Kostenlose Stornierung bis zu \<Anzahl\> Tage vor Beginn." oder, ohne Frist, "Nicht kostenlos stornierbar.", und der Dialog der Buchung nennt die Stornogebühr. In der Liste der Angebote unter `Course Planner > Durchführungen > "Ihre Durchführung" > Tab Katalog > Button Angebote` zeigt die Zeile "Stornierbar" bei einem stornierbaren Angebot "Kostenlos" oder "Mit Gebühr".
 
 ## PayPal Checkout {: #offer_cancellation_paypal}
 
@@ -61,7 +61,7 @@ Wer die Mitglieder der Durchführung verwaltet, also Kursplaner:innen, Administr
 `Course Planner > Durchführungen > "Ihre Durchführung" > Tab Mitglieder`<br>
 Das geht bei jeder Angebotsart, auch bei "PayPal Checkout", und unabhängig vom Schalter "Stornierbar". Voraussetzung ist ein Buchungsauftrag der Person, siehe [Tab Mitglieder](../../area_modules/Course_Planner_Implementations/Members.de.md#tab_members). Hat die Person keinen, etwa weil sie direkt eingetragen wurde, fehlt "Buchung stornieren" im Menü; Sie nehmen sie dann mit "Entfernen" aus der Durchführung.
 
-[zum Seitenanfang ^](#offer_cancellation)
+[Zum Seitenanfang ^](#offer_cancellation)
 
 ---
 
@@ -72,8 +72,9 @@ Das geht bei jeder Angebotsart, auch bei "PayPal Checkout", und unabhängig vom 
 [Allgemeine Funktionen: Infoseite >](../../learningresources/General_Functions_Infopage.de.md)<br>
 [Gruppe verlassen >](../../groups/Leave_a_Group.de.md)<br>
 [Course Planner: Übersicht >](../../area_modules/Course_Planner/index.de.md)<br>
-[Durchführungen: Mitglieder >](../../area_modules/Course_Planner_Implementations/Members.de.md)<br>
-[Durchführungen: Einstellungen - Durchführung >](../../area_modules/Course_Planner_Implementations/Settings/Execution.de.md)
+[Durchführungen: Einstellungen - Durchführung >](../../area_modules/Course_Planner_Implementations/Settings/Execution.de.md)<br>
+[Bezahlungsmodule: Rechnung (Administrationshandbuch) >](../../../manual_admin/administration/Payment_Invoice.de.md)<br>
+[Durchführungen: Mitglieder >](../../area_modules/Course_Planner_Implementations/Members.de.md)
 
 **Weiterführend**<br>
 [Angebotskonzepte >](index.de.md)<br>
