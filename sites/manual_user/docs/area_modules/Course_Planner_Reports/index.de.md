@@ -17,23 +17,13 @@ Folgende Rollen können Reports erstellen:
 
 ![Der Button Reports in der Gruppe Steuerung der Einstiegsseite des Course Planners öffnet die Reportvorlagen](../assets/course_planner_reports1_v4_de.png){ class="shadow lightbox" title="Einstiegsseite des Course Planners · 2026.12.09" }
 
-Für die Erstellung von Reports stehen folgende Vorlagen zur Verfügung:
+Unter "Reportvorlagen" steht die Vorlage "Buchungsaufträge" zur Verfügung. Ein Klick auf den Pfeil in der Spalte "Ausführen" öffnet die Parameter des Reports. Dort wählen Sie unter "Buchungsdatum" den Zeitraum und erzeugen mit "Report ausführen" eine Excel-Datei mit den aktuellen Daten.
 
-- Alle Buchungsaufträge
-- Alle Buchungsaufträge, aktuelles Geschäftsjahr
-- Alle Buchungsaufträge, letztes Geschäftsjahr
-- Neue Buchungsaufträge, letzte 7 Tage
-- Neue Buchungsaufträge, letzte 4 Wochen
-- Neue Buchungsaufträge, letzte 12 Monate
+![Die Spalte Ausführen mit dem Pfeil, der die Reportvorlage Buchungsaufträge ausführt, hervorgehoben](../assets/course_planner_reports2_v2_de.png){ class="shadow lightbox" title="Bereich Reports des Course Planners · 2026.12.15" }
 
-Durch Klick auf die Pfeile in der Spalte "Ausführen" werden anhand dieser Vorlagen Excel-Dateien mit den aktuellen Daten erzeugt.  
+Die erstellten Excel-Dateien stehen im Bereich "Generierter Report", nach Monaten gegliedert. Bei jeder Datei steht, wie viele Tage sie noch aufbewahrt wird. Mit "Info", "Kopieren nach", "Löschen" und "Herunterladen" bearbeiten Sie die Datei.
 
-![Die Spalte Ausführen mit den Pfeilen je Reportvorlage, hervorgehoben](../assets/course_planner_reports2_v1_de.png){ class="shadow lightbox" title="Bereich Reports des Course Planners" }
-
-Die so erstellten Excel-Dateien finden Sie im unteren Bereich des Screens alle aufgelistet.
-Sie können kopiert und heruntergeladen werden.
-
-![Der Bereich Generierter Report mit einer Excel-Datei und den Aktionen Info, Kopieren nach, Löschen und Herunterladen](../assets/course_planner_reports3_v1_de.png){ class="shadow lightbox" title="Bereich Reports des Course Planners" }
+![Der Bereich Generierter Report mit einer Excel-Datei, ihrer verbleibenden Aufbewahrung und den Aktionen Info, Kopieren nach, Löschen und Herunterladen, hervorgehoben](../assets/course_planner_reports3_v2_de.png){ class="shadow lightbox" title="Bereich Reports des Course Planners · 2026.12.15" }
 
 
 !!! note "Hinweis"

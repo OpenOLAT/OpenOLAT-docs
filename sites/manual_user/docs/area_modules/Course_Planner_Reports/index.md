@@ -17,21 +17,11 @@ The following roles can create reports:
 
 ![The Reports button in the group Oversight on the Course Planner entry page opens the report templates](../assets/course_planner_reports1_v4_en.png){ class="shadow lightbox" title="Entry page of the Course Planner · 2026.12.09" }
 
-The following templates are available for creating reports:
-
-- All booking orders
-- All booking orders, current fiscal year
-- All booking orders, previous fiscal year
-- New booking orders, last 7 days
-- New booking orders, last 4 weeks
-- New booking orders, last 12 months
-
-By clicking on the arrows in the "Run" column, Excel files with the current data are generated using these templates.
+Under "Report templates" the template "Booking orders" is available. A click on the arrow in the "Run" column opens the parameters of the report. There you choose the period under "Booking date" and create an Excel file with the current data with "Run report".
 
 ![Highlighted Run column in the Report templates table of the Reports page, with the arrow that runs the report template in each row](../assets/course_planner_reports2_v2_en.png){ class="shadow lightbox" title="Reports area of the Course Planner · 2026.12.09" }
 
-The Excel files created in this way are all listed at the bottom of the screen.
-They can be copied and downloaded.
+The Excel files you create are listed in the "Generated reports" area, grouped by month. Each file shows how many more days it is kept. With "Info", "Copy to", "Delete" and "Download" you work with the file.
 
 ![Highlighted Generated reports area with the created Excel files grouped by month, each with the remaining days and the actions Info, Copy to, Delete and Download](../assets/course_planner_reports3_v2_en.png){ class="shadow lightbox" title="Reports area of the Course Planner · 2026.12.09" }
 

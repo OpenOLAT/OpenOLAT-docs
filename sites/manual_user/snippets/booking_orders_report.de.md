@@ -31,7 +31,7 @@ Jede Zeile der Datei ist ein Buchungsauftrag. Die Spalte "Voraussetzung" nennt d
 | Durchführungsformat         | Durchführung oder Kurs | Durchführungsformat der Durchführung oder des Kurses                     |                                                                          |
 | Durchführung Beginn         | Durchführung oder Kurs | Beginn des Durchführungszeitraums der Durchführung oder des Kurses       |                                                                          |
 | Durchführung Ende           | Durchführung oder Kurs | Ende des Durchführungszeitraums der Durchführung oder des Kurses         |                                                                          |
-| Ort                         | Durchführung oder Kurs | Ort der Durchführung oder des Kurses                                     |                                                                          |
+| Durchführungsort ("Ort")    | Durchführung oder Kurs | Durchführungsort der Durchführung oder des Kurses                        |                                                                          |
 | Buchungsnummer              | Buchungsauftrag        | Nummer des Buchungsauftrags                                              |                                                                          |
 | Buchungsstatus              | Buchungsauftrag        | Status des Buchungsauftrags, mit denselben Wörtern wie in den Listen der Buchungsaufträge, siehe [Angebotsarten: Status der Buchungsaufträge](../learningresources/Offer_Types.de.md#order_status) |                                                                          |
 | Angebot                     | Buchungsauftrag        | Label des gebuchten Angebots                                             |                                                                          |
@@ -76,6 +76,6 @@ Jede Zeile der Datei ist ein Buchungsauftrag. Die Spalte "Voraussetzung" nennt d
 | Entschuldigt                | Absenz                 | Anzahl "Entschuldigt"                                                    | Course Planner: :material-checkbox-marked-outline: "Termine und Absenzen anzeigen" |
 | Dispensiert                 | Absenz                 | Anzahl "Dispensiert"                                                     | Course Planner: :material-checkbox-marked-outline: "Termine und Absenzen anzeigen" |
 
-Die Spalten "Kennzeichen" und "Ort" kommen je zweimal vor. Die Spalte "Quelle" dieser Tabelle sagt, ob der Wert vom Produkt, von der Durchführung oder dem Kurs oder von der Rechnungsadresse stammt.
+Die Spalte "Kennzeichen" kommt zweimal vor. Auch "Ort" steht in der Datei zweimal, einmal für den Durchführungsort und einmal für den Ort der Rechnungsadresse. Die Spalte "Quelle" dieser Tabelle sagt, ob der Wert vom Produkt, von der Durchführung oder dem Kurs oder von der Rechnungsadresse stammt.
 
 [Zum Seitenanfang ^](#booking_orders_report)
