@@ -120,6 +120,15 @@ How cards, main figure and settings work together, which controls the tiles have
 ---
 
 
+## Owners tab of a product {: #tab_owners}
+
+In the "Owners" tab of a product, you add further product owners with "Add product owner" and take them out again with "Remove". You add participants in the implementation: each implementation has different participants, and as members of the product they would be present in all implementations. How you add participants is described in [Implementations: Members](Course_Planner_Implementations/Members.md#add_members).
+
+[To the top of the page ^](#products)
+
+---
+
+
 ## Import and export products {: #import_product}
 
 Products, implementations and memberships can also be imported or exported via an Excel file. The import wizard checks the data in several steps and shows exactly what will be newly created, changed or ignored before execution [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9083)" }](https://track.frentix.com/issue/OO-9083){:target="_blank"}.

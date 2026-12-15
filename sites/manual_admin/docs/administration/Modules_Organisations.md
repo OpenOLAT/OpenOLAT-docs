@@ -35,12 +35,12 @@ The e-mail domain mapping determines into which organisation an account goes tha
 
 If your organisation invoices courses, the customer number links each booking to the person or organisation that your accounting keeps for it. The customer number is the number under which the accounting keeps a person or an organisation. If it is included in the export of the booking orders, the accounting assigns each booking to the right account without looking it up.
 
-![Customer number section highlighted, Enable customer number toggle switched on, between Legal documents and Status](assets/organisations_tab_config_v3_en.png){ class="shadow lightbox" title="Configuration tab of the Organisations module · 2026.10.02" }
-
 You switch on the customer number in the system administration in the "Customer number" section with the "Enable customer number" toggle:<br>
 `Administration > Modules > Organisations > Tab "Configuration"`
 
 The section only appears once the Organisations module is switched on. By default, the toggle is off.
+
+![Customer number section highlighted, Enable customer number toggle switched on, between Legal documents and Status](assets/organisations_tab_config_v3_en.png){ class="shadow lightbox" title="Configuration tab of the Organisations module · 2026.10.02" }
 
 If the toggle is on, the "Customer number" field is available in three places:
 
@@ -48,7 +48,7 @@ If the toggle is on, the "Customer number" field is available in three places:
 * in the [Metadata](#edit_metadata) tab of an organisation
 * in a [billing address](#edit_billing_adresses) of an organisation
 
-The field is never mandatory and accepts any text. You display the numbers of the organisations in the [Organisations structures](#tab_structure) tab as the "Customer number" column with "Displayed columns". In the Course Planner, OpenOlat shows the number of a person in the [member list of an implementation](../../manual_user/area_modules/Course_Planner_Implementations/Members.md#tab_members) and the number of a billing address in the billing address of a booking order. The [Booking orders report](../../manual_user/area_modules/Reports_BookingOrders.md) contains three additional columns: the customer number of the person, that of the billing address and that of the organisation to which the billing address belongs.
+The field is never mandatory and accepts any text. You display the numbers of the organisations in the [Organisations structures](#tab_structure) tab as the "Customer number" column with "Displayed columns". In the Course Planner, OpenOlat shows the number of a person in the [member list of an implementation](../../manual_user/area_modules/Course_Planner_Implementations/Members.md#tab_members) and the number of a billing address in the billing address of a booking order. The [Booking orders report](../../manual_user/area_modules/Reports_BookingOrders.md) contains three additional columns: the customer number of the person, that of the billing address and that of the organisation to which the billing address belongs. How the three numbers are labelled in tables, billing address and export is described in [Implementations: Three customer numbers](../../manual_user/area_modules/Course_Planner_Implementations/Members.md#customer_numbers).
 
 If you switch the customer number off again, the field disappears from all forms. The recorded numbers remain stored, but OpenOlat no longer displays or exports them.
 
@@ -195,9 +195,9 @@ The tab only appears if the offer type "Invoice" is enabled. You select it in th
 
 A billing address consists of the fields "Identifier", "Name / Company", "Addition / Department", "Address line 1" to "Address line 4", "P.O. box", "Region", "ZIP", "City" and "Country". Mandatory fields are "Identifier", "Name / Company", "Address line 1", "City" and "Country".
 
-![Customer number field highlighted, directly below the mandatory Identifier field and above Name / Company](assets/organisations_edit_tab_billing_addresses_v2_en.png){ class="shadow lightbox" title="Edit billing address dialog in the Billing addresses tab · 2026.10.02" }
+If the [customer number](#customer_number) is switched on, a billing address of an organisation has the additional field "Customer number", directly below "Identifier". Personal billing addresses do not have this field, nor does an address that is only entered during booking via "Other organisation address". If a number is recorded, it appears as the first line of the billing address, labelled "Cust. no.:", wherever OpenOlat displays the address: in the detail view of a booking order in the Course Planner, when selecting the billing address during a booking with invoice, and in the participants' [own booking orders](../../manual_user/personal_menu/Bookings.md).
 
-If the [customer number](#customer_number) is switched on, a billing address of an organisation has the additional field "Customer number", directly below "Identifier". Personal billing addresses do not have this field, nor does an address that is only entered during booking via "Other organisation address". If a number is recorded, it appears as the first line of the billing address wherever OpenOlat displays the address: in the detail view of a booking order in the Course Planner, when selecting the billing address during a booking with invoice, and in the participants' [own booking orders](../../manual_user/personal_menu/Bookings.md).
+![Customer number field highlighted, directly below the mandatory Identifier field and above Name / Company](assets/organisations_edit_tab_billing_addresses_v2_en.png){ class="shadow lightbox" title="Edit billing address dialog in the Billing addresses tab · 2026.10.02" }
 
 ### E-mail domains mappings {: #edit_mail_domain}
 

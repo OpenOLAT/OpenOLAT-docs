@@ -7,7 +7,7 @@ The report only contains the columns on course progress and absences if system a
 | Attribute                  | Source                 | Description                                                       | Prerequisite                                                    |
 |----------------------------|------------------------|-------------------------------------------------------------------|-----------------------------------------------------------------|
 | User data                  | Person                 | According to the configuration in the system administration under `Administration > Customizing > User Properties` |                                                                 |
-| Customer number            | Person                 | Customer number of the person                                     | Customer number switched on                                     |
+| User customer number       | Person                 | Customer number of the person                                     | Customer number switched on                                     |
 | Membership status          | Person                 | Status in implementation or course (standalone)                   |                                                                 |
 | Product	                 | Product                | Title of the product                                              |                                                                 |
 | Reference                  | Product                | Reference of the product                                          |                                                                 |
@@ -33,7 +33,7 @@ The report only contains the columns on course progress and absences if system a
 | Price	                     | Booking order          | Price at the time of booking                                      |                                                                 |
 | Cancellation fee	         | Booking order          | Cancellation fee at the time of booking                           |                                                                 |
 | Billing address            | Billing address        | Identifier of the billing address                                 |                                                                 |
-| Customer number billing address | Billing address        | Customer number of the billing address                            | Customer number switched on                                     |
+| Billing address cust. no.  | Billing address        | Customer number of the billing address                            | Customer number switched on                                     |
 | Name / company             | Billing address        | Billing address                                                   |                                                                 |
 | Addition / department      | Billing address        | Billing address                                                   |                                                                 |
 | Address line 1             | Billing address        | Billing address                                                   |                                                                 |
@@ -47,7 +47,7 @@ The report only contains the columns on course progress and absences if system a
 | Country                    | Billing address        | Billing address                                                   |                                                                 |
 | Org ID (Billing address)   | Billing address        | Organisation identifier of the billing address                    |                                                                 |
 | Org name (Billing address) | Billing address        | Organisation name of the billing address                      |                                                                 |
-| Customer number organisation | Billing address        | Customer number of the organisation to which the billing address belongs | Customer number switched on                                     |
+| Org. cust. no. (Billing address) | Billing address        | Customer number of the organisation to which the billing address belongs | Customer number switched on                                     |
 | Score                      | Course progress/status | Total score for the implementation/course (standalone)            | :material-checkbox-marked-outline: "View course progress and status" |
 | Success status             | Course progress/status | Cumulative status of the implementation or course (standalone)    | :material-checkbox-marked-outline: "View course progress and status" |
 | Passed                     | Course progress/status | Number of courses of the implementation with "Passed"             | :material-checkbox-marked-outline: "View course progress and status" |
