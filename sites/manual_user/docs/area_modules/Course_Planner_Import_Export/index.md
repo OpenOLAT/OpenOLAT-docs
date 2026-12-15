@@ -30,7 +30,7 @@ How accounts and memberships belong together and what the import does with them 
 You start the import wizard on the Course Planner dashboard via the more-menu (⋮) at the top right:<br>
 `Course Planner > More-menu (⋮) > Import`
 
-![Import entry in the more menu at the top right](../assets/course_planner_import_v1_en.png){ class="shadow lightbox" title="Course Planner entry page" }
+![Import entry in the more menu at the top right](../assets/course_planner_import_v2_en.png){ class="shadow lightbox" title="Course Planner entry page · 2026.12.15" }
 
 [To the top of the page ^](#import_export)
 
@@ -49,19 +49,19 @@ Export is available to course planners and administrators for all products and i
 An export at implementation level always contains all related data including membership data, even for a bulk export of several selected implementations.
 
 ##### Navigation under Product
-![Export action in the menu of the three dots at the end of a product row](../assets/course_planner_export_product_v1_en.png){ class="shadow lightbox" title="Product list of the Course Planner" }
+![Export action in the menu of the three dots at the end of a product row](../assets/course_planner_export_product_v2_en.png){ class="shadow lightbox" title="Product list of the Course Planner · 2026.12.15" }
 
 ##### Bulk action under Product
-![Two selected products and the Export button above the list](../assets/course_planner_export_product_bulk_v1_en.png){ class="shadow lightbox thumbnail-xl" title="Product list with two selected products" }
+![Two selected products and the Export button above the list](../assets/course_planner_export_product_bulk_v2_en.png){ class="shadow lightbox" title="Product list with two selected products · 2026.12.15" }
 
 ##### Navigation under Implementation
-![Two selected implementations with the Export button above the list, plus the Export action in the row menu](../assets/course_planner_export_implementation_v1_en.png){ class="shadow lightbox" title="List of implementations in the Course Planner" }
+![Two selected implementations with the Export button above the list, plus the Export action in the row menu](../assets/course_planner_export_implementation_v2_en.png){ class="shadow lightbox" title="List of implementations in the Course Planner · 2026.12.15" }
 
 ##### Navigation under Events
-![Export action in the row menu of an event](../assets/course_planner_export_event_v1_en.png){ class="shadow lightbox" title="Event list of the Course Planner" }
+![Export action in the row menu of an event](../assets/course_planner_export_event_v2_en.png){ class="shadow lightbox" title="Event list of the Course Planner · 2026.12.15" }
 
 ##### Navigation under Members
-![Export action in the menu of the three dots at the top right of an implementation](../assets/course_planner_export_member_v1_en.png){ class="shadow lightbox" title="Members tab of an implementation" }
+![Export action in the menu of the three dots at the top right of an implementation](../assets/course_planner_export_members_v2_en.png){ class="shadow lightbox" title="Members tab of an implementation · 2026.12.15" }
 
 ### Structure of the Excel file {: #export_file_structure}
 
@@ -162,7 +162,7 @@ Upload the Excel file with the data to be imported in the field "Import file".
 
 As a pattern for the structure of the file, an example file is available for download above it, under "Import example" via the link "Excel template". It shows a product with two implementations including elements, courses, templates and events, plus memberships and users. In the example file, sheets and columns have English names. This does not matter for the import, because it reads sheets and columns by their position.
 
-![Conditions for the Excel file and the Excel template link under Import example](../assets/course_planner_import_excel_v2_en.png){ class="shadow lightbox" title="Select file step of the import wizard · 2026.10.07" }
+![Conditions for the Excel file and the Excel template link under Import example](../assets/course_planner_import_excel_v3_en.png){ class="shadow lightbox" title="Select file step of the import wizard · 2026.12.15" }
 
 !!! info "Important"
 
@@ -176,7 +176,7 @@ The table shows all products from the Excel file with their import status: "No c
 
 If a row contains an error, it is automatically excluded from the import and highlighted. Using the "Ignored" checkbox, error-free rows can also be deliberately excluded from the import. Rows with the import status "No changes" have no such checkbox, because the import does not change them anyway.
 
-![Filters from All to With changes and a new product with an error in ORG - Reference, automatically marked as Ignored](../assets/course_planner_import_products_v2_en.png){ class="shadow lightbox" title="Review products step of the import wizard · 2026.10.07" }
+![Message that 1 product contains invalid data, below it the Ignored column: a checked and locked checkbox for the product with an error, an empty checkbox for the error-free new product, no checkbox for the product with the import status No changes](../assets/course_planner_import_products_v3_en.png){ class="shadow lightbox" title="Review products step of the import wizard · 2026.12.15" }
 
 ### Step 3: Review implementations {: #step3}
 
@@ -190,7 +190,7 @@ If the module "Events and absences" is deactivated on the instance, events are a
 
     If a course is configured with the usage "Standalone", administrators exceptionally see only a warning instead of an error, so that older courses not yet converted to the Course Planner can still be imported. It is recommended to only use courses with the usage "Use in Course Planner" [:octicons-tag-16:{ title="from Release 20.3.1 (OO-9424)" }](https://track.frentix.com/issue/OO-9424){:target="_blank"}.
 
-![Error message for 38 elements, rows with error symbols automatically marked as Ignored](../assets/course_planner_import_implementations_v2_en.png){ class="shadow lightbox" title="Review implementations step of the import wizard · 2026.10.07" }
+![Message that 3 elements contain invalid data, the rows with an error symbol automatically marked as Ignored](../assets/course_planner_import_implementations_v3_en.png){ class="shadow lightbox" title="Review implementations step of the import wizard · 2026.12.15" }
 
 ### Step 4: Review users {: #step4}
 
@@ -200,13 +200,13 @@ The table shows the accounts from the "Users" sheet with username, first and las
 
     If the option "Mandatory" is switched off in the system administration under `Administration > Core functions > E-mail`, the e-mail field can be left empty, see [Email Settings](../../../manual_admin/administration/E-Mail_Settings.md#email_address).
 
-![Columns from Username to account expiration and an existing account with import status No changes and a warning for the account expiration](../assets/course_planner_import_users_v2_en.png){ class="shadow lightbox" title="Review users step of the import wizard · 2026.10.07" }
+![Columns from Username to account expiration and an existing account with import status No changes and a warning for the account expiration](../assets/course_planner_import_users_v3_en.png){ class="shadow lightbox" title="Review users step of the import wizard · 2026.12.15" }
 
 ### Step 5: Review memberships {: #step5}
 
 The table shows the memberships from the "Memberships" sheet with the references of product, implementation and element, the role and the username. The import only adds new memberships; it does not change or remove existing ones. The filters are limited to "All", "New", "Ignored" and "With errors", and the column with the error symbol counts errors only.
 
-![Columns PROD - Reference, IMPL - Reference, Reference, Role and Username of the memberships](../assets/course_planner_import_memberships_v2_en.png){ class="shadow lightbox" title="Review memberships step of the import wizard · 2026.10.07" }
+![Message that 3 memberships contain invalid data, and the inactive Start Import button](../assets/course_planner_import_memberships_v3_en.png){ class="shadow lightbox" title="Review memberships step of the import wizard · 2026.12.15" }
 
 [To the top of the page ^](#import_export)
 
