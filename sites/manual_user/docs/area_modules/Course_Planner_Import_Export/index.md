@@ -69,7 +69,7 @@ The file name of the exported Excel file follows the pattern "CPL_Products_\<dat
 The exported Excel file contains up to four sheets with data:
 
 * **Products:** Title, Reference, ORG - Reference, Absences, Description, Creation date, Last modified
-* **Implementations:** one row per object (implementation, element, template, course, or event), with object type, Reference, title, status, period, as well as type-specific fields such as calendar, absences, progress, or subject. The subject path starts with the taxonomy identifier ("\<Identifier\>:/\<Path\>") [:octicons-tag-16:{ title="from Release 21.0 (OO-9440)" }](https://track.frentix.com/issue/OO-9440){:target="_blank"}. For events, the column "Rooms" follows the location and lists the booked rooms in the format "building reference:room reference", several rooms separated by a semicolon. What the import does with this column is described in the section [Rooms of events](#import_rooms).
+* **Implementations:** one row per object (implementation, element, template, course, or event), with object type, Reference, title, status, period, as well as type-specific fields such as calendar, absences, progress, or subject. The subject path starts with the taxonomy identifier ("\<Identifier\>:/\<Path\>") [:octicons-tag-16:{ title="from Release 21.0 (OO-9440)" }](https://track.frentix.com/issue/OO-9440){:target="_blank"}. If the module "Rooms" is switched on, the column "Rooms" follows the column "Location" and lists the booked rooms of the events in the format "building reference:room reference", several rooms separated by a semicolon. If the module is switched off, the column is missing. What the import does with this column is described in the section [Rooms of events](#import_rooms).
 * **Memberships:** one row per membership, with the references of product, implementation and element ("PROD - Reference", "IMPL - Reference", "Reference"), the role and the username. The role is a fixed value, for example PARTICIPANT for participant; the [reference](../Course_Planner_Import_Export_Reference.md#enum_reference) lists all values.
 * **Users:** one row per user who appears in the "Memberships" sheet: username, first name, last name, e-mail, organisation membership, account expiration [:octicons-tag-16:{ title="from Release 20.3.2 (OO-9438)" }](https://track.frentix.com/issue/OO-9438){:target="_blank"}, creation date
 
@@ -123,9 +123,13 @@ You download an example file as a pattern for the structure via the link "Excel 
 
 !!! info "Important"
 
-    The Excel file must meet the following conditions: the "Products" sheet must be present, all mandatory fields marked with an asterisk (\*) must be filled in, references must be unique across the entire system, and organisations, element types, and subjects must already exist in the system. Only certain attributes can be updated, the import ignores all others. The column "Updatable" in the [reference](../Course_Planner_Import_Export_Reference.md#attribute_rules) shows which ones.
+    The Excel file must meet the following conditions: all mandatory fields must be filled in (their column header carries an asterisk \*), references must be unique across the entire system, and organisations, element types, and subjects must already exist in the system. Only certain attributes can be updated, the import ignores all others. The column "Updatable" in the [reference](../Course_Planner_Import_Export_Reference.md#attribute_rules) shows which ones.
 
     In addition, the file needs at least four sheets, in the order of the export: the first for products, the second for implementations, the third for memberships and the fourth for accounts. The import reads the sheets by this order, not by their name. If the file has fewer than four sheets, the wizard reports: "The Excel file does not appear to be in the correct format for importing a product."
+
+    Whether the sheet "Implementations" contains the column "Rooms" depends on the module "Rooms". If it is switched on, the export writes the column directly after the column "Location", and the import expects it there. If it is switched off, the column is missing in the export, and the import does not expect it. A current export therefore shows you which structure your instance requires. An older file, by contrast, may date from before the module was switched on or off.
+
+    The example file always contains the column, there it is called "Rooms". If the column "Rooms" is missing in your export, delete the entire column "Rooms" in the example file before you fill in the file. Only emptying the cells is not enough. If the structure is not correct, all following columns shift by one position. The wizard then reports errors in the step "Review implementations" in columns that you have not changed, for example "ELEM Type - Reference: Value required".
 
 ### Step 2: Review products {: #step2}
 
@@ -195,15 +199,19 @@ The two sheets are linked by the username. Every username in the "Memberships" s
 
 ### Rooms of events [:octicons-tag-16:{ title="from Release 21.0.1 (OO-9303)" }](https://track.frentix.com/issue/OO-9303){:target="_blank"} {: #import_rooms}
 
-If you plan many events at once, you book their rooms in the same pass with the import. The rooms are in the column "Rooms" in the sheet "Implementations". The import reads the column only for events (object type EVENT). For all other object types, it is empty in the export, and the import skips a value there without a message.
+If you plan many events at once, you book their rooms in the same pass with the import. The rooms are in the column "Rooms" in the sheet "Implementations". This column only exists if the module "Rooms" is switched on, see [Step 1: Select file](#step1). The import reads the column only for events (object type EVENT). For all other object types, it is empty in the export, and the import skips a value there without a message.
 
-Each room appears in the cell with the reference of its building and its own reference, separated by a colon, for example "BG_1:AULA". A semicolon separates several rooms: "BG_1:AULA;BG_1:H101". Both references are assigned by system administrators in the system administration in the [Rooms module](../../../manual_admin/administration/Modules_Rooms.md#rooms) under: `Administration > Modules > Rooms`. The references of rooms that are already booked are in the export.
+Each room appears in the cell with the reference of its building and its own reference, separated by a colon, for example "BG_1:AULA". A semicolon separates several rooms: "BG_1:AULA;BG_1:H101". Both references are assigned by system administrators in the system administration in the [Rooms module](../../../manual_admin/administration/Modules_Rooms.md#rooms) under: `Administration > Modules > Rooms`. The references of rooms that are already booked are in the export. You find all others in the Course Planner in the area [Rooms](../Course_Planner_Rooms.md#rooms): the list shows the reference and status of each room, the "Details" icon also the reference of its building. The import ignores spaces before and after a reference.
 
 !!! warning "Attention"
 
     The import replaces the room bookings of an event, it does not add to them. It books the rooms that are in the cell and removes every existing booking whose room is missing from the cell. An empty cell "Rooms" for an existing event therefore removes all room bookings of this event. The import wizard shows such a row as "Modified" in the step "Review implementations".
 
-The import does not check whether a room is free at the time of the event, and it also books inactive rooms. In the user interface, by contrast, only active rooms can be selected. After the import, Room scheduling shows double bookings and inactive rooms as [warnings](../Course_Planner_Rooms.md#warnings).
+If the import does not find a reference, it reports the error "Rooms: \<value\> does not exist" for a new event. For an existing event, it shows the same message as a warning with the addition "Change will not be applied", and the room bookings of this event remain unchanged. If the colon or one of the two references is missing, it reports the error "Rooms: Invalid format".
+
+The import only books new rooms that you can also select for an event in the user interface. If the cell contains an inactive room, the import reports the error "Rooms: Room inactive". A building can be limited to certain organisations via its [Organisational restriction](../../../manual_admin/administration/Modules_Rooms.md#building_org_restriction). If it is not released for your organisation, the import reports the error "Rooms: Insufficient permissions" for its rooms. Like every error, both lock the import until you have corrected the cell, see [Handling errors and warnings](#errors_warnings).
+
+Rooms that are already assigned to the event remain booked without a message, even if they have become inactive or are no longer released for your organisation in the meantime. The import does not check whether a room is free at the time of the event. After the import, the area "Rooms" shows double bookings in the room scheduling as [warnings](../Course_Planner_Rooms.md#warnings).
 
 ### Handling errors and warnings {: #errors_warnings}
 

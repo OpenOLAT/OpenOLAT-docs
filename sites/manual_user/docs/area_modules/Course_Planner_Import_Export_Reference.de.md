@@ -87,6 +87,7 @@ Bei E4 findet der Import zum Wert kein passendes Objekt, weder in OpenOlat noch 
 | E22 | \<Spaltenüberschrift\>: Kann aufgrund von Fehlern in "\<Sheet\>" nicht importiert werden |
 | E23 | \<Spaltenüberschrift\>: Wurde in "\<Sheet\>" ignoriert |
 | E25 | Passwort: Muss für bestehende Benutzer:innen leer sein |
+| E26 | \<Spaltenüberschrift\>: Raum inaktiv |
 | (ohne Code) | IMPL - Kennzeichen: Beide Kennzeichen müssen gleich sein |
 | (ohne Code) | Kontoablauf: Das Datum muss in der Zukunft liegen |
 
@@ -137,8 +138,8 @@ Die Tabellen nennen je Spalte, ob sie ausgefüllt sein muss, ob ein Import den W
 | Datum/Zeit Beginn und Ende | Ja bei EVENT | Ja | E2 (EVENT), E9 (ungültiges Format), E10 (Zeitraum ungültig), E11 (Zeit ausser bei EVENT), W4, Änderung wird erkannt |
 | Einheit | Nein | Ja | E6 (kein gültiger Wert; bei Update dieselbe Meldung als Warnung), Änderung wird erkannt |
 | REF - Kennzeichen | Ja bei EVENT mit Kurs | Nein | E2, E5, E4 |
-| Ort | Nein | Ja | W2, Änderung wird erkannt |
-| Räume (nur EVENT) [:octicons-tag-16:{ title="ab Release 21.0.1 (OO-9303)" }](https://track.frentix.com/issue/OO-9303){:target="_blank"} | Nein | Ja | E4 (bei Neuanlage), W5 (bei Update), E9 (Wert nicht im Format "Gebäude-Kennzeichen:Raum-Kennzeichen", auch bei Update), Änderung wird erkannt |
+| Durchführungsort ("Ort") | Nein | Ja | W2, Änderung wird erkannt |
+| Räume (nur EVENT, nur bei eingeschaltetem Modul "Räume") [:octicons-tag-16:{ title="ab Release 21.0.1 (OO-9303)" }](https://track.frentix.com/issue/OO-9303){:target="_blank"} | Nein | Ja | E1 (Gebäude nicht für die Organisation der importierenden Person freigegeben, nur bei Räumen, die dem Termin noch nicht zugeordnet sind), E4 (bei neuem Termin), W5 (bei bestehendem Termin, Raumbuchungen bleiben unverändert), E9 (Wert nicht im Format "Gebäude-Kennzeichen:Raum-Kennzeichen", auch bei Update), E26 (Raum inaktiv, nur bei Räumen, die dem Termin noch nicht zugeordnet sind), Änderung wird erkannt |
 | ELEM Typ - Kennzeichen | Ja bei IMPL/ELEM | Nein | E2, E4, E5, E12 bis E17 (siehe Struktur-Regeln) |
 | Kalender / Absenzen / Fortschritt | Ja bei IMPL/ELEM | Ja | E2, E6 (kein gültiger Wert; bei Update dieselbe Meldung als Warnung), Änderung wird erkannt |
 | Fachbereiche | Nein | Ja | E4 (bei Neuanlage), W5 (bei Update), Änderung wird erkannt |

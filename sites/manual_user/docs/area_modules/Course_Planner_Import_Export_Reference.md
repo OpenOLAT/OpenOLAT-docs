@@ -87,6 +87,7 @@ With E4, the import finds no matching object for the value, neither in OpenOlat 
 | E22 | \<Column header\>: Cannot be imported due to errors in "\<Sheet\>" |
 | E23 | \<Column header\>: Has been ignored in "\<Sheet\>" |
 | E25 | Password: Must be empty for existing users |
+| E26 | \<Column header\>: Room inactive |
 | (no code) | IMPL - Reference: Both references must be the same |
 | (no code) | Account expiration: The date must be in the future |
 
@@ -138,7 +139,7 @@ For each column, the tables state whether it must be filled in, whether an impor
 | Unit | No | Yes | E6 (not a valid value; on update the same message as a warning), change is detected |
 | REF - Reference | Yes for EVENT with course | No | E2, E5, E4 |
 | Location | No | Yes | W2, change is detected |
-| Rooms (EVENT only) [:octicons-tag-16:{ title="from Release 21.0.1 (OO-9303)" }](https://track.frentix.com/issue/OO-9303){:target="_blank"} | No | Yes | E4 (on creation), W5 (on update), E9 (value not in the format "building reference:room reference", also on update), change is detected |
+| Rooms (EVENT only, only if the module "Rooms" is switched on) [:octicons-tag-16:{ title="from Release 21.0.1 (OO-9303)" }](https://track.frentix.com/issue/OO-9303){:target="_blank"} | No | Yes | E1 (building not released for the organisation of the importing person, only for rooms not yet assigned to the event), E4 (for a new event), W5 (for an existing event, room bookings remain unchanged), E9 (value not in the format "building reference:room reference", also on update), E26 (room inactive, only for rooms not yet assigned to the event), change is detected |
 | ELEM Type - Reference | Yes for IMPL/ELEM | No | E2, E4, E5, E12 to E17 (see structural rules) |
 | Calendar / Absences / Progress | Yes for IMPL/ELEM | Yes | E2, E6 (not a valid value; on update the same message as a warning), change is detected |
 | Subjects | No | Yes | E4 (on creation), W5 (on update), change is detected |
