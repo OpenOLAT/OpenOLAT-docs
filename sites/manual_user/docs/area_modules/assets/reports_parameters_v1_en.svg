@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="460" viewBox="0 0 940 460" role="img" aria-labelledby="t1 d1">
+  <title id="t1">From the click to the report</title>
+  <desc id="d1">A click on a report template opens the dialog with the parameters: Relative to today, Specific date range or All time, for booking orders also Only changes since. The generated report shows the parameters in its title, in the Info dialog and in the worksheet Additional information.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0F5456"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="940" height="460" fill="#FFFFFF"/>
+  <text x="20" y="32" font-family="'Roboto', sans-serif" font-size="18" font-weight="700" fill="#342C24">From the click to the report</text>
+
+  <!-- Vorlage -->
+  <rect x="20" y="170" width="200" height="120" rx="10" fill="#126365"/>
+  <text x="120" y="204" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Report template</text>
+  <text x="120" y="230" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#FFFFFF">Click on the name</text>
+  <text x="120" y="249" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#FFFFFF">or on the icon</text>
+  <text x="120" y="268" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#FFFFFF">&quot;Generate report&quot;</text>
+  <line x1="222" y1="230" x2="264" y2="230" stroke="#0F5456" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- Dialog -->
+  <rect x="270" y="50" width="380" height="390" rx="10" fill="rgba(18, 99, 101, 0.12)" stroke="#126365" stroke-width="1.5"/>
+  <text x="290" y="78" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#126365">Dialog with the parameters</text>
+  <text x="290" y="98" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Label per template: Booking date,</text>
+  <text x="290" y="113" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Date of absence or Issued date</text>
+
+  <rect x="290" y="125" width="340" height="62" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+  <rect x="290" y="125" width="8" height="62" rx="4" fill="#F2AF40"/>
+  <text x="308" y="146" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#2D2926">Relative to today</text>
+  <text x="308" y="164" font-family="'Roboto', sans-serif" font-size="12.5" fill="#2D2926">Last 7 days, 4 weeks, 6, 12 or 24 months</text>
+  <text x="308" y="180" font-family="'Roboto', sans-serif" font-size="11.5" fill="#916926">preselected: Last 4 weeks</text>
+
+  <rect x="290" y="195" width="340" height="62" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+  <text x="308" y="216" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#2D2926">Specific date range</text>
+  <text x="308" y="234" font-family="'Roboto', sans-serif" font-size="12.5" fill="#2D2926">Custom (From / To), Time period *</text>
+  <text x="308" y="250" font-family="'Roboto', sans-serif" font-size="12.5" fill="#2D2926">or Fiscal year</text>
+
+  <rect x="290" y="265" width="340" height="40" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+  <text x="308" y="290" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#2D2926">All time</text>
+  <text x="372" y="290" font-family="'Roboto', sans-serif" font-size="12.5" fill="#2D2926">no restriction of the date range</text>
+
+  <rect x="290" y="315" width="340" height="62" rx="8" fill="#FFFFFF" stroke="#0F5456" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="308" y="336" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#2D2926">Additional restrictions</text>
+  <text x="308" y="354" font-family="'Roboto', sans-serif" font-size="12.5" fill="#2D2926">Only changes since (date)</text>
+  <text x="308" y="370" font-family="'Roboto', sans-serif" font-size="11.5" fill="#2D2926">template Booking orders only, applies in addition</text>
+
+  <text x="290" y="396" font-family="'Roboto', sans-serif" font-size="11" fill="#2D2926">* only with the Time periods module and a time period set up</text>
+  <rect x="480" y="406" width="150" height="24" rx="6" fill="#126365"/>
+  <text x="555" y="423" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="12.5" font-weight="700" fill="#FFFFFF">Run report</text>
+
+  <line x1="652" y1="240" x2="694" y2="240" stroke="#0F5456" stroke-width="2.5" marker-end="url(#arr)"/>
+
+  <!-- Ergebnis -->
+  <rect x="700" y="110" width="220" height="260" rx="10" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="715" y="138" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#126365">The generated report</text>
+
+  <rect x="715" y="152" width="190" height="62" rx="6" fill="rgba(18, 99, 101, 0.12)"/>
+  <text x="727" y="172" font-family="'Roboto', sans-serif" font-size="12.5" font-weight="700" fill="#2D2926">Title in the list</text>
+  <text x="727" y="190" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Booking orders -</text>
+  <text x="727" y="205" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Last 4 weeks</text>
+
+  <rect x="715" y="222" width="190" height="62" rx="6" fill="rgba(18, 99, 101, 0.12)"/>
+  <text x="727" y="242" font-family="'Roboto', sans-serif" font-size="12.5" font-weight="700" fill="#2D2926">Info, line Parameters</text>
+  <text x="727" y="260" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Date range with from</text>
+  <text x="727" y="275" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">and to date</text>
+
+  <rect x="715" y="292" width="190" height="62" rx="6" fill="rgba(18, 99, 101, 0.12)"/>
+  <text x="727" y="312" font-family="'Roboto', sans-serif" font-size="12.5" font-weight="700" fill="#2D2926">Excel file</text>
+  <text x="727" y="330" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Worksheet</text>
+  <text x="727" y="345" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Additional information</text>
+</svg>

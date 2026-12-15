@@ -11,8 +11,8 @@ Name | Time periods
 ---------|----------
 Available since | Release 9.0 (OO-623)
 Default setting | disabled
-Controls | The time period as the execution period of a course, see [Course Settings - Tab Execution](../../manual_user/learningresources/Course_Settings_Execution.md#execution_period)
-Specialty / Note | On instances operated by frentix, the default setting may differ. Up to release 20.0 the menu item was called "Semester terms" and could not be switched off. If time periods already exist at the update to release 20.1, OpenOlat switches the module on.
+Controls | The time period as the execution period of a course, see [Course Settings - Tab Execution](../../manual_user/learningresources/Course_Settings_Execution.md#execution_period); the option "Time period" as the date range of the reports in Coaching and in the Course Planner, see [Coaching - Reports](../../manual_user/area_modules/Coaching_Reports/index.md#parameters) and [Course Planner: Reports](../../manual_user/area_modules/Course_Planner_Reports/index.md#parameters) [:octicons-tag-16:{ title="from Release 21.2 (OO-10064)" }](https://track.frentix.com/issue/OO-10064){:target="_blank"}
+Specialty / Note | On instances operated by frentix, the default setting may differ.
 
 ## Time periods help with filtering and sorting [:octicons-tag-16:{ title="from Release 20.3 (OO-9218)" }](https://track.frentix.com/issue/OO-9218){:target="_blank"}
 
@@ -74,6 +74,8 @@ Set as default for courses | The time period is preselected when a learning reso
 **Mentioned on this page**<br>
 [Authoring - Overview >](../../manual_user/area_modules/Authoring/index.md)<br>
 [Course Settings - Tab Execution >](../../manual_user/learningresources/Course_Settings_Execution.md)<br>
+[Coaching - Reports >](../../manual_user/area_modules/Coaching_Reports/index.md)<br>
+[Course Planner: Reports >](../../manual_user/area_modules/Course_Planner_Reports/index.md)<br>
 [Finding courses >](../../manual_user/area_modules/Courses.md)<br>
 [Catalog 2.0 - Sorting/order >](../../manual_user/area_modules/catalog2.0_sort_offers.md)
 

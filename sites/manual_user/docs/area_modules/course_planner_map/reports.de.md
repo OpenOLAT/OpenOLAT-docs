@@ -3,15 +3,15 @@
 !!! warning "Konzeptstudie: mögliche neue Darstellung"
     Diese Seite ist Teil eines Versuchs, wie der visuelle Einstieg in den Course Planner künftig aussehen könnte. Die Inhalte sind bewusst verkürzt. Verbindlich ist die reguläre Handbuchseite [Course Planner](../../Course_Planner/).
 
-Buchhaltungs-, Buchungs-, Rechnungs- und Zertifikatsreports stehen direkt im Course Planner bereit.
+Der Report Buchungsaufträge steht direkt im Course Planner bereit.
 
 ## Wie setze ich das um?
 
-Im Bereich «Reports» eine Vorlage wählen und über den Pfeil in der Spalte «Ausführen» eine Excel-Datei mit den aktuellen Buchungsdaten erzeugen. Erstellte Dateien werden unten aufgelistet und können kopiert und heruntergeladen werden. Analog je Produkt bzw. Durchführung im Tab «Reports».
+Im Bereich «Reports» auf den Namen der Vorlage «Buchungsaufträge» oder auf das Symbol «Report generieren» in der Spalte «Ausführen» klicken, im Dialog den Zeitraum wählen und mit «Report ausführen» eine Excel-Datei mit den aktuellen Buchungsdaten erzeugen. Erstellte Dateien werden unten aufgelistet und können kopiert und heruntergeladen werden. Analog je Produkt bzw. Durchführung im Tab «Reports».
 
 ## Vorbedingungen
 
-Rolle Kursbesitzer:in, Principal oder Administrator:in; vorhandene Buchungsaufträge.
+Rolle Administrator:in, Kursplaner:in, Produktbesitzer:in oder Principal; vorhandene Buchungsaufträge.
 
 ## Wo finde ich die Einstellung
 
@@ -29,3 +29,5 @@ Reports beziehen sich auf die eigene Organisation (nicht organisationsübergreif
 [Course Planner: Anwendungsmap >](../course_planner_map/index.de.md)<br>
 [Course Planner: Reports >](../Course_Planner_Reports/index.de.md)<br>
 [Reports: Buchungsaufträge >](../Reports_BookingOrders.de.md)
+
+[Zum Seitenanfang ^](#reports)

@@ -11,8 +11,8 @@ Name | Zeitabschnitte
 ---------|----------
 Verfügbar seit | Release 9.0 (OO-623)
 Voreinstellung | ausgeschaltet
-Steuert | Den Zeitabschnitt als Durchführungszeitraum eines Kurses, siehe [Kurseinstellungen - Tab Durchführung](../../manual_user/learningresources/Course_Settings_Execution.de.md#execution_period)
-Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen. Bis Release 20.0 hiess der Menüpunkt "Semesterdaten" und liess sich nicht ausschalten. Bestehen beim Update auf Release 20.1 schon Zeitabschnitte, schaltet OpenOlat das Modul ein.
+Steuert | Den Zeitabschnitt als Durchführungszeitraum eines Kurses, siehe [Kurseinstellungen - Tab Durchführung](../../manual_user/learningresources/Course_Settings_Execution.de.md#execution_period); die Auswahl "Zeitabschnitt" als Zeitraum der Reports im Coaching und im Course Planner, siehe [Coaching - Reports](../../manual_user/area_modules/Coaching_Reports/index.de.md#parameters) und [Course Planner: Reports](../../manual_user/area_modules/Course_Planner_Reports/index.de.md#parameters) [:octicons-tag-16:{ title="ab Release 21.2 (OO-10064)" }](https://track.frentix.com/issue/OO-10064){:target="_blank"}
+Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
 ## Zeitabschnitte helfen beim Filtern und Sortieren [:octicons-tag-16:{ title="ab Release 20.3 (OO-9218)" }](https://track.frentix.com/issue/OO-9218){:target="_blank"}
 
@@ -74,6 +74,8 @@ Als Standard für Kurse festlegen | Der Zeitabschnitt ist beim Erstellen einer L
 **Auf dieser Seite erwähnt**<br>
 [Autorenbereich - Übersicht >](../../manual_user/area_modules/Authoring/index.de.md)<br>
 [Kurseinstellungen - Tab Durchführung >](../../manual_user/learningresources/Course_Settings_Execution.de.md)<br>
+[Coaching - Reports >](../../manual_user/area_modules/Coaching_Reports/index.de.md)<br>
+[Course Planner: Reports >](../../manual_user/area_modules/Course_Planner_Reports/index.de.md)<br>
 [Kurse finden >](../../manual_user/area_modules/Courses.de.md)<br>
 [Katalog 2.0 - Sortierung/Reihenfolge >](../../manual_user/area_modules/catalog2.0_sort_offers.de.md)
 

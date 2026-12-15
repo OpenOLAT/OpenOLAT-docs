@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="400" viewBox="0 0 940 400" role="img" aria-labelledby="t2 d2">
+  <title id="t2">Date range and Only changes since work together</title>
+  <desc id="d2">Report Booking orders with the date range Last 4 weeks and a date in Only changes since. The report only lists a booking whose order date lies in the date range and that was changed since the date. An older booking that was canceled recently only appears with the date range All time.</desc>
+  <defs>
+    <marker id="ax" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#2D2926"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="940" height="400" fill="#FFFFFF"/>
+  <text x="20" y="32" font-family="'Roboto', sans-serif" font-size="18" font-weight="700" fill="#342C24">Date range and Only changes since work together</text>
+  <text x="20" y="54" font-family="'Roboto', sans-serif" font-size="12.5" fill="#2D2926">Example report Booking orders: date range Last 4 weeks, plus a date in Only changes since</text>
+
+  <!-- Zeitraum -->
+  <rect x="480" y="70" width="320" height="250" rx="8" fill="rgba(18, 99, 101, 0.12)"/>
+  <text x="640" y="89" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#126365">Date range: Last 4 weeks</text>
+  <line x1="700" y1="118" x2="700" y2="320" stroke="#0F5456" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="700" y="112" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="12" font-weight="700" fill="#0F5456">Only changes since</text>
+
+  <!-- Zeitachse -->
+  <line x1="60" y1="320" x2="822" y2="320" stroke="#2D2926" stroke-width="1.5" marker-end="url(#ax)"/>
+  <line x1="800" y1="314" x2="800" y2="326" stroke="#2D2926" stroke-width="1.5"/>
+  <text x="800" y="342" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">today</text>
+  <text x="60" y="342" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Time</text>
+
+  <!-- Buchung A -->
+  <text x="60" y="140" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">A: booked in the date range, changed later</text>
+  <line x1="540" y1="154" x2="750" y2="154" stroke="#2D2926" stroke-width="1"/>
+  <circle cx="540" cy="154" r="7" fill="#126365"/>
+  <path d="M750,146 L758,154 L750,162 L742,154 z" fill="#0F5456"/>
+  <rect x="815" y="136" width="115" height="36" rx="6" fill="#B2CF42"/>
+  <text x="872" y="159" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="12" font-weight="700" fill="#2D2926">in the report</text>
+
+  <!-- Buchung B -->
+  <text x="60" y="200" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">B: booked in the date range, not changed since the date</text>
+  <circle cx="580" cy="214" r="7" fill="#126365"/>
+  <rect x="815" y="196" width="115" height="36" rx="6" fill="#FFFFFF" stroke="#8F1F40" stroke-width="1.5"/>
+  <text x="872" y="219" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="12" font-weight="700" fill="#8F1F40">not in the report</text>
+
+  <!-- Buchung C -->
+  <text x="60" y="260" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">C: booked before the date range, canceled recently</text>
+  <line x1="360" y1="274" x2="760" y2="274" stroke="#2D2926" stroke-width="1"/>
+  <circle cx="360" cy="274" r="7" fill="#126365"/>
+  <path d="M760,266 L768,274 L760,282 L752,274 z" fill="#0F5456"/>
+  <rect x="815" y="252" width="115" height="44" rx="6" fill="#F2AF40"/>
+  <text x="872" y="270" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="12" font-weight="700" fill="#2D2926">only with date range</text>
+  <text x="872" y="287" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="12" font-weight="700" fill="#2D2926">&quot;All time&quot;</text>
+
+  <!-- Legende -->
+  <circle cx="68" cy="373" r="6" fill="#126365"/>
+  <text x="82" y="377" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Order date</text>
+  <path d="M200,366 L207,373 L200,380 L193,373 z" fill="#0F5456"/>
+  <text x="214" y="377" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">last modification: booking order, billing address or user data of the person</text>
+</svg>

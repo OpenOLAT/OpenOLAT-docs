@@ -384,13 +384,13 @@ You can therefore find the member management in the **"Implementations" tab** of
 
 Select the button "Reports" in the group "Oversight" on the entry page of the Course Planner.
 
-There you can choose from various templates that you can use to create Excel files with the current data on the booking orders received.
+With the template "Booking orders" you create an Excel file there with the current data on the booking orders received.
 
-To create a report, click one of the arrows in the "Run" column.
+Click the name "Booking orders" or the "Generate report" icon in the "Run" column. In the dialog, choose the date range, for example "Relative to today" > "Last 4 weeks", and click "Run report". The section [Choose parameters](../../manual_user/area_modules/Course_Planner_Reports/index.md#parameters) shows which date ranges there are. In the same way, you create a report for just one implementation in the ["Reports" tab of the implementation](../../manual_user/area_modules/Course_Planner_Implementations/Reports.md).
 
-![On the Reports page of the Course Planner, you create a report from the desired template for booking orders with the arrow in the Run column](assets/course_planner_courses_reports2_v2_en.png){ class="shadow lightbox" title="Reports page in the Course Planner · 2026.10.09" }
+![On the Reports page of the Course Planner, a click on the name Booking orders or on the icon in the Run column opens the dialog with the parameters](assets/course_planner_courses_reports2_v3_en.png){ class="shadow lightbox" title="Reports page in the Course Planner · 2026.12.15" }
 
-The Excel files created in this way are listed below in the "Generated reports" section. They can be copied, deleted and downloaded. A report is kept for 10 days, after which OpenOlat deletes it. Its row shows how long it remains, for example "10 more days".
+The Excel files created in this way are listed below in the "Generated reports" section. With "Info", "Copy to", "Delete" and "Download" you work with the file. A report is kept for 10 days, after which OpenOlat deletes it. Its row shows how long it remains, for example "10 more days".
 
 ![The Generated reports section lists the created Excel files by month, each with the actions Info, Copy to, Delete and Download](assets/course_planner_courses_reports3_v2_en.png){ class="shadow lightbox" title="Reports page in the Course Planner · 2026.10.09" }
 
@@ -444,11 +444,12 @@ You can find more about the automation in the user manual under:<br>
 [Course Planner: Events >](../../manual_user/area_modules/Course_Planner_Events.md)<br>
 [Catalog 2.0 - Offers >](../../manual_user/area_modules/catalog2.0_angebote.md)<br>
 [Course settings - Tab Share >](../../manual_user/learningresources/Course_Settings_Share/index.md)<br>
-[Copy (a course) >](../../manual_user/learningresources/Course_Copy.md)
+[Copy (a course) >](../../manual_user/learningresources/Course_Copy.md)<br>
+[Course Planner: Reports >](../../manual_user/area_modules/Course_Planner_Reports/index.md)<br>
+[Implementations: Reports >](../../manual_user/area_modules/Course_Planner_Implementations/Reports.md)
 
 **Further reading**<br>
-[Course Planner: Overview >](../../manual_user/area_modules/Course_Planner/index.md)<br>
-[Course Planner: Reports >](../../manual_user/area_modules/Course_Planner_Reports/index.md)
+[Course Planner: Overview >](../../manual_user/area_modules/Course_Planner/index.md)
 
 [To the top of the page ^](#plan_and_run_courses_with_course_planner)
 

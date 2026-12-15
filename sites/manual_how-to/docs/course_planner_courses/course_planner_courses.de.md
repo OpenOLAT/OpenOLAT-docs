@@ -385,13 +385,13 @@ Die Mitgliederverwaltung finden Sie deshalb im **Tab "Durchführungen"** des Pro
 
 Wählen Sie auf der Einstiegsseite des Course Planners den Button "Reports" in der Gruppe "Steuerung".
 
-Sie können dort aus verschiedenen Vorlagen auswählen, anhand derer Sie Excel-Dateien mit den aktuellen Daten zu den eingegangenen Buchungsaufträgen erstellen können.
+Mit der Vorlage "Buchungsaufträge" erstellen Sie dort eine Excel-Datei mit den aktuellen Daten zu den eingegangenen Buchungsaufträgen.
 
-Klicken Sie zum Erstellen eines Reports auf einen der Pfeile in der Spalte "Ausführen".
+Klicken Sie auf den Namen "Buchungsaufträge" oder auf das Symbol "Report generieren" in der Spalte "Ausführen". Wählen Sie im Dialog den Zeitraum, zum Beispiel "Relativ zu heute" > "Letzte 4 Wochen", und klicken Sie auf "Report ausführen". Welche Zeiträume es gibt, zeigt der Abschnitt [Parameter wählen](../../manual_user/area_modules/Course_Planner_Reports/index.de.md#parameters). Einen Report nur für eine einzelne Durchführung erstellen Sie auf dieselbe Weise im [Tab "Reports" der Durchführung](../../manual_user/area_modules/Course_Planner_Implementations/Reports.de.md).
 
-![Auf der Seite Reports des Course Planners erstellen Sie mit dem Pfeil in der Spalte Ausführen einen Report aus der gewünschten Vorlage für Buchungsaufträge](assets/course_planner_courses_reports2_v2_de.png){ class="shadow lightbox" title="Seite Reports im Course Planner · 2026.10.09" }
+![Auf der Seite Reports des Course Planners öffnet ein Klick auf den Namen Buchungsaufträge oder auf das Symbol in der Spalte Ausführen den Dialog mit den Parametern](assets/course_planner_courses_reports2_v3_de.png){ class="shadow lightbox" title="Seite Reports im Course Planner · 2026.12.15" }
 
-Die so erstellten Excel-Dateien finden Sie darunter im Bereich "Generierter Report". Sie können kopiert, gelöscht und heruntergeladen werden. Ein Report bleibt 10 Tage gespeichert, danach löscht OpenOlat ihn. Wie lange er noch bleibt, zeigt seine Zeile an, etwa "Noch 10 Tage".
+Die so erstellten Excel-Dateien finden Sie darunter im Bereich "Generierter Report". Mit "Info", "Kopieren nach", "Löschen" und "Herunterladen" bearbeiten Sie die Datei. Ein Report bleibt 10 Tage gespeichert, danach löscht OpenOlat ihn. Wie lange er noch bleibt, zeigt seine Zeile an, etwa "Noch 10 Tage".
 
 ![Im Bereich Generierter Report stehen die erstellten Excel-Dateien nach Monat, jede mit den Aktionen Info, Kopieren nach, Löschen und Herunterladen](assets/course_planner_courses_reports3_v2_de.png){ class="shadow lightbox" title="Seite Reports im Course Planner · 2026.10.09" }
 
@@ -445,11 +445,12 @@ Mehr zur Automatisierung finden Sie im Benutzerhandbuch unter:<br>
 [Course Planner: Termine >](../../manual_user/area_modules/Course_Planner_Events.de.md)<br>
 [Katalog 2.0 - Angebote >](../../manual_user/area_modules/catalog2.0_angebote.de.md)<br>
 [Kurseinstellungen - Tab Freigabe >](../../manual_user/learningresources/Course_Settings_Share/index.de.md)<br>
-[Kopieren (eines Kurses) >](../../manual_user/learningresources/Course_Copy.de.md)
+[Kopieren (eines Kurses) >](../../manual_user/learningresources/Course_Copy.de.md)<br>
+[Course Planner: Reports >](../../manual_user/area_modules/Course_Planner_Reports/index.de.md)<br>
+[Durchführungen: Reports >](../../manual_user/area_modules/Course_Planner_Implementations/Reports.de.md)
 
 **Weiterführend**<br>
-[Course Planner: Übersicht >](../../manual_user/area_modules/Course_Planner/index.de.md)<br>
-[Course Planner: Reports >](../../manual_user/area_modules/Course_Planner_Reports/index.de.md)
+[Course Planner: Übersicht >](../../manual_user/area_modules/Course_Planner/index.de.md)
 
 [Zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
 

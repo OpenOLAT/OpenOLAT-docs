@@ -1,8 +1,8 @@
 # Coaching - Reports: Zertifikate {: #certificate_reports}
 
-Diese Seite beschreibt den Aufbau der Excel-Dateien, die mit den [Reportvorlagen der Kategorie Zertifikate](../area_modules/Coaching_Reports/index.de.md) erzeugt werden. Jede Datei enthält das Worksheet "Einzelkurse" und, falls das Modul Course Planner aktiv ist, zusätzlich das Worksheet "Produkte".
+Diese Seite beschreibt den Aufbau der Excel-Dateien, die mit der [Reportvorlage "Zertifikate"](../area_modules/Coaching_Reports/index.de.md) erzeugt werden. Jede Datei enthält das Arbeitsblatt "Einzelkurse" und zuletzt das Arbeitsblatt "Zusatzinformationen" mit dem gewählten Zeitraum. Ist das Modul Course Planner aktiv, steht dazwischen das Arbeitsblatt "Produkte". Die Datei enthält die Zertifikate, deren Ausstellungsdatum im gewählten Zeitraum liegt. [:octicons-tag-16:{ title="ab Release 21.2 (OO-10064)" }](https://track.frentix.com/issue/OO-10064){:target="_blank"}
 
-## Worksheet "Einzelkurse" [:octicons-tag-16:{ title="ab Release 20.0 (OO-8371)" }](https://track.frentix.com/issue/OO-8371) {: #individual_courses}
+## Arbeitsblatt "Einzelkurse" [:octicons-tag-16:{ title="ab Release 20.0 (OO-8371)" }](https://track.frentix.com/issue/OO-8371) {: #individual_courses}
 
 | Spalte           | Quelle     | Beschreibung                               |
 |------------------|------------|--------------------------------------------|
@@ -15,17 +15,17 @@ Diese Seite beschreibt den Aufbau der Excel-Dateien, die mit den [Reportvorlagen
 | Ausgestellt am   | Zertifikat | Ausstellungsdatum des Zertifikats          |
 | Gültig bis       | Zertifikat | Ablaufdatum des Zertifikats; leer, wenn keine Gültigkeitsdauer konfiguriert ist |
 
-## Worksheet "Produkte" [:octicons-tag-16:{ title="ab Release 20.0 (OO-8371)" }](https://track.frentix.com/issue/OO-8371) {: #products}
+## Arbeitsblatt "Produkte" [:octicons-tag-16:{ title="ab Release 20.0 (OO-8371)" }](https://track.frentix.com/issue/OO-8371) {: #products}
 
-Das Worksheet "Produkte" listet die Zertifikate der Kurse, die einem Bildungsprodukt (Curriculum-Element) zugeordnet sind. Es enthält zusätzlich zu allen Spalten des Worksheets "Einzelkurse" folgende Spalten am Zeilenanfang:
+Das Arbeitsblatt "Produkte" listet die Zertifikate der Kurse, die einem Element im Course Planner zugeordnet sind. Es enthält zusätzlich zu allen Spalten des Arbeitsblatts "Einzelkurse" folgende Spalten am Zeilenanfang:
 
 | Spalte      | Quelle         | Beschreibung                  |
 |-------------|----------------|-------------------------------|
-| Element     | Course Planner | Titel des Curriculum-Elements |
+| Element     | Course Planner | Titel des Elements           |
 | Kennzeichen | Course Planner | Kennzeichen des Elements      |
 | Elementtyp  | Course Planner | Titel des Elementtyps         |
 
-Ist ein Kurs mehreren Curriculum-Elementen zugeordnet, werden die Werte in der Zelle mit einem senkrechten Strich getrennt aufgeführt.
+Ist ein Kurs mehreren Elementen zugeordnet, werden die Werte in der Zelle mit einem senkrechten Strich getrennt aufgeführt.
 
 [Zum Seitenanfang ^](#certificate_reports)
 
@@ -33,6 +33,6 @@ Ist ein Kurs mehreren Curriculum-Elementen zugeordnet, werden die Werte in der Z
 
 ## Weiterführende Informationen {: #further_information}
 
-[Coaching: Reports >](../area_modules/Coaching_Reports/index.de.md)
+[Coaching - Reports >](../area_modules/Coaching_Reports/index.de.md)
 
 [Zum Seitenanfang ^](#certificate_reports)
