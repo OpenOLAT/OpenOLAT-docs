@@ -256,3 +256,7 @@ overrides:
     field: man
     value: manual_user/basic_concepts/Offer_Concepts/Offer_Create#further_boundary_conditions
     register: 100
+  - key: course.info_page
+    field: man
+    value: manual_user/learningresources/General_Functions_Infopage/index
+    register: 114

@@ -162,7 +162,7 @@ Der erste Kurs läuft. Jetzt lohnt sich, was am Anfang noch nicht wichtig war: D
 [Kurseditorwerkzeuge >](../learningresources/Using_additional_Course_Editor_Tools.de.md)<br>
 [Lebenszyklen: Übersicht >](../../manual_admin/administration/Life_cycles_-_Administration/index.de.md)<br>
 [Kurs-Administration: Archivierung & Reports >](../learningresources/Course_Archiving/index.de.md)<br>
-[Toolbar: Infoseite >](../learningresources/Info_page.de.md)
+[Allgemeine Funktionen: Infoseite >](../learningresources/General_Functions_Infopage/index.de.md)
 
 **Weiterführend**<br>
 [Kurseinstellungen >](../learningresources/Course_Settings/index.de.md)<br>
