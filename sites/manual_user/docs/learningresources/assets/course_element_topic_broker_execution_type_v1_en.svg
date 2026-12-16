@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="440" viewBox="0 0 940 440" role="img" aria-labelledby="t d">
+  <title id="t">Schedule of a topic: what counts for enrollment</title>
+  <desc id="d">The field Type branches into With fixed period and With specific dates. With fixed period has the options Anytime, Begin and end date and One-day, optionally with dates within range for information. On the right, each option shows what the overlap check compares.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0F5456"/>
+    </marker>
+  </defs>
+  <rect width="940" height="440" fill="#FFFFFF"/>
+  <text x="20" y="32" font-family="'Roboto', sans-serif" font-size="18" font-weight="700" fill="#342C24">Schedule of a topic: what counts for enrollment</text>
+
+  <text x="380" y="66" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#342C24">Execution period</text>
+  <text x="640" y="66" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#342C24">The overlap check compares</text>
+
+  <!-- Typ -->
+  <rect x="20" y="196" width="110" height="48" rx="8" fill="#126365"/>
+  <text x="75" y="226" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Type</text>
+
+  <!-- Mit Zeitraum -->
+  <rect x="170" y="134" width="170" height="44" rx="8" fill="rgba(18, 99, 101, 0.12)" stroke="#126365" stroke-width="1.5"/>
+  <text x="255" y="161" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">With fixed period</text>
+  <!-- Mit Einzelterminen -->
+  <rect x="170" y="334" width="170" height="44" rx="8" fill="rgba(18, 99, 101, 0.12)" stroke="#126365" stroke-width="1.5"/>
+  <text x="255" y="361" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">With specific dates</text>
+
+  <path d="M130,212 C150,212 150,156 168,156" fill="none" stroke="#0F5456" stroke-width="1.5" marker-end="url(#arr)"/>
+  <path d="M130,228 C150,228 150,356 168,356" fill="none" stroke="#0F5456" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- options of Mit Zeitraum -->
+  <rect x="380" y="78" width="210" height="40" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="485" y="103" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Anytime</text>
+  <rect x="380" y="136" width="210" height="40" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="485" y="161" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Begin and end date</text>
+  <rect x="380" y="194" width="210" height="40" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="485" y="219" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">One-day</text>
+  <path d="M340,150 C360,150 360,98 378,98" fill="none" stroke="#0F5456" stroke-width="1.5" marker-end="url(#arr)"/>
+  <path d="M340,156 L378,156" fill="none" stroke="#0F5456" stroke-width="1.5" marker-end="url(#arr)"/>
+  <path d="M340,162 C360,162 360,214 378,214" fill="none" stroke="#0F5456" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- optional dates within range -->
+  <rect x="380" y="246" width="210" height="74" rx="8" fill="#FFFFFF" stroke="#916926" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="392" y="266" font-family="'Roboto', sans-serif" font-size="12" font-weight="700" fill="#2D2926">optional for these two:</text>
+  <text x="392" y="284" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Dates within range,</text>
+  <text x="392" y="298" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">for information only</text>
+  
+  <!-- Einzeltermine detail -->
+  <rect x="380" y="334" width="210" height="44" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="485" y="353" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Dates with date,</text>
+  <text x="485" y="370" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">begin and end</text>
+  <path d="M340,356 L378,356" fill="none" stroke="#0F5456" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- results -->
+  <rect x="640" y="78" width="280" height="40" rx="8" fill="rgba(18, 99, 101, 0.12)"/>
+  <text x="652" y="103" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">nothing, the topic does not count</text>
+  <rect x="640" y="136" width="280" height="40" rx="8" fill="#F2AF40"/>
+  <text x="652" y="161" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">whole days from begin to end</text>
+  <rect x="640" y="194" width="280" height="40" rx="8" fill="#F2AF40"/>
+  <text x="652" y="219" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">the whole day, 00:00 to 23:59</text>
+  <rect x="640" y="334" width="280" height="44" rx="8" fill="#B2CF42"/>
+  <text x="652" y="353" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">each date to the minute;</text>
+  <text x="652" y="370" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">back-to-back dates do not collide</text>
+  <path d="M590,98 L638,98" fill="none" stroke="#0F5456" stroke-width="1.5" marker-end="url(#arr)"/>
+  <path d="M590,156 L638,156" fill="none" stroke="#0F5456" stroke-width="1.5" marker-end="url(#arr)"/>
+  <path d="M590,214 L638,214" fill="none" stroke="#0F5456" stroke-width="1.5" marker-end="url(#arr)"/>
+  <path d="M590,356 L638,356" fill="none" stroke="#0F5456" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="640" y="292" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Dates within range change nothing:</text>
+  <text x="640" y="307" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">the period counts.</text>
+
+  <text x="20" y="420" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">The check applies only if the overlap checkbox is set in the "Configuration" tab under "Criteria". Otherwise all entries are for information.</text>
+</svg>

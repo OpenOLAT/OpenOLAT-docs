@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="440" viewBox="0 0 940 440" role="img" aria-labelledby="t d">
+  <title id="t">Durchführung eines Themas: was für die Einschreibung zählt</title>
+  <desc id="d">Das Feld Typ verzweigt in Mit Zeitraum und Mit Einzelterminen. Mit Zeitraum hat die Varianten Jederzeit, Beginn- und Enddatum und Eintägig, auf Wunsch mit Terminen innerhalb des Datumsbereichs zur Information. Rechts steht je Variante, was die Prüfung auf Überschneidung vergleicht.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0F5456"/>
+    </marker>
+  </defs>
+  <rect width="940" height="440" fill="#FFFFFF"/>
+  <text x="20" y="32" font-family="'Roboto', sans-serif" font-size="18" font-weight="700" fill="#342C24">Durchführung eines Themas: was für die Einschreibung zählt</text>
+
+  <text x="380" y="66" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#342C24">Durchführungszeitraum</text>
+  <text x="640" y="66" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#342C24">Die Prüfung auf Überschneidung vergleicht</text>
+
+  <!-- Typ -->
+  <rect x="20" y="196" width="110" height="48" rx="8" fill="#126365"/>
+  <text x="75" y="226" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Typ</text>
+
+  <!-- Mit Zeitraum -->
+  <rect x="170" y="134" width="170" height="44" rx="8" fill="rgba(18, 99, 101, 0.12)" stroke="#126365" stroke-width="1.5"/>
+  <text x="255" y="161" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">Mit Zeitraum</text>
+  <!-- Mit Einzelterminen -->
+  <rect x="170" y="334" width="170" height="44" rx="8" fill="rgba(18, 99, 101, 0.12)" stroke="#126365" stroke-width="1.5"/>
+  <text x="255" y="361" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">Mit Einzelterminen</text>
+
+  <path d="M130,212 C150,212 150,156 168,156" fill="none" stroke="#0F5456" stroke-width="1.5" marker-end="url(#arr)"/>
+  <path d="M130,228 C150,228 150,356 168,356" fill="none" stroke="#0F5456" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- options of Mit Zeitraum -->
+  <rect x="380" y="78" width="210" height="40" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="485" y="103" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Jederzeit</text>
+  <rect x="380" y="136" width="210" height="40" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="485" y="161" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Beginn- und Enddatum</text>
+  <rect x="380" y="194" width="210" height="40" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="485" y="219" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Eintägig</text>
+  <path d="M340,150 C360,150 360,98 378,98" fill="none" stroke="#0F5456" stroke-width="1.5" marker-end="url(#arr)"/>
+  <path d="M340,156 L378,156" fill="none" stroke="#0F5456" stroke-width="1.5" marker-end="url(#arr)"/>
+  <path d="M340,162 C360,162 360,214 378,214" fill="none" stroke="#0F5456" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- optional dates within range -->
+  <rect x="380" y="246" width="210" height="74" rx="8" fill="#FFFFFF" stroke="#916926" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="392" y="266" font-family="'Roboto', sans-serif" font-size="12" font-weight="700" fill="#2D2926">optional bei diesen beiden:</text>
+  <text x="392" y="284" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Termine innerhalb des</text>
+  <text x="392" y="298" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Datumsbereichs,</text>
+  <text x="392" y="312" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">nur zur Information</text>
+
+  <!-- Einzeltermine detail -->
+  <rect x="380" y="334" width="210" height="44" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="485" y="353" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Termine mit Datum,</text>
+  <text x="485" y="370" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Beginn und Ende</text>
+  <path d="M340,356 L378,356" fill="none" stroke="#0F5456" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- results -->
+  <rect x="640" y="78" width="280" height="40" rx="8" fill="rgba(18, 99, 101, 0.12)"/>
+  <text x="652" y="103" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">nichts, das Thema zählt nicht</text>
+  <rect x="640" y="136" width="280" height="40" rx="8" fill="#F2AF40"/>
+  <text x="652" y="161" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">ganze Tage vom Beginn bis zum Ende</text>
+  <rect x="640" y="194" width="280" height="40" rx="8" fill="#F2AF40"/>
+  <text x="652" y="219" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">den ganzen Tag, 00:00 bis 23:59 Uhr</text>
+  <rect x="640" y="334" width="280" height="44" rx="8" fill="#B2CF42"/>
+  <text x="652" y="353" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">jeden Termin auf die Minute;</text>
+  <text x="652" y="370" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">direkt anschliessende Termine kollidieren nicht</text>
+  <path d="M590,98 L638,98" fill="none" stroke="#0F5456" stroke-width="1.5" marker-end="url(#arr)"/>
+  <path d="M590,156 L638,156" fill="none" stroke="#0F5456" stroke-width="1.5" marker-end="url(#arr)"/>
+  <path d="M590,214 L638,214" fill="none" stroke="#0F5456" stroke-width="1.5" marker-end="url(#arr)"/>
+  <path d="M590,356 L638,356" fill="none" stroke="#0F5456" stroke-width="1.5" marker-end="url(#arr)"/>
+  <text x="640" y="292" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Termine innerhalb des Datumsbereichs</text>
+  <text x="640" y="307" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">ändern nichts: es zählt der Zeitraum.</text>
+
+  <text x="20" y="420" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Die Prüfung wirkt nur, wenn im Tab "Konfiguration" unter "Kriterien" das Häkchen gegen Überschneidungen gesetzt ist. Sonst dienen alle Angaben der Information.</text>
+</svg>

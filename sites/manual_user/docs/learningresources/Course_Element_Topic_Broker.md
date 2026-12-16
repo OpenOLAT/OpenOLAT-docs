@@ -20,13 +20,14 @@ Because OpenOlat assigns the topics only after the selection period has ended, t
 
 ## Functionality {: #topic_broker_functionality}
 
-* One or more participants of the course can take part in the topic broker (no coaches).
-* One or more topics can be offered for selection.
-* Participants can specify a priority order for their chosen topics.
-* Both a selection of topics and a limit on the number of people per topic can be specified. A limitation to groups is also possible.
-* A certain number of topics per participant can also be made mandatory.
-* The choice of topic is limited to a specific time slot.
-* After closing the time window, OpenOlat can calculate who is assigned which topics based on the specified priorities. The calculation can be triggered automatically or manually. Manual initiation of the assignment (recommended) is reserved for course owners.
+* The participants of the course make their choice in the topic broker. Coaches accompany the selection.
+* One or more topics are available for selection.
+* The participants rank their chosen topics by priority.
+* For each topic you define how many people it receives at least and at most, and optionally restrict it to groups.
+* You define how many topics each person selects and for how many they are enrolled.
+* The choice of topics is limited to the selection period.
+* After the selection period, OpenOlat calculates from the priorities who receives which topics. The calculation starts automatically or through the course owners; starting it manually is recommended.
+* If a topic takes place at fixed times, you enter a period or individual dates. Examples of various use cases can be found under [Schedule of a topic](#topic_broker_execution).
 
 [To the top of the page ^](#topic_broker)
 
@@ -99,7 +100,7 @@ The selection period is the time frame within which the participants must submit
 
 ##### Selections/Priorities per participant {: #topic_broker_selections_per_participant}
 
-The participants rank the selected topics by their priorities. In this field you specify how many topics count at most. Further topics in a person's list have the status "Surplus" and are not considered for enrolment.<br>
+The participants rank the selected topics by their priorities. In this field you specify how many topics count at most. Further topics in a person's list have the status "Over limit". The topics up to this number go into the enrolment.<br>
 "Selection period" and "Selections/Priorities per participant" are mandatory fields.
 
 #### Enrollment {: #topic_broker_config_enrollment}
@@ -125,7 +126,8 @@ The method ["Fair selection"](#topic_broker_algorithm) is available.
 
 ##### Criteria {: #topic_broker_criteria}
 
-Topics can have an execution period, e.g. if they are linked to an in-person session. To prevent a person from being assigned topics whose dates overlap, check "Execution periods of the topics must not overlap". The algorithm then takes the execution periods into account during the enrolment.
+If topics take place at fixed times, for example as an in-person session, a person should only receive topics they can all attend. To achieve this, check "Execution periods of the topics must not overlap". During the enrolment, OpenOlat then compares whole days from begin to end for topics "With fixed period" and each date with its time for topics "With specific dates". Topics "With fixed period" with the option "Anytime" fit with any other topic. How you define the period and the dates of a topic is described under [Schedule of a topic](#topic_broker_execution).<br>
+If topics selected by a person overlap, OpenOlat shows them the note "The execution periods of n topics overlap. When enrolling, a maximum of one of the topics will be considered." in the list "My topics".
 
 ##### Trigger enrollment after the deadline {: #topic_broker_trigger_enrollment}
 
@@ -166,7 +168,7 @@ With "Add custom field" a dialog with these fields opens:
 
 #### Name {: #topic_broker_custom_field_name}
 
-The name entered here appears as an additional field in the dialog "Create topic".
+The name entered here appears as an additional field in the dialog "Add topic".
 
 #### Input type {: #topic_broker_custom_field_input_type}
 
@@ -184,15 +186,72 @@ If the toggle is switched on, this field appears by default as a column in the t
 
 ### "Topics" tab (Capturing topics) {: #topic_broker_setup_tab_topic}
 
-Course owners add the selectable topics in the course editor in the "Topics" tab and describe them there with "Create topic". The same is also possible in the course view when you select the course element, depending on the configuration also by coaches.
+Course owners add the selectable topics in the course editor in the "Topics" tab and describe them there with "Add topic". The same is also possible in the course view when you select the course element, depending on the configuration also by coaches.
 
-In the dialog "Create topic", the section "Standard fields" contains the fields "Identifier", "Title", "Description", "Number of participants" with Min. and Max., "Execution period", "Group restriction", "Teaser image" and "Teaser video". With a group restriction, only the members of the selected groups see the topic. Below, the section "Custom fields" contains the additional fields from the tab of the same name. You can upload a teaser image of up to 2 MB, a teaser video of up to 100 MB and one file of up to 10 MB per file field.
+The list of topics shows "Identifier", "Title", "Min." and "Max." among others for each topic. When a topic takes place is shown in the columns "Begin/First date", "End/Last date", "Schedule" with "Anytime", "Fixed period" or "Specific dates", and "Number of dates". Click the "+" in front of a topic to open its detail view. For a topic "With specific dates", the line "Schedule" shows the number of specific dates with the first and the last date, below it is the table "Dates" with "Date", "Time" and, if entered, "Location" and "Description". For a topic "With fixed period" with [dates within range](#topic_broker_execution_type), the line "Execution period" also shows the number of dates.
 
-![Topic list with the columns Identifier, Title, Min., Max., Created by and ECTS points, the button Create topic with the entry Import topics is marked](assets/course_element_topic_broker_topics_v1_de.png){ class="shadow lightbox" title="Topics tab in the course editor" }
+![Topic list with the columns Identifier, Title, Min., Max., Created by and ECTS points, the button Add topic with the entry Import topics is marked](assets/course_element_topic_broker_topics_v1_de.png){ class="shadow lightbox" title="Topics tab in the course editor" }
 
-In the example below, the lower section also contains a field that was added in the "Custom fields" tab.
+The dialog "Add topic" lists the fields in this order:
 
-![Standard fields Identifier, Title, Description, Number of participants, Group restriction, Teaser image and Teaser video, below them the custom field ECTS points](assets/course_element_topic_broker_add_topic_v2_de.png){ class="shadow lightbox" title="Create topic dialog" }
+- **Standard fields**: "Title", "Identifier", "Teaser image", the toggle "With teaser video" with the field "Teaser video", "Description" and "Number of participants" with "Min." and "Max.". You can upload a teaser image of up to 2 MB and a teaser video of up to 100 MB.
+- **Schedule**: when the topic takes place, with a fixed period or specific dates, see [Schedule of a topic](#topic_broker_execution).
+- **Restrictions**: With the "Group restriction", only the members of the selected groups see the topic.
+- **Custom fields**: the additional fields from the tab of the same name, one file of up to 10 MB per file field.
+
+In the following example, the section "Custom fields" contains the field "ECTS points" from the "Custom fields" tab.
+
+![Dialog with Title, Identifier, Teaser image, With teaser video, Description and Number of participants, below them the sections Schedule, Restrictions and Custom fields](assets/course_element_topic_broker_add_topic_v3_en.png){ class="shadow lightbox" title="Add topic dialog · 2026.12.16" }
+
+[To the top of the page ^](#topic_broker)<br>
+[Up (Course owner perspective) ^](#topic_broker_setup)
+
+
+### Schedule of a topic [:octicons-tag-16:{ title="from Release 21.2 (OO-9550)" }](https://track.frentix.com/issue/OO-9550){:target="_blank"} {: #topic_broker_execution}
+
+If a topic takes place at fixed times, for example a seminar on several afternoons or a block week, you enter this in the "Schedule" section of the topic. The participants see this information when they make their selection and know on which days they must attend. If the [criterion](#topic_broker_criteria) against overlaps is set in the "Configuration" tab, OpenOlat assigns a person only topics that fit together in time. Otherwise, all entries serve to inform the participants.
+
+You find the "Schedule" section in the dialog "Add topic" and in the dialog "Edit topic". You open it in the list of topics in the menu of a topic with "Edit".<br>
+`Course > Administration > Course editor > Course element "Topic broker" > Tab "Topics" > Button "Add topic"`<br>
+In the course view, course owners and coaches with the right "Edit topic" record topics under: `Course > Course element "Topic broker" > Tab "Topics"`.
+
+### Schedule type {: #topic_broker_execution_type}
+
+Under "Type" you choose one of two cards:
+
+- **With fixed period**: "Enrollment covers the period from start to end. If no period is specified, it will not be taken into account." Under "Execution period" you choose "Anytime", "Begin and end date" or "One-day". With "Begin and end date" you enter the first and the last day in the field "Date range", with "One-day" you enter the day in the field "Date". For the overlap check, whole days count, from 00:00 on the first day to 23:59 on the last day. A topic with "Anytime" is free in time and fits with any other topic.
+- **With specific dates**: "Enrollment covers the individual dates." The topic has one or more dates with date, begin and end. The overlap check compares each date to the minute. Dates that directly follow each other, for example with the end at 12:00 and the begin at 12:00, count as separate.
+
+![Schedule section with the type With specific dates, the checkbox Location and three dates on Tuesdays from 2:00 PM to 4:00 PM, below them the button Add date](assets/course_element_topic_broker_execution_dates_v1_en.png){ class="shadow lightbox" title="Edit topic dialog · 2026.12.16" }
+
+With "Begin and end date" and with "One-day", the toggle "Dates within range" lets you also enter individual dates, for example the kick-off and the final presentation of a project or the times of a workshop. The dates are provided for the participants' information only. For the enrollment and the overlap check, the whole period counts. Each date lies within the date range of the topic. OpenOlat reports a date outside it with "The date is not within the date range.". With "One-day", you enter only "Begin" and "End" for each date; the date is the day of the topic.
+
+![Type With fixed period with Begin and end date, the switch Dates within range turned on and two dates with a description for the kick-off and the final presentation](assets/course_element_topic_broker_execution_period_v1_en.png){ class="shadow lightbox" title="Edit topic dialog · 2026.12.16" }
+
+The following overview shows what the overlap check compares for each setting:
+
+![Type branches into With fixed period (Anytime, Begin and end date, One-day) and With specific dates; on the right, what the overlap check compares: nothing, whole days or each date](assets/course_element_topic_broker_execution_type_v1_en.svg){ class="shadow lightbox" title="Schedule type · 2026.12.16" }
+
+### Enter the dates of a topic {: #topic_broker_execution_dates}
+
+Each date needs "Date", "Begin" and "End". If a date is also to have a location or a description, check "Location" or "Description" under "Details per date". The field then appears for all dates. With "Add date" you add a date. With "Duplicate" you copy a date, with "Remove" you delete it. If only one date is left, "Remove" is greyed out.
+
+The end of a date lies after its begin, otherwise OpenOlat shows "The end must be after the start.". You can save a date in the past. OpenOlat then shows the note "The date starts in the past.". If you change the type in the dialog, the dates you entered are kept.
+
+### Use cases for the schedule {: #topic_broker_execution_examples}
+
+| Case | Setting | Effect on the enrollment |
+|---|---|---|
+| Seminar on six Tuesdays, 2:00 PM to 4:00 PM | "With specific dates", six dates | A second seminar on Thursdays in the same semester fits in time. A person can receive both seminars. |
+| Two workshops on the same day, 10:00 AM to 12:00 PM and 12:00 PM to 2:00 PM | "With specific dates", one date each | The dates directly follow each other and count as separate. A person can receive both workshops. |
+| Block week or excursion from 6 to 10 April | "With fixed period", "Begin and end date" | Every other topic with a day or date in this week overlaps. |
+| One-day workshop on 15 May | "With fixed period", "One-day", optionally "Dates within range" for the times | For the enrollment, the whole day counts. |
+| Project work over the semester with kick-off and final presentation | "With fixed period", "Begin and end date", "Dates within range" for kick-off and presentation | For the enrollment, the whole period counts. The dates are for information only. |
+| Literature work without fixed attendance | "With fixed period", "Anytime" | The topic fits with any other topic. |
+
+The first example in comparison: If you enter two seminars in the same month "With fixed period", they overlap. A person then receives one of the two and is on the waiting list for the other. If you enter the same seminars "With specific dates" on Tuesday and Thursday, the person receives both.
+
+![Two seminars in the same month: with fixed period they overlap and a person gets one of them at most, with specific dates on Tuesday and Thursday a person can get both](assets/course_element_topic_broker_overlap_v1_en.svg){ class="shadow lightbox" title="Overlap with fixed period and with specific dates · 2026.12.16" }
 
 [To the top of the page ^](#topic_broker)<br>
 [Up (Course owner perspective) ^](#topic_broker_setup)
@@ -211,7 +270,10 @@ You find the button "Export data" in the "Topics" tab, in the course editor as w
 
 OpenOlat creates the ZIP file "topicbroker.zip". It contains:
 
-- the Excel file "topicbroker.xlsx" with the worksheet "Topics" (all topics) and the worksheet "Participants" (the priority and the enrolment for each person and topic),
+- the Excel file "topicbroker.xlsx" with these worksheets:
+    - "Topics": all topics, "Begin" and "End" for topics with a fixed period,
+    - "Dates": for each date the "Identifier" of the topic, "Begin", "End", "Location" and "Description", as soon as a topic has dates,
+    - "Participants": the priority and the enrolment for each person and topic,
 - the folder "topic files" with the teaser image, the teaser video and the files of the custom fields for each topic,
 - the folder "topic enrollments" with one Excel file per topic.
 
@@ -221,9 +283,9 @@ OpenOlat creates the ZIP file "topicbroker.zip". It contains:
 
 With the import you create several topics at once or transfer topics from another course element "Topic broker". If the course element already contains a topic with the same identifier, OpenOlat updates this topic with the imported data.
 
-In the "Topics" tab, click the small arrow next to the button "Create topic" and select "Import topics". The entry is available in the course editor and in the course view as long as the enrolment is not done. In the course view, course owners and coaches with the right "Edit topic" see it.
+In the "Topics" tab, click the small arrow next to the button "Add topic" and select "Import topics". The entry is available in the course editor and in the course view as long as the enrolment is not done. In the course view, course owners and coaches with the right "Edit topic" see it.
 
-![Button Create topic with the expanded entry Import topics](assets/course_element_topic_broker_topics_v1_de.png){ class="shadow lightbox" title="Topics tab in the course editor" }
+![Button Add topic with the expanded entry Import topics](assets/course_element_topic_broker_topics_v1_de.png){ class="shadow lightbox" title="Topics tab in the course editor" }
 
 The window "Import topics" opens with the steps "Topics" and "Overview". In the "Topics" step you fill in the section "Topics", the section "Files" or both. In the "Overview" step you see the recognized topics with any messages before you import them with "Finish".
 
@@ -235,6 +297,8 @@ Here you insert the topics as rows of an Excel spreadsheet. In Excel, copy the r
 Identifier *, Title *, Description, Min. *, Max. *, Begin, End, Group restriction, followed by one column for each custom field with the input type "Text", in the order of the fields in the "Custom fields" tab.
 
 Each identifier may appear only once in the import. It must not contain any characters that are not allowed in a folder name, because OpenOlat uses it as the folder name for the files of the topic. OpenOlat rejects an identifier that differs from an existing one only in upper and lower case. Enter "Begin" and "End" as a date, for example 15.03.2027. If the import contains all existing topics, OpenOlat adopts the order of the rows as the order of the topics.
+
+With "Begin" and "End", the import takes over the period of a topic. A new topic from the import has the type "With fixed period", without "Begin" and "End" with the option "Anytime". You enter the type and the dates of a topic only in the dialog of the topic, see [Schedule of a topic](#topic_broker_execution). If an existing topic has specific dates, it keeps its dates, and OpenOlat reports in the "Overview" step: "Begin and end are not imported because the topic has specific dates."
 
 Next to the label "Template", the link "topic_import_template.xlsx" downloads an Excel spreadsheet that contains only this header row. OpenOlat creates the template for this course element when you download it, so it also contains the columns of your custom text fields. Enter the topics below the header row and copy the rows into the text field.
 
@@ -260,7 +324,7 @@ The course owners define what coaches may edit there in the section ["User right
 
 ### Capture topics {: #topic_broker_coaching_capture_topics}
 
-The selectable topics may already have been added and described by course owners, in the course editor under: `Course > Administration > Course editor > Course element "Topic broker" > Tab "Topics"`. If course owners have granted you the right "Edit topic", you as a coach also record topics. To do so, select the course element and the "Topics" tab in the course view. With "Create topic" you create a topic. Using the small arrow next to it and "Import topics" you import several topics and their files, you download the templates for this in the window "Import topics" (see [Import topics](#topic_broker_import_topics)).
+The selectable topics may already have been added and described by course owners, in the course editor under: `Course > Administration > Course editor > Course element "Topic broker" > Tab "Topics"`. If course owners have granted you the right "Edit topic", you as a coach also record topics. To do so, select the course element and the "Topics" tab in the course view. With "Add topic" you create a topic. Using the small arrow next to it and "Import topics" you import several topics and their files, you download the templates for this in the window "Import topics" (see [Import topics](#topic_broker_import_topics)).
 
 ![View as coach, the course element Topic broker, the Topics tab and the entry Import topics are marked](assets/course_element_topic_broker_topics_coach_v2_de.png){ class="shadow lightbox" title="Topics tab in the course view" }
 
@@ -271,9 +335,9 @@ The selectable topics may already have been added and described by course owners
 
 ### View of topic requests {: #topic_broker_coaching_view_topic_requests}
 
-In the "Participants" tab, you as a coach see who has already submitted their topic requests, who is on the waiting list or who is already enrolled. Click on the + in front of one of the names to open the detail view.
+In the "Participants" tab, you as a coach see who has already submitted their topic requests, who is on the waiting list or who is already enrolled. Until the enrolment, a selected topic has the status "Prioritized" and the tag "Prio 1", "Prio 2" and so on: the number is the priority the person gave the topic. Click on the + in front of one of the names to open the detail view.
 
-![Status filters and list with Boost, Enrolled, Waiting list, Selected and Priority per person](assets/course_element_topic_broker_participant_list1_v2_de.png){ class="shadow lightbox" title="Participants tab in the course view" }
+![Status filters and list with Boost, Enrolled, Waiting list, Prioritized and the tags Prio 1 and Prio 2 per person](assets/course_element_topic_broker_participant_list1_v3_en.png){ class="shadow lightbox" title="Participants tab in the course view · 2026.12.16" }
 
 
 !!! tip "Tip"
@@ -323,9 +387,9 @@ After an automatic assignment, all participants who have made a selection receiv
 
 ### Manual topic assignment/enrolment {: #topic_broker_assignment_manually}
 
-If course owners have selected the option "Manually" in the field ["Trigger enrollment after the deadline"](#topic_broker_trigger_enrollment), the course owners start the assignment algorithm themselves. Only course owners see the button "Initiate enrollment process" in the "Participants" tab, coaches do not see it.
+If course owners have selected the option "Manually" in the field ["Trigger enrollment after the deadline"](#topic_broker_trigger_enrollment), the course owners start the assignment algorithm themselves. Only course owners see the button "Initiate enrollment process" in the "Participants" tab.
 
-There is no set time when you must trigger the enrolment. The button opens the page "Enrollment process". During the assignment, the course element still has the status "Final enrollment pending".
+You decide yourself when to trigger the enrolment. The button opens the page "Enrollment process". During the assignment, the course element remains in the status "Final enrollment pending".
 
 ![View as owner, the status Final enrolment pending and the button Initiate enrolment process are marked](assets/course_element_topic_broker_enrollment_start_v2_de.png){ class="shadow lightbox" title="Participants tab in the course view" }
 
@@ -453,9 +517,15 @@ As a participant, select the course element "Topic broker" in your course. At th
 
 Under "Topics offered" you see all topics you can select. For a topic you would like to enrol in, click the button "Add". OpenOlat adds it to the list "My topics". Using the arrow next to "Add" you put the topic directly at the desired position, for example with "Add on top" or "Add as priority 2". With "Details" you read the full description of a topic.
 
+If a topic takes place at fixed times, its card shows the schedule. For specific dates, it shows the number of dates with the first and the last one, for example "3 dates: First …, last …". Under "Details" you see the table "Dates" with all dates. This way you check before your choice whether you can attend all dates. Depending on the topics, the list "Topics offered" has the filter tabs "With fixed period" and "With specific dates", and the list "My topics" shows the column "Schedule". Once you have selected a topic, its card has the tag "Prio 1", "Prio 2" and so on, according to its priority in "My topics".
+
+![Topic card with the tag Prio 1, the status Prioritized and the line 3 dates with the first and last date, next to it the buttons Details and Withdraw](assets/course_element_topic_broker_participant_card_v1_en.png){ class="shadow lightbox" title="Course element Topic broker in the participant view · 2026.12.16" }
+
+![Details of a topic with the schedule 3 specific dates and the table Dates with Date, Time and Location](assets/course_element_topic_broker_participant_details_v1_en.png){ class="shadow lightbox" title="Topic details in the participant view · 2026.12.16" }
+
 Depending on the settings of the course owners, you adjust the number of your enrolments during the selection period with "Edit number of enrollments" or withdraw an enrolment again after the enrolment.
 
-![Topic cards with the dropdown button Add marked: position and priority selectable](assets/course_element_topic_broker_topic_participant_choose_v1_de.png){ class="shadow lightbox" title="Course element Topic broker in the participant view" }
+![Topic cards under Topics offered with the opened arrow next to Add: Add on top, Add on bottom and Add as priority 1 to 3](assets/course_element_topic_broker_topic_participant_choose_v2_en.png){ class="shadow lightbox" title="Course element Topic broker in the participant view · 2026.12.16" }
 
 [To the top of the page ^](#topic_broker)<br>
 [Up (Course participant perspective) ^](#topic_broker_participant)
@@ -465,9 +535,9 @@ Depending on the settings of the course owners, you adjust the number of your en
 
 If you have many topics to choose from, it is advisable to first include all possible topics in your selection. In a second step, you then rank this preselection by your priorities.
 
-As long as the status is "Selection in progress", you change the order of the topics in the list "My topics" with the double arrows in the column "Position". The order determines the priority. Topics beyond the permitted number have the status "Surplus" and do not count for the enrolment.
+As long as the status is "Selection in progress", you change the order of the topics in the list "My topics" with the double arrows in the column "Position". The order determines the priority: the top topic has the tag "Prio 1", the second "Prio 2" and so on. Until the enrolment, the topics have the status "Prioritized". Topics beyond the permitted number have the status "Over limit". The topics with the status "Prioritized" go into the enrolment.
 
-![List of selected topics with priorities 1 and 2, two surplus topics and position arrows for reordering](assets/course_element_topic_broker_topic_participant_choose_priority_v1_de.png){ class="shadow lightbox" title="List of selected topics" }
+![List My topics with the tags Prio 1 and Prio 2, the status Prioritized and the double arrows in the column Position, below them the free slot Prio 3](assets/course_element_topic_broker_topic_participant_choose_priority_v2_en.png){ class="shadow lightbox" title="List My topics · 2026.12.16" }
 
 [To the top of the page ^](#topic_broker)<br>
 [Up (Course participant perspective) ^](#topic_broker_participant)

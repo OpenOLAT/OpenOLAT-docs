@@ -20,13 +20,14 @@ Weil OpenOlat erst nach Ende des Auswahlzeitraums zuteilt, hängt die Zuteilung 
 
 ## Funktionsweise {: #topic_broker_functionality}
 
-* Es können 1 oder mehrere Teilnehmer:innen des Kurses an der Themenbörse teilnehmen (keine Betreuer:innen).
-* Es können 1 oder mehrere Themen zur Auswahl angeboten werden.
-* Die Teilnehmer:innen können zu ihren gewählten Themen eine Prioritäten-Reihenfolge angeben.
-* Es kann sowohl eine Themenauswahl, wie auch eine Begrenzung der Anzahl Personen pro Thema vorgegeben werden. Auch eine Begrenzung auf Gruppen ist möglich.
-* Es kann auch eine bestimmte Anzahl Themen je Teilnehmer:in verpflichtend gemacht werden.
-* Die Themenwahl ist auf ein bestimmtes Zeitfenster beschränkt.
-* OpenOlat kann nach Schliessen des Zeitfensters anhand der angegebenen Prioritäten berechnen, wer welche Themen zugewiesen bekommt. Die Berechnung kann automatisch oder manuell angestossen werden. Das manuelle Anstossen der Zuordnung (empfohlen) ist den Kursbesitzer:innen vorbehalten.
+* An der Themenbörse wählen die Teilnehmer:innen des Kurses. Betreuer:innen begleiten die Wahl.
+* Zur Wahl stehen ein oder mehrere Themen.
+* Die Teilnehmer:innen ordnen ihre gewählten Themen nach Priorität.
+* Je Thema legen Sie fest, wie viele Personen es mindestens und höchstens erhalten, und beschränken es auf Wunsch auf Gruppen.
+* Sie legen fest, wie viele Themen jede Person wählt und für wie viele sie eingeschrieben wird.
+* Die Themenwahl ist auf den Auswahlzeitraum beschränkt.
+* Nach dem Auswahlzeitraum berechnet OpenOlat aus den Prioritäten, wer welche Themen erhält. Die Berechnung startet automatisch oder durch die Kursbesitzer:innen, empfohlen ist das manuelle Anstossen.
+* Findet ein Thema zu festen Zeiten statt, erfassen Sie einen Zeitraum oder einzelne Termine. Beispiele für verschiedene Anwendungsfälle finden Sie unter [Durchführung eines Themas](#topic_broker_execution).
 
 [Zum Seitenanfang ^](#topic_broker)
 
@@ -98,7 +99,7 @@ Der Auswahlzeitraum ist das Zeitfenster, innerhalb dessen die Teilnehmer:innen i
 
 ##### Auswahl/Prioritäten pro Teilnehmer:in {: #topic_broker_selections_per_participant}
 
-Die Teilnehmer:innen ordnen die gewählten Themen nach ihren Prioritäten. In diesem Feld geben Sie an, wie viele Themen dabei höchstens zählen. Weitere Themen in der Liste einer Person tragen den Status "Überzählig" und zählen bei der Einschreibung nicht.<br>
+Die Teilnehmer:innen ordnen die gewählten Themen nach ihren Prioritäten. In diesem Feld geben Sie an, wie viele Themen dabei höchstens zählen. Weitere Themen in der Liste einer Person tragen den Status "Überzählig". In die Einschreibung gehen die Themen bis zu dieser Anzahl ein.<br>
 "Auswahlzeitraum" und "Auswahl/Prioritäten pro Teilnehmer:in" sind Pflichtfelder.
 
 #### Einschreibung {: #topic_broker_config_enrollment}
@@ -124,7 +125,8 @@ Verfügbar ist die Methode ["Faire Auswahl"](#topic_broker_algorithm).
 
 ##### Kriterien {: #topic_broker_criteria}
 
-Themen können einen Durchführungszeitraum haben, z.B. wenn sie mit einer Präsenzveranstaltung verbunden sind. Damit einer Person keine Themen zugewiesen werden, deren Termine sich überschneiden, setzen Sie das Häkchen bei "Die Durchführungszeiträume für die Themen dürfen sich nicht überschneiden.". Der Algorithmus berücksichtigt dann die Durchführungszeiträume bei der Einschreibung.
+Finden Themen zu festen Zeiten statt, etwa als Präsenzveranstaltung, soll eine Person nur Themen erhalten, die sie alle besuchen kann. Dafür setzen Sie das Häkchen bei "Die Durchführungszeiträume für die Themen dürfen sich nicht überschneiden.". Bei der Einschreibung vergleicht OpenOlat dann bei Themen "Mit Zeitraum" ganze Tage vom Beginn bis zum Ende und bei Themen "Mit Einzelterminen" jeden Termin mit seiner Uhrzeit. Themen "Mit Zeitraum" mit der Option "Jederzeit" passen zu jedem anderen Thema. Wie Sie Zeitraum und Termine eines Themas festlegen, steht unter [Durchführung eines Themas](#topic_broker_execution).<br>
+Überschneiden sich Themen, die eine Person gewählt hat, zeigt OpenOlat ihr in der Liste "Meine Themen" den Hinweis "Die Durchführungszeiträume von n Themen überschneiden sich. Bei der Einschreibung wird maximal eines der Themen berücksichtigt."
 
 ##### Einschreibung nach Ablauf der Frist auslösen {: #topic_broker_trigger_enrollment}
 
@@ -185,13 +187,70 @@ Ist der Schalter eingeschaltet, erscheint dieses Feld standardmässig als Spalte
 
 Die wählbaren Themen fügen Kursbesitzer:innen im Kurseditor im Tab "Themen" hinzu und beschreiben sie dort mit "Thema hinzufügen". Dasselbe ist auch in der Kursansicht möglich, wenn Sie den Kursbaustein wählen, je nach Konfiguration auch durch Betreuer:innen.
 
-Im Dialog "Thema hinzufügen" stehen unter "Standard-Felder" die Felder "Kennzeichen", "Titel", "Beschreibung", "Anzahl Teilnehmer:innen" mit Min. und Max., "Durchführungszeitraum", "Gruppeneinschränkung", "Teaser-Bild" und "Teaser-Video". Mit der Gruppeneinschränkung sehen nur die Mitglieder der gewählten Gruppen das Thema. Darunter folgen unter "Benutzerdefinierte Felder" die Zusatzfelder aus dem gleichnamigen Tab. Hochladen lassen sich ein Teaser-Bild bis 2 MB, ein Teaser-Video bis 100 MB und je Dateifeld eine Datei bis 10 MB.
+Die Liste der Themen zeigt je Thema unter anderem "Kennzeichen", "Titel", "Min." und "Max.". Wann ein Thema stattfindet, zeigen die Spalten "Beginn/Erster Termin", "Ende/Letzter Termin", "Durchführung" mit "Jederzeit", "Zeitraum" oder "Einzeltermine" und "Anzahl Termine". Mit Klick auf das "+" vor einem Thema öffnen Sie seine Detailansicht. Bei einem Thema "Mit Einzelterminen" nennt die Zeile "Durchführung" die Anzahl Einzeltermine mit dem ersten und dem letzten Termin, darunter steht die Tabelle "Termine" mit "Datum", "Zeit" und, falls erfasst, "Ort" und "Beschreibung". Bei einem Thema "Mit Zeitraum" mit [Terminen innerhalb des Datumsbereichs](#topic_broker_execution_type) nennt die Zeile "Durchführungszeitraum" zusätzlich die Anzahl Termine.
 
 ![Themenliste mit den Spalten Kennzeichen, Titel, Min., Max., Erstellt von und ECTS-Punkte, markiert ist der Button Thema hinzufügen mit dem Eintrag Themen importieren](assets/course_element_topic_broker_topics_v1_de.png){ class="shadow lightbox" title="Tab Themen im Kurseditor" }
 
-Im nachstehenden Beispiel ist im unteren Bereich zusätzlich ein Feld enthalten, das im Tab "Benutzerdefinierte Felder" hinzugefügt wurde.
+Der Dialog "Thema hinzufügen" führt die Felder in dieser Reihenfolge:
 
-![Standardfelder Kennzeichen, Titel, Beschreibung, Anzahl Teilnehmer:innen, Gruppeneinschränkung, Teaser-Bild und Teaser-Video, darunter das benutzerdefinierte Feld ECTS-Punkte](assets/course_element_topic_broker_add_topic_v2_de.png){ class="shadow lightbox" title="Dialog Thema hinzufügen" }
+- **Standard-Felder**: "Titel", "Kennzeichen", "Teaser-Bild", der Schalter "Mit Teaser-Video" mit dem Feld "Teaser-Video", "Beschreibung" und "Anzahl Teilnehmer:innen" mit "Min." und "Max.". Hochladen lassen sich ein Teaser-Bild bis 2 MB und ein Teaser-Video bis 100 MB.
+- **Durchführung**: wann das Thema stattfindet, mit Zeitraum oder Einzelterminen, siehe [Durchführung eines Themas](#topic_broker_execution).
+- **Einschränkungen**: Mit der "Gruppeneinschränkung" sehen nur die Mitglieder der gewählten Gruppen das Thema.
+- **Benutzerdefinierte Felder**: die Zusatzfelder aus dem gleichnamigen Tab, je Dateifeld eine Datei bis 10 MB.
+
+Im folgenden Beispiel steht unter "Benutzerdefinierte Felder" das Feld "ECTS-Punkte" aus dem Tab "Benutzerdefinierte Felder".
+
+![Dialog mit Titel, Kennzeichen, Teaser-Bild, Mit Teaser-Video, Beschreibung und Anzahl Teilnehmer:innen, darunter die Bereiche Durchführung, Einschränkungen und Benutzerdefinierte Felder](assets/course_element_topic_broker_add_topic_v3_de.png){ class="shadow lightbox" title="Dialog Thema hinzufügen · 2026.12.16" }
+
+[Zum Seitenanfang ^](#topic_broker)<br>
+[nach oben (Perspektive Kursbesitzer:in) ^](#topic_broker_setup)
+
+
+### Durchführung eines Themas [:octicons-tag-16:{ title="ab Release 21.2 (OO-9550)" }](https://track.frentix.com/issue/OO-9550){:target="_blank"} {: #topic_broker_execution}
+
+Findet ein Thema zu festen Zeiten statt, etwa ein Seminar an mehreren Nachmittagen oder eine Blockwoche, erfassen Sie das im Bereich "Durchführung" des Themas. Die Teilnehmer:innen sehen die Angaben bei der Wahl und wissen so, an welchen Tagen sie anwesend sein müssen. Ist im Tab "Konfiguration" das [Kriterium](#topic_broker_criteria) gegen Überschneidungen gesetzt, teilt OpenOlat einer Person nur Themen zu, die zeitlich zueinander passen. Sonst dienen alle Angaben der Information der Teilnehmer:innen.
+
+Den Bereich "Durchführung" finden Sie im Dialog "Thema hinzufügen" und im Dialog "Thema bearbeiten". Diesen öffnen Sie in der Liste der Themen im Menü eines Themas mit "Bearbeiten".<br>
+`Kurs > Administration > Kurseditor > Kursbaustein "Themenbörse" > Tab "Themen" > Button "Thema hinzufügen"`<br>
+In der Kursansicht erfassen Kursbesitzer:innen und Betreuer:innen mit dem Recht "Thema bearbeiten" Themen unter: `Kurs > Kursbaustein "Themenbörse" > Tab "Themen"`.
+
+### Typ der Durchführung {: #topic_broker_execution_type}
+
+Unter "Typ" wählen Sie eine von zwei Karten:
+
+- **Mit Zeitraum**: "Die Einschreibung gilt für den Zeitraum vom Beginn bis zum Ende. Wenn kein Zeitraum festgelegt ist, wird dieser nicht berücksichtigt." Unter "Durchführungszeitraum" wählen Sie "Jederzeit", "Beginn- und Enddatum" oder "Eintägig". Bei "Beginn- und Enddatum" erfassen Sie im Feld "Datumsbereich" den ersten und den letzten Tag, bei "Eintägig" im Feld "Datum" den Tag. Für die Prüfung auf Überschneidung zählen ganze Tage, vom Beginn um 00:00 Uhr bis zum Ende um 23:59 Uhr. Ein Thema mit "Jederzeit" ist zeitlich frei und passt zu jedem anderen Thema.
+- **Mit Einzelterminen**: "Die Einschreibung gilt für die einzelnen Termine." Das Thema hat einen oder mehrere Termine mit Datum, Beginn und Ende. Die Prüfung auf Überschneidung vergleicht jeden Termin auf die Minute genau. Termine, die direkt aneinander anschliessen, etwa mit Ende um 12:00 Uhr und Beginn um 12:00 Uhr, gelten als getrennt.
+
+![Bereich Durchführung mit dem Typ Mit Einzelterminen, dem Häkchen Ort und drei Terminen jeweils am Dienstag von 14:00 bis 16:00 Uhr, darunter der Button Termin hinzufügen](assets/course_element_topic_broker_execution_dates_v1_de.png){ class="shadow lightbox" title="Dialog Thema bearbeiten · 2026.12.16" }
+
+Bei "Beginn- und Enddatum" und bei "Eintägig" erfassen Sie mit dem Schalter "Termine innerhalb des Datumsbereichs" zusätzlich einzelne Termine, etwa den Auftakt und die Schlusspräsentation einer Projektarbeit oder die Uhrzeiten eines Workshops. Die Termine dienen ausschliesslich zur Information der Teilnehmer:innen. Für die Einschreibung und die Prüfung auf Überschneidung zählt der ganze Zeitraum. Jeder Termin liegt im Datumsbereich des Themas. Ein Termin ausserhalb meldet OpenOlat mit "Der Termin liegt nicht im Datumsbereich.". Bei "Eintägig" erfassen Sie je Termin nur "Beginn" und "Ende", das Datum ist der Tag des Themas.
+
+![Typ Mit Zeitraum mit Beginn- und Enddatum, eingeschaltetem Schalter Termine innerhalb des Datumsbereichs und zwei Terminen mit Beschreibung für Auftakt und Schlusspräsentation](assets/course_element_topic_broker_execution_period_v1_de.png){ class="shadow lightbox" title="Dialog Thema bearbeiten · 2026.12.16" }
+
+Was die Prüfung auf Überschneidung je Einstellung vergleicht, zeigt die folgende Übersicht:
+
+![Typ verzweigt in Mit Zeitraum (Jederzeit, Beginn- und Enddatum, Eintägig) und Mit Einzelterminen; rechts, was die Prüfung auf Überschneidung vergleicht: nichts, ganze Tage oder jeden Termin](assets/course_element_topic_broker_execution_type_v1_de.svg){ class="shadow lightbox" title="Typ der Durchführung · 2026.12.16" }
+
+### Termine eines Themas erfassen {: #topic_broker_execution_dates}
+
+Jeder Termin braucht "Datum", "Beginn" und "Ende". Soll ein Termin auch einen Ort oder eine Beschreibung tragen, setzen Sie unter "Angaben pro Termin" das Häkchen "Ort" oder "Beschreibung". Das Feld erscheint dann bei allen Terminen. Mit "Termin hinzufügen" ergänzen Sie einen Termin. Mit "Duplizieren" kopieren Sie einen Termin, mit "Entfernen" löschen Sie ihn. Bleibt nur ein Termin, ist "Entfernen" ausgegraut.
+
+Das Ende eines Termins liegt nach seinem Beginn, sonst meldet OpenOlat "Das Ende muss nach dem Beginn liegen.". Einen Termin in der Vergangenheit können Sie speichern. OpenOlat zeigt dazu den Hinweis "Der Termin beginnt in der Vergangenheit.". Wechseln Sie im Dialog den Typ, bleiben die erfassten Termine erhalten.
+
+### Anwendungsbeispiele zur Durchführung {: #topic_broker_execution_examples}
+
+| Fall | Einstellung | Wirkung auf die Einschreibung |
+|---|---|---|
+| Seminar an sechs Dienstagen, 14:00 bis 16:00 Uhr | "Mit Einzelterminen", sechs Termine | Ein zweites Seminar an Donnerstagen im selben Semester passt zeitlich dazu. Eine Person kann beide Seminare erhalten. |
+| Zwei Workshops am selben Tag, 10:00 bis 12:00 Uhr und 12:00 bis 14:00 Uhr | "Mit Einzelterminen", je ein Termin | Die Termine schliessen direkt aneinander an und gelten als getrennt. Eine Person kann beide Workshops erhalten. |
+| Blockwoche oder Exkursion vom 6. bis 10. April | "Mit Zeitraum", "Beginn- und Enddatum" | Jedes andere Thema mit einem Tag oder Termin in dieser Woche überschneidet sich. |
+| Eintägiger Workshop am 15. Mai | "Mit Zeitraum", "Eintägig", auf Wunsch "Termine innerhalb des Datumsbereichs" für die Uhrzeiten | Für die Einschreibung zählt der ganze Tag. |
+| Projektarbeit über das Semester mit Auftakt und Schlusspräsentation | "Mit Zeitraum", "Beginn- und Enddatum", "Termine innerhalb des Datumsbereichs" für Auftakt und Präsentation | Für die Einschreibung zählt der ganze Zeitraum. Die Termine dienen nur zur Information. |
+| Literaturarbeit ohne feste Anwesenheit | "Mit Zeitraum", "Jederzeit" | Das Thema passt zu jedem anderen Thema. |
+
+Das erste Beispiel im Vergleich: Erfassen Sie zwei Seminare im selben Monat "Mit Zeitraum", überschneiden sie sich. Eine Person erhält dann eines der beiden, für das andere steht sie auf der Warteliste. Erfassen Sie dieselben Seminare "Mit Einzelterminen" am Dienstag und am Donnerstag, erhält sie beide.
+
+![Zwei Seminare im selben Monat: mit Zeitraum überschneiden sie sich und eine Person erhält höchstens eines, mit Einzelterminen am Dienstag und Donnerstag kann sie beide erhalten](assets/course_element_topic_broker_overlap_v1_de.svg){ class="shadow lightbox" title="Überschneidung bei Zeitraum und bei Einzelterminen · 2026.12.16" }
 
 [Zum Seitenanfang ^](#topic_broker)<br>
 [nach oben (Perspektive Kursbesitzer:in) ^](#topic_broker_setup)
@@ -210,7 +269,10 @@ Den Button "Daten exportieren" finden Sie im Tab "Themen", im Kurseditor wie in 
 
 OpenOlat erstellt die ZIP-Datei "topicbroker.zip". Sie enthält:
 
-- die Excel-Datei "topicbroker.xlsx" mit dem Tabellenblatt "Themen" (alle Themen) und dem Tabellenblatt "Teilnehmende" (je Person und Thema die Priorität und die Einschreibung),
+- die Excel-Datei "topicbroker.xlsx" mit diesen Tabellenblättern:
+    - "Themen": alle Themen, "Beginn" und "Ende" bei Themen mit Zeitraum,
+    - "Termine": je Termin "Kennzeichen" des Themas, "Beginn", "Ende", "Ort" und "Beschreibung", sobald ein Thema Termine hat,
+    - "Teilnehmende": je Person und Thema die Priorität und die Einschreibung,
 - den Ordner "topic files" mit Teaser-Bild, Teaser-Video und den Dateien der benutzerdefinierten Felder je Thema,
 - den Ordner "topic enrollments" mit einer Excel-Datei je Thema.
 
@@ -234,6 +296,8 @@ Hier fügen Sie die Themen als Zeilen einer Excel-Tabelle ein. Kopieren Sie in E
 Kennzeichen *, Titel *, Beschreibung, Min. *, Max. *, Beginn, Ende, Gruppeneinschränkung, danach je eine Spalte für jedes benutzerdefinierte Feld vom Eingabetyp "Text", in der Reihenfolge der Felder im Tab "Benutzerdefinierte Felder".
 
 Jedes Kennzeichen darf im Import nur einmal vorkommen. Es darf keine Zeichen enthalten, die in einem Ordnernamen nicht erlaubt sind, denn OpenOlat verwendet es als Ordnername für die Dateien des Themas. Ein Kennzeichen, das sich von einem bestehenden nur in der Gross- und Kleinschreibung unterscheidet, lehnt OpenOlat ab. "Beginn" und "Ende" tragen Sie als Datum ein, zum Beispiel 15.03.2027. Enthält der Import alle bestehenden Themen, übernimmt OpenOlat die Reihenfolge der Zeilen als Reihenfolge der Themen.
+
+Mit "Beginn" und "Ende" übernimmt der Import den Zeitraum eines Themas. Ein neues Thema aus dem Import hat den Typ "Mit Zeitraum", ohne "Beginn" und "Ende" mit der Option "Jederzeit". Typ und Termine eines Themas erfassen Sie ausschliesslich im Dialog des Themas, siehe [Durchführung eines Themas](#topic_broker_execution). Hat ein bestehendes Thema Einzeltermine, behält es seine Termine, und OpenOlat meldet im Schritt "Übersicht": "Beginn und Ende werden nicht übernommen, weil das Thema Einzeltermine hat."
 
 Neben der Beschriftung "Vorlage" laden Sie mit dem Link "topic_import_template.xlsx" eine Excel-Tabelle herunter, die nur diese Kopfzeile enthält. OpenOlat erstellt die Vorlage beim Herunterladen für diesen Kursbaustein, sie enthält deshalb auch die Spalten Ihrer benutzerdefinierten Textfelder. Tragen Sie die Themen unter der Kopfzeile ein und kopieren Sie die Zeilen in das Textfeld.
 
@@ -269,9 +333,9 @@ Die wählbaren Themen können schon durch Kursbesitzer:innen hinzugefügt und be
 
 ### Ansicht der Themenwünsche {: #topic_broker_coaching_view_topic_requests}
 
-Im Tab "Teilnehmer:innen" sehen Sie als Betreuer:in, wer die Themenwünsche schon abgegeben hat, auf der Warteliste steht oder schon eingeschrieben ist. Mit Klick auf das + vor einem der Namen öffnet sich die Detailansicht.
+Im Tab "Teilnehmer:innen" sehen Sie als Betreuer:in, wer die Themenwünsche schon abgegeben hat, auf der Warteliste steht oder schon eingeschrieben ist. Ein gewähltes Thema trägt bis zur Einschreibung den Status "Priorisiert" und die Marke "Prio 1", "Prio 2" und so weiter: Die Zahl ist die Priorität, die die Person dem Thema gegeben hat. Mit Klick auf das + vor einem der Namen öffnet sich die Detailansicht.
 
-![Statusfilter und Liste mit Boost, Eingeschrieben, Warteliste, Ausgewählt und Priorität je Person](assets/course_element_topic_broker_participant_list1_v2_de.png){ class="shadow lightbox" title="Tab Teilnehmer:innen in der Kursansicht" }
+![Statusfilter und Liste mit Boost, Eingeschrieben, Warteliste, Priorisiert und den Marken Prio 1 und Prio 2 je Person](assets/course_element_topic_broker_participant_list1_v3_de.png){ class="shadow lightbox" title="Tab Teilnehmer:innen in der Kursansicht · 2026.12.16" }
 
 
 !!! tip "Tipp"
@@ -321,9 +385,9 @@ Nach einer automatischen Zuordnung erhalten alle Teilnehmer:innen, die eine Ausw
 
 ### Manuelle Einschreibung (Themenzuordnung) {: #topic_broker_assignment_manually}
 
-Haben Kursbesitzer:innen im Feld ["Einschreibung nach Ablauf der Frist auslösen"](#topic_broker_trigger_enrollment) die Option "Manuell" gewählt, starten Kursbesitzer:innen den Zuordnungsalgorithmus selbst. Den Button "Einschreibevorgang starten" im Tab "Teilnehmer:innen" sehen nur Kursbesitzer:innen, Betreuer:innen sehen ihn nicht.
+Haben Kursbesitzer:innen im Feld ["Einschreibung nach Ablauf der Frist auslösen"](#topic_broker_trigger_enrollment) die Option "Manuell" gewählt, starten Kursbesitzer:innen den Zuordnungsalgorithmus selbst. Den Button "Einschreibevorgang starten" im Tab "Teilnehmer:innen" sehen nur Kursbesitzer:innen.
 
-Der Zeitpunkt, wann Sie die Einschreibung auslösen, ist nicht festgelegt. Der Button öffnet die Seite "Einschreibevorgang". Während der Zuordnung befindet sich der Kursbaustein immer noch im Status "Definitive Einschreibung ausstehend".
+Den Zeitpunkt der Einschreibung bestimmen Sie selbst. Der Button öffnet die Seite "Einschreibevorgang". Während der Zuordnung steht der Kursbaustein weiter im Status "Definitive Einschreibung ausstehend".
 
 ![Ansicht als Besitzer:in, markiert sind der Status Definitive Einschreibung ausstehend und der Button Einschreibevorgang starten](assets/course_element_topic_broker_enrollment_start_v2_de.png){ class="shadow lightbox" title="Tab Teilnehmer:innen in der Kursansicht" }
 
@@ -451,9 +515,15 @@ Als Teilnehmer:in wählen Sie in Ihrem Kurs den Kursbaustein "Themenbörse". Obe
 
 Unter "Angebotene Themen" sehen Sie alle Themen, die Sie wählen können. Klicken Sie bei einem Thema, für das Sie sich gern einschreiben würden, auf den Button "Hinzufügen". OpenOlat übernimmt es in die Liste "Meine Themen". Über den Pfeil neben "Hinzufügen" setzen Sie das Thema gleich an die gewünschte Stelle, zum Beispiel mit "Zuoberst hinzufügen" oder "Hinzufügen als Priorität 2". Mit "Details" lesen Sie die ganze Beschreibung eines Themas.
 
+Findet ein Thema zu festen Zeiten statt, zeigt seine Karte die Durchführung. Bei Einzelterminen steht dort die Anzahl Termine mit dem ersten und dem letzten, zum Beispiel "3 Termine: Erster …, letzter …". Unter "Details" sehen Sie die Tabelle "Termine" mit allen Terminen. So prüfen Sie vor der Wahl, ob Sie an allen Terminen teilnehmen können. Je nach Themen bietet die Liste "Angebotene Themen" die Filter-Tabs "Mit Zeitraum" und "Mit Einzelterminen", und die Liste "Meine Themen" zeigt die Spalte "Durchführung". Haben Sie ein Thema gewählt, trägt seine Karte die Marke "Prio 1", "Prio 2" und so weiter, je nach seiner Priorität in "Meine Themen".
+
+![Themenkarte mit der Marke Prio 1, dem Status Priorisiert und der Zeile 3 Termine mit erstem und letztem Termin, daneben die Buttons Details und Austragen](assets/course_element_topic_broker_participant_card_v1_de.png){ class="shadow lightbox" title="Kursbaustein Themenbörse in der Ansicht als Teilnehmer:in · 2026.12.16" }
+
+![Details eines Themas mit der Durchführung 3 Einzeltermine und der Tabelle Termine mit Datum, Zeit und Ort](assets/course_element_topic_broker_participant_details_v1_de.png){ class="shadow lightbox" title="Details eines Themas in der Ansicht als Teilnehmer:in · 2026.12.16" }
+
 Je nach Einstellung der Kursbesitzer:innen passen Sie während des Auswahlzeitraums mit "Anzahl Einschreibungen bearbeiten" die Zahl Ihrer Einschreibungen an oder ziehen nach der Einschreibung eine Einschreibung wieder zurück.
 
-![Themenkarten mit markiertem Dropdown-Button Hinzufügen: Position und Priorität wählbar](assets/course_element_topic_broker_topic_participant_choose_v1_de.png){ class="shadow lightbox" title="Kursbaustein Themenbörse in der Ansicht als Teilnehmer:in" }
+![Themenkarten unter Angebotene Themen mit geöffnetem Pfeil neben Hinzufügen: Zuoberst hinzufügen, Zuunterst hinzufügen und Hinzufügen als Priorität 1 bis 3](assets/course_element_topic_broker_topic_participant_choose_v2_de.png){ class="shadow lightbox" title="Kursbaustein Themenbörse in der Ansicht als Teilnehmer:in · 2026.12.16" }
 
 [Zum Seitenanfang ^](#topic_broker)<br>
 [nach oben (Perspektive Kursteilnehmer:in) ^](#topic_broker_participant)
@@ -463,9 +533,9 @@ Je nach Einstellung der Kursbesitzer:innen passen Sie während des Auswahlzeitra
 
 Wenn Sie aus vielen Themen wählen können, empfiehlt es sich, zunächst alle in Frage kommenden Themen in Ihre Auswahl aufzunehmen. In einem zweiten Schritt ordnen Sie diese Vorauswahl dann nach Ihren Prioritäten.
 
-Solange der Status "Auswahl im Gange" lautet, ändern Sie mit den Doppelpfeilen in der Spalte "Position" die Reihenfolge der Themen in der Liste "Meine Themen". Die Reihenfolge bestimmt die Priorität. Themen über die erlaubte Anzahl hinaus tragen den Status "Überzählig" und zählen bei der Einschreibung nicht.
+Solange der Status "Auswahl im Gange" lautet, ändern Sie mit den Doppelpfeilen in der Spalte "Position" die Reihenfolge der Themen in der Liste "Meine Themen". Die Reihenfolge bestimmt die Priorität: Das oberste Thema trägt die Marke "Prio 1", das zweite "Prio 2" und so weiter. Bis zur Einschreibung haben die Themen den Status "Priorisiert". Themen über die erlaubte Anzahl hinaus tragen den Status "Überzählig". In die Einschreibung gehen die Themen mit dem Status "Priorisiert" ein.
 
-![Liste ausgewählter Themen mit Prioritäten 1 und 2, zwei überzähligen Themen und Positionspfeilen zum Umsortieren](assets/course_element_topic_broker_topic_participant_choose_priority_v1_de.png){ class="shadow lightbox" title="Liste der ausgewählten Themen" }
+![Liste Meine Themen mit den Marken Prio 1 und Prio 2, dem Status Priorisiert und den Doppelpfeilen in der Spalte Position, darunter der freie Platz Prio 3](assets/course_element_topic_broker_topic_participant_choose_priority_v2_de.png){ class="shadow lightbox" title="Liste Meine Themen · 2026.12.16" }
 
 [Zum Seitenanfang ^](#topic_broker)<br>
 [nach oben (Perspektive Kursteilnehmer:in) ^](#topic_broker_participant)

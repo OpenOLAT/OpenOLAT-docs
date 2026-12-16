@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="420" viewBox="0 0 940 420" role="img" aria-labelledby="t d">
+  <title id="t">Überschneidung bei Zeitraum und bei Einzelterminen</title>
+  <desc id="d">Zwei Seminare im selben Monat. Mit Zeitraum überschneiden sich die beiden Zeiträume, eine Person erhält höchstens eines. Mit Einzelterminen liegt Seminar A am Dienstag und Seminar B am Donnerstag, die Termine überschneiden sich nicht, eine Person kann beide erhalten.</desc>
+  <rect width="940" height="420" fill="#FFFFFF"/>
+  <text x="20" y="32" font-family="'Roboto', sans-serif" font-size="18" font-weight="700" fill="#342C24">Überschneidung: Zeitraum oder Einzeltermine</text>
+  <text x="288" y="66" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="12" font-weight="700" fill="#2D2926">Woche 1</text>
+  <line x1="200" y1="74" x2="200" y2="380" stroke="#126365" stroke-opacity="0.25" stroke-dasharray="3 3"/>
+  <text x="462" y="66" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="12" font-weight="700" fill="#2D2926">Woche 2</text>
+  <line x1="375" y1="74" x2="375" y2="380" stroke="#126365" stroke-opacity="0.25" stroke-dasharray="3 3"/>
+  <text x="638" y="66" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="12" font-weight="700" fill="#2D2926">Woche 3</text>
+  <line x1="550" y1="74" x2="550" y2="380" stroke="#126365" stroke-opacity="0.25" stroke-dasharray="3 3"/>
+  <text x="812" y="66" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="12" font-weight="700" fill="#2D2926">Woche 4</text>
+  <line x1="725" y1="74" x2="725" y2="380" stroke="#126365" stroke-opacity="0.25" stroke-dasharray="3 3"/>
+  <line x1="900" y1="74" x2="900" y2="380" stroke="#126365" stroke-opacity="0.25" stroke-dasharray="3 3"/>
+  <rect x="20" y="84" width="900" height="130" rx="10" fill="rgba(18, 99, 101, 0.06)"/>
+  <text x="32" y="110" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">Mit Zeitraum</text>
+  <text x="32" y="128" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">ganze Tage</text>
+  <rect x="200" y="98" width="700" height="28" rx="8" fill="#126365"/>
+  <text x="212" y="117" font-family="'Roboto', sans-serif" font-size="13" fill="#FFFFFF">Seminar A: Beginn Woche 1, Ende Woche 4</text>
+  <rect x="250" y="136" width="600" height="28" rx="8" fill="#11624F"/>
+  <text x="262" y="155" font-family="'Roboto', sans-serif" font-size="13" fill="#FFFFFF">Seminar B: Beginn Woche 1, Ende Woche 4</text>
+  <text x="200" y="196" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#8F1F40">Die Zeiträume überschneiden sich: eine Person erhält höchstens eines der beiden Seminare.</text>
+  <rect x="20" y="234" width="900" height="146" rx="10" fill="rgba(18, 99, 101, 0.06)"/>
+  <text x="32" y="260" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">Mit Einzelterminen</text>
+  <text x="32" y="278" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">jeder Termin mit Uhrzeit</text>
+  <rect x="225" y="250" width="25" height="28" rx="6" fill="#126365"/>
+  <text x="238" y="269" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="11" fill="#FFFFFF">Di</text>
+  <rect x="275" y="290" width="25" height="28" rx="6" fill="#11624F"/>
+  <text x="288" y="309" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="11" fill="#FFFFFF">Do</text>
+  <rect x="400" y="250" width="25" height="28" rx="6" fill="#126365"/>
+  <text x="412" y="269" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="11" fill="#FFFFFF">Di</text>
+  <rect x="450" y="290" width="25" height="28" rx="6" fill="#11624F"/>
+  <text x="462" y="309" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="11" fill="#FFFFFF">Do</text>
+  <rect x="575" y="250" width="25" height="28" rx="6" fill="#126365"/>
+  <text x="588" y="269" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="11" fill="#FFFFFF">Di</text>
+  <rect x="625" y="290" width="25" height="28" rx="6" fill="#11624F"/>
+  <text x="638" y="309" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="11" fill="#FFFFFF">Do</text>
+  <rect x="750" y="250" width="25" height="28" rx="6" fill="#126365"/>
+  <text x="762" y="269" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="11" fill="#FFFFFF">Di</text>
+  <rect x="800" y="290" width="25" height="28" rx="6" fill="#11624F"/>
+  <text x="812" y="309" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="11" fill="#FFFFFF">Do</text>
+  <text x="200" y="345" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Seminar A: vier Termine am Dienstag, 14:00 bis 16:00 Uhr · Seminar B: vier Termine am Donnerstag, 14:00 bis 16:00 Uhr</text>
+  <text x="200" y="368" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#11624F">Kein Termin liegt zur selben Zeit: eine Person kann beide Seminare erhalten.</text>
+  <text x="20" y="406" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Gilt nur, wenn im Tab "Konfiguration" unter "Kriterien" das Häkchen gegen Überschneidungen gesetzt ist.</text>
+</svg>
