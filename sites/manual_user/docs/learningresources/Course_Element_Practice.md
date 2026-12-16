@@ -74,51 +74,52 @@ After completion of a challenge, detailed statistics on the learning status as w
 
 ## Configuration tab {: #configuration}
 
-As with all course elements, the author selects the course element Practice in the course menu for configuration. Especially in the **tab "Configuration"** you will find the setting options and settings.
+You set up the practice in the course editor. Select the course element in the course structure and open the "Configuration" tab. It has four sections: "Resources", "Criteria", "Practice settings" and "Questions used".
 
-![Configuration tab of the course element Practice with the sections Resources, Criteria, Practice settings and Questions used](assets/course_element_practice_config_v2_de.png){ class="shadow lightbox" title="Tab Configuration in the course editor" }
+![Configuration tab of the Practice with Resources, Criteria, Practice settings and Questions used, so that you see before saving how many questions the practice uses](assets/course_element_practice_config_v3_en.png){ class="shadow lightbox" title="Course editor, course element Practice, Configuration tab · 2026.12.16" }
 
 
 ### Resources {: #resources}
 
-In contrast to most other course elements, the course element Practice allows you to integrate **several learning resources**. The questions used in the course element Practice come from the question bank or test learning resources.
+The questions of the practice come from one or more tests and from the question bank. You integrate them with two buttons:
 
-Currently there are 2 ways to insert questions into the course element Practice:
+* With "Add learning resource test" you integrate the questions of a test.
 
-* On the one hand, you can include a **learning resource Test**, as you do in the course elements Test and Self-test. Then the questions from the tests can be practiced.
+* With "Add from question bank" you integrate questions from the question bank, from your lists, shares and group shares (see [Question bank sharing options](../area_modules/Question_Pool_Sharing_Options.md)).
 
-* Second, you can insert questions from the **question bank**. You can insert question sets from lists, shares, and group shares.
-
-Later modification or addition of questions is possible.
+The table shows each integrated resource with the number of its questions. With the trash can icon you remove a resource again.
 
 
 ### Criteria {: #criteria}
 
-By defining criteria for taxonomy and metadata, the desired questions can be specifically filtered out.
+With criteria you select specific questions from the integrated resources, by the subject and by the metadata of the questions. A question is used if it meets all criteria you set.
 
-* You can specify multiple taxonomy categories to which the questions must be assigned.
-* Since not all questions are assigned to a specific subject area, it may also be permissible to include questions that are not assigned to a subject area.
-* The following metadata options are available for filtering: test type, keyword, language, and level. (Filter criteria based on this metadata can also be combined.)
+* Under "Subject" you select one or more subjects from the list or with "Browse". The practice then uses the questions of these subjects and of their subordinate subjects. Without a selected subject it uses the questions of all subjects.
+* With "Include questions without subject" the practice uses, in addition to the selected subjects, the questions that are not assigned to any subject.
+* Under "Metadata" you use "Choose a new criterion" to select one of these criteria: Test type, Keyword, Language or Level. Then you select "=" or "!=" and the value the questions should or should not have.
 
 
 ### Practice settings {: #practice_settings}
 
-In the practice settings, the author determines:
+In the practice settings you define how the practice runs:
 
-* Number of levels (how many times a question should be answered correctly)
-* Number of questions per series (how many questions to answer per practice series)
-* Number of series per challenge
-* Number of challenges required as completion criteria
+* Number of levels: how many times a question should be answered correctly (see [Level](#level))
+* Number of questions per series: how many questions a [practice series](#exercise_series) has
+* Number of practice series per challenge: how many practice series make up a [challenge](#challenge)
+* Number of challenges for completion (criterion): how many challenges participants complete until the course element counts as done
+* Ranking list of participants: When switched on, the practice shows participants a ranking list. Participants see it in their view of the practice as soon as they share their own position there with "Show my position to all participants".
+
+With "Save" you apply the criteria and the practice settings.
 
 
 ### Questions used {: #questions}
 
-An overview displays all questions available for review based on the criteria (grouped by subject area/taxonomy).
+This section shows how many questions the practice uses according to your criteria, grouped by subject. Questions without a subject are listed in the row "Not assigned". The practice only uses automatically evaluable questions.
 
 
 !!! info "Please note:"
 
-    These are links to the questions. No copies of the questions are stored in the course module. Therefore, if a question is modified or deleted, it is also modified or removed in the course element Practice.
+    The practice links the questions from the test and the question bank. If you modify or delete a question there, it is also modified or removed in the practice.
 
 [To the top of the page ^](#course_element_uebung)
 

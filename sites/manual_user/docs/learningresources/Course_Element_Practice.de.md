@@ -77,51 +77,52 @@ Nach Abschluss einer Challenge sind neben der Einordnung in Ranglisten detaillie
 
 ## Tab Konfiguration {: #configuration}
 
-Wie bei allen Kursbausteinen wird zur Konfiguration vom Autor der Kursbaustein Übung im Kursmenü ausgewählt. Vor allem im **Tab "Konfiguration"** finden sich dann die Einstellmöglichkeiten und Settings.
+Die Übung richten Sie im Kurseditor ein. Wählen Sie den Kursbaustein in der Kursstruktur und öffnen Sie den Tab "Konfiguration". Er hat vier Bereiche: "Ressourcen", "Kriterien", "Übungssettings" und "Verwendete Fragen".
 
-![Tab Konfiguration des Kursbausteins Übung mit den Abschnitten Ressourcen, Kriterien, Übungssettings und Verwendete Fragen](assets/course_element_practice_config_v2_de.png){ class="shadow lightbox" title="Tab Konfiguration im Kurseditor" }
+![Tab Konfiguration der Übung mit Ressourcen, Kriterien, Übungssettings und Verwendete Fragen, damit Sie vor dem Speichern sehen, wie viele Fragen die Übung verwendet](assets/course_element_practice_config_v3_de.png){ class="shadow lightbox" title="Kurseditor, Kursbaustein Übung, Tab Konfiguration · 2026.12.16" }
 
 
 ### Ressourcen {: #resources}
 
-Im Unterschied zu den meisten anderen Kursbausteinen, können im Kursbaustein Übung **mehrere Lernressourcen** eingebunden werden. Die im Kursbaustein Übung verwendeten Fragen entstammen dem Fragenpool oder Test-Lernressourcen. 
+Die Fragen der Übung stammen aus einem oder mehreren Tests und aus dem Fragenpool. Sie binden sie mit zwei Buttons ein:
 
-Aktuell gibt es 2 Möglichkeiten, Fragen in den Kursbaustein Übung einzufügen:
+* Mit "Lernressource Test hinzufügen" binden Sie die Fragen eines Tests ein.
 
-* Zum einen können Sie eine **Lernressource Test** einbinden, wie Sie es auch in den Kursbausteinen Test und Selbsttest tun. Dann können die Fragen aus den Tests geübt werden.
+* Mit "Aus Fragenpool hinzufügen" binden Sie Fragen aus dem Fragenpool ein, aus Ihren Listen, Freigaben und Gruppenfreigaben (siehe [Freigabemöglichkeiten im Fragenpool](../area_modules/Question_Pool_Sharing_Options.md)).
 
-* Zum anderen können aus dem **Fragenpool** Fragen eingefügt werden. Sie können Fragenpakete aus Listen, Freigaben und Gruppenfreigaben einfügen.
-
-Späteres Ändern oder Hinzufügen von Fragen ist möglich.
+Die Tabelle zeigt jede eingebundene Ressource mit der Anzahl ihrer Fragen. Mit dem Papierkorb-Symbol entfernen Sie eine Ressource wieder.
 
 
 ### Kriterien {: #criteria}
 
-Durch die Festlegung von Kriterien für Fachbereiche (Taxonomie) und Metadaten lassen sich gezielt die gewünschten Fragen herausfiltern.
+Mit Kriterien wählen Sie aus den eingebundenen Ressourcen gezielt die Fragen aus, nach dem Fachbereich und nach den Metadaten der Fragen. Eine Frage wird verwendet, wenn sie alle gesetzten Kriterien erfüllt.
 
-* Es können mehrere Fachbereiche der Taxonomie vorgegeben werden, denen die Fragen zugeordnet sein müssen.
-* Da nicht immer alle Fragen einem Fachbereich zugeordnet sind, kann auch erlaubt werden, zusätzlich die Fragen ohne Fachbereich mit einzubeziehen.
-* Für die Filterung nach Metadaten können gewählt werden: Testart, Schlagwort, Sprache und Stufe. (Filterkriterien mit diesen Metadaten können auch kombiniert werden.)
+* Unter "Fachbereich" wählen Sie einen oder mehrere Fachbereiche aus der Liste oder über "Durchsuchen". Die Übung verwendet dann die Fragen dieser Fachbereiche und ihrer untergeordneten Fachbereiche. Ohne gewählten Fachbereich verwendet sie die Fragen aller Fachbereiche.
+* Mit "Fragen ohne Fachbereich miteinbeziehen" verwendet die Übung zu den gewählten Fachbereichen zusätzlich die Fragen, die keinem Fachbereich zugeordnet sind.
+* Unter "Metadaten" wählen Sie mit "Neues Kriterium wählen" eines dieser Kriterien: Testart, Schlagwort, Sprache oder Stufe. Danach wählen Sie "=" oder "!=" und den Wert, den die Fragen haben sollen oder nicht haben sollen.
 
 
 ### Übungssettings {: #practice_settings}
 
-In den Übungssettings wird von den Autor:innen festgelegt:
+In den Übungssettings legen Sie fest, wie die Übung abläuft:
 
-* Anzahl Levels (wie oft eine Frage richtig beantwortet werden soll)
-* Anzahl Fragen pro Serie (wie viele Fragen pro Übungsserie zu beantworten sind)
-* Anzahl Serien pro Challenge
-* Anzahl Challenges, deren Abschluss als Erledigungskriterium für den Kursbaustein erforderlich sind
+* Anzahl Levels: wie oft eine Frage richtig beantwortet werden soll (siehe [Level](#level))
+* Anzahl Fragen pro Serie: wie viele Fragen eine [Übungsserie](#exercise_series) hat
+* Anzahl Übungsserien pro Challenge: wie viele Übungsserien eine [Challenge](#challenge) bilden
+* Anzahl Challenges für Abschluss / Erledigungskriterium: wie viele Challenges Teilnehmer:innen abschliessen, bis der Kursbaustein als erledigt gilt
+* Rangliste der Teilnehmer:innen: Eingeschaltet zeigt die Übung den Teilnehmer:innen eine Rangliste. Die Teilnehmer:innen sehen sie in ihrer Ansicht der Übung, sobald sie dort mit "Meine Position für alle anzeigen" ihre eigene Position freigeben.
+
+Mit "Speichern" übernehmen Sie die Kriterien und die Übungssettings.
 
 
 ### Verwendete Fragen {: #questions}
 
-In einer Übersicht sind alle gemäss der Kriterien zur Verfügung stehenden Fragen zur Kontrolle angezeigt (nach Fachbereichen/Taxonomie gruppiert).
+Der Bereich zeigt, wie viele Fragen die Übung gemäss Ihren Kriterien verwendet, gruppiert nach Fachbereich. Fragen ohne Fachbereich stehen in der Zeile "Nicht zugewiesene". Die Übung verwendet nur automatisch auswertbare Fragen.
 
 
 !!! info "Beachten Sie:"
 
-    Es handelt sich um Verknüpfungen der Fragen. Es werden keine Kopien der Fragen im Kursbaustein abgelegt. Wenn also eine Frage verändert oder gelöscht wird, ist sie auch im Kursbaustein Übung entsprechend geändert oder entfernt.
+    Die Übung verknüpft die Fragen aus Test und Fragenpool. Ändern oder löschen Sie dort eine Frage, ist sie auch in der Übung geändert oder entfernt.
 
 
 [Zum Seitenanfang ^](#course_element_uebung)

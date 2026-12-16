@@ -79,7 +79,7 @@ Before the participants make their choice, you define the rules of the topic bro
 
 In the "Configuration" tab you define when and how many topics the participants select, how OpenOlat enrols them afterwards and who may edit topics and participants besides the course owners. The form is divided into the sections "Topic selection", "Enrollment" and "User rights".
 
-![Form with the sections Topic selection, Enrollment and User rights, the fields marked with the numbers 1 to 8](assets/Themenboerse_20.jpg){ class="shadow lightbox" title="Configuration tab in the course editor" }
+![Configuration tab of the topic broker with the sections Topic selection, Enrollment and User rights, so that you set selection, enrollment and rights in one place](assets/course_element_topic_broker_config_v1_en.png){ class="shadow lightbox" title="Course editor, course element Topic broker, Configuration tab · 2026.12.16" }
 
 
 #### Topic selection {: #topic_broker_config_topic_selection}
@@ -164,7 +164,7 @@ If the participants need further information on each topic for their choice, suc
 
 With "Add custom field" a dialog with these fields opens:
 
-![Fields Name, Input type with Text or File and toggle Display in table, marked with the numbers 1 to 3](assets/course_element_topic_broker_custom_field_add_v1_de.png){ class="shadow lightbox" title="Add custom field dialog" }
+![Dialog with the name Fact sheet, the input type File and the toggle Display in table switched on, so that you see the three entries a custom field needs](assets/course_element_topic_broker_custom_field_add_v2_en.png){ class="shadow lightbox" title="Add custom field dialog · 2026.12.16" }
 
 #### Name {: #topic_broker_custom_field_name}
 

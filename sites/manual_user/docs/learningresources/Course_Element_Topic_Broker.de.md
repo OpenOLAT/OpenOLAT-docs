@@ -78,7 +78,7 @@ Bevor die Teilnehmer:innen wählen, legen Sie im Kurseditor die Regeln der Theme
 
 Im Tab "Konfiguration" legen Sie fest, wann und wie viele Themen die Teilnehmer:innen wählen, wie OpenOlat sie danach einschreibt und wer neben den Kursbesitzer:innen Themen und Teilnehmer:innen bearbeiten darf. Das Formular ist in die Bereiche "Themenauswahl", "Einschreibung" und "Berechtigungen" gegliedert.
 
-![Formular mit den Bereichen Themenauswahl, Einschreibung und Berechtigungen, die Felder mit den Nummern 1 bis 8 markiert](assets/Themenboerse_20.jpg){ class="shadow lightbox" title="Tab Konfiguration im Kurseditor" }
+![Tab Konfiguration der Themenbörse mit den Bereichen Themenauswahl, Einschreibung und Berechtigungen, damit Sie Wahl, Einschreibung und Rechte an einem Ort festlegen](assets/course_element_topic_broker_config_v1_de.png){ class="shadow lightbox" title="Kurseditor, Kursbaustein Themenbörse, Tab Konfiguration · 2026.12.16" }
 
 
 #### Themenauswahl {: #topic_broker_config_topic_selection}
@@ -163,7 +163,7 @@ Brauchen die Teilnehmer:innen für ihre Wahl weitere Angaben zu jedem Thema, etw
 
 Mit "Benutzerdefiniertes Feld hinzufügen" öffnet sich ein Dialog mit diesen Feldern:
 
-![Felder Name, Eingabetyp mit Text oder Datei und Schalter Anzeige in Tabelle, mit den Nummern 1 bis 3 markiert](assets/course_element_topic_broker_custom_field_add_v1_de.png){ class="shadow lightbox" title="Dialog Benutzerdefiniertes Feld hinzufügen" }
+![Dialog mit dem Namen Merkblatt, dem Eingabetyp Datei und eingeschaltetem Schalter Anzeige in Tabelle, damit Sie sehen, welche drei Angaben ein Zusatzfeld braucht](assets/course_element_topic_broker_custom_field_add_v2_de.png){ class="shadow lightbox" title="Dialog Benutzerdefiniertes Feld hinzufügen · 2026.12.16" }
 
 #### Name {: #topic_broker_custom_field_name}
 
