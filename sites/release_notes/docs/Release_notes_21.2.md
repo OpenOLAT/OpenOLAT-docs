@@ -67,7 +67,7 @@ Elsewhere, too, the **focus** stays where the work is done: in action menus, in 
 
 <!-- karte: Topics with specific dates, directly in the calendar. -->
 
-In the **Topic broker**, participants select topics by priority, and OpenOlat calculates the enrollment from this. Until now, a topic only had one execution period. Now a topic can also consist of **specific dates**, for example for events that are offered several times. Each date can contain a location and a description. If topics must not overlap, OpenOlat also compares the individual dates and points out during topic selection when selected topics collide. At most one of them is then taken into account.
+In the **Topic broker**, participants select topics by priority, and OpenOlat calculates the enrollment from this. Until now, a topic only had one execution period. Now a topic can also consist of **specific dates**, for example, if several scheduled dates are planned for it. Each date can contain a location and a description. If topics must not overlap, OpenOlat also compares the individual dates and points out during topic selection when selected topics collide. At most one of them is then taken into account.
 
 ![Topic with several specific dates](assets/212/Topic_broker_specific_dates_EN.png){ class="shadow lightbox" title="Topic with several specific dates" }
 

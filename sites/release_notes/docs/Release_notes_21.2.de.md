@@ -67,7 +67,7 @@ Auch sonst bleibt der **Fokus** dort, wo gearbeitet wird: in Aktionsmenüs, in T
 
 <!-- karte: Themen mit Einzelterminen, direkt im Kalender. -->
 
-In der **Themenbörse** wählen Teilnehmende Themen nach Priorität, und OpenOlat berechnet daraus die Einschreibung. Bisher hatte ein Thema nur einen Durchführungszeitraum. Neu kann ein Thema auch aus **Einzelterminen** bestehen, etwa für Veranstaltungen, die mehrfach angeboten werden. Jeder Termin kann Ort und Beschreibung enthalten. Dürfen sich Themen nicht überschneiden, vergleicht OpenOlat auch die einzelnen Termine und weist während der Themenwahl darauf hin, wenn gewählte Themen kollidieren. Berücksichtigt wird dann höchstens eines davon.
+In der **Themenbörse** wählen Teilnehmende Themen nach Priorität, und OpenOlat berechnet daraus die Einschreibung. Bisher hatte ein Thema nur einen Durchführungszeitraum. Neu kann ein Thema auch aus **Einzelterminen** bestehen, etwa wenn dafür mehrere fest geplante Termine vorgesehen sind. Jeder Termin kann Ort und Beschreibung enthalten. Dürfen sich Themen nicht überschneiden, vergleicht OpenOlat auch die einzelnen Termine und weist während der Themenwahl darauf hin, wenn gewählte Themen kollidieren. Berücksichtigt wird dann höchstens eines davon.
 
 ![Thema mit mehreren Einzelterminen](assets/212/Topic_broker_specific_dates_DE.png){ class="shadow lightbox" title="Thema mit mehreren Einzelterminen" }
 
