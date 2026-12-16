@@ -27,7 +27,7 @@ You cancel a booking and leave a course on the info page, not in the booking ord
 
 Depending on the implementation, the box is called "My educational product" or, for an implementation of type Single course, "My course". Whether the button appears is set by the offer. Further ways to the info page and the conditions are described in [Info page: Cancel booking](../learningresources/General_Functions_Infopage/My_Educational_Product.md#cancel_booking). You leave a course in the box "My course" of its info page, see [Info page: Leave course](../learningresources/General_Functions_Infopage/My_Course.md#leave_course).
 
-If system administrators have switched on the offer type "Invoice" in the system administration under `Administration > Core functions > Access control`, the additional tab "Billing addresses" appears. There you see the billing addresses stored for your bookings. [System administrators](../../manual_admin/administration/Modules_Organisations.md) maintain the billing addresses of organisations.
+If system administrators have switched on the offer type "Invoice" in the system administration under `Administration > Core configuration > Access control`, the additional tab "Billing addresses" appears. There you see the billing addresses stored for your bookings. [System administrators](../../manual_admin/administration/Modules_Organisations.md) maintain the billing addresses of organisations.
 
 You book in the [catalog](../area_modules/catalog2.0_angebote.md#offers_create) if the offer is published there. The booking process is described in [Catalog 2.0 - Offers](../area_modules/catalog2.0_angebote.md#offer_booking).
 

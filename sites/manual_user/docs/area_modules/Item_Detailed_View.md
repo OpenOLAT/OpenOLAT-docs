@@ -128,9 +128,9 @@ OpenOlat does _not_ calculate any of the other parameters. If data are available
 
 This section contains information on the authors and the license of the question. All persons who have created or edited the question are listed under "Authors". With "Edit" you add further authors or remove them.
 
-Furthermore, you define the license. By default, Creative Commons licenses are available. Information on Creative Commons can be found in the [Wikipedia](http://en.wikipedia.org/wiki/Creative_Commons "Wikipedia") and on [www.creativecommons.org](http://www.creativecommons.org/ "www.creativecommons.org"). System administrators create further licenses in the system administration under `Administration > Core functions > Licenses`.
+Furthermore, you define the license. By default, Creative Commons licenses are available. Information on Creative Commons can be found in the [Wikipedia](http://en.wikipedia.org/wiki/Creative_Commons "Wikipedia") and on [www.creativecommons.org](http://www.creativecommons.org/ "www.creativecommons.org"). System administrators create further licenses in the system administration under `Administration > Core configuration > Licenses`.
 
-You enter "Licensor" and "License" manually, they have no further effect. If an "Initial license" and an "Initial licensor" are defined for the question bank in the system administration under `Administration > Core functions > Licenses`, OpenOlat enters them automatically when a new question is created. Anyone who may edit the question can adjust license and licensor afterwards.
+You enter "Licensor" and "License" manually, they have no further effect. If an "Initial license" and an "Initial licensor" are defined for the question bank in the system administration under `Administration > Core configuration > Licenses`, OpenOlat enters them automatically when a new question is created. Anyone who may edit the question can adjust license and licensor afterwards.
 
 [To the top of the page ^](#question_details)
 

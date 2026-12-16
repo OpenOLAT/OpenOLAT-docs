@@ -3,7 +3,7 @@
 ## Module configuration
 
 The WebDAV module can be enabled/disabled system wide. You find the settings in the system administration under:<br>
-`Administration > Core functions > WebDAV`
+`Administration > Core configuration > WebDAV`
 
 The following parameters can be configured:
 

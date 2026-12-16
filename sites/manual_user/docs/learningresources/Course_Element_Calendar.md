@@ -32,7 +32,7 @@ In many courses, especially in [learning path courses](Learning_path_course/inde
 
 !!! info "Important"
 
-    The course editor offers the course element "Calendar" if system administrators have switched it on in the system administration: `Administration > Core functions > Calendar`, checkbox "Enable course element". If the course element is missing for you, contact your organisation.
+    The course editor offers the course element "Calendar" if system administrators have switched it on in the system administration: `Administration > Core configuration > Calendar`, checkbox "Enable course element". If the course element is missing for you, contact your organisation.
 
 ## Further information {: #further_information}
 

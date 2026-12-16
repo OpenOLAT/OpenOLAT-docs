@@ -1,20 +1,20 @@
-# Core functions: Overview {: #core_config}
+# Core configuration: Overview {: #core_config}
 
-![Basic settings of the whole system in sixteen areas, from language and region to licenses, in the expanded Core functions menu of the system administration](../assets/admin_core_config_overview_v4_en.png){ width="196" class="shadow lightbox aside-left-lg" title="Core functions menu in the system administration · 2026.10.22" }
+![Basic settings of the whole system in sixteen areas, from language and region to licenses, in the expanded Core configuration menu of the system administration](../assets/admin_core_config_overview_v5_en.png){ width="196" class="shadow lightbox aside-left-lg" title="Core configuration menu in the system administration · 2026.12.16" }
 
-In the Core functions, system administrators define the basic settings that apply to the whole system: from language and landing pages to e-mail and files, up to the interfaces through which other systems access OpenOlat. You find the menu in the system administration under:<br>
-`Administration > Core functions`
+In the Core configuration, system administrators define the basic settings that apply to the whole system: from language and landing pages to e-mail and files, up to the interfaces through which other systems access OpenOlat. You find the menu in the system administration under:<br>
+`Administration > Core configuration`
 
 ## Profile
 
-Name | Core functions
+Name | Core configuration
 ---------|----------
 Available since | Release 8.0 (2012)
 
 
 ## Menu items {: #menu_items}
 
-If you are looking for a menu item, the overview tells you in one sentence what it is for, and the link takes you to its description. The table follows the order of the menu "Core functions". Menu items without a page of their own are described further down on this page, in the same order.
+If you are looking for a menu item, the overview tells you in one sentence what it is for, and the link takes you to its description. The table follows the order of the menu "Core configuration". Menu items without a page of their own are described further down on this page, in the same order.
 
 | Menu item | Purpose |
 |---|---|
@@ -76,7 +76,7 @@ If an organisation does not use the calendar, or only in some places, system adm
 * "Enable course tool" for the calendar as a tool of a course
 * "Enable course element" for the course element "Calendar"
 
-![All five checkboxes from Enable calendar to Enable course element set](../assets/Kalender_admin.png){ class="shadow lightbox" width="450px" title="Calendar configuration page in the Core functions" }
+![All five checkboxes from Enable calendar to Enable course element set](../assets/Kalender_admin.png){ class="shadow lightbox" width="450px" title="Calendar configuration page in the Core configuration" }
 
 [To the top of the page ^](#core_config)
 
@@ -125,9 +125,9 @@ So that the full-text search also finds the content of files, OpenOlat indexes t
     The rule for the sending is part of the server configuration and applies after a change only from the next restart of OpenOlat. For frentix customers, their customer advisor at frentix takes care of the change.
 
 Anyone who has subscribed to a forum, a folder or another element receives the news by e-mail: OpenOlat sends each person one single e-mail that lists the news from all their subscriptions. Here you see when OpenOlat sends these notifications, and you can trigger a sending immediately. You find the page in the system administration under:<br>
-`Administration > Core functions > Notifications`
+`Administration > Core configuration > Notifications`
 
-![Status switched on, rule 0 10 */2 * * ? for sending every two hours and button Trigger notifications, all three marked](../assets/admin_core_config_notifications_v1_en.png){ class="shadow lightbox" title="Trigger e-mail notifications page in the Core functions" }
+![Status switched on, rule 0 10 */2 * * ? for sending every two hours and button Trigger notifications, all three marked](../assets/admin_core_config_notifications_v1_en.png){ class="shadow lightbox" title="Trigger e-mail notifications page in the Core configuration" }
 
 Three things control the sending:
 

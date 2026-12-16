@@ -139,7 +139,7 @@ Programmierschnittstelle nach dem REST-Muster.
 
 [Externe Werkzeuge: Übersicht](../administration/External_Tools_-_Administration/index.de.md)
 
-Nach der Installation stehen die Einstellungen in der System-Administration unter:<br>`Administration > e-Assessment > Prüfungsverwaltung`<br>`Administration > Externe Werkzeuge`<br>`Administration > Core-Konfiguration > REST-API`
+Nach der Installation stehen die Einstellungen in der System-Administration unter:<br>`Administration > e-Assessment > Prüfungsverwaltung`<br>`Administration > Externe Werkzeuge`<br>`Administration > Core-Konfiguration > REST API`
 
 Bei der Einrichtung begleitet Sie die zuständige Kundenberatung bei frentix mit Support und Coaching.
 
@@ -163,7 +163,7 @@ Die Installation läuft. Jetzt lohnt sich, was am Anfang noch nicht wichtig war:
 [Wie bereite ich eine Prüfung mit dem Safe Exam Browser (SEB) vor? >](../../manual_how-to/SEB/SEB.de.md)<br>
 [Externe Werkzeuge: KI-Modul >](../administration/External_Tools_AI.de.md)<br>
 [LTI 1.3 Integrationen >](../administration/LTI_Integrations/index.de.md)<br>
-[REST API >](../administration/REST_API.de.md)<br>
+[REST-API >](../administration/REST_API.de.md)<br>
 [Externe Werkzeuge: Übersicht >](../administration/External_Tools_-_Administration/index.de.md)<br>
 [e-Assessment Administration: Prüfungsverwaltung >](../administration/e-Assessment_AssessmentMgmt.de.md)<br>
 [LTI - Externe Plattformen >](../administration/LTI_External_platforms.de.md)<br>

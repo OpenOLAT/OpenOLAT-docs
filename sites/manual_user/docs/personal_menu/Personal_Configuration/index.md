@@ -4,7 +4,7 @@
 
 You find the personal configurations as the section "Configuration" in the [personal menu](../index.md), below the sections "User tools" and "Achievements/Successes".
 
-Which configuration tools are offered to you here is determined on the one hand by the activation in the system administration: `Administration > Core functions > User tools`. On the other hand, you decide yourself whether the tools appear in the [personal menu](../index.md) or as an icon in the main navigation.
+Which configuration tools are offered to you here is determined on the one hand by the activation in the system administration: `Administration > Core configuration > User tools`. On the other hand, you decide yourself whether the tools appear in the [personal menu](../index.md) or as an icon in the main navigation.
 
 <br>
 <br>
@@ -27,6 +27,6 @@ If you are looking for a setting for your person or your account, the overview t
 
 [User tools >](../Personal_Tools/index.md)<br>
 [Personal achievements/successes >](../Achievements/index.md)<br>
-[Core functions: Overview >](../../../manual_admin/administration/Core_functions/index.md)
+[Core configuration: Overview >](../../../manual_admin/administration/Core_functions/index.md)
 
 [To the top of the page ^](#personal_configuration)

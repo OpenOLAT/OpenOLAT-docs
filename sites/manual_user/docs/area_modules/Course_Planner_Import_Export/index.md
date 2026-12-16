@@ -169,7 +169,7 @@ Every account needs at least one membership in the "Memberships" sheet, otherwis
 
 !!! info "Important"
 
-    If the option "Mandatory" is switched off in the system administration under `Administration > Core functions > E-mail`, the e-mail field can be left empty, see [Email Settings](../../../manual_admin/administration/E-Mail_Settings.md#email_address).
+    If the option "Mandatory" is switched off in the system administration under `Administration > Core configuration > E-mail`, the e-mail field can be left empty, see [Email Settings](../../../manual_admin/administration/E-Mail_Settings.md#email_address).
 
 ### Step 5: Review memberships {: #step5}
 

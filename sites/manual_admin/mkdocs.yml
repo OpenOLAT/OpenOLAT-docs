@@ -11,7 +11,7 @@ nav:
     - admin_path/anbinden.md
   - Administration:
     - System: "administration/System.md"
-    - Core functions:
+    - Core configuration:
       - "administration/Core_functions/index.md"
       - REST API: "administration/REST_API.md"
       - MCP server: "administration/MCP_server.md"

@@ -86,7 +86,7 @@ An implementation in the Course Planner offers "Freely available", "Access code"
 A group offers "Freely available", "Access code" and, for a booking with a fee, "PayPal Checkout". Coaches of the group create the offers under `Group > Administration > Tab "Share"`. "PayPal Checkout" is only available as long as the waiting list is switched off in the tab "Description" of the group. Conversely, the waiting list cannot be switched on as long as the group has an offer "PayPal Checkout". In addition, the same prerequisites apply as for courses: the configured and switched-on payment module and one of the roles author, learning resource manager or administrator, see [PayPal](Offer_Payment.md#offer_payed_paypal).
 
 A group shows the tab "Share" if access control is switched on. System administrators set this in the system administration with the option "Enable resource access control":<br>
-`Administration > Core functions > Access control`<br>
+`Administration > Core configuration > Access control`<br>
 Persons with the role Invitee, who therefore only use OpenOlat through an invitation, do not see the tab. It is also missing for a group that is connected to a course with the usage "Use in Course Planner" (the course is listed in the tab "Courses" of the group), because there the Course Planner assigns the memberships.
 
 [Offer types of a group in detail >](../../groups/Group_Administration/index.md#booking)

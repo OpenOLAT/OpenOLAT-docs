@@ -3,7 +3,7 @@
 With a license, you state for files, questions, learning resources and media
 how others may use them. Licenses are optional in OpenOlat. System administrators
 configure them in the system administration under:<br>
-`Administration > Core functions > Licenses`
+`Administration > Core configuration > Licenses`
 
 ## Activate licenses in areas [:octicons-tag-16:{ title="from Release 12.4 (OO-3170)" }](https://track.frentix.com/issue/OO-3170) {: #licences_activation}
 

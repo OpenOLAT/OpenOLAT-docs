@@ -41,7 +41,7 @@ The field appears if the system administration has switched on the [Module Taxon
 
 #### License {: #license}
 
-With the license you define how others may use the learning resource. The field appears if the system administration has switched on licenses for learning resources, under `Administration > Core functions > Licenses`. There it also defines which licenses are available and which one is preselected for a new learning resource, see [Licenses](../../manual_admin/administration/Licenses.md#licences_initial).
+With the license you define how others may use the learning resource. The field appears if the system administration has switched on licenses for learning resources, under `Administration > Core configuration > Licenses`. There it also defines which licenses are available and which one is preselected for a new learning resource, see [Licenses](../../manual_admin/administration/Licenses.md#licences_initial).
 
 OpenOlat comes with these licenses:
 

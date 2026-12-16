@@ -1,7 +1,7 @@
 # Email Settings {: #email_settings}
 
 In the email settings you define whether every account needs a unique email address, where OpenOlat delivers emails and what the emails look like. They are located in the system administration under:<br>
-`Administration > Core functions > E-mail`
+`Administration > Core configuration > E-mail`
 
 The page has two segments: "Settings" with the specifications for the email address and the OpenOlat inbox, and "E-mail template" with the appearance of the emails sent.
 
@@ -147,7 +147,7 @@ We recommend switching on only "Include" in this row. "Mandatory", "Admin only" 
 [Customizing: User Properties >](Customizing_User_Properties.md)
 
 **Further reading**<br>
-[Core functions: Overview >](Core_functions/index.md)<br>
+[Core configuration: Overview >](Core_functions/index.md)<br>
 [Self-registration >](Login_Self-Registration.md)<br>
 [WebDAV >](WebDAV.md)
 

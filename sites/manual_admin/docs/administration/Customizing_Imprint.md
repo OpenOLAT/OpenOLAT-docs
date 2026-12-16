@@ -19,7 +19,7 @@ With the "Contact form" checkbox you also offer a form for general requests. In 
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Core functions: Overview >](Core_functions/index.md)
+[Core configuration: Overview >](Core_functions/index.md)
 
 **Further reading**<br>
 [Customizing: Overview >](Customizing/index.md)<br>

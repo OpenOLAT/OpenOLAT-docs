@@ -7,7 +7,7 @@ To accept payments via PayPal, your organisation needs a PayPal business account
 
 ## Usage in courses and groups [:octicons-tag-16:{ title="from Release 14.1 (OO-4203)" }](https://track.frentix.com/issue/OO-4203) {: #usage_courses_groups}
 
-If participants should only use a course or a group after payment, authors set up an offer with the offer type "PayPal Checkout" there. This offer type is available as soon as PayPal is enabled: in the form "Configure PayPal Checkout" with the checkbox "On" next to "Enable PayPal" (step c below) or in the [Access control](Core_functions/index.md#access_control) of the core functions under "Available offer types". Both checkboxes switch the same setting. For a course, authors find the offers under:<br>
+If participants should only use a course or a group after payment, authors set up an offer with the offer type "PayPal Checkout" there. This offer type is available as soon as PayPal is enabled: in the form "Configure PayPal Checkout" with the checkbox "On" next to "Enable PayPal" (step c below) or in the [Access control](Core_functions/index.md#access_control) of the Core configuration under "Available offer types". Both checkboxes switch the same setting. For a course, authors find the offers under:<br>
 `Course > Administration > Settings > Tab "Share"`<br>
 For a group, they are under:<br>
 `Group > Administration > Tab "Share"`<br>
@@ -73,7 +73,7 @@ With the filters above the table, you narrow the list down by status, for exampl
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Core functions: Overview >](Core_functions/index.md)<br>
+[Core configuration: Overview >](Core_functions/index.md)<br>
 [Access configuration >](../../manual_user/learningresources/Access_configuration.md)<br>
 [Offer types >](../../manual_user/learningresources/Offer_Types.md)<br>
 [Payment modules: Overview >](Payment_modules/index.md)

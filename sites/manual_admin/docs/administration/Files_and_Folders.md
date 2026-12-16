@@ -1,9 +1,9 @@
 # Files and folders {: #files_and_folders}
 
-![Selected entry Files and folders in the Core functions menu of the system administration, between E-mail and WebDAV](assets/core_config_files_and_folders_v2_en.png){ class="aside-right lightbox" }
+![Selected entry Files and folders in the Core configuration menu of the system administration, between E-mail and WebDAV](assets/core_config_files_and_folders_v2_en.png){ class="aside-right lightbox" }
 
 You will find the general settings for files and folders in the system administration under:<br>
-`Administration > Core functions > Files and folders`
+`Administration > Core configuration > Files and folders`
 
 The area contains the following tabs:
 

@@ -57,12 +57,12 @@ stations:
       Fusszeile.
     desc_en: >-
       Before you start, you clarify who operates the installation, your organisation itself or a
-      provider such as frentix, and how it should look. The core functions define the basic features, the landing
+      provider such as frentix, and how it should look. The Core configuration defines the basic features, the landing
       page the first screen after login, and customizing the system layout, logo and footer line.
     menu_de: >-
       Nach der Installation stehen die Einstellungen in der System-Administration unter:<br>`Administration > Core-Konfiguration`<br>`Administration > Customizing`
     menu_en: >-
-      After the installation, the settings are in the system administration under:<br>`Administration > Core functions`<br>`Administration > Customizing`
+      After the installation, the settings are in the system administration under:<br>`Administration > Core configuration`<br>`Administration > Customizing`
     items:
       - key: platform.admin_system
       - key: platform.admin_core_config
@@ -212,7 +212,7 @@ stations:
     menu_de: >-
       Nach der Installation stehen die Einstellungen in der System-Administration unter:<br>`Administration > e-Assessment > Prüfungsverwaltung`<br>`Administration > Externe Werkzeuge`<br>`Administration > Core-Konfiguration > REST API`
     menu_en: >-
-      After the installation, the settings are in the system administration under:<br>`Administration > e-Assessment > Assessment management`<br>`Administration > External tools`<br>`Administration > Core functions > REST API`
+      After the installation, the settings are in the system administration under:<br>`Administration > e-Assessment > Assessment management`<br>`Administration > External tools`<br>`Administration > Core configuration > REST API`
     items:
       - key: assessment.assessment_management
       - key: assessment.safe_exam_browser

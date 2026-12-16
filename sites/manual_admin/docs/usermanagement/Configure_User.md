@@ -22,7 +22,7 @@ The toolbar above the header area holds two actions. "Export data" starts the ex
 OpenOlat keeps each user account on its own; accounts cannot be merged. What a person has achieved in OpenOlat, that is course memberships, test results, evidence of achievements, certificates and badges, remains permanently linked to the account on which it was created. This keeps every record unambiguously assigned to one login and verifiable later on, and personal data stays limited to a single account.
 
 If the option "Unique" is activated in the system administration, no two accounts with the same email address are created. System administrators find the option in the section "User email address" under:<br>
-`Administration > Core functions > E-mail`, segment "Settings", see [Email Settings](../administration/E-Mail_Settings.md#email_address).
+`Administration > Core configuration > E-mail`, segment "Settings", see [Email Settings](../administration/E-Mail_Settings.md#email_address).
 
 !!! tip "Two accounts of the same person"
     If two accounts of the same person exist nevertheless, decide which account is continued. Download the certificates of the second account in the "Certificates" tab with "Download certificate" and record them in the continued account with "Upload certificate". Then set the second account to inactive in the "Account" tab.

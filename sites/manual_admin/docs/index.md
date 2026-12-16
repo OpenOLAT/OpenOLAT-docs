@@ -91,7 +91,7 @@ These functions have to be activated or configured in the system administration 
 
 [Landing pages: rules by role](administration/Landing_pages.md#role_based){ .oo-mh-new__title }
 
-`Administration > Core functions > Landing pages`
+`Administration > Core configuration > Landing pages`
 
 [Release Notes: Administrative / Technical](../release_notes/Release_notes_21.1.md#administrative-technical){ .oo-mh-new__rn }
 
@@ -146,15 +146,15 @@ The full checklist after the update, with further items on the REST API, user pr
 
 <div class="grid cards" markdown>
 
--   :fontawesome-solid-sliders:{ .lg .middle } __System and Core functions__
+-   :fontawesome-solid-sliders:{ .lg .middle } __System and Core configuration__
 
     ---
 
-    Here you define how the whole instance behaves and how it presents itself: the basics, the Core functions and the Customizing of your OpenOlat.
+    Here you define how the whole instance behaves and how it presents itself: the basics, the Core configuration and the Customizing of your OpenOlat.
 
     [:octicons-arrow-right-24: System](administration/System.md)
 
-    [:octicons-arrow-right-24: Core functions](administration/Core_functions/index.md)
+    [:octicons-arrow-right-24: Core configuration](administration/Core_functions/index.md)
 
     [:octicons-arrow-right-24: Landing pages](administration/Landing_pages.md)
 

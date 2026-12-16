@@ -5,7 +5,7 @@
 If people are to pay for a course, a group or an implementation in the Course Planner, system administrators set up a payment module for it. You find the payment modules in the system administration under:<br>
 `Administration > Payment modules`
 
-Two payment modules are available: Invoice and PayPal. You define the VAT information once for both. In offers, the offer types "Invoice" and "PayPal Checkout" are available if they are selected in the [Access control](../Core_functions/index.md#access_control) of the core functions under "Available offer types".
+Two payment modules are available: Invoice and PayPal. You define the VAT information once for both. In offers, the offer types "Invoice" and "PayPal Checkout" are available if they are selected in the [Access control](../Core_functions/index.md#access_control) of the Core configuration under "Available offer types".
 
 You set up the credit points that participants receive for passed courses in the e-Assessment menu, see [e-Assessment Administration: Credit points](../e-Assessment_Credit_Points.md).
 

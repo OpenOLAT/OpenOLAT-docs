@@ -7,7 +7,7 @@ OpenOlat itself does not create invoices. Accordingly, reminders can neither be 
 You find the payment module in the system administration under:<br>
 `Administration > Payment modules > Invoice`
 
-The invoice is switched on in the [Access control](Core_functions/index.md#access_control) of the core functions: if the offer type "Invoice" is selected there under "Available offer types", it is available in the offers of implementations. The menu item "Invoice" has two tabs: in the tab [Configuration](#tab_configuration) you define the cancellation conditions with which new offers start. In the tab [Cost centers](#tab_cost_centers) you manage the cost centers that are assigned to the offers.
+The invoice is switched on in the [Access control](Core_functions/index.md#access_control) of the Core configuration: if the offer type "Invoice" is selected there under "Available offer types", it is available in the offers of implementations. The menu item "Invoice" has two tabs: in the tab [Configuration](#tab_configuration) you define the cancellation conditions with which new offers start. In the tab [Cost centers](#tab_cost_centers) you manage the cost centers that are assigned to the offers.
 
 ---
 
@@ -90,7 +90,7 @@ If the [customer number](Modules_Organisations.md#customer_number) is switched o
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Core functions: Overview >](Core_functions/index.md)<br>
+[Core configuration: Overview >](Core_functions/index.md)<br>
 [Cancellation >](../../manual_user/basic_concepts/Offer_Concepts/Offer_Cancellation.md)<br>
 [Payment modules: Overview >](Payment_modules/index.md)<br>
 [Reports: Booking orders >](../../manual_user/area_modules/Reports_BookingOrders.md)<br>

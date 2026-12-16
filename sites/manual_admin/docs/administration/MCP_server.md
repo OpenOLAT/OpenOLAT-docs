@@ -250,7 +250,7 @@ In the tab "MCP" of their settings, persons with MCP access see the note "Fair u
 [Module Events and absences >](Modules_Events_and_Absences.md)<br>
 [Module Projects >](Modules_Projects.md)<br>
 [Customizing: Sites >](Customizing_Sites.md)<br>
-[Core functions: Overview >](Core_functions/index.md)
+[Core configuration: Overview >](Core_functions/index.md)
 
 **Further reading**<br>
 [External tools: AI module >](External_Tools_AI.md)

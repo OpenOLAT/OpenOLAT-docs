@@ -30,7 +30,7 @@ The calendar function is available in various places:
 !!! info "Important"
 
     If you cannot find a calendar in the list of your user tools, system administrators have switched it off in the system administration:<br>
-    `Administration > Core functions > Calendar`
+    `Administration > Core configuration > Calendar`
 
 
 [To the top of the page ^](#calendar)
@@ -257,7 +257,7 @@ Other systems, for example PerformX, can write appointments into OpenOlat calend
 [Toolbar >](../learningresources/Course_Settings_Toolbar.md)<br>
 [Group Administration >](../groups/Group_Administration/index.md)<br>
 [Course Element "Calendar" >](../learningresources/Course_Element_Calendar.md)<br>
-[Core functions: Overview >](../../manual_admin/administration/Core_functions/index.md)
+[Core configuration: Overview >](../../manual_admin/administration/Core_functions/index.md)
 
 **youtube**<br>
 [Course calendar](<https://www.youtube.com/embed/tfx6UCYw8t8>)

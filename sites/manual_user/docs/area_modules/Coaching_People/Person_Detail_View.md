@@ -62,7 +62,7 @@ Here you see when and via which offer the person booked a course or an implement
 Depending on the configuration, switches appear above the list. The first one, "Booking orders", shows the list of booking orders; in addition:
 
 * "Pending memberships" shows the memberships of the person that are waiting for a confirmation, see [Coaching - Pending memberships: A single person](../Coaching_Pending_Memberships.md#pending_memberships_person). The switch appears if you additionally hold the right "Pending course booking orders" and the Course Planner module and the offer type "Invoice" are switched on.
-* "Pre-orders" shows the pre-orders of the person: bookings entered before the person had an account, which OpenOlat carries out as soon as they log in via Shibboleth or the self-registration. The switch appears if system administrators have switched on the offer type "Automatic booking" in the [Core functions under Access control](../../../manual_admin/administration/Core_functions/index.md#access_control).
+* "Pre-orders" shows the pre-orders of the person: bookings entered before the person had an account, which OpenOlat carries out as soon as they log in via Shibboleth or the self-registration. The switch appears if system administrators have switched on the offer type "Automatic booking" in the [Core configuration under Access control](../../../manual_admin/administration/Core_functions/index.md#access_control).
 
 Course planners, administrators, principals and product owners also see the bookings of a person under `Course Planner > People`, restricted to the products they manage, see [Course Planner: People](../Course_Planner_People.md#tab_bookings).
 
@@ -72,7 +72,7 @@ Here you see in which groups the person is a member. The prerequisite is the rig
 
 ### Calendar [:octicons-tag-16:{ title="from Release 15.3 (OO-4683)" }](https://track.frentix.com/issue/OO-4683){:target="_blank"} {: #tab_calendar}
 
-Here you see at a glance when the person is scheduled. The calendar combines their personal calendar, the course calendars of the courses in which they are a participant, and the calendars of their groups with the tool Calendar. Which of these appear depends on which calendars system administrators have switched on in the [Core functions](../../../manual_admin/administration/Core_functions/index.md#calendar_administration). An event from the event and absence management only appears if it is linked to a course and the course synchronises its events with the course calendar. The prerequisite for the tab is the right "View course calendar".
+Here you see at a glance when the person is scheduled. The calendar combines their personal calendar, the course calendars of the courses in which they are a participant, and the calendars of their groups with the tool Calendar. Which of these appear depends on which calendars system administrators have switched on in the [Core configuration](../../../manual_admin/administration/Core_functions/index.md#calendar_administration). An event from the event and absence management only appears if it is linked to a course and the course synchronises its events with the course calendar. The prerequisite for the tab is the right "View course calendar".
 
 !!! tip "Why is a course missing in the calendar?"
 
@@ -128,7 +128,7 @@ Open a person and switch to "Educational products". The list shows the implement
 [Module Organisations >](../../../manual_admin/administration/Modules_Organisations.md)<br>
 [Offer types >](../../learningresources/Offer_Types.md)<br>
 [Module Catalog >](../../../manual_admin/administration/Modules_Catalog_2.0.md)<br>
-[Core functions: Overview >](../../../manual_admin/administration/Core_functions/index.md)<br>
+[Core configuration: Overview >](../../../manual_admin/administration/Core_functions/index.md)<br>
 [Coaching: Educational products >](../Coaching_Educational_Products.md)<br>
 [Course Planner: People >](../Course_Planner_People.md)
 

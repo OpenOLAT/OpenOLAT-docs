@@ -65,13 +65,13 @@ A detailed description of all tools is available on the page [User tools](Person
 
 ## Available tools {: #available_tools}
 
-System administrators decide which tools are offered to you at all. In the system administration they release under `Administration > Core functions > User tools` the tools that are available, and in the preset they define which of them appear in the main navigation by default. Your personal menu can therefore contain more or fewer entries than are listed on this page.
+System administrators decide which tools are offered to you at all. In the system administration they release under `Administration > Core configuration > User tools` the tools that are available, and in the preset they define which of them appear in the main navigation by default. Your personal menu can therefore contain more or fewer entries than are listed on this page.
 
 Accounts with the role Invitee only see Help, Subscriptions and Password in the personal menu as long as no further role is assigned to them.
 
 The sites of the top navigation bar, for example Courses, Groups or Catalog, do not belong to the personal menu. Whether you see a site is decided by system administrators in the system administration: the module must be active, the site must be activated and your role must be permitted. You cannot switch it on yourself. If a site is missing, first check the "More" menu on the right edge of the top navigation bar. The page [Sites and modules](../area_modules/index.md#conditions) describes what decides about a site.
 
-[Core functions: User tools (Administration manual) >](../../manual_admin/administration/Core_functions/index.md#personal_tools)
+[Core configuration: User tools (Administration manual) >](../../manual_admin/administration/Core_functions/index.md#personal_tools)
 
 
 ## Move tools to the main navigation [:octicons-tag-16:{ title="from Release 10.0 (OO-988)" }](https://track.frentix.com/issue/OO-988) {: #move_tools}

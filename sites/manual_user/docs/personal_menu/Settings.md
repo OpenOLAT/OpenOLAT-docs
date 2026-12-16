@@ -46,7 +46,7 @@ Under "Language" you select the language in which OpenOlat shows you the interfa
 
 Under "E-mail notification" you set how often at most you receive an e-mail with the news from your subscriptions. You can choose between: "Never", "Every two hours", "Every four hours", "Every twelve hours", "Daily", "Weekly" and "Monthly". If you make no choice, "Daily" applies. Depending on the configuration of your OpenOlat instance, fewer intervals are available, or the field does not appear at all.<br>
 The chosen frequency is an upper limit: OpenOlat only sends you an e-mail if there is something new in your subscriptions. With "Never" you no longer receive notifications by e-mail. This applies regardless of the schedule of the instance. The news is not lost: your subscriptions remain, and you can see the news yourself at any time under `Personal menu > Subscriptions > Tab "News"` or via the bell icon in the respective course element. More about this: [Subscriptions](Subscriptions.md#view_notifications)<br>
-The e-mail does not arrive exactly when your interval expires. OpenOlat sends notifications only at fixed times that apply to the whole instance, by default every two hours. At each of these times, OpenOlat checks whether the selected time has passed since your last e-mail and whether there is news in your subscriptions since then. Only if both are true do you receive an e-mail. An example: you have selected "Daily", and your last e-mail arrived at 8:10 a.m. The next e-mail arrives 24 hours later at the earliest, with the first sending after that. More about this: [Core functions: Notifications](../../manual_admin/administration/Core_functions/index.md#notifications)<br>
+The e-mail does not arrive exactly when your interval expires. OpenOlat sends notifications only at fixed times that apply to the whole instance, by default every two hours. At each of these times, OpenOlat checks whether the selected time has passed since your last e-mail and whether there is news in your subscriptions since then. Only if both are true do you receive an e-mail. An example: you have selected "Daily", and your last e-mail arrived at 8:10 a.m. The next e-mail arrives 24 hours later at the earliest, with the first sending after that. More about this: [Core configuration: Notifications](../../manual_admin/administration/Core_functions/index.md#notifications)<br>
 ![Users can suppress the e-mail with «Never», even though the sending is set up for the whole instance](assets/notifications_delivery_v1_en.svg){ class="shadow lightbox" title="Who decides whether a notification arrives? · 2026.11.12" }
 
 !!! info "Contact"
@@ -304,7 +304,7 @@ System administrators set the default for everyone in the AI module with the swi
 
 **Mentioned on this page**<br>
 [User tools: Subscriptions >](Subscriptions.md)<br>
-[Core functions: Overview >](../../manual_admin/administration/Core_functions/index.md)<br>
+[Core configuration: Overview >](../../manual_admin/administration/Core_functions/index.md)<br>
 [Email Settings >](../../manual_admin/administration/E-Mail_Settings.md)<br>
 [User tools: E-Mail >](E-Mail.md)<br>
 [User tools: File Hub >](File_Hub.md)<br>

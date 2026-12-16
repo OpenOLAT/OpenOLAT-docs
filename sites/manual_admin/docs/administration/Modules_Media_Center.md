@@ -8,7 +8,7 @@ System administrators configure the Media Center in the System Administration un
 ![All settings of the Media Center module on one page, Licenses, Taxonomy and Shares, opened via the highlighted entries Modules and Media Center in the menu of the System Administration](assets/modules_media_center_admin_v2_en.png){ class="shadow lightbox" title="Modules menu of the System Administration · 2026.12.07" }
 
 This module does not define the quota (storage space) of the Media Center itself. You set the quota in the System Administration under:<br>
-`Administration > Core functions > Files and folders > Tab "Quotas"`
+`Administration > Core configuration > Files and folders > Tab "Quotas"`
 
 See also [Files and folders](Files_and_Folders.md#files_and_folders_quotas).<br>
 [To the top of the page ^](#module_media_center)
@@ -24,7 +24,7 @@ Controls | Licence requirement, taxonomies and shares of the media in the [Media
 
 ## Licenses {: #licences}
 
-If every new medium in the Media Center must carry licence information, make the licence a mandatory field here. To do so, activate the checkbox "Force license check on new media". It takes effect when the Media Center is selected under "Activate licenses in" in the System Administration under `Administration > Core functions > Licenses`.
+If every new medium in the Media Center must carry licence information, make the licence a mandatory field here. To do so, activate the checkbox "Force license check on new media". It takes effect when the Media Center is selected under "Activate licenses in" in the System Administration under `Administration > Core configuration > Licenses`.
 
 [More on the usage of licences >](Licenses.md)<br>
 [To the top of the page ^](#module_media_center)

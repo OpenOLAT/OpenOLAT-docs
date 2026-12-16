@@ -56,7 +56,7 @@ If you are looking for a menu item, the overview tells you in one sentence what 
 
 **Further reading**<br>
 [Introduction for administrators: Modules >](../../admin_path/module.md)<br>
-[Core functions: Overview >](../Core_functions/index.md)<br>
+[Core configuration: Overview >](../Core_functions/index.md)<br>
 [Sites and modules >](../../../manual_user/area_modules/index.md)
 
 [To the top of the page ^](#modules)

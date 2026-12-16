@@ -19,7 +19,7 @@ description: Operation and appearance. Before you start, you clarify who operate
 
 <p class="oo-mh-sub">Operation and appearance</p>
 
-Before you start, you clarify who operates the installation, your organisation itself or a provider such as frentix, and how it should look. The core functions define the basic features, the landing page the first screen after login, and customizing the system layout, logo and footer line.
+Before you start, you clarify who operates the installation, your organisation itself or a provider such as frentix, and how it should look. The Core configuration defines the basic features, the landing page the first screen after login, and customizing the system layout, logo and footer line.
 
 ## Terms of this station {: #terms}
 
@@ -113,7 +113,7 @@ The page a person sees after signing in.
 
 [System](../administration/System.md)
 
-After the installation, the settings are in the system administration under:<br>`Administration > Core functions`<br>`Administration > Customizing`
+After the installation, the settings are in the system administration under:<br>`Administration > Core configuration`<br>`Administration > Customizing`
 
 Your customer advisor at frentix supports you with the setup through support and coaching.
 
@@ -133,7 +133,7 @@ The installation is running. Now the things that did not matter at the start pay
 
 **Mentioned on this page**<br>
 [System >](../administration/System.md)<br>
-[Core functions: Overview >](../administration/Core_functions/index.md)<br>
+[Core configuration: Overview >](../administration/Core_functions/index.md)<br>
 [Customizing: Overview >](../administration/Customizing/index.md)<br>
 [Landing pages >](../administration/Landing_pages.md)<br>
 [Files and folders >](../administration/Files_and_Folders.md)<br>

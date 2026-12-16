@@ -6,7 +6,7 @@
 Other systems such as a student administration, an external course administration or an external learning group administration exchange their data with OpenOlat via the REST API. The REST API is a programming interface following the Representational State Transfer architectural style. Through it, these systems manage users and learning groups, import courses, assemble catalogs or create many objects at once, without anyone carrying out these steps in the user interface.
 
 You switch the REST API on and off in the system administration with the "Access REST API" switch, under:<br>
-`Administration > Core functions > REST API`
+`Administration > Core configuration > REST API`
 
 The REST API page is available to system administrators. It has two tabs:
 
@@ -39,7 +39,7 @@ API keys are generated in the user management, with the "Add API-Key" button in 
 `User management > "Account of the person" > Tab "Authentications"`
 
 To also allow users to generate a key themselves, activate the "Generation of API Key by user" option in the system administration (disabled by default):<br>
-`Administration > Core functions > REST API > "Configuration" tab`
+`Administration > Core configuration > REST API > "Configuration" tab`
 
 The users then generate their key themselves under:<br>
 `Personal menu > Password`
@@ -54,7 +54,7 @@ The users then generate their key themselves under:<br>
 When the REST API is enabled, it can in principle be used by all users with an authenticated session. Often, however, access should be restricted to specific users.
 
 You define who may use the REST API in the system administration with the "API access" selection, under:<br>
-`Administration > Core functions > REST API > "Configuration" tab`
+`Administration > Core configuration > REST API > "Configuration" tab`
 
 * **for all users**: access is open to all authenticated users.
 * **only for user with API key**: access is restricted to users who have an API key.
@@ -112,7 +112,7 @@ If you build an external portal with a single sign-on process of your own, your 
 A single third-party system can send thousands of calls per minute or many calls at the same time to the REST API, for example when a synchronisation gets out of control. This load reaches the database and slows down the user interface for everyone working in OpenOlat. The request limit restricts the calls and so protects the user interface from the load of a third-party system. Third-party systems with an account of their own keep working in the meantime.
 
 You find the settings in the system administration in the "Request limit (rate limiting)" section, under:<br>
-`Administration > Core functions > REST API > "Configuration" tab`
+`Administration > Core configuration > REST API > "Configuration" tab`
 
 The section appears as soon as the "Access REST API" switch is set to "On". It is available to system administrators.
 
@@ -208,7 +208,7 @@ If the [request limit](#rate-limit) rejects a third-party system with the status
 ### Evaluate entries {: #audit_log_evaluation}
 
 You find the table of the audit log in the system administration under:<br>
-`Administration > Core functions > REST API > "Audit log" tab`
+`Administration > Core configuration > REST API > "Audit log" tab`
 
 The newest entries are at the top. The following options are available for the evaluation:
 
@@ -254,7 +254,7 @@ For an entry of the channel "MCP", the method is always POST and the path is the
 ### Settings {: #audit_log_settings}
 
 You define what the audit log records and for how long in the system administration, under:<br>
-`Administration > Core functions > REST API > "Configuration" tab`
+`Administration > Core configuration > REST API > "Configuration" tab`
 
 The "Audit log" section appears as soon as the "Access REST API" switch is set to "On". You apply your changes with "Save" at the end of the page. The defaults of these settings can also be set in the server configuration.
 
@@ -324,7 +324,7 @@ The example creates a user and adds the user to a learning group as a participan
 Whoever connects a third-party system to OpenOlat finds all endpoints of the REST API in its documentation. The documentation is based on the OpenAPI specification (formerly Swagger Specification), a description format for REST interfaces. It describes the available endpoints, the operations on each endpoint with parameters, input and output, as well as the objects used by the REST API.
 
 The links to the documentation are under "Documentation OpenAPI 3.0" as soon as the REST API is switched on, in the system administration under:<br>
-`Administration > Core functions > REST API > "Configuration" tab`
+`Administration > Core configuration > REST API > "Configuration" tab`
 
 Two links are available there:
 
@@ -340,7 +340,7 @@ In the SwaggerUI, you choose a server prefix and execute the listed requests wit
 ## Externally managed objects {: #managed}
 
 Courses, groups and further objects can be created via the REST API. Such externally created objects are called "managed", because an external system is the leading system for their data. You switch this functionality on and off in the system administration per object type in the "Managed objects" section, under:<br>
-`Administration > Core functions > REST API > "Configuration" tab`
+`Administration > Core configuration > REST API > "Configuration" tab`
 
 A switch exists there for "Managed groups", "Managed learning resources", "Managed assessment modes", "Managed events", "Managed products", "Managed calendars", "Managed user to user relations", "Managed certificates" and "Managed user portrait".
 

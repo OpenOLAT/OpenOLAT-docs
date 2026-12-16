@@ -26,7 +26,7 @@ With "Delete permanently" you remove entries from the trash immediately, in the 
 
 ## How long deleted files stay in the trash {: #retention}
 
-In the trash, a note above the list states after how many days OpenOlat permanently deletes the files and folders. After that, they can no longer be restored. System administrators define the number of days in the system administration: `Administration > Core functions > Files and folders`, see [Files and folders](../../../manual_admin/administration/Files_and_Folders.md#files_and_folders_configuration_trash). The default is 30 days. If the note is missing, OpenOlat does not delete the entries in the trash automatically.
+In the trash, a note above the list states after how many days OpenOlat permanently deletes the files and folders. After that, they can no longer be restored. System administrators define the number of days in the system administration: `Administration > Core configuration > Files and folders`, see [Files and folders](../../../manual_admin/administration/Files_and_Folders.md#files_and_folders_configuration_trash). The default is 30 days. If the note is missing, OpenOlat does not delete the entries in the trash automatically.
 
 
 ## Further information {: #further_information}

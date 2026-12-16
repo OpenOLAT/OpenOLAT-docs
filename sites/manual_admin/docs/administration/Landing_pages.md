@@ -1,7 +1,7 @@
 # Landing pages {: #landing_pages}
 
 After login, OpenOlat opens a landing page for every person. With rules, system administrators define which landing page that is for which users, so that every person starts where they work. You find the setting in the system administration under:<br>
-`Administration > Core functions > Landing pages`
+`Administration > Core configuration > Landing pages`
 
 You narrow down the users by role, by a user attribute or by both, and then assign them the appropriate landing page via the columns "Landing page" and "Selection". You can create as many rules as necessary. OpenOlat always applies the first matching rule. The rules are independent of each other and do not all have to match; only the order decides.
 
@@ -67,7 +67,7 @@ As long as your organisation has not saved any rules of its own, OpenOlat uses f
 
 A rule can also lead deeper than the entry page of an area. With `/CoachSite/0/Courses/0` instead of `/CoachSite/0`, the course list in Coaching opens directly, without the entry page with its navigation and widgets. In the same way, a specific tab of a list can be entered as the target, for the course list in Coaching for example with `/CoachSite/0/Courses/0/owner/0/All/0`. The part `owner` stands for the scope "Courses" of the [course list in Coaching](../../manual_user/area_modules/Coaching_Courses.md). It also covers courses a person only coaches. The tabs in the link are called `All` for "All", `Bookmarks` for "Favorites", `Relevant` for "Relevant", `Published` for "Published", `AccessForCoach` for "Access for coach" and `Finished` for "Finished". Without a tab, the course list in Coaching opens the tab "Relevant". The image shows such targets in an example, not the recommended configuration:
 
-![Five rules with the column Landing page marked; positions 3 and 5 end with owner/0/All/0 and open the course list in Coaching in the tab All](assets/admin_landing_pages_rules_v2_en.png){ class="shadow lightbox" title="Example on the page Landing pages in the Core functions · 2026.12.10" }
+![Five rules with the column Landing page marked; positions 3 and 5 end with owner/0/All/0 and open the course list in Coaching in the tab All](assets/admin_landing_pages_rules_v2_en.png){ class="shadow lightbox" title="Example on the page Landing pages in the Core configuration · 2026.12.10" }
 
 !!! info "Multiple roles: the first matching rule decides"
 
@@ -102,7 +102,7 @@ Persons who log in via a link, e.g. from an e-mail, land at the target of this l
 [Personal Configuration: Settings >](../../manual_user/personal_menu/Settings.md)
 
 **Further reading**<br>
-[Core functions: Overview >](../administration/Core_functions/index.md)<br>
+[Core configuration: Overview >](../administration/Core_functions/index.md)<br>
 [Customizing: Overview >](../administration/Customizing/index.md)<br>
 [Roles and Rights: Which roles are available? >](../../manual_user/basic_concepts/Roles/index.md)<br>
 [Coaching - Courses >](../../manual_user/area_modules/Coaching_Courses.md)

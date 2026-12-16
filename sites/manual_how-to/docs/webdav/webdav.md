@@ -110,11 +110,11 @@ your computer containing the following sub-directories:
 
   *  **coursefolders**: storage folders and course elements "Folder" of all courses you own or are a member of. Only its owners see the storage folder of a course. All other members find the course elements "Folder" of the course here.
 
-    * `_other`: This folder only appears if system administrators have switched on the option "Group courses by semester terms" or "Group courses by CPL elements" in the system administration: `Administration > Core functions > WebDAV`. Semester terms are the [time periods](../../manual_admin/administration/Modules_Time_Period.md) a course can carry as its execution period. CPL elements are the elements of the [Course Planner](../../manual_user/area_modules/Course_Planner/index.md). In this folder all courses which are not assigned to a semester term or to a CPL element can be found.
+    * `_other`: This folder only appears if system administrators have switched on the option "Group courses by semester terms" or "Group courses by CPL elements" in the system administration: `Administration > Core configuration > WebDAV`. Semester terms are the [time periods](../../manual_admin/administration/Modules_Time_Period.md) a course can carry as its execution period. CPL elements are the elements of the [Course Planner](../../manual_user/area_modules/Course_Planner/index.md). In this folder all courses which are not assigned to a semester term or to a CPL element can be found.
 
     * `_finished`: This folder only appears if neither of these two options is switched on. In this folder you find all courses with the status "Finished", whether a person set the status or the [course life cycle](../../manual_admin/administration/Automatic_Course_Lifecycle.md) did. These are the courses that appear in the menu Courses in the tab "Finished".
 
-    ![Marked option Group courses by semester terms, here switched off](assets/webdav_group_courses_by_semester_terms_v1_en.png){ class="shadow lightbox" title="Page WebDAV access in the Core functions" }
+    ![Marked option Group courses by semester terms, here switched off](assets/webdav_group_courses_by_semester_terms_v1_en.png){ class="shadow lightbox" title="Page WebDAV access in the Core configuration" }
 
   *  **groupfolders**: all groups you are enrolled in and whose folders you have access to.
   *  **home**: your Personal files with the sub-folders "private" and "public". Other persons see the content of "public" read-only on your visiting card under "Folder".

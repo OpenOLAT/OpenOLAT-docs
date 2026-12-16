@@ -191,7 +191,7 @@ You find the tab in the system administration under:<br>
 When a person books an offer with invoice, they select a billing address of their organisation instead of entering the address themselves. You store these billing addresses here for each organisation with "Create". The form opens in the "Edit billing address" dialog, also when you create a new address. The person can choose from the active billing addresses of the organisations in which they are a user.
 
 The tab only appears if the offer type "Invoice" is enabled. You select it in the system administration under "Available offer types":<br>
-`Administration > Core functions > Access control`, see [Core functions](Core_functions/index.md).
+`Administration > Core configuration > Access control`, see [Core configuration](Core_functions/index.md).
 
 A billing address consists of the fields "Identifier", "Name / Company", "Addition / Department", "Address line 1" to "Address line 4", "P.O. box", "Region", "ZIP", "City" and "Country". Mandatory fields are "Identifier", "Name / Company", "Address line 1", "City" and "Country".
 
@@ -283,7 +283,7 @@ Unlike self-registration, an organisation without an active mapping restricts no
 [Coaching - Pending memberships >](../../manual_user/area_modules/Coaching_Pending_Memberships.md)<br>
 [e-Assessment Administration: Credit points >](e-Assessment_Credit_Points.md)<br>
 [Roles and Rights: Assign roles >](../../manual_user/basic_concepts/Assign_Roles.md)<br>
-[Core functions: Overview >](Core_functions/index.md)<br>
+[Core configuration: Overview >](Core_functions/index.md)<br>
 [User tools: Booking orders >](../../manual_user/personal_menu/Bookings.md)<br>
 [Self-registration >](Login_Self-Registration.md)<br>
 [Cloud login >](Login_Cloud_Login.md)<br>

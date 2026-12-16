@@ -135,7 +135,7 @@ A programming interface following the REST pattern.
 
 [External tools: overview](../administration/External_Tools_-_Administration/index.md)
 
-After the installation, the settings are in the system administration under:<br>`Administration > e-Assessment > Assessment management`<br>`Administration > External tools`<br>`Administration > Core functions > REST API`
+After the installation, the settings are in the system administration under:<br>`Administration > e-Assessment > Assessment management`<br>`Administration > External tools`<br>`Administration > Core configuration > REST API`
 
 Your customer advisor at frentix supports you with the setup through support and coaching.
 
@@ -168,7 +168,7 @@ The installation is running. Now the things that did not matter at the start pay
 
 **Further reading**<br>
 [e-Assessment Administration: Overview >](../administration/e-Assessment_Administration/index.md)<br>
-[Life cycles: Overview >](../administration/Life_cycles_-_Administration/index.md)<br>
+[Lifecycles: Overview >](../administration/Life_cycles_-_Administration/index.md)<br>
 [Reports: Overview >](../administration/Reports.md)<br>
 [Glossary >](../../reference_glossary/glossary.md)
 

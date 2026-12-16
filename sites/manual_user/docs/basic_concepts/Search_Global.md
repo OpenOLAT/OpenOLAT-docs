@@ -25,14 +25,14 @@ OpenOlat does not add personal data such as profiles, visiting cards or personal
 
     For a change, contact your organisation.
 
-The magnifying glass icon appears when the search is switched on for your OpenOlat instance. The search is switched on in the server configuration of OpenOlat; a change only takes effect after the next restart. System administrators define how OpenOlat builds the search index in the system administration: `Administration > Core functions > Full-text search`, see [Core functions: Overview](../../manual_admin/administration/Core_functions/index.md).
+The magnifying glass icon appears when the search is switched on for your OpenOlat instance. The search is switched on in the server configuration of OpenOlat; a change only takes effect after the next restart. System administrators define how OpenOlat builds the search index in the system administration: `Administration > Core configuration > Full-text search`, see [Core configuration: Overview](../../manual_admin/administration/Core_functions/index.md).
 
 
 ## Further information {: #further_information}
 
 [General information on the search >](Search_General/index.md)<br>
 [Access configuration >](../learningresources/Access_configuration.md)<br>
-[Core functions: Overview >](../../manual_admin/administration/Core_functions/index.md)<br>
+[Core configuration: Overview >](../../manual_admin/administration/Core_functions/index.md)<br>
 [Local search >](Search_Local.md)<br>
 [Search other users >](Search_Person.md)<br>
 [Search in a course >](Search_in_Course.md)<br>

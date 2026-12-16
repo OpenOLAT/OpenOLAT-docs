@@ -134,7 +134,7 @@ The switch can only be operated as long as "Enable feature" is switched on. For 
 A changed default only applies to persons without a stored choice. A person stores a choice by clicking "Always allow" in the dialog "AI correction" or by selecting "On" or "Off" in the personal settings; "Allow once" and "Not now" only apply to the current quiz. You cannot set a choice for a person, but you can delete stored choices in two places. After that the default applies, and the dialog "AI correction" asks again. The two places:
 
 * for one person in the user management in the tab "GUI preferences" of their user account, see [Manage user settings](../usermanagement/Configure_User.md),
-* for all persons in the system administration under `Administration > Core configuration > GUI preferences`, with "Reset" in the row of the class `org.olat.core.commons.services.ai.AiUserPreferenceService`, see [Core functions](Core_functions/index.md).
+* for all persons in the system administration under `Administration > Core configuration > GUI preferences`, with "Reset" in the row of the class `org.olat.core.commons.services.ai.AiUserPreferenceService`, see [Core configuration](Core_functions/index.md).
 
 
 ### Limits per feature [:octicons-tag-16:{ title="from Release 21.0.2 (OO-9677)" }](https://track.frentix.com/issue/OO-9677){:target="_blank"} {: #ai_function_limits}
@@ -252,7 +252,7 @@ Without a preset, the "Default for users" is switched on for both features. An e
 [AI features: Application map >](../../manual_user/area_modules/AI_Features_Map.md)<br>
 [Personal Configuration: Settings >](../../manual_user/personal_menu/Settings.md)<br>
 [Manage user settings >](../usermanagement/Configure_User.md)<br>
-[Core functions: Overview >](Core_functions/index.md)
+[Core configuration: Overview >](Core_functions/index.md)
 
 **Further reading**<br>
 [How do I give learners AI feedback on free-text answers in a quiz? >](../../manual_how-to/ai_essay/ai_essay.md)<br>
