@@ -17,7 +17,7 @@ In a course, you open the info page via the link "Info page" in the toolbar, in 
 
 The info page separates two questions into two columns. The left column shows what it is about: header, facts, sections, license and rating. The right column shows what concerns you and what you can do next: cover image, "Get started", "My course" or "My educational product" and events.
 
-The table shows what the info page consists of, from top to bottom. The column "In the image" tells you whether the element can be seen in the image above. The paths refer to the settings of the learning resource: `Course > Administration > Settings`. "Course only" means that other learning resources do not have this setting. An element only appears if it has content.
+The table shows what the info page consists of, from top to bottom. The column "In the image" tells you whether the element can be seen in the first image on this page. The paths refer to the settings of the learning resource: `Course > Administration > Settings`. "Course only" means that other learning resources do not have this setting. An element only appears if it has content.
 
 | Element | In the image | Set as author under | Only with administration |
 |---|---|---|---|
@@ -26,7 +26,7 @@ The table shows what the info page consists of, from top to bottom. The column "
 | Type | yes | automatic | no |
 | Title | yes | Tab "Metadata" | no |
 | Set bookmark | yes | automatic | no |
-| [Share](../../basic_concepts/Navigation.md#share): shares the link to the info page, from the catalog and for an implementation the link to the offer [:octicons-tag-16:{ title="from Release 21.1 (OO-9693)" }](https://track.frentix.com/issue/OO-9693){:target="_blank"} | yes | automatic | no |
+| [Share](../../basic_concepts/Navigation.md#share): shares the link to the info page; in the catalog and for an implementation it shares the link to the offer [:octicons-tag-16:{ title="from Release 21.1 (OO-9693)" }](https://track.frentix.com/issue/OO-9693){:target="_blank"} | yes | automatic | no |
 | [Download as PDF](Download_PDF.md) | yes | automatic | PDF Generator |
 | Teaser | yes | Tab "Info" | no |
 | Implementation format | yes | course only: Tab "Metadata" | no |
@@ -35,7 +35,7 @@ The table shows what the info page consists of, from top to bottom. The column "
 | Cover image or teaser movie | yes | Tab "Info" | no |
 | [Get started](Get_Started.md) with booking or opening [:octicons-tag-16:{ title="from Release 20.2 (OO-9042)" }](https://track.frentix.com/issue/OO-9042){:target="_blank"} | yes | automatic, offers under Tab "Share" | no |
 | [My educational product](My_Educational_Product.md) with [Cancel booking](My_Educational_Product.md#cancel_booking) | no | implementation only: automatic for participants if the offer allows cancellation | no |
-| [My course](My_Course.md): progress, status, score, grade, groups and [Leave course](My_Course.md#leave_course), for an implementation of type Single course "Cancel booking" | no | automatic for members; progress, status, score and grade course only | no |
+| [My course](My_Course.md): progress, status, score, grade, groups and [Leave course](My_Course.md#leave_course) | no | automatic for members; progress, status, score and grade course only | no |
 | Events | yes | course only: Tab "Info", "Display on info page" | Events / Absences |
 | **Facts** | | | |
 | Execution period | yes | course only: Tab "Execution" | no |
@@ -60,7 +60,7 @@ The table shows what the info page consists of, from top to bottom. The column "
 | Rating | yes | automatic | Rating |
 | Comments | yes | automatic | Comment |
 
-Some elements only appear once system administrators have switched on the corresponding module in the system administration. The button "Download as PDF" requires the [PDF Generator](../../../manual_admin/administration/External_Tools_-_Administration/index.md#pdf_generator). System administrators switch on rating and comments in the [Module Learning resource](../../../manual_admin/administration/Modules_Learning_Resource.md), licenses under [Licenses](../../../manual_admin/administration/Licenses.md), subjects in the [Module Taxonomy](../../../manual_admin/administration/Modules_Taxonomy.md). Events require the [Module Events / Absences](../../../manual_admin/administration/Modules_Events_and_Absences.md). System administrators set up credit points in the [e-Assessment Administration](../../../manual_admin/administration/e-Assessment_Credit_Points.md).
+Some elements only appear once system administrators have switched on the corresponding module in the system administration. System administrators switch on rating and comments in the [Module Learning resource](../../../manual_admin/administration/Modules_Learning_Resource.md), licenses under [Licenses](../../../manual_admin/administration/Licenses.md), subjects in the [Module Taxonomy](../../../manual_admin/administration/Modules_Taxonomy.md). Events require the [Module Events / Absences](../../../manual_admin/administration/Modules_Events_and_Absences.md). System administrators set up credit points in the [e-Assessment Administration](../../../manual_admin/administration/e-Assessment_Credit_Points.md).
 
 The info page does not show technical details such as the ID, the external link and the responsible persons. They are in the window "About this course", see [About this course: Open the window](../Technical_Information_on_Resources_and_Usage.md#open).
 
@@ -93,14 +93,12 @@ Each box has a page of its own:
 
 The header of the info page also contains the button [Download as PDF](Download_PDF.md). With it, you download the info page as a flyer in PDF format.
 
-You also leave again on the info page. Which way is yours depends on what you booked: you leave a course in the box "My course", you cancel the booking of an implementation in the box "My educational product". The right column shows one of the two boxes, with the button for leaving at its bottom:
+You also leave again on the info page. Which way is yours depends on what you booked. The right column shows one of the two boxes, with the button for leaving at its bottom:
 
 | Box | Button at the bottom of the box | If the button is missing |
 |---|---|---|
-| "My course" | "Leave course", for other learning resources for example "Leave wiki", see [Leave course](My_Course.md#leave_course). If you booked an implementation that is offered like a single course, "Cancel booking" or "Cancel booking for a fee" appears here, see [Cancel a single course](My_Educational_Product.md#cancel_booking_single_course). | If you booked the course as part of an implementation, open its info page: in the catalog or under `Courses > Educational products` via "Learn more". You see what you booked in your [Booking orders](../../personal_menu/Bookings.md). The other reasons are listed under [Leave course](My_Course.md#leave_course); if in doubt, ask your coaches. |
-| "My educational product" | "Cancel booking" or "Cancel booking for a fee", see [Cancel booking](My_Educational_Product.md#cancel_booking). | The box only exists if you can cancel. If it is missing, ask your coaches. |
-
-Whether "Leave course" appears is defined by the owners of the course. Whether "Cancel booking" appears is defined for an implementation by the course planners, product owners and element owners in the offer; these roles are described in [Roles and rights in the Course Planner](../../area_modules/Course_Planner/index.md#roles_rights).
+| "My course" | "Leave course", see [Leave course](My_Course.md#leave_course). If you booked an implementation that is offered like a single course, "Cancel booking" or "Cancel booking for a fee" appears here, see [Cancel a single course](My_Educational_Product.md#cancel_booking_single_course). | If you booked the course as part of an implementation, you cancel on the info page of the implementation, see [Open the info page of the implementation](My_Educational_Product.md#cancel_booking_open). You see what you booked in your [Booking orders](../../personal_menu/Bookings.md). The other reasons are listed under [Leave course](My_Course.md#leave_course); if in doubt, ask your coaches. |
+| "My educational product" | "Cancel booking" or "Cancel booking for a fee", see [Cancel booking](My_Educational_Product.md#cancel_booking). | The reasons are listed under [If the button is missing](My_Educational_Product.md#cancel_booking_missing). |
 
 [To the top of the page ^](#general_functions_info)
 
@@ -165,7 +163,6 @@ The details on usage, for example in which courses the learning resource is embe
 
 **Mentioned on this page**<br>
 [Navigation >](../../basic_concepts/Navigation.md)<br>
-[External Tools: Overview >](../../../manual_admin/administration/External_Tools_-_Administration/index.md)<br>
 [Module Learning resource >](../../../manual_admin/administration/Modules_Learning_Resource.md)<br>
 [Licenses >](../../../manual_admin/administration/Licenses.md)<br>
 [Module Taxonomy >](../../../manual_admin/administration/Modules_Taxonomy.md)<br>
@@ -174,8 +171,7 @@ The details on usage, for example in which courses the learning resource is embe
 [About this course: Technical information and usage >](../Technical_Information_on_Resources_and_Usage.md)<br>
 [Course Planner: Implementations >](../../area_modules/Course_Planner_Implementations/index.md)<br>
 [Module Course Planner >](../../../manual_admin/administration/Modules_Course_Planner.md)<br>
-[User tools: Booking orders >](../../personal_menu/Bookings.md)<br>
-[Course Planner: Overview >](../../area_modules/Course_Planner/index.md)
+[User tools: Booking orders >](../../personal_menu/Bookings.md)
 
 **Further reading**<br>
 [Info page: Get started >](Get_Started.md)<br>

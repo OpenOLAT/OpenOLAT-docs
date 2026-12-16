@@ -17,7 +17,7 @@ Sie rufen die Infoseite im Kurs über den Link "Infoseite" in der Toolbar auf, i
 
 Die Infoseite trennt zwei Fragen in zwei Spalten. Links steht, worum es geht: Kopf, Fakten, Abschnitte, Lizenz und Bewertung. Rechts steht, was Sie betrifft und was Sie als Nächstes tun können: Titelbild, "Los geht's", "Mein Kurs" oder "Mein Bildungsprodukt" und Termine.
 
-Die Tabelle zeigt, woraus die Infoseite besteht, von oben nach unten. Die Spalte "Im Bild" sagt, ob das Element im Bild oben zu sehen ist. Die Pfade beziehen sich auf die Einstellungen der Lernressource: `Kurs > Administration > Einstellungen`. "nur Kurs" heisst, dass andere Lernressourcen diese Einstellung nicht haben. Ein Element erscheint nur, wenn es einen Inhalt hat.
+Die Tabelle zeigt, woraus die Infoseite besteht, von oben nach unten. Die Spalte "Im Bild" sagt, ob das Element im ersten Bild dieser Seite zu sehen ist. Die Pfade beziehen sich auf die Einstellungen der Lernressource: `Kurs > Administration > Einstellungen`. "nur Kurs" heisst, dass andere Lernressourcen diese Einstellung nicht haben. Ein Element erscheint nur, wenn es einen Inhalt hat.
 
 | Element | Im Bild | Als Autor:in einstellen unter | Nur mit Administration |
 |---|---|---|---|
@@ -26,7 +26,7 @@ Die Tabelle zeigt, woraus die Infoseite besteht, von oben nach unten. Die Spalte
 | Typ | ja | automatisch | nein |
 | Titel | ja | Tab "Metadaten" | nein |
 | Bookmark setzen | ja | automatisch | nein |
-| [Teilen](../../basic_concepts/Navigation.de.md#share): teilt den Link auf die Infoseite, aus dem Katalog und bei einer Durchführung den Link auf das Angebot [:octicons-tag-16:{ title="ab Release 21.1 (OO-9693)" }](https://track.frentix.com/issue/OO-9693){:target="_blank"} | ja | automatisch | nein |
+| [Teilen](../../basic_concepts/Navigation.de.md#share): teilt den Link auf die Infoseite; im Katalog und bei einer Durchführung teilt es den Link auf das Angebot [:octicons-tag-16:{ title="ab Release 21.1 (OO-9693)" }](https://track.frentix.com/issue/OO-9693){:target="_blank"} | ja | automatisch | nein |
 | [Als PDF herunterladen](Download_PDF.de.md) | ja | automatisch | PDF Generator |
 | Teaser | ja | Tab "Info" | nein |
 | Durchführungsformat | ja | nur Kurs: Tab "Metadaten" | nein |
@@ -35,7 +35,7 @@ Die Tabelle zeigt, woraus die Infoseite besteht, von oben nach unten. Die Spalte
 | Titelbild oder Teaser-Film | ja | Tab "Info" | nein |
 | [Los geht's](Get_Started.de.md) mit Buchen oder Öffnen [:octicons-tag-16:{ title="ab Release 20.2 (OO-9042)" }](https://track.frentix.com/issue/OO-9042){:target="_blank"} | ja | automatisch, Angebote unter Tab "Freigabe" | nein |
 | [Mein Bildungsprodukt](My_Educational_Product.de.md) mit [Buchung stornieren](My_Educational_Product.de.md#cancel_booking) | nein | nur Durchführung: automatisch für Teilnehmende, wenn das Angebot die Stornierung erlaubt | nein |
-| [Mein Kurs](My_Course.de.md): Fortschritt, Status, Punkte, Note, Gruppen und [Kurs verlassen](My_Course.de.md#leave_course), bei einer Durchführung vom Typ Einzelkurs "Buchung stornieren" | nein | automatisch für Mitglieder; Fortschritt, Status, Punkte und Note nur Kurs | nein |
+| [Mein Kurs](My_Course.de.md): Fortschritt, Status, Punkte, Note, Gruppen und [Kurs verlassen](My_Course.de.md#leave_course) | nein | automatisch für Mitglieder; Fortschritt, Status, Punkte und Note nur Kurs | nein |
 | Termine | ja | nur Kurs: Tab "Info", "Auf Infoseite anzeigen" | Termine / Absenzen |
 | **Fakten** | | | |
 | Durchführungszeitraum | ja | nur Kurs: Tab "Durchführung" | nein |
@@ -60,7 +60,7 @@ Die Tabelle zeigt, woraus die Infoseite besteht, von oben nach unten. Die Spalte
 | Bewertung | ja | automatisch | Bewertung |
 | Kommentare | ja | automatisch | Kommentar |
 
-Einige Elemente erscheinen erst, wenn Systemadministrator:innen das zugehörige Modul in der System-Administration eingeschaltet haben. Die Schaltfläche "Als PDF herunterladen" braucht den [PDF Generator](../../../manual_admin/administration/External_Tools_-_Administration/index.de.md#pdf_generator). Bewertung und Kommentare schalten Systemadministrator:innen im [Modul Lernressource](../../../manual_admin/administration/Modules_Learning_Resource.de.md) ein, Lizenzen unter [Lizenzen](../../../manual_admin/administration/Licenses.de.md), Fachbereiche im [Modul Taxonomie](../../../manual_admin/administration/Modules_Taxonomy.de.md). Termine setzen das [Modul Termine / Absenzen](../../../manual_admin/administration/Modules_Events_and_Absences.de.md) voraus. Kreditpunkte richten Systemadministrator:innen in der [e-Assessment Administration](../../../manual_admin/administration/e-Assessment_Credit_Points.de.md) ein.
+Einige Elemente erscheinen erst, wenn Systemadministrator:innen das zugehörige Modul in der System-Administration eingeschaltet haben. Bewertung und Kommentare schalten Systemadministrator:innen im [Modul Lernressource](../../../manual_admin/administration/Modules_Learning_Resource.de.md) ein, Lizenzen unter [Lizenzen](../../../manual_admin/administration/Licenses.de.md), Fachbereiche im [Modul Taxonomie](../../../manual_admin/administration/Modules_Taxonomy.de.md). Termine setzen das [Modul Termine / Absenzen](../../../manual_admin/administration/Modules_Events_and_Absences.de.md) voraus. Kreditpunkte richten Systemadministrator:innen in der [e-Assessment Administration](../../../manual_admin/administration/e-Assessment_Credit_Points.de.md) ein.
 
 Technische Angaben wie die ID, den externen Link und die Verantwortlichen zeigt die Infoseite nicht. Sie stehen im Fenster "Über diesen Kurs", siehe [Über diesen Kurs: Fenster öffnen](../Technical_Information_on_Resources_and_Usage.de.md#open).
 
@@ -93,14 +93,12 @@ Jeder Kasten hat eine eigene Seite:
 
 Im Kopf der Infoseite steht ausserdem die Schaltfläche [Als PDF herunterladen](Download_PDF.de.md). Damit laden Sie die Infoseite als Flyer im PDF-Format herunter.
 
-Auf der Infoseite treten Sie auch wieder aus. Welcher Weg Ihrer ist, hängt davon ab, was Sie gebucht haben: Einen Kurs verlassen Sie im Kasten "Mein Kurs", die Buchung einer Durchführung stornieren Sie im Kasten "Mein Bildungsprodukt". In der rechten Spalte steht einer der beiden Kästen, unten darin die Schaltfläche zum Austreten:
+Auf der Infoseite treten Sie auch wieder aus. Welcher Weg Ihrer ist, hängt davon ab, was Sie gebucht haben. In der rechten Spalte steht einer der beiden Kästen, unten darin die Schaltfläche zum Austreten:
 
 | Kasten | Schaltfläche unten im Kasten | Fehlt die Schaltfläche |
 |---|---|---|
-| "Mein Kurs" | "Kurs verlassen", bei anderen Lernressourcen etwa "Wiki verlassen", siehe [Kurs verlassen](My_Course.de.md#leave_course). Haben Sie eine Durchführung gebucht, die wie ein einzelner Kurs angeboten wird, steht hier "Buchung stornieren" oder "Buchung kostenpflichtig stornieren", siehe [Einzelkurs stornieren](My_Educational_Product.de.md#cancel_booking_single_course). | Haben Sie den Kurs als Teil einer Durchführung gebucht, öffnen Sie deren Infoseite: im Katalog oder unter `Kurse > Bildungsprodukte` über "Mehr erfahren". Was Sie gebucht haben, sehen Sie in Ihren [Buchungsaufträgen](../../personal_menu/Bookings.de.md). Die übrigen Gründe nennt [Kurs verlassen](My_Course.de.md#leave_course); fragen Sie im Zweifel Ihre Betreuer:innen. |
-| "Mein Bildungsprodukt" | "Buchung stornieren" oder "Buchung kostenpflichtig stornieren", siehe [Buchung stornieren](My_Educational_Product.de.md#cancel_booking). | Den Kasten gibt es nur, wenn Sie stornieren können. Fehlt er, fragen Sie Ihre Betreuer:innen. |
-
-Ob "Kurs verlassen" erscheint, legen die Besitzer:innen des Kurses fest. Ob "Buchung stornieren" erscheint, legen bei einer Durchführung die Kursplaner:innen, Produktbesitzer:innen und Elementbesitzer:innen im Angebot fest; diese Rollen beschreibt [Rollen und Rechte im Course Planner](../../area_modules/Course_Planner/index.de.md#roles_rights).
+| "Mein Kurs" | "Kurs verlassen", siehe [Kurs verlassen](My_Course.de.md#leave_course). Haben Sie eine Durchführung gebucht, die wie ein einzelner Kurs angeboten wird, steht hier "Buchung stornieren" oder "Buchung kostenpflichtig stornieren", siehe [Einzelkurs stornieren](My_Educational_Product.de.md#cancel_booking_single_course). | Haben Sie den Kurs als Teil einer Durchführung gebucht, stornieren Sie auf der Infoseite der Durchführung, siehe [Infoseite der Durchführung öffnen](My_Educational_Product.de.md#cancel_booking_open). Was Sie gebucht haben, sehen Sie in Ihren [Buchungsaufträgen](../../personal_menu/Bookings.de.md). Die übrigen Gründe nennt [Kurs verlassen](My_Course.de.md#leave_course); fragen Sie im Zweifel Ihre Betreuer:innen. |
+| "Mein Bildungsprodukt" | "Buchung stornieren" oder "Buchung kostenpflichtig stornieren", siehe [Buchung stornieren](My_Educational_Product.de.md#cancel_booking). | Die Gründe nennt [Wenn die Schaltfläche fehlt](My_Educational_Product.de.md#cancel_booking_missing). |
 
 [Zum Seitenanfang ^](#general_functions_info)
 
@@ -165,7 +163,6 @@ Die Angaben zur Verwendung, etwa in welchen Kursen die Lernressource eingebunden
 
 **Auf dieser Seite erwähnt**<br>
 [Navigation >](../../basic_concepts/Navigation.de.md)<br>
-[Externe Werkzeuge: Übersicht >](../../../manual_admin/administration/External_Tools_-_Administration/index.de.md)<br>
 [Modul Lernressource >](../../../manual_admin/administration/Modules_Learning_Resource.de.md)<br>
 [Lizenzen >](../../../manual_admin/administration/Licenses.de.md)<br>
 [Modul Taxonomie >](../../../manual_admin/administration/Modules_Taxonomy.de.md)<br>
@@ -174,8 +171,7 @@ Die Angaben zur Verwendung, etwa in welchen Kursen die Lernressource eingebunden
 [Über diesen Kurs: Technische Informationen und Verwendung >](../Technical_Information_on_Resources_and_Usage.de.md)<br>
 [Course Planner: Durchführungen >](../../area_modules/Course_Planner_Implementations/index.de.md)<br>
 [Modul Course Planner >](../../../manual_admin/administration/Modules_Course_Planner.de.md)<br>
-[Persönliche Werkzeuge: Buchungsaufträge >](../../personal_menu/Bookings.de.md)<br>
-[Course Planner: Übersicht >](../../area_modules/Course_Planner/index.de.md)
+[Persönliche Werkzeuge: Buchungsaufträge >](../../personal_menu/Bookings.de.md)
 
 **Weiterführend**<br>
 [Infoseite: Los geht's >](Get_Started.de.md)<br>

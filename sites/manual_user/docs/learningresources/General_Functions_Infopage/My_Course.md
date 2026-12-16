@@ -10,7 +10,7 @@ The box only shows the details that exist for you:
 - **Status, score and grade:** your result in the course. For this, the switch "Show evidence of achievement to participants" must be switched on under `Course > Administration > Settings > Tab "Assessment"`, see [Course Settings - Tab Assessment](../Course_Settings_Assessment/index.md#section_evidence_of_achievements). The status appears if the course assesses "Passed" or "Not passed", the score if it awards points. The grade additionally requires system administrators to have switched on grades in the system administration: `Administration > e-Assessment > Levels/Grading`.
 - **Groups:** the groups of the course in which you are a member. A click on the name opens the group.
 
-At the bottom of the box is the button "Leave course", see [Leave course](#leave_course). If you are a participant of an implementation of type Single course, "Cancel booking" appears there instead if you can cancel, otherwise no button, see [Cancel a single course](My_Educational_Product.md#cancel_booking_single_course). When you leave a course and when you cancel a booking is shown in [Get started, My course and My educational product](index.md#get_started_my_course).
+At the bottom of the box is the button "Leave course", see [Leave course](#leave_course). Which button appears there if you booked an implementation is shown in [Get started, My course and My educational product](index.md#get_started_my_course).
 
 For learning resources other than courses, the box only shows the groups and the button to leave. If none of these details exist, the box "My course" is missing completely.
 
@@ -22,6 +22,8 @@ If you no longer need a course, you remove yourself from it. You leave the cours
 
 In the opened course, the link "Info page" in the toolbar leads to the same page. The entry "Leave course" in the menu "My course" of the course toolbar offers the same way, see [Toolbar: My Course](../Toolbar_My_Course.md#leave_course). For other learning resources, the button carries the type in its name, for example "Leave Wiki".
 
+A click on the button opens a dialog with the same title. It names the consequence: you lose your course or group membership and access to the course. Tick the checkbox "Leave course" and click "Leave". OpenOlat confirms your leaving with a message.
+
 The button only appears for participants and only if the owners of the course allow leaving. They set it under:<br>
 `Course > Administration > Settings > Tab "Share" > Participants can leave`
 
@@ -29,7 +31,7 @@ If the setting is "Never", the button is missing. If it is "After course end dat
 
 The button is also missing in these cases:
 
-- You are a member of the course via an implementation, for example because you booked the implementation. Then you cancel your booking on the info page of the implementation, see [Cancel booking](My_Educational_Product.md#cancel_booking).
+- You are a member of the course via an implementation, for example because you booked the implementation. Where you leave in that case is shown in [Get started, My course and My educational product](index.md#get_started_my_course).
 - A group enrolled you that does not allow leaving or is linked to several courses.
 - An assessment mode is running.
 
@@ -39,7 +41,6 @@ The button is also missing in these cases:
 **Mentioned on this page**<br>
 [Learning path course - Overview >](../Learning_path_course/index.md)<br>
 [Course Settings - Tab Assessment >](../Course_Settings_Assessment/index.md)<br>
-[Info page: My educational product >](My_Educational_Product.md)<br>
 [General Functions: Info Page >](index.md)<br>
 [Toolbar: My Course >](../Toolbar_My_Course.md)<br>
 [Access configuration >](../Access_configuration.md)<br>
@@ -47,6 +48,7 @@ The button is also missing in these cases:
 
 **Further reading**<br>
 [Info page: Get started >](Get_Started.md)<br>
+[Info page: My educational product >](My_Educational_Product.md)<br>
 [Course settings - Tab Share >](../Course_Settings_Share/index.md)
 
 [To the top of the page ^](#my_course)
