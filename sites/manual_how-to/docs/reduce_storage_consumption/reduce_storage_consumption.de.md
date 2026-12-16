@@ -34,7 +34,7 @@
 
 Durch Quotas kann die maximale Speichergrösse und das Upload-Limit für bestimmte Ordner definiert und angepasst werden.
 
-Wie viel Platz ein Ordner höchstens erhält, legen Personen mit einer administrativen Rolle fest, und sie erhöhen den Wert, wenn er nicht reicht. Die Standardwerte für jede Art von Ordner legen Systemadministrator:innen in der System-Administration fest:<br>
+Wie viel Platz ein Ordner höchstens erhält, legen Personen mit einer administrativen Rolle fest, und sie erhöhen den Wert bei Bedarf. Die Standardwerte für jede Art von Ordner legen Systemadministrator:innen in der System-Administration fest:<br>
 `Administration > Core-Konfiguration > Dateien und Ordner > Tab "Quotas"`<br>
 Für die persönlichen Dateien und das Media Center unterscheiden die Standardwerte zusätzlich nach der Rolle der Person.
 
@@ -53,7 +53,7 @@ Beispiel: Quota für bestimmte Benutzer:innen -> Benutzerverwaltung
 
 <br>
 
-Eine Quota für einen einzelnen Ordner übersteuert den Standardwert der System-Administration. Ändern können sie nur Personen mit einer administrativen Rolle: Administrator:innen und Systemadministrator:innen, bei Kursen zusätzlich Lernressourcenverwalter:innen, bei Gruppenordnern Gruppenverwalter:innen, bei den persönlichen Dateien und dem Media Center einer Person Rollenverwalter:innen und Benutzerverwalter:innen. Kursbesitzer:innen ohne eine solche Rolle sehen die Quota in der Auswertung Speicherverbrauch, können sie aber nicht ändern.
+Eine Quota für einen einzelnen Ordner übersteuert den Standardwert der System-Administration. Ändern können sie nur Personen mit einer administrativen Rolle: Administrator:innen und Systemadministrator:innen, bei Kursen zusätzlich Lernressourcenverwalter:innen, bei Gruppenordnern Gruppenverwalter:innen, bei den persönlichen Dateien und dem Media Center einer Person Rollenverwalter:innen und Benutzerverwalter:innen. Kursbesitzer:innen ohne eine solche Rolle sehen die Quota in der Auswertung Speicherverbrauch.
 
 Eine eigene Quota lässt sich beispielsweise an diesen Orten einstellen:
 
@@ -82,7 +82,7 @@ Die Quota für Gruppenordner wird in der Gruppenadministration eingestellt. Sie 
 
 <br>
 
-Keine eigene Quota haben die Kursbausteine "Forum", "Dateidiskussion", "Aufgabe", "Gruppenaufgabe", "Seite" und "Themenbörse". Ihr Verbrauch erscheint in der Auswertung Speicherverbrauch unter dem Filter "Intern ohne Quota", eine Grenze lässt sich für sie nicht einstellen. Wie die Auswertung aufgebaut ist, beschreibt die Seite "Ablageordner" im Abschnitt ["Speicherverbrauch"](../../manual_user/learningresources/Storage_folder.de.md#storage_usage).
+Die Kursbausteine "Forum", "Dateidiskussion", "Aufgabe", "Gruppenaufgabe", "Seite" und "Themenbörse" belegen Speicher ohne eigene Grenze. Ihr Verbrauch erscheint in der Auswertung Speicherverbrauch unter dem Filter "Intern ohne Quota". Wie die Auswertung aufgebaut ist, beschreibt die Seite "Ablageordner" im Abschnitt ["Speicherverbrauch"](../../manual_user/learningresources/Storage_folder.de.md#storage_usage).
 
 <br>
 

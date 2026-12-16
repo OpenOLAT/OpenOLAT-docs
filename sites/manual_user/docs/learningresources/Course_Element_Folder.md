@@ -66,7 +66,10 @@ Here you determine how the course element is marked as "completed" in the course
 
 In the tab "Folder configuration" you define under "File destination" *where* the files of this folder are stored in the storage folder of the course. OpenOlat either creates a new folder automatically, or you select an existing folder in the storage folder of the course.<br>
 With the option "Automatically generated folder", OpenOlat creates the subfolder "_courseelementdata" in the storage folder of the course and in it a subfolder with the name of the course element, along the course structure. OpenOlat saves all files of the course element there. You open the storage folder via `Course > Administration > Files > Storage folder`.<br>
-With the option "Choose folder from course storage", you select an existing folder from the storage folder of the course. This is worthwhile if you have already uploaded the files to the storage folder in an orderly structure. At this point you can also create a new folder in the storage folder. If a resource folder is linked to the course in the [Course settings](Course_Settings/index.md), you also select it here: it appears among the folders of the storage folder as "_sharedfolder".
+With the option "Choose folder from course storage", you select an existing folder from the storage folder of the course. This is worthwhile if you have already uploaded the files to the storage folder in an orderly structure. At this point you can also create a new folder in the storage folder. If a resource folder is linked to the course in the [Course settings](Course_Settings/index.md), you also select it here: it appears among the folders of the storage folder as "_sharedfolder".<br>
+A quota determines how much space the folder has. With "Automatically generated folder", the course element has a quota of its own; with "Choose folder from course storage", the files count towards the storage folder and fall under its quota. Only [administrators, system administrators and learning resource managers](../basic_concepts/Roles/index.md#org) of the organisation can change the quota, in the row of the course element or of the storage folder:<br>
+`Course > Administration > Files > Show memory usage > Action "Edit quota"`<br>
+Course owners without one of these roles see the current values there.
 
 #### Transfer files {: #transfer_files}
 

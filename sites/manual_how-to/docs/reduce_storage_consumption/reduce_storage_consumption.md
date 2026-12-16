@@ -30,23 +30,30 @@
 
 ## Measure 1: Set up quotas
 
-<h3> a) What are quotas?</h3>
+<h3 id="what_are_quotas">a) What are quotas?</h3>
 
-Quotas can be used to define and adjust the maximum storage size and upload limit for specific paths.
+Quotas can be used to define and adjust the maximum storage size and upload limit for specific folders.
+
+Persons with an administrative role define how much space a folder receives at most, and they increase the value when needed. System administrators set the default values for each type of folder in the system administration:<br>
+`Administration > Core configuration > Files and folders > Tab "Quotas"`<br>
+For the personal files and the Media Center, the default values additionally differ by the role of the person.
+
+Administrators, system administrators and learning resource managers enter a value of its own for a folder of a course, for example the storage folder or a course element "Folder", directly in the course:<br>
+`Course > Administration > Files > Show memory usage > Action "Edit quota"`
 
 <br>
 
 <h3> b) Where and by whom are quotas set?</h3>
 
 Basically, the quotas are set in the system administration, under:<br>
-`Administration > Core functions > Files and folders`<br>
+`Administration > Core configuration > Files and folders`<br>
 In individual cases, quotas are set in the tools available in the affected area.<br>
 Example: Quota for group folders -> administration of the group<br>
 Example: Quota for certain users -> user management
 
 <br>
 
-A quota for an individual folder overrides the default value of the system administration. Only persons with an administrative role can change it: administrators and system administrators, for courses also learning resource managers, for group folders group managers, for the personal files and the Media Center of a person roles managers and user managers. Course owners without such a role see the quota in the storage usage evaluation but cannot change it.
+A quota for an individual folder overrides the default value of the system administration. Only persons with an administrative role can change it: administrators and system administrators, for courses also learning resource managers, for group folders group managers, for the personal files and the Media Center of a person roles managers and user managers. Course owners without such a role see the quota in the storage usage evaluation.
 
 A quota of its own can be set, for example, in these places:
 
@@ -75,12 +82,12 @@ The quota for group folders is set in the group administration. It can be set on
 
 <br>
 
-The course elements "Forum", "File dialog", "Task", "Group task", "Page" and "Topic broker" have no quota of their own. Their usage appears in the storage usage evaluation under the "Internal without quota" filter; no limit can be set for them. The page "Storage folder" describes the structure of the evaluation in the ["Storage usage"](../../manual_user/learningresources/Storage_folder.md#storage_usage) section.
+The course elements "Forum", "File dialog", "Task", "Group task", "Page" and "Topic broker" use storage without a limit of their own. Their usage appears in the storage usage evaluation under the "Internal without quota" filter. The page "Storage folder" describes the structure of the evaluation in the ["Storage usage"](../../manual_user/learningresources/Storage_folder.md#storage_usage) section.
 
 <br>
 
 System administrators set up the default values and the other quotas in the system administration, under:<br>
-`Administration > Core functions > Files and folders`
+`Administration > Core configuration > Files and folders`
 
 You can find more about this in the administration manual under:<br>
 ["Files and folders"](../../manual_admin/administration/Files_and_Folders.md)
@@ -111,7 +118,7 @@ Versioning is available in all folders of the system:
 <h3> b) Where and by whom is the versioning set up?</h3>
 
 System administrators set up versioning in the system administration, under:<br>
-`Administration > Core functions > Files and folders`, tab "Configuration"
+`Administration > Core configuration > Files and folders`, tab "Configuration"
 
 <br>
 
@@ -161,13 +168,13 @@ Only administrators and learning resource managers can delete them permanently. 
 <h3> Permanent deletion by system administrators</h3>
 
 System administrators can permanently delete individual files in the trash. This means that the whole "trash" does not have to be emptied at once. You find the files in the system administration under:<br>
-`Administration > Core functions > Files and folders > Tab "Trash"`<br>
+`Administration > Core configuration > Files and folders > Tab "Trash"`<br>
 For a single file, click "Delete" at the end of the row. For several files, select the rows and click the button "Delete permanently". Both actions delete the files permanently.
 
 ![Deleted files with size, deletion date and Delete action per row, above them the Delete permanently button for the selected rows](assets/trash_final_delete_v1_en.png){ class="shadow lightbox" title="Trash tab under Files and folders" }
 
 So that the trash does not fill up unnoticed, OpenOlat automatically deletes files permanently from the trash after a set number of days. System administrators set this period in the field "Delete from trash after x days", in the system administration under:<br>
-`Administration > Core functions > Files and folders > Tab "Configuration"`
+`Administration > Core configuration > Files and folders > Tab "Configuration"`
 
 <br>
 
@@ -182,7 +189,7 @@ Every person is responsible for the final deletion of files in the "Personal fil
 Some file formats (e.g. videos) generally require more storage space. Therefore, it is particularly worthwhile here to delete files and versions that are no longer needed. To find them, OpenOlat offers a tool:
 
 System administrators can search specifically for large files in the system administration and view further details about these files, under:<br>
-`Administration > Core functions > Files and folders > Tab "Large files"`
+`Administration > Core configuration > Files and folders > Tab "Large files"`
 
 The list shows the largest files. A click on the entry in the column "Context" shows where a file is located. This way you decide which files can be deleted. Then delete the file at that location, for example in the storage folder of the course.
 
