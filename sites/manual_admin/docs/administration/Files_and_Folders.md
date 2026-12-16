@@ -59,9 +59,11 @@ You can see the current contents of the trash in the separate "Trash" tab.
 
 ## Tab Quotas {: #files_and_folders_quotas}
 
-To keep the storage space of the instance plannable, you define in the "Quotas" tab how much storage the folders and the Media Center may occupy at most. Two values apply per path: "Quota (KB)" limits the whole folder, "Upload limit (KB)" a single uploaded file.
+To keep the storage space of the instance plannable, as a system administrator you define in the "Quotas" tab how much storage the folders and the Media Center may occupy at most. Two values apply per path: "Quota (KB)" limits the whole folder, "Upload limit (KB)" a single uploaded file.
 
-System administrators see the "Add quota" button and the actions for editing and deleting a quota. Here they also change the default values whose path starts with "::DEFAULT::".
+You decide how much space a folder receives. You set the values system-wide for one type of folder, by the person's role for the personal files and the Media Center, or individually for one person, one group or one specific folder. The maximum is always the value you set.
+
+With the "Add quota" button you create a quota, with the "Edit" and "Delete" actions in the table you adjust or remove it. Here you also change the default values whose path starts with "::DEFAULT::".
 
 The following default values apply system-wide:
 

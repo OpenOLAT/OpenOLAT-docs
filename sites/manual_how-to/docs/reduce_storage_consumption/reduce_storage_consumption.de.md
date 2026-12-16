@@ -30,9 +30,16 @@
 
 ## Massnahme 1: Quotas einrichten
 
-<h3>a) Was sind Quotas?</h3>
+<h3 id="what_are_quotas">a) Was sind Quotas?</h3>
 
-Durch Quotas kann die maximale Speichergrösse und das Upload-Limit für bestimmte Pfade definiert und angepasst werden.
+Durch Quotas kann die maximale Speichergrösse und das Upload-Limit für bestimmte Ordner definiert und angepasst werden.
+
+Wie viel Platz ein Ordner höchstens erhält, legen Personen mit einer administrativen Rolle fest, und sie erhöhen den Wert, wenn er nicht reicht. Die Standardwerte für jede Art von Ordner legen Systemadministrator:innen in der System-Administration fest:<br>
+`Administration > Core-Konfiguration > Dateien und Ordner > Tab "Quotas"`<br>
+Für die persönlichen Dateien und das Media Center unterscheiden die Standardwerte zusätzlich nach der Rolle der Person.
+
+Einen eigenen Wert für einen Ordner eines Kurses, etwa den Ablageordner oder einen Kursbaustein "Ordner", tragen Administrator:innen, Systemadministrator:innen und Lernressourcenverwalter:innen direkt im Kurs ein:<br>
+`Kurs > Administration > Dateien > Speicherverbrauch anzeigen > Aktion "Quota anpassen"`
 
 <br>
 

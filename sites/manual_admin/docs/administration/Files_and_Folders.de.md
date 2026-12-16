@@ -59,9 +59,11 @@ Den aktuellen Inhalt des Papierkorbs sehen Sie im separaten Tab "Papierkorb".
 
 ## Tab Quotas {: #files_and_folders_quotas}
 
-Damit der Platz der Instanz planbar bleibt, legen Sie im Tab "Quotas" fest, wie viel Speicher die Ordner und das Media Center höchstens belegen dürfen. Je Pfad gelten zwei Werte: "Quota (KB)" begrenzt den ganzen Ordner, "Upload-Limite (KB)" eine einzelne hochgeladene Datei.
+Damit der Platz der Instanz planbar bleibt, legen Sie als Systemadministrator:in im Tab "Quotas" fest, wie viel Speicher die Ordner und das Media Center höchstens belegen dürfen. Je Pfad gelten zwei Werte: "Quota (KB)" begrenzt den ganzen Ordner, "Upload-Limite (KB)" eine einzelne hochgeladene Datei.
 
-Den Button "Quota hinzufügen" und die Aktionen zum Bearbeiten und Löschen einer Quota sehen Systemadministrator:innen. Sie ändern hier auch die Standardwerte, deren Pfad mit "::DEFAULT::" beginnt.
+Wie viel Platz ein Ordner erhält, bestimmen Sie selbst. Sie legen die Werte systemweit für eine Art von Ordnern fest, je nach Rolle der Person für die persönlichen Dateien und das Media Center, oder einzeln für eine Person, eine Gruppe oder einen bestimmten Ordner. Das Maximum ist jeweils der Wert, den Sie festlegen.
+
+Mit dem Button "Quota hinzufügen" legen Sie eine Quota an, mit den Aktionen "Bearbeiten" und "Löschen" in der Tabelle passen Sie sie an oder entfernen sie. Hier ändern Sie auch die Standardwerte, deren Pfad mit "::DEFAULT::" beginnt.
 
 Folgende Standardwerte gelten systemweit:
 
