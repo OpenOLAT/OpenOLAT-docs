@@ -105,7 +105,7 @@ In der Anwesenheitskontrolle steht jede teilnehmende Person mit einem dieser Wer
 - Unentschuldigte Abwesenheit
 - Dispensiert
 
-Absenzen tragen Betreuer:innen von Hand in der Anwesenheitskontrolle eines Termins ein, zum Beispiel unter `Toolbar > Termine`. OpenOlat leitet keine Absenz aus einem Online-Meeting ab, auch nicht, wenn der Termin mit BigBlueButton oder Microsoft Teams verknüpft ist. Bleibt die Anwesenheitskontrolle bis zum Ablauf der [Sperrfrist](../../manual_admin/administration/Modules_Events_and_Absences.de.md#auto_close_period), einer festgelegten Anzahl Tage nach dem Termin, leer, schliesst OpenOlat den Termin automatisch ab und speichert alle Teilnehmenden ohne Abmeldung oder Dispens als anwesend.
+Absenzen tragen Betreuer:innen von Hand in der Anwesenheitskontrolle eines Termins ein, zum Beispiel unter `Toolbar > Termine`. Das gilt auch für Termine mit BigBlueButton oder Microsoft Teams. Bleibt die Anwesenheitskontrolle bis zum Ablauf der [Sperrfrist](../../manual_admin/administration/Modules_Events_and_Absences.de.md#auto_close_period), einer festgelegten Anzahl Tage nach dem Termin, leer, schliesst OpenOlat den Termin automatisch ab und speichert alle Teilnehmenden ohne Abmeldung oder Dispens als anwesend.
 
 Teilnehmer:innen finden ihre erfassten Absenzen im [persönlichen Menü](../personal_menu/Absences.de.md).
 
@@ -123,7 +123,7 @@ Für die Anwesenheitsquote zählen entschuldigte Absenzen als abwesend. Systemad
 
 ### Dispense {: #dispensations}
 
-Kann oder muss eine Person an bestimmten Terminen grundsätzlich nicht teilnehmen, befreit eine Dispens sie davon. Anders als eine Absenz entsteht sie nicht in der Anwesenheitskontrolle: Absenzenverwalter:innen und, je nach Berechtigung, Dozent:innen und Klassenlehrer:innen erfassen sie als eigene Meldung mit "Neue Dispens erfassen", zum Beispiel unter:<br>
+Eine Dispens befreit eine Person grundsätzlich von der Teilnahme an bestimmten Terminen. Sie wird als eigene Meldung erfasst: Absenzenverwalter:innen und, je nach Berechtigung, Dozent:innen und Klassenlehrer:innen legen sie mit "Neue Dispens erfassen" an, zum Beispiel unter:<br>
 `Absenzenverwaltung > Tab "Meldungen"`<br>
 In der Anwesenheitskontrolle ist die Person für diese Termine als dispensiert vermerkt.
 

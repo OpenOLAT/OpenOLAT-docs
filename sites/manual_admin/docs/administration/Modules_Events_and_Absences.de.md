@@ -128,7 +128,7 @@ Wiederum wird die Anzahl Tage eingetragen. Nachdem diese Frist abgelaufen ist, w
 
 #### Entschuldigte Absenzen {: #authorized_absences }
 
-Diese Option erlaubt Absenzen zu entschuldigen. Wenn diese Option nicht aktiviert ist, gelten alle Absenzen als unentschuldigt.
+Diese Option erlaubt Absenzen zu entschuldigen. Ist sie ausgeschaltet, gelten alle Absenzen als unentschuldigt.
 
 #### Entschuldigte Absenzen als anwesend zählen {: #authorized_absences_as_attendance }
 

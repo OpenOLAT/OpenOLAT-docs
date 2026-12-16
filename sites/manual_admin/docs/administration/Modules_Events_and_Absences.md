@@ -128,11 +128,15 @@ Again, the number of days is entered. After this period has expired, the status 
 
 #### Authorized absences {: #authorized_absences }
 
-This option allows absences to be authorized. If this option is not activated, all absences are considered unauthorized.
+This option allows absences to be authorized. If it is switched off, all absences are considered unauthorized.
 
 #### Count authorized absence as attendant {: #authorized_absences_as_attendance }
 
-With this option, absences that are authorized are counted as present for the calculation of the absence rate.
+With this option, authorized absences and dispensations count as present for the calculation of the attendance rate.
+
+#### Count dispensation as attendant {: #dispensations_as_attendance }
+
+With this option, dispensations count as present for the calculation of the attendance rate. The option only appears as long as "Count authorized absence as attendant" is switched off.
 
 #### Absence per default authorized {: #absences_default_authorized }
 

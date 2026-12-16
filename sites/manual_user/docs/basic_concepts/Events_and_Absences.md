@@ -96,14 +96,14 @@ In the event lists, the status is shown in the "Status" column.
 
 ### Absences [:octicons-tag-16:{ title="from Release 12.0 (OO-2637)" }](https://track.frentix.com/issue/OO-2637) {: #absences_categories}
 
-The presence or absence of participants can be recorded in the following categories:
+In the roll call, each participant is listed with one of these values:
 
 - Present
-- Excused absence
-- Unexcused absence
+- Authorized absence
+- Unauthorized absence
 - Dispensed
 
-Absences are usually recorded by the coaches during a roll call.
+Coaches enter absences manually in the roll call of an event, for example under `Toolbar > Events`. This also applies to events with BigBlueButton or Microsoft Teams. If the roll call remains empty until the [auto close period](../../manual_admin/administration/Modules_Events_and_Absences.md#auto_close_period), a set number of days after the event, has expired, OpenOlat closes the event automatically and saves all participants without a notice of absence or dispensation as present.
 
 Participants can find their recorded absences in the [personal menu](../personal_menu/Absences.md).
 
@@ -113,17 +113,23 @@ From the recorded absences, OpenOlat calculates the attendance rate. If it falls
 
 Participants can be allowed to give notice of absence in advance in the [personal menu](../personal_menu/Absences.md#tab_notices_dispensation).
 
-### Excused absences {: #excused_absences}
+### Authorized absences {: #excused_absences}
 
-System administrators can set that excused absences count as present for the calculation of the attendance rate.
+An authorized absence is an absence with a recognised reason, for example illness. Those who may authorize absences tick the checkbox "Authorized" in the roll call or authorize a recorded absence later with "Authorize absence". Without a recognised reason, it remains an "Unauthorized absence". System administrators define whether teachers and master coaches may authorize absences.
+
+For the attendance rate, authorized absences count as absent. System administrators can set that they count as present.
 
 ### Dispensations {: #dispensations}
 
-There are various reasons why a participant may not be able to or required to attend a specific part of a course. In this case, a dispensation can be set up.
+A dispensation exempts a person from attending certain events as a matter of principle. It is recorded as a separate notice: absence managers and, depending on their permissions, teachers and master coaches create it with "Record new dispensation", for example under:<br>
+`Absence management > Tab "Notices"`<br>
+In the roll call, the person is marked as dispensed for these events.
+
+For the attendance rate, dispensations count as absent. System administrators can set that they count as present.
 
 ### Appeals {: #appeals}
 
-Participants have the opportunity to appeal against a decision made by coaches, e.g., a supposedly unexcused absence. Appeals are also recorded in OpenOlat.
+Participants have the opportunity to appeal against a decision made by coaches, e.g., a supposedly unauthorized absence. Appeals are also recorded in OpenOlat.
 
 [To the top of the page ^](#events_and_absences)
 
