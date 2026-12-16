@@ -9,8 +9,8 @@ Name | Calendar
 Icon | :o_icon_o_icon_calendar:
 Available since | Release 7.1 or earlier
 Functional group | User tools
-Purpose | Events from courses, groups and your own calendar in one place
-Specialty / Note | Appears only if the administration enables the calendar module and the personal calendar
+Purpose | Events from courses, groups, topic brokers and your own calendar in one place
+Specialty / Note | Appears when system administrators switch on the calendar module and the personal calendar
 
 The calendar function is available in various places:
 
@@ -29,7 +29,7 @@ The calendar function is available in various places:
 
 !!! info "Important"
 
-    If you cannot find a calendar in the list of your user tools, system administrators have switched it off in the system administration:<br>
+    System administrators switch on the calendar in the list of your user tools in the system administration:<br>
     `Administration > Core configuration > Calendar`
 
 
@@ -70,7 +70,7 @@ An appointment can also be moved using drag & drop.
 
 !!! info "Important"
 
-    Links to course elements can only be created within the course calendar. All other calendars will display the message: _Link not possible_.
+    Links to course elements can only be created within the course calendar. All other calendars will display the message "Link not possible."
 
 
 
@@ -120,8 +120,9 @@ Depending on the type of calendar (Personal calendar, group calendar, course cal
 The personal calendar displays:
 
 1. The personal appointments you entered in this calendar yourself.
-2. Other standalone calendars that have been selected in the calendar list for the shared view.<br> E.g. a group or course calendar.
-3. **Aggregated calendars**<br> Aggregated calendars, for their part, have combined appointments from several different calendars. With aggregated calendars, it should be noted that OpenOlat cannot resolve where the events originally came from. An integrated aggregated calendar does not provide this origin information for the individual appointments, only which calendars are included.
+2. The appointments that OpenOlat enters itself: the dates of the topics you have prioritized in a [topic broker](../learningresources/Course_Element_Topic_Broker.md#topic_broker_participant_calendar) or are enrolled in (see [Managed calendar](#managed)).
+3. Other standalone calendars that have been selected in the calendar list for the shared view.<br> E.g. a group or course calendar.
+4. **Aggregated calendars**<br> Aggregated calendars, for their part, have combined appointments from several different calendars. An integrated aggregated calendar only provides which calendars it contains, without the origin of the individual appointments.
 
 !!! info "Aggregated calendar"
 
@@ -168,7 +169,7 @@ Clicking the small arrow next to it reveals the "Import from URL" entry.
 
 ![Highlighted is the Import file button at the top right of the calendar list, next to it the opened arrow menu with the Import from URL entry](assets/pers_menu_calendar_list_add_v1_en.png){ class="shadow lightbox" title="Calendar list, Import file button · 2026.10.20" }
 
-A calendar that you import from a URL must be reachable via the public internet. If the "SSRF mitigation" protection is switched on in the system administration, OpenOlat rejects addresses from the local network, for example a calendar server in the network of your organisation. When importing as a new calendar, the message "Data could not be written to that calendar file. Please try again later." then appears; when importing via the 3 dots into an existing calendar, the message "Calendar file format incorrect. Please check the URL" appears. The same messages also appear for a wrong address or a network error. An address from the local network can only be allowed through an exception in the server configuration, see [Security](../../manual_admin/administration/Login_Security.md#ssrf). Contact your administration for this. [:octicons-tag-16:{ title="from Release 21.1 (OO-9310)" }](https://track.frentix.com/issue/OO-9310)
+A calendar that you import from a URL must be reachable via the public internet. If the "SSRF mitigation" protection is switched on in the system administration, OpenOlat rejects addresses from the local network, for example a calendar server in the network of your organisation. When importing as a new calendar, the message "Data could not be written to that calendar file. Please try again later." then appears; when importing via the 3 dots into an existing calendar, the message "Calendar file format incorrect. Please check the URL" appears. The same messages also appear for a wrong address or a network error. An address from the local network can only be allowed through an exception in the server configuration, see [Security](../../manual_admin/administration/Login_Security.md#ssrf). Contact your organisation for a change. [:octicons-tag-16:{ title="from Release 21.1 (OO-9310)" }](https://track.frentix.com/issue/OO-9310)
 
 
 !!! info "Please note:"
@@ -229,6 +230,8 @@ If you want to see your OpenOlat appointments in another calendar program, for e
 
 Other systems, for example PerformX, can write appointments into OpenOlat calendars via the REST interface. Such appointments are called managed appointments, the other system manages them. In the calendar they carry a lock symbol.
 
+OpenOlat itself also writes managed appointments, for example for the topics of a [topic broker](../learningresources/Course_Element_Topic_Broker.md#topic_broker_participant_calendar) in the personal calendar of the participants. These appointments can only be moved, changed or removed via the topic broker: if the selection, the enrolment or the topic changes, OpenOlat updates the appointments itself. [:octicons-tag-16:{ title="from Release 21.2 (OO-10086)" }](https://track.frentix.com/issue/OO-10086)
+
 
 !!! info "Important"
 
@@ -246,6 +249,7 @@ Other systems, for example PerformX, can write appointments into OpenOlat calend
 [Finding courses >](../area_modules/Courses.md)<br>
 [Personal menu >](../personal_menu/index.md)<br>
 [User tools >](Personal_Tools/index.md)<br>
+[Course Element "Topic broker" >](../learningresources/Course_Element_Topic_Broker.md)<br>
 [Security >](../../manual_admin/administration/Login_Security.md)<br>
 [Course Planner: Implementations >](../area_modules/Course_Planner_Implementations/index.md)<br>
 [Course Planner: Rooms >](../area_modules/Course_Planner_Rooms.md)<br>

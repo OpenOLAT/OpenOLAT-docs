@@ -40,7 +40,7 @@ Das Problem ist als "Stable Matching" Problem bekannt. Details zur Implementieru
 Die Zuteilung der Themen im Kursbaustein "Themenbörse" geschieht deshalb in 2 Schritten:
 
 - Wahl der Themen und Angabe der persönlichen Prioritäten (erste Wahl, zweite Wahl, usw.).
-- Nach Ende des Auswahlzeitraums ordnet OpenOlat die Themen zu. Wurde ein Thema öfter mit erster Priorität gewünscht als Plätze vorhanden sind, verteilt der faire Algorithmus die Plätze anhand der Angaben zur zweiten Priorität.
+- Nach Ende des Auswahlzeitraums ordnet OpenOlat die Themen zu. Wünschen mehr Personen ein Thema mit erster Priorität, als Plätze vorhanden sind, verteilt der faire Algorithmus die Plätze anhand der Angaben zur zweiten Priorität.
 
 
 ![Zeitachse der drei Phasen Auswahl im Gange, Definitive Einschreibung ausstehend und Einschreibung abgeschlossen](assets/course_element_topic_broker_periods_v1_de.png){ class="shadow lightbox" title="Phasen der Themenbörse" }
@@ -48,7 +48,7 @@ Die Zuteilung der Themen im Kursbaustein "Themenbörse" geschieht deshalb in 2 S
 
 !!! info "Wichtig"
 
-    OpenOlat verteilt die Themen unter den Teilnehmer:innen, die bis zum Ende des Auswahlzeitraums Themen gewählt haben. Wer danach in den Kurs kommt, erhält sein Thema nur noch von Hand, siehe [Korrektur der Einschreibung](#topic_broker_adjustment). Für Kurse, in die laufend neue Teilnehmer:innen kommen, eignet sich die Themenbörse deshalb nicht.
+    OpenOlat verteilt die Themen unter den Teilnehmer:innen, die bis zum Ende des Auswahlzeitraums Themen gewählt haben. Wer danach in den Kurs kommt, erhält sein Thema nur noch von Hand, siehe [Korrektur der Einschreibung](#topic_broker_adjustment). Für Kurse, in die laufend neue Teilnehmer:innen kommen, eignen sich deshalb die Kursbausteine ["Themenvergabe"](Course_Element_Topic_Assignment.de.md) und ["Einschreibung"](Course_Element_Enrolment.de.md), in denen sich Teilnehmer:innen mit ihrer Wahl selbst einschreiben.
 
 [Zum Seitenanfang ^](#topic_broker)
 
@@ -148,7 +148,7 @@ Mit dem Schalter "Erweiterte Konfiguration anzeigen" am rechten Rand vergeben Si
 
 ##### Teilnehmer:innen bearbeiten {: #topic_broker_edit_participants}
 
-Standardmässig ist das Recht zum Übersteuern und Bearbeiten einer getroffenen Themenauswahl den Kursbesitzer:innen vorbehalten. Mit dem Häkchen bei "Betreuer:innen" erhalten auch die Betreuer:innen dieses Recht. (Ohne das Recht haben sie nur Leserecht, wenn sie einen der Namen wählen.) Die Möglichkeit zum Übersteuern sollte jedoch möglichst nur in Ausnahmefällen benutzt werden, denn sie läuft der eigentlichen Absicht zuwider, eine faire Verteilung durch einen neutralen Algorithmus zu ermöglichen.<br>
+Standardmässig ist das Recht zum Übersteuern und Bearbeiten einer getroffenen Themenauswahl den Kursbesitzer:innen vorbehalten. Mit dem Häkchen bei "Betreuer:innen" erhalten auch die Betreuer:innen dieses Recht. Sonst sehen Betreuer:innen die Auswahl einer Person nur an, wenn sie einen der Namen wählen. Nutzen Sie das Übersteuern nur in Ausnahmefällen, denn es läuft der eigentlichen Absicht zuwider, eine faire Verteilung durch einen neutralen Algorithmus zu ermöglichen.<br>
 Mit dem Schalter "Erweiterte Konfiguration anzeigen" am rechten Rand vergeben Sie auch dieses Recht gezielt an Rollen, einzelne Personen oder Gruppen.
 
 [Zum Seitenanfang ^](#topic_broker)<br>
@@ -185,9 +185,11 @@ Ist der Schalter eingeschaltet, erscheint dieses Feld standardmässig als Spalte
 
 ### Tab "Themen" (Erfassen von Themen) {: #topic_broker_setup_tab_topic}
 
-Die wählbaren Themen fügen Kursbesitzer:innen im Kurseditor im Tab "Themen" hinzu und beschreiben sie dort mit "Thema hinzufügen". Dasselbe ist auch in der Kursansicht möglich, wenn Sie den Kursbaustein wählen, je nach Konfiguration auch durch Betreuer:innen.
+Die wählbaren Themen fügen Kursbesitzer:innen im Kurseditor im Tab "Themen" hinzu und beschreiben sie dort mit "Thema hinzufügen". Dasselbe ist auch in der Kursansicht möglich, wenn Sie den Kursbaustein wählen, mit dem Recht ["Thema bearbeiten"](#topic_broker_edit_topic) auch durch Betreuer:innen.
 
 Die Liste der Themen zeigt je Thema unter anderem "Kennzeichen", "Titel", "Min." und "Max.". Wann ein Thema stattfindet, zeigen die Spalten "Beginn/Erster Termin", "Ende/Letzter Termin", "Durchführung" mit "Jederzeit", "Zeitraum" oder "Einzeltermine" und "Anzahl Termine". Mit Klick auf das "+" vor einem Thema öffnen Sie seine Detailansicht. Bei einem Thema "Mit Einzelterminen" nennt die Zeile "Durchführung" die Anzahl Einzeltermine mit dem ersten und dem letzten Termin, darunter steht die Tabelle "Termine" mit "Datum", "Zeit" und, falls erfasst, "Ort" und "Beschreibung". Bei einem Thema "Mit Zeitraum" mit [Terminen innerhalb des Datumsbereichs](#topic_broker_execution_type) nennt die Zeile "Durchführungszeitraum" zusätzlich die Anzahl Termine.
+
+Zeitraum und Termine eines Themas trägt OpenOlat in den persönlichen Kalender der Teilnehmer:innen ein, die das Thema priorisiert haben oder dafür eingeschrieben sind. Ändern Sie Titel, Durchführung oder Termine eines Themas oder löschen Sie es, führt OpenOlat diese Einträge nach, siehe [Themen im persönlichen Kalender](#topic_broker_participant_calendar).
 
 ![Themenliste mit den Spalten Kennzeichen, Titel, Min., Max., Erstellt von und ECTS-Punkte, markiert ist der Button Thema hinzufügen mit dem Eintrag Themen importieren](assets/course_element_topic_broker_topics_v1_de.png){ class="shadow lightbox" title="Tab Themen im Kurseditor" }
 
@@ -397,17 +399,17 @@ Bei manuellem Anstossen des Zuordnungsalgorithmus sind mehrere Durchläufe mögl
 
 Haben Sie sich für einen Durchlauf (ein Zuordnungsergebnis) entschieden, schreibt OpenOlat die Teilnehmer:innen nach dieser Zuordnung ein:
 
-- "Einschreibungen akzeptieren" informiert die Teilnehmer:innen mit einer Auswahl anschliessend per E-Mail über ihre Einschreibungen.
+- "Einschreibungen akzeptieren" informiert die Teilnehmer:innen, die eine Auswahl getroffen haben, anschliessend per E-Mail über ihre Einschreibungen.
 - "Einschreibungen akzeptieren ohne Benachrichtigung" schreibt ein, ohne E-Mail zu versenden.
 
-In beiden Fällen bestätigen Sie den Schritt nochmals im Dialog "Einschreibungen akzeptieren" mit dem Häkchen "Einschreibungen akzeptieren" und dem Button "Akzeptieren".
+In beiden Fällen bestätigen Sie den Schritt nochmals im Dialog "Einschreibungen akzeptieren" mit dem Häkchen "Einschreibungen akzeptieren" und dem Button "Akzeptieren". Danach stehen im persönlichen Kalender der Teilnehmer:innen statt der vorläufigen Einträge mit "BLOCKER:" vor dem Titel die Termine ihrer zugeteilten Themen, siehe [Themen im persönlichen Kalender](#topic_broker_participant_calendar).
 
 ![Warnung mit der Zahl der Einschreibungen und dem Hinweis auf die E-Mail an die Teilnehmenden, darunter das Häkchen zur Bestätigung](assets/course_element_topic_broker_confirm_assignment_v2_de.png){ class="shadow lightbox" title="Dialog Einschreibungen akzeptieren" }
 
 !!! tip "Tipp"
 
     Stehen nach Klick auf "Akzeptieren" noch Personen auf der Warteliste oder ohne Auswahl, können Sie diese manuell zuordnen (siehe [Korrektur der Einschreibung](#topic_broker_adjustment)).<br>
-    Das ist z.B. nötig, wenn eine Person bis zum Ende des Auswahlzeitraums kein Thema gewählt hat und der Algorithmus sie deshalb nicht zuordnen konnte.
+    Das ist z.B. nötig für eine Person, die bis zum Ende des Auswahlzeitraums ohne gewähltes Thema geblieben ist, denn der Algorithmus ordnet nur Personen mit einer Auswahl zu.
 
 
 [Zum Seitenanfang ^](#topic_broker)<br>
@@ -450,11 +452,11 @@ Mit dem Feld "Boost" können Kursbesitzer:innen und Betreuer:innen mit dem Recht
 
 ### Korrektur der Einschreibung (Themenzuordnung) durch Betreuer:innen {: #topic_broker_adjustment}
 
-Bleibt eine Person ohne Thema oder passt eine Zuordnung nicht, korrigieren Kursbesitzer:innen und Betreuer:innen mit dem Recht "Teilnehmer:innen bearbeiten" die Auswahl dieser Person, zum Beispiel in der Phase "Definitive Einschreibung ausstehend".
+Bleibt eine Person ohne Thema oder passt eine Zuordnung nicht, korrigieren Kursbesitzer:innen und Betreuer:innen mit dem Recht ["Teilnehmer:innen bearbeiten"](#topic_broker_edit_participants) die Auswahl dieser Person, zum Beispiel in der Phase "Definitive Einschreibung ausstehend".
 
 Wählen Sie dazu den Kursbaustein und klicken Sie im Tab "Teilnehmer:innen" auf das Plussymbol vor einem Namen in der Liste. Es öffnet sich die Detailansicht mit der Wahl und den Prioritäten dieser Person.
 
-Über die drei Punkte am Ende einer Zeile schreiben Sie die Person mit "Einschreiben" in dieses Thema ein, ziehen eine Einschreibung mit "Einschreibung zurückziehen" zurück oder entfernen das Thema mit "Auswahl zurücksetzen" aus ihrer Auswahl.
+Über die drei Punkte am Ende der Zeile eines Themas schreiben Sie die Person mit "Einschreiben" in dieses Thema ein, ziehen eine Einschreibung mit "Einschreibung zurückziehen" zurück oder entfernen das Thema mit "Auswahl zurücksetzen" aus ihrer Auswahl. Jede dieser Änderungen führt OpenOlat sofort im persönlichen Kalender der Person nach, auch vor Abschluss der Einschreibung (siehe [Themen im persönlichen Kalender](#topic_broker_participant_calendar)).
 
 ![Detailansicht einer Person mit geöffnetem Drei-Punkte-Menü eines Themas und den Optionen Einschreiben und Entfernen](assets/course_element_topic_broker_enrollment_manually_v2_de.png){ class="shadow lightbox" title="Tab Teilnehmer:innen in der Kursansicht" }
 
@@ -484,7 +486,7 @@ Wählen Sie dazu den Tab "Themen" und öffnen Sie durch Klick auf das "+" in der
 
 ![Geöffnetes Thema im Status Einschreibung abgeschlossen mit markiertem Button Einschreibungen bearbeiten](assets/course_element_topic_broker_modify_enrollment1_v2_de.png){ class="shadow lightbox" title="Tab Themen in der Kursansicht" }
 
-Jede Einschreibung lässt sich wieder aufheben, auch eine automatisch erstellte. Klicken Sie dazu im Dialog "Einschreibungen bearbeiten" auf "Austragen" in der Zeile der betreffenden Person.
+Jede Einschreibung lässt sich wieder aufheben, auch eine automatisch erstellte. Klicken Sie dazu im Dialog "Einschreibungen bearbeiten" auf "Austragen" in der Zeile der betreffenden Person. OpenOlat entfernt dann die Einträge dieses Themas aus dem persönlichen Kalender der Person.
 
 ![Liste der eingeschriebenen Personen mit dem Link Austragen je Zeile, darunter die leere Warteliste](assets/course_element_topic_broker_modify_enrollment2_v1_de.png){ class="shadow lightbox" title="Dialog Einschreibungen bearbeiten" }
 
@@ -533,7 +535,7 @@ Je nach Einstellung der Kursbesitzer:innen passen Sie während des Auswahlzeitra
 
 Wenn Sie aus vielen Themen wählen können, empfiehlt es sich, zunächst alle in Frage kommenden Themen in Ihre Auswahl aufzunehmen. In einem zweiten Schritt ordnen Sie diese Vorauswahl dann nach Ihren Prioritäten.
 
-Solange der Status "Auswahl im Gange" lautet, ändern Sie mit den Doppelpfeilen in der Spalte "Position" die Reihenfolge der Themen in der Liste "Meine Themen". Die Reihenfolge bestimmt die Priorität: Das oberste Thema trägt die Marke "Prio 1", das zweite "Prio 2" und so weiter. Bis zur Einschreibung haben die Themen den Status "Priorisiert". Themen über die erlaubte Anzahl hinaus tragen den Status "Überzählig". In die Einschreibung gehen die Themen mit dem Status "Priorisiert" ein.
+Solange der Status "Auswahl im Gange" lautet, ändern Sie mit den Doppelpfeilen in der Spalte "Position" die Reihenfolge der Themen in der Liste "Meine Themen". Die Reihenfolge bestimmt die Priorität: Das oberste Thema trägt die Marke "Prio 1", das zweite "Prio 2" und so weiter. Bis zur Einschreibung haben die Themen den Status "Priorisiert". Themen über die erlaubte Anzahl hinaus, die oben im Bereich "Themenbörse: Ablauf und Informationen" steht, tragen den Status "Überzählig". In die Einschreibung gehen die Themen mit dem Status "Priorisiert" ein. Ihre Termine trägt OpenOlat vorläufig in Ihren persönlichen Kalender ein, siehe [Themen im persönlichen Kalender](#topic_broker_participant_calendar).
 
 ![Liste Meine Themen mit den Marken Prio 1 und Prio 2, dem Status Priorisiert und den Doppelpfeilen in der Spalte Position, darunter der freie Platz Prio 3](assets/course_element_topic_broker_topic_participant_choose_priority_v2_de.png){ class="shadow lightbox" title="Liste Meine Themen · 2026.12.16" }
 
@@ -555,12 +557,48 @@ Sobald die Einschreibung abgeschlossen ist, erhalten Sie eine E-Mail mit Ihren E
 
 ### 4. Schritt: Einschreibung(en) abfragen {: #topic_broker_participant_step4}
 
-Sobald der Status "Einschreibung abgeschlossen" lautet, sehen Sie in der Liste "Meine Themen", für welche Themen Sie eingeschrieben sind: Diese Themen tragen den Status "Eingeschrieben".
-
-Erlauben die Kursbesitzer:innen das Zurückziehen, tragen Sie sich bis zur angezeigten Rückzugsfrist mit "Austragen" wieder aus einem Thema aus.
+Sobald der Status "Einschreibung abgeschlossen" lautet, sehen Sie in der Liste "Meine Themen", für welche Themen Sie eingeschrieben sind: Diese Themen tragen den Status "Eingeschrieben". Die Termine dieser Themen stehen in Ihrem persönlichen Kalender, siehe [Themen im persönlichen Kalender](#topic_broker_participant_calendar).
 
 ![Status Einschreibung abgeschlossen mit beiden Themen im Status Eingeschrieben](assets/course_element_topic_broker_participant_enrolled_v1_de.png){ class="shadow lightbox" title="Kursbaustein Themenbörse in der Ansicht als Teilnehmer:in" }
 
+Erlauben die Kursbesitzer:innen das Zurückziehen, tragen Sie sich bis zur angezeigten Rückzugsfrist mit "Austragen" wieder aus einem Thema aus. OpenOlat entfernt dann die Einträge dieses Themas aus Ihrem persönlichen Kalender.
+
+
+[Zum Seitenanfang ^](#topic_broker)<br>
+[nach oben (Perspektive Kursteilnehmer:in) ^](#topic_broker_participant)
+
+
+### Themen im persönlichen Kalender [:octicons-tag-16:{ title="ab Release 21.2 (OO-10086)" }](https://track.frentix.com/issue/OO-10086){:target="_blank"} {: #topic_broker_participant_calendar}
+
+Während Sie wählen, wissen Sie noch nicht, welches Thema Sie erhalten. Damit Sie die Termine aller Themen freihalten, die in Frage kommen, trägt OpenOlat sie vorläufig in Ihren persönlichen Kalender ein. Nach der Einschreibung stehen dort nur noch die Termine der Themen, die Sie erhalten haben. Den Kalender öffnen Sie im persönlichen Menü unter "Persönliche Werkzeuge" oder mit dem Kalender-Symbol in der Hauptnavigation, wenn Sie das Werkzeug dorthin verschoben haben (siehe [Persönliche Werkzeuge](../personal_menu/Personal_Tools/index.de.md)).
+
+![Drei Phasen: Thema A und B stehen als BLOCKER im Kalender, nach der Einschreibung bleibt das zugeteilte Thema A mit dem Hinweis Bestätigt, das überzählige Thema C erhält keinen Eintrag](assets/course_element_topic_broker_calendar_flow_v1_de.svg){ class="shadow lightbox" title="Themen der Themenbörse im persönlichen Kalender · 2026.12.16" }
+
+Solange der Status "Auswahl im Gange" oder "Definitive Einschreibung ausstehend" lautet, steht im Kalender für jedes Thema in Ihrer Liste "Meine Themen" ein Eintrag mit "BLOCKER:" vor dem Titel des Themas, bis zu der Anzahl Themen, die oben im Bereich "Themenbörse: Ablauf und Informationen" steht. Klicken Sie auf einen Eintrag, zeigt OpenOlat Datum, Zeit und Ort, den Hinweis "Provisorische Reservation: Das Thema ist in der eigenen Themenwahl priorisiert. Die Reservation wird entfernt, falls keine Einschreibung erfolgt." und den Titel des Kurses. Mit Klick auf den Titel öffnen Sie die Themenbörse.
+
+![Wochenansicht mit zwei BLOCKER-Einträgen für priorisierte Themen; geöffnet ist ein Eintrag mit Ort, dem Hinweis Provisorische Reservation und dem Link auf den Kurs](assets/course_element_topic_broker_calendar_blocker_v1_de.png){ class="shadow lightbox" title="Persönlicher Kalender, Wochenansicht · 2026.12.16" }
+
+Sobald die Einschreibung abgeschlossen ist, entfernt OpenOlat alle BLOCKER-Einträge. Die Termine der Themen mit dem Status "Eingeschrieben" stehen danach mit dem Titel des Themas und dem Hinweis "Bestätigt: Das Thema wurde zugeteilt, die Einschreibung ist erfolgt." im Kalender. Schreiben Kursbesitzer:innen oder Betreuer:innen Sie schon vorher in ein Thema ein, erhält dieses Thema sofort den bestätigten Eintrag, und Ihre übrigen Themen behalten ihren BLOCKER-Eintrag. Tragen Sie sich mit "Austragen" aus einem Thema aus, verschwinden die Einträge dieses Themas.
+
+![Wochenansicht mit den Einträgen zweier zugeteilter Kompaktseminare; geöffnet ist ein Eintrag mit dem Hinweis Bestätigt und dem Link auf den Kurs](assets/course_element_topic_broker_calendar_confirmed_v1_de.png){ class="shadow lightbox" title="Persönlicher Kalender, Wochenansicht · 2026.12.16" }
+
+Welche Einträge ein Thema erhält, hängt von seiner [Durchführung](#topic_broker_execution) ab:
+
+| Durchführung des Themas | Eintrag im Kalender |
+|---|---|
+| "Mit Einzelterminen" | ein Eintrag je Termin, mit Beginn und Ende sowie, falls erfasst, "Ort" und "Beschreibung" |
+| "Mit Zeitraum", "Beginn- und Enddatum" | ein ganztägiger Eintrag über den ganzen Zeitraum |
+| "Mit Zeitraum", "Eintägig" | ein ganztägiger Eintrag an diesem Tag |
+| "Mit Zeitraum" mit "Termine innerhalb des Datumsbereichs" | nur die einzelnen Termine |
+| "Mit Zeitraum", "Jederzeit" (ohne feste Zeiten) | kein Eintrag |
+
+![Kalenderwoche je Durchführung: Einzeltermine mit Zeit und Ort, Zeitraum und Eintägig ganztägig, bei Terminen innerhalb des Datumsbereichs nur die Termine, bei Jederzeit kein Eintrag](assets/course_element_topic_broker_calendar_execution_v1_de.svg){ class="shadow lightbox" title="Durchführung des Themas und Kalendereintrag · 2026.12.16" }
+
+OpenOlat verwaltet diese Einträge, im Kalender tragen sie ein Schloss-Symbol. Verschieben, ändern oder entfernen lassen sie sich nur über die Themenbörse: Ändert sich Ihre Wahl, Ihre Einschreibung oder das Thema, führt OpenOlat die Einträge selbst nach. Endet Ihre Teilnahme am Kurs, löschen die Kursbesitzer:innen den Kursbaustein oder legen sie den Kurs in den Papierkorb, entfernt OpenOlat die Einträge. Öffnen die Kursbesitzer:innen den [Auswahlzeitraum](#topic_broker_selection_period) nach der Einschreibung erneut, lautet der Status wieder "Auswahl im Gange", und Ihre gewählten Themen ohne Einschreibung stehen wieder als BLOCKER-Einträge im Kalender.
+
+Weil die Einträge in Ihrem persönlichen Kalender stehen, sehen Sie sie auch in einem anderen Kalenderprogramm, etwa im Google-Kalender oder in Outlook, wenn Sie Ihren persönlichen Kalender dort über [iCal](../personal_menu/Calendar.de.md#share) eingebunden haben.
+
+Die Einträge entstehen, sobald Systemadministrator:innen das Kalendermodul und den persönlichen Kalender eingeschaltet haben. Steht der [Kalender](../personal_menu/Calendar.de.md) in Ihren persönlichen Werkzeugen, ist beides eingeschaltet.
 
 [Zum Seitenanfang ^](#topic_broker)<br>
 [nach oben (Perspektive Kursteilnehmer:in) ^](#topic_broker_participant)
@@ -572,6 +610,8 @@ Erlauben die Kursbesitzer:innen das Zurückziehen, tragen Sie sich bis zur angez
 [Verwaltung und Organisation >](Course_Elements/Administration_and_Organisation/index.de.md)<br>
 [Kursbaustein "Themenvergabe" >](../learningresources/Course_Element_Topic_Assignment.de.md)<br>
 [Kursbaustein "Einschreibung" >](../learningresources/Course_Element_Enrolment.de.md)<br>
+[Persönliche Werkzeuge >](../personal_menu/Personal_Tools/index.de.md)<br>
+[Persönliche Werkzeuge: Kalender >](../personal_menu/Calendar.de.md)<br>
 [Kursbaustein "Auswahl" >](../learningresources/Course_Element_Selection.de.md)<br>
 [Importvorlagen >](../basic_concepts/Import_Templates.de.md)
 

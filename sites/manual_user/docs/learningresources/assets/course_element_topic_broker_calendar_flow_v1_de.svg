@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="460" viewBox="0 0 940 460" role="img" aria-labelledby="t d">
+  <title id="t">Themen der Themenbörse im persönlichen Kalender</title>
+  <desc id="d">Drei Phasen der Themenbörse: Auswahl im Gange, Definitive Einschreibung ausstehend, Einschreibung abgeschlossen. Thema A mit Priorität 1 steht als BLOCKER-Eintrag mit dem Hinweis Provisorische Reservation im Kalender und nach der Einschreibung mit seinem Titel und dem Hinweis Bestätigt. Thema B mit Priorität 2 steht als BLOCKER-Eintrag im Kalender, bis die Einschreibung abgeschlossen ist, und wird dann entfernt. Thema C auf Position 3 ist überzählig und erhält keinen Eintrag.</desc>
+  <rect x="0" y="0" width="940" height="460" fill="#FFFFFF"/>
+  <text x="30" y="40" font-family="'Roboto', sans-serif" font-size="20" font-weight="700" fill="#342C24">Themen der Themenbörse im persönlichen Kalender</text>
+  <text x="30" y="64" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Beispiel: Auswahl/Prioritäten pro Teilnehmer:in = 2, eine Einschreibung</text>
+
+  <!-- column headers -->
+  <rect x="250" y="86" width="210" height="50" rx="8" fill="#126365"/>
+  <text x="355" y="116" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Auswahl im Gange</text>
+  <rect x="470" y="86" width="210" height="50" rx="8" fill="#126365"/>
+  <text x="575" y="108" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Definitive Einschreibung</text>
+  <text x="575" y="126" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">ausstehend</text>
+  <rect x="690" y="86" width="220" height="50" rx="8" fill="#0F5456"/>
+  <text x="800" y="116" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Einschreibung abgeschlossen</text>
+
+  <!-- row labels -->
+  <text x="30" y="178" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#2D2926">Thema A</text>
+  <text x="30" y="196" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Priorität 1, zugeteilt</text>
+  <text x="30" y="250" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#2D2926">Thema B</text>
+  <text x="30" y="268" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Priorität 2, nicht zugeteilt</text>
+  <text x="30" y="322" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#2D2926">Thema C</text>
+  <text x="30" y="340" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Position 3, Überzählig</text>
+
+  <!-- row A -->
+  <rect x="250" y="156" width="210" height="52" rx="8" fill="#F2AF40"/>
+  <text x="355" y="180" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#2D2926">BLOCKER: Thema A</text>
+  <text x="355" y="198" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Provisorische Reservation</text>
+  <rect x="470" y="156" width="210" height="52" rx="8" fill="#F2AF40"/>
+  <text x="575" y="180" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#2D2926">BLOCKER: Thema A</text>
+  <text x="575" y="198" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Provisorische Reservation</text>
+  <rect x="690" y="156" width="220" height="52" rx="8" fill="#B2CF42"/>
+  <text x="800" y="180" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#2D2926">Thema A</text>
+  <text x="800" y="198" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Bestätigt</text>
+
+  <!-- row B -->
+  <rect x="250" y="228" width="210" height="52" rx="8" fill="#F2AF40"/>
+  <text x="355" y="252" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#2D2926">BLOCKER: Thema B</text>
+  <text x="355" y="270" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Provisorische Reservation</text>
+  <rect x="470" y="228" width="210" height="52" rx="8" fill="#F2AF40"/>
+  <text x="575" y="252" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#2D2926">BLOCKER: Thema B</text>
+  <text x="575" y="270" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Provisorische Reservation</text>
+  <rect x="690" y="228" width="220" height="52" rx="8" fill="#FFFFFF" stroke="#8F1F40" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="800" y="259" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" fill="#8F1F40">entfernt</text>
+
+  <!-- row C -->
+  <rect x="250" y="300" width="210" height="52" rx="8" fill="#FFFFFF" stroke="#2D2926" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="355" y="331" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">kein Eintrag</text>
+  <rect x="470" y="300" width="210" height="52" rx="8" fill="#FFFFFF" stroke="#2D2926" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="575" y="331" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">kein Eintrag</text>
+  <rect x="690" y="300" width="220" height="52" rx="8" fill="#FFFFFF" stroke="#2D2926" stroke-width="1" stroke-dasharray="6 4"/>
+  <text x="800" y="331" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">kein Eintrag</text>
+
+  <!-- footer -->
+  <rect x="30" y="376" width="880" height="64" rx="10" fill="rgba(18, 99, 101, 0.12)"/>
+  <text x="50" y="402" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Zurückziehen oder Austragen: Die Einträge des Themas verschwinden sofort.</text>
+  <text x="50" y="424" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Schreibt eine Betreuer:in vor Abschluss ein, erscheint der bestätigte Eintrag sofort. Alle Einträge verweisen auf den Kursbaustein.</text>
+</svg>

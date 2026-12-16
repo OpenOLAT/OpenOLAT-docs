@@ -9,8 +9,8 @@ Name | Kalender
 Icon | :o_icon_o_icon_calendar:
 Verfügbar seit | Release 7.1 oder früher
 Funktionsgruppe | Persönliche Werkzeuge
-Verwendungszweck | Termine aus Kursen, Gruppen und dem eigenen Kalender an einem Ort
-Spezialität / Hinweis | Erscheint nur, wenn die Administration das Kalendermodul und den persönlichen Kalender einschaltet
+Verwendungszweck | Termine aus Kursen, Gruppen, Themenbörsen und dem eigenen Kalender an einem Ort
+Spezialität / Hinweis | Erscheint, wenn Systemadministrator:innen das Kalendermodul und den persönlichen Kalender einschalten
 
 Die Kalenderfunktion steht Ihnen an verschiedenen Orten zur Verfügung:
 
@@ -29,7 +29,7 @@ Die Kalenderfunktion steht Ihnen an verschiedenen Orten zur Verfügung:
 
 !!! info "Wichtig"
 
-    Wenn Sie in der Liste Ihrer persönlichen Werkzeuge keinen Kalender finden, haben Systemadministrator:innen ihn in der System-Administration ausgeschaltet:<br>
+    Den Kalender in der Liste Ihrer persönlichen Werkzeuge schalten Systemadministrator:innen in der System-Administration ein:<br>
     `Administration > Core-Konfiguration > Kalender`
 
 
@@ -70,7 +70,7 @@ Ein Termin kann auch mit Drag&Drop verschoben werden.
 
 !!! info "Wichtig"
 
-    Verknüpfungen zu Kursbausteinen können nur im Kurskalender erstellt werden. Bei den anderen Kalendern erscheint der Kommentar: _Keine Verknüpfung möglich_.
+    Verknüpfungen zu Kursbausteinen können nur im Kurskalender erstellt werden. Bei den anderen Kalendern erscheint der Kommentar "Keine Verknüpfung möglich."
 
 
 
@@ -120,8 +120,9 @@ Je nach Kalenderart (Persönlicher Kalender, Gruppenkalender, Kurskalender) unte
 Im persönlichen Kalender werden angezeigt:
 
 1. Die selbst in diesem Kalender eingetragenen persönlichen Termine.
-2. Andere eigenständige Kalender, die in der Kalenderliste für die gemeinsame Ansicht ausgewählt wurden.<br> Z.B. ein Gruppen- oder Kurskalender.
-3. **Aggregierte Kalender**<br> Aggregierte Kalender haben ihrerseits Termine wieder aus mehreren verschiedenen Kalendern zusammengezogen. Bei aggregierten Kalendern ist zu beachten, dass OpenOlat nicht auflösen kann, woher die Termine ursprünglich kamen. Ein eingebundener aggregierter Kalender liefert diese Herkunftsinformation für die einzelnen Termine nicht mit, lediglich welche Kalender darin enthalten sind.
+2. Die Termine, die OpenOlat selbst einträgt: die Termine der Themen, die Sie in einer [Themenbörse](../learningresources/Course_Element_Topic_Broker.de.md#topic_broker_participant_calendar) priorisiert haben oder für die Sie eingeschrieben sind (siehe [Managed Kalender](#managed)).
+3. Andere eigenständige Kalender, die in der Kalenderliste für die gemeinsame Ansicht ausgewählt wurden.<br> Z.B. ein Gruppen- oder Kurskalender.
+4. **Aggregierte Kalender**<br> Aggregierte Kalender haben ihrerseits Termine wieder aus mehreren verschiedenen Kalendern zusammengezogen. Ein eingebundener aggregierter Kalender liefert nur mit, welche Kalender er enthält, ohne die Herkunft der einzelnen Termine.
 
 !!! info "Aggregierte Kalender"
 
@@ -168,7 +169,7 @@ Mit Klick auf den kleinen Pfeil daneben erscheint der Eintrag "Kalender via URL 
 
 ![Markiert ist die Schaltfläche Datei importieren oben rechts in der Kalenderliste, daneben das geöffnete Pfeilmenü mit dem Eintrag Kalender via URL importieren](assets/pers_menu_calendar_list_add_v1_de.png){ class="shadow lightbox" title="Kalenderliste, Schaltfläche Datei importieren" }
 
-Ein Kalender, den Sie per URL importieren, muss über das öffentliche Internet erreichbar sein. Ist in der System-Administration der Schutz "SSRF-Mitigation" eingeschaltet, weist OpenOlat Adressen aus dem lokalen Netz ab, etwa einen Kalenderserver im Netz Ihrer Organisation. Beim Import als neuer Kalender erscheint dann die Meldung "Die Kalender-Datei konnte nicht geschrieben werden. Bitte versuchen Sie es später nochmals.", beim Import über die 3 Punkte in einen bestehenden Kalender die Meldung "Das Kalender-Dateiformat ist nicht korrekt. Bitte überprüfen Sie die URL." Dieselben Meldungen erscheinen auch bei einer falschen Adresse oder einem Netzwerkfehler. Eine Adresse aus dem lokalen Netz lässt sich nur über eine Ausnahme in der Serverkonfiguration freigeben, siehe [Sicherheit](../../manual_admin/administration/Login_Security.de.md#ssrf). Wenden Sie sich dafür an Ihre Administration. [:octicons-tag-16:{ title="ab Release 21.1 (OO-9310)" }](https://track.frentix.com/issue/OO-9310)
+Ein Kalender, den Sie per URL importieren, muss über das öffentliche Internet erreichbar sein. Ist in der System-Administration der Schutz "SSRF-Mitigation" eingeschaltet, weist OpenOlat Adressen aus dem lokalen Netz ab, etwa einen Kalenderserver im Netz Ihrer Organisation. Beim Import als neuer Kalender erscheint dann die Meldung "Die Kalender-Datei konnte nicht geschrieben werden. Bitte versuchen Sie es später nochmals.", beim Import über die 3 Punkte in einen bestehenden Kalender die Meldung "Das Kalender-Dateiformat ist nicht korrekt. Bitte überprüfen Sie die URL." Dieselben Meldungen erscheinen auch bei einer falschen Adresse oder einem Netzwerkfehler. Eine Adresse aus dem lokalen Netz lässt sich nur über eine Ausnahme in der Serverkonfiguration freigeben, siehe [Sicherheit](../../manual_admin/administration/Login_Security.de.md#ssrf). Für eine Änderung wenden Sie sich an Ihre Organisation. [:octicons-tag-16:{ title="ab Release 21.1 (OO-9310)" }](https://track.frentix.com/issue/OO-9310)
 
 
 !!! info "Beachten Sie:"
@@ -229,6 +230,8 @@ Wenn Sie Ihre OpenOlat-Termine in einem anderen Kalenderprogramm sehen möchten,
 
 Andere Systeme, zum Beispiel PerformX, können über die REST-Schnittstelle Termine in OpenOlat-Kalender schreiben. Solche Termine heissen managed Termine, sie verwaltet das andere System. Im Kalender tragen sie ein Schloss-Symbol.
 
+Auch OpenOlat selbst schreibt managed Termine, zum Beispiel für die Themen einer [Themenbörse](../learningresources/Course_Element_Topic_Broker.de.md#topic_broker_participant_calendar) in den persönlichen Kalender der Teilnehmer:innen. Verschieben, ändern oder entfernen lassen sich diese Termine nur über die Themenbörse: Ändert sich die Wahl, die Einschreibung oder das Thema, führt OpenOlat die Termine selbst nach. [:octicons-tag-16:{ title="ab Release 21.2 (OO-10086)" }](https://track.frentix.com/issue/OO-10086)
+
 
 !!! info "Wichtig"
 
@@ -246,6 +249,7 @@ Andere Systeme, zum Beispiel PerformX, können über die REST-Schnittstelle Term
 [Kurse finden >](../area_modules/Courses.de.md)<br>
 [Persönliches Menü >](../personal_menu/index.de.md)<br>
 [Persönliche Werkzeuge >](Personal_Tools/index.de.md)<br>
+[Kursbaustein "Themenbörse" >](../learningresources/Course_Element_Topic_Broker.de.md)<br>
 [Sicherheit >](../../manual_admin/administration/Login_Security.de.md)<br>
 [Course Planner: Durchführungen >](../area_modules/Course_Planner_Implementations/index.de.md)<br>
 [Course Planner: Räume >](../area_modules/Course_Planner_Rooms.de.md)<br>

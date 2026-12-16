@@ -41,7 +41,7 @@ The problem is known as the "stable matching" problem. Details on the implementa
 The assignment of topics in the course element "Topic broker" therefore takes place in 2 steps:
 
 - Choice of topics and indication of personal priorities (first choice, second choice, etc.).
-- After the selection period has ended, OpenOlat assigns the topics. If a topic was requested with first priority more often than there are places available, the fair algorithm distributes the places based on the second priority.
+- After the selection period has ended, OpenOlat assigns the topics. If more people request a topic with first priority than there are places available, the fair algorithm distributes the places based on the second priority.
 
 
 ![Timeline of the three phases Selection in progress, Final enrolment pending and Enrollment done](assets/course_element_topic_broker_periods_v1_en.png){ class="shadow lightbox" title="Phases of the topic broker" }
@@ -49,7 +49,7 @@ The assignment of topics in the course element "Topic broker" therefore takes pl
 
 !!! info "Important"
 
-    OpenOlat distributes the topics among the participants who have selected topics by the end of the selection period. Anyone who joins the course afterwards only receives a topic manually, see [Correction of the enrolment](#topic_broker_adjustment). The topic broker is therefore not suitable for courses that new participants join continuously.
+    OpenOlat distributes the topics among the participants who have selected topics by the end of the selection period. Anyone who joins the course afterwards only receives a topic manually, see [Correction of the enrolment](#topic_broker_adjustment). For courses that new participants join continuously, the course elements ["Topic assignment"](Course_Element_Topic_Assignment.md) and ["Enrollment"](Course_Element_Enrolment.md) are therefore suitable, where participants enrol themselves with their choice.
 
 [To the top of the page ^](#topic_broker)
 
@@ -149,7 +149,7 @@ With the toggle "Show advanced configuration" on the right-hand side, you grant 
 
 ##### Edit participants {: #topic_broker_edit_participants}
 
-By default, the right to override and edit a selected topic is reserved for the course owners. With the checkbox "Coach", the coaches also receive this right. (Without the right, they only have read access if they choose one of the names.) However, the override option should only be used in exceptional cases, as it runs counter to the actual intention of enabling fair distribution through a neutral algorithm.<br>
+By default, the right to override and edit a selected topic is reserved for the course owners. With the checkbox "Coach", the coaches also receive this right. Otherwise, coaches only view the selection of a person when they choose one of the names. Use overriding only in exceptional cases, as it runs counter to the actual intention of enabling fair distribution through a neutral algorithm.<br>
 With the toggle "Show advanced configuration" on the right-hand side, you also grant this right specifically to roles, individual persons or groups.
 
 [To the top of the page ^](#topic_broker)<br>
@@ -186,9 +186,11 @@ If the toggle is switched on, this field appears by default as a column in the t
 
 ### "Topics" tab (Capturing topics) {: #topic_broker_setup_tab_topic}
 
-Course owners add the selectable topics in the course editor in the "Topics" tab and describe them there with "Add topic". The same is also possible in the course view when you select the course element, depending on the configuration also by coaches.
+Course owners add the selectable topics in the course editor in the "Topics" tab and describe them there with "Add topic". The same is also possible in the course view when you select the course element, with the right ["Edit topic"](#topic_broker_edit_topic) also by coaches.
 
 The list of topics shows "Identifier", "Title", "Min." and "Max." among others for each topic. When a topic takes place is shown in the columns "Begin/First date", "End/Last date", "Schedule" with "Anytime", "Fixed period" or "Specific dates", and "Number of dates". Click the "+" in front of a topic to open its detail view. For a topic "With specific dates", the line "Schedule" shows the number of specific dates with the first and the last date, below it is the table "Dates" with "Date", "Time" and, if entered, "Location" and "Description". For a topic "With fixed period" with [dates within range](#topic_broker_execution_type), the line "Execution period" also shows the number of dates.
+
+OpenOlat enters the period and the dates of a topic in the personal calendar of the participants who have prioritized the topic or are enrolled in it. If you change the title, the schedule or the dates of a topic or delete it, OpenOlat updates these entries, see [Topics in the personal calendar](#topic_broker_participant_calendar).
 
 ![Topic list with the columns Identifier, Title, Min., Max., Created by and ECTS points, the button Add topic with the entry Import topics is marked](assets/course_element_topic_broker_topics_v1_de.png){ class="shadow lightbox" title="Topics tab in the course editor" }
 
@@ -399,17 +401,17 @@ When the assignment algorithm is triggered manually, several runs are possible. 
 
 Once you have decided on a run (an assignment result), OpenOlat enrols the participants according to this assignment:
 
-- "Accept enrollments" then informs the participants with a selection by e-mail about their enrolments.
+- "Accept enrollments" then informs the participants who have made a selection by e-mail about their enrolments.
 - "Accept enrollments without notification" enrols without sending an e-mail.
 
-In both cases, you confirm the step again in the dialog "Accept enrollments" with the checkbox "Accept enrollments" and the button "Accept".
+In both cases, you confirm the step again in the dialog "Accept enrollments" with the checkbox "Accept enrollments" and the button "Accept". Afterwards, the personal calendar of the participants shows the dates of their assigned topics instead of the provisional entries with "BLOCKER:" before the title, see [Topics in the personal calendar](#topic_broker_participant_calendar).
 
 ![Warning with the number of enrolments and the note about the e-mail to the participants, below it the checkbox for confirmation](assets/course_element_topic_broker_confirm_assignment_v2_de.png){ class="shadow lightbox" title="Accept enrollments dialog" }
 
 !!! tip "Tip"
 
     If there are still people on the waiting list or without selection after clicking "Accept", you can assign them manually (see [Correction of the enrolment](#topic_broker_adjustment)).<br>
-    This is necessary, for example, if a person has not selected a topic by the end of the selection period and the algorithm therefore could not assign them.
+    This is necessary, for example, for a person who has remained without a selected topic by the end of the selection period, because the algorithm only assigns persons with a selection.
 
 
 [To the top of the page ^](#topic_broker)<br>
@@ -452,11 +454,11 @@ With the field "Boost", course owners and coaches with the right "Edit participa
 
 ### Correction of topic assignment/enrolment by coaches {: #topic_broker_adjustment}
 
-If a person remains without a topic or an assignment does not fit, course owners and coaches with the right "Edit participants" correct the selection of this person, for example in the phase "Final enrollment pending".
+If a person remains without a topic or an assignment does not fit, course owners and coaches with the right ["Edit participants"](#topic_broker_edit_participants) correct the selection of this person, for example in the phase "Final enrollment pending".
 
 To do so, select the course element and click the plus icon in front of a name in the list in the "Participants" tab. The detail view with the choice and the priorities of this person opens.
 
-Using the three dots at the end of a row, you enrol the person in this topic with "Enroll", withdraw an enrolment with "Withdraw enrollment" or remove the topic from their selection with "Reset selection".
+Using the three dots at the end of the row of a topic, you enrol the person in this topic with "Enroll", withdraw an enrolment with "Withdraw enrollment" or remove the topic from their selection with "Reset selection". OpenOlat updates the personal calendar of the person immediately after each of these changes, even before the enrolment is done (see [Topics in the personal calendar](#topic_broker_participant_calendar)).
 
 ![Detail view of a person with an open three-dot menu of a topic and the options Enroll and Remove](assets/course_element_topic_broker_enrollment_manually_v2_de.png){ class="shadow lightbox" title="Participants tab in the course view" }
 
@@ -486,7 +488,7 @@ To do so, select the "Topics" tab and open a topic by clicking the "+" in the fi
 
 ![Expanded topic in the status Enrollment done with the button Edit enrolments marked](assets/course_element_topic_broker_modify_enrollment1_v2_de.png){ class="shadow lightbox" title="Topics tab in the course view" }
 
-Every enrolment can be cancelled again, including one created automatically. To do so, click "Withdraw" in the dialog "Edit enrollments" in the row of the person concerned.
+Every enrolment can be cancelled again, including one created automatically. To do so, click "Withdraw" in the dialog "Edit enrollments" in the row of the person concerned. OpenOlat then removes the entries of this topic from the personal calendar of the person.
 
 ![List of enrolled persons with the link Withdraw per row, below it the empty waiting list](assets/course_element_topic_broker_modify_enrollment2_v1_de.png){ class="shadow lightbox" title="Edit enrollments dialog" }
 
@@ -535,7 +537,7 @@ Depending on the settings of the course owners, you adjust the number of your en
 
 If you have many topics to choose from, it is advisable to first include all possible topics in your selection. In a second step, you then rank this preselection by your priorities.
 
-As long as the status is "Selection in progress", you change the order of the topics in the list "My topics" with the double arrows in the column "Position". The order determines the priority: the top topic has the tag "Prio 1", the second "Prio 2" and so on. Until the enrolment, the topics have the status "Prioritized". Topics beyond the permitted number have the status "Over limit". The topics with the status "Prioritized" go into the enrolment.
+As long as the status is "Selection in progress", you change the order of the topics in the list "My topics" with the double arrows in the column "Position". The order determines the priority: the top topic has the tag "Prio 1", the second "Prio 2" and so on. Until the enrolment, the topics have the status "Prioritized". Topics beyond the permitted number, which is shown at the top in the section "Topic broker: Procedure and information", have the status "Over limit". The topics with the status "Prioritized" go into the enrolment. OpenOlat enters their dates provisionally in your personal calendar, see [Topics in the personal calendar](#topic_broker_participant_calendar).
 
 ![List My topics with the tags Prio 1 and Prio 2, the status Prioritized and the double arrows in the column Position, below them the free slot Prio 3](assets/course_element_topic_broker_topic_participant_choose_priority_v2_en.png){ class="shadow lightbox" title="List My topics · 2026.12.16" }
 
@@ -557,12 +559,48 @@ As soon as the enrolment is done, you receive an e-mail with your enrolments, un
 
 ### 4. Step: Request enrolment(s) {: #topic_broker_participant_step4}
 
-As soon as the status is "Enrollment done", you see in the list "My topics" for which topics you are enrolled: these topics have the status "Enrolled".
-
-If the course owners allow withdrawing, you withdraw from a topic with "Withdraw" until the displayed withdraw deadline.
+As soon as the status is "Enrollment done", you see in the list "My topics" for which topics you are enrolled: these topics have the status "Enrolled". The dates of these topics are in your personal calendar, see [Topics in the personal calendar](#topic_broker_participant_calendar).
 
 ![Status Enrollment done with both topics in the status Enrolled](assets/course_element_topic_broker_participant_enrolled_v1_de.png){ class="shadow lightbox" title="Course element Topic broker in the participant view" }
 
+If the course owners allow withdrawing, you withdraw from a topic with "Withdraw" until the displayed withdraw deadline. OpenOlat then removes the entries of this topic from your personal calendar.
+
+
+[To the top of the page ^](#topic_broker)<br>
+[Up (Course participant perspective) ^](#topic_broker_participant)
+
+
+### Topics in the personal calendar [:octicons-tag-16:{ title="from Release 21.2 (OO-10086)" }](https://track.frentix.com/issue/OO-10086){:target="_blank"} {: #topic_broker_participant_calendar}
+
+While you choose, you do not yet know which topic you will get. So that you can keep the dates of all topics in question free, OpenOlat enters them provisionally in your personal calendar. After the enrolment, only the dates of the topics you received remain there. You open the calendar in the personal menu under "User tools", or with the calendar icon in the main navigation if you have moved the tool there (see [User tools](../personal_menu/Personal_Tools/index.md)).
+
+![Three phases: topics A and B appear as BLOCKER in the calendar, after enrollment the assigned topic A remains with the note Confirmed, topic C, which is over limit, gets no entry](assets/course_element_topic_broker_calendar_flow_v1_en.svg){ class="shadow lightbox" title="Topics of the topic broker in the personal calendar · 2026.12.16" }
+
+As long as the status is "Selection in progress" or "Final enrollment pending", the calendar shows an entry with "BLOCKER:" before the title of the topic for each topic in your list "My topics", up to the number of topics shown at the top in the section "Topic broker: Procedure and information". If you click an entry, OpenOlat shows the date, time and location, the note "Provisional reservation: the topic is prioritized in the personal topic selection. The reservation will be removed if no enrollment takes place." and the title of the course. Click the title to open the topic broker.
+
+![Week view with two BLOCKER entries for prioritized topics; one entry is open with the location, the note Provisional reservation and the link to the course](assets/course_element_topic_broker_calendar_blocker_v1_en.png){ class="shadow lightbox" title="Personal calendar, week view · 2026.12.16" }
+
+As soon as enrollment is done, OpenOlat removes all BLOCKER entries. The dates of the topics with the status "Enrolled" are then in the calendar with the title of the topic and the note "Confirmed: the topic has been assigned and enrollment is complete.". If course owners or coaches enrol you in a topic before that, this topic gets the confirmed entry at once, and your other topics keep their BLOCKER entry. If you withdraw from a topic with "Withdraw", the entries of this topic disappear.
+
+![Week view with the entries of two assigned workshops; one entry is open with the note Confirmed and the link to the course](assets/course_element_topic_broker_calendar_confirmed_v1_en.png){ class="shadow lightbox" title="Personal calendar, week view · 2026.12.16" }
+
+Which entries a topic gets depends on its [schedule](#topic_broker_execution):
+
+| Schedule of the topic | Entry in the calendar |
+|---|---|
+| "With specific dates" | one entry per date, with begin and end and, if entered, "Location" and "Description" |
+| "With fixed period", "Begin and end date" | one all-day entry over the whole period |
+| "With fixed period", "One-day" | one all-day entry on this day |
+| "With fixed period" with "Dates within range" | only the individual dates |
+| "With fixed period", "Anytime" (no fixed times) | no entry |
+
+![Calendar week per schedule: specific dates with time and location, fixed period and One-day all-day, with dates within range only the dates, with Anytime no entry](assets/course_element_topic_broker_calendar_execution_v1_en.svg){ class="shadow lightbox" title="Schedule of the topic and calendar entry · 2026.12.16" }
+
+OpenOlat manages these entries, in the calendar they show a lock icon. They can only be moved, changed or removed via the topic broker: if your selection, your enrolment or the topic changes, OpenOlat updates the entries itself. If your participation in the course ends, the course owners delete the course element or move the course to the trash, OpenOlat removes the entries. If the course owners open the [selection period](#topic_broker_selection_period) again after the enrolment, the status is "Selection in progress" again, and your selected topics without enrolment appear again as BLOCKER entries in the calendar.
+
+Because the entries are in your personal calendar, you also see them in another calendar program, for example in Google Calendar or in Outlook, if you have integrated your personal calendar there via [iCal](../personal_menu/Calendar.md#share).
+
+The entries are created as soon as system administrators have switched on the calendar module and the personal calendar. If the [calendar](../personal_menu/Calendar.md) is listed in your user tools, both are switched on.
 
 [To the top of the page ^](#topic_broker)<br>
 [Up (Course participant perspective) ^](#topic_broker_participant)
@@ -574,6 +612,8 @@ If the course owners allow withdrawing, you withdraw from a topic with "Withdraw
 [Administration and organisation >](Course_Elements/Administration_and_Organisation/index.md)<br>
 [Course element "Topic assignment" >](../learningresources/Course_Element_Topic_Assignment.md)<br>
 [Course element "Enrollment" >](../learningresources/Course_Element_Enrolment.md)<br>
+[User tools >](../personal_menu/Personal_Tools/index.md)<br>
+[User tools: Calendar >](../personal_menu/Calendar.md)<br>
 [Course element "Selection" >](../learningresources/Course_Element_Selection.md)<br>
 [Import templates >](../basic_concepts/Import_Templates.md)
 

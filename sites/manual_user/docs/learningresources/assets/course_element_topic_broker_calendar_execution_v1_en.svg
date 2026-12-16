@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="470" viewBox="0 0 940 470" role="img" aria-labelledby="t d">
+  <title id="t">Schedule of the topic and calendar entry</title>
+  <desc id="d">With specific dates, there is one entry per date with time, location and description. With fixed period and Begin and end date, there is one all-day entry over the whole period; with One-day, one all-day entry on this day. With fixed period and Dates within range, there are entries for the dates only. With Anytime, there is no entry.</desc>
+  <rect x="0" y="0" width="940" height="470" fill="#FFFFFF"/>
+  <text x="30" y="40" font-family="'Roboto', sans-serif" font-size="20" font-weight="700" fill="#342C24">Schedule of the topic and calendar entry</text>
+  <text x="30" y="64" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">One week in the personal calendar, Monday to Friday</text>
+
+  <!-- day grid header -->
+  <g font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926" text-anchor="middle">
+    <text x="532" y="92">Mon</text><text x="616" y="92">Tue</text><text x="700" y="92">Wed</text><text x="784" y="92">Thu</text><text x="868" y="92">Fri</text>
+  </g>
+  <g stroke="rgba(18, 99, 101, 0.25)" stroke-width="1">
+    <line x1="490" y1="100" x2="490" y2="440"/><line x1="574" y1="100" x2="574" y2="440"/><line x1="658" y1="100" x2="658" y2="440"/><line x1="742" y1="100" x2="742" y2="440"/><line x1="826" y1="100" x2="826" y2="440"/><line x1="910" y1="100" x2="910" y2="440"/>
+  </g>
+
+  <!-- row 1 Einzeltermine -->
+  <rect x="30" y="108" width="440" height="56" rx="8" fill="rgba(18, 99, 101, 0.12)"/>
+  <text x="46" y="132" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">With specific dates</text>
+  <text x="46" y="152" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">one entry per date, with time, Location and Description</text>
+  <rect x="496" y="114" width="72" height="44" rx="6" fill="#126365"/>
+  <text x="532" y="134" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="11" fill="#FFFFFF">09:00-12:00</text>
+  <text x="532" y="150" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="11" fill="#FFFFFF">Room 1</text>
+  <rect x="748" y="114" width="72" height="44" rx="6" fill="#126365"/>
+  <text x="784" y="134" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="11" fill="#FFFFFF">14:00-16:00</text>
+  <text x="784" y="150" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="11" fill="#FFFFFF">Room 2</text>
+
+  <!-- row 2 Zeitraum -->
+  <rect x="30" y="176" width="440" height="56" rx="8" fill="rgba(18, 99, 101, 0.12)"/>
+  <text x="46" y="200" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">With fixed period, Begin and end date</text>
+  <text x="46" y="220" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">one all-day entry over the whole period</text>
+  <rect x="580" y="190" width="240" height="28" rx="6" fill="#11624F"/>
+  <text x="700" y="209" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="12" fill="#FFFFFF">all-day Tue to Thu</text>
+
+  <!-- row 3 Eintägig -->
+  <rect x="30" y="244" width="440" height="56" rx="8" fill="rgba(18, 99, 101, 0.12)"/>
+  <text x="46" y="268" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">With fixed period, One-day</text>
+  <text x="46" y="288" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">one all-day entry on this day</text>
+  <rect x="664" y="258" width="72" height="28" rx="6" fill="#11624F"/>
+  <text x="700" y="277" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="12" fill="#FFFFFF">all-day</text>
+
+  <!-- row 4 Termine innerhalb -->
+  <rect x="30" y="312" width="440" height="56" rx="8" fill="rgba(18, 99, 101, 0.12)"/>
+  <text x="46" y="336" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">With fixed period and Dates within</text>
+  <text x="46" y="356" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">range: only the dates</text>
+  <rect x="580" y="326" width="240" height="28" rx="6" fill="#FFFFFF" stroke="#2D2926" stroke-dasharray="6 4"/>
+  <text x="586" y="376" font-family="'Roboto', sans-serif" font-size="11" fill="#2D2926">dashed: period, no entry for it</text>
+  <rect x="664" y="318" width="72" height="44" rx="6" fill="#126365"/>
+  <text x="700" y="345" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="11" fill="#FFFFFF">10:00-11:30</text>
+
+  <!-- row 5 Jederzeit -->
+  <rect x="30" y="380" width="440" height="56" rx="8" fill="rgba(18, 99, 101, 0.12)"/>
+  <text x="46" y="404" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">With fixed period, Anytime</text>
+  <text x="46" y="424" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">no entry</text>
+  <text x="700" y="414" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#8F1F40">no entry</text>
+</svg>
