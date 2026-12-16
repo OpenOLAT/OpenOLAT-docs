@@ -160,6 +160,64 @@ Under "Access data" you see your WebDAV username. If you have an OpenOlat passwo
 ---
 
 
+## Tab MCP [:octicons-tag-16:{ title="from Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912) {: #tab_mcp}
+
+If you work with an AI client such as Claude Code, ask it directly about your courses, your events of the week or your open to-dos. For this, the client connects to OpenOlat with a personal MCP token and works in your name. It sees and does only what you may see and do in OpenOlat. Keep the token secret like a password.
+
+You find the tab "MCP" in the personal menu under:<br>
+`Personal menu > Settings > Tab "MCP"`
+
+You see the tab with a registered account as soon as the administration has switched on the [MCP server](../../manual_admin/administration/MCP_server.md). Your access is governed by a profile: it defines which functions your AI client calls in OpenOlat. These functions are called tools. If an active profile applies to your account, the tab shows the note "Fair use" and the sections "Your tools" and "Your tokens".
+
+![The tab MCP shows the note Fair use, under Your tools what your AI client may read and modify, and under Your tokens each token with its expiry date](assets/pers_menu_settings_tab_mcp_v1_en.png){ class="shadow lightbox" title="Tab MCP under Personal menu > Settings · 2026.12.16" }
+
+If the tab only shows "Your account has no MCP access. Ask your administrator.", no active profile applies to your account. The administration of your organisation assigns a profile to you or activates it.
+
+
+### Fair use {: #tab_mcp_fair_use}
+
+Below the introduction of the tab is the note "Fair use". Access through an MCP client belongs to your personal account and counts like a login to OpenOlat. Use it for your own learning and work. Automated mass queries, continuous polling in the background and passing a token to other persons or systems are not permitted. The terms of use of your organisation apply. By default, OpenOlat records the calls of tools that change data and the rejected requests of your client in an audit log that the system administrators can view.
+
+
+### Your tools {: #tab_mcp_tools}
+
+The section "Your tools" shows what your AI client may read and modify in OpenOlat. The tools are arranged in a tree by groups, for example "Courses" or "Projects", with one column each for "Read" and "Modify". The note above the tree states how many requests per minute your client may make. Depending on your profiles, the tools cover these groups:
+
+* "General": for whom the client acts and which tools you get.
+* "Courses": your courses from "My courses" and the details of a course, with your progress as far as OpenOlat shows it to you.
+* "Events / Absences": your events as a participant or as a teacher and, as a teacher, the events with absences still to be recorded.
+* "Subscriptions": the news from your subscriptions, at most 30 days back. Your client queries this news at most 10 times per minute.
+* "Projects": read projects, notes, files, appointments, milestones, decisions and the timeline and, with the modifying tools, edit them.
+* "To-dos": read your to-dos, create and edit personal to-dos and to-dos in projects.
+
+Which tools persons get is defined by the administration. If a tool you need is missing, contact them.
+
+
+### Create token {: #tab_mcp_create_token}
+
+1. In the section "Your tokens", click "Create token".
+2. Under "Label", enter a name by which you recognise the token later, for example "Claude Code on my laptop".
+3. Click "Create". By doing so, you accept the fair use of the MCP access.
+4. The dialog "New MCP token" shows the token. Copy it now with "Copy token". OpenOlat shows the token only this once.
+5. If Claude Code is installed on your computer, copy the ready-made command under "Command for Claude Code" with "Copy command" and run it in a terminal on this computer. Claude Code is then connected to OpenOlat. The command also contains the address of the MCP server, which another AI client needs together with the token.
+6. Close the dialog with "I have copied the token".
+
+![The dialog New MCP token shows the token with Copy token and the ready-made command for Claude Code with Copy command, I have copied the token closes it](assets/pers_menu_settings_tab_mcp_token_created_v1_de.png){ class="shadow lightbox" title="Dialog New MCP token in the tab MCP under Personal menu > Settings · 2026.12.16" }
+
+If you no longer have the token later, revoke it and create a new one.
+
+In two cases, a note appears in place of the button "Create token". If it says "Your administrator has switched off the creation of tokens.", the administration creates your token and hands it over to you. If it says "You have the maximum of ... tokens.", first revoke a token that you no longer need.
+
+
+### Your tokens {: #tab_mcp_tokens}
+
+The section "Your tokens" lists your tokens with "Label", "Token ID", "Created" and "Expires". How long a token is valid is defined by the administration. After the date under "Expires", create a new token. With "Revoke" you invalidate a token, for example if you no longer use a device or someone else has learned the token. Within one minute, every client with this token loses its access.
+
+[To the top of the page ^](#personal_configuration_settings)
+
+---
+
+
 ## Tab Instant Messaging {: #tab_instant-messaging}
 
 In the tab "Instant Messaging" you define the settings for the [chat function](../../manual_admin/administration/Instant_Messaging.md) and your communication status after login. With the option "Receive messages from all users" you specify whether all users may send you messages. Under "Default status after login" you choose between "Available", "Please do not disturb" and "Not available".
@@ -254,6 +312,7 @@ System administrators set the default for everyone in the AI module with the swi
 [Navigation >](../basic_concepts/Navigation.md)<br>
 [Working with tables >](../basic_concepts/Table_Concept.md)<br>
 [Using WebDAV >](../basic_concepts/Using_WebDAV.md)<br>
+[MCP server >](../../manual_admin/administration/MCP_server.md)<br>
 [Module Instant Messaging >](../../manual_admin/administration/Instant_Messaging.md)<br>
 [Data protection >](../../manual_admin/usermanagement/Data_protection.md)<br>
 [Content Editor: Quiz and AI feedback >](../basic_concepts/Content_Editor/Editor_Quiz.md)<br>

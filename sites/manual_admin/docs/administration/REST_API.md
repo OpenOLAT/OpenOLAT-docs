@@ -187,21 +187,23 @@ Rejected calls appear in the audit log with the status 429; the "Status" filter 
 
 ## Audit log [:octicons-tag-16:{ title="from Release 21.1.0 (OO-9778)" }](https://track.frentix.com/issue/OO-9778){:target="_blank"} {: #audit-log}
 
-An account has suddenly changed, a membership is missing, or a third-party system fails to log in. The audit log shows you which calls the REST API has received: who called which path, when and from which IP address, and how OpenOlat responded. You get this information without access to the database.
+An account has suddenly changed, a membership is missing, or a third-party system fails to log in. The audit log shows you which calls the REST API has received: who called which path, when and from which IP address, and how OpenOlat responded.
 
 You evaluate the entries in the "Audit log" tab of the REST API page; the settings are in the "Configuration" tab, section "Audit log". Both are available to system administrators.
 
+The same audit log also records the calls of the [MCP server](MCP_server.md), with the channel "MCP" and the authentication "MCP token". The MCP server page shows them in its own tab "Audit log". Which requests to the MCP server OpenOlat records is defined in its tab "Configuration" with a switch "Audit log" of its own, see [MCP server: Audit log](MCP_server.md#configuration_audit_log). This switch also takes effect when the REST API is switched off. The retention that you set here applies to both channels. [:octicons-tag-16:{ title="from Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912)
+
 ### Which calls appear in the audit log {: #audit_log_calls}
 
-Whether a call creates an entry depends on its method and on the response:
+Whether a call of the REST API creates an entry depends on its method and on the response:
 
 * **Write calls**: Every call with PUT, POST, DELETE or PATCH creates an entry, even if it fails.
 * **Denied calls**: Every call with the status 401, 403 or 5xx creates an entry, including a read call. Calls with the status 429 create an entry according to the rule below.
 * **Read calls**: A successful call with GET or HEAD creates an entry only when the option "Record read calls (GET)" is switched on. By default, it is switched off.
 
-If a call is missing from the audit log, it was usually a successful read call. No entries are created either while the "Audit log" switch is set to "Off" or while the REST API is switched off.
+If a call is missing from the audit log, it was usually a successful read call, or the ["Audit log"](#audit_log_switch) switch was set to "Off".
 
-If the [request limit](#rate-limit) rejects a third-party system with the status 429, at most one entry per person, node, minute and reason appears in the audit log. The reasons are too many calls per minute and too many simultaneous calls. OpenOlat counts per logged-in person, and per IP address for calls without login. A third-party system that ignores the rejection and keeps sending does not flood the audit log this way.
+If the [request limit](#rate-limit) rejects a third-party system with the status 429, at most one entry per person, node, minute and reason appears in the audit log. The reasons are too many calls per minute and too many simultaneous calls. OpenOlat counts per logged-in person, and per IP address for calls without login.
 
 ### Evaluate entries {: #audit_log_evaluation}
 
@@ -211,7 +213,7 @@ You find the table of the audit log in the system administration under:<br>
 The newest entries are at the top. The following options are available for the evaluation:
 
 * **Period**: "Today", "Last 7 days" (preselected), "This month", "Last month" and "Custom" for a time range of your own.
-* **Filters**: "User", "Method", "Resource" and "Status". The "Status" filter groups the responses: "Success (2xx, 3xx)", "Denied (401, 403)", "Request limit (429)", "Client error (4xx)" and "Server error (5xx)". You add the "Channel" filter via "More...".
+* **Filters**: "User", "Method", "Resource" and "Status". The "Status" filter groups the responses: "Success (2xx, 3xx)", "Denied (401, 403)", "Request limit (429)", "Client error (4xx)" and "Server error (5xx)". You add the "Channel" filter via "More...", in the image it already appears above the table.
 * **Columns**: The table shows "Date", "User", "Authentication", "IP address", "Method", "Path", "Resource", "Status" and "Duration (ms)". You show further columns such as "Request body" or "Login attempt" under: `Table settings > Displayed columns`
 * **Details**: The "Details" link in each row opens the "Audit log entry" dialog with all data of the call.
 * **Download**: The "Download" icon above the table downloads the filtered table as an Excel file.
@@ -222,12 +224,12 @@ The newest entries are at the top. The following options are available for the e
 
 An entry tells who sent a call, what the call requested and how OpenOlat responded. The "Audit log entry" dialog shows all data:
 
-![Call that creates an account: in the request body the password is replaced by three asterisks](assets/admin_core_config_rest_api_audit_log_details_v1_en.png){ class="shadow lightbox" title="Audit log entry dialog · 2026.10.20" }
+![Audit log entry dialog with the data of a call that creates an account, in the request body the password replaced by three asterisks](assets/admin_core_config_rest_api_audit_log_details_v1_en.png){ class="shadow lightbox" title="Audit log entry dialog · 2026.10.20" }
 
 | Field | Content |
 |---|---|
 | Date | Time of the call |
-| Channel | Way the call came in, "REST" for the REST API |
+| Channel | Way the call came in, "REST" for the REST API, "MCP" for the MCP server |
 | User | Logged-in person; empty if the call came without a valid login |
 | Login attempt | User name of a failed login |
 | Authentication | Type of login of the call |
@@ -245,7 +247,9 @@ An entry tells who sent a call, what the call requested and how OpenOlat respond
 | Path parameters | Values from the path, for example `{"groupKey":"2290515968"}` for a call to `/restapi/groups/{groupKey}` |
 | Request body | Content of a write call in JSON format |
 
-Passwords and other secret values never appear in plain text in the audit log. In the request body and in the query, OpenOlat replaces the values of the fields password, credential, secret, clientSecret, token and sharedSecret with `***`, regardless of upper and lower case. OpenOlat does not mask the path parameters. Only content in JSON format is stored; for a file upload, the request body only shows the content type and the size. If a content is larger than the "Maximum body size (bytes)", OpenOlat truncates it.
+In the request body and in the query, OpenOlat replaces the values of the fields password, credential, secret, clientSecret, token and sharedSecret with `***`, regardless of upper and lower case. OpenOlat stores the path parameters in plain text. Only content in JSON format is stored; for a file upload, the request body only shows the content type and the size. If a content is larger than the "Maximum body size (bytes)", OpenOlat truncates it.
+
+For an entry of the channel "MCP", the method is always POST and the path is the endpoint of the MCP server. "Resource" names the type of request, for example `tools/call` for the call of a tool, and "Resource method" the name of the tool. "Path parameters" names, among other things, the identifiers of the matching profiles and the token ID, "Request body" the arguments that the client passed to the tool. [:octicons-tag-16:{ title="from Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912)
 
 ### Settings {: #audit_log_settings}
 
@@ -258,7 +262,7 @@ The "Audit log" section appears as soon as the "Access REST API" switch is set t
 
 #### Audit log {: #audit_log_switch}
 
-When the switch is set to "On", calls create entries according to the rules above, and the other fields of the section appear. When it is set to "Off", no new entries are created; existing entries remain readable until the end of their retention. By default, the switch is set to "On". When you switch the REST API on, OpenOlat also sets the "Audit log" switch to "On". When you switch the REST API off and save, OpenOlat also switches the audit log off.
+When the switch is set to "On", calls create entries according to the rules above, and the other fields of the section appear. When it is set to "Off", the existing entries remain readable until the end of their retention. By default, the switch is set to "On". When you switch the REST API on, OpenOlat also sets the "Audit log" switch to "On". When you switch the REST API off and save, OpenOlat also switches the audit log off.
 
 #### Record read calls (GET) {: #audit_log_reads}
 
@@ -274,7 +278,7 @@ OpenOlat truncates longer content to this size. Values from 1024 to 1048576 byte
 
 #### Retention (days, 0 = unlimited) {: #audit_log_retention_days}
 
-Number of days an entry is kept, by default 365. With 0, OpenOlat deletes no entries. The section [Retention and deletion](#audit_log_retention) describes how the deletion works.
+Number of days an entry is kept, by default 365. The section [Retention and deletion](#audit_log_retention) describes how the deletion works.
 
 ### Retention and deletion {: #audit_log_retention}
 
@@ -553,7 +557,8 @@ For taxonomies, taxonomy levels and level types, the "Managed objects" section h
 [Data protection >](../usermanagement/Data_protection.md)<br>
 [Jackson](<http://jackson.codehaus.org/>)<br>
 [Module Taxonomy >](Modules_Taxonomy.md)<br>
-[Module Document pool >](Modules_Document_pool.md)
+[Module Document pool >](Modules_Document_pool.md)<br>
+[MCP server >](MCP_server.md)
 
 **Further reading**<br>
 [External tools: AI module >](External_Tools_AI.md)<br>

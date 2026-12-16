@@ -20,7 +20,7 @@ If you are looking for a menu item, the overview tells you in one sentence what 
 |---|---|
 | [Language and region](#language_region) | Define the default language and the languages users can choose from, transfer language packages, choose the gender-sensitive language and determine the number format. Described further down on this page. |
 | [REST API](../REST_API.md) | Switch on and off the interface through which other systems such as a student administration exchange their data with OpenOlat, determine the externally managed objects and evaluate the logged calls. |
-| [MCP server](#mcp_server) | Switch on the access from an AI client to OpenOlat and define which MCP tools which users get. Described further down on this page. |
+| [MCP server](../MCP_server.md) | Switch on the access from an AI client to OpenOlat and define which MCP tools which users get. |
 | [Landing pages](../Landing_pages.md) | Preset the page that opens after the login for roles or for users with certain user attributes. |
 | [User tools](#personal_tools) | Define which tools are available to users and which of them appear by default in the main navigation. Described further down on this page. |
 | [Calendar](#calendar_administration) | Switch the calendar on or off for the whole system or for individual places. Described further down on this page. |
@@ -50,17 +50,7 @@ In the section "Formats" system administrators define the "Number format". It de
 
 ## MCP server [:octicons-tag-16:{ title="from Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912) {: #mcp_server}
 
-Anyone who works with an AI client such as Claude Code accesses OpenOlat via the MCP server directly from within this client. MCP (Model Context Protocol) is the interface through which an AI client calls the MCP tools of OpenOlat. The AI client authenticates with a personal token. Every tool checks the rights of the user in OpenOlat and never gives the user more rights than the user has in OpenOlat.
-
-The MCP server is switched off until system administrators switch it on with the toggle "MCP server". The page has four tabs:
-
-* **"Configuration"**: switch the MCP server on and off and read the endpoint URL. In the section "Tokens" system administrators define whether users may create their tokens themselves ("Self-service"), how many tokens an account may have and for how many days a token remains valid. In addition there are the sections "Request limit (rate limiting)" and "Audit log".
-* **"Profiles"**: define which MCP tools a group of users gets. A role profile applies to every user with one of its roles, a user profile applies to its members. The tools of all matching active profiles add up.
-* **"Tokens"**: all MCP tokens of all users. A token that system administrators revoke here stops working within one minute.
-* **"Audit log"**: evaluate the logged calls of the MCP server.
-
-Users with access through a profile create their tokens themselves in the [Settings](../../../manual_user/personal_menu/Settings.md) of the personal menu, in the tab "MCP". When the MCP server is switched on, administrators and user managers see the tokens, profiles and effective tools of a user in the user management under:<br>
-`User management > "Username" > Tab "MCP"`
+Through the MCP server, an AI client such as Claude Code accesses OpenOlat on behalf of a person and calls only the MCP tools that the active profiles give this person, always with their rights in OpenOlat. The page [MCP server](../MCP_server.md) describes how you switch the server on, create profiles and manage tokens.
 
 [To the top of the page ^](#core_config)
 

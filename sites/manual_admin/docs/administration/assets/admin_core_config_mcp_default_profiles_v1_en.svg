@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="352" viewBox="0 0 940 352" role="img" aria-labelledby="t d">
+  <title id="t">Default profiles and their tool groups</title>
+  <desc id="d">The four default profiles with the six tool groups. Learner, a role profile for users, and Lecture manager, a role profile for absence managers, read General, Courses, Events / Absences, Subscriptions and To-dos. Author, a role profile for authors, also reads Projects. Project pilot, a person profile for its members, reads General and Subscriptions and reads and modifies Projects and To-dos.</desc>
+  <rect x="0" y="0" width="940" height="352" fill="#FFFFFF"/>
+  <text x="24" y="38" font-family="'Roboto', sans-serif" font-size="20" font-weight="700" fill="#342C24">Default profiles and their tool groups</text>
+
+  <!-- Header row: tool groups -->
+  <rect x="24" y="56" width="896" height="44" rx="8" fill="#126365"/>
+  <g font-family="'Roboto', sans-serif" fill="#FFFFFF">
+    <text x="40" y="83" font-size="13" font-weight="700">Profile</text>
+    <g text-anchor="middle">
+      <text x="300" y="83" font-size="13" font-weight="700">General</text>
+      <text x="400" y="83" font-size="13" font-weight="700">Courses</text>
+      <text x="510" y="83" font-size="13" font-weight="700">Events / Absences</text>
+      <text x="630" y="83" font-size="13" font-weight="700">Subscriptions</text>
+      <text x="750" y="83" font-size="13" font-weight="700">Projects</text>
+      <text x="860" y="83" font-size="13" font-weight="700">To-dos</text>
+    </g>
+  </g>
+
+  <!-- Rows -->
+  <g font-family="'Roboto', sans-serif" fill="#2D2926">
+    <rect x="24" y="108" width="896" height="50" rx="8" fill="rgba(18, 99, 101, 0.12)"/>
+    <text x="40" y="130" font-size="14" font-weight="700">Learner</text>
+    <text x="40" y="148" font-size="12">Role profile for users</text>
+
+    <rect x="24" y="166" width="896" height="50" rx="8" fill="#FFFFFF" stroke="rgba(18, 99, 101, 0.12)" stroke-width="2"/>
+    <text x="40" y="188" font-size="14" font-weight="700">Lecture manager</text>
+    <text x="40" y="206" font-size="12">Role profile for absence managers</text>
+
+    <rect x="24" y="224" width="896" height="50" rx="8" fill="rgba(18, 99, 101, 0.12)"/>
+    <text x="40" y="246" font-size="14" font-weight="700">Author</text>
+    <text x="40" y="264" font-size="12">Role profile for authors</text>
+
+    <rect x="24" y="282" width="896" height="50" rx="8" fill="#FFFFFF" stroke="rgba(18, 99, 101, 0.12)" stroke-width="2"/>
+    <text x="40" y="304" font-size="14" font-weight="700">Project pilot</text>
+    <text x="40" y="322" font-size="12">Person profile for its members</text>
+  </g>
+
+  <!-- Cells: outline = reading tools only, filled = reading and modifying tools -->
+  <g font-family="'Roboto', sans-serif" font-size="12" font-weight="700" text-anchor="middle">
+    <!-- Learner -->
+    <rect x="270" y="121" width="60" height="24" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/><text x="300" y="137" fill="#126365">read</text>
+    <rect x="370" y="121" width="60" height="24" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/><text x="400" y="137" fill="#126365">read</text>
+    <rect x="480" y="121" width="60" height="24" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/><text x="510" y="137" fill="#126365">read</text>
+    <rect x="600" y="121" width="60" height="24" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/><text x="630" y="137" fill="#126365">read</text>
+    <text x="750" y="137" fill="#6B6560" font-weight="400">no tool</text>
+    <rect x="830" y="121" width="60" height="24" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/><text x="860" y="137" fill="#126365">read</text>
+    <!-- Lecture manager -->
+    <rect x="270" y="179" width="60" height="24" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/><text x="300" y="195" fill="#126365">read</text>
+    <rect x="370" y="179" width="60" height="24" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/><text x="400" y="195" fill="#126365">read</text>
+    <rect x="480" y="179" width="60" height="24" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/><text x="510" y="195" fill="#126365">read</text>
+    <rect x="600" y="179" width="60" height="24" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/><text x="630" y="195" fill="#126365">read</text>
+    <text x="750" y="195" fill="#6B6560" font-weight="400">no tool</text>
+    <rect x="830" y="179" width="60" height="24" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/><text x="860" y="195" fill="#126365">read</text>
+    <!-- Author -->
+    <rect x="270" y="237" width="60" height="24" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/><text x="300" y="253" fill="#126365">read</text>
+    <rect x="370" y="237" width="60" height="24" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/><text x="400" y="253" fill="#126365">read</text>
+    <rect x="480" y="237" width="60" height="24" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/><text x="510" y="253" fill="#126365">read</text>
+    <rect x="600" y="237" width="60" height="24" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/><text x="630" y="253" fill="#126365">read</text>
+    <rect x="720" y="237" width="60" height="24" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/><text x="750" y="253" fill="#126365">read</text>
+    <rect x="830" y="237" width="60" height="24" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/><text x="860" y="253" fill="#126365">read</text>
+    <!-- Project pilot -->
+    <rect x="270" y="295" width="60" height="24" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/><text x="300" y="311" fill="#126365">read</text>
+    <text x="400" y="311" fill="#6B6560" font-weight="400">no tool</text>
+    <text x="510" y="311" fill="#6B6560" font-weight="400">no tool</text>
+    <rect x="600" y="295" width="60" height="24" rx="6" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/><text x="630" y="311" fill="#126365">read</text>
+    <rect x="705" y="295" width="90" height="24" rx="6" fill="#126365"/><text x="750" y="311" fill="#FFFFFF">read, modify</text>
+    <rect x="815" y="295" width="90" height="24" rx="6" fill="#126365"/><text x="860" y="311" fill="#FFFFFF">read, modify</text>
+  </g>
+
+</svg>

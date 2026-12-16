@@ -176,9 +176,13 @@ Only administrators reach the tab.
 
 ### MCP [:octicons-tag-16:{ title="from Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912) {: #mcp}
 
-If a person works via the [MCP server](../administration/Core_functions/index.md#mcp_server) with an AI client such as Claude Code, the "MCP" tab shows their profiles, under "Activated tools" the tools they get through them, and the tokens with which their AI client logs in; here you create a token for them with "Create token" and invalidate one with "Revoke".
+If a person works via the [MCP server](../administration/MCP_server.md) with an AI client such as Claude Code, the "MCP" tab shows their profiles, under "Activated tools" the tools they get through them, and the tokens with which their AI client logs in. With "Create token" you create a token for them, with "Revoke" you invalidate one.
 
-OpenOlat only shows the tab if the MCP server is switched on, and not for invited accounts and guest accounts. System administrators reach it, as well as administrators and user managers, provided the person is a user in their organisation.
+Under "Profiles" you find the active role profiles that apply through the roles of the person, and the person profiles of the organisations that you manage. Whether a role profile applies to the person, you control through their roles in the "Roles" tab. You add the person to a person profile or remove them from it with the "Member" switch. With "Preview" you see which tools a profile gives.
+
+"Create token" also works here when the option "Users may create tokens" is switched off on the MCP server page. The "Maximum number of tokens per account" also applies here. The token is also created when no active profile applies to the person yet. Their client calls tools with it as soon as a profile applies. The token appears only once: hand it over to the person in a secure way. If no active profile applies to the person any more, their settings only show the note that their account has no MCP access, and the MCP server rejects the requests of their client. You then revoke their tokens here.
+
+OpenOlat shows the tab for registered accounts when the MCP server is switched on. System administrators reach it, as well as administrators and user managers, provided the person is a user in their organisation.
 
 [To the top of the page ^](#user_configuration)
 
@@ -409,7 +413,7 @@ OpenOlat only shows the tab when the [correction workflow](../administration/e-A
 [Assign roles >](Assign_roles.md)<br>
 [Self-registration >](../administration/Login_Self-Registration.md)<br>
 [Password and Authentication >](../administration/Login_Password_and_Authentication.md)<br>
-[Core functions: Overview >](../administration/Core_functions/index.md)<br>
+[MCP server >](../administration/MCP_server.md)<br>
 [Modules: Overview >](../administration/Modules/index.md)<br>
 [User management >](index.md)<br>
 [Files and folders >](../administration/Files_and_Folders.md)<br>
