@@ -98,14 +98,14 @@ In den Terminlisten steht der Status in der Spalte "Status".
 
 ### Absenzen [:octicons-tag-16:{ title="ab Release 12.0 (OO-2637)" }](https://track.frentix.com/issue/OO-2637) {: #absences_categories}
 
-Die Anwesenheit bzw. Absenz von Teilnehmenden kann in folgenden Kategorien erfasst werden:
+In der Anwesenheitskontrolle steht jede teilnehmende Person mit einem dieser Werte:
 
 - Anwesend
 - Entschuldigte Abwesenheit
 - Unentschuldigte Abwesenheit
 - Dispensiert
 
-Absenzen erfassen in der Regel die Betreuer:innen bei einer Anwesenheitskontrolle.
+Absenzen tragen Betreuer:innen von Hand in der Anwesenheitskontrolle eines Termins ein, zum Beispiel unter `Toolbar > Termine`. OpenOlat leitet keine Absenz aus einem Online-Meeting ab, auch nicht, wenn der Termin mit BigBlueButton oder Microsoft Teams verknüpft ist. Bleibt die Anwesenheitskontrolle bis zum Ablauf der [Sperrfrist](../../manual_admin/administration/Modules_Events_and_Absences.de.md#auto_close_period), einer festgelegten Anzahl Tage nach dem Termin, leer, schliesst OpenOlat den Termin automatisch ab und speichert alle Teilnehmenden ohne Abmeldung oder Dispens als anwesend.
 
 Teilnehmer:innen finden ihre erfassten Absenzen im [persönlichen Menü](../personal_menu/Absences.de.md).
 
@@ -117,11 +117,17 @@ Es kann den Teilnehmer:innen erlaubt werden, dass sie sich im [persönlichen Men
 
 ### Entschuldigte Absenzen {: #excused_absences}
 
-Systemadministrator:innen können einstellen, dass entschuldigte Absenzen bei der Berechnung der Anwesenheitsquote als anwesend zählen.
+Eine entschuldigte Absenz ist eine Absenz mit anerkannter Begründung, zum Beispiel Krankheit. Wer Absenzen entschuldigen darf, setzt dafür in der Anwesenheitskontrolle das Häkchen "Entschuldigt" oder entschuldigt eine erfasste Absenz später mit "Absenz entschuldigen". Ohne anerkannte Begründung bleibt sie eine "Unentschuldigte Abwesenheit". Ob Dozent:innen und Klassenlehrer:innen Absenzen entschuldigen dürfen, legen Systemadministrator:innen fest.
+
+Für die Anwesenheitsquote zählen entschuldigte Absenzen als abwesend. Systemadministrator:innen können einstellen, dass sie als anwesend zählen.
 
 ### Dispense {: #dispensations}
 
-Es gibt verschiedene Gründe, warum ein:e Teilnehmer:in grundsätzlich nicht an einem bestimmten Teil eines Kurses teilnehmen kann oder muss. In diesem Fall kann eine Dispens eingerichtet werden.
+Kann oder muss eine Person an bestimmten Terminen grundsätzlich nicht teilnehmen, befreit eine Dispens sie davon. Anders als eine Absenz entsteht sie nicht in der Anwesenheitskontrolle: Absenzenverwalter:innen und, je nach Berechtigung, Dozent:innen und Klassenlehrer:innen erfassen sie als eigene Meldung mit "Neue Dispens erfassen", zum Beispiel unter:<br>
+`Absenzenverwaltung > Tab "Meldungen"`<br>
+In der Anwesenheitskontrolle ist die Person für diese Termine als dispensiert vermerkt.
+
+Für die Anwesenheitsquote zählen Dispense als abwesend. Systemadministrator:innen können einstellen, dass sie als anwesend zählen.
 
 ### Rekurse {: #appeals}
 

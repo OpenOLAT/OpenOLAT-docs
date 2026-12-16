@@ -132,7 +132,11 @@ Diese Option erlaubt Absenzen zu entschuldigen. Wenn diese Option nicht aktivier
 
 #### Entschuldigte Absenzen als anwesend zählen {: #authorized_absences_as_attendance }
 
-Mit dieser Option werden die Absenzen, welche entschuldigt sind, für die Berechnung der Absenzenquote als anwesend gerechnet.
+Mit dieser Option zählen entschuldigte Absenzen und Dispense für die Berechnung der Anwesenheitsquote als anwesend.
+
+#### Dispense als anwesend zählen {: #dispensations_as_attendance }
+
+Mit dieser Option zählen Dispense für die Berechnung der Anwesenheitsquote als anwesend. Die Option erscheint nur, solange "Entschuldigte Absenzen als anwesend zählen" ausgeschaltet ist.
 
 #### Absenzen standardmässig als entschuldigt zählen {: #absences_default_authorized }
 
