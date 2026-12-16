@@ -215,7 +215,7 @@ Rooms that are already assigned to the event remain booked without a message, ev
 
 ### Handling errors and warnings {: #errors_warnings}
 
-The wizard shows every erroneous cell directly in the table with the column name and reason, for example "Reference: Value required" or "ORG - Reference: \<value\> does not exist". It highlights a row with an error and sets its "Ignored" checkbox automatically. This does not resolve the error, however, because the error blocks the whole import: as long as a row in one of the steps contains an error, the "Start Import" button remains inactive. The import then creates nothing, not even the error-free rows.
+The wizard shows every erroneous cell directly in the table with the column name and reason, for example "Reference: Value required" or "ORG - Reference: \<value\> does not exist". It highlights a row with an error and sets its "Ignored" checkbox automatically. This does not resolve the error, however, because the error blocks the whole import: as long as a row in one of the steps contains an error, the "Start Import" button remains inactive. The import then creates nothing, not even the error-free rows. This is intentional: it ensures that a product is never created without the implementations from the file, or an implementation without its memberships.
 
 Above the table, a message states how many rows of the step are affected, for example "The import could not be completed: 3 products contain invalid data." The filter "With errors" shows the rows themselves. The column with the symbols for errors, warnings and changes counts them per row, for example "1/0/0". A click on the numbers lists the messages of the row, a click on a marked cell shows its message.
 
