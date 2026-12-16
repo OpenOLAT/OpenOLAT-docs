@@ -28,20 +28,22 @@ Welche externen Videoplattformen OpenOlat per Link einbetten darf, legen Systema
 
 ## Video hinzufügen / editieren
 
-Im Kursbaustein "HTML-Seite" steht Ihnen ein HTML-Editor zur Verfügung, über den Sie auch Videos in eine HTML-Seite einbinden können. Den Editor öffnen Sie im Kurseditor mit dem Button "Seite bearbeiten":<br>
+Im Kursbaustein "HTML-Seite" steht Ihnen ein HTML-Editor zur Verfügung, über den Sie auch Videos in eine HTML-Seite einbinden können. Ist dem Kursbaustein eine Seite zugewiesen, öffnen Sie den Editor im Kurseditor mit dem Button "Seite bearbeiten":<br>
 `Kurs > Administration > Kurseditor > Kursbaustein "HTML-Seite" > Tab "Seiteninhalt" > Seite bearbeiten`
 
-Im Editor finden Sie den Button "Video hinzufügen / editieren".
+Wie Sie dem Kursbaustein eine Seite zuweisen, beschreibt die Seite [Kursbaustein "HTML-Seite"](../learningresources/Course_Element_HTML_Page.de.md#tab_page_content).
 
-![Button Video hinzufügen / editieren mit Tooltip zu den unterstützten Formaten FLV, MP4 und AAC](assets/video_button.png){ class="shadow lightbox" title="HTML-Editor im Kursbaustein HTML-Seite" }
+Im Editor finden Sie in der Werkzeugleiste den Button "Video hinzufügen / editieren". Der Button ist ein Symbol, dessen Namen Sie sehen, wenn Sie mit der Maus darauf zeigen.
 
-Im Dialog wählen Sie unter "Typ" die Art der Einbindung. Unter "Adresse" geben Sie den Link zum Video ein oder laden eine Datei hoch. Unter "Grösse" legen Sie Breite und Höhe des Players in Pixeln fest.
+![Button Video hinzufügen / editieren in der Werkzeugleiste des HTML-Editors](assets/video_button.png){ class="shadow lightbox" title="HTML-Editor im Kursbaustein HTML-Seite" }
+
+Der Button öffnet einen Dialog mit dem englischen Titel "Movies". Im Tab "Allgemein" wählen Sie unter "Typ" die Art der Einbindung. Unter "Adresse" geben Sie den Link zum Video ein oder laden eine Datei hoch. Unter "Grösse" legen Sie Breite und Höhe des Players in Pixeln fest. Mit "Speichern" fügen Sie das Video in die Seite ein. Danach speichern Sie die HTML-Seite im Editor mit "Speichern" oder "Speichern und schliessen".
+
+Um ein eingefügtes Video zu ändern, klicken Sie es im Editor an und danach den Button "Video hinzufügen / editieren". Der Dialog öffnet sich mit den Angaben dieses Videos.
 
 !!! tip "Tipp"
 
-    Sie können Ihrer Mediendatei auch noch ein Startbild hinzufügen (Upload eines Bildes unter "Vorschau").
-
-Im Folgenden finden Sie die wichtigsten Informationen zur Nutzung des in HTML-Seiten verwendeten TinyMCE Plugins "Video hinzufügen / editieren" (Unterstützt FLV, MP4 mit h264 codiert, AAC).
+    Unter "Vorschau" laden Sie im selben Tab ein Bild hoch, das vor dem Start des Videos in der Seite erscheint.
 
 
 ### Empfohlenes Format
@@ -50,7 +52,7 @@ In der Praxis hat sich der mp4 (oder MPEG-4) Container mit dem H.264 Video-Codec
 
 Die folgenden Optionen stehen Ihnen zur Verfügung:
 
-![Auswahlliste Typ mit den sieben Einträgen Video, Musik, YouTube, Vimeo, Nanoo.tv, http (pseudo) Streamingserver und rtmp Streamingserver](assets/Video_Audio_Typen_DE.png){ class="shadow lightbox" title="Feld Typ im Dialog Video hinzufügen / editieren" }
+![Auswahlliste Typ mit den sieben Einträgen Video, Musik, YouTube, Vimeo, Nanoo.tv, http (pseudo) Streamingserver und rtmp Streamingserver](assets/Video_Audio_Typen_DE.png){ class="shadow lightbox" title="Feld Typ im Dialog Movies" }
 
 | Option | Beschreibung |
 |---|---|
@@ -60,7 +62,7 @@ Die folgenden Optionen stehen Ihnen zur Verfügung:
 | http | Streaming mit Flash-Datei von einem Webserver. |
 | rtmp | Streaming mit Flash-Datei von einem speziellen Streaming-Server. |
 
-#### Video (.FLV, .F4V, .MP4 und .M4V - h264 kodiert, .AAC sowie .M4A)
+### Video (.FLV, .F4V, .MP4 und .M4V - h264 kodiert, .AAC sowie .M4A)
 
 Diese Einstellung eignet sich für die Integration von Videos auf OpenOlat am besten. Als Container-Formate, d.h. die Formate, die hochgeladen werden können, eignen sich die folgenden Kennzeichnungen:
 
@@ -82,36 +84,36 @@ In das Adressfeld können Sie entweder den Link auf das Video direkt eingeben od
     Von Flash Filmen wird abgeraten, da diese auf vielen mobilen Geräten wie z.B. dem iPad grundsätzlich nicht abspielbar sind.
 
 
-#### Musik (.MP3)
+### Musik (.MP3)
 
 Für eine reine Audio-Datei wählen Sie unter "Typ" die Option "Musik (.MP3)". Im Feld "Adresse" geben Sie den Link auf die Audio-Datei ein oder laden die Datei hoch. In der HTML-Seite erscheint dann nur eine schmale Steuerungsleiste zum Starten und Anhalten, mit Fortschrittsanzeige. Einen Vollbildmodus gibt es für Audio-Dateien nicht. MP3-Dateien spielen alle gängigen Browser ab.
 
 
-#### YouTube
+### YouTube
 
 YouTube Videos werden direkt verlinkt, d.h. die Auswahlbox für das Hochladen einer Datei wird hier nicht benötigt. Videos können mit dieser Konfiguration direkt integriert werden.
 
-![Typ YouTube mit einem youtu.be-Link im Feld Adresse, Startbild logo.png unter Vorschau und Grösse 400 mal 300 Pixel](assets/youtube_embed_DE.png){ class="shadow lightbox" title="Dialog Video hinzufügen / editieren" }
+![Typ YouTube mit einem youtu.be-Link im Feld Adresse, Startbild logo.png unter Vorschau und Grösse 400 mal 300 Pixel](assets/youtube_embed_DE.png){ class="shadow lightbox" title="Dialog Movies" }
 
 Benutzen Sie als "Adresse" einen direkten Link zu dem Video, erhältlich unter dem Link "Teilen".
 
 ![Kurzlink youtu.be, darunter die Option Start um für eine Startzeit](assets/youtube_share.png){ class="shadow lightbox" title="Tab Teilen eines YouTube-Videos" }
 
-#### Vimeo
+### Vimeo
 
 Vimeo Videos werden in OpenOlat ebenfalls direkt verlinkt. Unter "Adresse" geben Sie den Link des gewünschten Videos ein.
 
-![Typ Vimeo mit einem vimeo.com-Link im Feld Adresse und Videovorschau](assets/vimeo_embed_DE.png){ class="shadow lightbox" title="Dialog Video hinzufügen / editieren" }
+![Typ Vimeo mit einem vimeo.com-Link im Feld Adresse und Videovorschau](assets/vimeo_embed_DE.png){ class="shadow lightbox" title="Dialog Movies" }
 
 Einen direkten Link zum Vimeo-Video finden Sie unter dem Link "Share".
 
 ![Feld Link mit der Videoadresse, daneben Sozial, E-Mail hinzufügen und Einbetten](assets/vimeo_share_DE.png){ class="shadow lightbox" title="Vimeo-Dialog Dieses Video teilen" }
 
-#### Nanoo.tv
+### Nanoo.tv [:octicons-tag-16:{ title="ab Release 12.5.5 (OO-3413)" }](https://track.frentix.com/issue/OO-3413)
 
 Videos von der Plattform [Nanoo.tv](https://portal.nanoo.tv/) können direkt verlinkt werden. Für die Nutzung und Anzeige der Videos ist ein Nanoo.tv-Account notwendig.
 
-![Typ Nanoo.tv mit einem nanoo.tv/link/n-Link im Feld Adresse, Grösse 384 mal 216 Pixel und Videovorschau](assets/Nanoo_tv_DE.png){ class="shadow lightbox" title="Tab Allgemein im Dialog Video hinzufügen / editieren" }
+![Typ Nanoo.tv mit einem nanoo.tv/link/n-Link im Feld Adresse, Grösse 384 mal 216 Pixel und Videovorschau](assets/Nanoo_tv_DE.png){ class="shadow lightbox" title="Tab Allgemein im Dialog Movies" }
 
 Über die URL kann unabhängig vom Browser gesteuert werden, ob das Video sofort automatisch startet oder nicht. Dafür muss die URL hinter /link/ entsprechend angepasst werden.
 
@@ -120,7 +122,7 @@ Videos von der Plattform [Nanoo.tv](https://portal.nanoo.tv/) können direkt ver
 
 Die Einstellungen im Tab "Erweitert" funktionieren hier nicht.
 
-#### http (pseudo) Streamingserver (nur .FLV)
+### http (pseudo) Streamingserver (nur .FLV)
 
 Mit dieser Funktion können Flash-Filme im Format .flv integriert werden. Wenn die Filme am Ursprungsort richtig exportiert werden, enthalten sie eine Indexierung. Mit Hilfe dieses Inhaltsverzeichnisses kann man auch innerhalb des Films schnell an eine beliebige Stelle springen, der Film muss nicht erst komplett geladen werden. Es handelt sich dabei nicht um ein richtiges Streaming, bei diesem muss auch auf dem Server eine entsprechende Streaming-Software installiert sein.
 
@@ -130,7 +132,7 @@ In das Feld "Streamingserver" muss die Adresse des Servers eingegeben werden. Un
 
     Da mit dieser Variante der Einbettung die Inhalte nicht auf dem iPad und den meisten anderen mobilen Geräten angesehen werden können, wird dieses Vorgehen **nicht empfohlen**.
 
-#### rtmp Streamingserver
+### rtmp Streamingserver
 
 Mit dieser Funktion kann ein Flash Streaming-Server genutzt werden. Dabei wird ein spezielles Protokoll verwendet: RTMP - Real Time Messaging Protocol. Als Streaming-Server können verschiedene Produkte verwendet werden, z.B. das Akamai Netzwerk.
 
