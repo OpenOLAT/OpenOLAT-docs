@@ -14,6 +14,7 @@ nav:
     - Core functions:
       - "administration/Core_functions/index.md"
       - REST API: "administration/REST_API.md"
+      - MCP server: "administration/MCP_server.md"
       - Landing pages: "administration/Landing_pages.md"
       - E-mail: "administration/E-Mail_Settings.md"
       - Files and folders: "administration/Files_and_Folders.md"

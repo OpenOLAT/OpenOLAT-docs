@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="420" viewBox="0 0 940 420" role="img" aria-labelledby="t d">
+  <title id="t">Vom KI-Client zum Recht in OpenOlat</title>
+  <desc id="d">Ein KI-Client meldet sich mit einem MCP-Token am MCP-Server an. Der Server prüft das Token und die Limite für Anfragen. Die passenden aktiven Profile, Rollenprofile über eine Rolle in einer Organisation und Personenprofile über die Mitgliedschaft, geben zusammen die Tools. Jedes Tool prüft die Rechte der Person in OpenOlat. Eine Anfrage scheitert, wenn das Token widerrufen oder abgelaufen oder der MCP-Server ausgeschaltet ist, wenn kein aktives Profil gilt oder wenn das Modul einer Gruppe ausgeschaltet ist.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0F5456"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="940" height="420" fill="#FFFFFF"/>
+  <text x="24" y="38" font-family="'Roboto', sans-serif" font-size="20" font-weight="700" fill="#342C24">Vom KI-Client zum Recht in OpenOlat</text>
+
+  <!-- 1 KI-Client -->
+  <rect x="24" y="80" width="150" height="96" rx="10" fill="#126365"/>
+  <text x="99" y="114" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">KI-Client</text>
+  <text x="99" y="136" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#FFFFFF">z. B. Claude Code</text>
+  <text x="99" y="158" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#FFFFFF">mit MCP-Token</text>
+
+  <!-- 2 MCP-Server -->
+  <rect x="214" y="80" width="150" height="96" rx="10" fill="#FFFFFF" stroke="#126365" stroke-width="2"/>
+  <text x="289" y="114" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#126365">MCP-Server</text>
+  <text x="289" y="136" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">prüft Token und</text>
+  <text x="289" y="156" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Limite für Anfragen</text>
+
+  <!-- 3 Profile -->
+  <rect x="404" y="60" width="210" height="136" rx="10" fill="rgba(18, 99, 101, 0.12)"/>
+  <text x="509" y="84" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#126365">Passende aktive Profile</text>
+  <rect x="418" y="96" width="182" height="42" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="509" y="114" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#2D2926">Rollenprofil</text>
+  <text x="509" y="130" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Rolle in einer Organisation</text>
+  <rect x="418" y="144" width="182" height="42" rx="8" fill="#FFFFFF" stroke="#11624F" stroke-width="1.5"/>
+  <text x="509" y="162" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#2D2926">Personenprofil</text>
+  <text x="509" y="178" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Mitglied des Profils</text>
+
+  <!-- 4 Tools -->
+  <rect x="654" y="80" width="120" height="96" rx="10" fill="#FFFFFF" stroke="#126365" stroke-width="2"/>
+  <text x="714" y="114" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#126365">Tools</text>
+  <text x="714" y="136" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">aller Profile</text>
+  <text x="714" y="156" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">zusammengezählt</text>
+
+  <!-- 5 Rechte -->
+  <rect x="806" y="80" width="114" height="96" rx="10" fill="#126365"/>
+  <text x="863" y="114" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Rechte</text>
+  <text x="863" y="136" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#FFFFFF">der Person</text>
+  <text x="863" y="156" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#FFFFFF">in OpenOlat</text>
+
+  <line x1="174" y1="128" x2="210" y2="128" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="364" y1="128" x2="400" y2="128" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="614" y1="128" x2="650" y2="128" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="774" y1="128" x2="802" y2="128" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+
+  <!-- Bedingungen -->
+  <text x="24" y="246" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#342C24">Wann eine Anfrage scheitert</text>
+  <rect x="24" y="262" width="282" height="70" rx="8" fill="#FFFFFF" stroke="#8F1F40" stroke-width="1.5"/>
+  <text x="40" y="288" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#8F1F40">Anmeldung abgewiesen</text>
+  <text x="40" y="310" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Token widerrufen oder abgelaufen,</text>
+  <text x="40" y="326" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">MCP-Server ausgeschaltet</text>
+  <rect x="328" y="262" width="282" height="70" rx="8" fill="#FFFFFF" stroke="#8F1F40" stroke-width="1.5"/>
+  <text x="344" y="288" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#8F1F40">Kein aktives Profil</text>
+  <text x="344" y="310" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">das Konto hat keinen MCP-Zugang,</text>
+  <text x="344" y="326" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">kein Tool wird angeboten</text>
+  <rect x="632" y="262" width="288" height="70" rx="8" fill="#FFFFFF" stroke="#8F1F40" stroke-width="1.5"/>
+  <text x="648" y="288" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#8F1F40">Modul ausgeschaltet</text>
+  <text x="648" y="310" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Tools dieser Gruppe werden</text>
+  <text x="648" y="326" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">nicht angeboten</text>
+
+  <rect x="24" y="352" width="896" height="44" rx="8" fill="rgba(18, 99, 101, 0.12)"/>
+  <text x="40" y="379" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Jedes Tool tut nur, was die Person auch in OpenOlat darf. Zugang erhalten nur registrierte Konten.</text>
+</svg>

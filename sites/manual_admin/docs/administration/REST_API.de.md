@@ -192,21 +192,23 @@ Abgewiesene Aufrufe erscheinen im Audit-Log mit dem Status 429; der Filter "Stat
 
 ## Audit-Log [:octicons-tag-16:{ title="ab Release 21.1.0 (OO-9778)" }](https://track.frentix.com/issue/OO-9778){:target="_blank"} {: #audit-log}
 
-Ein Konto ist plötzlich geändert, eine Mitgliedschaft fehlt, oder ein Fremdsystem scheitert bei der Anmeldung. Das Audit-Log zeigt Ihnen, welche Aufrufe die REST API erhalten hat: wer wann von welcher IP-Adresse welchen Pfad aufgerufen hat und wie OpenOlat geantwortet hat. Diese Auskunft erhalten Sie ohne Zugriff auf die Datenbank.
+Ein Konto ist plötzlich geändert, eine Mitgliedschaft fehlt, oder ein Fremdsystem scheitert bei der Anmeldung. Das Audit-Log zeigt Ihnen, welche Aufrufe die REST API erhalten hat: wer wann von welcher IP-Adresse welchen Pfad aufgerufen hat und wie OpenOlat geantwortet hat.
 
 Die Einträge werten Sie im Tab "Audit-Log" der Seite REST API aus, die Einstellungen stehen im Tab "Konfiguration" im Abschnitt "Audit-Log". Beides steht Systemadministrator:innen zur Verfügung.
 
+Dasselbe Audit-Log hält auch die Aufrufe des [MCP-Servers](MCP_server.de.md) fest, mit dem Kanal "MCP" und der Authentifizierung "MCP-Token". Die Seite MCP-Server zeigt sie in ihrem eigenen Tab "Audit-Log". Welche Anfragen an den MCP-Server OpenOlat protokolliert, legt ihr Tab "Konfiguration" mit einem eigenen Schalter "Audit-Log" fest, siehe [MCP-Server: Audit-Log](MCP_server.de.md#configuration_audit_log). Dieser Schalter wirkt auch bei ausgeschalteter REST API. Die Aufbewahrung, die Sie hier einstellen, gilt für beide Kanäle. [:octicons-tag-16:{ title="ab Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912)
+
 ### Welche Aufrufe im Audit-Log stehen {: #audit_log_calls}
 
-Ob ein Aufruf einen Eintrag erzeugt, hängt von seiner Methode und von der Antwort ab:
+Ob ein Aufruf der REST API einen Eintrag erzeugt, hängt von seiner Methode und von der Antwort ab:
 
 * **Schreibende Aufrufe**: Jeder Aufruf mit PUT, POST, DELETE oder PATCH erzeugt einen Eintrag, auch wenn er scheitert.
 * **Abgelehnte Aufrufe**: Jeder Aufruf mit dem Status 401, 403 oder 5xx erzeugt einen Eintrag, auch ein lesender. Aufrufe mit dem Status 429 erzeugen einen Eintrag nach der Regel unten.
 * **Lesende Aufrufe**: Ein erfolgreicher Aufruf mit GET oder HEAD erzeugt nur dann einen Eintrag, wenn die Option "Lesende Aufrufe (GET) protokollieren" eingeschaltet ist. Im Auslieferungszustand ist sie ausgeschaltet.
 
-Fehlt ein Aufruf im Audit-Log, war er meist ein erfolgreicher lesender Aufruf. Keine Einträge entstehen ausserdem, solange der Schalter "Audit-Log" auf "Aus" steht oder die REST API ausgeschaltet ist.
+Fehlt ein Aufruf im Audit-Log, war er meist ein erfolgreicher lesender Aufruf, oder der Schalter ["Audit-Log"](#audit_log_switch) stand auf "Aus".
 
-Weist die [Limite für Anfragen](#rate-limit) ein Fremdsystem mit dem Status 429 ab, erscheint höchstens ein Eintrag je Person, Knoten, Minute und Grund im Audit-Log. Gründe sind zu viele Aufrufe pro Minute und zu viele gleichzeitige Aufrufe. OpenOlat zählt dabei je angemeldete Person, ohne Anmeldung je IP-Adresse. Ein Fremdsystem, das die Abweisung übergeht und weiter sendet, füllt das Audit-Log so nicht.
+Weist die [Limite für Anfragen](#rate-limit) ein Fremdsystem mit dem Status 429 ab, erscheint höchstens ein Eintrag je Person, Knoten, Minute und Grund im Audit-Log. Gründe sind zu viele Aufrufe pro Minute und zu viele gleichzeitige Aufrufe. OpenOlat zählt dabei je angemeldete Person, ohne Anmeldung je IP-Adresse.
 
 ### Einträge auswerten {: #audit_log_evaluation}
 
@@ -216,7 +218,7 @@ Die Tabelle des Audit-Logs finden Sie in der System-Administration unter:<br>
 Die neusten Einträge stehen zuoberst. Zur Auswertung stehen zur Verfügung:
 
 * **Zeitraum**: "Heute", "Letzte 7 Tage" (Vorauswahl), "Dieser Monat", "Letzter Monat" sowie "Individuell" für eine eigene Zeitspanne.
-* **Filter**: "Benutzer:in", "Methode", "Ressource" und "Status". Der Filter "Status" fasst die Antworten in Gruppen zusammen: "Erfolgreich (2xx, 3xx)", "Abgelehnt (401, 403)", "Limite für Anfragen (429)", "Client-Fehler (4xx)" und "Server-Fehler (5xx)". Den Filter "Kanal" fügen Sie über "Mehr..." hinzu.
+* **Filter**: "Benutzer:in", "Methode", "Ressource" und "Status". Der Filter "Status" fasst die Antworten in Gruppen zusammen: "Erfolgreich (2xx, 3xx)", "Abgelehnt (401, 403)", "Limite für Anfragen (429)", "Client-Fehler (4xx)" und "Server-Fehler (5xx)". Den Filter "Kanal" fügen Sie über "Mehr..." hinzu, im Bild steht er schon über der Tabelle.
 * **Spalten**: Die Tabelle zeigt "Datum", "Benutzer:in", "Authentifizierung", "IP-Adresse", "Methode", "Pfad", "Ressource", "Status" und "Dauer (ms)". Weitere Spalten wie "Request-Body" oder "Login-Versuch" blenden Sie ein unter: `Tabelleneinstellungen > Spalten auswählen`
 * **Details**: Der Link "Details" in jeder Zeile öffnet den Dialog "Audit-Log-Eintrag" mit allen Angaben des Aufrufs.
 * **Herunterladen**: Das Symbol "Herunterladen" über der Tabelle lädt die gefilterte Tabelle als Excel-Datei herunter.
@@ -227,12 +229,12 @@ Die neusten Einträge stehen zuoberst. Zur Auswertung stehen zur Verfügung:
 
 Ein Eintrag sagt, wer einen Aufruf geschickt hat, was der Aufruf verlangt hat und wie OpenOlat geantwortet hat. Der Dialog "Audit-Log-Eintrag" zeigt alle Angaben:
 
-![Aufruf, der ein Konto anlegt: im Request-Body ist das Passwort durch drei Sterne ersetzt](assets/admin_core_config_rest_api_audit_log_details_v1_de.png){ class="shadow lightbox" title="Dialog Audit-Log Eintrag · 2026.10.20" }
+![Dialog Audit-Log-Eintrag mit den Angaben eines Aufrufs, der ein Konto anlegt, im Request-Body das Passwort durch drei Sterne ersetzt](assets/admin_core_config_rest_api_audit_log_details_v1_de.png){ class="shadow lightbox" title="Dialog Audit-Log-Eintrag · 2026.10.20" }
 
 | Angabe | Inhalt |
 |---|---|
 | Datum | Zeitpunkt des Aufrufs |
-| Kanal | Weg, auf dem der Aufruf kam, für die REST API "REST" |
+| Kanal | Weg, auf dem der Aufruf kam, für die REST API "REST", für den MCP-Server "MCP" |
 | Benutzer:in | angemeldete Person; leer, wenn der Aufruf ohne gültige Anmeldung kam |
 | Login-Versuch | Benutzername einer gescheiterten Anmeldung |
 | Authentifizierung | Art der Anmeldung des Aufrufs |
@@ -250,7 +252,9 @@ Ein Eintrag sagt, wer einen Aufruf geschickt hat, was der Aufruf verlangt hat un
 | Pfad-Parameter | Werte aus dem Pfad, etwa `{"groupKey":"2290515968"}` bei einem Aufruf auf `/restapi/groups/{groupKey}` |
 | Request-Body | Inhalt eines schreibenden Aufrufs im JSON-Format |
 
-Passwörter und andere geheime Werte stehen nicht im Klartext im Audit-Log. Im Request-Body und in der Query ersetzt OpenOlat die Werte der Felder password, credential, secret, clientSecret, token und sharedSecret durch `***`, unabhängig von Gross- und Kleinschreibung. Die Pfad-Parameter maskiert OpenOlat nicht. Gespeichert werden nur Inhalte im JSON-Format; bei einem Datei-Upload stehen im Request-Body nur der Inhaltstyp und die Grösse. Ist ein Inhalt grösser als die "Maximale Body-Grösse (Bytes)", kürzt OpenOlat ihn.
+Im Request-Body und in der Query ersetzt OpenOlat die Werte der Felder password, credential, secret, clientSecret, token und sharedSecret durch `***`, unabhängig von Gross- und Kleinschreibung. Die Pfad-Parameter speichert OpenOlat im Klartext. Gespeichert werden nur Inhalte im JSON-Format; bei einem Datei-Upload stehen im Request-Body nur der Inhaltstyp und die Grösse. Ist ein Inhalt grösser als die "Maximale Body-Grösse (Bytes)", kürzt OpenOlat ihn.
+
+Bei einem Eintrag des Kanals "MCP" ist die Methode immer POST und der Pfad der Endpunkt des MCP-Servers. "Ressource" nennt die Art der Anfrage, etwa `tools/call` für den Aufruf eines Tools, und "Ressourcen-Methode" den Namen des Tools. "Pfad-Parameter" nennt unter anderem die Kennungen der passenden Profile und die Token-ID, "Request-Body" die Argumente, die der Client dem Tool übergeben hat. [:octicons-tag-16:{ title="ab Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912)
 
 ### Einstellungen {: #audit_log_settings}
 
@@ -263,7 +267,7 @@ Der Abschnitt "Audit-Log" erscheint, sobald der Schalter "REST-API-Zugang" auf "
 
 #### Audit-Log {: #audit_log_switch}
 
-Steht der Schalter auf "Ein", erzeugen Aufrufe Einträge nach den Regeln oben, und die übrigen Felder des Abschnitts erscheinen. Steht er auf "Aus", entstehen keine neuen Einträge; vorhandene Einträge bleiben bis zum Ende ihrer Aufbewahrung lesbar. Im Auslieferungszustand steht der Schalter auf "Ein". Schalten Sie die REST API ein, stellt OpenOlat den Schalter "Audit-Log" ebenfalls auf "Ein". Schalten Sie die REST API aus und speichern, schaltet OpenOlat auch das Audit-Log aus.
+Steht der Schalter auf "Ein", erzeugen Aufrufe Einträge nach den Regeln oben, und die übrigen Felder des Abschnitts erscheinen. Steht er auf "Aus", bleiben die vorhandenen Einträge bis zum Ende ihrer Aufbewahrung lesbar. Im Auslieferungszustand steht der Schalter auf "Ein". Schalten Sie die REST API ein, stellt OpenOlat den Schalter "Audit-Log" ebenfalls auf "Ein". Schalten Sie die REST API aus und speichern, schaltet OpenOlat auch das Audit-Log aus.
 
 #### Lesende Aufrufe (GET) protokollieren {: #audit_log_reads}
 
@@ -279,7 +283,7 @@ Längere Inhalte kürzt OpenOlat auf diese Grösse. Erlaubt sind Werte von 1024 
 
 #### Aufbewahrung (Tage, 0 = unbegrenzt) {: #audit_log_retention_days}
 
-Anzahl Tage, die ein Eintrag erhalten bleibt, im Auslieferungszustand 365. Mit 0 löscht OpenOlat keine Einträge. Wie die Löschung abläuft, beschreibt der Abschnitt [Aufbewahrung und Löschung](#audit_log_retention).
+Anzahl Tage, die ein Eintrag erhalten bleibt, im Auslieferungszustand 365. Wie die Löschung abläuft, beschreibt der Abschnitt [Aufbewahrung und Löschung](#audit_log_retention).
 
 ### Aufbewahrung und Löschung {: #audit_log_retention}
 
@@ -559,7 +563,8 @@ Für Taxonomien, Taxonomieebenen und Ebenentypen gibt es im Abschnitt "Managed O
 [Datenschutz >](../usermanagement/Data_protection.de.md)<br>
 [Jackson](<http://jackson.codehaus.org/>)<br>
 [Modul Taxonomie >](Modules_Taxonomy.de.md)<br>
-[Modul Dokumentenpool >](Modules_Document_pool.de.md)
+[Modul Dokumentenpool >](Modules_Document_pool.de.md)<br>
+[MCP-Server >](MCP_server.de.md)
 
 **Weiterführend**<br>
 [Externe Werkzeuge: KI-Modul >](External_Tools_AI.de.md)<br>

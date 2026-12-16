@@ -20,7 +20,7 @@ Suchen Sie einen Menüpunkt, sagt Ihnen die Übersicht in einem Satz, wozu er di
 |---|---|
 | [Sprache und Region](#language_region) | Die Standardsprache und die wählbaren Sprachen festlegen, Sprachpakete übertragen, die geschlechtergerechte Sprache wählen und das Zahlenformat bestimmen. Beschrieben weiter unten auf dieser Seite. |
 | [REST API](../REST_API.de.md) | Die Schnittstelle ein- und ausschalten, über die andere Systeme wie eine Schülerverwaltung ihre Daten mit OpenOlat austauschen, die extern verwalteten Objekte bestimmen und die protokollierten Aufrufe auswerten. |
-| [MCP-Server](#mcp_server) | Den Zugang aus einem KI-Client auf OpenOlat einschalten und festlegen, welche MCP-Tools welche Personen erhalten. Beschrieben weiter unten auf dieser Seite. |
+| [MCP-Server](../MCP_server.de.md) | Den Zugang aus einem KI-Client auf OpenOlat einschalten und festlegen, welche MCP-Tools welche Personen erhalten. |
 | [Startseite](../Landing_pages.de.md) | Für Rollen oder für Benutzer:innen mit bestimmten Benutzerattributen die Seite vorgeben, die nach dem Login öffnet. |
 | [Persönliche Werkzeuge](#personal_tools) | Festlegen, welche Werkzeuge den Benutzer:innen zur Verfügung stehen und welche davon standardmässig in der Hauptnavigation erscheinen. Beschrieben weiter unten auf dieser Seite. |
 | [Kalender](#calendar_administration) | Den Kalender für das ganze System oder für einzelne Orte ein- oder ausschalten. Beschrieben weiter unten auf dieser Seite. |
@@ -50,17 +50,7 @@ Im Abschnitt "Formate" legen Systemadministrator:innen das "Zahlenformat" fest. 
 
 ## MCP-Server [:octicons-tag-16:{ title="ab Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912) {: #mcp_server}
 
-Wer mit einem KI-Client wie Claude Code arbeitet, greift über den MCP-Server direkt aus diesem Client heraus auf OpenOlat zu. MCP (Model Context Protocol) ist die Schnittstelle, über die ein KI-Client die MCP-Tools von OpenOlat aufruft. Der KI-Client meldet sich mit einem persönlichen Token an. Jedes Tool prüft die Rechte der Person in OpenOlat und gibt ihr nie mehr Rechte, als sie in OpenOlat hat.
-
-Der MCP-Server ist ausgeschaltet, bis Systemadministrator:innen ihn mit dem Schalter "MCP-Server" einschalten. Die Seite hat vier Tabs:
-
-* **"Konfiguration"**: den MCP-Server ein- und ausschalten und die Endpunkt-URL ablesen. Im Abschnitt "Tokens" legen Systemadministrator:innen fest, ob Personen ihre Tokens selbst erstellen dürfen ("Self-Service"), wie viele Tokens ein Konto haben darf und wie viele Tage ein Token gültig bleibt. Dazu kommen die Abschnitte "Limite für Anfragen (Rate Limiting)" und "Audit-Log".
-* **"Profile"**: festlegen, welche MCP-Tools eine Gruppe von Personen erhält. Ein Rollenprofil gilt für alle Personen mit einer seiner Rollen, ein Personenprofil für seine Mitglieder. Die Tools aller passenden aktiven Profile werden zusammengezählt.
-* **"Tokens"**: alle MCP-Tokens aller Personen. Ein Token, das Systemadministrator:innen hier widerrufen, funktioniert innerhalb einer Minute nicht mehr.
-* **"Audit-Log"**: die protokollierten Aufrufe des MCP-Servers auswerten.
-
-Personen mit Zugang über ein Profil erstellen ihre Tokens selbst in den [Einstellungen](../../../manual_user/personal_menu/Settings.de.md) des persönlichen Menüs, im Tab "MCP". Ist der MCP-Server eingeschaltet, sehen Administrator:innen und Benutzerverwalter:innen die Tokens, Profile und wirksamen Tools einer Person in der Benutzerverwaltung unter:<br>
-`Benutzerverwaltung > "Benutzername" > Tab "MCP"`
+Über den MCP-Server greift ein KI-Client wie Claude Code im Namen einer Person auf OpenOlat zu und ruft nur die MCP-Tools auf, die ihr die aktiven Profile geben, immer mit ihren Rechten in OpenOlat. Wie Sie den Server einschalten, Profile anlegen und Tokens verwalten, beschreibt die Seite [MCP-Server](../MCP_server.de.md).
 
 [Zum Seitenanfang ^](#core_config)
 

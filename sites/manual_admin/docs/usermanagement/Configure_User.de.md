@@ -176,9 +176,13 @@ Den Reiter erreichen nur Administrator:innen.
 
 ### MCP [:octicons-tag-16:{ title="ab Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912) {: #mcp}
 
-Arbeitet eine Person über den [MCP-Server](../administration/Core_functions/index.de.md#mcp_server) mit einem KI-Client wie Claude Code, zeigt der Reiter "MCP" ihre Profile, unter "Aktivierte Tools" die Tools, die sie damit erhält, und die Tokens, mit denen sich ihr KI-Client anmeldet; hier erstellen Sie mit "Token erstellen" ein Token für sie und machen eines mit "Widerrufen" ungültig.
+Arbeitet eine Person über den [MCP-Server](../administration/MCP_server.de.md) mit einem KI-Client wie Claude Code, zeigt der Reiter "MCP" ihre Profile, unter "Aktivierte Tools" die Tools, die sie damit erhält, und die Tokens, mit denen sich ihr KI-Client anmeldet. Mit "Token erstellen" erstellen Sie ein Token für sie, mit "Widerrufen" machen Sie eines ungültig.
 
-Den Reiter zeigt OpenOlat nur bei eingeschaltetem MCP-Server und nicht bei eingeladenen Konten und Gastkonten. Ihn erreichen Systemadministrator:innen, dazu Administrator:innen und Benutzerverwalter:innen, sofern die Person in ihrer Organisation Benutzer:in ist.
+Unter "Profile" stehen die aktiven Rollenprofile, die über die Rollen der Person gelten, und die Personenprofile der Organisationen, die Sie verwalten. Ob ein Rollenprofil für die Person gilt, steuern Sie über ihre Rollen im Reiter "Rollen". In ein Personenprofil nehmen Sie die Person mit dem Schalter "Mitglied" auf oder nehmen sie heraus. Mit "Vorschau" sehen Sie, welche Tools ein Profil gibt.
+
+"Token erstellen" funktioniert hier auch, wenn die Option "Personen dürfen Tokens erstellen" auf der Seite MCP-Server ausgeschaltet ist. Die "Maximale Anzahl Tokens pro Konto" gilt auch hier. Das Token entsteht auch, wenn für die Person noch kein aktives Profil gilt. Ihr Client ruft damit Tools auf, sobald ein Profil gilt. Das Token erscheint nur einmal: Übergeben Sie es der Person auf einem sicheren Weg. Gilt für die Person kein aktives Profil mehr, zeigen ihre Einstellungen nur den Hinweis, dass ihr Konto keinen MCP-Zugang hat, und der MCP-Server weist die Anfragen ihres Clients ab. Ihre Tokens widerrufen Sie dann hier.
+
+Den Reiter zeigt OpenOlat bei eingeschaltetem MCP-Server für registrierte Konten. Ihn erreichen Systemadministrator:innen, dazu Administrator:innen und Benutzerverwalter:innen, sofern die Person in ihrer Organisation Benutzer:in ist.
 
 [zum Seitenanfang ^](#user_configuration)
 
@@ -409,7 +413,7 @@ Den Reiter zeigt OpenOlat nur bei eingeschaltetem [Korrektur-Workflow](../admini
 [Rollen zuweisen >](Assign_roles.de.md)<br>
 [Selbstregistration >](../administration/Login_Self-Registration.de.md)<br>
 [Passwort und Authentifizierung >](../administration/Login_Password_and_Authentication.de.md)<br>
-[Core-Konfiguration: Übersicht >](../administration/Core_functions/index.de.md)<br>
+[MCP-Server >](../administration/MCP_server.de.md)<br>
 [Module: Übersicht >](../administration/Modules/index.de.md)<br>
 [Benutzerverwaltung >](index.de.md)<br>
 [Dateien und Ordner >](../administration/Files_and_Folders.de.md)<br>

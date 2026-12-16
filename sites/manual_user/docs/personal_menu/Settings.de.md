@@ -160,6 +160,64 @@ Unter "Zugangsdaten" sehen Sie Ihren WebDAV-Anmeldenamen. Haben Sie ein OpenOlat
 ---
 
 
+## Tab MCP [:octicons-tag-16:{ title="ab Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912) {: #tab_mcp}
+
+Arbeiten Sie mit einem KI-Client wie Claude Code, fragen Sie ihn direkt nach Ihren Kursen, Ihren Terminen der Woche oder Ihren offenen To-dos. Dazu verbindet sich der Client mit einem persönlichen MCP-Token mit OpenOlat und arbeitet in Ihrem Namen. Er sieht und tut nur, was Sie in OpenOlat sehen und tun dürfen. Halten Sie das Token geheim wie ein Passwort.
+
+Sie finden den Tab "MCP" im persönlichen Menü unter:<br>
+`Persönliches Menü > Einstellungen > Tab "MCP"`
+
+Den Tab sehen Sie mit einem registrierten Konto, sobald die Administration den [MCP-Server](../../manual_admin/administration/MCP_server.de.md) eingeschaltet hat. Ihren Zugang regelt ein Profil: Es legt fest, welche Funktionen Ihr KI-Client in OpenOlat aufruft. Diese Funktionen heissen Tools. Gilt für Ihr Konto ein aktives Profil, zeigt der Tab den Hinweis "Faire Nutzung" und die Abschnitte "Ihre Tools" und "Ihre Tokens".
+
+![Der Tab MCP zeigt den Hinweis Faire Nutzung, unter Ihre Tools, was Ihr KI-Client lesen und ändern darf, und unter Ihre Tokens jedes Token mit Ablaufdatum](assets/pers_menu_settings_tab_mcp_v1_de.png){ class="shadow lightbox" title="Tab MCP unter Persönliches Menü > Einstellungen · 2026.12.16" }
+
+Steht im Tab nur "Ihr Konto hat keinen MCP-Zugang. Wenden Sie sich an Ihre Administration.", gilt für Ihr Konto kein aktives Profil. Die Administration Ihrer Organisation teilt Ihnen ein Profil zu oder aktiviert es.
+
+
+### Faire Nutzung {: #tab_mcp_fair_use}
+
+Unter der Einleitung des Tabs steht der Hinweis "Faire Nutzung". Der Zugriff über einen MCP-Client gehört zu Ihrem persönlichen Konto und zählt wie eine Anmeldung in OpenOlat. Nutzen Sie ihn für Ihr eigenes Lernen und Arbeiten. Automatisierte Massenabfragen, dauerndes Abfragen im Hintergrund und die Weitergabe eines Tokens an andere Personen oder Systeme sind nicht erlaubt. Es gelten die Nutzungsbedingungen Ihrer Organisation. Standardmässig protokolliert OpenOlat die Aufrufe von Tools, die Daten ändern, und die abgewiesenen Anfragen Ihres Clients in einem Audit-Log, das die Systemadministrator:innen einsehen.
+
+
+### Ihre Tools {: #tab_mcp_tools}
+
+Der Abschnitt "Ihre Tools" zeigt, was Ihr KI-Client in OpenOlat lesen und ändern darf. Die Tools stehen in einem Baum nach Gruppen geordnet, etwa "Kurse" oder "Projekte", mit je einer Spalte "Lesen" und "Ändern". Der Hinweis über dem Baum nennt, wie viele Anfragen pro Minute Ihr Client stellen darf. Je nach Ihren Profilen umfassen die Tools diese Gruppen:
+
+* "Allgemein": für wen der Client handelt und welche Tools Sie erhalten.
+* "Kurse": Ihre Kurse aus "Meine Kurse" und die Angaben zu einem Kurs, mit Ihrem Fortschritt, soweit OpenOlat ihn Ihnen zeigt.
+* "Termine / Absenzen": Ihre Termine als Teilnehmer:in oder als Lehrperson und, als Lehrperson, die Termine mit noch zu erfassenden Absenzen.
+* "Abonnements": die Neuigkeiten aus Ihren Abonnements, höchstens 30 Tage zurück. Diese Neuigkeiten fragt Ihr Client höchstens 10 Mal pro Minute ab.
+* "Projekte": Projekte, Notizen, Dateien, Termine, Meilensteine, Entscheide und die Timeline lesen und, mit den ändernden Tools, bearbeiten.
+* "To-dos": Ihre To-dos lesen, persönliche To-dos und To-dos in Projekten erstellen und bearbeiten.
+
+Welche Tools Personen erhalten, legt die Administration fest. Fehlt ein Tool, das Sie brauchen, wenden Sie sich an sie.
+
+
+### Token erstellen {: #tab_mcp_create_token}
+
+1. Klicken Sie im Abschnitt "Ihre Tokens" auf "Token erstellen".
+2. Geben Sie unter "Bezeichnung" einen Namen ein, an dem Sie das Token später erkennen, zum Beispiel "Claude Code auf meinem Laptop".
+3. Klicken Sie auf "Erstellen". Damit akzeptieren Sie die faire Nutzung des MCP-Zugriffs.
+4. Der Dialog "Neues MCP-Token" zeigt das Token. Kopieren Sie es jetzt mit "Token kopieren". OpenOlat zeigt das Token nur dieses eine Mal.
+5. Ist Claude Code auf Ihrem Computer installiert, kopieren Sie unter "Befehl für Claude Code" mit "Befehl kopieren" den fertigen Befehl und führen ihn auf diesem Computer in einem Terminal aus. Damit ist Claude Code mit OpenOlat verbunden. Der Befehl enthält auch die Adresse des MCP-Servers, die ein anderer KI-Client zusammen mit dem Token braucht.
+6. Schliessen Sie den Dialog mit "Ich habe das Token kopiert".
+
+![Der Dialog Neues MCP-Token zeigt das Token mit Token kopieren und den fertigen Befehl für Claude Code mit Befehl kopieren, Ich habe das Token kopiert schliesst ihn](assets/pers_menu_settings_tab_mcp_token_created_v1_de.png){ class="shadow lightbox" title="Dialog Neues MCP-Token im Tab MCP unter Persönliches Menü > Einstellungen · 2026.12.16" }
+
+Fehlt Ihnen das Token später, widerrufen Sie es und erstellen ein neues.
+
+In zwei Fällen steht an der Stelle des Buttons "Token erstellen" ein Hinweis. Steht "Ihre Administration hat das Erstellen von Tokens ausgeschaltet.", erstellt die Administration Ihr Token und übergibt es Ihnen. Steht "Sie haben das Maximum von ... Tokens.", widerrufen Sie zuerst ein Token, das Sie nicht mehr brauchen.
+
+
+### Ihre Tokens {: #tab_mcp_tokens}
+
+Der Abschnitt "Ihre Tokens" listet Ihre Tokens mit "Bezeichnung", "Token-ID", "Erstellt" und "Läuft ab". Wie lange ein Token gilt, legt die Administration fest. Nach dem Datum unter "Läuft ab" erstellen Sie ein neues Token. Mit "Widerrufen" machen Sie ein Token ungültig, etwa wenn Sie ein Gerät nicht mehr nutzen oder das Token jemand anderem bekannt wurde. Innerhalb einer Minute verliert jeder Client mit diesem Token seinen Zugang.
+
+[Zum Seitenanfang ^](#personal_configuration_settings)
+
+---
+
+
 ## Tab Instant-Messaging {: #tab_instant-messaging}
 
 Im Tab "Instant-Messaging" legen Sie die Einstellungen für die [Chat-Funktion](../../manual_admin/administration/Instant_Messaging.de.md) und Ihren Kommunikations-Status nach dem Login fest. Mit der Option "Kurznachrichten von allen Benutzer:innen empfangen" legen Sie fest, ob alle Benutzer:innen Ihnen Kurznachrichten senden dürfen. Unter "Nach dem Einloggen ist mein Status" wählen Sie zwischen "Verfügbar", "Bitte nicht stören" und "Nicht verfügbar".
@@ -254,6 +312,7 @@ Welche Vorgabe für alle gilt, legen Systemadministrator:innen im KI-Modul mit d
 [Navigation >](../basic_concepts/Navigation.de.md)<br>
 [Mit Tabellen arbeiten >](../basic_concepts/Table_Concept.de.md)<br>
 [Einsatz von WebDAV >](../basic_concepts/Using_WebDAV.de.md)<br>
+[MCP-Server >](../../manual_admin/administration/MCP_server.de.md)<br>
 [Modul Instant-Messaging >](../../manual_admin/administration/Instant_Messaging.de.md)<br>
 [Datenschutz >](../../manual_admin/usermanagement/Data_protection.de.md)<br>
 [Content Editor: Quiz und KI-Feedback >](../basic_concepts/Content_Editor/Editor_Quiz.de.md)<br>
