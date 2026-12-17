@@ -5,6 +5,8 @@ Der Course Planner bietet im Bereich "Reports" vorgefertigte Auswertungen zu den
 Sie öffnen den Bereich auf der Einstiegsseite des Course Planners über den Button "Reports" in der Gruppe "Steuerung":<br>
 `Course Planner > Reports`
 
+![Der Button Reports in der Gruppe Steuerung der Einstiegsseite des Course Planners öffnet die Reportvorlagen](../assets/course_planner_reports1_v4_de.png){ class="shadow lightbox" title="Einstiegsseite des Course Planners · 2026.12.09" }
+
 Folgende Rollen können Reports erstellen:
 
 - Administrator:in
@@ -13,9 +15,7 @@ Folgende Rollen können Reports erstellen:
 - Principal
 
 !!! info "Wichtig"
-    Die Reports beziehen sich jeweils auf die Organisation der ausführenden Person und sind damit nicht organisationsübergreifend.
-
-![Der Button Reports in der Gruppe Steuerung der Einstiegsseite des Course Planners öffnet die Reportvorlagen](../assets/course_planner_reports1_v4_de.png){ class="shadow lightbox" title="Einstiegsseite des Course Planners · 2026.12.09" }
+    Die Reports beziehen sich jeweils auf die Organisation der ausführenden Person.
 
 Unter "Reportvorlagen" steht die Vorlage "Buchungsaufträge" zur Verfügung. So erzeugen Sie einen Report:
 
@@ -35,6 +35,8 @@ Die erstellten Excel-Dateien stehen im Bereich "Generierter Report", nach Monate
 
 !!! note "Hinweis"
     Haben Sie bereits eine Durchführung gewählt, können Sie auch dort nach dem gleichen Vorgehen Reports erstellen. Sie finden sie dort unter dem [Tab Reports](../../../manual_user/area_modules/Course_Planner_Implementations/Reports.de.md#tab_reports). Die Reports beziehen sich dort dann nur auf die gewählte Durchführung. Auch jedes geöffnete [Produkt](../../../manual_user/area_modules/Course_Planner_Products.de.md) enthält einen Tab "Reports"; die Reports beziehen sich dort nur auf das gewählte Produkt und seine Durchführungen.
+
+Die Reports lassen sich auch über die REST-API starten: von den Rollen oben mit ihren eigenen Rechten und von Konten externer Systeme, die Systemadministrator:innen dafür freigeben. Ein solches Konto erhält die Daten aller Produkte und Zertifikatsprogramme des gesamten Systems. Ein Report, den ein externes System so erzeugt, steht nur diesem System zur Verfügung; der Bereich "Generierter Report" zeigt die Reports, die in der Oberfläche erzeugt wurden. Mehr dazu: [Modul Course Planner: Tab Reports über REST](../../../manual_admin/administration/Modules_Course_Planner.de.md#tab_reports_rest) [:octicons-tag-16:{ title="ab Release 21.2 (OO-10065)" }](https://track.frentix.com/issue/OO-10065){:target="_blank"}
 
 [Zum Seitenanfang ^](#reports)
 
@@ -79,6 +81,7 @@ Der Report Buchungsaufträge enthält die Buchungsaufträge aller Angebotsarten,
 **Auf dieser Seite erwähnt**<br>
 [Durchführungen: Reports >](../../../manual_user/area_modules/Course_Planner_Implementations/Reports.de.md)<br>
 [Course Planner: Produkte >](../../../manual_user/area_modules/Course_Planner_Products.de.md)<br>
+[Modul Course Planner (Administrationshandbuch) >](../../../manual_admin/administration/Modules_Course_Planner.de.md)<br>
 [Modul Zeitabschnitte (Administrationshandbuch) >](../../../manual_admin/administration/Modules_Time_Period.de.md)<br>
 [Reports: Buchungsaufträge >](../../../manual_user/area_modules/Reports_BookingOrders.de.md)
 
@@ -88,7 +91,6 @@ Der Report Buchungsaufträge enthält die Buchungsaufträge aller Angebotsarten,
 [Course Planner: Termine >](../../../manual_user/area_modules/Course_Planner_Events.de.md)<br>
 [Course Planner: Zertifikatsprogramme >](../../../manual_user/area_modules/Course_Planner_Certification_Programs.de.md)<br>
 [Wie kann ich mit dem Course Planner einen Kurs in mehreren Durchführungen planen und durchführen? >](../../../manual_how-to/course_planner_courses/course_planner_courses.de.md)<br>
-[Wie kann ich mit dem Course Planner ein Produkt aus mehreren Kursen planen und durchführen? >](../../../manual_how-to/course_planner_curriculum/course_planner_curriculum.de.md)<br>
-[Modul Course Planner (Administrationshandbuch) >](../../../manual_admin/administration/Modules_Course_Planner.de.md)
+[Wie kann ich mit dem Course Planner ein Produkt aus mehreren Kursen planen und durchführen? >](../../../manual_how-to/course_planner_curriculum/course_planner_curriculum.de.md)
 
 [Zum Seitenanfang ^](#reports)

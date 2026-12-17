@@ -3,17 +3,17 @@
 !!! info "frentix-Kund:innen"
     Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix diese Konfiguration.
 
-Andere Systeme wie eine Schülerverwaltung, eine externe Kursverwaltung oder eine externe Verwaltung von Lerngruppen tauschen ihre Daten über die REST API mit OpenOlat aus. Die REST API ist eine Programmierschnittstelle nach dem Architekturstil Representational State Transfer. Über sie verwalten diese Systeme Benutzer:innen und Lerngruppen, importieren Kurse, stellen Kataloge zusammen oder legen viele Objekte auf einmal an, ohne dass jemand diese Schritte in der Benutzeroberfläche ausführt.
+Andere Systeme wie eine Schülerverwaltung, eine externe Kursverwaltung oder eine externe Verwaltung von Lerngruppen tauschen ihre Daten über die REST-API mit OpenOlat aus. Die REST-API ist eine Programmierschnittstelle nach dem Architekturstil Representational State Transfer. Über sie verwalten diese Systeme Benutzer:innen und Lerngruppen, importieren Kurse, stellen Kataloge zusammen oder legen viele Objekte auf einmal an, ohne dass jemand diese Schritte in der Benutzeroberfläche ausführt.
 
-Die REST API schalten Sie in der System-Administration mit dem Schalter "REST-API-Zugang" ein und aus, unter:<br>
+Die REST-API schalten Sie in der System-Administration mit dem Schalter "REST-API-Zugang" ein und aus, unter:<br>
 `Administration > Core-Konfiguration > REST-API`
 
-Die Seite REST API steht Systemadministrator:innen zur Verfügung. Sie hat zwei Tabs:
+Die Seite REST-API steht Systemadministrator:innen zur Verfügung. Sie hat zwei Tabs:
 
-* **"Konfiguration"**: die REST API ein- und ausschalten, den Zugriff festlegen und die Links zur Dokumentation öffnen, dazu die Abschnitte "Limite für Anfragen (Rate Limiting)", "Audit-Log" und "Managed Objekte".
-* **"Audit-Log"**: die protokollierten Aufrufe der REST API auswerten, siehe [Audit-Log](#audit-log).
+* **"Konfiguration"**: die REST-API ein- und ausschalten, den Zugriff festlegen und die Links zur Dokumentation öffnen, dazu die Abschnitte "Limite für Anfragen (Rate Limiting)", "Audit-Log" und "Managed Objekte".
+* **"Audit-Log"**: die protokollierten Aufrufe der REST-API auswerten, siehe [Audit-Log](#audit-log).
 
-![Seite REST API mit den Tabs Konfiguration und Audit-Log, im Tab Konfiguration der Schalter REST API Zugang, der die REST API ein- und ausschaltet](assets/admin_core_config_rest_api_v2_de.png){ class="shadow lightbox" title="Tab Konfiguration der Seite REST API · 2026.10.20" }
+![Seite REST-API mit den Tabs Konfiguration und Audit-Log, im Tab Konfiguration der Schalter REST-API-Zugang, der die REST-API ein- und ausschaltet](assets/admin_core_config_rest_api_v2_de.png){ class="shadow lightbox" title="Tab Konfiguration der Seite REST-API · 2026.10.20" }
 
 [Zum Seitenanfang ^](#REST-API)
 
@@ -24,17 +24,17 @@ Die Seite REST API steht Systemadministrator:innen zur Verfügung. Sie hat zwei 
 
 REST ist ein Architekturstil, der meist mit dem HTTP-Protokoll arbeitet, aber nicht darauf beschränkt ist. Mit HTTP nutzt REST dessen Mittel: URIs beschreiben die Ressourcen, die HTTP-Methoden wirken als "Verben" auf sie (GET ruft eine Ressource ab, PUT erstellt eine neue, POST ändert eine bestehende, DELETE löscht sie), HTTP-Header und Medientypen legen das Format des Inhalts fest.
 
-Die REST API von OpenOlat folgt dem Standard Jakarta RESTful Web Services (JAX-RS). Als Implementierung setzt OpenOlat [Apache CXF](https://cxf.apache.org/) ein.
+Die REST-API von OpenOlat folgt dem Standard Jakarta RESTful Web Services (JAX-RS). Als Implementierung setzt OpenOlat [Apache CXF](https://cxf.apache.org/) ein.
 
 
 
-### API-Schlüssel für REST-Zugriff [:octicons-tag-16:{ title="ab Release 18.1.0 (OO-7290)" }](https://track.frentix.com/issue/OO-7290)
+### API-Schlüssel für REST-Zugriff [:octicons-tag-16:{ title="ab Release 18.1.0 (OO-7290)" }](https://track.frentix.com/issue/OO-7290) {: #api_key}
 
-Für den Zugriff auf die REST API steht ein dedizierter API-Schlüssel zur Verfügung. Er ist ein automatisch erzeugtes, langes und damit starkes Passwort und kann deshalb auch dann verwendet werden, wenn für die Anmeldung in der Benutzeroberfläche Passkey oder eine Zwei-Faktor-Authentifizierung (2FA) vorausgesetzt wird.
+Für den Zugriff auf die REST-API steht ein dedizierter API-Schlüssel zur Verfügung. Er ist ein automatisch erzeugtes, langes und damit starkes Passwort und kann deshalb auch dann verwendet werden, wenn für die Anmeldung in der Benutzeroberfläche Passkey oder eine Zwei-Faktor-Authentifizierung (2FA) vorausgesetzt wird.
 
-Der API-Schlüssel wird wie das OpenOlat-Passwort verschlüsselt gespeichert. Er wird nur einmal bei der Erzeugung angezeigt und kann danach nicht erneut abgerufen werden. Geht der Schlüssel verloren, muss er gelöscht und ein neuer erzeugt werden.
+Der API-Schlüssel wird wie das OpenOlat-Passwort verschlüsselt gespeichert. Er wird nur einmal bei der Erzeugung angezeigt. Geht der Schlüssel verloren, muss er gelöscht und ein neuer erzeugt werden.
 
-Der API-Schlüssel kann nicht zur Anmeldung in der OpenOlat-Webanwendung verwendet werden; er ist ausschliesslich für den Zugriff auf die REST API gültig. Unabhängig davon bleibt der Zugriff über eine gültige Sitzung (Session) möglich, etwa um per JavaScript auf die Kursdatenbank zuzugreifen.
+Der API-Schlüssel ist ausschliesslich für den Zugriff auf die REST-API gültig. Unabhängig davon bleibt der Zugriff über eine gültige Sitzung (Session) möglich, etwa um per JavaScript auf die Kursdatenbank zuzugreifen.
 
 API-Schlüssel werden in der Benutzerverwaltung erzeugt, mit der Schaltfläche "API-Key hinzufügen" im Tab "Authentifizierungen" eines Kontos, siehe [Kontoeinstellungen verwalten](../usermanagement/Configure_User.de.md):<br>
 `Benutzerverwaltung > "Konto der Person" > Tab "Authentifizierungen"`
@@ -45,22 +45,24 @@ Soll es auch Benutzer:innen erlaubt sein, selbst einen Schlüssel zu erzeugen, a
 Die Benutzer:innen erzeugen ihren Schlüssel danach selbst unter:<br>
 `Persönliches Menü > Passwort`
 
+Ein Konto im Tab "Reports über REST" des Moduls Course Planner gehört einem externen System und meldet sich nur mit seinem API-Schlüssel an. Seinen Schlüssel erzeugen Systemadministrator:innen in der Benutzerverwaltung, auch wenn "Erzeugen von API-Key durch Benutzer:in" eingeschaltet ist. Mehr dazu: [Modul Course Planner: Tab Reports über REST](Modules_Course_Planner.de.md#tab_reports_rest)
+
 !!! info "Wichtig"
 
-    Solange die Passkey-Funktion nicht aktiviert ist, kann für den REST-Zugriff weiterhin das OpenOlat-Passwort verwendet werden.
+    Ist die Passkey-Funktion ausgeschaltet, gilt für den REST-Zugriff auch das OpenOlat-Passwort.
 
 
 ### Zugriff auf Benutzer:innen mit API-Schlüssel beschränken [:octicons-tag-16:{ title="ab Release 20.1.0 (OO-8745)" }](https://track.frentix.com/issue/OO-8745)
 
-Ist die REST API aktiviert, kann sie grundsätzlich von allen Benutzer:innen mit einer authentifizierten Sitzung verwendet werden. Häufig soll der Zugriff jedoch auf bestimmte Personen beschränkt bleiben.
+Ist die REST-API aktiviert, kann sie grundsätzlich von allen Benutzer:innen mit einer authentifizierten Sitzung verwendet werden. Häufig soll der Zugriff jedoch auf bestimmte Personen beschränkt bleiben.
 
-Wer die REST API nutzen darf, legen Sie in der System-Administration mit der Auswahl "API Zugriff" fest, unter:<br>
+Wer die REST-API nutzen darf, legen Sie in der System-Administration mit der Auswahl "API Zugriff" fest, unter:<br>
 `Administration > Core-Konfiguration > REST-API > Tab "Konfiguration"`
 
 * **für alle Benutzer:innen**: der Zugriff steht allen authentifizierten Personen offen.
 * **nur für Benutzer:in mit API-Key**: der Zugriff ist auf Personen mit einem API-Schlüssel beschränkt.
 
-In Kombination mit der Erzeugung der Schlüssel ausschliesslich durch die Benutzerverwaltung lässt sich der Zugriff auf die REST API so gezielt einzelnen Personen gewähren.
+In Kombination mit der Erzeugung der Schlüssel ausschliesslich durch die Benutzerverwaltung lässt sich der Zugriff auf die REST-API so gezielt einzelnen Personen gewähren.
 
 [Zum Seitenanfang ^](#REST-API)
 
@@ -69,15 +71,15 @@ In Kombination mit der Erzeugung der Schlüssel ausschliesslich durch die Benutz
 
 ### Benutzung {: #usage}
 
-Die REST API von OpenOlat ist für externe Verwaltungsanwendungen gebaut. Sie enthält nicht alle Funktionen der Benutzeroberfläche, und viele Anfragen sind administrativen Benutzer:innen vorbehalten, etwa Administrator:innen, Benutzerverwalter:innen, Gruppenverwalter:innen und Autor:innen.
+Die REST-API von OpenOlat ist für externe Verwaltungsanwendungen gebaut. Sie enthält nicht alle Funktionen der Benutzeroberfläche, und viele Anfragen sind administrativen Benutzer:innen vorbehalten, etwa Administrator:innen, Benutzerverwalter:innen, Gruppenverwalter:innen und Autor:innen.
 
-Zu den Hauptfunktionen der REST API gehört beispielsweise das Erstellen und Organisieren von Benutzer:innen, Kursen, Gruppen, Organisationen, Produkten (curriculum) oder Kalenderereignissen (Events).
+Zu den Hauptfunktionen der REST-API gehört beispielsweise das Erstellen und Organisieren von Benutzer:innen, Kursen, Gruppen, Organisationen, Produkten (curriculum) oder Kalenderereignissen (Events).
 
-Anwesenheitskontrollen (Roll Call) liest die REST API, durchführen kann sie sie nicht: Anwesend oder abwesend lässt sich für eine Person darüber nicht setzen. Änderbar sind das Benachrichtigungsdatum an die Aufsicht, der Kommentar und der Grund.
+Anwesenheitskontrollen (Roll Call) liest die REST-API, durchführen kann sie sie nicht: Anwesend oder abwesend lässt sich für eine Person darüber nicht setzen. Änderbar sind das Benachrichtigungsdatum an die Aufsicht, der Kommentar und der Grund.
 
-Technisch liesse sich auf der REST API eine eigene Benutzeroberfläche aufbauen. Dafür ist sie aber nicht gedacht.
+Technisch liesse sich auf der REST-API eine eigene Benutzeroberfläche aufbauen. Dafür ist sie aber nicht gedacht.
 
-Ist die Limite für Anfragen eingeschaltet, weist die REST API zu viele Aufrufe mit dem Status 429 ab. Ein Fremdsystem, das viele Aufrufe in Serie sendet, muss dann warten und den Aufruf erneut senden, siehe [Limite für Anfragen](#rate-limit).
+Ist die Limite für Anfragen eingeschaltet, weist die REST-API zu viele Aufrufe mit dem Status 429 ab. Ein Fremdsystem, das viele Aufrufe in Serie sendet, muss dann warten und den Aufruf erneut senden, siehe [Limite für Anfragen](#rate-limit).
 
 [Zum Seitenanfang ^](#REST-API)
 
@@ -86,10 +88,10 @@ Ist die Limite für Anfragen eingeschaltet, weist die REST API zu viele Aufrufe 
 
 ## Sicherheit {: #security}
 
-Die REST API prüft jede Anfrage in zwei Stufen:
+Die REST-API prüft jede Anfrage in zwei Stufen:
 
-  1. Die erste Stufe ist ein Servletfilter, der alle Anfragen an die REST API entgegennimmt. Er entscheidet, ob eine URI für alle offen ist (`/api`, `/ping`, `/auth`…) oder eine Authentifizierung braucht. Die Authentifizierung selbst übergibt der Filter einem Web Service.
-  2. Die zweite Stufe greift bei jedem Aufruf der REST API. Jede Methode prüft, ob die Benutzer:in (sofern eine Authentifizierung nötig ist) genügend Rechte für die betreffende Ressource hat.
+  1. Die erste Stufe ist ein Servletfilter, der alle Anfragen an die REST-API entgegennimmt. Er entscheidet, ob eine URI für alle offen ist (`/api`, `/ping`, `/auth`…) oder eine Authentifizierung braucht. Die Authentifizierung selbst übergibt der Filter einem Web Service.
+  2. Die zweite Stufe greift bei jedem Aufruf der REST-API. Jede Methode prüft, ob die Benutzer:in (sofern eine Authentifizierung nötig ist) genügend Rechte für die betreffende Ressource hat.
 
 Damit eine Authentifizierung über mehrere Anfragen gültig bleibt, unterstützt der Filter zwei Methoden:
 
@@ -98,9 +100,9 @@ Damit eine Authentifizierung über mehrere Anfragen gültig bleibt, unterstützt
 
 ### Bewährte Vorgehensweise
 
-Setzt die REST API spezifische Funktionen in der Benutzeroberfläche von OpenOlat um, etwa die Kursdatenbank, verwendet sie das Websession-Cookie von OpenOlat wieder (Methode 1). Die Benutzer:in ist im Browser bereits authentifiziert.
+Setzt die REST-API spezifische Funktionen in der Benutzeroberfläche von OpenOlat um, etwa die Kursdatenbank, verwendet sie das Websession-Cookie von OpenOlat wieder (Methode 1). Die Benutzer:in ist im Browser bereits authentifiziert.
 
-Nutzt eine externe, serverbasierte Applikation die REST API, empfiehlt sich "Basic Authentication", dazu eingeschaltete Session Cookies im HTTP-Client der externen Applikation.
+Nutzt eine externe, serverbasierte Applikation die REST-API, empfiehlt sich "Basic Authentication", dazu eingeschaltete Session Cookies im HTTP-Client der externen Applikation.
 
 Sind diese beiden Wege nicht möglich, benutzen Sie Methode 2 mit dem `X-OLAT-TOKEN`. Eine Benutzer:in hat zu jedem Zeitpunkt nur ein `X-OLAT-TOKEN`. Stellt Ihre externe Applikation mehrere Anfragen gleichzeitig, benutzen Sie deshalb "Basic Authentication".
 
@@ -113,7 +115,7 @@ Bauen Sie ein externes Portal mit einem eigenen Single-Sign-on-Prozess, kann Ihr
 
 ## Limite für Anfragen [:octicons-tag-16:{ title="ab Release 21.1.0 (OO-9779)" }](https://track.frentix.com/issue/OO-9779){:target="_blank"} {: #rate-limit}
 
-Ein einzelnes Fremdsystem kann tausende Aufrufe pro Minute oder viele Aufrufe gleichzeitig an die REST API senden, etwa wenn eine Synchronisation aus dem Ruder läuft. Diese Last erreicht die Datenbank und verlangsamt die Benutzeroberfläche für alle, die in OpenOlat arbeiten. Die Limite für Anfragen begrenzt die Aufrufe und schützt so die Benutzeroberfläche vor der Last eines Fremdsystems. Fremdsysteme mit einem eigenen Konto arbeiten unterdessen weiter.
+Ein einzelnes Fremdsystem kann tausende Aufrufe pro Minute oder viele Aufrufe gleichzeitig an die REST-API senden, etwa wenn eine Synchronisation aus dem Ruder läuft. Diese Last erreicht die Datenbank und verlangsamt die Benutzeroberfläche für alle, die in OpenOlat arbeiten. Die Limite für Anfragen begrenzt die Aufrufe und schützt so die Benutzeroberfläche vor der Last eines Fremdsystems. Fremdsysteme mit einem eigenen Konto arbeiten unterdessen weiter.
 
 Die Einstellungen finden Sie in der System-Administration im Abschnitt "Limite für Anfragen (Rate Limiting)", unter:<br>
 `Administration > Core-Konfiguration > REST-API > Tab "Konfiguration"`
@@ -177,9 +179,9 @@ Anzahl Aufrufe ohne Anmeldung, die von einer IP-Adresse in einer Minute kommen d
 
 ### Auslieferungszustand und Update {: #rate_limit_default}
 
-Im Auslieferungszustand ist die Limite für Anfragen ausgeschaltet. Nach dem Update auf Release 21.1.0 bleibt sie ausgeschaltet, auch wenn die REST API eingeschaltet ist. Schalten Sie sie bei Bedarf selbst ein.
+Im Auslieferungszustand ist die Limite für Anfragen ausgeschaltet. Nach dem Update auf Release 21.1.0 bleibt sie ausgeschaltet, auch wenn die REST-API eingeschaltet ist. Schalten Sie sie bei Bedarf selbst ein.
 
-Schalten Sie die REST API mit dem Schalter "REST-API-Zugang" ein, stellt OpenOlat den Schalter "Limite für Anfragen" ebenfalls auf "Ein" und zeigt die drei Felder mit ihren Werten. Wirksam wird die Limite mit "Speichern". Schalten Sie die REST API aus und speichern, schaltet OpenOlat auch die Limite aus.
+Schalten Sie die REST-API mit dem Schalter "REST-API-Zugang" ein, stellt OpenOlat den Schalter "Limite für Anfragen" ebenfalls auf "Ein" und zeigt die drei Felder mit ihren Werten. Wirksam wird die Limite mit "Speichern". Schalten Sie die REST-API aus und speichern, schaltet OpenOlat auch die Limite aus.
 
 ### Abweisungen im Audit-Log {: #rate_limit_audit_log}
 
@@ -192,19 +194,20 @@ Abgewiesene Aufrufe erscheinen im Audit-Log mit dem Status 429; der Filter "Stat
 
 ## Audit-Log [:octicons-tag-16:{ title="ab Release 21.1.0 (OO-9778)" }](https://track.frentix.com/issue/OO-9778){:target="_blank"} {: #audit-log}
 
-Ein Konto ist plötzlich geändert, eine Mitgliedschaft fehlt, oder ein Fremdsystem scheitert bei der Anmeldung. Das Audit-Log zeigt Ihnen, welche Aufrufe die REST API erhalten hat: wer wann von welcher IP-Adresse welchen Pfad aufgerufen hat und wie OpenOlat geantwortet hat.
+Ein Konto ist plötzlich geändert, eine Mitgliedschaft fehlt, oder ein Fremdsystem scheitert bei der Anmeldung. Das Audit-Log zeigt Ihnen, welche Aufrufe die REST-API erhalten hat: wer wann von welcher IP-Adresse welchen Pfad aufgerufen hat und wie OpenOlat geantwortet hat.
 
-Die Einträge werten Sie im Tab "Audit-Log" der Seite REST API aus, die Einstellungen stehen im Tab "Konfiguration" im Abschnitt "Audit-Log". Beides steht Systemadministrator:innen zur Verfügung.
+Die Einträge werten Sie im Tab "Audit-Log" der Seite REST-API aus, die Einstellungen stehen im Tab "Konfiguration" im Abschnitt "Audit-Log". Beides steht Systemadministrator:innen zur Verfügung.
 
-Dasselbe Audit-Log hält auch die Aufrufe des [MCP-Servers](MCP_server.de.md) fest, mit dem Kanal "MCP" und der Authentifizierung "MCP-Token". Die Seite MCP-Server zeigt sie in ihrem eigenen Tab "Audit-Log". Welche Anfragen an den MCP-Server OpenOlat protokolliert, legt ihr Tab "Konfiguration" mit einem eigenen Schalter "Audit-Log" fest, siehe [MCP-Server: Audit-Log](MCP_server.de.md#configuration_audit_log). Dieser Schalter wirkt auch bei ausgeschalteter REST API. Die Aufbewahrung, die Sie hier einstellen, gilt für beide Kanäle. [:octicons-tag-16:{ title="ab Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912)
+Dasselbe Audit-Log hält auch die Aufrufe des [MCP-Servers](MCP_server.de.md) fest, mit dem Kanal "MCP" und der Authentifizierung "MCP-Token". Die Seite MCP-Server zeigt sie in ihrem eigenen Tab "Audit-Log". Welche Anfragen an den MCP-Server OpenOlat protokolliert, legt ihr Tab "Konfiguration" mit einem eigenen Schalter "Audit-Log" fest, siehe [MCP-Server: Audit-Log](MCP_server.de.md#configuration_audit_log). Dieser Schalter wirkt auch bei ausgeschalteter REST-API. Die Aufbewahrung, die Sie hier einstellen, gilt für beide Kanäle. [:octicons-tag-16:{ title="ab Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912)
 
 ### Welche Aufrufe im Audit-Log stehen {: #audit_log_calls}
 
-Ob ein Aufruf der REST API einen Eintrag erzeugt, hängt von seiner Methode und von der Antwort ab:
+Ob ein Aufruf der REST-API einen Eintrag erzeugt, hängt von seiner Methode und von der Antwort ab:
 
 * **Schreibende Aufrufe**: Jeder Aufruf mit PUT, POST, DELETE oder PATCH erzeugt einen Eintrag, auch wenn er scheitert.
 * **Abgelehnte Aufrufe**: Jeder Aufruf mit dem Status 401, 403 oder 5xx erzeugt einen Eintrag, auch ein lesender. Aufrufe mit dem Status 429 erzeugen einen Eintrag nach der Regel unten.
 * **Lesende Aufrufe**: Ein erfolgreicher Aufruf mit GET oder HEAD erzeugt nur dann einen Eintrag, wenn die Option "Lesende Aufrufe (GET) protokollieren" eingeschaltet ist. Im Auslieferungszustand ist sie ausgeschaltet.
+* **Reports über die REST-API**: Statusabfrage, Herunterladen und Löschen eines Reports erzeugen immer einen Eintrag, auch als lesender Aufruf und auch mit dem Status 404. So bleibt jeder Abruf eines Reports nachvollziehbar. [:octicons-tag-16:{ title="ab Release 21.2 (OO-10065)" }](https://track.frentix.com/issue/OO-10065){:target="_blank"}
 
 Fehlt ein Aufruf im Audit-Log, war er meist ein erfolgreicher lesender Aufruf, oder der Schalter ["Audit-Log"](#audit_log_switch) stand auf "Aus".
 
@@ -223,7 +226,7 @@ Die neusten Einträge stehen zuoberst. Zur Auswertung stehen zur Verfügung:
 * **Details**: Der Link "Details" in jeder Zeile öffnet den Dialog "Audit-Log-Eintrag" mit allen Angaben des Aufrufs.
 * **Herunterladen**: Das Symbol "Herunterladen" über der Tabelle lädt die gefilterte Tabelle als Excel-Datei herunter.
 
-![Filter Benutzer:in, Kanal, Methode, Ressource und Status über der Tabelle, darin schreibende Aufrufe mit Status 200 und ein abgelehnter Aufruf mit Status 401](assets/admin_core_config_rest_api_audit_log_v1_de.png){ class="shadow lightbox" title="Tab Audit-Log der Seite REST API · 2026.10.20" }
+![Filter Benutzer:in, Kanal, Methode, Ressource und Status über der Tabelle, darin schreibende Aufrufe mit Status 200 und ein abgelehnter Aufruf mit Status 401](assets/admin_core_config_rest_api_audit_log_v1_de.png){ class="shadow lightbox" title="Tab Audit-Log der Seite REST-API · 2026.10.20" }
 
 ### Angaben eines Eintrags {: #audit_log_entry}
 
@@ -234,7 +237,7 @@ Ein Eintrag sagt, wer einen Aufruf geschickt hat, was der Aufruf verlangt hat un
 | Angabe | Inhalt |
 |---|---|
 | Datum | Zeitpunkt des Aufrufs |
-| Kanal | Weg, auf dem der Aufruf kam, für die REST API "REST", für den MCP-Server "MCP" |
+| Kanal | Weg, auf dem der Aufruf kam, für die REST-API "REST", für den MCP-Server "MCP" |
 | Benutzer:in | angemeldete Person; leer, wenn der Aufruf ohne gültige Anmeldung kam |
 | Login-Versuch | Benutzername einer gescheiterten Anmeldung |
 | Authentifizierung | Art der Anmeldung des Aufrufs |
@@ -267,7 +270,7 @@ Der Abschnitt "Audit-Log" erscheint, sobald der Schalter "REST-API-Zugang" auf "
 
 #### Audit-Log {: #audit_log_switch}
 
-Steht der Schalter auf "Ein", protokolliert das Audit-Log Aufrufe der REST API, und die übrigen Felder des Abschnitts erscheinen. Welche Aufrufe einen Eintrag erzeugen, beschreibt der Abschnitt [Welche Aufrufe im Audit-Log stehen](#audit_log_calls). Steht der Schalter auf "Aus", bleiben im Audit-Log nur die Aufrufe der REST API aus der Zeit davor lesbar, bis ihre Aufbewahrung abläuft. Im Auslieferungszustand steht der Schalter auf "Ein". Schalten Sie die REST API mit dem Schalter "REST-API-Zugang" ein, stellt OpenOlat den Schalter "Audit-Log" ebenfalls auf "Ein". Wirksam wird das Audit-Log mit "Speichern". Schalten Sie die REST API aus und speichern, schaltet OpenOlat auch das Audit-Log aus.
+Steht der Schalter auf "Ein", protokolliert das Audit-Log Aufrufe der REST-API, und die übrigen Felder des Abschnitts erscheinen. Welche Aufrufe einen Eintrag erzeugen, beschreibt der Abschnitt [Welche Aufrufe im Audit-Log stehen](#audit_log_calls). Steht der Schalter auf "Aus", bleiben im Audit-Log nur die Aufrufe der REST-API aus der Zeit davor lesbar, bis ihre Aufbewahrung abläuft. Im Auslieferungszustand steht der Schalter auf "Ein". Schalten Sie die REST-API mit dem Schalter "REST-API-Zugang" ein, stellt OpenOlat den Schalter "Audit-Log" ebenfalls auf "Ein". Wirksam wird das Audit-Log mit "Speichern". Schalten Sie die REST-API aus und speichern, schaltet OpenOlat auch das Audit-Log aus.
 
 #### Lesende Aufrufe (GET) protokollieren {: #audit_log_reads}
 
@@ -300,11 +303,11 @@ Ein Eintrag kann Personendaten enthalten, etwa Name und E-Mail-Adresse im Reques
 
 Ein Spring Bean konfiguriert Ressourcen, Singletons und Provider: entweder statisch mit der XML-Konfiguration des Beans (`/org/olat/restapi/_spring/restApiContext.xml`) oder programmatisch, indem Klassen und Singletons zum Bean hinzugefügt oder daraus entfernt werden. Die Bean-ID ist dieselbe wie im Interface: `org.olat.restapi.support.RestRegistrationService`.
 
-Die REST API liefert ihre Antworten im XML- oder JSON-Format. Für JSON setzt OpenOlat den Provider von [Jackson](http://jackson.codehaus.org/) ein.
+Die REST-API liefert ihre Antworten im XML- oder JSON-Format. Für JSON setzt OpenOlat den Provider von [Jackson](http://jackson.codehaus.org/) ein.
 
 !!! info "Wichtig"
 
-    Alle Konfigurationen müssen vor dem Start des Servlets der REST API eingestellt sein.
+    Alle Konfigurationen müssen vor dem Start des Servlets der REST-API eingestellt sein.
 
 
 ### Beispiel
@@ -328,9 +331,9 @@ Das Beispiel erstellt eine Benutzer:in und fügt sie einer Lerngruppe als Teilne
 
 ## Dokumentation {: #documentation}
 
-Wer ein Fremdsystem an OpenOlat anbindet, findet alle Endpunkte der REST API in ihrer Dokumentation. Die Dokumentation basiert auf der OpenAPI-Spezifikation (früher Swagger-Spezifikation), einem Beschreibungsformat für REST-Schnittstellen. Sie beschreibt die verfügbaren Endpunkte, die Operationen je Endpunkt mit Parametern, Input und Output sowie die Objekte, die die REST API benutzt.
+Wer ein Fremdsystem an OpenOlat anbindet, findet alle Endpunkte der REST-API in ihrer Dokumentation. Die Dokumentation basiert auf der OpenAPI-Spezifikation (früher Swagger-Spezifikation), einem Beschreibungsformat für REST-Schnittstellen. Sie beschreibt die verfügbaren Endpunkte, die Operationen je Endpunkt mit Parametern, Input und Output sowie die Objekte, die die REST-API benutzt.
 
-Die Links zur Dokumentation stehen unter "Dokumentation OpenAPI 3.0", sobald die REST API eingeschaltet ist, in der System-Administration unter:<br>
+Die Links zur Dokumentation stehen unter "Dokumentation OpenAPI 3.0", sobald die REST-API eingeschaltet ist, in der System-Administration unter:<br>
 `Administration > Core-Konfiguration > REST-API > Tab "Konfiguration"`
 
 Zwei Links stehen dort zur Wahl:
@@ -346,18 +349,18 @@ In der SwaggerUI wählen Sie ein Server-Prefix und führen die gelisteten Anfrag
 
 ## Extern verwaltete (managed) Objekte {: #managed}
 
-Kurse, Gruppen und weitere Objekte lassen sich über die REST API erstellen. Solche extern erstellten Objekte heissen "managed", weil ein externes System das datenführende System ist. Diese Funktion schalten Sie in der System-Administration je Objektart im Abschnitt "Managed Objekte" ein und aus, unter:<br>
+Kurse, Gruppen und weitere Objekte lassen sich über die REST-API erstellen. Solche extern erstellten Objekte heissen "managed", weil ein externes System das datenführende System ist. Diese Funktion schalten Sie in der System-Administration je Objektart im Abschnitt "Managed Objekte" ein und aus, unter:<br>
 `Administration > Core-Konfiguration > REST-API > Tab "Konfiguration"`
 
 Einen Schalter haben dort "Managed Gruppen", "Managed Lernressourcen", "Managed Prüfungsmodus", "Managed Termine", "Managed Produkte", "Managed Kalender", "Managed Person zu Person Beziehungen", "Managed Zertifikate" und "Managed Profilbild".
 
-Über die REST API lässt sich für Kurse und Gruppen die ID aus dem externen System hinterlegen. Bei Kursen kann zudem eine externe Referenz den Kurs für Benutzer:innen erkennbar machen.
+Über die REST-API lässt sich für Kurse und Gruppen die ID aus dem externen System hinterlegen. Bei Kursen kann zudem eine externe Referenz den Kurs für Benutzer:innen erkennbar machen.
 
-Wer die externen IDs für Kurse oder Gruppen verwendet, legt zusätzlich fest, welche Elemente einer extern erstellten Ressource in OpenOlat nicht bearbeitet werden dürfen. Das geschieht mit den sogenannten "managed Flags". Entweder sind alle Elemente extern verwaltet oder nur einzelne, etwa die Metadaten und die Benutzerverwaltung. Die Konfiguration der "managed Flags" beschreibt die technische Dokumentation der REST API, siehe [Dokumentation](#documentation).
+Wer die externen IDs für Kurse oder Gruppen verwendet, legt zusätzlich fest, welche Elemente einer extern erstellten Ressource in OpenOlat nicht bearbeitet werden dürfen. Das geschieht mit den sogenannten "managed Flags". Entweder sind alle Elemente extern verwaltet oder nur einzelne, etwa die Metadaten und die Benutzerverwaltung. Die Konfiguration der "managed Flags" beschreibt die technische Dokumentation der REST-API, siehe [Dokumentation](#documentation).
 
 Ist die externe Verwaltung eingeschaltet, zeigt die Benutzeroberfläche von OpenOlat die mit "managed Flags" markierten Elemente als nicht editierbar an. Zudem erscheinen die externen IDs in Suchfeldern, Anzeigen und Tabellen. Andere, nicht extern erstellte Ressourcen lassen sich daneben wie gewohnt verwenden und verwalten.
 
-Für Taxonomien, Taxonomieebenen und Ebenentypen gibt es im Abschnitt "Managed Objekte" keinen Schalter: Die managed Flags dieser Objekte gelten immer. Ein externes System setzt sie über die REST API; eine [exportierte Taxonomie](Modules_Taxonomy.de.md#export) bringt ihre managed Flags beim Import mit. Gesperrte Angaben zeigt OpenOlat im [Modul Taxonomie](Modules_Taxonomy.de.md) und im Tab "Zugangsberechtigungen" des [Moduls Dokumentenpool](Modules_Document_pool.de.md#tab_permissions) als nicht editierbar an.
+Für Taxonomien, Taxonomieebenen und Ebenentypen gibt es im Abschnitt "Managed Objekte" keinen Schalter: Die managed Flags dieser Objekte gelten immer. Ein externes System setzt sie über die REST-API; eine [exportierte Taxonomie](Modules_Taxonomy.de.md#export) bringt ihre managed Flags beim Import mit. Gesperrte Angaben zeigt OpenOlat im [Modul Taxonomie](Modules_Taxonomy.de.md) und im Tab "Zugangsberechtigungen" des [Moduls Dokumentenpool](Modules_Document_pool.de.md#tab_permissions) als nicht editierbar an.
 
 ??? abstract "Managed Organisationen"
 
@@ -560,6 +563,7 @@ Für Taxonomien, Taxonomieebenen und Ebenentypen gibt es im Abschnitt "Managed O
 **Auf dieser Seite erwähnt**<br>
 [Apache CXF](<https://cxf.apache.org/>)<br>
 [Kontoeinstellungen verwalten >](../usermanagement/Configure_User.de.md)<br>
+[Modul Course Planner >](Modules_Course_Planner.de.md)<br>
 [Datenschutz >](../usermanagement/Data_protection.de.md)<br>
 [Jackson](<http://jackson.codehaus.org/>)<br>
 [Modul Taxonomie >](Modules_Taxonomy.de.md)<br>

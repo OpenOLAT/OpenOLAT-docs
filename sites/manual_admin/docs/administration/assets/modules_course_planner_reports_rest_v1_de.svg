@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="460" viewBox="0 0 940 460" role="img" aria-labelledby="t d">
+  <title id="t">Reports des Course Planners über die REST-API: wer, mit welchen Daten</title>
+  <desc id="d">Ein Konto eines externen Systems aus der Liste des Tabs Reports über REST erhält die Daten aller Produkte und Zertifikatsprogramme des gesamten Systems, nur lesend und nur die Reports des Course Planners. Es meldet sich nur mit einem API-Schlüssel an der REST-API an, den Systemadministrator:innen erzeugen. Personen mit Reportrechten, also Administrator:in, Kursplaner:in, Produktbesitzer:in und Principal, starten die Reports mit ihren eigenen Rechten und ohne Eintrag in der Liste und erhalten die Daten, die sie in OpenOlat sehen. Ein Konto kommt in die Liste, wenn es sich nur mit einem API-Schlüssel anmeldet und als einzige Rolle Benutzer:in hat. Entfernen löscht seine Reports über die REST-API.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0F5456"/>
+    </marker>
+  </defs>
+  <rect width="940" height="460" fill="#FFFFFF"/>
+  <text x="20" y="32" font-family="'Roboto', sans-serif" font-size="18" font-weight="700" fill="#342C24">Reports des Course Planners über die REST-API: wer, mit welchen Daten</text>
+
+  <!-- actors -->
+  <rect x="20" y="70" width="250" height="80" rx="8" fill="#126365"/>
+  <text x="32" y="96" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Konto eines externen Systems</text>
+  <text x="32" y="116" font-family="'Roboto', sans-serif" font-size="12" fill="#FFFFFF">in der Liste des Tabs</text>
+  <text x="32" y="134" font-family="'Roboto', sans-serif" font-size="12" fill="#FFFFFF">"Reports über REST"</text>
+
+  <rect x="20" y="190" width="250" height="100" rx="8" fill="rgba(18, 99, 101, 0.12)" stroke="#126365" stroke-width="1.5"/>
+  <text x="32" y="216" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#126365">Personen mit Reportrechten</text>
+  <text x="32" y="236" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Administrator:in, Kursplaner:in,</text>
+  <text x="32" y="254" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Produktbesitzer:in, Principal</text>
+  <text x="32" y="274" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">eigene Rechte, ohne Eintrag in der Liste</text>
+
+  <!-- API -->
+  <rect x="345" y="132" width="190" height="96" rx="10" fill="#FFFFFF" stroke="#0F5456" stroke-width="2"/>
+  <text x="440" y="166" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#342C24">REST-API</text>
+  <text x="440" y="188" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Report starten, Status,</text>
+  <text x="440" y="205" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Excel-Datei herunterladen</text>
+
+  <path d="M270,110 C310,110 310,160 343,160" fill="none" stroke="#0F5456" stroke-width="1.5" marker-end="url(#arr)"/>
+  <path d="M270,240 C310,240 310,200 343,200" fill="none" stroke="#0F5456" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- data scopes -->
+  <rect x="610" y="70" width="310" height="90" rx="8" fill="#F2AF40"/>
+  <text x="622" y="96" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#2D2926">Alle Produkte und Zertifikatsprogramme</text>
+  <text x="622" y="114" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#2D2926">des gesamten Systems</text>
+  <text x="622" y="138" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">nur lesend, nur Reports des Course Planners</text>
+
+  <rect x="610" y="190" width="310" height="100" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="622" y="216" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#2D2926">Daten, die die Person in OpenOlat sieht</text>
+  <text x="622" y="238" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">dieselben Reports wie in der Oberfläche;</text>
+  <text x="622" y="256" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Anmeldung in OpenOlat wie gewohnt</text>
+
+  <path d="M535,160 C575,160 575,115 608,115" fill="none" stroke="#0F5456" stroke-width="1.5" marker-end="url(#arr)"/>
+  <path d="M535,200 C575,200 575,240 608,240" fill="none" stroke="#0F5456" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- conditions for the account of an external system -->
+  <rect x="20" y="330" width="430" height="110" rx="10" fill="#FFFFFF" stroke="#8F1F40" stroke-width="1.5"/>
+  <text x="32" y="356" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#8F1F40">Anmeldung des Kontos eines externen Systems</text>
+  <text x="32" y="378" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">nur mit API-Schlüssel an der REST-API</text>
+  <text x="32" y="396" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">den API-Schlüssel erzeugen Systemadministrator:innen</text>
+  <text x="32" y="414" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">in der Benutzerverwaltung</text>
+
+  <rect x="470" y="330" width="450" height="110" rx="10" fill="rgba(18, 99, 101, 0.12)"/>
+  <text x="482" y="356" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#126365">Ein Konto kommt in die Liste, wenn es</text>
+  <text x="482" y="378" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">sich nur mit einem API-Schlüssel anmeldet</text>
+  <text x="482" y="396" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">und als einzige Rolle Benutzer:in hat.</text>
+  <text x="482" y="414" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Entfernen löscht seine Reports über die REST-API.</text>
+</svg>

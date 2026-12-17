@@ -1,6 +1,6 @@
 # Modul Course Planner {: #module_course_planner}
 
-Im Modul Course Planner schalten Systemadministrator:innen den Course Planner ein, legen die Voreinstellungen für neue Kurse und Durchführungen fest, bestimmen die Rechte der Kursplaner:innen und richten die Elementtypen ein. Sie finden das Modul in der System-Administration unter:<br>
+Im Modul Course Planner schalten Systemadministrator:innen den Course Planner ein, legen die Voreinstellungen für neue Kurse und Durchführungen fest, bestimmen die Rechte der Kursplaner:innen, richten die Elementtypen ein und legen fest, welche Konten externer Systeme die Reports über die REST-API starten. Sie finden das Modul in der System-Administration unter:<br>
 `Administration > Module > Course Planner`
 
 Im Course Planner ist ein Produkt die oberste Ebene: Es beschreibt ein Bildungsangebot mit seiner Struktur, etwa einen Lehrgang. Unter dem Produkt hängen die Durchführungen, unter einer Durchführung ihre Elemente, und in die Elemente sind die Kurse eingehängt.
@@ -11,7 +11,7 @@ Name | Course Planner
 ---------|----------
 Verfügbar seit | Release 13.0 (OO-3288)
 Voreinstellung | eingeschaltet
-Steuert | Den Bereich "Course Planner" mit Produkten, Durchführungen und Kursplanung: [Course Planner: Übersicht](../../manual_user/area_modules/Course_Planner/index.de.md)
+Steuert | Den Bereich "Course Planner" mit Produkten, Durchführungen und Kursplanung: [Course Planner: Übersicht](../../manual_user/area_modules/Course_Planner/index.de.md)<br>Die Freigabe der Reports des Course Planners über die REST-API für Konten externer Systeme: [Tab Reports über REST](#tab_reports_rest)
 Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
 ## Aktivierung des Course Planners {: #activation}
@@ -27,7 +27,7 @@ Der Course Planner ist nach einer Neuinstallation eingeschaltet. Läuft Ihr Open
 
 ## Tab Einstellungen {: #tab_course_planner}
 
-Im Tab "Einstellungen" schalten Systemadministrator:innen den Course Planner ein und legen fest, mit welchen Voreinstellungen neue Kurse und Durchführungen starten. Sie finden ihn in der System-Administration unter: `Administration > Module > Course Planner`. Neben "Einstellungen" erscheinen die Tabs "Kursplaner:in" und "Elementtypen", sobald das Modul eingeschaltet ist.
+Im Tab "Einstellungen" schalten Systemadministrator:innen den Course Planner ein und legen fest, mit welchen Voreinstellungen neue Kurse und Durchführungen starten. Sie finden ihn in der System-Administration unter: `Administration > Module > Course Planner`. Neben "Einstellungen" erscheinen die Tabs "Kursplaner:in", "Elementtypen" und "Reports über REST", sobald das Modul eingeschaltet ist.
 
 Fünf Einstiege öffnen dieselbe Liste der Produkte und Durchführungen:
 
@@ -45,7 +45,7 @@ Den ersten Einstieg, `Kurse > Bildungsprodukte`, schaltet die Option [Produkte i
 
 #### Modul "Course Planner" {: #enable_course_planner }
 
-Dieser Schalter schaltet das gesamte Modul ein oder aus. Ist er ausgeschaltet, blendet OpenOlat die übrigen Einstellungen dieses Tabs und die Tabs "Kursplaner:in" und "Elementtypen" aus.
+Dieser Schalter schaltet das gesamte Modul ein oder aus. Ist er ausgeschaltet, blendet OpenOlat die übrigen Einstellungen dieses Tabs und die Tabs "Kursplaner:in", "Elementtypen" und "Reports über REST" aus.
 
 #### Produkte in "Kurse" {: #product_in_my_courses }
 
@@ -240,6 +240,50 @@ Kontext, Automatisierung und Zielstatus einer Regel stehen fest, im Dialog ände
 
 ---
 
+## Tab Reports über REST [:octicons-tag-16:{ title="ab Release 21.2 (OO-10065)" }](https://track.frentix.com/issue/OO-10065){:target="_blank"} {: #tab_reports_rest}
+
+Ein externes System, etwa eine Software, die Buchungen an das CRM weitergibt, holt die Reports des Course Planners regelmässig ab und braucht dafür nur Lesezugriff. Im Tab "Reports über REST" legen Systemadministrator:innen fest, welche Konten solcher Systeme die Reports des Course Planners über die REST-API starten. Ein Konto in dieser Liste erhält die Daten aller Produkte und [Zertifikatsprogramme](../../manual_user/area_modules/Course_Planner_Certification_Programs.de.md) des gesamten Systems und arbeitet ausschliesslich über die REST-API. Der Tab erscheint, sobald das Modul eingeschaltet ist.
+
+Administrator:innen, Kursplaner:innen, Produktbesitzer:innen und Principals starten die Reports über die REST-API ohne Eintrag in dieser Liste. Sie arbeiten mit ihren eigenen Rechten und erhalten die Daten, die sie in OpenOlat sehen.
+
+![Konten externer Systeme und Personen mit Reportrechten starten die Reports über die REST-API und erhalten unterschiedliche Daten](assets/modules_course_planner_reports_rest_v1_de.svg){ class="shadow lightbox" title="Reports des Course Planners über die REST-API · 2026.12.17" }
+
+### Liste der Konten {: #reports_rest_list}
+
+Die Liste zeigt je Konto "Nachname", "Vorname", "Benutzername", "E-Mail" und "Hinzugefügt am". Solange niemand eingetragen ist, steht dort "Es wurden noch keine Benutzer:innen hinzugefügt."
+
+### Konten hinzufügen {: #reports_rest_add}
+
+Mit dem Button "Benutzer:innen hinzufügen" öffnen Sie den Dialog "Benutzer:innen auswählen" und wählen ein oder mehrere Konten. OpenOlat nimmt ein Konto auf, wenn es sich ausschliesslich mit einem API-Schlüssel (in der Oberfläche "API-Key") anmeldet und als einzige Rolle Benutzer:in hat. Diese Regel schützt Personen vor dem Verlust ihres Zugangs: Ein Konto in dieser Liste meldet sich nur noch mit seinem API-Schlüssel an der REST-API an, die Anmeldung im Browser und über WebDAV ist gesperrt. Ein externes System erhält deshalb ein eigenes Konto, wie unter [Externes System anbinden](#reports_rest_connect) beschrieben. Beim Hinzufügen beendet OpenOlat die offenen Sitzungen des Kontos.
+
+Ein Konto mit einer anderen Anmeldung oder einer weiteren Rolle weist OpenOlat ab und nennt den Grund:
+
+- **Anmeldung**: "Nicht hinzugefügt: ... Diese Benutzer:innen haben ein Passwort oder eine andere Anmeldung als einen API-Key und würden den Zugang zu OpenOlat verlieren."
+- **Rolle**: "Nicht hinzugefügt: ... Diese Benutzer:innen haben weitere Rollen und würden den Zugang zu OpenOlat verlieren."
+
+### Konten entfernen {: #reports_rest_remove}
+
+Ein Konto entfernen Sie mit "Entfernen" in seiner Zeile, mehrere gewählte Konten mit dem Button "Entfernen" unter der Liste. Der Dialog "Benutzer:innen entfernen" fragt: "Wollen Sie die gewählten Benutzer:innen aus der Liste entfernen? Sie können danach keine Reports mehr über die REST-API starten." Beim Entfernen löscht OpenOlat die Reports, die das Konto über die REST-API erzeugt hat. Danach gelten für das Konto wieder dieselben Anmelderegeln wie für alle Benutzer:innen.
+
+### Externes System anbinden {: #reports_rest_connect}
+
+So erhält ein externes System Zugang zu den Reports des Course Planners. Voraussetzung ist die eingeschaltete [REST-API](REST_API.de.md).
+
+1. Legen Sie in der Benutzerverwaltung mit "Konto erstellen" ein Konto für das externe System an, siehe [Einzelnes Konto erstellen](../usermanagement/Create_User.de.md#create_account). Wählen Sie bei "OpenOlat-Passwort" die Option "nicht jetzt anlegen". Das neue Konto erhält die Rolle Benutzer:in; belassen Sie es bei dieser einzigen Rolle.<br>
+`Benutzerverwaltung > Kontosuche`
+2. Öffnen Sie im Konto den Tab "Authentifizierungen", und erzeugen Sie mit "API-Key hinzufügen" einen API-Schlüssel. OpenOlat zeigt den Schlüssel nur einmal an. Übergeben Sie ihn dem externen System. Mehr dazu: [REST-API: API-Schlüssel für REST-Zugriff](REST_API.de.md#api_key)<br>
+`Benutzerverwaltung > "Konto der Person" > Tab "Authentifizierungen"`
+3. Öffnen Sie den Tab "Reports über REST", und nehmen Sie das Konto mit "Benutzer:innen hinzufügen" auf:<br>
+`Administration > Module > Course Planner > Tab "Reports über REST"`
+
+Das externe System startet mit diesem Schlüssel die Reports des Course Planners. Seine Reports stehen nur ihm selbst über die REST-API zur Verfügung, der Bereich "Generierter Report" im Course Planner zeigt die Reports aus der Oberfläche. OpenOlat löscht einen Report über die REST-API 2 Tage nach seinem Start. Ein Konto führt höchstens 3 Reports gleichzeitig aus; einen weiteren startet es, sobald einer davon fertig ist. Die Konten dieser Liste erhalten ausschliesslich die Reports des Course Planners.
+
+Welche Endpunkte die REST-API für die Reports anbietet, beschreibt ihre Dokumentation, siehe [REST-API: Dokumentation](REST_API.de.md#documentation).
+
+[Zum Seitenanfang ^](#module_course_planner)
+
+---
+
 ## Daten in den Course Planner importieren [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9083)" }](https://track.frentix.com/issue/OO-9083){:target="_blank"} {: #import}
 
 Wer einen Course Planner mit vielen Produkten und Durchführungen aufbaut oder in grosser Zahl aktualisiert, muss sie nicht einzeln erfassen: Kursplaner:innen und Administrator:innen lesen Produkte, Durchführungen, Benutzer:innen und Mitgliedschaften mit dem Import-Assistenten aus einer Excel-Datei ein. Der Import ist keine Einstellung der System-Administration. Den Assistenten starten Sie auf der Einstiegsseite des Course Planners über das Mehr-Menü (⋮) oben rechts mit dem Eintrag "Importieren".
@@ -261,6 +305,9 @@ Wie der Assistent die Datei Schritt für Schritt prüft und was er anlegt oder �
 [e-Assessment Administration: Kreditpunkte >](e-Assessment_Credit_Points.de.md)<br>
 [Course Planner: Personen >](../../manual_user/area_modules/Course_Planner_People.de.md)<br>
 [Modul Termine / Absenzen >](Modules_Events_and_Absences.de.md)<br>
+[REST-API >](REST_API.de.md)<br>
+[Course Planner: Zertifikatsprogramme >](../../manual_user/area_modules/Course_Planner_Certification_Programs.de.md)<br>
+[Konto erstellen >](../usermanagement/Create_User.de.md)<br>
 [Course Planner: Import / Export >](../../manual_user/area_modules/Course_Planner_Import_Export/index.de.md)<br>
 [Course Planner: Import/Export - Referenz >](../../manual_user/area_modules/Course_Planner_Import_Export_Reference.de.md)
 
