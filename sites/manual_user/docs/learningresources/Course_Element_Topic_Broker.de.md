@@ -43,7 +43,7 @@ Die Zuteilung der Themen im Kursbaustein "Themenbörse" geschieht deshalb in 2 S
 - Nach Ende des Auswahlzeitraums ordnet OpenOlat die Themen zu. Wünschen mehr Personen ein Thema mit erster Priorität, als Plätze vorhanden sind, verteilt der faire Algorithmus die Plätze anhand der Angaben zur zweiten Priorität.
 
 
-![Zeitachse der drei Phasen Auswahl im Gange, Definitive Einschreibung ausstehend und Einschreibung abgeschlossen](assets/course_element_topic_broker_periods_v1_de.png){ class="shadow lightbox" title="Phasen der Themenbörse" }
+![Vier Phasen von Nicht gestartet bis Einschreibung abgeschlossen, in der dritten Phase teilt der Algorithmus die Themen zu](assets/course_element_topic_broker_periods_v2_de.svg){ class="shadow lightbox" title="Phasen der Themenbörse · 2026.12.17" }
 
 
 !!! info "Wichtig"
@@ -148,8 +148,12 @@ Mit dem Schalter "Erweiterte Konfiguration anzeigen" am rechten Rand vergeben Si
 
 ##### Teilnehmer:innen bearbeiten {: #topic_broker_edit_participants}
 
-Standardmässig ist das Recht zum Übersteuern und Bearbeiten einer getroffenen Themenauswahl den Kursbesitzer:innen vorbehalten. Mit dem Häkchen bei "Betreuer:innen" erhalten auch die Betreuer:innen dieses Recht. Sonst sehen Betreuer:innen die Auswahl einer Person nur an, wenn sie einen der Namen wählen. Nutzen Sie das Übersteuern nur in Ausnahmefällen, denn es läuft der eigentlichen Absicht zuwider, eine faire Verteilung durch einen neutralen Algorithmus zu ermöglichen.<br>
-Mit dem Schalter "Erweiterte Konfiguration anzeigen" am rechten Rand vergeben Sie auch dieses Recht gezielt an Rollen, einzelne Personen oder Gruppen.
+Standardmässig dürfen nur Kursbesitzer:innen die Themenauswahl der Teilnehmer:innen bearbeiten und damit übersteuern. Mit dem Häkchen bei "Betreuer:innen" erhalten auch die Betreuer:innen dieses Recht. Betreuer:innen ohne dieses Recht können die Wahl und die Prioritäten einer Person nur ansehen: Das Plussymbol vor einem Namen öffnet die Detailansicht dieser Person, unter: `Kurs > Kursbaustein "Themenbörse" > Tab "Teilnehmer:innen"`.<br>
+Mit dem Schalter "Erweiterte Konfiguration anzeigen" am rechten Rand vergeben Sie auch dieses Recht gezielt an Rollen, einzelne Personen oder Gruppen, auf Wunsch mit Beginn und Ende.
+
+!!! info "Wichtig"
+
+    Übersteuern Sie eine Themenauswahl nur in Ausnahmefällen. Der [Algorithmus für die Themenzuordnung](#topic_broker_algorithm) verteilt die Themen neutral und fair nach den Prioritäten aller Teilnehmer:innen. Eine Änderung von Hand entscheidet für eine einzelne Person an diesem Verfahren vorbei.
 
 [Zum Seitenanfang ^](#topic_broker)<br>
 [nach oben (Perspektive Kursbesitzer:in) ^](#topic_broker_setup)
@@ -365,7 +369,10 @@ Mit dem Ende des Auswahlzeitraums ist die Phase "Auswahl im Gange" beendet, auch
 
 In dieser Phase ordnet OpenOlat Teilnehmer:innen und Themen einander zu, anhand der Themen- und Priorisierungswünsche und mit einem fairen Algorithmus ([Beschreibung des Algorithmus als PDF](assets/OpenOlat_Project_Broker_Matching_Algorithm.pdf)). Sobald die Einschreibungen feststehen, wechselt der Status zu "Einschreibung abgeschlossen".
 
-Die Zuordnung startet automatisch oder wird manuell angestossen. Welche der beiden Arten gilt, legen Kursbesitzer:innen im Feld ["Einschreibung nach Ablauf der Frist auslösen"](#topic_broker_trigger_enrollment) fest, unter: `Kurs > Administration > Kurseditor > Kursbaustein "Themenbörse" > Tab "Konfiguration"`.
+Einschreibung heisst hier: OpenOlat trägt jede Person in die Themen ein, die der Algorithmus ihr zuteilt. Wer diesen Schritt startet, legen Kursbesitzer:innen im Feld ["Einschreibung nach Ablauf der Frist auslösen"](#topic_broker_trigger_enrollment) fest, unter: `Kurs > Administration > Kurseditor > Kursbaustein "Themenbörse" > Tab "Konfiguration"`.
+
+* **"Automatisch"**: OpenOlat startet die Zuordnung kurz nach Ende des Auswahlzeitraums von selbst und schreibt die Teilnehmer:innen ein, siehe [Automatische Einschreibung](#topic_broker_assignment_automatically).
+* **"Manuell"**: Kursbesitzer:innen starten die Zuordnung mit "Einschreibevorgang starten" und übernehmen das Ergebnis mit "Einschreibungen akzeptieren". Bis dahin bleibt der Status auf "Definitive Einschreibung ausstehend", siehe [Manuelle Einschreibung](#topic_broker_assignment_manually).
 
 [Zum Seitenanfang ^](#topic_broker)<br>
 [nach oben (Perspektive Kursbetreuer:in) ^](#topic_broker_coaching)
@@ -572,7 +579,7 @@ Erlauben die Kursbesitzer:innen das Zurückziehen, tragen Sie sich bis zur angez
 
 Während Sie wählen, wissen Sie noch nicht, welches Thema Sie erhalten. Damit Sie die Termine aller Themen freihalten, die in Frage kommen, trägt OpenOlat sie vorläufig in Ihren persönlichen Kalender ein. Nach der Einschreibung stehen dort nur noch die Termine der Themen, die Sie erhalten haben. Den Kalender öffnen Sie im persönlichen Menü unter "Persönliche Werkzeuge" oder mit dem Kalender-Symbol in der Hauptnavigation, wenn Sie das Werkzeug dorthin verschoben haben (siehe [Persönliche Werkzeuge](../personal_menu/Personal_Tools/index.de.md)).
 
-![Drei Phasen: Thema A und B stehen als BLOCKER im Kalender, nach der Einschreibung bleibt das zugeteilte Thema A mit dem Hinweis Bestätigt, das überzählige Thema C erhält keinen Eintrag](assets/course_element_topic_broker_calendar_flow_v1_de.svg){ class="shadow lightbox" title="Themen der Themenbörse im persönlichen Kalender · 2026.12.16" }
+![Drei Phasen: Thema A und B stehen als BLOCKER im Kalender, nach der Einschreibung bleibt das zugeteilte Thema A mit dem Hinweis Bestätigt, das überzählige Thema C erhält keinen Eintrag](assets/course_element_topic_broker_calendar_flow_v2_de.svg){ class="shadow lightbox" title="Themen der Themenbörse im persönlichen Kalender · 2026.12.17" }
 
 Solange der Status "Auswahl im Gange" oder "Definitive Einschreibung ausstehend" lautet, steht im Kalender für jedes Thema in Ihrer Liste "Meine Themen" ein Eintrag mit "BLOCKER:" vor dem Titel des Themas, bis zu der Anzahl Themen, die oben im Bereich "Themenbörse: Ablauf und Informationen" steht. Klicken Sie auf einen Eintrag, zeigt OpenOlat Datum, Zeit und Ort, den Hinweis "Provisorische Reservation: Das Thema ist in der eigenen Themenwahl priorisiert. Die Reservation wird entfernt, falls keine Einschreibung erfolgt." und den Titel des Kurses. Mit Klick auf den Titel öffnen Sie die Themenbörse.
 

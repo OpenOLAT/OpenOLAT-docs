@@ -119,9 +119,9 @@ Je nach Kalenderart (Persönlicher Kalender, Gruppenkalender, Kurskalender) unte
 
 Im persönlichen Kalender werden angezeigt:
 
-1. Die selbst in diesem Kalender eingetragenen persönlichen Termine.
-2. Die Termine, die OpenOlat selbst einträgt: die Termine der Themen, die Sie in einer [Themenbörse](../learningresources/Course_Element_Topic_Broker.de.md#topic_broker_participant_calendar) priorisiert haben oder für die Sie eingeschrieben sind (siehe [Managed Kalender](#managed)).
-3. Andere eigenständige Kalender, die in der Kalenderliste für die gemeinsame Ansicht ausgewählt wurden.<br> Z.B. ein Gruppen- oder Kurskalender.
+1. **Persönliche Termine**<br> Die Termine, die Sie selbst in diesem Kalender eintragen.
+2. **Von OpenOlat eingetragene Termine**<br> Die Termine der Themen, die Sie in einer [Themenbörse](../learningresources/Course_Element_Topic_Broker.de.md#topic_broker_participant_calendar) priorisiert haben oder für die Sie eingeschrieben sind (siehe [Managed Kalender](#managed)).
+3. **Ausgewählte Kalender**<br> Andere eigenständige Kalender, die Sie in der Kalenderliste für die gemeinsame Ansicht ausgewählt haben, z.B. ein Gruppen- oder Kurskalender.
 4. **Aggregierte Kalender**<br> Aggregierte Kalender haben ihrerseits Termine wieder aus mehreren verschiedenen Kalendern zusammengezogen. Ein eingebundener aggregierter Kalender liefert nur mit, welche Kalender er enthält, ohne die Herkunft der einzelnen Termine.
 
 !!! info "Aggregierte Kalender"

@@ -119,9 +119,9 @@ Depending on the type of calendar (Personal calendar, group calendar, course cal
 
 The personal calendar displays:
 
-1. The personal appointments you entered in this calendar yourself.
-2. The appointments that OpenOlat enters itself: the dates of the topics you have prioritized in a [topic broker](../learningresources/Course_Element_Topic_Broker.md#topic_broker_participant_calendar) or are enrolled in (see [Managed calendar](#managed)).
-3. Other standalone calendars that have been selected in the calendar list for the shared view.<br> E.g. a group or course calendar.
+1. **Personal appointments**<br> The appointments that you enter in this calendar yourself.
+2. **Appointments entered by OpenOlat**<br> The dates of the topics that you have prioritized in a [topic broker](../learningresources/Course_Element_Topic_Broker.md#topic_broker_participant_calendar) or are enrolled in (see [Managed calendar](#managed)).
+3. **Selected calendars**<br> Other standalone calendars that you have selected in the calendar list for the shared view, e.g. a group or course calendar.
 4. **Aggregated calendars**<br> Aggregated calendars, for their part, have combined appointments from several different calendars. An integrated aggregated calendar only provides which calendars it contains, without the origin of the individual appointments.
 
 !!! info "Aggregated calendar"

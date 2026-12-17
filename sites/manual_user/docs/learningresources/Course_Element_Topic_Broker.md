@@ -44,7 +44,7 @@ The assignment of topics in the course element "Topic broker" therefore takes pl
 - After the selection period has ended, OpenOlat assigns the topics. If more people request a topic with first priority than there are places available, the fair algorithm distributes the places based on the second priority.
 
 
-![Timeline of the three phases Selection in progress, Final enrolment pending and Enrollment done](assets/course_element_topic_broker_periods_v1_en.png){ class="shadow lightbox" title="Phases of the topic broker" }
+![Four phases from Not started to Enrollment done, in the third phase the algorithm assigns the topics](assets/course_element_topic_broker_periods_v2_en.svg){ class="shadow lightbox" title="Phases of the topic broker · 2026.12.17" }
 
 
 !!! info "Important"
@@ -149,8 +149,12 @@ With the toggle "Show advanced configuration" on the right-hand side, you grant 
 
 ##### Edit participants {: #topic_broker_edit_participants}
 
-By default, the right to override and edit a selected topic is reserved for the course owners. With the checkbox "Coach", the coaches also receive this right. Otherwise, coaches only view the selection of a person when they choose one of the names. Use overriding only in exceptional cases, as it runs counter to the actual intention of enabling fair distribution through a neutral algorithm.<br>
-With the toggle "Show advanced configuration" on the right-hand side, you also grant this right specifically to roles, individual persons or groups.
+By default, only course owners may edit the topic selection of participants and thereby override it. With the checkbox "Coach", the coaches also receive this right. Coaches without this right can only view the selection and the priorities of a person: the plus symbol in front of a name opens the detail view of this person, under: `Course > Course element "Topic broker" > Tab "Participants"`.<br>
+With the toggle "Show advanced configuration" on the right-hand side, you also grant this right specifically to roles, individual persons or groups, optionally with a begin and an end.
+
+!!! info "Important"
+
+    Override a topic selection only in exceptional cases. The [algorithm for topic assignment](#topic_broker_algorithm) distributes the topics neutrally and fairly according to the priorities of all participants. A change by hand decides for a single person outside this procedure.
 
 [To the top of the page ^](#topic_broker)<br>
 [Up (Course owner perspective) ^](#topic_broker_setup)
@@ -367,7 +371,10 @@ With the end of the selection period, the phase "Selection in progress" is over,
 
 In this phase, OpenOlat assigns participants and topics to each other, based on the topic and priority requests and with a fair algorithm ([description of the algorithm as PDF](assets/OpenOlat_Project_Broker_Matching_Algorithm.pdf)). As soon as the enrolments are fixed, the status changes to "Enrollment done".
 
-The assignment starts automatically or is triggered manually. Course owners define which of the two applies in the field ["Trigger enrollment after the deadline"](#topic_broker_trigger_enrollment), under: `Course > Administration > Course editor > Course element "Topic broker" > Tab "Configuration"`.
+Enrollment here means: OpenOlat enrolls each person in the topics that the algorithm assigns to them. Course owners define who starts this step in the field ["Trigger enrollment after the deadline"](#topic_broker_trigger_enrollment), under: `Course > Administration > Course editor > Course element "Topic broker" > Tab "Configuration"`.
+
+* **"Automatically"**: OpenOlat starts the assignment shortly after the end of the selection period by itself and enrolls the participants, see [Automatic topic assignment](#topic_broker_assignment_automatically).
+* **"Manually"**: Course owners start the assignment with "Initiate enrollment process" and adopt the result with "Accept enrollments". Until then, the status remains "Final enrollment pending", see [Manual topic assignment/enrolment](#topic_broker_assignment_manually).
 
 [To the top of the page ^](#topic_broker)<br>
 [Up (Course coach perspective) ^](#topic_broker_coaching)
@@ -574,7 +581,7 @@ If the course owners allow withdrawing, you withdraw from a topic with "Withdraw
 
 While you choose, you do not yet know which topic you will get. So that you can keep the dates of all topics in question free, OpenOlat enters them provisionally in your personal calendar. After the enrolment, only the dates of the topics you received remain there. You open the calendar in the personal menu under "User tools", or with the calendar icon in the main navigation if you have moved the tool there (see [User tools](../personal_menu/Personal_Tools/index.md)).
 
-![Three phases: topics A and B appear as BLOCKER in the calendar, after enrollment the assigned topic A remains with the note Confirmed, topic C, which is over limit, gets no entry](assets/course_element_topic_broker_calendar_flow_v1_en.svg){ class="shadow lightbox" title="Topics of the topic broker in the personal calendar · 2026.12.16" }
+![Three phases: topics A and B appear as BLOCKER in the calendar, after enrollment the assigned topic A remains with the note Confirmed, topic C, which is over limit, gets no entry](assets/course_element_topic_broker_calendar_flow_v2_en.svg){ class="shadow lightbox" title="Topics of the topic broker in the personal calendar · 2026.12.17" }
 
 As long as the status is "Selection in progress" or "Final enrollment pending", the calendar shows an entry with "BLOCKER:" before the title of the topic for each topic in your list "My topics", up to the number of topics shown at the top in the section "Topic broker: Procedure and information". If you click an entry, OpenOlat shows the date, time and location, the note "Provisional reservation: the topic is prioritized in the personal topic selection. The reservation will be removed if no enrollment takes place." and the title of the course. Click the title to open the topic broker.
 

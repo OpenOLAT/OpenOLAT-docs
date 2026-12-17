@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="532" viewBox="0 0 940 532" role="img" aria-labelledby="t d">
+  <title id="t">Phasen der Themenbörse</title>
+  <desc id="d">Vier Phasen der Themenbörse mit ihrem Status: Nicht gestartet bis zum Beginn des Auswahlzeitraums, Auswahl im Gange bis zu dessen Ende, Definitive Einschreibung ausstehend bis die Einschreibungen feststehen, danach Einschreibung abgeschlossen. In der dritten Phase teilt der Algorithmus die Themen nach den Prioritäten zu. Den Start löst bei Automatisch OpenOlat aus, bei Manuell lösen ihn Kursbesitzer:innen aus und übernehmen das Ergebnis.</desc>
+  <rect x="0" y="0" width="940" height="532" fill="#FFFFFF"/>
+  <text x="30" y="40" font-family="'Roboto', sans-serif" font-size="20" font-weight="700" fill="#342C24">Phasen der Themenbörse</text>
+  <text x="30" y="64" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Der Status steht im Tab "Teilnehmer:innen" rechts neben dem Titel, in denselben Farben wie hier.</text>
+
+  <!-- milestones -->
+  <g font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926" text-anchor="middle">
+    <line x1="235" y1="104" x2="235" y2="128" stroke="#2D2926" stroke-width="1.5"/>
+    <polygon points="230,122 240,122 235,130" fill="#2D2926"/>
+    <text x="235" y="86" font-weight="700">Beginn</text>
+    <text x="235" y="100" font-weight="700">Auswahlzeitraum</text>
+    <line x1="455" y1="104" x2="455" y2="128" stroke="#2D2926" stroke-width="1.5"/>
+    <polygon points="450,122 460,122 455,130" fill="#2D2926"/>
+    <text x="455" y="86" font-weight="700">Ende</text>
+    <text x="455" y="100" font-weight="700">Auswahlzeitraum</text>
+    <line x1="695" y1="104" x2="695" y2="128" stroke="#2D2926" stroke-width="1.5"/>
+    <polygon points="690,122 700,122 695,130" fill="#2D2926"/>
+    <text x="695" y="86" font-weight="700">Einschreibungen</text>
+    <text x="695" y="100" font-weight="700">stehen fest</text>
+  </g>
+
+  <!-- status headers -->
+  <g font-family="'Roboto', sans-serif" font-size="14" font-weight="700" text-anchor="middle">
+    <rect x="30" y="134" width="200" height="50" rx="8" fill="#C1CDDC" stroke="#AABACE"/>
+    <text x="130" y="164" fill="#1C232B">Nicht gestartet</text>
+    <rect x="240" y="134" width="210" height="50" rx="8" fill="#0470D8"/>
+    <text x="345" y="164" fill="#FFFFFF">Auswahl im Gange</text>
+    <rect x="460" y="134" width="230" height="50" rx="8" fill="#567C05"/>
+    <text x="575" y="155" fill="#FFFFFF">Definitive Einschreibung</text>
+    <text x="575" y="173" fill="#FFFFFF">ausstehend</text>
+    <rect x="700" y="134" width="210" height="50" rx="8" fill="#1F8320"/>
+    <text x="805" y="164" fill="#FFFFFF">Einschreibung abgeschlossen</text>
+  </g>
+
+  <!-- phase bodies -->
+  <g font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">
+    <rect x="30" y="194" width="200" height="214" rx="8" fill="#FFFFFF" stroke="#AABACE" stroke-width="1.5"/>
+    <text x="44" y="220">Die Themenbörse wartet</text>
+    <text x="44" y="238">auf den Beginn des</text>
+    <text x="44" y="256">Auswahlzeitraums.</text>
+
+    <rect x="240" y="194" width="210" height="214" rx="8" fill="#FFFFFF" stroke="#0470D8" stroke-width="1.5"/>
+    <text x="254" y="220">Teilnehmer:innen wählen</text>
+    <text x="254" y="238">ihre Themen und legen</text>
+    <text x="254" y="256">die Prioritäten fest.</text>
+
+    <rect x="460" y="194" width="230" height="214" rx="8" fill="#FFFFFF" stroke="#567C05" stroke-width="1.5"/>
+    <text x="474" y="220" font-weight="700">Der Algorithmus teilt die</text>
+    <text x="474" y="238" font-weight="700">Themen nach den</text>
+    <text x="474" y="256" font-weight="700">Prioritäten zu.</text>
+    <text x="474" y="282">Den Start löst aus:</text>
+    <rect x="470" y="292" width="210" height="44" rx="6" fill="#F3F9EB"/>
+    <text x="482" y="310" font-weight="700">"Automatisch"</text>
+    <text x="482" y="328">OpenOlat von selbst.</text>
+    <rect x="470" y="344" width="210" height="58" rx="6" fill="#F3F9EB"/>
+    <text x="482" y="362" font-weight="700">"Manuell"</text>
+    <text x="482" y="380">Kursbesitzer:innen, die</text>
+    <text x="482" y="396">das Ergebnis übernehmen.</text>
+
+    <rect x="700" y="194" width="210" height="214" rx="8" fill="#FFFFFF" stroke="#1F8320" stroke-width="1.5"/>
+    <text x="714" y="220">Teilnehmer:innen sehen</text>
+    <text x="714" y="238">ihre Themen.</text>
+  </g>
+
+  <!-- time arrow -->
+  <line x1="30" y1="428" x2="896" y2="428" stroke="#8C8279" stroke-width="5" stroke-linecap="round"/>
+  <polygon points="892,418 912,428 892,438" fill="#8C8279"/>
+
+  <!-- footer -->
+  <rect x="30" y="452" width="880" height="64" rx="10" fill="rgba(18, 99, 101, 0.12)"/>
+  <text x="50" y="478" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Auswahlzeitraum und Art der Einschreibung legen Kursbesitzer:innen im Tab "Konfiguration" fest.</text>
+  <text x="50" y="500" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Den Button "Daten exportieren" im Tab "Themen" nutzen Sie in jeder Phase.</text>
+</svg>
