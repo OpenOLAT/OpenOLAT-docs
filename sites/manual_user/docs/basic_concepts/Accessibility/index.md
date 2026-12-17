@@ -5,7 +5,7 @@ You can operate OpenOlat with the keyboard, and a screen reader announces the co
 | Topic | Purpose |
 |---|---|
 | [Basic principles](../Accessibility_Principals.md) | Operation with keyboard and screen reader, goal of the development according to the international standard WCAG 2.1 AA, description of images for screen readers |
-| [Colors](../Accessibility_Colors.md) | Contrast between text and background, with recommendations for organizations that design OpenOlat in their own colors |
+| [Colors](../Accessibility_Colors.md) | Contrast between text and background, the color chooser with 14 colors and the theme colors, recommendations for organizations that design OpenOlat in their own colors |
 
 ## Further information {: #further_information}
 

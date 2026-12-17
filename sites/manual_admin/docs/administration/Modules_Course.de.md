@@ -9,7 +9,7 @@ Im Modul Kurs legen Sie als Systemadministrator:in fest, welche Kursoptionen sys
 Name | Kurs
 ---------|----------
 Verfügbar seit | Release 11.4.2 (2017)
-Steuert | Kursoptionen und Voreinstellungen neuer Kurse, etwa den [Tab "Nutzungsbedingungen"](../../manual_user/learningresources/Course_Settings_Disclaimer.de.md) in den Kurseinstellungen
+Steuert | Kursoptionen und Voreinstellungen neuer Kurse, etwa den [Tab "Nutzungsbedingungen"](../../manual_user/learningresources/Course_Settings_Disclaimer.de.md) in den Kurseinstellungen, sowie die [Farbkategorien](#color_categories) für Kurse und Kursbausteine
 
 ## Tab Einstellungen {: #settings}
 
@@ -85,9 +85,19 @@ Mit Durchführungsformaten ordnen Kursbesitzer:innen ihre Kurse ein, zum Beispie
 
 ## Tab Farbkategorien [:octicons-tag-16:{ title="ab Release 16.0 (OO-5544)" }](https://track.frentix.com/issue/OO-5544){:target="_blank"} {: #color_categories}
 
-Mit Farbkategorien gestalten Autor:innen die Kursbausteine farbig. Jede Farbkategorie, die Sie hier anlegen, trägt im Feld "CSS Klasse" den Namen einer CSS-Klasse. Die Farbe selbst legt das Theme der Instanz für diese Klasse fest. Die mitgelieferten Farbkategorien verwenden Klassen, die das Standard-Theme schon definiert; eine neue Klasse braucht eine Anpassung des Themes. Autor:innen wählen sie im Kurseditor im Tab "Layout" eines Kursbausteins.
+Mit Farbkategorien kennzeichnen Autor:innen Kursbausteine farbig, etwa damit zusammengehörige Bausteine als Gruppe erkennbar sind. Eine Farbkategorie ist eine Farbe mit einem Namen, den Sie hier festlegen. Autor:innen wählen sie im Kurseditor im [Tab "Layout"](../../manual_user/learningresources/General_Configuration_of_Course_Elements.de.md#layout) eines Kursbausteins unter "Farbkategorie", als Vorgabe für den ganzen Kurs im Tab "Layout" der Kurseinstellungen. Ein Kursbaustein merkt sich seine Kategorie: Ändern Sie hier die Farbe einer Kategorie, zeigen alle Kursbausteine mit dieser Kategorie die neue Farbe.
 
-![Liste der Farbkategorien mit Identifikator, Übersetzung und CSS Klasse](assets/modules_course_color_categories_v1_de.png){ class="shadow lightbox" title="Tab Farbkategorien im Modul Kurs" }
+Die Liste zeigt je Kategorie "Identifikator", "Übersetzung", "Status", "Farbe" und "CSS Klasse". Die CSS Klasse ist der technische Name, unter dem das Theme die Farbe darstellt; OpenOlat setzt sie passend zur gewählten Farbe. Mit den Pfeilen unter "Position" ändern Sie die Reihenfolge der Kategorien. Mit "Bearbeiten" öffnen Sie eine Kategorie. Kategorien, die Sie selbst angelegt haben, entfernen Sie mit "Löschen".
+
+![Acht mitgelieferte Farbkategorien, je mit Farbpunkt und CSS Klasse, darunter eine selbst angelegte Kategorie mit eigener CSS Klasse und der Aktion Löschen](assets/modules_course_color_categories_v1_de.png){ class="shadow lightbox" title="Tab Farbkategorien im Modul Kurs" }
+
+Eine neue Kategorie legen Sie mit "Kategorie hinzufügen" an. Pflichtfelder sind "Identifikator" und "Farbe". Unter dem Identifikator speichert OpenOlat die Kategorie; Sie legen ihn einmal beim Anlegen fest. Unter "Status" schalten Sie die Kategorie mit "Aktiviert" oder "Deaktiviert" ein oder aus. Eine deaktivierte Kategorie verschwindet aus der Auswahl der Autor:innen, und Kursbausteine mit dieser Kategorie erscheinen farblos. In den Feldern "Übersetzung" tragen Sie den Namen je Sprache ein, etwa unter "Übersetzung Deutsch (de)". Das Feld "Farbe" öffnet ein Raster mit jeder der 14 Farben der [Farbauswahl](../../manual_user/basic_concepts/Accessibility_Colors.de.md#color_chooser) und jeder Themefarbe in fünf Stufen, am Beispiel Blau "Blau sehr hell", "Blau hell", "Blau mittel", "Blau" und "Blau dunkel". Die Farben des Rasters gehören zu jedem [Theme](Customizing_Layout.de.md); die gewählte Farbe gilt deshalb sofort. Mit "Bearbeiten" öffnen Sie denselben Dialog als "Kategorie bearbeiten". [:octicons-tag-16:{ title="ab Release 21.2 (OO-9993)" }](https://track.frentix.com/issue/OO-9993)
+
+![Farbraster des Felds Farbe mit fünf Stufen je Farbe, von sehr hell bis dunkel, rechts die vier Themefarben; gewählt ist Rot](assets/modules_course_color_categories_edit_v1_de.png){ class="shadow lightbox" title="Dialog Kategorie bearbeiten · 2026.12.17" }
+
+Die acht mitgelieferten Kategorien tragen eine Farbe des Rasters, die zu ihrem Namen passt: "Dunkelblau" die Stufe "Blau dunkel", "Hellblau" die Stufe "Blau mittel", "Hellgrün" die Stufe "Grün mittel", "Dunkelgrün" die Stufe "Grün dunkel". "Violett", "Rot", "Orange" und "Gelb" tragen den Grundton ihrer Farbe.
+
+Eine selbst angelegte Kategorie aus einem Release vor 21.2 kann eine eigene CSS Klasse tragen, die im Theme Ihrer Instanz festgelegt ist. Der Dialog zeigt diese Klasse unter "CSS Klasse" mit dem Hinweis "Die Kategorie behält diese CSS Klasse, bis Sie eine Farbe auswählen." Die Kategorie zeigt dann die Farbe, die das Theme für diese Klasse festlegt, und das Feld "Farbe" ist freiwillig. Wählen Sie eine Farbe, ersetzt sie die Klasse.
 
 [Zum Seitenanfang ^](#course)
 
@@ -111,11 +121,15 @@ Die Bilder, die hier aufgelistet sind, verwenden Autor:innen im Kurseditor im Ta
 [Kurseinstellungen - Tab Bewertung >](../../manual_user/learningresources/Course_Settings_Assessment/index.de.md)<br>
 [Kurseinstellungen - Tab Info >](../../manual_user/learningresources/Course_Settings_Info.de.md)<br>
 [Modul Course Planner >](Modules_Course_Planner.de.md)<br>
-[Anonyme Gäste und externe Benutzer:innen >](Guest_and_invitation.de.md)
+[Anonyme Gäste und externe Benutzer:innen >](Guest_and_invitation.de.md)<br>
+[Kursbausteine im Kurseditor >](../../manual_user/learningresources/General_Configuration_of_Course_Elements.de.md)<br>
+[Barrierefreiheit: Farben >](../../manual_user/basic_concepts/Accessibility_Colors.de.md)<br>
+[Customizing: Darstellung >](Customizing_Layout.de.md)
 
 **Weiterführend**<br>
 [Modul Zeitabschnitte >](Modules_Time_Period.de.md)<br>
-[Allgemeine Funktionen: Infoseite >](../../manual_user/learningresources/General_Functions_Infopage/index.de.md)
+[Allgemeine Funktionen: Infoseite >](../../manual_user/learningresources/General_Functions_Infopage/index.de.md)<br>
+[Gestalterische Möglichkeiten von Kursen und Kursbausteinen >](../../manual_user/learningresources/Design_possibilities_of_courses_and_course_elements.de.md)
 
 [Zum Seitenanfang ^](#course)
 

@@ -5,7 +5,7 @@ Sie können OpenOlat mit der Tastatur bedienen, und ein Screenreader sagt Ihnen 
 | Thema | Wozu |
 |---|---|
 | [Grundsätze](../Accessibility_Principals.de.md) | Bedienung mit Tastatur und Screenreader, Ziel der Entwicklung nach dem internationalen Standard WCAG 2.1 AA, Beschreibung von Bildern für Screenreader |
-| [Farben](../Accessibility_Colors.de.md) | Kontrast zwischen Schrift und Hintergrund, mit Empfehlungen für Organisationen, die OpenOlat in ihren eigenen Farben gestalten |
+| [Farben](../Accessibility_Colors.de.md) | Kontrast zwischen Schrift und Hintergrund, die Farbauswahl mit 14 Farben und den Themefarben, Empfehlungen für Organisationen, die OpenOlat in ihren eigenen Farben gestalten |
 
 ## Weiterführende Informationen {: #further_information}
 

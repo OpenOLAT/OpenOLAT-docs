@@ -50,7 +50,7 @@ Ein optionaler Name wie "Hauptgebäude". Ist eine Beschreibung gesetzt, erschein
 
 #### Farbe {: #building_color }
 
-Eine Farbe zur schnellen Wiedererkennung des Gebäudes in Listen und im Kalender.
+Eine Farbe zur schnellen Wiedererkennung des Gebäudes in Listen und im Kalender. Welche Farben zur Wahl stehen, zeigt [Barrierefreiheit: Farben](../../manual_user/basic_concepts/Accessibility_Colors.de.md#color_chooser).
 
 #### Organisationseinschränkung {: #building_org_restriction }
 
@@ -123,6 +123,7 @@ Sie unterscheidet sich nur durch den Hinweis "Hier können Sie alle Raumbuchunge
 
 **Auf dieser Seite erwähnt**<br>
 [Course Planner: Räume >](../../manual_user/area_modules/Course_Planner_Rooms.de.md)<br>
+[Barrierefreiheit: Farben >](../../manual_user/basic_concepts/Accessibility_Colors.de.md)<br>
 [Customizing: Bereiche >](Customizing_Sites.de.md)
 
 **Weiterführend**<br>

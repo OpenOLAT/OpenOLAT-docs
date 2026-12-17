@@ -54,13 +54,13 @@ Um einen neuen Termin hinzuzufügen, klicken Sie in das entsprechende Kalenderfe
 
 5. Im Feld "Ort" halten Sie fest, wo der Termin stattfindet.
 
-6. Mit dem Auswahlfeld "Farbe" geben Sie diesem Termin eine eigene Farbe.
+6. Mit dem Auswahlfeld "Farbe" geben Sie diesem Termin eine eigene Farbe. Welche Farben zur Wahl stehen, zeigt [Barrierefreiheit: Farben](../basic_concepts/Accessibility_Colors.de.md#color_chooser).
 
 7. Im Feld "Beschreibung" ergänzen Sie weitere Angaben zum Termin.
 
 8. Welche Details zu einem Termin für wen angezeigt werden, ist im Abschnitt [Sichtbarkeit](#visibility) beschrieben.
 
-9. Links können Sie erst hinzufügen, nachdem der Termin erstellt wurde. Speichern Sie einfach den bestehenden Termin und bearbeiten Sie ihn erneut. Dann wird Ihnen unter "Links" ein Button "Link hinzufügen" angezeigt.
+9. Links fügen Sie hinzu, sobald der Termin gespeichert ist: Speichern Sie den Termin und bearbeiten Sie ihn erneut. Dann wird Ihnen unter "Links" ein Button "Link hinzufügen" angezeigt.
 
 
 Einen Termin bearbeiten oder löschen Sie nachträglich, indem Sie auf den Termin und anschliessend auf die Schaltfläche "Bearbeiten" klicken.
@@ -145,9 +145,9 @@ In der Kalenderliste finden Sie alle Kalender, die im aktuellen Kalender angezei
 
 Die Spalte "Typ" zeigt mit einem Symbol, um welche Art Kalender es sich handelt: persönlicher Kalender, Gruppenkalender, Kurskalender oder importierter externer Kalender.
 
-Zur besseren Unterscheidung können Sie den Kalendern unterschiedliche Farben geben.
+Zur besseren Unterscheidung geben Sie den Kalendern in der Spalte "Farbe" unterschiedliche Farben. Zur Wahl stehen dieselben Farben wie bei einem Termin, siehe [Barrierefreiheit: Farben](../basic_concepts/Accessibility_Colors.de.md#color_chooser).
 
-Bei Kurskalendern zeigt die Spalte "Kennzeichen" das Kennzeichen des Kurses. Bei persönlichen und Gruppenkalendern bleibt die Spalte leer.
+Bei Kurskalendern zeigt die Spalte "Kennzeichen" das Kennzeichen des Kurses.
 
 Zu jedem dieser eigenständigen Kalender kann in der Spalte "Anzeigen" mit einem Toggle-Button eingestellt werden, ob die Termine in Ihrem persönlichen Kalender mit angezeigt werden. Mit den Schaltflächen "Alle anzeigen" und "Alle ausblenden" schalten Sie alle Kalender der Liste gemeinsam ein oder aus. [:octicons-tag-16:{ title="ab Release 18.1 (OO-7314)" }](https://track.frentix.com/issue/OO-7314)
 
@@ -249,6 +249,7 @@ Auch OpenOlat selbst schreibt managed Termine, zum Beispiel für die Themen eine
 [Kurse finden >](../area_modules/Courses.de.md)<br>
 [Persönliches Menü >](../personal_menu/index.de.md)<br>
 [Persönliche Werkzeuge >](Personal_Tools/index.de.md)<br>
+[Barrierefreiheit: Farben >](../basic_concepts/Accessibility_Colors.de.md)<br>
 [Kursbaustein "Themenbörse" >](../learningresources/Course_Element_Topic_Broker/index.de.md)<br>
 [Sicherheit >](../../manual_admin/administration/Login_Security.de.md)<br>
 [Course Planner: Durchführungen >](../area_modules/Course_Planner_Implementations/index.de.md)<br>
