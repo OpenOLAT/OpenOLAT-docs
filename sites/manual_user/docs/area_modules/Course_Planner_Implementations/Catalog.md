@@ -97,17 +97,31 @@ There are two ways to take a form out of booking. They differ in what happens to
 
 If the implementation has offers, you find the booking orders and their details in the "Catalog" tab in the "Booking orders" subsection.
 
-The tabs "All", "Open", "Done", "Paid", "Canceled" and "Error" as well as the filters "Status", "Offer type" and "Offer" narrow down the list. If the offer type Invoice is available, the tabs "Adjusted amount" and "Address proposal" are added. "Adjusted amount" shows the orders whose price or cancellation fee differs from the offer, for example after "Change price". "Address proposal" shows the orders whose billing address the person entered themselves with "Other organisation address" when booking, instead of choosing a stored address of their organisation. What the statuses mean, which tab shows which statuses and what to do with which status is described in [Offer types: Status of booking orders](../../learningresources/Offer_Types.md#order_status). "Export booking orders" gives you the booking orders of the implementation as an Excel file. It contains the same columns with the same prerequisites as the [Booking orders report](../Reports_BookingOrders.md), so with the [customer number](../../../manual_admin/administration/Modules_Organisations.md#customer_number) switched on also the three customer number columns. Unlike the file from a report template, it contains all booking orders of the implementation without restriction to a date range and no worksheet "Additional information", see [Structure of the file](../Reports_BookingOrders.md#file_structure).
+Tabs and filters narrow down the list:
+
+- **Tabs by status:** "All", "Open", "Done", "Paid", "Canceled" and "Error"
+- **Tabs for invoices:** "Adjusted amount" shows the orders whose price or cancellation fee differs from the offer, for example after "Change price". "Address proposal" shows the orders whose billing address the person entered themselves with "Other organisation address" when booking, instead of choosing a stored address of their organisation. Both tabs appear if the offer type Invoice is available in the system administration.
+- **Filters:** "Status", "Offer type" and "Offer"
+
+What the statuses mean, which tab shows which statuses and what to do with which status is described in [Offer types: Status of booking orders](../../learningresources/Offer_Types.md#order_status). If the person entered a comment when booking, their row shows a note icon ("Participant comment"). A click on it opens the comment.
+
+"Export booking orders" gives you all booking orders of the implementation as an Excel file. Columns, prerequisites and structure of the file are described in [Reports: Booking orders](../Reports_BookingOrders.md#file_structure).
 
 ![The Export booking orders button, tabs and filters by Status, Offer type and Offer, plus a note icon for the participant's comment](../assets/course_planner_implementations_tab_catalog2_v2_en.png){ class="shadow lightbox" title="Booking orders subsection of the Catalog tab · 2026.09.30" }
 
-The menu at the end of a row is available for orders via "Invoice" and offers different actions depending on the status of the order. For an order with the status "Open" and a price these are «Set as "Paid"» and "Change price", for an order with the status "Paid" «Set as "Open"». If the order has no price, these actions are missing. If there is a billing address or an address proposal, you change the address of an order with the status "Open" with "Change billing address". "Write off booking order" is available for every order with the status "Open", "Change cancellation fee" for a canceled order with a cancellation fee. If you select several orders, you set the orders via "Invoice" among them at once with the buttons «Set as "Paid"» or «Set as "Open"».
+For orders via "Invoice", the menu at the end of the row offers actions that depend on the status of the order:
+
+- **Status "Open":** "Write off booking order". If the order has a price, «Set as "Paid"» and "Change price" are added. If there is a billing address or an address proposal, you change the address with "Change billing address".
+- **Status "Paid":** «Set as "Open"», for an order with a price
+- **Canceled order with a cancellation fee:** "Change cancellation fee"
+
+You change several orders via "Invoice" at once: Select the orders and click «Set as "Paid"» or «Set as "Open"».
 
 If the booked offer requires forms, the detail view of a booking order shows the section "Booking order forms" with title, reference, step name, status and submission date. There, the forms can be viewed and, as long as their status is "Open" or "Completed", edited.
 
 For the accounting, the table has the customer number of the person in the "User cust. no." column and, if the offer type Invoice is available in the system administration, the number of the billing address in the "Billing cust. no." column to the right of the "Billing address" column. Both columns are hidden; you show them via "Displayed columns". The number of the organisation to which the billing address belongs is contained in the Excel file of "Export booking orders". What distinguishes the three numbers is described in [Implementations: Members](Members.md#customer_numbers). [:octicons-tag-16:{ title="from Release 21.2 (OO-9877)" }](https://track.frentix.com/issue/OO-9877){:target="_blank"}
 
-If "User cust. no." is not listed under "Displayed columns", the property Customer number is missing in the context with the description "Booking list". System administrators add it there, see [User Properties: Contexts](../../../manual_admin/administration/Customizing_User_Properties.md#user_properties_context_edit):<br>
+"User cust. no." is listed under "Displayed columns" as soon as the property Customer number is added to the context with the description "Booking list". System administrators do this, see [User Properties: Contexts](../../../manual_admin/administration/Customizing_User_Properties.md#user_properties_context_edit):<br>
 `Administration > Customizing > User Properties > Tab "Contexts"`
 
 If a booking order has a billing address with a recorded customer number, its detail view shows the number as the first line of the billing address, labelled "Cust. no.:".

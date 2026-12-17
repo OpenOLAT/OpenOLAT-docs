@@ -76,6 +76,6 @@ Each row of the file is a booking order. The column "Prerequisite" names the set
 | Authorized                  | Absence                | Number of "Authorized"                                                   | Course Planner: :material-checkbox-marked-outline: "View events and absences" |
 | Dispensed                   | Absence                | Number of "Dispensed"                                                    | Course Planner: :material-checkbox-marked-outline: "View events and absences" |
 
-The column "Reference" appears twice. The column "Source" of this table tells whether the value comes from the product, from the implementation or the course, or from the billing address.
+The column "Reference" appears twice, once for the product and once for the implementation or the course. The column "Source" of this table tells whether the value comes from the product, from the implementation or the course, or from the billing address. The columns with the source "Billing address" are filled for bookings via the offer type "Invoice", because only this offer type asks for a billing address.
 
 [To the top of the page ^](#booking_orders_report)

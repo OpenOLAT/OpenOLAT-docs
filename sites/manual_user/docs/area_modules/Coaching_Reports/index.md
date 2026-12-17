@@ -37,20 +37,7 @@ The report contains the certificate data of the persons you are responsible for 
 
 ## Choose parameters [:octicons-tag-16:{ title="from Release 21.2 (OO-10064)" }](https://track.frentix.com/issue/OO-10064){:target="_blank"} {: #parameters}
 
-In the dialog with the parameters, you set the date range the report covers. The label above the three cards names the date the range refers to. "Relative to today" and "Last 4 weeks" are preselected.
-
-| Card | Date range of the report |
-|------|--------------------------|
-| Relative to today | The last days, weeks or months up to today: "Last 7 days", "Last 4 weeks", "Last 6 months", "Last 12 months" or "Last 24 months". |
-| Specific date range | Under "Date range" you choose "Custom" with your own from and to date, "Time period" with one of the time periods set up, for example a semester, or "Fiscal year" with "Current year", "Last year" or "Last 2 years". "Current year" covers the whole running fiscal year, "Last year" the fiscal year before it, "Last 2 years" the two fiscal years before it, without the running one. For a time period and a fiscal year, "From / To" shows the dates the report uses. |
-| All time | No restriction of the date range. |
-
-The option "Time period" only appears if the [Time periods module](../../../manual_admin/administration/Modules_Time_Period.md) is switched on and at least one time period is set up.
-
-!!! info "Contact"
-    The fiscal year starts on 1 January unless a different start is set up for your OpenOlat instance. The start is part of the server configuration, and a change only takes effect after the next restart. For a change, contact your organisation.
-
-Depending on the template, the date range applies to a different date:
+In the dialog with the parameters, you set the date range the report covers. The label above the three cards names the date the range refers to. "Relative to today" and "Last 4 weeks" are preselected. Depending on the template, the date range applies to a different date:
 
 | Template | Label | The date range applies to |
 |----------|-------|---------------------------|
@@ -58,7 +45,7 @@ Depending on the template, the date range applies to a different date:
 | Absences | Date of absence | events that start and end in the date range |
 | Certificates | Issued date | the issue date of the certificate |
 
-![A click on a report template opens the dialog with the three cards for the date range; the report shows the parameters in its title, under Info and in the worksheet Additional information](../assets/reports_parameters_v1_en.svg){ class="lightbox" title="From the click to the report · 2026.12.15" }
+--8<-- "sites/manual_user/snippets/reports_period.md"
 
 ### Additional restrictions {: #changed_since}
 
@@ -116,7 +103,7 @@ The booking orders report contains all booking orders, including canceled and pa
 
 The "Export history" section contains the Excel files you have generated. Each file is available for download for 10 days after creation, and OpenOlat shows the remaining days next to the file. With the "Info", "Copy to", "Delete" and "Download" buttons next to the file, you view details, copy the file, delete it or download it. The list only contains reports that you generated yourself. The "Delete my exports" and "Delete all exports" buttons therefore both remove all files of the list at once.
 
-The title of each report names the chosen date range, for example "Booking orders - Last 4 weeks", with "Only changes since" also "changed since" and the date. A click on "Info" opens the metadata of the report. There, the line "Parameters" shows the chosen parameters, for a limited date range with the from and to date. The worksheet "Additional information" of the Excel file also records the date range. [:octicons-tag-16:{ title="from Release 21.2 (OO-10064)" }](https://track.frentix.com/issue/OO-10064){:target="_blank"}
+--8<-- "sites/manual_user/snippets/reports_title_info.md"
 
 ![The Export history with three reports whose titles name the chosen date range, for example Booking orders - Last 4 weeks, changed since 12/15/2026, with remaining days and actions](../assets/coaching_reports3_v3_en.png){ class="shadow lightbox" title="Export history in the Reports area · 2026.12.15" }
 

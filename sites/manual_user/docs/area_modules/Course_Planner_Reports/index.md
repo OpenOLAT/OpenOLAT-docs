@@ -27,7 +27,9 @@ Under "Report templates" the template "Booking orders" is available. This is how
 
 ![In the Report templates table, the Run column is highlighted; its icon opens the dialog with the parameters for the template Booking orders](../assets/course_planner_reports2_v2_en.png){ class="shadow lightbox" title="Reports area of the Course Planner · 2026.12.09" }
 
-The Excel files you create are listed in the "Generated reports" area, grouped by month. Each file is available for download for 10 days, and the remaining days are shown next to the file. With "Info", "Copy to", "Delete" and "Download" you work with the file. The title of each report names the chosen date range, for example "Booking orders - Last 4 weeks", with "Only changes since" also "changed since" and the date. A click on "Info" opens the metadata of the report. There, the line "Parameters" shows the chosen parameters, for a limited date range with the from and to date. The worksheet "Additional information" of the Excel file also records the date range. [:octicons-tag-16:{ title="from Release 21.2 (OO-10064)" }](https://track.frentix.com/issue/OO-10064){:target="_blank"}
+The Excel files you create are listed in the "Generated reports" area, grouped by month. Each file is available for download for 10 days, and the remaining days are shown next to the file. With "Info", "Copy to", "Delete" and "Download" you work with the file.
+
+--8<-- "sites/manual_user/snippets/reports_title_info.md"
 
 ![Highlighted Generated reports area with the created Excel files grouped by month, each with the remaining days and the actions Info, Copy to, Delete and Download](../assets/course_planner_reports3_v2_en.png){ class="shadow lightbox" title="Reports area of the Course Planner · 2026.12.09" }
 
@@ -40,20 +42,9 @@ The Excel files you create are listed in the "Generated reports" area, grouped b
 
 ## Choose parameters [:octicons-tag-16:{ title="from Release 21.2 (OO-10064)" }](https://track.frentix.com/issue/OO-10064){:target="_blank"} {: #parameters}
 
-In the dialog with the parameters, you set which bookings the report covers. Under "Booking date" you choose the date range in which the order date of the bookings lies. "Relative to today" and "Last 4 weeks" are preselected.
+In the dialog with the parameters, you set which bookings the report covers. Under "Booking date" you choose, on one of three cards, the date range in which the order date of the bookings lies. "Relative to today" and "Last 4 weeks" are preselected.
 
-| Card | Date range of the report |
-|------|--------------------------|
-| Relative to today | The last days, weeks or months up to today: "Last 7 days", "Last 4 weeks", "Last 6 months", "Last 12 months" or "Last 24 months". |
-| Specific date range | Under "Date range" you choose "Custom" with your own from and to date, "Time period" with one of the time periods set up, for example a semester, or "Fiscal year" with "Current year", "Last year" or "Last 2 years". "Current year" covers the whole running fiscal year, "Last year" the fiscal year before it, "Last 2 years" the two fiscal years before it, without the running one. For a time period and a fiscal year, "From / To" shows the dates the report uses. |
-| All time | All bookings, regardless of booking date. |
-
-The option "Time period" only appears if the [Time periods module](../../../manual_admin/administration/Modules_Time_Period.md) is switched on and at least one time period is set up.
-
-!!! info "Contact"
-    The fiscal year starts on 1 January unless a different start is set up for your OpenOlat instance. The start is part of the server configuration, and a change only takes effect after the next restart. For a change, contact your organisation.
-
-![A click on a report template opens the dialog with the three cards for the date range; the report shows the parameters in its title, under Info and in the worksheet Additional information](../assets/reports_parameters_v1_en.svg){ class="lightbox" title="From the click to the report · 2026.12.15" }
+--8<-- "sites/manual_user/snippets/reports_period.md"
 
 --8<-- "sites/manual_user/snippets/reports_changed_since.md"
 
@@ -77,16 +68,7 @@ For the content of the column "Last modified", see [Reports: Booking orders](../
 
 ## Content of the booking report [:octicons-tag-16:{ title="from Release 20.3.2 (OO-9476)" }](https://track.frentix.com/issue/OO-9476) {: #inhalt_buchungsbericht}
 
-The Booking orders report contains the booking orders of all offer types. The generated Excel export is organised into several worksheets:
-
-- Worksheet "All": all bookings of the selected period, regardless of the offer type.
-- One additional worksheet per offer type in a fixed order, for example "Invoice", "Access code", "Freely available".
-- Finally the worksheet "Additional information": where the file comes from, who exported it when and which date range was selected. [:octicons-tag-16:{ title="from Release 21.2 (OO-10118)" }](https://track.frentix.com/issue/OO-10118)
-
-Fields that only apply to certain offer types (for example the billing address for invoice bookings) remain empty for bookings of other offer types.
-
-The page [Reports: Booking orders](../../area_modules/Reports_BookingOrders.md) shows the columns, the order of the worksheets and the sorting of the rows.
-
+The Booking orders report contains the booking orders of all offer types, in the worksheet "All" and in a separate worksheet per offer type. Which worksheets and columns the file has, what the worksheet "Additional information" records and how the rows are sorted is described on the page [Reports: Booking orders](../Reports_BookingOrders.md#file_structure).
 
 [To the top of the page ^](#reports)
 
