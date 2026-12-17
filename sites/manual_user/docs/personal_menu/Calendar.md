@@ -40,37 +40,39 @@ The calendar function is available in various places:
 
 ## Create / Edit entry {: #create_entry}
 
-To add a new appointment, click in the corresponding calendar field. A pop-up opens for the event details.
+To add a new appointment, click in the "Week" or "Day" view on the time at which the appointment starts, in the "Month" view on the day. The "Event details" dialog opens. A click in the "Month" view creates an all-day appointment, the "All day" field is then already switched on.
 
 ![The nine entries of an appointment from top to bottom, from Calendar to Links, below them the Save and Cancel buttons](assets/pers_menu_calendar_details_v1_de.png){ class="shadow lightbox" title="Event details dialog" }
 
-1. If you are a group member, first select in the "Calendar" field at the top in which calendar you create the appointment (personal calendar or group calendar).
+1. In the "Calendar" field at the top you select in which calendar you create the appointment. You can choose from the calendars in which you may create appointments, for example your personal calendar, a group calendar or a course calendar.
 
 2. The "Event details" must include a subject.
 
-3. A start and end date is also mandatory. The toggle button can be used to hide the time fields and create all-day appointments.
+3. A start and end date is also mandatory. With the "All day" toggle button you hide the time fields and create an all-day appointment.
 
-4. For recurrences, select one of the options in the selection field.
+4. In the "Recurrence" selection field you specify whether the appointment repeats, see [Recurring events](#recurring_events).
 
 5. In the "Location" field you record where the appointment takes place.
 
-6. With the "Color" selection field you give this appointment a color of its own.
+6. With the "Color" selection field you give this appointment a color of its own. Which colors are available is shown in [Accessibility: Colors](../basic_concepts/Accessibility_Colors.md#color_chooser).
 
 7. In the "Description" field you add further details about the appointment.
 
-8. Which details of an appointment are displayed for whom is described in the [Visibility](#visibility) section.
+8. In the "Visibility" field you specify who sees the appointment with which details, see [Visibility](#visibility).
 
-9. You can only add links after the appointment has been created. Simply save the existing appointment and edit it again. You will then see an "Add link" button under "Links".
+9. In the "Links" section you link the appointment via "Add link" to a web page ("External link") or to a document of the library ("Link to library document", if system administrators have switched on the library).
 
 
-You edit or delete an appointment afterwards by clicking on the appointment and then on the "Edit" button.
+You edit or delete an appointment afterwards by clicking on the appointment and then on the "Edit" button. The "Event details" dialog then additionally shows the "Delete this entry" button.
 
-An appointment can also be moved using drag & drop.
+In the "Month", "Week" and "Day" views you move an appointment by dragging it with the mouse to another day or another time.
 
 
 !!! info "Important"
 
-    Links to course elements can only be created within the course calendar. All other calendars will display the message "Link not possible."
+    In a course calendar, OpenOlat sets the "Link to course" itself in the "Links" section of a new appointment, in a group calendar the "Link to group".
+
+    You add a link to a course element with `Add link > Link to course element`. The entry appears when you select a course calendar in the "Calendar" field. For a group calendar it appears when you open the calendar in the group or in the course and the group is assigned to a course.
 
 
 
@@ -121,12 +123,9 @@ The personal calendar displays:
 
 1. **Personal appointments**<br> The appointments that you enter in this calendar yourself.
 2. **Appointments entered by OpenOlat**<br> The dates of the topics that you have prioritized in a [topic broker](../learningresources/Course_Element_Topic_Broker/Topic_Broker_Participants.md#topic_broker_participant_calendar) or are enrolled in (see [Managed calendar](#managed)).
-3. **Selected calendars**<br> Other standalone calendars that you have selected in the calendar list for the shared view, e.g. a group or course calendar.
-4. **Aggregated calendars**<br> Aggregated calendars, for their part, have combined appointments from several different calendars. An integrated aggregated calendar only provides which calendars it contains, without the origin of the individual appointments.
+3. **Selected calendars**<br> Group, course and imported calendars that you have switched on in the "Show" column of the [calendar list](#list).
 
-!!! info "Aggregated calendar"
-
-    An aggregated calendar is a collective feed that contains all calendars and their appointments that you have access to. You can use this feed from other applications to add or display all your OpenOlat appointments there. This saves you the work of having to insert each calendar individually (see [Share OpenOlat calendar](#share)). You can also use the 3 dots at the end of a line of the calendar list to import files and calendars and reset the appointments of an entire calendar.
+Which calendars you see in another calendar program you select separately from the "Show" column, see [Share OpenOlat calendar](#share).
 
 [To the top of the page ^](#calendar)
 
@@ -139,21 +138,25 @@ In the calendar list you determine which calendars you see together and in which
 
 ![Highlighted is the cogwheel icon in the calendar header, between the print icon and the feed icon: it opens the calendar list](assets/pers_menu_calendar_list_open_v1_de.png){ class="shadow lightbox" title="Calendar header" }
 
-In the calendar list you will find all calendars that can be displayed in the current calendar (group, course, external and personal).
+In the calendar list you will find all calendars that can be displayed in the calendar currently open: personal, group, course and imported calendars.
 
 ![Column Type with an icon for personal, external, course and group calendars, next to it Color, Name, Identifier and Show](assets/pers_menu_calendar_list_v1_de.png){ class="shadow lightbox" title="Calendar list" }
 
-The "Type" column shows with an icon which kind of calendar it is: personal calendar, group calendar, course calendar or imported external calendar.
+The "Type" column shows with an icon which kind of calendar it is: personal calendar, group calendar, course calendar or imported calendar.
 
-You can give the calendars different colors for better differentiation.
+For better differentiation, you choose a color for each calendar from the color chooser in the "Color" column. The same colors are available as for an appointment, see [Accessibility: Colors](../basic_concepts/Accessibility_Colors.md#color_chooser).
 
-For course calendars, the "Identifier" column shows the identifier of the course. For personal and group calendars the column stays empty.
+For course calendars, the "Identifier" column shows the identifier of the course.
 
-For each of these independent calendars, a toggle button in the "Show" column can be used to set whether the appointments are also displayed in your personal calendar. With the "Show all" and "Hide all" buttons you switch all calendars of the list on or off together. [:octicons-tag-16:{ title="from Release 18.1 (OO-7314)" }](https://track.frentix.com/issue/OO-7314)
+For each of these calendars, you set with a toggle button in the "Show" column whether its appointments appear in the calendar. With the "Show all" and "Hide all" buttons you switch all calendars of the list on or off together. [:octicons-tag-16:{ title="from Release 18.1 (OO-7314)" }](https://track.frentix.com/issue/OO-7314)
 
-Under the feed symbol you will find the URL with which this calendar can be integrated elsewhere.
+With the feed icon :o_icon_o_icon_rss: in the line of a calendar you get the URL with which you integrate this one calendar into another calendar program, see [Share OpenOlat calendar](#share).
 
-Editing options are displayed under the icon with the 3 dots at the end of a line if they are independent calendars. (Editing is limited/not possible for aggregated calendars).
+Via the 3 dots :o_icon_o_icon_actions: at the end of a line you import appointments into this calendar, with "Import file" from a file or with "Import from URL" via a URL. With "Reset calendar" you permanently delete all appointments of the calendar, except the [managed appointments](#managed). These three entries appear for the personal calendar and for every course or group calendar in which you may create appointments.
+
+"Delete imported calendar" appears for an imported calendar and removes the whole calendar from the list. For another calendar, "Delete imported calendars" appears as soon as you have imported appointments into it, and removes these appointments again.
+
+If a calendar has an [iCal feed link](#share), you make the URL invalid with "Delete iCal feed link". If you then click the feed icon again, you get a new URL.
 
 [To the top of the page ^](#calendar)
 
@@ -162,10 +165,10 @@ Editing options are displayed under the icon with the 3 dots at the end of a lin
 
 ## Add calendars to the calendar list {: #add_to_list}
 
-OpenOlat adds the course and group calendars to the calendar list of the personal calendar by default. You add another independent calendar with the buttons above the list.
+OpenOlat adds the calendars of your courses and groups to the calendar list of the personal calendar by default. You import another calendar, for example from another calendar program, in the calendar list of the personal calendar with the buttons above the list.
 
-Calendar files (.ics) can be added using the "Import file" button.<br>
-Clicking the small arrow next to it reveals the "Import from URL" entry.
+With the "Import file" button you import a calendar file (.ics).<br>
+Clicking the small arrow next to it reveals the "Import from URL" entry. In its dialog you give the calendar a name, enter the URL under "Public calendar address (URL in iCal format)" and click "Save".
 
 ![Highlighted is the Import file button at the top right of the calendar list, next to it the opened arrow menu with the Import from URL entry](assets/pers_menu_calendar_list_add_v1_en.png){ class="shadow lightbox" title="Calendar list, Import file button · 2026.10.20" }
 
@@ -174,24 +177,17 @@ A calendar that you import from a URL must be reachable via the public internet.
 
 !!! info "Please note:"
 
-    Use the buttons above the calendar list to add further independent calendars to the calendar list.
+    A calendar that you import with the buttons above the list gets a line of its own in the calendar list. You give it a color of its own and switch its appointments on or off in the "Show" column.
 
-    * Another line appears, that is, another independent calendar.
-    * You can specify in the calendar list whether the appointments in this calendar should be transferred to your personal calendar (activate the toggle button).
-    * You can give the calendars different colors.
+    With "Import file" or "Import from URL" under the 3 dots at the end of a line you take the appointments into this existing calendar. They then belong to it and appear when it is switched on in the "Show" column. With "Delete imported calendars" under the 3 dots you remove them again.
 
-    The options to add or delete under the 3 dots at the end of a line, on the other hand, only edit this single (aggregated) calendar.
-
-    * The calendars imported here do *not* appear in the calendar list, but are included in the now aggregated calendar.
-    * You can *not* differentiate by color.
-
-    **Recommendation:**<br> For a better overview, import calendars as independent calendars, with the buttons in the header of the calendar list.
+    **Recommendation:**<br> Import a calendar with the buttons above the list if you want to recognize its appointments separately and show or hide them.
 
 
 
 !!! tip "Tip"
 
-    If your calendar appears empty or certain appointments are not displayed despite having been entered, the desired calendar may not be selected in the calendar list. (Toggle button not switched on.)
+    The appointments of a calendar appear as soon as you switch it on in the "Show" column of the calendar list. If your calendar looks empty, check this column first.
 
 [To the top of the page ^](#calendar)
 
@@ -219,7 +215,10 @@ You find the "Print" icon in the personal calendar, in the course calendar, in t
 
 ## Share OpenOlat calendar {: #share}
 
-If you want to see your OpenOlat appointments in another calendar program, for example in Google Calendar, integrate the OpenOlat calendars via iCal, a standard for exchanging appointments. To do this, click the iCal icon :o_icon_o_icon_rss: in the calendar header or in the corresponding line of the calendar list and copy the iCal link.
+If you want to see your OpenOlat appointments in another calendar program, for example in Google Calendar, integrate the OpenOlat calendars via iCal, a standard for exchanging appointments. To do this, you copy a URL from OpenOlat and paste it into your calendar program. The feed icon :o_icon_o_icon_rss: provides this URL in two places:
+
+* **In the calendar header:** The "Personal aggregated iCal feed link" window shows one URL for several calendars at once and the number of calendars it contains. Which calendars belong to it you determine with "Customise calendar selection": in the "Selected calendars for iCal feed link" list you switch each calendar on or off in the "Aggregated" column. In the course and group calendar the window additionally shows the iCal feed link of this one calendar.
+* **In the line of a calendar in the [calendar list](#list):** The URL contains only this one calendar.
 
 [To the top of the page ^](#calendar)
 
@@ -249,6 +248,7 @@ OpenOlat itself also writes managed appointments, for example for the topics of 
 [Finding courses >](../area_modules/Courses.md)<br>
 [Personal menu >](../personal_menu/index.md)<br>
 [User tools >](Personal_Tools/index.md)<br>
+[Accessibility: Colors >](../basic_concepts/Accessibility_Colors.md)<br>
 [Course Element "Topic broker" >](../learningresources/Course_Element_Topic_Broker/index.md)<br>
 [Security >](../../manual_admin/administration/Login_Security.md)<br>
 [Course Planner: Implementations >](../area_modules/Course_Planner_Implementations/index.md)<br>

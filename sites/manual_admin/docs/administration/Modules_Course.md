@@ -9,7 +9,7 @@ In the Module Course, you as a system administrator define which course options 
 Name | Course
 ---------|----------
 Available since | Release 11.4.2 (2017)
-Controls | Course options and presets of new courses, for example the [tab "Terms of use"](../../manual_user/learningresources/Course_Settings_Disclaimer.md) in the course settings
+Controls | Course options and presets of new courses, for example the [tab "Terms of use"](../../manual_user/learningresources/Course_Settings_Disclaimer.md) in the course settings, as well as the [color categories](#color_categories) for courses and course elements
 
 ## Tab Settings {: #settings}
 
@@ -85,9 +85,19 @@ With implementation formats, course owners classify their courses, for example a
 
 ## Tab Color categories [:octicons-tag-16:{ title="from Release 16.0 (OO-5544)" }](https://track.frentix.com/issue/OO-5544){:target="_blank"} {: #color_categories}
 
-With color categories, authors give course elements a color design. Each color category you create here carries the name of a CSS class in the field "CSS class". The theme of the instance defines the color itself for this class. The color categories supplied use classes that the standard theme already defines; a new class requires an adaptation of the theme. Authors select them in the course editor in the "Layout" tab of a course element.
+With color categories, authors mark course elements in color, for example so that course elements that belong together are recognizable as a group. A color category is a color with a name that you define here. Authors select it in the course editor in the ["Layout" tab](../../manual_user/learningresources/General_Configuration_of_Course_Elements.md#layout) of a course element under "Color category", and as the default for the whole course in the "Layout" tab of the course settings. A course element remembers its category: if you change the color of a category here, all course elements with this category show the new color.
 
-![List of color categories with identifier, translation and CSS class](assets/modules_course_color_categories_v1_en.png){ class="shadow lightbox" title="Color categories tab in the Module Course" }
+The list shows "Identifier", "Translation", "Status", "Color" and "CSS class" for each category. The CSS class is the technical name under which the theme displays the color; OpenOlat sets it to match the selected color. With the arrows under "Position" you change the order of the categories. With "Edit" you open a category. You remove categories that you created yourself with "Delete".
+
+![Eight supplied color categories, each with a color dot and CSS class, below them a category created by hand with its own CSS class and the Delete action](assets/modules_course_color_categories_v1_en.png){ class="shadow lightbox" title="Color categories tab in the Module Course" }
+
+You create a new category with "Add category". The mandatory fields are "Identifier" and "Color". OpenOlat saves the category under the identifier; you define it once when you create the category. Under "Status" you switch the category on or off with "Enabled" or "Disabled". A disabled category disappears from the selection of the authors, and course elements with this category appear without color. In the "Translation" fields you enter the name for each language, for example under "Translation German (de)". The "Color" field opens a grid with each of the 14 colors of the [color chooser](../../manual_user/basic_concepts/Accessibility_Colors.md#color_chooser) and each theme color in five levels, for blue for example "Blue very light", "Blue light", "Blue medium", "Blue" and "Blue dark". The colors of the grid belong to every [theme](Customizing_Layout.md); the selected color therefore applies immediately. With "Edit" you open the same dialog as "Edit category". [:octicons-tag-16:{ title="from Release 21.2 (OO-9993)" }](https://track.frentix.com/issue/OO-9993)
+
+![Color grid of the Color field with five levels for each color, from very light to dark, on the right the four theme colors; Red is selected](assets/modules_course_color_categories_edit_v1_en.png){ class="shadow lightbox" title="Edit category dialog · 2026.12.17" }
+
+The eight supplied categories carry a color of the grid that matches their name: "Dark blue" the level "Blue dark", "Light blue" the level "Blue medium", "Light green" the level "Green medium", "Dark green" the level "Green dark". "Purple", "Red", "Orange" and "Yellow" carry the base tone of their color.
+
+A category created by hand in a release before 21.2 can carry its own CSS class that is defined in the theme of your instance. The dialog shows this class under "CSS class" with the note "The category keeps this CSS class until you select a color." The category then shows the color that the theme defines for this class, and the "Color" field is optional. If you select a color, it replaces the class.
 
 [To the top of the page ^](#course)
 
@@ -111,10 +121,14 @@ Authors use the images listed here in the course editor in the "Layout" tab for 
 [Course Settings - Tab Assessment >](../../manual_user/learningresources/Course_Settings_Assessment/index.md)<br>
 [Course Settings - Tab Info >](../../manual_user/learningresources/Course_Settings_Info.md)<br>
 [Module Course Planner >](Modules_Course_Planner.md)<br>
-[Anonymous guests and external users >](Guest_and_invitation.md)
+[Anonymous guests and external users >](Guest_and_invitation.md)<br>
+[Course elements in the Course editor >](../../manual_user/learningresources/General_Configuration_of_Course_Elements.md)<br>
+[Accessibility: Colors >](../../manual_user/basic_concepts/Accessibility_Colors.md)<br>
+[Customizing: Layout >](Customizing_Layout.md)
 
 **Further reading**<br>
 [Module Time periods >](Modules_Time_Period.md)<br>
-[General Functions: Info Page >](../../manual_user/learningresources/General_Functions_Infopage/index.md)
+[General Functions: Info Page >](../../manual_user/learningresources/General_Functions_Infopage/index.md)<br>
+[Design possibilities of courses and course elements >](../../manual_user/learningresources/Design_possibilities_of_courses_and_course_elements.md)
 
 [To the top of the page ^](#course)

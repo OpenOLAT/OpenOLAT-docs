@@ -50,7 +50,7 @@ An optional name such as "Main building". If a description is set, it appears in
 
 #### Color {: #building_color }
 
-A color for quick recognition of the building in lists and in the calendar.
+A color for quick recognition of the building in lists and in the calendar. Which colors are available is shown in [Accessibility: Colors](../../manual_user/basic_concepts/Accessibility_Colors.md#color_chooser).
 
 #### Organisational restriction {: #building_org_restriction }
 
@@ -123,6 +123,7 @@ It differs only in the note "Here you can view all room bookings.", which appear
 
 **Mentioned on this page**<br>
 [Course Planner: Rooms >](../../manual_user/area_modules/Course_Planner_Rooms.md)<br>
+[Accessibility: Colors >](../../manual_user/basic_concepts/Accessibility_Colors.md)<br>
 [Customizing: Sites >](Customizing_Sites.md)
 
 **Further reading**<br>

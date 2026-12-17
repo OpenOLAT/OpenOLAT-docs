@@ -40,17 +40,17 @@ Die Kalenderfunktion steht Ihnen an verschiedenen Orten zur Verfügung:
 
 ## Termin erstellen / bearbeiten {: #create_entry}
 
-Um einen neuen Termin hinzuzufügen, klicken Sie in das entsprechende Kalenderfeld. Es öffnet sich ein Popup für die Termindetails.
+Um einen neuen Termin hinzuzufügen, klicken Sie in der Ansicht "Woche" oder "Tag" auf die Uhrzeit, zu der der Termin beginnt, in der Ansicht "Monat" auf den Tag. Es öffnet sich der Dialog "Termindetails". Ein Klick in der Ansicht "Monat" legt einen ganztägigen Termin an, das Feld "Ganztags" ist dann schon eingeschaltet.
 
 ![Die neun Angaben eines Termins von oben nach unten, von Kalender bis Links, darunter die Schaltflächen Speichern und Abbrechen](assets/pers_menu_calendar_details_v1_de.png){ class="shadow lightbox" title="Dialog Termindetails" }
 
-1. Wenn Sie Gruppenmitglied sind, wählen Sie zuerst oben im Feld "Kalender", in welchem Kalender Sie den Termin erstellen (persönlicher Kalender oder Gruppenkalender).
+1. Im Feld "Kalender" oben wählen Sie, in welchem Kalender Sie den Termin erstellen. Zur Wahl stehen die Kalender, in denen Sie Termine anlegen dürfen, etwa Ihr persönlicher Kalender, ein Gruppen- oder ein Kurskalender.
 
 2. Zu den "Termindetails" gehört zwingend ein Titel.
 
-3. Auch ein Start- und Enddatum ist eine Pflichtangabe. Mit dem Toggle-Button können die Uhrzeit-Felder ausgeblendet werden und es werden ganztägige Termine erstellt.
+3. Auch ein Start- und Enddatum ist eine Pflichtangabe. Mit dem Toggle-Button "Ganztags" blenden Sie die Uhrzeit-Felder aus und erstellen einen ganztägigen Termin.
 
-4. Für Wiederholungen wählen Sie eine der Optionen des Auswahlfeldes.
+4. Im Auswahlfeld "Wiederholung" legen Sie fest, ob sich der Termin wiederholt, siehe [Wiederholung (Serientermine)](#recurring_events).
 
 5. Im Feld "Ort" halten Sie fest, wo der Termin stattfindet.
 
@@ -58,19 +58,21 @@ Um einen neuen Termin hinzuzufügen, klicken Sie in das entsprechende Kalenderfe
 
 7. Im Feld "Beschreibung" ergänzen Sie weitere Angaben zum Termin.
 
-8. Welche Details zu einem Termin für wen angezeigt werden, ist im Abschnitt [Sichtbarkeit](#visibility) beschrieben.
+8. Im Feld "Sichtbarkeit" legen Sie fest, wer den Termin mit welchen Angaben sieht, siehe [Sichtbarkeit](#visibility).
 
-9. Links fügen Sie hinzu, sobald der Termin gespeichert ist: Speichern Sie den Termin und bearbeiten Sie ihn erneut. Dann wird Ihnen unter "Links" ein Button "Link hinzufügen" angezeigt.
+9. Im Abschnitt "Links" verknüpfen Sie den Termin über "Link hinzufügen" mit einer Webseite ("Externer Link") oder mit einem Dokument der Bibliothek ("Link zum Bibliotheksdokument", wenn Systemadministrator:innen die Bibliothek eingeschaltet haben).
 
 
-Einen Termin bearbeiten oder löschen Sie nachträglich, indem Sie auf den Termin und anschliessend auf die Schaltfläche "Bearbeiten" klicken.
+Einen Termin bearbeiten oder löschen Sie nachträglich, indem Sie auf den Termin und anschliessend auf die Schaltfläche "Bearbeiten" klicken. Im Dialog "Termindetails" steht dann zusätzlich die Schaltfläche "Termin löschen".
 
-Ein Termin kann auch mit Drag&Drop verschoben werden.
+In den Ansichten "Monat", "Woche" und "Tag" verschieben Sie einen Termin, indem Sie ihn mit der Maus auf einen anderen Tag oder eine andere Uhrzeit ziehen.
 
 
 !!! info "Wichtig"
 
-    Verknüpfungen zu Kursbausteinen können nur im Kurskalender erstellt werden. Bei den anderen Kalendern erscheint der Kommentar "Keine Verknüpfung möglich."
+    In einem Kurskalender setzt OpenOlat beim neuen Termin im Abschnitt "Links" den "Link zum Kurs" selbst, in einem Gruppenkalender den "Link zur Gruppe".
+
+    Einen Link zu einem Kursbaustein fügen Sie mit `Link hinzufügen > Link zum Kurselement` hinzu, "Kurselement" steht hier für Kursbaustein. Der Eintrag erscheint, wenn Sie im Feld "Kalender" einen Kurskalender wählen. Bei einem Gruppenkalender erscheint er, wenn Sie den Kalender in der Gruppe oder im Kurs öffnen und die Gruppe einem Kurs zugeordnet ist.
 
 
 
@@ -121,12 +123,9 @@ Im persönlichen Kalender werden angezeigt:
 
 1. **Persönliche Termine**<br> Die Termine, die Sie selbst in diesem Kalender eintragen.
 2. **Von OpenOlat eingetragene Termine**<br> Die Termine der Themen, die Sie in einer [Themenbörse](../learningresources/Course_Element_Topic_Broker/Topic_Broker_Participants.de.md#topic_broker_participant_calendar) priorisiert haben oder für die Sie eingeschrieben sind (siehe [Managed Kalender](#managed)).
-3. **Ausgewählte Kalender**<br> Andere eigenständige Kalender, die Sie in der Kalenderliste für die gemeinsame Ansicht ausgewählt haben, z.B. ein Gruppen- oder Kurskalender.
-4. **Aggregierte Kalender**<br> Aggregierte Kalender haben ihrerseits Termine wieder aus mehreren verschiedenen Kalendern zusammengezogen. Ein eingebundener aggregierter Kalender liefert nur mit, welche Kalender er enthält, ohne die Herkunft der einzelnen Termine.
+3. **Ausgewählte Kalender**<br> Gruppen-, Kurs- und importierte Kalender, die Sie in der [Kalenderliste](#list) in der Spalte "Anzeigen" eingeschaltet haben.
 
-!!! info "Aggregierte Kalender"
-
-    Ein aggregierter Kalender ist ein Sammelfeed, der alle Kalender und deren Termine enthält, auf die Sie Zugriff haben. Sie können diesen Feed von anderen Anwendungen aus verwenden, um alle Ihre OpenOlat-Termine dort einzufügen oder anzuzeigen. Dies erspart Ihnen die Arbeit, jeden Kalender einzeln einfügen zu müssen (siehe [OpenOlat-Kalender weitergeben](#share)). Über die 3 Punkte am Ende einer Zeile der Kalenderliste können Sie ferner Dateien und Kalender importieren sowie die Termine eines kompletten Kalenders zurücksetzen.
+Welche Kalender Sie in einem anderen Kalenderprogramm sehen, wählen Sie getrennt von der Spalte "Anzeigen", siehe [OpenOlat-Kalender weitergeben](#share).
 
 [Zum Seitenanfang ^](#calendar)
 
@@ -139,21 +138,25 @@ In der Kalenderliste bestimmen Sie, welche Kalender Sie gemeinsam sehen und in w
 
 ![Markiert ist das Zahnrad-Symbol in der Kopfzeile des Kalenders, zwischen dem Drucksymbol und dem Feedsymbol: Es öffnet die Kalenderliste](assets/pers_menu_calendar_list_open_v1_de.png){ class="shadow lightbox" title="Kopfzeile des Kalenders" }
 
-In der Kalenderliste finden Sie alle Kalender, die im aktuellen Kalender angezeigt werden können (Gruppe, Kurs, extern und persönlich).
+In der Kalenderliste finden Sie alle Kalender, die im gerade geöffneten Kalender angezeigt werden können: persönliche, Gruppen-, Kurs- und importierte Kalender.
 
 ![Spalte Typ mit Symbol für persönlichen, externen, Kurs- und Gruppenkalender, daneben Farbe, Name, Kennzeichen und Anzeigen](assets/pers_menu_calendar_list_v1_de.png){ class="shadow lightbox" title="Kalenderliste" }
 
-Die Spalte "Typ" zeigt mit einem Symbol, um welche Art Kalender es sich handelt: persönlicher Kalender, Gruppenkalender, Kurskalender oder importierter externer Kalender.
+Die Spalte "Typ" zeigt mit einem Symbol, um welche Art Kalender es sich handelt: persönlicher Kalender, Gruppenkalender, Kurskalender oder importierter Kalender.
 
-Zur besseren Unterscheidung geben Sie den Kalendern in der Spalte "Farbe" unterschiedliche Farben. Zur Wahl stehen dieselben Farben wie bei einem Termin, siehe [Barrierefreiheit: Farben](../basic_concepts/Accessibility_Colors.de.md#color_chooser).
+Zur besseren Unterscheidung wählen Sie für jeden Kalender in der Spalte "Farbe" eine Farbe aus der Farbauswahl. Zur Wahl stehen dieselben Farben wie bei einem Termin, siehe [Barrierefreiheit: Farben](../basic_concepts/Accessibility_Colors.de.md#color_chooser).
 
 Bei Kurskalendern zeigt die Spalte "Kennzeichen" das Kennzeichen des Kurses.
 
-Zu jedem dieser eigenständigen Kalender kann in der Spalte "Anzeigen" mit einem Toggle-Button eingestellt werden, ob die Termine in Ihrem persönlichen Kalender mit angezeigt werden. Mit den Schaltflächen "Alle anzeigen" und "Alle ausblenden" schalten Sie alle Kalender der Liste gemeinsam ein oder aus. [:octicons-tag-16:{ title="ab Release 18.1 (OO-7314)" }](https://track.frentix.com/issue/OO-7314)
+Zu jedem dieser Kalender stellen Sie in der Spalte "Anzeigen" mit einem Toggle-Button ein, ob seine Termine im Kalender erscheinen. Mit den Schaltflächen "Alle anzeigen" und "Alle ausblenden" schalten Sie alle Kalender der Liste gemeinsam ein oder aus. [:octicons-tag-16:{ title="ab Release 18.1 (OO-7314)" }](https://track.frentix.com/issue/OO-7314)
 
-Unter dem Feedsymbol finden Sie die URL, mit der dieser Kalender an anderer Stelle eingebunden werden kann.
+Mit dem Feedsymbol :o_icon_o_icon_rss: in der Zeile eines Kalenders erhalten Sie die URL, mit der Sie diesen einen Kalender in einem anderen Kalenderprogramm einbinden, siehe [OpenOlat-Kalender weitergeben](#share).
 
-Unter dem Icon mit den 3 Punkten am Ende einer Zeile werden Bearbeitungsmöglichkeiten angezeigt, wenn es sich um eigenständige Kalender handelt. (Bei aggregierten Kalendern ist die Bearbeitung beschränkt/nicht möglich.)
+Über die 3 Punkte :o_icon_o_icon_actions: am Ende einer Zeile importieren Sie Termine in diesen Kalender, mit "Datei importieren" aus einer Datei oder mit "Kalender via URL importieren" über eine URL. Mit "Kalender zurücksetzen" löschen Sie alle Termine des Kalenders endgültig, ausgenommen die [managed Termine](#managed). Diese drei Einträge erscheinen beim persönlichen Kalender und bei jedem Kurs- oder Gruppenkalender, in dem Sie Termine anlegen dürfen.
+
+"Importierte Kalender löschen" erscheint in zwei Fällen: Bei einem importierten Kalender entfernt der Eintrag den ganzen Kalender aus der Liste. Bei einem anderen Kalender erscheint er, sobald Sie Termine in ihn importiert haben, und entfernt diese Termine wieder.
+
+Hat ein Kalender einen [iCal Feed-Link](#share), machen Sie die URL mit "iCal Feed-Link löschen" ungültig. Klicken Sie danach wieder auf das Feedsymbol, erhalten Sie eine neue URL.
 
 [Zum Seitenanfang ^](#calendar)
 
@@ -162,10 +165,10 @@ Unter dem Icon mit den 3 Punkten am Ende einer Zeile werden Bearbeitungsmöglich
 
 ## Kalender zur Kalenderliste hinzufügen  {: #add_to_list}
 
-OpenOlat fügt die Kurs- und Gruppenkalender der Kalenderliste des persönlichen Kalenders standardmässig hinzu. Einen weiteren eigenständigen Kalender fügen Sie mit den Buttons oberhalb der Liste hinzu.
+OpenOlat fügt die Kalender Ihrer Kurse und Gruppen der Kalenderliste des persönlichen Kalenders standardmässig hinzu. Einen weiteren Kalender, etwa aus einem anderen Kalenderprogramm, importieren Sie in der Kalenderliste des persönlichen Kalenders mit den Schaltflächen oberhalb der Liste.
 
-Mit dem Button "Datei importieren" können Kalenderdateien (.ics) eingefügt werden.<br>
-Mit Klick auf den kleinen Pfeil daneben erscheint der Eintrag "Kalender via URL importieren".
+Mit der Schaltfläche "Datei importieren" importieren Sie eine Kalenderdatei (.ics).<br>
+Mit Klick auf den kleinen Pfeil daneben erscheint der Eintrag "Kalender via URL importieren". Im Dialog dazu geben Sie dem Kalender einen Namen, tragen unter "Öffentliche Kalender-Adresse (URL im iCal-Format)" die URL ein und klicken auf "Speichern".
 
 ![Markiert ist die Schaltfläche Datei importieren oben rechts in der Kalenderliste, daneben das geöffnete Pfeilmenü mit dem Eintrag Kalender via URL importieren](assets/pers_menu_calendar_list_add_v1_de.png){ class="shadow lightbox" title="Kalenderliste, Schaltfläche Datei importieren" }
 
@@ -174,24 +177,17 @@ Ein Kalender, den Sie per URL importieren, muss über das öffentliche Internet 
 
 !!! info "Beachten Sie:"
 
-    Mit den Buttons oberhalb der Kalenderliste fügen Sie weitere eigenständige Kalender zur Kalenderliste hinzu.
+    Ein Kalender, den Sie mit den Schaltflächen oberhalb der Liste importieren, erhält eine eigene Zeile in der Kalenderliste. Sie geben ihm eine eigene Farbe und schalten seine Termine in der Spalte "Anzeigen" ein oder aus.
 
-    * Es erscheint eine weitere Zeile, also ein weiterer eigenständiger Kalender.
-    * Sie können in der Kalenderliste bestimmen, ob die Termine dieses Kalenders in Ihren persönlichen Kalender übernommen werden sollen (Toggle-Button einschalten).
-    * Sie können den Kalendern unterschiedliche Farben geben.
+    Mit "Datei importieren" oder "Kalender via URL importieren" unter den 3 Punkten am Ende einer Zeile übernehmen Sie die Termine in diesen bestehenden Kalender. Sie gehören danach zu ihm und erscheinen, wenn er in der Spalte "Anzeigen" eingeschaltet ist. Mit "Importierte Kalender löschen" unter den 3 Punkten entfernen Sie sie wieder.
 
-    Die Optionen zum Hinzufügen oder Löschen unter den 3 Punkten am Ende einer Zeile bearbeiten dagegen nur diesen einzelnen (aggregierten) Kalender.
-
-    * Die hier importierten Kalender erscheinen *nicht* in der Kalenderliste, sind aber in dem nun aggregierten Kalender enthalten.
-    * Sie können *keine* farbliche Unterscheidung vornehmen.
-
-    **Empfehlung:**<br> Importieren Sie Kalender für eine bessere Übersicht als eigenständige Kalender, mit den Buttons in der Kopfzeile der Kalenderliste.
+    **Empfehlung:**<br> Importieren Sie einen Kalender mit den Schaltflächen oberhalb der Liste, wenn Sie seine Termine getrennt erkennen und ein- oder ausblenden möchten.
 
 
 
 !!! tip "Tipp"
 
-    Wenn Ihr Kalender trotz eingetragener Termine leer erscheint bzw. bestimmte Termine nicht angezeigt werden, ist der gewünschte Kalender möglicherweise in der Kalenderliste nicht ausgewählt. (Toggle-Button nicht eingeschaltet.)
+    Die Termine eines Kalenders erscheinen, sobald Sie ihn in der Kalenderliste in der Spalte "Anzeigen" einschalten. Wirkt Ihr Kalender leer, prüfen Sie zuerst diese Spalte.
 
 [Zum Seitenanfang ^](#calendar)
 
@@ -219,7 +215,10 @@ Das Symbol "Drucken" finden Sie im persönlichen Kalender, im Kurskalender, im G
 
 ## OpenOlat-Kalender weitergeben {: #share}
 
-Wenn Sie Ihre OpenOlat-Termine in einem anderen Kalenderprogramm sehen möchten, etwa im Google-Kalender, binden Sie die OpenOlat-Kalender über iCal ein, einen Standard für den Austausch von Terminen. Klicken Sie dazu auf das Symbol iCal :o_icon_o_icon_rss: in der Kopfzeile des Kalenders oder in der entsprechenden Zeile der Kalenderliste und kopieren Sie den iCal-Link.
+Wenn Sie Ihre OpenOlat-Termine in einem anderen Kalenderprogramm sehen möchten, etwa im Google-Kalender, binden Sie die OpenOlat-Kalender über iCal ein, einen Standard für den Austausch von Terminen. Dafür kopieren Sie eine URL aus OpenOlat und fügen sie in Ihrem Kalenderprogramm ein. Das Feedsymbol :o_icon_o_icon_rss: liefert diese URL an zwei Orten:
+
+* **In der Kopfzeile des Kalenders:** Das Fenster "Persönlicher aggregierter iCal Feed-Link" zeigt eine URL für mehrere Kalender auf einmal und die Zahl der Kalender, die sie enthält. Welche Kalender dazugehören, bestimmen Sie mit "Kalenderauswahl anpassen": In der Liste "Ausgewählte Kalender für iCal Feed-Link" schalten Sie jeden Kalender in der Spalte "Aggregiert" ein oder aus. Im Kurs- und im Gruppenkalender zeigt das Fenster zusätzlich den iCal Feed-Link dieses einen Kalenders.
+* **In der Zeile eines Kalenders in der [Kalenderliste](#list):** Die URL enthält nur diesen einen Kalender.
 
 [Zum Seitenanfang ^](#calendar)
 
