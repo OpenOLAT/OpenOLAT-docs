@@ -12,7 +12,12 @@ Controls | Nothing, the page only shows the booking orders from the [offer types
 
 ## List of booking orders {: #order_list}
 
-The list shows the booking orders created since the same day of the previous month and is read-only. The tabs "All", "Open", "Done", "Paid", "Canceled" and "Error" and the filters "Status" and "Offer type" narrow it down. The column "Content" names what was booked. You see older booking orders in the list of the learning resource, group or implementation itself, which has no time limit: for a course under `Course > Administration > Offer types`, for a group in the menu item "Booking orders" of the group, for an implementation under `Course Planner > Implementations > "your implementation" > Tab Catalog > Booking orders`. What the statuses of the booking orders mean is described in [Offer types: Status of booking orders](../../manual_user/learningresources/Offer_Types.md#order_status).
+The list shows the booking orders created since the same day of the previous month and is read-only. Tabs and filters narrow it down:
+
+- **Tabs:** "All", "Open", "Done", "Paid", "Canceled" and "Error"
+- **Filters:** "Status" and "Offer type"
+
+The column "Content" names what was booked. You see older booking orders in the list of the learning resource, group or implementation itself, which has no time limit: for a course under `Course > Administration > Offer types`, for a group in the menu item "Booking orders" of the group, for an implementation under `Course Planner > Implementations > "your implementation" > Tab Catalog > Booking orders`. What the statuses of the booking orders mean is described in [Offer types: Status of booking orders](../../manual_user/learningresources/Offer_Types.md#order_status).
 
 ## Further information {: #further_information}
 
