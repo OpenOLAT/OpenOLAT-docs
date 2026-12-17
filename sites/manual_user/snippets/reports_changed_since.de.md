@@ -1,0 +1,7 @@
+Bei der Vorlage "Buchungsaufträge" wählen Sie unter "Weitere Einschränkungen" bei "Nur Änderungen seit" ein Datum. Damit holen Sie etwa für die Rechnungsstellung nur die Buchungen, die seit dem letzten Export dazugekommen sind oder sich geändert haben. Der Report enthält dann nur Buchungen, die an diesem Datum oder danach erstellt, geändert oder storniert wurden. Als Änderung zählt auch eine geänderte Rechnungsadresse oder eine Änderung an den Benutzerdaten der Person; massgebend ist die Spalte "Letzte Änderung". Wählen können Sie heute oder einen früheren Tag.
+
+![Der Dialog mit den Parametern des Buchungsreports: gewählt ist Bestimmter Zeitraum mit Geschäftsjahr, darunter Weitere Einschränkungen mit dem Feld Nur Änderungen seit](../assets/course_planner_reports_parameters_v1_de.png){ class="shadow lightbox" title="Dialog mit den Parametern des Buchungsreports · 2026.12.15" }
+
+Der Filter "Nur Änderungen seit" gilt zusätzlich zum Zeitraum: Eine Buchung erscheint nur, wenn ihr Auftragsdatum im Zeitraum liegt und sie seit dem Datum geändert wurde. Brauchen Sie alle Änderungen seit einem Datum, gleich wann gebucht wurde, wählen Sie die Karte "Alle".
+
+![Mit Letzte 4 Wochen und Nur Änderungen seit steht nur die im Zeitraum gebuchte und danach geänderte Buchung im Report, eine ältere, kürzlich stornierte Buchung nur mit Alle](../assets/reports_parameters_changed_since_v1_de.svg){ class="lightbox" title="Zeitraum und Nur Änderungen seit · 2026.12.15" }

@@ -60,13 +60,11 @@ Depending on the template, the date range applies to a different date:
 
 ![A click on a report template opens the dialog with the three cards for the date range; the report shows the parameters in its title, under Info and in the worksheet Additional information](../assets/reports_parameters_v1_en.svg){ class="lightbox" title="From the click to the report · 2026.12.15" }
 
-### Only changes since {: #changed_since}
+### Additional restrictions {: #changed_since}
 
-For the template "Booking orders" you find the field "Only changes since" under "Additional restrictions". With it you get, for example for invoicing, only the bookings that were added or changed since the last export. The report then only contains bookings created, changed or canceled on or after this date. A changed billing address or a change to the user data of the person also counts as a change; the column "Last modified" is decisive, see [Coaching - Reports: Booking orders](../Coaching_Reports_BookingOrders.md#columns). The date must not be in the future.
+--8<-- "sites/manual_user/snippets/reports_changed_since.md"
 
-The filter applies in addition to the date range: a booking only appears if its order date lies in the date range and it was changed since the date. If you need all changes since a date, regardless of when the booking was made, choose the card "All time".
-
-![With Last 4 weeks and Only changes since, only the booking made in the date range and changed afterwards is in the report, an older booking canceled recently only with All time](../assets/reports_parameters_changed_since_v1_en.svg){ class="lightbox" title="Date range and Only changes since · 2026.12.15" }
+For the content of the column "Last modified", see [Coaching - Reports: Booking orders](../Coaching_Reports_BookingOrders.md#columns).
 
 [To the top of the page ^](#reports)
 

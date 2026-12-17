@@ -60,13 +60,11 @@ Je nach Vorlage gilt der Zeitraum für ein anderes Datum:
 
 ![Ein Klick auf eine Reportvorlage öffnet den Dialog mit den drei Karten für den Zeitraum; der erzeugte Report nennt die Parameter im Titel, unter Info und im Arbeitsblatt Zusatzinformationen](../assets/reports_parameters_v1_de.svg){ class="lightbox" title="Vom Klick zum Report · 2026.12.15" }
 
-### Nur Änderungen seit {: #changed_since}
+### Weitere Einschränkungen {: #changed_since}
 
-Bei der Vorlage "Buchungsaufträge" finden Sie unter "Weitere Einschränkungen" das Feld "Nur Änderungen seit". Damit holen Sie etwa für die Rechnungsstellung nur die Buchungen, die seit dem letzten Export dazugekommen sind oder sich geändert haben. Der Report enthält dann nur Buchungen, die an diesem Datum oder danach erstellt, geändert oder storniert wurden. Als Änderung zählt auch eine geänderte Rechnungsadresse oder eine Änderung an den Benutzerdaten der Person; massgebend ist die Spalte "Letzte Änderung", siehe [Coaching - Reports: Buchungsaufträge](../Coaching_Reports_BookingOrders.de.md#columns). Das Datum darf nicht in der Zukunft liegen.
+--8<-- "sites/manual_user/snippets/reports_changed_since.de.md"
 
-Der Filter gilt zusätzlich zum Zeitraum: Eine Buchung erscheint nur, wenn ihr Auftragsdatum im Zeitraum liegt und sie seit dem Datum geändert wurde. Brauchen Sie alle Änderungen seit einem Datum, gleich wann gebucht wurde, wählen Sie die Karte "Alle".
-
-![Mit Letzte 4 Wochen und Nur Änderungen seit steht nur die im Zeitraum gebuchte und danach geänderte Buchung im Report, eine ältere, kürzlich stornierte Buchung nur mit Alle](../assets/reports_parameters_changed_since_v1_de.svg){ class="lightbox" title="Zeitraum und Nur Änderungen seit · 2026.12.15" }
+Was die Spalte "Letzte Änderung" enthält, beschreibt [Coaching - Reports: Buchungsaufträge](../Coaching_Reports_BookingOrders.de.md#columns).
 
 [Zum Seitenanfang ^](#reports)
 

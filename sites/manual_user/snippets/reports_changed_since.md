@@ -1,0 +1,7 @@
+For the template "Booking orders" you choose a date in "Only changes since" under "Additional restrictions". With it you get, for example for invoicing, only the bookings that were added or changed since the last export. The report then only contains bookings created, changed or canceled on or after this date. A changed billing address or a change to the user data of the person also counts as a change; the column "Last modified" is decisive. You can choose today or an earlier day.
+
+![The dialog with the parameters of the bookings report: Specific date range with Fiscal year is chosen, below it Additional restrictions with the field Only changes since](../assets/course_planner_reports_parameters_v1_en.png){ class="shadow lightbox" title="Dialog with the parameters of the bookings report · 2026.12.15" }
+
+The filter "Only changes since" applies in addition to the date range: a booking only appears if its order date lies in the date range and it was changed since the date. If you need all changes since a date, regardless of when the booking was made, choose the card "All time".
+
+![With Last 4 weeks and Only changes since, only the booking made in the date range and changed afterwards is in the report, an older booking canceled recently only with All time](../assets/reports_parameters_changed_since_v1_en.svg){ class="lightbox" title="Date range and Only changes since · 2026.12.15" }
