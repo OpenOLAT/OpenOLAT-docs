@@ -50,22 +50,26 @@ In diesem Tab legen Sie unter anderem das Erledigungskriterium fest, also wann d
 
 ### Tab Lerninhalt {: #tab_learning_content}
 
-Nachdem Sie dem Kurs einen Kursbaustein "Portfolioaufgabe" hinzugefügt haben, verbinden Sie ihn mit einer Lernressource ["Portfolio 2.0 Vorlage"](../learningresources/Portfolio_template_Creation.de.md). Dafür öffnen Sie im Kurseditor den Tab "Lerninhalt".
+Nachdem Sie dem Kurs einen Kursbaustein "Portfolioaufgabe" hinzugefügt haben, verbinden Sie ihn mit einer Lernressource ["Portfolio 2.0 Vorlage"](../learningresources/Portfolio_template_Creation.de.md). Dafür öffnen Sie im Kurseditor den Tab "Lerninhalt". Solange Sie keine Vorlage ausgewählt haben, zeigt der Tab den Hinweis "Noch keine Portfoliovorlage ausgewählt" und bietet zwei Wege an:
 
-![Hinweis "Es wurde noch keine Portfolio-Lernressource ausgewählt." mit den Schaltflächen "Auswählen" und "Erstellen" im Tab "Lerninhalt"](assets/course_element_portfolio_task_tab_learning_content_v2_de.png){ class="shadow lightbox" title="Tab Lerninhalt der Portfolioaufgabe ohne Vorlage · 2026.11.02" }
+* **Auswählen**: Sie verbinden den Kursbaustein mit einer Portfoliovorlage, die bereits als Lernressource besteht.
+* **Erstellen**: Sie legen eine neue Lernressource "Portfolio 2.0 Vorlage" an, die OpenOlat gleich mit dem Kursbaustein verbindet.
 
+![Tab "Lerninhalt" ohne Vorlage: Unter "Noch keine Portfoliovorlage ausgewählt" stehen die Buttons "Auswählen" und "Erstellen", mit denen Sie die Vorlage verbinden](assets/course_element_portfolio_task_tab_learning_content_v3_de.png){ class="shadow lightbox" title="Kurseditor, Portfolioaufgabe, Tab Lerninhalt ohne Vorlage · 2026.12.17" }
 
-Mit "Erstellen" legen Sie direkt im Kurs eine neue Portfoliovorlage an. Mit "Auswählen" verknüpfen Sie eine zuvor erstellte Vorlage.
+Mit "Auswählen" öffnet sich der Dialog "Portfoliovorlage auswählen". Er zeigt zuerst die Ansicht "Meine Portfoliovorlagen" mit allen Portfoliovorlagen, deren Besitzer:in Sie sind. Klicken Sie auf die Zeile einer Vorlage und dann auf "Auswählen", um die Vorlage dem Kursbaustein zuzuordnen. Welche Vorlagen die übrigen Ansichten zeigen und was der Tipp im Dialog bedeutet, steht unter [Lernressource auswählen](General_Configuration_of_Course_Elements.de.md#select_learning_resource).
 
-Soll die Vorlage ein Formular enthalten, legen Sie das Formular als Lernressource "Formular" an, nicht als Kursbaustein "Formular". Wie das geht, zeigt die Anleitung [Wie erstelle ich eine Formular-Lernressource?](../../manual_how-to/create_a_form/create_a_form.de.md)
+Soll die Vorlage ein Formular enthalten, legen Sie dafür im Autorenbereich eine Lernressource "Formular" an. Wie das geht, zeigt die Anleitung [Wie erstelle ich eine Formular-Lernressource?](../../manual_how-to/create_a_form/create_a_form.de.md)
 
-Wenn Sie dem Kursbaustein eine Vorlage hinzugefügt haben, zeigt der Tab "Lerninhalt" ihren Namen und unter "Abgeholt", wie oft die Vorlage bereits abgeholt wurde. Mit "Lernressource bearbeiten" bearbeiten Sie die Vorlage. Mit "Vorschau" sehen Sie sich die Vorlage an. Mit "Ersetzen" hinterlegen Sie eine andere Vorlage.
-
-![Gewählte Portfoliovorlage mit der Anzahl "Abgeholt", den Schaltflächen "Vorschau" und "Ersetzen" und dem Link "Lernressource bearbeiten"](assets/course_element_portfolio_task_tab_learning_content2_v2_de.png){ class="shadow lightbox" title="Tab Lerninhalt mit gewählter Portfoliovorlage · 2026.11.02" }
+Ist eine Vorlage gewählt, zeigt der Tab "Lerninhalt" ihren Titel und unter "Abgeholt für diesen Kursbaustein", wie viele Teilnehmer:innen die Aufgabe in diesem Kursbaustein abgeholt haben. Mit "Vorschau" sehen Sie sich die Vorlage an. Mit dem Button "Lernressource bearbeiten" öffnen Sie die Lernressource "Portfolio 2.0 Vorlage" und bearbeiten die Vorlage. Bereiche und Aufgaben einer neu erstellten Vorlage legen Sie dort an, siehe [Portfoliovorlage: Administration und Bearbeitung](Portfolio_template_Administration_and_editing.de.md). Den Button sehen Besitzer:innen der Vorlage, Lernressourcenverwalter:innen und Administrator:innen. Mit "Ersetzen" wählen Sie eine andere Vorlage aus, über den Pfeil daneben legen Sie mit "Erstellen" eine neue an.
 
 !!! info "Wichtig"
 
-    Sobald eine Teilnehmer:in die Portfolioaufgabe abgeholt hat, lässt sich die Vorlage nicht mehr ersetzen. So arbeiten alle Teilnehmer:innen mit derselben Vorlage.
+    Sobald eine Teilnehmer:in die Portfolioaufgabe in diesem Kursbaustein abgeholt hat, bleibt die Vorlage fest mit dem Kursbaustein verbunden. Der Tab bietet dann nur noch "Vorschau" und "Lernressource bearbeiten" an. So arbeiten alle Teilnehmer:innen mit derselben Vorlage.
+
+    Ergänzen Sie die Vorlage danach über "Lernressource bearbeiten" um einen Bereich, erscheint er auch in den schon abgeholten Mappen, sobald die Teilnehmer:in ihre Mappe das nächste Mal öffnet. OpenOlat meldet dann "Die Portfolioaufgabe wurde mit ihrer Vorlage synchronisiert.", und der neue Bereich steht mit seinen Aufgaben im Status "nicht gestartet" im Tab "Überblick".
+
+![Gewählte Portfoliovorlage mit "Abgeholt für diesen Kursbaustein" 2, dem Button "Vorschau" und dem Link "Lernressource bearbeiten"; "Ersetzen" fehlt, weil die Aufgabe schon abgeholt ist](assets/course_element_portfolio_task_tab_learning_content2_v3_de.png){ class="shadow lightbox" title="Kurseditor, Portfolioaufgabe, Tab Lerninhalt mit abgeholter Vorlage · 2026.12.17" }
 
 
 
@@ -127,15 +131,13 @@ Nach dem Abholen zeigt der Kursbaustein in der "Leistungsübersicht" den Stand I
 
 
 Die abgeholte Mappe finden Sie ausserdem in Ihrem [persönlichen Menü](../personal_menu/Personal_Tools/index.de.md) unter:<br>
-`Portfolio 2.0 > Zu meinen Mappen`
+`Portfolio > Zu meinen Mappen`
 
-![Eintrag "Portfolio 2.0" unter "Persönliche Werkzeuge" im persönlichen Menü](assets/course_element_portfolio_task_pers_menu_v2_de.png){ width="250" class="shadow lightbox" title="Persönliches Menü · 2026.11.02" }
+![Eintrag "Portfolio" unter "Persönliche Werkzeuge" im persönlichen Menü, über den Sie Ihre abgeholten Mappen öffnen](assets/course_element_portfolio_task_pers_menu_v3_de.png){ width="250" class="shadow lightbox" title="Persönliches Menü · 2026.12.17" }
 
 !!! note "Hinweis"
 
     Im persönlichen Portfolio sind auch Ihre weiteren Mappen sichtbar. Alle aus einem Kurs abgeholten Portfolioaufgaben sind mit einem roten Strich am linken Rand gekennzeichnet und enthalten unterhalb des Titels den Hinweis auf den zugehörigen Kurs.
-
-Nach dem Abholen öffnen Sie die Mappe also im Kurs oder über Ihr persönliches Menü.
 
 [Zum Seitenanfang ^](#course_element_portfolio)
 
@@ -150,10 +152,10 @@ Eine Mappe ist in Bereiche gegliedert, ähnlich wie Kapitel, und jeder Bereich e
 
 * Hat die Autor:in eine Anleitung und weitere Unterlagen zum Herunterladen angehängt? Dann finden Sie sie bei der Aufgabe, siehe Schritt 3d.
 * Hat die Autor:in vorgesehen, dass Sie neue Einträge erstellen? Dann bearbeiten Sie die Aufgaben mit dem [Portfolio Editor](../area_modules/The_portfolio_editor_17_1.de.md) und fügen passende Inhalte hinzu, etwa Texte, Bilder oder Videos. Die Autor:in erlaubt das in der Vorlage mit der Option "Benutzer:innen dürfen neue Einträge erstellen" unter `Portfolio 2.0 Vorlage > Administration > Einstellungen > Einstellungen`, siehe [Portfoliovorlage: Administration und Bearbeitung](Portfolio_template_Administration_and_editing.de.md).
-* Hat die Autor:in vorgesehen, dass Sie eine Mappe auch wieder löschen dürfen? Dann steht Ihnen in der Mappe links oben die Schaltfläche "Mappe löschen" zur Verfügung. Die Autor:in erlaubt das in der Vorlage mit der Option "Benutzer:innen dürfen Mappe löschen" am selben Ort. Eine gelöschte Mappe liegt zuerst im Papierkorb von Portfolio 2.0, von dort holen Sie sie zurück.
+* Hat die Autor:in vorgesehen, dass Sie eine Mappe auch wieder löschen dürfen? Dann zeigt die Toolbar im Tab "Überblick" Ihrer Mappe den Button "Mappe löschen". Die Autor:in erlaubt das in der Vorlage mit der Option "Benutzer:innen dürfen Mappe löschen" am selben Ort. Eine gelöschte Mappe liegt zuerst im Papierkorb, den Sie im persönlichen Menü unter `Portfolio > Papierkorb öffnen` finden. Von dort holen Sie sie zurück.
 * Hat die Autor:in vorgesehen, dass Sie ein Formular ausfüllen? Dann finden Sie es in den angezeigten Bereichen.
 
-Die Bereiche einer abgeholten Mappe legt die Vorlage fest. Welche Aktionen die Toolbar über den Tabs einer abgeholten Mappe zeigt und welche fehlen, beschreibt die Seite [Meine Mappen](../area_modules/My_portfolio_binders.de.md#binder_toolbar).
+Die Bereiche einer abgeholten Mappe legt die Vorlage fest. Welche Aktionen die Toolbar über den Tabs einer abgeholten Mappe zeigt, beschreibt die Seite [Meine Mappen](../area_modules/My_portfolio_binders.de.md#binder_toolbar).
 
 
 **Beispiel:**<br>
@@ -264,7 +266,9 @@ Im Kursbaustein der Portfolioaufgabe steht unten der Abschnitt "Portfolio Überp
 
 **Freigabe an externe Benutzer:innen**
 
-Für die Freigabe an externe Personen ohne eigenes OpenOlat-Konto wählen Sie "Einladung hinzufügen". OpenOlat verschickt dann eine Einladung per E-Mail. Der Zugang externer Personen endet standardmässig 180 Tage nach der Einladung.
+Für die Freigabe an externe Personen ohne eigenes OpenOlat-Konto wählen Sie im Menü "Zugangsrecht hinzufügen" den Eintrag "Einladung hinzufügen". Tragen Sie im Feld "Mail" die E-Mail-Adresse der Person ein und klicken Sie auf "E-Mail-Adresse validieren". Im nächsten Schritt setzen Sie in der Spalte "Einladung" ein Häkchen bei der Mappe und bei jedem Bereich und Eintrag, den die Person sehen soll. Mit "Alle auswählen" geben Sie die ganze Mappe frei. OpenOlat verschickt dann eine Einladung per E-Mail.
+
+Eingeladene Personen lesen die freigegebenen Teile Ihrer Mappe und kommentieren Ihre Einträge, sobald diese den Status "Entwurf" verlassen haben. Das Recht zum Bewerten vergeben Sie über den Assistenten weiter unten, an Personen mit OpenOlat-Konto. Der Zugang externer Personen endet standardmässig 180 Tage nach der Einladung.
 
 <br>
 
@@ -273,7 +277,7 @@ Für die Freigabe an externe Personen ohne eigenes OpenOlat-Konto wählen Sie "E
 Der Button "Zugangsrecht hinzufügen" öffnet ein Menü. Die Einträge "Kursbesitzer:in auswählen", "Kursbetreuer:in auswählen", "Kursmitglieder auswählen" und "Mitglied hinzufügen" führen Sie durch einen Assistenten. Darin legen Sie fest,
 
 * für welche Personen Sie Ihre Mappe freigeben.
-* ob die Personen kommentieren, bewerten oder beides dürfen, getrennt nach Bereichen Ihrer Mappe. Externe Personen können nur kommentieren, aber nicht bewerten.
+* ob die Personen kommentieren, bewerten oder beides dürfen, getrennt nach Bereichen Ihrer Mappe.
 * ob OpenOlat eine E-Mail mit dem Link zur Mappe verschickt.
 
 
@@ -306,6 +310,7 @@ Wie Betreuer:innen eine Portfolioaufgabe kommentieren und bewerten, erfahren Sie
 [Wissensüberprüfung >](Course_Elements/Assessment/index.de.md)<br>
 [Portfoliovorlage: Erstellung >](Portfolio_template_Creation.de.md)<br>
 [Wie erstelle ich eine Formular-Lernressource? >](../../manual_how-to/create_a_form/create_a_form.de.md)<br>
+[Kursbausteine im Kurseditor >](General_Configuration_of_Course_Elements.de.md)<br>
 [Kursbausteine im Überblick >](Course_Elements/index.de.md)<br>
 [Portfolioaufgabe: kommentieren und bewerten >](Portfolio_assignment_Grading.de.md)<br>
 [Erinnerungen >](Course_Reminders.de.md)<br>

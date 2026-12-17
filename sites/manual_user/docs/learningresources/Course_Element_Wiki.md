@@ -18,11 +18,21 @@ Use a Wiki to easily create content together with participants. A wiki is suitab
 With the "Wiki" course element, you integrate a wiki learning resource into your course. You will find the settings under:<br>
 `Course > Administration > Course editor > Course element "Wiki" > Tab "Wiki learning content"`
 
-As long as no wiki is assigned, the tab "Wiki learning content" offers three ways: With "Select" you assign an existing wiki, with "Create" you create a new one, and with "Import" you import a wiki from a file.
+As long as you have not selected a wiki, the tab "Wiki learning content" shows the message "No wiki learning resource has been selected yet" and offers three ways:
 
-If a wiki learning resource is already assigned, its name appears. To change the assignment later, click on "Replace" in the tab "Wiki learning content" and select another wiki. With the arrow next to "Replace" you create or import a new one instead.
+* **Select**: You connect the course element with a wiki that already exists as a learning resource.
+* **Create**: You create a new, empty wiki. OpenOlat creates a new "Wiki" learning resource for it.
+* **Import**: You upload a wiki from a file. OpenOlat creates a new "Wiki" learning resource from it.
 
-In the "Wiki learning content" tab, you also define who may edit the wiki. Under "Edit articles" you allow coaches and participants, in addition to the owners, to edit wiki articles. By default all participants have read and write permission in a Wiki. A wiki page can be deleted by the person who created it, by the owners of the course and by the owners of the wiki learning resource. [:octicons-tag-16:{ title="from Release 15.0 (OO-4551)" }](https://track.frentix.com/issue/OO-4551)
+With "Select", the dialog "Select wiki" opens. It first shows the view "My wikis" with all wikis you own. Click the row of a wiki and then "Select" to assign the wiki to the course element. Which wikis the other views show and what the tip in the dialog means is described under [Selecting a learning resource](General_Configuration_of_Course_Elements.md#select_learning_resource).
+
+If a wiki is selected, the tab "Wiki learning content" shows its title and the number of "Pages". With "Preview" you open the wiki in the course editor and browse its pages. With the button "Edit learning resource" you open the "Wiki" learning resource. Owners of the wiki, learning resource managers and administrators see the button.
+
+With "Replace" you select another wiki. With the arrow next to it, you create a new wiki with "Create" or import one with "Import".
+
+In the "Wiki learning content" tab, you also define who may create and edit articles. In the "User rights" section, you select the course roles for "Edit articles" with the checkboxes "Coaches" and "Participant". By default, both are selected. Course owners and administrators always edit the wiki, guests never. If the course is read-only, for example with the status "Finished", nobody edits articles. [:octicons-tag-16:{ title="from Release 15.0 (OO-4551)" }](https://track.frentix.com/issue/OO-4551)
+
+Without the checkbox "Participant", participants do not see the button "Create" in the wiki, and the tab "Edit page" is inactive. With "Show advanced configuration" you also grant the right to individual people or groups. A wiki page can be deleted by the person who created it, by the owners of the course and by the owners of the wiki learning resource.
 
 !!! info "Important"
 
@@ -279,6 +289,7 @@ With the link "Export as CP", all participants export the wiki as an IMS content
 
 **Mentioned on this page**<br>
 [Communication and collaboration >](Course_Elements/Communication_and_Collaboration/index.md)<br>
+[Course elements in the Course editor >](General_Configuration_of_Course_Elements.md)<br>
 [MediaWiki: Help on formulas](http://meta.wikimedia.org/wiki/Help:Formula)<br>
 [MediaWiki: Help on formatting](https://www.mediawiki.org/wiki/Help:Formatting)
 

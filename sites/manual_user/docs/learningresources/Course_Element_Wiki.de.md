@@ -18,11 +18,21 @@ Verwenden Sie ein Wiki, um auf einfache Weise mit Teilnehmenden gemeinsam Inhalt
 Mit dem Kursbaustein "Wiki" binden Sie eine Lernressource Wiki in Ihren Kurs ein. Die Einstellungen dazu finden Sie unter:<br>
 `Kurs > Administration > Kurseditor > Kursbaustein "Wiki" > Tab "Wiki-Lerninhalt"`
 
-Solange kein Wiki zugeordnet ist, bietet der Tab "Wiki-Lerninhalt" drei Wege an: Mit "Auswählen" ordnen Sie ein bestehendes Wiki zu, mit "Erstellen" legen Sie ein neues an, und mit "Import" importieren Sie ein Wiki aus einer Datei.
+Solange Sie kein Wiki ausgewählt haben, zeigt der Tab "Wiki-Lerninhalt" den Hinweis "Es wurde noch keine Wiki-Lernressource ausgewählt" und bietet drei Wege an:
 
-Ist schon eine Lernressource Wiki zugeordnet, erscheint deren Name. Um die Zuordnung nachträglich zu ändern, klicken Sie im Tab "Wiki-Lerninhalt" auf "Ersetzen" und wählen ein anderes Wiki. Über den Pfeil neben "Ersetzen" erstellen oder importieren Sie stattdessen ein neues.
+* **Auswählen**: Sie verbinden den Kursbaustein mit einem Wiki, das bereits als Lernressource besteht.
+* **Erstellen**: Sie legen ein neues, leeres Wiki an. OpenOlat erstellt dafür eine neue Lernressource "Wiki".
+* **Import**: Sie laden ein Wiki aus einer Datei hoch. OpenOlat legt daraus eine neue Lernressource "Wiki" an.
 
-Im Tab "Wiki-Lerninhalt" legen Sie auch fest, wer das Wiki bearbeiten darf. Unter "Artikel bearbeiten" erlauben Sie neben den Besitzer:innen auch Betreuer:innen und Teilnehmenden, Wiki-Artikel zu bearbeiten. Standardmässig haben alle Teilnehmenden Lese- und Schreibrechte in einem Wiki. Eine Wiki-Seite löschen dürfen die Person, die sie erstellt hat, die Besitzer:innen des Kurses und die Besitzer:innen der Lernressource Wiki. [:octicons-tag-16:{ title="ab Release 15.0 (OO-4551)" }](https://track.frentix.com/issue/OO-4551)
+Mit "Auswählen" öffnet sich der Dialog "Wiki auswählen". Er zeigt zuerst die Ansicht "Meine Wikis" mit allen Wikis, deren Besitzer:in Sie sind. Klicken Sie auf die Zeile eines Wikis und dann auf "Auswählen", um das Wiki dem Kursbaustein zuzuordnen. Welche Wikis die übrigen Ansichten zeigen und was der Tipp im Dialog bedeutet, steht unter [Lernressource auswählen](General_Configuration_of_Course_Elements.de.md#select_learning_resource).
+
+Ist ein Wiki ausgewählt, zeigt der Tab "Wiki-Lerninhalt" seinen Titel und die Zahl der "Seiten". Mit "Vorschau" öffnen Sie das Wiki im Kurseditor und blättern durch seine Seiten. Mit dem Button "Lernressource bearbeiten" öffnen Sie die Lernressource "Wiki". Den Button sehen Besitzer:innen des Wikis, Lernressourcenverwalter:innen und Administrator:innen.
+
+Mit "Ersetzen" wählen Sie ein anderes Wiki aus. Über den Pfeil daneben legen Sie mit "Erstellen" ein neues Wiki an oder importieren eines mit "Import".
+
+Im Tab "Wiki-Lerninhalt" legen Sie auch fest, wer Artikel erstellen und bearbeiten darf. Im Bereich "Berechtigungen" wählen Sie dazu bei "Artikel bearbeiten" die Kursrollen mit den Häkchen "Betreuer:innen" und "Teilnehmer:innen". Standardmässig sind beide gesetzt. Kursbesitzer:innen und Administrator:innen bearbeiten das Wiki immer, Gäste nie. Ist der Kurs schreibgeschützt, etwa mit dem Status "Beendet", bearbeitet niemand Artikel. [:octicons-tag-16:{ title="ab Release 15.0 (OO-4551)" }](https://track.frentix.com/issue/OO-4551)
+
+Ohne das Häkchen "Teilnehmer:innen" fehlt Teilnehmenden im Wiki der Button "Erstellen", und der Tab "Seite bearbeiten" ist inaktiv. Mit "Erweiterte Konfiguration anzeigen" vergeben Sie das Recht auch an einzelne Personen oder Gruppen. Eine Wiki-Seite löschen dürfen die Person, die sie erstellt hat, die Besitzer:innen des Kurses und die Besitzer:innen der Lernressource Wiki.
 
 !!! info "Wichtig"
 
@@ -279,6 +289,7 @@ Mit dem Link "Als CP exportieren" exportieren alle Beteiligten das Wiki als IMS-
 
 **Auf dieser Seite erwähnt**<br>
 [Kommunikation und Kollaboration >](Course_Elements/Communication_and_Collaboration/index.de.md)<br>
+[Kursbausteine im Kurseditor >](General_Configuration_of_Course_Elements.de.md)<br>
 [MediaWiki: Hilfe zu Formeln](http://meta.wikimedia.org/wiki/Help:Formula)<br>
 [MediaWiki: Hilfe zur Formatierung](https://www.mediawiki.org/wiki/Help:Formatting)
 

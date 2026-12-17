@@ -1,4 +1,4 @@
-# Kursbaustein "Formular"  {: #course_element_form}
+# Kursbaustein "Formular" {: #course_element_form}
 
 
 ## Steckbrief
@@ -14,21 +14,17 @@ Spezialität / Hinweis |
 
 
 
-Mit dem Kursbaustein "Formular" können Sie die Lernressource Formular einem Kurs hinzufügen. Das Formular funktioniert ähnlich wie der [Kursbaustein "Umfrage"](../learningresources/Course_Element_Survey.de.md) und wird standardmässig einmal ausgefüllt (siehe [Mehrfaches Ausfüllen des Formulars](#multiple_execution)). Anders als bei der Umfrage ordnet OpenOlat die Antworten dem Namen der Person zu.
+Mit dem Kursbaustein "Formular" fügen Sie einem Kurs die Lernressource Formular hinzu. Teilnehmende füllen das Formular standardmässig einmal aus (siehe [Mehrfaches Ausfüllen des Formulars](#multiple_execution)). OpenOlat ordnet die Antworten dem Namen der Person zu.
 
-Im Tab "Formular" legen Sie bei Bedarf einen Abgabetermin für das Ausfüllen fest. Eine [Kurs-Erinnerung](../learningresources/Course_Reminders.de.md) kann ebenfalls ergänzend verknüpft werden. Anders als beim Umfragebaustein können die Teilnehmenden bei Abgabe des ausgefüllten Formulars eine Bestätigungsmail mit Datum und Zeitpunkt der Abgabe sowie ihr ausgefülltes Formular als PDF im Anhang erhalten, wenn die [E-Mail Bestätigung](#confirmation_email) für sie eingeschaltet ist.
+Im Tab "Formular" legen Sie bei Bedarf einen Abgabetermin für das Ausfüllen fest und ergänzen ihn mit einer [Kurs-Erinnerung](../learningresources/Course_Reminders.de.md). Ist die [E-Mail-Bestätigung](#confirmation_email) für sie eingeschaltet, erhalten Teilnehmende bei der Abgabe eine Bestätigungsmail mit Datum und Zeitpunkt der Abgabe und ihr ausgefülltes Formular als PDF im Anhang.
 
-Betreuende sehen im Kurs in der Übersichtstabelle, welche Teilnehmenden das Formular schon ausgefüllt haben und welche nicht. Betreuer:innen können ein abgegebenes Formular wieder öffnen, damit die teilnehmende Person es weiter bearbeitet, oder es ganz zurücksetzen. Ein Klick auf eine teilnehmende Person zeigt ihr ausgefülltes Formular. Die Formulardaten aller Teilnehmenden stehen als Excel-Export zur Verfügung.
+Betreuende sehen im Kurs in der Übersichtstabelle, welche Teilnehmenden das Formular schon ausgefüllt haben. Betreuer:innen können ein abgegebenes Formular wieder öffnen, damit die teilnehmende Person es weiter bearbeitet, oder es ganz zurücksetzen. Ein Klick auf eine teilnehmende Person zeigt ihr ausgefülltes Formular. Die Formulardaten aller Teilnehmenden stehen als Excel-Export zur Verfügung.
 
-Die Verwendung dieses Kursbausteins ist z.B. hilfreich, wenn die Lernenden bestimmte Formulare verpflichtend ausfüllen müssen, z.B. vor der Aufnahme eines Laborpraktikums oder als Bestätigung für das eigenständige Erbringen einer Leistung.
-
-!!! info "Wichtig"
-
-    Anders als der Kursbaustein "Umfrage" bietet dieser Kursbaustein keine grafische Auswertungsübersicht.
+Der Kursbaustein eignet sich, wenn Teilnehmende bestimmte Formulare verpflichtend ausfüllen, zum Beispiel vor einem Laborpraktikum oder als Bestätigung, dass sie eine Leistung eigenständig erbracht haben.
 
 ## Formulare einbinden [:octicons-tag-16:{ title="ab Release 15.5 (OO-5338)" }](https://track.frentix.com/issue/OO-5338){:target="_blank"}
 
-Wie Sie Formulare erstellen und in Kurse einbinden erfahren Sie im [How-to Bereich](../../manual_how-to/create_a_form/create_a_form.de.md).
+Wie Sie Formulare erstellen und in Kurse einbinden, erfahren Sie im [How-to-Bereich](../../manual_how-to/create_a_form/create_a_form.de.md).
 
 Nachdem Sie den Kursbaustein Formular dem Kurs hinzugefügt haben, stehen Ihnen im Kurseditor folgende Tabs zur Verfügung:
 
@@ -38,25 +34,29 @@ In den Tabs "Titel und Beschreibung" und "Layout" hinterlegen Sie allgemeine Bes
 
 ### Tab "Formular"
 
-Den Kursbaustein konfigurieren Sie im Tab "Formular". Im ersten Schritt wählen Sie ein bestehendes Formular aus oder legen ein neues an. Solange kein Formular gewählt ist, bietet der Tab drei Wege an:
+Den Kursbaustein konfigurieren Sie im Tab "Formular": `Kurs > Administration > Kurseditor > Kursbaustein "Formular" > Tab "Formular"`. Im ersten Schritt wählen Sie ein bestehendes Formular aus oder legen ein neues an. Solange kein Formular gewählt ist, bietet der Tab drei Wege an:
 
 * **Auswählen**: Sie verbinden den Kursbaustein mit einem Formular, das bereits als Lernressource besteht.
 * **Erstellen**: Sie legen eine neue Lernressource "Formular" an, die OpenOlat gleich mit dem Kursbaustein verbindet.
 * **Import**: Sie importieren ein Formular, das als Datei vorliegt.
 
-![Markiert sind die Buttons Auswählen, Erstellen und Import, solange dem Kursbaustein noch kein Formular zugeordnet ist](assets/course_element_form_empty_state_v1_de.png){ class="shadow lightbox" title="Tab Formular im Kurseditor · 2026.11.03" }
+![Solange kein Formular gewählt ist, bietet der Tab Formular die Buttons Auswählen, Erstellen und Import an](assets/course_element_form_empty_state_v2_de.png){ class="shadow lightbox" title="Tab Formular im Kurseditor · 2026.12.17" }
 
-Mit "Auswählen" öffnet sich der Dialog "Formular auswählen". Er zeigt unter "Meine Einträge" alle Formulare, deren Besitzer:in Sie sind. Mit einem Klick auf den Haken in der Spalte "Auswählen" fügen Sie ein Formular dem Kurs hinzu.
+Mit "Auswählen" öffnet sich der Dialog "Formular auswählen". Er zeigt zuerst die Ansicht "Meine Formulare" mit allen Formularen, deren Besitzer:in Sie sind. Klicken Sie auf die Zeile eines Formulars und dann auf "Auswählen", um das Formular dem Kurs hinzuzufügen. Welche Formulare die übrigen Ansichten zeigen und was der Tipp im Dialog bedeutet, steht unter [Lernressource auswählen](General_Configuration_of_Course_Elements.de.md#select_learning_resource).
 
-![Eigene Formulare unter Meine Einträge, markiert ist die Spalte Auswählen mit dem Haken je Formular](assets/course_element_form_select_dialog_v1_de.png){ class="shadow lightbox" title="Dialog Formular auswählen · 2026.11.03" }
+![Ein Klick auf die Zeile wählt das Formular, Auswählen fügt es dem Kurs hinzu; die Ansichten oben zeigen auch Formulare, die für Sie freigegeben sind](assets/course_element_form_select_dialog_v2_de.png){ class="shadow lightbox" title="Dialog Formular auswählen · 2026.12.17" }
 
-Ein neu erstelltes Formular enthält zunächst noch keine Elemente, Fragen oder Textfelder. Diese fügen Sie im [Formulareditor](Form_Editor/index.de.md) hinzu.
+Ein neu erstelltes Formular ist leer. Elemente, Fragen und Textfelder fügen Sie im [Formulareditor](Form_Editor/index.de.md) hinzu.
 
 Erstellen Sie ein Formular im Kurseditor, legt OpenOlat automatisch eine neue Lernressource "Formular" an. Sie finden sie auch im [Autorenbereich](../area_modules/Authoring/index.de.md) unter "Meine Einträge" und können sie in weiteren Kursen und Kursbausteinen einbinden.
 
-Ist ein Formular gewählt, zeigt der Tab seinen Titel und die Zahl der "Antworten in diesem Kurs". Mit "Vorschau" sehen Sie das Formular so, wie Teilnehmende es ausfüllen. Mit dem Button "Lernressource bearbeiten" öffnen Sie die Lernressource "Formular" und gestalten das Formular im Formulareditor. Den Button sehen Besitzer:innen des Formulars, Lernressourcenverwalter:innen und Administrator:innen. Mit "Ersetzen" wählen Sie ein anderes Formular, über den Pfeil daneben importieren Sie eines mit "Import".
+Ist ein Formular gewählt, zeigt der Tab seinen Titel und die Zahl der "Antworten in diesem Kurs". Daran sehen Sie, ob das Formular in diesem Kurs schon benutzt wird. Mit "Vorschau" sehen Sie das Formular so, wie Teilnehmende es ausfüllen. Mit dem Button "Lernressource bearbeiten" öffnen Sie die Lernressource "Formular" und gestalten das Formular im Formulareditor. Den Button sehen Besitzer:innen des Formulars, Lernressourcenverwalter:innen und Administrator:innen. Mit "Ersetzen" wählen Sie ein anderes Formular, über den Pfeil daneben importieren Sie eines mit "Import".
 
-![Markiert sind Mehrfaches Ausfüllen des Formulars, Relatives Datum, Teilnahme bis und E-Mail Bestätigung, darüber das zugeordnete Formular mit Vorschau, Ersetzen und Lernressource bearbeiten](assets/course_element_form_tab_form_v2_de.png){ class="shadow lightbox" title="Tab Formular im Kurseditor · 2026.11.03" }
+![Markiert sind Mehrfaches Ausfüllen des Formulars, Relatives Datum, Teilnahme bis und E-Mail-Bestätigung, darüber das zugeordnete Formular mit Vorschau, Ersetzen und Lernressource bearbeiten](assets/course_element_form_tab_form_v2_de.png){ class="shadow lightbox" title="Tab Formular im Kurseditor · 2026.11.03" }
+
+!!! warning "Achtung"
+
+    Sobald mindestens eine Person das Formular im Kurs geöffnet hat, lässt es sich nicht mehr ersetzen. Der Tab bietet dann nur noch "Vorschau" und "Lernressource bearbeiten" an, und im Formulareditor ändern Sie nur noch Texte. Öffnet jemand das Formular, während Sie den Tab bearbeiten, meldet OpenOlat beim Ersetzen "Das Formular kann nicht mehr geändert werden." Brauchen Sie ein anderes Formular, legen Sie einen neuen Kursbaustein "Formular" an und binden das gewünschte Formular dort ein. Löschen Besitzer:innen in der Ansicht ausserhalb des Kurseditors mit "Alle Daten zurücksetzen" alle Formulareinträge, lässt sich das Formular wieder ersetzen, bis es erneut jemand öffnet.
 
 #### Mehrfaches Ausfüllen des Formulars {: #multiple_execution}
 
@@ -70,23 +70,19 @@ Unter "Teilnahme bis ..." legen Sie fest, bis wann Teilnehmende das Formular aus
 
 Unter "E-Mail-Bestätigung" wählen Sie, wer nach einer Abgabe eine Bestätigung per E-Mail erhält: "Besitzer:innen", "Betreuer:innen", "Teilnehmer:innen" und "Externe E-Mail-Adressen". Teilnehmende erhalten ihr ausgefülltes Formular als PDF im Anhang, die übrigen Empfänger:innen nach jeder Abgabe das jeweils ausgefüllte Formular, ebenfalls als PDF.
 
-!!! warning "Achtung"
-
-    Sobald mindestens eine teilnehmende Person das Formular angesehen hat, lässt es sich nicht mehr ersetzen und nur noch eingeschränkt bearbeiten.
-
 ## Ansicht: Besitzer:in und Betreuer:in
 
-Ausserhalb des Kurseditors sehen Besitzer:innen und Betreuer:innen im Kursbaustein eine Übersicht der Teilnehmenden mit ihrem Status, zum Beispiel "Nicht gestartet". Über die Filterfunktion kann auch eine bestimmte Personengruppe angezeigt werden, z.B. alle Personen, die das Formular noch nicht gestartet haben. Das eigentliche Formular sehen Besitzer:innen und Betreuer:innen hier aber nicht.
+Ausserhalb des Kurseditors sehen Besitzer:innen und Betreuer:innen im Kursbaustein eine Übersicht der Teilnehmenden mit ihrem Status, zum Beispiel "Nicht gestartet". Mit den Filtern zeigen Sie eine bestimmte Gruppe, zum Beispiel alle Personen, die das Formular noch nicht gestartet haben. Ein Klick auf eine Person zeigt ihr ausgefülltes Formular.
 
-Über den Button "Daten exportieren" oben rechts können die ausgefüllten Formulare exportiert werden. Der Export erzeugt ein Archiv mit einer Excel-Datei mit allen Formulardaten sowie je abgegebenem Formular einer PDF-Datei. Hat eine Person das Formular mehrfach ausgefüllt, erscheint jede Abgabe als separater Eintrag mit einer eigenen PDF-Datei. Markiert man einzelne Personen in der Tabelle, erscheint zusätzlich ein Button "Daten exportieren", der nur die Formulare der ausgewählten Personen berücksichtigt. Für eine einzelne Person steht im Mehr-Menü am Ende der Zeile die Aktion "Formular als PDF" zur Verfügung. [:octicons-tag-16:{ title="ab Release 20.2.1 (OO-9048)" }](https://track.frentix.com/issue/OO-9048){:target="_blank"}
+Mit dem Button "Daten exportieren" oben rechts exportieren Sie die ausgefüllten Formulare. Der Export erzeugt ein Archiv mit einer Excel-Datei mit allen Formulardaten sowie je abgegebenem Formular einer PDF-Datei. Hat eine Person das Formular mehrfach ausgefüllt, erscheint jede Abgabe als separater Eintrag mit einer eigenen PDF-Datei. Markieren Sie einzelne Personen in der Tabelle, erscheint zusätzlich ein Button "Daten exportieren", der nur die Formulare der markierten Personen exportiert. Für eine einzelne Person steht im Mehr-Menü am Ende der Zeile die Aktion "Formular als PDF" bereit. [:octicons-tag-16:{ title="ab Release 20.2.1 (OO-9048)" }](https://track.frentix.com/issue/OO-9048){:target="_blank"}
 
-Über das Mehr-Menü am Ende einer Zeile kann ein bereits abgegebenes Formular ausserdem mit "Wieder öffnen" erneut zur Bearbeitung freigegeben oder mit "Daten zurücksetzen" für diese Person gelöscht werden. Besitzer:innen können über das Mehr-Menü oben rechts mit "Alle Daten zurücksetzen" sämtliche Formulareinträge auf einmal löschen.
-
-"Daten zurücksetzen" löscht nur die Formulardaten der Person, nicht ihre Kursmitgliedschaft. Die Person bleibt daher weiterhin in der Übersicht sichtbar, mit dem Status "Nicht gestartet". Soll eine Person gar nicht mehr in der Liste erscheinen, muss sie in der [Mitgliederverwaltung](../learningresources/Members_management.de.md) des Kurses als Teilnehmer:in entfernt werden.
-
-Besitzer:innen verfügen zusätzlich noch über den Tab "Erinnerungen", wenn die Formularabgabe mit einer Deadline versehen ist. Hier können sie neue Erinnerungen erstellen und sehen welche [Erinnerungen](../learningresources/Course_Reminders.de.md) schon versandt wurden.
+Im Mehr-Menü am Ende einer Zeile geben Sie ein abgegebenes Formular mit "Wieder öffnen" erneut zur Bearbeitung frei oder löschen mit "Daten zurücksetzen" die Formulardaten dieser Person. Mit "Alle Daten zurücksetzen" im Mehr-Menü oben rechts löschen Besitzer:innen alle Formulareinträge auf einmal.
 
 ![Markiert sind Daten exportieren oben rechts, Daten exportieren für ausgewählte Personen und das Mehr-Menü einer Zeile mit Formular als PDF, Wieder öffnen und Daten zurücksetzen](assets/course_element_form_participant_list_v1_de.png){ class="shadow lightbox" title="Teilnehmerliste des Kursbausteins Formular · 2026.11.03" }
+
+"Daten zurücksetzen" löscht nur die Formulardaten der Person. Sie bleibt Mitglied des Kurses und erscheint weiter in der Übersicht, mit dem Status "Nicht gestartet". Damit eine Person aus der Liste verschwindet, entfernen Sie sie in der [Mitgliederverwaltung](../learningresources/Members_management.de.md) des Kurses als Teilnehmer:in.
+
+Hat die Formularabgabe einen Abgabetermin, haben Besitzer:innen zusätzlich den Tab "Erinnerungen". Dort erstellen sie neue Erinnerungen und sehen, welche [Erinnerungen](../learningresources/Course_Reminders.de.md) schon versandt wurden.
 
 ## Ansicht: Teilnehmende
 
@@ -94,21 +90,22 @@ Teilnehmende sehen das Formular direkt, wenn sie den Kursbaustein öffnen, und f
 
 ![Formular mit Auswahlfrage und Textfeld, darunter die Buttons Speichern und abschliessen und Zwischenspeichern: Teilnehmende füllen das Formular direkt im Kurs aus](assets/course_element_form_participant_view_v1_de.png){ class="shadow lightbox" title="Kursbaustein Formular in der Kursansicht · 2026.11.06" }
 
-Mit "Speichern und abschliessen" geben Teilnehmende das fertig ausgefüllte Formular ab. Danach können sie es nur noch ansehen, nicht mehr bearbeiten.
+Mit "Speichern und abschliessen" geben Teilnehmende das fertig ausgefüllte Formular ab. Danach können sie es nur noch ansehen.
 
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
 [Wissensüberprüfung >](Course_Elements/Assessment/index.de.md)<br>
-[Kursbaustein "Umfrage" >](../learningresources/Course_Element_Survey.de.md)<br>
 [Erinnerungen >](../learningresources/Course_Reminders.de.md)<br>
 [Wie erstelle ich eine Formular-Lernressource? >](../../manual_how-to/create_a_form/create_a_form.de.md)<br>
 [Lernpfadkurs - Kurseditor >](../learningresources/Learning_path_course_Course_editor.de.md)<br>
 [Der Formulareditor >](Form_Editor/index.de.md)<br>
+[Kursbausteine im Kurseditor >](General_Configuration_of_Course_Elements.de.md)<br>
 [Autorenbereich - Übersicht >](../area_modules/Authoring/index.de.md)<br>
 [Mitgliederverwaltung >](../learningresources/Members_management.de.md)
 
 **Weiterführend**<br>
+[Kursbaustein "Umfrage" >](../learningresources/Course_Element_Survey.de.md)<br>
 [Formulare in Kursen >](../learningresources/Forms_in_Courses.de.md)<br>
 [Kurs-Administration: Archivierung & Reports >](Course_Archiving/index.de.md)
 

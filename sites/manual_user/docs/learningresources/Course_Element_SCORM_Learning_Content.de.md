@@ -46,17 +46,20 @@ Als Besitzer:in des Kurses erstellen und bearbeiten Sie den Kursbaustein "SCORM 
 
 Im Tab "Lerninhalt" wählen Sie das SCORM-Paket aus und bestimmen, wie es sich den Teilnehmenden zeigt und ob seine Resultate in die Bewertung einfliessen. Der Tab gliedert sich in die Bereiche "SCORM", "Einstellungen" und "Konfiguration Bewertung".
 
-Sind für den Kursbaustein bereits Bewertungen vorhanden, zeigt OpenOlat die Einstellungen unter "Konfiguration Bewertung" schreibgeschützt an, die das Bewertungsergebnis verändern. Bearbeitbar bleiben "Reduzieren von Punkten bei erneutem Versuch verhindern", "Lösungsversuche nur zählen, wenn Punkte übertragen werden" und "Maximale Anzahl Lösungsversuche" sowie die Bereiche "SCORM" und "Einstellungen". Mit "Bearbeitungsmodus aktivieren" machen Sie die übrigen Einstellungen wieder bearbeitbar, siehe [Schreibschutz der Bewertungskonfiguration](Course_Elements/index.de.md#assessment_config_read_only). [:octicons-tag-16:{ title="ab Release 21.1 (OO-9647)" }](https://track.frentix.com/issue/OO-9647)
+![Bereich "SCORM" mit dem eingebundenen Paket, der Angabe "Erreichbare Punkte" und den Buttons "Vorschau" und "Ersetzen", darunter die Bereiche "Einstellungen" und "Konfiguration Bewertung"](assets/course_element_scorm_tab_learning_content_v4_de.png){ class="shadow lightbox" title="Kurseditor, SCORM 1.2, Tab Lerninhalt · 2026.12.17" }
 
-![Feld SCORM mit dem gewählten Paket und Button Ersetzen, darunter die Bereiche Einstellungen und Konfiguration Bewertung mit allen Feldern](assets/course_element_scorm_tab_learning_content_v3_de.png){ class="shadow lightbox" title="Tab Lerninhalt im Kurseditor · 2026.10.08" }
+Sind für den Kursbaustein bereits Bewertungen vorhanden, zeigt OpenOlat die Einstellungen unter "Konfiguration Bewertung" schreibgeschützt an, die das Bewertungsergebnis verändern. Bearbeitbar bleiben "Reduzieren von Punkten bei erneutem Versuch verhindern", "Lösungsversuche nur zählen, wenn Punkte übertragen werden" und "Maximale Anzahl Lösungsversuche" sowie die Bereiche "SCORM" und "Einstellungen". Mit "Bearbeitungsmodus aktivieren" machen Sie die übrigen Einstellungen wieder bearbeitbar, siehe [Schreibschutz der Bewertungskonfiguration](Course_Elements/index.de.md#assessment_config_read_only). [:octicons-tag-16:{ title="ab Release 21.1 (OO-9647)" }](https://track.frentix.com/issue/OO-9647)
 
 #### SCORM {: #scorm }
 
-Wählen oder importieren Sie einen SCORM-Inhalt. Klicken Sie auf "Auswählen oder importieren", um ein neues SCORM-Paket hochzuladen, oder wählen Sie ein bestehendes SCORM-Paket aus, zum Beispiel unter "Meine SCORM-Pakete". SCORM-Pakete importieren Sie nicht nur im Kurseditor, sondern auch im Autorenbereich. Wenn Sie noch kein SCORM-Paket (eine ZIP-Datei) ausgewählt haben, erscheint beim Feld "SCORM" die Meldung "Kein SCORM 1.2 ausgewählt".<br>
-Wenn Sie schon einen SCORM-Lerninhalt hinzugefügt haben, erscheint dessen Name als Link. Ein Klick auf den Link öffnet die Vorschau. Um die Zuordnung eines SCORM-Lerninhaltes nachträglich zu ändern, klicken Sie im Tab "Lerninhalt" auf "Ersetzen" und wählen anschliessend ein anderes SCORM-Paket aus.
+Solange Sie kein SCORM-Paket ausgewählt haben, zeigt der Bereich "SCORM" den Hinweis "Noch kein SCORM-Paket ausgewählt" und bietet zwei Wege an:<br>
+**Auswählen:** Sie verbinden den Kursbaustein mit einem SCORM-Paket, das bereits als Lernressource besteht.<br>
+**Import:** Sie laden ein neues SCORM-Paket als ZIP-Datei direkt im Kursbaustein hoch. OpenOlat legt daraus eine neue Lernressource "SCORM 1.2" an.<br>
+Mit "Auswählen" öffnet sich der Dialog "SCORM-Paket auswählen". Er zeigt zuerst die Ansicht "Meine SCORM-Pakete" mit allen SCORM-Paketen, deren Besitzer:in Sie sind. Klicken Sie auf die Zeile eines SCORM-Pakets und dann auf "Auswählen", um das Paket dem Kursbaustein zuzuordnen. Welche SCORM-Pakete die übrigen Ansichten zeigen und was der Tipp im Dialog bedeutet, steht unter [Lernressource auswählen](General_Configuration_of_Course_Elements.de.md#select_learning_resource).<br>
+Ist ein SCORM-Paket ausgewählt, zeigt der Bereich seinen Titel. Haben Sie unter "Konfiguration Bewertung" [Maximal erreichbare Punkte](#maximum_score) eingetragen, steht dieser Wert unter "Erreichbare Punkte". "Vorschau" öffnet das Paket so, wie Teilnehmende es sehen. Mit "Ersetzen" wählen Sie ein anderes SCORM-Paket aus, über den Pfeil daneben laden Sie eines mit "Import" hoch.
 
 !!! note "Importieren"
-    Wie Sie Lernressourcen im Autorenbereich importieren, beschreibt der Abschnitt [Aktionen im Autorenbereich > Importieren](../area_modules/authoring_new_course.de.md#lernressourcen-importieren).
+    SCORM-Pakete importieren Sie auch im Autorenbereich, siehe [Aktionen im Autorenbereich > Importieren](../area_modules/authoring_new_course.de.md#lernressourcen-importieren).
 
 #### Modul anzeigen {: #display_module }
 
@@ -71,8 +74,7 @@ OpenOlat blendet beim Öffnen des Kursbausteins die Hauptnavigation aus und zeig
 \- Geeignet für Module mit einem einzigen "Sharable Content Object"<br>
 **Modul im Vollbildmodus anzeigen, ohne "Zurück"-Link:** <br>
 \- Das Modul nimmt den gesamten Platz ein.<br>
-\- Alle Navigationselemente werden ausgeblendet.<br>
-\- Der "Zurück"-Link zum Kurs steht nicht zur Verfügung.<br>
+\- Alle Navigationselemente werden ausgeblendet, auch der "Zurück"-Link zum Kurs.<br>
 \- Geeignet für Module mit einem einzigen "Sharable Content Object" und eigener Navigation.<br>
 Bei den beiden Vollbild-Varianten blendet OpenOlat die Felder "Modul-Menü anzeigen" und "Modul-Navigationsbuttons anzeigen" aus.
 
@@ -227,6 +229,7 @@ Ist in den Kurseinstellungen die Vergabe von Badges aktiviert, zeigt der Kursedi
 [Kursbaustein "Test" >](Course_Element_Test/index.de.md)<br>
 [Bewertung von Kursbausteinen >](Assessment_of_course_modules.de.md)<br>
 [Kursbausteine im Überblick >](Course_Elements/index.de.md)<br>
+[Kursbausteine im Kurseditor >](General_Configuration_of_Course_Elements.de.md)<br>
 [Autorenbereich - Kurse und Lernressourcen erstellen >](../area_modules/authoring_new_course.de.md)<br>
 [Inhaltsdomäne >](../basic_concepts/Content_Domain.de.md)<br>
 [SCORM 1.2: Administration >](SCORM_Administration.de.md)

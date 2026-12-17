@@ -13,7 +13,7 @@ Specialty / Note |
 
 
 
-With the course element "Blog" you keep the participants of your course up to date on current topics, similar to a podcast. In addition to text, entries (blog posts) contain images or videos, and files can be attached to comments.
+With the course element "Blog" you keep the participants of your course up to date on current topics. In addition to text, entries (blog posts) contain images or videos, and files can be attached to comments.
 
 As an owner or coach of a course, you can, for example, keep a blog on the topic of the course and inform the participants about new aspects.
 
@@ -27,7 +27,9 @@ A course element "Blog" always shows a blog learning resource. After inserting t
 * **Import:** You import a blog that is available as an export file from OpenOlat.
 * **Embed via URL:** You embed an external blog via the address of its feed, for example an RSS feed.
 
-![The four buttons Select, Create, Import and Embed via URL show the ways to assign a blog to the course element](assets/course_element_blog_content_v2_en.png){ class="shadow lightbox" title="Tab Blog learning content in the course editor · 2026.11.03" }
+![Tab Blog learning content without a selected blog: under "No blog selected yet", the four ways Select, Create, Import and Embed via URL are available directly as buttons](assets/course_element_blog_content_v3_en.png){ class="shadow lightbox" title="Tab Blog learning content in the course editor · 2026.12.17" }
+
+With "Select", the dialog "Select blog" opens. It first shows the view "My blogs" with all blogs you own. Click the row of a blog and then "Select" to assign the blog to the course element. Which blogs the other views show and what the tip in the dialog means is described under [Selecting a learning resource](General_Configuration_of_Course_Elements.md#select_learning_resource).
 
 You define who moderates the blog and who creates entries in the same tab in the section "User rights". This way you use the blog to inform the participants, or you open it as a shared blog in which the participants write themselves. For a new course element the coaches moderate, and coaches as well as participants create entries. You can find more about this under [Configure a blog in the course element](../learningresources/Blog_Configuration.md#blog_configuration_permissions). [:octicons-tag-16:{ title="from Release 15.0 (OO-4417)" }](https://track.frentix.com/issue/OO-4417)
 
@@ -43,6 +45,7 @@ You define who moderates the blog and who creates entries in the same tab in the
 ## Further information {: #further_information}
 
 [Knowledge transfer >](Course_Elements/Knowledge_Transfer/index.md)<br>
+[Course elements in the Course editor >](General_Configuration_of_Course_Elements.md)<br>
 [Create a blog >](../learningresources/Blog_Create.md)<br>
 [How do I create a blog? >](../../manual_how-to/blog/blog.md)<br>
 [Configure a blog in the course element >](../learningresources/Blog_Configuration.md)<br>

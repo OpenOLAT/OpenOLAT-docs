@@ -7,52 +7,54 @@ Name | Video
 Icon | :o_icon_o_icon_video:
 Available since | Release 10.5 (OO-725)
 Functional group | [Knowledge transfer](Course_Elements/Knowledge_Transfer/index.md)
-Purpose | Display of mp4 files, including the additions in OpenOlat (quizzes, comments, segments, annotations, chapters, posters, subtitles)
+Purpose | Display of a video with the additions from OpenOlat (quiz, comments, segments, annotations, chapters, start image, subtitles)
 Assessable | no
 Specialty / Note | 
 
-Use the course element "Video" to embed a video in MPEG-4 format (.mp4) into your course. The video must be created externally and be available as a file or via URL as a learning resource "Video" in OpenOlat.
+With the course element "Video" you embed a video in your course. You create the video outside of OpenOlat. In OpenOlat, it exists as a learning resource "Video": as an uploaded file in MPEG-4 format (.mp4) or as a reference to a video on the internet.
 
-One video per course element is linked. Depending on the configuration, the video can also be annotated and evaluated and thus optimally integrated into the teaching-learning process of a course.
+Each course element shows exactly one video. Depending on the configuration, participants comment on and rate the video. In an interactive video, they answer quiz questions, for example.
 
-If it is an interactive video, further actions such as answering quiz questions or calling up links are also possible.
-
-For information on post-processing the video with OpenOlat quizzes and skip marks, see the "[Learning resource: Video](../learningresources/Learning_resource_Video.md)" chapter.
+How you add a start image (poster), chapters or quiz questions to the video in the learning resource is described on the page [Learning resource: Video](Learning_resource_Video.md).
 
 ## Assign new video [:octicons-tag-16:{ title="from Release 10.5 (OO-725)" }](https://track.frentix.com/issue/OO-725){:target="_blank"}
 
-Go to the course editor and add the course element "Video" to your course. You open the course editor under:<br>
+Add the course element "Video" to your course in the course editor. You open the course editor under:<br>
 `Course > Administration > Course editor`
 
-If you have not yet assigned a video, the message "No video selected" appears at the title "Selected video". Click on "Select or import video" in the "Video" tab to assign a video to your course element.
+As long as you have not selected a video, the "Learning content" tab shows the note "No video selected yet" and offers three ways:
 
-A new menu appears. Under "All entries" you can see all videos of the system that you can embed. Under "My entries" you can see the video learning resources you are an owner of. Select the video you want. A search is also possible.
+* **Select**: You connect the course element with a video that already exists as a learning resource.
+* **Import**: You upload a video file. OpenOlat creates a new learning resource "Video" from it.
+* **Embed via URL**: You embed a video by its address on the internet, for example from YouTube. This also creates a new learning resource "Video".
 
-Click "Import" or "Import URL" to upload or link to a *new* video. Alternatively, you can create a new video learning resource in the [Authoring Area](../area_modules/Authoring/index.md).
+![Tab "Learning content" without a video: below "No video selected yet" are the buttons "Select", "Import" and "Embed via URL", with which you assign a video to the course element](assets/course_element_video_tab_learning_content_v1_en.png){ class="shadow lightbox" title="Course editor, video, tab Learning content without video · 2026.12.17" }
 
-## Configure added video
+With "Select", the dialog "Select video" opens. It first shows the view "My videos" with all videos you own. Click the row of a video and then "Select" to assign the video to the course element. Which videos the other views show and what the tip in the dialog means is described under [Selecting a learning resource](General_Configuration_of_Course_Elements.md#select_learning_resource).
 
-Once you add a video, its name appears as a link. Follow the link to get to the preview of the video.
+You can also create a learning resource "Video" in the [Authoring](../area_modules/Authoring/index.md) area and then select it here.
 
-Under "Display video elements", annotations, segments, quizzes and comments, if added in the learning resource video, can also be activated.
+## Configure added video {: #configure_video}
 
-Once you have selected or imported a video, the section "Options" appears in the "Video" tab. Here you can define:
+Once a video is selected, the "Learning content" tab shows its title and the number of "Terms" and "Segments". Segments are marked sections of the video, terms are the labels you assign to the segments. You create both in the video editor of the learning resource. With "Preview", the window "Preview video" opens, in which you play the video. With the button "Edit learning resource" you open the learning resource "Video". There you open the video editor under `Administration > Video editor` and add segments or quiz questions, for example. Owners of the video, learning resource managers and administrators see the button.
 
-* Whether viewers may comment on and/or rate the video
-* whether the video should be started automatically or not
-* whether to restrict fast forward or not
-* whether to display the video title from the learning resource
-* whether to display a description of the video. You can either use the description from the info of the learning resource video, add a new description or omit it completely.
+With "Replace" you select a different video. Via the arrow next to it, you import one with "Import" or embed one with "Embed via URL". Before OpenOlat replaces the previous video, you confirm the change in the dialog "Replace video".
 
-If the title and description are enabled, they will be displayed below the video.
+Under "Display video elements" you choose which elements of the learning resource the video shows in the course: "Annotations", "Segments", "Comments" and "Quiz".
 
-To change the assignment of a video afterwards and select a different video, click on "Replace video" in the "Video" tab and then select a different video.
+In the section "Options" you define how participants use the video:
+
+* "Video comments" and "Video rating": Participants comment on the video and rate it with stars.
+* "Video autoplay": The video starts as soon as participants open the course element.
+* "Restrict fast forwarding on first watch": Participants fast forward only up to the point they have already watched.
+* "Show video title": The title of the learning resource appears below the video.
+* "Show video description": Below the video, OpenOlat shows "None", the "Description from info page" of the learning resource, or a "Custom description" that you enter here.
+
+If participants have already worked on the video in a [video task](Course_Element_Video_Task.md), the tab shows the note "The learning resource is already used for the assessment. Editing is limited." In the video editor, you then edit the segments only to a limited extent.
 
 !!! tip "Tip"
 
-    In learning path courses, the tab "Learning path" can also be used to define as a completion criterion whether learners have to finish watching the video (95%) for the course element to be considered completed.
-
-In addition, all videos that are created in OpenOlat as learning resources and included in the course can be further configured. For example, a start image (poster) can be defined, chapter marks can be set or quiz questions can be added. The individual possibilities are explained in the chapter "[Learning resource: Video](Learning_resource_Video.md)".
+    In [learning path courses](Learning_path_course/index.md), select the completion criterion "Video watched to the end (95%)" in the "Learning path" tab. The course element is then considered completed as soon as participants have watched 95% of the video.
 
 ## Type of integration in the course
 
@@ -67,13 +69,17 @@ A video that you embed with the course element "Video" enables, in contrast to a
 
 ## Further information {: #further_information}
 
+**Mentioned on this page**<br>
 [Knowledge transfer >](Course_Elements/Knowledge_Transfer/index.md)<br>
-[Learning resource: Video >](../learningresources/Learning_resource_Video.md)<br>
+[Learning resource: Video >](Learning_resource_Video.md)<br>
 [Authoring - Overview >](../area_modules/Authoring/index.md)<br>
+[Course elements in the Course editor >](General_Configuration_of_Course_Elements.md)<br>
+[Course Element "Video task" >](Course_Element_Video_Task.md)<br>
 [Videos in course element "HTML page" >](../basic_concepts/Video_in_HTML_Pages.md)<br>
-[Learning path course - Overview >](Learning_path_course/index.md)<br>
+[Learning path course - Overview >](Learning_path_course/index.md)
+
+**Further reading**<br>
 [Course elements at a glance >](Course_Elements/index.md)<br>
-[Course Element "Video task" >](../learningresources/Course_Element_Video_Task.md)<br>
 [Video Collection >](../area_modules/Video_Collection.md)
 
 [To the top of the page ^](#course_element_video)

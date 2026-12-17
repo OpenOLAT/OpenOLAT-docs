@@ -47,17 +47,20 @@ As an owner of the course, you create and edit the "SCORM 1.2" course element ju
 
 In the "Learning content" tab, you select the SCORM package and determine how it appears to participants and whether its results count towards the assessment. The tab is divided into the areas "SCORM", "Settings" and "Grading configuration".
 
-If assessments already exist for the course element, OpenOlat displays the settings under "Grading configuration" that change the assessment result as read-only. "Prevent the score from decreasing on subsequent attempts", "Count attempts only if score is transferred" and "Maximum number of attempts" remain editable, as do the areas "SCORM" and "Settings". With "Enable edit mode" you make the other settings editable again, see [Read-only assessment configuration](Course_Elements/index.md#assessment_config_read_only). [:octicons-tag-16:{ title="from Release 21.1 (OO-9647)" }](https://track.frentix.com/issue/OO-9647)
+![Area "SCORM" with the embedded package, the value "Achievable score" and the buttons "Preview" and "Replace", below it the areas "Settings" and "Grading configuration"](assets/course_element_scorm_tab_learning_content_v4_en.png){ class="shadow lightbox" title="Course editor, SCORM 1.2, tab Learning content · 2026.12.17" }
 
-![Field SCORM with the selected package and button Replace, below it the areas Settings and Grading configuration with all fields](assets/course_element_scorm_tab_learning_content_v3_en.png){ class="shadow lightbox" title="Tab Learning content in the course editor · 2026.10.08" }
+If assessments already exist for the course element, OpenOlat displays the settings under "Grading configuration" that change the assessment result as read-only. "Prevent the score from decreasing on subsequent attempts", "Count attempts only if score is transferred" and "Maximum number of attempts" remain editable, as do the areas "SCORM" and "Settings". With "Enable edit mode" you make the other settings editable again, see [Read-only assessment configuration](Course_Elements/index.md#assessment_config_read_only). [:octicons-tag-16:{ title="from Release 21.1 (OO-9647)" }](https://track.frentix.com/issue/OO-9647)
 
 #### SCORM {: #scorm }
 
-Select or import SCORM content. Click "Select or import" to upload a new SCORM package, or select an existing SCORM package, for example under "My SCORM packages". You import SCORM packages not only in the course editor but also in the authoring area. If you haven't yet selected a SCORM package (a ZIP file), the message "No SCORM 1.2 selected" will appear next to the field "SCORM".<br>
-If you have already added SCORM learning content, its name will appear as a link. A click on the link opens the preview. To change the assigned SCORM learning content later, click "Replace" in the "Learning content" tab and then select a different SCORM package.
+As long as you have not selected a SCORM package, the area "SCORM" shows the note "No SCORM package selected yet" and offers two ways:<br>
+**Select:** You connect the course element with a SCORM package that already exists as a learning resource.<br>
+**Import:** You upload a new SCORM package as a ZIP file directly in the course element. OpenOlat creates a new learning resource "SCORM 1.2" from it.<br>
+With "Select", the dialog "Select SCORM package" opens. It first shows the view "My SCORM packages" with all SCORM packages you own. Click the row of a SCORM package and then "Select" to assign the package to the course element. Which SCORM packages the other views show and what the tip in the dialog means is described under [Selecting a learning resource](General_Configuration_of_Course_Elements.md#select_learning_resource).<br>
+Once a SCORM package is selected, the area shows its title. If you have entered a [Maximum score](#maximum_score) under "Grading configuration", this value appears under "Achievable score". "Preview" opens the package as participants see it. With "Replace" you select a different SCORM package; via the arrow next to it, you upload one with "Import".
 
 !!! note "Import"
-    How to import learning resources in the authoring area is described in the section [Actions in Authoring > Import](../area_modules/authoring_new_course.md#import-learning-resources).
+    You can also import SCORM packages in the authoring area, see [Actions in Authoring > Import](../area_modules/authoring_new_course.md#import-learning-resources).
 
 #### Display module {: #display_module }
 
@@ -72,8 +75,7 @@ OpenOlat hides the main navigation when the course element opens and shows the S
 \- Suitable for modules with a single "Sharable Content Object"<br>
 **Show module in full screen mode, without "Back" link:** <br>
 \- The module takes up the entire space.<br>
-\- All navigation elements are hidden.<br>
-\- The "Back" link to the course is not available.<br>
+\- All navigation elements are hidden, including the "Back" link to the course.<br>
 \- Suitable for modules with a single "Sharable Content Object" and their own navigation.<br>
 With the two full screen variants, OpenOlat hides the fields "Show module menu" and "Show module navigation buttons".
 
@@ -228,6 +230,7 @@ If the awarding of badges is enabled in the course settings, the course editor s
 [Course Element "Test" >](Course_Element_Test/index.md)<br>
 [Assessment of course modules >](Assessment_of_course_modules.md)<br>
 [Course elements at a glance >](Course_Elements/index.md)<br>
+[Course elements in the Course editor >](General_Configuration_of_Course_Elements.md)<br>
 [Authoring - Create courses and learning resources >](../area_modules/authoring_new_course.md)<br>
 [Content domain >](../basic_concepts/Content_Domain.md)<br>
 [SCORM 1.2: Administration >](SCORM_Administration.md)

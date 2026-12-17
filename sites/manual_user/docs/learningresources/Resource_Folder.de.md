@@ -15,26 +15,24 @@ Im Kurs | `Kurs > Administration > Einstellungen > Optionen`, ein Ressourcenordn
 
 Ein Ressourcenordner kommt über die Kurseinstellungen in den Kurs. Seine Dateien, zum Beispiel Inhalte, Informationen und Grafiken, zeigen Sie danach in Kursbausteinen wie "Ordner" oder "HTML-Seite".
 
-Als Kursbesitzer:in verbinden Sie den Ressourcenordner in den Kurseinstellungen mit dem Kurs: Klicken Sie unter `Kurs > Administration > Einstellungen > Optionen` auf "Auswechseln" und wählen Sie den gewünschten Ressourcenordner aus oder erstellen Sie einen neuen. Danach steht sein Titel unter "Gewählter Ressourcenordner", und mit "Speichern" übernehmen Sie die Wahl. Pro Kurs kann nur ein Ressourcenordner verknüpft werden.
+Als Kursbesitzer:in verbinden Sie den Ressourcenordner in den Kurseinstellungen mit dem Kurs: Klicken Sie unter `Kurs > Administration > Einstellungen > Optionen` auf "Ressourcenordner auswählen". Es öffnet sich der Dialog "Ressourcenordner auswählen". Er zeigt zuerst die Ansicht "Meine Ressourcenordner" mit allen Ressourcenordnern, deren Besitzer:in Sie sind. Klicken Sie auf die Zeile eines Ressourcenordners und dann auf "Auswählen". Welche Ressourcenordner die übrigen Ansichten zeigen und was der Tipp im Dialog bedeutet, steht unter [Lernressource auswählen](General_Configuration_of_Course_Elements.de.md#select_learning_resource). Danach steht der Titel des Ressourcenordners unter "Gewählter Ressourcenordner", und mit "Speichern" übernehmen Sie die Wahl. Pro Kurs verknüpfen Sie einen Ressourcenordner.
 
-Mit dem Häkchen "Schreibgeschützt" legen Sie fest, ob die Dateien des Ressourcenordners im Kurs nur gelesen oder auch geändert werden können.
+Mit dem Häkchen "Schreibgeschützt" legen Sie fest, ob die Dateien des Ressourcenordners im Kurs nur gelesen oder auch geändert werden können. Sobald Sie einen Ressourcenordner wählen, ist das Häkchen gesetzt. Das Häkchen entfernen Personen, die den Ressourcenordner verwalten: seine Besitzer:innen, Lernressourcenverwalter:innen und Administrator:innen.
 
-![Kurseinstellungen, Tab "Optionen": "Gewählter Ressourcenordner" mit dem Häkchen "Schreibgeschützt" und den Buttons "Auswahl löschen" und "Auswechseln"](assets/resource_folder_select_v2_de.png){ class="shadow lightbox" title="Tab Optionen in den Kurseinstellungen · 2026.11.18" }
+![Kurseinstellungen, Tab "Optionen": Der gewählte Ressourcenordner steht unter "Gewählter Ressourcenordner", mit "Schreibgeschützt" legen Sie fest, ob die Dateien im Kurs nur lesbar sind](assets/resource_folder_select_v3_de.png){ class="shadow lightbox" title="Tab Optionen in den Kurseinstellungen · 2026.12.17" }
 
-- **Schreibgeschützt**: Im Kurs lassen sich die Dateien des Ressourcenordners weder verändern noch löschen oder ergänzen. So ändert dieser Kurs nichts an den Dateien, die auch andere verknüpfte Kurse verwenden.
+- **Schreibgeschützt**: Im Kurs lesen Sie die Dateien des Ressourcenordners nur. So bleiben die Dateien für alle verknüpften Kurse gleich.
 - **Ohne Schreibschutz**: Kursbesitzer:innen ändern und löschen Dateien oder fügen neue hinzu, unter `Kurs > Administration > Dateien` im Ordner "_sharedfolder". Diese Anpassungen gelten direkt im Ressourcenordner und damit in allen verknüpften Kursen, auch wenn die betreffenden Personen keine Besitzer:innen des Ressourcenordners sind.
 
-Überlegen Sie daher sorgfältig, ob der Schreibschutz aufgehoben werden soll.
+Überlegen Sie daher sorgfältig, ob Sie den Schreibschutz aufheben.
 
-### Hier findet man die Dateien des Ressourcenordners
+### Dateien des Ressourcenordners im Kurs {: #files_in_course}
 
 Ist ein Ressourcenordner mit dem Kurs verbunden, erscheint er unter `Kurs > Administration > Dateien` als Ordner "_sharedfolder" mit allen Dateien des Ressourcenordners.
 
 ![Ordner "_sharedfolder" unter den Ablageorten, neben dem Ablageordner und den übrigen Ordnern des Kurses](assets/sharedfolder_20.png){ class="shadow lightbox" title="Seite Dateien eines Kurses" }
 
 ![Dateiliste im Ordner "_sharedfolder" mit den Dateien des Ressourcenordners](assets/sharedfolder_20_b.png){ class="shadow lightbox" title="Ordner _sharedfolder auf der Seite Dateien eines Kurses" }
-
-In der Standardeinstellung sind die Dateien des Ressourcenordners schreibgeschützt und können nicht verändert werden.
 
 ### Zugriff auf die Dateien
 
@@ -57,6 +55,7 @@ Mehr dazu auf der Seite [Zugangskonfiguration / Freigabe](../learningresources/A
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Kursbausteine im Kurseditor >](General_Configuration_of_Course_Elements.de.md)<br>
 [Kursbaustein "Ordner" >](Course_Element_Folder.de.md)<br>
 [Kursbaustein "Seite" >](Course_Element_Page.de.md)<br>
 [Persönliche Werkzeuge: Das Media Center >](../personal_menu/Media_Center.de.md)<br>

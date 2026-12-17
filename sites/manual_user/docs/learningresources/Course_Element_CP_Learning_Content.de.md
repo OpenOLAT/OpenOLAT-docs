@@ -19,16 +19,25 @@ Den Kursbaustein konfigurieren Sie im Kurseditor in den Tabs "Lerninhalt" und "A
 
 ## Tab Lerninhalt :octicons-tag-16:{ title="Neuauflage ab Release 16.2" } {: #tab_learning_content}
 
-Im Kurseditor erscheint der Kursbaustein "CP-Lerninhalt" als ein einziger Eintrag, auch wenn das CP aus vielen Seiten besteht. Seinen Inhalt, das Content Package, legen Sie im Tab "Lerninhalt" fest. Ein CP ist in OpenOlat eine eigene Lernressource, die Sie in mehreren Kursen verwenden können. Mit "CP-Lerninhalt wählen, erstellen oder importieren" wählen Sie ein CP aus, das als Lernressource schon besteht, erstellen ein neues oder laden eines aus einer Datei hoch. Ist ein CP eingebunden, öffnet ein Klick auf seinen Namen die Vorschau, und "CP-Lerninhalt auswechseln" ersetzt es durch ein anderes. Mit "Bearbeiten" ändern Sie den Inhalt des CP. Die Änderung gilt für die Lernressource und damit in allen Kursen, die sie einbinden. Den Button sehen Besitzer:innen des CP, Lernressourcenverwalter:innen und Administrator:innen.
+Im Kurseditor erscheint der Kursbaustein "CP-Lerninhalt" als ein einziger Eintrag, auch wenn das CP aus vielen Seiten besteht. Seinen Inhalt, das Content Package, legen Sie im Tab "Lerninhalt" fest. Ein CP ist in OpenOlat eine eigene Lernressource, die Sie in mehreren Kursen verwenden können. Solange kein CP eingebunden ist, zeigt der Tab den Hinweis "Noch kein CP-Lerninhalt ausgewählt" und bietet drei Wege an:
 
-![Gewählter CP-Lerninhalt mit den Buttons CP-Lerninhalt auswechseln und Bearbeiten, darunter die eingeschaltete Checkbox CP-Navigation im Kursmenü integrieren](assets/course_element_cp_learning_content_tab_content1_v2_de.png){ class="shadow lightbox" title="Tab Lerninhalt des Kursbausteins im Kurseditor · 2026.11.09" }
+* **Auswählen**: Sie verbinden den Kursbaustein mit einem CP, das bereits als Lernressource besteht.
+* **Erstellen**: Sie legen eine neue Lernressource "CP-Lerninhalt" an, die OpenOlat gleich mit dem Kursbaustein verbindet. Ihre Seiten erfassen Sie danach mit "Lernressource bearbeiten", siehe [CP-Lerninhalt erstellen](CP_Editor.de.md).
+* **Import**: Sie laden ein CP hoch, das als ZIP-Datei mit der Datei "imsmanifest.xml" vorliegt.
 
-Ein Content Package besteht meist aus mehreren Seiten. Ist die Option "CP-Navigation im Kursmenü integrieren" eingeschaltet, zeigt OpenOlat die Struktur dieser Seiten direkt im Kursmenü. Bei einem neuen Kursbaustein ist sie eingeschaltet.<br>
-Ohne diese Option sehen Teilnehmer:innen die Struktur nicht. Nach dem Öffnen des Kursbausteins blättern sie mit den Pfeilen rechts oben im Inhalt durch die Seiten des CP.
+Mit "Auswählen" öffnet sich der Dialog "CP-Lerninhalt auswählen". Er zeigt zuerst die Ansicht "Meine CP-Lerninhalte" mit allen CP, deren Besitzer:in Sie sind. Klicken Sie auf die Zeile eines CP und dann auf "Auswählen", um das CP dem Kursbaustein zuzuordnen. Welche CP die übrigen Ansichten zeigen und was der Tipp im Dialog bedeutet, steht unter [Lernressource auswählen](General_Configuration_of_Course_Elements.de.md#select_learning_resource).
+
+Ist ein CP eingebunden, zeigt der Tab seinen Titel. Mit "Vorschau" sehen Sie das CP mit den Einstellungen dieses Kursbausteins schon vor dem Publizieren des Kurses. Mit dem Button "Lernressource bearbeiten" öffnen Sie die Lernressource "CP-Lerninhalt" und ändern dort den Inhalt des CP. Die Änderung gilt für die Lernressource und damit in allen Kursen, die sie einbinden. Den Button sehen Besitzer:innen des CP, Lernressourcenverwalter:innen und Administrator:innen. Mit "Ersetzen" wählen Sie ein anderes CP aus. Über den Pfeil daneben legen Sie mit "Erstellen" ein neues an oder laden eines mit "Import" hoch.
+
+![Eingebundener CP-Lerninhalt mit den Buttons "Vorschau" und "Ersetzen" und dem Button "Lernressource bearbeiten", darunter die eingeschaltete Checkbox "CP-Navigation im Kursmenü integrieren"](assets/course_element_cp_learning_content_tab_content1_v3_de.png){ class="shadow lightbox" title="Kurseditor, CP-Lerninhalt, Tab Lerninhalt · 2026.12.17" }
+
+Ein Content Package besteht meist aus mehreren Seiten. Ist die Option "CP-Navigation im Kursmenü integrieren" eingeschaltet, zeigt OpenOlat die Struktur dieser Seiten direkt im Kursmenü. Bei einem neuen Kursbaustein ist sie eingeschaltet.
 
 ![CP-Seiten als eigene Einträge im Kursmenü, weil CP-Navigation integriert ist](assets/course_element_cp_learning_content_tab_content2_v1_de.png){ class="shadow lightbox" title="Kursmenü mit integrierter CP-Navigation" }
 
-![Pfeile zum Navigieren durch die CP-Seiten, ohne Struktur im Kursmenü](assets/course_element_cp_learning_content_tab_content3_v1_de.png){ class="shadow lightbox" title="Kursbaustein CP-Lerninhalt ohne CP-Navigation im Kursmenü" }
+Ist die Option ausgeschaltet, blättern Teilnehmer:innen nach dem Öffnen des Kursbausteins mit den Pfeilen rechts oben im Inhalt durch die Seiten des CP.
+
+![Pfeile rechts oben im Inhalt zum Blättern durch die CP-Seiten, die Option CP-Navigation im Kursmenü ist ausgeschaltet](assets/course_element_cp_learning_content_tab_content3_v1_de.png){ class="shadow lightbox" title="Kursbaustein CP-Lerninhalt mit ausgeschalteter CP-Navigation" }
 
 [Zum Seitenanfang ^](#CP_learning_content)
 
@@ -61,10 +70,11 @@ Darunter folgen dieselben Felder wie im Tab "Anzeige Inhalt" des Kursbausteins "
 [Wissensvermittlung >](Course_Elements/Knowledge_Transfer/index.de.md)<br>
 [Wie erstelle ich ein Content Package? (Schritt-für-Schritt-Anleitung) >](../../manual_how-to/content_package/content_package.de.md)<br>
 [Inhaltsdomäne >](../basic_concepts/Content_Domain.de.md)<br>
+[Kursbausteine im Kurseditor >](General_Configuration_of_Course_Elements.de.md)<br>
 [CP-Lerninhalt: Administration >](CP_Administration/index.de.md)<br>
 [Kursbaustein "HTML-Seite" >](Course_Element_HTML_Page.de.md)
 
 **Weiterführend**<br>
-[Erstellen und Bearbeiten eines Content Packages >](../learningresources/CP_Editor.de.md)
+[CP-Lerninhalt erstellen >](CP_Editor.de.md)
 
 [Zum Seitenanfang ^](#CP_learning_content)

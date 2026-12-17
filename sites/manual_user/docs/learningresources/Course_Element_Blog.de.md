@@ -13,7 +13,7 @@ Spezialität / Hinweis |
 
 
 
-Mit dem Kursbaustein "Blog" halten Sie die Teilnehmenden Ihres Kurses über aktuelle Themen auf dem Laufenden, ähnlich wie mit einem Podcast. Einträge (Blogbeiträge) enthalten neben Text auch Bilder oder Videos, und an Kommentare lassen sich Dateien anhängen.
+Mit dem Kursbaustein "Blog" halten Sie die Teilnehmenden Ihres Kurses über aktuelle Themen auf dem Laufenden. Einträge (Blogbeiträge) enthalten neben Text auch Bilder oder Videos, und an Kommentare lassen sich Dateien anhängen.
 
 Als Besitzer:in oder Betreuer:in eines Kurses führen Sie so zum Beispiel einen Blog zum Thema der Veranstaltung und informieren die Teilnehmenden über neue Aspekte.
 
@@ -28,9 +28,11 @@ Ein Kursbaustein "Blog" zeigt immer eine Blog-Lernressource an. Nach dem Einfüg
 * **Import:** Sie importieren einen Blog, der als Exportdatei aus OpenOlat vorliegt.
 * **Per URL einbinden:** Sie binden einen externen Blog über die Adresse seines Feeds ein, etwa eines RSS-Feeds.
 
-![Die vier Schaltflächen Auswählen, Erstellen, Import und Per URL einbinden zeigen die Wege, dem Kursbaustein einen Blog zuzuweisen](assets/course_element_blog_content_v2_de.png){ class="shadow lightbox" title="Tab Blog-Lerninhalt im Kurseditor · 2026.11.03" }
+![Tab Blog-Lerninhalt ohne gewählten Blog: Unter "Noch kein Blog ausgewählt" stehen die vier Wege Auswählen, Erstellen, Import und Per URL einbinden direkt als Buttons zur Wahl](assets/course_element_blog_content_v3_de.png){ class="shadow lightbox" title="Tab Blog-Lerninhalt im Kurseditor · 2026.12.17" }
 
-Wer im Blog moderiert und wer Einträge erstellt, legen Sie im selben Tab im Bereich "Berechtigungen" fest. So nutzen Sie den Blog, um die Teilnehmenden zu informieren, oder Sie öffnen ihn als gemeinsamen Blog, in dem die Teilnehmenden selbst schreiben. Bei einem neuen Kursbaustein moderieren die Betreuer:innen, und Betreuer:innen sowie Teilnehmer:innen erstellen Einträge. Mehr dazu finden Sie unter [Blog im Kursbaustein konfigurieren](../learningresources/Blog_Configuration.de.md#blog_configuration_permissions). [:octicons-tag-16:{ title="ab Release 15.0 (OO-4417)" }](https://track.frentix.com/issue/OO-4417)
+Mit "Auswählen" öffnet sich der Dialog "Blog auswählen". Er zeigt zuerst die Ansicht "Meine Blogs" mit allen Blogs, deren Besitzer:in Sie sind. Klicken Sie auf die Zeile eines Blogs und dann auf "Auswählen", um den Blog dem Kursbaustein zuzuordnen. Welche Blogs die übrigen Ansichten zeigen und was der Tipp im Dialog bedeutet, steht unter [Lernressource auswählen](General_Configuration_of_Course_Elements.de.md#select_learning_resource).
+
+Wer im Blog moderiert und wer Einträge erstellt, legen Sie im selben Tab im Bereich "Berechtigungen" fest. So nutzen Sie den Blog, um die Teilnehmenden zu informieren, oder Sie öffnen ihn als gemeinsamen Blog, in dem die Teilnehmenden selbst schreiben. Bei einem neuen Kursbaustein moderieren die Betreuer:innen, und Betreuer:innen sowie Teilnehmende erstellen Einträge. Mehr dazu finden Sie unter [Blog im Kursbaustein konfigurieren](../learningresources/Blog_Configuration.de.md#blog_configuration_permissions). [:octicons-tag-16:{ title="ab Release 15.0 (OO-4417)" }](https://track.frentix.com/issue/OO-4417)
 
 !!! tip "Tipp"
 
@@ -44,6 +46,7 @@ Wer im Blog moderiert und wer Einträge erstellt, legen Sie im selben Tab im Ber
 ## Weiterführende Informationen {: #further_information}
 
 [Wissensvermittlung >](Course_Elements/Knowledge_Transfer/index.de.md)<br>
+[Kursbausteine im Kurseditor >](General_Configuration_of_Course_Elements.de.md)<br>
 [Blog erstellen >](../learningresources/Blog_Create.de.md)<br>
 [Wie erstelle ich einen Blog? >](../../manual_how-to/blog/blog.de.md)<br>
 [Blog im Kursbaustein konfigurieren >](../learningresources/Blog_Configuration.de.md)<br>

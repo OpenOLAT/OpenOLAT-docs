@@ -1,4 +1,4 @@
-# Formular als Rubrik-Bewertung
+# Formular als Rubrik-Bewertung {: #forms_in_rubric_scoring}
 
 Wer Leistungen nach festen Kriterien bewerten will, etwa ein Referat nach Inhalt, Sprache und Form, verknüpft den Kursbaustein "Bewertung" mit einem Formular, das ein Element [Rubrik](../learningresources/Form_Element_Rubric.de.md) enthält. Die Betreuenden wählen dann je Kriterium eine Stufe, und OpenOlat kann aus der Rubrik die Punkte übernehmen. Die Bewertung wird so für alle Teilnehmenden nach denselben Massstäben nachvollziehbar.
 
@@ -11,7 +11,7 @@ Besitzer:innen des Kurses richten die Rubrik-Bewertung im Kurseditor ein. Bewert
 
 ## Im Kurseditor
 
-Fügen Sie im Kurseditor den [Kursbaustein "Bewertung"](../learningresources/Course_Element_Assessment.de.md) hinzu. Öffnen Sie den Tab "Bewertung" des Kursbausteins und schalten Sie "Rubrik-Bewertung" ein.
+Fügen Sie im Kurseditor den [Kursbaustein "Bewertung"](../learningresources/Course_Element_Assessment.de.md) hinzu. Öffnen Sie den Tab "Bewertung" des Kursbausteins und schalten Sie "Rubrik-Bewertung" ein: `Kurs > Administration > Kurseditor > Kursbaustein "Bewertung" > Tab "Bewertung"`.
 
 ![Schalter Rubrik-Bewertung eingeschaltet, darunter der Button Rubrik-Formular auswählen, solange noch kein Formular gewählt ist](assets/forms_in_rubric_scoring_assessment_tab_v1_de.png){ class="shadow lightbox" title="Tab Bewertung eines Kursbausteins Bewertung im Kurseditor · 2026.10.20" }
 
@@ -19,17 +19,15 @@ Klicken Sie danach auf "Rubrik-Formular auswählen". Im Dialog wählen Sie ein v
 
 ![Dialog Rubrik-Formular auswählen mit den eigenen Formularen im Tab Meine Einträge; der Haken in der Spalte Auswählen übernimmt ein Formular](assets/forms_in_rubric_scoring_select_form_v1_de.png){ class="shadow lightbox" title="Dialog Rubrik-Formular auswählen im Kurseditor · 2026.10.20" }
 
-Grundlage der Rubrik-Bewertung ist eine Lernressource Formular, der im [Formulareditor](Form_Editor/index.de.md) ein Element Rubrik hinzugefügt wurde.
-
 Der Dialog öffnet im Tab "Meine Einträge" mit den Formularen, deren Besitzer:in Sie sind. In den Tabs "Alle Einträge" und "Suchen" finden Sie weitere Formulare, die Sie einbinden dürfen. Mit einem Klick auf das Häkchen in der Spalte "Auswählen" übernehmen Sie ein Formular in den Kursbaustein.
 
 Gibt es noch kein passendes Formular, legen Sie mit "Erstellen" eine neue Lernressource Formular an oder laden mit "Datei importieren" ein vorhandenes Formular hoch. Das neue Formular erscheint danach ebenfalls in der Liste und lässt sich auswählen.
 
-Ein neu erstelltes Formular enthält noch kein Element Rubrik. Fügen Sie es im Kurseditor über "Bearbeiten" hinzu oder direkt in der Lernressource im [Formulareditor](Form_Editor/index.de.md).
+Grundlage der Rubrik-Bewertung ist eine Lernressource Formular mit einem Element Rubrik. Ein neu erstelltes Formular ist leer: Fügen Sie das Element Rubrik im Kurseditor über "Bearbeiten" hinzu oder direkt in der Lernressource im [Formulareditor](Form_Editor/index.de.md).
 
 Ein Formular, das Sie im Kurseditor erstellen, ist eine eigene Lernressource. Sie finden es im [Autorenbereich](../area_modules/Authoring/index.de.md) unter "Meine Einträge" und können es in weiteren Kursen einbinden.
 
-Ist ein Formular ausgewählt, zeigt der Tab seinen Titel und die Schaltflächen "Ersetzen" und "Bearbeiten". Mit "Bearbeiten" gestalten Sie das Formular; war es schon vorher passend eingerichtet, ist das nicht nötig. "Ersetzen" erscheint nur, solange in diesem Kursbaustein noch keine Rubrik-Bewertung begonnen wurde.
+Ist ein Formular ausgewählt, zeigt der Tab seinen Titel und die Schaltflächen "Ersetzen" und "Bearbeiten". Mit "Bearbeiten" gestalten Sie das Formular. "Ersetzen" erscheint, solange in diesem Kursbaustein noch niemand eine Rubrik-Bewertung geöffnet hat.
 
 ### Bewertungsrubrik Beispiel
 
@@ -87,5 +85,5 @@ Mit "Neue Massenbewertung starten" bewerten Sie mehrere Personen in einem Durchg
 [Formulare - Übersicht >](Form/index.de.md)<br>
 [Formulare in Kursen >](../learningresources/Forms_in_Courses.de.md)
 
-[Zum Seitenanfang ^](#formular-als-rubrik-bewertung)
+[Zum Seitenanfang ^](#forms_in_rubric_scoring)
 

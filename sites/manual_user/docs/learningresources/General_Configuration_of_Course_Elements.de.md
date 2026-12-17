@@ -134,6 +134,45 @@ Beim [Kursbaustein "Struktur"](Course_Element_Structure.de.md) hinterlegen Sie i
 
 Diese Einschränkungen gibt es nur in herkömmlichen Kursen. Brauchen Sie solche gezielten Freigaben, verwenden Sie einen herkömmlichen Kurs. In Lernpfadkursen steuern Sie die Freigabe im Tab "Lernpfad", den die Seite [Lernpfadkurs - Kurseditor](../learningresources/Learning_path_course_Course_editor.de.md) beschreibt.
 
+## Lernressource auswählen [:octicons-tag-16:{ title="ab Release 21.2.0 (OO-7574)" }](https://track.frentix.com/issue/OO-7574){:target="_blank"} {: #select_learning_resource}
+
+Viele Kursbausteine zeigen eine Lernressource, die Sie im [Autorenbereich](../area_modules/Authoring/index.de.md) verwalten, zum Beispiel ein Formular, einen Test oder ein Video. Im Dialog zum Auswählen finden Sie diese Lernressource und binden sie in den Kursbaustein ein. Sie öffnen den Dialog im Tab des Kursbausteins mit "Auswählen" oder, wenn schon eine Lernressource eingebunden ist, mit "Ersetzen". Sein Titel nennt den Typ der Lernressource, zum Beispiel "Formular auswählen".
+
+Klicken Sie in der Liste auf die Zeile der gewünschten Lernressource und dann auf "Auswählen". Mit "Abbrechen" schliessen Sie den Dialog. Eine neue Lernressource legen Sie direkt im Tab des Kursbausteins an: mit "Erstellen", "Import" oder, je nach Kursbaustein, "Per URL einbinden", solange noch keine Lernressource eingebunden ist, danach über den Pfeil neben "Ersetzen", soweit der Kursbaustein diese Wege dort anbietet.
+
+Die Ansichten über der Liste ordnen die Lernressourcen nach ihrer Herkunft. Je nach Ansicht zeigt der Dialog Lernressourcen im Status "Vorbereitung", "Review", "Freigabe Betreuer:innen" und "Veröffentlicht".
+
+| Ansicht | Zeigt |
+|---|---|
+| "Alle" | alle Lernressourcen dieses Typs, die Sie einbinden dürfen: Ihre eigenen, auch im Status "Vorbereitung", und die für Sie freigegebenen |
+| "Meine Formulare", "Meine Tests", "Meine Videos" usw. | die Lernressourcen, deren Besitzer:in Sie sind. In dieser Ansicht öffnet der Dialog. |
+| "Für mich freigegeben" | Lernressourcen anderer Besitzer:innen, die für Sie zum Einbinden freigegeben sind |
+| "Suchen" | dieselben Lernressourcen wie "Alle", sobald Sie einen Suchbegriff eingeben oder einen Filter wählen |
+
+Mit den Filtern über der Liste grenzen Sie die Auswahl ein:
+
+- "Favoriten" zeigt die Lernressourcen, die Sie als Favoriten markiert haben.
+- "Verwendungszweck" zeigt Lernressourcen mit dem Verwendungszweck "Eigenständig" (mit eigener Mitgliederverwaltung) oder "Einbindung".
+- "Status" zeigt Lernressourcen im gewählten [Status](Course_Settings_Toolbar.de.md#status): "Vorbereitung", "Review", "Freigabe Betreuer:innen" oder "Veröffentlicht". Unter "Für mich freigegeben" stehen "Review", "Freigabe Betreuer:innen" und "Veröffentlicht" zur Wahl.
+
+Über "Mehr..." schalten Sie weitere Filter zu: "Meine Ressourcen" beschränkt die Liste auf Ihre eigenen Lernressourcen, etwa in der Ansicht "Suchen". "Autor:in / Besitzer:in" sucht nach dem Namen der Besitzer:innen. Sind für Lernressourcen Fachbereiche eingerichtet, finden Sie dort auch "Fachbereich Pfade".
+
+Die Ansicht "Suchen" zeigt zuerst "Suche starten". Geben Sie einen Suchbegriff ein oder wählen Sie einen Filter, dann erscheinen die Treffer. Zeigt eine Ansicht "Kein Ergebnis gefunden", setzen Sie mit "Filter zurücksetzen" alle Filter zurück.
+
+Fehlt der gewählten Lernressource der Status "Veröffentlicht" oder der Verwendungszweck "Einbindung", erscheint unten im Dialog der Tipp "Wir empfehlen, eine Lernressource mit folgenden Einstellungen zu benutzen:" mit den fehlenden Einstellungen. Der Tipp ist eine Empfehlung: Mit "Auswählen" übernehmen Sie die Lernressource trotzdem. Eine Lernressource mit dem Verwendungszweck "Einbindung" ist dafür gemacht, in Kursbausteinen eingebunden zu werden: Ihre Mitglieder kommen aus dem Kurs, in dem sie eingebunden ist. Wie die Besitzer:innen den Verwendungszweck festlegen, steht unter [Verwendungszweck einer Lernressource vorsehen](General_Functions_Concept.de.md#usage). [:octicons-tag-16:{ title="ab Release 21.2.1 (OO-10201)" }](https://track.frentix.com/issue/OO-10201){:target="_blank"}
+
+![Der Hinweis im Dialog zeigt vor dem Auswählen, welche Einstellungen dem gewählten Formular fehlen: Status Veröffentlicht und Verwendungszweck Einbindung](assets/general_configuration_select_learning_resource_v1_de.png){ class="shadow lightbox" title="Dialog Formular auswählen im Kurseditor · 2026.12.17" }
+
+!!! note "Warum eine Lernressource fehlt"
+
+    Die Lernressource einer anderen Person sehen Sie als Autor:in unter "Alle", "Für mich freigegeben" und "Suchen", wenn alle drei Bedingungen erfüllt sind:
+
+    - Die Besitzer:innen der Lernressource haben unter "Autor:innen können" das Recht "einbinden" gesetzt, siehe [Autor:innen können](Course_Settings_Share/index.de.md#section_share_authors).
+    - Die Lernressource gehört einer Organisation an, in der Sie Autor:in sind.
+    - Der Status der Lernressource ist "Review", "Freigabe Betreuer:innen" oder "Veröffentlicht".
+
+Administrator:innen und Lernressourcenverwalter:innen sehen unter "Alle" und "Suchen" zusätzlich die Lernressourcen ihrer Organisationen, auch solche anderer Besitzer:innen im Status "Vorbereitung".
+
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
@@ -147,7 +186,11 @@ Diese Einschränkungen gibt es nur in herkömmlichen Kursen. Brauchen Sie solche
 [Zugriffsbeschränkungen im Expertenmodus >](Access_Restrictions_in_the_Expert_Mode.de.md)<br>
 [Prüfungsverwaltung: Prüfungsmodus >](Assessment_mode.de.md)<br>
 [Kursbaustein "Struktur" >](Course_Element_Structure.de.md)<br>
-[Lernpfadkurs - Kurseditor >](Learning_path_course_Course_editor.de.md)
+[Lernpfadkurs - Kurseditor >](Learning_path_course_Course_editor.de.md)<br>
+[Autorenbereich - Übersicht >](../area_modules/Authoring/index.de.md)<br>
+[Toolbar >](Course_Settings_Toolbar.de.md)<br>
+[Funktionskonzept Kurse und Lernressourcen >](General_Functions_Concept.de.md)<br>
+[Kurseinstellungen - Tab Freigabe >](Course_Settings_Share/index.de.md)
 
 **Weiterführend**<br>
 [Kurseditorwerkzeuge >](Using_additional_Course_Editor_Tools.de.md)<br>

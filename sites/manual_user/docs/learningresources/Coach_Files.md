@@ -2,7 +2,7 @@
 
 A shared folder can be set up for coaches to store files. The folder is opened by coaches and owners of the course, as well as by persons with the "Course editor" right.
 
-![Administration menu of a course with the entry "Coach files" highlighted, used to open the coach folder](assets/course_coach_files_v1_de.png){ class="shadow lightbox" title="Administration menu of a course" }
+![In the Administration menu of a course, coaches and owners open the shared folder for their files with the entry Coach files](assets/course_coach_files_v2_en.png){ class="shadow lightbox" title="Administration menu of a course · 2026.12.17" }
 
 So that the entry "Coach files" appears in the "Administration" menu of the course, owners of the course first switch on the option "Coach files folder" under `Course > Administration > Settings > Tab "Options"`.
 

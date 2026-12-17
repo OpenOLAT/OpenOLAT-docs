@@ -132,6 +132,45 @@ For the [course element "Structure"](Course_Element_Structure.md) you can additi
 
 These restrictions only exist in conventional courses. If you need such targeted releases, use a conventional course. In learning path courses, you control the release in the tab "Learning path", which the page [Learning path course - Course editor](../learningresources/Learning_path_course_Course_editor.md) describes.
 
+## Selecting a learning resource [:octicons-tag-16:{ title="from Release 21.2.0 (OO-7574)" }](https://track.frentix.com/issue/OO-7574){:target="_blank"} {: #select_learning_resource}
+
+Many course elements show a learning resource that you manage in the [authoring area](../area_modules/Authoring/index.md), for example a form, a test or a video. In the selection dialog you find this learning resource and embed it in the course element. You open the dialog in the tab of the course element with "Select" or, if a learning resource is already embedded, with "Replace". Its title names the type of learning resource, for example "Select form".
+
+Click the row of the desired learning resource in the list and then "Select". With "Cancel" you close the dialog. You create a new learning resource directly in the tab of the course element: with "Create", "Import" or, depending on the course element, "Embed via URL" as long as no learning resource is embedded yet, afterwards via the arrow next to "Replace", as far as the course element offers these ways there.
+
+The views above the list sort the learning resources by their origin. Depending on the view, the dialog shows learning resources in the status "Preparation", "Review", "Access for coach" and "Published".
+
+| View | Shows |
+|---|---|
+| "All" | all learning resources of this type that you may embed: your own, also in the status "Preparation", and those shared with you |
+| "My forms", "My tests", "My videos" etc. | the learning resources you are the owner of. The dialog opens in this view. |
+| "Shared with me" | learning resources of other owners that are shared with you for embedding |
+| "Search" | the same learning resources as "All", as soon as you enter a search term or select a filter |
+
+With the filters above the list you narrow down the selection:
+
+- "Favorites" shows the learning resources you have marked as favorites.
+- "Usage" shows learning resources with the usage "Standalone" (with member management of their own) or "Embedding".
+- "Status" shows learning resources in the selected [status](Course_Settings_Toolbar.md#status): "Preparation", "Review", "Access for coach" or "Published". Under "Shared with me", "Review", "Access for coach" and "Published" are available.
+
+Via "More..." you add further filters: "My resources" limits the list to your own learning resources, for example in the view "Search". "Author / owner" searches for the name of the owners. If subjects are set up for learning resources, you also find "Subject paths" there.
+
+The view "Search" first shows "Start searching". Enter a search term or select a filter, then the results appear. If a view shows "No results found", reset all filters with "Reset filters".
+
+If the selected learning resource lacks the status "Published" or the usage "Embedding", the tip "We recommend using a learning resource with the following settings:" appears at the bottom of the dialog, listing the missing settings. The tip is a recommendation: with "Select" you take over the learning resource all the same. A learning resource with the usage "Embedding" is made to be embedded in course elements: its members come from the course in which it is embedded. How the owners define the usage is described under [Provide for the usage of a learning resource](General_Functions_Concept.md#usage). [:octicons-tag-16:{ title="from Release 21.2.1 (OO-10201)" }](https://track.frentix.com/issue/OO-10201){:target="_blank"}
+
+![Before you select, the hint in the dialog shows which settings the selected form is missing: status Published and usage Embedding](assets/general_configuration_select_learning_resource_v1_en.png){ class="shadow lightbox" title="Dialog Select form in the course editor · 2026.12.17" }
+
+!!! note "Why a learning resource is missing"
+
+    As an author, you see the learning resource of another person under "All", "Shared with me" and "Search" if all three conditions are met:
+
+    - The owners of the learning resource have set the right "embed" under "Authors can", see [Authors can](Course_Settings_Share/index.md#section_share_authors).
+    - The learning resource belongs to an organization in which you are an author.
+    - The status of the learning resource is "Review", "Access for coach" or "Published".
+
+Administrators and learning resource managers additionally see under "All" and "Search" the learning resources of their organizations, including those of other owners in the status "Preparation".
+
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
@@ -145,7 +184,11 @@ These restrictions only exist in conventional courses. If you need such targeted
 [Access Restrictions in the Expert Mode >](Access_Restrictions_in_the_Expert_Mode.md)<br>
 [Assessment management: Assessment mode >](Assessment_mode.md)<br>
 [Course Element "Structure" >](Course_Element_Structure.md)<br>
-[Learning path course - Course editor >](Learning_path_course_Course_editor.md)
+[Learning path course - Course editor >](Learning_path_course_Course_editor.md)<br>
+[Authoring - Overview >](../area_modules/Authoring/index.md)<br>
+[Toolbar >](Course_Settings_Toolbar.md)<br>
+[Function concept courses and learning resources >](General_Functions_Concept.md)<br>
+[Course settings - Tab Share >](Course_Settings_Share/index.md)
 
 **Further reading**<br>
 [Course editor tools >](Using_additional_Course_Editor_Tools.md)<br>

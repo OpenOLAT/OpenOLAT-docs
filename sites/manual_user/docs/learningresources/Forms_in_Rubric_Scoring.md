@@ -1,4 +1,4 @@
-# Forms in Rubric Scoring
+# Form as Rubric Assessment {: #forms_in_rubric_scoring}
 
 If you want to assess achievements against fixed criteria, for example a presentation by content, language and form, link the course element "Assessment" to a form that contains a [rubric](Form_Element_Rubric.md) element. The coaches then choose a level for each criterion, and OpenOlat can take the score from the rubric. This way the assessment follows the same standards for all participants and remains traceable.
 
@@ -10,7 +10,7 @@ Course owners set up the rubric assessment in the course editor. Owners and coac
 
 ## In the course editor
 
-In the course editor, add the [course element "Assessment"](../learningresources/Course_Element_Assessment.md). Open the "Assessment" tab of the course element and switch on "Rubric assessment".
+In the course editor, add the [course element "Assessment"](../learningresources/Course_Element_Assessment.md). Open the tab "Assessment" of the course element and switch on "Rubric assessment": `Course > Administration > Course editor > Course element "Assessment" > Tab "Assessment"`.
 
 ![Rubric assessment switch turned on, below it the Choose form button while no form is selected yet](assets/forms_in_rubric_scoring_assessment_tab_v1_en.png){ class="shadow lightbox" title="Assessment tab of an Assessment course element in the course editor · 2026.10.20" }
 
@@ -18,17 +18,15 @@ Then click "Choose form". In the dialog you select an existing form or create a 
 
 ![Choose form dialog with your own forms in the My entries tab; the checkmark in the Select column takes over a form](assets/forms_in_rubric_scoring_select_form_v1_en.png){ class="shadow lightbox" title="Choose form dialog in the course editor · 2026.10.20" }
 
-The rubric assessment is based on a learning resource form to which a rubric element has been added in the [form editor](Form_Editor/index.md).
-
 The dialog opens in the "My entries" tab with the forms you own. In the "All entries" and "Search" tabs you find further forms that you may embed. Click the checkmark in the "Select" column to add a form to the course element.
 
 If there is no suitable form yet, create a new learning resource form with "Create" or upload an existing form with "Import file". The new form then also appears in the list and can be selected.
 
-A newly created form does not yet contain a rubric element. Add it in the course editor via "Edit" or directly in the learning resource in the [form editor](Form_Editor/index.md).
+The rubric assessment is based on a learning resource form with a rubric element. A newly created form is empty: add the rubric element in the course editor via "Edit" or directly in the learning resource in the [form editor](Form_Editor/index.md).
 
 A form that you create in the course editor is a learning resource of its own. You find it in the [authoring area](../area_modules/Authoring/index.md) under "My entries" and can embed it in further courses.
 
-Once a form is selected, the tab shows its title and the buttons "Replace" and "Edit". With "Edit" you design the form; if it was already set up appropriately, this is not necessary. "Replace" only appears as long as no rubric assessment has been started in this course element.
+Once a form is selected, the tab shows its title and the buttons "Replace" and "Edit". With "Edit" you design the form. "Replace" appears as long as nobody has opened a rubric assessment in this course element yet.
 
 ### Evaluation rubric example
 
@@ -86,5 +84,5 @@ With "Start new bulk assessment" you assess several persons in one go, see [Cour
 [Forms - Overview >](Form/index.md)<br>
 [Forms in courses >](Forms_in_Courses.md)
 
-[To the top of the page ^](#forms-in-rubric-scoring)
+[To the top of the page ^](#forms_in_rubric_scoring)
 

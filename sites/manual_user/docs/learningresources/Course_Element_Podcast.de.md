@@ -18,9 +18,11 @@ Die einzelnen Audio- oder Videodateien eines Podcasts heissen Episoden. Teilnehm
 
 Sie können den Kursbaustein auch so konfigurieren, dass Teilnehmende gemeinsam Episoden zum Podcast beitragen.
 
+Welchen Podcast der Kursbaustein zeigt, wählen Sie im Kurseditor im Tab "Podcast-Lerninhalt": Sie wählen einen bestehenden Podcast aus, erstellen oder importieren einen neuen oder binden einen externen Podcast per URL ein, siehe [Podcast auswählen](Podcast_Configuration.de.md#select_podcast).
+
 ## Episode erstellen oder bearbeiten
 
-Wer neue Episoden erstellen darf, legen Sie in der Konfiguration des Podcasts fest, siehe [Podcast im Kursbaustein konfigurieren](../learningresources/Podcast_Configuration.de.md). Personen mit diesem Recht sehen den Button "Episode hinzufügen" und laden damit ihren Audio- oder Videobeitrag in den Podcast hoch.
+Wer neue Episoden erstellen darf, legen Sie im Tab "Podcast-Lerninhalt" des Kursbausteins fest, siehe [Podcast im Kursbaustein konfigurieren](../learningresources/Podcast_Configuration.de.md). Personen mit diesem Recht sehen den Button "Episode hinzufügen" und laden damit ihren Audio- oder Videobeitrag in den Podcast hoch.
 
 Eine Episode enthält immer genau _eine_ Audio- oder Videodatei. Wählen Sie die Datei auf Ihrem Computer aus, OpenOlat lädt sie danach hoch. Je nach Grösse der Datei dauert das eine Weile. Erlaubt sind die Formate FLV, MP3, MP4, M4V, M4A und AAC.
 
@@ -28,7 +30,7 @@ Das genaue Vorgehen beschreibt Schritt 4 der Anleitung [Wie erstelle ich einen P
 
 ## Episoden kommentieren
 
-Alle angemeldeten Personen, die den Podcast sehen, kommentieren die Episoden und bewerten sie mit 1 bis 5 Sternen. Gäste lesen die Kommentare nur. Um einen Kommentar zu verfassen oder bestehende Kommentare zu lesen, klicken Sie auf den Link "Kommentare".
+Sind in der Lernressource "Beiträge kommentieren" und "Beiträge bewerten" eingeschaltet, kommentieren alle angemeldeten Personen, die den Podcast sehen, die Episoden und bewerten sie mit 1 bis 5 Sternen. Gäste lesen die Kommentare nur. Um einen Kommentar zu verfassen oder bestehende Kommentare zu lesen, klicken Sie auf den Link "Kommentare".
 
 !!! tip "Tipp"
 

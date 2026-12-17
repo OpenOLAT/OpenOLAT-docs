@@ -2,14 +2,14 @@
 
 Einen Blog konfigurieren Sie an zwei Orten: im Kursbaustein und in der Lernressource. Im Kursbaustein legen Sie fest, welcher Blog im Kurs erscheint und wer darin moderiert und Einträge (Blogbeiträge) erstellt. Diese Seite beschreibt den Kursbaustein. Was für den Blog in allen Kursen gilt, legen Sie in der Lernressource fest, siehe [Blog: Administration](Blog_Administration.de.md).
 
-Soll ein Blog überall im Kurs über ein Symbol in der Toolbar erreichbar sein statt als Punkt im Kursmenü, binden Sie ihn über die Toolbar des Kurses ein. Als [Besitzer:in](../basic_concepts/Roles/index.de.md#owner) des Kurses schalten Sie dazu unter `Kurs > Administration > Einstellungen > Tab "Toolbar"` die Checkbox "Blog" ein und wählen mit "Auswählen" eine Blog-Lernressource. Gibt es noch keine, erstellen Sie im selben Dialog eine neue, siehe [Toolbar](Course_Settings_Toolbar.de.md#blog). In diesem Blog erstellen und moderieren Besitzer:innen und [Betreuer:innen](../basic_concepts/Roles/index.de.md#coach) des Kurses die Einträge. Teilnehmer:innen lesen die Einträge, kommentieren sie, wenn in der Lernressource die Option "Beiträge kommentieren" eingeschaltet ist, und bewerten sie, wenn die Option "Beiträge bewerten" eingeschaltet ist. Sollen Teilnehmer:innen selbst Einträge schreiben, binden Sie den Blog als Kursbaustein ein. Ein Kurs kann beides haben: einen Blog in der Toolbar und zusätzlich Kursbausteine "Blog".
+Soll ein Blog überall im Kurs über ein Symbol in der Toolbar erreichbar sein statt als Punkt im Kursmenü, binden Sie ihn über die Toolbar des Kurses ein. Als [Besitzer:in](../basic_concepts/Roles/index.de.md#owner) des Kurses schalten Sie dazu unter `Kurs > Administration > Einstellungen > Tab "Toolbar"` die Checkbox "Blog" ein und wählen mit "Auswählen" eine Blog-Lernressource. Gibt es noch keine, erstellen Sie im selben Dialog eine neue, siehe [Toolbar](Course_Settings_Toolbar.de.md#blog). In diesem Blog erstellen und moderieren Besitzer:innen und [Betreuer:innen](../basic_concepts/Roles/index.de.md#coach) des Kurses die Einträge. Teilnehmende lesen die Einträge, kommentieren sie, wenn in der Lernressource die Option "Beiträge kommentieren" eingeschaltet ist, und bewerten sie, wenn die Option "Beiträge bewerten" eingeschaltet ist. Sollen Teilnehmende selbst Einträge schreiben, binden Sie den Blog als Kursbaustein ein. Ein Kurs kann beides haben: einen Blog in der Toolbar und zusätzlich Kursbausteine "Blog".
 
 ## Konfiguration im Kursbaustein "Blog" {: #blog_configuration_course_element}
 
 Nachdem Sie im Kurseditor einen Kursbaustein "Blog" eingefügt haben, finden Sie die Konfigurationen zu Lernressource und Berechtigungen im Tab "Blog-Lerninhalt" des Kursbausteins:<br>
 `Kurs > Administration > Kurseditor > Kursbaustein "Blog" > Tab "Blog-Lerninhalt"`
 
-Die Darstellung des Kursbausteins legen Sie im Tab "Layout" fest. Wer den Kursbaustein wann sieht und öffnen kann, steuern Sie je nach Kurstyp in den Tabs "Sichtbarkeit" und "Zugang" (herkömmliche Kurse) bzw. im Tab "Lernpfad" (Lernpfadkurse).
+Die Darstellung des Kursbausteins legen Sie im Tab "Layout" fest. Wer den Kursbaustein wann sieht und öffnen kann, steuern Sie je nach Kurstyp in den Tabs "Sichtbarkeit" und "Zugang" (herkömmliche Kurse) oder im Tab "Lernpfad" (Lernpfadkurse).
 
 ![Standardwerte eines neuen Kursbausteins: keine Angaben der Lernressource eingeblendet, Betreuer:innen moderieren, Betreuer:innen und Teilnehmer:innen erstellen Einträge](assets/blog_configuration_tab_content_v2_de.png){ class="shadow lightbox" title="Tab Blog-Lerninhalt im Kurseditor · 2026.11.06" }
 
@@ -24,9 +24,11 @@ Ist dem Kursbaustein noch kein Blog zugewiesen, wählen Sie einen der vier Wege:
 * **Import:** Sie importieren einen Blog, der als Exportdatei aus OpenOlat vorliegt.
 * **Per URL einbinden:** Sie binden einen externen Blog ein.
 
+Mit "Auswählen" öffnet sich der Dialog "Blog auswählen". Er zeigt zuerst die Ansicht "Meine Blogs" mit allen Blogs, deren Besitzer:in Sie sind. Klicken Sie auf die Zeile eines Blogs und dann auf "Auswählen", um den Blog dem Kursbaustein zuzuordnen. Welche Blogs die übrigen Ansichten zeigen und was der Tipp im Dialog bedeutet, steht unter [Lernressource auswählen](General_Configuration_of_Course_Elements.de.md#select_learning_resource).
+
 Einen externen Blog binden Sie mit "Per URL einbinden" über die Adresse seines Feeds ein, also die Adresse, unter der der externe Blog seine Einträge bereitstellt, etwa als RSS-Feed. Der Feed muss über das öffentliche Internet erreichbar sein, denn OpenOlat ruft ihn vom Server aus ab. Ist in der System-Administration unter `Administration > Login > Sicherheit` der Schutz "SSRF-Mitigation" eingeschaltet, ruft OpenOlat keinen Feed aus dem lokalen Netz ab, etwa von einem Server im Netz Ihrer Organisation, siehe [Sicherheit](../../manual_admin/administration/Login_Security.de.md#ssrf). [:octicons-tag-16:{ title="ab Release 21.1 (OO-9310)" }](https://track.frentix.com/issue/OO-9310){:target="_blank"}
 
-Ist ein Blog zugewiesen, tauschen Sie ihn mit "Ersetzen" gegen eine andere Blog-Lernressource aus. Mit "Vorschau" sehen Sie sich den Blog an, mit "Lernressource bearbeiten" öffnen Sie die Blog-Lernressource direkt. Über den Pfeil neben "Ersetzen" setzen Sie an die Stelle des Blogs einen neu erstellten, importierten oder per URL eingebundenen Blog.
+Ist ein Blog zugewiesen, tauschen Sie ihn mit "Ersetzen" gegen eine andere Blog-Lernressource aus. Mit "Vorschau" sehen Sie sich den Blog an, mit "Lernressource bearbeiten" öffnen Sie die Blog-Lernressource direkt. Den Button "Lernressource bearbeiten" sehen Besitzer:innen des Blogs, Lernressourcenverwalter:innen und Administrator:innen. Über den Pfeil neben "Ersetzen" setzen Sie an die Stelle des Blogs einen neu erstellten, importierten oder per URL eingebundenen Blog.
 
 Der Kasten des zugewiesenen Blogs zeigt die Anzahl Einträge, bei einem externen Blog die URL, und ob "Beiträge bewerten" und "Beiträge kommentieren" eingeschaltet sind. Diese Optionen legen Sie in der Lernressource fest, die Sie mit "Lernressource bearbeiten" öffnen: `Blog > Administration > Einstellungen > Optionen`, siehe [Blog: Administration](Blog_Administration.de.md#tab_options).
 
@@ -53,9 +55,9 @@ Weil dieselbe Blog-Lernressource in mehreren Kursen und Kursbausteinen eingebund
 
 !!! info "Wichtig"
 
-    In älteren Kursbausteinen eines herkömmlichen Kurses steuern noch Zugangsregeln die Rechte. Dann fehlt der Bereich "Berechtigungen", und der Tab "Zugang" zeigt die Zugangsregeln "Moderieren", "Lesen und Schreiben" und "Nur Lesen". Mit "Löschen" im Tab "Zugang" entfernen Sie die Zugangsregeln, nach einer Bestätigung im Dialog "Zugangsregeln löschen". Danach zeigt der Tab "Zugang" wieder die üblichen Zugangseinstellungen, und der Tab "Blog-Lerninhalt" zeigt den Bereich "Berechtigungen". Die Zugangsregeln überträgt OpenOlat nicht dorthin: Legen Sie in diesem Bereich fest, wer moderiert und wer Einträge erstellt.
+    In älteren Kursbausteinen eines herkömmlichen Kurses steuern noch Zugangsregeln die Rechte. Dann fehlt der Bereich "Berechtigungen", und der Tab "Zugang" zeigt die Zugangsregeln "Moderieren", "Lesen und Schreiben" und "Nur Lesen". Mit "Löschen" im Tab "Zugang" entfernen Sie die Zugangsregeln, nach einer Bestätigung im Dialog "Zugangsregeln löschen". Danach zeigt der Tab "Zugang" wieder die üblichen Zugangseinstellungen, und der Tab "Blog-Lerninhalt" zeigt den Bereich "Berechtigungen". Legen Sie danach in diesem Bereich neu fest, wer moderiert und wer Einträge erstellt.
 
-#### Moderator {: #moderator}
+### Moderator {: #moderator}
 
 Moderator:innen bearbeiten und löschen alle Einträge des Blogs und erstellen selbst Einträge, siehe [Bloggen](../learningresources/Blog_Blogging.de.md#blog_blogging_moderate). Wer einen Eintrag erstellt hat, bearbeitet und löscht ihn auch ohne dieses Recht selbst.
 
@@ -67,15 +69,11 @@ Schalten Sie den Schalter wieder aus, bestätigen Sie das im Dialog "Erweiterte 
 
 ![Erweiterte Konfiguration des Moderators mit den Buttons Rollen hinzufügen und Benutzer:innen hinzufügen, darunter die Rolle Betreuer:innen mit leeren Feldern Beginn und Ende](assets/blog_configuration_tab_content_moderator_v1_de.png){ class="shadow lightbox" title="Bereich Berechtigungen im Tab Blog-Lerninhalt" }
 
-#### Beiträge erstellen {: #create_entries}
+### Beiträge erstellen {: #create_entries}
 
 Wer im Blog Einträge erstellt, legen Sie mit den Checkboxen "Betreuer:innen" und "Teilnehmer:innen" fest. Bei einem neuen Kursbaustein sind beide eingeschaltet. Besitzer:innen des Kurses und Moderator:innen erstellen immer Einträge.
 
-"Beiträge erstellen" erscheint, sobald dem Kursbaustein ein Blog zugewiesen ist. "Moderator" steht von Anfang an zur Wahl.
-
-!!! info "Wichtig"
-
-    Wird ein externer Blog eingebunden, entstehen seine Einträge ausserhalb von OpenOlat. "Beiträge erstellen" erscheint deshalb in diesem Fall nicht.
+"Beiträge erstellen" erscheint, sobald dem Kursbaustein ein Blog mit eigenen Einträgen zugewiesen ist. Die Einträge eines externen Blogs entstehen ausserhalb von OpenOlat. "Moderator" steht von Anfang an zur Wahl.
 
 Mit dem Schalter "Erweiterte Konfiguration anzeigen" nehmen Sie auch hier Rollen, einzelne Mitglieder oder Gruppen des Kurses auf und begrenzen das Recht je Zeile mit "Beginn" und "Ende" auf einen Zeitraum.
 
@@ -93,6 +91,7 @@ Ob Einträge bewertet und kommentiert werden können und ob die Besitzer:innen d
 [Blog: Administration >](Blog_Administration.de.md)<br>
 [Rollen und Rechte: Welche Rollen gibt es? >](../basic_concepts/Roles/index.de.md)<br>
 [Toolbar >](Course_Settings_Toolbar.de.md)<br>
+[Kursbausteine im Kurseditor >](General_Configuration_of_Course_Elements.de.md)<br>
 [Sicherheit >](../../manual_admin/administration/Login_Security.de.md)<br>
 [Rollen und Rechte: Gastzugang >](../basic_concepts/guest_access.de.md)<br>
 [Bloggen >](../learningresources/Blog_Blogging.de.md)

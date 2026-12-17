@@ -7,14 +7,14 @@ In the "Options" tab, you integrate material into the course that you maintain o
 * switch on the "Coach files" folder and let coaches edit to-dos,
 * define what access participants have to the finished course.
 
-The tab is edited by owners of the course, learning resource managers, administrators and persons with the right "Course editor" from the [members management](Members_management.md#section_rights). Depending on the configuration, learning resource managers and administrators also find the [configuration options](#further-configuration-options) here.
+The tab is edited by owners of the course, learning resource managers, administrators and persons with the right "Course editor" from the [members management](Members_management.md#section_rights). Depending on the configuration, learning resource managers and administrators also find the [configuration options](#further_configuration_options) here.
 
-![Options tab of the course settings with glossary and resource folder selection, coach folder settings, and configuration options for administrative roles](assets/course_settings_options_v1_de.png){ class="shadow lightbox" title="Options tab of the course settings" }
+![Options tab of the course settings: here you link a glossary and a resource folder to the course, switch on the coach documents folder and regulate access in status "Finished"](assets/course_settings_options_v2_en.png){ class="shadow lightbox" title="Options tab of the course settings · 2026.12.17" }
 
 
 ## Include glossary
 
-With "Select glossary", you open a selection in which you choose an existing glossary or create a new one. The selected glossary then appears under "Selected glossary". With "Delete selection", you remove the connection again.
+With "Select glossary", the dialog "Select glossary" opens. It first shows the view "My glossaries" with all glossaries you own. Click the row of a glossary and then "Select" to connect the glossary with the course. Which glossaries the other views show and what the tip in the dialog means is described under [Selecting a learning resource](General_Configuration_of_Course_Elements.md#select_learning_resource). The selected glossary then appears under "Selected glossary", and with "Save" you apply the selection. With "Delete selection", you remove the connection again.
 
 So that participants can use the glossary in the course, you then switch it on in the [Toolbar](Course_Settings_Toolbar.md#glossary) tab with "Use glossary". This option is only available there if "Toolbar visible for participants" is switched on.
 
@@ -23,13 +23,15 @@ So that participants can use the glossary in the course, you then switch it on i
 
 ## Include resource folder
 
-A resource folder provides the same files in several courses. With "Replace", you open a selection in which you choose an existing "Resource folder" learning resource or create a new one. The files of the resource folder then appear under `Course > Administration > Files` in the automatically created folder "_sharedfolder", next to the course's [storage folder](Storage_folder.md).
+A resource folder provides the same files in several courses. With "Select resource folder", the dialog "Select resource folder" opens. It first shows the view "My resource folders" with all resource folders you own. Click the row of a resource folder and then "Select" to connect it with the course. The section [Selecting a learning resource](General_Configuration_of_Course_Elements.md#select_learning_resource) describes the other views and the tip in the dialog. The files of the resource folder then appear under `Course > Administration > Files` in the automatically created folder "_sharedfolder", next to the course's [storage folder](Storage_folder.md).
 
 As soon as you select a resource folder, "Read only" is switched on. The files can then only be edited in the learning resource itself, not in the course's "_sharedfolder" folder and not when embedding them via the course element "HTML page" in the course editor. If they should also be editable in the course, clear the checkbox at "Read only". Only persons who manage the resource folder can clear this checkbox: its owners, learning resource managers and administrators.
 
 A step-by-step guide to including a resource folder can be found in the how-to [How can I use the same files in several courses?](../../manual_how-to/multiple_use/multiple_use.md)
 
-**Please note:**<br> You can only include _one_ resource folder per course. Consider in advance which files you want to organize through a cross-course resource folder instead of the course-specific storage folder.
+!!! info "Important"
+
+    You include _one_ resource folder per course. So consider in advance which files you organize through a cross-course resource folder instead of the storage folder of the course.
 
 [To the top of the page ^](#course_settings_options)
 
@@ -47,7 +49,7 @@ In both cases, coaches only open this folder via the menu entry. Only persons wi
 
 If the folder is switched on, the entry "Coach files" appears in the "Administration" menu of the course for coaches and owners. More on this on the page [Coach files](Coach_Files.md).
 
-![Entry Coach files highlighted in the Administration menu](assets/course_coach_files_v1_de.png){ class="shadow lightbox" title="Administration menu of a course" }
+![Administration menu of a course with the entry Coach files, through which coaches and owners open the folder](assets/course_coach_files_v2_en.png){ class="shadow lightbox" title="Administration menu of a course · 2026.12.17" }
 
 If you switch on "Edit to-dos", coaches edit the [to-dos in the course](Course_todos.md) under `Course > Administration > To-dos`. Without this option, they only view the to-dos.
 
@@ -68,7 +70,7 @@ With "Adopt system default", the default applies that the system administration 
 [To the top of the page ^](#course_settings_options)
 
 
-## Further configuration options
+## Further configuration options {: #further_configuration_options}
 
 In the "Configuration options" section, learning resource managers and administrators allow the course owners with author rights two tasks that are otherwise reserved for administrative roles. Author rights are held by those who additionally have the role author in OpenOlat.
 
@@ -86,6 +88,7 @@ Whether an option appears is determined by the system administration. For each o
 [Glossary - create >](../learningresources/Glossary_create.md)<br>
 [Resource folder >](../learningresources/Resource_Folder.md)<br>
 [Members management >](Members_management.md)<br>
+[Course elements in the Course editor >](General_Configuration_of_Course_Elements.md)<br>
 [Toolbar >](Course_Settings_Toolbar.md)<br>
 [Storage folder >](Storage_folder.md)<br>
 [How can I use the same files in several courses? >](../../manual_how-to/multiple_use/multiple_use.md)<br>

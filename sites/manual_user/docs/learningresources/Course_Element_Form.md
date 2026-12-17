@@ -1,4 +1,4 @@
-# Course Element "Form"  {: #course_element_form}
+# Course Element "Form" {: #course_element_form}
 
 ## Profile
 
@@ -13,22 +13,17 @@ Specialty / Note |
 
 
 
-Using the course element "Form" you can add the learning resource form to a course. The form works similarly to the [course element "Survey"](../learningresources/Course_Element_Survey.md) and is filled out once by default (see [Filling out the form multiple times](#multiple_execution)). Unlike with the survey, OpenOlat assigns the answers to the name of the person.
+With the course element "Form" you add the learning resource form to a course. By default, participants fill out the form once (see [Filling out the form multiple times](#multiple_execution)). OpenOlat assigns the answers to the name of the person.
 
-In the tab "Form" you can set a deadline for filling out the form. A [Course Reminder](../learningresources/Course_Reminders.md) can also be linked in addition. In contrast to the survey module, participants can receive a confirmation e-mail with the date and time of submission as well as their completed form as a PDF attachment when they submit the completed form, if the [confirmation e-mail](#confirmation_email) is switched on for them.
+In the tab "Form" you set a deadline for filling out the form if required and complement it with a [course reminder](../learningresources/Course_Reminders.md). If the [confirmation e-mail](#confirmation_email) is switched on for them, participants receive a confirmation e-mail with the date and time of submission and their completed form as a PDF attachment when they submit.
 
-In the course, coaches see in the overview table which participants have already completed the form and which have not. Coaches can reopen a submitted form so that the participant can continue editing it, or reset it completely. A click on a participant shows their completed form. The form data of all participants are available as Excel export.
+In the course, coaches see in the overview table which participants have already completed the form. Coaches can reopen a submitted form so that the participant can continue editing it, or reset it completely. A click on a participant shows their completed form. The form data of all participants are available as Excel export.
 
-The use of this course element makes sense e.g. if the learners have to fill in certain forms obligatorily, e.g. before starting a laboratory internship or as confirmation for the independent performance of a service.
-
-!!! info "Important"
-
-    Unlike the course element "Survey", this course element does not offer a graphical evaluation overview.
-
+The course element is suitable if participants have to fill out certain forms, for example before a laboratory internship or as confirmation that they performed a task independently.
 
 ## Integrate forms [:octicons-tag-16:{ title="from Release 15.5 (OO-5338)" }](https://track.frentix.com/issue/OO-5338){:target="_blank"}
 
-You can find out how to create forms and integrate them into courses in the [How-to section](../../manual_how-to/create_a_form/create_a_form.md).
+You find out how to create forms and integrate them into courses in the [How-to section](../../manual_how-to/create_a_form/create_a_form.md).
 
 After you have added the course element Form to the course, the following tabs are available in the course editor:
 
@@ -38,25 +33,29 @@ In the tabs "Title and description" and "Layout" you enter general descriptions 
 
 ### Tab "Form"
 
-You configure the course element in the "Form" tab. In the first step, you select an existing form or create a new one. As long as no form is selected, the tab offers three ways:
+You configure the course element in the tab "Form": `Course > Administration > Course editor > Course element "Form" > Tab "Form"`. In the first step, you select an existing form or create a new one. As long as no form is selected, the tab offers three ways:
 
 * **Select**: You connect the course element with a form that already exists as a learning resource.
 * **Create**: You create a new learning resource "Form", which OpenOlat connects with the course element right away.
 * **Import**: You import a form that is available as a file.
 
-![Marked are the buttons Select, Create and Import, as long as no form is assigned to the course element yet](assets/course_element_form_empty_state_v1_en.png){ class="shadow lightbox" title="Form tab in the course editor · 2026.11.03" }
+![As long as no form is selected, the tab Form offers the buttons Select, Create and Import](assets/course_element_form_empty_state_v2_en.png){ class="shadow lightbox" title="Form tab in the course editor · 2026.12.17" }
 
-"Select" opens the dialog "Choose form". Under "My entries" it shows all forms you own. Click the checkmark in the column "Select" to add a form to the course.
+"Select" opens the dialog "Select form". It first shows the view "My forms" with all forms you own. Click the row of a form and then "Select" to add the form to the course. Which forms the other views show and what the tip in the dialog means is described under [Selecting a learning resource](General_Configuration_of_Course_Elements.md#select_learning_resource).
 
-![Own forms under My entries, the column Select with the checkmark per form is marked](assets/course_element_form_select_dialog_v1_en.png){ class="shadow lightbox" title="Choose form dialog · 2026.11.03" }
+![A click on the row selects the form, Select adds it to the course; the views at the top also show forms shared with you](assets/course_element_form_select_dialog_v2_en.png){ class="shadow lightbox" title="Select form dialog · 2026.12.17" }
 
-A newly created form does not yet contain any elements, questions or text fields. You add them in the [form editor](Form_Editor/index.md).
+A newly created form is empty. You add elements, questions and text fields in the [form editor](Form_Editor/index.md).
 
 If you create a form in the course editor, OpenOlat automatically creates a new learning resource "Form". You also find it in the [Authoring area](../area_modules/Authoring/index.md) under "My entries" and can include it in further courses and course elements.
 
-Once a form is selected, the tab shows its title and the number of "Responses in this course". With "Preview" you see the form the way participants fill it in. With the button "Edit learning resource" you open the learning resource "Form" and design the form in the form editor. Owners of the form, learning resource managers and administrators see the button. With "Replace" you select a different form, with the arrow next to it you import one with "Import".
+Once a form is selected, the tab shows its title and the number of "Responses in this course". It shows you whether the form is already in use in this course. With "Preview" you see the form the way participants fill it in. With the button "Edit learning resource" you open the learning resource "Form" and design the form in the form editor. Owners of the form, learning resource managers and administrators see the button. With "Replace" you select a different form, with the arrow next to it you import one with "Import".
 
 ![Marked are Filling out the form multiple times, Relative dates, Completion deadline and Confirmation e-mail, above them the assigned form with Preview, Replace and Edit learning resource](assets/course_element_form_tab_form_v2_en.png){ class="shadow lightbox" title="Form tab in the course editor · 2026.11.03" }
+
+!!! warning "Attention"
+
+    As soon as at least one person has opened the form in the course, it can no longer be replaced. The tab then only offers "Preview" and "Edit learning resource", and in the form editor you only change texts. If someone opens the form while you are editing the tab, OpenOlat shows the message "The form can not be replaced anymore." when you replace it. If you need a different form, add a new course element "Form" and embed the desired form there. If owners delete all form entries with "Reset all data" in the view outside the course editor, the form can be replaced again until someone opens it anew.
 
 #### Filling out the form multiple times {: #multiple_execution}
 
@@ -70,24 +69,20 @@ Under "Completion deadline" you define until when participants can fill out the 
 
 Under "Confirmation e-mail" you choose who receives a confirmation by e-mail after a submission: "Owners", "Coaches", "Participant" and "External e-mail addresses". Participants receive their completed form as a PDF attachment, the other recipients receive the respective completed form after each submission, also as a PDF.
 
-!!! warning "Attention"
-
-    As soon as at least one participant has viewed the form, it can no longer be replaced and can only be edited to a limited extent.
-
 
 ## View: Owners and Coaches
 
-Outside the course editor, owners and coaches see an overview of the participants with their status in the course element, for example "Not started". The filter function can also be used to display a specific group of people, e.g. all people who have not yet started the form. However, owners and coaches do not see the actual form here.
+Outside the course editor, owners and coaches see an overview of the participants with their status in the course element, for example "Not started". With the filters you show a specific group, for example all persons who have not yet started the form. A click on a person shows their completed form.
 
-The "Export data" button at the top right lets you export the completed forms. The export creates an archive containing an Excel file with all form data as well as one PDF file per submitted form. If a person has completed the form more than once, each submission appears as a separate entry with its own PDF file. If you select individual persons in the table, an additional "Export data" button appears that only includes the forms of the selected persons. For an individual person, the action "Form as PDF" is available in the three-dot menu at the end of the row. [:octicons-tag-16:{ title="from Release 20.2.1 (OO-9048)" }](https://track.frentix.com/issue/OO-9048){:target="_blank"}
+With the button "Export data" at the top right you export the completed forms. The export creates an archive containing an Excel file with all form data as well as one PDF file per submitted form. If a person has completed the form more than once, each submission appears as a separate entry with its own PDF file. If you select individual persons in the table, an additional button "Export data" appears that only exports the forms of the selected persons. For an individual person, the action "Form as PDF" is available in the three-dot menu at the end of the row. [:octicons-tag-16:{ title="from Release 20.2.1 (OO-9048)" }](https://track.frentix.com/issue/OO-9048){:target="_blank"}
 
-Via the three-dot menu at the end of a row, a submitted form can also be reopened for editing with "Reopen" or deleted for that person with "Reset data". Owners can delete all form entries at once via the three-dot menu at the top right with "Reset all data".
-
-"Reset data" only deletes the person's form data, not their course membership. The person therefore remains visible in the overview, with the status "Not started". If a person should no longer appear in the list at all, they must be removed as a participant in the course's [member management](../learningresources/Members_management.md).
-
-Owners additionally have the tab "Reminders" if the form submission has a deadline. Here you can create new reminders and see which [reminders](../learningresources/Course_Reminders.md) have already been sent.
+In the three-dot menu at the end of a row, you reopen a submitted form for editing with "Reopen" or delete the form data of this person with "Reset data". With "Reset all data" in the three-dot menu at the top right, owners delete all form entries at once.
 
 ![Marked are the button Export data at the top right, the button Export data for the selected persons and the three-dot menu of a row with Form as PDF, Reopen and Reset data](assets/course_element_form_participant_list_v1_en.png){ class="shadow lightbox" title="Participant list of the course element Form · 2026.11.03" }
+
+"Reset data" only deletes the person's form data. The person remains a member of the course and still appears in the overview, with the status "Not started". To take a person off the list, remove them as a participant in the [member management](../learningresources/Members_management.md) of the course.
+
+If the form submission has a deadline, owners additionally have the tab "Reminders". There they create new reminders and see which [reminders](../learningresources/Course_Reminders.md) have already been sent.
 
 ## View: Participants
 
@@ -95,21 +90,22 @@ Participants see the form directly when they open the course element and fill it
 
 ![Form with a choice question and a text field, below them the buttons Save and finish and Quick save: participants fill in the form directly in the course](assets/course_element_form_participant_view_v2_en.png){ class="shadow lightbox" title="Course element Form in the course view · 2026.11.06" }
 
-With "Save and finish" participants submit the completed form. After that they can only view it, not edit it.
+With "Save and finish" participants submit the completed form. After that they can only view it.
 
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
 [Assessment >](Course_Elements/Assessment/index.md)<br>
-[Course Element "Survey" >](../learningresources/Course_Element_Survey.md)<br>
 [Course Reminders >](../learningresources/Course_Reminders.md)<br>
 [How do I create a form learning resource? >](../../manual_how-to/create_a_form/create_a_form.md)<br>
 [Learning path course - Course editor >](../learningresources/Learning_path_course_Course_editor.md)<br>
 [The form editor >](Form_Editor/index.md)<br>
+[Course elements in the Course editor >](General_Configuration_of_Course_Elements.md)<br>
 [Authoring - Overview >](../area_modules/Authoring/index.md)<br>
 [Members management >](../learningresources/Members_management.md)
 
 **Further reading**<br>
+[Course Element "Survey" >](../learningresources/Course_Element_Survey.md)<br>
 [Forms in courses >](../learningresources/Forms_in_Courses.md)<br>
 [Course Administration: Archiving & Reports >](Course_Archiving/index.md)
 

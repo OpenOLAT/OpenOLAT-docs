@@ -5,7 +5,7 @@ You have included a test in your course and now define which test the course ele
 
 Course owners, learning resource managers and administrators as well as persons with the right "Course editor" open the course editor. Open the course editor via `Course > Administration > Course editor`. Add a course element "Test" or select an already added course element "Test". You will now see the following tabs:
 
-![Ten tabs for configuring a course element Test, from Title and description to Reminders, the Correctors tab greyed out](../assets/course_element_test_editor_tabs_v1_en.png){ class="shadow lightbox" title="Course element Test in the course editor · 2026.10.01" }
+![Ten tabs for configuring a course element Test, from Title and description to Reminders, the Correctors tab greyed out](../assets/course_element_test_editor_tabs_v2_en.png){ class="shadow lightbox" title="Course element Test in the course editor · 2026.12.17" }
 
 The tabs "Title and description" and "Layout" are the same for all course elements. The "Correctors" tab is only active if the option "Manual by correctors" is selected in the "Correction" section. The "Badges" tab is added if awarding badges is enabled in the course.
 
@@ -27,17 +27,19 @@ Only when the selected condition is met does OpenOlat show the participants the 
 
 ## Tab "Test configuration" {: #tab_configuration}
 
-If assessments already exist for the test, OpenOlat displays the settings under "Grading configuration" in this tab as read-only: "Levels/Grading" and "Include in course assessment". With "Enable edit mode" you make them editable again, see [Read-only assessment configuration](../Course_Elements/index.md#assessment_config_read_only). The read-only mode only exists in the course element "Test", not in the self-test and not in the questionnaire. [:octicons-tag-16:{ title="from Release 21.1 (OO-9647)" }](https://track.frentix.com/issue/OO-9647)
+As long as you have not selected a test, the tab "Test configuration" shows the message "No test selected yet" and offers three ways:
 
-If you have not yet selected a test, a corresponding message will appear in the "Test configuration" tab. You can now "Select" or "Import" an existing test or "Create" a new test.
+* **Select**: You link the course element to a test that already exists as a learning resource.
+* **Create**: You create a new learning resource test, which OpenOlat links to the course element right away.
+* **Import**: You import a test that exists as a file.
 
-Click on "Select" to assign a test to the course element. The following dialog also offers the options for creating and importing. Here you select or create the test that you assign to the course element "Test". You then define further settings, for example the type of correction or the display of the test results.
+With "Select", the dialog "Select test" opens. It first shows the view "My tests" with all tests you own. Click the row of a test and then "Select" to assign the test to the course element. Which tests the other views show and what the tip in the dialog means is described under [Selecting a learning resource](../General_Configuration_of_Course_Elements.md#select_learning_resource).
 
-If the course element is already linked to a test, the tab "Test configuration" shows the name of the test and further information. With "Edit learning resource", you edit the test.
+If the course element is already linked to a test, the tab "Test configuration" shows the title of the test and below it details such as "Question types", "Achievable score", "Output success status" and "Runs in this course". With "Preview", you open a preview of the test. With the button "Edit learning resource", you open the test learning resource and edit the test; to a newly created test, you add the questions there. Owners of the test, learning resource managers and administrators see this button.
 
-Via the "Preview" button, you open a preview of the test; via the "Replace" button, you replace the test by selecting, creating or importing another test. If test results already exist for the test, you receive a message when replacing it, and OpenOlat creates an archive file that you can save. What happens to previous test runs and assessments when you replace a test is described in the section [Replacing tests that have already been edited](Test_Results.md#tab_replace_tests).
+With "Replace", you select another test; via the arrow next to it, you import one with "Import". If test results already exist for the test, you receive a message when replacing it, and OpenOlat creates an archive file that you can save. What happens to previous test runs and assessments when you replace a test is described in the section [Replacing tests that have already been edited](Test_Results.md#tab_replace_tests).
 
-You configure an added test in more detail as follows. The tab shows the settings in this order: at the top "Relative dates" and "Set assessment period", below that the legend "Grading configuration", below that "Correction" and finally the legend "Report".
+If a test is linked, the tab shows the settings in this order: at the top "Relative dates" and "Set assessment period", below that the legend "Grading configuration", below that "Correction" and finally the legend "Report".
 
 ### Set assessment period [:octicons-tag-16:{ title="from Release 12.3 (OO-3146)" }](https://track.frentix.com/issue/OO-3146) {: #assessment_period}
 
@@ -47,7 +49,7 @@ If nothing is activated here, the test is accessible at all times, provided ther
 
 ### Section Grading configuration {: #section_test}
 
-Under the legend "Grading configuration" you define whether OpenOlat assesses the test with levels/grading and whether it counts towards the course assessment. If assessments already exist, the message with the button "Enable edit mode" appears here.
+Under the legend "Grading configuration" you define whether OpenOlat assesses the test with levels/grading and whether it counts towards the course assessment. If assessments already exist for the test, OpenOlat displays "Levels/Grading" and "Include in course assessment" as read-only. With "Enable edit mode" you make the settings editable again, see [Read-only assessment configuration](../Course_Elements/index.md#assessment_config_read_only). [:octicons-tag-16:{ title="from Release 21.1 (OO-9647)" }](https://track.frentix.com/issue/OO-9647)
 
 #### Levels/Grading {: #grading}
 
@@ -55,7 +57,7 @@ Select one of the given rating scales, for example grades, levels or emojis, and
 
 #### Include in course assessment {: #include_in_course_assessment}
 
-If you switch off this toggle, the test is not taken into account in the course assessment of a [learning path course](../Learning_path_course/index.md). This setting is not available for a conventional course.
+The toggle exists in [learning path courses](../Learning_path_course/index.md). If it is switched on, the test counts towards the course assessment.
 
 #### Scaling factor for course assessment {: #score_scaling}
 
@@ -83,7 +85,7 @@ The field appears with the two manual options. With "Released", the participants
 
 ### Section Report {: #section_report}
 
-Here you define whether and in what form the participants see their test results and their performance status. If you select nothing here, the participants do not receive any information.
+Here you define whether and in what form the participants see their test results and their performance status.
 
 #### Show performance summary on test homepage {: #show_score_info}
 
@@ -115,7 +117,7 @@ If the "Show question title" option is not selected but menu navigation is enabl
 
 !!! info "Important"
 
-    These adjustments in the test have no effect on the configuration of the test learning resource itself.
+    These adjustments apply to the test in this course element. The test learning resource keeps its own configuration.
 
 In addition, you set up an information text (HTML page) for the test, which the participants see on the start page of the test above the start button. To do this, click on "Create", "Select" or "Import" in the "Information (HTML page)" section of the "Options" tab.
 
@@ -137,7 +139,7 @@ Here you define whether participants may send live chat requests to the coaches 
 
 Here you activate and configure a highscore overview for a test. This overview compares the test results of the participants and ranks the individual result in comparison.
 
-![Show Highscore with relative dates, starting date and anonymization, below four display options](../assets/course_element_test_highscore_v1_en.png){ class="shadow lightbox" title="HighScore tab of the course element Test · 2026.10.01" }
+![Show Highscore with relative dates, starting date and anonymization, below four display options](../assets/course_element_test_highscore_v2_en.png){ class="shadow lightbox" title="HighScore tab of the course element Test · 2026.12.17" }
 
 First activate "Show Highscore". Under "Starting Date (optional)" you define from when the highscore appears. With "Relative dates" you specify this date relative to an event, for example the first course visit. With "Anonymize usernames", the participants appear in the highscore without first and last names.
 
@@ -193,6 +195,7 @@ If owners of the course have activated the awarding of badges under `Course > Ad
 [Course Element "Test" >](index.md)<br>
 [Evaluate and manage tests >](Test_Results.md)<br>
 [Learning path course - Course editor >](../Learning_path_course_Course_editor.md)<br>
+[Course elements in the Course editor >](../General_Configuration_of_Course_Elements.md)<br>
 [Course elements at a glance >](../Course_Elements/index.md)<br>
 [How do I prepare an online exam? >](../../../manual_how-to/exam_preparation/exam_preparation.md)<br>
 [Learning path course - Overview >](../Learning_path_course/index.md)<br>

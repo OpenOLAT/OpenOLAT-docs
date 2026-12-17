@@ -3,7 +3,7 @@
 
 Für Betreuer:innen kann ein gemeinsamer Ordner zur Ablage von Dateien eingerichtet werden. Den Ordner öffnen Betreuer:innen und Besitzer:innen des Kurses, ausserdem Personen mit dem Recht "Kurseditor".
 
-![Administrationsmenü eines Kurses mit hervorgehobenem Eintrag "Unterlagen Betreuer:innen" zum Öffnen des Betreuer:innen-Ordners](assets/course_coach_files_v1_de.png){ class="shadow lightbox" title="Menü Administration eines Kurses" }
+![Im Menü Administration eines Kurses öffnen Betreuer:innen und Besitzer:innen mit dem Eintrag Unterlagen Betreuer:innen den gemeinsamen Ordner für ihre Dateien](assets/course_coach_files_v2_de.png){ class="shadow lightbox" title="Menü Administration eines Kurses · 2026.12.17" }
 
 
 Damit der Eintrag "Unterlagen Betreuer:innen" im Menü "Administration" des Kurses erscheint, schalten Besitzer:innen des Kurses zuerst unter `Kurs > Administration > Einstellungen > Tab "Optionen"` die Option "Unterlagen Betreuer:innen Ordner" ein.

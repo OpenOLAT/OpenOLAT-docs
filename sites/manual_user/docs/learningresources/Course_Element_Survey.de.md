@@ -27,7 +27,7 @@ Wenn Sie noch kein Formular für Ihre Umfrage erstellt haben, zeigt die Anleitun
 
 Weitere Informationen rund um Formulare finden Sie auf der Seite [Formulare - Übersicht](Form/index.de.md).
 
-## Formular in Umfragen {: #forms_in_surveys}
+## Formular in Umfragen [:octicons-tag-16:{ title="ab Release 13.0 (OO-3676)" }](https://track.frentix.com/issue/OO-3676){:target="_blank"} {: #forms_in_surveys}
 
 Im Kursbaustein "Umfrage" dient die Lernressource "Formular" als Fragebogen. Besitzer:innen des Kurses binden so Fragebögen in ihren Kurs ein, und Teilnehmende füllen die bereitgestellten Umfragen aus. Wer die Ergebnisse sieht, legen Sie in den Berechtigungen des Kursbausteins fest.
 
@@ -45,25 +45,25 @@ Herkömmliche Kurse haben stattdessen die Tabs "Sichtbarkeit" und "Zugang". Dort
 
 ### Tab "Umfrage" {: #survey}
 
-Im Tab "Umfrage" konfigurieren Sie die Umfrage. Im ersten Schritt wählen Sie ein bestehendes Formular aus oder legen ein neues an. Solange kein Formular gewählt ist, bietet der Tab drei Wege an:
+Im Tab "Umfrage" konfigurieren Sie die Umfrage: `Kurs > Administration > Kurseditor > Kursbaustein "Umfrage" > Tab "Umfrage"`. Im ersten Schritt wählen Sie ein bestehendes Formular aus oder legen ein neues an. Solange kein Formular gewählt ist, bietet der Tab drei Wege an:
 
-* **Auswählen**: Sie verbinden den Kursbaustein mit einem Formular, das bereits als Lernressource besteht. Der Dialog "Formular auswählen" zeigt unter "Meine Einträge" alle Formulare, deren Besitzer:in Sie sind. Mit einem Klick auf den Haken in der Spalte "Auswählen" fügen Sie ein Formular dem Kurs hinzu.
+* **Auswählen**: Sie verbinden den Kursbaustein mit einem Formular, das bereits als Lernressource besteht. Der Dialog "Formular auswählen" zeigt zuerst die Ansicht "Meine Formulare" mit allen Formularen, deren Besitzer:in Sie sind. Klicken Sie auf die Zeile eines Formulars und dann auf "Auswählen", um das Formular dem Kurs hinzuzufügen. Welche Formulare die übrigen Ansichten zeigen und was der Tipp im Dialog bedeutet, steht unter [Lernressource auswählen](General_Configuration_of_Course_Elements.de.md#select_learning_resource).
 * **Erstellen**: Sie legen eine neue Lernressource "Formular" an, die OpenOlat gleich mit dem Kursbaustein verbindet.
 * **Import**: Sie importieren ein Formular, das als Datei vorliegt.
 
-![Zwei eigene Formulare unter Meine Einträge, markiert ist die Spalte Auswählen mit dem Haken je Formular](assets/course_element_survey_choose_form_v1_de.png){ class="shadow lightbox" title="Dialog Formular auswählen · 2026.11.03" }
+![Der Dialog öffnet in der Ansicht Meine Formulare: ein Klick auf die Zeile wählt das Formular, Auswählen verbindet es mit der Umfrage](assets/course_element_survey_choose_form_v2_de.png){ class="shadow lightbox" title="Dialog Formular auswählen · 2026.12.17" }
 
-Ein neu erstelltes Formular enthält zunächst noch keine Elemente, Fragen oder Textfelder. Diese fügen Sie im [Formulareditor](Form_Editor/index.de.md) hinzu.
+Ein neu erstelltes Formular ist leer. Elemente, Fragen und Textfelder fügen Sie im [Formulareditor](Form_Editor/index.de.md) hinzu.
 
 Ein Formular, das Sie direkt im Kurseditor erstellen, legt OpenOlat als neue Lernressource "Formular" an. Sie finden es auch im [Autorenbereich](../area_modules/Authoring/index.de.md) unter "Meine Einträge" und binden es in weiteren Kursen ein.
 
-Ist ein Formular gewählt, zeigt der Tab seinen Titel und die Zahl der "Antworten in diesem Kurs". Mit "Vorschau" sehen Sie das Formular so, wie Teilnehmende es ausfüllen. Mit dem Button "Lernressource bearbeiten" öffnen Sie die Lernressource "Formular" und gestalten das Formular im Formulareditor. Ist das Formular schon passend eingerichtet, ist keine Bearbeitung nötig. Den Button sehen Besitzer:innen des Formulars, Lernressourcenverwalter:innen und Administrator:innen. Mit "Ersetzen" wählen Sie ein anderes Formular, über den Pfeil daneben importieren Sie eines mit "Import".
+Ist ein Formular gewählt, zeigt der Tab seinen Titel und die Zahl der "Antworten in diesem Kurs". Daran sehen Sie, ob das Formular in diesem Kurs schon benutzt wird. Mit "Vorschau" sehen Sie das Formular so, wie Teilnehmende es ausfüllen. Mit dem Button "Lernressource bearbeiten" öffnen Sie die Lernressource "Formular" und gestalten das Formular im Formulareditor. Den Button sehen Besitzer:innen des Formulars, Lernressourcenverwalter:innen und Administrator:innen. Mit "Ersetzen" wählen Sie ein anderes Formular, über den Pfeil daneben importieren Sie eines mit "Import".
 
 ![Gewähltes Formular mit der Anzahl Antworten in diesem Kurs, die Buttons Ersetzen und Lernressource bearbeiten sind markiert](assets/course_element_survey_tab_survey_v1_de.png){ class="shadow lightbox" title="Tab Umfrage im Kurseditor · 2026.11.03" }
 
 !!! warning "Achtung"
 
-    Sobald mindestens eine Person das Formular geöffnet hat, lässt es sich nicht mehr ersetzen. Klicken Sie dann auf "Ersetzen", zeigt OpenOlat die Meldung "Das Formular kann nicht mehr geändert werden." Brauchen Sie ein anderes Formular, legen Sie einen neuen Kursbaustein "Umfrage" an und binden das gewünschte Formular dort ein.
+    Sobald mindestens eine Person das Formular in der Umfrage geöffnet hat, lässt es sich nicht mehr ersetzen. Der Tab bietet dann nur noch "Vorschau" und "Lernressource bearbeiten" an. Öffnet jemand das Formular, während Sie den Tab bearbeiten, meldet OpenOlat beim Ersetzen "Das Formular kann nicht mehr geändert werden." Brauchen Sie ein anderes Formular, legen Sie einen neuen Kursbaustein "Umfrage" an und binden das gewünschte Formular dort ein. [Setzen Sie die Umfrage zurück](#reset_surveys), lässt sich das Formular wieder ersetzen, bis es erneut jemand öffnet.
 
 Im Bereich "Berechtigungen" des Tabs "Umfrage" legen Sie fest, wer an der Umfrage teilnimmt ("Teilnahme durch") und für wen die Resultate sichtbar sind ("Resultate sichtbar für"). Folgende Rollen stehen jeweils zur Auswahl:
 
@@ -80,9 +80,9 @@ Welche Rollen in einem neu eingefügten Kursbaustein vorgewählt sind, gibt die 
 
 !!! tip "Tipp"
 
-    Damit eine Personengruppe die Umfrage ausfüllen kann, muss auch der Kurs für diese Personengruppe freigegeben sein. Sollen zum Beispiel auch externe Personen (Gäste) die Umfrage ausfüllen, braucht der Kurs ein Angebot für Gäste, siehe [Zugangskonfiguration / Freigabe](../learningresources/Access_configuration.de.md). Eine Freigabe für Gäste gibt es nur bei herkömmlichen Kursen, nicht bei Lernpfadkursen.
+    Damit eine Personengruppe die Umfrage ausfüllen kann, muss auch der Kurs für diese Personengruppe freigegeben sein. Sollen zum Beispiel auch externe Personen (Gäste) die Umfrage ausfüllen, braucht der Kurs ein Angebot für Gäste, siehe [Zugangskonfiguration / Freigabe](../learningresources/Access_configuration.de.md). Eine Freigabe für Gäste gibt es nur bei herkömmlichen Kursen.
 
-Sobald jemand das Formular aufgerufen hat, ändern Sie das Formular im Kurs mit dem Button "Lernressource bearbeiten" nur noch eingeschränkt: Texte lassen sich ändern, Blöcke aber nicht mehr verschieben, hinzufügen oder löschen. Im Formular erscheint dann die Meldung "Die Ressource wird bereits verwendet. Die Bearbeitung ist beschränkt."
+Sobald jemand das Formular aufgerufen hat, ändern Sie das Formular im Kurs mit dem Button "Lernressource bearbeiten" nur noch eingeschränkt: Sie ändern die Texte, die Blöcke selbst und ihre Reihenfolge bleiben fest. Im Formular erscheint dann die Meldung "Die Ressource wird bereits verwendet. Die Bearbeitung ist beschränkt."
 
 
 ### Ansicht {: #view}
@@ -131,6 +131,7 @@ Besitzer:innen des Kurses setzen eine Umfrage im Menü mit den drei Punkten des 
 [Wissensüberprüfung >](Course_Elements/Assessment/index.de.md)<br>
 [Wie erstelle ich eine Formular-Lernressource? >](../../manual_how-to/create_a_form/create_a_form.de.md)<br>
 [Der Formulareditor >](Form_Editor/index.de.md)<br>
+[Kursbausteine im Kurseditor >](General_Configuration_of_Course_Elements.de.md)<br>
 [Formulare - Übersicht >](Form/index.de.md)<br>
 [Lernpfadkurs - Kurseditor >](../learningresources/Learning_path_course_Course_editor.de.md)<br>
 [Autorenbereich - Übersicht >](../area_modules/Authoring/index.de.md)<br>

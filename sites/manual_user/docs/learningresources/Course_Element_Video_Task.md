@@ -20,7 +20,7 @@ With the course element "Video task" you use learning resources "Video" for inte
 ---
 
 
-## Tasks [:octicons-tag-16:{ title="from Release 17.2 (OO-6643)" }](https://track.frentix.com/issue/OO-6643)
+## Tasks [:octicons-tag-16:{ title="from Release 17.2 (OO-6643)" }](https://track.frentix.com/issue/OO-6643) {: #task_modes}
 
 ### Practice: Assign terms
 
@@ -42,7 +42,7 @@ In this mode, the segments (video sections) in the video are marked.
 
 ![Mode Practice: Identify situations selected, participants identify the video segments in which the matching term occurs](assets/course_element_video_task_mode_practice_identify_situations_v1_en.png){ width="272" class="shadow lightbox" title="Mode Practice: Identify situations in the Configuration tab · 2026.11.02" }
 
-In this mode, the segments (video sections) in the video are **not marked**.
+In this mode, the segments (video sections) in the video are not marked.
 
 **Example:**
 
@@ -58,7 +58,7 @@ In this mode, the segments (video sections) in the video are **not marked**.
 
 ![Mode Test: Identify situations selected, as in the practice but assessable](assets/course_element_video_task_mode_test_identify_situations_v1_en.png){ width="272" class="shadow lightbox" title="Mode Test: Identify situations in the Configuration tab · 2026.11.02" }
 
-In this mode, the segments (video sections) in the video are **not marked**.<br> Unlike the exercise, the test is **assessable**.
+In this mode, the segments (video sections) in the video are not marked. Unlike the exercise, the test is assessable.
 
 **Example:**
 
@@ -91,9 +91,9 @@ In the practice "Assign terms" you can additionally limit the "Number of answer 
 
 Each course element "Video task" needs a learning resource "Video".
 
-This is an MP4 file that you upload in the authoring area, or a link to a video on the internet, for example on YouTube.
+This is an MP4 file that you upload in the authoring area or directly in the course element, or a link to a video on the internet, for example on YouTube.
 
-In OpenOlat you add the elements in the table to the MP4 file. The file together with these elements forms the learning resource "Video", which is listed in the authoring area.
+In OpenOlat you add the elements in the table to the video. The video together with these elements forms the learning resource "Video", which is listed in the authoring area.
 
 In order to assign segments (video sections), the video task needs a learning resource "Video" in which segments have been created.
 
@@ -119,7 +119,7 @@ In order to assign segments (video sections), the video task needs a learning re
 
 ### Step 1
 
-Create a learning resource "Video" in the authoring area. Open the video editor and add segments and terms. [Find out more >](../../manual_user/learningresources/Learning_resource_Video.md#video_segments)
+Add a learning resource "Video" in the authoring area: with "Import file" from a video file, or via the arrow "More actions" next to "Import file" with "Embed via URL". Open the video editor and add segments and terms. [Find out more >](Learning_resource_Video.md#video_segments)
 
 ### Step 2
 
@@ -130,7 +130,17 @@ Add a course element "Video task" to the course.
 In the tab "Configuration" of the course element:
 
 1. Select the learning resource "Video" with the prepared segments.
-2. Select the desired task under "Modes".
+2. Select the desired [task](#task_modes) under "Modes".
+
+As long as no video is selected, the tab shows the note "No video selected yet" and offers three ways:
+
+* **Select**: You connect the course element with a video that already exists as a learning resource.
+* **Import**: You upload a video file. OpenOlat creates a new learning resource "Video" from it, whose segments you then create in the video editor.
+* **Embed via URL**: You embed a video by its address on the internet, for example from YouTube. OpenOlat creates a new learning resource "Video" from it, whose segments you then create in the video editor.
+
+With "Select", the dialog "Select video" opens. It first shows the view "My videos" with all videos you own. Click the row of a video and then "Select" to assign the video to the video task. Which videos the other views show and what the tip in the dialog means is described under [Selecting a learning resource](General_Configuration_of_Course_Elements.md#select_learning_resource).
+
+Once a video is selected, the tab shows its title and the number of "Terms" and "Segments". If "Segments" shows 0, the video lacks the segments for the video task. How to add them is described in the tip under step 4. With "Preview" you play the video. With "Replace" you select a different video; via the arrow next to it, you import one with "Import" or embed one with "Embed via URL". Before OpenOlat replaces the previous video, you confirm the change in the dialog "Replace video". If participants have already worked on the video in a video task, the tab shows the note "The learning resource is already used for the assessment. Editing is limited."
 
 ### Step 4
 
@@ -139,11 +149,11 @@ Check in the tab "Configuration":
 * Under "Terms used" the correct terms are selected.
 * Under "Order of terms in the video task" the order is correct.
 
-Under "Display video elements", "Segments" is always selected and cannot be deselected.
+Under "Display video elements", "Segments" is permanently selected.
 
 !!! tip "Tip"
 
-    With "Edit learning resource" you open the video editor and continue editing the segments.
+    With the button "Edit learning resource" you open the learning resource "Video". There you edit the segments under `Administration > Video editor`. Owners of the video, learning resource managers and administrators see the button.
 
 ### Tab "Assessment" [:octicons-tag-16:{ title="from Release 21.1 (OO-9647)" }](https://track.frentix.com/issue/OO-9647){:target="_blank"} {: #tab_assessment}
 
@@ -184,7 +194,7 @@ At the end of the exercise, OpenOlat shows a summary, and with "Show solution" p
 
 ![Result after an exercise attempt with the number of correctly matched video segments per answer attempt, buttons for another attempt, showing the solution and finishing the task](assets/course_element_video_task_practice_result_v1_en.png){ class="shadow lightbox" title="Result of a practice attempt · 2026.11.02" }
 
-During a **test**, on the other hand, the participants do not receive any feedback. At the end, the performance summary shows the number of attempts and, depending on the settings in the "Assessment" tab, also the score and the success status. (If further attempts are allowed, the task definition and the button for starting the video task will also appear again.)
+During a test, on the other hand, the participants do not receive any feedback. At the end, the performance summary shows the number of attempts and, depending on the settings in the "Assessment" tab, also the score and the success status. (If further attempts are allowed, the task definition and the button for starting the video task will also appear again.)
 
 ![Performance summary after a test attempt with success status, score and attempts, below it the task definition again with the button Start video task](assets/course_element_video_task_test_result_v1_en.png){ class="shadow lightbox" title="Final view of the video task in test mode · 2026.11.02" }
 
@@ -249,10 +259,14 @@ In the tab "Participants", owners and coaches of the course see the results of e
 
 ## Further information {: #further_information}
 
+**Mentioned on this page**<br>
 [Assessment >](Course_Elements/Assessment/index.md)<br>
-[Learning resource: Video >](../../manual_user/learningresources/Learning_resource_Video.md)<br>
-[Course elements at a glance >](Course_Elements/index.md)<br>
-[Course Element "Video" >](../../manual_user/learningresources/Course_Element_Video.md)<br>
+[Learning resource: Video >](Learning_resource_Video.md)<br>
+[Course elements in the Course editor >](General_Configuration_of_Course_Elements.md)<br>
+[Course elements at a glance >](Course_Elements/index.md)
+
+**Further reading**<br>
+[Course Element "Video" >](Course_Element_Video.md)<br>
 [Assessment tool - overview >](Assessment_tool_overview/index.md)
 
 [To the top of the page ^](#video_task)

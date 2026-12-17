@@ -5,7 +5,7 @@ Sie haben einen Test in Ihren Kurs eingebunden und legen nun fest, welchen Test 
 
 Den Kurseditor öffnen Besitzer:innen des Kurses, Lernressourcenverwalter:innen und Administrator:innen sowie Personen mit dem Recht "Kurseditor". Öffnen Sie den Kurseditor über `Kurs > Administration > Kurseditor`. Fügen Sie einen Kursbaustein "Test" hinzu oder wählen Sie einen bereits hinzugefügten Kursbaustein "Test". Sie sehen nun die folgenden Tabs:
 
-![Zehn Tabs zur Konfiguration eines Kursbausteins Test, von Titel und Beschreibung bis Erinnerungen, der Tab Korrektor:innen ausgegraut](../assets/course_element_test_editor_tabs_v1_de.png){ class="shadow lightbox" title="Kursbaustein Test im Kurseditor · 2026.10.01" }
+![Zehn Tabs zur Konfiguration eines Kursbausteins Test, von Titel und Beschreibung bis Erinnerungen, der Tab Korrektor:innen ausgegraut](../assets/course_element_test_editor_tabs_v2_de.png){ class="shadow lightbox" title="Kursbaustein Test im Kurseditor · 2026.12.17" }
 
 Die Tabs "Titel und Beschreibung" sowie "Layout" sind bei allen Kursbausteinen gleich. Der Tab "Korrektor:innen" ist nur aktiv, wenn im Abschnitt "Korrektur" die Option "Manuell durch Korrektor:innen" gewählt ist. Der Tab "Badges" kommt hinzu, wenn im Kurs die Vergabe von Badges aktiviert ist.
 
@@ -27,17 +27,19 @@ Erst wenn die gewählte Bedingung erfüllt ist, zeigt OpenOlat den Teilnehmenden
 
 ## Tab "Test-Konfiguration" {: #tab_configuration}
 
-Sind für den Test bereits Bewertungen vorhanden, zeigt OpenOlat in diesem Tab die Einstellungen unter "Konfiguration Bewertung" schreibgeschützt an: "Bewertung mit Einstufung/Noten" und "Bei Kurs-Bewertung berücksichtigen". Mit "Bearbeitungsmodus aktivieren" machen Sie sie wieder bearbeitbar, siehe [Schreibschutz der Bewertungskonfiguration](../Course_Elements/index.de.md#assessment_config_read_only). Den Schreibschutz gibt es nur im Kursbaustein "Test", nicht im Selbsttest und nicht im Fragebogen. [:octicons-tag-16:{ title="ab Release 21.1 (OO-9647)" }](https://track.frentix.com/issue/OO-9647)
+Solange Sie keinen Test ausgewählt haben, zeigt der Tab "Test-Konfiguration" den Hinweis "Noch kein Test ausgewählt" und bietet drei Wege an:
 
-Wenn Sie noch keinen Test ausgewählt haben, erscheint im Tab "Test-Konfiguration" ein entsprechender Hinweis. Sie können nun einen vorhandenen Test "Auswählen" oder "Importieren" oder einen neuen Test "Erstellen".
+* **Auswählen**: Sie verbinden den Kursbaustein mit einem Test, der bereits als Lernressource besteht.
+* **Erstellen**: Sie legen eine neue Lernressource Test an, die OpenOlat gleich mit dem Kursbaustein verbindet.
+* **Import**: Sie importieren einen Test, der als Datei vorliegt.
 
-Klicken Sie auf "Auswählen", um dem Kursbaustein einen Test zuzuordnen. Im folgenden Dialog stehen auch die Optionen zum Erstellen und Importieren zur Wahl. Hier wählen oder erstellen Sie den Test, den Sie dem Kursbaustein "Test" zuordnen. Anschliessend legen Sie weitere Einstellungen fest, zum Beispiel die Art der Korrektur oder die Darstellung der Testresultate.
+Mit "Auswählen" öffnet sich der Dialog "Test auswählen". Er zeigt zuerst die Ansicht "Meine Tests" mit allen Tests, deren Besitzer:in Sie sind. Klicken Sie auf die Zeile eines Tests und dann auf "Auswählen", um den Test dem Kursbaustein zuzuordnen. Welche Tests die übrigen Ansichten zeigen und was der Tipp im Dialog bedeutet, steht unter [Lernressource auswählen](../General_Configuration_of_Course_Elements.de.md#select_learning_resource).
 
-Ist der Kursbaustein bereits mit einem Test verbunden, zeigt der Tab "Test-Konfiguration" den Namen des Tests und weitere Angaben dazu. Mit "Lernressource bearbeiten" bearbeiten Sie den Test.
+Ist der Kursbaustein bereits mit einem Test verbunden, zeigt der Tab "Test-Konfiguration" den Titel des Tests und darunter Angaben wie "Fragetypen", "Erreichbare Punkte", "Erfolgsstatus ausgeben" und "Durchläufe in diesem Kurs". Mit "Vorschau" öffnen Sie eine Vorschau des Tests. Mit dem Button "Lernressource bearbeiten" öffnen Sie die Lernressource Test und bearbeiten den Test, einem neu erstellten Test fügen Sie dort die Fragen hinzu. Den Button sehen Besitzer:innen des Tests, Lernressourcenverwalter:innen und Administrator:innen.
 
-Über den Button "Vorschau" öffnen Sie eine Vorschau des Tests, über den Button "Ersetzen" tauschen Sie den Test aus, indem Sie einen anderen Test wählen, erstellen oder importieren. Liegen für den Test bereits Testresultate vor, erhalten Sie beim Austauschen einen Hinweis, und OpenOlat erstellt eine Archivdatei, die Sie speichern können. Was beim Austauschen mit bisherigen Testläufen und Bewertungen geschieht, beschreibt der Abschnitt [Bereits bearbeitete Tests austauschen](Test_Results.de.md#tab_replace_tests).
+Mit "Ersetzen" wählen Sie einen anderen Test aus, über den Pfeil daneben importieren Sie einen mit "Import". Liegen für den Test bereits Testresultate vor, erhalten Sie beim Ersetzen einen Hinweis, und OpenOlat erstellt eine Archivdatei, die Sie speichern können. Was beim Ersetzen mit bisherigen Testläufen und Bewertungen geschieht, beschreibt der Abschnitt [Bereits bearbeitete Tests austauschen](Test_Results.de.md#tab_replace_tests).
 
-Einen hinzugefügten Test konfigurieren Sie wie folgt genauer. Der Tab zeigt die Einstellungen in dieser Reihenfolge: zuoberst "Relatives Datum" und "Testzeitraum festlegen", darunter die Legende "Konfiguration Bewertung", darunter "Korrektur" und zuletzt die Legende "Report".
+Ist ein Test verbunden, zeigt der Tab die Einstellungen in dieser Reihenfolge: zuoberst "Relatives Datum" und "Testzeitraum festlegen", darunter die Legende "Konfiguration Bewertung", darunter "Korrektur" und zuletzt die Legende "Report".
 
 ### Testzeitraum festlegen [:octicons-tag-16:{ title="ab Release 12.3 (OO-3146)" }](https://track.frentix.com/issue/OO-3146) {: #assessment_period}
 
@@ -47,7 +49,7 @@ Ist hier nichts aktiviert, ist der Test jederzeit zugänglich, sofern an anderer
 
 ### Abschnitt Konfiguration Bewertung {: #section_test}
 
-Unter der Legende "Konfiguration Bewertung" legen Sie fest, ob OpenOlat den Test mit Einstufung/Noten bewertet und ob er in die Kurs-Bewertung einfliesst. Sind bereits Bewertungen vorhanden, steht hier der Hinweis mit dem Button "Bearbeitungsmodus aktivieren".
+Unter der Legende "Konfiguration Bewertung" legen Sie fest, ob OpenOlat den Test mit Einstufung/Noten bewertet und ob er in die Kurs-Bewertung einfliesst. Sind für den Test bereits Bewertungen vorhanden, zeigt OpenOlat "Bewertung mit Einstufung/Noten" und "Bei Kurs-Bewertung berücksichtigen" schreibgeschützt an. Mit "Bearbeitungsmodus aktivieren" machen Sie die Einstellungen wieder bearbeitbar, siehe [Schreibschutz der Bewertungskonfiguration](../Course_Elements/index.de.md#assessment_config_read_only). [:octicons-tag-16:{ title="ab Release 21.1 (OO-9647)" }](https://track.frentix.com/issue/OO-9647)
 
 #### Bewertung mit Einstufung/Noten {: #grading}
 
@@ -55,7 +57,7 @@ Wählen Sie eine der vorgegebenen Bewertungsskalen, zum Beispiel Noten, Niveaust
 
 #### Bei Kurs-Bewertung berücksichtigen {: #include_in_course_assessment}
 
-Schalten Sie diesen Schalter aus, bleibt der Test bei der Kurs-Bewertung in einem [Lernpfadkurs](../Learning_path_course/index.de.md) unberücksichtigt. Bei einem herkömmlichen Kurs ist diese Einstellung nicht vorhanden.
+Den Schalter gibt es in [Lernpfadkursen](../Learning_path_course/index.de.md). Ist er eingeschaltet, fliesst der Test in die Kurs-Bewertung ein.
 
 #### Skalierungsfaktor für Kurs-Bewertung {: #score_scaling}
 
@@ -83,7 +85,7 @@ Das Feld erscheint bei den beiden manuellen Optionen. Mit "Freigegeben" sehen di
 
 ### Abschnitt Report {: #section_report}
 
-Hier legen Sie fest, ob und in welcher Form die Teilnehmenden ihre Testergebnisse und ihren Leistungsstatus sehen. Wählen Sie hier nichts aus, erhalten die Teilnehmenden keinerlei Informationen.
+Hier legen Sie fest, ob und in welcher Form die Teilnehmenden ihre Testergebnisse und ihren Leistungsstatus sehen.
 
 #### Leistungsübersicht auf Test-Startseite anzeigen {: #show_score_info}
 
@@ -115,7 +117,7 @@ Ist die Option "Fragetitel anzeigen" nicht markiert, die Menü-Navigation aber e
 
 !!! info "Wichtig"
 
-    Diese Anpassungen im Test haben keine Auswirkungen auf die Konfiguration der Lernressource Test selbst.
+    Diese Anpassungen gelten für den Test in diesem Kursbaustein. Die Lernressource Test behält ihre eigene Konfiguration.
 
 Zusätzlich richten Sie für den Test einen Informationstext (HTML-Seite) ein, den die Teilnehmenden auf der Startseite des Tests oberhalb der Start-Schaltfläche sehen. Klicken Sie dafür im Tab "Optionen" im Bereich "Informationstext (HTML-Seite)" auf "Erstellen", "Auswählen" oder "Import".
 
@@ -137,7 +139,7 @@ Hier legen Sie fest, ob Teilnehmende während des Tests live Anfragen per Chat a
 
 Hier aktivieren und konfigurieren Sie für einen Test eine Highscore-Übersicht. Diese Übersicht vergleicht die Testergebnisse der Teilnehmenden und ordnet das individuelle Ergebnis im Vergleich ein.
 
-![Highscore anzeigen mit relativem Datum, Anfangsdatum und Anonymisierung, darunter vier Anzeigeoptionen](../assets/course_element_test_highscore_v1_de.png){ class="shadow lightbox" title="Tab HighScore des Kursbausteins Test · 2026.10.01" }
+![Highscore anzeigen mit relativem Datum, Anfangsdatum und Anonymisierung, darunter vier Anzeigeoptionen](../assets/course_element_test_highscore_v2_de.png){ class="shadow lightbox" title="Tab HighScore des Kursbausteins Test · 2026.12.17" }
 
 Aktivieren Sie zuerst "Highscore anzeigen". Unter "Anfangsdatum (optional)" legen Sie fest, ab wann die Rangliste erscheint. Mit "Relatives Datum" geben Sie dieses Datum relativ zu einem Ereignis an, zum Beispiel zum ersten Kursbesuch. Mit "Daten der Benutzer:innen anonymisieren" erscheinen die Teilnehmenden in der Rangliste ohne Vor- und Nachnamen.
 
@@ -158,7 +160,7 @@ Der Tab ist aktiv, wenn im Abschnitt "Korrektur" die Option "Manuell durch Korre
 
 ## Tab "E-Mail-Bestätigung" [:octicons-tag-16:{ title="ab Release 17.2.0 (OO-6672)" }](https://track.frentix.com/issue/OO-6672) {: #tab_email_confirmation}
 
-Aktivieren Sie die E-Mail Bestätigung, wenn die Teilnehmenden nach Abgabe des Tests eine Bestätigung erhalten sollen. Eine Kopie der E-Mail geht auf Wunsch auch an die Besitzer:innen des Kurses, die zuständigen Betreuer:innen oder an externe E-Mail-Adressen.
+Aktivieren Sie die "E-Mail-Bestätigung", wenn die Teilnehmenden nach Abgabe des Tests eine Bestätigung erhalten sollen. Eine Kopie der E-Mail geht auf Wunsch auch an die Besitzer:innen des Kurses, die zuständigen Betreuer:innen oder an externe E-Mail-Adressen.
 
 Für den Text der E-Mail verwenden Sie die Vorlage und einen voreingestellten Betreff mit dem Titel des Kursbausteins. Alternativ ändern Sie beides: Wählen Sie dazu bei "Vorlage" die Option "Eigener Text", um den Text zu bearbeiten oder komplett zu ändern.
 
@@ -193,6 +195,7 @@ Haben Besitzer:innen des Kurses unter `Kurs > Administration > Einstellungen > T
 [Kursbaustein "Test" >](index.de.md)<br>
 [Tests auswerten und verwalten >](Test_Results.de.md)<br>
 [Lernpfadkurs - Kurseditor >](../Learning_path_course_Course_editor.de.md)<br>
+[Kursbausteine im Kurseditor >](../General_Configuration_of_Course_Elements.de.md)<br>
 [Kursbausteine im Überblick >](../Course_Elements/index.de.md)<br>
 [Wie bereite ich eine Online-Prüfung vor? >](../../../manual_how-to/exam_preparation/exam_preparation.de.md)<br>
 [Lernpfadkurs - Überblick >](../Learning_path_course/index.de.md)<br>

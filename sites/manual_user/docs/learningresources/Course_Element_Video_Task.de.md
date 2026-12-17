@@ -20,7 +20,7 @@ Mit dem Kursbaustein "Videoaufgabe" verwenden Sie Lernressourcen "Video" für in
 ---
 
 
-## Aufgabenstellungen [:octicons-tag-16:{ title="ab Release 17.2 (OO-6643)" }](https://track.frentix.com/issue/OO-6643)
+## Aufgabenstellungen [:octicons-tag-16:{ title="ab Release 17.2 (OO-6643)" }](https://track.frentix.com/issue/OO-6643) {: #task_modes}
 
 ### Übung: Begriffe zuordnen
 
@@ -42,7 +42,7 @@ In diesem Modus sind die Segmente (Videoabschnitte) im Video markiert.
 
 ![Modus Übung: Situationen erkennen gewählt, die Teilnehmenden erkennen die Videoabschnitte, in denen der passende Begriff vorkommt](assets/course_element_video_task_mode_practice_identify_situations_v1_de.png){ width="272" class="shadow lightbox" title="Modus Übung: Situationen erkennen im Tab Konfiguration · 2026.11.02" }
 
-In diesem Modus sind die Segmente (Videoabschnitte) im Video **nicht markiert**.
+In diesem Modus sind die Segmente (Videoabschnitte) im Video nicht markiert.
 
 **Beispiel:**
 
@@ -58,7 +58,7 @@ In diesem Modus sind die Segmente (Videoabschnitte) im Video **nicht markiert**.
 
 ![Modus Test: Situationen erkennen gewählt, wie in der Übung, aber bewertbar](assets/course_element_video_task_mode_test_identify_situations_v1_de.png){ width="272" class="shadow lightbox" title="Modus Test: Situationen erkennen im Tab Konfiguration · 2026.11.02" }
 
-In diesem Modus sind die Segmente (Videoabschnitte) im Video **nicht markiert**.<br> Im Unterschied zur Übung ist der Test **bewertbar**. 
+In diesem Modus sind die Segmente (Videoabschnitte) im Video nicht markiert. Im Unterschied zur Übung ist der Test bewertbar.
 
 **Beispiel:**
 
@@ -92,9 +92,9 @@ In der Übung "Begriffe zuordnen" begrenzen Sie zusätzlich die "Anzahl Antwortv
 
 Jeder Kursbaustein "Videoaufgabe" braucht eine Lernressource "Video".
 
-Das ist eine MP4-Datei, die Sie im Autorenbereich hochladen, oder ein Link auf ein Video im Internet, zum Beispiel auf YouTube.
+Das ist eine MP4-Datei, die Sie im Autorenbereich oder direkt im Kursbaustein hochladen, oder ein Link auf ein Video im Internet, zum Beispiel auf YouTube.
 
-In OpenOlat ergänzen Sie die MP4-Datei um die Elemente in der Tabelle. Die Datei bildet mit diesen Elementen die Lernressource "Video", die im Autorenbereich aufgelistet ist.
+In OpenOlat ergänzen Sie das Video um die Elemente in der Tabelle. Das Video bildet mit diesen Elementen die Lernressource "Video", die im Autorenbereich aufgelistet ist.
 
 Um Segmente (Videoabschnitte) zuordnen zu können, braucht die Videoaufgabe eine Lernressource "Video", in der Segmente angelegt sind.
 
@@ -119,7 +119,7 @@ Um Segmente (Videoabschnitte) zuordnen zu können, braucht die Videoaufgabe eine
 
 ### Schritt 1
 
-Erstellen Sie im Autorenbereich eine Lernressource "Video". Öffnen Sie den Videoeditor und fügen Sie Segmente und Begriffe hinzu. [Mehr dazu >](../../manual_user/learningresources/Learning_resource_Video.de.md#video_segments)
+Legen Sie im Autorenbereich eine Lernressource "Video" an: mit "Datei importieren" aus einer Videodatei oder über den Pfeil "Weitere Aktionen" neben "Datei importieren" mit "Per URL einbinden". Öffnen Sie den Videoeditor und fügen Sie Segmente und Begriffe hinzu. [Mehr dazu >](Learning_resource_Video.de.md#video_segments)
 
 ### Schritt 2
 
@@ -130,7 +130,17 @@ Fügen Sie einen Kursbaustein "Videoaufgabe" in den Kurs ein.
 Im Tab "Konfiguration" des Kursbausteins:
 
 1. Wählen Sie die Lernressource "Video" mit den vorbereiteten Segmenten aus.
-2. Wählen Sie unter "Modus" die gewünschte Aufgabenstellung.
+2. Wählen Sie unter "Modus" die gewünschte [Aufgabenstellung](#task_modes).
+
+Solange kein Video ausgewählt ist, zeigt der Tab den Hinweis "Noch kein Video ausgewählt" und bietet drei Wege an:
+
+* **Auswählen**: Sie verbinden den Kursbaustein mit einem Video, das bereits als Lernressource besteht.
+* **Import**: Sie laden eine Videodatei hoch. OpenOlat legt daraus eine neue Lernressource "Video" an, deren Segmente Sie danach im Videoeditor anlegen.
+* **Per URL einbinden**: Sie binden ein Video über seine Adresse im Internet ein, zum Beispiel von YouTube. OpenOlat legt daraus eine neue Lernressource "Video" an, deren Segmente Sie danach im Videoeditor anlegen.
+
+Mit "Auswählen" öffnet sich der Dialog "Video auswählen". Er zeigt zuerst die Ansicht "Meine Videos" mit allen Videos, deren Besitzer:in Sie sind. Klicken Sie auf die Zeile eines Videos und dann auf "Auswählen", um das Video der Videoaufgabe zuzuordnen. Welche Videos die übrigen Ansichten zeigen und was der Tipp im Dialog bedeutet, steht unter [Lernressource auswählen](General_Configuration_of_Course_Elements.de.md#select_learning_resource).
+
+Ist ein Video ausgewählt, zeigt der Tab seinen Titel und die Zahl der "Begriffe" und "Segmente". Steht bei "Segmente" eine 0, fehlen dem Video die Segmente für die Videoaufgabe. Wie Sie sie ergänzen, steht im Tipp unter Schritt 4. Mit "Vorschau" spielen Sie das Video ab. Mit "Ersetzen" wählen Sie ein anderes Video aus, über den Pfeil daneben importieren Sie eines mit "Import" oder binden eines mit "Per URL einbinden" ein. Bevor OpenOlat das bisherige Video austauscht, bestätigen Sie den Wechsel im Dialog "Video auswechseln". Haben Teilnehmende das Video in einer Videoaufgabe bereits bearbeitet, zeigt der Tab den Hinweis "Die Lernressource wird bereits für die Auswertung verwendet. Die Bearbeitung ist begrenzt."
 
 ### Schritt 4
 
@@ -139,11 +149,11 @@ Prüfen Sie im Tab "Konfiguration":
 * Unter "Verwendete Begriffe" sind die richtigen Begriffe gewählt.
 * Unter "Reihenfolge der Begriffe in der Videoaufgabe" stimmt die Reihenfolge.
 
-Unter "Videoelemente anzeigen" ist "Segmente" immer gewählt und lässt sich nicht abwählen.
+Unter "Videoelemente anzeigen" ist "Segmente" fest gewählt.
 
 !!! tip "Tipp"
 
-    Mit "Lernressource bearbeiten" öffnen Sie den Videoeditor und bearbeiten die Segmente weiter.
+    Mit dem Button "Lernressource bearbeiten" öffnen Sie die Lernressource "Video". Die Segmente bearbeiten Sie dort unter `Administration > Videoeditor`. Den Button sehen Besitzer:innen des Videos, Lernressourcenverwalter:innen und Administrator:innen.
 
 ### Tab "Bewertung" [:octicons-tag-16:{ title="ab Release 21.1 (OO-9647)" }](https://track.frentix.com/issue/OO-9647){:target="_blank"} {: #tab_assessment}
 
@@ -184,7 +194,7 @@ Am Ende der Übung zeigt OpenOlat eine Zusammenfassung, und mit "Lösung anzeige
 
 ![Ergebnis nach einem Übungsversuch mit Anzahl korrekt zugeordneter Videoabschnitte je Antwortversuch, Buttons für weiteren Versuch, Lösung anzeigen und Aufgabe beenden](assets/course_element_video_task_practice_result_v1_de.png){ class="shadow lightbox" title="Resultat eines Übungsversuchs · 2026.11.02" }
 
-Während eines **Tests** erhalten die Teilnehmer:innen dagegen keinerlei Feedback. Am Ende zeigt die Leistungsübersicht die Anzahl der Lösungsversuche, je nach Einstellung im Tab "Bewertung" auch Punkte und Erfolgsstatus. (Falls weitere Versuche erlaubt sind, erscheint auch nochmals die Aufgabenstellung und der Button zum Starten der Videoaufgabe.)
+Während eines Tests erhalten die Teilnehmer:innen dagegen keinerlei Feedback. Am Ende zeigt die Leistungsübersicht die Anzahl der Lösungsversuche, je nach Einstellung im Tab "Bewertung" auch Punkte und Erfolgsstatus. (Falls weitere Versuche erlaubt sind, erscheint auch nochmals die Aufgabenstellung und der Button zum Starten der Videoaufgabe.)
 
 ![Leistungsübersicht nach einem Testversuch mit Erfolgsstatus, Punkten und Lösungsversuchen, darunter erneut die Aufgabenstellung mit dem Button Videoaufgabe starten](assets/course_element_video_task_test_result_v1_de.png){ class="shadow lightbox" title="Abschlussansicht der Videoaufgabe im Testmodus · 2026.11.02" }
 
@@ -248,10 +258,14 @@ Im Tab "Teilnehmer:innen" sehen Besitzer:innen und Betreuer:innen des Kurses die
 
 ## Weiterführende Informationen {: #further_information}
 
+**Auf dieser Seite erwähnt**<br>
 [Wissensüberprüfung >](Course_Elements/Assessment/index.de.md)<br>
-[Lernressource: Video >](../../manual_user/learningresources/Learning_resource_Video.de.md)<br>
-[Kursbausteine im Überblick >](Course_Elements/index.de.md)<br>
-[Kursbaustein "Video" >](../../manual_user/learningresources/Course_Element_Video.de.md)<br>
+[Lernressource: Video >](Learning_resource_Video.de.md)<br>
+[Kursbausteine im Kurseditor >](General_Configuration_of_Course_Elements.de.md)<br>
+[Kursbausteine im Überblick >](Course_Elements/index.de.md)
+
+**Weiterführend**<br>
+[Kursbaustein "Video" >](Course_Element_Video.de.md)<br>
 [Bewertungswerkzeug - Übersicht >](Assessment_tool_overview/index.de.md)
 
 [Zum Seitenanfang ^](#video_task)

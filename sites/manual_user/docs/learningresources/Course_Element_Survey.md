@@ -27,7 +27,7 @@ If you have not yet created a form for your survey, the instructions [How do I c
 
 Further information on forms can be found on the page [Forms - Overview](Form/index.md).
 
-## Forms in surveys {: #forms_in_surveys}
+## Forms in surveys [:octicons-tag-16:{ title="from Release 13.0 (OO-3676)" }](https://track.frentix.com/issue/OO-3676){:target="_blank"} {: #forms_in_surveys}
 
 In the course element "Survey", the learning resource "Form" serves as the questionnaire. Owners of the course include questionnaires in their course this way, and participants fill in the surveys provided. You define who sees the results in the user rights of the course element.
 
@@ -45,25 +45,25 @@ Conventional courses have the tabs "Visibility" and "Access" instead. There you 
 
 ### Tab "Survey" {: #survey}
 
-In the tab "Survey" you configure the survey. In the first step, you select an existing form or create a new one. As long as no form is selected, the tab offers three options:
+In the tab "Survey" you configure the survey: `Course > Administration > Course editor > Course element "Survey" > Tab "Survey"`. In the first step, you select an existing form or create a new one. As long as no form is selected, the tab offers three options:
 
-* **Select**: You connect the course element with a form that already exists as a learning resource. Under "My entries", the dialog "Choose form" shows all forms you own. With a click on the checkmark in the column "Select" you add a form to the course.
+* **Select**: You connect the course element with a form that already exists as a learning resource. The dialog "Select form" first shows the view "My forms" with all forms you own. Click the row of a form and then "Select" to add the form to the course. Which forms the other views show and what the tip in the dialog means is described under [Selecting a learning resource](General_Configuration_of_Course_Elements.md#select_learning_resource).
 * **Create**: You create a new learning resource "Form", which OpenOlat connects with the course element right away.
 * **Import**: You import a form that exists as a file.
 
-![Two own forms under My entries, the column Select with the checkmark per form is marked](assets/course_element_survey_choose_form_v1_en.png){ class="shadow lightbox" title="Dialog Choose form · 2026.11.03" }
+![The dialog opens in the view My forms: a click on the row selects the form, Select connects it with the survey](assets/course_element_survey_choose_form_v2_en.png){ class="shadow lightbox" title="Dialog Select form · 2026.12.17" }
 
-A newly created form does not yet contain any elements, questions or text fields. You add them in the [form editor](Form_Editor/index.md).
+A newly created form is empty. You add elements, questions and text fields in the [form editor](Form_Editor/index.md).
 
 OpenOlat creates a form that you create directly in the course editor as a new learning resource "Form". You also find it in the [Authoring area](../area_modules/Authoring/index.md) under "My entries" and include it in further courses.
 
-Once a form is selected, the tab shows its title and the number of "Responses in this course". With "Preview" you see the form the way participants fill it in. With the button "Edit learning resource" you open the learning resource "Form" and design the form in the form editor. If the form has already been set up appropriately, no editing is necessary. Owners of the form, learning resource managers and administrators see the button. With "Replace" you select a different form, with the arrow next to it you import one with "Import".
+Once a form is selected, the tab shows its title and the number of "Responses in this course". It shows you whether the form is already in use in this course. With "Preview" you see the form the way participants fill it in. With the button "Edit learning resource" you open the learning resource "Form" and design the form in the form editor. Owners of the form, learning resource managers and administrators see the button. With "Replace" you select a different form, with the arrow next to it you import one with "Import".
 
 ![Selected form with the number of responses in this course, the buttons Replace and Edit learning resource are highlighted](assets/course_element_survey_tab_survey_v1_en.png){ class="shadow lightbox" title="Tab Survey in the course editor · 2026.11.03" }
 
 !!! warning "Attention"
 
-    As soon as at least one person has opened the form, it can no longer be replaced. If you then click "Replace", OpenOlat shows the message "The form can not be replaced anymore." If you need a different form, create a new course element "Survey" and include the desired form there.
+    As soon as at least one person has opened the form in the survey, it can no longer be replaced. The tab then only offers "Preview" and "Edit learning resource". If someone opens the form while you are editing the tab, OpenOlat shows the message "The form can not be replaced anymore." when you replace it. If you need a different form, create a new course element "Survey" and embed the desired form there. If you [reset the survey](#reset_surveys), the form can be replaced again until someone opens it anew.
 
 In the section "User rights" of the tab "Survey", you define who takes part in the survey ("Participation by") and for whom the results are visible ("Results visible for"). The following roles are available for each:
 
@@ -80,9 +80,9 @@ Which roles are preselected in a newly inserted course element is defined in the
 
 !!! tip "Tip"
 
-    For a group of persons to be able to fill in the survey, the course must also be released for this group of persons. For example, if external persons (guests) are also to fill in the survey, the course needs an offer for guests, see [Access configuration](../learningresources/Access_configuration.md). A release for guests only exists for conventional courses, not for learning path courses.
+    For a group of persons to be able to fill in the survey, the course must also be released for this group of persons. For example, if external persons (guests) are also to fill in the survey, the course needs an offer for guests, see [Access configuration](../learningresources/Access_configuration.md). A release for guests only exists for conventional courses.
 
-As soon as someone has opened the form, you can only change the form in the course to a limited extent with the button "Edit learning resource": texts can be changed, but blocks can no longer be moved, added or deleted. The form then shows the message "The resource is already used. Editing is limited."
+As soon as someone has opened the form, you can only change the form in the course to a limited extent with the button "Edit learning resource": you change the texts, while the blocks themselves and their order stay fixed. The form then shows the message "The resource is already used. Editing is limited."
 
 ### View {: #view}
 
@@ -130,6 +130,7 @@ Owners of the course reset a survey with "Reset" in the menu with the three dots
 [Assessment >](Course_Elements/Assessment/index.md)<br>
 [How do I create a form learning resource? >](../../manual_how-to/create_a_form/create_a_form.md)<br>
 [The form editor >](Form_Editor/index.md)<br>
+[Course elements in the Course editor >](General_Configuration_of_Course_Elements.md)<br>
 [Forms - Overview >](Form/index.md)<br>
 [Learning path course - Course editor >](../learningresources/Learning_path_course_Course_editor.md)<br>
 [Authoring - Overview >](../area_modules/Authoring/index.md)<br>

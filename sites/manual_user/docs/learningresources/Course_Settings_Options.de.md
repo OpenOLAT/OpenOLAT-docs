@@ -7,14 +7,14 @@ Im Tab "Optionen" binden Sie Material in den Kurs ein, das Sie ausserhalb des Ku
 * den Ordner "Unterlagen Betreuer:innen" einschalten und Betreuer:innen To-dos bearbeiten lassen,
 * festlegen, welchen Zugriff Teilnehmende auf den beendeten Kurs haben.
 
-Den Tab bearbeiten Besitzer:innen des Kurses, Lernressourcenverwalter:innen, Administrator:innen und Personen mit dem Recht "Kurseditor" aus der [Mitgliederverwaltung](Members_management.de.md#section_rights). Lernressourcenverwalter:innen und Administrator:innen finden hier je nach Konfiguration zusätzlich die [Konfigurationsoptionen](#weitere-konfigurationsoptionen).
+Den Tab bearbeiten Besitzer:innen des Kurses, Lernressourcenverwalter:innen, Administrator:innen und Personen mit dem Recht "Kurseditor" aus der [Mitgliederverwaltung](Members_management.de.md#section_rights). Lernressourcenverwalter:innen und Administrator:innen finden hier je nach Konfiguration zusätzlich die [Konfigurationsoptionen](#further_configuration_options).
 
-![Tab Optionen der Kurseinstellungen mit Glossar- und Ressourcenordner-Auswahl, Einstellungen für den Betreuer:innen-Ordner und Konfigurationsoptionen für administrative Rollen](assets/course_settings_options_v1_de.png){ class="shadow lightbox" title="Tab Optionen der Kurseinstellungen" }
+![Tab Optionen der Kurseinstellungen: Hier verbinden Sie Glossar und Ressourcenordner mit dem Kurs, schalten den Betreuer:innen-Ordner ein und regeln den Zugriff im Status "Beendet"](assets/course_settings_options_v2_de.png){ class="shadow lightbox" title="Tab Optionen der Kurseinstellungen · 2026.12.17" }
 
 
 ## Glossar einbinden
 
-Mit "Glossar wählen" öffnen Sie eine Auswahl, in der Sie ein bestehendes Glossar wählen oder ein neues erstellen. Das gewählte Glossar steht danach unter "Gewähltes Glossar". Mit "Auswahl löschen" lösen Sie die Verbindung wieder.
+Mit "Glossar auswählen" öffnet sich der Dialog "Glossar auswählen". Er zeigt zuerst die Ansicht "Meine Glossare" mit allen Glossaren, deren Besitzer:in Sie sind. Klicken Sie auf die Zeile eines Glossars und dann auf "Auswählen", um das Glossar mit dem Kurs zu verbinden. Welche Glossare die übrigen Ansichten zeigen und was der Tipp im Dialog bedeutet, steht unter [Lernressource auswählen](General_Configuration_of_Course_Elements.de.md#select_learning_resource). Das gewählte Glossar steht danach unter "Gewähltes Glossar", und mit "Speichern" übernehmen Sie die Wahl. Mit "Auswahl löschen" lösen Sie die Verbindung wieder.
 
 Damit Teilnehmende das Glossar im Kurs nutzen, schalten Sie es anschliessend im Tab [Toolbar](Course_Settings_Toolbar.de.md#glossary) mit "Glossar verwenden" ein. Diese Option steht dort nur zur Wahl, wenn "Toolbar sichtbar für Teilnehmer:innen" eingeschaltet ist.
 
@@ -23,13 +23,15 @@ Damit Teilnehmende das Glossar im Kurs nutzen, schalten Sie es anschliessend im 
 
 ## Ressourcenordner einbinden
 
-Ein Ressourcenordner stellt dieselben Dateien in mehreren Kursen zur Verfügung. Mit "Auswechseln" öffnen Sie eine Auswahl, in der Sie eine bestehende Lernressource "Ressourcenordner" wählen oder eine neue erstellen. Die Dateien des Ressourcenordners erscheinen danach unter `Kurs > Administration > Dateien` im automatisch erstellten Ordner "_sharedfolder", neben dem [Ablageordner](Storage_folder.de.md) des Kurses.
+Ein Ressourcenordner stellt dieselben Dateien in mehreren Kursen zur Verfügung. Mit "Ressourcenordner auswählen" öffnet sich der Dialog "Ressourcenordner auswählen". Er zeigt zuerst die Ansicht "Meine Ressourcenordner" mit allen Ressourcenordnern, deren Besitzer:in Sie sind. Klicken Sie auf die Zeile eines Ressourcenordners und dann auf "Auswählen", um ihn mit dem Kurs zu verbinden. Die übrigen Ansichten und den Tipp im Dialog beschreibt der Abschnitt [Lernressource auswählen](General_Configuration_of_Course_Elements.de.md#select_learning_resource). Die Dateien des Ressourcenordners erscheinen danach unter `Kurs > Administration > Dateien` im automatisch erstellten Ordner "_sharedfolder", neben dem [Ablageordner](Storage_folder.de.md) des Kurses.
 
 Sobald Sie einen Ressourcenordner wählen, ist "Schreibgeschützt" eingeschaltet. Die Dateien lassen sich dann nur in der Lernressource selbst bearbeiten, nicht im Ordner "_sharedfolder" des Kurses und nicht beim Einbinden über den Kursbaustein "HTML-Seite" im Kurseditor. Sollen sie auch im Kurs bearbeitbar sein, entfernen Sie das Häkchen bei "Schreibgeschützt". Das Häkchen entfernen können nur Personen, die den Ressourcenordner verwalten: seine Besitzer:innen, Lernressourcenverwalter:innen und Administrator:innen.
 
 Eine Schritt-für-Schritt-Anleitung zum Einbinden eines Ressourcenordners finden Sie im How-to [Wie kann ich dieselben Dateien in mehreren Kursen einsetzen?](../../manual_how-to/multiple_use/multiple_use.de.md)
 
-**Beachten Sie:**<br> Sie können lediglich _einen_ Ressourcenordner pro Kurs einbinden. Überlegen Sie deshalb im Vorfeld genau, welche Dateien Sie über einen kursübergreifenden Ressourcenordner statt des kursbezogenen Ablageordners organisieren möchten.
+!!! info "Wichtig"
+
+    Pro Kurs binden Sie _einen_ Ressourcenordner ein. Überlegen Sie deshalb im Voraus, welche Dateien Sie über einen kursübergreifenden Ressourcenordner statt über den Ablageordner des Kurses organisieren.
 
 [Zum Seitenanfang ^](#course_settings_options)
 
@@ -47,7 +49,7 @@ In beiden Fällen öffnen Betreuer:innen über den Menüeintrag nur diesen Ordne
 
 Ist der Ordner eingeschaltet, erscheint im Menü "Administration" des Kurses für Betreuer:innen und Besitzer:innen der Eintrag "Unterlagen Betreuer:innen". Mehr dazu auf der Seite [Unterlagen Betreuer:innen](Coach_Files.de.md).
 
-![Eintrag Unterlagen Betreuer:innen im Menü Administration hervorgehoben](assets/course_coach_files_v1_de.png){ class="shadow lightbox" title="Menü Administration eines Kurses" }
+![Menü Administration eines Kurses mit dem Eintrag Unterlagen Betreuer:innen, über den Betreuer:innen und Besitzer:innen den Ordner öffnen](assets/course_coach_files_v2_de.png){ class="shadow lightbox" title="Menü Administration eines Kurses · 2026.12.17" }
 
 Schalten Sie "To-dos bearbeiten" ein, bearbeiten Betreuer:innen die [To-dos im Kurs](Course_todos.de.md) unter `Kurs > Administration > To-dos`. Ohne diese Option sehen sie die To-dos nur an.
 
@@ -68,7 +70,7 @@ Mit "Systemstandard übernehmen" gilt die Voreinstellung, die die System-Adminis
 [Zum Seitenanfang ^](#course_settings_options)
 
 
-## Weitere Konfigurationsoptionen 
+## Weitere Konfigurationsoptionen {: #further_configuration_options}
 
 Im Abschnitt "Konfigurationsoptionen" erlauben Lernressourcenverwalter:innen und Administrator:innen den Besitzer:innen des Kurses mit Autorenrecht zwei Aufgaben, die sonst administrativen Rollen vorbehalten sind. Autorenrecht hat, wer in OpenOlat zusätzlich die Rolle Autor:in hat.
 
@@ -86,6 +88,7 @@ Ob eine Option erscheint, bestimmt die System-Administration. Sie wählt für je
 [Glossar erstellen >](../learningresources/Glossary_create.de.md)<br>
 [Ressourcenordner >](../learningresources/Resource_Folder.de.md)<br>
 [Mitgliederverwaltung >](Members_management.de.md)<br>
+[Kursbausteine im Kurseditor >](General_Configuration_of_Course_Elements.de.md)<br>
 [Toolbar >](Course_Settings_Toolbar.de.md)<br>
 [Ablageordner >](Storage_folder.de.md)<br>
 [Wie kann ich dieselben Dateien in mehreren Kursen einsetzen? >](../../manual_how-to/multiple_use/multiple_use.de.md)<br>

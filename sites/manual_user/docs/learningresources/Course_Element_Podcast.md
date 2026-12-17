@@ -18,9 +18,11 @@ The individual audio or video files of a podcast are called episodes. Participan
 
 You can also configure the course element so that participants contribute episodes to the podcast together.
 
+You select the podcast the course element shows in the course editor in the tab "Podcast learning content": You select an existing podcast, create or import a new one, or embed an external podcast via URL, see [Select podcast](Podcast_Configuration.md#select_podcast).
+
 ## Create or edit episode
 
-You define who may create new episodes in the configuration of the podcast, see [Configure a podcast in the course element](../learningresources/Podcast_Configuration.md). Persons with this right see the button "Add episode" and use it to upload their audio or video contribution to the podcast.
+You define who may create new episodes in the tab "Podcast learning content" of the course element, see [Configure a podcast in the course element](../learningresources/Podcast_Configuration.md). Persons with this right see the button "Add episode" and use it to upload their audio or video contribution to the podcast.
 
 An episode always contains exactly _one_ audio or video file. Select the file on your computer, OpenOlat then uploads it. Depending on the size of the file, this takes a while. The formats FLV, MP3, MP4, M4V, M4A and AAC are allowed.
 
@@ -28,7 +30,7 @@ Step 4 of the instructions [How do I create a podcast?](../../manual_how-to/podc
 
 ## Comment on episodes
 
-All logged-in persons who see the podcast comment on the episodes and rate them with 1 to 5 stars. Guests only read the comments. To post a comment or read existing comments, click on the link "Comments".
+If "Posts are commentable" and "Posts are rateable" are switched on in the learning resource, all logged-in persons who see the podcast comment on the episodes and rate them with 1 to 5 stars. Guests only read the comments. To post a comment or read existing comments, click on the link "Comments".
 
 !!! tip "Tip"
 

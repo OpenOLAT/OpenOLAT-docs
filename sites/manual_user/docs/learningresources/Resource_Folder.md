@@ -15,26 +15,24 @@ In the course | `Course > Administration > Settings > Options`, one resource fol
 
 A resource folder comes into the course via the course settings. You then show its files, for example content, information and graphics, in course elements such as "Folder" or "HTML page".
 
-As a course owner, you link the resource folder to the course in the course settings: under `Course > Administration > Settings > Options`, click "Replace" and select the desired resource folder or create a new one. Its title then appears under "Selected resource folder", and with "Save" you apply the selection. Only one resource folder can be linked per course.
+As a course owner, you link the resource folder to the course in the course settings: under `Course > Administration > Settings > Options`, click "Select resource folder". The dialog "Select resource folder" opens. It first shows the view "My resource folders" with all resource folders you own. Click the row of a resource folder and then "Select". Which resource folders the other views show and what the tip in the dialog means is described under [Selecting a learning resource](General_Configuration_of_Course_Elements.md#select_learning_resource). The title of the resource folder then appears under "Selected resource folder", and with "Save" you apply the selection. You link one resource folder per course.
 
-With the checkbox "Read only", you define whether the files of the resource folder can only be read in the course or also changed.
+With the checkbox "Read only", you define whether the files of the resource folder can only be read in the course or also changed. As soon as you select a resource folder, the checkbox is set. Persons who manage the resource folder clear the checkbox: its owners, learning resource managers and administrators.
 
-![Course settings, tab "Options": "Selected resource folder" with the checkbox "Read only" and the buttons "Deselect" and "Replace"](assets/resource_folder_select_v2_en.png){ class="shadow lightbox" title="Options tab in the course settings · 2026.11.18" }
+![Course settings, tab "Options": the selected resource folder appears under "Selected resource folder", and with "Read only" you define whether its files can only be read in the course](assets/resource_folder_select_v3_en.png){ class="shadow lightbox" title="Options tab in the course settings · 2026.12.17" }
 
-- **Read only**: Within the course, the files of the resource folder can neither be changed, deleted, nor added to. This way, this course does not change the files that other linked courses also use.
+- **Read only**: In the course, you only read the files of the resource folder. This way the files stay the same for all linked courses.
 - **Without write protection**: Course owners change and delete files or add new ones, under `Course > Administration > Files` in the folder "_sharedfolder". These changes apply directly in the resource folder and therefore in all linked courses, even if the persons involved are not owners of the resource folder.
 
-Therefore, consider carefully whether write protection should be removed.
+Therefore, consider carefully whether you remove the write protection.
 
-### Where to find the files of the resource folder
+### Files of the resource folder in the course {: #files_in_course}
 
 If a resource folder is linked to the course, it appears under `Course > Administration > Files` as the folder "_sharedfolder" with all files of the resource folder.
 
 ![Files page of a course: under "Storage locations", the folder "_sharedfolder" next to the "Storage folder" holds the files of the linked resource folder](assets/resource_folder_sharedfolder_v1_en.png){ class="shadow lightbox" title="Files page of a course · 2026.11.18" }
 
 ![File list in the "_sharedfolder" folder: the files of the linked resource folder, ready for use in the course](assets/resource_folder_sharedfolder_files_v1_en.png){ class="shadow lightbox" title="Folder _sharedfolder on the Files page of a course · 2026.11.18" }
-
-By default, the files of the resource folder are read-only and cannot be changed.
 
 ### Accessing the files
 
@@ -57,6 +55,7 @@ For more information, see the page [Access configuration](../learningresources/A
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Course elements in the Course editor >](General_Configuration_of_Course_Elements.md)<br>
 [Course Element "Folder" >](Course_Element_Folder.md)<br>
 [Course Element "Page" >](Course_Element_Page.md)<br>
 [User tools: Media Center >](../personal_menu/Media_Center.md)<br>
