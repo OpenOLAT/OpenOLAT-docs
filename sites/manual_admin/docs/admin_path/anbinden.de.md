@@ -19,7 +19,7 @@ description: Prüfungen und externe Werkzeuge. Vor dem Start klären Sie, ob Sie
 
 <p class="oo-mh-sub">Prüfungen und externe Werkzeuge</p>
 
-Vor dem Start klären Sie, ob Sie in OpenOlat Prüfungen durchführen und welche anderen Systeme Sie anbinden. Die Prüfungsverwaltung legt fest, wie Prüfungen ablaufen, der Safe Exam Browser sichert sie ab. Das KI-Modul schaltet die KI-Funktionen frei, LTI verbindet Kurse mit externen Anwendungen und die REST API öffnet OpenOlat für andere Systeme.
+Vor dem Start klären Sie, ob Sie in OpenOlat Prüfungen durchführen und welche anderen Systeme Sie anbinden. Die Prüfungsverwaltung legt fest, wie Prüfungen ablaufen, der Safe Exam Browser sichert sie ab. Das KI-Modul schaltet die KI-Funktionen frei, LTI verbindet Kurse mit externen Anwendungen und die REST-API öffnet OpenOlat für andere Systeme.
 
 ## Begriffe dieser Station {: #terms}
 
@@ -139,7 +139,7 @@ Programmierschnittstelle nach dem REST-Muster.
 
 [Externe Werkzeuge: Übersicht](../administration/External_Tools_-_Administration/index.de.md)
 
-Nach der Installation stehen die Einstellungen in der System-Administration unter:<br>`Administration > e-Assessment > Prüfungsverwaltung`<br>`Administration > Externe Werkzeuge`<br>`Administration > Core-Konfiguration > REST API`
+Nach der Installation stehen die Einstellungen in der System-Administration unter:<br>`Administration > e-Assessment > Prüfungsverwaltung`<br>`Administration > Externe Werkzeuge`<br>`Administration > Core-Konfiguration > REST-API`
 
 Bei der Einrichtung begleitet Sie die zuständige Kundenberatung bei frentix mit Support und Coaching.
 

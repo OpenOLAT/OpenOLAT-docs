@@ -19,7 +19,7 @@ Suchen Sie einen Menüpunkt, sagt Ihnen die Übersicht in einem Satz, wozu er di
 | Menüpunkt | Wozu |
 |---|---|
 | [Sprache und Region](#language_region) | Die Standardsprache und die wählbaren Sprachen festlegen, Sprachpakete übertragen, die geschlechtergerechte Sprache wählen und das Zahlenformat bestimmen. Beschrieben weiter unten auf dieser Seite. |
-| [REST API](../REST_API.de.md) | Die Schnittstelle ein- und ausschalten, über die andere Systeme wie eine Schülerverwaltung ihre Daten mit OpenOlat austauschen, die extern verwalteten Objekte bestimmen und die protokollierten Aufrufe auswerten. |
+| [REST-API](../REST_API.de.md) | Die Schnittstelle ein- und ausschalten, über die andere Systeme wie eine Schülerverwaltung ihre Daten mit OpenOlat austauschen, die extern verwalteten Objekte bestimmen und die protokollierten Aufrufe auswerten. |
 | [MCP-Server](../MCP_server.de.md) | Den Zugang aus einem KI-Client auf OpenOlat einschalten und festlegen, welche MCP-Tools welche Personen erhalten. |
 | [Startseite](../Landing_pages.de.md) | Für Rollen oder für Benutzer:innen mit bestimmten Benutzerattributen die Seite vorgeben, die nach dem Login öffnet. |
 | [Persönliche Werkzeuge](#personal_tools) | Festlegen, welche Werkzeuge den Benutzer:innen zur Verfügung stehen und welche davon standardmässig in der Hauptnavigation erscheinen. Beschrieben weiter unten auf dieser Seite. |

@@ -142,7 +142,7 @@ Hier finden Systemadministrator:innen eine Auflistung aller Keys der Standard-Va
 
 [Inhaltsdomäne >](../../manual_user/basic_concepts/Content_Domain.de.md)<br>
 [WebDAV >](WebDAV.de.md)<br>
-[REST API >](REST_API.de.md)<br>
+[REST-API >](REST_API.de.md)<br>
 [MCP-Server >](MCP_server.de.md)
 
 [Zum Seitenanfang ^](#system)

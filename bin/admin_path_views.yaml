@@ -203,14 +203,14 @@ stations:
       Vor dem Start klären Sie, ob Sie in OpenOlat Prüfungen durchführen und welche anderen
       Systeme Sie anbinden. Die Prüfungsverwaltung legt fest, wie Prüfungen ablaufen, der Safe
       Exam Browser sichert sie ab. Das KI-Modul schaltet die KI-Funktionen frei, LTI verbindet
-      Kurse mit externen Anwendungen und die REST API öffnet OpenOlat für andere Systeme.
+      Kurse mit externen Anwendungen und die REST-API öffnet OpenOlat für andere Systeme.
     desc_en: >-
       Before you start, you clarify whether you run exams in OpenOlat and which other systems you
       connect. Assessment management defines how exams run, the Safe Exam Browser secures them.
       The AI module enables the AI features, LTI connects courses to external applications and the
       REST API opens OpenOlat to other systems.
     menu_de: >-
-      Nach der Installation stehen die Einstellungen in der System-Administration unter:<br>`Administration > e-Assessment > Prüfungsverwaltung`<br>`Administration > Externe Werkzeuge`<br>`Administration > Core-Konfiguration > REST API`
+      Nach der Installation stehen die Einstellungen in der System-Administration unter:<br>`Administration > e-Assessment > Prüfungsverwaltung`<br>`Administration > Externe Werkzeuge`<br>`Administration > Core-Konfiguration > REST-API`
     menu_en: >-
       After the installation, the settings are in the system administration under:<br>`Administration > e-Assessment > Assessment management`<br>`Administration > External tools`<br>`Administration > Core configuration > REST API`
     items:

@@ -13,7 +13,7 @@ Beim Löschen wird ein Konto nicht aus der Datenbank entfernt, sondern anonymisi
 
 Welche Daten dabei gelöscht, anonymisiert oder erhalten werden, zeigt die Tabelle auf der Seite [Benutzer:in löschen](Delete_User.de.md#del_properties) im Detail.
 
-Einträge im Audit-Log der REST API, die eine gelöschte Person betreffen, bleiben erhalten, bis die dort eingestellte Aufbewahrung sie löscht, siehe [REST API: Audit-Log](../administration/REST_API.de.md#audit-log).
+Einträge im Audit-Log der REST-API, die eine gelöschte Person betreffen, bleiben erhalten, bis die dort eingestellte Aufbewahrung sie löscht, siehe [REST-API: Audit-Log](../administration/REST_API.de.md#audit-log).
 
 [Zum Seitenanfang ^](#data_protection)
 
@@ -141,7 +141,7 @@ E-Mail-Adressen anderer Benutzer:innen sind in OpenOlat nur für administrative 
 
 [Benutzerverwaltung >](index.de.md)<br>
 [Benutzer:in löschen >](Delete_User.de.md)<br>
-[REST API >](../administration/REST_API.de.md)<br>
+[REST-API >](../administration/REST_API.de.md)<br>
 [Automatischer Kontolebenszyklus >](../administration/Life_cycles_-_Administration/Account_Lifecycle.de.md)<br>
 [Persönliche Konfiguration: Einstellungen >](../../manual_user/personal_menu/Settings.de.md)<br>
 [Nutzungsbedingungen >](../../manual_user/basic_concepts/Terms_Of_Use.de.md)<br>

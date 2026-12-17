@@ -42,7 +42,7 @@ Im Administrationshandbuch:
 
 - [Fragenpool >](../../manual_admin/administration/eAssessment_Question_bank.de.md)
 - [Modul Taxonomie >](../../manual_admin/administration/Modules_Taxonomy.de.md)
-- [REST API >](../../manual_admin/administration/REST_API.de.md)
+- [REST-API >](../../manual_admin/administration/REST_API.de.md)
 - Reiter "Kompetenzen" in den [Kontoeinstellungen >](../../manual_admin/usermanagement/Configure_User.de.md) der Benutzerverwaltung
 
 [Zum Seitenanfang ^](#competences)
@@ -59,7 +59,7 @@ Im Administrationshandbuch:
 [Konzept des File Hub >](../basic_concepts/File_Hub_Concept.de.md)<br>
 [e-Assessment Administration: Fragenpool >](../../manual_admin/administration/eAssessment_Question_bank.de.md)<br>
 [Modul Taxonomie >](../../manual_admin/administration/Modules_Taxonomy.de.md)<br>
-[REST API >](../../manual_admin/administration/REST_API.de.md)<br>
+[REST-API >](../../manual_admin/administration/REST_API.de.md)<br>
 [Kontoeinstellungen verwalten >](../../manual_admin/usermanagement/Configure_User.de.md)
 
 **Weiterführend**<br>

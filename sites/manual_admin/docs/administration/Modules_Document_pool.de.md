@@ -67,9 +67,9 @@ Jeder Block bietet diese Einstellungen:
 
 Rechte, die eine Person auf einer Taxonomieebene hat, gelten auch auf allen Unterebenen, unabhängig von deren Ebenentyp. Die Einstellungen aller Blöcke übernehmen Sie mit "Speichern".
 
-Verwaltet ein externes System einen Ebenentyp, lassen sich diese Einstellungen hier nicht ändern: "In Dokumentenpool verwenden" sperrt das managed Flag "visibility", die übrigen Einstellungen sperrt "librarySettings". Mehr dazu: [REST API: Extern verwaltete (managed) Objekte](REST_API.de.md#managed)
+Verwaltet ein externes System einen Ebenentyp, lassen sich diese Einstellungen hier nicht ändern: "In Dokumentenpool verwenden" sperrt das managed Flag "visibility", die übrigen Einstellungen sperrt "librarySettings". Mehr dazu: [REST-API: Extern verwaltete (managed) Objekte](REST_API.de.md#managed)
 
-Den Zugang zu den Ordnern einer Taxonomieebene erhält eine Person mit einer Kompetenz auf dieser Taxonomieebene. Kompetenzen weisen Sie in der System-Administration unter `Administration > Module > Taxonomie` bei der Taxonomieebene zu: die Kompetenzen Unterrichten, Haben und Ziel im Tab "Kompetenzen", die Kompetenz Verwalten im Tab "Verwaltung". In der Benutzerverwaltung weisen Sie alle vier Kompetenzen im Tab "Kompetenzen" eines Kontos zu. Ein externes System trägt Kompetenzen über die [REST API](REST_API.de.md) ein.
+Den Zugang zu den Ordnern einer Taxonomieebene erhält eine Person mit einer Kompetenz auf dieser Taxonomieebene. Kompetenzen weisen Sie in der System-Administration unter `Administration > Module > Taxonomie` bei der Taxonomieebene zu: die Kompetenzen Unterrichten, Haben und Ziel im Tab "Kompetenzen", die Kompetenz Verwalten im Tab "Verwaltung". In der Benutzerverwaltung weisen Sie alle vier Kompetenzen im Tab "Kompetenzen" eines Kontos zu. Ein externes System trägt Kompetenzen über die [REST-API](REST_API.de.md) ein.
 
 ![Alle Einstellungen im Block Kompetenztyp Top Level, bei der Dozier-Kompetenz zusätzlich übergeordnete Ebenen und schreibender Zugriff](assets/modules_document_pool_tab_permissions_v1_de.png){ class="shadow lightbox" title="Tab Zugangsberechtigungen in der System-Administration · 2026.10.09" }
 
@@ -86,7 +86,7 @@ Wer den Dokumentenpool öffnet, sieht auf der obersten Ebene die Infoseite. Hint
 [Modul Taxonomie >](Modules_Taxonomy.de.md)<br>
 [Taxonomie >](../../manual_user/basic_concepts/Taxonomy_Concept.de.md)<br>
 [Bereiche und Module >](../../manual_user/area_modules/index.de.md)<br>
-[REST API >](REST_API.de.md)
+[REST-API >](REST_API.de.md)
 
 **Weiterführend**<br>
 [Customizing: Bereiche >](Customizing_Sites.de.md)
