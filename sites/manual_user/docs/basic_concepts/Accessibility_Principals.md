@@ -14,6 +14,8 @@ You can operate OpenOlat with the keyboard, and a screen reader tells you what a
 
 With the Tab key you move from element to element, in the order in which the elements are arranged on the screen. With Shift+Tab you go back. In the toolbar of a course, the tools on the left come first, for example "Administration" and "Status", then the tools in the middle, for example "Info page" and "Course search", and finally the tools on the right, for example "My course" and "Role".
 
+In text fields with a toolbar for formatting, for example in the HTML editor of an HTML page, you move from the text into the toolbar with Alt+F10. On a Mac you press Option+F10, or fn+Option+F10 if the F keys control brightness and volume. The toolbar arranges its buttons in groups, for example for the font, for lists and for inserting images and links. With the Tab key you jump to the next group, with Shift+Tab to the previous one, with the arrow keys from button to button within a group. A screen reader announces the name of each button. The Enter key triggers the button, and with Escape you return to the text.
+
 ### Menus and dialogs {: #menus_dialogs}
 
 You reach the 3-dot menu ("More actions") of a table row with the Tab key and open it with the Enter key or the Space bar. The focus jumps to the first menu item, and with Escape you close the menu again. After an action from the menu, for example an export, the focus is back on the button you used to open the menu, even if OpenOlat reloads the table in the process.

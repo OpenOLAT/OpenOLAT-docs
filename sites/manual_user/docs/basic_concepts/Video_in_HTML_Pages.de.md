@@ -33,7 +33,7 @@ Im Kursbaustein "HTML-Seite" steht Ihnen ein HTML-Editor zur Verfügung, über d
 
 Wie Sie dem Kursbaustein eine Seite zuweisen, beschreibt die Seite [Kursbaustein "HTML-Seite"](../learningresources/Course_Element_HTML_Page.de.md#tab_page_content).
 
-Im Editor finden Sie in der Werkzeugleiste den Button "Video hinzufügen / editieren". Der Button ist ein Symbol, dessen Namen Sie sehen, wenn Sie mit der Maus darauf zeigen.
+Im Editor finden Sie in der Werkzeugleiste den Button "Video hinzufügen / editieren". Der Button ist ein Symbol, dessen Namen Sie sehen, wenn Sie mit der Maus darauf zeigen. Steht der Cursor im Text des Editors, gelangen Sie mit Alt+F10 in die Werkzeugleiste, auf dem Mac mit Option+F10. Der Button steht als erster in der Gruppe mit den Buttons zum Einfügen, etwa von Bildern und Links: Mit der Tab-Taste springen Sie von Gruppe zu Gruppe, mit den Pfeiltasten innerhalb der Gruppe zum Button. Ein Screenreader sagt seinen Namen an. Wie Sie den Editor mit der Tastatur bedienen, beschreibt [Barrierefreiheit: Grundsätze](Accessibility_Principals.de.md#tab_order).
 
 ![Button Video hinzufügen / editieren in der Werkzeugleiste des HTML-Editors](assets/video_button.png){ class="shadow lightbox" title="HTML-Editor im Kursbaustein HTML-Seite" }
 
@@ -151,6 +151,7 @@ Dieses von Adobe entwickelte Protokoll ermöglicht die Übertragung des Videos v
 [Sicherheit >](../../manual_admin/administration/Login_Security.de.md)<br>
 [Nanoo.tv >](https://portal.nanoo.tv/)<br>
 [Kursbaustein "HTML-Seite" >](../learningresources/Course_Element_HTML_Page.de.md)<br>
+[Barrierefreiheit: Grundsätze >](Accessibility_Principals.de.md)<br>
 [Ablageordner >](../learningresources/Storage_folder.de.md)
 
 [Zum Seitenanfang ^](#video_html_page)

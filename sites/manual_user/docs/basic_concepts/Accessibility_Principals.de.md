@@ -14,6 +14,8 @@ Sie können OpenOlat mit der Tastatur bedienen, und ein Screenreader sagt Ihnen 
 
 Mit der Tab-Taste gelangen Sie von Element zu Element, in der Reihenfolge, in der die Elemente auf dem Bildschirm angeordnet sind. Mit Umschalt+Tab gehen Sie zurück. In der Toolbar eines Kurses kommen zuerst die Werkzeuge links, etwa "Administration" und "Status", dann die Werkzeuge in der Mitte, etwa "Infoseite" und "Kurssuche", und zuletzt die auf der rechten Seite, etwa "Mein Kurs" und "Rolle".
 
+Bei Textfeldern mit einer Werkzeugleiste zum Formatieren, etwa im HTML-Editor einer HTML-Seite, gelangen Sie aus dem Text mit Alt+F10 in die Werkzeugleiste. Auf dem Mac drücken Sie Option+F10, oder fn+Option+F10, wenn die F-Tasten Helligkeit und Lautstärke steuern. Die Werkzeugleiste ordnet ihre Buttons in Gruppen, etwa für die Schrift, für Listen und für das Einfügen von Bildern und Links. Mit der Tab-Taste springen Sie zur nächsten Gruppe, mit Umschalt+Tab zur vorherigen, mit den Pfeiltasten von Button zu Button innerhalb einer Gruppe. Ein Screenreader sagt den Namen jedes Buttons an. Die Eingabetaste löst den Button aus, und mit Escape kehren Sie in den Text zurück.
+
 ### Menüs und Dialoge {: #menus_dialogs}
 
 Das 3-Punkte-Menü ("Weitere Aktionen") einer Tabellenzeile erreichen Sie mit der Tab-Taste und öffnen es mit der Eingabetaste oder der Leertaste. Der Fokus springt auf den ersten Menüpunkt, und mit Escape schliessen Sie das Menü wieder. Nach einer Aktion aus dem Menü, etwa einem Export, steht der Fokus wieder auf dem Button, mit dem Sie das Menü geöffnet haben, auch wenn OpenOlat dabei die Tabelle neu lädt.

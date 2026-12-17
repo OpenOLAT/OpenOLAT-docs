@@ -33,7 +33,7 @@ The course element "HTML page" provides you with an HTML editor that you can als
 
 How to assign a page to the course element is described on the page [Course element "HTML page"](../learningresources/Course_Element_HTML_Page.md#tab_page_content).
 
-In the editor you find the button "Add/edit video" in the toolbar. The button is an icon whose name you see when you point at it with the mouse.
+In the editor you find the button "Add/edit video" in the toolbar. The button is an icon whose name you see when you point at it with the mouse. When the cursor is in the text of the editor, you move into the toolbar with Alt+F10, on a Mac with Option+F10. The button is the first in the group with the buttons for inserting, for example images and links: with the Tab key you jump from group to group, with the arrow keys within the group to the button. A screen reader announces its name. How to operate the editor with the keyboard is described on [Accessibility: Basic principles](Accessibility_Principals.md#tab_order).
 
 ![Button Add/edit video in the toolbar of the HTML editor](assets/video_button.png){ class="shadow lightbox" title="HTML editor in the course element HTML page" }
 
@@ -151,6 +151,7 @@ This protocol developed by Adobe enables the video to be transferred from the se
 [Security >](../../manual_admin/administration/Login_Security.md)<br>
 [Nanoo.tv >](https://portal.nanoo.tv/)<br>
 [Course Element "HTML page" >](../learningresources/Course_Element_HTML_Page.md)<br>
+[Accessibility: Basic principles >](Accessibility_Principals.md)<br>
 [Storage folder >](../learningresources/Storage_folder.md)
 
 [To the top of the page ^](#video_html_page)
