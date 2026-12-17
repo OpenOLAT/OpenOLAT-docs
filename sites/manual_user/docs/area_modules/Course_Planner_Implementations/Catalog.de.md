@@ -97,17 +97,31 @@ Ein Formular lässt sich auf zwei Arten aus dem Buchen nehmen. Sie unterscheiden
 
 Hat die Durchführung Angebote, finden Sie die Buchungsaufträge und ihre Details im Tab "Katalog" im Teilbereich "Buchungsaufträge".
 
-Die Tabs "Alle", "Offen", "Erledigt", "Bezahlt", "Storniert" und "Fehler" sowie die Filter "Status", "Angebotstyp" und "Angebot" grenzen die Liste ein. Ist die Angebotsart Rechnung verfügbar, kommen die Tabs "Angepasster Preis" und "Adressvorschlag" dazu. "Angepasster Preis" zeigt die Aufträge, deren Preis oder Stornogebühr vom Angebot abweicht, etwa nach "Preis ändern". "Adressvorschlag" zeigt die Aufträge, deren Rechnungsadresse die Person beim Buchen mit "Andere Organisationsadresse" selbst eingegeben hat, statt eine hinterlegte Adresse ihrer Organisation zu wählen. Was die Status bedeuten, welcher Tab welche Status zeigt und was bei welchem Status zu tun ist, beschreibt [Angebotsarten: Status der Buchungsaufträge](../../learningresources/Offer_Types.de.md#order_status). Mit "Buchungsaufträge herunterladen" erhalten Sie die Buchungsaufträge der Durchführung als Excel-Datei. Sie enthält dieselben Spalten mit denselben Voraussetzungen wie der [Report Buchungsaufträge](../Reports_BookingOrders.de.md), bei eingeschalteter [Debitorennummer](../../../manual_admin/administration/Modules_Organisations.de.md#customer_number) also auch die drei Spalten zur Debitorennummer. Anders als die Datei aus einer Reportvorlage enthält sie alle Buchungsaufträge der Durchführung ohne Einschränkung auf einen Zeitraum und kein Arbeitsblatt "Zusatzinformationen", siehe [Aufbau der Datei](../Reports_BookingOrders.de.md#file_structure).
+Tabs und Filter grenzen die Liste ein:
+
+- **Tabs nach Status:** "Alle", "Offen", "Erledigt", "Bezahlt", "Storniert" und "Fehler"
+- **Tabs für Rechnungen:** "Angepasster Preis" zeigt die Aufträge, deren Preis oder Stornogebühr vom Angebot abweicht, etwa nach "Preis ändern". "Adressvorschlag" zeigt die Aufträge, deren Rechnungsadresse die Person beim Buchen mit "Andere Organisationsadresse" selbst eingegeben hat, statt eine hinterlegte Adresse ihrer Organisation zu wählen. Beide Tabs erscheinen, wenn die Angebotsart Rechnung in der System-Administration verfügbar ist.
+- **Filter:** "Status", Angebotsart ("Angebotstyp") und "Angebot"
+
+Was die Status bedeuten, welcher Tab welche Status zeigt und was bei welchem Status zu tun ist, beschreibt [Angebotsarten: Status der Buchungsaufträge](../../learningresources/Offer_Types.de.md#order_status). Hat die Person beim Buchen einen Kommentar eingegeben, steht in ihrer Zeile ein Notiz-Symbol ("Kommentar Teilnehmer:in"). Ein Klick darauf öffnet den Kommentar.
+
+Mit "Buchungsaufträge herunterladen" erhalten Sie alle Buchungsaufträge der Durchführung als Excel-Datei. Spalten, Voraussetzungen und Aufbau der Datei beschreibt [Reports: Buchungsaufträge](../Reports_BookingOrders.de.md#file_structure).
 
 ![Der Button Buchungsaufträge herunterladen, Tabs und Filter nach Status, Angebotstyp und Angebot, dazu ein Notiz-Symbol für den Kommentar der Teilnehmer:in](../assets/course_planner_implementations_tab_catalog2_v2_de.png){ class="shadow lightbox" title="Teilbereich Buchungsaufträge im Tab Katalog · 2026.09.30" }
 
-Das Menü am Ende einer Zeile steht bei Aufträgen über "Rechnung" und bietet je nach Status des Auftrags andere Aktionen. Bei einem Auftrag im Status "Offen" mit Preis sind das «Auf "Bezahlt" setzen» und "Preis ändern", bei einem Auftrag im Status "Bezahlt" «Auf "Offen" setzen». Hat der Auftrag keinen Preis, fehlen diese Aktionen. Liegt eine Rechnungsadresse oder ein Adressvorschlag vor, ändern Sie bei einem Auftrag im Status "Offen" mit "Rechnungsadresse ändern" die Adresse. "Buchungsauftrag ausbuchen" steht bei jedem Auftrag im Status "Offen" zur Verfügung, "Stornogebühr ändern" bei einem stornierten Auftrag mit Stornogebühr. Markieren Sie mehrere Aufträge, setzen Sie die Aufträge über "Rechnung" darunter mit den Buttons «Auf "Bezahlt" setzen» oder «Auf "Offen" setzen» auf einmal um.
+Bei Aufträgen über "Rechnung" bietet das Menü am Ende der Zeile Aktionen, die vom Status des Auftrags abhängen:
+
+- **Status "Offen":** "Buchungsauftrag ausbuchen". Hat der Auftrag einen Preis, kommen «Auf "Bezahlt" setzen» und "Preis ändern" dazu. Liegt eine Rechnungsadresse oder ein Adressvorschlag vor, ändern Sie die Adresse mit "Rechnungsadresse ändern".
+- **Status "Bezahlt":** «Auf "Offen" setzen», bei einem Auftrag mit Preis
+- **Stornierter Auftrag mit Stornogebühr:** "Stornogebühr ändern"
+
+Mehrere Aufträge über "Rechnung" setzen Sie auf einmal um: Markieren Sie die Aufträge und klicken Sie auf «Auf "Bezahlt" setzen» oder «Auf "Offen" setzen».
 
 Verlangt das gebuchte Angebot Formulare, führt die Detailansicht eines Buchungsauftrags den Abschnitt "Formulare für Buchungsaufträge" mit Titel, Kennzeichen, Schrittname, Status und Abgabedatum. Dort lassen sich die Formulare ansehen und, solange ihr Status "Offen" oder "Abgeschlossen" ist, bearbeiten.
 
 Für die Buchhaltung führt die Tabelle die Debitorennummer der Person in der Spalte "Benutzer:in Deb.-Nr." und, wenn die Angebotsart Rechnung in der System-Administration verfügbar ist, die Nummer der Rechnungsadresse in der Spalte "Rechnung Deb.-Nr." rechts neben der Spalte "Rechnungsadresse". Beide Spalten sind ausgeblendet, Sie blenden sie über "Spalten auswählen" ein. Die Nummer der Organisation, zu der die Rechnungsadresse gehört, enthält die Excel-Datei von "Buchungsaufträge herunterladen". Was die drei Nummern unterscheidet, beschreibt [Durchführungen: Mitglieder](Members.de.md#customer_numbers). [:octicons-tag-16:{ title="ab Release 21.2 (OO-9877)" }](https://track.frentix.com/issue/OO-9877){:target="_blank"}
 
-Steht "Benutzer:in Deb.-Nr." nicht unter "Spalten auswählen", fehlt das Attribut Debitorennummer im Verwendungskontext mit der Beschreibung "Booking list". Systemadministrator:innen nehmen es dort auf, siehe [Benutzer:innen-Attribute: Verwendungskontexte](../../../manual_admin/administration/Customizing_User_Properties.de.md#user_properties_context_edit):<br>
+Unter "Spalten auswählen" steht "Benutzer:in Deb.-Nr.", sobald das Attribut Debitorennummer im Verwendungskontext mit der Beschreibung "Booking list" aufgenommen ist. Das erledigen Systemadministrator:innen, siehe [Benutzer:innen-Attribute: Verwendungskontexte](../../../manual_admin/administration/Customizing_User_Properties.de.md#user_properties_context_edit):<br>
 `Administration > Customizing > Benutzer:innen-Attribute > Tab "Verwendungskontexte"`
 
 Hat ein Buchungsauftrag eine Rechnungsadresse mit erfasster Debitorennummer, zeigt seine Detailansicht die Nummer als erste Zeile der Rechnungsadresse, beschriftet mit "Deb.-Nr.:".

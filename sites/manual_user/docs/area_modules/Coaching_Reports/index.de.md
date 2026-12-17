@@ -37,20 +37,7 @@ Der Report enthält die Zertifikatsdaten der Personen, für die Sie in dieser Ro
 
 ## Parameter wählen [:octicons-tag-16:{ title="ab Release 21.2 (OO-10064)" }](https://track.frentix.com/issue/OO-10064){:target="_blank"} {: #parameters}
 
-Im Dialog mit den Parametern legen Sie fest, welchen Zeitraum der Report umfasst. Die Beschriftung über den drei Karten nennt, worauf sich der Zeitraum bezieht. Vorgewählt sind "Relativ zu heute" und "Letzte 4 Wochen".
-
-| Karte | Zeitraum des Reports |
-|-------|----------------------|
-| Relativ zu heute | Die letzten Tage, Wochen oder Monate bis heute: "Letzte 7 Tage", "Letzte 4 Wochen", "Letzte 6 Monate", "Letzte 12 Monate" oder "Letzte 24 Monate". |
-| Bestimmter Zeitraum | Unter "Zeitraum" wählen Sie "Benutzerdefiniert" mit eigenem Von- und Bis-Datum, "Zeitabschnitt" mit einem der angelegten Zeitabschnitte, etwa einem Semester, oder "Geschäftsjahr" mit "Aktuelles Jahr", "Letztes Jahr" oder "Letzte 2 Jahre". "Aktuelles Jahr" umfasst das ganze laufende Geschäftsjahr, "Letztes Jahr" das Geschäftsjahr davor, "Letzte 2 Jahre" die zwei Geschäftsjahre davor ohne das laufende. Bei Zeitabschnitt und Geschäftsjahr zeigt "Von / Bis" die Daten an, die der Report verwendet. |
-| Alle | Keine Einschränkung des Zeitraums. |
-
-Die Auswahl "Zeitabschnitt" erscheint nur, wenn das [Modul Zeitabschnitte](../../../manual_admin/administration/Modules_Time_Period.de.md) eingeschaltet ist und mindestens ein Zeitabschnitt angelegt ist.
-
-!!! info "Kontakt"
-    Das Geschäftsjahr beginnt am 1. Januar, sofern für Ihre OpenOlat-Instanz kein anderer Beginn eingerichtet ist. Der Beginn ist Teil der Serverkonfiguration und gilt nach einer Änderung erst ab dem nächsten Neustart. Für eine Änderung wenden Sie sich an Ihre Organisation.
-
-Je nach Vorlage gilt der Zeitraum für ein anderes Datum:
+Im Dialog mit den Parametern legen Sie fest, welchen Zeitraum der Report umfasst. Die Beschriftung über den drei Karten nennt, worauf sich der Zeitraum bezieht. Vorgewählt sind "Relativ zu heute" und "Letzte 4 Wochen". Je nach Vorlage gilt der Zeitraum für ein anderes Datum:
 
 | Vorlage | Beschriftung | Der Zeitraum gilt für |
 |---------|--------------|-----------------------|
@@ -58,7 +45,7 @@ Je nach Vorlage gilt der Zeitraum für ein anderes Datum:
 | Absenzen | Absenzendatum | Termine, die im Zeitraum beginnen und enden |
 | Zertifikate | Ausstellungsdatum | das Ausstellungsdatum des Zertifikats |
 
-![Ein Klick auf eine Reportvorlage öffnet den Dialog mit den drei Karten für den Zeitraum; der erzeugte Report nennt die Parameter im Titel, unter Info und im Arbeitsblatt Zusatzinformationen](../assets/reports_parameters_v1_de.svg){ class="lightbox" title="Vom Klick zum Report · 2026.12.15" }
+--8<-- "sites/manual_user/snippets/reports_period.de.md"
 
 ### Weitere Einschränkungen {: #changed_since}
 
@@ -116,7 +103,7 @@ Der Report zu den Buchungsaufträgen enthält alle Buchungsaufträge, auch storn
 
 Im Abschnitt "Exportverlauf" finden Sie die Excel-Dateien, die Sie erzeugt haben. Jede Datei steht nach der Erstellung 10 Tage zum Herunterladen bereit, die verbleibenden Tage zeigt OpenOlat bei der Datei an. Mit den Buttons "Info", "Kopieren nach", "Löschen" und "Herunterladen" neben der Datei zeigen Sie Details an, kopieren die Datei, löschen sie oder laden sie herunter. Die Liste enthält nur Reports, die Sie selbst erzeugt haben. Die Buttons "Meine Exporte löschen" und "Alle Exporte löschen" entfernen deshalb beide alle Dateien der Liste auf einmal.
 
-Der Titel jedes Reports nennt den gewählten Zeitraum, etwa "Buchungsaufträge - Letzte 4 Wochen", mit "Nur Änderungen seit" zusätzlich "geändert seit" und das Datum. Ein Klick auf "Info" öffnet die Metadaten des Reports. Dort zeigt die Zeile "Parameter" die gewählten Parameter, bei einem begrenzten Zeitraum mit Von- und Bis-Datum. Das Arbeitsblatt "Zusatzinformationen" der Excel-Datei hält den Zeitraum ebenfalls fest. [:octicons-tag-16:{ title="ab Release 21.2 (OO-10064)" }](https://track.frentix.com/issue/OO-10064){:target="_blank"}
+--8<-- "sites/manual_user/snippets/reports_title_info.de.md"
 
 ![Der Exportverlauf mit drei Reports, deren Titel den gewählten Zeitraum nennen, etwa Buchungsaufträge - Letzte 4 Wochen, geändert seit 15.12.2026, mit Restlaufzeit und Aktionen](../assets/coaching_reports3_v3_de.png){ class="shadow lightbox" title="Exportverlauf im Bereich Reports · 2026.12.15" }
 

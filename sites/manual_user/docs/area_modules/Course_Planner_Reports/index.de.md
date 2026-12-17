@@ -27,7 +27,9 @@ Unter "Reportvorlagen" steht die Vorlage "Buchungsaufträge" zur Verfügung. So 
 
 ![In der Tabelle Reportvorlagen ist die Spalte Ausführen hervorgehoben; ihr Symbol öffnet für die Vorlage Buchungsaufträge den Dialog mit den Parametern](../assets/course_planner_reports2_v2_de.png){ class="shadow lightbox" title="Bereich Reports des Course Planners · 2026.12.15" }
 
-Die erstellten Excel-Dateien stehen im Bereich "Generierter Report", nach Monaten gegliedert. Jede Datei steht 10 Tage zum Herunterladen bereit, die verbleibenden Tage stehen bei der Datei. Mit "Info", "Kopieren nach", "Löschen" und "Herunterladen" bearbeiten Sie die Datei. Der Titel jedes Reports nennt den gewählten Zeitraum, etwa "Buchungsaufträge - Letzte 4 Wochen", mit "Nur Änderungen seit" zusätzlich "geändert seit" und das Datum. Ein Klick auf "Info" öffnet die Metadaten des Reports. Dort zeigt die Zeile "Parameter" die gewählten Parameter, bei einem begrenzten Zeitraum mit Von- und Bis-Datum. Das Arbeitsblatt "Zusatzinformationen" der Excel-Datei hält den Zeitraum ebenfalls fest. [:octicons-tag-16:{ title="ab Release 21.2 (OO-10064)" }](https://track.frentix.com/issue/OO-10064){:target="_blank"}
+Die erstellten Excel-Dateien stehen im Bereich "Generierter Report", nach Monaten gegliedert. Jede Datei steht 10 Tage zum Herunterladen bereit, die verbleibenden Tage stehen bei der Datei. Mit "Info", "Kopieren nach", "Löschen" und "Herunterladen" bearbeiten Sie die Datei.
+
+--8<-- "sites/manual_user/snippets/reports_title_info.de.md"
 
 ![Der Bereich Generierter Report mit einer Excel-Datei, ihrer verbleibenden Aufbewahrung und den Aktionen Info, Kopieren nach, Löschen und Herunterladen, hervorgehoben](../assets/course_planner_reports3_v2_de.png){ class="shadow lightbox" title="Bereich Reports des Course Planners · 2026.12.15" }
 
@@ -40,20 +42,9 @@ Die erstellten Excel-Dateien stehen im Bereich "Generierter Report", nach Monate
 
 ## Parameter wählen [:octicons-tag-16:{ title="ab Release 21.2 (OO-10064)" }](https://track.frentix.com/issue/OO-10064){:target="_blank"} {: #parameters}
 
-Im Dialog mit den Parametern legen Sie fest, welche Buchungen der Report umfasst. Unter "Buchungsdatum" wählen Sie den Zeitraum, in dem das Auftragsdatum der Buchungen liegt. Vorgewählt sind "Relativ zu heute" und "Letzte 4 Wochen".
+Im Dialog mit den Parametern legen Sie fest, welche Buchungen der Report umfasst. Unter "Buchungsdatum" wählen Sie auf einer von drei Karten den Zeitraum, in dem das Auftragsdatum der Buchungen liegt. Vorgewählt sind "Relativ zu heute" und "Letzte 4 Wochen".
 
-| Karte | Zeitraum des Reports |
-|-------|----------------------|
-| Relativ zu heute | Die letzten Tage, Wochen oder Monate bis heute: "Letzte 7 Tage", "Letzte 4 Wochen", "Letzte 6 Monate", "Letzte 12 Monate" oder "Letzte 24 Monate". |
-| Bestimmter Zeitraum | Unter "Zeitraum" wählen Sie "Benutzerdefiniert" mit eigenem Von- und Bis-Datum, "Zeitabschnitt" mit einem der angelegten Zeitabschnitte, etwa einem Semester, oder "Geschäftsjahr" mit "Aktuelles Jahr", "Letztes Jahr" oder "Letzte 2 Jahre". "Aktuelles Jahr" umfasst das ganze laufende Geschäftsjahr, "Letztes Jahr" das Geschäftsjahr davor, "Letzte 2 Jahre" die zwei Geschäftsjahre davor ohne das laufende. Bei Zeitabschnitt und Geschäftsjahr zeigt "Von / Bis" die Daten an, die der Report verwendet. |
-| Alle | Alle Buchungen, unabhängig vom Buchungsdatum. |
-
-Die Auswahl "Zeitabschnitt" erscheint nur, wenn das [Modul Zeitabschnitte](../../../manual_admin/administration/Modules_Time_Period.de.md) eingeschaltet ist und mindestens ein Zeitabschnitt angelegt ist.
-
-!!! info "Kontakt"
-    Das Geschäftsjahr beginnt am 1. Januar, sofern für Ihre OpenOlat-Instanz kein anderer Beginn eingerichtet ist. Der Beginn ist Teil der Serverkonfiguration und gilt nach einer Änderung erst ab dem nächsten Neustart. Für eine Änderung wenden Sie sich an Ihre Organisation.
-
-![Ein Klick auf eine Reportvorlage öffnet den Dialog mit den drei Karten für den Zeitraum; der erzeugte Report nennt die Parameter im Titel, unter Info und im Arbeitsblatt Zusatzinformationen](../assets/reports_parameters_v1_de.svg){ class="lightbox" title="Vom Klick zum Report · 2026.12.15" }
+--8<-- "sites/manual_user/snippets/reports_period.de.md"
 
 --8<-- "sites/manual_user/snippets/reports_changed_since.de.md"
 
@@ -77,16 +68,7 @@ Was die Spalte "Letzte Änderung" enthält, beschreibt [Reports: Buchungsaufträ
 
 ## Inhalt des Buchungsberichts [:octicons-tag-16:{ title="ab Release 20.3.2 (OO-9476)" }](https://track.frentix.com/issue/OO-9476) {: #inhalt_buchungsbericht}
 
-Der Report Buchungsaufträge enthält die Buchungsaufträge aller Angebotsarten. Der erzeugte Excel-Export ist in mehrere Arbeitsblätter gegliedert:
-
-- Arbeitsblatt "Alle": sämtliche Buchungen des gewählten Zeitraums, unabhängig von der Angebotsart.
-- Ein zusätzliches Arbeitsblatt pro Angebotsart in fester Reihenfolge, zum Beispiel "Rechnung", "Zugangscode", "Frei verfuegbar".
-- Zuletzt das Arbeitsblatt "Zusatzinformationen": woher die Datei stammt, wer sie wann exportiert hat und welcher Zeitraum gewählt war. [:octicons-tag-16:{ title="ab Release 21.2 (OO-10118)" }](https://track.frentix.com/issue/OO-10118)
-
-Felder, die nur bei bestimmten Angebotsarten zutreffen (zum Beispiel die Rechnungsadresse bei Rechnungsbuchungen), bleiben bei Buchungen anderer Angebotsarten leer.
-
-Die Spalten, die Reihenfolge der Arbeitsblätter und die Sortierung der Zeilen zeigt die Seite [Reports: Buchungsaufträge](../../area_modules/Reports_BookingOrders.de.md).
-
+Der Report Buchungsaufträge enthält die Buchungsaufträge aller Angebotsarten, im Arbeitsblatt "Alle" und je Angebotsart in einem eigenen Arbeitsblatt. Welche Arbeitsblätter und Spalten die Datei hat, was das Arbeitsblatt "Zusatzinformationen" festhält und wie die Zeilen sortiert sind, beschreibt die Seite [Reports: Buchungsaufträge](../Reports_BookingOrders.de.md#file_structure).
 
 [Zum Seitenanfang ^](#reports)
 

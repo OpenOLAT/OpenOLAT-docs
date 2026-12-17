@@ -76,6 +76,6 @@ Jede Zeile der Datei ist ein Buchungsauftrag. Die Spalte "Voraussetzung" nennt d
 | Entschuldigt                | Absenz                 | Anzahl "Entschuldigt"                                                    | Course Planner: :material-checkbox-marked-outline: "Termine und Absenzen anzeigen" |
 | Dispensiert                 | Absenz                 | Anzahl "Dispensiert"                                                     | Course Planner: :material-checkbox-marked-outline: "Termine und Absenzen anzeigen" |
 
-Die Spalte "Kennzeichen" kommt zweimal vor. Auch "Ort" steht in der Datei zweimal, einmal für den Durchführungsort und einmal für den Ort der Rechnungsadresse. Die Spalte "Quelle" dieser Tabelle sagt, ob der Wert vom Produkt, von der Durchführung oder dem Kurs oder von der Rechnungsadresse stammt.
+Die Spalte "Kennzeichen" kommt zweimal vor, einmal für das Produkt und einmal für die Durchführung oder den Kurs. Auch "Ort" steht in der Datei zweimal, einmal für den Durchführungsort und einmal für den Ort der Rechnungsadresse. Die Spalte "Quelle" dieser Tabelle sagt, ob der Wert vom Produkt, von der Durchführung oder dem Kurs oder von der Rechnungsadresse stammt. Die Spalten mit der Quelle "Rechnungsadresse" sind bei Buchungen über die Angebotsart "Rechnung" gefüllt, denn nur diese Angebotsart verlangt eine Rechnungsadresse.
 
 [Zum Seitenanfang ^](#booking_orders_report)
