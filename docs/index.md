@@ -2,7 +2,7 @@
 title: User, Admin and Developer Manuals for the OpenOlat LMS
 description: Official documentation for the OpenOlat learning management
   system (LMS) - user manual, admin manual, release notes and developer
-  cookbook for the current release 21.1 and older versions.
+  cookbook for the current release 21.2 and older versions.
 hide:
   - navigation
   - toc
@@ -14,7 +14,7 @@ hide:
       <h1>OpenOlat Documentation</h1>
       <p class="oo-home-lede">The official manual for the OpenOlat learning management system,
         the open source LMS by <a href="https://www.frentix.com">frentix GmbH</a>.
-        It documents the current release OpenOlat 21.1. Search it, browse it, or ask Sophia.</p>
+        It documents the current release OpenOlat 21.2. Search it, browse it, or ask Sophia.</p>
       <p class="oo-home-teaser">New here? <a href="whats_in_openolat/">Explore the OpenOlat features</a></p>
     </div>
     <div class="oo-home-hero__mark">

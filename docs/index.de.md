@@ -2,7 +2,7 @@
 title: Benutzer-, Administrations- und Entwicklerhandbuch für das LMS OpenOlat
 description: Offizielle Dokumentation des Lernmanagementsystems (LMS) OpenOlat -
   Benutzerhandbuch, Administrationshandbuch, Release Notes und Developer Cookbook
-  für das aktuelle Release 21.1 und ältere Versionen.
+  für das aktuelle Release 21.2 und ältere Versionen.
 hide:
   - navigation
   - toc
@@ -14,7 +14,7 @@ hide:
       <h1>OpenOlat Dokumentation</h1>
       <p class="oo-home-lede">Das offizielle Handbuch für das Lernmanagementsystem OpenOlat,
         das Open Source LMS der <a href="https://www.frentix.com">frentix GmbH</a>.
-        Es dokumentiert das aktuelle Release OpenOlat 21.1. Durchsuchen Sie es, blättern Sie darin, oder fragen Sie Sophia.</p>
+        Es dokumentiert das aktuelle Release OpenOlat 21.2. Durchsuchen Sie es, blättern Sie darin, oder fragen Sie Sophia.</p>
       <p class="oo-home-teaser">Neu hier? <a href="whats_in_openolat/">Entdecken Sie die Funktionen von OpenOlat</a></p>
     </div>
     <div class="oo-home-hero__mark">
