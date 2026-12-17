@@ -5,7 +5,7 @@
 
 * * *
 
-:material-calendar-month-outline: **Releasedatum: 09.12.2026**
+:material-calendar-month-outline: **Releasedatum: 09.12.2026 • Letztes Update: 16.12.2026**
 
 * * *
 
@@ -29,7 +29,7 @@ Seit Release 21.1 wurden rund 115 neue Funktionen und Verbesserungen zu OpenOlat
 
 Das Coaching Tool ist in 21.2 übersichtlicher und schneller zu bedienen. Bisher verteilten sich Kurse und Personen auf getrennte Ansichten für Betreuer:innen und Besitzer:innen. Wer beide Rollen hatte, musste zwischen den Ansichten wechseln. Neu stehen alle Kurse in einer einzigen Liste, und der Filter **[«Rollen»](https://docs.openolat.org/de/manual_user/area_modules/Coaching_Courses/#courses_filters){:target="_blank"}** grenzt sie bei Bedarf ein. Unter **«Personen»** werden alle betreuten Teilnehmenden zusammengeführt. Auch Klassenlehrer:innen sehen jetzt ihre Kurse und deren Teilnehmende.
 
-Die Einstiegsseite zeigt statt grosser Launcher ein **[kompaktes Menü](https://docs.openolat.org/de/manual_user/area_modules/Coaching/#tools){:target="_blank"}**, das sich dem verfügbaren Platz anpasst: erweitert mit einer kurzen Beschreibung pro Eintrag oder reduziert als Liste. Dieselbe Navigation gilt im Course Planner. Menüpunkte und Widgets erscheinen nur noch, wenn Rolle und eingeschaltete Module dazu passen.
+Die Einstiegsseite zeigt statt grosser Launcher ein **[kompaktes Menü](https://docs.openolat.org/de/manual_user/area_modules/Coaching/#tools){:target="_blank"}**, das sich dem verfügbaren Platz anpasst: erweitert mit einer kurzen Beschreibung pro Eintrag oder reduziert als Liste. Dieselbe Navigation gilt im Course Planner. Menüpunkte und Widgets erscheinen nur noch, wenn Rolle und eingeschaltete Module dazu passen. Ab :octicons-tag-24: Release 21.2.1 sehen [Absenzenverwalter:innen](https://docs.openolat.org/de/manual_user/area_modules/Coaching/Who_Sees_What/#availability){:target="_blank"} das Coaching Tool nur noch, wenn sie zusätzlich eine Rolle in Kursen haben.
 
 ![Einstiegsseite Coaching Tool mit erweiterter Navigation und Widgets](assets/212/coaching_tools_v4_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching Tool mit erweiterter Navigation und Widgets" }
 
@@ -97,7 +97,7 @@ Auch die **Statusfarben** folgen jetzt einheitlichen Regeln. Einige bekannte Sta
 
 <!-- karte: Alle Personen des Course Planner im Überblick. -->
 
-Bisher liessen sich Mitglieder nur pro Durchführung anzeigen. Neu führt die Ansicht **«Personen»** direkt auf der Einstiegsseite des Course Planner alle Personen zusammen, die in einer Produktdurchführung oder in einem ihrer Elemente eine Rolle haben, übergreifend für alle zugänglichen Durchführungen. Reiter filtern nach Rolle, dazu kommt eine Sammelaktion zur Kontaktaufnahme. Ein Klick auf eine Person zeigt ihre Produktdurchführungen und Buchungen, mit den passenden Rechten auch ihre Kreditpunkte.
+Bisher liessen sich Mitglieder nur pro Durchführung anzeigen. Neu führt die Ansicht **[«Personen»](https://docs.openolat.org/de/manual_user/area_modules/Course_Planner_People/#people_list){:target="_blank"}** direkt auf der Einstiegsseite des Course Planner alle Personen zusammen, die in einer Produktdurchführung oder in einem ihrer Elemente eine Rolle haben, übergreifend für alle zugänglichen Durchführungen. Reiter filtern nach Rolle, dazu kommt eine Sammelaktion zur Kontaktaufnahme. Ein Klick auf eine Person zeigt ihre Produktdurchführungen und Buchungen, mit den passenden Rechten auch ihre Kreditpunkte.
 
 ![Ansicht «Personen» im Course Planner mit Filtern und Rollen](assets/212/course_planner_people_list_v1_de.png){ class="shadow lightbox" title="Ansicht «Personen» im Course Planner mit Filtern und Rollen" }
 
@@ -128,6 +128,8 @@ Reports im Course Planner und im Coaching Tool wurden um zusätzliche Informatio
 <!-- karte: Lernressourcen schneller finden und auswählen. -->
 
 Wer einen Test in einen Kurs einbindet oder eine Portfoliovorlage wählt, findet die passende Lernressource jetzt schneller. Der **Auswahldialog** arbeitet neu wie der Autorenbereich, bisher fehlten dessen Filter. Tabs wie «Meine Tests» oder «Für mich freigegeben», zusätzliche eigene Filter und eine Suche führen direkt zum Ziel, und ein Klick auf die Zeile genügt zur Auswahl.
+
+Ab :octicons-tag-24: Release 21.2.1 nutzt auch das Qualitätsmanagement diesen Dialog, und für Formulare gelten dort und im Course Planner dieselben Regeln wie im Kurs. Ist eine gewählte Lernressource nicht veröffentlicht oder nicht zur Einbindung bestimmt, empfiehlt ein Hinweis den Status «Veröffentlicht» und den Verwendungszweck «Einbindung».
 
 ![Auswahldialog für Testressourcen mit Registerkarten und (eigenen) Filtern](assets/212/Selection_dialog_for_test_with_filters_DE.png){ class="shadow lightbox" title="Auswahldialog für Testressourcen mit Registerkarten und (eigenen) Filtern" }
 
@@ -183,7 +185,9 @@ Lässt sich eine Prüfung mit dem **Safe Exam Browser** nicht starten, sehen Tei
 * **Empty Screens:** Hinweise in leeren Listen passen sich dem verfügbaren Platz an, etwa in Widgets, Tabellen und Formularen.
 * **Rollen:** Die Rollen erscheinen in der Benutzerverwaltung überall in derselben Reihenfolge. «Alle Systembenutzer:innen» heisst neu «Alle Rollen».
 * **Gelöschte Konten:** Gelöschte Konten erscheinen als «Unbekannte:r Benutzer:in» statt als «unknown user».
-* **Profilbilder:** Tabellen zeigen die Spalte einheitlich mit dem Tooltip «Profilbild», der Excel-Export enthält sie nicht.
+* **Profilbilder:**
+    * Tabellen zeigen die Spalte einheitlich mit dem Tooltip «Profilbild», der Excel-Export enthält sie nicht.
+    * Die Ansicht «Personen» im Coaching Tool und im [Course Planner](https://docs.openolat.org/de/manual_user/area_modules/Course_Planner_People/#people_list_columns){:target="_blank"} zeigt das Profilbild. Im Coaching Tool ist die Spalte «Status» dafür standardmässig ausgeblendet (:octicons-tag-24: Release 21.2.1)
 
 * * *
 
@@ -197,11 +201,16 @@ Lässt sich eine Prüfung mit dem **Safe Exam Browser** nicht starten, sehen Tei
 ## Administratives / Technisches
 
 * **Datenbank:** OpenOlat unterstützt nur noch PostgreSQL und Oracle. Installationen mit MySQL müssen vor dem Update auf PostgreSQL migrieren.
-* **Java und Tomcat:** OpenOlat 21.2 braucht Java 25 und Tomcat 11.
+* **Java und Tomcat:**
+    * OpenOlat 21.2 braucht Java 25 und Tomcat 11.
+    * Mit Tomcat 11 öffnet ein Klick auf das Bild einer Kachel im Katalog wieder die Taxonomiestufe, auch im Web-Katalog (:octicons-tag-24: Release 21.2.1)
 * **Systemlayouts:** Eigene Systemlayouts müssen an das neue Farbsystem angepasst und mit Dart Sass ab 1.97.1 erstellt werden. Schlägt das fehl, bleibt das bisherige CSS erhalten.
 * **Monitoring:** Der neue Endpunkt `/metrics` liefert Kennzahlen im Prometheus-Format. Er ist standardmässig ausgeschaltet und nur von erlaubten IP-Adressen erreichbar.
 * **WebSocket:** Das neue Modul meldet Änderungen sofort an den Browser. Es ist standardmässig ausgeschaltet, und der Proxy muss WebSocket-Verbindungen durchlassen.
-* **REST API:** Reports des Course Planner sind über REST abrufbar, und Benutzer:innen lassen sich nach Änderungsdatum abfragen. Die Sitzungsstatistik zählt nur noch echte Klicks.
+* **REST API:**
+    * Reports des Course Planner sind über REST abrufbar, und Benutzer:innen lassen sich nach Änderungsdatum abfragen.
+    * Die Sitzungsstatistik zählt nur noch echte Klicks. Diagramme des Fünf-Minuten-Werts sinken nach dem Update auf die echte Klickzahl.
+    * Microsoft-Teams-Meetings von Terminen lassen sich mit allen Einstellungen der Oberfläche lesen, anlegen, ändern und löschen (:octicons-tag-24: Release 21.2.1)
 * **Qualitätsmanagement:** Das Startereignis «Täglich» für Datenerhebungsgeneratoren entfällt. Das Update schaltet betroffene Generatoren aus.
 * **Taxonomie:** Der Import einer Taxonomie liest ZIP, Excel und CSV. Der Import über ein Textfeld entfällt.
 * **Bibliotheken:** Unter anderem Hibernate 7.4.17, Spring 7.0.11, Infinispan 16.3.2 und Apache POI 6.0.0 sind aktualisiert.
@@ -241,4 +250,5 @@ Lässt sich eine Prüfung mit dem **Safe Exam Browser** nicht starten, sehen Tei
 
 ## Weitere Informationen
 
+* [YouTrack Release Notes 21.2.1](https://track.frentix.com/releaseNotes/OO?q=fix%20version:%2021.2.1&title=Release%20Notes%2021.2.1){:target="_blank"}
 * [YouTrack Release Notes 21.2.0](https://track.frentix.com/releaseNotes/OO?q=fix%20version:%2021.2.0&title=Release%20Notes%2021.2.0){:target="_blank"}

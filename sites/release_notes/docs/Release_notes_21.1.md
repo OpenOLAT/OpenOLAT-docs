@@ -5,7 +5,7 @@
 
 * * *
 
-:material-calendar-month-outline: **Release date: 09/30/2026 • Last update: 11/18/2026**
+:material-calendar-month-outline: **Release date: 09/30/2026 • Last update: 12/16/2026**
 
 * * *
 
@@ -207,6 +207,7 @@ Until now, when all test results were exported, the PDF files only had a number 
 * **REST API, rate limits:** Limits the requests per user and minute as well as the parallel requests. Rejected requests receive the HTTP status 429 and appear in the audit log.
 * **REST API, rooms of events (Breaking Change):** `.../lectureblocks/{key}/room` returns and expects all room bookings of an event as an array instead of an object; without a booking, `GET` responds with `200` and an empty array instead of `204`. The new endpoint `GET /rm/bookings?lectureBlockKeys=` returns the bookings for up to 500 events in one request.
 * **REST API, terms of use and privacy policy:** can be read and configured per course (:octicons-tag-24: Release 21.1.2)
+* **REST API, session statistics:** only count real clicks. Charts of the five-minute value drop to the real click count after the update (:octicons-tag-24: Release 21.1.4)
 * **SSRF Mitigation:** Entered URLs, for example of calendars or feeds, may no longer point to local or internal addresses. Active for new installations, opt-in for existing ones.
 * **[User properties](https://docs.openolat.org/en/manual_admin/administration/Customizing_User_Properties/#user_properties){:target="_blank"}:**
     * «Reset» only offers «Default» and «Minimal», calculated from the system configuration. New installations and «Default» switch off Skype, XING, LinkedIn and ICQ (:octicons-tag-24: Release 21.1.1)
@@ -218,6 +219,7 @@ Until now, when all test results were exported, the PDF files only had a number 
 * **[Tomcat 10.1.61 and greater](https://docs.openolat.org/en/manual_admin/installation/updateGuide/#tomcat-10161-and-greater){:target="_blank"}:** With more than 10 browser languages, the login page appears again instead of an error page. Recommended: `maxLocaleCount="-1"` on all connectors in `server.xml` (:octicons-tag-24: Release 21.1.2)
 * **[Content domain](https://docs.openolat.org/en/manual_user/basic_concepts/Content_Domain/#links){:target="_blank"}:** Links to OpenOlat pages in HTML content and PDF files open the target in the OpenOlat window instead of a login page. Bookmarks of the content domain lead to the OpenOlat address (:octicons-tag-24: Release 21.1.3)
 * **Lower memory use:** OpenOlat releases resources that are no longer needed more reliably, and each session keeps at most 25 instead of 100 windows (:octicons-tag-24: Release 21.1.3)
+* **Paella player:** Security update (:octicons-tag-24: Release 21.1.4)
 
 * * *
 
@@ -248,6 +250,8 @@ Until now, when all test results were exported, the PDF files only had a number 
 
 ## Further information
 
+* [YouTrack Release notes 21.1.5](https://track.frentix.com/releaseNotes/OO?q=fix%20version:%2021.1.5&title=Release%20Notes%2021.1.5){:target="_blank"}
+* [YouTrack Release notes 21.1.4](https://track.frentix.com/releaseNotes/OO?q=fix%20version:%2021.1.4&title=Release%20Notes%2021.1.4){:target="_blank"}
 * [YouTrack Release notes 21.1.3](https://track.frentix.com/releaseNotes/OO?q=fix%20version:%2021.1.3&title=Release%20Notes%2021.1.3){:target="_blank"}
 * [YouTrack Release notes 21.1.2](https://track.frentix.com/releaseNotes/OO?q=fix%20version:%2021.1.2&title=Release%20Notes%2021.1.2){:target="_blank"}
 * [YouTrack Release notes 21.1.1](https://track.frentix.com/releaseNotes/OO?q=fix%20version:%2021.1.1&title=Release%20Notes%2021.1.1){:target="_blank"}

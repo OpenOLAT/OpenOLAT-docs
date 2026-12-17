@@ -5,7 +5,7 @@
 
 * * *
 
-:material-calendar-month-outline: **Release date: 12/09/2026**
+:material-calendar-month-outline: **Release date: 12/09/2026 • Last update: 12/16/2026**
 
 * * *
 
@@ -29,7 +29,7 @@ Since release 21.1, around 115 new features and improvements have been added to 
 
 The Coaching Tool is clearer and faster to operate in 21.2. Until now, courses and persons were spread across separate views for coaches and owners. Anyone who had both roles had to switch between the views. Now all courses appear in a single list, and the **[«Roles»](https://docs.openolat.org/en/manual_user/area_modules/Coaching_Courses/#courses_filters){:target="_blank"}** filter narrows them down when needed. Under **«People»**, all coached participants are brought together. Master coaches now also see their courses and their participants.
 
-Instead of large launchers, the start page shows a **[compact menu](https://docs.openolat.org/en/manual_user/area_modules/Coaching/#tools){:target="_blank"}** that adapts to the available space: expanded with a short description per entry or reduced as a list. The same navigation applies in the Course Planner. Menu items and widgets only appear when they match the role and the switched-on modules.
+Instead of large launchers, the start page shows a **[compact menu](https://docs.openolat.org/en/manual_user/area_modules/Coaching/#tools){:target="_blank"}** that adapts to the available space: expanded with a short description per entry or reduced as a list. The same navigation applies in the Course Planner. Menu items and widgets only appear when they match the role and the switched-on modules. From :octicons-tag-24: Release 21.2.1 onward, [absence managers](https://docs.openolat.org/en/manual_user/area_modules/Coaching/Who_Sees_What/#availability){:target="_blank"} only see the Coaching Tool if they also have a role in courses.
 
 ![Coaching Tool start page with expanded navigation and widgets](assets/212/coaching_tools_v4_en.png){ class="shadow lightbox" title="Coaching Tool start page with expanded navigation and widgets" }
 
@@ -97,7 +97,7 @@ The **status colors** now also follow uniform rules. As a result, some familiar 
 
 <!-- karte: All persons of the Course Planner at a glance. -->
 
-Until now, members could only be displayed per implementation. Now the **«People»** view, directly on the start page of the Course Planner, brings together all persons who have a role in a product implementation or in one of its elements, across all accessible implementations. Tabs filter by role, and a bulk action for contacting them is added. A click on a person shows their product implementations and bookings and, with the appropriate rights, also their credit points.
+Until now, members could only be displayed per implementation. Now the **[«People»](https://docs.openolat.org/en/manual_user/area_modules/Course_Planner_People/#people_list){:target="_blank"}** view, directly on the start page of the Course Planner, brings together all persons who have a role in a product implementation or in one of its elements, across all accessible implementations. Tabs filter by role, and a bulk action for contacting them is added. A click on a person shows their product implementations and bookings and, with the appropriate rights, also their credit points.
 
 ![«People» view in the Course Planner with filters and roles](assets/212/course_planner_people_list_v1_de.png){ class="shadow lightbox" title="«People» view in the Course Planner with filters and roles" }
 
@@ -128,6 +128,8 @@ Reports in the Course Planner and in the Coaching Tool have been extended with a
 <!-- karte: Find and select learning resources faster. -->
 
 Tabs such as «My tests» or «Shared with me», additional custom filters and a search function lead directly to the goal, and a click on the row is enough to select it.
+
+From :octicons-tag-24: Release 21.2.1 onward, quality management uses this dialog as well, and the same rules as in the course apply to forms there and in the Course Planner. If a selected learning resource is not published or not intended for embedding, a tip recommends the status «Published» and the usage «Embedding».
 
 ![Selection dialog for test resource with tabs and (own) filters](assets/212/Selection_dialog_for_test_with_filters_EN.png){ class="shadow lightbox" title="Selection dialog for test resource with tabs and (own) filters" }
 
@@ -183,7 +185,9 @@ If an exam cannot be started with the **Safe Exam Browser**, participants now se
 * **Empty Screens:** Notices in empty lists adapt to the available space, for example in widgets, tables and forms.
 * **Roles:** The roles appear in the same order everywhere in user management. «All system users» is now called «All roles».
 * **Deleted accounts:** Deleted accounts appear as «Unknown user» instead of «unknown user».
-* **User portraits:** Tables show the column uniformly with the tooltip «User portrait», and the Excel export does not contain it.
+* **User portraits:**
+    * Tables show the column uniformly with the tooltip «User portrait», and the Excel export does not contain it.
+    * The «People» view in the Coaching Tool and in the [Course Planner](https://docs.openolat.org/en/manual_user/area_modules/Course_Planner_People/#people_list_columns){:target="_blank"} shows the user portrait. In the Coaching Tool, the «Status» column is hidden by default for this (:octicons-tag-24: Release 21.2.1)
 
 * * *
 
@@ -197,11 +201,16 @@ If an exam cannot be started with the **Safe Exam Browser**, participants now se
 ## Administrative / Technical
 
 * **Database:** OpenOlat only supports PostgreSQL and Oracle. Installations with MySQL must migrate to PostgreSQL before the update.
-* **Java and Tomcat:** OpenOlat 21.2 requires Java 25 and Tomcat 11.
+* **Java and Tomcat:**
+    * OpenOlat 21.2 requires Java 25 and Tomcat 11.
+    * With Tomcat 11, a click on the image of a tile in the catalog opens the taxonomy level again, also in the web catalog (:octicons-tag-24: Release 21.2.1)
 * **System layouts:** Custom system layouts must be adapted to the new color system and built with Dart Sass 1.97.1 or later. If this fails, the previous CSS is retained.
 * **Monitoring:** The new endpoint `/metrics` provides key figures in Prometheus format. It is switched off by default and can only be reached from allowed IP addresses.
 * **WebSocket:** The new module reports changes to the browser immediately. It is switched off by default, and the proxy must let WebSocket connections through.
-* **REST API:** Reports of the Course Planner can be retrieved via REST, and users can be queried by modification date. The session statistics only count real clicks.
+* **REST API:**
+    * Reports of the Course Planner can be retrieved via REST, and users can be queried by modification date.
+    * The session statistics only count real clicks. Charts of the five-minute value drop to the real click count after the update.
+    * Microsoft Teams meetings of events can be read, created, changed and deleted with all settings of the user interface (:octicons-tag-24: Release 21.2.1)
 * **Quality management:** The start trigger «Daily» for data collection generators is no longer available. The update switches off affected generators.
 * **Taxonomy:** The taxonomy import reads ZIP, Excel and CSV. The import via a text field is no longer available.
 * **Libraries:** Hibernate 7.4.17, Spring 7.0.11, Infinispan 16.3.2 and Apache POI 6.0.0, among others, have been updated.
@@ -241,4 +250,5 @@ If an exam cannot be started with the **Safe Exam Browser**, participants now se
 
 ## Further information
 
+* [YouTrack Release notes 21.2.1](https://track.frentix.com/releaseNotes/OO?q=fix%20version:%2021.2.1&title=Release%20Notes%2021.2.1){:target="_blank"}
 * [YouTrack Release notes 21.2.0](https://track.frentix.com/releaseNotes/OO?q=fix%20version:%2021.2.0&title=Release%20Notes%2021.2.0){:target="_blank"}
