@@ -190,7 +190,7 @@ Der Abschnitt "Ihre Tools" zeigt, was Ihr KI-Client in OpenOlat lesen und änder
 * "Projekte": Projekte, Notizen, Dateien, Termine, Meilensteine, Entscheide und die Timeline lesen und, mit den ändernden Tools, bearbeiten.
 * "To-dos": Ihre To-dos lesen, persönliche To-dos und To-dos in Projekten erstellen und bearbeiten.
 
-Welche Tools Personen erhalten, legt die Administration fest. Fehlt ein Tool, das Sie brauchen, wenden Sie sich an sie.
+Welche Tools Sie erhalten, legen Systemadministrator:innen in Profilen fest und ergänzen dort auch ein Tool, das Ihnen fehlt. Die Profile liegen in der System-Administration unter `Administration > Core-Konfiguration > MCP-Server > Tab "Profile"`, siehe [Profile](../../manual_admin/administration/MCP_server.de.md#profiles).
 
 
 ### Token erstellen {: #tab_mcp_create_token}
@@ -204,7 +204,9 @@ Welche Tools Personen erhalten, legt die Administration fest. Fehlt ein Tool, da
 
 ![Der Dialog Neues MCP-Token zeigt das Token mit Token kopieren und den fertigen Befehl für Claude Code mit Befehl kopieren, Ich habe das Token kopiert schliesst ihn](assets/pers_menu_settings_tab_mcp_token_created_v1_de.png){ class="shadow lightbox" title="Dialog Neues MCP-Token im Tab MCP unter Persönliches Menü > Einstellungen · 2026.12.16" }
 
-Fehlt Ihnen das Token später, widerrufen Sie es und erstellen ein neues.
+!!! tip "Tipp"
+
+    OpenOlat zeigt das Token nur beim Erstellen. Danach kann es niemand mehr anzeigen, auch die Administration nicht. Fehlt Ihnen das Token später, widerrufen Sie es unter "Ihre Tokens" und erstellen ein neues.
 
 In zwei Fällen steht an der Stelle des Buttons "Token erstellen" ein Hinweis. Steht "Ihre Administration hat das Erstellen von Tokens ausgeschaltet.", erstellt die Administration Ihr Token und übergibt es Ihnen. Steht "Sie haben das Maximum von ... Tokens.", widerrufen Sie zuerst ein Token, das Sie nicht mehr brauchen.
 

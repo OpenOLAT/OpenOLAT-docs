@@ -267,7 +267,7 @@ Der Abschnitt "Audit-Log" erscheint, sobald der Schalter "REST-API-Zugang" auf "
 
 #### Audit-Log {: #audit_log_switch}
 
-Steht der Schalter auf "Ein", erzeugen Aufrufe Einträge nach den Regeln oben, und die übrigen Felder des Abschnitts erscheinen. Steht er auf "Aus", bleiben die vorhandenen Einträge bis zum Ende ihrer Aufbewahrung lesbar. Im Auslieferungszustand steht der Schalter auf "Ein". Schalten Sie die REST API ein, stellt OpenOlat den Schalter "Audit-Log" ebenfalls auf "Ein". Schalten Sie die REST API aus und speichern, schaltet OpenOlat auch das Audit-Log aus.
+Steht der Schalter auf "Ein", protokolliert das Audit-Log Aufrufe der REST API, und die übrigen Felder des Abschnitts erscheinen. Welche Aufrufe einen Eintrag erzeugen, beschreibt der Abschnitt [Welche Aufrufe im Audit-Log stehen](#audit_log_calls). Steht der Schalter auf "Aus", bleiben im Audit-Log nur die Aufrufe der REST API aus der Zeit davor lesbar, bis ihre Aufbewahrung abläuft. Im Auslieferungszustand steht der Schalter auf "Ein". Schalten Sie die REST API mit dem Schalter "REST-API-Zugang" ein, stellt OpenOlat den Schalter "Audit-Log" ebenfalls auf "Ein". Wirksam wird das Audit-Log mit "Speichern". Schalten Sie die REST API aus und speichern, schaltet OpenOlat auch das Audit-Log aus.
 
 #### Lesende Aufrufe (GET) protokollieren {: #audit_log_reads}
 

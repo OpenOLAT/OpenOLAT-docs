@@ -262,7 +262,7 @@ The "Audit log" section appears as soon as the "Access REST API" switch is set t
 
 #### Audit log {: #audit_log_switch}
 
-When the switch is set to "On", calls create entries according to the rules above, and the other fields of the section appear. When it is set to "Off", the existing entries remain readable until the end of their retention. By default, the switch is set to "On". When you switch the REST API on, OpenOlat also sets the "Audit log" switch to "On". When you switch the REST API off and save, OpenOlat also switches the audit log off.
+When the switch is set to "On", the audit log records calls of the REST API, and the other fields of the section appear. The section [Which calls appear in the audit log](#audit_log_calls) describes which calls create an entry. When the switch is set to "Off", only the calls of the REST API recorded before that remain readable in the audit log, until their retention ends. By default, the switch is set to "On". When you switch the REST API on with the "Access REST API" switch, OpenOlat also sets the "Audit log" switch to "On". The audit log takes effect with "Save". When you switch the REST API off and save, OpenOlat also switches the audit log off.
 
 #### Record read calls (GET) {: #audit_log_reads}
 

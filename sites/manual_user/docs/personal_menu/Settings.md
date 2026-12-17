@@ -190,7 +190,7 @@ The section "Your tools" shows what your AI client may read and modify in OpenOl
 * "Projects": read projects, notes, files, appointments, milestones, decisions and the timeline and, with the modifying tools, edit them.
 * "To-dos": read your to-dos, create and edit personal to-dos and to-dos in projects.
 
-Which tools persons get is defined by the administration. If a tool you need is missing, contact them.
+System administrators define in profiles which tools you get, and they also add a tool there that you are missing. The profiles are located in the system administration under `Administration > Core configuration > MCP server > Tab "Profiles"`, see [Profiles](../../manual_admin/administration/MCP_server.md#profiles).
 
 
 ### Create token {: #tab_mcp_create_token}
@@ -204,7 +204,9 @@ Which tools persons get is defined by the administration. If a tool you need is 
 
 ![The dialog New MCP token shows the token with Copy token and the ready-made command for Claude Code with Copy command, I have copied the token closes it](assets/pers_menu_settings_tab_mcp_token_created_v1_de.png){ class="shadow lightbox" title="Dialog New MCP token in the tab MCP under Personal menu > Settings · 2026.12.16" }
 
-If you no longer have the token later, revoke it and create a new one.
+!!! tip "Tip"
+
+    OpenOlat shows the token only when it is created. After that, nobody can display it again, not even the administration. If you no longer have the token later, revoke it under "Your tokens" and create a new one.
 
 In two cases, a note appears in place of the button "Create token". If it says "Your administrator has switched off the creation of tokens.", the administration creates your token and hands it over to you. If it says "You have the maximum of ... tokens.", first revoke a token that you no longer need.
 
