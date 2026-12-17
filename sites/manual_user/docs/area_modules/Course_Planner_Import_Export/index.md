@@ -89,7 +89,7 @@ In addition, every export file contains an "Export information" sheet with URL, 
 
 Only users with the role "Course planner" or "Administrator" may import. Only they see the "Import" entry in the more-menu of the Course Planner dashboard.
 
-The import wizard opens as the dialog "Import/update elements of the Course Planner" and guides you through the review and execution of the import in five steps [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9191)" }](https://track.frentix.com/issue/OO-9191){:target="_blank"}. The "Start Import" button in the last step runs the import. It is only active if no row in steps 2 to 5 shows an error. How to find and correct errors is described in the section [Handling errors and warnings](#errors_warnings).
+The import wizard opens as the dialog "Import/update elements of the Course Planner" and guides you through the review and execution of the import in five steps [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9191)" }](https://track.frentix.com/issue/OO-9191){:target="_blank"}. With the import, you adjust many products, implementations and memberships in one go. The import applies the file completely and consistently: all products, implementations, accounts and memberships of the file together. With the "Ignored" checkbox, you leave out individual rows that no other rows depend on. The "Start Import" button in the last step runs the import. It becomes active as soon as all rows of steps 2 to 5 are error-free. How to find and correct errors is described in the section [Handling errors and warnings](#errors_warnings).
 
 ### The reference links file and system {: #identifier_matching}
 
@@ -109,9 +109,9 @@ The search area depends on the object:
 
 ### Steps of the import wizard {: #import_steps}
 
-Before the import creates or changes anything, you check the content of the file sheet by sheet. Steps 2 to 5 each show one sheet with the import status of every row: step 2 the "Products" sheet, step 3 "Implementations", step 4 "Users" and step 5 "Memberships". "Next" leads to the next step even if there are errors. The wizard shows the "Start Import" button at the bottom right in every step. It can only become active in the last step "Review memberships".
+Before the import creates or changes anything, you check the content of the file sheet by sheet. Steps 2 to 5 each show one sheet with the import status of every row: step 2 the "Products" sheet, step 3 "Implementations", step 4 "Users" and step 5 "Memberships". "Next" leads to the next step even if there are errors. The wizard shows the "Start Import" button at the bottom right in every step. It becomes active in the last step "Review memberships".
 
-Every table has an "Ignored" column. The import does not apply a row whose "Ignored" checkbox is set: it does not create the object and does not change an existing one. It imports all other rows.
+Every table has an "Ignored" column. With this checkbox, you take an error-free row out of the import that stands on its own: a product without implementations and memberships, an implementation or an element without memberships. The import applies all other rows. The wizard automatically marks a row with an error as "Ignored": it shows what you correct in the Excel file before you start the import. Likewise, you adjust rows with memberships in the file and upload it again, see [Handling errors and warnings](#errors_warnings).
 
 ### Step 1: Select file {: #step1}
 
@@ -135,13 +135,13 @@ You download an example file as a pattern for the structure via the link "Excel 
 
 The table shows all products from the Excel file with their import status: "No changes", "Modified", or "New". Predefined filters next to "All" allow the list to be narrowed down: by import status ("Modified", "New"), to ignored rows ("Ignored") or by the messages of a row ("With errors", "With warnings", "With changes").
 
-The wizard highlights a row with an error and sets its "Ignored" checkbox automatically. The import can only be started once the file has been corrected, see [Handling errors and warnings](#errors_warnings).
+The wizard highlights a row with an error and sets its "Ignored" checkbox automatically. As soon as you have corrected the file, you can start the import, see [Handling errors and warnings](#errors_warnings).
 
 ![Message that 1 product contains invalid data, below it the Ignored column: checked and locked for the product with an error, empty for the error-free new product, no checkbox for the status No changes](../assets/course_planner_import_products_v3_en.png){ class="shadow lightbox" title="Review products step of the import wizard · 2026.12.15" }
 
-In the "Ignored" column, every row with the import status "New" or "Modified" has a checkbox. For a row with an error, the checkbox is already set and cannot be changed. For an error-free row, it is empty, and you can set it. Rows with the import status "No changes" have no checkbox, because the import does not change them anyway.
+In the "Ignored" column, every row with the import status "New" or "Modified" has a checkbox. For a row with an error, the checkbox is already set and locked. For an error-free row, it is empty, and you can set it.
 
-The checkbox is only suitable for rows that no membership in the file refers to. If the "Memberships" sheet lists a user in this product, step 5 shows an error for this user, and the import remains blocked. If such a product is not to be imported, delete its row and all related memberships in the Excel file and upload the file again, see [Handling errors and warnings](#errors_warnings).
+Directly in the wizard, you ignore a product that stands alone in the file, without implementations and memberships. You take a product with implementations or memberships out of the import in the Excel file: delete its row with everything that belongs to it and upload the file again, see [Handling errors and warnings](#errors_warnings).
 
 ### Step 3: Review implementations {: #step3}
 
@@ -151,21 +151,23 @@ Similar to step 2, but for the implementation structure (implementations, elemen
 
 An additional "Object type" filter allows narrowing down by kind of object [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9210)" }](https://track.frentix.com/issue/OO-9210){:target="_blank"}.
 
-In this step, the rows depend on each other: an element belongs to an implementation or to another element, a course, a template or an event belongs to an element. If you set the "Ignored" checkbox for an implementation, for example, the wizard also sets it for all rows below it, and there it can no longer be removed. The import then does not apply the implementation with its elements, courses, templates and events. Likewise, all rows below a row with an error count as ignored.
+In this step, the rows depend on each other: an element belongs to an implementation or to another element, a course, a template or an event belongs to an element. If you set the "Ignored" checkbox for an implementation, for example, the wizard also sets it for all rows below it and locks it there. The import then leaves out the implementation with its elements, courses, templates and events. Likewise, all rows below a row with an error count as ignored.
 
-If the module "Events and absences" is switched off in the system administration, the wizard automatically marks events as "Ignored", and the import does not apply them. System administrators find the module under: `Administration > Modules > Events and absences`, see [Module Events and absences](../../../manual_admin/administration/Modules_Events_and_Absences.md#module_events_and_absences).
+Directly in the wizard, you ignore implementations and elements without memberships in the file. You take an element with its participants out of the import in the Excel file: delete its rows in the "Implementations" sheet and the related memberships in the "Memberships" sheet, and upload the file again.
+
+If the module "Events and absences" is switched off in the system administration, the wizard automatically marks events as "Ignored", and the import leaves them out. System administrators find the module under: `Administration > Modules > Events and absences`, see [Module Events and absences](../../../manual_admin/administration/Modules_Events_and_Absences.md#module_events_and_absences).
 
 !!! info "Important"
 
-    If a course is configured with the usage "Standalone", the wizard exceptionally shows administrators only a warning instead of an error. This way, older courses that have not yet been converted to the Course Planner can also be imported. For all other users, it is an error, and the import remains blocked. Therefore, it is best to only use courses with the usage "Use in Course Planner" [:octicons-tag-16:{ title="from Release 20.3.1 (OO-9424)" }](https://track.frentix.com/issue/OO-9424){:target="_blank"}. Where the usage of a course is shown is described in [Creating Courses](../../learningresources/Creating_Course.md#purpose).
+    If a course is configured with the usage "Standalone", the wizard exceptionally shows administrators only a warning instead of an error. This way, older courses that have not yet been converted to the Course Planner can also be imported. For all other users, it is an error. Therefore, it is best to use courses with the usage "Use in Course Planner" [:octicons-tag-16:{ title="from Release 20.3.1 (OO-9424)" }](https://track.frentix.com/issue/OO-9424){:target="_blank"}. Where the usage of a course is shown is described in [Creating Courses](../../learningresources/Creating_Course.md#purpose).
 
 ### Step 4: Review users {: #step4}
 
-The table shows the accounts from the "Users" sheet with username, first and last name, e-mail, ORG - Reference and account expiration. The import only creates new accounts and does not change existing ones. The filters are therefore limited to "All", "New", "Ignored", "With errors" and "With warnings". If the first and last name, organisation membership or account expiration of an existing account differ in the file, the import does not apply this data and shows a warning.
+The table shows the accounts from the "Users" sheet with username, first and last name, e-mail, ORG - Reference and account expiration. The import creates new accounts and uses existing accounts with their data in the system. The filters are therefore limited to "All", "New", "Ignored", "With errors" and "With warnings". If the first and last name, organisation membership or account expiration of an existing account differ in the file, the import shows a warning and keeps the data from the system.
 
 ![Columns from Username to account expiration and an existing account with import status No changes and a warning for the account expiration](../assets/course_planner_import_users_v3_en.png){ class="shadow lightbox" title="Review users step of the import wizard · 2026.12.15" }
 
-Every account needs at least one membership in the "Memberships" sheet, otherwise the username shows an error. How the two sheets belong together is described in the section [Accounts and memberships](#accounts_memberships).
+Every account needs at least one membership in the "Memberships" sheet, otherwise the username shows an error. Because every account has memberships, you take an account out of the import in the Excel file, together with its memberships. How the two sheets belong together is described in the section [Accounts and memberships](#accounts_memberships).
 
 !!! info "Important"
 
@@ -173,13 +175,13 @@ Every account needs at least one membership in the "Memberships" sheet, otherwis
 
 ### Step 5: Review memberships {: #step5}
 
-The table shows the memberships from the "Memberships" sheet with the references of product, implementation and element, the role and the username. The import only adds new memberships; it does not change or remove existing ones. A user who is a member in the system and is missing from the file remains a member. The filters are limited to "All", "New", "Ignored" and "With errors", and a column with the error symbol counts the errors per row.
+The table shows the memberships from the "Memberships" sheet with the references of product, implementation and element, the role and the username. The import adds new memberships to the existing ones: a user who is already a member in the system remains a member, even without a row in the file. The filters are limited to "All", "New", "Ignored" and "With errors", and a column with the error symbol counts the errors per row.
 
 A membership shows an error if its product, implementation, element or account is missing from the file, contains an error or is ignored, see [Handling errors and warnings](#errors_warnings).
 
-With "Start Import", the import creates the new objects and applies the changes of all steps. The button is only active if no row in steps 2 to 5 contains an error.
-
 ![Message that 3 memberships contain invalid data, and the inactive Start Import button](../assets/course_planner_import_memberships_v3_en.png){ class="shadow lightbox" title="Review memberships step of the import wizard · 2026.12.15" }
+
+With "Start Import", the import creates the new objects and applies the changes of all steps. The button becomes active as soon as all rows of steps 2 to 5 are error-free.
 
 ### Accounts and memberships [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9224)" }](https://track.frentix.com/issue/OO-9224){:target="_blank"} {: #accounts_memberships}
 
@@ -215,21 +217,21 @@ The check for inactive rooms and organisations applies to new bookings. Rooms th
 
 ### Handling errors and warnings {: #errors_warnings}
 
-The wizard shows every erroneous cell directly in the table with the column name and reason, for example "Reference: Value required" or "ORG - Reference: \<value\> does not exist". It highlights a row with an error and sets its "Ignored" checkbox automatically. This does not resolve the error, however, because the error blocks the whole import: as long as a row in one of the steps contains an error, the "Start Import" button remains inactive. The import then creates nothing, not even the error-free rows. This is intentional: it ensures that a product is never created without the implementations from the file, or an implementation without its memberships.
+The wizard shows every erroneous cell directly in the table with the column name and reason, for example "Reference: Value required" or "ORG - Reference: \<value\> does not exist". It highlights a row with an error and sets its "Ignored" checkbox automatically. The import applies the file as a whole: the "Start Import" button becomes active as soon as the rows of all steps are error-free. This way, the import creates every product together with its implementations from the file, and every implementation together with its memberships.
 
-Above the table, a message states how many rows of the step are affected, for example "The import could not be completed: 3 products contain invalid data." The filter "With errors" shows the rows themselves. The column with the symbols for errors, warnings and changes counts them per row, for example "1/0/0". A click on the numbers lists the messages of the row, a click on a marked cell shows its message.
+Above the table, a message states how many rows of the step are affected, for example "The import could not be completed: 3 products contain invalid data." The wizard shows this message during the check, before the import creates anything. The filter "With errors" shows the rows themselves. The column with the symbols for errors, warnings and changes counts them per row, for example "1/0/0". A click on the numbers lists the messages of the row, a click on a marked cell shows its message.
 
-Warnings do not prevent the import but indicate possible issues, for example when a value is too long and therefore gets shortened, or when an element has already been changed since the last export.
+Warnings allow the import and indicate possible issues, for example when a value is too long and therefore gets shortened, or when an element has already been changed since the last export.
 
-An error-free row that you exclude with the "Ignored" checkbox can also block the import: if memberships refer to an ignored product, implementation, element or account, the step "Review memberships" shows an error for these memberships, for example "Username: Has been ignored in "Users"". In this case, remove what is not to be imported from the Excel file, together with its memberships.
+With the "Ignored" checkbox, you take error-free rows that no other rows depend on out of the import directly in the wizard. If implementations or memberships depend on a row, you take the row out of the Excel file together with these rows and upload the file again. The step "Review memberships" shows the connection: it reports an error for every membership of an ignored product, implementation, element or account, for example "Username: Has been ignored in "Users"".
 
 How to correct the errors of a file:
 
 1. Go through steps 2 to 5 with "Next", and in every step note the rows with errors using the filter "With errors".
-2. In the Excel file, correct the erroneous values, or remove rows you do not want to import, together with their memberships.
+2. In the Excel file, correct the erroneous values, or remove rows you want to take out of the import, together with their memberships.
 3. Click "Back" until the step "Select file" is open, select the corrected file and click "Next". The wizard checks the new file from the beginning.
 
-Alternatively, you can close the wizard with "Cancel" and start the import again with the corrected file. Cancelling changes nothing in the Course Planner.
+Alternatively, you can close the wizard with "Cancel" and start the import again with the corrected file. The Course Planner keeps its previous state.
 
 The complete list of all error and warning codes can be found in the [Import/Export: Reference](../Course_Planner_Import_Export_Reference.md#errors_warnings_reference).
 

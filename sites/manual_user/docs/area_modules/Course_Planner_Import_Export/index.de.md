@@ -89,7 +89,7 @@ Zusätzlich enthält jede Export-Datei ein Sheet "Exportinformationen" mit URL, 
 
 Importieren dürfen nur Personen mit der Rolle "Kursplaner:in" oder "Administrator:in". Nur sie sehen den Eintrag "Importieren" im Mehr-Menü des Course-Planner-Dashboards.
 
-Der Import-Assistent öffnet sich als Dialog "Elemente vom Course Planner importieren oder aktualisieren" und führt in fünf Schritten durch die Kontrolle und Ausführung des Imports [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9191)" }](https://track.frentix.com/issue/OO-9191){:target="_blank"}. Den Import führt der Button "Import starten" im letzten Schritt aus. Er ist nur aktiv, wenn keine Zeile in den Schritten 2 bis 5 einen Fehler zeigt. Wie Sie Fehler finden und korrigieren, beschreibt der Abschnitt [Umgang mit Fehlern und Warnungen](#errors_warnings).
+Der Import-Assistent öffnet sich als Dialog "Elemente vom Course Planner importieren oder aktualisieren" und führt in fünf Schritten durch die Kontrolle und Ausführung des Imports [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9191)" }](https://track.frentix.com/issue/OO-9191){:target="_blank"}. Mit dem Import passen Sie viele Produkte, Durchführungen und Mitgliedschaften in einem Durchgang an. Der Import übernimmt die Datei vollständig und in sich stimmig: alle Produkte, Durchführungen, Konten und Mitgliedschaften der Datei zusammen. Einzelne Zeilen, an denen keine weiteren Zeilen hängen, lassen Sie mit der Checkbox "Ignoriert" aus. Den Import führt der Button "Import starten" im letzten Schritt aus. Er wird aktiv, sobald alle Zeilen der Schritte 2 bis 5 fehlerfrei sind. Wie Sie Fehler finden und korrigieren, beschreibt der Abschnitt [Umgang mit Fehlern und Warnungen](#errors_warnings).
 
 ### Das Kennzeichen verbindet Datei und System {: #identifier_matching}
 
@@ -109,9 +109,9 @@ Gesucht wird je nach Objekt in einem anderen Bereich:
 
 ### Schritte des Import-Assistenten {: #import_steps}
 
-Bevor der Import etwas anlegt oder ändert, prüfen Sie den Inhalt der Datei Sheet für Sheet. Die Schritte 2 bis 5 zeigen je ein Sheet mit dem Importstatus jeder Zeile: Schritt 2 das Sheet "Produkte", Schritt 3 "Durchführungen", Schritt 4 "Konten" und Schritt 5 "Mitgliedschaft". "Weiter" führt auch bei Fehlern zum nächsten Schritt. Den Button "Import starten" zeigt der Assistent in jedem Schritt unten rechts. Aktiv werden kann er nur im letzten Schritt "Mitgliedschaften überprüfen".
+Bevor der Import etwas anlegt oder ändert, prüfen Sie den Inhalt der Datei Sheet für Sheet. Die Schritte 2 bis 5 zeigen je ein Sheet mit dem Importstatus jeder Zeile: Schritt 2 das Sheet "Produkte", Schritt 3 "Durchführungen", Schritt 4 "Konten" und Schritt 5 "Mitgliedschaft". "Weiter" führt auch bei Fehlern zum nächsten Schritt. Den Button "Import starten" zeigt der Assistent in jedem Schritt unten rechts. Aktiv wird er im letzten Schritt "Mitgliedschaften überprüfen".
 
-Jede Tabelle hat eine Spalte "Ignoriert". Eine Zeile mit gesetzter Checkbox "Ignoriert" übernimmt der Import nicht: Er legt das Objekt nicht an und ändert ein bestehendes nicht. Alle anderen Zeilen importiert er.
+Jede Tabelle hat eine Spalte "Ignoriert". Mit dieser Checkbox nehmen Sie eine fehlerfreie Zeile aus dem Import, die allein steht: ein Produkt ohne Durchführungen und Mitgliedschaften, eine Durchführung oder ein Element ohne Mitgliedschaften. Alle anderen Zeilen importiert der Import. Eine Zeile mit Fehler markiert der Assistent automatisch als "Ignoriert": Sie zeigt, was Sie in der Excel-Datei korrigieren, bevor Sie den Import starten. Ebenso passen Sie Zeilen mit Mitgliedschaften in der Datei an und laden sie neu, siehe [Umgang mit Fehlern und Warnungen](#errors_warnings).
 
 ### Schritt 1: Datei auswählen {: #step1}
 
@@ -135,13 +135,13 @@ Eine Beispieldatei als Muster für den Aufbau laden Sie über den Link "Excel Vo
 
 Die Tabelle zeigt alle Produkte aus der Excel-Datei mit ihrem Importstatus: "Keine Änderungen", "Geändert" oder "Neu". Über vordefinierte Filter neben "Alle" lässt sich die Liste einschränken: nach Importstatus ("Geändert", "Neu"), auf ignorierte Zeilen ("Ignoriert") oder nach den Meldungen einer Zeile ("Mit Fehlern", "Mit Warnungen", "Mit Änderungen").
 
-Eine Zeile mit Fehler hebt der Assistent farblich hervor und setzt ihre Checkbox "Ignoriert" automatisch. Der Import lässt sich erst starten, wenn die Datei korrigiert ist, siehe [Umgang mit Fehlern und Warnungen](#errors_warnings).
+Eine Zeile mit Fehler hebt der Assistent farblich hervor und setzt ihre Checkbox "Ignoriert" automatisch. Sobald Sie die Datei korrigiert haben, lässt sich der Import starten, siehe [Umgang mit Fehlern und Warnungen](#errors_warnings).
 
 ![Meldung zu 1 Produkt mit Fehler, darunter die Spalte Ignoriert: Checkbox gesetzt und gesperrt beim Produkt mit Fehler, leer beim fehlerfreien neuen Produkt, keine beim Status Keine Änderungen](../assets/course_planner_import_products_v3_de.png){ class="shadow lightbox" title="Schritt Produkte überprüfen des Import-Assistenten · 2026.12.15" }
 
-In der Spalte "Ignoriert" hat jede Zeile mit dem Importstatus "Neu" oder "Geändert" eine Checkbox. Bei einer Zeile mit Fehler ist sie bereits gesetzt und lässt sich nicht ändern. Bei einer fehlerfreien Zeile ist sie leer, und Sie können sie setzen. Zeilen mit dem Importstatus "Keine Änderungen" haben keine Checkbox, denn der Import ändert sie ohnehin nicht.
+In der Spalte "Ignoriert" hat jede Zeile mit dem Importstatus "Neu" oder "Geändert" eine Checkbox. Bei einer Zeile mit Fehler ist sie bereits gesetzt und gesperrt. Bei einer fehlerfreien Zeile ist sie leer, und Sie können sie setzen.
 
-Die Checkbox eignet sich nur für Zeilen, auf die keine Mitgliedschaft in der Datei verweist. Steht im Sheet "Mitgliedschaft" eine Person in diesem Produkt, zeigt Schritt 5 bei ihr einen Fehler, und der Import bleibt gesperrt. Soll ein solches Produkt nicht importiert werden, löschen Sie in der Excel-Datei seine Zeile und alle Mitgliedschaften dazu und laden Sie die Datei neu, siehe [Umgang mit Fehlern und Warnungen](#errors_warnings).
+Direkt im Assistenten ignorieren Sie ein Produkt, das allein in der Datei steht, ohne Durchführungen und Mitgliedschaften. Ein Produkt mit Durchführungen oder Mitgliedschaften nehmen Sie in der Excel-Datei aus dem Import: Löschen Sie seine Zeile mit allem, was dazugehört, und laden Sie die Datei neu, siehe [Umgang mit Fehlern und Warnungen](#errors_warnings).
 
 ### Schritt 3: Durchführungen überprüfen {: #step3}
 
@@ -151,21 +151,23 @@ Analog zu Schritt 2, hier für die Durchführungsstruktur (Durchführungen, Elem
 
 Ein zusätzlicher Filter "Objekttyp" erlaubt das Einschränken nach Art des Objekts [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9210)" }](https://track.frentix.com/issue/OO-9210){:target="_blank"}.
 
-In diesem Schritt hängen die Zeilen voneinander ab: Ein Element gehört zu einer Durchführung oder zu einem anderen Element, ein Kurs, ein Template oder ein Termin zu einem Element. Setzen Sie die Checkbox "Ignoriert" zum Beispiel bei einer Durchführung, setzt der Assistent sie auch bei allen Zeilen darunter, und dort lässt sie sich nicht mehr entfernen. Der Import übernimmt dann die Durchführung samt ihren Elementen, Kursen, Templates und Terminen nicht. Ebenso gelten alle Zeilen unter einer Zeile mit Fehler als ignoriert.
+In diesem Schritt hängen die Zeilen voneinander ab: Ein Element gehört zu einer Durchführung oder zu einem anderen Element, ein Kurs, ein Template oder ein Termin zu einem Element. Setzen Sie die Checkbox "Ignoriert" zum Beispiel bei einer Durchführung, setzt der Assistent sie auch bei allen Zeilen darunter und sperrt sie dort. Der Import lässt dann die Durchführung samt ihren Elementen, Kursen, Templates und Terminen aus. Ebenso gelten alle Zeilen unter einer Zeile mit Fehler als ignoriert.
 
-Ist das Modul "Termine und Absenzen" in der System-Administration ausgeschaltet, markiert der Assistent Termine automatisch als "Ignoriert", und der Import übernimmt sie nicht. Das Modul finden Systemadministrator:innen unter: `Administration > Module > Termine und Absenzen`, siehe [Modul Termine und Absenzen](../../../manual_admin/administration/Modules_Events_and_Absences.de.md#module_events_and_absences).
+Direkt im Assistenten ignorieren Sie Durchführungen und Elemente ohne Mitgliedschaften in der Datei. Ein Element samt seinen Teilnehmenden nehmen Sie in der Excel-Datei aus dem Import: Löschen Sie seine Zeilen im Sheet "Durchführungen" und die Mitgliedschaften dazu im Sheet "Mitgliedschaft", und laden Sie die Datei neu.
+
+Ist das Modul "Termine und Absenzen" in der System-Administration ausgeschaltet, markiert der Assistent Termine automatisch als "Ignoriert", und der Import lässt sie aus. Das Modul finden Systemadministrator:innen unter: `Administration > Module > Termine und Absenzen`, siehe [Modul Termine und Absenzen](../../../manual_admin/administration/Modules_Events_and_Absences.de.md#module_events_and_absences).
 
 !!! info "Wichtig"
 
-    Ist ein Kurs mit dem Verwendungszweck "Eigenständig" konfiguriert, zeigt der Assistent Administrator:innen ausnahmsweise nur eine Warnung statt eines Fehlers. So lassen sich auch ältere Kurse importieren, die noch nicht auf den Course Planner umgestellt sind. Für alle anderen Personen ist es ein Fehler, und der Import bleibt gesperrt. Verwenden Sie deshalb am besten nur Kurse mit dem Verwendungszweck "Verwendung im Course Planner" [:octicons-tag-16:{ title="ab Release 20.3.1 (OO-9424)" }](https://track.frentix.com/issue/OO-9424){:target="_blank"}. Wo der Verwendungszweck eines Kurses steht, beschreibt [Kurs erstellen](../../learningresources/Creating_Course.de.md#purpose).
+    Ist ein Kurs mit dem Verwendungszweck "Eigenständig" konfiguriert, zeigt der Assistent Administrator:innen ausnahmsweise nur eine Warnung statt eines Fehlers. So lassen sich auch ältere Kurse importieren, die noch nicht auf den Course Planner umgestellt sind. Für alle anderen Personen ist es ein Fehler. Verwenden Sie deshalb am besten Kurse mit dem Verwendungszweck "Verwendung im Course Planner" [:octicons-tag-16:{ title="ab Release 20.3.1 (OO-9424)" }](https://track.frentix.com/issue/OO-9424){:target="_blank"}. Wo der Verwendungszweck eines Kurses steht, beschreibt [Kurs erstellen](../../learningresources/Creating_Course.de.md#purpose).
 
 ### Schritt 4: Benutzer:innen überprüfen {: #step4}
 
-Die Tabelle zeigt die Konten aus dem Sheet "Konten" mit Anmeldename, Vor- und Nachname, E-Mail, ORG - Kennzeichen und Kontoablauf. Der Import legt nur neue Konten an und ändert bestehende nicht. Die Filter beschränken sich deshalb auf "Alle", "Neu", "Ignoriert", "Mit Fehlern" und "Mit Warnungen". Weichen bei einem bestehenden Konto Vor- und Nachname, Organisationszugehörigkeit oder Kontoablauf in der Datei ab, übernimmt der Import diese Angaben nicht und zeigt eine Warnung.
+Die Tabelle zeigt die Konten aus dem Sheet "Konten" mit Anmeldename, Vor- und Nachname, E-Mail, ORG - Kennzeichen und Kontoablauf. Der Import legt neue Konten an und verwendet bestehende Konten mit ihren Angaben im System. Die Filter beschränken sich deshalb auf "Alle", "Neu", "Ignoriert", "Mit Fehlern" und "Mit Warnungen". Weichen bei einem bestehenden Konto Vor- und Nachname, Organisationszugehörigkeit oder Kontoablauf in der Datei ab, zeigt der Import eine Warnung und behält die Angaben aus dem System.
 
 ![Spalten von Anmeldename bis Kontoablauf und ein bestehendes Konto mit Importstatus Keine Änderungen und einer Warnung beim Kontoablauf](../assets/course_planner_import_users_v3_de.png){ class="shadow lightbox" title="Schritt Benutzer:innen überprüfen des Import-Assistenten · 2026.12.15" }
 
-Jedes Konto braucht mindestens eine Mitgliedschaft im Sheet "Mitgliedschaft", sonst zeigt der Anmeldename einen Fehler. Wie die beiden Sheets zusammenhängen, beschreibt der Abschnitt [Konten und Mitgliedschaften](#accounts_memberships).
+Jedes Konto braucht mindestens eine Mitgliedschaft im Sheet "Mitgliedschaft", sonst zeigt der Anmeldename einen Fehler. Weil jedes Konto Mitgliedschaften hat, nehmen Sie ein Konto in der Excel-Datei aus dem Import, zusammen mit seinen Mitgliedschaften. Wie die beiden Sheets zusammenhängen, beschreibt der Abschnitt [Konten und Mitgliedschaften](#accounts_memberships).
 
 !!! info "Wichtig"
 
@@ -173,13 +175,13 @@ Jedes Konto braucht mindestens eine Mitgliedschaft im Sheet "Mitgliedschaft", so
 
 ### Schritt 5: Mitgliedschaften überprüfen {: #step5}
 
-Die Tabelle zeigt die Mitgliedschaften aus dem Sheet "Mitgliedschaft" mit den Kennzeichen von Produkt, Durchführung und Element, der Rolle und dem Anmeldenamen. Der Import fügt nur neue Mitgliedschaften hinzu; bestehende ändert oder entfernt er nicht. Eine Person, die im System Mitglied ist und in der Datei fehlt, bleibt Mitglied. Die Filter beschränken sich auf "Alle", "Neu", "Ignoriert" und "Mit Fehlern", und eine Spalte mit dem Fehlersymbol zählt je Zeile die Fehler.
+Die Tabelle zeigt die Mitgliedschaften aus dem Sheet "Mitgliedschaft" mit den Kennzeichen von Produkt, Durchführung und Element, der Rolle und dem Anmeldenamen. Der Import fügt neue Mitgliedschaften zu den bestehenden hinzu: Wer im System schon Mitglied ist, bleibt es, auch ohne Zeile in der Datei. Die Filter beschränken sich auf "Alle", "Neu", "Ignoriert" und "Mit Fehlern", und eine Spalte mit dem Fehlersymbol zählt je Zeile die Fehler.
 
 Eine Mitgliedschaft zeigt einen Fehler, wenn ihr Produkt, ihre Durchführung, ihr Element oder ihr Konto in der Datei fehlt, einen Fehler enthält oder ignoriert ist, siehe [Umgang mit Fehlern und Warnungen](#errors_warnings).
 
-Mit "Import starten" legt der Import die neuen Objekte an und übernimmt die Änderungen aller Schritte. Der Button ist nur aktiv, wenn keine Zeile in den Schritten 2 bis 5 einen Fehler enthält.
-
 ![Meldung, dass 3 Mitgliedschaften fehlerhafte Daten enthalten, und der inaktive Button Import starten](../assets/course_planner_import_memberships_v3_de.png){ class="shadow lightbox" title="Schritt Mitgliedschaften überprüfen des Import-Assistenten · 2026.12.15" }
+
+Mit "Import starten" legt der Import die neuen Objekte an und übernimmt die Änderungen aller Schritte. Der Button wird aktiv, sobald alle Zeilen der Schritte 2 bis 5 fehlerfrei sind.
 
 ### Konten und Mitgliedschaften [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9224)" }](https://track.frentix.com/issue/OO-9224){:target="_blank"} {: #accounts_memberships}
 
@@ -215,21 +217,21 @@ Die Prüfung auf inaktive Räume und Organisationen gilt für neue Buchungen. R�
 
 ### Umgang mit Fehlern und Warnungen {: #errors_warnings}
 
-Jede fehlerhafte Zelle zeigt der Assistent direkt in der Tabelle mit Spaltenname und Grund an, zum Beispiel "Kennzeichen: Wert erforderlich" oder "ORG - Kennzeichen: \<Wert\> existiert nicht". Eine Zeile mit Fehler hebt er farblich hervor und setzt ihre Checkbox "Ignoriert" automatisch. Damit ist der Fehler aber nicht erledigt, er sperrt den ganzen Import: Solange eine Zeile in einem der Schritte einen Fehler enthält, bleibt der Button "Import starten" inaktiv. Der Import legt dann nichts an, auch nicht die fehlerfreien Zeilen. Das ist gewollt: So entsteht nie ein Produkt ohne die Durchführungen aus der Datei oder eine Durchführung ohne ihre Mitgliedschaften.
+Jede fehlerhafte Zelle zeigt der Assistent direkt in der Tabelle mit Spaltenname und Grund an, zum Beispiel "Kennzeichen: Wert erforderlich" oder "ORG - Kennzeichen: \<Wert\> existiert nicht". Eine Zeile mit Fehler hebt er farblich hervor und setzt ihre Checkbox "Ignoriert" automatisch. Der Import übernimmt die Datei als Ganzes: Der Button "Import starten" wird aktiv, sobald die Zeilen aller Schritte fehlerfrei sind. So legt der Import jedes Produkt zusammen mit seinen Durchführungen aus der Datei an und jede Durchführung zusammen mit ihren Mitgliedschaften.
 
-Über der Tabelle nennt eine Meldung, wie viele Zeilen des Schritts betroffen sind, zum Beispiel "Der Import konnte nicht abgeschlossen werden: 3 Produkte enthalten fehlerhafte Daten." Die Zeilen selbst zeigt der Filter "Mit Fehlern". Die Spalte mit den Symbolen für Fehler, Warnungen und Änderungen zählt diese je Zeile, zum Beispiel "1/0/0". Ein Klick auf die Zahlen listet die Meldungen der Zeile auf, ein Klick auf eine markierte Zelle zeigt deren Meldung.
+Über der Tabelle nennt eine Meldung, wie viele Zeilen des Schritts betroffen sind, zum Beispiel "Der Import konnte nicht abgeschlossen werden: 3 Produkte enthalten fehlerhafte Daten." Diese Meldung zeigt der Assistent während der Prüfung, bevor der Import etwas anlegt. Die Zeilen selbst zeigt der Filter "Mit Fehlern". Die Spalte mit den Symbolen für Fehler, Warnungen und Änderungen zählt diese je Zeile, zum Beispiel "1/0/0". Ein Klick auf die Zahlen listet die Meldungen der Zeile auf, ein Klick auf eine markierte Zelle zeigt deren Meldung.
 
-Warnungen verhindern den Import nicht, weisen aber auf mögliche Probleme hin, zum Beispiel wenn ein Wert zu lang ist und deshalb gekürzt wird, oder wenn sich ein Element seit dem letzten Export bereits geändert hat.
+Warnungen lassen den Import zu und weisen auf mögliche Probleme hin, zum Beispiel wenn ein Wert zu lang ist und deshalb gekürzt wird, oder wenn sich ein Element seit dem letzten Export bereits geändert hat.
 
-Auch eine fehlerfreie Zeile, die Sie über die Checkbox "Ignoriert" ausschliessen, kann den Import sperren: Verweisen Mitgliedschaften auf ein ignoriertes Produkt, eine ignorierte Durchführung, ein ignoriertes Element oder ein ignoriertes Konto, zeigt der Schritt "Mitgliedschaften überprüfen" bei diesen Mitgliedschaften einen Fehler, zum Beispiel "Anmeldename: Wurde in "Konten" ignoriert". Was nicht importiert werden soll, entfernen Sie in diesem Fall samt seinen Mitgliedschaften aus der Excel-Datei.
+Mit der Checkbox "Ignoriert" nehmen Sie fehlerfreie Zeilen, an denen keine weiteren Zeilen hängen, direkt im Assistenten aus dem Import. Hängen Durchführungen oder Mitgliedschaften an einer Zeile, nehmen Sie die Zeile samt diesen Zeilen in der Excel-Datei heraus und laden die Datei neu. Den Zusammenhang zeigt der Schritt "Mitgliedschaften überprüfen": Er meldet bei jeder Mitgliedschaft eines ignorierten Produkts, einer ignorierten Durchführung, eines ignorierten Elements oder eines ignorierten Kontos einen Fehler, zum Beispiel "Anmeldename: Wurde in "Konten" ignoriert".
 
 So korrigieren Sie die Fehler einer Datei:
 
 1. Gehen Sie mit "Weiter" durch die Schritte 2 bis 5, und notieren Sie in jedem Schritt über den Filter "Mit Fehlern" die Zeilen mit Fehlern.
-2. Korrigieren Sie in der Excel-Datei die fehlerhaften Werte, oder entfernen Sie Zeilen, die Sie nicht importieren wollen, samt ihren Mitgliedschaften.
+2. Korrigieren Sie in der Excel-Datei die fehlerhaften Werte, oder entfernen Sie Zeilen, die Sie aus dem Import nehmen wollen, samt ihren Mitgliedschaften.
 3. Klicken Sie auf "Zurück", bis der Schritt "Datei auswählen" offen ist, wählen Sie die korrigierte Datei aus und klicken Sie auf "Weiter". Der Assistent prüft die neue Datei von vorn.
 
-Ebenso können Sie den Assistenten mit "Abbrechen" schliessen und den Import mit der korrigierten Datei neu starten. Der Abbruch ändert nichts im Course Planner.
+Ebenso können Sie den Assistenten mit "Abbrechen" schliessen und den Import mit der korrigierten Datei neu starten. Der Course Planner behält dabei seinen bisherigen Stand.
 
 Die vollständige Liste aller Fehler- und Warnungscodes finden Sie in der [Import/Export: Referenz](../Course_Planner_Import_Export_Reference.de.md#errors_warnings_reference).
 

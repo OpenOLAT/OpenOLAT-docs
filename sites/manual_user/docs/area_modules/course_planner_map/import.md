@@ -3,15 +3,15 @@
 !!! warning "Concept study: possible new presentation"
     This page is part of an experiment exploring how the visual entry point to the Course Planner could look in the future. The content is deliberately abbreviated. The regular manual page [Course Planner](../../Course_Planner/) is authoritative.
 
-Whole semesters at once: products, structures and members are imported and exported via Excel, with validation and error report.
+Whole semesters in one go: with an Excel file, you create or adjust many products, implementations and memberships at once. A typical case is the change of semester: you export the current state, update events and participants in Excel and import the file again. The import applies the file completely and consistently, every product with its implementations and every implementation with its memberships. Before that, the import wizard shows every change for review.
 
 ## How do I do this?
 
-Start the import wizard via the more-menu (⋮) on the dashboard and upload the Excel file. The wizard checks products, implementations, users and memberships in five steps and shows before execution what will be created, changed or ignored. The export works the same way via the more-menu or as a bulk action.
+Start the import wizard via the more-menu (⋮) on the Course Planner dashboard and upload the Excel file. The wizard then checks products, implementations, accounts and memberships in one step each and shows before execution what will be created, changed or ignored. The export works the same way via the more-menu or as a bulk action.
 
 ## Prerequisites
 
-Role course planner or administrator. The Excel file must contain the sheet "Products", mandatory fields filled in, references unique system-wide; organisations, element types and subjects must already exist in the system.
+Role course planner or administrator. The Excel file has the four sheets of the export in the same order (Products, Implementations, Memberships, Users), the mandatory fields are filled in and the references are unique system-wide. Organisations, element types and subjects already exist in the system.
 
 ## Where do I find the setting
 
@@ -20,7 +20,7 @@ Export: on the "Products" and "Implementations" pages in the more-menu (⋮) at 
 
 ## Connections
 
-Products and implementations can be created or updated. The import only creates new accounts and memberships; it uses existing ones unchanged. If a row contains an error, the import can only be started once the Excel file has been corrected.
+The import creates or updates products and implementations. It creates new accounts and memberships, uses existing ones with their data in the system and reports differing data in the file as a warning. You leave out rows that no other rows depend on, for example a new product without implementations, in the wizard with "Ignored"; everything else you change in the Excel file. The "Start Import" button becomes active as soon as all rows are error-free.
 
 ## Further information {: #further_information}
 
