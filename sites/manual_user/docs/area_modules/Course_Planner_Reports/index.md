@@ -5,6 +5,8 @@ In the "Reports" area, the Course Planner offers ready-made evaluations of the b
 You open the area on the entry page of the Course Planner with the button "Reports" in the group "Oversight":<br>
 `Course Planner > Reports`
 
+![The Reports button in the group Oversight on the Course Planner entry page opens the report templates](../assets/course_planner_reports1_v4_en.png){ class="shadow lightbox" title="Entry page of the Course Planner · 2026.12.09" }
+
 The following roles can create reports:
 
 - Administrator
@@ -13,9 +15,7 @@ The following roles can create reports:
 - Principal
 
 !!! info "Important"
-    The reports each relate to the organisation of the executing person and are therefore not cross-organisational.
-
-![The Reports button in the group Oversight on the Course Planner entry page opens the report templates](../assets/course_planner_reports1_v4_en.png){ class="shadow lightbox" title="Entry page of the Course Planner · 2026.12.09" }
+    The reports each relate to the organisation of the executing person.
 
 Under "Report templates" the template "Booking orders" is available. This is how you generate a report:
 
@@ -35,6 +35,8 @@ The Excel files you create are listed in the "Generated reports" area, grouped b
 
 !!! note "Note"
     If you have already selected an implementation, you can also create reports there using the same procedure. You can find them there under the [Tab Reports](../../../manual_user/area_modules/Course_Planner_Implementations/Reports.md#tab_reports). The reports then only refer to the selected implementation. Every opened [product](../../../manual_user/area_modules/Course_Planner_Products.md) also contains a "Reports" tab; the reports there only refer to the selected product and its implementations.
+
+The reports can also be started via the REST API: by the roles above with their own rights, and by accounts of external systems that system administrators authorize for this purpose. Such an account receives the data of all products and certification programs of the entire system. A report that an external system generates this way is available only to this system; the "Generated reports" area shows the reports that were generated in the user interface. More about it: [Module Course Planner: Tab Reports via REST](../../../manual_admin/administration/Modules_Course_Planner.md#tab_reports_rest) [:octicons-tag-16:{ title="from Release 21.2 (OO-10065)" }](https://track.frentix.com/issue/OO-10065){:target="_blank"}
 
 [To the top of the page ^](#reports)
 
@@ -79,6 +81,7 @@ The Booking orders report contains the booking orders of all offer types, in the
 **Mentioned on this page**<br>
 [Implementations: Reports >](../../../manual_user/area_modules/Course_Planner_Implementations/Reports.md)<br>
 [Course Planner: Products >](../../../manual_user/area_modules/Course_Planner_Products.md)<br>
+[Module Course Planner (Administration manual) >](../../../manual_admin/administration/Modules_Course_Planner.md)<br>
 [Module Time periods (Administration manual) >](../../../manual_admin/administration/Modules_Time_Period.md)<br>
 [Reports: Booking orders >](../../../manual_user/area_modules/Reports_BookingOrders.md)
 
@@ -88,7 +91,6 @@ The Booking orders report contains the booking orders of all offer types, in the
 [Course Planner: Events >](../../../manual_user/area_modules/Course_Planner_Events.md)<br>
 [Course Planner: Certification programs >](../../../manual_user/area_modules/Course_Planner_Certification_Programs.md)<br>
 [How do I plan and run a course in several implementations with the Course Planner? >](../../../manual_how-to/course_planner_courses/course_planner_courses.md)<br>
-[How do I plan and run a product with several courses with the Course Planner? >](../../../manual_how-to/course_planner_curriculum/course_planner_curriculum.md)<br>
-[Module Course Planner (Administration manual) >](../../../manual_admin/administration/Modules_Course_Planner.md)
+[How do I plan and run a product with several courses with the Course Planner? >](../../../manual_how-to/course_planner_curriculum/course_planner_curriculum.md)
 
 [To the top of the page ^](#reports)

@@ -27,13 +27,13 @@ The OpenOlat REST API follows the Jakarta RESTful Web Services (JAX-RS) standard
 
 
 
-### API Key for REST access [:octicons-tag-16:{ title="from Release 18.1.0 (OO-7290)" }](https://track.frentix.com/issue/OO-7290)
+### API Key for REST access [:octicons-tag-16:{ title="from Release 18.1.0 (OO-7290)" }](https://track.frentix.com/issue/OO-7290) {: #api_key}
 
 A dedicated API key is available for accessing the REST API. It is an automatically generated, long and therefore strong password and can be used even when Passkey or two-factor authentication (2FA) is required for signing in to the user interface.
 
-The API key is stored encrypted, in the same way as the OpenOlat password. It is shown only once when it is generated and cannot be retrieved again afterwards. If the key is lost, it must be deleted and a new one generated.
+The API key is stored encrypted, in the same way as the OpenOlat password. It is shown only once when it is generated. If the key is lost, it must be deleted and a new one generated.
 
-The API key cannot be used to log in to the OpenOlat web application; it is only valid for accessing the REST API. Independently of this, access via a valid session remains possible, for example to access the course database via JavaScript.
+The API key is only valid for accessing the REST API. Independently of this, access via a valid session remains possible, for example to access the course database via JavaScript.
 
 API keys are generated in the user management, with the "Add API-Key" button in the "Authentications" tab of an account, see [Manage user settings](../usermanagement/Configure_User.md):<br>
 `User management > "Account of the person" > Tab "Authentications"`
@@ -44,9 +44,11 @@ To also allow users to generate a key themselves, activate the "Generation of AP
 The users then generate their key themselves under:<br>
 `Personal menu > Password`
 
+An account in the "Reports via REST" tab of the Course Planner module belongs to an external system and logs in only with its API key. System administrators generate its key in the user management, even if "Generation of API Key by user" is switched on. More about it: [Module Course Planner: Tab Reports via REST](Modules_Course_Planner.md#tab_reports_rest)
+
 !!! info "Important"
 
-    As long as the Passkey feature is not enabled, the OpenOlat password can still be used for REST access.
+    If the Passkey feature is switched off, the OpenOlat password is also valid for REST access.
 
 
 ### Limit access to users with API key [:octicons-tag-16:{ title="from Release 20.1.0 (OO-8745)" }](https://track.frentix.com/issue/OO-8745)
@@ -200,6 +202,7 @@ Whether a call of the REST API creates an entry depends on its method and on the
 * **Write calls**: Every call with PUT, POST, DELETE or PATCH creates an entry, even if it fails.
 * **Denied calls**: Every call with the status 401, 403 or 5xx creates an entry, including a read call. Calls with the status 429 create an entry according to the rule below.
 * **Read calls**: A successful call with GET or HEAD creates an entry only when the option "Record read calls (GET)" is switched on. By default, it is switched off.
+* **Reports via the REST API**: Status query, download and deletion of a report always create an entry, even as a read call and even with the status 404. This keeps every retrieval of a report traceable. [:octicons-tag-16:{ title="from Release 21.2 (OO-10065)" }](https://track.frentix.com/issue/OO-10065){:target="_blank"}
 
 If a call is missing from the audit log, it was usually a successful read call, or the ["Audit log"](#audit_log_switch) switch was set to "Off".
 
@@ -554,6 +557,7 @@ For taxonomies, taxonomy levels and level types, the "Managed objects" section h
 **Mentioned on this page**<br>
 [Apache CXF](<https://cxf.apache.org/>)<br>
 [Manage user settings >](../usermanagement/Configure_User.md)<br>
+[Module Course Planner >](Modules_Course_Planner.md)<br>
 [Data protection >](../usermanagement/Data_protection.md)<br>
 [Jackson](<http://jackson.codehaus.org/>)<br>
 [Module Taxonomy >](Modules_Taxonomy.md)<br>

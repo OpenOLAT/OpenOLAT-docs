@@ -269,7 +269,7 @@ Ein Konto entfernen Sie mit "Entfernen" in seiner Zeile, mehrere gewählte Konte
 
 So erhält ein externes System Zugang zu den Reports des Course Planners. Voraussetzung ist die eingeschaltete [REST-API](REST_API.de.md).
 
-1. Legen Sie in der Benutzerverwaltung mit "Konto erstellen" ein Konto für das externe System an, siehe [Einzelnes Konto erstellen](../usermanagement/Create_User.de.md#create_account). Wählen Sie bei "OpenOlat-Passwort" die Option "nicht jetzt anlegen". Das neue Konto erhält die Rolle Benutzer:in; belassen Sie es bei dieser einzigen Rolle.<br>
+1. Legen Sie in der Benutzerverwaltung mit "Konto erstellen" ein Konto für das externe System an, siehe [Einzelnes Konto erstellen](../usermanagement/Create_User.de.md#create_account). Entfernen Sie bei "OpenOlat-Passwort" das Häkchen bei "anlegen". Das neue Konto erhält die Rolle Benutzer:in; belassen Sie es bei dieser einzigen Rolle.<br>
 `Benutzerverwaltung > Kontosuche`
 2. Öffnen Sie im Konto den Tab "Authentifizierungen", und erzeugen Sie mit "API-Key hinzufügen" einen API-Schlüssel. OpenOlat zeigt den Schlüssel nur einmal an. Übergeben Sie ihn dem externen System. Mehr dazu: [REST-API: API-Schlüssel für REST-Zugriff](REST_API.de.md#api_key)<br>
 `Benutzerverwaltung > "Konto der Person" > Tab "Authentifizierungen"`
