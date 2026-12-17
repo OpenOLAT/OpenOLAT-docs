@@ -129,7 +129,7 @@ Previously, criteria-based assessment was possible via the 'Manual assessment' c
 
 ## New course element 'Topic broker'
 
-First come, first served? The new ['Topic broker'](../manual_user/learningresources/Course_Element_Topic_Broker.md){:target="_blank”} course element solves this problem using a stable matching algorithm that ensures fair enrolment of participants in the topics offered.
+First come, first served? The new ['Topic broker'](../manual_user/learningresources/Course_Element_Topic_Broker/index.md){:target="_blank”} course element solves this problem using a stable matching algorithm that ensures fair enrolment of participants in the topics offered.
 
 The course element provides a list of possible topics and projects with a detailed description. Participants select and prioritise their desired topics. In the selection process, the participants' prioritisation wishes are taken into account and the allocation of topics is fixed.
 

@@ -129,7 +129,7 @@ Bisher war eine kriterienbasierte Bewertung über den Baustein 'Manuelle Bewertu
 
 ## Neuer Kursbaustein 'Themenbörse'
 
-Wer zuerst kommt, mahlt zuerst? Diese Problematik löst der neue Kursbaustein ['Themenbörse'](../manual_user/learningresources/Course_Element_Topic_Broker.de.md){:target="_blank”} mittels Stable matching Algorithmus, der eine faire Einschreibung der Teilnehmenden in angebotene Themen sicherstellt.
+Wer zuerst kommt, mahlt zuerst? Diese Problematik löst der neue Kursbaustein ['Themenbörse'](../manual_user/learningresources/Course_Element_Topic_Broker/index.de.md){:target="_blank”} mittels Stable matching Algorithmus, der eine faire Einschreibung der Teilnehmenden in angebotene Themen sicherstellt.
 
 Am Baustein ist eine Liste der möglichen Themen und Projekte mit entsprechender Detail-Beschreibung verfügbar. Die Teilnehmenden wählen und priosieren ihre gewünschten Themen. Im Auswahlprozess werden die jeweiligen Prioritätenwünsche der Teilnehmenden berücksichtigt und die Zuweisung der Themen fixiert.
 

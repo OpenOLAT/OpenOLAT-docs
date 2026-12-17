@@ -445,7 +445,11 @@ nav:
         - Enrollment: "learningresources/Course_Element_Enrolment.md"
         - Info messages: "learningresources/Course_Element_Notifications.md"
         - E-mail: "learningresources/Course_Element_EMail.md"
-        - Topic broker: "learningresources/Course_Element_Topic_Broker.md"
+        - Topic broker:
+          - "learningresources/Course_Element_Topic_Broker/index.md"
+          - Set up: "learningresources/Course_Element_Topic_Broker/Topic_Broker_Setup.md"
+          - Supervise: "learningresources/Course_Element_Topic_Broker/Topic_Broker_Coaching.md"
+          - Select topics (participants): "learningresources/Course_Element_Topic_Broker/Topic_Broker_Participants.md"
         - Calendar: "learningresources/Course_Element_Calendar.md"
         - Appointment scheduling: "learningresources/Course_Element_Appointment_Scheduling.md"
       - Other:

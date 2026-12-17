@@ -162,7 +162,7 @@ Die Einzelheiten beschreibt die Seite des Kursbausteins.
 | [Teilnehmer:innen Ordner](../../learningresources/Course_Element_Participant_Folder.de.md) | Abgabe- und Rückgabeordner der betreuten Teilnehmenden | ein |
 | [Terminplanung](../../learningresources/Course_Element_Appointment_Scheduling.de.md) | Rechte "Anlass bearbeiten" und "Termine bearbeiten" für Anlässe, bei denen sie als Organisator:in eingetragen sind | ein, abschaltbar |
 | [Test](../../learningresources/Course_Element_Test/index.de.md) | Korrigieren, Test einziehen, annullieren | ein |
-| [Themenbörse](../../learningresources/Course_Element_Topic_Broker.de.md) | Teilnehmer:innen, Themen und Aktivitätslog einsehen; mit den Rechten "Thema bearbeiten" und "Teilnehmer:innen bearbeiten" auch bearbeiten | ein; Bearbeiten nach Freigabe |
+| [Themenbörse](../../learningresources/Course_Element_Topic_Broker/Topic_Broker_Coaching.de.md) | Teilnehmer:innen, Themen und Aktivitätslog einsehen; mit den Rechten "Thema bearbeiten" und "Teilnehmer:innen bearbeiten" auch bearbeiten | ein; Bearbeiten nach Freigabe |
 | [Übung](../../learningresources/Course_Element_Practice.de.md) | Ergebnisse der betreuten Teilnehmenden einsehen | ein |
 | [Umfrage](../../learningresources/Course_Element_Survey.de.md) | Recht "Resultate sichtbar für": Resultate einsehen | ein, abschaltbar |
 | [Video Livestream](../../learningresources/Course_Element_Video_Livestream.de.md) | Reiter "Statistik"; mit "Betreuer:in darf Termine bearbeiten" auch Termine bearbeiten | ein; Bearbeiten nach Freigabe |
@@ -387,7 +387,7 @@ Dort stehen jede Rolle und ihre Gegenrolle als eigene Einträge. Ein Klick auf e
 [Kursbaustein "Teilnehmer:innen Ordner" >](../../learningresources/Course_Element_Participant_Folder.de.md)<br>
 [Kursbaustein "Terminplanung" >](../../learningresources/Course_Element_Appointment_Scheduling.de.md)<br>
 [Kursbaustein "Test" >](../../learningresources/Course_Element_Test/index.de.md)<br>
-[Kursbaustein "Themenbörse" >](../../learningresources/Course_Element_Topic_Broker.de.md)<br>
+[Kursbaustein "Themenbörse" >](../../learningresources/Course_Element_Topic_Broker/index.de.md)<br>
 [Kursbaustein "Übung" >](../../learningresources/Course_Element_Practice.de.md)<br>
 [Kursbaustein "Umfrage" >](../../learningresources/Course_Element_Survey.de.md)<br>
 [Kursbaustein "Video-Livestream" >](../../learningresources/Course_Element_Video_Livestream.de.md)<br>

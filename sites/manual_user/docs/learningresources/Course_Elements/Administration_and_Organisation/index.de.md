@@ -8,7 +8,7 @@ Im Kurseditor finden Sie die Kursbausteine im Dialog "Kursbausteine einfügen" i
 * [:o_icon_o_en_icon: Einschreibung](../../Course_Element_Enrolment.de.md)
 * [:o_icon_o_infomsg_icon: Mitteilungen](../../Course_Element_Notifications.de.md)
 * [:o_icon_o_co_icon: E-Mail](../../Course_Element_EMail.de.md)
-* [:o_icon_o_icon_topicbroker: Themenbörse](../../Course_Element_Topic_Broker.de.md)
+* [:o_icon_o_icon_topicbroker: Themenbörse](../../Course_Element_Topic_Broker/index.de.md)
 * [:o_icon_o_cal_icon: Kalender](../../Course_Element_Calendar.de.md)
 * [:o_icon_o_appointment_icon: Terminplanung](../../Course_Element_Appointment_Scheduling.de.md)
 

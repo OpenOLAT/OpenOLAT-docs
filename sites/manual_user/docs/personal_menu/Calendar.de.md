@@ -120,7 +120,7 @@ Je nach Kalenderart (Persönlicher Kalender, Gruppenkalender, Kurskalender) unte
 Im persönlichen Kalender werden angezeigt:
 
 1. **Persönliche Termine**<br> Die Termine, die Sie selbst in diesem Kalender eintragen.
-2. **Von OpenOlat eingetragene Termine**<br> Die Termine der Themen, die Sie in einer [Themenbörse](../learningresources/Course_Element_Topic_Broker.de.md#topic_broker_participant_calendar) priorisiert haben oder für die Sie eingeschrieben sind (siehe [Managed Kalender](#managed)).
+2. **Von OpenOlat eingetragene Termine**<br> Die Termine der Themen, die Sie in einer [Themenbörse](../learningresources/Course_Element_Topic_Broker/Topic_Broker_Participants.de.md#topic_broker_participant_calendar) priorisiert haben oder für die Sie eingeschrieben sind (siehe [Managed Kalender](#managed)).
 3. **Ausgewählte Kalender**<br> Andere eigenständige Kalender, die Sie in der Kalenderliste für die gemeinsame Ansicht ausgewählt haben, z.B. ein Gruppen- oder Kurskalender.
 4. **Aggregierte Kalender**<br> Aggregierte Kalender haben ihrerseits Termine wieder aus mehreren verschiedenen Kalendern zusammengezogen. Ein eingebundener aggregierter Kalender liefert nur mit, welche Kalender er enthält, ohne die Herkunft der einzelnen Termine.
 
@@ -230,7 +230,7 @@ Wenn Sie Ihre OpenOlat-Termine in einem anderen Kalenderprogramm sehen möchten,
 
 Andere Systeme, zum Beispiel PerformX, können über die REST-Schnittstelle Termine in OpenOlat-Kalender schreiben. Solche Termine heissen managed Termine, sie verwaltet das andere System. Im Kalender tragen sie ein Schloss-Symbol.
 
-Auch OpenOlat selbst schreibt managed Termine, zum Beispiel für die Themen einer [Themenbörse](../learningresources/Course_Element_Topic_Broker.de.md#topic_broker_participant_calendar) in den persönlichen Kalender der Teilnehmer:innen. Verschieben, ändern oder entfernen lassen sich diese Termine nur über die Themenbörse: Ändert sich die Wahl, die Einschreibung oder das Thema, führt OpenOlat die Termine selbst nach. [:octicons-tag-16:{ title="ab Release 21.2 (OO-10086)" }](https://track.frentix.com/issue/OO-10086)
+Auch OpenOlat selbst schreibt managed Termine, zum Beispiel für die Themen einer [Themenbörse](../learningresources/Course_Element_Topic_Broker/Topic_Broker_Participants.de.md#topic_broker_participant_calendar) in den persönlichen Kalender der Teilnehmer:innen. Verschieben, ändern oder entfernen lassen sich diese Termine nur über die Themenbörse: Ändert sich die Wahl, die Einschreibung oder das Thema, führt OpenOlat die Termine selbst nach. [:octicons-tag-16:{ title="ab Release 21.2 (OO-10086)" }](https://track.frentix.com/issue/OO-10086)
 
 
 !!! info "Wichtig"
@@ -249,7 +249,7 @@ Auch OpenOlat selbst schreibt managed Termine, zum Beispiel für die Themen eine
 [Kurse finden >](../area_modules/Courses.de.md)<br>
 [Persönliches Menü >](../personal_menu/index.de.md)<br>
 [Persönliche Werkzeuge >](Personal_Tools/index.de.md)<br>
-[Kursbaustein "Themenbörse" >](../learningresources/Course_Element_Topic_Broker.de.md)<br>
+[Kursbaustein "Themenbörse" >](../learningresources/Course_Element_Topic_Broker/index.de.md)<br>
 [Sicherheit >](../../manual_admin/administration/Login_Security.de.md)<br>
 [Course Planner: Durchführungen >](../area_modules/Course_Planner_Implementations/index.de.md)<br>
 [Course Planner: Räume >](../area_modules/Course_Planner_Rooms.de.md)<br>
