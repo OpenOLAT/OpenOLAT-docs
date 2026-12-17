@@ -1,6 +1,6 @@
 ---
 title: Release Notes
-description: Release notes for every OpenOlat version from 21.1 back to 15.2, with
+description: Release notes for every OpenOlat version from 21.2 back to 15.2, with
   release date and a one-line summary per release.
 ---
 
@@ -8,20 +8,21 @@ description: Release notes for every OpenOlat version from 21.1 back to 15.2, wi
 
 Every OpenOlat release brings new features, improvements and changes. This page lists the current release and all earlier releases documented on this site.
 
-## Current release: OpenOlat 21.1 {: #current_release}
+## Current release: OpenOlat 21.2 {: #current_release}
 
-:material-calendar-month-outline: **Release date: 09/30/2026**
+:material-calendar-month-outline: **Release date: 12/09/2026**
 
-* Booking order forms in the Course Planner collect additional information when an offer is booked, step by step in a wizard.
-* The Info page of courses and implementations has been redesigned and can be downloaded as a PDF flyer with a QR code.
-* Microsoft Teams online meetings can be recorded. With the AI settings, each person decides about automatic AI features.
+* In the Coaching Tool, courses and persons are no longer displayed separately for the roles owner and coach, and the more compact start page leads straight to the right functions.
+* With the MCP server, AI assistants such as Claude or ChatGPT connect directly to OpenOlat, always with the rights of the respective person.
+* Forms, tables and dialogs can be operated more easily with keyboard and screen reader. The Topic broker supports topics with several specific dates.
 
-[Release Notes 21.1 >](Release_notes_21.1.md)
+[Release Notes 21.2 >](Release_notes_21.2.md)
 
 ## All versions {: #all_versions}
 
 | Version | Release date | What it brought |
 | --- | --- | --- |
+| [21.2](Release_notes_21.2.md) | 12/09/2026 | Optimized Coaching Tool, MCP server for AI assistants, accessibility, specific dates in the Topic broker, targeted Safe Exam Browser notices, uniform color system |
 | [21.1](Release_notes_21.1.md) | 09/30/2026 | Booking forms in the Course Planner, new Info page with PDF flyer, recording of Teams online meetings, AI settings |
 | [21.0](Release_notes_21.0.md) | 07/16/2026 | Separation of learning and coaching, room management and automation in the Course Planner, essay questions with AI grading |
 | [20.3](Release_notes_20.3.md) | 03/25/2026 | Configurable widgets, Markdown import for the Page course element, more AI providers, Master Import/Export in the Course Planner |

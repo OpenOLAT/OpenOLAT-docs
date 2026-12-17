@@ -52,20 +52,20 @@ hide:
     <div class="oo-home-card__band">
       <span class="oo-home-card__tile"><i class="o_icon o_icon_notes size24" aria-hidden="true"></i></span>
       <span>
-        <h2><a href="release_notes/Release_notes_21.1/">What's new</a></h2>
-        <span class="oo-home-card__meta">Release 21.1, September 2026</span>
+        <h2><a href="release_notes/Release_notes_21.2/">What's new</a></h2>
+        <span class="oo-home-card__meta">Release 21.2, December 2026</span>
       </span>
     </div>
     <div class="oo-home-card__body">
-      <p>OpenOlat 21.1 is here. See what changed for learners, authors, coaches and administrators.</p>
+      <p>OpenOlat 21.2 is here. See what changed for learners, authors, coaches and administrators.</p>
       <ul>
-        <li>Booking forms in the Course Planner</li>
-        <li>New Info page with PDF flyer and QR code</li>
-        <li>Recording of Teams online meetings and personal AI settings</li>
+        <li>Optimized Coaching Tool</li>
+        <li>MCP server for AI assistants</li>
+        <li>Accessibility and specific dates in the Topic broker</li>
       </ul>
       <ul class="oo-home-card__links">
+        <li><a href="release_notes/Release_notes_21.2/"><i class="o_icon o_icon_start" aria-hidden="true"></i>Release notes 21.2</a></li>
         <li><a href="release_notes/Release_notes_21.1/"><i class="o_icon o_icon_start" aria-hidden="true"></i>Release notes 21.1</a></li>
-        <li><a href="release_notes/Release_notes_21.0/"><i class="o_icon o_icon_start" aria-hidden="true"></i>Release notes 21.0</a></li>
         <li><a href="release_notes/"><i class="o_icon o_icon_start" aria-hidden="true"></i>All versions</a></li>
       </ul>
     </div>
@@ -193,7 +193,7 @@ hide:
   <div>
     <h3>Older versions</h3>
     <ul>
-      <li><a href="release_notes/">All release notes, 21.1 back to 15.2</a></li>
+      <li><a href="release_notes/">All release notes, 21.2 back to 15.2</a></li>
       <li><a href="https://archivedocs.openolat.org/">Manual archive</a></li>
     </ul>
   </div>

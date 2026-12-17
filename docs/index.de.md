@@ -52,20 +52,20 @@ hide:
     <div class="oo-home-card__band">
       <span class="oo-home-card__tile"><i class="o_icon o_icon_notes size24" aria-hidden="true"></i></span>
       <span>
-        <h2><a href="release_notes/Release_notes_21.1/">Was ist neu</a></h2>
-        <span class="oo-home-card__meta">Release 21.1, September 2026</span>
+        <h2><a href="release_notes/Release_notes_21.2/">Was ist neu</a></h2>
+        <span class="oo-home-card__meta">Release 21.2, Dezember 2026</span>
       </span>
     </div>
     <div class="oo-home-card__body">
-      <p>OpenOlat 21.1 ist da. Sehen Sie, was sich für Lernende, Autor:innen, Betreuer:innen und Administrator:innen geändert hat.</p>
+      <p>OpenOlat 21.2 ist da. Sehen Sie, was sich für Lernende, Autor:innen, Betreuer:innen und Administrator:innen geändert hat.</p>
       <ul>
-        <li>Buchungsformulare im Course Planner</li>
-        <li>Neue Infoseite mit PDF-Flyer und QR-Code</li>
-        <li>Aufzeichnung von Teams-Terminen und persönliche KI-Einstellungen</li>
+        <li>Optimiertes Coaching Tool</li>
+        <li>MCP-Server für KI-Assistenten</li>
+        <li>Barrierefreiheit und Einzeltermine in der Themenbörse</li>
       </ul>
       <ul class="oo-home-card__links">
+        <li><a href="release_notes/Release_notes_21.2/"><i class="o_icon o_icon_start" aria-hidden="true"></i>Release Notes 21.2</a></li>
         <li><a href="release_notes/Release_notes_21.1/"><i class="o_icon o_icon_start" aria-hidden="true"></i>Release Notes 21.1</a></li>
-        <li><a href="release_notes/Release_notes_21.0/"><i class="o_icon o_icon_start" aria-hidden="true"></i>Release Notes 21.0</a></li>
         <li><a href="release_notes/"><i class="o_icon o_icon_start" aria-hidden="true"></i>Alle Versionen</a></li>
       </ul>
     </div>
@@ -193,7 +193,7 @@ hide:
   <div>
     <h3>Ältere Versionen</h3>
     <ul>
-      <li><a href="release_notes/">Alle Release Notes, 21.1 bis 15.2</a></li>
+      <li><a href="release_notes/">Alle Release Notes, 21.2 bis 15.2</a></li>
       <li><a href="https://archivedocs.openolat.org/de/">Handbucharchiv</a></li>
     </ul>
   </div>
