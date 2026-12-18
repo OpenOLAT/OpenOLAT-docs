@@ -22,7 +22,9 @@ Verfügbar seit | Release 7.1 oder früher
 
 Die Übersicht zeigt links die Zahlen zum Kurs, rechts, was zu tun ist, und unten die Benachrichtigungen. Links stehen die Bereiche "Teilnehmer:innen" und "Prüfungseinsichten", rechts von oben nach unten "Prüfungsmodus", "Zugewiesene Bewertungen", "Offene Bewertungen", "Freizugebende Bewertungen" und "Zu übernehmende Bewertungen". Welche Bereiche erscheinen, hängt vom Kurs und von Ihrer Rolle ab. Die folgenden Abschnitte beschreiben die Bereiche in dieser Reihenfolge und nennen bei jedem, wann er erscheint.
 
-In den vier Bereichen mit Bewertungen führt ein Klick weiter: Ein Kursbaustein öffnet die Liste seiner Teilnehmenden, ein Name die Bewertung dieser Person. Steht statt eines Namens die Anzahl Teilnehmer:innen, wählen Sie die Person aus einer Liste. Der Link mit der Anzahl über der Tabelle öffnet die passende Liste unter [Aufträge](#orders). Dieselben Listen erreichen Sie auch direkt über den Menüeintrag "Aufträge" links.
+Stehen Bewertungen an, zeigen die vier Bereiche, deren Titel auf "Bewertungen" endet, oben einen Link mit der Anzahl und darunter eine Tabelle mit Baustein und Teilnehmer:innen. Der Link öffnet die passende Liste unter [Aufträge](#orders), die Sie auch direkt über den Menüeintrag "Aufträge" links erreichen. In der Tabelle öffnet ein Kursbaustein die Liste seiner Teilnehmenden, ein Name die Bewertung dieser Person. Bei mehreren Personen steht statt eines Namens ihre Anzahl, dann wählen Sie die Person aus einer Liste.
+
+Mit dem Pfeil unten im Bereich ("Weniger anzeigen") klappen Sie die Tabellen der Bereiche "Teilnehmer:innen" und "Prüfungseinsichten" ein, der obere Teil mit den Zahlen bleibt stehen. Ein weiterer Klick ("Mehr anzeigen") klappt sie wieder auf. OpenOlat merkt sich für jeden Kurs, wie Sie die Bereiche eingestellt haben.
 
 ### "Teilnehmer:innen"
 
@@ -36,19 +38,17 @@ Die Tabelle darunter zählt die "Mitglieder", und je nach Schalter oben auch die
 
 ### "Prüfungseinsichten" {: #overview_inspections}
 
-In diesem Bereich sehen Sie, wer gerade eine [Prüfungseinsicht](../Assessment_inspection.de.md) hat, wer sie jetzt beginnen kann und wer eine geplante Einsicht hat. So behalten Sie die Einsichten des Kurses im Blick, ohne den Menüeintrag "Prüfungseinsicht" zu öffnen.
+In diesem Bereich sehen Sie, wer gerade eine [Prüfungseinsicht](../Assessment_inspection.de.md) hat, wer sie jetzt beginnen kann und wer eine geplante Einsicht hat. So behalten Sie die Einsichten des Kurses direkt in der Übersicht im Blick.
 
-Oben stehen drei Links mit der Anzahl je Gruppe, in der Reihenfolge geplante, bereite und laufende Einsichten. Ein Klick öffnet den Menüeintrag "Prüfungseinsicht" mit den Einsichten dieser Gruppe. Darunter folgt je Gruppe eine Tabelle mit Baustein, Teilnehmer:in, Beginn und der vorgesehenen Dauer der Einsicht, in umgekehrter Reihenfolge:
+Oben steht für jeden Status mit mindestens einer Einsicht ein Link mit der Anzahl, in der Reihenfolge geplante, bereitstehende und laufende Einsichten. Ein Klick öffnet den Menüeintrag "Prüfungseinsicht" im Menü links mit den Einsichten dieses Status. Darunter folgt für jeden dieser Status eine Tabelle mit Baustein, Teilnehmer:in, Beginn und der vorgesehenen Dauer der Einsicht, in umgekehrter Reihenfolge:
 
 * **Laufend:** Die Person hat ihre Einsicht begonnen. Die Spalte mit der Dauer heisst hier "Einsicht". Mit dem Symbol "Abbrechen" am Ende der Zeile brechen Sie die Einsicht ab.
-* **Bereit:** Der Einsichtszeitraum hat begonnen, die Person kann die Einsicht jetzt starten. Die Spalte mit der Dauer heisst "Einsichtsdauer".
-* **Geplant:** Der Einsichtszeitraum beginnt später.
+* **Bereit:** Der Einsichtszeitraum hat begonnen, die Person kann die Einsicht jetzt starten, bis der Einsichtszeitraum endet. Die Spalte mit der Dauer heisst "Einsichtsdauer".
+* **Geplant:** Der Einsichtszeitraum beginnt später. Die Spalte mit der Dauer heisst ebenfalls "Einsichtsdauer".
 
-Ist der Einsichtszeitraum vorbei, ohne dass die Person die Einsicht begonnen hat, steht sie nicht mehr im Bereich.
+![Bereich Prüfungseinsichten: wer gerade eine Einsicht hat (Laufend), wer sie jetzt starten kann (Bereit) und wer eine geplante Einsicht hat (Geplant)](../assets/assessment_tool_overview_inspections_v2_de.png){ class="shadow lightbox" title="Bereich Prüfungseinsichten in der Übersicht des Bewertungswerkzeugs · 2026.12.18" }
 
-Den Bereich gibt es, wenn Systemadministrator:innen die Prüfungseinsicht in der System-Administration unter `Administration > e-Assessment > Prüfungsverwaltung` eingeschaltet haben und der Kurs mindestens eine Konfiguration für die Prüfungseinsicht hat: `Kurs > Administration > Prüfungsverwaltung > Segment "Konfiguration Prüfungseinsicht"`. Steht keine Einsicht an, zeigt der Bereich den Hinweis "Es sind keine Prüfungseinsichten vorhanden".
-
-![Bereich Prüfungseinsichten: wer gerade eine Einsicht hat (Laufend), wer sie jetzt starten kann (Bereit) und wer eine geplante Einsicht hat (Geplant)](../assets/assessment_tool_overview_inspections_v1_de.png){ class="shadow lightbox" title="Bereich Prüfungseinsichten in der Übersicht des Bewertungswerkzeugs · 2026.12.02" }
+Den Bereich gibt es, wenn Systemadministrator:innen die Prüfungseinsicht in der System-Administration unter `Administration > e-Assessment > Prüfungsverwaltung` eingeschaltet haben und der Kurs mindestens eine Konfiguration für die Prüfungseinsicht hat: `Kurs > Administration > Prüfungsverwaltung > Segment "Konfiguration Prüfungseinsicht"`. Steht keine Einsicht an, zeigt der aufgeklappte Bereich den Hinweis "Es sind keine Prüfungseinsichten vorhanden".
 
 ### "Prüfungsmodus"
 
@@ -68,7 +68,7 @@ Sind Ihnen in einer Aufgabe Teilnehmende persönlich zugewiesen, sehen Sie hier,
 
 Den Bereich gibt es, sobald im Kurs mindestens eine Aufgabe die Zuweisung von Betreuenden zu Teilnehmenden eingeschaltet hat. Die Zuweisung bietet nur der Kursbaustein "Aufgabe" an: `Kurs > Administration > Kurseditor > "Titel der Aufgabe" > Tab "Workflow"`, Abschnitt "Betreuung", Option "Zuweisung aktivieren". Wie Sie die Option einrichten und die Personen zuordnen, beschreibt die Seite [Aufgabe einrichten](../Course_Element_Task/Task_Setup.de.md#workflow_coaching). In der Aufgabe selbst zeigt "Mir zugewiesen" dieselben Personen, siehe [Aufgabe betreuen](../Course_Element_Task/Task_Coaching.de.md#coach_overview). Ist die Zuweisung eingeschaltet, erscheint der Bereich auch dann, wenn Ihnen nichts zugewiesen ist. Er zeigt dann einen Hinweis, dass keine zugewiesenen Bewertungen vorliegen.
 
-![Rechte Spalte der Übersicht: Zugewiesene Bewertungen zeigt, was Ihnen persönlich zugewiesen ist; Zu übernehmende Bewertungen darunter zeigt, wo noch eine Note zu vergeben ist](../assets/assessment_tool_overview_reviews_v1_de.png){ class="shadow lightbox" title="Zugewiesene und zu übernehmende Bewertungen in der Übersicht · 2026.12.02" }
+![Rechte Spalte der Übersicht: Zugewiesene Bewertungen zeigt, was Ihnen persönlich zugewiesen ist; Zu übernehmende Bewertungen darunter zeigt, wo noch eine Note zu vergeben ist](../assets/assessment_tool_overview_reviews_v2_de.png){ class="shadow lightbox" title="Zugewiesene und zu übernehmende Bewertungen in der Übersicht · 2026.12.18" }
 
 ### "Offene Bewertungen"
 

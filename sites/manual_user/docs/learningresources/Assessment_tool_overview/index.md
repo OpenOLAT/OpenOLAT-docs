@@ -22,7 +22,9 @@ Available since | Release 7.1 or earlier
 
 The overview shows the figures of the course on the left, what needs to be done on the right, and the notifications at the bottom. On the left are the areas "Participants" and "Assessment inspections", on the right from top to bottom "Assessment mode", "Assigned reviews", "Open reviews", "Reviews to release" and "Ratings to apply". Which areas appear depends on the course and on your role. The following sections describe the areas in this order and state for each when it appears.
 
-In the four areas with reviews, a click takes you further: a course element opens the list of its participants, a name opens the assessment of this person. If the number of participants appears instead of a name, you select the person from a list. The link with the number above the table opens the matching list under [Orders](#orders). You also reach the same lists directly via the menu entry "Orders" on the left.
+If reviews are pending, the four areas "Assigned reviews", "Open reviews", "Reviews to release" and "Ratings to apply" show a link with the number at the top and below it a table with course element and participant. The link opens the matching list under [Orders](#orders), which you also reach directly via the menu entry "Orders" on the left. In the table, a course element opens the list of its participants, a name opens the assessment of this person. For several persons, their number appears instead of a name; you then select the person from a list.
+
+With the arrow at the bottom of the area ("Show less") you collapse the tables of the areas "Participants" and "Assessment inspections"; the upper part with the figures stays in place. Another click ("Show more") expands them again. OpenOlat remembers for each course how you have set the areas.
 
 ### "Participants"
 
@@ -36,19 +38,17 @@ The table below counts the "members" and, depending on the switch at the top, al
 
 ### "Assessment inspections" {: #overview_inspections}
 
-In this area you see who currently has an [assessment inspection](../Assessment_inspection.md), who can start it now and who has a scheduled inspection. This way you keep track of the inspections of the course without opening the menu entry "Assessment inspection".
+In this area you see who currently has an [assessment inspection](../Assessment_inspection.md), who can start it now and who has a scheduled inspection. This way you keep track of the inspections of the course directly in the overview.
 
-At the top are three links with the number per group, in the order scheduled, ready and in-progress inspections. A click opens the menu entry "Assessment inspection" with the inspections of this group. Below them follows one table per group with course element, participant, start and the planned duration of the inspection, in reverse order:
+At the top, each status with at least one inspection has a link with the number, in the order scheduled, ready and in-progress inspections. A click opens the menu entry "Assessment inspection" in the menu on the left with the inspections of this status. Below them follows one table for each of these statuses with course element, participant, start and the planned duration of the inspection, in reverse order:
 
 * **In progress:** The person has started their inspection. The column with the duration is called "View" here. With the icon "Cancel" at the end of the row you cancel the inspection.
-* **Ready:** The inspection period has begun, the person can start the inspection now. The column with the duration is called "Duration of inspection".
-* **Scheduled:** The inspection period begins later.
-
-If the inspection period is over without the person having started the inspection, they no longer appear in the area.
-
-The area exists if system administrators have switched on the assessment inspection in the system administration under `Administration > e-Assessment > Assessment management` and the course has at least one configuration for the assessment inspection: `Course > Administration > Assessment management > Segment "Configuration assessment inspection"`. If no inspection is pending, the area shows the hint "There are no assessment inspections at this time".
+* **Ready:** The inspection period has begun, the person can start the inspection now, until the inspection period ends. The column with the duration is called "Duration of inspection".
+* **Scheduled:** The inspection period begins later. The column with the duration is also called "Duration of inspection".
 
 ![Area Assessment inspections: who is currently in an inspection (In progress), who can start one now (Ready) and who has a scheduled inspection (Scheduled)](../assets/assessment_tool_overview_inspections_v1_en.png){ class="shadow lightbox" title="Area Assessment inspections in the overview of the assessment tool · 2026.12.02" }
+
+The area exists if system administrators have switched on the assessment inspection in the system administration under `Administration > e-Assessment > Assessment management` and the course has at least one configuration for the assessment inspection: `Course > Administration > Assessment management > Segment "Configuration assessment inspection"`. If no inspection is pending, the expanded area shows the hint "There are no assessment inspections at this time".
 
 ### "Assessment mode"
 
