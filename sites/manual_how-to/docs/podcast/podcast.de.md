@@ -37,15 +37,16 @@ e) Vergeben Sie im Tab "Titel und Beschreibung" einen passenden Titel und speich
 
 ## Schritt 2: Podcast (Lernressource) erstellen
 
-a) Wechseln Sie in den Tab "Podcast-Lerninhalt". Solange kein Podcast gewählt ist, bietet der Tab drei Wege an:
+a) Wechseln Sie in den Tab "Podcast-Lerninhalt". Solange kein Podcast gewählt ist, zeigt der Tab "Noch kein Podcast ausgewählt" mit vier Wegen:
 
-![Solange kein Podcast gewählt ist, bietet der Tab die drei Wege Auswählen, Erstellen und Per URL einbinden](assets/podcast_learning_content_v2_de.png){ class="shadow lightbox" title="Tab Podcast-Lerninhalt im Kurseditor · 2026.10.20" }
+![Solange kein Podcast gewählt ist, bietet der Tab die vier Wege Auswählen, Erstellen, Import und Per URL einbinden](assets/podcast_learning_content_v3_de.png){ class="shadow lightbox" title="Tab Podcast-Lerninhalt im Kurseditor · 2026.12.17" }
 
-* **Auswählen**: Sie verbinden den Kursbaustein mit einem Podcast, der bereits als Lernressource besteht.
+* **Auswählen**: Sie verbinden den Kursbaustein mit einem Podcast, der bereits als Lernressource besteht. Wie der Dialog "Podcast auswählen" funktioniert, steht unter [Lernressource auswählen](../../manual_user/learningresources/General_Configuration_of_Course_Elements.de.md#select_learning_resource).
 * **Erstellen**: Sie legen einen neuen OpenOlat-Podcast an, in den Sie und die berechtigten Personen Episoden hochladen.
+* **Import**: Sie laden einen Podcast hoch, der Ihnen als Datei vorliegt, zum Beispiel aus einem Export.
 * **Per URL einbinden**: Sie binden einen externen Podcast über seinen Feed ein, siehe unten.
 
-Einen Podcast, der Ihnen als Datei vorliegt, zum Beispiel aus einem Export, laden Sie über den Pfeil neben "Per URL einbinden" mit "Import" hoch. Ob ein Podcast ein OpenOlat-Podcast oder ein externer Podcast ist, steht beim Anlegen fest und lässt sich später nicht mehr ändern.
+Ob ein Podcast ein OpenOlat-Podcast oder ein externer Podcast ist, steht beim Anlegen fest.
 
 Im Folgenden erstellen Sie einen neuen OpenOlat-Podcast.
 
@@ -55,7 +56,7 @@ c) Geben Sie im Dialog "Podcast erstellen" einen Titel für Ihre Podcast-Lernres
 
 Damit ist eine neue Podcast-Lernressource angelegt und mit dem Kursbaustein verbunden. Der Tab zeigt den Podcast nun mit der Zahl seiner Einträge und den Einstellungen "Beiträge bewerten" und "Beiträge kommentieren". Mit "Vorschau" sehen Sie sich den Podcast an, mit "Ersetzen" verbinden Sie den Kursbaustein mit einem anderen Podcast.
 
-Einen bestehenden externen Podcast binden Sie statt mit "Erstellen" mit "Per URL einbinden" ein. Tragen Sie im Dialog im Feld "URL" die Adresse des Feeds ein und klicken Sie auf "Einbinden". Der Feed muss über das öffentliche Internet erreichbar sein, denn OpenOlat ruft ihn vom Server aus ab. Ist in der System-Administration unter `Administration > Login > Sicherheit` der Schutz "SSRF-Mitigation" eingeschaltet, ruft OpenOlat keinen Feed aus dem lokalen Netz ab, etwa von einem Server im Netz Ihrer Organisation, siehe [Sicherheit](../../manual_admin/administration/Login_Security.de.md#ssrf).
+Einen bestehenden externen Podcast binden Sie statt mit "Erstellen" mit "Per URL einbinden" ein. Tragen Sie im Dialog im Feld "URL" die Adresse des Feeds ein und klicken Sie auf "Einbinden". Der Feed muss über das öffentliche Internet erreichbar sein, denn OpenOlat ruft ihn vom Server aus ab. Ist in der System-Administration unter `Administration > Login > Sicherheit` der Schutz "SSRF-Mitigation" eingeschaltet, ruft OpenOlat keinen Feed aus dem lokalen Netz ab, etwa von einem Server im Netz Ihrer Organisation, siehe [Sicherheit](../../manual_admin/administration/Login_Security.de.md#ssrf). Für einen solchen Feed wenden Sie sich an Ihre Systemadministration.
 
 !!! tip "Tipp"
 
@@ -121,6 +122,7 @@ Der Podcast ist nun eingebunden und Teilnehmende können die erste Episode abspi
 **Auf dieser Seite erwähnt**<br>
 [GarageBand >](http://www.apple.com/ilife/garageband/)<br>
 [Wie erstelle ich meinen ersten OpenOlat-Kurs? >](../my_first_course/my_first_course.de.md)<br>
+[Kursbausteine im Kurseditor >](../../manual_user/learningresources/General_Configuration_of_Course_Elements.de.md)<br>
 [Sicherheit >](../../manual_admin/administration/Login_Security.de.md)
 
 **Weiterführend**<br>

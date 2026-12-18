@@ -129,9 +129,9 @@ Zum Editieren klicken Sie auf den Titel und öffnen dann `Formular > Administrat
 
 <h3>c) Kurseditor > Kursbaustein > Tab für Lerninhalt (z.B. Tab "Umfrage") > Buttons "Auswählen", "Erstellen" und "Import" </h3>
 
-Wenn Sie im Kurseditor einen Kursbaustein eingefügt haben (z.B. den Kursbaustein "Umfrage"), dann muss dort unter dem Tab "Umfrage" eine Lernressource eingefügt werden. Mit "Auswählen" wählen Sie eine vorhandene Formular-Lernressource, mit "Import" importieren Sie eine. Ist keine Formular-Lernressource vorbereitet, erstellen Sie mit "Erstellen" direkt hier eine neue.
+Wenn Sie im Kurseditor einen Kursbaustein eingefügt haben (z.B. den Kursbaustein "Umfrage"), dann muss dort unter dem Tab "Umfrage" eine Lernressource eingefügt werden. Beim Kursbaustein "Formular" heisst dieser Tab "Formular". Solange keine Lernressource gewählt ist, zeigt der Tab "Noch keine Umfrage ausgewählt". Mit "Auswählen" wählen Sie eine vorhandene Formular-Lernressource im Dialog "Formular auswählen", siehe [Lernressource auswählen](../../manual_user/learningresources/General_Configuration_of_Course_Elements.de.md#select_learning_resource). Mit "Import" bringen Sie eine als ZIP-Datei exportierte Formular-Lernressource ein. Ist keine Formular-Lernressource vorbereitet, erstellen Sie mit "Erstellen" direkt hier eine neue.
 
-![Tab Umfrage ohne ausgewähltes Formular, mit den Buttons Auswählen, Erstellen und Import](assets/kurseditor_umfrage_ohne_formular_v2_de.png){ class="shadow lightbox" title="Kursbaustein Umfrage ohne Formular · 2026.11.10" } 
+![Ohne ausgewähltes Formular bietet der Tab Umfrage die drei Wege Auswählen, Erstellen und Import](assets/kurseditor_umfrage_ohne_formular_v3_de.png){ class="shadow lightbox" title="Kursbaustein Umfrage ohne Formular · 2026.12.17" } 
 
 <br>
 
@@ -391,6 +391,7 @@ Merkmale:
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Kursbausteine im Kurseditor >](../../manual_user/learningresources/General_Configuration_of_Course_Elements.de.md)<br>
 [Das Formular-Element Rubrik >](../../manual_user/learningresources/Form_Element_Rubric.de.md)<br>
 [Formular-Elemente >](../../manual_user/learningresources/Form_Elements/index.de.md)
 

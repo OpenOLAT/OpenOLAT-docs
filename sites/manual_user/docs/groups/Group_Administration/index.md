@@ -42,10 +42,6 @@ For copying, the tab also shows the "Link to this group" and the link to the "Vi
 In the tab "Tools" you equip the group with tools for collaboration. A click on the checkbox of a tool switches it on or off. OpenOlat applies the choice immediately, and each tool you switch on appears with its icon in the menu of the group on the left:<br>
 `Groups > My groups > "Group name" > Administration > Tab "Tools"`
 
-!!! info "Important"
-
-    The system administration defines which tools are available. "Information for members", "E-mail", "Folder" and "Forum" are always available. Calendar, chat, wiki, portfolio, OpenMeetings, Adobe Connect, BigBlueButton, Microsoft Teams and Zoom only appear if the corresponding module is switched on and, where the module requires it, released for groups. If a tool is missing, contact the OpenOlat administrators of your organisation.
-
 The following tools are available:
 
 Tool | | Description
@@ -53,18 +49,22 @@ Tool | | Description
 :o_icon_o_icon_news: | Information for members| If "Information for members" is switched on, you define further down in the tab whether only coaches or also participants create messages. Every person can edit their own messages. As a coach, you edit and delete all messages.
 :o_icon_o_co_icon:| E-mail| If "E-mail" is switched on, all members send messages to selected coaches, participants or to all via the entry "E-mail" in the menu of the group.
 :o_icon_o_calendar_icon: | Calendar| With a calendar you enter common dates of the group. Under "Calendar write permission" further down in the tab, you define whether only coaches or all members create entries. General information about the calendar is on the page [User tools: Calendar](../../personal_menu/Calendar.md).
-:o_icon_o_bc_icon: | Folder| With a folder the members exchange files. Depending on the configuration by the system administrators, they can also edit office documents together. Once the folder is switched on, you define further down in the tab under "Folder write permission" who can upload and create files.
+:o_icon_o_bc_icon: | Folder| With a folder the members exchange files. Once the folder is switched on, you define further down in the tab under "Folder write permission" who can upload and create files. Depending on the configuration by the system administrators, the members also edit office documents together.
 :o_icon_o_fo_icon:| Forum| With the forum all members exchange ideas at different times. As coach of the group, you edit and delete posts and write new ones.
 :o_icon_o_icon_chat: | Chat| With the chat the members write to each other in real time. In the chatroom, the list "Participants" shows who currently has the chatroom open.
 :o_icon_o_wiki_icon: | Wiki| With a wiki the members create content together. How to work with a wiki is described on the page [Wiki](../../learningresources/Wiki.md).
-:o_icon_o_ep_icon: | ePortfolio| With a [portfolio](../../area_modules/Portfolio_General_Information.md) 2.0 the members work together on a portfolio. It is not a portfolio for an assessment.
+:o_icon_o_ep_icon: | Portfolio| With a [portfolio](../../area_modules/Portfolio_General_Information.md) 2.0 the members work together on a portfolio. You set up assessed portfolio tasks in the course with the [Course Element "Portfolio task"](../../learningresources/Course_Element_Portfolio_Task.md).
 :material-monitor: | OpenMeetings| If OpenMeetings is switched on, a virtual meeting room is available to the group. It works similarly to the [Course Element "OpenMeetings"](../../learningresources/Course_Element_OpenMeetings.md).
 :material-monitor: | Adobe Connect| With Adobe Connect a virtual meeting room is available to the group. It works similarly to the [Course Element "Adobe Connect"](../../learningresources/Course_Element_Adobe_Connect.md) [:octicons-tag-16:{ title="from Release 14.0 (OO-3889)" }](https://track.frentix.com/issue/OO-3889).
-:material-monitor: | BigBlueButton| With BigBlueButton several BigBlueButton rooms are available to the group. They work similarly to the [Course Element "BigBlueButton"](../../learningresources/bigbluebutton/index.md). In the group, only the room templates released for groups are available. They may differ from the room templates in courses. Coaches of the group and people with the role author, learning resource manager or administrator also see the room templates that the system administration has released for these roles.
+:material-monitor: | BigBlueButton| With BigBlueButton several BigBlueButton rooms are available to the group. They work similarly to the [Course Element "BigBlueButton"](../../learningresources/bigbluebutton/index.md). In the group, the room templates released for groups are available. Coaches of the group and people with the role author, learning resource manager or administrator also see the room templates that the system administration has released for these roles.
 :material-monitor: | Microsoft Teams| With Microsoft Teams several rooms are available to the group. Under "Manage Online-Meetings" further down in the tab, you define whether all members or only the coaches create online meetings. The rooms work similarly to the [Course Element "Microsoft Teams"](../../learningresources/Course_Element_Microsoft_Teams.md).
 :material-monitor: | Zoom| With Zoom a Zoom meeting is available to the group. It works similarly to the [Course Element "Zoom"](../../learningresources/zoom/index.md) [:octicons-tag-16:{ title="from Release 17.0.0 (OO-6189)" }](https://track.frentix.com/issue/OO-6189).
 
-Each tool can only be added once to a group. A group therefore never has two folders, wikis or forums. If you need several tools of the same kind, use a course instead of a group.
+!!! info "Important"
+
+    The system administration defines which tools are available. "Information for members", "E-mail", "Folder" and "Forum" are always available. Calendar, chat, wiki, portfolio, OpenMeetings, Adobe Connect, BigBlueButton, Microsoft Teams and Zoom appear if the corresponding module is switched on and, where the module requires it, released for groups. If a tool is missing, contact the system administrators of your organisation.
+
+Each tool can be added once to a group; BigBlueButton and Microsoft Teams offer several rooms within it. If you need several folders, wikis or forums, use a course instead of a group.
 
 How the members use the tools is described on the page [Group tools](../Using_Group_Tools.md).
 
@@ -116,40 +116,38 @@ In the tab "Courses" you link the group to courses. In courses, groups serve for
 
 You see the tab if the group is linked to at least one course or if you have the role author, group manager or administrator.
 
-With "Add course" you open the selection of courses. Under "My entries" you find the courses you own, under "All entries" also the courses you may reference. To select a course, highlight it, click on the title or click on the check mark in the column "Select". A click on the :octicons-info-16: icon shows information on the course, for example author, language or description.
-
-Authors also create or import new courses here and link them to the group right away.
+With "Add course" you open the dialog "Select course". It first shows the view "My courses" with the courses you own. The views "All", "Shared with me" and "Search" show further courses, see [Selecting a learning resource](../../learningresources/General_Configuration_of_Course_Elements.md#select_learning_resource). Tick one or more courses and click "Select". A click on the :octicons-info-16: icon shows information on the course, for example author, language or description. [:octicons-tag-16:{ title="from Release 21.2.0 (OO-7574)" }](https://track.frentix.com/issue/OO-7574){:target="_blank"}
 
 A group can be linked to any number of courses, and a course to several groups. The link is made in two ways: from the group in the tab "Courses" or from the course in the [Members management](../../learningresources/Members_management.md):<br>
 `Course > Administration > Members management > Groups`
 
 ## Tab Share {: #booking}
 
-In the tab "Share" you define how people get into the group without your intervention. With an offer, interested people sign up themselves as participants, instead of you adding every person in the tab "Members". In addition, you share the group here with another learning management system (see below).
-
-For groups, these offer types are available:
-
-  * :material-key-variant: **Access code**: Only people who know the code book the group. You define the code yourself and pass it on. The person enters it before opening the group for the first time. You can also limit an offer with access code in time.
-  * :material-gift: **Freely available**: All users book the group without a code and thus become participants. You can also limit the free access in time.
-  * :o_icon_o_ac_paypal_icon: **PayPal Checkout**: The booking costs an amount that the person pays with a PayPal account or a credit card (Visa/Mastercard). The offer type is available if the system administration has switched on PayPal Checkout and you have the role author, learning resource manager or administrator. Waiting list and PayPal Checkout exclude each other: if the waiting list is switched on in the tab "Description", PayPal Checkout is missing; if an offer with payment exists, the waiting list is missing.
-
-You can also set up several offers that apply side by side. An example: "Freely available" during the first two days, then only with access code or against payment. If two offers overlap in time, interested people choose one of them. You can change an existing offer at any time.
-
-As soon as an offer exists, the group appears under "Published groups", where others find and book it. A group can only be booked as long as it has the status "Active" [:octicons-tag-16:{ title="from Release 20.0.0 (OO-7272)" }](https://track.frentix.com/issue/OO-7272). Without an offer, the group is only open to the people coaches have added in the tab "Members".
-
-Whoever has booked a group is on the list of participants. From then on, only this list decides about access to the group. An expired offer therefore does not change an existing participation.
-
-If you remove a person from the group, they book the group again via an offer that is still valid. If that should not be possible, change or remove the offer.
-
-!!! tip "Tip"
-
-    Delete offers you no longer need, or limit them in time. Existing bookings are not affected.
+In the tab "Share" you define how people get into the group without your intervention. With an offer, interested people sign up themselves as participants. In addition, you share the group here with another learning management system (see below).
 
 Groups with an offer are particularly suitable if:
 
 * you offer projects or course-independent training,
 * you collect people you want to assign to a course later,
 * the number of participants is limited and the group takes over the organisation, also with moving up automatically.
+
+With "Add offer" you create an offer and choose the offer type. For groups, these offer types are available:
+
+  * :material-key-variant: **Access code**: Only people who know the code book the group. You define the code yourself and pass it on. The person enters it before opening the group for the first time. You limit an offer with access code to a period if required.
+  * :material-gift: **Freely available**: All users book the group without a code and thus become participants. You also limit the free access to a period if required.
+  * :o_icon_o_ac_paypal_icon: **PayPal Checkout**: The booking costs an amount that the person pays with a PayPal account or a credit card (Visa/Mastercard). The offer type is available if the system administration has switched on PayPal Checkout and you have the role author, learning resource manager or administrator. Waiting list and PayPal Checkout exclude each other: PayPal Checkout is available as long as the waiting list is switched off in the tab "Description", and the waiting list as long as no offer with payment exists.
+
+You can also set up several offers that apply side by side. An example: "Freely available" during the first two days, then only with access code or against payment. If two offers overlap in time, interested people choose one of them. You can change an existing offer at any time.
+
+As soon as an offer exists, the group appears in the tab "[Published groups](../Group_Membership.md)" under `Groups > Published groups`, where others find and book it. A group can be booked as long as it has the status "Active", see tab "Group Life Cycle" below [:octicons-tag-16:{ title="from Release 20.0.0 (OO-7272)" }](https://track.frentix.com/issue/OO-7272). For a group without an offer, coaches add the members in the tab "Members".
+
+Whoever has booked a group is on the list of participants. From then on, only this list decides about access to the group, also after the offer has expired.
+
+If you remove a person from the group, they book the group again via an offer that is still valid. To prevent a new booking, change or remove the offer.
+
+!!! tip "Tip"
+
+    Delete offers you no longer need, or limit them in time.
 
 ### LTI 1.3 access configuration [:octicons-tag-16:{ title="from Release 15.5 (OO-5206)" }](https://track.frentix.com/issue/OO-5206) {: #lti_access_configuration}
 
@@ -183,6 +181,7 @@ The tab only exists if the system administration has defined for invitations or 
 [User tools: Calendar >](../../personal_menu/Calendar.md)<br>
 [Wiki >](../../learningresources/Wiki.md)<br>
 [Portfolio - General Information >](../../area_modules/Portfolio_General_Information.md)<br>
+[Course Element "Portfolio task" >](../../learningresources/Course_Element_Portfolio_Task.md)<br>
 [Course Element "OpenMeetings" >](../../learningresources/Course_Element_OpenMeetings.md)<br>
 [Course Element "Adobe Connect" >](../../learningresources/Course_Element_Adobe_Connect.md)<br>
 [Course Element "BigBlueButton" >](../../learningresources/bigbluebutton/index.md)<br>
@@ -191,6 +190,7 @@ The tab only exists if the system administration has defined for invitations or 
 [Group tools >](../Using_Group_Tools.md)<br>
 [Leave a group >](../Leave_a_Group.md)<br>
 [Become a group member >](../Group_Membership.md)<br>
+[Course elements in the Course editor >](../../learningresources/General_Configuration_of_Course_Elements.md)<br>
 [Configure LTI access to a group >](../LTI_Share_groups.md)<br>
 [Automatic Group Life Cycle >](../../../manual_admin/administration/Automatic_Group_Lifecycle.md)
 

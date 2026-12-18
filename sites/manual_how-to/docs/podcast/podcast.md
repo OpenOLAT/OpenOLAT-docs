@@ -37,15 +37,16 @@ e) Assign a suitable title in the tab "Title and description" and save the cours
 
 ## Step 2: Create a podcast (learning resource)
 
-a) Switch to the tab "Podcast learning content". As long as no podcast is selected, the tab offers three options:
+a) Switch to the tab "Podcast learning content". As long as no podcast is selected, the tab shows "No podcast selected yet" with four options:
 
-![As long as no podcast is selected, the tab offers the three options Select, Create and Embed via URL](assets/podcast_learning_content_v2_en.png){ class="shadow lightbox" title="Tab Podcast learning content in the course editor · 2026.10.20" }
+![As long as no podcast is selected, the tab offers the four options Select, Create, Import and Embed via URL](assets/podcast_learning_content_v3_en.png){ class="shadow lightbox" title="Tab Podcast learning content in the course editor · 2026.12.17" }
 
-* **Select**: You connect the course element with a podcast that already exists as a learning resource.
+* **Select**: You connect the course element with a podcast that already exists as a learning resource. How the dialog "Select podcast" works is described under [Selecting a learning resource](../../manual_user/learningresources/General_Configuration_of_Course_Elements.md#select_learning_resource).
 * **Create**: You create a new OpenOlat podcast into which you and the authorised people upload episodes.
+* **Import**: You upload a podcast that you have as a file, for example from an export.
 * **Embed via URL**: You embed an external podcast via its feed, see below.
 
-A podcast that you have as a file, for example from an export, you upload with "Import" via the arrow next to "Embed via URL". Whether a podcast is an OpenOlat podcast or an external podcast is fixed when it is created and cannot be changed later.
+Whether a podcast is an OpenOlat podcast or an external podcast is fixed when it is created.
 
 In the following, you create a new OpenOlat podcast.
 
@@ -55,7 +56,7 @@ c) In the "Create Podcast" dialog, enter a title for your podcast learning resou
 
 A new podcast learning resource is now created and connected with the course element. The tab now shows the podcast with the number of its posts and the settings "Posts are rateable" and "Posts are commentable". With "Preview" you look at the podcast, with "Replace" you connect the course element with another podcast.
 
-You embed an existing external podcast with "Embed via URL" instead of "Create". In the dialog, enter the address of the feed in the "URL" field and click "Embed". The feed must be reachable via the public internet, because OpenOlat retrieves it from the server. If the "SSRF mitigation" protection is switched on in the system administration under `Administration > Login > Security`, OpenOlat does not retrieve a feed from the local network, for example from a server in the network of your organisation, see [Security](../../manual_admin/administration/Login_Security.md#ssrf).
+You embed an existing external podcast with "Embed via URL" instead of "Create". In the dialog, enter the address of the feed in the "URL" field and click "Embed". The feed must be reachable via the public internet, because OpenOlat retrieves it from the server. If the "SSRF mitigation" protection is switched on in the system administration under `Administration > Login > Security`, OpenOlat does not retrieve a feed from the local network, for example from a server in the network of your organisation, see [Security](../../manual_admin/administration/Login_Security.md#ssrf). For such a feed, contact your system administration.
 
 !!! tip "Tip"
 
@@ -121,6 +122,7 @@ The podcast is now embedded and participants can play the first episode.
 **Mentioned on this page**<br>
 [GarageBand >](http://www.apple.com/ilife/garageband/)<br>
 [How do I create my first OpenOlat course? >](../my_first_course/my_first_course.md)<br>
+[Course elements in the Course editor >](../../manual_user/learningresources/General_Configuration_of_Course_Elements.md)<br>
 [Security >](../../manual_admin/administration/Login_Security.md)
 
 **Further reading**<br>

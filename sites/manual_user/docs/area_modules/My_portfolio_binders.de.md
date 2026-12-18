@@ -1,7 +1,7 @@
 # Meine Mappen {: #my_portfolio_binders}
 
 Unter "Meine Mappen" finden Sie alle Ihre Mappen an einer Stelle, die in einem Kurs abgeholten wie die selbst erstellten, und legen hier auch neue Mappen an. Jede Benutzer:in erreicht das eigene Portfolio über das persönliche Menü:<br>
-`Persönliches Menü > Portfolio 2.0 > Zu meinen Mappen`
+`Persönliches Menü > Portfolio > Zu meinen Mappen`
 
 ![Bereich Meine Mappen mit dem Link Neue Mappe erstellen rechts oben, dem gleichnamigen Kasten und den eigenen Mappen als Kacheln; abgeholte Mappen tragen einen roten Randstreifen und den Kurshinweis](assets/my_portfolio_binders_overview_v2_de.png){ class="shadow lightbox" title="Bereich Meine Mappen im Portfolio · 2026.12.07" }
 
@@ -67,7 +67,7 @@ Wenn Sie eine Mappe öffnen, verwalten Sie sie über die Toolbar: links die Mapp
     * "Mappe als PDF exportieren" lädt die Mappe als PDF-Datei herunter. Die Option erscheint nur, wenn Ihre Systemadministrator:in den [PDF Generator](../../manual_admin/administration/External_Tools_-_Administration/index.de.md#pdf_generator) eingerichtet hat.
     * "Mappe in eine Seite" öffnet die ganze Mappe als eine Seite in einem neuen Browserfenster, zum Lesen und Drucken.
 
-    ![Ausklappmenü Mappe exportieren mit drei Formen, um die Mappe zu sichern, weiterzugeben oder zu drucken; in dieser Mappe aus einer Vorlage ist der Export die einzige Aktion der Toolbar](assets/my_portfolio_binders_export_menu_v1_de.png){ class="shadow lightbox" title="Ausklappmenü Mappe exportieren in einer Mappe aus einer Vorlage · 2026.10.28" }
+    ![Ausklappmenü Mappe exportieren mit drei Formen, um die Mappe zu sichern, weiterzugeben oder zu drucken](assets/my_portfolio_binders_export_menu_v2_de.png){ class="shadow lightbox" title="Ausklappmenü Mappe exportieren in einer selbst erstellten Mappe · 2026.12.18" }
 
 * **Neuen Bereich erstellen**: Ein Bereich gliedert die Mappe wie ein Kapitel und nimmt die Einträge auf. Die Aktion gibt es nur in selbst erstellten Mappen. In einer Mappe aus einer Vorlage legt die Vorlage die Bereiche fest.
 * **Neuen Eintrag erstellen**: Hier schreiben Sie einen neuen Eintrag in einen Bereich der Mappe. Die Aktion erscheint erst, wenn die Mappe mindestens einen Bereich hat. In einer Mappe aus einer Vorlage erscheint sie nur, wenn die Vorlage "Benutzer:innen dürfen neue Einträge erstellen" eingeschaltet hat oder wenn die Mappe den Tab "Vorlagen" zeigt. Diesen Tab gibt es, wenn die Vorlage "Vorlagenordner hinzufügen" eingeschaltet hat und Vorlagen enthält. Die Vorlagen in diesem Tab sind Dokumente oder Formulare für einzelne neue Einträge, nicht die Portfoliovorlage der ganzen Mappe.

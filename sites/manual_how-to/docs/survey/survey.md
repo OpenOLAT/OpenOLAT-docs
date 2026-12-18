@@ -101,14 +101,13 @@ First prepare the form (more precisely: the form learning resource) with the des
 
 #### Approach 1: Learning resource -> Course element
 a) Create the form learning resource in the authoring area<br>
-b) Insert the learning resource into the course element
+b) Insert the learning resource into the course element (see [Step 3](#step3))
 
 #### Approach 2: Course element -> Learning resource
 a) In the course editor, select the course element and there the tab "Survey".<br>
 b) Click the button "Create" and enter a title. The new form learning resource is then included in the course element and also appears in the authoring area.<br>
-c) Click the button "Edit learning resource". In the opened learning resource, you create the questions in the form editor: `Form > Administration > Form editor`
-
-In the same tab, you choose an existing form learning resource with "Select" or bring in a form learning resource exported as a ZIP file with "Import".
+c) Click the button "Edit learning resource". In the opened learning resource, you create the questions in the form editor: `Form > Administration > Form editor`<br>
+Instead of "Create", you choose an existing form learning resource in the tab "Survey" with "Select" or bring in a form learning resource exported as a ZIP file with "Import".
 
 !!! tip "Tip"
 
@@ -120,17 +119,15 @@ In the same tab, you choose an existing form learning resource with "Select" or 
 
 ## Step 3: Insert the form learning resource into the Survey course element {: #step3}
 
-If you proceeded by first selecting the course element and then creating the learning resource (Step 2, Approach 2), then the form learning resource is already inserted into the course element and this step is omitted.
-
-If you first created the form learning resource in the authoring area (Step 2, Approach 1), then the learning resource still has to be integrated into the Survey course element.
+If you first created the form learning resource in the authoring area (Step 2, Approach 1), you now integrate the learning resource into the Survey course element. With Approach 2 it is already integrated, and you continue with [Step 4](#step4).
 
 - Open the course editor via `Course > Administration > Course editor` and select the course element with your final survey.
 - Select the tab "Survey".
-- Click the button "Select". The window "Choose form" shows in the tab "My forms" the forms of which you are the owner. Forms that others have shared with you are in the tab "Shared with me". Select the desired form.
+- Click the button "Select". The window "Select form" shows in the tab "My forms" the forms of which you are the owner. Forms that others have shared with you are in the tab "Shared with me". Select the desired form. The tabs of the window are described under [Selecting a learning resource](../../manual_user/learningresources/General_Configuration_of_Course_Elements.md#select_learning_resource).
 
 !!! warning "Attention"
 
-    You exchange an included form in the tab "Survey" with the button "Replace". Once a form has been viewed by at least one participant, it can no longer be replaced: The "Replace" button is omitted. If it nevertheless has to be exchanged, create a new course element "Survey" and integrate the desired form there.
+    You exchange an included form in the tab "Survey" with the button "Replace". Once a form has been viewed by at least one participant, it can no longer be replaced: The "Replace" button is omitted. If it nevertheless has to be exchanged, create a new course element "Survey" and integrate the desired form there. Or you delete all previous answers in the course via the 3-point menu of the survey with "Reset" (see [Reset the survey](#reset)), after which the tab "Survey" shows the "Replace" button again.
 
 [To the top of the page ^](#survey)
 
@@ -324,6 +321,7 @@ Resetting **individual** forms is **not** possible in the course element "Survey
 **Mentioned on this page**<br>
 [How do I create my first OpenOlat course? >](../my_first_course/my_first_course.md)<br>
 [How do I create a form learning resource? >](../../manual_how-to/create_a_form/create_a_form.md)<br>
+[Course elements in the Course editor >](../../manual_user/learningresources/General_Configuration_of_Course_Elements.md)<br>
 [Form elements >](../../manual_user/learningresources/Form_Elements/index.md)
 
 **Further reading**<br>

@@ -267,13 +267,13 @@ The usage of a course defines whether the course keeps members of its own or whe
 `Course > Administration > Settings > Tab "Share" > Section "Usage"`<br>
 The "Change" button opens the "Change usage" dialog. A course knows three usages:
 
-- **Standalone**: The course manages its members itself. It does not appear in the "Add course" dialog of an implementation.
+- **Standalone**: The course manages its members itself. It does not appear in the "Select course" dialog of an implementation.
 - **Use in Course Planner**: for courses that you add directly to an implementation. The members come from the implementation; in the course itself you only manage the owners.
-- **Template**: for course templates from which the Course Planner instantiates a course of its own for every implementation (see step 10). A template has no participants.
+- **Template**: for course templates from which the Course Planner instantiates a course of its own for every implementation (see [step 10](#automatic_course_creation)). A template has no participants.
 
-The dialog offers the fourth usage "Embedding" only for learning resources other than courses. The dialog shows the present value under "Current usage" at the top and, below it under "Change usage to", the other usages to choose from.
+The dialog shows the present value under "Current usage" at the top and, below it under "Change usage to", the other usages to choose from.
 
-![In the Change usage dialog of a standalone course, you choose Use in Course Planner so that the course appears in the Add course dialog of an implementation](assets/course_planner_course_share_embedding1_v2_en.png){ class="shadow lightbox" title="Change usage dialog · 2026.10.09" }
+![In the Change usage dialog of a standalone course, you choose Use in Course Planner so that the course appears in the Select course dialog of an implementation](assets/course_planner_course_share_embedding1_v2_en.png){ class="shadow lightbox" title="Change usage dialog · 2026.10.09" }
 
 !!! info "What does the usage «Use in Course Planner» do?"
 
@@ -281,7 +281,7 @@ The dialog offers the fourth usage "Embedding" only for learning resources other
 
 
 **Substep 1, Variant A**<br>
-In the Course Planner, all courses used in an implementation can be viewed and added in the **"Content" tab** of an implementation. (See step 7)
+In the Course Planner, all courses used in an implementation can be viewed and added in the **"Content" tab** of an implementation (see [step 7](#add_content)).
 
 You can select a course directly there and make the settings described above for the usage.
 
@@ -296,7 +296,7 @@ In the course, under `Course > Administration > Settings > Tab "Share"`, select 
 
 The method described for specifying the usage also serves for verification. If a course with the usage "Standalone" is already part of an implementation, its "Share" tab shows a warning message: this usage is not recommended for courses in the Course Planner.
 
-The "Add course" dialog of the implementation, however, shows no message. A course without the usage "Use in Course Planner" does not appear there at all. If a course is missing from the list, check its usage first (see [step 7](#add_course_dialog)).
+In the "Select course" dialog of the implementation, a course without the usage "Use in Course Planner" does not appear at all. If a course is missing from the list, check its usage first (see [step 7](#add_course_dialog)).
 
 You can find more about the Usage section in the user manual under:<br>
 [Course settings - Tab Share >](../../manual_user/learningresources/Course_Settings_Share/index.md#section_usage)
@@ -341,21 +341,21 @@ To add content (courses) to an implementation, select the **"Content" tab** in a
 
     Step 10 describes how a course can be automatically created from a course template on a specific date.
 
-### Which courses the "Add course" dialog shows {: #add_course_dialog}
+### Which courses the "Select course" dialog shows {: #add_course_dialog}
 
-If you are looking for a course in the "Add course" dialog that is not in the list, OpenOlat gives no reason. Three conditions decide which courses the dialog offers:
+If you are looking for a course in the "Select course" dialog, which the "Add course" button opens, and the course is not in the list, OpenOlat gives no reason. Three conditions decide which courses the dialog offers:
 
-1. **Usage:** The dialog only shows courses with the usage "Use in Course Planner" (see [step 6](#embedding)). Courses with the usage "Standalone" or "Template" never appear here. You add a template with the "Add course template" button (see step 10).
+1. **Usage:** The dialog only shows courses with the usage "Use in Course Planner" (see [step 6](#embedding)). Courses with the usage "Standalone" or "Template" never appear here. You add a template with the "Add course template" button (see [step 10](#automatic_course_creation)).
 2. **Organisation:** In addition to your own courses, the dialog shows courses whose administrative access contains the organisation of the product or one of its sub-organisations. Added to these are courses that you manage through a role in the course's organisation, for example as learning resource manager. The access only works downwards: if a course is only shared with a parent organisation of the product, it does not appear. In that case, add the organisation of the product in the course under `Course > Administration > Settings > Tab "Share" > Administrative access`. The field accepts several organisations.
-3. **Tab:** The dialog opens on the "My courses" tab, and this tab only shows courses you own. You find courses of other owners in the "Search form" tab. This tab opens without results: enter a search term, or click "Search" directly. The "Favourites" tab shows the courses you have marked as favourites.
+3. **Tab:** The "Select course" dialog opens on the "My courses" tab, and this tab only shows courses you own. You find courses of other owners in the "All" tab, which shows all courses the dialog offers, or in the "Search" tab. This tab opens without results: enter a search term, or click "Search" directly. How the tabs of the dialog work is described under [Selecting a learning resource](../../manual_user/learningresources/General_Configuration_of_Course_Elements.md#select_learning_resource).
 
-![The dialog opens on the My courses tab with your own courses, you find courses of other owners in the Search form tab](assets/course_planner_courses_add_course_dialog_v1_en.png){ class="shadow lightbox" title="Add course dialog of an implementation · 2026.10.09" }
+![The Select course dialog opens on the My courses tab with your own courses, you find courses of other owners in the All and Search tabs](assets/course_planner_courses_add_course_dialog_v2_en.png){ class="shadow lightbox" title="Select course dialog of an implementation · 2026.12.18" }
 
 !!! tip "Course not in the list?"
 
     - Is the usage of the course set to "Use in Course Planner"?
-    - Are you an owner of the course, or does its administrative access contain the organisation of the product or one of its sub-organisations?
-    - Have you switched to the "Search form" tab for courses of other owners?
+    - Are you an owner of the course, do you manage it through a role in its organisation, or does its administrative access contain the organisation of the product or one of its sub-organisations?
+    - Have you switched to the "All" or "Search" tab for courses of other owners?
 
 [To the top of the page ^](#plan_and_run_courses_with_course_planner)
 
@@ -409,7 +409,7 @@ You download an Excel file containing all booking orders received via the catalo
 
 ## Step 10: Automated course creation {: #automatic_course_creation}
 
-If the course is actually going to take place (e.g., after enough booking orders have been received), only then can a corresponding OpenOlat course be created from a course template. (See step 7)
+If the course is actually going to take place (e.g., after enough booking orders have been received), only then can a corresponding OpenOlat course be created from a course template (see [step 7](#add_content)).
 
 A course template is a course with the usage **Template**:<br>
 `Course > Administration > Settings > Tab "Share" > Section "Usage"`<br>
@@ -443,10 +443,13 @@ You can find more about the automation in the user manual under:<br>
 [Module Course Planner >](../../manual_admin/administration/Modules_Course_Planner.md)<br>
 [Course Planner: Events >](../../manual_user/area_modules/Course_Planner_Events.md)<br>
 [Catalog 2.0 - Offers >](../../manual_user/area_modules/catalog2.0_angebote.md)<br>
+[Implementations: Catalog >](../../manual_user/area_modules/Course_Planner_Implementations/Catalog.md)<br>
 [Course settings - Tab Share >](../../manual_user/learningresources/Course_Settings_Share/index.md)<br>
 [Copy (a course) >](../../manual_user/learningresources/Course_Copy.md)<br>
+[Course elements in the Course editor >](../../manual_user/learningresources/General_Configuration_of_Course_Elements.md)<br>
 [Course Planner: Reports >](../../manual_user/area_modules/Course_Planner_Reports/index.md)<br>
-[Implementations: Reports >](../../manual_user/area_modules/Course_Planner_Implementations/Reports.md)
+[Implementations: Reports >](../../manual_user/area_modules/Course_Planner_Implementations/Reports.md)<br>
+[Implementations: Settings - Automation >](../../manual_user/area_modules/Course_Planner_Implementations/Settings/Automation.md)
 
 **Further reading**<br>
 [Course Planner: Overview >](../../manual_user/area_modules/Course_Planner/index.md)

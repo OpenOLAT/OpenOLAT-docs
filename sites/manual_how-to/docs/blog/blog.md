@@ -53,16 +53,16 @@ e) Assign a suitable title in the tab "Title and description" and save the cours
 
 ## Step 2: Create the blog (learning resource)
 
-a) Switch to the tab "Blog learning content". As long as no blog is selected, the tab offers four options:
+a) Switch to the tab "Blog learning content". As long as no blog is selected, the tab shows "No blog selected yet" with four options:
 
-![As long as no blog is selected, the tab offers the four options Select, Create, Import and Embed via URL](assets/blog_learning_content_v3_en.png){ class="shadow lightbox" title="Tab Blog learning content in the course editor · 2026.11.03" }
+![As long as no blog is selected, the tab offers the four options Select, Create, Import and Embed via URL](assets/blog_learning_content_v4_en.png){ class="shadow lightbox" title="Tab Blog learning content in the course editor · 2026.12.17" }
 
-* **Select**: You connect the course element with a blog that already exists as a learning resource.
+* **Select**: You connect the course element with a blog that already exists as a learning resource. How the dialog "Select blog" works is described under [Selecting a learning resource](../../manual_user/learningresources/General_Configuration_of_Course_Elements.md#select_learning_resource).
 * **Create**: You create a new OpenOlat blog in which you and the authorised people write entries.
 * **Import**: You upload a blog that you have as a file, for example from an export.
 * **Embed via URL**: You embed an external blog via its RSS feed, see [Embed an external blog](#external_blog).
 
-Whether a blog is an OpenOlat blog or an external blog is fixed when it is created and cannot be changed later.
+Whether a blog is an OpenOlat blog or an external blog is fixed when it is created.
 
 In the following, you create a new OpenOlat blog.
 
@@ -154,7 +154,7 @@ You show a blog that appears outside OpenOlat on the internet directly in the co
 
 In the tab "Blog learning content", click "Embed via URL" instead of "Create". In the dialog, enter the address of the RSS feed in the "URL" field. If OpenOlat recognises the blog, the fields "Type" and "Title of learning resource" are filled in afterwards. Click "Embed".
 
-The feed must be reachable via the public internet, because OpenOlat retrieves it from the server. If the "SSRF mitigation" protection is switched on in the system administration under `Administration > Login > Security`, OpenOlat does not retrieve a feed from the local network, for example from a server in the network of your organisation, see [Security](../../manual_admin/administration/Login_Security.md#ssrf).
+The feed must be reachable via the public internet, because OpenOlat retrieves it from the server. If the "SSRF mitigation" protection is switched on in the system administration under `Administration > Login > Security`, OpenOlat does not retrieve a feed from the local network, for example from a server in the network of your organisation, see [Security](../../manual_admin/administration/Login_Security.md#ssrf). For such a feed, contact your system administration.
 
 The course then shows the entries of the external blog. Depending on the settings, they can be rated with stars and commented on. The comments are only visible in the course, not in the external blog.
 
@@ -166,6 +166,7 @@ The course then shows the entries of the external blog. Depending on the setting
 
 **Mentioned on this page**<br>
 [How do I create my first OpenOlat course? >](../my_first_course/my_first_course.md)<br>
+[Course elements in the Course editor >](../../manual_user/learningresources/General_Configuration_of_Course_Elements.md)<br>
 [Security >](../../manual_admin/administration/Login_Security.md)
 
 **Further reading**<br>

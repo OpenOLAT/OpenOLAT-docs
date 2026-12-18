@@ -1,68 +1,70 @@
 # In Five Steps to Your Content Package
 
-The following helps you to create a Content Package in no time before
-embedding it in your course and activating it for your participants.
+With this guide you create CP learning content, embed it in your course and activate the course for participants. CP learning content (CP for content packaging) is learning content made of several HTML pages with its own navigation.
 
-## Step 1: Start course editor and insert CP course element  
+## Step 1: Start course editor and insert CP course element
 
- - Search for your course in "Authoring", section "My courses," and open it.
-![Select the course to open, My courses tab in Authoring](assets/opencourse.gif){ class="shadow lightbox" }
- - Click on **"Course editor"** in the drop-down menu "Administration" in the toolbar.<br>
- - Select position at which your CP course element should be inserted by clicking on it.<br>
- - Select "CP learning content" in the pop-up **"Insert course elements"** in the toolbar.<br>
- - Indicate a short title for your course element in the tab "Title and description" and save your settings.  
+ - In the authoring area, search for the course in the tab "My courses" and open it.
+![Tab "My courses" in Authoring, narrowed down to the desired course with the search, which you open by clicking its title](assets/in_five_steps_to_your_content_package_authoring_my_courses_v1_en.png){ class="shadow lightbox" title="Tab My courses in Authoring · 2026.12.17" }
+ - Click "Course editor" in the menu "Administration": `Course > Administration > Course editor`
+ - In the course menu, select the course element below which the new course element is to appear.
+ - At the top, under "Insert course elements", select the course element "CP learning content".
+ - Enter a title in the tab "Title and description" and save. You can add the other details in this tab later if required.
 
-## Step 2: Creating CP learning content  
+## Step 2: Creating CP learning content
 
- - Click on **"Select, create or import CP learning content"** in the tab "Learning content."
-![Select, create or import CP learning content, Learning content tab of the CP course element](assets/choosecp.gif){ class="shadow lightbox" }
- - Click on "Create" in the top right corner of the dialog that appears.<br>
- - Indicate the title of your CP and click on "Create".  
+ - Click "Create" in the tab "Learning content". To integrate existing CP learning content instead, use "Select", see [Selecting a learning resource](../learningresources/General_Configuration_of_Course_Elements.md#select_learning_resource).
+![Tab Learning content of a new CP course element without CP learning content: Select, Create and Import lead to the CP, on the left in the course menu the new course element](assets/in_five_steps_to_your_content_package_tab_learning_content_v1_en.png){ class="shadow lightbox" title="Tab Learning content of a CP course element in the course editor · 2026.12.17" }
+ - Enter a title for the CP learning content and confirm with "Create".
 
- The CP learning resource is now created and you can edit it via the "Edit" link. Alternatively, you can also access and edit the newly created learning resource directly in the authoring area. 
+The CP learning content is now created as a learning resource. You also find it in the authoring area and can edit it from there.
 
-## Step 3: Edit and save CP  
+## Step 3: Edit and save CP learning content
 
- - Click on "Edit."
+ - Click "Edit learning resource" in the tab "Learning content".
 
-    ![Edit button for the selected CP learning content, CP learning content selection area](assets/editcp.gif){ class="shadow lightbox" }
+    ![The selected CP learning content in the tab Learning content: Edit learning resource opens the CP for editing](assets/in_five_steps_to_your_content_package_edit_v1_en.png){ class="shadow lightbox" title="CP learning content in the tab Learning content of a CP course element · 2026.12.17" }
 
-     Now you are in the learning resource CP. It is opened in a new OpenOlat tab.
+    OpenOlat opens the CP learning content in a tab of its own at the top of the navigation bar, next to the tab of the course.
 
- - Open the **CP-Editor**:
+ - Open the CP editor:
 
-    Go to the menu "Administration" of the CP learning resource and select **"Edit content"**. This way you get to the CP editor. Here you can edit, format and save the content using the HTML editor. You can also upload new pages and files to design your CP. Create a structured hypertext with multiple pages here.   
+    In the menu "Administration" of the CP learning content, select the entry "Edit content": `CP learning content > Administration > Edit content`. In the CP editor, you edit and format the pages in the HTML editor. You add further pages and upload files. This way you build structured learning content with several pages.
 
- - When you have made all the desired changes, select "save" and close the CP-editor. 
+ - When you have made all changes, click "Save".
 
-More information on the available editor features can be found in the **[CP Editor](../learningresources/CP_Editor.md)** chapter.
+In the tab "Learning content" of the course element, "Preview" shows the CP learning content the way participants see it, even before you publish the course. All functions of the CP editor are described on the page [Create CP learning content](../learningresources/CP_Editor.md).
 
 ## Step 4: Publish the course
 
-You must now navigate back to the course, which is still open in another Olat tab. Here you should now configure a few more settings.
+Switch back to the tab of the course. The course editor is still open there.
 
-- Under "Display" you can determine whether the CP's own component menu should be integrated into course navigation.
+- In the tab "Learning content", you use "Show CP navigation within the course menu" to define whether the pages of the CP learning content appear in the course menu.
 
-- Configure the other tabs of the course element if necessary.
-In the tab "Layout" you define the settings for the display of the CP. The setting options are identical to those of a Page.
+- Set up the other tabs of the course element if required. In the tab "Display content", for example, you define how the CP learning content is displayed. The tab offers the same settings as the [tab "Display content" of the course element "HTML page"](../learningresources/Course_Element_HTML_Page.md#layout).
 
-- Then publish the course by clicking on the course title in the breadcrumb bar and publish the course automatically or manually.   
+- Click the title of the course in the breadcrumb navigation. The dialog "Unpublished changes" asks whether you want to publish the changes. "Publish automatically" publishes all changes. Select "Publish manually" to publish only some of the changes or to adjust the share or the course status.
 
-## Step 5: Set up course access   
+## Step 5: Set up course access
 
-The CP is now embedded in your course. 
-To enable learners to view and edit the CP in the course, the course must have the status "Published" and the [Access configuration](../learningresources/Access_configuration.md) should be set up appropriately.
+The CP learning content is now embedded in your course. For participants to see it in the course, the course needs the status "Published" and a suitable [Access configuration](../learningresources/Access_configuration.md). You define both in the wizard that "Publish manually" opens.
 
-To edit the CP further, you can always start again at step 3 or access the learning resource CP directly in the author area via the area "My entries".
+To edit the CP learning content further, start again at step 3. Or open it in the authoring area in the tab "My entries".
 
+!!! tip "Alternative way"
 
-
-!!! tip "Alternative Way"
-    A Content Package can be created just like any other learning resource in the author area and then integrated into the desired course. This procedure is recommended to understand that learning resources are cross-course tools and that integration into the selected course is only one possibility. The same CP can be integrated and used in several OpenOlat courses.
+    Like all other learning resources, you can also create CP learning content in the authoring area and then embed it in the desired course. This way, you also embed the same CP learning content in several courses.
 
 ## Further information {: #further_information}
 
+**Mentioned on this page**<br>
+[Course elements in the Course editor >](../learningresources/General_Configuration_of_Course_Elements.md)<br>
 [Create CP learning content >](../learningresources/CP_Editor.md)<br>
+[Course Element "HTML page" >](../learningresources/Course_Element_HTML_Page.md)<br>
 [Access configuration >](../learningresources/Access_configuration.md)
+
+**Further reading**<br>
+[Course Element "CP learning content" >](../learningresources/Course_Element_CP_Learning_Content.md)<br>
+[Authoring - Overview >](../area_modules/Authoring/index.md)
 
 [To the top of the page ^](#in-five-steps-to-your-content-package)

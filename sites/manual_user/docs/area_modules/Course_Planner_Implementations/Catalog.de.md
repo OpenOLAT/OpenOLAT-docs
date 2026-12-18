@@ -27,29 +27,31 @@ Im Abschnitt "Einstellungen" unter der Übersicht legen Sie fest, ob jede Teilna
 
 ## Formulare für Buchungsaufträge [:octicons-tag-16:{ title="ab Release 21.1 (OO-9724)" }](https://track.frentix.com/issue/OO-9724){:target="_blank"} {: #booking_order_forms}
 
-Braucht eine Durchführung beim Buchen mehr als Name und Rechnungsadresse, etwa Essenswünsche, Vorkenntnisse oder eine Mitgliedernummer, holen Formulare diese Informationen beim Buchen eines Angebots ein. Pro Angebot legen Sie fest, welche Formulare zum Einsatz kommen und in welcher Reihenfolge. So kann ein Angebot für Berufstätige andere Fragen stellen als ein Angebot derselben Durchführung für Studierende. Die Antworten liegen danach an drei Orten: beim Formular in der Durchführung, beim Buchungsauftrag und bei der Mitgliedschaft der Person.
+Braucht eine Durchführung beim Buchen mehr als Name und Rechnungsadresse, etwa Essenswünsche, Vorkenntnisse oder eine Mitgliedernummer, holen Formulare diese Informationen beim Buchen eines Angebots ein. Pro Angebot legen Sie fest, welche Formulare zum Einsatz kommen und in welcher Reihenfolge. So kann ein Angebot für Berufstätige andere Fragen stellen als ein Angebot derselben Durchführung für Studierende. Die Antworten liegen danach an drei Orten: beim Formular in der Durchführung, beim [Buchungsauftrag](#tab_catalog_booking_orders) und bei der Mitgliedschaft der Person, siehe [Antworten ansehen und exportieren](#booking_order_forms_answers).
 
-Als Formular dient eine [Formular-Lernressource](../../learningresources/Form/index.de.md). Den Abschnitt gibt es nur bei Durchführungen im Course Planner, nicht bei Angeboten eines Kurses oder einer anderen Lernressource. Angebote der Angebotsart PayPal Checkout verwenden keine Formulare. Formulare hinzufügen, verwenden und entfernen können alle, die die Durchführung bearbeiten dürfen; die Rollen nennt die [Rechte-Matrix](../Course_Planner/index.de.md#rights_matrix).
+Ein Formular kommt in zwei Stufen zum Einsatz. Zuerst fügen Sie es der Durchführung hinzu, danach schalten Sie es im einzelnen Angebot ein. Beim Buchen verlangt wird es erst in diesem zweiten Schritt.
 
-Ein Formular kommt in zwei Stufen zum Einsatz. Zuerst fügen Sie es der Durchführung hinzu, danach schalten Sie es im einzelnen Angebot ein. Ein hinzugefügtes Formular allein wird beim Buchen noch nicht verlangt.
+Als Formular dient eine [Formular-Lernressource](../../learningresources/Form/index.de.md). Den Abschnitt gibt es nur bei Durchführungen im Course Planner. Formulare richten Sie in allen Angebotsarten ausser PayPal Checkout ein. Formulare hinzufügen, verwenden und entfernen können alle, die die Durchführung bearbeiten dürfen; die Rollen nennt die [Rechte-Matrix](../Course_Planner/index.de.md#rights_matrix).
 
 ### Formular hinzufügen {: #booking_order_forms_add}
 
 Den Abschnitt "Formulare für Buchungsaufträge" finden Sie unterhalb der Angebote:<br>
-`Course Planner > Durchführungen > "Ihre Durchführung" > Tab Katalog > Angebote > Button "Formular hinzufügen"`
+`Course Planner > Durchführungen > "Ihre Durchführung" > Tab Katalog > Formulare für Buchungsaufträge > Formular hinzufügen`
 
-Zur Auswahl stehen Formular-Lernressourcen mit dem Verwendungszweck "Einbindung", auf die Sie im Autorenbereich zugreifen können. Der Dialog öffnet mit Ihren "Favoriten"; alle anderen Formulare finden Sie unter "Meine Einträge" oder "Suche". Das gewählte Formular steht danach allen Angeboten der Durchführung zur Verfügung, verwendet wird es noch in keinem.
+Der Dialog "Formular auswählen" öffnet in der Ansicht "Meine Formulare"; weitere Formulare finden Sie unter "Alle", "Für mich freigegeben" und "Suchen", siehe [Lernressource auswählen](../../learningresources/General_Configuration_of_Course_Elements.de.md#select_learning_resource). Klicken Sie auf die Zeile des Formulars und dann auf "Auswählen". [:octicons-tag-16:{ title="ab Release 21.2.0 (OO-7574)" }](https://track.frentix.com/issue/OO-7574){:target="_blank"} Zur Auswahl stehen Formular-Lernressourcen jedes [Verwendungszwecks](../../learningresources/Course_Settings_Share/index.de.md#section_usage). Fehlt dem gewählten Formular der Status "Veröffentlicht" oder der Verwendungszweck "Einbindung", empfiehlt ein Tipp im Dialog diese Einstellungen; mit "Auswählen" übernehmen Sie das Formular trotzdem. [:octicons-tag-16:{ title="ab Release 21.2.1 (OO-10202)" }](https://track.frentix.com/issue/OO-10202){:target="_blank"}
+
+Das gewählte Formular steht danach allen Angeboten der Durchführung zur Verfügung.
 
 ![Die Formulare mit Schrittname, Position je Angebot und den Zählern je Status, dazu Daten exportieren und Formular hinzufügen](../assets/course_planner_implementations_tab_catalog_forms_v1_de.png){ class="shadow lightbox" title="Abschnitt Formulare für Buchungsaufträge im Tab Katalog · 2026.09.28" }
 
 Die Tabelle führt je Formular:
 
 - **Titel** und "Kennzeichen" der Formular-Lernressource.
-- **Schrittname**: die Beschriftung, unter der das Formular beim Buchen als Schritt erscheint. Beim Hinzufügen übernimmt OpenOlat den Titel des Formulars. Ein Klick auf den Schrittnamen öffnet "Schrittname bearbeiten"; das Feld darf nicht leer bleiben.
-- **Angebot**: je Angebot der Durchführung eine Spalte, beschriftet mit der internen Bezeichnung des Angebots oder, wenn keine gesetzt ist, mit der Angebotsart. Verwendet das Angebot das Formular, steht dort seine Position.
-- **#Offen, #Abgeschlossen, #Storniert**: die Anzahl der Formulare je Status. "Offen" ist ein Formular, das zu einem Buchungsauftrag gehört, aber noch nicht ausgefüllt ist. "Abgeschlossen" ist ein ausgefülltes Formular. "Storniert" wird ein Formular, wenn sein Buchungsauftrag storniert wird.
+- **Schrittname**: die Beschriftung, unter der das Formular beim Buchen als Schritt erscheint. Beim Hinzufügen übernimmt OpenOlat den Titel des Formulars. Ein Klick auf den Schrittnamen öffnet "Schrittname bearbeiten"; das Feld verlangt einen Text.
+- **Angebot**: je Angebot der Durchführung eine Spalte, beschriftet mit der internen Bezeichnung des Angebots oder ersatzweise mit der Angebotsart. Verwendet das Angebot das Formular, steht dort seine Position.
+- **#Offen, #Abgeschlossen, #Storniert**: die Anzahl der Formulare je Status. "Offen" ist ein Formular, das zu einem Buchungsauftrag gehört und auf das Ausfüllen wartet. "Abgeschlossen" ist ein ausgefülltes Formular. "Storniert" wird ein Formular, wenn sein Buchungsauftrag storniert wird.
 
-Die Ansichten "Verwendet" und "Nicht verwendet" grenzen die Liste auf Formulare ein, die mindestens ein Angebot verwendet oder keines. Unter den 3 Punkten am Zeilenende öffnet "Formular öffnen" die Formular-Lernressource, "Formular entfernen" nimmt das Formular aus der Durchführung.
+Die Ansicht "Verwendet" zeigt die Formulare, die mindestens ein Angebot verwendet, die Ansicht "Nicht verwendet" die übrigen. Unter den 3 Punkten am Zeilenende öffnet "Formular öffnen" die Formular-Lernressource, "Formular entfernen" nimmt das Formular aus der Durchführung, siehe [Formular deaktivieren oder entfernen](#booking_order_forms_remove).
 
 ### Formular im Angebot verwenden {: #booking_order_forms_offer}
 
@@ -135,13 +137,16 @@ Hat ein Buchungsauftrag eine Rechnungsadresse mit erfasster Debitorennummer, zei
 [Katalog 2.0 - Sortierung/Reihenfolge >](../catalog2.0_sort_offers.de.md)<br>
 [Formulare - Übersicht >](../../learningresources/Form/index.de.md)<br>
 [Course Planner: Übersicht >](../Course_Planner/index.de.md)<br>
+[Kursbausteine im Kurseditor >](../../learningresources/General_Configuration_of_Course_Elements.de.md)<br>
+[Kurseinstellungen - Tab Freigabe >](../../learningresources/Course_Settings_Share/index.de.md)<br>
 [Durchführungen: Mitglieder >](Members.de.md)<br>
+[Modul Organisationen (Administrationshandbuch) >](../../../manual_admin/administration/Modules_Organisations.de.md)<br>
 [Angebotsarten >](../../learningresources/Offer_Types.de.md)<br>
 [Reports: Buchungsaufträge >](../Reports_BookingOrders.de.md)<br>
-[Modul Organisationen (Administrationshandbuch) >](../../../manual_admin/administration/Modules_Organisations.de.md)<br>
 [Customizing: Benutzer:innen-Attribute (Administrationshandbuch) >](../../../manual_admin/administration/Customizing_User_Properties.de.md)
 
 **Weiterführend**<br>
-[Course Planner: Durchführungen >](index.de.md)
+[Course Planner: Durchführungen >](index.de.md)<br>
+[Der Formulareditor >](../../learningresources/Form_Editor/index.de.md)
 
 [Zum Seitenanfang ^](#tab_catalog)

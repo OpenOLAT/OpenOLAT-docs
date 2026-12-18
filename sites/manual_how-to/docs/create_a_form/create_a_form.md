@@ -129,9 +129,9 @@ To edit, click on the title and then open `Form > Administration > Form editor`.
 
 <h3>c) Course editor > course element > tab for learning content (e.g. tab "Survey") > buttons "Select", "Create" and "Import" </h3>
 
-If you have inserted a course element in the course editor (e.g. the course element "Survey"), then a learning resource must be inserted there under the tab "Survey". With "Select" you choose an existing form learning resource, with "Import" you import one. If no form learning resource is prepared, you create a new one directly here with "Create".
+If you have inserted a course element in the course editor (e.g. the course element "Survey"), then a learning resource must be inserted there under the tab "Survey". In the course element "Form", this tab is called "Form". As long as no learning resource is selected, the tab shows "No survey selected yet". With "Select" you choose an existing form learning resource in the dialog "Select form", see [Selecting a learning resource](../../manual_user/learningresources/General_Configuration_of_Course_Elements.md#select_learning_resource). With "Import" you add a form learning resource that was exported as a ZIP file. If no form learning resource is prepared, you create a new one directly here with "Create".
 
-![Tab Survey without a selected form, with the buttons Select, Create and Import](assets/course_editor_survey_without_form_v2_en.png){ class="shadow lightbox" title="Course element Survey without form · 2026.11.10" } 
+![Without a selected form, the Survey tab offers the three ways Select, Create and Import](assets/course_editor_survey_without_form_v3_en.png){ class="shadow lightbox" title="Course element Survey without form · 2026.12.17" } 
 
 <br>
 
@@ -391,6 +391,7 @@ Characteristics:
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Course elements in the Course editor >](../../manual_user/learningresources/General_Configuration_of_Course_Elements.md)<br>
 [The form element rubric >](../../manual_user/learningresources/Form_Element_Rubric.md)<br>
 [Form elements >](../../manual_user/learningresources/Form_Elements/index.md)
 

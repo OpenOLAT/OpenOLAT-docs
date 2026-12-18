@@ -27,29 +27,31 @@ In the "Settings" section below the overview, you define whether every participa
 
 ## Booking order forms [:octicons-tag-16:{ title="from Release 21.1 (OO-9724)" }](https://track.frentix.com/issue/OO-9724){:target="_blank"} {: #booking_order_forms}
 
-If an implementation needs more than a name and a billing address at booking, for example dietary requirements, prior knowledge or a membership number, forms collect the information needed when booking an offer. For each offer, you define which forms are used and in what order. An offer for working professionals can thus ask different questions than an offer of the same implementation for students. The answers are then available in three places: with the form in the implementation, with the booking order and with the membership of the person.
+If an implementation needs more than a name and a billing address at booking, for example dietary requirements, prior knowledge or a membership number, forms collect the information needed when booking an offer. For each offer, you define which forms are used and in what order. An offer for working professionals can thus ask different questions than an offer of the same implementation for students. The answers are then available in three places: with the form in the implementation, with the [booking order](#tab_catalog_booking_orders) and with the membership of the person, see [View and export answers](#booking_order_forms_answers).
 
-A [form learning resource](../../learningresources/Form/index.md) serves as the form. The section only exists for implementations in the Course Planner, not for offers of a course or another learning resource. Offers of the offer type PayPal Checkout do not use forms. Everyone who may edit the implementation can add, use and remove forms; the roles are listed in the [rights matrix](../Course_Planner/index.md#rights_matrix).
+A form is used in two stages. First you add it to the implementation, then you switch it on in the individual offer. Booking requires the form only after this second step.
 
-A form is used in two stages. First you add it to the implementation, then you switch it on in the individual offer. A form that has only been added is not yet required at booking.
+A [form learning resource](../../learningresources/Form/index.md) serves as the form. The section only exists for implementations in the Course Planner. You set up forms in all offer types except PayPal Checkout. Everyone who may edit the implementation can add, use and remove forms; the roles are listed in the [rights matrix](../Course_Planner/index.md#rights_matrix).
 
 ### Add form {: #booking_order_forms_add}
 
 You will find the section "Booking order forms" below the offers:<br>
-`Course Planner > Implementations > "your implementation" > Tab Catalog > Offers > Button "Add form"`
+`Course Planner > Implementations > "your implementation" > Tab Catalog > Booking order forms > Add form`
 
-You can choose form learning resources with the usage "Embedding" that you can access in the authoring area. The dialog opens with your "Favourites"; you find all other forms under "My entries" or "Search form". The chosen form is then available to all offers of the implementation, but no offer uses it yet.
+The dialog "Select form" opens in the view "My forms"; you find further forms under "All", "Shared with me" and "Search", see [Selecting a learning resource](../../learningresources/General_Configuration_of_Course_Elements.md#select_learning_resource). Click the row of the form and then "Select". [:octicons-tag-16:{ title="from Release 21.2.0 (OO-7574)" }](https://track.frentix.com/issue/OO-7574){:target="_blank"} You can choose form learning resources of any [usage](../../learningresources/Course_Settings_Share/index.md#section_usage). If the selected form lacks the status "Published" or the usage "Embedding", a tip in the dialog recommends these settings; with "Select" you take over the form anyway. [:octicons-tag-16:{ title="from Release 21.2.1 (OO-10202)" }](https://track.frentix.com/issue/OO-10202){:target="_blank"}
+
+The chosen form is then available to all offers of the implementation.
 
 ![The forms with step name, position per offer and the counters per status, plus Export data and Add form](../assets/course_planner_implementations_tab_catalog_forms_v1_en.png){ class="shadow lightbox" title="Booking order forms section in the Catalog tab · 2026.09.28" }
 
 The table lists for each form:
 
 - **Title** and "Reference" of the form learning resource.
-- **Step name**: the label under which the form appears as a step when booking. When the form is added, OpenOlat takes over the title of the form. A click on the step name opens "Edit step name"; the field must not be left empty.
-- **Offer**: one column for each offer of the implementation, labelled with the internal label of the offer or, if none is set, with its offer type. If the offer uses the form, the column shows its position.
-- **#Open, #Completed, #Cancelled**: the number of forms per status. "Open" is a form that belongs to a booking order but has not been filled in yet. "Completed" is a filled-in form. A form becomes "Cancelled" when its booking order is cancelled.
+- **Step name**: the label under which the form appears as a step when booking. When the form is added, OpenOlat takes over the title of the form. A click on the step name opens "Edit step name"; the field requires a text.
+- **Offer**: one column for each offer of the implementation, labelled with the internal label of the offer or alternatively with its offer type. If the offer uses the form, the column shows its position.
+- **#Open, #Completed, #Cancelled**: the number of forms per status. "Open" is a form that belongs to a booking order and is waiting to be filled in. "Completed" is a filled-in form. A form becomes "Cancelled" when its booking order is cancelled.
 
-The views "Used" and "Not used" narrow the list down to forms that at least one offer uses or that no offer uses. Under the 3 dots at the end of the row, "Open form" opens the form learning resource and "Remove form" takes the form out of the implementation.
+The view "Used" shows the forms that at least one offer uses, the view "Not used" the others. Under the 3 dots at the end of the row, "Open form" opens the form learning resource and "Remove form" takes the form out of the implementation, see [Disable or remove a form](#booking_order_forms_remove).
 
 ### Use a form in an offer {: #booking_order_forms_offer}
 
@@ -135,13 +137,16 @@ If a booking order has a billing address with a recorded customer number, its de
 [Catalog 2.0 - Sorting/order >](../catalog2.0_sort_offers.md)<br>
 [Forms - Overview >](../../learningresources/Form/index.md)<br>
 [Course Planner: Overview >](../Course_Planner/index.md)<br>
+[Course elements in the Course editor >](../../learningresources/General_Configuration_of_Course_Elements.md)<br>
+[Course settings - Tab Share >](../../learningresources/Course_Settings_Share/index.md)<br>
 [Implementations: Members >](Members.md)<br>
+[Module Organisations (Administration manual) >](../../../manual_admin/administration/Modules_Organisations.md)<br>
 [Offer types >](../../learningresources/Offer_Types.md)<br>
 [Reports: Booking orders >](../Reports_BookingOrders.md)<br>
-[Module Organisations (Administration manual) >](../../../manual_admin/administration/Modules_Organisations.md)<br>
 [Customizing: User Properties (Administration manual) >](../../../manual_admin/administration/Customizing_User_Properties.md)
 
 **Further reading**<br>
-[Course Planner: Implementations >](index.md)
+[Course Planner: Implementations >](index.md)<br>
+[The form editor >](../../learningresources/Form_Editor/index.md)
 
 [To the top of the page ^](#tab_catalog)

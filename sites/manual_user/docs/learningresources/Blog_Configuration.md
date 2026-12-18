@@ -71,7 +71,7 @@ If you switch the switch off again, confirm this in the dialog "Disable advanced
 
 ### Create items {: #create_entries}
 
-You define who creates entries in the blog with the checkboxes "Coaches" and "Participant". For a new course element both are switched on. Owners of the course and moderators always create entries.
+You define who creates entries in the blog with the checkboxes "Coaches" and "Participants". For a new course element both are switched on. Owners of the course and moderators always create entries.
 
 "Create items" appears as soon as a blog with its own entries is assigned to the course element. The entries of an external blog are created outside of OpenOlat. "Moderator" is available from the start.
 

@@ -268,13 +268,13 @@ Der Verwendungszweck eines Kurses legt fest, ob der Kurs eigene Mitglieder führ
 `Kurs > Administration > Einstellungen > Tab "Freigabe" > Abschnitt "Verwendung"`<br>
 Mit dem Button "Ändern" öffnet sich der Dialog "Verwendungszweck ändern". Ein Kurs kennt drei Verwendungszwecke:
 
-- **Eigenständig**: Der Kurs führt seine Mitglieder selbst. Im Dialog "Kurs hinzufügen" einer Durchführung erscheint er nicht.
+- **Eigenständig**: Der Kurs führt seine Mitglieder selbst. Im Dialog "Kurs auswählen" einer Durchführung erscheint er nicht.
 - **Verwendung im Course Planner**: für Kurse, die Sie direkt in eine Durchführung einbinden. Die Mitglieder kommen aus der Durchführung, im Kurs selbst verwalten Sie nur noch die Besitzer:innen.
-- **Template**: für Kurstemplates, aus denen der Course Planner für jede Durchführung einen eigenen Kurs instanziiert (siehe Schritt 10). Ein Template hat keine Teilnehmenden.
+- **Template**: für Kurstemplates, aus denen der Course Planner für jede Durchführung einen eigenen Kurs instanziiert (siehe [Schritt 10](#automatic_course_creation)). Ein Template hat keine Teilnehmenden.
 
-Den vierten Verwendungszweck "Einbindung" bietet der Dialog nur anderen Lernressourcen als Kursen an. Der Dialog zeigt oben unter "Aktueller Verwendungszweck" den heutigen Wert und darunter unter "Verwendungszweck ändern in" die übrigen Verwendungszwecke zur Auswahl.
+Der Dialog zeigt oben unter "Aktueller Verwendungszweck" den heutigen Wert und darunter unter "Verwendungszweck ändern in" die übrigen Verwendungszwecke zur Auswahl.
 
-![Im Dialog Verwendungszweck ändern eines eigenständigen Kurses wählen Sie Verwendung im Course Planner, damit der Kurs im Dialog Kurs hinzufügen einer Durchführung erscheint](assets/course_planner_course_share_embedding1_v2_de.png){ class="shadow lightbox" title="Dialog Verwendungszweck ändern · 2026.10.09" }
+![Im Dialog Verwendungszweck ändern eines eigenständigen Kurses wählen Sie Verwendung im Course Planner, damit der Kurs im Dialog Kurs auswählen einer Durchführung erscheint](assets/course_planner_course_share_embedding1_v2_de.png){ class="shadow lightbox" title="Dialog Verwendungszweck ändern · 2026.10.09" }
 
 !!! info "Was bewirkt der Verwendungszweck «Verwendung im Course Planner»?"
 
@@ -282,7 +282,7 @@ Den vierten Verwendungszweck "Einbindung" bietet der Dialog nur anderen Lernress
 
 
 **Teilschritt 1, Variante A**<br>
-Im Course Planner sind alle in einer Durchführung verwendeten Kurse im **Tab "Kursinhalt"** einer Durchführung ersichtlich und können dort hinzugefügt werden. (Siehe Schritt 7)
+Im Course Planner sind alle in einer Durchführung verwendeten Kurse im **Tab "Kursinhalt"** einer Durchführung ersichtlich und können dort hinzugefügt werden (siehe [Schritt 7](#add_content)).
 
 Sie können dort einen Kurs direkt anwählen und die vorstehend beschriebene Einstellung zum Verwendungszweck vornehmen.
 
@@ -297,7 +297,7 @@ Wählen Sie im Kurs unter `Kurs > Administration > Einstellungen > Tab "Freigabe
 
 Der beschriebene Weg zur Angabe des Verwendungszwecks dient auch zur Kontrolle. Steckt ein Kurs mit dem Verwendungszweck "Eigenständig" bereits in einer Durchführung, zeigt sein Tab "Freigabe" eine Warnmeldung: Dieser Verwendungszweck wird für Kurse im Course Planner nicht empfohlen.
 
-Im Dialog "Kurs hinzufügen" der Durchführung gibt es dagegen keine Meldung. Ein Kurs ohne den Verwendungszweck "Verwendung im Course Planner" erscheint dort gar nicht. Fehlt ein Kurs in der Liste, prüfen Sie deshalb zuerst seinen Verwendungszweck (siehe [Schritt 7](#add_course_dialog)).
+Im Dialog "Kurs auswählen" der Durchführung erscheint ein Kurs ohne den Verwendungszweck "Verwendung im Course Planner" gar nicht. Fehlt ein Kurs in der Liste, prüfen Sie deshalb zuerst seinen Verwendungszweck (siehe [Schritt 7](#add_course_dialog)).
 
 Mehr zum Abschnitt Verwendung finden Sie im Benutzerhandbuch unter:<br>
 [Kurseinstellungen - Tab Freigabe >](../../manual_user/learningresources/Course_Settings_Share/index.de.md#section_usage)
@@ -342,21 +342,21 @@ Um einer Durchführung Inhalt (Kurse) hinzuzufügen, wählen Sie in einer Durchf
 
     Wie ein Kurs von einem Kurstemplate ausgehend automatisch zu einem bestimmten Termin erstellt werden kann, ist in Schritt 10 beschrieben.
 
-### Welche Kurse der Dialog "Kurs hinzufügen" zeigt {: #add_course_dialog}
+### Welche Kurse der Dialog "Kurs auswählen" zeigt {: #add_course_dialog}
 
-Suchen Sie im Dialog "Kurs hinzufügen" einen Kurs, der nicht in der Liste steht, nennt OpenOlat keinen Grund. Drei Bedingungen entscheiden, welche Kurse der Dialog anbietet:
+Suchen Sie im Dialog "Kurs auswählen", den der Button "Kurs hinzufügen" öffnet, einen Kurs, der nicht in der Liste steht, nennt OpenOlat keinen Grund. Drei Bedingungen entscheiden, welche Kurse der Dialog anbietet:
 
-1. **Verwendungszweck:** Der Dialog zeigt nur Kurse mit dem Verwendungszweck "Verwendung im Course Planner" (siehe [Schritt 6](#embedding)). Kurse mit dem Verwendungszweck "Eigenständig" oder "Template" erscheinen hier nie. Ein Template fügen Sie mit dem Button "Kurstemplate hinzufügen" hinzu (siehe Schritt 10).
+1. **Verwendungszweck:** Der Dialog zeigt nur Kurse mit dem Verwendungszweck "Verwendung im Course Planner" (siehe [Schritt 6](#embedding)). Kurse mit dem Verwendungszweck "Eigenständig" oder "Template" erscheinen hier nie. Ein Template fügen Sie mit dem Button "Kurstemplate hinzufügen" hinzu (siehe [Schritt 10](#automatic_course_creation)).
 2. **Organisation:** Neben Ihren eigenen Kursen zeigt der Dialog Kurse, deren Administrative Freigabe die Organisation des Produkts oder eine ihrer Unterorganisationen enthält. Dazu kommen Kurse, die Sie über eine Rolle in der Organisation des Kurses verwalten, etwa als Lernressourcenverwalter:in. Die Freigabe wirkt nur nach unten: Ist ein Kurs nur für eine übergeordnete Organisation des Produkts freigegeben, erscheint er nicht. Ergänzen Sie dann im Kurs die Organisation des Produkts unter `Kurs > Administration > Einstellungen > Tab "Freigabe" > Administrative Freigabe`. Das Feld nimmt mehrere Organisationen auf.
-3. **Tab:** Der Dialog öffnet auf dem Tab "Meine Kurse", und dieser zeigt nur Kurse, deren Besitzer:in Sie sind. Kurse anderer Besitzer:innen finden Sie im Tab "Suche". Dieser Tab öffnet ohne Treffer: Geben Sie einen Suchbegriff ein, oder klicken Sie direkt auf "Suchen". Der Tab "Favoriten" zeigt die Kurse, die Sie als Favorit markiert haben.
+3. **Tab:** Der Dialog "Kurs auswählen" öffnet auf dem Tab "Meine Kurse", und dieser zeigt nur Kurse, deren Besitzer:in Sie sind. Kurse anderer Besitzer:innen finden Sie im Tab "Alle", der alle Kurse zeigt, die der Dialog anbietet, oder im Tab "Suchen". Dieser Tab öffnet ohne Treffer: Geben Sie einen Suchbegriff ein, oder klicken Sie direkt auf "Suchen". Wie die Tabs des Dialogs funktionieren, steht unter [Lernressource auswählen](../../manual_user/learningresources/General_Configuration_of_Course_Elements.de.md#select_learning_resource).
 
-![Der Dialog öffnet auf dem Tab Meine Kurse mit Ihren eigenen Kursen, Kurse anderer Besitzer:innen finden Sie im Tab Suche](assets/course_planner_courses_add_course_dialog_v1_de.png){ class="shadow lightbox" title="Dialog Kurs hinzufügen einer Durchführung · 2026.10.09" }
+![Der Dialog Kurs auswählen öffnet auf dem Tab Meine Kurse mit Ihren eigenen Kursen, Kurse anderer Besitzer:innen finden Sie in den Tabs Alle und Suchen](assets/course_planner_courses_add_course_dialog_v2_de.png){ class="shadow lightbox" title="Dialog Kurs auswählen einer Durchführung · 2026.12.18" }
 
 !!! tip "Kurs nicht in der Liste?"
 
     - Steht der Verwendungszweck des Kurses auf "Verwendung im Course Planner"?
-    - Sind Sie Besitzer:in des Kurses, oder enthält seine Administrative Freigabe die Organisation des Produkts oder eine ihrer Unterorganisationen?
-    - Haben Sie für Kurse anderer Besitzer:innen in den Tab "Suche" gewechselt?
+    - Sind Sie Besitzer:in des Kurses, verwalten Sie ihn über eine Rolle in seiner Organisation, oder enthält seine Administrative Freigabe die Organisation des Produkts oder eine ihrer Unterorganisationen?
+    - Haben Sie für Kurse anderer Besitzer:innen in den Tab "Alle" oder "Suchen" gewechselt?
 
 [Zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
 
@@ -410,7 +410,7 @@ Eine Excel-Datei mit allen Buchungsaufträgen, die über den Katalog eingegangen
 
 ## Schritt 10: Automatisierte Kurserstellung {: #automatic_course_creation}
 
-Wenn der Kurs tatsächlich stattfinden wird (z.B. nachdem genügend Buchungsaufträge eingegangen sind), kann auch erst dann ein dazugehöriger OpenOlat-Kurs aus einem Kurstemplate erstellt werden. (Siehe Schritt 7)
+Wenn der Kurs tatsächlich stattfinden wird (z.B. nachdem genügend Buchungsaufträge eingegangen sind), kann auch erst dann ein dazugehöriger OpenOlat-Kurs aus einem Kurstemplate erstellt werden (siehe [Schritt 7](#add_content)).
 
 Ein Kurstemplate ist ein Kurs mit dem Verwendungszweck **Template**:<br>
 `Kurs > Administration > Einstellungen > Tab "Freigabe" > Abschnitt "Verwendung"`<br>
@@ -444,10 +444,13 @@ Mehr zur Automatisierung finden Sie im Benutzerhandbuch unter:<br>
 [Modul Course Planner >](../../manual_admin/administration/Modules_Course_Planner.de.md)<br>
 [Course Planner: Termine >](../../manual_user/area_modules/Course_Planner_Events.de.md)<br>
 [Katalog 2.0 - Angebote >](../../manual_user/area_modules/catalog2.0_angebote.de.md)<br>
+[Durchführungen: Katalog >](../../manual_user/area_modules/Course_Planner_Implementations/Catalog.de.md)<br>
 [Kurseinstellungen - Tab Freigabe >](../../manual_user/learningresources/Course_Settings_Share/index.de.md)<br>
 [Kopieren (eines Kurses) >](../../manual_user/learningresources/Course_Copy.de.md)<br>
+[Kursbausteine im Kurseditor >](../../manual_user/learningresources/General_Configuration_of_Course_Elements.de.md)<br>
 [Course Planner: Reports >](../../manual_user/area_modules/Course_Planner_Reports/index.de.md)<br>
-[Durchführungen: Reports >](../../manual_user/area_modules/Course_Planner_Implementations/Reports.de.md)
+[Durchführungen: Reports >](../../manual_user/area_modules/Course_Planner_Implementations/Reports.de.md)<br>
+[Durchführungen: Einstellungen - Automatisierung >](../../manual_user/area_modules/Course_Planner_Implementations/Settings/Automation.de.md)
 
 **Weiterführend**<br>
 [Course Planner: Übersicht >](../../manual_user/area_modules/Course_Planner/index.de.md)

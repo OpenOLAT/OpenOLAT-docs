@@ -100,14 +100,13 @@ Bereiten Sie zunächst das Formular (genauer: die Formular-Lernressource) mit de
 
 #### Vorgehensweise 1: Lernressource -> Kursbaustein
 a) Erstellung der Formular-Lernressource im Autorenbereich<br>
-b) Einfügen der Lernressource in den Kursbaustein
+b) Einfügen der Lernressource in den Kursbaustein (siehe [Schritt 3](#step3))
 
 #### Vorgehensweise 2: Kursbaustein -> Lernressource
 a) Wählen Sie im Kurseditor den Kursbaustein und dort den Tab "Umfrage".<br>
 b) Klicken Sie auf den Button "Erstellen" und geben Sie einen Titel ein. Die neue Formular-Lernressource ist danach in den Kursbaustein eingebunden und erscheint auch im Autorenbereich.<br>
-c) Klicken Sie auf den Button "Lernressource bearbeiten". In der geöffneten Lernressource erstellen Sie die Fragen im Formulareditor: `Formular > Administration > Formulareditor`
-
-Im selben Tab wählen Sie mit "Auswählen" eine vorhandene Formular-Lernressource oder bringen mit "Import" eine als ZIP-Datei exportierte Formular-Lernressource ein.
+c) Klicken Sie auf den Button "Lernressource bearbeiten". In der geöffneten Lernressource erstellen Sie die Fragen im Formulareditor: `Formular > Administration > Formulareditor`<br>
+Statt mit "Erstellen" wählen Sie im Tab "Umfrage" mit "Auswählen" eine vorhandene Formular-Lernressource oder bringen mit "Import" eine als ZIP-Datei exportierte Formular-Lernressource ein.
 
 !!! tip "Tipp"
 
@@ -119,17 +118,15 @@ Im selben Tab wählen Sie mit "Auswählen" eine vorhandene Formular-Lernressourc
 
 ## Schritt 3: Formular-Lernressource in den Umfrage-Kursbaustein einfügen {: #step3}
 
-Wenn Sie so vorgegangen sind, dass Sie zuerst den Kursbaustein gewählt und dann die Lernressource erstellt haben (Schritt 2, Vorgehensweise 2), dann ist die Formular-Lernressource bereits in den Kursbaustein eingefügt und dieser Schritt entfällt.
-
-Haben Sie zunächst die Formular-Lernressource im Autorenbereich erstellt (Schritt 2, Vorgehensweise 1), dann muss die Lernressource noch in den Umfrage-Kursbaustein eingebunden werden.
+Haben Sie zunächst die Formular-Lernressource im Autorenbereich erstellt (Schritt 2, Vorgehensweise 1), dann binden Sie die Lernressource jetzt in den Umfrage-Kursbaustein ein. Nach Vorgehensweise 2 ist sie bereits eingebunden, und Sie fahren mit [Schritt 4](#step4) fort.
 
 - Öffnen Sie den Kurseditor unter `Kurs > Administration > Kurseditor` und wählen Sie den Kursbaustein mit Ihrer Abschlussumfrage.
 - Wählen Sie den Tab "Umfrage".
-- Klicken Sie auf den Button "Auswählen". Das Fenster "Formular auswählen" zeigt im Tab "Meine Formulare" die Formulare, bei denen Sie Besitzer:in sind. Formulare, die andere für Sie freigegeben haben, finden Sie im Tab "Für mich freigegeben". Wählen Sie das gewünschte Formular aus.
+- Klicken Sie auf den Button "Auswählen". Das Fenster "Formular auswählen" zeigt im Tab "Meine Formulare" die Formulare, bei denen Sie Besitzer:in sind. Formulare, die andere für Sie freigegeben haben, finden Sie im Tab "Für mich freigegeben". Wählen Sie das gewünschte Formular aus. Die Tabs des Fensters beschreibt [Lernressource auswählen](../../manual_user/learningresources/General_Configuration_of_Course_Elements.de.md#select_learning_resource).
 
 !!! warning "Achtung"
 
-    Ein eingebundenes Formular tauschen Sie im Tab "Umfrage" mit dem Button "Ersetzen" aus. Sobald ein Formular von mindestens einer teilnehmenden Person angesehen wurde, kann es nicht mehr ersetzt werden: Der Button "Ersetzen" entfällt. Muss es dennoch ausgetauscht werden, legen Sie einen neuen Kursbaustein "Umfrage" an und binden Sie dort das gewünschte Formular ein.
+    Ein eingebundenes Formular tauschen Sie im Tab "Umfrage" mit dem Button "Ersetzen" aus. Sobald ein Formular von mindestens einer teilnehmenden Person angesehen wurde, kann es nicht mehr ersetzt werden: Der Button "Ersetzen" entfällt. Muss es dennoch ausgetauscht werden, legen Sie einen neuen Kursbaustein "Umfrage" an und binden Sie dort das gewünschte Formular ein. Oder Sie löschen im Kurs über das 3-Punkte-Menü der Umfrage mit "Zurücksetzen" alle bisherigen Antworten (siehe [Umfrage zurücksetzen](#reset)), danach zeigt der Tab "Umfrage" den Button "Ersetzen" wieder.
 
 [Zum Seitenanfang ^](#survey)
 
@@ -323,6 +320,7 @@ Ein Zurücksetzen **einzelner** Formulare ist im Kursbaustein "Umfrage" **nicht*
 **Auf dieser Seite erwähnt**<br>
 [Wie erstelle ich meinen ersten OpenOlat-Kurs? >](../my_first_course/my_first_course.de.md)<br>
 [Wie erstelle ich eine Formular-Lernressource? >](../../manual_how-to/create_a_form/create_a_form.de.md)<br>
+[Kursbausteine im Kurseditor >](../../manual_user/learningresources/General_Configuration_of_Course_Elements.de.md)<br>
 [Formular-Elemente >](../../manual_user/learningresources/Form_Elements/index.de.md)
 
 **Weiterführend**<br>

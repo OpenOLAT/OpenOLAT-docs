@@ -30,9 +30,9 @@ If a wiki is selected, the tab "Wiki learning content" shows its title and the n
 
 With "Replace" you select another wiki. With the arrow next to it, you create a new wiki with "Create" or import one with "Import".
 
-In the "Wiki learning content" tab, you also define who may create and edit articles. In the "User rights" section, you select the course roles for "Edit articles" with the checkboxes "Coaches" and "Participant". By default, both are selected. Course owners and administrators always edit the wiki, guests never. If the course is read-only, for example with the status "Finished", nobody edits articles. [:octicons-tag-16:{ title="from Release 15.0 (OO-4551)" }](https://track.frentix.com/issue/OO-4551)
+In the "Wiki learning content" tab, you also define who may create and edit articles. In the "User rights" section, you select the course roles for "Edit articles" with the checkboxes "Coaches" and "Participants". By default, both are selected. Course owners and administrators always edit the wiki, guests never. If the course is read-only, for example with the status "Finished", nobody edits articles. [:octicons-tag-16:{ title="from Release 15.0 (OO-4551)" }](https://track.frentix.com/issue/OO-4551)
 
-Without the checkbox "Participant", participants do not see the button "Create" in the wiki, and the tab "Edit page" is inactive. With "Show advanced configuration" you also grant the right to individual people or groups. A wiki page can be deleted by the person who created it, by the owners of the course and by the owners of the wiki learning resource.
+Without the checkbox "Participants", participants do not see the button "Create" in the wiki, and the tab "Edit page" is inactive. With "Show advanced configuration" you also grant the right to individual people or groups. A wiki page can be deleted by the person who created it, by the owners of the course and by the owners of the wiki learning resource.
 
 !!! info "Important"
 

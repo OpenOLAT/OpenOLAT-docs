@@ -42,10 +42,6 @@ Zum Kopieren zeigt der Tab ausserdem den "Link zu dieser Gruppe" und den Link zu
 Im Tab "Werkzeuge" statten Sie die Gruppe mit Werkzeugen für die Zusammenarbeit aus. Ein Klick auf die Checkbox eines Werkzeugs schaltet es ein oder aus. OpenOlat übernimmt die Wahl sofort, und jedes eingeschaltete Werkzeug erscheint mit seinem Symbol im Menü der Gruppe links:<br>
 `Gruppen > Meine Gruppen > "Gruppenname" > Administration > Tab "Werkzeuge"`
 
-!!! info "Wichtig"
-
-    Welche Werkzeuge zur Wahl stehen, legt die System-Administration fest. "Information an Mitglieder", "E-Mail", "Ordner" und "Forum" stehen immer zur Wahl. Kalender, Chat, Wiki, Portfolio, OpenMeetings, Adobe Connect, BigBlueButton, Microsoft Teams und Zoom erscheinen nur, wenn das zugehörige Modul eingeschaltet und, wo das Modul es verlangt, für Gruppen freigegeben ist. Fehlt Ihnen ein Werkzeug, wenden Sie sich an die Administrator:innen von OpenOlat in Ihrer Organisation.
-
 Folgende Werkzeuge stehen zur Wahl:
 
 Werkzeug | | Beschreibung
@@ -53,18 +49,22 @@ Werkzeug | | Beschreibung
 :o_icon_o_icon_news: | Information an Mitglieder| Ist "Information an Mitglieder" eingeschaltet, legen Sie weiter unten im Tab fest, ob nur Betreuer:innen oder auch Teilnehmer:innen Mitteilungen erstellen. Eigene Mitteilungen kann jede Person bearbeiten. Als Betreuer:in bearbeiten und löschen Sie alle Mitteilungen.
 :o_icon_o_co_icon:| E-Mail| Ist "E-Mail" eingeschaltet, schicken alle Mitglieder über den Eintrag "E-Mail" im Menü der Gruppe Nachrichten an ausgewählte Betreuer:innen, Teilnehmer:innen oder an alle.
 :o_icon_o_calendar_icon: | Kalender| Mit einem Kalender tragen Sie gemeinsame Termine der Gruppe ein. Unter "Kalender Schreibberechtigung" legen Sie weiter unten im Tab fest, ob nur Betreuer:innen oder alle Mitglieder Einträge erstellen. Allgemeines zum Kalender beschreibt die Seite [Persönliche Werkzeuge: Kalender](../../personal_menu/Calendar.de.md).
-:o_icon_o_bc_icon: | Ordner| Mit einem Ordner tauschen die Mitglieder Dateien aus. Je nach Konfiguration durch die Systemadministrator:innen bearbeiten sie Office-Dokumente auch gemeinsam. Ist der Ordner eingeschaltet, legen Sie weiter unten im Tab unter "Ordner Schreibberechtigung" fest, wer Dateien hochladen und erstellen darf.
+:o_icon_o_bc_icon: | Ordner| Mit einem Ordner tauschen die Mitglieder Dateien aus. Ist der Ordner eingeschaltet, legen Sie weiter unten im Tab unter "Ordner Schreibberechtigung" fest, wer Dateien hochladen und erstellen darf. Je nach Konfiguration durch die Systemadministrator:innen bearbeiten die Mitglieder Office-Dokumente auch gemeinsam.
 :o_icon_o_fo_icon:| Forum| Mit dem Forum tauschen sich alle Mitglieder zeitversetzt aus. Als Betreuer:in der Gruppe bearbeiten und löschen Sie Beiträge und verfassen neue.
 :o_icon_o_icon_chat: | Chat| Mit dem Chat schreiben die Mitglieder einander in Echtzeit. Im Chatraum zeigt die Liste "Teilnehmende", wer den Chatraum gerade geöffnet hat.
 :o_icon_o_wiki_icon: | Wiki| Mit einem Wiki erstellen die Mitglieder gemeinsam Inhalte. Wie die Arbeit mit einem Wiki geht, beschreibt die Seite [Wiki](../../learningresources/Wiki.de.md).
-:o_icon_o_ep_icon: | Portfolio| Mit einem [Portfolio](../../area_modules/Portfolio_General_Information.de.md) 2.0 arbeiten die Mitglieder gemeinsam an einem Portfolio. Es ist kein Portfolio für eine Bewertung.
+:o_icon_o_ep_icon: | Portfolio| Mit einem [Portfolio](../../area_modules/Portfolio_General_Information.de.md) 2.0 arbeiten die Mitglieder gemeinsam an einem Portfolio. Bewertete Portfolioaufgaben richten Sie im Kurs mit dem [Kursbaustein "Portfolioaufgabe"](../../learningresources/Course_Element_Portfolio_Task.de.md) ein.
 :material-monitor: | OpenMeetings| Ist OpenMeetings eingeschaltet, steht der Gruppe ein virtueller Meetingraum zur Verfügung. Er funktioniert ähnlich wie der [Kursbaustein "OpenMeetings"](../../learningresources/Course_Element_OpenMeetings.de.md).
 :material-monitor: | Adobe Connect| Mit Adobe Connect steht der Gruppe ein virtueller Meetingraum zur Verfügung. Er funktioniert ähnlich wie der [Kursbaustein "Adobe Connect"](../../learningresources/Course_Element_Adobe_Connect.de.md) [:octicons-tag-16:{ title="ab Release 14.0 (OO-3889)" }](https://track.frentix.com/issue/OO-3889).
-:material-monitor: | BigBlueButton| Mit BigBlueButton stehen der Gruppe mehrere BigBlueButton-Räume zur Verfügung. Sie funktionieren ähnlich wie der [Kursbaustein "BigBlueButton"](../../learningresources/bigbluebutton/index.de.md). In der Gruppe stehen nur die Raumvorlagen zur Wahl, die für Gruppen freigegeben sind. Sie können von den Raumvorlagen in Kursen abweichen. Betreuer:innen der Gruppe und Personen mit der Rolle Autor:in, Lernressourcenverwalter:in oder Administrator:in sehen zusätzlich die Raumvorlagen, die die System-Administration für diese Rollen freigegeben hat.
+:material-monitor: | BigBlueButton| Mit BigBlueButton stehen der Gruppe mehrere BigBlueButton-Räume zur Verfügung. Sie funktionieren ähnlich wie der [Kursbaustein "BigBlueButton"](../../learningresources/bigbluebutton/index.de.md). In der Gruppe stehen die Raumvorlagen zur Wahl, die für Gruppen freigegeben sind. Betreuer:innen der Gruppe und Personen mit der Rolle Autor:in, Lernressourcenverwalter:in oder Administrator:in sehen zusätzlich die Raumvorlagen, die die System-Administration für diese Rollen freigegeben hat.
 :material-monitor: | Microsoft Teams| Mit Microsoft Teams stehen der Gruppe mehrere Räume zur Verfügung. Unter "Online-Termine verwalten" legen Sie weiter unten im Tab fest, ob alle Mitglieder oder nur die Betreuer:innen Online-Termine anlegen. Die Räume funktionieren ähnlich wie der [Kursbaustein "Microsoft Teams"](../../learningresources/Course_Element_Microsoft_Teams.de.md).
 :material-monitor: | Zoom| Mit Zoom steht der Gruppe ein Zoom-Meeting zur Verfügung. Es funktioniert ähnlich wie der [Kursbaustein "Zoom"](../../learningresources/zoom/index.de.md) [:octicons-tag-16:{ title="ab Release 17.0.0 (OO-6189)" }](https://track.frentix.com/issue/OO-6189).
 
-Jedes Werkzeug lässt sich nur einmal in eine Gruppe einbinden. Eine Gruppe hat also nie zwei Ordner, Wikis oder Foren. Brauchen Sie mehrere Werkzeuge derselben Art, verwenden Sie statt einer Gruppe einen Kurs.
+!!! info "Wichtig"
+
+    Welche Werkzeuge zur Wahl stehen, legt die System-Administration fest. "Information an Mitglieder", "E-Mail", "Ordner" und "Forum" stehen immer zur Wahl. Kalender, Chat, Wiki, Portfolio, OpenMeetings, Adobe Connect, BigBlueButton, Microsoft Teams und Zoom erscheinen, wenn das zugehörige Modul eingeschaltet und, wo das Modul es verlangt, für Gruppen freigegeben ist. Fehlt Ihnen ein Werkzeug, wenden Sie sich an die Systemadministrator:innen Ihrer Organisation.
+
+Jedes Werkzeug lässt sich einmal in eine Gruppe einbinden; BigBlueButton und Microsoft Teams bieten darin mehrere Räume. Brauchen Sie mehrere Ordner, Wikis oder Foren, verwenden Sie statt einer Gruppe einen Kurs.
 
 Wie die Mitglieder die Werkzeuge nutzen, beschreibt die Seite [Gruppenwerkzeuge](../Using_Group_Tools.de.md).
 
@@ -115,9 +115,7 @@ Im Tab "Kurse" verbinden Sie die Gruppe mit Kursen. In Kursen dienen Gruppen zum
 
 Den Tab sehen Sie, wenn die Gruppe mit mindestens einem Kurs verbunden ist oder wenn Sie die Rolle Autor:in, Gruppenverwalter:in oder Administrator:in haben.
 
-Mit "Kurs hinzufügen" öffnen Sie die Auswahl der Kurse. Unter "Meine Einträge" stehen die Kurse, bei denen Sie Besitzer:in sind, unter "Alle Einträge" zusätzlich die Kurse, die Sie referenzieren dürfen. Um einen Kurs auszuwählen, markieren Sie ihn, klicken auf den Titel oder klicken in der Spalte "Auswählen" auf den Haken. Mit einem Klick auf das Symbol :octicons-info-16: sehen Sie Angaben zum Kurs, zum Beispiel Autor:in, Sprache oder Beschreibung.
-
-Autor:innen erstellen oder importieren hier auch neue Kurse, die sie gleich mit der Gruppe verbinden.
+Mit "Kurs hinzufügen" öffnen Sie den Dialog "Kurs auswählen". Er zeigt zuerst die Ansicht "Meine Kurse" mit den Kursen, bei denen Sie Besitzer:in sind. Die Ansichten "Alle", "Für mich freigegeben" und "Suchen" zeigen weitere Kurse, siehe [Lernressource auswählen](../../learningresources/General_Configuration_of_Course_Elements.de.md#select_learning_resource). Setzen Sie bei einem oder mehreren Kursen das Häkchen und klicken Sie auf "Auswählen". Mit einem Klick auf das Symbol :octicons-info-16: sehen Sie Angaben zum Kurs, zum Beispiel Autor:in, Sprache oder Beschreibung. [:octicons-tag-16:{ title="ab Release 21.2.0 (OO-7574)" }](https://track.frentix.com/issue/OO-7574){:target="_blank"}
 
 Eine Gruppe lässt sich mit beliebig vielen Kursen verbinden, und ein Kurs mit mehreren Gruppen. Die Verbindung entsteht auf zwei Wegen: von der Gruppe aus im Tab "Kurse" oder vom Kurs aus in der [Mitgliederverwaltung](../../learningresources/Members_management.de.md):<br>
 `Kurs > Administration > Mitgliederverwaltung > Gruppen`
@@ -125,31 +123,31 @@ Eine Gruppe lässt sich mit beliebig vielen Kursen verbinden, und ein Kurs mit m
 
 ## Tab Freigabe {: #booking}
 
-Im Tab "Freigabe" legen Sie fest, wie Personen ohne Ihr Zutun in die Gruppe kommen. Mit einem Angebot tragen sich Interessierte selbst als Teilnehmer:innen ein, statt dass Sie jede Person im Tab "Mitglieder" hinzufügen. Zusätzlich geben Sie die Gruppe hier für ein anderes Lernmanagementsystem frei (siehe unten).
-
-Für Gruppen stehen diese Angebotsarten zur Wahl:
-
-* :material-key-variant: **Zugangscode**: Nur wer den Code kennt, bucht die Gruppe. Sie legen den Code selbst fest und geben ihn weiter. Die Person gibt ihn vor dem ersten Öffnen der Gruppe ein. Auch ein Angebot mit Zugangscode können Sie zeitlich begrenzen.
-* :material-gift: **Frei verfügbar**: Alle Benutzer:innen buchen die Gruppe ohne Code und werden damit Teilnehmer:innen. Auch den freien Zugang können Sie zeitlich begrenzen.
-* :o_icon_o_ac_paypal_icon: **PayPal Checkout**: Die Buchung kostet einen Betrag, den die Person mit einem PayPal-Konto oder einer Kreditkarte (Visa/Mastercard) bezahlt. Die Angebotsart steht zur Wahl, wenn die System-Administration PayPal Checkout eingeschaltet hat und Sie die Rolle Autor:in, Lernressourcenverwalter:in oder Administrator:in haben. Warteliste und PayPal Checkout schliessen sich aus: Ist im Tab "Beschreibung" die Warteliste eingeschaltet, fehlt PayPal Checkout; besteht ein Angebot mit Bezahlung, fehlt die Warteliste.
-
-Sie können auch mehrere Angebote einrichten, die nebeneinander gelten. Ein Beispiel: in den ersten zwei Tagen "Frei verfügbar", danach nur mit Zugangscode oder gegen Bezahlung. Überschneiden sich zwei Angebote zeitlich, wählen Interessierte eines davon. Ein bestehendes Angebot ändern Sie jederzeit.
-
-Sobald ein Angebot besteht, erscheint die Gruppe unter "Veröffentlichte Gruppen", wo andere sie finden und buchen. Buchen lässt sich eine Gruppe nur, solange sie den Status "Aktiv" hat [:octicons-tag-16:{ title="ab Release 20.0.0 (OO-7272)" }](https://track.frentix.com/issue/OO-7272). Ohne Angebot steht die Gruppe nur den Personen offen, die Betreuer:innen im Tab "Mitglieder" hinzugefügt haben.
-
-Wer eine Gruppe gebucht hat, steht in der Liste der Teilnehmer:innen. Ab dann entscheidet allein diese Liste über den Zugang zur Gruppe. Ein abgelaufenes Angebot ändert an einer bestehenden Teilnahme deshalb nichts.
-
-Entfernen Sie eine Person aus der Gruppe, bucht sie die Gruppe über ein noch gültiges Angebot erneut. Soll das nicht möglich sein, ändern oder entfernen Sie das Angebot.
-
-!!! tip "Tipp"
-
-    Löschen Sie Angebote, die Sie nicht mehr brauchen, oder begrenzen Sie sie zeitlich. Bestehende Buchungen bleiben davon unberührt.
+Im Tab "Freigabe" legen Sie fest, wie Personen ohne Ihr Zutun in die Gruppe kommen. Mit einem Angebot tragen sich Interessierte selbst als Teilnehmer:innen ein. Zusätzlich geben Sie die Gruppe hier für ein anderes Lernmanagementsystem frei (siehe unten).
 
 Gruppen mit Angebot eignen sich vor allem, wenn:
 
 * Sie Projekte oder kursunabhängige Schulungen anbieten,
 * Sie Personen sammeln, die Sie später einem Kurs zuordnen,
 * die Anzahl Teilnehmender begrenzt ist und die Gruppe die Organisation übernimmt, auch mit automatischem Nachrücken.
+
+Mit "Angebot hinzufügen" legen Sie ein Angebot an und wählen die Angebotsart. Für Gruppen stehen diese Angebotsarten zur Wahl:
+
+* :material-key-variant: **Zugangscode**: Nur wer den Code kennt, bucht die Gruppe. Sie legen den Code selbst fest und geben ihn weiter. Die Person gibt ihn vor dem ersten Öffnen der Gruppe ein. Ein Angebot mit Zugangscode begrenzen Sie bei Bedarf auf einen Zeitraum.
+* :material-gift: **Frei verfügbar**: Alle Benutzer:innen buchen die Gruppe ohne Code und werden damit Teilnehmer:innen. Auch den freien Zugang begrenzen Sie bei Bedarf auf einen Zeitraum.
+* :o_icon_o_ac_paypal_icon: **PayPal Checkout**: Die Buchung kostet einen Betrag, den die Person mit einem PayPal-Konto oder einer Kreditkarte (Visa/Mastercard) bezahlt. Die Angebotsart steht zur Wahl, wenn die System-Administration PayPal Checkout eingeschaltet hat und Sie die Rolle Autor:in, Lernressourcenverwalter:in oder Administrator:in haben. Warteliste und PayPal Checkout schliessen sich aus: PayPal Checkout steht zur Wahl, solange im Tab "Beschreibung" die Warteliste ausgeschaltet ist, und die Warteliste, solange kein Angebot mit Bezahlung besteht.
+
+Sie können auch mehrere Angebote einrichten, die nebeneinander gelten. Ein Beispiel: in den ersten zwei Tagen "Frei verfügbar", danach nur mit Zugangscode oder gegen Bezahlung. Überschneiden sich zwei Angebote zeitlich, wählen Interessierte eines davon. Ein bestehendes Angebot ändern Sie jederzeit.
+
+Sobald ein Angebot besteht, erscheint die Gruppe im Tab "[Veröffentlichte Gruppen](../Group_Membership.de.md)" unter `Gruppen > Veröffentlichte Gruppen`, wo andere sie finden und buchen. Buchen lässt sich eine Gruppe, solange sie den Status "Aktiv" hat, siehe Tab "Gruppen-Lebenszyklus" weiter unten [:octicons-tag-16:{ title="ab Release 20.0.0 (OO-7272)" }](https://track.frentix.com/issue/OO-7272). Bei einer Gruppe ohne Angebot fügen Betreuer:innen die Mitglieder im Tab "Mitglieder" hinzu.
+
+Wer eine Gruppe gebucht hat, steht in der Liste der Teilnehmer:innen. Ab dann entscheidet allein diese Liste über den Zugang zur Gruppe, auch nach dem Ablauf des Angebots.
+
+Entfernen Sie eine Person aus der Gruppe, bucht sie die Gruppe über ein noch gültiges Angebot erneut. Um eine erneute Buchung zu verhindern, ändern oder entfernen Sie das Angebot.
+
+!!! tip "Tipp"
+
+    Löschen Sie Angebote, die Sie nicht mehr brauchen, oder begrenzen Sie sie zeitlich.
 
 ### LTI 1.3 Zugangskonfiguration [:octicons-tag-16:{ title="ab Release 15.5 (OO-5206)" }](https://track.frentix.com/issue/OO-5206) {: #lti_access_configuration}
 
@@ -183,6 +181,7 @@ Den Tab gibt es nur, wenn die System-Administration für Einladungen oder für L
 [Persönliche Werkzeuge: Kalender >](../../personal_menu/Calendar.de.md)<br>
 [Wiki >](../../learningresources/Wiki.de.md)<br>
 [Allgemeines zum Portfolio >](../../area_modules/Portfolio_General_Information.de.md)<br>
+[Kursbaustein "Portfolioaufgabe" >](../../learningresources/Course_Element_Portfolio_Task.de.md)<br>
 [Kursbaustein "OpenMeetings" >](../../learningresources/Course_Element_OpenMeetings.de.md)<br>
 [Kursbaustein "Adobe Connect" >](../../learningresources/Course_Element_Adobe_Connect.de.md)<br>
 [Kursbaustein "BigBlueButton" >](../../learningresources/bigbluebutton/index.de.md)<br>
@@ -191,6 +190,7 @@ Den Tab gibt es nur, wenn die System-Administration für Einladungen oder für L
 [Gruppenwerkzeuge >](../Using_Group_Tools.de.md)<br>
 [Gruppe verlassen >](../Leave_a_Group.de.md)<br>
 [Gruppenmitglied werden >](../Group_Membership.de.md)<br>
+[Kursbausteine im Kurseditor >](../../learningresources/General_Configuration_of_Course_Elements.de.md)<br>
 [LTI-Zugang zu einer Gruppe konfigurieren >](../LTI_Share_groups.de.md)<br>
 [Automatischer Gruppen-Lebenszyklus >](../../../manual_admin/administration/Automatic_Group_Lifecycle.de.md)
 

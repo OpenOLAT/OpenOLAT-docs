@@ -1,154 +1,155 @@
-# How do I create a wiki?
+# How do I create a wiki? {: #how_do_i_create_a_wiki}
 
-With these instructions, you will have created a wiki in your course in a short time and customized it according to your needs.
+In a wiki, you and your participants write articles together that everyone in the course reads. These instructions take you in five steps from the new course element to the published wiki with its first articles.
 
-##  Requirements
+## Requirements
 
-The wiki is included within an OpenOlat course. If you have not yet created a course, the chapter ["How do I create my first OpenOlat course"](../my_first_course/my_first_course.md) tells you how to proceed before creating your wiki using the following instructions.
-
----
-
-## Step 1: Open course editor and insert wiki course element 
-
-a) Go to the **Authoring** area and search there for the course in which the wiki should be inserted.
-
-![wiki_authoring_v1_en.png](assets/wiki_authoring_v1_en.png){ class="shadow lightbox" }  
-   
-b) Open the desired course in the **course editor** located in the Administration menu.
-
-c) Select the position in the course menu where the course element is to be added. Course elements are always inserted below the currently selected course element.
-
-d) Click **"Insert course element"** in the editor header or use the Quick-Add function and select "Wiki" in the pop-up with the selection list.
-
-This means that the course element has already been added to the course.
-
-e) Now enter a suitable **title** in the tab "Title and description" and save the course element.
-
-!!! tip "Note"
-
-    If you close the course editor already now, no wiki will be displayed in the menu because the course element is still incomplete. The learning resource is still missing.
+You embed the wiki in an OpenOlat course that you may edit in the course editor, for example as owner of the course. How to set up a course is described under ["How do I create my first OpenOlat course?"](../my_first_course/my_first_course.md).
 
 ---
 
-## Step 2: Create a wiki (learning resource) 
-  
-a) Go to the <b>Tab "Wiki learning content"</b> and click on "Select, create or import wiki".
+## Step 1: Open course editor and insert wiki course element
 
-![wiki_learning_content_v1_en.png](assets/wiki_learning_content_v1_en.png){ class="shadow lightbox" }  
+a) Click "Authoring" in the main navigation and search the "My courses" tab for the course that gets the wiki.
 
-b) Here you can now
+![In Authoring you narrow down the list in the My courses tab with a search term to the course that gets the wiki](assets/wikis_authoring_v1_en.png){ class="shadow lightbox" title="Authoring · 2026.12.18" }
 
-* create a **new** wiki,
-* **upload** a wiki that is available to you as a file (e.g. through an export),
-* or specify a **URL** for the wiki import.
+b) Open the course and then the course editor: `Course > Administration > Course editor`
 
-In the following, we assume that you want to start a **new** wiki.
-  
-c) Click the **"Create" button**.
+c) In the course menu, select the course element below which the wiki should appear. OpenOlat always inserts new course elements below the selected course element.
 
-d) Enter a **title** for your wiki learning resource and confirm with <b>"Create"</b>.
+d) Click "Insert course elements" at the top of the course editor and select "Wiki" in the list. The field "Quick-Add" in the toolbar is faster: Type "Wiki" and select the entry.
 
-Done. With this, a new wiki learning resource is created and further settings as well as the concrete design can be made.
+OpenOlat adds the course element to the course right away.
 
-!!! tip "Hint"
+e) Enter a suitable "Title" in the tab "Title and description" and save the course element.
 
-    Alternatively, an OpenOlat wiki (like all other learning resources) can also be created in the authoring area and then integrated into the desired course in the course editor in the tab "Wiki learning content". 
-    
-    This procedure makes it clear that learning resources are cross-course elements and that embedding them in the selected course is only one of the possible uses. 
-    
-    The same wiki can be included in multiple OpenOlat courses and can also be used independently of the course.
+!!! info "Important"
+
+    You can publish the course element as soon as it has a wiki (step 2). Until then, the course editor reports an error for the course element.
 
 ---
 
-## Step 3: Define user rights 
+## Step 2: Create a wiki (learning resource)
 
-a) The **"Wiki learning content"** tab is used to define who can create wiki articles and comment them. 
-More sophisticated settings are also possible via the advanced configuration.
+a) Switch to the tab "Wiki learning content". For a new course element, the tab shows "No wiki learning resource has been selected yet" with three buttons:
 
-![wiki_user_rights_v1_en.png](assets/wiki_user_rights_v1_en.png){ class="shadow lightbox" }  
+* **"Select"**: You select a wiki that already exists as a learning resource. How the dialog "Select wiki" works is described under [Selecting a learning resource](../../manual_user/learningresources/General_Configuration_of_Course_Elements.md#select_learning_resource).
+* **"Create"**: You create a new wiki.
+* **"Import"**: You upload a wiki that is available to you as a file, for example from an export.
 
-b) Finally, the course must be **published** and the course editor closed so that the changes are visible.
+These instructions assume a new wiki.
+
+b) Click "Create".
+
+![The course element without a wiki shows the three ways Select, Create and Import in the Wiki learning content tab](assets/wikis_tab_learning_content_v1_en.png){ class="shadow lightbox" title="Course element Wiki in the course editor · 2026.12.17" }
+
+c) In the dialog "Create wiki", enter a "Title" for the wiki and click "Create".
+
+OpenOlat creates the wiki as a learning resource and embeds it in the course element right away. You are owner of the new wiki.
+
+!!! tip "Tip"
+
+    You can also create a wiki in Authoring first and embed it afterwards with "Select" in the tab "Wiki learning content". This way you embed the same wiki in several courses. What makes a wiki a learning resource is described under [Wiki](../../manual_user/learningresources/Wiki.md).
 
 ---
 
-## Step 4: Fill wiki with content (articles) 
+## Step 3: Set user rights
+
+a) In the tab "Wiki learning content", you set in the section "User rights" under "Edit articles" whether "Coaches" and "Participants" edit articles and create new ones. By default, both checkboxes are ticked. Owners of the course can always edit. The switch "Show advanced configuration" shows further fields: There you grant the right also to single users or groups, and on request only from "Start date" to "End date".
+
+![In the User rights section of the Wiki learning content tab you define whether coaches and participants edit articles](assets/wikis_user_rights_v1_en.png){ class="shadow lightbox" title="Course element Wiki in the course editor · 2026.12.18" }
+
+b) Publish the course. Afterwards the wiki is listed in the course menu. Participants see it as soon as the course has the status "Published" (step 5).
+
+---
+
+## Step 4: Fill wiki with content (articles)
 
 ### a) Edit learning resource
 
-Open the course editor again and click "Edit" in the "Wiki learning content" tab.
+In the course editor, select the wiki course element and click "Edit learning resource" in the tab "Wiki learning content". OpenOlat opens the wiki in the same window.
 
-![wiki_edit_v1_en.png](assets/wiki_edit_v1_en.png){ class="shadow lightbox" } 
+The button "Edit learning resource" is shown to owners of the wiki, learning resource managers and administrators. Whoever created the wiki in step 2 is owner. Further owners, for example the other owners of the course, are added by an owner of the wiki in the wiki under `Administration > Members management` with "Add member" and the role "Owner".
+
+![In the Wiki learning content tab with the selected wiki, Edit learning resource opens the wiki for editing](assets/wikis_edit_resource_v1_en.png){ class="shadow lightbox" title="Course element Wiki in the course editor · 2026.12.17" }
 
 !!! info "Note on wiki syntax"
 
-    Wikis are widely used and therefore a separate standard has been developed for them. OpenOlat adheres to this standard. 
-    
-    This includes that the content of a wiki is designed according to its own syntax. In the editor of OpenOlat you notice little of this directly. However, if you want to import a wiki and create it in another editor, you might come into contact with it.
-    
-    Explanations of the wiki syntax can be found under the question mark icon.
+    You format the text of an article with wiki syntax, for example `'''bold'''` or `[[Page name]]` for a link to another page of the wiki. The buttons above the editor insert these characters for you.
 
-    ![help.png](assets/help.png)  
+    When you edit a page (tab "Edit page", see b), the button "Help" to the right above the editor opens the manual page on the course element Wiki. There, the section [Wiki Syntax](../../manual_user/learningresources/Course_Element_Wiki.md#wiki-syntax) explains the syntax.
+
+    ![The Help button opens the explanations of the wiki syntax](assets/wikis_help_button_v1_en.png){ width="53" class="shadow lightbox" title="Wiki, Edit page tab · 2026.12.18" }
 
 
-### b) Editing a new wiki learning resource for the first time
+### b) Start page on the first edit
 
-The **first edit** will take you to the start page (index) first. Customize your start page and write a text for the start page.
-Finish by clicking the "Save" button at the bottom of the editor.
+On the first edit, the wiki opens the start page "Index" in the tab "Edit page". Write a text for the start page and click "Save" at the bottom of the editor.
 
-![wiki_index_edit_v1_en.png](assets/wiki_index_edit_v1_en.png){ class="shadow lightbox" }
+![When you edit the wiki for the first time, it opens the start page Index in the Edit page tab, Save keeps the text](assets/wikis_index_edit_v1_en.png){ class="shadow lightbox" title="Wiki, Edit page tab · 2026.12.18" }
 
 ### c) Index and menu
 
-To edit the index and menu, you can return to either page at any time in the editors wiki menu.
+Above the tabs, next to "Create", is the drop-down menu "Wiki menu". It lists all pages of the wiki, among them the start page "Index" and the page "Menu", whose links you put together in e). From there you open every page again at any time. Below all pages is "Modify" (see e).
 
-![wiki_index_menu_edit_v1_en.png](assets/wiki_index_menu_edit_v1_en.png){ class="shadow lightbox" }
+![The Wiki menu leads to the pages of the wiki, among them Index and Menu, with Modify you adapt the menu](assets/wikis_wiki_menu_v1_en.png){ class="shadow lightbox" title="Wiki menu in the wiki · 2026.12.18" }
 
-To check this, exit the course editor. You will then see that a wiki course element in OpenOlat complements the menu structure of the course. The wiki articles appear directly as menu items in the OpenOlat course menu.
+After publishing (step 3) you see in the course view: The wiki is an entry in the course menu. Below it are "Index", "Wiki menu", "From A-Z" and "Recent changes". "Wiki menu" shows the page "Menu" and lists all pages of the wiki below it. This way participants reach every article directly from the course menu.
 
-![wiki__course_menu1_v1_en.png](assets/wiki_course_menu1_v1_en.png){ class="shadow lightbox" }
+![The course menu shows the wiki with the pages Index, Wiki menu, From A-Z and Recent changes](assets/wikis_course_menu_v1_en.png){ class="shadow lightbox" title="Wiki in the course · 2026.12.18" }
 
 ### d) Create wiki pages (articles)
 
-Click on "Create" in the Wiki Editor menu. A box appears in which you can enter the title of your new wiki article.
+In the wiki, click "Create" above the tabs. A box appears in which you can enter the title of your new wiki article.
 
-![wiki_article_new1_v1_en.png](assets/wiki_article_new1_v1_en.png){ class="shadow lightbox" }
+![Under Create you enter the title of the new article in the box and confirm with Create](assets/wikis_article_new_title_v1_en.png){ class="shadow lightbox" title="Wiki, Create · 2026.12.18" }
 
-As soon as you finish entering the title by clicking the "Create" button, the page of the article will appear with a notice that the page does not exist yet (is empty).
+Click "Create" in the box. OpenOlat shows the notice "This page does not exist yet!" and below it the title of the article as a red link.
 
-![wiki_article_new2_v1_en.png](assets/wiki_article_new2_v1_en.png){ class="shadow lightbox" }
+![The notice This page does not exist yet with the title as a red link that creates the article](assets/wikis_article_new_placeholder_v1_en.png){ class="shadow lightbox" title="Wiki, new article · 2026.12.18" }
 
-Click on the red link with the page title.
+Click the red link with the page title. OpenOlat creates the article and opens it in the tab "Edit page". Write your text there and click "Save".
 
-Now you are in the "Edit Page" tab of the newly created article and you can insert your text, images, etc. there.
+The new article appears right away in the drop-down menu "Wiki menu".
 
-![wiki_article_new3_v1_en.png](assets/wiki_article_new3_v1_en.png){ class="shadow lightbox" }
+### e) Customize the page "Menu"
 
+Below all pages, the drop-down menu "Wiki menu" holds the entry "Modify". It opens the page "Menu" in the tab "Edit page". On this page you put together links to the most important articles, for example `[[Page name]]`, and save. In the course, the entry "Wiki menu" in the course menu shows this page. "Modify" is shown to owners of the wiki and administrators.
 
-### e) Customize your wiki menu
+### f) Finish editing the wiki
 
-For changes to the menu, click "Modify" in the "Wiki Menu" drop-down selection to customize the wiki menu with the wiki pages according to your wishes.
+The breadcrumb, the path line above the content, now shows the title of the wiki: you work in the learning resource. Four ways lead back to the course. Option 1 takes you to the course editor, options 2 to 4 to the course view.
 
-![wiki_menu_modify_v1_en.png](assets/wiki_menu_modify_v1_en.png){ class="shadow lightbox" }
+![The back arrow in the breadcrumb, Courses and Authoring in the main navigation and the opened course in the More menu lead back to the course](assets/wikis_finish_editing_v1_en.png){ class="shadow lightbox" title="Wiki, main navigation · 2026.12.18" }
 
+Option 1: Click the back arrow in the breadcrumb. OpenOlat closes the wiki and takes you back to the course editor, to the tab "Wiki learning content".
 
-### f) Finish editing the wiki learning resource
+Option 2: Click "Courses" in the main navigation and open your course with the wiki course element again.
 
-In the OpenOlat breadcrumb, you will see that you have just edited the learning resource, not the course. Finish editing the wiki learning resource and now return to the course.
+Option 3: Open the menu "More" in the main navigation and click your course there. In a wide window, the course is shown directly in the main navigation.
 
-![Back arrow in the breadcrumb, site Courses and, in the menu More, Authoring and the opened course highlighted, in the main navigation](assets/wiki_edit_finish_v1_en.png){ class="shadow lightbox" }
-
-Option 1: Click the back arrow in the breadcrumb.
-
-Option 2: Click on "Courses" in the main navigation and open your course with the wiki course element again.
-
-Option 3: Click on "More" in the main navigation and open your course with the wiki course element there again.
-
-Option 4: Click on "Authoring" in the main navigation and open your course with the wiki course element there again.
+Option 4: Click "Authoring" in the main navigation and open your course with the wiki course element there again.
 
 ---
 
 ## Step 5: Publish course and change status to "Published"
-  
-To do this, proceed as described in ["How do I create my first OpenOlat course"](../my_first_course/my_first_course.md).
 
-The Wiki is now integrated and course participants can read the articles. With the appropriate authorization, they can also edit existing pages and create new pages.
+To do this, proceed as described under ["How do I create my first OpenOlat course?"](../my_first_course/my_first_course.md).
+
+The wiki is now embedded. Participants read the articles. If the checkbox "Participants" under "Edit articles" is ticked (step 3), they also edit existing articles and create new ones. Articles that you or others save in the wiki appear in the course right away.
+
+---
+
+## Further information {: #further_information}
+
+**Mentioned on this page**<br>
+[How do I create my first OpenOlat course? >](../my_first_course/my_first_course.md)<br>
+[Course elements in the Course editor >](../../manual_user/learningresources/General_Configuration_of_Course_Elements.md)<br>
+[Course element "Wiki" >](../../manual_user/learningresources/Course_Element_Wiki.md)
+
+**Further reading**<br>
+[Four steps to your wiki >](../../manual_user/resource_wiki/Four_Steps_to_Your_Wiki.md)<br>
+[Wiki >](../../manual_user/learningresources/Wiki.md)
+
+[To the top of the page ^](#how_do_i_create_a_wiki)

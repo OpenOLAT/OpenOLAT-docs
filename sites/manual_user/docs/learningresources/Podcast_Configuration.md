@@ -50,7 +50,7 @@ In the section "User rights" you define who moderates the podcast and who create
 
 With the right "Moderator", persons edit and delete all episodes and comments of the podcast, create episodes themselves and change its title and its description. For a new course element the checkbox "Coaches" is switched on for it.
 
-With the right "Create items", persons upload audio and video episodes and describe them. This way participants also post episodes without moderating the whole podcast. For a new course element the checkboxes "Coaches" and "Participant" are switched on for it. "Create items" appears as soon as a podcast with its own episodes is assigned to the course element.
+With the right "Create items", persons upload audio and video episodes and describe them. This way participants also post episodes without moderating the whole podcast. For a new course element the checkboxes "Coaches" and "Participants" are switched on for it. "Create items" appears as soon as a podcast with its own episodes is assigned to the course element.
 
 With the switch "Show advanced configuration" you grant both rights specifically to roles, individual members or groups of the course and limit them to a period. The page [Configure a blog in the course element](Blog_Configuration.md#moderator) describes the table for this.
 

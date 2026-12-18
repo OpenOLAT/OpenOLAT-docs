@@ -61,31 +61,27 @@ e) Vergeben Sie nun im Tab "Titel und Beschreibung" einen passenden Titel und sp
 
 ## Schritt 2: Content Package (Lernressource) erstellen  
 
-a) Wechseln Sie in den Tab "Lerninhalt" und klicken Sie auf "CP-Lerninhalt wählen, erstellen oder importieren".
+a) Wechseln Sie in den Tab "Lerninhalt". Solange kein Content Package eingebunden ist, zeigt der Tab "Noch kein CP-Lerninhalt ausgewählt" mit drei Buttons:
 
-![Neuer Kursbaustein ohne CP-Lerninhalt, der Tab Lerninhalt und der Button CP-Lerninhalt wählen, erstellen oder importieren hervorgehoben, über den das Content Package in den Kursbaustein kommt](assets/content_package_learning_content_tab_v1_de.png){ class="shadow lightbox" title="Kursbaustein CP-Lerninhalt im Kurseditor · 2026.11.06" }
-
-b) Im Dialog, der sich öffnet, können Sie
-
-* ein neues Content Package erstellen,
-* ein Content Package wählen, das als Lernressource in OpenOlat bereits vorhanden ist,
-* oder ein Content Package importieren, das Ihnen als ZIP-Datei vorliegt (z.B. durch einen Export aus einem anderen System).
+* "Auswählen": Sie wählen ein Content Package, das als Lernressource in OpenOlat bereits vorhanden ist. Wie der Dialog "CP-Lerninhalt auswählen" funktioniert, steht unter [Lernressource auswählen](../../manual_user/learningresources/General_Configuration_of_Course_Elements.de.md#select_learning_resource).
+* "Erstellen": Sie erstellen ein neues Content Package.
+* "Import": Sie importieren ein Content Package, das Ihnen als ZIP-Datei vorliegt (z.B. durch einen Export aus einem anderen System).
 
 Wir gehen im Folgenden davon aus, dass Sie ein neues Content Package erstellen möchten.
 
-c) Klicken Sie auf den Button "Erstellen".
+b) Klicken Sie auf den Button "Erstellen".
 
-![Dialog mit dem Button Erstellen für ein neues Content Package, daneben Datei importieren für eine ZIP-Datei und darunter die Liste vorhandener CP-Lerninhalte zur Auswahl, Erstellen hervorgehoben](assets/content_package_select_create_import_v1_de.png){ class="shadow lightbox" title="Dialog CP-Lerninhalt wählen, erstellen oder importieren · 2026.11.06" }
+![Der Kursbaustein ohne CP-Lerninhalt zeigt im Tab Lerninhalt die drei Wege Auswählen, Erstellen und Import, über die das Content Package in den Kursbaustein kommt](assets/content_package_learning_content_tab_v2_de.png){ class="shadow lightbox" title="Kursbaustein CP-Lerninhalt im Kurseditor · 2026.12.17" }
 
-d) Geben Sie einen Titel für Ihre CP-Lernressource ein und bestätigen Sie mit "Erstellen".
+c) Geben Sie einen Titel für Ihre CP-Lernressource ein und bestätigen Sie mit "Erstellen".
 
-![Pflichtfeld Titel mit dem Eintrag Mein erstes Content Package, darunter Kennzeichen, Fachbereiche / Katalog und Administrative Freigabe](assets/cp_titel_v1_de.png){ class="shadow lightbox" title="Dialog CP-Lerninhalt erstellen" }
+![Im Dialog CP-Lerninhalt erstellen geben Sie im Pflichtfeld Titel den Namen des Content Packages ein und bestätigen mit Erstellen](assets/content_package_create_dialog_v1_de.png){ class="shadow lightbox" title="Dialog CP-Lerninhalt erstellen · 2026.12.18" }
 
 Fertig. Damit ist eine neue Lernressource angelegt. Sie können nun weitere Einstellungen festlegen und den Inhalt gestalten.
 
 !!! tip "Tipp"
 
-    Alternativ kann ein CP-Lerninhalt (so wie alle anderen Lernressourcen) auch im Autorenbereich erstellt und anschliessend im Kurseditor im Tab "Lerninhalt" in den gewünschten Kurs eingebunden werden. 
+    Alternativ kann ein CP-Lerninhalt (so wie alle anderen Lernressourcen) auch im Autorenbereich erstellt und anschliessend im Kurseditor im Tab "Lerninhalt" mit "Auswählen" in den gewünschten Kurs eingebunden werden. 
 
     Bei diesem Vorgehen wird deutlich, dass Lernressourcen kursübergreifende Elemente sind und die Einbindung im gewählten Kurs nur eine der Verwendungsmöglichkeiten darstellt. 
 
@@ -103,13 +99,13 @@ Fertig. Damit ist eine neue Lernressource angelegt. Sie können nun weitere Eins
     Sie können zur Erstellung aber auch einen anderen Editor verwenden und dann die dort erstellte zip-Datei importieren.
 
 
-<h3> a) Lernressource bearbeiten (Vorschau öffnen)</h3>
+<h3> a) Lernressource öffnen</h3>
 
-Öffnen Sie den Kurseditor und klicken Sie im Tab "Lerninhalt" auf "Bearbeiten". Der Button "CP-Lerninhalt auswechseln" daneben bindet stattdessen ein anderes Content Package in den Kursbaustein ein.
+Öffnen Sie den Kurseditor und klicken Sie im Tab "Lerninhalt" auf "Lernressource bearbeiten". Der Button "Ersetzen" bindet stattdessen ein anderes Content Package in den Kursbaustein ein, siehe [Lernressource auswählen](../../manual_user/learningresources/General_Configuration_of_Course_Elements.de.md#select_learning_resource).
 
-![Tab Lerninhalt mit dem gewählten CP-Lerninhalt Mein erstes Content Package, der Button Bearbeiten für die Vorschau hervorgehoben](assets/content_package_edit_button_v1_de.png){ class="shadow lightbox" title="Kursbaustein CP-Lerninhalt im Kurseditor · 2026.11.06" }
+![Im Tab Lerninhalt mit dem gewählten CP-Lerninhalt öffnet Lernressource bearbeiten das Content Package](assets/content_package_edit_button_v2_de.png){ class="shadow lightbox" title="Kursbaustein CP-Lerninhalt im Kurseditor · 2026.12.17" }
 
-Mit "Bearbeiten" gelangen Sie auf die Vorschau Ihres Content Packages. Ein neu erstelltes Content Package enthält eine erste Seite mit Platzhaltertext.
+Mit "Lernressource bearbeiten" öffnen Sie Ihr Content Package als Lernressource. Den Button sehen Sie als Besitzer:in der Lernressource oder als Administrator:in oder Lernressourcenverwalter:in ihrer Organisation. Ein neu erstelltes Content Package enthält eine erste Seite mit Platzhaltertext. Wie Teilnehmende das Content Package im Kurs sehen, zeigt der Button "Vorschau" im selben Tab, auch bevor Sie den Kurs publizieren.
 
 
 <h3> b) CP-Editor öffnen</h3>
@@ -159,9 +155,9 @@ Innerhalb eines Content Packages existieren normalerweise verschiedene Seiten un
 
 Diese Navigation innerhalb des Content Packages kann in das Menü des OpenOlat-Kurses übernommen werden. So wird die Navigation für die Lernenden vereinfacht.
 
-Bei einem neuen Kursbaustein ist die Option "CP Navigation im Kurs Menu integrieren" bereits aktiviert. Sie finden die Option im Kurseditor im Tab "Lerninhalt" des Kursbausteins. Möchten Sie die Navigation nicht im Kursmenü zeigen, deaktivieren Sie die Option und speichern Sie.
+Bei einem neuen Kursbaustein ist die Option "CP-Navigation im Kursmenü integrieren" bereits aktiviert. Sie finden die Option im Kurseditor im Tab "Lerninhalt" des Kursbausteins, im Abschnitt "Darstellung". Möchten Sie die Navigation nicht im Kursmenü zeigen, deaktivieren Sie die Option und speichern Sie.
 
-![Tab Lerninhalt mit dem Abschnitt Darstellung, die aktivierte Option CP Navigation im Kurs Menu integrieren hervorgehoben, die die Seiten des Content Packages ins Kursmenü übernimmt](assets/content_package_navigation_option_v1_de.png){ class="shadow lightbox" title="Kursbaustein CP-Lerninhalt im Kurseditor · 2026.11.06" }
+![Die Option CP-Navigation im Kursmenü integrieren im Abschnitt Darstellung übernimmt die Seiten des Content Packages ins Kursmenü](assets/content_package_navigation_option_v2_de.png){ class="shadow lightbox" title="Kursbaustein CP-Lerninhalt im Kurseditor · 2026.12.17" }
 
 ---
 
@@ -177,6 +173,7 @@ Das Content Package ist nun eingebunden und Teilnehmende können den Inhalt lese
 ## Weiterführende Informationen {: #further_information}
 
 [Wie erstelle ich meinen ersten OpenOlat-Kurs? >](../my_first_course/my_first_course.de.md)<br>
+[Kursbausteine im Kurseditor >](../../manual_user/learningresources/General_Configuration_of_Course_Elements.de.md)<br>
 [Kursbaustein "CP-Lerninhalt" >](../../manual_user/learningresources/Course_Element_CP_Learning_Content.de.md)<br>
 [CP-Lerninhalt erstellen >](../../manual_user/learningresources/CP_Editor.de.md)
 

@@ -53,16 +53,16 @@ e) Vergeben Sie im Tab "Titel und Beschreibung" einen passenden Titel und speich
 
 ## Schritt 2: Blog (Lernressource) erstellen
 
-a) Wechseln Sie in den Tab "Blog-Lerninhalt". Solange kein Blog gewählt ist, bietet der Tab vier Wege an:
+a) Wechseln Sie in den Tab "Blog-Lerninhalt". Solange kein Blog gewählt ist, zeigt der Tab "Noch kein Blog ausgewählt" mit vier Wegen:
 
-![Solange kein Blog gewählt ist, bietet der Tab die vier Wege Auswählen, Erstellen, Import und Per URL einbinden](assets/blog_learning_content_v3_de.png){ class="shadow lightbox" title="Tab Blog-Lerninhalt im Kurseditor · 2026.11.03" }
+![Solange kein Blog gewählt ist, bietet der Tab die vier Wege Auswählen, Erstellen, Import und Per URL einbinden](assets/blog_learning_content_v4_de.png){ class="shadow lightbox" title="Tab Blog-Lerninhalt im Kurseditor · 2026.12.17" }
 
-* **Auswählen**: Sie verbinden den Kursbaustein mit einem Blog, der bereits als Lernressource besteht.
+* **Auswählen**: Sie verbinden den Kursbaustein mit einem Blog, der bereits als Lernressource besteht. Wie der Dialog "Blog auswählen" funktioniert, steht unter [Lernressource auswählen](../../manual_user/learningresources/General_Configuration_of_Course_Elements.de.md#select_learning_resource).
 * **Erstellen**: Sie legen einen neuen OpenOlat-Blog an, in dem Sie und die berechtigten Personen Einträge schreiben.
 * **Import**: Sie laden einen Blog hoch, der Ihnen als Datei vorliegt, zum Beispiel aus einem Export.
 * **Per URL einbinden**: Sie binden einen externen Blog über seinen RSS-Feed ein, siehe [Externen Blog einbinden](#external_blog).
 
-Ob ein Blog ein OpenOlat-Blog oder ein externer Blog ist, steht beim Anlegen fest und lässt sich später nicht mehr ändern.
+Ob ein Blog ein OpenOlat-Blog oder ein externer Blog ist, steht beim Anlegen fest.
 
 Im Folgenden erstellen Sie einen neuen OpenOlat-Blog.
 
@@ -154,7 +154,7 @@ Einen Blog, der ausserhalb von OpenOlat im Internet erscheint, zeigen Sie über 
 
 Klicken Sie im Tab "Blog-Lerninhalt" statt auf "Erstellen" auf "Per URL einbinden". Tragen Sie im Dialog im Feld "URL" die Adresse des RSS-Feeds ein. Erkennt OpenOlat den Blog, sind danach die Felder "Typ" und "Titel der Lernressource" ausgefüllt. Klicken Sie auf "Einbinden".
 
-Der Feed muss über das öffentliche Internet erreichbar sein, denn OpenOlat ruft ihn vom Server aus ab. Ist in der System-Administration unter `Administration > Login > Sicherheit` der Schutz "SSRF-Mitigation" eingeschaltet, ruft OpenOlat keinen Feed aus dem lokalen Netz ab, etwa von einem Server im Netz Ihrer Organisation, siehe [Sicherheit](../../manual_admin/administration/Login_Security.de.md#ssrf).
+Der Feed muss über das öffentliche Internet erreichbar sein, denn OpenOlat ruft ihn vom Server aus ab. Ist in der System-Administration unter `Administration > Login > Sicherheit` der Schutz "SSRF-Mitigation" eingeschaltet, ruft OpenOlat keinen Feed aus dem lokalen Netz ab, etwa von einem Server im Netz Ihrer Organisation, siehe [Sicherheit](../../manual_admin/administration/Login_Security.de.md#ssrf). Für einen solchen Feed wenden Sie sich an Ihre Systemadministration.
 
 Anschliessend zeigt der Kurs die Einträge des externen Blogs. Je nach Einstellung lassen sie sich mit Sternen bewerten und kommentieren. Die Kommentare sind nur im Kurs sichtbar, nicht im externen Blog.
 
@@ -166,6 +166,7 @@ Anschliessend zeigt der Kurs die Einträge des externen Blogs. Je nach Einstellu
 
 **Auf dieser Seite erwähnt**<br>
 [Wie erstelle ich meinen ersten OpenOlat-Kurs? >](../my_first_course/my_first_course.de.md)<br>
+[Kursbausteine im Kurseditor >](../../manual_user/learningresources/General_Configuration_of_Course_Elements.de.md)<br>
 [Sicherheit >](../../manual_admin/administration/Login_Security.de.md)
 
 **Weiterführend**<br>

@@ -61,31 +61,27 @@ e) Now enter a suitable title in the tab "Title and description" and save the co
 
 ## Step 2: Create Content Package (Learning Resource) 
 
-a) Switch to the "Learning content" tab and click on "Select, create or import CP learning content".
+a) Switch to the "Learning content" tab. As long as no content package is embedded, the tab shows "No CP learning content selected yet" with three buttons:
 
-![New course element without CP learning content, the Learning content tab and the button Select, create or import CP learning content highlighted, which adds the content package](assets/content_package_learning_content_tab_v1_en.png){ class="shadow lightbox" title="Course element CP learning content in the course editor · 2026.11.06" }
-
-b) In the dialog that opens, you can
-
-* create a new content package,
-* select a content package that is already available as a learning resource in OpenOlat,
-* or import a content package that you have as a ZIP file (e.g. by exporting it from another system).
+* "Select": You select a content package that is already available as a learning resource in OpenOlat. How the dialog "Select CP learning content" works is described under [Selecting a learning resource](../../manual_user/learningresources/General_Configuration_of_Course_Elements.md#select_learning_resource).
+* "Create": You create a new content package.
+* "Import": You import a content package that you have as a ZIP file (e.g. by exporting it from another system).
 
 In the following, we assume that you want to create a new content package.
 
-c) Click the "Create" button.
+b) Click the "Create" button.
 
-![Dialog with the Create button for a new content package, next to it Import file for a ZIP file and below the list of existing CP learning contents to select, Create highlighted](assets/content_package_select_create_import_v1_en.png){ class="shadow lightbox" title="Dialog Select, create or import CP learning content · 2026.11.06" }
+![The course element without CP learning content shows the three ways Select, Create and Import in the Learning content tab, which add the content package to the course element](assets/content_package_learning_content_tab_v2_en.png){ class="shadow lightbox" title="Course element CP learning content in the course editor · 2026.12.17" }
 
-d) Enter a title for your CP learning resource and confirm with "Create".
+c) Enter a title for your CP learning resource and confirm with "Create".
 
-![Mandatory field Title with the entry My first content package, below it Reference, Subjects / Catalog and Administrative access](assets/cp_title_v1_en.png){ class="shadow lightbox" title="Dialog Create CP learning content" }
+![In the Create CP learning content dialog, you enter the name of the content package in the mandatory field Title and confirm with Create](assets/content_package_create_dialog_v1_en.png){ class="shadow lightbox" title="Create CP learning content dialog · 2026.12.18" }
 
 Done. Now a new learning resource is created. You can now define further settings and design the content.
 
 !!! tip "Tip"
 
-    Alternatively, a CP learning content (like all other learning resources) can also be created in the authoring area and then integrated in the desired course in the course editor in the tab "Learning content". 
+    Alternatively, a CP learning content (like all other learning resources) can also be created in the authoring area and then integrated in the desired course in the course editor in the tab "Learning content" via "Select". 
 
     This procedure makes it clear that learning resources are cross-course elements and their integration in the selected course is only one of the possible uses. 
 
@@ -106,13 +102,13 @@ Done. Now a new learning resource is created. You can now define further setting
     However, you can also use another editor to create it and then import the zip file created there.
 
 
-<h3> a) Edit learning resource (open preview)</h3>
+<h3> a) Open the learning resource</h3>
 
-Open the course editor and click "Edit" in the "Learning content" tab. The "Replace CP learning content" button next to it adds a different content package to the course element instead.
+Open the course editor and click "Edit learning resource" in the "Learning content" tab. The "Replace" button adds a different content package to the course element instead, see [Selecting a learning resource](../../manual_user/learningresources/General_Configuration_of_Course_Elements.md#select_learning_resource).
 
-![Learning content tab with the selected CP learning content My first content package, the Edit button for the preview highlighted](assets/content_package_edit_button_v1_en.png){ class="shadow lightbox" title="Course element CP learning content in the course editor · 2026.11.06" }
+![In the Learning content tab with the selected CP learning content, Edit learning resource opens the content package](assets/content_package_edit_button_v2_en.png){ class="shadow lightbox" title="Course element CP learning content in the course editor · 2026.12.17" }
 
-"Edit" takes you to the preview of your content package. A newly created content package contains a first page with placeholder text.
+"Edit learning resource" opens your content package as a learning resource. You see the button as owner of the learning resource, or as administrator or learning resource manager of its organisation. A newly created content package contains a first page with placeholder text. The "Preview" button in the same tab shows the content package as participants see it in the course, even before you publish the course.
 
 
 <h3> b) Open the CP editor</h3>
@@ -162,9 +158,9 @@ Within a content package there are usually different pages and also subfolders. 
 
 This navigation within the content package can be transferred to the menu of the OpenOlat course. This simplifies the navigation for the learners.
 
-In a new course element, the option "Show CP navigation within the course menu" is already activated. You find the option in the course editor in the "Learning content" tab of the course element. If you do not want to show the navigation in the course menu, deactivate the option and save.
+In a new course element, the option "Show CP navigation within the course menu" is already activated. You find the option in the course editor in the "Learning content" tab of the course element, in the "Display" section. If you do not want to show the navigation in the course menu, deactivate the option and save.
 
-![Learning content tab with the Display section, the activated option Show CP navigation within the course menu highlighted, which adds the pages of the content package to the course menu](assets/content_package_navigation_option_v1_en.png){ class="shadow lightbox" title="Course element CP learning content in the course editor · 2026.11.06" }
+![The option Show CP navigation within the course menu in the Display section adds the pages of the content package to the course menu](assets/content_package_navigation_option_v2_en.png){ class="shadow lightbox" title="Course element CP learning content in the course editor · 2026.12.17" }
 
 ---
 
@@ -180,6 +176,7 @@ The content package is now included and participants can read the content.
 ## Further information {: #further_information}
 
 [How do I create my first OpenOlat course? >](../my_first_course/my_first_course.md)<br>
+[Course elements in the Course editor >](../../manual_user/learningresources/General_Configuration_of_Course_Elements.md)<br>
 [Course Element "CP learning content" >](../../manual_user/learningresources/Course_Element_CP_Learning_Content.md)<br>
 [Create CP learning content >](../../manual_user/learningresources/CP_Editor.md)
 
