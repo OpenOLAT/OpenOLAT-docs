@@ -151,7 +151,7 @@ Mit "Export starten" erzeugt OpenOlat die zip-Datei mit den Testresultaten. Soba
 
 Die erstellten zip-Dateien stehen darunter im "Exportverlauf", jeweils 10 Tage lang. Entpacken Sie die zip-Datei, um auf die einzelnen Dateien zuzugreifen.
 
-#### PDF-Dateien in der zip-Datei [:octicons-tag-16:{ title="ab Release 21.1 (OO-9600)" }](https://track.frentix.com/issue/OO-9600) {: #pdf_files}
+### PDF-Dateien in der zip-Datei [:octicons-tag-16:{ title="ab Release 21.1 (OO-9600)" }](https://track.frentix.com/issue/OO-9600) {: #pdf_files}
 
 Wer exportierte Resultate druckt, ablegt oder weitergibt, erkennt am Dateinamen, zu welcher Person und zu welchem Test eine PDF-Datei gehört. Der Name setzt sich aus diesen Teilen zusammen, jeweils durch einen Unterstrich getrennt:
 
@@ -172,7 +172,7 @@ In beiden Fällen bleiben die Ordner der Teilnehmenden mit HTML-Dokument und Roh
 
 Die Option "Alle PDF-Dateien in einem Ordner" gibt es nur beim Export über den Button "Resultate exportieren". Die Kursarchivierung legt die PDF-Dateien immer im Ordner der Teilnehmer:in ab, mit demselben Aufbau des Dateinamens.
 
-#### Punktespalten in der Excel-Datei [:octicons-tag-16:{ title="ab Release 21.1 (OO-9599)" }](https://track.frentix.com/issue/OO-9599) {: #score_columns}
+### Punktespalten in der Excel-Datei [:octicons-tag-16:{ title="ab Release 21.1 (OO-9599)" }](https://track.frentix.com/issue/OO-9599) {: #score_columns}
 
 Wer die Resultate auswertet, sieht in der Excel-Datei mit den Rohdaten, welcher Teil der Punkte aus der Antwort stammt und welcher aus einer nachträglichen Korrektur. Je Testversuch enthält die Datei diese Spalten:
 
@@ -184,7 +184,7 @@ Wer die Resultate auswertet, sieht in der Excel-Datei mit den Rohdaten, welcher 
 
 Je Frage steht in der Spalte "Pkt" die Punktzahl der Frage. Bei automatisch korrigierten Fragen folgt die Spalte "Anpassung" mit dem Betrag, um den die Punkte angepasst wurden. Wie eine Anpassung entsteht, steht auf der Seite [Tests bewerten](../learningresources/Assessing_tests.de.md#adjust_score). Dieselbe Excel-Datei erhalten Sie in den Teststatistiken über "Rohdaten herunterladen".
 
-#### Sheet "Exportinformationen" [:octicons-tag-16:{ title="ab Release 21.1.1 (OO-9812)" }](https://track.frentix.com/issue/OO-9812) {: #export_information}
+### Sheet "Exportinformationen" [:octicons-tag-16:{ title="ab Release 21.1.1 (OO-9812)" }](https://track.frentix.com/issue/OO-9812) {: #export_information}
 
 Wer exportierte Rohdaten weiterverarbeitet oder ausserhalb von OpenOlat ablegt, erkennt am Sheet "Exportinformationen", aus welchem Kurs und welchem Kursbaustein die Datei stammt und wann und von wem sie erstellt wurde. Das Sheet steht als letztes Sheet in jeder Excel-Datei mit Testresultaten, gleich ob die Datei aus "Resultate exportieren", aus "Rohdaten herunterladen" in den [Teststatistiken](Statistics_Test.de.md) oder aus der [Kursarchivierung](Course_Archiving/index.de.md) stammt. Es hat die Spalten "Information" und "Wert" und diese Zeilen:
 

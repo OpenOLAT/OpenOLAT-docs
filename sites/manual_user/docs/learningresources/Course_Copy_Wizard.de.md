@@ -2,7 +2,7 @@
 
 Bereiten Sie einen Lernpfadkurs für einen neuen Durchlauf vor, kopieren Sie ihn mit dem Assistenten (in OpenOlat "Wizard"). Er führt Sie Schritt für Schritt durch die Kopie, und Sie wählen dabei aus, welche Kursobjekte die Kopie übernimmt.
 
-![Menüpunkt Kopieren mit Wizard markiert, direkt darüber der Menüpunkt Kopieren](assets/course_copy_with_wizard_v1_de.png){ class="shadow lightbox" title="Menü Administration eines Kurses" }
+![Im Menü Administration des Kurses öffnet Kopieren mit Wizard den Assistenten, direkt darüber liegt Kopieren für die einfache Kopie](assets/course_copy_with_wizard_v2_de.png){ class="shadow lightbox" title="Menü Administration eines Kurses · 2026.12.18" }
 
 Sie finden diese Option im Kurs unter `Kurs > Administration > Kopieren mit Wizard`. Sie steht Besitzer:innen des Kurses mit der Rolle Autor:in, Lernressourcenverwalter:innen und Administrator:innen zur Verfügung. Weitere Autor:innen erhalten sie, wenn unter `Kurs > Administration > Einstellungen > Tab "Freigabe"` bei "Autor:innen können" die Auswahl "kopieren" angekreuzt ist.
 

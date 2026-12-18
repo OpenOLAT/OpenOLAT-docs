@@ -107,6 +107,6 @@ With "Save and finish" participants submit the completed form. After that they c
 **Further reading**<br>
 [Course Element "Survey" >](../learningresources/Course_Element_Survey.md)<br>
 [Forms in courses >](../learningresources/Forms_in_Courses.md)<br>
-[Course Administration: Archiving & Reports >](Course_Archiving/index.md)
+[Course Administration: Archiving & Reporting >](Course_Archiving/index.md)
 
 [To the top of the page ^](#course_element_form)

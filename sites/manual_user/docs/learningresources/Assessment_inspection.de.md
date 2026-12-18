@@ -65,25 +65,23 @@ Unter dieser Legende stehen die "Herunterladbare Konfigurationsdatei", der "Hinw
 
 #### Konfiguration anhand der Vorlage {: #seb_template_configuration}
 
-Unter dieser Legende werden die aus der gewählten Vorlage übernommenen Detaileinstellungen angezeigt.
-
+Unter dieser Legende werden die aus der gewählten Vorlage übernommenen Detaileinstellungen angezeigt.<br>
 ![Aus der Vorlage übernommene SEB-Detaileinstellungen wie Browser-Ansichtsmodus, Taskleiste und Konfigurationsschlüssel, schreibgeschützt](assets/assessment_management_create_exam_setting_tab_seb_config_v1_de.png){ class="shadow lightbox" title="Legende Konfiguration anhand der Vorlage" }
 
 !!! tip "Voraussetzung"
     Die Vorlagenauswahl steht nur zur Verfügung, wenn in der System-Administration unter `Administration > e-Assessment > Prüfungsverwaltung > Tab "Safe-Exam-Browser-Konfiguration"` mindestens eine aktive Vorlage angelegt wurde.
 
-<br>
 
 
 ## Planung von Einsichtnahmen durch Betreuer:innen
 
 Als Betreuer:in organisieren Sie im Bewertungswerkzeug unter "Prüfungseinsicht" die Einsichtnahmen für einzelne oder mehrere Prüfungsteilnehmer:innen, zum Beispiel nur für jene, die ausdrücklich eine Einsichtnahme wünschen.
 
-![Tab Prüfungseinsicht und Button "Teilnehmer:in hinzufügen" markiert](assets/assessment_management_inspection_new_v1_de.png){ class="shadow lightbox" title="Bewertungswerkzeug eines Kurses" }
+![Im Bewertungswerkzeug öffnet der Menüpunkt Prüfungseinsicht die Liste der Einsichtnahmen, der Button Teilnehmer:in hinzufügen startet die Planung](assets/assessment_management_inspection_new_v2_de.png){ class="shadow lightbox" title="Prüfungseinsicht im Bewertungswerkzeug · 2026.12.18" }
 
 Der Button "Teilnehmer:in hinzufügen" öffnet den Assistenten "Prüfungseinsicht gewähren", der Sie durch die Schritte führt. Sie bestimmen zum Beispiel den Termin und wählen eines der Ablaufschemata (Konfiguration), die Kursbesitzer:innen vorbereitet haben, wie im Abschnitt «Konfiguration eines Ablaufschemas für eine Einsichtnahme» oben beschrieben. So gelten für alle Einsichtnehmenden die gleichen Bedingungen.
 
-![Auswahl von Konfiguration und Einsichtszeitraum markiert](assets/assessment_management_inspection_select_config_v1_de.png){ class="shadow lightbox" title="Assistent Prüfungseinsicht gewähren" }
+![Im Schritt Prüfungseinsicht wählen Sie die Konfiguration und den Einsichtszeitraum, darunter fasst eine Box die Bedingungen der gewählten Konfiguration zusammen](assets/assessment_management_inspection_select_config_v2_de.png){ class="shadow lightbox" title="Assistent Prüfungseinsicht gewähren, Schritt Prüfungseinsicht · 2026.12.18" }
 
 
 Die Termine zur Einsichtnahme können bereits vor Durchführung der Prüfung geplant werden.

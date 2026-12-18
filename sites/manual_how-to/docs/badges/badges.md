@@ -75,9 +75,9 @@ There you add new badges to your course with the button "Create a new badge".
 
 A wizard will start and guide you step by step through the creation process.
 
-![Menu Administration of a course with the highlighted entry Badges](assets/badges_create_menu_v1_de.png){ class="shadow lightbox" title="Menu Administration in the course" }
+![Menu Administration in the course with the entry Badges, which opens the badges of the course](assets/badges_create_menu_v2_en.png){ class="shadow lightbox" title="Menu Administration in the course · 2026.12.18" }
 
-![Empty badge list with the button for creating a new badge](assets/badges_create_new_v1_de.png){ class="shadow lightbox" title="Page Badges in the course administration" }
+![Badge list of the course with the button Create a new badge, which starts the wizard](assets/badges_create_new_v2_en.png){ class="shadow lightbox" title="Page Badges in the course administration · 2026.12.18" }
 
 The wizard has four to seven steps. Which steps appear depends on the starting point, on the selected image and on whether the course already has participants. The following sections are in the order of the wizard.
 
@@ -91,20 +91,20 @@ If badges already exist in courses you own, the wizard starts with the choice of
 
 In this step you select a template or upload your own image with the tile "Own badge". The SVG and PNG formats are supported.
 
-![Tile Own badge and twelve templates with thumbs up, star, cup and check mark on shield, circle or hexagon](assets/badges_create_wizard_step1_v1_de.png){ class="shadow lightbox" title="Step Image in the wizard" }
+![Tile Own badge for your own image and twelve templates with thumbs up, star, cup and check mark on shield, circle or hexagon](assets/badges_create_wizard_step1_v2_en.png){ class="shadow lightbox" title="Step Image in the wizard · 2026.12.18" }
 
 ### Customize template {: #create_customization}
 
 This step only appears for an SVG template with placeholders for background color or title. Such templates are provided by system administrators. You can then change colors and text in the template, for example the background color.
 
-![Selection list Background color with gold, silver, bronze and further colors, next to it the preview of the badge](assets/badges_create_wizard_step2_v1_de.png){ class="shadow lightbox" title="Step Customization in the wizard" }
+![Selection list Background color with the selected color Gold, next to it the preview of the badge](assets/badges_create_wizard_step2_v2_en.png){ class="shadow lightbox" title="Step Customization in the wizard · 2026.12.18" }
 
 
 ### Define award criteria {: #create_criteria}
 
 Under "Criteria description", enter what the person has achieved. Under "Award procedure", select "Award automatically" or "Award manually only". Badges based on criteria can also be awarded manually.
 
-![Mandatory field Criteria description, award procedure Award automatically or Award manually only, below the condition Course passed](assets/badges_create_wizard_step3_v1_de.png){ class="shadow lightbox" title="Step Award criteria in the wizard" }
+![Mandatory field Criteria description, award procedure Award automatically or Award manually only, below the condition Course is passed](assets/badges_create_wizard_step3_v2_en.png){ class="shadow lightbox" title="Step Award criteria in the wizard · 2026.12.18" }
 
 When badges are created with the wizard, the rules for awarding them are also defined. Criteria/conditions can be
 
@@ -123,23 +123,23 @@ The criteria "Course is passed" and "Course score" need an assessment of the cou
 
 ### Details & validity period {: #create_details}
 
-Mandatory details are the name and description of the badge as well as the issuer. Under "Language", you specify in which language the badge is issued. For the issuer you can additionally enter an issuer URL and an issuer email. Under "Expiration", select "Never" or "Valid for" with a validity period, for example 12 months. OpenOlat assigns the version of the badge itself.
+Mandatory details are the name and description of the badge as well as the issuer. Under "Language", you specify in which language the badge is issued. For the issuer you can additionally enter an issuer URL and an issuer email. If LinkedIn organizations are added in the system administration, you can also select one of them under "LinkedIn organization". Under "Expiration", select "Never" or "Valid for" with a validity period, for example 12 months. OpenOlat assigns the version of the badge itself.
 
-![Mandatory fields Name, Description and Issuer, as well as Language, Issuer URL, Issuer email and Expiration with validity period](assets/badges_create_wizard_step4_v1_de.png){ class="shadow lightbox" title="Step Details in the wizard" }
+![Mandatory fields Name, Description and Issuer, as well as Language, Issuer URL, Issuer email, LinkedIn organization and Expiration with a validity period of 12 months](assets/badges_create_wizard_step4_v2_en.png){ class="shadow lightbox" title="Step Details in the wizard · 2026.12.18" }
 
 
 ### Summary {: #create_summary}
 
 You will receive a screen with a summary of all details and the rules for awarding for checking purposes.
 
-![Preview of the badge with name, language, description, expiration and the rule: if the course is passed, then the badge is awarded](assets/badges_create_wizard_step5_v1_de.png){ class="shadow lightbox" title="Step Summary in the wizard" }
+![Preview of the badge with name, language, description, badge expiry and the rule: if the course is passed, then the badge is awarded](assets/badges_create_wizard_step5_v2_en.png){ class="shadow lightbox" title="Step Summary in the wizard · 2026.12.18" }
 
 
 ### Recipients {: #create_recipients}
 
 This last step only appears if the course already has participants. With automatic awarding, the table shows which participants have already qualified for the badge according to the selected criteria. They receive the badge immediately after clicking "Finish". With manual awarding, you select here the participants who receive the badge after clicking "Finish".
 
-![Recipient preview with the person who receives the badge immediately after finishing](assets/badges_create_wizard_step6_v1_de.png){ class="shadow lightbox" title="Step Recipients in the wizard" }
+![Recipient preview for manual awarding: table of participants in which you tick who receives the badge after finishing](assets/badges_create_wizard_step6_v2_en.png){ class="shadow lightbox" title="Step Recipients in the wizard · 2026.12.18" }
 
 [To the top of the page ^](#badges)
 

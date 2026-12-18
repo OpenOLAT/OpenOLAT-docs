@@ -335,7 +335,7 @@ Resetting **individual** forms is **not** possible in the course element "Survey
 [Forms in courses >](../../manual_user/learningresources/Forms_in_Courses.md)<br>
 [Learning path course - Course editor >](../../manual_user/learningresources/Learning_path_course_Course_editor.md)<br>
 [Authoring - Overview >](../../manual_user/area_modules/Authoring/index.md)<br>
-[Course Administration: Archiving & Reports >](../../manual_user/learningresources/Course_Archiving/index.md)
+[Course Administration: Archiving & Reporting >](../../manual_user/learningresources/Course_Archiving/index.md)
 
 
 [To the top of the page ^](#survey)

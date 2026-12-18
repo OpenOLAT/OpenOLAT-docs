@@ -48,7 +48,7 @@ The other roles and their rights are determined in the respective project.
 
 Within a project, various roles can be assigned that only apply to the respective project.
 
-![Member list with roles and role permission matrix](assets/projects_membersmanagement_roles_v1_de.png){ class="shadow lightbox" title="Member management of a project" }
+![Members management of a project with the expanded area Roles and rights, which shows for each project role what it may do in the project, with the members and with the objects](assets/projects_membersmanagement_roles_v2_en.png){ class="shadow lightbox" title="Roles and rights in the members management of a project · 2026.12.18" }
 
 **Owner (Project owner)**
 
@@ -90,17 +90,17 @@ Within a project, various roles can be assigned that only apply to the respectiv
 
 As a rule, the leaders add the project members, in the project's "Members management" with "Add members". (As a rule, the project leadership lies with the person who creates the new project.) At the same time, they assign each member a role in the project.
 
-"Add members" opens a wizard. In its last step "E-Mail notification" you decide whether the new project members receive an e-mail with the link to the project. External members receive a link with their invitation. After opening the link, a wizard guides them through the registration, see [External members](#external_members).
+"Add members" opens a wizard. In its last step "E-mail notification" you decide whether the new project members receive an e-mail with the link to the project. External members receive a link with their invitation. After opening the link, a wizard guides them through the registration, see [External members](#external_members).
 
-![Marked entry Member management in the opened 3-dot menu](assets/projects_membersmanagement_open_v1_de.png){ class="shadow lightbox" title="3-dot menu of a project" }
+![Path to the members management: tab My projects, the opened project and, in the 3-dot menu at the top right, the entry Members management](assets/projects_membersmanagement_open_v2_en.png){ class="shadow lightbox" title="3-dot menu of a project in the My projects tab · 2026.12.18" }
 
-![Member list with the "Add members" button](assets/projects_membersmanagements_members_v1_de.png){ class="shadow lightbox" title="Member management of a project" }
+![Member list of a project with the role of each member and the button Add members, with which the leaders take in further persons](assets/projects_membersmanagements_members_v2_en.png){ class="shadow lightbox" title="Members management of a project · 2026.12.18" }
 
 ## External members {: #external_members}
 
-If people who are not registered as users in OpenOlat are also to work on the project, they can be invited as external members. Their usage period is limited to 180 days.
+If people who are not registered as users in OpenOlat are also to work on the project, they can be invited as external members. By default, their usage period is limited to 180 days, see [External users](Guest_and_invitation.md#externals).
 
-![Marked option "Invite external members" in the arrow menu next to the "Add members" button](assets/projects_membersmanagement_add_external_v1_de.png){ class="shadow lightbox" title="Member management of a project" }
+![Pulldown of the button Add members with the option Invite external members, with which persons without an OpenOlat account are invited](assets/projects_membersmanagement_add_external_v2_en.png){ class="shadow lightbox" title="Add members button in the members management of a project · 2026.12.18" }
 
 !!! info "Important"
 

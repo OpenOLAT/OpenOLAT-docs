@@ -21,12 +21,12 @@ Nach dem Öffnen des Autorenbereichs sehen Sie eine leere Liste, denn Sie haben 
 
 ![Tab Meine Einträge markiert, die Liste ist leer: keine Kurse oder Lernressourcen gefunden](assets/autorenbereich_meine_eintraege_leer_v1_de.png){ class="shadow lightbox" title="Tab Meine Einträge im Autorenbereich" }
 
-Wenn Sie die Suchmaske verwenden, finden Sie auch Kurse und Lernressourcen anderer Autoren. Allerdings nur solche,
+Wenn Sie den Tab "Suche" verwenden, finden Sie auch Kurse und Lernressourcen anderer Autoren. Allerdings nur solche,
 
 * die von den Autoren-Kollegen bereits veröffentlicht wurden 
 * und ein Zugriff durch andere Autoren erlaubt wurde.
 
-![Tab Suchmaske und Lupensymbol markiert, die Suche ohne Suchbegriff listet alle verfügbaren Kurse auf](assets/autorenbereich_suchmaske_v1_de.png){ class="shadow lightbox" title="Tab Suchmaske im Autorenbereich" }
+![Tab Suche im Autorenbereich: Ein Klick auf die Lupe ohne Suchbegriff listet alle verfügbaren Kurse und Lernressourcen auf, die Zahl der Einträge steht neben dem Suchfeld](assets/autorenbereich_suche_v2_de.png){ class="shadow lightbox" title="Tab Suche im Autorenbereich · 2026.12.18" }
 
 !!! note "Hinweis"
 
@@ -41,20 +41,20 @@ Wenn Sie die Suchmaske verwenden, finden Sie auch Kurse und Lernressourcen ander
 
 Der Button zum Erstellen neuer Kurse und anderer Lernressourcen befindet sich im Autorenbereich rechts oben. Erstellen Sie hier einen neuen Kurs.
 
-![Menü Erstellen geöffnet, Eintrag Kurs markiert](assets/kurs_erstellen_v1_de.png){ class="shadow lightbox" title="Button Erstellen im Autorenbereich" }
+![Menü Erstellen im Autorenbereich geöffnet, über den Eintrag Kurs legen Sie einen neuen Kurs an](assets/kurs_erstellen_v2_de.png){ class="shadow lightbox" title="Button Erstellen im Autorenbereich · 2026.12.18" }
 
 Gleich zu Beginn wählen Sie das Kursdesign: "Mit Lernpfad", "Mit Lernfortschritt" oder "Klassisch".
 
-![Kursdesign Mit Lernpfad markiert, daneben Mit Lernfortschritt und Klassisch](assets/kurs_erstellen_lernpfad_v1_de.png){ class="shadow lightbox" title="Dialog Kurs erstellen" }
+![Dialog Kurs erstellen mit den drei Kursdesigns Mit Lernpfad, Mit Lernfortschritt und Klassisch zur Wahl, ausgewählt ist Mit Lernpfad](assets/kurs_erstellen_lernpfad_v2_de.png){ class="shadow lightbox" title="Dialog Kurs erstellen · 2026.12.18" }
 
 Damit der Kurs gespeichert werden kann, braucht es zwingend einen Titel. Die weiteren Angaben können Sie auch zu einem späteren Zeitpunkt noch ergänzen und bearbeiten.
 
 
-![Pflichtfeld Titel markiert, eingetragen ist Mein erster Kurs](assets/kurs_erstellen_titel_v2_de.png){ class="shadow lightbox" title="Dialog Kurs erstellen" }
+![Pflichtfeld Titel im Dialog Kurs erstellen, die übrigen Angaben lassen sich später ergänzen](assets/kurs_erstellen_titel_v3_de.png){ class="shadow lightbox" title="Dialog Kurs erstellen · 2026.12.18" }
 
 Mit Klick auf die Hilfestellung "Kursdesigns im Vergleich" können Sie sich über die Unterschiede der Kursdesigns informieren.
 
-![Kursdesigns im Vergleich aufgeklappt: Tabelle zu Mit Lernpfad, Mit Lernfortschritt und Klassisch](assets/kurs_erstellen_hilfestellung_v2_de.png){ class="shadow lightbox" title="Hilfestellung im Dialog Kurs erstellen" }
+![Hilfestellung Kursdesigns im Vergleich aufgeklappt: eine Tabelle stellt Reihenfolge, Lernfortschritt, Menü-Navigation und Eignung der drei Kursdesigns einander gegenüber](assets/kurs_erstellen_hilfestellung_v3_de.png){ class="shadow lightbox" title="Hilfestellung im Dialog Kurs erstellen · 2026.12.18" }
 
 !!! note "Hinweis"
 
@@ -63,7 +63,7 @@ Mit Klick auf die Hilfestellung "Kursdesigns im Vergleich" können Sie sich übe
 
 (Den Kursassistenten öffnen Sie im Dialog "Kurs erstellen" mit dem Button rechts unten.)
 
-![Button Mit Kursassistent erstellen geöffnet, zur Wahl stehen Einfacher Kurs und Prüfungskurs](assets/kurs_erstellen_assistent_v2_de.png){ class="shadow lightbox" title="Dialog Kurs erstellen" }
+![Buttons unten im Dialog Kurs erstellen: Mit Kursassistent:in erstellen bietet Einfacher Kurs und Prüfungskurs an, Erstellen legt den Kurs ohne Assistent an](assets/kurs_erstellen_assistent_v3_de.png){ class="shadow lightbox" title="Dialog Kurs erstellen · 2026.12.18" }
 
 Klicken Sie zum Abschluss dieses Schritts auf "Erstellen".
 

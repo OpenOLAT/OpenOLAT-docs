@@ -150,7 +150,7 @@ With "Start export" OpenOlat generates the zip file containing the test results.
 
 The created zip files are listed below in the "Export history", each for 10 days. Unzip the zip file to access the individual files.
 
-#### PDF files in the zip file [:octicons-tag-16:{ title="from Release 21.1 (OO-9600)" }](https://track.frentix.com/issue/OO-9600) {: #pdf_files}
+### PDF files in the zip file [:octicons-tag-16:{ title="from Release 21.1 (OO-9600)" }](https://track.frentix.com/issue/OO-9600) {: #pdf_files}
 
 Whoever prints, files or passes on exported results can tell from the file name which person and which test a PDF file belongs to. The name is made up of these parts, each separated by an underscore:
 
@@ -171,7 +171,7 @@ In both cases, the folders of the participants with the HTML document and the ra
 
 The option "All PDF files in one folder" is only available for the export via the "Export results" button. The course archiving always places the PDF files in the folder of the participant, with the same structure of the file name.
 
-#### Score columns in the Excel file [:octicons-tag-16:{ title="from Release 21.1 (OO-9599)" }](https://track.frentix.com/issue/OO-9599) {: #score_columns}
+### Score columns in the Excel file [:octicons-tag-16:{ title="from Release 21.1 (OO-9599)" }](https://track.frentix.com/issue/OO-9599) {: #score_columns}
 
 Whoever evaluates the results sees in the Excel file with the raw data which part of the points comes from the answer and which from a later correction. For each test run, the file contains these columns:
 
@@ -183,7 +183,7 @@ Whoever evaluates the results sees in the Excel file with the raw data which par
 
 For each question, the column "Score" contains the score of the question. For automatically corrected questions, it is followed by the column "Adjustment" with the amount by which the points were adjusted. How an adjustment is made is described on the page [Assessing tests](../learningresources/Assessing_tests.md#adjust_score). You receive the same Excel file in the test statistics via "Download raw data".
 
-#### Sheet "Export information" [:octicons-tag-16:{ title="from Release 21.1.1 (OO-9812)" }](https://track.frentix.com/issue/OO-9812) {: #export_information}
+### Sheet "Export information" [:octicons-tag-16:{ title="from Release 21.1.1 (OO-9812)" }](https://track.frentix.com/issue/OO-9812) {: #export_information}
 
 Whoever processes exported raw data further or stores it outside OpenOlat recognises from the sheet "Export information" which course and which course element the file comes from, and when and by whom it was created. The sheet is the last sheet in every Excel file with test results, whether the file comes from "Export results", from "Download raw data" in the [test statistics](Statistics_Test.md) or from the [course archiving](Course_Archiving/index.md). It has the columns "Information" and "Value" and these rows:
 
@@ -220,7 +220,7 @@ If the test does not belong to a course, for example in the test statistics of a
 [Test statistics >](Statistics_Test.md)<br>
 [External Tools: Overview >](../../manual_admin/administration/External_Tools_-_Administration/index.md)<br>
 [Assessing tests >](../learningresources/Assessing_tests.md)<br>
-[Course Administration: Archiving & Reports >](Course_Archiving/index.md)<br>
+[Course Administration: Archiving & Reporting >](Course_Archiving/index.md)<br>
 [Evaluate and manage tests >](../learningresources/Course_Element_Test/Test_Results.md)
 
 **Further**<br>

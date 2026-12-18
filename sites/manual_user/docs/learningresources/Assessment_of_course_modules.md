@@ -83,7 +83,7 @@ With "Start export", OpenOlat creates the ZIP file in the background. It appears
 
 The report "Course results" contains, for each person, the score, the grade and "Passed" of every assessable course element, including scores awarded by hand:<br>
 `Course > Administration > Archiving & Reporting > Reports > Course results`<br>
-The page [Course Administration: Archiving & Reports](Course_Archiving/index.md#course-results) describes what the report contains. For a complete exam archive, store both files together: the ZIP file with the rubric forms and the report with score, grade and "Passed".
+The page [Course Administration: Archiving & Reporting](Course_Archiving/index.md#course-results) describes what the report contains. For a complete exam archive, store both files together: the ZIP file with the rubric forms and the report with score, grade and "Passed".
 
 ## Portfolio task [:octicons-tag-16:{ title="from Release 12.0 (OO-2923)" }](https://track.frentix.com/issue/OO-2923)
 For the course element "[Portfolio task](Creating_Portfolio_Tasks.md)", the 3-point menu offers the actions described above:
@@ -165,7 +165,7 @@ When the switch is on, the fields "Scaling factor" and "Score needed to pass" al
 [The form element rubric >](Form_Element_Rubric.md)<br>
 [Assessment tool - overview >](Assessment_tool_overview/index.md)<br>
 [Course Element "Assessment" >](Course_Element_Assessment.md)<br>
-[Course Administration: Archiving & Reports >](Course_Archiving/index.md)<br>
+[Course Administration: Archiving & Reporting >](Course_Archiving/index.md)<br>
 [Creating Portfolio Tasks >](Creating_Portfolio_Tasks.md)<br>
 [Portfolio assignment: Grading >](Portfolio_assignment_Grading.md)<br>
 [Course Element "SCORM 1.2" >](Course_Element_SCORM_Learning_Content.md)<br>

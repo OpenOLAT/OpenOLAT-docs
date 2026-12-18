@@ -75,9 +75,9 @@ Dort fügen Sie Ihrem Kurs mit dem Button "Einen neuen Badge erstellen" neue Bad
 
 Es startet ein Assistent, der Sie Schritt für Schritt durch die Erstellung führt.
 
-![Menü Administration eines Kurses mit dem markierten Eintrag Badges](assets/badges_create_menu_v1_de.png){ class="shadow lightbox" title="Menü Administration im Kurs" }
+![Menü Administration im Kurs mit dem Eintrag Badges, über den Sie die Badges des Kurses öffnen](assets/badges_create_menu_v2_de.png){ class="shadow lightbox" title="Menü Administration im Kurs · 2026.12.18" }
 
-![Leere Badge-Liste mit dem Button zum Erstellen eines neuen Badges](assets/badges_create_new_v1_de.png){ class="shadow lightbox" title="Seite Badges in der Kurs-Administration" }
+![Badge-Liste des Kurses mit dem Button Einen neuen Badge erstellen, der den Assistenten startet](assets/badges_create_new_v2_de.png){ class="shadow lightbox" title="Seite Badges in der Kurs-Administration · 2026.12.18" }
 
 Der Assistent hat vier bis sieben Schritte. Welche Schritte erscheinen, hängt vom Ausgangspunkt, vom gewählten Bild und davon ab, ob der Kurs schon Teilnehmer:innen hat. Die folgenden Abschnitte stehen in der Reihenfolge des Assistenten.
 
@@ -91,20 +91,20 @@ Gibt es in Kursen, die Sie besitzen, bereits Badges, beginnt der Assistent mit d
 
 In diesem Schritt wählen Sie eine Vorlage oder laden über die Kachel "Eigener Badge" ein eigenes Bild hoch. Unterstützt werden die Formate SVG und PNG.
 
-![Kachel Eigener Badge und zwölf Vorlagen mit Daumen, Stern, Pokal und Häkchen auf Schild, Kreis oder Sechseck](assets/badges_create_wizard_step1_v1_de.png){ class="shadow lightbox" title="Schritt Bild im Assistenten" }
+![Kachel Eigener Badge für ein eigenes Bild und zwölf Vorlagen mit Daumen, Stern, Pokal und Häkchen auf Schild, Kreis oder Sechseck](assets/badges_create_wizard_step1_v2_de.png){ class="shadow lightbox" title="Schritt Bild im Assistenten · 2026.12.18" }
 
 ### Vorlage anpassen {: #create_customization}
 
 Dieser Schritt erscheint nur bei einer SVG-Vorlage mit Platzhaltern für Hintergrundfarbe oder Titel. Solche Vorlagen stellen Systemadministrator:innen bereit. Dann können Sie Farben und Text in der Vorlage ändern, zum Beispiel die Hintergrundfarbe.
 
-![Auswahlliste Hintergrundfarbe mit Gold, Silber, Bronze und weiteren Farben, daneben die Vorschau des Badges](assets/badges_create_wizard_step2_v1_de.png){ class="shadow lightbox" title="Schritt Anpassung im Assistenten" }
+![Auswahlliste Hintergrundfarbe mit der gewählten Farbe Gold, daneben die Vorschau des Badges](assets/badges_create_wizard_step2_v2_de.png){ class="shadow lightbox" title="Schritt Anpassung im Assistenten · 2026.12.18" }
 
 
 ### Vergabekriterien festlegen {: #create_criteria}
 
 Geben Sie unter "Kriterien-Beschreibung" an, was die Person erreicht hat. Unter "Vergabeverfahren" wählen Sie "Automatisch vergeben" oder "Nur manuell vergeben". Badges, die auf Kriterien basieren, können auch manuell vergeben werden.
 
-![Pflichtfeld Kriterien-Beschreibung, Vergabeverfahren Automatisch vergeben oder Nur manuell vergeben, darunter die Bedingung Kurs bestanden](assets/badges_create_wizard_step3_v1_de.png){ class="shadow lightbox" title="Schritt Vergabekriterien im Assistenten" }
+![Pflichtfeld Kriterien-Beschreibung, Vergabeverfahren Automatisch vergeben oder Nur manuell vergeben, darunter die Bedingung Kurs bestanden](assets/badges_create_wizard_step3_v2_de.png){ class="shadow lightbox" title="Schritt Vergabekriterien im Assistenten · 2026.12.18" }
 
 Während der Erstellung von Badges mit dem Assistenten werden auch die Regeln für die Vergabe festgelegt. Kriterien/Bedingungen können sein
 
@@ -123,23 +123,23 @@ Für die Kriterien "Kurs bestanden" und "Kurs-Score" braucht der Kurs eine Bewer
 
 ### Details & Gültigkeitsdauer {: #create_details}
 
-Obligatorische Details sind der Name und die Beschreibung des Badges sowie der Herausgeber. Unter "Sprache" legen Sie fest, in welcher Sprache der Badge ausgestellt wird. Zum Herausgeber können Sie zusätzlich eine Herausgeber-URL und eine Herausgeber-E-Mail angeben. Unter "Verfall" wählen Sie "Nie" oder "Gültig für" mit einer Gültigkeitsdauer, z.B. 12 Monate. Die Version des Badges vergibt OpenOlat selbst.
+Obligatorische Details sind der Name und die Beschreibung des Badges sowie der Herausgeber. Unter "Sprache" legen Sie fest, in welcher Sprache der Badge ausgestellt wird. Zum Herausgeber können Sie zusätzlich eine Herausgeber-URL und eine Herausgeber-E-Mail angeben. Sind in der System-Administration LinkedIn-Organisationen erfasst, wählen Sie unter "LinkedIn-Organisation" zusätzlich eine davon aus. Unter "Verfall" wählen Sie "Nie" oder "Gültig für" mit einer Gültigkeitsdauer, z.B. 12 Monate. Die Version des Badges vergibt OpenOlat selbst.
 
-![Pflichtfelder Name, Beschreibung und Herausgeber, dazu Sprache, Herausgeber-URL, Herausgeber-E-Mail und Verfall mit Gültigkeitsdauer](assets/badges_create_wizard_step4_v1_de.png){ class="shadow lightbox" title="Schritt Details im Assistenten" }
+![Pflichtfelder Name, Beschreibung und Herausgeber, dazu Sprache, Herausgeber-URL, Herausgeber-E-Mail, LinkedIn-Organisation und Verfall mit einer Gültigkeitsdauer von 12 Monaten](assets/badges_create_wizard_step4_v2_de.png){ class="shadow lightbox" title="Schritt Details im Assistenten · 2026.12.18" }
 
 
 ### Zusammenfassung {: #create_summary}
 
 Zur Kontrolle erhalten Sie einen Bildschirm mit einer Zusammenfassung aller Details und der Regeln für die Vergabe.
 
-![Vorschau des Badges mit Name, Sprache, Beschreibung, Ablauf und der Regel: wenn der Kurs bestanden ist, dann wird der Badge vergeben](assets/badges_create_wizard_step5_v1_de.png){ class="shadow lightbox" title="Schritt Zusammenfassung im Assistenten" }
+![Vorschau des Badges mit Name, Sprache, Beschreibung, Ablauf des Badges und der Regel: wenn der Kurs bestanden ist, dann wird der Badge vergeben](assets/badges_create_wizard_step5_v2_de.png){ class="shadow lightbox" title="Schritt Zusammenfassung im Assistenten · 2026.12.18" }
 
 
 ### Empfänger {: #create_recipients}
 
 Dieser letzte Schritt erscheint nur, wenn der Kurs bereits Teilnehmer:innen hat. Bei automatischer Vergabe zeigt die Tabelle, welche Teilnehmer:innen sich bereits gemäss der gewählten Kriterien für den Badge qualifiziert haben. Sie erhalten den Badge unmittelbar nach dem Klick auf "Fertigstellen". Bei manueller Vergabe wählen Sie hier die Teilnehmer:innen, die den Badge nach dem Klick auf "Fertigstellen" erhalten.
 
-![Empfänger-Vorschau mit der Person, die den Badge nach Fertigstellen sofort erhält](assets/badges_create_wizard_step6_v1_de.png){ class="shadow lightbox" title="Schritt Empfänger im Assistenten" }
+![Empfänger-Vorschau bei manueller Vergabe: Tabelle der Teilnehmer:innen, in der Sie mit einem Häkchen wählen, wer den Badge nach Fertigstellen erhält](assets/badges_create_wizard_step6_v2_de.png){ class="shadow lightbox" title="Schritt Empfänger im Assistenten · 2026.12.18" }
 
 [Zum Seitenanfang ^](#badges)
 

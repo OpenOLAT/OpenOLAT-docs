@@ -27,7 +27,7 @@ A more extensive alternative to the self-test is the [course element "Practice"]
 **Mentioned on this page**<br>
 [Assessment >](Course_Elements/Assessment/index.md)<br>
 [Course Element "Test" >](Course_Element_Test/index.md)<br>
-[Course Administration: Archiving & Reports >](Course_Archiving/index.md)<br>
+[Course Administration: Archiving & Reporting >](Course_Archiving/index.md)<br>
 [How do I proceed when I create a test? >](../../manual_how-to/test_creation_procedure/test_creation_procedure.md)<br>
 [Configure tests >](../learningresources/Configure_tests.md)<br>
 [Tests at course level >](../learningresources/Tests_at_course_level.md)<br>

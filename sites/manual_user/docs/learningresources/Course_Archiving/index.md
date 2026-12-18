@@ -1,4 +1,4 @@
-# Course Administration: Archiving & Reports {: #course_archiving}
+# Course Administration: Archiving & Reporting {: #course_archiving}
 
 [:octicons-tag-16:{ title="from Release 19.0 (OO-7504)" }](https://track.frentix.com/issue/OO-7504){:target="_blank"}
 
@@ -104,11 +104,11 @@ All course archives are listed in the "Course archive management" tab.
 
 ### Surveys
 
-[Surveys](../Course_Element_Survey.md) have no entry of their own under "Archiving & Reports". A complete archive contains all surveys of the course. For a [partial archive](#partial_archive), you select them in the step "Select course elements".
+You archive [surveys](../Course_Element_Survey.md) under "Course archiving": a complete archive contains all surveys of the course. For a [partial archive](#partial_archive), you select them in the step "Select course elements".
 
 ### Tests
 
-[Tests](../Course_Element_Test/index.md) also have no entry of their own under "Archiving & Reports". A complete archive contains all tests of the course. For a [partial archive](#partial_archive), you select them in the step "Select course elements". Course elements "Self-test" are not included in the course archiving. In the ZIP file, each test is stored in a folder of its own.
+You also archive [tests](../Course_Element_Test/index.md) under "Course archiving": a complete archive contains all tests of the course. For a [partial archive](#partial_archive), you select them in the step "Select course elements". Course elements "Self-test" are not included in the course archiving. In the ZIP file, each test is stored in a folder of its own.
 
 Archived tests are saved on a personalized basis and contain all test results. Every Excel file with test results in the archive contains the sheet "Export information" with course, course element, time and the person who created the archive, see [Export tests](../Test_export.md#export_information). [:octicons-tag-16:{ title="from Release 21.1.1 (OO-9812)" }](https://track.frentix.com/issue/OO-9812)
 

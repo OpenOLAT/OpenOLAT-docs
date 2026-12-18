@@ -20,12 +20,12 @@ After opening the authoring area, you will see an empty list, because you have n
 
 ![Tab My entries highlighted, the list is empty: no courses or learning resources found](assets/authoring_my_entries_empty_v1_en.png){ class="shadow lightbox" title="Tab My entries in Authoring" }
 
-If you use the search mask, you will also find courses and learning resources from other authors. However, only those,
+If you use the tab "Search form", you will also find courses and learning resources from other authors. However, only those,
 
 * which have already been published by fellow authors 
 * and access by other authors has been allowed.
 
-![Tab Search form and magnifying glass highlighted, a search without search term lists all available courses](assets/authoring_search_form_v1_en.png){ class="shadow lightbox" title="Tab Search form in Authoring" }
+![Tab Search form in Authoring: a click on the magnifying glass without a search term lists all available courses and learning resources, the number of entries appears next to the search field](assets/authoring_search_form_v2_en.png){ class="shadow lightbox" title="Tab Search form in Authoring · 2026.12.18" }
 
 !!! note "Note"
 
@@ -40,19 +40,19 @@ If you use the search mask, you will also find courses and learning resources fr
 
 The button for creating new courses and other learning resources is located in the authoring area in the upper right corner. Create a new course here.
 
-![Menu Create opened, entry Course highlighted](assets/course_create_v1_en.png){ class="shadow lightbox" title="Button Create in Authoring" }
+![Menu Create in Authoring opened, the entry Course creates a new course](assets/course_create_v2_en.png){ class="shadow lightbox" title="Button Create in Authoring · 2026.12.18" }
 
 Right at the beginning you choose the course design: "With learning path", "With learning progress" or "Classic".
 
-![Course design With learning path highlighted, next to With learning progress and Classic](assets/course_create_learning_path_v1_en.png){ class="shadow lightbox" title="Dialog Create course" }
+![Dialog Create course with the three course designs With learning path, With learning progress and Classic to choose from, With learning path is selected](assets/course_create_learning_path_v2_en.png){ class="shadow lightbox" title="Dialog Create course · 2026.12.18" }
 
 In order for the course to be saved, it is mandatory to have a title. The other information you can also add and edit at a later time.
 
-![Mandatory field Title highlighted, filled in with My first course](assets/course_create_title_v2_en.png){ class="shadow lightbox" title="Dialog Create course" }
+![Mandatory field Title in the dialog Create course, the other information can be added later](assets/course_create_title_v3_en.png){ class="shadow lightbox" title="Dialog Create course · 2026.12.18" }
 
 By clicking on the help "Course designs in comparison" you can learn about the differences of the course designs.
 
-![Course designs in comparison expanded: table of With learning path, With learning progress and Classic](assets/course_create_assistance_v2_en.png){ class="shadow lightbox" title="Assistance in the dialog Create course" }
+![Assistance Course designs in comparison expanded: a table compares sequence, learning progress, menu navigation and suitability of the three course designs](assets/course_create_assistance_v3_en.png){ class="shadow lightbox" title="Assistance in the dialog Create course · 2026.12.18" }
 
 !!! note "Note"
 
@@ -61,7 +61,7 @@ By clicking on the help "Course designs in comparison" you can learn about the d
 
 (You open the course wizard in the dialog "Create course" with the button in the lower right corner.)
 
-![Button Create with course wizard opened, offering Simple course and Exam course](assets/course_create_wizard_v2_en.png){ class="shadow lightbox" title="Dialog Create course" }
+![Buttons at the bottom of the dialog Create course: Create with course wizard offers Simple course and Exam course, Create creates the course without a wizard](assets/course_create_wizard_v3_en.png){ class="shadow lightbox" title="Dialog Create course · 2026.12.18" }
 
 To complete this step, click on "Create".
 

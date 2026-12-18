@@ -2,7 +2,7 @@
 
 If you prepare a learning path course for a new run, copy it with the wizard. It guides you step by step through the copy, and you select which course objects the copy takes over.
 
-![Menu item Copy with wizard highlighted, directly above it the menu item Copy](assets/course_copy_with_wizard_v1_de.png){ class="shadow lightbox" title="Administration menu of a course" }
+![In the Administration menu of the course, Copy with wizard opens the wizard, directly above it Copy makes a simple copy](assets/course_copy_with_wizard_v2_en.png){ class="shadow lightbox" title="Administration menu of a course · 2026.12.18" }
 
 You can find this option in the course under `Course > Administration > Copy with wizard`. It is available to course owners with the role Author, learning resource managers and administrators. Other authors get it if "copy" is checked under "Authors can" in `Course > Administration > Settings > Tab "Share"`.
 

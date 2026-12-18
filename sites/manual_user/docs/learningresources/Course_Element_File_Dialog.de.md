@@ -131,7 +131,7 @@ Es kann ein einzelner Beitrag, ein ganzer Diskussionsfaden oder ein Teil eines D
 
 ![Menüpunkt "Verschieben in anderes Forum" bei einem Diskussionsbeitrag](assets/Dateidiskussion_verschieben.jpg){ class="shadow lightbox" title="Beitragsmenü in der Kursansicht" }
 
-Den Assistenten zum Verschieben öffnen Sie im Menü des Beitrags mit "Verschieben in anderes Forum". Im Schritt "Mail verschicken" entscheiden Sie, ob die betroffenen Diskussionsteilnehmer:innen eine Mail über das Verschieben ihrer Beiträge erhalten.
+Den Assistenten zum Verschieben öffnen Sie im Menü des Beitrags mit "Verschieben in anderes Forum". Im Schritt "Mail versenden" entscheiden Sie, ob die betroffenen Diskussionsteilnehmer:innen eine Mail über das Verschieben ihrer Beiträge erhalten.
 
 ![Assistent zum Verschieben eines Diskussionsfadens: Kurs, Forum und Diskussionsfaden auswählen](assets/course_element_file_dialog_beitrag_verschieben_v1_de.png){ class="shadow lightbox" title="Assistent Diskussionsfaden verschieben" }
 

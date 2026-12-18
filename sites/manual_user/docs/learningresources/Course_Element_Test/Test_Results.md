@@ -127,7 +127,7 @@ You can also download the raw data of tests via the [test statistics](../Statist
 [Assessment management: Assessment mode >](../Assessment_mode.md)<br>
 [Coaching - Overview >](../../area_modules/Coaching/index.md)<br>
 [Coaching - Assessment Orders >](../../area_modules/Coaching_Assessment_Orders.md)<br>
-[Course Administration: Archiving & Reports >](../Course_Archiving/index.md)<br>
+[Course Administration: Archiving & Reporting >](../Course_Archiving/index.md)<br>
 [Export tests >](../Test_export.md)<br>
 [Test statistics >](../Statistics_Test.md)
 

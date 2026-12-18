@@ -94,7 +94,7 @@ As long as a global badge has the status "Preparation", you edit it in the "Glob
 You award a global badge manually in the system administration under:<br>
 `Administration > e-Assessment > OpenBadges > Tab "Global badges" > "Badge name" > Tab "Overview" > Button "Award manually"`
 
-![Path to the button Award manually via e-Assessment, OpenBadges, tab Global badges, the selected badge and tab Overview](assets/badges_global_manually_v4_en.png){ class="shadow lightbox" title="Overview tab of a global badge under OpenBadges in the system administration · 2026.11.18" }
+![Path to the button Award manually via e-Assessment, OpenBadges, tab Global badges, the selected badge and tab Overview](assets/badges_global_manually_v5_en.png){ class="shadow lightbox" title="Overview tab of a global badge under OpenBadges in the system administration · 2026.12.18" }
 
 You also find the same button in the list of the "Global badges" tab, in the details of a row and in the "More actions" menu. The button opens a separate wizard for awarding, which names the badge in its title ("Award global badge …"). In the "User search" step you select the persons, in the "Review" step you check the selection. With "Finish" the selected persons receive the badge. You see who has already received the badge in the "Recipients" tab next to the "Overview" tab.
 

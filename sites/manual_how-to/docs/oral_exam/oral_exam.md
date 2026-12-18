@@ -319,7 +319,7 @@ You receive a ZIP file with an Excel file: one row per person with the result of
 
 More details on the exam, such as score, grade, "Passed", the comments for participants and coaches and the number of attempts, are provided by the additional report "Course results":<br>
 `Course > Administration > Archiving & Reporting > Reports > Course results`<br>
-The report is an Excel file (`Course_results.xlsx`) in a ZIP file, with one row per person and columns per assessable course element. More on this on the page [Course Administration: Archiving & Reports](../../manual_user/learningresources/Course_Archiving/index.md#course-results).
+The report is an Excel file (`Course_results.xlsx`) in a ZIP file, with one row per person and columns per assessable course element. More on this on the page [Course Administration: Archiving & Reporting](../../manual_user/learningresources/Course_Archiving/index.md#course-results).
 
 
 ### Statistic {: #step_7_statistics}
@@ -405,7 +405,7 @@ Yes. Combine the course with a video conferencing system (e.g. the integrated Bi
 [The form editor >](../../manual_user/learningresources/Form_Editor/index.md)<br>
 [Members management >](../../manual_user/learningresources/Members_management.md)<br>
 [Assessment of course modules >](../../manual_user/learningresources/Assessment_of_course_modules.md)<br>
-[Course Administration: Archiving & Reports >](../../manual_user/learningresources/Course_Archiving/index.md)<br>
+[Course Administration: Archiving & Reporting >](../../manual_user/learningresources/Course_Archiving/index.md)<br>
 [Course Settings - Tab Assessment >](../../manual_user/learningresources/Course_Settings_Assessment/index.md)<br>
 [Course Settings - Tab Assessment: Certificates and recertification >](../../manual_user/learningresources/Course_Settings_Assessment_Certificate.md)
 

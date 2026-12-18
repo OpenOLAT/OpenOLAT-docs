@@ -31,7 +31,7 @@ The button opens a wizard with four steps.
 
 ### Steps in the wizard {: #import_steps}
 
-![Four steps of the wizard: Select course, Select course elements, Confirm course elements, Select files](assets/Weg_importieren_KB.png){ class="shadow lightbox" title="Import course elements wizard" }
+![The wizard leads through four steps: Select course, Select course elements, Confirm course elements and Select files](assets/deleting_moving_copying_import_steps_v1_en.png){ class="shadow lightbox" title="Import course elements wizard · 2026.12.18" }
 
 1. **Select course**: You select the course in which the course elements to be copied are located.
 2. **Select course elements**: You select the course elements you want to transfer. Subordinate course elements are selected automatically. If you do not need one of them, remove the check mark.

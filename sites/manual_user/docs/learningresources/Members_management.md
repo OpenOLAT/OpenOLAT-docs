@@ -272,7 +272,7 @@ If course-related terms of use or the course-related privacy policy are [activat
 [Roles and Rights: Which roles are available? >](../basic_concepts/Roles/index.md)<br>
 [Coaching - People >](../area_modules/Coaching_People/index.md)<br>
 [Module Privacy >](../../manual_admin/administration/Modules_Privacy.md)<br>
-[Course Administration: Archiving & Reports >](Course_Archiving/index.md)<br>
+[Course Administration: Archiving & Reporting >](Course_Archiving/index.md)<br>
 [Course Administration: Overview >](Administration/index.md)<br>
 [Learning path course - Overview >](Learning_path_course/index.md)<br>
 [Toolbar >](Course_Settings_Toolbar.md)<br>

@@ -51,13 +51,13 @@ The generated zip files are then listed at the bottom of the screen and can be d
 
 With the wizard, you reset the data of several participants and course elements in one go. You start it in the assessment tool with the "Reset data" button at the top right: `Course > Administration > Assessment tool`. The button of the same name above the table of participants only appears once you have selected people, and resets without the wizard, see [below](#members).
 
-![Button "Reset data" at the top right](assets/assessment_tool_reset_data_wizard1_v1_de.png){ class="shadow lightbox" title="Overview of the assessment tool" }
+![Assessment tool with the "Reset data" button at the top right, which starts the wizard](assets/assessment_tool_reset_data_wizard1_v2_en.png){ class="shadow lightbox" title="Assessment tool > Overview · 2026.12.18" }
 
-![Choice between "Entire course"/"Selected course elements" and "All participants"/"Selected participants"](assets/assessment_tool_reset_data_wizard2_v1_de.png){ class="shadow lightbox" title="Wizard step General selection" }
+![Step "General selection" with the preselected options "Entire course" and "All participants", which you can narrow down to selected course elements or participants](assets/assessment_tool_reset_data_wizard2_v2_en.png){ class="shadow lightbox" title="Reset data wizard, step General selection · 2026.12.18" }
 
 In the first step "General selection", "Entire course" and "All participants" are preselected. If you select "Selected course elements" or "Selected participants", the wizard also guides you through the steps "Selection of course elements" or "Selection of participants". In the last step "Confirmation", you tick the box to confirm that you understand the consequences. Only then does OpenOlat reset the data.
 
-![List of course elements to check](assets/assessment_tool_reset_data_wizard3_v1_de.png){ class="shadow lightbox" title="Wizard step Select course elements" }
+![Step "Selection of course elements" with the list in which you tick the course elements whose data OpenOlat resets](assets/assessment_tool_reset_data_wizard3_v2_en.png){ class="shadow lightbox" title="Reset data wizard, step Selection of course elements · 2026.12.18" }
 
 [To the top of the page  ^](#reset_data)
 
@@ -68,7 +68,7 @@ In the first step "General selection", "Entire course" and "All participants" ar
 
 ### Reset in the assessment tool {: #members_assessment_tool}
 
-![Steps 1 to 4 marked: select course element, "Participants" tab, checkbox selection and "Reset data" button](assets/assessment_tool_reset_data_member1_v1_de.png){ class="shadow lightbox" title="Course element in the assessment tool" }
+![Course element in the assessment tool with the "Participants" tab, two selected persons and the "Reset data" button above the table](assets/assessment_tool_reset_data_member1_v2_en.png){ class="shadow lightbox" title="Assessment tool > Course element > Participants · 2026.12.18" }
 
 1. Open the assessment tool under `Course > Administration > Assessment tool` and select the course element.<br>
 If you select the root element of the course (top level), the following steps apply to all course elements.
@@ -82,15 +82,15 @@ After clicking on the "Reset data" button, the data of the selected persons will
 
 1. In the course, click "Learning path" in the toolbar. This entry only exists in [learning path courses](Learning_path_course/index.md).
 
-![Menu item "Learning path" highlighted](assets/assessment_tool_reset_data_member2_v1_de.png){ class="shadow lightbox" title="Toolbar of the course" }
+![Toolbar of a learning path course with the "Learning path" entry, which opens the learning path tool](assets/assessment_tool_reset_data_member2_v2_en.png){ class="shadow lightbox" title="Course > Toolbar · 2026.12.18" }
 
 2. A list of participants will open. Select a participant from the table.
 
-![List of participants with progress and pass status](assets/assessment_tool_reset_data_member3_v1_de.png){ class="shadow lightbox" title="Learning path tool of the course" }
+![List of participants in the learning path tool with completion and passed status, from which you open a person](assets/assessment_tool_reset_data_member3_v2_en.png){ class="shadow lightbox" title="Course > Learning path · 2026.12.18" }
 
 3. Click on the three-dot icon at the end of a line. There you will find the option "Reset data". You can reset this person's data for individual course elements or for the course as a whole by selecting the top icon for the entire course.
 
-![Context menu of a participant with the "Reset data" option](assets/assessment_tool_reset_data_member4_v1_de.png){ class="shadow lightbox" title="Learning path detail view" }
+![Learning path of a person with the three-dot menu of a course element and the "Reset data" option](assets/assessment_tool_reset_data_member4_v2_en.png){ class="shadow lightbox" title="Course > Learning path > Person · 2026.12.18" }
 
 [To the top of the page  ^](#reset_data)
 
@@ -236,10 +236,10 @@ The following items will not be deleted during the reset process:
 
 If you have selected a course element "Test" in the assessment tool, you have the option to either reset or delete the data. What are the differences?
 
-![Three controls marked: "Reset data" with wizard, "Reset data" without wizard and "Delete all data"](assets/assessment_tool_reset_data_distinguish_v1_de.png){ class="shadow lightbox" title="Course element Test in the assessment tool" }
+![Course element "Test" in the assessment tool with "Reset data" at the top right, "Reset data" above the table and "Delete all data" in the three-dot menu](assets/assessment_tool_reset_data_distinguish_v2_en.png){ class="shadow lightbox" title="Assessment tool > Course element Test · 2026.12.18" }
 
 
-| Reset data<br>with wizard<br>(1 in the image) | Reset data of selected participants without wizard<br>(2 in the image) | Delete all data<br>(3 in the image) |
+| Reset data<br>with wizard<br>(top right) | Reset data of selected participants without wizard<br>(above the table) | Delete all data<br>(three-dot menu) |
 | ----------------- | ----------------- | ----------------- |
 | With this button you open the wizard.<br>According to the instructions provided there, the data will then be reset. | This button resets only the data for the selected participants.<br>&nbsp; | Clicking this button will completely delete all entries made so far in this course element by all participants. |
 |<b>Example: |<b>Everyone has three chances to pass the test.| |

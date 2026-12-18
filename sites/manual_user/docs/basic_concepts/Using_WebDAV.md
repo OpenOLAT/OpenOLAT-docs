@@ -118,7 +118,7 @@ Once you have set up the connection successfully, a directory opens on your comp
 [Storage folder >](../learningresources/Storage_folder.md)<br>
 [Course Element "Folder" >](../learningresources/Course_Element_Folder.md)<br>
 [Resource folder >](../learningresources/Resource_Folder.md)<br>
-[Course Administration: Archiving & Reports >](../learningresources/Course_Archiving/index.md)<br>
+[Course Administration: Archiving & Reporting >](../learningresources/Course_Archiving/index.md)<br>
 [Navigation >](Navigation.md)<br>
 [Personal Configuration: Settings >](../personal_menu/Settings.md)<br>
 [FUSE website >](http://fuse.sourceforge.net)<br>

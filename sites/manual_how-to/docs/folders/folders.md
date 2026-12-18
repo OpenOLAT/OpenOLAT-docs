@@ -369,7 +369,7 @@ Also remember that the size of individual files and the total storage of a folde
 [User tools: File Hub >](../../manual_user/personal_menu/File_Hub.md)<br>
 [Sites and modules >](../../manual_user/area_modules/index.md)<br>
 [Module Document pool >](../../manual_admin/administration/Modules_Document_pool.md)<br>
-[Course Administration: Archiving & Reports >](../../manual_user/learningresources/Course_Archiving/index.md)
+[Course Administration: Archiving & Reporting >](../../manual_user/learningresources/Course_Archiving/index.md)
 
 **Further reading**<br>
 [File Hub Concept >](../../manual_user/basic_concepts/File_Hub_Concept.md)<br>

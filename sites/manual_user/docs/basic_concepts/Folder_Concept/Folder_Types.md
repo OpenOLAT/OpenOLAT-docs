@@ -123,7 +123,7 @@ The document pool is also displayed in the File Hub as a folder in which differe
 [Set up a task >](../../learningresources/Course_Element_Task/Task_Setup.md)<br>
 [Group tools >](../../groups/Using_Group_Tools.md)<br>
 [Course Settings - Tab Options >](../../learningresources/Course_Settings_Options.md)<br>
-[Course Administration: Archiving & Reports >](../../learningresources/Course_Archiving/index.md)<br>
+[Course Administration: Archiving & Reporting >](../../learningresources/Course_Archiving/index.md)<br>
 [File Hub Concept >](../File_Hub_Concept.md)
 
 **Further reading**<br>

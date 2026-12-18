@@ -4,9 +4,9 @@ Die Projektmitglieder werden in der Regel durch den/die Projektbesitzer:in zu Pr
 
 Sie öffnen die Mitgliederverwaltung im Projekt über das 3-Punkte-Menü rechts oben: `Projekte > Tab "Meine Projekte" > Projekt wählen > 3-Punkte-Menü > "Mitgliederverwaltung"`.
 
-![Eintrag Mitgliederverwaltung im 3-Punkte-Menü rechts oben im Cockpit eines Projekts](assets/projekte_mitgliederverwaltung_aufrufen_v1_de.png){ class="shadow lightbox" title="3-Punkte-Menü im Cockpit eines Projekts" }
+![Weg zur Mitgliederverwaltung: Tab Meine Projekte, das geöffnete Projekt und im 3-Punkte-Menü rechts oben der Eintrag Mitgliederverwaltung](assets/project_member_management_open_v1_de.png){ class="shadow lightbox" title="3-Punkte-Menü eines Projekts im Tab Meine Projekte · 2026.12.18" }
 
-![Mitgliederliste mit Rollen und dem Button Mitglieder hinzufügen auf der Seite Mitgliederverwaltung eines Projekts](assets/projekte_mitgliederverwaltung_v1_de.png){ class="shadow lightbox" title="Seite Mitgliederverwaltung eines Projekts" }
+![Mitgliederliste eines Projekts mit der Rolle jedes Mitglieds und dem Button Mitglieder hinzufügen, mit dem Sie weitere Personen aufnehmen](assets/project_member_management_members_v1_de.png){ class="shadow lightbox" title="Seite Mitgliederverwaltung eines Projekts · 2026.12.18" }
 
 !!! info "Wichtig"
 
@@ -19,9 +19,9 @@ Sie öffnen die Mitgliederverwaltung im Projekt über das 3-Punkte-Menü rechts 
 
 ## Externe Mitglieder {: #external}
 
-Sollen auch Personen im Projekt mitarbeiten, die nicht in OpenOlat als Benutzer:innen registriert sind, laden Sie sie als externe Mitglieder ein: In der Mitgliederverwaltung wählen Sie im Pulldown des Buttons "Mitglieder hinzufügen" die Option "Externe Mitglieder einladen". Die eingeladene Person erhält eine E-Mail mit einem Link. Öffnet sie den Link, führt ein Assistent sie zuerst durch die Registrierung, danach ist sie angemeldet. Ihr Konto gilt ab dem Tag der Einladung höchstens 180 Tage.
+Sollen auch Personen im Projekt mitarbeiten, die nicht in OpenOlat als Benutzer:innen registriert sind, laden Sie sie als externe Mitglieder ein: In der Mitgliederverwaltung wählen Sie im Pulldown des Buttons "Mitglieder hinzufügen" die Option "Externe Mitglieder einladen". Die eingeladene Person erhält eine E-Mail mit einem Link. Öffnet sie den Link, führt ein Assistent sie zuerst durch die Registrierung, danach ist sie angemeldet. Ihr Konto gilt standardmässig 180 Tage ab dem Tag der Einladung.
 
-![Option Externe Mitglieder einladen im Pulldown des Buttons Mitglieder hinzufügen auf der Seite Mitgliederverwaltung](assets/projekte_mitgliederverwaltung_externe_einladen_v1_de.png){ class="shadow lightbox" title="Button Mitglieder hinzufügen in der Mitgliederverwaltung" }
+![Pulldown des Buttons Mitglieder hinzufügen mit der Option Externe Mitglieder einladen, über die Sie Personen ohne OpenOlat-Konto einladen](assets/project_member_management_invite_external_v1_de.png){ class="shadow lightbox" title="Button Mitglieder hinzufügen in der Mitgliederverwaltung eines Projekts · 2026.12.18" }
 
 !!! info "Wichtig"
 

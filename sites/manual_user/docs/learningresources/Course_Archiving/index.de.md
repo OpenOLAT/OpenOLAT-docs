@@ -63,7 +63,7 @@ Ein Teilarchiv brauchen Sie, wenn nur ein Teil der Kursdaten aufbewahrt werden s
 * **Gesamtarchiv**: "Einstellungen" und "Übersicht". Den Schritt "Einstellungen" zeigt der Assistent nur Administrator:innen und Lernressourcenverwalter:innen der Organisation des Kurses oder wenn der Kurs einen Test enthält. Sonst folgt direkt die "Übersicht".
 * **Teilarchiv**: "Kursbausteine auswählen", "Einstellungen", "Weitere Objekte" und "Übersicht". Den Schritt "Einstellungen" zeigt der Assistent hier nur, wenn Sie einen Test als Kursbaustein auswählen.
 
-![Schritt Archivart im Assistenten mit gewähltem Gesamtarchiv neben Teilarchiv, oben folgen in dieser Ansicht die Schritte Einstellungen und Übersicht](../assets/course_archiving_create_partial_v1_de.png){ class="shadow lightbox" title="Dialog Kurs archivieren" }
+![Die Archivart wählen: Schritt Archivart im Assistenten mit gewähltem Gesamtarchiv neben Teilarchiv, oben folgen in dieser Ansicht die Schritte Einstellungen und Übersicht](../assets/course_archiving_create_partial_v2_de.png){ class="shadow lightbox" title="Dialog Kurs archivieren · 2026.12.18" }
 
 Beim Teilarchiv wählen Sie zuerst die Kursbausteine. Im Schritt "Weitere Objekte" des Assistenten legen Sie unter "Weitere Archivobjekte" fest, was zusätzlich ins Archiv kommt: "Mitgliedschaften", "Log-Dateien", "Kursresultate" und "Kurs-Chat". Alle vier Kontrollkästchen sind vorausgewählt. Ein Gesamtarchiv enthält die Datei "Mitgliedschaften" immer, in der ZIP-Datei als `course_memberships.xlsx`. Was die Datei zeigt, steht unter [Mitgliedschaften](#memberships).
 
@@ -105,11 +105,11 @@ Im Tab "Kursarchivmanagement" sind alle Kursarchive aufgelistet.
 
 ### Umfragen
 
-[Umfragen](../Course_Element_Survey.de.md) haben unter "Archivierung & Reports" keinen eigenen Eintrag. Ein Gesamtarchiv enthält alle Umfragen des Kurses, für ein [Teilarchiv](#partial_archive) wählen Sie sie im Schritt "Kursbausteine auswählen" aus.
+[Umfragen](../Course_Element_Survey.de.md) archivieren Sie unter "Kursarchivierung": Ein Gesamtarchiv enthält alle Umfragen des Kurses, für ein [Teilarchiv](#partial_archive) wählen Sie sie im Schritt "Kursbausteine auswählen" aus.
 
 ### Tests
 
-Auch [Tests](../Course_Element_Test/index.de.md) haben unter "Archivierung & Reports" keinen eigenen Eintrag. Ein Gesamtarchiv enthält alle Tests des Kurses, für ein [Teilarchiv](#partial_archive) wählen Sie sie im Schritt "Kursbausteine auswählen" aus. Kursbausteine "Selbsttest" sind in der Kursarchivierung nicht enthalten. In der ZIP-Datei liegt jeder Test in einem eigenen Ordner.
+Auch [Tests](../Course_Element_Test/index.de.md) archivieren Sie unter "Kursarchivierung": Ein Gesamtarchiv enthält alle Tests des Kurses, für ein [Teilarchiv](#partial_archive) wählen Sie sie im Schritt "Kursbausteine auswählen" aus. Kursbausteine "Selbsttest" sind in der Kursarchivierung nicht enthalten. In der ZIP-Datei liegt jeder Test in einem eigenen Ordner.
 
 Archivierte Tests werden personalisiert gespeichert und enthalten alle Testergebnisse. Jede Excel-Datei mit Testresultaten im Archiv enthält das Sheet "Exportinformationen" mit Kurs, Kursbaustein, Zeitpunkt und der Person, die das Archiv erstellt hat, siehe [Tests exportieren](../Test_export.de.md#export_information). [:octicons-tag-16:{ title="ab Release 21.1.1 (OO-9812)" }](https://track.frentix.com/issue/OO-9812)
 

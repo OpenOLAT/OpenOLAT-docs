@@ -62,24 +62,22 @@ Under this legend you find the "Downloadable configuration file", the "Informati
 
 #### Configuration from the template {: #seb_template_configuration}
 
-Under this legend, the detailed settings taken from the selected template are displayed.
-
+Under this legend, the detailed settings taken from the selected template are displayed.<br>
 ![Detailed SEB settings taken from the template, such as browser view mode, task bar and config key, read-only](assets/assessment_management_create_exam_setting_tab_seb_config_v1_en.png){ class="shadow lightbox" title="Legend Configuration from the template" }
 
 !!! tip "Prerequisite"
     The template selection is only available if at least one active template has been created in the System Administration under `Administration > e-Assessment > Assessment management > Tab "Safe Exam Browser Configuration"`.
 
-<br>
 
 ## Planning of inspections by coaches
 
 As a coach, you use the assessment tool under "Assessment inspection" to organize the inspections for individual or multiple exam participants, for example only for those who expressly wish to inspect the documents.
 
-![Menu entry "Assessment inspections" and button "Add members" marked](assets/assessment_management_inspection_new_v1_en.png){ class="shadow lightbox" title="Assessment tool of a course" }
+![In the assessment tool, the menu entry Assessment inspection opens the list of inspections, and the button Add members starts the planning](assets/assessment_management_inspection_new_v2_en.png){ class="shadow lightbox" title="Assessment inspection in the assessment tool · 2026.12.18" }
 
 The button "Add members" opens the wizard "Grant assessment inspection", which guides you through the steps. For example, you determine the date and select one of the flowcharts (configuration) that course owners have prepared, as described in the section «Configuration of a flowchart for an inspection» above. This way, the same conditions apply to everyone who inspects.
 
-![Fields "Configuration" and "Inspection period" marked](assets/assessment_management_inspection_select_config_v1_en.png){ class="shadow lightbox" title="Wizard Grant assessment inspection" }
+![In the step Assessment inspection you select the configuration and the inspection period, below it a box summarises the conditions of the selected configuration](assets/assessment_management_inspection_select_config_v2_en.png){ class="shadow lightbox" title="Grant assessment inspection wizard, Assessment inspection step · 2026.12.18" }
 
 The inspection dates can be scheduled before the audit is carried out.
 

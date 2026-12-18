@@ -4,9 +4,9 @@ The project members are usually made project members by the project owner. (As a
 
 You open the members management in the project via the 3-dot menu at the top right: `Projects > Tab "My projects" > Select project > 3-dot menu > "Members management"`.
 
-![Entry Members management in the 3-dot menu at the top right of the cockpit of a project](assets/projekte_mitgliederverwaltung_aufrufen_v1_de.png){ class="shadow lightbox" title="3-dot menu in the cockpit of a project" }
+![Path to the members management: tab My projects, the opened project and, in the 3-dot menu at the top right, the entry Members management](assets/project_member_management_open_v1_en.png){ class="shadow lightbox" title="3-dot menu of a project in the My projects tab · 2026.12.18" }
 
-![Member list with roles and the button Add members on the Members management page of a project](assets/projekte_mitgliederverwaltung_v1_de.png){ class="shadow lightbox" title="Members management page of a project" }
+![Member list of a project with the role of each member and the button Add members, with which you take in further persons](assets/project_member_management_members_v1_en.png){ class="shadow lightbox" title="Members management page of a project · 2026.12.18" }
 
 !!! info "Important"
 
@@ -19,9 +19,9 @@ You open the members management in the project via the 3-dot menu at the top rig
 
 ## External members {: #external}
 
-If people who are not registered as users in OpenOlat are also to work on the project, invite them as external members: in the members management, select the option "Invite external members" in the pulldown of the "Add members" button. The invited person receives an e-mail with a link. When they open the link, a wizard first guides them through the registration, after which they are logged in. Their account is valid for a maximum of 180 days from the day of the invitation.
+If people who are not registered as users in OpenOlat are also to work on the project, invite them as external members: in the members management, select the option "Invite external members" in the pulldown of the "Add members" button. The invited person receives an e-mail with a link. When they open the link, a wizard first guides them through the registration, after which they are logged in. By default, their account is valid for 180 days from the day of the invitation.
 
-![Option Invite external members in the pulldown of the button Add members on the Members management page](assets/projekte_mitgliederverwaltung_externe_einladen_v1_de.png){ class="shadow lightbox" title="Add members button in the members management" }
+![Pulldown of the button Add members with the option Invite external members, with which you invite persons without an OpenOlat account](assets/project_member_management_invite_external_v1_en.png){ class="shadow lightbox" title="Add members button in the members management of a project · 2026.12.18" }
 
 !!! info "Important"
 

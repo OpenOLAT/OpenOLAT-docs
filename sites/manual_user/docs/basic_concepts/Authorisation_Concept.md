@@ -61,7 +61,7 @@ For owners, Copy and Delete additionally require the organisation role Author, L
 | Files of a course                                           | Full access   |      Full access                 | :material-cancel: | :material-cancel:        |
 | Badges                                                      | Full access   |      Full access                 | Reading           | Reading                  |
 | Events and Absences                                         | Full access   | :material-cancel:                | Reading           | :material-cancel:        |
-| Archiving & Reports                                         | Full access   |      Full access                 | :material-cancel: | :material-cancel:        |
+| Archiving & Reporting                                       | Full access   |      Full access                 | :material-cancel: | :material-cancel:        |
 | **Course actions**                                                                                                                                            |
 | Copy                                                        | :material-check: | :material-check: with administrative access |                   |                          |
 | Delete                                                      | :material-check: |                               |                   |                          |
