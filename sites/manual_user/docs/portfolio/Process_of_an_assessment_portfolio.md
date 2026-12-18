@@ -33,7 +33,7 @@ Authoring ![Caption "Place in OpenOLAT"](assets/place_in_OO_EN.png) | Authoring 
 [Portfolio assignment: Grading >](../learningresources/Portfolio_assignment_Grading.md)
 
 **Further reading**<br>
-[Three steps to your binder >](Three_steps_to_your_portfolio_binder.md)
+[My binders >](../area_modules/My_portfolio_binders.md)
 
 [To the top of the page ^](#process_of_an_assessment_portfolio)
 

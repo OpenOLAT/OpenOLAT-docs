@@ -33,6 +33,6 @@ Autorenbereich ![Beschriftung "Ort im OpenOlat"](assets/Ort_im_OO_DE.png.jpeg) |
 [Portfolioaufgabe: kommentieren und bewerten >](../learningresources/Portfolio_assignment_Grading.de.md)
 
 **Weiterführend**<br>
-[Drei Schritte zu Ihrer Mappe >](Three_steps_to_your_portfolio_binder.de.md)
+[Meine Mappen >](../area_modules/My_portfolio_binders.de.md)
 
 [Zum Seitenanfang ^](#process_of_an_assessment_portfolio)

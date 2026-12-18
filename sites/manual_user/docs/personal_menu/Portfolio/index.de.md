@@ -22,7 +22,7 @@ bestimmten Personen zugänglich gemacht werden. Unter dem Menüeintrag "Portfoli
 Personen (OpenOlat-Benutzer:innen sowie Externen) [zugänglich machen](../../area_modules/Shared_by_me.de.md), die Mappen anderer Benutzer:innen [betrachten](../../area_modules/Shared_with_me.de.md) und auch
 [Portfolioaufgaben](../../learningresources/Course_Element_Portfolio_Task.de.md), die Lehrende im Rahmen eines OpenOlat-Kurses bereitgestellt haben, bearbeiten.
 
-Jede OpenOlat-Benutzer:in kann selbst eine Mappe erstellen, sofern die Systemadministrator:innen dies freigegeben haben. Wie Sie eine eigene, kursunabhängige Mappe anlegen, zeigt die Anleitung [Drei Schritte zu Ihrer Mappe](../../portfolio/Three_steps_to_your_portfolio_binder.de.md).
+Jede OpenOlat-Benutzer:in kann selbst eine Mappe erstellen, sofern die Systemadministrator:innen dies freigegeben haben. Wie Sie eine eigene, kursunabhängige Mappe anlegen, zeigt die Anleitung [Erstellen einer Mappe](../../../manual_how-to/portfolio/portfolio.de.md#creating_a_binder).
 
 
 ![Startseite Mein Portfolio: Kacheln für Mappen, Einträge, Media Center, Papierkorb, neuen Eintrag und Hilfe, darunter der Öffentliche Bereich und die zuletzt benutzten Mappen und Einträge](../assets/pers_menu_portfolio_overview_v2_de.png){ class="shadow lightbox" title="Startseite Mein Portfolio · 2026.12.07" }
@@ -47,7 +47,7 @@ In den folgenden Kapiteln erfahren Sie Generelles zum Thema ePortfolio, wie das 
 
 * [Allgemeines zum Portfolio](../../area_modules/Portfolio_General_Information.de.md)
 * [Bestandteile des Portfolios](../../area_modules/Components_of_the_portfolio/index.de.md)
-* [Drei Schritte zu Ihrer Mappe](../../portfolio/Three_steps_to_your_portfolio_binder.de.md)
+* [Meine Mappen](../../area_modules/My_portfolio_binders.de.md)
 * [Der Portfolio Editor](../../area_modules/The_portfolio_editor_17_1.de.md)
 * [Mehrfachverwendung von Einträgen](../../area_modules/Multiple_use_of_entries.de.md)
 * [Kompetenzen verschlagworten](../../area_modules/Competences_tags.de.md)

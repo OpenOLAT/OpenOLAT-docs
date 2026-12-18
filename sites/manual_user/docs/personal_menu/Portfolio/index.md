@@ -17,7 +17,7 @@ A portfolio serves to collect and document (learning) artifacts, learning outcom
 
 Learning products can be collected here and, if required, be made accessible to specific persons. Under the menu item "Portfolio 2.0", you can create binders, make them [accessible](../../area_modules/Shared_by_me.md) to specific persons (OpenOlat users as well as external persons), [view](../../area_modules/Shared_with_me.md) the binders of other users, and edit [portfolio tasks](../../learningresources/Course_Element_Portfolio_Task.md) that teachers have provided as part of an OpenOlat course.
 
-Every OpenOlat user can create a binder themselves, if the system administrators have enabled this. The guide [Three steps to your binder](../../portfolio/Three_steps_to_your_portfolio_binder.md) shows how you create your own, course-independent binder.
+Every OpenOlat user can create a binder themselves, if the system administrators have enabled this. The guide [Creating a binder](../../../manual_how-to/portfolio/portfolio.md#creating_a_binder) shows how you create your own, course-independent binder.
 
 
 ![Start page My portfolio: tiles for binders, entries, media center, trash, new entry and help, below them the Public area and the last used binders and entries](../assets/pers_menu_portfolio_overview_v2_en.png){ class="shadow lightbox" title="Start page My portfolio · 2026.12.07" }
@@ -42,7 +42,7 @@ In the following chapters, you will learn general information about ePortfolios,
 
 * [Portfolio - General Information](../../area_modules/Portfolio_General_Information.md)
 * [Components of the portfolio](../../area_modules/Components_of_the_portfolio/index.md)
-* [Three steps to your binder](../../portfolio/Three_steps_to_your_portfolio_binder.md)
+* [My binders](../../area_modules/My_portfolio_binders.md)
 * [The Portfolio Editor](../../area_modules/The_portfolio_editor_17_1.md)
 * [Multiple use of entries](../../area_modules/Multiple_use_of_entries.md)
 * [Competences tags](../../area_modules/Competences_tags.md)

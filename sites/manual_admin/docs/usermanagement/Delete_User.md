@@ -259,6 +259,6 @@ For **automatic deletion** via the automatic user lifecycle, an additional safeg
 [Manage user settings >](Configure_User.md)<br>
 [Data protection >](Data_protection.md)<br>
 [Media Center Concept >](../../manual_user/basic_concepts/Media_Center_Concept/index.md)<br>
-[Three steps to your binder >](../../manual_user/portfolio/Three_steps_to_your_portfolio_binder.md)
+[My binders >](../../manual_user/area_modules/My_portfolio_binders.md)
 
 [To the top of the page ^](#delete_user)
