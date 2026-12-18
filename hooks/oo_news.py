@@ -9,7 +9,8 @@ What it does
 - The start page carries the markers <!-- gen:news --> and <!-- /gen:news -->. Everything
   between them is replaced on every build; a page without markers stays as it is.
 - The newest release notes are the file sites/release_notes/docs/Release_notes_X.Y(.de).md
-  with the highest version. The previous version is linked in the closing sentence.
+  with the highest version. The sentence under the user manual cards that links the
+  release notes overview is fixed text on the start page, after the end marker.
 - User manual: the first five stages (Bühnen) of the release notes. A stage is an H3 in a
   content section (not "Weitere Verbesserungen") or a content H2 without H3 and without
   list items. Card title is the heading, card text the comment <!-- karte: ... --> under the
@@ -20,7 +21,17 @@ What it does
   title is the link text of the item (or the text before ":"), card text the menu path in
   backticks, card link the manual link of the item.
 
-Rules for the release notes writers: conventions.md of the release notes project, rule 13.
+Rules for the release notes writers (the release notes are maintained by Mandy Menzel; this
+docstring is the reference for the cards since 18.12.2026):
+- Every stage carries directly under its heading the comment <!-- karte: ... --> with one
+  sentence of at most eight words, the benefit for the reader. The comment stays in the
+  published notes, DE and EN each in its own language.
+- The first link of a stage points to the manual page that describes the function. It
+  becomes the card link.
+- Every item of the checklist "Systemadministratoren" carries a link into the admin manual
+  in its label: * [ ] [Task](https://docs.openolat.org/de/manual_admin/...): `Menu > Path`
+- The start pages show the first five stages and the first five checklist items, so what
+  belongs on the start page comes first.
 
 Try it without a build:
   python3 oo_news.py --page <repo>/sites/manual_user/docs/general/index.de.md
@@ -56,10 +67,10 @@ STANDARD_H2 = ("Weiteres, kurz notiert", "Administratives / Technisches", "Syste
                "Weitere Informationen", "Further notes", "Miscellaneous", "Administrative / Technical",
                "System administrators", "Further information")
 TEXT = {
-    "de": {"head": "Neu in", "rn": "Release Notes", "prev": "Die Neuerungen von Release {v} stehen in den [Release Notes {v}]({link}).",
+    "de": {"head": "Neu in", "rn": "Release Notes",
            "admin_intro": "Diese Funktionen müssen nach dem Update in der System-Administration aktiviert oder konfiguriert werden.",
            "admin_all": "Die ganze Checkliste nach dem Update steht in den Release Notes: [Checkliste nach Update auf {v}]({link})"},
-    "en": {"head": "New in", "rn": "Release notes", "prev": "The new features of release {v} are in the [release notes {v}]({link}).",
+    "en": {"head": "New in", "rn": "Release notes",
            "admin_intro": "These functions have to be activated or configured in the system administration after the update.",
            "admin_all": "The full checklist after the update is in the release notes: [Checklist after updating to {v}]({link})"},
 }
@@ -203,10 +214,7 @@ def build(page_rel, sites, lang, kind):
     for c in cards:
         out += c
     out += ["</div>", ""]
-    if kind == "user" and len(rns) > 1:
-        _, prev, prev_file = rns[1]
-        out.append(t["prev"].format(v=prev, link=rel_link(f"release_notes/{prev_file}", page_rel)))
-    elif kind == "admin":
+    if kind == "admin":
         out.append(t["admin_all"].format(v=version, link=rn_href))
     return "\n".join(out)
 

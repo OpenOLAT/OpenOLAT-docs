@@ -177,9 +177,9 @@ Punkteänderungen im Test sichtbar.
 </div>
 
 </div>
-
-Die Neuerungen von Release 21.0 stehen in den [Release Notes 21.0](../../release_notes/Release_notes_21.0.de.md).
 <!-- /gen:news -->
+
+Die [Release Notes](../../release_notes/index.de.md) beschreiben jede Version von OpenOlat.
 
 ## Nachschlagen {: #reference}
 

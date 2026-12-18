@@ -177,9 +177,9 @@ Score changes visible in the test.
 </div>
 
 </div>
-
-The new features of release 21.0 are in the [release notes 21.0](../../release_notes/Release_notes_21.0.md).
 <!-- /gen:news -->
+
+The [release notes](../../release_notes/index.md) describe every version of OpenOlat.
 
 ## Look up {: #reference}
 
