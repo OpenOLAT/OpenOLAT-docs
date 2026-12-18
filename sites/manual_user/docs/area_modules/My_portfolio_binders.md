@@ -14,7 +14,7 @@ Where a binder comes from determines what you can do in it. OpenOlat distinguish
 
 ### Collected, prepared binders [:octicons-tag-16:{ title="from Release 11.0 (OO-2305)" }](https://track.frentix.com/issue/OO-2305)
 
-You can recognize binders collected from a portfolio task in a course by the red border and the reference to the corresponding course. These binders are based on a ["Portfolio 2.0 template"](../learningresources/Portfolio_template_Creation.md) and are usually created by another person, mostly the teacher. The binder is collected in the course via the course element "[Portfolio Task](../learningresources/Course_Element_Portfolio_Task.md)". Alternatively, it is also possible to book and collect portfolio templates independently of a course.
+You can recognize binders collected from a portfolio task in a course by the red border and the reference to the corresponding course. These binders are based on a ["Portfolio 2.0 template"](../learningresources/Portfolio_template_Creation.md) and are usually created by another person, mostly the teacher. The binder is collected in the course via the course element "[Portfolio task](../learningresources/Course_Element_Portfolio_Task.md)". Alternatively, it is also possible to book and collect portfolio templates independently of a course.
 
 As soon as learners collect a binder, OpenOlat creates a copy of the template, and the collected binder appears in the personal portfolio area under "My binders". Whoever opens this binder selects the tasks stored there (free text or form type) and works on them: you add content such as texts, files and images or fill out a prepared form.
 

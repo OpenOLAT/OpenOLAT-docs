@@ -164,7 +164,7 @@ Activate the "Confirmation e-mail" if the participants should receive a confirma
 
 For the e-mail text, you use the template and a preset subject with the title of the course element. Alternatively, you change both: select the option "Own text" under "Template" to edit or completely change the text.
 
-In the e-mail text, you also use variables such as name or score. The variables available are listed in the tooltip of the help icon next to the field "Text e-mail", once "Own text" is selected: `$firstName`, `$lastName`, `$fullName`, `$email`, `$username`, `$courseName`, `$courseDescription`, `$courseUrl`, `$courseElementName`, `$attempt`, `$score`, `$maxScore`, `$passed` and `$grading`. How variables work in e-mail texts is described at the [course element "E-Mail"](../Course_Element_EMail.md#use-of-variables).
+In the e-mail text, you also use variables such as name or score. The variables available are listed in the tooltip of the help icon next to the field "Text e-mail", once "Own text" is selected: `$firstName`, `$lastName`, `$fullName`, `$email`, `$username`, `$courseName`, `$courseDescription`, `$courseUrl`, `$courseElementName`, `$attempt`, `$score`, `$maxScore`, `$passed` and `$grading`. How variables work in e-mail texts is described at the [course element "E-mail"](../Course_Element_EMail.md#use-of-variables).
 
 
 [To the top of the page ^](#config)
