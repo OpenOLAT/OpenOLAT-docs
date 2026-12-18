@@ -50,7 +50,7 @@ Shows the button "SharePoint" in the dialog "Add files". It is visible to person
 
 #### Upload [:octicons-tag-16:{ title="from Release 19.1.0 (OO-7855)" }](https://track.frentix.com/issue/OO-7855){:target="_blank"} {: #upload}
 
-With the checkbox "Allow upload of files in SharePoint", OpenOlat also offers SharePoint as a target when a person copies a file from OpenOlat, for example in a folder with "Copy to...". Without the checkmark, SharePoint serves as a source in the dialog "Add files". Whether saving to a site works depends on the permission of the person at Microsoft. OpenOlat does not know this permission.
+With the checkbox "Allow upload of files in SharePoint", OpenOlat also offers SharePoint as a target when a person copies a file from OpenOlat, for example in a folder with "Copy to...". Without the checkmark, SharePoint serves only as a source in the dialog "Add files". Whether saving to a site works depends on the permission of the person at Microsoft and only shows when they try.
 
 #### OneDrive {: #onedrive_enabled}
 
@@ -62,14 +62,14 @@ Defines which roles use SharePoint: "System administrator", "Administrator", "Le
 
 #### List of allowed sites and drives {: #allowed_sites}
 
-Defines which content persons see under "SharePoint". A site (at Microsoft "SharePoint site") contains one or more document libraries. A drive is such a document library. If a site is in the list without a drive, all its document libraries appear. If individual drives of a site are in the list, only these appear. Content appears under "SharePoint" only when the list has at least one entry. You add new entries with the button "Add sites or drives". With "Remove" and a confirmation, you take a site or a drive out of the list again.
+Defines which content persons see under "SharePoint". A site (at Microsoft "SharePoint site") contains one or more document libraries. A drive is such a document library. If a site is in the list without a drive, all its document libraries appear. If individual drives of a site are in the list, only these appear. Content appears under "SharePoint" only when the list has at least one entry.<br>
+The list is a table with one row per site or drive. Two columns have the same heading "Site name": the first shows the display name of the site, the second its technical name at Microsoft. "Drive name" shows the name of the document library. If this cell is empty, the whole site with all its document libraries is in the list. The columns "Site ID" and "Drive ID" are hidden by default.<br>
+You add new entries with the button "Add sites or drives". With "Remove" in the row and a confirmation, you take a site or a drive out of the list again.
 
 #### Add sites or drives {: #add_sites_or_drives}
 
-The button "Add sites or drives" opens the dialog "Search sites and drives". Enter a search term, for example the name of the site. The sites found appear as a tree, with their document libraries below each site. Select the sites or document libraries you want and click "Add sites or drives" in the dialog. Entries get into the list only via this dialog.
-
-A selected site brings all its document libraries, a selected document library only itself. If both a site and individual drives of this site are in the list, only these drives appear.
-
+The button "Add sites or drives" opens the dialog "Search sites and drives". Enter a search term, for example the name of the site. The sites found appear as a tree, with their document libraries below each site. Select the sites or document libraries you want and click "Add sites or drives" in the dialog. Entries get into the list only via this dialog.<br>
+A selected site brings all its document libraries, a selected document library only itself. If both a site and individual drives of this site are in the list, only these drives appear.<br>
 The search runs with the Microsoft account you are logged in with. Therefore log in via "Microsoft Azure AD" beforehand: If you are logged in with user name and password, log out and log in again on the login page via "Microsoft Azure AD". Otherwise OpenOlat shows the warning "You need to log in with Microsoft Azure to search through SharePoint's sites and drives." instead of the dialog. If the search fails at Microsoft, OpenOlat reports "SharePoint cannot process the search request."
 
 #### List of excluded sites and drives {: #excluded_sites}
