@@ -37,7 +37,7 @@ Der Button öffnet die Statistik zum Test und zu jeder seiner Fragen. So erkenne
 ### Resultate exportieren
 Um die Testresultate zu archivieren oder ausserhalb von OpenOlat auszuwerten, exportieren Sie sie als zip-Datei. Der Name der zip-Datei nennt den Test, den Kurs und das Datum des Downloads. Die zip-Datei enthält eine Übersicht der Teilnehmenden als HTML-Seite, Ordner mit den Resultaten der Teilnehmenden und weitere Dateien. Ist die Testquittung eingeschaltet, enthält sie auch die Testquittungen. Welche Spalten die Excel-Datei enthält, steht auf der Seite [Tests exportieren](Test_export.de.md#export_results).
 
-### Tests einziehen
+### Tests einziehen [:octicons-tag-16:{ title="ab Release 10.3.2 (OO-1592)" }](https://track.frentix.com/issue/OO-1592)
 Haben Teilnehmende einen Test gestartet, aber noch nicht abgegeben, beenden Sie ihn mit "Tests einziehen". Die bis dahin gegebenen Antworten gelten dann als abgegeben, und Sie können sie ansehen und bewerten. Der Button ist nur aktiv, solange mindestens eine Person den Test bearbeitet.
 
 ### Korrekturwerkzeug {: #correction_tool}
@@ -49,7 +49,7 @@ Der Button "Korrekturwerkzeug" erscheint, wenn die Einstellung "Korrektur" des K
 
 Sind Bewertungen bereits abgeschlossen, fragt OpenOlat vor dem Öffnen im Dialog "Abgeschlossene Bewertungen wieder öffnen" nach. Mit "Bewertung wiederöffnen" setzen Sie die abgeschlossenen Bewertungen zurück auf den Status "Korrigieren" und können erneut korrigieren. Mit "Korrektur nur sehen" öffnen Sie das Korrekturwerkzeug, ohne die Bewertungen wieder zu öffnen. Die Antworten dieser Personen sind dann schreibgeschützt, der Button "Punkte anpassen" fehlt.
 
-### Testquittung validieren
+### Testquittung validieren [:octicons-tag-16:{ title="ab Release 11.3 (OO-2584)" }](https://track.frentix.com/issue/OO-2584)
 Legt eine teilnehmende Person ihre Testquittung vor, prüfen Sie mit "Testquittung validieren", ob die Quittung gültig ist und zu einem in OpenOlat gespeicherten Resultat gehört. Laden Sie dazu die XML-Datei der Testquittung im Feld "XML Datei" hoch. OpenOlat zeigt das Ergebnis der Prüfung direkt im Dialog an.
 
 Der Button erscheint nur, wenn in der Konfiguration des Kursbausteins die Option "Testquittung erstellen" eingeschaltet ist. OpenOlat erstellt dann nach dem Beenden des Tests eine Testquittung, welche die teilnehmende Person als XML-Datei herunterladen kann. Ist zusätzlich die Option "Testquittung per Mail schicken" aktiviert, erhält sie die Datei auch per E-Mail.
@@ -85,7 +85,7 @@ Wählen Sie den gewünschten Test in der linken Navigation aus und klicken Sie a
 
 ![Registerkarten Alle, Zu korrigieren, Zu überprüfen, Manuell und Angepasst über der Fragenliste mit den Spalten #Beantwortet, #Auto, #Manuell, #Angepasst, #Zu korrigieren und #Zu überprüfen](assets/assessing_tests_questions_tab_v1_de.png){ class="shadow lightbox" title="Tab Fragen im Korrekturwerkzeug · 2026.09.28" }
 
-#### Registerkarten {: #questions_tabs}
+### Registerkarten {: #questions_tabs}
 
 Die Registerkarten über der Tabelle führen Sie direkt zu den Fragen, bei denen noch Arbeit ansteht oder nachträglich eingegriffen wurde, ohne dass Sie die Liste sortieren müssen:
 
@@ -95,7 +95,7 @@ Die Registerkarten über der Tabelle führen Sie direkt zu den Fragen, bei denen
 * **Manuell**: alle Fragen, die von Hand korrigiert werden.
 * **Angepasst**: automatisch korrigierte Fragen mit mindestens einer Punkteanpassung.
 
-#### Spalten {: #questions_columns}
+### Spalten {: #questions_columns}
 
 Die Spalten zeigen, an welchen Stellen noch etwas zu tun ist:
 
@@ -112,17 +112,19 @@ Die Spalten zeigen, an welchen Stellen noch etwas zu tun ist:
 
 Die Spalten "#Manuell" und "#Zu korrigieren" erscheinen nur, wenn der Test Fragen enthält, die von Hand korrigiert werden. Die Spalte "Frage" und das Menü mit drei Punkten lassen sich nicht ausblenden. Ein Klick auf die Zahl in "#Auto", "#Manuell", "#Angepasst" oder "#Zu überprüfen" öffnet die Antworten, die diese Zahl bilden.
 
-#### Antworten korrigieren {: #correct_answers}
+### Antworten korrigieren {: #correct_answers}
 
-Klicken Sie auf den Titel der Frage, die Sie korrigieren möchten. Es erscheint die Antwort der ersten Person. Hier können Sie Punkte und Kommentare hinterlassen und bei Bedarf die Korrektur auch "Zur Überprüfung markieren". Für automatisch korrigierte Fragen können Sie sich auch die Lösung anzeigen lassen ("Lösung ansehen", "Korrekte Lösung ansehen") und die [Punkte anpassen](#adjust_score). Im Feld "Bewertungsdokument" laden Sie bei Bedarf eine Datei zur Antwort hoch, etwa eine korrigierte Fassung. Teilnehmende finden sie in ihren Testresultaten bei der Frage, dort wo auch der Kommentar steht.
+Klicken Sie auf den Titel der Frage, die Sie korrigieren möchten. Es öffnet sich die erste Antwort auf diese Frage. Hier vergeben Sie Punkte und hinterlassen einen Kommentar. Mit "Zur Überprüfung markieren" kennzeichnen Sie eine Antwort, markierte Antworten zeigt die Registerkarte ["Zu überprüfen"](#questions_tabs). Je nach Frage blendet "Lösung ansehen" die Frage mit den richtigen Antworten und den Punkten je Antwort ein, "Korrekte Lösung ansehen" den Text, den die Autor:in der Frage als "Korrekte Lösung" hinterlegt hat. Bei automatisch korrigierten Fragen, also allen Fragetypen ausser Freitext, Zeichnen und Datei hochladen, können Sie zudem die [Punkte anpassen](#adjust_score). Im Feld "Bewertungsdokument" laden Sie bei Bedarf eine Datei zur Antwort hoch, etwa eine korrigierte Fassung.
 
-Kommentare sind für Korrigierende immer sichtbar. Teilnehmende sehen sie nur, wenn die Testresultate für sie sichtbar sind und die Fragezusammenfassung angezeigt wird, siehe Abschnitt Report auf der Seite [Test einrichten](Course_Element_Test/Test_Setup.de.md#section_report). Das gilt für jeden Kommentar zu einer Frage, auch für den Kommentar aus "Punkte anpassen" und aus den Aktionen für alle Teilnehmenden.
+Korrigierende sehen Kommentare und Bewertungsdokumente immer. Teilnehmende sehen einen Kommentar in ihren Testresultaten bei der Frage, wenn die Testresultate für sie sichtbar sind und im [Report](Course_Element_Test/Test_Setup.de.md#section_report) mindestens eine der Optionen "Fragezusammenfassung", "Antwort, von Teilnehmer:in abgegeben" oder "Lösung" gewählt ist. Das gilt für jeden Kommentar zu einer Frage, auch für den Kommentar aus "Punkte anpassen" und aus den [Aktionen für alle Teilnehmenden](#score_all_participants). Das Bewertungsdokument steht bei der Frage, wenn im Report "Fragezusammenfassung" gewählt ist.
 
-Mehrere Korrektor:innen können einen Test gleichzeitig bewerten. Bearbeitet jemand gerade die Antwort einer Person auf eine Frage, sperrt OpenOlat diese Antwort für alle anderen. In der System-Administration legen Systemadministrator:innen unter `Administration > e-Assessment > Test` im Abschnitt "Konfiguration Korrektur" fest, ob die Teilnehmenden im Korrekturwerkzeug anonym aufgeführt werden. Statt des Namens erscheint dann die "Teilnehmendenkennung".
+Ob die Teilnehmenden im Korrekturwerkzeug mit Namen oder anonym aufgeführt werden, legen Systemadministrator:innen in der System-Administration fest: `Administration > e-Assessment > Test`, Abschnitt "Konfiguration Korrektur". Bei anonymer Korrektur erscheint statt des Namens die "Teilnehmendenkennung".
 
-Abschliessend speichern Sie die Eingaben mit "Speichern", "Speichern und weiter" oder "Speichern und zur Übersicht". Sie können zur nächsten Person wechseln oder zurück in die Fragenübersicht des Korrekturwerkzeugs gehen und die nächste Frage auswählen.
+Mehrere Korrigierende können denselben Test gleichzeitig korrigieren. Damit immer nur eine Person eine Antwort bearbeitet, sperrt OpenOlat jede Antwort, solange sie jemand geöffnet hat. Gesperrt ist genau eine Antwort: die Antwort einer teilnehmenden Person auf eine Frage in einem Testversuch. Andere Fragen desselben Testversuchs und dieselbe Frage in anderen Testversuchen stehen gleichzeitig für weitere Korrigierende offen. Die Sperre gilt auf allen Wegen in die Korrektur: im Tab "Fragen", im Tab "Teilnehmer:innen", über "Korrigieren" bei einem [Testversuch](#test_runs) und in den [Korrekturaufträgen](../area_modules/Coaching_Assessment_Orders.de.md#tab_grading_assignments). Ist derselbe Test in mehreren Kursen oder Kursbausteinen eingebunden, hat jede Einbindung eigene Testversuche und damit eigene Sperren.
 
-#### Punkte für alle Teilnehmenden einer Frage {: #score_all_participants}
+Öffnen Sie eine gesperrte Antwort, zeigt OpenOlat statt der Antwort die Warnung "Antwort ist bereits von einem anderen Konto gesperrt" mit dem Namen der Person, welche die Antwort geöffnet hat. Bitten Sie diese Person, die Antwort zu verlassen, oder öffnen Sie die Antwort später erneut. Die Sperre endet, sobald die Person die Antwort verlässt, etwa mit "Speichern und weiter" oder "Speichern und zur Übersicht". Auch "Abbrechen" und "Zurück zur Übersicht" geben die Antwort frei, verwerfen aber ungespeicherte Eingaben. "Speichern" allein speichert die Eingaben und hält die Antwort geöffnet und gesperrt. Schliesst die Person nur das Browserfenster, endet die Sperre mit ihrer Abmeldung oder dem Ablauf ihrer Sitzung. Steht in der Warnung Ihr eigener Name, haben Sie die Antwort noch in einem anderen Fenster geöffnet, und die Warnung ergänzt "Vielleicht haben Sie ein zweites Fenster geöffnet." [:octicons-tag-16:{ title="ab Release 21.2 (OO-9512)" }](https://track.frentix.com/issue/OO-9512)
+
+### Punkte für alle Teilnehmenden einer Frage [:octicons-tag-16:{ title="ab Release 15.5 (OO-5215)" }](https://track.frentix.com/issue/OO-5215) {: #score_all_participants}
 
 War eine Frage fehlerhaft gestellt, behandeln Sie alle Teilnehmenden gleich, ohne jede Antwort einzeln zu öffnen. Im Menü mit drei Punkten am Ende der Zeile einer Frage stehen dafür zwei Aktionen für alle Teilnehmenden:
 
@@ -222,7 +224,7 @@ Wählen Sie den gewünschten Test in der linken Navigation aus und wählen Sie d
 
 ![Liste der Testversuche einer Person mit den Spalten Punkte, Punkte (Auto) mit Anpassung in Klammern, Punkte (Manuell), #Zu korrigieren, #Zu überprüfen und Korrektur](assets/assessing_tests_test_runs_v1_de.png){ class="shadow lightbox" title="Testversuche einer Person im Bewertungswerkzeug · 2026.09.28" }
 
-#### Liste der Testversuche {: #test_runs_columns}
+### Liste der Testversuche {: #test_runs_columns}
 
 Die Liste zeigt je Testversuch:
 
@@ -239,7 +241,7 @@ Die Liste zeigt je Testversuch:
 
 Nur beim jüngsten Testversuch sind die Werte in "#Zu korrigieren" und "#Zu überprüfen" farbig hervorgehoben und anklickbar, und nur dort steht das Symbol "Korrigieren". Ältere Testversuche zeigen die blosse Zahl, weil nur der jüngste korrigiert wird. Die Spalten "Punkte (Manuell)" und "#Zu korrigieren" erscheinen nur, wenn der Test Fragen enthält, die von Hand korrigiert werden. Die Spalten "Lauf", "Punkte", "Korrektur" und das Menü mit drei Punkten lassen sich nicht ausblenden. Weitere Spalten wie "ID", "Gestartet am", "Letzte Änderung", "Test-Ressource" und "#Fragen" blenden Sie bei Bedarf ein.
 
-#### Fragenliste eines Testversuchs {: #test_run_questions}
+### Fragenliste eines Testversuchs {: #test_run_questions}
 
 Über das Symbol "Korrigieren" gelangen Sie in die Fragenliste des Testversuchs. Sie zeigt je Frage die Spalten "Sektion", "Frage", "Fragetyp", "Beantwortet", "Punkte", "Punkte (Auto)", "Punkte (Manuell)", "#Zu korrigieren" und "#Zu überprüfen". Die Spalte "Beantwortet" zeigt für jede Frage "Beantwortet", "Nicht beantwortet" oder "Nicht gelesen".
 
