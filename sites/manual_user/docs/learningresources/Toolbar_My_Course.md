@@ -168,7 +168,7 @@ If you are in the course through a group, the group additionally decides whether
 
 - In the group, the option "Participants can leave the group" is ticked under `Group > Administration > Tab "Members"`.
 - The group is linked to this one course only. A group that serves several courses cannot be left through an individual course.
-- If the group is used by an [Enrolment course element](Course_Element_Enrolment.md), "Delisting permitted" is set there.
+- If the group is used by an [Enrollment course element](Course_Element_Enrolment.md), "Delisting permitted" is set there.
 
 **Confirmation dialog**
 

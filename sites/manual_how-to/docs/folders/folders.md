@@ -187,7 +187,7 @@ More on the [Folder course element >](../../manual_user/learningresources/Course
 - **Structure:** "Template settings" tab: uniform subfolders for all participants.
 - **Note:** Template subfolders cannot be renamed later (only deleted/recreated).
 
-More on the [Participant Folder course element >](../../manual_user/learningresources/Course_Element_Participant_Folder.md)
+More on the [Participant folder course element >](../../manual_user/learningresources/Course_Element_Participant_Folder.md)
 
 
 ### 3. Folders in the "Task" course element
@@ -197,10 +197,10 @@ More on the [Participant Folder course element >](../../manual_user/learningreso
 Within the "Task" and "Group task" elements, several folders are available for the workflow: task description, submitted, returned and revised documents as well as the sample solution. They are accessible only within the element.
 
 - **Set up:** In the course editor, "Task" / "Group task" element.
-- **When:** For more complex submission processes than with the Participant Folder.
+- **When:** For more complex submission processes than with the Participant folder.
 
 More on the [Task course element >](../../manual_user/learningresources/Course_Element_Task/index.md)<br>
-More on the [Grouptask course element >](../../manual_user/learningresources/Course_Element_Grouptask.md)
+More on the [Group task course element >](../../manual_user/learningresources/Course_Element_Grouptask.md)
 
 
 ### 4. Coach folder
@@ -300,7 +300,7 @@ More on the [Course archiving >](../../manual_user/learningresources/Course_Arch
 | I want to … | I use … |
 |-------------|---------|
 | Provide material for download | **→ Course element "Folder"** |
-| Collect submissions and return them individually | **→ Participant Folder course element** (if complex: "Task" course element) |
+| Collect submissions and return them individually | **→ Participant folder course element** (if complex: "Task" course element) |
 | Jointly maintain files used in multiple courses | **→ Resource folder** |
 | As an author, manage all files used in a course | **→ Storage folder** |
 | Store internal materials only for coaches | **→ Coach folder** |
@@ -360,7 +360,7 @@ Also remember that the size of individual files and the total storage of a folde
 [Course Element "Folder" >](../../manual_user/learningresources/Course_Element_Folder.md)<br>
 [Course Element "Participant folder" >](../../manual_user/learningresources/Course_Element_Participant_Folder.md)<br>
 [Course Element "Task" >](../../manual_user/learningresources/Course_Element_Task/index.md)<br>
-[Course Element "Group Task" >](../../manual_user/learningresources/Course_Element_Grouptask.md)<br>
+[Course Element "Group task" >](../../manual_user/learningresources/Course_Element_Grouptask.md)<br>
 [Course Settings - Tab Options >](../../manual_user/learningresources/Course_Settings_Options.md)<br>
 [Storage folder >](../../manual_user/learningresources/Storage_folder.md)<br>
 [Resource folder >](../../manual_user/learningresources/Resource_Folder.md)<br>

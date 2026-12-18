@@ -199,7 +199,7 @@ Portfolio-Aufgabe | Link zur Portfolioaufgabe entfernt
 SCORM | Versuche zurückgesetzt; Export der Versuche (csv-Datei) ins Archiv
 Selbsttest | Alle Durchführungen zurückgesetzt
 Struktur | Punktestand zurückgesetzt (nur herkömmlicher Kurs)
-Teilnehmer-Ordner | Ordner zurückgesetzt; Export aller eingereichten und zurückgegebenen Dateien ins Archiv
+Teilnehmer:innen Ordner | Ordner zurückgesetzt; Export aller eingereichten und zurückgegebenen Dateien ins Archiv
 Terminplanung | Anmeldungen bleiben erhalten
 Test | Alle Versuche zurückgesetzt; Testdurchführungen bleiben bestehen und werden als ungültig markiert; Export der Testergebnisse ins Archiv
 Themenvergabe | Themen-Zuweisungen werden entfernt

@@ -93,8 +93,8 @@ Type| Syntax| Meaning
  |  _getMaxScore("_ [integer] _")_|  Returns the maximum achievable number of points from the course element with specified ID. For course elements without configured number of points, the function returns 0. For course elements with configured number of points, but without specification of a maximum number of points, the function returns [positive infinity](https://docs.oracle.com/javase/7/docs/api/java/lang/Double.html#POSITIVE_INFINITY).
  | _getAttempts("_ [integer] _")_|  Returns the number of completed attempts of the course element with the specified ID. Can be applied to course elements of the type _Test_ , _Self-test_ , _Questionnaire_ .
  | _getLastAttemptDate("_ [integer] _")_|  Returns the date of the last attempt of the course element with the specified ID. Applies to the same course elements as getAttempts.
- | _getInitialEnrollmentDate("_ [integer] _")_|  Returns the date on which the person enrolled for the first time via the course element _Enrolment_ with the specified ID.
- | _getRecentEnrollmentDate("_ [integer] _")_|  Returns the date on which the person last enrolled via the course element _Enrolment_ with the specified ID.
+ | _getInitialEnrollmentDate("_ [integer] _")_|  Returns the date on which the person enrolled for the first time via the course element _Enrollment_ with the specified ID.
+ | _getRecentEnrollmentDate("_ [integer] _")_|  Returns the date on which the person last enrolled via the course element _Enrollment_ with the specified ID.
  | _getInitialCourseLaunchDate(0)_|  Returns the date on which the person opened the course for the first time.
  | _getRecentCourseLaunchDate(0)_|  Returns the date on which the person last opened the course.
  | _getPassedWithCourseId("_ [integer-1] _","_ [integer-2] _")_|  Returns the Boolean TRUE (=Passed) or FALSE (=Failed) of the course element ID=[integer-2] of the course ID=[integer-1]
@@ -315,7 +315,7 @@ The following applies:
 * **[string]** is the value of the AAI attribute with the name [AttrName].
 * **[substring]** is any part of [string].
 
-#### AAI example
+### AAI example
 
 _Values for John Doe_
 

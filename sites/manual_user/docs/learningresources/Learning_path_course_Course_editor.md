@@ -75,12 +75,12 @@ Except for the course element "Structure", every course element counts as done w
 
 * **Visit course element**: all course elements except Structure
 * **Confirmation by participant**: all course elements except Structure
-* **Score**: Done when participants have reached the minimal score. Available for the course elements Task, SCORM, Assessment, Grouptask, Check list, Test, LTI, Portfolio task
-* **Passed**: Done when the pass criteria defined for the course element are met. Available for the course elements Task, SCORM, Assessment, Grouptask, Check list, Test, LTI, Portfolio task
-* **Execution done**: Done when all steps have been completed. In the intermediate stages, partial completion counts as a percentage of the progress. Available for the course elements Task, Grouptask, Portfolio task, Video task
+* **Score**: Done when participants have reached the minimal score. Available for the course elements Task, SCORM, Assessment, Group task, Check list, Test, LTI, Portfolio task
+* **Passed**: Done when the pass criteria defined for the course element are met. Available for the course elements Task, SCORM, Assessment, Group task, Check list, Test, LTI, Portfolio task
+* **Execution done**: Done when all steps have been completed. In the intermediate stages, partial completion counts as a percentage of the progress. Available for the course elements Task, Group task, Portfolio task, Video task
 * **Test finished**: Only for the course element Test
 * **Survey finished**: Done when participants have submitted the survey. Only for the course element Survey
-* **Enrollment done**: Done when participants have enrolled in at least one group. Only for the course element Enrolment
+* **Enrollment done**: Done when participants have enrolled in at least one group. Only for the course element Enrollment
 * **Form filled in**: Only for the course element Form
 * **Challenges completed**: Only for the course element Practice
 * **Assessment finalized**: Only for the course elements Assessment and Check list
@@ -89,14 +89,14 @@ Except for the course element "Structure", every course element counts as done w
 * **E-mail sent**: Only for the course element E-mail
 * **Course elements are selected and done**: Only for the course element [Selection](../learningresources/Course_Element_Selection.md) [:octicons-tag-16:{ title="from Release 19.1 (OO-7276)" }](https://track.frentix.com/issue/OO-7276)
 
-#### Default values for completion criteria {: #completion_criterion_defaults}
+### Default values for completion criteria {: #completion_criterion_defaults}
 
 When a course element is inserted, OpenOlat sets a completion criterion that supports the typical use case of the course element.
 
 Course element | Default completion criterion
 ---------|----------
 Adobe Connect | Visit course element
-Task and Grouptask | Execution done
+Task and Group task | Execution done
 Selection | Course elements are selected and done
 Assessment | Assessment finalized
 BigBlueButton | Visit course element
@@ -108,7 +108,7 @@ File dialog | Confirmation by participant
 Document | Confirmation by participant
 Edubase | Confirmation by participant
 edu-sharing | Confirmation by participant
-Enrolment | Enrollment done
+Enrollment | Enrollment done
 E-mail | Visit course element
 External page | Visit course element
 Form | Form filled in

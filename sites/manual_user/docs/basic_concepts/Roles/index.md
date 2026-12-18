@@ -146,14 +146,14 @@ The details are described on the page of the course element.
 | [Form](../../learningresources/Course_Element_Form.md) | Export data, reset and reopen single submissions | on |
 | [Forum](../../learningresources/Course_Element_Forum.md) | Right "Moderator": edit and delete posts of others, filter by person | on, can be switched off |
 | [GoToMeeting](../../learningresources/Course_Element_GoToMeeting.md) | Moderate meetings | on |
-| [Grouptask](../../learningresources/Course_Element_Grouptask.md) | As for "Task", but only as coach of a group assigned to the course element | on |
+| [Group task](../../learningresources/Course_Element_Grouptask.md) | As for "Task", but only as coach of a group assigned to the course element | on |
 | [HTML page](../../learningresources/Course_Element_HTML_Page.md) | Edit the page with "Allow coaches to edit the page" | after release |
 | [Info messages](../../learningresources/Course_Element_Notifications.md) | Rights "Create info messages" and "Manage info messages" | on, can be switched off |
 | [LTI page](../../learningresources/Course_Element_LTI_Page.md) | Start with the LTI role from the setting "Coach"; assess if the course element is assessable | on |
 | [Microsoft Teams](../../learningresources/Course_Element_Microsoft_Teams.md) | Manage and moderate meetings | on |
 | [OpenMeetings](../../learningresources/Course_Element_OpenMeetings.md) | Moderate meetings | on |
 | [Page](../../learningresources/Course_Element_Page.md) | Right "Edit page" | after release |
-| [Participant Folder](../../learningresources/Course_Element_Participant_Folder.md) | Drop boxes and return boxes of the coached participants | on |
+| [Participant folder](../../learningresources/Course_Element_Participant_Folder.md) | Drop boxes and return boxes of the coached participants | on |
 | [Participant list](../../learningresources/Course_Element_Participant_List.md) | Send e-mail to all, download and print the list | on |
 | [Podcast](../../learningresources/Course_Element_Podcast.md) | Right "Moderator": edit and delete all entries | on, can be switched off |
 | [Portfolio task](../../learningresources/Course_Element_Portfolio_Task.md) | Preview; assess if the course element is assessable | on |
@@ -370,7 +370,7 @@ There, each role and its contra-role appear as separate entries. Clicking an ent
 [Course Element "Form" >](../../learningresources/Course_Element_Form.md)<br>
 [Course Element "Forum" >](../../learningresources/Course_Element_Forum.md)<br>
 [Course Element "GoToMeeting" >](../../learningresources/Course_Element_GoToMeeting.md)<br>
-[Course Element "Group Task" >](../../learningresources/Course_Element_Grouptask.md)<br>
+[Course Element "Group task" >](../../learningresources/Course_Element_Grouptask.md)<br>
 [Course Element "HTML page" >](../../learningresources/Course_Element_HTML_Page.md)<br>
 [Course Element "Calendar" >](../../learningresources/Course_Element_Calendar.md)<br>
 [Course Element "Participant list" >](../../learningresources/Course_Element_Participant_List.md)<br>

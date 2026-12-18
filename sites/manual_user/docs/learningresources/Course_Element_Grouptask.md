@@ -1,4 +1,4 @@
-# Course Element "Group Task" {: #course_element_group_tasks}
+# Course Element "Group task" {: #course_element_group_tasks}
 
 
 ## Profile

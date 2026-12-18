@@ -6,7 +6,7 @@
 
 Aus Kursbausteinen bauen Sie Ihren Kurs auf. Mit ihnen stellen Sie Inhalte bereit und strukturieren sie, fördern Zusammenarbeit und Austausch, prüfen den Wissensstand der Teilnehmenden und regeln Organisatorisches.
 
-Im Kurseditor ordnet OpenOlat die Kursbausteine in fünf Gruppen. Sie sehen die Gruppen im Dialog "Kursbausteine einfügen":<br>
+Den Kurseditor öffnen Besitzer:innen des Kurses, Lernressourcenverwalter:innen und Administrator:innen sowie Personen mit dem Recht "Kurseditor". Im Kurseditor ordnet OpenOlat die Kursbausteine in fünf Gruppen. Sie sehen die Gruppen im Dialog "Kursbausteine einfügen":<br>
 `Kurs > Administration > Kurseditor > Kursbausteine einfügen`
 
 ![Alle Kursbausteine, die sich in einen Kurs einfügen lassen, nach Gruppen geordnet, dazu die Einträge Mehrere Checklisten und Mehrere HTML-Seiten](assets/course_elements_index_V2_de.png){ class="shadow lightbox" title="Dialog Kursbausteine einfügen im Kurseditor" }

@@ -143,7 +143,7 @@ With "Collect document(s)" the submission is closed again. An extended submissio
 [Assess tasks >](../Assess_tasks.md)<br>
 [Assessing tasks and group tasks >](../Assessing_tasks_and_group_tasks.md)<br>
 [Set up a task >](Task_Setup.md)<br>
-[Course Element "Group Task" >](../Course_Element_Grouptask.md)<br>
+[Course Element "Group task" >](../Course_Element_Grouptask.md)<br>
 [Course Settings - Tab Assessment >](../Course_Settings_Assessment/index.md)<br>
 [Work on a task (participants) >](Task_Participants.md)<br>
 [Course elements in the Course editor >](../General_Configuration_of_Course_Elements.md)

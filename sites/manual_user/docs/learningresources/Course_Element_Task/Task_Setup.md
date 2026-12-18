@@ -409,7 +409,7 @@ If "Award badges" is switched on in the course settings, the course editor shows
 [Course Element "Task" >](index.md)<br>
 [Course Settings >](../Course_Settings/index.md)<br>
 [Task with peer review >](Task_Peer_Review.md)<br>
-[Course Element "Group Task" >](../Course_Element_Grouptask.md)<br>
+[Course Element "Group task" >](../Course_Element_Grouptask.md)<br>
 [Assessment tool - overview >](../Assessment_tool_overview/index.md)<br>
 [Course elements at a glance >](../Course_Elements/index.md)<br>
 [Course Reminders >](../Course_Reminders.md)<br>

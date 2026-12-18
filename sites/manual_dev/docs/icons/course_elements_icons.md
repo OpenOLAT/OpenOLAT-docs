@@ -1,4 +1,4 @@
-# Course Elements: Icon Reference
+# Course Elements: Icon Reference {: #course_elements_icons}
 
 This page lists every course element with its real OpenOlat icon, ready to use in the manual.
 
@@ -50,7 +50,7 @@ Icons are rendered with the `:o_icon_<class>:` syntax, a MkDocs hook (`hooks/oo_
 | Icon | Name DE | Name EN | Alias | CSS Class |
 |------|---------|---------|-------|-----------|
 | :o_icon_o_gta_icon: | Aufgabe | Task | `ita` | `o_gta_icon` |
-| :o_icon_o_gta_icon: | Gruppenaufgabe | Group Task | `gta` | `o_gta_icon` |
+| :o_icon_o_gta_icon: | Gruppenaufgabe | Group task | `gta` | `o_gta_icon` |
 | :o_icon_o_ms_icon: | Bewertung | Assessment | `ms` | `o_ms_icon` |
 | :o_icon_o_cl_icon: | Checkliste | Checklist | `checklist` | `o_cl_icon` |
 | :o_icon_o_ep_icon: | Portfolioaufgabe | Portfolio Task | `ep` | `o_ep_icon` |
@@ -67,9 +67,9 @@ Icons are rendered with the `:o_icon_<class>:` syntax, a MkDocs hook (`hooks/oo_
 
 | Icon | Name DE | Name EN | Alias | CSS Class |
 |------|---------|---------|-------|-----------|
-| :o_icon_o_en_icon: | Einschreibung | Enrolment | `en` | `o_en_icon` |
+| :o_icon_o_en_icon: | Einschreibung | Enrollment | `en` | `o_en_icon` |
 | :o_icon_o_cal_icon: | Kalender | Calendar | `cal` | `o_cal_icon` |
-| :o_icon_o_pf_icon: | Teilnehmerordner | Participant Folder | `pf` | `o_pf_icon` |
+| :o_icon_o_pf_icon: | Teilnehmer:innen Ordner | Participant folder | `pf` | `o_pf_icon` |
 | :o_icon_o_appointment_icon: | Terminplanung | Appointment Scheduling | `appointments` | `o_appointment_icon` |
 | :o_icon_o_den_icon: | Terminvergabe | Assignment of Dates | `den` | `o_den_icon` |
 | :o_icon_o_icon_topicbroker: | Themenbörse | Topic Broker | `topicbroker` | `o_icon_topicbroker` |
@@ -107,3 +107,13 @@ These use OpenOlat's own custom icon font (fontello-built) rather than FontAweso
 | :o_icon_o_jupyter_icon: | JupyterHub | JupyterHub | `jupyterHub` | `o_jupyter_icon` |
 | :o_icon_o_mediasite_icon: | Mediasite | Mediasite | `mediaSite` | `o_mediasite_icon` |
 | :o_icon_o_opencast_icon: | Opencast | Opencast | `opencast` | `o_opencast_icon` |
+
+---
+
+## Further information {: #further_information}
+
+[Icon Map >](reference_map.md)<br>
+[Icon Workflow >](../documentation/icons_workflow.md)<br>
+[Course elements at a glance >](../../manual_user/learningresources/Course_Elements/index.md)
+
+[To the top of the page ^](#course_elements_icons)

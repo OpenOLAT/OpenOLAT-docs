@@ -146,7 +146,7 @@ If not the whole group has passed or not all should receive the same score, "For
 [The assessment form >](The_assessment_form.md)<br>
 [Export tests >](Test_export.md)<br>
 [Course Element "Task" >](../learningresources/Course_Element_Task/index.md)<br>
-[Course Element "Group Task" >](../learningresources/Course_Element_Grouptask.md)
+[Course Element "Group task" >](../learningresources/Course_Element_Grouptask.md)
 
 **Further**<br>
 [Assessment tool - overview >](Assessment_tool_overview/index.md)<br>

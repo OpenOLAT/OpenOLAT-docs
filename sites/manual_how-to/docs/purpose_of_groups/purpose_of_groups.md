@@ -47,7 +47,7 @@ Administrators and group managers create groups. Authors and users with no addit
 * e.g. within courses sections with different levels
 * e.g. access regulation via learning path
 * e.g. access regulation via exceptions in the learning path
-* possibly course element Enrolment
+* possibly course element Enrollment
 * course element Group task
 * course element Practice
 * Coaching
@@ -255,7 +255,7 @@ Administrators and group managers create groups. Authors and users with no addit
 * course element Forum
 * course element Blog
 * Chat
-* possibly course element Enrolment
+* possibly course element Enrollment
 * ...
 
 
@@ -344,7 +344,7 @@ Administrators and group managers create groups. Authors and users with no addit
 
 **Tools in OpenOlat:**
 
-* course element Enrolment
+* course element Enrollment
 * course element Topic assignment
 * course element Group task
 * course element Check list
@@ -386,7 +386,7 @@ Administrators and group managers create groups. Authors and users with no addit
 
 **Tools in OpenOlat:**
 
-* course element Enrolment
+* course element Enrollment
 * course element Topic assignment
 * ...
 

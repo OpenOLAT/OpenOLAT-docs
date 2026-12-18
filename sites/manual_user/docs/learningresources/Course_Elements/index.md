@@ -6,10 +6,10 @@
 
 You build your course from course elements. With them, you provide and structure content, promote collaboration and exchange, check the participants' level of knowledge and handle organizational matters.
 
-In the course editor, OpenOlat organizes the course elements into five groups. You see the groups in the dialog "Insert course elements":<br>
+Owners of the course, learning resource managers and administrators as well as persons with the right "Course editor" open the course editor. In the course editor, OpenOlat organizes the course elements into five groups. You see the groups in the dialog "Insert course elements":<br>
 `Course > Administration > Course editor > Insert course elements`
 
-![All course elements that can be inserted into a course, sorted into groups, plus the entries Multiple checklists and Multiple HTML pages](assets/course_elements_index_V1_en.png){ class="shadow lightbox" title="Dialog Insert course elements in the course editor" }
+![All course elements that can be inserted into a course, sorted into groups, plus the entries Multiple checklists and Multiple HTML pages](assets/course_elements_index_V2_en.png){ class="shadow lightbox" title="Dialog Insert course elements in the course editor · 2026.12.18" }
 
 The manual organizes the course elements into the same groups. Each group has its own page with all course elements of the group:
 

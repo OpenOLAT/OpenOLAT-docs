@@ -7,7 +7,7 @@ In the course editor, you find the course elements in the dialog "Insert course 
 
 * [:o_icon_o_ms_icon: Assessment](../../Course_Element_Assessment.md)
 * [:o_icon_o_gta_icon: Task](../../Course_Element_Task/index.md)
-* [:o_icon_o_gta_icon: Group Task](../../Course_Element_Grouptask.md)
+* [:o_icon_o_gta_icon: Group task](../../Course_Element_Grouptask.md)
 * [:o_icon_o_ep_icon: Portfolio task](../../Course_Element_Portfolio_Task.md)
 * [:o_icon_o_iqtest_icon: Test](../../Course_Element_Test/index.md)
 * [:o_icon_o_iqself_icon: Self-test](../../Course_Element_Self_Test.md)

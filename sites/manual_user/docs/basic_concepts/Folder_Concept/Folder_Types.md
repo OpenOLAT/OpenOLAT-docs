@@ -119,7 +119,7 @@ The document pool is also displayed in the File Hub as a folder in which differe
 [Course Element "Folder" >](../../learningresources/Course_Element_Folder.md)<br>
 [Course Element "Participant folder" >](../../learningresources/Course_Element_Participant_Folder.md)<br>
 [Course Element "Task" >](../../learningresources/Course_Element_Task/index.md)<br>
-[Course Element "Group Task" >](../../learningresources/Course_Element_Grouptask.md)<br>
+[Course Element "Group task" >](../../learningresources/Course_Element_Grouptask.md)<br>
 [Set up a task >](../../learningresources/Course_Element_Task/Task_Setup.md)<br>
 [Group tools >](../../groups/Using_Group_Tools.md)<br>
 [Course Settings - Tab Options >](../../learningresources/Course_Settings_Options.md)<br>

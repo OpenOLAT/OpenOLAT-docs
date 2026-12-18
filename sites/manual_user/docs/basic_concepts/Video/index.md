@@ -68,7 +68,7 @@ The TinyMCE HTML editor is used. Here it is possible to embed certain video type
 
 Here a video can be uploaded directly into the learning resource.
 
-* Course elements: Folder, Participant Folder
+* Course elements: Folder, Participant folder
 
 A video file is provided without direct display (e.g. as a download). Videos can be uploaded or recorded.
 

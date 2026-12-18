@@ -110,7 +110,7 @@ With the content domain, OpenOlat follows a procedure that large platforms have 
 [Course Element "SCORM 1.2" >](../learningresources/Course_Element_SCORM_Learning_Content.md)<br>
 [Course Element "Structure" >](../learningresources/Course_Element_Structure.md)<br>
 [Course Element "Task" >](../learningresources/Course_Element_Task/index.md)<br>
-[Course Element "Group Task" >](../learningresources/Course_Element_Grouptask.md)<br>
+[Course Element "Group task" >](../learningresources/Course_Element_Grouptask.md)<br>
 [Course Element "Test" >](../learningresources/Course_Element_Test/index.md)<br>
 [Files in folders >](Folder_Concept/Folder_Files.md)<br>
 [Projects: Files >](../area_modules/Project_Files.md)<br>

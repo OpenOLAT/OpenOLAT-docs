@@ -89,7 +89,7 @@ Bis auf den Kursbaustein "Struktur" gilt jeder Kursbaustein als erledigt, wenn d
 * **E-Mail versendet**: Nur für den Kursbaustein E-Mail
 * **Kursbausteine sind ausgewählt und erledigt**: Nur für den Kursbaustein [Auswahl](../learningresources/Course_Element_Selection.de.md) [:octicons-tag-16:{ title="ab Release 19.1 (OO-7276)" }](https://track.frentix.com/issue/OO-7276)
 
-#### Standardwerte für Erledigungskriterien {: #completion_criterion_defaults}
+### Standardwerte für Erledigungskriterien {: #completion_criterion_defaults}
 
 Beim Einfügen eines Kursbausteins setzt OpenOlat ein Erledigungskriterium, das den typischen Anwendungsfall des Kursbausteins unterstützt.
 

@@ -248,7 +248,7 @@ Here the chat history can be exported as an xlsx file and also deleted.
 [Course Element "Task" >](../Course_Element_Task/index.md)<br>
 [Course Planner: Overview >](../../area_modules/Course_Planner/index.md)<br>
 [Customizing: User Properties >](../../../manual_admin/administration/Customizing_User_Properties.md)<br>
-[Course Element "Group Task" >](../Course_Element_Grouptask.md)<br>
+[Course Element "Group task" >](../Course_Element_Grouptask.md)<br>
 [Assessing tasks and group tasks >](../Assessing_tasks_and_group_tasks.md)<br>
 [Course Element "Topic assignment" >](../Course_Element_Topic_Assignment.md)<br>
 [Course Element "Forum" >](../Course_Element_Forum.md)<br>

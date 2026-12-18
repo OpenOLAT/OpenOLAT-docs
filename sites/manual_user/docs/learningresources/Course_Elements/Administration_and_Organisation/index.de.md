@@ -2,7 +2,7 @@
 
 Mit den Kursbausteinen dieser Gruppe regeln Sie das Organisatorische im Kurs: die Einschreibung in Gruppen, die Vergabe von Themen und Terminen sowie Informationen und E-Mails an die Teilnehmenden.
 
-Im Kurseditor finden Sie die Kursbausteine im Dialog "Kursbausteine einfügen" in der Gruppe "Verwaltung und Organisation":<br>
+Den Kurseditor öffnen Besitzer:innen des Kurses, Lernressourcenverwalter:innen und Administrator:innen sowie Personen mit dem Recht "Kurseditor". Im Kurseditor finden Sie die Kursbausteine im Dialog "Kursbausteine einfügen" in der Gruppe "Verwaltung und Organisation":<br>
 `Kurs > Administration > Kurseditor > Kursbausteine einfügen`
 
 * [:o_icon_o_en_icon: Einschreibung](../../Course_Element_Enrolment.de.md)

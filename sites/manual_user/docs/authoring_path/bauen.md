@@ -261,7 +261,7 @@ The first course is running. Now the things that did not matter at the start pay
 [Course Element Link list >](../learningresources/Course_Element_Link_List.md)<br>
 [Course Element CP learning content >](../learningresources/Course_Element_CP_Learning_Content.md)<br>
 [Course Element SCORM 1.2 >](../learningresources/Course_Element_SCORM_Learning_Content.md)<br>
-[Course Element Group Task >](../learningresources/Course_Element_Grouptask.md)<br>
+[Course Element Group task >](../learningresources/Course_Element_Grouptask.md)<br>
 [Set up a task >](../learningresources/Course_Element_Task/Task_Setup.md)<br>
 [Add content >](../basic_concepts/Content_Editor/Editor_Add_Content.md)<br>
 [Import >](../basic_concepts/Content_Editor/Editor_Import.md)<br>

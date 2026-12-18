@@ -185,19 +185,19 @@ Appointment scheduling | Registrations retained
 Assessment | Form reset; Export of results to archive
 Blog | Entries retained
 Check list | All checkboxes reset; Export results to archive
-Enrolment | Enrollments in groups are removed
+Enrollment | Enrollments in groups are removed
 File dialog | Files, topics and posts are preserved
 Folder | Contents are preserved
 Form | Form reset; Export results to archive
 Forum | Topics and posts are preserved
-Group Task | When entire group is reset: All workflow data (assignment, documents, extensions) reset; Export of all documents for each participant to archive
+Group task | When entire group is reset: All workflow data (assignment, documents, extensions) reset; Export of all documents for each participant to archive
 LTI page | Assessment form reset
 Podcast | Entries are preserved
 Portfolio task | Link to portfolio task removed
 SCORM 1.2 | Attempts reset; Export of trials (csv file) to archive
 Self-test | All executions reset
 Structure | Score reset (conventional course only)
-Participant Folder | Folder reset; Export of all submitted and returned files to archive
+Participant folder | Folder reset; Export of all submitted and returned files to archive
 Practice | Exercise data and attempts reset; Test executions remain and are marked as invalid; Export of test results to archive
 Survey | Reset for all participants: Reset and export to archive; Reset for individual participants: No reset and export, because surveys are anonymous
 Task | All workflow data (assignment, documents, extensions) reset; Export of all documents to archive
