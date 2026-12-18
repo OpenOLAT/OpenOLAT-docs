@@ -37,7 +37,7 @@ The button opens the statistics for the test and for each of its questions. This
 ### Export results
 To archive the test results or evaluate them outside OpenOlat, export them as a zip file. The name of the zip file states the test, the course and the date of the download. The zip file contains an overview of the participants as an HTML page, folders with the participants' results and other files. If the test receipt is switched on, it also contains the test receipts. The columns of the Excel file are described on the page [Export tests](Test_export.md#export_results).
 
-### Pull tests
+### Pull tests [:octicons-tag-16:{ title="from Release 10.3.2 (OO-1592)" }](https://track.frentix.com/issue/OO-1592)
 If participants have started a test but not yet submitted it, you end it with "Pull tests". The answers given so far then count as submitted, and you can view and assess them. The button is only active as long as at least one person is working on the test.
 
 ### Correction tool {: #correction_tool}
@@ -49,7 +49,7 @@ The "Correction tool" button appears if the "Correction" setting of the course e
 
 If assessments are already closed, OpenOlat asks first in the dialog "Reopen closed assessments". With "Reopen assessment" you set the closed assessments back to the status "To review" and can correct them again. With "See correction read only" you open the correction tool without reopening the assessments. The answers of these persons are then read-only, and the "Adjust score" button is missing.
 
-### Validate test receipt
+### Validate test receipt [:octicons-tag-16:{ title="from Release 11.3 (OO-2584)" }](https://track.frentix.com/issue/OO-2584)
 If a participant presents their test receipt, you check with "Validate test receipt" whether the receipt is valid and belongs to a result stored in OpenOlat. To do this, upload the XML file of the test receipt in the field "XML file". OpenOlat shows the result of the check directly in the dialog.
 
 The button only appears if the option "Generate a test receipt" is switched on in the configuration of the course element. OpenOlat then creates a test receipt after the test is completed, which the participant can download as an XML file. If the option "Send the test receipt per mail" is also activated, the participant also receives the file by email.
@@ -85,7 +85,7 @@ Select the desired test in the left navigation and click "Correction tool". The 
 
 ![Tabs All, To correct, To review, Manual and Adjusted above the question list with the columns #Answered, #Auto, #Manual, #Adjusted, #To correct and #To review](assets/assessing_tests_questions_tab_v1_en.png){ class="shadow lightbox" title="Tab Questions in the correction tool · 2026.09.28" }
 
-#### Tabs {: #questions_tabs}
+### Tabs {: #questions_tabs}
 
 The tabs above the table take you directly to the questions where work is still pending or where a change was made afterwards, without having to sort the list:
 
@@ -95,7 +95,7 @@ The tabs above the table take you directly to the questions where work is still 
 * **Manual**: all questions that are corrected by hand.
 * **Adjusted**: automatically corrected questions with at least one score adjustment.
 
-#### Columns {: #questions_columns}
+### Columns {: #questions_columns}
 
 The columns show where something still needs to be done:
 
@@ -112,17 +112,19 @@ The columns show where something still needs to be done:
 
 The columns "#Manual" and "#To correct" only appear if the test contains questions that are corrected by hand. The column "Question" and the menu with three dots cannot be hidden. A click on the number in "#Auto", "#Manual", "#Adjusted" or "#To review" opens the answers that make up this number.
 
-#### Correcting answers {: #correct_answers}
+### Correcting answers {: #correct_answers}
 
-Click the title of the question you want to correct. The answer of the first person appears. Here you can leave points and comments, and if necessary also "Mark for review" the correction. For automatically corrected questions, you can also display the solution ("View solution", "View correct solution") and [adjust the score](#adjust_score). In the "Assessment documents" field you upload a file for the answer if needed, for example a corrected version. Participants find it in their test results for the question, where the comment is also shown.
+Click the title of the question you want to correct. The first answer to this question opens. Here you award points and leave a comment. With "Mark for review" you flag an answer, and the tab ["To review"](#questions_tabs) shows the marked answers. Depending on the question, "View solution" shows the question with the correct answers and the points per answer, and "View correct solution" shows the text that the author of the question stored as "Correct solution". For automatically corrected questions, that is all question types except Essay, Drawing and File upload, you can also [adjust the score](#adjust_score). In the "Assessment documents" field you upload a file for the answer if needed, for example a corrected version.
 
-Comments are always visible to correctors. Participants see them only if the test results are visible to them and the question summary is shown, see section Report on the page [Set up a test](Course_Element_Test/Test_Setup.md#section_report). This applies to every comment on a question, including the comment from "Adjust score" and from the actions for all participants.
+Correctors always see comments and assessment documents. Participants see a comment in their test results for the question if the test results are visible to them and at least one of the options "Question summary", "Answer, submitted by participant" or "Solution" is selected in the [Report](Course_Element_Test/Test_Setup.md#section_report). This applies to every comment on a question, including the comment from "Adjust score" and from the [actions for all participants](#score_all_participants). The assessment document appears with the question if "Question summary" is selected in the report.
 
-Several correctors can assess a test at the same time. If someone is currently working on a person's answer to a question, OpenOlat locks this answer for everyone else. In the system administration, system administrators define under `Administration > e-Assessment > Test` in the section "Configuration of correction" whether the participants are listed anonymously in the correction tool. The "Participant identifier" then appears instead of the name.
+Whether the participants are listed by name or anonymously in the correction tool is defined by system administrators in the system administration: `Administration > e-Assessment > Test`, section "Configuration of correction". With anonymous correction, the "Participant identifier" appears instead of the name.
 
-Finally, save the entries with "Save", "Save and next" or "Save and back to overview". You can switch to the next person or go back to the question overview of the correction tool and select the next question.
+Several correctors can correct the same test at the same time. So that only one person at a time edits an answer, OpenOlat locks each answer as long as someone has it open. Exactly one answer is locked: the answer of one participant to one question in one test run. Other questions of the same test run and the same question in other test runs remain open to other correctors at the same time. The lock applies on all ways into the correction: in the "Questions" tab, in the "Participants" tab, via "Correct" for a [test run](#test_runs) and in the [grading assignments](../area_modules/Coaching_Assessment_Orders.md#tab_grading_assignments). If the same test is embedded in several courses or course elements, each embedding has its own test runs and therefore its own locks.
 
-#### Points for all participants of a question {: #score_all_participants}
+If you open a locked answer, OpenOlat shows the warning "The answer is currently locked by another user" instead of the answer, with the name of the person who has opened the answer. Ask this person to leave the answer, or open the answer again later. The lock ends as soon as the person leaves the answer, for example with "Save and next" or "Save and back to overview". "Cancel" and "Back to overview" also release the answer, but discard unsaved entries. "Save" alone saves the entries and keeps the answer open and locked. If the person only closes the browser window, the lock ends when they log out or when their session expires. If the warning shows your own name, you still have the answer open in another window, and the warning adds "Perhaps you opened a second window." [:octicons-tag-16:{ title="from Release 21.2 (OO-9512)" }](https://track.frentix.com/issue/OO-9512)
+
+### Points for all participants of a question [:octicons-tag-16:{ title="from Release 15.5 (OO-5215)" }](https://track.frentix.com/issue/OO-5215) {: #score_all_participants}
 
 If a question was flawed, you treat all participants equally without opening each answer individually. The menu with three dots at the end of a question's row contains two actions for all participants for this purpose:
 
@@ -222,7 +224,7 @@ Select the desired test in the left navigation and select the tab "Participants"
 
 ![List of the test runs of a person with the columns Score, Score (auto) with adjustment in brackets, Score (manual), #To correct, #To review and Correction](assets/assessing_tests_test_runs_v1_en.png){ class="shadow lightbox" title="Test runs of a person in the assessment tool · 2026.09.28" }
 
-#### List of test runs {: #test_runs_columns}
+### List of test runs {: #test_runs_columns}
 
 The list shows for each test run:
 
@@ -239,7 +241,7 @@ The list shows for each test run:
 
 Only for the most recent test run are the values in "#To correct" and "#To review" highlighted in colour and clickable, and only there does the "Correct" icon appear. Older test runs show the plain number, because only the most recent one is corrected. The columns "Score (manual)" and "#To correct" only appear if the test contains questions that are corrected by hand. The columns "Run", "Score", "Correction" and the menu with three dots cannot be hidden. Further columns such as "ID", "Started on", "Last modified", "Test resource" and "#Questions" can be shown if needed.
 
-#### Question list of a test run {: #test_run_questions}
+### Question list of a test run {: #test_run_questions}
 
 Via the "Correct" icon you reach the question list of the test run. For each question it shows the columns "Section", "Question", "Question type", "Answered", "Score", "Score (Auto)", "Score (Manual)", "#To correct" and "#To review". The "Answered" column shows "Answered", "Not answered" or "Unread" for each question.
 

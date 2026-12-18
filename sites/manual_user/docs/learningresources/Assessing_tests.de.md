@@ -279,7 +279,7 @@ Liegt nur ein Versuch vor und wird dieser annulliert, ändert sich die Tabellena
 
 Mit "Testdaten zurücksetzen" löschen Sie dagegen alle Versuche der Person. Die Anzahl der Versuche steht danach wieder auf 0.
 
-## Bewertung in der Kursansicht [:octicons-tag-16:{ title="ab Release 15.5 (OO-5211)" }](https://track.frentix.com/issue/OO-5211) {: #bewertung-im-kursrun}
+## Bewertung in der Kursansicht [:octicons-tag-16:{ title="ab Release 15.5 (OO-5211)" }](https://track.frentix.com/issue/OO-5211) {: #assessment-in-the-course-run}
 
 Einen einzelnen Test bewerten Sie auch direkt im Kurs, ohne das Bewertungswerkzeug zu öffnen: Wählen Sie bei geschlossenem Kurseditor den Kursbaustein "Test". Die Tabs "Übersicht" und "Teilnehmer:innen" bieten dort weitgehend dieselben Möglichkeiten wie im Bewertungswerkzeug. Zusätzlich gibt es die Tabs "Vorschau", "Kommunikation" und "Erinnerungen".
 
