@@ -127,7 +127,7 @@ Zum Editieren klicken Sie auf den Titel und öffnen dann `Formular > Administrat
 
 <br>
 
-<h3>c) Kurseditor > Kursbaustein > Tab für Lerninhalt (z.B. Tab "Umfrage") > Buttons "Auswählen", "Erstellen" und "Import" </h3>
+<h3>c) Kurs > Administration > Kurseditor > Kursbaustein > Tab für Lerninhalt (z.B. Tab "Umfrage") > Buttons "Auswählen", "Erstellen" und "Import" </h3>
 
 Wenn Sie im Kurseditor einen Kursbaustein eingefügt haben (z.B. den Kursbaustein "Umfrage"), dann muss dort unter dem Tab "Umfrage" eine Lernressource eingefügt werden. Beim Kursbaustein "Formular" heisst dieser Tab "Formular". Solange keine Lernressource gewählt ist, zeigt der Tab "Noch keine Umfrage ausgewählt". Mit "Auswählen" wählen Sie eine vorhandene Formular-Lernressource im Dialog "Formular auswählen", siehe [Lernressource auswählen](../../manual_user/learningresources/General_Configuration_of_Course_Elements.de.md#select_learning_resource). Mit "Import" bringen Sie eine als ZIP-Datei exportierte Formular-Lernressource ein. Ist keine Formular-Lernressource vorbereitet, erstellen Sie mit "Erstellen" direkt hier eine neue.
 
@@ -135,7 +135,7 @@ Wenn Sie im Kurseditor einen Kursbaustein eingefügt haben (z.B. den Kursbaustei
 
 <br>
 
-<h3>d) Kurseditor > Kursbaustein > Tab für Lerninhalt > Button "Lernressource bearbeiten"</h3>
+<h3>d) Kurs > Administration > Kurseditor > Kursbaustein > Tab für Lerninhalt > Button "Lernressource bearbeiten"</h3>
 
 Ist bereits eine Formular-Lernressource in den Kursbaustein eingebunden, öffnen Sie sie im Kurseditor mit dem Button "Lernressource bearbeiten". In der geöffneten Lernressource wählen Sie `Formular > Administration > Formulareditor`. Hat das Formular noch keinen Inhalt, führt auch der Button "Formulareditor" auf der leeren Seite dorthin.
 

@@ -45,8 +45,8 @@ Den Schalter "Deep-Linking aktivieren" finden Sie in der System-Administration u
 
 ### Konfiguration im Kurs {: #course_configuration}
 
-Im Kursbaustein wählen Autor:innen unter "LTI-Version" "LTI 1.3" oder eines der vorkonfigurierten Tools:<br>
-`Kurs > Kurseditor > Kursbaustein "LTI-Seite" > Tab "Seiteninhalt"`
+Im Kursbaustein wählen Kursbesitzer:innen unter "LTI-Version" "LTI 1.3" oder eines der vorkonfigurierten Tools:<br>
+`Kurs > Administration > Kurseditor > Kursbaustein "LTI-Seite" > Tab "Seiteninhalt"`
 
 Wählen Sie ein vorkonfiguriertes Tool, übernimmt OpenOlat die Angaben zur Verbindung aus dessen Konfiguration und trägt die URL des Tools selbst ein.
 

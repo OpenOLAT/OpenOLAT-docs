@@ -19,7 +19,7 @@ With the course element "External page" you show a web page in your course and a
 
 "Source" means the internet address of the external page. With "source hidden", OpenOlat calls up the page and shows it in the course without participants seeing its address. With "source visible", the participants' browser loads the page directly, embedded in the course or in a new window. The section [Configure display](#display) describes the differences in detail.
 
-For pages that require authentication and whose source is hidden, you can activate "Page password controlled" and enter the required access data.
+For pages that require authentication and whose source is hidden, you can activate "Page password controlled" and enter the required access data, see [Page password controlled](#password_protected).
 
 Typical use cases are pages containing database queries, for example a literature research tool or online exercises from the web. The course element embeds external pages via the protocols HTTP and HTTPS.
 

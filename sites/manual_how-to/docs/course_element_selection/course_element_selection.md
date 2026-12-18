@@ -38,7 +38,7 @@ b) Open the desired course in the course editor: `Course > Administration > Cour
 
 c) Select the position in the course menu where the course element should be added. Course elements are always inserted below the currently selected course element. 
 
-d) Click on **"Insert course element"** in the header of the editor or use the Quick-Add function and select the course element "Selection" in the pop-up with the selection list.
+d) Click on **"Insert course elements"** in the header of the editor and select the course element "Selection" in the pop-up with the selection list. Alternatively, type the name of the course element in the field "Quick-Add" next to it and select it from the list of suggestions.
 
 This means that the course element has already been added to the course.
 
@@ -46,7 +46,7 @@ e) Now assign a suitable **title** in the "Title and description" tab and save t
 
 !!! tip "Tip"
 
-    If you close the course editor now, the course element will be displayed in the menu, but it will still be incomplete. The course modules from which the course participants are to choose are still missing. As the author, you still have to provide these course elements. A corresponding warning will appear.
+    If you close the course editor now, the course element will be displayed in the course menu, but it will still be incomplete. The course elements from which the course participants are to choose are still missing. As the author, you still have to provide these course elements. A corresponding warning will appear.
 
 [To the top of the page ^](#how_do_i_use_course_element_selection)
 
@@ -54,13 +54,13 @@ e) Now assign a suitable **title** in the "Title and description" tab and save t
 
 ## Step 2: Provide the selectable course elements  
 
-a) Click on **"Insert course element"** in the header of the editor or use the Quick-Add function and select the course elements you want to display for selection in the pop-up with the selection list.
+a) Insert the course elements you want to display for selection one by one: click on **"Insert course elements"** in the header of the editor and select a course element in the pop-up with the selection list, or use the field "Quick-Add". Repeat this step for each further course element.
 
-b) Hold down the mouse button and drag the course elements one after the other onto the selected course element. This makes them subordinate to the selection course element. The selection available to participants later refers to these subordinate modules.
+b) In the course menu, hold down the mouse button and drag the course elements one after the other onto the selection course element. This makes them subordinate to the selection course element. The selection available to participants later refers to these subordinate course elements.
 
-**Example: Participants will later be able to choose from 4 course modules**
+**Example: Participants will later be able to choose from 4 course elements**
 
-![Course menu with the element Selection and the four subordinate elements File discussion 1 to 4](assets/selection_authoring2_v1_de.png){ class="shadow lightbox" title="Course menu in the course editor" }  
+![Course menu with the course element Selection "Elective modules" and the four subordinate course elements File discussion 1 to 4](assets/selection_authoring2_v1_en.png){ class="shadow lightbox" title="Course menu in the course editor · 2026.12.18" }  
 
 [To the top of the page ^](#how_do_i_use_course_element_selection)
 
@@ -74,7 +74,7 @@ b) In the "Configuration" tab, you determine how many of the subordinate course 
 
 **Example: Course participants must select and complete 2 of the 4 "File dialog" course elements offered**
 
-![Field "Selection per participant" with the value 2 in the course element Selection](assets/selection_authoring_tab_config_v1_de.png){ class="shadow lightbox" title="Configuration tab in the course editor" }  
+![Field "Selections per participant" with the value 2 in the course element Selection](assets/selection_authoring_tab_config_v1_en.png){ class="shadow lightbox" title="Configuration tab in the course editor · 2026.12.18" }  
 
 In the course, participants select their two course elements in the course element "Selection". After the selection, OpenOlat adds the selected course elements to their course menu. The course menu below the course element "Selection" is therefore individual for each person: it only shows the course elements that the person has selected.<br> 
 See [Course element "Selection", Section "Make a selection"](../../manual_user/learningresources/Course_Element_Selection.md#selection_participant) 

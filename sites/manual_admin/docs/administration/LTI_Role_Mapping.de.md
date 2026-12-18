@@ -5,13 +5,13 @@ Beim Aufruf eines externen Tools sendet OpenOlat die LTI-Rollen der aufrufenden 
 ## Zuordnung im Kurseditor {: #course_editor}
 
 Kursbesitzer:innen ordnen die LTI-Rollen im Kurseditor zu:<br>
-`Kurs > Kurseditor > Kursbaustein "LTI-Seite" > Tab "Seiteninhalt"`
+`Kurs > Administration > Kurseditor > Kursbaustein "LTI-Seite" > Tab "Seiteninhalt"`
 
 Dort erhalten die drei Kursrollen "Besitzer:innen", "Betreuer:innen" und "Teilnehmer:innen" je eine oder mehrere der sechs LTI-Rollen: "Lerner", "Instruktor", "Administrator:in", "Assistent Lehrperson", "Inhaltsersteller" und "Mentor". Die LTI-Rollen gelten nur im aufgerufenen Tool. Die LTI-Rolle "Administrator:in" ist deshalb nicht die Rolle Administrator:in von OpenOlat. Was eine LTI-Rolle im Tool erlaubt, legt das Tool fest. Ein neu angelegter Kursbaustein übernimmt die Standardwerte aus der System-Administration. Beim Kopieren eines Kursbausteins oder eines Kurses bleibt die bestehende Zuordnung erhalten.
 
 LTI-Rollen, die die System-Administration nicht freigegeben hat, sind für Kursbesitzer:innen ausgegraut. Personen mit der OpenOlat-Rolle Administrator:in oder Lernressourcenverwalter:in in der Organisation, der der Kurs zugeordnet ist, können alle LTI-Rollen zuweisen. Im folgenden Beispiel ist die LTI-Rolle "Administrator:in" für alle drei Kursrollen gesperrt:
 
-![Spalte der LTI-Rolle Administrator:in für die drei Kursrollen ausgegraut und markiert, die übrigen fünf LTI-Rollen bleiben wählbar, im Tab Seiteninhalt des Kursbausteins LTI-Seite im Kurseditor](assets/LTI_role_mapping_course_element_editor_admin_disabled_v1_de.png){ class="shadow lightbox" title="Tab Seiteninhalt des Kursbausteins LTI-Seite · 2026.11.06" }
+![Spalte der LTI-Rolle Administrator:in für Besitzer:innen, Betreuer:innen und Teilnehmer:innen ausgegraut und markiert, die übrigen fünf LTI-Rollen bleiben wählbar](assets/LTI_role_mapping_course_element_editor_admin_disabled_v2_de.png){ class="shadow lightbox" title="Tab Seiteninhalt des Kursbausteins LTI-Seite · 2026.12.18" }
 
 Beim Aufruf des Kursbausteins sendet OpenOlat die LTI-Rollen zusammen mit der Deployment-ID und den weiteren konfigurierten Attributen, zum Beispiel der E-Mail-Adresse, an das Tool.
 

@@ -73,7 +73,7 @@ Betreuer | Die der Person zugewiesene betreuende Person | wenn die Zuweisung Bet
 
 Die Spalte "Betreuer" steht hinter den Bewertungsspalten (Punkte, Bestanden, Versuche, letzte Änderung).
 
-Ein Schritt, der im Kursbaustein nicht aktiviert ist, erzeugt keine Spalte. Fehlt also zum Beispiel die Spalte "Feedback abgeschlossen", ist der Schritt Feedback in diesem Kursbaustein nicht aktiv. Welche Schritte aktiv sind, legen Kursbesitzer:innen im Kurseditor fest: `Kurs > Kurseditor > "Aufgabenbaustein" > Tab "Workflow"`.
+Fehlt zum Beispiel die Spalte "Feedback abgeschlossen", ist der Schritt Feedback in diesem Kursbaustein deaktiviert. Welche Schritte aktiv sind, legen Kursbesitzer:innen im Kurseditor im Kursbaustein "Aufgabe" oder "Gruppenaufgabe" fest: `Kurs > Administration > Kurseditor > Kursbaustein > Tab "Workflow"`.
 
 Denselben Excel-Report erzeugt die Kursarchivierung, sofern im Kursbaustein der Schritt Bewertung aktiviert ist.
 

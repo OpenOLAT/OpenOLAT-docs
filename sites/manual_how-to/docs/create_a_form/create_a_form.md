@@ -127,7 +127,7 @@ To edit, click on the title and then open `Form > Administration > Form editor`.
 
 <br>
 
-<h3>c) Course editor > course element > tab for learning content (e.g. tab "Survey") > buttons "Select", "Create" and "Import" </h3>
+<h3>c) Course > Administration > Course editor > course element > tab for learning content (e.g. tab "Survey") > buttons "Select", "Create" and "Import" </h3>
 
 If you have inserted a course element in the course editor (e.g. the course element "Survey"), then a learning resource must be inserted there under the tab "Survey". In the course element "Form", this tab is called "Form". As long as no learning resource is selected, the tab shows "No survey selected yet". With "Select" you choose an existing form learning resource in the dialog "Select form", see [Selecting a learning resource](../../manual_user/learningresources/General_Configuration_of_Course_Elements.md#select_learning_resource). With "Import" you add a form learning resource that was exported as a ZIP file. If no form learning resource is prepared, you create a new one directly here with "Create".
 
@@ -135,7 +135,7 @@ If you have inserted a course element in the course editor (e.g. the course elem
 
 <br>
 
-<h3>d) Course editor > course element > tab for learning content > button "Edit learning resource"</h3>
+<h3>d) Course > Administration > Course editor > course element > tab for learning content > button "Edit learning resource"</h3>
 
 If a form learning resource is already included in the course element, you open it in the course editor with the button "Edit learning resource". In the opened learning resource, select `Form > Administration > Form editor`. If the form has no content yet, the button "Form editor" on the empty page also takes you there.
 

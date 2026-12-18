@@ -40,7 +40,7 @@ Durch die visualisierte Anzeige und die bereitgestellten Informationen erhalten 
 
     Ist als Erledigungskriterium "Bestätigung durch Benutzer:in" gewählt, erscheint neben der Pfeilnavigation der Toggle-Button "Als erledigt markieren". Damit bestätigen die Lernenden, dass sie den Kursbaustein bearbeitet haben.
 
-    ![Toggle-Button Als erledigt markieren neben der Pfeilnavigation](assets/learning_path_mark_as_done_v1_de.png){ class="shadow lightbox" title="Kurs-Toolbar in der Teilnehmer:innenansicht eines Lernpfadkurses" }
+    ![Toggle-Button Als erledigt markieren neben der Pfeilnavigation](assets/learning_path_mark_as_done_v2_de.png){ class="shadow lightbox" title="Kurs-Toolbar in der Teilnehmer:innenansicht eines Lernpfadkurses · 2026.12.18" }
 
 !!! note "Hinweis"
 

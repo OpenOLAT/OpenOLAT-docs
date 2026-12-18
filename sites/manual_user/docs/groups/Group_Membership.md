@@ -57,7 +57,7 @@ In the event of overbooking, corresponding notices appear, e.g.:
 
 As a group coach, select or create the desired group and open in it: `Group > Administration > Members`. There you add further participants and coaches with "Add member".
 
-![Button "Add member" with the entry "Invite external members" above the member list, above it the settings for displaying members](assets/Gruppe_Mitglied_hinzufuegen1.png){ class="shadow lightbox" title="Members tab of the group" }
+![Button "Add member" with the entry "Invite external members" above the member list of the group](assets/group_membership_add_member_group_v1_en.png){ class="shadow lightbox" title="Members tab of the group · 2026.12.18" }
 
 OpenOlat authors additionally have the "bulk search" available when adding members. This way, people whose OpenOlat ID or e-mail address is known can be added directly and quickly.
 Authors also have the option of inviting "external members" who do not yet have an OpenOlat account into the group. To do this, the specific e-mail addresses of the persons must be entered.
@@ -66,11 +66,11 @@ Authors also have the option of inviting "external members" who do not yet have 
 
 Group coaches can also add a person directly to several groups, e.g. if an assignment to several groups is necessary for a study programme. To do this, go to the group area and select all groups to which the person is to be added. The prerequisite is that you are also a coach of the respective groups. Several buttons appear.
 
-![Three selected groups, above them the buttons for the selection, among them "Manage members"](assets/Mehrere_Gruppen_waehlen.png){ class="shadow lightbox" title="My groups tab in the Groups area" }
+![Three selected groups, above them the buttons for the selection, among them "Manage members"](assets/group_membership_select_several_groups_v1_en.png){ class="shadow lightbox" title="My groups tab in the Groups area · 2026.12.18" }
 
 Select "Manage members" here. A pop-up menu opens in which the members of all selected groups are listed together. Use the corresponding buttons to add further participants or coaches to all selected groups or to place them on the waiting list.
 
-![Buttons "Add coach", "Add participant" and "Add to waiting list" above the members of the selected groups](assets/Gruppen_Konten_verwalten_TN_hinzufuegen.png){ class="shadow lightbox" title="Manage members dialog" }
+![Buttons "Add coach", "Add participant" and "Add to waiting list" above the members of the selected groups](assets/group_membership_manage_members_v1_en.png){ class="shadow lightbox" title="Manage members dialog · 2026.12.18" }
 
 The group membership may then still need to be confirmed. If you look in the members management in one of the courses, you may find a corresponding note. Whether such confirmation by the new group members is required can be specified by system administrators.
 
@@ -89,7 +89,7 @@ Specifically, this works via the course elements ["Enrollment"](../learningresou
 - **Enrollment**: Participants choose from groups that already exist before the enrolment. The author selects them from the groups of the course in the tab "Configuration" of the course element or creates new ones there. Participants enrol in one of these groups with "Enroll" and are then members.
 - **Topic assignment**: OpenOlat automatically creates a group for each new topic. Whoever receives a topic becomes a member of this group, depending on the configuration either immediately or only when the topic authors accept the person. Topic authors are the people who are responsible for a topic and accept the applications for it.
 
-![List of learning groups with occupied places, status and an "Enroll" link per group](assets/Kurs_Einschreibung.png){ class="shadow lightbox" title="Enrollment course element in the course" }
+![List of learning groups with occupied places, status and the links "Enroll" and "Delist" per group](assets/group_membership_course_enrollment_v1_en.png){ class="shadow lightbox" title="Enrollment course element in the course · 2026.12.18" }
 
 [To the top of the page ^](#group_membership)
 
@@ -100,17 +100,17 @@ Specifically, this works via the course elements ["Enrollment"](../learningresou
 
 As described under 1b), course owners link a group to the course in the members management of the course. Persons with the right ["Members management"](../learningresources/Members_management.md#right_members_management), which course owners grant in the section "Rights" of the members management, may do the same. There, under `Course > Administration > Members management > Groups`, they create a new group with "Create group" or link an existing group with "Add group".
 
-![Buttons "Create group" and "Add group" above the list of the course's groups](assets/Kurs_Mitgliederverwaltung.png){ class="shadow lightbox" title="Groups submenu of the members management" }
+![Buttons "Create group" and "Add group" above the list of the course's groups](assets/group_membership_course_members_management_groups_v1_en.png){ class="shadow lightbox" title="Groups submenu of the members management · 2026.12.18" }
 
 Via the displayed group name, you can access the group and then, as described under 2a), add people as a group coach.
 
 Another option in the course is via the course's member list: `Course > Administration > Members management > Members`. Here you can assign one or more course members to the groups linked to the course.
 
-![Course roles of a member and below them the groups of the course, each with a checkbox for coach, participant and waiting list](assets/Mitglied_bearbeiten_Gruppe.png){ class="shadow lightbox" title="Edit member dialog in the members management" }
+![Course roles of a member and below them the groups of the course, each with a checkbox for coach, participant and waiting list](assets/group_membership_edit_member_groups_v1_en.png){ class="shadow lightbox" title="Edit member dialog in the members management · 2026.12.18" }
 
 If you select several course members, for example, they can be assigned as participants or coaches to all groups available in the course via the "Edit" button that appears.
 
-![Three steps Edit member, Review changes and E-Mail Notification, plus a tick and a cross per group for coach, participant and waiting list](assets/MehrereMitglieder_bearbeiten.png){ class="shadow lightbox" title="Edit member dialog for several course members" }
+![Group memberships of several selected course members with "Add" and "Remove" for all groups at once, below them each group with a tick and a cross for coach, participant and waiting list](assets/group_membership_edit_several_members_v1_en.png){ class="shadow lightbox" title="Edit member dialog for several course members · 2026.12.18" }
 
 The changes are then displayed again for review and an e-mail notification can also be sent.
 
@@ -125,13 +125,13 @@ Certain people who are not group coaches of a group themselves can also add grou
 
 User managers can view existing group memberships and add new ones after opening the profile of a specific person in the "Groups" tab.
 
-![Highlighted tab "Groups" with the "Add to groups" button, no group membership yet](assets/group_membership_by_user_management_v1_de.png){ class="shadow lightbox" title="Account profile in the user management" }
+![Tab "Groups" of a person in the user management with the existing group memberships and the button for adding the person to further groups](assets/group_membership_by_user_management_v1_en.png){ class="shadow lightbox" title="Account profile in the user management · 2026.12.18" }
 
 ### Adding group membership in the group administration
 
 Group managers additionally have the "Group management" tab in the group area and see all groups there. Similar to their own groups, people can also be added to the groups via this tab.
 
-![Three phases of the group life cycle above the list of all groups in the system](assets/Gruppenverwaltung.png){ class="shadow lightbox" title="Group management tab in the Groups area" }
+![View "Group management" with the three phases of the group life cycle, below them the groups with the number of coaches and participants](assets/group_membership_group_management_v1_en.png){ class="shadow lightbox" title="Group management tab in the Groups area · 2026.12.18" }
 
 [To the top of the page ^](#group_membership)
 

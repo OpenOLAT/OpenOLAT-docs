@@ -70,7 +70,7 @@ Gruppenbetreuer:innen können eine Person auch direkt in mehrere Gruppen eintrag
 
 Wählen Sie hier "Konten verwalten". Es öffnet sich ein Popup-Menü, in dem die Mitglieder aller selektierten Gruppen gemeinsam aufgeführt sind. Nutzen Sie die entsprechenden Buttons, um weitere Teilnehmende oder Betreuende allen gewählten Gruppen hinzuzufügen bzw. diese auf die Warteliste zu setzen.
 
-![Buttons "Betreuer:in hinzufügen", "Teilnehmer:in hinzufügen" und "Auf Warteliste setzen" über den Mitgliedern der ausgewählten Gruppen](assets/Gruppen_Konten_verwalten_TN_hinzufuegen.png){ class="shadow lightbox" title="Dialog Konten verwalten" }
+![Buttons "Betreuer:in hinzufügen", "Teilnehmer:in hinzufügen" und "Auf Warteliste setzen" über den Mitgliedern der ausgewählten Gruppen](assets/group_membership_manage_members_v1_de.png){ class="shadow lightbox" title="Dialog Konten verwalten · 2026.12.18" }
 
 Die Gruppenmitgliedschaft muss anschliessend evtl. noch bestätigt werden. Wenn Sie in der Mitgliederverwaltung in einem der Kurse nachsehen, finden Sie ggf. einen entsprechenden Hinweis. Ob eine solche Bestätigung durch die neuen Gruppenmitglieder erforderlich ist, kann durch Systemadministrator:innen vorgegeben werden.
 
@@ -89,7 +89,7 @@ Konkret funktioniert das über die Kursbausteine ["Einschreibung"](../learningre
 - **Einschreibung**: Die Teilnehmenden wählen aus Gruppen, die es vor der Einschreibung schon gibt. Die Autor:in wählt sie im Tab "Konfiguration" des Kursbausteins unter den Gruppen des Kurses aus oder legt dort neue an. Die Teilnehmenden schreiben sich mit "Einschreiben" in eine dieser Gruppen ein und sind damit Mitglied.
 - **Themenvergabe**: OpenOlat legt zu jedem neuen Thema automatisch eine Gruppe an. Wer ein Thema erhält, wird Mitglied dieser Gruppe, je nach Konfiguration sofort oder erst, wenn die Themenverantwortlichen die Person akzeptieren. Themenverantwortliche sind die Personen, die für ein Thema zuständig sind und die Bewerbungen dafür annehmen.
 
-![Liste der Lerngruppen mit belegten Plätzen, Status und dem Link "Einschreiben" je Gruppe](assets/Kurs_Einschreibung.png){ class="shadow lightbox" title="Kursbaustein Einschreibung im Kurs" }
+![Liste der Lerngruppen mit belegten Plätzen, Status und den Links "Einschreiben" und "Austragen" je Gruppe](assets/group_membership_course_enrollment_v1_de.png){ class="shadow lightbox" title="Kursbaustein Einschreibung im Kurs · 2026.12.18" }
 
 [Zum Seitenanfang ^](#group_membership)
 
@@ -106,7 +106,7 @@ Wie unter 1b) beschrieben, verbinden Kursbesitzer:innen eine Gruppe in der Mitgl
 
 Eine andere Möglichkeit im Kurs ist der Weg über die Mitgliederliste des Kurses: `Kurs > Administration > Mitgliederverwaltung > Mitglieder`. Hier kann man eine oder mehrere Kursmitglieder den mit dem Kurs verbundenen Gruppen zuordnen.
 
-![Kursrollen eines Mitglieds und darunter die Gruppen des Kurses mit je einer Checkbox für Betreuer:in, Teilnehmer:in und Warteliste](assets/Mitglied_bearbeiten_Gruppe.png){ class="shadow lightbox" title="Dialog Mitglied bearbeiten in der Mitgliederverwaltung" }
+![Kursrollen eines Mitglieds und darunter die Gruppen des Kurses mit je einer Checkbox für Betreuer:in, Teilnehmer:in und Warteliste](assets/group_membership_edit_member_groups_v1_de.png){ class="shadow lightbox" title="Dialog Mitglied bearbeiten in der Mitgliederverwaltung · 2026.12.18" }
 
 Wählt man z.B. mehrere Kursmitglieder aus, können sie über den erscheinenden Button "Bearbeiten" allen im Kurs zur Verfügung stehenden Gruppen als Teilnehmer:innen oder als Betreuer:innen zugeordnet werden.
 
@@ -131,7 +131,7 @@ Benutzerverwalter:innen können nach Aufruf der Kartei einer bestimmten Person i
 
 Gruppenverwalter:innen verfügen im Gruppenbereich zusätzlich über den Tab "Gruppenverwaltung" und sehen dort alle Gruppen. Ähnlich wie bei den eigenen Gruppen können hierüber auch Personen in die Gruppen eingetragen werden.
 
-![Drei Phasen des Gruppen-Lebenszyklus über der Liste aller Gruppen des Systems](assets/Gruppenverwaltung.png){ class="shadow lightbox" title="Tab Gruppenverwaltung im Bereich Gruppen" }
+![Ansicht "Gruppenverwaltung" mit den drei Phasen des Gruppen-Lebenszyklus, darunter die Gruppen mit der Anzahl Betreuer:innen und Teilnehmer:innen](assets/group_membership_group_management_v1_de.png){ class="shadow lightbox" title="Tab Gruppenverwaltung im Bereich Gruppen · 2026.12.18" }
 
 [Zum Seitenanfang ^](#group_membership)
 

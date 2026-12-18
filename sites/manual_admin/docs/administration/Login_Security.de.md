@@ -9,7 +9,7 @@ Wie viel Schutz eine Instanz braucht, hängt von den Anforderungen Ihrer Organis
 
 Im Tab "Konfiguration" schalten Sie die Sicherheitsfunktionen für die ganze Instanz ein oder aus. Mit "Speichern" übernehmen Sie die Änderungen.
 
-![Der ganze Tab Konfiguration mit allen Sicherheitsfunktionen von Dateidownload über SSRF Mitigation bis Content Security Policy und den Eingabefeldern der Direktiven](assets/login_security_tab_config_v3_de.png){ class="shadow lightbox" title="Tab Konfiguration auf der Seite Sicherheit · 2026.10.30" }
+![Der ganze Tab Konfiguration mit allen Sicherheitsfunktionen von Dateidownload über SSRF-Mitigation bis Content Security Policy und den Eingabefeldern der Direktiven](assets/login_security_tab_config_v4_de.png){ class="shadow lightbox" title="Tab Konfiguration auf der Seite Sicherheit · 2026.12.18" }
 
 
 ### Dateien in Ordnern [:octicons-tag-16:{ title="ab Release 9.3 (OO-922)" }](https://track.frentix.com/issue/OO-922) {: #files}

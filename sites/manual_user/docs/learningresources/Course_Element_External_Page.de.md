@@ -19,7 +19,7 @@ Mit dem Kursbaustein "Externe Seite" zeigen Sie eine Internetseite in Ihrem Kurs
 
 "Quelle" meint die Internetadresse der externen Seite. Bei "Quelle verborgen" ruft OpenOlat die Seite ab und zeigt sie im Kurs, ohne dass Teilnehmende ihre Adresse sehen. Bei "Quelle sichtbar" lädt der Browser der Teilnehmenden die Seite direkt, eingebettet im Kurs oder in einem neuen Fenster. Die Unterschiede im Einzelnen beschreibt der Abschnitt [Darstellung konfigurieren](#display).
 
-Für Seiten, die eine Authentifizierung erfordern und deren Quelle verborgen ist, können Sie "Seite Passwort geschützt" aktivieren und die notwendigen Zugangsdaten eintragen.
+Für Seiten, die eine Authentifizierung erfordern und deren Quelle verborgen ist, können Sie "Seite passwortgeschützt" aktivieren und die notwendigen Zugangsdaten eintragen, siehe [Seite passwortgeschützt](#password_protected).
 
 Typische Anwendungsfälle sind Seiten mit Datenbankabfragen, zum Beispiel ein Literaturrecherche-Tool oder Online-Übungen aus dem Web. Der Kursbaustein bindet externe Seiten über die Protokolle HTTP und HTTPS ein.
 
@@ -75,7 +75,7 @@ Bei dieser Option ruft OpenOlat die Adresse beim Speichern testweise auf. Erreic
     Darstellungsmöglichkeiten der Reihe nach, bis die verlinkte Seite wie
     gewünscht angezeigt wird.
 
-#### Seite Passwort geschützt {: #password_protected}
+#### Seite passwortgeschützt {: #password_protected}
 
 Diese Option steht nur bei der Darstellung "Eingebettet (Quelle verborgen)" zur Verfügung. Sie passt zu Seiten, deren Webserver beim Aufruf eine Anmeldung über den Browser verlangt (Basic-Authentifizierung). Schalten Sie die Option ein, erscheinen die Felder "Anmeldename" und "Passwort". OpenOlat meldet sich mit diesen Zugangsdaten bei jedem Abruf beim Webserver der externen Seite an. Die Zugangsdaten gelten für alle Teilnehmenden gemeinsam. Sie werden unverschlüsselt in der Konfiguration des Kursbausteins gespeichert und sind damit in jeder Kurskopie und in jedem Kursexport enthalten. Tragen Sie hier keine persönlichen Zugangsdaten ein.
 

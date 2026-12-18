@@ -74,7 +74,7 @@ Coach | The coach assigned to the person | if the assignment of coaches and part
 
 The column "Coach" stands behind the assessment columns (Score, Passed, Attempts, last change).
 
-A step that is not activated in the course element produces no column. So if the column "Feedback completed" is missing, the step Feedback is not active in this course element. Which steps are active is defined by course owners in the course editor: `Course > Course editor > "Task element" > Tab "Workflow"`.
+If, for example, the column "Feedback completed" is missing, the step Feedback is deactivated in this course element. Which steps are active is defined by course owners in the course editor in the course element "Task" or "Group task": `Course > Administration > Course editor > Course element > Tab "Workflow"`.
 
 The course archiving produces the same Excel report, provided the step Grading is activated in the course element.
 

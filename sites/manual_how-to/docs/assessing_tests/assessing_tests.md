@@ -225,11 +225,11 @@ You choose the way with the switch "Questions" or "Participants". The question l
 
 In the mode "Participants", the same tabs filter the list of persons. With the button "Save results as completed" below the list you finalize the assessments.
 
-![Switch Questions and Participants marked, below it the question list with an open correction for the essay question](assets/assessing_tests_correction_tool_process1_v2_en.png){ class="shadow lightbox" title="Question list in the correction tool · 2026.10.02" }
+![Switch Questions and Participants and the tabs from All to Adjusted marked, below them the question list with an open correction for the essay question](assets/assessing_tests_correction_tool_process1_v3_en.png){ class="shadow lightbox" title="Question list in the correction tool · 2026.12.18" }
 
 In the assessment form for the individual question, you assign the points, write a comment, upload an assessment document or set "Mark for review". For automatically assessed questions, you change the assigned points with "Override score".
 
-![Answer to an essay question and below it its assessment form with score, comment and Mark for review](assets/assessing_tests_correction_tool_process2_v2_en.png){ class="shadow lightbox" title="Assessment form of a single question in the correction tool · 2026.10.02" }
+![Answer to an essay question and below it its assessment form with the status To be corrected, score, comment and Mark for review](assets/assessing_tests_correction_tool_process2_v3_en.png){ class="shadow lightbox" title="Assessment form of a single question in the correction tool · 2026.12.18" }
 
 Whether the correction tool shows the names of the participants or the "Participant identifier" instead is set by system administrators in the system administration: `Administration > e-Assessment > Test > Tab "Correction"`. The anonymous display with the participant identifier is preset. Find out more: [e-Assessment Administration: Test](../../manual_admin/administration/e-Assessment_Test.md#tab_correction)
 

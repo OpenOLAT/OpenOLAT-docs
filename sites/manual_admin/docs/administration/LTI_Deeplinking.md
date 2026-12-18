@@ -45,8 +45,8 @@ You find the toggle button "Activate Deep-Linking" in the system administration 
 
 ### Configuration in courses {: #course_configuration}
 
-In the course element, authors choose "LTI 1.3" or one of the preconfigured tools under "LTI Version":<br>
-`Course > Course editor > Course element "LTI page" > Tab "Page content"`
+In the course element, course owners choose "LTI 1.3" or one of the preconfigured tools under "LTI Version":<br>
+`Course > Administration > Course editor > Course element "LTI page" > Tab "Page content"`
 
 If you select a preconfigured tool, OpenOlat takes the connection details from its configuration and enters the URL of the tool itself.
 

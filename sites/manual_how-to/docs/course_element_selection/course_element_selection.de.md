@@ -37,7 +37,7 @@ b) Öffnen Sie den gewünschten Kurs im Kurseditor: `Kurs > Administration > Kur
 
 c) Wählen Sie die Stelle im Kursmenü, an der der Baustein hinzugefügt werden soll. Kursbausteine werden immer unterhalb des aktuell ausgewählten Kursbausteins eingefügt. 
 
-d) Klicken Sie in der Kopfzeile des Editors auf **"Kursbaustein einfügen"** oder nutzen Sie die Quick-Add Funktion und wählen Sie im Popup mit der Auswahlliste den Kursbaustein "Auswahl".
+d) Klicken Sie in der Kopfzeile des Editors auf **"Kursbausteine einfügen"** und wählen Sie im Popup mit der Auswahlliste den Kursbaustein "Auswahl". Alternativ tippen Sie den Namen des Kursbausteins in das Feld "Quick-Add" daneben und wählen ihn aus der Vorschlagsliste.
 
 Damit ist der Kursbaustein schon dem Kurs hinzugefügt.
 
@@ -45,7 +45,7 @@ e) Vergeben Sie nun noch einen passenden **Titel** im Tab "Titel und Beschreibun
 
 !!! tip "Tipp"
 
-    Wenn Sie den Kurseditor bereits jetzt schliessen, wird im Menü der Kursbaustein zwar angezeigt, aber er ist noch unvollständig. Es fehlen noch die Kursbausteine, aus denen die Kursteilnehmer:innen auswählen sollen. Diese Kursbausteine müssen Sie als Autor:in noch bereit stellen. Es erscheint ein entsprechender Warnhinweis.
+    Wenn Sie den Kurseditor bereits jetzt schliessen, wird im Kursmenü der Kursbaustein zwar angezeigt, aber er ist noch unvollständig. Es fehlen noch die Kursbausteine, aus denen die Kursteilnehmer:innen auswählen sollen. Diese Kursbausteine müssen Sie als Autor:in noch bereit stellen. Es erscheint ein entsprechender Warnhinweis.
 
 [zum Seitenanfang ^](#how_do_i_use_course_element_selection)
 
@@ -53,9 +53,9 @@ e) Vergeben Sie nun noch einen passenden **Titel** im Tab "Titel und Beschreibun
 
 ## Schritt 2: Die wählbaren Kursbausteine zur Verfügung stellen  
 
-a) Klicken Sie in der Kopfzeile des Editors auf **"Kursbaustein einfügen"** oder nutzen Sie die Quick-Add Funktion und wählen Sie im Popup mit der Auswahlliste die Kursbausteine, die Sie zur Auswahl anzeigen wollen.
+a) Fügen Sie die Kursbausteine, die Sie zur Auswahl anzeigen wollen, einzeln ein: Klicken Sie in der Kopfzeile des Editors auf **"Kursbausteine einfügen"** und wählen Sie im Popup mit der Auswahlliste einen Kursbaustein, oder nutzen Sie das Feld "Quick-Add". Wiederholen Sie den Schritt für jeden weiteren Kursbaustein.
 
-b) Ziehen Sie nacheinander die Kursbausteine mit gedrückter Maustaste auf den Auswahl-Kursbaustein. Dadurch werden sie dem Auswahl-Kursbaustein untergeordnet. Die später für die Teilnehmer:innen verfügbare Auswahl bezieht sich auf diese untergeordneten Bausteine.
+b) Ziehen Sie im Kursmenü nacheinander die Kursbausteine mit gedrückter Maustaste auf den Auswahl-Kursbaustein. Dadurch werden sie dem Auswahl-Kursbaustein untergeordnet. Die später für die Teilnehmer:innen verfügbare Auswahl bezieht sich auf diese untergeordneten Kursbausteine.
 
 **Beispiel: Für die Teilnehmer:innen stehen später 4 Kursbausteine zur Auswahl**
 
