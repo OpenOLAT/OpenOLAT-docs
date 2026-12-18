@@ -76,7 +76,7 @@ In the "Configuration options" section, learning resource managers and administr
 
 Whether an option appears is determined by the system administration. For each of the two functions, it selects whether it applies to all courses or "Must be activated per course". Only in the second case does the option appear here. The setting for the invitation is located under [external users](../../manual_admin/administration/Guest_and_invitation.md#externals), the one for the LTI sharing under [LTI 1.3 Integrations](../../manual_admin/administration/LTI_Integrations/index.md). LTI (Learning Tools Interoperability) is a standard through which other learning platforms integrate content from OpenOlat.
 
-* **"Activate invitation of external users for course owners with author rights"**<br>
+* **"Activate invitation of external users for course owners with authoring rights"**<br>
     With an invitation, persons without an OpenOlat account can also take part in the course, the external users. If the option is switched on, a course owner with author rights can also invite them in the [members management](Members_management.md#section_invitations): next to the "Add member" button, the drop-down menu then contains "Invite external members".
 
 * **"Activate LTI 1.3 sharing for course owners with author rights"**<br>

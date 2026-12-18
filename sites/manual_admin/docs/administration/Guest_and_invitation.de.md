@@ -12,7 +12,7 @@ Hier legen Sie fest, ob und für welche Bereiche OpenOlat diese Zugänge erlaubt
 
 Im Tab "Anonyme:r Benutzer:in (Gast)" entscheiden Sie, auf welchen Wegen Gäste OpenOlat ohne Konto betreten und ob sie suchen dürfen. Gäste kommen auf zwei Wegen herein: über den Button "Gastzugang" auf der Login-Seite und über den Link "Externer Link - Gast" eines Kurses. Jeder Weg hat sein eigenes Häkchen. Welche Kurse Gäste öffnen, legt jeder Kurs mit seinem Angebot fest, siehe [Gastzugang](../../manual_user/basic_concepts/guest_access.de.md).
 
-![Tab Anonyme:r Benutzer:in (Gast): drei Häkchen entscheiden, ob Gäste sich auf der Login-Seite anmelden, Kurslinks öffnen und die Volltextsuche nutzen](assets/login_anonymous_external_user_tab1_v2_de.png){ class="shadow lightbox" title="Tab Anonyme:r Benutzer:in (Gast) im Menü Login · 2026.12.01" }
+![Tab Anonyme:r Benutzer:in (Gast): drei Häkchen entscheiden, ob Gäste sich auf der Login-Seite anmelden, Kurslinks öffnen und die Volltextsuche nutzen](assets/login_anonymous_external_user_tab1_v3_de.png){ class="shadow lightbox" title="Tab Anonyme:r Benutzer:in (Gast) im Menü Login · 2026.12.18" }
 
 #### Gastlogin auf Login-Seite {: #guest_login}
 
@@ -39,7 +39,7 @@ Mit diesem Häkchen durchsuchen Gäste systemweit die Kurse, die für sie freige
 
 Im Tab "Externe Benutzer:innen" schalten Sie die Einladung für jeden Bereich einzeln ein: Kurs, Gruppen, Portfolio und Projekt. Für Kurse und Gruppen legen Sie zusätzlich fest, wer einlädt. Den Tab öffnet auch der Link "Login > Anonyme und externe Benutzer:innen" im [Modul Kurs](Modules_Course.de.md#course_related_configuration) unter `Administration > Module > Kurs`.
 
-![Tab Externe Benutzer:innen: Einladungen sind für Kurs, Gruppen, Portfolio und Projekt einzeln erlaubt, bei Kursen und Gruppen zusätzlich, wer einlädt und wo](assets/login_anonymous_external_user_tab2_v2_de.png){ class="shadow lightbox" title="Tab Externe Benutzer:innen im Menü Login · 2026.12.01" }
+![Tab Externe Benutzer:innen: Einladungen sind für Kurs, Gruppen, Portfolio und Projekt einzeln erlaubt, bei Kursen und Gruppen zusätzlich, wer einlädt und wo](assets/login_anonymous_external_user_tab2_v3_de.png){ class="shadow lightbox" title="Tab Externe Benutzer:innen im Menü Login · 2026.12.18" }
 
 !!! tip "Tipp"
 
@@ -59,9 +59,9 @@ Die gewählten Rollen laden externe Benutzer:innen in Kurse ein. "Administrator:
 
 #### Besitzer:in mit Autorenrecht kann einladen {: #course_owner_invite}
 
-Hier legen Sie fest, wann Besitzer:innen eines Kurses selbst einladen, die zusätzlich die Rolle Autor:in haben:<br>
+Hier legen Sie fest, wann Kursbesitzer:innen mit der Rolle Autor:in selbst einladen:<br>
 **Für alle Kurse aktiviert**: in jedem Kurs, den sie besitzen.<br>
-**Muss pro Kurs aktiviert werden**: nur in Kursen, in denen eine Administrator:in oder Lernressourcenverwalter:in vorher die Option "Einladung externe Benutzer:innen für Kursbesitzer:innen mit Autorenrecht aktivieren" einschaltet. Sie steht unter `Kurs > Administration > Einstellungen > Optionen`, siehe [Kurseinstellungen - Tab Optionen](../../manual_user/learningresources/Course_Settings_Options.de.md).
+**Muss pro Kurs aktiviert werden**: nur in Kursen, in denen eine Administrator:in oder Lernressourcenverwalter:in vorher die Option "Einladung externer Benutzer:innen für Kursbesitzer:innen mit Autorenrecht aktivieren" einschaltet. Sie steht unter `Kurs > Administration > Einstellungen > Optionen`, siehe [Kurseinstellungen - Tab Optionen](../../manual_user/learningresources/Course_Settings_Options.de.md).
 
 ### Gruppen
 
@@ -77,7 +77,7 @@ Die gewählten Rollen laden externe Benutzer:innen in Gruppen ein. "Administrato
 
 #### Betreuer:in mit Autorenrecht kann einladen {: #group_coach_invite}
 
-Hier legen Sie fest, wann Betreuer:innen einer Gruppe selbst einladen, die zusätzlich die Rolle Autor:in haben:<br>
+Hier legen Sie fest, wann Gruppenbetreuer:innen mit der Rolle Autor:in selbst einladen:<br>
 **Für alle Gruppen aktivieren**: in jeder Gruppe, die sie betreuen.<br>
 **Muss pro Gruppe aktiviert werden**: nur in Gruppen, in denen eine Administrator:in oder Gruppenverwalter:in vorher die Option "Einladung externer Benutzer:innen für Gruppenbetreuer:innen mit Autor:innen-Rolle aktivieren" einschaltet. Sie steht unter `Gruppen > "Gruppenname" > Administration > Optionen`, siehe [Gruppenadministration](../../manual_user/groups/Group_Administration/index.de.md#options).
 

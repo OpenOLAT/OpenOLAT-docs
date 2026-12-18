@@ -76,7 +76,7 @@ Im Abschnitt "Konfigurationsoptionen" erlauben Lernressourcenverwalter:innen und
 
 Ob eine Option erscheint, bestimmt die System-Administration. Sie wählt für jede der beiden Funktionen, ob sie für alle Kurse gilt oder "Muss pro Kurs aktiviert werden". Nur im zweiten Fall erscheint die Option hier. Die Einstellung für die Einladung steht bei den [externen Benutzer:innen](../../manual_admin/administration/Guest_and_invitation.de.md#externals), die für die LTI-Freigabe bei den [LTI 1.3 Integrationen](../../manual_admin/administration/LTI_Integrations/index.de.md). LTI (Learning Tools Interoperability) ist ein Standard, über den andere Lernplattformen Inhalte aus OpenOlat einbinden.
 
-* **"Einladung externe Benutzer:innen für Kursbesitzer:innen mit Autorenrecht aktivieren"**<br>
+* **"Einladung externer Benutzer:innen für Kursbesitzer:innen mit Autorenrecht aktivieren"**<br>
     Mit einer Einladung nehmen auch Personen ohne OpenOlat-Konto am Kurs teil, die externen Benutzer:innen. Ist die Option eingeschaltet, lädt auch eine Kursbesitzer:in mit Autorenrecht sie in der [Mitgliederverwaltung](Members_management.de.md#section_invitations) ein: Neben dem Button "Mitglied hinzufügen" steht dann im Aufklappmenü "Externe Mitglieder einladen".
 
 * **"LTI 1.3-Freigabe für Kursbesitzer:innen mit Autorenrecht aktivieren"**<br>

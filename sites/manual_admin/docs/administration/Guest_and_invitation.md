@@ -59,7 +59,7 @@ The selected roles invite external users to courses. "Administrator" is always s
 
 #### Owner with author role can invite {: #course_owner_invite}
 
-Here you determine when owners of a course who also have the author role invite themselves:<br>
+Here you determine when course owners with the author role send invitations themselves:<br>
 **For all courses activated**: in every course they own.<br>
 **Must be activated per course**: only in courses in which an administrator or learning resource manager first switches on the option "Activate invitation of external users for course owners with authoring rights". It is located under `Course > Administration > Settings > Options`, see [Course Settings - Tab Options](../../manual_user/learningresources/Course_Settings_Options.md).
 
@@ -77,7 +77,7 @@ The selected roles invite external users to groups. "Administrator" is always se
 
 #### Coach with author role can invite {: #group_coach_invite}
 
-Here you determine when coaches of a group who also have the author role invite themselves:<br>
+Here you determine when group coaches with the author role send invitations themselves:<br>
 **Activate for all groups**: in every group they coach.<br>
 **Must be activated per group**: only in groups in which an administrator or group manager first switches on the option "Activate invitation of external users for group coaches with authoring rights". It is located under `Groups > "Group name" > Administration > Options`, see [Group Administration](../../manual_user/groups/Group_Administration/index.md#options).
 
