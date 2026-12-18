@@ -149,7 +149,6 @@ The wiki is now embedded. Participants read the articles. If the checkbox "Parti
 [Course element "Wiki" >](../../manual_user/learningresources/Course_Element_Wiki.md)
 
 **Further reading**<br>
-[Four steps to your wiki >](../../manual_user/resource_wiki/Four_Steps_to_Your_Wiki.md)<br>
 [Wiki >](../../manual_user/learningresources/Wiki.md)
 
 [To the top of the page ^](#how_do_i_create_a_wiki)

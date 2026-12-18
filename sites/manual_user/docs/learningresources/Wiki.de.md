@@ -17,7 +17,7 @@ Im Kurs | Kursbaustein "Wiki" oder Eintrag "Wiki" in der Toolbar des Kurses
 
 Ein Wiki ist in OpenOlat eine Lernressource. Sie erstellen es im Autorenbereich, nutzen es unabhängig von Kursen oder binden es in einen Kurs ein, und dasselbe Wiki lässt sich in mehreren Kursen verwenden. Wer ein Wiki ausserhalb eines Kurses öffnen darf, legen Sie unter `Wiki > Administration > Einstellungen > Freigabe` fest. Für die Toolbar des Kurses schalten Sie unter `Kurs > Administration > Einstellungen > Toolbar` die Checkbox "Wiki" ein und wählen das Wiki mit "Auswählen" aus, siehe [Toolbar](Course_Settings_Toolbar.de.md). Gruppen haben ausserdem ein eigenes Wiki, das [Gruppenwerkzeug "Wiki"](../groups/Using_Group_Tools.de.md).
 
-Wie Sie ein Wiki Schritt für Schritt erstellen, zeigt die Anleitung [Vier Schritte zu Ihrem Wiki](../resource_wiki/Four_Steps_to_Your_Wiki.de.md). Möchten Sie das Wiki in einen Kurs einbinden und haben noch keinen Kurs, beschreibt das Kapitel [Kurs erstellen](../learningresources/Creating_Course.de.md) die ersten Schritte.
+Wie Sie ein Wiki Schritt für Schritt erstellen, zeigt die Anleitung [Wie erstelle ich ein Wiki?](../../manual_how-to/wikis/wikis.de.md). Möchten Sie das Wiki in einen Kurs einbinden und haben noch keinen Kurs, beschreibt das Kapitel [Kurs erstellen](../learningresources/Creating_Course.de.md) die ersten Schritte.
 
 ## Einsatzmöglichkeiten von Wikis
 
@@ -40,7 +40,6 @@ Tipp: Verlinken Sie die Seiten gezielt untereinander. So entsteht ein Netz aus S
 
 [Toolbar >](Course_Settings_Toolbar.de.md)<br>
 [Gruppenwerkzeuge >](../groups/Using_Group_Tools.de.md)<br>
-[Vier Schritte zu Ihrem Wiki >](../resource_wiki/Four_Steps_to_Your_Wiki.de.md)<br>
 [Kurs erstellen >](../learningresources/Creating_Course.de.md)<br>
 [Kursbaustein "Wiki" >](../learningresources/Course_Element_Wiki.de.md)<br>
 [Wie erstelle ich ein Wiki? >](../../manual_how-to/wikis/wikis.de.md)

@@ -149,7 +149,6 @@ Das Wiki ist nun eingebunden. Teilnehmende lesen die Artikel. Ist unter "Artikel
 [Kursbaustein "Wiki" >](../../manual_user/learningresources/Course_Element_Wiki.de.md)
 
 **Weiterführend**<br>
-[Vier Schritte zu Ihrem Wiki >](../../manual_user/resource_wiki/Four_Steps_to_Your_Wiki.de.md)<br>
 [Wiki >](../../manual_user/learningresources/Wiki.de.md)
 
 [Zum Seitenanfang ^](#how_do_i_create_a_wiki)

@@ -75,7 +75,6 @@ Darunter folgen dieselben Felder wie im Tab "Anzeige Inhalt" des Kursbausteins "
 [Kursbaustein "HTML-Seite" >](Course_Element_HTML_Page.de.md)
 
 **Weiterführend**<br>
-[CP-Lerninhalt erstellen >](CP_Editor.de.md)<br>
-[Fünf Schritte zu Ihrem Content-Packaging >](../resource_cp/In_Five_Steps_to_Your_Content_Package.de.md)
+[CP-Lerninhalt erstellen >](CP_Editor.de.md)
 
 [Zum Seitenanfang ^](#CP_learning_content)

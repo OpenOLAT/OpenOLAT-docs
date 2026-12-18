@@ -75,7 +75,6 @@ Below follow the same fields as in the "Display content" tab of the course eleme
 [Course Element "HTML page" >](Course_Element_HTML_Page.md)
 
 **Further reading**<br>
-[Create CP learning content >](CP_Editor.md)<br>
-[In Five Steps to Your Content Package >](../resource_cp/In_Five_Steps_to_Your_Content_Package.md)
+[Create CP learning content >](CP_Editor.md)
 
 [To the top of the page ^](#CP_learning_content)
