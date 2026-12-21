@@ -2,7 +2,11 @@
 
 ???+ note "Häufig gestellte Fragen"
 
+    Klicken Sie auf Ihre Frage. Der Link führt zur Antwort.
+
     * [Ich habe mein Passwort vergessen](Login_Page.de.md#forgot_password)
+    * [Meine Zugangsdaten werden nicht angenommen: "Anmeldename oder Passwort falsch"](Login_Page.de.md#wrong_credentials)
+    * [Mein Konto ist gesperrt oder noch nicht aktiv](Login_Page.de.md#account_blocked)
     * [Auf meiner Login-Seite fehlt der Link "Passwort vergessen?"](Login_Page.de.md#forgot_password)
     * [Ich erhalte keine E-Mail mit dem Validierungscode](Login_Page.de.md#no_mail)
     * [Ich habe von meiner Institution keine Zugangsdaten erhalten](Login_Page.de.md#no_account)

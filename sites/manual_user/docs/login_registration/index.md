@@ -2,7 +2,11 @@
 
 ???+ note "Frequently asked questions"
 
+    Click on your question. The link takes you to the answer.
+
     * [I have forgotten my password](Login_Page.md#forgot_password)
+    * [My credentials are not accepted: "Username or password wrong"](Login_Page.md#wrong_credentials)
+    * [My account is blocked or not yet active](Login_Page.md#account_blocked)
     * [The link "Forgot password?" is missing on my login page](Login_Page.md#forgot_password)
     * [I do not receive an e-mail with the validation code](Login_Page.md#no_mail)
     * [I have not received any credentials from my institution](Login_Page.md#no_account)
