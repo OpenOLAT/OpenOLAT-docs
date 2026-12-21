@@ -6,6 +6,8 @@ You can find the user tools as a section in the [personal menu](../index.md).
 
 Which tools are offered to you here is determined on the one hand by the activation in the system administration. On the other hand, you decide yourself whether the tools appear in the [personal menu](../index.md) or as an icon in the main navigation.
 
+If a tool is missing, look in the main navigation first: it shows the tools you moved there yourself or that your organisation has preset there. All other tools are enabled by system administrators in the system administration, see [Personal menu: Available tools](../index.md#available_tools).
+
 <br>
 <br>
 
@@ -32,15 +34,16 @@ Evidence of achievement, certificates, badges, competences and credit points are
 
 !!! tip "Tip"
 
-    If you prefer to have your tools displayed in the main navigation instead of the personal menu, you can move the menu option from the personal menu there. You make the setting for this under<br>
+    Tools you use often can be placed as an icon in the main navigation, where you reach them with one click. You make the selection under:<br>
     `Personal menu > Configuration > Settings > Tab "System" > User tools`<br>
-    All tools that you mark here are displayed in the main navigation at the top right instead of in the personal menu and can thus be accessed more quickly.
+    Every tool you mark there then appears in the main navigation at the top right instead of in the personal menu. OpenOlat applies the selection at your next login: log out and log in again to see the result.
 
 [To the top of the page ^](#personal_tools)
 
 
 ## Further information {: #further_information}
 
+[Personal menu >](../index.md)<br>
 [Personal Configuration: Settings >](../Settings.md)<br>
 [Personal achievements/successes >](../Achievements/index.md)<br>
 [Personal Configuration >](../Personal_Configuration/index.md)

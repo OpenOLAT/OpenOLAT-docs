@@ -6,6 +6,8 @@ Die persönlichen Werkzeuge finden Sie als einen Abschnitt im [persönlichen Men
 
 Welche Werkzeuge Ihnen hier angeboten werden, bestimmt zum einen die Aktivierung in der System-Administration. Zum anderen entscheiden Sie selbst, ob die Werkzeuge im [persönlichen Menü](../index.de.md) oder als Symbol in der Hauptnavigation erscheinen sollen.
 
+Fehlt Ihnen ein Werkzeug, sehen Sie zuerst in der Hauptnavigation nach: Dort stehen die Werkzeuge, die Sie selbst verschoben haben oder die Ihre Organisation dort voreingestellt hat. Alle übrigen Werkzeuge geben Systemadministrator:innen in der System-Administration frei, mehr dazu unter [Persönliches Menü: Verfügbare Werkzeuge](../index.de.md#available_tools).
+
 <br>
 <br>
 
@@ -32,15 +34,16 @@ Leistungsnachweise, Zertifikate, Badges, Kompetenzen und Kreditpunkte stehen im 
 
 !!! tip "Tipp"
 
-    Wenn Sie Ihre Werkzeuge statt im persönlichen Menü lieber in der Hauptnavigation angezeigt haben möchten, können Sie die Menüoption vom persönlichen Menü dorthin verschieben. Die Einstellung dazu nehmen Sie vor unter<br>
+    Werkzeuge, die Sie häufig brauchen, holen Sie als Symbol in die Hauptnavigation und erreichen sie dort mit einem Klick. Die Auswahl treffen Sie unter:<br>
     `Persönliches Menü > Konfiguration > Einstellungen > Tab "System" > Persönliche Werkzeuge`<br>
-    Alle Werkzeuge, die Sie hier markieren, werden statt im persönlichen Menü in der Hauptnavigation rechts oben angezeigt und sind so schneller erreichbar.
+    Jedes Werkzeug, das Sie dort markieren, steht danach in der Hauptnavigation rechts oben statt im persönlichen Menü. OpenOlat übernimmt die Auswahl beim nächsten Login: Melden Sie sich ab und wieder an, um das Ergebnis zu sehen.
 
 [Zum Seitenanfang ^](#personal_tools)
 
 
 ## Weiterführende Informationen {: #further_information}
 
+[Persönliches Menü >](../index.de.md)<br>
 [Persönliche Konfiguration: Einstellungen >](../Settings.de.md)<br>
 [Persönliche Erfolge/Leistungen >](../Achievements/index.de.md)<br>
 [Persönliche Konfiguration >](../Personal_Configuration/index.de.md)
