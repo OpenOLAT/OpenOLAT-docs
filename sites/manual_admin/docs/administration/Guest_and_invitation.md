@@ -37,7 +37,7 @@ With this checkbox, guests search system-wide in the courses that are released f
 
     The validity of 180 days for the account of external users is part of the server configuration. For frentix customers, their customer advisor at frentix takes care of the change.
 
-In the tab "External user" you switch on the invitation for each area separately: course, groups, portfolio and project. For courses and groups, you also determine who invites. The tab is also opened by the link "Login > Anonymous and external users" in the [Module Course](Modules_Course.md#course_related_configuration) under `Administration > Modules > Course`.
+In the tab "External users" you switch on the invitation for each area separately: course, groups, portfolio and project. For courses and groups, you also determine who invites. The tab is also opened by the link "Login > Anonymous and external users" in the [Module Course](Modules_Course.md#course_related_configuration) under `Administration > Modules > Course`.
 
 ![Tab External user: invitations are allowed separately for course, groups, portfolio and project; for courses and groups also who can invite and where](assets/login_anonymous_external_user_tab2_v1_en.png){ class="shadow lightbox" title="Tab External user in the Login menu · 2026.12.01" }
 

@@ -84,12 +84,12 @@ Wer in einem Kurs lehrt, betreut oder lernt, erhält dort mindestens eine von dr
 Welche Kursrolle eine Person erhalten kann, hängt von ihrem Konto ab. Die Mitgliederverwaltung zeigt das Konto im Filter "Kontotyp":
 
 * **Besitzer:in**: nur registrierte Benutzer:innen, also Personen mit einem regulären Konto in einer Organisation.
-* **Betreuer:in** und **Teilnehmer:in**: registrierte Benutzer:innen und externe Benutzer:innen. Externe Benutzer:innen laden Sie in der Mitgliederverwaltung mit "Externe Mitglieder einladen" ein, sofern Einladungen für den Kurs eingeschaltet sind (siehe [Mitgliederverwaltung](../../learningresources/Members_management.de.md)). Ihr Konto entsteht mit der Einladung. Müssen Einladungen je Kurs eingeschaltet werden, tun das Administrator:innen oder Lernressourcenverwalter:innen mit "Einladung externer Benutzer:innen für Kursbesitzer:innen mit Autorenrecht aktivieren" unter:<br>
+* **Betreuer:in** und **Teilnehmer:in**: registrierte Benutzer:innen und externe Benutzer:innen. Externe Benutzer:innen laden Sie in der Mitgliederverwaltung mit "Externe Mitglieder einladen" ein (siehe [Mitgliederverwaltung](../../learningresources/Members_management.de.md)). Ihr Konto entsteht mit der Einladung. Einladungen in Kurse erlauben Systemadministrator:innen in der System-Administration unter `Administration > Login > Anonyme und externe Benutzer:innen > Tab "Externe Benutzer:innen"`. Dann laden Administrator:innen und Lernressourcenverwalter:innen in den Kursen ihrer Organisation ein. Kursbesitzer:innen mit der Rolle Autor:in laden ein, wenn Systemadministrator:innen das für alle Kurse festlegen oder wenn eine Administrator:in oder Lernressourcenverwalter:in im Kurs "Einladung externer Benutzer:innen für Kursbesitzer:innen mit Autorenrecht aktivieren" einschaltet (siehe Abschnitt [Besitzer:in mit Autorenrecht kann einladen](../../../manual_admin/administration/Guest_and_invitation.de.md#course_owner_invite) im Administrationshandbuch). Diese Option steht unter:<br>
 `Kurs > Administration > Einstellungen > Tab "Optionen"`
 
-Ohne Mitgliedschaft öffnen zwei Gruppen einen Kurs wie Teilnehmer:innen: [Gäste](../guest_access.de.md) ohne OpenOlat-Konto, wenn ein herkömmlicher Kurs (Kursdesign "Klassisch") einen Gastzugang anbietet, und angemeldete Personen, wenn der Kurs ein "Angebot ohne Buchung" hat (siehe [Zugangskonfiguration / Freigabe](../../learningresources/Access_configuration.de.md#offer)). Beide erscheinen nicht in der Mitgliederverwaltung.
+Ohne Mitgliedschaft öffnen zwei Gruppen einen Kurs wie Teilnehmer:innen: [Gäste](../guest_access.de.md) ohne OpenOlat-Konto, wenn ein herkömmlicher Kurs (Kursdesign "Klassisch") einen Gastzugang anbietet, und angemeldete Personen, wenn der Kurs ein "Angebot ohne Buchung" hat (siehe [Zugangskonfiguration / Freigabe](../../learningresources/Access_configuration.de.md#offer)).
 
-![Drei Kursrollen mit den Kontotypen, die sie erhalten, dazu der Zugang ohne Mitgliedschaft](../assets/roles_rights_course_members_v2_de.svg){ class="shadow lightbox" title="Kursmitglieder nach Rolle" }
+![Welche Kontotypen welche Kursrolle erhalten, dazu Gäste und Angebot ohne Buchung als Zugang ohne Mitgliedschaft](../assets/roles_rights_course_members_v2_de.svg){ class="shadow lightbox" title="Kursmitglieder nach Rolle" }
 
 Die Rollen einer Person, die schon Mitglied ist, ändern Sie in der Mitgliederverwaltung über "Mitglied bearbeiten" im Menü ihrer Zeile.
 
@@ -165,7 +165,7 @@ Die Einzelheiten beschreibt die Seite des Kursbausteins.
 | [Themenbörse](../../learningresources/Course_Element_Topic_Broker/Topic_Broker_Coaching.de.md) | Teilnehmer:innen, Themen und Aktivitätslog einsehen; mit den Rechten "Thema bearbeiten" und "Teilnehmer:innen bearbeiten" auch bearbeiten | ein; Bearbeiten nach Freigabe |
 | [Übung](../../learningresources/Course_Element_Practice.de.md) | Ergebnisse der betreuten Teilnehmenden einsehen | ein |
 | [Umfrage](../../learningresources/Course_Element_Survey.de.md) | Recht "Resultate sichtbar für": Resultate einsehen | ein, abschaltbar |
-| [Video Livestream](../../learningresources/Course_Element_Video_Livestream.de.md) | Reiter "Statistik"; mit "Betreuer:in darf Termine bearbeiten" auch Termine bearbeiten | ein; Bearbeiten nach Freigabe |
+| [Video-Livestream](../../learningresources/Course_Element_Video_Livestream.de.md) | Reiter "Statistik"; mit "Betreuer:in darf Termine bearbeiten" auch Termine bearbeiten | ein; Bearbeiten nach Freigabe |
 | [Videoaufgabe](../../learningresources/Course_Element_Video_Task.de.md) | Alle Versuche abspielen und bewerten | ein |
 
 In den übrigen Kursbausteinen haben Betreuer:innen standardmässig dieselben Rechte wie Teilnehmende. Eine Ausnahme ist der veraltete Kursbaustein "Terminvergabe", der sich nicht mehr hinzufügen lässt: In bestehenden Kursen verwalten Betreuer:innen dort die Termine und die Teilnehmer:innen. Die Kursbausteine "Opencast", "JupyterHub" und "Zoom" übergeben die Rolle an das eingebundene System, und dieses legt fest, was sie dort bewirkt.
@@ -348,13 +348,14 @@ Dort stehen jede Rolle und ihre Gegenrolle als eigene Einträge. Ein Klick auf e
 [Course Planner: Übersicht >](../../area_modules/Course_Planner/index.de.md)<br>
 [Rollen und ihre Arbeitsbereiche >](../Roles_Home_Areas.de.md)<br>
 [Zugangskonfiguration / Freigabe >](../../learningresources/Access_configuration.de.md)<br>
-[Coaching - Personen >](../../area_modules/Coaching_People/index.de.md)<br>
+[Coaching - Personen: Linienvorgesetzte und Ausbildungsverantwortliche >](../../area_modules/Coaching_People/Line_Managers.de.md)<br>
 [Modul Organisationen >](../../../manual_admin/administration/Modules_Organisations.de.md)<br>
 [Benutzerverwaltung >](../../../manual_admin/usermanagement/index.de.md)<br>
 [Gruppenverwaltung >](../../area_modules/Group_Management.de.md)<br>
 [Fragenpool: Übersicht >](../../area_modules/Question_Bank/index.de.md)<br>
 [Rollen und Rechte: Rollen zuweisen >](../Assign_Roles.de.md)<br>
 [Mitgliederverwaltung >](../../learningresources/Members_management.de.md)<br>
+[Anonyme Gäste und externe Benutzer:innen >](../../../manual_admin/administration/Guest_and_invitation.de.md)<br>
 [Rollen und Rechte: Gastzugang >](../guest_access.de.md)<br>
 [Bewertungswerkzeug - Übersicht >](../../learningresources/Assessment_tool_overview/index.de.md)<br>
 [Rollen und Rechte: Rechte in Kursen >](../Authorisation_Concept.de.md)<br>
@@ -387,7 +388,7 @@ Dort stehen jede Rolle und ihre Gegenrolle als eigene Einträge. Ein Klick auf e
 [Kursbaustein "Teilnehmer:innen Ordner" >](../../learningresources/Course_Element_Participant_Folder.de.md)<br>
 [Kursbaustein "Terminplanung" >](../../learningresources/Course_Element_Appointment_Scheduling.de.md)<br>
 [Kursbaustein "Test" >](../../learningresources/Course_Element_Test/index.de.md)<br>
-[Kursbaustein "Themenbörse" >](../../learningresources/Course_Element_Topic_Broker/index.de.md)<br>
+[Themenbörse betreuen >](../../learningresources/Course_Element_Topic_Broker/Topic_Broker_Coaching.de.md)<br>
 [Kursbaustein "Übung" >](../../learningresources/Course_Element_Practice.de.md)<br>
 [Kursbaustein "Umfrage" >](../../learningresources/Course_Element_Survey.de.md)<br>
 [Kursbaustein "Video-Livestream" >](../../learningresources/Course_Element_Video_Livestream.de.md)<br>
@@ -400,6 +401,7 @@ Dort stehen jede Rolle und ihre Gegenrolle als eigene Einträge. Ein Klick auf e
 [Glossar >](../../learningresources/Glossary/index.de.md)<br>
 [Kursstatistiken >](../../learningresources/Statistics_Course.de.md)<br>
 [Prüfungsverwaltung: Übersicht >](../../learningresources/Assessment_Management/index.de.md)<br>
+[Coaching - Personen >](../../area_modules/Coaching_People/index.de.md)<br>
 [Kontosuche >](../../../manual_admin/usermanagement/Search_Users.de.md)
 
 **Weiterführend**<br>

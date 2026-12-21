@@ -84,12 +84,12 @@ Whoever teaches, coaches or learns in a course receives at least one of three co
 Which course role a person can receive depends on their account. The members management shows the account in the "User type" filter:
 
 * **Owner**: only registered users, that is people with a regular account in an organisation.
-* **Coach** and **Participant**: registered users and external users. You invite external users in the members management with "Invite external members", provided that invitations are switched on for the course (see [Members management](../../learningresources/Members_management.md)). Their account comes into being with the invitation. If invitations must be switched on per course, administrators or learning resource managers do so with "Activate invitation of external users for course owners with authoring rights" under:<br>
+* **Coach** and **Participant**: registered users and external users. You invite external users in the members management with "Invite external members" (see [Members management](../../learningresources/Members_management.md)). Their account comes into being with the invitation. System administrators allow invitations to courses in the system administration under `Administration > Login > Anonymous and external users > Tab "External users"`. Then administrators and learning resource managers invite in the courses of their organisation. Course owners with the author role invite if system administrators set this for all courses or if an administrator or learning resource manager switches on "Activate invitation of external users for course owners with authoring rights" in the course (see section [Owner with author role can invite](../../../manual_admin/administration/Guest_and_invitation.md#course_owner_invite) in the administration manual). This option is located under:<br>
 `Course > Administration > Settings > Tab "Options"`
 
-Without a membership, two groups open a course like participants: [guests](../guest_access.md) without an OpenOlat account, if a conventional course (course design "Classic") offers guest access, and signed-in people, if the course has an "Offer without booking" (see [Access configuration](../../learningresources/Access_configuration.md#offer)). Neither appears in the members management.
+Without a membership, two groups open a course like participants: [guests](../guest_access.md) without an OpenOlat account, if a conventional course (course design "Classic") offers guest access, and signed-in people, if the course has an "Offer without booking" (see [Access configuration](../../learningresources/Access_configuration.md#offer)).
 
-![Three course roles with the user types that can hold them, plus access without membership](../assets/roles_rights_course_members_v2_en.svg){ class="shadow lightbox" title="Course members by role" }
+![Which user types can hold which course role, plus guests and offer without booking as access without membership](../assets/roles_rights_course_members_v2_en.svg){ class="shadow lightbox" title="Course members by role" }
 
 You change the roles of a person who is already a member in the members management via "Edit membership" in the menu of their row.
 
@@ -348,13 +348,14 @@ There, each role and its contra-role appear as separate entries. Clicking an ent
 [Course Planner: Overview >](../../area_modules/Course_Planner/index.md)<br>
 [Roles and their working areas >](../Roles_Home_Areas.md)<br>
 [Access configuration >](../../learningresources/Access_configuration.md)<br>
-[Coaching - People >](../../area_modules/Coaching_People/index.md)<br>
+[Coaching - People: Line managers and education managers >](../../area_modules/Coaching_People/Line_Managers.md)<br>
 [Module Organisations >](../../../manual_admin/administration/Modules_Organisations.md)<br>
 [User management >](../../../manual_admin/usermanagement/index.md)<br>
 [Group Management >](../../area_modules/Group_Management.md)<br>
 [Question Bank: Overview >](../../area_modules/Question_Bank/index.md)<br>
 [Roles and Rights: Assign roles >](../Assign_Roles.md)<br>
 [Members management >](../../learningresources/Members_management.md)<br>
+[Anonymous guests and external users >](../../../manual_admin/administration/Guest_and_invitation.md)<br>
 [Roles and Rights: Guest access >](../guest_access.md)<br>
 [Assessment tool - overview >](../../learningresources/Assessment_tool_overview/index.md)<br>
 [Roles and Rights: Authorisation in courses >](../Authorisation_Concept.md)<br>
@@ -387,7 +388,7 @@ There, each role and its contra-role appear as separate entries. Clicking an ent
 [Course Element "Participant folder" >](../../learningresources/Course_Element_Participant_Folder.md)<br>
 [Course Element "Appointment scheduling" >](../../learningresources/Course_Element_Appointment_Scheduling.md)<br>
 [Course Element "Test" >](../../learningresources/Course_Element_Test/index.md)<br>
-[Course Element "Topic broker" >](../../learningresources/Course_Element_Topic_Broker/index.md)<br>
+[Supervise topic broker >](../../learningresources/Course_Element_Topic_Broker/Topic_Broker_Coaching.md)<br>
 [Course Element "Practice" >](../../learningresources/Course_Element_Practice.md)<br>
 [Course Element "Survey" >](../../learningresources/Course_Element_Survey.md)<br>
 [Course Element "Video live stream" >](../../learningresources/Course_Element_Video_Livestream.md)<br>
@@ -400,6 +401,7 @@ There, each role and its contra-role appear as separate entries. Clicking an ent
 [Glossary >](../../learningresources/Glossary/index.md)<br>
 [Course statistics >](../../learningresources/Statistics_Course.md)<br>
 [Assessment management: Overview >](../../learningresources/Assessment_Management/index.md)<br>
+[Coaching - People >](../../area_modules/Coaching_People/index.md)<br>
 [User search >](../../../manual_admin/usermanagement/Search_Users.md)
 
 **Further reading**<br>

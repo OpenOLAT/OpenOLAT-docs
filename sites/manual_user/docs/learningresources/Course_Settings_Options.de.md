@@ -70,16 +70,16 @@ Mit "Systemstandard übernehmen" gilt die Voreinstellung, die die System-Adminis
 [Zum Seitenanfang ^](#course_settings_options)
 
 
-## Weitere Konfigurationsoptionen {: #further_configuration_options}
+## Konfigurationsoptionen {: #further_configuration_options}
 
-Im Abschnitt "Konfigurationsoptionen" erlauben Lernressourcenverwalter:innen und Administrator:innen den Besitzer:innen des Kurses mit Autorenrecht zwei Aufgaben, die sonst administrativen Rollen vorbehalten sind. Autorenrecht hat, wer in OpenOlat zusätzlich die Rolle Autor:in hat.
+Im Abschnitt "Konfigurationsoptionen" erlauben Lernressourcenverwalter:innen und Administrator:innen den Besitzer:innen des Kurses mit Autorenrecht zwei Aufgaben, die sonst administrativen Rollen vorbehalten sind. Autorenrecht hat, wer in OpenOlat zusätzlich die Rolle Autor:in hat. Den Abschnitt sehen Lernressourcenverwalter:innen, Administrator:innen und Principals.
 
-Ob eine Option erscheint, bestimmt die System-Administration. Sie wählt für jede der beiden Funktionen, ob sie für alle Kurse gilt oder "Muss pro Kurs aktiviert werden". Nur im zweiten Fall erscheint die Option hier. Die Einstellung für die Einladung steht bei den [externen Benutzer:innen](../../manual_admin/administration/Guest_and_invitation.de.md#externals), die für die LTI-Freigabe bei den [LTI 1.3 Integrationen](../../manual_admin/administration/LTI_Integrations/index.de.md). LTI (Learning Tools Interoperability) ist ein Standard, über den andere Lernplattformen Inhalte aus OpenOlat einbinden.
+Ob eine Option erscheint, bestimmen Systemadministrator:innen in der System-Administration. Sie wählen für jede der beiden Funktionen, ob sie für alle Kurse gilt oder "Muss pro Kurs aktiviert werden". Nur im zweiten Fall erscheint die Option hier. Die Einstellung für die Einladung steht im Abschnitt [Besitzer:in mit Autorenrecht kann einladen](../../manual_admin/administration/Guest_and_invitation.de.md#course_owner_invite), die für die LTI-Freigabe bei den [LTI 1.3 Integrationen](../../manual_admin/administration/LTI_Integrations/index.de.md). LTI (Learning Tools Interoperability) ist ein Standard, über den andere Lernplattformen Inhalte aus OpenOlat einbinden.
 
 * **"Einladung externer Benutzer:innen für Kursbesitzer:innen mit Autorenrecht aktivieren"**<br>
-    Mit einer Einladung nehmen auch Personen ohne OpenOlat-Konto am Kurs teil, die externen Benutzer:innen. Ist die Option eingeschaltet, lädt auch eine Kursbesitzer:in mit Autorenrecht sie in der [Mitgliederverwaltung](Members_management.de.md#section_invitations) ein: Neben dem Button "Mitglied hinzufügen" steht dann im Aufklappmenü "Externe Mitglieder einladen".
+    Eine Einladung bringt auch Personen in den Kurs, die noch kein OpenOlat-Konto haben, die externen Benutzer:innen. Ihr Konto entsteht mit der Einladung. Ist die Option eingeschaltet, lädt auch eine Kursbesitzer:in mit Autorenrecht sie in der [Mitgliederverwaltung](Members_management.de.md#section_invitations) ein: Neben dem Button "Mitglied hinzufügen" steht dann im Aufklappmenü "Externe Mitglieder einladen".
 
-* **"LTI 1.3-Freigabe für Kursbesitzer:innen mit Autorenrecht aktivieren"**<br>
+* **"'LTI 1.3'-Freigabe für Kursbesitzer:innen mit Autorenrecht aktivieren"**<br>
     Mit der [LTI-Freigabe](LTI_Share_courses.de.md) im Tab "Freigabe" der Kurseinstellungen greifen Personen von anderen Lernplattformen aus auf einen OpenOlat-Kurs zu. Ist die Option eingeschaltet, richtet auch eine Kursbesitzer:in mit Autorenrecht die LTI-Freigabe ein.
 
 ## Weiterführende Informationen {: #further_information}
