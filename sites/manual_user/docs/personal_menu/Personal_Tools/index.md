@@ -43,7 +43,21 @@ Evidence of achievement, certificates, badges, competences and credit points are
 
 ## Further information {: #further_information}
 
+**Mentioned on this page**<br>
 [Personal menu >](../index.md)<br>
+[User tools: Calendar >](../Calendar.md)<br>
+[User tools: Subscriptions >](../Subscriptions.md)<br>
+[User tools: File Hub >](../File_Hub.md)<br>
+[User tools: Notes >](../Notes.md)<br>
+[User tools: Booking orders >](../Bookings.md)<br>
+[User tools: Other users >](../Other_users.md)<br>
+[User tools: Absences >](../Absences.md)<br>
+[User tools: Portfolio 2.0 >](../Portfolio/index.md)<br>
+[User tools: Media Center >](../Media_Center.md)<br>
+[User tools: To-dos >](../To-Dos.md)<br>
+[User tools: E-Mail >](../E-Mail.md)
+
+**Further reading**<br>
 [Personal Configuration: Settings >](../Settings.md)<br>
 [Personal achievements/successes >](../Achievements/index.md)<br>
 [Personal Configuration >](../Personal_Configuration/index.md)

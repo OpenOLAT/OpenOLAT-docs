@@ -43,7 +43,21 @@ Leistungsnachweise, Zertifikate, Badges, Kompetenzen und Kreditpunkte stehen im 
 
 ## Weiterführende Informationen {: #further_information}
 
+**Auf dieser Seite erwähnt**<br>
 [Persönliches Menü >](../index.de.md)<br>
+[Persönliche Werkzeuge: Kalender >](../Calendar.de.md)<br>
+[Persönliche Werkzeuge: Abonnements >](../Subscriptions.de.md)<br>
+[Persönliche Werkzeuge: File Hub >](../File_Hub.de.md)<br>
+[Persönliche Werkzeuge: Notizen >](../Notes.de.md)<br>
+[Persönliche Werkzeuge: Buchungsaufträge >](../Bookings.de.md)<br>
+[Persönliche Werkzeuge: Personensuche >](../Other_users.de.md)<br>
+[Persönliche Werkzeuge: Absenzen >](../Absences.de.md)<br>
+[Persönliche Werkzeuge: Portfolio 2.0 >](../Portfolio/index.de.md)<br>
+[Persönliche Werkzeuge: Das Media Center >](../Media_Center.de.md)<br>
+[Persönliche Werkzeuge: To-dos >](../To-Dos.de.md)<br>
+[Persönliche Werkzeuge: E-Mail >](../E-Mail.de.md)
+
+**Weiterführend**<br>
 [Persönliche Konfiguration: Einstellungen >](../Settings.de.md)<br>
 [Persönliche Erfolge/Leistungen >](../Achievements/index.de.md)<br>
 [Persönliche Konfiguration >](../Personal_Configuration/index.de.md)
