@@ -36,7 +36,7 @@ The other roles and their rights are determined in the respective project.
 
 * Project managers can see, update and manage all projects, including their members.
 * However, they do not see the "content" of the projects (appointments, files, to-dos, etc.).
-* Besides the owners and the administrators, they are the people who can assign the leader role to others.
+* Like owners, leaders, the project office and administrators, they can assign the leader role to others.
 * They have access to the "Administration" tab in the projects area.
 
 **Administrator**
@@ -46,45 +46,40 @@ The other roles and their rights are determined in the respective project.
 
 ## Roles, project-specific {: #roles_specific}
 
-Within a project, various roles can be assigned that only apply to the respective project.
+Within a project, various roles can be assigned that only apply to the respective project. The roles differ in their rights for the project itself, for the members and for the objects of the project: appointments, to-dos, decisions, files, notes and milestones.
 
 ![Members management of a project with the expanded area Roles and rights, which shows for each project role what it may do in the project, with the members and with the objects](assets/projects_membersmanagement_roles_v2_en.png){ class="shadow lightbox" title="Roles and rights in the members management of a project · 2026.12.18" }
 
 **Owner (Project owner)**
 
-* The owner is the person who creates a new project.
-* They have all write and read rights in the project, including the right to delete it.
+* The owner is the person who creates a new project. The role can be assigned to further members.
+* Owners have all rights in the project. They edit the project, manage the members, can create, edit and delete all objects and, as the only project role, can delete the entire project.
 
 **Leader (Project leader)**
 
-* Like the owners, leaders have full write, read and delete rights within the project. Unlike the owners, however, they may not delete the entire project.
+* Leaders have the same rights as the owners, except for deleting the entire project. They edit the project, manage the members and can create, edit and delete all objects.
 
 **Project office**
 
-* Members of the project office are entrusted with organizational tasks and therefore have extensive write and delete rights, except for the project itself.
-* This is a task/role in project management, however, the right to delete the entire project does not exist.
-
+* Members of the project office take on organizational tasks and have the same rights as the leaders. They edit the project, manage the members and can create, edit and delete all objects.
 
 **Participant (Project team member)**
 
+* Participants can create objects, edit all objects and delete the ones they created themselves. They can read the project and the members.
 * The term "participant" shows the analogy to course participants.
-* Participants can create appointments, to-dos, files, etc. (all object types in a project).
-* For the members and for the entire project, however, they only have read rights.
 
 **Business analyst / Supplier**
 
-* Business analyst / Supplier is a role in project management that has permission to read, write, and delete objects. For the project itself and its members, only read access is granted.
+* Business analysts / suppliers have the same rights as the participants. They can create objects, edit all objects and delete the ones they created themselves. They can read the project and the members.
 
 **Sponsor / Client**
 
-* Sponsor / Client is a role in project management.
-* Sponsors are not operationally active and therefore only have read rights in OpenOlat.
+* Sponsors / clients follow the project without working on it operationally. They can read the project, the members and all objects.
 
 **Steering committee**
 
+* Members of the steering committee have the same rights as the sponsors / clients. They can read the project, the members and all objects.
 * The steering committee is also known as Steering Committee, Steering Board, Steuerungsausschuss, Lenkungskreis, Steuerungskreis, Control Board or decision-making body.
-* It is a role in project management.
-* Members of the steering committee are not operationally active and therefore only have read rights in OpenOlat.
 
 ## Project members {: #project_members}
 
