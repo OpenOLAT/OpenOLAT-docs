@@ -2,7 +2,7 @@
 
 With the course elements of this group, you check the level of knowledge of your participants, assess their work and survey them.
 
-In the course editor, you find the course elements in the dialog "Insert course elements" in the group "Assessment":<br>
+Owners of the course, learning resource managers and administrators as well as persons with the right "Course editor" open the course editor. In the course editor, you find the course elements in the dialog "Insert course elements" in the group "Assessment":<br>
 `Course > Administration > Course editor > Insert course elements`
 
 * [:o_icon_o_ms_icon: Assessment](../../Course_Element_Assessment.md)
@@ -20,7 +20,7 @@ In the course editor, you find the course elements in the dialog "Insert course 
 
 The entry "Multiple checklists" is a wizard: it creates several course elements "Check list" in one go.
 
-In most course elements of this group you can award points. You then set up a [highscore](../index.md#highscore) in the course editor in the tab "HighScore" of the course element. The points of several course elements can be added up, and passing a course can depend on the assessments of different course elements. In conventional courses, that is courses without a learning path, a course element [Structure](../../Course_Element_Structure.md) from the group "Knowledge transfer" combines the points and determines whether a person has passed.
+In most course elements of this group you can award points. If you wish, a [highscore](../index.md#highscore) shows the points of the participants in comparison. You set it up in the course editor in the tab "HighScore" of the course element. The points of several course elements can be added up, and passing a course can depend on the assessments of different course elements. In conventional courses, that is courses without a learning path, a course element [Structure](../../Course_Element_Structure.md) from the group "Knowledge transfer" combines the points and determines whether a person has passed.
 
 All course elements of this group except Self-test, Practice and Survey have the tab "Reminders"; for Task and Group task in [learning path courses](../../Learning_path_course/index.md) it is called "Reminders & to-dos". There you set up e-mails that OpenOlat sends depending on the progress of the course element, for example if a task or a test has not been worked on by a certain date. The options are similar to those in the menu "Reminders" of the course: `Course > Administration > Reminders`. More about this: [Course Reminders](../../Course_Reminders.md)
 

@@ -140,7 +140,7 @@ Themenvergabe | Bestätigung durch Benutzer:in
 Übung | Challenges abgeschlossen
 Umfrage | Umfrage teilgenommen
 Video | Video bis zum Ende geschaut (95%)
-Video Livestream | Kursbaustein öffnen
+Video-Livestream | Kursbaustein öffnen
 Videoaufgabe | Durchführung erledigt
 Vitero | Kursbaustein öffnen
 Wiki | Kursbaustein öffnen

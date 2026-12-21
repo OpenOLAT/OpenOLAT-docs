@@ -12,7 +12,7 @@ Den Kurseditor öffnen Besitzer:innen des Kurses, Lernressourcenverwalter:innen 
 * [:o_icon_o_cal_icon: Kalender](../../Course_Element_Calendar.de.md)
 * [:o_icon_o_appointment_icon: Terminplanung](../../Course_Element_Appointment_Scheduling.de.md)
 
-In der Themenbörse wählen die Teilnehmenden mehrere Themen mit Priorität, und OpenOlat teilt die Themen anhand dieser Wünsche zu. Den Kursbaustein "Themenvergabe" finden Sie in der Gruppe [Andere](../Other/index.de.md).
+Themen vergeben Sie mit zwei Kursbausteinen. In der [Themenbörse](../../Course_Element_Topic_Broker/index.de.md) wählen die Teilnehmenden mehrere Themen mit Priorität, und OpenOlat teilt die Themen anhand dieser Wünsche zu. In der [Themenvergabe](../../Course_Element_Topic_Assignment.de.md) aus der Gruppe [Andere](../Other/index.de.md) schreiben Themenverantwortliche Themen wie Semesterarbeiten aus und betreuen sie, und die Teilnehmenden wählen ihr Thema selbst.
 
 ## Weiterführende Informationen {: #further_information}
 

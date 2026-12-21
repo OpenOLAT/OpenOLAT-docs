@@ -1,8 +1,8 @@
 # Knowledge transfer {: #knowledge_transfer}
 
-With the course elements of this group, you provide course content to your participants and structure the course. Depending on the course element, you also integrate content created outside OpenOlat, for example learning content in the CP or SCORM format or videos from Opencast and Mediasite.
+With the course elements of this group, you provide course content to your participants and structure the course. Depending on the course element, you also integrate content created outside OpenOlat, for example learning content in the CP (IMS Content Packaging) or SCORM (Sharable Content Object Reference Model) format or videos from Opencast and Mediasite.
 
-In the course editor, you find the course elements in the dialog "Insert course elements" in the group "Knowledge transfer":<br>
+Owners of the course, learning resource managers and administrators as well as persons with the right "Course editor" open the course editor. In the course editor, you find the course elements in the dialog "Insert course elements" in the group "Knowledge transfer":<br>
 `Course > Administration > Course editor > Insert course elements`
 
 * [:o_icon_o_st_icon: Structure](../../Course_Element_Structure.md)
@@ -21,6 +21,8 @@ In the course editor, you find the course elements in the dialog "Insert course 
 * [:o_icon_o_mediasite_icon: Mediasite](../../Course_Element_Mediasite.md)
 * [:o_icon_o_edubase_icon: Edubase](../../Course_Element_Edubase.md)
 * [:o_icon_o_jupyter_icon: JupyterHub](../../Course_Element_JupyterHub.md)
+
+The course elements for content from other systems appear in the dialog when your organisation has activated the corresponding module: Video live stream, Opencast, edu-sharing, card2brain flashcards, Mediasite, Edubase and JupyterHub.
 
 ## Further information {: #further_information}
 

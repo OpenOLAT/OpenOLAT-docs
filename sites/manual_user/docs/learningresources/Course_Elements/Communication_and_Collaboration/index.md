@@ -2,7 +2,7 @@
 
 With the course elements of this group, you promote exchange and collaboration in the course, for example in a wiki or forum or live in a [virtual classroom](#virtual_classrooms).
 
-In the course editor, you find the course elements in the dialog "Insert course elements" in the group "Communication and collaboration":<br>
+Owners of the course, learning resource managers and administrators as well as persons with the right "Course editor" open the course editor. In the course editor, you find the course elements in the dialog "Insert course elements" in the group "Communication and collaboration":<br>
 `Course > Administration > Course editor > Insert course elements`
 
 * [:o_icon_o_wiki_icon: Wiki](../../Course_Element_Wiki.md)

@@ -2,7 +2,7 @@
 
 Mit den Kursbausteinen dieser Gruppe fördern Sie den Austausch und die Zusammenarbeit im Kurs, zum Beispiel in einem Wiki oder Forum oder live in einem [virtuellen Klassenzimmer](#virtual_classrooms).
 
-Im Kurseditor finden Sie die Kursbausteine im Dialog "Kursbausteine einfügen" in der Gruppe "Kommunikation und Kollaboration":<br>
+Den Kurseditor öffnen Besitzer:innen des Kurses, Lernressourcenverwalter:innen und Administrator:innen sowie Personen mit dem Recht "Kurseditor". Im Kurseditor finden Sie die Kursbausteine im Dialog "Kursbausteine einfügen" in der Gruppe "Kommunikation und Kollaboration":<br>
 `Kurs > Administration > Kurseditor > Kursbausteine einfügen`
 
 * [:o_icon_o_wiki_icon: Wiki](../../Course_Element_Wiki.de.md)
