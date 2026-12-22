@@ -1,13 +1,16 @@
 # Coaching - Bewertungsaufträge {: #assessment_orders}
 
+Hier sehen Sie, welche Arbeiten Sie noch bewerten, mit einer Note versehen oder freigeben müssen. Sie öffnen die Liste unter `Coaching > Bewertungsaufträge`.
+
 ![Der Button Bewertungsaufträge in der Gruppe Steuerung der Einstiegsseite Coaching führt zu den offenen Bewertungen, Einstufungen und Korrekturaufträgen](assets/coaching_assessment_orders1_v2_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.12.09" }
 
+Den Weg dorthin zeigt das Video [Coaching: Navigation und Weg zu den Bewertungen](../../manual_how-to/video_guides/video_guides.de.md#coaching_navigation).
 
-Hier sehen Sie, an welchen Stellen noch konkrete Coaching-Aktionen wie Bewertungen oder Einstufungen vorgenommen werden müssen, bzw. ob diese noch freigegeben werden müssen.
-
-Je nach Rolle sind neben Ihren eigenen Bewertungsaufträgen auch die übrigen angezeigt und Sie können sich einen Überblick verschaffen.
+Als Kursbesitzer:in sehen Sie die Bewertungen aller Teilnehmenden des Kurses, als Betreuer:in jene der Personen, die Sie betreuen.
 
 Den Button "Bewertungsaufträge" sehen Besitzer:innen und Betreuer:innen eines Kurses oder einer anderen Lernressource sowie Korrektor:innen eines Tests. Die genauen Bedingungen aller Buttons zeigt der Abschnitt [Wer sieht welchen Button?](Coaching/Who_Sees_What.de.md#visibility).
+
+Im Tab "Offene Bewertungen" steht je Zeile eine Arbeit, die auf eine Bewertung wartet. Mit "Bewerten" öffnen Sie das Bewertungsformular.
 
 ![Je offene Bewertung Nachname, Vorname, Betreuer:in, Kursname, Baustein, Letzte Benutzer:in Aktualisierung und der Link Bewerten](assets/coaching_assessment_orders_open_assessments_v2_de.png){ class="shadow lightbox" title="Tab Offene Bewertungen unter Bewertungsaufträge · 2026.12.09" }
 
@@ -139,6 +142,7 @@ Die Verwaltung aller Korrektor:innen und ihrer Aufträge liegt dagegen in der [A
 
 **Auf dieser Seite erwähnt**<br>
 [Coaching - Wer sieht was? >](Coaching/Who_Sees_What.de.md)<br>
+[Kurzanleitungen im Videoformat >](../../manual_how-to/video_guides/video_guides.de.md)<br>
 [Das Bewertungsformular >](../../manual_user/learningresources/The_assessment_form.de.md)<br>
 [Bewertungswerkzeug - Übersicht >](../learningresources/Assessment_tool_overview/index.de.md)<br>
 [Tests bewerten >](../../manual_user/learningresources/Assessing_tests.de.md)<br>

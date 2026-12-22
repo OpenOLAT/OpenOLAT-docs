@@ -95,6 +95,7 @@ extra_css:
  - stylesheets/oo-map.css
  - stylesheets/oo-docs.css
  - stylesheets/oo-manual-home.css
+ - stylesheets/oo-video.css
 extra_javascript:
   - lighbox/basicLightbox.min.js
   - javascripts/extra.js
@@ -103,6 +104,7 @@ extra_javascript:
 hooks:
   - hooks/oo_news.py
   - hooks/oo_title.py
+  - hooks/oo_video.py
 
 plugins:
   - monorepo

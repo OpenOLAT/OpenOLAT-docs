@@ -1,7 +1,7 @@
 ---
 ᴴₒᴴₒᴴₒ: true
 title: Benutzerhandbuch
-description: Das Benutzerhandbuch von OpenOlat mit dem Einstieg nach Rolle, der Einführung für Autor:innen und den Neuerungen in Release 21.1.
+description: Das Benutzerhandbuch von OpenOlat mit dem Einstieg nach Rolle, der Einführung für Autor:innen und den Neuerungen im aktuellen Release.
 hide:
   - toc
 ---
@@ -9,6 +9,9 @@ hide:
 # Benutzerhandbuch {: #manual_user}
 
 <p class="oo-mh-lede">Das Benutzerhandbuch erklärt, was OpenOlat kann und wozu es dient: Kurse, Tests, Gruppen, Rollen und das persönliche Menü. Der Einstieg zeigt je Rolle, welche Seiten Sie zuerst lesen. Anleitungen Schritt für Schritt stehen im How-to.</p>
+
+<!-- gen:video -->
+<!-- /gen:video -->
 
 <div class="oo-mh-roles" markdown>
 

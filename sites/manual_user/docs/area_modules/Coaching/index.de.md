@@ -9,11 +9,13 @@ Umbau | Release 20.0: neues Navigationskonzept (OO-8374)<br>Release 21.0: Kurse,
 
 ## Wozu dient das Coaching? {: #purpose}
 
-Das Coaching dient der kursübergreifenden Organisation und Verwaltung von Kursen, Teilnehmenden und Gruppen, der Korrektur von bewertbaren Kursbausteinen, der Verwaltung von Terminen und Absenzen und dem Korrektur-Workflow von OpenOlat-Tests.
+Im Coaching betreuen Sie Teilnehmende über alle Ihre Kurse und Gruppen hinweg. Sie bewerten Arbeiten, korrigieren Tests und verwalten Termine und Absenzen.
 
-Mit dem Coaching haben Kursbesitzer:innen, Kursbetreuer:innen, Gruppenbetreuer:innen, Ausbildungsverantwortliche und andere Berechtigte die Möglichkeit, alle ihnen zugewiesenen Kurs- oder Gruppenteilnehmenden auf einen Blick zu sehen und zu verwalten. Sie gelangen von diesen Übersichten dann schnell auf unterschiedlichen Wegen zum Bewertungswerkzeug für einzelne Teilnehmende.
+Sie sehen alle Teilnehmenden, die Ihnen zugewiesen sind, auf einen Blick und öffnen von dort aus ihre Bewertungen.
 
 Diese Seite beschreibt die Navigation der Einstiegsseite. Wann Sie das Coaching sehen und wer welche Buttons sieht, steht unter [Coaching - Wer sieht was?](Who_Sees_What.de.md); die Widgets unter der Navigation beschreibt [Coaching - Widgets](Widgets.de.md).
+
+Den Weg durch die Navigation bis zu Ihren Bewertungen zeigt das Video [Coaching: Navigation und Weg zu den Bewertungen](../../../manual_how-to/video_guides/video_guides.de.md#coaching_navigation).
 
 ![Einstiegsseite Coaching, erweitert: Personen und Kurse führt zu den Betreuten, Steuerung zu den Werkzeugen, jeder Button mit einem Satz zum Inhalt; darunter die Widgets Kurse und Termine](../assets/coaching_tools_v4_de.png){ class="shadow lightbox" title="Einstiegsseite Coaching · 2026.12.09" }
 
@@ -104,6 +106,7 @@ Eine betreute Person finden Sie über das Suchfeld "Wen möchten Sie coachen?" n
 ## Weiterführende Informationen {: #further_information}
 
 **Weiterführend**<br>
+[Kurzanleitungen im Videoformat >](../../../manual_how-to/video_guides/video_guides.de.md)<br>
 [Rollen und Rechte >](../../basic_concepts/Roles/index.de.md)<br>
 [Übersichtsseiten und Widgets >](../../basic_concepts/Dashboard_Concept.de.md)<br>
 [Course Planner: Dashboard >](../Course_Planner_Dashboard.de.md)<br>

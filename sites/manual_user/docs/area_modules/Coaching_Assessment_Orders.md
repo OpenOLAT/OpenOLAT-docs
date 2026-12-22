@@ -1,13 +1,16 @@
 # Coaching - Assessment Orders {: #assessment_orders}
 
+Here you see which work you still have to assess, grade or release. You open the list under `Coaching > Assessment orders`.
+
 ![The button Assessment orders in the group Oversight on the Coaching entry page leads to the open reviews, levels/gradings and grading assignments](assets/coaching_assessment_orders1_v2_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.12.09" }
 
+The video [Coaching: navigation and the way to your assessments](../../manual_how-to/video_guides/video_guides.md#coaching_navigation) (German) shows the way there.
 
-Here you can see where specific coaching actions such as assessments or gradings still need to be carried out, or whether they still need to be released.
-
-Depending on your role, in addition to your own assessment orders, the others are also displayed and you can get an overview.
+As a course owner you see the assessments of all participants of the course, as a coach those of the people you coach.
 
 The "Assessment orders" button is seen by owners and coaches of a course or another learning resource and by correctors of a test. The section [Who sees which button?](Coaching/Who_Sees_What.md#visibility) shows the exact conditions of all buttons.
+
+In the tab "Open reviews", each row is a piece of work that is waiting for an assessment. "Assess" opens the assessment form.
 
 ![Per open review Last name, First name, Coach, Course name, Course element, Last user update and the link Assess](assets/coaching_assessment_orders_open_assessments_v2_en.png){ class="shadow lightbox" title="Tab Open reviews under Assessment orders · 2026.12.09" }
 
@@ -139,6 +142,7 @@ The management of all correctors and their assignments, on the other hand, is do
 
 **Mentioned on this page**<br>
 [Coaching - Who sees what? >](Coaching/Who_Sees_What.md)<br>
+[Short video guides >](../../manual_how-to/video_guides/video_guides.md)<br>
 [The assessment form >](../../manual_user/learningresources/The_assessment_form.md)<br>
 [Assessment tool - Overview >](../learningresources/Assessment_tool_overview/index.md)<br>
 [Assessing tests >](../../manual_user/learningresources/Assessing_tests.md)<br>

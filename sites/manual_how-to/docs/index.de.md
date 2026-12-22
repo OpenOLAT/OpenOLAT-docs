@@ -9,6 +9,9 @@ hide:
 
 <p class="oo-mh-lede">Jede Anleitung führt Schritt für Schritt durch eine ganze Aufgabe, vom ersten Klick bis zum Ergebnis. Wählen Sie die Aufgabe, die gerade vor Ihnen liegt.</p>
 
+<!-- gen:video -->
+<!-- /gen:video -->
+
 ## Hier beginnen {: #start}
 
 Jede Karte nennt für eine Rolle die Anleitungen, mit denen Sie beginnen. Lesen können Sie jede Anleitung ohne Anmeldung. Die Rolle auf der Karte zeigt, wer die Schritte in OpenOlat ausführt.

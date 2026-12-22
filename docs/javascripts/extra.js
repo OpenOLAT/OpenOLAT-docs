@@ -69,6 +69,29 @@ try {
 
 
 	/*
+		Videos (hooks/oo_video.py): the picture is a link to YouTube. A click loads the
+		player at the same place instead; before the click nothing is requested from
+		Google. Without JavaScript the link opens YouTube.
+	*/
+	document.querySelectorAll("a[data-yt]").forEach(function(link) {
+		link.addEventListener("click", function(event) {
+			if (event.metaKey || event.ctrlKey || event.shiftKey) return;
+			event.preventDefault();
+			var box = document.createElement("span");
+			box.className = "oo-video";
+			var frame = document.createElement("iframe");
+			frame.src = "https://www.youtube-nocookie.com/embed/" + link.getAttribute("data-yt") + "?autoplay=1";
+			frame.title = link.getAttribute("aria-label");
+			frame.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+			frame.allowFullscreen = true;
+			frame.referrerPolicy = "strict-origin-when-cross-origin";
+			box.appendChild(frame);
+			link.parentNode.replaceChild(box, link);
+			frame.focus();
+		});
+	});
+
+	/*
 		Start page: the "Ask Sophia" button submits the same field under the name
 		the Sophia widget reads. Material's bundle opens its search overlay on
 		?q=, sophia.js opens the chat on ?sophia=. One field, two names.

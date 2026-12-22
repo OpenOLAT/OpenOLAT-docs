@@ -278,8 +278,8 @@ i.o_icon {
 
 	/* ---- the brand wash that carries the hero and the search panel -------- */
 	.oo-home-panel {
-		margin: 0 0 1.6em;
-		padding: 1.6em 1.6em 1.4em;
+		margin: 0 0 0.9em;
+		padding: 0.9em 1.2em 1em;
 		border-radius: var(--oo-radius-panel);
 		background-color: var(--md-default-bg-color);
 		background-image: linear-gradient(105deg,
@@ -307,33 +307,42 @@ i.o_icon {
 	.oo-home-hero h1 {
 		/* no colour here: the scheme rules above set it, chocolate in the light
 		   scheme and Material's light ink in the dark one */
-		margin: 0 0 0.3em;
+		margin: 0 0 0.15em;
+		font-size: 1.5rem;
 	}
 	.oo-home-lede {
-		margin: 0 0 0.6em;
-		max-width: 34em;
+		margin: 0 0 0.2em;
+		max-width: none;
 	}
 	.oo-home-mark {
 		display: block;
-		width: 200px;
+		width: 150px;
 		height: auto;
 	}
 
 	/* ---- search and Sophia ----------------------------------------------- */
 	.oo-home-ask {
-		margin: 1.2em 0 0;
-		padding: 1.1em 1.2em 1em;
+		margin: 0.7em 0 0;
+		padding: 0.7em 1em 0.8em;
 		border-radius: var(--oo-radius-panel);
 		background: var(--md-default-bg-color);
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		gap: 0.5em 1em;
 	}
 	.oo-home-ask__h {
-		margin: 0 0 0.6em;
+		margin: 0;
+		font-size: 1rem;
 	}
 	.oo-home-ask__row {
 		position: relative;      /* the relocated result panel anchors here */
 		display: flex;
 		gap: 0.5em;
 		align-items: stretch;
+		flex: 1 0 100%;
+		order: 2;
+		min-width: 0;
 	}
 	.oo-home-ask__form {
 		display: flex;
@@ -411,15 +420,19 @@ i.o_icon {
 		background: var(--md-accent-fg-color--transparent);
 	}
 	.oo-home-ask__note {
-		margin: 0.8em 0 0;
+		margin: 0;
 		color: var(--md-default-fg-color--light);
+		flex: 1 1 20em;
+		order: 1;
 	}
 	.oo-home-chips {
 		display: flex;
 		flex-wrap: wrap;
 		align-items: center;
 		gap: 0.4em;
-		margin: 0.7em 0 0;
+		margin: 0;
+		flex: 1 0 100%;
+		order: 3;
 	}
 	.oo-home-chips__label {
 		color: var(--md-default-fg-color--light);
@@ -581,13 +594,13 @@ i.o_icon {
 
 	/* ---- 3: the teaser under the version line ----------------------------- */
 	.oo-home-teaser {
-		margin: 0.35em 0 0;
+		margin: 0;
 		color: var(--md-default-fg-color--light);
 	}
 
 	/* ---- 8: the language switch, under the wordmark ----------------------- */
 	.oo-home-lang {
-		margin: 0.7em 0 0;
+		margin: 0.4em 0 0;
 	}
 	.oo-home-langbtn {
 		display: inline-flex;

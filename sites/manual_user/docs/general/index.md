@@ -1,7 +1,7 @@
 ---
 ᴴₒᴴₒᴴₒ: true
 title: User manual
-description: The OpenOlat user manual with an entry by role, the introduction for authors and the new features of Release 21.1.
+description: The OpenOlat user manual with an entry by role, the introduction for authors and the new features of the current release.
 hide:
   - toc
 ---
@@ -9,6 +9,9 @@ hide:
 # User manual {: #manual_user}
 
 <p class="oo-mh-lede">The user manual explains what OpenOlat can do and what it is for: courses, tests, groups, roles and the personal menu. The entry shows, per role, which pages to read first. Step-by-step guides are in the how-to.</p>
+
+<!-- gen:video -->
+<!-- /gen:video -->
 
 <div class="oo-mh-roles" markdown>
 

@@ -1,6 +1,6 @@
 ---
 title: Admin manual
-description: The OpenOlat admin manual with the introduction for administrators in the three phases knowledge, apply and deepen, and what is new in release 21.1.
+description: The OpenOlat admin manual with the introduction for administrators in the three phases knowledge, apply and deepen, and what is new in the current release.
 hide:
   - toc
 ---
@@ -12,6 +12,9 @@ hide:
 !!! note "Installation chapter"
 
     The chapter "Installation and operation" is available in English only.
+
+<!-- gen:video -->
+<!-- /gen:video -->
 
 ## Introduction for administrators {: #phases}
 

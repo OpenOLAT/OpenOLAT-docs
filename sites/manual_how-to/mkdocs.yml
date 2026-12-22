@@ -4,8 +4,10 @@ site_name: manual_how-to
 # Page entries carry no title: the navigation shows the H1 of the page (DE from the .de.md file).
 # A new guide goes into the role list of index.md/index.de.md and into the group of the same role
 # in the same commit. A guide listed for two roles on the start page stands here once, under the first.
+# A new video is entered on the page video_guides only, see hooks/oo_video.py.
 nav:
   - index.md
+  - video_guides/video_guides.md
   - "For authors: build courses and content":
     - my_first_course/my_first_course.md
     - course_element_selection/course_element_selection.md

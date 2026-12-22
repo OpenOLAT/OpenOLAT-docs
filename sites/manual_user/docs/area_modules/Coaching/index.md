@@ -9,11 +9,13 @@ Redesign | Release 20.0: new navigation concept (OO-8374)<br>Release 21.0: cours
 
 ## What is Coaching for? {: #purpose}
 
-Coaching is used for the cross-course organisation and administration of courses, participants and groups, for the correction of assessable course elements, for the management of events and absences and for the correction workflow of OpenOlat tests.
+In Coaching you support participants across all your courses and groups. You assess work, correct tests and manage events and absences.
 
-With Coaching, course owners, course coaches, group coaches, education managers and other authorised persons have the possibility to see and manage all course or group participants assigned to them at a glance. They can then quickly go from these overviews to the assessment tool for individual participants in different ways.
+You see all participants assigned to you at a glance and open their assessments from there.
 
 This page describes the navigation of the entry page. When you see Coaching and who sees which buttons is described in [Coaching - Who sees what?](Who_Sees_What.md); the widgets below the navigation are described in [Coaching - Widgets](Widgets.md).
+
+The video [Coaching: navigation and the way to your assessments](../../../manual_how-to/video_guides/video_guides.md#coaching_navigation) (German) shows the way through the navigation to your assessments.
 
 ![Coaching entry page, expanded: People and courses leads to the people you coach, Oversight to the tools, each button with a sentence on its content; below them the widgets Courses and Events](../assets/coaching_tools_v4_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.12.09" }
 
@@ -104,6 +106,7 @@ You find a person you coach via the search field "Who do you want to coach?" nex
 ## Further information {: #further_information}
 
 **Further reading**<br>
+[Short video guides >](../../../manual_how-to/video_guides/video_guides.md)<br>
 [Roles and Rights >](../../basic_concepts/Roles/index.md)<br>
 [Overview pages and widgets >](../../basic_concepts/Dashboard_Concept.md)<br>
 [Course Planner: Dashboard >](../Course_Planner_Dashboard.md)<br>

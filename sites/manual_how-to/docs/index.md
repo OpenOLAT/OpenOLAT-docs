@@ -9,6 +9,9 @@ hide:
 
 <p class="oo-mh-lede">Each guide leads you step by step through a complete task, from the first click to the result. Choose the task that is in front of you right now.</p>
 
+<!-- gen:video -->
+<!-- /gen:video -->
+
 ## Start here {: #start}
 
 Each card names, for one role, the guides to start with. You can read every guide without logging in. The role on the card shows who carries out the steps in OpenOlat.

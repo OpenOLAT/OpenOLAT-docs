@@ -1,6 +1,6 @@
 ---
 title: Administrationshandbuch
-description: Das Administrationshandbuch von OpenOlat mit der Einführung für Administrator:innen in den drei Phasen Wissen, Anwenden und Vertiefen und den Neuerungen in Release 21.1.
+description: Das Administrationshandbuch von OpenOlat mit der Einführung für Administrator:innen in den drei Phasen Wissen, Anwenden und Vertiefen und den Neuerungen im aktuellen Release.
 hide:
   - toc
 ---
@@ -12,6 +12,9 @@ hide:
 !!! note "Kapitel Installation nur auf Englisch"
 
     Das Kapitel "Installation und Betrieb" liegt nur auf Englisch vor. Alle anderen Kapitel dieses Handbuchs sind auf Deutsch verfügbar.
+
+<!-- gen:video -->
+<!-- /gen:video -->
 
 ## Einführung für Administrator:innen {: #phases}
 

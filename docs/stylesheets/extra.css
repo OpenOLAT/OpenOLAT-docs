@@ -271,8 +271,8 @@ i.o_icon.size64 {
      because sea, forest and berry are all too dark on the slate ground. */
 }
 .md-typeset .oo-home-panel {
-  margin: 0 0 1.6em;
-  padding: 1.6em 1.6em 1.4em;
+  margin: 0 0 0.9em;
+  padding: 0.9em 1.2em 1em;
   border-radius: var(--oo-radius-panel);
   background-color: var(--md-default-bg-color);
   background-image: linear-gradient(105deg, rgba(18, 99, 101, 0.1) 0%, rgba(178, 207, 66, 0.14) 46%, rgba(242, 175, 64, 0.16) 100%);
@@ -295,31 +295,40 @@ i.o_icon.size64 {
 .md-typeset .oo-home-hero h1 {
   /* no colour here: the scheme rules above set it, chocolate in the light
      scheme and Material's light ink in the dark one */
-  margin: 0 0 0.3em;
+  margin: 0 0 0.15em;
+  font-size: 1.5rem;
 }
 .md-typeset .oo-home-lede {
-  margin: 0 0 0.6em;
-  max-width: 34em;
+  margin: 0 0 0.2em;
+  max-width: none;
 }
 .md-typeset .oo-home-mark {
   display: block;
-  width: 200px;
+  width: 150px;
   height: auto;
 }
 .md-typeset .oo-home-ask {
-  margin: 1.2em 0 0;
-  padding: 1.1em 1.2em 1em;
+  margin: 0.7em 0 0;
+  padding: 0.7em 1em 0.8em;
   border-radius: var(--oo-radius-panel);
   background: var(--md-default-bg-color);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5em 1em;
 }
 .md-typeset .oo-home-ask__h {
-  margin: 0 0 0.6em;
+  margin: 0;
+  font-size: 1rem;
 }
 .md-typeset .oo-home-ask__row {
   position: relative; /* the relocated result panel anchors here */
   display: flex;
   gap: 0.5em;
   align-items: stretch;
+  flex: 1 0 100%;
+  order: 2;
+  min-width: 0;
 }
 .md-typeset .oo-home-ask__form {
   display: flex;
@@ -396,15 +405,19 @@ i.o_icon.size64 {
   background: var(--md-accent-fg-color--transparent);
 }
 .md-typeset .oo-home-ask__note {
-  margin: 0.8em 0 0;
+  margin: 0;
   color: var(--md-default-fg-color--light);
+  flex: 1 1 20em;
+  order: 1;
 }
 .md-typeset .oo-home-chips {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 0.4em;
-  margin: 0.7em 0 0;
+  margin: 0;
+  flex: 1 0 100%;
+  order: 3;
 }
 .md-typeset .oo-home-chips__label {
   color: var(--md-default-fg-color--light);
@@ -554,11 +567,11 @@ i.o_icon.size64 {
   margin-top: 1.1em;
 }
 .md-typeset .oo-home-teaser {
-  margin: 0.35em 0 0;
+  margin: 0;
   color: var(--md-default-fg-color--light);
 }
 .md-typeset .oo-home-lang {
-  margin: 0.7em 0 0;
+  margin: 0.4em 0 0;
 }
 .md-typeset .oo-home-langbtn {
   display: inline-flex;

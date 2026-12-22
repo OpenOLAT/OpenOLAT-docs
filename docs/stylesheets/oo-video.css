@@ -1,0 +1,119 @@
+/* ============================================================================
+   Videos: page "Kurzanleitungen im Videoformat" and the video block on the
+   start pages. The markup comes from hooks/oo_video.py, the player from
+   javascripts/extra.js. Colours and radii are the tokens of extra.css.
+
+   Plain CSS, prefix oo-video, oo-vitem, oo-vcard, oo-vteaser.
+   2026, frentix GmbH, https://frentix.com
+   ========================================================================== */
+
+/* ---- picture and player --------------------------------------------------- */
+.md-typeset .oo-video {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: var(--oo-radius-lg);
+  background: var(--oo-sea-dark);
+}
+.md-typeset .oo-video img,
+.md-typeset .oo-video iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  border: 0;
+  object-fit: cover;
+}
+.md-typeset .oo-video__play {
+  position: absolute;
+  left: 4%;
+  bottom: 6%;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  padding: 0.45em 0.9em;
+  border-radius: var(--oo-radius);
+  background: #fff;
+  color: var(--oo-sea-dark);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+.md-typeset .oo-video__play::before {
+  content: "";
+  border-left: 0.8em solid currentColor;
+  border-top: 0.5em solid transparent;
+  border-bottom: 0.5em solid transparent;
+}
+.md-typeset .oo-video:hover .oo-video__play {
+  background: var(--oo-sea-dark);
+  color: #fff;
+}
+.md-typeset .oo-video:focus-visible {
+  outline: 3px solid var(--oo-peach);
+  outline-offset: 3px;
+}
+.md-typeset .oo-video__note {
+  margin: 0.5em 0 0;
+  color: var(--md-default-fg-color--light);
+  font-size: 0.64rem;
+}
+.md-typeset .oo-video__meta {
+  margin: 0.2em 0;
+  color: var(--md-default-fg-color--light);
+}
+
+/* ---- video page ------------------------------------------------------------ */
+.md-typeset .oo-vitem {
+  scroll-margin-top: 5rem; /* a link to the video lands above the picture */
+}
+.md-typeset .oo-vcards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+  gap: 1.2rem;
+  margin: 1em 0 1.6em;
+}
+.md-typeset .oo-vcard h3 {
+  margin: 0.6em 0 0.3em;
+}
+
+/* ---- block on the start pages ---------------------------------------------- */
+.md-typeset .oo-vteaser {
+  display: grid;
+  grid-template-columns: 12.5rem minmax(0, 1fr);
+  gap: 1.2rem;
+  align-items: center;
+  margin: 0.8rem 0;
+  padding: 0.6rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: var(--oo-radius-lg);
+}
+.md-typeset .oo-vteaser h2 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+.md-typeset .oo-vteaser p {
+  margin: 0.15em 0;
+}
+.md-typeset .oo-vteaser__kicker {
+  color: var(--oo-berry);
+  font-weight: 700;
+}
+[data-md-color-scheme=slate] .md-typeset .oo-vteaser__kicker {
+  color: var(--oo-peach); /* berry is too dark on the slate ground */
+}
+.md-typeset .oo-vteaser__links a {
+  margin-right: 1.4em;
+}
+@media screen and (max-width: 44em) {
+  .md-typeset .oo-vteaser {
+    grid-template-columns: 1fr;
+  }
+}
+@media print {
+  .md-typeset .oo-video__note {
+    display: none;
+  }
+}

@@ -47,6 +47,9 @@ hide:
   </div>
 </div>
 
+<!-- gen:video -->
+<!-- /gen:video -->
+
 <div class="oo-home-cards">
   <article class="oo-home-card oo-home-card--news">
     <div class="oo-home-card__band">
@@ -175,7 +178,7 @@ hide:
 
 [![eLearning-Journal OpenOlat test result: very good](assets/frentix - Testsiegel_2025.png){ align=left width=200px }](assets/eLJ42025_TEST_frentix.pdf)
 !!! quote "eLearning Journal"
-	
+
 	Five times "VERY GOOD" from the eLearning Journal (2025, 2023, 2020, 2017 and 2015) confirm the continuous quality and development of OpenOlat. The reviews especially emphasized the large range of functions of the open source learning platform, and they did so consistently over a decade.
 
 </div>

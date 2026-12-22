@@ -47,6 +47,9 @@ hide:
   </div>
 </div>
 
+<!-- gen:video -->
+<!-- /gen:video -->
+
 <div class="oo-home-cards">
   <article class="oo-home-card oo-home-card--news">
     <div class="oo-home-card__band">
