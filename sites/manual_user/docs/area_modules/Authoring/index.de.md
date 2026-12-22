@@ -34,7 +34,7 @@ Im Filter-Tab "Suche" können Sie nach bestimmten Lernressourcen suchen. Hier si
 
 Im Filter-Tab "Gelöscht" haben Sie Zugriff auf Ihre gelöschten Lernressourcen, bei denen Sie als Besitzer:in (Co-Autor:in) eingetragen sind. Der Tab "Gelöscht" ist somit eine Art Papierkorb. Hier können Sie Ihre Lernressourcen/Kurse wiederherstellen. Das dauerhafte Löschen der Lernressourcen/Kurse ist nur durch Administrator:innen oder [Lernressourcenverwalter:innen](../../basic_concepts/Assign_Roles.de.md) möglich.
 
-Hier stehen auch die Kurse, die der [Kurs-Lebenszyklus](../../../manual_admin/administration/Automatic_Course_Lifecycle.de.md) in den Papierkorb verschoben hat. Die Frist für diesen Schritt zählt ab dem Kursende. Ist zusätzlich der Schritt "Endgültig löschen" eingerichtet, löscht der Kurs-Lebenszyklus die Kurse endgültig, sobald die dafür eingestellte Frist nach dem Löschen abgelaufen ist. Bei Kursen, die der Kurs-Lebenszyklus verschoben hat, bleibt die Spalte "Gelöscht von" leer. Die Spalte blenden Sie über das Zahnrad ein.
+Hier stehen auch die Kurse, die der [Kurs-Lebenszyklus](../../../manual_admin/administration/Automatic_Course_Lifecycle.de.md) gelöscht hat. Die Frist für diesen Schritt zählt ab dem Kursende. Ist zusätzlich der Schritt "Endgültig löschen" eingerichtet, löscht der Kurs-Lebenszyklus die Kurse endgültig, sobald die dafür eingestellte Frist nach dem ersten Löschen abgelaufen ist. Bei Kursen, die der Kurs-Lebenszyklus gelöscht hat, bleibt die Spalte "Gelöscht von" leer. Die Spalte blenden Sie über das Zahnrad ein.
 
 ### Eigene Filter-Tabs erstellen [:octicons-tag-16:{ title="ab Release 16.0 (OO-5482)" }](https://track.frentix.com/issue/OO-5482){:target="_blank"} {: #custom_filter_tabs}
 Sie können in der Zeile mit den Filter-Tabs "Favoriten" bis "Gelöscht" auch eine häufig benötigte Filterabfrage komplett neu erstellen.<br>Mit Klick auf "Filter speichern" können Sie Ihrer aktuellen Filterkombination einen eigenen Namen geben, die dann direkt so wieder aufgerufen werden kann.
@@ -72,7 +72,7 @@ Brauchen Sie dieselbe Aktion oft, etwa bei vielen Kursen nacheinander die Mitgli
 
 * **Einstellungen:** Das Zahnradsymbol öffnet die Einstellungen der Lernressource im Tab "Metadaten".
 * **Mitgliederverwaltung:** Das Personensymbol öffnet die Mitgliederverwaltung der Lernressource.
-* **Inhalt editieren:** Das Stiftsymbol öffnet den Editor der Lernressource. Der Tooltip nennt ihn beim Namen, etwa "Kurseditor" oder "Testeditor". Bei Lernressourcen, die sich nicht bearbeiten lassen oder die beendet oder im Papierkorb sind, bleibt die Zelle leer.
+* **Inhalt editieren:** Das Stiftsymbol öffnet den Editor der Lernressource. Der Tooltip nennt ihn beim Namen, etwa "Kurseditor" oder "Testeditor". Bei Lernressourcen, die sich nicht bearbeiten lassen oder die beendet oder gelöscht sind, bleibt die Zelle leer.
 
 Die drei Spalten sind standardmässig ausgeblendet. Die Spaltenauswahl bietet sie Autor:innen, Lernressourcenverwalter:innen und Administrator:innen an.
 
@@ -84,7 +84,7 @@ Die Tabelle sortieren Sie über die Spaltentitel oder über den Sortier-Button r
 
 **Beispiel**: Ein Klick auf den Spaltentitel "Titel der Lernressource" sortiert die Tabelle alphabetisch nach dem Titel, ein zweiter Klick umgekehrt alphabetisch.
 
-Die Spalte "Status" wird immer in folgender fester Reihenfolge sortiert: Vorbereitung, Review, Freigabe Betreuer:innen, Veröffentlicht, Beendet, Papierkorb.
+Die Spalte "Status" wird immer in folgender fester Reihenfolge sortiert: Vorbereitung, Review, Freigabe Betreuer:innen, Veröffentlicht, Beendet, Gelöscht.
 
 Im Menü des Sortier-Buttons stehen über dem Trennstrich die Kriterien "Meistgenutzte", "Neueste" und "Relevanz", darunter die sortierbaren Spalten. Mit den drei Kriterien holen Sie die Lernressourcen nach oben, mit denen Sie gerade arbeiten oder in denen Sie neu Mitglied sind. Sie richten sich nach Ihren eigenen Besuchen und Mitgliedschaften; als Besuch zählt jedes Öffnen der Lernressource. Lernressourcen, in denen Sie nicht Mitglied sind, etwa Treffer im Tab "Suche", stehen deshalb bei "Neueste" am Ende. Was die drei Kriterien genau bedeuten, beschreibt [Kurse finden: Kurse sortieren](../Courses.de.md#sort). Solange Sie kein anderes Kriterium wählen, ist die Tabelle nach dem Titel sortiert. [:octicons-tag-16:{ title="ab Release 21.2 (OO-9943)" }](https://track.frentix.com/issue/OO-9943){:target="_blank"}
 

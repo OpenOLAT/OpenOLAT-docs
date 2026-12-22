@@ -104,7 +104,7 @@ Suchen Sie einen Menüpunkt, sagt Ihnen die Übersicht in einem Satz, wozu er di
 
 | Menüpunkt | Wozu |
 |---|---|
-| [Löschen](../Course_Delete.de.md) | Den Kurs in den Papierkorb verschieben. Dabei entfernt OpenOlat alle Benutzerdaten. Liegt der Kurs im Papierkorb, steht an dieser Stelle der Menüpunkt "Wiederherstellen". |
+| [Löschen](../Course_Delete.de.md) | Den Kurs löschen. Er erhält den Status "Gelöscht", und OpenOlat trägt alle Mitglieder ausser den Besitzer:innen aus. Hat der Kurs den Status "Gelöscht", steht an dieser Stelle der Menüpunkt "Wiederherstellen". |
 
 [Zum Seitenanfang ^](#course_administration)
 

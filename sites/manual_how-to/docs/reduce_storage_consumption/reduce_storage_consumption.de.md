@@ -159,9 +159,9 @@ Endgültig löschen können nur Administrator:innen und Lernressourcenverwalter:
 
 !!! warning "Achtung"
 
-    "Wiederherstellen" holt die Lernressource mit ihrem Inhalt zurück. Schon beim Löschen in den Papierkorb entfernt OpenOlat die Mitglieder ausser den Besitzer:innen, die Verknüpfungen mit Gruppen und mit Elementen im Course Planner, die Katalogeinträge, das "Angebot für Gäste" und die Angebote "Ohne Buchung". Diese kommen nicht zurück. Was genau entfällt, steht unter [Was beim Löschen entfernt wird](../../manual_user/learningresources/Course_Delete.de.md#removed_on_delete).
+    "Wiederherstellen" holt die Lernressource mit ihrem Inhalt zurück. Schon beim Löschen entfernt OpenOlat die Mitglieder ausser den Besitzer:innen, die Verknüpfungen mit Gruppen und mit Elementen im Course Planner, die Katalogeinträge, das "Angebot für Gäste" und die Angebote "Ohne Buchung". Diese kommen nicht zurück. Was genau entfällt, steht unter [Was beim Löschen entfernt wird](../../manual_user/learningresources/Course_Delete.de.md#removed_on_delete).
 
-![Button Dauerhaft löschen für einen markierten Kurs](assets/kurs_geloescht_v1_de.png){ class="shadow lightbox" title="Tab Gelöscht im Autorenbereich" }
+![Einen gelöschten Kurs markieren und mit dem Button Dauerhaft löschen endgültig entfernen](assets/reduce_storage_consumption_course_deleted_v1_de.png){ class="shadow lightbox" title="Tab Gelöscht im Autorenbereich, Ansicht für Administrator:innen · 2026.12.23" }
 
 <br>
 

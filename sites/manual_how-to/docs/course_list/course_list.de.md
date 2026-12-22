@@ -32,7 +32,7 @@ Den Autorenbereich zeigt Ihnen die Hauptnavigation, wenn Sie die Rolle Autor:in 
 * Mit dem Suchfeld finden Sie Lernressourcen, deren Titel oder Kennzeichen den eingegebenen Text enthält. Geben Sie mehrere Wörter ein, sucht OpenOlat nach genau dieser Wortfolge.
 * Starten Sie die Suche mit Klick auf das Lupensymbol oder durch Drücken der Eingabetaste.
 
-Kurse im Papierkorb stehen im Tab "Gelöscht".
+Gelöschte Kurse stehen im Tab "Gelöscht".
 
 ![Tabs Favoriten, Meine Kurse, Meine Einträge, Suche und Gelöscht sowie das Suchfeld darunter markiert](assets/course_list_tabs_v1_de.png){ class="shadow lightbox" title="Tab Suche im Autorenbereich" }
 

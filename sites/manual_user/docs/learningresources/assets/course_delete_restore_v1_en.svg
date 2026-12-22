@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="400" viewBox="0 0 940 400" role="img" aria-labelledby="t d">
+  <title id="t">Deleting and restoring a learning resource</title>
+  <desc id="d">Deleting sets a learning resource to the status Deleted, it is then in the tab Deleted. Restoring sets a course to Finished and every other learning resource to Preparation. Deleting permanently removes it for good.</desc>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0F5456"/>
+    </marker>
+    <marker id="arrb" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8F1F40"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="940" height="400" fill="#FFFFFF"/>
+  <text x="20" y="36" font-family="'Roboto', sans-serif" font-size="20" font-weight="700" fill="#342C24">Deleting and restoring a learning resource</text>
+
+  <!-- before deleting -->
+  <rect x="20" y="64" width="215" height="150" rx="10" fill="rgba(18, 99, 101, 0.12)" stroke="#126365" stroke-width="1.5"/>
+  <text x="127" y="92" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#2D2926">Status before deleting</text>
+  <text x="127" y="122" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Preparation, Review,</text>
+  <text x="127" y="142" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Access for coach,</text>
+  <text x="127" y="162" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Published, Finished</text>
+  <text x="127" y="194" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">in tabs such as "My courses"</text>
+
+  <!-- delete -->
+  <line x1="241" y1="139" x2="349" y2="139" stroke="#0F5456" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="295" y="127" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#2D2926">Delete</text>
+  <text x="295" y="160" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">manually or</text>
+  <text x="295" y="177" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">by the course</text>
+  <text x="295" y="194" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">life cycle</text>
+
+  <!-- deleted -->
+  <rect x="355" y="64" width="245" height="150" rx="10" fill="#126365"/>
+  <text x="477" y="96" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">Status "Deleted"</text>
+  <text x="477" y="126" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#FFFFFF">in the tab "Deleted"</text>
+  <text x="477" y="156" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#FFFFFF">content and owners remain,</text>
+  <text x="477" y="176" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#FFFFFF">other members are removed</text>
+
+  <!-- delete permanently -->
+  <line x1="606" y1="139" x2="714" y2="139" stroke="#8F1F40" stroke-width="2.5" marker-end="url(#arrb)"/>
+  <text x="660" y="110" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#8F1F40">Delete</text>
+  <text x="660" y="127" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#8F1F40">permanently</text>
+
+  <!-- permanently deleted -->
+  <rect x="720" y="64" width="205" height="150" rx="10" fill="#FFFFFF" stroke="#8F1F40" stroke-width="1.5"/>
+  <text x="822" y="96" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#8F1F40">Permanently deleted</text>
+  <text x="822" y="128" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">by administrators,</text>
+  <text x="822" y="148" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">learning resource managers</text>
+  <text x="822" y="168" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">or the course life cycle</text>
+
+  <!-- restore -->
+  <line x1="430" y1="220" x2="300" y2="302" stroke="#0F5456" stroke-width="2.5" marker-end="url(#arr)"/>
+  <line x1="525" y1="220" x2="655" y2="302" stroke="#0F5456" stroke-width="2.5" marker-end="url(#arr)"/>
+  <text x="477" y="272" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#2D2926">Restore</text>
+
+  <rect x="130" y="308" width="280" height="70" rx="10" fill="rgba(18, 99, 101, 0.12)" stroke="#126365" stroke-width="1.5"/>
+  <text x="270" y="338" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#2D2926">Course</text>
+  <text x="270" y="361" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Status "Finished"</text>
+  <rect x="545" y="308" width="280" height="70" rx="10" fill="rgba(18, 99, 101, 0.12)" stroke="#126365" stroke-width="1.5"/>
+  <text x="685" y="338" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#2D2926">Other learning resource</text>
+  <text x="685" y="361" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Status "Preparation"</text>
+</svg>

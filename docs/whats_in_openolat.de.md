@@ -73,7 +73,7 @@ Was Sie bauen, und was Lernende bearbeiten.
 
     ---
 
-    Der Kurs mit seinen Kursbausteinen, seiner Konfiguration und seinem Lebenszyklus von der Vorbereitung bis in den Papierkorb.
+    Der Kurs mit seinen Kursbausteinen, seiner Konfiguration und seinem Lebenszyklus von der Vorbereitung bis zum Löschen.
 
 -   __[Lernressourcen](manual_user/learningresources/index.de.md)__
     {: data-oo-cluster="teaching_and_courses" data-oo-domain="resources" }

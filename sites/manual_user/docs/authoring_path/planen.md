@@ -99,11 +99,11 @@ The choice when creating a course between learning path course and conventional 
 
 ### Course status {: #course_course_status}
 
-The state of a course in its lifecycle: Preparation, Review, Access for coach, Published, Finished, Trash, Deleted.
+The state of a course in its lifecycle: Preparation, Review, Access for coach, Published, Finished and Deleted.
 
 ??? note "Course status in detail"
 
-    The state of a course in its lifecycle: Preparation, Review, Access for coach, Published, Finished, Trash, Deleted. It decides who can enter the course.
+    The state of a course in its lifecycle: Preparation, Review, Access for coach, Published, Finished and Deleted. It decides who can enter the course. Deleted stands for two states: the restorable one after deleting and the final state.
 
     **German:** Kursstatus
 
@@ -145,8 +145,8 @@ With frentix: we show it in a training. For a training, contact your organisatio
 
 The first course is running. Now the things that did not matter at the start pay off: the terms of this station have parts and settings that control the course more precisely.
 
-- **Course:** [Publication](../learningresources/Using_additional_Course_Editor_Tools.md), [Course life cycle](../../manual_admin/administration/Life_cycles_-_Administration/index.md) (in the interface: **Automatic course lifecycle management**), [Course archive](../learningresources/Course_Archiving/index.md), [Info page](../learningresources/Info_page.md) and more. All settings are on the page [Learning resources](../learningresources/index.md).
-- **Course status:** [Trash](../learningresources/Access_configuration.md), [Access for coach](../learningresources/Access_configuration.md).
+- **Course:** [Publication](../learningresources/Using_additional_Course_Editor_Tools.md), [Course lifecycle](../../manual_admin/administration/Life_cycles_-_Administration/index.md) (in the interface: **Automatic course lifecycle management**), [Course archive](../learningresources/Course_Archiving/index.md), [Info page](../learningresources/General_Functions_Infopage/index.md) and more. All settings are on the page [Learning resources](../learningresources/index.md).
+- **Course status:** [Deleted](../learningresources/Access_configuration.md), [Access for coach](../learningresources/Access_configuration.md).
 
 ## Further information {: #further_information}
 
@@ -158,7 +158,7 @@ The first course is running. Now the things that did not matter at the start pay
 [Access configuration >](../learningresources/Access_configuration.md)<br>
 [How do I create my first OpenOlat course? >](../../manual_how-to/my_first_course/my_first_course.md)<br>
 [Course editor tools >](../learningresources/Using_additional_Course_Editor_Tools.md)<br>
-[Life cycles: Overview >](../../manual_admin/administration/Life_cycles_-_Administration/index.md)<br>
+[Lifecycles: Overview >](../../manual_admin/administration/Life_cycles_-_Administration/index.md)<br>
 [Course Administration: Archiving & Reporting >](../learningresources/Course_Archiving/index.md)<br>
 [General Functions: Info Page >](../learningresources/General_Functions_Infopage/index.md)
 

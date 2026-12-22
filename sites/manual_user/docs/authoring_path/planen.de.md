@@ -33,11 +33,11 @@ Sie legen den Kurs an und treffen die eine Entscheidung, die alles Weitere präg
 
 ### Kurs {: #course_course}
 
-Ein Kurs ist eine Lernressource, aber eine besondere: er ist die einzige, die Mitglieder, Rollen und Bewertungen führt.
+Ein Kurs ist eine Lernressource, aber eine besondere: Er ist die einzige, die Mitglieder, Rollen und Bewertungen führt.
 
 ??? note "Kurs im Detail"
 
-    Ein Kurs ist eine Lernressource, aber eine besondere: er ist die einzige, die Mitglieder, Rollen und Bewertungen führt. Alle anderen Lernressourcen haben davon nichts und werden in einen Kurs eingebunden, um vor Teilnehmende zu kommen. Der Kurs verbindet Inhalte, Aktivitäten und Bewertung zu einem strukturierten Ablauf.
+    Ein Kurs ist eine Lernressource, aber eine besondere: Er ist die einzige, die Mitglieder, Rollen und Bewertungen führt. Alle anderen Lernressourcen haben davon nichts und werden in einen Kurs eingebunden, um vor Teilnehmende zu kommen. Der Kurs verbindet Inhalte, Aktivitäten und Bewertung zu einem strukturierten Ablauf.
 
     **Englisch:** Course
 
@@ -73,7 +73,7 @@ Die Wahl beim Erstellen eines Kurses zwischen Lernpfadkurs und herkömmlichem Ku
 
     **Englisch:** Learning path course
 
-    **Wie Nutzende es nennen:** Sequenzieller Kurs, geführter Lernpfad, Schritt-für-Schritt-Kurs, Fortschrittsbasierter Kurs, strukturierter Kurs, geführter Lernprozess
+    **Wie Nutzende es nennen:** sequenzieller Kurs, geführter Lernpfad, Schritt-für-Schritt-Kurs, fortschrittsbasierter Kurs, strukturierter Kurs, geführter Lernprozess
 
     **Nicht verwechseln mit «[Herkömmlicher Kurs](../learningresources/Creating_Course.de.md)»:** Der Lernpfadkurs steuert über Lernpfad und Ausnahmen, der herkömmliche Kurs über Bedingungen.
 
@@ -85,7 +85,7 @@ Die Wahl beim Erstellen eines Kurses zwischen Lernpfadkurs und herkömmlichem Ku
 
     **Englisch:** Conventional course
 
-    **Wie Nutzende es nennen:** klassischer Kurs, alter Kurstyp, Standardkurs, Selbstgesteuerter Kurs, Selbstlernkurs
+    **Wie Nutzende es nennen:** klassischer Kurs, alter Kurstyp, Standardkurs, selbstgesteuerter Kurs, Selbstlernkurs
 
     **Nicht verwechseln mit «[Lernpfadkurs](../learningresources/Learning_path_course/index.de.md)»:** Der Lernpfadkurs steuert über Lernpfad und Ausnahmen, der herkömmliche Kurs über Bedingungen.
 
@@ -101,11 +101,11 @@ Die Wahl beim Erstellen eines Kurses zwischen Lernpfadkurs und herkömmlichem Ku
 
 ### Kursstatus {: #course_course_status}
 
-Der Zustand eines Kurses im Lebenszyklus: Vorbereitung, Review, Freigabe Betreuer:innen, Veröffentlicht, Beendet, Papierkorb, Gelöscht.
+Der Zustand eines Kurses im Lebenszyklus: Vorbereitung, Review, Freigabe Betreuer:innen, Veröffentlicht, Beendet und Gelöscht.
 
 ??? note "Kursstatus im Detail"
 
-    Der Zustand eines Kurses im Lebenszyklus: Vorbereitung, Review, Freigabe Betreuer:innen, Veröffentlicht, Beendet, Papierkorb, Gelöscht. Er entscheidet, wer den Kurs betreten kann.
+    Der Zustand eines Kurses im Lebenszyklus: Vorbereitung, Review, Freigabe Betreuer:innen, Veröffentlicht, Beendet und Gelöscht. Er entscheidet, wer den Kurs betreten kann. Gelöscht steht für zwei Zustände: den wiederherstellbaren nach dem Löschen und den Endzustand.
 
     **Englisch:** Course status
 
@@ -147,8 +147,8 @@ Mit frentix: In der Schulung zeigen wir es. Für eine Schulung wenden Sie sich a
 
 Der erste Kurs läuft. Jetzt lohnt sich, was am Anfang noch nicht wichtig war: Die Begriffe dieser Station haben Teile und Einstellungen, die den Kurs genauer steuern.
 
-- **Kurs:** [Veröffentlichung](../learningresources/Using_additional_Course_Editor_Tools.de.md), [Kurs-Lebenszyklus](../../manual_admin/administration/Life_cycles_-_Administration/index.de.md) (in der Oberfläche: **Automatische Verwaltung des Kurs-Lebenszyklus**), [Kursarchiv](../learningresources/Course_Archiving/index.de.md), [Infoseite](../learningresources/Info_page.de.md) und weitere. Alle Einstellungen stehen auf der Seite [Lernressourcen](../learningresources/index.de.md).
-- **Kursstatus:** [Papierkorb](../learningresources/Access_configuration.de.md), [Freigabe Betreuer:innen](../learningresources/Access_configuration.de.md).
+- **Kurs:** [Veröffentlichung](../learningresources/Using_additional_Course_Editor_Tools.de.md), [Kurs-Lebenszyklus](../../manual_admin/administration/Life_cycles_-_Administration/index.de.md) (in der Oberfläche: **Automatische Verwaltung des Kurs-Lebenszyklus**), [Kursarchiv](../learningresources/Course_Archiving/index.de.md), [Infoseite](../learningresources/General_Functions_Infopage/index.de.md) und weitere. Alle Einstellungen stehen auf der Seite [Lernressourcen](../learningresources/index.de.md).
+- **Kursstatus:** [Gelöscht](../learningresources/Access_configuration.de.md), [Freigabe Betreuer:innen](../learningresources/Access_configuration.de.md).
 
 ## Weiterführende Informationen {: #further_information}
 

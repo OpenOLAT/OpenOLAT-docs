@@ -73,7 +73,7 @@ What you build, and what learners work through.
 
     ---
 
-    The course with its course elements, its configuration and its lifecycle from preparation to the trash.
+    The course with its course elements, its configuration and its lifecycle from preparation to deletion.
 
 -   __[Learning resources](manual_user/learningresources/index.md)__
     {: data-oo-cluster="teaching_and_courses" data-oo-domain="resources" }

@@ -104,7 +104,7 @@ If you are looking for a menu item, the overview tells you in one sentence what 
 
 | Menu item | Purpose |
 |---|---|
-| [Delete](../Course_Delete.md) | Move the course to the trash. OpenOlat removes all user data in the process. If the course is in the trash, the menu item "Restore" appears in this place. |
+| [Delete](../Course_Delete.md) | Delete the course. It gets the status "Deleted", and OpenOlat removes all members except the owners. If the course has the status "Deleted", the menu item "Restore" appears in this place. |
 
 [To the top of the page ^](#course_administration)
 

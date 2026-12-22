@@ -30,7 +30,7 @@ If you are looking for a menu item, the overview tells you in one sentence what 
 | Menu item | Purpose |
 |---|---|
 | [Groups](../Automatic_Group_Lifecycle.md) | Inactivate, delete and permanently delete groups after a period without a visit. |
-| [Courses](../Automatic_Course_Lifecycle.md) | Finish courses after the course end, move them to the trash and delete them permanently. |
+| [Courses](../Automatic_Course_Lifecycle.md) | Finish, delete and permanently delete courses after the course end. |
 | [User](Account_Lifecycle.md) | Automatically deactivate and delete accounts after a period without a login and define the notifications for the account expiration, i.e. for accounts with an expiry date. |
 
 [To the top of the page ^](#lifecycles)

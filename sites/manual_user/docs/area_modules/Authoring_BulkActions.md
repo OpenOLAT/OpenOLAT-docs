@@ -127,7 +127,7 @@ You can find more about this topic on the page "[Set up info page](../learningre
 
 To edit the content of a learning resource, open its editor directly from the table. The entry in the menu under the 3 dots names the editor: for a course "Course editor", for a test "Test editor", for a form "Form editor" and for a video "Video editor". For all other learning resources, such as CP learning content, wiki, blog, podcast or glossary, the entry is called "Edit content".
 
-You only see the entry for learning resources that can be edited and that are neither in the status "Finished" nor in the trash.
+You only see the entry for learning resources that can be edited and that have neither the status "Finished" nor the status "Deleted".
 
 The pencil symbol in the column "Edit content" opens the same editor. You show this column yourself if needed, see [Configure columns](Authoring/index.md#configure_columns). The tooltip of the symbol names the editor.
 

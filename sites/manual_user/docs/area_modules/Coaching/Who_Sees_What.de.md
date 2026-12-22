@@ -10,7 +10,7 @@ Sie suchen im Hauptmenü den Eintrag "Coaching" und finden ihn nicht? OpenOlat z
 Der Eintrag "Coaching" erscheint, sobald mindestens einer dieser Punkte auf Sie zutrifft:
 
 * **Betreuung im Kurs**: Sie sind Betreuer:in in einem Kurs mit dem Status "Freigabe Betreuer:innen", "Veröffentlicht" oder "Beendet".
-* **Besitz einer Lernressource**: Sie sind Besitzer:in eines Kurses oder einer anderen Lernressource. Der Status spielt keine Rolle, ausgenommen sind nur Lernressourcen im Papierkorb.
+* **Besitz einer Lernressource**: Sie sind Besitzer:in eines Kurses oder einer anderen Lernressource. Das gilt für jeden Status ausser "Gelöscht".
 * **Organisationsrolle**: Sie sind Linienvorgesetzte:r oder Ausbildungsverantwortliche:r, und das Modul Organisationen ist eingeschaltet.
 * **Termine**: Sie sind bei einem Termin als Dozent:in eingetragen, und das Modul "Termine und Absenzen" ist eingeschaltet.
 * **Course Planner**: Sie sind in einer Durchführung Klassenlehrer:in, und das Modul Course Planner ist eingeschaltet.

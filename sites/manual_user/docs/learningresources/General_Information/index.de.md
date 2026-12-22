@@ -79,11 +79,11 @@ Mehr dazu finden Sie auf den Seiten [Zugangskonfiguration / Freigabe](../Access_
 
 ### 7. Kurs löschen {: #stage7}
 
-Einen Kurs, den Sie nicht mehr brauchen, löschen Sie über `Kurs > Administration > Löschen`. OpenOlat entfernt dabei die Personendaten aus dem Kurs, Zugriff haben danach nur noch die Besitzer:innen. Gelöschte Kurse haben den Status "Papierkorb" und stehen im Autorenbereich im Tab "Gelöscht". Dort stellen Sie einen Kurs bei Bedarf wieder her. In den übrigen Tabs blendet der Filter "Status" mit der Option "Papierkorb" sie ein oder aus.
+Einen Kurs, den Sie nicht mehr brauchen, löschen Sie über `Kurs > Administration > Löschen`. OpenOlat trägt dabei Betreuer:innen, Teilnehmer:innen und Personen auf der Warteliste aus. Zugriff haben danach nur noch die Besitzer:innen sowie Lernressourcenverwalter:innen und Administrator:innen. Gelöschte Kurse haben den Status "Gelöscht" und stehen im Autorenbereich im Tab "Gelöscht". Dort [stellen Sie einen Kurs bei Bedarf wieder her](../Course_Delete.de.md#restore). In den übrigen Tabs zeigt der Filter "Status" mit der Option "Gelöscht" die gelöschten Kurse an.
 
-![Option Papierkorb im aufgeklappten Filter Status, dazu der Tab Gelöscht](../assets/authoring_filter_status_trash_v1_de.png){ class="shadow lightbox" title="Tab Meine Kurse im Autorenbereich" }
+![Gelöschte Kurse finden: die Option Gelöscht im aufgeklappten Filter Status oder der Tab Gelöscht](../assets/authoring_filter_status_trash_v2_de.png){ class="shadow lightbox" title="Tab Meine Kurse im Autorenbereich · 2026.12.23" }
 
-Mehr dazu finden Sie auf den Seiten [Zugangskonfiguration / Freigabe](../Access_configuration.de.md) und [Autorenbereich - Übersicht](../../area_modules/Authoring/index.de.md#authoring-deleted).
+Mehr dazu finden Sie auf den Seiten [Löschen (eines Kurses/einer Lernressource)](../Course_Delete.de.md) und [Autorenbereich - Übersicht](../../area_modules/Authoring/index.de.md#authoring-deleted).
 
 ## Kurs planen {: #tip}
 

@@ -177,7 +177,7 @@ All user data is retained. In the menu item "Courses", the course is no longer i
 
 ![Courses menu item, tab "Finished" with one finished course: crossed-out icon in front of the title and the note "This course is finished"](assets/access_configuration_courses_finished_v1_en.png){ class="shadow lightbox" title="Courses, tab Finished" }
 
-In Authoring, OpenOlat shows the finished course crossed out and with its own icon.
+In Authoring, you recognise the finished course by the status "Finished" and by the crossed-out circle next to the course icon.
 
 If the course is to be reopened, select a different status in the "Status" menu of the course toolbar, for example "Published".
 

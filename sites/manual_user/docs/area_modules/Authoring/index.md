@@ -34,7 +34,7 @@ In the filter tab "Search form", you can search for specific learning resources.
 
 In the filter tab "Deleted", you have access to your deleted learning resources for which you are listed as the owner (co-author). The tab "Deleted" is therefore a kind of trash bin. Here you can restore your learning resources/courses. Only administrators or [learning resource managers](../../basic_concepts/Assign_Roles.md) can permanently delete learning resources/courses.
 
-This tab also lists the courses that the [course life cycle](../../../manual_admin/administration/Automatic_Course_Lifecycle.md) moved to the trash. The period for this step counts from the course end. If the step "Delete permanently" is also set up, the course life cycle deletes the courses permanently as soon as the period set for it after the deletion has expired. For courses moved by the course life cycle, the column "Deleted by" stays empty. You show the column via the cogwheel.
+This tab also lists the courses that the [course life cycle](../../../manual_admin/administration/Automatic_Course_Lifecycle.md) deleted. The period for this step counts from the course end. If the step "Delete permanently" is also set up, the course life cycle deletes the courses permanently as soon as the period set for it after the first deletion has expired. For courses deleted by the course life cycle, the column "Deleted by" stays empty. You show the column via the cogwheel.
 
 ### Create your own filter tabs [:octicons-tag-16:{ title="from Release 16.0 (OO-5482)" }](https://track.frentix.com/issue/OO-5482){:target="_blank"} {: #custom_filter_tabs}
 You can also completely recreate a frequently needed filter query in the line with the filter tabs "Favorites" to "Deleted".<br>By clicking on "Save filter" you can give your current filter combination a name of your own, which can then be called up again the same way.
@@ -71,7 +71,7 @@ If you need the same action often, for example the members of many courses one a
 
 * **Settings:** The cogwheel symbol opens the settings of the learning resource in the tab "Metadata".
 * **Members management:** The people symbol opens the members management of the learning resource.
-* **Edit content:** The pencil symbol opens the editor of the learning resource. The tooltip names it, for example "Course editor" or "Test editor". For learning resources that cannot be edited or that are finished or in the trash, the cell stays empty.
+* **Edit content:** The pencil symbol opens the editor of the learning resource. The tooltip names it, for example "Course editor" or "Test editor". For learning resources that cannot be edited or that are finished or deleted, the cell stays empty.
 
 The three columns are hidden by default. The column selection offers them to authors, learning resource managers and administrators.
 
@@ -83,7 +83,7 @@ You sort the table via the column titles or via the sort button at the top right
 
 **Example**: A click on the column title "Title of learning resource" sorts the table alphabetically by title, a second click in reverse alphabetical order.
 
-The "Status" column is always sorted in the following fixed order: Preparation, Review, Access for coach, Published, Finished, Trash.
+The "Status" column is always sorted in the following fixed order: Preparation, Review, Access for coach, Published, Finished, Deleted.
 
 In the menu of the sort button, the criteria "Most used", "Newest" and "Relevance" stand above the separator, the sortable columns below it. With the three criteria you bring the learning resources to the top that you are working with right now or in which you have just become a member. They are based on your own visits and memberships; every opening of the learning resource counts as a visit. Learning resources in which you are not a member, for example hits in the tab "Search form", therefore stand at the end with "Newest". What the three criteria mean in detail is described in [Finding courses: Sorting courses](../Courses.md#sort). As long as you do not choose another criterion, the table is sorted by title. [:octicons-tag-16:{ title="from Release 21.2 (OO-9943)" }](https://track.frentix.com/issue/OO-9943){:target="_blank"}
 

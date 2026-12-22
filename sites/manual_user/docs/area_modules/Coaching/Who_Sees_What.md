@@ -10,7 +10,7 @@ You are looking for the "Coaching" entry in the main menu and cannot find it? Op
 The "Coaching" entry appears as soon as at least one of these points applies to you:
 
 * **Coaching in a course**: You are a coach in a course with the status "Access for coach", "Published" or "Finished".
-* **Ownership of a learning resource**: You are the owner of a course or of another learning resource. The status does not matter; only learning resources in the trash are excluded.
+* **Ownership of a learning resource**: You are the owner of a course or of another learning resource. This applies to every status except "Deleted".
 * **Organisation role**: You are a line manager or an education manager, and the Organisations module is switched on.
 * **Events**: You are entered as a teacher for an event, and the module "Events and absences" is switched on.
 * **Course Planner**: You are a master coach in an implementation, and the Course Planner module is switched on.

@@ -49,7 +49,7 @@ In the **Members management**, additional owners of the learning resource can be
 
 **Export content** allows you to download the learning resource, e.g. as a backup file (ZIP file). This file can later be imported into OpenOlat again. In this way, learning resources can also be transferred to other OpenOlat instances.
 
-**Delete** marks the learning resource as "deleted". It then appears in the authoring area in the tab "Deleted" (trash function). As long as the learning resource is still in the trash, it can be restored or permanently deleted.
+**Delete** sets the learning resource to the status "Deleted". It then appears in the authoring area in the tab "Deleted" (trash function). From there it can be [restored](Course_Delete.md#restore). Administrators and learning resource managers can delete it permanently there.
 
 ### Editor entry [:octicons-tag-16:{ title="from Release 21.1 (OO-9780)" }](https://track.frentix.com/issue/OO-9780) {: #editor_entry}
 

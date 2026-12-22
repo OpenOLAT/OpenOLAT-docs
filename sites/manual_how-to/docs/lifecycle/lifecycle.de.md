@@ -37,7 +37,7 @@ Jeder Lebenszyklus hat einen eigenen Auslöser und eigene Schritte:
 | Lebenszyklus | Auslöser | Schritte |
 |---|---|---|
 | Gruppen-Lebenszyklus | Tage ohne Besuch durch Gruppenbetreuer:innen oder Gruppenteilnehmer:innen | Inaktivierung, Löschung, Unwiderrufliche Löschung |
-| Kurs-Lebenszyklus | Kursende, also das Enddatum des Durchführungszeitraums | Status "Beendet", Status "Papierkorb", "Endgültig löschen" |
+| Kurs-Lebenszyklus | Kursende, also das Enddatum des Durchführungszeitraums | Status "Beendet", Status "Gelöscht", "Endgültig löschen" |
 | Automatischer Kontolebenszyklus | letzte Anmeldung | Deaktivierung, Löschung |
 | Durchführungs-Lebenszyklus | Durchführungszeitraum oder Statuswechsel | Statuswechsel, zum Beispiel auf "Bestätigt" oder "Beendet". Gelöscht wird nichts. |
 
@@ -108,23 +108,22 @@ Klicken Sie unter `Gruppen > Tab "Gruppenverwaltung"` auf die grossen Pfeile mit
 
 ### Kurs-Lebenszyklus {: #course_lifecycle}
 
-Den Kurs-Lebenszyklus können alle Personen nutzen, die Zugriff auf den Autorenbereich haben.
+Die Fristen legen Systemadministrator:innen in der System-Administration unter `Administration > Lebenszyklen > Kurse` fest:
 
-Grundlage sind die Voreinstellungen in der System-Administration unter `Administration > Lebenszyklen > Kurse`:
-
-![Die drei Schritte Beendet, Löschen (Papierkorb) und Endgültig löschen mit Frist und Einheit, darunter die erzwungene Benachrichtigung der Besitzer:innen](assets/lifecycle_kurs_admin_v1_de.png){ class="shadow lightbox" title="Seite Kurse in der System-Administration" }
+![Die drei Schritte Beendet, Löschen und Endgültig löschen mit Frist festlegen, darunter die Benachrichtigung der Besitzer:innen erzwingen](assets/lifecycle_course_admin_v2_de.png){ class="shadow lightbox" title="Seite Kurse unter Administration > Lebenszyklen · 2026.12.23" }
 
 <br>
 
-* Kurse mit dem Status "Papierkorb" werden im Reiter "Gelöscht" des Autorenbereichs gesammelt.
-* Sobald Sie einen Kurs ausgewählt und die Checkbox am Beginn der Zeile markiert haben, erscheinen über der Liste weitere Buttons. Sie können hier einen Kurs wiederherstellen. Endgültig löschen können ihn Administrator:innen und Lernressourcenverwalter:innen.
-* Auch durch Klick auf die 3 Punkte am Ende einer Zeile gelangen Sie zu den Optionen für das Wiederherstellen oder dauerhafte Löschen.
+* Kurse mit dem Status "Gelöscht" stehen im gleichnamigen Tab des Autorenbereichs: `Autorenbereich > Tab "Gelöscht"`
+* Markieren Sie die Checkbox am Beginn der Zeile, erscheinen über der Liste die Buttons "Wiederherstellen" und "Dauerhaft löschen". Dauerhaft löschen können nur Administrator:innen und Lernressourcenverwalter:innen.
+* Dieselben Aktionen stehen im 3-Punkte-Menü am Ende der Zeile, "Dauerhaft löschen" nur für Administrator:innen und Lernressourcenverwalter:innen.
+* Hat der Kurs-Lebenszyklus den Kurs gelöscht, passen Sie nach dem Wiederherstellen das [Enddatum des Kurses](../../manual_user/learningresources/Course_Settings_Execution.de.md#execution_period) an. Sonst löscht der nächste Lauf ihn erneut.
+
+![Gelöschte Kurse am Status erkennen und über die Buttons oder das 3-Punkte-Menü wiederherstellen oder dauerhaft löschen](assets/lifecycle_course_authoring_v2_de.png){ class="shadow lightbox" title="Tab Gelöscht im Autorenbereich, Ansicht für Administrator:innen · 2026.12.23" }
 
 !!! warning "Achtung"
 
-    "Wiederherstellen" holt den Kurs mit seinem Inhalt zurück, mit dem Status "Beendet". Schon beim Verschieben in den Papierkorb entfernt OpenOlat die Mitglieder ausser den Besitzer:innen, die Verknüpfungen mit Gruppen und mit Elementen im Course Planner, die Katalogeinträge, das "Angebot für Gäste" und die Angebote "Ohne Buchung". Diese kommen nicht zurück. Was genau entfällt, steht unter [Was beim Löschen entfernt wird](../../manual_user/learningresources/Course_Delete.de.md#removed_on_delete).
-
-![Reiter Gelöscht mit Kursen im Status Papierkorb, die Buttons Wiederherstellen und Dauerhaft löschen sowie dieselben Aktionen im Menü mit den drei Punkten](assets/lifecycle_kurs_autorenbereich_v1_de.png){ class="shadow lightbox" title="Reiter Gelöscht im Autorenbereich" }
+    "Wiederherstellen" holt den Kurs mit seinem Inhalt zurück, mit dem Status "Beendet". Schon beim Löschen entfernt OpenOlat die Mitglieder ausser den Besitzer:innen, die Verknüpfungen mit Gruppen und mit Elementen im Course Planner, die Katalogeinträge, das "Angebot für Gäste" und die Angebote "Ohne Buchung". Diese kommen nicht zurück. Was genau entfällt, steht unter [Was beim Löschen entfernt wird](../../manual_user/learningresources/Course_Delete.de.md#removed_on_delete).
 
 Wie Systemadministrator:innen die Fristen konfigurieren, die Auswirkungen im Bestätigungsdialog prüfen und den laufenden Prozess verfolgen, beschreibt das Administrationshandbuch unter [Automatischer Kurs-Lebenszyklus](../../manual_admin/administration/Automatic_Course_Lifecycle.de.md).
 

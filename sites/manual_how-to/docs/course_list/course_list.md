@@ -32,7 +32,7 @@ The main navigation shows you the Authoring area if you have the role Author. Le
 * With the search field you find learning resources whose title or reference contains the entered text. If you enter several words, OpenOlat searches for exactly this sequence of words.
 * Start the search by clicking on the magnifying glass icon or by pressing the Enter key.
 
-Courses in the trash are listed in the "Deleted" tab.
+Deleted courses are listed in the "Deleted" tab.
 
 ![Tabs Favourites, My courses, My entries, Search form and Deleted as well as the search field below highlighted](assets/course_list_tabs_v1_de.png){ class="shadow lightbox" title="Search form tab in Authoring" }
 

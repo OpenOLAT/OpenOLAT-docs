@@ -159,9 +159,9 @@ Only administrators and learning resource managers can delete them permanently. 
 
 !!! warning "Attention"
 
-    "Restore" brings back the learning resource with its content. Already when the resource is moved to the trash, OpenOlat removes the members other than the owners, the links to groups and to elements in the Course Planner, the catalog entries, the "Offer for guests" and the offers "Without booking". These do not come back. The details are listed under [What deleting removes](../../manual_user/learningresources/Course_Delete.md#removed_on_delete).
+    "Restore" brings back the learning resource with its content. Already when the resource is deleted, OpenOlat removes the members other than the owners, the links to groups and to elements in the Course Planner, the catalog entries, the "Offer for guests" and the offers "Without booking". These do not come back. The details are listed under [What deleting removes](../../manual_user/learningresources/Course_Delete.md#removed_on_delete).
 
-![Delete permanently button for a selected course](assets/course_deleted_v1_en.png){ class="shadow lightbox" title="Deleted tab in the authoring area" }
+![Select a deleted course and remove it for good with the button Delete permanently](assets/reduce_storage_consumption_course_deleted_v1_en.png){ class="shadow lightbox" title="Tab Deleted in the authoring area, view for administrators · 2026.12.23" }
 
 <br>
 

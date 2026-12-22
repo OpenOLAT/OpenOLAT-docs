@@ -19,7 +19,7 @@ Der Tab "Info" ist in vier Teile gegliedert, in dieser Reihenfolge: "Information
 
 Wird die Lernressource von einem externen System verwaltet, pflegt dieses System die Angaben, und einzelne Felder sind gesperrt. Je nach Umfang der Verwaltung fehlen auch die Felder für Titelbild und Teaser-Film, und der Button "Speichern" erscheint nicht. Änderungen laufen dann über die Stelle, die das verwaltende System betreut.
 
-Liegt die Lernressource im Papierkorb, zeigt der Tab alle Angaben nur zum Lesen und ohne Button "Speichern". Nach dem [Wiederherstellen](../learningresources/Course_Delete.de.md) lassen sie sich wieder bearbeiten.
+Hat die Lernressource den Status "Gelöscht", zeigt der Tab alle Angaben nur zum Lesen und ohne Button "Speichern". Nach dem [Wiederherstellen](../learningresources/Course_Delete.de.md#restore) lassen sie sich wieder bearbeiten.
 
 ### Informationen {: #information}
 

@@ -64,7 +64,7 @@ Menüpunkt | Wozu
 
 Menüpunkt | Wozu
 ---------|----------
-[Löschen](../Course_Delete.de.md) | Das Formular in den Papierkorb des Autorenbereichs verschieben. Öffnen Sie ein Formular aus dem Papierkorb, steht an dieser Stelle der Menüpunkt "Wiederherstellen".
+[Löschen](../Course_Delete.de.md) | Das Formular löschen. Es steht danach im Autorenbereich im Tab "Gelöscht". Öffnen Sie ein Formular aus diesem Tab, steht an dieser Stelle der Menüpunkt "Wiederherstellen".
 
 ## Seiten zur Formular-Lernressource {: #pages}
 

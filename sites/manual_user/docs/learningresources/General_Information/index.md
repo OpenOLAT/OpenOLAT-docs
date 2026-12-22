@@ -79,11 +79,11 @@ For more information, see the pages [Access configuration](../Access_configurati
 
 ### 7. Delete course {: #stage7}
 
-If you no longer need a course, delete it via `Course > Administration > Delete`. OpenOlat removes the personal data from the course, and afterwards only the owners have access. Deleted courses have the status "Trash" and are in the "Deleted" tab of the authoring area. There you restore a course if necessary. In the other tabs, the "Status" filter with the option "Trash" shows or hides them.
+If you no longer need a course, delete it via `Course > Administration > Delete`. OpenOlat removes the coaches, participants and persons on the waiting list. Afterwards, only the owners as well as learning resource managers and administrators have access. Deleted courses have the status "Deleted" and are in the "Deleted" tab of the authoring area. There [you restore a course if necessary](../Course_Delete.md#restore). In the other tabs, the "Status" filter with the option "Deleted" shows the deleted courses.
 
-![Option Trash in the opened Status filter, together with the Deleted tab](../assets/authoring_filter_status_trash_v1_en.png){ class="shadow lightbox" title="My courses tab in the authoring area" }
+![Find deleted courses: the option Deleted in the opened Status filter or the tab Deleted](../assets/authoring_filter_status_trash_v2_en.png){ class="shadow lightbox" title="Tab My courses in the authoring area · 2026.12.23" }
 
-For more information, see the pages [Access configuration](../Access_configuration.md) and [Authoring - Overview](../../area_modules/Authoring/index.md#authoring-deleted).
+For more information, see the pages [Delete (a course or learning resource)](../Course_Delete.md) and [Authoring - Overview](../../area_modules/Authoring/index.md#authoring-deleted).
 
 ## Plan the course {: #tip}
 

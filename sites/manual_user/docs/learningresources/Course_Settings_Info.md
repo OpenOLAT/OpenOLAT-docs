@@ -21,7 +21,7 @@ The "Info" tab is divided into four parts, in this order: "Information" with cov
 
 If the learning resource is managed by an external system, this system maintains the details, and individual fields are locked. Depending on the scope of the management, the fields for cover image and teaser movie are also missing, and the "Save" button does not appear. Changes then go through the people responsible for the managing system.
 
-If the learning resource is in the trash, the tab shows all details read-only and without the "Save" button. After [restoring](../learningresources/Course_Delete.md) the learning resource, the details can be edited again.
+If the learning resource has the status "Deleted", the tab shows all details read-only and without the "Save" button. After [restoring](../learningresources/Course_Delete.md#restore) the learning resource, the details can be edited again.
 
 ### Information {: #information}
 

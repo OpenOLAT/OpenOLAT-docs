@@ -36,7 +36,7 @@ Each life cycle has its own trigger and its own steps:
 | Life cycle | Trigger | Steps |
 |---|---|---|
 | Group life cycle | Days without a visit by group coaches or group participants | Inactivation, Deletion, Permanent deletion |
-| Course life cycle | Course end, i.e. the end date of the execution period | Status "Finished", status "Trash", "Delete permanently" |
+| Course life cycle | Course end, i.e. the end date of the execution period | Status "Finished", status "Deleted", "Delete permanently" |
 | Automatic user lifecycle | Last login | Deactivation, Deletion |
 | Implementation life cycle | Execution period or status change | Status change, for example to "Confirmed" or "Finished". Nothing is deleted. |
 
@@ -107,23 +107,22 @@ Under `Groups > Tab "Group management"`, click on the big arrows with the descri
 
 ### Course life cycle {: #course_lifecycle}
 
-Anyone who has access to the authoring area can use the course life cycle.
+System administrators define the periods in the system administration under `Administration > Lifecycles > Courses`:
 
-The basis is the default settings in the system administration under `Administration > Lifecycles > Courses`:
-
-![The three steps Finished, Delete (Trash) and Delete permanently with period and unit, below them the enforced notification of the owners](assets/lifecycle_course_admin_v1_en.png){ class="shadow lightbox" title="Page Courses in the system administration" }
+![Define the three steps Finished, Delete and Delete permanently with their periods, below them enforce the notification of the owners](assets/lifecycle_course_admin_v2_en.png){ class="shadow lightbox" title="Page Courses under Administration > Lifecycles · 2026.12.23" }
 
 <br>
 
-* Courses with the status "Trash" are collected in the "Deleted" tab of the authoring area.
-* As soon as you have selected a course and marked the checkbox at the beginning of the line, further buttons appear above the list. Here you can restore a course. Administrators and learning resource managers can delete it permanently.
-* Also by clicking on the 3 dots at the end of a line you will get to the options for restoring or permanently deleting.
+* Courses with the status "Deleted" are in the tab of the same name in the authoring area: `Authoring > Tab "Deleted"`
+* When you select the checkbox at the beginning of the line, the buttons "Restore" and "Delete permanently" appear above the list. Only administrators and learning resource managers can delete permanently.
+* The same actions are in the 3-dot menu at the end of the line, "Delete permanently" only for administrators and learning resource managers.
+* If the course life cycle deleted the course, adjust the [end date of the course](../../manual_user/learningresources/Course_Settings_Execution.md#execution_period) after restoring it. Otherwise the next run deletes it again.
+
+![Recognize deleted courses by their status and restore or permanently delete them with the buttons or the 3-dot menu](assets/lifecycle_course_authoring_v2_en.png){ class="shadow lightbox" title="Tab Deleted in the authoring area, view for administrators · 2026.12.23" }
 
 !!! warning "Attention"
 
-    "Restore" brings back the course with its content, with the status "Finished". Already when the course is moved to the trash, OpenOlat removes the members other than the owners, the links to groups and to elements in the Course Planner, the catalog entries, the "Offer for guests" and the offers "Without booking". These do not come back. The details are listed under [What deleting removes](../../manual_user/learningresources/Course_Delete.md#removed_on_delete).
-
-![Tab Deleted with courses in the status Trash, the buttons Restore and Delete permanently and the same actions in the menu with the three dots](assets/lifecycle_course_authoring_v1_en.png){ class="shadow lightbox" title="Tab Deleted in the authoring area" }
+    "Restore" brings back the course with its content, with the status "Finished". Already when the course is deleted, OpenOlat removes the members other than the owners, the links to groups and to elements in the Course Planner, the catalog entries, the "Offer for guests" and the offers "Without booking". These do not come back. The details are listed under [What deleting removes](../../manual_user/learningresources/Course_Delete.md#removed_on_delete).
 
 How system administrators configure the periods, check the impacts in the confirmation dialog and follow the running process is described in the administration manual under [Automatic Course Life Cycle](../../manual_admin/administration/Automatic_Course_Lifecycle.md).
 

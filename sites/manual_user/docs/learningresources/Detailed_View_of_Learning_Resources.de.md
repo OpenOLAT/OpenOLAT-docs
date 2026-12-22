@@ -49,7 +49,7 @@ In der **Mitgliederverwaltung** können weitere Besitzer:innen der Lernressource
 
 **Inhalt exportieren** ermöglicht einen Download der Lernressource, z.B. als Backup-Datei (ZIP-Datei). Diese Datei kann später wieder in OpenOlat importiert werden. Auf diese Weise können Lernressourcen auch in andere OpenOlat-Instanzen übertragen werden.
 
-**Löschen** führt dazu, dass die Lernressource als "gelöscht" markiert wird. Sie erscheint dann im Autorenbereich im Tab "Gelöscht" (Papierkorb-Funktion). Solange sich die Lernressource noch im Papierkorb befindet, kann sie wiederhergestellt oder auch dauerhaft gelöscht werden.
+**Löschen** setzt die Lernressource auf den Status "Gelöscht". Sie steht dann im Autorenbereich im Tab "Gelöscht" (Papierkorb-Funktion). Von dort lässt sie sich [wiederherstellen](Course_Delete.de.md#restore). Dauerhaft löschen können sie dort Administrator:innen und Lernressourcenverwalter:innen.
 
 ### Eintrag zum Editor [:octicons-tag-16:{ title="ab Release 21.1 (OO-9780)" }](https://track.frentix.com/issue/OO-9780) {: #editor_entry}
 

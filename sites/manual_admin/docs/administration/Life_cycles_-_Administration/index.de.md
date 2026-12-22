@@ -30,7 +30,7 @@ Suchen Sie einen Menüpunkt, sagt Ihnen die Übersicht in einem Satz, wozu er di
 | Menüpunkt | Wozu |
 |---|---|
 | [Gruppen](../Automatic_Group_Lifecycle.de.md) | Gruppen nach einer Zeit ohne Besuch inaktivieren, löschen und unwiderruflich löschen. |
-| [Kurse](../Automatic_Course_Lifecycle.de.md) | Kurse nach dem Kursende beenden, in den Papierkorb verschieben und endgültig löschen. |
+| [Kurse](../Automatic_Course_Lifecycle.de.md) | Kurse nach dem Kursende beenden, löschen und endgültig löschen. |
 | [Konto](Account_Lifecycle.de.md) | Konten nach einer Zeit ohne Anmeldung automatisch deaktivieren und löschen und die Benachrichtigungen zum Kontoablauf festlegen, also für Konten mit einem Ablaufdatum. |
 
 [Zum Seitenanfang ^](#lifecycles)

@@ -127,7 +127,7 @@ Mehr dazu finden Sie auf der Seite "[Infoseite einrichten](../learningresources/
 
 Um den Inhalt einer Lernressource zu bearbeiten, öffnen Sie ihren Editor direkt aus der Tabelle. Der Eintrag im Menü unter den 3 Punkten nennt den Editor beim Namen: bei einem Kurs "Kurseditor", bei einem Test "Testeditor", bei einem Formular "Formulareditor" und bei einem Video "Videoeditor". Bei allen übrigen Lernressourcen, etwa CP-Lerninhalt, Wiki, Blog, Podcast oder Glossar, heisst der Eintrag "Inhalt editieren".
 
-Den Eintrag sehen Sie nur bei Lernressourcen, die sich bearbeiten lassen und die weder im Status "Beendet" noch im Papierkorb sind.
+Den Eintrag sehen Sie nur bei Lernressourcen, die sich bearbeiten lassen und die weder den Status "Beendet" noch den Status "Gelöscht" haben.
 
 Denselben Editor öffnet das Stiftsymbol in der Spalte "Inhalt editieren". Diese Spalte blenden Sie bei Bedarf selbst ein, siehe [Spalten konfigurieren](Authoring/index.de.md#configure_columns). Der Tooltip des Symbols nennt den Editor beim Namen.
 

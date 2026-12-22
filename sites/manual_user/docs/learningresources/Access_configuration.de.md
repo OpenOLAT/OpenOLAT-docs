@@ -177,7 +177,7 @@ Alle Benutzerdaten bleiben bestehen. Im Menüpunkt "Kurse" steht der Kurs nicht 
 
 ![Menüpunkt Kurse, Tab "Beendet" mit einem beendeten Kurs: durchgestrichenes Symbol vor dem Titel und Hinweis "Dieser Kurs wurde beendet"](assets/access_configuration_courses_finished_v1_de.png){ class="shadow lightbox" title="Kurse, Tab Beendet" }
 
-Im Autorenbereich zeigt OpenOlat den beendeten Kurs durchgestrichen und mit eigenem Symbol.
+Im Autorenbereich erkennen Sie den beendeten Kurs am Status "Beendet" und am durchgestrichenen Kreis neben dem Kurssymbol.
 
 Falls der Kurs wieder geöffnet werden soll, wählen Sie im Kurs im Menü "Status" der Toolbar einen anderen Status, zum Beispiel "Veröffentlicht".
 

@@ -64,7 +64,7 @@ Menu item | Purpose
 
 Menu item | Purpose
 ---------|----------
-[Delete](../Course_Delete.md) | Move the form to the recycle bin of the authoring area. If you open a form from the recycle bin, the menu item "Restore" appears in this place.
+[Delete](../Course_Delete.md) | Delete the form. It is then in the authoring area in the tab "Deleted". If you open a form from this tab, the menu item "Restore" appears in this place.
 
 ## Pages on the form learning resource {: #pages}
 
