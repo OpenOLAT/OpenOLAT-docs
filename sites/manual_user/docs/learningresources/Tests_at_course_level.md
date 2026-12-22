@@ -40,11 +40,11 @@ Whether and in which form the participants see their test results is defined in 
 
 !!! warning "Attention"
 
-    As soon as a test or self-test is included in a course, it can only be changed to a very limited extent. Therefore, include a test in a course only once it is completely finished.
+    As soon as someone has started a test or self-test as a participant, it can only be edited to a limited extent. Therefore, finish a test completely before participants can start it.
 
 What follows once participants have worked on a test is described on the page [Evaluate and manage tests](Course_Element_Test/Test_Results.md):
 
-* [Changes to tests and self-tests](Course_Element_Test/Test_Results.md#changes): why an included test can hardly be changed any more and how you replace it with "Replace".
+* [Changes to tests and self-tests](Course_Element_Test/Test_Results.md#changes): why a test that has already been started can only be edited to a limited extent and how you replace it with "Replace".
 * [View and assess tests](Course_Element_Test/Test_Results.md#assess): assess test runs in the assessment tool, in the course element and in the coaching.
 * [Test history](Course_Element_Test/Test_Results.md#history): previous results and test statistics after a test learning resource was replaced.
 * [Archiving test results](Course_Element_Test/Test_Results.md#archive): back up test results via the course archiving or the test statistics.

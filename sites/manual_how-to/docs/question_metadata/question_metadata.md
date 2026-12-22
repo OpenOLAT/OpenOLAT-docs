@@ -23,9 +23,9 @@
 Anyone who collects many questions in the question bank later wants to use exactly the right ones: the questions of one subject for a practice, the questions of one level for a test. The metadata connect the question with this selection. The search filters of the question bank find questions by these entries, and the course element "Practice" uses them to put together its practice series automatically. Whoever maintains the metadata carefully thereby determines which questions a practice draws and which questions a filter finds.
 
 
-## These entries control the selection {: #relevant_metadata}
+## Which metadata control search and practice {: #relevant_metadata}
 
-Five entries from the "General" section of the metadata affect the selection. Each place shows the word that the user interface uses there:
+Five entries from the "General" section of the metadata determine which questions you find with the search filter in the question bank and which ones the course element "Practice" selects. The table shows what they are called in the three places:
 
 | Metadata of the question | Search filter in the question bank | Criterion in the course element "Practice" |
 |---|---|---|
@@ -35,7 +35,7 @@ Five entries from the "General" section of the metadata affect the selection. Ea
 | "Language" | "Language" | "Language" |
 | "Test type" | "Test type" | "Test type" |
 
-The criterion "Level" in the course element "Practice" means the level that you assign to the question in its metadata, for example a difficulty level. It has nothing to do with the levels of the flashcard box, which show the learning status of the participants in the practice.
+The criterion "Level" in the course element "Practice" means the level that you assign to the question in its metadata, for example a difficulty level.
 
 The fields "Subject" and "Level" only appear if system administrators have switched them on for the question bank. Which subjects and levels are available is set by the question bank managers, see [Question Bank: Administration](../../manual_user/area_modules/Question_Bank_Administration.md).
 

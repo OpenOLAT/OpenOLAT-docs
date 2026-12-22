@@ -61,7 +61,7 @@ Jedes Feld und jede Gruppe trägt das Kontrollkästchen "Ändern". Erst wenn Sie
 * "Autor:innen / Durchführung mit", "Hauptsprache" und "Zeitaufwand": Textfelder für alle Arten von Lernressourcen. Der Eintrag ersetzt den bisherigen Wert bei allen ausgewählten Lernressourcen.
 * "Auf Infoseite anzeigen": "Termine", "Lernen Sie Ihre Dozent:innen kennen", "Zertifikat" und "Kreditpunkte".
 * "Als Dozent:innen angezeigte Mitglieder": "Dozierende der Termine", "Betreuer:innen" und "Kursbesitzer:innen".
-* "Freigabe OER-Kataloge und Suchmaschinen": "Ein" oder "Aus" für alle ausgewählten Lernressourcen. Das Feld erscheint nur, wenn das Modul OAI-PMH eingeschaltet ist.
+* "Freigabe OER-Kataloge und Suchmaschinen": "Ein" oder "Aus" für alle ausgewählten Lernressourcen. Das Feld erscheint nur, wenn im Modul "SEO / OAI-PMH-Metadaten" die OAI-PMH-Schnittstelle eingeschaltet ist.
 
 Bei den Einstellungen unter "Auf Infoseite anzeigen" und "Als Dozent:innen angezeigte Mitglieder" wählen Sie je Einstellung "Keine Änderung", "Ein" oder "Aus". "Keine Änderung" ist vorgewählt und lässt die Einstellung in jedem Kurs, wie sie ist. Setzen Sie "Lernen Sie Ihre Dozent:innen kennen" auf "Ein", verlangt der Assistent unter "Als Dozent:innen angezeigte Mitglieder" mindestens eine Rolle auf "Ein". Die Rollen ändert OpenOlat nur in Kursen, in denen "Lernen Sie Ihre Dozent:innen kennen" eingeschaltet ist oder mit diesem Durchgang eingeschaltet wird.
 

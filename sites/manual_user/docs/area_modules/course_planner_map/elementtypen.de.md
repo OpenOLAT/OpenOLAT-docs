@@ -11,7 +11,7 @@ Bevor das erste Bildungsprodukt entsteht, legen Systemadministrator:innen in der
 
 ## Vorbedingungen
 
-Course Planner muss aktiviert sein. Für das Feature Absenzenmanagement muss das Modul Absenzenverwaltung aktiv sein.
+Course Planner muss aktiviert sein. Für das Feature Absenzenmanagement muss das Modul "Termine und Absenzen" aktiv sein.
 
 ## Wo finde ich die Einstellung
 

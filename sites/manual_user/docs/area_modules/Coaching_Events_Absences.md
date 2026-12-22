@@ -4,7 +4,7 @@
 
 !!! info "Prerequisites"
 
-    You see the "Events / Absences" button if system administrators have activated the [Module Events / Absences](../../manual_admin/administration/Modules_Events_and_Absences.md) and you have one of these roles:
+    You see the "Events / Absences" button if system administrators have activated the [Module Events and absences](../../manual_admin/administration/Modules_Events_and_Absences.md) and you have one of these roles:
 
     * You are entered as a teacher for at least one event.
     * You are a master coach in an implementation, and the Course Planner module is switched on.
@@ -157,7 +157,7 @@ With the link "Search by participants" you return to the person search. In the s
 
 **Mentioned on this page**<br>
 [Coaching - Who sees what? >](Coaching/Who_Sees_What.md)<br>
-[Module Events / Absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
+[Module Events and absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
 [Course Settings - Tab Execution >](../learningresources/Course_Settings_Execution.md)<br>
 [Coaching - People >](Coaching_People/index.md)<br>
 [Course Planner: Overview >](../../manual_user/area_modules/Course_Planner/index.md)<br>

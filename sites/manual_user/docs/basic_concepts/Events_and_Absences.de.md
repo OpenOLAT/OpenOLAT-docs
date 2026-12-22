@@ -93,7 +93,7 @@ In den Terminlisten steht der Status in der Spalte "Status".
 
     In OpenOlat werden prinzipiell Absenzen (Abwesenheiten) erfasst, nicht Anwesenheiten.
 
-    Welche der folgenden Möglichkeiten zur Verfügung stehen, legen Systemadministrator:innen in der System-Administration fest: `Administration > Module > Termine und Absenzen`, Tab "Konfiguration". Mehr dazu im [Modul Termine / Absenzen](../../manual_admin/administration/Modules_Events_and_Absences.de.md). Sollte eine der beschriebenen Möglichkeiten bei Ihnen nicht zur Verfügung stehen, wenden Sie sich bitte an Ihre Systemadministrator:innen.
+    Welche der folgenden Möglichkeiten zur Verfügung stehen, legen Systemadministrator:innen in der System-Administration fest: `Administration > Module > Termine und Absenzen`, Tab "Konfiguration". Mehr dazu im [Modul Termine und Absenzen](../../manual_admin/administration/Modules_Events_and_Absences.de.md). Sollte eine der beschriebenen Möglichkeiten bei Ihnen nicht zur Verfügung stehen, wenden Sie sich bitte an Ihre Systemadministrator:innen.
 
 
 ### Absenzen [:octicons-tag-16:{ title="ab Release 12.0 (OO-2637)" }](https://track.frentix.com/issue/OO-2637) {: #absences_categories}
@@ -200,7 +200,7 @@ Je nach Aufgabe und Rolle finden Sie die Absenzenverwaltung an sieben Stellen:
 [Kursbaustein "Microsoft Teams" >](../learningresources/Course_Element_Microsoft_Teams.de.md)<br>
 [Kurseinstellungen - Tab Durchführung >](../learningresources/Course_Settings_Execution.de.md)<br>
 [Persönliche Werkzeuge: Absenzen >](../personal_menu/Absences.de.md)<br>
-[Modul Termine / Absenzen >](../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
+[Modul Termine und Absenzen >](../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
 [Toolbar: Termine >](../learningresources/Toolbar_Events.de.md)<br>
 [Coaching - Widgets >](../area_modules/Coaching/Widgets.de.md)<br>
 [Course Planner: Dashboard >](../area_modules/Course_Planner_Dashboard.de.md)<br>

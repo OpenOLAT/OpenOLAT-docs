@@ -195,7 +195,6 @@ The **assessment tool** can be used to assess various **assessable course elemen
 * Assessment
 * Portfolio task
 * Course element "Structure", as well as the entire course
-* Course element "Participant folder"
 * Integrated external components such as SCORM
 * Task and group task
 * Tests

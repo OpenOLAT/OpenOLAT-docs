@@ -17,7 +17,7 @@ Hier sehen Sie, wie weit die Person in ihren Kursen ist. Je nach den Rechten Ihr
 
 Hier sehen Sie, wann die Person an einem Kurs ist. Die erste Liste nennt je Kurs die geplanten und die besuchten Einheiten (Spalten "Einheiten" und "Anwesend") sowie die Absenzen. Klicken Sie auf einen Kurs, sehen Sie die einzelnen Termine mit "Datum", "Von", "Bis", "Termin" und "Dozenten". Das ist die einzige Stelle der Detailansicht, die Datum und Uhrzeit eines Termins nennt.
 
-Voraussetzung sind das eingeschaltete [Modul Termine / Absenzen](../../../manual_admin/administration/Modules_Events_and_Absences.de.md) und das Recht "Termine und Absenzen anzeigen". Als Linienvorgesetzte:r oder Ausbildungsverantwortliche:r sehen Sie zudem nur Kurse, die einer Organisationseinheit zugewiesen sind, in der Sie diese Rolle tragen. Das Recht allein genügt also nicht. Das ist die häufigste Ursache für eine leere Liste, obwohl das Recht gesetzt ist.
+Voraussetzung sind das eingeschaltete [Modul Termine und Absenzen](../../../manual_admin/administration/Modules_Events_and_Absences.de.md) und das Recht "Termine und Absenzen anzeigen". Als Linienvorgesetzte:r oder Ausbildungsverantwortliche:r sehen Sie zudem nur Kurse, die einer Organisationseinheit zugewiesen sind, in der Sie diese Rolle tragen. Das Recht allein genügt also nicht. Das ist die häufigste Ursache für eine leere Liste, obwohl das Recht gesetzt ist.
 
 ![Einzelne Termine eines Kurses mit Datum, Von und Bis, nach dem Klick auf den Kurs.](../assets/coaching_people_lectures_detail_v1_de.png){ class="shadow lightbox" title="Tab Termine & Abwesenheiten einer Person" }
 
@@ -120,7 +120,7 @@ Hier sehen Sie, wann das Konto der Person angelegt wurde und wann sie sich zulet
 [Rollen und Rechte: Rollen zuweisen >](../../basic_concepts/Assign_Roles.de.md)<br>
 [Coaching - Personen: Linienvorgesetzte und Ausbildungsverantwortliche >](Line_Managers.de.md)<br>
 [Coaching - Ausstehende Mitgliedschaften >](../Coaching_Pending_Memberships.de.md)<br>
-[Modul Termine / Absenzen >](../../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
+[Modul Termine und Absenzen >](../../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
 [Kurseinstellungen - Tab Durchführung >](../../learningresources/Course_Settings_Execution.de.md)<br>
 [Termine und Absenzen >](../../learningresources/Events_and_absences.de.md)<br>
 [Persönliche Erfolge/Leistungen: Kreditpunkte >](../../personal_menu/Credit_Points.de.md)<br>

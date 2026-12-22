@@ -7,31 +7,31 @@ Teilnehmende haben einen Test bearbeitet, und nun geht es um Korrektur, Bewertun
 
 !!! warning "Achtung"
 
-    Sobald ein Test oder Selbsttest in einen Kurs eingebunden ist, lässt er sich unter "Lernressource bearbeiten" nur noch sehr eingeschränkt ändern. Binden Sie einen Test deshalb möglichst erst in einen Kurs ein, wenn er vollständig fertiggestellt ist.
+    Sobald jemand einen Test oder Selbsttest als Teilnehmer:in gestartet hat, lässt er sich unter "Lernressource bearbeiten" nur noch eingeschränkt bearbeiten. Stellen Sie einen Test deshalb vollständig fertig, bevor Teilnehmende ihn starten können.
 
-Warum ist das so? Könnten Sie in einem eingebundenen Test noch Fragen hinzufügen oder andere Antworten als korrekt markieren, hätten nicht alle Teilnehmenden die gleichen Voraussetzungen. Zudem liessen sich bereits gespeicherte Resultate nicht mehr eindeutig einer Version der Testdatei zuordnen. Deshalb ist das Editieren bereits eingebundener Tests und Selbsttests stark eingeschränkt.
+Titel und Texte der Fragen und Antworten können Sie weiterhin korrigieren. Ausgenommen sind Fragen vom Typ "Hottext" und "Lückentext": Lassen Sie deren Text unverändert. Die Zusammenstellung der Fragen, die Punkte und die richtigen Lösungen stehen ab dann fest. So bearbeiten alle Teilnehmenden denselben Test, und jedes gespeicherte Resultat gehört zu einer eindeutigen Version.
 
-Müssen Sie einen Test aus triftigen Gründen trotzdem ändern, haben Sie folgende Möglichkeit:
+Müssen Sie Fragen, Punkte oder Lösungen trotzdem ändern, tauschen Sie den Test aus:
 
 ### Bereits bearbeitete Tests austauschen [:octicons-tag-16:{ title="ab Release 19.1.10 (OO-8400)" }](https://track.frentix.com/issue/OO-8400) {: #tab_replace_tests}
 
-Wollen Sie einen Test nachträglich ändern, zum Beispiel neue Fragen hinzufügen oder fehlerhafte Antworten korrigieren, kopieren Sie zunächst die Lernressource Test im Autorenbereich und bearbeiten die Kopie. Binden Sie diese anschliessend im gewünschten Kurs ein.
+Kopieren Sie zunächst die Lernressource Test im Autorenbereich und bearbeiten Sie die Kopie. Dort fügen Sie zum Beispiel neue Fragen hinzu oder berichtigen eine falsche Lösung.
 
-Öffnen Sie dazu im Kurseditor den betreffenden Kursbaustein, wechseln Sie in den Tab "Test-Konfiguration" und klicken Sie auf "Ersetzen". Wählen Sie die vorbereitete Kopie des Tests aus.
+Öffnen Sie danach im Kurseditor den betreffenden Kursbaustein, wechseln Sie in den Tab "Test-Konfiguration" und klicken Sie auf "Ersetzen". Wählen Sie die vorbereitete Kopie des Tests aus.
 
 Im nächsten Schritt stehen zwei Optionen zur Wahl:
 
-* **Kontrollierter Austausch**: Alle bisherigen Durchläufe und Bewertungen werden ungültig, OpenOlat setzt das Bewertungsformular zurück. Die bisherigen Ergebnisse erhalten Sie zusätzlich als ZIP-Download.
+* **Kontrollierter Austausch**: Alle bisherigen Testläufe werden ungültig, auch laufende und pausierte, und OpenOlat löscht die bestehenden Bewertungen. Die bisherigen Ergebnisse erhalten Sie als ZIP-Download.
 
 * **Nur ersetzen**: OpenOlat tauscht den Test aus. Beendete Testläufe bleiben gültig, bestehende Bewertungen bleiben unverändert. Laufende und pausierte Testläufe zieht OpenOlat ein und markiert sie als ungültig.
 
 !!! warning "Achtung"
 
-    Mit "Nur ersetzen" bleiben die bestehenden Bewertungen unverändert. Verwenden Sie diese Variante mit Vorsicht. Sind zum Beispiel neu 12 Punkte erreichbar und bisher nur 10, sind im Kurs weiterhin maximal 10 Punkte eingetragen. Solche Angaben führen zu Verwirrung und müssen manuell korrigiert werden.
+    Wählen Sie "Nur ersetzen", wenn im neuen Test gleich viele Punkte erreichbar sind wie bisher. Waren zum Beispiel bisher 10 Punkte erreichbar und sind es neu 12, stehen in den bestehenden Bewertungen weiterhin maximal 10 Punkte. Diese Bewertungen korrigieren Sie dann im Bewertungswerkzeug von Hand.
 
-Vor dem Austausch informiert Sie ein Dialog über die Auswirkungen, die Sie ausdrücklich bestätigen.
+Der Dialog zeigt unter den Optionen die Auswirkungen, die Sie ausdrücklich bestätigen. Mit "Ersetzen und publizieren" tauscht OpenOlat den Test aus und veröffentlicht den Kursbaustein sofort.
 
-**Beispiel:**
+**Beispiel für den kontrollierten Austausch:**
 ![Auswirkungen des kontrollierten Austauschs und Vergleich von aktuellem und neuem Test mit Meldungen zu Fragetypen und Punkten](../assets/course_element_test_replace_resource1_v2_de.png){ class="shadow lightbox" title="Dialog Test ersetzen im Kurseditor, Tab Test-Konfiguration · 2026.11.03" }
 
 Nach dem Austausch erscheint beim Button "Ersetzen" auch der Link "Verlauf anzeigen". Was er zeigt, beschreibt der Abschnitt [Test-Historie](#history).

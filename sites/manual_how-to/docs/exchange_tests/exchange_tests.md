@@ -28,12 +28,12 @@ A "Test" **course element** always references a test **learning resource**. Duri
 **The main issue:** If participants have already started or completed the test, there is assessment data that is based on the content of the old test (questions, scores). After the exchange, this data may no longer match the new test. This can lead to inconsistencies in the assessment.
 
 **Example:**<br>
-You want to add an extra question to a test. Participants who completed the test before this edit were never able to see the question or earn points for it. Changing questions in a test that has already been submitted by participants constitutes forgery and must not happen under any circumstances. For this reason, OpenOlat restricts editing as soon as a test learning resource is in use: questions can then no longer be added, deleted, copied or moved.
+You want to add an extra question to a test. Anyone who took the test before could not earn points for this question. For this reason, a test can only be edited to a limited extent as soon as someone has started it as a participant. You can still correct titles and the texts of questions and answers. Questions of the types "Hottext" and "Gap FIB text" are the exception: leave their text unchanged. From then on, the set of questions, the scores and the correct solutions are fixed.
 
 As a rule of thumb, therefore:
 
-* **No participants have taken the test yet:** The exchange is unproblematic; no preparations are necessary.
-* **Participants have already taken the test:** Consider this carefully before the exchange. If necessary, data can be reset. If a test learning resource is to be replaced, OpenOlat has a specific process for this that also includes archiving data before the exchange.
+* **Nobody has started the test yet:** You can exchange the test directly, see [Step 3](#exchange_resource).
+* **Participants have already started the test:** First check the [existing test data](#check_existing_data) and decide whether everyone has to [take the new test again](#reset_data). With the controlled replacement, OpenOlat archives the previous data.
 
 [To the top of the page ^](#exchange_tests)
 

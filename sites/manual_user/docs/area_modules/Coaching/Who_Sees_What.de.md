@@ -12,7 +12,7 @@ Der Eintrag "Coaching" erscheint, sobald mindestens einer dieser Punkte auf Sie 
 * **Betreuung im Kurs**: Sie sind Betreuer:in in einem Kurs mit dem Status "Freigabe Betreuer:innen", "Veröffentlicht" oder "Beendet".
 * **Besitz einer Lernressource**: Sie sind Besitzer:in eines Kurses oder einer anderen Lernressource. Der Status spielt keine Rolle, ausgenommen sind nur Lernressourcen im Papierkorb.
 * **Organisationsrolle**: Sie sind Linienvorgesetzte:r oder Ausbildungsverantwortliche:r, und das Modul Organisationen ist eingeschaltet.
-* **Termine**: Sie sind bei einem Termin als Dozent:in eingetragen, und das Modul Termine / Absenzen ist eingeschaltet.
+* **Termine**: Sie sind bei einem Termin als Dozent:in eingetragen, und das Modul "Termine und Absenzen" ist eingeschaltet.
 * **Course Planner**: Sie sind in einer Durchführung Klassenlehrer:in, und das Modul Course Planner ist eingeschaltet.
 * **Personenbeziehung**: Ihnen ist über eine Personenbeziehung eine andere Person zugeordnet, zum Beispiel als Mentor:in.
 * **Korrektur-Workflow**: Sie sind bei einem Test als Korrektor:in eingetragen, und der Korrektur-Workflow ist systemweit eingeschaltet.
@@ -49,13 +49,13 @@ Es genügt eine Rolle, die die Bedingung eines Buttons erfüllt. Sie können meh
 | "Kurse" | Sie sehen ihn als Besitzer:in, Betreuer:in oder Klassenlehrer:in. Als Linienvorgesetzte:r oder Ausbildungsverantwortliche:r allein erscheint er nicht; Ihre Personen finden Sie dann unter "Personen". | keine |
 | "Bildungsprodukte" | Sie sehen ihn als Klassenlehrer:in, Betreuer:in oder Kursbesitzer:in einer Durchführung. Eine Rolle nur im Kurs genügt nicht. | Modul Course Planner eingeschaltet. Durchführungen vom Typ Einzelkurs zählen nicht. |
 | "Gruppen" | Sie sehen ihn als Betreuer:in einer Gruppe, die mit einem Kurs verknüpft ist, und als Besitzer:in eines Kurses, mit dem eine Gruppe verknüpft ist. | Die Liste dahinter zeigt nur Gruppen mit Teilnehmenden, siehe [Coaching - Gruppen](../Coaching_Groups.de.md). |
-| "Termine / Absenzen" | Sie sehen ihn als Dozent:in eines Termins oder als Klassenlehrer:in. | Modul Termine / Absenzen eingeschaltet; als Klassenlehrer:in zusätzlich Modul Course Planner. |
+| "Termine / Absenzen" | Sie sehen ihn als Dozent:in eines Termins oder als Klassenlehrer:in. | Modul "Termine und Absenzen" eingeschaltet; als Klassenlehrer:in zusätzlich Modul Course Planner. |
 | "Bewertungsaufträge" | Sie sehen ihn als Besitzer:in oder Betreuer:in oder als Korrektor:in eines Tests. | Bei Korrektor:innen muss der Korrektur-Workflow systemweit eingeschaltet sein. |
 | "Ausstehende Mitgliedschaften" | Sie sehen ihn als Linienvorgesetzte:r, als Ausbildungsverantwortliche:r oder mit einer Rolle aus einer Personenbeziehung, jeweils nur mit dem Recht "Ausstehende Kursbuchungen". | Modul Course Planner und Angebotsart "Rechnung" eingeschaltet. |
 | "Reports" | Sie sehen ihn als Besitzer:in, Betreuer:in oder Klassenlehrer:in. Linienvorgesetzte, Ausbildungsverantwortliche und Rollen aus einer Personenbeziehung brauchen dafür das Recht "Absenzen-Report" oder "Buchungsaufträge-Report". | keine |
 | "Auftragsverwaltung" | Sie sehen ihn als Administrator:in, Lernressourcenverwalter:in oder Principal oder als Besitzer:in eines Tests mit eingeschaltetem Korrektur-Workflow. | Bei Besitzer:innen eines Tests muss der Korrektur-Workflow systemweit eingeschaltet sein. |
 | Widget "Kurse" | Sie sehen es als Besitzer:in, Betreuer:in oder Klassenlehrer:in. | keine |
-| Widget "Termine" | Sie sehen es als Dozent:in eines Termins, wenn Sie zugleich Besitzer:in, Betreuer:in oder Klassenlehrer:in sind. | Modul Termine / Absenzen eingeschaltet. |
+| Widget "Termine" | Sie sehen es als Dozent:in eines Termins, wenn Sie zugleich Besitzer:in, Betreuer:in oder Klassenlehrer:in sind. | Modul "Termine und Absenzen" eingeschaltet. |
 
 Die Rechte der Linienvorgesetzten und Ausbildungsverantwortlichen gelten nur für die Organisationen, in denen sie diese Rolle haben. Diese Rechte setzen Systemadministrator:innen im Modul Organisationen; welche es gibt, beschreibt [Die Rechte im Einzelnen](../../../manual_admin/administration/Modules_Organisations.de.md#rights_linemanager). Rollen aus einer Personenbeziehung erhalten ihre Rechte mit der Rolle, siehe [Modul Rolle Person zu Person](../../../manual_admin/administration/Modules_Role_User_To_User.de.md).
 

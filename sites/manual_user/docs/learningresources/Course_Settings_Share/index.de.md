@@ -41,7 +41,7 @@ Bei einem Kurs im Course Planner bleibt im Abschnitt Freigabe deshalb nur die Ad
 
     Vier Abschnitte und Einstellungen hängen zusätzlich an Modulen, die Systemadministrator:innen einschalten:
 
-    - Den Abschnitt Externe OER-Kataloge und Suchmaschinen zeigt OpenOlat, sobald das Modul OAI-PMH aktiviert ist.
+    - Den Abschnitt Externe OER-Kataloge und Suchmaschinen zeigt OpenOlat, sobald im Modul "SEO / OAI-PMH-Metadaten" die OAI-PMH-Schnittstelle eingeschaltet ist.
     - Die Administrative Freigabe erscheint, sobald das Modul Organisationen aktiviert ist.
     - Den Verwendungszweck "Verwendung im Course Planner" bietet OpenOlat an, sobald das Modul Course Planner aktiviert ist.
     - Den Abschnitt LTI 1.3 Zugangskonfiguration zeigt OpenOlat, sobald das Modul "LTI 1.3" eingeschaltet ist. Administrator:innen sehen den Abschnitt dann immer. Kursbesitzer:innen sehen ihn, wenn die System-Administration bei "Besitzer:in mit Autorenrecht kann Deployment hinzufügen" die Option "Für alle Kurse aktivieren" gewählt hat: `Administration > Externe Werkzeuge > LTI > Tab "Konfiguration"`. Steht dort "Muss pro Kurs aktiviert werden", schalten Administrator:innen oder Lernressourcenverwalter:innen im Kurs die Option "'LTI 1.3'-Freigabe für Kursbesitzer:innen mit Autorenrecht aktivieren" ein: `Kurs > Administration > Einstellungen > Tab "Optionen"`.
@@ -136,10 +136,10 @@ Erlauben Sie hier, was andere Autor:innen mit Ihrem Kurs tun dürfen: "in Gruppe
 #### Externe OER-Kataloge und Suchmaschinen {: #section_share_oer}
 
 Damit externe OER-Kataloge und Suchmaschinen Ihren Kurs finden, setzen Sie das Häkchen "Indexieren von Metadaten zulassen": `Kurs > Administration > Einstellungen > Tab "Freigabe"`. OpenOlat gibt die Metadaten des Kurses dann über OAI-PMH an Portale und Kataloge ausserhalb von OpenOlat weiter. (OER = Open Educational Resources)<br>
-Voraussetzung ist das Modul OAI-PMH, das Systemadministrator:innen in der System-Administration einschalten. OpenOlat gibt den Kurs erst weiter, wenn er den Status "Veröffentlicht" hat. Verlangen Systemadministrator:innen bestimmte Lizenzen, muss der Kurs zudem eine davon tragen. Ist der Kurs nicht veröffentlicht oder fehlt die verlangte Lizenz, nennt ein Warnhinweis unter dem Häkchen den Grund.<br>
+Voraussetzung ist die OAI-PMH-Schnittstelle, die Systemadministrator:innen in der System-Administration im Modul "SEO / OAI-PMH-Metadaten" einschalten. OpenOlat gibt den Kurs erst weiter, wenn er den Status "Veröffentlicht" hat. Verlangen Systemadministrator:innen bestimmte Lizenzen, muss der Kurs zudem eine davon tragen. Ist der Kurs nicht veröffentlicht oder fehlt die verlangte Lizenz, nennt ein Warnhinweis unter dem Häkchen den Grund.<br>
 Mehr über OER finden Sie hier:<br>
 How-To: [Kurse zur Indexierung freigeben >](../../../manual_how-to/oai_pmh/oai_pmh.de.md#wie-sehe-ich-im-autorenbereich-welche-kurselernressourcen-zur-indexierung-freigegeben-sind)<br>
-Admin-Handbuch: [Modul SEO / OAI-PMH Metadaten >](../../../manual_admin/administration/Modules_OAI.de.md)
+Admin-Handbuch: [Modul SEO / OAI-PMH-Metadaten >](../../../manual_admin/administration/Modules_OAI.de.md)
 
 [Zum Seitenanfang ^](#tab_share)
 
@@ -223,7 +223,7 @@ Ist der Kurs im Course Planner einem Produkt zugeordnet, zeigt der Block "Produk
 [Angebotskonzepte >](../../basic_concepts/Offer_Concepts/index.de.md)<br>
 [Rollen und Rechte: Welche Rollen gibt es? >](../../basic_concepts/Roles/index.de.md)<br>
 [Wie kann ich meine Kurse durch Suchmaschinen finden lassen? >](../../../manual_how-to/oai_pmh/oai_pmh.de.md)<br>
-[Modul SEO / OAI-PMH Metadaten >](../../../manual_admin/administration/Modules_OAI.de.md)<br>
+[Modul SEO / OAI-PMH-Metadaten >](../../../manual_admin/administration/Modules_OAI.de.md)<br>
 [Kurseinstellungen - Tab Katalog >](../Course_Settings_Catalog.de.md)<br>
 [Infoseite: Los geht's >](../General_Functions_Infopage/Get_Started.de.md)<br>
 [Katalog 2.0 - Sortierung/Reihenfolge >](../../area_modules/catalog2.0_sort_offers.de.md)<br>

@@ -68,7 +68,7 @@ If the "Organisations" module is activated, the organisation is a mandatory fiel
 
 #### Absences {: #create_product_absence_management}
 
-With the selection "On" or "Off", you determine whether absence management should be used for this product. The field appears if system administrators have switched on the module "Event & absence management", in the system administration under:<br>
+With the selection "On" or "Off", you determine whether absence management should be used for this product. The field appears if system administrators have switched on the module "Events and absences", in the system administration under:<br>
 `Administration > Modules > Events and absences`
 
 #### Color [:octicons-tag-16:{ title="from Release 21.2 (OO-8355)" }](https://track.frentix.com/issue/OO-8355){:target="_blank"} {: #create_product_color}

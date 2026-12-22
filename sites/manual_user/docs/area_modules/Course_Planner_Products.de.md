@@ -71,7 +71,7 @@ Ist bei Ihnen das Modul "Organisationen" aktiviert, ist die Organisation ein Pfl
 
 #### Absenzmanagement {: #create_product_absence_management}
 
-Mit der Auswahl "Ein" oder "Aus" bestimmen Sie, ob das Absenzmanagement für dieses Produkt verwendet werden soll. Das Feld erscheint, wenn Systemadministrator:innen das Modul "Termin- und Absenzenverwaltung" eingeschaltet haben, in der System-Administration unter:<br>
+Mit der Auswahl "Ein" oder "Aus" bestimmen Sie, ob das Absenzmanagement für dieses Produkt verwendet werden soll. Das Feld erscheint, wenn Systemadministrator:innen das Modul "Termine und Absenzen" eingeschaltet haben, in der System-Administration unter:<br>
 `Administration > Module > Termine und Absenzen`
 
 #### Farbe [:octicons-tag-16:{ title="ab Release 21.2 (OO-8355)" }](https://track.frentix.com/issue/OO-8355){:target="_blank"} {: #create_product_color}

@@ -10,38 +10,30 @@ Im Tab "Durchführung" legen Sie fest, wann und wo ein Kurs stattfindet, ob er T
 
 #### Durchführungszeitraum {: #execution_period }
 
-
-Mit dem Durchführungszeitraum legen Sie fest, wann der Kurs stattfindet. Teilnehmende sehen ihn auf der Infoseite, und zeitabhängige Funktionen wie Erinnerungen rechnen mit seinen Daten. Für den Durchführungszeitraum stehen vier Optionen zur Wahl:
-
-* **Jederzeit**: Der Kurs ist an keinen Zeitraum gebunden. Die Infoseite zeigt keinen Durchführungszeitraum, und zeitabhängige Funktionen haben keinen Bezugspunkt.
-
-* **Zeitabschnitt**: Sie wählen einen vordefinierten Zeitabschnitt, zum Beispiel ein Semester, siehe den Abschnitt [Zeitabschnitt](#lifecycle). Die Option erscheint nur, wenn Systemadministrator:innen das Modul "Zeitabschnitte" in der System-Administration eingeschaltet haben.
-
-* **Beginn- und Enddatum**: Im Feld "Zeitraum" tragen Sie das Beginn- und das Enddatum des Kurses ein. Der Endtag gehört zum Zeitraum. Bleibt eines der beiden Daten leer, zeigt die Infoseite "Ab" mit dem Beginndatum oder "Bis" mit dem Enddatum.
-
-* **Eintägig** [:octicons-tag-16:{ title="ab Release 21.1.0 (OO-9807)" }](https://track.frentix.com/issue/OO-9807){:target="_blank"}: Für Kurse, die an einem einzigen Tag stattfinden. Im Feld "Datum" tragen Sie nur diesen Tag ein. OpenOlat setzt Beginn und Ende auf diesen Tag, damit Erinnerungen und der Kurs-Lebenszyklus ein Enddatum haben. Die Infoseite zeigt nur dieses Datum. Fallen Beginn und Ende eines Kurses auf denselben Tag, ist beim nächsten Öffnen der Einstellungen "Eintägig" gewählt.
-
-Der gewählte Durchführungszeitraum erscheint auf der Infoseite des Kurses unter "Fakten". 
-
+Mit dem Durchführungszeitraum legen Sie fest, wann der Kurs stattfindet. Teilnehmende sehen ihn auf der Infoseite, und zeitabhängige Funktionen wie Erinnerungen rechnen mit seinen Daten. Für den Durchführungszeitraum stehen vier Optionen zur Wahl:<br>
+**Jederzeit**: Der Kurs ist an keinen Zeitraum gebunden. Die Infoseite zeigt keinen Durchführungszeitraum, und zeitabhängige Funktionen haben keinen Bezugspunkt.<br>
+**Zeitabschnitt**: Sie wählen einen vordefinierten Zeitabschnitt, zum Beispiel ein Semester, siehe den Abschnitt [Zeitabschnitt](#lifecycle). Die Option erscheint nur, wenn Systemadministrator:innen das Modul "Zeitabschnitte" in der System-Administration eingeschaltet haben.<br>
+**Beginn- und Enddatum**: Im Feld "Zeitraum" tragen Sie das Beginn- und das Enddatum des Kurses ein. Der Endtag gehört zum Zeitraum. Bleibt eines der beiden Daten leer, zeigt die Infoseite "Ab" mit dem Beginndatum oder "Bis" mit dem Enddatum.<br>
+**Eintägig** [:octicons-tag-16:{ title="ab Release 21.1.0 (OO-9807)" }](https://track.frentix.com/issue/OO-9807){:target="_blank"}: Für Kurse, die an einem einzigen Tag stattfinden. Im Feld "Datum" tragen Sie nur diesen Tag ein. OpenOlat setzt Beginn und Ende auf diesen Tag, damit Erinnerungen und der Kurs-Lebenszyklus ein Enddatum haben. Die Infoseite zeigt nur dieses Datum. Fallen Beginn und Ende eines Kurses auf denselben Tag, ist beim nächsten Öffnen der Einstellungen "Eintägig" gewählt.<br>
+Der gewählte Durchführungszeitraum erscheint auf der Infoseite des Kurses unter "Fakten".<br>
 Dieselben Optionen bietet OpenOlat beim [Erstellen eines Kurses](Creating_Course.de.md) an, auch beim Erstellen aus einem Template, ausserdem im Assistenten ["Kopieren mit Wizard"](Course_Copy_Wizard.de.md) und für mehrere Kurse gleichzeitig in der Sammelaktion ["Metadaten und Einstellungen"](../area_modules/Authoring_BulkActions.de.md#metadata_settings) des Autorenbereichs. Welche Option beim Erstellen eines Kurses vorgewählt ist, legen Systemadministrator:innen in der System-Administration fest, siehe [Modul Kurs](../../manual_admin/administration/Modules_Course.de.md#execution_period).
 
 !!! info "Wichtig"
 
     Diese Einstellung ist nicht zu verwechseln mit dem Kursstatus. Für sich allein ändert der Durchführungszeitraum weder den Kursstatus noch die Sichtbarkeit oder den Zugang der Kursmitglieder. Nur ein eingeschalteter Kurs-Lebenszyklus setzt den Kursstatus nach dem Enddatum, siehe unten.
 
-Auf andere Funktionen im Kurs wirkt der Durchführungszeitraum dagegen:
+!!! info "Worauf der Durchführungszeitraum wirkt"
 
-Wird "Beginn- und Enddatum" oder "Eintägig" gewählt, gelten die hier eingetragenen Daten auch für verschiedene zeitabhängige Funktionen im Kurs, zum Beispiel für Erinnerungen oder im Aufgabenbaustein beim automatischen Einziehen von Aufgaben. Bei "Eintägig" ist der Kurstag zugleich Beginn und Ende. 
+    Wird "Beginn- und Enddatum" oder "Eintägig" gewählt, gelten die hier eingetragenen Daten auch für verschiedene zeitabhängige Funktionen im Kurs, zum Beispiel für Erinnerungen oder im Aufgabenbaustein beim automatischen Einziehen von Aufgaben. Bei "Eintägig" ist der Kurstag zugleich Beginn und Ende. 
 
-Das Enddatum des Durchführungszeitraums steuert auch den Kurs-Lebenszyklus. Was nach dem Enddatum geschieht, legen Systemadministrator:innen in der System-Administration fest. Zum Beispiel kann OpenOlat den Kurs 2 Tage nach dem Enddatum auf "Beendet" setzen oder ihn 4 Wochen danach in den Papierkorb verschieben. Erkundigen Sie sich am besten bei Ihren Systemadministrator:innen, welche Einstellungen in Ihrer OpenOlat-Instanz für den Kurs-Lebenszyklus gelten. Die Konfiguration beschreibt das Administrationshandbuch unter [Automatischer Kurs-Lebenszyklus](../../manual_admin/administration/Automatic_Course_Lifecycle.de.md).
+    Das Enddatum des Durchführungszeitraums steuert auch den Kurs-Lebenszyklus. Was nach dem Enddatum geschieht, legen Systemadministrator:innen in der System-Administration fest. Zum Beispiel kann OpenOlat den Kurs 2 Tage nach dem Enddatum auf "Beendet" setzen oder ihn 4 Wochen danach in den Papierkorb verschieben. Erkundigen Sie sich am besten bei Ihren Systemadministrator:innen, welche Einstellungen in Ihrer OpenOlat-Instanz für den Kurs-Lebenszyklus gelten. Die Konfiguration beschreibt das Administrationshandbuch unter [Automatischer Kurs-Lebenszyklus](../../manual_admin/administration/Automatic_Course_Lifecycle.de.md).
 
-Auch der [Erfolgsstatus](Course_Settings_Assessment/index.de.md#evaluation_passed_failed) kann vom Enddatum abhängen. In Lernpfadkursen mit bewertbaren Kursbausteinen, in denen unter "Mit Erfolgsstatus" mindestens ein Kriterium gewählt ist, setzt OpenOlat den Erfolgsstatus auf "Nicht bestanden", wenn bis zum Ende des Endtags (23:59 Uhr) kein "Bestanden" erreicht ist. In herkömmlichen Kursen gilt das nur, wenn im Kurseditor beim obersten Kursbaustein im Tab "Punkte" die Option "Nicht bestanden wird ausgegeben, wenn bestanden nach Enddatum des Kurses nicht erreicht." gewählt ist.
+    Auch der [Erfolgsstatus](Course_Settings_Assessment/index.de.md#evaluation_passed_failed) kann vom Enddatum abhängen. In Lernpfadkursen mit bewertbaren Kursbausteinen, in denen unter "Mit Erfolgsstatus" mindestens ein Kriterium gewählt ist, setzt OpenOlat den Erfolgsstatus auf "Nicht bestanden", wenn bis zum Ende des Endtags (23:59 Uhr) kein "Bestanden" erreicht ist. In herkömmlichen Kursen gilt das nur, wenn im Kurseditor beim obersten Kursbaustein im Tab "Punkte" die Option "Nicht bestanden wird ausgegeben, wenn bestanden nach Enddatum des Kurses nicht erreicht." gewählt ist.
 
 
 #### Zeitabschnitt {: #lifecycle }
 
-Plant Ihre Organisation in festen Zeitabschnitten wie Semestern, ordnen Sie den Kurs einem dieser Zeitabschnitte zu, statt Daten einzutragen. Wählen Sie dazu beim Durchführungszeitraum "Zeitabschnitt" und darunter im Feld "Zeitabschnitt" einen Eintrag. Zur Wahl stehen laufende und künftige Zeitabschnitte, die Systemadministrator:innen in der System-Administration angelegt haben: `Administration > Module > Zeitabschnitte`, beschrieben unter [Modul Zeitabschnitte](../../manual_admin/administration/Modules_Time_Period.de.md).
-
+Plant Ihre Organisation in festen Zeitabschnitten wie Semestern, ordnen Sie den Kurs einem dieser Zeitabschnitte zu, statt Daten einzutragen. Wählen Sie dazu beim Durchführungszeitraum "Zeitabschnitt" und darunter im Feld "Zeitabschnitt" einen Eintrag. Zur Wahl stehen laufende und künftige Zeitabschnitte, die Systemadministrator:innen in der System-Administration angelegt haben: `Administration > Module > Zeitabschnitte`, beschrieben unter [Modul Zeitabschnitte](../../manual_admin/administration/Modules_Time_Period.de.md).<br>
 Der Zeitabschnitt erscheint auf der Infoseite des Kurses unter "Fakten". Er ist unabhängig vom Kursstatus und von der [Zugangskonfiguration](../learningresources/Access_configuration.de.md) und hat keine Auswirkung auf die Sichtbarkeit und den Zugang für die Kursmitglieder.
 
 
@@ -61,44 +53,40 @@ Wollen Sie im Kurs Termine planen und Anwesenheiten erfassen, schalten Sie hier 
 
 #### Termin- und Absenzenverwaltung {: #lecture_enabled }
 
-Dieser Schalter steht zur Verfügung, wenn das Modul "Termine und Absenzen" [systemweit aktiviert](../../manual_admin/administration/Modules_Events_and_Absences.de.md) ist. Ohne aktiviertes Modul fehlt der ganze Abschnitt "Konfiguration Termin- und Absenzenverwaltung im Kurs" im Tab "Durchführung".
-
-Den Schalter müssen Sie nicht in jedem Fall selbst setzen. In drei Fällen schaltet OpenOlat die Termin- und Absenzenverwaltung ein, falls sie noch ausgeschaltet ist:
-
-- ein Termin wird mit "Termin hinzufügen" für diesen Kurs erstellt, zum Beispiel im Course Planner,
-- ein Termin dieses Kurses wird im Course Planner im Tab "Termine" eines Produkts bearbeitet und gespeichert,
-- ein Element im Course Planner erhält diesen Kurs als ersten Kurs, und seine bestehenden Termine werden dabei dem Kurs zugeordnet.
-
-In den folgenden Fällen bleibt der Schalter unverändert:
-
-- Termine werden über "Termine importieren" oder über den [Import-Assistenten des Course Planners](../area_modules/Course_Planner_Import_Export/index.de.md#import_wizard) angelegt,
-- ein Termin wird im Tab "Termine" einer Durchführung bearbeitet und gespeichert oder kopiert.
-
-Schalten Sie die Termin- und Absenzenverwaltung in diesen Fällen von Hand ein.
-
-Eingeschaltet wird nur der Schalter selbst; die übrigen Einstellungen dieses Abschnitts behalten ihre Vorgabewerte. Ausgeschaltet wird die Termin- und Absenzenverwaltung nur von Hand, auch dann, wenn alle Termine des Kurses gelöscht sind. Verwaltet ein externes System die Konfiguration der Termine und Absenzen dieses Kurses, ist der Schalter ausgegraut und OpenOlat ändert ihn nicht. [:octicons-tag-16:{ title="ab Release 21.1.0 (OO-9711)" }](https://track.frentix.com/issue/OO-9711){:target="_blank"}
-
-Ist die Termin- und Absenzenverwaltung für den aktuellen Kurs eingeschaltet, erscheinen die übrigen Einstellungen dieses Abschnitts. Die Felder "Vorlaufzeit", "Nachlaufzeit" und "Erlaubte IP-Adressen" kommen erst dazu, wenn "Termin kann als Prüfung markiert werden" eingeschaltet ist. Das Feld "Safe Exam Browser Key" erscheint zusätzlich nur bei der Safe-Exam-Browser-Art "Mit manuellen Keys" (siehe [Safe Exam Browser Key](#seb_key)).
-
+Dieser Schalter steht zur Verfügung, wenn das Modul "Termine und Absenzen" [systemweit aktiviert](../../manual_admin/administration/Modules_Events_and_Absences.de.md) ist. Ohne aktiviertes Modul fehlt der ganze Abschnitt "Konfiguration Termin- und Absenzenverwaltung im Kurs" im Tab "Durchführung".<br>
+Ist die Termin- und Absenzenverwaltung für den aktuellen Kurs eingeschaltet, erscheinen die übrigen Einstellungen dieses Abschnitts. Die Felder "Vorlaufzeit", "Nachlaufzeit" und "Erlaubte IP-Adressen" kommen erst dazu, wenn "Termin kann als Prüfung markiert werden" eingeschaltet ist. Das Feld "Safe Exam Browser Key" erscheint zusätzlich nur bei der Safe-Exam-Browser-Art "Mit manuellen Keys" (siehe [Safe Exam Browser Key](#seb_key)).<br>
 Ausserdem erscheint in der Kurs-Administration das Menü "Termine und Absenzen". Dort erfassen Sie als Kursbesitzer:in Termine und Absenzen, sobald die Konfiguration fertig ist:<br>
-`Kurs > Administration > Termine und Absenzen`
+`Kurs > Administration > Termine und Absenzen`<br>
+Schalten Sie die Termin- und Absenzenverwaltung aus, bleiben die erfassten Termine und Absenzen gespeichert. Sie erscheinen aber in keiner Terminliste mehr, weder im Kurs noch im Coaching noch in der [Absenzenverwaltung](../area_modules/Absence_Management.de.md). Das Menü "Termine und Absenzen" in der Kurs-Administration und das Werkzeug "Termine" in der Toolbar fallen weg. Im Course Planner bleiben die Termine an der Durchführung sichtbar. Beim Ausschalten setzt OpenOlat ausserdem "Standardkonfiguration überschreiben" auf "Nein" zurück, die für diesen Kurs eingetragenen Werte gehen verloren. Schalten Sie die Termin- und Absenzenverwaltung wieder ein, gelten zuerst die Vorgaben der System-Administration.<br>
+Welche Bedingungen sonst noch entscheiden, ob ein Termin erscheint, steht unter [Welche Termine (mit Zusatzoptionen) werden angezeigt?](../basic_concepts/Events_and_Absences.de.md#event_conditions)
+
+!!! info "Wann OpenOlat den Schalter selbst setzt"
+
+    Den Schalter müssen Sie nicht in jedem Fall selbst setzen. In drei Fällen schaltet OpenOlat die Termin- und Absenzenverwaltung ein, falls sie noch ausgeschaltet ist:
+
+    - ein Termin wird mit "Termin hinzufügen" für diesen Kurs erstellt, zum Beispiel im Course Planner,
+    - ein Termin dieses Kurses wird im Course Planner im Tab "Termine" eines Produkts bearbeitet und gespeichert,
+    - ein Element im Course Planner erhält diesen Kurs als ersten Kurs, und seine bestehenden Termine werden dabei dem Kurs zugeordnet.
+
+    In den folgenden Fällen bleibt der Schalter unverändert:
+
+    - Termine werden über "Termine importieren" oder über den [Import-Assistenten des Course Planners](../area_modules/Course_Planner_Import_Export/index.de.md#import_wizard) angelegt,
+    - ein Termin wird im Tab "Termine" einer Durchführung bearbeitet und gespeichert oder kopiert.
+
+    Schalten Sie die Termin- und Absenzenverwaltung in diesen Fällen von Hand ein.
+
+    Eingeschaltet wird nur der Schalter selbst; die übrigen Einstellungen dieses Abschnitts behalten ihre Vorgabewerte. Ausgeschaltet wird die Termin- und Absenzenverwaltung nur von Hand, auch dann, wenn alle Termine des Kurses gelöscht sind. Verwaltet ein externes System die Konfiguration der Termine und Absenzen dieses Kurses, ist der Schalter ausgegraut und OpenOlat ändert ihn nicht. [:octicons-tag-16:{ title="ab Release 21.1.0 (OO-9711)" }](https://track.frentix.com/issue/OO-9711){:target="_blank"}
 
 !!! note "Hinweis"
 
     Im Unterschied zu Besitzer:innen erfassen Betreuer:innen die Absenzen mit dem Werkzeug "Termine" in der Toolbar.<br>
     Teilnehmer:innen finden ihre Absenzen im [persönlichen Menü](../personal_menu/Absences.de.md).
 
-Schalten Sie die Termin- und Absenzenverwaltung aus, bleiben die erfassten Termine und Absenzen gespeichert. Sie erscheinen aber in keiner Terminliste mehr, weder im Kurs noch im Coaching noch in der [Absenzenverwaltung](../area_modules/Absence_Management.de.md). Das Menü "Termine und Absenzen" in der Kurs-Administration und das Werkzeug "Termine" in der Toolbar fallen weg. Im Course Planner bleiben die Termine an der Durchführung sichtbar. Beim Ausschalten setzt OpenOlat ausserdem "Standardkonfiguration überschreiben" auf "Nein" zurück, die für diesen Kurs eingetragenen Werte gehen verloren. Schalten Sie die Termin- und Absenzenverwaltung wieder ein, gelten zuerst die Vorgaben der System-Administration.
-
-Welche Bedingungen sonst noch entscheiden, ob ein Termin erscheint, steht unter [Welche Termine (mit Zusatzoptionen) werden angezeigt?](../basic_concepts/Events_and_Absences.de.md#event_conditions)
-
 
 #### Standardkonfiguration überschreiben {: #config_override }
 
-Soll dieser Kurs anders arbeiten als die Vorgabe der System-Administration, setzen Sie "Standardkonfiguration überschreiben" auf "Ja". Die Checkboxen und Eingabefelder darunter werden dann bearbeitbar, und Sie konfigurieren die Termin- und Absenzenverwaltung für diesen Kurs.
-
-Steht die Option auf "Nein", gilt die Voreinstellung der System-Administration. Die Checkboxen und Eingabefelder darunter bleiben inaktiv und zeigen den voreingestellten Wert. Die voreingestellten Funktionen wirken im Kurs trotzdem.
-
+Soll dieser Kurs anders arbeiten als die Vorgabe der System-Administration, setzen Sie "Standardkonfiguration überschreiben" auf "Ja". Die Checkboxen und Eingabefelder darunter werden dann bearbeitbar, und Sie konfigurieren die Termin- und Absenzenverwaltung für diesen Kurs.<br>
+Steht die Option auf "Nein", gilt die Voreinstellung der System-Administration. Die Checkboxen und Eingabefelder darunter bleiben inaktiv und zeigen den voreingestellten Wert. Die voreingestellten Funktionen wirken im Kurs trotzdem.<br>
 Ob Sie das Überschreiben überhaupt einschalten können, legen Systemadministrator:innen in der System-Administration mit der Einstellung "Standardkonfiguration" fest: `Administration > Module > Termine und Absenzen`, Tab "Konfiguration", Abschnitt "Konfiguration auf Kursebene". Bei der Auswahlkarte "Überschreibbar" können Sie diesen Punkt frei wählen. Bei "Schreibgeschützt" bleibt er auf "Nein" und ist ausgegraut, sofern das Überschreiben in diesem Kurs nicht schon vorher eingeschaltet war.
 
 !!! note "Sie können die Einstellungen in Ihrem Kurs nicht bearbeiten?"
@@ -117,8 +105,7 @@ Wollen Sie bei den Terminen festhalten, wer anwesend war, schalten Sie die Anwes
 
 #### Anwesenheitsquote berechnen {: #attendance_rate_calculation }
 
-Die Anwesenheitsquote wird berechnet aus Terminen mit mehreren Einheiten und den Absenzen.
-
+Die Anwesenheitsquote wird berechnet aus Terminen mit mehreren Einheiten und den Absenzen.<br>
 **Beispiel:**<br>
 Ein Termin besteht aus 10 Einheiten. An einer der Einheiten war der/die Teilnehmer:in abwesend.<br>
 => Es ergibt sich eine Anwesenheitsquote von 90%.
@@ -139,10 +126,8 @@ Ist die Option gewählt, trägt OpenOlat die Termine, bei denen Absenzen erfasst
 
 #### Termin kann als Prüfung markiert werden {: #event_as_exam }
 
-Das Hilfe-Symbol neben der Option zeigt den Text "Wenn diese Option aktiviert ist, kann der Termin als 'Prüfung' markiert werden. Ein markierter Termin wird im Prüfungsmodus durchgeführt, optional mit SEB."
-
-Ist die Option eingeschaltet, steht bei Terminen im 3-Punkte-Menü "Als Prüfung markieren" zur Wahl. Wer einen Termin so markiert, erstellt dazu einen Prüfungsmodus. Ausserdem erscheinen die nachfolgenden Felder "Vorlaufzeit", "Nachlaufzeit", "Erlaubte IP-Adressen" und "Safe Exam Browser Key" mit den kursweiten Vorgabewerten für diese Prüfungsmodi. Die Vorgabewerte werden beim Markieren übernommen; bereits erstellte Prüfungsmodi bleiben bei späteren Änderungen unverändert.
-
+Das Hilfe-Symbol neben der Option zeigt den Text "Wenn diese Option aktiviert ist, kann der Termin als 'Prüfung' markiert werden. Ein markierter Termin wird im Prüfungsmodus durchgeführt, optional mit SEB."<br>
+Ist die Option eingeschaltet, steht bei Terminen im 3-Punkte-Menü "Als Prüfung markieren" zur Wahl. Wer einen Termin so markiert, erstellt dazu einen Prüfungsmodus. Ausserdem erscheinen die nachfolgenden Felder "Vorlaufzeit", "Nachlaufzeit", "Erlaubte IP-Adressen" und "Safe Exam Browser Key" mit den kursweiten Vorgabewerten für diese Prüfungsmodi. Die Vorgabewerte werden beim Markieren übernommen; bereits erstellte Prüfungsmodi bleiben bei späteren Änderungen unverändert.<br>
 Die Option erscheint nur, wenn der Prüfungsmodus systemweit eingeschaltet ist. Zum Ändern der Option im Kurs ist "Standardkonfiguration überschreiben" auf "Ja" nötig. Steht das Überschreiben auf "Nein" und ist die Option in der System-Administration eingeschaltet, erscheint dieses Feld angehakt und inaktiv, und "Als Prüfung markieren" arbeitet mit den Vorgabewerten der System-Administration.
 
 #### Vorlaufzeit {: #lead_time }
@@ -162,15 +147,11 @@ Die hier erfassten IP-Adressen werden in den Prüfungsmodus übernommen, wenn ei
 
 #### Safe Exam Browser Key {: #seb_key }
 
-Dieses Feld ist der kursweite Vorgabewert für die Art "Mit manuellen Keys". Der hinterlegte Key wird übernommen, wenn ein Termin "als Prüfung markiert" wird und im Prüfungsmodus des Termins der Schalter "Safe Exam Browser verwenden" eingeschaltet ist. Dort wird der Key zur Information angezeigt und nicht bearbeitet.
-
+Dieses Feld ist der kursweite Vorgabewert für die Art "Mit manuellen Keys". Der hinterlegte Key wird übernommen, wenn ein Termin "als Prüfung markiert" wird und im Prüfungsmodus des Termins der Schalter "Safe Exam Browser verwenden" eingeschaltet ist. Dort wird der Key zur Information angezeigt und nicht bearbeitet.<br>
 Das Feld erscheint nur, wenn Systemadministrator:innen bei "Safe Exam Browser - Art der Benutzung" die Art "Mit manuellen Keys" gewählt haben. Diese Art gilt für alle Kurse und lässt sich im Kurs nicht überschreiben. Sie finden die Einstellung in der System-Administration unter:<br>
-`Administration > Module > Termine und Absenzen`, Tab "Konfiguration".
-
-Bleibt das Feld bei zugelassenem Überschreiben leer, erhalten die Prüfungsmodi dieses Kurses keinen Key; der Key aus der System-Administration wird in diesem Fall nicht verwendet.
-
-Ist "Aus Vorlage (empfohlen)" aktiv, wird der Safe Exam Browser pro Prüfung über [Konfigurationsvorlagen](../learningresources/Assessment_mode.de.md) konfiguriert und dieses Feld wird nicht angezeigt. Beim Markieren als Prüfung steht im Prüfungsmodus des Termins das Feld "Konfiguration" mit den aktiven Vorlagen zur Verfügung, wobei die Standardvorlage vorausgewählt ist. Ob die Konfigurationsdatei heruntergeladen werden kann, legen in diesem Fall Systemadministrator:innen in der System-Administration mit der Option "Herunterladbare Konfigurationsdatei" fest: `Administration > Module > Termine und Absenzen`, Tab "Konfiguration".
-
+`Administration > Module > Termine und Absenzen`, Tab "Konfiguration".<br>
+Bleibt das Feld bei zugelassenem Überschreiben leer, erhalten die Prüfungsmodi dieses Kurses keinen Key; der Key aus der System-Administration wird in diesem Fall nicht verwendet.<br>
+Ist "Aus Vorlage (empfohlen)" aktiv, wird der Safe Exam Browser pro Prüfung über [Konfigurationsvorlagen](../learningresources/Assessment_mode.de.md) konfiguriert und dieses Feld wird nicht angezeigt. Beim Markieren als Prüfung steht im Prüfungsmodus des Termins das Feld "Konfiguration" mit den aktiven Vorlagen zur Verfügung, wobei die Standardvorlage vorausgewählt ist. Ob die Konfigurationsdatei heruntergeladen werden kann, legen in diesem Fall Systemadministrator:innen in der System-Administration mit der Option "Herunterladbare Konfigurationsdatei" fest: `Administration > Module > Termine und Absenzen`, Tab "Konfiguration".<br>
 Prüfungsmodi, die direkt über die [Prüfungsverwaltung](../learningresources/Assessment_mode.de.md) erstellt werden, verwenden diesen kursweiten Key nicht. Dort wird die Art pro Prüfungsmodus im Feld "SEB-Konfiguration" gewählt.
 
 [Zum Seitenanfang ^](#tab_execution)
@@ -182,17 +163,13 @@ Prüfungsmodi, die direkt über die [Prüfungsverwaltung](../learningresources/A
 
 #### Typ {: #course_type }
 
-Hier sehen Sie, ob der Kurs ein Lernpfadkurs oder ein herkömmlicher (klassischer) Kurs ist.
-
+Hier sehen Sie, ob der Kurs ein Lernpfadkurs oder ein herkömmlicher (klassischer) Kurs ist.<br>
 Wollen Sie einen herkömmlichen Kurs als Lernpfadkurs weiterführen, klicken Sie hier auf "Als Lernpfad duplizieren". OpenOlat erstellt dann eine Kopie als Lernpfadkurs, der ursprüngliche Kurs bleibt als herkömmlicher Kurs erhalten.
 
 #### Lernfortschritt berechnen {: #learning_progress }
 
-
-Der Lernfortschritt zeigt Teilnehmenden, wie weit sie im Lernpfadkurs sind. Sie wählen, worauf er beruht: "Anhand der Anzahl der obligatorischen Kursbausteine" oder "Anhand der Bearbeitungszeit der obligatorischen Kursbausteine". Freiwillige Kursbausteine zählen in beiden Fällen nicht.
-
-Wählen Sie die Bearbeitungszeit, braucht jeder obligatorische Kursbaustein eine Bearbeitungszeit. OpenOlat fragt deshalb nach einem Anfangswert und trägt ihn bei allen Kursbausteinen ein, die noch keine Bearbeitungszeit haben. Die einzelnen Werte passen Sie danach im Kurseditor an.
-
+Der Lernfortschritt zeigt Teilnehmenden, wie weit sie im Lernpfadkurs sind. Sie wählen, worauf er beruht: "Anhand der Anzahl der obligatorischen Kursbausteine" oder "Anhand der Bearbeitungszeit der obligatorischen Kursbausteine". Freiwillige Kursbausteine zählen in beiden Fällen nicht.<br>
+Wählen Sie die Bearbeitungszeit, braucht jeder obligatorische Kursbaustein eine Bearbeitungszeit. OpenOlat fragt deshalb nach einem Anfangswert und trägt ihn bei allen Kursbausteinen ein, die noch keine Bearbeitungszeit haben. Die einzelnen Werte passen Sie danach im Kurseditor an.<br>
 Herkömmliche Kurse haben die Option "Lernfortschritt berechnen" nicht.
 
 
@@ -212,7 +189,7 @@ Herkömmliche Kurse haben die Option "Lernfortschritt berechnen" nicht.
 [Kurseinstellungen - Tab Bewertung >](Course_Settings_Assessment/index.de.md)<br>
 [Modul Zeitabschnitte >](../../manual_admin/administration/Modules_Time_Period.de.md)<br>
 [Zugangskonfiguration / Freigabe >](../learningresources/Access_configuration.de.md)<br>
-[Modul Termine / Absenzen >](../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
+[Modul Termine und Absenzen >](../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
 [Course Planner: Import / Export >](../area_modules/Course_Planner_Import_Export/index.de.md)<br>
 [Persönliche Werkzeuge: Absenzen >](../personal_menu/Absences.de.md)<br>
 [Absenzenverwaltung >](../area_modules/Absence_Management.de.md)<br>

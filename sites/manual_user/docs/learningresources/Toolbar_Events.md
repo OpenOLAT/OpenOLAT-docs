@@ -109,7 +109,7 @@ After saving, the column "Exam" of the event list shows a symbol, and the 3-dot 
 
 **Who can mark an event as an exam:** In the toolbar, coaches and the teachers of an event receive the entry, as do course owners. Master coaches, course planners and persons with the course right "Course editor" mark events via `Course > Administration > Events and absences`. Principals see the event list but do not receive the entry.
 
-#### If "Mark as exam" is missing {: #mark_as_exam_missing}
+### If "Mark as exam" is missing {: #mark_as_exam_missing}
 
 The entry only appears if all of the following conditions are met. If it is missing, the cause usually lies outside the event list:
 
@@ -154,7 +154,7 @@ Here you work with the events themselves: you create events and record absences.
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Module Events / Absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
+[Module Events and absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
 [Events and absences (course administration) >](../learningresources/Events_and_absences.md)<br>
 [Course Settings - Tab Execution >](../learningresources/Course_Settings_Execution.md)<br>
 [Assessment management: Assessment mode >](../learningresources/Assessment_mode.md)<br>

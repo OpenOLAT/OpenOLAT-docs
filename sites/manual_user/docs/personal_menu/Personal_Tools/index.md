@@ -23,7 +23,7 @@ If you are looking for a tool, the overview tells you in one sentence what it is
 | [Notes](../Notes.md) | View, edit, print and delete the notes you have written in your courses in one place. |
 | [Booking orders](../Bookings.md) | Check which courses and learning resources you have booked and which status a booking has. |
 | [Other users](../Other_users.md) | Search for other persons in OpenOlat, view their visiting card and their folder "public", and contact them. |
-| [Absences](../Absences.md) | View your events and absences in the courses with absence management. OpenOlat shows the menu item when the module Events and Absences is enabled. |
+| [Absences](../Absences.md) | View your events and absences in the courses with absence management. OpenOlat shows the menu item when the module "Events and absences" is enabled. |
 | [Portfolio 2.0](../Portfolio/index.md) | Collect learning products in portfolio binders, reflect on your own learning process and share binders with other persons. |
 | [Media Center](../Media_Center.md) | Create, upload and manage your media to use them, for example, in courses or in the portfolio, and see the media that others have shared with you. |
 | [To-dos](../To-Dos.md) | See all to-dos to which you are assigned or delegated, for example from courses and projects, and create personal to-dos. |

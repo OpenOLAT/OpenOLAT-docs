@@ -73,7 +73,7 @@ Das Bild zeigt als Beispiel den Bereich "Kontoablauf" auf der Seite `Administrat
 ---
 
 
-### Gruppen-Lebenszyklus [:octicons-tag-16:{ title="ab Release 16.1 (OO-5190)" }](https://track.frentix.com/issue/OO-5190) {: #group_lifestyle}
+### Gruppen-Lebenszyklus {: #group_lifestyle}
 
 Gruppenverwalter:innen betreuen den Gruppen-Lebenszyklus auf Grundlage der Voreinstellungen in der System-Administration, unter:<br>
 `Gruppen > Tab "Gruppenverwaltung"`
@@ -133,7 +133,7 @@ Wie Systemadministrator:innen die Fristen konfigurieren, die Auswirkungen im Bes
 ---
 
 
-### Automatischer Kontolebenszyklus [:octicons-tag-16:{ title="ab Release 15.1 (OO-4460)" }](https://track.frentix.com/issue/OO-4460) {: #user_account_lifecycle}
+### Automatischer Kontolebenszyklus {: #user_account_lifecycle}
 
 Den automatischen Kontolebenszyklus können alle Personen nutzen, die Zugriff auf die Benutzerverwaltung haben.
 
@@ -143,7 +143,7 @@ Grundlage sind die Voreinstellungen in der System-Administration:
 
 <br>
 
-Die Konfiguration steht in zwei getrennten Bereichen. Der Bereich "Kontoablauf" greift, wenn ein Konto sein hinterlegtes Ablaufdatum erreicht. Der Bereich "Automatischer Kontolebenszyklus" greift, wenn sich niemand mehr am Konto anmeldet. Es greift, was zuerst eintritt. [:octicons-tag-16:{ title="ab Release 21.1 (OO-8382)" }](https://track.frentix.com/issue/OO-8382)
+Die Konfiguration steht in zwei getrennten Bereichen. Der Bereich "Kontoablauf" greift, wenn ein Konto sein hinterlegtes Ablaufdatum erreicht. Der Bereich "Automatischer Kontolebenszyklus" greift, wenn sich niemand mehr am Konto anmeldet. Es greift, was zuerst eintritt.
 
 Damit endet die Nutzung eines Kontos in drei Schritten. Der Kontoablauf steht für sich, Deaktivierung und Löschung bilden den automatischen Kontolebenszyklus:
 
@@ -166,14 +166,14 @@ Wie weit ein einzelnes Konto in diesen Schritten fortgeschritten ist, zeigt der 
 ---
 
 
-### Durchführungs-Lebenszyklus [:octicons-tag-16:{ title="ab Release 20.0 (OO-8092)" }](https://track.frentix.com/issue/OO-8092) {: #implementation_lifecycle}
+### Durchführungs-Lebenszyklus {: #implementation_lifecycle}
 
 Wer im Course Planner Durchführungen plant, möchte, dass eine Durchführung zum richtigen Zeitpunkt startet und abschliesst, ohne jeden Statuswechsel von Hand zu setzen. Eine Durchführung durchläuft dafür die Status "Vorbereitung", "Provisorisch" und "Bestätigt" bis "Beendet" oder "Abgebrochen". Bei ihren Elementen, zum Beispiel Semestern oder Modulen, steht statt "Provisorisch" und "Bestätigt" der Status "Aktiv" zur Wahl. Ändern Sie den Status einer Durchführung, können Sie die enthaltenen Elemente im selben Schritt mitändern. Aus "Bestätigt" wird dabei bei den Elementen "Aktiv". Beide Abläufe zusammen sind der Durchführungs-Lebenszyklus. Anders als die drei anderen Lebenszyklen löscht er nichts, und er steht in der System-Administration nicht unter `Administration > Lebenszyklen`.
 
 Die Status lassen sich von Hand setzen oder über die Automatisierung. Zeitgesteuerte Regeln der Automatisierung beziehen sich auf den Beginn oder das Ende des Durchführungszeitraums, andere greifen bei einem Statuswechsel. Systemadministrator:innen hinterlegen die Regeln je Elementtyp in der System-Administration unter:<br>
-`Administration > Module > Course Planner > Tab Elementtypen` [:octicons-tag-16:{ title="ab Release 21.0 (OO-9452)" }](https://track.frentix.com/issue/OO-9452)
+`Administration > Module > Course Planner > Tab Elementtypen`
 
-Jede Durchführung übernimmt die Regeln ihres Elementtyps oder überschreibt sie, siehe [Automatisierung konfigurieren](../../manual_user/area_modules/Course_Planner_Implementations/Settings/Automation.de.md#tab_settings_automation). [:octicons-tag-16:{ title="ab Release 21.0 (OO-9578)" }](https://track.frentix.com/issue/OO-9578)
+Jede Durchführung übernimmt die Regeln ihres Elementtyps oder überschreibt sie, siehe [Automatisierung konfigurieren](../../manual_user/area_modules/Course_Planner_Implementations/Settings/Automation.de.md#tab_settings_automation).
 
 [Zum Seitenanfang ^](#lifecycles)
 

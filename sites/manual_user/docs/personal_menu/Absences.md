@@ -12,7 +12,7 @@ Functional group | User tools
 Purpose | View your events and absences from courses with absence management
 Specialty / Note | Appears only if the administration enables the module "Events and absences"
 
-If the module Events and Absences is enabled, you see under "Absences" in the personal menu the courses in which absence management is used. All users can view their own absences there and, if permitted, edit them.
+If the module "Events and absences" is enabled, you see under "Absences" in the personal menu the courses in which absence management is used. All users can view their own absences there and, if permitted, edit them.
 
 Not only your personal absences in these courses (events) are displayed, but for the sake of clarity also all events that belong to the overall programme of the courses and would normally have to be attended.
 
@@ -70,7 +70,7 @@ If you disagree with a recorded absence, you can lodge an appeal. After the end 
 
 **Further reading**<br>
 [Events and Absences (basic concept) >](../basic_concepts/Events_and_Absences.md)<br>
-[Module Events / Absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
+[Module Events and absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
 [Course Settings - Tab Execution >](../learningresources/Course_Settings_Execution.md)<br>
 [Events and absences (course) >](../learningresources/Events_and_absences.md)<br>
 [Toolbar: Events >](../learningresources/Toolbar_Events.md)<br>

@@ -32,7 +32,7 @@ In einem Kurs unter `Kurs > Administration > Prüfungsverwaltung` kann ein [Prü
     Der Safe Exam Browser wird nicht von der frentix GmbH entwickelt, deshalb können wir weder Garantien übernehmen noch direkt Einfluss auf die Funktionalität nehmen. Auch unser Support beschränkt sich auf die OpenOlat-seitigen Konfigurationsmöglichkeiten zum Aufruf dieses externen Tools.
 
 
-[zum Seitenanfang ^](#SEB_admin)
+[Zum Seitenanfang ^](#SEB_admin)
 
 ---
 
@@ -45,7 +45,7 @@ Diese Vorkonfiguration liegt in der System-Administration, und die System-Admini
 
 Auch alle Rechner, auf denen Prüfungen mit dem SEB durchgeführt werden sollen, müssen den SEB installiert haben. Hier fällt Ihnen als Systemadministrator:in ggf. eine beratende und unterstützende Aufgabe zu.
 
-[zum Seitenanfang ^](#SEB_admin)
+[Zum Seitenanfang ^](#SEB_admin)
 
 ---
 
@@ -64,7 +64,7 @@ Laden Sie den Browser auf der [Website des Herstellers (ETH Zürich)](http://www
     Achten Sie darauf, welche Version des SEB Sie installieren.
     Später kann in der Konfigurationsdatei eine bestimmte SEB-Version verlangt werden. Die Teilnehmer:innen müssen die entsprechende Safe Exam Browser-Version bei sich dann installiert haben.
 
-[zum Seitenanfang ^](#SEB_admin)
+[Zum Seitenanfang ^](#SEB_admin)
 
 ---
 
@@ -75,7 +75,7 @@ Der Safe Exam Browser wird immer im Rahmen eines Prüfungsmodus verwendet. Desha
 
 ![Schalter "Prüfungsmodus einschalten" eingeschaltet im Tab Prüfungsverwaltung Konfiguration](assets/SEB_Admin_step2_v1_de.png){ class="shadow lightbox" title="Prüfungsverwaltung in der System-Administration" }
 
-[zum Seitenanfang ^](#SEB_admin)
+[Zum Seitenanfang ^](#SEB_admin)
 
 ---
 
@@ -94,9 +94,9 @@ Die Einstellung nehmen Sie in der System-Administration vor unter:<br>
 
 !!! note "Hinweis"
 
-    Vom SEB werden in unregelmässigen Zeitabständen neue Versionen veröffentlich. Gelegentlich ergibt sich deshalb auch ein Nachbesserungsbedarf in OpenOlat, wenn Mindestversionen vorgeschrieben werden. Die Pflege der auf der OpenOlat-Instanz zulässigen SEB-Versionen nehmen Sie am gleichen Ort vor.
+    Vom SEB werden in unregelmässigen Zeitabständen neue Versionen veröffentlicht. Gelegentlich ergibt sich deshalb auch ein Nachbesserungsbedarf in OpenOlat, wenn Mindestversionen vorgeschrieben werden. Die Pflege der auf der OpenOlat-Instanz zulässigen SEB-Versionen nehmen Sie am gleichen Ort vor.
 
-[zum Seitenanfang ^](#SEB_admin)
+[Zum Seitenanfang ^](#SEB_admin)
 
 ---
 
@@ -105,7 +105,7 @@ Die Einstellung nehmen Sie in der System-Administration vor unter:<br>
 
 Informieren Sie sich auf der [Website des Herstellers (ETH Zürich)](http://www.safeexambrowser.org/) über die verfügbaren Funktionen und klären Sie die gewünschten Anforderungen mit den Personen ab, die für die Durchführung der Prüfungen verantwortlich sind.
 
-[zum Seitenanfang ^](#SEB_admin)
+[Zum Seitenanfang ^](#SEB_admin)
 
 ---
 
@@ -118,7 +118,7 @@ Die Konfiguration des SEB kann gemacht werden
 
 Klären Sie als Systemadministrator:in mit den Prüfungsverantwortlichen ab, ob und welche Vorlagen benötigt werden.
 
-[zum Seitenanfang ^](#SEB_admin)
+[Zum Seitenanfang ^](#SEB_admin)
 
 ---
 
@@ -147,34 +147,36 @@ Alternativ können Sie auch eine unverschlüsselte .seb-Datei als Vorlage import
 
 Alle erstellten oder importierten Konfigurationsvorlagen werden unter dem Tab "Safe-Exam-Browser-Konfiguration" aufgelistet und können durch Systemadministrator:innen bearbeitet, aktiviert/deaktiviert oder als Standard gesetzt werden.
 
-![Vorlagenliste mit den Spalten Name, Typ, Status, Standard und #Verwendungen](assets/SEB_Admin_step6_list_v1_de.png){ class="shadow lightbox" title="Tab Safe Exam Browser Konfiguration" }
+!!! info "Spalten der Vorlagenliste"
 
-**Spalte Typ**<br>
-Sie sehen in dieser Spalte, wie die Vorlage entstanden ist:<br>
-Formular -> Diese Vorlage wurde direkt in OpenOlat erstellt (siehe Variante 1)<br>
-SEB-Datei -> Diese Vorlage wurde importiert (Variante 2). 
+    ![Vorlagenliste mit den Spalten Name, Typ, Status, Standard und #Verwendungen](assets/SEB_Admin_step6_list_v1_de.png){ class="shadow lightbox" title="Tab Safe Exam Browser Konfiguration" }
 
-**Spalte Status**<br>
-Eine Konfigurationsvorlage kann entweder den Status "Aktiv" oder "Inaktiv" haben.
+    **Spalte Typ**<br>
+    Sie sehen in dieser Spalte, wie die Vorlage entstanden ist:<br>
+    Formular -> Diese Vorlage wurde direkt in OpenOlat erstellt (siehe Variante 1)<br>
+    SEB-Datei -> Diese Vorlage wurde importiert (Variante 2). 
 
-**Spalte "Standard"**<br>
-Dieser Spalte entnehmen Sie, welche Vorlagen Sie via 3-Punkte-Icon als Standard gesetzt haben.
+    **Spalte Status**<br>
+    Eine Konfigurationsvorlage kann entweder den Status "Aktiv" oder "Inaktiv" haben.
 
-**Spalte Verwendungen**<br>
-Hier wird Ihnen angezeigt, wie oft eine Vorlage bereits von Autor:innen in Prüfungskursen verwendet wird. 
+    **Spalte "Standard"**<br>
+    Dieser Spalte entnehmen Sie, welche Vorlagen Sie via 3-Punkte-Icon als Standard gesetzt haben.
 
-**Spalte Bearbeiten (Icon)**<br>
-Der Klick auf eines der Bearbeiten-Icons öffnet das Popup-Fenster, in dem die Konfigurationsoptionen seitens OpenOlat angezeigt werden.
+    **Spalte Verwendungen**<br>
+    Hier wird Ihnen angezeigt, wie oft eine Vorlage bereits von Autor:innen in Prüfungskursen verwendet wird. 
 
-**3 Punkte**<br>
-Der Klick auf ein 3-Punkte-Icon zeigt die Optionen
+    **Spalte Bearbeiten (Icon)**<br>
+    Der Klick auf eines der Bearbeiten-Icons öffnet das Popup-Fenster, in dem die Konfigurationsoptionen seitens OpenOlat angezeigt werden.
 
-- Bearbeiten
-- Als Standard setzen
-- Deaktivieren
+    **3 Punkte**<br>
+    Der Klick auf ein 3-Punkte-Icon zeigt die Optionen
+
+    - Bearbeiten
+    - Als Standard setzen
+    - Deaktivieren
 
 
-[zum Seitenanfang ^](#SEB_admin)
+[Zum Seitenanfang ^](#SEB_admin)
 
 ---
 
@@ -192,13 +194,13 @@ Kursbesitzer:innen aktivieren/erstellen normalerweise die SEB-Konfiguration unte
 Über `Kurs > Administration > Termine und Absenzen > Tab Termine` entsteht ein Prüfungsmodus aus einem Termin. Dessen Dialog ist kürzer und hat keine Auswahl "SEB-Konfiguration": [Prüfungsmodus aus einem Termin](../../manual_user/learningresources/Assessment_mode.de.md#exam_from_event)
 
 - Nachdem Sie einen Termin erstellt haben, wählen Sie bei diesem unter den 3 Punkten die Option "Als Prüfung markieren".
-(Wurde der Termin bereits als Prüfungs markiert, erhalten Sie unter den 3 Punkten die Option "Prüfung editieren".)
+(Wurde der Termin bereits als Prüfung markiert, erhalten Sie unter den 3 Punkten die Option "Prüfung editieren".)
 - In der Maske, die sich daraufhin öffnet, aktivieren Sie den Toggle-Button "Safe Exam Browser verwenden".
 - Sobald der SEB aktiviert ist, können Sie eine der bereitgestellten Konfigurationen auswählen.
 
 !!! note "Hinweis"
 
-    Der Umschalter im Modul Termine / Absenzen steuert ausschliesslich den Weg über einen Termin. Ein direkt angelegter Prüfungsmodus ignoriert ihn vollständig.
+    Der Umschalter im Modul "Termine und Absenzen" steuert ausschliesslich den Weg über einen Termin. Ein direkt angelegter Prüfungsmodus ignoriert ihn vollständig.
 
 
 !!! note "Hinweis"
@@ -206,10 +208,10 @@ Kursbesitzer:innen aktivieren/erstellen normalerweise die SEB-Konfiguration unte
     In OpenOlat gibt es verschiedene Termine:<br> 
     Ein Termin kann (z.B. in Projekten) mehrere zugeordnete Eigenschaften haben.<br>
     Daneben gibt es auch Termine, die lediglich Kalendereinträge sind.<br>
-    Im Zusammenhang mit dem Modul "Termine/Absenzen" haben Sie es immer mit Terminen der ersten Kategorie zu tun, bei denen weitere Eigenschaften angehängt sind.
+    Im Zusammenhang mit dem Modul "Termine und Absenzen" haben Sie es immer mit Terminen der ersten Kategorie zu tun, bei denen weitere Eigenschaften angehängt sind.
 
 
-[zum Seitenanfang ^](#SEB_admin)
+[Zum Seitenanfang ^](#SEB_admin)
 
 ---
 
@@ -225,7 +227,7 @@ Als Systemadministrator:in sollen Sie möglicherweise Fragen von Autor:innen bea
 Als Autor:in des OpenOlat-Prüfungskurses erstellen Sie einen Prüfungsmodus unter<br> 
 `Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungsmodus" > Button "Prüfungsmodus hinzufügen"`
 
-[zum Seitenanfang ^](#SEB_admin)
+[Zum Seitenanfang ^](#SEB_admin)
 
 ---
 
@@ -236,7 +238,7 @@ unter `Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfung
 
 Siehe [Schritt 4: Konfiguration (für Kursbesitzer:innen) >](../../manual_how-to/SEB/SEB.de.md#SEB_configuration)
 
-[zum Seitenanfang ^](#SEB_admin)
+[Zum Seitenanfang ^](#SEB_admin)
 
 ---
 
@@ -266,14 +268,14 @@ Die vollständige Beschreibung steht im Benutzerhandbuch: [Wenn "Als Prüfung ma
 
     Betreuer:innen können Termine weder erstellen noch bearbeiten, das können nur Besitzer:innen. Das Markieren als Prüfung ist ein eigenes Recht und steht ihnen trotzdem zur Verfügung.
 
-[zum Seitenanfang ^](#SEB_admin)
+[Zum Seitenanfang ^](#SEB_admin)
 
 ---
 
 ### (durch Kursbesitzer:in) Verteilung der Konfigurationsdatei an die Teilnehmer:innen {: #config_distribution}
 
 **Variante 1: Herunterladen durch Teilnehmer:innen**<br> 
-Wird es von den Kursbsitzer:innen so konfiguriert, kann die Konfigurationsdatei durch die Prüfungsteilnehmer:innen bei gestartetem Prüfungsmodus aus OpenOlat heruntergeladen werden. 
+Wird es von den Kursbesitzer:innen so konfiguriert, kann die Konfigurationsdatei durch die Prüfungsteilnehmer:innen bei gestartetem Prüfungsmodus aus OpenOlat heruntergeladen werden. 
 
 **Variante 2: Herunterladen und verschicken durch Kursbesitzer:innen**<br>
 Wird das Herunterladen durch die Teilnehmer:innen untersagt, besteht die Downloadmöglichkeit für Teilnehmer:innen nicht mehr, für Autor:innen jedoch weiterhin. Die Kursbesitzer:innen können die Konfigurationsdatei jederzeit herunterladen und sie an die Prüfungsteilnehmer:innen verschicken. <br>
@@ -282,9 +284,9 @@ Siehe [Schritt 6: Konfiguration herunterladen (für Kursbesitzer:innen) >](../..
 
 !!! warning "Achtung"
 
-    Immer wenn Änderungen an der Konfiguration vorgenommen werden, wird ein neuer Konfigurationskey erzeugt. Wird dieser mit der Konfigurationsdatei an die Prüfungsteilnehmenden verteilt, ist jedes mal die Konfigurationsdatei neu zu verteilen. Es ist also nicht ratsam, wenige Minuten vor der Prüfung noch die Konfiguration zu verändern. 
+    Immer wenn Änderungen an der Konfiguration vorgenommen werden, wird ein neuer Konfigurationskey erzeugt. Wird dieser mit der Konfigurationsdatei an die Prüfungsteilnehmenden verteilt, ist jedes Mal die Konfigurationsdatei neu zu verteilen. Es ist also nicht ratsam, wenige Minuten vor der Prüfung noch die Konfiguration zu verändern. 
 
-[zum Seitenanfang ^](#SEB_admin)
+[Zum Seitenanfang ^](#SEB_admin)
 
 ---
 
@@ -304,7 +306,7 @@ Ob der Key in der Vorlage enthalten sein soll, wird in der System-Administration
 
 [Siehe Schritt 7 ^](#SEB_module_events)
 
-[zum Seitenanfang ^](#SEB_admin)
+[Zum Seitenanfang ^](#SEB_admin)
 
 ---
 
@@ -313,7 +315,7 @@ Ob der Key in der Vorlage enthalten sein soll, wird in der System-Administration
 
 Grundsätzlich sollte bei laufendem Prüfungsmodus möglichst nicht mehr eingegriffen werden. Ist es aus zwingenden Gründen aber erforderlich, erfolgt der Eingriff über den [Prüfungsmodus](../../manual_user/learningresources/Assessment_mode.de.md).
 
-[zum Seitenanfang ^](#SEB_admin)
+[Zum Seitenanfang ^](#SEB_admin)
 
 ---
 
@@ -332,9 +334,9 @@ Grundsätzlich sollte bei laufendem Prüfungsmodus möglichst nicht mehr eingegr
 - [x] Wurden alle Prüfungsteilnehmer:innen aufgefordert, den SEB auf ihrem Rechner zu installieren?
 - [x] Wenn für die Prüfung gesonderte Rechner zur Verfügung gestellt werden: Sind alle Rechner mit einem SEB ausgestattet?
 - [x] Wird mit dem Modul "Termine und Absenzen" gearbeitet?
-- [x] Wurde festgelegt werden, ob der Safe Exam Browser mit manuellen Keys oder Keys in der SEB-Config benutzt werden soll?
+- [x] Wurde festgelegt, ob der Safe Exam Browser mit manuellen Keys oder Keys in der SEB-Config benutzt werden soll?
 
-[zum Seitenanfang ^](#SEB_admin)
+[Zum Seitenanfang ^](#SEB_admin)
 
 ---
 
@@ -347,7 +349,7 @@ Grundsätzlich sollte bei laufendem Prüfungsmodus möglichst nicht mehr eingegr
 [Prüfungseinsicht >](../../manual_user/learningresources/Assessment_inspection.de.md)<br>
 [e-Assessment Administration: Prüfungsverwaltung (Administrationshandbuch) >](../../manual_admin/administration/e-Assessment_AssessmentMgmt.de.md)<br>
 [Prüfungsverwaltung durch Kursbesitzer:innen und Betreuer:innen >](../../manual_user/learningresources/Assessment_Management/index.de.md)<br>
-[Modul Termine / Absenzen >](../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
+[Modul Termine und Absenzen >](../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
 [Kurseinstellungen - Tab Durchführung >](../../manual_user/learningresources/Course_Settings_Execution.de.md)<br>
 [Toolbar: Termine >](../../manual_user/learningresources/Toolbar_Events.de.md)
 

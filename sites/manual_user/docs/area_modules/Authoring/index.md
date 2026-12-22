@@ -56,7 +56,7 @@ You can find more details on the filter options and the table concept on the pag
 
 ### Configure columns {: #configure_columns}
 
-Via the cogwheel "Customize columns" you define which columns the table shows. This way you compile the information you need.
+Via the cogwheel "Displayed columns" you define which columns the table shows. This way you compile the information you need.
 
 ![The cogwheel opens the Displayed columns list, highlighted the entries Settings, Members management and Edit content at the end of the list](../assets/authoring_select_columns_v1_en.png){ class="shadow lightbox" title="Displayed columns list in Authoring · 2026.10.08" }
 
@@ -67,7 +67,7 @@ The column "Ref." shows whether or how often a learning resource has been refere
 
 ### Columns for frequent actions [:octicons-tag-16:{ title="from Release 21.1 (OO-9780)" }](https://track.frentix.com/issue/OO-9780){:target="_blank"} {: #action_columns}
 
-If you need the same action often, for example the members of many courses one after the other, a symbol column saves you the way through the menu under the 3 dots. You show three such columns through the cogwheel "Customize columns":
+If you need the same action often, for example the members of many courses one after the other, a symbol column saves you the way through the menu under the 3 dots. You show three such columns through the cogwheel "Displayed columns":
 
 * **Settings:** The cogwheel symbol opens the settings of the learning resource in the tab "Metadata".
 * **Members management:** The people symbol opens the members management of the learning resource.

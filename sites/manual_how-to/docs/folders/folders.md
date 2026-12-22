@@ -180,12 +180,12 @@ More on the [Folder course element >](../../manual_user/learningresources/Course
 
 *Course · Communication & collaboration*
 
-1:1 file exchange between participants and coaches via two subfolders: a drop box and a return box. Everyone sees only their own folder. Assessable.
+1:1 file exchange between participants and coaches via two subfolders: a drop box and a return box. Participants see their own folder, coaches the folders of their participants. If the submission is to be assessed with a score, use the [course element "Task"](../../manual_user/learningresources/Course_Element_Task/index.md).
 
 - **Set up:** In the course editor, "Folder settings" tab.
 - **Options:** Block deletion/overwriting, submission time window, maximum number of documents.
 - **Structure:** "Template settings" tab: uniform subfolders for all participants.
-- **Note:** Template subfolders cannot be renamed later (only deleted/recreated).
+- **Note:** Decide on the final names of the template subfolders when you create them. For a different name, delete the subfolder and create it again.
 
 More on the [Participant folder course element >](../../manual_user/learningresources/Course_Element_Participant_Folder.md)
 

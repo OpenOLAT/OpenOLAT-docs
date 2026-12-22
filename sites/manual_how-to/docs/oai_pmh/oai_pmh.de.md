@@ -50,7 +50,7 @@ Wird OAI eingeschaltet, werden die SEO-Einstellungen sichtbar. (Ausschliesslich 
 
 Wenn das Modul eingeschaltet wurde, ist der API-Endpoint verfügbar, wo alle veröffentlichten Ressourcen über XML verfügbar sind.
 
-![Schalter OAI-PMH Schnittstelle ausgeschaltet, im Menü Module der Eintrag SEO / OAI-PMH Metadaten markiert](assets/oaipmh_aktivierung_v1_de.png){ class="shadow lightbox" title="Modul SEO / OAI-PMH Metadaten in der System-Administration" }
+![Schalter OAI-PMH-Schnittstelle ausgeschaltet, im Menü Module der Eintrag SEO / OAI-PMH-Metadaten markiert](assets/oaipmh_aktivierung_v1_de.png){ class="shadow lightbox" title="Modul SEO / OAI-PMH-Metadaten in der System-Administration" }
 
 
 ## Wie wird diese Funktion für bestimmte Kurse / Lernressourcen aktiviert?
@@ -70,7 +70,7 @@ Wenn das Modul eingeschaltet wurde, ist der API-Endpoint verfügbar, wo alle ver
 
 Option für Systemadministrator:innen:
 
-![Checkbox Die Veröffentlichung auf bestimmte Lizenztypen beschränken markiert, darunter die Auswahl der Lizenztypen](assets/lizenzbeschraenkung_admin2_v1_de.png){ class="shadow lightbox" title="Abschnitt Einschränkungen im Modul SEO / OAI-PMH Metadaten" }
+![Checkbox Die Veröffentlichung auf bestimmte Lizenztypen beschränken markiert, darunter die Auswahl der Lizenztypen](assets/lizenzbeschraenkung_admin2_v1_de.png){ class="shadow lightbox" title="Abschnitt Einschränkungen im Modul SEO / OAI-PMH-Metadaten" }
 
 Hinweis zur Beschränkung für Autor:innen:
 
@@ -102,7 +102,7 @@ erfasst werden. Je mehr Angaben die Autoren also hier einpflegen und je besser d
 Optionen zur SEO finden Sie als Systemadministrator:in auf derselben Seite, auf der Sie auch die Funktion generell einschalten, in der System-Administration unter:<br>
 `Administration > Module > SEO / OAI-PMH-Metadaten`
 
-Weitere Informationen finden Sie im Administrationshandbuch: [Modul SEO / OAI-PMH Metadaten](../../manual_admin/administration/Modules_OAI.de.md)
+Weitere Informationen finden Sie im Administrationshandbuch: [Modul SEO / OAI-PMH-Metadaten](../../manual_admin/administration/Modules_OAI.de.md)
 
 
 ## Wie gibt OpenOlat die Daten weiter?
@@ -121,7 +121,7 @@ OpenOlat übergibt der Suchmaschine den Link auf die Resource-Infoseite. Dann du
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
-[Modul SEO / OAI-PMH Metadaten >](../../manual_admin/administration/Modules_OAI.de.md)
+[Modul SEO / OAI-PMH-Metadaten >](../../manual_admin/administration/Modules_OAI.de.md)
 
 **Weiterführend**<br>
 [Kurseinstellungen - Tab Freigabe >](../../manual_user/learningresources/Course_Settings_Share/index.de.md)<br>

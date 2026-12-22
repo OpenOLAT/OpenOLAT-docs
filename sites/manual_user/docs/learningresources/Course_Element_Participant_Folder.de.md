@@ -8,20 +8,18 @@ Icon | :o_icon_o_pf_icon:
 Verfügbar seit | aktualisiert in Release 18.0
 Funktionsgruppe | [Kommunikation und Kollaboration](Course_Elements/Communication_and_Collaboration/index.de.md)
 Verwendungszweck | Dateiaustausch zwischen Teilnehmenden und Betreuenden (je Teilnehmer:in ein Abgabeordner und ein Rückgabeordner)
-Bewertbar | ja
+Bewertbar | nein
 Spezialität / Hinweis |
 
 
-Der Kursbaustein "Teilnehmer:innen Ordner" ermöglicht einen Dateiaustausch zwischen einzelnen Teilnehmenden und Betreuenden. Dafür stehen zwei Ordner zur Verfügung. Zum einen ist dies der "Teilnehmer:innen Abgabeordner", über den Teilnehmende Dateien an Betreuer:innen abgeben können. Zum anderen der "Betreuer:innen Rückgabeordner", in welchem die Betreuer:innen Dateien an alle Teilnehmer:innen gleichzeitig oder individuell zurückgeben können. Im Prinzip verbergen sich hinter diesem Kursbaustein zwei (Kursbaustein-) Ordner einmal mit Schreibberechtigung und einmal ohne, die jedoch nur für Betreuende und einen/eine einzelne(n) Teilnehmer:in sichtbar sind.
+Mit dem Kursbaustein "Teilnehmer:innen Ordner" tauschen Teilnehmende und Betreuer:innen Dateien aus. Jede teilnehmende Person hat dafür zwei eigene Ordner:
 
-Sofern Systemadministrator:innen in der System-Administration unter `Administration > Externe Werkzeuge > Dokumenteneditoren` einen entsprechenden Dokumenteneditor aktiviert haben, ist auch die Erstellung von unterschiedlichen Dateiformaten wie Word, Excel oder PowerPoint Dateien direkt in OpenOlat möglich. Jeder/jede Kursteilnehmer:in sieht hier nur den eigenen individuellen Ordner. Einreichungen von anderen Lernenden sind im Teilnehmer:innen Ordner, im Gegensatz zum Kursbaustein "Ordner", nicht sichtbar.
+* **Teilnehmer:innen Abgabeordner:** Hier gibt die Person Dateien an ihre Betreuer:innen ab.
+* **Betreuer:innen Rückgabeordner:** Hier legen die Betreuer:innen Dateien für die Person ab. Mit "Dokument an mehrere verteilen" geben sie eine Datei gleichzeitig an alle ausgewählten Teilnehmenden zurück.
 
-Der Kursbaustein Teilnehmer:innen Ordner kann im Bewertungswerkzeug auch in die Bewertung mit einbezogen werden.
+Teilnehmende sehen ihre eigenen beiden Ordner, Betreuer:innen die Ordner ihrer Teilnehmenden.
 
-
-!!! info "Hinweis"
-
-    Eine ähnliche Konfiguration der Abgabe von Dateien + Dateirückgabe durch Betreuer:innen kann auch mit dem Kursbaustein ["Aufgabe"](Course_Element_Task/index.de.md) umgesetzt werden, nur dass die Möglichkeiten des Aufgabenbausteins deutlich umfangreicher und komplexer sind.
+Betreuer:innen öffnen die Ordner im Kurs beim Kursbaustein oder im [Bewertungswerkzeug](Assessment_tool_overview/index.de.md). Soll die Abgabe mit Punkten bewertet werden, nehmen Sie den Kursbaustein ["Aufgabe"](Course_Element_Task/index.de.md).
 
 ## Tab "Ordner Einstellungen"
 

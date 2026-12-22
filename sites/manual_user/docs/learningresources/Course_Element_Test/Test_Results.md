@@ -7,31 +7,31 @@ Participants have worked on a test, and now the results need to be corrected, as
 
 !!! warning "Attention"
 
-    Once a test or self-test is included in a course, you can change it only to a very limited extent under "Edit learning resource". Therefore, if possible, include a test in a course only when it is completely finished.
+    As soon as someone has started a test or self-test as a participant, you can edit it only to a limited extent under "Edit learning resource". Therefore, finish a test completely before participants can start it.
 
-Why is that? If you could still add questions in an embedded test or mark other answers as correct, not all participants would have the same conditions. In addition, results already saved could no longer be uniquely assigned to a version of the test file. Therefore, editing of already included tests and self-tests is severely limited.
+You can still correct titles and the texts of questions and answers. Questions of the types "Hottext" and "Gap FIB text" are the exception: leave their text unchanged. From then on, the set of questions, the scores and the correct solutions are fixed. This way, all participants work on the same test, and every saved result belongs to a clearly identified version.
 
-If you nevertheless need to change a test for valid reasons, you have the following option:
+If you nevertheless need to change questions, scores or solutions, replace the test:
 
 ### Replacing tests that have already been edited [:octicons-tag-16:{ title="from Release 19.1.10 (OO-8400)" }](https://track.frentix.com/issue/OO-8400) {: #tab_replace_tests}
 
-If you want to change a test retrospectively, for example add new questions or correct incorrect answers, first copy the Test learning resource in the authoring area and edit the copy. Then integrate it into the desired course.
+First copy the Test learning resource in the authoring area and edit the copy. There you add new questions, for example, or correct a wrong solution.
 
-To do this, open the relevant course element in the course editor, switch to the "Test configuration" tab and click on "Replace". Select the prepared copy of the test.
+Then open the relevant course element in the course editor, switch to the "Test configuration" tab and click on "Replace". Select the prepared copy of the test.
 
 In the next step, two options are available:
 
-* **Controlled replacement**: All previous runs and evaluations become invalid, OpenOlat resets the evaluation form. You also receive the previous results as a ZIP download.
+* **Controlled replacement**: All previous test runs become invalid, including ongoing and suspended ones, and OpenOlat deletes the existing assessments. You receive the previous results as a ZIP download.
 
 * **Replace only**: OpenOlat replaces the test. Finished test runs remain valid, existing assessments remain unchanged. OpenOlat collects ongoing and suspended test runs and marks them as invalid.
 
 !!! warning "Attention"
 
-    With "Replace only", the existing assessments remain unchanged. Use this option with caution. If, for example, 12 points can now be achieved and previously only 10, a maximum of 10 points is still entered in the course. Such entries lead to confusion and must be corrected manually.
+    Select "Replace only" if the same score can be achieved in the new test as before. If, for example, 10 points could be achieved before and 12 can be achieved now, the existing assessments still show a maximum of 10 points. You then correct these assessments by hand in the assessment tool.
 
-Before the replacement, a dialog informs you of the effects, which you explicitly confirm.
+Below the options, the dialog shows the impact, which you explicitly confirm. With "Replace and publish", OpenOlat replaces the test and publishes the course element immediately.
 
-**Example:**
+**Example of the controlled replacement:**
 ![Impact of the controlled replacement and comparison of the current and the new test with messages on question types and score](../assets/course_element_test_replace_resource1_v2_en.png){ class="shadow lightbox" title="Replace test dialog in the course editor, Test configuration tab · 2026.11.03" }
 
 After the replacement, the link "Show history" also appears next to the "Replace" button. What it shows is described in the section [Test history](#history).

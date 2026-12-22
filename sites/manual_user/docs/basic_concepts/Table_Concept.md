@@ -39,7 +39,7 @@ If the browser window is narrower than 540 pixels, for example on a smartphone, 
 
 "Close" closes the dialog. The dialog does not offer "Save filter". You create your own filter tab in a wider window.
 
-In a wider window you find the same settings directly above the list: the filters in the filter bar, the sorting in the [sort button](#sorting) and the columns in the gear "Customize columns".
+In a wider window you find the same settings directly above the list: the filters in the filter bar, the sorting in the [sort button](#sorting) and the columns in the gear "Displayed columns".
 
 ## Filter tabs {: #filter_tabs}
 
@@ -54,7 +54,7 @@ The sorting determines the order of the entries, for example the newest first or
 The sort button stands at the top right above the list. It has two parts so that you can reverse the direction with one click without opening the menu:
 
 - **Left part:** It names the active criterion, and the arrow symbol shows the direction. When you move the mouse over it, the direction appears as text, "Ascending" or "Descending". A click on the left part reverses the direction.
-- **Right part:** The downward arrow (on mouse-over "Sort table") opens the menu. At the top of the menu stand the criteria of the list that do not correspond to a single column, for example "Relevance". After the separator follow all sortable columns of the list, including columns you have hidden under "Customize columns".
+- **Right part:** The downward arrow (on mouse-over "Sort table") opens the menu. At the top of the menu stand the criteria of the list that do not correspond to a single column, for example "Relevance". After the separator follow all sortable columns of the list, including columns you have hidden under "Displayed columns".
 
 A click on another criterion in the menu makes it the active criterion. A click on the active criterion reverses the direction. Only the active criterion carries the arrow symbol in the menu.
 

@@ -3,13 +3,14 @@
 Im Bewertungswerkzeug bewerten Besitzer:innen und Betreuer:innen eines Kurses die Leistungen der Teilnehmenden. Welche Möglichkeiten Sie dabei haben, hängt vom Kursbaustein ab. Im Bewertungswerkzeug bewerten Sie diese Kursbausteine:
 
 * Checkliste
-* Bewertung
+* Kursbaustein "Bewertung"
 * Portfolioaufgabe
 * Kursbaustein "Struktur" sowie gesamte Kursbewertung
-* Kursbaustein "Teilnehmer:innen Ordner"
 * Integrierte externe Bausteine wie SCORM und LTI
 * [Aufgabe und Gruppenaufgabe](Assessing_tasks_and_group_tasks.de.md)
 * [Tests](Assessing_tests.de.md)
+
+Beim Kursbaustein ["Teilnehmer:innen Ordner"](Course_Element_Participant_Folder.de.md) öffnen Sie im Bewertungswerkzeug die abgegebenen Dateien einer Person und legen Dateien in ihren Rückgabeordner. Soll die Abgabe mit Punkten bewertet werden, nehmen Sie den Kursbaustein "Aufgabe".
 
 Zuerst folgt das 3-Punkte-Menü, das für alle Kursbausteine gilt, danach die Besonderheiten der einzelnen Kursbausteine. Die Bewertung von Aufgaben, Gruppenaufgaben und Tests beschreiben eigene Seiten.
 

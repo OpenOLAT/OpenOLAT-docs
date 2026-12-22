@@ -338,7 +338,7 @@ If you leave the option empty, these persons continue writing while the exam end
 [How do I prepare an exam with the Safe Exam Browser (SEB)? >](../../manual_how-to/SEB/SEB.md)<br>
 [Toolbar: Events >](../learningresources/Toolbar_Events.md)<br>
 [Course Settings - Tab Execution >](Course_Settings_Execution.md)<br>
-[Module Events / Absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
+[Module Events and absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
 [Assessment tool - overview >](Assessment_tool_overview/index.md)<br>
 [Evaluate and manage tests >](Course_Element_Test/Test_Results.md)<br>
 [Roles and Rights: Which roles are available? >](../basic_concepts/Roles/index.md)<br>

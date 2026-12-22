@@ -27,12 +27,12 @@ Ein **Kursbaustein** "Test" referenziert immer eine Test-**Lernressource**. Beim
 **Das zentrale Problem:** Wenn Teilnehmer:innen den Test bereits gestartet oder abgeschlossen haben, existieren Bewertungsdaten, die auf den Inhalt des alten Tests (Fragen, Punktzahlen) abgestimmt sind. Nach dem Austausch passen diese Daten möglicherweise nicht mehr zum neuen Test. Das kann zu Inkonsistenzen in der Bewertung führen.
 
 **Beispiel:**<br>
-Sie möchten in einem Test eine zusätzliche Frage einfügen. Teilnehmer:innen, die den Test noch vor dieser Bearbeitung absolviert haben, konnten die Frage gar nie sehen und Punkte für diese Frage erwerben. In einem bereits von Teilnehmer:innen abgegebenen Test die Fragen nachträglich zu ändern, ist Urkundenfälschung und darf keinesfalls passieren. Deshalb schränkt OpenOlat die Bearbeitung ein, sobald eine Test-Lernressource verwendet wird: Fragen lassen sich dann weder hinzufügen noch löschen, kopieren oder verschieben.
+Sie möchten in einem Test eine zusätzliche Frage einfügen. Wer den Test schon vorher absolviert hat, konnte für diese Frage keine Punkte erwerben. Deshalb lässt sich ein Test nur noch eingeschränkt bearbeiten, sobald ihn jemand als Teilnehmer:in gestartet hat. Titel und Texte der Fragen und Antworten können Sie weiterhin korrigieren. Ausgenommen sind Fragen vom Typ "Hottext" und "Lückentext": Lassen Sie deren Text unverändert. Die Zusammenstellung der Fragen, die Punkte und die richtigen Lösungen stehen ab dann fest.
 
 Als Faustregel gilt deshalb:
 
-* **Noch kein/keine Teilnehmer:in hat den Test absolviert:** Ein Austausch ist unproblematisch, es sind keine Vorbereitungen notwendig.
-* **Teilnehmer:innen haben den Test bereits absolviert:** Vor dem Austausch sorgfältig abwägen. Gegebenenfalls können Daten zurückgesetzt werden. Wenn eine Test-Lernressource ausgetauscht werden soll, gibt es in OpenOlat einen eigenen Prozess, der auch die Archivierung von Daten vor dem Austausch umfasst.
+* **Noch niemand hat den Test gestartet:** Sie können den Test direkt austauschen, siehe [Schritt 3](#exchange_resource).
+* **Teilnehmer:innen haben den Test bereits gestartet:** Prüfen Sie zuerst die [vorhandenen Testdaten](#check_existing_data) und entscheiden Sie, ob alle den [neuen Test nochmals machen](#reset_data) müssen. Beim kontrollierten Austausch archiviert OpenOlat die bisherigen Daten.
 
 [Zum Seitenanfang ^](#exchange_tests)
 

@@ -110,6 +110,6 @@ Eine betreute Person finden Sie über das Suchfeld "Wen möchten Sie coachen?" n
 [Rollen und Rechte >](../../basic_concepts/Roles/index.de.md)<br>
 [Übersichtsseiten und Widgets >](../../basic_concepts/Dashboard_Concept.de.md)<br>
 [Course Planner: Dashboard >](../Course_Planner_Dashboard.de.md)<br>
-[Modul Termine / Absenzen >](../../../manual_admin/administration/Modules_Events_and_Absences.de.md)
+[Modul Termine und Absenzen >](../../../manual_admin/administration/Modules_Events_and_Absences.de.md)
 
 [Zum Seitenanfang ^](#coaching)

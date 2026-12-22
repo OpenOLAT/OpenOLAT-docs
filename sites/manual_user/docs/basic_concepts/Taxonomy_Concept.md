@@ -162,7 +162,7 @@ In the catalog, people narrow the offers down to a subject with filters. Which f
 
 Anyone who assigns events to subjects chooses from the taxonomies of the area the event belongs to. For an event of a course, these are the taxonomies of Learning resources / Catalog, for an event of an implementation the taxonomies of the Course Planner. If an event belongs to both, both are available for selection.
 
-In the lists of events, the column "Subjects" and the filter "Subject paths" are hidden at first. You show the column via "Customize columns", the filter via "More...". The filter always offers the taxonomy levels of the taxonomies of the Course Planner, also for the events of courses. If the column and the filter are missing under "Customize columns" and "More..." as well, no taxonomy is linked for the Course Planner.
+In the lists of events, the column "Subjects" and the filter "Subject paths" are hidden at first. You show the column via "Displayed columns", the filter via "More...". The filter always offers the taxonomy levels of the taxonomies of the Course Planner, also for the events of courses. If the column and the filter are missing under "Displayed columns" and "More..." as well, no taxonomy is linked for the Course Planner.
 
 ![In the list of events of an implementation, the column Subjects is shown and the filter Subject paths is open with the subject English](assets/taxonomy_concept_events_v1_en.png){ class="shadow lightbox" title="Course Planner, tab Events of an implementation · 2026.10.09" }
 

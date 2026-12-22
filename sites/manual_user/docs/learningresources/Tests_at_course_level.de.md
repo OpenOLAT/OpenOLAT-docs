@@ -40,11 +40,11 @@ Ob und in welcher Form die Teilnehmenden ihre Testergebnisse sehen, legen Sie im
 
 !!! warning "Achtung"
 
-    Sobald ein Test oder Selbsttest in einen Kurs eingebunden ist, lässt er sich nur noch sehr eingeschränkt ändern. Binden Sie einen Test deshalb möglichst erst in einen Kurs ein, wenn er vollständig fertiggestellt ist.
+    Sobald jemand einen Test oder Selbsttest als Teilnehmer:in gestartet hat, lässt er sich nur noch eingeschränkt bearbeiten. Stellen Sie einen Test deshalb vollständig fertig, bevor Teilnehmende ihn starten können.
 
 Was folgt, sobald Teilnehmende einen Test bearbeitet haben, beschreibt die Seite [Tests auswerten und verwalten](Course_Element_Test/Test_Results.de.md):
 
-* [Änderungen an Tests und Selbsttests](Course_Element_Test/Test_Results.de.md#changes): warum sich ein eingebundener Test kaum noch ändern lässt und wie Sie ihn mit "Ersetzen" austauschen.
+* [Änderungen an Tests und Selbsttests](Course_Element_Test/Test_Results.de.md#changes): warum sich ein bereits gestarteter Test nur noch eingeschränkt bearbeiten lässt und wie Sie ihn mit "Ersetzen" austauschen.
 * [Tests einsehen und bewerten](Course_Element_Test/Test_Results.de.md#assess): Testläufe im Bewertungswerkzeug, im Kursbaustein und im Coaching bewerten.
 * [Test-Historie](Course_Element_Test/Test_Results.de.md#history): frühere Ergebnisse und Teststatistiken nach dem Austausch einer Test-Lernressource.
 * [Testergebnisse archivieren](Course_Element_Test/Test_Results.de.md#archive): Testergebnisse über die Kursarchivierung oder die Teststatistiken sichern.

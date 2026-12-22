@@ -12,7 +12,7 @@ The "Coaching" entry appears as soon as at least one of these points applies to 
 * **Coaching in a course**: You are a coach in a course with the status "Access for coach", "Published" or "Finished".
 * **Ownership of a learning resource**: You are the owner of a course or of another learning resource. The status does not matter; only learning resources in the trash are excluded.
 * **Organisation role**: You are a line manager or an education manager, and the Organisations module is switched on.
-* **Events**: You are entered as a teacher for an event, and the module Events / Absences is switched on.
+* **Events**: You are entered as a teacher for an event, and the module "Events and absences" is switched on.
 * **Course Planner**: You are a master coach in an implementation, and the Course Planner module is switched on.
 * **User relation**: A user relation assigns another person to you, for example as a mentor.
 * **Correction workflow**: You are entered as a corrector for a test, and the correction workflow is switched on system-wide.
@@ -49,13 +49,13 @@ One role that meets the condition of a button is enough. You can have several ro
 | "Courses" | You see it as an owner, coach or master coach. As a line manager or education manager alone, it does not appear; you then find your people under "People". | none |
 | "Educational products" | You see it as a master coach, coach or course owner of an implementation. A role only in a course is not enough. | Course Planner module switched on. Implementations of type Single course do not count. |
 | "Groups" | You see it as a coach of a group linked to a course, and as the owner of a course to which a group is linked. | The list behind it only shows groups with participants, see [Coaching - Groups](../Coaching_Groups.md). |
-| "Events / Absences" | You see it as a teacher of an event or as a master coach. | Module Events / Absences switched on; as a master coach, also the Course Planner module. |
+| "Events / Absences" | You see it as a teacher of an event or as a master coach. | Module "Events and absences" switched on; as a master coach, also the Course Planner module. |
 | "Assessment orders" | You see it as an owner or coach or as a corrector of a test. | For correctors, the correction workflow must be switched on system-wide. |
 | "Pending memberships" | You see it as a line manager, as an education manager or with a role from a user relation, in each case only with the right "Pending course booking orders". | Course Planner module and offer type "Invoice" switched on. |
 | "Reports" | You see it as an owner, coach or master coach. Line managers, education managers and roles from a user relation need the right "Absence report" or "Booking orders report" for it. | none |
 | "Order management" | You see it as an administrator, learning resource manager or principal, or as the owner of a test with the correction workflow switched on. | For owners of a test, the correction workflow must be switched on system-wide. |
 | Widget "Courses" | You see it as an owner, coach or master coach. | none |
-| Widget "Events" | You see it as a teacher of an event if you are also an owner, coach or master coach. | Module Events / Absences switched on. |
+| Widget "Events" | You see it as a teacher of an event if you are also an owner, coach or master coach. | Module "Events and absences" switched on. |
 
 The rights of line managers and education managers only apply to the organisations in which they have this role. System administrators set these rights in the Organisations module; which rights exist is described in [The rights in detail](../../../manual_admin/administration/Modules_Organisations.md#rights_linemanager). Roles from a user relation receive their rights with the role, see [Module Role user to user](../../../manual_admin/administration/Modules_Role_User_To_User.md).
 

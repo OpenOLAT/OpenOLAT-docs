@@ -84,16 +84,16 @@ If several exam dates take place at the same time, create a separate assessment 
 
 ## Can I run through the exam once as a trial? {: #test_run}
 
-As an author, you understandably want to first call up a completed test yourself as a trial or have someone check it. However, this leads to a problem:
+Yes. With these two ways, the test still counts as "unused", and you can edit it without restrictions afterwards:
 
-As soon as a test has been filled in and completed once by exam participants, results are saved. If the test is subsequently expanded, e.g. by one question, these participants will have worked on and completed a different version. They may not have passed the test according to the new, expanded version, but were never able to see and answer the additionally added questions. Tests changed after the fact would constitute forgery of documents, which is why OpenOlat does not allow any editing of tests once they have been used.
+* **Run through it yourself:** As an owner, open the test learning resource directly, or select the tab "Preview" of the course element "Test" in the course.
+* **Have others test it:** Copy the test learning resource in the authoring area and have the selected people test with the copy.
 
-As long as you as an author switch to the participant view and do not save any results, the test counts as "unused".<br>
-However, if you have your test filled in as a trial "under real conditions" or by selected people, the test learning resource counts as "used" and can no longer be modified. You should be aware of this.
+!!! warning "Attention"
 
-If you nevertheless want to do a trial run with your test, your way out is to create a copy of the test learning resource and test with that copy. This way the actual test remains "unused" and you can continue to modify the learning resource.
+    As soon as someone starts the test as a participant, it counts as "used" and can only be edited to a limited extent. This also applies if you switch to the "Participant view" in the course yourself and start the test there. You can still correct titles and the texts of questions and answers. Questions of the types "Hottext" and "Gap FIB text" are the exception: leave their text unchanged. From then on, the set of questions, the scores and the correct solutions are fixed.
 
-You can find more information on how to proceed here:<br>
+If a test that has already been started has to be replaced, these instructions help:<br>
 [How do I exchange a test? >](../../manual_how-to/exchange_tests/exchange_tests.md)<br>
 
 [Go to the top of the page ^](#exam_preparation)
@@ -317,11 +317,11 @@ The graphic under ["How do the times of an exam fit together?"](#exam_times) sho
 
 ## What do I do if test questions were faulty and an adjustment should be made afterwards? {: #questions_with_mistakes}
 
-If an exam has already been worked on by some participants, the exam or a question itself can no longer be changed.
+If participants have already started the exam, you can still correct titles and the texts of questions and answers in the test. Questions of the types "Hottext" and "Gap FIB text" are the exception: leave their text unchanged. The set of questions, the scores and the correct solutions are fixed. Depending on the error, proceed as follows:
 
-* If it is a simple error (e.g. a typo) that can easily still be communicated to all participants, informing all exam participants is a good option. Either verbally in the exam room or, for example, in the exam chat. (See [communication during an exam](../../manual_how-to/communication_during_exam/communication_during_exam.md)).
+* In the case of a simple error (e.g. a typo), tell all exam participants the corrected wording, verbally in the exam room or in the exam chat (see [communication during an exam](../../manual_how-to/communication_during_exam/communication_during_exam.md)). Then correct the text in the test. The correction is only certain to be visible to persons who start the test afterwards.
 
-* If a question cannot be solved at all because of the error, the way out remains that all participants receive, for example, the full number of points intended for this question. For this, you assess the question by hand in the assessment tool. Inform the participants during the running exam and then grade the question as announced. It is advisable to supplement the awarding of the points with a corresponding comment giving the reason.<br>
+* If the error makes a question unsolvable, inform the participants during the running exam how you will assess the question. Afterwards, award the points by hand in the assessment tool, for example the full score for everyone, and give the reason in a comment.<br>
 (See ["This is how you assess the solutions starting from a specific course element"](../../manual_user/learningresources/Assessment_of_learners.md#assess_solutions)).
 
 * Is the test so faulty that the test learning resource should be exchanged?<br>

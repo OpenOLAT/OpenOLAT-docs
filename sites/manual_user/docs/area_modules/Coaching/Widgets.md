@@ -21,7 +21,7 @@ Displayed are only events for which you are entered as a teacher yourself, and o
 
     The widget with the same name "Events" in the Course Planner selects the events differently: there you see events from educational products for which you are administrator, absence manager, owner or coach. See [Course Planner: Dashboard](../Course_Planner_Dashboard.md#widget_events).
 
-The widget only appears if the module Events / Absences is switched on system-wide.
+The widget only appears if the module "Events and absences" is switched on system-wide.
 
 ### Header and day display [:octicons-tag-16:{ title="from Release 21.2 (OO-9950)" }](https://track.frentix.com/issue/OO-9950) {: #widget_events_header}
 
@@ -109,6 +109,6 @@ Below the widgets, the button "Edit overview" takes you to the edit mode. Use it
 
 **Further reading**<br>
 [Coaching - Overview >](index.md)<br>
-[Module Events / Absences >](../../../manual_admin/administration/Modules_Events_and_Absences.md)
+[Module Events and absences >](../../../manual_admin/administration/Modules_Events_and_Absences.md)
 
 [To the top of the page ^](#widgets_page)

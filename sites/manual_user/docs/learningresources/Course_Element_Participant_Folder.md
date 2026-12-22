@@ -8,22 +8,19 @@ Icon | :o_icon_o_pf_icon:
 Available since | updated in release 18.0
 Functional group | [Communication and collaboration](Course_Elements/Communication_and_Collaboration/index.md)
 Purpose | File exchange between participants and coaches (per participant a drop box and a return box)
-Assessable | yes
+Assessable | no
 Specialty / Note |
 
 
 
-The course element "Participant folder" enables a file exchange between individual participants and coaches. Two folders are available for this. One is the "Participant drop box", through which participants can submit files to coaches. The other is the "Coach return box", in which coaches can return files to all participants at once or individually. In principle, this course element hides two (course element) folders, one with write permission and one without, which are visible only to coaches and one individual participant.
+With the course element "Participant folder", participants and coaches exchange files. Each participant has two folders of their own for this:
 
-Provided that system administrators have activated a corresponding document editor in the system administration under `Administration > External tools > Document editors`, it is also possible to create different file formats such as Word, Excel or PowerPoint files directly in OpenOlat. Each course participant sees only their own individual folder here. Unlike in the course element "Folder", submissions from other learners are not visible in the participant folder.
+* **Participant drop box:** Here the person submits files to their coaches.
+* **Coach return box:** Here the coaches place files for the person. With "Bulk upload", they return a file to all selected participants at once.
 
-The course element "Participant folder" can also be included in the assessment via the assessment tool.
+Participants see their own two folders, coaches the folders of their participants.
 
-
-!!! info "Note"
-
-    A similar configuration for submitting and returning files via coaches can also be implemented with the course element ["Task"](Course_Element_Task/index.md), except that the possibilities of the task element are considerably more extensive and complex.
-
+Coaches open the folders in the course at the course element or in the [assessment tool](Assessment_tool_overview/index.md). If the submission is to be assessed with a score, use the course element ["Task"](Course_Element_Task/index.md).
 
 ## Tab "Folder settings"
 

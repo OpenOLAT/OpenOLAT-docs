@@ -36,10 +36,10 @@ The table shows what the info page consists of, from top to bottom. The column "
 | [Get started](Get_Started.md) with booking or opening [:octicons-tag-16:{ title="from Release 20.2 (OO-9042)" }](https://track.frentix.com/issue/OO-9042){:target="_blank"} | yes | automatic, offers under Tab "Share" | no |
 | [My educational product](My_Educational_Product.md) with [Cancel booking](My_Educational_Product.md#cancel_booking) | no | implementation only: automatic for participants if the offer allows cancellation | no |
 | [My course](My_Course.md): progress, status, score, grade, groups and [Leave course](My_Course.md#leave_course) | no | automatic for members; progress, status, score and grade course only | no |
-| Events | yes | course only: Tab "Info", "Display on info page" | Events / Absences |
+| Events | yes | course only: Tab "Info", "Display on info page" | Events and absences |
 | **Facts** | | | |
 | Execution period | yes | course only: Tab "Execution" | no |
-| Events | yes | course only: Tab "Info", "Display on info page" | Events / Absences |
+| Events | yes | course only: Tab "Info", "Display on info page" | Events and absences |
 | Location | yes | course only: Tab "Execution", field "Location" | no |
 | Authors / taught by | yes | Tab "Info" | no |
 | Main language | yes | Tab "Info" | no |
@@ -60,7 +60,7 @@ The table shows what the info page consists of, from top to bottom. The column "
 | Rating | yes | automatic | Rating |
 | Comments | yes | automatic | Comment |
 
-Some elements only appear once system administrators have switched on the corresponding module in the system administration. System administrators switch on rating and comments in the [Module Learning resource](../../../manual_admin/administration/Modules_Learning_Resource.md), licenses under [Licenses](../../../manual_admin/administration/Licenses.md), subjects in the [Module Taxonomy](../../../manual_admin/administration/Modules_Taxonomy.md). Events require the [Module Events / Absences](../../../manual_admin/administration/Modules_Events_and_Absences.md). System administrators set up credit points in the [e-Assessment Administration](../../../manual_admin/administration/e-Assessment_Credit_Points.md).
+Some elements only appear once system administrators have switched on the corresponding module in the system administration. System administrators switch on rating and comments in the [Module Learning resource](../../../manual_admin/administration/Modules_Learning_Resource.md), licenses under [Licenses](../../../manual_admin/administration/Licenses.md), subjects in the [Module Taxonomy](../../../manual_admin/administration/Modules_Taxonomy.md). Events require the [Module Events and absences](../../../manual_admin/administration/Modules_Events_and_Absences.md). System administrators set up credit points in the [e-Assessment Administration](../../../manual_admin/administration/e-Assessment_Credit_Points.md).
 
 The info page does not show technical details such as the ID, the external link and the responsible persons. They are in the window "About this course", see [About this course: Open the window](../Technical_Information_on_Resources_and_Usage.md#open).
 
@@ -169,7 +169,7 @@ The details on usage, for example in which courses the learning resource is embe
 [Module Learning resource >](../../../manual_admin/administration/Modules_Learning_Resource.md)<br>
 [Licenses >](../../../manual_admin/administration/Licenses.md)<br>
 [Module Taxonomy >](../../../manual_admin/administration/Modules_Taxonomy.md)<br>
-[Module Events / Absences >](../../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
+[Module Events and absences >](../../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
 [e-Assessment Administration: Credit points >](../../../manual_admin/administration/e-Assessment_Credit_Points.md)<br>
 [About this course: Technical information and usage >](../Technical_Information_on_Resources_and_Usage.md)<br>
 [Course Planner: Implementations >](../../area_modules/Course_Planner_Implementations/index.md)<br>

@@ -36,10 +36,10 @@ Die Tabelle zeigt, woraus die Infoseite besteht, von oben nach unten. Die Spalte
 | [Los geht's](Get_Started.de.md) mit Buchen oder Öffnen [:octicons-tag-16:{ title="ab Release 20.2 (OO-9042)" }](https://track.frentix.com/issue/OO-9042){:target="_blank"} | ja | automatisch, Angebote unter Tab "Freigabe" | nein |
 | [Mein Bildungsprodukt](My_Educational_Product.de.md) mit [Buchung stornieren](My_Educational_Product.de.md#cancel_booking) | nein | nur Durchführung: automatisch für Teilnehmende, wenn das Angebot die Stornierung erlaubt | nein |
 | [Mein Kurs](My_Course.de.md): Fortschritt, Status, Punkte, Note, Gruppen und [Kurs verlassen](My_Course.de.md#leave_course) | nein | automatisch für Mitglieder; Fortschritt, Status, Punkte und Note nur Kurs | nein |
-| Termine | ja | nur Kurs: Tab "Info", "Auf Infoseite anzeigen" | Termine / Absenzen |
+| Termine | ja | nur Kurs: Tab "Info", "Auf Infoseite anzeigen" | Termine und Absenzen |
 | **Fakten** | | | |
 | Durchführungszeitraum | ja | nur Kurs: Tab "Durchführung" | nein |
-| Termine | ja | nur Kurs: Tab "Info", "Auf Infoseite anzeigen" | Termine / Absenzen |
+| Termine | ja | nur Kurs: Tab "Info", "Auf Infoseite anzeigen" | Termine und Absenzen |
 | Ort | ja | nur Kurs: Tab "Durchführung", Feld "Durchführungsort" | nein |
 | Autor:innen / Durchführung mit | ja | Tab "Info" | nein |
 | Hauptsprache | ja | Tab "Info" | nein |
@@ -60,7 +60,7 @@ Die Tabelle zeigt, woraus die Infoseite besteht, von oben nach unten. Die Spalte
 | Bewertung | ja | automatisch | Bewertung |
 | Kommentare | ja | automatisch | Kommentar |
 
-Einige Elemente erscheinen erst, wenn Systemadministrator:innen das zugehörige Modul in der System-Administration eingeschaltet haben. Bewertung und Kommentare schalten Systemadministrator:innen im [Modul Lernressource](../../../manual_admin/administration/Modules_Learning_Resource.de.md) ein, Lizenzen unter [Lizenzen](../../../manual_admin/administration/Licenses.de.md), Fachbereiche im [Modul Taxonomie](../../../manual_admin/administration/Modules_Taxonomy.de.md). Termine setzen das [Modul Termine / Absenzen](../../../manual_admin/administration/Modules_Events_and_Absences.de.md) voraus. Kreditpunkte richten Systemadministrator:innen in der [e-Assessment Administration](../../../manual_admin/administration/e-Assessment_Credit_Points.de.md) ein.
+Einige Elemente erscheinen erst, wenn Systemadministrator:innen das zugehörige Modul in der System-Administration eingeschaltet haben. Bewertung und Kommentare schalten Systemadministrator:innen im [Modul Lernressource](../../../manual_admin/administration/Modules_Learning_Resource.de.md) ein, Lizenzen unter [Lizenzen](../../../manual_admin/administration/Licenses.de.md), Fachbereiche im [Modul Taxonomie](../../../manual_admin/administration/Modules_Taxonomy.de.md). Termine setzen das [Modul Termine und Absenzen](../../../manual_admin/administration/Modules_Events_and_Absences.de.md) voraus. Kreditpunkte richten Systemadministrator:innen in der [e-Assessment Administration](../../../manual_admin/administration/e-Assessment_Credit_Points.de.md) ein.
 
 Technische Angaben wie die ID, den externen Link und die Verantwortlichen zeigt die Infoseite nicht. Sie stehen im Fenster "Über diesen Kurs", siehe [Über diesen Kurs: Fenster öffnen](../Technical_Information_on_Resources_and_Usage.de.md#open).
 
@@ -169,7 +169,7 @@ Die Angaben zur Verwendung, etwa in welchen Kursen die Lernressource eingebunden
 [Modul Lernressource >](../../../manual_admin/administration/Modules_Learning_Resource.de.md)<br>
 [Lizenzen >](../../../manual_admin/administration/Licenses.de.md)<br>
 [Modul Taxonomie >](../../../manual_admin/administration/Modules_Taxonomy.de.md)<br>
-[Modul Termine / Absenzen >](../../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
+[Modul Termine und Absenzen >](../../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
 [e-Assessment Administration: Kreditpunkte >](../../../manual_admin/administration/e-Assessment_Credit_Points.de.md)<br>
 [Über diesen Kurs: Technische Informationen und Verwendung >](../Technical_Information_on_Resources_and_Usage.de.md)<br>
 [Course Planner: Durchführungen >](../../area_modules/Course_Planner_Implementations/index.de.md)<br>

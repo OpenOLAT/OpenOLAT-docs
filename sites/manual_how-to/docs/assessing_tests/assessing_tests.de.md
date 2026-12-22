@@ -196,7 +196,6 @@ Mit dem **Bewertungswerkzeug** können verschiedene **bewertbare Kursbausteine**
 * Bewertung
 * Portfolioaufgabe
 * Kursbaustein "Struktur", sowie der gesamte Kurs
-* Kursbaustein "Teilnehmer:innen Ordner"
 * Integrierte externe Bausteine wie SCORM
 * Aufgabe und Gruppenaufgabe
 * Tests

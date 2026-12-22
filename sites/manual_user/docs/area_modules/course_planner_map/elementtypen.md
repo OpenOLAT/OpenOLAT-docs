@@ -11,7 +11,7 @@ Create an element type with title and reference via "Add new type" and define un
 
 ## Prerequisites
 
-The Course Planner must be activated. For the absence management feature, the Absence management module must be active.
+The Course Planner must be activated. For the absence management feature, the module "Events and absences" must be active.
 
 ## Where do I find the setting
 

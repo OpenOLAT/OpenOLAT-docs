@@ -61,7 +61,7 @@ Each field and each group carries the checkbox "Change". Only when you tick it d
 * "Authors / taught by", "Main language" and "Expenditure of work": text fields for all types of learning resources. The entry replaces the previous value in all selected learning resources.
 * "Display on info page": "Events", "Meet your teachers", "Certificate" and "Credit points".
 * "Members displayed as teacher": "Teachers in events", "Coaches" and "Course owners".
-* "Release OER catalogues and search engines": "On" or "Off" for all selected learning resources. The field only appears if the OAI-PMH module is enabled.
+* "Release OER catalogues and search engines": "On" or "Off" for all selected learning resources. The field only appears if the OAI-PMH interface is switched on in the module "SEO / OAI-PMH metadata".
 
 For the settings under "Display on info page" and "Members displayed as teacher", you choose "No change", "On" or "Off" for each setting. "No change" is preselected and leaves the setting in each course as it is. If you set "Meet your teachers" to "On", the wizard requires at least one role set to "On" under "Members displayed as teacher". OpenOlat only changes the roles in courses in which "Meet your teachers" is switched on or is switched on in this run.
 

@@ -110,6 +110,6 @@ You find a person you coach via the search field "Who do you want to coach?" nex
 [Roles and Rights >](../../basic_concepts/Roles/index.md)<br>
 [Overview pages and widgets >](../../basic_concepts/Dashboard_Concept.md)<br>
 [Course Planner: Dashboard >](../Course_Planner_Dashboard.md)<br>
-[Module Events / Absences >](../../../manual_admin/administration/Modules_Events_and_Absences.md)
+[Module Events and absences >](../../../manual_admin/administration/Modules_Events_and_Absences.md)
 
 [To the top of the page ^](#coaching)

@@ -24,7 +24,7 @@
 
 ---
 
-## The SEB - What is it? [:octicons-tag-16:{ title="from Release 10.2 (OO-1349)" }](https://track.frentix.com/issue/OO-1349){:target="_blank"} {: #SEB_description}
+## The SEB - What is it? {: #SEB_description}
 
 Instead of performing an online exam with browsers such as Edge, Firefox, Safari or Chrome, the [Safe Exam Browser](http://www.safeexambrowser.org) can be made mandatory to call up the OpenOlat online exam. This special browser makes it possible to disable the ability to access other websites or functions such as copy & paste during the exam period (kiosk mode). This prevents the use of unauthorized sources during an exam. 
 
@@ -99,12 +99,10 @@ The suggested settings can be set in the system administration. They can therefo
 
 #### SEB configuration {: #type_of_use}
 
-Define where the SEB takes its settings for this exam from:
-
-- **From template (recommended)**: The settings come from a template of the system administration or from your own SEB-File. OpenOlat checks the validity via the config key.
-- **Customised**: You put together the settings for this exam yourself. They are prefilled with the values of the default template if this is a form.
-- **With manual keys**: You use your own SEB-File that is maintained outside of OpenOlat and enter its Safe Exam Browser Keys in OpenOlat. (More about this on the [manufacturer's website](http://www.safeexambrowser.org).) In this case, apart from the information text, the configuration options listed below are unnecessary.
-
+Define where the SEB takes its settings for this exam from:<br>
+**From template (recommended)**: The settings come from a template of the system administration or from your own SEB-File. OpenOlat checks the validity via the config key.<br>
+**Customised**: You put together the settings for this exam yourself. They are prefilled with the values of the default template if this is a form.<br>
+**With manual keys**: You use your own SEB-File that is maintained outside of OpenOlat and enter its Safe Exam Browser Keys in OpenOlat. (More about this on the [manufacturer's website](http://www.safeexambrowser.org).) In this case, apart from the information text, the configuration options listed below are unnecessary.<br>
 Complete `.seb configuration files` can also be imported as templates in the system administration, see [Assessment management](../../manual_admin/administration/e-Assessment_AssessmentMgmt.md#tab_seb).
 
 !!! note "Note"
@@ -112,21 +110,21 @@ Complete `.seb configuration files` can also be imported as templates in the sys
 
 #### Template {: #template}
 
-With "From template (recommended)", you choose the source with two buttons:
-
-- **System**: Select one of the SEB configuration templates provided in the system administration from the dropdown. The template marked as default is preselected.
-- **Custom**: Upload your own unencrypted SEB-File with "Upload". OpenOlat displays its settings read-only.
+With "From template (recommended)", you choose the source with two buttons:<br>
+**System**: Select one of the SEB configuration templates provided in the system administration from the dropdown. The template marked as default is preselected.<br>
+**Custom**: Upload your own unencrypted SEB-File with "Upload". OpenOlat displays its settings read-only.
 
 #### Template type {: #configuration}
 
 Shows whether the template is a "Form" or a "SEB-File". For a form, the button "Create a copy and customise it" appears next to it. It takes the values of the template into a "Customised" configuration that you can change for this exam.
 
-The following four fields are under the legend **"Assessment mode-specific configuration"** and only apply to this assessment mode. With a form from the system, the exam takes "Information for participants", "Allow the exit of SEB" and the password from the template; only "Downloadable configuration file" can be changed then. With a SEB-File and with "Customised", the exam saves its own values.
+!!! info "Assessment mode-specific configuration"
+
+    The following four fields are under the legend **"Assessment mode-specific configuration"** and only apply to this assessment mode. With a form from the system, the exam takes "Information for participants", "Allow the exit of SEB" and the password from the template; only "Downloadable configuration file" can be changed then. With a SEB-File and with "Customised", the exam saves its own values.
 
 #### Downloadable configuration file {: #downloadable_config_file}
 
-If "Yes" is selected here, the configuration file can be downloaded from OpenOlat by the exam participants when the assessment mode is started. Authors can also download the file at any time and send it to the exam participants. See [Step 6](#download_SEB_configfile).
-
+If "Yes" is selected here, the configuration file can be downloaded from OpenOlat by the exam participants when the assessment mode is started. Authors can also download the file at any time and send it to the exam participants. See [Step 6](#download_SEB_configfile).<br>
 If "No" is selected here, the download option is no longer available for participants, but is still available for authors, as described in [Step 6](#download_SEB_configfile).
 
 #### Information for participants {: #information_for_participants}
@@ -140,16 +138,16 @@ If there is no risk of abuse (mutual assistance), exam participants can be allow
 
 #### Password for quitting {: #password_for_quitting}
 
-This input field is only displayed as a configuration option if exiting the SEB has been permitted.
-If exam participants click the Quit button to end the SEB restrictions, they will be prompted to enter this password.
-
-With a SEB-File, the password overwrites the password of the file for this exam. The note "Overwrites the template's password. The config key is automatically recalculated." then appears below the field. With "Customised", this note does not appear.
-
+This input field is only displayed as a configuration option if exiting the SEB has been permitted.<br>
+If exam participants click the Quit button to end the SEB restrictions, they will be prompted to enter this password.<br>
+With a SEB-File, the password overwrites the password of the file for this exam. The note "Overwrites the template's password. The config key is automatically recalculated." then appears below the field. With "Customised", this note does not appear.<br>
 In the case of an exam in a common examination room, for example, the exam invigilator can give this password to each person leaving the examination room.
 
-The other fields are under the legend **"Configuration from the template"**. They are preset by the selected template and can be adjusted as soon as you select the option "Customised" for "SEB configuration" or click "Create a copy and customise it".
+!!! info "Configuration from the template"
 
-![Fields preset by the template from the quit link to the URL filter, below them the config key](assets/SEB_config_details_v1_en.png){ class="shadow lightbox" title="Legend Configuration from the template" }
+    The other fields are under the legend **"Configuration from the template"**. They are preset by the selected template and can be adjusted as soon as you select the option "Customised" for "SEB configuration" or click "Create a copy and customise it".
+
+    ![Fields preset by the template from the quit link to the URL filter, below them the config key](assets/SEB_config_details_v1_en.png){ class="shadow lightbox" title="Legend Configuration from the template" }
 
 #### Link to quit SEB after exam {: #link_to_quit}
 
@@ -213,8 +211,7 @@ Reasons for suppressing the zoom could be, for example, that the exam participan
 
 #### Enable URL filtering {: #enable_url_filtering}
 
-If the filter is activated, all websites are blocked except for the exam. When activated, further configuration options are displayed. There you can control more precisely which URLs may also be accessed during the exam.
-
+If the filter is activated, all websites are blocked except for the exam. When activated, further configuration options are displayed. There you can control more precisely which URLs may also be accessed during the exam.<br>
 ![Switched-on URL filtering with the four text fields for allowed and blocked expressions and regex, below them the config key](assets/SEB_config_url_filter_v1_en.png){ class="shadow lightbox" title="Legend Configuration from the template" }
 
 #### Filter also embedded content {: #filter_embedded_content}
@@ -245,14 +242,15 @@ If the configuration file is created in OpenOlat, this key does not need to be e
 !!! tip "Important note"
     The generated key changes with every change to the configuration file. You should therefore only copy and use the key after you have made **all** the settings.
 
+!!! info "With manual keys or with a SEB-File"
 
-With **"With manual keys"**, the configuration options above are omitted; instead the field **"Safe Exam Browser Keys"** appears, where you enter the externally maintained keys:
+    With **"With manual keys"**, the configuration options above are omitted; instead the field **"Safe Exam Browser Keys"** appears, where you enter the externally maintained keys:
 
-![Variant With manual keys: below the assessment mode-specific configuration only Information for participants and the field Safe Exam Browser Keys](assets/SEB_config_manualkeys_v2_en.png){ class="shadow lightbox" title="Tab Safe Exam Browser in the exam dialog · 2026.10.02" }
+    ![Variant With manual keys: below the assessment mode-specific configuration only Information for participants and the field Safe Exam Browser Keys](assets/SEB_config_manualkeys_v2_en.png){ class="shadow lightbox" title="Tab Safe Exam Browser in the exam dialog · 2026.10.02" }
 
-If a **SEB-File** is used, as a template from the system or uploaded as your own file, the legend **"Configuration from the SEB-File template"** appears instead. The settings listed there are defined by the template and read-only:
+    If a **SEB-File** is used, as a template from the system or uploaded as your own file, the legend **"Configuration from the SEB-File template"** appears instead. The settings listed there are defined by the template and read-only:
 
-![Marked template Custom with an uploaded SEB-File and Template type SEB-File, below it the expanded legend Configuration from the SEB-File template, read-only](assets/SEB_config_sebfile_v2_en.png){ class="shadow lightbox" title="Legend Configuration from the SEB-File template · 2026.10.02" }
+    ![Marked template Custom with an uploaded SEB-File and Template type SEB-File, below it the expanded legend Configuration from the SEB-File template, read-only](assets/SEB_config_sebfile_v2_en.png){ class="shadow lightbox" title="Legend Configuration from the SEB-File template · 2026.10.02" }
 
 
 
@@ -397,7 +395,7 @@ As soon as an assessment mode has been activated, a "Finish" or "Finish exam" bu
 
 ### Individual exit via exit link
 
-If it has been configured accordingly (see [Step 4](#SEB_configuration)), a Quit button is displayed in the bottom right-hand corner of the SEB. If exam participants click on this link, they will be asked to enter the password to exit. Participants can only exit the browser if they have this password. As a coach, you can announce the password at the appropriate time. (E.g. when exam participants want to leave the examination room.)
+If it has been configured accordingly (see [Step 4](#SEB_configuration)), a Quit button is displayed in the bottom right-hand corner of the SEB. If exam participants click on this button, they will be asked to enter the password to exit. Participants can only exit the browser if they have this password. As a coach, you can announce the password at the appropriate time. (E.g. when exam participants want to leave the examination room.)
 
 
 [To the top of the page ^](#SEB)
@@ -405,7 +403,7 @@ If it has been configured accordingly (see [Step 4](#SEB_configuration)), a Quit
 ---
 
 
-## SEB during the inspection of the exam results [:octicons-tag-16:{ title="from Release 18.2 (OO-7425)" }](https://track.frentix.com/issue/OO-7425){:target="_blank"} {: #SEB_exam_inspection}
+## SEB during the inspection of the exam results {: #SEB_exam_inspection}
 
 By using the SEB, all other activities on the computer can also be blocked while the exam results are being inspected.
 

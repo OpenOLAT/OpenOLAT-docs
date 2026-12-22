@@ -23,9 +23,9 @@
 Wer viele Fragen im Fragenpool sammelt, will später genau die passenden einsetzen: die Fragen eines Fachbereichs für eine Übung, die Fragen einer Stufe für einen Test. Die Metadaten verbinden die Frage mit dieser Auswahl. Die Suchfilter des Fragenpools finden Fragen anhand dieser Angaben, und der Kursbaustein "Übung" stellt daraus seine Übungsserien automatisch zusammen. Wer die Metadaten sorgfältig pflegt, bestimmt damit, welche Fragen eine Übung zieht und welche Fragen ein Filter findet.
 
 
-## Diese Angaben steuern die Auswahl {: #relevant_metadata}
+## Welche Metadaten Suche und Übung steuern {: #relevant_metadata}
 
-Fünf Angaben aus dem Bereich "Allgemein" der Metadaten wirken auf die Auswahl. An jedem Ort steht das Wort, das die Oberfläche dort zeigt:
+Fünf Angaben aus dem Bereich "Allgemein" der Metadaten bestimmen, welche Fragen Sie mit dem Suchfilter im Fragenpool finden und welche der Kursbaustein "Übung" auswählt. Die Tabelle zeigt, wie sie an den drei Orten heissen:
 
 | Metadaten der Frage | Suchfilter im Fragenpool | Kriterium im Kursbaustein "Übung" |
 |---|---|---|
@@ -35,7 +35,7 @@ Fünf Angaben aus dem Bereich "Allgemein" der Metadaten wirken auf die Auswahl. 
 | "Sprache" | "Sprache" | "Sprache" |
 | "Testart" | "Testart" | "Testart" |
 
-Dieselbe Angabe heisst im Fragenpool "Stufe" und im Kursbaustein "Übung" "Stufe". Gemeint ist in beiden Fällen die Stufe, die Sie der Frage in den Metadaten zuweisen, zum Beispiel eine Schwierigkeitsstufe. Mit den Levels der Lernkartei, die in der Übung den Lernstand der Teilnehmenden zeigen, hat dieses Kriterium nichts zu tun.
+Das Kriterium "Stufe" im Kursbaustein "Übung" meint die Stufe, die Sie der Frage in den Metadaten zuweisen, zum Beispiel eine Schwierigkeitsstufe.
 
 Die Felder "Fachbereich" und "Stufe" erscheinen nur, wenn Systemadministrator:innen sie für den Fragenpool eingeschaltet haben. Welche Fachbereiche und Stufen zur Wahl stehen, legen die Poolverwalter:innen fest, siehe [Fragenpool: Administration](../../manual_user/area_modules/Question_Bank_Administration.de.md).
 

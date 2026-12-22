@@ -22,7 +22,7 @@
 ---
 
 
-## Der SEB - Was ist das? [:octicons-tag-16:{ title="ab Release 10.2 (OO-1349)" }](https://track.frentix.com/issue/OO-1349){:target="_blank"} {: #SEB_description}
+## Der SEB - Was ist das? {: #SEB_description}
 
 Statt eine Online-Prüfung mit Browsern wie Edge, Firefox, Safari oder Chrome durchzuführen, kann zum Aufruf der OpenOlat-Online-Prüfung der [Safe Exam Browser](http://www.safeexambrowser.org) zur Pflicht gemacht werden. Dieser spezielle Browser ermöglicht es, dass während des Prüfungszeitraums die Möglichkeit andere Websites aufzurufen oder Funktionen wie Copy&Paste deaktiviert sind (Kioskmodus). Dadurch wird die Verwendung unerlaubter Quellen während einer Prüfung unterbunden. 
 
@@ -33,7 +33,7 @@ Unter `Kurs > Administration > Prüfungsverwaltung` kann ein [Prüfungsmodus](..
     Der Safe Exam Browser wird nicht von der frentix GmbH entwickelt, deshalb können wir weder Garantien übernehmen noch direkt Einfluss auf die Funktionalität nehmen. Auch unser Support beschränkt sich auf die OpenOlat-seitigen Konfigurationsmöglichkeiten zum Aufruf dieses externen Tools.
 
 
-[zum Seitenanfang ^](#SEB)
+[Zum Seitenanfang ^](#SEB)
 
 ---
 
@@ -53,7 +53,7 @@ Fordern Sie auch alle Prüfungsteilnehmer:innen auf, den SEB auf ihrem Rechner z
     Systemadministrator:innen können in der System-Administration festlegen, dass mindestens eine bestimmte SEB-Version benutzt werden muss.
     [Mehr dazu > ](../../manual_how-to/SEB_Admin/SEB_Admin.de.md#SEB_min_version)
 
-[zum Seitenanfang ^](#SEB)
+[Zum Seitenanfang ^](#SEB)
 
 ---
 
@@ -68,7 +68,7 @@ Als Autor:in des OpenOlat-Prüfungskurses erstellen Sie einen Prüfungsmodus unt
 Arbeiten Sie im Kurs mit Terminen, können Sie stattdessen einen Termin als Prüfung markieren: im 3-Punkte-Menü des Termins mit "Als Prüfung markieren". Der Prüfungsmodus übernimmt dann Datum, Zeit und Teilnehmende aus dem Termin. Sein Dialog hat keine Tabs, und die Art der SEB-Konfiguration gibt die System-Administration für alle Kurse vor. Die Schritte 3 und 4 gelten für diesen Weg deshalb nicht: [Prüfungsmodus aus einem Termin](../../manual_user/learningresources/Assessment_mode.de.md#exam_from_event)
 
 
-[zum Seitenanfang ^](#SEB)
+[Zum Seitenanfang ^](#SEB)
 
 ---
 
@@ -81,7 +81,7 @@ In einem Prüfungsmodus ist die Verwendung des SEB optional. Wird es gewünscht,
 
 ![Markierter Tab Safe Exam Browser mit dem ausgeschalteten Schalter Safe Exam Browser verwenden, weitere Optionen erscheinen erst danach](assets/SEB_activate_v1_de.png){ class="shadow lightbox" title="Tab Safe Exam Browser im Dialog einer Prüfung" }
 
-[zum Seitenanfang ^](#SEB)
+[Zum Seitenanfang ^](#SEB)
 
 
 ---
@@ -97,12 +97,10 @@ Die vorgeschlagenen Einstellungen können in der System-Administration so gesetz
 
 #### SEB-Konfiguration {: #type_of_use}
 
-Legen Sie fest, woher der SEB seine Einstellungen für diese Prüfung bezieht:
-
-- **Aus Vorlage (empfohlen)**: Die Einstellungen kommen aus einer Vorlage der System-Administration oder aus einer eigenen SEB-Datei. Die Gültigkeit prüft OpenOlat über den Konfigurationsschlüssel.
-- **Benutzerdefiniert**: Sie stellen die Einstellungen für diese Prüfung selbst zusammen. Vorbelegt sind die Werte der Standardvorlage, wenn diese ein Formular ist.
-- **Mit manuellen Keys**: Sie verwenden eine eigene SEB-Datei, die ausserhalb von OpenOlat gepflegt wird, und tragen deren Safe Exam Browser Keys in OpenOlat ein. (Mehr dazu auf der [Web Site des Herstellers](http://www.safeexambrowser.org).) In diesem Fall erübrigen sich bis auf den Hinweistext die nachfolgend aufgelisteten Konfigurationsoptionen.
-
+Legen Sie fest, woher der SEB seine Einstellungen für diese Prüfung bezieht:<br>
+**Aus Vorlage (empfohlen)**: Die Einstellungen kommen aus einer Vorlage der System-Administration oder aus einer eigenen SEB-Datei. Die Gültigkeit prüft OpenOlat über den Konfigurationsschlüssel.<br>
+**Benutzerdefiniert**: Sie stellen die Einstellungen für diese Prüfung selbst zusammen. Vorbelegt sind die Werte der Standardvorlage, wenn diese ein Formular ist.<br>
+**Mit manuellen Keys**: Sie verwenden eine eigene SEB-Datei, die ausserhalb von OpenOlat gepflegt wird, und tragen deren Safe Exam Browser Keys in OpenOlat ein. (Mehr dazu auf der [Web Site des Herstellers](http://www.safeexambrowser.org).) In diesem Fall erübrigen sich bis auf den Hinweistext die nachfolgend aufgelisteten Konfigurationsoptionen.<br>
 Vollständige `.seb-Konfigurationsdateien` lassen sich zudem in der System-Administration als Vorlage importieren, siehe [Prüfungsverwaltung](../../manual_admin/administration/e-Assessment_AssessmentMgmt.de.md#tab_seb).
 
 !!! note "Hinweis"
@@ -110,26 +108,26 @@ Vollständige `.seb-Konfigurationsdateien` lassen sich zudem in der System-Admin
 
 #### Vorlage {: #template}
 
-Bei "Aus Vorlage (empfohlen)" wählen Sie mit zwei Schaltflächen die Quelle:
-
-- **System**: Wählen Sie aus dem Dropdown eine der in der System-Administration bereitgestellten SEB-Konfigurationsvorlagen. Die als Standard markierte Vorlage ist vorausgewählt.
-- **Eigenes**: Laden Sie mit "Hochladen" eine eigene, unverschlüsselte SEB-Datei hoch. OpenOlat zeigt deren Einstellungen schreibgeschützt an.
+Bei "Aus Vorlage (empfohlen)" wählen Sie mit zwei Schaltflächen die Quelle:<br>
+**System**: Wählen Sie aus dem Dropdown eine der in der System-Administration bereitgestellten SEB-Konfigurationsvorlagen. Die als Standard markierte Vorlage ist vorausgewählt.<br>
+**Eigenes**: Laden Sie mit "Hochladen" eine eigene, unverschlüsselte SEB-Datei hoch. OpenOlat zeigt deren Einstellungen schreibgeschützt an.
 
 #### Vorlage Typ {: #configuration}
 
 Zeigt, ob die Vorlage ein "Formular" oder eine "SEB-Datei" ist. Bei einem Formular steht daneben der Button "Kopie erstellen und anpassen". Er übernimmt die Werte der Vorlage in eine Konfiguration "Benutzerdefiniert", die Sie für diese Prüfung ändern können.
 
-Die folgenden vier Felder stehen unter der Legende **"Prüfungsmodus-spezifische Konfiguration"** und gelten nur für diesen Prüfungsmodus. Bei einem Formular aus dem System übernimmt die Prüfung "Hinweis für Teilnehmende", "Beenden von SEB erlauben" und das Kennwort aus der Vorlage; ändern lässt sich dann nur "Herunterladbare Konfigurationsdatei". Bei einer SEB-Datei und bei "Benutzerdefiniert" speichert die Prüfung ihre eigenen Werte.
+!!! info "Prüfungsmodus-spezifische Konfiguration"
+
+    Die folgenden vier Felder stehen unter der Legende **"Prüfungsmodus-spezifische Konfiguration"** und gelten nur für diesen Prüfungsmodus. Bei einem Formular aus dem System übernimmt die Prüfung "Hinweis für Teilnehmende", "Beenden von SEB erlauben" und das Kennwort aus der Vorlage; ändern lässt sich dann nur "Herunterladbare Konfigurationsdatei". Bei einer SEB-Datei und bei "Benutzerdefiniert" speichert die Prüfung ihre eigenen Werte.
 
 #### Herunterladbare Konfigurationsdatei {: #downloadable_config_file}
 
-Wird hier "Ja" gewählt, kann die Konfigurationsdatei durch die Prüfungsteilnehmer:innen bei gestartetem Prüfungsmodus aus OpenOlat heruntergeladen werden. Auch Autor:innen können die Datei jederzeit herunterladen und an die Prüfungsteilnehmer:innen verschicken. Siehe [Schritt 6](#download_SEB_configfile).
-
+Wird hier "Ja" gewählt, kann die Konfigurationsdatei durch die Prüfungsteilnehmer:innen bei gestartetem Prüfungsmodus aus OpenOlat heruntergeladen werden. Auch Autor:innen können die Datei jederzeit herunterladen und an die Prüfungsteilnehmer:innen verschicken. Siehe [Schritt 6](#download_SEB_configfile).<br>
 Wird hier "Nein" gewählt, besteht die Downloadmöglichkeit für Teilnehmer:innen nicht mehr, für Autor:innen jedoch weiterhin, wie in [Schritt 6](#download_SEB_configfile) beschrieben.
 
 #### Hinweis für Teilnehmende {: #information_for_participants}
 
-Der hier eingegebene Hinweistext erscheint, sobald die Prüfungsteilnehmer:innen mit den SEB starten. Sie können hier z.B. nochmals auf die Prüfungsbedingungen und die Einschränkungen durch den SEB hinweisen.
+Der hier eingegebene Hinweistext erscheint, sobald die Prüfungsteilnehmer:innen mit dem SEB starten. Sie können hier z.B. nochmals auf die Prüfungsbedingungen und die Einschränkungen durch den SEB hinweisen.
 
 #### Beenden von SEB erlauben {: #allow_exit}
 
@@ -138,16 +136,16 @@ Besteht keine Gefahr von Missbrauch (gegenseitiger Hilfe), kann den Prüfungstei
 
 #### Beenden/Entsperren-Kennwort {: #password_for_quitting}
 
-Dieses Eingabefeld wird als Konfigurationsmöglichkeit nur angezeigt, wenn das Beenden des SEB erlaubt wurde.
-Klicken Prüfungsteilnehmer:innen den Quit-Button zum Beenden der Einschränkungen des SEB, werden sie zur Eingabe dieses Passworts aufgefordert.
-
-Bei einer SEB-Datei überschreibt das Kennwort das Kennwort der Datei für diese Prüfung. Unter dem Feld steht dann der Hinweis "Überschreibt das Passwort der Vorlage. Der Config Key wird automatisch neu berechnet." Bei "Benutzerdefiniert" erscheint dieser Hinweis nicht.
-
+Dieses Eingabefeld wird als Konfigurationsmöglichkeit nur angezeigt, wenn das Beenden des SEB erlaubt wurde.<br>
+Klicken Prüfungsteilnehmer:innen den Quit-Button zum Beenden der Einschränkungen des SEB, werden sie zur Eingabe dieses Passworts aufgefordert.<br>
+Bei einer SEB-Datei überschreibt das Kennwort das Kennwort der Datei für diese Prüfung. Unter dem Feld steht dann der Hinweis "Überschreibt das Passwort der Vorlage. Der Config Key wird automatisch neu berechnet." Bei "Benutzerdefiniert" erscheint dieser Hinweis nicht.<br>
 Bei einer Prüfung in einem gemeinsamen Prüfungsraum kann dieses Passwort zum Beispiel die Prüfungsaufsicht jeweils denjenigen Personen bekannt geben, die den Prüfungsraum verlassen.
 
-Die weiteren Felder stehen unter der Legende **"Konfiguration anhand der Vorlage"**. Sie sind durch die gewählte Vorlage vorbelegt und lassen sich anpassen, sobald Sie bei "SEB-Konfiguration" die Option «Benutzerdefiniert» wählen oder "Kopie erstellen und anpassen" klicken.
+!!! info "Konfiguration anhand der Vorlage"
 
-![Aus der Vorlage vorbelegte Felder vom Beenden-Link bis zum URL-Filter, darunter der Konfigurationsschlüssel](assets/SEB_config_details_v1_de.png){ class="shadow lightbox" title="Legende Konfiguration anhand der Vorlage" }
+    Die weiteren Felder stehen unter der Legende **"Konfiguration anhand der Vorlage"**. Sie sind durch die gewählte Vorlage vorbelegt und lassen sich anpassen, sobald Sie bei "SEB-Konfiguration" die Option «Benutzerdefiniert» wählen oder "Kopie erstellen und anpassen" klicken.
+
+    ![Aus der Vorlage vorbelegte Felder vom Beenden-Link bis zum URL-Filter, darunter der Konfigurationsschlüssel](assets/SEB_config_details_v1_de.png){ class="shadow lightbox" title="Legende Konfiguration anhand der Vorlage" }
 
 #### Link um SEB nach der Prüfung zu verlassen {: #link_to_quit}
 
@@ -211,8 +209,7 @@ Gründe für eine Unterdrückung des Zoom könnten z.B. sein, dass die Prüfungs
 
 #### URL-Filter aktivieren {: #enable_url_filtering}
 
-Ist der Filter aktiviert, werden alle Webseiten bis auf die Prüfung blockiert. Mit der Aktivierung werden weitere Optionen zur Konfiguration angezeigt. Dort können Sie genauer steuern, welche URLs während der Prüfung ausserdem noch aufgerufen werden dürfen.
-
+Ist der Filter aktiviert, werden alle Webseiten bis auf die Prüfung blockiert. Mit der Aktivierung werden weitere Optionen zur Konfiguration angezeigt. Dort können Sie genauer steuern, welche URLs während der Prüfung ausserdem noch aufgerufen werden dürfen.<br>
 ![Eingeschalteter URL-Filter mit den vier Textfeldern für erlaubte und blockierte Ausdrücke sowie Regex, darunter der Konfigurationsschlüssel](assets/SEB_config_url_filter_v1_de.png){ class="shadow lightbox" title="Legende Konfiguration anhand der Vorlage" }
 
 #### Eingebetteten Inhalt ebenfalls filtern {: #filter_embedded_content}
@@ -243,18 +240,19 @@ Wird die Konfigurationsdatei in OpenOlat erstellt, muss dieser Schlüssel nicht 
 !!! tip "Wichtiger Hinweis"
     Bei jeder Änderung an der Konfigurationsdatei ändert sich der generierte Schlüssel. Sie sollten also nur den Schlüssel kopieren und verwenden, nachdem Sie **alle** Einstellungen vorgenommen haben.
 
+!!! info "Mit manuellen Keys oder mit SEB-Datei"
 
-Bei **«Mit manuellen Keys»** entfallen die obigen Konfigurationsoptionen; stattdessen erscheint das Feld **«Safe Exam Browser Keys»**, in das Sie die extern gepflegten Keys eintragen:
+    Bei **«Mit manuellen Keys»** entfallen die obigen Konfigurationsoptionen; stattdessen erscheint das Feld **«Safe Exam Browser Keys»**, in das Sie die extern gepflegten Keys eintragen:
 
-![Variante Mit manuellen Keys: unter der Prüfungsmodus-spezifischen Konfiguration nur Hinweis für Teilnehmende und das Feld Safe Exam Browser Keys](assets/SEB_config_manualkeys_v2_de.png){ class="shadow lightbox" title="Tab Safe Exam Browser im Dialog einer Prüfung · 2026.10.02" }
+    ![Variante Mit manuellen Keys: unter der Prüfungsmodus-spezifischen Konfiguration nur Hinweis für Teilnehmende und das Feld Safe Exam Browser Keys](assets/SEB_config_manualkeys_v2_de.png){ class="shadow lightbox" title="Tab Safe Exam Browser im Dialog einer Prüfung · 2026.10.02" }
 
-Wird eine **SEB-Datei** verwendet, als Vorlage aus dem System oder als eigene Datei hochgeladen, erscheint stattdessen die Legende **«Konfiguration anhand der SEB-Datei Vorlage»**. Die dort gelisteten Einstellungen sind durch die Vorlage festgelegt und schreibgeschützt:
+    Wird eine **SEB-Datei** verwendet, als Vorlage aus dem System oder als eigene Datei hochgeladen, erscheint stattdessen die Legende **«Konfiguration anhand der SEB-Datei Vorlage»**. Die dort gelisteten Einstellungen sind durch die Vorlage festgelegt und schreibgeschützt:
 
-![Markierte Vorlage Eigenes mit hochgeladener SEB-Datei und Vorlage Typ SEB-Datei, darunter die aufgeklappte Legende Konfiguration anhand der SEB-Datei Vorlage, schreibgeschützt](assets/SEB_config_sebfile_v2_de.png){ class="shadow lightbox" title="Legende Konfiguration anhand der SEB-Datei Vorlage · 2026.10.02" }
+    ![Markierte Vorlage Eigenes mit hochgeladener SEB-Datei und Vorlage Typ SEB-Datei, darunter die aufgeklappte Legende Konfiguration anhand der SEB-Datei Vorlage, schreibgeschützt](assets/SEB_config_sebfile_v2_de.png){ class="shadow lightbox" title="Legende Konfiguration anhand der SEB-Datei Vorlage · 2026.10.02" }
 
 
 
-[zum Seitenanfang ^](#SEB)
+[Zum Seitenanfang ^](#SEB)
 
 ---
 
@@ -267,7 +265,7 @@ Vergessen Sie nicht die Konfiguration zu speichern!
 ![Markierte Option Herunterladbare Konfigurationsdatei auf Ja im Tab Safe Exam Browser eines Prüfungsmodus](assets/SEB_configfile_create_v1_de.png){ class="shadow lightbox" title="Tab Safe Exam Browser im Dialog einer Prüfung" }
 
 
-[zum Seitenanfang ^](#SEB)
+[Zum Seitenanfang ^](#SEB)
 
 ---
 
@@ -284,14 +282,14 @@ Klicken Sie dort beim betreffenden Prüfungsmodus auf<br>
 Beispiel: SEBClientSettings.seb
 
 
-[zum Seitenanfang ^](#SEB)
+[Zum Seitenanfang ^](#SEB)
 
 ---
 
 
 ### Schritt 7: Konfigurationsdatei verschicken {: #distribute_SEB_configfile}
 
-Damit die Prüfungsteilnehmer einen Test im SEB starten können, müssen Sie eine Konfigurationsdatei auf ihrem Rechner ausführen. (Beispiel: SEBClientSettings.seb) Die Datei kann den Prüfungsteilnehmern z.B. per Mail zugeschickt werden oder über eine Seite zum Download angeboten werden.
+Damit die Prüfungsteilnehmer:innen einen Test im SEB starten können, müssen sie eine Konfigurationsdatei auf ihrem Rechner ausführen. (Beispiel: SEBClientSettings.seb) Die Datei kann den Prüfungsteilnehmer:innen z.B. per Mail zugeschickt werden oder über eine Seite zum Download angeboten werden.
 
 !!! tip "Hinweis zum Download"
 
@@ -301,7 +299,7 @@ Damit die Prüfungsteilnehmer einen Test im SEB starten können, müssen Sie ein
 
     Bedenken Sie: Der Safe Exam Browser schränkt nur die Nutzung des aktuellen Gerätes ein. Es kann jedoch auch Prüfungsbetrug durch Nutzung eines Smartphones, unerlaubte Unterlagen oder Austausch mit anderen Personen erfolgen.
 
-[zum Seitenanfang ^](#SEB)
+[Zum Seitenanfang ^](#SEB)
 
 ---
 
@@ -314,7 +312,7 @@ durch Klicken auf den **Starten-Button** begonnen werden.
 
 ![Markierte Spalte Art des Beginns/Endes mit dem Wert manuell und daneben der markierte Button Starten in der Spalte Prüfung starten](assets/SEB_start_assessment_mode_v1_de.png){ class="shadow lightbox" title="Tab Konfiguration Prüfungsmodus" }
 
-[zum Seitenanfang ^](#SEB)
+[Zum Seitenanfang ^](#SEB)
 
 ---
 
@@ -346,7 +344,7 @@ Durch Öffnen dieser Konfigurationsdatei starten Prüfungsteilnehmer:innen die P
     Der SEB ermöglicht sichere Prüfungen auch auf privaten Rechnern der Prüfungsteilnehmer:innen. Voraussetzung ist, dass der Safe Exam Browser im Voraus auf dem Gerät installiert worden ist. Dann kann mit der verschickten Konfigurationsdatei der SEB auf verschiedenen BYOD-Geräten aufgerufen werden.
 
 
-[zum Seitenanfang ^](#SEB)
+[Zum Seitenanfang ^](#SEB)
 
 ---
 
@@ -362,7 +360,7 @@ Grundsätzlich sollte bei laufendem Prüfungsmodus möglichst nicht mehr eingegr
     Mehr zur Kommunikation während einer Prüfung erfahren Sie [hier.](../communication_during_exam/communication_during_exam.de.md)
 
 
-[zum Seitenanfang ^](#SEB)
+[Zum Seitenanfang ^](#SEB)
 
 ---
 
@@ -396,22 +394,22 @@ Sobald ein Prüfungsmodus aktiviert wurde, wird ein Button "Beenden" bzw "Prüfu
 
 ### Individuelles Beenden per Exit-Link
 
-Wurde es entsprechend konfiguriert (siehe [Schritt 4](#SEB_configuration)), wird in der rechten unteren Ecke des SEB ein Quit-Button angezeigt. Klicken Prüfungsteilnehmer:innen auf diesem Link, werden Sie aufgefordert, das Passwort zum Verlassen einzugeben. Teilnehmer:innen können den Browser nur beenden, wenn Sie dieses Passwort haben. Als Betreuer:in können Sie das Passwort zum gegebenen Zeitpunkt verkünden. (Z.B. wenn Prüfungsteilnehmer:innen das Prüfungszimmer verlassen möchten.)
+Wurde es entsprechend konfiguriert (siehe [Schritt 4](#SEB_configuration)), wird in der rechten unteren Ecke des SEB ein Quit-Button angezeigt. Klicken Prüfungsteilnehmer:innen auf diesen Button, werden sie aufgefordert, das Passwort zum Verlassen einzugeben. Teilnehmer:innen können den Browser nur beenden, wenn sie dieses Passwort haben. Als Betreuer:in können Sie das Passwort zum gegebenen Zeitpunkt verkünden. (Z.B. wenn Prüfungsteilnehmer:innen das Prüfungszimmer verlassen möchten.)
 
 
-[zum Seitenanfang ^](#SEB)
+[Zum Seitenanfang ^](#SEB)
 
 ---
 
 
-## SEB während der Einsichtnahme in die Prüfungsergebnisse [:octicons-tag-16:{ title="ab Release 18.2 (OO-7425)" }](https://track.frentix.com/issue/OO-7425){:target="_blank"} {: #SEB_exam_inspection}
+## SEB während der Einsichtnahme in die Prüfungsergebnisse {: #SEB_exam_inspection}
 
 Durch Verwendung des SEB können alle anderen Aktivitäten auf dem Computer auch während der Einsichtnahme in die Prüfungsergebnisse gesperrt werden.
 
 Sie aktivieren den SEB für eine Einsichtnahme im Ablaufschema der Prüfungseinsicht, nicht im Prüfungsmodus. Öffnen Sie dazu als Kursbesitzer:in `Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungseinsicht"`, wählen Sie ein Ablaufschema und schalten Sie im Tab "Safe Exam Browser (SEB)" den Schalter **"Safe Exam Browser verwenden"** ein. Danach wählen Sie die SEB-Konfiguration und die Vorlage.
 
 [zu den Details > ](../../manual_user/learningresources/Assessment_inspection.de.md#seb_tab)<br>
-[zum Seitenanfang ^](#SEB)
+[Zum Seitenanfang ^](#SEB)
 
 
 ---
@@ -431,7 +429,7 @@ Sie aktivieren den SEB für eine Einsichtnahme im Ablaufschema der Prüfungseins
 - [x] SEB-Konfigurationsdatei verschickt?
 - [x] Instruktion zum Beenden der Prüfung gegeben? 
 
-[zum Seitenanfang ^](#SEB)
+[Zum Seitenanfang ^](#SEB)
 
 ---
 
@@ -453,5 +451,5 @@ Sie aktivieren den SEB für eine Einsichtnahme im Ablaufschema der Prüfungseins
 [Test: Einstellungen >](../../manual_user/learningresources/Test_settings.de.md)<br>
 [Bewertungswerkzeug - Übersicht >](../../manual_user/learningresources/Assessment_tool_overview/index.de.md)
 
-[zum Seitenanfang ^](#SEB)
+[Zum Seitenanfang ^](#SEB)
 

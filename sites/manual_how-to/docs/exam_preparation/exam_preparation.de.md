@@ -82,16 +82,16 @@ Finden mehrere Prüfungstermine gleichzeitig statt, legen Sie je Gruppe einen ei
 
 ## Kann ich die Prüfung zur Probe einmal durchspielen? {: #test_run}
 
-Als Autor:in möchten Sie verständlicherweise einen fertiggestellten Test zunächst selbst einmal probeweise aufrufen oder durch jemanden kontrollieren lassen. Dies führt jedoch zu einem Problem:
+Ja. Bei diesen zwei Wegen gilt der Test weiterhin als "unbenutzt", und Sie können ihn danach uneingeschränkt bearbeiten:
 
-Sobald ein Test einmal von Prüfungsteilnehmer:innen ausgefüllt und abgeschlossen wurde, werden Ergebnisse gespeichert. Wenn anschliessend der Test z.B. um eine Frage erweitert wird, haben diese Teilnehmer:innen eine andere Version bearbeitet und abgeschlossen. Sie haben möglicherweise den Test nach der neuen erweiterten Version nicht bestanden, konnten aber die zusätzlich hinzugefügten Fragen gar nie sehen und beantworten. Im Nachhinein geänderte Tests wären Urkundenfälschung und OpenOlat lässt deshalb keine Bearbeitung einmal benutzter Tests zu.
+* **Selbst durchspielen:** Öffnen Sie als Besitzer:in die Test-Lernressource direkt, oder wählen Sie im Kurs beim Kursbaustein "Test" den Tab "Vorschau".
+* **Durch andere testen lassen:** Kopieren Sie die Test-Lernressource im Autorenbereich und lassen Sie die ausgewählten Personen mit der Kopie testen.
 
-Solange Sie als Autor:in in die Teilnehmeransicht wechseln und keine Ergebnisse speichern, gilt der Test als "unbenutzt".<br>
-Wenn Sie Ihren Test aber probeweise "unter realen Bedingungen" oder durch ausgewählte Personen probeweise ausfüllen lassen, gilt die Test-Lernressource als "benutzt" und kann nicht mehr abgeändert werden. Dessen sollten Sie sich bewusst sein.
+!!! warning "Achtung"
 
-Möchten Sie dennoch einen Probelauf mit Ihrem Test machen, bleibt Ihnen als Ausweg, eine Kopie der Test-Lernressource zu erstellen und mit dieser zu testen. So bleibt der eigentliche Test "unbenutzt" und Sie können die Lernressource weiterhin verändern. 
+    Sobald jemand den Test als Teilnehmer:in startet, gilt er als "benutzt" und lässt sich nur noch eingeschränkt bearbeiten. Das gilt auch, wenn Sie selbst im Kurs in die "Teilnehmer:innenansicht" wechseln und den Test dort starten. Titel und Texte der Fragen und Antworten können Sie weiterhin korrigieren. Ausgenommen sind Fragen vom Typ "Hottext" und "Lückentext": Lassen Sie deren Text unverändert. Die Zusammenstellung der Fragen, die Punkte und die richtigen Lösungen stehen ab dann fest.
 
-Mehr Informationen zum Vorgehen finden Sie hier:<br>
+Muss ein bereits gestarteter Test ersetzt werden, hilft diese Anleitung:<br>
 [Wie wechsle ich einen Test aus? >](../../manual_how-to/exchange_tests/exchange_tests.de.md)<br>
 
 [zum Seitenanfang ^](#exam_preparation)
@@ -315,11 +315,11 @@ Wie die Zeiten zusammenwirken, zeigt die Grafik unter ["Wie hängen die Zeiten e
 
 ## Was tue ich, wenn Testfragen fehlerhaft waren und nachträglich eine Anpassung vorgenommen werden soll? {: #questions_with_mistakes}
 
-Ist eine Prüfung bereits von einigen Teilnehmer:innen bearbeitet worden, kann die Prüfung bzw. eine Frage selbst nicht mehr abgeändert werden.
+Haben Teilnehmer:innen die Prüfung bereits gestartet, können Sie im Test noch Titel und Texte der Fragen und Antworten korrigieren. Ausgenommen sind Fragen vom Typ "Hottext" und "Lückentext": Lassen Sie deren Text unverändert. Die Zusammenstellung der Fragen, die Punkte und die richtigen Lösungen stehen fest. Je nach Fehler gehen Sie so vor:
 
-* Handelt es sich um einen einfachen Fehler (z.B. Schreibfehler), der problemlos allen Teilnehmenden noch kommuniziert werden kann, bietet sich eine Information an alle Prüfungsteilnehmer:innen an. Entweder mündlich im Prüfungsraum oder auch z.B. im Prüfungs-Chat. (Siehe [Kommunikation während einer Prüfung](../../manual_how-to/communication_during_exam/communication_during_exam.de.md)). 
+* Bei einem einfachen Fehler (z.B. Schreibfehler) teilen Sie allen Prüfungsteilnehmer:innen den korrigierten Wortlaut mit, mündlich im Prüfungsraum oder im Prüfungs-Chat (siehe [Kommunikation während einer Prüfung](../../manual_how-to/communication_during_exam/communication_during_exam.de.md)). Korrigieren Sie danach den Text im Test. Sicher sichtbar ist die Korrektur nur für Personen, die den Test erst danach starten. 
 
-* Kann eine Frage wegen des Fehlers gar nicht gelöst werden, bleibt der Ausweg, dass alle Teilnehmer:innen z.B. die vorgesehene volle Punktzahl für diese Frage erhalten. Dazu bewerten Sie die Frage im Bewertungswerkzeug von Hand. Informieren Sie während der laufenden Prüfung die Teilnehmer:innen und bewerten Sie die Frage dann wie angekündigt. Es empfiehlt sich, die Vergabe der Punkte mit einem entsprechenden Kommentar zur Begründung zu ergänzen.<br> 
+* Macht der Fehler eine Frage unlösbar, informieren Sie die Teilnehmer:innen während der laufenden Prüfung, wie Sie die Frage bewerten. Danach vergeben Sie die Punkte im Bewertungswerkzeug von Hand, zum Beispiel für alle die volle Punktzahl, und begründen sie mit einem Kommentar.<br> 
 (Siehe ["So bewerten Sie die Lösungen ausgehend von einem bestimmten Kursbaustein"](../../manual_user/learningresources/Assessment_of_learners.de.md#assess_solutions)). 
 
 * Ist der Test so fehlerhaft, dass die Test-Lernressource ausgewechselt werden sollte?<br>

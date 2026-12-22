@@ -109,7 +109,7 @@ Nach dem Speichern zeigt die Spalte "Prüfung" der Terminliste ein Symbol, und i
 
 **Wer einen Termin als Prüfung markieren kann:** In der Toolbar erhalten Betreuer:innen und die Dozent:innen eines Termins den Eintrag, ausserdem Kursbesitzer:innen. Klassenlehrer:innen, Kursplaner:innen und Personen mit dem Kursrecht "Kurseditor" markieren Termine über `Kurs > Administration > Termine und Absenzen`. Principals sehen die Terminliste, erhalten den Eintrag aber nicht.
 
-#### Wenn "Als Prüfung markieren" fehlt {: #mark_as_exam_missing}
+### Wenn "Als Prüfung markieren" fehlt {: #mark_as_exam_missing}
 
 Der Eintrag erscheint nur, wenn alle folgenden Bedingungen erfüllt sind. Fehlt er, liegt die Ursache meist ausserhalb der Terminliste:
 
@@ -154,7 +154,7 @@ Hier arbeiten Sie mit den Terminen selbst: Sie legen Termine an und erfassen Abs
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
-[Modul Termine / Absenzen >](../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
+[Modul Termine und Absenzen >](../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
 [Termine und Absenzen (Kurs-Administration) >](../learningresources/Events_and_absences.de.md)<br>
 [Kurseinstellungen - Tab Durchführung >](../learningresources/Course_Settings_Execution.de.md)<br>
 [Prüfungsverwaltung: Prüfungsmodus >](../learningresources/Assessment_mode.de.md)<br>

@@ -55,7 +55,7 @@ The Excel list created in step 5 contains the lines in the same order as they ar
 
 Click on the column titles to sort the displayed list in ascending or descending order. Alternatively, choose the sort criterion with the sort button at the top right above the list: Its right part opens the menu with all criteria. The left part shows the active criterion, for example "Title of learning resource", and a click on it reverses the direction. More on this under [Working with tables](../../manual_user/basic_concepts/Table_Concept.md#sorting).
 
-If you require a different sorting, it may help to show additional columns and sort by them. To show additional columns, click on the cogwheel icon "Customize columns" at the top right above the list.
+If you require a different sorting, it may help to show additional columns and sort by them. To show additional columns, click on the cogwheel icon "Displayed columns" at the top right above the list.
 
 [To the top of the page ^](#course_list)
 

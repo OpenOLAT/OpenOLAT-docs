@@ -41,7 +41,7 @@ For a course in the Course Planner, only the administrative access therefore rem
 
     Four sections and settings additionally depend on modules that system administrators switch on:
 
-    - OpenOlat shows the External OER catalogues and search engines section as soon as the OAI-PMH module is activated.
+    - OpenOlat shows the External OER catalogues and search engines section as soon as the OAI-PMH interface is switched on in the module "SEO / OAI-PMH metadata".
     - The administrative access appears as soon as the Organisations module is activated.
     - OpenOlat offers the usage "Use in Course Planner" as soon as the Course Planner module is activated.
     - OpenOlat shows the LTI 1.3 access configuration section as soon as the module "LTI 1.3" is switched on. Administrators then always see the section. Course owners see it if the system administration has chosen the option "Activate for all courses" under "Owner with author role can add deployment": `Administration > External tools > LTI > Tab "Configuration"`. If "Must be activated per course" is chosen there, administrators or learning resource managers switch on the option "Activate 'LTI 1.3' release for course owners with author role" in the course: `Course > Administration > Settings > Tab "Options"`.
@@ -135,7 +135,7 @@ Allow here what other authors may do with your course: "embed in groups", "copy"
 #### External OER catalogues and search engines {: #section_share_oer}
 
 To let external OER catalogues and search engines find your course, select the checkbox "Allow indexing of metadata": `Course > Administration > Settings > Tab "Share"`. OpenOlat then passes the metadata of the course on to portals and catalogues outside OpenOlat via OAI-PMH. (OER = Open Educational Resources)<br>
-This requires the OAI-PMH module, which system administrators switch on in the system administration. OpenOlat only passes the course on once it has the status "Published". If system administrators require specific licences, the course must also carry one of them. If the course is not published or lacks the required licence, a warning below the checkbox names the reason.<br>
+This requires the OAI-PMH interface, which system administrators switch on in the system administration in the module "SEO / OAI-PMH metadata". OpenOlat only passes the course on once it has the status "Published". If system administrators require specific licences, the course must also carry one of them. If the course is not published or lacks the required licence, a warning below the checkbox names the reason.<br>
 Find out more about OER here:<br>
 How-to: [Release courses for indexing >](../../../manual_how-to/oai_pmh/oai_pmh.md#how-do-i-see-in-the-authoring-area-which-courseslearning-resources-are-enabled-for-indexing)<br>
 Admin Manual: [Module SEO / OAI-PMH metadata >](../../../manual_admin/administration/Modules_OAI.md)

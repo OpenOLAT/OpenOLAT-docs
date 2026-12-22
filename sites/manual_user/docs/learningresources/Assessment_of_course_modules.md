@@ -3,13 +3,14 @@
 In the assessment tool, owners and coaches of a course assess the performance of the participants. The options you have depend on the course element. In the assessment tool, you assess these course elements:
 
 * Check list
-* Assessment
+* Course element "Assessment"
 * Portfolio task
 * Course element "Structure" and the overall course assessment
-* Course element "Participant folder"
 * Integrated external modules such as SCORM and LTI
 * [Task and group task](Assessing_tasks_and_group_tasks.md)
 * [Tests](Assessing_tests.md)
+
+With the course element ["Participant folder"](Course_Element_Participant_Folder.md), you open the submitted files of a person in the assessment tool and place files in their return box. If the submission is to be assessed with a score, use the course element "Task".
 
 First comes the 3-point menu, which applies to all course elements, then the specifics of the individual course elements. The assessment of tasks, group tasks and tests is described on separate pages.
 

@@ -11,13 +11,13 @@ If you are responsible for a person as line manager, as education manager or in 
 
 ### Courses {: #tab_courses}
 
-Here you see how far the person has got in their courses. Depending on the rights of your role, the list shows progress, passed and score and, if the module Events and Absences is switched on, the number of units and absences per course. The tab shows the learning progress, not the schedule: when an event takes place is shown in the tab "Events & Absences", when the person was booked in is shown in the tab "Bookings". If the Course Planner module is switched on, you switch to the implementations of the person with the switch "Educational products", see [The educational products of a person](#linemanager_educationmanager_products). The prerequisite for the tab is the right "View courses and CPL products".
+Here you see how far the person has got in their courses. Depending on the rights of your role, the list shows progress, passed and score and, if the module "Events and absences" is switched on, the number of units and absences per course. The tab shows the learning progress, not the schedule: when an event takes place is shown in the tab "Events & Absences", when the person was booked in is shown in the tab "Bookings". If the Course Planner module is switched on, you switch to the implementations of the person with the switch "Educational products", see [The educational products of a person](#linemanager_educationmanager_products). The prerequisite for the tab is the right "View courses and CPL products".
 
 ### Events & Absences {: #tab_lectures}
 
 Here you see when the person attends a course. The first list shows the planned and the attended units per course (columns "Units" and "Attended") as well as the absences. If you click on a course, you see the individual events with "Date", "From", "To", "Event" and "Teachers". This is the only place in the detail view that shows the date and time of an event.
 
-The prerequisites are the activated [Module Events / Absences](../../../manual_admin/administration/Modules_Events_and_Absences.md) and the right "View events and absences". As a line manager or education manager, you moreover only see courses that are assigned to an organisation unit in which you hold this role. The right alone is therefore not sufficient. This is the most frequent cause of an empty list although the right is set.
+The prerequisites are the activated [Module Events and absences](../../../manual_admin/administration/Modules_Events_and_Absences.md) and the right "View events and absences". As a line manager or education manager, you moreover only see courses that are assigned to an organisation unit in which you hold this role. The right alone is therefore not sufficient. This is the most frequent cause of an empty list although the right is set.
 
 ![Individual events of a course with Date, From and To, after clicking on the course.](../assets/coaching_people_lectures_detail_v1_en.png){ class="shadow lightbox" title="Tab Events & Absences of a person" }
 
@@ -120,7 +120,7 @@ Open a person and switch to "Educational products". The list shows the implement
 [Roles and Rights: Assign roles >](../../basic_concepts/Assign_Roles.md)<br>
 [Coaching - People: Line managers and education managers >](Line_Managers.md)<br>
 [Coaching - Pending memberships >](../Coaching_Pending_Memberships.md)<br>
-[Module Events / Absences >](../../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
+[Module Events and absences >](../../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
 [Course Settings - Tab Execution >](../../learningresources/Course_Settings_Execution.md)<br>
 [Events and absences >](../../learningresources/Events_and_absences.md)<br>
 [Personal achievements/successes: Credit points >](../../personal_menu/Credit_Points.md)<br>

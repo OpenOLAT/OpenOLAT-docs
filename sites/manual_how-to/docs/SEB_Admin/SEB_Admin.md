@@ -147,31 +147,33 @@ Open the SEB and create/save/export the SEB configuration file there.
 
 All created or imported configuration templates are listed under the "Safe Exam Browser configuration" tab and can be edited, activated/deactivated or set as default by system administrators.
 
-![Template list with the columns Name, Type, Status, Default and #Uses](assets/SEB_Admin_step6_list_v1_en.png){ class="shadow lightbox" title="Tab Safe Exam Browser configuration" }
+!!! info "Columns of the template list"
 
-**Type column**<br>
-This column shows you how the template was created:<br>
-Form -> This template was created directly in OpenOlat (see Option 1)<br>
-SEB file -> This template was imported (Option 2). 
+    ![Template list with the columns Name, Type, Status, Default and #Uses](assets/SEB_Admin_step6_list_v1_en.png){ class="shadow lightbox" title="Tab Safe Exam Browser configuration" }
 
-**Status column**<br>
-A configuration template can have either the status "Active" or "Inactive".
+    **Type column**<br>
+    This column shows you how the template was created:<br>
+    Form -> This template was created directly in OpenOlat (see Option 1)<br>
+    SEB file -> This template was imported (Option 2). 
 
-**Default column**<br>
-This column shows you which templates you have set as default via the three-dot icon.
+    **Status column**<br>
+    A configuration template can have either the status "Active" or "Inactive".
 
-**#Uses column**<br>
-This shows you how often a template is already being used by authors in exam courses. 
+    **Default column**<br>
+    This column shows you which templates you have set as default via the three-dot icon.
 
-**Edit column (icon)**<br>
-Clicking on one of the edit icons opens the popup window in which the configuration options on the OpenOlat side are displayed.
+    **#Uses column**<br>
+    This shows you how often a template is already being used by authors in exam courses. 
 
-**Three dots**<br>
-Clicking on a three-dot icon shows the options
+    **Edit column (icon)**<br>
+    Clicking on one of the edit icons opens the popup window in which the configuration options on the OpenOlat side are displayed.
 
-- Edit
-- Set as default
-- Deactivate
+    **Three dots**<br>
+    Clicking on a three-dot icon shows the options
+
+    - Edit
+    - Set as default
+    - Deactivate
 
 
 [To the top of the page ^](#SEB_admin)
@@ -181,7 +183,7 @@ Clicking on a three-dot icon shows the options
 
 ### Step 7: Activate the Events and absences module if necessary {: #SEB_module_events}
 
-For anyone working with the [“Events / Absences” module](../../manual_admin/administration/Modules_Events_and_Absences.md):<br>
+For anyone working with the [module "Events and absences"](../../manual_admin/administration/Modules_Events_and_Absences.md):<br>
 Exam mode and SEB configuration can also be set directly on an event.
 
 As a system administrator, you enable the module "Events and absences" in the system administration under: `Administration > Modules > Events and absences > Configuration tab`.<br>
@@ -198,7 +200,7 @@ Via `Course > Administration > Events and absences > Tab Events`, an assessment 
 
 !!! note "Note"
 
-    The toggle in the Events / Absences module controls only the path via an event. A directly created assessment mode ignores it completely.
+    The toggle in the module "Events and absences" controls only the path via an event. A directly created assessment mode ignores it completely.
 
 
 !!! note "Note"
@@ -206,7 +208,7 @@ Via `Course > Administration > Events and absences > Tab Events`, an assessment 
     There are different types of events in OpenOlat:<br> 
     An event can (e.g. in Projects) have several assigned properties.<br>
     In addition, there are also events that are merely calendar entries.<br>
-    When working with the “Events/Absences” module, you are always dealing with events in the first category, which have additional properties associated with them.
+    When working with the module "Events and absences", you are always dealing with events in the first category, which have additional properties associated with them.
 
 
 [To the top of the page ^](#SEB_admin)
@@ -347,7 +349,7 @@ As a rule, no further intervention should be made while the assessment mode is r
 [Assessment inspection >](../../manual_user/learningresources/Assessment_inspection.md)<br>
 [e-Assessment Administration: Assessment management (Administration manual) >](../../manual_admin/administration/e-Assessment_AssessmentMgmt.md)<br>
 [Assessment management by course owners and coaches >](../../manual_user/learningresources/Assessment_Management/index.md)<br>
-[Events / Absences module >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
+[Module Events and absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
 [Course Settings - Tab Execution >](../../manual_user/learningresources/Course_Settings_Execution.md)<br>
 [Toolbar: Events >](../../manual_user/learningresources/Toolbar_Events.md)
 

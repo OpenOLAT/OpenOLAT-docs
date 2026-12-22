@@ -72,7 +72,7 @@ The image shows as an example the area "Account expiration" on the page `Adminis
 ---
 
 
-### Group lifecycle [:octicons-tag-16:{ title="from Release 16.1 (OO-5190)" }](https://track.frentix.com/issue/OO-5190) {: #group_lifestyle}
+### Group lifecycle {: #group_lifestyle}
 
 Group managers manage the group life cycle based on the default settings in the system administration, under:<br>
 `Groups > Tab "Group management"`
@@ -132,7 +132,7 @@ How system administrators configure the periods, check the impacts in the confir
 ---
 
 
-### Automatic user lifecycle [:octicons-tag-16:{ title="from Release 15.1 (OO-4460)" }](https://track.frentix.com/issue/OO-4460) {: #user_account_lifecycle}
+### Automatic user lifecycle {: #user_account_lifecycle}
 
 Anyone who has access to the user administration can use the automatic user lifecycle.
 
@@ -142,7 +142,7 @@ The basis is the default settings in the system administration:
 
 <br>
 
-The configuration is held in two separate areas. The area "Account expiration" takes effect when an account reaches the expiry date stored for it. The area "Automatic user lifecycle" takes effect when nobody logs in to the account any more. Whichever occurs first takes effect. [:octicons-tag-16:{ title="from Release 21.1 (OO-8382)" }](https://track.frentix.com/issue/OO-8382)
+The configuration is held in two separate areas. The area "Account expiration" takes effect when an account reaches the expiry date stored for it. The area "Automatic user lifecycle" takes effect when nobody logs in to the account any more. Whichever occurs first takes effect.
 
 The use of an account thus ends in three steps. The account expiration stands on its own, deactivation and deletion form the automatic user lifecycle:
 
@@ -165,14 +165,14 @@ How far a single account has progressed through these steps is shown in the "Acc
 ---
 
 
-### Implementation life cycle [:octicons-tag-16:{ title="from Release 20.0 (OO-8092)" }](https://track.frentix.com/issue/OO-8092) {: #implementation_lifecycle}
+### Implementation life cycle {: #implementation_lifecycle}
 
 Anyone who plans implementations in the Course Planner wants an implementation to start and finish at the right time without setting every status change by hand. For this, an implementation passes through the status values "Preparation", "Provisional" and "Confirmed" to "Finished" or "Cancelled". For its elements, for example semesters or modules, the status "Active" is available instead of "Provisional" and "Confirmed". If you change the status of an implementation, you can change the contained elements in the same step. "Confirmed" then becomes "Active" for the elements. Both sequences together are the implementation life cycle. Unlike the other three life cycles, it does not delete anything, and it is not in the system administration under `Administration > Lifecycles`.
 
 You can set the status values manually or via the automation. Time-controlled rules of the automation refer to the begin or the end of the execution period, other rules take effect on a status change. System administrators store the rules per element type in the system administration under:<br>
-`Administration > Modules > Course Planner > Tab Element types` [:octicons-tag-16:{ title="from Release 21.0 (OO-9452)" }](https://track.frentix.com/issue/OO-9452)
+`Administration > Modules > Course Planner > Tab Element types`
 
-Each implementation takes over the rules of its element type or overrides them, see [Configure automation](../../manual_user/area_modules/Course_Planner_Implementations/Settings/Automation.md#tab_settings_automation). [:octicons-tag-16:{ title="from Release 21.0 (OO-9578)" }](https://track.frentix.com/issue/OO-9578)
+Each implementation takes over the rules of its element type or overrides them, see [Configure automation](../../manual_user/area_modules/Course_Planner_Implementations/Settings/Automation.md#tab_settings_automation).
 
 [To the top of the page ^](#lifecycles)
 

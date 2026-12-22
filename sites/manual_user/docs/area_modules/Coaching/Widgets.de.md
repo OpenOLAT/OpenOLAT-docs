@@ -21,7 +21,7 @@ Angezeigt werden nur Termine, bei denen Sie selbst als Dozent:in eingetragen sin
 
     Das gleichnamige Widget "Termine" im Course Planner wählt die Termine anders aus: dort erscheinen Termine aus Bildungsprodukten, für die Sie als Administrator:in, Absenzenverwalter:in, Besitzer:in oder Betreuer:in zuständig sind. Siehe [Course Planner: Dashboard](../Course_Planner_Dashboard.de.md#widget_events).
 
-Das Widget erscheint nur, wenn das Modul Termine / Absenzen systemweit eingeschaltet ist.
+Das Widget erscheint nur, wenn das Modul "Termine und Absenzen" systemweit eingeschaltet ist.
 
 ### Kopfbereich und Tagesanzeige [:octicons-tag-16:{ title="ab Release 21.2 (OO-9950)" }](https://track.frentix.com/issue/OO-9950) {: #widget_events_header}
 
@@ -109,6 +109,6 @@ Unterhalb der Widgets steht der Button "Übersicht anpassen". Damit ordnen Sie d
 
 **Weiterführend**<br>
 [Coaching - Übersicht >](index.de.md)<br>
-[Modul Termine / Absenzen >](../../../manual_admin/administration/Modules_Events_and_Absences.de.md)
+[Modul Termine und Absenzen >](../../../manual_admin/administration/Modules_Events_and_Absences.de.md)
 
 [Zum Seitenanfang ^](#widgets_page)

@@ -35,7 +35,7 @@ Am Ende dieses Artikels finden Sie [Entscheidungshilfen](#decision_aid) und mög
 Jeder Ordnertyp gehört zu einem Kontext:
 
 - **Persönlich:** Persönlicher Ordner (darin befinden sich ein privater und ein öffentlicher Unterordner).
-- **Kurs:** Ablageordner · Kursbaustein "Ordner" · Teilnehmer:innen-Ordner · Ordner im Baustein "Aufgabe" · Betreuer:innen-Ordner · Kursarchiv.
+- **Kurs:** Ablageordner · Kursbaustein "Ordner" · Teilnehmer:innen Ordner · Ordner im Baustein "Aufgabe" · Betreuer:innen-Ordner · Kursarchiv.
 - **Gruppe:** Gruppenordner (Zugriff ist an Gruppenmitgliedschaft gebunden)
 - **Kursübergreifend:** Ressourcenordner (Shared Folder): einmal pflegen, überall aktuell.
 - **Systemweit:** Dokumentenpool (mit Taxonomie und Kompetenzsteuerung)
@@ -48,7 +48,7 @@ Jeder Ordnertyp gehört zu einem Kontext:
 | Ordner | Zweck | Wo einrichten / öffnen | Sichtbar für | Upload durch Teilnehmende | Kursübergreifend |
 |--------|-------|------------------------|--------------|-----------------|------------------|
 | **Kursbaustein "Ordner"** | Dateien zum Download bereitstellen; optional Sammel-Upload | Kurseditor, Baustein "Ordner" | alle Teilnehmenden | optional | nein |
-| **Teilnehmer:innen-Ordner** | Abgabe & Rückgabe von Dateien je Teilnehmer:in | Kurseditor, Baustein "Teilnehmer:innen Ordner" | je Teilnehmer:in nur der eigene Ordner, dazu die Betreuer:innen | ja | nein |
+| **Teilnehmer:innen Ordner** | Abgabe & Rückgabe von Dateien je Teilnehmer:in | Kurseditor, Baustein "Teilnehmer:innen Ordner" | je Teilnehmer:in nur der eigene Ordner, dazu die Betreuer:innen | ja | nein |
 | **Ordner im Baustein "Aufgabe"** | Dateien im Aufgaben-Workflow (Abgabe, Rückgabe, Lösung …) | Kurseditor, Baustein "Aufgabe"/"Gruppenaufgabe" | nur innerhalb des Bausteins | ja | nein |
 | **Betreuer:innen-Ordner** | Nur für Betreuende/Besitzende zugänglicher Ablagebereich | `Kurs > Administration > Einstellungen > Optionen` | nur Betreuer:innen & Besitzer:innen | nein | nein |
 | **Ablageordner** | Hintergrund-Ablage aller im Kurs verwendeten Dateien | `Kurs > Administration > Dateien` | nur Kursbesitzer:innen (Teilnehmende nur indirekt) | nein | nein |
@@ -176,16 +176,16 @@ Der klassische Weg, um Material zum Download bereitzustellen (Folien, Skripte). 
 Mehr zum [Kursbaustein Ordner >](../../manual_user/learningresources/Course_Element_Folder.de.md)
 
 
-### 2. Kursbaustein Teilnehmer:innen-Ordner
+### 2. Kursbaustein Teilnehmer:innen Ordner
 
 *Kurs · Kommunikation & Kollaboration*
 
-Dateiaustausch 1:1 zwischen Teilnehmenden und Betreuenden über zwei Unterordner: einen Abgabe- und einen Rückgabeordner. Jede:r sieht nur den eigenen Ordner. Bewertbar.
+Dateiaustausch 1:1 zwischen Teilnehmenden und Betreuenden über zwei Unterordner: einen Abgabe- und einen Rückgabeordner. Teilnehmende sehen ihren eigenen Ordner, Betreuer:innen die Ordner ihrer Teilnehmenden. Soll die Abgabe mit Punkten bewertet werden, nehmen Sie den [Kursbaustein "Aufgabe"](../../manual_user/learningresources/Course_Element_Task/index.de.md).
 
 - **Einrichten:** Im Kurseditor, Tab "Ordner Einstellungen".
 - **Optionen:** Löschen/Überschreiben sperren, Abgabezeitfenster, maximale Dokumentanzahl.
 - **Struktur:** Tab "Template Einstellungen": einheitliche Unterordner für alle Teilnehmenden.
-- **Achtung:** Template-Unterordner lassen sich später nicht umbenennen (nur löschen/neu anlegen).
+- **Achtung:** Legen Sie die Namen der Template-Unterordner beim Anlegen endgültig fest. Für einen anderen Namen löschen Sie den Unterordner und legen ihn neu an.
 
 Mehr zum [Kursbaustein Teilnehmer:innen Ordner >](../../manual_user/learningresources/Course_Element_Participant_Folder.de.md)
 
@@ -197,7 +197,7 @@ Mehr zum [Kursbaustein Teilnehmer:innen Ordner >](../../manual_user/learningreso
 Innerhalb der Bausteine "Aufgabe" und "Gruppenaufgabe" stehen mehrere Ordner für den Workflow bereit: Aufgabenstellung, abgegebene, zurückgegebene und überarbeitete Dokumente sowie Musterlösung. Sie sind nur im Baustein zugänglich.
 
 - **Einrichten:** Im Kurseditor, Baustein "Aufgabe" / "Gruppenaufgabe".
-- **Wann:** Für komplexere Abgabe-Prozesse als beim Teilnehmer:innen-Ordner.
+- **Wann:** Für komplexere Abgabe-Prozesse als beim Teilnehmer:innen Ordner.
 
 Mehr zum [Kursbaustein Aufgabe >](../../manual_user/learningresources/Course_Element_Task/index.de.md)<br>
 Mehr zum [Kursbaustein Gruppenaufgabe >](../../manual_user/learningresources/Course_Element_Grouptask.de.md)
@@ -300,7 +300,7 @@ Mehr zum [Kursarchiv >](../../manual_user/learningresources/Course_Archiving/ind
 | Ich möchte … | Dazu verwende ich … |
 |--------------|-----------|
 | Material zum Download bereitstellen | **→ Kursbaustein "Ordner"** |
-| Abgaben einsammeln und individuell zurückgeben | **→ Kursbaustein Teilnehmer:innen-Ordner** (wenn komplex: Kursbaustein "Aufgabe") |
+| Abgaben einsammeln und individuell zurückgeben | **→ Kursbaustein Teilnehmer:innen Ordner** (wenn komplex: Kursbaustein "Aufgabe") |
 | in mehreren Kursen verwendete Dateien gemeinsam pflegen | **→ Ressourcenordner** |
 | als Autor:in alle in einem Kurs verwendeten Dateien verwalten | **→ Ablageordner** |
 | Interne Unterlagen nur für Betreuende ablegen | **→ Betreuer:innen-Ordner** |

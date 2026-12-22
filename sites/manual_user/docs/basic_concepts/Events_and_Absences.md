@@ -91,7 +91,7 @@ In the event lists, the status is shown in the "Status" column.
 
     In OpenOlat, absences are recorded as a matter of principle, not attendance.
 
-    Which of the following options are available is defined by system administrators in the system administration: `Administration > Modules > Events and absences`, tab "Configuration". More on this in [Module Events / Absences](../../manual_admin/administration/Modules_Events_and_Absences.md). If any of the options described are not available to you, please contact your system administrators.
+    Which of the following options are available is defined by system administrators in the system administration: `Administration > Modules > Events and absences`, tab "Configuration". More on this in [Module Events and absences](../../manual_admin/administration/Modules_Events_and_Absences.md). If any of the options described are not available to you, please contact your system administrators.
 
 
 ### Absences [:octicons-tag-16:{ title="from Release 12.0 (OO-2637)" }](https://track.frentix.com/issue/OO-2637) {: #absences_categories}
@@ -197,7 +197,7 @@ Depending on the task and the role, you find the absence management in seven pla
 [Course Element "Microsoft Teams" >](../learningresources/Course_Element_Microsoft_Teams.md)<br>
 [Course Settings - Tab Execution >](../learningresources/Course_Settings_Execution.md)<br>
 [User tools: Absences >](../personal_menu/Absences.md)<br>
-[Module Events / Absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
+[Module Events and absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
 [Toolbar: Events >](../learningresources/Toolbar_Events.md)<br>
 [Coaching - Widgets >](../area_modules/Coaching/Widgets.md)<br>
 [Course Planner: Dashboard >](../area_modules/Course_Planner_Dashboard.md)<br>

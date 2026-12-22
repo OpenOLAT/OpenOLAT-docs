@@ -4,7 +4,7 @@
 
 !!! info "Voraussetzungen"
 
-    Den Button "Termine / Absenzen" sehen Sie, wenn Systemadministrator:innen das [Modul Termine / Absenzen](../../manual_admin/administration/Modules_Events_and_Absences.de.md) aktiviert haben und Sie eine dieser Rollen haben:
+    Den Button "Termine / Absenzen" sehen Sie, wenn Systemadministrator:innen das [Modul Termine und Absenzen](../../manual_admin/administration/Modules_Events_and_Absences.de.md) aktiviert haben und Sie eine dieser Rollen haben:
 
     * Sie sind bei mindestens einem Termin als Dozent:in eingetragen.
     * Sie sind in einer Durchführung Klassenlehrer:in, und das Modul Course Planner ist eingeschaltet.
@@ -157,7 +157,7 @@ Mit dem Link "Suche nach Teilnehmer:innen" kehren Sie zur Personensuche zurück.
 
 **Auf dieser Seite erwähnt**<br>
 [Coaching - Wer sieht was? >](Coaching/Who_Sees_What.de.md)<br>
-[Modul Termine / Absenzen >](../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
+[Modul Termine und Absenzen >](../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
 [Kurseinstellungen - Tab Durchführung >](../learningresources/Course_Settings_Execution.de.md)<br>
 [Coaching - Personen >](Coaching_People/index.de.md)<br>
 [Course Planner: Übersicht >](../../manual_user/area_modules/Course_Planner/index.de.md)<br>
