@@ -37,9 +37,9 @@ With this checkbox, guests search system-wide in the courses that are released f
 
     The validity of 180 days for the account of external users is part of the server configuration. For frentix customers, their customer advisor at frentix takes care of the change.
 
-In the tab "External users" you switch on the invitation for each area separately: course, groups, portfolio and project. For courses and groups, you also determine who invites. The tab is also opened by the link "Login > Anonymous and external users" in the [Module Course](Modules_Course.md#course_related_configuration) under `Administration > Modules > Course`.
+In the tab "External users" you switch on the invitation for each area separately: course, groups, portfolio and project. For courses and groups, you also determine when course owners and group coaches with the author role send invitations themselves. The tab is also opened by the link "Login > Anonymous and external users" in the [Module Course](Modules_Course.md#course_related_configuration) under `Administration > Modules > Course`.
 
-![Tab External user: invitations are allowed separately for course, groups, portfolio and project; for courses and groups also who can invite and where](assets/login_anonymous_external_user_tab2_v1_en.png){ class="shadow lightbox" title="Tab External user in the Login menu · 2026.12.01" }
+![Tab External user: invitations are allowed separately for course, groups, portfolio and project; course and groups also have fields for role and author role](assets/login_anonymous_external_user_tab2_v1_en.png){ class="shadow lightbox" title="Tab External user in the Login menu · 2026.12.01" }
 
 !!! tip "Tip"
 
@@ -47,7 +47,7 @@ In the tab "External users" you switch on the invitation for each area separatel
 
 ### Course
 
-External users take part in a course as soon as someone invites them in the [members management](../../manual_user/learningresources/Members_management.md#add_members_manually) of the course with "Invite external members". Here you determine whether invitations to courses are allowed and who invites.
+External users take part in a course as soon as someone invites them in the [members management](../../manual_user/learningresources/Members_management.md#add_members_manually) of the course with "Invite external members". Here you determine whether invitations to courses are allowed and when course owners send invitations themselves.
 
 #### Invitation external users {: #course_invitation}
 
@@ -55,7 +55,7 @@ With this checkbox, invitations to courses are allowed. Only then do the two fol
 
 #### Role can invite {: #course_role_invite}
 
-The selected roles invite external users to courses. "Administrator" is always set. With "Learning resource manager", learning resource managers invite as well.
+As soon as invitations to courses are allowed, administrators and learning resource managers invite external users to the courses of their organisation. The right belongs to these two roles, the checkbox "Learning resource manager" does not change this.
 
 #### Owner with author role can invite {: #course_owner_invite}
 
@@ -65,7 +65,7 @@ Here you determine when course owners with the author role send invitations them
 
 ### Groups
 
-External users become members of a group as soon as someone invites them in the tab "Members" of the [group administration](../../manual_user/groups/Group_Administration/index.md#members) with "Invite external members". Here you determine whether invitations to groups are allowed and who invites.
+External users become members of a group as soon as someone invites them in the tab "Members" of the [group administration](../../manual_user/groups/Group_Administration/index.md#members) with "Invite external members". Here you determine whether invitations to groups are allowed and when group coaches send invitations themselves.
 
 #### Invitation external users {: #group_invitation}
 
@@ -73,7 +73,7 @@ With this checkbox, invitations to groups are allowed. Only then do the two foll
 
 #### Role can invite {: #group_role_invite}
 
-The selected roles invite external users to groups. "Administrator" is always set. With "Group manager", group managers invite as well.
+As soon as invitations to groups are allowed, administrators and group managers invite external users to groups. The right belongs to these two roles, the checkbox "Group manager" does not change this.
 
 #### Coach with author role can invite {: #group_coach_invite}
 

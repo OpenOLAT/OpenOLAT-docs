@@ -37,9 +37,9 @@ Mit diesem Häkchen durchsuchen Gäste systemweit die Kurse, die für sie freige
 
     Die Gültigkeit von 180 Tagen für das Konto externer Benutzer:innen ist Teil der Serverkonfiguration. Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Änderung.
 
-Im Tab "Externe Benutzer:innen" schalten Sie die Einladung für jeden Bereich einzeln ein: Kurs, Gruppen, Portfolio und Projekt. Für Kurse und Gruppen legen Sie zusätzlich fest, wer einlädt. Den Tab öffnet auch der Link "Login > Anonyme und externe Benutzer:innen" im [Modul Kurs](Modules_Course.de.md#course_related_configuration) unter `Administration > Module > Kurs`.
+Im Tab "Externe Benutzer:innen" schalten Sie die Einladung für jeden Bereich einzeln ein: Kurs, Gruppen, Portfolio und Projekt. Für Kurse und Gruppen legen Sie zusätzlich fest, wann Kursbesitzer:innen und Gruppenbetreuer:innen mit der Rolle Autor:in selbst einladen. Den Tab öffnet auch der Link "Login > Anonyme und externe Benutzer:innen" im [Modul Kurs](Modules_Course.de.md#course_related_configuration) unter `Administration > Module > Kurs`.
 
-![Tab Externe Benutzer:innen: Einladungen sind für Kurs, Gruppen, Portfolio und Projekt einzeln erlaubt, bei Kursen und Gruppen zusätzlich, wer einlädt und wo](assets/login_anonymous_external_user_tab2_v3_de.png){ class="shadow lightbox" title="Tab Externe Benutzer:innen im Menü Login · 2026.12.18" }
+![Tab Externe Benutzer:innen: Einladungen sind für Kurs, Gruppen, Portfolio und Projekt einzeln erlaubt, Kurs und Gruppen haben zusätzlich Felder zu Rolle und Autorenrecht](assets/login_anonymous_external_user_tab2_v3_de.png){ class="shadow lightbox" title="Tab Externe Benutzer:innen im Menü Login · 2026.12.18" }
 
 !!! tip "Tipp"
 
@@ -47,7 +47,7 @@ Im Tab "Externe Benutzer:innen" schalten Sie die Einladung für jeden Bereich ei
 
 ### Kurs
 
-Externe Benutzer:innen nehmen an einem Kurs teil, sobald jemand sie in der [Mitgliederverwaltung](../../manual_user/learningresources/Members_management.de.md#add_members_manually) des Kurses mit "Externe Mitglieder einladen" einlädt. Hier legen Sie fest, ob Einladungen in Kurse erlaubt sind und wer einlädt.
+Externe Benutzer:innen nehmen an einem Kurs teil, sobald jemand sie in der [Mitgliederverwaltung](../../manual_user/learningresources/Members_management.de.md#add_members_manually) des Kurses mit "Externe Mitglieder einladen" einlädt. Hier legen Sie fest, ob Einladungen in Kurse erlaubt sind und wann Kursbesitzer:innen selbst einladen.
 
 #### Einladung externe Benutzer:innen {: #course_invitation}
 
@@ -55,7 +55,7 @@ Mit diesem Häkchen sind Einladungen in Kurse erlaubt. Erst dann erscheinen die 
 
 #### Rolle kann einladen {: #course_role_invite}
 
-Die gewählten Rollen laden externe Benutzer:innen in Kurse ein. "Administrator:in" ist immer gesetzt. Mit "Lernressourcenverwalter:in" laden auch Lernressourcenverwalter:innen ein.
+Sobald Einladungen in Kurse erlaubt sind, laden Administrator:innen und Lernressourcenverwalter:innen externe Benutzer:innen in die Kurse ihrer Organisation ein. Das Recht gehört zu diesen beiden Rollen, das Häkchen bei "Lernressourcenverwalter:in" ändert daran nichts.
 
 #### Besitzer:in mit Autorenrecht kann einladen {: #course_owner_invite}
 
@@ -65,7 +65,7 @@ Hier legen Sie fest, wann Kursbesitzer:innen mit der Rolle Autor:in selbst einla
 
 ### Gruppen
 
-Externe Benutzer:innen werden Mitglied einer Gruppe, sobald jemand sie im Tab "Mitglieder" der [Gruppenadministration](../../manual_user/groups/Group_Administration/index.de.md#members) mit "Externe Mitglieder einladen" einlädt. Hier legen Sie fest, ob Einladungen in Gruppen erlaubt sind und wer einlädt.
+Externe Benutzer:innen werden Mitglied einer Gruppe, sobald jemand sie im Tab "Mitglieder" der [Gruppenadministration](../../manual_user/groups/Group_Administration/index.de.md#members) mit "Externe Mitglieder einladen" einlädt. Hier legen Sie fest, ob Einladungen in Gruppen erlaubt sind und wann Gruppenbetreuer:innen selbst einladen.
 
 #### Einladung externe Benutzer:innen {: #group_invitation}
 
@@ -73,7 +73,7 @@ Mit diesem Häkchen sind Einladungen in Gruppen erlaubt. Erst dann erscheinen di
 
 #### Rolle kann einladen {: #group_role_invite}
 
-Die gewählten Rollen laden externe Benutzer:innen in Gruppen ein. "Administrator:in" ist immer gesetzt. Mit "Gruppenverwalter:in" laden auch Gruppenverwalter:innen ein.
+Sobald Einladungen in Gruppen erlaubt sind, laden Administrator:innen und Gruppenverwalter:innen externe Benutzer:innen in Gruppen ein. Das Recht gehört zu diesen beiden Rollen, das Häkchen bei "Gruppenverwalter:in" ändert daran nichts.
 
 #### Betreuer:in mit Autorenrecht kann einladen {: #group_coach_invite}
 
