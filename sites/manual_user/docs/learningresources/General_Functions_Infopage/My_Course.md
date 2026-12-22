@@ -18,7 +18,7 @@ For learning resources other than courses, the box only shows the groups and the
 ## Leave course [:octicons-tag-16:{ title="from Release 10.2 (OO-1405)" }](https://track.frentix.com/issue/OO-1405){:target="_blank"} {: #leave_course}
 
 If you no longer need a course, you remove yourself from it. You leave the course on its info page:<br>
-`Courses > Active > Learn more > Box "My course" > Leave Course`
+`Courses > My courses > Active > "Your course" > Learn more > Box "My course" > Leave Course`
 
 In the opened course, the link "Info page" in the toolbar leads to the same page. The entry "Leave course" in the menu "My course" of the course toolbar offers the same way, see [Toolbar: My Course](../Toolbar_My_Course.md#leave_course). For other learning resources, the button carries the type in its name, for example "Leave Wiki".
 

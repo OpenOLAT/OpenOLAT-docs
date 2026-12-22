@@ -18,7 +18,7 @@ Bei anderen Lernressourcen als Kursen zeigt der Kasten nur die Gruppen und die S
 ## Kurs verlassen [:octicons-tag-16:{ title="ab Release 10.2 (OO-1405)" }](https://track.frentix.com/issue/OO-1405){:target="_blank"} {: #leave_course}
 
 Brauchen Sie einen Kurs nicht mehr, tragen Sie sich selbst aus. Sie verlassen den Kurs auf seiner Infoseite:<br>
-`Kurse > Aktiv > Mehr erfahren > Kasten "Mein Kurs" > Kurs verlassen`
+`Kurse > Meine Kurse > Aktiv > "Ihr Kurs" > Mehr erfahren > Kasten "Mein Kurs" > Kurs verlassen`
 
 Im geöffneten Kurs führt der Link "Infoseite" in der Toolbar auf dieselbe Seite. Den gleichen Weg bietet der Eintrag "Kurs verlassen" im Menü "Mein Kurs" der Kurs-Toolbar, siehe [Toolbar: Mein Kurs](../Toolbar_My_Course.de.md#leave_course). Bei anderen Lernressourcen trägt die Schaltfläche den Typ im Namen, etwa "Wiki verlassen".
 

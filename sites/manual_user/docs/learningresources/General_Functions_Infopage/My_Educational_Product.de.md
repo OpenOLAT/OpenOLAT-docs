@@ -55,7 +55,7 @@ Die Schaltfläche erscheint nur, wenn das Angebot die Stornierung erlaubt und Ih
 - **Sie wurden ohne Buchungsauftrag eingetragen:** Die Schaltfläche braucht einen Buchungsauftrag im Status "Erledigt", "Offen" oder "Bezahlt", siehe [Angebotsarten: Status der Buchungsaufträge](../Offer_Types.de.md#order_status). Ihn haben Sie, wenn Sie im Katalog gebucht haben oder wenn die Verwaltung der Durchführung Sie mit einem Angebot eingetragen hat. Ob ein Buchungsauftrag besteht, sehen Sie unter [Buchungsaufträge](../../personal_menu/Bookings.de.md).
 - **Sie haben eine andere Rolle:** Die Schaltfläche sehen nur Teilnehmer:innen der Durchführung und Personen, deren Mitgliedschaft nach der Buchung noch auf Bestätigung wartet.
 
-In diesen Fällen wenden Sie sich an Ihre Betreuer:innen oder an die Person, die Sie eingetragen hat. Wer die Mitglieder der Durchführung verwaltet, storniert Ihre Buchung unabhängig von der Einstellung des Angebots, siehe [Angebotskonzepte: Stornieren durch die Verwaltung](../../basic_concepts/Offer_Concepts/Offer_Cancellation.de.md#offer_cancellation_management). Besteht kein Buchungsauftrag, trägt die verwaltende Person Sie aus der Durchführung aus.
+In diesen Fällen wenden Sie sich an Ihre Betreuer:innen oder an die Person, die Sie eingetragen hat. Wer die Mitglieder der Durchführung verwaltet, storniert Ihre Buchung unabhängig von der Einstellung des Angebots, siehe [Angebotskonzepte: Buchung einer anderen Person stornieren](../../basic_concepts/Offer_Concepts/Offer_Cancellation.de.md#offer_cancellation_management). Besteht kein Buchungsauftrag, trägt die verwaltende Person Sie aus der Durchführung aus.
 
 Welche Einstellungen das Angebot dafür hat und bis wann welche Angebotsart stornierbar ist, beschreibt [Angebotskonzepte: Stornierung](../../basic_concepts/Offer_Concepts/Offer_Cancellation.de.md#offer_cancellation).
 
@@ -67,7 +67,7 @@ Eine Durchführung vom Typ Einzelkurs besteht aus genau einem Kurs. Die Schaltfl
 
 Sonst stornieren Sie wie oben beschrieben, mit diesen Unterschieden:
 
-- **Infoseite:** Ist das Angebot abgelaufen, finden Sie den Kurs unter `Kurse > Aktiv`. Im geöffneten Kurs führt auch der Link "Infoseite" der Toolbar auf die Infoseite. Ein Bookmark legt unter `Kurse` keinen eigenen Bereich an.
+- **Infoseite:** Ist das Angebot abgelaufen, finden Sie den Kurs unter `Kurse > Meine Kurse > Aktiv`. Im geöffneten Kurs führt auch der Link "Infoseite" der Toolbar auf die Infoseite. Ein Bookmark legt unter `Kurse` keinen eigenen Bereich an.
 - **Dialog:** Der Warntext spricht vom Kurs statt vom Bildungsprodukt, und das Feld darunter heisst "Kurs".
 - **Fehlende Schaltfläche:** Der Kasten "Mein Kurs" bleibt, nur ohne Schaltfläche.
 

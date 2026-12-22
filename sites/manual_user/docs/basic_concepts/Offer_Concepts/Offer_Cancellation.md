@@ -1,6 +1,6 @@
 # Cancellation {: #offer_cancellation}
 
-If a person cannot attend a booked implementation after all, they cancel their booking themselves if the offer allows it. They do not need help from the administration. [:octicons-tag-16:{ title="from Release 20.0 (OO-8397)" }](https://track.frentix.com/issue/OO-8397){:target="_blank"} Cancelling a booking is only possible for an offer of an implementation. In courses and groups, participants leave instead, if the course or the group allows it:
+If a person cannot attend a booked implementation after all, they cancel their booking themselves if the offer allows it. [:octicons-tag-16:{ title="from Release 20.0 (OO-8397)" }](https://track.frentix.com/issue/OO-8397){:target="_blank"} Cancelling a booking is only possible for an offer of an implementation. In courses and groups, participants leave instead, if the course or the group allows it:
 
 | Offer in | What participants do | Who allows it | Where participants find it |
 |---|---|---|---|
@@ -8,13 +8,20 @@ If a person cannot attend a booked implementation after all, they cancel their b
 | Course | Leave course | Course owners with "Participants can leave" under `Course > Administration > Settings > Tab "Share"` | Info page of the course, box "My course", see [Leave course](../../learningresources/General_Functions_Infopage/My_Course.md#leave_course) |
 | Group | Leave group | Group coaches with "Participants can leave the group" under `Group > Administration > Tab "Members"` | Column "Leave" in the list under `Groups`, see [Leave a group](../../groups/Leave_a_Group.md) |
 
+For implementations and courses, the button is in the same place: on the info page. The way there shows whether a person is registered in an implementation or in a course:
+
+- **Implementation: recognizable by the scope "Educational products".** `Courses > Educational products` lists only implementations, provided that system administrators have switched on this scope. The info page opens via `Courses > Educational products > "your implementation" > Learn more`; the box "My educational product" with "Cancel booking" is on the right. For an implementation of type Single course, the title already opens the info page. The box is called "My course" there, and the button is also called "Cancel booking". As long as the offer is valid, `Catalog > "your implementation" > Learn more` also leads to this info page.
+- **Course: recognizable by the button "Leave Course".** The info page opens via `Courses > My courses > Active > "your course" > Learn more`; the button is in the box "My course". If the person is in the course through an implementation, they cancel the booking of the implementation instead.
+- **Group: recognizable by the menu "Groups".** The column "Leave" is in the list under `Groups > My groups`.
+- **Course Planner: recognizable by the tab of the implementation.** Course planners, product owners and element owners set in the offer whether participants may cancel: `Course Planner > Implementations > "your implementation" > Tab Catalog > Button Offers > Link "Edit offer"`. Course planners, administrators and product owners cancel the booking of another person with "Cancel booking" in the menu of the member row: `Course Planner > Implementations > "your implementation" > Tab Members`.
+
 The following sections address course planners, product owners and element owners, the roles of the Course Planner, see [Roles and rights in the Course Planner](../../area_modules/Course_Planner/index.md#roles_rights). Whether and until when participants can cancel depends on the offer type and its setting. The graphic shows the cases on a timeline:
 
 ![Timeline: how long participants can cancel their booking, by offer type and setting](../assets/offer_concepts_cancellation_timeline_v1_en.svg){ class="shadow lightbox" title="Cancellation by offer type and setting · 2026.11.11" }
 
 ## Freely available and Access code [:octicons-tag-16:{ title="from Release 21.1.2 (OO-9977)" }](https://track.frentix.com/issue/OO-9977){:target="_blank"} {: #offer_cancellation_free_token}
 
-With the toggle "Cancelable", you decide for the offers "Freely available" and "Access code" of an implementation whether participants may withdraw their booking themselves. If the toggle is off (default), only the administration of the implementation cancels a booking. The toggle is located in the offer directly below "Offer description":<br>
+With the toggle "Cancelable", you decide for the offers "Freely available" and "Access code" of an implementation whether participants may withdraw their booking themselves. If the toggle is off (default), only course planners, administrators and product owners cancel a booking. The toggle is located in the offer directly below "Offer description":<br>
 `Course Planner > Implementations > "your implementation" > Tab Catalog > Button Offers > Link "Edit offer"`
 
 If it is switched on, you choose under "Participants can cancel":
@@ -47,15 +54,15 @@ For the offer "Invoice", you define whether participants may cancel their bookin
 
 For a new offer, OpenOlat takes the defaults of the payment module Invoice. If a cancellation fee is stored there for the currency that the field "Currency" proposes in the new offer, "With fee" is preselected with this amount, otherwise "Free of charge". OpenOlat also prefills the number of days for "Cancelable free of charge until" from the defaults. With or without a default, you enter or change the fee and the deadline in the offer yourself. System administrators define the defaults in the system administration under `Administration > Payment modules > Invoice > Tab Configuration`, see [Payment modules: Invoice, Configuration (Administration manual)](../../../manual_admin/administration/Payment_Invoice.md#tab_configuration).
 
-Participants cancel until the day before the begin date of the implementation. Without a begin date in the execution period, they do not cancel themselves; the administration then cancels the booking, see [Cancellation by the administration](#offer_cancellation_management). For a booking, the toggle "Cancelable" and the cancellation policy apply as they were set at the time of booking; a later change to the offer only affects new bookings.
+Participants cancel until the day before the begin date of the implementation. Without a begin date in the execution period, they do not cancel themselves; course planners, administrators and product owners then cancel the booking, see [Cancel the booking of another person](#offer_cancellation_management). For a booking, the toggle "Cancelable" and the cancellation policy apply as they were set at the time of booking; a later change to the offer only affects new bookings.
 
 With "With fee", the catalog shows with the offer "Cancellation free of charge up to \<number\> days before start." or, without a deadline, "Not cancelable free of charge.", and the booking dialog states the cancellation fee. In the list of offers under `Course Planner > Implementations > "your implementation" > Tab Catalog > Button Offers`, the row "Cancelable" shows "Free of charge" or "With fee" for a cancelable offer.
 
 ## PayPal Checkout {: #offer_cancellation_paypal}
 
-A booking with "PayPal Checkout" is cancelled by the administration of the implementation. The offer has no toggle "Cancelable", so a cancellation by participants cannot be set. How the administration cancels is described under [Cancellation by the administration](#offer_cancellation_management).
+A booking with "PayPal Checkout" is cancelled by course planners, administrators and product owners. The offer has no toggle "Cancelable", so a cancellation by participants cannot be set. How they proceed is described under [Cancel the booking of another person](#offer_cancellation_management).
 
-## Cancellation by the administration {: #offer_cancellation_management}
+## Cancel the booking of another person [:octicons-tag-16:{ title="from Release 20.0 (OO-8326)" }](https://track.frentix.com/issue/OO-8326){:target="_blank"} {: #offer_cancellation_management}
 
 Whoever manages the members of the implementation, that is course planners, administrators and product owners, cancels a booking in the tab "Members" with "Cancel booking" in the menu of the member row:<br>
 `Course Planner > Implementations > "your implementation" > Tab Members`<br>

@@ -55,7 +55,7 @@ The button only appears if the offer allows cancellation and your booking meets 
 - **You were enrolled without a booking order:** The button needs a booking order with the status "Done", "Open" or "Paid", see [Offer types: Status of booking orders](../Offer_Types.md#order_status). You have one if you booked in the catalog or if the administration of the implementation enrolled you with an offer. You can see whether a booking order exists under [Booking orders](../../personal_menu/Bookings.md).
 - **You have another role:** Only participants of the implementation and persons whose membership is still waiting for confirmation after booking see the button.
 
-In these cases, contact your coaches or the person who enrolled you. Whoever manages the members of the implementation cancels your booking regardless of the setting of the offer, see [Offer concepts: Cancellation by the administration](../../basic_concepts/Offer_Concepts/Offer_Cancellation.md#offer_cancellation_management). If there is no booking order, the managing person removes you from the implementation.
+In these cases, contact your coaches or the person who enrolled you. Whoever manages the members of the implementation cancels your booking regardless of the setting of the offer, see [Offer concepts: Cancel the booking of another person](../../basic_concepts/Offer_Concepts/Offer_Cancellation.md#offer_cancellation_management). If there is no booking order, the managing person removes you from the implementation.
 
 The settings of the offer and how long each offer type can be cancelled are described in [Offer concepts: Cancellation](../../basic_concepts/Offer_Concepts/Offer_Cancellation.md#offer_cancellation).
 
@@ -67,7 +67,7 @@ An implementation of type Single course consists of exactly one course. The butt
 
 Otherwise, you cancel it as described above, with these differences:
 
-- **Info page:** If the offer has expired, you find the course under `Courses > Active`. In the open course, the link "Info page" in the toolbar also leads to the info page. A bookmark does not create an area of its own under `Courses`.
+- **Info page:** If the offer has expired, you find the course under `Courses > My courses > Active`. In the open course, the link "Info page" in the toolbar also leads to the info page. A bookmark does not create an area of its own under `Courses`.
 - **Dialog:** The warning text refers to the course instead of the educational product, and the field below it is called "Course".
 - **Missing button:** The box "My course" remains, only without the button.
 

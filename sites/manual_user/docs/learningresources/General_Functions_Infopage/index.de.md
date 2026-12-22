@@ -110,7 +110,7 @@ Auf der Infoseite treten Sie auch wieder aus. Welcher Weg Ihrer ist, hängt davo
 ### Aufruf der Infoseite in der Kursübersicht {: #access_course_overview}
 
 In Ihrer Kursübersicht öffnen Sie die Infoseite eines Kurses mit "Mehr erfahren" neben der Schaltfläche "Öffnen":<br>
-`Kurse > Mehr erfahren`
+`Kurse > Meine Kurse > Aktiv > "Ihr Kurs" > Mehr erfahren`
 
 Gehört der Kurs zu einer Durchführung, die wie ein einzelner Kurs angeboten wird, öffnet "Mehr erfahren" die Infoseite der Durchführung.
 

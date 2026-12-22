@@ -110,7 +110,7 @@ You also leave again on the info page. Which way is yours depends on what you bo
 ### Access the info page via the course overview {: #access_course_overview}
 
 In your course overview, you open the info page of a course with "Learn more" next to the button "Open":<br>
-`Courses > Learn more`
+`Courses > My courses > Active > "Your course" > Learn more`
 
 If the course belongs to an implementation that is offered like a single course, "Learn more" opens the info page of the implementation.
 
