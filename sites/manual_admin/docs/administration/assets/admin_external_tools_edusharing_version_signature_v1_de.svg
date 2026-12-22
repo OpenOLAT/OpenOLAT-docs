@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="430" viewBox="0 0 940 430" role="img" aria-labelledby="t d">
+  <title id="t">Versionserkennung und Signatur bei edu-sharing</title>
+  <desc id="d">OpenOlat fragt den edu-sharing-Server nach Version und Signaturverfahren und merkt sich die Version. Meldet der Server Signaturverfahren, wie edu-sharing 10, signiert OpenOlat mit SHA512withRSA. Bei edu-sharing 8.x und 9.x signiert OpenOlat mit SHA1withRSA. Ohne Antwort signiert OpenOlat ebenfalls mit SHA1withRSA, und das Feld Version von edu-sharing zeigt Nicht erkannt. Der Button Version prüfen fragt neu.</desc>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0F5456"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="940" height="430" fill="#FFFFFF"/>
+  <text x="30" y="38" font-family="'Roboto', sans-serif" font-size="20" font-weight="700" fill="#342C24">Welche Signatur verwendet OpenOlat für edu-sharing?</text>
+  <rect x="30" y="66" width="230" height="90" rx="10" fill="#126365"/>
+  <text x="145" y="104" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="18" font-weight="700" fill="#FFFFFF">OpenOlat</text>
+  <text x="145" y="130" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" fill="#FFFFFF">merkt sich die Version</text>
+  <rect x="680" y="66" width="230" height="90" rx="10" fill="#FFFFFF" stroke="#126365" stroke-width="2"/>
+  <text x="795" y="104" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="18" font-weight="700" fill="#126365">edu-sharing-Server</text>
+  <text x="795" y="130" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">meldet seine Version</text>
+  <line x1="262" y1="96" x2="676" y2="96" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="469" y="86" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Welche Version? Welche Signaturverfahren?</text>
+  <line x1="678" y1="128" x2="264" y2="128" stroke="#0F5456" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+  <text x="469" y="148" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Antwort</text>
+  <rect x="30" y="186" width="282" height="180" rx="10" fill="#B2CF42"/>
+  <text x="48" y="216" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#2D2926">Server meldet Signaturverfahren</text>
+  <text x="48" y="239" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">edu-sharing 10, unterstützt ab 10.0.6</text>
+  <text x="48" y="274" font-family="'Roboto', sans-serif" font-size="17" font-weight="700" fill="#2D2926">Signatur SHA512withRSA</text>
+  <text x="48" y="306" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#2D2926">Anzeige im Feld:</text>
+  <text x="48" y="327" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Versionsnummer,</text>
+  <text x="48" y="346" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Signatur SHA512withRSA</text>
+  <rect x="329" y="186" width="282" height="180" rx="10" fill="rgba(18, 99, 101, 0.12)"/>
+  <text x="347" y="216" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#2D2926">Server meldet nur die Version</text>
+  <text x="347" y="239" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">edu-sharing 8.x und 9.x</text>
+  <text x="347" y="274" font-family="'Roboto', sans-serif" font-size="17" font-weight="700" fill="#2D2926">Signatur SHA1withRSA</text>
+  <text x="347" y="306" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#2D2926">Anzeige im Feld:</text>
+  <text x="347" y="327" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Versionsnummer,</text>
+  <text x="347" y="346" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Signatur SHA1withRSA</text>
+  <rect x="628" y="186" width="282" height="180" rx="10" fill="#FFFFFF" stroke="#8F1F40" stroke-width="2"/>
+  <text x="646" y="216" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#8F1F40">Server antwortet nicht</text>
+  <text x="646" y="239" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">URL und Erreichbarkeit kontrollieren</text>
+  <text x="646" y="274" font-family="'Roboto', sans-serif" font-size="17" font-weight="700" fill="#2D2926">Signatur SHA1withRSA</text>
+  <text x="646" y="306" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#2D2926">Anzeige im Feld:</text>
+  <text x="646" y="327" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Nicht erkannt, Signatur</text>
+  <text x="646" y="346" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">SHA1withRSA wird verwendet</text>
+  <text x="30" y="400" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Die Anzeige steht in der System-Administration im Feld "Version von edu-sharing". Der Button "Version prüfen" fragt den Server neu.</text>
+</svg>
