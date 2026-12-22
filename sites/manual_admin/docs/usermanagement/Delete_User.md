@@ -17,7 +17,7 @@ Whoever wants to remove an account permanently needs the role administrator. Onl
 User management itself is reached by several roles:
 
 * User manager
-* Roles manager
+* Role manager
 * Principal
 * Administrator
 * System administrator
@@ -25,13 +25,13 @@ User management itself is reached by several roles:
 These roles search accounts. What they may change on an account is shown by the buttons above the result list as soon as an account is marked:
 
 * Administrators get "Change user settings", "Change status" and "Delete users".
-* Roles managers get "Change user settings" and "Change status".
+* Role managers get "Change user settings" and "Change status".
 * User managers get "Change user settings". They change the status of an account in the "Account" tab of the single account.
 * Principals and system administrators without the role administrator get none of these buttons and see no "Status" field in the "Account" tab.
 
-For accounts with the role administrator, system administrator or roles manager, the status cannot be changed in the "Account" tab.
+For accounts with the role administrator, system administrator or role manager, the status cannot be changed in the "Account" tab.
 
-In the standard version of OpenOlat, only administrators see the "Delete user" area. Some OpenOlat versions also show it to user managers and roles managers, limited to the organisations in which they hold this role. This is not a setting of the system administration. Even there they do not get the "Delete users" button, so they do not delete accounts themselves. System administrators additionally trigger deletions via the automatic user lifecycle.
+In the standard version of OpenOlat, only administrators see the "Delete user" area. Some OpenOlat versions also show it to user managers and role managers, limited to the organisations in which they hold this role. This is not a setting of the system administration. Even there they do not get the "Delete users" button, so they do not delete accounts themselves. System administrators additionally trigger deletions via the automatic user lifecycle.
 
 [To the top of the page ^](#delete_user)
 
@@ -213,7 +213,7 @@ Regardless of any role, the name of external correctors is also retained. It is 
 
 For all other roles, the name is anonymised. These include:
 
-* Roles manager
+* Role manager
 * Absence manager
 * Quality manager
 * Project manager
@@ -227,7 +227,7 @@ For all other roles, the name is anonymised. These include:
 * Invitee (invited person)
 * Guest
 
-"Administrative" is therefore defined more narrowly here than when roles are assigned in the user management. Roles managers and quality managers also lose their name on deletion.
+"Administrative" is therefore defined more narrowly here than when roles are assigned in the user management. Role managers and quality managers also lose their name on deletion.
 
 Anyone who can access the user management finds the deleted accounts in the [User search, status "Deleted users"](Search_Users.md#status). First name and last name are shown there for the accounts whose name was retained. The "Roles" column shows which roles the account held when it was deleted. Use the "Clear" action in the last column to permanently delete the first name and last name of these accounts as well.
 

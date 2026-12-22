@@ -44,7 +44,7 @@ Five entry points open the same list of products and implementations:
 * `Coaching > Educational products` for coaches and course owners
 * `Coaching > People > "Person" > Educational products` as a coach or a course owner
 * the same path `Coaching > People > "Person" > Educational products` as a line manager or an education manager
-* `User management > "Person" > Educational products` for user managers, roles managers, administrators and principals
+* `User management > "Person" > Educational products` for user managers, role managers, administrators and principals
 
 The option [Products in "Courses"](#product_in_my_courses) turns the first entry point, `Courses > Educational products`, on or off.
 

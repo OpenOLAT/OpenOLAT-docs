@@ -2,7 +2,7 @@
 
 ## Configuration by question bank managers {: #pool_manager}
 
-Question bank manager is a [role](../basic_concepts/Roles/index.md#org) that administrators or roles managers assign to OpenOlat users.
+Question bank manager is a [role](../basic_concepts/Roles/index.md#org) that administrators or role managers assign to OpenOlat users.
 
 Question bank managers set up the question bank, for example its pools, subjects and levels. They do not edit the questions themselves. With the rights "see all questions and edit the metadata" and "change the status of a question at will", they additionally change the [metadata](Item_Detailed_View.md) and the status of all questions.
 

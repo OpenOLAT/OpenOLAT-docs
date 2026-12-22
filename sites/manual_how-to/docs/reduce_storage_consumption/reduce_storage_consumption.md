@@ -53,7 +53,7 @@ Example: Quota for certain users -> user management
 
 <br>
 
-A quota for an individual folder overrides the default value of the system administration. Only persons with an administrative role can change it: administrators and system administrators, for courses also learning resource managers, for group folders group managers, for the personal files and the Media Center of a person roles managers and user managers. Course owners without such a role see the quota in the storage usage evaluation.
+A quota for an individual folder overrides the default value of the system administration. Only persons with an administrative role can change it: administrators and system administrators, for courses also learning resource managers, for group folders group managers, for the personal files and the Media Center of a person role managers and user managers. Course owners without such a role see the quota in the storage usage evaluation.
 
 A quota of its own can be set, for example, in these places:
 
@@ -67,7 +67,7 @@ A quota of its own can be set, for example, in these places:
 
 <br>
 
-Administrators, roles managers and user managers set the quotas for the personal files and the Media Center of a specific user in the user management. For this purpose, the "Quota" tab has two rows, "Personal files" and "Media Center", each with the "Edit quota" action:<br>
+Administrators, role managers and user managers set the quotas for the personal files and the Media Center of a specific user in the user management. For this purpose, the "Quota" tab has two rows, "Personal files" and "Media Center", each with the "Edit quota" action:<br>
 `User management > "User name" > Tab "Quota" > Action "Edit quota"`
 
 ![Rows Personal files and Media Center with size, quota, upload limit and Edit quota action, the Media Center row highlighted](assets/quota_benutzer_v2_en.png){ class="shadow lightbox" title="Quota tab of an account in the user management" }

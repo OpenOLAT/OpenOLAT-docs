@@ -2,7 +2,7 @@
 
 Anyone who works with OpenOlat needs an account. Accounts come either from a connected external system or directly from the user management in OpenOlat. There you create a single account, import many accounts from an Excel list or generate temporary accounts for tests and events. If self-registration is switched on, people also create their account themselves.
 
-Administrators, user managers and roles managers see the actions "Create user", "Import users" and "Create temp. users" above every view of the user management, for example above the [user search](Search_Users.md):<br>
+Administrators, user managers and role managers see the actions "Create user", "Import users" and "Create temp. users" above every view of the user management, for example above the [user search](Search_Users.md):<br>
 `User management > User search`
 
 ![Four actions above the view of the user management: create a single account, import accounts, create temporary accounts and delete accounts](assets/User management EN.png){ class="shadow lightbox" title="Actions of the user management" }

@@ -34,7 +34,7 @@ You only see the "Catalog" tab if catalog version 1 is switched on in your insta
 
 Audio and video episodes quickly use a lot of storage space. Here you define how much storage space the podcast learning resource may use at most: "Quota (KB)" limits the whole learning resource, "Upload limit (KB)" a single uploaded file. Without a value of its own, the system-wide default value for blogs and podcasts applies, see [Files and folders](../../manual_admin/administration/Files_and_Folders.md#files_and_folders_quotas).
 
-Only administrators, system administrators, learning resource managers, user managers and roles managers see the tab "Quota".
+Only administrators, system administrators, learning resource managers, user managers and role managers see the tab "Quota".
 
 ### Options [:octicons-tag-16:{ title="from Release 19.0 (OO-7728)" }](https://track.frentix.com/issue/OO-7728) {: #tab_options}
 

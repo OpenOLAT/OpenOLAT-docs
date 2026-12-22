@@ -147,7 +147,7 @@ You will then return to the learning resource view.
 
 You are still in the learning resource. To the course and the course element CP learning content it is again one step further back.
 
-Before you go back to this level, it is recommended to define further settings in the learning resource first: `CP learning content > Administration > Settings`. You can always return to the learning resource settings later. Anyone with the role system administrator, administrator, roles manager, user manager or learning resource manager in the organisation of the learning resource also sees the "Quota" tab.
+Before you go back to this level, it is recommended to define further settings in the learning resource first: `CP learning content > Administration > Settings`. You can always return to the learning resource settings later. Anyone with the role system administrator, administrator, role manager, user manager or learning resource manager in the organisation of the learning resource also sees the "Quota" tab.
 
 ![Administration menu with the entry Settings, next to it the tabs Metadata, Info, Share, Quota and Layout that hold the settings of the learning resource, all highlighted](assets/content_package_settings_v1_en.png){ class="shadow lightbox" title="Settings of the CP learning content · 2026.11.06" }
 

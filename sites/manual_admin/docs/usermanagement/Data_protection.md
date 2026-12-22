@@ -44,7 +44,7 @@ Two persons with their own actions are involved in the export: whoever triggers 
 
 ### Trigger the export {: #export_trigger}
 
-The export is triggered by administrators, user managers, roles managers and principals, each for the accounts they are allowed to manage. Open the account and select "Export data" in the toolbar:<br>
+The export is triggered by administrators, user managers, role managers and principals, each for the accounts they are allowed to manage. Open the account and select "Export data" in the toolbar:<br>
 `User management > "Account of the person" > toolbar "Export data"`
 
 In the dialog «Export user data of "First name Last name"» select under "Export elements" what the export is to contain. At least one element is mandatory. Start the run with "Start export".

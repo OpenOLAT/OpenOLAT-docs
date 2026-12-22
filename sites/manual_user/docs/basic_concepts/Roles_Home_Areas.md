@@ -53,7 +53,7 @@ Besides the core areas, there are further menu items and areas that only become 
 | Role | Working area |
 |---|---|
 | User manager | [User management](../../manual_admin/usermanagement/index.md), menu item in the top navigation |
-| Roles manager | [User management](../../manual_admin/usermanagement/index.md), with the right to assign roles |
+| Role manager | [User management](../../manual_admin/usermanagement/index.md), with the right to assign roles |
 | Group manager | "Groups" menu item, additional tab [Group management](../area_modules/Group_Management.md) |
 | Question bank manager | [Question bank](../area_modules/Question_Bank/index.md), including the Administration area |
 | Quality manager | [Quality management](../area_modules/Quality_Management/index.md) menu item |

@@ -8,7 +8,7 @@ The account opens on the page "Manage user settings" with several tabs. In the "
 
 The user manual describes which rights a role brings with it: [Which roles are available?](../../manual_user/basic_concepts/Roles/index.md) for the organisation roles and [Authorisation in courses](../../manual_user/basic_concepts/Authorisation_Concept.md) for the roles in a course.
 
-Which roles you can assign depends on your own role. User managers assign the roles User and Author. Roles managers assign the Author role, the administrative roles of the organisation as well as Group manager and Question bank manager. The roles Principal, Administrator and System administrator are assigned only by administrators.
+Which roles you can assign depends on your own role. User managers assign the roles User and Author. Role managers assign the Author role, the administrative roles of the organisation as well as Group manager and Question bank manager. The roles Principal, Administrator and System administrator are assigned only by administrators.
 
 
 

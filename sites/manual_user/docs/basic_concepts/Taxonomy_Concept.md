@@ -195,7 +195,7 @@ For the document pool, system administrators define per level type which compete
 Competences come about in three ways:
 
 - System administrators assign them in the system administration on a taxonomy level, the Manage competence in the tab "Management", the others in the tab "Competences": `Administration > Modules > Taxonomy > "Taxonomy title" > "Taxonomy level"`. For the taxonomies of the catalog, administrators also do this in the [catalog management](../area_modules/catalog2.0_mgmt.md), in the same tabs.
-- User managers, roles managers and administrators assign them to a person in the user management: `User management > "Person" > Tab "Competences"`.
+- User managers, role managers and administrators assign them to a person in the user management: `User management > "Person" > Tab "Competences"`.
 - The Have competence comes about in the ePortfolio as soon as a person assigns a competence to one of their entries.
 
 Each person sees their own competences in the user tools under [Competences](../personal_menu/Competences.md).

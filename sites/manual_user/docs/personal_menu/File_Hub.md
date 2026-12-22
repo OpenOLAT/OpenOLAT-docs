@@ -90,7 +90,7 @@ On the one hand, you can zip your files on your computer, upload the ZIP file an
 
 ## Quota {: #quota}
 
-The storage space per folder is limited. The default setting for the private and public folder is 200 MB. System administrators define this default value. Administrators, user managers and roles managers change the storage space of an individual person in the user management in the tab "Quota". To increase this quota, contact your respective OpenOlat support center. Please contact the responsible contact persons if necessary.
+The storage space per folder is limited. The default setting for the private and public folder is 200 MB. System administrators define this default value. Administrators, user managers and role managers change the storage space of an individual person in the user management in the tab "Quota". To increase this quota, contact your respective OpenOlat support center. Please contact the responsible contact persons if necessary.
 
 [To the top of the page ^](#file_hub)
 

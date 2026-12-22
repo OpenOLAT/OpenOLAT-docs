@@ -10,7 +10,7 @@
 
   <rect width="1100" height="620" fill="#F3F4EF"/>
   <text x="40" y="44" font-size="22" font-weight="700" fill="#135E5F">Set login credentials via invitation link</text>
-  <text x="40" y="68" font-size="13" fill="#2D2926">The administrator, user manager or roles manager sends the link, OpenOlat limits its validity, the person sets their own login credentials.</text>
+  <text x="40" y="68" font-size="13" fill="#2D2926">The administrator, user manager or role manager sends the link, OpenOlat limits its validity, the person sets their own login credentials.</text>
 
   <!-- Lanes -->
   <rect x="40" y="96" width="1020" height="150" rx="8" fill="#FFFFFF" stroke="#E0E1DA"/>
@@ -19,7 +19,7 @@
   <rect x="40" y="96" width="140" height="150" rx="8" fill="#135E5F"/>
   <rect x="40" y="262" width="140" height="150" rx="8" fill="#209D9E"/>
   <rect x="40" y="428" width="140" height="150" rx="8" fill="#135E5F"/>
-  <text x="110" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="110" y="150">Administrator,</tspan><tspan x="110" y="167">User manager</tspan><tspan x="110" y="184">or</tspan><tspan x="110" y="201">Roles manager</tspan></text>
+  <text x="110" font-size="12" font-weight="700" fill="#FFFFFF" text-anchor="middle"><tspan x="110" y="150">Administrator,</tspan><tspan x="110" y="167">User manager</tspan><tspan x="110" y="184">or</tspan><tspan x="110" y="201">Role manager</tspan></text>
   <text x="110" y="341" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">OpenOlat</text>
   <text x="110" y="507" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Person</text>
 

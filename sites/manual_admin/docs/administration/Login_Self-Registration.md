@@ -40,7 +40,7 @@ If only persons with an e-mail address of your organisation should register, swi
 
 You specify the validity period of the login data separately for the user interface ("Validity period in minutes (GUI)") and for the REST interface ("Validity period in hours (REST)").
 
-The validity period applies to self-registration and to the invitation link to set login credentials that administrators, user managers and roles managers send in user management in the "Password" tab. After expiry, the link leads nowhere. See [Manage user settings](../usermanagement/Configure_User.md). [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9139)" }](https://track.frentix.com/issue/OO-9139)
+The validity period applies to self-registration and to the invitation link to set login credentials that administrators, user managers and role managers send in user management in the "Password" tab. After expiry, the link leads nowhere. See [Manage user settings](../usermanagement/Configure_User.md). [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9139)" }](https://track.frentix.com/issue/OO-9139)
 
 
 [To the top of the page ^](#self-registration)

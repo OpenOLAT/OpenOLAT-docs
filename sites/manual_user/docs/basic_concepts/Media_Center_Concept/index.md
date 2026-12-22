@@ -201,7 +201,7 @@ In the list of this tab, the two default values are called "::DEFAULT::USERS" an
 
 The same values also apply to the personal files. There is no separate default value for the Media Center only, see [Files and folders](../../../manual_admin/administration/Files_and_Folders.md#files_and_folders_quotas).
 
-If a single person needs more space, administrators, roles managers or user managers ([Roles and Rights](../Roles/index.md)) set a quota of its own for this person under `User management > "Name of the person" > Quota`, see [Manage user settings](../../../manual_admin/usermanagement/Configure_User.md#quota). Therefore, if you have any questions about storage requirements, please contact your administrators, roles managers or user managers.
+If a single person needs more space, administrators, role managers or user managers ([Roles and Rights](../Roles/index.md)) set a quota of its own for this person under `User management > "Name of the person" > Quota`, see [Manage user settings](../../../manual_admin/usermanagement/Configure_User.md#quota). Therefore, if you have any questions about storage requirements, please contact your administrators, role managers or user managers.
 
 ![Two ways to more space in the Media Center, for one person or for everyone in a role, with location and effect](../assets/media_center_quota_ways_v2_en.svg){ class="shadow lightbox" title="More storage space in the Media Center · 2026.12.07" }
 

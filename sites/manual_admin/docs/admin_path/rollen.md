@@ -19,7 +19,7 @@ description: Accounts and organisation. Before you start, you clarify how your o
 
 <p class="oo-mh-sub">Accounts and organisation</p>
 
-Before you start, you clarify how your organisation is structured and who gets which role. Every account belongs to an organisation. The system role System administrator configures the installation, the organisation role Administrator manages the organisation. The roles User manager and Roles manager share the work on accounts, authors build courses.
+Before you start, you clarify how your organisation is structured and who gets which role. Every account belongs to an organisation. The system role System administrator configures the installation, the organisation role Administrator manages the organisation. The roles User manager and Role manager share the work on accounts, authors build courses.
 
 ## Terms of this station {: #terms}
 
