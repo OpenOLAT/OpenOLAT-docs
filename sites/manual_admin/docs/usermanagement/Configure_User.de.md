@@ -220,7 +220,15 @@ Der Reiter "Lernressourcen" zeigt alle Kurse und Lernressourcen der Person. Von 
 
 Den Reiter erreichen Administrator:innen, Benutzerverwalter:innen, Rollenverwalter:innen und Principals. Ein- und austragen können Administrator:innen, Benutzerverwalter:innen und Rollenverwalter:innen.
 
-Die Liste führt einzelne Lernressourcen mit den Kurs- und Gruppenrollen der Person. Durchführungen des Course Planners stehen dagegen im Reiter "Bildungsprodukte".
+Die Liste führt einzelne Lernressourcen mit den Kurs- und Gruppenrollen der Person. Durchführungen des Course Planners stehen im Reiter "Bildungsprodukte".
+
+Ob und wann die Person ihre Kurse und Lernressourcen geöffnet hat, sehen Sie direkt in dieser Liste. Drei Spalten nennen je Lernressource ein Datum: [:octicons-tag-16:{ title="ab Release 21.1.5 / 21.2.1 (OO-10226)" }](https://track.frentix.com/issue/OO-10226)
+
+* **Beitritt**: das Datum, an dem die Person Mitglied wurde.
+* **Erster Besuch**: das Datum, an dem die Person die Lernressource zum ersten Mal geöffnet hat. Die Spalte ist standardmässig ausgeblendet; Sie blenden sie über das Zahnrad-Menü der Liste ein.
+* **Letzter Besuch**: das Datum, an dem die Person die Lernressource zuletzt geöffnet hat. Die Spalte erscheint, wenn Ihre Rolle den letzten Besuch anderer Personen sehen darf, standardmässig zum Beispiel Administrator:in und Benutzerverwalter:in. Welche Rollen das sind, legen Systemadministrator:innen im [Modul Datenschutz](../administration/Modules_Privacy.de.md#settings) fest.
+
+Sind "Erster Besuch" und "Letzter Besuch" leer, hat die Person die Lernressource noch nie geöffnet.
 
 [zum Seitenanfang ^](#user_configuration)
 
@@ -414,6 +422,7 @@ Den Reiter zeigt OpenOlat nur bei eingeschaltetem [Korrektur-Workflow](../admini
 [Selbstregistration >](../administration/Login_Self-Registration.de.md)<br>
 [Passwort und Authentifizierung >](../administration/Login_Password_and_Authentication.de.md)<br>
 [MCP-Server >](../administration/MCP_server.de.md)<br>
+[Modul Datenschutz >](../administration/Modules_Privacy.de.md)<br>
 [Module: Übersicht >](../administration/Modules/index.de.md)<br>
 [Benutzerverwaltung >](index.de.md)<br>
 [Dateien und Ordner >](../administration/Files_and_Folders.de.md)<br>

@@ -220,7 +220,15 @@ The "Learning resources" tab shows all courses and learning resources of the per
 
 Administrators, user managers, roles managers and principals reach the tab. Administrators, user managers and roles managers can add and remove the person.
 
-The list carries single learning resources with the course and group roles of the person. Implementations of the Course Planner are listed in the "Educational products" tab instead.
+The list carries single learning resources with the course and group roles of the person. Implementations of the Course Planner are listed in the "Educational products" tab.
+
+You see directly in this list whether and when the person opened their courses and learning resources. Three columns show a date for each learning resource: [:octicons-tag-16:{ title="from Release 21.1.5 / 21.2.1 (OO-10226)" }](https://track.frentix.com/issue/OO-10226)
+
+* **Registration**: the date on which the person became a member.
+* **First visit**: the date on which the person opened the learning resource for the first time. The column is hidden by default; you show it via the cogwheel menu of the list.
+* **Last visit**: the date on which the person last opened the learning resource. The column appears if your role may see the last visit of other people, by default for example administrator and user manager. System administrators define which roles these are in the [Privacy module](../administration/Modules_Privacy.md#settings).
+
+If "First visit" and "Last visit" are empty, the person has never opened the learning resource.
 
 [To the top of the page ^](#user_configuration)
 
@@ -414,6 +422,7 @@ OpenOlat only shows the tab when the [correction workflow](../administration/e-A
 [Self-registration >](../administration/Login_Self-Registration.md)<br>
 [Password and Authentication >](../administration/Login_Password_and_Authentication.md)<br>
 [MCP server >](../administration/MCP_server.md)<br>
+[Module Privacy >](../administration/Modules_Privacy.md)<br>
 [Modules: Overview >](../administration/Modules/index.md)<br>
 [User management >](index.md)<br>
 [Files and folders >](../administration/Files_and_Folders.md)<br>

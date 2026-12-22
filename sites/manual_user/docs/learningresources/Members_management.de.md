@@ -32,7 +32,7 @@ Welche Spalten die Liste zeigt, wählen Sie über das Zahnrad-Menü. Mit einem K
 * **Warteliste**
 * **Herkunft: Kurs**
 * **Herkunft: Gruppe**
-* **Herkunft: CPL** (CPL steht für Course Planner; nur sichtbar, wenn der Kurs mit dem Course Planner verbunden ist)
+* **Herkunft: CPL** (CPL steht für Course Planner; sichtbar, wenn der Kurs mit dem Course Planner verbunden ist)
 * **Suche**: hebt die Vorfilter auf, zeigt ein grosses Suchfeld und blendet alle Filter ein
 
 Im erweiterten Filterpanel (Pfeil-Symbol) lässt sich die Auswahl zusätzlich modifizieren nach:
@@ -43,24 +43,35 @@ Im erweiterten Filterpanel (Pfeil-Symbol) lässt sich die Auswahl zusätzlich mo
 * **Gruppe**: Auswahl unter den im Kurs verwendeten Gruppen
 * **CPL-Element**: Auswahl unter den im Kurs verwendeten Course-Planner-Elementen
 
-Die Spalte "Herkunft" zeigt, über welchen Weg eine Person Mitglied des Kurses wurde (Kurs, Gruppe oder Course Planner). Die Spalte "Beitritt" nennt das Datum, an dem die Person Mitglied wurde. Die Spalte "Letzter Besuch" gibt es nur, wenn Ihre Rolle den letzten Besuch anderer Personen sehen darf. Die Liste zeigt diese Spalten von Anfang an; über das Zahnrad-Menü blenden Sie sie aus und wieder ein.
+Die Spalte "Herkunft" zeigt, über welchen Weg eine Person Mitglied des Kurses wurde (Kurs, Gruppe oder Course Planner).
+
+### Beitritt, erster und letzter Besuch [:octicons-tag-16:{ title="ab Release 21.1.5 / 21.2.1 (OO-10226)" }](https://track.frentix.com/issue/OO-10226){:target="_blank"} {: #member_visits}
+
+Wollen Sie wissen, wer den Kurs noch nie geöffnet hat, etwa um diese Personen gezielt anzuschreiben, sehen Sie das direkt in der Liste der Mitglieder. Drei Spalten zeigen, seit wann eine Person dabei ist und ob sie den Kurs schon genutzt hat:
+
+* **Beitritt**: das Datum, an dem die Person Mitglied wurde.
+* **Erster Besuch**: das Datum, an dem die Person den Kurs zum ersten Mal geöffnet hat. Die Spalte ist standardmässig ausgeblendet; Sie blenden sie über das Zahnrad-Menü ein.
+* **Letzter Besuch**: das Datum, an dem die Person den Kurs zuletzt geöffnet hat. Die Spalte erscheint, wenn eine Ihrer [Organisationsrollen](../basic_concepts/Roles/index.de.md#org), also eine Rolle Ihres Kontos und unabhängig von Ihrer Rolle im Kurs, den letzten Besuch anderer Personen sehen darf, standardmässig zum Beispiel Autor:in. Welche Rollen das sind, legen Systemadministrator:innen im [Modul Datenschutz](../../manual_admin/administration/Modules_Privacy.de.md#settings) fest.
+
+So finden Sie die Mitglieder, die noch nie im Kurs waren: Blenden Sie "Erster Besuch" ein und klicken Sie auf den Spaltentitel. Die Personen ohne Datum stehen danach in beiden Sortierrichtungen am Ende der Liste; sie haben den Kurs noch nie geöffnet. Um ihnen zu schreiben, wählen Sie sie mit den Checkboxen am Zeilenanfang aus und klicken über der Liste auf "E-Mail".
+
+Administrator:innen sehen dieselben Daten für alle Kurse einer Person in der Benutzerverwaltung, im Reiter "Lernressourcen" des Kontos, siehe [Kontoeinstellungen verwalten](../../manual_admin/usermanagement/Configure_User.de.md).
 
 ### Detailansicht einer Person {: #member_details}
 
 Wollen Sie mehr über ein Mitglied wissen, etwa seit wann es im Kurs ist oder über welche Gruppe es dazukam, öffnen Sie seine Detailansicht. Klicken Sie dazu auf den Vor- oder Nachnamen der Person oder auf das Plus-Symbol am Anfang ihrer Zeile. Die Zeile klappt auf und zeigt die Detailansicht direkt in der Tabelle.
 
-Oben stehen Profilbild und Name der Person, daneben kleine Buttons, etwa für die Visitenkarte und für eine E-Mail. Betreuen Sie die Person als Besitzer:in, Betreuer:in oder Klassenlehrer:in, öffnen Sie mit dem Button mit dem Coaching-Symbol ("In Coaching öffnen") ihre Detailansicht im Coaching in einem neuen Browser-Tab. Unter welchen Bedingungen der Button erscheint, beschreibt [Coaching - Personen: Teilnehmer:innen](../area_modules/Coaching_People/Participants.de.md#person_detail_view). [:octicons-tag-16:{ title="ab Release 21.2 (OO-9951)" }](https://track.frentix.com/issue/OO-9951){:target="_blank"}
+Oben stehen Profilbild und Name der Person, daneben kleine Buttons, etwa für die Visitenkarte und für eine E-Mail. Bei Personen, die Sie als Besitzer:in, Betreuer:in oder Klassenlehrer:in betreuen, steht dort auch der Button "In Coaching öffnen" mit dem Coaching-Symbol. Er öffnet die Detailansicht der Person im Coaching, in einem neuen Browser-Tab. Unter welchen Bedingungen der Button erscheint, beschreibt [Coaching - Personen: Teilnehmer:innen](../area_modules/Coaching_People/Participants.de.md#person_detail_view). [:octicons-tag-16:{ title="ab Release 21.2 (OO-9951)" }](https://track.frentix.com/issue/OO-9951){:target="_blank"}
 
-Zu den Angaben zur Person gehört der "Kontotyp". Hat die Person den Kurs schon einmal geöffnet, kommt "Kurs Beitritt" dazu: das Datum, an dem sie den Kurs zum ersten Mal geöffnet hat. Darf Ihre Rolle den letzten Besuch anderer Personen sehen, was die Administration im [Modul Datenschutz](../../manual_admin/administration/Modules_Privacy.de.md#settings) festlegt, zeigt die Detailansicht bei diesen Personen ausserdem "Zuletzt geöffnet" und "Anzahl Kursaufrufe". Mit dem Button "Mitglied bearbeiten" ändern Sie die Kursrollen der Person, siehe [Mitglied bearbeiten](#edit_user_info). Darunter folgen, sofern zutreffend, bis zu drei Herkunfts-Abschnitte:
+![Button In Coaching öffnen in der aufgeklappten Zeile einer Person, neben den Symbolen für Visitenkarte, E-Mail und Chat](assets/members_management_detail_coaching_v1_de.png){ class="shadow lightbox" title="Detailansicht einer Person in der Mitgliederverwaltung des Kurses · 2026.12.10" }
+
+Zu den Angaben zur Person gehört der "Kontotyp". Hat die Person den Kurs schon einmal geöffnet, kommt "Erster Kursaufruf" dazu: das Datum, an dem sie den Kurs zum ersten Mal geöffnet hat, also dasselbe Datum wie in der Spalte "Erster Besuch". Darf Ihre Rolle den [letzten Besuch](#member_visits) anderer Personen sehen, kommen "Zuletzt geöffnet" (dasselbe Datum wie in der Spalte "Letzter Besuch") und "Anzahl Kursaufrufe" dazu, sobald die Person den Kurs geöffnet hat. Mit dem Button "Mitglied bearbeiten" ändern Sie die Kursrollen der Person, siehe [Mitglied bearbeiten](#edit_user_info).
+
+Darunter folgt für jeden Weg, über den die Person Mitglied wurde, ein eigener Abschnitt. Die Spalte "Erstellt" nennt das Datum, seit dem die Person auf diesem Weg dabei ist:
 
 * **Herkunft: Kurs**: Spalten Rolle, Erstellt
 * **Herkunft: Gruppe**: Spalten Rolle, Gruppe, Erstellt
-* **Herkunft: Course Planner**: Spalten Rolle, Element, Kennzeichen, Produkt, Erstellt
-
-!!! info "Wichtig"
-    Jeder Abschnitt erscheint nur, wenn für die betreffende Person tatsächlich eine entsprechende Herkunft vorliegt.
-
-![Button In Coaching öffnen in der aufgeklappten Zeile einer Person, neben den Symbolen für Visitenkarte, E-Mail und Chat](assets/members_management_detail_coaching_v1_de.png){ class="shadow lightbox" title="Detailansicht einer Person in der Mitgliederverwaltung des Kurses · 2026.12.10" }
+* **Herkunft: Course Planner**: Spalten Rolle, Element (der Teil des Angebots im Course Planner, zu dem der Kurs gehört, etwa eine Durchführung), Kennzeichen, Produkt, Erstellt
 
 ### Excel-Export der Herkunft [:octicons-tag-16:{ title="ab Release 20.3.1 (OO-9435)" }](https://track.frentix.com/issue/OO-9435){:target="_blank"} {: #origin_export}
 
@@ -71,9 +82,9 @@ Brauchen Sie die Rolle einer Person in jeder einzelnen Gruppe und in jedem Eleme
 
 ### Mitglied bearbeiten {: #edit_user_info}
 
-Soll eine Person im Kurs eine weitere Rolle erhalten oder eine Rolle abgeben, öffnen Sie in ihrer [Detailansicht](#member_details) mit dem Button "Mitglied bearbeiten" den gleichnamigen Dialog. Oben zeigt er die Angaben zur Person mit den kleinen Buttons neben dem Namen, bei einer von Ihnen betreuten Person auch mit "In Coaching öffnen" (Bedingungen siehe [Coaching - Personen: Teilnehmer:innen](../area_modules/Coaching_People/Participants.de.md#person_detail_view)). Darunter setzen oder entfernen Sie die Häkchen bei den Kursrollen.
+Soll eine Person im Kurs eine weitere Rolle erhalten oder eine Rolle abgeben, öffnen Sie in ihrer [Detailansicht](#member_details) mit dem Button "Mitglied bearbeiten" den gleichnamigen Dialog. Oben zeigt er die Angaben zur Person mit den kleinen Buttons neben dem Namen, bei einer von Ihnen betreuten Person auch mit "In Coaching öffnen" (Bedingungen siehe [Coaching - Personen: Teilnehmer:innen](../area_modules/Coaching_People/Participants.de.md#person_detail_view)). Darunter setzen oder entfernen Sie die Häkchen bei den Kursrollen und bestätigen mit "OK".
 
-![Kontotyp, Kurs Beitritt, Zuletzt geöffnet und Anzahl Kursaufrufe der Person, darunter Checkboxen für die Kursrollen Besitzer:in, Betreuer:in und Teilnehmer:in](assets/members_management_edit_member_v1_de.png){ class="shadow lightbox" title="Dialog Mitglied bearbeiten in der Mitgliederverwaltung des Kurses · 2026.12.10" }
+![Kontotyp, Datum des ersten und des letzten Öffnens und Anzahl Kursaufrufe der Person, darunter Checkboxen für die Kursrollen Besitzer:in, Betreuer:in und Teilnehmer:in](assets/members_management_edit_member_v1_de.png){ class="shadow lightbox" title="Dialog Mitglied bearbeiten in der Mitgliederverwaltung des Kurses · 2026.12.10" }
 
 Es gibt drei spezifische Kursrollen:
 
@@ -81,17 +92,17 @@ Es gibt drei spezifische Kursrollen:
 Besitzer:innen haben alle Rechte innerhalb eines Kurses und können auf alle Menüs der [Kurs-Administration](Administration/index.de.md) zugreifen. Sie legen die Kursstruktur an und erstellen in der Regel den OpenOlat Kurs. Die Person, die einen Kurs anlegt, ist automatisch Kursbesitzer:in. Kursbesitzer:innen können dem Kurs auch weitere Besitzer:innen hinzufügen.
 
   *  **Betreuer:in**<br>
-Betreuende begleiten in der Regel den laufenden Kurs, sind jedoch bei der Erstellung nicht involviert. Kursbetreuer:innen haben Zugriff auf das Bewertungswerkzeug, die To-dos, die Datenerhebungsvorschau und die Statistiken. Sofern ein Unterlagenordner für Betreuende aktiviert wurde, öffnen sie ihn unter `Kurs > Administration > Unterlagen Betreuer:innen`. Betreuende bewerten auch direkt im Kurs. Je nach Konfiguration im Kurseditor haben sie eventuell auch Zugriff auf weitere Optionen und Funktionen bestimmter Kursbausteine.
+Betreuende begleiten in der Regel den laufenden Kurs. Kursbetreuer:innen haben Zugriff auf das Bewertungswerkzeug, die To-dos, die Statistiken und die "Datenerhebungsvorschau", eine Liste der kommenden Datenerhebungen zu diesem Kurs. Sofern ein Unterlagenordner für Betreuende aktiviert wurde, öffnen sie ihn unter `Kurs > Administration > Unterlagen Betreuer:innen`. Betreuende bewerten auch direkt im Kurs. Je nach Konfiguration im Kurseditor haben sie eventuell auch Zugriff auf weitere Optionen und Funktionen bestimmter Kursbausteine.
 
   *  **Teilnehmer:in**<br>
-Teilnehmer:innen sind in der Regel die Lernenden bzw. Personen, die an einem Online-Kurs teilnehmen. Teilnehmende können nur im Rahmen der von den Besitzer:innen bereitgestellten Möglichkeiten agieren. Teilnehmende haben standardmässig keinen Zugriff auf die Kurs-Administration und die darin enthaltenen Menüs.
-In [Lernpfadkursen](Learning_path_course/index.de.md) sehen nur die Teilnehmenden die visualisierte Prozentanzeige rechts oben in der [Toolbar](Course_Settings_Toolbar.de.md).
+Teilnehmer:innen sind in der Regel die Lernenden bzw. Personen, die an einem Online-Kurs teilnehmen. Sie nutzen, was die Besitzer:innen für sie bereitstellen. Einzelne Menüs der Kurs-Administration öffnen sie, wenn sie dafür ein [zusätzliches Recht](#additional_rights) erhalten.
+In [Lernpfadkursen](Learning_path_course/index.de.md) zeigt ihnen die [Toolbar](Course_Settings_Toolbar.de.md) rechts oben ihren Fortschritt in Prozent.
 
 Ein Kursmitglied kann in einem Kurs mehrere Rollen gleichzeitig besitzen. In diesem Fall sieht die Person in der Toolbar des Kurses die Option "Rolle", mit der sie die Rolle wechselt und den Kurs aus der Perspektive der jeweiligen Kursrolle betrachtet.
 
-![Rollenwechsel-Menü in der Toolbar mit den verfügbaren Rollen Besitzer:in, Betreuer:in und Kursplaner:in](assets/Rollenwechsel_20.jpg){ class="shadow lightbox" title="Rollenwechsel-Menü in der Toolbar" }
+Besitzt die Person noch darüber hinausgehende [Organisationsrollen](../basic_concepts/Roles/index.de.md#org), wie Lernressourcenverwalter:in, Kursplaner:in oder Administrator:in, stehen auch diese unter "Rolle" zur Wahl, und die Person sieht den Kurs aus der Perspektive dieser Rolle.
 
-Besitzt die Person noch darüber hinausgehende [System-Rollen](../basic_concepts/Roles/index.de.md#org), wie Lernressourcenverwalter:in, Kursplaner:in oder Administrator:in, stehen auch diese unter "Rolle" zur Wahl, und die Person sieht den Kurs aus der Perspektive dieser Rolle.
+![Aktive Rolle Teilnehmer:in, im geöffneten Menü stehen Besitzer:in, Betreuer:in und Kursplaner:in zur Wahl](assets/Rollenwechsel_20.jpg){ class="shadow lightbox" title="Rollenwechsel-Menü in der Toolbar" }
 
 
 ### Mitglieder hinzufügen {: #add_members}
@@ -271,8 +282,9 @@ Sind kursbezogene Nutzungsbedingungen oder die kursbezogene Datenschutzerklärun
 
 **Auf dieser Seite erwähnt**<br>
 [Rollen und Rechte: Welche Rollen gibt es? >](../basic_concepts/Roles/index.de.md)<br>
-[Coaching - Personen >](../area_modules/Coaching_People/index.de.md)<br>
 [Modul Datenschutz >](../../manual_admin/administration/Modules_Privacy.de.md)<br>
+[Kontoeinstellungen verwalten >](../../manual_admin/usermanagement/Configure_User.de.md)<br>
+[Coaching - Personen >](../area_modules/Coaching_People/index.de.md)<br>
 [Kurs-Administration: Archivierung & Reports >](Course_Archiving/index.de.md)<br>
 [Kurs-Administration: Übersicht >](Administration/index.de.md)<br>
 [Lernpfadkurs - Überblick >](Learning_path_course/index.de.md)<br>

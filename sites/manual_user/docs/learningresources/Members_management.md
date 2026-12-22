@@ -31,7 +31,7 @@ The tabs above the table provide the following preset filters:
 * **Waiting list**
 * **Origin: course**
 * **Origin: group**
-* **Origin: CPL** (CPL stands for Course Planner; only visible if the course is linked to the Course Planner)
+* **Origin: CPL** (CPL stands for Course Planner; visible if the course is linked to the Course Planner)
 * **Search**: removes the preset filters, shows a large search field and displays all filters
 
 In the extended filter panel (arrow icon), the selection can also be modified by:
@@ -42,24 +42,35 @@ In the extended filter panel (arrow icon), the selection can also be modified by
 * **Group**: selection from the groups used in the course
 * **CPL element**: selection from the Course Planner elements used in the course
 
-The column "Origin" shows the way a person became a member of the course (course, group, or Course Planner). The column "Registration" shows the date on which the person became a member. The column "Last visit" only exists if your role may see the last visit of other people. The list shows these columns from the start; you hide and show them again via the cogwheel menu.
+The column "Origin" shows the way a person became a member of the course (course, group, or Course Planner).
+
+### Registration, first and last visit [:octicons-tag-16:{ title="from Release 21.1.5 / 21.2.1 (OO-10226)" }](https://track.frentix.com/issue/OO-10226){:target="_blank"} {: #member_visits}
+
+If you want to know who has never opened the course, for example to write to these people specifically, you see this directly in the list of members. Three columns show since when a person has been a member and whether they have already used the course:
+
+* **Registration**: the date on which the person became a member.
+* **First visit**: the date on which the person opened the course for the first time. The column is hidden by default; you show it via the cogwheel menu.
+* **Last visit**: the date on which the person last opened the course. The column appears if one of your [organisation roles](../basic_concepts/Roles/index.md#org), that is a role of your account and independent of your role in the course, may see the last visit of other people, by default for example author. System administrators define which roles these are in the [Privacy module](../../manual_admin/administration/Modules_Privacy.md#settings).
+
+This is how you find the members who have never been in the course: show "First visit" and click on the column title. The people without a date are then at the end of the list in both sort directions; they have never opened the course. To write to them, select them with the checkboxes at the start of the row and click on "E-mail" above the list.
+
+Administrators see the same dates for all courses of a person in the user management, in the "Learning resources" tab of the account, see [Manage user settings](../../manual_admin/usermanagement/Configure_User.md).
 
 ### Detail view of a person {: #member_details}
 
 If you want to know more about a member, for example since when they have been in the course or through which group they joined, open their detail view. To do so, click on the first or last name of the person or on the plus icon at the start of their row. The row expands and shows the detail view directly in the table.
 
-At the top you see the profile picture and the name of the person, next to them small buttons, for example for the visiting card and for an e-mail. If you coach the person as owner, coach or master coach, you open their detail view in Coaching in a new browser tab with the button with the Coaching icon ("Open in Coaching"). The conditions under which the button appears are described in [Coaching - People: Participants](../area_modules/Coaching_People/Participants.md#person_detail_view). [:octicons-tag-16:{ title="from Release 21.2 (OO-9951)" }](https://track.frentix.com/issue/OO-9951){:target="_blank"}
+At the top you see the profile picture and the name of the person, next to them small buttons, for example for the visiting card and for an e-mail. For people you coach as owner, coach or master coach, you also find the button "Open in Coaching" with the Coaching icon there. It opens the detail view of the person in Coaching, in a new browser tab. The conditions under which the button appears are described in [Coaching - People: Participants](../area_modules/Coaching_People/Participants.md#person_detail_view). [:octicons-tag-16:{ title="from Release 21.2 (OO-9951)" }](https://track.frentix.com/issue/OO-9951){:target="_blank"}
 
-The details of the person include the "User type". If the person has already opened the course, the "Added date" is added: the date on which they opened the course for the first time. If your role may see the last visit of other people, which the administration defines in the [Privacy module](../../manual_admin/administration/Modules_Privacy.md#settings), the detail view also shows "Last usage" and "Visits" for these people. With the button "Edit member" you change the course roles of the person, see [Edit member](#edit_user_info). Below, where applicable, up to three origin sections follow:
+![Open in Coaching button in the expanded row of a person, next to the icons for visiting card, e-mail and chat](assets/members_management_detail_coaching_v1_en.png){ class="shadow lightbox" title="Detail view of a person in the members management of the course · 2026.12.10" }
+
+The details of the person include the "User type". If the person has already opened the course, "First visit" is added: the date on which they opened the course for the first time, the same date as in the column "First visit". If your role may see the [last visit](#member_visits) of other people, "Last usage" (the same date as in the column "Last visit") and "Visits" are added as soon as the person has opened the course. With the button "Edit member" you change the course roles of the person, see [Edit member](#edit_user_info).
+
+Below, a separate section follows for each way in which the person became a member. The column "Created" shows the date since when the person has been a member in this way:
 
 * **Origin: Course**: columns Role, Created
 * **Origin: Group**: columns Role, Group, Created
-* **Origin: Course Planner**: columns Role, Element, Reference, Product, Created
-
-!!! info "Important"
-    Each section only appears if the person concerned actually has a corresponding origin.
-
-![Open in Coaching button in the expanded row of a person, next to the icons for visiting card, e-mail and chat](assets/members_management_detail_coaching_v1_en.png){ class="shadow lightbox" title="Detail view of a person in the members management of the course · 2026.12.10" }
+* **Origin: Course Planner**: columns Role, Element (the part of the offering in the Course Planner the course belongs to, for example an implementation), Reference, Product, Created
 
 ### Excel export of the origin [:octicons-tag-16:{ title="from Release 20.3.1 (OO-9435)" }](https://track.frentix.com/issue/OO-9435){:target="_blank"} {: #origin_export}
 
@@ -70,9 +81,9 @@ If you need the role of a person in each individual group and in each element of
 
 ### Edit member {: #edit_user_info}
 
-If a person in the course is to receive another role or give up a role, open the dialog of the same name in their [detail view](#member_details) with the button "Edit member". At the top it shows the details of the person with the small buttons next to the name, for a person you coach also with "Open in Coaching" (conditions see [Coaching - People: Participants](../area_modules/Coaching_People/Participants.md#person_detail_view)). Below, you set or remove the checkmarks for the course roles.
+If a person in the course is to receive another role or give up a role, open the dialog of the same name in their [detail view](#member_details) with the button "Edit member". At the top it shows the details of the person with the small buttons next to the name, for a person you coach also with "Open in Coaching" (conditions see [Coaching - People: Participants](../area_modules/Coaching_People/Participants.md#person_detail_view)). Below, you set or remove the checkmarks for the course roles and confirm with "OK".
 
-![User type, Added date, Last usage and Visits of the person, below them checkboxes for the course roles Owner, Coach and Participant](assets/members_management_edit_member_v1_en.png){ class="shadow lightbox" title="Edit member dialog in the members management of the course · 2026.12.10" }
+![User type, date of the first and the last opening and number of visits of the person, below them checkboxes for the course roles Owner, Coach and Participant](assets/members_management_edit_member_v1_en.png){ class="shadow lightbox" title="Edit member dialog in the members management of the course · 2026.12.10" }
 
 There are three specific course roles:
 
@@ -80,17 +91,17 @@ There are three specific course roles:
 Owners have all rights within a course and can access all menus of the [course administration](Administration/index.md). They create the course structure and usually create the OpenOlat course. The person who creates a course automatically becomes the course owner. Course owners can also add other owners to the course.
 
   *  **Coach**<br>
-Coaches typically accompany the running course, but are not involved in course creation. Course coaches have access to the assessment tool, the to-dos, the data collection preview, and the statistics. If a document folder has been activated for coaches, they open it under `Course > Administration > Coach files`. Coaches also assess directly in the course. Depending on the configuration in the course editor, they may also have access to further options and functions of certain course elements.
+Coaches typically accompany the running course. Course coaches have access to the assessment tool, the to-dos, the statistics and the "Data collection preview", a list of the upcoming data collections for this course. If a document folder has been activated for coaches, they open it under `Course > Administration > Coach files`. Coaches also assess directly in the course. Depending on the configuration in the course editor, they may also have access to further options and functions of certain course elements.
 
   *  **Participant**<br>
-Participants are usually the learners, or the persons who take part in an online course. Participants can only act within the possibilities provided by the owners. By default, participants do not have access to the course administration and the menus it contains.
-In [learning path courses](Learning_path_course/index.md), only the participants see the visualized percentage display in the top right corner of the [toolbar](Course_Settings_Toolbar.md).
+Participants are usually the learners, or the persons who take part in an online course. They use what the owners provide for them. They open individual menus of the course administration if they receive an [additional right](#additional_rights) for this.
+In [learning path courses](Learning_path_course/index.md), the [toolbar](Course_Settings_Toolbar.md) shows them their progress in percent in the top right corner.
 
 A course member can hold multiple roles in a course at the same time. In this case, the person sees the option "Role" in the course toolbar, with which they switch roles and view the course from the perspective of the respective course role.
 
-![Role switch menu in the toolbar with the available roles Owner, Coach, and Course planner](assets/Rollenwechsel_20.jpg){ class="shadow lightbox" title="Role switch menu in the toolbar" }
+If the person has additional [organisation roles](../basic_concepts/Roles/index.md#org), such as learning resource manager, course planner or administrator, these are also available under "Role", and the person sees the course from the perspective of this role.
 
-If the person has additional [system roles](../basic_concepts/Roles/index.md#org), such as learning resource manager, course planner or administrator, these are also available under "Role", and the person sees the course from the perspective of this role.
+![Active role Participant, the open menu offers Owner, Coach and Course planner](assets/Rollenwechsel_20.jpg){ class="shadow lightbox" title="Role switch menu in the toolbar" }
 
 
 ### Adding members {: #add_members}
@@ -270,8 +281,9 @@ If course-related terms of use or the course-related privacy policy are [activat
 
 **Mentioned on this page**<br>
 [Roles and Rights: Which roles are available? >](../basic_concepts/Roles/index.md)<br>
-[Coaching - People >](../area_modules/Coaching_People/index.md)<br>
 [Module Privacy >](../../manual_admin/administration/Modules_Privacy.md)<br>
+[Manage user settings >](../../manual_admin/usermanagement/Configure_User.md)<br>
+[Coaching - People >](../area_modules/Coaching_People/index.md)<br>
 [Course Administration: Archiving & Reporting >](Course_Archiving/index.md)<br>
 [Course Administration: Overview >](Administration/index.md)<br>
 [Learning path course - Overview >](Learning_path_course/index.md)<br>
