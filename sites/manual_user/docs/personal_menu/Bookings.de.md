@@ -22,10 +22,10 @@ Lernressourcen, in die Besitzer:innen Sie direkt eintragen oder in die Sie über
 
 Über das Download-Icon rechts neben dem Zahnrad laden Sie alle Buchungsaufträge als Tabelle herunter. Über "Informationen" im 3-Punkte-Menü einer Buchung öffnen Sie den Dialog "Buchung" mit den Detailinformationen zu diesem Buchungsauftrag. Verwendete das gebuchte Angebot Formulare, zeigt der Dialog auch die ausgefüllten Formulare. [:octicons-tag-16:{ title="ab Release 21.1 (OO-9742)" }](https://track.frentix.com/issue/OO-9742){:target="_blank"}
 
-Eine Buchung stornieren und einen Kurs verlassen Sie auf der Infoseite, nicht in den Buchungsaufträgen. Für die Stornierung öffnen Sie die Infoseite der Durchführung, zum Beispiel im Katalog:<br>
-`Katalog > "Ihre Durchführung" > Mehr erfahren > Kasten "Mein Bildungsprodukt" > Buchung stornieren`
+Eine Buchung stornieren und einen Kurs verlassen Sie auf der Infoseite, nicht in den Buchungsaufträgen. Haben Sie im Katalog gebucht, gehen Sie denselben Weg zurück:<br>
+`Katalog > "Ihr Angebot" > Mehr erfahren > Kasten "Mein Bildungsprodukt" > Buchung stornieren`
 
-Je nach Durchführung heisst der Kasten "Mein Bildungsprodukt" oder, bei einer Durchführung vom Typ Einzelkurs, "Mein Kurs". Ob die Schaltfläche erscheint, legt das Angebot fest. Weitere Wege zur Infoseite und die Bedingungen nennt [Infoseite: Buchung stornieren](../learningresources/General_Functions_Infopage/My_Educational_Product.de.md#cancel_booking). Einen Kurs verlassen Sie im Kasten "Mein Kurs" seiner Infoseite, siehe [Infoseite: Kurs verlassen](../learningresources/General_Functions_Infopage/My_Course.de.md#leave_course).
+Der Kasten heisst "Mein Bildungsprodukt" (im Course Planner "Durchführung" genannt). Haben Sie einen einzelnen Kurs gebucht, heisst er "Mein Kurs". Ob die Schaltfläche erscheint, legt das Angebot fest. Weitere Wege zur Infoseite und die Bedingungen nennt [Infoseite: Buchung stornieren](../learningresources/General_Functions_Infopage/My_Educational_Product.de.md#cancel_booking). Einen Kurs verlassen Sie im Kasten "Mein Kurs" seiner Infoseite, siehe [Infoseite: Kurs verlassen](../learningresources/General_Functions_Infopage/My_Course.de.md#leave_course).
 
 Haben Systemadministrator:innen die Angebotsart "Rechnung" in der System-Administration unter `Administration > Core-Konfiguration > Zugangskontrolle` eingeschaltet, erscheint zusätzlich der Tab "Rechnungsadressen". Dort sehen Sie die Rechnungsadressen, die für Ihre Buchungen hinterlegt sind. Rechnungsadressen von Organisationen pflegen [Systemadministrator:innen](../../manual_admin/administration/Modules_Organisations.de.md).
 

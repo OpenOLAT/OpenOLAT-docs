@@ -10,7 +10,7 @@ Der Kasten zeigt nur die Angaben, die es für Sie gibt:
 - **Status, Punkte und Note:** Ihr Ergebnis im Kurs. Dafür muss unter `Kurs > Administration > Einstellungen > Tab "Bewertung"` der Schalter "Leistungsnachweis den Teilnehmer:innen anzeigen" eingeschaltet sein, siehe [Kurseinstellungen - Tab Bewertung](../Course_Settings_Assessment/index.de.md#section_evidence_of_achievements). Der Status erscheint, wenn der Kurs "Bestanden" oder "Nicht bestanden" vergibt, die Punkte, wenn er Punkte vergibt. Die Note setzt zusätzlich voraus, dass Systemadministrator:innen die Noten in der System-Administration eingeschaltet haben: `Administration > e-Assessment > Einstufung/Noten`.
 - **Gruppen:** die Gruppen des Kurses, in denen Sie Mitglied sind. Ein Klick auf den Namen öffnet die Gruppe.
 
-Unten im Kasten steht die Schaltfläche "Kurs verlassen", siehe [Kurs verlassen](#leave_course). Welche Schaltfläche dort steht, wenn Sie eine Durchführung gebucht haben, zeigt [Los geht's, Mein Kurs und Mein Bildungsprodukt](index.de.md#get_started_my_course).
+Unten im Kasten steht die Schaltfläche "Kurs verlassen", siehe [Kurs verlassen](#leave_course). Welche Schaltfläche Sie nach einer Buchung im Katalog sehen, zeigt [Los geht's, Mein Kurs und Mein Bildungsprodukt](index.de.md#get_started_my_course).
 
 Bei anderen Lernressourcen als Kursen zeigt der Kasten nur die Gruppen und die Schaltfläche zum Verlassen. Gibt es keine dieser Angaben, fehlt der Kasten "Mein Kurs" ganz.
 
@@ -29,9 +29,14 @@ Die Schaltfläche erscheint nur für Teilnehmende und nur, wenn die Besitzer:inn
 
 Steht die Einstellung auf "Nie", fehlt die Schaltfläche. Steht sie auf "Nach Kursenddatum oder Status "Beendet"", ist die Schaltfläche ausgegraut, bis das Kursenddatum vorbei ist oder der Kurs den Status "Beendet" hat. Die Optionen beschreibt [Zugangskonfiguration / Freigabe](../Access_configuration.de.md#leave_learning_resource). Welche Option ein neuer Kurs mitbringt, geben Systemadministrator:innen in der System-Administration vor: `Administration > Module > Lernressource`, siehe [Modul Lernressource](../../../manual_admin/administration/Modules_Learning_Resource.de.md#allow_leaving_courses).
 
-Die Schaltfläche fehlt auch in diesen Fällen:
+**Haben Sie den Kurs zusammen mit anderen Kursen im Katalog gebucht?** Dann gehört er zu einem Bildungsprodukt (im Course Planner "Durchführung" genannt), und Sie stornieren die ganze Buchung mit allen Kursen auf der Infoseite des Bildungsprodukts:<br>
+`Katalog > "Ihr Angebot" > Mehr erfahren > Kasten "Mein Bildungsprodukt" > Buchung stornieren`
 
-- Sie sind über eine Durchführung Mitglied des Kurses, etwa weil Sie die Durchführung gebucht haben. Wo Sie dann austreten, zeigt [Los geht's, Mein Kurs und Mein Bildungsprodukt](index.de.md#get_started_my_course).
+Steht das Angebot nicht mehr im Katalog, zum Beispiel weil die Angebotsdauer abgelaufen ist, öffnen Sie das Bildungsprodukt unter `Kurse > Bildungsprodukte`, siehe [Buchung stornieren](My_Educational_Product.de.md#cancel_booking).
+
+Die Schaltfläche "Kurs verlassen" fehlt auch in diesen Fällen:
+
+- Jemand hat Sie in ein Bildungsprodukt eingetragen, zu dem der Kurs gehört. Wenden Sie sich an Ihre Betreuer:innen.
 - Eine Gruppe hat Sie eingetragen, die das Austreten nicht erlaubt oder mit mehreren Kursen verknüpft ist.
 - Ein Prüfungsmodus läuft.
 

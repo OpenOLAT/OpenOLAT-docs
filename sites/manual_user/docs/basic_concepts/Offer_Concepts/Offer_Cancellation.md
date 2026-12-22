@@ -1,6 +1,6 @@
 # Cancellation {: #offer_cancellation}
 
-If a person cannot attend a booked implementation after all, they cancel their booking themselves if the offer allows it. [:octicons-tag-16:{ title="from Release 20.0 (OO-8397)" }](https://track.frentix.com/issue/OO-8397){:target="_blank"} Cancelling a booking is only possible for an offer of an implementation. In courses and groups, participants leave instead, if the course or the group allows it:
+If a person cannot take part in a booked educational product (called "implementation" in the Course Planner) after all, they cancel their booking themselves if the offer allows it. [:octicons-tag-16:{ title="from Release 20.0 (OO-8397)" }](https://track.frentix.com/issue/OO-8397){:target="_blank"} Cancelling a booking is only possible for an offer of an implementation. In courses and groups, participants leave instead, if the course or the group allows it:
 
 | Offer in | What participants do | Who allows it | Where participants find it |
 |---|---|---|---|
@@ -8,12 +8,16 @@ If a person cannot attend a booked implementation after all, they cancel their b
 | Course | Leave course | Course owners with "Participants can leave" under `Course > Administration > Settings > Tab "Share"` | Info page of the course, box "My course", see [Leave course](../../learningresources/General_Functions_Infopage/My_Course.md#leave_course) |
 | Group | Leave group | Group coaches with "Participants can leave the group" under `Group > Administration > Tab "Members"` | Column "Leave" in the list under `Groups`, see [Leave a group](../../groups/Leave_a_Group.md) |
 
-For implementations and courses, the button is in the same place: on the info page. The way there shows whether a person is registered in an implementation or in a course:
+**You are a participant yourself and want to leave again?** The way depends on how you joined:
 
-- **Implementation: recognizable by the scope "Educational products".** `Courses > Educational products` lists only implementations, provided that system administrators have switched on this scope. The info page opens via `Courses > Educational products > "your implementation" > Learn more`; the box "My educational product" with "Cancel booking" is on the right. For an implementation of type Single course, the title already opens the info page. The box is called "My course" there, and the button is also called "Cancel booking". As long as the offer is valid, `Catalog > "your implementation" > Learn more` also leads to this info page.
-- **Course: recognizable by the button "Leave Course".** The info page opens via `Courses > My courses > Active > "your course" > Learn more`; the button is in the box "My course". If the person is in the course through an implementation, they cancel the booking of the implementation instead.
-- **Group: recognizable by the menu "Groups".** The column "Leave" is in the list under `Groups > My groups`.
-- **Course Planner: recognizable by the tab of the implementation.** Course planners, product owners and element owners set in the offer whether participants may cancel: `Course Planner > Implementations > "your implementation" > Tab Catalog > Button Offers > Link "Edit offer"`. Course planners, administrators and product owners cancel the booking of another person with "Cancel booking" in the menu of the member row: `Course Planner > Implementations > "your implementation" > Tab Members`.
+- **You booked in the catalog:** Go back the same way: `Catalog > "Your offer" > Learn more`. On the right of the info page is the button that matches your booking, if the offer or the course allows leaving:
+    - **"Cancel booking":** You give back your booking. If it includes several courses (an educational product, called "implementation" in the Course Planner), you cancel all of them together.
+    - **"Leave course":** You end your membership in this one course.
+- **Your offer is no longer in the catalog, for example because the offer period has expired:** You still find your booking under `Courses`. Several courses that you booked together are under `Courses > Educational products > "Your educational product" > Learn more`, provided that system administrators have switched on this scope. A single course is under `Courses > My courses > Active > "Your course" > Learn more`. What you booked is shown in the column "Content" under `Personal menu > User tools > Booking orders`.
+- **Someone enrolled you, or you are in the course through a group:** Open `Courses > My courses > Active > "Your course" > Learn more` and click "Leave course". If the button is missing, contact your coaches.
+- **You want to leave a group:** The column "Leave" is in the list under `Groups > My groups`.
+
+**You plan implementations in the Course Planner?** Course planners, product owners and element owners set in the offer whether participants may cancel: `Course Planner > Implementations > "your implementation" > Tab Catalog > Button Offers > Link "Edit offer"`. Course planners, administrators and product owners cancel the booking of another person with "Cancel booking" in the menu of the member row: `Course Planner > Implementations > "your implementation" > Tab Members`.
 
 The following sections address course planners, product owners and element owners, the roles of the Course Planner, see [Roles and rights in the Course Planner](../../area_modules/Course_Planner/index.md#roles_rights). Whether and until when participants can cancel depends on the offer type and its setting. The graphic shows the cases on a timeline:
 

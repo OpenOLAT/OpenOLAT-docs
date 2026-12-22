@@ -10,7 +10,7 @@ The box only shows the details that exist for you:
 - **Status, score and grade:** your result in the course. For this, the switch "Show evidence of achievement to participants" must be switched on under `Course > Administration > Settings > Tab "Assessment"`, see [Course Settings - Tab Assessment](../Course_Settings_Assessment/index.md#section_evidence_of_achievements). The status appears if the course assesses "Passed" or "Not passed", the score if it awards points. The grade additionally requires system administrators to have switched on grades in the system administration: `Administration > e-Assessment > Levels/Grading`.
 - **Groups:** the groups of the course in which you are a member. A click on the name opens the group.
 
-At the bottom of the box is the button "Leave course", see [Leave course](#leave_course). Which button appears there if you booked an implementation is shown in [Get started, My course and My educational product](index.md#get_started_my_course).
+At the bottom of the box is the button "Leave course", see [Leave course](#leave_course). Which button you see after booking in the catalog is shown in [Get started, My course and My educational product](index.md#get_started_my_course).
 
 For learning resources other than courses, the box only shows the groups and the button to leave. If none of these details exist, the box "My course" is missing completely.
 
@@ -29,9 +29,14 @@ The button only appears for participants and only if the owners of the course al
 
 If the setting is "Never", the button is missing. If it is "After course end date or status "Finished"", the button is greyed out until the course end date has passed or the course has the status "Finished". The options are described in [Access configuration](../Access_configuration.md#leave_learning_resource). Which option a new course has is preset by system administrators in the system administration: `Administration > Modules > Learning resource`, see [Module Learning resource](../../../manual_admin/administration/Modules_Learning_Resource.md#allow_leaving_courses).
 
-The button is also missing in these cases:
+**Did you book the course together with other courses in the catalog?** Then it belongs to an educational product (called "implementation" in the Course Planner), and you cancel the whole booking with all courses on the info page of the educational product:<br>
+`Catalog > "Your offer" > Learn more > Box "My educational product" > Cancel booking`
 
-- You are a member of the course via an implementation, for example because you booked the implementation. Where you leave in that case is shown in [Get started, My course and My educational product](index.md#get_started_my_course).
+If the offer is no longer in the catalog, for example because the offer period has expired, open the educational product under `Courses > Educational products`, see [Cancel booking](My_Educational_Product.md#cancel_booking).
+
+The button "Leave course" is also missing in these cases:
+
+- Someone enrolled you in an educational product that the course belongs to. Contact your coaches.
 - A group enrolled you that does not allow leaving or is linked to several courses.
 - An assessment mode is running.
 

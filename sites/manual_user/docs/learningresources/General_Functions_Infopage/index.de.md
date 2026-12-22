@@ -79,9 +79,9 @@ Auf dem Smartphone oder in einem Browserfenster, das schmaler als 992 Pixel ist,
 
 ## Los geht's, Mein Kurs und Mein Bildungsprodukt {: #get_started_my_course}
 
-In der rechten Spalte der Infoseite sehen Sie, was Sie als Nächstes tun können und wie weit Sie im Kurs sind. Die Kästen füllt OpenOlat selbst, je nach Ihrer Rolle, den Einstellungen des Kurses und dem, was Sie gebucht haben: einen Kurs oder eine Durchführung. Öffnen Sie die Infoseite im Kurs, sind Sie schon dort: Rechts steht dann nur "Mein Kurs".
+In der rechten Spalte der Infoseite sehen Sie, was Sie als Nächstes tun können und wie weit Sie im Kurs sind. Die Kästen füllt OpenOlat selbst, je nach Ihrer Rolle, den Einstellungen des Kurses und dem, was Sie gebucht haben: einen Kurs oder ein Bildungsprodukt. Öffnen Sie die Infoseite im Kurs, sind Sie schon dort: Rechts steht dann nur "Mein Kurs".
 
-Eine Durchführung ist der konkrete Durchgang eines Bildungsangebots, mit Zeitraum, Ort, Mitgliedern und einem oder mehreren Kursen. Buchen Sie eine Durchführung, werden Sie Mitglied ihrer Kurse. Eine Durchführung vom Typ Einzelkurs besteht aus genau einem Kurs und wird wie ein einzelner Kurs angeboten. Wie Durchführungen im Course Planner entstehen, beschreibt [Course Planner: Durchführungen](../../area_modules/Course_Planner_Implementations/index.de.md#definition). Unter `Kurse` heisst der Bereich mit Ihren Durchführungen "Bildungsprodukte". Diesen Bereich gibt es nur, wenn Systemadministrator:innen ihn eingeschaltet haben, siehe [Produkte in "Kurse"](../../../manual_admin/administration/Modules_Course_Planner.de.md#product_in_my_courses).
+Ein Bildungsprodukt (im Course Planner "Durchführung" genannt) ist ein Angebot mit Zeitraum, Ort, Mitgliedern und einem oder mehreren Kursen. Buchen Sie es im Katalog, werden Sie Mitglied seiner Kurse. Umfasst es genau einen Kurs, sieht es für Sie wie ein einzelner Kurs aus. Wie Durchführungen im Course Planner entstehen, beschreibt [Course Planner: Durchführungen](../../area_modules/Course_Planner_Implementations/index.de.md#definition). Unter `Kurse` finden Sie Bildungsprodukte mit mehreren Kursen im Bereich "Bildungsprodukte". Diesen Bereich gibt es nur, wenn Systemadministrator:innen ihn eingeschaltet haben, siehe [Produkte in "Kurse"](../../../manual_admin/administration/Modules_Course_Planner.de.md#product_in_my_courses).
 
 Jeder Kasten hat eine eigene Seite:
 
@@ -89,16 +89,19 @@ Jeder Kasten hat eine eigene Seite:
 |---|---|
 | [Los geht's](Get_Started.de.md) | Führt Sie in den Kurs oder zur Buchung, mit der Aktion, die zu Ihrer Lage passt. |
 | [Mein Kurs](My_Course.de.md) | Zeigt Mitgliedern ihren eigenen Stand im Kurs, darunter die Schaltfläche "Kurs verlassen". |
-| [Mein Bildungsprodukt](My_Educational_Product.de.md) | Zeigt Teilnehmenden einer Durchführung die Schaltfläche "Buchung stornieren". |
+| [Mein Bildungsprodukt](My_Educational_Product.de.md) | Zeigt Teilnehmenden eines Bildungsprodukts die Schaltfläche "Buchung stornieren". |
 
 Im Kopf der Infoseite steht ausserdem die Schaltfläche [Als PDF herunterladen](Download_PDF.de.md). Damit laden Sie die Infoseite als Flyer im PDF-Format herunter.
 
-Auf der Infoseite treten Sie auch wieder aus. Welcher Weg Ihrer ist, hängt davon ab, was Sie gebucht haben. In der rechten Spalte steht einer der beiden Kästen, unten darin die Schaltfläche zum Austreten:
+Auf der Infoseite treten Sie auch wieder aus. Der Weg richtet sich danach, wie Sie dazugekommen sind. Die Schaltfläche steht rechts, unten im Kasten "Mein Kurs" oder "Mein Bildungsprodukt":
 
-| Kasten | Schaltfläche unten im Kasten | Fehlt die Schaltfläche |
+| So sind Sie dazugekommen | Hier öffnen Sie die Infoseite | Diese Schaltfläche sehen Sie |
 |---|---|---|
-| "Mein Kurs" | "Kurs verlassen", siehe [Kurs verlassen](My_Course.de.md#leave_course). Haben Sie eine Durchführung gebucht, die wie ein einzelner Kurs angeboten wird, steht hier "Buchung stornieren" oder "Buchung kostenpflichtig stornieren", siehe [Einzelkurs stornieren](My_Educational_Product.de.md#cancel_booking_single_course). | Haben Sie den Kurs als Teil einer Durchführung gebucht, stornieren Sie auf der Infoseite der Durchführung, siehe [Infoseite der Durchführung öffnen](My_Educational_Product.de.md#cancel_booking_open). Was Sie gebucht haben, sehen Sie in Ihren [Buchungsaufträgen](../../personal_menu/Bookings.de.md). Die übrigen Gründe nennt [Kurs verlassen](My_Course.de.md#leave_course); fragen Sie im Zweifel Ihre Betreuer:innen. |
-| "Mein Bildungsprodukt" | "Buchung stornieren" oder "Buchung kostenpflichtig stornieren", siehe [Buchung stornieren](My_Educational_Product.de.md#cancel_booking). | Die Gründe nennt [Wenn die Schaltfläche fehlt](My_Educational_Product.de.md#cancel_booking_missing). |
+| Sie haben im Katalog mehrere Kurse zusammen gebucht (ein Bildungsprodukt). | `Katalog > "Ihr Angebot" > Mehr erfahren` oder `Kurse > Bildungsprodukte > "Ihr Bildungsprodukt" > Mehr erfahren` | "Buchung stornieren", mit Gebühr "Buchung kostenpflichtig stornieren". Sie stornieren alle Kurse zusammen, siehe [Buchung stornieren](My_Educational_Product.de.md#cancel_booking). |
+| Sie haben im Katalog einen einzelnen Kurs gebucht. | `Katalog > "Ihr Angebot" > Mehr erfahren` oder `Kurse > Meine Kurse > Aktiv > "Ihr Kurs" > Mehr erfahren` | Je nach Angebot "Buchung stornieren", siehe [Einzelkurs stornieren](My_Educational_Product.de.md#cancel_booking_single_course), oder "Kurs verlassen", siehe [Kurs verlassen](My_Course.de.md#leave_course). |
+| Jemand hat Sie eingetragen, oder Sie sind über eine Gruppe im Kurs. | `Kurse > Meine Kurse > Aktiv > "Ihr Kurs" > Mehr erfahren` | "Kurs verlassen", siehe [Kurs verlassen](My_Course.de.md#leave_course). |
+
+Was Sie gebucht haben, sehen Sie in Ihren [Buchungsaufträgen](../../personal_menu/Bookings.de.md). Fehlt die Schaltfläche, nennen [Kurs verlassen](My_Course.de.md#leave_course) und [Wenn die Schaltfläche fehlt](My_Educational_Product.de.md#cancel_booking_missing) die Gründe; fragen Sie im Zweifel Ihre Betreuer:innen.
 
 [Zum Seitenanfang ^](#general_functions_info)
 
@@ -112,7 +115,7 @@ Auf der Infoseite treten Sie auch wieder aus. Welcher Weg Ihrer ist, hängt davo
 In Ihrer Kursübersicht öffnen Sie die Infoseite eines Kurses mit "Mehr erfahren" neben der Schaltfläche "Öffnen":<br>
 `Kurse > Meine Kurse > Aktiv > "Ihr Kurs" > Mehr erfahren`
 
-Gehört der Kurs zu einer Durchführung, die wie ein einzelner Kurs angeboten wird, öffnet "Mehr erfahren" die Infoseite der Durchführung.
+Haben Sie den Kurs als Bildungsprodukt mit genau einem Kurs gebucht, öffnet "Mehr erfahren" die Infoseite dieses Bildungsprodukts.
 
 ![Link Mehr erfahren neben dem Button Öffnen eines Kurses markiert](../assets/general_functions_infopage_access_courses_v1_de.png){ class="shadow lightbox" title="Kursübersicht Kurse im Tab Aktiv" }
 

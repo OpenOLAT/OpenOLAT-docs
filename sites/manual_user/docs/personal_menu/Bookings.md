@@ -22,10 +22,10 @@ Use the cogwheel to select the columns you want to see, for example the offer ty
 
 Use the download icon to the right of the cogwheel to download all booking orders as a table. Use "Details" in the 3-dot menu of a booking to open the dialog "Booking" with the detail information on this booking order. If the booked offer used forms, the dialog also shows the completed forms. [:octicons-tag-16:{ title="from Release 21.1 (OO-9742)" }](https://track.frentix.com/issue/OO-9742){:target="_blank"}
 
-You cancel a booking and leave a course on the info page, not in the booking orders. To cancel, open the info page of the implementation, for example in the catalog:<br>
-`Catalog > "Your implementation" > Learn more > Box "My educational product" > Cancel booking`
+You cancel a booking and leave a course on the info page, not in the booking orders. If you booked in the catalog, go back the same way:<br>
+`Catalog > "Your offer" > Learn more > Box "My educational product" > Cancel booking`
 
-Depending on the implementation, the box is called "My educational product" or, for an implementation of type Single course, "My course". Whether the button appears is set by the offer. Further ways to the info page and the conditions are described in [Info page: Cancel booking](../learningresources/General_Functions_Infopage/My_Educational_Product.md#cancel_booking). You leave a course in the box "My course" of its info page, see [Info page: Leave course](../learningresources/General_Functions_Infopage/My_Course.md#leave_course).
+The box is called "My educational product" (called "implementation" in the Course Planner). If you booked a single course, it is called "My course". Whether the button appears is set by the offer. Further ways to the info page and the conditions are described in [Info page: Cancel booking](../learningresources/General_Functions_Infopage/My_Educational_Product.md#cancel_booking). You leave a course in the box "My course" of its info page, see [Info page: Leave course](../learningresources/General_Functions_Infopage/My_Course.md#leave_course).
 
 If system administrators have switched on the offer type "Invoice" in the system administration under `Administration > Core configuration > Access control`, the additional tab "Billing addresses" appears. There you see the billing addresses stored for your bookings. [System administrators](../../manual_admin/administration/Modules_Organisations.md) maintain the billing addresses of organisations.
 

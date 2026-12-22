@@ -79,9 +79,9 @@ On a smartphone or in a browser window narrower than 992 pixels, all boxes are s
 
 ## Get started, My course and My educational product {: #get_started_my_course}
 
-The right column of the info page shows what you can do next and how far you have got in the course. OpenOlat fills the boxes itself, depending on your role, the settings of the course and what you have booked: a course or an implementation. If you open the info page inside the course, you are already there: the right column then shows only "My course".
+The right column of the info page shows what you can do next and how far you have got in the course. OpenOlat fills the boxes itself, depending on your role, the settings of the course and what you have booked: a course or an educational product. If you open the info page inside the course, you are already there: the right column then shows only "My course".
 
-An implementation is the concrete run of an educational offer, with period, location, members and one or more courses. If you book an implementation, you become a member of its courses. An implementation of type Single course consists of exactly one course and is offered like a single course. How implementations are created in the Course Planner is described in [Course Planner: Implementations](../../area_modules/Course_Planner_Implementations/index.md#definition). Under `Courses`, the scope with your implementations is called "Educational products". This scope only exists if system administrators have switched it on, see [Products in "Courses"](../../../manual_admin/administration/Modules_Course_Planner.md#product_in_my_courses).
+An educational product (called "implementation" in the Course Planner) is an offer with period, location, members and one or more courses. If you book it in the catalog, you become a member of its courses. If it includes exactly one course, it looks like a single course to you. How implementations are created in the Course Planner is described in [Course Planner: Implementations](../../area_modules/Course_Planner_Implementations/index.md#definition). Under `Courses`, you find educational products with several courses in the scope "Educational products". This scope only exists if system administrators have switched it on, see [Products in "Courses"](../../../manual_admin/administration/Modules_Course_Planner.md#product_in_my_courses).
 
 Each box has a page of its own:
 
@@ -89,16 +89,19 @@ Each box has a page of its own:
 |---|---|
 | [Get started](Get_Started.md) | Takes you into the course or to the booking, with the action that suits your situation. |
 | [My course](My_Course.md) | Shows members their own progress in the course, below it the button "Leave course". |
-| [My educational product](My_Educational_Product.md) | Shows participants of an implementation the button "Cancel booking". |
+| [My educational product](My_Educational_Product.md) | Shows participants of an educational product the button "Cancel booking". |
 
 The header of the info page also contains the button [Download as PDF](Download_PDF.md). With it, you download the info page as a flyer in PDF format.
 
-You also leave again on the info page. Which way is yours depends on what you booked. The right column shows one of the two boxes, with the button for leaving at its bottom:
+You also leave again on the info page. The way depends on how you joined. The button is on the right, at the bottom of the box "My course" or "My educational product":
 
-| Box | Button at the bottom of the box | If the button is missing |
+| How you joined | Where you open the info page | The button you see |
 |---|---|---|
-| "My course" | "Leave course", see [Leave course](My_Course.md#leave_course). If you booked an implementation that is offered like a single course, "Cancel booking" or "Cancel booking for a fee" appears here, see [Cancel a single course](My_Educational_Product.md#cancel_booking_single_course). | If you booked the course as part of an implementation, you cancel on the info page of the implementation, see [Open the info page of the implementation](My_Educational_Product.md#cancel_booking_open). You see what you booked in your [Booking orders](../../personal_menu/Bookings.md). The other reasons are listed under [Leave course](My_Course.md#leave_course); if in doubt, ask your coaches. |
-| "My educational product" | "Cancel booking" or "Cancel booking for a fee", see [Cancel booking](My_Educational_Product.md#cancel_booking). | The reasons are listed under [If the button is missing](My_Educational_Product.md#cancel_booking_missing). |
+| You booked several courses together in the catalog (an educational product). | `Catalog > "Your offer" > Learn more` or `Courses > Educational products > "Your educational product" > Learn more` | "Cancel booking", with a fee "Cancel booking for a fee". You cancel all courses together, see [Cancel booking](My_Educational_Product.md#cancel_booking). |
+| You booked a single course in the catalog. | `Catalog > "Your offer" > Learn more` or `Courses > My courses > Active > "Your course" > Learn more` | Depending on the offer "Cancel booking", see [Cancel a single course](My_Educational_Product.md#cancel_booking_single_course), or "Leave course", see [Leave course](My_Course.md#leave_course). |
+| Someone enrolled you, or you are in the course through a group. | `Courses > My courses > Active > "Your course" > Learn more` | "Leave course", see [Leave course](My_Course.md#leave_course). |
+
+You see what you booked in your [Booking orders](../../personal_menu/Bookings.md). If the button is missing, the reasons are listed under [Leave course](My_Course.md#leave_course) and [If the button is missing](My_Educational_Product.md#cancel_booking_missing); if in doubt, ask your coaches.
 
 [To the top of the page ^](#general_functions_info)
 
@@ -112,7 +115,7 @@ You also leave again on the info page. Which way is yours depends on what you bo
 In your course overview, you open the info page of a course with "Learn more" next to the button "Open":<br>
 `Courses > My courses > Active > "Your course" > Learn more`
 
-If the course belongs to an implementation that is offered like a single course, "Learn more" opens the info page of the implementation.
+If you booked the course as an educational product with exactly one course, "Learn more" opens the info page of this educational product.
 
 ![Courses in the main navigation and the link Learn more next to the Open button of a course highlighted](../assets/general_functions_infopage_access_courses_v1_en.png){ class="shadow lightbox" title="Course overview Courses in the tab Active · 2026.10.20" }
 

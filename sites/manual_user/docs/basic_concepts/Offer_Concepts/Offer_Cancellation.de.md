@@ -1,6 +1,6 @@
 # Stornierung {: #offer_cancellation}
 
-Kann eine Person an einer gebuchten Durchführung doch nicht teilnehmen, storniert sie ihre Buchung selbst, wenn das Angebot es erlaubt. [:octicons-tag-16:{ title="ab Release 20.0 (OO-8397)" }](https://track.frentix.com/issue/OO-8397){:target="_blank"} Stornieren lässt sich eine Buchung nur bei einem Angebot einer Durchführung. Bei Kursen und Gruppen treten Teilnehmende stattdessen aus, wenn der Kurs oder die Gruppe es erlaubt:
+Kann eine Person an einem gebuchten Bildungsprodukt (im Course Planner "Durchführung" genannt) doch nicht teilnehmen, storniert sie ihre Buchung selbst, wenn das Angebot es erlaubt. [:octicons-tag-16:{ title="ab Release 20.0 (OO-8397)" }](https://track.frentix.com/issue/OO-8397){:target="_blank"} Stornieren lässt sich eine Buchung nur bei einem Angebot einer Durchführung. Bei Kursen und Gruppen treten Teilnehmende stattdessen aus, wenn der Kurs oder die Gruppe es erlaubt:
 
 | Angebot in | Was Teilnehmende tun | Wer es erlaubt | Wo Teilnehmende es finden |
 |---|---|---|---|
@@ -8,12 +8,16 @@ Kann eine Person an einer gebuchten Durchführung doch nicht teilnehmen, stornie
 | Kurs | Kurs verlassen | Besitzer:innen des Kurses mit "Teilnehmer:innen können austreten" unter `Kurs > Administration > Einstellungen > Tab "Freigabe"` | Infoseite des Kurses, Kasten "Mein Kurs", siehe [Kurs verlassen](../../learningresources/General_Functions_Infopage/My_Course.de.md#leave_course) |
 | Gruppe | Gruppe verlassen | Betreuer:innen der Gruppe mit "Teilnehmer:innen können Gruppe verlassen" unter `Gruppe > Administration > Tab "Mitglieder"` | Spalte "Verlassen" in der Liste unter `Gruppen`, siehe [Gruppe verlassen](../../groups/Leave_a_Group.de.md) |
 
-Für Durchführung und Kurs steht die Schaltfläche an derselben Stelle, auf der Infoseite. Ob eine Person in einer Durchführung oder in einem Kurs eingetragen ist, zeigt der Weg dorthin:
+**Sie nehmen selbst teil und möchten wieder austreten?** Der Weg richtet sich danach, wie Sie dazugekommen sind:
 
-- **Durchführung: erkennbar am Bereich "Bildungsprodukte".** Unter `Kurse > Bildungsprodukte` stehen nur Durchführungen, sofern Systemadministrator:innen den Bereich eingeschaltet haben. Die Infoseite öffnet sich über `Kurse > Bildungsprodukte > "Ihre Durchführung" > Mehr erfahren`, rechts steht der Kasten "Mein Bildungsprodukt" mit "Buchung stornieren". Bei einer Durchführung vom Typ Einzelkurs öffnet schon der Titel die Infoseite, der Kasten heisst dort "Mein Kurs", die Schaltfläche auch dort "Buchung stornieren". Solange das Angebot gilt, führt auch `Katalog > "Ihre Durchführung" > Mehr erfahren` auf diese Infoseite.
-- **Kurs: erkennbar an der Schaltfläche "Kurs verlassen".** Die Infoseite öffnet sich über `Kurse > Meine Kurse > Aktiv > "Ihr Kurs" > Mehr erfahren`, die Schaltfläche steht im Kasten "Mein Kurs". Ist die Person über eine Durchführung im Kurs, storniert sie stattdessen die Buchung der Durchführung.
-- **Gruppe: erkennbar am Menü "Gruppen".** Die Spalte "Verlassen" steht in der Liste unter `Gruppen > Meine Gruppen`.
-- **Course Planner: erkennbar am Tab der Durchführung.** Ob Teilnehmende stornieren dürfen, stellen Kursplaner:innen, Produktbesitzer:innen und Elementbesitzer:innen im Angebot ein: `Course Planner > Durchführungen > "Ihre Durchführung" > Tab Katalog > Button Angebote > Link "Angebot editieren"`. Die Buchung einer anderen Person stornieren Kursplaner:innen, Administrator:innen und Produktbesitzer:innen mit "Buchung stornieren" im Menü der Mitgliederzeile: `Course Planner > Durchführungen > "Ihre Durchführung" > Tab Mitglieder`.
+- **Sie haben im Katalog gebucht:** Gehen Sie denselben Weg zurück: `Katalog > "Ihr Angebot" > Mehr erfahren`. Rechts auf der Infoseite steht die Schaltfläche, die zu Ihrer Buchung passt, wenn das Angebot oder der Kurs das Austreten erlaubt:
+    - **"Buchung stornieren":** Sie geben Ihre Buchung zurück. Umfasst sie mehrere Kurse (ein Bildungsprodukt, im Course Planner "Durchführung" genannt), stornieren Sie alle zusammen.
+    - **"Kurs verlassen":** Sie beenden Ihre Mitgliedschaft in diesem einen Kurs.
+- **Ihr Angebot steht nicht mehr im Katalog, zum Beispiel weil die Angebotsdauer abgelaufen ist:** Ihre Buchung finden Sie weiterhin unter `Kurse`. Mehrere Kurse, die Sie zusammen gebucht haben, finden Sie unter `Kurse > Bildungsprodukte > "Ihr Bildungsprodukt" > Mehr erfahren`, sofern Systemadministrator:innen den Bereich eingeschaltet haben. Einen einzelnen Kurs finden Sie unter `Kurse > Meine Kurse > Aktiv > "Ihr Kurs" > Mehr erfahren`. Was Sie gebucht haben, zeigt die Spalte "Inhalt" unter `Persönliches Menü > Persönliche Werkzeuge > Buchungsaufträge`.
+- **Jemand hat Sie eingetragen, oder Sie sind über eine Gruppe im Kurs:** Öffnen Sie `Kurse > Meine Kurse > Aktiv > "Ihr Kurs" > Mehr erfahren` und klicken Sie auf "Kurs verlassen". Fehlt die Schaltfläche, wenden Sie sich an Ihre Betreuer:innen.
+- **Sie möchten eine Gruppe verlassen:** Die Spalte "Verlassen" steht in der Liste unter `Gruppen > Meine Gruppen`.
+
+**Sie planen Durchführungen im Course Planner?** Ob Teilnehmende stornieren dürfen, stellen Kursplaner:innen, Produktbesitzer:innen und Elementbesitzer:innen im Angebot ein: `Course Planner > Durchführungen > "Ihre Durchführung" > Tab Katalog > Button Angebote > Link "Angebot editieren"`. Die Buchung einer anderen Person stornieren Kursplaner:innen, Administrator:innen und Produktbesitzer:innen mit "Buchung stornieren" im Menü der Mitgliederzeile: `Course Planner > Durchführungen > "Ihre Durchführung" > Tab Mitglieder`.
 
 Die folgenden Abschnitte richten sich an Kursplaner:innen, Produktbesitzer:innen und Elementbesitzer:innen, die Rollen des Course Planners, siehe [Rollen und Rechte im Course Planner](../../area_modules/Course_Planner/index.de.md#roles_rights). Ob und bis wann Teilnehmende stornieren, hängt von der Angebotsart und ihrer Einstellung ab. Die Grafik zeigt die Fälle auf einer Zeitachse:
 
