@@ -7,7 +7,7 @@ System administrators define here how account holders log in to OpenOlat, which 
 
 In the "Authentication" tab you determine how the login page offers the OpenOlat login and with which second factor account holders additionally identify themselves. The tab is divided into the sections "Configuration", "One time code" and "Security levels / Passkey". Every change in this tab takes effect immediately, there is no button for saving.
 
-![OpenOlat Login as input field, one time code off, passkey on, level 1 for all roles except user managers with level 2](assets/login_password_and_authentication_auth_v4_en.png){ class="shadow lightbox" title="Authentication tab in the system administration · 2026.10.31" }
+![OpenOlat Login as input field, one time code off, passkey on, level 1 for all roles except user managers with level 2](assets/login_password_and_authentication_auth_v5_en.png){ class="shadow lightbox" title="Authentication tab in the system administration · 2026.12.22" }
 
 ### Configuration [:octicons-tag-16:{ title="from Release 18.1.2 (OO-7394)" }](https://track.frentix.com/issue/OO-7394) {: #configuration}
 
@@ -115,7 +115,7 @@ Here you define how often users have to change their password. The lifetime of t
 
 The policy concerns the OpenOlat password. Accounts that also log in via LDAP, Shibboleth or a cloud login are exempt from it.
 
-![Validity period 30 minutes, password change on first login off, no period for a new password, also not per role](assets/login_password_and_authentication_pw_change_policies_v4_en.png){ class="shadow lightbox" title="Password change policies tab in the system administration · 2026.10.31" }
+![Validity period 30 minutes, password change on first login off, no period for a new password, also not per role](assets/login_password_and_authentication_pw_change_policies_v5_en.png){ class="shadow lightbox" title="Password change policies tab in the system administration · 2026.12.22" }
 
 #### Password change validity period in minutes {: #password_change_validity_period}
 
@@ -127,7 +127,7 @@ With "On", account holders must change a password that has never been changed si
 
 #### Enforce new password after {: #enforce_new_password_after}
 
-The number of days after which all accounts must set a new password. An empty field requires no change. Below it you enter a separate period for individual roles, from "... for authors" to "... for system administrator". If an account has several roles, the shortest period entered applies.
+The number of days after which all accounts must set a new password. An empty field requires no change. Below it you enter a separate period for individual roles, from "... for authors" to "... for system administrators". If an account has several roles, the shortest period entered applies.
 
 ## Further information {: #further_information}
 

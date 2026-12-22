@@ -1,6 +1,6 @@
 # User search {: #search_user}
 
-If you want to edit an account, you first find it in the user search. Depending on what you know about the accounts you are looking for, a different way leads to the goal faster: individual attributes, a role or assignment, a search term or a whole list. Administrators, user managers, roles managers and principals reach the user search under:<br>
+If you want to edit an account, you first find it in the user search. Depending on what you know about the accounts you are looking for, a different way leads to the goal faster: individual attributes, a role or assignment, a search term or a whole list. Administrators, user managers, role managers and principals reach the user search under:<br>
 `User management > User search`
 
 !!! note "Quick Links"
@@ -20,7 +20,9 @@ If you are looking for accounts with specific attributes, for example all accoun
 
 ![Search fields from ID to Last user login before, grouped into personal data, address, institution, roles, authentication, account status and dates](assets/user_management_search_form_v2_en.png){ class="shadow lightbox" title="Search form of the user search" }
 
-Administrators, user managers and roles managers see the actions "Create user", "Import users" and "Create temp. users" above the view. In the standard version, only administrators see "Delete user", see [Delete user](Delete_User.md).
+Administrators, user managers and role managers see the actions "Create user", "Import users" and "Create temp. users" above the view. In the standard version, only administrators see "Delete user", see [Delete user](Delete_User.md).
+
+In the field "System role restrictions" you search for organisation roles. Tick one or more of them: together with the other fields you find, for example, all authors of an institution. The selection starts with "User", "Invitee" for [external users](../administration/Guest_and_invitation.md) and "Anonymous guest". The roles then follow in the same order as in the menu [Organisation roles](#organizational-roles). Roles of a module, for example course planner, are also available here as soon as the module is switched on.
 
 The field "Account expiration" searches by the expiry date of the accounts. The selection on the left determines the direction: "Account expiration in the next" finds accounts that expire shortly, "Inactive since the last" finds accounts whose expiry lies in the past. On the right you enter the number and the unit, for example 30 days.
 
@@ -38,29 +40,39 @@ If you want to see all accounts with the same role or assignment, select an entr
 If an OpenOlat instance uses several "organisations", the accounts can be displayed here sorted accordingly.
 
 
-### Organisation roles {: #organizational-roles}
+### Organisation roles [:octicons-tag-16:{ title="from Release 21.2 (OO-8266)" }](https://track.frentix.com/issue/OO-8266) {: #organizational-roles}
 
-For each organisation role, an entry of its own shows all accounts that hold it:
+If you want to know who has a certain [organisation role](../../manual_user/basic_concepts/Roles/index.md#org), open "Organisation roles" in the menu on the left and select the role. For this you need the role Administrator, Principal, User manager or Role manager yourself. The entries are ordered by task:
 
-* All system users
+* All roles
 * Authors
-* Group administrator
-* Absence managers
-* Project managers
-* Quality managers
-* Question bank managers
-* User managers
-* Roles managers
-* Course planners
 * Learning resource managers
+* Question bank managers
 * Line managers
 * Education managers
+* Course planners
+* Project managers
+* Absence managers
+* Quality managers
 * Selectus managers
+* User managers
+* Role managers
+* Group managers
 * Principals
 * Administrators
 * System administrators
 
-The entries for absence managers, project managers, quality managers, question bank managers, course planners and Selectus managers only appear when the corresponding module is switched on.
+"All roles" (formerly "All system users") shows all accounts with the role user, regardless of which other roles they have.
+
+Five roles belong to a module. Their entries appear as soon as system administrators switch on the module in the system administration:
+
+| Role | Module |
+|---|---|
+| Course planners | `Administration > Modules > Course Planner` |
+| Project managers | `Administration > Modules > Projects` |
+| Absence managers | `Administration > Modules > Events and absences` |
+| Quality managers | `Administration > Modules > Quality management` |
+| Selectus managers | `Administration > Selectus` |
 
 
 ### Course roles {: #course-roles}
@@ -167,7 +179,7 @@ Under the menu "Predefined searches" you find frequently used searches:
 * New users
 * Global roles outside default organisation
 
-Only administrators and roles managers see the entries "Users without email", "Users without organisation" and "User email duplicates".
+Only administrators and role managers see the entries "Users without email", "Users without organisation" and "User email duplicates".
 
 [To the top of the page ^](#search_user)
 
@@ -234,6 +246,7 @@ The "Account" tab of a single person carries the same periods, see [Manage user 
 
 **Mentioned on this page**<br>
 [Delete user >](Delete_User.md)<br>
+[Anonymous guests and external users >](../administration/Guest_and_invitation.md)<br>
 [Roles and Rights: Which roles are available? >](../../manual_user/basic_concepts/Roles/index.md)<br>
 [Group Administration >](../../manual_user/groups/Group_Administration/index.md)<br>
 [Modules: Overview >](../administration/Modules/index.md)<br>

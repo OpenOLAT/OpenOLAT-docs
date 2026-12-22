@@ -8,34 +8,38 @@ Im Course Planner gelten zusätzlich die Rollen Produktbesitzer:in (vergeben bei
 
 ## Organisationsrollen {: #org} 
 
-Organisationsrollen geben einer Person Rechte, die in ihrer ganzen Organisation gelten, etwa zum Erstellen von Kursen oder zum Verwalten von Konten. Sie vergeben sie in der Benutzerverwaltung:<br>
+Organisationsrollen geben einer Person Rechte, die in ihrer ganzen Organisation gelten, etwa zum Erstellen von Kursen oder zum Verwalten von Konten. Drei davon sind Systemrollen und gelten für das gesamte System: Poolverwalter:in, Gruppenverwalter:in und Systemadministrator:in. Alle Organisationsrollen vergeben Sie in der Benutzerverwaltung:<br>
 `Benutzerverwaltung > "Name der Person" > Rollen`<br>
 Dort kreuzen Sie die Rollen im Feld "Rollen in "Name der Organisation"" an.
 
-Welche Bereiche der Hauptnavigation eine Rolle öffnet, zeigt die Seite [Rollen und ihre Arbeitsbereiche](../Roles_Home_Areas.de.md).
+![Das Feld Rollen in einer Organisation mit aufgeklappter Auswahlliste, in der Sie Rollen wie Autor:in oder Kursplaner:in ankreuzen](../assets/roles_rights_system_roles_v4_de.png){ class="shadow lightbox" title="Tab Rollen in der Benutzerverwaltung · 2026.12.22" }
 
-![Das Feld Rollen in einer Organisation mit der Auswahlliste der Rollen, die Sie dort ankreuzen, von Autor:in bis Systemadministrator:in](../assets/roles_rights_system_roles_v3_de.png){ class="shadow lightbox" title="Tab Rollen in der Benutzerverwaltung · 2026.10.21" }
+OpenOlat ordnet die Rollen in der Benutzerverwaltung nach Aufgabe: Inhalte, Personen, einzelne Verwaltungsbereiche, Benutzerverwaltung, Administration. Die Grafik fasst sie zur Übersicht in diese fünf Gruppen, OpenOlat zeigt sie als eine durchgehende Liste. Hat ein Konto in der Organisation schon eigene Rollen, stehen diese im Tab "Rollen" zuoberst. Die gestrichelten Rollen in der Grafik gehören zu einem Modul. Die [Kontosuche](../../../manual_admin/usermanagement/Search_Users.de.md#organizational-roles) zeigt sie, sobald das Modul eingeschaltet ist, der Tab "Rollen" zeigt sie immer. [:octicons-tag-16:{ title="ab Release 21.2 (OO-8266)" }](https://track.frentix.com/issue/OO-8266)
+
+![Sechzehn Organisationsrollen in fünf Gruppen, von Inhalte über Personen bis Administration](../assets/roles_organisation_roles_order_v1_de.svg){ class="shadow lightbox" title="Reihenfolge der Organisationsrollen · 2026.12.22" }
+
+Welche Bereiche der Hauptnavigation eine Rolle öffnet, zeigt die Seite [Rollen und ihre Arbeitsbereiche](../Roles_Home_Areas.de.md). Das erlaubt jede Rolle:
 
 * **Autor:in**: Autor:innen erstellen Kurse und weitere Lernressourcen wie Tests, Videos und Portfoliovorlagen. Dafür öffnen sie den Autorenbereich in der Hauptnavigation. Dort finden sie alle Kurse und Lernressourcen, auf die sie Zugriff haben. Die Rolle erhalten häufig Lehrende oder E-Learning-Verantwortliche.
 * **Lernressourcenverwalter:in**: Lernressourcenverwalter:innen verwalten die Kurse und Lernressourcen ihrer Organisation, auch ohne dort als Besitzer:in eingetragen zu sein. Sie haben automatisch Besitzerrechte (Vollzugriff) für alle Kurse und Lernressourcen, die der eigenen Organisation angehören (siehe [Administrative Freigabe](../../learningresources/Access_configuration.de.md#administrative-release)). Im Status "Beendet", "Papierkorb" oder "Gelöscht" haben sie nur Lesezugriff. Im Autorenbereich finden sie diese Kurse und Lernressourcen und können sie kopieren und exportieren.
-* **Linienvorgesetzte:r**: Linienvorgesetzte verfolgen [im Coaching](../../area_modules/Coaching_People/Line_Managers.de.md#linemanager_educationmanager) den Lernfortschritt der Personen ihrer Organisation: `Coaching > Personen`. Was sie dort sehen und tun dürfen, zum Beispiel ausstehende Kursbuchungen akzeptieren oder eine Person in eine Durchführung einbuchen, legen Systemadministrator:innen je Organisation in der System-Administration mit [Rechten](../../../manual_admin/administration/Modules_Organisations.de.md#edit_linemanager) fest. Kurse selbst gestalten Linienvorgesetzte nicht, das bleibt Kursbesitzer:innen vorbehalten; die Teilnehmenden begleiten und bewerten die Betreuer:innen. Zusätzlich kann OpenOlat sie automatisch benachrichtigen, wenn eine Person ihrer Organisation ein Zertifikat erhält.
-* **Ausbildungsverantwortliche:r**: Ausbildungsverantwortliche haben Rechte für ihre Organisation und alle Organisationen darunter. Sie haben Rechte im Coaching, auch wenn sie dort nicht als Betreuer:in eingetragen sind, und übernehmen administrative Aufgaben, zum Beispiel Buchungsaufträge kontrollieren oder Konten sperren.
-* **Principal**: Principals sehen viele Bereiche des Systems, aber nur lesend. Sie können nichts ändern und keine Objekte bearbeiten.
-* **Absenzenverwalter:in**: Absenzenverwalter:innen verwalten die Absenzen ihrer Organisation. Dafür öffnen sie in der Hauptnavigation den Menüpunkt "Absenzenverwaltung".
+* **Poolverwalter:in**: Poolverwalter:innen verwalten den [Fragenpool](../../area_modules/Question_Bank/index.de.md). Im Fragenpool öffnen sie den Bereich "Administration". Die Rolle ist eine Systemrolle und gilt für das gesamte System.
+* **Linienvorgesetzte:r**: Linienvorgesetzte verfolgen [im Coaching](../../area_modules/Coaching_People/Line_Managers.de.md#linemanager_educationmanager) den Lernfortschritt der Personen ihrer Organisation: `Coaching > Personen`. Was sie dort sehen und tun dürfen, zum Beispiel ausstehende Kursbuchungen akzeptieren oder eine Person in eine Durchführung einbuchen, legen Systemadministrator:innen je Organisation in der System-Administration mit [Rechten](../../../manual_admin/administration/Modules_Organisations.de.md#edit_linemanager) fest. Zusätzlich kann OpenOlat sie automatisch benachrichtigen, wenn eine Person ihrer Organisation ein Zertifikat erhält.
+* **Ausbildungsverantwortliche:r**: Ausbildungsverantwortliche haben Rechte für ihre Organisation und alle Organisationen darunter. Sie haben Rechte [im Coaching](../../area_modules/Coaching_People/Line_Managers.de.md#linemanager_educationmanager), auch wenn sie dort nicht als Betreuer:in eingetragen sind, und übernehmen administrative Aufgaben, zum Beispiel Buchungsaufträge kontrollieren oder Konten sperren.
 * **Kursplaner:in**: Kursplaner:innen arbeiten im [Course Planner](../../area_modules/Course_Planner/index.de.md). Sind Kursplaner:innen einer Organisation zugeordnet, haben sie nur Zugang zum Course Planner dieser Organisation.
-* **Projektverwalter:in**: Projektverwalter:innen verwalten alle Projekte. Im Menüpunkt "Projekte" öffnen sie zusätzlich den Tab "Administration" und erreichen dort alle Projekte mit Mitgliederverwaltung und Konfiguration.
+* **Projektverwalter:in**: Projektverwalter:innen verwalten alle Projekte ihrer Organisation. Im Menüpunkt "Projekte" öffnen sie zusätzlich den Tab "Administration" und erreichen dort diese Projekte mit Mitgliederverwaltung und Konfiguration.
+* **Absenzenverwalter:in**: Absenzenverwalter:innen verwalten die Absenzen ihrer Organisation. Dafür öffnen sie in der Hauptnavigation den Menüpunkt "Absenzenverwaltung".
 * **Qualitätsverwalter:in**: Qualitätsverwalter:innen steuern das Qualitätsmanagement. Im Menüpunkt "Qualitätsmanagement" verwalten sie sämtliche Einstellungen und Objekte wie Fragebögen, Datenerhebungsgeneratoren und das Analysewerkzeug.
 * **Selectusverwalter:in**: Selectusverwalter:innen verwalten die Berufungsverfahren ihrer Organisation. Im Menüpunkt "Selectus" legen sie Ausschreibungen an, bearbeiten, kopieren und archivieren sie und stellen die Kommissionen zusammen. Die Rolle wirkt nur, wenn das Modul "Selectus" eingeschaltet ist.
 * **Benutzerverwalter:in**: Benutzerverwalter:innen verwalten die Konten ihrer Organisation in der [Benutzerverwaltung](../../../manual_admin/usermanagement/index.de.md), die sie als Menüpunkt in der Hauptnavigation öffnen. Sie erstellen Konten, bearbeiten sie und setzen sie inaktiv. Sie vergeben die Rollen Benutzer:in und Autor:in.
 * **Rollenverwalter:in**: Rollenverwalter:innen verwalten die Rollen der Personen ihrer Organisation. Sie öffnen die Benutzerverwaltung über einen eigenen Menüpunkt in der Hauptnavigation und sehen dort alle Konten der eigenen Organisationen. Ausser den Rollen Principal, Administrator:in und Systemadministrator:in vergeben, ändern und entfernen sie alle Rollen.
-* **Administrator:in**: Administrator:innen haben in ihrer Organisation die Rechte aller administrativen Rollen, etwa von Benutzerverwalter:in, Lernressourcenverwalter:in und Kursplaner:in, und öffnen deren Bereiche wie Benutzerverwaltung, Katalogverwaltung und Course Planner. Ihr Zugriff gilt für die Organisation, in der sie die Rolle haben, und für deren Unterorganisationen. Die System-Administration öffnen sie nicht. Administrator:innen können Benutzer:innen löschen und zudem weiteren Personen das Recht für die Katalogverwaltung einräumen.
 * **Gruppenverwalter:in**: Gruppenverwalter:innen verwalten alle Gruppen. Im Menüpunkt "Gruppen" öffnen sie zusätzlich den Tab [Gruppenverwaltung](../../area_modules/Group_Management.de.md). Die Rolle ist eine Systemrolle und gilt für das gesamte System.
-* **Poolverwalter:in**: Poolverwalter:innen verwalten den [Fragenpool](../../area_modules/Question_Bank/index.de.md). Im Fragenpool öffnen sie den Bereich "Administration". Die Rolle ist eine Systemrolle und gilt für das gesamte System.
-* **Systemadministrator:in**: Systemadministrator:innen konfigurieren und überwachen das System technisch. Dafür haben sie Zugriff auf die System-Administration. Die Rolle ist eine Systemrolle und an keine Organisation gebunden.
+* **Principal**: Principals sehen viele Bereiche des Systems, aber nur lesend.
+* **Administrator:in**: Administrator:innen haben in ihrer Organisation die Rechte aller administrativen Rollen, etwa von Benutzerverwalter:in, Lernressourcenverwalter:in und Kursplaner:in, und öffnen deren Bereiche wie Benutzerverwaltung, Katalogverwaltung und Course Planner. Ihr Zugriff gilt für die Organisation, in der sie die Rolle haben, und für deren Unterorganisationen. Für die System-Administration brauchen sie zusätzlich die Rolle Systemadministrator:in. Administrator:innen können Benutzer:innen löschen und zudem weiteren Personen das Recht für die Katalogverwaltung einräumen.
+* **Systemadministrator:in**: Systemadministrator:innen konfigurieren und überwachen das System technisch. Dafür haben sie Zugriff auf die System-Administration. Die Rolle ist eine Systemrolle und gilt für das gesamte System.
 
 !!! note "Hinweis"
 
-    Nicht jede Instanz nutzt alle Rollen. Meist genügt eine Kombination aus Benutzer:in, Autor:in und Administrator:in oder Systemadministrator:in. Weitere Rollen kommen hinzu, wenn die Organisation entsprechend gegliedert ist oder bestimmte Werkzeuge wie den [Course Planner](../../area_modules/Course_Planner/index.de.md) nutzt.
+    Meist genügt eine Kombination aus Benutzer:in, Autor:in und Administrator:in oder Systemadministrator:in. Weitere Rollen kommen hinzu, wenn die Organisation entsprechend gegliedert ist oder bestimmte Werkzeuge wie den [Course Planner](../../area_modules/Course_Planner/index.de.md) nutzt.
 
     Bei Fragen zur Rollenvergabe wenden Sie sich an den Support Ihrer OpenOlat-Instanz.
 
@@ -50,16 +54,16 @@ Auf eine Organisation begrenzen lassen sich diese Rollen:
 
 * Benutzer:innen
 * Autor:innen
-* Absenzenverwalter:innen
+* Lernressourcenverwalter:innen
+* Linienvorgesetzte
+* Ausbildungsverantwortliche
+* Kursplaner:innen
 * Projektverwalter:innen
+* Absenzenverwalter:innen
 * Qualitätsverwalter:innen
 * Selectusverwalter:innen
 * Benutzerverwalter:innen
 * Rollenverwalter:innen
-* Kursplaner:innen
-* Lernressourcenverwalter:innen
-* Linienvorgesetzte
-* Ausbildungsverantwortliche
 * Principals
 * Administrator:innen
 

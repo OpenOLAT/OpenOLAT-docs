@@ -1,0 +1,73 @@
+<svg width="940" height="430" viewBox="0 0 940 430" xmlns="http://www.w3.org/2000/svg" font-family="'Roboto', Arial, sans-serif">
+  <title>Organisationsrollen, nach Aufgabe geordnet</title>
+  <desc>Sechzehn Organisationsrollen in fünf Gruppen von links nach rechts. Inhalte: Autor:in, Lernressourcenverwalter:in, Poolverwalter:in. Personen: Linienvorgesetzte:r, Ausbildungsverantwortliche:r. Verwaltungsbereiche: Kursplaner:in, Projektverwalter:in, Absenzenverwalter:in, Qualitätsverwalter:in, Selectusverwalter:in. Benutzerverwaltung: Benutzerverwalter:in, Rollenverwalter:in, Gruppenverwalter:in. Administration: Principal, Administrator:in, Systemadministrator:in. Gestrichelte Rollen gehören zu einem Modul und stehen in der Kontosuche nur, wenn das Modul eingeschaltet ist.</desc>
+  <rect x="0" y="0" width="940" height="430" fill="#FFFFFF"/>
+  <text x="470" y="36" text-anchor="middle" font-size="18" font-weight="bold" fill="#342C24">Organisationsrollen, nach Aufgabe geordnet</text>
+
+  <!-- Gruppen -->
+  <g fill="#E6F0F0" stroke="#126365" stroke-width="1.5">
+    <rect x="20" y="60" width="172" height="320" rx="8"/>
+    <rect x="202" y="60" width="172" height="320" rx="8"/>
+    <rect x="384" y="60" width="172" height="320" rx="8"/>
+    <rect x="566" y="60" width="172" height="320" rx="8"/>
+    <rect x="748" y="60" width="172" height="320" rx="8"/>
+  </g>
+  <g font-size="14" font-weight="bold" fill="#342C24" text-anchor="middle">
+    <text x="106" y="88">1 Inhalte</text>
+    <text x="288" y="88">2 Personen</text>
+    <text x="470" y="88">3 Verwaltungsbereiche</text>
+    <text x="652" y="88">4 Benutzerverwaltung</text>
+    <text x="834" y="88">5 Administration</text>
+  </g>
+
+  <!-- Rollen, die immer zur Auswahl stehen -->
+  <g fill="#126365">
+    <rect x="32" y="104" width="148" height="42" rx="6"/>
+    <rect x="32" y="156" width="148" height="42" rx="6"/>
+    <rect x="32" y="208" width="148" height="42" rx="6"/>
+    <rect x="214" y="104" width="148" height="42" rx="6"/>
+    <rect x="214" y="156" width="148" height="42" rx="6"/>
+    <rect x="578" y="104" width="148" height="42" rx="6"/>
+    <rect x="578" y="156" width="148" height="42" rx="6"/>
+    <rect x="578" y="208" width="148" height="42" rx="6"/>
+    <rect x="760" y="104" width="148" height="42" rx="6"/>
+    <rect x="760" y="156" width="148" height="42" rx="6"/>
+    <rect x="760" y="208" width="148" height="42" rx="6"/>
+  </g>
+  <g font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">
+    <text x="106" y="130">Autor:in</text>
+    <text x="106" y="174">Lernressourcen-</text>
+    <text x="106" y="190">verwalter:in</text>
+    <text x="106" y="234">Poolverwalter:in</text>
+    <text x="288" y="130">Linienvorgesetzte:r</text>
+    <text x="288" y="174">Ausbildungs-</text>
+    <text x="288" y="190">verantwortliche:r</text>
+    <text x="652" y="130">Benutzerverwalter:in</text>
+    <text x="652" y="182">Rollenverwalter:in</text>
+    <text x="652" y="234">Gruppenverwalter:in</text>
+    <text x="834" y="130">Principal</text>
+    <text x="834" y="182">Administrator:in</text>
+    <text x="834" y="226">System-</text>
+    <text x="834" y="242">administrator:in</text>
+  </g>
+
+  <!-- Rollen eines Moduls -->
+  <g fill="#FFFFFF" stroke="#126365" stroke-width="1.5" stroke-dasharray="5 4">
+    <rect x="396" y="104" width="148" height="42" rx="6"/>
+    <rect x="396" y="156" width="148" height="42" rx="6"/>
+    <rect x="396" y="208" width="148" height="42" rx="6"/>
+    <rect x="396" y="260" width="148" height="42" rx="6"/>
+    <rect x="396" y="312" width="148" height="42" rx="6"/>
+    <rect x="20" y="394" width="40" height="20" rx="5"/>
+  </g>
+  <g font-size="13" font-weight="bold" fill="#126365" text-anchor="middle">
+    <text x="470" y="130">Kursplaner:in</text>
+    <text x="470" y="182">Projektverwalter:in</text>
+    <text x="470" y="234">Absenzenverwalter:in</text>
+    <text x="470" y="286">Qualitätsverwalter:in</text>
+    <text x="470" y="338">Selectusverwalter:in</text>
+  </g>
+
+  <!-- Legende -->
+  <text x="70" y="409" font-size="13" fill="#2D2926">Rolle eines Moduls: steht in der Kontosuche nur, wenn das Modul eingeschaltet ist</text>
+</svg>

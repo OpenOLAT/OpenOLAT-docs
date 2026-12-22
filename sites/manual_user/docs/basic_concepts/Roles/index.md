@@ -8,34 +8,38 @@ The Course Planner also has the roles Product owner (assigned at the product), E
 
 ## Organisation roles {: #org} 
 
-Organisation roles give a person rights that apply throughout their organisation, for example to create courses or to manage accounts. You assign them in the user management:<br>
+Organisation roles give a person rights that apply throughout their organisation, for example to create courses or to manage accounts. Three of them are system roles and apply to the entire system: Question bank manager, Group manager and System administrator. You assign all organisation roles in the user management:<br>
 `User management > "Name of the person" > Roles`<br>
 There you tick the roles in the field "Roles for "Name of the organisation"".
 
-Which areas of the main navigation a role opens is shown on the page [Roles and their working areas](../Roles_Home_Areas.md).
+![The field Roles for an organisation with the selection list open, in which you tick roles such as Author or Course planner](../assets/roles_rights_system_roles_v4_en.png){ class="shadow lightbox" title="Roles tab in the user management · 2026.12.22" }
 
-![The field Roles for an organisation with the selection list of the roles you tick there, from Author to System administrator](../assets/roles_rights_system_roles_v3_en.png){ class="shadow lightbox" title="Roles tab in the user management · 2026.10.21" }
+In the user management, OpenOlat orders the roles by task: content, people, individual management areas, user management, administration. For a better overview, the graphic combines them into these five groups; OpenOlat shows them as one continuous list. If an account already has roles of its own in the organisation, these are at the top in the "Roles" tab. The dashed roles in the graphic belong to a module. The [user search](../../../manual_admin/usermanagement/Search_Users.md#organizational-roles) shows them as soon as the module is switched on, the "Roles" tab always shows them. [:octicons-tag-16:{ title="from Release 21.2 (OO-8266)" }](https://track.frentix.com/issue/OO-8266)
+
+![Sixteen organisation roles in five groups, from content and people to administration](../assets/roles_organisation_roles_order_v1_en.svg){ class="shadow lightbox" title="Order of the organisation roles · 2026.12.22" }
+
+Which areas of the main navigation a role opens is shown on the page [Roles and their working areas](../Roles_Home_Areas.md). This is what each role allows:
 
 * **Author**: Authors create courses and other learning resources such as tests, videos and portfolio templates. For this they open Authoring in the main navigation. There they find all courses and learning resources they have access to. Teachers or e-learning managers often receive this role.
 * **Learning resource manager**: Learning resource managers manage the courses and learning resources of their organisation, even without being entered there as owner. They automatically have owner rights (full access) for all courses and learning resources belonging to their own organisation (see [Administrative access](../../learningresources/Access_configuration.md#administrative-release)). In the status "Finished", "Trash" or "Deleted" they only have read access. In Authoring they find these courses and learning resources and can copy and export them.
-* **Line manager**: Line managers follow the learning progress of the people in their organisation [in Coaching](../../area_modules/Coaching_People/Line_Managers.md#linemanager_educationmanager): `Coaching > People`. What they may see and do there, for example accept pending course booking orders or book a person into an implementation, is set by system administrators per organisation in the system administration with [rights](../../../manual_admin/administration/Modules_Organisations.md#edit_linemanager). Line managers do not design courses themselves; that remains reserved for course owners, while coaches accompany and assess the participants. In addition, OpenOlat can notify them automatically when a person in their organisation receives a certificate.
-* **Education manager**: Education managers have rights for their organisation and all organisations below it. They have rights in Coaching, even if they are not entered there as coach, and take on administrative tasks, for example checking booking orders or blocking accounts.
-* **Principal**: Principals see many areas of the system, but read-only. They cannot change anything and cannot edit objects.
-* **Absence manager**: Absence managers manage the absences of their organisation. For this they open the menu item "Absence management" in the main navigation.
+* **Question bank manager**: Question bank managers manage the [Question Bank](../../area_modules/Question_Bank/index.md). In the question bank they open the "Administration" section. The role is a system role and applies to the entire system.
+* **Line manager**: Line managers follow the learning progress of the people in their organisation [in Coaching](../../area_modules/Coaching_People/Line_Managers.md#linemanager_educationmanager): `Coaching > People`. What they may see and do there, for example accept pending course booking orders or book a person into an implementation, is set by system administrators per organisation in the system administration with [rights](../../../manual_admin/administration/Modules_Organisations.md#edit_linemanager). In addition, OpenOlat can notify them automatically when a person in their organisation receives a certificate.
+* **Education manager**: Education managers have rights for their organisation and all organisations below it. They have rights [in Coaching](../../area_modules/Coaching_People/Line_Managers.md#linemanager_educationmanager), even if they are not entered there as coach, and take on administrative tasks, for example checking booking orders or blocking accounts.
 * **Course planner**: Course planners work in the [Course Planner](../../area_modules/Course_Planner/index.md). If course planners are assigned to an organisation, they only have access to that organisation's Course Planner.
-* **Project manager**: Project managers manage all projects. In the "Projects" menu item they also open the "Administration" tab and reach all projects there, including member management and configuration.
+* **Project manager**: Project managers manage all projects of their organisation. In the "Projects" menu item they also open the "Administration" tab and reach these projects there, including member management and configuration.
+* **Absence manager**: Absence managers manage the absences of their organisation. For this they open the menu item "Absence management" in the main navigation.
 * **Quality manager**: Quality managers steer quality management. In the "Quality management" menu item they manage all settings and objects such as questionnaires, data collection generators and the analysis tool.
 * **Selectus manager**: Selectus managers manage the appointment procedures of their organisation. In the "Selectus" menu item they create, edit, copy and archive positions and put together the committees. The role only takes effect if the "Selectus" module is switched on.
 * **User manager**: User managers manage the accounts of their organisation in the [User management](../../../manual_admin/usermanagement/index.md), which they open as a menu item in the main navigation. They create accounts, edit them and set them to inactive. They assign the roles User and Author.
-* **Roles manager**: Roles managers manage the roles of the people in their organisation. They open the user management via a menu item of its own in the main navigation and see all accounts of their own organisations there. Except for the roles Principal, Administrator and System administrator, they assign, change and remove all roles.
-* **Administrator**: Administrators have the rights of all administrative roles in their organisation, for example of user manager, learning resource manager and course planner, and open their areas such as user management, catalog management and Course Planner. Their access applies to the organisation in which they have the role and to its sub-organisations. They do not open the system administration. Administrators can delete users and also grant other people the right to manage the catalog.
+* **Role manager**: Role managers manage the roles of the people in their organisation. They open the user management via a menu item of its own in the main navigation and see all accounts of their own organisations there. Except for the roles Principal, Administrator and System administrator, they assign, change and remove all roles.
 * **Group manager**: Group managers manage all groups. In the "Groups" menu item they also open the tab [Group Management](../../area_modules/Group_Management.md). The role is a system role and applies to the entire system.
-* **Question bank manager**: Question bank managers manage the [Question Bank](../../area_modules/Question_Bank/index.md). In the question bank they open the "Administration" section. The role is a system role and applies to the entire system.
-* **System administrator**: System administrators configure and monitor the system technically. For this they have access to the system administration. The role is a system role and is not tied to any organisation.
+* **Principal**: Principals see many areas of the system, but read-only.
+* **Administrator**: Administrators have the rights of all administrative roles in their organisation, for example of user manager, learning resource manager and course planner, and open their areas such as user management, catalog management and Course Planner. Their access applies to the organisation in which they have the role and to its sub-organisations. For the system administration they additionally need the role System administrator. Administrators can delete users and also grant other people the right to manage the catalog.
+* **System administrator**: System administrators configure and monitor the system technically. For this they have access to the system administration. The role is a system role and applies to the entire system.
 
 !!! note "Note"
 
-    Not every instance uses all roles. Usually a combination of User, Author and Administrator or System administrator is sufficient. Further roles are added if the organisation is structured accordingly or uses certain tools such as the [Course Planner](../../area_modules/Course_Planner/index.md).
+    Usually a combination of User, Author and Administrator or System administrator is sufficient. Further roles are added if the organisation is structured accordingly or uses certain tools such as the [Course Planner](../../area_modules/Course_Planner/index.md).
 
     If you have questions about the role assignment, please contact the support of your OpenOlat instance.
 
@@ -50,16 +54,16 @@ These roles can be limited to an organisation:
 
 * Users
 * Authors
-* Absence managers
-* Project managers
-* Quality managers
-* Selectus managers
-* User managers
-* Roles managers
-* Course planners
 * Learning resource managers
 * Line managers
 * Education managers
+* Course planners
+* Project managers
+* Absence managers
+* Quality managers
+* Selectus managers
+* User managers
+* Role managers
 * Principals
 * Administrators
 

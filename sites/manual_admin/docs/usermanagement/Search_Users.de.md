@@ -22,6 +22,8 @@ Suchen Sie Konten mit bestimmten Merkmalen, etwa alle Konten einer Institution o
 
 Administrator:innen, Benutzerverwalter:innen und Rollenverwalter:innen sehen über der Ansicht die Aktionen "Konto erstellen", "Konten importieren" und "Temporäres Konto erstellen". "Konten löschen" sehen in der Standardversion nur Administrator:innen, siehe [Benutzer:in löschen](Delete_User.de.md).
 
+Im Feld "Einschränkung auf Systemrolle" suchen Sie nach Organisationsrollen. Kreuzen Sie eine oder mehrere an: Zusammen mit den anderen Feldern finden Sie so zum Beispiel alle Autor:innen einer Institution. Die Auswahl beginnt mit "Benutzer:in", "Einladung" für [externe Benutzer:innen](../administration/Guest_and_invitation.de.md) und "Anonymer Gast". Danach folgen die Rollen in derselben Reihenfolge wie im Menü [Organisationsrollen](#organizational-roles). Rollen eines Moduls, zum Beispiel Kursplaner:in, stehen auch hier zur Auswahl, sobald das Modul eingeschaltet ist.
+
 Das Feld "Kontoablauf" sucht nach dem Ablaufdatum der Konten. Die Auswahl links bestimmt die Richtung: "Kontoablauf in den nächsten" findet Konten, die demnächst ablaufen, "Inaktiv seit den letzten" findet Konten, deren Ablauf zurückliegt. Rechts geben Sie die Anzahl und die Einheit an, etwa 30 Tage.
 
 [Zum Seitenanfang ^](#search_user)
@@ -37,29 +39,39 @@ Wollen Sie alle Konten mit derselben Rolle oder Zuordnung sehen, wählen Sie lin
 
 Verwendet eine OpenOlat-Instanz mehrere "Organisationen", lassen sich die Konten hier danach sortiert darstellen.
 
-### Organisationsrollen {: #organizational-roles}
+### Organisationsrollen [:octicons-tag-16:{ title="ab Release 21.2 (OO-8266)" }](https://track.frentix.com/issue/OO-8266) {: #organizational-roles}
 
-Für jede Organisationsrolle zeigt ein eigener Eintrag alle Konten, die sie innehaben:
+Wollen Sie wissen, wer eine bestimmte [Organisationsrolle](../../manual_user/basic_concepts/Roles/index.de.md#org) hat, öffnen Sie links im Menü "Organisationsrollen" und wählen die Rolle. Dafür brauchen Sie selbst die Rolle Administrator:in, Principal, Benutzerverwalter:in oder Rollenverwalter:in. Die Einträge sind nach Aufgabe geordnet:
 
-* Alle Systembenutzer:innen
+* Alle Rollen
 * Autor:innen
-* Gruppenverwalter:innen
-* Absenzenverwalter:innen
-* Projektverwalter:innen
-* Qualitätsverwalter:innen
-* Poolverwalter:innen
-* Benutzerverwalter:innen
-* Rollenverwalter:innen
-* Kursplaner:innen
 * Lernressourcenverwalter:innen
+* Poolverwalter:innen
 * Linienvorgesetzte
 * Ausbildungsverantwortliche
+* Kursplaner:innen
+* Projektverwalter:innen
+* Absenzenverwalter:innen
+* Qualitätsverwalter:innen
 * Selectusverwalter:innen
+* Benutzerverwalter:innen
+* Rollenverwalter:innen
+* Gruppenverwalter:innen
 * Principals
 * Administrator:innen
 * Systemadministrator:innen
 
-Die Einträge für Absenzenverwalter:innen, Projektverwalter:innen, Qualitätsverwalter:innen, Poolverwalter:innen, Kursplaner:innen und Selectusverwalter:innen erscheinen nur, wenn das zugehörige Modul eingeschaltet ist.
+"Alle Rollen" (früher "Alle Systembenutzer:innen") zeigt alle Konten mit der Rolle Benutzer:in, unabhängig davon, welche weiteren Rollen sie haben.
+
+Fünf Rollen gehören zu einem Modul. Ihre Einträge erscheinen, sobald Systemadministrator:innen das Modul in der System-Administration einschalten:
+
+| Rolle | Modul |
+|---|---|
+| Kursplaner:innen | `Administration > Module > Course Planner` |
+| Projektverwalter:innen | `Administration > Module > Projekte` |
+| Absenzenverwalter:innen | `Administration > Module > Termine und Absenzen` |
+| Qualitätsverwalter:innen | `Administration > Module > Qualitätsmanagement` |
+| Selectusverwalter:innen | `Administration > Selectus` |
 
 
 ### Kursrollen {: #course-roles}
@@ -232,6 +244,7 @@ Dieselben Fristen führt der Reiter "Konto" einer einzelnen Person, siehe [Konto
 
 **Auf dieser Seite erwähnt**<br>
 [Benutzer:in löschen >](Delete_User.de.md)<br>
+[Anonyme Gäste und externe Benutzer:innen >](../administration/Guest_and_invitation.de.md)<br>
 [Rollen und Rechte: Welche Rollen gibt es? >](../../manual_user/basic_concepts/Roles/index.de.md)<br>
 [Gruppenadministration >](../../manual_user/groups/Group_Administration/index.de.md)<br>
 [Module: Übersicht >](../administration/Modules/index.de.md)<br>
