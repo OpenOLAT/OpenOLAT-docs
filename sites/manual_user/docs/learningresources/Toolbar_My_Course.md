@@ -39,7 +39,7 @@ Under "My course", you find what concerns you personally in the current course. 
 * [**My badges**](#my_badges): your badges from this course.
 * [**Awarded badges**](#issued_badges): the badges awarded in the course, for course owners and authorized coaches.
 * [**Notes**](#notes): your notes on the course, which only you read.
-* [**Bookmark**](#bookmark): With a bookmark, the course appears under `Courses > Favourites`.
+* [**Bookmark**](#bookmark): With a bookmark, the course appears in the tab "Favorites" of your course list.
 * [**Consent**](#terms_of_use): If you have agreed to terms of use or a privacy policy of the course, you read them here and revoke your consent if needed.
 * [**Groups**](#groups): the groups of the course in which you are a member or on the waiting list.
 * [**Leave course**](#leave_course): you remove yourself from the course.
@@ -117,7 +117,7 @@ In every course, you keep your own notes. Under "Notes", you see, edit and print
 
 ### Bookmark {: #bookmark}
 
-With a bookmark, you find the course again faster: it then appears under `Courses > Favourites`.
+With a bookmark, you find the course again faster: As a participant you find it under `Courses > My courses > Tab "Favorites"`, as a coach or owner under `Coaching > Courses > Tab "Favorites"`.
 
 [To the top of the page ^](#my_course)
 

@@ -12,18 +12,20 @@ Verfügbar seit | Release 10.0 (OO-964)
 
 ## Meine Kurse
 
-Unter "Meine Kurse" können Sie sich standardmässig alle Kurse und Lernressourcen anzeigen lassen, die aktiv oder beendet sind. Sie können auch Favoriten markieren und sich nur die Favoriten anzeigen lassen. Oder Sie nutzen die Suche, um einen Kurs bzw. eine Lernressource basierend auf einem Stichwort zu finden.
+Unter "Meine Kurse" können Sie sich standardmässig alle aktiven und beendeten Kurse und Lernressourcen anzeigen lassen, in denen Sie Teilnehmer:in sind. Sie können auch Favoriten markieren und sich nur die Favoriten anzeigen lassen. Oder Sie nutzen die Suche, um einen Kurs bzw. eine Lernressource basierend auf einem Stichwort zu finden.
 
-Lernressourcen, bei denen Sie Betreuer:in oder Besitzer:in sind, finden Sie im Bereich "Coaching". Unter "Meine Kurse" finden Sie Lernressourcen, bei denen Sie selbst als Teilnehmer:in eingetragen sind. [:octicons-tag-16:{ title="ab Release 21.0 (OO-9576)" }](https://track.frentix.com/issue/OO-9576)
+Die Art Ihrer Mitgliedschaft bestimmt, wo Sie eine Lernressource finden. Unter "Meine Kurse" stehen die Lernressourcen, bei denen Sie selbst als Teilnehmer:in eingetragen sind. Lernressourcen, bei denen Sie Betreuer:in oder Besitzer:in sind, finden Sie unter `Coaching > Kurse`. Nach der Mitgliedschaft filtern Sie deshalb im Coaching: Haben Sie dort mehrere Rollen, grenzt der [Filter "Rollen"](Coaching_Courses.de.md#courses_filters) die Liste ein, zum Beispiel auf die Kurse, die Sie betreuen. [:octicons-tag-16:{ title="ab Release 21.0 (OO-9576)" }](https://track.frentix.com/issue/OO-9576)
 
 !!! info "Wichtig"
     Sind Sie in derselben Lernressource Teilnehmer:in und zugleich Betreuer:in oder Besitzer:in, erscheint sie an beiden Orten: unter "Meine Kurse" und im Bereich "Coaching".
 
-Ihre Kurse können Sie auch filtern. Im Tab "Aktiv" stehen über der Liste standardmässig die Filter "Favoriten", "Durchführungszeitraum", "Mitgliedschaft", "Resultat", "Autor:in / Besitzer:in" und "Durchführungsformat". Unter "Mitgliedschaft" wählen Sie die Rolle, in der Sie in der Lernressource eingetragen sind, etwa "Belegt als Teilnehmer:in". Unter "Resultat" wählen Sie "Bestanden", "Nicht bestanden" oder "Keine Bewertung". Über "Mehr..." blenden Sie einzelne Filter ein oder aus. Der kleine Pfeil unter den Filtern ("Suchfilter ausblenden") blendet die Filter aus und wieder ein.
+Ihre Kurse können Sie auch filtern. Der kleine Pfeil über der Liste ("Suchfilter einblenden") öffnet die Filter. Im Tab "Aktiv" stehen über der Liste standardmässig die Filter "Favoriten", "Durchführungszeitraum", "Resultat", "Autor:in / Besitzer:in" und "Durchführungsformat". [:octicons-tag-16:{ title="ab Release 21.2.1 (OO-10237)" }](https://track.frentix.com/issue/OO-10237) Unter "Resultat" wählen Sie "Bestanden", "Nicht bestanden" oder "Keine Bewertung". Über "Mehr..." blenden Sie einzelne Filter ein oder aus. Derselbe Pfeil, jetzt unter den Filtern ("Suchfilter ausblenden"), blendet sie wieder aus.
 
-![Markiert: Menü mit Filter speichern, Pfeil Suchfilter ausblenden und Zahnrad Spalten auswählen über der Tabelle](assets/courses_my_courses_filter_v2_de.png){ class="shadow lightbox" title="Tab Aktiv im Bereich Meine Kurse · 2026.12.09" }
+![Markiert: Menü mit Filter speichern, Pfeil Suchfilter ausblenden und Zahnrad Spalten auswählen über der Tabelle](assets/courses_my_courses_filter_v3_de.png){ class="shadow lightbox" title="Tab Aktiv im Bereich Meine Kurse · 2026.12.22" }
 
-Filter lassen sich kombinieren. Eine Kombination, die Sie öfter brauchen, speichern Sie über das Menü mit den drei Punkten rechts neben den Filtern: "Filter speichern". Der gespeicherte Filter erscheint unter seinem Namen als zusätzlicher Tab. Welche Spalten die Tabelle zeigt, wählen Sie über das Zahnrad "Spalten auswählen" rechts über der Tabelle.
+Filter lassen sich kombinieren. Eine Kombination, die Sie öfter brauchen, speichern Sie über das Menü mit den drei Punkten rechts neben den Filtern: "Filter speichern". Der gespeicherte Filter erscheint unter seinem Namen als zusätzlicher Tab. Welche Spalten die Liste in der Tabellenansicht zeigt, wählen Sie über das Zahnrad "Spalten auswählen" rechts über der Tabelle.
+
+Auch Ihre Favoriten sind nach der Mitgliedschaft aufgeteilt. Der Tab "Favoriten" in "Meine Kurse" zeigt markierte Kurse, die Sie als Teilnehmer:in besuchen, und markierte Kurse, die für Sie frei zugänglich oder buchbar sind. Mit dem Filter "Favoriten" grenzen Sie auch die anderen Tabs auf markierte Kurse ein. Kurse, die Sie als Betreuer:in oder Besitzer:in als Favorit markiert haben, finden Sie im Tab "Favoriten" des Bereichs [Coaching - Kurse](Coaching_Courses.de.md).
 
 ### Nach Durchführungszeitraum filtern und sortieren [:octicons-tag-16:{ title="ab Release 20.3 (OO-9218)" }](https://track.frentix.com/issue/OO-9218) {: #execution_period}
 
@@ -62,11 +64,11 @@ Dieselben drei Kriterien bietet der [Autorenbereich](Authoring/index.de.md#sort_
 
 ### Suchen
 
-Über die Suche sind alle Lernressourcen auffindbar, auf die Sie Zugriff haben. Geben Sie ein Stichwort oder den Kurstitel ein und lassen Sie sich die passenden Kurse oder Lernressourcen anzeigen. Kennen Sie die genaue Schreibweise nicht, setzen Sie den Stern `*` als Platzhalter für beliebig viele Zeichen ein: `Blog*` findet Kurse, deren Titel mit "Blog" beginnt, `ab*cd` Kurse, deren Titel mit "ab" beginnt und auf "cd" endet. Setzen Sie den Suchbegriff in Anführungszeichen, zum Beispiel `"Blog"`, findet die Suche nur Kurse, deren Titel genau so lautet.
+Im Tab "Suche" finden Sie die Lernressourcen, in denen Sie Teilnehmer:in sind, und zusätzlich solche, die für Sie frei zugänglich oder buchbar sind. Geben Sie ein Stichwort oder einen Teil des Kurstitels ein: Die Suche findet alle Titel, die den Begriff an beliebiger Stelle enthalten. Kennen Sie die genaue Schreibweise nicht, setzen Sie den Stern `*` als Platzhalter für beliebig viele Zeichen ein: `Blog*` findet Kurse, deren Titel mit "Blog" beginnt, `ab*cd` Kurse, in deren Titel nach "ab" an späterer Stelle "cd" folgt. Setzen Sie den Suchbegriff in Anführungszeichen, zum Beispiel `"Blog"`, findet die Suche nur Kurse, deren Titel genau so lautet. Kurse, die Sie betreuen oder besitzen, suchen Sie unter `Coaching > Kurse`.
 
-![Im Tab Suche grenzen ein Stichwort und die Filter wie Meine Ressourcen und Status die Treffer ein, der Sortier-Button mit dem Kriterium Beginn sortiert die Tabelle](assets/courses_search_v2_de.png){ class="shadow lightbox" title="Tab Suche im Bereich Meine Kurse · 2026.12.09" }
+![Im Tab Suche grenzen ein Stichwort und die Filter wie Meine Ressourcen und Status die Treffer ein, der Sortier-Button mit dem Kriterium Beginn sortiert die Tabelle](assets/courses_search_v3_de.png){ class="shadow lightbox" title="Tab Suche im Bereich Meine Kurse · 2026.12.22" }
 
-Im Tab "Suche" sind die Filter bereits eingeblendet. Anders als in den Tabs "Aktiv" und "Beendet" stehen hier auch die Filter "Meine Ressourcen" und "Status" zur Verfügung. "Meine Ressourcen" beschränkt die Treffer auf Lernressourcen, in denen Sie Mitglied sind. Unter "Status" wählen Sie "In Vorbereitung", "Aktiv" oder "Beendet".
+Im Tab "Suche" sind die Filter bereits eingeblendet. Anders als in den Tabs "Aktiv" und "Beendet" stehen hier auch die Filter "Meine Ressourcen" und "Status" zur Verfügung. "Meine Ressourcen" beschränkt die Treffer auf Lernressourcen, in denen Sie Teilnehmer:in sind. Unter "Status" wählen Sie "In Vorbereitung", "Aktiv" oder "Beendet".
 
 Wenn Sie einen Kurs nicht finden, prüfen Sie, ob noch ein unerwünschter Filter aktiv ist, zum Beispiel "Resultat" mit dem Wert "Nicht bestanden". Solange ein Filter gesetzt ist, steht rechts neben den Tabs der Link "Filter entfernen". Er setzt alle Filter auf einmal zurück.
 
@@ -94,7 +96,7 @@ Einen Filter-Tab "Vorbereitung" gibt es hier nicht. Lernressourcen, die noch nic
 
 ## In Vorbereitung [:octicons-tag-16:{ title="ab Release 20.0 (OO-8506)" }](https://track.frentix.com/issue/OO-8506)
 
-Hier sehen Sie die Lernressourcen, in denen Sie schon als Mitglied eingetragen sind, die aber noch nicht für Teilnehmende freigegeben sind. Sie stehen im Status "Vorbereitung", "Review" oder "Freigabe Betreuer:innen". Ein Klick auf "Mehr erfahren" öffnet die Infoseite der Lernressource. Dort zeigt der Kasten "Los geht's" die Meldung "Der Inhalt ist noch nicht verfügbar", und der Button "Kurs öffnen" bleibt für Teilnehmende inaktiv, bis der Kurs veröffentlicht ist.
+Hier sehen Sie die Lernressourcen, in denen Sie schon als Teilnehmer:in eingetragen sind, die aber noch nicht für Teilnehmende freigegeben sind. Sie stehen im Status "Vorbereitung", "Review" oder "Freigabe Betreuer:innen". Ein Klick auf "Mehr erfahren" öffnet die Infoseite der Lernressource. Dort zeigt der Kasten "Los geht's" die Meldung "Der Inhalt ist noch nicht verfügbar", und der Button "Kurs öffnen" bleibt für Teilnehmende inaktiv, bis der Kurs veröffentlicht ist.
 
 ![Markierte Meldung Der Inhalt ist noch nicht verfügbar mit der Bitte, es später erneut zu versuchen, darunter der inaktive Button Kurs öffnen](assets/courses_in_preparation_v2_de.png){ class="shadow lightbox" title="Infoseite eines Kurses im Bereich In Vorbereitung · 2026.10.02" }
 
@@ -108,6 +110,7 @@ Sortieren lässt sich diese Liste in der Tabellenansicht über die Spaltentitel,
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Coaching - Kurse >](../area_modules/Coaching_Courses.de.md)<br>
 [Mit Tabellen arbeiten >](../basic_concepts/Table_Concept.de.md)<br>
 [Modul Zeitabschnitte >](../../manual_admin/administration/Modules_Time_Period.de.md)<br>
 [Autorenbereich - Übersicht >](../area_modules/Authoring/index.de.md)<br>
@@ -118,7 +121,7 @@ Sortieren lässt sich diese Liste in der Tabellenansicht über die Spaltentitel,
 
 **Weiterführend**<br>
 [Katalog 2.0: Übersicht >](../area_modules/catalog2.0/index.de.md)<br>
-[Coaching - Kurse >](../area_modules/Coaching_Courses.de.md)
+[Rollen und ihre Arbeitsbereiche >](../basic_concepts/Roles_Home_Areas.de.md)
 
 **youtube**<br>
 [Wo finde ich meine Kurse?](<https://www.youtube.com/embed/2sN32vLD9UY>)

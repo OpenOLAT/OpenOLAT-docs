@@ -39,7 +39,7 @@ Each course appears only once in the list. If you have several of these roles in
 
 Predefined filter tabs are available above the list. They narrow down which courses are displayed. In the scope "Courses", six tabs are available:
 
-* **Favourites**: only the courses you have marked as a favourite.
+* **Favorites**: only the courses you have marked as a favorite.
 * **All**: all courses regardless of status.
 * **Relevant** [:octicons-tag-16:{ title="from Release 20.2.2 (OO-9167)" }](https://track.frentix.com/issue/OO-9167) (selected by default when opening): courses with the status "Published" and "Access for coach", i.e. the currently active courses that may require action. If you own courses, the tab also shows the status "Preparation" and "Review" [:octicons-tag-16:{ title="from Release 21.2 (OO-10075)" }](https://track.frentix.com/issue/OO-10075){:target="_blank"}.
 * **Published**: only courses with the status "Published".
@@ -48,7 +48,7 @@ Predefined filter tabs are available above the list. They narrow down which cour
 
 In the scope "Courses", the filter "Status" offers the status "Preparation" and "Review" as soon as you own courses. If you have more than one of the three roles, the filter "Roles" appears as well, with the values "As course owner", "As master coach" and "As coach". With it you narrow down the list to the courses of one role, for example to the courses you only coach. A course counts towards the role with which it appears in the list [:octicons-tag-16:{ title="from Release 21.2 (OO-9946)" }](https://track.frentix.com/issue/OO-9946){:target="_blank"}.
 
-In the scope "Other resources", the same six tabs are available [:octicons-tag-16:{ title="from Release 21.2 (OO-10075)" }](https://track.frentix.com/issue/OO-10075){:target="_blank"}. Because you own these resources, "Relevant" covers the status "Preparation", "Review", "Access for coach" and "Published" here. The default when opening is "All" here. OpenOlat does not load course statistics for embedded resources and templates. That is why the filters for visits, assessments, number of participants and certificates are missing here. Available here are the filters "Favourites", "Execution period", "Status", "Implementation format" and "Type". If your resources belong to educational products, the filter "Products" is added. Only courses carry an implementation format, course templates included. Tests, wikis and other learning resources drop out of the list when the filter "Implementation format" is active.
+In the scope "Other resources", the same six tabs are available [:octicons-tag-16:{ title="from Release 21.2 (OO-10075)" }](https://track.frentix.com/issue/OO-10075){:target="_blank"}. Because you own these resources, "Relevant" covers the status "Preparation", "Review", "Access for coach" and "Published" here. The default when opening is "All" here. OpenOlat does not load course statistics for embedded resources and templates. That is why the filters for visits, assessments, number of participants and certificates are missing here. Available here are the filters "Favorites", "Execution period", "Status", "Implementation format" and "Type". If your resources belong to educational products, the filter "Products" is added. Only courses carry an implementation format, course templates included. Tests, wikis and other learning resources drop out of the list when the filter "Implementation format" is active.
 
 If you coach many courses, the filter "Implementation format" brings together the courses with a similar coaching effort, for example the self-study courses whose progress you check continuously. The filter is available in both scopes and narrows down the list to courses of one or more formats, for example to all lectures [:octicons-tag-16:{ title="from Release 21.0.6 (OO-9879)" }](https://track.frentix.com/issue/OO-9879){:target="_blank"}. All formats that are defined in the system administration under `Administration > Modules > Course`, tab "Implementation formats" are available for selection, see [Module Course](../../manual_admin/administration/Modules_Course.md#implementation_formats). The format of a course is selected in the course under `Course > Administration > Settings`, tab "Metadata", see [Implementation format](../learningresources/Course_Settings_Metadata.md#educational_type). Courses without a selected format do not appear when the filter is active.
 
@@ -70,7 +70,7 @@ If you do not know the exact spelling, use the asterisk `*` as a wildcard. It st
 * `*2026` finds courses whose title ends with "2026".
 * `ab*cd` finds courses whose title begins with "ab" and ends with "cd", regardless of what lies in between.
 
-The wildcard thus behaves in the same way as in the [Courses](Courses.md) area.
+At the beginning or end of the term, the asterisk works in the same way in the [Courses](Courses.md) area. If it is in the middle, the search there finds both parts at any position in the title.
 
 [To the top of the page ^](#courses)
 

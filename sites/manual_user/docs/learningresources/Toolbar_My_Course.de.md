@@ -42,7 +42,7 @@ Unter "Mein Kurs" finden Sie, was Sie im aktuellen Kurs persönlich betrifft. We
 * [**Meine Badges**](#my_badges): Ihre Badges aus diesem Kurs.
 * [**Vergebene Badges**](#issued_badges): die im Kurs vergebenen Badges, für Kursbesitzer:innen und berechtigte Betreuer:innen.
 * [**Notizen**](#notes): Ihre Notizen zum Kurs, die nur Sie lesen.
-* [**Bookmark**](#bookmark): Mit einem Bookmark erscheint der Kurs unter `Kurse > Favoriten`.
+* [**Bookmark**](#bookmark): Mit einem Bookmark erscheint der Kurs im Tab "Favoriten" Ihrer Kursliste.
 * [**Einwilligung**](#terms_of_use): Haben Sie Nutzungsbedingungen oder einer Datenschutzerklärung des Kurses zugestimmt, lesen Sie sie hier nach und widerrufen bei Bedarf Ihre Einwilligung.
 * [**Gruppen**](#groups): die Gruppen des Kurses, in denen Sie Mitglied sind oder auf der Warteliste stehen.
 * [**Kurs verlassen**](#leave_course): Sie tragen sich selbst aus dem Kurs aus.
@@ -124,7 +124,7 @@ In jedem Kurs halten Sie eigene Notizen fest. Unter "Notizen" sehen, bearbeiten 
 
 ### Bookmark {: #bookmark}
 
-Mit einem Bookmark finden Sie den Kurs schneller wieder: Er steht dann unter `Kurse > Favoriten`.
+Mit einem Bookmark finden Sie den Kurs schneller wieder: Als Teilnehmer:in finden Sie ihn unter `Kurse > Meine Kurse > Tab "Favoriten"`, als Betreuer:in oder Besitzer:in unter `Coaching > Kurse > Tab "Favoriten"`.
 
 [Zum Seitenanfang ^](#my_course)
 

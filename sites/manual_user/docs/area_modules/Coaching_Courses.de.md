@@ -70,7 +70,7 @@ Kennen Sie die genaue Schreibweise nicht, setzen Sie den Stern `*` als Platzhalt
 * `*2026` findet Kurse, deren Titel auf "2026" endet.
 * `ab*cd` findet Kurse, deren Titel mit "ab" beginnt und auf "cd" endet, unabhängig davon, was dazwischen steht.
 
-Der Platzhalter verhält sich damit gleich wie im Bereich [Kurse](Courses.de.md).
+Am Anfang oder am Ende des Begriffs wirkt der Stern im Bereich [Kurse](Courses.de.md) gleich. Steht er in der Mitte, findet die Suche dort beide Teile an beliebiger Stelle im Titel.
 
 [Zum Seitenanfang ^](#courses)
 
