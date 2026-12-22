@@ -2,7 +2,7 @@
 
 In the "Content" tab you define which courses an implementation works with: with finished courses or with a course template from which OpenOlat creates the course only later. This way you see in one place whether the implementation already has its courses.
 
-The list shows all courses belonging to this implementation with the columns "Type", "Title", "Creator" and "Status", depending on the configuration also "Time period". The "Ref." column gives the number of events of a course; a click on the number lists the events.
+The list shows the courses assigned directly to the implementation, with the columns "Type", "Title", "Creator" and "Status", depending on the configuration also "Time period". The courses of an element of the implementation are listed in the tab "Content" of this element. The "Ref." column gives the number of events of a course; a click on the number lists the events.
 
 You find the tab under:<br>
 `Course Planner > Implementations > "your implementation" > Tab "Content"`

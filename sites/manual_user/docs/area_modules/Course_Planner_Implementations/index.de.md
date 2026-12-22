@@ -85,7 +85,7 @@ Tab | Wozu | Erscheint
 ---------|----------|----------
 [Übersicht](Overview.de.md) | Auf einen Blick sehen, was in der Durchführung ansteht: Termine, Mitglieder, Kursinhalt, Katalog und To-dos. | immer
 [Struktur](Structure.de.md) | Die Elemente der Durchführung in einer Baumstruktur anlegen, bearbeiten und verschieben. | wenn der Elementtyp Unterelemente zulässt
-<a id="tab_content"></a>[Kursinhalt](Content.de.md) | Festlegen, mit welchen Kursen oder Kurstemplates die Durchführung arbeitet, und Kurse aus einem Template erstellen. | immer
+<a id="tab_content"></a>[Kursinhalt](Content.de.md) | Festlegen, mit welchen Kursen oder Kurstemplates die Durchführung arbeitet, und Kurse aus einem Template erstellen. | wenn der Elementtyp Kurse zulässt oder der Durchführung schon ein Kurs zugeordnet ist
 [Termine](Events.de.md) | Die Termine der Durchführung planen, importieren und kopieren. | wenn das Modul "Termine und Absenzen" eingeschaltet ist
 [Mitglieder](Members.de.md) | Teilnehmer:innen und weitere Mitglieder hinzufügen, einladen und ihre Mitgliedschaft bestätigen. | immer
 [To-dos](Todos.de.md) | Aufgaben zur Durchführung erstellen, zuweisen und verfolgen. | wenn Sie die To-dos des Elements sehen dürfen

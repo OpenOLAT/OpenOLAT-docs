@@ -163,9 +163,9 @@ Whether an offer can be booked right now is shown in the section "Offer" to the 
 
 ## Share overview
 
-Whether the sharing works as intended, you check at the end of the tab "Share". The share overview shows at a glance who has access to the course and which groups or Course Planner products are linked to it. What the individual blocks show is described on [Course settings - Tab Share](Course_Settings_Share/index.md#section_share_overview).
+Whether the sharing works as intended, you check at the end of the tab "Share": `Course > Administration > Settings > Tab "Share"`. The share overview shows at a glance who has access to the course and which groups and which implementations of the Course Planner are linked to it. What the individual blocks show is described on [Course settings - Tab Share](Course_Settings_Share/index.md#section_share_overview).
 
-![Number of members per role, the assigned groups and the product, plus the number of persons per administrative role with their right](assets/course_settings_share_overview_v1_en.png){ class="shadow lightbox" title="Share overview in the Share tab" }
+![Access and use of a course at a glance: number of members, the number of persons per administrative role with their right, the assigned group and the product implementations](assets/course_settings_share_overview_v3_en.png){ class="shadow lightbox" title="Share overview in the Share tab · 2026.12.22" }
 
 ## Lifecycle: Finish and delete {: #course_lifecycle}
 

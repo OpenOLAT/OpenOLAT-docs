@@ -163,9 +163,9 @@ Ob ein Angebot gerade buchbar ist, sehen Sie im Abschnitt "Angebot" rechts neben
 
 ## Freigabeübersicht
 
-Ob die Freigabe so wirkt wie gewollt, prüfen Sie am Ende des Tabs "Freigabe". Die Freigabeübersicht zeigt auf einen Blick, wer auf den Kurs Zugriff hat und mit welchen Gruppen oder Produkten des Course Planner er verknüpft ist. Was die einzelnen Blöcke zeigen, beschreibt [Kurseinstellungen - Tab Freigabe](Course_Settings_Share/index.de.md#section_share_overview).
+Ob die Freigabe so wirkt wie gewollt, prüfen Sie am Ende des Tabs "Freigabe": `Kurs > Administration > Einstellungen > Tab "Freigabe"`. Die Freigabeübersicht zeigt auf einen Blick, wer auf den Kurs Zugriff hat und mit welchen Gruppen und mit welchen Durchführungen des Course Planner er verknüpft ist. Was die einzelnen Blöcke zeigen, beschreibt [Kurseinstellungen - Tab Freigabe](Course_Settings_Share/index.de.md#section_share_overview).
 
-![Anzahl Mitglieder je Rolle, die zugeordneten Gruppen und das Produkt, dazu je administrative Rolle die Zahl der Personen mit ihrem Recht](assets/course_settings_share_overview_v2_de.png){ class="shadow lightbox" title="Freigabeübersicht im Tab Freigabe" }
+![Zugriff und Verwendung eines Kurses auf einen Blick: Anzahl Mitglieder, je administrative Rolle die Zahl der Personen mit ihrem Recht, die zugeordnete Gruppe und die Produktdurchführungen](assets/course_settings_share_overview_v3_de.png){ class="shadow lightbox" title="Freigabeübersicht im Tab Freigabe · 2026.12.22" }
 
 ## Kurszyklus: Beenden und löschen {: #course_lifecycle}
 

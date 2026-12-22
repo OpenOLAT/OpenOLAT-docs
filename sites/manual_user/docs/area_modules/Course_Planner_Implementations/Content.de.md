@@ -2,7 +2,7 @@
 
 Im Tab "Kursinhalt" legen Sie fest, mit welchen Kursen eine Durchführung arbeitet: mit fertigen Kursen oder mit einem Kurstemplate, aus dem OpenOlat den Kurs erst später erstellt. So sehen Sie an einer Stelle, ob die Durchführung ihre Kurse schon hat.
 
-Die Liste zeigt alle zu dieser Durchführung gehörenden Kurse mit den Spalten "Typ", "Titel", "Erstellt durch" und "Status", je nach Konfiguration auch "Zeitabschnitt". Die Spalte "Ref." nennt die Anzahl Termine eines Kurses; ein Klick auf die Zahl listet die Termine auf.
+Die Liste zeigt die Kurse, die direkt der Durchführung zugeordnet sind, mit den Spalten "Typ", "Titel", "Erstellt durch" und "Status", je nach Konfiguration auch "Zeitabschnitt". Die Kurse eines Elements der Durchführung stehen im Tab "Kursinhalt" dieses Elements. Die Spalte "Ref." nennt die Anzahl Termine eines Kurses; ein Klick auf die Zahl listet die Termine auf.
 
 Sie finden den Tab unter:<br>
 `Course Planner > Durchführungen > "Ihre Durchführung" > Tab "Kursinhalt"`

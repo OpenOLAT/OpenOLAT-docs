@@ -35,7 +35,7 @@ The Share tab does not look the same for every course. What matters is the usage
 
 For a course in the Course Planner, only the administrative access therefore remains in the Share section. Membership, booking and cancellation are handled in the implementation in the Course Planner. The share overview is shorter too: among the members, it counts only the owners, because the course itself manages no coaches and no participants.
 
-![With Use in Course Planner only the administrative access remains in the Share section, and the share overview counts only the owners as members](../assets/course_settings_share_cpl_v3_en.png){ class="shadow lightbox" title="Share tab of a course in the Course Planner · 2026.10.09" }
+![With Use in Course Planner only the administrative access remains in the Share section, and the share overview counts only the owners as members](../assets/course_settings_share_cpl_v4_en.png){ class="shadow lightbox" title="Share tab of a course in the Course Planner · 2026.12.22" }
 
 !!! info "Important"
 
@@ -196,15 +196,23 @@ You can find more information about sharing a course via LTI here:<br>
 
 ## Share overview {: #section_share_overview}
 
-![Member counts by role, assigned groups and products, plus the administratively authorised persons with their rights](../assets/course_settings_share_overview_v1_en.png){ class="shadow lightbox" title="Share overview in the Share tab · 2026.10.09" }
+Once you have set up the sharing, you check at the end of the tab "Share" who has access to the course and where it is used. The share overview shows this in up to four blocks.
 
-In the "Members" block, you will find the number of course members, broken down by owners, coaches, and participants. With "Open members management", you switch directly to the member management of the course.
+![Product implementations lists the element and the implementation that use the course, each with its reference, plus members, group and the right of each administrative role](../assets/course_settings_share_overview_v3_en.png){ class="shadow lightbox" title="Share overview in the Share tab · 2026.12.22" }
 
-The "Administrative access" block shows per role how many persons can also access this course due to this role, and with which right, for example "full access" for learning resource managers and administrators.
+In the "Members" block, you will find the number of course members, for a standalone course broken down by owners, coaches, and participants. For the other usages, the block counts the owners. With "Open members management", you switch directly to the member management of the course.
+
+The "Administrative access" block counts the persons per role. The right that the role gives on the course is shown in brackets, for example "full access" for learning resource managers and administrators.
 
 If the course is assigned to groups, the "Groups" block shows these groups.
 
-If the course is assigned to a product in the Course Planner, the "Product" block shows the uses.
+In the "Product implementations" block, you see where the Course Planner uses the course: in which implementations and in which elements. Elements are the parts of an implementation, for example a semester or a module. The reference is shown in small print after each title: the short code that the implementation or the element has in the Course Planner.
+
+The block appears as soon as at least one implementation or one element uses the course. If your course is a template, that is, the model for the courses of individual implementations, you find the block in the courses that OpenOlat has created from the template.
+
+Conversely, you see in the Course Planner which courses an implementation uses, see [Implementations: Content](../../area_modules/Course_Planner_Implementations/Content.md):<br>
+`Course Planner > Implementations > "your implementation" > Tab "Content"`<br>
+The courses of an element are listed in the tab "Content" of this element. In the implementation, you reach the element with the "Go to…" button at the top right. Which roles can open the Course Planner is described under [Who can use the Course Planner?](../../area_modules/Course_Planner/index.md#users)
 
 [To the top of the page ^](#tab_share)
 
@@ -228,7 +236,9 @@ If the course is assigned to a product in the Course Planner, the "Product" bloc
 [Catalog 2.0: Overview >](../../area_modules/catalog2.0/index.md)<br>
 [Catalog 2.0 - Offers >](../../area_modules/catalog2.0_angebote.md)<br>
 [Course Planner: Implementations >](../../area_modules/Course_Planner_Implementations/index.md)<br>
-[Course Settings - Tab Share: Configure LTI access to a course >](../LTI_Share_courses.md)
+[Course Settings - Tab Share: Configure LTI access to a course >](../LTI_Share_courses.md)<br>
+[Implementations: Content >](../../area_modules/Course_Planner_Implementations/Content.md)<br>
+[Course Planner: Overview >](../../area_modules/Course_Planner/index.md)
 
 **Further reading**<br>
 [Access configuration >](../Access_configuration.md)<br>

@@ -35,7 +35,7 @@ Der Tab Freigabe sieht nicht bei jedem Kurs gleich aus. Ausschlaggebend ist der 
 
 Bei einem Kurs im Course Planner bleibt im Abschnitt Freigabe deshalb nur die Administrative Freigabe stehen. Mitgliedschaft, Buchung und Stornierung regeln Sie in der Durchführung des Course Planner. Auch die Freigabeübersicht fällt kürzer aus: Sie zählt bei den Mitgliedern nur die Besitzer:innen, weil der Kurs selbst keine Betreuer:innen und Teilnehmer:innen verwaltet.
 
-![Bei Verwendung im Course Planner bleibt im Abschnitt Freigabe nur die Administrative Freigabe, und die Freigabeübersicht zählt bei den Mitgliedern allein die Besitzer:innen](../assets/course_settings_share_cpl_v3_de.png){ class="shadow lightbox" title="Tab Freigabe eines Kurses im Course Planner · 2026.10.09" }
+![Bei Verwendung im Course Planner bleibt im Abschnitt Freigabe nur die Administrative Freigabe, und die Freigabeübersicht zählt bei den Mitgliedern allein die Besitzer:innen](../assets/course_settings_share_cpl_v4_de.png){ class="shadow lightbox" title="Tab Freigabe eines Kurses im Course Planner · 2026.12.22" }
 
 !!! info "Wichtig"
 
@@ -198,15 +198,23 @@ Mehr über die Freigabe eines Kurses via LTI finden Sie hier:<br>
 
 ## Freigabeübersicht {: #section_share_overview}
 
-![Mitgliederzahlen nach Rolle, zugeordnete Gruppen und Produkte sowie administrativ Zugriffsberechtigte mit ihren Rechten](../assets/course_settings_share_overview_v2_de.png){ class="shadow lightbox" title="Freigabeübersicht im Tab Freigabe" }
+Haben Sie die Freigabe eingestellt, prüfen Sie am Ende des Tabs "Freigabe", wer auf den Kurs zugreift und wo er verwendet wird. Die Freigabeübersicht zeigt das in bis zu vier Blöcken.
 
-Im Block "Mitglieder" finden Sie die Anzahl der Kursmitglieder, aufgegliedert nach Besitzer:innen, Betreuer:innen und Teilnehmer:innen. Mit "Mitgliederverwaltung öffnen" wechseln Sie direkt in die Mitgliederverwaltung des Kurses.
+![Unter Produktdurchführungen stehen das Element und die Durchführung, die den Kurs verwenden, je mit Kennzeichen; dazu Mitglieder, Gruppe und das Recht jeder administrativen Rolle](../assets/course_settings_share_overview_v3_de.png){ class="shadow lightbox" title="Freigabeübersicht im Tab Freigabe · 2026.12.22" }
 
-Im Block "Administrative Freigabe" steht je Rolle, wie viele Personen aufgrund dieser Rolle ebenfalls auf diesen Kurs zugreifen können und mit welchem Recht, etwa "Vollzugriff" für Lernressourcenverwalter:innen und Administrator:innen.
+Im Block "Mitglieder" finden Sie die Anzahl der Kursmitglieder, bei einem eigenständigen Kurs aufgegliedert nach Besitzer:innen, Betreuer:innen und Teilnehmer:innen. Bei den anderen Verwendungszwecken zählt der Block die Besitzer:innen. Mit "Mitgliederverwaltung öffnen" wechseln Sie direkt in die Mitgliederverwaltung des Kurses.
+
+Der Block "Administrative Freigabe" zählt je Rolle die Personen. In Klammern steht das Recht, das die Rolle auf den Kurs gibt, etwa "Vollzugriff" für Lernressourcenverwalter:innen und Administrator:innen.
 
 Ist der Kurs Gruppen zugeordnet, zeigt der Block "Gruppen" diese Gruppen.
 
-Ist der Kurs im Course Planner einem Produkt zugeordnet, zeigt der Block "Produkt" die Verwendungen.
+Im Block "Produktdurchführungen" sehen Sie, wo der Course Planner den Kurs verwendet: in welchen Durchführungen und in welchen Elementen. Elemente sind die Teile einer Durchführung, etwa ein Semester oder ein Modul. Hinter jedem Titel steht in kleiner Schrift das Kennzeichen: das Kürzel, das die Durchführung oder das Element im Course Planner trägt.
+
+Der Block erscheint, sobald mindestens eine Durchführung oder ein Element den Kurs verwendet. Ist Ihr Kurs ein Template, also die Vorlage für die Kurse einzelner Durchführungen, finden Sie den Block in den Kursen, die OpenOlat aus dem Template erstellt hat.
+
+Umgekehrt sehen Sie im Course Planner, welche Kurse eine Durchführung verwendet, siehe [Durchführungen: Kursinhalt](../../area_modules/Course_Planner_Implementations/Content.de.md):<br>
+`Course Planner > Durchführungen > "Ihre Durchführung" > Tab "Kursinhalt"`<br>
+Die Kurse eines Elements stehen im Tab "Kursinhalt" dieses Elements. Zum Element gelangen Sie in der Durchführung mit dem Button "Gehe zu…" rechts oben. Welche Rollen den Course Planner öffnen, steht unter [Wer kann den Course Planner nutzen?](../../area_modules/Course_Planner/index.de.md#users)
 
 [Zum Seitenanfang ^](#tab_share)
 
@@ -230,7 +238,9 @@ Ist der Kurs im Course Planner einem Produkt zugeordnet, zeigt der Block "Produk
 [Katalog 2.0: Übersicht >](../../area_modules/catalog2.0/index.de.md)<br>
 [Katalog 2.0 - Angebote >](../../area_modules/catalog2.0_angebote.de.md)<br>
 [Course Planner: Durchführungen >](../../area_modules/Course_Planner_Implementations/index.de.md)<br>
-[Kurseinstellungen - Tab Freigabe: LTI-Zugang zu einem Kurs konfigurieren >](../LTI_Share_courses.de.md)
+[Kurseinstellungen - Tab Freigabe: LTI-Zugang zu einem Kurs konfigurieren >](../LTI_Share_courses.de.md)<br>
+[Durchführungen: Kursinhalt >](../../area_modules/Course_Planner_Implementations/Content.de.md)<br>
+[Course Planner: Übersicht >](../../area_modules/Course_Planner/index.de.md)
 
 **Weiterführend**<br>
 [Zugangskonfiguration / Freigabe >](../Access_configuration.de.md)<br>

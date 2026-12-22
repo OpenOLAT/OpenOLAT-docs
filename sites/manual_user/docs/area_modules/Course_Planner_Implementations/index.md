@@ -85,7 +85,7 @@ Tab | What for | Appears
 ---------|----------|----------
 [Overview](Overview.md) | See at a glance what is coming up in the implementation: events, members, content, catalog and to-dos. | always
 [Structure](Structure.md) | Create, edit and move the elements of the implementation in a tree structure. | if the element type allows sub-elements
-<a id="tab_content"></a>[Content](Content.md) | Define which courses or course templates the implementation works with, and create courses from a template. | always
+<a id="tab_content"></a>[Content](Content.md) | Define which courses or course templates the implementation works with, and create courses from a template. | if the element type allows courses or a course is already assigned to the implementation
 [Events](Events.md) | Plan, import and copy the events of the implementation. | if the module "Events and absences" is switched on
 [Members](Members.md) | Add and invite participants and other members, and confirm their membership. | always
 [To-dos](Todos.md) | Create, assign and track tasks for the implementation. | if you may see the to-dos of the element

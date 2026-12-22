@@ -148,23 +148,20 @@ Import and export transfer the details of a product without its [color](#create_
 
 ## Settings in the courses of a product [:octicons-tag-16:{ title="from Release 20.0 (OO-8104)" }](https://track.frentix.com/issue/OO-8104){:target="_blank"} {: #course_settings}
 
-A product normally comprises several courses.
-In the settings of each course, the field "Usage" defines how the course is used. Three usages are available for a course:
+A product normally comprises several courses. In the settings of each course, the field "Usage" defines how the course is used. Three usages are available for a course:
 
 * **Standalone**: independent learning resource with member management
 * **Use in Course Planner**: administered by the Course Planner, without standalone member management
 * **Template**: template for course content, without standalone member management
 
-If a course is managed via the Course Planner, the usage is "Use in Course Planner". The course then has no independent member administration. In this case, the member administration takes place in the member administration of [Implementation](../../manual_how-to/course_planner_courses/course_planner_courses.md#add_members). The "Add course" dialog of an implementation only offers courses with this usage.
+If a course is managed via the Course Planner, the usage is "Use in Course Planner". You then manage the members in the [implementation](../../manual_how-to/course_planner_courses/course_planner_courses.md#add_members). The "Add course" dialog of an implementation only offers courses with this usage.
 
 In the selected course you will find the usage under:<br>
 `Course > Administration > Settings > Tab "Share" > Section "Usage"`
 
-If implementations or elements use the course, the "Share overview" further down in the same tab lists them in the "Product" block.
+![The usage Use in Course Planner shows that you manage the members of this course in the implementation, not in the course](assets/course_planner_products_share_v5_en.png){ class="shadow lightbox" title="Usage section in the Share tab · 2026.12.22" }
 
-![The usage Use in Course Planner shows that you manage the members of this course in the implementation, not in the course](assets/course_planner_products_share_v4_en.png){ class="shadow lightbox" title="Usage section in the Share tab · 2026.12.14" }
-
-The fourth usage "Embedding" (reusable learning resource, without standalone member management) is only available for learning resources other than courses.
+Which implementations and elements use the course, you see further down in the same tab in the [share overview](../learningresources/Course_Settings_Share/index.md#section_share_overview), in the "Product implementations" block.
 
 If a course already has coaches or participants, its usage can no longer be changed to "Use in Course Planner". The reasons that block the change and how you still reach your goal are described here:<br>
 [If the usage cannot be changed >](../../manual_how-to/course_planner_courses/course_planner_courses.md#embedding_locked)

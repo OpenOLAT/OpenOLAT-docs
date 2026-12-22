@@ -152,23 +152,20 @@ Import und Export übertragen die Angaben eines Produkts ohne seine [Farbe](#cre
 
 ## Einstellung in den Kursen des Produkts [:octicons-tag-16:{ title="ab Release 20.0 (OO-8104)" }](https://track.frentix.com/issue/OO-8104){:target="_blank"} {: #course_settings}
 
-Zu einem Produkt gehören im Normalfall mehrere Kurse.
-In den Einstellungen jedes Kurses legt das Feld "Verwendungszweck" fest, wie der Kurs eingesetzt wird. Für einen Kurs stehen drei Verwendungszwecke zur Wahl:
+Zu einem Produkt gehören im Normalfall mehrere Kurse. In den Einstellungen jedes Kurses legt das Feld "Verwendungszweck" fest, wie der Kurs eingesetzt wird. Für einen Kurs stehen drei Verwendungszwecke zur Wahl:
 
 * **Eigenständig**: eigenständige Lernressource mit Mitgliederverwaltung
 * **Verwendung im Course Planner**: verwaltet durch den Course Planner, ohne eigenständige Mitgliederverwaltung
 * **Template**: Template für Kursinhalte, ohne eigenständige Mitgliederverwaltung
 
-Wird ein Kurs über den Course Planner verwaltet, ist der Verwendungszweck "Verwendung im Course Planner". Der Kurs hat dann keine eigenständige Mitgliederverwaltung. Die Mitgliederverwaltung geschieht in diesem Fall in der Mitgliederverwaltung der [Durchführung](../../manual_how-to/course_planner_courses/course_planner_courses.de.md#add_members). Nur Kurse mit diesem Verwendungszweck bietet der Dialog "Kurs hinzufügen" einer Durchführung an.
+Wird ein Kurs über den Course Planner verwaltet, ist der Verwendungszweck "Verwendung im Course Planner". Die Mitglieder verwalten Sie dann in der [Durchführung](../../manual_how-to/course_planner_courses/course_planner_courses.de.md#add_members). Nur Kurse mit diesem Verwendungszweck bietet der Dialog "Kurs hinzufügen" einer Durchführung an.
 
 Sie finden den Verwendungszweck im gewählten Kurs unter:<br>
 `Kurs > Administration > Einstellungen > Tab "Freigabe" > Abschnitt "Verwendung"`
 
-Verwenden Durchführungen oder Elemente den Kurs, führt die "Freigabeübersicht" weiter unten im selben Tab sie im Block "Produkt" auf.
+![Der Verwendungszweck Verwendung im Course Planner zeigt, dass Sie die Mitglieder dieses Kurses in der Durchführung verwalten, nicht im Kurs](assets/course_planner_products_share_v5_de.png){ class="shadow lightbox" title="Abschnitt Verwendung im Tab Freigabe · 2026.12.22" }
 
-![Der Verwendungszweck Verwendung im Course Planner zeigt, dass Sie die Mitglieder dieses Kurses in der Durchführung verwalten, nicht im Kurs](assets/course_planner_products_share_v4_de.png){ class="shadow lightbox" title="Abschnitt Verwendung im Tab Freigabe · 2026.12.14" }
-
-Der vierte Verwendungszweck "Einbindung" (wiederverwendbare Lernressource, ohne eigenständige Mitgliederverwaltung) steht nur anderen Lernressourcen als Kursen zur Verfügung.
+Welche Durchführungen und Elemente den Kurs verwenden, sehen Sie weiter unten im selben Tab in der [Freigabeübersicht](../learningresources/Course_Settings_Share/index.de.md#section_share_overview), im Block "Produktdurchführungen".
 
 Hat ein Kurs schon Betreuer:innen oder Teilnehmer:innen, lässt sich der Verwendungszweck nicht mehr auf "Verwendung im Course Planner" umstellen. Welche Gründe den Wechsel sperren und wie Sie trotzdem zum Ziel kommen, finden Sie hier:<br>
 [Wenn sich der Verwendungszweck nicht ändern lässt >](../../manual_how-to/course_planner_courses/course_planner_courses.de.md#embedding_locked)
