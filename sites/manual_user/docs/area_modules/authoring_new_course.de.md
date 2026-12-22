@@ -20,7 +20,7 @@ Der konkrete Erstellungsprozess ist auf den folgenden Seiten beschrieben:
 [Handbuchartikel](../learningresources/Creating_Course.de.md) | [Ausführliche Anleitung](../../manual_how-to/my_first_course/my_first_course.de.md)
 
 * Kurs aus Template erstellen [:octicons-tag-16:{ title="ab Release 20.2 (OO-8897)" }](https://track.frentix.com/issue/OO-8897){:target="_blank"}<br>
-[Handbuchartikel](../learningresources/Creating_Course.de.md#purpose)
+[Handbuchartikel](../learningresources/Creating_Course.de.md#course_from_template)
 
 * Tests erstellen<br>
 [Handbuchartikel](../learningresources/Test/index.de.md) | [Ausführliche Anleitung](../../manual_how-to/test_creation_procedure/test_creation_procedure.de.md)
@@ -50,7 +50,7 @@ Der konkrete Erstellungsprozess ist auf den folgenden Seiten beschrieben:
 [Handbuchartikel](../learningresources/Glossary/index.de.md)
 
 * Word-, Excel- und PowerPoint-Dateien erstellen<br>
-[Handbuchartikel](../learningresources/index.de.md#further_learningresources)
+[Handbuchartikel](../learningresources/index.de.md#files)
 
 !!! tip "Tipp"
 
@@ -65,7 +65,7 @@ Der konkrete Erstellungsprozess ist auf den folgenden Seiten beschrieben:
 ![Dialog mit den importierbaren Formaten, dem Feld zum Hochladen der Datei und dem Pflichtfeld Administrative Freigabe](assets/authoring_new_course_import_file_v1_de.png){ class="shadow lightbox" title="Dialog Datei importieren · 2026.10.09" }
 
 ### Datei importieren
-Lernressourcen, die ausserhalb von OpenOlat erstellt oder aus einem anderen OpenOlat-System exportiert wurden, können in OpenOlat importiert werden: vorausgesetzt, sie liegen in einem kompatiblen Format vor. Importieren lassen sich aus OpenOlat exportierte Lernressourcen, Videos im Format MP4, die Standardformate IMS Content Packaging, IMS QTI 2.1 Test und SCORM 1.2 sowie beliebige Dateien, etwa PDF-Dateien oder Bilder. Welche Lernressource aus einer solchen Datei entsteht, steht unter [Weitere Lernressourcen](../learningresources/index.de.md#further_learningresources).
+Lernressourcen, die ausserhalb von OpenOlat erstellt oder aus einem anderen OpenOlat-System exportiert wurden, können in OpenOlat importiert werden: vorausgesetzt, sie liegen in einem kompatiblen Format vor. Importieren lassen sich aus OpenOlat exportierte Lernressourcen, Videos im Format MP4, die Standardformate IMS Content Packaging, IMS QTI 2.1 Test und SCORM 1.2 sowie beliebige Dateien, etwa PDF-Dateien oder Bilder. Welche Lernressource aus einer solchen Datei entsteht, steht unter [Alle Lernressourcen im Überblick](../learningresources/index.de.md#further_learningresources).
 
 Im Dialog "Datei importieren" laden Sie die Datei im Feld "Datei" hoch. Ist das Modul Organisationen eingeschaltet, wählen Sie unter "Administrative Freigabe" eine oder mehrere Organisationen, denen die Lernressource zugeordnet wird. Nach dem Hochladen zeigt der Dialog den erkannten Typ und das Feld "Titel der Lernressource" mit dem Titel aus der Datei, den Sie anpassen können.
 

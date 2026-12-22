@@ -20,7 +20,7 @@ The specific creation process is described on the following pages:
 [User manual article](../learningresources/Creating_Course.md) | [Detailed instructions](../../manual_how-to/my_first_course/my_first_course.md)
 
 * Creating a course from a template [:octicons-tag-16:{ title="from Release 20.2 (OO-8897)" }](https://track.frentix.com/issue/OO-8897){:target="_blank"}<br>
-[User manual article](../learningresources/Creating_Course.md#purpose)
+[User manual article](../learningresources/Creating_Course.md#course_from_template)
 
 * Creating tests<br>
 [User manual article](../learningresources/Test/index.md) | [Detailed instructions](../../manual_how-to/test_creation_procedure/test_creation_procedure.md)
@@ -50,7 +50,7 @@ The specific creation process is described on the following pages:
 [User manual article](../learningresources/Glossary/index.md)
 
 * Creating Word, Excel and PowerPoint files<br>
-[User manual article](../learningresources/index.md#further_learningresources)
+[User manual article](../learningresources/index.md#files)
 
 !!! tip "Tip"
 
@@ -65,7 +65,7 @@ The specific creation process is described on the following pages:
 ![Dialog with the formats that can be imported, the field for uploading the file and the mandatory field Administrative access](assets/authoring_new_course_import_file_v1_en.png){ class="shadow lightbox" title="Dialog Import file · 2026.10.09" }
 
 ### Import file
-Learning resources created outside OpenOlat or exported from another OpenOlat system can be imported into OpenOlat, provided they are in a compatible format. You can import learning resources exported from OpenOlat, videos in MP4 format, the standard formats IMS Content Packaging, IMS QTI 2.1 assessment and SCORM 1.2, as well as any files, for example PDF files or images. Which learning resource such a file becomes is described under [Further learning resources](../learningresources/index.md#further_learningresources).
+Learning resources created outside OpenOlat or exported from another OpenOlat system can be imported into OpenOlat, provided they are in a compatible format. You can import learning resources exported from OpenOlat, videos in MP4 format, the standard formats IMS Content Packaging, IMS QTI 2.1 assessment and SCORM 1.2, as well as any files, for example PDF files or images. Which learning resource such a file becomes is described under [All learning resources at a glance](../learningresources/index.md#further_learningresources).
 
 In the "Import file" dialog, you upload the file in the "File" field. If the Organisations module is switched on, you select under "Administrative access" one or more organisations to which the learning resource is assigned. After the upload, the dialog shows the detected type and the field "Title of learning resource" with the title from the file, which you can adjust.
 
