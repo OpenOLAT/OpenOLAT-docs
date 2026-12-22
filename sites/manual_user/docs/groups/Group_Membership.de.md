@@ -64,7 +64,7 @@ Ferner haben Autor:innen die Möglichkeit, auch externe Mitglieder, die aktuell 
 
 ### Eine Person in mehrere Gruppen eintragen {: #add_several_groupmembers}
 
-Gruppenbetreuer:innen können eine Person auch direkt in mehrere Gruppen eintragen, z.B. wenn zu einem Studiengang eine Zuordnung zu mehreren Gruppen notwendig ist. Gehen Sie dafür in den Gruppenbereich und wählen Sie alle Gruppen aus, denen die Person hinzugefügt werden soll. Voraussetzung ist, dass Sie auch Betreuer:in der jeweiligen Gruppen sind. Es erscheinen mehrere Buttons.
+Gruppenbetreuer:innen können eine Person auch direkt in mehrere Gruppen eintragen, z.B. wenn zu einem Studiengang eine Zuordnung zu mehreren Gruppen notwendig ist. Gehen Sie dafür in den Gruppenbereich und wählen Sie alle Gruppen aus, denen die Person hinzugefügt werden soll. Voraussetzung ist, dass Sie auch Betreuer:in dieser Gruppen sind. Es erscheinen mehrere Buttons.
 
 ![Drei ausgewählte Gruppen, darüber die Buttons für die Auswahl, darunter "Konten verwalten"](assets/Mehrere_Gruppen_waehlen.png){ class="shadow lightbox" title="Tab Meine Gruppen im Bereich Gruppen" }
 
@@ -72,7 +72,7 @@ Wählen Sie hier "Konten verwalten". Es öffnet sich ein Popup-Menü, in dem die
 
 ![Buttons "Betreuer:in hinzufügen", "Teilnehmer:in hinzufügen" und "Auf Warteliste setzen" über den Mitgliedern der ausgewählten Gruppen](assets/group_membership_manage_members_v1_de.png){ class="shadow lightbox" title="Dialog Konten verwalten · 2026.12.18" }
 
-Die Gruppenmitgliedschaft muss anschliessend evtl. noch bestätigt werden. Wenn Sie in der Mitgliederverwaltung in einem der Kurse nachsehen, finden Sie ggf. einen entsprechenden Hinweis. Ob eine solche Bestätigung durch die neuen Gruppenmitglieder erforderlich ist, kann durch Systemadministrator:innen vorgegeben werden.
+Fehlt noch die Bestätigung eines neuen Mitglieds, sehen Sie das unter `Gruppe > Administration > Mitglieder`. In der Spalte "Rolle" steht dann zum Beispiel "Gruppenteilnehmer:in (Bestätigung ausstehend)". Ist die Gruppe mit einem Kurs verbunden, steht dieselbe Angabe auch unter `Kurs > Administration > Mitgliederverwaltung`. Ob eine Bestätigung nötig ist, hängt von Ihrer systemweiten Rolle ab, zum Beispiel Autor:in oder Gruppenverwalter:in. Systemadministrator:innen legen das für jede dieser Rollen im [Modul Gruppen](../../manual_admin/administration/Modules_Groups.de.md#accept_membership) fest.
 
 ![Markierte Rolle "Gruppenteilnehmer:in (Bestätigung ausstehend)" bei einem neu hinzugefügten Mitglied](assets/group_membership_confirm_when_several_members_added_v1_de.png){ class="shadow lightbox" title="Tab Mitglieder der Gruppe" }
 

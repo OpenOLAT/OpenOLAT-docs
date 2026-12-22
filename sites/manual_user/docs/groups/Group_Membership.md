@@ -72,9 +72,9 @@ Select "Manage members" here. A pop-up menu opens in which the members of all se
 
 ![Buttons "Add coach", "Add participant" and "Add to waiting list" above the members of the selected groups](assets/group_membership_manage_members_v1_en.png){ class="shadow lightbox" title="Manage members dialog · 2026.12.18" }
 
-The group membership may then still need to be confirmed. If you look in the members management in one of the courses, you may find a corresponding note. Whether such confirmation by the new group members is required can be specified by system administrators.
+If a new member still has to accept the membership, you see this under `Group > Administration > Members`. The column "Role" then shows, for example, "Group member (Acceptance pending)". If the group is linked to a course, the same information also appears under `Course > Administration > Members management`. Whether an acceptance is required depends on your system-wide role, for example author or group manager. System administrators determine this for each of these roles in the [Module Groups](../../manual_admin/administration/Modules_Groups.md#accept_membership).
 
-![Highlighted role "Group member (Acceptance pending)" for a newly added member](assets/group_membership_confirm_when_several_members_added_v1_de.png){ class="shadow lightbox" title="Members tab of the group" }
+![Highlighted role "Group member (Acceptance pending)" for a newly added member](assets/group_membership_confirm_when_several_members_added_v1_en.png){ class="shadow lightbox" title="Members tab of the group · 2026.12.22" }
 
 [To the top of the page ^](#group_membership)
 
