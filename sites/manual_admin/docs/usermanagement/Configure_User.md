@@ -1,6 +1,6 @@
 # Manage user settings {: #user_configuration}
 
-If a person needs help with their account, for example a new password, an additional role or more storage space, open their user settings: there you see in one place what belongs to this account, and you change it. You find the person with the [user search](Search_Users.md). Administrators, user managers, roles managers and principals reach the user settings.
+If a person needs help with their account, for example a new password, an additional role or more storage space, open their user settings: there you see in one place what belongs to this account, and you change it. You find the person with the [user search](Search_Users.md). Administrators, user managers, role managers and principals reach the user settings.
 
 Administrators see all tabs described below, provided the related modules are switched on. The other roles see fewer tabs; which roles reach a tab is stated in the respective section.
 
@@ -32,7 +32,7 @@ If the option "Unique" is activated in the system administration, no two account
 
 If the name, email address or contact details of a person are no longer correct, you correct them in the "User profile" tab without the person having to act. The tab shows the personal data, the personal details, the contact details and, in the "Institution" section, the details of the institution, together with the visiting card and the personal picture of the person. These are the same entries the person maintains under `Personal menu > Profile`, see [Profile](../../manual_user/personal_menu/Profile/index.md). The mandatory entries in the user profile include: Login name, first name, surname and email address. With "Block E-Mail delivery" you prevent OpenOlat from sending mails to this address.
 
-All roles that open the user settings reach the tab. Administrators, user managers and roles managers can change the entries; principals see the profile without editing it.
+All roles that open the user settings reach the tab. Administrators, user managers and role managers can change the entries; principals see the profile without editing it.
 
 If the [customer number](../administration/Modules_Organisations.md#customer_number) is switched on in the Organisations module, the "Institution" section additionally shows the "Customer number" field. Here you enter the number under which your accounting keeps the person. The person themselves does not see the field in their own profile. [:octicons-tag-16:{ title="from Release 21.1 (OO-9736)" }](https://track.frentix.com/issue/OO-9736)
 
@@ -43,7 +43,7 @@ If the [customer number](../administration/Modules_Organisations.md#customer_num
 
 If a person receives OpenOlat in the wrong language or gets no emails at their address, the "System settings" tab shows their own settings, for example the default language and whether emails stay within OpenOlat or also go to the address in the profile. The person maintains them under `Personal menu > Settings`, see [Settings](../../manual_user/personal_menu/Settings.md).
 
-Administrators, user managers and roles managers reach the tab. For invited accounts OpenOlat shows the tab to all roles that open the user settings.
+Administrators, user managers and role managers reach the tab. For invited accounts OpenOlat shows the tab to all roles that open the user settings.
 
 If the account carries an expiry date, the tab shows it under "Account expiration". A number of remaining days is not given here; the periods are listed in the "Account" tab. For inactive accounts OpenOlat hides the entry. [:octicons-tag-16:{ title="from Release 21.1 (OO-8382)" }](https://track.frentix.com/issue/OO-8382)
 
@@ -54,7 +54,7 @@ If the account carries an expiry date, the tab shows it under "Account expiratio
 
 The "Account" tab shows the state of an account and the point it has reached in the automatic user lifecycle. Here you judge whether and when OpenOlat deactivates or deletes an account automatically, and here you set it to inactive manually.
 
-Administrators, user managers, roles managers and principals reach the tab; principals do not see the "Status" field. Which fields it shows depends on the role of the edited account and on the toggles of the automatic user lifecycle, see [Automatic User Lifecycle](../administration/Life_cycles_-_Administration/Account_Lifecycle.md).
+Administrators, user managers, role managers and principals reach the tab; principals do not see the "Status" field. Which fields it shows depends on the role of the edited account and on the toggles of the automatic user lifecycle, see [Automatic User Lifecycle](../administration/Life_cycles_-_Administration/Account_Lifecycle.md).
 
 #### User type {: #account_type }
 
@@ -78,7 +78,7 @@ Date on which a deactivated account was released again. The field only appears a
 
 #### Status {: #account_status }
 
-The status controls whether the person can log in. Available are "Active", "Active and not deletable", "Pending", "Inactive" and "Login denied". For accounts with the role administrator, system administrator or roles manager the status cannot be changed.
+The status controls whether the person can log in. Available are "Active", "Active and not deletable", "Pending", "Inactive" and "Login denied". For accounts with the role administrator, system administrator or role manager the status cannot be changed.
 
 #### Account expiration {: #account_expiration }
 
@@ -135,7 +135,7 @@ All roles that open the user settings reach the tab. For invited accounts and gu
 
 If a person cannot log in because they lack login credentials or have forgotten their password, you help them in the "Password" tab: you send them an invitation link, set the login credentials yourself or reset an existing password.
 
-Administrators, user managers and roles managers reach the "Password" tab. User managers do not see the tab for accounts that are themselves administrator or roles manager.
+Administrators, user managers and role managers reach the "Password" tab. User managers do not see the tab for accounts that are themselves administrator or role manager.
 
 At the top, the tab shows the security level of the account, for an account without local authentication for example "Security: No local authentication available". If the option "Use security levels / Passkey" is switched on in the system administration under `Administration > Login > Password and authentication`, the line "Minimum requirement" below it names the level that applies at least to the role of the person.
 
@@ -145,7 +145,7 @@ If the user does not yet have local authentication, the "Local OpenOlat Authenti
 
 If an invitation link has already been sent, a message shows its validity period. With the button "Deactivate invitation link" you invalidate the link at any time. After expiry or deactivation the link leads nowhere; you can then send a new invitation link.
 
-If the person already has a password, the "Local OpenOlat Authentication" section shows the actions "Reset password" and "Send password link". With "Reset password" you set a new password directly, "Send password link" sends the person a link with which they reset it themselves. These two actions are available only to administrators and user managers. Roles managers send the invitation link, deactivate it and create login credentials; only for [invited accounts](#account_type) do they also reset an existing password or send a password link.
+If the person already has a password, the "Local OpenOlat Authentication" section shows the actions "Reset password" and "Send password link". With "Reset password" you set a new password directly, "Send password link" sends the person a link with which they reset it themselves. These two actions are available only to administrators and user managers. Role managers send the invitation link, deactivate it and create login credentials; only for [invited accounts](#account_type) do they also reset an existing password or send a password link.
 
 System administrators define how long an invitation link remains valid in the system administration in the section "Validity period of the login data":<br>
 `Administration > Login > Self-registration`, tab "Configuration", see [Self-registration](../administration/Login_Self-Registration.md#tab_configuration).<br>
@@ -209,7 +209,7 @@ Only administrators reach the tab.
 
 The "Groups" tab shows all groups in which the person is a participant or coach. Here you add the person to further groups or remove them from a group.
 
-Administrators, user managers, roles managers and principals reach the tab. Administrators, user managers and roles managers can add and remove the person.
+Administrators, user managers, role managers and principals reach the tab. Administrators, user managers and role managers can add and remove the person.
 
 [To the top of the page ^](#user_configuration)
 
@@ -218,7 +218,7 @@ Administrators, user managers, roles managers and principals reach the tab. Admi
 
 The "Learning resources" tab shows all courses and learning resources of the person. From here you open a learning resource, remove the person from a learning resource or add them as owner, coach or participant to further courses.
 
-Administrators, user managers, roles managers and principals reach the tab. Administrators, user managers and roles managers can add and remove the person.
+Administrators, user managers, role managers and principals reach the tab. Administrators, user managers and role managers can add and remove the person.
 
 The list carries single learning resources with the course and group roles of the person. Implementations of the Course Planner are listed in the "Educational products" tab.
 
@@ -237,7 +237,7 @@ If "First visit" and "Last visit" are empty, the person has never opened the lea
 
 The "Projects" tab lists all projects in which the person is a member.
 
-Administrators, user managers, roles managers and principals reach the tab.
+Administrators, user managers, role managers and principals reach the tab.
 
 [To the top of the page ^](#user_configuration)
 
@@ -246,7 +246,7 @@ Administrators, user managers, roles managers and principals reach the tab.
 
 The "Portfolio" tab shows all portfolio binders to which the person is invited. Their own binders are not in this list.
 
-Administrators, user managers, roles managers and principals reach the tab.
+Administrators, user managers, role managers and principals reach the tab.
 
 [To the top of the page ^](#user_configuration)
 
@@ -255,7 +255,7 @@ Administrators, user managers, roles managers and principals reach the tab.
 
 The "Bookings" tab shows the booking orders and pre-orders of the person.
 
-Administrators, roles managers and principals reach the tab.
+Administrators, role managers and principals reach the tab.
 
 [To the top of the page ^](#user_configuration)
 
@@ -264,7 +264,7 @@ Administrators, roles managers and principals reach the tab.
 
 The "Credit points" tab shows the credit points the person has acquired.
 
-OpenOlat only shows the tab when credit points are switched on in the system administration under `Administration > e-Assessment > Credit points`. Administrators, user managers, roles managers and principals reach it.
+OpenOlat only shows the tab when credit points are switched on in the system administration under `Administration > e-Assessment > Credit points`. Administrators, user managers, role managers and principals reach it.
 
 [To the top of the page ^](#user_configuration)
 
@@ -273,7 +273,7 @@ OpenOlat only shows the tab when credit points are switched on in the system adm
 
 The "Evidence of achievements" tab shows the evidence of achievements, score and progress of the person from their courses. The table lists "Progress", "Score" and "Passed" per course; if the grading module is active, the "Rating" column with the achieved grade is added. Use the gear "Displayed columns" to show further columns, among them the "Reference" column, which is hidden by default. [:octicons-tag-16:{ title="from Release 21.0 (OO-9581)" }](https://track.frentix.com/issue/OO-9581)
 
-The tab is available to administrators, principals, user managers and roles managers.
+The tab is available to administrators, principals, user managers and role managers.
 
 ### Delete evidence of achievement {: #delete_evidence }
 
@@ -281,7 +281,7 @@ Via the actions menu (three dots) of a row, a single evidence of achievement can
 
 ![Warning that the evidence of achievement is created again for persons who are still enrolled, with the buttons Delete and Cancel](assets/user_management_evidence_delete_v1_en.png){ class="shadow lightbox" title="Dialog Delete evidence of achievement" }
 
-You delete an evidence of achievement only here in the user management; the person concerned cannot delete their own evidence of achievement. The action "Delete evidence of achievement" is available only to administrators and roles managers. Principals and user managers see the tab without this action. [:octicons-tag-16:{ title="from Release 21.0.3 (OO-9733)" }](https://track.frentix.com/issue/OO-9733)
+You delete an evidence of achievement only here in the user management; the person concerned cannot delete their own evidence of achievement. The action "Delete evidence of achievement" is available only to administrators and role managers. Principals and user managers see the tab without this action. [:octicons-tag-16:{ title="from Release 21.0.3 (OO-9733)" }](https://track.frentix.com/issue/OO-9733)
 
 [To the top of the page ^](#user_configuration)
 
@@ -290,7 +290,7 @@ You delete an evidence of achievement only here in the user management; the pers
 
 This tab brings together all of the person's certificates, both those acquired in courses and those uploaded manually. For each certificate the table lists "Awarded by", "Origin", "Issued on", "Valid until", "Recertification", "Revoked on", "#Issued" and "Status"; with the predefined filters "All", "Valid" and "Expired" you narrow down the list. Above the table on the right you switch between tile and table view. With "Upload certificate" you record externally acquired certificates so that the profile reflects the entire transcript of records.
 
-Administrators, user managers, roles managers and principals reach the tab.
+Administrators, user managers, role managers and principals reach the tab.
 
 ![Certificate list with origin, date of issue and status, above it the button Upload certificate](assets/user_management_certificates_v2_en.png){ class="shadow lightbox" title="Certificates tab of an account · 2026.10.31" }
 
@@ -301,7 +301,7 @@ Administrators, user managers, roles managers and principals reach the tab.
 
 The "Badges" tab shows all badges the person has earned.
 
-Administrators, user managers, roles managers and principals reach the tab.
+Administrators, user managers, role managers and principals reach the tab.
 
 [To the top of the page ^](#user_configuration)
 
@@ -310,7 +310,7 @@ Administrators, user managers, roles managers and principals reach the tab.
 
 If a person needs more time for a test because of a restriction, you record the extra time in the "Compensation for disadvantages" tab. The dialog "Add disadvantage compensation" requires "Approved by", "Approval date", "Extra time (minutes)" and the course. The field "Course element" narrows the compensation down to a single test of the course.
 
-Administrators, user managers, roles managers and principals reach the tab. Administrators and roles managers can record and change a compensation for disadvantages.
+Administrators, user managers, role managers and principals reach the tab. Administrators and role managers can record and change a compensation for disadvantages.
 
 ![The four mandatory fields Approved by, Approval date, Extra time (minutes) and Course with an asterisk, below them the optional field Course element](assets/user_management_disadvantage_compensation_v1_en.png){ class="shadow lightbox" title="Dialog Add disadvantage compensation in the Compensation for disadvantages tab · 2026.11.18" }
 
@@ -321,7 +321,7 @@ Administrators, user managers, roles managers and principals reach the tab. Admi
 
 If a person receives too many or the wrong notifications, the "Subscriptions" tab shows all their subscriptions. Here you deactivate or delete single subscriptions.
 
-Administrators, user managers and roles managers reach the tab.
+Administrators, user managers and role managers reach the tab.
 
 [To the top of the page ^](#user_configuration)
 
@@ -331,14 +331,14 @@ Administrators, user managers and roles managers reach the tab.
 If a superior, a parent or a person responsible for training is to receive rights towards another person, you define this relation between the two accounts in the "Relations" tab. The prerequisite is that roles for person to person are defined in the system administration. These roles grant the linked people the rights that are set there. You find the roles under:<br>
 `Administration > Modules > Role user to user`, see [Role user to user](../administration/Modules_Role_User_To_User.md#role_user_to_user). An overview of the roles is given in [User roles](index.md).
 
-OpenOlat only shows the tab when roles for person to person are switched on. Administrators, user managers, roles managers and principals reach it; administrators, user managers and roles managers can define relations.
+OpenOlat only shows the tab when roles for person to person are switched on. Administrators, user managers, role managers and principals reach it; administrators, user managers and role managers can define relations.
 
 [To the top of the page ^](#user_configuration)
 
 
 ### Quota {: #quota}
 
-If a person needs more storage space than the system-wide default value provides, for example because as an author they include many videos in their courses, you increase their quota here without changing the value for everyone else. Administrators, user managers and roles managers can access the tab.
+If a person needs more storage space than the system-wide default value provides, for example because as an author they include many videos in their courses, you increase their quota here without changing the value for everyone else. Administrators, user managers and role managers can access the tab.
 
 The tab shows a table with two rows, "Personal files" and "Media Center". Each row shows "Number of files", "Size", "Quota", "Upload limit" and, under "Currently used", a bar for the occupied share of the quota. [:octicons-tag-16:{ title="from Release 18.1 (OO-7024)" }](https://track.frentix.com/issue/OO-7024)
 
@@ -353,7 +353,7 @@ Which default value applies depends on the role. Authors, learning resource mana
 
 The "Events" tab shows the events and absences of the person, for example to trace their attendance in a course.
 
-OpenOlat only shows the tab when the "Events and absences" module is switched on, in the system administration under `Administration > Modules > Events and absences`. Administrators, user managers, roles managers and principals reach it.
+OpenOlat only shows the tab when the "Events and absences" module is switched on, in the system administration under `Administration > Modules > Events and absences`. Administrators, user managers, role managers and principals reach it.
 
 [To the top of the page ^](#user_configuration)
 
@@ -364,7 +364,7 @@ If a person is to see the subjects in the question bank that they teach or manag
 
 The tab offers a button of its own for each competence type, for example Add "Have". With it you select the taxonomy level. The column "Type" of the list shows the competence type of each competence.
 
-OpenOlat only shows the tab when the "Taxonomy" module is switched on, in the system administration under `Administration > Modules > Taxonomy`. Administrators, user managers, roles managers and principals reach it; administrators, user managers and roles managers can assign competences.
+OpenOlat only shows the tab when the "Taxonomy" module is switched on, in the system administration under `Administration > Modules > Taxonomy`. Administrators, user managers, role managers and principals reach it; administrators, user managers and role managers can assign competences.
 
 System administrators assign the same competence to several people in one step, in the system administration on the taxonomy level:<br>
 `Administration > Modules > Taxonomy > "Title of the taxonomy" > Tab "Levels" > "Title of the taxonomy level" > Tab "Competences"`<br>
@@ -377,7 +377,7 @@ They assign the competence type "Manage" on the same taxonomy level in the "Mana
 
 If you want to know in which implementations of the Course Planner a person takes part and in which role, open the "Educational products" tab. An implementation is the concrete run of a product from the Course Planner, with a period, members and courses; it is structured in elements, for example terms or modules. The tab shows the implementations of the person, regardless of the role they hold in them and whether they hold this role in the implementation itself or in an element below it, for example in a module [:octicons-tag-16:{ title="from Release 21.0 (OO-9374)" }](https://track.frentix.com/issue/OO-9374){:target="_blank"}. An implementation appears here as soon as it has left the status "Preparation".
 
-Administrators, user managers, roles managers and principals reach the tab, provided the "Course Planner" module is switched on. System administrators find the switch in the system administration under:<br>
+Administrators, user managers, role managers and principals reach the tab, provided the "Course Planner" module is switched on. System administrators find the switch in the system administration under:<br>
 `Administration > Modules > Course Planner`, see [Module Course Planner](../administration/Modules_Course_Planner.md#activation).
 
 The list carries implementations, not single courses. A course appears here as part of the implementation it belongs to, and in the "Learning resources" tab additionally as a single learning resource. The two tabs answer different questions: "Educational products" shows which implementations the person passes through, "Learning resources" shows which courses they are registered in. The "Educational products" tab is purely an overview; you assign the roles in an implementation in the Course Planner.
@@ -402,7 +402,7 @@ What the individual tabs and the other columns show, for example the column "Cal
 
 The "Grading assignments" tab shows which grading assignments are assigned to the person as corrector.
 
-OpenOlat only shows the tab when the [correction workflow](../administration/e-Assessment_Test.md#tab_correction-workflow) is switched on, in the system administration under `Administration > e-Assessment > Test`, tab "Correction workflow", and not for [invited accounts](#account_type) and guest accounts. Administrators, user managers, roles managers and principals reach it.
+OpenOlat only shows the tab when the [correction workflow](../administration/e-Assessment_Test.md#tab_correction-workflow) is switched on, in the system administration under `Administration > e-Assessment > Test`, tab "Correction workflow", and not for [invited accounts](#account_type) and guest accounts. Administrators, user managers, role managers and principals reach it.
 
 [To the top of the page ^](#user_configuration)
 
