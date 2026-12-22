@@ -1,15 +1,17 @@
 # Modul Kursbausteine {: #course_elements}
 
-Für die Kursbausteine "Aufgabe", "Gruppenaufgabe", "Teilnehmer:innen Ordner", "Test" und "Umfrage" legen Sie hier fest, mit welchen Werten sie starten, wenn Autor:innen sie neu in einen Kurs einfügen. So müssen Autor:innen die Einstellungen, die in Ihrer Organisation üblich sind, nicht in jedem Kursbaustein selbst setzen. Bestehende Kursbausteine behalten ihre Werte.
-
-Die Liste in der System-Administration unter `Administration > Module > Kursbausteine` zeigt die Kursbausteine mit ihrer Funktionsgruppe. Die Spalte "Aktiviert" zeigt nur an, ob ein Kursbaustein eingeschaltet ist. Hat ein Kursbaustein einstellbare Vorgaben, öffnet die Spalte "Info" seine Handbuchseite, und in der Spalte "Einstellungen" steht der Link "Bearbeiten". In jeder Vorgabe stellt "Alle Werte auf Standard zurücksetzen" die Standardwerte wieder her.
-
 ## Steckbrief
 
 Name | Kursbausteine
 ---------|----------
 Verfügbar seit | Release 18.2 (OO-7031)
 Steuert | Startwerte neuer Kursbausteine "Aufgabe", "Gruppenaufgabe", "Teilnehmer:innen Ordner", "Test" und "Umfrage", etwa im Tab "Workflow" beim [Einrichten einer Aufgabe](../../manual_user/learningresources/Course_Element_Task/Task_Setup.de.md#workflow)
+
+## Wozu dient das Modul "Kursbausteine"? {: #purpose}
+
+Für die Kursbausteine "Aufgabe", "Gruppenaufgabe", "Teilnehmer:innen Ordner", "Test" und "Umfrage" legen Sie hier fest, mit welchen Werten sie starten, wenn Autor:innen sie neu in einen Kurs einfügen. So beginnen Autor:innen mit den Einstellungen, die in Ihrer Organisation üblich sind. Bestehende Kursbausteine behalten ihre Werte.
+
+Die Liste in der System-Administration unter `Administration > Module > Kursbausteine` zeigt die Kursbausteine mit ihrer Funktionsgruppe. Die Spalte "Aktiviert" zeigt nur an, ob ein Kursbaustein eingeschaltet ist. Hat ein Kursbaustein einstellbare Vorgaben, öffnet die Spalte "Info" seine Handbuchseite, und in der Spalte "Einstellungen" steht der Link "Bearbeiten". In jeder Vorgabe stellt "Alle Werte auf Standard zurücksetzen" die Standardwerte wieder her.
 
 ## Kursbausteine "Aufgabe" und "Gruppenaufgabe" {: #course_element_task}
 

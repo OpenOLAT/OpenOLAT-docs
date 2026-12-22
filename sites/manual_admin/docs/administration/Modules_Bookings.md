@@ -1,14 +1,16 @@
 # Module Bookings {: #booking_orders}
 
-If you want to know what was booked in the whole instance, you see the booking orders of all learning resources, groups and implementations in one place. System administrators find the list in the system administration under:<br>
-`Administration > Modules > Bookings`
-
 ## Profile
 
 Name | Bookings
 ---------|----------
 Available since | Release 8.0 (2012)
 Controls | Nothing, the page only shows the booking orders from the [offer types](../../manual_user/learningresources/Offer_Types.md) of all learning resources, groups and implementations
+
+## What is the "Bookings" module for? {: #purpose}
+
+If you want to know what was booked in the whole instance, you see the booking orders of all learning resources, groups and implementations in one place. System administrators find the list in the system administration under:<br>
+`Administration > Modules > Bookings`
 
 ## List of booking orders {: #order_list}
 

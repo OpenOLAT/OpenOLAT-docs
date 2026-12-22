@@ -1,12 +1,5 @@
 # Module Organisations {: #organisations}
 
-!!! info "frentix customers"
-    For frentix customers, their customer advisor at frentix takes care of the activation.
-
-The "Organisations" module is switched on after a new installation. System administrators find it with all tabs of this page in the system administration under `Administration > Modules > Organisations`. If your OpenOlat is not operated by frentix, they switch it on or off there themselves with the switch "Enable organisations".
-
-When the module is switched on, additional settings for the system-wide configuration are available.
-
 ## Profile
 
 Name | Organisations
@@ -16,9 +9,19 @@ Default setting | enabled
 Controls | Organisations and the roles that are limited to one organisation: [Organisation roles](../../manual_user/basic_concepts/Roles/index.md#org)
 Specialty / Note | On instances operated by frentix, the default setting may differ.
 
+## What is the "Organisations" module for? {: #purpose}
+
+With the "Organisations" module, you map the company structure in organisations. Roles, rights and the visibility of courses and content can then depend on the organisation an account belongs to.
+
+System administrators find the module with all tabs of this page in the system administration and switch it on or off there with "Enable organisations":<br>
+`Administration > Modules > Organisations`
+
+!!! info "frentix customers"
+    For frentix customers, their customer advisor at frentix takes care of the activation.
+
 ## Tab Configuration {: #tab_configuration}
 
-With the "Organisations" module, you map the company structure in organisations. Roles, rights and the visibility of courses and content can then depend on the organisation an account belongs to. In the "Configuration" tab in the system administration, you switch on the module and the additional functions your organisation needs:<br>
+In the "Configuration" tab in the system administration, you switch on the module and the additional functions your organisation needs:<br>
 `Administration > Modules > Organisations > Tab "Configuration"`
 
 The tab contains

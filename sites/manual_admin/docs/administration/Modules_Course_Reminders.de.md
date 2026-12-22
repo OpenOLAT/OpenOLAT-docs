@@ -1,8 +1,5 @@
 # Modul Kurserinnerungen {: #reminders}
 
-Im Modul Kurserinnerungen legen Systemadministrator:innen fest, ob und wann OpenOlat die in den Kursen erstellten Erinnerungen automatisch verschickt. Neben den Erinnerungen in Kursen braucht auch die [Rezertifizierung](../../manual_user/learningresources/Course_Settings_Assessment_Certificate.de.md) diesen Versand. Sie finden die Einstellungen in der System-Administration unter:<br>
-`Administration > Module > Kurserinnerungen`
-
 ## Steckbrief
 
 Name | Kurserinnerungen
@@ -11,6 +8,11 @@ Verfügbar seit | Release 10.3 (OO-1494)
 Voreinstellung | eingeschaltet
 Steuert | Den automatischen Versand der [Erinnerungen](../../manual_user/learningresources/Course_Reminders.de.md) aus Kursen und der Erinnerungen zur Rezertifizierung
 Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
+
+## Wozu dient das Modul "Kurserinnerungen"? {: #purpose}
+
+Im Modul Kurserinnerungen legen Systemadministrator:innen fest, ob und wann OpenOlat die in den Kursen erstellten Erinnerungen automatisch verschickt. Neben den Erinnerungen in Kursen braucht auch die [Rezertifizierung](../../manual_user/learningresources/Course_Settings_Assessment_Certificate.de.md) diesen Versand. Sie finden die Einstellungen in der System-Administration unter:<br>
+`Administration > Module > Kurserinnerungen`
 
 ## Versand einstellen {: #sending}
 

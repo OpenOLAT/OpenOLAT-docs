@@ -1,10 +1,5 @@
 # Modul Zeitabschnitte {: #zeitabschnitte}
 
-Planen Sie Kurse in Semestern, Schuljahren oder Quartalen, legen Sie diese Zeiträume einmal zentral als Zeitabschnitte an. Autor:innen wählen dann einen Zeitabschnitt als Durchführungszeitraum ihres Kurses, statt Beginn und Ende einzeln einzutragen, und die Kurslisten lassen sich nach dem Zeitabschnitt sortieren.
-
-Systemadministrator:innen schalten das Modul "Zeitabschnitte" ein und legen dort die Zeitabschnitte an. Sie finden es in der System-Administration unter:<br>
-`Administration > Module > Zeitabschnitte`
-
 ## Steckbrief
 
 Name | Zeitabschnitte
@@ -13,6 +8,13 @@ Verfügbar seit | Release 9.0 (OO-623)
 Voreinstellung | ausgeschaltet
 Steuert | Den Zeitabschnitt als Durchführungszeitraum eines Kurses, siehe [Kurseinstellungen - Tab Durchführung](../../manual_user/learningresources/Course_Settings_Execution.de.md#execution_period); die Auswahl "Zeitabschnitt" als Zeitraum der Reports im Coaching und im Course Planner, siehe [Coaching - Reports](../../manual_user/area_modules/Coaching_Reports/index.de.md#parameters) und [Course Planner: Reports](../../manual_user/area_modules/Course_Planner_Reports/index.de.md#parameters) [:octicons-tag-16:{ title="ab Release 21.2 (OO-10064)" }](https://track.frentix.com/issue/OO-10064){:target="_blank"}
 Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
+
+## Wozu dient das Modul "Zeitabschnitte"? {: #purpose}
+
+Planen Sie Kurse in Semestern, Schuljahren oder Quartalen, legen Sie diese Zeiträume einmal zentral als Zeitabschnitte an. Autor:innen wählen dann einen Zeitabschnitt als Durchführungszeitraum ihres Kurses, statt Beginn und Ende einzeln einzutragen, und die Kurslisten lassen sich nach dem Zeitabschnitt sortieren.
+
+Systemadministrator:innen schalten das Modul "Zeitabschnitte" ein und legen dort die Zeitabschnitte an. Sie finden es in der System-Administration unter:<br>
+`Administration > Module > Zeitabschnitte`
 
 ## Zeitabschnitte helfen beim Filtern und Sortieren [:octicons-tag-16:{ title="ab Release 20.3 (OO-9218)" }](https://track.frentix.com/issue/OO-9218){:target="_blank"}
 

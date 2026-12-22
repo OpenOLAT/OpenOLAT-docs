@@ -1,8 +1,5 @@
 # Modul To-do {: #To-Do}
 
-Im Modul To-do legen Systemadministrator:innen fest, ob das persönliche Werkzeug "To-dos" zur Verfügung steht und wer To-dos erstellen, zuweisen und delegieren darf. Sie finden das Modul in der System-Administration unter:<br>
-`Administration > Module > To-do`
-
 ## Steckbrief
 
 Name | To-do
@@ -11,6 +8,11 @@ Verfügbar seit | Release 18.1.1 (OO-7331)
 Voreinstellung | eingeschaltet
 Steuert | Das persönliche Werkzeug "To-dos" im persönlichen Menü: [Persönliche Werkzeuge: To-dos](../../manual_user/personal_menu/To-Dos.de.md)
 Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
+
+## Wozu dient das Modul "To-do"? {: #purpose}
+
+Im Modul To-do legen Systemadministrator:innen fest, ob das persönliche Werkzeug "To-dos" zur Verfügung steht und wer To-dos erstellen, zuweisen und delegieren darf. Sie finden das Modul in der System-Administration unter:<br>
+`Administration > Module > To-do`
 
 ## Aktivierung des Moduls {: #activation}
 

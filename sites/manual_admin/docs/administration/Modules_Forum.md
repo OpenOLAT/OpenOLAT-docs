@@ -1,5 +1,14 @@
 # Module Forum {: #forum}
 
+## Profile
+
+Name | Forum
+---------|----------
+Available since | Release 10.4 (2015)
+Controls | Writing with a pseudonym in forums and its default setting, for example in the [course element "Forum"](../../manual_user/learningresources/Course_Element_Forum.md)
+
+## What is the "Forum" module for? {: #purpose}
+
 Here system administrators define whether people may post in forums using an alias and how forums start in this respect. You find the settings in the system administration under:<br>
 `Administration > Modules > Forum`
 
@@ -11,13 +20,6 @@ In the section "Forum configuration", "Allow posts using an alias" permits posti
 By default, both defaults are set to "Alias disabled". A changed default is only valid for newly created forums; existing forums keep their setting. The user manual describes the two options in the forum: [Forums with alias](../../manual_user/learningresources/Course_Element_Forum.md#pseudonym)
 
 In the section "Manage forum aliases", you create an alias protected by a password with "Create password protected alias".
-
-## Profile
-
-Name | Forum
----------|----------
-Available since | Release 10.4 (2015)
-Controls | Writing with a pseudonym in forums and its default setting, for example in the [course element "Forum"](../../manual_user/learningresources/Course_Element_Forum.md)
 
 ## Further information {: #further_information}
 

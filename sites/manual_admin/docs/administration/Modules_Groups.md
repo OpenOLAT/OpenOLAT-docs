@@ -1,5 +1,14 @@
 # Module Groups {: #groups}
 
+## Profile
+
+Name | Groups
+---------|----------
+Available since | Release 8.2 (OO-291)
+Controls | Who may [create groups](../../manual_user/groups/Create_Groups.md), who links groups and courses, the data privacy when members are added and leaving a group
+
+## What is the "Groups" module for? {: #purpose}
+
 In the Groups module, system administrators define system-wide who is allowed to create groups, which rights group managers and learning resource managers receive in the group context, and which data privacy settings apply when members are added to groups and courses.
 
 !!! note "Navigation"
@@ -7,15 +16,7 @@ In the Groups module, system administrators define system-wide who is allowed to
     `Administration > Modules > Groups`
 
 !!! tip "Data privacy"
-    Note that this menu also sets data-protection-related settings (mandatory notifications) that also apply to courses. See [data privacy](#data_privacy)
-
-
-## Profile
-
-Name | Groups
----------|----------
-Available since | Release 8.2 (OO-291)
-Controls | Who may [create groups](../../manual_user/groups/Create_Groups.md), who links groups and courses, the data privacy when members are added and leaving a group
+    Here you also define whether adding someone to a group or a course always triggers an e-mail, see [section Data privacy](#data_privacy).
 
 ## Create groups {: #create_groups}
 

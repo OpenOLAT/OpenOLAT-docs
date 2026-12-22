@@ -1,13 +1,5 @@
 # Modul Instant-Messaging {: #instant_messaging}
 
-Mit dem Instant-Messaging schalten Sie die Funktionen "Chat" und
-"Kurznachrichten" frei und legen fest, wer wen kontaktieren kann. Die
-System-Administration erreichen Systemadministrator:innen. Wie Rollen
-vergeben werden, beschreibt
-[Rollen zuweisen](../usermanagement/Assign_roles.de.md). Die Einstellungen
-finden Sie in der System-Administration unter:<br>
-`Administration > Module > Instant-Messaging`
-
 ## Steckbrief
 
 Name | Instant-Messaging
@@ -16,6 +8,16 @@ Verfügbar seit | Release 8.4 (OO-448)
 Voreinstellung | eingeschaltet
 Steuert | Den [Chat](../../manual_user/basic_concepts/Chat.de.md) und die Kurznachrichten zwischen Benutzer:innen
 Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
+
+## Wozu dient das Modul "Instant-Messaging"? {: #purpose}
+
+Mit dem Instant-Messaging schalten Sie die Funktionen "Chat" und
+"Kurznachrichten" frei und legen fest, wer wen kontaktieren kann. Die
+System-Administration erreichen Systemadministrator:innen. Wie Rollen
+vergeben werden, beschreibt
+[Rollen zuweisen](../usermanagement/Assign_roles.de.md). Die Einstellungen
+finden Sie in der System-Administration unter:<br>
+`Administration > Module > Instant-Messaging`
 
 ## Instant-Messaging-Modul {: #im_module }
 

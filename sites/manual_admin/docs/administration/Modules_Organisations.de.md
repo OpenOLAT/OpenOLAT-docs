@@ -1,12 +1,5 @@
 # Modul Organisationen {: #organisations}
 
-!!! info "frentix-Kund:innen"
-    Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Aktivierung.
-
-Das Modul "Organisationen" ist nach einer Neuinstallation eingeschaltet. Systemadministrator:innen finden es mit allen Tabs dieser Seite in der System-Administration unter `Administration > Module > Organisationen`. Läuft Ihr OpenOlat nicht bei frentix, schalten sie es dort mit dem Schalter "Organisationen einschalten" selbst ein oder aus.
-
-Ist das Modul eingeschaltet, stehen zusätzliche Einstellungen für die systemweite Konfiguration zur Verfügung.
-
 ## Steckbrief
 
 Name | Organisationen
@@ -16,9 +9,19 @@ Voreinstellung | eingeschaltet
 Steuert | Organisationen und die Rollen, die auf eine Organisation begrenzt sind: [Organisationsrollen](../../manual_user/basic_concepts/Roles/index.de.md#org)
 Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
+## Wozu dient das Modul "Organisationen"? {: #purpose}
+
+Mit dem Modul "Organisationen" bilden Sie die Unternehmensstruktur in Organisationen ab. Rollen, Rechte und die Sichtbarkeit von Kursen und Inhalten können danach davon abhängen, zu welcher Organisation ein Konto gehört.
+
+Systemadministrator:innen finden das Modul mit allen Tabs dieser Seite in der System-Administration und schalten es dort mit "Organisationen einschalten" ein oder aus:<br>
+`Administration > Module > Organisationen`
+
+!!! info "frentix-Kund:innen"
+    Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Aktivierung.
+
 ## Tab Konfiguration {: #tab_configuration}
 
-Mit dem Modul "Organisationen" bilden Sie die Unternehmensstruktur in Organisationen ab. Rollen, Rechte und die Sichtbarkeit von Kursen und Inhalten können danach davon abhängen, zu welcher Organisation ein Konto gehört. Im Tab "Konfiguration" schalten Sie in der System-Administration das Modul und die Zusatzfunktionen ein, die Ihre Organisation braucht:<br>
+Im Tab "Konfiguration" schalten Sie in der System-Administration das Modul und die Zusatzfunktionen ein, die Ihre Organisation braucht:<br>
 `Administration > Module > Organisationen > Tab "Konfiguration"`
 
 Der Tab enthält

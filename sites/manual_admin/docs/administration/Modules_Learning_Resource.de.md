@@ -1,10 +1,5 @@
 # Modul Lernressource {: #learning_resource}
 
-Im Modul Lernressource legen Systemadministrator:innen systemweite Einstellungen und Vorgaben für Kurse und andere Lernressourcen fest. Sie finden das Modul in der System-Administration unter:<br>
-`Administration > Module > Lernressource`
-
-![Kontrollkästchen für Kommentar, Bewertung und Mitgliedschaft beantragen, Standardeinstellung zum Austreten und Rollenpriorität](assets/modules_learning_resource_tab_settings_v2_de.png){ class="shadow lightbox" title="Seite Lernressource im Menü Module" }
-
 ## Steckbrief
 
 Name | Lernressource
@@ -13,10 +8,16 @@ Verfügbar seit | Release 10.0 (2014)
 Steuert | Funktionen, die Kurse und andere Lernressourcen gemeinsam haben, etwa Kommentar, Bewertung und Mitgliedschaft beantragen: [Lernressourcen: Allgemeines](../../manual_user/learningresources/General_Information/index.de.md)
 Spezialität / Hinweis | In älteren Releases heisst der Menüpunkt "Repository". [:octicons-tag-16:{ title="ab Release 20.3 (OO-9185)" }](https://track.frentix.com/issue/OO-9185){:target="_blank"}
 
+## Wozu dient das Modul "Lernressource"? {: #purpose}
+
+Im Modul Lernressource legen Systemadministrator:innen systemweite Einstellungen und Vorgaben für Kurse und andere Lernressourcen fest, etwa für Kommentar, Bewertung und das Beantragen der Mitgliedschaft. Sie finden das Modul in der System-Administration unter:<br>
+`Administration > Module > Lernressource`
+
+![Kontrollkästchen für Kommentar, Bewertung und Mitgliedschaft beantragen, Standardeinstellung zum Austreten und Rollenpriorität](assets/modules_learning_resource_tab_settings_v2_de.png){ class="shadow lightbox" title="Seite Lernressource im Menü Module" }
+
 [Zum Seitenanfang ^](#learning_resource)
 
 ---
-
 
 ## Tab Einstellungen {: #tab_settings}
 

@@ -1,15 +1,16 @@
 # Module Course {: #course}
 
-
-In the Module Course, you as a system administrator define which course options are available system-wide and with which presets new courses start. You find it in the system administration under:<br>
-`Administration > Modules > Course`
-
 ## Profile
 
 Name | Course
 ---------|----------
 Available since | Release 11.4.2 (2017)
 Controls | Course options and presets of new courses, for example the [tab "Terms of use"](../../manual_user/learningresources/Course_Settings_Disclaimer.md) in the course settings, as well as the [color categories](#color_categories) for courses and course elements
+
+## What is the "Course" module for? {: #purpose}
+
+In the Module Course, you as a system administrator define which course options are available system-wide and with which presets new courses start. You find it in the system administration under:<br>
+`Administration > Modules > Course`
 
 ## Tab Settings {: #settings}
 

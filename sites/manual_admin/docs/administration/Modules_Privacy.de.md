@@ -1,14 +1,16 @@
 # Modul Datenschutz {: #data_privacy}
 
-Persönliche Angaben einer Person sollen nur die Rollen sehen, die sie für ihre Arbeit brauchen. Hier legen Sie fest, welche Systemrollen solche Angaben sehen und ob der Kursbaustein "Externe Seite" Kontodaten weitergibt. Systemadministrator:innen finden die Einstellungen in der System-Administration unter:<br>
-`Administration > Module > Datenschutz`
-
 ## Steckbrief
 
 Name | Datenschutz
 ---------|----------
 Verfügbar seit | Release 9.0 (2013)
 Steuert | Welche Systemrollen die administrativen Benutzer:innen-Properties und den letzten Besuch sehen, dazu die Weitergabe von Kontodaten durch den [Kursbaustein "Externe Seite"](../../manual_user/learningresources/Course_Element_External_Page.de.md)
+
+## Wozu dient das Modul "Datenschutz"? {: #purpose}
+
+Persönliche Angaben einer Person sollen nur die Rollen sehen, die sie für ihre Arbeit brauchen. Hier legen Sie fest, welche Systemrollen solche Angaben sehen und ob der Kursbaustein "Externe Seite" Kontodaten weitergibt. Systemadministrator:innen finden die Einstellungen in der System-Administration unter:<br>
+`Administration > Module > Datenschutz`
 
 ## Einstellungen {: #settings}
 

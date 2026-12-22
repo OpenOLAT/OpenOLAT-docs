@@ -1,8 +1,5 @@
 # Modul Räume {: #module_rooms}
 
-
-Mit dem Modul "Räume" verwalten Sie physische Räume in Gebäuden zentral in OpenOlat und buchen sie für Termine im Course Planner. Standort, Kapazität und Belegung eines Raums sind so an einer Stelle gepflegt und stehen für die Terminplanung zur Verfügung.
-
 ## Steckbrief
 
 Name | Räume
@@ -11,6 +8,10 @@ Verfügbar seit | Release 21.0 (OO-9460)
 Voreinstellung | ausgeschaltet
 Steuert | Gebäude, Räume und Raumbuchungen an Terminen im Course Planner: [Course Planner: Räume](../../manual_user/area_modules/Course_Planner_Rooms.de.md)
 Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
+
+## Wozu dient das Modul "Räume"? {: #purpose}
+
+Mit dem Modul "Räume" verwalten Sie physische Räume in Gebäuden zentral in OpenOlat und buchen sie für Termine im Course Planner. Standort, Kapazität und Belegung eines Raums sind so an einer Stelle gepflegt und stehen für die Terminplanung zur Verfügung.
 
 ## Modul aktivieren {: #activation}
 

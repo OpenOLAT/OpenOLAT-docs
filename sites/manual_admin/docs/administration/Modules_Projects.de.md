@@ -1,12 +1,5 @@
 # Modul Projekte {: #module_projects}
 
-In der System-Administration unter `Administration > Module > Projekte` können Systemadministrator:innen
-
-* das Modul "Projekte" einschalten
-* im Abschnitt "Berechtigungen" festlegen, wer Projekte und Projektvorlagen erstellen darf
-
-![Schalter Modul "Projekte" eingeschaltet, Berechtigungen mit Alle oder Rollenspezifisch und den Rollen Administrator:in, Projektverwalter:in und Autor:in, darunter die Rollen und Berechtigungen](assets/projects_admin_v1_de.png){ class="shadow lightbox" title="Modul Projekte in der System-Administration" }
-
 ## Steckbrief
 
 Name | Projekte
@@ -15,6 +8,13 @@ Verfügbar seit | Release 18.0 (OO-6845)
 Voreinstellung | eingeschaltet
 Steuert | Den Bereich "Projekte" in der Hauptnavigation: [Projekte: Überblick](../../manual_user/area_modules/Project_Overview/index.de.md)
 Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
+
+## Wozu dient das Modul "Projekte"? {: #purpose}
+
+Im Bereich "Projekte" dokumentieren Benutzer:innen ihre Projekte, etwa mit Terminen, Dateien und To-dos. Mit diesem Modul schalten Systemadministrator:innen den Bereich ein und legen im Abschnitt "Berechtigungen" fest, wer Projekte und Projektvorlagen erstellen darf. Sie finden es in der System-Administration unter:<br>
+`Administration > Module > Projekte`
+
+![Schalter Modul "Projekte" eingeschaltet, Berechtigungen mit Alle oder Rollenspezifisch und den Rollen Administrator:in, Projektverwalter:in und Autor:in, darunter die Rollen und Berechtigungen](assets/projects_admin_v1_de.png){ class="shadow lightbox" title="Modul Projekte in der System-Administration" }
 
 ## Einstellungen (Aktivierung des Moduls) {: #settings}
 

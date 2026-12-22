@@ -1,12 +1,5 @@
 # Modul SEO / OAI-PMH-Metadaten {: #oai_pmh}
 
-Mit diesem Modul finden Interessierte Ihre veröffentlichten Lernressourcen auch ausserhalb von OpenOlat: OpenOlat gibt deren Metadaten an Portale, Kataloge und Suchmaschinen weiter. Portale und Kataloge holen die Metadaten über eine Schnittstelle nach dem Standard "Open Archives Initiative - Protocol for Metadata Harvesting" (OAI-PMH) ab, Suchmaschinen meldet OpenOlat die Lernressourcen aktiv. Weitergehende Informationen zum Standard finden Sie auf der [Open Archives Webseite](https://www.openarchives.org).
-
-![Alle Einstellungen des Moduls auf einer Seite: OAI-PMH Schnittstelle mit API Endpunkt, Identifier Format und Set Typen, Lizenz als Einschränkung, Suchmaschinenoptimierung mit Name der Organisation](assets/modules_oai_v2_de.png){ class="shadow lightbox" title="Seite SEO / OAI-PMH Metadaten in der System-Administration · 2026.11.25" }
-
-Sie finden das Modul in der System-Administration unter:<br>
-`Administration > Module > SEO / OAI-PMH-Metadaten`
-
 ## Steckbrief
 
 Name | SEO / OAI-PMH-Metadaten
@@ -15,6 +8,15 @@ Verfügbar seit | Release 17.2 (OO-6579)
 Voreinstellung | ausgeschaltet
 Steuert | Die Weitergabe der Metadaten veröffentlichter Lernressourcen an Portale, Kataloge und Suchmaschinen: [Wie kann ich meine Kurse durch Suchmaschinen finden lassen?](../../manual_how-to/oai_pmh/oai_pmh.de.md)
 Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
+
+## Wozu dient das Modul "SEO / OAI-PMH-Metadaten"? {: #purpose}
+
+Mit diesem Modul finden Interessierte Ihre veröffentlichten Lernressourcen auch ausserhalb von OpenOlat: OpenOlat gibt deren Metadaten an Portale, Kataloge und Suchmaschinen weiter. Portale und Kataloge holen die Metadaten über eine Schnittstelle nach dem Standard "Open Archives Initiative - Protocol for Metadata Harvesting" (OAI-PMH) ab, Suchmaschinen meldet OpenOlat die Lernressourcen aktiv. Weitergehende Informationen zum Standard finden Sie auf der [Open Archives Webseite](https://www.openarchives.org).
+
+Sie finden das Modul in der System-Administration unter:<br>
+`Administration > Module > SEO / OAI-PMH-Metadaten`
+
+![Alle Einstellungen des Moduls auf einer Seite: OAI-PMH Schnittstelle mit API Endpunkt, Identifier Format und Set Typen, Lizenz als Einschränkung, Suchmaschinenoptimierung mit Name der Organisation](assets/modules_oai_v2_de.png){ class="shadow lightbox" title="Seite SEO / OAI-PMH-Metadaten in der System-Administration · 2026.11.25" }
 
 ## Metadataprefix [:octicons-tag-16:{ title="ab Release 17.2 (OO-6582)" }](https://track.frentix.com/issue/OO-6582) {: #metadataprefix}
 
@@ -120,7 +122,7 @@ Die Einschränkungen gelten nur für die Schnittstelle. Die Meldung an Suchmasch
 
 Damit Suchmaschinen Ihre veröffentlichten Lernressourcen finden, meldet OpenOlat sie ihnen aktiv. Gemeldet werden dieselben Lernressourcen wie beim [API Endpunkt](#endpoint), und zwar mit der Adresse ihrer Infoseite. Dafür gibt es zwei Verfahren: sitemap.xml, das vor allem Google nutzt, und [indexNow](https://www.indexnow.org/index) von Bing und anderen. Ist "Suchmaschine veröffentlichen" eingeschaltet, meldet OpenOlat die Lernressourcen einmal pro Woche. Mit dem Button "Jetzt ausführen" melden Sie sie sofort.
 
-![Markiertes Feld Name der Organisation unter dem eingeschalteten Schalter Suchmaschine veröffentlichen](assets/modules_oai_search_engine_optimization_v2_de.png){ class="shadow lightbox" title="Abschnitt Suchmaschinenoptimierung im Modul SEO / OAI-PMH Metadaten · 2026.11.25" }
+![Markiertes Feld Name der Organisation unter dem eingeschalteten Schalter Suchmaschine veröffentlichen](assets/modules_oai_search_engine_optimization_v2_de.png){ class="shadow lightbox" title="Abschnitt Suchmaschinenoptimierung im Modul SEO / OAI-PMH-Metadaten · 2026.11.25" }
 
 Den Schalter "Suchmaschine veröffentlichen" zeigt OpenOlat, sobald die "OAI-PMH-Schnittstelle" eingeschaltet ist. Ist "Suchmaschine veröffentlichen" eingeschaltet, erscheint das Feld "Name der Organisation". [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9306)" }](https://track.frentix.com/issue/OO-9306){:target="_blank"}
 

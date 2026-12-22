@@ -1,15 +1,17 @@
 # e-Assessment Administration: Übersicht {: #e-assessments}
 
-![Neun Einträge im Menü e-Assessment der System-Administration, von Coaching bis ePortfolio](../assets/admin_e-assessment_overview_v2_de.png){ class="shadow lightbox aside-left-lg" }
-
-Systemadministrator:innen richten im Menü e-Assessment der System-Administration die Werkzeuge rund um Bewertung und Prüfungen für die ganze Instanz ein. Sie finden das Menü in der System-Administration unter:<br>
-`Administration > e-Assessment`
-
 ## Steckbrief
 
 Name | e-Assessment
 ---------|----------
 Verfügbar seit | Release 12.2 (2017)
+
+## Wozu dient das Menü "e-Assessment"? {: #purpose}
+
+![Neun Einträge im Menü e-Assessment der System-Administration, von Coaching bis ePortfolio](../assets/admin_e-assessment_overview_v2_de.png){ class="shadow lightbox aside-left-lg" }
+
+Systemadministrator:innen richten im Menü e-Assessment der System-Administration die Werkzeuge rund um Bewertung und Prüfungen für die ganze Instanz ein. Sie finden das Menü in der System-Administration unter:<br>
+`Administration > e-Assessment`
 
 ---
 

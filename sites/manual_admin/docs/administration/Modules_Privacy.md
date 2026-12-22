@@ -1,14 +1,16 @@
 # Module Privacy {: #data_privacy}
 
-Personal details of a person should only be visible to the roles that need them for their work. Here you define which system roles see such details and whether the course element "External page" passes on account data. System administrators find the settings in the system administration under:<br>
-`Administration > Modules > Privacy`
-
 ## Profile
 
 Name | Privacy
 ---------|----------
 Available since | Release 9.0 (2013)
 Controls | Which system roles see the administrative user properties and the last visit, plus the sharing of account data by the [course element "External page"](../../manual_user/learningresources/Course_Element_External_Page.md)
+
+## What is the "Privacy" module for? {: #purpose}
+
+Personal details of a person should only be visible to the roles that need them for their work. Here you define which system roles see such details and whether the course element "External page" passes on account data. System administrators find the settings in the system administration under:<br>
+`Administration > Modules > Privacy`
 
 ## Settings {: #settings}
 

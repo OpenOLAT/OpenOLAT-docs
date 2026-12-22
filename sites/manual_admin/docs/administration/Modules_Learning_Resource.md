@@ -1,10 +1,5 @@
 # Module Learning resource {: #learning_resource}
 
-In the module Learning resource, system administrators define system-wide settings and defaults for courses and other learning resources. You find the module in the system administration under:<br>
-`Administration > Modules > Learning resource`
-
-![Checkboxes for Comment, Rating and Request membership, plus the default setting for leaving and the role priority](assets/modules_learning_resource_tab_settings_v2_en.png){ class="shadow lightbox" title="Learning resource page in the Modules menu" }
-
 ## Profile
 
 Name | Learning resource
@@ -13,10 +8,16 @@ Available since | Release 10.0 (2014)
 Controls | Functions that courses and other learning resources have in common, for example comment, rating and request membership: [Learning resources: General information](../../manual_user/learningresources/General_Information/index.md)
 Specialty / Note | In older releases, the menu item is called "Repository". [:octicons-tag-16:{ title="from Release 20.3 (OO-9185)" }](https://track.frentix.com/issue/OO-9185){:target="_blank"}
 
+## What is the "Learning resource" module for? {: #purpose}
+
+In the module Learning resource, system administrators define system-wide settings and defaults for courses and other learning resources, for example for comment, rating and requesting membership. You find the module in the system administration under:<br>
+`Administration > Modules > Learning resource`
+
+![Checkboxes for Comment, Rating and Request membership, plus the default setting for leaving and the role priority](assets/modules_learning_resource_tab_settings_v2_en.png){ class="shadow lightbox" title="Learning resource page in the Modules menu" }
+
 [To the top of the page ^](#learning_resource)
 
 ---
-
 
 ## Settings tab {: #tab_settings}
 

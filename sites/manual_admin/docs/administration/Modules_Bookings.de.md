@@ -1,14 +1,16 @@
 # Modul Buchungen {: #booking_orders}
 
-Wollen Sie wissen, was in der ganzen Instanz gebucht wurde, sehen Sie die Buchungsaufträge aller Lernressourcen, Gruppen und Durchführungen an einer Stelle. Systemadministrator:innen finden die Liste in der System-Administration unter:<br>
-`Administration > Module > Buchungen`
-
 ## Steckbrief
 
 Name | Buchungen
 ---------|----------
 Verfügbar seit | Release 8.0 (2012)
 Steuert | Nichts, die Seite zeigt nur die Buchungsaufträge aus den [Angebotsarten](../../manual_user/learningresources/Offer_Types.de.md) aller Lernressourcen, Gruppen und Durchführungen
+
+## Wozu dient das Modul "Buchungen"? {: #purpose}
+
+Wollen Sie wissen, was in der ganzen Instanz gebucht wurde, sehen Sie die Buchungsaufträge aller Lernressourcen, Gruppen und Durchführungen an einer Stelle. Systemadministrator:innen finden die Liste in der System-Administration unter:<br>
+`Administration > Module > Buchungen`
 
 ## Liste der Buchungsaufträge {: #order_list}
 

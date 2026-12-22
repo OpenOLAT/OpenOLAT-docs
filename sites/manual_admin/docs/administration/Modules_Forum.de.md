@@ -1,5 +1,14 @@
 # Modul Forum {: #forum}
 
+## Steckbrief
+
+Name | Forum
+---------|----------
+Verfügbar seit | Release 10.4 (2015)
+Steuert | Das Schreiben mit einem Pseudonym in Foren und dessen Standardeinstellung, etwa im [Kursbaustein "Forum"](../../manual_user/learningresources/Course_Element_Forum.de.md)
+
+## Wozu dient das Modul "Forum"? {: #purpose}
+
 Hier legen Systemadministrator:innen fest, ob Personen in Foren mit einem Pseudonym schreiben dürfen und wie Foren dabei starten. Sie finden die Einstellungen in der System-Administration unter:<br>
 `Administration > Module > Forum`
 
@@ -11,13 +20,6 @@ Im Abschnitt "Konfiguration Forum" erlaubt "Schreiben mit einem Pseudonym gestat
 Standardmässig stehen beide Vorgaben auf "Pseudonym deaktiviert". Eine geänderte Vorgabe gilt nur für neu erstellte Foren; bestehende Foren behalten ihre Einstellung. Die beiden Optionen im Forum beschreibt das Benutzerhandbuch: [Foren mit Pseudonym](../../manual_user/learningresources/Course_Element_Forum.de.md#pseudonym)
 
 Im Abschnitt "Pseudonym verwalten" legen Sie mit "Neues geschütztes Pseudonym erstellen" ein Pseudonym an, das durch ein Passwort geschützt ist.
-
-## Steckbrief
-
-Name | Forum
----------|----------
-Verfügbar seit | Release 10.4 (2015)
-Steuert | Das Schreiben mit einem Pseudonym in Foren und dessen Standardeinstellung, etwa im [Kursbaustein "Forum"](../../manual_user/learningresources/Course_Element_Forum.de.md)
 
 ## Weiterführende Informationen {: #further_information}
 

@@ -1,5 +1,14 @@
 # Modul Taxonomie {: #module_taxonomy}
 
+## Steckbrief
+
+Name | Taxonomie
+---------|----------
+Verfügbar seit | Release 12.2 (OO-3047)
+Steuert | Die Taxonomien, die Katalog, Fragenpool, Dokumentenpool, ePortfolio, Course Planner und Media Center verwenden, siehe [Taxonomie](../../manual_user/basic_concepts/Taxonomy_Concept.de.md)
+
+## Wozu dient das Modul "Taxonomie"? {: #purpose}
+
 Im Modul Taxonomie bauen Sie die Taxonomien auf, mit denen Katalog, Fragenpool, Dokumentenpool, ePortfolio, Course Planner und Media Center ihre Inhalte ordnen. Das Modul öffnen Systemadministrator:innen in der System-Administration unter:<br>
 `Administration > Module > Taxonomie`
 
@@ -18,24 +27,17 @@ Im Modul Taxonomie bauen Sie die Taxonomien auf, mit denen Katalog, Fragenpool, 
 
     Wie die Bereiche ihre Taxonomie wählen und worin sie sich unterscheiden, erklärt die Seite [Taxonomie](../../manual_user/basic_concepts/Taxonomy_Concept.de.md) im Benutzerhandbuch.
 
-![Übersichtsseite Taxonomie mit den Taxonomien Question pool und ABC, je mit Anzahl Einträge und Aktivierungsstatus je Bereich: auf einen Blick, welcher Bereich welche Taxonomie verwendet](assets/modules_taxonomy_entry_v2_de.png){ class="shadow lightbox" title="Seite Taxonomie im Menü Module · 2026.12.07" }
-
 Auf der Übersichtsseite legen Sie mit "Neue Taxonomie erstellen" eine neue Taxonomie an.
 
-Sie können mehrere Taxonomien erstellen und für verschiedene Zwecke aktivieren. Die Übersicht zeigt je Taxonomie, für welche Bereiche sie aktiviert ist: Lernressourcen / Katalog, Fragenpool, Dokumentenpool, ePortfolio, Course Planner und Media Center. [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9185)" }](https://track.frentix.com/issue/OO-9185){:target="_blank"}
+Sie können mehrere Taxonomien erstellen und für verschiedene Zwecke aktivieren. Die Übersicht zeigt je Taxonomie, für welche Bereiche sie aktiviert ist. [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9185)" }](https://track.frentix.com/issue/OO-9185){:target="_blank"}
+
+![Übersichtsseite Taxonomie mit den Taxonomien Question pool und ABC, je mit Anzahl Einträge und Aktivierungsstatus je Bereich: auf einen Blick, welcher Bereich welche Taxonomie verwendet](assets/modules_taxonomy_entry_v2_de.png){ class="shadow lightbox" title="Seite Taxonomie im Menü Module · 2026.12.07" }
 
 Eine Taxonomie bildet zum Beispiel eine Fächer-, Handlungsfeld- oder Kompetenzstruktur ab. Zusätzlich ordnen Sie Benutzer:innen Kompetenzen zu. Im Fragenpool und im Dokumentenpool bestimmen die Kompetenzen, auf welche Taxonomieebenen eine Person zugreift, siehe [Taxonomie: Kompetenzen](../../manual_user/basic_concepts/Taxonomy_Concept.de.md#competences).
 
-Ein Beispiel ist die Taxonomie «Fächer» von der Seite [Taxonomie](../../manual_user/basic_concepts/Taxonomy_Concept.de.md#what_is_a_taxonomy), hier im Tab "Ebenen" mit eingeblendeter Spalte "Ebenentyp":
+Ein Beispiel ist die Taxonomie «Fächer» von der Seite [Taxonomie](../../manual_user/basic_concepts/Taxonomy_Concept.de.md#what_is_a_taxonomy), hier im Tab "Ebenen" mit eingeblendeter Spalte "Ebenentyp" (siehe [Ebenentypen](#level_types)):
 
 ![Taxonomie Fächer im Tab Ebenen, Sprachen und MINT vom Ebenentyp HANDLUNGSFELD, die Fächer darunter vom Ebenentyp FACH: wie eine Fächerstruktur in OpenOlat aussieht](assets/modules_taxonomy_structure_example_v1_de.png){ class="shadow lightbox" title="Tab Ebenen der Taxonomie Fächer · 2026.12.07" }
-
-## Steckbrief
-
-Name | Taxonomie
----------|----------
-Verfügbar seit | Release 12.2 (OO-3047)
-Steuert | Die Taxonomien, die Katalog, Fragenpool, Dokumentenpool, ePortfolio, Course Planner und Media Center verwenden, siehe [Taxonomie](../../manual_user/basic_concepts/Taxonomy_Concept.de.md)
 
 ## Metadaten {: #metadata}
 

@@ -1,12 +1,5 @@
 # Module Projects {: #module_projects}
 
-In the system administration under `Administration > Modules > Projects`, system administrators can
-
-* switch on the "Projects" module
-* define in the section "Rights" who may create projects and project templates
-
-![Switch Module "Projects" turned on, rights with All or Role based and the roles administrator, project manager and author, below it the roles and rights](assets/projects_admin_v1_de.png){ class="shadow lightbox" title="Projects module in the system administration" }
-
 ## Profile
 
 Name | Projects
@@ -15,6 +8,13 @@ Available since | Release 18.0 (OO-6845)
 Default setting | enabled
 Controls | The "Projects" site in the main navigation: [Projects: Overview](../../manual_user/area_modules/Project_Overview/index.md)
 Specialty / Note | On instances operated by frentix, the default setting may differ.
+
+## What is the "Projects" module for? {: #purpose}
+
+In the "Projects" site, users document their projects, for example with appointments, files and to-dos. With this module, system administrators switch on the site and define in the section "Rights" who may create projects and project templates. You find it in the system administration under:<br>
+`Administration > Modules > Projects`
+
+![Switch Module "Projects" turned on, rights with All or Role based and the roles administrator, project manager and author, below it the roles and rights](assets/projects_admin_v1_de.png){ class="shadow lightbox" title="Projects module in the system administration" }
 
 ## Settings (activation of the module) {: #settings}
 

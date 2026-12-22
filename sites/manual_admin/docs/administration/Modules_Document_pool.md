@@ -1,5 +1,19 @@
 # Module Document pool {: #module_document_pool}
 
+## Profile
+
+Name | Document pool
+---------|----------
+Available since | Release 12.2 (OO-3055)
+Default setting | enabled
+Controls | The [site](../../manual_user/area_modules/index.md) "Document pool" in the main navigation, with its folders from a taxonomy
+Specialty / Note | For users to see the document pool, after the installation you select a taxonomy in the [tab "Document pool"](#tab_document_pool) and switch on the site "Document pool" under `Administration > Customizing > Sites`. On instances operated by frentix, the default setting may differ.
+
+## What is the "Document pool" module for? {: #purpose}
+
+With the "Document pool" module you provide documents centrally, organised by taxonomy levels, and define who reads them and who uploads documents. System administrators configure the document pool in the system administration under:<br>
+`Administration > Modules > Document pool`
+
 !!! info "What is the document pool?"
 
     The document pool is a library of documents whose folder structure is given by a
@@ -7,13 +21,15 @@
     folders and who uploads documents. A competence links a person to a taxonomy
     level: the person has it (Have), aims for it (Target), teaches it (Teach) or
     manages it (Manage). For example, you can map the storage of learning material
-    through the Teach competence ("Teacher competence").
+    through the Teach competence. The tab "Access permissions" calls it "Teacher
+    competence".
 
-    The Document pool site is visible to administrators and principals (role with read
-    access to the objects of their organisation). It is also visible to everyone with a
-    competence on a taxonomy level, provided that in the "Access permissions" tab the
-    access for their competence is switched on for the level type of this level. This can
-    include learners.
+    The Document pool site is visible to:
+
+    * administrators and principals (role with read access to the objects of their
+      organisation)
+    * people whose competence allows the access, including learners. You define which
+      competences these are in the [tab "Access permissions"](#tab_permissions).
 
     The documents are available in the Document pool site and, when
     [WebDAV](WebDAV.md) is switched on, also via WebDAV. They cannot be added into a
@@ -24,21 +40,9 @@
     with a taxonomy use their taxonomy is explained on the page
     [Taxonomy](../../manual_user/basic_concepts/Taxonomy_Concept.md) in the user manual.
 
-System administrators configure the document pool in the system administration under:<br>
-`Administration > Modules > Document pool`
-
-The document pool appears as a separate [site](../../manual_user/area_modules/index.md) in the main navigation as soon as it is switched on and the site is activated under `Administration > Customizing > Sites` (see [Tab Document pool](#tab_document_pool)).
+The document pool appears as a separate [site](../../manual_user/area_modules/index.md) in the main navigation, depending on the space in the menu "More", as soon as it is switched on and the site is activated under `Administration > Customizing > Sites` (see [Tab Document pool](#tab_document_pool)).
 
 ![Site Document pool with the taxonomy on the left and the folders of the selected taxonomy level on the right, here the folders Grammar and Texts: how people find the documents ordered by subject](assets/modules_document_pool_site_v1_en.png){ class="shadow lightbox" title="Site Document pool in the main navigation · 2026.12.07" }
-
-## Profile
-
-Name | Document pool
----------|----------
-Available since | Release 12.2 (OO-3055)
-Default setting | enabled
-Controls | The [site](../../manual_user/area_modules/index.md) "Document pool" in the main navigation, with its folders from a taxonomy
-Specialty / Note | The module is enabled, but the site "Document pool" under `Administration > Customizing > Sites` is disabled in the default setting, and the mandatory field "Taxonomy" is empty. On instances operated by frentix, the default setting may differ.
 
 ## Tab Document pool {: #tab_document_pool}
 

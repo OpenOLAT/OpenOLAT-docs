@@ -1,15 +1,18 @@
 # LTI 1.3 Integrations {: #LTI_integrations}
 
-With LTI (Learning Tools Interoperability) you connect OpenOlat to other learning platforms: authors integrate external tools into courses, and courses or groups from OpenOlat can be offered in another LMS. For this, system administrators switch on the module "LTI 1.3" (switched off after a new installation) in the system administration, register the other systems and determine who may share courses and groups. The older version "LTI 1.0 / 1.1" is available in the course element "LTI page" even without this module.
-
-You find the page "LTI" in the system administration under:<br>
-`Administration > External tools > LTI`
-
 ## Profile
 
 Name | LTI
 ---------|----------
 Available since | Release 15.5 (OO-5205)
+Default setting | module "LTI 1.3" disabled
+
+## What is the "LTI" menu item for? {: #purpose}
+
+With LTI (Learning Tools Interoperability) you connect OpenOlat to other learning platforms: authors integrate external tools into courses, and courses or groups from OpenOlat can be offered in another LMS. For this, system administrators switch on the module "LTI 1.3" in the system administration. They then register the other systems and determine who may share courses and groups. The older version "LTI 1.0 / 1.1" is available in the course element "LTI page" even without this module.
+
+You find the page "LTI" in the system administration under:<br>
+`Administration > External tools > LTI`
 
 ---
 

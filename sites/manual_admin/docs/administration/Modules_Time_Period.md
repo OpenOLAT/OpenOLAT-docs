@@ -1,10 +1,5 @@
 # Module Time periods {: #zeitabschnitte}
 
-If you plan courses in semesters, school years or quarters, set up these periods once, centrally, as time periods. Authors then choose a time period as the execution period of their course instead of entering the begin and end one by one, and the course lists can be sorted by the time period.
-
-System administrators switch on the "Time periods" module and set up the time periods there. You find it in the system administration under:<br>
-`Administration > Modules > Time periods`
-
 ## Profile
 
 Name | Time periods
@@ -13,6 +8,13 @@ Available since | Release 9.0 (OO-623)
 Default setting | disabled
 Controls | The time period as the execution period of a course, see [Course Settings - Tab Execution](../../manual_user/learningresources/Course_Settings_Execution.md#execution_period); the option "Time period" as the date range of the reports in Coaching and in the Course Planner, see [Coaching - Reports](../../manual_user/area_modules/Coaching_Reports/index.md#parameters) and [Course Planner: Reports](../../manual_user/area_modules/Course_Planner_Reports/index.md#parameters) [:octicons-tag-16:{ title="from Release 21.2 (OO-10064)" }](https://track.frentix.com/issue/OO-10064){:target="_blank"}
 Specialty / Note | On instances operated by frentix, the default setting may differ.
+
+## What is the "Time periods" module for? {: #purpose}
+
+If you plan courses in semesters, school years or quarters, set up these periods once, centrally, as time periods. Authors then choose a time period as the execution period of their course instead of entering the begin and end one by one, and the course lists can be sorted by the time period.
+
+System administrators switch on the "Time periods" module and set up the time periods there. You find it in the system administration under:<br>
+`Administration > Modules > Time periods`
 
 ## Time periods help with filtering and sorting [:octicons-tag-16:{ title="from Release 20.3 (OO-9218)" }](https://track.frentix.com/issue/OO-9218){:target="_blank"}
 

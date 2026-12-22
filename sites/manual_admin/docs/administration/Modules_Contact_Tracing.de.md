@@ -1,8 +1,5 @@
 # Modul Kontaktverfolgung {: #contact_tracing}
 
-Mit diesem Modul unterstützt OpenOlat die Kontaktverfolgung an den physischen Orten einer Institution. Das Modul "Kontaktverfolgung" öffnen Systemadministrator:innen in der System-Administration unter:<br>
-`Administration > Module > Kontaktverfolgung`
-
 ## Steckbrief
 
 Name | Kontaktverfolgung
@@ -11,6 +8,11 @@ Verfügbar seit | Release 15.3 (OO-4971)
 Voreinstellung | ausgeschaltet
 Steuert | Die Registrierung von Personen an Standorten per QR-Code und den Report dieser Registrierungen, siehe [Übersicht und Praxiseinsatz](#overview_practical)
 Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
+
+## Wozu dient das Modul "Kontaktverfolgung"? {: #purpose}
+
+Mit diesem Modul registrieren sich Personen per QR-Code an den Standorten Ihrer Organisation. Der Report dieser Registrierungen hilft, Kontakte nachzuverfolgen. Das Modul "Kontaktverfolgung" öffnen Systemadministrator:innen in der System-Administration unter:<br>
+`Administration > Module > Kontaktverfolgung`
 
 ## Übersicht und Praxiseinsatz {: #overview_practical}
 

@@ -1,8 +1,5 @@
 # Modul Katalog {: #modul_catalog}
 
-Systemadministrator:innen legen hier fest, ob Benutzer:innen einen Katalog sehen und welchen. Sie finden die Einstellung in der System-Administration unter:<br>
-`Administration > Module > Katalog > Tab "Einstellungen"`
-
 ## Steckbrief
 
 Name | Katalog
@@ -11,6 +8,11 @@ Verfügbar seit | Release 17.0 (OO-6145)
 Voreinstellung | Katalog V2
 Steuert | Welchen Katalog Benutzer:innen sehen: [Katalog 2.0](../../manual_user/area_modules/catalog2.0/index.de.md)
 Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
+
+## Wozu dient das Modul "Katalog"? {: #purpose}
+
+Systemadministrator:innen legen hier fest, ob Benutzer:innen einen Katalog sehen und welchen. Sie finden die Einstellung in der System-Administration unter:<br>
+`Administration > Module > Katalog > Tab "Einstellungen"`
 
 ## Tab Einstellungen {: #tab_settings}
 
@@ -233,7 +235,7 @@ Den Namen Ihrer Organisation in den Seitentiteln des Web-Katalogs tragen Sie im 
 [Katalog 2.0 - Sortierung/Reihenfolge >](../../manual_user/area_modules/catalog2.0_sort_offers.de.md)<br>
 [Bereiche und Module >](../../manual_user/area_modules/index.de.md)<br>
 [Rollen und Rechte: Welche Rollen gibt es? >](../../manual_user/basic_concepts/Roles/index.de.md)<br>
-[Modul SEO / OAI-PMH Metadaten >](Modules_OAI.de.md)<br>
+[Modul SEO / OAI-PMH-Metadaten >](Modules_OAI.de.md)<br>
 [Modul Lernressource >](Modules_Learning_Resource.de.md)<br>
 [Katalog 2.0 - Angebote >](../../manual_user/area_modules/catalog2.0_angebote.de.md)<br>
 [Mit Tabellen arbeiten >](../../manual_user/basic_concepts/Table_Concept.de.md)

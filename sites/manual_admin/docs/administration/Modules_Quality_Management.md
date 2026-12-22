@@ -1,10 +1,5 @@
 # Module Quality management {: #Modules_Quality_Management}
 
-With quality management, quality managers plan data collections, analyse them and derive measures. System administrators switch it on in the system administration and set the related options there:<br>
-`Administration > Modules > Quality management`
-
-![Four sections with one checkbox each: Quality management, Suggestion for improvement, Data collections previews and Action to-dos, plus fields for sender and recipients of the emails](assets/modules_quality_management_v1_de.png){ class="shadow lightbox" title="Quality management module in the system administration" }
-
 ## Profile
 
 Name | Quality management
@@ -13,6 +8,13 @@ Available since | Release 13.0 (OO-3304)
 Default setting | disabled
 Controls | The "Quality management" site with data collections, analyses and measures: [Quality Management: Overview](../../manual_user/area_modules/Quality_Management/index.md)
 Specialty / Note | On instances operated by frentix, the default setting may differ.
+
+## What is the "Quality management" module for? {: #purpose}
+
+With quality management, quality managers plan data collections, analyse them and derive measures. System administrators switch it on in the system administration and set the related options there:<br>
+`Administration > Modules > Quality management`
+
+![Four sections with one checkbox each: Quality management, Suggestion for improvement, Data collections previews and Action to-dos, plus fields for sender and recipients of the emails](assets/modules_quality_management_v1_de.png){ class="shadow lightbox" title="Quality management module in the system administration" }
 
 ## Configuration quality management {: #settings_qm}
 

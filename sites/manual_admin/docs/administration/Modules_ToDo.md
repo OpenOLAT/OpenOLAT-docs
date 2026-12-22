@@ -1,8 +1,5 @@
 # Module To-do {: #To-Do}
 
-In the To-do module, system administrators define whether the user tool "To-dos" is available and who may create, assign and delegate to-dos. You find the module in the system administration under:<br>
-`Administration > Modules > To-do`
-
 ## Profile
 
 Name | To-do
@@ -11,6 +8,11 @@ Available since | Release 18.1.1 (OO-7331)
 Default setting | enabled
 Controls | The user tool "To-dos" in the personal menu: [User tools: To-dos](../../manual_user/personal_menu/To-Dos.md)
 Specialty / Note | On instances operated by frentix, the default setting may differ.
+
+## What is the "To-do" module for? {: #purpose}
+
+In the To-do module, system administrators define whether the user tool "To-dos" is available and who may create, assign and delegate to-dos. You find the module in the system administration under:<br>
+`Administration > Modules > To-do`
 
 ## Activation {: #activation}
 

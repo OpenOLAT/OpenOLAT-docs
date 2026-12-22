@@ -1,8 +1,5 @@
 # Modul Audio/Video-Aufnahme {: #module_audio_video_recording}
 
-Hier schalten Systemadministrator:innen die Audio- und Videoaufnahmen ein oder aus, die an verschiedenen Stellen in OpenOlat möglich sind. Sie finden die Einstellungen in der System-Administration unter:<br>
-`Administration > Module > Audio/Video-Aufnahme`
-
 ## Steckbrief
 
 Name | Audio/Video-Aufnahme
@@ -11,6 +8,11 @@ Verfügbar seit | Release 17.1.2 (OO-6540)
 Voreinstellung | Video-Aufnahme eingeschaltet, Audio-Aufnahme ausgeschaltet
 Steuert | Das Aufnehmen von Video und Audio direkt im Browser, siehe [Video aufnehmen](../../manual_user/basic_concepts/Video_Recording.de.md)
 Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
+
+## Wozu dient das Modul "Audio/Video-Aufnahme"? {: #purpose}
+
+Hier schalten Systemadministrator:innen die Audio- und Videoaufnahmen ein oder aus, die Benutzer:innen in OpenOlat machen, etwa im Media Center oder in Aufgaben. Sie finden die Einstellungen in der System-Administration unter:<br>
+`Administration > Module > Audio/Video-Aufnahme`
 
 ## Tab Aufnahme-Konfiguration {: #recording_config}
 

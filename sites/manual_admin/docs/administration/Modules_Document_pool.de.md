@@ -1,5 +1,19 @@
 # Modul Dokumentenpool {: #module_document_pool}
 
+## Steckbrief
+
+Name | Dokumentenpool
+---------|----------
+Verfügbar seit | Release 12.2 (OO-3055)
+Voreinstellung | eingeschaltet
+Steuert | Den [Bereich](../../manual_user/area_modules/index.de.md) "Dokumentenpool" in der Hauptnavigation, mit seinen Ordnern aus einer Taxonomie
+Spezialität / Hinweis | Damit Benutzer:innen den Dokumentenpool sehen, wählen Sie nach der Installation im [Tab "Dokumentenpool"](#tab_document_pool) eine Taxonomie und schalten unter `Administration > Customizing > Bereiche` den Bereich "Dokumentenpool" ein. Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
+
+## Wozu dient das Modul "Dokumentenpool"? {: #purpose}
+
+Mit dem Modul "Dokumentenpool" stellen Sie Dokumente zentral bereit, nach Taxonomieebenen geordnet, und legen fest, wer sie liest und wer Dokumente hochlädt. Systemadministrator:innen konfigurieren den Dokumentenpool in der System-Administration unter:<br>
+`Administration > Module > Dokumentenpool`
+
 !!! info "Was ist der Dokumentenpool?"
 
     Der Dokumentenpool ist eine Dokumentenbibliothek, deren Ordnerstruktur eine
@@ -8,13 +22,14 @@
     Person mit einer Taxonomieebene: Die Person hat sie (Haben), strebt sie an (Ziel),
     unterrichtet sie (Unterrichten) oder verwaltet sie (Verwalten). So bilden Sie zum
     Beispiel die Ablage von Lehrmaterialien über die Kompetenz Unterrichten
-    ("Dozier-Kompetenz") ab.
+    ab. Der Tab "Zugangsberechtigungen" nennt sie "Dozier-Kompetenz".
 
-    Den Bereich Dokumentenpool sehen Administrator:innen und Principals (Rolle mit
-    lesendem Zugriff auf die Objekte ihrer Organisation). Ausserdem sehen ihn alle
-    Personen mit einer Kompetenz auf einer Taxonomieebene, sofern im Tab
-    "Zugangsberechtigungen" für den Ebenentyp dieser Ebene der Zugriff für ihre
-    Kompetenz eingeschaltet ist. Das können auch Lernende sein.
+    Den Bereich Dokumentenpool sehen:
+
+    * Administrator:innen und Principals (Rolle mit lesendem Zugriff auf die Objekte
+      ihrer Organisation)
+    * Personen, deren Kompetenz den Zugriff erlaubt, auch Lernende. Welche Kompetenzen
+      das sind, legen Sie im [Tab "Zugangsberechtigungen"](#tab_permissions) fest.
 
     Die Dokumente stehen im Bereich Dokumentenpool zur Verfügung und, wenn
     [WebDAV](WebDAV.de.md) eingeschaltet ist, auch über WebDAV. In einen Kurs lassen
@@ -25,21 +40,9 @@
     Bereiche mit Taxonomie ihre Taxonomie verwenden, erklärt die Seite
     [Taxonomie](../../manual_user/basic_concepts/Taxonomy_Concept.de.md) im Benutzerhandbuch.
 
-Systemadministrator:innen konfigurieren den Dokumentenpool in der System-Administration unter:<br>
-`Administration > Module > Dokumentenpool`
-
-Der Dokumentenpool erscheint als eigener [Bereich](../../manual_user/area_modules/index.de.md) in der Hauptnavigation, sobald er eingeschaltet und der Bereich unter `Administration > Customizing > Bereiche` aktiviert ist (siehe [Tab Dokumentenpool](#tab_document_pool)).
+Der Dokumentenpool erscheint als eigener [Bereich](../../manual_user/area_modules/index.de.md) in der Hauptnavigation, je nach Platz im Menü "Mehr", sobald er eingeschaltet und der Bereich unter `Administration > Customizing > Bereiche` aktiviert ist (siehe [Tab Dokumentenpool](#tab_document_pool)).
 
 ![Bereich Dokumentenpool mit der Taxonomie links und den Ordnern der ausgewählten Taxonomieebene rechts, hier die Ordner Grammar und Texts: so finden Personen die Dokumente nach Fächern geordnet](assets/modules_document_pool_site_v1_de.png){ class="shadow lightbox" title="Bereich Dokumentenpool in der Hauptnavigation · 2026.12.07" }
-
-## Steckbrief
-
-Name | Dokumentenpool
----------|----------
-Verfügbar seit | Release 12.2 (OO-3055)
-Voreinstellung | eingeschaltet
-Steuert | Den [Bereich](../../manual_user/area_modules/index.de.md) "Dokumentenpool" in der Hauptnavigation, mit seinen Ordnern aus einer Taxonomie
-Spezialität / Hinweis | Das Modul ist eingeschaltet, der Bereich "Dokumentenpool" unter `Administration > Customizing > Bereiche` ist in der Voreinstellung aber ausgeschaltet, und das Pflichtfeld "Taxonomie" ist leer. Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
 ## Tab Dokumentenpool {: #tab_document_pool}
 

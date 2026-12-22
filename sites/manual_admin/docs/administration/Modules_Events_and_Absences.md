@@ -1,13 +1,5 @@
 # Module Events and absences {: #module_events_and_absences}
 
-!!! info "frentix customers"
-    For frentix customers, their customer advisor at frentix takes care of the activation.
-
-With the module "Events and absences", courses record their events as well as the attendance and the absences of the participants. After a new installation, the module is switched off; it can be used as soon as it is activated in the system administration. System administrators find the configuration under:<br>
-`Administration > Modules > Events and absences`
-
-After activation, additional settings for the system-wide configuration are available. If your OpenOlat is not operated by frentix, system administrators switch the module on there themselves.
-
 ## Profile
 
 Name | Events and absences
@@ -17,6 +9,13 @@ Default setting | disabled
 Controls | Events and absences in courses ([Events and absences](../../manual_user/learningresources/Events_and_absences.md)), the cross-course [absence management](../../manual_user/area_modules/Absence_Management.md) and, for participants, the user tool [Absences](../../manual_user/personal_menu/Absences.md)
 Specialty / Note | On instances operated by frentix, the default setting may differ.
 
+## What is the "Events and absences" module for? {: #purpose}
+
+With the module "Events and absences", courses record their events as well as the attendance and the absences of the participants. System administrators switch it on in the system administration and define the system-wide defaults there:<br>
+`Administration > Modules > Events and absences`
+
+!!! info "frentix customers"
+    For frentix customers, their customer advisor at frentix takes care of the activation.
 
 [To the top of the page ^](#module_events_and_absences)
 
@@ -24,7 +23,7 @@ Specialty / Note | On instances operated by frentix, the default setting may dif
 
 ## Tab Configuration
 
-![Switch for the module and absence option at the top level, below it the course-level configuration with the options Read-only and Overridable.](assets/modules_events_and_absences_config_course_level_v3_en.png){ class="shadow lightbox" title="Tab Configuration on the page Events / Absences" }
+![Switch for the module and absence option at the top level, below it the course-level configuration with the options Read-only and Overridable.](assets/modules_events_and_absences_config_course_level_v3_en.png){ class="shadow lightbox" title="Tab Configuration on the page Events and absences" }
 
 The two topmost options apply to the whole system. They are placed outside the section "Course-level configuration".
 
@@ -178,7 +177,7 @@ Master coaches have the role master coach in the Course Planner. They look after
 
     In the course, owners control who is assigned to an event as a teacher: [Manage teachers](../../manual_user/learningresources/Events_and_absences.md#manage_teachers). Coaches see their own events; the setting "Default display in course" in the global configuration defines whether the events of the other teachers can be displayed in addition.
 
-![Three permission blocks for teachers, master coaches and participants, all granted system-wide.](assets/modules_events_and_absences_tab_permissions_v1_en.png){ class="shadow lightbox" title="Tab Permissions on the page Events / Absences" }
+![Three permission blocks for teachers, master coaches and participants, all granted system-wide.](assets/modules_events_and_absences_tab_permissions_v1_en.png){ class="shadow lightbox" title="Tab Permissions on the page Events and absences" }
 
 ### Teachers / master coaches permissions
 

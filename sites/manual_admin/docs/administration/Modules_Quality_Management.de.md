@@ -1,10 +1,5 @@
 # Modul Qualitätsmanagement {: #Modules_Quality_Management}
 
-Mit dem Qualitätsmanagement planen Qualitätsverwalter:innen Datenerhebungen, werten sie aus und leiten Massnahmen ab. Systemadministrator:innen schalten es in der System-Administration ein und legen dort die zugehörigen Optionen fest:<br>
-`Administration > Module > Qualitätsmanagement`
-
-![Vier Abschnitte mit je einer Checkbox: Qualitätsmanagement, Verbesserungsvorschlag, Datenerhebungsvorschau und Massnahmen To-dos, dazu Felder für Absender und Empfänger der E-Mails](assets/modules_quality_management_v1_de.png){ class="shadow lightbox" title="Modul Qualitätsmanagement in der System-Administration" }
-
 ## Steckbrief
 
 Name | Qualitätsmanagement
@@ -13,6 +8,13 @@ Verfügbar seit | Release 13.0 (OO-3304)
 Voreinstellung | ausgeschaltet
 Steuert | Den Bereich "Qualitätsmanagement" mit Datenerhebungen, Auswertungen und Massnahmen: [Qualitätsmanagement: Übersicht](../../manual_user/area_modules/Quality_Management/index.de.md)
 Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
+
+## Wozu dient das Modul "Qualitätsmanagement"? {: #purpose}
+
+Mit dem Qualitätsmanagement planen Qualitätsverwalter:innen Datenerhebungen, werten sie aus und leiten Massnahmen ab. Systemadministrator:innen schalten es in der System-Administration ein und legen dort die zugehörigen Optionen fest:<br>
+`Administration > Module > Qualitätsmanagement`
+
+![Vier Abschnitte mit je einer Checkbox: Qualitätsmanagement, Verbesserungsvorschlag, Datenerhebungsvorschau und Massnahmen To-dos, dazu Felder für Absender und Empfänger der E-Mails](assets/modules_quality_management_v1_de.png){ class="shadow lightbox" title="Modul Qualitätsmanagement in der System-Administration" }
 
 ## Einstellungen Qualitätsmanagement {: #settings_qm}
 

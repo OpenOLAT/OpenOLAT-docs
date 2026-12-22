@@ -1,5 +1,13 @@
 # Payment modules: Overview {: #payment}
 
+## Profile
+
+Name | Payment modules
+---------|----------
+Available since | Release 14.1 (2019)
+
+## What is the "Payment modules" menu for? {: #purpose}
+
 ![Payment modules menu with the entries Invoice and PayPal in the system administration](../assets/admin_payment_overview_v3_en.png){ class="shadow lightbox aside-left-lg" }
 
 If people are to pay for a course, a group or an implementation in the Course Planner, system administrators set up a payment module for it. You find the payment modules in the system administration under:<br>
@@ -9,14 +17,7 @@ Two payment modules are available: Invoice and PayPal. You define the VAT inform
 
 You set up the credit points that participants receive for passed courses in the e-Assessment menu, see [e-Assessment Administration: Credit points](../e-Assessment_Credit_Points.md).
 
-## Profile
-
-Name | Payment modules
----------|----------
-Available since | Release 14.1 (2019)
-
 ---
-
 
 ## Invoice [:octicons-tag-16:{ title="from Release 20.0.0 (OO-8210)" }](https://track.frentix.com/issue/OO-8210) {: #payment_invoice}
 

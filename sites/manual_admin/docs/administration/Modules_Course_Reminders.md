@@ -1,8 +1,5 @@
 # Module Course reminders {: #reminders}
 
-In the Course reminders module, system administrators define whether and when OpenOlat sends the reminders created in the courses automatically. In addition to the reminders in courses, the [recertification](../../manual_user/learningresources/Course_Settings_Assessment_Certificate.md) also needs this sending. You find the settings in the system administration under:<br>
-`Administration > Modules > Course reminders`
-
 ## Profile
 
 Name | Course reminders
@@ -11,6 +8,11 @@ Available since | Release 10.3 (OO-1494)
 Default setting | enabled
 Controls | The automatic sending of the [reminders](../../manual_user/learningresources/Course_Reminders.md) from courses and of the reminders for recertification
 Specialty / Note | On instances operated by frentix, the default setting may differ.
+
+## What is the "Course reminders" module for? {: #purpose}
+
+In the Course reminders module, system administrators define whether and when OpenOlat sends the reminders created in the courses automatically. In addition to the reminders in courses, the [recertification](../../manual_user/learningresources/Course_Settings_Assessment_Certificate.md) also needs this sending. You find the settings in the system administration under:<br>
+`Administration > Modules > Course reminders`
 
 ## Set up the sending {: #sending}
 

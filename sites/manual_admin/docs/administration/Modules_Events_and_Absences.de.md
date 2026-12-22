@@ -1,13 +1,5 @@
 # Modul Termine und Absenzen {: #module_events_and_absences}
 
-!!! info "frentix-Kund:innen"
-    Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Aktivierung.
-
-Mit dem Modul "Termine und Absenzen" erfassen Kurse ihre Termine sowie die Anwesenheit und die Absenzen der Teilnehmenden. Nach einer Neuinstallation ist das Modul ausgeschaltet; nutzbar ist es, sobald es in der System-Administration aktiviert ist. Systemadministrator:innen finden die Konfiguration unter:<br>
-`Administration > Module > Termine und Absenzen`
-
-Nach der Aktivierung stehen zusätzliche Einstellungen für die systemweite Konfiguration zur Verfügung. Läuft Ihr OpenOlat nicht bei frentix, schalten Systemadministrator:innen das Modul dort selbst ein.
-
 ## Steckbrief
 
 Name | Termine und Absenzen
@@ -17,6 +9,13 @@ Voreinstellung | ausgeschaltet
 Steuert | Termine und Absenzen in Kursen ([Termine und Absenzen](../../manual_user/learningresources/Events_and_absences.de.md)), die kursübergreifende [Absenzenverwaltung](../../manual_user/area_modules/Absence_Management.de.md) und für Teilnehmende das persönliche Werkzeug [Absenzen](../../manual_user/personal_menu/Absences.de.md)
 Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
+## Wozu dient das Modul "Termine und Absenzen"? {: #purpose}
+
+Mit dem Modul "Termine und Absenzen" erfassen Kurse ihre Termine sowie die Anwesenheit und die Absenzen der Teilnehmenden. Systemadministrator:innen schalten es in der System-Administration ein und legen dort die systemweiten Vorgaben fest:<br>
+`Administration > Module > Termine und Absenzen`
+
+!!! info "frentix-Kund:innen"
+    Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Aktivierung.
 
 [Zum Seitenanfang ^](#module_events_and_absences)
 
@@ -24,7 +23,7 @@ Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinste
 
 ## Tab Konfiguration
 
-![Schalter für das Modul und Absenzen-Option auf oberster Ebene, darunter Konfiguration auf Kursebene mit den Optionen Schreibgeschützt und Überschreibbar.](assets/modules_events_and_absences_config_course_level_v3_de.png){ class="shadow lightbox" title="Tab Konfiguration auf der Seite Termine / Absenzen" }
+![Schalter für das Modul und Absenzen-Option auf oberster Ebene, darunter Konfiguration auf Kursebene mit den Optionen Schreibgeschützt und Überschreibbar.](assets/modules_events_and_absences_config_course_level_v3_de.png){ class="shadow lightbox" title="Tab Konfiguration auf der Seite Termine und Absenzen" }
 
 Die obersten zwei Optionen gelten für das ganze System. Sie stehen ausserhalb der Sektion "Konfiguration auf Kursebene".
 
@@ -178,7 +177,7 @@ Klassenlehrpersonen haben im Course Planner die Rolle Klassenlehrer:in. Sie betr
 
     Im Kurs steuern Besitzende, wer einem Termin als Dozent:in zugewiesen ist: [Dozent:innen verwalten](../../manual_user/learningresources/Events_and_absences.de.md#manage_teachers). Betreuende sehen ihre eigenen Termine; die Einstellung "Anzeige in Kursen" in der Globalen Konfiguration legt fest, ob zusätzlich die Termine der anderen Dozierenden angezeigt werden können.
 
-![Drei Rechteblöcke für Dozierende, Klassenlehrpersonen und Teilnehmende, alle systemweit vergeben.](assets/modules_events_and_absences_tab_permissions_v1_de.png){ class="shadow lightbox" title="Tab Berechtigungen auf der Seite Termine / Absenzen" }
+![Drei Rechteblöcke für Dozierende, Klassenlehrpersonen und Teilnehmende, alle systemweit vergeben.](assets/modules_events_and_absences_tab_permissions_v1_de.png){ class="shadow lightbox" title="Tab Berechtigungen auf der Seite Termine und Absenzen" }
 
 ### Dozent:innen / Klassenlehrer:innen Berechtigungen
 

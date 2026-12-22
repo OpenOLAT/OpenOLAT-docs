@@ -1,10 +1,5 @@
 # Modul Course Planner {: #module_course_planner}
 
-Im Modul Course Planner schalten Systemadministrator:innen den Course Planner ein, legen die Voreinstellungen für neue Kurse und Durchführungen fest, bestimmen die Rechte der Kursplaner:innen, richten die Elementtypen ein und legen fest, welche Konten externer Systeme die Reports über die REST-API starten. Sie finden das Modul in der System-Administration unter:<br>
-`Administration > Module > Course Planner`
-
-Im Course Planner ist ein Produkt die oberste Ebene: Es beschreibt ein Bildungsangebot mit seiner Struktur, etwa einen Lehrgang. Unter dem Produkt hängen die Durchführungen, unter einer Durchführung ihre Elemente, und in die Elemente sind die Kurse eingehängt.
-
 ## Steckbrief
 
 Name | Course Planner
@@ -13,6 +8,21 @@ Verfügbar seit | Release 13.0 (OO-3288)
 Voreinstellung | eingeschaltet
 Steuert | Den Bereich "Course Planner" mit Produkten, Durchführungen und Kursplanung: [Course Planner: Übersicht](../../manual_user/area_modules/Course_Planner/index.de.md)<br>Die Freigabe der Reports des Course Planners über die REST-API für Konten externer Systeme: [Tab Reports über REST](#tab_reports_rest)
 Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
+
+## Wozu dient das Modul "Course Planner"? {: #purpose}
+
+Mit dem Modul "Course Planner" richten Systemadministrator:innen die Kursplanung für die ganze Instanz ein:
+
+* den Course Planner einschalten
+* die Voreinstellungen für neue Kurse und Durchführungen festlegen
+* die Rechte der Kursplaner:innen bestimmen
+* die Elementtypen einrichten
+* die Konten externer Systeme wählen, welche die Reports über die REST-API starten
+
+Sie finden das Modul in der System-Administration unter:<br>
+`Administration > Module > Course Planner`
+
+Im Course Planner ist ein Produkt die oberste Ebene: Es beschreibt ein Bildungsangebot mit seiner Struktur, etwa einen Lehrgang. Unter dem Produkt hängen die Durchführungen, unter einer Durchführung ihre Elemente, und in die Elemente sind die Kurse eingehängt.
 
 ## Aktivierung des Course Planners {: #activation}
 
@@ -172,7 +182,7 @@ Erklärender Text zum Elementtyp.
 
 #### Features {: #element_type_features }
 
-* **Absenzmanagement**: Kursplaner:innen erhalten auf Elementen dieses Typs den Tab "Absenzen" und können die Absenzen aller Teilnehmer:innen einsehen. Voraussetzung: Das [Modul Termine / Absenzen](Modules_Events_and_Absences.de.md) ist eingeschaltet.
+* **Absenzmanagement**: Kursplaner:innen erhalten auf Elementen dieses Typs den Tab "Absenzen" und können die Absenzen aller Teilnehmer:innen einsehen. Voraussetzung: Das [Modul Termine und Absenzen](Modules_Events_and_Absences.de.md) ist eingeschaltet.
 * **Stundenplan**: Vereint alle Kurskalender-Termine der dem Produkt-Element zugeordneten Kurse.
 * **Fortschritt**: Zeigt den Lernfortschritt in Lernpfadkursen als Kreisdiagramm. Bei mehreren Unterelementen wird der Durchschnitt der Unterelemente berechnet.
 
@@ -304,7 +314,7 @@ Wie der Assistent die Datei Schritt für Schritt prüft und was er anlegt oder �
 [Reports: Buchungsaufträge >](../../manual_user/area_modules/Reports_BookingOrders.de.md)<br>
 [e-Assessment Administration: Kreditpunkte >](e-Assessment_Credit_Points.de.md)<br>
 [Course Planner: Personen >](../../manual_user/area_modules/Course_Planner_People.de.md)<br>
-[Modul Termine / Absenzen >](Modules_Events_and_Absences.de.md)<br>
+[Modul Termine und Absenzen >](Modules_Events_and_Absences.de.md)<br>
 [REST-API >](REST_API.de.md)<br>
 [Course Planner: Zertifikatsprogramme >](../../manual_user/area_modules/Course_Planner_Certification_Programs.de.md)<br>
 [Konto erstellen >](../usermanagement/Create_User.de.md)<br>

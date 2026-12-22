@@ -1,5 +1,16 @@
 # Modul Externe Seite {: #external_page}
 
+## Steckbrief
+
+Name | Externe Seite
+---------|----------
+Verfügbar seit | Release 20.1 (OO-8783)
+Voreinstellung | ausgeschaltet
+Steuert | Den [Kursbaustein "Externe Seite"](../../manual_user/learningresources/Course_Element_External_Page.de.md)
+Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen. Den Kursbaustein gibt es schon länger; "Verfügbar seit" nennt das Release, mit dem er sich hier ein- und ausschalten lässt. Auf bestehenden Instanzen hat das Update auf Release 20.1 das Modul eingeschaltet.
+
+## Wozu dient das Modul "Externe Seite"? {: #purpose}
+
 Im Modul Externe Seite legen Sie fest, ob Autor:innen den Kursbaustein "Externe Seite" in ihren Kursen einsetzen können und ob er Daten über Benutzer:innen an die eingebundene Seite weitergibt. Systemadministrator:innen öffnen das Modul in der System-Administration unter:<br>
 `Administration > Module > Externe Seite`
 
@@ -21,15 +32,6 @@ Im Modul Externe Seite legen Sie fest, ob Autor:innen den Kursbaustein "Externe 
     Hauptadresse Ihrer OpenOlat-Instanz an.
 
 Für externe Anwendungen ist der [Kursbaustein "LTI-Seite"](../../manual_user/learningresources/Course_Element_LTI_Page.de.md) vorgesehen. Soll eine Webseite nur erreichbar sein, genügt die [Linkliste](../../manual_user/learningresources/Course_Element_Link_List.de.md).
-
-## Steckbrief
-
-Name | Externe Seite
----------|----------
-Verfügbar seit | Release 20.1 (OO-8783)
-Voreinstellung | ausgeschaltet
-Steuert | Den [Kursbaustein "Externe Seite"](../../manual_user/learningresources/Course_Element_External_Page.de.md)
-Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen. Den Kursbaustein gibt es schon länger; "Verfügbar seit" nennt das Release, mit dem er sich hier ein- und ausschalten lässt. Das Update auf Release 20.1 hat das Modul eingeschaltet.
 
 ## Eingeschaltet (Aktivierung des Moduls) {: #activate}
 

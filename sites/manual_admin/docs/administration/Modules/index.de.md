@@ -1,15 +1,17 @@
 # Module: Übersicht {: #modules}
 
-![Aufgeklapptes Menü Module in der System-Administration mit seinen Einträgen von Wiki bis SEO / OAI-PMH Metadaten](../assets/admin_module_overview_v5_de.png){ width="180" class="shadow lightbox aside-right-lg" }
-
-Im Menü Module der System-Administration schalten Systemadministrator:innen die Module von OpenOlat für die ganze Instanz ein und legen ihre Einstellungen fest. Sie finden das Menü in der System-Administration unter:<br>
-`Administration > Module`
-
 ## Steckbrief
 
 Name | Module
 ---------|----------
 Verfügbar seit | Release 8.3 (2012)
+
+## Wozu dient das Menü "Module"? {: #purpose}
+
+![Aufgeklapptes Menü Module in der System-Administration mit seinen Einträgen von Wiki bis SEO / OAI-PMH-Metadaten](../assets/admin_module_overview_v5_de.png){ width="180" class="shadow lightbox aside-right-lg" }
+
+Im Menü Module der System-Administration schalten Systemadministrator:innen die Module von OpenOlat für die ganze Instanz ein und legen ihre Einstellungen fest. Sie finden das Menü in der System-Administration unter:<br>
+`Administration > Module`
 
 ---
 
@@ -35,7 +37,7 @@ Suchen Sie einen Menüpunkt, sagt Ihnen die Übersicht in einem Satz, wozu er di
 | [Datenschutz](../Modules_Privacy.de.md) | Festlegen, welche Systemrollen die administrativen Benutzer:innen-Properties und den letzten Besuch sehen und ob der Kursbaustein "Externe Seite" Kontodaten übermittelt. |
 | [Buchungen](../Modules_Bookings.de.md) | Die Buchungsaufträge der ganzen Instanz seit demselben Tag des Vormonats ansehen, nur zum Lesen. |
 | [Gruppen](../Modules_Groups.de.md) | Festlegen, wer Gruppen erstellen darf, welche Rechte Gruppenverwalter:innen und Lernressourcenverwalter:innen im Gruppenkontext haben und ob eine Einladung in Kurse und Gruppen eine E-Mail oder eine Bestätigung verlangt. |
-| [Termine / Absenzen](../Modules_Events_and_Absences.de.md) | Das Management für Termine und Absenzen einschalten und konfigurieren, das vor Release 20 Lektionen- und Absenzenmanagement hiess. |
+| [Termine und Absenzen](../Modules_Events_and_Absences.de.md) | Das Management für Termine und Absenzen einschalten und konfigurieren, das vor Release 20 Lektionen- und Absenzenmanagement hiess. |
 | [Bibliothek](../Modules_Library.de.md) | Das Menü "Bibliothek" einschalten und seinen Ressourcenordner wählen. |
 | [Forum](../Modules_Forum.de.md) | Pseudonymisierte Forenbeiträge erlauben und die Standardkonfiguration für Foren festlegen. |
 | [Kurs](../Modules_Course.de.md) | Festlegen, mit welchen Voreinstellungen neue Kurse starten, etwa Lernpfadkurs oder herkömmlicher Kurs, und Durchführungsformate, Farbkategorien und Stil Bilder verwalten. |
@@ -50,7 +52,7 @@ Suchen Sie einen Menüpunkt, sagt Ihnen die Übersicht in einem Satz, wozu er di
 | [To-do](../Modules_ToDo.de.md) | Das persönliche Werkzeug "To-do" einschalten und festlegen, wer To-dos erstellen, zuweisen oder delegieren darf. |
 | [Projekte](../Modules_Projects.de.md) | Das Projekt-Tool von OpenOlat einschalten und konfigurieren. |
 | [Qualitätsmanagement](../Modules_Quality_Management.de.md) | Das Qualitätsmanagement einschalten und die E-Mail-Adressen dafür festlegen, zum Beispiel für Verbesserungsvorschläge. |
-| [SEO / OAI-PMH Metadaten](../Modules_OAI.de.md) | Ermöglichen, dass andere Service Provider die Metadaten von Lernressourcen sammeln oder an Suchmaschinen weitergeben. |
+| [SEO / OAI-PMH-Metadaten](../Modules_OAI.de.md) | Ermöglichen, dass andere Service Provider die Metadaten von Lernressourcen sammeln oder an Suchmaschinen weitergeben. |
 
 ## Weiterführende Informationen {: #further_information}
 

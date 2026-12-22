@@ -1,15 +1,17 @@
 # e-Assessment Administration: Overview {: #e-assessments}
 
-![Nine entries in the e-Assessment menu of the system administration, from Coaching to ePortfolio](../assets/admin_e-assessment_overview_v2_en.png){ width="204" class="shadow lightbox aside-left-lg" }
-
-In the e-Assessment menu of the system administration, system administrators set up the tools for assessment and exams for the whole instance. You find the menu in the system administration under:<br>
-`Administration > e-Assessment`
-
 ## Profile
 
 Name | e-Assessment
 ---------|----------
 Available since | Release 12.2 (2017)
+
+## What is the "e-Assessment" menu for? {: #purpose}
+
+![Nine entries in the e-Assessment menu of the system administration, from Coaching to ePortfolio](../assets/admin_e-assessment_overview_v2_en.png){ width="204" class="shadow lightbox aside-left-lg" }
+
+In the e-Assessment menu of the system administration, system administrators set up the tools for assessment and exams for the whole instance. You find the menu in the system administration under:<br>
+`Administration > e-Assessment`
 
 ---
 

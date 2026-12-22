@@ -1,16 +1,18 @@
 # Module Video {: #module_video}
 
-With the Video module, as a system administrator you decide whether authors can create videos as learning resources and use them in courses, and in which resolutions OpenOlat provides uploaded videos. You configure the module in the system administration under:<br>
-`Administration > Modules > Video`
-
 ## Profile
 
 Name | Video
 ---------|----------
 Available since | Release 10.5 (OO-725)
-Default setting | video resource and course element enabled, transcoding disabled
+Default setting | video resource and course element enabled, transcoding (conversion into further resolutions) disabled
 Controls | The [learning resource: Video](../../manual_user/learningresources/Learning_resource_Video.md) and the [course element "Video"](../../manual_user/learningresources/Course_Element_Video.md)
 Specialty / Note | On instances operated by frentix, the default setting may differ.
+
+## What is the "Video" module for? {: #purpose}
+
+With the Video module, as a system administrator you decide whether authors can create videos as learning resources and use them in courses, and in which resolutions OpenOlat provides uploaded videos. You configure the module in the system administration under:<br>
+`Administration > Modules > Video`
 
 ## Overview {: #overview}
 

@@ -1,5 +1,13 @@
 # Bezahlungsmodule: Übersicht {: #payment}
 
+## Steckbrief
+
+Name | Bezahlungsmodule
+---------|----------
+Verfügbar seit | Release 14.1 (2019)
+
+## Wozu dient das Menü "Bezahlungsmodule"? {: #purpose}
+
 ![Menü Bezahlungsmodule mit den Einträgen Rechnung und PayPal in der System-Administration](../assets/admin_payment_overview_v3_de.png){ class="shadow lightbox aside-left-lg" }
 
 Sollen Personen für einen Kurs, eine Gruppe oder eine Durchführung im Course Planner bezahlen, richten Systemadministrator:innen dafür ein Bezahlungsmodul ein. Sie finden die Bezahlungsmodule in der System-Administration unter:<br>
@@ -9,14 +17,7 @@ Zur Verfügung stehen zwei Bezahlungsmodule: Rechnung und PayPal. Die Angaben zu
 
 Die Kreditpunkte, die Teilnehmende für bestandene Kurse erhalten, richten Sie im Menü e-Assessment ein, siehe [e-Assessment Administration: Kreditpunkte](../e-Assessment_Credit_Points.de.md).
 
-## Steckbrief
-
-Name | Bezahlungsmodule
----------|----------
-Verfügbar seit | Release 14.1 (2019)
-
 ---
-
 
 ## Rechnung [:octicons-tag-16:{ title="ab Release 20.0.0 (OO-8210)" }](https://track.frentix.com/issue/OO-8210) {: #payment_invoice}
 

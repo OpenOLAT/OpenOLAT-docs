@@ -1,15 +1,16 @@
 # Modul Kurs {: #course}
 
-
-Im Modul Kurs legen Sie als Systemadministrator:in fest, welche Kursoptionen systemweit zur Verfügung stehen und mit welchen Voreinstellungen neue Kurse starten. Sie finden es in der System-Administration unter:<br>
-`Administration > Module > Kurs`
-
 ## Steckbrief
 
 Name | Kurs
 ---------|----------
 Verfügbar seit | Release 11.4.2 (2017)
 Steuert | Kursoptionen und Voreinstellungen neuer Kurse, etwa den [Tab "Nutzungsbedingungen"](../../manual_user/learningresources/Course_Settings_Disclaimer.de.md) in den Kurseinstellungen, sowie die [Farbkategorien](#color_categories) für Kurse und Kursbausteine
+
+## Wozu dient das Modul "Kurs"? {: #purpose}
+
+Im Modul Kurs legen Sie als Systemadministrator:in fest, welche Kursoptionen systemweit zur Verfügung stehen und mit welchen Voreinstellungen neue Kurse starten. Sie finden es in der System-Administration unter:<br>
+`Administration > Module > Kurs`
 
 ## Tab Einstellungen {: #settings}
 

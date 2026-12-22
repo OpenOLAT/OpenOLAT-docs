@@ -1,8 +1,5 @@
 # Module Audio/video recording {: #module_audio_video_recording}
 
-Here system administrators switch on or off the audio and video recordings that are possible at various places in OpenOlat. You find the settings in the system administration under:<br>
-`Administration > Modules > Audio/video recording`
-
 ## Profile
 
 Name | Audio/video recording
@@ -11,6 +8,11 @@ Available since | Release 17.1.2 (OO-6540)
 Default setting | video recording enabled, audio recording disabled
 Controls | Recording video and audio directly in the browser, see [Video Recording](../../manual_user/basic_concepts/Video_Recording.md)
 Specialty / Note | On instances operated by frentix, the default setting may differ.
+
+## What is the "Audio/video recording" module for? {: #purpose}
+
+Here system administrators switch on or off the audio and video recordings that users make in OpenOlat, for example in the Media Center or in tasks. You find the settings in the system administration under:<br>
+`Administration > Modules > Audio/video recording`
 
 ## Tab Recording configuration {: #recording_config}
 

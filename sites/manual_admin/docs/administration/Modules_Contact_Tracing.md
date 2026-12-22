@@ -1,8 +1,5 @@
 # Module Contact tracing {: #contact_tracing}
 
-With this module, OpenOlat supports contact tracing at the physical locations of an institution. System administrators open the "Contact tracing" module in the system administration under:<br>
-`Administration > Modules > Contact tracing`
-
 ## Profile
 
 Name | Contact tracing
@@ -11,6 +8,11 @@ Available since | Release 15.3 (OO-4971)
 Default setting | disabled
 Controls | The registration of persons at locations via QR code and the report of these registrations, see [Overview and practical use](#overview_practical)
 Specialty / Note | On instances operated by frentix, the default setting may differ.
+
+## What is the "Contact tracing" module for? {: #purpose}
+
+With this module, people register via QR code at the locations of your organisation. The report of these registrations helps to trace contacts. System administrators open the "Contact tracing" module in the system administration under:<br>
+`Administration > Modules > Contact tracing`
 
 ## Overview and practical use {: #overview_practical}
 

@@ -1,5 +1,16 @@
 # Module External page {: #external_page}
 
+## Profile
+
+Name | External page
+---------|----------
+Available since | Release 20.1 (OO-8783)
+Default setting | disabled
+Controls | The [course element "External page"](../../manual_user/learningresources/Course_Element_External_Page.md)
+Specialty / Note | On instances operated by frentix, the default setting may differ. The course element has existed for longer; "Available since" names the release with which it can be switched on and off here. On existing instances, the update to release 20.1 switched the module on.
+
+## What is the "External page" module for? {: #purpose}
+
 In the module External page you define whether authors can use the course element "External page" in their courses and whether it passes on data about users to the embedded page. System administrators open the module in the system administration under:<br>
 `Administration > Modules > External page`
 
@@ -21,15 +32,6 @@ In the module External page you define whether authors can use the course elemen
     address of your OpenOlat instance.
 
 For external applications, the [course element "LTI page"](../../manual_user/learningresources/Course_Element_LTI_Page.md) is intended. If a website only has to be reachable, the [Link list](../../manual_user/learningresources/Course_Element_Link_List.md) is sufficient.
-
-## Profile
-
-Name | External page
----------|----------
-Available since | Release 20.1 (OO-8783)
-Default setting | disabled
-Controls | The [course element "External page"](../../manual_user/learningresources/Course_Element_External_Page.md)
-Specialty / Note | On instances operated by frentix, the default setting may differ. The course element has existed for longer; "Available since" names the release with which it can be switched on and off here. The update to release 20.1 switched the module on.
 
 ## Enabled (module activated) {: #activate}
 

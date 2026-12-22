@@ -1,8 +1,5 @@
 # Module Live stream {: #livestream}
 
-If authors want to broadcast events live into a course, you make the course element "Video live stream" available here and set up the player. System administrators find the settings in the system administration under:<br>
-`Administration > Modules > Live stream`
-
 ## Profile
 
 Name | Live stream
@@ -11,6 +8,11 @@ Available since | Release 14.0 (OO-4043)
 Default setting | disabled
 Controls | The [course element "Video live stream"](../../manual_user/learningresources/Course_Element_Video_Livestream.md)
 Specialty / Note | On instances operated by frentix, the default setting may differ.
+
+## What is the "Live stream" module for? {: #purpose}
+
+If authors want to broadcast events live into a course, you make the course element "Video live stream" available here and set up the player that plays the streams. System administrators find the settings in the system administration under:<br>
+`Administration > Modules > Live stream`
 
 ## Tab Settings {: #livestream_settings}
 

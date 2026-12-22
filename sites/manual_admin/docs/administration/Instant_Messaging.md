@@ -1,12 +1,5 @@
 # Module Instant Messaging {: #instant_messaging}
 
-With Instant Messaging you enable the "chat" and "messaging" features and
-define who can contact whom. System administrators have access to the system
-administration. How roles are assigned is described in
-[Assign roles](../usermanagement/Assign_roles.md). You find the settings
-in the system administration under:<br>
-`Administration > Modules > Instant Messaging`
-
 ## Profile
 
 Name | Instant Messaging
@@ -15,6 +8,15 @@ Available since | Release 8.4 (OO-448)
 Default setting | enabled
 Controls | The [chat](../../manual_user/basic_concepts/Chat.md) and the messages between users
 Specialty / Note | On instances operated by frentix, the default setting may differ.
+
+## What is the "Instant Messaging" module for? {: #purpose}
+
+With Instant Messaging you enable the "chat" and "messaging" features and
+define who can contact whom. System administrators have access to the system
+administration. How roles are assigned is described in
+[Assign roles](../usermanagement/Assign_roles.md). You find the settings
+in the system administration under:<br>
+`Administration > Modules > Instant Messaging`
 
 ## Instant-Messaging module {: #im_module }
 

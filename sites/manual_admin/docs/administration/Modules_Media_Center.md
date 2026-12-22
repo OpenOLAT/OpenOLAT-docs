@@ -1,5 +1,14 @@
 # Module Media Center {: #module_media_center}
 
+## Profile
+
+Name | Media Center
+---------|----------
+Available since | Release 18.0 (2023)
+Controls | Licence requirement, taxonomies and shares of the media in the [Media Center](../../manual_user/personal_menu/Media_Center.md)
+
+## What is the "Media Center" module for? {: #purpose}
+
 In the Media Center, everyone stores their media and reuses them in pages, forms and portfolios. With this module you define whether new media need licence information, from which taxonomies media get their subjects, and in which ways which roles may share media.
 
 System administrators configure the Media Center in the System Administration under:<br>
@@ -7,20 +16,13 @@ System administrators configure the Media Center in the System Administration un
 
 ![All settings of the Media Center module on one page, Licenses, Taxonomy and Shares, opened via the highlighted entries Modules and Media Center in the menu of the System Administration](assets/modules_media_center_admin_v2_en.png){ class="shadow lightbox" title="Modules menu of the System Administration · 2026.12.07" }
 
-This module does not define the quota (storage space) of the Media Center itself. You set the quota in the System Administration under:<br>
+You set the quota (storage space) of the Media Center in the System Administration under:<br>
 `Administration > Core configuration > Files and folders > Tab "Quotas"`
 
 See also [Files and folders](Files_and_Folders.md#files_and_folders_quotas).<br>
 [To the top of the page ^](#module_media_center)
 
 ---
-
-## Profile
-
-Name | Media Center
----------|----------
-Available since | Release 18.0 (2023)
-Controls | Licence requirement, taxonomies and shares of the media in the [Media Center](../../manual_user/personal_menu/Media_Center.md)
 
 ## Licenses {: #licences}
 

@@ -1,10 +1,5 @@
 # Module Course Planner {: #module_course_planner}
 
-In the Course Planner module, system administrators switch on the Course Planner, define the presets for new courses and implementations, determine the rights of course planners, set up the element types and define which accounts of external systems start the reports via the REST API. You find the module in the system administration under:<br>
-`Administration > Modules > Course Planner`
-
-In the Course Planner, a product is the top level: it describes an educational offering with its structure, for example a training program. The implementations hang below the product, the elements of an implementation below it, and the courses are attached to the elements.
-
 ## Profile
 
 Name | Course Planner
@@ -13,6 +8,21 @@ Available since | Release 13.0 (OO-3288)
 Default setting | enabled
 Controls | The "Course Planner" site with products, implementations and course planning: [Course Planner: Overview](../../manual_user/area_modules/Course_Planner/index.md)<br>The access of accounts of external systems to the Course Planner reports via the REST API: [Tab Reports via REST](#tab_reports_rest)
 Specialty / Note | On instances operated by frentix, the default setting may differ.
+
+## What is the "Course Planner" module for? {: #purpose}
+
+With the "Course Planner" module, system administrators set up the course planning for the whole instance:
+
+* switch on the Course Planner
+* define the presets for new courses and implementations
+* determine the rights of course planners
+* set up the element types
+* select the accounts of external systems that start the reports via the REST API
+
+You find the module in the system administration under:<br>
+`Administration > Modules > Course Planner`
+
+In the Course Planner, a product is the top level: it describes an educational offering with its structure, for example a training program. The implementations hang below the product, the elements of an implementation below it, and the courses are attached to the elements.
 
 ## Activation of the Course Planner {: #activation}
 
@@ -173,7 +183,7 @@ Explanatory text for the element type.
 
 #### Features {: #element_type_features }
 
-* **Absences**: Course planners get the "Absences" tab on elements of this type and can view the absences of all participants. Prerequisite: the [Module Events / Absences](Modules_Events_and_Absences.md) is switched on.
+* **Absences**: Course planners get the "Absences" tab on elements of this type and can view the absences of all participants. Prerequisite: the [Module Events and absences](Modules_Events_and_Absences.md) is switched on.
 * **Calendars**: Combines all course calendar dates of the courses assigned to the product element.
 * **Progress**: Shows the learning progress in learning path courses as a pie chart. With several subelements, the average of the subelements is calculated.
 
@@ -305,7 +315,7 @@ How the wizard checks the file step by step and what it creates or changes is de
 [Reports: Booking orders >](../../manual_user/area_modules/Reports_BookingOrders.md)<br>
 [e-Assessment Administration: Credit points >](e-Assessment_Credit_Points.md)<br>
 [Course Planner: People >](../../manual_user/area_modules/Course_Planner_People.md)<br>
-[Module Events / Absences >](Modules_Events_and_Absences.md)<br>
+[Module Events and absences >](Modules_Events_and_Absences.md)<br>
 [REST API >](REST_API.md)<br>
 [Course Planner: Certification programs >](../../manual_user/area_modules/Course_Planner_Certification_Programs.md)<br>
 [Create user >](../usermanagement/Create_User.md)<br>

@@ -1,8 +1,5 @@
 # Modul Wiki {: #wiki}
 
-Setzt Ihre Organisation Wikis ein, legen Sie hier fest, ob die Lernressource "Wiki" zur Verfügung steht und wie Sie sie gegen Angriffe schützen. Systemadministrator:innen finden die Einstellungen in der System-Administration unter:<br>
-`Administration > Module > Wiki`
-
 ## Steckbrief
 
 Name | Wiki
@@ -11,6 +8,11 @@ Verfügbar seit | Release 12.5.5 (2018)
 Voreinstellung | eingeschaltet
 Steuert | Die Lernressource [Wiki](../../manual_user/learningresources/Wiki.de.md), den [Kursbaustein "Wiki"](../../manual_user/learningresources/Course_Element_Wiki.de.md) und das Wiki als [Gruppenwerkzeug](../../manual_user/groups/Using_Group_Tools.de.md)
 Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
+
+## Wozu dient das Modul "Wiki"? {: #purpose}
+
+Mit dem Modul "Wiki" legen Sie fest, ob Wikis als Lernressource, im Kurs und in Gruppen zur Verfügung stehen und ob ein Scanner sie vor eingeschleustem Schadcode schützt. Systemadministrator:innen finden die Einstellungen in der System-Administration unter:<br>
+`Administration > Module > Wiki`
 
 ## Einstellungen {: #settings}
 

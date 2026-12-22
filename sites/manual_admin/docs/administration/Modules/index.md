@@ -1,15 +1,17 @@
 # Modules: Overview {: #modules}
 
-![Expanded Modules menu in the system administration with its entries from Wiki to SEO / OAI-PMH metadata](../assets/admin_module_overview_v5_en.png){ width="180" class="shadow lightbox aside-right-lg" }
-
-In the menu Modules of the system administration, system administrators switch on the modules of OpenOlat for the whole instance and define their settings. You find the menu in the system administration under:<br>
-`Administration > Modules`
-
 ## Profile
 
 Name | Modules
 ---------|----------
 Available since | Release 8.3 (2012)
+
+## What is the "Modules" menu for? {: #purpose}
+
+![Expanded Modules menu in the system administration with its entries from Wiki to SEO / OAI-PMH metadata](../assets/admin_module_overview_v5_en.png){ width="180" class="shadow lightbox aside-right-lg" }
+
+In the menu Modules of the system administration, system administrators switch on the modules of OpenOlat for the whole instance and define their settings. You find the menu in the system administration under:<br>
+`Administration > Modules`
 
 ---
 
@@ -35,7 +37,7 @@ If you are looking for a menu item, the overview tells you in one sentence what 
 | [Privacy](../Modules_Privacy.md) | Define which system roles see the administrative user properties and the last visit, and whether the course element "External page" transmits account data. |
 | [Bookings](../Modules_Bookings.md) | View the booking orders of the whole instance since the same day of the previous month, read-only. |
 | [Groups](../Modules_Groups.md) | Define who may create groups, which rights group managers and learning resource managers have in the group context, and whether an invitation to courses and groups requires an e-mail or a confirmation. |
-| [Events / Absences](../Modules_Events_and_Absences.md) | Switch on and configure the management of events and absences, which was called lesson and absence management before release 20. |
+| [Events and absences](../Modules_Events_and_Absences.md) | Switch on and configure the management of events and absences, which was called lesson and absence management before release 20. |
 | [Library](../Modules_Library.md) | Switch on the menu "Library" and select its resource folder. |
 | [Forum](../Modules_Forum.md) | Allow pseudonymized forum posts and define the default configuration for forums. |
 | [Course](../Modules_Course.md) | Define with which default settings new courses start, for example learning path course or conventional course, and manage implementation formats, color categories and style images. |

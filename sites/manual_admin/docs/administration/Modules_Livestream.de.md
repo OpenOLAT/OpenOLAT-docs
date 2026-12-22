@@ -1,8 +1,5 @@
 # Modul Livestream {: #livestream}
 
-Wollen Autor:innen Veranstaltungen live in einen Kurs übertragen, machen Sie hier den Kursbaustein "Video-Livestream" verfügbar und richten den Player ein. Systemadministrator:innen finden die Einstellungen in der System-Administration unter:<br>
-`Administration > Module > Livestream`
-
 ## Steckbrief
 
 Name | Livestream
@@ -11,6 +8,11 @@ Verfügbar seit | Release 14.0 (OO-4043)
 Voreinstellung | ausgeschaltet
 Steuert | Den [Kursbaustein "Video-Livestream"](../../manual_user/learningresources/Course_Element_Video_Livestream.de.md)
 Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
+
+## Wozu dient das Modul "Livestream"? {: #purpose}
+
+Wollen Autor:innen Veranstaltungen live in einen Kurs übertragen, machen Sie hier den Kursbaustein "Video-Livestream" verfügbar und richten den Player ein, der die Streams abspielt. Systemadministrator:innen finden die Einstellungen in der System-Administration unter:<br>
+`Administration > Module > Livestream`
 
 ## Tab Einstellungen {: #livestream_settings}
 

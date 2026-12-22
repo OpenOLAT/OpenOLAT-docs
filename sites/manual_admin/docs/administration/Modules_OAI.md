@@ -1,12 +1,5 @@
 # Module SEO / OAI-PMH metadata {: #oai_pmh}
 
-With this module, interested people also find your published learning resources outside OpenOlat: OpenOlat passes on their metadata to portals, catalogues and search engines. Portals and catalogues collect the metadata via an interface according to the "Open Archives Initiative - Protocol for Metadata Harvesting" (OAI-PMH) standard; OpenOlat actively reports the learning resources to search engines. More information about the standard can be found on the [Open Archives website](https://www.openarchives.org).
-
-![All settings of the module on one page: OAI-PMH interface with API end point, Identifier format and Set types, License as a restriction, Search Engine Optimization with Organisation name](assets/modules_oai_v2_de.png){ class="shadow lightbox" title="Page SEO / OAI-PMH metadata in the system administration · 2026.11.25" }
-
-You find the module in the system administration under:<br>
-`Administration > Modules > SEO / OAI-PMH metadata`
-
 ## Profile
 
 Name | SEO / OAI-PMH metadata
@@ -15,6 +8,15 @@ Available since | Release 17.2 (OO-6579)
 Default setting | disabled
 Controls | The passing on of the metadata of published learning resources to portals, catalogues and search engines: [How can I have my courses found by search engines?](../../manual_how-to/oai_pmh/oai_pmh.md)
 Specialty / Note | On instances operated by frentix, the default setting may differ.
+
+## What is the "SEO / OAI-PMH metadata" module for? {: #purpose}
+
+With this module, interested people also find your published learning resources outside OpenOlat: OpenOlat passes on their metadata to portals, catalogues and search engines. Portals and catalogues collect the metadata via an interface according to the "Open Archives Initiative - Protocol for Metadata Harvesting" (OAI-PMH) standard; OpenOlat actively reports the learning resources to search engines. More information about the standard can be found on the [Open Archives website](https://www.openarchives.org).
+
+You find the module in the system administration under:<br>
+`Administration > Modules > SEO / OAI-PMH metadata`
+
+![All settings of the module on one page: OAI-PMH interface with API end point, Identifier format and Set types, License as a restriction, Search Engine Optimization with Organisation name](assets/modules_oai_v2_de.png){ class="shadow lightbox" title="Page SEO / OAI-PMH metadata in the system administration · 2026.11.25" }
 
 ## Metadata prefix [:octicons-tag-16:{ title="from Release 17.2 (OO-6582)" }](https://track.frentix.com/issue/OO-6582) {: #metadataprefix}
 

@@ -1,16 +1,18 @@
 # Modul Video {: #module_video}
 
-Mit dem Modul Video legen Sie als Systemadministrator:in fest, ob Autor:innen Videos als Lernressource anlegen und im Kurs einsetzen können und in welchen Auflösungen OpenOlat hochgeladene Videos bereitstellt. Sie konfigurieren das Modul in der System-Administration unter:<br>
-`Administration > Module > Video`
-
 ## Steckbrief
 
 Name | Video
 ---------|----------
 Verfügbar seit | Release 10.5 (OO-725)
-Voreinstellung | Videoressource und Kursbaustein eingeschaltet, Transcoding ausgeschaltet
+Voreinstellung | Videoressource und Kursbaustein eingeschaltet, Transcoding (Umrechnen in weitere Auflösungen) ausgeschaltet
 Steuert | Die [Lernressource: Video](../../manual_user/learningresources/Learning_resource_Video.de.md) und den [Kursbaustein "Video"](../../manual_user/learningresources/Course_Element_Video.de.md)
 Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
+
+## Wozu dient das Modul "Video"? {: #purpose}
+
+Mit dem Modul Video legen Sie als Systemadministrator:in fest, ob Autor:innen Videos als Lernressource anlegen und im Kurs einsetzen können und in welchen Auflösungen OpenOlat hochgeladene Videos bereitstellt. Sie konfigurieren das Modul in der System-Administration unter:<br>
+`Administration > Module > Video`
 
 ## Überblick {: #overview}
 
