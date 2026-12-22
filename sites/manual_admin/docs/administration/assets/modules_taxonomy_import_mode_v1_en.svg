@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="374" viewBox="0 0 940 374" role="img" aria-label="OpenOlat creates new rows in two of the three import modes, updates existing ones in two and deletes in none">
+  <rect x="0" y="0" width="940" height="374" fill="#FFFFFF"/>
+  <text x="20" y="34" font-family="'Roboto', sans-serif" font-size="20" font-weight="700" fill="#342C24">What the import mode does</text>
+  <rect x="300" y="56" width="200" height="54" rx="8" fill="#126365"/>
+  <text x="400" y="79" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Only in the file</text>
+  <text x="400" y="98" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#FFFFFF">Status "New"</text>
+  <rect x="510" y="56" width="200" height="54" rx="8" fill="#126365"/>
+  <text x="610" y="79" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">In file and taxonomy</text>
+  <text x="610" y="98" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#FFFFFF">Status "Changed"</text>
+  <rect x="720" y="56" width="200" height="54" rx="8" fill="#126365"/>
+  <text x="820" y="79" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Only in the taxonomy</text>
+  <text x="820" y="98" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#FFFFFF">missing in the file</text>
+  <rect x="20" y="122" width="270" height="56" rx="8" fill="#E1ECEC"/>
+  <text x="34" y="155" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">Update only</text>
+  <rect x="300" y="122" width="200" height="56" rx="8" fill="#FFFFFF" stroke="#2D2926" stroke-dasharray="4 3"/>
+  <text x="400" y="155" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">is skipped</text>
+  <rect x="510" y="122" width="200" height="56" rx="8" fill="#B2CF42"/>
+  <text x="610" y="155" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#2D2926">is updated</text>
+  <rect x="720" y="122" width="200" height="56" rx="8" fill="#E1ECEC"/>
+  <text x="820" y="155" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">is kept</text>
+  <rect x="20" y="188" width="270" height="56" rx="8" fill="#E1ECEC"/>
+  <text x="34" y="221" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">Add new only</text>
+  <rect x="300" y="188" width="200" height="56" rx="8" fill="#B2CF42"/>
+  <text x="400" y="221" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#2D2926">is created</text>
+  <rect x="510" y="188" width="200" height="56" rx="8" fill="#FFFFFF" stroke="#2D2926" stroke-dasharray="4 3"/>
+  <text x="610" y="221" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">stays as it is</text>
+  <rect x="720" y="188" width="200" height="56" rx="8" fill="#E1ECEC"/>
+  <text x="820" y="221" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">is kept</text>
+  <rect x="20" y="254" width="270" height="56" rx="8" fill="#E1ECEC" stroke="#126365" stroke-width="1.5"/>
+  <text x="34" y="278" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">Add new and</text>
+  <text x="34" y="296" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">update existing</text>
+  <text x="280" y="278" text-anchor="end" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">preselected</text>
+  <rect x="300" y="254" width="200" height="56" rx="8" fill="#B2CF42"/>
+  <text x="400" y="287" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#2D2926">is created</text>
+  <rect x="510" y="254" width="200" height="56" rx="8" fill="#B2CF42"/>
+  <text x="610" y="287" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#2D2926">is updated</text>
+  <rect x="720" y="254" width="200" height="56" rx="8" fill="#E1ECEC"/>
+  <text x="820" y="287" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">is kept</text>
+  <text x="20" y="346" font-family="'Roboto', sans-serif" font-size="13" fill="#8F1F40">In every mode, the import skips rows with the status "Error" and the levels below them.</text>
+</svg>

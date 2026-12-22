@@ -82,9 +82,9 @@ Für die Fachbereiche (Taxonomieebenen) stehen diese Aktionen zur Verfügung:
 - Löschen
 - Neue Unterebene erstellen
 
-Unter den drei Punkten rechts neben dem Button "Neue Taxonomieebene erstellen" importieren Sie Taxonomieebenen oder exportieren alle. Den Export laden Sie als ZIP-Archiv herunter. Darin enthalten ist eine Excel-Tabelle mit der hierarchischen Struktur der Taxonomieebenen. Import und Export stehen nur mit dem Recht für die ganze Taxonomie zur Verfügung.
+![Buttons Ebenentyp zuweisen, Verschieben, Zusammenführen und Löschen über der Liste, rechts das Drei-Punkte-Menü einer Zeile: welche Aktionen für mehrere und welche für eine Ebene gelten](assets/catalog20_mgmt_edit_v2_de.png){ class="shadow lightbox" title="Tab Ebenen einer Taxonomie in der Katalog-Verwaltung · 2026.12.23" }
 
-![Aktionen Ebenentyp zuweisen, Verschieben, Zusammenführen, Löschen und das Zeilenmenü einer Ebene](assets/catalog20_mgmt_edit_v1_de.png){ class="shadow lightbox" title="Tab Ebenen einer Taxonomie" }
+Mit dem Recht für die ganze Taxonomie finden Sie rechts neben dem Button "Neue Taxonomieebene erstellen" zusätzlich ein Drei-Punkte-Menü. Mit "Taxonomie exportieren" laden Sie die Taxonomie als ZIP-Datei herunter, mit "Taxonomie importieren" ergänzen und aktualisieren Sie ihre Ebenen aus einer Datei. Den Ablauf beschreibt das Modul Taxonomie unter [Taxonomie importieren](../../manual_admin/administration/Modules_Taxonomy.de.md#import).
 
 
 !!! info "Wichtig"

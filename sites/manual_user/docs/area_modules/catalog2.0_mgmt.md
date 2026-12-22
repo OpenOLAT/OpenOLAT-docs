@@ -82,9 +82,9 @@ The following actions are available for the subjects (taxonomy levels):
 - Delete
 - Add new level under this one
 
-Under the three dots to the right of the "Create new taxonomy level" button, you import taxonomy levels or export them all. You download the export as a ZIP archive. It contains an Excel spreadsheet with the hierarchical structure of the taxonomy levels. Import and export are only available with the right for the entire taxonomy.
+![Buttons Assign level type, Move, Merge and Delete above the list, on the right the three-dot menu of a row: which actions apply to several levels and which to a single one](assets/catalog20_mgmt_edit_v2_en.png){ class="shadow lightbox" title="Levels tab of a taxonomy in the catalog management · 2026.12.23" }
 
-![Actions Assign level type, Move, Merge, Delete and the row menu of a level](assets/catalog20_mgmt_edit_v1_de.png){ class="shadow lightbox" title="Levels tab of a taxonomy" }
+With the right for the entire taxonomy, you also find a three-dot menu to the right of the "Create new taxonomy level" button. With "Export taxonomy" you download the taxonomy as a ZIP file, with "Import taxonomy" you extend and update its levels from a file. The module Taxonomy describes the steps under [Import taxonomy](../../manual_admin/administration/Modules_Taxonomy.md#import).
 
 
 !!! info "Important"

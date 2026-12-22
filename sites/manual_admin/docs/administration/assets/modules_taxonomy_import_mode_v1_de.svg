@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="374" viewBox="0 0 940 374" role="img" aria-label="Neue Zeilen erstellt OpenOlat in zwei der drei Importmodi, bestehende aktualisiert es in zwei, gelöscht wird in keinem">
+  <rect x="0" y="0" width="940" height="374" fill="#FFFFFF"/>
+  <text x="20" y="34" font-family="'Roboto', sans-serif" font-size="20" font-weight="700" fill="#342C24">Was der Importmodus bewirkt</text>
+  <rect x="300" y="56" width="200" height="54" rx="8" fill="#126365"/>
+  <text x="400" y="79" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Nur in der Datei</text>
+  <text x="400" y="98" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#FFFFFF">Status "Neu"</text>
+  <rect x="510" y="56" width="200" height="54" rx="8" fill="#126365"/>
+  <text x="610" y="79" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">In Datei und Taxonomie</text>
+  <text x="610" y="98" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#FFFFFF">Status "Geändert"</text>
+  <rect x="720" y="56" width="200" height="54" rx="8" fill="#126365"/>
+  <text x="820" y="79" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Nur in der Taxonomie</text>
+  <text x="820" y="98" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#FFFFFF">fehlt in der Datei</text>
+  <rect x="20" y="122" width="270" height="56" rx="8" fill="#E1ECEC"/>
+  <text x="34" y="155" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">Nur aktualisieren</text>
+  <rect x="300" y="122" width="200" height="56" rx="8" fill="#FFFFFF" stroke="#2D2926" stroke-dasharray="4 3"/>
+  <text x="400" y="155" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">wird ausgelassen</text>
+  <rect x="510" y="122" width="200" height="56" rx="8" fill="#B2CF42"/>
+  <text x="610" y="155" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#2D2926">wird aktualisiert</text>
+  <rect x="720" y="122" width="200" height="56" rx="8" fill="#E1ECEC"/>
+  <text x="820" y="155" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">bleibt erhalten</text>
+  <rect x="20" y="188" width="270" height="56" rx="8" fill="#E1ECEC"/>
+  <text x="34" y="221" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">Nur neue hinzufügen</text>
+  <rect x="300" y="188" width="200" height="56" rx="8" fill="#B2CF42"/>
+  <text x="400" y="221" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#2D2926">wird erstellt</text>
+  <rect x="510" y="188" width="200" height="56" rx="8" fill="#FFFFFF" stroke="#2D2926" stroke-dasharray="4 3"/>
+  <text x="610" y="221" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">bleibt, wie sie ist</text>
+  <rect x="720" y="188" width="200" height="56" rx="8" fill="#E1ECEC"/>
+  <text x="820" y="221" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">bleibt erhalten</text>
+  <rect x="20" y="254" width="270" height="56" rx="8" fill="#E1ECEC" stroke="#126365" stroke-width="1.5"/>
+  <text x="34" y="278" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">Neue hinzufügen und</text>
+  <text x="34" y="296" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">bestehende aktualisieren</text>
+  <text x="280" y="278" text-anchor="end" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">vorgewählt</text>
+  <rect x="300" y="254" width="200" height="56" rx="8" fill="#B2CF42"/>
+  <text x="400" y="287" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#2D2926">wird erstellt</text>
+  <rect x="510" y="254" width="200" height="56" rx="8" fill="#B2CF42"/>
+  <text x="610" y="287" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#2D2926">wird aktualisiert</text>
+  <rect x="720" y="254" width="200" height="56" rx="8" fill="#E1ECEC"/>
+  <text x="820" y="287" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">bleibt erhalten</text>
+  <text x="20" y="346" font-family="'Roboto', sans-serif" font-size="13" fill="#8F1F40">Zeilen mit dem Status "Fehler" und die Ebenen darunter lässt der Import in jedem Modus aus.</text>
+</svg>

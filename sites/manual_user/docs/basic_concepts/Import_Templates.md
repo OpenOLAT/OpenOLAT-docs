@@ -25,7 +25,6 @@ Whether you should download a template again after a change depends on its kind.
 OpenOlat creates these templates itself when you open the import or click the link. The template then contains the columns that the import expects on your instance:
 
 - **Import users**: The columns follow the user properties, that is the fields of an account such as first name or e-mail, that your instance provides for the import. The columns of the mandatory fields carry an asterisk (*).
-- **Import taxonomy**: The column names appear in the language of your user interface. For the background and teaser images of the taxonomy levels there is also a ZIP template with the folder structure.
 - **Import locations** in the Contact tracing module: The column names appear in the language of your user interface.
 - **Import topics** in the course element "Topic broker": The Excel template contains the columns of the custom fields with the input type "Text". The ZIP template for the files contains one folder per existing topic, in it one folder each for teaser image, teaser video and every custom field with the input type "File".
 
@@ -33,11 +32,12 @@ This way you always get the columns that your instance requires. If system admin
 
 ### Example files delivered with OpenOlat {: #example_files}
 
-These templates are fixed files that are delivered with the OpenOlat release. With example data, they show the format that the import of this version reads:
+With fixed example data, these templates show the format that the import of your OpenOlat version reads:
 
 - **Import questions** in the question bank and in the test editor: example questions for all ten question types of the Excel import and an example of the metadata of a question.
 - **Import events** in the course and in the Course Planner: a table with an English header row and three example events.
 - **Import** in the Course Planner: a product with two implementations including elements, courses, templates and events, plus memberships and accounts.
+- **Import taxonomy**: two level types and three taxonomy levels with German and English titles. The column names appear in the language of your user interface.
 
 If a release changes the import, the example file changes with it. The file that your instance offers therefore always matches its version.
 
@@ -51,8 +51,7 @@ You are looking for the template for a specific import: the table names for each
 Template | Where in OpenOlat | Kind | File | Description in the manual
 ---|---|---|---|---
 Accounts | `User management > Import users > Start user import`<br>Step "View examples and insert data", link "Download Excel template"<br>For administrators, user managers and role managers | created by OpenOlat for your instance | UserImportExample.xlsx | [Import users](../../manual_admin/usermanagement/Create_User.md#import_accounts)
-Taxonomy levels | In the system administration: `Administration > Modules > Taxonomy > "your taxonomy" > Tab Levels > Three-dot menu > Import taxonomy`<br>For the taxonomies of the catalog also in the catalog management: `Catalog > Catalog management > "your taxonomy" > Tab Levels > Three-dot menu > Import taxonomy`<br>Step "Insert data", section "Import taxonomy structure", next to "Template" the link "Download Excel template"<br>In the system administration for system administrators, in the catalog management for administrators and the roles selected under "Taxonomy editable by" | created by OpenOlat for your instance | TaxonomyLevelsImportTemplate.xls | [Import taxonomy](../../manual_admin/administration/Modules_Taxonomy.md#import)
-Images of the taxonomy levels | as for taxonomy levels<br>Section "Import background/teaser images", next to "Template" the link "Download .zip-Template" | created by OpenOlat for your instance | ZIP file | [Import/add background/teaser image only](../../manual_admin/administration/Modules_Taxonomy.md#import_add_media)
+Taxonomy levels | New taxonomy, in the system administration: `Administration > Modules > Taxonomy > Import taxonomy`<br>Existing taxonomy, in the system administration: `Administration > Modules > Taxonomy > "your taxonomy" > Tab Levels > Three-dot menu > Import taxonomy`<br>For the taxonomies of the catalog also in the catalog management: `Catalog > Catalog management > "your taxonomy" > Tab Levels > Three-dot menu > Import taxonomy`<br>Step "Upload file", next to "Example" the link "Download example"<br>In the system administration for system administrators, in the catalog management for administrators and the roles selected under "Taxonomy editable by" | delivered with OpenOlat | taxonomy_example.xlsx | [Import taxonomy](../../manual_admin/administration/Modules_Taxonomy.md#import)<br>[Add images](../../manual_admin/administration/Modules_Taxonomy.md#import_add_media)
 Contact tracing locations | In the system administration: `Administration > Modules > Contact tracing > Tab Locations > Import locations`<br>Step "Insert data", next to "Template" the link "Download Excel template"<br>For system administrators | created by OpenOlat for your instance | ContactTracingImportTemplate.xls | [Import locations](../../manual_admin/administration/Modules_Contact_Tracing.md#import_locations)
 Topics of the topic broker | `Course > Administration > Course editor > Course element "Topic broker" > Tab Topics > Arrow next to "Create topic" > Import topics`<br>Step "Topics", section "Topics", next to "Template" the link "topic_import_template.xlsx"<br>For course owners, in the course view also for coaches with the right "Edit topic" | created by OpenOlat for your instance | topic_import_template.xlsx | [Import topics](../learningresources/Course_Element_Topic_Broker/Topic_Broker_Setup.md#topic_broker_import_topics)
 Files of the topics | as for topics of the topic broker<br>Section "Files", next to "Template" the link "files_import_template.zip" | created by OpenOlat for your instance | files_import_template.zip | [Import topics](../learningresources/Course_Element_Topic_Broker/Topic_Broker_Setup.md#topic_broker_import_topics)
