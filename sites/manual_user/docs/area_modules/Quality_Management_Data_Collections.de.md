@@ -15,7 +15,7 @@
 
 
 * Wer Rückmeldung zur Qualität von Unterricht, Kursen, Dozierenden u.a. erhalten will, legt einem bestimmten Personenkreis einen Fragebogen (Formular-Lernressource) zum Ausfüllen vor.
-* Zum festgelegten Zeitpunkt verschickt OpenOlat E-Mails mit einem Link auf die Formular-Lernressource.
+* Zum festgelegten Zeitpunkt verschickt OpenOlat die [eingerichtete Einladung](#tab_reminders) per E-Mail, mit einem Link auf die Formular-Lernressource.
 * Das Qualitätsmanagement wertet die Eingaben der Teilnehmer:innen aus, z.B. auch über verschiedene Kurse hinweg.
 * Am Ende erzeugt OpenOlat einen Report, auf den ein bestimmbarer Personenkreis Zugriff erhält.
 * Datenerhebungen legen Qualitätsverwalter:innen und Administrator:innen im Qualitätsmanagement an.
@@ -30,26 +30,31 @@
 
 ## Neue Datenerhebung erstellen [:octicons-tag-16:{ title="ab Release 13.0 (OO-3685)" }](https://track.frentix.com/issue/OO-3685) {: #create_data_collections}
 
-Wer eine Befragung plant, legt dafür eine Datenerhebung an. Qualitätsverwalter:innen und Administrator:innen sehen in der Hauptnavigation das Qualitätsmanagement und öffnen dort im Abschnitt "Datenerhebungen" die Liste der Datenerhebungen:<br>
+Wer eine Befragung plant, legt dafür eine Datenerhebung an. Sie brauchen dazu die Rolle Qualitätsverwalter:in oder Administrator:in und ein Formular. Das Qualitätsmanagement öffnen Sie in der Hauptnavigation, bei wenig Platz im Menü "Mehr" am rechten Rand. Im Abschnitt "Datenerhebungen" gelangen Sie zur Liste:<br>
 `Qualitätsmanagement > Datenerhebungen > Button "Datenerhebung erstellen"`
 
-![Abschnitt Datenerhebungen und Eintrag Qualitätsmanagement im Menü Mehr markiert](assets/quality_management_data_collection_v1_de.png){ class="shadow lightbox" title="Startseite des Qualitätsmanagements" }
+![Der Weg zu den Datenerhebungen: im Menü Mehr das Qualitätsmanagement öffnen, dort den Abschnitt Datenerhebungen](assets/quality_management_data_collection_v2_de.png){ class="shadow lightbox" title="Startseite des Qualitätsmanagements · 2026.12.22" }
 
-![Button Datenerhebung erstellen markiert, über der leeren Liste der Datenerhebungen mit den Statusfiltern Alle bis Abgeschlossen](assets/quality_management_data_collection_create_v1_de.png){ class="shadow lightbox" title="Liste der Datenerhebungen" }
+![Mit dem Button Datenerhebung erstellen über der Liste beginnt eine neue Datenerhebung, die Liste zeigt den Status der bestehenden](assets/quality_management_data_collection_create_v2_de.png){ class="shadow lightbox" title="Liste der Datenerhebungen · 2026.12.22" }
 
-Als Erstes wählen Sie eine vorhandene Formular-Lernressource oder erstellen eine neue.
+Als Erstes wählen Sie im Dialog "Formular auswählen" das Formular, das die Befragten ausfüllen. Der Dialog öffnet in der Ansicht "Meine Einträge" mit den Formularen, deren Besitzer:in Sie sind. Unter "Alle", "Für mich freigegeben" und "Suchen" finden Sie auch Formulare anderer Besitzer:innen, die für Sie zum Einbinden freigegeben sind. Die Bedingungen dafür stehen unter [Formulare anderer Personen verwenden](Quality_Management_Surveys.de.md#forms_of_other_owners). Klicken Sie auf die Zeile des Formulars und dann auf "Auswählen". [:octicons-tag-16:{ title="ab Release 21.2.1 (OO-10204)" }](https://track.frentix.com/issue/OO-10204)
 
-![Formular-Lernressourcen zur Auswahl und die Buttons Erstellen und Datei importieren](assets/quality_management_data_collection_select_form_v2_de.png){ class="shadow lightbox" title="Dialog Formular auswählen · 2026.11.10" }
+Im Dialog wählen Sie aus vorhandenen Formularen. Ein neues Formular legen Sie vorher im [Autorenbereich](Authoring/index.de.md) an: `Autorenbereich > Erstellen > Formular`. Qualitätsverwalter:innen brauchen dafür zusätzlich die Rolle Autor:in. Zeigt der Dialog "Noch kein Formular vorhanden", legen Sie zuerst ein Formular an.
 
-Die Datenerhebung richten Sie anschliessend in fünf Tabs ein. Zum festgelegten Zeitpunkt verschickt OpenOlat E-Mails mit einem Link zum Formular an die Teilnehmer:innen. Am Ende erzeugt OpenOlat einen Report, auf den die im Tab "Berechtigungen Report" genannten Personen zugreifen. Qualitätsverwalter:innen und Administrator:innen sehen zusätzlich den Tab "Report" mit dem aktuellen Stand, sobald die Datenerhebung läuft.
+Für eine Datenerhebung empfiehlt OpenOlat ein Formular mit dem Status "Veröffentlicht" und dem Verwendungszweck "Einbindung". Weicht das gewählte Formular davon ab, zeigt der Dialog den Tipp "Wir empfehlen, eine Lernressource mit folgenden Einstellungen zu benutzen:" und nennt die fehlenden Einstellungen. Mit "Auswählen" übernehmen Sie das Formular trotzdem, auch mit dem Verwendungszweck "Eigenständig". Was der Verwendungszweck bedeutet und wie Sie die Liste filtern, steht unter [Lernressource auswählen](../learningresources/General_Configuration_of_Course_Elements.de.md#select_learning_resource).
 
-![Titel, Zeitraum Von und Bis, verknüpftes Formular, Organisationen, Gegenstandsart und Kurs, darüber die fünf Tabs und der Status Vorbereitung](assets/quality_management_data_collection_config_v2_de.png){ class="shadow lightbox" title="Tab Konfiguration einer Datenerhebung · 2026.11.10" }
+![Die Ansichten im Dialog führen zu eigenen und freigegebenen Formularen, der Tipp nennt vor dem Auswählen, welche Einstellungen dem Formular fehlen](assets/quality_management_data_collection_select_form_v3_de.png){ class="shadow lightbox" title="Dialog Formular auswählen · 2026.12.22" }
 
+Die Datenerhebung richten Sie anschliessend in fünf Tabs ein. Ist im Tab "Erinnerungen" eine Einladung eingerichtet, erhalten die Teilnehmer:innen zum festgelegten Zeitpunkt eine E-Mail mit dem Link zum Formular. Am Ende erzeugt OpenOlat einen Report, auf den die im Tab "Berechtigungen Report" genannten Personen zugreifen. Qualitätsverwalter:innen und Administrator:innen sehen zusätzlich den Tab "Report" mit dem aktuellen Stand, sobald die Datenerhebung läuft.
 
 
 ### Tab "Konfiguration" {: #tab_config}
 
-Hier legen Sie fest, welches Formular die Teilnehmenden in welchem Zeitraum ausfüllen. Läuft die Datenerhebung, füllen alle Teilnehmenden im angegebenen Zeitraum das hier ausgewählte Formular aus und geben es ab. Nach Ablauf dieser Frist ist keine Abgabe mehr möglich.
+Hier legen Sie fest, welches Formular die Teilnehmenden in welchem Zeitraum ausfüllen. Abgeben können sie es bis zum Zeitpunkt im Feld "Bis".
+
+Möchten Sie die Befragung mit einem anderen Formular durchführen, klicken Sie beim Feld "Formular" auf "Ersetzen". Sie wählen das Formular im Dialog "Formular auswählen" und übernehmen es im Tab mit "Speichern". Den Button "Ersetzen" sehen Sie, solange die Datenerhebung den Status "Vorbereitung" hat. Hat sie schon den Status "Vorbereitet", setzen Sie sie zuerst über den Status-Button zurück auf "Vorbereitung". Was die Status bedeuten, steht unter [Datenerhebung ausführen](#execute_data_collection).
+
+![Titel, Zeitraum Von und Bis, verknüpftes Formular, Organisationen, Gegenstandsart und Kurs, darüber die fünf Tabs und der Status Vorbereitung](assets/quality_management_data_collection_config_v2_de.png){ class="shadow lightbox" title="Tab Konfiguration einer Datenerhebung · 2026.11.10" }
 
 Nach Ende der Abgabefrist steht der Report allen Personen zur Verfügung, die im Tab "Berechtigungen Report" aufgelistet sind.
 
@@ -64,8 +69,7 @@ Mit dem Button "Teilnehmer:innen hinzufügen" suchen Sie Benutzer:innen oder üb
 
 #### Öffentlicher Zugang [:octicons-tag-16:{ title="ab Release 20.1 (OO-8330)" }](https://track.frentix.com/issue/OO-8330) {: #public_access}
 
-Möchten Sie auch Personen ohne OpenOlat-Konto befragen, etwa die Gäste einer Veranstaltung, schalten Sie im Abschnitt "Öffentlicher Zugang" den Schalter "Zugang über öffentlichen Link" ein. OpenOlat trägt im Feld "Link" einen zufälligen Wert ein, der den Schluss des Links bildet. Sie können ihn ändern. Das Feld "Vorschau" zeigt den vollständigen Link, mit "Speichern" übernehmen Sie die Einstellung. Jede Person, die den Link öffnet, nimmt an der Datenerhebung teil, ohne in OpenOlat registriert zu sein. Den Schalter ändern Sie, solange die Datenerhebung den Status "Vorbereitung" oder "Vorbereitet" hat.
-
+Möchten Sie auch Personen ohne OpenOlat-Konto befragen, etwa die Gäste einer Veranstaltung, schalten Sie im Abschnitt "Öffentlicher Zugang" den Schalter "Zugang über öffentlichen Link" ein. OpenOlat trägt im Feld "Link" einen zufälligen Wert ein, der den Schluss des Links bildet. Sie können ihn ändern. Das Feld "Vorschau" zeigt den vollständigen Link, mit "Speichern" übernehmen Sie die Einstellung. Jede Person, die den Link öffnet, nimmt an der Datenerhebung teil, ohne in OpenOlat registriert zu sein. Den Schalter ändern Sie, solange die Datenerhebung den Status "Vorbereitung" oder "Vorbereitet" hat.<br>
 Neben dem Link kopieren Sie ihn mit "In Zwischenablage kopieren" oder zeigen ihn mit "QR-Code anzeigen" als QR-Code. Mit "PNG herunterladen" speichern Sie den QR-Code als Bild. Zeigen Sie ihn zum Beispiel am Ende einer Veranstaltung auf einer Folie, nehmen die Anwesenden direkt am Telefon an der Umfrage teil. Mehr dazu unter [Links kopieren und als QR-Code weitergeben](../basic_concepts/Navigation.de.md#url_field). [:octicons-tag-16:{ title="ab Release 21.1.2 (OO-9982)" }](https://track.frentix.com/issue/OO-9982)
 
 
@@ -119,7 +123,7 @@ Je Rubrik berechnet OpenOlat aus den Antworten aller Befragten auf alle Fragen d
 
 Sobald die Datenerhebung läuft, zeigt OpenOlat Qualitätsverwalter:innen und Administrator:innen den Tab "Report". Er fasst die Ergebnisse der Datenerhebung mit ihren Kennzahlen zusammen. Mit "Drucken", "Export PDF" und "Export Excel" geben Sie den Report aus, etwa für eine Besprechung.
 
-![Kennzahlen einer abgeschlossenen Datenerhebung von Titel bis Bearbeitungsdauer, darüber die Buttons Drucken, Export PDF und Export Excel und vier Unter-Tabs](assets/quality_management_data_collection_report_v1_de.png){ class="shadow lightbox" title="Tab Report einer abgeschlossenen Datenerhebung" }
+![Der Report zeigt die Kennzahlen einer Datenerhebung auf einen Blick, etwa Zeitraum und Rücklaufquote, darüber die Buttons Drucken, Export PDF und Export Excel](assets/quality_management_data_collection_report_v2_de.png){ class="shadow lightbox" title="Tab Report einer abgeschlossenen Datenerhebung · 2026.12.22" }
 
 [Zum Seitenanfang ^](#Quality_Management_Data_Collections)
 
@@ -153,7 +157,7 @@ OpenOlat startet eine Datenerhebung mit dem Status "Vorbereitet" automatisch, so
 
 OpenOlat schliesst eine Datenerhebung automatisch ab, sobald ihr Zeitfenster abgelaufen ist.
 
-![Status Abgeschlossen und der Pfad Qualitätsmanagement, Datenerhebungen in der Brotkrumen-Navigation markiert](assets/quality_management_closed_v1_de.png){ class="shadow lightbox" title="Konfiguration einer abgeschlossenen Datenerhebung" }
+![Am Status Abgeschlossen links oben erkennen Sie, dass die Datenerhebung beendet ist, Titel und Zeitraum sind gesperrt](assets/quality_management_closed_v2_de.png){ class="shadow lightbox" title="Konfiguration einer abgeschlossenen Datenerhebung · 2026.12.22" }
 
 Den Status "Abgeschlossen" behält eine Datenerhebung dauerhaft.
 
@@ -174,10 +178,15 @@ Eine laufende Datenerhebung schliessen Sie auch von Hand ab, ohne das Ende des Z
 
 ## Weiterführende Informationen {: #further_information}
 
+**Auf dieser Seite erwähnt**<br>
+[Qualitätsmanagement: Umfragen >](Quality_Management_Surveys.de.md)<br>
+[Autorenbereich - Übersicht >](Authoring/index.de.md)<br>
+[Kursbausteine im Kurseditor >](../learningresources/General_Configuration_of_Course_Elements.de.md)<br>
 [Navigation >](../basic_concepts/Navigation.de.md)<br>
 [Qualitätsmanagement: Massnahmen (To-dos) >](Quality_Management_To-dos.de.md)<br>
-[Qualitätsmanagement: Umfragen >](Quality_Management_Surveys.de.md)<br>
-[Formular als Rubrik-Bewertung >](../learningresources/Forms_in_Rubric_Scoring.de.md)<br>
+[Formular als Rubrik-Bewertung >](../learningresources/Forms_in_Rubric_Scoring.de.md)
+
+**Weiterführend**<br>
 [Qualitätsmanagement: Übersicht >](Quality_Management/index.de.md)<br>
 [Qualitätsmanagement: Datenerhebungsgeneratoren >](Quality_Management_Data_Collection_Generators.de.md)<br>
 [Qualitätsmanagement: Analyse >](Quality_Management_Analysis.de.md)

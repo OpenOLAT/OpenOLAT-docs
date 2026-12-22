@@ -20,23 +20,36 @@ A survey in quality management is based on a form learning resource. You do not 
 
 ## Where are the forms created?
 
-You create the form learning resources for quality management [in the authoring area](../area_modules/Authoring/index.md), just like all other learning resources.
+You create the form learning resources for quality management with the role Author [in the authoring area](../area_modules/Authoring/index.md), just like all other learning resources: `Authoring > Create > Form`. You then select the form in quality management:
 
-When creating a data collection or a data collection generator, it is also possible to switch to the authoring area and create a form learning resource there.
+* **[Data collection](../area_modules/Quality_Management_Data_Collections.md):** in the dialog "Select form"<br>
+`Quality management > Data collections > Button "Create data collection"`
+* **[Data collection generator](../area_modules/Quality_Management_Data_Collection_Generators.md):** in the dialog "Select"<br>
+`Quality management > Data collection generators > "Your generator" > Tab "Configuration" > Button "Select"`<br>
+In this dialog, with the role Author you can also create a new form directly, with "Create" or "Import file".
 
 
 
 ## Who creates the forms for quality management?
 
-All authors create form learning resources for quality management, not only persons with the role Quality manager. Every form an author creates can be used in quality management as soon as it is shared for this.
+Authors create the form learning resources for quality management. Every form an author creates can be used in quality management as soon as it is [shared](#forms_of_other_owners) for this.
 
-Quality managers often formulate their quality control questions themselves and create the form learning resource for this themselves. They do not need the role Author for this: in the dialog for selecting the form ("Select form" for a data collection, "Select" for a generator), the buttons "Create" and "Import file" are available to them.
+With the role Quality manager, you select existing forms in quality management. If you want to formulate the questions yourself and create the form for them, you additionally need the role Author.
 
-Quality managers can also integrate existing form learning resources of other authors into their data collections. Such a form only appears in the selection dialog if it has the status "Published" and its owners have set the option "embed". If quality managers also have the role Author, they see such forms from the status "Review" onwards.
 
-Conversely, other authors only find the forms of the quality managers once their owners grant them at least one right. Owners of a learning resource set these shares here:<br>
+### Using forms of other persons {: #forms_of_other_owners}
+
+In the dialog "Select form" of a data collection, you find the form of another person under "Shared with me" and "All" if all three conditions are met: [:octicons-tag-16:{ title="from Release 21.2.1 (OO-10204)" }](https://track.frentix.com/issue/OO-10204)
+
+* The owners have set the option "embed".
+* The form belongs to an organisation in which you are a quality manager. If you are only an administrator, the organisation in which you have this role applies.
+* The form has the [status](../learningresources/Access_configuration.md#access-configuration) "Review", "Access for coach" or "Published".
+
+In the dialog "Select" of a data collection generator, quality managers see such a form if the option "embed" is set and it has the status "Published". If they also have the role Author, they see it from the status "Review" onwards.
+
+The owners of the form set the option "embed" here:<br>
 `Learning resource > Administration > Settings > Tab "Share" > Options under "Authors can ..."`<br>
-What the options "embed", "copy" and "export content" allow is described in the section [Administrative access](../learningresources/Access_configuration.md#administrative-release).
+You share your own forms in the same way. Other authors find a form as soon as at least one of the options is set. What the options "embed", "copy" and "export content" allow is described in the section [Administrative access](../learningresources/Access_configuration.md#administrative-release).
 
 
 ## What should a quality management form incorporate?
@@ -45,7 +58,7 @@ You create learning resources of the type "Form" in the authoring area and build
 
 A rubric element with a Likert scale is often used. Fields for free text entries can be used to enable personal comments. If no fields for entering the name are created, the survey remains anonymous.
 
-![Rubric element with a five-step scale from not at all to very good and a question on lesson preparation, on the right the inspector Rubric with the tabs General and Advanced](assets/quality_management_rubric_v1_de.png){ class="shadow lightbox" title="Form editor of a form learning resource" }
+![A rubric element combines a question with a five-step scale, here on the preparation of the class, on the right the inspector with type and number of steps](assets/quality_management_rubric_v2_en.png){ class="shadow lightbox" title="Form editor of a form learning resource · 2026.12.22" }
 
 If a form is used for surveys as part of quality management, a uniform form is required for all participants and courses. The questions included should be formulated in general terms accordingly and adapted to the respective purpose, e.g.
 
@@ -67,12 +80,16 @@ If you want to work with new form learning resources, you can copy the previous 
 
 ## Further information {: #further_information}
 
+**Mentioned on this page**<br>
 [Course Element "Form" >](../learningresources/Course_Element_Form.md)<br>
 [Course Element "Survey" >](../learningresources/Course_Element_Survey.md)<br>
 [Authoring - Overview >](../area_modules/Authoring/index.md)<br>
-[The form editor >](../learningresources/Form_Editor/index.md)<br>
-[Quality Management: Overview >](../area_modules/Quality_Management/index.md)<br>
 [Quality Management: Data collections >](../area_modules/Quality_Management_Data_Collections.md)<br>
-[Quality Management: Data Collection Generators >](../area_modules/Quality_Management_Data_Collection_Generators.md)
+[Quality Management: Data Collection Generators >](../area_modules/Quality_Management_Data_Collection_Generators.md)<br>
+[Access configuration >](../learningresources/Access_configuration.md)<br>
+[The form editor >](../learningresources/Form_Editor/index.md)
+
+**Further reading**<br>
+[Quality Management: Overview >](../area_modules/Quality_Management/index.md)
 
 [To the top of the page ^](#Quality_Management_Surveys)

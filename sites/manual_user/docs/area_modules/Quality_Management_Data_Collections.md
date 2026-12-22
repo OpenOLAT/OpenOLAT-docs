@@ -15,7 +15,7 @@
 
 
 * If you want feedback on the quality of teaching, courses, lecturers, etc., you give a questionnaire (form learning resource) to a specific group of people to complete.
-* At the specified time, OpenOlat sends emails with a link to the form learning resource.
+* At the specified time, OpenOlat sends the [invitation you have set up](#tab_reminders) by email, with a link to the form learning resource.
 * The quality management evaluates the participants' entries, e.g. also across different courses.
 * At the end, OpenOlat generates a report which a definable group of people can access.
 * Quality managers and administrators create data collections in the quality management.
@@ -30,26 +30,31 @@
 
 ## Create new data collection [:octicons-tag-16:{ title="from Release 13.0 (OO-3685)" }](https://track.frentix.com/issue/OO-3685) {: #create_data_collections}
 
-If you plan a survey, you create a data collection for it. Quality managers and administrators see the quality management in the main navigation and open the list of data collections there in the section "Data collections":<br>
+If you plan a survey, you create a data collection for it. For this, you need the role Quality manager or Administrator and a form. You open the quality management in the main navigation or, if space is limited, in the menu "More" on the far right. In the section "Data collections" you get to the list:<br>
 `Quality management > Data collections > Button "Create data collection"`
 
 ![Section Data collections on the start page of the quality management and the menu More in the main navigation highlighted](assets/quality_management_data_collection_v1_en.png){ class="shadow lightbox" title="Start page of the quality management · 2026.11.10" }
 
 ![Button Create data collection highlighted, above the list of data collections with the status filters All to Done](assets/quality_management_data_collection_create_v1_en.png){ class="shadow lightbox" title="List of data collections · 2026.11.10" }
 
-First, you select an existing form learning resource or create a new one.
+First, in the dialog "Select form", you select the form that the respondents complete. The dialog opens in the view "My entries" with the forms you own. Under "All", "Shared with me" and "Search" you also find forms of other owners that are shared with you for embedding. The conditions for this are described under [Using forms of other persons](Quality_Management_Surveys.md#forms_of_other_owners). Click the row of the form and then "Select". [:octicons-tag-16:{ title="from Release 21.2.1 (OO-10204)" }](https://track.frentix.com/issue/OO-10204)
 
-![Form learning resources to choose from and the buttons Create and Import file](assets/quality_management_data_collection_select_form_v1_en.png){ class="shadow lightbox" title="Dialog Select form · 2026.11.09" }
+In the dialog, you choose from existing forms. You create a new form beforehand in the [authoring area](Authoring/index.md): `Authoring > Create > Form`. Quality managers additionally need the role Author for this. If the dialog shows "No form yet", create a form first.
 
-You then set up the data collection in five tabs. At the specified time, OpenOlat sends emails with a link to the form to the participants. At the end, OpenOlat generates a report which the persons named in the tab "Report access" can access. Quality managers and administrators also see the tab "Report" with the current state as soon as the data collection is running.
+For a data collection, OpenOlat recommends a form with the status "Published" and the usage "Embedding". If the selected form differs from this, the dialog shows the tip "We recommend using a learning resource with the following settings:" and names the missing settings. With "Select" you use the form anyway, even with the usage "Standalone". What the usage means and how you filter the list is described under [Selecting a learning resource](../learningresources/General_Configuration_of_Course_Elements.md#select_learning_resource).
 
-![Title, period From and To, linked form, organisations, topic type and course, above it the five tabs and the status Preparation](assets/quality_management_data_collection_config_v1_en.png){ class="shadow lightbox" title="Tab Configuration of a data collection · 2026.11.09" }
+![The views in the dialog lead to your own and to shared forms, the tip names which settings the form lacks before you select it](assets/quality_management_data_collection_select_form_v3_en.png){ class="shadow lightbox" title="Dialog Select form · 2026.12.22" }
 
+You then set up the data collection in five tabs. If an invitation is set up in the tab "Reminders", the participants receive an email with the link to the form at the specified time. At the end, OpenOlat generates a report which the persons named in the tab "Report access" can access. Quality managers and administrators also see the tab "Report" with the current state as soon as the data collection is running.
 
 
 ### Tab "Configuration" {: #tab_config}
 
-Here you define which form the participants complete in which period. While the data collection is running, all participants complete and submit the form selected here during the specified period. After this deadline, it is no longer possible to submit the form.
+Here you define which form the participants complete in which period. They can submit it until the time in the field "To".
+
+If you want to run the survey with a different form, click "Replace" next to the field "Form". You select the form in the dialog "Select form" and apply it in the tab with "Save". You see the button "Replace" as long as the data collection has the status "Preparation". If it already has the status "Prepared", first set it back to "Preparation" via the status button. What the statuses mean is described under [Execute data collection](#execute_data_collection).
+
+![Title, period From and To, linked form, organisations, topic type and course, above it the five tabs and the status Preparation](assets/quality_management_data_collection_config_v1_en.png){ class="shadow lightbox" title="Tab Configuration of a data collection · 2026.11.09" }
 
 At the end of the submission period, the report is available to all persons listed in the tab "Report access".
 
@@ -64,8 +69,7 @@ With the button "Add participants" you search for users or take over the members
 
 #### Public access [:octicons-tag-16:{ title="from Release 20.1 (OO-8330)" }](https://track.frentix.com/issue/OO-8330) {: #public_access}
 
-If you also want to survey persons without an OpenOlat account, for example the guests of an event, switch on "Allow access via public link" in the section "Public access". OpenOlat enters a random value in the field "Link" that forms the end of the link. You can change it. The field "Preview" shows the complete link, and "Save" applies the setting. Any person who opens the link takes part in the data collection without being registered in OpenOlat. You change the switch as long as the data collection has the status "Preparation" or "Prepared".
-
+If you also want to survey persons without an OpenOlat account, for example the guests of an event, switch on "Allow access via public link" in the section "Public access". OpenOlat enters a random value in the field "Link" that forms the end of the link. You can change it. The field "Preview" shows the complete link, and "Save" applies the setting. Any person who opens the link takes part in the data collection without being registered in OpenOlat. You change the switch as long as the data collection has the status "Preparation" or "Prepared".<br>
 Next to the link, you copy it with "Copy to clipboard" or show it as a QR code with "Show QR code". With "Download PNG" you save the QR code as an image. If you show it on a slide at the end of an event, for example, the people present take part in the survey directly on their phone. More on this under [Copy links and pass them on as a QR code](../basic_concepts/Navigation.md#url_field). [:octicons-tag-16:{ title="from Release 21.1.2 (OO-9982)" }](https://track.frentix.com/issue/OO-9982)
 
 
@@ -119,7 +123,7 @@ For each rubric, OpenOlat calculates the average from the answers of all respond
 
 As soon as the data collection is running, OpenOlat shows quality managers and administrators the tab "Report". It summarises the results of the data collection with their key figures. With "Print", "Export PDF" and "Export Excel" you output the report, for example for a meeting.
 
-![Key figures of a finished data collection from title to processing time, above them the buttons Print, Export PDF and Export Excel and four sub-tabs](assets/quality_management_data_collection_report_v1_de.png){ class="shadow lightbox" title="Tab Report of a finished data collection" }
+![The report shows the key figures of a data collection at a glance, such as period and return rate, above them the buttons Print, Export PDF and Export Excel](assets/quality_management_data_collection_report_v2_en.png){ class="shadow lightbox" title="Tab Report of a finished data collection · 2026.12.22" }
 
 [To the top of the page ^](#Quality_Management_Data_Collections)
 
@@ -153,7 +157,7 @@ OpenOlat starts a data collection with the status "Prepared" automatically as so
 
 OpenOlat finishes a data collection automatically as soon as its time window has expired.
 
-![Status Done and the path Quality management, Data collections in the breadcrumb navigation highlighted](assets/quality_management_closed_v1_de.png){ class="shadow lightbox" title="Configuration of a finished data collection" }
+![The status Done at the top left shows that the data collection is finished, title and period are locked](assets/quality_management_closed_v2_en.png){ class="shadow lightbox" title="Configuration of a finished data collection · 2026.12.22" }
 
 A data collection keeps the status "Done" permanently.
 
@@ -174,10 +178,15 @@ You can also finish a running data collection manually, without waiting for the 
 
 ## Further information {: #further_information}
 
+**Mentioned on this page**<br>
+[Quality Management: Surveys >](Quality_Management_Surveys.md)<br>
+[Authoring - Overview >](Authoring/index.md)<br>
+[Course elements in the Course editor >](../learningresources/General_Configuration_of_Course_Elements.md)<br>
 [Navigation >](../basic_concepts/Navigation.md)<br>
 [Quality Management: Actions (To-dos) >](Quality_Management_To-dos.md)<br>
-[Quality Management: Surveys >](Quality_Management_Surveys.md)<br>
-[Forms in Rubric Scoring >](../learningresources/Forms_in_Rubric_Scoring.md)<br>
+[Form as Rubric Assessment >](../learningresources/Forms_in_Rubric_Scoring.md)
+
+**Further reading**<br>
 [Quality Management: Overview >](Quality_Management/index.md)<br>
 [Quality Management: Data Collection Generators >](Quality_Management_Data_Collection_Generators.md)<br>
 [Quality Management: Analysis >](Quality_Management_Analysis.md)
