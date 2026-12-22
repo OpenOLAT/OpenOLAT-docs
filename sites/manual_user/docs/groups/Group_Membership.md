@@ -68,7 +68,7 @@ Group coaches can also add a person directly to several groups, e.g. if an assig
 
 ![Three selected groups, above them the buttons for the selection, among them "Manage members"](assets/group_membership_select_several_groups_v1_en.png){ class="shadow lightbox" title="My groups tab in the Groups area · 2026.12.18" }
 
-Select "Manage members" here. A pop-up menu opens in which the members of all selected groups are listed together. Use the corresponding buttons to add further participants or coaches to all selected groups or to place them on the waiting list.
+Select "Manage members" here. A pop-up menu opens in which the members of all selected groups are listed together. Use "Add coach" and "Add participant" to add further people to all selected groups. Use "Add to waiting list" to place them on the waiting list of these groups instead.
 
 ![Buttons "Add coach", "Add participant" and "Add to waiting list" above the members of the selected groups](assets/group_membership_manage_members_v1_en.png){ class="shadow lightbox" title="Manage members dialog · 2026.12.18" }
 

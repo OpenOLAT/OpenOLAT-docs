@@ -68,7 +68,7 @@ Gruppenbetreuer:innen können eine Person auch direkt in mehrere Gruppen eintrag
 
 ![Drei ausgewählte Gruppen, darüber die Buttons für die Auswahl, darunter "Konten verwalten"](assets/Mehrere_Gruppen_waehlen.png){ class="shadow lightbox" title="Tab Meine Gruppen im Bereich Gruppen" }
 
-Wählen Sie hier "Konten verwalten". Es öffnet sich ein Popup-Menü, in dem die Mitglieder aller selektierten Gruppen gemeinsam aufgeführt sind. Nutzen Sie die entsprechenden Buttons, um weitere Teilnehmende oder Betreuende allen gewählten Gruppen hinzuzufügen bzw. diese auf die Warteliste zu setzen.
+Wählen Sie hier "Konten verwalten". Es öffnet sich ein Popup-Menü, in dem die Mitglieder aller selektierten Gruppen gemeinsam aufgeführt sind. Mit "Betreuer:in hinzufügen" und "Teilnehmer:in hinzufügen" tragen Sie weitere Personen in alle gewählten Gruppen ein. Mit "Auf Warteliste setzen" kommen die Personen stattdessen auf die Warteliste dieser Gruppen.
 
 ![Buttons "Betreuer:in hinzufügen", "Teilnehmer:in hinzufügen" und "Auf Warteliste setzen" über den Mitgliedern der ausgewählten Gruppen](assets/group_membership_manage_members_v1_de.png){ class="shadow lightbox" title="Dialog Konten verwalten · 2026.12.18" }
 
