@@ -91,13 +91,13 @@ c) im Abschnitt "Alle Dateien anzeigen" klicken
 
 ![Drei markierte Wege zum Bereich Dateien im Cockpit: Schnellzugriff-Button Dateien, Titel des Abschnitts Dateien und Link Alle Dateien anzeigen](assets/Projekte_Dateien_abc.jpg){ class="shadow lightbox" title="Cockpit eines Projekts" }
 
-Beachten Sie, dass Sie auf der Übersichtsseite aller Dateien zwischen der Ansicht der Karten und der Listenansicht wechseln können.
+Auf der Übersichtsseite aller Dateien wechseln Sie die Darstellung mit den beiden Buttons rechts oben: "Listenansicht" zeigt Karten, "Tabellenansicht" zeigt eine Tabelle.
 
-![Markierte Umschalt-Buttons für Karten- und Listenansicht rechts oberhalb der Dateien im Bereich Dateien](assets/projekte_dateien_kartenansicht_v1_de.png){ class="shadow lightbox" title="Kartenansicht im Bereich Dateien" }
+![Markierte Umschalt-Buttons für Karten- und Tabellenansicht rechts oberhalb der Dateien im Bereich Dateien](assets/projekte_dateien_kartenansicht_v1_de.png){ class="shadow lightbox" title="Kartenansicht im Bereich Dateien" }
 
 Unter den 3 Punkten am Ende jedes Listeneintrags finden Sie weitere Optionen.
 
-![3-Punkte-Menü am Zeilenende einer Datei in der Listenansicht mit den Optionen zum Öffnen, Bearbeiten, Herunterladen und Löschen](assets/projekte_dateien_liste_v1_de.png){ class="shadow lightbox" title="Listenansicht im Bereich Dateien" }
+![3-Punkte-Menü am Zeilenende einer Datei in der Tabellenansicht mit den Optionen zum Öffnen, Bearbeiten, Herunterladen und Löschen](assets/projekte_dateien_liste_v1_de.png){ class="shadow lightbox" title="Tabellenansicht im Bereich Dateien" }
 
 Zum Ausklappen der Buttons zum Filtern klicken Sie auf den kleinen Pfeil in der Mitte oberhalb der Liste.
 
@@ -136,9 +136,9 @@ Wenden Sie sich ggf. an Ihre Systemadministrator:innen.
 
 Zum Löschen einer Datei klicken Sie auf die 3 Punkte am Ende einer Zeile und dann auf "Löschen". Die Datei erscheint dann nur noch unter dem Tab "Gelöscht". Sie kann innerhalb eines gewissen Zeitraums wieder hergestellt werden.
 
-![Eintrag Löschen im 3-Punkte-Menü am Zeilenende einer Datei in der Listenansicht des Bereichs Dateien](assets/project_files_delete_v1_de.png){ class="shadow lightbox" title="3-Punkte-Menü einer Datei im Bereich Dateien" }
+![Eintrag Löschen im 3-Punkte-Menü am Zeilenende einer Datei in der Tabellenansicht des Bereichs Dateien](assets/project_files_delete_v1_de.png){ class="shadow lightbox" title="3-Punkte-Menü einer Datei im Bereich Dateien" }
 
-Wollen Sie mehrere Dateien auf einmal löschen (Sammelaktion), dann wählen Sie die Listenansicht und markieren die gewünschten Checkboxen am Anfang der Zeilen. Dadurch wird ein Button "Löschen" oberhalb der Liste eingeblendet.
+Wollen Sie mehrere Dateien auf einmal löschen (Sammelaktion), dann wählen Sie die Tabellenansicht und markieren die gewünschten Checkboxen am Anfang der Zeilen. Dadurch wird ein Button "Löschen" oberhalb der Liste eingeblendet.
 
 ![Button Löschen oberhalb der Dateiliste, nachdem Dateien über die Checkboxen am Zeilenanfang ausgewählt wurden](assets/project_files_delete_several_v1_de.png){ class="shadow lightbox" title="Sammelaktion Löschen im Bereich Dateien" }
 

@@ -91,13 +91,13 @@ c) Click on "Show all files" in the section
 
 ![Three marked ways to the Files area in the cockpit: Quick start button Files, title of the section Files and link Show all files](assets/Projekte_Dateien_abc.jpg){ class="shadow lightbox" title="Cockpit of a project" }
 
-Note that you can switch between the card view and the list view on the overview page of all files.
+On the overview page of all files, you change the display with the two buttons at the top right: "List view" shows cards, "Table view" shows a table.
 
-![Marked toggle buttons for card view and list view at the top right above the files in the Files area](assets/projekte_dateien_kartenansicht_v1_de.png){ class="shadow lightbox" title="Card view in the Files area" }
+![Marked toggle buttons for card view and table view at the top right above the files in the Files area](assets/projekte_dateien_kartenansicht_v1_de.png){ class="shadow lightbox" title="Card view in the Files area" }
 
 You will find more options under the 3 dots at the end of each list entry.
 
-![3-dot menu at the end of the line of a file in the list view with the options for opening, editing, downloading and deleting](assets/projekte_dateien_liste_v1_de.png){ class="shadow lightbox" title="List view in the Files area" }
+![3-dot menu at the end of the line of a file in the table view with the options for opening, editing, downloading and deleting](assets/projekte_dateien_liste_v1_de.png){ class="shadow lightbox" title="Table view in the Files area" }
 
 To expand the filter buttons, click on the small arrow in the centre above the list.
 
@@ -136,9 +136,9 @@ If necessary, contact your system administrators.
 
 To delete a file, click on the 3 dots at the end of a line and then on "Delete". The file then only appears under the tab "Deleted". It can be restored within a certain period of time.
 
-![Entry Delete in the 3-dot menu at the end of the line of a file in the list view of the Files area](assets/project_files_delete_v1_de.png){ class="shadow lightbox" title="3-dot menu of a file in the Files area" }
+![Entry Delete in the 3-dot menu at the end of the line of a file in the table view of the Files area](assets/project_files_delete_v1_de.png){ class="shadow lightbox" title="3-dot menu of a file in the Files area" }
 
-If you want to delete several files at once (bulk action), select the list view and tick the desired checkboxes at the beginning of the lines. This will display a "Delete" button above the list.
+If you want to delete several files at once (bulk action), select the table view and tick the desired checkboxes at the beginning of the lines. This will display a "Delete" button above the list.
 
 ![Button Delete above the file list after files have been selected via the checkboxes at the beginning of the lines](assets/project_files_delete_several_v1_de.png){ class="shadow lightbox" title="Bulk action Delete in the Files area" }
 
