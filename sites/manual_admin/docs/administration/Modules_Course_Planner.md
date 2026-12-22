@@ -7,7 +7,6 @@ Name | Course Planner
 Available since | Release 13.0 (OO-3288)
 Default setting | enabled
 Controls | The "Course Planner" site with products, implementations and course planning: [Course Planner: Overview](../../manual_user/area_modules/Course_Planner/index.md)<br>The access of accounts of external systems to the Course Planner reports via the REST API: [Tab Reports via REST](#tab_reports_rest)
-Specialty / Note | On instances operated by frentix, the default setting may differ.
 
 ## What is the "Course Planner" module for? {: #purpose}
 

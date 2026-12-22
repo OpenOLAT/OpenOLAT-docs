@@ -7,7 +7,6 @@ Name | Audio/Video-Aufnahme
 Verfügbar seit | Release 17.1.2 (OO-6540)
 Voreinstellung | Video-Aufnahme eingeschaltet, Audio-Aufnahme ausgeschaltet
 Steuert | Das Aufnehmen von Video und Audio direkt im Browser, siehe [Video aufnehmen](../../manual_user/basic_concepts/Video_Recording.de.md)
-Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
 ## Wozu dient das Modul "Audio/Video-Aufnahme"? {: #purpose}
 

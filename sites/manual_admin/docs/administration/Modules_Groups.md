@@ -9,11 +9,14 @@ Controls | Who may [create groups](../../manual_user/groups/Create_Groups.md), w
 
 ## What is the "Groups" module for? {: #purpose}
 
-In the Groups module, system administrators define system-wide who is allowed to create groups, which rights group managers and learning resource managers receive in the group context, and which data privacy settings apply when members are added to groups and courses.
+In the Groups module, system administrators define system-wide:
 
-!!! note "Navigation"
-    You find the Groups module in the system administration under:<br>
-    `Administration > Modules > Groups`
+* who is allowed to create groups
+* which rights group managers and learning resource managers receive in the group context
+* which data privacy settings apply when members are added to groups and courses
+
+You find the module in the system administration under:<br>
+`Administration > Modules > Groups`
 
 !!! tip "Data privacy"
     Here you also define whether adding someone to a group or a course always triggers an e-mail, see [section Data privacy](#data_privacy).

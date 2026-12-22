@@ -7,7 +7,7 @@ Name | Document pool
 Available since | Release 12.2 (OO-3055)
 Default setting | enabled
 Controls | The [site](../../manual_user/area_modules/index.md) "Document pool" in the main navigation, with its folders from a taxonomy
-Specialty / Note | For users to see the document pool, after the installation you select a taxonomy in the [tab "Document pool"](#tab_document_pool) and switch on the site "Document pool" under `Administration > Customizing > Sites`. On instances operated by frentix, the default setting may differ.
+Specialty / Note | For users to see the document pool, after the installation you select a taxonomy in the [tab "Document pool"](#tab_document_pool) and switch on the site "Document pool" under `Administration > Customizing > Sites`.
 
 ## What is the "Document pool" module for? {: #purpose}
 

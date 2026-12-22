@@ -7,7 +7,6 @@ Name | Organisations
 Available since | Release 13.0 (OO-3297)
 Default setting | enabled
 Controls | Organisations and the roles that are limited to one organisation: [Organisation roles](../../manual_user/basic_concepts/Roles/index.md#org)
-Specialty / Note | On instances operated by frentix, the default setting may differ.
 
 ## What is the "Organisations" module for? {: #purpose}
 

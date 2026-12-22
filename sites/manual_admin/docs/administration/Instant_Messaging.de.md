@@ -7,7 +7,6 @@ Name | Instant-Messaging
 Verfügbar seit | Release 8.4 (OO-448)
 Voreinstellung | eingeschaltet
 Steuert | Den [Chat](../../manual_user/basic_concepts/Chat.de.md) und die Kurznachrichten zwischen Benutzer:innen
-Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
 ## Wozu dient das Modul "Instant-Messaging"? {: #purpose}
 

@@ -7,7 +7,6 @@ Name | Anfrage Konto löschen
 Verfügbar seit | Release 13.2 (OO-3520)
 Voreinstellung | ausgeschaltet
 Steuert | Den Button "Konto löschen beantragen" im [Tab "Nutzungsbedingungen"](../../manual_user/personal_menu/Settings.de.md#tab_terms_of_use) der persönlichen Einstellungen und die Frage nach dem Löschen der Daten, wenn eine Person die Nutzungsbedingungen nicht akzeptiert
-Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
 ## Wozu dient das Modul "Anfrage Konto löschen"? {: #purpose}
 

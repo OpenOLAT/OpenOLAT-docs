@@ -7,7 +7,6 @@ Name | Wiki
 Verfügbar seit | Release 12.5.5 (2018)
 Voreinstellung | eingeschaltet
 Steuert | Die Lernressource [Wiki](../../manual_user/learningresources/Wiki.de.md), den [Kursbaustein "Wiki"](../../manual_user/learningresources/Course_Element_Wiki.de.md) und das Wiki als [Gruppenwerkzeug](../../manual_user/groups/Using_Group_Tools.de.md)
-Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
 ## Wozu dient das Modul "Wiki"? {: #purpose}
 

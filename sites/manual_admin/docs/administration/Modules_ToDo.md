@@ -7,7 +7,6 @@ Name | To-do
 Available since | Release 18.1.1 (OO-7331)
 Default setting | enabled
 Controls | The user tool "To-dos" in the personal menu: [User tools: To-dos](../../manual_user/personal_menu/To-Dos.md)
-Specialty / Note | On instances operated by frentix, the default setting may differ.
 
 ## What is the "To-do" module for? {: #purpose}
 

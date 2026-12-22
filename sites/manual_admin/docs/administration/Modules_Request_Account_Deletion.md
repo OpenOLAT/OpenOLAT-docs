@@ -7,7 +7,6 @@ Name | Request account deletion
 Available since | Release 13.2 (OO-3520)
 Default setting | disabled
 Controls | The button "Ask to delete your account" in the [tab "Terms of use"](../../manual_user/personal_menu/Settings.md#tab_terms_of_use) of the personal settings and the question about deleting the data if a person does not accept the terms of use
-Specialty / Note | On instances operated by frentix, the default setting may differ.
 
 ## What is the "Request account deletion" module for? {: #purpose}
 

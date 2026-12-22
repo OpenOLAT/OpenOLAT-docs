@@ -7,7 +7,6 @@ Name | Termine und Absenzen
 Verfügbar seit | Release 12.0 (OO-2636)
 Voreinstellung | ausgeschaltet
 Steuert | Termine und Absenzen in Kursen ([Termine und Absenzen](../../manual_user/learningresources/Events_and_absences.de.md)), die kursübergreifende [Absenzenverwaltung](../../manual_user/area_modules/Absence_Management.de.md) und für Teilnehmende das persönliche Werkzeug [Absenzen](../../manual_user/personal_menu/Absences.de.md)
-Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
 ## Wozu dient das Modul "Termine und Absenzen"? {: #purpose}
 

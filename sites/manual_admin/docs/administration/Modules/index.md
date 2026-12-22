@@ -8,10 +8,15 @@ Available since | Release 8.3 (2012)
 
 ## What is the "Modules" menu for? {: #purpose}
 
-![Expanded Modules menu in the system administration with its entries from Wiki to SEO / OAI-PMH metadata](../assets/admin_module_overview_v5_en.png){ width="180" class="shadow lightbox aside-right-lg" }
+![Expanded Modules menu in the system administration with its entries from Wiki to SEO / OAI-PMH metadata](../assets/admin_module_overview_v6_en.png){ width="180" class="shadow lightbox aside-right-lg" title="Modules menu of the system administration · 2026.12.22" }
 
 In the menu Modules of the system administration, system administrators switch on the modules of OpenOlat for the whole instance and define their settings. You find the menu in the system administration under:<br>
 `Administration > Modules`
+
+The row "Default setting" in the profile of a module page names the setting after a new installation, usually whether the module is enabled or disabled.
+
+!!! info "frentix customers"
+    On instances operated by frentix, the default setting may differ.
 
 ---
 
@@ -24,8 +29,8 @@ If you are looking for a menu item, the overview tells you in one sentence what 
 | [Wiki](../Modules_Wiki.md) | Switch the learning resource "Wiki" on or off system-wide and switch on the XSS scanner. |
 | [Course reminders](../Modules_Course_Reminders.md) | Define whether and when OpenOlat checks the dispatch conditions of the reminders and sends the e-mails due. |
 | [Instant Messaging](../Instant_Messaging.md) | Switch on and configure chat and short messages. |
-| [Contact tracing](../Modules_Contact_Tracing.md) | Register persons at physical locations so that you can provide authorities with contact tracing information on request; the module was created during the COVID pandemic. |
 | [Audio/video recording](../Modules_Audio_Video_Recording.md) | Switch on or off the audio and video recordings that are possible at various places in OpenOlat, and set up the conversion of the recordings. |
+| [Contact tracing](../Modules_Contact_Tracing.md) | Register persons at physical locations so that you can provide authorities with contact tracing information on request; the module was created during the COVID pandemic. |
 | [Video](../Modules_Video.md) | Switch on the learning resource Video and the course element "Video", set up the transcoding and define the standard resolution. |
 | [Document pool](../Modules_Document_pool.md) | Provide a document library that is structured automatically by a taxonomy and its competencies. |
 | [COVID certificate](../Modules_COVID_Certificate.md) | Switch on the COVID certificate with validity period, reminders and scan settings. |
@@ -41,7 +46,7 @@ If you are looking for a menu item, the overview tells you in one sentence what 
 | [Library](../Modules_Library.md) | Switch on the menu "Library" and select its resource folder. |
 | [Forum](../Modules_Forum.md) | Allow pseudonymized forum posts and define the default configuration for forums. |
 | [Course](../Modules_Course.md) | Define with which default settings new courses start, for example learning path course or conventional course, and manage implementation formats, color categories and style images. |
-| [Course elements](../Modules_Course_Elements.md) | Define with which values the course elements "Task", "Group task", "Participant folder", "Test" and "Survey" start when authors newly insert them. |
+| [Course elements](../Modules_Course_Elements.md) | Define with which values the course elements "Task", "Group task", "Structure", "Participant folder", "Test" and "Survey" start when authors newly insert them. |
 | [Catalog](../Modules_Catalog_2.0.md) | Define whether users see a catalog and which one, and configure the catalog. |
 | [Learning resource](../Modules_Learning_Resource.md) | Define system-wide settings and defaults for courses and other learning resources. |
 | [Organisations](../Modules_Organisations.md) | Map organisational structures in OpenOlat in order to restrict roles and access permissions to individual organisational units. |

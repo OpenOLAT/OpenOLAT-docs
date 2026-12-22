@@ -7,7 +7,6 @@ Name | Events and absences
 Available since | Release 12.0 (OO-2636)
 Default setting | disabled
 Controls | Events and absences in courses ([Events and absences](../../manual_user/learningresources/Events_and_absences.md)), the cross-course [absence management](../../manual_user/area_modules/Absence_Management.md) and, for participants, the user tool [Absences](../../manual_user/personal_menu/Absences.md)
-Specialty / Note | On instances operated by frentix, the default setting may differ.
 
 ## What is the "Events and absences" module for? {: #purpose}
 

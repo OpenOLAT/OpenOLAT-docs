@@ -7,7 +7,6 @@ Name | Time periods
 Available since | Release 9.0 (OO-623)
 Default setting | disabled
 Controls | The time period as the execution period of a course, see [Course Settings - Tab Execution](../../manual_user/learningresources/Course_Settings_Execution.md#execution_period); the option "Time period" as the date range of the reports in Coaching and in the Course Planner, see [Coaching - Reports](../../manual_user/area_modules/Coaching_Reports/index.md#parameters) and [Course Planner: Reports](../../manual_user/area_modules/Course_Planner_Reports/index.md#parameters) [:octicons-tag-16:{ title="from Release 21.2 (OO-10064)" }](https://track.frentix.com/issue/OO-10064){:target="_blank"}
-Specialty / Note | On instances operated by frentix, the default setting may differ.
 
 ## What is the "Time periods" module for? {: #purpose}
 
@@ -35,10 +34,10 @@ If the module is switched on:
 
 - This page shows the list of time periods and the button "Add time period".
 - For the execution period of a course, the option "Time period" is available, in the [course settings in the "Execution" tab](../../manual_user/learningresources/Course_Settings_Execution.md#execution_period) and when creating a course.
-- The course lists offer the columns "Time period" and "Time period desc." under "Customize columns", for example in the ["Courses"](../../manual_user/area_modules/Courses.md) menu, in the Authoring area, in the [catalog](../../manual_user/area_modules/catalog2.0_sort_offers.md#sorting_microsites_button) in the table view and in the Course Planner in the "Content" tab of an implementation.
+- The course lists offer the columns "Time period" and "Time period desc." under "Displayed columns", for example in the ["Courses"](../../manual_user/area_modules/Courses.md) menu, in the Authoring area, in the [catalog](../../manual_user/area_modules/catalog2.0_sort_offers.md#sorting_microsites_button) in the table view and in the Course Planner in the "Content" tab of an implementation.
 - In lists that filter by a period, the time periods are available as a period to choose.
 
-If the module is switched off, none of this appears. The columns "Begin" and "End" remain available under "Customize columns" in all course lists, because they show the execution period of the course and do not depend on the module. [:octicons-tag-16:{ title="from Release 20.3.9 / 21.0.3 (OO-9295)" }](https://track.frentix.com/issue/OO-9295){:target="_blank"}
+If the module is switched off, none of this appears. The columns "Begin" and "End" remain available under "Displayed columns" in all course lists, because they show the execution period of the course and do not depend on the module. [:octicons-tag-16:{ title="from Release 20.3.9 / 21.0.3 (OO-9295)" }](https://track.frentix.com/issue/OO-9295){:target="_blank"}
 
 Persons who are currently logged in only see a change of the switch after their next login.
 

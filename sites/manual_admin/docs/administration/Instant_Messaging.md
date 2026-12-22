@@ -7,7 +7,6 @@ Name | Instant Messaging
 Available since | Release 8.4 (OO-448)
 Default setting | enabled
 Controls | The [chat](../../manual_user/basic_concepts/Chat.md) and the messages between users
-Specialty / Note | On instances operated by frentix, the default setting may differ.
 
 ## What is the "Instant Messaging" module for? {: #purpose}
 

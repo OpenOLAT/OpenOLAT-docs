@@ -43,7 +43,7 @@ In diesem Abschnitt legen Sie den Text der Fusszeile rechts unten fest sowie die
 **Auf dieser Seite erwähnt**<br>
 [Barrierefreiheit: Farben >](../../manual_user/basic_concepts/Accessibility_Colors.de.md)<br>
 [Katalog 2.0: Übersicht >](../../manual_user/area_modules/catalog2.0/index.de.md)<br>
-[Modul SEO / OAI-PMH Metadaten >](Modules_OAI.de.md)
+[Modul SEO / OAI-PMH-Metadaten >](Modules_OAI.de.md)
 
 **Weiterführend**<br>
 [Customizing: Übersicht >](Customizing/index.de.md)<br>

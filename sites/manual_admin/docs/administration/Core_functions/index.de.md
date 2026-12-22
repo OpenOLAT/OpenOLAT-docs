@@ -1,16 +1,19 @@
 # Core-Konfiguration: Übersicht {: #core_config}
 
-![Grundeinstellungen des ganzen Systems in sechzehn Bereichen, von Sprache und Region bis Lizenzen, im aufgeklappten Menü Core-Konfiguration der System-Administration](../assets/admin_core_config_overview_v4_de.png){ width="196" class="shadow lightbox aside-left-lg" title="Menü Core-Konfiguration in der System-Administration · 2026.10.22" }
-
-In der Core-Konfiguration legen Systemadministrator:innen die Grundeinstellungen fest, die für das ganze System gelten: von Sprache und Startseite über E-Mail und Dateien bis zu den Schnittstellen, über die andere Systeme auf OpenOlat zugreifen. Sie finden das Menü in der System-Administration unter:<br>
-`Administration > Core-Konfiguration`
-
 ## Steckbrief
 
 Name | Core-Konfiguration
 ---------|----------
 Verfügbar seit | Release 8.0 (2012)
 
+## Wozu dient das Menü "Core-Konfiguration"? {: #purpose}
+
+![Grundeinstellungen des ganzen Systems in sechzehn Bereichen, von Sprache und Region bis Lizenzen, im aufgeklappten Menü Core-Konfiguration der System-Administration](../assets/admin_core_config_overview_v4_de.png){ width="196" class="shadow lightbox aside-left-lg" title="Menü Core-Konfiguration in der System-Administration · 2026.10.22" }
+
+In der Core-Konfiguration legen Systemadministrator:innen die Grundeinstellungen fest, die für das ganze System gelten: von Sprache und Startseite über E-Mail und Dateien bis zu den Schnittstellen, über die andere Systeme auf OpenOlat zugreifen. Sie finden das Menü in der System-Administration unter:<br>
+`Administration > Core-Konfiguration`
+
+---
 
 ## Menüpunkte {: #menu_items}
 

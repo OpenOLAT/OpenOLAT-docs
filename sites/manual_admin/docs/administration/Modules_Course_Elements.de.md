@@ -5,13 +5,15 @@
 Name | Kursbausteine
 ---------|----------
 Verfügbar seit | Release 18.2 (OO-7031)
-Steuert | Startwerte neuer Kursbausteine "Aufgabe", "Gruppenaufgabe", "Teilnehmer:innen Ordner", "Test" und "Umfrage", etwa im Tab "Workflow" beim [Einrichten einer Aufgabe](../../manual_user/learningresources/Course_Element_Task/Task_Setup.de.md#workflow)
+Steuert | Startwerte neuer Kursbausteine "Aufgabe", "Gruppenaufgabe", "Struktur", "Teilnehmer:innen Ordner", "Test" und "Umfrage", etwa im Tab "Workflow" beim [Einrichten einer Aufgabe](../../manual_user/learningresources/Course_Element_Task/Task_Setup.de.md#workflow)
 
 ## Wozu dient das Modul "Kursbausteine"? {: #purpose}
 
-Für die Kursbausteine "Aufgabe", "Gruppenaufgabe", "Teilnehmer:innen Ordner", "Test" und "Umfrage" legen Sie hier fest, mit welchen Werten sie starten, wenn Autor:innen sie neu in einen Kurs einfügen. So beginnen Autor:innen mit den Einstellungen, die in Ihrer Organisation üblich sind. Bestehende Kursbausteine behalten ihre Werte.
+Für die Kursbausteine "Aufgabe", "Gruppenaufgabe", "Struktur", "Teilnehmer:innen Ordner", "Test" und "Umfrage" legen Sie hier fest, mit welchen Werten sie starten, wenn Autor:innen sie neu in einen Kurs einfügen. So beginnen Autor:innen mit den Einstellungen, die in Ihrer Organisation üblich sind. Bestehende Kursbausteine behalten ihre Werte.
 
 Die Liste in der System-Administration unter `Administration > Module > Kursbausteine` zeigt die Kursbausteine mit ihrer Funktionsgruppe. Die Spalte "Aktiviert" zeigt nur an, ob ein Kursbaustein eingeschaltet ist. Hat ein Kursbaustein einstellbare Vorgaben, öffnet die Spalte "Info" seine Handbuchseite, und in der Spalte "Einstellungen" steht der Link "Bearbeiten". In jeder Vorgabe stellt "Alle Werte auf Standard zurücksetzen" die Standardwerte wieder her.
+
+![Weg zur Liste über die Einträge Module und Kursbausteine, in der Liste hervorgehoben die fünf Zeilen mit dem Link Bearbeiten: Aufgabe, Struktur, Teilnehmer:innen Ordner, Test und Umfrage](assets/modules_course_elements_list_v1_de.png){ class="shadow lightbox" title="Modul Kursbausteine in der System-Administration · 2026.12.22" }
 
 ## Kursbausteine "Aufgabe" und "Gruppenaufgabe" {: #course_element_task}
 
@@ -20,6 +22,14 @@ Wer einen Kursbaustein "Aufgabe" oder "Gruppenaufgabe" neu einfügt, findet im T
 Unter "Abschnitte" legen Sie mit "Pflicht" fest, ob der Kursbaustein "obligatorisch" oder "freiwillig" ist. Das Feld "Pflicht" zeigt der Tab "Workflow" nur in herkömmlichen Kursen. Darunter schalten Sie die Abschnitte des Workflows ein: "Aufgabenstellung", "Abgabe", "Rückgabe und Feedback", "Überarbeitung", "Musterlösungen" und "Bewertung". "Überarbeitung" steht nur zur Wahl, wenn "Rückgabe und Feedback" eingeschaltet ist. Mindestens ein Abschnitt muss eingeschaltet sein. Unter "Dokumente Konfiguration" legen Sie fest, ob "Betreuer:innen können Dokumente hinzufügen und bearbeiten" gilt. Unter "Betreuung" schalten Sie "Zuweisung Betreuende/Teilnehmende" mit "Zuweisung aktivieren" ein. Diese Vorgabe wirkt nur in der Aufgabe.
 
 Standardmässig steht "Pflicht" auf "obligatorisch", und alle Abschnitte sind eingeschaltet. Die beiden Optionen für Betreuer:innen sind ausgeschaltet. Die Einstellungen im Einzelnen beschreibt [Aufgabe einrichten, Tab "Workflow"](../../manual_user/learningresources/Course_Element_Task/Task_Setup.de.md#workflow).
+
+## Kursbaustein "Struktur" [:octicons-tag-16:{ title="ab Release 21.2 (OO-9874)" }](https://track.frentix.com/issue/OO-9874){:target="_blank"} {: #course_element_structure}
+
+Wer einen Kursbaustein "Struktur" neu einfügt, findet im Tab "Übersicht" die Darstellung vor, die Sie hier festlegen. Sie öffnen die Vorgaben in der Zeile "Struktur" mit "Bearbeiten".
+
+Unter "Darstellung" wählen Sie bei "Als" zwischen "Automatische Übersicht", "Automatische Übersicht mit Vorschau", "Eigene HTML-Seite" und "Keine Übersicht, erster sichtbarer Kursbaustein aktivieren". Bei den beiden automatischen Übersichten legen Sie mit "Layout" zusätzlich fest, ob sie "Einspaltig" oder "Zweispaltig" erscheinen.
+
+Standardmässig ist "Keine Übersicht, erster sichtbarer Kursbaustein aktivieren" gewählt. Für die automatischen Übersichten steht "Layout" auf "Zweispaltig". Die Einstellungen im Einzelnen beschreibt [Kursbaustein "Struktur", Tab "Übersicht"](../../manual_user/learningresources/Course_Element_Structure.de.md#overview).
 
 ## Kursbaustein "Teilnehmer:innen Ordner" {: #course_element_participant_folder}
 
@@ -49,6 +59,7 @@ Kursbesitzer:innen ändern die Berechtigungen danach in jedem Kursbaustein einze
 
 **Auf dieser Seite erwähnt**<br>
 [Aufgabe einrichten >](../../manual_user/learningresources/Course_Element_Task/Task_Setup.de.md)<br>
+[Kursbaustein "Struktur" >](../../manual_user/learningresources/Course_Element_Structure.de.md)<br>
 [Kursbaustein "Teilnehmer:innen Ordner" >](../../manual_user/learningresources/Course_Element_Participant_Folder.de.md)<br>
 [Test einrichten >](../../manual_user/learningresources/Course_Element_Test/Test_Setup.de.md)<br>
 [Kursbaustein "Umfrage" >](../../manual_user/learningresources/Course_Element_Survey.de.md)

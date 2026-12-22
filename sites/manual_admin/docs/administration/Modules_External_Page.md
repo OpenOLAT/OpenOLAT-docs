@@ -7,14 +7,14 @@ Name | External page
 Available since | Release 20.1 (OO-8783)
 Default setting | disabled
 Controls | The [course element "External page"](../../manual_user/learningresources/Course_Element_External_Page.md)
-Specialty / Note | On instances operated by frentix, the default setting may differ. The course element has existed for longer; "Available since" names the release with which it can be switched on and off here. On existing instances, the update to release 20.1 switched the module on.
+Specialty / Note | The course element has existed for longer; "Available since" names the release with which it can be switched on and off here. On existing instances, the update to release 20.1 switched the module on.
 
 ## What is the "External page" module for? {: #purpose}
 
 In the module External page you define whether authors can use the course element "External page" in their courses and whether it passes on data about users to the embedded page. System administrators open the module in the system administration under:<br>
 `Administration > Modules > External page`
 
-![Module External page with the switch Enabled and the checkbox Sharing of user data allowed: both settings of the module at a glance](assets/modules_external_page_config_v3_en.png){ class="shadow lightbox" title="Module External page in the system administration · 2026.11.27" }
+![Path to the External page module via the entries Modules and External page, on the right its two settings: the switch Enabled and the checkbox Sharing of user data allowed](assets/modules_external_page_config_v4_en.png){ class="shadow lightbox" title="Module External page in the system administration · 2026.12.22" }
 
 !!! warning "frentix recommends keeping domains separate"
 

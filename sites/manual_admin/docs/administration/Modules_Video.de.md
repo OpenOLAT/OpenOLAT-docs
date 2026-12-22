@@ -7,7 +7,6 @@ Name | Video
 Verfügbar seit | Release 10.5 (OO-725)
 Voreinstellung | Videoressource und Kursbaustein eingeschaltet, Transcoding (Umrechnen in weitere Auflösungen) ausgeschaltet
 Steuert | Die [Lernressource: Video](../../manual_user/learningresources/Learning_resource_Video.de.md) und den [Kursbaustein "Video"](../../manual_user/learningresources/Course_Element_Video.de.md)
-Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
 ## Wozu dient das Modul "Video"? {: #purpose}
 

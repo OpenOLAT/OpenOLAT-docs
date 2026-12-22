@@ -1,13 +1,17 @@
 # Externe Werkzeuge: Übersicht {: #ext_tools}
 
-Im Menü "Externe Werkzeuge" schalten Systemadministrator:innen diverse externe Werkzeuge ein und aus (z.B. mehrere virtuelle Klassenzimmer) und richten je nach Werkzeug bestimmte Basiseinstellungen ein, die systemweit gelten. Das Menü liegt in der System-Administration unter: `Administration > Externe Werkzeuge`
-
 ## Steckbrief
 
 Name | Externe Werkzeuge
 ---------|----------
 Verfügbar seit | Release 10.5 (2016)
 
+## Wozu dient das Menü "Externe Werkzeuge"? {: #purpose}
+
+Im Menü "Externe Werkzeuge" schalten Systemadministrator:innen Werkzeuge anderer Anbieter ein und aus, zum Beispiel virtuelle Klassenzimmer, und legen die Grundeinstellungen fest, die systemweit gelten. Sie finden das Menü in der System-Administration unter:<br>
+`Administration > Externe Werkzeuge`
+
+---
 
 ## Menüpunkte {: #menu_items}
 

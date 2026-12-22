@@ -1,15 +1,17 @@
 # Customizing: Übersicht {: #customizing}
 
-![Erscheinungsbild und Hauptnavigation der ganzen Instanz in sieben Menüpunkten, von Darstellung bis Bereiche, im aufgeklappten Menü Customizing der System-Administration](../assets/admin_customizing_overview_v2_de.png){ class="shadow lightbox aside-left-lg" }
-
-Im Menü "Customizing" passen Systemadministrator:innen das Erscheinungsbild und die Hauptnavigation der ganzen Instanz an. Sie finden diese Einstellungen in der System-Administration unter:<br>
-`Administration > Customizing`
-
 ## Steckbrief
 
 Name | Customizing
 ---------|----------
 Verfügbar seit | Release 8.0 (2011)
+
+## Wozu dient das Menü "Customizing"? {: #purpose}
+
+![Sieben Menüpunkte zum Anpassen der ganzen Instanz, von Darstellung bis Bereiche, im aufgeklappten Menü Customizing der System-Administration](../assets/admin_customizing_overview_v2_de.png){ class="shadow lightbox aside-left-lg" }
+
+Im Menü "Customizing" passen Systemadministrator:innen die ganze Instanz an die eigene Organisation an, vom Erscheinungsbild und der Hauptnavigation bis zu Impressum, Hilfe und Benutzer:innen-Attributen. Sie finden das Menü in der System-Administration unter:<br>
+`Administration > Customizing`
 
 ---
 

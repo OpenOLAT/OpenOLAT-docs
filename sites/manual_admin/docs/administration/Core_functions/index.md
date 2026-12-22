@@ -1,16 +1,19 @@
 # Core configuration: Overview {: #core_config}
 
-![Basic settings of the whole system in sixteen areas, from language and region to licenses, in the expanded Core configuration menu of the system administration](../assets/admin_core_config_overview_v5_en.png){ width="196" class="shadow lightbox aside-left-lg" title="Core configuration menu in the system administration · 2026.12.16" }
-
-In the Core configuration, system administrators define the basic settings that apply to the whole system: from language and landing pages to e-mail and files, up to the interfaces through which other systems access OpenOlat. You find the menu in the system administration under:<br>
-`Administration > Core configuration`
-
 ## Profile
 
 Name | Core configuration
 ---------|----------
 Available since | Release 8.0 (2012)
 
+## What is the "Core configuration" menu for? {: #purpose}
+
+![Basic settings of the whole system in sixteen areas, from language and region to licenses, in the expanded Core configuration menu of the system administration](../assets/admin_core_config_overview_v5_en.png){ width="196" class="shadow lightbox aside-left-lg" title="Core configuration menu in the system administration · 2026.12.16" }
+
+In the Core configuration, system administrators define the basic settings that apply to the whole system: from language and landing pages to e-mail and files, up to the interfaces through which other systems access OpenOlat. You find the menu in the system administration under:<br>
+`Administration > Core configuration`
+
+---
 
 ## Menu items {: #menu_items}
 

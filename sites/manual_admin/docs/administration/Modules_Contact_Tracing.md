@@ -7,7 +7,6 @@ Name | Contact tracing
 Available since | Release 15.3 (OO-4971)
 Default setting | disabled
 Controls | The registration of persons at locations via QR code and the report of these registrations, see [Overview and practical use](#overview_practical)
-Specialty / Note | On instances operated by frentix, the default setting may differ.
 
 ## What is the "Contact tracing" module for? {: #purpose}
 

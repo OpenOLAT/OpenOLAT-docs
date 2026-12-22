@@ -9,11 +9,14 @@ Steuert | Wer [Gruppen erstellen](../../manual_user/groups/Create_Groups.de.md) 
 
 ## Wozu dient das Modul "Gruppen"? {: #purpose}
 
-Im Modul Gruppen legen Systemadministrator:innen systemweit fest, wer Gruppen erstellen darf, welche Rechte Gruppenverwalter:innen und Lernressourcenverwalter:innen im Gruppenkontext erhalten, und welche Datenschutz-Einstellungen beim Hinzufügen von Mitgliedern in Gruppen und Kursen gelten.
+Im Modul Gruppen legen Systemadministrator:innen systemweit fest:
 
-!!! note "Navigation"
-    Das Modul Gruppen finden Sie in der System-Administration unter:<br>
-    `Administration > Module > Gruppen`
+* wer Gruppen erstellen darf
+* welche Rechte Gruppenverwalter:innen und Lernressourcenverwalter:innen im Gruppenkontext erhalten
+* welche Datenschutz-Einstellungen beim Hinzufügen von Mitgliedern in Gruppen und Kursen gelten
+
+Sie finden das Modul in der System-Administration unter:<br>
+`Administration > Module > Gruppen`
 
 !!! tip "Datenschutz"
     Hier legen Sie auch fest, ob das Hinzufügen zu einer Gruppe oder einem Kurs zwingend eine E-Mail auslöst, siehe [Abschnitt Datenschutz](#data_privacy).

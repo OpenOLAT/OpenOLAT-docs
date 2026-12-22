@@ -7,7 +7,6 @@ Name | Bibliothek
 Verfügbar seit | Release 14.0 (OO-4000)
 Voreinstellung | ausgeschaltet
 Steuert | Das Menü "Bibliothek" in der Hauptnavigation: [Bibliothek](../../manual_user/area_modules/Library.de.md)
-Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
 ## Wozu dient das Modul "Bibliothek"? {: #purpose}
 

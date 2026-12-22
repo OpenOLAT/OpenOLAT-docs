@@ -13,7 +13,7 @@ Specialty / Note | In older releases, the menu item is called "Repository". [:oc
 In the module Learning resource, system administrators define system-wide settings and defaults for courses and other learning resources, for example for comment, rating and requesting membership. You find the module in the system administration under:<br>
 `Administration > Modules > Learning resource`
 
-![Checkboxes for Comment, Rating and Request membership, plus the default setting for leaving and the role priority](assets/modules_learning_resource_tab_settings_v2_en.png){ class="shadow lightbox" title="Learning resource page in the Modules menu" }
+![Path to the Learning resource module via the entries Modules and Learning resource, in the Settings tab the checkboxes Comment, Rating and Request membership are highlighted](assets/modules_learning_resource_tab_settings_v3_en.png){ class="shadow lightbox" title="Settings tab in the Learning resource module · 2026.12.22" }
 
 [To the top of the page ^](#learning_resource)
 

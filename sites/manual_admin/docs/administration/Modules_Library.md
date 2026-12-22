@@ -7,7 +7,6 @@ Name | Library
 Available since | Release 14.0 (OO-4000)
 Default setting | disabled
 Controls | The menu "Library" in the main navigation: [Library](../../manual_user/area_modules/Library.md)
-Specialty / Note | On instances operated by frentix, the default setting may differ.
 
 ## What is the "Library" module for? {: #purpose}
 

@@ -7,7 +7,6 @@ Name | Wiki
 Available since | Release 12.5.5 (2018)
 Default setting | enabled
 Controls | The learning resource [Wiki](../../manual_user/learningresources/Wiki.md), the [course element "Wiki"](../../manual_user/learningresources/Course_Element_Wiki.md) and the wiki as a [group tool](../../manual_user/groups/Using_Group_Tools.md)
-Specialty / Note | On instances operated by frentix, the default setting may differ.
 
 ## What is the "Wiki" module for? {: #purpose}
 

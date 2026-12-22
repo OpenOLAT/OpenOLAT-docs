@@ -7,7 +7,6 @@ Name | Räume
 Verfügbar seit | Release 21.0 (OO-9460)
 Voreinstellung | ausgeschaltet
 Steuert | Gebäude, Räume und Raumbuchungen an Terminen im Course Planner: [Course Planner: Räume](../../manual_user/area_modules/Course_Planner_Rooms.de.md)
-Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
 ## Wozu dient das Modul "Räume"? {: #purpose}
 

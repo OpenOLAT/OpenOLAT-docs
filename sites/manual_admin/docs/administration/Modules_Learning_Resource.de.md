@@ -13,7 +13,7 @@ Spezialität / Hinweis | In älteren Releases heisst der Menüpunkt "Repository"
 Im Modul Lernressource legen Systemadministrator:innen systemweite Einstellungen und Vorgaben für Kurse und andere Lernressourcen fest, etwa für Kommentar, Bewertung und das Beantragen der Mitgliedschaft. Sie finden das Modul in der System-Administration unter:<br>
 `Administration > Module > Lernressource`
 
-![Kontrollkästchen für Kommentar, Bewertung und Mitgliedschaft beantragen, Standardeinstellung zum Austreten und Rollenpriorität](assets/modules_learning_resource_tab_settings_v2_de.png){ class="shadow lightbox" title="Seite Lernressource im Menü Module" }
+![Weg zum Modul Lernressource über die Einträge Module und Lernressource, im Tab Einstellungen hervorgehoben die Kontrollkästchen Kommentar, Bewertung und Mitgliedschaft beantragen](assets/modules_learning_resource_tab_settings_v3_de.png){ class="shadow lightbox" title="Tab Einstellungen im Modul Lernressource · 2026.12.22" }
 
 [Zum Seitenanfang ^](#learning_resource)
 

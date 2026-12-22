@@ -7,7 +7,6 @@ Name | SEO / OAI-PMH metadata
 Available since | Release 17.2 (OO-6579)
 Default setting | disabled
 Controls | The passing on of the metadata of published learning resources to portals, catalogues and search engines: [How can I have my courses found by search engines?](../../manual_how-to/oai_pmh/oai_pmh.md)
-Specialty / Note | On instances operated by frentix, the default setting may differ.
 
 ## What is the "SEO / OAI-PMH metadata" module for? {: #purpose}
 

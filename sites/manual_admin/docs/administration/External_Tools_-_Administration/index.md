@@ -1,13 +1,17 @@
 # External Tools: Overview {: #ext_tools}
 
-In the menu "External tools", system administrators switch various external tools on and off (e.g. several virtual classrooms) and, depending on the tool, configure certain basic settings that apply system-wide. The menu is located in the system administration under: `Administration > External tools`
-
 ## Profile
 
 Name | External tools
 ---------|----------
 Available since | Release 10.5 (2016)
 
+## What is the "External tools" menu for? {: #purpose}
+
+In the "External tools" menu, system administrators switch tools of other providers on and off, for example virtual classrooms, and define the basic settings that apply system-wide. You find the menu in the system administration under:<br>
+`Administration > External tools`
+
+---
 
 ## Menu items {: #menu_items}
 

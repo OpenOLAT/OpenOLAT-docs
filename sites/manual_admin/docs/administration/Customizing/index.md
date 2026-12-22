@@ -1,15 +1,17 @@
 # Customizing: Overview {: #customizing}
 
-![Appearance and main navigation of the whole instance in seven menu items, from Layout to Sites, in the expanded Customizing menu of the system administration](../assets/admin_customizing_overview_v2_en.png){ class="shadow lightbox aside-left-lg" }
-
-In the "Customizing" menu, system administrators adapt the appearance and the main navigation of the whole instance. You will find these settings in the system administration under:<br>
-`Administration > Customizing`
-
 ## Profile
 
 Name | Customizing
 ---------|----------
 Available since | Release 8.0 (2011)
+
+## What is the "Customizing" menu for? {: #purpose}
+
+![Seven menu items for adapting the whole instance, from Layout to Sites, in the expanded Customizing menu of the system administration](../assets/admin_customizing_overview_v2_en.png){ class="shadow lightbox aside-left-lg" }
+
+In the "Customizing" menu, system administrators adapt the whole instance to their own organisation, from the appearance and the main navigation to the imprint, the help and the user properties. You find the menu in the system administration under:<br>
+`Administration > Customizing`
 
 ---
 

@@ -7,7 +7,6 @@ Name | Organisationen
 Verfügbar seit | Release 13.0 (OO-3297)
 Voreinstellung | eingeschaltet
 Steuert | Organisationen und die Rollen, die auf eine Organisation begrenzt sind: [Organisationsrollen](../../manual_user/basic_concepts/Roles/index.de.md#org)
-Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
 ## Wozu dient das Modul "Organisationen"? {: #purpose}
 

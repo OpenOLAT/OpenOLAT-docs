@@ -7,14 +7,14 @@ Name | Externe Seite
 Verfügbar seit | Release 20.1 (OO-8783)
 Voreinstellung | ausgeschaltet
 Steuert | Den [Kursbaustein "Externe Seite"](../../manual_user/learningresources/Course_Element_External_Page.de.md)
-Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen. Den Kursbaustein gibt es schon länger; "Verfügbar seit" nennt das Release, mit dem er sich hier ein- und ausschalten lässt. Auf bestehenden Instanzen hat das Update auf Release 20.1 das Modul eingeschaltet.
+Spezialität / Hinweis | Den Kursbaustein gibt es schon länger; "Verfügbar seit" nennt das Release, mit dem er sich hier ein- und ausschalten lässt. Auf bestehenden Instanzen hat das Update auf Release 20.1 das Modul eingeschaltet.
 
 ## Wozu dient das Modul "Externe Seite"? {: #purpose}
 
 Im Modul Externe Seite legen Sie fest, ob Autor:innen den Kursbaustein "Externe Seite" in ihren Kursen einsetzen können und ob er Daten über Benutzer:innen an die eingebundene Seite weitergibt. Systemadministrator:innen öffnen das Modul in der System-Administration unter:<br>
 `Administration > Module > Externe Seite`
 
-![Modul Externe Seite mit dem Schalter Eingeschaltet und der Checkbox Weitergabe von Daten über Benutzer:innen erlaubt: beide Einstellungen des Moduls auf einen Blick](assets/modules_external_page_config_v3_de.png){ class="shadow lightbox" title="Modul Externe Seite in der System-Administration · 2026.11.27" }
+![Weg zum Modul Externe Seite über die Einträge Module und Externe Seite, rechts der Schalter Eingeschaltet und die Checkbox Weitergabe von Daten über Benutzer:innen erlaubt](assets/modules_external_page_config_v4_de.png){ class="shadow lightbox" title="Modul Externe Seite in der System-Administration · 2026.12.22" }
 
 !!! warning "frentix empfiehlt, Domänen getrennt zu halten"
 

@@ -7,7 +7,6 @@ Name | SEO / OAI-PMH-Metadaten
 Verfügbar seit | Release 17.2 (OO-6579)
 Voreinstellung | ausgeschaltet
 Steuert | Die Weitergabe der Metadaten veröffentlichter Lernressourcen an Portale, Kataloge und Suchmaschinen: [Wie kann ich meine Kurse durch Suchmaschinen finden lassen?](../../manual_how-to/oai_pmh/oai_pmh.de.md)
-Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
 ## Wozu dient das Modul "SEO / OAI-PMH-Metadaten"? {: #purpose}
 

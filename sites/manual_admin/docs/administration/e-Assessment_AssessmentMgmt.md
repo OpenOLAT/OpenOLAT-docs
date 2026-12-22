@@ -54,7 +54,7 @@ Required field for naming the template.
 
 Defines whether the template is selectable for authors: **Active** or **Inactive**.
 
-#### Import SEB-File [:octicons-tag-16:{ title="from Release 20.3.7 (OO-9660)" }](https://track.frentix.com/issue/OO-9660)
+### Import SEB-File [:octicons-tag-16:{ title="from Release 20.3.7 (OO-9660)" }](https://track.frentix.com/issue/OO-9660)
 
 We distinguish two types of templates:
 
@@ -62,6 +62,8 @@ We distinguish two types of templates:
 - **SEB-File**: A complete, unencrypted `.seb` configuration file is imported and covers the full range of Safe Exam Browser functionality.
 
 For the import, use the **"Import SEB-File"** action. OpenOlat reads the configuration from the file, displays it read-only, and calculates the config key automatically. The file must not be encrypted or password-protected.
+
+![Fields Name, Status, SEB source file and Information for authors, the SEB source file highlighted, below it the assessment mode-specific configuration](assets/e-assessment_mgmt_seb_import_v1_en.png){ class="shadow lightbox" title="Dialog Import SEB-File" }
 
 For an SEB-File template, the following are additionally available:
 
@@ -77,13 +79,11 @@ An optional text shown to authors when using the template in the assessment mode
 
 The fields "Downloadable configuration file", "Information for participants", "Allow the exit of SEB" and "Password for quitting" act as default values. They can be overridden in each use of the template.
 
-![Fields Name, Status, SEB source file and Information for authors, the SEB source file highlighted, below it the assessment mode-specific configuration](assets/e-assessment_mgmt_seb_import_v1_en.png){ class="shadow lightbox" title="Dialog Import SEB-File" }
-
-#### Setting the default template
+### Setting the default template
 
 Exactly one template must be marked as the default. Use the **"Set as default"** action to define a different template as the default. The default template is automatically pre-selected as soon as the Safe Exam Browser is switched on in the assessment mode.
 
-#### Activating / deactivating templates
+### Activating / deactivating templates
 
 Deactivated templates are no longer available for selection when configuring an assessment mode.
 
@@ -97,13 +97,17 @@ Deactivated templates are no longer available for selection when configuring an 
 
 ## Safe Exam Browser Versions Tab [:octicons-tag-16:{ title="from Release 20.3.7 (OO-9660)" }](https://track.frentix.com/issue/OO-9660)  {: #tab_seb_versions}
 
-#### Enforce minimal SEB version {: #enforce_min_seb_version }
-
 Via this tab, you can require a minimal version of the Safe Exam Browser instance-wide. This is helpful if versions below a certain SEB version should not be permitted.
 
 ![Switch Enforce minimal SEB version switched off](assets/e-assessment_mgmt_tab_version_v1_en.png){ class="shadow lightbox" title="Safe Exam Browser versions tab in the system administration" }
 
+If a participant starts an exam with an older version, the exam is not released; a prompt appears to update the Safe Exam Browser.
+
+### Enforce minimal SEB version {: #enforce_min_seb_version }
+
 Activate **"Enforce minimal SEB version"**. Then set the required version separately per operating system:
+
+![Switch switched on, below it the fields Minimal version Windows, Mac and iOS, each with a version number](assets/e-assessment_mgmt_tab_version_on_v1_en.png){ class="shadow lightbox" title="Safe Exam Browser versions tab, minimal version enforced" }
 
 #### Minimal version Windows {: #min_version_windows }
 
@@ -117,10 +121,6 @@ Required minimum version for participants who start the Safe Exam Browser on Mac
 
 Required minimum version for participants who start the Safe Exam Browser on iOS.
 
-![Switch switched on, below it the fields Minimal version Windows, Mac and iOS, each with a version number](assets/e-assessment_mgmt_tab_version_on_v1_en.png){ class="shadow lightbox" title="Safe Exam Browser versions tab, minimal version enforced" }
-
-If a participant starts an exam with an older version, the exam is not released; a prompt appears to update the Safe Exam Browser.
-
 [To the top of the page ^](#assessment_mgmt)
 
 ---
@@ -131,7 +131,7 @@ If a participant starts an exam with an older version, the exam is not released;
 [Assessment management: Assessment mode >](../../manual_user/learningresources/Assessment_mode.md)<br>
 [Assessment management: Assessment inspection >](../../manual_user/learningresources/Assessment_inspection.md)<br>
 [As a system administrator, how do I set up the Safe Exam Browser (SEB) system-wide? >](../../manual_how-to/SEB_Admin/SEB_Admin.md)<br>
-[Module Events / Absences >](Modules_Events_and_Absences.md)
+[Module Events and absences >](Modules_Events_and_Absences.md)
 
 
 [To the top of the page ^](#assessment_mgmt)

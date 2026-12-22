@@ -1,18 +1,22 @@
 # Login: Overview {: #login}
 
-!!! info "frentix customers"
-    The entries "Shibboleth" and "LDAP" only appear in the menu if the respective integration is switched on in the server configuration. For frentix customers, their customer advisor at frentix takes care of the change.
-
-![Configuration menu Login in the system administration with the areas Security, Password and authentication, Cloud login, Anonymous and external users, Self-registration and SMS](../assets/admin_login_overview_v2_en.png){ class="shadow lightbox aside-left-lg" }
-
-System administrators define how users log in to OpenOlat and register themselves in the adjacent menu of the system administration:<br>
-`Administration > Login`
-
 ## Profile
 
 Name | Login
 ---------|----------
 Available since | Release 10.2 (2015)
+
+## What is the "Login" menu for? {: #purpose}
+
+![Configuration menu Login in the system administration with the areas Security, Password and authentication, Cloud login, Anonymous and external users, Self-registration and SMS](../assets/admin_login_overview_v2_en.png){ class="shadow lightbox aside-left-lg" }
+
+In the "Login" menu, system administrators define how users log in to OpenOlat and register themselves. You find the menu in the system administration under:<br>
+`Administration > Login`
+
+The entries "Shibboleth" and "LDAP" only appear in the menu if the respective integration is switched on in the server configuration.
+
+!!! info "frentix customers"
+    Your customer advisor at frentix takes care of the change to the server configuration.
 
 ---
 

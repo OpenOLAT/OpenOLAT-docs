@@ -7,7 +7,6 @@ Name | Kontaktverfolgung
 Verfügbar seit | Release 15.3 (OO-4971)
 Voreinstellung | ausgeschaltet
 Steuert | Die Registrierung von Personen an Standorten per QR-Code und den Report dieser Registrierungen, siehe [Übersicht und Praxiseinsatz](#overview_practical)
-Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
 ## Wozu dient das Modul "Kontaktverfolgung"? {: #purpose}
 

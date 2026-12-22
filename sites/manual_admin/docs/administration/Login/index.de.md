@@ -1,19 +1,22 @@
 # Login: Übersicht {: #login}
 
-!!! info "frentix-Kund:innen"
-    Die Einträge "Shibboleth" und "LDAP" erscheinen im Menü nur, wenn die jeweilige Anbindung in der Serverkonfiguration eingeschaltet ist. Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Änderung.
-
-![Konfigurationsmenü Login in der System-Administration mit den Bereichen Sicherheit, Passwort und Authentifizierung, Cloud-Login, Anonyme und externe Benutzer:innen, Selbstregistration und SMS](../assets/admin_login_overview_v2_de.png){ class="shadow lightbox aside-left-lg" }
-
-Wie sich Benutzer:innen bei OpenOlat anmelden und selbst registrieren, legen Systemadministrator:innen im nebenstehenden Menü der System-Administration fest:<br>
-`Administration > Login`
-
 ## Steckbrief
 
 Name | Login
 ---------|----------
 Verfügbar seit | Release 10.2 (2015)
 
+## Wozu dient das Menü "Login"? {: #purpose}
+
+![Konfigurationsmenü Login in der System-Administration mit den Bereichen Sicherheit, Passwort und Authentifizierung, Cloud-Login, Anonyme und externe Benutzer:innen, Selbstregistration und SMS](../assets/admin_login_overview_v2_de.png){ class="shadow lightbox aside-left-lg" }
+
+Im Menü "Login" legen Systemadministrator:innen fest, wie sich Benutzer:innen bei OpenOlat anmelden und selbst registrieren. Sie finden das Menü in der System-Administration unter:<br>
+`Administration > Login`
+
+Die Einträge "Shibboleth" und "LDAP" erscheinen im Menü nur, wenn die jeweilige Anbindung in der Serverkonfiguration eingeschaltet ist.
+
+!!! info "frentix-Kund:innen"
+    Die Änderung der Serverkonfiguration übernimmt Ihre zuständige Kundenberatung bei frentix.
 
 ---
 

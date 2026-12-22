@@ -7,7 +7,6 @@ Name | Audio/video recording
 Available since | Release 17.1.2 (OO-6540)
 Default setting | video recording enabled, audio recording disabled
 Controls | Recording video and audio directly in the browser, see [Video Recording](../../manual_user/basic_concepts/Video_Recording.md)
-Specialty / Note | On instances operated by frentix, the default setting may differ.
 
 ## What is the "Audio/video recording" module for? {: #purpose}
 

@@ -7,7 +7,6 @@ Name | Live stream
 Available since | Release 14.0 (OO-4043)
 Default setting | disabled
 Controls | The [course element "Video live stream"](../../manual_user/learningresources/Course_Element_Video_Livestream.md)
-Specialty / Note | On instances operated by frentix, the default setting may differ.
 
 ## What is the "Live stream" module for? {: #purpose}
 

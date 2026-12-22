@@ -7,7 +7,6 @@ Name | Course Planner
 Verfügbar seit | Release 13.0 (OO-3288)
 Voreinstellung | eingeschaltet
 Steuert | Den Bereich "Course Planner" mit Produkten, Durchführungen und Kursplanung: [Course Planner: Übersicht](../../manual_user/area_modules/Course_Planner/index.de.md)<br>Die Freigabe der Reports des Course Planners über die REST-API für Konten externer Systeme: [Tab Reports über REST](#tab_reports_rest)
-Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
 ## Wozu dient das Modul "Course Planner"? {: #purpose}
 

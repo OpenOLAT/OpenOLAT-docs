@@ -7,7 +7,7 @@ Name | Dokumentenpool
 Verfügbar seit | Release 12.2 (OO-3055)
 Voreinstellung | eingeschaltet
 Steuert | Den [Bereich](../../manual_user/area_modules/index.de.md) "Dokumentenpool" in der Hauptnavigation, mit seinen Ordnern aus einer Taxonomie
-Spezialität / Hinweis | Damit Benutzer:innen den Dokumentenpool sehen, wählen Sie nach der Installation im [Tab "Dokumentenpool"](#tab_document_pool) eine Taxonomie und schalten unter `Administration > Customizing > Bereiche` den Bereich "Dokumentenpool" ein. Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
+Spezialität / Hinweis | Damit Benutzer:innen den Dokumentenpool sehen, wählen Sie nach der Installation im [Tab "Dokumentenpool"](#tab_document_pool) eine Taxonomie und schalten unter `Administration > Customizing > Bereiche` den Bereich "Dokumentenpool" ein.
 
 ## Wozu dient das Modul "Dokumentenpool"? {: #purpose}
 

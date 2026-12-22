@@ -7,7 +7,6 @@ Name | Catalog
 Available since | Release 17.0 (OO-6145)
 Default setting | Catalog V2
 Controls | Which catalog users see: [Catalog 2.0](../../manual_user/area_modules/catalog2.0/index.md)
-Specialty / Note | On instances operated by frentix, the default setting may differ.
 
 ## What is the "Catalog" module for? {: #purpose}
 

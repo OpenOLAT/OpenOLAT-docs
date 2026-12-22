@@ -56,7 +56,7 @@ Pflichtfeld zur Benennung der Vorlage.
 
 Legt fest, ob die Vorlage für Autor:innen auswählbar ist: **Aktiv** oder **Inaktiv**.
 
-#### SEB-Datei importieren [:octicons-tag-16:{ title="ab Release 20.3.7 (OO-9660)" }](https://track.frentix.com/issue/OO-9660)
+### SEB-Datei importieren [:octicons-tag-16:{ title="ab Release 20.3.7 (OO-9660)" }](https://track.frentix.com/issue/OO-9660)
 
 Wir unterscheiden zwei Arten von Vorlagen:
 
@@ -64,6 +64,8 @@ Wir unterscheiden zwei Arten von Vorlagen:
 - **SEB-Datei**: Eine vollständige, unverschlüsselte `.seb`-Konfigurationsdatei wird importiert und deckt den vollen Funktionsumfang des Safe Exam Browser ab.
 
 Für den Import verwenden Sie die Aktion **"SEB-Datei importieren"**. OpenOlat liest die Konfiguration aus der Datei, zeigt sie schreibgeschützt an und berechnet den Config Key automatisch. Die Datei darf nicht verschlüsselt oder passwortgeschützt sein.
+
+![Felder Name, Status, SEB-Quelldatei und Hinweis für Autoren, die SEB-Quelldatei hervorgehoben, darunter die Prüfungsmodus-spezifische Konfiguration](assets/e-assessment_mgmt_seb_import_v1_de.png){ class="shadow lightbox" title="Dialog SEB-Datei importieren" }
 
 Bei einer SEB-Datei-Vorlage stehen zusätzlich zur Verfügung:
 
@@ -79,13 +81,11 @@ Ein optionaler Text, der Autor:innen bei der Verwendung der Vorlage im Prüfungs
 
 Die Felder "Herunterladbare Konfigurationsdatei", "Hinweis für Teilnehmende", "Beenden von SEB erlauben" und "Beenden/Entsperren-Kennwort" dienen als Standardwerte. Sie lassen sich bei jeder Verwendung der Vorlage überschreiben.
 
-![Felder Name, Status, SEB-Quelldatei und Hinweis für Autoren, die SEB-Quelldatei hervorgehoben, darunter die Prüfungsmodus-spezifische Konfiguration](assets/e-assessment_mgmt_seb_import_v1_de.png){ class="shadow lightbox" title="Dialog SEB-Datei importieren" }
-
-#### Standardvorlage festlegen
+### Standardvorlage festlegen
 
 Genau eine Vorlage muss als Standard markiert sein. Verwenden Sie die Aktion **"Als Standard setzen"**, um eine andere Vorlage als Standard zu definieren. Die Standardvorlage ist automatisch vorausgewählt, sobald der Safe Exam Browser im Prüfungsmodus eingeschaltet wird.
 
-#### Vorlagen aktivieren / deaktivieren
+### Vorlagen aktivieren / deaktivieren
 
 Deaktivierte Vorlagen stehen bei der Konfiguration eines Prüfungsmodus nicht mehr zur Auswahl.
 
@@ -100,13 +100,17 @@ Deaktivierte Vorlagen stehen bei der Konfiguration eines Prüfungsmodus nicht me
 
 ## Tab Safe-Exam-Browser-Versionen [:octicons-tag-16:{ title="ab Release 20.3.7 (OO-9660)" }](https://track.frentix.com/issue/OO-9660)  {: #tab_seb_versions}
 
-#### Mindest SEB Version erzwingen {: #enforce_min_seb_version }
-
 Über diesen Tab können Sie systemweit eine minimale Version des Safe Exam Browser verlangen. Das ist hilfreich, wenn Versionen unterhalb einer bestimmten SEB-Version nicht zugelassen werden sollen.
 
 ![Schalter Mindest SEB Version erzwingen ausgeschaltet](assets/e-assessment_mgmt_tab_version_v1_de.png){ class="shadow lightbox" title="Tab Safe Exam Browser Versionen in der System-Administration" }
 
+Startet ein:e Teilnehmer:in eine Prüfung mit einer älteren Version, wird die Prüfung nicht freigegeben; es erscheint die Aufforderung, den Safe Exam Browser zu aktualisieren.
+
+### Mindest SEB Version erzwingen {: #enforce_min_seb_version }
+
 Aktivieren Sie dazu **"Mindest SEB Version erzwingen"**. Anschliessend legen Sie die geforderte Version je Betriebssystem getrennt fest:
+
+![Schalter eingeschaltet, darunter die Felder Minimal Version Windows, Mac und iOS mit je einer Versionsnummer](assets/e-assessment_mgmt_tab_version_on_v1_de.png){ class="shadow lightbox" title="Tab Safe Exam Browser Versionen, Mindestversion erzwungen" }
 
 #### Minimal Version Windows {: #min_version_windows }
 
@@ -120,10 +124,6 @@ Geforderte Mindestversion für Teilnehmende, die den Safe Exam Browser unter Mac
 
 Geforderte Mindestversion für Teilnehmende, die den Safe Exam Browser unter iOS starten.
 
-![Schalter eingeschaltet, darunter die Felder Minimal Version Windows, Mac und iOS mit je einer Versionsnummer](assets/e-assessment_mgmt_tab_version_on_v1_de.png){ class="shadow lightbox" title="Tab Safe Exam Browser Versionen, Mindestversion erzwungen" }
-
-Startet ein:e Teilnehmer:in eine Prüfung mit einer älteren Version, wird die Prüfung nicht freigegeben; es erscheint die Aufforderung, den Safe Exam Browser zu aktualisieren.
-
 [Zum Seitenanfang ^](#assessment_mgmt)
 
 ---
@@ -134,6 +134,6 @@ Startet ein:e Teilnehmer:in eine Prüfung mit einer älteren Version, wird die P
 [Prüfungsverwaltung: Prüfungsmodus >](../../manual_user/learningresources/Assessment_mode.de.md)<br>
 [Prüfungsverwaltung: Prüfungseinsicht >](../../manual_user/learningresources/Assessment_inspection.de.md)<br>
 [Wie richte ich als Systemadministrator:in den Safe Exam Browser (SEB) systemweit ein? >](../../manual_how-to/SEB_Admin/SEB_Admin.de.md)<br>
-[Modul Termine / Absenzen >](Modules_Events_and_Absences.de.md)
+[Modul Termine und Absenzen >](Modules_Events_and_Absences.de.md)
 
 [Zum Seitenanfang ^](#assessment_mgmt)

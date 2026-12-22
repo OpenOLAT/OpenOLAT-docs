@@ -7,7 +7,6 @@ Name | Katalog
 Verfügbar seit | Release 17.0 (OO-6145)
 Voreinstellung | Katalog V2
 Steuert | Welchen Katalog Benutzer:innen sehen: [Katalog 2.0](../../manual_user/area_modules/catalog2.0/index.de.md)
-Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
 ## Wozu dient das Modul "Katalog"? {: #purpose}
 

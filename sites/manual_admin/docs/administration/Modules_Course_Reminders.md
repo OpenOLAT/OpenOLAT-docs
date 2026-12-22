@@ -7,7 +7,6 @@ Name | Course reminders
 Available since | Release 10.3 (OO-1494)
 Default setting | enabled
 Controls | The automatic sending of the [reminders](../../manual_user/learningresources/Course_Reminders.md) from courses and of the reminders for recertification
-Specialty / Note | On instances operated by frentix, the default setting may differ.
 
 ## What is the "Course reminders" module for? {: #purpose}
 

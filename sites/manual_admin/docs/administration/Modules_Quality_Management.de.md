@@ -7,7 +7,6 @@ Name | Qualitätsmanagement
 Verfügbar seit | Release 13.0 (OO-3304)
 Voreinstellung | ausgeschaltet
 Steuert | Den Bereich "Qualitätsmanagement" mit Datenerhebungen, Auswertungen und Massnahmen: [Qualitätsmanagement: Übersicht](../../manual_user/area_modules/Quality_Management/index.de.md)
-Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
 ## Wozu dient das Modul "Qualitätsmanagement"? {: #purpose}
 

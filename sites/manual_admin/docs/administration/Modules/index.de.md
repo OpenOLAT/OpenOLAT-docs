@@ -8,10 +8,15 @@ Verfügbar seit | Release 8.3 (2012)
 
 ## Wozu dient das Menü "Module"? {: #purpose}
 
-![Aufgeklapptes Menü Module in der System-Administration mit seinen Einträgen von Wiki bis SEO / OAI-PMH-Metadaten](../assets/admin_module_overview_v5_de.png){ width="180" class="shadow lightbox aside-right-lg" }
+![Aufgeklapptes Menü Module in der System-Administration mit seinen Einträgen von Wiki bis SEO / OAI-PMH-Metadaten](../assets/admin_module_overview_v6_de.png){ width="180" class="shadow lightbox aside-right-lg" title="Menü Module der System-Administration · 2026.12.22" }
 
 Im Menü Module der System-Administration schalten Systemadministrator:innen die Module von OpenOlat für die ganze Instanz ein und legen ihre Einstellungen fest. Sie finden das Menü in der System-Administration unter:<br>
 `Administration > Module`
+
+Die Zeile "Voreinstellung" im Steckbrief einer Modulseite nennt die Einstellung nach einer neuen Installation, meist ob das Modul ein- oder ausgeschaltet ist.
+
+!!! info "frentix-Kund:innen"
+    Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
 ---
 
@@ -24,8 +29,8 @@ Suchen Sie einen Menüpunkt, sagt Ihnen die Übersicht in einem Satz, wozu er di
 | [Wiki](../Modules_Wiki.de.md) | Die Lernressource "Wiki" systemweit ein- oder ausschalten und den XSS Scanner einschalten. |
 | [Kurserinnerungen](../Modules_Course_Reminders.de.md) | Festlegen, ob und wann OpenOlat die Versandbedingungen der Erinnerungen prüft und die fälligen E-Mails verschickt. |
 | [Instant-Messaging](../Instant_Messaging.de.md) | Chat und Kurznachrichten einschalten und konfigurieren. |
-| [Kontaktverfolgung](../Modules_Contact_Tracing.de.md) | Personen an physischen Orten registrieren, damit Sie Behörden auf Anfrage Angaben zur Kontaktverfolgung liefern können; das Modul entstand während der COVID-Pandemie. |
 | [Audio/Video-Aufnahme](../Modules_Audio_Video_Recording.de.md) | Audio- und Videoaufnahmen ein- oder ausschalten, die an verschiedenen Stellen in OpenOlat möglich sind, und die Konvertierung der Aufnahmen einrichten. |
+| [Kontaktverfolgung](../Modules_Contact_Tracing.de.md) | Personen an physischen Orten registrieren, damit Sie Behörden auf Anfrage Angaben zur Kontaktverfolgung liefern können; das Modul entstand während der COVID-Pandemie. |
 | [Video](../Modules_Video.de.md) | Die Lernressource Video und den Kursbaustein "Video" einschalten, die Transkodierung einrichten und die Standardauflösung festlegen. |
 | [Dokumentenpool](../Modules_Document_pool.de.md) | Eine Dokumentenbibliothek bereitstellen, die sich automatisch nach einer Taxonomie und ihren Kompetenzen gliedert. |
 | [COVID-Zertifikat](../Modules_COVID_Certificate.de.md) | Das COVID-Zertifikat mit Gültigkeitsdauer, Erinnerungen und Scan-Einstellungen einschalten. |
@@ -41,7 +46,7 @@ Suchen Sie einen Menüpunkt, sagt Ihnen die Übersicht in einem Satz, wozu er di
 | [Bibliothek](../Modules_Library.de.md) | Das Menü "Bibliothek" einschalten und seinen Ressourcenordner wählen. |
 | [Forum](../Modules_Forum.de.md) | Pseudonymisierte Forenbeiträge erlauben und die Standardkonfiguration für Foren festlegen. |
 | [Kurs](../Modules_Course.de.md) | Festlegen, mit welchen Voreinstellungen neue Kurse starten, etwa Lernpfadkurs oder herkömmlicher Kurs, und Durchführungsformate, Farbkategorien und Stil Bilder verwalten. |
-| [Kursbausteine](../Modules_Course_Elements.de.md) | Festlegen, mit welchen Werten die Kursbausteine "Aufgabe", "Gruppenaufgabe", "Teilnehmer:innen Ordner", "Test" und "Umfrage" starten, wenn Autor:innen sie neu einfügen. |
+| [Kursbausteine](../Modules_Course_Elements.de.md) | Festlegen, mit welchen Werten die Kursbausteine "Aufgabe", "Gruppenaufgabe", "Struktur", "Teilnehmer:innen Ordner", "Test" und "Umfrage" starten, wenn Autor:innen sie neu einfügen. |
 | [Katalog](../Modules_Catalog_2.0.de.md) | Festlegen, ob Benutzer:innen einen Katalog sehen und welchen, und den Katalog konfigurieren. |
 | [Lernressource](../Modules_Learning_Resource.de.md) | Systemweite Einstellungen und Vorgaben für Kurse und andere Lernressourcen festlegen. |
 | [Organisationen](../Modules_Organisations.de.md) | Organisationsstrukturen in OpenOlat abbilden, um Rollen und Zugriffsberechtigungen auf einzelne Organisationseinheiten zu beschränken. |

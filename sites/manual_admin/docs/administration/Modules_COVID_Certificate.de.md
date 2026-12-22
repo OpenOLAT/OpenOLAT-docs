@@ -7,7 +7,6 @@ Name | COVID-Zertifikat
 Verfügbar seit | Release 16.0.1 (OO-5695)
 Voreinstellung | ausgeschaltet
 Steuert | Den Tab "COVID-Zertifikat" im Profil, in dem Benutzer:innen ihr Zertifikat hinterlegen, siehe [Persönliche Konfiguration: COVID-Zertifikat](../../manual_user/personal_menu/COVID_certificate.de.md)
-Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
 ## Wozu dient das Modul "COVID-Zertifikat"? {: #purpose}
 

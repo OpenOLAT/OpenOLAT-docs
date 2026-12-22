@@ -5,13 +5,15 @@
 Name | Course elements
 ---------|----------
 Available since | Release 18.2 (OO-7031)
-Controls | Start values of new course elements "Task", "Group task", "Participant folder", "Test" and "Survey", for example in the tab "Workflow" when [setting up a task](../../manual_user/learningresources/Course_Element_Task/Task_Setup.md#workflow)
+Controls | Start values of new course elements "Task", "Group task", "Structure", "Participant folder", "Test" and "Survey", for example in the tab "Workflow" when [setting up a task](../../manual_user/learningresources/Course_Element_Task/Task_Setup.md#workflow)
 
 ## What is the "Course elements" module for? {: #purpose}
 
-For the course elements "Task", "Group task", "Participant folder", "Test" and "Survey", you define here the values with which they start when authors newly insert them into a course. This way authors start with the settings that are usual in your organisation. Existing course elements keep their values.
+For the course elements "Task", "Group task", "Structure", "Participant folder", "Test" and "Survey", you define here the values with which they start when authors newly insert them into a course. This way authors start with the settings that are usual in your organisation. Existing course elements keep their values.
 
 The list in the system administration under `Administration > Modules > Course elements` shows the course elements with their functional group. The column "Enabled" only shows whether a course element is switched on. If a course element has adjustable defaults, the column "Info" opens its manual page, and the column "Settings" contains the link "Edit". In each set of defaults, "Reset all values to default" restores the values set by default.
+
+![Path to the list via the entries Modules and Course elements, in the list the five rows with the link Edit are highlighted: Participant folder, Structure, Survey, Task and Test](assets/modules_course_elements_list_v1_en.png){ class="shadow lightbox" title="Course elements module in the system administration · 2026.12.22" }
 
 ## Course elements "Task" and "Group task" {: #course_element_task}
 
@@ -20,6 +22,14 @@ Whoever inserts a new course element "Task" or "Group task" finds the values you
 Under "Workflow steps" you use "Obligation" to define whether the course element is "mandatory" or "optional". The tab "Workflow" shows the field "Obligation" only in conventional courses. Below, you switch on the steps of the workflow: "Task assignment", "Submission", "Return and feedback", "Revision", "Sample solution" and "Grading". "Revision" is only available if "Return and feedback" is switched on. At least one step must be switched on. Under "Documents configuration" you define whether "Coaches can add and edit documents" applies. Under "Coaching" you switch on "Assignment coaches/participants" with "Activate assignment". This default only takes effect in the task.
 
 By default, "Obligation" is set to "mandatory", and all steps are switched on. The two options for coaches are switched off. The page [Set up a task, tab "Workflow"](../../manual_user/learningresources/Course_Element_Task/Task_Setup.md#workflow) describes the settings in detail.
+
+## Course element "Structure" [:octicons-tag-16:{ title="from Release 21.2 (OO-9874)" }](https://track.frentix.com/issue/OO-9874){:target="_blank"} {: #course_element_structure}
+
+Whoever inserts a new course element "Structure" finds the presentation you define here in the tab "Overview". You open the defaults in the row "Structure" with "Edit".
+
+Under "Presentation" you choose at "As" between "Automatic overview", "Automatic overview incl. preview", "Custom HTML page" and "No overview, activate first visible course element". For the two automatic overviews, you also use "Layout" to define whether they appear "Single-column" or "Two-column".
+
+By default, "No overview, activate first visible course element" is selected. For the automatic overviews, "Layout" is set to "Two-column". The page [Course Element "Structure", tab "Overview"](../../manual_user/learningresources/Course_Element_Structure.md#overview) describes the settings in detail.
 
 ## Course element "Participant folder" {: #course_element_participant_folder}
 
@@ -49,6 +59,7 @@ Course owners then change the user rights in each course element individually, s
 
 **Mentioned on this page**<br>
 [Set up a task >](../../manual_user/learningresources/Course_Element_Task/Task_Setup.md)<br>
+[Course Element "Structure" >](../../manual_user/learningresources/Course_Element_Structure.md)<br>
 [Course Element "Participant folder" >](../../manual_user/learningresources/Course_Element_Participant_Folder.md)<br>
 [Set up a test >](../../manual_user/learningresources/Course_Element_Test/Test_Setup.md)<br>
 [Course Element "Survey" >](../../manual_user/learningresources/Course_Element_Survey.md)

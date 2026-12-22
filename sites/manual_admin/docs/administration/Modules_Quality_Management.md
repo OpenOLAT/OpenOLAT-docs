@@ -7,7 +7,6 @@ Name | Quality management
 Available since | Release 13.0 (OO-3304)
 Default setting | disabled
 Controls | The "Quality management" site with data collections, analyses and measures: [Quality Management: Overview](../../manual_user/area_modules/Quality_Management/index.md)
-Specialty / Note | On instances operated by frentix, the default setting may differ.
 
 ## What is the "Quality management" module for? {: #purpose}
 

@@ -7,7 +7,6 @@ Name | Rooms
 Available since | Release 21.0 (OO-9460)
 Default setting | disabled
 Controls | Buildings, rooms and room bookings for events in the Course Planner: [Course Planner: Rooms](../../manual_user/area_modules/Course_Planner_Rooms.md)
-Specialty / Note | On instances operated by frentix, the default setting may differ.
 
 ## What is the "Rooms" module for? {: #purpose}
 

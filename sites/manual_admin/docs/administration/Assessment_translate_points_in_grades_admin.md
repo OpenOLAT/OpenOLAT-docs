@@ -20,7 +20,7 @@ You create a new rating system in the system administration under:<br>
 
 First you enter the identifier, a unique code made of lowercase letters, digits and dots. It cannot be changed afterwards. Then the dialog "Edit rating system" opens.
 
-In the table "Rating systems", the column "#Usage" shows how many rating scales use the rating system. The column "Default" marks the [default rating system](#default_rating_system). You open an existing rating system in its table row with the pencil icon "Edit" or in the menu "More actions" with "Edit". If required, you hide the column with the pencil icon with the gear icon "Customize columns" above the table. With the icon "Download" next to it, you download the table.
+In the table "Rating systems", the column "#Usage" shows how many rating scales use the rating system. The column "Default" marks the [default rating system](#default_rating_system). You open an existing rating system in its table row with the pencil icon "Edit" or in the menu "More actions" with "Edit". If required, you hide the column with the pencil icon with the gear icon "Displayed columns" above the table. With the icon "Download" next to it, you download the table.
 
 The menu "More actions" shows the entry "Delete" only if no rating scale uses the rating system ("#Usage" 0), it is not one of the predefined rating systems and it is not the default rating system.
 

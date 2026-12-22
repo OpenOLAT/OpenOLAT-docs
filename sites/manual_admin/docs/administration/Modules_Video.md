@@ -7,7 +7,6 @@ Name | Video
 Available since | Release 10.5 (OO-725)
 Default setting | video resource and course element enabled, transcoding (conversion into further resolutions) disabled
 Controls | The [learning resource: Video](../../manual_user/learningresources/Learning_resource_Video.md) and the [course element "Video"](../../manual_user/learningresources/Course_Element_Video.md)
-Specialty / Note | On instances operated by frentix, the default setting may differ.
 
 ## What is the "Video" module for? {: #purpose}
 

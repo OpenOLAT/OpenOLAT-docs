@@ -7,7 +7,6 @@ Name | Kurserinnerungen
 Verfügbar seit | Release 10.3 (OO-1494)
 Voreinstellung | eingeschaltet
 Steuert | Den automatischen Versand der [Erinnerungen](../../manual_user/learningresources/Course_Reminders.de.md) aus Kursen und der Erinnerungen zur Rezertifizierung
-Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
 ## Wozu dient das Modul "Kurserinnerungen"? {: #purpose}
 

@@ -7,7 +7,6 @@ Name | Zeitabschnitte
 Verfügbar seit | Release 9.0 (OO-623)
 Voreinstellung | ausgeschaltet
 Steuert | Den Zeitabschnitt als Durchführungszeitraum eines Kurses, siehe [Kurseinstellungen - Tab Durchführung](../../manual_user/learningresources/Course_Settings_Execution.de.md#execution_period); die Auswahl "Zeitabschnitt" als Zeitraum der Reports im Coaching und im Course Planner, siehe [Coaching - Reports](../../manual_user/area_modules/Coaching_Reports/index.de.md#parameters) und [Course Planner: Reports](../../manual_user/area_modules/Course_Planner_Reports/index.de.md#parameters) [:octicons-tag-16:{ title="ab Release 21.2 (OO-10064)" }](https://track.frentix.com/issue/OO-10064){:target="_blank"}
-Spezialität / Hinweis | Auf Instanzen, die frentix betreibt, kann die Voreinstellung abweichen.
 
 ## Wozu dient das Modul "Zeitabschnitte"? {: #purpose}
 
