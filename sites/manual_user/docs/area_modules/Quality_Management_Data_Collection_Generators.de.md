@@ -15,7 +15,7 @@ Wer dieselbe Befragung in vielen Kursen durchführt, etwa ein Feedback am Ende j
 
 ## Wie wird ein Datenerhebungsgenerator erstellt? {: #create_QMgenerator}
 
-Datenerhebungsgeneratoren erstellen und bearbeiten Personen mit der Rolle Qualitätsverwalter:in oder Administrator:in. Ihnen zeigt die Hauptnavigation den Eintrag "Qualitätsmanagement". Auf dessen Startseite klicken Sie im Abschnitt "Datenerhebungsgeneratoren" auf "Datenerhebungsgeneratoren öffnen".
+Datenerhebungsgeneratoren erstellen und bearbeiten Personen mit der Rolle Qualitätsverwalter:in oder Administrator:in. Sie öffnen in der Hauptnavigation den Eintrag "Qualitätsmanagement" und klicken im Abschnitt "Datenerhebungsgeneratoren" auf "Datenerhebungsgeneratoren öffnen". Fehlt der Eintrag, wenden Sie sich an Ihre Systemadministrator:innen. Diese [aktivieren das Qualitätsmanagement](../../manual_admin/administration/Modules_Quality_Management.de.md#site_activation) in der System-Administration.
 
 ![Weg zu den Generatoren: Eintrag Qualitätsmanagement im Menü Mehr und Kachel Datenerhebungsgeneratoren mit dem Link Datenerhebungsgeneratoren öffnen markiert](assets/quality_management_data_collection_generators_v2_de.png){ class="shadow lightbox" title="Startseite des Qualitätsmanagements · 2026.10.22" }
 
@@ -27,6 +27,12 @@ Im Dialog "Generator erstellen" wählen Sie den Typ und geben den Titel des Gene
 
 ![Auswahlliste Typ mit den Einträgen Kurs, Termine eines/einer Betreuer:in in einem Kurs und Element](assets/quality_management_data_collection_generators_type_v2_de.png){ class="shadow lightbox" title="Dialog Generator erstellen" }
 
+!!! note "Hinweis"
+
+    Zeigt die Liste bei einem Generator den Typ "Nicht vorhanden", unterstützt OpenOlat diese Art von Generator nicht mehr. Das betrifft zum Beispiel Kurs-Generatoren, die täglich Datenerhebungen erstellt haben: Das Startereignis "Täglich" gibt es nicht mehr. Ein solcher Generator bleibt ausgeschaltet in der Liste stehen. Er lässt sich nicht mehr öffnen und damit auch nicht einschalten oder löschen.
+
+    Die Datenerhebungen, die er erstellt hat, bleiben erhalten. Sie finden sie im Qualitätsmanagement unter "Datenerhebungen". Blenden Sie dort die Spalte "Generator" ein, nennt sie den Titel des Generators. Was Sie stattdessen einrichten können, steht unter [Startereignis](#course_start_trigger). [:octicons-tag-16:{ title="ab Release 21.2 (OO-10012)" }](https://track.frentix.com/issue/OO-10012)
+
 [Zum Seitenanfang ^](#Quality_Management_Data_Collection_Generators)
 
 ---
@@ -34,7 +40,7 @@ Im Dialog "Generator erstellen" wählen Sie den Typ und geben den Titel des Gene
 
 ## Generator Typ "Kurs" {: #QMgenerator_type_course}
 
-Der Typ "Kurs" erstellt Datenerhebungen für Kurse. Ihr Start richtet sich nach dem Kursbeginn, nach dem Kursende oder nach festen Wochentagen.
+Der Typ "Kurs" erstellt Datenerhebungen für Kurse. Ihr Start richtet sich nach dem Kursbeginn oder nach dem Kursende.
 
 ![Typ Kurs markiert, darunter das Feld Titel des Generators](assets/quality_management_data_collection_generator_course_v1_de.png){ class="shadow lightbox" title="Dialog Generator erstellen" }
 
@@ -49,44 +55,26 @@ Wählen Sie einen Titel, der Inhalt und Zweck nennt. So unterscheiden Sie den Ge
 Der Generator berücksichtigt nur Kurse der hier gewählten Organisationen und ihrer Unterorganisationen. Das Feld erscheint, wenn das Modul "Organisationen" eingeschaltet ist.
 
 #### Formular {: #course_form }
-Ein Generator arbeitet mit genau einem Formular. So lassen sich alle seine Datenerhebungen vergleichen und gemeinsam auswerten. Für ein weiteres Formular erstellen Sie einen weiteren Generator. Hat der Generator bereits Datenerhebungen erstellt, lässt sich das Formular nicht mehr ersetzen.
+Wählen Sie das Formular, das die Teilnehmenden ausfüllen. Es ist eine eigene Lernressource, siehe [Formulare](../learningresources/Form/index.de.md). Ein Generator arbeitet mit genau einem Formular. So lassen sich alle seine Datenerhebungen vergleichen und gemeinsam auswerten. Für ein weiteres Formular erstellen Sie einen weiteren Generator. Hat der Generator bereits Datenerhebungen erstellt, lässt sich das Formular nicht mehr ersetzen.
 
 #### Titel der Datenerhebung {: #course_data_collection_title }
-Geben Sie hier den Titel der vom Datenerhebungsgenerator erzeugten Datenerhebungen an.
-Im Titel können auch Variablen verwendet werden.
+Tragen Sie den Titel ein, den die erstellten Datenerhebungen erhalten. Mit einer Variablen übernimmt der Generator zum Beispiel den Titel des Kurses. Die verfügbaren Variablen zeigt das Fragezeichen beim Feld.
 
 #### Rollen der Teilnehmer:innen {: #course_roles }
 Die Kursmitglieder mit den hier ausgewählten Rollen können an der Datenerhebung teilnehmen. So befragen Sie zum Beispiel nur die Betreuer:innen eines Kurses.
 
 #### Startereignis {: #course_start_trigger }
-Das Startereignis legt fest, wann die Datenerhebung startet:
-
-* Kursbeginn
-* Kursende
-* Täglich
+Der Generator berechnet den Start der Datenerhebung ab einem dieser zwei Kurstermine: "Kursbeginn" oder "Kursende". Er berücksichtigt veröffentlichte Kurse, für die dieses Datum im [Durchführungszeitraum](../learningresources/Course_Settings_Execution.de.md#execution_period) eingetragen ist.<br>
+Je Kurs erstellt der Generator automatisch eine einzige Datenerhebung. Wiederkehrende Befragungen, etwa täglich oder jede Woche, legen Sie von Hand als einzelne Datenerhebungen an, siehe [Neue Datenerhebung erstellen](Quality_Management_Data_Collections.de.md#create_data_collections).
 
 #### Tage nach Kurstermin {: #course_days_after_course_date }
-Diese Option wird nur angezeigt, wenn "Kursbeginn" oder "Kursende" als Startereignis gewählt wurde.
-Der Start der Datenerhebung wird aus dem Startereignis und der hier eingetragenen Anzahl Tage berechnet.
-Die Anzahl Tage kann auch negativ sein.
-
-#### Wochentage {: #course_days_of_week }
-Diese Option wird nur angezeigt, wenn "Täglich" als Startereignis gewählt wurde.
-Der Generator erstellt an jedem gewählten Wochentag für jeden Kurs eine Datenerhebung.
-
-#### Startzeit {: #course_start_time }
-Diese Option wird nur angezeigt, wenn "Täglich" als Startereignis gewählt wurde.
-Tragen Sie Stunde und Minute ein, zu der die Datenerhebungen an den angegebenen Wochentagen starten.
-
-!!! note "Hinweis"
-
-    Hat ein Kurs ein Beginn- oder Enddatum, erstellt der Generator vor dem Beginn und nach dem Ende keine täglichen Datenerhebungen für diesen Kurs.
+Tragen Sie ein, wie viele Tage nach dem Kursbeginn oder dem Kursende die Datenerhebung startet. Mit einer negativen Zahl startet sie vorher, mit -7 zum Beispiel eine Woche vor dem Kursbeginn.
 
 #### Dauer der Datenerhebung (Stunden) {: #course_duration }
-Nach Start der Datenerhebung können alle Teilnehmenden im angegebenen Zeitraum das Formular ausfüllen und abgeben. Nach Ablauf dieser Frist ist eine Abgabe nicht mehr möglich.
+Tragen Sie ein, wie viele Stunden die Datenerhebung läuft. In dieser Zeit füllen die Teilnehmenden das Formular aus und geben es ab.
 
 #### Einladung (Tage nach Start der Datenerhebung) {: #course_invitation }
-Die Einladung geht so viele Tage nach dem Start der Datenerhebung hinaus, wie Sie hier eintragen. Der Generator berechnet das Versanddatum für jede Datenerhebung aus deren eigenem Startdatum. Ohne Eintrag verschickt OpenOlat keine Einladung.
+Die Einladung geht so viele Tage nach dem Start der Datenerhebung hinaus, wie Sie hier eintragen. Der Generator berechnet das Versanddatum für jede Datenerhebung aus deren eigenem Startdatum. Soll OpenOlat keine Einladung verschicken, lassen Sie das Feld leer.
 
 #### Erinnerung 1 (Tage nach Start der Datenerhebung) {: #course_reminder_1 }
 Das Versanddatum der Erinnerung berechnet der Generator wie bei der Einladung aus dem Startdatum der Datenerhebung und dem hier eingetragenen Wert.
@@ -95,7 +83,7 @@ Das Versanddatum der Erinnerung berechnet der Generator wie bei der Einladung au
 Das Versanddatum der zweiten Erinnerung wird gleich berechnet wie bei der Erinnerung 1.
 
 #### Durchführungsformate ausschliessen {: #course_exclude_implementation_formats }
-Zu Kursen kann in den Metadaten ein Durchführungsformat angegeben werden. Es besteht die Möglichkeit, bei erzeugten Datenerhebungen bestimmte [Durchführungsformate](../../manual_admin/administration/Modules_Course.de.md#implementation_formats) auszuschliessen, z.B. wenn Prüfungskurse nicht berücksichtigt werden sollen.
+Soll der Generator bestimmte Kurse übergehen, zum Beispiel Prüfungskurse, wählen Sie hier deren [Durchführungsformat](../../manual_admin/administration/Modules_Course.de.md#implementation_formats). Das Durchführungsformat eines Kurses steht in seinen Metadaten.
 
 #### Bearbeitung einschränken {: #course_limit_edit_rights }
 Setzen Sie das Häkchen bei "Nur Qualitätsverwalter:innen können bearbeiten", lassen sich die geplanten Datenerhebungen dieses Generators nur noch im Modul Qualitätsmanagement bearbeiten. In der [Datenerhebungsvorschau](Quality_Management_Data_Collection_Preview.de.md) eines Kurses und im Course Planner sind sie dann nur noch zu sehen. Wie alle Einstellungen des Generators lässt sich das Häkchen nur setzen oder entfernen, solange der Generator [ausgeschaltet](#activate_QMgenerator) ist.
@@ -140,18 +128,14 @@ Dieser Typ erstellt Datenerhebungen zu den Terminen, die Betreuer:innen in einem
 Siehe auch [Konfiguration im Typ Kurs](#Quality_Management_Data_Collection_Generators_Type_Course_Config).
 
 #### Rollen der Teilnehmer:innen {: #events_roles }
-Die Kursmitglieder mit den hier ausgewählten Rollen können an der Datenerhebung teilnehmen.
-
-* Besitzer:innen
-* Alle Betreuer:innen (= alle Betreuer:innen des Kurses)
-* Unterrichtende:r Betreuer:in (= unterrichtende Person am Termin, der zur Datenerhebung führt)
-* Teilnehmer:innen
+Die Kursmitglieder mit den hier ausgewählten Rollen können an der Datenerhebung teilnehmen:<br>
+**Besitzer:innen**<br>
+**Alle Betreuer:innen**: alle Betreuer:innen des Kurses<br>
+**Unterrichtende:r Betreuer:in**: die unterrichtende Person am Termin, der zur Datenerhebung führt<br>
+**Teilnehmer:innen**
 
 #### Beurteilungsgegenstand {: #events_topic }
-Der Beurteilungsgegenstand legt fest, was die [Datenerhebung](Quality_Management_Data_Collections.de.md) beurteilt:
-
-* Betreuer:in
-* Kurs
+Der Beurteilungsgegenstand legt fest, was die [Datenerhebung](Quality_Management_Data_Collections.de.md) beurteilt: "Betreuer:in" oder "Kurs".
 
 !!! note "Hinweis"
 
@@ -170,10 +154,9 @@ Die Datenerhebung findet nur statt, wenn der/die Betreuer:in die hier angegebene
     Betreuer:innen, die nur selten unterrichten, beurteilen Sie mit einem weiteren Generator. Dort legen Sie eine maximale Anzahl Einheiten fest.
 
 #### Start der Datenerhebung {: #events_data_collection_start }
-Hier wählen Sie den Termin, in dem die Datenerhebung startet:
-
-* Im letzten Termin (welchen der/die Betreuer:in in einem Kurs unterrichtet)
-* Im Termin mit der Einheit x (Termine, die der/die Betreuer:in unterrichtet)
+Hier wählen Sie den Termin, in dem die Datenerhebung startet:<br>
+**Im letzten Termin**: der letzte Termin, den die Betreuer:in im Kurs unterrichtet<br>
+**Im Termin mit der Einheit x**: ein bestimmter Termin, den die Betreuer:in unterrichtet
 
 #### Termin mit der Einheit x {: #events_event_with_unit }
 Diese Option wird nur angezeigt, wenn "Im Termin mit der Einheit x" gewählt wurde.
@@ -232,17 +215,10 @@ Der Typ "Element" erstellt Datenerhebungen für Elemente im Course Planner. Den 
 Siehe auch [Konfiguration im Typ Kurs](#Quality_Management_Data_Collection_Generators_Type_Course_Config).
 
 #### Elementtyp {: #element_type }
-Der Generator erstellt für jedes Element dieses Elementtyps eine Datenerhebung. Welche Elementtypen zur Wahl stehen, hängt von der Einrichtung des Course Planner ab, zum Beispiel:
-
-* Semester
-* Lehrgang
-* Modul
+Der Generator erstellt für jedes Element dieses Elementtyps eine Datenerhebung. Welche Elementtypen zur Wahl stehen, hängt von der Einrichtung des Course Planner ab, zum Beispiel "Semester", "Lehrgang" oder "Modul".
 
 #### Element Termin {: #element_date }
-Der Element Termin legt fest, von welchem Datum des Elements aus der Start der Datenerhebung berechnet wird:
-
-* Beginn
-* Ende
+Der Element Termin legt fest, von welchem Datum des Elements aus der Start der Datenerhebung berechnet wird: "Beginn" oder "Ende".
 
 #### Tage nach Element Termin {: #element_days_after_element_date }
 Der Start der Datenerhebung wird aus dem Element Termin und der hier eingetragenen Anzahl Tage berechnet.
@@ -285,7 +261,7 @@ Ein neuer Generator ist ausgeschaltet. So konfigurieren Sie ihn in Ruhe, bevor e
 
     Bearbeiten lässt sich ein Generator nur, solange er ausgeschaltet ist.
 
-Beim Einschalten öffnet sich der Dialog "Datenerhebungsgenerator einschalten" mit dem Feld "Stichtag". Der Stichtag legt fest, ab wann der Generator Datenerhebungen berücksichtigt. Bei einem neuen Generator steht im Feld der aktuelle Zeitpunkt. Schalten Sie einen Generator wieder ein, der schon gelaufen ist, steht im Feld der Zeitpunkt seines letzten Laufs vor dem Ausschalten. Unter dem Feld zeigt der Dialog, wie viele neue Datenerhebungen mit diesem Stichtag generiert werden. Ändern Sie den Stichtag, passt sich die Anzahl an.
+Beim Einschalten öffnet sich der Dialog "Datenerhebungsgenerator einschalten" mit dem Feld "Stichtag". Der Generator erstellt Datenerhebungen, deren Start nach dem Stichtag liegt. Beim Typ "Kurs" kommen Datenerhebungen dazu, die am Stichtag noch laufen. Bei einem neuen Generator steht im Feld der aktuelle Zeitpunkt. Bei einem Generator, der schon gelaufen ist, steht dort der Zeitpunkt seines letzten Laufs. Unter dem Feld zeigt der Dialog, wie viele neue Datenerhebungen mit diesem Stichtag generiert werden. Ändern Sie den Stichtag, passt sich die Anzahl an.
 
 ![Feld Stichtag mit Datum und Uhrzeit und darunter der Hinweis, wie viele neue Datenerhebungen beim Einschalten generiert werden](assets/quality_management_data_collection_generators_enable_dialog_v1_de.png){ class="shadow lightbox" title="Dialog Datenerhebungsgenerator einschalten · 2026.10.22" }
 
@@ -296,9 +272,9 @@ Mit "Einschalten" schalten Sie den Generator ein. Mit "Abbrechen" bleibt er ausg
     War ein Generator einige Zeit ausgeschaltet, holt er beim Wiedereinschalten Datenerhebungen nach. Massgebend ist der Stichtag.
 
     * **Stichtag unverändert:** Der Generator holt die Datenerhebungen nach, die während der ausgeschalteten Zeit fällig wurden.
-    * **Stichtag auf den aktuellen Zeitpunkt gesetzt:** Der Generator holt keine verpassten Datenerhebungen nach. Beim Typ "Kurs" kann er aber Datenerhebungen erzeugen, die in diesem Moment bereits laufen.
+    * **Stichtag auf den aktuellen Zeitpunkt gesetzt:** Der Generator erstellt nur Datenerhebungen, die ab jetzt starten, beim Typ "Kurs" zusätzlich solche, die in diesem Moment bereits laufen.
     * **Zeitraum:** Nachgeholte Datenerhebungen behalten Start und Ende, die sich aus der Konfiguration ergeben. Sie laufen also nur noch die verbleibende Zeit.
-    * **Abgelaufene Datenerhebungen:** Beim Startereignis "Täglich" und beim Typ "Termine eines/einer Betreuer:in in einem Kurs" holt der Generator nur Datenerhebungen nach, die beim Einschalten noch laufen. Bei den Startereignissen "Kursbeginn" und "Kursende" und beim Typ "Element" erzeugt er auch Datenerhebungen, deren Ende beim Einschalten schon vorbei ist.
+    * **Abgelaufene Datenerhebungen:** Die Typen "Kurs" und "Element" erzeugen auch Datenerhebungen, deren Ende beim Einschalten schon vorbei ist. Der Typ "Termine eines/einer Betreuer:in in einem Kurs" holt nur Datenerhebungen nach, die beim Einschalten noch laufen.
 
     Prüfen Sie deshalb die Anzahl im Dialog, bevor Sie auf "Einschalten" klicken.
 
@@ -311,6 +287,9 @@ Mit "Einschalten" schalten Sie den Generator ein. Mit "Abbrechen" bleibt er ausg
 
 **Auf dieser Seite erwähnt**<br>
 [Qualitätsmanagement: Datenerhebung >](Quality_Management_Data_Collections.de.md)<br>
+[Modul Qualitätsmanagement >](../../manual_admin/administration/Modules_Quality_Management.de.md)<br>
+[Formulare: Übersicht >](../learningresources/Form/index.de.md)<br>
+[Kurseinstellungen: Tab Durchführung >](../learningresources/Course_Settings_Execution.de.md)<br>
 [Modul Kurs >](../../manual_admin/administration/Modules_Course.de.md)<br>
 [Qualitätsmanagement: Datenerhebungsvorschau >](Quality_Management_Data_Collection_Preview.de.md)
 
