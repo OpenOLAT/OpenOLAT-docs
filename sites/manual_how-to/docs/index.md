@@ -134,7 +134,7 @@ Here you find all guides sorted by role, including those from the cards above. E
 - [How do I comply with legal consent requirements?](legal_consents/legal_consents.md)
 - [How do I create an Excel list of all available courses?](course_list/course_list.md)
 
-<p class="oo-mh-role__foot" markdown>The terms behind it: [Introduction for authors](../manual_user/authoring_path/index.md) in the user manual</p>
+<p class="oo-mh-role__foot" markdown>What each guide is for: [Overview for authors](for_authors/index.md)<br>The terms behind it: [Introduction for authors](../manual_user/authoring_path/index.md) in the user manual</p>
 
 </section>
 
@@ -154,6 +154,8 @@ Here you find all guides sorted by role, including those from the cards above. E
 - [How do I perform a peer review?](peer_review/peer_review.md)
 - [How do I exchange a test?](exchange_tests/exchange_tests.md)
 
+<p class="oo-mh-role__foot" markdown>What each guide is for: [Overview of tests and exams](for_tests/index.md)</p>
+
 </section>
 
 <section class="oo-mh-role oo-mh-role--teach" markdown>
@@ -167,6 +169,8 @@ Here you find all guides sorted by role, including those from the cards above. E
 - [How do I record an oral exam in OpenOlat?](oral_exam/oral_exam.md)
 - [How do I set up groups to suit their purpose?](purpose_of_groups/purpose_of_groups.md)
 - [How do I make successes and achievements visible?](achievements/achievements.md)
+
+<p class="oo-mh-role__foot" markdown>What each guide is for: [Overview for coaches](for_coaches/index.md)</p>
 
 </section>
 
@@ -182,6 +186,8 @@ Here you find all guides sorted by role, including those from the cards above. E
 - [How do I present my courses in the OpenOlat catalog?](catalog/catalog.md)
 - [How can I have my courses found by search engines?](oai_pmh/oai_pmh.md)
 - [How do I integrate an OpenOlat course into Moodle?](LTI_integrate_course_into_moodle/LTI_integrate_course_into_moodle.md)
+
+<p class="oo-mh-role__foot" markdown>What each guide is for: [Overview for planning](for_planners/index.md)</p>
 
 </section>
 
@@ -200,7 +206,7 @@ Here you find all guides sorted by role, including those from the cards above. E
 - [How can I transfer files using WebDAV?](webdav/webdav.md)
 - [How do I create an Excel list of all available courses?](course_list/course_list.md)
 
-<p class="oo-mh-role__foot" markdown>The terms behind it: [Introduction for administrators](../manual_admin/admin_path/index.md) in the administration manual</p>
+<p class="oo-mh-role__foot" markdown>What each guide is for: [Overview for administrators](for_administrators/index.md)<br>The terms behind it: [Introduction for administrators](../manual_admin/admin_path/index.md) in the administration manual</p>
 
 </section>
 

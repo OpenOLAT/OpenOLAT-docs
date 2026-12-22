@@ -134,7 +134,7 @@ Hier stehen alle Anleitungen nach Rolle geordnet, auch die aus den Karten oben. 
 - [Wie setze ich rechtliche Zustimmungspflichten um?](legal_consents/legal_consents.de.md)
 - [Wie erstelle ich eine Excel-Liste aller vorhandenen Kurse?](course_list/course_list.de.md)
 
-<p class="oo-mh-role__foot" markdown>Die Begriffe dazu: [Einführung für Autor:innen](../manual_user/authoring_path/index.de.md) im Benutzerhandbuch</p>
+<p class="oo-mh-role__foot" markdown>Wozu jede Anleitung dient: [Übersicht für Autor:innen](for_authors/index.de.md)<br>Die Begriffe dazu: [Einführung für Autor:innen](../manual_user/authoring_path/index.de.md) im Benutzerhandbuch</p>
 
 </section>
 
@@ -154,6 +154,8 @@ Hier stehen alle Anleitungen nach Rolle geordnet, auch die aus den Karten oben. 
 - [Wie führe ich ein Peer-Review durch?](peer_review/peer_review.de.md)
 - [Wie wechsle ich einen Test aus?](exchange_tests/exchange_tests.de.md)
 
+<p class="oo-mh-role__foot" markdown>Wozu jede Anleitung dient: [Übersicht zu Tests und Prüfungen](for_tests/index.de.md)</p>
+
 </section>
 
 <section class="oo-mh-role oo-mh-role--teach" markdown>
@@ -167,6 +169,8 @@ Hier stehen alle Anleitungen nach Rolle geordnet, auch die aus den Karten oben. 
 - [Wie protokolliere ich eine mündliche Prüfung in OpenOlat?](oral_exam/oral_exam.de.md)
 - [Wie richte ich zweckmässig Gruppen ein?](purpose_of_groups/purpose_of_groups.de.md)
 - [Wie mache ich Erfolge und Leistungen sichtbar?](achievements/achievements.de.md)
+
+<p class="oo-mh-role__foot" markdown>Wozu jede Anleitung dient: [Übersicht für Betreuer:innen](for_coaches/index.de.md)</p>
 
 </section>
 
@@ -182,6 +186,8 @@ Hier stehen alle Anleitungen nach Rolle geordnet, auch die aus den Karten oben. 
 - [Wie zeige ich meine Kurse im OpenOlat-Katalog?](catalog/catalog.de.md)
 - [Wie kann ich meine Kurse durch Suchmaschinen finden lassen?](oai_pmh/oai_pmh.de.md)
 - [Wie binde ich einen OpenOlat-Kurs in Moodle ein?](LTI_integrate_course_into_moodle/LTI_integrate_course_into_moodle.de.md)
+
+<p class="oo-mh-role__foot" markdown>Wozu jede Anleitung dient: [Übersicht für die Planung](for_planners/index.de.md)</p>
 
 </section>
 
@@ -200,7 +206,7 @@ Hier stehen alle Anleitungen nach Rolle geordnet, auch die aus den Karten oben. 
 - [Wie kann ich mittels WebDAV Dateien übertragen?](webdav/webdav.de.md)
 - [Wie erstelle ich eine Excel-Liste aller vorhandenen Kurse?](course_list/course_list.de.md)
 
-<p class="oo-mh-role__foot" markdown>Die Begriffe dazu: [Einführung für Administrator:innen](../manual_admin/admin_path/index.de.md) im Administrationshandbuch</p>
+<p class="oo-mh-role__foot" markdown>Wozu jede Anleitung dient: [Übersicht für Administrator:innen](for_administrators/index.de.md)<br>Die Begriffe dazu: [Einführung für Administrator:innen](../manual_admin/admin_path/index.de.md) im Administrationshandbuch</p>
 
 </section>
 
