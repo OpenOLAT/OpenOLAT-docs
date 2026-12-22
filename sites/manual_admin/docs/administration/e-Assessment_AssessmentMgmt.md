@@ -97,17 +97,19 @@ Deactivated templates are no longer available for selection when configuring an 
 
 ## Safe Exam Browser Versions Tab [:octicons-tag-16:{ title="from Release 20.3.7 (OO-9660)" }](https://track.frentix.com/issue/OO-9660)  {: #tab_seb_versions}
 
-Via this tab, you can require a minimal version of the Safe Exam Browser instance-wide. This is helpful if versions below a certain SEB version should not be permitted.
+Via this tab, you can require a minimal version of the Safe Exam Browser instance-wide. This way, exams only run with SEB versions that you approve.
 
 ![Switch Enforce minimal SEB version switched off](assets/e-assessment_mgmt_tab_version_v1_en.png){ class="shadow lightbox" title="Safe Exam Browser versions tab in the system administration" }
 
-If a participant starts an exam with an older version, the exam is not released; a prompt appears to update the Safe Exam Browser.
+If participants open an exam or an assessment inspection with an older version, they see the message "Please update the Safe Exam Browser" instead of the start button.
 
 ### Enforce minimal SEB version {: #enforce_min_seb_version }
 
-Activate **"Enforce minimal SEB version"**. Then set the required version separately per operating system:
+Activate **"Enforce minimal SEB version"**. Then set the required version separately per operating system, for example 3.10.1:
 
 ![Switch switched on, below it the fields Minimal version Windows, Mac and iOS, each with a version number](assets/e-assessment_mgmt_tab_version_on_v1_en.png){ class="shadow lightbox" title="Safe Exam Browser versions tab, minimal version enforced" }
+
+The message to the participants names the minimum version that you enter here for their operating system. If OpenOlat does not recognise the operating system, it names the highest of the three versions. What the participants then do is described under [Messages about the Safe Exam Browser](../../manual_user/learningresources/Assessment_mode.md#seb_dialogs).
 
 #### Minimal version Windows {: #min_version_windows }
 

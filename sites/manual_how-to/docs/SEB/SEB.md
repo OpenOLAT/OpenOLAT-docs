@@ -124,12 +124,12 @@ Shows whether the template is a "Form" or a "SEB-File". For a form, the button "
 
 #### Downloadable configuration file {: #downloadable_config_file}
 
-If "Yes" is selected here, the configuration file can be downloaded from OpenOlat by the exam participants when the assessment mode is started. Authors can also download the file at any time and send it to the exam participants. See [Step 6](#download_SEB_configfile).<br>
-If "No" is selected here, the download option is no longer available for participants, but is still available for authors, as described in [Step 6](#download_SEB_configfile).
+If "Yes" is selected here, the configuration file can be downloaded from OpenOlat by the exam participants when the assessment mode is started. They see the button "Download configuration file" in the window "Current exam", in the [messages about the Safe Exam Browser](../../manual_user/learningresources/Assessment_mode.md#seb_dialogs). Authors can also download the file at any time and send it to the exam participants. See [Step 6](#download_SEB_configfile).<br>
+If "No" is selected here, download the file ([Step 6](#download_SEB_configfile)) and give it to the exam participants ([Step 7](#distribute_SEB_configfile)).
 
 #### Information for participants {: #information_for_participants}
 
-The information text entered here appears as soon as the exam participants start the SEB. For example, you can point out the examination conditions and the restrictions imposed by the SEB again here.
+The information text entered here appears in the window "Current exam", even if the exam participants have opened OpenOlat without the SEB so far. For example, you can point out the examination conditions and the restrictions imposed by the SEB again here.
 
 #### Allow the exit of SEB {: #allow_exit}
 
@@ -328,13 +328,25 @@ The installation file can be found on the [manufacturer's website](http://www.sa
 
 In order to identify difficulties, a trial exam organized by the coaches in advance is recommended. This ensures that the SEB is installed on all computers in advance.
 
+If your OpenOlat instance requires a minimum version of the SEB, tell the exam participants this version in advance. Your system administrators know the version, they [define it system-wide](../SEB_Admin/SEB_Admin.md#SEB_min_version).
+
 
 **Step 2: Receiving the configuration file**<br>
-All exam participants must receive the configuration file from the coaches (e.g. by email or as a download).
+All exam participants need the configuration file. If ["Downloadable configuration file"](#downloadable_config_file) is set to "Yes", they download the file from OpenOlat themselves when the exam starts. Otherwise, they receive the file from the coaches (e.g. by email).
 
 
 **Step 3: Start the exam by opening the configuration file**<br>
 Exam participants start the exam by opening this configuration file. As soon as the configuration file is double-clicked, the SEB opens and the other functions of the computer are restricted. 
+
+
+**If OpenOlat shows a message**<br>
+Before the exam begins, OpenOlat checks the SEB. If something is wrong, a message in the window "Current exam" names the next step:
+
+- **"This exam requires the Safe Exam Browser"**: OpenOlat is open in another browser. The exam participants open the configuration file, and the SEB then starts with the exam. If the SEB is missing on the device, they install it first.
+- **"Please update the Safe Exam Browser"**: The message names the version that is required at least. The exam participants update the SEB and open the configuration file again.
+- **"The Safe Exam Browser uses a different configuration"**: The exam participants open the configuration file of this exam. If they do not have the file, they contact the exam supervision.
+
+More about the messages and the download buttons: [Messages about the Safe Exam Browser](../../manual_user/learningresources/Assessment_mode.md#seb_dialogs)
 
 !!! tip "Note"
 

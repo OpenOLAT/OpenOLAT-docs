@@ -58,7 +58,9 @@ Shows whether the template is a "Form" or a "SEB-File". For a form, the button "
 
 #### Assessment mode-specific configuration {: #seb_assessment_mode_configuration}
 
-Under this legend you find the "Downloadable configuration file", the "Information for participants", "Allow the exit of SEB" and the "Password for quitting" for this inspection. With a SEB-File, the password overwrites the one of the file, and the config key is automatically recalculated. With a form from the system, the information, the exit and the password come from the template.
+Under this legend you find the "Downloadable configuration file", the "Information for participants", "Allow the exit of SEB" and the "Password for quitting" for this inspection.<br>
+If "Downloadable configuration file" is set to "Yes", the participants download the configuration file themselves with a button in the [messages about the Safe Exam Browser](Assessment_mode.md#seb_dialogs). With "No", they receive the file from you or from the supervision.<br>
+With a form from the system, the information, the exit and the password come from the template. With a SEB-File, the password overwrites the one of the file, and the config key is automatically recalculated.
 
 #### Configuration from the template {: #seb_template_configuration}
 
@@ -97,6 +99,8 @@ Once the time slot for inspection has elapsed, the inspection is terminated. Any
 
 ![Dialog "Assessment inspection" with test, course, inspection period and duration, and button "Start inspection"](assets/assessment_management_inspection_participant1_v1_en.png){ class="shadow lightbox" title="Exam participants' view" }
 
+If the inspection requires the Safe Exam Browser (SEB), OpenOlat first checks whether you use it in the right version and with the configuration of this inspection. If everything is right, the button "Start inspection" appears. Otherwise, a message tells you what to do, for example "This assessment inspection requires the Safe Exam Browser". The messages are the same as for an exam: [Messages about the Safe Exam Browser](Assessment_mode.md#seb_dialogs)
+
 ## Documentation of the inspections
 
 All inspection appointments scheduled by coaches are recorded in OpenOlat.
@@ -123,7 +127,8 @@ You can find everything per person in the **activity log** under the 3 points at
 **Further information**<br>
 [Assessment management: Assessment mode >](Assessment_mode.md)<br>
 [Test: Settings >](Test_settings.md)<br>
-[Assessment tool - overview >](Assessment_tool_overview/index.md)
+[Assessment tool - overview >](Assessment_tool_overview/index.md)<br>
+[How do I prepare an exam with the Safe Exam Browser (SEB)? >](../../manual_how-to/SEB/SEB.md)
 
 [To the top of the page ^](#Assessment_inspection)
 

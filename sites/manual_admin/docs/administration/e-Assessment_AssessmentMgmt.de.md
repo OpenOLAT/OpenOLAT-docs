@@ -100,17 +100,19 @@ Deaktivierte Vorlagen stehen bei der Konfiguration eines Prüfungsmodus nicht me
 
 ## Tab Safe-Exam-Browser-Versionen [:octicons-tag-16:{ title="ab Release 20.3.7 (OO-9660)" }](https://track.frentix.com/issue/OO-9660)  {: #tab_seb_versions}
 
-Über diesen Tab können Sie systemweit eine minimale Version des Safe Exam Browser verlangen. Das ist hilfreich, wenn Versionen unterhalb einer bestimmten SEB-Version nicht zugelassen werden sollen.
+Über diesen Tab können Sie systemweit eine minimale Version des Safe Exam Browser verlangen. So laufen Prüfungen nur mit SEB-Versionen, die Sie freigeben.
 
 ![Schalter Mindest SEB Version erzwingen ausgeschaltet](assets/e-assessment_mgmt_tab_version_v1_de.png){ class="shadow lightbox" title="Tab Safe Exam Browser Versionen in der System-Administration" }
 
-Startet ein:e Teilnehmer:in eine Prüfung mit einer älteren Version, wird die Prüfung nicht freigegeben; es erscheint die Aufforderung, den Safe Exam Browser zu aktualisieren.
+Öffnen Teilnehmende eine Prüfung oder eine Prüfungseinsicht mit einer älteren Version, sehen sie statt des Startbuttons den Hinweis "Bitte aktualisieren Sie den Safe Exam Browser".
 
 ### Mindest SEB Version erzwingen {: #enforce_min_seb_version }
 
-Aktivieren Sie dazu **"Mindest SEB Version erzwingen"**. Anschliessend legen Sie die geforderte Version je Betriebssystem getrennt fest:
+Aktivieren Sie dazu **"Mindest SEB Version erzwingen"**. Anschliessend legen Sie die geforderte Version je Betriebssystem getrennt fest, zum Beispiel 3.10.1:
 
 ![Schalter eingeschaltet, darunter die Felder Minimal Version Windows, Mac und iOS mit je einer Versionsnummer](assets/e-assessment_mgmt_tab_version_on_v1_de.png){ class="shadow lightbox" title="Tab Safe Exam Browser Versionen, Mindestversion erzwungen" }
+
+Der Hinweis an die Teilnehmenden nennt die Mindestversion, die Sie hier für ihr Betriebssystem eintragen. Erkennt OpenOlat das Betriebssystem nicht, nennt er die höchste der drei Versionen. Was die Teilnehmenden dann tun, steht unter [Hinweise zum Safe Exam Browser](../../manual_user/learningresources/Assessment_mode.de.md#seb_dialogs).
 
 #### Minimal Version Windows {: #min_version_windows }
 

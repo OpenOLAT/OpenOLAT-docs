@@ -130,7 +130,7 @@ Ist eine Option mit Gruppen ausgewählt, wählen Sie über die Schaltflächen "G
 
 ![Tab "Safe Exam Browser" mit dem gerahmten, ausgeschalteten Schalter "Safe Exam Browser verwenden"; die weiteren Felder erscheinen erst nach dem Einschalten](assets/assessment_management_create_exam_setting_tab_seb_v2_de.png){ class="shadow lightbox" title="Tab Safe Exam Browser einer Prüfung · 2026.12.02" }
 
-**Safe Exam Browser verwenden**: Der Prüfungsmodus allein beschränkt, was die Teilnehmenden in OpenOlat erreichen. Der [Safe Exam Browser](http://www.safeexambrowser.org) (SEB) sichert zusätzlich den Computer ab, indem er ihn in den sogenannten Kioskmodus versetzt. So können Teilnehmende während der Prüfung keine unerlaubten Quellen nutzen. Öffnen die Teilnehmenden die Prüfung ohne SEB, teilt OpenOlat ihnen mit, dass die Prüfung den SEB braucht. Erst wenn OpenOlat im Safe Exam Browser geöffnet ist, können sie die Prüfung ablegen. Richten Sie zum ersten Mal eine Prüfung mit dem SEB ein, führt Sie die Anleitung zur [Vorbereitung einer Prüfung mit dem Safe Exam Browser](../../manual_how-to/SEB/SEB.de.md) durch den ganzen Ablauf, von der Installation des SEB auf den Rechnern der Teilnehmenden bis zum Beenden der Prüfung.
+**Safe Exam Browser verwenden**: Der Prüfungsmodus allein beschränkt, was die Teilnehmenden in OpenOlat erreichen. Der [Safe Exam Browser](http://www.safeexambrowser.org) (SEB) sichert zusätzlich den Computer ab, indem er ihn in den sogenannten Kioskmodus versetzt. So können Teilnehmende während der Prüfung keine unerlaubten Quellen nutzen. Öffnen die Teilnehmenden die Prüfung ohne SEB, teilt OpenOlat ihnen mit, dass die Prüfung den SEB braucht und was sie als Nächstes tun: [Hinweise zum Safe Exam Browser](#seb_dialogs). Erst wenn OpenOlat im Safe Exam Browser geöffnet ist, können sie die Prüfung ablegen. Wenn Sie zum ersten Mal eine Prüfung mit dem SEB einrichten, führt Sie die Anleitung zur [Vorbereitung einer Prüfung mit dem Safe Exam Browser](../../manual_how-to/SEB/SEB.de.md) durch den ganzen Ablauf, von der Installation des SEB auf den Rechnern der Teilnehmenden bis zum Beenden der Prüfung.
 
 ![Markierte Auswahl SEB-Konfiguration mit Aus Vorlage (empfohlen), Benutzerdefiniert und Mit manuellen Keys, darunter Vorlage, Vorlage Typ und Prüfungsmodus-spezifische Konfiguration](assets/assessment_management_create_exam_setting_tab_seb_fields_v2_de.png){ class="shadow lightbox" title="Tab Safe Exam Browser einer Prüfung · 2026.10.02" }
 
@@ -156,13 +156,24 @@ Die Wahl gilt nur für diese Prüfung. Die Einstellung "Safe Exam Browser - Art 
 
 Unter der Überschrift "Prüfungsmodus-spezifische Konfiguration" stehen die Einstellungen, die für genau diese Prüfung gelten:
 
-**Herunterladbare Konfigurationsdatei**: Legt fest, ob Teilnehmende die SEB-Konfigurationsdatei für diese Prüfung herunterladen können. Öffnen sie OpenOlat ohne den Safe Exam Browser, zeigt ihnen das Fenster "Aktuelle Prüfung", in dem OpenOlat die Teilnehmenden über die Prüfung informiert, dafür den Button "Konfigurationsdatei herunterladen". Öffnen sie die Datei, startet der Safe Exam Browser direkt mit der Prüfung. Läuft der Safe Exam Browser mit einer anderen Konfiguration, meldet OpenOlat im selben Fenster "Bitte benutzen Sie den Safe Exam Browser." und verlangt die Konfigurationsdatei, die die Prüfungsverantwortlichen bereitstellen. Auch dann zeigt das Fenster den Button "Konfigurationsdatei herunterladen". Die Konfigurationsdatei der Prüfung laden Personen mit Zugriff auf die Prüfungsverwaltung in der Liste der Prüfungen in der Spalte "SEB" herunter: `Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungsmodus"`. Mit dieser Datei startet die Aufsicht den Safe Exam Browser auf den Rechnern der Teilnehmenden. Das Feld erscheint bei "Aus Vorlage (empfohlen)" und "Benutzerdefiniert".
+**Herunterladbare Konfigurationsdatei**: Legt fest, ob Teilnehmende die SEB-Konfigurationsdatei für diese Prüfung selbst herunterladen können. Öffnen sie die Datei, startet der Safe Exam Browser direkt mit der Prüfung. Das Feld erscheint bei "Aus Vorlage (empfohlen)" und "Benutzerdefiniert".
 
-**Hinweis für Teilnehmende**: Ein Text, den die Teilnehmenden im Fenster "Aktuelle Prüfung" sehen.
+- **"Ja"**: Das Fenster "Aktuelle Prüfung", in dem OpenOlat die Teilnehmenden über die Prüfung informiert, zeigt ihnen den Button "Konfigurationsdatei herunterladen". Er erscheint, wenn sie OpenOlat ohne den Safe Exam Browser öffnen, und beim Hinweis "Der Safe Exam Browser nutzt eine andere Konfiguration".
+- **"Nein"**: Die Teilnehmenden erhalten die Datei von Ihnen oder von der Aufsicht. Läuft ihr Safe Exam Browser mit einer anderen Konfiguration, verweist der Hinweis sie an die Prüfungsaufsicht.
+
+Was die Teilnehmenden im Fenster sehen und jeweils tun, beschreibt der Abschnitt [Hinweise zum Safe Exam Browser](#seb_dialogs).
+
+Die Konfigurationsdatei der Prüfung laden Personen mit Zugriff auf die Prüfungsverwaltung in der Liste der Prüfungen in der Spalte "SEB" herunter: `Kurs > Administration > Prüfungsverwaltung > Tab "Konfiguration Prüfungsmodus"`. Sie schicken die Datei den Teilnehmenden, oder die Aufsicht startet damit den Safe Exam Browser auf den Prüfungsrechnern.
+
+**Hinweis für Teilnehmende**: Ein Text, den die Teilnehmenden im Fenster "Aktuelle Prüfung" sehen, über dem Button "Zur Prüfung" und unter jedem der [Hinweise zum Safe Exam Browser](#seb_dialogs). Schreiben Sie hier zum Beispiel, wie die Teilnehmenden die Aufsicht erreichen.
 
 **Beenden von SEB erlauben**: Erlaubt den Prüfungsteilnehmenden, den Safe Exam Browser nach Abgabe der Prüfung zu beenden. Ist die Option ausgeschaltet, verlassen sie den Safe Exam Browser nach dem Ende der Prüfung mit dem Button "SafeExamBrowser schliessen" im Fenster "Aktuelle Prüfung". Diesen Button zeigt OpenOlat, wenn in den Detaileinstellungen der Konfiguration "Link um SEB nach der Prüfung zu verlassen" eingeschaltet ist. [:octicons-tag-16:{ title="ab Release 20.3.9 / 21.0.3 (OO-9740)" }](https://track.frentix.com/issue/OO-9740)
 
-**Beenden/Entsperren-Kennwort**: Erscheint, wenn "Beenden von SEB erlauben" eingeschaltet ist. Mit diesem Kennwort beenden die Teilnehmenden den Safe Exam Browser. Bei einer SEB-Datei, aus dem System oder hochgeladen, überschreibt das Kennwort das Kennwort der Datei für genau diese Prüfung. Unter dem Feld steht dann der Hinweis "Überschreibt das Passwort der Vorlage. Der Config Key wird automatisch neu berechnet." Der Config Key ist der Konfigurationsschlüssel. Teilnehmende brauchen danach die Konfigurationsdatei mit dem neuen Kennwort: Läuft ihr Safe Exam Browser noch mit der alten Datei, meldet OpenOlat "Bitte benutzen Sie den Safe Exam Browser." Ist "Herunterladbare Konfigurationsdatei" eingeschaltet, öffnen sie OpenOlat ohne den Safe Exam Browser und laden die neue Datei im Fenster "Aktuelle Prüfung" herunter. Ist die Option ausgeschaltet, startet die Aufsicht den Safe Exam Browser mit der neuen Datei. Bei "Benutzerdefiniert" gehört das Kennwort zur eigenen Konfiguration, der Hinweis erscheint nicht. Das Kennwort selbst geben Sie oder die Aufsicht den Teilnehmenden bekannt, zum Beispiel wenn die Teilnehmenden den Prüfungsraum verlassen. Bei einer SEB-Datei sieht die Aufsicht es während der Prüfung im Bewertungswerkzeug unter `Kurs > Administration > Bewertungswerkzeug`. Der Bereich "Prüfungsmodus" zeigt bei der Prüfung "Beenden-Passwort vorhanden", das Augen-Symbol ("Passwort ansehen") blendet das Kennwort ein. Bei einem Formular und bei "Benutzerdefiniert" zeigt das Bewertungswerkzeug das Kennwort nicht. [:octicons-tag-16:{ title="ab Release 20.3.9 / 21.0.3 (OO-9743)" }](https://track.frentix.com/issue/OO-9743)
+**Beenden/Entsperren-Kennwort**: Erscheint, wenn "Beenden von SEB erlauben" eingeschaltet ist. Mit diesem Kennwort beenden die Teilnehmenden den Safe Exam Browser. Sie oder die Aufsicht geben es ihnen bekannt, zum Beispiel wenn sie den Prüfungsraum verlassen. [:octicons-tag-16:{ title="ab Release 20.3.9 / 21.0.3 (OO-9743)" }](https://track.frentix.com/issue/OO-9743)
+
+- **Bei "Benutzerdefiniert"**: Das Kennwort gehört zur eigenen Konfiguration der Prüfung.
+- **Bei einer SEB-Datei, aus dem System oder hochgeladen**: Das Kennwort überschreibt das Kennwort der Datei für genau diese Prüfung. Unter dem Feld steht dann der Hinweis "Überschreibt das Passwort der Vorlage. Der Config Key wird automatisch neu berechnet." Der Config Key ist der Konfigurationsschlüssel. Die Teilnehmenden brauchen danach die Konfigurationsdatei mit dem neuen Kennwort. Läuft ihr Safe Exam Browser noch mit der alten Datei, meldet OpenOlat ["Der Safe Exam Browser nutzt eine andere Konfiguration"](#seb_dialogs).
+- **Kennwort während der Prüfung nachsehen**: Bei einer SEB-Datei sieht die Aufsicht das Kennwort im Bewertungswerkzeug unter `Kurs > Administration > Bewertungswerkzeug`. Der Bereich "Prüfungsmodus" zeigt bei der Prüfung "Beenden-Passwort vorhanden", das Augen-Symbol ("Passwort ansehen") blendet das Kennwort ein. Bei einem Formular und bei "Benutzerdefiniert" geben Sie der Aufsicht das Kennwort vor der Prüfung.
 
 Welcher Wert gilt, hängt von der Vorlage ab:
 
@@ -220,7 +231,7 @@ Eine Prüfung aus einem Termin erscheint auch in der Prüfungsverwaltung des Kur
 
 ## Prüfung durchführen
 
-Teilnehmende, die einer Prüfung zugeteilt sind, werden zu Beginn der Prüfung bzw. zu Beginn der Vorlaufzeit über den Start der Prüfung informiert: OpenOlat zeigt ihnen das Fenster "Aktuelle Prüfung". Sollte OpenOlat durch eine Nachlaufzeit am Ende der Prüfung noch gesperrt sein, werden sie ebenfalls darüber informiert.
+Teilnehmende, die einer Prüfung zugeteilt sind, werden zu Beginn der Prüfung bzw. zu Beginn der Vorlaufzeit über den Start der Prüfung informiert: OpenOlat zeigt ihnen das Fenster "Aktuelle Prüfung". Verlangt die Prüfung den Safe Exam Browser, prüft OpenOlat ihn in diesem Fenster, siehe [Hinweise zum Safe Exam Browser](#seb_dialogs). Sollte OpenOlat durch eine Nachlaufzeit am Ende der Prüfung noch gesperrt sein, werden die Teilnehmenden ebenfalls darüber informiert.
 
 ![Fenster "Aktuelle Prüfung" in der Vorlaufzeit: Kurs, Zeitraum und Sperrhinweise, dazu der Countdown bis zum Prüfungsbeginn und der noch nicht klickbare Button "Zur Prüfung"](assets/assessment_management_exam_info1_v2_de.png){ class="shadow lightbox" title="Fenster Aktuelle Prüfung für Teilnehmende · 2026.12.07" }
 
@@ -233,6 +244,34 @@ Bei manuellem Start beginnt die Prüfung, sobald jemand "Prüfung starten" klick
 Während der Prüfung verfolgen Betreuer:innen den Prüfungsmodus in der Übersicht des Bewertungswerkzeugs.
 
 Im Bewertungswerkzeug bewerten sie auch Aufgaben und Freitextfragen von Tests direkt und geben die Bewertung für die Teilnehmenden frei. So lässt sich eine Prüfung gleich im Anschluss besprechen.
+
+
+### Hinweise zum Safe Exam Browser [:octicons-tag-16:{ title="ab Release 21.2 (OO-10023)" }](https://track.frentix.com/issue/OO-10023) {: #seb_dialogs}
+
+Verlangt eine Prüfung den Safe Exam Browser (SEB), prüft OpenOlat im Fenster "Aktuelle Prüfung", ob die Teilnehmenden den SEB in der richtigen Version und mit der Konfiguration dieser Prüfung verwenden. Ist alles richtig, erscheint der Button "Zur Prüfung". Sonst sagt ein Hinweis den Teilnehmenden genau, was sie tun. So beheben sie das Problem selbst, und die Aufsicht erkennt am Titel des Hinweises die Ursache.
+
+OpenOlat stellt drei Fragen nacheinander. Das erste Nein bestimmt den Hinweis:
+
+1. Ist OpenOlat im SEB geöffnet?
+2. Hat der SEB die verlangte Mindestversion? Diese Frage stellt OpenOlat, wenn Systemadministrator:innen in der System-Administration eine [Mindestversion erzwingen](../../manual_admin/administration/e-Assessment_AssessmentMgmt.de.md#enforce_min_seb_version).
+3. Läuft der SEB mit der Konfiguration dieser Prüfung?
+
+![Safe Exam Browser, Mindestversion, Konfiguration: drei Fragen, je ein Hinweis bei Nein, am Ende "Zur Prüfung"](assets/assessment_mode_seb_check_v1_de.svg){ class="shadow lightbox" title="Prüfung des Safe Exam Browser im Fenster Aktuelle Prüfung · 2026.12.22" }
+
+| Hinweis | Bedeutung | Nächster Schritt für Teilnehmende |
+| :--- | :--- | :--- |
+| "Die Prüfungsumgebung wird geprüft." | OpenOlat prüft den Browser. Das dauert höchstens fünf Sekunden. | Kurz warten, bis der Button "Zur Prüfung" oder ein Hinweis erscheint. |
+| "Diese Prüfung braucht den Safe Exam Browser" | OpenOlat ist in einem anderen Browser geöffnet. Der Hinweis erscheint dort auch, wenn der SEB auf dem Computer installiert ist. | **SEB installieren**: "Safe Exam Browser herunterladen" klicken, falls er noch fehlt.<br>**Prüfung starten**: "Konfigurationsdatei herunterladen" klicken und die Datei öffnen. Der SEB startet direkt mit der Prüfung. Fehlt der Button, gibt die Aufsicht die Datei ab. |
+| "Bitte aktualisieren Sie den Safe Exam Browser" | Der SEB ist zu alt. Der Text nennt die Mindestversion für das Betriebssystem des Computers. | Den SEB von der [Website des Herstellers](http://www.safeexambrowser.org) aktualisieren und die Prüfung mit der Konfigurationsdatei erneut starten. |
+| "Der Safe Exam Browser nutzt eine andere Konfiguration" | Der SEB läuft, aber mit einer anderen Konfigurationsdatei, zum Beispiel mit jener einer früheren Prüfung. | "Konfigurationsdatei herunterladen" klicken und die Datei öffnen. Lehnt der SEB sie ab, hilft der Absatz unter dieser Tabelle. Fehlt der Button, gibt die Aufsicht die Datei ab. |
+
+![Hinweis "Diese Prüfung braucht den Safe Exam Browser" mit den Buttons "Safe Exam Browser herunterladen" und "Konfigurationsdatei herunterladen": So kommen Teilnehmende in die Prüfung](assets/assessment_mode_seb_required_v1_de.png){ class="shadow lightbox" title="Fenster Aktuelle Prüfung ohne Safe Exam Browser · 2026.12.23" }
+
+**Woher die Konfigurationsdatei kommt**: Den Button "Konfigurationsdatei herunterladen" zeigt OpenOlat, wenn im [Tab "Safe Exam Browser"](#tab-safe-exam-browser) der Prüfung "Herunterladbare Konfigurationsdatei" auf "Ja" steht. Bei "Nein" erhalten die Teilnehmenden die Datei von Ihnen oder von der Aufsicht. Auch bei "Mit manuellen Keys" braucht der Start eine Datei: Die Teilnehmenden starten den SEB mit Ihrer eigenen SEB-Datei, die Sie ihnen vor der Prüfung geben. Der Button erscheint bei dieser Art nie.
+
+**Der laufende SEB lehnt die neue Konfigurationsdatei ab**: Die Teilnehmenden beenden den SEB, öffnen OpenOlat in einem anderen Browser und laden die Datei dort herunter. Öffnen sie die Datei, startet der SEB mit der richtigen Konfiguration. Fragt der SEB beim Beenden nach einem Kennwort oder fehlt der Button zum Herunterladen, hilft die Aufsicht.
+
+**Einschränkung auf IP-Adressen**: Ist die Prüfung auf bestimmte IP-Adressen beschränkt, prüft OpenOlat vor den drei Fragen das Netzwerk. Im falschen Netzwerk steht im Fenster "Sie sind nicht im richtigen Netzwerk.", ein Hinweis zum SEB folgt erst im richtigen Netzwerk.
 
 
 ### Wie viele Teilnehmende schon in OpenOlat waren [:octicons-tag-16:{ title="ab Release 15.2 (OO-4766)" }](https://track.frentix.com/issue/OO-4766) {: #participant_count}
@@ -340,6 +379,7 @@ Lassen Sie die Option leer, schreiben diese Personen weiter, während die Prüfu
 [Kurseinstellungen - Tab Durchführung >](Course_Settings_Execution.de.md)<br>
 [Modul Termine und Absenzen >](../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
 [Bewertungswerkzeug - Übersicht >](Assessment_tool_overview/index.de.md)<br>
+[e-Assessment Administration: Prüfungsverwaltung >](../../manual_admin/administration/e-Assessment_AssessmentMgmt.de.md)<br>
 [Tests auswerten und verwalten >](Course_Element_Test/Test_Results.de.md)<br>
 [Rollen und Rechte: Welche Rollen gibt es? >](../basic_concepts/Roles/index.de.md)<br>
 [Mitgliederverwaltung >](Members_management.de.md)<br>

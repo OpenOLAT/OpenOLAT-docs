@@ -61,7 +61,9 @@ Zeigt, ob die Vorlage ein "Formular" oder eine "SEB-Datei" ist. Bei einem Formul
 
 #### Prüfungsmodus-spezifische Konfiguration {: #seb_assessment_mode_configuration}
 
-Unter dieser Legende stehen die "Herunterladbare Konfigurationsdatei", der "Hinweis für Teilnehmende", "Beenden von SEB erlauben" und das "Beenden/Entsperren-Kennwort" für diese Einsichtnahme. Bei einer SEB-Datei überschreibt das Kennwort jenes der Datei, und der Config Key wird automatisch neu berechnet. Bei einem Formular aus dem System kommen Hinweis, Beenden und Kennwort aus der Vorlage.
+Unter dieser Legende stehen die "Herunterladbare Konfigurationsdatei", der "Hinweis für Teilnehmende", "Beenden von SEB erlauben" und das "Beenden/Entsperren-Kennwort" für diese Einsichtnahme.<br>
+Steht "Herunterladbare Konfigurationsdatei" auf "Ja", laden die Teilnehmenden die Konfigurationsdatei selbst herunter, über einen Button in den [Hinweisen zum Safe Exam Browser](Assessment_mode.de.md#seb_dialogs). Bei "Nein" erhalten sie die Datei von Ihnen oder von der Aufsicht.<br>
+Bei einem Formular aus dem System kommen Hinweis, Beenden und Kennwort aus der Vorlage. Bei einer SEB-Datei überschreibt das Kennwort jenes der Datei, und der Config Key (Konfigurationsschlüssel) wird automatisch neu berechnet.
 
 #### Konfiguration anhand der Vorlage {: #seb_template_configuration}
 
@@ -102,6 +104,8 @@ Als Prüfungsteilnehmer:in erhalten Sie eine Benachrichtigung mit Termin und Uhr
 Ist das Zeitfenster zur Einsichtnahme verstrichen, wird die Einsichtnahme beendet. Wer nicht pünktlich mit der Einsichtnahme seiner Prüfung beginnt, verliert entsprechend Zeit.
 
 ![Dialog "Prüfungseinsicht" mit Test, Kurs, Einsichtszeitraum und Dauer sowie Button "Einsicht starten"](assets/assessment_management_inspection_participant1_v1_de.png){ class="shadow lightbox" title="Ansicht der Prüfungsteilnehmer:innen" }
+
+Verlangt die Einsichtnahme den Safe Exam Browser (SEB), prüft OpenOlat zuerst, ob Sie ihn in der richtigen Version und mit der Konfiguration dieser Einsichtnahme verwenden. Ist alles richtig, erscheint der Button "Einsicht starten". Sonst sagt ein Hinweis, was Sie tun, zum Beispiel "Diese Prüfungseinsicht braucht den Safe Exam Browser". Es sind dieselben Hinweise wie bei einer Prüfung: [Hinweise zum Safe Exam Browser](Assessment_mode.de.md#seb_dialogs)
 
 
 ## Dokumentation der Einsichtnahmen

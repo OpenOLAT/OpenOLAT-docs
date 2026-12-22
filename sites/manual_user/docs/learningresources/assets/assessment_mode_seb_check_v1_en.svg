@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 580" width="1000" height="580" role="img" aria-label="OpenOlat checks the Safe Exam Browser, the minimum version and the configuration in turn; the first No determines the message">
+  <rect x="0" y="0" width="1000" height="580" fill="#F3F4EF"/>
+  <text x="30" y="44" font-family="'Roboto', sans-serif" font-size="24" font-weight="700" fill="#126365">Window "Current exam": one message per cause</text>
+  <text x="30" y="74" font-family="'Roboto', sans-serif" font-size="15" fill="#2D2926">While OpenOlat is checking, the window shows "Checking the exam environment." (5 seconds at most)</text>
+
+  <!-- Questions -->
+  <rect x="30" y="98" width="215" height="84" rx="8" fill="#126365"/>
+  <text x="137" y="134" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">1. Opened in the</text>
+  <text x="137" y="156" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Safe Exam Browser?</text>
+
+  <rect x="285" y="98" width="215" height="84" rx="8" fill="#126365"/>
+  <text x="392" y="134" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">2. Minimum version met?</text>
+  <text x="392" y="158" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" fill="#FFFFFF">(only if enforced)</text>
+
+  <rect x="540" y="98" width="215" height="84" rx="8" fill="#126365"/>
+  <text x="647" y="134" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">3. Configuration</text>
+  <text x="647" y="156" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">of this exam?</text>
+
+  <rect x="795" y="98" width="175" height="84" rx="8" fill="#B2CF42"/>
+  <text x="882" y="134" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#2D2926">Button</text>
+  <text x="882" y="156" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#2D2926">"Go to exam"</text>
+
+  <!-- Yes -->
+  <path d="M245 140 H275" stroke="#126365" stroke-width="2" fill="none"/>
+  <polygon points="273,134 283,140 273,146" fill="#126365"/>
+  <text x="264" y="128" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">Yes</text>
+  <path d="M500 140 H530" stroke="#126365" stroke-width="2" fill="none"/>
+  <polygon points="528,134 538,140 528,146" fill="#126365"/>
+  <text x="519" y="128" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">Yes</text>
+  <path d="M755 140 H785" stroke="#126365" stroke-width="2" fill="none"/>
+  <polygon points="783,134 793,140 783,146" fill="#126365"/>
+  <text x="774" y="128" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">Yes</text>
+
+  <!-- No -->
+  <path d="M137 182 V214" stroke="#126365" stroke-width="2" fill="none"/>
+  <polygon points="131,212 143,212 137,222" fill="#126365"/>
+  <text x="149" y="206" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">No</text>
+  <path d="M392 182 V214" stroke="#126365" stroke-width="2" fill="none"/>
+  <polygon points="386,212 398,212 392,222" fill="#126365"/>
+  <text x="404" y="206" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">No</text>
+  <path d="M647 182 V214" stroke="#126365" stroke-width="2" fill="none"/>
+  <polygon points="641,212 653,212 647,222" fill="#126365"/>
+  <text x="659" y="206" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">No</text>
+
+  <!-- Hint 1 -->
+  <rect x="30" y="224" width="215" height="290" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="2"/>
+  <text x="42" y="250" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#126365">This exam requires</text>
+  <text x="42" y="270" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#126365">the Safe Exam Browser</text>
+  <rect x="42" y="306" width="191" height="46" rx="6" fill="#FFFFFF" stroke="#2D2926"/>
+  <text x="137" y="325" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Download</text>
+  <text x="137" y="343" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Safe Exam Browser</text>
+  <rect x="42" y="360" width="191" height="46" rx="6" fill="#FFFFFF" stroke="#2D2926"/>
+  <text x="137" y="379" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Download</text>
+  <text x="137" y="397" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">configuration file *</text>
+  <text x="42" y="434" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#2D2926">Next step</text>
+  <text x="42" y="456" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Install the Safe Exam</text>
+  <text x="42" y="476" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Browser, then open the</text>
+  <text x="42" y="496" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">configuration file</text>
+
+  <!-- Hint 2 -->
+  <rect x="285" y="224" width="215" height="290" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="2"/>
+  <text x="297" y="250" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#126365">Please update</text>
+  <text x="297" y="270" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#126365">the Safe Exam Browser</text>
+  <text x="297" y="325" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">The text names the</text>
+  <text x="297" y="345" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">required minimum version.</text>
+  <text x="297" y="434" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#2D2926">Next step</text>
+  <text x="297" y="456" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Update the Safe Exam</text>
+  <text x="297" y="476" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Browser and start the</text>
+  <text x="297" y="496" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">exam again</text>
+
+  <!-- Hint 3 -->
+  <rect x="540" y="224" width="215" height="290" rx="8" fill="#FFFFFF" stroke="#126365" stroke-width="2"/>
+  <text x="552" y="250" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#126365">The Safe Exam Browser</text>
+  <text x="552" y="270" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#126365">uses a different</text>
+  <text x="552" y="290" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#126365">configuration</text>
+  <rect x="552" y="306" width="191" height="46" rx="6" fill="#FFFFFF" stroke="#2D2926"/>
+  <text x="647" y="325" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Download</text>
+  <text x="647" y="343" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">configuration file *</text>
+  <text x="552" y="434" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#2D2926">Next step</text>
+  <text x="552" y="456" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Open the configuration</text>
+  <text x="552" y="476" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">file of this exam</text>
+
+  <text x="30" y="546" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">* The window shows this button if "Downloadable configuration file" is set to "Yes".</text>
+  <text x="30" y="567" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Otherwise, the participants receive the file from you or from the supervision.</text>
+</svg>

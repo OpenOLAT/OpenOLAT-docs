@@ -82,7 +82,7 @@ The Safe Exam Browser is always used within an assessment mode. Activating the a
 
 ### Step 3: Define the minimum version of the SEB {: #SEB_min_version} 
 
-As a system administrator, you can enforce the use of a specific minimum version of the Safe Exam Browser system-wide. Exam participants with an older SEB version are then not admitted.
+As a system administrator, you can enforce the use of a specific minimum version of the Safe Exam Browser system-wide. Exam participants with an older SEB version then see the message "Please update the Safe Exam Browser" with the minimum version for their operating system. After the update, they start the exam again. More on this: [Messages about the Safe Exam Browser](../../manual_user/learningresources/Assessment_mode.md#seb_dialogs)
 
 A separate minimum version can be defined for each operating system.
 
@@ -94,7 +94,7 @@ You make this setting in the system administration under:<br>
 
 !!! note "Note"
 
-    New versions of the SEB are released at irregular intervals. Occasionally, this also results in a need for adjustments in OpenOlat when minimum versions are prescribed. You maintain the SEB versions permitted on the OpenOlat instance in the same place.
+    New versions of the SEB are released at irregular intervals. After a new version, check whether you want to raise the minimum version. You change it in the same place.
 
 [To the top of the page ^](#SEB_admin)
 

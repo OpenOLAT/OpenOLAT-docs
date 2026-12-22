@@ -122,12 +122,12 @@ Zeigt, ob die Vorlage ein "Formular" oder eine "SEB-Datei" ist. Bei einem Formul
 
 #### Herunterladbare Konfigurationsdatei {: #downloadable_config_file}
 
-Wird hier "Ja" gewählt, kann die Konfigurationsdatei durch die Prüfungsteilnehmer:innen bei gestartetem Prüfungsmodus aus OpenOlat heruntergeladen werden. Auch Autor:innen können die Datei jederzeit herunterladen und an die Prüfungsteilnehmer:innen verschicken. Siehe [Schritt 6](#download_SEB_configfile).<br>
-Wird hier "Nein" gewählt, besteht die Downloadmöglichkeit für Teilnehmer:innen nicht mehr, für Autor:innen jedoch weiterhin, wie in [Schritt 6](#download_SEB_configfile) beschrieben.
+Wird hier "Ja" gewählt, kann die Konfigurationsdatei durch die Prüfungsteilnehmer:innen bei gestartetem Prüfungsmodus aus OpenOlat heruntergeladen werden. Den Button "Konfigurationsdatei herunterladen" sehen sie im Fenster "Aktuelle Prüfung", in den [Hinweisen zum Safe Exam Browser](../../manual_user/learningresources/Assessment_mode.de.md#seb_dialogs). Auch Autor:innen können die Datei jederzeit herunterladen und an die Prüfungsteilnehmer:innen verschicken. Siehe [Schritt 6](#download_SEB_configfile).<br>
+Wird hier "Nein" gewählt, laden Sie die Datei herunter ([Schritt 6](#download_SEB_configfile)) und geben sie den Prüfungsteilnehmer:innen ([Schritt 7](#distribute_SEB_configfile)).
 
 #### Hinweis für Teilnehmende {: #information_for_participants}
 
-Der hier eingegebene Hinweistext erscheint, sobald die Prüfungsteilnehmer:innen mit dem SEB starten. Sie können hier z.B. nochmals auf die Prüfungsbedingungen und die Einschränkungen durch den SEB hinweisen.
+Der hier eingegebene Hinweistext erscheint im Fenster "Aktuelle Prüfung", auch wenn die Prüfungsteilnehmer:innen OpenOlat noch ohne den SEB geöffnet haben. Sie können hier z.B. nochmals auf die Prüfungsbedingungen und die Einschränkungen durch den SEB hinweisen.
 
 #### Beenden von SEB erlauben {: #allow_exit}
 
@@ -326,13 +326,25 @@ Die Installationsdatei finden Sie auf der [Website des Herstellers](http://www.s
 
 Um Schwierigkeiten zu erkennen, ist eine von den Betreuer:innen vorab organisierte Probeprüfung empfehlenswert. So kann vorab sicher gestellt werden, dass auf allen Rechnern der SEB installiert ist.
 
+Verlangt Ihre OpenOlat-Instanz eine Mindestversion des SEB, teilen Sie diese den Prüfungsteilnehmer:innen vorab mit. Die Version kennen Ihre Systemadministrator:innen, sie legen sie [systemweit fest](../SEB_Admin/SEB_Admin.de.md#SEB_min_version).
+
 
 **Schritt 2: Erhalt der Konfigurationsdatei**<br>
-Alle Prüfungsteilnehmer:innen müssen von den Betreuer:innen die Konfigurationsdatei erhalten (z.B. per Mail oder als Download).
+Alle Prüfungsteilnehmer:innen brauchen die Konfigurationsdatei. Steht ["Herunterladbare Konfigurationsdatei"](#downloadable_config_file) auf "Ja", laden sie die Datei beim Prüfungsstart selbst aus OpenOlat herunter. Sonst erhalten sie die Datei von den Betreuer:innen (z.B. per Mail).
 
 
 **Schritt 3: Prüfungsstart durch Aufruf der Konfigurationsdatei**<br>
 Durch Öffnen dieser Konfigurationsdatei starten Prüfungsteilnehmer:innen die Prüfung. Sobald die Konfigurationsdatei doppelt geklickt wird, öffnet sich der SEB und die übrigen Funktionen des Rechners werden eingeschränkt. 
+
+
+**Wenn OpenOlat einen Hinweis zeigt**<br>
+Bevor die Prüfung beginnt, prüft OpenOlat den SEB. Stimmt etwas nicht, nennt ein Hinweis im Fenster "Aktuelle Prüfung" den nächsten Schritt:
+
+- **"Diese Prüfung braucht den Safe Exam Browser"**: OpenOlat ist in einem anderen Browser geöffnet. Die Prüfungsteilnehmer:innen öffnen die Konfigurationsdatei, der SEB startet dann mit der Prüfung. Fehlt der SEB auf dem Gerät, installieren sie ihn zuerst.
+- **"Bitte aktualisieren Sie den Safe Exam Browser"**: Der Hinweis nennt die Version, die mindestens nötig ist. Die Prüfungsteilnehmer:innen aktualisieren den SEB und öffnen die Konfigurationsdatei erneut.
+- **"Der Safe Exam Browser nutzt eine andere Konfiguration"**: Die Prüfungsteilnehmer:innen öffnen die Konfigurationsdatei dieser Prüfung. Fehlt ihnen die Datei, wenden sie sich an die Prüfungsaufsicht.
+
+Mehr zu den Hinweisen und den Buttons zum Herunterladen: [Hinweise zum Safe Exam Browser](../../manual_user/learningresources/Assessment_mode.de.md#seb_dialogs)
 
 !!! tip "Hinweis"
 

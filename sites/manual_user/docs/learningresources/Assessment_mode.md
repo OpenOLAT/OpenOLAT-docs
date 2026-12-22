@@ -129,7 +129,7 @@ If an option with groups is selected, select the relevant groups with the button
 
 ![Tab "Safe Exam Browser" with the framed, switched-off toggle "Use Safe Exam Browser"; further fields only appear after switching it on](assets/assessment_management_create_exam_setting_tab_seb_v2_en.png){ class="shadow lightbox" title="Tab Safe Exam Browser of an exam setting · 2026.12.02" }
 
-**Use Safe Exam Browser**: The assessment mode alone restricts what participants can reach in OpenOlat. The [Safe Exam Browser](http://www.safeexambrowser.org) (SEB) additionally secures the computer by putting it into the so-called kiosk mode. This way, participants cannot use unauthorized sources during the exam. If participants open the exam without the SEB, OpenOlat tells them that the exam requires the SEB. Only once OpenOlat is open in the Safe Exam Browser can they take the exam. If you set up an exam with the SEB for the first time, the guide to [preparing an exam with the Safe Exam Browser](../../manual_how-to/SEB/SEB.md) takes you through the whole procedure, from installing the SEB on the participants' computers to ending the exam.
+**Use Safe Exam Browser**: The assessment mode alone restricts what participants can reach in OpenOlat. The [Safe Exam Browser](http://www.safeexambrowser.org) (SEB) additionally secures the computer by putting it into the so-called kiosk mode. This way, participants cannot use unauthorized sources during the exam. If participants open the exam without the SEB, OpenOlat tells them that the exam requires the SEB and what to do next: [Messages about the Safe Exam Browser](#seb_dialogs). Only once OpenOlat is open in the Safe Exam Browser can they take the exam. If you set up an exam with the SEB for the first time, the guide to [preparing an exam with the Safe Exam Browser](../../manual_how-to/SEB/SEB.md) takes you through the whole procedure, from installing the SEB on the participants' computers to ending the exam.
 
 ![Marked choice SEB configuration with From template (recommended), Customised and With manual keys, below it Template, Template type and assessment mode-specific configuration](assets/assessment_management_create_exam_setting_tab_seb_fields_v2_en.png){ class="shadow lightbox" title="Tab Safe Exam Browser of an exam setting · 2026.10.02" }
 
@@ -155,13 +155,24 @@ The choice only applies to this exam. The setting "Safe Exam Browser - Type of u
 
 Under the heading "Assessment mode-specific configuration" you find the settings that apply to this specific exam:
 
-**Downloadable configuration file**: Defines whether participants can download the SEB configuration file for this exam. If they open OpenOlat without the Safe Exam Browser, the window "Current exam", in which OpenOlat informs the participants about the exam, then shows them the button "Download configuration file". If they open the file, the Safe Exam Browser starts directly with the exam. If the Safe Exam Browser runs with a different configuration, OpenOlat reports "Please use the Safe Exam Browser." in the same window and asks for the configuration file that the exam managers provide. In this case, too, the window shows the button "Download configuration file". Persons with access to the assessment management download the configuration file of the exam in the list of exams in the column "SEB": `Course > Administration > Assessment management > Tab "Configuration assessment mode"`. With this file, the supervision starts the Safe Exam Browser on the participants' computers. The field appears with "From template (recommended)" and "Customised".
+**Downloadable configuration file**: Defines whether participants can download the SEB configuration file for this exam themselves. If they open the file, the Safe Exam Browser starts directly with the exam. The field appears with "From template (recommended)" and "Customised".
 
-**Information for participants**: A text that the participants see in the window "Current exam".
+- **"Yes"**: The window "Current exam", in which OpenOlat informs the participants about the exam, shows them the button "Download configuration file". It appears if they open OpenOlat without the Safe Exam Browser, and with the message "The Safe Exam Browser uses a different configuration".
+- **"No"**: The participants receive the file from you or from the supervision. If their Safe Exam Browser runs with a different configuration, the message refers them to the exam supervision.
+
+What the participants see in the window and what they do in each case is described in the section [Messages about the Safe Exam Browser](#seb_dialogs).
+
+Persons with access to the assessment management download the configuration file of the exam in the list of exams in the column "SEB": `Course > Administration > Assessment management > Tab "Configuration assessment mode"`. You send the file to the participants, or the supervision uses it to start the Safe Exam Browser on the exam computers.
+
+**Information for participants**: A text that the participants see in the window "Current exam", above the button "Go to exam" and below each of the [messages about the Safe Exam Browser](#seb_dialogs). Use it, for example, to tell the participants how to reach the supervision.
 
 **Allow the exit of SEB**: Allows exam participants to quit the Safe Exam Browser after submitting the exam. If the option is switched off, they leave the Safe Exam Browser after the end of the exam with the button "Close SafeExamBrowser" in the window "Current exam". OpenOlat shows this button if "Link to quit SEB after exam" is switched on in the detailed settings of the configuration. [:octicons-tag-16:{ title="from Release 20.3.9 / 21.0.3 (OO-9740)" }](https://track.frentix.com/issue/OO-9740)
 
-**Password for quitting**: Appears if "Allow the exit of SEB" is switched on. With this password, participants quit the Safe Exam Browser. For a SEB-File, from the system or uploaded, the password overwrites the password of the file for this specific exam. The note "Overwrites the template's password. The config key is automatically recalculated." then appears below the field. Participants then need the configuration file with the new password: if their Safe Exam Browser still runs with the old file, OpenOlat reports "Please use the Safe Exam Browser." If "Downloadable configuration file" is switched on, they open OpenOlat without the Safe Exam Browser and download the new file in the window "Current exam". If the option is switched off, the supervision starts the Safe Exam Browser with the new file. With "Customised", the password belongs to your own configuration, and the note does not appear. You or the supervision tell the participants the password itself, for example when the participants leave the exam room. For a SEB-File, the supervision sees it during the exam in the assessment tool under `Course > Administration > Assessment tool`. The area "Assessment mode" shows "Exit password available" next to the exam, and the eye icon ("View password") reveals the password. For a form and with "Customised", the assessment tool does not show the password. [:octicons-tag-16:{ title="from Release 20.3.9 / 21.0.3 (OO-9743)" }](https://track.frentix.com/issue/OO-9743)
+**Password for quitting**: Appears if "Allow the exit of SEB" is switched on. With this password, participants quit the Safe Exam Browser. You or the supervision tell them the password, for example when they leave the exam room. [:octicons-tag-16:{ title="from Release 20.3.9 / 21.0.3 (OO-9743)" }](https://track.frentix.com/issue/OO-9743)
+
+- **With "Customised"**: The password belongs to the exam's own configuration.
+- **For a SEB-File, from the system or uploaded**: The password overwrites the password of the file for this specific exam. The note "Overwrites the template's password. The config key is automatically recalculated." then appears below the field. The participants then need the configuration file with the new password. If their Safe Exam Browser still runs with the old file, OpenOlat reports ["The Safe Exam Browser uses a different configuration"](#seb_dialogs).
+- **Look up the password during the exam**: For a SEB-File, the supervision sees the password in the assessment tool under `Course > Administration > Assessment tool`. The area "Assessment mode" shows "Exit password available" next to the exam, and the eye icon ("View password") reveals the password. For a form and with "Customised", give the supervision the password before the exam.
 
 Which value applies depends on the template:
 
@@ -219,7 +230,7 @@ An exam from an event also appears in the assessment management of the course an
 
 ## Perform exam
 
-Participants who are assigned to an exam are informed about the start of the exam at the beginning of the exam or at the beginning of the prep time: OpenOlat shows them the window "Current exam". If OpenOlat is still blocked at the end of the exam due to a follow-up time, they are also informed of this.
+Participants who are assigned to an exam are informed about the start of the exam at the beginning of the exam or at the beginning of the prep time: OpenOlat shows them the window "Current exam". If the exam requires the Safe Exam Browser, OpenOlat checks it in this window, see [Messages about the Safe Exam Browser](#seb_dialogs). If OpenOlat is still blocked at the end of the exam due to a follow-up time, the participants are also informed of this.
 
 ![Window "Current exam" in the prep time: course, time period and lock notices, plus the countdown to the start of the exam and the not yet clickable button "Go to exam"](assets/assessment_management_exam_info1_v2_en.png){ class="shadow lightbox" title="Window Current exam for participants · 2026.12.07" }
 
@@ -232,6 +243,34 @@ With manual start, the exam begins as soon as someone clicks "Start exam", also 
 During the exam, coaches follow the assessment mode in the overview of the assessment tool.
 
 In the assessment tool, they also assess tasks and essay questions of tests directly and release the assessment for the participants. This allows the exam to be discussed right afterwards.
+
+
+### Messages about the Safe Exam Browser [:octicons-tag-16:{ title="from Release 21.2 (OO-10023)" }](https://track.frentix.com/issue/OO-10023) {: #seb_dialogs}
+
+If an exam requires the Safe Exam Browser (SEB), OpenOlat checks in the window "Current exam" whether the participants use the SEB in the right version and with the configuration of this exam. If everything is right, the button "Go to exam" appears. Otherwise, a message tells the participants exactly what to do. This way, they solve the problem themselves, and the supervision recognises the cause by the title of the message.
+
+OpenOlat asks three questions in turn. The first No determines the message:
+
+1. Is OpenOlat open in the SEB?
+2. Does the SEB have the required minimum version? OpenOlat asks this question if system administrators [enforce a minimum version](../../manual_admin/administration/e-Assessment_AssessmentMgmt.md#enforce_min_seb_version) in the system administration.
+3. Does the SEB run with the configuration of this exam?
+
+![Safe Exam Browser, minimum version, configuration: three questions, one message per No, then "Go to exam"](assets/assessment_mode_seb_check_v1_en.svg){ class="shadow lightbox" title="Check of the Safe Exam Browser in the window Current exam · 2026.12.22" }
+
+| Message | Meaning | Next step for participants |
+| :--- | :--- | :--- |
+| "Checking the exam environment." | OpenOlat is checking the browser. This takes five seconds at most. | Wait a moment until the button "Go to exam" or a message appears. |
+| "This exam requires the Safe Exam Browser" | OpenOlat is open in another browser. The message also appears there if the SEB is installed on the computer. | **Install the SEB**: click "Download Safe Exam Browser" if it is still missing.<br>**Start the exam**: click "Download configuration file" and open the file. The SEB starts directly with the exam. If the button is missing, the supervision hands out the file. |
+| "Please update the Safe Exam Browser" | The SEB is too old. The text names the minimum version for the operating system of the computer. | Update the SEB from the [manufacturer's website](http://www.safeexambrowser.org) and start the exam again with the configuration file. |
+| "The Safe Exam Browser uses a different configuration" | The SEB is running, but with a different configuration file, for example that of an earlier exam. | Click "Download configuration file" and open the file. If the SEB rejects it, the paragraph below this table helps. If the button is missing, the supervision hands out the file. |
+
+![Message "This exam requires the Safe Exam Browser" with the buttons "Download Safe Exam Browser" and "Download configuration file": how participants get into the exam](assets/assessment_mode_seb_required_v1_en.png){ class="shadow lightbox" title="Window Current exam without Safe Exam Browser · 2026.12.23" }
+
+**Where the configuration file comes from**: OpenOlat shows the button "Download configuration file" if "Downloadable configuration file" is set to "Yes" in the [tab "Safe Exam Browser"](#tab-safe-exam-browser) of the exam. With "No", the participants receive the file from you or from the supervision. With "With manual keys", too, the start requires a file: the participants start the SEB with your own SEB-File, which you give them before the exam. The button never appears with this type.
+
+**The running SEB rejects the new configuration file**: The participants quit the SEB, open OpenOlat in another browser and download the file there. When they open the file, the SEB starts with the right configuration. If the SEB asks for a password when quitting or the download button is missing, the supervision helps.
+
+**Limit to IP address**: If the exam is limited to certain IP addresses, OpenOlat checks the network before the three questions. In the wrong network, the window shows "You are not in the right network.", a message about the SEB only follows in the right network.
 
 
 ### How many participants have already been in OpenOlat [:octicons-tag-16:{ title="from Release 15.2 (OO-4766)" }](https://track.frentix.com/issue/OO-4766) {: #participant_count}
@@ -340,6 +379,7 @@ If you leave the option empty, these persons continue writing while the exam end
 [Course Settings - Tab Execution >](Course_Settings_Execution.md)<br>
 [Module Events and absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
 [Assessment tool - overview >](Assessment_tool_overview/index.md)<br>
+[e-Assessment Administration: Assessment management >](../../manual_admin/administration/e-Assessment_AssessmentMgmt.md)<br>
 [Evaluate and manage tests >](Course_Element_Test/Test_Results.md)<br>
 [Roles and Rights: Which roles are available? >](../basic_concepts/Roles/index.md)<br>
 [Members management >](Members_management.md)<br>
