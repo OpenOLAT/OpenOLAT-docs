@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 420" width="940" height="420" role="img" aria-label="Die Vorgabe der System-Administration gilt für neue Strukturbausteine und den Kurshauptknoten neuer Kurse, Bestehendes und Kopien behalten ihre Werte">
+  <rect x="0" y="0" width="940" height="420" fill="#F3F4EF"/>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0F5456"/>
+    </marker>
+  </defs>
+  <text x="30" y="44" font-family="'Roboto', sans-serif" font-size="22" font-weight="700" fill="#126365">Wo die Vorgabe für den Kursbaustein "Struktur" wirkt</text>
+  <rect x="30" y="80" width="270" height="262" rx="10" fill="#126365"/>
+  <text x="50" y="110" font-family="'Roboto', sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">Vorgabe</text>
+  <text x="50" y="132" font-family="'Roboto', sans-serif" font-size="13" fill="#FFFFFF">In der System-Administration unter</text>
+  <text x="50" y="150" font-family="'Roboto', sans-serif" font-size="13" fill="#FFFFFF">Administration &gt; Module &gt;</text>
+  <text x="50" y="168" font-family="'Roboto', sans-serif" font-size="13" fill="#FFFFFF">Kursbausteine, Zeile "Struktur"</text>
+  <rect x="50" y="184" width="230" height="66" rx="8" fill="#FFFFFF"/>
+  <text x="62" y="205" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#2D2926">"Als"</text>
+  <text x="62" y="224" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">eine von vier Darstellungen</text>
+  <text x="62" y="241" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Standard: Keine Übersicht, …</text>
+  <rect x="50" y="258" width="230" height="66" rx="8" fill="#FFFFFF"/>
+  <text x="62" y="279" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#2D2926">"Layout"</text>
+  <text x="62" y="298" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Einspaltig oder Zweispaltig</text>
+  <text x="62" y="315" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Standard: Zweispaltig</text>
+  <text x="360" y="88" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">übernehmen die Vorgabe</text>
+  <rect x="360" y="100" width="260" height="56" rx="8" fill="#DCE7E4" stroke="#126365" stroke-width="1.5"/>
+  <text x="376" y="124" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#2D2926">Neuer Strukturbaustein</text>
+  <text x="376" y="143" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">im Kurseditor eingefügt</text>
+  <rect x="360" y="170" width="260" height="56" rx="8" fill="#DCE7E4" stroke="#126365" stroke-width="1.5"/>
+  <text x="376" y="194" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#2D2926">Kurshauptknoten</text>
+  <text x="376" y="213" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">eines neu erstellten Kurses</text>
+  <line x1="300" y1="150" x2="356" y2="128" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="300" y1="190" x2="356" y2="198" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="360" y="266" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#8F1F40">behalten ihre Werte</text>
+  <rect x="360" y="278" width="260" height="46" rx="8" fill="#FFFFFF" stroke="#8F1F40" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="376" y="306" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Bestehende Strukturbausteine</text>
+  <rect x="360" y="334" width="260" height="46" rx="8" fill="#FFFFFF" stroke="#8F1F40" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="376" y="362" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Kopierte Kurse und Kursbausteine</text>
+  <line x1="300" y1="301" x2="356" y2="301" stroke="#8F1F40" stroke-width="2" stroke-dasharray="5 4"/>
+  <path d="M321,294 L335,308 M335,294 L321,308" stroke="#8F1F40" stroke-width="3" fill="none"/>
+  <line x1="620" y1="128" x2="676" y2="156" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="620" y1="198" x2="676" y2="176" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="680" y="100" width="230" height="132" rx="10" fill="#FFFFFF" stroke="#126365" stroke-width="2"/>
+  <text x="696" y="130" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">Tab "Übersicht"</text>
+  <text x="696" y="156" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Startwerte = Vorgabe</text>
+  <text x="696" y="184" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Kursbesitzer:innen ändern</text>
+  <text x="696" y="202" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">sie je Strukturbaustein</text>
+  <text x="696" y="220" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">jederzeit</text>
+</svg>

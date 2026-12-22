@@ -47,17 +47,22 @@ Im Kurseditor erscheinen die Tabs des Strukturbausteins in dieser Reihenfolge:
 
 ### Tab Übersicht {: #overview}
 
-Die zentralen Einstellungen legen Sie im Tab "Übersicht" fest. Sie wählen zwischen vier Darstellungsarten für den Baustein: die automatische Übersicht, die automatische Übersicht mit Vorschau, eine eigene HTML-Seite oder den ersten sichtbaren untergeordneten Kursbaustein.
+Im Tab "Übersicht" legen Sie fest, was Teilnehmende sehen, wenn sie den Strukturbaustein öffnen. Bei "Als" stehen vier Darstellungen zur Wahl:
 
-  * **Automatische Übersicht** generiert ein Verzeichnis der untergeordneten Kursbausteine. Sie wählen zusätzlich, ob alle oder nur bestimmte Kursbausteine erscheinen und ob die Anzeige in einer oder zwei Spalten steht.
-  * **Automatische Übersicht mit Vorschau** generiert ebenfalls ein Verzeichnis der untergeordneten Kursbausteine, zeigt aber zusätzlich bei einigen Kursbausteinen eine Vorschau. Wie die Vorschau aussieht, hängt vom Kursbaustein ab. Die Einstellungen sind ähnlich wie bei der automatischen Übersicht. Zudem legen Sie fest, ob die Vorschau für alle Kursbausteine oder nur für Strukturbausteine gilt. Teilnehmende sehen allerdings keine Vorschau für Kursbausteine, zu denen sie (noch) keinen Zugang haben.
-  * **Eigene HTML-Seite** ermöglicht es anstatt der automatisch generierten Übersicht eine eigene Informationsseite zu erstellen. Dafür können Sie eine HTML-Seite aus dem Ablageordner wählen, eine neue HTML Datei erstellen oder eine passende Datei importieren. Im OpenOlat HTML-Editor fügen Sie dann ähnlich wie beim Kursbaustein HTML-Seite Text, Bilder u.ä. hinzu. Zusätzlich erscheint der Tab "Anzeige Inhalt", in dem Sie weitere Einstellungen für HTML-Seiten festlegen. Ist eine [Inhaltsdomäne](../basic_concepts/Content_Domain.de.md) (separate Adresse für Inhalte) eingerichtet, liefert OpenOlat die Seite darüber aus. Skripte darin erhalten so keinen Zugriff auf die OpenOlat-Sitzung. Kursinterne Links auf andere Kursbausteine funktionieren weiterhin. [:octicons-tag-16:{ title="ab Release 21.0 (OO-7612)" }](https://track.frentix.com/issue/OO-7612){:target="_blank"}
-  * **Keine Übersicht, erster sichtbarer Kursbaustein aktivieren** zeigt anstelle einer Übersicht den ersten sichtbaren, untergeordneten Kursbaustein an.
-
+  * **Automatische Übersicht** listet die untergeordneten Kursbausteine auf. Unter "Übersicht" wählen Sie, ob alle oder nur bestimmte Kursbausteine erscheinen.
+  * **Automatische Übersicht mit Vorschau** listet die untergeordneten Kursbausteine ebenfalls auf und zeigt bei einigen zusätzlich eine Vorschau. Wie die Vorschau aussieht, hängt vom Kursbaustein ab. Unter "Vorschau" legen Sie fest, ob sie für alle Kursbausteine oder nur für Strukturbausteine erscheint. Teilnehmende sehen die Vorschau nur bei Kursbausteinen, zu denen sie Zugang haben.
+  * **Eigene HTML-Seite** zeigt eine Informationsseite, die Sie selbst gestalten. Dafür wählen Sie eine HTML-Seite aus dem Ablageordner, erstellen eine neue HTML-Datei oder importieren eine passende Datei. Erst wenn eine Seite gewählt ist, lässt sich der Strukturbaustein publizieren. Im HTML-Editor von OpenOlat fügen Sie ähnlich wie beim Kursbaustein "HTML-Seite" Text und Bilder hinzu. Zusätzlich erscheint der Tab "Anzeige Inhalt", in dem Sie weitere Einstellungen für HTML-Seiten festlegen. Ist eine [Inhaltsdomäne](../basic_concepts/Content_Domain.de.md) (separate Adresse für Inhalte) eingerichtet, liefert OpenOlat die Seite darüber aus. Skripte darin erhalten so keinen Zugriff auf die OpenOlat-Sitzung. Kursinterne Links auf andere Kursbausteine funktionieren weiterhin. [:octicons-tag-16:{ title="ab Release 21.0 (OO-7612)" }](https://track.frentix.com/issue/OO-7612){:target="_blank"}
+  * **Keine Übersicht, erster sichtbarer Kursbaustein aktivieren** öffnet direkt den ersten sichtbaren untergeordneten Kursbaustein.
 
 !!! info "Wichtig"
 
-    Wenn Sie sich für eine eigene HTML-Seite entschieden haben und diese Verknüpfungen zu in OpenOlat abgelegten Grafiken oder sonstigen Dateien beinhaltet, müssen Sie unter "Sicherheitseinstellungen" die Option "Link in gesamten Ablageordner erlauben" wählen. Ferner können Sie auch Betreuer:innen erlauben, die HTML-Seite ohne Zugriff auf den Kurseditor zu bearbeiten.
+    Enthält Ihre eigene HTML-Seite Links zu Grafiken oder anderen Dateien im Ablageordner, setzen Sie weiter unten im Tab "Übersicht" im Abschnitt "Sicherheitseinstellungen" den Haken bei "Link in gesamten Ablageordner erlauben". Mit dem Haken bei "Betreuer:innen erlauben Seite zu editieren" bearbeiten auch Betreuer:innen die Seite, ohne Zugriff auf den Kurseditor.
+
+Haben Sie eine der beiden automatischen Übersichten gewählt, erscheint zusätzlich die Auswahl "Layout" (früher "Anzeige in zwei Spalten"). Wählen Sie dort, ob die Kursbausteine in einer oder in zwei Spalten stehen: "Zweispaltig" zeigt mehr Kursbausteine auf einen Blick, "Einspaltig" gibt längeren Beschreibungen und Vorschauen mehr Breite. Auf schmalen Bildschirmen stehen die Kursbausteine auch bei "Zweispaltig" untereinander.
+
+![Vier Darstellungen zur Wahl, nur die beiden automatischen Übersichten bieten ein- oder zweispaltiges Layout](assets/course_element_structure_presentation_layout_v1_de.svg){ class="shadow lightbox" title="Darstellung und Layout im Tab Übersicht · 2026.12.22" }
+
+Mit welcher Darstellung ein neuer Strukturbaustein startet, gibt die System-Administration unter `Administration > Module > Kursbausteine` vor, siehe [Modul Kursbausteine](../../manual_admin/administration/Modules_Course_Elements.de.md#course_element_structure). Die Vorgabe gilt auch für den Kurshauptknoten eines neuen Kurses. Standardmässig lautet sie "Keine Übersicht, erster sichtbarer Kursbaustein aktivieren", und "Layout" steht auf "Zweispaltig", sobald Sie zu einer automatischen Übersicht wechseln. Im Tab "Übersicht" ändern Sie die Darstellung jederzeit für jeden Strukturbaustein einzeln. Ändert die System-Administration später die Vorgabe, behalten Ihre bestehenden Strukturbausteine ihre Darstellung. [:octicons-tag-16:{ title="ab Release 21.2 (OO-9874)" }](https://track.frentix.com/issue/OO-9874){:target="_blank"}
 
 ### Tab HighScore [:octicons-tag-16:{ title="ab Release 11.3 (OO-2133)" }](https://track.frentix.com/issue/OO-2133) {: #highscore}
 
@@ -163,6 +168,7 @@ In herkömmlichen Kursen schützen Sie den Kursbaustein "Struktur" und damit sei
 [Erinnerungen >](../learningresources/Course_Reminders.de.md)<br>
 [Kursbausteine im Kurseditor >](../learningresources/General_Configuration_of_Course_Elements.de.md)<br>
 [Inhaltsdomäne >](../basic_concepts/Content_Domain.de.md)<br>
+[Modul Kursbausteine >](../../manual_admin/administration/Modules_Course_Elements.de.md)<br>
 [Lernpfadkurs - Kurseditor >](../learningresources/Learning_path_course_Course_editor.de.md)<br>
 [Kurseinstellungen - Tab Bewertung >](Course_Settings_Assessment/index.de.md)<br>
 [Assistent "Mehrere Checklisten" >](Course_Element_Multiple_Checklists.de.md)<br>

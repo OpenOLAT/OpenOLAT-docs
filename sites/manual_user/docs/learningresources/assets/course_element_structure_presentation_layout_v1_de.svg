@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 380" width="940" height="380" role="img" aria-label="Die vier Darstellungen unter Als, bei den beiden automatischen Übersichten erscheint die Auswahl Layout mit Einspaltig und Zweispaltig">
+  <rect x="0" y="0" width="940" height="380" fill="#F3F4EF"/>
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0F5456"/>
+    </marker>
+  </defs>
+  <text x="30" y="44" font-family="'Roboto', sans-serif" font-size="22" font-weight="700" fill="#126365">Darstellung "Als" und Auswahl "Layout"</text>
+  <text x="30" y="82" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">"Als"</text>
+  <rect x="30" y="92" width="400" height="50" rx="8" fill="#126365"/>
+  <text x="46" y="122" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Automatische Übersicht</text>
+  <rect x="30" y="152" width="400" height="50" rx="8" fill="#126365"/>
+  <text x="46" y="182" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Automatische Übersicht mit Vorschau</text>
+  <rect x="30" y="222" width="400" height="50" rx="8" fill="#DCE7E4"/>
+  <text x="46" y="252" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Eigene HTML-Seite</text>
+  <rect x="30" y="282" width="400" height="66" rx="8" fill="#DCE7E4"/>
+  <text x="46" y="310" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Keine Übersicht, erster sichtbarer</text>
+  <text x="46" y="330" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Kursbaustein aktivieren</text>
+  <rect x="336" y="292" width="82" height="24" rx="6" fill="#F2AF40"/>
+  <text x="377" y="309" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="12" font-weight="700" fill="#2D2926">Standard</text>
+  <text x="446" y="252" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">ohne "Layout"</text>
+  <text x="446" y="320" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">ohne "Layout"</text>
+  <line x1="430" y1="117" x2="556" y2="150" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <line x1="430" y1="177" x2="556" y2="166" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="560" y="80" width="350" height="184" rx="10" fill="#FFFFFF" stroke="#126365" stroke-width="2"/>
+  <text x="580" y="108" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#126365">"Layout"</text>
+  <text x="580" y="136" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Einspaltig</text>
+  <text x="740" y="136" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Zweispaltig</text>
+  <rect x="832" y="121" width="68" height="20" rx="5" fill="#F2AF40"/>
+  <text x="866" y="135" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="12" font-weight="700" fill="#2D2926">Standard</text>
+  <rect x="580" y="148" width="130" height="22" rx="4" fill="#DCE7E4" stroke="#126365"/>
+  <rect x="580" y="176" width="130" height="22" rx="4" fill="#DCE7E4" stroke="#126365"/>
+  <rect x="580" y="204" width="130" height="22" rx="4" fill="#DCE7E4" stroke="#126365"/>
+  <rect x="580" y="232" width="130" height="22" rx="4" fill="#DCE7E4" stroke="#126365"/>
+  <rect x="740" y="148" width="75" height="22" rx="4" fill="#DCE7E4" stroke="#126365"/>
+  <rect x="825" y="148" width="75" height="22" rx="4" fill="#DCE7E4" stroke="#126365"/>
+  <rect x="740" y="176" width="75" height="22" rx="4" fill="#DCE7E4" stroke="#126365"/>
+  <rect x="825" y="176" width="75" height="22" rx="4" fill="#DCE7E4" stroke="#126365"/>
+  <text x="560" y="298" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Dieselbe Auswahl steht im Tab "Übersicht" und</text>
+  <text x="560" y="318" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">in der Vorgabe der System-Administration</text>
+</svg>

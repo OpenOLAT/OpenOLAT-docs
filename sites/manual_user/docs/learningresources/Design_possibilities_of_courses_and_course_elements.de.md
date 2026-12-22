@@ -59,7 +59,7 @@ Für das Hintergrundbild, den Stil und die Farbkategorie kann zwischen "Kurs Sta
 
 Auf dem obersten Kursknoten und allen Struktur-Kursbausteinen können im Tab "Übersicht" weitere Einstellungen zur Darstellung vorgenommen werden. Ein Vorteil ist die Verwendung der automatischen Übersicht, besonders als Orientierungshilfe für den User. Hier können nun alle oder gezielt nur bestimmte Kursbausteine für die automatische Übersicht ausgewählt werden.
 
-![Auswahl der Darstellungsart, der anzuzeigenden Kursbausteine und der Spaltenanzahl](assets/image2021-8-20_7-44-8.png){ class="shadow lightbox" title="Tab Übersicht im Kurseditor" }
+![Automatische Übersicht mit zwei ausgewählten Kursbausteinen, bei "Layout" ist "Zweispaltig" gewählt](assets/design_possibilities_of_courses_and_course_elements_overview_tab_v1_de.png){ class="shadow lightbox" title="Tab Übersicht am Kurshauptknoten im Kurseditor · 2026.12.22" }
 
 ![Zwei Kursbausteine als Kacheln inklusive Fortschrittsstatus "Erledigt"](assets/image2021-8-19_15-10-11.png){ class="shadow lightbox" title="Automatische Übersicht im Kurs" }
 

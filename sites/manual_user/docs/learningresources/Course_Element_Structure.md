@@ -46,16 +46,22 @@ In the course editor, the tabs of the structure element appear in this order:
 
 ### Tab Overview {: #overview}
 
-You define the central settings in the "Overview" tab. You choose between four display modes for the element: the automatic overview, the automatic overview with preview, your own HTML page or the first visible subordinate course element.
+In the "Overview" tab, you define what participants see when they open the structure element. At "As", you choose between four presentations:
 
-* **Automatic overview** generates a list of the subordinate course elements. You additionally select whether all or only certain course elements appear and whether the display is in one or two columns.
-* **Automatic overview incl. preview** also generates a directory of the subordinate course elements, but additionally shows a preview for some course elements. What the preview looks like depends on the course element. The settings are similar to those of the automatic overview. You also define whether the preview applies to all course elements or only to structure elements. However, participants do not see a preview for course elements to which they do not (yet) have access.
-* **Custom HTML page** allows you to create your own information page instead of the automatically generated overview. Therefore, you can select an HTML page from the storage folder, create a new HTML file or import a suitable file. You then add text, images etc. in the OpenOlat HTML editor in a similar way to the HTML page course element. In addition, the "Display content" tab appears, where you define further settings for HTML pages. If a [content domain](../basic_concepts/Content_Domain.md) (separate address for content) is set up, OpenOlat delivers the page through it. Scripts in it therefore have no access to the OpenOlat session. Course-internal links to other course elements continue to work. [:octicons-tag-16:{ title="from Release 21.0 (OO-7612)" }](https://track.frentix.com/issue/OO-7612){:target="_blank"}
-* **No overview, activate first visible course element** displays the first visible subordinate course element instead of an overview.
+* **Automatic overview** lists the subordinate course elements. Under "Overview" you select whether all or only certain course elements appear.
+* **Automatic overview incl. preview** also lists the subordinate course elements and additionally shows a preview for some of them. What the preview looks like depends on the course element. Under "Preview" you define whether it appears for all course elements or only for structure elements. Participants only see the preview for course elements to which they have access.
+* **Custom HTML page** shows an information page that you design yourself. To do so, you select an HTML page from the storage folder, create a new HTML file or import a suitable file. Only when a page is selected can the structure element be published. In the HTML editor of OpenOlat, you add text and images in a similar way to the course element "HTML page". In addition, the "Display content" tab appears, where you define further settings for HTML pages. If a [content domain](../basic_concepts/Content_Domain.md) (separate address for content) is set up, OpenOlat delivers the page through it. Scripts in it therefore have no access to the OpenOlat session. Course-internal links to other course elements continue to work. [:octicons-tag-16:{ title="from Release 21.0 (OO-7612)" }](https://track.frentix.com/issue/OO-7612){:target="_blank"}
+* **No overview, activate first visible course element** directly opens the first visible subordinate course element.
 
 !!! info "Important"
 
-    If you have chosen your own HTML page and this contains links to graphics or other files stored in OpenOlat, you must select the option "Allow links in the entire storage folder" under "Security settings". You can also allow coaches to edit the HTML page without access to the course editor.
+    If your custom HTML page contains links to graphics or other files in the storage folder, tick the box "Allow links in the entire storage folder" further down in the tab "Overview" in the section "Security settings". With the box "Allow coaches to edit the page" ticked, coaches can edit the page as well, without access to the course editor.
+
+If you have selected one of the two automatic overviews, the selection "Layout" (formerly "Display in two columns") appears as well. Choose there whether the course elements are arranged in one or in two columns: "Two-column" shows more course elements at a glance, "Single-column" gives longer descriptions and previews more width. On narrow screens, the course elements are stacked even with "Two-column".
+
+![Four presentations to choose from, only the two automatic overviews offer a single-column or two-column layout](assets/course_element_structure_presentation_layout_v1_en.svg){ class="shadow lightbox" title="Presentation and layout in the tab Overview · 2026.12.22" }
+
+The presentation with which a new structure element starts is set by the system administration under `Administration > Modules > Course elements`, see [Module Course elements](../../manual_admin/administration/Modules_Course_Elements.md#course_element_structure). The default also applies to the course root node of a new course. By default, it is "No overview, activate first visible course element", and "Layout" is set to "Two-column" as soon as you switch to an automatic overview. In the tab "Overview", you change the presentation at any time for each structure element individually. If the system administration changes the default later, your existing structure elements keep their presentation. [:octicons-tag-16:{ title="from Release 21.2 (OO-9874)" }](https://track.frentix.com/issue/OO-9874){:target="_blank"}
 
 ### Tab HighScore [:octicons-tag-16:{ title="from Release 11.3 (OO-2133)" }](https://track.frentix.com/issue/OO-2133) {: #highscore}
 
@@ -161,6 +167,7 @@ In conventional courses, you protect the course element "Structure" and thus its
 [Course Reminders >](../learningresources/Course_Reminders.md)<br>
 [Course elements in the Course editor >](../learningresources/General_Configuration_of_Course_Elements.md)<br>
 [Content domain >](../basic_concepts/Content_Domain.md)<br>
+[Module Course elements >](../../manual_admin/administration/Modules_Course_Elements.md)<br>
 [Learning path course - Course editor >](../learningresources/Learning_path_course_Course_editor.md)<br>
 [Course Settings - Tab Assessment >](Course_Settings_Assessment/index.md)<br>
 [Wizard "Multiple checklists" >](Course_Element_Multiple_Checklists.md)<br>

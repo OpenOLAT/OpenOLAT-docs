@@ -25,11 +25,19 @@ By default, "Obligation" is set to "mandatory", and all steps are switched on. T
 
 ## Course element "Structure" [:octicons-tag-16:{ title="from Release 21.2 (OO-9874)" }](https://track.frentix.com/issue/OO-9874){:target="_blank"} {: #course_element_structure}
 
-Whoever inserts a new course element "Structure" finds the presentation you define here in the tab "Overview". You open the defaults in the row "Structure" with "Edit".
+The course element "Structure" (in short structure element) divides a course into chapters. When participants open a chapter, they first see an overview of its contents, a custom HTML page or directly the first course element. You define here which of these presentations is preselected in new structure elements. This way new courses in your organisation show their chapters consistently, for example always with an overview, and authors do not have to set this in every single chapter.
 
-Under "Presentation" you choose at "As" between "Automatic overview", "Automatic overview incl. preview", "Custom HTML page" and "No overview, activate first visible course element". For the two automatic overviews, you also use "Layout" to define whether they appear "Single-column" or "Two-column".
+The default applies to every structure element that authors newly insert, and to the course root node (the topmost entry in the course editor) of every newly created course. Existing structure elements as well as copied courses and course elements keep their values. Course owners then choose the presentation for each structure element individually under `Course > Administration > Course editor` in the tab "Overview", see [Course Element "Structure", tab "Overview"](../../manual_user/learningresources/Course_Element_Structure.md#overview).
 
-By default, "No overview, activate first visible course element" is selected. For the automatic overviews, "Layout" is set to "Two-column". The page [Course Element "Structure", tab "Overview"](../../manual_user/learningresources/Course_Element_Structure.md#overview) describes the settings in detail.
+![The default affects new structure elements and new courses, existing elements and copies remain unchanged](assets/modules_course_elements_structure_defaults_v1_en.svg){ class="shadow lightbox" title="Effect of the default for the course element Structure · 2026.12.22" }
+
+As a system administrator, you open the defaults under `Administration > Modules > Course elements` in the row "Structure" with "Edit". Under "Presentation" you choose at "As" between "Automatic overview", "Automatic overview incl. preview", "Custom HTML page" and "No overview, activate first visible course element". For the two automatic overviews, you also use "Layout" to define whether they appear "Single-column" or "Two-column".
+
+![At "As", "Automatic overview" is selected, below it "Layout" appears with "Single-column" and "Two-column"](assets/modules_course_elements_structure_v1_en.png){ class="shadow lightbox" title="Defaults for the course element Structure in the administration · 2026.12.22" }
+
+By default, "No overview, activate first visible course element" is selected: A new structure element directly opens the first course element. For the automatic overviews, "Layout" is set to "Two-column".
+
+If you choose "Custom HTML page" as the default, the course owners select the page themselves in each new structure element. Only then can it be published. On the course root node of a new course, this affects the whole course: Changes can be published as soon as a page is selected there.
 
 ## Course element "Participant folder" {: #course_element_participant_folder}
 

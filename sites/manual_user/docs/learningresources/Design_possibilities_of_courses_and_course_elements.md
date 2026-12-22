@@ -54,7 +54,7 @@ For the background image, the style, and the color category, you can choose betw
 
 On the top course node and all structure course elements, further display settings can be made in the "Overview" tab. One advantage is the use of the automatic overview, especially as an orientation aid for the user. Here you can now select either all or specifically only certain course elements for the automatic overview.
 
-![Selection of the display type, the course elements to be shown, and the number of columns](assets/image2021-8-20_7-44-8.png){ class="shadow lightbox" title="Overview tab in the course editor" }
+![Automatic overview with two selected course elements, "Two-column" is chosen at "Layout"](assets/design_possibilities_of_courses_and_course_elements_overview_tab_v1_en.png){ class="shadow lightbox" title="Overview tab on the course root node in the course editor · 2026.12.22" }
 
 ![Two course elements as tiles including "Done" progress status](assets/image2021-8-19_15-10-11.png){ class="shadow lightbox" title="Automatic overview in the course" }
 

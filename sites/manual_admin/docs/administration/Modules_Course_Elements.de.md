@@ -25,11 +25,19 @@ Standardmässig steht "Pflicht" auf "obligatorisch", und alle Abschnitte sind ei
 
 ## Kursbaustein "Struktur" [:octicons-tag-16:{ title="ab Release 21.2 (OO-9874)" }](https://track.frentix.com/issue/OO-9874){:target="_blank"} {: #course_element_structure}
 
-Wer einen Kursbaustein "Struktur" neu einfügt, findet im Tab "Übersicht" die Darstellung vor, die Sie hier festlegen. Sie öffnen die Vorgaben in der Zeile "Struktur" mit "Bearbeiten".
+Der Kursbaustein "Struktur" (kurz Strukturbaustein) gliedert einen Kurs in Kapitel. Öffnen Teilnehmende ein Kapitel, sehen sie zuerst eine Übersicht seiner Inhalte, eine eigene HTML-Seite oder direkt den ersten Kursbaustein. Welche dieser Darstellungen in neuen Strukturbausteinen vorgewählt ist, legen Sie hier fest. So zeigen neue Kurse Ihrer Organisation ihre Kapitel einheitlich, zum Beispiel immer mit einer Übersicht, und Autor:innen stellen das nicht in jedem Kapitel einzeln ein.
 
-Unter "Darstellung" wählen Sie bei "Als" zwischen "Automatische Übersicht", "Automatische Übersicht mit Vorschau", "Eigene HTML-Seite" und "Keine Übersicht, erster sichtbarer Kursbaustein aktivieren". Bei den beiden automatischen Übersichten legen Sie mit "Layout" zusätzlich fest, ob sie "Einspaltig" oder "Zweispaltig" erscheinen.
+Die Vorgabe gilt für jeden Strukturbaustein, den Autor:innen neu einfügen, und für den Kurshauptknoten (den obersten Eintrag im Kurseditor) jedes neu erstellten Kurses. Bestehende Strukturbausteine sowie kopierte Kurse und Kursbausteine behalten ihre Werte. Kursbesitzer:innen wählen die Darstellung danach für jeden Strukturbaustein einzeln unter `Kurs > Administration > Kurseditor` im Tab "Übersicht", siehe [Kursbaustein "Struktur", Tab "Übersicht"](../../manual_user/learningresources/Course_Element_Structure.de.md#overview).
 
-Standardmässig ist "Keine Übersicht, erster sichtbarer Kursbaustein aktivieren" gewählt. Für die automatischen Übersichten steht "Layout" auf "Zweispaltig". Die Einstellungen im Einzelnen beschreibt [Kursbaustein "Struktur", Tab "Übersicht"](../../manual_user/learningresources/Course_Element_Structure.de.md#overview).
+![Die Vorgabe wirkt auf neue Strukturbausteine und neue Kurse, Bestehendes und Kopien bleiben unverändert](assets/modules_course_elements_structure_defaults_v1_de.svg){ class="shadow lightbox" title="Wirkung der Vorgabe für den Kursbaustein Struktur · 2026.12.22" }
+
+Als Systemadministrator:in öffnen Sie die Vorgaben unter `Administration > Module > Kursbausteine` in der Zeile "Struktur" mit "Bearbeiten". Unter "Darstellung" wählen Sie bei "Als" zwischen "Automatische Übersicht", "Automatische Übersicht mit Vorschau", "Eigene HTML-Seite" und "Keine Übersicht, erster sichtbarer Kursbaustein aktivieren". Bei den beiden automatischen Übersichten legen Sie mit "Layout" zusätzlich fest, ob sie "Einspaltig" oder "Zweispaltig" erscheinen.
+
+![Bei "Als" ist "Automatische Übersicht" gewählt, darunter erscheint "Layout" mit "Einspaltig" und "Zweispaltig"](assets/modules_course_elements_structure_v1_de.png){ class="shadow lightbox" title="Vorgaben für den Kursbaustein Struktur in der Administration · 2026.12.22" }
+
+Standardmässig ist "Keine Übersicht, erster sichtbarer Kursbaustein aktivieren" gewählt: Ein neuer Strukturbaustein öffnet direkt den ersten Kursbaustein. Für die automatischen Übersichten steht "Layout" auf "Zweispaltig".
+
+Wählen Sie "Eigene HTML-Seite" als Vorgabe, bestimmen die Kursbesitzer:innen die Seite in jedem neuen Strukturbaustein selbst. Erst danach lässt er sich publizieren. Am Kurshauptknoten eines neuen Kurses betrifft das den ganzen Kurs: Änderungen lassen sich publizieren, sobald dort eine Seite gewählt ist.
 
 ## Kursbaustein "Teilnehmer:innen Ordner" {: #course_element_participant_folder}
 
