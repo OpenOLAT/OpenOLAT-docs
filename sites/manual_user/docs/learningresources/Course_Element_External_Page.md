@@ -50,12 +50,19 @@ In the tab "Page content" you define which page the course element shows and how
 
 In the mandatory field "URL" you indicate the web page on which the desired external content can be found, in the format _https://www.server.com/page.html_.
 
-#### Configure display {: #display}
+### Configure display {: #display}
 
 In the tab "Page content", you choose one of three options under "Configure display". The first two show the external page in an iFrame. This is a frame that displays a web page within another page.<br>
-An iFrame is also suitable for complex web pages: for pages that themselves embed further pages in frames, or for pages with mathematical formulas in the MathML format. If the external page is larger than the frame, it gets its own scroll bars.<br>
-**Embedded (source hidden):** OpenOlat calls up the external page and displays it in an iFrame in the course window. The internet address of the external page is not visible to participants. Images, videos and links of the page also remain hidden if their path is relative, for example "images/photo.png". Absolute paths start with "https://" or with a slash, for example "/public". The participants' browser loads such content directly from the external page. Its address becomes visible as a result.<br>
-If you maintain the external page yourself, replace the absolute paths in its HTML code with relative ones. If the folder "images" is located next to the HTML file, "https://www.server.com/images/photo.png" becomes the path "images/photo.png".<br>
+An iFrame is also suitable for complex web pages: for pages that themselves embed further pages in frames, or for pages with mathematical formulas in the MathML format. If the external page is larger than the frame, it gets its own scroll bars.
+
+**Embedded (source hidden):** OpenOlat calls up the external page and displays it in an iFrame in the course window. The internet address of the external page is not visible to participants. How the images, videos and links of the page behave depends on their path in the HTML code:
+
+- **Relative path**, for example "images/photo.png": The content appears, the address of the external page remains hidden.
+- **Path with "https://"**: The participants' browser loads the content directly from this address. The address becomes visible as a result.
+- **Path starting with a slash**, for example "/images/photo.png": The browser looks for the content on your OpenOlat instance instead of on the external page. It is therefore missing from the display.
+
+If you maintain the external page yourself, use relative paths in its HTML code. "https://www.server.com/images/photo.png" or "/images/photo.png" becomes "images/photo.png" if the folder "images" is located next to the HTML file. If content of a page you do not maintain is missing, choose one of the two options with "source visible".
+
 **Embedded (source visible):** The participants' browser calls up the external page directly and also displays it in an iFrame. Anyone who views the source code of the OpenOlat page finds the internet address of the external page in it.<br>
 **New browser window (source visible):** The course element shows a button that opens the external page in a new browser window.<br>
 With "source visible", check the address yourself: after saving, open the course element and check whether the page appears.
