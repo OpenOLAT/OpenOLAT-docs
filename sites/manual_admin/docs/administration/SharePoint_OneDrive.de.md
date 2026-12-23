@@ -35,7 +35,7 @@ Ist auch das Modul "Microsoft Teams" eingeschaltet, kommen Berechtigungen für T
 
 !!! tip "Tipp"
 
-    Mit "Office for the web" bearbeiten Ihre Benutzer:innen Word-, Excel- und PowerPoint-Dateien direkt im Browser. Es hat eine eigene Konfiguration, unabhängig von der App aus dem Cloud-Login. Sie schalten es in der System-Administration ein unter `Administration > Externe Werkzeuge > Dokumenteneditoren`, Tab "Office for the web", siehe [Externe Werkzeuge: Dokumenteneditoren](External_Tools_-_Administration/index.de.md#dokumenteneditoren).
+    Mit "Office for the web" bearbeiten Ihre Benutzer:innen Word-, Excel- und PowerPoint-Dateien direkt im Browser. Es hat eine eigene Konfiguration, unabhängig von der App aus dem Cloud-Login. Sie schalten es in der System-Administration ein unter `Administration > Externe Werkzeuge > Dokumenteneditoren`, Tab "Office for the web", siehe [Externe Werkzeuge: Dokumenteneditoren](External_Tools_Document_Editors.de.md).
 
 
 ### Konfiguration von Microsoft SharePoint Integration {: #sharepoint_config}
@@ -99,7 +99,7 @@ Jede Person sieht unter "OneDrive" ihr eigenes OneDrive. Es steht allen Personen
 
 **Auf dieser Seite erwähnt**<br>
 [Cloud-Login >](Login_Cloud_Login.de.md)<br>
-[Externe Werkzeuge: Übersicht >](External_Tools_-_Administration/index.de.md)<br>
+[Externe Werkzeuge: Dokumenteneditoren >](External_Tools_Document_Editors.de.md)<br>
 [Modul Microsoft Teams >](Teams_module.de.md)<br>
 [Microsoft: Informationen zu Vertraulichkeitsbezeichnungen >](https://learn.microsoft.com/de-de/purview/sensitivity-labels)
 

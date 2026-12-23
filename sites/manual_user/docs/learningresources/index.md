@@ -43,7 +43,7 @@ You see the buttons "Create" and "Import file" with the [role](../basic_concepts
 
 * **Wiki**: the [Wiki module](../../manual_admin/administration/Modules_Wiki.md#wiki).
 * **Portfolio 2.0 template**: the module [ePortfolio 2.0](../../manual_admin/administration/eAssessment_ePortfolio.md).
-* **Word, Excel and PowerPoint**: a [document editor](../../manual_admin/administration/External_Tools_-_Administration/index.md#dokumenteneditoren) such as ONLYOFFICE or Microsoft Office that is enabled for your role.
+* **Word, Excel and PowerPoint**: a [document editor](../../manual_admin/administration/External_Tools_Document_Editors.md) such as ONLYOFFICE or Microsoft Office that is enabled for your role.
 
 If an entry is missing for you, contact your organisation.
 

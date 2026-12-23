@@ -1,4 +1,4 @@
-# Analytics-Modul
+# Analytics-Modul {: #analytics}
 
 In OpenOlat ist die Infrastruktur zur Unterstützung externer Analytics
 Werkzeuge bereitgestellt. Diese dienen der detaillierten Auswertung des
@@ -21,7 +21,7 @@ Module nicht verwenden" schalten Sie die Auswertung ab.
 Um Google Analytics in OpenOlat zu nutzen, ist zwingend ein Google Analytics
 Account notwendig. Zudem muss eine sogenannte Tracking-ID hinterlegt werden.
 
-![Analytics Modul in der System-Administration: bei gewähltem Service Google Analytics verlangt die Konfiguration die Tracking ID als Pflichtfeld](assets/GoogleAnalytics_DE.png){ class="shadow lightbox" }
+![Analytics Modul in der System-Administration: bei gewähltem Service Google Analytics verlangt die Konfiguration die Tracking ID als Pflichtfeld](assets/GoogleAnalytics_DE.png){ class="shadow lightbox" title="Google Analytics auf der Seite Analytics" }
 
 Sind die Konfigurationen abgeschlossen, bildet Google Analytics beispielsweise
 folgende Daten ab:
@@ -47,4 +47,15 @@ OpenOlat nimmt die hinterlegte Matomo URL automatisch als vertrauenswürdige
 Quelle in die Content-Security-Policy auf. Eine zusätzliche Anpassung ist
 nicht nötig.
 
-![Analytics Modul in der System-Administration: bei gewähltem Service Matomo (Piwik) verlangt die Konfiguration Site ID und Matomo URL](assets/admin_analytics_matomo_v1_de.png){ class="shadow lightbox" }
+![Analytics Modul in der System-Administration: bei gewähltem Service Matomo (Piwik) verlangt die Konfiguration Site ID und Matomo URL](assets/admin_analytics_matomo_v1_de.png){ class="shadow lightbox" title="Matomo (Piwik) auf der Seite Analytics" }
+
+[Zum Seitenanfang ^](#analytics)
+
+
+## Weiterführende Informationen {: #further_information}
+
+**Weiterführend**<br>
+[Externe Werkzeuge: Übersicht >](External_Tools_-_Administration/index.de.md)<br>
+[Datenschutz >](../usermanagement/Data_protection.de.md)
+
+[Zum Seitenanfang ^](#analytics)

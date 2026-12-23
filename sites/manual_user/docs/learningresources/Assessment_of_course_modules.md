@@ -78,7 +78,7 @@ In the form "Export" you choose what the ZIP file contains:
 
 !!! info "PDF service switched on as a prerequisite"
 
-    The option "Advanced – with PDF" only appears if the [PDF service](../../manual_admin/administration/External_Tools_-_Administration/index.md#pdf_generator) is switched on in the system administration. If the option is missing, contact your administration.
+    The option "Advanced – with PDF" only appears if the [PDF service](../../manual_admin/administration/External_Tools_PDF_Generator.md) is switched on in the system administration. If the option is missing, contact your administration.
 
 With "Start export", OpenOlat creates the ZIP file in the background. It appears below the form in the list of exports, where you download it.
 
@@ -166,6 +166,7 @@ When the switch is on, the fields "Scaling factor" and "Score needed to pass" al
 [The form element rubric >](Form_Element_Rubric.md)<br>
 [Assessment tool - overview >](Assessment_tool_overview/index.md)<br>
 [Course Element "Assessment" >](Course_Element_Assessment.md)<br>
+[External tools: PDF generator >](../../manual_admin/administration/External_Tools_PDF_Generator.md)<br>
 [Course Administration: Archiving & Reporting >](Course_Archiving/index.md)<br>
 [Creating Portfolio Tasks >](Creating_Portfolio_Tasks.md)<br>
 [Portfolio assignment: Grading >](Portfolio_assignment_Grading.md)<br>

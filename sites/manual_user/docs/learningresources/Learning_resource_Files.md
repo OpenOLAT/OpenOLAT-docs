@@ -47,7 +47,7 @@ You draw diagrams with the draw.io tool in the [Media Center](../basic_concepts/
 
 ## Create and edit Office documents directly in OpenOlat [:octicons-tag-16:{ title="from Release 14.0 (OO-3940)" }](https://track.frentix.com/issue/OO-3940) {: #office_documents}
 
-With a document editor, you write a Word, Excel or PowerPoint document directly in the browser. A document editor is a tool such as ONLYOFFICE or Microsoft Office that is connected to OpenOlat. System administrators switch it on in the system administration and enable it for roles: `Administration > External tools > Document editors`, see [Document editors](../../manual_admin/administration/External_Tools_-_Administration/index.md#dokumenteneditoren).
+With a document editor, you write a Word, Excel or PowerPoint document directly in the browser. A document editor is a tool such as ONLYOFFICE or Microsoft Office that is connected to OpenOlat. System administrators switch it on in the system administration and enable it for roles: `Administration > External tools > Document editors`, see [Document editors](../../manual_admin/administration/External_Tools_Document_Editors.md).
 
 * **Create**: In the authoring area, select the entry "Word", "Excel" or "PowerPoint" in the "Create" menu and enter a title.
 * **Edit**: Open the learning resource and select `"Title of the learning resource" > Administration > Edit content`. With a document editor switched on, the entry is shown to owners of the learning resource, learning resource managers and administrators.
@@ -69,7 +69,7 @@ If the entries "Word", "Excel" and "PowerPoint" or the entry "Edit content" are 
 [Course Element "Folder" >](Course_Element_Folder.md)<br>
 [Media Center Concept >](../basic_concepts/Media_Center_Concept/index.md)<br>
 [Projects: Overview >](../area_modules/Project_Overview/index.md)<br>
-[External Tools: Overview >](../../manual_admin/administration/External_Tools_-_Administration/index.md)
+[External tools: Document editors >](../../manual_admin/administration/External_Tools_Document_Editors.md)
 
 **Further reading**<br>
 [Learning resources >](index.md)<br>

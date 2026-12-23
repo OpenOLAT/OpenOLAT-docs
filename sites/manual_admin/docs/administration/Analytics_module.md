@@ -1,4 +1,4 @@
-# Analytics module
+# Analytics module {: #analytics}
 
 In OpenOlat the infrastructure to support external analytics tools is built.
 Therewith a detailed analysis of user behavior or the applied equipment while
@@ -20,7 +20,7 @@ module" you switch the analysis off.
 To use Google Analytics in OpenOlat a Google Analytics account is mandatory. In
 addition you must enter a so-called Tracking ID.
 
-![Analytics module in system administration: with Google Analytics selected as the service, the configuration requires the tracking ID as a mandatory field](assets/GoogleAnalytics_EN.png){ class="shadow lightbox" }
+![Analytics module in system administration: with Google Analytics selected as the service, the configuration requires the tracking ID as a mandatory field](assets/GoogleAnalytics_EN.png){ class="shadow lightbox" title="Google Analytics on the Analytics page" }
 
 Once configured, Google Analytics will show for example
 
@@ -45,5 +45,16 @@ OpenOlat automatically adds the configured Matomo URL as a trusted source to the
 Content Security Policy. An additional adjustment is not
 necessary.
 
-![Analytics module in system administration: with Matomo (Piwik) selected as the service, the configuration requires the site ID and the Matomo URL](assets/admin_analytics_matomo_v1_en.png){ class="shadow lightbox" }
+![Analytics module in system administration: with Matomo (Piwik) selected as the service, the configuration requires the site ID and the Matomo URL](assets/admin_analytics_matomo_v1_en.png){ class="shadow lightbox" title="Matomo (Piwik) on the Analytics page" }
+
+[To the top of the page ^](#analytics)
+
+
+## Further information {: #further_information}
+
+**Further reading**<br>
+[External Tools: Overview >](External_Tools_-_Administration/index.md)<br>
+[Data protection >](../usermanagement/Data_protection.md)
+
+[To the top of the page ^](#analytics)
 

@@ -26,7 +26,7 @@ You can find further information on the website of [edu-sharing](https://edu-sha
 
 [Knowledge transfer >](Course_Elements/Knowledge_Transfer/index.md)<br>
 [edu-sharing >](https://edu-sharing.com/)<br>
-[External Tools: Overview >](../../manual_admin/administration/External_Tools_-_Administration/index.md)<br>
+[External tools: edu-sharing >](../../manual_admin/administration/External_Tools_edu-sharing.md)<br>
 [Course elements at a glance >](Course_Elements/index.md)
 
 [To the top of the page ^](#edusharing)

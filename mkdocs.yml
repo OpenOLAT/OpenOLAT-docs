@@ -143,7 +143,7 @@ plugins:
           AI features : KI-Funktionen
           AI module : KI-Modul
           Analysis : Analyse
-          Analytics module : Analytics Modul
+          Analytics : Analytics
           Anonymous and external users : Anonyme und externe Benutzer:innen
           Application map (concept study) : Anwendungsmap (Konzeptstudie)
           Archive : Archiv
@@ -183,7 +183,6 @@ plugins:
           Basic terms : Grundbegriffe
           Become a group member : Gruppenmitglied werden
           BigBlueButton : BigBlueButton
-          BigBlueButton module : Modul BigBlueButton
           Blog : Blog
           Blogging : Bloggen
           Bookings : Buchungen
@@ -191,6 +190,7 @@ plugins:
           Bulk actions : Sammelaktionen
           Calendar : Kalender
           Cancellation : Stornierung
+          card2brain : card2brain
           card2brain flashcards : card2brain Lernkarten
           Catalog : Katalog
           Catalog 1.0: Katalog 1.0
@@ -291,8 +291,10 @@ plugins:
           Details and metadata : Detailansicht und Metadaten
           Developer cookbook: Developer Cookbook
           Document : Dokument
+          Document editors : Dokumenteneditoren
           Document pool : Dokumentenpool
           Download as PDF : Als PDF herunterladen
+          draw.io : draw.io
           Drawing : Zeichnen
           e-Assessment Administration : e-Assessment Administration
           E-mail : E-Mail
@@ -308,6 +310,7 @@ plugins:
           Editor : Editor
           edu-sharing: edu-sharing
           Edubase: Edubase
+          Edubase/Edubook : Edubase/Edubook
           Educational products : Bildungsprodukte
           Enrollment: Einschreibung
           Evaluate and manage : Auswerten und verwalten
@@ -450,8 +453,8 @@ plugins:
           Members : Mitglieder
           Metadata : Metadaten
           Members management : Mitgliederverwaltung
+          Microsoft SharePoint / OneDrive : Microsoft SharePoint / OneDrive
           Microsoft Teams : Microsoft Teams
-          Microsoft Teams module : Modul Microsoft Teams
           Modules : Module
           Multiple checklists : Mehrere Checklisten
           Multiple choice : Multiple Choice
@@ -493,6 +496,7 @@ plugins:
           Password and Authentication : Passwort und Authentifizierung
           Payment and credit points : Bezahlung und Kreditpunkte
           Payment modules : Bezahlungsmodule
+          PDF generator : PDF Generator
           Peer review : Peer-Review
           Pending memberships : Ausstehende Mitgliedschaften
           People : Personen
@@ -572,7 +576,6 @@ plugins:
           Share : Freigabe
           Shared by me : Von mir freigegeben
           Shared with me : An mich freigegeben
-          SharePoint / OneDrive : SharePoint / OneDrive
           Sharing Options : Freigabemöglichkeiten
           Shibboleth : Shibboleth
           Single choice : Single Choice
@@ -665,8 +668,8 @@ plugins:
           Working with media files : Arbeiten mit Mediendateien
           Working with tables : Mit Tabellen arbeiten
           Working with videos : Arbeiten mit Videos
+          Youtube API : Youtube API
           Zoom : Zoom
-          Zoom integration : Zoom-Integration
           ... create a bulk assessment for submission tasks : ... eine Massenbewertung für Einsendeaufgaben erstellen
           ... customize the course design with CSS (Expert) : ... Kursdesign mittels CSS manipulieren (Expert)
           ... use the same files in several courses : ... dieselben Dateien in mehreren Kursen einsetzen

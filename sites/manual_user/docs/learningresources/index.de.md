@@ -43,7 +43,7 @@ Die Buttons "Erstellen" und "Datei importieren" sehen Sie mit der [Rolle](../bas
 
 * **Wiki**: das [Modul Wiki](../../manual_admin/administration/Modules_Wiki.de.md#wiki).
 * **Portfolio 2.0 Vorlage**: das Modul [ePortfolio 2.0](../../manual_admin/administration/eAssessment_ePortfolio.de.md).
-* **Word, Excel und PowerPoint**: einen [Dokumenteneditor](../../manual_admin/administration/External_Tools_-_Administration/index.de.md#dokumenteneditoren) wie ONLYOFFICE oder Microsoft Office, der für Ihre Rolle freigegeben ist.
+* **Word, Excel und PowerPoint**: einen [Dokumenteneditor](../../manual_admin/administration/External_Tools_Document_Editors.de.md) wie ONLYOFFICE oder Microsoft Office, der für Ihre Rolle freigegeben ist.
 
 Fehlt Ihnen ein Eintrag, wenden Sie sich an Ihre Organisation.
 

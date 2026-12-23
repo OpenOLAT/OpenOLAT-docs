@@ -124,6 +124,6 @@ Everyone who can open the metadata of a file sees the field, including participa
 **Further reading**<br>
 [Folder types >](Folder_Types.md)<br>
 [User tools: Media Center >](../../personal_menu/Media_Center.md)<br>
-[External Tools: Overview >](../../../manual_admin/administration/External_Tools_-_Administration/index.md)
+[External tools: Document editors >](../../../manual_admin/administration/External_Tools_Document_Editors.md)
 
 [To the top of the page ^](#work_with_files)

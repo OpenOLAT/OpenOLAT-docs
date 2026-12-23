@@ -16,7 +16,7 @@ Mit dem Kursbaustein "Dokument" binden Sie eine Datei in den Kurs ein, etwa eine
 
 ### Für welche Dateitypen ist der Kursbaustein gedacht? [:octicons-tag-16:{ title="ab Release 15.3 (OO-4801)" }](https://track.frentix.com/issue/OO-4801){:target="_blank"}
 
-Der Kursbaustein eignet sich für PDF-Dateien und für Bilder im Format JPG oder PNG. Office-Dokumente (Word, Excel, PowerPoint) und draw.io Diagramme [:octicons-tag-16:{ title="ab Release 18.1 (OO-7090)" }](https://track.frentix.com/issue/OO-7090){:target="_blank"} binden Sie ein, wenn Systemadministrator:innen die passenden Editoren in der System-Administration aktiviert haben: Office-Dokumente unter `Administration > Externe Werkzeuge > Dokumenteneditoren`, draw.io Diagramme unter `Administration > Externe Werkzeuge > draw.io`. Die Einstellungen beschreibt die Seite [Externe Werkzeuge](../../manual_admin/administration/External_Tools_-_Administration/index.de.md#dokumenteneditoren) im Administrationshandbuch.
+Der Kursbaustein eignet sich für PDF-Dateien und für Bilder im Format JPG oder PNG. Office-Dokumente (Word, Excel, PowerPoint) und draw.io Diagramme [:octicons-tag-16:{ title="ab Release 18.1 (OO-7090)" }](https://track.frentix.com/issue/OO-7090){:target="_blank"} binden Sie ein, wenn Systemadministrator:innen die passenden Editoren in der System-Administration aktiviert haben: Office-Dokumente unter `Administration > Externe Werkzeuge > Dokumenteneditoren`, draw.io Diagramme unter `Administration > Externe Werkzeuge > draw.io`. Die Einstellungen beschreiben die Seiten [Dokumenteneditoren](../../manual_admin/administration/External_Tools_Document_Editors.de.md) und [draw.io](../../manual_admin/administration/External_Tools_draw_io.de.md) im Administrationshandbuch.
 
 OpenOlat zeigt PDF-Dateien in einem integrierten PDF-Viewer (pdf.js) an [:octicons-tag-16:{ title="ab Release 18.1 (OO-6996)" }](https://track.frentix.com/issue/OO-6996){:target="_blank"}. Grosse PDF-Dateien lädt er stufenweise, sofern die Datei das unterstützt. Der PDF-Viewer ist schreibgeschützt: Zum Bearbeiten braucht es einen separaten Editor.
 
@@ -106,7 +106,8 @@ Mit diesen Berechtigungen setzen Sie unterschiedliche Szenarien um, auch solche 
 **Auf dieser Seite erwähnt**<br>
 [Audio >](Audio/index.de.md)<br>
 [Wissensvermittlung >](Course_Elements/Knowledge_Transfer/index.de.md)<br>
-[Externe Werkzeuge: Übersicht >](../../manual_admin/administration/External_Tools_-_Administration/index.de.md)<br>
+[Externe Werkzeuge: Dokumenteneditoren >](../../manual_admin/administration/External_Tools_Document_Editors.de.md)<br>
+[Externe Werkzeuge: draw.io >](../../manual_admin/administration/External_Tools_draw_io.de.md)<br>
 [Kursbaustein "Video" >](../learningresources/Course_Element_Video.de.md)<br>
 [Kursbaustein "HTML-Seite" >](../learningresources/Course_Element_HTML_Page.de.md)<br>
 [Inhaltsdomäne >](../basic_concepts/Content_Domain.de.md)<br>

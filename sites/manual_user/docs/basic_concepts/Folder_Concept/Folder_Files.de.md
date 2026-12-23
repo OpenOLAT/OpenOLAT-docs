@@ -124,6 +124,6 @@ Das Feld sehen alle, die die Metadaten einer Datei öffnen können, auch Teilneh
 **Weiterführend**<br>
 [Ordnerarten >](Folder_Types.de.md)<br>
 [Persönliche Werkzeuge: Das Media Center >](../../personal_menu/Media_Center.de.md)<br>
-[Externe Werkzeuge: Übersicht >](../../../manual_admin/administration/External_Tools_-_Administration/index.de.md)
+[Externe Werkzeuge: Dokumenteneditoren >](../../../manual_admin/administration/External_Tools_Document_Editors.de.md)
 
 [Zum Seitenanfang ^](#work_with_files)

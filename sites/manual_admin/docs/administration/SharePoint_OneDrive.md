@@ -35,7 +35,7 @@ If the module "Microsoft Teams" is switched on as well, permissions for Teams ar
 
 !!! tip "Tip"
 
-    With "Office for the web", your users edit Word, Excel and PowerPoint files directly in the browser. It has its own configuration, independent of the app from the cloud login. You switch it on in the system administration under `Administration > External tools > Document editors`, tab "Office for the web", see [External tools: Document editors](External_Tools_-_Administration/index.md#dokumenteneditoren).
+    With "Office for the web", your users edit Word, Excel and PowerPoint files directly in the browser. It has its own configuration, independent of the app from the cloud login. You switch it on in the system administration under `Administration > External tools > Document editors`, tab "Office for the web", see [External tools: Document editors](External_Tools_Document_Editors.md).
 
 
 ### Configuration of Microsoft SharePoint integration {: #sharepoint_config}
@@ -99,7 +99,7 @@ Under "OneDrive", every person sees their own OneDrive. It is open to all person
 
 **Mentioned on this page**<br>
 [Cloud login >](Login_Cloud_Login.md)<br>
-[External Tools: Overview >](External_Tools_-_Administration/index.md)<br>
+[External tools: Document editors >](External_Tools_Document_Editors.md)<br>
 [Microsoft Teams module >](Teams_module.md)<br>
 [Microsoft: Learn about sensitivity labels >](https://learn.microsoft.com/en-us/purview/sensitivity-labels)
 

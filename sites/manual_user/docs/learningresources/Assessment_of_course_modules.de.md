@@ -80,7 +80,7 @@ Im Formular "Export" wählen Sie, was die ZIP-Datei enthält:
 
 !!! info "Eingeschalteter PDF-Dienst als Voraussetzung"
 
-    Die Option "Erweitert – mit PDF" erscheint nur, wenn in der System-Administration der [PDF-Dienst](../../manual_admin/administration/External_Tools_-_Administration/index.de.md#pdf_generator) eingeschaltet ist. Fehlt die Option, wenden Sie sich an Ihre Administration.
+    Die Option "Erweitert – mit PDF" erscheint nur, wenn in der System-Administration der [PDF-Dienst](../../manual_admin/administration/External_Tools_PDF_Generator.de.md) eingeschaltet ist. Fehlt die Option, wenden Sie sich an Ihre Administration.
 
 Mit "Export starten" erstellt OpenOlat die ZIP-Datei im Hintergrund. Unter dem Formular erscheint sie in der Liste der Exporte, dort laden Sie sie herunter.
 
@@ -168,6 +168,7 @@ Ist der Schalter eingeschaltet, erscheinen dort zusätzlich die Felder "Skalieru
 [Das Formular-Element Rubrik >](Form_Element_Rubric.de.md)<br>
 [Bewertungswerkzeug - Übersicht >](Assessment_tool_overview/index.de.md)<br>
 [Kursbaustein "Bewertung" >](Course_Element_Assessment.de.md)<br>
+[Externe Werkzeuge: PDF Generator >](../../manual_admin/administration/External_Tools_PDF_Generator.de.md)<br>
 [Kurs-Administration: Archivierung & Reports >](Course_Archiving/index.de.md)<br>
 [Portfolioaufgabe erstellen >](Creating_Portfolio_Tasks.de.md)<br>
 [Portfolioaufgabe: kommentieren und bewerten >](Portfolio_assignment_Grading.de.md)<br>

@@ -19,13 +19,13 @@ The printout leaves out what only makes sense on screen: Set bookmark, Share and
 
 !!! note "Note"
 
-    The button "Download as PDF" only appears if system administrators have set up a PDF service in the system administration, see [External Tools: PDF Generator](../../../manual_admin/administration/External_Tools_-_Administration/index.md#pdf_generator). Without a PDF service, print the info page via the browser.
+    The button "Download as PDF" only appears if system administrators have set up a PDF service in the system administration, see [External tools: PDF generator](../../../manual_admin/administration/External_Tools_PDF_Generator.md). Without a PDF service, print the info page via the browser.
 
 
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[External Tools: Overview >](../../../manual_admin/administration/External_Tools_-_Administration/index.md)
+[External tools: PDF generator >](../../../manual_admin/administration/External_Tools_PDF_Generator.md)
 
 **Further reading**<br>
 [General Functions: Info Page >](index.md)<br>

@@ -19,13 +19,13 @@ Der Ausdruck lässt weg, was nur am Bildschirm Sinn ergibt: Bookmark setzen, Tei
 
 !!! note "Hinweis"
 
-    Die Schaltfläche "Als PDF herunterladen" erscheint nur, wenn Systemadministrator:innen in der System-Administration einen PDF-Dienst eingerichtet haben, siehe [Externe Werkzeuge: PDF Generator](../../../manual_admin/administration/External_Tools_-_Administration/index.de.md#pdf_generator). Ohne PDF-Dienst drucken Sie die Infoseite über den Browser.
+    Die Schaltfläche "Als PDF herunterladen" erscheint nur, wenn Systemadministrator:innen in der System-Administration einen PDF-Dienst eingerichtet haben, siehe [Externe Werkzeuge: PDF Generator](../../../manual_admin/administration/External_Tools_PDF_Generator.de.md). Ohne PDF-Dienst drucken Sie die Infoseite über den Browser.
 
 
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
-[Externe Werkzeuge: Übersicht >](../../../manual_admin/administration/External_Tools_-_Administration/index.de.md)
+[Externe Werkzeuge: PDF Generator >](../../../manual_admin/administration/External_Tools_PDF_Generator.de.md)
 
 **Weiterführend**<br>
 [Allgemeine Funktionen: Infoseite >](index.de.md)<br>

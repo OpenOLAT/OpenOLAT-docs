@@ -74,7 +74,7 @@ Individual IP addresses, address ranges and host names can be allowed despite th
 **Content Security Policy (CSP)**: Defines the sources from which the browser may load content for OpenOlat.
 
 !!! warning "Effect on content"
-    This configuration can block content such as the LTI course element, the external page and the HTML page. The course elements card2brain, edubase, edubook, GoToTraining, openmeeting, vitero and PayPal are currently not supported.
+    This configuration can block content such as the LTI course element, the external page and the HTML page. The course elements card2brain, edubase, edubook, GoToMeeting, openmeeting, vitero and PayPal are currently not supported.
 
 If the Content Security Policy is switched on, the "Report only" checkbox and the input fields of the individual directives appear in addition. With "Report only", the browser only reports violations and blocks nothing; you will find the messages in the "Content security policy log" tab.
 

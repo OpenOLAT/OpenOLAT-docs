@@ -47,7 +47,7 @@ Diagramme zeichnen Sie mit dem Werkzeug draw.io im [Media Center](../basic_conce
 
 ## Office-Dokumente direkt in OpenOlat erstellen und bearbeiten [:octicons-tag-16:{ title="ab Release 14.0 (OO-3940)" }](https://track.frentix.com/issue/OO-3940) {: #office_documents}
 
-Mit einem Dokumenteneditor schreiben Sie ein Word-, Excel- oder PowerPoint-Dokument direkt im Browser. Ein Dokumenteneditor ist ein Werkzeug wie ONLYOFFICE oder Microsoft Office, das an OpenOlat angebunden ist. Systemadministrator:innen schalten ihn in der System-Administration ein und geben ihn für Rollen frei: `Administration > Externe Werkzeuge > Dokumenteneditoren`, siehe [Dokumenteneditoren](../../manual_admin/administration/External_Tools_-_Administration/index.de.md#dokumenteneditoren).
+Mit einem Dokumenteneditor schreiben Sie ein Word-, Excel- oder PowerPoint-Dokument direkt im Browser. Ein Dokumenteneditor ist ein Werkzeug wie ONLYOFFICE oder Microsoft Office, das an OpenOlat angebunden ist. Systemadministrator:innen schalten ihn in der System-Administration ein und geben ihn für Rollen frei: `Administration > Externe Werkzeuge > Dokumenteneditoren`, siehe [Dokumenteneditoren](../../manual_admin/administration/External_Tools_Document_Editors.de.md).
 
 * **Erstellen**: Wählen Sie im Autorenbereich im Menü "Erstellen" den Eintrag "Word", "Excel" oder "PowerPoint" und geben Sie einen Titel ein.
 * **Bearbeiten**: Öffnen Sie die Lernressource und wählen Sie `"Titel der Lernressource" > Administration > Inhalt editieren`. Mit eingeschaltetem Dokumenteneditor sehen den Eintrag Besitzer:innen der Lernressource, Lernressourcenverwalter:innen und Administrator:innen.
@@ -69,7 +69,7 @@ Fehlen Ihnen die Einträge "Word", "Excel" und "PowerPoint" oder der Eintrag "In
 [Kursbaustein "Ordner" >](Course_Element_Folder.de.md)<br>
 [Media Center: Konzept >](../basic_concepts/Media_Center_Concept/index.de.md)<br>
 [Projekte: Überblick >](../area_modules/Project_Overview/index.de.md)<br>
-[Externe Werkzeuge: Übersicht >](../../manual_admin/administration/External_Tools_-_Administration/index.de.md)
+[Externe Werkzeuge: Dokumenteneditoren >](../../manual_admin/administration/External_Tools_Document_Editors.de.md)
 
 **Weiterführend**<br>
 [Lernressourcen >](index.de.md)<br>

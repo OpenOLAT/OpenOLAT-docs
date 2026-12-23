@@ -15,7 +15,7 @@ Specialty / Note | Beta version
 
 With this course element, participants start a Jupyter environment directly from the course, for example to work on notebooks. Course owners define which Jupyter image starts and do not have to distribute the environment to the participants themselves.
 
-The prerequisite is that the course element is switched on and at least one hub is set up in the system administration under `Administration > External tools > JupyterHub`, see [External tools: JupyterHub](../../manual_admin/administration/External_Tools_-_Administration/index.md#jupyter). For more information on JupyterHub see [jupyter.org](https://jupyter.org/hub).
+The prerequisite is that the course element is switched on and at least one hub is set up in the system administration under `Administration > External tools > JupyterHub`, see [External tools: JupyterHub](../../manual_admin/administration/External_Tools_JupyterHub.md). For more information on JupyterHub see [jupyter.org](https://jupyter.org/hub).
 
 ## Configuring the course element [:octicons-tag-16:{ title="from Release 18.0.0 (OO-6901)" }](https://track.frentix.com/issue/OO-6901){:target="_blank"}
 
@@ -32,7 +32,7 @@ Depending on how the hub is set up, the tab also shows an "Info text", the butto
 ## Further information {: #further_information}
 
 [Knowledge transfer >](Course_Elements/Knowledge_Transfer/index.md)<br>
-[External Tools: Overview >](../../manual_admin/administration/External_Tools_-_Administration/index.md)<br>
+[External tools: JupyterHub >](../../manual_admin/administration/External_Tools_JupyterHub.md)<br>
 [Jupyter.org >](https://jupyter.org/hub)<br>
 [Course elements at a glance >](Course_Elements/index.md)<br>
 [Course Element "LTI page" >](../learningresources/Course_Element_LTI_Page.md)

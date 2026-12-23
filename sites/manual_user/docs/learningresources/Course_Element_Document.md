@@ -16,7 +16,7 @@ With the course element "Document" you embed a file in the course, for example a
 
 ### For which file types is the course element intended? [:octicons-tag-16:{ title="from Release 15.3 (OO-4801)" }](https://track.frentix.com/issue/OO-4801){:target="_blank"}
 
-The course element is suited for PDF files and for images in JPG or PNG format. You can embed Office documents (Word, Excel, PowerPoint) and draw.io diagrams [:octicons-tag-16:{ title="from Release 18.1 (OO-7090)" }](https://track.frentix.com/issue/OO-7090){:target="_blank"} if system administrators have activated the corresponding editors in the system administration: Office documents under `Administration > External tools > Document editors`, draw.io diagrams under `Administration > External tools > draw.io`. The settings are described on the page [External tools](../../manual_admin/administration/External_Tools_-_Administration/index.md#dokumenteneditoren) in the administration manual.
+The course element is suited for PDF files and for images in JPG or PNG format. You can embed Office documents (Word, Excel, PowerPoint) and draw.io diagrams [:octicons-tag-16:{ title="from Release 18.1 (OO-7090)" }](https://track.frentix.com/issue/OO-7090){:target="_blank"} if system administrators have activated the corresponding editors in the system administration: Office documents under `Administration > External tools > Document editors`, draw.io diagrams under `Administration > External tools > draw.io`. The settings are described on the pages [Document editors](../../manual_admin/administration/External_Tools_Document_Editors.md) and [draw.io](../../manual_admin/administration/External_Tools_draw_io.md) in the administration manual.
 
 OpenOlat displays PDF files in an integrated PDF viewer (pdf.js) [:octicons-tag-16:{ title="from Release 18.1 (OO-6996)" }](https://track.frentix.com/issue/OO-6996){:target="_blank"}. It loads large PDF files progressively if the file supports this. The PDF viewer is read-only: editing requires a separate editor.
 
@@ -106,7 +106,8 @@ With these permissions you implement various scenarios, including collaborative 
 **Mentioned on this page**<br>
 [Audio >](Audio/index.md)<br>
 [Knowledge transfer >](Course_Elements/Knowledge_Transfer/index.md)<br>
-[External Tools: Overview >](../../manual_admin/administration/External_Tools_-_Administration/index.md)<br>
+[External tools: Document editors >](../../manual_admin/administration/External_Tools_Document_Editors.md)<br>
+[External tools: draw.io >](../../manual_admin/administration/External_Tools_draw_io.md)<br>
 [Course Element "Video" >](../learningresources/Course_Element_Video.md)<br>
 [Course Element "HTML page" >](../learningresources/Course_Element_HTML_Page.md)<br>
 [Content domain >](../basic_concepts/Content_Domain.md)<br>
