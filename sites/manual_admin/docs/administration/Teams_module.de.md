@@ -72,7 +72,7 @@ Sollen Aufzeichnungen von Online-Terminen in OpenOlat bereitstehen und nach Plan
 
 Der Abschnitt erscheint erst, wenn das Modul eingeschaltet ist. Die vier Einstellungen nach dem Schalter erscheinen erst, wenn die Funktion "Terminaufzeichnung" eingeschaltet ist.
 
-![Abschnitt Terminaufzeichnung mit eingeschalteter Funktion, hervorgehoben die vier Standardeinstellungen zu Aufzeichnung, Aufnahmestart, automatischer Veröffentlichung und Löschfrist](assets/teams_module_recording_v1_de.png){ class="shadow lightbox" title="Abschnitt Terminaufzeichnung im Tab Konfiguration des Moduls Microsoft Teams · 2026.10.02" }
+![Abschnitt Terminaufzeichnung mit eingeschalteter Funktion, hervorgehoben die vier Standardeinstellungen zu Terminaufzeichnung, Start der Aufzeichnung, automatischer Veröffentlichung und Löschfrist](assets/teams_module_recording_v2_de.png){ class="shadow lightbox" title="Abschnitt Terminaufzeichnung im Tab Konfiguration des Moduls Microsoft Teams · 2026.12.23" }
 
 #### Funktion "Terminaufzeichnung" {: #recording_enabled}
 
