@@ -23,7 +23,7 @@ Der Kursbaustein "Übung" funktioniert nach dem Prinzip einer Lernkartei. Die F�
 
 !!! info "Wichtig"
 
-    Alle Fragen müssen automatisch korrigierbar sein. Es sind deshalb keine Fragetypen erlaubt, die zwingend eine manuelle Beurteilung erfordern, wie z.B. "Freitexteingabe" oder "Zeichnen".
+    Alle Fragen müssen automatisch korrigierbar sein. Es sind deshalb keine Fragetypen erlaubt, die zwingend eine manuelle Beurteilung erfordern, wie z.B. "Freitext" oder "Zeichnen".
 
 ---
 
@@ -65,11 +65,9 @@ Auch die Zusammenstellung eigener Fragenserien durch Teilnehmer:innen ist mögli
 
 ### Challenges {: #challenge}
 
-Mehrere Übungsserien ergeben eine Challenge. Eine Challenge ist ein Zwischenziel, erreichbar durch Abarbeiten einer bestimmten Anzahl Serien.
+Eine Challenge ist ein Zwischenziel aus mehreren Übungsserien. Wie viele Serien eine Challenge bilden und wie viele Challenges es bis zum Abschluss der Übung braucht, legen Sie in den [Übungssettings](#practice_settings) fest. Dort schalten Sie auch die Rangliste ein.
 
-Die Gesamtanzahl der Challenges kann festgelegt werden.
-
-Nach Abschluss einer Challenge sind neben der Einordnung in Ranglisten detaillierte Statistiken zum Lernstand sowie eine zusammenfassende Übersicht verfügbar.
+Unter "Dein Lernstand" sehen Teilnehmende in der Übung, welcher Anteil der Fragen auf welchem Level steht.
 
 [Zum Seitenanfang ^](#course_element_uebung)
 
@@ -88,7 +86,7 @@ Die Fragen der Übung stammen aus einem oder mehreren Tests und aus dem Fragenpo
 
 * Mit "Lernressource Test hinzufügen" binden Sie die Fragen eines Tests ein.
 
-* Mit "Aus Fragenpool hinzufügen" binden Sie Fragen aus dem Fragenpool ein, aus Ihren Listen, Freigaben und Gruppenfreigaben (siehe [Freigabemöglichkeiten im Fragenpool](../area_modules/Question_Pool_Sharing_Options.md)).
+* Mit "Aus Fragenpool hinzufügen" binden Sie Fragen aus dem Fragenpool ein, aus Ihren Listen, Freigaben und Gruppenfreigaben (siehe [Freigabemöglichkeiten im Fragenpool](../area_modules/Question_Pool_Sharing_Options.de.md)).
 
 Die Tabelle zeigt jede eingebundene Ressource mit der Anzahl ihrer Fragen. Mit dem Papierkorb-Symbol entfernen Sie eine Ressource wieder.
 
@@ -132,40 +130,32 @@ Der Bereich zeigt, wie viele Fragen die Übung gemäss Ihren Kriterien verwendet
 
 ## Praktisch üben {: #practice_practically}
 
-### Vorgegebene Übungen {: #given_practices}
+### Übungsserie und Üben nach Fachbereich {: #given_practices}
 
-Betreuer:innen können in der Konfiguration des Kursbausteins steuern, welche Fragen die automatisch zusammengesetzten Übungsserien enthalten.
+OpenOlat setzt eine Übungsserie automatisch aus den Fragen der Übung zusammen. Teilnehmende starten sie im Bereich "Übungsserie" mit "Starten".
 
-![Startseite des Kursbausteins Übung mit Übungsserie und Stand der Challenges](assets/course_element_practice_ueben1_v1_de.png){ class="shadow lightbox" title="Kursbaustein Übung in der Kursansicht" }
+![Übungsserie und Stand der Challenges, damit Teilnehmende sehen, wie viel Übung noch bleibt](assets/course_element_practice_ueben1_v1_de.png){ class="shadow lightbox" title="Kursbaustein Übung in der Kursansicht, Bereich Übungsserie" }
 
-Die Filterung nimmt der/die Autorin vor im Kurseditor durch die Einstellungen im Abschnitt "Kriterien":
+Welche Fragen die Übungsserien enthalten, legen Sie im Kurseditor im Tab "Konfiguration" fest, mit den [Ressourcen](#resources) und den [Kriterien](#criteria). Sie finden den Kurseditor unter `Kurs > Administration > Kurseditor`. Öffnen können ihn Besitzer:innen des Kurses, Lernressourcenverwalter:innen und Administrator:innen sowie Personen mit dem Recht "Kurseditor".
 
-* Auswahl der entsprechenden Lernressourcen
-* Eingrenzung auf eine bestimmte Taxonomie 
-* Fragen ohne Fachbereich nicht mit einbeziehen
-* weitere Eingrenzung auf bestimmte enthaltene Metadaten
+Im Bereich "Nach Fachbereich" üben Teilnehmende gezielt die Fragen eines Fachbereichs. Der farbige Balken zeigt, wie sich die Fragen auf die [Level](#level) verteilen. Welche Farbe für welches Level steht, sehen sie unter "Dein Lernstand". Mit dem Pfeil in der Spalte "Starten" beginnt eine Serie zu diesem Fachbereich.
 
-Ausserdem können die Teilnehmer:innen auch nach Fachbereich üben, die entsprechend der Vorauswahl der Autor:innen angeboten werden.
-
-![Übungsauswahl nach Fachbereich mit dem Stand der Fragen pro Level](assets/course_element_practice_ueben_fachbereich_v1_de.png){ class="shadow lightbox" title="Übungsauswahl der vorgegebenen Übungen" }
+![Stand der Fragen pro Level, damit Teilnehmende sehen, welchen Fachbereich sie noch üben sollten](assets/course_element_practice_by_subject_v1_de.png){ class="shadow lightbox" title="Kursbaustein Übung in der Kursansicht, Bereich Nach Fachbereich · 2026.12.23" }
 
 
-### Selbst zusammengestellte Übungen {: #self_compiled_exercises}
+### Individuelles Üben {: #self_compiled_exercises}
 
-Lernende können sich aus dem enthaltenen Fragenpaket auch eine eigene Fragenserie zusammenstellen oder eine vorgegebene Auswahl, eine individuelle Übungsserie, benutzen.
+Im Bereich "Individuelles Üben" wählen Teilnehmende selbst, mit welchen Fragen sie üben. Für die Challenge zählen diese Serien nicht, ebenso wenig die Serien nach Fachbereich. Dafür braucht es die Serien aus dem Bereich "Übungsserie". Drei Modi stehen zur Auswahl:
 
-Ab der zweiten Runde kann der Lernende dann entscheiden, ob er nur vollständig neue oder die falsch beantworteten Fragen bearbeiten möchte. 
+* **Neue Fragen**: Fragen, die sie noch nie beantwortet haben
+* **Meine Fehler**: Fragen, die sie schon einmal falsch beantwortet haben
+* **Eigene Serie**: Fragen, die sie selbst zu einer Serie zusammenstellen
 
+![Modi Neue Fragen, Meine Fehler und Eigene Serie, damit Teilnehmende gezielt an ihren Lücken arbeiten](assets/course_element_practice_individual_v1_de.png){ class="shadow lightbox" title="Kursbaustein Übung in der Kursansicht, Bereich Individuelles Üben · 2026.12.23" }
 
-Für das individuelle Üben nach eigenen Bedürfnissen können die Teilnehmer:innen deshalb zwischen 3 verschiedenen Modi wählen:
+Bei "Eigene Serie" öffnen Teilnehmende mit "Starten" die Liste der Fragen und grenzen sie mit dem Tab "Noch nicht geübt" oder den Filtern "Level" und "Richtig beantwortet" ein. Sie wählen die gewünschten Fragen aus und klicken auf "Serie erstellen und starten".
 
-**Neue Fragen**: Üben mit Fragen, die der/die Teilnehmer:in bisher noch nie beantwortet hat  
-
-**Meine Fehler**: Üben mit Fragen, die schon einmal von dem/der Teilnehmer:in falsch beantwortet wurden
-
-**Eigene Serie**: Üben mit einer selbst zusammengestellten Fragenserie
-
-![Individuelles Üben mit den Modi Neue Fragen, Meine Fehler und Eigene Serie](assets/course_element_individual_practice_v1_de.png){ class="shadow lightbox" title="Individuelles Üben im Kursbaustein Übung" }
+![Ausgewählte Fragen einer eigenen Serie, damit Teilnehmende gezielt die Fragen üben, die sie noch nicht sicher beherrschen](assets/course_element_practice_own_series_v1_de.png){ class="shadow lightbox" title="Kursbaustein Übung in der Kursansicht, Eigene Serie · 2026.12.23" }
 
 
 ### Feedbacks {: #feedbacks}
@@ -176,7 +166,7 @@ Zum gesamten Üben kann der Lernende z.B. Informationen zu seiner Lernzeit abruf
 
 Auch Ranglisten sind möglich, falls gewünscht.
 
-Betreuer:innen können beim Anwählen des Kursbausteins einer Liste entnehmen, welche Teilnehmer:inen bereits mit dem Üben begonnen haben oder wie weit sie mit dem Üben sind.
+Betreuer:innen können beim Anwählen des Kursbausteins einer Liste entnehmen, welche Teilnehmer:innen bereits mit dem Üben begonnen haben oder wie weit sie mit dem Üben sind.
 
 Da von Betreuer:innen keine manuellen Bewertungen vorgenommen werden, sind auch keine Feedbacks durch Betreuer:innen vorhanden.
 

@@ -9,7 +9,7 @@ Available since | Release 19
 Functional group | [Administration and organisation](../Course_Elements/Administration_and_Organisation/index.md)
 Purpose | Fair distribution of topics among the participants according to their priorities
 Assessable | no
-Specialty / Note | In the topic broker, the participants rank their topic requests by priorities, and OpenOlat creates the assignments from them after the selection period has ended. In the course element ["Topic assignment"](../Course_Element_Topic_Assignment.md), participants can also select several topics depending on the configuration, and in the course element ["Enrollment"](../Course_Element_Enrolment.md) several groups if "Allow multiple enrollments" is checked. There, however, they enrol themselves with their choice, without priorities.
+Specialty / Note | In the topic broker, the participants rank their topic requests by priorities, and OpenOlat creates the assignments from them after the selection period has ended. In the course element ["Topic assignment"](../Course_Element_Topic_Assignment.md), participants can also select several topics depending on the configuration, and in the course element ["Enrollment"](../Course_Element_Enrolment.md) several groups if "Allow multiple enrollments" is checked. There, however, they enroll themselves with their choice, without priorities.
 
 With the course element "Topic broker" you distribute topics fairly among the participants of a course. The topic broker works in two steps:<br>
 1. Step: All participants select the topics they would like to work on and set their priority.<br>
@@ -51,7 +51,7 @@ The assignment of topics in the course element "Topic broker" therefore takes pl
 
 !!! info "Important"
 
-    OpenOlat distributes the topics among the participants who have selected topics by the end of the selection period. Anyone who joins the course afterwards only receives a topic manually, see [Correction of the enrolment](Topic_Broker_Coaching.md#topic_broker_adjustment). For courses that new participants join continuously, the course elements ["Topic assignment"](../Course_Element_Topic_Assignment.md) and ["Enrollment"](../Course_Element_Enrolment.md) are therefore suitable, where participants enrol themselves with their choice.
+    OpenOlat distributes the topics among the participants who have selected topics by the end of the selection period. Anyone who joins the course afterwards only receives a topic manually, see [Correction of the enrollment](Topic_Broker_Coaching.md#topic_broker_adjustment). For courses that new participants join continuously, the course elements ["Topic assignment"](../Course_Element_Topic_Assignment.md) and ["Enrollment"](../Course_Element_Enrolment.md) are therefore suitable, where participants enroll themselves with their choice.
 
 [To the top of the page ^](#topic_broker)
 
@@ -62,7 +62,7 @@ The assignment of topics in the course element "Topic broker" therefore takes pl
 
 * Course owners grant coaches the right "Edit topic" in the section "User rights" under: `Course > Administration > Course editor > Course element "Topic broker" > Tab "Configuration"`. The coaches then record topics in the course view under: `Course > Course element "Topic broker" > Tab "Topics"`.
 
-* In the same place, course owners also grant coaches the right "Edit participants" (assign topic, adjust priorities, enrol or remove participants).
+* In the same place, course owners also grant coaches the right "Edit participants" (assign topic, adjust priorities, enroll or remove participants).
 
 * Topics can also be imported from an Excel spreadsheet, see [Import topics](Topic_Broker_Setup.md#topic_broker_import_topics).
 

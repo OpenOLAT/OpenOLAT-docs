@@ -36,7 +36,7 @@ Nach Ende des Auswahlzeitraums wechselt der Status zu "Definitive Einschreibung 
 
 Sobald die Einschreibung abgeschlossen ist, erhalten Sie eine E-Mail mit Ihren Einschreibungen, ausser die Kursbesitzer:innen haben die Einschreibung ohne Benachrichtigung abgeschlossen.
 
-![Status Definitive Einschreibung ausstehend mit beiden gewählten Themen im Status Warteliste](../assets/course_element_topic_broker_participant_v1_de.png){ class="shadow lightbox" title="Kursbaustein Themenbörse in der Ansicht als Teilnehmer:in" }
+![Die Auswahl ist beendet: Status Definitive Einschreibung ausstehend, die gewählten Themen behalten ihre Priorität](../assets/course_element_topic_broker_participant_v2_de.png){ class="shadow lightbox" title="Kursbaustein Themenbörse in der Ansicht als Teilnehmer:in · 2026.12.23" }
 
 [Zum Seitenanfang ^](#topic_broker_participant)
 
@@ -45,7 +45,7 @@ Sobald die Einschreibung abgeschlossen ist, erhalten Sie eine E-Mail mit Ihren E
 
 Sobald der Status "Einschreibung abgeschlossen" lautet, sehen Sie in der Liste "Meine Themen", für welche Themen Sie eingeschrieben sind: Diese Themen tragen den Status "Eingeschrieben". Die Termine dieser Themen stehen in Ihrem persönlichen Kalender, siehe [Themen im persönlichen Kalender](#topic_broker_participant_calendar).
 
-![Status Einschreibung abgeschlossen mit beiden Themen im Status Eingeschrieben](../assets/course_element_topic_broker_participant_enrolled_v1_de.png){ class="shadow lightbox" title="Kursbaustein Themenbörse in der Ansicht als Teilnehmer:in" }
+![Nach dem Status Einschreibung abgeschlossen zeigt die Liste Meine Themen, für welche Themen die Person eingeschrieben ist](../assets/course_element_topic_broker_participant_enrolled_v2_de.png){ class="shadow lightbox" title="Kursbaustein Themenbörse in der Ansicht als Teilnehmer:in · 2026.12.23" }
 
 Erlauben die Kursbesitzer:innen das Zurückziehen, tragen Sie sich bis zur angezeigten Rückzugsfrist mit "Austragen" wieder aus einem Thema aus. OpenOlat entfernt dann die Einträge dieses Themas aus Ihrem persönlichen Kalender.
 

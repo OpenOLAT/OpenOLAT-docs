@@ -18,13 +18,13 @@ Specialty / Note | Practice questions can be managed in the question bank
 
 :octicons-device-camera-video-24: **Video Introduction (German)**: [The course element Practice](<https://www.youtube.com/embed/ljbqzYLn0Zs>){:target="_blank"}
 
-The course element "Practice" works according to the principle of a flashcard. The subjects correspond to levels.
+The course element "Practice" works according to the principle of a flashcard box. The compartments correspond to levels.
 
-![Flashcard box with three compartments for levels 1 to 3](assets/course_element_practice_flashcardfile_v1_de.png){ class="shadow lightbox" title="Flashcard box with compartments for the levels" }
+![Flashcard box with three compartments for levels 1 to 3](assets/course_element_practice_flashcardfile_v1_en.svg){ class="shadow lightbox" title="Flashcard box with compartments for the levels · 2026.12.23" }
 
 !!! info "Important"
 
-    All questions must be automatically correctable. Therefore, no question types are allowed that require mandatory manual assessment, such as "free text entry" or "drawing".
+    All questions must be automatically correctable. Therefore, no question types are allowed that require mandatory manual assessment, such as "Essay" or "Drawing".
 
 ---
 
@@ -33,7 +33,7 @@ The course element "Practice" works according to the principle of a flashcard. T
 In order to be able to assess one's own performance even without evaluation (points), a learning level is displayed for each question. A level indicates how successfully a question was answered.
 
 **Downgrading**<br>
-For example, if a question was answered correctly 3 times in a row, it is in level 3. If it is then not answered correctly once, it drops back to level 2.
+For example, if a question was answered correctly 3 times in a row, it is in level 3. If it is then answered incorrectly once, it drops back to level 2.
 
 **System wide availability**<br>
 The results (personal level for a question) are stored with the respective participant. They are thus available globally throughout the system. Even if the participant takes part in another course.
@@ -48,10 +48,10 @@ This can even mean that someone enters a course for the first time and discovers
 
 Questions are always asked in practice series of, for example, 10 questions. The number of questions can be set per practice series.
 
-For the practice series questions can be compiled
+Questions for the practice series can be compiled
 
 * from several learning resources (different test learning resources) 
-* or from shares (freely given questions from a question bank) 
+* or from shares (shared questions from a question bank) 
 
 
 The learning resources and shares that should be available for the creation of the practice series have to be specified by the author in the configuration of the course element.
@@ -62,11 +62,9 @@ It is also possible for participants to compile their own series of questions. L
 
 ### Challenges {: #challenge}
 
-Several practice series make up a challenge. A challenge is an intermediate goal that can be reached by completing a certain number of series.
+A challenge is an intermediate goal made up of several practice series. You define how many series make up a challenge and how many challenges it takes to complete the practice in the [practice settings](#practice_settings). There you also switch on the ranking list.
 
-The total number of challenges can be set.
-
-After completion of a challenge, detailed statistics on the learning status as well as a summary overview are available in addition to the ranking.
+Under "Your learning status" in the practice, participants see what share of the questions is at which level.
 
 [To the top of the page ^](#course_element_uebung)
 
@@ -126,42 +124,34 @@ This section shows how many questions the practice uses according to your criter
 ---
 
 
-## Practice practically {: #practice_practically}
+## Practicing {: #practice_practically}
 
-### Given practices {: #given_practices}
+### Practice series and practice by subject {: #given_practices}
 
-In the configuration of the course element, coaches can control which questions are included in the automatically assembled practice series.
+OpenOlat automatically puts together a practice series from the questions of the practice. Participants start it in the "Practice series" section with "Play".
 
-![Home screen of the course element Practice with a practice series and the challenge status](assets/course_element_practice_ueben1_v1_de.png){ class="shadow lightbox" title="Course element Practice in the course view" }
+![Completed challenges and progress of the current one, so that participants see how much practice is left](assets/course_element_practice_series_v1_en.png){ class="shadow lightbox" title="Course element Practice in the course view, Practice series section · 2026.12.23" }
 
-The filtering is done by the author in the course editor through the settings in the "Criteria" section:
+You define which questions the practice series contain in the course editor in the "Configuration" tab, with the [resources](#resources) and the [criteria](#criteria). You find the course editor under `Course > Administration > Course editor`. Owners of the course, learning resource managers and administrators as well as persons with the right "Course editor" can open it.
 
-* Selection of the appropriate learning resources
-* Confinement to a specific taxonomy
-* Do not include questions without subject area
-* further narrowing down to specific contained metadata
+In the "Per taxonomy subject" section, participants practice specifically the questions of one subject. The colored bar shows how the questions are distributed across the [levels](#level). They see which color stands for which level under "Your learning status". The arrow in the "Play" column starts a series on this subject.
 
-In addition, the participants can also practice by subject area, which will be offered according to the pre-selection of the authors.
-
-![Practice selection by subject area with the question status per level](assets/course_element_practice_ueben_fachbereich_v1_de.png){ class="shadow lightbox" title="Practice selection of the given practices" }
+![Status of the questions per level, so that participants see which subject they still need to practice](assets/course_element_practice_by_subject_v1_en.png){ class="shadow lightbox" title="Course element Practice in the course view, Per taxonomy subject section · 2026.12.23" }
 
 
-### Self compiled exercises {: #self_compiled_exercises}
+### Individual practice {: #self_compiled_exercises}
 
-Learners can also compose their own question series from the included question set or use a predefined selection, an individual practice series.
+In the "Individual practice" section, participants choose for themselves which questions they practice with. These series do not count towards the challenge, nor do the series per subject. Only the series from the "Practice series" section count. Three modes are available:
 
-From the second round onwards, the learner can then decide whether to work only on completely new questions or on those that were answered incorrectly. 
+* **New questions**: questions they have never answered before
+* **My errors**: questions they have already answered incorrectly
+* **Own series**: questions they put together into a series themselves
 
+![Modes New questions, My errors and Own series, so that participants work specifically on their gaps](assets/course_element_practice_individual_v1_en.png){ class="shadow lightbox" title="Course element Practice in the course view, Individual practice section · 2026.12.23" }
 
-For individual practice according to their own needs, participants can therefore choose between 3 different modes:
+For "Own series", participants open the list of questions with "Play" and narrow it down with the "Not practiced yet" tab or the "Level" and "Correctly answered" filters. They select the questions they want and click "Make a series and play it".
 
-**New questions**: Practice with questions that the participant has never answered before.
-
-**My mistakes**: Practice with questions that have already been answered incorrectly by the participant.
-
-**Individual series**: Practice with a series of questions you put together yourself
-
-![Individual practice with the modes New questions, My mistakes and Individual series](assets/course_element_individual_practice_v1_de.png){ class="shadow lightbox" title="Individual practice in the course element Practice" }
+![Selected questions of an own series, so that participants practice exactly the questions they have not yet mastered](assets/course_element_practice_own_series_v1_en.png){ class="shadow lightbox" title="Course element Practice in the course view, Own series · 2026.12.23" }
 
 
 ### Feedbacks {: #feedbacks}

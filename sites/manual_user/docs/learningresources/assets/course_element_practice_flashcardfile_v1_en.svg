@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 271 200" width="271" height="200" role="img" aria-label="Flashcard box with three compartments, one for each of the levels 1 to 3">
+  <rect width="271" height="200" fill="#FFFFFF"/>
+  <g fill="none" stroke="#8A8A8A" stroke-width="1" stroke-linejoin="round">
+    <path d="M11 50 73 11 262 95 200 136Z"/>
+    <path d="M11 50V112L200 198V136M200 198 262 157V95"/>
+    <path d="M73 78 135 39M135 106 197 67M73 11V78M135 39V106M197 67V134"/>
+  </g>
+  <g font-family="'Roboto', sans-serif" font-size="15.5" fill="#2D2926">
+    <text x="43" y="54">Level 3</text>
+    <text x="104" y="79.5">Level 2</text>
+    <text x="172" y="113">Level 1</text>
+  </g>
+</svg>

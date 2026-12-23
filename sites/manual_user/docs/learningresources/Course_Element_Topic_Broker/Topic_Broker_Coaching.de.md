@@ -7,9 +7,9 @@ Was Betreuer:innen dort bearbeiten dürfen, legen die Kursbesitzer:innen im Bere
 
 ## Erfassen von Themen {: #topic_broker_coaching_capture_topics}
 
-Die wählbaren Themen können schon durch Kursbesitzer:innen hinzugefügt und beschrieben worden sein, im Kurseditor unter: `Kurs > Administration > Kurseditor > Kursbaustein "Themenbörse" > Tab "Themen"`. Haben Kursbesitzer:innen Ihnen das Recht "Thema bearbeiten" erteilt, erfassen Sie als Betreuer:in ebenfalls Themen. Dazu wählen Sie in der Kursansicht den Kursbaustein und den Tab "Themen". Mit "Thema hinzufügen" erstellen Sie ein Thema. Über den kleinen Pfeil daneben und "Themen importieren" importieren Sie mehrere Themen und ihre Dateien, die Vorlagen dazu laden Sie im Fenster "Themen importieren" herunter (siehe [Themen importieren](Topic_Broker_Setup.de.md#topic_broker_import_topics)).
+Kursbesitzer:innen erfassen die wählbaren Themen im Kurseditor unter: `Kurs > Administration > Kurseditor > Kursbaustein "Themenbörse" > Tab "Themen"`. Mit dem Recht ["Thema bearbeiten"](Topic_Broker_Setup.de.md#topic_broker_edit_topic) erfassen auch Sie als Betreuer:in Themen. Wählen Sie dazu in der Kursansicht den Kursbaustein und den Tab "Themen". Mit "Thema hinzufügen" erstellen Sie ein Thema. Mehrere Themen und ihre Dateien importieren Sie über den kleinen Pfeil daneben mit "Themen importieren", siehe [Themen importieren](Topic_Broker_Setup.de.md#topic_broker_import_topics).
 
-![Ansicht als Betreuer:in, markiert sind der Kursbaustein Themenbörse, der Tab Themen und der Eintrag Themen importieren](../assets/course_element_topic_broker_topics_coach_v2_de.png){ class="shadow lightbox" title="Tab Themen in der Kursansicht" }
+![Themen als Betreuer:in erfassen: Thema hinzufügen legt eines an, der Pfeil daneben öffnet Themen importieren für mehrere](../assets/course_element_topic_broker_topics_coach_v3_de.png){ class="shadow lightbox" title="Tab Themen in der Kursansicht · 2026.12.23" }
 
 
 [Zum Seitenanfang ^](#topic_broker_coaching)
@@ -67,30 +67,30 @@ Nach einer automatischen Zuordnung erhalten alle Teilnehmer:innen, die eine Ausw
 [Zum Seitenanfang ^](#topic_broker_coaching)
 
 
-## Manuelle Einschreibung (Themenzuordnung) {: #topic_broker_assignment_manually}
+## Manuelle Einschreibung starten (Themenzuordnung) {: #topic_broker_assignment_manually}
 
-Haben Kursbesitzer:innen im Feld ["Einschreibung nach Ablauf der Frist auslösen"](Topic_Broker_Setup.de.md#topic_broker_trigger_enrollment) die Option "Manuell" gewählt, starten Kursbesitzer:innen den Zuordnungsalgorithmus selbst. Den Button "Einschreibevorgang starten" im Tab "Teilnehmer:innen" sehen nur Kursbesitzer:innen.
+Steht das Feld ["Einschreibung nach Ablauf der Frist auslösen"](Topic_Broker_Setup.de.md#topic_broker_trigger_enrollment) auf "Manuell", starten Kursbesitzer:innen die Zuordnung nach Ende des Auswahlzeitraums selbst, im Tab "Teilnehmer:innen" mit dem Button "Einschreibevorgang starten". Den Button sehen nur Kursbesitzer:innen. Er erscheint schon während der laufenden Auswahl und lässt sich anklicken, sobald der Auswahlzeitraum beendet ist.
 
-Den Zeitpunkt der Einschreibung bestimmen Sie selbst. Der Button öffnet die Seite "Einschreibevorgang". Während der Zuordnung steht der Kursbaustein weiter im Status "Definitive Einschreibung ausstehend".
+Der Button öffnet die Seite "Einschreibevorgang" mit dem Resultat des ersten Durchlaufs.
 
-![Ansicht als Besitzer:in, markiert sind der Status Definitive Einschreibung ausstehend und der Button Einschreibevorgang starten](../assets/course_element_topic_broker_enrollment_start_v2_de.png){ class="shadow lightbox" title="Tab Teilnehmer:innen in der Kursansicht" }
+![Zuteilung starten: Beim Status Definitive Einschreibung ausstehend lässt sich Einschreibevorgang starten anklicken](../assets/course_element_topic_broker_enrollment_start_v3_de.png){ class="shadow lightbox" title="Tab Teilnehmer:innen in der Kursansicht · 2026.12.23" }
 
-Bei manuellem Anstossen des Zuordnungsalgorithmus sind mehrere Durchläufe möglich. Die Ergebnisse weichen voneinander ab, weil im Algorithmus auch ein Zufallsfaktor enthalten ist. Jeder Durchlauf zeigt bereits das beste von vielen berechneten Resultaten. Mit "Erneut ausführen" berechnen Sie einen weiteren Durchlauf. Die Durchläufe stehen in einem Dropdown, daraus wählen Sie den Durchlauf aus, der für die endgültige Einschreibung gelten soll.
+Sie können die Zuordnung mehrmals berechnen. Die Ergebnisse können voneinander abweichen, weil der Algorithmus einen Zufallsfaktor enthält. Jeder Durchlauf zeigt bereits das beste von vielen berechneten Resultaten. Mit "Erneut ausführen" berechnen Sie einen weiteren Durchlauf. Die Durchläufe stehen in einem Dropdown, je mit der Zahl der Einschreibungen (E) und der Themen (T). "E: 5/6" heisst zum Beispiel: 5 von 6 Einschreibungen. Wählen Sie im Dropdown den Durchlauf, der für die endgültige Einschreibung gelten soll.
 
-![Dropdown mit den Durchläufen 1 und 2 neben dem Button Erneut ausführen, darunter Ergebnisstatistik zu Einschreibungen, Themen und Teilnehmer:innen](../assets/course_element_topic_broker_choose_a_run_v2_de.png){ class="shadow lightbox" title="Seite Einschreibevorgang" }
+![Durchläufe vergleichen: Zahl der Einschreibungen und Themen je Durchlauf, darunter das Resultat im Detail](../assets/course_element_topic_broker_choose_a_run_v3_de.png){ class="shadow lightbox" title="Seite Einschreibevorgang · 2026.12.23" }
 
-Haben Sie sich für einen Durchlauf (ein Zuordnungsergebnis) entschieden, schreibt OpenOlat die Teilnehmer:innen nach dieser Zuordnung ein:
+Mit einem der beiden Buttons am Ende der Seite schreibt OpenOlat die Teilnehmer:innen nach dem gewählten Durchlauf ein:
 
 - "Einschreibungen akzeptieren" informiert die Teilnehmer:innen, die eine Auswahl getroffen haben, anschliessend per E-Mail über ihre Einschreibungen.
-- "Einschreibungen akzeptieren ohne Benachrichtigung" schreibt ein, ohne E-Mail zu versenden.
+- "Einschreibungen akzeptieren ohne Benachrichtigung" schreibt sie ein, die Information der Teilnehmer:innen übernehmen Sie selbst.
 
 In beiden Fällen bestätigen Sie den Schritt nochmals im Dialog "Einschreibungen akzeptieren" mit dem Häkchen "Einschreibungen akzeptieren" und dem Button "Akzeptieren". Danach stehen im persönlichen Kalender der Teilnehmer:innen statt der vorläufigen Einträge mit "BLOCKER:" vor dem Titel die Termine ihrer zugeteilten Themen, siehe [Themen im persönlichen Kalender](Topic_Broker_Participants.de.md#topic_broker_participant_calendar).
 
-![Warnung mit der Zahl der Einschreibungen und dem Hinweis auf die E-Mail an die Teilnehmenden, darunter das Häkchen zur Bestätigung](../assets/course_element_topic_broker_confirm_assignment_v2_de.png){ class="shadow lightbox" title="Dialog Einschreibungen akzeptieren" }
+![Letzte Kontrolle vor dem Einschreiben: Zahl der Einschreibungen, Hinweis auf die E-Mail und Häkchen zur Bestätigung](../assets/course_element_topic_broker_confirm_assignment_v3_de.png){ class="shadow lightbox" title="Dialog Einschreibungen akzeptieren · 2026.12.23" }
 
 !!! tip "Tipp"
 
-    Stehen nach Klick auf "Akzeptieren" noch Personen auf der Warteliste oder ohne Auswahl, können Sie diese manuell zuordnen (siehe [Korrektur der Einschreibung](#topic_broker_adjustment)).<br>
+    Stehen nach Klick auf "Akzeptieren" noch Personen auf der Warteliste eines gewünschten Themas oder ohne Auswahl, können Sie diese manuell zuordnen (siehe [Korrektur der Einschreibung](#topic_broker_adjustment)).<br>
     Das ist z.B. nötig für eine Person, die bis zum Ende des Auswahlzeitraums ohne gewähltes Thema geblieben ist, denn der Algorithmus ordnet nur Personen mit einer Auswahl zu.
 
 
@@ -101,7 +101,7 @@ In beiden Fällen bestätigen Sie den Schritt nochmals im Dialog "Einschreibunge
 
 OpenOlat vergibt die Themen nach einer Optimierungsstrategie. Je nach Strategie erhalten möglichst viele Personen einen Platz, möglichst viele ihre erste Priorität oder möglichst viele Themen genug Teilnehmende. Beim manuellen Einschreibevorgang wählen Kursbesitzer:innen die Strategie selbst. Verwenden Sie dazu auf der Seite "Einschreibevorgang" den Link "Strategie anpassen" am rechten Rand bei den Angaben zur Optimierungsstrategie.
 
-![Markierter Link Strategie anpassen bei der Optimierungsstrategie Maximale Anzahl Einschreibungen](../assets/course_element_topic_broker_strategy1_v1_de.png){ class="shadow lightbox" title="Seite Einschreibevorgang" }
+![Aktuelle Optimierungsstrategie mit ihrer Gewichtung prüfen und über den Link Strategie anpassen ändern](../assets/course_element_topic_broker_strategy1_v2_de.png){ class="shadow lightbox" title="Seite Einschreibevorgang · 2026.12.23" }
 
 Es stehen dann folgende Strategien zur Auswahl:
 
@@ -112,9 +112,9 @@ Es stehen dann folgende Strategien zur Auswahl:
 
 Mit "Übernehmen und ausführen" berechnet OpenOlat einen neuen Durchlauf mit der gewählten Strategie.
 
-![Optionen Maximale Anzahl Einschreibungen, Maximale Prioritätsberücksichtigung, Maximale Themenanzahl und Individuell mit dem Button Übernehmen und ausführen](../assets/course_element_topic_broker_strategy2_v1_de.png){ class="shadow lightbox" title="Dialog Strategie anpassen" }
+![Ziel der Zuteilung wählen: viele Einschreibungen, erfüllte Prioritäten, viele Themen oder eine eigene Gewichtung](../assets/course_element_topic_broker_strategy2_v2_de.png){ class="shadow lightbox" title="Dialog Strategie anpassen · 2026.12.23" }
 
-![Strategie Individuell mit Gewichtungsreglern für Einschreibungen, Prioritäten und Themen sowie Feineinstellungen der Prioritätsfunktion](../assets/course_element_topic_broker_strategy3_v1_de.png){ class="shadow lightbox" title="Dialog Strategie anpassen, Strategie Individuell" }
+![Eigene Gewichtung mit Reglern für Einschreibungen, Prioritäten und Themen festlegen, Prioritäten fein einstellen](../assets/course_element_topic_broker_strategy3_v2_de.png){ class="shadow lightbox" title="Dialog Strategie anpassen, Strategie Individuell · 2026.12.23" }
 
 [Zum Seitenanfang ^](#topic_broker_coaching)
 
@@ -124,20 +124,26 @@ Mit "Übernehmen und ausführen" berechnet OpenOlat einen neuen Durchlauf mit de
 
 Mit dem Feld "Boost" können Kursbesitzer:innen und Betreuer:innen mit dem Recht "Teilnehmer:innen bearbeiten" pro Einzelperson eine Gewichtung ergänzen und so korrigierend eingreifen. Den Boost wählen Sie im Tab "Teilnehmer:innen" in der Detailansicht einer Person, die Sie mit dem Plus vor dem Namen öffnen. Das Feld lässt sich ändern, bis der Einschreibevorgang gestartet ist. Der Einschreibealgorithmus behandelt die Teilnehmer:innen mit einem Boost bevorzugt.
 
-![Geöffnete Detailansicht einer Person mit Dropdown Boost: Ohne, 1-facher Bonus, 2-facher Bonus](../assets/course_element_topic_broker_boost_v2_de.png){ class="shadow lightbox" title="Tab Teilnehmer:innen in der Kursansicht" }
+![Eine Person bei der Zuteilung bevorzugen: In ihrer geöffneten Detailansicht steht das Feld Boost auf 1-facher Bonus](../assets/course_element_topic_broker_boost_v3_de.png){ class="shadow lightbox" title="Tab Teilnehmer:innen in der Kursansicht · 2026.12.23" }
 
 [Zum Seitenanfang ^](#topic_broker_coaching)
 
 
-## Korrektur der Einschreibung (Themenzuordnung) durch Betreuer:innen {: #topic_broker_adjustment}
+## Korrektur der Einschreibung (Themenzuordnung) {: #topic_broker_adjustment}
 
-Bleibt eine Person ohne Thema oder passt eine Zuordnung nicht, korrigieren Kursbesitzer:innen und Betreuer:innen mit dem Recht ["Teilnehmer:innen bearbeiten"](Topic_Broker_Setup.de.md#topic_broker_edit_participants) die Auswahl dieser Person, zum Beispiel in der Phase "Definitive Einschreibung ausstehend".
+Bleibt eine Person ohne Thema oder passt eine Zuordnung nicht, korrigieren Kursbesitzer:innen und Betreuer:innen mit dem Recht ["Teilnehmer:innen bearbeiten"](Topic_Broker_Setup.de.md#topic_broker_edit_participants) die Auswahl dieser Person. Das geht in der Phase "Definitive Einschreibung ausstehend" und auch nach Abschluss der Einschreibung.
 
 Wählen Sie dazu den Kursbaustein und klicken Sie im Tab "Teilnehmer:innen" auf das Plussymbol vor einem Namen in der Liste. Es öffnet sich die Detailansicht mit der Wahl und den Prioritäten dieser Person.
 
-Über die drei Punkte am Ende der Zeile eines Themas schreiben Sie die Person mit "Einschreiben" in dieses Thema ein, ziehen eine Einschreibung mit "Einschreibung zurückziehen" zurück oder entfernen das Thema mit "Auswahl zurücksetzen" aus ihrer Auswahl. Jede dieser Änderungen führt OpenOlat sofort im persönlichen Kalender der Person nach, auch vor Abschluss der Einschreibung (siehe [Themen im persönlichen Kalender](Topic_Broker_Participants.de.md#topic_broker_participant_calendar)).
+Hat die Person noch kein passendes Thema gewählt, fügen Sie es ihr mit "Thema auswählen" hinzu. Über die drei Punkte am Ende der Zeile eines Themas ändern Sie die Zuordnung:
 
-![Detailansicht einer Person mit geöffnetem Drei-Punkte-Menü eines Themas und den Optionen Einschreiben und Entfernen](../assets/course_element_topic_broker_enrollment_manually_v2_de.png){ class="shadow lightbox" title="Tab Teilnehmer:innen in der Kursansicht" }
+- "Einschreiben" schreibt die Person in dieses Thema ein.
+- "Einschreibung zurückziehen" hebt ihre Einschreibung auf. Das Thema bleibt in ihrer Auswahl.
+- "Auswahl zurücksetzen" entfernt das Thema aus ihrer Auswahl und hebt eine bestehende Einschreibung auf.
+
+Jede dieser Änderungen führt OpenOlat sofort im persönlichen Kalender der Person nach, auch vor Abschluss der Einschreibung (siehe [Themen im persönlichen Kalender](Topic_Broker_Participants.de.md#topic_broker_participant_calendar)).
+
+![Zuordnung einer Person korrigieren: Ein Thema auf der Warteliste bietet Einschreiben und Auswahl zurücksetzen](../assets/course_element_topic_broker_enrollment_manually_v3_de.png){ class="shadow lightbox" title="Tab Teilnehmer:innen in der Kursansicht · 2026.12.23" }
 
 
 [Zum Seitenanfang ^](#topic_broker_coaching)
@@ -149,23 +155,23 @@ Um die Wünsche und Prioritäten aller Personen auszuwerten, laden Sie im Tab "T
 
 Den Button sehen Kursbesitzer:innen im Kurseditor und in der Kursansicht, Betreuer:innen in der Kursansicht.
 
-![Ansicht als Betreuer:in mit markiertem Kursbaustein Themenbörse, Tab Themen und Button Daten exportieren](../assets/course_element_topic_broker_topic_export_coach_v2_de.png){ class="shadow lightbox" title="Tab Themen in der Kursansicht" }
+![Wünsche und Prioritäten als Betreuer:in mit dem Button Daten exportieren herunterladen](../assets/course_element_topic_broker_topic_export_coach_v3_de.png){ class="shadow lightbox" title="Tab Themen in der Kursansicht · 2026.12.23" }
 
 
 [Zum Seitenanfang ^](#topic_broker_coaching)
 
 
-## Korrektur abgeschlossener Einschreibungen durch Betreuer:innen {: #topic_broker_adjust_enrollment}
+## Korrektur abgeschlossener Einschreibungen {: #topic_broker_adjust_enrollment}
 
 Auch in der Phase "Einschreibung abgeschlossen" korrigieren Kursbesitzer:innen und Betreuer:innen mit dem Recht "Teilnehmer:innen bearbeiten" noch Einschreibungen.
 
-Wählen Sie dazu den Tab "Themen" und öffnen Sie durch Klick auf das "+" in der ersten Spalte ein Thema. Klicken Sie dann auf "Einschreibungen bearbeiten".
+Wählen Sie dazu in der Kursansicht den Kursbaustein und den Tab "Themen". Öffnen Sie ein Thema mit Klick auf das "+" vor seinem Kennzeichen und klicken Sie auf "Einschreibungen bearbeiten".
 
-![Geöffnetes Thema im Status Einschreibung abgeschlossen mit markiertem Button Einschreibungen bearbeiten](../assets/course_element_topic_broker_modify_enrollment1_v2_de.png){ class="shadow lightbox" title="Tab Themen in der Kursansicht" }
+![Abgeschlossene Einschreibungen korrigieren: Im geöffneten Thema öffnet Einschreibungen bearbeiten den Dialog](../assets/course_element_topic_broker_modify_enrollment1_v3_de.png){ class="shadow lightbox" title="Tab Themen in der Kursansicht · 2026.12.23" }
 
-Jede Einschreibung lässt sich wieder aufheben, auch eine automatisch erstellte. Klicken Sie dazu im Dialog "Einschreibungen bearbeiten" auf "Austragen" in der Zeile der betreffenden Person. OpenOlat entfernt dann die Einträge dieses Themas aus dem persönlichen Kalender der Person.
+Im Dialog "Einschreibungen bearbeiten" heben Sie eine Einschreibung mit "Austragen" in der Zeile der betreffenden Person auf, auch eine automatisch erstellte. OpenOlat entfernt dann die Einträge dieses Themas aus dem persönlichen Kalender der Person. Unter "Warteliste" schreiben Sie eine Person mit "Einschreiben" in das Thema ein.
 
-![Liste der eingeschriebenen Personen mit dem Link Austragen je Zeile, darunter die leere Warteliste](../assets/course_element_topic_broker_modify_enrollment2_v1_de.png){ class="shadow lightbox" title="Dialog Einschreibungen bearbeiten" }
+![Einschreibung einer Person mit Austragen aufheben, eine Person von der Warteliste mit Einschreiben aufnehmen](../assets/course_element_topic_broker_modify_enrollment2_v2_de.png){ class="shadow lightbox" title="Dialog Einschreibungen bearbeiten · 2026.12.23" }
 
 
 [Zum Seitenanfang ^](#topic_broker_coaching)
@@ -176,7 +182,7 @@ Jede Einschreibung lässt sich wieder aufheben, auch eine automatisch erstellte.
 
 Fragt eine Person, warum sie in einem Thema steht oder wer eine Einstellung geändert hat, finden Kursbesitzer:innen und Betreuer:innen die Antwort im Tab "Aktivitätslog". Er zeigt, wann und von wem Konfiguration, Themen, Auswahlen und Einschreibungen geändert wurden, mit dem Original- und dem neuen Wert. Das Aktivitätslog einer einzelnen Person oder eines einzelnen Themas öffnen Sie auch über die drei Punkte am Ende der Zeile im Tab "Teilnehmer:innen" oder "Themen".
 
-![Log-Einträge mit Datum, Kontext, Objekt, Aktivität, Original- und neuem Wert sowie der Person, die geändert hat](../assets/course_element_topic_broker_activitylog_v1_de.png){ class="shadow lightbox" title="Tab Aktivitätslog in der Kursansicht" }
+![Nachvollziehen, wer wann was geändert hat, mit Originalwert und neuem Wert je Eintrag](../assets/course_element_topic_broker_activitylog_v2_de.png){ class="shadow lightbox" title="Tab Aktivitätslog in der Kursansicht · 2026.12.23" }
 
 
 [Zum Seitenanfang ^](#topic_broker_coaching)

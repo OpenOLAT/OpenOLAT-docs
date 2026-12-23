@@ -92,7 +92,7 @@ Mit dem Schalter "Erweiterte Konfiguration anzeigen" am rechten Rand vergeben Si
 
 Brauchen die Teilnehmer:innen für ihre Wahl weitere Angaben zu jedem Thema, etwa ECTS-Punkte oder ein Merkblatt, erstellen Sie dafür im Tab "Benutzerdefinierte Felder" Zusatzfelder. Jedes Zusatzfeld erscheint in jedem Thema. Über die drei Punkte am Ende einer Zeile bearbeiten oder löschen Sie ein Feld jederzeit.
 
-![Liste mit dem benutzerdefinierten Feld ECTS-Punkte, markiert sind der Button Benutzerdefiniertes Feld hinzufügen und das Drei-Punkte-Menü der Zeile](../assets/course_element_topic_broker_custom_fields_v1_de.png){ class="shadow lightbox" title="Tab Benutzerdefinierte Felder im Kurseditor" }
+![Zusatzfelder im Überblick: Eingabetyp und Anzeige in Tabelle je Feld, über die drei Punkte bearbeiten oder löschen](../assets/course_element_topic_broker_custom_fields_v2_de.png){ class="shadow lightbox" title="Tab Benutzerdefinierte Felder im Kurseditor · 2026.12.23" }
 
 Mit "Benutzerdefiniertes Feld hinzufügen" öffnet sich ein Dialog mit diesen Feldern:
 
@@ -117,17 +117,22 @@ Ist der Schalter eingeschaltet, erscheint dieses Feld standardmässig als Spalte
 
 ## Tab "Themen" (Erfassen von Themen) {: #topic_broker_setup_tab_topic}
 
-Die wählbaren Themen fügen Kursbesitzer:innen im Kurseditor im Tab "Themen" hinzu und beschreiben sie dort mit "Thema hinzufügen". Dasselbe ist auch in der Kursansicht möglich, wenn Sie den Kursbaustein wählen, mit dem Recht ["Thema bearbeiten"](#topic_broker_edit_topic) auch durch Betreuer:innen.
+Die wählbaren Themen fügen Kursbesitzer:innen im Kurseditor im Tab "Themen" hinzu und beschreiben sie dort mit "Thema hinzufügen". In der Kursansicht erfassen Sie Themen ebenfalls im Tab "Themen" des Kursbausteins. Dort fügen auch Betreuer:innen mit dem Recht ["Thema bearbeiten"](#topic_broker_edit_topic) Themen hinzu.
 
-Die Liste der Themen zeigt je Thema unter anderem "Kennzeichen", "Titel", "Min." und "Max.". Wann ein Thema stattfindet, zeigen die Spalten "Beginn/Erster Termin", "Ende/Letzter Termin", "Durchführung" mit "Jederzeit", "Zeitraum" oder "Einzeltermine" und "Anzahl Termine". Mit Klick auf das "+" vor einem Thema öffnen Sie seine Detailansicht. Bei einem Thema "Mit Einzelterminen" nennt die Zeile "Durchführung" die Anzahl Einzeltermine mit dem ersten und dem letzten Termin, darunter steht die Tabelle "Termine" mit "Datum", "Zeit" und, falls erfasst, "Ort" und "Beschreibung". Bei einem Thema "Mit Zeitraum" mit [Terminen innerhalb des Datumsbereichs](#topic_broker_execution_type) nennt die Zeile "Durchführungszeitraum" zusätzlich die Anzahl Termine.
+Die Liste der Themen zeigt je Thema unter anderem "Kennzeichen", "Titel", "Min." und "Max.". Wann ein Thema stattfindet, zeigen die Spalten "Beginn/Erster Termin", "Ende/Letzter Termin", "Durchführung" mit "Jederzeit", "Zeitraum" oder "Einzeltermine" und "Anzahl Termine" (Kalender-Symbol im Spaltenkopf).
+
+Mit Klick auf das "+" vor einem Thema öffnen Sie seine Detailansicht. Wann es stattfindet, steht dort je nach [Typ der Durchführung](#topic_broker_execution_type):
+
+- **Mit Einzelterminen**: in der Zeile "Durchführung" die Anzahl Einzeltermine mit dem ersten und dem letzten Termin, darunter in der Tabelle "Termine" jeder Termin mit "Datum", "Zeit" und, falls erfasst, "Ort" und "Beschreibung".
+- **Mit Zeitraum**: in der Zeile "Durchführungszeitraum", bei "Termine innerhalb des Datumsbereichs" zusätzlich mit der Anzahl Termine.
 
 Zeitraum und Termine eines Themas trägt OpenOlat in den persönlichen Kalender der Teilnehmer:innen ein, die das Thema priorisiert haben oder dafür eingeschrieben sind. Ändern Sie Titel, Durchführung oder Termine eines Themas oder löschen Sie es, führt OpenOlat diese Einträge nach, siehe [Themen im persönlichen Kalender](Topic_Broker_Participants.de.md#topic_broker_participant_calendar).
 
-![Themenliste mit den Spalten Kennzeichen, Titel, Min., Max., Erstellt von und ECTS-Punkte, markiert ist der Button Thema hinzufügen mit dem Eintrag Themen importieren](../assets/course_element_topic_broker_topics_v1_de.png){ class="shadow lightbox" title="Tab Themen im Kurseditor" }
+![Auf einen Blick sehen, wann jedes Thema stattfindet und wie viele Plätze es hat; Thema hinzufügen legt weitere an](../assets/course_element_topic_broker_topics_v2_de.png){ class="shadow lightbox" title="Tab Themen im Kurseditor · 2026.12.23" }
 
 Der Dialog "Thema hinzufügen" führt die Felder in dieser Reihenfolge:
 
-- **Standard-Felder**: "Titel", "Kennzeichen", "Teaser-Bild", der Schalter "Mit Teaser-Video" mit dem Feld "Teaser-Video", "Beschreibung" und "Anzahl Teilnehmer:innen" mit "Min." und "Max.". Hochladen lassen sich ein Teaser-Bild bis 2 MB und ein Teaser-Video bis 100 MB.
+- **Standard-Felder**: "Titel", "Kennzeichen" (eindeutige Kurzbezeichnung, etwa "SEM01"), "Teaser-Bild", der Schalter "Mit Teaser-Video" mit dem Feld "Teaser-Video", "Beschreibung" und "Anzahl Teilnehmer:innen" mit "Min." und "Max.". Hochladen lassen sich ein Teaser-Bild bis 2 MB und ein Teaser-Video bis 100 MB.
 - **Durchführung**: wann das Thema stattfindet, mit Zeitraum oder Einzelterminen, siehe [Durchführung eines Themas](#topic_broker_execution).
 - **Einschränkungen**: Mit der "Gruppeneinschränkung" sehen nur die Mitglieder der gewählten Gruppen das Thema.
 - **Benutzerdefinierte Felder**: die Zusatzfelder aus dem gleichnamigen Tab, je Dateifeld eine Datei bis 10 MB.
@@ -208,35 +213,41 @@ OpenOlat erstellt die ZIP-Datei "topicbroker.zip". Sie enthält:
 - den Ordner "topic files" mit Teaser-Bild, Teaser-Video und den Dateien der benutzerdefinierten Felder je Thema,
 - den Ordner "topic enrollments" mit einer Excel-Datei je Thema.
 
-![Ansicht als Besitzer:in, markiert sind der Tab Themen und der Button Daten exportieren](../assets/course_element_topic_broker_topic_export1_v1_de.png){ class="shadow lightbox" title="Tab Themen in der Kursansicht" }
+![Themen, Wünsche und Einschreibungen mit dem Button Daten exportieren als Datei sichern](../assets/course_element_topic_broker_topic_export1_v2_de.png){ class="shadow lightbox" title="Tab Themen in der Kursansicht · 2026.12.23" }
 
 ## Themen importieren {: #topic_broker_import_topics}
 
-Mit dem Import legen Sie mehrere Themen gleichzeitig an oder übernehmen Themen aus einem anderen Kursbaustein "Themenbörse". Gibt es im Kursbaustein schon ein Thema mit demselben Kennzeichen, aktualisiert OpenOlat dieses Thema mit den importierten Angaben.
+Mit dem Import legen Sie mehrere Themen gleichzeitig an oder übernehmen Themen aus einem anderen Kursbaustein "Themenbörse".
 
-Klicken Sie im Tab "Themen" auf den kleinen Pfeil neben dem Button "Thema hinzufügen" und wählen Sie "Themen importieren". Der Eintrag steht im Kurseditor und in der Kursansicht zur Verfügung, solange die Einschreibung nicht abgeschlossen ist. In der Kursansicht sehen ihn Kursbesitzer:innen und Betreuer:innen mit dem Recht "Thema bearbeiten".
+Klicken Sie im Tab "Themen" auf den kleinen Pfeil neben dem Button "Thema hinzufügen" und wählen Sie "Themen importieren". Der Eintrag steht im Kurseditor und in der Kursansicht bis zum Abschluss der Einschreibung zur Verfügung. In der Kursansicht sehen ihn Kursbesitzer:innen und Betreuer:innen mit dem Recht "Thema bearbeiten".
 
-![Button Thema hinzufügen mit aufgeklapptem Eintrag Themen importieren](../assets/course_element_topic_broker_topics_v1_de.png){ class="shadow lightbox" title="Tab Themen im Kurseditor" }
+![Der Eintrag Themen importieren öffnet sich über den kleinen Pfeil neben dem Button Thema hinzufügen](../assets/course_element_topic_broker_topics_import_entry_v1_de.png){ class="shadow lightbox" title="Tab Themen im Kurseditor · 2026.12.23" }
 
-Es öffnet sich das Fenster "Themen importieren" mit den Schritten "Themen" und "Übersicht". Im Schritt "Themen" füllen Sie den Bereich "Themen", den Bereich "Dateien" oder beide aus. Im Schritt "Übersicht" sehen Sie die erkannten Themen mit allfälligen Meldungen, bevor Sie mit "Fertigstellen" importieren.
+Es öffnet sich das Fenster "Themen importieren" mit den Schritten "Themen" und "Übersicht". Im Schritt "Themen" füllen Sie den Bereich "Themen", den Bereich "Dateien" oder beide aus. Mit "Weiter" gelangen Sie zum Schritt "Übersicht". Dort sehen Sie die erkannten Themen mit allfälligen Meldungen, bevor Sie mit "Fertigstellen" importieren.
 
-![Bereich Themen mit der Spaltenliste, dem Link topic_import_template.xlsx und dem Textfeld Themen, darunter Bereich Dateien mit dem Link files_import_template.zip und dem Upload-Feld](../assets/course_element_topic_broker_topic_import1_v1_de.png){ class="shadow lightbox" title="Schritt Themen im Fenster Themen importieren" }
+![Reihenfolge der Spalten für den Import ablesen, Vorlagen herunterladen, Themen einfügen und Dateien hochladen](../assets/course_element_topic_broker_topic_import1_v2_de.png){ class="shadow lightbox" title="Schritt Themen im Fenster Themen importieren · 2026.12.23" }
 
 **Bereich "Themen"**<br>
-Hier fügen Sie die Themen als Zeilen einer Excel-Tabelle ein. Kopieren Sie in Excel die Zeilen mit den Themen, ohne die Kopfzeile, und fügen Sie sie in das Textfeld "Themen" ein. Die Spalten müssen genau in dieser Reihenfolge stehen, die Spalten mit Stern (*) sind Pflicht:
+Hier fügen Sie die Themen als Zeilen einer Excel-Tabelle ein. Kopieren Sie in Excel die Zeilen unterhalb der Kopfzeile und fügen Sie sie in das Textfeld "Themen" ein. Die Spalten müssen genau in dieser Reihenfolge stehen, die Spalten mit Stern (*) sind Pflicht:
 
-Kennzeichen *, Titel *, Beschreibung, Min. *, Max. *, Beginn, Ende, Gruppeneinschränkung, danach je eine Spalte für jedes benutzerdefinierte Feld vom Eingabetyp "Text", in der Reihenfolge der Felder im Tab "Benutzerdefinierte Felder".
+Kennzeichen *, Titel *, Beschreibung, Min. *, Max. *, Beginn, Ende, Gruppeneinschränkung, danach je eine Spalte für jedes benutzerdefinierte Feld vom Eingabetyp "Text", in der Reihenfolge der Felder im Tab "Benutzerdefinierte Felder". Im Bild oben ist das die Spalte "ECTS-Punkte".
 
-Jedes Kennzeichen darf im Import nur einmal vorkommen. Es darf keine Zeichen enthalten, die in einem Ordnernamen nicht erlaubt sind, denn OpenOlat verwendet es als Ordnername für die Dateien des Themas. Ein Kennzeichen, das sich von einem bestehenden nur in der Gross- und Kleinschreibung unterscheidet, lehnt OpenOlat ab. "Beginn" und "Ende" tragen Sie als Datum ein, zum Beispiel 15.03.2027. Enthält der Import alle bestehenden Themen, übernimmt OpenOlat die Reihenfolge der Zeilen als Reihenfolge der Themen.
+Gibt es im Kursbaustein schon ein Thema mit demselben Kennzeichen, aktualisiert OpenOlat dieses Thema mit den importierten Angaben. Übernehmen Sie dafür die Gross- und Kleinschreibung des bestehenden Kennzeichens genau. Jedes Kennzeichen darf im Import nur einmal vorkommen. Verwenden Sie Buchstaben und Ziffern, etwa "SEM01", denn das Kennzeichen dient auch als Ordnername für die Dateien des Themas. "Beginn" und "Ende" tragen Sie als Datum ein, zum Beispiel 15.03.2027. In die Spalte "Gruppeneinschränkung" gehören die Nummern von Gruppen dieses Kurses, mehrere mit Komma getrennt. Die Nummer einer Gruppe steht in deren Administration im Tab "Beschreibung" unter "Details" im Feld "Id". Enthält der Import alle bestehenden Themen, übernimmt OpenOlat die Reihenfolge der Zeilen als Reihenfolge der Themen.
 
-Mit "Beginn" und "Ende" übernimmt der Import den Zeitraum eines Themas. Ein neues Thema aus dem Import hat den Typ "Mit Zeitraum", ohne "Beginn" und "Ende" mit der Option "Jederzeit". Typ und Termine eines Themas erfassen Sie ausschliesslich im Dialog des Themas, siehe [Durchführung eines Themas](#topic_broker_execution). Hat ein bestehendes Thema Einzeltermine, behält es seine Termine, und OpenOlat meldet im Schritt "Übersicht": "Beginn und Ende werden nicht übernommen, weil das Thema Einzeltermine hat."
+Mit "Beginn" und "Ende" übernimmt der Import den Zeitraum eines Themas. Ein neues Thema aus dem Import hat den Typ "Mit Zeitraum". Bleiben "Beginn" und "Ende" leer, gilt die Option "Jederzeit". Typ und Termine eines Themas erfassen Sie ausschliesslich im Dialog des Themas, siehe [Durchführung eines Themas](#topic_broker_execution). Ein bestehendes Thema mit Einzelterminen behält seine Termine. Der Schritt "Übersicht" weist darauf hin: "Beginn und Ende werden nicht übernommen, weil das Thema Einzeltermine hat."
 
 Neben der Beschriftung "Vorlage" laden Sie mit dem Link "topic_import_template.xlsx" eine Excel-Tabelle herunter, die nur diese Kopfzeile enthält. OpenOlat erstellt die Vorlage beim Herunterladen für diesen Kursbaustein, sie enthält deshalb auch die Spalten Ihrer benutzerdefinierten Textfelder. Tragen Sie die Themen unter der Kopfzeile ein und kopieren Sie die Zeilen in das Textfeld.
 
-Themen aus einem anderen Kurs übernehmen Sie über dessen Export: Entpacken Sie die ZIP-Datei "topicbroker.zip" und kopieren Sie die Zeilen aus dem Tabellenblatt "Themen" der Datei "topicbroker.xlsx". Die Spalten stehen dort in derselben Reihenfolge. Die Werte der benutzerdefinierten Textfelder kommen richtig an, wenn beide Kursbausteine dieselben Textfelder in derselben Reihenfolge haben.
+Themen aus einem anderen Kurs übernehmen Sie über dessen [Export](#topic_broker_export_topics): Laden Sie dort mit "Daten exportieren" die ZIP-Datei "topicbroker.zip" herunter, entpacken Sie sie und kopieren Sie die Zeilen aus dem Tabellenblatt "Themen" der Datei "topicbroker.xlsx". Die Spalten stehen dort in derselben Reihenfolge. Die Werte der benutzerdefinierten Textfelder kommen richtig an, wenn beide Kursbausteine dieselben Textfelder in derselben Reihenfolge haben.
 
 **Bereich "Dateien"**<br>
-Hier fügen Sie den Themen Teaser-Bild, Teaser-Video und die Dateien der benutzerdefinierten Felder vom Eingabetyp "Datei" hinzu. Neben der Beschriftung "Vorlage" laden Sie mit dem Link "files_import_template.zip" die passende Ordnerstruktur herunter. OpenOlat erstellt sie beim Herunterladen für diesen Kursbaustein: Für jedes bestehende Thema gibt es einen Ordner mit dem Kennzeichen als Namen, darin die leeren Ordner "teaserimage", "teaservideo" und je einen Ordner für jedes benutzerdefinierte Feld vom Eingabetyp "Datei". Für ein neues Thema, das Sie im selben Import im Bereich "Themen" einfügen, legen Sie einen Ordner mit dessen Kennzeichen in derselben Struktur an.
+Hier fügen Sie den Themen Teaser-Bild, Teaser-Video und die Dateien der benutzerdefinierten Felder vom Eingabetyp "Datei" hinzu. Neben der Beschriftung "Vorlage" laden Sie mit dem Link "files_import_template.zip" die passende Ordnerstruktur herunter. Sie enthält für jedes bestehende Thema einen Ordner mit dem Kennzeichen als Namen. Darin liegen diese leeren Ordner:
+
+- "teaserimage" für das Teaser-Bild,
+- "teaservideo" für das Teaser-Video,
+- je ein Ordner für jedes benutzerdefinierte Feld vom Eingabetyp "Datei".
+
+Für ein neues Thema, das Sie im selben Import im Bereich "Themen" einfügen, legen Sie einen Ordner mit dessen Kennzeichen in derselben Struktur an.
 
 Legen Sie in jeden Ordner höchstens eine Datei, packen Sie die Ordner wieder als ZIP-Datei und laden Sie diese im Feld "Datei (.zip)" hoch. Statt der Vorlage können Sie auch die ganze ZIP-Datei aus "Daten exportieren" hochladen: OpenOlat übernimmt die Dateien aus deren Ordner "topic files". Dateien ordnet OpenOlat nur Themen zu, die es im Kursbaustein schon gibt oder die Sie im selben Import im Bereich "Themen" einfügen. [:octicons-tag-16:{ title="ab Release 20.1 (OO-7898)" }](https://track.frentix.com/issue/OO-7898)
 
