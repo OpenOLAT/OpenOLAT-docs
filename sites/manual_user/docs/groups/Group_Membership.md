@@ -43,7 +43,7 @@ Users find groups with offers in the "Published groups" tab. With a click on "Jo
 ![Highlighted "Join" button for a bookable group with access code in the list of published groups](assets/group_membership_offer_v1_de.png){ class="shadow lightbox" title="Published groups tab in the Groups area" }
 
 
-**Overbooking** {: #overbooking}
+### Overbooking {: #overbooking}
 
 If the group size has been limited, participants who want to join a group in which all places are already taken can be placed on a waiting list. (See [Create groups](Create_Groups.md#foreseen-number-of-participants)).
 

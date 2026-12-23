@@ -43,7 +43,7 @@ Gruppen mit Angeboten finden Benutzer:innen im Tab "Veröffentlichte Gruppen". M
 ![Markierter Button "Beitreten" bei einer buchbaren Gruppe mit Zugangscode in der Liste der veröffentlichten Gruppen](assets/group_membership_offer_v1_de.png){ class="shadow lightbox" title="Tab Veröffentlichte Gruppen im Bereich Gruppen" }
 
 
-**Überbuchung** {: #overbooking}
+### Überbuchung {: #overbooking}
 
 Wird die Gruppengrösse begrenzt, können Teilnehmer:innen, die sich in eine Gruppe eintragen wollen, in der schon alle Plätze besetzt sind, auf eine Warteliste genommen werden. (Siehe [Gruppen erstellen](Create_Groups.de.md#vorgesehene-anzahl-teilnehmende)).
 
