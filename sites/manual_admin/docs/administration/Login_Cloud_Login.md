@@ -60,7 +60,7 @@ For this, you need at least the role "Application Developer" at Microsoft. In th
 
 After the login, Microsoft only sends the person back to an address that is entered in the app as a redirect URI and matches exactly. Otherwise, the login stops with the error AADSTS50011 ([Microsoft: Error AADSTS50011](https://learn.microsoft.com/en-us/troubleshoot/entra/entra-id/app-integration/error-code-aadsts50011-redirect-uri-mismatch)). According to [Microsoft](https://learn.microsoft.com/en-us/entra/identity-platform/how-to-add-redirect-uri), you enter the address under:<br>
 `App registrations > "Your app" > Authentication > Add Redirect URI > Web`<br>
-As the redirect URI, enter the "Redirect URI" that OpenOlat shows on the Cloud login page in the section "Login via OAuth, cloud services and social providers", and finish at Microsoft with "Configure".
+As the redirect URI, enter the "Redirect URI" that OpenOlat shows on the Cloud login page in the section "Login via OAuth, cloud services and social providers", and finish at Microsoft with "Configure". OpenOlat derives the redirect URI from the address of the installation. Every installation therefore shows its own. If you run a test and a production instance with the same app, enter both addresses.
 
 #### Create the client secret at Microsoft {: #azure_client_secret}
 
@@ -73,7 +73,7 @@ You enter a description and an expiration and click "Add". Microsoft then shows 
 The tenant is the Microsoft 365 environment of your organisation. In the field "Directory (tenant) ID", enter its identifier so that only people of your organisation can log in. If the field stays empty, the login is open to all people with a Microsoft 365 account. Whether OpenOlat creates a new account for such a person is decided by "Allow registration", see [First login and new accounts](#first_login). Microsoft calls this identifier "Tenant ID" and, according to [Microsoft](https://learn.microsoft.com/en-us/entra/fundamentals/how-to-find-tenant), shows it in the Microsoft Entra admin center under:<br>
 `Entra ID > Overview > Properties`<br>
 For this, you need at least the role "Global Reader" at Microsoft.<br>
-If the module "Microsoft Teams" and its function "Meeting recording" are switched on, the login via "Microsoft Azure AD" requests an additional permission from Microsoft, and this requires the consent of the administration of your tenant at Microsoft. Without it, the login fails for people without administrator rights in the tenant, see [Microsoft Teams module: Feature "Meeting recording"](Teams_module.md#recording_enabled). [:octicons-tag-16:{ title="from Release 21.1.1 (OO-9888)" }](https://track.frentix.com/issue/OO-9888)
+If the module "Microsoft Teams" and its function "Meeting recording" are switched on, the login via "Microsoft Azure AD" requests an additional permission from Microsoft, and this requires the consent of the administration of your tenant at Microsoft. Without it, the login fails for people without administrator rights in the tenant, see [Microsoft Teams module: Set up permission and consent at Microsoft](Teams_module.md#recording_permission). [:octicons-tag-16:{ title="from Release 21.1.1 (OO-9888)" }](https://track.frentix.com/issue/OO-9888)
 
 ### Switch edu-ID [:octicons-tag-16:{ title="from Release 16.2.6 (OO-6252)" }](https://track.frentix.com/issue/OO-6252) {: #switch_eduid}
 
