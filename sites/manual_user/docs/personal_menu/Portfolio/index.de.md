@@ -36,6 +36,7 @@ Ein zentrales Element des OpenOlat Portfolios ist das Bewertungsportfolio. Dazu 
 
 Die Vorlage erstellen Autor:innen im Autorenbereich als Lernressource "Portfolio 2.0 Vorlage". Diese Seiten beschreiben die Sicht der Autor:innen:
 
+* [Portfolio 2.0 Vorlage](../../learningresources/Portfolio_template/index.de.md)
 * [Portfoliovorlage: Erstellung](../../learningresources/Portfolio_template_Creation.de.md)
 * [Kursbaustein "Portfolioaufgabe"](../../learningresources/Course_Element_Portfolio_Task.de.md)
 * [Prozess eines Bewertungsportfolios](../../portfolio/Process_of_an_assessment_portfolio.de.md)

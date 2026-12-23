@@ -87,6 +87,7 @@ Liegt Ihnen ein Test als Datei im Format IMS QTI 2.1 aus einem anderen LMS vor, 
 [Test: Administration >](../Test_administration/index.de.md)<br>
 [Test: Einstellungen >](../Test_settings.de.md)<br>
 [Tests auf Kursebene >](../Tests_at_course_level.de.md)<br>
-[Tests exportieren >](../Test_export.de.md)
+[Tests exportieren >](../Test_export.de.md)<br>
+[Allgemeine Funktionen aller Lernressourcen >](../General_Functions/index.de.md)
 
 [Zum Seitenanfang ^](#create_tests)

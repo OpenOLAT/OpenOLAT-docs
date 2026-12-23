@@ -72,6 +72,7 @@ Ob ein einzelner Badge automatisch oder nur von Hand vergeben wird, legen Sie be
 [Kurseinstellungen - Tab Bewertung >](../Course_Settings_Assessment/index.de.md)<br>
 [Persönliche Erfolge/Leistungen: Badges >](../../personal_menu/OpenBadges.de.md)<br>
 [Wie vergebe ich in meinem Kurs Badges? >](../../../manual_how-to/badges/badges.de.md)<br>
-[Der OpenBadges-Standard >](https://www.imsglobal.org/activity/openbadges)
+[Der OpenBadges-Standard >](https://www.imsglobal.org/activity/openbadges)<br>
+[Kurseditor: Übersicht >](../Course_Editor/index.de.md)
 
 [Zum Seitenanfang ^](#badges)

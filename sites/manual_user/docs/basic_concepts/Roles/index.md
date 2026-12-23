@@ -284,7 +284,7 @@ The right "Members management" includes group management, even if the right "Gro
 
 With this right, members open the course editor in the "Administration" menu of the course. Course members such as coaches use it to edit the course and to configure or add course elements. They cannot create new courses or learning resources with it. In the same menu they also open "Settings", "Files", "Learning areas", "Assessment management", "Reminders" and "Events and absences", the last three only if the respective function is switched on.<br>
 A course that a person edits via this right without being its owner does not appear in their Authoring, even if they otherwise have author rights. Instead, they open the course in the main navigation under "Courses" and find the course editor in the "Administration" menu. In this case, too, coaches and participants only see the course once the owners have published it.<br>
-[More about the course editor >](../../learningresources/General_Configuration_of_Course_Elements.md)
+[More about the course editor >](../../learningresources/Course_Editor/index.md)
 
 
 #### Archive tool {: #archive_tool}

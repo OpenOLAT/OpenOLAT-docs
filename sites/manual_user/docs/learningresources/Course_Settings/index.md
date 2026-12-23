@@ -47,6 +47,7 @@ The course settings are divided into settings items: each settings item appears 
 ## Further information {: #further_information}
 
 [Course Administration: Overview >](../Administration/index.md)<br>
-[Creating Courses >](../Creating_Course.md)
+[Creating Courses >](../Creating_Course.md)<br>
+[Course editor: Overview >](../Course_Editor/index.md)
 
 [To the top of the page ^](#course_settings)

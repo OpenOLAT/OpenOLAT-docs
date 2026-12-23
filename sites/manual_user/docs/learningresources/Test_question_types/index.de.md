@@ -13,6 +13,7 @@ Den Fragetyp wählen Sie beim Hinzufügen der Frage. Im Testeditor eines Tests �
 [Test konfigurieren >](../Configure_tests.de.md)<br>
 [Fragenpool: Übersicht >](../../area_modules/Question_Bank/index.de.md)<br>
 [Fragenpool: Fragen erstellen >](../../area_modules/Question_Bank_Create_Questions.de.md)<br>
-[Fragenpool: Fragen importieren >](../../area_modules/Question_Bank_Import_Questions.de.md)
+[Fragenpool: Fragen importieren >](../../area_modules/Question_Bank_Import_Questions.de.md)<br>
+[Allgemeine Funktionen aller Lernressourcen >](../General_Functions/index.de.md)
 
 [Zum Seitenanfang ^](#question_types)

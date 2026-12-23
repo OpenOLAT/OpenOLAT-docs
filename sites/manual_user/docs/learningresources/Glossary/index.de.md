@@ -31,6 +31,7 @@ Glossare lassen sich so konfigurieren, dass auch Teilnehmende Begriffe ergänzen
 
 [Glossar - Verwendung >](../Glossary_usage.de.md)<br>
 [Kurseinstellungen - Tab Optionen >](../Course_Settings_Options.de.md)<br>
-[Toolbar >](../Course_Settings_Toolbar.de.md)
+[Toolbar >](../Course_Settings_Toolbar.de.md)<br>
+[Allgemeine Funktionen aller Lernressourcen >](../General_Functions/index.de.md)
 
 [Zum Seitenanfang ^](#glossary)

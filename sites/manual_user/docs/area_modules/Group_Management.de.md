@@ -13,7 +13,7 @@ Im Menü Gruppen finden Sie alle Gruppen, in denen Sie Betreuer:in oder Teilnehm
 
 * **Inaktive Gruppen**: Hier finden Sie Ihre Gruppen mit dem Status "Inaktiv". Eine inaktive Gruppe ist nur noch lesbar: Die Mitglieder sehen sie weiterhin, können in ihren Werkzeugen aber nichts mehr ändern. Inaktiv wird eine Gruppe, wenn eine Betreuer:in sie inaktiviert oder wenn der [Gruppen-Lebenszyklus](../../manual_admin/administration/Automatic_Group_Lifecycle.de.md) sie nach einer bestimmten Zeit ohne Aktivität inaktiviert. Den Gruppen-Lebenszyklus und seine Fristen richten Systemadministrator:innen in der System-Administration ein.
 
-* **Veröffentlichte Gruppen**: Alle Gruppen, die mit einem Angebot veröffentlicht wurden, können hier eingesehen und ausgewählt werden. Die Tabelle gewährt eine Übersicht über die Anzahl freier Plätze, die Art des Angebots und, soweit festgelegt, die Buchungskosten. Gruppen können direkt aus der Tabelle heraus mit einem Klick auf die Links "Beitreten" oder "Warteliste eintragen" belegt werden. Ein Angebot richten die Betreuer:innen einer Gruppe in der Gruppenadministration ein, siehe [Tab Freigabe](../groups/Group_Administration/index.de.md#booking).
+* **Veröffentlichte Gruppen**: Alle Gruppen, die mit einem Angebot veröffentlicht wurden, können hier eingesehen und ausgewählt werden. Die Tabelle gewährt eine Übersicht über die Anzahl freier Plätze, die Art des Angebots und, soweit festgelegt, die Buchungskosten. Gruppen können direkt aus der Tabelle heraus mit einem Klick auf die Links "Beitreten" oder "Warteliste eintragen" belegt werden. Ein Angebot richten die Betreuer:innen einer Gruppe in der Gruppenadministration ein, siehe [Tab Freigabe](../groups/Share/index.de.md#booking).
 
 * **Suche**: Hier können Sie gezielt nach einer bestimmten Gruppe suchen.
 
@@ -68,6 +68,7 @@ Darüber hinaus können Gruppenverwalter:innen auch die Quota, also den maximale
 [Gruppen erstellen >](../groups/Create_Groups.de.md)<br>
 [Automatischer Gruppen-Lebenszyklus >](../../manual_admin/administration/Automatic_Group_Lifecycle.de.md)<br>
 [Gruppenadministration >](../groups/Group_Administration/index.de.md)<br>
+[Gruppe freigeben >](../groups/Share/index.de.md)<br>
 [Gruppenwerkzeuge >](../groups/Using_Group_Tools.de.md)<br>
 [Rollen und Rechte: Rollen zuweisen >](../basic_concepts/Assign_Roles.de.md)<br>
 [Lebenszyklen: Übersicht >](../../manual_admin/administration/Life_cycles_-_Administration/index.de.md)

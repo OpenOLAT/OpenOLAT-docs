@@ -13,6 +13,7 @@ You choose the question type when you add the question. In the test editor of a 
 [Configure tests >](../Configure_tests.md)<br>
 [Question Bank: Overview >](../../area_modules/Question_Bank/index.md)<br>
 [Question Bank: Create Questions >](../../area_modules/Question_Bank_Create_Questions.md)<br>
-[Question Bank: Import Questions >](../../area_modules/Question_Bank_Import_Questions.md)
+[Question Bank: Import Questions >](../../area_modules/Question_Bank_Import_Questions.md)<br>
+[General functions of all learning resources >](../General_Functions/index.md)
 
 [To the top of the page ^](#question_types)

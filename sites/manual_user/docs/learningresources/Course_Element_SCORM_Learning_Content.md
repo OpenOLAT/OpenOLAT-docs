@@ -233,7 +233,7 @@ If the awarding of badges is enabled in the course settings, the course editor s
 [Course elements in the Course editor >](General_Configuration_of_Course_Elements.md)<br>
 [Authoring - Create courses and learning resources >](../area_modules/authoring_new_course.md)<br>
 [Content domain >](../basic_concepts/Content_Domain.md)<br>
-[SCORM 1.2: Administration >](SCORM_Administration.md)
+[SCORM 1.2 >](SCORM_Administration.md)
 
 **Further reading**<br>
 [Course Reminders >](Course_Reminders.md)<br>

@@ -1,8 +1,8 @@
-# User management
+# User management {: #user_management}
 
 User managers and administrators can find in the main navigation the site "**User management**".
 
-![Site User management in the opened menu More of the main navigation](assets/user_management_v1_de.png){ class="shadow lightbox" }
+![Site User management in the opened menu More of the main navigation](assets/user_management_v1_de.png){ class="shadow lightbox" title="User management site in the More menu" }
 
 They have the right to...
 
@@ -28,4 +28,9 @@ They have the right to...
   [See details >](Data_protection.md)
 
 
+## Further information {: #further_information}
 
+[Administration: Overview >](../administration/index.md)<br>
+[Roles and Rights: Which roles are available? >](../../manual_user/basic_concepts/Roles/index.md)
+
+[To the top of the page ^](#user_management)

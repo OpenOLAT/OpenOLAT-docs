@@ -113,6 +113,7 @@ In the "Overview" tab of the toolbar, you can edit the metadata of the portfolio
 [The form element rubric >](Form_Element_Rubric.md)
 
 **Further reading**<br>
+[Portfolio 2.0 template >](Portfolio_template/index.md)<br>
 [Portfolio template: Creation >](Portfolio_template_Creation.md)<br>
 [Form in the Portfolio 2.0 template >](Forms_in_the_ePortfolio_template.md)
 

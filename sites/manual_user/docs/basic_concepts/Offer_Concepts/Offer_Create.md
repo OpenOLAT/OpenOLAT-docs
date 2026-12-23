@@ -9,9 +9,9 @@ You create offers in three places:
 
 * in a course
 * in an implementation in the Course Planner
-* in a group under `Group > Administration > Tab "Share"`, see [Group administration: Tab Share](../../groups/Group_Administration/index.md#booking)
+* in a group under `Group > Administration > Tab "Share"`, see [Share a group](../../groups/Share/index.md#booking)
 
-The two subsections show the ways for courses and implementations. For groups, the group administration describes the tab "Share" in full.
+The two subsections show the ways for courses and implementations. For groups, the page "Share a group" describes the tab "Share" in full.
 
 ### Create offers in courses [:octicons-tag-16:{ title="from Release 17.0.0 (OO-6141)" }](https://track.frentix.com/issue/OO-6141){:target="_blank"} {: #create_offers_course}
 
@@ -89,7 +89,7 @@ A group shows the tab "Share" if access control is switched on. System administr
 `Administration > Core configuration > Access control`<br>
 Persons with the role Invitee, who therefore only use OpenOlat through an invitation, do not see the tab. It is also missing for a group that is connected to a course with the usage "Use in Course Planner" (the course is listed in the tab "Courses" of the group), because there the Course Planner assigns the memberships.
 
-[Offer types of a group in detail >](../../groups/Group_Administration/index.md#booking)
+[Offer types of a group in detail >](../../groups/Share/index.md#booking)
 
 [To the top of the page ^](#offer_create)
 
@@ -135,7 +135,7 @@ OpenOlat creates the membership automatically when the person opens the course. 
 
 **Mentioned on this page**<br>
 [Offer concepts >](index.md)<br>
-[Group Administration >](../../groups/Group_Administration/index.md)<br>
+[Share a group >](../../groups/Share/index.md)<br>
 [Course settings - Tab Share >](../../learningresources/Course_Settings_Share/index.md)<br>
 [Offer types >](../../learningresources/Offer_Types.md)<br>
 [Access configuration >](../../learningresources/Access_configuration.md)<br>

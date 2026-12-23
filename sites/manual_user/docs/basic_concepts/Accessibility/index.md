@@ -10,6 +10,9 @@ You can operate OpenOlat with the keyboard, and a screen reader announces the co
 ## Further information {: #further_information}
 
 [Content Editor >](../Content_Editor/index.md)<br>
-[WCAG 2.1 (W3C) >](https://www.w3.org/TR/WCAG21/)
+[WCAG 2.1 (W3C) >](https://www.w3.org/TR/WCAG21/)<br>
+[Requirements >](../Requirements/index.md)<br>
+[Account >](../Account/index.md)<br>
+[Platform-wide features >](../Platform_features/index.md)
 
 [To the top of the page ^](#accessibility)

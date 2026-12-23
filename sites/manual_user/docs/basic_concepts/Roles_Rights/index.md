@@ -19,6 +19,9 @@ If you are looking for an answer about roles and rights, the table tells you on 
 ## Further information {: #further_information}
 
 [Assign roles (Administration manual) >](../../../manual_admin/usermanagement/Assign_roles.md)<br>
-[Course Planner: Overview >](../../area_modules/Course_Planner/index.md)
+[Course Planner: Overview >](../../area_modules/Course_Planner/index.md)<br>
+[Requirements >](../Requirements/index.md)<br>
+[Account >](../Account/index.md)<br>
+[Platform-wide features >](../Platform_features/index.md)
 
 [To the top of the page ^](#overview)

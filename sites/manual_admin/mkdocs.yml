@@ -10,6 +10,7 @@ nav:
     - admin_path/module.md
     - admin_path/anbinden.md
   - Administration:
+    - "administration/index.md"
     - System: "administration/System.md"
     - Core configuration:
       - "administration/Core_functions/index.md"

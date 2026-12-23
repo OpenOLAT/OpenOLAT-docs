@@ -74,7 +74,7 @@ The recording quality is preset (mono, 44 kHz).
 
 System administrators can activate local audio conversion in the system administration under<br>
   `Administration > Modules > Audio/video recording > Tab Recording configuration`<br>
-(See also the [article in the administration manual](../../manual_admin/administration/Modules_Audio_Video_Recording.md#enable-audio-recording).)
+(See also the [article in the administration manual](../../manual_admin/administration/Modules_Audio_Video_Recording.md#enable_audio).)
 
 ## How much storage space is available for my audios? {: #audio_storage}
 
@@ -105,5 +105,8 @@ Select and open the desired audio in the Media Center. Under the button with the
 
 **Mentioned on this page**<br>
 [Module Audio/video recording](../../manual_admin/administration/Modules_Audio_Video_Recording.md)
+
+**Further reading**<br>
+[Audio >](Audio/index.md)
 
 [To the top of the page ^](#audio-recording)

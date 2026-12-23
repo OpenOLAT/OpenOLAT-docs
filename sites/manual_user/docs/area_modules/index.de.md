@@ -44,7 +44,7 @@ Sie kennen den Bereich und suchen die Seite, die ihn erklärt. Die Tabelle führ
 | 13 | Coaching | [Coaching](Coaching/index.de.md) |
 | 14 | Absenzenverwaltung | [Absenzenverwaltung](Absence_Management.de.md) |
 | 15 | Qualitätsmanagement | [Qualitätsmanagement](Quality_Management/index.de.md) |
-| 16 | Administration | [System](../../manual_admin/administration/System.de.md), Administrationshandbuch |
+| 16 | Administration | [Administration](../../manual_admin/administration/index.de.md), Administrationshandbuch |
 
 Das Portfolio erscheint nicht als Bereich in der Hauptnavigation. Sie öffnen es über die Persönlichen Werkzeuge als "Portfolio 2.0", beschrieben ist es unter [Portfolio 2.0](../personal_menu/Portfolio/index.de.md).
 

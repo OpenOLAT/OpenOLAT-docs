@@ -9,7 +9,7 @@ Soll ein Angebot etwas kosten, buchen Benutzer:innen es mit PayPal oder, bei Dur
 
 Mit dem Bezahlungsmodul PayPal bieten Autor:innen Lerninhalte gegen Bezahlung an. Systemadministrator:innen richten das Modul vorher in der System-Administration unter `Administration > Bezahlungsmodule > PayPal` ein und schalten es ein.
 
-Ist das Bezahlungsmodul PayPal eingerichtet und eingeschaltet, steht die Angebotsart "PayPal Checkout" beim Erstellen eines Angebots zur Verfügung: für Kurse unter `Kurs > Administration > Einstellungen > Tab "Freigabe" > Abschnitt "Angebot" > Button "Angebot hinzufügen"`, für Durchführungen im Course Planner und für Gruppen in der [Gruppenadministration](../../groups/Group_Administration/index.de.md#booking).
+Ist das Bezahlungsmodul PayPal eingerichtet und eingeschaltet, steht die Angebotsart "PayPal Checkout" beim Erstellen eines Angebots zur Verfügung: für Kurse unter `Kurs > Administration > Einstellungen > Tab "Freigabe" > Abschnitt "Angebot" > Button "Angebot hinzufügen"`, für Durchführungen im Course Planner und für Gruppen in der Gruppenadministration, siehe [Gruppe freigeben](../../groups/Share/index.de.md#booking).
 
 Ein Angebot "PayPal Checkout" erstellen nur Personen mit der Rolle Autor:in, Lernressourcenverwalter:in oder Administrator:in. Besitzer:innen eines Kurses und Kursplaner:innen ohne eine dieser drei Rollen sehen unter "Angebot hinzufügen" die übrigen Angebotsarten. Die Rolle Administrator:in ist nicht dieselbe wie die Rolle Systemadministrator:in, die das Bezahlungsmodul einrichtet, siehe [Rollen und Rechte](../Roles/index.de.md).
 
@@ -62,7 +62,7 @@ Mit einem Kreditpunktesystem sammeln Teilnehmende Kreditpunkte über verschieden
 
 **Auf dieser Seite erwähnt**<br>
 [Angebotskonzepte >](index.de.md)<br>
-[Gruppenadministration >](../../groups/Group_Administration/index.de.md)<br>
+[Gruppe freigeben >](../../groups/Share/index.de.md)<br>
 [Rollen und Rechte: Welche Rollen gibt es? >](../Roles/index.de.md)<br>
 [PayPal Konfiguration (Administrationshandbuch) >](../../../manual_admin/administration/Payment_PayPal.de.md)<br>
 [Was kann angeboten werden? >](Offer_Objects.de.md)<br>

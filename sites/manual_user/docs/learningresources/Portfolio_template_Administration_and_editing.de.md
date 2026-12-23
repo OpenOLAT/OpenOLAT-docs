@@ -116,6 +116,7 @@ Im Tab "Überblick" der Toolbar können die Metadaten der Portfoliovorlage bearb
 [Das Formular-Element Rubrik >](Form_Element_Rubric.de.md)
 
 **Weiterführend**<br>
+[Portfolio 2.0 Vorlage >](Portfolio_template/index.de.md)<br>
 [Portfoliovorlage: Erstellung >](Portfolio_template_Creation.de.md)<br>
 [Formular in der Portfolio 2.0 Vorlage >](Forms_in_the_ePortfolio_template.de.md)
 

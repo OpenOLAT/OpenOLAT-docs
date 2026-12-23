@@ -95,6 +95,7 @@ Einsatzort | Wozu
 ## Weiterführende Informationen {: #further_information}
 
 [Kursbaustein "Bewertung" >](../Course_Element_Assessment.de.md)<br>
-[Kursbaustein "Aufgabe" >](../Course_Element_Task/index.de.md)
+[Kursbaustein "Aufgabe" >](../Course_Element_Task/index.de.md)<br>
+[Allgemeine Funktionen aller Lernressourcen >](../General_Functions/index.de.md)
 
 [Zum Seitenanfang ^](#overview)

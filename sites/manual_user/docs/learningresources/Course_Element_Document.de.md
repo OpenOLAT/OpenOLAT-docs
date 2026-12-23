@@ -43,7 +43,7 @@ Sie laden eine Datei auf einem von zwei Wegen hoch:
 Unter "Bestehendes Dokument auswählen" wählen Sie eine Datei, die schon vorhanden ist:
 
 * **Aus Ablageordner**: eine Datei, die im Ablageordner des Kurses liegt.
-* **Aus Lernressourcenverwaltung**: eine Datei, die als Lernressource hochgeladen ist.
+* **Aus Lernressourcenverwaltung**: eine Datei, die als Lernressource hochgeladen ist, zum Beispiel ein PDF oder die Lernressource [Audio](Audio/index.de.md).
 
 ### Datei erstellen {: #create_file}
 
@@ -104,6 +104,7 @@ Mit diesen Berechtigungen setzen Sie unterschiedliche Szenarien um, auch solche 
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Audio >](Audio/index.de.md)<br>
 [Wissensvermittlung >](Course_Elements/Knowledge_Transfer/index.de.md)<br>
 [Externe Werkzeuge: Übersicht >](../../manual_admin/administration/External_Tools_-_Administration/index.de.md)<br>
 [Kursbaustein "Video" >](../learningresources/Course_Element_Video.de.md)<br>

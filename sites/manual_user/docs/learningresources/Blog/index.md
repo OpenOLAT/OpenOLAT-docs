@@ -38,7 +38,8 @@ For discussions in the course, the ["Forum" course element](../Course_Element_Fo
 
 [Toolbar >](../Course_Settings_Toolbar.md)<br>
 [Access configuration >](../Access_configuration.md)<br>
-[Members management >](../Members_management.md)
+[Members management >](../Members_management.md)<br>
+[General functions of all learning resources >](../General_Functions/index.md)
 
 [To the top of the page ^](#blog_learning_resource_overview)
 

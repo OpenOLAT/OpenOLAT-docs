@@ -74,7 +74,7 @@ Die Aufnahmequalität ist vorgegeben (mono, 44 kHz).
 
 Systemadministrator:innen können in der System-Administration eine lokale Audio-Konvertierung aktivieren unter<br>
   `Administration > Module > Audio/Video-Aufnahme > Tab Aufnahmekonfigurationen`<br>
-(Siehe auch den [Artikel im Administrations-Handbuch](../../manual_admin/administration/Modules_Audio_Video_Recording.de.md#audioaufzeichnung-aktivieren).)
+(Siehe auch den [Artikel im Administrations-Handbuch](../../manual_admin/administration/Modules_Audio_Video_Recording.de.md#enable_audio).)
 
 ## Wie viel Speicherplatz steht für meine Audios zur Verfügung? {: #audio_storage}
 
@@ -105,5 +105,8 @@ Wählen und öffnen Sie im Media Center das gewünschte Audio. Unter dem Button 
 
 **Auf dieser Seite erwähnt**<br>
 [Modul Audio/Video-Aufnahme](../../manual_admin/administration/Modules_Audio_Video_Recording.de.md)
+
+**Weiterführend**<br>
+[Audio >](Audio/index.de.md)
 
 [zum Seitenanfang ^](#audio-aufnehmen)

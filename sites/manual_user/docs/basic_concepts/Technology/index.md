@@ -9,6 +9,9 @@ This chapter contains instructions on technologies that are useful when working 
 ## Further information {: #further_information}
 
 [Folder concept >](../Folder_Concept/index.md)<br>
-[Accessibility: Basic principles >](../Accessibility_Principals.md)
+[Accessibility: Basic principles >](../Accessibility_Principals.md)<br>
+[Requirements >](../Requirements/index.md)<br>
+[Account >](../Account/index.md)<br>
+[Platform-wide features >](../Platform_features/index.md)
 
 [To the top of the page ^](#supported_technologies)

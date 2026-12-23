@@ -113,7 +113,9 @@ Einstellungen, die ohnehin nicht bearbeitbar sind, bleiben es auch im Bearbeitun
 [Löschen, Verschieben und Kopieren von Kursbausteinen >](../Deleting_Moving_and_Copying_Course_Elements.de.md)<br>
 [Kurseditorwerkzeuge >](../Using_additional_Course_Editor_Tools.de.md)<br>
 [Lernende bewerten >](../Assessment_of_learners.de.md)<br>
-[Einstufung/Noten >](../Assessment_translate_points_in_grades.de.md)
+[Einstufung/Noten >](../Assessment_translate_points_in_grades.de.md)<br>
+[Allgemeine Funktionen aller Lernressourcen >](../General_Functions/index.de.md)<br>
+[Kursbausteine bearbeiten: Übersicht >](../Course_Editor_Elements/index.de.md)
 
 **youtube**<br>
 [Was sind Kursbausteine?](<https://www.youtube.com/embed/JM6iSrfkHog>)<br>

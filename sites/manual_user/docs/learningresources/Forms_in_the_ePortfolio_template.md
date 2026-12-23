@@ -45,6 +45,7 @@ The following form shows a self-assessment as participants see it when filling i
 [Creating Portfolio Tasks >](../learningresources/Creating_Portfolio_Tasks.md)
 
 **Further reading**<br>
+[Portfolio 2.0 template >](Portfolio_template/index.md)<br>
 [Form elements >](Form_Elements/index.md)<br>
 [Forms - Overview >](Form/index.md)
 

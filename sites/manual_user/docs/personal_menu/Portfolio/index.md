@@ -31,6 +31,7 @@ A central element of the OpenOlat portfolio is the assessment portfolio. For thi
 
 Authors create the template in the authoring area as the learning resource "Portfolio 2.0 template". These pages describe the authors' view:
 
+* [Portfolio 2.0 template](../../learningresources/Portfolio_template/index.md)
 * [Portfolio template: Creation](../../learningresources/Portfolio_template_Creation.md)
 * [Course element "Portfolio task"](../../learningresources/Course_Element_Portfolio_Task.md)
 * [Process of an assessment portfolio](../../portfolio/Process_of_an_assessment_portfolio.md)

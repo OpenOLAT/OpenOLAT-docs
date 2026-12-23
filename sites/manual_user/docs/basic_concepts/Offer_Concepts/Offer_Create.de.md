@@ -9,9 +9,9 @@ Angebote erstellen Sie an drei Orten:
 
 * im Kurs
 * in einer Durchführung im Course Planner
-* in einer Gruppe unter `Gruppe > Administration > Tab "Freigabe"`, siehe [Gruppenadministration: Tab Freigabe](../../groups/Group_Administration/index.de.md#booking)
+* in einer Gruppe unter `Gruppe > Administration > Tab "Freigabe"`, siehe [Gruppe freigeben](../../groups/Share/index.de.md#booking)
 
-Die beiden Unterabschnitte zeigen die Wege für Kurs und Durchführung. Für Gruppen beschreibt die Gruppenadministration den Tab "Freigabe" vollständig.
+Die beiden Unterabschnitte zeigen die Wege für Kurs und Durchführung. Für Gruppen beschreibt die Seite "Gruppe freigeben" den Tab "Freigabe" vollständig.
 
 ### Angebotserstellung im Kurs [:octicons-tag-16:{ title="ab Release 17.0.0 (OO-6141)" }](https://track.frentix.com/issue/OO-6141){:target="_blank"} {: #create_offers_course}
 
@@ -89,7 +89,7 @@ Den Tab "Freigabe" zeigt eine Gruppe, wenn die Zugangskontrolle eingeschaltet is
 `Administration > Core-Konfiguration > Zugangskontrolle`<br>
 Personen mit der Rolle Einladung, die OpenOlat also nur über eine Einladung nutzen, sehen den Tab nicht. Er fehlt auch bei einer Gruppe, die mit einem Kurs mit dem Verwendungszweck "Verwendung im Course Planner" verbunden ist (der Kurs steht im Tab "Kurse" der Gruppe), weil dort der Course Planner die Mitgliedschaften vergibt.
 
-[Angebotsarten einer Gruppe im Detail >](../../groups/Group_Administration/index.de.md#booking)
+[Angebotsarten einer Gruppe im Detail >](../../groups/Share/index.de.md#booking)
 
 [zum Seitenanfang ^](#offer_create)
 
@@ -135,7 +135,7 @@ OpenOlat erstellt die Mitgliedschaft automatisch, wenn die Person den Kurs öffn
 
 **Auf dieser Seite erwähnt**<br>
 [Angebotskonzepte >](index.de.md)<br>
-[Gruppenadministration >](../../groups/Group_Administration/index.de.md)<br>
+[Gruppe freigeben >](../../groups/Share/index.de.md)<br>
 [Kurseinstellungen - Tab Freigabe >](../../learningresources/Course_Settings_Share/index.de.md)<br>
 [Angebotsarten >](../../learningresources/Offer_Types.de.md)<br>
 [Zugangskonfiguration / Freigabe >](../../learningresources/Access_configuration.de.md)<br>

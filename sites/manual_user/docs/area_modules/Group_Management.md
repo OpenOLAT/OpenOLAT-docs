@@ -13,7 +13,7 @@ With the tabs, you display your groups, your bookmarked groups, your inactive gr
 
 * **Inactive groups**: Here you find your groups with the status "Inactive". An inactive group is read-only: the members still see it, but can no longer change anything in its tools. A group becomes inactive when a coach inactivates it or when the [group life cycle](../../manual_admin/administration/Automatic_Group_Lifecycle.md) inactivates it after a certain period without activity. System administrators set up the group life cycle and its periods in the system administration.
 
-* **Published groups**: All groups that have been published with an offer can be viewed and selected here. The table provides an overview of the number of free places, the type of offer and, where specified, the booking costs. Groups can be booked directly from the table by clicking on the links "Book" or "Add to waiting list". The coaches of a group set up an offer in the group administration, see [Tab Share](../groups/Group_Administration/index.md#booking).
+* **Published groups**: All groups that have been published with an offer can be viewed and selected here. The table provides an overview of the number of free places, the type of offer and, where specified, the booking costs. Groups can be booked directly from the table by clicking on the links "Book" or "Add to waiting list". The coaches of a group set up an offer in the group administration, see [Tab Share](../groups/Share/index.md#booking).
 
 * **Search**: Here you can search for a specific group.
 
@@ -68,6 +68,7 @@ In addition, group managers can also change the quota, i.e. the maximum storage 
 [Create Groups >](../groups/Create_Groups.md)<br>
 [Automatic Group Life Cycle >](../../manual_admin/administration/Automatic_Group_Lifecycle.md)<br>
 [Group Administration >](../groups/Group_Administration/index.md)<br>
+[Share a group >](../groups/Share/index.md)<br>
 [Group tools >](../groups/Using_Group_Tools.md)<br>
 [Roles and Rights: Assign roles >](../basic_concepts/Assign_Roles.md)<br>
 [Life cycles: Overview >](../../manual_admin/administration/Life_cycles_-_Administration/index.md)

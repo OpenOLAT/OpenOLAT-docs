@@ -47,6 +47,7 @@ Die Kurseinstellungen sind in Einstellungspunkte gegliedert: Jeder Einstellungsp
 ## Weiterführende Informationen {: #further_information}
 
 [Kurs-Administration: Übersicht >](../Administration/index.de.md)<br>
-[Kurs erstellen >](../Creating_Course.de.md)
+[Kurs erstellen >](../Creating_Course.de.md)<br>
+[Kurseditor: Übersicht >](../Course_Editor/index.de.md)
 
 [Zum Seitenanfang ^](#course_settings)

@@ -71,7 +71,7 @@ Below follow the same fields as in the "Display content" tab of the course eleme
 [How do I create a content package? (Step-by-step instruction) >](../../manual_how-to/content_package/content_package.md)<br>
 [Content domain >](../basic_concepts/Content_Domain.md)<br>
 [Course elements in the Course editor >](General_Configuration_of_Course_Elements.md)<br>
-[CP learning content: Administration >](CP_Administration/index.md)<br>
+[CP learning content >](CP_Administration/index.md)<br>
 [Course Element "HTML page" >](Course_Element_HTML_Page.md)
 
 **Further reading**<br>

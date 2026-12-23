@@ -129,6 +129,7 @@ For the connection test from step 5, call the group in Moodle through the link o
 [LTI - External tools >](../../manual_admin/administration/LTI_External_tools/index.md)<br>
 [LTI - Deep Linking >](../../manual_admin/administration/LTI_Deeplinking.md)<br>
 [LTI - Role mapping >](../../manual_admin/administration/LTI_Role_Mapping.md)<br>
+[Share a group >](Share/index.md)<br>
 [Become a group member >](Group_Membership.md)
 
 [To the top of the page ^](#LTI_access_to_a_group)

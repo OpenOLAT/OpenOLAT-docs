@@ -9,7 +9,7 @@ If an offer is to cost something, users book it with PayPal or, for implementati
 
 With the PayPal payment module, authors offer learning content for payment. System administrators set up the module beforehand in the system administration under `Administration > Payment modules > PayPal` and switch it on.
 
-Once the PayPal payment module is set up and switched on, the offer type "PayPal Checkout" is available when creating an offer: for courses under `Course > Administration > Settings > Tab "Share" > Section "Offer" > Button "Add offer"`, for implementations in the Course Planner and for groups in the [group administration](../../groups/Group_Administration/index.md#booking).
+Once the PayPal payment module is set up and switched on, the offer type "PayPal Checkout" is available when creating an offer: for courses under `Course > Administration > Settings > Tab "Share" > Section "Offer" > Button "Add offer"`, for implementations in the Course Planner and for groups in the group administration, see [Share a group](../../groups/Share/index.md#booking).
 
 An offer "PayPal Checkout" can only be created by persons with the role author, learning resource manager or administrator. Course owners and course planners without one of these three roles see the other offer types under "Add offer". The role administrator is not the same as the role system administrator, who sets up the payment module, see [Roles and Rights](../Roles/index.md).
 
@@ -62,7 +62,7 @@ With a credit point system, participants collect credit points across different 
 
 **Mentioned on this page**<br>
 [Offer concepts >](index.md)<br>
-[Group Administration >](../../groups/Group_Administration/index.md)<br>
+[Share a group >](../../groups/Share/index.md)<br>
 [Roles and Rights: Which roles are available? >](../Roles/index.md)<br>
 [PayPal Configuration (Administration manual) >](../../../manual_admin/administration/Payment_PayPal.md)<br>
 [What can be offered? >](Offer_Objects.md)<br>

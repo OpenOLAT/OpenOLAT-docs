@@ -10,6 +10,9 @@ Sie können OpenOlat mit der Tastatur bedienen, und ein Screenreader sagt Ihnen 
 ## Weiterführende Informationen {: #further_information}
 
 [Content Editor >](../Content_Editor/index.de.md)<br>
-[WCAG 2.1 (W3C) >](https://www.w3.org/TR/WCAG21/)
+[WCAG 2.1 (W3C) >](https://www.w3.org/TR/WCAG21/)<br>
+[Voraussetzungen >](../Requirements/index.de.md)<br>
+[Konto >](../Account/index.de.md)<br>
+[Übergreifende Funktionen >](../Platform_features/index.de.md)
 
 [Zum Seitenanfang ^](#accessibility)

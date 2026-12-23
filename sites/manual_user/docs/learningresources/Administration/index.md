@@ -5,7 +5,7 @@
 :octicons-device-camera-video-24: **Video introduction (German)**: [Admin-Funktionen](<https://www.youtube.com/embed/rWPcz6udUrI>){:target="_blank"}
 
 
-If you want to build, set up or evaluate a course, open the "Administration" button at the top left in the course. The menu brings together everything you edit, configure and manage in the course before and during its implementation. As an owner of the course you see all menu items, as do administrators and [learning resource managers](../../basic_concepts/Roles/index.md#org) of the organisation the course belongs to. The most important ones include the [course editor](../General_Configuration_of_Course_Elements.md) and the [settings](../Course_Settings/index.md).
+If you want to build, set up or evaluate a course, open the "Administration" button at the top left in the course. The menu brings together everything you edit, configure and manage in the course before and during its implementation. As an owner of the course you see all menu items, as do administrators and [learning resource managers](../../basic_concepts/Roles/index.md#org) of the organisation the course belongs to. The most important ones include the [course editor](../Course_Editor/index.md) and the [settings](../Course_Settings/index.md).
 
 [Coaches](../../basic_concepts/Roles/index.md#coach) also see the "Administration" button, but in the menu only the menu items for coaching, for example the [assessment tool](../Assessment_tool_overview/index.md). Persons with individual rights from the [Rights area of the members management](../Members_management.md#section_rights) see the menu items for these rights.
 
@@ -60,7 +60,7 @@ If you are looking for a menu item, the overview tells you in one sentence what 
 
 | Menu item | Purpose |
 |---|---|
-| [Course editor](../General_Configuration_of_Course_Elements.md) | Build the course: add course elements and configure them. |
+| [Course editor](../Course_Editor/index.md) | Build the course: add course elements and configure them. |
 | [Files](../Storage_folder.md) | Open the storage folder of the course and check the storage usage of the course. Files that you share with others are managed in the [File Hub](../../personal_menu/File_Hub.md) or in the [Media Center](../../personal_menu/Media_Center.md). |
 
 **Run the course and coach participants**
@@ -155,7 +155,8 @@ The menu item only exists in conventional courses. In the menu it follows "Save 
 
 [Toolbar >](../Course_Settings_Toolbar.md)<br>
 [Toolbar: Info page >](../Info_page.md)<br>
-[Roles and Rights: Which roles are available? >](../../basic_concepts/Roles/index.md)
+[Roles and Rights: Which roles are available? >](../../basic_concepts/Roles/index.md)<br>
+[Toolbar of a course: Overview >](../Toolbar/index.md)
 
 **youtube**<br>
 [Admin-Funktionen](<https://www.youtube.com/embed/rWPcz6udUrI>)

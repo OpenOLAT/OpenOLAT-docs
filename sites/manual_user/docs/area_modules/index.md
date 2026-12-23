@@ -44,7 +44,7 @@ You know the site and are looking for the page that explains it. The table lists
 | 13 | Coaching | [Coaching](Coaching/index.md) |
 | 14 | Absence management | [Absence management](Absence_Management.md) |
 | 15 | Quality management | [Quality Management](Quality_Management/index.md) |
-| 16 | Administration | [System](../../manual_admin/administration/System.md), administration manual |
+| 16 | Administration | [Administration](../../manual_admin/administration/index.md), administration manual |
 
 The portfolio does not appear as a site in the main navigation. You open it through the User tools as "Portfolio 2.0", and it is described under [Portfolio 2.0](../personal_menu/Portfolio/index.md).
 

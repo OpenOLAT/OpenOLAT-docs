@@ -38,7 +38,8 @@ Für Diskussionen im Kurs ist der Kursbaustein [Forum](../Course_Element_Forum.d
 
 [Toolbar >](../Course_Settings_Toolbar.de.md)<br>
 [Zugangskonfiguration / Freigabe >](../Access_configuration.de.md)<br>
-[Mitgliederverwaltung >](../Members_management.de.md)
+[Mitgliederverwaltung >](../Members_management.de.md)<br>
+[Allgemeine Funktionen aller Lernressourcen >](../General_Functions/index.de.md)
 
 [Zum Seitenanfang ^](#blog_learning_resource_overview)
 

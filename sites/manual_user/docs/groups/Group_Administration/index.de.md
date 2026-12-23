@@ -22,7 +22,7 @@ Welche Tabs Sie sehen, hängt von Ihrer Rolle und von der Gruppe ab. Die Bedingu
 
 Wer den Eintrag "Administration" sieht, sieht darunter je nach Gruppe zwei weitere Einträge:
 
-* **Buchungsaufträge**: Trägt sich eine Person über ein Angebot selbst in die Gruppe ein, führt OpenOlat das als Buchungsauftrag. Hier sehen Sie alle Buchungsaufträge der Gruppe, jeden mit seinem [Status](../../learningresources/Offer_Types.de.md#order_status). Der Eintrag erscheint, sobald die Gruppe im [Tab "Freigabe"](#booking) ein Angebot hat.
+* **Buchungsaufträge**: Trägt sich eine Person über ein Angebot selbst in die Gruppe ein, führt OpenOlat das als Buchungsauftrag. Hier sehen Sie alle Buchungsaufträge der Gruppe, jeden mit seinem [Status](../../learningresources/Offer_Types.de.md#order_status). Der Eintrag erscheint, sobald die Gruppe im [Tab "Freigabe"](../Share/index.de.md#booking) ein Angebot hat.
 * **Einladungen**: Hier sehen Sie alle Personen ohne OpenOlat-Konto, die mit "Externe Mitglieder einladen" eine Einladung in die Gruppe erhalten haben, siehe [Tab "Mitglieder"](#member_list). Der Eintrag erscheint, sobald die Gruppe mindestens eine Einladung hat.
 
 Mehrere Gruppen auf einmal bearbeiten oder löschen Sie in der Liste der Gruppen: [Gruppenverwaltung](../../area_modules/Group_Management.de.md)
@@ -123,39 +123,11 @@ Eine Gruppe lässt sich mit beliebig vielen Kursen verbinden, und ein Kurs mit m
 
 ## Tab Freigabe {: #booking}
 
-Im Tab "Freigabe" legen Sie fest, wie Personen ohne Ihr Zutun in die Gruppe kommen. Mit einem Angebot tragen sich Interessierte selbst als Teilnehmer:innen ein. Zusätzlich geben Sie die Gruppe hier für ein anderes Lernmanagementsystem frei (siehe unten).
+Im Tab "Freigabe" legen Sie fest, wie Personen ohne Ihr Zutun in die Gruppe kommen. Mit einem Angebot tragen sich Interessierte selbst ein. Über die LTI-Freigabe öffnen Personen die Gruppe aus einem anderen Lernmanagementsystem, zum Beispiel aus Moodle.
 
-Gruppen mit Angebot eignen sich vor allem, wenn:
+[Zu den Details >](../Share/index.de.md)
 
-* Sie Projekte oder kursunabhängige Schulungen anbieten,
-* Sie Personen sammeln, die Sie später einem Kurs zuordnen,
-* die Anzahl Teilnehmender begrenzt ist und die Gruppe die Organisation übernimmt, auch mit automatischem Nachrücken.
-
-Mit "Angebot hinzufügen" legen Sie ein Angebot an und wählen die Angebotsart. Für Gruppen stehen diese Angebotsarten zur Wahl:
-
-* :material-key-variant: **Zugangscode**: Nur wer den Code kennt, bucht die Gruppe. Sie legen den Code selbst fest und geben ihn weiter. Die Person gibt ihn vor dem ersten Öffnen der Gruppe ein. Ein Angebot mit Zugangscode begrenzen Sie bei Bedarf auf einen Zeitraum.
-* :material-gift: **Frei verfügbar**: Alle Benutzer:innen buchen die Gruppe ohne Code und werden damit Teilnehmer:innen. Auch den freien Zugang begrenzen Sie bei Bedarf auf einen Zeitraum.
-* :o_icon_o_ac_paypal_icon: **PayPal Checkout**: Die Buchung kostet einen Betrag, den die Person mit einem PayPal-Konto oder einer Kreditkarte (Visa/Mastercard) bezahlt. Die Angebotsart steht zur Wahl, wenn die System-Administration PayPal Checkout eingeschaltet hat und Sie die Rolle Autor:in, Lernressourcenverwalter:in oder Administrator:in haben. Warteliste und PayPal Checkout schliessen sich aus: PayPal Checkout steht zur Wahl, solange im Tab "Beschreibung" die Warteliste ausgeschaltet ist, und die Warteliste, solange kein Angebot mit Bezahlung besteht.
-
-Sie können auch mehrere Angebote einrichten, die nebeneinander gelten. Ein Beispiel: in den ersten zwei Tagen "Frei verfügbar", danach nur mit Zugangscode oder gegen Bezahlung. Überschneiden sich zwei Angebote zeitlich, wählen Interessierte eines davon. Ein bestehendes Angebot ändern Sie jederzeit.
-
-Sobald ein Angebot besteht, erscheint die Gruppe im Tab "[Veröffentlichte Gruppen](../Group_Membership.de.md)" unter `Gruppen > Veröffentlichte Gruppen`, wo andere sie finden und buchen. Buchen lässt sich eine Gruppe, solange sie den Status "Aktiv" hat, siehe Tab "Gruppen-Lebenszyklus" weiter unten [:octicons-tag-16:{ title="ab Release 20.0.0 (OO-7272)" }](https://track.frentix.com/issue/OO-7272). Bei einer Gruppe ohne Angebot fügen Betreuer:innen die Mitglieder im Tab "Mitglieder" hinzu.
-
-Wer eine Gruppe gebucht hat, steht in der Liste der Teilnehmer:innen. Ab dann entscheidet allein diese Liste über den Zugang zur Gruppe, auch nach dem Ablauf des Angebots.
-
-Entfernen Sie eine Person aus der Gruppe, bucht sie die Gruppe über ein noch gültiges Angebot erneut. Um eine erneute Buchung zu verhindern, ändern oder entfernen Sie das Angebot.
-
-!!! tip "Tipp"
-
-    Löschen Sie Angebote, die Sie nicht mehr brauchen, oder begrenzen Sie sie zeitlich.
-
-### LTI 1.3 Zugangskonfiguration [:octicons-tag-16:{ title="ab Release 15.5 (OO-5206)" }](https://track.frentix.com/issue/OO-5206) {: #lti_access_configuration}
-
-Unter den Angeboten zeigt der Tab den Bereich "LTI 1.3 Zugangskonfiguration". Damit holen Sie Personen aus einem anderen Lernmanagementsystem, zum Beispiel aus Moodle, direkt in die Gruppe: [LTI-Zugang zu einer Gruppe konfigurieren](../LTI_Share_groups.de.md)
-
-Den Bereich sehen Administrator:innen und Gruppenverwalter:innen, wenn die LTI-Konfiguration der System-Administration ihre Rolle zulässt. Betreuer:innen mit der Rolle Autor:in sehen ihn, wenn die LTI-Freigabe für alle Gruppen gilt oder im Tab "Optionen" für diese Gruppe eingeschaltet ist.
-
-## Tab Gruppen-Lebenszyklus [:octicons-tag-16:{ title="ab Release 16.1.0 (OO-5190)" }](https://track.frentix.com/issue/OO-5190)
+## Tab Gruppen-Lebenszyklus [:octicons-tag-16:{ title="ab Release 16.1.0 (OO-5190)" }](https://track.frentix.com/issue/OO-5190) {: #life_cycle}
 
 Im Tab "Gruppen-Lebenszyklus" sehen Sie den Status der Gruppe, wann sie erstellt wurde, wann sie zuletzt genutzt wurde und wann die nächste Inaktivierung oder Löschung geplant ist. Hier setzen Sie eine aktive Gruppe inaktiv, löschen eine inaktive Gruppe oder reaktivieren sie. Mit "Von den automatischen Methoden ausschliessen" nehmen Sie die Gruppe vom automatischen Gruppen-Lebenszyklus aus, zum Beispiel eine Gruppe, die dauerhaft bestehen muss.
 
@@ -191,7 +163,7 @@ Den Tab gibt es nur, wenn die System-Administration für Einladungen oder für L
 [Gruppe verlassen >](../Leave_a_Group.de.md)<br>
 [Gruppenmitglied werden >](../Group_Membership.de.md)<br>
 [Kursbausteine im Kurseditor >](../../learningresources/General_Configuration_of_Course_Elements.de.md)<br>
-[LTI-Zugang zu einer Gruppe konfigurieren >](../LTI_Share_groups.de.md)<br>
+[Gruppe freigeben >](../Share/index.de.md)<br>
 [Automatischer Gruppen-Lebenszyklus >](../../../manual_admin/administration/Automatic_Group_Lifecycle.de.md)
 
 **Weiterführend**<br>

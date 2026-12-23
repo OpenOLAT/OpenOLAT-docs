@@ -71,7 +71,7 @@ Darunter folgen dieselben Felder wie im Tab "Anzeige Inhalt" des Kursbausteins "
 [Wie erstelle ich ein Content Package? (Schritt-für-Schritt-Anleitung) >](../../manual_how-to/content_package/content_package.de.md)<br>
 [Inhaltsdomäne >](../basic_concepts/Content_Domain.de.md)<br>
 [Kursbausteine im Kurseditor >](General_Configuration_of_Course_Elements.de.md)<br>
-[CP-Lerninhalt: Administration >](CP_Administration/index.de.md)<br>
+[CP-Lerninhalt >](CP_Administration/index.de.md)<br>
 [Kursbaustein "HTML-Seite" >](Course_Element_HTML_Page.de.md)
 
 **Weiterführend**<br>

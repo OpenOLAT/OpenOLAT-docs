@@ -19,6 +19,9 @@ Suchen Sie eine Antwort zu Rollen und Rechten, sagt Ihnen die Tabelle, auf welch
 ## Weiterführende Informationen {: #further_information}
 
 [Rollen zuweisen (Administrationshandbuch) >](../../../manual_admin/usermanagement/Assign_roles.de.md)<br>
-[Course Planner: Übersicht >](../../area_modules/Course_Planner/index.de.md)
+[Course Planner: Übersicht >](../../area_modules/Course_Planner/index.de.md)<br>
+[Voraussetzungen >](../Requirements/index.de.md)<br>
+[Konto >](../Account/index.de.md)<br>
+[Übergreifende Funktionen >](../Platform_features/index.de.md)
 
 [Zum Seitenanfang ^](#overview)

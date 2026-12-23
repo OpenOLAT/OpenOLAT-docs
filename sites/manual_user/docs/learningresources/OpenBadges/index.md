@@ -72,6 +72,7 @@ Whether a single badge is awarded automatically or only by hand is defined when 
 [Course Settings - Tab Assessment >](../Course_Settings_Assessment/index.md)<br>
 [Personal achievements/successes: Badges >](../../personal_menu/OpenBadges.md)<br>
 [How do I award badges in my course? >](../../../manual_how-to/badges/badges.md)<br>
-[The OpenBadges standard >](https://www.imsglobal.org/activity/openbadges)
+[The OpenBadges standard >](https://www.imsglobal.org/activity/openbadges)<br>
+[Course editor: Overview >](../Course_Editor/index.md)
 
 [To the top of the page ^](#badges)

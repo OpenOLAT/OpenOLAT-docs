@@ -185,6 +185,8 @@ The guide ["How and where can I do a bulk assessment?"](../../../manual_how-to/b
 **Further reading**<br>
 [Assessment Management: Overview >](../Assessment_Management/index.md)<br>
 [Members management >](../Members_management.md)<br>
-[Roles and Rights: Which roles are available? >](../../basic_concepts/Roles/index.md)
+[Roles and Rights: Which roles are available? >](../../basic_concepts/Roles/index.md)<br>
+[Course editor: Overview >](../Course_Editor/index.md)<br>
+[Assessing performance: Overview >](../Assess/index.md)
 
 [To the top of the page ^](#assessment_tool_overview)

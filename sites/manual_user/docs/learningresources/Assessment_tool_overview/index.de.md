@@ -187,6 +187,8 @@ Schritt für Schritt beschreibt die Anleitung ["Wie und wo kann ich eine Massenb
 **Weiterführend**<br>
 [Prüfungsverwaltung: Übersicht >](../Assessment_Management/index.de.md)<br>
 [Mitgliederverwaltung >](../Members_management.de.md)<br>
-[Rollen und Rechte: Welche Rollen gibt es? >](../../basic_concepts/Roles/index.de.md)
+[Rollen und Rechte: Welche Rollen gibt es? >](../../basic_concepts/Roles/index.de.md)<br>
+[Kurseditor: Übersicht >](../Course_Editor/index.de.md)<br>
+[Leistungen bewerten: Übersicht >](../Assess/index.de.md)
 
 [Zum Seitenanfang ^](#assessment_tool_overview)

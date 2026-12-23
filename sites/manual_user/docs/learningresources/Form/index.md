@@ -95,6 +95,7 @@ Place of use | Purpose
 ## Further information {: #further_information}
 
 [Course Element "Assessment" >](../Course_Element_Assessment.md)<br>
-[Course Element "Task" >](../Course_Element_Task/index.md)
+[Course Element "Task" >](../Course_Element_Task/index.md)<br>
+[General functions of all learning resources >](../General_Functions/index.md)
 
 [To the top of the page ^](#overview)

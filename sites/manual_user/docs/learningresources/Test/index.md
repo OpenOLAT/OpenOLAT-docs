@@ -86,6 +86,7 @@ If you have a test as a file in IMS QTI 2.1 format from another LMS, import it a
 [Test: Administration >](../Test_administration/index.md)<br>
 [Test: Settings >](../Test_settings.md)<br>
 [Tests at course level >](../Tests_at_course_level.md)<br>
-[Export tests >](../Test_export.md)
+[Export tests >](../Test_export.md)<br>
+[General functions of all learning resources >](../General_Functions/index.md)
 
 [To the top of the page ^](#create_tests)

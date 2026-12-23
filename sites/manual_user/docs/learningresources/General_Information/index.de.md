@@ -104,7 +104,7 @@ Mehr dazu finden Sie auf den Seiten [Löschen (eines Kurses/einer Lernressource)
     denen Sie Ihr Ziel erreichen und Ihr Kurskonzept umsetzen. Bündeln Sie
     zusammengehörende Inhalte, damit sich die Teilnehmenden im Kurs gut
     zurechtfinden. Wenn der Aufbau klar ist, bereiten Sie die Lerninhalte, weitere
-    Dateien (HTML-Seiten, PDF-Dateien, [CP-Lerninhalte](../index.de.md#cp-content) usw.)
+    Dateien (HTML-Seiten, PDF-Dateien, [CP-Lerninhalte](../CP_Administration/index.de.md) usw.)
     und alles vor, was Sie für den Einsatz in der Lernplattform benötigen.
 
 [Zum Seitenanfang ^](#general_information)
@@ -175,6 +175,8 @@ Brauchen Sie die Mitgliedschaft nicht mehr, entfernen Sie sich in der Mitglieder
 [Lernpfadkurs - Überblick >](../Learning_path_course/index.de.md)<br>
 [Mitgliederverwaltung >](../Members_management.de.md)<br>
 [Kursbaustein "Einschreibung" >](../Course_Element_Enrolment.de.md)<br>
-[Kurs-Administration: Übersicht >](../Administration/index.de.md)
+[Kurs-Administration: Übersicht >](../Administration/index.de.md)<br>
+[Allgemeine Funktionen aller Lernressourcen >](../General_Functions/index.de.md)<br>
+[Toolbar eines Kurses: Übersicht >](../Toolbar/index.de.md)
 
 [Zum Seitenanfang ^](#general_information)

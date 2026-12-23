@@ -31,6 +31,7 @@ Glossaries can be configured so that participants can also add terms, see [Gloss
 
 [Glossary - Usage >](../Glossary_usage.md)<br>
 [Course Settings - Tab Options >](../Course_Settings_Options.md)<br>
-[Toolbar >](../Course_Settings_Toolbar.md)
+[Toolbar >](../Course_Settings_Toolbar.md)<br>
+[General functions of all learning resources >](../General_Functions/index.md)
 
 [To the top of the page ^](#glossary)

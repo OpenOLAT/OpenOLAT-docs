@@ -67,7 +67,7 @@ Soll sich jemand selbst in eine Gruppe eintragen, etwa in eine Lerngruppe oder e
 
 Sobald ein Angebot besteht, erscheint die Gruppe unter `Gruppen > Veröffentlichte Gruppen`. Dort buchen Benutzer:innen sie mit "Beitreten", siehe [Gruppenmitglied werden](../../groups/Group_Membership.de.md). Im Katalog erscheinen Gruppen nicht.
 
-[Mehr über Angebote einer Gruppe >](../../groups/Group_Administration/index.de.md#booking)
+[Mehr über Angebote einer Gruppe >](../../groups/Share/index.de.md#booking)
 
 [zum Seitenanfang ^](#what_is_offered)
 
@@ -100,7 +100,7 @@ Passen Sie Metadaten und Beschreibung dieses Kurses an die enthaltene Lernressou
 [Coaching - Ausstehende Mitgliedschaften >](../../area_modules/Coaching_Pending_Memberships.de.md)<br>
 [Stornierung >](Offer_Cancellation.de.md)<br>
 [Gruppenmitglied werden >](../../groups/Group_Membership.de.md)<br>
-[Gruppenadministration >](../../groups/Group_Administration/index.de.md)
+[Gruppe freigeben >](../../groups/Share/index.de.md)
 
 **Weiterführend**<br>
 [Persönliche Werkzeuge: Buchungsaufträge >](../../personal_menu/Bookings.de.md)<br>

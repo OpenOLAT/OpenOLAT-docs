@@ -19,6 +19,7 @@ The tab "Configuration assessment mode" appears when the assessment mode is enab
 ## Further information {: #further_information}
 
 [e-Assessment Administration: Assessment management >](../../../manual_admin/administration/e-Assessment_AssessmentMgmt.md)<br>
-[How do I prepare an exam with the Safe Exam Browser (SEB)? >](../../../manual_how-to/SEB/SEB.md)
+[How do I prepare an exam with the Safe Exam Browser (SEB)? >](../../../manual_how-to/SEB/SEB.md)<br>
+[Course editor: Overview >](../Course_Editor/index.md)
 
 [To the top of the page ^](#Assessment_Management)

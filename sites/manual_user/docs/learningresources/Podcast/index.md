@@ -41,7 +41,9 @@ The course element shows the podcast regardless of the status of the learning re
 
 [Course Element "Podcast" >](../Course_Element_Podcast.md)<br>
 [Listening to and watching podcasts >](../Podcast_listen_and_watch.md)<br>
+[Audio >](../Audio/index.md)<br>
 [Members management >](../Members_management.md)<br>
-[Offer types >](../Offer_Types.md)
+[Offer types >](../Offer_Types.md)<br>
+[General functions of all learning resources >](../General_Functions/index.md)
 
 [To the top of the page ^](#overview)

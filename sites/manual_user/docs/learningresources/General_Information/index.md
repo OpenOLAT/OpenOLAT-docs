@@ -93,7 +93,7 @@ For more information, see the pages [Delete (a course or learning resource)](../
 
     The structure of your course depends on your didactic concept, the goals and the framework conditions. On this basis, you decide whether a conventional course or a learning path course is the right choice for you. If in doubt, choose the conventional course: via `Course > Administration > Duplicate as learning path` you later create a copy of it as a learning path course, provided that the learning path course supports all course elements it contains. The conventional course remains unchanged. This copy only works in one direction: from the conventional course to the learning path course.
 
-    After deciding on a course design, choose the course elements with which you reach your goal and implement your course concept. Bundle content that belongs together so that participants find their way around the course easily. When the structure is clear, prepare the learning content, additional files (HTML pages, PDF files, [CP learning content](../index.md#cp-content), etc.) and everything else you need for use in the learning platform.
+    After deciding on a course design, choose the course elements with which you reach your goal and implement your course concept. Bundle content that belongs together so that participants find their way around the course easily. When the structure is clear, prepare the learning content, additional files (HTML pages, PDF files, [CP learning content](../CP_Administration/index.md), etc.) and everything else you need for use in the learning platform.
 
 [To the top of the page ^](#general_information)
 
@@ -163,6 +163,8 @@ If you no longer need the membership, remove yourself again in the members manag
 [Learning path course - Overview >](../Learning_path_course/index.md)<br>
 [Members management >](../Members_management.md)<br>
 [Course Element "Enrollment" >](../Course_Element_Enrolment.md)<br>
-[Course Administration: Overview >](../Administration/index.md)
+[Course Administration: Overview >](../Administration/index.md)<br>
+[General functions of all learning resources >](../General_Functions/index.md)<br>
+[Toolbar of a course: Overview >](../Toolbar/index.md)
 
 [To the top of the page ^](#general_information)

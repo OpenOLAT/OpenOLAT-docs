@@ -262,6 +262,7 @@ Here the chat history can be exported as an xlsx file and also deleted.
 **Further reading**<br>
 [Log files: Record of Course Activities >](../Record_of_Course_Activities.md)<br>
 [Delete (a course or learning resource) >](../Course_Delete.md)<br>
-[Assessment tool - overview >](../Assessment_tool_overview/index.md)
+[Assessment tool - overview >](../Assessment_tool_overview/index.md)<br>
+[Course editor: Overview >](../Course_Editor/index.md)
 
 [To the top of the page ^](#course_archiving)

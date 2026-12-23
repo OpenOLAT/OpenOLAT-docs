@@ -19,6 +19,7 @@ Der Tab "Konfiguration Prüfungsmodus" erscheint bei eingeschaltetem Prüfungsmo
 ## Weiterführende Informationen {: #further_information}
 
 [e-Assessment Administration: Prüfungsverwaltung >](../../../manual_admin/administration/e-Assessment_AssessmentMgmt.de.md)<br>
-[Wie bereite ich eine Prüfung mit dem Safe Exam Browser (SEB) vor? >](../../../manual_how-to/SEB/SEB.de.md)
+[Wie bereite ich eine Prüfung mit dem Safe Exam Browser (SEB) vor? >](../../../manual_how-to/SEB/SEB.de.md)<br>
+[Kurseditor: Übersicht >](../Course_Editor/index.de.md)
 
 [Zum Seitenanfang ^](#Assessment_Management)

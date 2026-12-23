@@ -284,7 +284,7 @@ Das Recht "Mitglieder-Verwaltung" schliesst die Gruppen-Verwaltung ein, auch wen
 
 Mit diesem Recht öffnen Mitglieder den Kurseditor im Menü "Administration" des Kurses. Kursmitglieder wie Betreuer:innen bearbeiten damit den Kurs und konfigurieren oder ergänzen Kursbausteine. Neue Kurse oder Lernressourcen erstellen sie damit nicht. Im selben Menü öffnen sie zusätzlich "Einstellungen", "Dateien", "Lernbereich", "Prüfungsverwaltung", "Erinnerung" und "Termine und Absenzen", die drei letzten nur, wenn die zugehörige Funktion eingeschaltet ist.<br>
 Ein Kurs, den eine Person über dieses Recht bearbeitet, ohne Besitzer:in zu sein, erscheint nicht in ihrem Autorenbereich, auch wenn sie sonst Autorenrechte hat. Sie öffnet den Kurs stattdessen in der Hauptnavigation unter "Kurse" und findet den Kurseditor im Menü "Administration". Betreuer:innen und Teilnehmer:innen sehen den Kurs auch in diesem Fall erst, wenn die Besitzer:innen ihn veröffentlicht haben.<br>
-[Mehr zum Kurseditor >](../../learningresources/General_Configuration_of_Course_Elements.de.md)
+[Mehr zum Kurseditor >](../../learningresources/Course_Editor/index.de.md)
 
 
 #### Datenarchivierung {: #archive_tool}

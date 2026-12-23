@@ -46,5 +46,8 @@ What participants see of the portfolio and how they work with their binders is d
 [Course Element "Portfolio task" >](../learningresources/Course_Element_Portfolio_Task.md)<br>
 [User tools: Portfolio 2.0 >](../personal_menu/Portfolio/index.md)
 
+**Further reading**<br>
+[Portfolio 2.0 template >](Portfolio_template/index.md)
+
 [To the top of the page ^](#portfolio_template_creation)
 

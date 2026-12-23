@@ -67,7 +67,7 @@ If people are to sign up for a group themselves, for example for a study group o
 
 As soon as an offer exists, the group appears under `Groups > Published groups`. There users book it with "Join", see [Become a group member](../../groups/Group_Membership.md). Groups do not appear in the catalog.
 
-[More about offers of a group >](../../groups/Group_Administration/index.md#booking)
+[More about offers of a group >](../../groups/Share/index.md#booking)
 
 [To the top of the page ^](#what_is_offered)
 
@@ -100,7 +100,7 @@ Adapt the metadata and description of this course to the learning resource it co
 [Coaching - Pending memberships >](../../area_modules/Coaching_Pending_Memberships.md)<br>
 [Cancellation >](Offer_Cancellation.md)<br>
 [Become a group member >](../../groups/Group_Membership.md)<br>
-[Group Administration >](../../groups/Group_Administration/index.md)
+[Share a group >](../../groups/Share/index.md)
 
 **Further reading**<br>
 [User tools: Booking orders >](../../personal_menu/Bookings.md)<br>

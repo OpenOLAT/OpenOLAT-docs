@@ -46,5 +46,8 @@ Was Teilnehmende vom Portfolio sehen und wie sie mit ihren Mappen arbeiten, besc
 [Kursbaustein "Portfolioaufgabe" >](../learningresources/Course_Element_Portfolio_Task.de.md)<br>
 [Persönliche Werkzeuge: Portfolio 2.0 >](../personal_menu/Portfolio/index.de.md)
 
+**Weiterführend**<br>
+[Portfolio 2.0 Vorlage >](Portfolio_template/index.de.md)
+
 [Zum Seitenanfang ^](#portfolio_template_creation)
 

@@ -5,7 +5,7 @@
 :octicons-device-camera-video-24: **Video-Einführung**: [Admin-Funktionen](<https://www.youtube.com/embed/rWPcz6udUrI>){:target="_blank"}
 
 
-Wollen Sie einen Kurs aufbauen, einrichten oder auswerten, öffnen Sie im Kurs links oben den Button "Administration". Das Menü bündelt alles, was Sie vor und während der Durchführung am Kurs bearbeiten, konfigurieren und verwalten. Als Besitzer:in des Kurses sehen Sie alle Menüpunkte, ebenso Administrator:innen und [Lernressourcenverwalter:innen](../../basic_concepts/Roles/index.de.md#org) der Organisation, der der Kurs angehört. Zu den wichtigsten zählen der [Kurseditor](../General_Configuration_of_Course_Elements.de.md) und die [Einstellungen](../Course_Settings/index.de.md).
+Wollen Sie einen Kurs aufbauen, einrichten oder auswerten, öffnen Sie im Kurs links oben den Button "Administration". Das Menü bündelt alles, was Sie vor und während der Durchführung am Kurs bearbeiten, konfigurieren und verwalten. Als Besitzer:in des Kurses sehen Sie alle Menüpunkte, ebenso Administrator:innen und [Lernressourcenverwalter:innen](../../basic_concepts/Roles/index.de.md#org) der Organisation, der der Kurs angehört. Zu den wichtigsten zählen der [Kurseditor](../Course_Editor/index.de.md) und die [Einstellungen](../Course_Settings/index.de.md).
 
 [Betreuer:innen](../../basic_concepts/Roles/index.de.md#coach) sehen den Button "Administration" ebenfalls, im Menü aber nur die Menüpunkte für die Betreuung, zum Beispiel das [Bewertungswerkzeug](../Assessment_tool_overview/index.de.md). Personen mit einzelnen Rechten aus dem [Bereich "Rechte" der Mitgliederverwaltung](../Members_management.de.md#section_rights) sehen die Menüpunkte zu diesen Rechten.
 
@@ -60,7 +60,7 @@ Suchen Sie einen Menüpunkt, sagt Ihnen die Übersicht in einem Satz, wozu er di
 
 | Menüpunkt | Wozu |
 |---|---|
-| [Kurseditor](../General_Configuration_of_Course_Elements.de.md) | Den Kurs aufbauen: Kursbausteine hinzufügen und konfigurieren. |
+| [Kurseditor](../Course_Editor/index.de.md) | Den Kurs aufbauen: Kursbausteine hinzufügen und konfigurieren. |
 | [Dateien](../Storage_folder.de.md) | Den Ablageordner des Kurses öffnen und den Speicherverbrauch des Kurses prüfen. Dateien, die Sie mit anderen teilen, verwalten Sie im [File Hub](../../personal_menu/File_Hub.de.md) oder im [Media Center](../../personal_menu/Media_Center.de.md). |
 
 **Kurs durchführen und Teilnehmende betreuen**
@@ -155,7 +155,8 @@ Den Menüpunkt gibt es nur in herkömmlichen Kursen. Im Menü folgt er auf "Als 
 
 [Toolbar >](../Course_Settings_Toolbar.de.md)<br>
 [Toolbar: Infoseite >](../Info_page.de.md)<br>
-[Rollen und Rechte: Welche Rollen gibt es? >](../../basic_concepts/Roles/index.de.md)
+[Rollen und Rechte: Welche Rollen gibt es? >](../../basic_concepts/Roles/index.de.md)<br>
+[Toolbar eines Kurses: Übersicht >](../Toolbar/index.de.md)
 
 **youtube**<br>
 [Admin-Funktionen](<https://www.youtube.com/embed/rWPcz6udUrI>)

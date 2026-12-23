@@ -113,7 +113,9 @@ Settings that are not editable anyway remain so in the edit mode, for example "M
 [Deleting, Moving and Copying Course Elements >](../Deleting_Moving_and_Copying_Course_Elements.md)<br>
 [Course editor tools >](../Using_additional_Course_Editor_Tools.md)<br>
 [Assessment of learners >](../Assessment_of_learners.md)<br>
-[Levels/Grading >](../Assessment_translate_points_in_grades.md)
+[Levels/Grading >](../Assessment_translate_points_in_grades.md)<br>
+[General functions of all learning resources >](../General_Functions/index.md)<br>
+[Editing course elements: Overview >](../Course_Editor_Elements/index.md)
 
 **youtube**<br>
 [What are course elements?](<https://www.youtube.com/embed/JM6iSrfkHog>)<br>

@@ -41,7 +41,9 @@ Der Kursbaustein zeigt den Podcast unabhängig vom Status der Lernressource, als
 
 [Kursbaustein "Podcast" >](../Course_Element_Podcast.de.md)<br>
 [Podcasts anhören und ansehen >](../Podcast_listen_and_watch.de.md)<br>
+[Audio >](../Audio/index.de.md)<br>
 [Mitgliederverwaltung >](../Members_management.de.md)<br>
-[Angebotsarten >](../Offer_Types.de.md)
+[Angebotsarten >](../Offer_Types.de.md)<br>
+[Allgemeine Funktionen aller Lernressourcen >](../General_Functions/index.de.md)
 
 [Zum Seitenanfang ^](#overview)

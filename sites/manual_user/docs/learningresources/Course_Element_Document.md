@@ -43,7 +43,7 @@ You upload a file in one of two ways:
 Under "Select existing document", you select a file that already exists:
 
 * **From storage folder**: a file that is stored in the storage folder of the course.
-* **From learning resource repository**: a file that is uploaded as a learning resource.
+* **From learning resource repository**: a file that is uploaded as a learning resource, for example a PDF or the learning resource [Audio](Audio/index.md).
 
 ### Create a file {: #create_file}
 
@@ -104,6 +104,7 @@ With these permissions you implement various scenarios, including collaborative 
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[Audio >](Audio/index.md)<br>
 [Knowledge transfer >](Course_Elements/Knowledge_Transfer/index.md)<br>
 [External Tools: Overview >](../../manual_admin/administration/External_Tools_-_Administration/index.md)<br>
 [Course Element "Video" >](../learningresources/Course_Element_Video.md)<br>

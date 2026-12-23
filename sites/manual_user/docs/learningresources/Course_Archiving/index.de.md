@@ -260,6 +260,7 @@ Hier kann der Chatverlauf als xlsx-Datei exportiert und auch gelöscht werden.
 **Weiterführend**<br>
 [Logfiles: Aufzeichnung der Kursaktivitäten >](../Record_of_Course_Activities.de.md)<br>
 [Löschen (eines Kurses/einer Lernressource) >](../Course_Delete.de.md)<br>
-[Bewertungswerkzeug - Übersicht >](../Assessment_tool_overview/index.de.md)
+[Bewertungswerkzeug - Übersicht >](../Assessment_tool_overview/index.de.md)<br>
+[Kurseditor: Übersicht >](../Course_Editor/index.de.md)
 
 [Zum Seitenanfang ^](#course_archiving)

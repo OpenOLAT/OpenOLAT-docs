@@ -40,3 +40,10 @@ Auf den nächsten Seiten erfahren Sie:
 * Wie man [Lernpfadkurse erstellt](../Creating_learning_path_courses.de.md)
 * Welche Möglichkeiten im [Kurseditor und besonders im Tab "Lernpfad"](../Learning_path_course_Course_editor.de.md) zur Verfügung stehen
 * Wie sich der Lernpfadkurs in der [Teilnehmer:innenansicht](../Learning_path_course_Participant_view.de.md) zeigt.
+
+## Weiterführende Informationen {: #further_information}
+
+[Toolbar eines Kurses: Übersicht >](../Toolbar/index.de.md)<br>
+[Kurs-Administration: Übersicht >](../Administration/index.de.md)
+
+[Zum Seitenanfang ^](#learning_path_course)

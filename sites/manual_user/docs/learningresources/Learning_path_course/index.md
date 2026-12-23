@@ -39,3 +39,10 @@ On the next pages you will learn:
 * How to [create learning path courses](../Creating_learning_path_courses.md)
 * Which options are available in the [course editor and especially in the "Learning path" tab](../Learning_path_course_Course_editor.md)
 * How the learning path course appears in the [participant view](../Learning_path_course_Participant_view.md).
+
+## Further information {: #further_information}
+
+[Toolbar of a course: Overview >](../Toolbar/index.md)<br>
+[Course Administration: Overview >](../Administration/index.md)
+
+[To the top of the page ^](#learning_path_course)

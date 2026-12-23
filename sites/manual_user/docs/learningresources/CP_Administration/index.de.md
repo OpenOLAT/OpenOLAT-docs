@@ -1,26 +1,59 @@
-# CP-Lerninhalt: Administration {: #cp_administration}
+# CP-Lerninhalt {: #cp_administration}
 
-Einen CP-Lerninhalt erstellen Sie einmal und binden ihn danach in beliebig viele Kurse ein. Im Menü "Administration" des CP-Lerninhalts bearbeiten Sie seine Seiten, legen fest, wie OpenOlat sie anzeigt, und kopieren, exportieren oder löschen den Lerninhalt. Das Menü sehen Besitzer:innen der Lernressource, Lernressourcenverwalter:innen und Administrator:innen.
+Mit einem CP-Lerninhalt stellen Sie ein Lernmodul bereit, das aus mehreren Seiten mit eigener Navigation besteht. Sie erstellen es einmal, binden es danach in beliebig viele Kurse ein und verwenden es bei Bedarf auch in einer anderen Lernplattform.
 
-Das Menü "Administration" enthält diese Einträge:
+## Steckbrief
 
-* **Einstellungen**: siehe [Einstellungen](#settings).
-* **Mitgliederverwaltung**: Hier tragen Sie weitere Besitzer:innen ein. Bei eigenständiger Verwendung verwalten Sie hier auch Betreuer:innen und Teilnehmer:innen, siehe [Mitgliederverwaltung](../Members_management.de.md).
-* **Inhalt editieren**: öffnet den CP Editor, siehe [Inhalt editieren](#edit_content).
-* **Angebotsarten**: nur aktiv, wenn der CP-Lerninhalt buchbar konfiguriert ist, siehe [Angebotsarten](../Offer_Types.de.md).
-* **Weitere Einträge**: "Kopieren", "Inhalt exportieren", "Über diesen CP-Lerninhalt" und "Löschen" funktionieren wie bei allen Lernressourcen, siehe [Detailansicht einer Lernressource](../Detailed_View_of_Learning_Resources.de.md). "Inhalt exportieren" lädt den CP-Lerninhalt als ZIP-Datei herunter.
+Name | CP-Lerninhalt
+---------|----------
+Icon | :o_icon_o_FileResource-IMSCP_icon:
+Verfügbar seit | Release 7.1 oder früher
+Zweck | Ein Lernmodul aus mehreren Seiten erstellen und in mehreren Kursen nutzen
+Im Kurs | Kursbaustein "CP-Lerninhalt"
+Spezialität / Hinweis | Die Lernressource "SCORM 1.2" trägt dasselbe Symbol. Zeigen Sie im Autorenbereich mit der Maus auf das Symbol, nennt OpenOlat den Namen des Typs.
+
+CP steht für Content Packaging, ein standardisiertes E-Learning-Format des [IMS bzw. 1EdTech Consortium](https://de.wikipedia.org/wiki/IMS_Content_Packaging "IMS bzw. 1EdTech Consortium"). OpenOlat unterstützt IMS CP 1.1. Haben Sie ein fertiges Paket aus einem Autorenwerkzeug im Format SCORM, nutzen Sie dafür die Lernressource [SCORM 1.2](../SCORM_Administration.de.md).
+
+Einen neuen CP-Lerninhalt legen Sie unter `Autorenbereich > Erstellen > CP-Lerninhalt` an und füllen ihn im [CP Editor](../CP_Editor.de.md) mit Seiten. Ein vorhandenes CP-Paket laden Sie als ZIP-Datei hoch: `Autorenbereich > Datei importieren`. In einen Kurs binden Sie den CP-Lerninhalt mit dem [Kursbaustein "CP-Lerninhalt"](../Course_Element_CP_Learning_Content.de.md) ein.
 
 [Zum Seitenanfang ^](#cp_administration)
 
 ---
 
 
-## Inhalt editieren {: #edit_content}
+## Menü "Administration" {: #administration}
 
-Die Seiten und die Struktur des CP-Lerninhalts bearbeiten Sie im CP Editor. Sie öffnen ihn unter:<br>
-`CP-Lerninhalt > Administration > Inhalt editieren`
+Im Menü "Administration" des CP-Lerninhalts bearbeiten Sie seine Seiten und legen fest, wie OpenOlat sie anzeigt und wer den CP-Lerninhalt verwenden darf. Das Menü sehen Besitzer:innen der Lernressource sowie Personen mit der [Organisationsrolle](../../basic_concepts/Roles/index.de.md#org) Lernressourcenverwalter:in oder Administrator:in. Für "Kopieren" und "Löschen" brauchen Sie auch als Besitzer:in die Rolle Autor:in, Lernressourcenverwalter:in oder Administrator:in, und zwar in der Organisation, der die Lernressource zugeordnet ist. Fehlen Ihnen die beiden Menüpunkte, wenden Sie sich an Ihre Organisation.
 
-Wie Sie im CP Editor Seiten hinzufügen, importieren, verschieben und bearbeiten, beschreibt die Seite [CP Editor](../CP_Editor.de.md). Verwaltet ein externes System den Inhalt, ist der Eintrag nicht anwählbar.
+Die Tabellen folgen dem Menü: Jede Tabelle entspricht einer Gruppe, die das Menü mit einer Linie abtrennt. Die Titel über den Tabellen stehen nur hier im Handbuch.
+
+**CP-Lerninhalt einrichten und Mitglieder verwalten**
+
+Menüpunkt | Wozu
+---------|----------
+[Einstellungen](#settings) | Titel und Beschreibung, Freigabe, Speicherplatz und Anzeige festlegen.
+[Mitgliederverwaltung](../Members_management.de.md) | Weitere Besitzer:innen eintragen. Bei eigenständiger Verwendung verwalten Sie hier auch Betreuer:innen und Teilnehmer:innen.
+
+**Inhalt bearbeiten und weitergeben**
+
+Menüpunkt | Wozu
+---------|----------
+<a id="edit_content"></a>[Inhalt editieren](../CP_Editor.de.md) | Seiten im CP Editor hinzufügen, importieren, verschieben und bearbeiten. Verwaltet ein externes System den Inhalt, ist der Menüpunkt nicht anwählbar.
+[Angebotsarten](../Offer_Types.de.md) | Sehen, wer den CP-Lerninhalt über ein Angebot gebucht hat. Aktiv ist der Menüpunkt nur, wenn ein solches Angebot besteht.
+[Kopieren](../Course_Copy.de.md) | Eine Kopie des CP-Lerninhalts anlegen, etwa als Ausgangspunkt für ein ähnliches Modul.
+[Inhalt exportieren](../Export_Content.de.md) | Den CP-Lerninhalt als ZIP-Datei herunterladen, als Sicherung oder für den Import in eine andere OpenOlat-Instanz.
+
+**Angaben zum CP-Lerninhalt nachschlagen**
+
+Menüpunkt | Wozu
+---------|----------
+[Über diesen CP-Lerninhalt](../Technical_Information_on_Resources_and_Usage.de.md) | Nachschlagen, welche ID der CP-Lerninhalt hat, wem er gehört und in welchen Kursen er eingebunden ist.
+
+**CP-Lerninhalt löschen**
+
+Menüpunkt | Wozu
+---------|----------
+[Löschen](../Course_Delete.de.md) | Den CP-Lerninhalt löschen. Er steht danach im Autorenbereich im Tab "Gelöscht", sein Inhalt lässt sich von dort wiederherstellen.
 
 [Zum Seitenanfang ^](#cp_administration)
 
@@ -32,25 +65,27 @@ Wie Sie im CP Editor Seiten hinzufügen, importieren, verschieben und bearbeiten
 Die Einstellungen öffnen Sie unter:<br>
 `CP-Lerninhalt > Administration > Einstellungen`
 
-Die Tabs erscheinen in dieser Reihenfolge:
+Die Einstellungspunkte folgen der Reihenfolge der Tabs:
 
-* **Metadaten**: siehe [Kurseinstellungen - Tab Metadaten](../Course_Settings_Metadata.de.md).
-* **Info**: siehe [Kurseinstellungen - Tab Info](../Course_Settings_Info.de.md).
-* **Freigabe**: siehe [Kurseinstellungen - Tab Freigabe](../Course_Settings_Share/index.de.md).
-* **Katalog**: nur wenn der Katalog in der Version 1 eingeschaltet ist und der CP-Lerninhalt den Verwendungszweck "Eigenständig" hat, siehe [Kurseinstellungen - Tab Katalog](../Course_Settings_Catalog.de.md).
-* **Quota**: siehe [unten](#tab_quota).
-* **Layout**: siehe [unten](#tab_layout).
-* **Optionen**: der Zugriff für Teilnehmende im Status "Beendet", siehe [Kurseinstellungen - Tab Optionen](../Course_Settings_Options.de.md). Der Tab fehlt, wenn im Tab "Freigabe" der Verwendungszweck "Einbindung" gewählt ist.
+Einstellungspunkt | Wozu
+---------|----------
+[Metadaten](../Course_Settings_Metadata.de.md) | Angaben wie Autor:innen, Sprache, Zeitaufwand und Lizenz hinterlegen.
+[Info](../Course_Settings_Info.de.md) | Titel, Beschreibung und Bild für die Infoseite festlegen.
+[Freigabe](../Course_Settings_Share/index.de.md) | Festlegen, wer den CP-Lerninhalt verwenden darf und ob er in Kurse eingebunden oder eigenständig angeboten wird.
+[Katalog](../Course_Settings_Catalog.de.md) | Den CP-Lerninhalt in den Katalog eintragen. Der Tab erscheint nur, wenn der Katalog in der Version 1 eingeschaltet und der Verwendungszweck "Eigenständig" gewählt ist.
+[Quota](#tab_quota) | Den Speicherplatz (Quota) begrenzen. Den Tab sehen nur einige Rollen, siehe [Tab "Quota"](#tab_quota).
+[Layout](#tab_layout) | Festlegen, wie OpenOlat die Seiten anzeigt.
+[Optionen](../Course_Settings_Options.de.md) | Festlegen, ob Teilnehmende noch Zugriff haben, wenn der CP-Lerninhalt den Status "Beendet" hat. Der Tab fehlt, wenn im Tab "Freigabe" der Verwendungszweck "Einbindung" gewählt ist.
 
-Die Seiten zu den Kurseinstellungen gelten für alle Lernressourcen. Einzelne Felder dort gibt es nur bei Kursen, das steht jeweils beim Feld.
+Die Links führen zu den Kurseinstellungen. Was dort steht, gilt auch für den CP-Lerninhalt; Felder, die es nur bei Kursen gibt, sind dort gekennzeichnet.
 
 ### Tab "Quota" {: #tab_quota}
 
 Bilder, Videos und PDF-Dateien lassen einen CP-Lerninhalt schnell wachsen. Im Tab "Quota" legen Sie fest, wie viel Speicherplatz er höchstens belegen darf: "Quota (KB)" begrenzt den ganzen Lerninhalt, "Upload-Limite (KB)" eine einzelne hochgeladene Datei.
 
-Unter den Feldern listet der Tab die systemweiten "Default Quotas" und hebt die Zeile "Lernressourcen" hervor. Dieser Standardwert gilt, solange der CP-Lerninhalt keine eigene Quota hat. Mit "Auf Default Quota zurücksetzen" gilt wieder der Standardwert. Die Standardwerte legen Systemadministrator:innen fest, siehe [Dateien und Ordner](../../../manual_admin/administration/Files_and_Folders.de.md#files_and_folders_quotas).
+Den Tab sehen Administrator:innen, Systemadministrator:innen, Lernressourcenverwalter:innen, Benutzerverwalter:innen und Rollenverwalter:innen. Brauchen Sie als Autor:in mehr Speicherplatz, wenden Sie sich an Ihre Organisation.
 
-Den Tab "Quota" sehen nur Administrator:innen, Systemadministrator:innen, Lernressourcenverwalter:innen, Benutzerverwalter:innen und Rollenverwalter:innen.
+Unter den Feldern listet der Tab die systemweiten "Default Quotas" und hebt die Zeile "Lernressourcen" hervor. Ohne eigene Quota gilt für den CP-Lerninhalt dieser Standardwert. Mit "Auf Default Quota zurücksetzen" stellen Sie ihn wieder her. Die Standardwerte legen Systemadministrator:innen fest, siehe [Dateien und Ordner](../../../manual_admin/administration/Files_and_Folders.de.md#files_and_folders_quotas).
 
 ### Tab "Layout" {: #tab_layout}
 
@@ -66,10 +101,15 @@ Der Tab zeigt dieselben Felder wie der Tab "Anzeige Inhalt" im Kursbaustein "HTM
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[CP-Lerninhalt erstellen >](../CP_Editor.de.md)<br>
+[Kursbaustein "CP-Lerninhalt" >](../Course_Element_CP_Learning_Content.de.md)<br>
+[Rollen und Rechte: Welche Rollen gibt es? >](../../basic_concepts/Roles/index.de.md)<br>
 [Mitgliederverwaltung >](../Members_management.de.md)<br>
 [Angebotsarten >](../Offer_Types.de.md)<br>
-[Detailansicht einer Lernressource >](../Detailed_View_of_Learning_Resources.de.md)<br>
-[CP Editor >](../CP_Editor.de.md)<br>
+[Kopieren (eines Kurses) >](../Course_Copy.de.md)<br>
+[Inhalt exportieren >](../Export_Content.de.md)<br>
+[Über diesen Kurs: Technische Informationen und Verwendung >](../Technical_Information_on_Resources_and_Usage.de.md)<br>
+[Löschen (eines Kurses/einer Lernressource) >](../Course_Delete.de.md)<br>
 [Kurseinstellungen - Tab Metadaten >](../Course_Settings_Metadata.de.md)<br>
 [Kurseinstellungen - Tab Info >](../Course_Settings_Info.de.md)<br>
 [Kurseinstellungen - Tab Freigabe >](../Course_Settings_Share/index.de.md)<br>
@@ -79,7 +119,7 @@ Der Tab zeigt dieselben Felder wie der Tab "Anzeige Inhalt" im Kursbaustein "HTM
 [Kursbaustein "HTML-Seite" >](../Course_Element_HTML_Page.de.md)
 
 **Weiterführend**<br>
-[Kursbaustein "CP-Lerninhalt" >](../Course_Element_CP_Learning_Content.de.md)<br>
+[SCORM 1.2 >](../SCORM_Administration.de.md)<br>
 [Wie erstelle ich ein Content Package? >](../../../manual_how-to/content_package/content_package.de.md)
 
 [Zum Seitenanfang ^](#cp_administration)

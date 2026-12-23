@@ -9,6 +9,9 @@ Dieses Kapitel enthält Anleitungen zu Technologien, die bei der Arbeit mit Open
 ## Weiterführende Informationen {: #further_information}
 
 [Ordnerkonzept >](../Folder_Concept/index.de.md)<br>
-[Barrierefreiheit: Grundsätze >](../Accessibility_Principals.de.md)
+[Barrierefreiheit: Grundsätze >](../Accessibility_Principals.de.md)<br>
+[Voraussetzungen >](../Requirements/index.de.md)<br>
+[Konto >](../Account/index.de.md)<br>
+[Übergreifende Funktionen >](../Platform_features/index.de.md)
 
 [Zum Seitenanfang ^](#supported_technologies)

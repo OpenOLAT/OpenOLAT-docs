@@ -22,7 +22,7 @@ Which tabs you see depends on your role and on the group. The conditions are giv
 
 Whoever sees the entry "Administration" sees two more entries below it, depending on the group:
 
-* **Booking orders**: If a person signs up for the group themselves via an offer, OpenOlat lists this as a booking order. Here you see all booking orders of the group, each with its [status](../../learningresources/Offer_Types.md#order_status). The entry appears as soon as the group has an offer in the ["Share" tab](#booking).
+* **Booking orders**: If a person signs up for the group themselves via an offer, OpenOlat lists this as a booking order. Here you see all booking orders of the group, each with its [status](../../learningresources/Offer_Types.md#order_status). The entry appears as soon as the group has an offer in the ["Share" tab](../Share/index.md#booking).
 * **Invitations**: Here you see all people without an OpenOlat account who have received an invitation to the group via "Invite external members", see ["Members" tab](#member_list). The entry appears as soon as the group has at least one invitation.
 
 You edit or delete several groups at once in the list of groups: [Group Management](../../area_modules/Group_Management.md)
@@ -123,39 +123,11 @@ A group can be linked to any number of courses, and a course to several groups. 
 
 ## Tab Share {: #booking}
 
-In the tab "Share" you define how people get into the group without your intervention. With an offer, interested people sign up themselves as participants. In addition, you share the group here with another learning management system (see below).
+In the tab "Share" you define how people get into the group without your intervention. With an offer, interested people sign up themselves. Via the LTI share, people open the group from another learning management system, for example from Moodle.
 
-Groups with an offer are particularly suitable if:
+[See details >](../Share/index.md)
 
-* you offer projects or course-independent training,
-* you collect people you want to assign to a course later,
-* the number of participants is limited and the group takes over the organisation, also with moving up automatically.
-
-With "Add offer" you create an offer and choose the offer type. For groups, these offer types are available:
-
-  * :material-key-variant: **Access code**: Only people who know the code book the group. You define the code yourself and pass it on. The person enters it before opening the group for the first time. You limit an offer with access code to a period if required.
-  * :material-gift: **Freely available**: All users book the group without a code and thus become participants. You also limit the free access to a period if required.
-  * :o_icon_o_ac_paypal_icon: **PayPal Checkout**: The booking costs an amount that the person pays with a PayPal account or a credit card (Visa/Mastercard). The offer type is available if the system administration has switched on PayPal Checkout and you have the role author, learning resource manager or administrator. Waiting list and PayPal Checkout exclude each other: PayPal Checkout is available as long as the waiting list is switched off in the tab "Description", and the waiting list as long as no offer with payment exists.
-
-You can also set up several offers that apply side by side. An example: "Freely available" during the first two days, then only with access code or against payment. If two offers overlap in time, interested people choose one of them. You can change an existing offer at any time.
-
-As soon as an offer exists, the group appears in the tab "[Published groups](../Group_Membership.md)" under `Groups > Published groups`, where others find and book it. A group can be booked as long as it has the status "Active", see tab "Group Life Cycle" below [:octicons-tag-16:{ title="from Release 20.0.0 (OO-7272)" }](https://track.frentix.com/issue/OO-7272). For a group without an offer, coaches add the members in the tab "Members".
-
-Whoever has booked a group is on the list of participants. From then on, only this list decides about access to the group, also after the offer has expired.
-
-If you remove a person from the group, they book the group again via an offer that is still valid. To prevent a new booking, change or remove the offer.
-
-!!! tip "Tip"
-
-    Delete offers you no longer need, or limit them in time.
-
-### LTI 1.3 access configuration [:octicons-tag-16:{ title="from Release 15.5 (OO-5206)" }](https://track.frentix.com/issue/OO-5206) {: #lti_access_configuration}
-
-Below the offers, the tab shows the area "LTI 1.3 access configuration". With it, you bring people from another learning management system, for example from Moodle, directly into the group: [Configure LTI access to a group](../LTI_Share_groups.md)
-
-Administrators and group managers see the area if the LTI configuration of the system administration allows their role. Coaches with the role author see it if the LTI release applies to all groups or is switched on for this group in the tab "Options".
-
-## Tab Group Life Cycle [:octicons-tag-16:{ title="from Release 16.1.0 (OO-5190)" }](https://track.frentix.com/issue/OO-5190)
+## Tab Group Life Cycle [:octicons-tag-16:{ title="from Release 16.1.0 (OO-5190)" }](https://track.frentix.com/issue/OO-5190) {: #life_cycle}
 
 In the tab "Group Life Cycle" you see the status of the group, when it was created, when it was last used and when the next inactivation or deletion is planned. Here you set an active group inactive, delete an inactive group or reactivate it. With "Exclude from the automatic methods" you exclude the group from the automatic group life cycle, for example a group that must exist permanently.
 
@@ -191,7 +163,7 @@ The tab only exists if the system administration has defined for invitations or 
 [Leave a group >](../Leave_a_Group.md)<br>
 [Become a group member >](../Group_Membership.md)<br>
 [Course elements in the Course editor >](../../learningresources/General_Configuration_of_Course_Elements.md)<br>
-[Configure LTI access to a group >](../LTI_Share_groups.md)<br>
+[Share a group >](../Share/index.md)<br>
 [Automatic Group Life Cycle >](../../../manual_admin/administration/Automatic_Group_Lifecycle.md)
 
 **Further reading**<br>

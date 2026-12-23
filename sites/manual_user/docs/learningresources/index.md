@@ -25,16 +25,16 @@ You add a new learning resource in the authoring area in one of three ways:
 | <a id="resource_folder"></a>:o_icon_o_FileResource-SHAREDFOLDER_icon: [Resource folder](Resource_Folder.md) | Provides the same files in several courses; in the course under `Course > Administration > Settings > Options`. |
 | <a id="blog"></a>:o_icon_o_FileResource-BLOG_icon: [Blog](Blog/index.md) | Publishes entries in chronological order, for example as an online journal; in the course with the course element "Blog" or in the toolbar, the bar with the course tools at the top of the course. |
 | <a id="podcast"></a>:o_icon_o_FileResource-PODCAST_icon: [Podcast](Podcast/index.md) | Provides audio and video files as episodes; in the course with the course element "Podcast". |
-| :o_icon_o_FileResource-IMSCP_icon: [CP learning content](#cp-content) | Shows learning content in the standard format IMS Content Packaging, which other learning platforms also read; in the course with the course element "CP learning content". |
+| <a id="cp-content"></a>:o_icon_o_FileResource-IMSCP_icon: [CP learning content](CP_Administration/index.md) | Shows learning content in the standard format IMS Content Packaging, which other learning platforms also read; in the course with the course element "CP learning content". |
 | <a id="wiki"></a>:o_icon_o_FileResource-WIKI_icon: [Wiki](Wiki.md) | Lets several people write and revise pages together, for example as a knowledge base; in the course with the course element "Wiki" or in the toolbar. |
-| :o_icon_o_BinderTemplate_icon: [Portfolio 2.0 template](#portfolio) | Specifies the assignments of a binder in which participants collect their work; in the course with the course element "Portfolio task". |
+| <a id="portfolio"></a>:o_icon_o_BinderTemplate_icon: [Portfolio 2.0 template](Portfolio_template/index.md) | Specifies the assignments of a binder in which participants collect their work; in the course with the course element "Portfolio task". |
 | <a id="glossary"></a>:o_icon_o_FileResource-GLOSSARY_icon: [Glossary](Glossary/index.md) | Collects terms with definitions and shows them directly in the learning content; selected in the course under `Course > Administration > Settings > Options` and switched on in the "Toolbar" tab. |
 | :o_icon_o_FileResource-DOC_icon: [Word](#files) | Creates a Word document directly in OpenOlat, with a document editor switched on; in the course with the course element "Document". |
 | :o_icon_o_FileResource-XLS_icon: [Excel](#files) | Creates an Excel spreadsheet directly in OpenOlat, with a document editor switched on; in the course with the course element "Document". |
 | :o_icon_o_FileResource-PPT_icon: [PowerPoint](#files) | Creates a PowerPoint presentation directly in OpenOlat, with a document editor switched on; in the course with the course element "Document". |
-| :o_icon_o_FileResource-SCORMCP_icon: [SCORM 1.2](#scorm) | Brings a learning package in the standard format SCORM 1.2 into OpenOlat via "Import file"; in the course with the course element "SCORM 1.2". |
+| <a id="scorm"></a>:o_icon_o_FileResource-SCORMCP_icon: [SCORM 1.2](SCORM_Administration.md) | Brings a learning package in the standard format SCORM 1.2 into OpenOlat via "Import file"; in the course with the course element "SCORM 1.2". |
 | :o_icon_o_FileResource-VIDEO_icon: [Video](Learning_resource_Video.md) | Brings a video in the MP4 format into OpenOlat via "Import file"; in the course with the course elements "Video" and "Video task". |
-| :o_icon_o_FileResource-SOUND_icon: [Audio](#audio) | Brings an audio file such as MP3 or WAV into OpenOlat via "Import file"; in the course with the course element "Document". |
+| <a id="audio"></a>:o_icon_o_FileResource-SOUND_icon: [Audio](Audio/index.md) | Brings an audio file such as MP3 or WAV into OpenOlat via "Import file"; in the course with the course element "Document". |
 | :o_icon_o_FileResource-FILE_icon: [Other files](#files) | Brings PDFs, images, movies and other files into OpenOlat via "Import file"; in the course PDFs and images with the course element "Document". |
 
 The "Type" column in the authoring area shows each learning resource with its icon. If you point to the icon with the mouse, OpenOlat shows the name of the type. This is how you distinguish CP learning content and SCORM 1.2, which both have the icon of an archive. The graduation cap stands for a glossary. In this column, a template has the icon of a course, and you recognise it by the value "Template" in the "Usage" column. You show this column via the cogwheel "Displayed columns".
@@ -51,59 +51,9 @@ If an entry is missing for you, contact your organisation.
 
 ---
 
-## Individual learning resources in detail {: #single_learningresources}
+<a id="single_learningresources"></a>
 
-For CP learning content, Portfolio 2.0 template, SCORM 1.2, audio and files, you read here what they contain and how you use them; the other entries of the table lead to a page of their own.
-
-### CP learning content {: #cp-content}
-
-:o_icon_o_FileResource-IMSCP_icon:
-
-CP learning content consists of pages with their own navigation and can be used in OpenOlat and in other learning platforms. CP stands for Content Packaging, a standardized e-learning format of the [IMS resp. 1EdTech Consortium](http://www.imsglobal.org/ "IMS resp. 1EdTech Consortium"). OpenOlat supports IMS CP 1.1.
-
-How to set up CP learning content and edit its pages is described on the page [Create CP learning content](CP_Editor.md). You embed it in a course with the [course element "CP learning content"](Course_Element_CP_Learning_Content.md).
-
-[To the top of the page ^](#learning_resources)
-
----
-
-### Portfolio 2.0 template [:octicons-tag-16:{ title="from Release 11.0 (OO-2304)" }](https://track.frentix.com/issue/OO-2304) {: #portfolio}
-
-:o_icon_o_BinderTemplate_icon:
-
-If all participants are to work on a binder with the same assignments, you specify the assignments in a Portfolio 2.0 template. How to set up a template is described on the page [Portfolio template: Creation](Portfolio_template_Creation.md).
-
-You embed the template in a course with the [course element "Portfolio task"](Course_Element_Portfolio_Task.md). There, the participants collect their binder with "Collect portfolio task" and work on it.
-
-[To the top of the page ^](#learning_resources)
-
----
-
-### SCORM 1.2 {: #scorm}
-
-:o_icon_o_FileResource-SCORMCP_icon:
-
-You can use a SCORM package that you have bought or created with an authoring tool in OpenOlat and in other learning platforms. SCORM stands for "Sharable Content Object Reference Model", a standardized e-learning format of the ["Advanced Distributed Learning Initiative" (ADL)](http://www.adlnet.gov/). OpenOlat supports version 1.2.
-
-You upload the package via "Import file". You embed it in a course with the [course element "SCORM 1.2"](Course_Element_SCORM_Learning_Content.md). How to replace a package with a new version later is described on the page [SCORM 1.2: Administration](SCORM_Administration.md).
-
-[To the top of the page ^](#learning_resources)
-
----
-
-### Audio {: #audio}
-
-:o_icon_o_FileResource-SOUND_icon:
-
-You upload an audio file, for example a recording in the MP3 or WAV format, via "Import file". You embed it in a course with the [course element "Document"](Course_Element_Document.md), and the participants listen to it directly in the course.
-
-Where you record audio directly in OpenOlat is shown on the page [Audio recording](Audio_Recording.md).
-
-[To the top of the page ^](#learning_resources)
-
----
-
-### Office documents and other files {: #files}
+## Office documents and other files {: #files}
 
 :o_icon_o_FileResource-DOC_icon: :o_icon_o_FileResource-XLS_icon: :o_icon_o_FileResource-PPT_icon: :o_icon_o_FileResource-FILE_icon:
 
@@ -124,6 +74,7 @@ You embed Office documents, PDF files and images in a course with the [course el
 **Further reading**<br>
 [Authoring - Overview >](../area_modules/Authoring/index.md)<br>
 [Detailed View of Learning Resources >](Detailed_View_of_Learning_Resources.md)<br>
-[Access configuration >](Access_configuration.md)
+[Access configuration >](Access_configuration.md)<br>
+[General functions of all learning resources >](General_Functions/index.md)
 
 [To the top of the page ^](#learning_resources)
