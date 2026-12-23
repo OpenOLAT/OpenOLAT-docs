@@ -173,7 +173,7 @@ For a course bundle without sub-elements, the courses are attached to the implem
 
 Here you choose between a fixed course and a course template:
 
-- **Add course**: You add an existing course. The dialog only shows courses with the usage "Use in Course Planner". Which other courses it hides is explained in [Which courses the "Add course" dialog shows >](../course_planner_courses/course_planner_courses.md#add_course_dialog)
+- **Add course**: You add an existing course. The dialog only shows courses with the usage "Use in Course Planner". Which other courses it hides is explained in [Which courses the "Select course" dialog shows >](../course_planner_courses/course_planner_courses.md#add_course_dialog)
 - **Add course template**: You add a course with the usage "Template". From it, the Course Planner creates a separate course for this element, manually or through the automation (step 7). The button only exists for element types with "Content" = "Single course".
 
 An element with "Course bundle" carries several courses, but no course template. An element with "No content" does not show the "Content" tab as long as it has no course.
@@ -199,16 +199,27 @@ How you set up an event is shown in step 4 of the guide [Plan a course in severa
 
 ## Step 7: Define the automation {: #automation}
 
-With many modules, the courses should be created at the planned time without you instantiating each course template individually. The automation takes care of this. You can find it under:<br>
+With many modules, the courses should be created from their course templates at the planned time by themselves. The automation takes care of this instantiation.
+
+There are rules on the implementation and on every element below it, and each rule acts on the element in which it is defined. If the course templates are attached to the modules, as in the example, the rules of the modules therefore determine when the courses are created.
+
+You can find the rules of the implementation under:<br>
 `Course Planner > Implementations > "Title of the implementation" > Tab "Settings" > Automation`
 
-Under "Configuration", you choose whether the implementation adopts the rules of its element type or whether you define your own rules with "Override". The first option shows in brackets whether the element type has rules. Enabled automations run once a day, the note above the selection gives the time.
+You can find the rules of a module under:<br>
+`Course Planner > Implementations > "Title of the implementation" > Tab "Structure" > "Title of the module" > Tab "Settings" > Automation`
+
+Under "Configuration", you choose whether the implementation or the module adopts the rules of the element type or whether you define your own rules with "Override". The first option shows in brackets whether the element type has rules. Enabled automations run once a day, the note above the selection gives the time.
 
 !!! warning "Attention"
 
-    The choice "Override" is saved immediately, without a "Save" button. If the element type has no rules, the implementation receives the six predefined rules, and all of them are switched on. Anyone who only wants to take a look switches on the automation this way. You switch off individual rules in the "Active" column.
+    The choice "Override" is saved immediately. If the element type has no rules, you switch on the predefined rules of an implementation with it, even if you only want to take a look. You switch off individual rules in the "Rule" column.
 
-The predefined rules of an implementation:
+    If the element type has rules, you start with a copy of them.
+
+### Rules of the implementation {: #automation_implementation}
+
+An implementation that carries courses itself receives the following six predefined rules. An implementation with "No content" in the element type, in the example the program, only receives the two rules in the context "Implementation". The context "Content" stands for the courses.
 
 | Context | Automation | Target status | Condition |
 |---|---|---|---|
@@ -219,9 +230,20 @@ The predefined rules of an implementation:
 | Content | Status change | Published | Begin of the execution period |
 | Content | Status change | Finished | When status is set to "Canceled" or "Finished" |
 
-The instantiation therefore depends on the status "Confirmed", not on a date. Because the first rule sets this status 7 days before the begin, the courses are created one week before the begin with the predefined rules. If the instantiation itself is to depend on a date, open "Edit automation rule" in the menu of the 3 dots of the rule after "Override". There you set the "Trigger" to "Time-controlled" and choose the interval to the begin of the execution period.
+If the course template is attached to the implementation itself, the course is created one week before the begin with these rules: the first rule sets the status "Confirmed" 7 days before, and this status triggers the instantiation.
 
-Each rule acts on the element in which it is defined. The instantiation of the implementation only creates courses from the course templates of the implementation itself. If the course template is attached to a module, the rules of the module apply, in the module under `Tab "Settings" > Automation`. With the predefined rules, an element instantiates as soon as it has the status "Active". The predefined rule sets this status on the day the execution period of the element begins. The course of a module is therefore only created on the first day of the module, not a week before. If it should be available earlier, select "Override" in the module and adjust the rule.
+For a different time, select "Override" and open the entry "Edit automation rule" in the menu of the 3 dots of the "Instantiation" rule. There you set the "Trigger" to "Time-controlled" and choose the interval to the begin of the execution period.
+
+### Rules of the modules {: #automation_modules}
+
+For the courses of the modules to be created automatically, the element type of the modules needs rules. System administrators switch them on in the element type, see [Automation rules per element type](../../manual_admin/administration/Modules_Course_Planner.md#automation_rules). With the predefined rules for an element, a module receives the status "Active" as soon as its execution period begins. This status triggers the instantiation, so the course is created on the first day of the module. If the module has no execution period of its own, that of the parent element counts.
+
+If the courses should be created earlier, for example one week before the begin, you have two options:
+
+- **For all modules**: System administrators adjust the "Instantiation" rule in the element type. This affects every module that adopts the rules of the element type.
+- **For a single module**: Select "Override" in the module and set the "Instantiation" rule to "Time-controlled", as described above for the implementation.
+
+Only select "Override" in the module once the element type has rules. Otherwise the module receives the predefined rules of an implementation: it changes to "Confirmed" 7 days before the begin instead of to "Active" on the first day, and the course is created with this change.
 
 You can find more about the automation in the user manual under:<br>
 [Configure automation >](../../manual_user/area_modules/Course_Planner_Implementations/Settings/Automation.md#tab_settings_automation)

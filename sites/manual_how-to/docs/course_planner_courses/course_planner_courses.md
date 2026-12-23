@@ -119,7 +119,7 @@ Now select the **"Implementations" tab** and create a new implementation.
 
 Under the "Create" button, you will find a selection of [element types](../../manual_admin/administration/Modules_Course_Planner.md#tab_element_types) that have been defined in the system administration.
 
-![The opened Create menu offers one entry per element type, such as Create new "Lehrgang", plus Create new element](assets/course_planner_curriculum_implementations2_v2_en.png){ class="shadow lightbox" title="Implementations tab of a product · 2026.10.09" }
+![The opened Create menu offers one entry per element type, such as Create "Lehrgang", plus Create new element](assets/course_planner_curriculum_implementations2_v3_en.png){ class="shadow lightbox" title="Implementations tab of a product · 2026.12.23" }
 
 All planned implementations of this product can then be found in the list under this tab. You can select any implementation and customize it according to your requirements.
 

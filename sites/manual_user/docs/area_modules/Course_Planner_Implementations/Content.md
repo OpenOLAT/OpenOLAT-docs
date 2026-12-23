@@ -9,8 +9,14 @@ You find the tab under:<br>
 
 If this implementation needs further courses deviating from the original structure, add them with the "Add course" button at the top right.
 
-The "Add course" dialog only offers courses with the usage "Use in Course Planner". Of these, it shows your own courses, courses shared with the organisation of the product or one of its sub-organisations, and courses that you manage through a role in the course's organisation. It opens on the "My courses" tab. You find courses of other owners in the "Search form" tab. If a course is missing, OpenOlat gives no reason. The three conditions and what to do if a course is missing are described here:<br>
-[Which courses the "Add course" dialog shows >](../../../manual_how-to/course_planner_courses/course_planner_courses.md#add_course_dialog)<br>
+The "Select course" dialog only offers courses with the usage "Use in Course Planner". Of these, it shows:
+
+- your own courses
+- courses shared with the organisation of the product or one of its sub-organisations
+- courses that you manage through a role in the course's organisation, for example as learning resource manager
+
+The dialog opens on the "My courses" tab. You find courses of other owners in the "All" tab or in the "Search" tab. What to check if a course is missing is described here:<br>
+[Which courses the "Select course" dialog shows >](../../../manual_how-to/course_planner_courses/course_planner_courses.md#add_course_dialog)<br>
 [Setting in the courses of the product >](../Course_Planner_Products.md#course_settings)
 
 If it is the first course of the implementation, OpenOlat assigns the existing events of the implementation to this course and reports "The course has been successfully added and the existing events have been assigned to the course." In the process, OpenOlat switches on the Event & absence management in the course if it is still switched off.

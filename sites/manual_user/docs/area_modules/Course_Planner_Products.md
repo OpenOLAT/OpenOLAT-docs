@@ -64,7 +64,7 @@ The reference is also a mandatory field. It distinguishes products with the same
 
 #### Organisation {: #create_product_organisation}
 
-If the "Organisations" module is activated, the organisation is a mandatory field: it restricts the new product to use within a specific organisation. The organisation of the product also decides which courses the "Add course" dialog of an implementation offers. It shows courses with the usage "Use in Course Planner" (see [Setting in the courses of the product](#course_settings)). These include all courses whose [Administrative access](../learningresources/Course_Settings_Share/index.md#section_share_admin_access) names this organisation or one of its sub-organisations, even if you are not a member of the course.
+If the "Organisations" module is activated, the organisation is a mandatory field: it restricts the new product to use within a specific organisation. The organisation of the product also decides which courses the "Select course" dialog of an implementation offers. It shows courses with the usage "Use in Course Planner" (see [Setting in the courses of the product](#course_settings)). These include all courses whose [Administrative access](../learningresources/Course_Settings_Share/index.md#section_share_admin_access) names this organisation or one of its sub-organisations, even if you are not a member of the course.
 
 #### Absences {: #create_product_absence_management}
 
@@ -154,7 +154,7 @@ A product normally comprises several courses. In the settings of each course, th
 * **Use in Course Planner**: administered by the Course Planner, without standalone member management
 * **Template**: template for course content, without standalone member management
 
-If a course is managed via the Course Planner, the usage is "Use in Course Planner". You then manage the members in the [implementation](../../manual_how-to/course_planner_courses/course_planner_courses.md#add_members). The "Add course" dialog of an implementation only offers courses with this usage.
+If a course is managed via the Course Planner, the usage is "Use in Course Planner". You then manage the members in the [implementation](../../manual_how-to/course_planner_courses/course_planner_courses.md#add_members). The "Select course" dialog of an implementation only offers courses with this usage.
 
 In the selected course you will find the usage under:<br>
 `Course > Administration > Settings > Tab "Share" > Section "Usage"`

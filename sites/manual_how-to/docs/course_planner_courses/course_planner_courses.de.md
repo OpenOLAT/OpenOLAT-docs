@@ -120,7 +120,7 @@ Wählen Sie nun den **Tab "Durchführungen"** und erstellen Sie eine neue Durchf
 
 Unter dem Button "Erstellen" finden Sie eine Auswahl an [Elementtypen](../../manual_admin/administration/Modules_Course_Planner.de.md#tab_element_types), die in der System-Administration festgelegt wurden.
 
-![Das geöffnete Menü Erstellen bietet einen Eintrag je Elementtyp an, etwa Neues "Lehrgang" erstellen, und dazu Neues Element erstellen](assets/course_planner_curriculum_implementations2_v2_de.png){ class="shadow lightbox" title="Tab Durchführungen eines Produkts · 2026.10.09" }
+![Das geöffnete Menü Erstellen bietet einen Eintrag je Elementtyp an, etwa "Lehrgang" erstellen, und dazu Neues Element erstellen](assets/course_planner_curriculum_implementations2_v3_de.png){ class="shadow lightbox" title="Tab Durchführungen eines Produkts · 2026.12.23" }
 
 Alle geplanten Durchführungen dieses Produkts finden Sie anschliessend in der Liste unter diesem Tab. Sie können jede Durchführung wählen und sie entsprechend Ihren Wünschen anpassen.
 

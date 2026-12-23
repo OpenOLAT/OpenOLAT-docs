@@ -173,7 +173,7 @@ Bei einem Kurs-Bundle ohne Unterelemente hängen die Kurse an der Durchführung 
 
 Hier wählen Sie zwischen einem festen Kurs und einem Kurstemplate:
 
-- **Kurs hinzufügen**: Sie binden einen bestehenden Kurs ein. Der Dialog zeigt nur Kurse mit dem Verwendungszweck "Verwendung im Course Planner". Welche Kurse er sonst noch ausblendet, erklärt [Welche Kurse der Dialog "Kurs hinzufügen" zeigt >](../course_planner_courses/course_planner_courses.de.md#add_course_dialog)
+- **Kurs hinzufügen**: Sie binden einen bestehenden Kurs ein. Der Dialog zeigt nur Kurse mit dem Verwendungszweck "Verwendung im Course Planner". Welche Kurse er sonst noch ausblendet, erklärt [Welche Kurse der Dialog "Kurs auswählen" zeigt >](../course_planner_courses/course_planner_courses.de.md#add_course_dialog)
 - **Kurstemplate hinzufügen**: Sie binden einen Kurs mit dem Verwendungszweck "Template" ein. Aus ihm erstellt der Course Planner für dieses Element einen eigenen Kurs, von Hand oder durch die Automatisierung (Schritt 7). Den Button gibt es nur bei Elementtypen mit "Inhalt" = "Einzelkurs".
 
 Ein Element mit "Kurs-Bundle" trägt mehrere Kurse, aber kein Kurstemplate. Ein Element mit "Kein Inhalt" zeigt das Tab "Kursinhalt" nicht, solange es keinen Kurs hat.
@@ -199,16 +199,27 @@ Wie Sie einen Termin einrichten, zeigt Schritt 4 der Anleitung [Einen Kurs in me
 
 ## Schritt 7: Automatisierung festlegen {: #automation}
 
-Bei vielen Modulen sollen die Kurse zum geplanten Zeitpunkt entstehen, ohne dass Sie jedes Kurstemplate einzeln instanziieren. Das übernimmt die Automatisierung. Sie finden sie unter:<br>
+Bei vielen Modulen sollen die Kurse zum geplanten Zeitpunkt von selbst aus ihren Kurstemplates entstehen. Diese Instanziierung übernimmt die Automatisierung.
+
+Regeln gibt es an der Durchführung und an jedem Element darunter, und jede Regel wirkt auf das Element, in dem sie steht. Hängen die Kurstemplates wie im Beispiel an den Modulen, bestimmen deshalb die Regeln der Module, wann die Kurse entstehen.
+
+Die Regeln der Durchführung finden Sie unter:<br>
 `Course Planner > Durchführungen > "Titel der Durchführung" > Tab "Einstellungen" > Automatisierung`
 
-Unter "Konfiguration" wählen Sie, ob die Durchführung die Regeln ihres Elementtyps übernimmt oder ob Sie mit "Überschreiben" eigene Regeln festlegen. Die erste Option zeigt in Klammern, ob der Elementtyp Regeln hat. Aktivierte Automatisierungen laufen einmal täglich, die Uhrzeit nennt der Hinweis über der Auswahl.
+Die Regeln eines Moduls finden Sie unter:<br>
+`Course Planner > Durchführungen > "Titel der Durchführung" > Tab "Struktur" > "Titel des Moduls" > Tab "Einstellungen" > Automatisierung`
+
+Unter "Konfiguration" wählen Sie, ob die Durchführung oder das Modul die Regeln des Elementtyps übernimmt oder ob Sie mit "Überschreiben" eigene Regeln festlegen. Die erste Option zeigt in Klammern, ob der Elementtyp Regeln hat. Aktivierte Automatisierungen laufen einmal täglich, die Uhrzeit nennt der Hinweis über der Auswahl.
 
 !!! warning "Achtung"
 
-    Die Wahl "Überschreiben" wird sofort gespeichert, ohne Button "Speichern". Hat der Elementtyp keine Regeln, erhält die Durchführung die sechs vorgegebenen Regeln, und alle sind eingeschaltet. Wer nur nachsehen will, schaltet damit die Automatisierung ein. Einzelne Regeln schalten Sie in der Spalte "Aktiv" aus.
+    Die Wahl "Überschreiben" wird sofort gespeichert. Hat der Elementtyp keine Regeln, schalten Sie damit die vorgegebenen Regeln einer Durchführung ein, auch wenn Sie nur nachsehen wollen. Einzelne Regeln schalten Sie in der Spalte "Regel" aus.
 
-Die vorgegebenen Regeln einer Durchführung:
+    Hat der Elementtyp Regeln, beginnen Sie mit einer Kopie davon.
+
+### Regeln der Durchführung {: #automation_implementation}
+
+Eine Durchführung, die selbst Kurse trägt, erhält die folgenden sechs vorgegebenen Regeln. Eine Durchführung mit "Kein Inhalt" im Elementtyp, im Beispiel der Lehrgang, erhält nur die zwei Regeln im Kontext "Durchführung". Der Kontext "Inhalt" steht für die Kurse.
 
 | Kontext | Automatisierung | Zielstatus | Bedingung |
 |---|---|---|---|
@@ -219,9 +230,20 @@ Die vorgegebenen Regeln einer Durchführung:
 | Inhalt | Statusänderung | Veröffentlicht | Beginn des Durchführungszeitraums |
 | Inhalt | Statusänderung | Beendet | Wenn der Status auf "Abgebrochen" oder "Beendet" gesetzt ist |
 
-Die Instanziierung hängt also am Status "Bestätigt", nicht an einem Datum. Weil die erste Regel diesen Status 7 Tage vor dem Beginn setzt, entstehen die Kurse mit den vorgegebenen Regeln eine Woche vor dem Beginn. Soll die Instanziierung selbst an ein Datum gebunden sein, öffnen Sie nach "Überschreiben" im Menü der 3 Punkte der Regel "Automationsregel bearbeiten". Dort stellen Sie den "Auslöser" auf "Zeitgesteuert" und wählen den Abstand zum Beginn des Durchführungszeitraums.
+Hängt das Kurstemplate an der Durchführung selbst, entsteht der Kurs mit diesen Regeln eine Woche vor dem Beginn: Die erste Regel setzt den Status "Bestätigt" 7 Tage vorher, und dieser Status löst die Instanziierung aus.
 
-Jede Regel wirkt auf das Element, in dem sie steht. Die Instanziierung der Durchführung erstellt nur Kurse aus den Kurstemplates der Durchführung selbst. Hängt das Kurstemplate an einem Modul, gelten die Regeln des Moduls, im Modul unter `Tab "Einstellungen" > Automatisierung`. Ein Element instanziiert mit den vorgegebenen Regeln, sobald es den Status "Aktiv" hat. Diesen Status setzt die vorgegebene Regel am Tag, an dem der Durchführungszeitraum des Elements beginnt. Der Kurs eines Moduls entsteht also erst am ersten Tag des Moduls, nicht eine Woche davor. Soll er früher bereitstehen, wählen Sie im Modul "Überschreiben" und passen die Regel an.
+Für einen anderen Zeitpunkt wählen Sie "Überschreiben" und öffnen im Menü der 3 Punkte der Regel "Instanziierung" den Eintrag "Automationsregel bearbeiten". Dort stellen Sie den "Auslöser" auf "Zeitgesteuert" und wählen den Abstand zum Beginn des Durchführungszeitraums.
+
+### Regeln der Module {: #automation_modules}
+
+Damit die Kurse der Module automatisch entstehen, braucht der Elementtyp der Module Regeln. Systemadministrator:innen schalten sie im Elementtyp ein, siehe [Automatisierungsregeln je Elementtyp](../../manual_admin/administration/Modules_Course_Planner.de.md#automation_rules). Mit den vorgegebenen Regeln für ein Element erhält ein Modul den Status "Aktiv", sobald sein Durchführungszeitraum beginnt. Dieser Status löst die Instanziierung aus, der Kurs entsteht also am ersten Tag des Moduls. Hat das Modul keinen eigenen Durchführungszeitraum, zählt der des übergeordneten Elements.
+
+Sollen die Kurse früher entstehen, etwa eine Woche vor dem Beginn, haben Sie zwei Wege:
+
+- **Für alle Module**: Systemadministrator:innen passen die Regel "Instanziierung" im Elementtyp an. Das wirkt auf jedes Modul, das die Regeln des Elementtyps übernimmt.
+- **Für ein einzelnes Modul**: Wählen Sie im Modul "Überschreiben" und stellen Sie die Regel "Instanziierung" auf "Zeitgesteuert" um, wie oben für die Durchführung beschrieben.
+
+Wählen Sie "Überschreiben" im Modul erst, wenn der Elementtyp Regeln hat. Sonst erhält das Modul die vorgegebenen Regeln einer Durchführung: Es wechselt 7 Tage vor dem Beginn auf "Bestätigt" statt am ersten Tag auf "Aktiv", und der Kurs entsteht mit diesem Wechsel.
 
 Mehr zur Automatisierung finden Sie im Benutzerhandbuch unter:<br>
 [Automatisierung konfigurieren >](../../manual_user/area_modules/Course_Planner_Implementations/Settings/Automation.de.md#tab_settings_automation)

@@ -9,8 +9,14 @@ Sie finden den Tab unter:<br>
 
 Braucht diese Durchführung abweichend von der ursprünglichen Struktur weitere Kurse, fügen Sie sie mit dem Button "Kurs hinzufügen" rechts oben hinzu.
 
-Der Dialog "Kurs hinzufügen" bietet nur Kurse mit dem Verwendungszweck "Verwendung im Course Planner" an. Davon zeigt er Ihre eigenen Kurse, Kurse, die für die Organisation des Produkts oder eine ihrer Unterorganisationen freigegeben sind, und Kurse, die Sie über eine Rolle in der Organisation des Kurses verwalten. Er öffnet auf dem Tab "Meine Kurse". Kurse anderer Besitzer:innen finden Sie im Tab "Suche". Fehlt ein Kurs, meldet OpenOlat keinen Grund. Die drei Bedingungen und was Sie bei einem fehlenden Kurs tun, finden Sie hier:<br>
-[Welche Kurse der Dialog "Kurs hinzufügen" zeigt >](../../../manual_how-to/course_planner_courses/course_planner_courses.de.md#add_course_dialog)<br>
+Der Dialog "Kurs auswählen" bietet nur Kurse mit dem Verwendungszweck "Verwendung im Course Planner" an. Davon zeigt er:
+
+- Ihre eigenen Kurse
+- Kurse, die für die Organisation des Produkts oder eine ihrer Unterorganisationen freigegeben sind
+- Kurse, die Sie über eine Rolle in der Organisation des Kurses verwalten, etwa als Lernressourcenverwalter:in
+
+Der Dialog öffnet auf dem Tab "Meine Kurse". Kurse anderer Besitzer:innen finden Sie im Tab "Alle" oder im Tab "Suchen". Was Sie prüfen, wenn ein Kurs fehlt, finden Sie hier:<br>
+[Welche Kurse der Dialog "Kurs auswählen" zeigt >](../../../manual_how-to/course_planner_courses/course_planner_courses.de.md#add_course_dialog)<br>
 [Einstellung in den Kursen des Produkts >](../Course_Planner_Products.de.md#course_settings)
 
 Ist es der erste Kurs der Durchführung, ordnet OpenOlat die bestehenden Termine der Durchführung diesem Kurs zu und meldet "Der Kurs wurde erfolgreich hinzugefügt und die bestehenden Termine dem Kurs zugeordnet." Im Kurs schaltet OpenOlat dabei die Termin- und Absenzenverwaltung ein, falls sie noch ausgeschaltet ist.

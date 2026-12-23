@@ -67,7 +67,7 @@ Das Kennzeichen ist ebenfalls ein Pflichtfeld. Es unterscheidet Produkte mit gle
 
 #### Organisation {: #create_product_organisation}
 
-Ist bei Ihnen das Modul "Organisationen" aktiviert, ist die Organisation ein Pflichtfeld: Sie beschränken das neue Produkt damit auf die Verwendung innerhalb einer bestimmten Organisation. Die Organisation des Produkts entscheidet auch, welche Kurse der Dialog "Kurs hinzufügen" einer Durchführung anbietet. Er zeigt Kurse mit dem Verwendungszweck "Verwendung im Course Planner" (siehe [Einstellung in den Kursen des Produkts](#course_settings)). Darunter sind alle Kurse, deren [Administrative Freigabe](../learningresources/Course_Settings_Share/index.de.md#section_share_admin_access) diese Organisation oder eine ihrer Unterorganisationen nennt, auch wenn Sie nicht Mitglied des Kurses sind.
+Ist bei Ihnen das Modul "Organisationen" aktiviert, ist die Organisation ein Pflichtfeld: Sie beschränken das neue Produkt damit auf die Verwendung innerhalb einer bestimmten Organisation. Die Organisation des Produkts entscheidet auch, welche Kurse der Dialog "Kurs auswählen" einer Durchführung anbietet. Er zeigt Kurse mit dem Verwendungszweck "Verwendung im Course Planner" (siehe [Einstellung in den Kursen des Produkts](#course_settings)). Darunter sind alle Kurse, deren [Administrative Freigabe](../learningresources/Course_Settings_Share/index.de.md#section_share_admin_access) diese Organisation oder eine ihrer Unterorganisationen nennt, auch wenn Sie nicht Mitglied des Kurses sind.
 
 #### Absenzmanagement {: #create_product_absence_management}
 
@@ -158,7 +158,7 @@ Zu einem Produkt gehören im Normalfall mehrere Kurse. In den Einstellungen jede
 * **Verwendung im Course Planner**: verwaltet durch den Course Planner, ohne eigenständige Mitgliederverwaltung
 * **Template**: Template für Kursinhalte, ohne eigenständige Mitgliederverwaltung
 
-Wird ein Kurs über den Course Planner verwaltet, ist der Verwendungszweck "Verwendung im Course Planner". Die Mitglieder verwalten Sie dann in der [Durchführung](../../manual_how-to/course_planner_courses/course_planner_courses.de.md#add_members). Nur Kurse mit diesem Verwendungszweck bietet der Dialog "Kurs hinzufügen" einer Durchführung an.
+Wird ein Kurs über den Course Planner verwaltet, ist der Verwendungszweck "Verwendung im Course Planner". Die Mitglieder verwalten Sie dann in der [Durchführung](../../manual_how-to/course_planner_courses/course_planner_courses.de.md#add_members). Nur Kurse mit diesem Verwendungszweck bietet der Dialog "Kurs auswählen" einer Durchführung an.
 
 Sie finden den Verwendungszweck im gewählten Kurs unter:<br>
 `Kurs > Administration > Einstellungen > Tab "Freigabe" > Abschnitt "Verwendung"`
