@@ -52,19 +52,17 @@ Im Pflichtfeld "URL" geben Sie die Webseite an, auf der die gewünschten externe
 
 #### Darstellung konfigurieren {: #display}
 
-Für die Darstellung wählen Sie eine von drei Optionen. Die ersten beiden zeigen die Seite in einem «iframe».<br>
-Eingebettete Frames («iframe») verhalten sich wie eigene Browser-Fenster, die jedoch Bestandteil der HTML-Seite des Ursprungsfensters sind.<br>
-Vorteil von «iframe»: Sie können beliebige Inhalte (komplexe Webseiten in verschachtelten Frames, mathML etc.) in OpenOlat anzeigen lassen.<br>
-Nachteil von «iframe»: Die Inhalte erscheinen unter Umständen mit eigenen Scroll-Balken.<br>
-**Eingebettet (Quelle verborgen):** OpenOlat ruft die externe Seite ab und zeigt sie in einem sog. «iframe» im Kursfenster an. Die Internet-Adresse der externen Seite ist für Teilnehmende nicht sichtbar. Damit die Seite vollständig auf diesem Weg angezeigt wird, dürfen die eingebundenen HTML-Seiten Ressourcen wie Bilder, Videos oder Links nur mit relativen Pfaden wie "bilder/foto.png" ansprechen. Inhalte hinter absoluten Pfaden wie "https://..." oder hinter Pfaden, die mit einem Schrägstrich beginnen, wie "/public", lädt der Browser der Teilnehmenden direkt bei der externen Seite; deren Adresse wird dabei sichtbar.<br>
-Bei dieser Option ruft OpenOlat die Adresse beim Speichern testweise auf. Erreicht OpenOlat die Seite nicht, erscheint beim Feld "URL" die Meldung "Unerreichbare URL". Ursache ist entweder eine Seite, die nicht antwortet, oder eine Adresse im lokalen Netz, die der Schutz "SSRF-Mitigation" der System-Administration abweist. Weist der Schutz die Adresse erst beim Aufruf im Kurs ab, zeigt der Kursbaustein statt der Seite nur "Error". Eine Adresse aus dem lokalen Netz lässt sich nur über eine Ausnahme in der Serverkonfiguration freigeben, siehe [Sicherheit](../../manual_admin/administration/Login_Security.de.md#ssrf). [:octicons-tag-16:{ title="ab Release 21.1 (OO-9310)" }](https://track.frentix.com/issue/OO-9310)<br>
-**Eingebettet (Quelle sichtbar):** Der Browser der Teilnehmenden ruft die externe Seite direkt ab und zeigt sie ebenfalls in einem «iframe» an. Wer den Quellcode der OpenOlat-Seite ansieht, findet darin die Internet-Adresse der externen Seite. OpenOlat ruft die Adresse beim Speichern nicht auf.<br>
-**Neues Browser-Fenster (Quelle sichtbar):** Der Kursbaustein zeigt eine Schaltfläche, die die externe Seite in einem neuen Browser-Fenster öffnet. OpenOlat ruft die Adresse beim Speichern nicht auf.
+Im Tab "Seiteninhalt" wählen Sie unter "Darstellung konfigurieren" eine von drei Optionen. Die ersten beiden zeigen die externe Seite in einem iFrame. Das ist ein Rahmen, der eine Webseite innerhalb einer anderen Seite anzeigt.<br>
+Ein iFrame eignet sich auch für aufwendige Webseiten: für Seiten, die selbst weitere Seiten in Rahmen einbetten, oder für Seiten mit mathematischen Formeln im Format MathML. Ist die externe Seite grösser als der Rahmen, erhält sie eigene Scrollbalken.<br>
+**Eingebettet (Quelle verborgen):** OpenOlat ruft die externe Seite ab und zeigt sie in einem iFrame im Kursfenster an. Die Internetadresse der externen Seite ist für Teilnehmende nicht sichtbar. Bilder, Videos und Links der Seite bleiben ebenfalls verborgen, wenn ihr Pfad relativ ist, zum Beispiel "bilder/foto.png". Absolute Pfade beginnen mit "https://" oder mit einem Schrägstrich, zum Beispiel "/public". Solche Inhalte lädt der Browser der Teilnehmenden direkt bei der externen Seite. Deren Adresse wird dadurch sichtbar.<br>
+Pflegen Sie die externe Seite selbst, ersetzen Sie in ihrem HTML-Code die absoluten Pfade durch relative. Liegt der Ordner "bilder" neben der HTML-Datei, wird aus "https://www.server.com/bilder/foto.png" der Pfad "bilder/foto.png".<br>
+**Eingebettet (Quelle sichtbar):** Der Browser der Teilnehmenden ruft die externe Seite direkt ab und zeigt sie ebenfalls in einem iFrame an. Wer den Quellcode der OpenOlat-Seite ansieht, findet darin die Internetadresse der externen Seite.<br>
+**Neues Browser-Fenster (Quelle sichtbar):** Der Kursbaustein zeigt eine Schaltfläche, die die externe Seite in einem neuen Browser-Fenster öffnet.<br>
+Bei "Quelle sichtbar" prüfen Sie die Adresse selbst: Öffnen Sie nach dem Speichern den Kursbaustein und kontrollieren Sie, ob die Seite erscheint.
 
 !!! tip "Wählen Sie die Variante nach Anzeige und Risiko"
 
-    Die drei Varianten unterscheiden sich nicht nur darin, wie die Seite
-    angezeigt wird. Bei "Eingebettet (Quelle verborgen)" ruft OpenOlat die Seite
+    Bei "Eingebettet (Quelle verborgen)" ruft OpenOlat die Seite
     ab. Die externe Seite erhält dabei nur dann Daten über Ihre Teilnehmenden,
     wenn Systemadministrator:innen die [Weitergabe von Daten über Benutzer:innen](../../manual_admin/administration/Modules_External_Page.de.md#data_transfer)
     erlaubt haben. Dann übermittelt OpenOlat Anmeldename, E-Mail, Vorname,
@@ -75,9 +73,20 @@ Bei dieser Option ruft OpenOlat die Adresse beim Speichern testweise auf. Erreic
     Darstellungsmöglichkeiten der Reihe nach, bis die verlinkte Seite wie
     gewünscht angezeigt wird.
 
+#### Meldung "Unerreichbare URL" {: #unreachable_url}
+
+!!! info "Kontakt"
+
+    Soll OpenOlat eine Adresse im lokalen Netz Ihrer Organisation abrufen, wenden Sie sich für die Freigabe an Ihre Organisation.
+
+Die Meldung "Unerreichbare URL" erscheint beim Feld "URL", wenn OpenOlat die externe Seite nicht abrufen kann. Bei der Darstellung "Eingebettet (Quelle verborgen)" prüft OpenOlat das bei jedem Speichern. Es gibt zwei Ursachen:<br>
+**Die Seite antwortet nicht:** Öffnen Sie die Adresse in einem neuen Browser-Tab und korrigieren Sie sie bei Bedarf.<br>
+**Die Adresse liegt im lokalen Netz Ihrer Organisation:** Sie ist nur im Netz Ihrer Organisation erreichbar, zum Beispiel eine Seite im Intranet. Der Schutz "SSRF-Mitigation" (Server-Side Request Forgery) weist sie ab. Er verhindert, dass jemand über OpenOlat auf interne Dienste Ihrer Organisation zugreift. [:octicons-tag-16:{ title="ab Release 21.1 (OO-9310)" }](https://track.frentix.com/issue/OO-9310) Steht im Kurs statt der Seite nur "Error", hat der Schutz die Adresse erst beim Aufruf abgewiesen.<br>
+Für Seiten im lokalen Netz wählen Sie die Darstellung "Neues Browser-Fenster (Quelle sichtbar)". Dort ruft der Browser der Teilnehmenden die Seite direkt ab. Soll die Seite eingebettet mit verborgener Quelle erscheinen, braucht es eine Ausnahme in der Serverkonfiguration. Was der Schutz im Einzelnen prüft, steht im [Administrationshandbuch unter SSRF-Mitigation](../../manual_admin/administration/Login_Security.de.md#ssrf).
+
 #### Seite passwortgeschützt {: #password_protected}
 
-Diese Option steht nur bei der Darstellung "Eingebettet (Quelle verborgen)" zur Verfügung. Sie passt zu Seiten, deren Webserver beim Aufruf eine Anmeldung über den Browser verlangt (Basic-Authentifizierung). Schalten Sie die Option ein, erscheinen die Felder "Anmeldename" und "Passwort". OpenOlat meldet sich mit diesen Zugangsdaten bei jedem Abruf beim Webserver der externen Seite an. Die Zugangsdaten gelten für alle Teilnehmenden gemeinsam. Sie werden unverschlüsselt in der Konfiguration des Kursbausteins gespeichert und sind damit in jeder Kurskopie und in jedem Kursexport enthalten. Tragen Sie hier keine persönlichen Zugangsdaten ein.
+Diese Option steht nur bei der Darstellung "Eingebettet (Quelle verborgen)" zur Verfügung. Sie passt zu Seiten, deren Webserver beim Aufruf eine Anmeldung über den Browser verlangt (Basic-Authentifizierung). Sie erkennen das daran, dass der Browser beim Öffnen der Seite ein eigenes Anmeldefenster zeigt. Schalten Sie die Option ein, erscheinen die Felder "Anmeldename" und "Passwort". OpenOlat meldet sich mit diesen Zugangsdaten bei jedem Abruf beim Webserver der externen Seite an. Die Zugangsdaten gelten für alle Teilnehmenden gemeinsam. Sie werden unverschlüsselt in der Konfiguration des Kursbausteins gespeichert und sind damit in jeder Kurskopie und in jedem Kursexport enthalten. Tragen Sie hier keine persönlichen Zugangsdaten ein.
 
 
 ## Weiterführende Informationen {: #further_information}
@@ -87,7 +96,7 @@ Diese Option steht nur bei der Darstellung "Eingebettet (Quelle verborgen)" zur 
 [Inhaltsdomäne >](../basic_concepts/Content_Domain.de.md)<br>
 [Kursbaustein "Linkliste" >](Course_Element_Link_List.de.md)<br>
 [Modul Externe Seite >](../../manual_admin/administration/Modules_External_Page.de.md)<br>
-[Sicherheit >](../../manual_admin/administration/Login_Security.de.md)
+[Administrationshandbuch: Sicherheit >](../../manual_admin/administration/Login_Security.de.md)
 
 **Weiterführend**<br>
 [Kursbaustein "HTML-Seite" >](Course_Element_HTML_Page.de.md)<br>

@@ -58,27 +58,30 @@ Hier bestimmen Sie, wodurch der Kursbaustein im Kursmenü als "erledigt" markier
 
 ### Tab Ordnerkonfiguration {: #tab_folder_config}
 
+Im Tab "Ordnerkonfiguration" wählen Sie den Ablageort, laden Dateien hoch und vergeben Berechtigungen.
+
 ![Tab Ordnerkonfiguration mit den Abschnitten Ordner wählen, Dateien hochladen und Berechtigungen; Button Ordner verwalten, Vollzugriff für Betreuer:innen eingeschaltet](assets/course_element_folder_tab_folder_config_v2_de.png){ class="shadow lightbox" title="Tab Ordnerkonfiguration im Kurseditor · 2026.11.03" }
 
 #### Ordner wählen {: #select_folder}
 
-Im Tab "Ordnerkonfiguration" legen Sie unter "Ablageort" fest, *wo* die Dateien dieses Ordners im Ablageordner des Kurses liegen. OpenOlat erstellt dafür entweder automatisch einen neuen Ordner, oder Sie wählen einen vorhandenen Ordner im Ablageordner des Kurses.<br>
-Mit der Option "Automatisch generierter Ordner" legt OpenOlat im Ablageordner des Kurses den Unterordner "_courseelementdata" an und darin einen Unterordner mit dem Namen des Kursbausteins, entlang der Kursstruktur. Dort speichert OpenOlat alle Dateien des Kursbausteins. Den Ablageordner öffnen Sie über `Kurs > Administration > Dateien > Ablageordner`.<br>
-Mit der Option "Ordner aus Ablageordner des Kurses verwenden" wählen Sie einen vorhandenen Ordner aus dem Ablageordner des Kurses. Das lohnt sich, wenn Sie die Dateien bereits geordnet in den Ablageordner hochgeladen haben. Sie können an dieser Stelle auch einen neuen Ordner im Ablageordner erstellen. Ist mit dem Kurs in den [Kurseinstellungen](Course_Settings/index.de.md) ein Ressourcenordner verknüpft, wählen Sie ihn ebenfalls hier: Er erscheint unter den Ordnern des Ablageordners als "_sharedfolder".<br>
-Wie viel Platz der Ordner hat, bestimmt eine Quota. Mit "Automatisch generierter Ordner" hat der Kursbaustein eine eigene Quota, mit "Ordner aus Ablageordner des Kurses verwenden" zählen die Dateien zum Ablageordner und fallen unter dessen Quota. Ändern können die Quota nur [Administrator:innen, Systemadministrator:innen und Lernressourcenverwalter:innen](../basic_concepts/Roles/index.de.md#org) der Organisation, in der Zeile des Kursbausteins oder des Ablageordners:<br>
+Mit dem Feld "Ablageort" legen Sie fest, *wo* die Dateien des Kursbausteins liegen. OpenOlat erstellt dafür automatisch einen Ordner, oder Sie bestimmen selbst einen Ordner im [Ablageordner](Storage_folder.de.md) des Kurses.<br>
+**Automatisch generierter Ordner:** OpenOlat erstellt einen Ordner mit dem Namen des Kursbausteins. Sie finden ihn im Ablageordner des Kurses unter "_courseelementdata". Die Ordner sind dort gleich verschachtelt wie die Kursbausteine im Kursmenü: Steht der Kursbaustein "Folien" im Kursmenü unter "Woche 1", liegen seine Dateien unter `_courseelementdata > Woche 1 > Folien`. Den Ablageordner öffnen Sie über `Kurs > Administration > Dateien > Ablageordner`.<br>
+**Ordner aus Ablageordner des Kurses verwenden:** Das lohnt sich, wenn Sie die Dateien bereits geordnet in den Ablageordner hochgeladen haben. Mit dem Button "Ordner wählen" übernehmen Sie einen vorhandenen Ordner. Mit dem Button "Ordner in Ablageordner erstellen" legen Sie einen neuen an: Tragen Sie seinen Namen ins Feld "Zu erstellender Pfad" ein und klicken Sie auf "Ordner erstellen".<br>
+Über den Button "Ordner wählen" erreichen Sie auch einen [Ressourcenordner](Resource_Folder.de.md). Das ist eine Lernressource, die Dateien für mehrere Kurse an einem Ort ablegt. Sobald er unter `Kurs > Administration > Einstellungen > Optionen` mit dem Kurs verknüpft ist, erscheint er bei den Ordnern des Ablageordners als "_sharedfolder".<br>
+Wie viel Platz der Ordner hat, bestimmt eine Quota, also ein Speicherlimit. Mit "Automatisch generierter Ordner" hat der Kursbaustein eine eigene Quota, mit "Ordner aus Ablageordner des Kurses verwenden" zählen die Dateien zum Ablageordner und fallen unter dessen Quota. Ändern können die Quota nur [Administrator:innen, Systemadministrator:innen und Lernressourcenverwalter:innen](../basic_concepts/Roles/index.de.md#org) der Organisation, in der Zeile des Kursbausteins oder des Ablageordners:<br>
 `Kurs > Administration > Dateien > Speicherverbrauch anzeigen > Aktion "Quota anpassen"`<br>
 Kursbesitzer:innen ohne eine dieser Rollen sehen dort die aktuellen Werte.
 
 #### Dateien hochladen {: #transfer_files}
 
-Sobald der Ablageort gewählt ist, laden Sie über den Button "Ordner verwalten" im Bereich "Dateien hochladen" Ihre Dateien hoch oder erstellen neue.<br>
-Dieselben Dateien bearbeiten Sie auch bei geschlossenem Kurseditor (siehe [Ansicht bei geschlossenem Kurseditor](#view_with_editor_closed)).<br>
-![Markiertes Menü am Pfeil neben Dateien hochladen mit Ordner erstellen, Dateien hinzufügen, Dokument erstellen, Word, Excel und PowerPoint erstellen sowie Video und Audio aufzeichnen](assets/course_element_folder_upload_menu_v1_de.png){ class="shadow lightbox" title="Vorschau des Kursbausteins Ordner im Kurseditor · 2026.11.03" }
+Sobald der Ablageort gewählt ist, klicken Sie im Abschnitt "Dateien hochladen" auf den Button "Ordner verwalten". OpenOlat öffnet den Ordner des Kursbausteins in einer eigenen Ansicht. Dort laden Sie mit dem Button "Dateien hochladen" oben rechts Ihre Dateien hoch. Der Pfeil neben dem Button öffnet ein Menü: Mit "Ordner erstellen" legen Sie einen Unterordner an, mit "Dokument erstellen" eine neue Datei.<br>
+![Markiertes Menü am Pfeil neben Dateien hochladen mit Ordner erstellen, Dateien hinzufügen, Dokument erstellen, Word, Excel und PowerPoint erstellen sowie Video und Audio aufzeichnen](assets/course_element_folder_upload_menu_v1_de.png){ class="shadow lightbox" title="Ansicht nach Klick auf Ordner verwalten im Kurseditor · 2026.11.03" }<br>
+Dieselben Dateien bearbeiten Sie auch bei geschlossenem Kurseditor (siehe [Ansicht bei geschlossenem Kurseditor](#view_with_editor_closed)).
 
 #### Berechtigungen {: #user_rights}
 
-Unter "Berechtigungen" bestimmen Sie, wer im Ordner Dateien hochladen und erstellen darf. Standardmässig haben neben den Besitzer:innen auch die Betreuer:innen "Vollzugriff", die Teilnehmer:innen nicht.<br>
-Mit "Erweiterte Konfiguration anzeigen" vergeben Sie das Recht auch an bestimmte Gruppen oder an einzelne Personen.
+Unter "Berechtigungen" bestimmen Sie, wer im Ordner Dateien hochladen und erstellen darf. Besitzer:innen des Kurses haben dieses Recht immer. Für Betreuer:innen ist "Vollzugriff" standardmässig angekreuzt. Teilnehmende öffnen die Dateien und laden sie herunter. Mit dem Häkchen bei "Teilnehmer:innen" laden sie auch eigene Dateien hoch.<br>
+Für einzelne Personen oder Gruppen schalten Sie "Erweiterte Konfiguration anzeigen" ein. Mit "Benutzer:innen hinzufügen" suchen Sie Personen und bestätigen die Auswahl. Mit "Gruppen hinzufügen" wählen Sie aus den Gruppen des Kurses; der Button erscheint, sobald der Kurs eine Gruppe hat. Jede Person, Gruppe und Rolle steht danach als Zeile in der Tabelle. Mit "Beginn" und "Ende" begrenzen Sie das Recht dort zeitlich. Schalten Sie die erweiterte Konfiguration wieder aus, löscht OpenOlat nach einer Rückfrage die Personen, Gruppen und Zeitangaben.
 
 ---
 
@@ -132,7 +135,9 @@ Personen mit Bearbeitungsrechten können bei unterstützten Dateiformaten wie do
 
 **Auf dieser Seite erwähnt**<br>
 [Wissensvermittlung >](Course_Elements/Knowledge_Transfer/index.de.md)<br>
-[Kurseinstellungen >](Course_Settings/index.de.md)<br>
+[Ablageordner >](Storage_folder.de.md)<br>
+[Ressourcenordner >](Resource_Folder.de.md)<br>
+[Rollen und Rechte >](../basic_concepts/Roles/index.de.md)<br>
 [Persönliche Werkzeuge: File Hub >](../personal_menu/File_Hub.de.md)<br>
 [Persönliche Werkzeuge: Das Media Center >](../personal_menu/Media_Center.de.md)<br>
 [Papierkorb >](../basic_concepts/Folder_Concept/Folder_Trash.de.md)<br>
@@ -145,7 +150,6 @@ Personen mit Bearbeitungsrechten können bei unterstützten Dateiformaten wie do
 **Weiterführend**<br>
 [Ordnerkonzept >](../basic_concepts/Folder_Concept/index.de.md)<br>
 [Lernpfadkurs - Kurseditor >](../learningresources/Learning_path_course_Course_editor.de.md)<br>
-[Ablageordner >](../learningresources/Storage_folder.de.md)<br>
 [Kursbaustein "Teilnehmer:innen Ordner" >](../learningresources/Course_Element_Participant_Folder.de.md)
 
 **youtube**<br>
