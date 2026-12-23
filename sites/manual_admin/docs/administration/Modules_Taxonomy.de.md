@@ -33,7 +33,7 @@ Sie können mehrere Taxonomien erstellen und für verschiedene Zwecke aktivieren
 
 ![Karten der Taxonomien mit Aktivierungsstatus pro Bereich, darunter die Buttons Neue Taxonomie erstellen und Taxonomie importieren: welcher Bereich welche Taxonomie verwendet und wo Sie eine anlegen](assets/modules_taxonomy_entry_v3_de.png){ class="shadow lightbox" title="Seite Taxonomie im Menü Module · 2026.12.23" }
 
-Eine Taxonomie bildet zum Beispiel eine Fächer-, Handlungsfeld- oder Kompetenzstruktur ab. Zusätzlich ordnen Sie Benutzer:innen Kompetenzen zu. Im Fragenpool und im Dokumentenpool bestimmen die Kompetenzen, auf welche Taxonomieebenen eine Person zugreift, siehe [Taxonomie: Kompetenzen](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Competences.de.md).
+Eine Taxonomie bildet zum Beispiel eine Fächer-, Handlungsfeld- oder Kompetenzstruktur ab. Zusätzlich ordnen Sie Benutzer:innen Kompetenzen zu. Im Dokumentenpool und, bei eingeschaltetem Beurteilungsprozess, im Fragenpool bestimmen die Kompetenzen, auf welche Taxonomieebenen eine Person zugreift, siehe [Taxonomie: Kompetenzen](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Competences.de.md).
 
 Ein Beispiel ist die Taxonomie «Fächer» von der Seite [Taxonomie](../../manual_user/basic_concepts/Taxonomy_Concept/index.de.md#what_is_a_taxonomy), hier im Tab "Ebenen" mit eingeblendeter Spalte "Ebenentyp" (siehe [Ebenentypen](#level_types)):
 
@@ -136,8 +136,8 @@ Der Tab "Ebenen" zeigt danach die hierarchische Struktur.
 
 OpenOlat unterscheidet vier Kompetenztypen:
 
-* **Unterrichten** ("Dozieren"): Benutzer:innen mit der Kompetenz Unterrichten sind für diese Taxonomieebene befähigt. Meist bedeutet dies, dass sie Fachwissen haben, das sie weitergeben können. Die Kompetenz Unterrichten weisen Sie von Hand zu, oder ein externes Verwaltungssystem trägt sie ein. Diese Kompetenz steuert den Zugriff sowohl im [Dokumentenpool](Modules_Document_pool.de.md) als auch im Fragenpool.
-* **Verwalten**: Benutzer:innen mit der Kompetenz Verwalten verwalten diesen Teil der Taxonomie. Die Kompetenz Unterrichten brauchen sie dafür nicht. Im Fragenpool öffnet die Kompetenz Verwalten den Zugang zu den Fachbereichen und zu finalen Fragen, in der Katalog-Verwaltung das Bearbeiten der Taxonomieebene.
+* **Unterrichten** ("Dozieren"): Benutzer:innen mit der Kompetenz Unterrichten sind für diese Taxonomieebene befähigt. Meist bedeutet dies, dass sie Fachwissen haben, das sie weitergeben können. Die Kompetenz Unterrichten weisen Sie von Hand zu, oder ein externes Verwaltungssystem trägt sie ein. Diese Kompetenz steuert den Zugriff sowohl im [Dokumentenpool](Modules_Document_pool.de.md) als auch, bei eingeschaltetem Beurteilungsprozess, im Fragenpool.
+* **Verwalten**: Benutzer:innen mit der Kompetenz Verwalten verwalten diesen Teil der Taxonomie. Die Kompetenz Unterrichten brauchen sie dafür nicht. Im Fragenpool öffnet die Kompetenz Verwalten bei eingeschaltetem Beurteilungsprozess den Zugang zu den Fachbereichen und zu finalen Fragen, in der Katalog-Verwaltung das Bearbeiten der Taxonomieebene.
 * **Haben**: Sobald eine Person in ihrem [ePortfolio](../../manual_user/area_modules/Portfolio_General_Information.de.md) einem Eintrag über "Kompetenzen hinzufügen" eine Kompetenz zuordnet, trägt OpenOlat ihr die Kompetenz Haben automatisch ein. Von Hand weisen Sie die Kompetenz Haben im Tab "Kompetenzen" der Taxonomieebene zu.
 * **Ziel**: Die Person strebt diese Kompetenz an. Sie sieht die Kompetenz Ziel in den persönlichen Werkzeugen unter "Kompetenzen".
 

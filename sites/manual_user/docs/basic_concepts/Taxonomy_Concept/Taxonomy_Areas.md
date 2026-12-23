@@ -1,26 +1,32 @@
 # Taxonomy: Areas {: #areas}
 
+Are you looking for the field "Subjects" in a course, or is a discipline missing in it? Usually a setting is missing: a taxonomy only takes effect where it is selected. Six areas of OpenOlat each have a setting of their own for this. This way, the catalog can be sorted by discipline and the ePortfolio by competence.
+
 
 ## Two steps to the subjects {: #two_steps}
 
-For subjects to be available for selection in an area, two steps are needed in the system administration:
+To make subjects available for selection in an area, system administrators proceed as follows in the system administration:
 
-1. Create a taxonomy and create taxonomy levels in it, under `Administration > Modules > Taxonomy`. The question bank is the exception: for it, OpenOlat has already created the taxonomy "Question pool", initially without taxonomy levels, see [Question bank](#question_pool).
+1. Create a taxonomy under `Administration > Modules > Taxonomy` and create taxonomy levels in it.
 2. Select the taxonomy in each area in which it is to apply. Each area has its own setting for this, see [Setting per area](#area_settings).
+
+For the question bank, the taxonomy is already created and selected, see [Question bank](#question_pool).
 
 [To the top of the page ^](#areas)
 
 
 ## If subjects are missing {: #missing_subjects}
 
-If you see no subjects for selection in an area, system administrators have not yet selected a taxonomy there, or the selected taxonomy does not have any taxonomy levels yet. For courses, this is the area "Learning resources / Catalog". In this case, contact your organisation. Which taxonomy is selected in which areas is shown in the overview in the system administration under `Administration > Modules > Taxonomy` for all six areas. [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9185)" }](https://track.frentix.com/issue/OO-9185){:target="_blank"}
+If the subjects are missing in an area, there are two possible causes: no taxonomy is selected for the area yet, or the selected taxonomy is still empty. For courses, the relevant area is "Learning resources / Catalog". Contact your organisation so that system administrators select or complete the taxonomy.
+
+System administrators check both in the system administration: the overview under `Administration > Modules > Taxonomy` shows for all six areas which taxonomy is selected in which areas. [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9185)" }](https://track.frentix.com/issue/OO-9185){:target="_blank"}
 
 [To the top of the page ^](#areas)
 
 
 ## Setting per area {: #area_settings}
 
-System administrators select the taxonomy individually in these six areas:
+These six areas have a setting of their own. An implementation in the Course Planner can consist of several elements, for example modules; these carry subjects as well.
 
 | Area | What the taxonomy is used for | Where system administrators select it in the system administration |
 |---|---|---|
@@ -31,13 +37,13 @@ System administrators select the taxonomy individually in these six areas:
 | Media Center | Field "Subjects" of a media item | `Administration > Modules > Media Center`, field "Linked taxonomies"; without a selection, the taxonomies of Learning resources / Catalog apply |
 | Document pool | Folder structure of the document pool, one folder per taxonomy level; the competences control the access | `Administration > Modules > Document pool`, field "Taxonomy", one taxonomy |
 
-The areas do not share their selection. What is selected for Learning resources / Catalog is not automatically available in the Course Planner. Anyone who wants to sort courses, implementations and media by the same disciplines selects the same taxonomy in each of these areas.
+Each area has its own selection. Anyone who wants to sort courses, implementations and media by the same disciplines selects the same taxonomy in each of these areas. If OpenOlat reports when you deselect a taxonomy that a launcher of the catalog still uses it, the section [Deselect a taxonomy](Taxonomy_Catalog.md#deselect) helps.
 
-Three further functions have no setting of their own. They use the taxonomy of an area from the table. Subjects are therefore only available there if this area has selected a taxonomy:
+Three further functions take over the taxonomy of an area from the table. Subjects are available there as soon as a taxonomy is selected for this area:
 
 - **Events**: If an event belongs to a course, the taxonomies of Learning resources / Catalog apply. If it belongs to an implementation, the taxonomies of the Course Planner apply.
 - **Course element "Practice"**: It uses the taxonomy of the question bank.
-- **Quality management**: A data collection takes over the subjects of the course or of the element in the Course Planner it belongs to.
+- **Quality management**: A data collection, i.e. a survey, takes over the subjects of the course or of the element in the Course Planner it belongs to.
 
 ![Six areas with their own taxonomy setting and three functions that take over their taxonomies: where a taxonomy takes effect once it is selected](../assets/taxonomy_concept_areas_v3_en.svg){ class="shadow lightbox" title="Areas that use a taxonomy · 2026.12.07" }
 
@@ -46,14 +52,22 @@ Three further functions have no setting of their own. They use the taxonomy of a
 
 ## Question bank {: #question_pool}
 
-OpenOlat creates the taxonomy "Question pool" for the question bank. It is initially empty and cannot be replaced by another one. Its taxonomy levels are called subjects in the question bank. With "Create new taxonomy level" they are created in three places: system administrators create them in the system administration under `Administration > Modules > Taxonomy` in the taxonomy "Question pool" and under `Administration > e-Assessment > Question bank` in the tab "Subjects", administrators in the question bank under `Question bank > Administration > Subject`. In the question bank, [question bank managers](../../../manual_admin/administration/eAssessment_Question_bank.md#pool_manager_rights) may also do this if system administrators allow them to edit the settings "Subjects". New subjects can be added at any time. In the other areas, the taxonomy "Question pool" is available for selection like any other taxonomy.
+OpenOlat itself creates an empty taxonomy for the question bank. It is called "Question pool" and is permanently assigned to the question bank. Every taxonomy level in it is a subject in the question bank. So that authors can assign subjects to their questions, system administrators switch on the switch "Subjects" in the system administration under `Administration > e-Assessment > Question bank`.
+
+New subjects are created with "Create new taxonomy level" in three places:
+
+- System administrators in the system administration under `Administration > Modules > Taxonomy` in the taxonomy "Question pool"
+- System administrators in the system administration under `Administration > e-Assessment > Question bank` in the tab "Subjects"
+- Administrators in the question bank under `Question bank > Administration > Subject`. [Question bank managers](../../../manual_admin/administration/eAssessment_Question_bank.md#pool_manager_rights) may also do this here if system administrators allow them to edit the settings "Subjects".
+
+If the same disciplines are to apply in another area as in the question bank, system administrators select the taxonomy "Question pool" there.
 
 [To the top of the page ^](#areas)
 
 
 ## Media Center {: #media_center}
 
-If the overview in the system administration under `Administration > Modules > Taxonomy` shows "disabled" for the Media Center, but media still receive subjects, no taxonomy is linked for the Media Center. It then uses the taxonomies of Learning resources / Catalog.
+Without a selection of its own, the Media Center uses the taxonomies of Learning resources / Catalog. Media then receive subjects even if the overview in the system administration under `Administration > Modules > Taxonomy` shows "disabled" for the Media Center. If other disciplines are to apply to media, system administrators select a taxonomy under `Administration > Modules > Media Center` in the field "Linked taxonomies".
 
 [To the top of the page ^](#areas)
 

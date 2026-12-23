@@ -33,7 +33,7 @@ You can create several taxonomies and activate them for different purposes. The 
 
 ![Cards of the taxonomies with activation status per area, below them the buttons Create new taxonomy and Import taxonomy: which area uses which taxonomy and where you create one](assets/modules_taxonomy_entry_v3_en.png){ class="shadow lightbox" title="Taxonomy page in the Modules menu · 2026.12.23" }
 
-A taxonomy represents, for example, a structure of disciplines, fields of action or competences. In addition, you assign competences to users. In the question bank and in the document pool, the competences determine which taxonomy levels a person can access, see [Taxonomy: Competences](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Competences.md).
+A taxonomy represents, for example, a structure of disciplines, fields of action or competences. In addition, you assign competences to users. In the document pool and, when the review process is switched on, in the question bank, the competences determine which taxonomy levels a person can access, see [Taxonomy: Competences](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Competences.md).
 
 An example is the taxonomy by discipline from the page [Taxonomy](../../manual_user/basic_concepts/Taxonomy_Concept/index.md#what_is_a_taxonomy), here with the title "Fächer" in the tab "Levels" and with the column "Level type" switched on (see [Level types](#level_types)):
 
@@ -136,8 +136,8 @@ The tab "Levels" then shows the hierarchical structure.
 
 OpenOlat distinguishes four competence types:
 
-* **Teach**: Users with the Teach competence are qualified for this taxonomy level. Mostly this means they have expert knowledge that they can pass on. You assign the Teach competence manually, or an external management system enters it. This competence controls the access both in the [document pool](Modules_Document_pool.md) and in the question bank.
-* **Manage**: Users with the Manage competence manage this part of the taxonomy. They do not need the Teach competence for this. In the question bank, the Manage competence opens the access to the subjects and to final questions, in the catalog management the editing of the taxonomy level.
+* **Teach**: Users with the Teach competence are qualified for this taxonomy level. Mostly this means they have expert knowledge that they can pass on. You assign the Teach competence manually, or an external management system enters it. This competence controls the access both in the [document pool](Modules_Document_pool.md) and, when the review process is switched on, in the question bank.
+* **Manage**: Users with the Manage competence manage this part of the taxonomy. They do not need the Teach competence for this. In the question bank, the Manage competence opens the access to the subjects and to final questions when the review process is switched on, in the catalog management the editing of the taxonomy level.
 * **Have**: As soon as a person assigns a competence to an entry in their [ePortfolio](../../manual_user/area_modules/Portfolio_General_Information.md) via "Add competences", OpenOlat automatically enters the Have competence for them. You assign the Have competence manually in the "Competences" tab of the taxonomy level.
 * **Target**: The person aims for this competence. They see the Target competence in the user tools under "Competences".
 

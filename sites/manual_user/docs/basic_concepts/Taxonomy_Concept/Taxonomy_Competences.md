@@ -1,42 +1,50 @@
 # Taxonomy: Competences {: #competences}
 
-Anyone who wants to know who teaches, manages or masters a discipline finds this in the competences. A competence links a person with a taxonomy level.
+Do you want to record who teaches English, or open the questions and documents of a discipline to a person? Competences control both. A competence links a person with a taxonomy level, for example with the discipline "English".
 
 
 ## Competence types {: #competence_types}
 
-The competence type says in which relation the person stands to this level.
+The competence type says in which relation the person stands to the taxonomy level:
 
 | Competence type | Meaning | Where OpenOlat evaluates it |
 |---|---|---|
-| Target | The person aims for the competence. | for the person under "Competences" |
-| Have | The person has the competence. As soon as a person assigns a competence to an entry in their [ePortfolio](../../area_modules/Portfolio_General_Information.md) in the field "Competences", OpenOlat automatically enters this competence for them. | in the ePortfolio for the entries, for the person under "Competences" |
-| Teach | The person teaches the discipline and passes on their knowledge. | Question bank: access to the subjects |
-| Manage | The person manages this part of the taxonomy. | Question bank: access to the subjects and to final questions; catalog: editing the taxonomy level in the catalog management |
+| Target | The person aims for the competence. | for the person under "Competences", depending on the setting access to documents in the document pool |
+| Have | The person has the competence. As soon as a person assigns a competence to an entry in their [ePortfolio](../../area_modules/Portfolio_General_Information.md) in the field "Competences", OpenOlat automatically enters this competence for them. | in the ePortfolio for the entries, for the person under "Competences", depending on the setting access to documents in the document pool |
+| Teach (in some settings "Teacher") | The person teaches the discipline and passes on their knowledge. | access to subjects in the question bank, depending on the setting to documents in the document pool |
+| Manage | The person manages this part of the taxonomy. | access to subjects in the question bank, depending on the setting to documents in the document pool, editing the taxonomy level in the catalog management |
 
-A competence can carry an expiry date. After this date, OpenOlat no longer counts the competence when it checks access rights.
+A competence can carry an expiration date. It opens access up to this date.
+
+For access, a competence on a taxonomy level also applies to its sublevels: anyone who teaches «Languages» also teaches «German» and «English».
 
 [To the top of the page ^](#competences)
 
 
 ## Access to the question bank and the document pool {: #competence_access}
 
-Which subjects a person sees in the question bank is determined by their Teach and Manage competences. Whether they can assign questions only to these subjects is controlled by the setting "Selectable subjects". Who sees final questions is controlled by the setting "Visibility of final questions". Both settings are described on the page [e-Assessment Administration: Question bank](../../../manual_admin/administration/eAssessment_Question_bank.md). If the review process is switched on, these subjects also appear in the menu of the question bank under "My question bank", "Review" and "Final".
+In the **question bank**, competences take effect as soon as the review process is switched on, in which authors review each other's questions. People with the Teach or Manage competence then see their subjects in the menu under "My question bank" and "Review". The questions that have passed the review are listed under "Final". Two settings in the system administration control the details, see [e-Assessment Administration: Question bank](../../../manual_admin/administration/eAssessment_Question_bank.md):
 
-![A person with the Teach competence on the subject Englisch sees it in the menu of the question bank, the list shows the questions of this subject](../assets/taxonomy_concept_question_bank_v1_en.png){ class="shadow lightbox" title="Question bank, My question bank · 2026.10.09" }
+- **"Selectable subjects"**: whether people assign their questions to all subjects or only to those they teach or manage
+- **"Visibility of final questions"**: whether "Final" only appears with the Manage competence or also with Teach
 
-For the document pool, system administrators define per level type which competence types may read, edit or manage the documents of the taxonomy levels of this type. They do this in the system administration under `Administration > Modules > Document pool` in the tab "Access permissions". The blocks of this tab are called competence type there, each one stands for a level type. More about it: [Module Document pool](../../../manual_admin/administration/Modules_Document_pool.md#tab_permissions).
+![A person with the Teach competence on the subject Englisch sees it in the menu of the question bank when the review process is switched on, the list shows the questions of this subject](../assets/taxonomy_concept_question_bank_v1_en.png){ class="shadow lightbox" title="Question bank, My question bank · 2026.10.09" }
+
+If the review process is switched off, everyone can assign their questions to any subject.
+
+In the **document pool**, competences open the access to the documents of a taxonomy level. System administrators define per level type which competence type may read documents and which may also upload them, in the system administration under `Administration > Modules > Document pool` in the tab "Access permissions". Each block of this tab belongs to a level type. More about it: [Module Document pool](../../../manual_admin/administration/Modules_Document_pool.md#tab_permissions).
 
 [To the top of the page ^](#competences)
 
 
 ## Assign competences {: #assign_competences}
 
-Competences come about in three ways:
+Who assigns competences depends on where you work. Three of the four ways work without system administrators:
 
-- System administrators assign them in the system administration on a taxonomy level, the Manage competence in the tab "Management", the others in the tab "Competences": `Administration > Modules > Taxonomy > "Taxonomy title" > "Taxonomy level"`. For the taxonomies of the catalog, administrators also do this in the [catalog management](../../area_modules/catalog2.0_mgmt.md), in the same tabs.
-- User managers, role managers and administrators assign them to a person in the user management: `User management > "Person" > Tab "Competences"`.
-- The Have competence comes about in the ePortfolio as soon as a person assigns a competence to one of their entries.
+- **In the user management, on the person:** User managers, role managers and administrators open `User management > "Person" > Tab "Competences"` and click the button of the competence type, for example Add "Teach".
+- **In the system administration, on the taxonomy level:** System administrators open `Administration > Modules > Taxonomy > "Taxonomy title" > "Taxonomy level"`. They assign the Manage competence in the tab "Management", the others in the tab "Competences".
+- **In the [catalog management](../../area_modules/catalog2.0_mgmt.md), on the taxonomy level:** Administrators and learning resource managers authorized to do so use the same tabs, for the taxonomies that are selected for Learning resources / Catalog.
+- **In the ePortfolio, by the person themselves:** The Have competence comes about as soon as a person assigns a competence to one of their entries, see [Competences in the ePortfolio](#eportfolio).
 
 [To the top of the page ^](#competences)
 
@@ -52,9 +60,20 @@ Each person sees their own competences in the user tools under [Competences](../
 
 ## Competences in the ePortfolio [:octicons-tag-16:{ title="from Release 15.5.0 (OO-5178)" }](https://track.frentix.com/issue/OO-5178){:target="_blank"} {: #eportfolio}
 
-Anyone who wants to record in the ePortfolio which competences an entry belongs to assigns competences to it: in the header of the entry next to "Competences" via "Add" or "Edit", or under "Edit metadata" in the field "Competences". The selection list shows the taxonomy and the path of each taxonomy level. Available for selection from the linked taxonomies are the taxonomy levels whose level type carries the setting "Competences", as well as levels without a level type. The linking only takes effect once system administrators activate the switch "Enable taxonomy linking" in the system administration under `Administration > e-Assessment > ePortfolio` and select at least one taxonomy. If competences disappear from portfolio entries, administrators have switched off the setting "Competences" on their level type. OpenOlat then removes all levels of this type from the entries.
+Prerequisite: System administrators have activated the switch "Enable taxonomy linking" in the system administration under `Administration > e-Assessment > ePortfolio` and selected at least one taxonomy.
+
+Anyone who wants to record in the ePortfolio which competences an entry belongs to assigns competences to it:
+
+- in the header of the entry next to "Competences" via "Add" or "Edit"
+- under "Edit metadata" in the field "Competences", as in the image
+
+The selection list shows the taxonomy and the path of each taxonomy level. Available for selection are taxonomy levels whose level type carries the setting "Competences", and taxonomy levels without a level type.
 
 ![In the dialog Edit metadata of a portfolio entry, English is selected in the field Competences, the selection list shows the taxonomy level under the taxonomy Fächer with the path SPRACHEN / ENGLISCH](../assets/taxonomy_concept_eportfolio_v1_en.png){ class="shadow lightbox" title="ePortfolio, metadata of an entry · 2026.10.09" }
+
+!!! warning "Attention"
+
+    If administrators switch off the setting "Competences" on a level type, OpenOlat removes all taxonomy levels of this type from the existing portfolio entries.
 
 [To the top of the page ^](#competences)
 

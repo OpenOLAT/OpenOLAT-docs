@@ -360,7 +360,7 @@ OpenOlat only shows the tab when the "Events and absences" module is switched on
 
 ### Competences {: #competences}
 
-If a person is to see the subjects in the question bank that they teach or manage, or if you want to record which discipline the person teaches, masters or aims for, assign competences to the person in the "Competences" tab. A competence links the person to a taxonomy level, i.e. a single term of a taxonomy, for example a discipline. Each competence has a competence type: "Manage", "Teach", "Have" or "Target". What each competence type does is explained on the page [Taxonomy: Competences](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Competences.md#competence_types) in the user manual.
+If a person is to see the subjects in the question bank that they teach or manage when the review process is switched on, or if you want to record which discipline the person teaches, masters or aims for, assign competences to the person in the "Competences" tab. A competence links the person to a taxonomy level, i.e. a single term of a taxonomy, for example a discipline. Each competence has a competence type: "Manage", "Teach", "Have" or "Target". What each competence type does is explained on the page [Taxonomy: Competences](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Competences.md#competence_types) in the user manual.
 
 The tab offers a button of its own for each competence type, for example Add "Have". With it you select the taxonomy level. The column "Type" of the list shows the competence type of each competence.
 
