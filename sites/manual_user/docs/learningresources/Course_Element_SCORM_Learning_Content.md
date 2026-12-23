@@ -49,8 +49,6 @@ In the "Learning content" tab, you select the SCORM package and determine how it
 
 ![Area "SCORM" with the embedded package, the value "Achievable score" and the buttons "Preview" and "Replace", below it the areas "Settings" and "Grading configuration"](assets/course_element_scorm_tab_learning_content_v4_en.png){ class="shadow lightbox" title="Course editor, SCORM 1.2, tab Learning content · 2026.12.17" }
 
-If assessments already exist for the course element, OpenOlat displays the settings under "Grading configuration" that change the assessment result as read-only. "Prevent the score from decreasing on subsequent attempts", "Count attempts only if score is transferred" and "Maximum number of attempts" remain editable, as do the areas "SCORM" and "Settings". With "Enable edit mode" you make the other settings editable again, see [Read-only assessment configuration](Course_Elements/index.md#assessment_config_read_only). [:octicons-tag-16:{ title="from Release 21.1 (OO-9647)" }](https://track.frentix.com/issue/OO-9647)
-
 #### SCORM {: #scorm }
 
 As long as you have not selected a SCORM package, the area "SCORM" shows the note "No SCORM package selected yet" and offers two ways:<br>
@@ -74,37 +72,43 @@ OpenOlat hides the main navigation when the course element opens and shows the S
 \- All navigation elements, except for the "Back" link to the course, are hidden<br>
 \- Suitable for modules with a single "Sharable Content Object"<br>
 **Show module in full screen mode, without "Back" link:** <br>
-\- The module takes up the entire space.<br>
-\- All navigation elements are hidden, including the "Back" link to the course.<br>
-\- Suitable for modules with a single "Sharable Content Object" and their own navigation.<br>
-With the two full screen variants, OpenOlat hides the fields "Show module menu" and "Show module navigation buttons".
+\- The module takes up the entire space<br>
+\- All navigation elements are hidden<br>
+\- The "Back" link to the course is not available<br>
+\- Suitable for modules with a single "Sharable Content Object" and their own navigation<br>
+A "Sharable Content Object" (SCO) is a chapter of the package. The module menu shows how many SCOs a package contains. The fields "Show module menu" and "Show module navigation buttons" appear for the first two variants.
 
 #### Show module menu {: #show_module_menu }
 
-If this checkbox is selected, OpenOlat displays the menu of the SCORM package on the left. This menu lists the chapters of the package, the "Sharable Content Objects" (SCO), and replaces the course menu while the SCORM content is open. Many SCORM contents come with their own navigation. In this case, you can hide the module menu to give the SCORM content more room. When participants leave the SCORM content with "Back", the course menu reappears.
+If this checkbox is selected, OpenOlat displays the menu of the SCORM package on the left. This menu lists the SCOs of the package and replaces the course menu while the SCORM content is open. Many SCORM contents come with their own navigation. In this case, you can hide the module menu to give the SCORM content more room. When participants leave the SCORM content with "Back", the course menu reappears.
 
 #### Show module navigation buttons {: #show_module_navigation_buttons }
 
-If a SCORM learning content consists of multiple SCOs, this option makes OpenOlat display forward and back buttons that let learners move between the SCOs.
+If a SCORM learning content consists of several SCOs, participants switch between the SCOs with two buttons. With this option, OpenOlat shows the buttons at the right above and below the content as arrow icons with the tooltips "Previous" and "Next".
 
 #### Skip launch page {: #skip_launch_page }
 
-With this option, the SCORM content launches immediately as soon as participants select the course element in the course menu. Without this option, OpenOlat first shows a launch page.
+With this option, the SCORM content launches immediately as soon as participants select the course element in the course menu. Without this option, OpenOlat first shows a launch page on which participants open the content with "Start learning module".
 
 #### Close module automatically on finish {: #close_module_on_finish }
 
-OpenOlat closes the SCORM learning content automatically once it is completed, and users return to the course view.
+OpenOlat closes the SCORM learning content automatically as soon as the SCORM package reports the end of the session, and the participants return to the course view.
+
+#### Grading configuration {: #assessment_configuration }
+
+Here you determine whether the result from the SCORM package counts towards the assessment and how many attempts participants have.<br>
+If assessments already exist for the course element, OpenOlat displays the settings under "Grading configuration" that change the assessment result as read-only. "Prevent the score from decreasing on subsequent attempts", "Count attempts only if score is transferred" and "Maximum number of attempts" remain editable, as do the areas "SCORM" and "Settings". With "Enable edit mode" you make the other settings editable again, see [Read-only assessment configuration](Course_Elements/index.md#assessment_config_read_only). [:octicons-tag-16:{ title="from Release 21.1 (OO-9647)" }](https://track.frentix.com/issue/OO-9647)
 
 #### Transfer score from SCORM {: #transfer_score }
 
-Properly created SCORM packages can transfer certain parameters (points, pass/fail status, etc.) to the LMS. With this option, OpenOlat takes over the results from the SCORM package into the assessment.<br>
-**Don't transfer scoring information:** OpenOlat does not take any values from the SCORM package into account.<br>
-**Transfer score value:** OpenOlat takes the points from the SCORM package into its scoring.<br>
-**Transfer passed value:** OpenOlat only adopts the "Passed" or "Failed" status reported by the SCORM package; the underlying score does not count. The fields for the maximum and the required score therefore do not appear with this option.
+SCORM packages can transfer a result to OpenOlat, for example a score or the status "passed". Here you determine which result OpenOlat takes over into the assessment. With "Transfer score value" or "Transfer passed value", the list [Details of a SCORM course element](Assessment_of_course_modules.md#scorm_details) shows which data your package has transmitted after a run.<br>
+**Don't transfer scoring information:** The course element runs as pure learning content. On the launch page, participants choose between "Remember learning status in module" and "Preview mode, learning status not stored" and open the content with "Start learning module". Under "Grading configuration", only the field "Maximum number of attempts" follows.<br>
+**Transfer score value:** OpenOlat adds up the scores of all SCOs of the package and takes over the sum into the assessment.<br>
+**Transfer passed value:** The course element shows only the status. "Passed" applies as soon as every SCO of the package has reported the status "passed". If the package transfers a different status, for example "completed", "Not passed" applies. Only the fields "Include in course assessment" (in learning path courses) and "Maximum number of attempts" follow. The fields "Maximum score", "Score needed to pass", "Prevent the score from decreasing on subsequent attempts" and "Count attempts only if score is transferred" belong to the option "Transfer score value".
 
 #### Maximum score {: #maximum_score }
 
-If the SCORM package transfers a score to OpenOlat, you specify a maximum here. This limit is needed if, for example, the SCORM learning content awards significantly more points than the other course elements of the course. If the option "Include in course assessment" is then selected, the "SCORM 1.2" course element would otherwise get a disproportionately high weight.
+So that participants can put their result into context, OpenOlat shows the maximum next to the score achieved. Enter here, as an integer between 0 and 100, the highest score the SCORM package awards. Without an entry, 100 applies. If the package transfers a higher score than this maximum, OpenOlat takes it over unchanged, also into the course assessment. If the package awards far more points than the other course elements, balance its weight with the [Scaling factor for course assessment](#score_scaling).
 
 #### Score needed to pass {: #score_needed_to_pass }
 
@@ -112,19 +116,23 @@ If the SCORM package transfers a score to OpenOlat, you define here with an inte
 
 #### Prevent the score from decreasing on subsequent attempts {: #prevent_decreasing_score }
 
-If a person opens the course element multiple times, OpenOlat does not reset points already earned if the person earns fewer points on a subsequent attempt. A subsequent attempt therefore does not worsen an existing result. The field only appears if the option "Transfer score value" is selected under "Transfer score from SCORM".
+With this option, the best result counts: OpenOlat takes over the score of a new attempt if it is higher than the stored one. Otherwise, the previous result remains valid. If the checkbox is not selected, the last attempt counts: its score replaces the previous result, even if it is lower. By default, the checkbox is selected. The field appears if the option "Transfer score value" is selected under "Transfer score from SCORM".
 
 #### Include in course assessment {: #include_in_course_assessment }
 
-This switch determines whether passing the course element and any points earned there will be included in the overall course grade.
+This switch determines whether passing the course element and any points earned here are included in the overall assessment of the course. In learning path courses, the switch appears as soon as the option "Transfer score value" or "Transfer passed value" is selected under "Transfer score from SCORM". In conventional courses, you define in the [Course Element "Structure"](Course_Element_Structure.md) which course elements count towards the overall assessment.
+
+#### Scaling factor for course assessment [:octicons-tag-16:{ title="from Release 18.2.0 (OO-7378)" }](https://track.frentix.com/issue/OO-7378) {: #score_scaling }
+
+With the scaling factor, you determine how strongly the score from the SCORM package counts compared to the other course elements. For the course assessment, OpenOlat multiplies the score by this factor: with the factor 0.5, 80 points count as 40 points. Enter the factor as a fraction or a number, for example 1/2, 1/3, 2 or 0.5. The field appears in learning path courses if the scoring "Sum with weighting" is selected in the course settings. In the course element, "Transfer score value" must also be selected and "Include in course assessment" switched on. More about this under [Course assessment with points: Sum with weighting](Course_Settings_Assessment/index.md#evaluation_with_points_weighting).
 
 #### Count attempts only if score is transferred {: #count_attempts_if_score_transferred }
 
-OpenOlat only counts the attempts of users if the SCORM package also transfers points to OpenOlat. Depending on when the SCORM learning content provides the points (e.g., regularly or only at the end of the session), the option takes effect either when users have completed a section of the SCORM learning content or only when the SCORM learning content is closed.
+By default, OpenOlat counts every start of the SCORM learning content as an attempt. This option works together with "Prevent the score from decreasing on subsequent attempts": if both checkboxes are selected, an attempt only counts when the SCORM package transfers a higher score than the stored one. Participants thus keep their permitted attempts if they only open the learning content briefly. If only this checkbox is selected, every start counts. The SCORM package determines whether the score arrives during the session or only at the end. The field appears if the option "Transfer score value" is selected under "Transfer score from SCORM".
 
 #### Maximum number of attempts {: #max_attempts }
 
-In the drop-down menu, you define how many attempts are allowed for this SCORM course element (unlimited or a number between 1 and 20).
+In the drop-down menu, you define how many attempts are allowed for this SCORM course element (unlimited or a number between 1 and 20). Once participants have used up all attempts, the launch page shows the note "Maximum number of attempts is reached." instead of the button "Start learning module". If "Skip launch page" is selected, the launch page with the note opens in this case as well.
 
 [To the top of the page ^](#course_element_scorm)
 
@@ -229,9 +237,11 @@ If the awarding of badges is enabled in the course settings, the course editor s
 [Knowledge transfer >](Course_Elements/Knowledge_Transfer/index.md)<br>
 [Course Element "Test" >](Course_Element_Test/index.md)<br>
 [Assessment of course modules >](Assessment_of_course_modules.md)<br>
-[Course elements at a glance >](Course_Elements/index.md)<br>
 [Course elements in the Course editor >](General_Configuration_of_Course_Elements.md)<br>
 [Authoring - Create courses and learning resources >](../area_modules/authoring_new_course.md)<br>
+[Course elements at a glance >](Course_Elements/index.md)<br>
+[Course Element "Structure" >](Course_Element_Structure.md)<br>
+[Course Settings - Tab Assessment >](Course_Settings_Assessment/index.md)<br>
 [Content domain >](../basic_concepts/Content_Domain.md)<br>
 [SCORM 1.2 >](SCORM_Administration.md)
 
