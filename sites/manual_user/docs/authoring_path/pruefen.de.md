@@ -191,7 +191,7 @@ Eine digitale Auszeichnung nach dem Standard Open Badges, mit Bild, Kriterien un
 
     **Englisch:** Badge
 
-    **Wie Nutzende es nennen:** Abzeichen, Auszeichnung, Orden, Micro-Credential, Digitales Abzeichen, Leistungsabzeichen, Erfolgsabzeichen, Digitale Auszeichnung, Lernabzeichen
+    **Wie Nutzende es nennen:** Abzeichen, Auszeichnung, Orden, Micro-Credential, digitales Abzeichen, Leistungsabzeichen, Erfolgsabzeichen, digitale Auszeichnung, Lernabzeichen
 
     **Nicht verwechseln mit «[Zertifikat](../personal_menu/Certificates.de.md)»:** Das Zertifikat ist ein PDF aus einer Vorlage. Der Badge ist ein maschinenlesbarer OpenBadge mit Bild und Kriterien.
 

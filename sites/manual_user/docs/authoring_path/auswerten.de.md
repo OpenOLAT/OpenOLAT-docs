@@ -81,7 +81,7 @@ Automatische E-Mails an Teilnehmende, ausgelöst durch eine Bedingung im Kurs, z
 
     **Englisch:** Course reminders
 
-    **Wie Nutzende es nennen:** Automatische E-Mail-Erinnerungen, Kurs-Benachrichtigungen, Reminder-Funktion, Automatische Erinnerungen, Automatisierte Benachrichtigungen
+    **Wie Nutzende es nennen:** automatische E-Mail-Erinnerungen, Kurs-Benachrichtigungen, Reminder-Funktion, automatische Erinnerungen, automatisierte Benachrichtigungen
 
     [Im Handbuch lesen](../learningresources/Course_Reminders.de.md) · [Sophia fragen](?sophia=Was%20ist%20%22Kurserinnerungen%22%20in%20OpenOlat%20und%20wie%20verwende%20ich%20das%3F)
 

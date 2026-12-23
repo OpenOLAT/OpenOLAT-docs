@@ -59,7 +59,7 @@ Die Festlegung, unter welchen Bedingungen eine Lernressource gebucht werden kann
 
     **Englisch:** Offer
 
-    **Wie Nutzende es nennen:** Buchungsmöglichkeit, Preis, Kursangebot, Variante, Buchbares Angebot
+    **Wie Nutzende es nennen:** Buchungsmöglichkeit, Preis, Kursangebot, Variante, buchbares Angebot
 
     [Im Handbuch lesen](../area_modules/catalog2.0_angebote.de.md) · [Sophia fragen](?sophia=Was%20ist%20%22Angebot%22%20in%20OpenOlat%20und%20wie%20verwende%20ich%20das%3F)
 
@@ -79,7 +79,7 @@ Das Modul, das Lernressourcen und Durchführungen mit einem Angebot zum Buchen a
 
     **Englisch:** Catalog
 
-    **Wie Nutzende es nennen:** Kursangebot, Angebotsübersicht, Kurskatalog, Programm, Kursverzeichnis, Marktplatz, Kursportal, Angebotsverzeichnis, Kursdatenbank, Kurspool, Angebotskatalog, Buchbarer Kurskatalog, Bildungskatalog
+    **Wie Nutzende es nennen:** Kursangebot, Angebotsübersicht, Kurskatalog, Programm, Kursverzeichnis, Marktplatz, Kursportal, Angebotsverzeichnis, Kursdatenbank, Kurspool, Angebotskatalog, buchbarer Kurskatalog, Bildungskatalog
 
     [Im Handbuch lesen](../area_modules/catalog2.0/index.de.md) · [Sophia fragen](?sophia=Was%20ist%20%22Katalog%22%20in%20OpenOlat%20und%20wie%20verwende%20ich%20das%3F)
 

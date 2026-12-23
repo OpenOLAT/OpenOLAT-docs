@@ -171,7 +171,7 @@ Das Modul, in dem jede Person ihre Medien ablegt und verwaltet: Bilder, Videos, 
 
     **Englisch:** Media Center
 
-    **Wie Nutzende es nennen:** Bildverwaltung, Fotoverwaltung, Medienverwaltung, Medienbibliothek, Medienpool, Medienbank
+    **Wie Nutzende es nennen:** Bildverwaltung, Fotoverwaltung, Medienbibliothek, Medienpool, Medienbank
 
     [Im Handbuch lesen](../basic_concepts/Media_Center_Concept/index.de.md) · [Sophia fragen](?sophia=Was%20ist%20%22Media%20Center%22%20in%20OpenOlat%20und%20wie%20verwende%20ich%20das%3F)
 
@@ -249,9 +249,10 @@ Der erste Kurs läuft. Jetzt lohnt sich, was am Anfang noch nicht wichtig war: D
 
 - **Kurseditor:** Bearbeitungsmodus aktivieren.
 - **Kursbaustein:** [Externe Seite](../learningresources/Course_Element_External_Page.de.md), [Linkliste](../learningresources/Course_Element_Link_List.de.md), [CP-Lerninhalt](../learningresources/Course_Element_CP_Learning_Content.de.md), [SCORM 1.2](../learningresources/Course_Element_SCORM_Learning_Content.de.md) und weitere. Alle Einstellungen stehen auf der Seite [Kursbausteine im Überblick](../learningresources/Course_Elements/index.de.md).
+- **Struktur:** Alle Einstellungen stehen auf der Seite [Kursbaustein Struktur](../learningresources/Course_Element_Structure.de.md).
 - **Aufgabe:** [Gruppenaufgabe](../learningresources/Course_Element_Grouptask.de.md), [Workflow](../learningresources/Course_Element_Task/Task_Setup.de.md#workflow).
 - **Content Editor:** [Inhaltselement](../basic_concepts/Content_Editor/Editor_Add_Content.de.md) (in der Oberfläche: **Inhalt hinzufügen**), [Importieren](../basic_concepts/Content_Editor/Editor_Import.de.md), [Inspektor](../basic_concepts/Content_Editor/Editor_Layout.de.md#inspector).
-- **Media Center:** [Freigaben](../../manual_admin/administration/Modules_Media_Center.de.md). Alle Einstellungen stehen auf der Seite [Media Center: Konzept](../basic_concepts/Media_Center_Concept/index.de.md).
+- **Media Center:** Medienverwaltung, [Freigaben](../../manual_admin/administration/Modules_Media_Center.de.md). Alle Einstellungen stehen auf der Seite [Media Center: Konzept](../basic_concepts/Media_Center_Concept/index.de.md).
 
 ## Weiterführende Informationen {: #further_information}
 

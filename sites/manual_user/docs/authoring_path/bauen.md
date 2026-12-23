@@ -235,9 +235,10 @@ The first course is running. Now the things that did not matter at the start pay
 
 - **Course editor:** Enable edit mode.
 - **Course element:** [External page](../learningresources/Course_Element_External_Page.md), [Link list](../learningresources/Course_Element_Link_List.md), [CP learning content](../learningresources/Course_Element_CP_Learning_Content.md), [SCORM 1.2](../learningresources/Course_Element_SCORM_Learning_Content.md) and more. All settings are on the page [Course elements at a glance](../learningresources/Course_Elements/index.md).
+- **Structure:** All settings are on the page [Course Element Structure](../learningresources/Course_Element_Structure.md).
 - **Task:** [Group task](../learningresources/Course_Element_Grouptask.md), [Workflow](../learningresources/Course_Element_Task/Task_Setup.md#workflow).
 - **Content editor:** [Content element](../basic_concepts/Content_Editor/Editor_Add_Content.md) (in the interface: **Add content**), [Import](../basic_concepts/Content_Editor/Editor_Import.md), [Inspector](../basic_concepts/Content_Editor/Editor_Layout.md#inspector).
-- **Media Center:** [Shares](../../manual_admin/administration/Modules_Media_Center.md). All settings are on the page [Media Center Concept](../basic_concepts/Media_Center_Concept/index.md).
+- **Media Center:** Media management, [Shares](../../manual_admin/administration/Modules_Media_Center.md). All settings are on the page [Media Center Concept](../basic_concepts/Media_Center_Concept/index.md).
 
 ## Further information {: #further_information}
 

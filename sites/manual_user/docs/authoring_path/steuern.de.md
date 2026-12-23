@@ -51,7 +51,7 @@ Die geordnete Abfolge der Kursbausteine in einem Lernpfadkurs.
 
 ??? note "Durchführung im Detail"
 
-    Die Verbindlichkeit eines Kursbausteins im Lernpfad: obligatorisch zählt zum Lernfortschritt, freiwillig zählt nicht, ausgenommen blendet den Baustein aus. Ausnahmen können die Verbindlichkeit je Person oder Gruppe abändern.
+    Die Verbindlichkeit eines Kursbausteins im Lernpfad: Obligatorisch zählt zum Lernfortschritt, freiwillig zählt nicht, ausgenommen blendet den Baustein aus. Ausnahmen können die Verbindlichkeit je Person oder Gruppe abändern.
 
     **Englisch:** Execution
 
@@ -109,7 +109,7 @@ Die Regel, die im herkömmlichen Kurs Sichtbarkeit und Zugang eines Kursbaustein
 
 ??? note "Sichtbarkeit im Detail"
 
-    Die Bedingung im Tab Sichtbarkeit eines Kursbausteins im herkömmlichen Kurs: wer den Baustein im Kursmenü sieht. Sie ist vom Zugang getrennt: unsichtbar heisst nicht gesperrt. Kalender und Gruppen führen eine eigene Sichtbarkeit.
+    Die Bedingung im Tab Sichtbarkeit eines Kursbausteins im herkömmlichen Kurs: wer den Baustein im Kursmenü sieht. Sie ist vom Zugang getrennt: Unsichtbar heisst nicht gesperrt. Kalender und Gruppen führen eine eigene Sichtbarkeit.
 
     **Englisch:** Visibility
 
