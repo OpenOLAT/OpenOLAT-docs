@@ -66,7 +66,7 @@ There are two ways:
 `Course > Administration > Assessment tool > "Task" > Participants`<br>
 Click the button "Start new bulk assessment" or the button "Bulk assessment" at the top right.
 
-![Marked: the course element Task in the menu on the left, the button Start new bulk assessment above the participant list and the button Bulk assessment at the top right](assets/bulk_assessment_ce_task_v1_en.png){ class="shadow lightbox" title="Course element Task in the assessment tool" }
+![The tab Participants of the course element Task offers two starting points: Start new bulk assessment above the list and Bulk assessment at the top right](assets/bulk_assessment_ce_task_v2_en.png){ class="shadow lightbox" title="Assessment tool, course element Task, tab Participants · 2026.12.23" }
 
 
 ### Start the bulk assessment in the course element "Group task" {: #the-bulk-assessment-for-course-element-group-task-is-started-by}
@@ -74,7 +74,7 @@ Click the button "Start new bulk assessment" or the button "Bulk assessment" at 
 `Course > Administration > Assessment tool > "Group task" > Participants`<br>
 Click the button "Bulk assessment" at the top right.
 
-![Marked: the course element Group task in the menu on the left and the button Bulk assessment at the top right, there is no start button of its own above the group list](assets/bulk_assessment_ce_grouptask_v1_en.png){ class="shadow lightbox" title="Course element Group task in the assessment tool" }
+![In the tab Participants of the course element Group task, only the button Bulk assessment at the top right leads to the start, there is no start button of its own above the group list](assets/bulk_assessment_ce_grouptask_v2_en.png){ class="shadow lightbox" title="Assessment tool, course element Group task, tab Participants · 2026.12.23" }
 
 
 ### Start the bulk assessment in the course element "Assessment" {: #the-bulk-assessment-for-course-element-assessment-is-started-by}
@@ -82,7 +82,7 @@ Click the button "Bulk assessment" at the top right.
 `Course > Administration > Assessment tool > "Assessment" > Participants`<br>
 Click the button "Start new bulk assessment" or the button "Bulk assessment" at the top right.
 
-![Marked: the course element Assessment in the menu on the left, the button Start new bulk assessment next to Reset all data and the button Bulk assessment at the top right](assets/bulk_assessment_ce_assessment_v1_en.png){ class="shadow lightbox" title="Course element Assessment in the assessment tool" }
+![The tab Participants of the course element Assessment offers two starting points: Start new bulk assessment above the list and Bulk assessment at the top right](assets/bulk_assessment_ce_assessment_v2_en.png){ class="shadow lightbox" title="Assessment tool, course element Assessment, tab Participants · 2026.12.23" }
 
 
 ### Bulk assessment for an entire course or a group {: #the-bulk-assessment-of-an-entire-course-or-of-a-certain-group}
@@ -120,26 +120,35 @@ In the second step, you insert the assessment data and define how OpenOlat takes
 
 ## Step 2a: Prepare assessment data {: #step-2a-prepare-assessment-data}
 
-For bulk assessment, you need a list that includes
+For the bulk assessment, you need a list with one row per person. The easiest way is to create it in a spreadsheet program such as Excel. Each row contains:
 
-* the user identification (username, registered email address or institution number/matriculation number),
-* the number of points,
-* status
-* and, if desired, the comment.
+* the identifier, that is, the detail by which OpenOlat recognizes the person
+* the score
+* whether the person has passed
+* a comment, if needed
 
-The individual fields are separated by tab or comma.
+![One row per person with identifier, score, passed as y or n and comment](assets/bulk_assessment_excel_v1_en.png){ class="shadow lightbox" title="Assessment data in an Excel table" }
 
-!!! note "Note"
+You are free to choose the column titles in your table. In the example, the identifier is in the column "User name".
 
-    * <b>Subpoints</b> can be entered with comma or period (Attention: comma cannot be used if comma is used as separator).
+### Choose the identifier {: #identifier}
 
-    * You can use the following inputs for the <b>passed status</b>:
-    Passed: `y, yes, passed, true, 1, bestanden`<br>
-    Failed: `n, no, failed, false, 0, nicht bestanden`
+You can use one of these details as the identifier:
 
-The easiest way is to use a table from Excel or OpenOffice and fill it with values.
+* Username
+* E-mail address
+* Institution identifier (registration number)
+* First name and last name, separated by a space
 
-![Table with the columns User name, Score, Passed with y or n and Comment for six persons](assets/bulk_assessment_excel_v1_en.png){ class="shadow lightbox" title="Assessment data in an Excel table" }
+OpenOlat treats upper and lower case letters the same.
+
+Choose an identifier that uniquely identifies each person, ideally the username. OpenOlat then assigns each row to the right account without asking. First name and last name, an institution identifier or an e-mail address can match several accounts. In this case, [you select the account yourself in step 4](#several_accounts).
+
+### Enter the score and "Passed" {: #enter_values}
+
+* **Score with decimal places**: Write it with a period or a comma. If you separate the fields of a row with a comma, for example when entering data manually, use the period.
+* **Passed**: `y`, `yes`, `passed`, `true`, `1` or `bestanden`
+* **Not passed**: `n`, `no`, `failed`, `false`, `0` or `nicht bestanden`
 
 ## Step 2b: Insert Assessment data {: #step-2b-insert-assessment-data}
 
@@ -186,9 +195,60 @@ For example:
 
 ## Step 4: Validation {: #step-4-validation}
 
-This step is used to check the inserted assessment data once again. You will be shown once again <b>which</b> information is taken over and <b>how</b>, and whether there are any problems.
+Before OpenOlat takes over the assessments, you see here which row belongs to which person and where there is a problem. This lets you correct errors before a person receives a wrong assessment or none at all.
 
-![Configured assessment features Passed and Comment, below Validation of data successful for four entries](assets/bulk_assessment_wizard4_v1_en.png){ class="shadow lightbox" title="Step 4 of the wizard Bulk assessment" }
+The step has up to four sections. The last three only appear if there are matching rows:
+
+* **Configuration of course element**: what the course element assesses, for example score, "Passed" and comment. OpenOlat takes over these details from your list.
+* **Validation of data successful**: rows that OpenOlat assigns to exactly one person in the course. These persons are assessed.
+* **Several accounts found**: rows whose identifier matches at least two accounts in the course. Here you select the account.
+* **Validation of data failed**: rows with an error. OpenOlat skips them. The column "Error" states the reason:
+    * "Not found": The identifier is misspelled, or the account is missing in OpenOlat.
+    * "Not participant": The account exists, but its participation in the course is missing.
+    * "Duplicate": The same identifier or the same person is already in an earlier row.
+
+To correct a failed row, click "Back" until the step "Assessment values" appears.
+
+### Several accounts found: select the account {: #several_accounts}
+
+If two students in the course have the same registration number, both accounts are candidates for the points. This is why you select yourself which account receives the assessment. If only one of the matching accounts participates in the course, OpenOlat assigns the row to this account without asking.
+
+![The number of matching accounts in the course decides whether OpenOlat assigns a row or you select](assets/bulk_assessment_assignment_v1_en.svg){ class="shadow lightbox" title="Assignment of a row in the step Validation · 2026.12.23" }
+
+This is how you select the account:
+
+1. Compare the accounts with the same identifier. You recognize the right account by the username and the e-mail address and, for different persons, also by the name.
+2. For each identifier, tick the account that is to receive the assessment. OpenOlat ignores a row without a ticked account.
+3. Click "Next".
+
+![In the section Several accounts found, two accounts differ only in username and e-mail, the account to be assessed is ticked](assets/bulk_assessment_several_accounts_v1_en.png){ class="shadow lightbox" title="Step 4 of the wizard Bulk assessment · 2026.12.23" }
+
+!!! note "Username and e-mail are missing in the selection?"
+
+    Only roles that are enabled for this see the two columns. If the accounts have the same name, a unique identifier leads to the right person:
+
+    1. Ask the person for the username.
+    2. Click "Back" until the step "Assessment values" appears.
+    3. In the row, replace the identifier with the username. OpenOlat then assigns the row without a selection.
+
+    If you need the columns regularly, contact the system administrators of your instance. They enable your role under `Administration > Modules > Privacy` at "Administrative user properties", see [Module Privacy](../../manual_admin/administration/Modules_Privacy.md#settings).
+
+If a message appears after you click "Next", adjust the selection:
+
+Message | Meaning and next step
+---|---
+"Select at least one account." | The section "Validation of data successful" is missing, and no account is ticked yet. Tick at least one account.
+"Select only one account per identifier." | Several accounts are ticked for the same identifier. Leave only one of them ticked.
+"A selected account is already assessed by another entry." | The account already receives an assessment through another row. For this identifier, tick a different account or none.
+
+### Change the selected account of a planned bulk assessment {: #change_planned}
+
+You can edit a bulk assessment that you schedule for later in step 5 until it is executed:
+
+1. In the assessment tool, click "Bulk assessment" at the top right.
+2. Under "Planned bulk assessments", click "Edit" in the row of the bulk assessment.
+
+The wizard starts at the step "Assessment values". Your data is filled in, and in the step "Validation" the account you selected is ticked.
 
 
 ## Step 5: Schedule {: #step-5-schedule}
@@ -207,7 +267,8 @@ After performing the steps of the wizard, the changes made appear in the assessm
 
 **Mentioned on this page**<br>
 [Assessment tool - overview >](../../manual_user/learningresources/Assessment_tool_overview/index.md)<br>
-[Course elements at a glance >](../../manual_user/learningresources/Course_Elements/index.md)
+[Course elements at a glance >](../../manual_user/learningresources/Course_Elements/index.md)<br>
+[Module Privacy >](../../manual_admin/administration/Modules_Privacy.md)
 
 **Further reading**<br>
 [Assessment of course modules >](../../manual_user/learningresources/Assessment_of_course_modules.md)<br>

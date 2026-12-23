@@ -46,9 +46,23 @@ Course owners, coaches and members with the right ["Assessment tool"](Members_ma
 
 If you want to assess all or very many participants at once, use the bulk assessment. You then assess all persons in one step instead of each one individually. The bulk assessment is available for the course elements ["Task", "Group task"](Assessing_tasks_and_group_tasks.md), ["Assessment"](Assessment_of_course_modules.md) and ["Video task"](Course_Element_Video_Task.md), provided they use points, "Passed" or comments.
 
-![You start a bulk assessment at the top right of the assessment tool or in the course element Task directly above the participant list](../../manual_how-to/bulk_assessment/assets/bulk_assessment_ce_task_v1_en.png){ class="shadow lightbox" title="Course element Task in the assessment tool" }
+This is how you proceed:
 
-In the assessment tool, click on "Bulk assessment" in the top right corner then on "Start new bulk assessment", and select the course element. In the course elements "Assessment" and "Task", "Start new bulk assessment" is also located directly above the list of participants, and the course element is then already selected. In the "Task", the button only appears if, in the course editor in the [tab "Workflow"](Course_Element_Task/Task_Setup.md#workflow), the switch "Feedback" with the type "By coaches" or the switch "Grading" is on. You create the assessments in a spreadsheet program and paste them into the bulk assessment field with copy and paste. How this works in detail is described in the how-to [How and where can I do a bulk assessment?](../../manual_how-to/bulk_assessment/bulk_assessment.md)
+1. In the assessment tool, click on "Bulk assessment" in the top right corner and in the overview on "Start new bulk assessment".
+2. Select the course element.
+3. Create the assessments in a spreadsheet program and paste them into the bulk assessment field with copy and paste. In each row, an identifier denotes the person, for example the username or the registration number.
+4. If an identifier matches several participants, select the account that receives the assessment in the step "Validation".
+
+The how-to [How and where can I do a bulk assessment?](../../manual_how-to/bulk_assessment/bulk_assessment.md) describes each step in detail.
+
+In the course elements "Assessment" and "Task", "Start new bulk assessment" is also located directly above the list of participants. The course element is then already selected.
+
+![You start a bulk assessment at the top right of the assessment tool or in the course element Task directly above the participant list](../../manual_how-to/bulk_assessment/assets/bulk_assessment_ce_task_v2_en.png){ class="shadow lightbox" title="Assessment tool, course element Task, tab Participants · 2026.12.23" }
+
+In the "Task", this button appears if one of these switches is on in the course editor in the [tab "Workflow"](Course_Element_Task/Task_Setup.md#workflow):
+
+* "Feedback" with the type "By coaches"
+* "Grading"
 
 ## Filter options {: #filter_options}
 

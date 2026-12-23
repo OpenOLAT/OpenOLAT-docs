@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="450" viewBox="0 0 940 450" role="img" aria-label="Zuordnung einer Zeile der Bewertungsdaten: Passt genau ein Konto im Kurs, ist die Überprüfung erfolgreich. Passen mehrere, wählen Sie das Konto. Passt keines, ist die Überprüfung fehlgeschlagen.">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F5456"/></marker>
+  </defs>
+  <rect width="940" height="450" fill="#FFFFFF"/>
+  <text x="20" y="32" font-family="'Roboto', Arial, sans-serif" font-size="18" font-weight="700" fill="#342C24">Schritt "Daten überprüfen": wohin eine Zeile kommt</text>
+  <rect x="20" y="200" width="160" height="80" rx="10" fill="#126365"/>
+  <text x="100" y="233" font-family="'Roboto', Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#FFFFFF">Zeile der</text>
+  <text x="100" y="252" font-family="'Roboto', Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#FFFFFF">Bewertungsdaten</text>
+  <text x="100" y="270" font-family="'Roboto', Arial, sans-serif" font-size="12" text-anchor="middle" fill="#FFFFFF">mit Identifikator</text>
+  <path d="M180,240 L226,240" fill="none" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="230" y="160" width="240" height="160" rx="10" fill="#E2ECEC" stroke="#126365" stroke-width="1.5"/>
+  <text x="350" y="188" font-family="'Roboto', Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#126365">Welche Konten passen?</text>
+  <text x="246" y="214" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#2D2926">OpenOlat sucht den Identifikator in:</text>
+  <text x="246" y="236" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#2D2926">· Anmeldename</text>
+  <text x="246" y="254" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#2D2926">· E-Mail</text>
+  <text x="246" y="272" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#2D2926">· Institutionsnummer</text>
+  <text x="246" y="290" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#2D2926">· "Vorname Nachname"</text>
+  <text x="246" y="309" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#2D2926">Gross-/Kleinschreibung egal</text>
+  <path d="M470,240 C490,240 490,94 506,94" fill="none" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="510" y="60" width="220" height="68" rx="8" fill="#B2CF42"/>
+  <text x="522" y="80" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#2D2926">Genau ein Konto im Kurs passt</text>
+  <text x="522" y="100" font-family="'Roboto', Arial, sans-serif" font-size="13" font-weight="700" fill="#2D2926">Überprüfung erfolgreich</text>
+  <text x="522" y="118" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#2D2926">Person wird bewertet</text>
+  <path d="M470,240 C490,240 490,182 506,182" fill="none" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="510" y="148" width="220" height="68" rx="8" fill="#F2AF40"/>
+  <text x="522" y="168" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#2D2926">Mehrere Konten im Kurs passen</text>
+  <text x="522" y="188" font-family="'Roboto', Arial, sans-serif" font-size="13" font-weight="700" fill="#2D2926">Mehrere Konten gefunden</text>
+  <text x="522" y="206" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#2D2926">Sie wählen das Konto aus</text>
+  <path d="M470,240 C490,240 490,270 506,270" fill="none" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="510" y="236" width="220" height="68" rx="8" fill="#FFFFFF" stroke="#8F1F40" stroke-width="2"/>
+  <text x="522" y="256" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#2D2926">Konto nimmt nicht am Kurs teil</text>
+  <text x="522" y="276" font-family="'Roboto', Arial, sans-serif" font-size="13" font-weight="700" fill="#8F1F40">Überprüfung fehlgeschlagen</text>
+  <text x="522" y="294" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#8F1F40">"Nicht Teilnehmer"</text>
+  <path d="M470,240 C490,240 490,358 506,358" fill="none" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="510" y="324" width="220" height="68" rx="8" fill="#FFFFFF" stroke="#8F1F40" stroke-width="2"/>
+  <text x="522" y="344" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#2D2926">Kein Konto passt</text>
+  <text x="522" y="364" font-family="'Roboto', Arial, sans-serif" font-size="13" font-weight="700" fill="#8F1F40">Überprüfung fehlgeschlagen</text>
+  <text x="522" y="382" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#8F1F40">"Nicht gefunden"</text>
+  <path d="M730,182 C745,182 745,142 756,142" fill="none" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="760" y="116" width="165" height="52" rx="8" fill="#B2CF42"/>
+  <text x="772" y="136" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#2D2926">Ein Konto angekreuzt:</text>
+  <text x="772" y="156" font-family="'Roboto', Arial, sans-serif" font-size="13" font-weight="700" fill="#2D2926">wird bewertet</text>
+  <path d="M730,182 C745,182 745,222 756,222" fill="none" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="760" y="196" width="165" height="52" rx="8" fill="#E2ECEC" stroke="#126365"/>
+  <text x="772" y="216" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#2D2926">Kein Konto angekreuzt:</text>
+  <text x="772" y="236" font-family="'Roboto', Arial, sans-serif" font-size="13" font-weight="700" fill="#2D2926">Zeile wird ignoriert</text>
+  <text x="20" y="434" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#2D2926">Steht derselbe Identifikator oder dieselbe Person schon in einer früheren Zeile, erscheint die weitere Zeile als "Dublette" unter "Überprüfung fehlgeschlagen".</text>
+</svg>

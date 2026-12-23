@@ -69,7 +69,7 @@ Dort gibt es zwei Wege:
 `Kurs > Administration > Bewertungswerkzeug > "Aufgabe" > Teilnehmer:innen`<br>
 Klicken Sie auf den Button "Neue Massenbewertung starten" oder auf den Button "Massenbewertung" oben rechts.
 
-![Markiert: der Kursbaustein Aufgabe im Menü links, der Button Neue Massenbewertung starten über der Teilnehmerliste und der Button Massenbewertung oben rechts](assets/massenbewertung_kb_aufgabe_v1_de.png){ class="shadow lightbox" title="Kursbaustein Aufgabe im Bewertungswerkzeug" }
+![Im Tab Teilnehmer:innen des Kursbausteins Aufgabe stehen zwei Startpunkte zur Wahl: Neue Massenbewertung starten über der Liste und Massenbewertung oben rechts](assets/bulk_assessment_ce_task_v2_de.png){ class="shadow lightbox" title="Bewertungswerkzeug, Kursbaustein Aufgabe, Tab Teilnehmer:innen · 2026.12.23" }
 
 
 ### Massenbewertung im Kursbaustein "Gruppenaufgabe" starten {: #the-bulk-assessment-for-course-element-group-task-is-started-by}
@@ -77,7 +77,7 @@ Klicken Sie auf den Button "Neue Massenbewertung starten" oder auf den Button "M
 `Kurs > Administration > Bewertungswerkzeug > "Gruppenaufgabe" > Teilnehmer:innen`<br>
 Klicken Sie auf den Button "Massenbewertung" oben rechts.
 
-![Markiert: der Kursbaustein Gruppenaufgabe im Menü links und der Button Massenbewertung oben rechts, über der Gruppenliste steht kein eigener Start-Button](assets/massenbewertung_kb_gruppenaufgabe_v1_de.png){ class="shadow lightbox" title="Kursbaustein Gruppenaufgabe im Bewertungswerkzeug" }
+![Im Tab Teilnehmer:innen des Kursbausteins Gruppenaufgabe führt nur der Button Massenbewertung oben rechts zum Start, über der Gruppenliste gibt es keinen eigenen Start-Button](assets/bulk_assessment_ce_grouptask_v2_de.png){ class="shadow lightbox" title="Bewertungswerkzeug, Kursbaustein Gruppenaufgabe, Tab Teilnehmer:innen · 2026.12.23" }
 
 
 ### Massenbewertung im Kursbaustein "Bewertung" starten {: #the-bulk-assessment-for-course-element-assessment-is-started-by}
@@ -85,7 +85,7 @@ Klicken Sie auf den Button "Massenbewertung" oben rechts.
 `Kurs > Administration > Bewertungswerkzeug > "Bewertung" > Teilnehmer:innen`<br>
 Klicken Sie auf den Button "Neue Massenbewertung starten" oder auf den Button "Massenbewertung" oben rechts.
 
-![Markiert: der Kursbaustein Bewertung im Menü links, der Button Neue Massenbewertung starten neben Alle Daten zurücksetzen und der Button Massenbewertung oben rechts](assets/massenbewertung_kb_bewerten_v1_de.png){ class="shadow lightbox" title="Kursbaustein Bewertung im Bewertungswerkzeug" }
+![Im Tab Teilnehmer:innen des Kursbausteins Bewertung stehen zwei Startpunkte zur Wahl: Neue Massenbewertung starten über der Liste und Massenbewertung oben rechts](assets/bulk_assessment_ce_assessment_v2_de.png){ class="shadow lightbox" title="Bewertungswerkzeug, Kursbaustein Bewertung, Tab Teilnehmer:innen · 2026.12.23" }
 
 
 ### Massenbewertung für einen ganzen Kurs oder eine Gruppe {: #the-bulk-assessment-of-an-entire-course-or-of-a-certain-group}
@@ -123,26 +123,35 @@ Im zweiten Schritt fügen Sie die Bewertungsdaten ein und legen fest, wie OpenOl
 
 ## Schritt 2a: Bewertungsdaten vorbereiten {: #step-2a-prepare-assessment-data}
 
-Sie benötigen zur Massenbewertung eine Liste, die
+Für die Massenbewertung brauchen Sie eine Liste mit einer Zeile pro Person. Am einfachsten erstellen Sie sie in einem Tabellenprogramm wie Excel. Jede Zeile enthält:
 
-* die Benutzeridentifikation (Benutzername, registrierte E-Mail-Adresse oder Institutionsnummer/Matrikelnummer),
-* die Anzahl Punkte,
-* Status
-* und (falls gewünscht) den Kommentar enthält.
+* den Identifikator, also die Angabe, an der OpenOlat die Person erkennt
+* die Punkte
+* die Angabe, ob die Person bestanden hat
+* bei Bedarf einen Kommentar
 
-Die einzelnen Felder werden durch Tabulator oder Komma getrennt.
+![Eine Zeile pro Person mit Identifikator, Punkten, Bestanden als y oder n und Kommentar](assets/massenbewertung_excel_v1_de.png){ class="shadow lightbox" title="Bewertungsdaten in einer Excel-Tabelle" }
 
-!!! note "Hinweis"
+Die Spaltentitel in Ihrer Tabelle wählen Sie frei. Im Beispiel steht der Identifikator in der Spalte "Benutzername".
 
-    * <b>Teilpunkte</b> können mit Komma oder Punkt eingegeben werden (Achtung: Komma kann nicht verwendet werden, wenn Komma als Trennzeichen verwendet wird.)
+### Identifikator wählen {: #identifier}
 
-    * Folgende Eingaben können Sie für den <b>Bestanden-Status</b> nutzen:
-    Bestanden: `y, yes, passed, true, 1, bestanden`<br>
-    Nicht bestanden: `n, no, failed, false, 0, nicht bestanden`
+Als Identifikator können Sie eine dieser Angaben verwenden:
 
-Am einfachsten ist es, eine Tabelle aus Excel oder OpenOffice zu verwenden und diese mit Werten zu füllen.
+* Anmeldename
+* E-Mail-Adresse
+* Institutionsnummer (Matrikelnummer)
+* Vorname und Nachname, mit einem Leerzeichen dazwischen
 
-![Tabelle mit den Spalten Benutzername, Punkte, Bestanden mit y oder n und Kommentar für sechs Personen](assets/massenbewertung_excel_v1_de.png){ class="shadow lightbox" title="Bewertungsdaten in einer Excel-Tabelle" }
+Gross- und Kleinbuchstaben behandelt OpenOlat dabei gleich.
+
+Wählen Sie einen Identifikator, der jede Person eindeutig bezeichnet, am besten den Anmeldenamen. OpenOlat ordnet dann jede Zeile ohne Rückfrage dem richtigen Konto zu. Vorname und Nachname, eine Institutionsnummer oder eine E-Mail-Adresse können auf mehrere Konten passen. In diesem Fall [wählen Sie das Konto im Schritt 4 selbst](#several_accounts).
+
+### Punkte und "Bestanden" eintragen {: #enter_values}
+
+* **Punkte mit Nachkommastellen**: Schreiben Sie sie mit Punkt oder Komma. Wenn Sie die Felder einer Zeile mit Komma trennen, zum Beispiel beim Eintragen von Hand, nehmen Sie den Punkt.
+* **Bestanden**: `y`, `yes`, `passed`, `true`, `1` oder `bestanden`
+* **Nicht bestanden**: `n`, `no`, `failed`, `false`, `0` oder `nicht bestanden`
 
 ## Schritt 2b: Bewertungsdaten einfügen {: #step-2b-insert-assessment-data}
 
@@ -157,7 +166,7 @@ Alternativ können Sie die Daten auch von Hand eintragen.
 ### Beispiel, manuelle Eintragung: {: #example-manual-input}
 
 
-`micki,5,y,Hervorragend`| Der Person mit dem Benutzernamen "micki" werden 5 Punkte, der Status "Bestanden" sowie ein Kommentar hinzugefügt.
+`micki,5,y,Hervorragend`| Der Person mit dem Anmeldenamen "micki" werden 5 Punkte, der Status "Bestanden" sowie ein Kommentar hinzugefügt.
 ---|---
 `micki,,y,Hervorragend`| Wird die Punktezahl nicht benötigt, lassen Sie das Feld frei. Der Platzhalter muss allerdings dennoch eingefügt werden.
 `micki,4,y,""`| Um Kommentare zurückzusetzen, können Sie "" verwenden, wie dieses Beispiel zeigt.
@@ -190,9 +199,60 @@ Zum Beispiel:
 
 ## Schritt 4: Daten überprüfen {: #step-4-validation}
 
-Dieser Schritt dient dazu, die eingefügten Bewertungsdaten nochmals zu kontrollieren. Es wird Ihnen noch einmal angezeigt, <b>welche</b> Informationen <b>wie</b> übernommen werden und ob es Probleme gibt.
+Bevor OpenOlat die Bewertungen übernimmt, sehen Sie hier, welche Zeile zu welcher Person gehört und wo es ein Problem gibt. So beheben Sie Fehler, bevor eine Person eine falsche oder keine Bewertung erhält.
 
-![Konfigurierte Bewertungsfunktionen Bestanden, Kommentar und Dateien, darunter Überprüfung erfolgreich für vier Einträge](assets/massenbewertung_daten_pruefen_v1_de.png){ class="shadow lightbox" title="Schritt 4 des Assistenten Massenbewertung" }
+Der Schritt hat bis zu vier Bereiche. Die letzten drei erscheinen nur, wenn es passende Zeilen gibt:
+
+* **Konfiguration Kursbaustein**: was der Kursbaustein bewertet, zum Beispiel Punkte, "Bestanden" und Kommentar. Diese Angaben übernimmt OpenOlat aus Ihrer Liste.
+* **Überprüfung erfolgreich**: Zeilen, die OpenOlat genau einer Person im Kurs zuordnet. Diese Personen werden bewertet.
+* **Mehrere Konten gefunden**: Zeilen, deren Identifikator auf mindestens zwei Konten im Kurs passt. Hier wählen Sie das Konto aus.
+* **Überprüfung fehlgeschlagen**: Zeilen mit einem Fehler. OpenOlat überspringt sie. Den Grund nennt die Spalte "Fehler":
+    * "Nicht gefunden": Der Identifikator ist falsch geschrieben, oder das Konto fehlt in OpenOlat.
+    * "Nicht Teilnehmer": Das Konto ist vorhanden, die Teilnahme am Kurs fehlt.
+    * "Dublette": Derselbe Identifikator oder dieselbe Person steht schon in einer früheren Zeile.
+
+Um eine fehlgeschlagene Zeile zu korrigieren, klicken Sie auf "Zurück", bis der Schritt "Bewertungsdaten" erscheint.
+
+### Mehrere Konten gefunden: Konto auswählen {: #several_accounts}
+
+Haben zwei Studierende im Kurs dieselbe Matrikelnummer, kommen beide Konten für die Punkte infrage. Deshalb wählen Sie selbst aus, welches Konto die Bewertung erhält. Nimmt nur eines der passenden Konten am Kurs teil, ordnet OpenOlat die Zeile ohne Rückfrage diesem Konto zu.
+
+![Die Zahl der passenden Konten im Kurs entscheidet, ob OpenOlat eine Zeile zuordnet oder Sie auswählen](assets/bulk_assessment_assignment_v1_de.svg){ class="shadow lightbox" title="Zuordnung einer Zeile im Schritt Daten überprüfen · 2026.12.23" }
+
+So wählen Sie das Konto aus:
+
+1. Vergleichen Sie die Konten mit demselben Identifikator. Das richtige Konto erkennen Sie am Anmeldenamen und an der E-Mail-Adresse, bei verschiedenen Personen auch am Namen.
+2. Kreuzen Sie pro Identifikator das Konto an, das die Bewertung erhalten soll. Eine Zeile ohne angekreuztes Konto ignoriert OpenOlat.
+3. Klicken Sie auf "Weiter".
+
+![Im Bereich Mehrere Konten gefunden unterscheiden sich zwei Konten nur in Anmeldename und E-Mail, das zu bewertende Konto ist angekreuzt](assets/bulk_assessment_several_accounts_v1_de.png){ class="shadow lightbox" title="Schritt 4 des Assistenten Massenbewertung · 2026.12.23" }
+
+!!! note "Anmeldename und E-Mail fehlen in der Auswahl?"
+
+    Die beiden Spalten sehen nur Rollen, die dafür freigeschaltet sind. Tragen die Konten denselben Namen, führt ein eindeutiger Identifikator zur richtigen Person:
+
+    1. Erfragen Sie bei der Person den Anmeldenamen.
+    2. Klicken Sie auf "Zurück", bis der Schritt "Bewertungsdaten" erscheint.
+    3. Ersetzen Sie in der Zeile den Identifikator durch den Anmeldenamen. OpenOlat ordnet die Zeile dann ohne Auswahl zu.
+
+    Brauchen Sie die Spalten regelmässig, wenden Sie sich an die Systemadministrator:innen Ihrer Instanz. Sie schalten Ihre Rolle unter `Administration > Module > Datenschutz` bei "Administrative Benutzer:innen-Attribute" frei, siehe [Modul Datenschutz](../../manual_admin/administration/Modules_Privacy.de.md#settings).
+
+Erscheint nach dem Klick auf "Weiter" eine Meldung, passen Sie die Auswahl an:
+
+Meldung | Bedeutung und nächster Schritt
+---|---
+"Wählen Sie mindestens ein Konto aus." | Der Bereich "Überprüfung erfolgreich" fehlt, und es ist noch kein Konto angekreuzt. Kreuzen Sie mindestens ein Konto an.
+"Wählen Sie pro Identifikator nur ein Konto aus." | Zum selben Identifikator sind mehrere Konten angekreuzt. Lassen Sie nur eines davon angekreuzt.
+"Ein ausgewähltes Konto wird bereits durch einen anderen Eintrag bewertet." | Das Konto erhält schon über eine andere Zeile eine Bewertung. Kreuzen Sie für diesen Identifikator ein anderes oder kein Konto an.
+
+### Kontowahl einer geplanten Massenbewertung ändern {: #change_planned}
+
+Eine Massenbewertung, die Sie im Schritt 5 für später planen, können Sie bis zur Ausführung bearbeiten:
+
+1. Klicken Sie im Bewertungswerkzeug oben rechts auf "Massenbewertung".
+2. Klicken Sie unter "Geplante Massenbewertungen" in der Zeile der Massenbewertung auf "Bearbeiten".
+
+Der Assistent beginnt beim Schritt "Bewertungsdaten". Ihre Daten sind eingefüllt, und im Schritt "Daten überprüfen" ist das Konto angekreuzt, das Sie gewählt haben.
 
 
 ## Schritt 5: Planung {: #step-5-schedule}
@@ -210,7 +270,8 @@ Nach Durchführung der Schritte des Assistenten erscheinen die vorgenommenen Än
 
 **Auf dieser Seite erwähnt**<br>
 [Bewertungswerkzeug - Übersicht >](../../manual_user/learningresources/Assessment_tool_overview/index.de.md)<br>
-[Kursbausteine im Überblick >](../../manual_user/learningresources/Course_Elements/index.de.md)
+[Kursbausteine im Überblick >](../../manual_user/learningresources/Course_Elements/index.de.md)<br>
+[Modul Datenschutz >](../../manual_admin/administration/Modules_Privacy.de.md)
 
 **Weiterführend**<br>
 [Bewertung von Kursbausteinen >](../../manual_user/learningresources/Assessment_of_course_modules.de.md)<br>

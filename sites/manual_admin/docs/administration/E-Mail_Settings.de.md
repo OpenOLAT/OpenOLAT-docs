@@ -22,10 +22,11 @@ Wenn diese Option _nicht_ aktiviert ist, bedeutet dies, dass die E-Mail-Adresse 
 
 ### Eindeutig
 
-Wenn diese Option nicht aktiviert ist, bedeutet dies, dass mehrere Konten dieselbe E-Mail-Adresse haben können. Folgende Einschränkungen treten auf (Liste nicht abschliessend):
+Ist diese Option ausgeschaltet, können mehrere Konten dieselbe E-Mail-Adresse haben. Das hat unter anderem diese Folgen:
 
-  * Der Login mit der E-Mail-Adresse ist generell deaktiviert. Das heisst, es kann sich auf der ganzen Plattform niemand mehr mit der E-Mail-Adresse einloggen, nur noch mit dem Anmeldenamen. Dies gilt auch für Konten mit einer eindeutigen E-Mail-Adresse.
-  * Bei Konten ohne eindeutige E-Mail-Adresse funktioniert das Zurücksetzen des Passworts nur noch über die Eingabe des Anmeldenamens, aber nicht mehr über die E-Mail-Adresse.
+  * **Login**: Alle Personen melden sich mit dem Anmeldenamen an. Der Login mit der E-Mail-Adresse ist auf der ganzen Plattform deaktiviert, auch für Konten mit einer eindeutigen E-Mail-Adresse.
+  * **Passwort zurücksetzen**: Personen, deren E-Mail-Adresse zu mehreren Konten gehört, geben dafür den Anmeldenamen ein.
+  * **Massenbewertung**: Bewerten Betreuende viele Teilnehmende auf einmal, kann eine E-Mail-Adresse auf mehrere Konten passen. Die Person, die bewertet, [wählt dann das Konto selbst aus](../../manual_how-to/bulk_assessment/bulk_assessment.de.md#several_accounts).
 
 !!! warning "Achtung"
 
@@ -130,6 +131,7 @@ Empfohlen ist, in dieser Zeile nur "Verwenden" einzuschalten. "Zwingend", "Nur A
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Wie und wo kann ich eine Massenbewertung vornehmen? >](../../manual_how-to/bulk_assessment/bulk_assessment.de.md)<br>
 [Persönliche Werkzeuge: E-Mail >](../../manual_user/personal_menu/E-Mail.de.md)<br>
 [Persönliche Konfiguration: Einstellungen >](../../manual_user/personal_menu/Settings.de.md)<br>
 [Erinnerungen >](../../manual_user/learningresources/Course_Reminders.de.md)<br>

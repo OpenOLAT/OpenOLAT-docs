@@ -46,9 +46,23 @@ Kursbesitzer:innen, Betreuer:innen und Mitglieder mit dem Recht ["Bewertungs-Wer
 
 Wollen Sie alle oder sehr viele Teilnehmende auf einmal bewerten, nutzen Sie die Massenbewertung. Sie bewerten dann alle Personen in einem Arbeitsgang statt jede einzeln. Die Massenbewertung steht für die Kursbausteine ["Aufgabe", "Gruppenaufgabe"](Assessing_tasks_and_group_tasks.de.md), ["Bewertung"](Assessment_of_course_modules.de.md) und ["Videoaufgabe"](Course_Element_Video_Task.de.md) zur Verfügung, sofern sie Punkte, "Bestanden" oder Kommentare vorsehen.
 
-![Massenbewertung starten Sie oben rechts im Bewertungswerkzeug oder im Kursbaustein Aufgabe direkt über der Teilnehmerliste](../../manual_how-to/bulk_assessment/assets/massenbewertung_kb_aufgabe_v1_de.png){ class="shadow lightbox" title="Kursbaustein Aufgabe im Bewertungswerkzeug" }
+So gehen Sie vor:
 
-Klicken Sie im Bewertungswerkzeug rechts oben auf "Massenbewertung", danach auf "Neue Massenbewertung starten" und wählen Sie den Kursbaustein. In den Kursbausteinen "Bewertung" und "Aufgabe" steht "Neue Massenbewertung starten" zusätzlich direkt über der Liste der Teilnehmenden, der Kursbaustein ist dann schon gewählt. In der "Aufgabe" erscheint der Button nur, wenn im Kurseditor im [Tab "Workflow"](Course_Element_Task/Task_Setup.de.md#workflow) der Schalter "Feedback" mit der Art "Durch Betreuende" oder der Schalter "Bewertung" eingeschaltet ist. Die Bewertungen erstellen Sie in einem Tabellenprogramm und fügen sie mit Kopieren und Einfügen in das Feld der Massenbewertung ein. Wie das im Einzelnen geht, beschreibt das How-to [Wie und wo kann ich eine Massenbewertung vornehmen?](../../manual_how-to/bulk_assessment/bulk_assessment.de.md)
+1. Klicken Sie im Bewertungswerkzeug rechts oben auf "Massenbewertung" und in der Übersicht auf "Neue Massenbewertung starten".
+2. Wählen Sie den Kursbaustein.
+3. Erstellen Sie die Bewertungen in einem Tabellenprogramm und fügen Sie sie mit Kopieren und Einfügen in das Feld der Massenbewertung ein. In jeder Zeile bezeichnet ein Identifikator die Person, zum Beispiel der Anmeldename oder die Matrikelnummer.
+4. Passt ein Identifikator auf mehrere Teilnehmende, wählen Sie im Schritt "Daten überprüfen" das Konto, das die Bewertung erhält.
+
+Das How-to [Wie und wo kann ich eine Massenbewertung vornehmen?](../../manual_how-to/bulk_assessment/bulk_assessment.de.md) beschreibt jeden Schritt im Einzelnen.
+
+In den Kursbausteinen "Bewertung" und "Aufgabe" steht "Neue Massenbewertung starten" zusätzlich direkt über der Liste der Teilnehmenden. Der Kursbaustein ist dann schon gewählt.
+
+![Massenbewertung starten Sie oben rechts im Bewertungswerkzeug oder im Kursbaustein Aufgabe direkt über der Teilnehmerliste](../../manual_how-to/bulk_assessment/assets/bulk_assessment_ce_task_v2_de.png){ class="shadow lightbox" title="Bewertungswerkzeug, Kursbaustein Aufgabe, Tab Teilnehmer:innen · 2026.12.23" }
+
+In der "Aufgabe" erscheint dieser Button, wenn im Kurseditor im [Tab "Workflow"](Course_Element_Task/Task_Setup.de.md#workflow) einer dieser Schalter eingeschaltet ist:
+
+* "Feedback" mit der Art "Durch Betreuende"
+* "Bewertung"
 
 ## Filtermöglichkeiten {: #filter_options}
 

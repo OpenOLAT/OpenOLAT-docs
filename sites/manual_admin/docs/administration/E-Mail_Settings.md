@@ -22,10 +22,11 @@ If this option is *not* activated, it means that the email address is optional f
 
 ### Unique
 
-If this option is not activated, it means that several accounts can have the same email address. The following limitations occur (list is not exhaustive):
+If this option is switched off, several accounts can have the same email address. Among others, this has the following consequences:
 
-  * Login with the email address is deactivated in general. This means that nobody on the whole platform can log in with the email address any more, only with the username. This also applies to accounts with a unique email address.
-  * For accounts without a unique email address, resetting the password only works by entering the username, no longer by the email address.
+  * **Login**: All persons log in with the username. Login with the email address is deactivated on the whole platform, also for accounts with a unique email address.
+  * **Resetting the password**: Persons whose email address belongs to several accounts enter the username for this.
+  * **Bulk assessment**: When coaches assess many participants at once, an email address can match several accounts. The person who assesses then [selects the account](../../manual_how-to/bulk_assessment/bulk_assessment.md#several_accounts).
 
 !!! warning "Attention"
 
@@ -130,6 +131,7 @@ We recommend switching on only "Include" in this row. "Mandatory", "Admin only" 
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
+[How and where can I do a bulk assessment? >](../../manual_how-to/bulk_assessment/bulk_assessment.md)<br>
 [User tools: E-Mail >](../../manual_user/personal_menu/E-Mail.md)<br>
 [Personal Configuration: Settings >](../../manual_user/personal_menu/Settings.md)<br>
 [Course Reminders >](../../manual_user/learningresources/Course_Reminders.md)<br>

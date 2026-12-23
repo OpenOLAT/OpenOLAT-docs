@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="450" viewBox="0 0 940 450" role="img" aria-label="Assignment of a row of the assessment data: if exactly one account in the course matches, the validation is successful. If several match, you select the account. If none matches, the validation fails.">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0F5456"/></marker>
+  </defs>
+  <rect width="940" height="450" fill="#FFFFFF"/>
+  <text x="20" y="32" font-family="'Roboto', Arial, sans-serif" font-size="18" font-weight="700" fill="#342C24">Step "Validation": where a row ends up</text>
+  <rect x="20" y="200" width="160" height="80" rx="10" fill="#126365"/>
+  <text x="100" y="233" font-family="'Roboto', Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#FFFFFF">Row of the</text>
+  <text x="100" y="252" font-family="'Roboto', Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#FFFFFF">assessment data</text>
+  <text x="100" y="270" font-family="'Roboto', Arial, sans-serif" font-size="12" text-anchor="middle" fill="#FFFFFF">with identifier</text>
+  <path d="M180,240 L226,240" fill="none" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="230" y="160" width="240" height="160" rx="10" fill="#E2ECEC" stroke="#126365" stroke-width="1.5"/>
+  <text x="350" y="188" font-family="'Roboto', Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#126365">Which accounts match?</text>
+  <text x="246" y="214" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#2D2926">OpenOlat looks for the identifier in:</text>
+  <text x="246" y="236" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#2D2926">· Username</text>
+  <text x="246" y="254" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#2D2926">· E-mail</text>
+  <text x="246" y="272" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#2D2926">· Institution identifier</text>
+  <text x="246" y="290" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#2D2926">· "First name Last name"</text>
+  <text x="246" y="309" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#2D2926">Upper and lower case do not matter</text>
+  <path d="M470,240 C490,240 490,94 506,94" fill="none" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="510" y="60" width="220" height="68" rx="8" fill="#B2CF42"/>
+  <text x="522" y="80" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#2D2926">Exactly one account in the course</text>
+  <text x="522" y="100" font-family="'Roboto', Arial, sans-serif" font-size="13" font-weight="700" fill="#2D2926">Validation of data successful</text>
+  <text x="522" y="118" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#2D2926">Person is assessed</text>
+  <path d="M470,240 C490,240 490,182 506,182" fill="none" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="510" y="148" width="220" height="68" rx="8" fill="#F2AF40"/>
+  <text x="522" y="168" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#2D2926">Several accounts in the course</text>
+  <text x="522" y="188" font-family="'Roboto', Arial, sans-serif" font-size="13" font-weight="700" fill="#2D2926">Several accounts found</text>
+  <text x="522" y="206" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#2D2926">You select the account</text>
+  <path d="M470,240 C490,240 490,270 506,270" fill="none" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="510" y="236" width="220" height="68" rx="8" fill="#FFFFFF" stroke="#8F1F40" stroke-width="2"/>
+  <text x="522" y="256" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#2D2926">Account is not a participant</text>
+  <text x="522" y="276" font-family="'Roboto', Arial, sans-serif" font-size="13" font-weight="700" fill="#8F1F40">Validation of data failed</text>
+  <text x="522" y="294" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#8F1F40">"Not participant"</text>
+  <path d="M470,240 C490,240 490,358 506,358" fill="none" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="510" y="324" width="220" height="68" rx="8" fill="#FFFFFF" stroke="#8F1F40" stroke-width="2"/>
+  <text x="522" y="344" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#2D2926">No account matches</text>
+  <text x="522" y="364" font-family="'Roboto', Arial, sans-serif" font-size="13" font-weight="700" fill="#8F1F40">Validation of data failed</text>
+  <text x="522" y="382" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#8F1F40">"Not found"</text>
+  <path d="M730,182 C745,182 745,142 756,142" fill="none" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="760" y="116" width="165" height="52" rx="8" fill="#B2CF42"/>
+  <text x="772" y="136" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#2D2926">One account ticked:</text>
+  <text x="772" y="156" font-family="'Roboto', Arial, sans-serif" font-size="13" font-weight="700" fill="#2D2926">is assessed</text>
+  <path d="M730,182 C745,182 745,222 756,222" fill="none" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="760" y="196" width="165" height="52" rx="8" fill="#E2ECEC" stroke="#126365"/>
+  <text x="772" y="216" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#2D2926">No account ticked:</text>
+  <text x="772" y="236" font-family="'Roboto', Arial, sans-serif" font-size="13" font-weight="700" fill="#2D2926">row is ignored</text>
+  <text x="20" y="434" font-family="'Roboto', Arial, sans-serif" font-size="12" fill="#2D2926">If the same identifier or the same person is already in an earlier row, the further row appears as "Duplicate" under "Validation of data failed".</text>
+</svg>
