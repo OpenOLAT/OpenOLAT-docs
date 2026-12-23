@@ -91,7 +91,7 @@ MB/Min| 3| 5.3| 11.3| 18.8| 30
 
 Ein durchschnittlicher 10 Minuten dauernder Film in einer 480x270 Auflösung braucht also ca. 53 MB Speicherplatz. Derselbe Film in einer 720p HD-Auflösung braucht ca. 180 MB.
 
-#### Anwendungsbeispiel: Netzwerkverkehr {: #network_traffic_example}
+### Anwendungsbeispiel: Netzwerkverkehr {: #network_traffic_example}
 
 Wenn 50 Personen diesen 10 Minuten dauernden Film schauen, führt dies zu einem _Netzwerkverkehr von 2.7 GB bei einer 480x270 Auflösung_. Wird der Film in 720p HD-Auflösung geschaut, führt dies zu 9 GB Netzwerkverkehr.
 

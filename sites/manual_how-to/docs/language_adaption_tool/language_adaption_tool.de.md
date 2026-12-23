@@ -93,8 +93,7 @@ Geben Sie das Wort ein, das Sie suchen, zum Beispiel "Katalog".
 
 #### suchen in: Übersetzungsschlüssel oder Übersetzung {: #search_in_key_or_translation}
 
-Mit "Übersetzungsschlüssel" wird der Suchbegriff im Variablennamen gesucht. Mit "Übersetzung" wird im Text der Variable gesucht. Voreingestellt ist "Übersetzung".
-
+Mit "Übersetzungsschlüssel" wird der Suchbegriff im Variablennamen gesucht. Mit "Übersetzung" wird im Text der Variable gesucht. Voreingestellt ist "Übersetzung".<br>
 **Beispiel:**<br>
 Wenn Sie nur den auf dem Bildschirm angezeigten Begriff kennen, suchen Sie in "Übersetzung".<br>
 Wenn Sie bereits wissen, dass der Begriff "topnav" im Variablennamen (nicht im Text) enthalten ist, ist Ihre Suche mit der Option "Übersetzungsschlüssel" und Eingabe von "topnav" im Suchfeld erfolgreicher.

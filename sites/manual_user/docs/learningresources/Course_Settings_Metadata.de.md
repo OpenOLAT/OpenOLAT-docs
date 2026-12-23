@@ -19,14 +19,12 @@ Unter dem Titel erscheint die Lernressource in Listen, im Katalog und in der Suc
 
 #### Kennzeichen {: #externalref}
 
-Das Kennzeichen ist eine Kennung, die Sie selbst vergeben, zum Beispiel die Bezeichnung aus dem Vorlesungsverzeichnis oder aus einem gedruckten Kurskatalog. Die Id dagegen vergibt OpenOlat automatisch. Das Kennzeichen erscheint in der Kursübersicht, und die Liste im Autorenbereich führt es als eigene Spalte, nach der Sie sortieren können. Der Import in den Course Planner erkennt Kurse und Templates an ihrem Kennzeichen, siehe [Course Planner: Import / Export](../area_modules/Course_Planner_Import_Export/index.de.md#identifier_matching).
-
+Das Kennzeichen ist eine Kennung, die Sie selbst vergeben, zum Beispiel die Bezeichnung aus dem Vorlesungsverzeichnis oder aus einem gedruckten Kurskatalog. Die Id dagegen vergibt OpenOlat automatisch. Das Kennzeichen erscheint in der Kursübersicht, und die Liste im Autorenbereich führt es als eigene Spalte, nach der Sie sortieren können. Der Import in den Course Planner erkennt Kurse und Templates an ihrem Kennzeichen, siehe [Course Planner: Import / Export](../area_modules/Course_Planner_Import_Export/index.de.md#identifier_matching).<br>
 Wird die Lernressource von einem externen System verwaltet, steht das Kennzeichen als Text da und lässt sich nicht ändern.
 
 #### Typ {: #type}
 
-Die Art der Lernressource, zum Beispiel Kurs oder Test. Der Typ ist mit dem Erstellen festgelegt und lässt sich nicht ändern.
-
+Die Art der Lernressource, zum Beispiel Kurs oder Test. Der Typ ist mit dem Erstellen festgelegt und lässt sich nicht ändern.<br>
 Neben dem Typ öffnet ein Button das Fenster "Über diesen Kurs" mit technischen Angaben wie der Id, der Ersteller:in und den Besitzer:innen. Bei anderen Lernressourcen heisst der Button nach deren Typ, zum Beispiel "Über diesen Test". Mehr dazu unter [Über diesen Kurs: Fenster öffnen](../learningresources/Technical_Information_on_Resources_and_Usage.de.md#open) [:octicons-tag-16:{ title="ab Release 21.1 (OO-9760)" }](https://track.frentix.com/issue/OO-9760){:target="_blank"}.
 
 #### Durchführungsformat {: #educational_type}
@@ -35,29 +33,22 @@ Mit dem Durchführungsformat ordnen Sie einen Kurs einem Format zu, zum Beispiel
 
 #### Fachbereiche {: #taxonomy_levels}
 
-Mit den Fachbereichen ordnen Sie die Lernressource thematisch ein. Ist der [Katalog](../area_modules/catalog2.0/index.de.md) eingeschaltet, heisst das Feld "Fachbereiche / Katalog": Die Fachbereiche bestimmen dann auch, in welcher Microsite des Katalogs die Lernressource erscheint.
-
+Mit den Fachbereichen ordnen Sie die Lernressource thematisch ein. Ist der [Katalog](../area_modules/catalog2.0/index.de.md) eingeschaltet, heisst das Feld "Fachbereiche / Katalog": Die Fachbereiche bestimmen dann auch, in welcher Microsite des Katalogs die Lernressource erscheint.<br>
 Das Feld erscheint, wenn die System-Administration das [Modul Taxonomie](../../manual_admin/administration/Modules_Taxonomy.de.md) eingeschaltet und unter `Administration > Module > Lernressource` mindestens eine Taxonomie ausgewählt hat, siehe [Modul Lernressource](../../manual_admin/administration/Modules_Learning_Resource.de.md#tab_settings).
 
 #### Lizenz {: #license}
 
-Mit der Lizenz legen Sie fest, wie andere die Lernressource nutzen dürfen. Das Feld erscheint, wenn die System-Administration Lizenzen für Lernressourcen eingeschaltet hat, unter `Administration > Core-Konfiguration > Lizenzen`. Dort legt sie auch fest, welche Lizenzen zur Wahl stehen und welche bei einer neuen Lernressource vorausgewählt ist, siehe [Lizenzen](../../manual_admin/administration/Licenses.de.md#licences_initial).
-
-OpenOlat bringt diese Lizenzen mit:
-
-* CC0, CC BY, CC BY-SA, CC BY-ND, CC BY-NC, CC BY-NC-SA und CC BY-NC-ND
-* Public domain
-* All rights reserved
-* YouTube Lizenz
-* Freitext
-* Keine Lizenz
-
-Was hinter den Creative-Commons-Lizenzen steht, erklärt [creativecommons.org](https://creativecommons.org/licenses/?lang=de){:target="_blank"}.
-
-Sobald eine andere Lizenz als "Keine Lizenz" gewählt ist, erscheint das Feld "Lizenzgeber" für die Person oder Organisation, welche die Lizenz vergibt. Mit "Freitext" erscheint zusätzlich das Feld "Lizenztext" für eine eigene Lizenzbeschreibung. Enthält die Lernressource Elemente mit eigener Lizenz, listet OpenOlat diese unter "Details Element-Lizenzen" auf. Wählen Sie dann für die Lernressource eine Lizenz, die mindestens so restriktiv ist wie die Lizenzen der Elemente.
-
-In der Liste des Autorenbereichs zeigt die Spalte "Lizenz" die Lizenz jeder Lernressource. Die Spalte ist ausgeblendet, bis Sie sie über "Spalten auswählen" einblenden. Ein Klick auf den Namen der Lizenz öffnet ein Fenster mit der Lizenz, dem Lizenzgeber und dem Lizenztext, bei Creative-Commons-Lizenzen als Link.
-
+Mit der Lizenz legen Sie fest, wie andere die Lernressource nutzen dürfen. Das Feld erscheint, wenn die System-Administration Lizenzen für Lernressourcen eingeschaltet hat, unter `Administration > Core-Konfiguration > Lizenzen`. Dort legt sie auch fest, welche Lizenzen zur Wahl stehen und welche bei einer neuen Lernressource vorausgewählt ist, siehe [Lizenzen](../../manual_admin/administration/Licenses.de.md#licences_initial).<br>
+OpenOlat bringt diese Lizenzen mit:<br>
+CC0, CC BY, CC BY-SA, CC BY-ND, CC BY-NC, CC BY-NC-SA und CC BY-NC-ND<br>
+Public domain<br>
+All rights reserved<br>
+YouTube Lizenz<br>
+Freitext<br>
+Keine Lizenz<br>
+Was hinter den Creative-Commons-Lizenzen steht, erklärt [creativecommons.org](https://creativecommons.org/licenses/?lang=de){:target="_blank"}.<br>
+Sobald eine andere Lizenz als "Keine Lizenz" gewählt ist, erscheint das Feld "Lizenzgeber" für die Person oder Organisation, welche die Lizenz vergibt. Mit "Freitext" erscheint zusätzlich das Feld "Lizenztext" für eine eigene Lizenzbeschreibung. Enthält die Lernressource Elemente mit eigener Lizenz, listet OpenOlat diese unter "Details Element-Lizenzen" auf. Wählen Sie dann für die Lernressource eine Lizenz, die mindestens so restriktiv ist wie die Lizenzen der Elemente.<br>
+In der Liste des Autorenbereichs zeigt die Spalte "Lizenz" die Lizenz jeder Lernressource. Die Spalte ist ausgeblendet, bis Sie sie über "Spalten auswählen" einblenden. Ein Klick auf den Namen der Lizenz öffnet ein Fenster mit der Lizenz, dem Lizenzgeber und dem Lizenztext, bei Creative-Commons-Lizenzen als Link.<br>
 ![Eingeblendete Spalte Lizenz mit dem Lizenznamen jeder Lernressource, ein Klick darauf öffnet das Fenster mit Lizenz, Lizenzgeber und Link zum Lizenztext](assets/course_settings_metadata_license_column_v1_de.png){ class="shadow lightbox" title="Tab Meine Einträge im Autorenbereich · 2026.10.09" }
 
 !!! tip "Tipp"

@@ -17,7 +17,7 @@ Normalerweise wird in diesem Handbuch die männliche und weibliche Form verwende
 
 #### Handbuch Link
 
-Rechts oben in der Hauptnavigation besteht jederzeit Zugang zum OpenOlat-Handbuch (hier befinden Sie sich aktuell) und eventuell zu weiteren Hilfeseiten, je nach Konfiguration durch Systemadministrator:innen. Klicken Sie auf das Fragezeichen :o_icon_o_icon_help: und wählen Sie "OpenOlat-Handbuch". Ist nur das Handbuch als Hilfe eingerichtet, steht dort direkt das Handbuch-Symbol :o_icon_o_icon_manual:.
+Das OpenOlat-Handbuch (hier befinden Sie sich aktuell) öffnen Sie jederzeit rechts oben in der Hauptnavigation: Klicken Sie auf das Fragezeichen :o_icon_o_icon_help: und wählen Sie "OpenOlat-Handbuch". Je nach Konfiguration durch Systemadministrator:innen finden Sie dort auch weitere Hilfeseiten. Ist nur das Handbuch als Hilfe eingerichtet, steht dort direkt das Handbuch-Symbol :o_icon_o_icon_manual:.
 
 !!! info "Wichtig"
 
@@ -30,23 +30,20 @@ Bei Ihrer täglichen Arbeit mit OpenOlat steht Ihnen dieses OpenOlat-Handbuch zu
 
 #### Hilfe in Formularen
 
-Des weiteren finden Sie vor allem in Formularen drei weitere Hilfestellungen, die Ihnen kurz und knapp benötigte oder weiterführende Informationen zu z.B. einzelnen Formularfeldern geben. Wenn Sie dieses Icon :o_icon_o_icon_help: neben einer Feldbeschriftung sehen, fahren Sie mit der Maus darüber um eine kurze Information zu erhalten. Hier ein Beispiel aus der Konfiguration eines Tests im Kurseditor:
-
+Vor allem in Formularen finden Sie drei weitere Hilfestellungen. Sie geben Ihnen kurz und knapp benötigte oder weiterführende Informationen, zum Beispiel zu einzelnen Formularfeldern. Wenn Sie dieses Icon :o_icon_o_icon_help: neben einer Feldbeschriftung sehen, fahren Sie mit der Maus darüber, um eine kurze Information zu erhalten. Hier ein Beispiel aus der Konfiguration eines Tests im Kurseditor:<br>
 ![Tooltip zum Feld Korrektur mit Erklärung zu automatischer und manueller Korrektur, Testkonfiguration im Kurseditor](assets/example_questionmark.de.png){ class="shadow lightbox" width=400px title="Kursbaustein Test im Kurseditor" }
 
 
-#### Hellgrauer Text innerhalb von Feldern...
+#### Hellgrauer Text innerhalb von Feldern
 
+Hellgrauer Text in einem Feld gibt Hilfestellung, wie das Feld ausgefüllt werden soll.<br>
 ![Eingabefeld mit hellgrauem Platzhaltertext "Suchen" als Hinweis zum Ausfüllen](assets/help_gui_demo.de.png){ class="shadow lightbox" width=150px title="Suchfeld" }
 
-...gibt Hilfestellung **wie** die Felder ausgefüllt werden sollen,
 
+#### Hellgrauer Text unterhalb von Feldern
 
-#### Hellgrauer Text unterhalb von Feldern 
-
+Hellgrauer Text unter einem Feld stellt direkt benötigte Informationen über den Feldinhalt zur Verfügung.<br>
 ![Feld "Titel im Kursmenü" mit hellgrauem Hinweistext "Max. 25 Zeichen" darunter](assets/help_gui_demo1.de.png){ class="shadow lightbox" width=420px title="Kurseditor, Tab Titel und Beschreibung" }
-
-stellt direkt benötigte Informationen **über** den Feldinhalt zur Verfügung.
 
 
 ### Community, Kursvorlagen und Demokurse
@@ -93,3 +90,12 @@ In der langen Zeit der Entwicklung des Handbuches waren viele Personen involvier
 | Sandra Hübner | Inhalt | Hochschule Furtwangen |
 | Tina Frenzel | Inhalt | frentix |
 
+
+## Weiterführende Informationen {: #further_information}
+
+**Weiterführend**<br>
+[Informationen zu OpenOlat >](Information_on_OpenOlat.de.md)<br>
+[Der Open-Source-Gedanke >](OpenSource_Software.de.md)<br>
+[Hilfe >](../help/index.de.md)
+
+[Zum Seitenanfang ^](#uber-dieses-handbuch)

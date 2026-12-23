@@ -29,7 +29,7 @@ Das Ausschliessen von spezifischen WebDAV-Clients ein- / ausschalten.
 
 Liste der nicht erlaubten User-Agents.
 
-* * *
+---
 
 #### Kurse nach Semesterdaten gruppieren {: #group_by_semester}
 
@@ -45,9 +45,9 @@ Aktivieren Sie diese Option, um für extern verwaltete ("managed") Kurse einen e
 
 #### Kennzeichen dem Titel voranstellen {: #prepend_reference}
 
-Legen Sie fest, ob das [Kennzeichen](../../manual_user/learningresources/Course_Settings_Info.de.md) dem Kurstitel zur besseren Unterscheidung ähnlicher Titel vorangestellt werden soll.
+Legen Sie fest, ob das [Kennzeichen](../../manual_user/learningresources/Course_Settings_Metadata.de.md#externalref) dem Kurstitel zur besseren Unterscheidung ähnlicher Titel vorangestellt werden soll.
 
-* * *
+---
 
 #### Zugriff für Student:innen / Betreuer:innen Kurse {: #access_courses}
 
@@ -64,7 +64,7 @@ Weitere Informationen zur Anwendung von WebDAV in OpenOlat finden Sie unter [Ein
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
-[Kurseinstellungen - Tab Info >](../../manual_user/learningresources/Course_Settings_Info.de.md)<br>
+[Kurseinstellungen - Tab Metadaten >](../../manual_user/learningresources/Course_Settings_Metadata.de.md)<br>
 [Einsatz von WebDAV >](../../manual_user/basic_concepts/Using_WebDAV.de.md)
 
 **Weiterführend**<br>

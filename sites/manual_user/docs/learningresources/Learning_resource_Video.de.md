@@ -92,10 +92,10 @@ Mit Untertiteln bleibt das Video auch ohne Ton verständlich. Sie laden Untertit
 
 Erstellen Sie die Untertiteldatei ausserhalb von OpenOlat, als Textdatei im Format WebVTT (Endung .vtt) oder SRT (Endung .srt). Im Tab "Untertitel konfigurieren" laden Sie die Datei hoch und wählen die passende Sprache.
 
-Einem Video können Untertitel in mehreren Sprachen zugewiesen werden. OpenOlat unterstützt das [WebVTT-Format](https://w3c.github.io/webvtt/) (siehe auch [Wikipedia](https://en.wikipedia.org/wiki/WebVTT)) mit der Endung .vtt. Dieses Format ist mit den meisten gängigen Video-Playern kompatibel. Eine Untertiteldatei im SRT-Format (Endung .srt) nimmt OpenOlat ebenfalls an und wandelt sie beim Hochladen in eine VTT-Datei um.
+Einem Video können Untertitel in mehreren Sprachen zugewiesen werden. OpenOlat unterstützt das [WebVTT-Format](https://w3c.github.io/webvtt/) (siehe auch [Wikipedia](https://en.wikipedia.org/wiki/WebVTT)) mit der Endung .vtt. Dieses Format ist mit den meisten gängigen Video-Playern kompatibel. Eine Untertiteldatei im SRT-Format (Endung .srt) nimmt OpenOlat ebenfalls an und wandelt sie beim Hochladen in eine VTT-Datei um. Hochgeladene Untertitel erscheinen in einer Tabelle, dort können Sie sie auch löschen.
 
 
-#### Aufbau der VTT-Datei {: #video_subtitles_vtt}
+### Aufbau der VTT-Datei {: #video_subtitles_vtt}
 
 Für den Aufbau der VTT-Datei gelten diese Regeln:
 
@@ -122,9 +122,7 @@ I think he went down this lane.
 What are you waiting for?
 ```
 
-Hochgeladene Untertitel erscheinen in einer Tabelle, dort können Sie sie auch löschen.
-
-#### Automatische Untertitelgenerierung [:octicons-tag-16:{ title="ab Release 20.2.6 (OO-9347)" }](https://track.frentix.com/issue/OO-9347){:target="_blank"} {: #video_subtitles_auto}
+### Automatische Untertitelgenerierung [:octicons-tag-16:{ title="ab Release 20.2.6 (OO-9347)" }](https://track.frentix.com/issue/OO-9347){:target="_blank"} {: #video_subtitles_auto}
 
 !!! info "Kontakt"
 
@@ -136,14 +134,14 @@ Ist der frentix Cloud-Transcodingservice für die OpenOlat-Instanz aktiviert, er
 * Existiert für die erkannte Sprache bereits eine Untertiteldatei, bleibt diese unverändert erhalten. Der automatisch generierte Untertitel überschreibt keine bestehenden Dateien.
 * Automatisch generierte Untertitel erscheinen wie manuell hochgeladene in der Untertitel-Tabelle und können dort auch wieder gelöscht werden.
 
-#### Untertitel beim Ersetzen eines Videos [:octicons-tag-16:{ title="ab Release 20.2.6 (OO-9347)" }](https://track.frentix.com/issue/OO-9347){:target="_blank"}
+### Untertitel beim Ersetzen eines Videos [:octicons-tag-16:{ title="ab Release 20.2.6 (OO-9347)" }](https://track.frentix.com/issue/OO-9347){:target="_blank"}
 
 Laden Sie über `Video > Administration > Video ersetzen` eine neue Videodatei hoch und existieren bereits Untertitel, fragt OpenOlat bei aktivem Cloud-Transcodingservice im Dialog "Untertitel generieren?", ob für das neue Video ein neuer Untertitel generiert werden soll.
 
 * **Ja**: Die bestehenden Untertiteldateien werden gelöscht und für das neue Video werden automatisch neue Untertitel generiert.
 * **Nein**: Die bestehenden Untertiteldateien bleiben erhalten.
 
-#### Untertitel im Video anzeigen
+### Untertitel im Video anzeigen
 
 OpenOlat spielt Videos zunächst ohne Untertitel ab. Sind Untertitel vorhanden, zeigt der Videoplayer unten rechts dieses Symbol:
 ![Symbol für Untertitel im Videoplayer](assets/closed_caption_64_0_434343_none.png){ class=size16 }.
@@ -232,8 +230,14 @@ Sie können beliebig viele Annotationen hinzufügen und über die Pfeile zwische
 
 Mit Segmenten teilen Sie das Video in Abschnitte und ordnen jedem Abschnitt einen Begriff zu, etwa eine Phase oder ein Thema. Die Segmente blenden Sie in den Kursbausteinen "Video" und "Videoaufgabe" ein und arbeiten dort mit ihnen.
 
+Segmente kommen vor allem im Kursbaustein "Videoaufgabe" zum Einsatz. Einige Beispiele:
 
-#### Segmente erstellen
+* Sie ordnen einen zentralen Begriff einem Zeitraum im Video zu. Die Teilnehmenden suchen später im Kurs die Stelle, an der dieser Aspekt vorkommt.
+* Sie kennzeichnen die Phasen eines Prozesses als Segmente. Die Teilnehmenden bestimmen dann die passenden Abschnitte im Video. Ähnlich funktioniert die Zuordnung von Theorien.
+* In einem Beobachtungsvideo, etwa einer Kindergarten-Szene oder einem Bewerbungsgespräch, erkennen die Teilnehmenden typische Aspekte oder Fehler.
+
+
+### Segmente erstellen
 
 Im Videoeditor wählen Sie den Tab "Segmente" und klicken auf "Hinzufügen". OpenOlat legt an der aktuellen Abspielposition ein Segment von 5 Sekunden mit einem Begriff an und zeigt seine Konfiguration.
 
@@ -266,13 +270,6 @@ Die Segmente erscheinen in der Timeline in einer eigenen Spur. Von dort rufen Si
 
     * Kontrollieren Sie Ihre Arbeit mit der Abspieltaste des Videos.
     * Sie können ein Segment in der Timeline anklicken und gelangen dadurch direkt zur Bearbeitung dieses Segments.
-
-
-Segmente kommen vor allem im Kursbaustein "Videoaufgabe" zum Einsatz. Einige Beispiele:
-
-* Sie ordnen einen zentralen Begriff einem Zeitraum im Video zu. Die Teilnehmenden suchen später im Kurs die Stelle, an der dieser Aspekt vorkommt.
-* Sie kennzeichnen die Phasen eines Prozesses als Segmente. Die Teilnehmenden bestimmen dann die passenden Abschnitte im Video. Ähnlich funktioniert die Zuordnung von Theorien.
-* In einem Beobachtungsvideo, etwa einer Kindergarten-Szene oder einem Bewerbungsgespräch, erkennen die Teilnehmenden typische Aspekte oder Fehler.
 
 
 ### Videoeditor: Kommentare :octicons-tag-16:{ title="ab Release 17.2 (OO-6766)" } {: #video_comments}

@@ -75,7 +75,7 @@ If recordings of online meetings are to be available in OpenOlat and deleted aga
 
 The section only appears when the module is switched on. The four settings after the switch only appear when the function "Meeting recording" is switched on.
 
-![Meeting recording section with the function switched on, highlighting the four default settings for recording, recording start, automatic publishing and deletion period](assets/teams_module_recording_v1_en.png){ class="shadow lightbox" title="Section Meeting recording in the Configuration tab of the Microsoft Teams module · 2026.10.02" }
+![Meeting recording section with the function switched on, highlighting the four default settings for recording, recording start, automatic publishing and deletion period](assets/teams_module_recording_v2_en.png){ class="shadow lightbox" title="Section Meeting recording in the Configuration tab of the Microsoft Teams module · 2026.12.23" }
 
 #### Feature "Meeting recording" {: #recording_enabled}
 

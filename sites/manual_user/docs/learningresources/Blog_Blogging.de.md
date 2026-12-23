@@ -65,8 +65,7 @@ Optional ordnen Sie dem Eintrag Tags zu. Sie wählen ein vorhandenes Tag oder le
 
 #### Inhalt {: #entry_content}
 
-Der Inhalt ist der eigentliche Text des Eintrags. Anders als den Titel verlangt OpenOlat ihn nicht. Formatierungen und Bilder sind erlaubt. Dafür wechseln Sie oben rechts am Feld von "Mehrere Zeilen" auf "Formatiert". Sie schreiben den Inhalt im selben HTML-Editor wie im Kursbaustein "HTML-Seite", hier aber ohne das Menü "Tabelle". Wie Sie mehrere Bilder nebeneinander anordnen, beschreibt der Abschnitt [Mehrere Bilder nebeneinander](Course_Element_HTML_Page.de.md#images_side_by_side).
-
+Der Inhalt ist der eigentliche Text des Eintrags. Anders als den Titel verlangt OpenOlat ihn nicht. Formatierungen und Bilder sind erlaubt. Dafür wechseln Sie oben rechts am Feld von "Mehrere Zeilen" auf "Formatiert". Sie schreiben den Inhalt im selben HTML-Editor wie im Kursbaustein "HTML-Seite", hier aber ohne das Menü "Tabelle". Wie Sie mehrere Bilder nebeneinander anordnen, beschreibt der Abschnitt [Mehrere Bilder nebeneinander](Course_Element_HTML_Page.de.md#images_side_by_side).<br>
 ![Drei Bilder nebeneinander in einer Reihe unter dem Text eines Eintrags](assets/blog_entry_images_side_by_side_v1_de.png){ class="shadow lightbox" title="Veröffentlichter Eintrag" }
 
 #### Zusammenfassung {: #entry_summary}
@@ -79,8 +78,7 @@ Optional hängen Sie dem Eintrag eine Datei in den Formaten MP3, MP4, M4V, M4A o
 
 #### Datum und Zeit der Veröffentlichung {: #entry_publication_date}
 
-Mit Datum und Zeit der Veröffentlichung legen Sie fest, ab wann andere den Eintrag sehen. Liegt der Zeitpunkt in der Vergangenheit, ist der Eintrag sichtbar. Liegt er in der Zukunft, ist die Veröffentlichung geplant.
-
+Mit Datum und Zeit der Veröffentlichung legen Sie fest, ab wann andere den Eintrag sehen. Liegt der Zeitpunkt in der Vergangenheit, ist der Eintrag sichtbar. Liegt er in der Zukunft, ist die Veröffentlichung geplant.<br>
 Mit "Veröffentlichen" machen Sie den Eintrag ab dem angegebenen Datum für andere zugänglich. Wenn Sie an Ihrem Eintrag zu einem späteren Zeitpunkt weiterschreiben wollen, klicken Sie auf "Entwurf speichern". "Abbrechen" verwirft Ihre Änderungen und schliesst das Formularfenster. In der Liste der Einträge zeigt eine farbige Markierung den Status: "Entwurf" in Gelb, "Geplant" in Blau für eine Veröffentlichung in der Zukunft und "Veröffentlicht" in Grün. Veröffentlichte Einträge sind für andere sichtbar.
 
 [Zum Seitenanfang ^](#blog_blogging)

@@ -59,8 +59,7 @@ Was hier eingetragen ist, übernimmt OpenOlat in jedes neue Konto aus der Selbst
 
 #### "Heimatorganisation der Benutzer" {: #home_organisation }
 
-OpenOlat ordnet neue Benutzer:innen automatisch der hier angegebenen Organisation zu. Weitere Organisationen ordnen Sie später in der Benutzerverwaltung zu.
-
+OpenOlat ordnet neue Benutzer:innen automatisch der hier angegebenen Organisation zu. Weitere Organisationen ordnen Sie später in der Benutzerverwaltung zu.<br>
 Ist im [Modul Organisationen](Modules_Organisations.de.md) die E-Mail-Domänen-Zuordnung eingeschaltet, zeigt das Feld "Wird durch das Organisationsmodul gesteuert" und lässt sich nicht ändern. OpenOlat ordnet die Person dann der Organisation zu, deren E-Mail-Domäne zu ihrer Adresse passt. Passen mehrere Organisationen, wählt die Person bei der Registrierung eine davon aus.
 
 #### Kontostatus {: #account_status }
@@ -120,8 +119,7 @@ Wert, den OpenOlat dem gewählten Kontoattribut bei der Selbstregistrierung zuwe
 
     Das Feld erscheint, solange der Link zur Selbstregistrierung in der Serverkonfiguration eingeschaltet ist. Das ist der Standard. Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Änderung.
 
-Über die hier angegebene Adresse öffnen Personen die Selbstregistrierung direkt, etwa aus einer Website oder einer E-Mail. Neben der Adresse kopieren Sie sie mit "In Zwischenablage kopieren" oder zeigen sie mit "QR-Code anzeigen" als QR-Code. Mit "PNG herunterladen" speichern Sie den QR-Code als Bild, etwa für einen Aushang. Mehr dazu unter [Links kopieren und als QR-Code weitergeben](../../manual_user/basic_concepts/Navigation.de.md#url_field). [:octicons-tag-16:{ title="ab Release 21.1.2 (OO-9982)" }](https://track.frentix.com/issue/OO-9982)
-
+Über die hier angegebene Adresse öffnen Personen die Selbstregistrierung direkt, etwa aus einer Website oder einer E-Mail. Neben der Adresse kopieren Sie sie mit "In Zwischenablage kopieren" oder zeigen sie mit "QR-Code anzeigen" als QR-Code. Mit "PNG herunterladen" speichern Sie den QR-Code als Bild, etwa für einen Aushang. Mehr dazu unter [Links kopieren und als QR-Code weitergeben](../../manual_user/basic_concepts/Navigation.de.md#url_field). [:octicons-tag-16:{ title="ab Release 21.1.2 (OO-9982)" }](https://track.frentix.com/issue/OO-9982)<br>
 Verwendungsbeispiel:<br>
 Ist die Option "Auf Loginseite anzeigen" ausgeschaltet, laden Sie Personen mit dieser Adresse zur Selbstregistrierung ein.
 

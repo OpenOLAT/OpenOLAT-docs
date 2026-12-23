@@ -68,11 +68,11 @@ Der Button "Auswählen" beim Feld "Zertifikatvorlage" öffnet den Dialog "Vorlag
 
 Mit diesem [Zertifikatsbot](https://tools.vcrp.de/zertifikatsbot/){:target="_blank"} können einfach und schnell Zertifikatsvorlagen im HTML-Format erstellt werden. Wer den Bot an seine Bedürfnisse anpassen möchte, dem steht das [Repository](https://gitlab.vcrp.de/openolat/zertifikatsbot){:target="_blank"} mit dem öffentlich geschalteten Code (MIT Lizenz) zur Verfügung.
 
-#### Variablen in der Zertifikatsvorlage {: #certificate_variables}
+### Variablen in der Zertifikatsvorlage {: #certificate_variables}
 
-Die Formularfelder müssen bestimmte Variablen enthalten, auch Platzhalter genannt. Das System ersetzt sie beim Ausstellen des Zertifikats durch die Daten der Person und des Kurses. Es können alle Attribute als Variablen verwendet werden. Bei PDF-Vorlagen werden die Variablennamen ohne $-Präfix, bei HTML-Formularen mit $-Präfix verwendet.
+Die Vorlage muss bestimmte Variablen enthalten, auch Platzhalter genannt. Das System ersetzt sie beim Ausstellen des Zertifikats durch die Daten der Person und des Kurses. Es können alle Attribute als Variablen verwendet werden. Bei PDF-Vorlagen werden die Variablennamen ohne $-Präfix, bei HTML-Formularen mit $-Präfix verwendet.
 
-Zum Formatieren von Datumsformaten steht das "dateFormatter"-Objekt zur Verfügung. Damit lassen sich die "*Raw" formate mittels "formatDate()" formatieren oder mit formatDateRelative (Date baseLineDate, days, months, years) eine angegebene Periode addieren.
+Zum Formatieren von Datumswerten stehen die Objekte "dateFormatter" und "formatter" zur Verfügung. Sie arbeiten mit den Variablen, deren Name auf "Raw" endet: Sie enthalten das unformatierte Datum. `$dateFormatter.formatDate($dateCertificationRaw)` gibt ein solches Datum formatiert aus. `$formatter.formatDateRelative()` verschiebt es um Tage, Monate und Jahre, siehe "Relatives Datum" in der folgenden Übersicht.
 
 Unterschriften, Logos o.ä. können über die optionalen Variablen als statische Grafiken in das Zertifikat integriert werden. Die entsprechenden Dateien müssen dafür mit der Zertifikatsvorlage zur Verfügung stehen.
 
@@ -135,12 +135,12 @@ Unterschriften, Logos o.ä. können über die optionalen Variablen als statische
 
       Auf dem Zertifikat können Daten angegeben werden, die relativ zu einem Raw-Datum berechnet werden:
 
-      Methode und Parameter | Beispiel: $dateNextRecertificationRaw = 15.11.2021 
+      Methode und Parameter | Beispiel: $dateCertificateValidUntilRaw = 15.11.2021 
       ---------|----------
       *Relatives Datum kurz* | *Output: 22.09.2031*
-      $formatter.formatDateRelative(Originaldatum, "Sprachcode", +/- Tage, +/-  Monate, +/- Jahre) | $formatter.formatDateRelative($dateNextRecertificationRaw, "de", 7, -2, 10)
+      $formatter.formatDateRelative(Originaldatum, "Sprachcode", +/- Tage, +/-  Monate, +/- Jahre) | $formatter.formatDateRelative($dateCertificateValidUntilRaw, "de", 7, -2, 10)
       *Relatives Datum lang* | *Output: 22. September 2031*
-      $formatter.formatDateLongRelative(Originaldatum, "Sprachcode", +/- Tage, +/- Monate, +/- Jahre) | $formatter.formatDateRelative($dateNextRecertificationRaw, "de", 7, -2, 10)
+      $formatter.formatDateLongRelative(Originaldatum, "Sprachcode", +/- Tage, +/- Monate, +/- Jahre) | $formatter.formatDateLongRelative($dateCertificateValidUntilRaw, "de", 7, -2, 10)
 
     _Daten aus der Kursbeschreibung:_
 

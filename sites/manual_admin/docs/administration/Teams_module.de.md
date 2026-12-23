@@ -26,7 +26,7 @@ Welche Berechtigungen OpenOlat bei dieser Anmeldung von Microsoft verlangt, hän
 
 - **Immer:** die Grundberechtigungen jeder Anmeldung, also Profil, E-Mail-Adresse und Lesen des eigenen Kontos.
 - **Modul "Microsoft Teams" eingeschaltet:** zusätzlich die Berechtigung, Online-Termine anzulegen (`OnlineMeetings.ReadWrite`). Diese Berechtigung kommt laut [Microsoft](https://learn.microsoft.com/de-de/graph/permissions-reference) ohne Administratorzustimmung aus.
-- **Zusätzlich Funktion "Terminaufzeichnung" eingeschaltet:** dazu die Berechtigung, Aufzeichnungen zu lesen (`OnlineMeetingRecording.Read.All`). Sie braucht laut [Microsoft](https://learn.microsoft.com/de-de/graph/permissions-reference) die Zustimmung der Administration Ihres Mandanten. Fehlt sie, scheitert die Anmeldung für Personen ohne Administratorrechte im Mandanten, siehe [Funktion "Terminaufzeichnung"](#recording_enabled).
+- **Zusätzlich Funktion "Terminaufzeichnung" eingeschaltet:** dazu die Berechtigung, Aufzeichnungen zu lesen (`OnlineMeetingRecording.Read.All`). Sie braucht laut [Microsoft](https://learn.microsoft.com/de-de/graph/permissions-reference) die Zustimmung der Administration Ihres Mandanten. Fehlt sie, scheitert die Anmeldung für Personen ohne Administratorrechte im Mandanten, siehe [Berechtigung und Zustimmung bei Microsoft einrichten](#recording_permission).
 
 Bleibt das Modul ausgeschaltet, weil Ihre Organisation Microsoft Teams in OpenOlat nicht nutzt, fragt die Anmeldung nur die Grundberechtigungen ab.
 
@@ -54,12 +54,9 @@ Gibt Microsoft Teams einzeln für die Orte frei, an denen Online-Termine entsteh
 
 #### Online-Termine ohne Datum/permanent [:octicons-tag-16:{ title="ab Release 21.1.0 (OO-9666)" }](https://track.frentix.com/issue/OO-9666) {: #permanent_meetings}
 
-Bestimmt, ob in Kursen und Gruppen permanente Reservierungen entstehen dürfen. Eine permanente Reservierung ist ein Online-Termin ohne Beginn und Ende: Er steht dauerhaft offen, erscheint aber in keinem Kalender.
-
-Mit "Ein" (Standard) bietet die Auswahl "Online-Termin hinzufügen" die Variante "Permanente Reservierung hinzufügen" an. Mit "Aus" fehlt diese Variante im Kursbaustein "Microsoft Teams", im Gruppenwerkzeug "Microsoft Teams" und im Kurswerkzeug "Teams". Jeder neue Online-Termin braucht dann Beginn und Ende und erscheint im Kalender. Das hilft Organisationen, die alle Online-Termine planen und im Kalender überblicken wollen.
-
-Bestehende permanente Reservierungen bleiben erhalten, wenn Sie die Option auf "Aus" stellen. Sie lassen sich weiterhin öffnen, bearbeiten und ohne Datum speichern. Die Option verhindert nur, dass neue permanente Reservierungen entstehen.
-
+Bestimmt, ob in Kursen und Gruppen permanente Reservierungen entstehen dürfen. Eine permanente Reservierung ist ein Online-Termin ohne Beginn und Ende: Er steht dauerhaft offen, erscheint aber in keinem Kalender.<br>
+Mit "Ein" (Standard) bietet die Auswahl "Online-Termin hinzufügen" die Variante "Permanente Reservierung hinzufügen" an. Mit "Aus" fehlt diese Variante im Kursbaustein "Microsoft Teams", im Gruppenwerkzeug "Microsoft Teams" und im Kurswerkzeug "Teams". Jeder neue Online-Termin braucht dann Beginn und Ende und erscheint im Kalender. Das hilft Organisationen, die alle Online-Termine planen und im Kalender überblicken wollen.<br>
+Bestehende permanente Reservierungen bleiben erhalten, wenn Sie die Option auf "Aus" stellen. Sie lassen sich weiterhin öffnen, bearbeiten und ohne Datum speichern. Die Option verhindert nur, dass neue permanente Reservierungen entstehen.<br>
 Das Modul BigBlueButton kennt dieselbe Einstellung unter dem Namen "Online-Termine ohne Datum", siehe [Modul BigBlueButton](BigBlueButton_module.de.md#tab_config).
 
 #### Anwendungs-ID (Client), Geheimer Clientschlüssel, Tenant GUID {: #tenant_credentials}
@@ -79,23 +76,9 @@ Der Abschnitt erscheint erst, wenn das Modul eingeschaltet ist. Die vier Einstel
 
 #### Funktion "Terminaufzeichnung" {: #recording_enabled}
 
-Schaltet die Terminaufzeichnung für die ganze Instanz ein oder aus. Ist sie ausgeschaltet, fehlen die Einstellungen zur Aufzeichnung in jedem Online-Termin, und OpenOlat holt keine Aufzeichnung ab, auch für Online-Termine, die früher mit eingeschalteter Terminaufzeichnung gespeichert wurden. Bereits abgeholte Aufzeichnungen bleiben gespeichert, die Online-Termine zeigen sie aber nicht an, und die automatische Löschung ruht, bis die Funktion wieder eingeschaltet ist. Standardmässig ist die Funktion ausgeschaltet. [:octicons-tag-16:{ title="ab Release 21.1.2 (OO-9953)" }](https://track.frentix.com/issue/OO-9953)
-
-Zum Einschalten braucht OpenOlat in der Serverkonfiguration einen Schlüssel zum Schutz der Zugriffs-Token. Fehlt er, zeigt der Abschnitt eine Warnung, der Schalter lässt sich nicht einschalten, und OpenOlat lädt keine Aufzeichnungen herunter.
-
-Die Funktion verändert die Anmeldung über "Microsoft Azure AD". Sind das Modul "Microsoft Teams" und die Funktion "Terminaufzeichnung" eingeschaltet, verlangt OpenOlat bei jeder dieser Anmeldungen von Microsoft zusätzlich die Berechtigung, Aufzeichnungen von Online-Terminen zu lesen. Diese Berechtigung trägt die Administration Ihres Mandanten bei Microsoft in der App ein, über die sich OpenOlat bei Microsoft anmeldet (Azure-App). Es ist die App, deren "Client ID" in der System-Administration unter `Administration > Login > Cloud-Login` bei "Microsoft Azure Active Directory" steht, siehe [Cloud-Login: Microsoft Azure Active Directory](Login_Cloud_Login.de.md#azure).
-
-Laut [Microsoft](https://learn.microsoft.com/de-de/entra/identity-platform/quickstart-configure-app-access-web-apis) liegt die Berechtigung im Microsoft Entra Admin Center unter:<br>
-`Entra ID > App-Registrierungen > "Ihre App" > API-Berechtigungen > Berechtigung hinzufügen > Microsoft Graph > Delegierte Berechtigungen`<br>
-Dort wird `OnlineMeetingRecording.Read.All` gewählt und mit "Berechtigungen hinzufügen" abgeschlossen. Mit dieser delegierten Berechtigung liest OpenOlat die Aufzeichnungen im Namen der angemeldeten Person.
-
-Wirksam wird die Berechtigung erst, wenn die Administration Ihres Mandanten bei Microsoft ihr zustimmt. Laut [Microsoft](https://learn.microsoft.com/de-de/graph/permissions-reference) braucht `OnlineMeetingRecording.Read.All` diese Administratorzustimmung. Erteilen darf sie laut [Microsoft](https://learn.microsoft.com/de-de/entra/identity/enterprise-apps/grant-admin-consent) eine Person mit der Rolle "Cloudanwendungsadministrator" oder "Anwendungsadministrator" bei Microsoft, und zwar in derselben App unter "API-Berechtigungen" mit der Schaltfläche für die Administratorzustimmung. Fehlt die Zustimmung, verlangt Microsoft bei der Anmeldung die Genehmigung einer Administratorin oder eines Administrators, und für Personen ohne Administratorrechte im Mandanten scheitert die Anmeldung über "Microsoft Azure AD". [:octicons-tag-16:{ title="ab Release 21.1.1 (OO-9888)" }](https://track.frentix.com/issue/OO-9888)
-
-![Drei Stufen von Berechtigungen bei der Anmeldung über Azure AD, für die dritte braucht es die Zustimmung im Mandanten](assets/teams_module_azure_permissions_v1_de.svg){ class="shadow lightbox" title="Berechtigungen der Anmeldung über Microsoft Azure AD · 2026.11.12" }
-
-Gehen Sie deshalb in dieser Reihenfolge vor, sobald der Schlüssel in der Serverkonfiguration hinterlegt ist: Lassen Sie zuerst in Azure die Berechtigung eintragen und ihr zustimmen. Schalten Sie danach in OpenOlat die Funktion "Terminaufzeichnung" ein und speichern Sie. Ab der nächsten Anmeldung über "Microsoft Azure AD" fragt OpenOlat die Berechtigung ab. Halten Sie vor dem Einschalten ein Konto der System-Administration bereit, das sich mit OpenOlat-Benutzername und Passwort anmelden kann: Es ist der Weg zurück, falls die Zustimmung fehlt.
-
-Verlangt Microsoft bei der Anmeldung über "Microsoft Azure AD" unerwartet die Genehmigung einer Administratorin oder eines Administrators, prüfen Sie zuerst, ob die Funktion "Terminaufzeichnung" eingeschaltet ist. Scheitert die Anmeldung, weil die Zustimmung fehlt, gibt es zwei Wege zurück: Die Administration Ihres Mandanten bei Microsoft erteilt die Zustimmung, oder eine Systemadministratorin oder ein Systemadministrator schaltet die Funktion "Terminaufzeichnung" aus und speichert. Für den zweiten Weg braucht es eine Anmeldung bei OpenOlat ohne Azure AD, zum Beispiel mit OpenOlat-Benutzername und Passwort. Leitet OpenOlat beim Aufruf automatisch zu Microsoft weiter, erreichen Sie diese Anmeldung über die Adresse Ihrer Installation mit dem Zusatz `/maintenance/`, siehe [Cloud-Login: Automatische Umleitung](Login_Cloud_Login.de.md#automatic_redirect).
+Schaltet die Terminaufzeichnung für die ganze Instanz ein oder aus. Ist sie ausgeschaltet, fehlen die Einstellungen zur Aufzeichnung in jedem Online-Termin, und OpenOlat holt keine Aufzeichnung ab. Das gilt auch für Online-Termine, die früher mit eingeschalteter Terminaufzeichnung gespeichert wurden. Bereits abgeholte Aufzeichnungen bleiben gespeichert, die Online-Termine zeigen sie aber nicht an, und die automatische Löschung ruht, bis die Funktion wieder eingeschaltet ist. Standardmässig ist die Funktion ausgeschaltet. [:octicons-tag-16:{ title="ab Release 21.1.2 (OO-9953)" }](https://track.frentix.com/issue/OO-9953)<br>
+Zum Einschalten braucht OpenOlat in der Serverkonfiguration einen Schlüssel zum Schutz der Zugriffs-Token. Fehlt er, zeigt der Abschnitt eine Warnung, der Schalter lässt sich nicht einschalten, und OpenOlat lädt keine Aufzeichnungen herunter.<br>
+Vor dem Einschalten braucht es Berechtigung und Zustimmung bei Microsoft, siehe [Berechtigung und Zustimmung bei Microsoft einrichten](#recording_permission).
 
 #### Terminaufzeichnung (Standard) {: #recording_default}
 
@@ -111,9 +94,28 @@ Standardwert, für welche Rollen eine Aufzeichnung nach dem Online-Termin sichtb
 
 #### Aufzeichnungen automatisch löschen {: #recording_deletion}
 
-Anzahl Tage, nach denen OpenOlat eine Aufzeichnung löscht. Die Oberfläche nennt die Frist "Tage nach Termin-Ende", OpenOlat zählt die Tage ab dem Ende der Aufzeichnung. So gilt die Frist auch für Aufzeichnungen aus permanenten Reservierungen, die kein Termin-Ende haben. OpenOlat prüft das einmal täglich in der Nacht. Bleibt das Feld leer oder steht dort 0, löscht OpenOlat keine Aufzeichnung automatisch.
-
+Anzahl Tage, nach denen OpenOlat eine Aufzeichnung löscht. Die Oberfläche nennt die Frist "Tage nach Termin-Ende", OpenOlat zählt die Tage ab dem Ende der Aufzeichnung. So gilt die Frist auch für Aufzeichnungen aus permanenten Reservierungen, die kein Termin-Ende haben. OpenOlat prüft das einmal täglich in der Nacht. Bleibt das Feld leer oder steht dort 0, löscht OpenOlat keine Aufzeichnung automatisch.<br>
 Gelöscht wird nur die Aufzeichnung, nie der Online-Termin. Aufzeichnungen, die Besitzer:innen oder Betreuer:innen als "Aufzeichnung nicht löschbar" markiert haben, bleiben erhalten.
+
+### Berechtigung und Zustimmung bei Microsoft einrichten {: #recording_permission}
+
+Die Funktion "Terminaufzeichnung" verändert die Anmeldung über "Microsoft Azure AD". Sind das Modul "Microsoft Teams" und die Funktion "Terminaufzeichnung" eingeschaltet, verlangt OpenOlat bei jeder dieser Anmeldungen von Microsoft zusätzlich die Berechtigung, Aufzeichnungen von Online-Terminen zu lesen. Diese Berechtigung trägt die Administration Ihres Mandanten bei Microsoft in der App ein, über die sich OpenOlat bei Microsoft anmeldet (Azure-App). Es ist die App, deren "Client ID" in der System-Administration unter `Administration > Login > Cloud-Login` bei "Microsoft Azure Active Directory" steht, siehe [Cloud-Login: Microsoft Azure Active Directory](Login_Cloud_Login.de.md#azure).
+
+Laut [Microsoft](https://learn.microsoft.com/de-de/entra/identity-platform/quickstart-configure-app-access-web-apis) liegt die Berechtigung im Microsoft Entra Admin Center unter:<br>
+`Entra ID > App-Registrierungen > "Ihre App" > API-Berechtigungen > Berechtigung hinzufügen > Microsoft Graph > Delegierte Berechtigungen`<br>
+Dort wird `OnlineMeetingRecording.Read.All` gewählt und mit "Berechtigungen hinzufügen" abgeschlossen. Mit dieser delegierten Berechtigung liest OpenOlat die Aufzeichnungen im Namen der angemeldeten Person.
+
+Wirksam wird die Berechtigung erst, wenn die Administration Ihres Mandanten bei Microsoft ihr zustimmt. Laut [Microsoft](https://learn.microsoft.com/de-de/graph/permissions-reference) braucht `OnlineMeetingRecording.Read.All` diese Administratorzustimmung. Erteilen darf sie laut [Microsoft](https://learn.microsoft.com/de-de/entra/identity/enterprise-apps/grant-admin-consent) eine Person mit der Rolle "Cloudanwendungsadministrator" oder "Anwendungsadministrator" bei Microsoft. Sie öffnet dieselbe App und klickt unter "API-Berechtigungen" auf die Schaltfläche für die Administratorzustimmung. Fehlt die Zustimmung, verlangt Microsoft bei der Anmeldung die Genehmigung einer Administratorin oder eines Administrators. Für Personen ohne Administratorrechte im Mandanten scheitert die Anmeldung über "Microsoft Azure AD" dann. [:octicons-tag-16:{ title="ab Release 21.1.1 (OO-9888)" }](https://track.frentix.com/issue/OO-9888)
+
+![Drei Stufen von Berechtigungen bei der Anmeldung über Azure AD, für die dritte braucht es die Zustimmung im Mandanten](assets/teams_module_azure_permissions_v1_de.svg){ class="shadow lightbox" title="Berechtigungen der Anmeldung über Microsoft Azure AD · 2026.11.12" }
+
+Gehen Sie deshalb in dieser Reihenfolge vor, sobald der Schlüssel in der Serverkonfiguration hinterlegt ist:
+
+1. Lassen Sie in Azure die Berechtigung eintragen und ihr zustimmen.
+2. Halten Sie ein Konto der System-Administration bereit, das sich mit OpenOlat-Benutzername und Passwort anmelden kann: Es ist der Weg zurück, falls die Zustimmung fehlt.
+3. Schalten Sie in OpenOlat die Funktion "Terminaufzeichnung" ein und speichern Sie. Ab der nächsten Anmeldung über "Microsoft Azure AD" fragt OpenOlat die Berechtigung ab.
+
+Verlangt Microsoft bei der Anmeldung über "Microsoft Azure AD" unerwartet die Genehmigung einer Administratorin oder eines Administrators, prüfen Sie zuerst, ob die Funktion "Terminaufzeichnung" eingeschaltet ist. Scheitert die Anmeldung, weil die Zustimmung fehlt, gibt es zwei Wege zurück: Die Administration Ihres Mandanten bei Microsoft erteilt die Zustimmung, oder eine Systemadministratorin oder ein Systemadministrator schaltet die Funktion "Terminaufzeichnung" aus und speichert. Für den zweiten Weg braucht es eine Anmeldung bei OpenOlat ohne Azure AD, zum Beispiel mit OpenOlat-Benutzername und Passwort. Leitet OpenOlat beim Aufruf automatisch zu Microsoft weiter, erreichen Sie diese Anmeldung über die Adresse Ihrer Installation mit dem Zusatz `/maintenance/`, siehe [Cloud-Login: Automatische Umleitung](Login_Cloud_Login.de.md#automatic_redirect).
 
 ---
 

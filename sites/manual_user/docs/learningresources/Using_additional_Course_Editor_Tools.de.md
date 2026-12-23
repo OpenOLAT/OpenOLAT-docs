@@ -64,23 +64,20 @@ Geben Sie den Namen eines Lernbereichs ein, um den Kurs aus Sicht der Mitglieder
 
 #### Rolle {: #preview_role}
 
-Wählen Sie, für welche Rolle OpenOlat die Vorschau zeigt.
-
-* "Registrierte OpenOlat-Benutzer:innen": Zeigt den Kurs, wie er sich Personen mit der Rolle "Benutzer:in" (in der Regel Teilnehmende) präsentiert.
-* "Gäste": Zeigt den Kurs, wie er sich einem Gast (also Personen, die sich ohne OpenOlat-Konto anmelden) präsentiert, sofern der Kurs für Gäste freigeschaltet ist.
-* "Betreuer:innen": Zeigt den Kurs, wie er sich einer Betreuer:in einer beliebigen Gruppe im Kurs präsentiert.
-* "Besitzer:innen des Kurses": Zeigt den Kurs, wie er sich den Besitzer:innen des Kurses präsentiert.
-* "OpenOlat-Autor:innen": Zeigt den Kurs, wie er sich Personen mit der Rolle "Autor:in" präsentiert.
+Wählen Sie, für welche Rolle OpenOlat die Vorschau zeigt.<br>
+**Registrierte OpenOlat-Benutzer:innen**: Zeigt den Kurs, wie er sich Personen mit der Rolle "Benutzer:in" (in der Regel Teilnehmende) präsentiert.<br>
+**Gäste**: Zeigt den Kurs, wie er sich einem Gast (also Personen, die sich ohne OpenOlat-Konto anmelden) präsentiert, sofern der Kurs für Gäste freigeschaltet ist.<br>
+**Betreuer:innen**: Zeigt den Kurs, wie er sich einer Betreuer:in einer beliebigen Gruppe im Kurs präsentiert.<br>
+**Besitzer:innen des Kurses**: Zeigt den Kurs, wie er sich den Besitzer:innen des Kurses präsentiert.<br>
+**OpenOlat-Autor:innen**: Zeigt den Kurs, wie er sich Personen mit der Rolle "Autor:in" präsentiert.
 
 #### Attribute {: #preview_attributes}
 
-In diesen Feldern geben Sie bis zu fünf AAI-Attribut-Namen mit ihren Werten an. Die Vorschau zeigt den Kurs dann so, wie ihn eine Person mit diesen AAI-Attributen sieht.
-
+In diesen Feldern geben Sie bis zu fünf AAI-Attribut-Namen mit ihren Werten an. Die Vorschau zeigt den Kurs dann so, wie ihn eine Person mit diesen AAI-Attributen sieht.<br>
 **Beispiel**:<br>
 Attribut-Name: swissEduPersonStudyBranch3<br>
 Attribut-Wert: 4600<br>
-Diese Eingabe zeigt den Kurs, wie ihn die Studierenden der Fachrichtung Chemie sehen.
-
+Diese Eingabe zeigt den Kurs, wie ihn die Studierenden der Fachrichtung Chemie sehen.<br>
 Mehr zu AAI-Attributen finden Sie auf der Seite [Zugriffsbeschränkungen im Expertenmodus](Access_Restrictions_in_the_Expert_Mode.de.md) sowie bei [Switch](http://www.switch.ch/aai/).
 
 ## Publizieren {: #publish}

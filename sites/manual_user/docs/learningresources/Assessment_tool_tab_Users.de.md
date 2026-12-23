@@ -49,7 +49,7 @@ Um als Betreuer:in nachzuschauen, wie viele Punkte bestimmte Teilnehmer:innen er
 
 ![Kursstruktur links und die Zahlen, die vorgefilterte Listen öffnen, hervorgehoben: Teilnehmer:innen, Bestanden, Nicht bestanden, Keine Angabe und Mitglieder](assets/assessment_tool_tab_users_points1_v2_de.png){ class="shadow lightbox" title="Übersicht des Bewertungswerkzeugs · 2026.10.22" }
 
-#### Punkte des gesamten Kurses
+### Punkte des gesamten Kurses
 
 Um die Punkte für den Gesamtkurs zu sehen, wählen Sie links den Namen des Kurses und dann das Segment "Teilnehmer:innen".
 
@@ -73,7 +73,7 @@ Die Werte in der Spalte "Punkte" bedeuten im Beispiel:
 
 Ob eine Bewertung freigegeben ist, zeigt die Spalte "Freigabe Bewertung": im Beispiel "Nicht freigegeben" bei Case study und "Freigegeben" bei Oral exam.
 
-#### Punkte eines bestimmten Kursbausteins
+### Punkte eines bestimmten Kursbausteins
 
 Um die Punkte nur für einen bestimmten Kursbaustein zu sehen, wählen Sie links den Kursbaustein und dann im Segment "Teilnehmer:innen" die gewünschte Person.
 

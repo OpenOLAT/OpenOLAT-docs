@@ -119,7 +119,7 @@ In der Detailansicht sehen Besitzer:innen und Betreuer:innen des Kurses, an welc
 
 ![Drei hochgeladene Präsentationsfolien mit je einer Schaltfläche "Löschen", darunter die Schaltfläche "Präsentationsfolien hochladen"](../assets/bigbluebutton_slides_v1_de.png){ class="shadow lightbox" title="Detailansicht eines Online-Termins im Tab Online-Termine · 2026.11.02" }
 
-#### Aufzeichnungen
+### Aufzeichnungen
 
 Die Aufzeichnungen eines Meetings finden Sie ebenfalls im Tab "Online-Termine". Automatisch veröffentlichte Aufzeichnungen sind hier direkt wählbar. Ist im Online-Termin unter "Aufnahme automatisch veröffentlichen für" keine Rolle gewählt, sehen zunächst nur Besitzer:innen und Betreuer:innen die Aufzeichnungen und legen unter "Publizieren" fest, für welche Zielgruppe die Aufzeichnung bereitstehen soll. Je nach Serverkonfiguration lässt sich eine Aufzeichnung auch herunterladen. Über der Liste der Aufzeichnungen erscheint je nach Serverkonfiguration der Hinweis, dass sich Aufzeichnungen nur mit Google Chrome oder Firefox ansehen lassen.
 

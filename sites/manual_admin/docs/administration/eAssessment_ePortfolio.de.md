@@ -32,8 +32,7 @@ Legt fest, in welcher Ansicht die Einträge einer Mappe angezeigt werden: Tabell
 
 #### Taxonomieverknüpfung einschalten {: #taxonomy_linking}
 
-Schaltet die Verknüpfung von Taxonomien mit dem ePortfolio ein oder aus. Damit Teilnehmende Taxonomien ihren Portfolioeinträgen zuordnen und im [ePortfolio](../../manual_user/area_modules/Competences_tags.de.md) nutzen können, muss diese Option aktiv sein.
-
+Schaltet die Verknüpfung von Taxonomien mit dem ePortfolio ein oder aus. Damit Teilnehmende Taxonomien ihren Portfolioeinträgen zuordnen und im [ePortfolio](../../manual_user/area_modules/Competences_tags.de.md) nutzen können, muss diese Option aktiv sein.<br>
 ![Markiert: Taxonomieverknüpfung eingeschaltet und eine Taxonomie unter "Verknüpfte Taxonomien" ausgewählt](assets/Tax%20eP%20aktivieren%20DE.png){ class="shadow lightbox" title="Seite ePortfolio in der System-Administration" }
 
 #### Verknüpfte Taxonomien {: #linked_taxonomies}
