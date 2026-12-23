@@ -38,7 +38,7 @@ BigBlueButton enables virtual classrooms with the following functionalities:
 
 BigBlueButton is a browser-based software solution and requires no additional plug-ins or installations. For full functionality (for coaches and participants) Google Chrome or Mozilla Firefox is recommended. On Windows, Edge with Chromium Engine can also be used. For sharing your own screen, **Google Chrome** is recommended.
 
-## Configuration in the course editor
+## Configuration in the course editor {: #configuration-in-the-course-editor}
 
 When integrating BigBlueButton into a course, you decide whether only the moderators or also participants may start the online-meetings of the course element. Moderators are the owners and coaches of the course. If the option "Only moderators are allowed to open this virtual classroom" is set in the field "Access authorisation", participants can only enter the online-meeting once the moderation has started it. The option is located under:<br>
 `Course > Administration > Course editor > Course element "BigBlueButton" > Tab "Configuration"`

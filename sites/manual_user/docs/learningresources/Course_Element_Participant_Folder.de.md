@@ -21,7 +21,7 @@ Teilnehmende sehen ihre eigenen beiden Ordner, Betreuer:innen die Ordner ihrer T
 
 Betreuer:innen öffnen die Ordner im Kurs beim Kursbaustein oder im [Bewertungswerkzeug](Assessment_tool_overview/index.de.md). Soll die Abgabe mit Punkten bewertet werden, nehmen Sie den Kursbaustein ["Aufgabe"](Course_Element_Task/index.de.md).
 
-## Tab "Ordner Einstellungen"
+## Tab "Ordner Einstellungen" {: #tab-folder-settings}
 
 Im Tab "Ordner Einstellungen" im Kurseditor können Konfigurationen zum Abgabe- und Rückgabeordner vorgenommen werden. Standardmässig sind beide Ordner aktiviert und das Löschen und Überschreiben von Dateien ist den Teilnehmenden gestattet.
 

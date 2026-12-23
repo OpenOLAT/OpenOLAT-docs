@@ -22,7 +22,7 @@ Participants see their own two folders, coaches the folders of their participant
 
 Coaches open the folders in the course at the course element or in the [assessment tool](Assessment_tool_overview/index.md). If the submission is to be assessed with a score, use the course element ["Task"](Course_Element_Task/index.md).
 
-## Tab "Folder settings"
+## Tab "Folder settings" {: #tab-folder-settings}
 
 In the course editor, the "Folder settings" tab is used to configure the drop box and the return box. By default, both folders are activated, and participants are permitted to delete and overwrite files.
 

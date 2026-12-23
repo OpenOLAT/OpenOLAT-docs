@@ -38,7 +38,7 @@ BigBlueButton ermöglicht virtuelle Klassenräume mit folgenden Funktionalitäte
 
 BigBlueButton ist eine browserbasierte Software-Lösung und benötigt keine zusätzlichen Plugins oder Installationen. Für den vollen Funktionsumfang (für Betreuer:innen und Teilnehmende) wird Google Chrome oder Mozilla Firefox empfohlen. Unter Windows lässt sich auch Edge mit Chromium Engine verwenden. Für das Teilen des eigenen Bildschirms empfiehlt sich **Google Chrome**.
 
-## Konfiguration im Kurseditor
+## Konfiguration im Kurseditor {: #configuration-in-the-course-editor}
 
 Bei der Einbindung von BigBlueButton im Kurs legen Sie fest, ob nur die Moderierenden oder auch Teilnehmende die Online-Termine des Kursbausteins starten dürfen. Moderierende sind die Besitzer:innen und Betreuer:innen des Kurses. Ist im Feld "Zugang" die Option "Nur Moderatoren dürfen diesen Raum eröffnen" gesetzt, können Teilnehmende den Online-Termin erst betreten, wenn die Moderation ihn gestartet hat. Die Option steht unter:<br>
 `Kurs > Administration > Kurseditor > Kursbaustein "BigBlueButton" > Tab "Konfiguration"`
