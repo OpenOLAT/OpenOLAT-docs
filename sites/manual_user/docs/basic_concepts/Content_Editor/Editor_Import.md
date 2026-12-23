@@ -10,7 +10,7 @@ To import, click the button "Import" at the bottom of the Content Editor.
 
 In the dialog "Import" you choose between two modes:
 
-![The modes Upload file and Paste text, a selected markdown file, highlighted the switches Add AI-generated quiz and Generate image metadata with AI](../assets/content_editor_import_dialog_v2_en.png){ class="shadow lightbox" title="Import dialog in the Content Editor · 2026.10.20" }
+![The modes Upload file and Paste text, a selected markdown file, highlighted the switches Add AI-generated quiz and Generate image metadata with AI](../assets/content_editor_import_dialog_v3_en.png){ class="shadow lightbox" title="Import dialog in the Content Editor · 2026.12.23" }
 
 **A) Upload file:** The following are supported:
 
@@ -115,7 +115,7 @@ If the AI feature "Essay Question Generator" is configured in the [AI module](..
 
 Three further fields steer which questions are created. Under "Bloom levels" you choose which cognitive levels the questions should cover: "Remember", "Understand", "Apply", "Analyse", "Evaluate" and "Create"; "Understand" and "Apply" are preselected. The "Target difficulty" ranges from "1 - Very easy (Quiz mode)", where a short answer is enough, to "5 - Very hard", "1 - Very easy (Quiz mode)" is preselected; with "No preference" OpenOlat chooses the difficulty at random per question. In the "Learning objectives (optional)" field you enter one learning objective per line to focus the questions in terms of content.
 
-![Switch Add AI-generated quiz switched on, highlighted the fields from MC question to Learning objectives with their presets](../assets/content_editor_import_ai_quiz_v2_en.png){ class="shadow lightbox" title="Import dialog with AI generated quiz · 2026.10.20" }
+![Switch Add AI-generated quiz switched on, highlighted the fields from MC question to Learning objectives with their presets](../assets/content_editor_import_ai_quiz_v3_en.png){ class="shadow lightbox" title="Import dialog with AI-generated quiz · 2026.12.23" }
 
 How long the imported source text for question generation may be is set by the system administration in the [AI module](../../../manual_admin/administration/External_Tools_AI.md#ai_function_limits), 60000 characters by default. Each of the two AI features has its own maximum length there; if "MC Question Generator" and "Essay Question Generator" are both active, the smaller one applies. If the text is longer, the dialog states the permitted number of characters and imports nothing until you have shortened the text. This maximum length also applies if you switch off "Add AI-generated quiz".
 

@@ -216,7 +216,7 @@ Instead of writing the question by hand, you can have it generated from a source
 3. The "Add AI-generated quiz" switch is on when the dialog opens. Leave it on. The "Generate image metadata with AI" switch only appears with the AI feature "Image Description Generator" and only concerns the images in the imported file: OpenOlat generates a title, description, alternative text and tags for them.
 4. In the "Essay question with AI correction" field, set how many essay questions are created, at most five. The "MC question" field sets the number of multiple-choice questions. Both fields are set to 2 when the dialog opens. If only essay questions are to be created, set "MC question" to 0.
 5. Select the "Bloom levels" and the "Target difficulty", and enter "Learning objectives" if needed, one objective per line.<br><br>
-![Switch Add AI generated Quiz enabled, MC question 0, Essay question with AI correction 1, two Bloom levels and one learning objective, so you see how to set up the generation](assets/ai_essay_import_dialog_v1_en.png){ class="shadow lightbox" title="Import dialog in the Content Editor · 2026.11.04" }
+![Switch Add AI-generated quiz enabled, MC question 0, Essay question with AI correction 1, two Bloom levels and one learning objective, so you see how to set up the generation](assets/ai_essay_import_dialog_v2_en.png){ class="shadow lightbox" title="Import dialog in the Content Editor · 2026.12.23" }
 
 6. Start the import with "Import". Generation runs in the background and may take a minute. OpenOlat takes the source text onto the page as content and adds the questions directly after it as a Quiz element.
 
