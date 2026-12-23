@@ -25,9 +25,11 @@ In OpenOlat ordnet eine Taxonomie nach demselben Prinzip die Fächer, Themen ode
     - Mathematik
     - Biologie
 
-MINT steht für Mathematik, Informatik, Naturwissenschaften und Technik. Diese Seite und die vier Themenseiten verwenden dieses Beispiel.
+MINT steht für Mathematik, Informatik, Naturwissenschaften und Technik.
 
-Mit diesen Begriffen ordnen Sie Kurse und andere Lernressourcen, Durchführungen aus dem Course Planner, Fragen und Medien ein und beschreiben, was Personen können oder unterrichten.
+Diese Begriffe weisen Sie Kursen und anderen Lernressourcen, Durchführungen aus dem Course Planner, Fragen und Medien zu. Mit ihnen beschreiben Sie auch, was Personen können oder unterrichten.
+
+Die Lernzieltaxonomie nach Bloom ist etwas anderes: Sie stuft Lernziele nach Denkschritten ein, vom Erinnern bis zum Erschaffen. Die Taxonomie in OpenOlat ordnet Begriffe in einem Baum.
 
 OpenOlat führt beliebig viele Taxonomien nebeneinander, etwa eine nach Fächern für den Katalog und eine nach Kompetenzen für das ePortfolio.
 

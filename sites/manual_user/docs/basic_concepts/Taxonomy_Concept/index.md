@@ -25,9 +25,11 @@ In OpenOlat, a taxonomy uses the same principle to order the disciplines, topics
     - Mathematics
     - Biology
 
-STEM stands for science, technology, engineering and mathematics. This page and the four topic pages use this example.
+STEM stands for science, technology, engineering and mathematics.
 
-With these terms you classify courses and other learning resources, implementations from the Course Planner, questions and media, and describe what people can do or teach.
+You assign these terms to courses and other learning resources, implementations from the Course Planner, questions and media. You also use them to describe what people can do or teach.
+
+Bloom's taxonomy of learning objectives is something different: it grades learning objectives by thinking step, from remembering to creating. The taxonomy in OpenOlat orders terms in a tree.
 
 OpenOlat manages any number of taxonomies side by side, for example one by discipline for the catalog and one by competence for the ePortfolio.
 
