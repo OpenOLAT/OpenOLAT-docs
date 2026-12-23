@@ -13,7 +13,7 @@ hide:
 
 ## Coaching: navigation and the way to your assessments {: #coaching_navigation}
 
-<!-- video: id=ukuXh_JcZ9w; length=2:12; release=21.2; for=user; role=coaches; lang=de -->
+<!-- video: id=llm7Q5o9QVk; length=2:07; release=21.2; for=user; role=coaches; lang=de -->
 <img src="assets/coaching_navigation_de.jpg" alt="">
 
 Find your way around Coaching and go straight to your assessments.

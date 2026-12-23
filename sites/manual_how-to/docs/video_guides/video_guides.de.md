@@ -13,7 +13,7 @@ hide:
 
 ## Coaching: Navigation und Weg zu den Bewertungen {: #coaching_navigation}
 
-<!-- video: id=ukuXh_JcZ9w; length=2:12; release=21.2; for=user; role=Betreuer:innen; lang=de -->
+<!-- video: id=llm7Q5o9QVk; length=2:07; release=21.2; for=user; role=Betreuer:innen; lang=de -->
 <img src="assets/coaching_navigation_de.jpg" alt="">
 
 Finden Sie sich im Coaching zurecht und gelangen Sie direkt zu Ihren Bewertungen.
