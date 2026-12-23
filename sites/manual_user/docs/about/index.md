@@ -10,13 +10,13 @@ If you were already an OLAT expert, this manual will serve as a work of referenc
 
 
 
-## Further Sources of Information
+## Other sources of information
 
 ### Help tools in OpenOlat
 
 #### Manual link
 
-At the top right of the main navigation there is always access to the OpenOlat manual (this is where you are currently located) and possibly to further help pages, depending on the configuration by system administrators. Click the question mark :o_icon_o_icon_help: and select "OpenOlat Manual". If the manual is the only help option set up, the manual icon :o_icon_o_icon_manual: appears there directly.
+You can open the OpenOlat manual (this is where you are currently located) at any time at the top right of the main navigation: click the question mark :o_icon_o_icon_help: and select "OpenOlat Manual". Depending on the configuration by system administrators, you also find further help pages there. If the manual is the only help option set up, the manual icon :o_icon_o_icon_manual: appears there directly.
 
 !!! info "Important"
 
@@ -30,25 +30,20 @@ While working with OpenOlat, you cannot only dispose of this manual, but also us
 
 #### Help in forms
 
-In addition to that, you will find 3 more types of assistance mainly in forms, but not restricted to, which will provide you with brief information on single form fields. When locating this icon :o_icon_o_icon_help: to the right of a label, a mouseover will display a short information. Here, an example of the configuration of a test in the course editor:
-
+Mainly in forms, you will find three more types of assistance. They briefly give you required or further information, for example on individual form fields. When you see this icon :o_icon_o_icon_help: next to a field label, move the mouse pointer over it to get a short piece of information. Here is an example from the configuration of a test in the course editor:<br>
 ![Tooltip on the Correction field explaining automatic and manual correction, test configuration in the course editor](assets/example_questionmark.en.png){ class="shadow lightbox" width=400px title="Course element Test in the course editor" }
 
 
 
-#### Light grey text within a form field...
+#### Light grey text within fields
 
+Light grey text within a field helps you with how to fill in the field.<br>
 ![Input field with light grey placeholder text "Search" as a hint on what to fill in](assets/help_gui_demo.en.png){ class="shadow lightbox" width=150px title="Search field" }
 
-...assists you with filling out the field itself,
+#### Light grey text underneath fields
 
-
-#### Light grey text underneath a field...
-
+Light grey text underneath a field provides information you need directly about the content of the field.<br>
 ![Field "Title in course menu" with light grey hint text "Max. 25 characters" underneath](assets/help_gui_demo1.en.png){ class="shadow lightbox" width=420px title="Course editor, Title and description tab" }
-
-...provides information about what is required.
-
 
 ### Community, course templates and demo courses
 
@@ -97,4 +92,11 @@ In the long history of this manual, many people contributed their part. Please r
 | Tina Frenzel | Content | frentix |
 
 
+## Further information {: #further_information}
 
+**Further reading**<br>
+[Information on OpenOlat >](Information_on_OpenOlat.md)<br>
+[The Idea of Open-Source Software >](OpenSource_Software.md)<br>
+[Help >](../help/index.md)
+
+[To the top of the page ^](#about-this-manual)

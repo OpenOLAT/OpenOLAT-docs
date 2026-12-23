@@ -119,7 +119,7 @@ In the detail view, owners and coaches of the course see on which day OpenOlat d
 
 ![Three uploaded slides, each with a button "Delete", below them the button "Upload slides"](../assets/bigbluebutton_slides_v1_en.png){ class="shadow lightbox" title="Online-meeting detail view in the tab Online-meetings · 2026.11.02" }
 
-#### Recordings
+### Recordings
 
 The recordings of a meeting can also be found in the tab "Online-meetings". Automatically published recordings are directly selectable here. If no role is selected under "Publish recording automatically for" in the online-meeting, only owners and coaches see the recordings at first and define under "Publish" for which target group the recording should be provided. Depending on the server configuration, a recording can also be downloaded. Depending on the server configuration, a note above the list of recordings says that recordings can only be viewed with Google Chrome or Firefox.
 

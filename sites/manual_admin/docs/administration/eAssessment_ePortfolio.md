@@ -32,8 +32,7 @@ Defines in which view the entries of a binder are shown: table view, list view, 
 
 #### Enable taxonomy linking {: #taxonomy_linking}
 
-Switches the linking of taxonomies with the ePortfolio on or off. For participants to be able to assign taxonomies to their portfolio entries and use them in the [ePortfolio](../../manual_user/area_modules/Competences_tags.md), this option must be active.
-
+Switches the linking of taxonomies with the ePortfolio on or off. For participants to be able to assign taxonomies to their portfolio entries and use them in the [ePortfolio](../../manual_user/area_modules/Competences_tags.md), this option must be active.<br>
 ![Highlighted: taxonomy linking switched on and a taxonomy selected under "Linked taxonomies"](assets/Tax%20eP%20aktivieren%20EN.png){ class="shadow lightbox" title="Page ePortfolio in the system administration" }
 
 #### Linked taxonomies {: #linked_taxonomies}

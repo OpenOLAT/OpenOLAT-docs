@@ -93,8 +93,7 @@ Enter the word you are looking for, for example "Catalog".
 
 #### search in: Translation key or Translation {: #search_in_key_or_translation}
 
-With "Translation key", the search term is searched for in the variable name. With "Translation", the search looks in the text of the variable. The default is "Translation".
-
+With "Translation key", the search term is searched for in the variable name. With "Translation", the search looks in the text of the variable. The default is "Translation".<br>
 **Example:**<br>
 If you only know the term displayed on the screen, search in "Translation".<br>
 If you already know that the term "topnav" is contained in the variable name (not in the text), your search will be more successful with the option "Translation key" and entering "topnav" in the search field.

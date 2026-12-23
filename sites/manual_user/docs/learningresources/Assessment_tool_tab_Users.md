@@ -46,7 +46,7 @@ To check as a coach how many points specific participants have earned, open the 
 
 ![Course structure on the left and the numbers that open pre-filtered lists highlighted: participants, passed, not passed, undefined and members](assets/assessment_tool_tab_users_points1_v1_en.png){ class="shadow lightbox" title="Overview of the assessment tool · 2026.10.22" }
 
-#### Points for the entire course
+### Points for the entire course
 
 To view the points for the entire course, select the course name on the left and then the segment "Participants".
 
@@ -70,7 +70,7 @@ In the example, the values in the "Score" column mean:
 
 Whether an assessment is released is shown in the "Release assessment" column: in the example "Not released" for Case study and "Released" for Oral exam.
 
-#### Points for a specific course element
+### Points for a specific course element
 
 To view the points for a specific course element only, select the course element on the left and then the desired person in the segment "Participants".
 

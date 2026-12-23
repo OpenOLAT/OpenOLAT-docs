@@ -70,11 +70,11 @@ The "Select" button next to the "Certificate template" field opens the "Select t
 
 This [certificate bot](https://tools.vcrp.de/zertifikatsbot/){:target="_blank"} allows you to quickly and easily create certificate templates in HTML format. If you want to customize the bot to suit your needs, the [repository](https://gitlab.vcrp.de/openolat/zertifikatsbot){:target="_blank"} with the publicly available code (MIT license) is available.
 
-#### Variables in the certificate template {: #certificate_variables}
+### Variables in the certificate template {: #certificate_variables}
 
-The form fields must contain certain variables, also called placeholders. When the certificate is issued, the system replaces them with the data of the person and the course. All attributes can be used as variables. For PDF templates, the variable names are used without the $ prefix, while for HTML forms, they are used with the $ prefix.
+The template must contain certain variables, also called placeholders. When the certificate is issued, the system replaces them with the data of the person and the course. All attributes can be used as variables. For PDF templates, the variable names are used without the $ prefix, while for HTML forms, they are used with the $ prefix.
 
-The "dateFormatter" object is available for formatting date formats. This allows the "*Raw" formats to be formatted using "formatDate()" or a specified period to be added using formatDateRelative (Date baseLineDate, days, months, years).
+The objects "dateFormatter" and "formatter" are available for formatting date values. They work with the variables whose name ends in "Raw": these contain the unformatted date. `$dateFormatter.formatDate($dateCertificationRaw)` outputs such a date in formatted form. `$formatter.formatDateRelative()` shifts it by days, months and years, see "Relative date" in the following overview.
 
 Signatures, logos, etc. can be integrated into the certificate as static graphics using the optional variables. The corresponding files must be available with the certificate template for this purpose.
 
@@ -137,12 +137,12 @@ Signatures, logos, etc. can be integrated into the certificate as static graphic
 
       Data calculated relative to a raw date can be specified on the certificate:
 
-      Method and parameter | Example: $dateNextRecertificationRaw = 15.11.2021 
+      Method and parameter | Example: $dateCertificateValidUntilRaw = November 15, 2021 
       ---------|----------
-      *Relative date short* | *Output: 22.09.2031*
-      $formatter.formatDateRelative(original date, "Voice code", +/- Days, +/-  Months, +/- Years) | $formatter.formatDateRelative($dateNextRecertificationRaw, "en", 7, -2, 10)
-      *Relative date long* | *Output: 22. September 2031*
-      $formatter.formatDateLongRelative(original date, "Voice code", +/- Days, +/- Months, +/- Years) | $formatter.formatDateRelative($dateNextRecertificationRaw, "en", 7, -2, 10)
+      *Relative date short* | *Output: 9/22/2031*
+      $formatter.formatDateRelative(original date, "Language code", +/- Days, +/-  Months, +/- Years) | $formatter.formatDateRelative($dateCertificateValidUntilRaw, "en", 7, -2, 10)
+      *Relative date long* | *Output: September 22, 2031*
+      $formatter.formatDateLongRelative(original date, "Language code", +/- Days, +/- Months, +/- Years) | $formatter.formatDateLongRelative($dateCertificateValidUntilRaw, "en", 7, -2, 10)
 
     _Date from the course description:_
 

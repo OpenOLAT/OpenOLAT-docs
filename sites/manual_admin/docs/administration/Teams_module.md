@@ -26,7 +26,7 @@ Which permissions OpenOlat requests from Microsoft at this login depends on the 
 
 - **Always:** the basic permissions of every login, that is profile, e-mail address and reading the own account.
 - **Module "Microsoft Teams" switched on:** additionally the permission to create online meetings (`OnlineMeetings.ReadWrite`). According to [Microsoft](https://learn.microsoft.com/en-us/graph/permissions-reference), this permission does not need admin consent.
-- **Feature "Meeting recording" switched on as well:** in addition the permission to read recordings (`OnlineMeetingRecording.Read.All`). According to [Microsoft](https://learn.microsoft.com/en-us/graph/permissions-reference), it needs the consent of the administration of your tenant. If it is missing, the login fails for persons without administrator rights in the tenant, see [Feature "Meeting recording"](#recording_enabled).
+- **Feature "Meeting recording" switched on as well:** in addition the permission to read recordings (`OnlineMeetingRecording.Read.All`). According to [Microsoft](https://learn.microsoft.com/en-us/graph/permissions-reference), it needs the consent of the administration of your tenant. If it is missing, the login fails for persons without administrator rights in the tenant, see [Set up permission and consent at Microsoft](#recording_permission).
 
 If the module stays switched off because your organisation does not use Microsoft Teams in OpenOlat, the login only requests the basic permissions.
 
@@ -54,12 +54,9 @@ Enables Microsoft Teams individually for the places where online meetings are cr
 
 #### Online-Meetings without date/permanent [:octicons-tag-16:{ title="from Release 21.1.0 (OO-9666)" }](https://track.frentix.com/issue/OO-9666) {: #permanent_meetings}
 
-Determines whether permanent reservations may be created in courses and groups. A permanent reservation is an online meeting without a start and an end. It is permanently open, but it does not appear in any calendar.
-
-With "On" (default), the selection "Add online-meeting" offers the variant "Add permanent meeting room". With "Off", this variant is missing in the course element "Microsoft Teams", in the group tool "Microsoft Teams" and in the course tool "Teams". Every new online meeting then needs a start and an end and appears in the calendar. This helps organisations that want to plan all online meetings and keep track of them in the calendar.
-
-Existing permanent reservations are kept when you set the option to "Off". They can still be opened, edited and saved without a date. The option only prevents new permanent reservations from being created.
-
+Determines whether permanent reservations may be created in courses and groups. A permanent reservation is an online meeting without a start and an end. It is permanently open, but it does not appear in any calendar.<br>
+With "On" (default), the selection "Add online-meeting" offers the variant "Add permanent meeting room". With "Off", this variant is missing in the course element "Microsoft Teams", in the group tool "Microsoft Teams" and in the course tool "Teams". Every new online meeting then needs a start and an end and appears in the calendar. This helps organisations that want to plan all online meetings and keep track of them in the calendar.<br>
+Existing permanent reservations are kept when you set the option to "Off". They can still be opened, edited and saved without a date. The option only prevents new permanent reservations from being created.<br>
 The BigBlueButton module has the same setting under the name "Online-Meetings without date", see [BigBlueButton module](BigBlueButton_module.md#tab_config).
 
 #### Application (client) ID, Client secret, Tenant GUID {: #tenant_credentials}
@@ -79,23 +76,9 @@ The section only appears when the module is switched on. The four settings after
 
 #### Feature "Meeting recording" {: #recording_enabled}
 
-Switches meeting recording on or off for the whole instance. If it is switched off, the recording settings are missing in every online meeting, and OpenOlat does not fetch any recording, also for online meetings that were saved earlier with meeting recording switched on. Recordings that were already fetched stay stored, but the online meetings do not show them, and the automatic deletion pauses until the function is switched on again. By default, the function is switched off. [:octicons-tag-16:{ title="from Release 21.1.2 (OO-9953)" }](https://track.frentix.com/issue/OO-9953)
-
-To switch it on, OpenOlat needs a key which protects the access tokens in the server configuration. If the key is missing, the section shows a warning, the switch cannot be switched on, and OpenOlat does not download any recordings.
-
-The function changes the login via "Microsoft Azure AD". If the module "Microsoft Teams" and the function "Meeting recording" are switched on, OpenOlat additionally requests from Microsoft at every such login the permission to read recordings of online meetings. The administration of your tenant at Microsoft adds this permission in the app through which OpenOlat logs in to Microsoft (Azure app). It is the app whose "Client ID" is entered in the system administration under `Administration > Login > Cloud login` for "Microsoft Azure Active Directory", see [Cloud login: Microsoft Azure Active Directory](Login_Cloud_Login.md#azure).
-
-According to [Microsoft](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-configure-app-access-web-apis), the permission is found in the Microsoft Entra admin center under:<br>
-`Entra ID > App registrations > "Your app" > API permissions > Add a permission > Microsoft Graph > Delegated permissions`<br>
-There, `OnlineMeetingRecording.Read.All` is selected and confirmed with "Add permissions". With this delegated permission, OpenOlat reads the recordings on behalf of the logged-in person.
-
-The permission only takes effect once the administration of your tenant at Microsoft grants consent to it. According to [Microsoft](https://learn.microsoft.com/en-us/graph/permissions-reference), `OnlineMeetingRecording.Read.All` needs this admin consent. According to [Microsoft](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/grant-admin-consent), a person with the role "Cloud Application Administrator" or "Application Administrator" at Microsoft may grant it, in the same app under "API permissions" with the button for admin consent. If the consent is missing, Microsoft asks for the approval of an administrator at login, and the login via "Microsoft Azure AD" fails for persons without administrator rights in the tenant. [:octicons-tag-16:{ title="from Release 21.1.1 (OO-9888)" }](https://track.frentix.com/issue/OO-9888)
-
-![Three levels of permissions at the login via Azure AD, the third one needs consent in the tenant](assets/teams_module_azure_permissions_v1_en.svg){ class="shadow lightbox" title="Permissions of the login via Microsoft Azure AD · 2026.11.12" }
-
-Therefore proceed in this order as soon as the key is stored in the server configuration: First have the permission added in Azure and consent granted to it. Then switch on the function "Meeting recording" in OpenOlat and save. From the next login via "Microsoft Azure AD" on, OpenOlat requests the permission. Before switching it on, have an account of the system administration ready that can log in with OpenOlat username and password: it is the way back if the consent is missing.
-
-If Microsoft unexpectedly asks for the approval of an administrator at the login via "Microsoft Azure AD", first check whether the function "Meeting recording" is switched on. If the login fails because the consent is missing, there are two ways back: The administration of your tenant at Microsoft grants the consent, or a system administrator switches off the function "Meeting recording" and saves. The second way requires a login to OpenOlat without Azure AD, for example with OpenOlat username and password. If OpenOlat automatically redirects to Microsoft when it is called, you reach this login via the address of your installation with the addition `/maintenance/`, see [Cloud login: Automatic redirect](Login_Cloud_Login.md#automatic_redirect).
+Switches meeting recording on or off for the whole instance. If it is switched off, the recording settings are missing in every online meeting, and OpenOlat does not fetch any recording. This also applies to online meetings that were saved earlier with meeting recording switched on. Recordings that were already fetched stay stored, but the online meetings do not show them, and the automatic deletion pauses until the function is switched on again. By default, the function is switched off. [:octicons-tag-16:{ title="from Release 21.1.2 (OO-9953)" }](https://track.frentix.com/issue/OO-9953)<br>
+To switch it on, OpenOlat needs a key which protects the access tokens in the server configuration. If the key is missing, the section shows a warning, the switch cannot be switched on, and OpenOlat does not download any recordings.<br>
+Before you switch it on, permission and consent are needed at Microsoft, see [Set up permission and consent at Microsoft](#recording_permission).
 
 #### Meeting recording (default) {: #recording_default}
 
@@ -111,9 +94,28 @@ Default value for the roles to which a recording is visible after the online mee
 
 #### Delete recordings automatically {: #recording_deletion}
 
-Number of days after which OpenOlat deletes a recording. The interface calls the period "days after meeting end", OpenOlat counts the days from the end of the recording. So the period also applies to recordings from permanent reservations, which have no meeting end. OpenOlat checks this once a day during the night. If the field remains empty or contains 0, OpenOlat does not delete any recording automatically.
-
+Number of days after which OpenOlat deletes a recording. The interface calls the period "days after meeting end", OpenOlat counts the days from the end of the recording. So the period also applies to recordings from permanent reservations, which have no meeting end. OpenOlat checks this once a day during the night. If the field remains empty or contains 0, OpenOlat does not delete any recording automatically.<br>
 Only the recording is deleted, never the online meeting. Recordings that owners or coaches have marked as "Recording not deletable" are kept.
+
+### Set up permission and consent at Microsoft {: #recording_permission}
+
+The function "Meeting recording" changes the login via "Microsoft Azure AD". If the module "Microsoft Teams" and the function "Meeting recording" are switched on, OpenOlat additionally requests from Microsoft at every such login the permission to read recordings of online meetings. The administration of your tenant at Microsoft adds this permission in the app through which OpenOlat logs in to Microsoft (Azure app). It is the app whose "Client ID" is entered in the system administration under `Administration > Login > Cloud login` for "Microsoft Azure Active Directory", see [Cloud login: Microsoft Azure Active Directory](Login_Cloud_Login.md#azure).
+
+According to [Microsoft](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-configure-app-access-web-apis), the permission is found in the Microsoft Entra admin center under:<br>
+`Entra ID > App registrations > "Your app" > API permissions > Add a permission > Microsoft Graph > Delegated permissions`<br>
+There, `OnlineMeetingRecording.Read.All` is selected and confirmed with "Add permissions". With this delegated permission, OpenOlat reads the recordings on behalf of the logged-in person.
+
+The permission only takes effect once the administration of your tenant at Microsoft grants consent to it. According to [Microsoft](https://learn.microsoft.com/en-us/graph/permissions-reference), `OnlineMeetingRecording.Read.All` needs this admin consent. According to [Microsoft](https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/grant-admin-consent), a person with the role "Cloud Application Administrator" or "Application Administrator" at Microsoft may grant it. This person opens the same app and clicks the button for admin consent under "API permissions". If the consent is missing, Microsoft asks for the approval of an administrator at login. The login via "Microsoft Azure AD" then fails for persons without administrator rights in the tenant. [:octicons-tag-16:{ title="from Release 21.1.1 (OO-9888)" }](https://track.frentix.com/issue/OO-9888)
+
+![Three levels of permissions at the login via Azure AD, the third one needs consent in the tenant](assets/teams_module_azure_permissions_v1_en.svg){ class="shadow lightbox" title="Permissions of the login via Microsoft Azure AD · 2026.11.12" }
+
+Therefore proceed in this order as soon as the key is stored in the server configuration:
+
+1. Have the permission added in Azure and consent granted to it.
+2. Have an account of the system administration ready that can log in with OpenOlat username and password: it is the way back if the consent is missing.
+3. Switch on the function "Meeting recording" in OpenOlat and save. From the next login via "Microsoft Azure AD" on, OpenOlat requests the permission.
+
+If Microsoft unexpectedly asks for the approval of an administrator at the login via "Microsoft Azure AD", first check whether the function "Meeting recording" is switched on. If the login fails because the consent is missing, there are two ways back: The administration of your tenant at Microsoft grants the consent, or a system administrator switches off the function "Meeting recording" and saves. The second way requires a login to OpenOlat without Azure AD, for example with OpenOlat username and password. If OpenOlat automatically redirects to Microsoft when it is called, you reach this login via the address of your installation with the addition `/maintenance/`, see [Cloud login: Automatic redirect](Login_Cloud_Login.md#automatic_redirect).
 
 ---
 

@@ -91,7 +91,7 @@ MB/Min| 3| 5.3| 11.3| 18.8| 30
 
 A movie with an average duration of 10 minutes and a 480x270 resolution therefore approximately requires about 53 MB memory. The same movie with a resolution of 720p HD though requires about 180 MB.
 
-#### Calculation example: Network traffic {: #network_traffic_example}
+### Calculation example: Network traffic {: #network_traffic_example}
 
 If 50 users watch this 10 minute movie, this will create _network traffic of 2.7 GB with a 480x270 resolution_. If the movie is watched with a 720p HD resolution, expect 9 GB network traffic.
 

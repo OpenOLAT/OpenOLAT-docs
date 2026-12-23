@@ -28,7 +28,7 @@ Turn exclusion of specific user WebDAV clients on or off.
 
 Not allowed user-agents.
 
-* * *
+---
 
 #### Group courses by semester terms {: #group_by_semester}
 
@@ -44,9 +44,9 @@ Activate this option to create a separate "_managed" subfolder for externally ma
 
 #### Prepend external course reference to title {: #prepend_reference}
 
-Decide whether the course [reference](../../manual_user/learningresources/Course_Settings_Info.md) should prepend the course title in order to be able to distinguish between similar course titles.
+Decide whether the course [reference](../../manual_user/learningresources/Course_Settings_Metadata.md#externalref) should prepend the course title in order to be able to distinguish between similar course titles.
 
-* * *
+---
 
 #### Enable access for courses where user is participant or coach {: #access_courses}
 
@@ -63,7 +63,7 @@ More information about WebDAV usage in OpenOlat: [Using WebDAV](../../manual_use
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Course Settings - Tab Info >](../../manual_user/learningresources/Course_Settings_Info.md)<br>
+[Course Settings - Tab Metadata >](../../manual_user/learningresources/Course_Settings_Metadata.md)<br>
 [Using WebDAV >](../../manual_user/basic_concepts/Using_WebDAV.md)
 
 **Further reading**<br>

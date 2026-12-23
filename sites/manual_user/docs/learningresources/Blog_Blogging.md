@@ -65,8 +65,7 @@ Optionally, assign tags to the entry. You select an existing tag or create a new
 
 #### Content {: #entry_content}
 
-The content is the actual text of the entry. Unlike the title, OpenOlat does not require it. Formatting and images are permitted. To use them, switch from "Multi-line" to "Formatted" at the top right of the field. You write the content in the same HTML editor as in the course element "HTML page", but here without the "Table" menu. How to arrange several images side by side is described in the section [Several images side by side](Course_Element_HTML_Page.md#images_side_by_side).
-
+The content is the actual text of the entry. Unlike the title, OpenOlat does not require it. Formatting and images are permitted. To use them, switch from "Multi-line" to "Formatted" at the top right of the field. You write the content in the same HTML editor as in the course element "HTML page", but here without the "Table" menu. How to arrange several images side by side is described in the section [Several images side by side](Course_Element_HTML_Page.md#images_side_by_side).<br>
 ![Three images side by side in a row below the text of an entry](assets/blog_entry_images_side_by_side_v1_en.png){ class="shadow lightbox" title="Published entry" }
 
 #### Summary {: #entry_summary}
@@ -79,8 +78,7 @@ Optionally, attach a file in the formats MP3, MP4, M4V, M4A or AAC to the entry.
 
 #### Time and date of publication {: #entry_publication_date}
 
-With the date and time of publication you define from when others see the entry. If the time is in the past, the entry is visible. If it is in the future, the publication is planned.
-
+With the date and time of publication you define from when others see the entry. If the time is in the past, the entry is visible. If it is in the future, the publication is planned.<br>
 With "Publish" you make the entry accessible to others from the date specified. If you want to continue working on your entry at a later date, click on "Save draft". "Cancel" discards your changes and closes the form window. In the list of entries, a colored label shows the status: "Draft" in yellow, "Planned" in blue for a publication in the future and "Published" in green. Published entries are visible to others.
 
 [To the top of the page ^](#blog_blogging)

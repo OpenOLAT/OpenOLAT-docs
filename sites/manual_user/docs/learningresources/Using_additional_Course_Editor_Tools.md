@@ -64,23 +64,20 @@ Enter the name of a learning area to view the course from the perspective of the
 
 #### Role {: #preview_role}
 
-Select the role for which OpenOlat shows the preview.
-
-* "Registered OLAT users": Shows the course as it is presented to persons with the role "User" (usually participants).
-* "Guests": Shows the course as it is presented to a guest (persons who log in without an OpenOlat account), provided the course is available for guests.
-* "Coaches": Shows the course as it is presented to a coach of any group in the course.
-* "Course owners": Shows the course as it is presented to the owners of the course.
-* "OLAT authors": Shows the course as it is presented to persons with the role "Author".
+Select the role for which OpenOlat shows the preview.<br>
+**Registered OLAT users**: Shows the course as it is presented to persons with the role "User" (usually participants).<br>
+**Guests**: Shows the course as it is presented to a guest (persons who log in without an OpenOlat account), provided the course is available for guests.<br>
+**Coaches**: Shows the course as it is presented to a coach of any group in the course.<br>
+**Course owners**: Shows the course as it is presented to the owners of the course.<br>
+**OLAT authors**: Shows the course as it is presented to persons with the role "Author".
 
 #### Attributes {: #preview_attributes}
 
-In these fields you enter up to five AAI attribute names with their values. The preview then shows the course as a person with these AAI attributes sees it.
-
+In these fields you enter up to five AAI attribute names with their values. The preview then shows the course as a person with these AAI attributes sees it.<br>
 **Example**:<br>
 Attribute name: swissEduPersonStudyBranch3<br>
 Attribute value: 4600<br>
-This entry shows the course as Chemistry students see it.
-
+This entry shows the course as Chemistry students see it.<br>
 More about AAI attributes can be found on the page [Access Restrictions in the Expert Mode](Access_Restrictions_in_the_Expert_Mode.md) and at [Switch](http://www.switch.ch/aai/).
 
 ## Publishing {: #publish}

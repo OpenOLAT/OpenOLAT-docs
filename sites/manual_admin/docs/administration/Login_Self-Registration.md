@@ -58,8 +58,7 @@ OpenOlat applies what is entered here to every new account from self-registratio
 
 #### "User home organisation" {: #home_organisation }
 
-OpenOlat automatically assigns new users to the organisation specified here. You assign further organisations later in the user management.
-
+OpenOlat automatically assigns new users to the organisation specified here. You assign further organisations later in the user management.<br>
 If the e-mail domain mapping is switched on in the [Module Organisations](Modules_Organisations.md), the field shows "Controlled by the organization module" and cannot be changed. OpenOlat then assigns the person to the organisation whose e-mail domain matches their address. If several organisations match, the person selects one of them during registration.
 
 #### Account status {: #account_status }
@@ -117,8 +116,7 @@ Value that OpenOlat assigns to the selected user property during self-registrati
 
     The field appears as long as the link to self-registration is switched on in the server configuration. This is the default. For frentix customers, their customer advisor at frentix takes care of the change.
 
-With the address provided here, persons open self-registration directly, for example from a website or an e-mail. Next to the address, you copy it with "Copy to clipboard" or show it as a QR code with "Show QR code". With "Download PNG" you save the QR code as an image, for example for a notice. More on this under [Copy links and pass them on as a QR code](../../manual_user/basic_concepts/Navigation.md#url_field). [:octicons-tag-16:{ title="from Release 21.1.2 (OO-9982)" }](https://track.frentix.com/issue/OO-9982)
-
+With the address provided here, persons open self-registration directly, for example from a website or an e-mail. Next to the address, you copy it with "Copy to clipboard" or show it as a QR code with "Show QR code". With "Download PNG" you save the QR code as an image, for example for a notice. More on this under [Copy links and pass them on as a QR code](../../manual_user/basic_concepts/Navigation.md#url_field). [:octicons-tag-16:{ title="from Release 21.1.2 (OO-9982)" }](https://track.frentix.com/issue/OO-9982)<br>
 Use case:<br>
 If the option "Display on login page" is switched off, you invite persons to self-registration with this address.
 
