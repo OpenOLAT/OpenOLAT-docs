@@ -20,7 +20,7 @@ Kompetenzen erhalten Sie zum Beispiel, wenn Sie in Ihrem ePortfolio einem Eintra
 
 ![Liste Meine Kompetenzen nach Taxonomie und Ebene gegliedert, je Kompetenz mit ihrer Herkunft in der Spalte Ressource und dem Typ Haben oder Verwalten](assets/pers_menu_competences_example_v2_de.png){ class="shadow lightbox" title="Kompetenzen im Abschnitt Erfolge/Leistungen · 2026.11.26" }
 
-Die Liste "Meine Kompetenzen" ist nach Taxonomie gegliedert. Eine Taxonomie ist ein Baum von Fachgebieten, mit dem Ihre Organisation Kompetenzen, Lernressourcen und Fragen einordnet; jede Verzweigung ist eine Taxonomieebene. Die Spalte "Ressource" zeigt, woher eine Kompetenz stammt: "Portfolio" aus Ihrem ePortfolio, "Händisch vergeben" von einer Person in OpenOlat, etwa in der Benutzerverwaltung, "Extern vergeben" von einem anderen System über die Schnittstelle von OpenOlat. Ein Klick auf "Portfolio" öffnet den Eintrag in Ihrem ePortfolio. Die Spalte "Typ" sagt, in welcher Beziehung Sie zur Kompetenz stehen, etwa "Haben" oder "Verwalten". Was die einzelnen Kompetenztypen bedeuten, erklärt die Seite [Taxonomie](../basic_concepts/Taxonomy_Concept.de.md#competences).
+Die Liste "Meine Kompetenzen" ist nach Taxonomie gegliedert. Eine Taxonomie ist ein Baum von Fachgebieten, mit dem Ihre Organisation Kompetenzen, Lernressourcen und Fragen einordnet; jede Verzweigung ist eine Taxonomieebene. Die Spalte "Ressource" zeigt, woher eine Kompetenz stammt: "Portfolio" aus Ihrem ePortfolio, "Händisch vergeben" von einer Person in OpenOlat, etwa in der Benutzerverwaltung, "Extern vergeben" von einem anderen System über die Schnittstelle von OpenOlat. Ein Klick auf "Portfolio" öffnet den Eintrag in Ihrem ePortfolio. Die Spalte "Typ" sagt, in welcher Beziehung Sie zur Kompetenz stehen, etwa "Haben" oder "Verwalten". Was die einzelnen Kompetenztypen bedeuten, erklärt die Seite [Taxonomie: Kompetenzen](../basic_concepts/Taxonomy_Concept/Taxonomy_Competences.de.md#competence_types).
 
 !!! info "Wichtig"
 
@@ -54,7 +54,7 @@ Im Administrationshandbuch:
 
 **Auf dieser Seite erwähnt**<br>
 [Persönliches Menü >](index.de.md)<br>
-[Taxonomie >](../basic_concepts/Taxonomy_Concept.de.md)<br>
+[Taxonomie: Kompetenzen >](../basic_concepts/Taxonomy_Concept/Taxonomy_Competences.de.md)<br>
 [Kompetenzen verschlagworten >](../area_modules/Competences_tags.de.md)<br>
 [Konzept des File Hub >](../basic_concepts/File_Hub_Concept.de.md)<br>
 [e-Assessment Administration: Fragenpool >](../../manual_admin/administration/eAssessment_Question_bank.de.md)<br>

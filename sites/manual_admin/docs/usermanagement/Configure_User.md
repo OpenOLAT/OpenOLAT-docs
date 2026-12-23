@@ -360,7 +360,7 @@ OpenOlat only shows the tab when the "Events and absences" module is switched on
 
 ### Competences {: #competences}
 
-If a person is to see the subjects in the question bank that they teach or manage, or if you want to record which discipline the person teaches, masters or aims for, assign competences to the person in the "Competences" tab. A competence links the person to a taxonomy level, i.e. a single term of a taxonomy, for example a discipline. Each competence has a competence type: "Manage", "Teach", "Have" or "Target". What each competence type does is explained on the page [Taxonomy](../../manual_user/basic_concepts/Taxonomy_Concept.md#competences) in the user manual.
+If a person is to see the subjects in the question bank that they teach or manage, or if you want to record which discipline the person teaches, masters or aims for, assign competences to the person in the "Competences" tab. A competence links the person to a taxonomy level, i.e. a single term of a taxonomy, for example a discipline. Each competence has a competence type: "Manage", "Teach", "Have" or "Target". What each competence type does is explained on the page [Taxonomy: Competences](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Competences.md#competence_types) in the user manual.
 
 The tab offers a button of its own for each competence type, for example Add "Have". With it you select the taxonomy level. The column "Type" of the list shows the competence type of each competence.
 
@@ -426,7 +426,7 @@ OpenOlat only shows the tab when the [correction workflow](../administration/e-A
 [Modules: Overview >](../administration/Modules/index.md)<br>
 [User management >](index.md)<br>
 [Files and folders >](../administration/Files_and_Folders.md)<br>
-[Taxonomy >](../../manual_user/basic_concepts/Taxonomy_Concept.md)<br>
+[Taxonomy: Competences >](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Competences.md)<br>
 [Module Course Planner >](../administration/Modules_Course_Planner.md)<br>
 [Coaching - Educational products >](../../manual_user/area_modules/Coaching_Educational_Products.md)<br>
 [e-Assessment Administration: Test >](../administration/e-Assessment_Test.md)

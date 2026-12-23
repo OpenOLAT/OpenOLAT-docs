@@ -360,7 +360,7 @@ Den Reiter zeigt OpenOlat nur bei eingeschaltetem Modul "Termine und Absenzen", 
 
 ### Kompetenzen {: #competences}
 
-Soll eine Person im Fragenpool die Fachbereiche sehen, die sie unterrichtet oder verwaltet, oder wollen Sie festhalten, welches Fach sie unterrichtet, beherrscht oder anstrebt, ordnen Sie ihr im Reiter "Kompetenzen" Kompetenzen zu. Eine Kompetenz verbindet die Person mit einer Taxonomieebene, also einem einzelnen Begriff einer Taxonomie, zum Beispiel einem Fach. Jede Kompetenz hat einen Kompetenztyp: "Verwalten", "Unterrichten" ("Dozieren"), "Haben" oder "Ziel". Was die einzelnen Kompetenztypen bewirken, erklärt die Seite [Taxonomie](../../manual_user/basic_concepts/Taxonomy_Concept.de.md#competences) im Benutzerhandbuch.
+Soll eine Person im Fragenpool die Fachbereiche sehen, die sie unterrichtet oder verwaltet, oder wollen Sie festhalten, welches Fach sie unterrichtet, beherrscht oder anstrebt, ordnen Sie ihr im Reiter "Kompetenzen" Kompetenzen zu. Eine Kompetenz verbindet die Person mit einer Taxonomieebene, also einem einzelnen Begriff einer Taxonomie, zum Beispiel einem Fach. Jede Kompetenz hat einen Kompetenztyp: "Verwalten", "Unterrichten" ("Dozieren"), "Haben" oder "Ziel". Was die einzelnen Kompetenztypen bewirken, erklärt die Seite [Taxonomie: Kompetenzen](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Competences.de.md#competence_types) im Benutzerhandbuch.
 
 Für jeden Kompetenztyp gibt es im Reiter eine eigene Schaltfläche, zum Beispiel "Haben" hinzufügen. Darüber wählen Sie die Taxonomieebene aus. Die Schaltfläche für den Kompetenztyp "Unterrichten" heisst "Dozieren" hinzufügen. Die Spalte "Typ" der Liste zeigt den Kompetenztyp jeder Kompetenz. Bei einer Kompetenz, die Sie mit "Dozieren" hinzufügen, steht dort "Unterrichten".
 
@@ -426,7 +426,7 @@ Den Reiter zeigt OpenOlat nur bei eingeschaltetem [Korrektur-Workflow](../admini
 [Module: Übersicht >](../administration/Modules/index.de.md)<br>
 [Benutzerverwaltung >](index.de.md)<br>
 [Dateien und Ordner >](../administration/Files_and_Folders.de.md)<br>
-[Taxonomie >](../../manual_user/basic_concepts/Taxonomy_Concept.de.md)<br>
+[Taxonomie: Kompetenzen >](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Competences.de.md)<br>
 [Modul Course Planner >](../administration/Modules_Course_Planner.de.md)<br>
 [Coaching - Bildungsprodukte >](../../manual_user/area_modules/Coaching_Educational_Products.de.md)<br>
 [e-Assessment Administration: Test >](../administration/e-Assessment_Test.de.md)

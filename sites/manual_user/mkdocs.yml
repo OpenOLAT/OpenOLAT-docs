@@ -14,6 +14,7 @@ nav:
   - Basic concepts:
     - basic_concepts/index.md
     - Requirements:
+      - "basic_concepts/Requirements/index.md"
       - Technical Requirements: "basic_concepts/Requirements_OpenOlat.md"
       - Terms of use: "basic_concepts/Terms_Of_Use.md"
     - Roles and Rights:
@@ -26,8 +27,10 @@ nav:
       - Authorisation in courses: "basic_concepts/Authorisation_Concept.md"
       - Guest access: "basic_concepts/guest_access.md"
     - Account:
+      - "basic_concepts/Account/index.md"
       - Session Timeout and Logout: "basic_concepts/Session_Timeout_and_Logout.md"  
     - Platform-wide features:
+      - "basic_concepts/Platform_features/index.md"
       - Navigation: "basic_concepts/Navigation.md"
       - Search:
         - basic_concepts/Search_General/index.md
@@ -72,7 +75,12 @@ nav:
       - Media Center:
         - basic_concepts/Media_Center_Concept/index.md
         - Media items: "basic_concepts/Media_Center_Items.md"
-      - Taxonomy: "basic_concepts/Taxonomy_Concept.md"
+      - Taxonomy:
+        - basic_concepts/Taxonomy_Concept/index.md
+        - Areas: "basic_concepts/Taxonomy_Concept/Taxonomy_Areas.md"
+        - Subjects: "basic_concepts/Taxonomy_Concept/Taxonomy_Subjects.md"
+        - Catalog: "basic_concepts/Taxonomy_Concept/Taxonomy_Catalog.md"
+        - Competences: "basic_concepts/Taxonomy_Concept/Taxonomy_Competences.md"
       - Virtual classrooms: "basic_concepts/Virtual_classrooms.md"
     - Technology:
       - basic_concepts/Technology/index.md
@@ -147,6 +155,7 @@ nav:
       - Administration:
         - "groups/Group_Administration/index.md"
         - Share:
+          - "groups/Share/index.md"
           - LTI: "groups/LTI_Share_groups.md"
       - Group management: "area_modules/Group_Management.md"
     - Catalog:
@@ -284,12 +293,12 @@ nav:
       - Video/Audio: "area_modules/Project_VideoAudio.md"
       - Whiteboard: "area_modules/Project_Whiteboard.md"
       - Timeline: "area_modules/Project_Timeline.md"
-    - AI features:
-      - Application map (concept study): "area_modules/AI_Features_Map.md"
+    - AI features: "area_modules/AI_Features_Map.md"
 
   - Learning resources:
     - learningresources/index.md
     - General functions:
+      - learningresources/General_Functions/index.md
       - Function concept: "learningresources/General_Functions_Concept.md"
       - Detailed View of Learning Resources: "learningresources/Detailed_View_of_Learning_Resources.md"
       - Info page:
@@ -309,6 +318,7 @@ nav:
         - Course editor: "learningresources/Learning_path_course_Course_editor.md"
         - Participant view: "learningresources/Learning_path_course_Participant_view.md"
       - Toolbar:
+        - learningresources/Toolbar/index.md
         - Info page: "learningresources/Info_page.md"
         - Events: "learningresources/Toolbar_Events.md"
         - My course: "learningresources/Toolbar_My_Course.md"
@@ -332,8 +342,10 @@ nav:
           - Options: "learningresources/Course_Settings_Options.md"
         - Members management: "learningresources/Members_management.md"
         - Course editor:
+          - learningresources/Course_Editor/index.md
           - Tools: "learningresources/Using_additional_Course_Editor_Tools.md"
           - Course elements:
+            - learningresources/Course_Editor_Elements/index.md
             - Configuration: "learningresources/General_Configuration_of_Course_Elements.md"
             - Delete, move, duplicate: "learningresources/Deleting_Moving_and_Copying_Course_Elements.md"
             - Expert mode: "learningresources/Access_Restrictions_in_the_Expert_Mode.md"
@@ -342,6 +354,7 @@ nav:
           - learningresources/Assessment_tool_overview/index.md
           - Participants: "learningresources/Assessment_tool_tab_Users.md"
           - Assess:
+            - learningresources/Assess/index.md
             - Learners: "learningresources/Assessment_of_learners.md"
             - Course elements: "learningresources/Assessment_of_course_modules.md"
             - Tasks and group tasks: "learningresources/Assessing_tasks_and_group_tasks.md"
@@ -493,11 +506,9 @@ nav:
       - Upload file: "learningresources/Test_question_types/Upload_file.md"
       - Drawing: "learningresources/Test_question_types/Drawing.md"
     - CP learning content:
-      - Administration:
-        - learningresources/CP_Administration/index.md
-        - Edit content: "learningresources/CP_Editor.md"
-    - SCORM 1.2:
-      - Administration: "learningresources/SCORM_Administration.md"
+      - learningresources/CP_Administration/index.md
+      - Edit content: "learningresources/CP_Editor.md"
+    - SCORM 1.2: "learningresources/SCORM_Administration.md"
     - Wiki: "learningresources/Wiki.md"
     - Podcast:
       - learningresources/Podcast/index.md
@@ -511,6 +522,7 @@ nav:
       - Course element: "learningresources/Blog_Configuration.md"
       - Blogging: "learningresources/Blog_Blogging.md"
     - Audio:
+      - learningresources/Audio/index.md
       - Recording: "learningresources/Audio_Recording.md"
     - Video: "learningresources/Learning_resource_Video.md"
     - Resource folder: "learningresources/Resource_Folder.md"
@@ -524,13 +536,14 @@ nav:
         - Question rules: "learningresources/Form_Question_Rules.md"
       - In courses: "learningresources/Forms_in_Courses.md"
     - Portfolio 2.0 Template:
+      - learningresources/Portfolio_template/index.md
       - Create: "learningresources/Portfolio_template_Creation.md"
       - Administration and editing: "learningresources/Portfolio_template_Administration_and_editing.md"
       - Forms: "learningresources/Forms_in_the_ePortfolio_template.md"
     - Glossary:
       - learningresources/Glossary/index.md
-      - Usage: "learningresources/Glossary_usage.md"
       - Create: "learningresources/Glossary_create.md"
+      - Usage: "learningresources/Glossary_usage.md"
       - Administration: "learningresources/Glossary_administration.md"
 
   - Help:

@@ -5,7 +5,7 @@
 Name | Taxonomy
 ---------|----------
 Available since | Release 12.2 (OO-3047)
-Controls | The taxonomies that the catalog, question bank, document pool, ePortfolio, Course Planner and Media Center use, see [Taxonomy](../../manual_user/basic_concepts/Taxonomy_Concept.md)
+Controls | The taxonomies that the catalog, question bank, document pool, ePortfolio, Course Planner and Media Center use, see [Taxonomy: Areas](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Areas.md)
 
 ## What is the "Taxonomy" module for? {: #purpose}
 
@@ -25,7 +25,7 @@ In the Taxonomy module you build the taxonomies that the catalog, question bank,
     * [Course Planner](Modules_Course_Planner.md#linked_taxonomies)
     * [Media Center](Modules_Media_Center.md#taxonomy)
 
-    How the areas choose their taxonomy and how they differ is explained on the page [Taxonomy](../../manual_user/basic_concepts/Taxonomy_Concept.md) in the user manual.
+    How the areas choose their taxonomy and how they differ is explained on the page [Taxonomy: Areas](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Areas.md) in the user manual.
 
 On the overview page you create an empty taxonomy with "Create new taxonomy". With "Import taxonomy" you create a taxonomy from a file. This is how you bring in the taxonomy of another OpenOlat instance or copy an existing one, see [Import taxonomy](#import).
 
@@ -33,9 +33,9 @@ You can create several taxonomies and activate them for different purposes. The 
 
 ![Cards of the taxonomies with activation status per area, below them the buttons Create new taxonomy and Import taxonomy: which area uses which taxonomy and where you create one](assets/modules_taxonomy_entry_v3_en.png){ class="shadow lightbox" title="Taxonomy page in the Modules menu · 2026.12.23" }
 
-A taxonomy represents, for example, a structure of disciplines, fields of action or competences. In addition, you assign competences to users. In the question bank and in the document pool, the competences determine which taxonomy levels a person can access, see [Taxonomy: Competences](../../manual_user/basic_concepts/Taxonomy_Concept.md#competences).
+A taxonomy represents, for example, a structure of disciplines, fields of action or competences. In addition, you assign competences to users. In the question bank and in the document pool, the competences determine which taxonomy levels a person can access, see [Taxonomy: Competences](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Competences.md).
 
-An example is the taxonomy by discipline from the page [Taxonomy](../../manual_user/basic_concepts/Taxonomy_Concept.md#what_is_a_taxonomy), here with the title "Fächer" in the tab "Levels" and with the column "Level type" switched on (see [Level types](#level_types)):
+An example is the taxonomy by discipline from the page [Taxonomy](../../manual_user/basic_concepts/Taxonomy_Concept/index.md#what_is_a_taxonomy), here with the title "Fächer" in the tab "Levels" and with the column "Level type" switched on (see [Level types](#level_types)):
 
 ![Taxonomy Fächer in the Levels tab, Languages and STEM of the level type HANDLUNGSFELD, the subjects below of the level type FACH: what a subject structure looks like in OpenOlat](assets/modules_taxonomy_structure_example_v1_en.png){ class="shadow lightbox" title="Levels tab of the taxonomy Fächer · 2026.12.07" }
 
@@ -75,7 +75,7 @@ If activated, taxonomy levels of this type can be assigned to an entry in the eP
 
 #### Evidence of achievement {: #level_type_achievements}
 
-If activated, taxonomy levels of this type group the evidence of achievement in the user tools by subjects, see [Taxonomy: Subjects in the evidence of achievement](../../manual_user/basic_concepts/Taxonomy_Concept.md#evidence_of_achievements).
+If activated, taxonomy levels of this type group the evidence of achievement in the user tools by subjects, see [Taxonomy: Subjects in the evidence of achievement](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Subjects.md#evidence_of_achievements).
 
 #### Description {: #level_type_description}
 
@@ -250,7 +250,7 @@ If an external system manages parts of the taxonomy, it locks individual fields 
 
 OpenOlat reports how many level types and taxonomy levels the import created and updated. If the message "The import failed." appears, the taxonomy is in the state before the import.
 
-You then activate a new taxonomy in every area that is to use it. The catalog uses the taxonomies of the learning resources: select the new taxonomy in the system administration under `Administration > Modules > Learning resource` in the field "Taxonomy". A taxonomy level appears in the catalog as soon as an offer has it as its subject, see [Launcher and microsite in the catalog](../../manual_user/basic_concepts/Taxonomy_Concept.md#launcher). The page [Taxonomy](../../manual_user/basic_concepts/Taxonomy_Concept.md#areas) lists the settings of the other areas.
+You then activate a new taxonomy in every area that is to use it. The catalog uses the taxonomies of the learning resources: select the new taxonomy in the system administration under `Administration > Modules > Learning resource` in the field "Taxonomy". A taxonomy level appears in the catalog as soon as an offer has it as its subject, see [Launcher and microsite in the catalog](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Catalog.md#launcher). The page [Taxonomy: Areas](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Areas.md#area_settings) lists the settings of the other areas.
 
 [To the top of the page ^](#module_taxonomy)
 
@@ -350,10 +350,14 @@ If the field "Subjects" stays empty although the AI has generated title, descrip
 [Module Catalog >](Modules_Catalog_2.0.md)<br>
 [Module Course Planner >](Modules_Course_Planner.md)<br>
 [Module Media Center >](Modules_Media_Center.md)<br>
-[Taxonomy >](../../manual_user/basic_concepts/Taxonomy_Concept.md)<br>
+[Taxonomy: Areas >](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Areas.md)<br>
+[Taxonomy: Competences >](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Competences.md)<br>
+[Taxonomy >](../../manual_user/basic_concepts/Taxonomy_Concept/index.md)<br>
+[Taxonomy: Subjects >](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Subjects.md)<br>
 [Portfolio - General Information >](../../manual_user/area_modules/Portfolio_General_Information.md)<br>
 [Question Bank: Administration >](../../manual_user/area_modules/Question_Bank_Administration.md)<br>
 [REST API >](REST_API.md)<br>
+[Taxonomy: Catalog >](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Catalog.md)<br>
 [Catalog 2.0: Overview >](../../manual_user/area_modules/catalog2.0/index.md)<br>
 [Information and settings for items in the Media Center >](../../manual_user/basic_concepts/Media_Center_Items.md)<br>
 [Content Editor: Import >](../../manual_user/basic_concepts/Content_Editor/Editor_Import.md)<br>

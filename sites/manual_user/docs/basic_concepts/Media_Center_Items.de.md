@@ -54,7 +54,7 @@ Mit Metadaten beschreiben Sie ein Medium, damit Sie und andere es wiederfinden u
 
 * ein vom Dateinamen abweichender Titel
 * Tags zur Verschlagwortung und für eine bessere Übersicht
-* Fachbereiche im Feld "Themen/Fachbereiche", siehe [Taxonomie: Fachbereiche an Kursen, Fragen und Medien](Taxonomy_Concept.de.md#subjects)
+* Fachbereiche im Feld "Themen/Fachbereiche", siehe [Taxonomie: Fachbereiche](Taxonomy_Concept/Taxonomy_Subjects.de.md)
 * eine Beschreibung
 * ein "Alt-Text" bei draw.io Dateien oder Bildern/Grafiken. Er ist besonders relevant für Screenreader.
 * eine Lizenzangabe, wie z.B. "CC BY-NC-SA"
@@ -116,7 +116,7 @@ Im Tab "Freigaben" legen Sie fest, wer ein Medium verwenden darf. Mit "Freigabe 
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
-[Taxonomie >](Taxonomy_Concept.de.md)<br>
+[Taxonomie: Fachbereiche >](Taxonomy_Concept/Taxonomy_Subjects.de.md)<br>
 [Externe Werkzeuge: KI-Modul >](../../manual_admin/administration/External_Tools_AI.de.md)<br>
 [Modul Taxonomie >](../../manual_admin/administration/Modules_Taxonomy.de.md)<br>
 [Content Editor: Inhalt hinzufügen >](Content_Editor/Editor_Add_Content.de.md)<br>

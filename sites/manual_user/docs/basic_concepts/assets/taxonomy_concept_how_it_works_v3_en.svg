@@ -20,6 +20,7 @@
     <line x1="378" y1="186" x2="396" y2="186" stroke="#8A8580" stroke-width="1"/>
     <rect x="398" y="171" width="92" height="28" rx="6" fill="#FFF4E0" stroke="#916926" stroke-width="1.5"/>
     <text x="408" y="190" font-weight="bold">English</text>
+    <text x="398" y="213" font-size="12" fill="#2D2926">Taxonomy level «English»</text>
     <text x="372" y="236">STEM</text>
     <line x1="378" y1="242" x2="378" y2="292" stroke="#8A8580" stroke-width="1"/>
     <line x1="378" y1="262" x2="396" y2="262" stroke="#8A8580" stroke-width="1"/>
@@ -27,7 +28,6 @@
     <line x1="378" y1="292" x2="396" y2="292" stroke="#8A8580" stroke-width="1"/>
     <text x="402" y="297">Biology</text>
   </g>
-  <text x="470" y="316" text-anchor="middle" font-size="12" fill="#2D2926">Taxonomy level «English»</text>
 
   <!-- Pfeile -->
   <line x1="398" y1="185" x2="302" y2="185" stroke="#126365" stroke-width="1.8" marker-end="url(#arSea)"/>

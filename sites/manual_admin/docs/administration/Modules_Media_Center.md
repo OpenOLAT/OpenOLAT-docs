@@ -40,7 +40,7 @@ To sort and filter media in the Media Center by subject, media get subjects: tax
 
 The same taxonomies apply in three places: in the "Subjects" field, in the "Subject paths" filter of the Media Center and for the AI when it suggests a subject for an image. What the AI requires for this is described on the page [Module Taxonomy](Modules_Taxonomy.md#ai_matching).
 
-Further information can be found on the page [Module Taxonomy](Modules_Taxonomy.md). How the areas choose their taxonomy is explained on the page [Taxonomy](../../manual_user/basic_concepts/Taxonomy_Concept.md) in the user manual.
+Further information can be found on the page [Module Taxonomy](Modules_Taxonomy.md). How the areas choose their taxonomy is explained on the page [Taxonomy: Areas](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Areas.md) in the user manual.
 
 [To the top of the page ^](#module_media_center)
 
@@ -71,7 +71,7 @@ For "With user", "With group" and "With course" you choose "All" or "Specific ro
 [Files and folders >](Files_and_Folders.md)<br>
 [Licenses >](Licenses.md)<br>
 [Module Taxonomy >](Modules_Taxonomy.md)<br>
-[Taxonomy >](../../manual_user/basic_concepts/Taxonomy_Concept.md)<br>
+[Taxonomy: Areas >](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Areas.md)<br>
 [Media Center Concept >](../../manual_user/basic_concepts/Media_Center_Concept/index.md)<br>
 [User tools: Media Center >](../../manual_user/personal_menu/Media_Center.md)<br>
 [Manage user settings >](../usermanagement/Configure_User.md)

@@ -38,7 +38,7 @@ With the "Document pool" module you provide documents centrally, organised by ta
     Further information can be found on the page
     [Module Taxonomy](Modules_Taxonomy.md). How the document pool and the other areas
     with a taxonomy use their taxonomy is explained on the page
-    [Taxonomy](../../manual_user/basic_concepts/Taxonomy_Concept.md) in the user manual.
+    [Taxonomy: Areas](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Areas.md) in the user manual.
 
 The document pool appears as a separate [site](../../manual_user/area_modules/index.md) in the main navigation, depending on the space in the menu "More", as soon as it is switched on and the site is activated under `Administration > Customizing > Sites` (see [Tab Document pool](#tab_document_pool)).
 
@@ -87,7 +87,7 @@ Whoever opens the document pool sees the info page on the top level. Add, for ex
 **Mentioned on this page**<br>
 [WebDAV >](WebDAV.md)<br>
 [Module Taxonomy >](Modules_Taxonomy.md)<br>
-[Taxonomy >](../../manual_user/basic_concepts/Taxonomy_Concept.md)<br>
+[Taxonomy: Areas >](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Areas.md)<br>
 [Sites and modules >](../../manual_user/area_modules/index.md)<br>
 [REST API >](REST_API.md)
 

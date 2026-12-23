@@ -54,7 +54,7 @@ With metadata you describe a media item so that you and others find it and use i
 
 * a title that differs from the file name
 * tags for keyword indexing and a better overview
-* subjects in the field "Subjects", see [Taxonomy: Subjects on courses, questions and media](Taxonomy_Concept.md#subjects)
+* subjects in the field "Subjects", see [Taxonomy: Subjects](Taxonomy_Concept/Taxonomy_Subjects.md)
 * a description
 * an "alt text" for draw.io files or images/graphics. This is particularly relevant for screen readers.
 * a license specification, such as "CC BY-NC-SA"
@@ -116,7 +116,7 @@ In the tab "Shares" you define who may use a media item. With "Add share" you ch
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Taxonomy >](Taxonomy_Concept.md)<br>
+[Taxonomy: Subjects >](Taxonomy_Concept/Taxonomy_Subjects.md)<br>
 [External tools: AI module >](../../manual_admin/administration/External_Tools_AI.md)<br>
 [Module Taxonomy >](../../manual_admin/administration/Modules_Taxonomy.md)<br>
 [Content Editor: Add content >](Content_Editor/Editor_Add_Content.md)<br>

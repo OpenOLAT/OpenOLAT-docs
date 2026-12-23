@@ -38,7 +38,7 @@ Mit dem Modul "Dokumentenpool" stellen Sie Dokumente zentral bereit, nach Taxono
     Weitere Informationen finden Sie auf der Seite
     [Modul Taxonomie](Modules_Taxonomy.de.md). Wie der Dokumentenpool und die anderen
     Bereiche mit Taxonomie ihre Taxonomie verwenden, erklärt die Seite
-    [Taxonomie](../../manual_user/basic_concepts/Taxonomy_Concept.de.md) im Benutzerhandbuch.
+    [Taxonomie: Bereiche](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Areas.de.md) im Benutzerhandbuch.
 
 Der Dokumentenpool erscheint als eigener [Bereich](../../manual_user/area_modules/index.de.md) in der Hauptnavigation, je nach Platz im Menü "Mehr", sobald er eingeschaltet und der Bereich unter `Administration > Customizing > Bereiche` aktiviert ist (siehe [Tab Dokumentenpool](#tab_document_pool)).
 
@@ -87,7 +87,7 @@ Wer den Dokumentenpool öffnet, sieht auf der obersten Ebene die Infoseite. Hint
 **Auf dieser Seite erwähnt**<br>
 [WebDAV >](WebDAV.de.md)<br>
 [Modul Taxonomie >](Modules_Taxonomy.de.md)<br>
-[Taxonomie >](../../manual_user/basic_concepts/Taxonomy_Concept.de.md)<br>
+[Taxonomie: Bereiche >](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Areas.de.md)<br>
 [Bereiche und Module >](../../manual_user/area_modules/index.de.md)<br>
 [REST-API >](REST_API.de.md)
 

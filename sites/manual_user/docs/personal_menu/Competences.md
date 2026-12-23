@@ -20,7 +20,7 @@ You receive competences, for example, when you assign a competence to an entry i
 
 ![List My competences structured by taxonomy and level, each competence with its origin in the column Resource and the type Have or Manage](assets/pers_menu_competences_example_v1_en.png){ class="shadow lightbox" title="Competences in the section Achievements/Successes · 2026.11.10" }
 
-The list "My competences" is structured by taxonomy. A taxonomy is a tree of subject areas with which your organisation classifies competences, learning resources and questions; each branch is a taxonomy level. The column "Resource" shows where a competence comes from: "Portfolio" from your ePortfolio, "Manually assigned" by a person in OpenOlat, for example in the user management, "Externally assigned" by another system via the OpenOlat interface. A click on "Portfolio" opens the entry in your ePortfolio. The column "Type" tells you your relation to the competence, for example "Have" or "Manage". What the individual competence types mean is explained on the page [Taxonomy](../basic_concepts/Taxonomy_Concept.md#competences).
+The list "My competences" is structured by taxonomy. A taxonomy is a tree of subject areas with which your organisation classifies competences, learning resources and questions; each branch is a taxonomy level. The column "Resource" shows where a competence comes from: "Portfolio" from your ePortfolio, "Manually assigned" by a person in OpenOlat, for example in the user management, "Externally assigned" by another system via the OpenOlat interface. A click on "Portfolio" opens the entry in your ePortfolio. The column "Type" tells you your relation to the competence, for example "Have" or "Manage". What the individual competence types mean is explained on the page [Taxonomy: Competences](../basic_concepts/Taxonomy_Concept/Taxonomy_Competences.md#competence_types).
 
 !!! info "Important"
 
@@ -54,7 +54,7 @@ In the admin manual:
 
 **Mentioned on this page**<br>
 [Personal menu >](index.md)<br>
-[Taxonomy >](../basic_concepts/Taxonomy_Concept.md)<br>
+[Taxonomy: Competences >](../basic_concepts/Taxonomy_Concept/Taxonomy_Competences.md)<br>
 [Competences tags >](../area_modules/Competences_tags.md)<br>
 [File Hub Concept >](../basic_concepts/File_Hub_Concept.md)<br>
 [e-Assessment Administration: Question bank >](../../manual_admin/administration/eAssessment_Question_bank.md)<br>

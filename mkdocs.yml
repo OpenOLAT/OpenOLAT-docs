@@ -148,6 +148,7 @@ plugins:
           Application map (concept study) : Anwendungsmap (Konzeptstudie)
           Archive : Archiv
           Archiving & Reporting : Archivierung & Reports
+          Areas : Bereiche
           Sites and modules : Bereiche und Module
           Assess : Bewerten
           Appointment scheduling : Terminplanung
@@ -582,6 +583,7 @@ plugins:
           Structure: Struktur
           Storage folder : Ablageordner
           Structuring a program : Lehrgang gliedern
+          Subjects : Fachbereiche
           Subscriptions : Abonnements
           Suggestion for improvement : Verbesserungsvorschlag
           Supervise : Betreuen

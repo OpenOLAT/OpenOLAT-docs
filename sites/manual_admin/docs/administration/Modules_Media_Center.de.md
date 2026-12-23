@@ -40,7 +40,7 @@ Damit sich Medien im Media Center nach Fächern ordnen und filtern lassen, erhal
 
 Dieselben Taxonomien gelten an drei Stellen: im Feld "Themen/Fachbereiche", im Filter "Fachbereich Pfade" des Media Centers und bei der KI, wenn sie einem Bild einen Fachbereich vorschlägt. Was die KI dafür voraussetzt, beschreibt die Seite [Modul Taxonomie](Modules_Taxonomy.de.md#ai_matching).
 
-Weitere Informationen finden Sie auf der Seite [Modul Taxonomie](Modules_Taxonomy.de.md). Wie die Bereiche ihre Taxonomie wählen, erklärt die Seite [Taxonomie](../../manual_user/basic_concepts/Taxonomy_Concept.de.md) im Benutzerhandbuch.
+Weitere Informationen finden Sie auf der Seite [Modul Taxonomie](Modules_Taxonomy.de.md). Wie die Bereiche ihre Taxonomie wählen, erklärt die Seite [Taxonomie: Bereiche](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Areas.de.md) im Benutzerhandbuch.
 
 [Zum Seitenanfang ^](#module_media_center)
 
@@ -72,7 +72,7 @@ Für "Mit Benutzer:in", "Mit Gruppe" und "Mit Kurs" wählen Sie jeweils "Alle" o
 [Dateien und Ordner >](Files_and_Folders.de.md)<br>
 [Lizenzen >](Licenses.de.md)<br>
 [Modul Taxonomie >](Modules_Taxonomy.de.md)<br>
-[Taxonomie >](../../manual_user/basic_concepts/Taxonomy_Concept.de.md)<br>
+[Taxonomie: Bereiche >](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Areas.de.md)<br>
 [Media Center: Konzept >](../../manual_user/basic_concepts/Media_Center_Concept/index.de.md)<br>
 [Persönliche Werkzeuge: Das Media Center >](../../manual_user/personal_menu/Media_Center.de.md)<br>
 [Kontoeinstellungen verwalten >](../usermanagement/Configure_User.de.md)

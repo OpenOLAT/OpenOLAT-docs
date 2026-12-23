@@ -5,7 +5,7 @@
 Name | Taxonomie
 ---------|----------
 Verfügbar seit | Release 12.2 (OO-3047)
-Steuert | Die Taxonomien, die Katalog, Fragenpool, Dokumentenpool, ePortfolio, Course Planner und Media Center verwenden, siehe [Taxonomie](../../manual_user/basic_concepts/Taxonomy_Concept.de.md)
+Steuert | Die Taxonomien, die Katalog, Fragenpool, Dokumentenpool, ePortfolio, Course Planner und Media Center verwenden, siehe [Taxonomie: Bereiche](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Areas.de.md)
 
 ## Wozu dient das Modul "Taxonomie"? {: #purpose}
 
@@ -25,7 +25,7 @@ Im Modul Taxonomie bauen Sie die Taxonomien auf, mit denen Katalog, Fragenpool, 
     * [Course Planner](Modules_Course_Planner.de.md#linked_taxonomies)
     * [Media Center](Modules_Media_Center.de.md#taxonomy)
 
-    Wie die Bereiche ihre Taxonomie wählen und worin sie sich unterscheiden, erklärt die Seite [Taxonomie](../../manual_user/basic_concepts/Taxonomy_Concept.de.md) im Benutzerhandbuch.
+    Wie die Bereiche ihre Taxonomie wählen und worin sie sich unterscheiden, erklärt die Seite [Taxonomie: Bereiche](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Areas.de.md) im Benutzerhandbuch.
 
 Auf der Übersichtsseite legen Sie mit "Neue Taxonomie erstellen" eine leere Taxonomie an. Mit "Taxonomie importieren" erstellen Sie eine Taxonomie aus einer Datei. So übernehmen Sie die Taxonomie einer anderen OpenOlat-Instanz oder kopieren eine bestehende, siehe [Taxonomie importieren](#import).
 
@@ -33,9 +33,9 @@ Sie können mehrere Taxonomien erstellen und für verschiedene Zwecke aktivieren
 
 ![Karten der Taxonomien mit Aktivierungsstatus pro Bereich, darunter die Buttons Neue Taxonomie erstellen und Taxonomie importieren: welcher Bereich welche Taxonomie verwendet und wo Sie eine anlegen](assets/modules_taxonomy_entry_v3_de.png){ class="shadow lightbox" title="Seite Taxonomie im Menü Module · 2026.12.23" }
 
-Eine Taxonomie bildet zum Beispiel eine Fächer-, Handlungsfeld- oder Kompetenzstruktur ab. Zusätzlich ordnen Sie Benutzer:innen Kompetenzen zu. Im Fragenpool und im Dokumentenpool bestimmen die Kompetenzen, auf welche Taxonomieebenen eine Person zugreift, siehe [Taxonomie: Kompetenzen](../../manual_user/basic_concepts/Taxonomy_Concept.de.md#competences).
+Eine Taxonomie bildet zum Beispiel eine Fächer-, Handlungsfeld- oder Kompetenzstruktur ab. Zusätzlich ordnen Sie Benutzer:innen Kompetenzen zu. Im Fragenpool und im Dokumentenpool bestimmen die Kompetenzen, auf welche Taxonomieebenen eine Person zugreift, siehe [Taxonomie: Kompetenzen](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Competences.de.md).
 
-Ein Beispiel ist die Taxonomie «Fächer» von der Seite [Taxonomie](../../manual_user/basic_concepts/Taxonomy_Concept.de.md#what_is_a_taxonomy), hier im Tab "Ebenen" mit eingeblendeter Spalte "Ebenentyp" (siehe [Ebenentypen](#level_types)):
+Ein Beispiel ist die Taxonomie «Fächer» von der Seite [Taxonomie](../../manual_user/basic_concepts/Taxonomy_Concept/index.de.md#what_is_a_taxonomy), hier im Tab "Ebenen" mit eingeblendeter Spalte "Ebenentyp" (siehe [Ebenentypen](#level_types)):
 
 ![Taxonomie Fächer im Tab Ebenen, Sprachen und MINT vom Ebenentyp HANDLUNGSFELD, die Fächer darunter vom Ebenentyp FACH: wie eine Fächerstruktur in OpenOlat aussieht](assets/modules_taxonomy_structure_example_v1_de.png){ class="shadow lightbox" title="Tab Ebenen der Taxonomie Fächer · 2026.12.07" }
 
@@ -75,7 +75,7 @@ Wenn aktiviert, lassen sich Taxonomieebenen dieses Typs im ePortfolio einem Eint
 
 #### Leistungsnachweise {: #level_type_achievements}
 
-Wenn aktiviert, gruppieren Taxonomieebenen dieses Typs die Leistungsnachweise in den persönlichen Werkzeugen nach Fachbereichen, siehe [Taxonomie: Fachbereiche in den Leistungsnachweisen](../../manual_user/basic_concepts/Taxonomy_Concept.de.md#evidence_of_achievements).
+Wenn aktiviert, gruppieren Taxonomieebenen dieses Typs die Leistungsnachweise in den persönlichen Werkzeugen nach Fachbereichen, siehe [Taxonomie: Fachbereiche in den Leistungsnachweisen](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Subjects.de.md#evidence_of_achievements).
 
 #### Beschreibung {: #level_type_description}
 
@@ -250,7 +250,7 @@ Verwaltet ein externes System Teile der Taxonomie, sperrt es einzelne Felder mit
 
 OpenOlat meldet, wie viele Ebenentypen und Taxonomieebenen der Import erstellt und aktualisiert hat. Erscheint die Meldung "Der Import ist fehlgeschlagen.", ist die Taxonomie auf dem Stand vor dem Import.
 
-Eine neue Taxonomie aktivieren Sie danach in jedem Bereich, der sie verwenden soll. Der Katalog verwendet die Taxonomien der Lernressourcen: Wählen Sie die neue Taxonomie in der System-Administration unter `Administration > Module > Lernressource` im Feld "Taxonomie" aus. Eine Taxonomieebene erscheint im Katalog, sobald ein Angebot sie als Fachbereich trägt, siehe [Launcher und Microsite im Katalog](../../manual_user/basic_concepts/Taxonomy_Concept.de.md#launcher). Die Einstellungen der anderen Bereiche nennt die Seite [Taxonomie](../../manual_user/basic_concepts/Taxonomy_Concept.de.md#areas).
+Eine neue Taxonomie aktivieren Sie danach in jedem Bereich, der sie verwenden soll. Der Katalog verwendet die Taxonomien der Lernressourcen: Wählen Sie die neue Taxonomie in der System-Administration unter `Administration > Module > Lernressource` im Feld "Taxonomie" aus. Eine Taxonomieebene erscheint im Katalog, sobald ein Angebot sie als Fachbereich trägt, siehe [Launcher und Microsite im Katalog](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Catalog.de.md#launcher). Die Einstellungen der anderen Bereiche nennt die Seite [Taxonomie: Bereiche](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Areas.de.md#area_settings).
 
 [Zum Seitenanfang ^](#module_taxonomy)
 
@@ -349,10 +349,14 @@ Bleibt das Feld "Themen/Fachbereiche" leer, obwohl die KI Titel, Beschreibung un
 [Modul Katalog >](Modules_Catalog_2.0.de.md)<br>
 [Modul Course Planner >](Modules_Course_Planner.de.md)<br>
 [Modul Media Center >](Modules_Media_Center.de.md)<br>
-[Taxonomie >](../../manual_user/basic_concepts/Taxonomy_Concept.de.md)<br>
+[Taxonomie: Bereiche >](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Areas.de.md)<br>
+[Taxonomie: Kompetenzen >](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Competences.de.md)<br>
+[Taxonomie >](../../manual_user/basic_concepts/Taxonomy_Concept/index.de.md)<br>
+[Taxonomie: Fachbereiche >](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Subjects.de.md)<br>
 [Allgemeines zum Portfolio >](../../manual_user/area_modules/Portfolio_General_Information.de.md)<br>
 [Fragenpool: Administration >](../../manual_user/area_modules/Question_Bank_Administration.de.md)<br>
 [REST-API >](REST_API.de.md)<br>
+[Taxonomie: Katalog >](../../manual_user/basic_concepts/Taxonomy_Concept/Taxonomy_Catalog.de.md)<br>
 [Katalog 2.0: Übersicht >](../../manual_user/area_modules/catalog2.0/index.de.md)<br>
 [Media Center: Informationen und Einstellungen zu Einzelmedien >](../../manual_user/basic_concepts/Media_Center_Items.de.md)<br>
 [Content Editor: Importieren >](../../manual_user/basic_concepts/Content_Editor/Editor_Import.de.md)<br>
