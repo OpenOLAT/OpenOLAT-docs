@@ -59,7 +59,7 @@ The essay question in the Quiz only appears once the AI feature "Essay Grading" 
 1. As a system administrator, open the system administration: `Administration > External tools > AI module`.
 2. Select the "AI features" tab.
 3. Check the "Essay Grading" feature: the "Enable feature" switch is set to "ON", and an AI provider and a language model are selected. You set up the provider beforehand in the [AI providers](../../manual_admin/administration/External_Tools_AI.md#ai_provider) tab.
-4. For [generated questions](#import), also check the "Essay Question Generator" feature: only with it does the import offer the "Add AI generated Quiz" switch. Multiple-choice questions are only created on import if the "MC Question Generator" feature is set up as well. The "AI questions" button in the question bank likewise only appears with the "MC Question Generator" feature.
+4. For [generated questions](#import), also check the "Essay Question Generator" feature: only with it does the import offer the "Add AI-generated quiz" switch. Multiple-choice questions are only created on import if the "MC Question Generator" feature is set up as well. The "AI questions" button in the question bank likewise only appears with the "MC Question Generator" feature.
 
 Two limits of the "Essay Grading" feature directly affect learners and authors:
 
@@ -213,7 +213,7 @@ Instead of writing the question by hand, you can have it generated from a source
 
 1. In the edit mode of the page, that is after "Edit page" as in step 1, click "Import", below the content next to "Add a new layout".
 2. Select a Markdown, text or Word file with the source text, or select "Paste text" and paste the source text into the "Markdown text" field. Plain text without formatting is enough. How long the source text may be is set by the system administration in the AI module in the field "Maximum input characters", 60000 characters by default.
-3. The "Add AI generated Quiz" switch is on when the dialog opens. Leave it on. The "Generate image metadata with AI" switch only appears with the AI feature "Image Description Generator" and only concerns the images in the imported file: OpenOlat generates a title, description, alternative text and tags for them.
+3. The "Add AI-generated quiz" switch is on when the dialog opens. Leave it on. The "Generate image metadata with AI" switch only appears with the AI feature "Image Description Generator" and only concerns the images in the imported file: OpenOlat generates a title, description, alternative text and tags for them.
 4. In the "Essay question with AI correction" field, set how many essay questions are created, at most five. The "MC question" field sets the number of multiple-choice questions. Both fields are set to 2 when the dialog opens. If only essay questions are to be created, set "MC question" to 0.
 5. Select the "Bloom levels" and the "Target difficulty", and enter "Learning objectives" if needed, one objective per line.<br><br>
 ![Switch Add AI generated Quiz enabled, MC question 0, Essay question with AI correction 1, two Bloom levels and one learning objective, so you see how to set up the generation](assets/ai_essay_import_dialog_v1_en.png){ class="shadow lightbox" title="Import dialog in the Content Editor · 2026.11.04" }
