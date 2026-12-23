@@ -52,7 +52,7 @@ If you remove a person from the group, they can book the group again via an offe
 
 Below the offers, the tab shows the area "LTI 1.3 access configuration". With it, you bring people from another learning management system, for example from Moodle, directly into the group: [Configure LTI access to a group](../LTI_Share_groups.md)
 
-As a coach, you see the area if you also have the role author and the LTI release is allowed for your group. It is allowed either for all groups of the instance or for this one group in the tab "Options". Administrators and group managers see the area if the LTI configuration of the system administration allows their role.
+As a coach, you see the area if you also have the role author and the LTI share is allowed for your group. It is allowed either for all groups of the instance or for this one group in the tab "Options". Administrators and group managers see the area if the LTI configuration of the system administration allows their role.
 
 [To the top of the page ^](#share)
 

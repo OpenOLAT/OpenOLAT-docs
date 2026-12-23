@@ -185,7 +185,7 @@ You can find more information about offers and the catalog here:<br>
 
 ## Section LTI 1.3 access configuration [:octicons-tag-16:{ title="from Release 18.2.3 (OO-7664)" }](https://track.frentix.com/issue/OO-7664) {: #section_LTI}
 
-If another LMS is to call up your OpenOlat course, you release it via LTI 1.3. For this, you set up a so-called deployment in this section. It defines the security measures and permissions for the external access.
+If another LMS is to call up your OpenOlat course, you share it via LTI 1.3. For this, you set up a so-called deployment in this section. It defines the security measures and permissions for the external access.
 
 You can find more information about sharing a course via LTI here:<br>
 [Configure LTI access to a course >](../LTI_Share_courses.md)

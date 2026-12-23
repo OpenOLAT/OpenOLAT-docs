@@ -23,12 +23,12 @@
 
 To display an OpenOlat course on another platform, in the following instructions this is Moodle, a connection is established according to the LTI 1.3 standard (Learning Tools Interoperability).<br>
 
-So that the users of the Moodle platform can access the OpenOlat course from their system, the two platforms must communicate with each other, and on the OpenOlat side the course (and only this course) must be released for this external access.
+So that the users of the Moodle platform can access the OpenOlat course from their system, the two platforms must communicate with each other, and on the OpenOlat side the course (and only this course) must be shared for this external access.
 
 
 ## Requirements {: #conditions}
 
-Administrator access must be ensured in both systems for the configuration. In OpenOlat, the system administrator role opens the system administration, where the external platform is entered. Who may release a course via LTI is defined by the system administration in the "Configuration" tab under `Administration > External tools > LTI`. Ideally, configure both systems at the same time, because certain dialogs in both systems have to be completed in direct succession.
+Administrator access must be ensured in both systems for the configuration. In OpenOlat, the system administrator role opens the system administration, where the external platform is entered. Who may share a course via LTI is defined by the system administration in the "Configuration" tab under `Administration > External tools > LTI`. Ideally, configure both systems at the same time, because certain dialogs in both systems have to be completed in direct succession.
 
 [To the top of the page ^](#LTI_integrate_course_into_moodle)
 
@@ -39,7 +39,7 @@ Administrator access must be ensured in both systems for the configuration. In O
 
 1. [Setup "External Tool" in Moodle](#setup_step1)
 2. [Setup "External platform" in OpenOlat](#setup_step2)
-3. [LTI release of the course in OpenOlat](#setup_step3)
+3. [LTI share of the course in OpenOlat](#setup_step3)
 4. [Embedding the external tool (=OpenOlat) in the Moodle course](#setup_step4)
 5. [Connection test](#setup_step5)
 
@@ -111,7 +111,7 @@ After completing the form, enter the public key on Moodle in the tool configurat
 ---
 
 
-## 3. LTI release of the course in OpenOlat {: #setup_step3}
+## 3. LTI share of the course in OpenOlat {: #setup_step3}
 
 You share an OpenOlat course (or an OpenOlat group) in the settings under the following path:<br>
 `Course > Administration > Settings > Tab "Share" > Section "LTI 1.3 access configuration"`
