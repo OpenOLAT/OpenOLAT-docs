@@ -45,7 +45,7 @@ In der Konfiguration legen Sie fest, wer SharePoint und OneDrive in OpenOlat nut
 
 Die Felder erscheinen schrittweise. Ist das Modul eingeschaltet, erscheinen "SharePoint", "OneDrive" und "Liste von ausgeschlossenen Labels". Ist zusätzlich "SharePoint" eingeschaltet, erscheinen "Hochladen", "SharePoint aktivieren für…", "Liste von erlaubten Sites und Drives" und "Liste von ausgeschlossenen Sites und drives". Alle Änderungen gelten erst, wenn Sie "Speichern" klicken.
 
-![Modul, SharePoint, Hochladen und OneDrive markiert, darunter Rollenauswahl und Listen der Sites und Drives: Hier schalten Sie das Modul sowie SharePoint und OneDrive einzeln ein](assets/sharepoint_config_v2_de.png){ class="shadow lightbox" title="Seite Microsoft SharePoint / OneDrive in der System-Administration · 2026.11.27" }
+![Modul, SharePoint, Hochladen und OneDrive markiert: Hier schalten Sie das Modul, SharePoint und OneDrive einzeln ein](assets/sharepoint_config_v3_de.png){ class="shadow lightbox" title="Seite Microsoft SharePoint / OneDrive in der System-Administration · 2026.12.23" }
 
 #### Modul "Microsoft SharePoint / OneDrive" {: #module_enabled}
 
@@ -70,12 +70,12 @@ Bestimmt, welche Rollen SharePoint nutzen: "Systemadministrator:in", "Administra
 #### Liste von erlaubten Sites und Drives {: #allowed_sites}
 
 Legt fest, welche Inhalte Personen unter "SharePoint" sehen. Eine Site (bei Microsoft "SharePoint-Website") enthält eine oder mehrere Dokumentbibliotheken. Ein Drive ist eine solche Dokumentbibliothek. Steht eine Site ohne Drive in der Liste, erscheinen alle ihre Dokumentbibliotheken. Stehen einzelne Drives einer Site in der Liste, erscheinen nur diese. Inhalte erscheinen unter "SharePoint" erst, wenn die Liste mindestens einen Eintrag hat.<br>
-Die Liste ist eine Tabelle mit einer Zeile je Site oder Drive. Die Überschriften der Spalten stehen auch in der deutschen Oberfläche englisch. Zwei Spalten tragen dieselbe Überschrift "Site Name": Die erste zeigt den Anzeigenamen der Site, die zweite ihren technischen Namen bei Microsoft. "Drive Name" zeigt den Namen der Dokumentbibliothek. Ist diese Zelle leer, steht die ganze Site mit allen ihren Dokumentbibliotheken in der Liste. Die Spalten "Site ID" und "Drive ID" sind standardmässig ausgeblendet.<br>
+Die Liste ist eine Tabelle mit einer Zeile je Site oder Drive. Zwei Spalten tragen dieselbe Überschrift "Site Name": Die erste zeigt den Anzeigenamen der Site, die zweite ihren technischen Namen bei Microsoft. "Drive Name" zeigt den Namen der Dokumentbibliothek. Ist diese Zelle leer, steht die ganze Site mit allen ihren Dokumentbibliotheken in der Liste. Die Spalten "Site ID" und "Drive ID" sind standardmässig ausgeblendet.<br>
 Neue Einträge fügen Sie mit dem Button "Sites oder Drives hinzufügen" hinzu. Mit "Entfernen" in der Zeile und einer Bestätigung nehmen Sie eine Site oder einen Drive wieder aus der Liste.
 
 #### Sites oder Drives hinzufügen {: #add_sites_or_drives}
 
-Der Button "Sites oder Drives hinzufügen" ("Add sites or drives") öffnet den Dialog "Suche Sites und Drives". Geben Sie einen Suchbegriff ein, etwa den Namen der Site. Die gefundenen Sites erscheinen als Baum, unter jeder Site ihre Dokumentbibliotheken. Markieren Sie die gewünschten Sites oder Dokumentbibliotheken und klicken Sie im Dialog auf "Sites oder Drives hinzufügen". Einträge kommen nur über diesen Dialog in die Liste.<br>
+Der Button "Sites oder Drives hinzufügen" öffnet den Dialog "Suche Sites und Drives". Geben Sie einen Suchbegriff ein, etwa den Namen der Site. Die gefundenen Sites erscheinen als Baum, unter jeder Site ihre Dokumentbibliotheken. Markieren Sie die gewünschten Sites oder Dokumentbibliotheken und klicken Sie im Dialog auf "Sites oder Drives hinzufügen". Einträge kommen nur über diesen Dialog in die Liste.<br>
 Eine markierte Site bringt alle ihre Dokumentbibliotheken mit, eine markierte Dokumentbibliothek nur sich selbst. Stehen von einer Site sowohl die Site als auch einzelne Drives in der Liste, erscheinen nur diese Drives.<br>
 Die Suche läuft mit dem Microsoft-Konto, mit dem Sie angemeldet sind. Melden Sie sich deshalb vorher über "Microsoft Azure AD" an: Sind Sie mit Benutzername und Passwort angemeldet, melden Sie sich ab und auf der Login-Seite über "Microsoft Azure AD" wieder an. Sonst zeigt OpenOlat statt des Dialogs die Warnung "Sie müssen sich mit Microsoft Azure einloggen, um durch die SharePoint Sites und Drives zu suchen." Scheitert die Suche bei Microsoft, meldet OpenOlat "SharePoint kann nicht die Suchanfrage bearbeiten."
 

@@ -45,7 +45,7 @@ In the configuration, you define who uses SharePoint and OneDrive in OpenOlat an
 
 The fields appear step by step. If the module is switched on, "SharePoint", "OneDrive" and "List of excluded labels" appear. If "SharePoint" is switched on as well, "Upload", "Enable SharePoint for…", "List of allowed sites and drives" and "List of excluded sites and drives" appear. All changes take effect only when you click "Save".
 
-![Module, SharePoint, Upload and OneDrive highlighted, below them the role selection and the lists of sites and drives: here you switch on the module and SharePoint and OneDrive individually](assets/sharepoint_config_v1_en.png){ class="shadow lightbox" title="Microsoft SharePoint / OneDrive page in the system administration · 2026.11.27" }
+![Module, SharePoint, Upload and OneDrive highlighted: here you switch on the module, SharePoint and OneDrive individually](assets/sharepoint_config_v2_en.png){ class="shadow lightbox" title="Microsoft SharePoint / OneDrive page in the system administration · 2026.12.23" }
 
 #### Module "Microsoft SharePoint / OneDrive" {: #module_enabled}
 
