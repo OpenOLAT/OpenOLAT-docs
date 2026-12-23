@@ -4,7 +4,7 @@ Here you see which work you still have to assess, grade or release. You open the
 
 ![The button Assessment orders in the group Oversight on the Coaching entry page leads to the open reviews, levels/gradings and grading assignments](assets/coaching_assessment_orders1_v2_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.12.09" }
 
-The video [Coaching: navigation and the way to your assessments](../../manual_how-to/video_guides/video_guides.md#coaching_navigation) (German) shows the way there.
+The video [Coaching: navigation and the way to your assessments](../../manual_how-to/video_guides/video_guides.md#coaching_navigation) shows the way there.
 
 As a course owner you see the assessments of all participants of the course, as a coach those of the people you coach.
 

@@ -15,7 +15,7 @@ You see all participants assigned to you at a glance and open their assessments 
 
 This page describes the navigation of the entry page. When you see Coaching and who sees which buttons is described in [Coaching - Who sees what?](Who_Sees_What.md); the widgets below the navigation are described in [Coaching - Widgets](Widgets.md).
 
-The video [Coaching: navigation and the way to your assessments](../../../manual_how-to/video_guides/video_guides.md#coaching_navigation) (German) shows the way through the navigation to your assessments.
+The video [Coaching: navigation and the way to your assessments](../../../manual_how-to/video_guides/video_guides.md#coaching_navigation) shows the way through the navigation to your assessments.
 
 ![Coaching entry page, expanded: People and courses leads to the people you coach, Oversight to the tools, each button with a sentence on its content; below them the widgets Courses and Events](../assets/coaching_tools_v4_en.png){ class="shadow lightbox" title="Coaching entry page · 2026.12.09" }
 
