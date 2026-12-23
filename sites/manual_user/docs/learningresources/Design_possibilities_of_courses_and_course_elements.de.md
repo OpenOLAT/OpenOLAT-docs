@@ -57,21 +57,27 @@ Für das Hintergrundbild, den Stil und die Farbkategorie kann zwischen "Kurs Sta
 
 ### Automatische Übersicht 
 
-Auf dem obersten Kursknoten und allen Struktur-Kursbausteinen können im Tab "Übersicht" weitere Einstellungen zur Darstellung vorgenommen werden. Ein Vorteil ist die Verwendung der automatischen Übersicht, besonders als Orientierungshilfe für den User. Hier können nun alle oder gezielt nur bestimmte Kursbausteine für die automatische Übersicht ausgewählt werden.
+Mit der automatischen Übersicht sehen Teilnehmende auf einen Blick, welche Kursbausteine sie erwarten. Sie richten sie am Kurshauptknoten und an jedem Kursbaustein "Struktur" ein:<br>
+`Kurs > Administration > Kurseditor > Kursbaustein wählen > Tab "Übersicht"`
+
+Wählen Sie bei "Als" die Option "Automatische Übersicht". Unter "Übersicht" legen Sie fest, ob alle oder nur ausgewählte Kursbausteine erscheinen, unter "Layout", ob sie in einer oder in zwei Spalten stehen.
 
 ![Automatische Übersicht mit zwei ausgewählten Kursbausteinen, bei "Layout" ist "Zweispaltig" gewählt](assets/design_possibilities_of_courses_and_course_elements_overview_tab_v1_de.png){ class="shadow lightbox" title="Tab Übersicht am Kurshauptknoten im Kurseditor · 2026.12.22" }
 
-![Zwei Kursbausteine als Kacheln inklusive Fortschrittsstatus "Erledigt"](assets/image2021-8-19_15-10-11.png){ class="shadow lightbox" title="Automatische Übersicht im Kurs" }
+Im Kurs stehen die gewählten Kursbausteine unter "Inhaltsübersicht", im Lernpfadkurs mit dem Status, zum Beispiel "Erledigt".
+
+![Zwei Kursbausteine stehen als Kacheln nebeneinander, je mit Bild, Status Erledigt und Beschreibung](assets/design_possibilities_of_courses_and_course_elements_overview_course_v1_de.png){ class="shadow lightbox" title="Automatische Übersicht im Kurs, Ansicht als Teilnehmer:in · 2026.12.23" }
 
 !!! tip "Tipp"
 
-    Probieren Sie die unterschiedlichen Darstellungen aus und prüfen Sie welche Anzeige für Ihre Zwecke am besten passt. Überladen Sie die Anzeige nicht. Zu viele Texte, Bilder und Infos führen nämlich rasch zu einer unübersichtlichen Darstellung.
+    Probieren Sie die Darstellungen unter "Als" aus und prüfen Sie, welche für Ihre Zwecke am besten passt. Alle vier beschreibt [Kursbaustein "Struktur": Tab Übersicht](Course_Element_Structure.de.md#overview). Halten Sie Texte und Bilder knapp, damit die Übersicht lesbar bleibt.
 
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
 [Customizing: Darstellung >](../../manual_admin/administration/Customizing_Layout.de.md)<br>
-[Ablageordner >](Storage_folder.de.md)
+[Ablageordner >](Storage_folder.de.md)<br>
+[Kursbaustein "Struktur" >](Course_Element_Structure.de.md)
 
 **Weiterführend**<br>
 [Kursbausteine im Überblick >](Course_Elements/index.de.md)<br>

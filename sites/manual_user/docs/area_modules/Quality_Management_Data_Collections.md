@@ -50,13 +50,13 @@ You then set up the data collection in five tabs. If an invitation is set up in 
 
 ### Tab "Configuration" {: #tab_config}
 
-Here you define which form the participants complete in which period. They can submit it until the time in the field "To".
+Here you define which form the participants complete in which period. They can submit it until the time in the field "To". Under "Topic type" you select what the respondents assess, for example a course.
 
-If you want to run the survey with a different form, click "Replace" next to the field "Form". You select the form in the dialog "Select form" and apply it in the tab with "Save". You see the button "Replace" as long as the data collection has the status "Preparation". If it already has the status "Prepared", first set it back to "Preparation" via the status button. What the statuses mean is described under [Execute data collection](#execute_data_collection).
+![Fields for title, period, form, organisations, topic type and course, the status is set to Preparation](assets/quality_management_data_collection_config_v2_en.png){ class="shadow lightbox" title="Tab Configuration of a data collection · 2026.12.23" }
 
-![Title, period From and To, linked form, organisations, topic type and course, above it the five tabs and the status Preparation](assets/quality_management_data_collection_config_v1_en.png){ class="shadow lightbox" title="Tab Configuration of a data collection · 2026.11.09" }
+You exchange the form as long as the data collection has the status "Preparation": click "Replace" next to the field "Form", select another form in the dialog "Select form" and click "Save" in the tab. If the status is already "Prepared", first set it back to "Preparation" via the status button. What the statuses mean is described under [Execute data collection](#execute_data_collection).
 
-At the end of the submission period, the report is available to all persons listed in the tab "Report access".
+At the end of the submission period, the report is available to everyone who has online access in the tab "Report access".
 
 
 ### Tab "Participants" {: #tab_participants}
@@ -159,16 +159,14 @@ OpenOlat finishes a data collection automatically as soon as its time window has
 
 ![The status Done at the top left shows that the data collection is finished, title and period are locked](assets/quality_management_closed_v2_en.png){ class="shadow lightbox" title="Configuration of a finished data collection · 2026.12.22" }
 
-A data collection keeps the status "Done" permanently.
-
 You edit a finished data collection only in the tabs
 
 * Action to-dos and
 * Report access
 
-You can also finish a running data collection manually, without waiting for the end of the time window. To do this, open the menu of the status button "In progress" and select "Done".
+You can also finish a running data collection manually. To do this, open the menu of the status button "In progress" and select "Done". Confirm the dialog "Finish data collection now" with "Finish". Finishing is final, and the field "To" then shows the time at which you finished the data collection.
 
-![Status button In progress with arrow to change the status highlighted](assets/quality_management_data_collection_close_manually_v1_de.png){ class="shadow lightbox" title="Configuration of a running data collection" }
+![The open menu of the status button In progress contains the entry Done](assets/quality_management_data_collection_close_manually_v1_en.png){ class="shadow lightbox" title="Configuration of a running data collection · 2026.12.23" }
 
 
 [To the top of the page ^](#Quality_Management_Data_Collections)

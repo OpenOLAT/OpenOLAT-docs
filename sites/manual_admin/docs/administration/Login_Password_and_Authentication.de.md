@@ -77,7 +77,7 @@ Die Tabelle führt jede Rolle in einer Zeile und die drei Sicherheitsstufen als 
 
 ## Tab "Passwort-Syntax" {: #tab-password-syntax}
 
-Hier legen Sie als Systemadministrator:in fest, welche Kriterien ein Passwort erfüllen muss. Als Minimum muss eine Mindest- und eine Maximallänge definiert werden. Die Regeln gelten, sobald Sie auf "Speichern" klicken.
+Hier legen Sie als Systemadministrator:in fest, welche Kriterien ein Passwort erfüllen muss. Die Regeln gelten, sobald Sie auf "Speichern" klicken.
 
 ![Minimallänge 4 und Maximallänge 128, mindestens 1 Buchstabe und 1 Ziffer oder Sonderzeichen, keine nicht erlaubten Werte](assets/login_password_and_authentication_syntax_v4_de.png){ class="shadow lightbox" title="Tab Passwort-Syntax in der System-Administration · 2026.10.31" }
 
@@ -91,11 +91,11 @@ Pflichtfeld. Die grösste Anzahl Zeichen, die ein Passwort haben darf.
 
 #### Buchstaben {: #letters}
 
-Legt fest, wie viele Buchstaben ein Passwort enthalten muss: "Erlaubt", "Mindestens 1", "Mindestens 2", "Mindestens 3" oder "Nicht erlaubt". Mit "Gross- und Kleinbuchstaben separat definieren" erscheinen die Felder "Grossbuchstaben" und "Kleinbuchstaben" mit denselben Werten.
+Legt fest, wie viele Buchstaben ein Passwort enthalten muss: "Erlaubt", "Mindestens 1", "Mindestens 2", "Mindestens 3" oder "Nicht erlaubt". Wählen Sie in derselben Liste "Gross- und Kleinbuchstaben separat definieren", erscheinen die Felder "Grossbuchstaben" und "Kleinbuchstaben" mit denselben Werten.
 
 #### Ziffern und Sonderzeichen {: #digits_and_special_signs}
 
-Legt fest, wie viele Ziffern oder Sonderzeichen ein Passwort enthalten muss, mit denselben Werten wie bei "Buchstaben". Mit "Ziffern und Sonderzeichen separat definieren" erscheinen die Felder "Ziffern" und "Sonderzeichen".
+Legt fest, wie viele Ziffern oder Sonderzeichen ein Passwort enthalten muss, mit denselben Werten wie bei "Buchstaben". Wählen Sie in derselben Liste "Ziffern und Sonderzeichen separat definieren", erscheinen die Felder "Ziffern" und "Sonderzeichen".
 
 #### Nicht erlaubte Werte {: #forbidden_values}
 

@@ -52,21 +52,27 @@ For the background image, the style, and the color category, you can choose betw
 
 ### Automatic overview
 
-On the top course node and all structure course elements, further display settings can be made in the "Overview" tab. One advantage is the use of the automatic overview, especially as an orientation aid for the user. Here you can now select either all or specifically only certain course elements for the automatic overview.
+With the automatic overview, participants see at a glance which course elements await them. You set it up on the course root node and on every course element "Structure":<br>
+`Course > Administration > Course editor > Select course element > Tab "Overview"`
+
+At "As", select the option "Automatic overview". Under "Overview" you define whether all or only selected course elements appear, under "Layout" whether they are arranged in one or in two columns.
 
 ![Automatic overview with two selected course elements, "Two-column" is chosen at "Layout"](assets/design_possibilities_of_courses_and_course_elements_overview_tab_v1_en.png){ class="shadow lightbox" title="Overview tab on the course root node in the course editor · 2026.12.22" }
 
-![Two course elements as tiles including "Done" progress status](assets/image2021-8-19_15-10-11.png){ class="shadow lightbox" title="Automatic overview in the course" }
+In the course, the selected course elements appear under "Table of contents", in a learning path course with their status, for example "Finished".
+
+![Two course elements stand side by side as tiles, each with image, status Finished and description](assets/design_possibilities_of_courses_and_course_elements_overview_course_v1_en.png){ class="shadow lightbox" title="Automatic overview in the course, participant view · 2026.12.23" }
 
 !!! tip "Tip"
 
-    Try out the different displays and check which one suits your purposes best. Do not overload the display. Too many texts, images, and information items quickly lead to a confusing presentation.
+    Try out the presentations at "As" and check which one suits your purposes best. All four are described under [Course element "Structure": Tab Overview](Course_Element_Structure.md#overview). Keep texts and images concise so that the overview stays readable.
 
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
 [Customizing: Layout >](../../manual_admin/administration/Customizing_Layout.md)<br>
-[Storage folder >](Storage_folder.md)
+[Storage folder >](Storage_folder.md)<br>
+[Course element "Structure" >](Course_Element_Structure.md)
 
 **Further reading**<br>
 [Course elements at a glance >](Course_Elements/index.md)<br>

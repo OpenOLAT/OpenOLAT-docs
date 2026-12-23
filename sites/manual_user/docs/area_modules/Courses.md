@@ -78,21 +78,19 @@ Once you have found the course, you can also mark it as a favorite. To do this, 
 
 ## Educational products
 
-The "Educational products" area appears when three conditions are met:
+In the "Educational products" area, you find offers with several courses, for example a training program. It appears as soon as you are entered in an implementation, i.e. in a concrete offer of an educational product with its own members. If the offer comprises exactly one course (type "Single course"), you find that course under "My courses".
 
-* System administrators have activated the [Course Planner](../area_modules/Course_Planner/index.md) in the system administration: `Administration > Modules > Course Planner`.
-* In this module, the setting [Product in "My courses"](../../manual_admin/administration/Modules_Course_Planner.md#product_in_my_courses) is switched on.
-* You are entered in at least one implementation.
+If the area is missing although you are entered, ask the system administrators: they switch on the [Course Planner](../area_modules/Course_Planner/index.md) and the setting [Products in "Courses"](../../manual_admin/administration/Modules_Course_Planner.md#product_in_my_courses) for this.
 
-The list shows your implementations, not individual courses. A click on the title of an implementation opens its structure, and only there do you see the courses and learning resources that belong to it. If you are entered in several implementations, they all stand in this list. The column "Product" names the educational product each implementation belongs to, the column "Progress" your learning progress in it. [:octicons-tag-16:{ title="from Release 21.0 (OO-9374)" }](https://track.frentix.com/issue/OO-9374){:target="_blank"}
+The list shows your implementations. A click on the title opens the structure of the implementation with the courses and learning resources that belong to it. The column "Product" names the educational product each implementation belongs to, the column "Progress" your learning progress in it. [:octicons-tag-16:{ title="from Release 21.0 (OO-9374)" }](https://track.frentix.com/issue/OO-9374){:target="_blank"}
 
-![The implementation Staffel 6 - 2026 marked as a favorite stands as its own area before Educational products](assets/courses_educational_products_v1_en.png){ class="shadow lightbox" title="Educational products area in the Courses menu" }
+You mark an implementation that you need often as a favorite with the flag symbol in the first column. It then additionally appears as its own area before "Educational products". The area carries the title of the implementation, below it its period, provided a begin or end date is entered. A click on it opens its structure directly. [:octicons-tag-16:{ title="from Release 20.0.2 (OO-8519)" }](https://track.frentix.com/issue/OO-8519)
 
-If you have marked an implementation as a favorite, it additionally appears as its own area before "Educational products". The area carries the title of the implementation, below it its period, provided a begin or end date is entered. A click on it opens its structure directly. [:octicons-tag-16:{ title="from Release 20.0.2 (OO-8519)" }](https://track.frentix.com/issue/OO-8519)
+![Two implementations stand as their own areas before Educational products, below them the list with product, begin and end](assets/courses_educational_products_v2_en.png){ class="shadow lightbox" title="Educational products area in the Courses menu · 2026.12.23" }
 
-The filter tabs "Favorites", "All", "Relevant" and "Finished" narrow down the list, the search field above it searches the title and the reference. What the individual tabs show and which columns are available is described in the section [Filtering the list](../area_modules/Coaching_Educational_Products.md#filter). It applies to all areas that list educational products.
+The filter tabs "Favorites", "All", "Relevant" and "Finished" narrow down the list, the search field above it searches the title and the reference of the implementation and of the product. What the individual tabs show and which columns are available is described in the section [Filtering the list](../area_modules/Coaching_Educational_Products.md#filter). It applies to all areas that list educational products.
 
-There is no filter tab "Preparation" here. Learning resources that are not yet published you find in the area "In preparation" instead.
+You find learning resources that are not yet published in the area "In preparation".
 
 ## In preparation [:octicons-tag-16:{ title="from Release 20.0 (OO-8506)" }](https://track.frentix.com/issue/OO-8506)
 

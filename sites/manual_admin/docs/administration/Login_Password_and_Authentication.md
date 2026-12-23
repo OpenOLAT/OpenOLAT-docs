@@ -77,9 +77,9 @@ The table lists each role in a row and the three security levels as columns. The
 
 ## Tab "Password syntax" {: #tab-password-syntax}
 
-As a system administrator, you define here which criteria a password must fulfill. A minimum and maximum length must be defined. The rules apply as soon as you click "Save".
+As a system administrator, you define here which criteria a password must fulfill. The rules apply as soon as you click "Save".
 
-![Minimum length 4 and maximum length 128, at least 1 letter and 1 digit or special sign, no forbidden values](assets/login_password_and_authentication_syntax_v4_en.png){ class="shadow lightbox" title="Password syntax tab in the system administration · 2026.10.31" }
+![Minimum length 4 and maximum length 128, at least 1 letter and 1 digit or special sign, no forbidden values](assets/login_password_and_authentication_syntax_v5_en.png){ class="shadow lightbox" title="Password syntax tab in the system administration · 2026.12.23" }
 
 #### Minimum length {: #minimum_length}
 
@@ -91,11 +91,11 @@ Required field. The largest number of characters a password may have.
 
 #### Letters {: #letters}
 
-Defines how many letters a password must contain: "Permitted", "At least 1", "At least 2", "At least 3" or "Forbidden". With "Separate definition of uppercase and lowercase letters", the fields "Uppercase letters" and "Lowercase letters" appear with the same values.
+Defines how many letters a password must contain: "Permitted", "At least 1", "At least 2", "At least 3" or "Forbidden". If you select "Separate definition of uppercase and lowercase letters" in the same list, the fields "Uppercase letters" and "Lowercase letters" appear with the same values.
 
 #### Digits and special signs {: #digits_and_special_signs}
 
-Defines how many digits or special signs a password must contain, with the same values as for "Letters". With "Separate definition of digits and special signs", the fields "Digits" and "Special signs" appear.
+Defines how many digits or special signs a password must contain, with the same values as for "Letters". If you select "Separate definition of digits and special signs" in the same list, the fields "Digits" and "Special signs" appear.
 
 #### Forbidden values {: #forbidden_values}
 

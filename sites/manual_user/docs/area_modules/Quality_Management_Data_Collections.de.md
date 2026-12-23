@@ -50,13 +50,13 @@ Die Datenerhebung richten Sie anschliessend in fünf Tabs ein. Ist im Tab "Erinn
 
 ### Tab "Konfiguration" {: #tab_config}
 
-Hier legen Sie fest, welches Formular die Teilnehmenden in welchem Zeitraum ausfüllen. Abgeben können sie es bis zum Zeitpunkt im Feld "Bis".
+Hier legen Sie fest, welches Formular die Teilnehmenden in welchem Zeitraum ausfüllen. Abgeben können sie es bis zum Zeitpunkt im Feld "Bis". Unter "Gegenstandsart" wählen Sie, was die Befragten beurteilen, zum Beispiel einen Kurs.
 
-Möchten Sie die Befragung mit einem anderen Formular durchführen, klicken Sie beim Feld "Formular" auf "Ersetzen". Sie wählen das Formular im Dialog "Formular auswählen" und übernehmen es im Tab mit "Speichern". Den Button "Ersetzen" sehen Sie, solange die Datenerhebung den Status "Vorbereitung" hat. Hat sie schon den Status "Vorbereitet", setzen Sie sie zuerst über den Status-Button zurück auf "Vorbereitung". Was die Status bedeuten, steht unter [Datenerhebung ausführen](#execute_data_collection).
+![Felder für Titel, Zeitraum, Formular, Organisationen, Gegenstandsart und Kurs, der Status steht auf Vorbereitung](assets/quality_management_data_collection_config_v3_de.png){ class="shadow lightbox" title="Tab Konfiguration einer Datenerhebung · 2026.12.23" }
 
-![Titel, Zeitraum Von und Bis, verknüpftes Formular, Organisationen, Gegenstandsart und Kurs, darüber die fünf Tabs und der Status Vorbereitung](assets/quality_management_data_collection_config_v2_de.png){ class="shadow lightbox" title="Tab Konfiguration einer Datenerhebung · 2026.11.10" }
+Das Formular tauschen Sie aus, solange die Datenerhebung den Status "Vorbereitung" hat: Klicken Sie beim Feld "Formular" auf "Ersetzen", wählen Sie im Dialog "Formular auswählen" ein anderes Formular und klicken Sie im Tab auf "Speichern". Steht der Status schon auf "Vorbereitet", setzen Sie ihn zuerst über den Status-Button zurück auf "Vorbereitung". Was die Status bedeuten, steht unter [Datenerhebung ausführen](#execute_data_collection).
 
-Nach Ende der Abgabefrist steht der Report allen Personen zur Verfügung, die im Tab "Berechtigungen Report" aufgelistet sind.
+Nach Ende der Abgabefrist steht der Report allen zur Verfügung, die im Tab "Berechtigungen Report" den Online-Zugriff haben.
 
 
 ### Tab "Teilnehmer:innen" {: #tab_participants}
@@ -159,16 +159,14 @@ OpenOlat schliesst eine Datenerhebung automatisch ab, sobald ihr Zeitfenster abg
 
 ![Am Status Abgeschlossen links oben erkennen Sie, dass die Datenerhebung beendet ist, Titel und Zeitraum sind gesperrt](assets/quality_management_closed_v2_de.png){ class="shadow lightbox" title="Konfiguration einer abgeschlossenen Datenerhebung · 2026.12.22" }
 
-Den Status "Abgeschlossen" behält eine Datenerhebung dauerhaft.
-
 Eine abgeschlossene Datenerhebung bearbeiten Sie nur noch in den Tabs
 
 * Massnahmen To-dos und
 * Berechtigungen Report
 
-Eine laufende Datenerhebung schliessen Sie auch von Hand ab, ohne das Ende des Zeitfensters abzuwarten. Öffnen Sie dazu das Menü des Status-Buttons "Durchführung" und wählen Sie "Abgeschlossen".
+Eine laufende Datenerhebung schliessen Sie auch von Hand ab. Öffnen Sie dazu das Menü des Status-Buttons "Durchführung" und wählen Sie "Abgeschlossen". Bestätigen Sie den Dialog "Datenerhebung jetzt beenden" mit "Beenden". Der Abschluss ist endgültig, und das Feld "Bis" zeigt danach den Zeitpunkt, zu dem Sie die Datenerhebung beendet haben.
 
-![Status-Button Durchführung mit Pfeil zum Wechsel des Status markiert](assets/quality_management_data_collection_close_manually_v1_de.png){ class="shadow lightbox" title="Konfiguration einer laufenden Datenerhebung" }
+![Das geöffnete Menü des Status-Buttons Durchführung enthält den Eintrag Abgeschlossen](assets/quality_management_data_collection_close_manually_v2_de.png){ class="shadow lightbox" title="Konfiguration einer laufenden Datenerhebung · 2026.12.23" }
 
 
 [Zum Seitenanfang ^](#Quality_Management_Data_Collections)

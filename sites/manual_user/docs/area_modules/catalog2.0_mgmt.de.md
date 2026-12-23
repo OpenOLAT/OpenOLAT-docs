@@ -8,7 +8,7 @@ Mit der Katalog-Verwaltung pflegen Sie die Taxonomien, nach denen der Katalog 2.
 
 ## Wo wird die Katalog-Verwaltung aufgerufen? [:octicons-tag-16:{ title="ab Release 17.1 (OO-6201)" }](https://track.frentix.com/issue/OO-6201) {: #access}
 
-Sie öffnen die Katalog-Verwaltung über einen Link im Katalog. Berechtigte finden rechts oben unter dem Header des Katalogs zusätzlich diese Links:
+Sie öffnen die Katalog-Verwaltung direkt im Katalog. Je nach [Rolle](#access_links) finden Sie rechts oben unter dem Header einen oder beide Links:
 
 - **Katalog-Verwaltung**
 - **Zur Administration**
@@ -104,15 +104,15 @@ Der Tab "Metadaten" enthält die Angaben zur Taxonomie selbst, nicht zu ihren Eb
 ![ID und Externe ID fest, Pflichtfelder Kennzeichen und Titel, dazu der Beschreibungseditor](assets/catalog20_mgmt_tab_metadata_v1_de.png){ class="shadow lightbox" title="Tab Metadaten einer Taxonomie" }
 
 
-**ID:** Die ID wird automatisch erstellt und ermöglicht die eindeutige Identifikation des Objekts.
+**ID:** OpenOlat vergibt die ID automatisch. Sie bezeichnet die Taxonomie eindeutig.
 
-**Externe ID:** Falls ein externes Verwaltungssystem die Taxonomie angelegt hat, wird zusätzlich zur automatisch erstellten ID die externe ID erstellt.
+**Externe ID:** Hat ein externes Verwaltungssystem die Taxonomie angelegt, steht hier deren ID aus diesem System.
 
-**Kennzeichen:** (Pflichtfeld) Wählen Sie ein eindeutiges und logisches Kennzeichen als Kennung für die Taxonomie. Dieses Kennzeichen erscheint in der Kopfzeile über dem Titel und ist für viele Zwecke praktikabler als der ausführliche Titel (der dafür verständlicher, umgangssprachlicher sein kann).
+**Kennzeichen:** (Pflichtfeld) Wählen Sie eine kurze, eindeutige Kennung für die Taxonomie. Sie erscheint in der Kopfzeile über dem Titel.
 
-**Titel:** (Pflichtfeld) Der Titel wird an unterschiedlichen Stellen verwendet (Katalog 2.0, Dokumentenpool, e-Portfolio, Fragenpool). Er sollte die Taxonomie kurz und zutreffend beschreiben.
+**Titel:** (Pflichtfeld) Der Titel wird an unterschiedlichen Stellen verwendet (Katalog 2.0, Dokumentenpool, ePortfolio, Fragenpool). Er sollte die Taxonomie kurz und zutreffend beschreiben.
 
-**Beschreibung:** Die Eingabe einer etwas ausführlicheren Beschreibung der Taxonomie ist optional.
+**Beschreibung:** Hier beschreiben Sie die Taxonomie bei Bedarf ausführlicher.
 
 [Zum Seitenanfang ^](#catalog_mgmt)
 
@@ -121,29 +121,29 @@ Der Tab "Metadaten" enthält die Angaben zur Taxonomie selbst, nicht zu ihren Eb
 
 ### Tab Ebenentypen {: #tab_leveltype}
 
-Mit dem Button "Neuer Ebenentyp erstellen" legen Sie einen weiteren Ebenentyp an. Im Bearbeitungsdialog stehen die folgenden Felder zur Verfügung.
+Mit Ebenentypen unterscheiden Sie Arten von Taxonomieebenen, zum Beispiel "Fach" und "Thema". Mit dem Button "Neuer Ebenentyp erstellen" legen Sie einen weiteren an. Seine Felder sind unten kurz beschrieben, ausführlich unter [Modul Taxonomie: Ebenentypen](../../manual_admin/administration/Modules_Taxonomy.de.md#level_types).
 
 
-![Liste der Ebenentypen mit Kompetenz- und Leistungsnachweis-Freigabe und der Button Neuer Ebenentyp erstellen](assets/catalog20_mgmt_tab_leveltype_v1_de.png){ class="shadow lightbox" title="Tab Ebenentypen einer Taxonomie" }
+![Liste der Ebenentypen mit Kompetenz- und Leistungsnachweis-Freigabe und der Button Neuer Ebenentyp erstellen](assets/catalog20_mgmt_tab_leveltype_v2_de.png){ class="shadow lightbox" title="Tab Ebenentypen einer Taxonomie · 2026.12.23" }
 
-![Kennzeichen und Titel als Pflichtfelder, dazu CSS-Klasse, Sichtbar, Kompetenzen, Leistungsnachweise und Untertypen](assets/catalog20_mgmt_tab_leveltype_edit_v1_de.png){ class="shadow lightbox" title="Dialog Bearbeiten eines Ebenentyps" }
+![Kennzeichen und Titel als Pflichtfelder, dazu CSS-Klasse, Sichtbar, Kompetenzen, Leistungsnachweise und Untertypen](assets/catalog20_mgmt_tab_leveltype_edit_v2_de.png){ class="shadow lightbox" title="Dialog Bearbeiten eines Ebenentyps · 2026.12.23" }
 
 
-**Kennzeichen:** Zusätzlich zum Titel muss ein Kennzeichen angegeben werden.
+**Kennzeichen:** (Pflichtfeld) Geben Sie eine kurze Kennung für den Ebenentyp ein.
 
-**Titel:** Formulieren Sie einen zutreffenden Titel zur Beschreibung des Ebenentyps.
+**Titel:** (Pflichtfeld) Benennen Sie den Ebenentyp, zum Beispiel "Fach" oder "Thema".
 
-**CSS-Klasse:** Sofern eine entsprechende CSS-Klasse im Theme hinterlegt ist, kann sie hier ausgewählt werden.
+**CSS-Klasse:** Sofern eine entsprechende CSS-Klasse im Theme hinterlegt ist, tragen Sie hier ihren Namen ein.
 
-**Sichtbar:** Hier wird definiert, ob alle Taxonomieebenen dieses Typs sichtbar sein sollen.
+**Sichtbar:** Hier legen Sie fest, ob die Taxonomieebenen dieses Typs im Dokumentenpool erscheinen.
 
-**Kompetenzen:** Benutzer:innen können in der Benutzerverwaltung Kompetenzen zugeteilt werden. Mit Wahl dieser Option werden Taxonomieebenen mit diesem Ebenentyp für die Nutzung als Kompetenz freigeschaltet.
+**Kompetenzen:** Mit dieser Option lassen sich die Taxonomieebenen dieses Typs im ePortfolio einem Eintrag als Kompetenz zuordnen.
 
-**Leistungsnachweise:** Mit Wahl dieser Option werden Taxonomieebenen mit diesem Ebenentyp für die Gruppierung von Leistungsnachweisen freigeschaltet.
+**Leistungsnachweise:** Mit dieser Option lassen sich Leistungsnachweise nach den Taxonomieebenen dieses Typs gruppieren.
 
-**Beschreibung:** Eine ausführlichere Beschreibung des Ebenentyps ist optional.
+**Beschreibung:** Hier beschreiben Sie den Ebenentyp bei Bedarf ausführlicher.
 
-**Untertypen:** Aus den bereits bestehenden Ebenentypen kann ein Untertyp ausgewählt werden. So ist es möglich, eine hierarchische Struktur zu schaffen. Sie wird dann beim Erstellen der Taxonomieebenen sichtbar.
+**Untertypen:** Kreuzen Sie die Ebenentypen an, die unter diesem Typ stehen dürfen. Bearbeiten Sie danach eine Taxonomieebene, bietet das Feld "Typ" nur die Typen an, die der Typ der übergeordneten Ebene erlaubt.
 
 
 [Zum Seitenanfang ^](#catalog_mgmt)
@@ -154,6 +154,8 @@ Mit dem Button "Neuer Ebenentyp erstellen" legen Sie einen weiteren Ebenentyp an
 ### Tab Lost+found {: #tab_lost_found}
 
 Hier liegen die Dokumente gelöschter Taxonomieebenen. Löschen Sie eine Ebene, ohne sie zusammenzuführen, kopiert OpenOlat deren Dokumente in einen Unterordner. Der Ordnername besteht aus dem Kennzeichen und der ID der gelöschten Ebene. Führen Sie die Ebene stattdessen mit einer anderen Ebene zusammen, wandern die Dokumente in die Zielebene.
+
+Über das Drei-Punkte-Menü eines Ordners laden Sie die Dokumente herunter, verschieben oder löschen sie.
 
 ![Ordner gelöschter Taxonomieebenen mit den Ansichten Ordner, Dateien und Papierkorb](assets/catalog20_mgmt_tab_lost_found_v1_de.png){ class="shadow lightbox" title="Tab Lost+found einer Taxonomie" }
 

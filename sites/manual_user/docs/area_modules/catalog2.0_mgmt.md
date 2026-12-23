@@ -8,12 +8,12 @@ With catalog management, you maintain the taxonomies by which Catalog 2.0 struct
 
 ## Where can I access the catalog management? [:octicons-tag-16:{ title="from Release 17.1 (OO-6201)" }](https://track.frentix.com/issue/OO-6201) {: #access}
 
-You open catalog management via a link in the catalog. Authorized users also find these links in the top-right corner, below the header of the catalog:
+You open catalog management directly in the catalog. Depending on your [role](#access_links), you find one or both links at the top right below the header:
 
 - **Catalog management**
 - **Jump to administration**
 
-![Highlighted links Catalog management and Jump to administration below the catalog header](assets/catalog20_mgmt_access_v1_de.png){ class="shadow lightbox" title="Catalog overview" }
+![Highlighted links Catalog management and Jump to administration below the catalog header](assets/catalog20_mgmt_access_v1_en.png){ class="shadow lightbox" title="Catalog overview · 2026.12.23" }
 
 [To the top of the page ^](#catalog_mgmt)
 
@@ -101,18 +101,18 @@ With the right for the entire taxonomy, you also find a three-dot menu to the ri
 
 The "Metadata" tab holds the data of the taxonomy itself, not of its levels. You open the metadata of an individual taxonomy level through its row in the "Levels" tab.
 
-![ID and External ID fixed, required fields Reference and Title, plus the description editor](assets/catalog20_mgmt_tab_metadata_v1_de.png){ class="shadow lightbox" title="Metadata tab of a taxonomy" }
+![ID and External ID fixed, required fields Reference and Title, plus the description editor](assets/catalog20_mgmt_tab_metadata_v1_en.png){ class="shadow lightbox" title="Metadata tab of a taxonomy · 2026.12.23" }
 
 
-**ID:** The ID is generated automatically and allows the object to be uniquely identified.
+**ID:** OpenOlat assigns the ID automatically. It identifies the taxonomy uniquely.
 
-**External ID:** If an external management system created the taxonomy, the external ID is generated in addition to the automatically generated ID.
+**External ID:** If an external management system created the taxonomy, its ID from that system is shown here.
 
-**Reference:** (Required field) Select a unique and logical reference for the taxonomy. This reference appears in the header above the title and is more practical for many purposes than the full title (which may be more understandable and colloquial).
+**Reference:** (Required field) Choose a short, unique identifier for the taxonomy. It appears in the header above the title.
 
-**Title:** (Required field) The title is used in various places (Catalog 2.0, Document Pool, e-Portfolio, Question Bank). It should provide a brief and accurate description of the taxonomy.
+**Title:** (Required field) The title is used in various places (Catalog 2.0, Document Pool, ePortfolio, Question Bank). It should provide a brief and accurate description of the taxonomy.
 
-**Description:** Entering a more detailed description of the taxonomy is optional.
+**Description:** Here you describe the taxonomy in more detail if needed.
 
 [To the top of the page ^](#catalog_mgmt)
 
@@ -121,29 +121,29 @@ The "Metadata" tab holds the data of the taxonomy itself, not of its levels. You
 
 ### Tab Level types {: #tab_leveltype}
 
-Use the "Add new level type" button to add another level type. The following fields are available in the edit dialog.
+With level types you distinguish kinds of taxonomy levels, for example "Subject" and "Topic". Use the "Add new level type" button to add another one. Its fields are described briefly below, in detail under [Module Taxonomy: Level types](../../manual_admin/administration/Modules_Taxonomy.md#level_types).
 
 
-![List of level types with their competence and evidence-of-achievement settings and the Add new level type button](assets/catalog20_mgmt_tab_leveltype_v1_de.png){ class="shadow lightbox" title="Level types tab of a taxonomy" }
+![List of level types with their competence and evidence-of-achievement settings and the Add new level type button](assets/catalog20_mgmt_tab_leveltype_v1_en.png){ class="shadow lightbox" title="Level types tab of a taxonomy · 2026.12.23" }
 
-![Reference and Title as required fields, plus CSS class, Visible, Competences, Evidence of achievement and Sub types](assets/catalog20_mgmt_tab_leveltype_edit_v1_de.png){ class="shadow lightbox" title="Edit dialog of a level type" }
+![Reference and Title as required fields, plus CSS class, Visible, Competences, Evidence of achievement and Sub types](assets/catalog20_mgmt_tab_leveltype_edit_v1_en.png){ class="shadow lightbox" title="Edit dialog of a level type · 2026.12.23" }
 
 
-**Reference:** In addition to the title, a reference must be provided.
+**Reference:** (Required field) Enter a short identifier for the level type.
 
-**Title:** Enter an appropriate title to describe the level type.
+**Title:** (Required field) Name the level type, for example "Subject" or "Topic".
 
-**CSS class:** If a corresponding CSS class is defined in the theme, it can be selected here.
+**CSS class:** If a corresponding CSS class is defined in the theme, enter its name here.
 
-**Visible:** This setting determines whether all taxonomy levels of this type should be visible.
+**Visible:** Here you define whether the taxonomy levels of this type appear in the document pool.
 
-**Competences:** Users can be assigned competences in user management. Selecting this option enables taxonomy levels with this level type to be used as competences.
+**Competences:** With this option, the taxonomy levels of this type can be assigned to an entry in the ePortfolio as a competence.
 
-**Evidence of achievement:** Selecting this option enables taxonomy levels with this level type for grouping evidence of achievements.
+**Evidence of achievement:** With this option, evidence of achievement can be grouped by the taxonomy levels of this type.
 
-**Description:** A more detailed description of the level type is optional.
+**Description:** Here you describe the level type in more detail if needed.
 
-**Sub types:** You can select a subtype from the existing level types. This allows you to create a hierarchical structure, which will then be visible when you create the taxonomy levels.
+**Sub types:** Tick the level types that may stand below this type. If you then edit a taxonomy level, the field "Type" only offers the types that the type of the superordinate level allows.
 
 
 [To the top of the page ^](#catalog_mgmt)
@@ -155,7 +155,9 @@ Use the "Add new level type" button to add another level type. The following fie
 
 This is where the documents of deleted taxonomy levels are stored. If you delete a level without merging it, OpenOlat copies its documents into a subfolder. The folder name consists of the reference and the ID of the deleted level. If you merge the level with another level instead, the documents move to the target level.
 
-![Folders of deleted taxonomy levels with the views Folder, Files and Trash](assets/catalog20_mgmt_tab_lost_found_v1_de.png){ class="shadow lightbox" title="Lost+found tab of a taxonomy" }
+Via the three-dot menu of a folder, you download, move or delete the documents.
+
+![Folders of deleted taxonomy levels with the views Folder, Files and Trash](assets/catalog20_mgmt_tab_lost_found_v1_en.png){ class="shadow lightbox" title="Lost+found tab of a taxonomy · 2026.12.23" }
 
 
 [To the top of the page ^](#catalog_mgmt)
