@@ -525,6 +525,7 @@ nav:
       - learningresources/Audio/index.md
       - Recording: "learningresources/Audio_Recording.md"
     - Video: "learningresources/Learning_resource_Video.md"
+    - Office documents and other files: "learningresources/Learning_resource_Files.md"
     - Resource folder: "learningresources/Resource_Folder.md"
     - Form:
       - learningresources/Form/index.md

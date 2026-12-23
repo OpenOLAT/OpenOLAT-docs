@@ -116,6 +116,7 @@ With these permissions you implement various scenarios, including collaborative 
 
 **Further reading**<br>
 [Course elements at a glance >](Course_Elements/index.md)<br>
-[Course Element "Folder" >](Course_Element_Folder.md)
+[Course Element "Folder" >](Course_Element_Folder.md)<br>
+[Office documents and other files >](Learning_resource_Files.md)
 
 [To the top of the page ^](#document)

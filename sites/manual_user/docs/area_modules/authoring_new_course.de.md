@@ -50,7 +50,7 @@ Der konkrete Erstellungsprozess ist auf den folgenden Seiten beschrieben:
 [Handbuchartikel](../learningresources/Glossary/index.de.md)
 
 * Word-, Excel- und PowerPoint-Dateien erstellen<br>
-[Handbuchartikel](../learningresources/index.de.md#files)
+[Handbuchartikel](../learningresources/Learning_resource_Files.de.md)
 
 !!! tip "Tipp"
 
@@ -65,7 +65,7 @@ Der konkrete Erstellungsprozess ist auf den folgenden Seiten beschrieben:
 ![Dialog mit den importierbaren Formaten, dem Feld zum Hochladen der Datei und dem Pflichtfeld Administrative Freigabe](assets/authoring_new_course_import_file_v1_de.png){ class="shadow lightbox" title="Dialog Datei importieren · 2026.10.09" }
 
 ### Datei importieren
-Lernressourcen, die ausserhalb von OpenOlat erstellt oder aus einem anderen OpenOlat-System exportiert wurden, können in OpenOlat importiert werden: vorausgesetzt, sie liegen in einem kompatiblen Format vor. Importieren lassen sich aus OpenOlat exportierte Lernressourcen, Videos im Format MP4, die Standardformate IMS Content Packaging, IMS QTI 2.1 Test und SCORM 1.2 sowie beliebige Dateien, etwa PDF-Dateien oder Bilder. Welche Lernressource aus einer solchen Datei entsteht, steht unter [Alle Lernressourcen im Überblick](../learningresources/index.de.md#further_learningresources).
+Lernressourcen, die ausserhalb von OpenOlat erstellt oder aus einem anderen OpenOlat-System exportiert wurden, können in OpenOlat importiert werden: vorausgesetzt, sie liegen in einem kompatiblen Format vor. Importieren lassen sich aus OpenOlat exportierte Lernressourcen, Videos im Format MP4, die Standardformate IMS Content Packaging, IMS QTI 2.1 Test und SCORM 1.2 sowie Office-Dokumente, PDF-Dateien, Bilder, Filme und Audiodateien. Welche Lernressource aus einer solchen Datei entsteht, steht unter [Alle Lernressourcen im Überblick](../learningresources/index.de.md#further_learningresources).
 
 Im Dialog "Datei importieren" laden Sie die Datei im Feld "Datei" hoch. Ist das Modul Organisationen eingeschaltet, wählen Sie unter "Administrative Freigabe" eine oder mehrere Organisationen, denen die Lernressource zugeordnet wird. Nach dem Hochladen zeigt der Dialog den erkannten Typ und das Feld "Titel der Lernressource" mit dem Titel aus der Datei, den Sie anpassen können.
 
@@ -130,6 +130,7 @@ Mit "Einbinden" erstellen Sie die Lernressource.
 [Wie erstelle ich ein Wiki? >](../../manual_how-to/wikis/wikis.de.md)<br>
 [Portfoliovorlage: Erstellung >](../learningresources/Portfolio_template_Creation.de.md)<br>
 [Glossar >](../learningresources/Glossary/index.de.md)<br>
+[Office-Dokumente und weitere Dateien >](../learningresources/Learning_resource_Files.de.md)<br>
 [Lernressourcen >](../learningresources/index.de.md)<br>
 [Kurseinstellungen - Tab Metadaten >](../learningresources/Course_Settings_Metadata.de.md)<br>
 [Lernressource: Video >](../learningresources/Learning_resource_Video.de.md)<br>

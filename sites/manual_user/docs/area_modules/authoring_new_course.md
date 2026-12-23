@@ -50,7 +50,7 @@ The specific creation process is described on the following pages:
 [User manual article](../learningresources/Glossary/index.md)
 
 * Creating Word, Excel and PowerPoint files<br>
-[User manual article](../learningresources/index.md#files)
+[User manual article](../learningresources/Learning_resource_Files.md)
 
 !!! tip "Tip"
 
@@ -65,7 +65,7 @@ The specific creation process is described on the following pages:
 ![Dialog with the formats that can be imported, the field for uploading the file and the mandatory field Administrative access](assets/authoring_new_course_import_file_v1_en.png){ class="shadow lightbox" title="Dialog Import file · 2026.10.09" }
 
 ### Import file
-Learning resources created outside OpenOlat or exported from another OpenOlat system can be imported into OpenOlat, provided they are in a compatible format. You can import learning resources exported from OpenOlat, videos in MP4 format, the standard formats IMS Content Packaging, IMS QTI 2.1 assessment and SCORM 1.2, as well as any files, for example PDF files or images. Which learning resource such a file becomes is described under [All learning resources at a glance](../learningresources/index.md#further_learningresources).
+Learning resources created outside OpenOlat or exported from another OpenOlat system can be imported into OpenOlat, provided they are in a compatible format. You can import learning resources exported from OpenOlat, videos in MP4 format, the standard formats IMS Content Packaging, IMS QTI 2.1 assessment and SCORM 1.2, as well as Office documents, PDF files, images, movies and audio files. Which learning resource such a file becomes is described under [All learning resources at a glance](../learningresources/index.md#further_learningresources).
 
 In the "Import file" dialog, you upload the file in the "File" field. If the Organisations module is switched on, you select under "Administrative access" one or more organisations to which the learning resource is assigned. After the upload, the dialog shows the detected type and the field "Title of learning resource" with the title from the file, which you can adjust.
 
@@ -130,6 +130,7 @@ Click "Embed" to create the learning resource.
 [How do I create a wiki? >](../../manual_how-to/wikis/wikis.md)<br>
 [Portfolio template: Creation >](../learningresources/Portfolio_template_Creation.md)<br>
 [Glossary >](../learningresources/Glossary/index.md)<br>
+[Office documents and other files >](../learningresources/Learning_resource_Files.md)<br>
 [Learning resources >](../learningresources/index.md)<br>
 [Course Settings - Tab Metadata >](../learningresources/Course_Settings_Metadata.md)<br>
 [Learning resource: Video >](../learningresources/Learning_resource_Video.md)<br>

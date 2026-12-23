@@ -116,6 +116,7 @@ Mit diesen Berechtigungen setzen Sie unterschiedliche Szenarien um, auch solche 
 
 **Weiterführend**<br>
 [Kursbausteine im Überblick >](Course_Elements/index.de.md)<br>
-[Kursbaustein "Ordner" >](Course_Element_Folder.de.md)
+[Kursbaustein "Ordner" >](Course_Element_Folder.de.md)<br>
+[Office-Dokumente und weitere Dateien >](Learning_resource_Files.de.md)
 
 [Zum Seitenanfang ^](#document)
