@@ -48,8 +48,6 @@ Im Tab "Lerninhalt" wählen Sie das SCORM-Paket aus und bestimmen, wie es sich d
 
 ![Bereich "SCORM" mit dem eingebundenen Paket, der Angabe "Erreichbare Punkte" und den Buttons "Vorschau" und "Ersetzen", darunter die Bereiche "Einstellungen" und "Konfiguration Bewertung"](assets/course_element_scorm_tab_learning_content_v4_de.png){ class="shadow lightbox" title="Kurseditor, SCORM 1.2, Tab Lerninhalt · 2026.12.17" }
 
-Sind für den Kursbaustein bereits Bewertungen vorhanden, zeigt OpenOlat die Einstellungen unter "Konfiguration Bewertung" schreibgeschützt an, die das Bewertungsergebnis verändern. Bearbeitbar bleiben "Reduzieren von Punkten bei erneutem Versuch verhindern", "Lösungsversuche nur zählen, wenn Punkte übertragen werden" und "Maximale Anzahl Lösungsversuche" sowie die Bereiche "SCORM" und "Einstellungen". Mit "Bearbeitungsmodus aktivieren" machen Sie die übrigen Einstellungen wieder bearbeitbar, siehe [Schreibschutz der Bewertungskonfiguration](Course_Elements/index.de.md#assessment_config_read_only). [:octicons-tag-16:{ title="ab Release 21.1 (OO-9647)" }](https://track.frentix.com/issue/OO-9647)
-
 #### SCORM {: #scorm }
 
 Solange Sie kein SCORM-Paket ausgewählt haben, zeigt der Bereich "SCORM" den Hinweis "Noch kein SCORM-Paket ausgewählt" und bietet zwei Wege an:<br>
@@ -73,37 +71,43 @@ OpenOlat blendet beim Öffnen des Kursbausteins die Hauptnavigation aus und zeig
 \- Alle Navigationselemente, ausser "Zurück"-Link zum Kurs, werden ausgeblendet<br>
 \- Geeignet für Module mit einem einzigen "Sharable Content Object"<br>
 **Modul im Vollbildmodus anzeigen, ohne "Zurück"-Link:** <br>
-\- Das Modul nimmt den gesamten Platz ein.<br>
-\- Alle Navigationselemente werden ausgeblendet, auch der "Zurück"-Link zum Kurs.<br>
-\- Geeignet für Module mit einem einzigen "Sharable Content Object" und eigener Navigation.<br>
-Bei den beiden Vollbild-Varianten blendet OpenOlat die Felder "Modul-Menü anzeigen" und "Modul-Navigationsbuttons anzeigen" aus.
+\- Das Modul nimmt den gesamten Platz ein<br>
+\- Alle Navigationselemente werden ausgeblendet<br>
+\- "Zurück"-Link zum Kurs steht nicht zur Verfügung<br>
+\- Geeignet für Module mit einem einzigen "Sharable Content Object" und eigener Navigation<br>
+Ein "Sharable Content Object" (SCO) ist ein Kapitel des Pakets. Wie viele SCO ein Paket enthält, zeigt sein Modul-Menü. Die Felder "Modul-Menü anzeigen" und "Modul-Navigationsbuttons anzeigen" erscheinen bei den ersten beiden Varianten.
 
 #### Modul-Menü anzeigen {: #show_module_menu }
 
-Ist diese Checkbox markiert, zeigt OpenOlat links das Menü des SCORM-Pakets an. Dieses Menü listet die Kapitel des Pakets, die "Sharable Content Objects" (SCO), und ersetzt das Kursmenü, solange der SCORM-Inhalt geöffnet ist. Viele SCORM-Inhalte bringen eine eigene Navigation mit. In diesem Fall können Sie das Modul-Menü ausblenden, damit der SCORM-Inhalt mehr Platz erhält. Verlassen die Teilnehmenden den SCORM-Inhalt mit "Zurück", erscheint wieder das Kursmenü.
+Ist diese Checkbox markiert, zeigt OpenOlat links das Menü des SCORM-Pakets an. Dieses Menü listet die SCO des Pakets und ersetzt das Kursmenü, solange der SCORM-Inhalt geöffnet ist. Viele SCORM-Inhalte bringen eine eigene Navigation mit. In diesem Fall können Sie das Modul-Menü ausblenden, damit der SCORM-Inhalt mehr Platz erhält. Verlassen die Teilnehmenden den SCORM-Inhalt mit "Zurück", erscheint wieder das Kursmenü.
 
 #### Modul-Navigationsbuttons anzeigen {: #show_module_navigation_buttons }
 
-Besteht ein SCORM-Lerninhalt aus mehreren SCO, zeigt OpenOlat mit dieser Option Vor- und Zurückbuttons an, mit denen die Lernenden zwischen den SCO wechseln.
+Besteht ein SCORM-Lerninhalt aus mehreren SCO, wechseln die Teilnehmenden mit zwei Buttons zwischen den SCO. OpenOlat zeigt die Buttons mit dieser Option rechts über und unter dem Inhalt als Pfeilsymbole mit den Tooltips "Zurück" und "Weiter".
 
 #### Inhalt automatisch starten {: #skip_launch_page }
 
-Mit dieser Option startet der SCORM-Inhalt sofort, sobald Teilnehmende den Kursbaustein im Kursmenü wählen. Ohne diese Option zeigt OpenOlat zuerst eine Startseite.
+Mit dieser Option startet der SCORM-Inhalt sofort, sobald Teilnehmende den Kursbaustein im Kursmenü wählen. Ohne diese Option zeigt OpenOlat zuerst eine Startseite, auf der Teilnehmende den Inhalt mit "Lernmodul starten" öffnen.
 
 #### Modul automatisch schliessen, wenn beendet {: #close_module_on_finish }
 
-OpenOlat schliesst den SCORM-Lerninhalt automatisch, sobald er beendet ist, und die Benutzer:innen kehren in die Kursansicht zurück.
+OpenOlat schliesst den SCORM-Lerninhalt automatisch, sobald das SCORM-Paket das Ende der Bearbeitung meldet, und die Teilnehmenden kehren in die Kursansicht zurück.
+
+#### Konfiguration Bewertung {: #assessment_configuration }
+
+Hier bestimmen Sie, ob das Resultat aus dem SCORM-Paket in die Bewertung zählt und wie viele Versuche Teilnehmende haben.<br>
+Sind für den Kursbaustein bereits Bewertungen vorhanden, zeigt OpenOlat die Einstellungen unter "Konfiguration Bewertung" schreibgeschützt an, die das Bewertungsergebnis verändern. Bearbeitbar bleiben "Reduzieren von Punkten bei erneutem Versuch verhindern", "Lösungsversuche nur zählen, wenn Punkte übertragen werden" und "Maximale Anzahl Lösungsversuche" sowie die Bereiche "SCORM" und "Einstellungen". Mit "Bearbeitungsmodus aktivieren" machen Sie die übrigen Einstellungen wieder bearbeitbar, siehe [Schreibschutz der Bewertungskonfiguration](Course_Elements/index.de.md#assessment_config_read_only). [:octicons-tag-16:{ title="ab Release 21.1 (OO-9647)" }](https://track.frentix.com/issue/OO-9647)
 
 #### Resultat aus SCORM übertragen {: #transfer_score }
 
-Korrekt erstellte SCORM-Pakete können bestimmte Parameter (Punkte, Bestanden, ...) an das LMS übergeben. Mit dieser Option übernimmt das OpenOlat-Bewertungssystem die Resultate aus dem SCORM-Paket.<br>
-**Nicht übertragen:** OpenOlat berücksichtigt keine Werte aus dem SCORM-Paket.<br>
-**Score übertragen:** OpenOlat übernimmt die Punkte aus dem SCORM-Paket in seine Punkteauswertung.<br>
-**Passed übertragen:** OpenOlat übernimmt nur das vom SCORM-Paket gemeldete "Bestanden" oder "Nicht bestanden", die Punktzahl dahinter zählt nicht. Die Felder für die maximale und die notwendige Punktzahl erscheinen bei dieser Option deshalb nicht.
+SCORM-Pakete können ein Resultat an OpenOlat übertragen, zum Beispiel Punkte oder den Status "passed". Hier bestimmen Sie, welches Resultat OpenOlat in die Bewertung übernimmt. Welche Daten Ihr Paket nach einem Durchgang übermittelt hat, zeigt mit "Score übertragen" oder "Passed übertragen" die Liste [Details eines SCORM-Kursbausteins](Assessment_of_course_modules.de.md#scorm_details).<br>
+**Nicht übertragen:** Der Kursbaustein läuft als reiner Lerninhalt. Auf der Startseite wählen Teilnehmende zwischen "Lernstand in Modul speichern" und "Vorschau Modus, ohne Lernstandsspeicherung" und öffnen den Inhalt mit "Lernmodul starten". Unter "Konfiguration Bewertung" folgt nur noch das Feld "Maximale Anzahl Lösungsversuche".<br>
+**Score übertragen:** OpenOlat zählt die Punkte aller SCO des Pakets zusammen und übernimmt die Summe in die Bewertung.<br>
+**Passed übertragen:** Der Kursbaustein zeigt nur den Status. "Bestanden" gilt, sobald jedes SCO des Pakets den Status "passed" gemeldet hat. Überträgt das Paket einen anderen Status, zum Beispiel "completed", gilt "Nicht bestanden". Es folgen nur noch die Felder "Bei Kurs-Bewertung berücksichtigen" (in Lernpfadkursen) und "Maximale Anzahl Lösungsversuche". Die Felder "Maximal erreichbare Punkte", "Notwendige Punktzahl für 'bestanden'", "Reduzieren von Punkten bei erneutem Versuch verhindern" und "Lösungsversuche nur zählen, wenn Punkte übertragen werden" gehören zur Option "Score übertragen".
 
 #### Maximal erreichbare Punkte {: #maximum_score }
 
-Überträgt das SCORM-Paket einen Score (eine Punktzahl) an OpenOlat, geben Sie hier ein Maximum an. Diese Begrenzung braucht es, wenn der SCORM-Lerninhalt zum Beispiel sehr viel mehr Punkte vergibt als die übrigen Kursbausteine des Kurses. Ist dann die Option "Bei Kurs-Bewertung berücksichtigen" gewählt, bekäme der Kursbaustein "SCORM 1.2" sonst ein unverhältnismässig hohes Gewicht.
+Damit Teilnehmende ihr Resultat einordnen können, zeigt OpenOlat neben den erreichten Punkten das Maximum. Geben Sie hier als Ganzzahl zwischen 0 und 100 ein, wie viele Punkte das SCORM-Paket höchstens vergibt. Ohne Eintrag gilt 100. Überträgt das Paket mehr Punkte als dieses Maximum, übernimmt OpenOlat sie unverändert, auch in die Kurs-Bewertung. Vergibt das Paket sehr viel mehr Punkte als die übrigen Kursbausteine, gleichen Sie sein Gewicht mit dem [Skalierungsfaktor für Kurs-Bewertung](#score_scaling) aus.
 
 #### Notwendige Punktzahl für 'bestanden' {: #score_needed_to_pass }
 
@@ -111,19 +115,23 @@ Korrekt erstellte SCORM-Pakete können bestimmte Parameter (Punkte, Bestanden, .
 
 #### Reduzieren von Punkten bei erneutem Versuch verhindern {: #prevent_decreasing_score }
 
-Ruft eine Person den Kursbaustein mehrfach auf, setzt OpenOlat einmal erreichte Punkte nicht zurück, wenn sie bei einem neuen Versuch weniger Punkte erreicht. Ein erneuter Versuch verschlechtert also ein bestehendes Resultat nicht. Das Feld erscheint nur, wenn unter "Resultat aus SCORM übertragen" die Option "Score übertragen" gewählt ist.
+Mit dieser Option zählt das beste Resultat: OpenOlat übernimmt die Punkte eines neuen Versuchs, wenn sie höher sind als die gespeicherten. Sonst gilt das bisherige Resultat weiter. Ist die Checkbox nicht markiert, zählt der letzte Versuch: Seine Punkte ersetzen das bisherige Resultat, auch wenn sie tiefer sind. Standardmässig ist die Checkbox markiert. Das Feld erscheint, wenn unter "Resultat aus SCORM übertragen" die Option "Score übertragen" gewählt ist.
 
 #### Bei Kurs-Bewertung berücksichtigen {: #include_in_course_assessment }
 
-Dieser Schalter bestimmt, ob das Bestehen des Kursbausteins und die eventuell hier erreichten Punkte in die Gesamtbewertung des Kurses einfliessen.
+Dieser Schalter bestimmt, ob das Bestehen des Kursbausteins und die eventuell hier erreichten Punkte in die Gesamtbewertung des Kurses einfliessen. In Lernpfadkursen erscheint der Schalter, sobald unter "Resultat aus SCORM übertragen" die Option "Score übertragen" oder "Passed übertragen" gewählt ist. In herkömmlichen Kursen legen Sie im [Kursbaustein "Struktur"](Course_Element_Structure.de.md) fest, welche Kursbausteine in die Gesamtbewertung zählen.
+
+#### Skalierungsfaktor für Kurs-Bewertung [:octicons-tag-16:{ title="ab Release 18.2.0 (OO-7378)" }](https://track.frentix.com/issue/OO-7378) {: #score_scaling }
+
+Mit dem Skalierungsfaktor bestimmen Sie, wie stark die Punkte aus dem SCORM-Paket im Vergleich zu den übrigen Kursbausteinen zählen. OpenOlat multipliziert die Punkte für die Kurs-Bewertung mit diesem Faktor: Mit dem Faktor 0.5 zählen 80 Punkte als 40 Punkte. Geben Sie den Faktor als Bruch oder Zahl ein, zum Beispiel 1/2, 1/3, 2 oder 0.5. Das Feld erscheint in Lernpfadkursen, wenn in den Kurseinstellungen die Punkteberechnung "Summe mit Gewichtung" gewählt ist. Im Kursbaustein muss dazu "Score übertragen" gewählt und "Bei Kurs-Bewertung berücksichtigen" eingeschaltet sein. Mehr dazu unter [Kursbewertung mit Punkten: Summe mit Gewichtung](Course_Settings_Assessment/index.de.md#evaluation_with_points_weighting).
 
 #### Lösungsversuche nur zählen, wenn Punkte übertragen werden {: #count_attempts_if_score_transferred }
 
-OpenOlat zählt die Lösungsversuche von Benutzer:innen nur dann, wenn das SCORM-Paket auch Punkte an OpenOlat überträgt. Je nachdem, wann der SCORM-Lerninhalt die Punkte liefert (z.B. regelmässig oder nur am Ende der Bearbeitung), greift die Option bereits, wenn Benutzer:innen einen Teil im SCORM-Lerninhalt bearbeitet haben, oder erst wenn der SCORM-Lerninhalt geschlossen wird.
+Standardmässig zählt OpenOlat jeden Start des SCORM-Lerninhalts als Lösungsversuch. Diese Option wirkt zusammen mit "Reduzieren von Punkten bei erneutem Versuch verhindern": Sind beide Checkboxen markiert, zählt ein Versuch erst, wenn das SCORM-Paket höhere Punkte überträgt als die gespeicherten. So behalten Teilnehmende ihre erlaubten Versuche, wenn sie den Lerninhalt nur kurz öffnen. Ist nur diese Checkbox markiert, zählt jeder Start. Ob die Punkte schon während der Bearbeitung oder erst am Ende eintreffen, bestimmt das SCORM-Paket. Das Feld erscheint, wenn unter "Resultat aus SCORM übertragen" die Option "Score übertragen" gewählt ist.
 
 #### Maximale Anzahl Lösungsversuche {: #max_attempts }
 
-Im Drop-down-Menü legen Sie fest, wie viele Lösungsversuche für diesen SCORM-Kursbaustein zugelassen sind (unbegrenzt oder Werte zwischen 1 und 20).
+Im Drop-down-Menü legen Sie fest, wie viele Lösungsversuche für diesen SCORM-Kursbaustein zugelassen sind (unbegrenzt oder Werte zwischen 1 und 20). Haben Teilnehmende alle Versuche aufgebraucht, zeigt die Startseite statt des Buttons "Lernmodul starten" den Hinweis "Die maximale Anzahl an Versuchen wurde erreicht.". Ist "Inhalt automatisch starten" markiert, öffnet sich in diesem Fall ebenfalls die Startseite mit dem Hinweis.
 
 [Zum Seitenanfang ^](#course_element_scorm)
 
@@ -228,11 +236,13 @@ Ist in den Kurseinstellungen die Vergabe von Badges aktiviert, zeigt der Kursedi
 [Wissensvermittlung >](Course_Elements/Knowledge_Transfer/index.de.md)<br>
 [Kursbaustein "Test" >](Course_Element_Test/index.de.md)<br>
 [Bewertung von Kursbausteinen >](Assessment_of_course_modules.de.md)<br>
-[Kursbausteine im Überblick >](Course_Elements/index.de.md)<br>
 [Kursbausteine im Kurseditor >](General_Configuration_of_Course_Elements.de.md)<br>
 [Autorenbereich - Kurse und Lernressourcen erstellen >](../area_modules/authoring_new_course.de.md)<br>
+[Kursbausteine im Überblick >](Course_Elements/index.de.md)<br>
+[Kursbaustein "Struktur" >](Course_Element_Structure.de.md)<br>
+[Kurseinstellungen - Tab Bewertung >](Course_Settings_Assessment/index.de.md)<br>
 [Inhaltsdomäne >](../basic_concepts/Content_Domain.de.md)<br>
-[SCORM 1.2: Administration >](SCORM_Administration.de.md)
+[SCORM 1.2 >](SCORM_Administration.de.md)
 
 **Weiterführend**<br>
 [Erinnerungen >](Course_Reminders.de.md)<br>
