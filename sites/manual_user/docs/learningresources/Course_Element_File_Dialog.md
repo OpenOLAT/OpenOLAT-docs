@@ -15,9 +15,9 @@ Specialty / Note |
 
 ## Operating principle / Usage
 
-In the course element "File dialog", files can be uploaded and matching discussion topics opened for them. Similar to a forum, several discussion threads can be created for one file. However, the starting point is always the file itself, which serves as the shared basis for discussion.
+In the course element "File dialog", files can be uploaded and matching discussion topics opened for them. Similar to a forum, several discussion topics can be created for one file. However, the starting point is always the file itself, which serves as the shared basis for discussion.
 
-The element is particularly suitable when learners are meant to engage with one specific document: for example an article, a graphic, a lecture script or a concept paper.
+The element is particularly suitable when learners are meant to engage with one specific document: for example an article, a graphic, a lecture script or a concept paper. If you only want to provide files, use the course element ["Folder"](Course_Element_Folder.md). For a discussion without a file, the course element ["Forum"](Course_Element_Forum.md) is suitable.
 
 In the course editor, add the "File dialog" element. Upload the documents via the "Files" tab, and set the permissions for the different roles via "Configuration".
 
@@ -34,17 +34,17 @@ In most cases, it makes sense for the owner or coach to initially provide a file
 
 !!! note "Note"
 
-    If you are not shown a "Create file dialog" button, you do not have the required permission. See section "Who can upload files?"
+    If you are not shown a "Create file dialog" button, you do not have the required permission. See section [Who can upload files?](#uploading-files)
 
 
 !!! tip "Tip"
 
-    If there is no compelling connection between the files, it is advisable to use several course elements of the type "File dialog" to separate the discussion threads and make them clearer. The course elements can already be labelled and distinguished with helpful titles in the menu.
+    If there is no compelling connection between the files, it is advisable to use several course elements of the type "File dialog" to separate the discussion topics and make them clearer. The course elements can already be labelled and distinguished with helpful titles in the menu.
 
 
 ## Organising files
 
-### Who can upload files?
+### Who can upload files? {: #uploading-files}
 
 Who is allowed to upload files is set in the course editor, in the "Configuration" tab. Owners can always upload files by default. In addition, it can be determined whether coaches and participants may also upload files as the starting point for a discussion.
 
@@ -80,7 +80,7 @@ The files uploaded to the course element "File dialog" are stored in a path with
 Below the discussed file are the buttons for opening a discussion topic.
 Several discussion topics per document are possible.
 
-![Button "Open discussion topic" below the discussed file](assets/course_element_file_dialog_diskussion_neu_v1_de.png){ class="shadow lightbox" title="Course element File dialog in the course view" }
+![Button "Open new topic" below the discussed file](assets/course_element_file_dialog_diskussion_neu_v1_de.png){ class="shadow lightbox" title="Course element File dialog in the course view" }
 
 ### Opening or downloading files to be discussed
 
@@ -108,7 +108,7 @@ Moderators usually have the following tasks:
 * observing in a controlling manner (monitoring and steering the content),
 * taking corrective action when needed. (For example, you can hide offensive, inappropriate forum posts. Changes made by moderators to a forum post are displayed.)
 
-![Menu with the options "End discussion", "Hide discussion" and "Prioritise thread"](assets/course_element_file_dialog_verbergen_v1_de.png){ class="shadow lightbox" title="Discussion menu in the course view" }
+![Menu with the options "Close discussion", "Hide discussion" and "Prioritize thread"](assets/course_element_file_dialog_verbergen_v1_de.png){ class="shadow lightbox" title="Discussion menu in the course view" }
 
 
 !!! note "Note"
@@ -125,57 +125,93 @@ Above the posts of a file dialog, several buttons allow you to change how the po
 
 ### Moving posts
 
-Persons with moderation rights can move discussion posts to another place in a file dialog. This is also possible into another course element and even across courses.
+Moderators and course owners can move discussion posts to another place. The target can also be in another course element or in another course.
 
-A single post, an entire discussion thread, or part of a discussion thread with all replies attached below it, can be moved.
+You move a single post, part of a discussion topic with all replies below it, or an entire discussion topic.
+
+You open the wizard for moving in the menu of the post with "Move to another forum".
 
 ![Menu item "Move to another forum" on a discussion post](assets/course_element_file_dialog_beitrag_verschieben2_v1_de.png){ class="shadow lightbox" title="Post menu in the course view" }
 
-You open the wizard for moving in the menu of the post with "Move to another forum". In the step "Send mail", you decide whether the discussion participants affected receive a mail about the moving of their posts.
+In the wizard, you select the course, the forum and the discussion topic at the target one after the other. The wizard calls the discussion topic "thread".
 
-![Wizard for moving a discussion thread: select course, forum and discussion thread](assets/course_element_file_dialog_beitrag_verschieben_v1_de.png){ class="shadow lightbox" title="Move discussion thread wizard" }
+![Wizard for moving a thread: select course, forum and thread](assets/course_element_file_dialog_beitrag_verschieben_v1_de.png){ class="shadow lightbox" title="Move thread wizard" }
+
+In the step "Send mail", you decide whether the discussion participants affected receive a mail about the moving of their posts.
 
 
 !!! note "Note"
 
-    Because the file dialog is a special type of forum, posts and discussion threads can also be moved to a course element of the type "Forum".
+    Because the file dialog is a special type of forum, posts and discussion topics can also be moved to a course element of the type "Forum".
 
 
 ### Deleting
 
-A distinction must be made when deleting:
+You delete a single post or the entire discussion for a file:
 
-* **Deleting a single post**: The creator of a discussion post has the right to delete their own post again. Deleting a post normally also makes the replies to that post obsolete. Therefore, the replies to this post are also deleted. The discussion thread is thus cut off at this point.
+* **Deleting a single post**: You delete your own post as long as no one has replied to it. Moderators and course owners delete any post. OpenOlat also deletes the replies to the post, so the discussion topic ends at this point.
 
-![Confirmation prompt when deleting a single discussion post](assets/course_element_file_dialog_loeschen_beitrag_v1_de.png){ class="shadow lightbox" title="Delete post dialog" }
+![Confirmation prompt when deleting a discussion post with its reply](assets/course_element_file_dialog_loeschen_beitrag_v1_de.png){ class="shadow lightbox" title="Delete post dialog" }
 
 * **Deleting the entire discussion for a file**:
-Owners and coaches have access to this option at the top right, in the icon with the 3 dots. Alternatively, the 3 dots at the end of a table row (file) can also be selected in the table view.
+Open the file and select "Delete" in the 3-dot menu at the top right. The menu is visible to moderators, course owners and the person who uploaded the file. If the course element shows the files as a table, moderators and course owners also delete via the 3-dot menu at the end of the row.
 
 ![Menu item "Delete" for the entire discussion of a file](assets/course_element_file_dialog_loeschen_diskussion_v1_de.png){ class="shadow lightbox" title="Discussion menu in the course view" }
 
 
-## Ending and archiving discussions
+## Closing and archiving discussions
 
-Manually ending a discussion is done by coaches and owners.
+You close a single discussion topic by hand, or you close all discussion topics of the course element with a deadline. You save the posts as a ZIP file.
 
-![Menu with the options "End discussion", "Hide discussion" and "Prioritise thread"](assets/course_element_file_dialog_beenden_v1_de.png){ class="shadow lightbox" title="Discussion menu in the course view" }
+### Closing a discussion topic {: #close_topic}
 
-Only the individual discussion thread for one file is ended each time; it is then marked accordingly. Content changes are then no longer possible. However, the original document remains, and new discussions about it can be opened at any time.
+Moderators and course owners close a discussion topic as follows:
 
-Another way to automatically close all discussions of a course element is to limit, in the course editor under "Configuration", the time frame for the permission to create forum posts or new discussion topics including file upload. After the deadline, editing is automatically deactivated for the respective roles. This can be set separately for participants and coaches. Deleting or changing existing posts remains possible, depending on the role.
+1. In the course element, open the file and click the discussion topic under "Overview of topics".
+2. Above the posts, open the 3-dot menu next to the button "Archive thread".
+3. Select "Close discussion".
 
-Coaches and owners can also archive the discussion topics as a .zip file via the corresponding button.
+![Menu with the options "Close discussion", "Hide discussion" and "Prioritize thread"](assets/course_element_file_dialog_beenden_v1_de.png){ class="shadow lightbox" title="Menu of a discussion topic in the course view" }
+
+In the "Overview of topics", the closed discussion topic has a red prohibition sign at the start of the row with the note "Status: Closed". Everyone can still read the posts. Replying, editing and deleting are locked, for moderators as well. With "Open discussion" in the same menu, you remove the lock again. You can open further discussion topics for the same file at any time.
+
+### Closing all discussion topics with a deadline {: #deadline}
+
+If the discussion is to end at a certain time, limit the rights in the course editor in the "Configuration" tab. Two rights are important for this:
+
+* **Create forum posts**: the right to reply to posts. It has this name because OpenOlat manages the discussion for each file as a forum.
+* **Upload file and create discussion topic**: the right to create new files and new discussion topics.
+
+Proceed in the same way for both rights: next to the right, switch on the toggle "Show advanced configuration". A table appears, shown in the image under [Who can upload files?](#uploading-files). Enter the date and time there in the column "End date". Each role has its own row, so participants and coaches can have different deadlines.
+
+After the deadline has passed, the following applies depending on the role:
+
+* **Participants** can still read the posts. They edit and delete their own posts as long as no one has replied to them.
+* **Moderators** can still reply, and they edit and delete all posts. Coaches have the right "Moderator" by default. If the deadline is to apply to them too, also enter the end date for the right "Moderator".
+* **Course owners** keep all rights.
+
+### Archiving discussions as a ZIP file {: #archive}
+
+With a ZIP file, you keep the posts outside the course. Depending on the scope, there are three ways, and each of them provides a ZIP file:
+
+* **One discussion topic**: Open the discussion topic and click "Archive thread" above the posts.
+* **All discussion topics of a file**: Open the file. In the 3-dot menu above the table of discussion topics, select "Export to Word".
+* **All files of the course element**: As a course owner, create a [partial archive](Course_Archiving/index.md#partial_archive) of the course and select the file dialog in the step "Select course elements".
+
+The first two ways are open to everyone who can open the course element, except guests. Their browser downloads the file "Forum.zip". It contains the posts as the Word file "Forum.docx" and the attachments in the folder "attachments"; attached images are placed directly in the Word file.
+
+For each file of the file dialog, the partial archive contains a folder with the file itself and its posts in the Word file "Dialogs.docx".
 
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Communication and collaboration >](Course_Elements/Communication_and_Collaboration/index.md)
+[Communication and collaboration >](Course_Elements/Communication_and_Collaboration/index.md)<br>
+[Course Element "Folder" >](Course_Element_Folder.md)<br>
+[Course Element "Forum" >](Course_Element_Forum.md)<br>
+[Course Administration: Archiving & Reporting >](Course_Archiving/index.md)
 
 **Further reading**<br>
 [Course elements at a glance >](Course_Elements/index.md)<br>
-[Course Element "Forum" >](Course_Element_Forum.md)<br>
-[Course Element "Folder" >](Course_Element_Folder.md)<br>
 [Storage folder >](Storage_folder.md)
 
 [To the top of the page ^](#file_dialog)

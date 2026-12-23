@@ -52,21 +52,19 @@ In the mandatory field "URL" you indicate the web page on which the desired exte
 
 #### Configure display {: #display}
 
-For the display, you choose one of three options. The first two show the page in an «iframe».<br>
-Embedded frames («iframe») resemble single browser windows, however, they are part of the initial window's HTML page.<br>
-Advantage of using an «iframe»: you can show any content in OpenOlat (e.g. complex web pages in nested frames, mathML etc.).<br>
-Disadvantage of using an «iframe»: your content might appear along with its own scroll bar.<br>
-**Embedded (source hidden):** OpenOlat calls up the external page and displays it in a so-called «iframe» in the course window. The external page's Internet address is not visible to participants. For the page to be displayed completely this way, the embedded HTML pages may only address resources such as images, videos or links with relative paths such as "images/photo.png". Content behind absolute paths such as "https://..." or behind paths that start with a slash, such as "/public", is loaded by the participants' browser directly from the external page; its address becomes visible in the process.<br>
-With this option, OpenOlat calls the address as a test when you save. If OpenOlat cannot reach the page, the message "Unreachable URL" appears at the "URL" field. The cause is either a page that does not respond, or an address in the local network that the "SSRF mitigation" protection of the system administration rejects. If the protection only rejects the address when the page is called up in the course, the course element shows only "Error" instead of the page. An address from the local network can only be allowed through an exception in the server configuration, see [Security](../../manual_admin/administration/Login_Security.md#ssrf). [:octicons-tag-16:{ title="from Release 21.1 (OO-9310)" }](https://track.frentix.com/issue/OO-9310)<br>
-**Embedded (source visible):** The participants' browser calls up the external page directly and also displays it in an «iframe». Whoever looks at the source code of the OpenOlat page finds the external page's Internet address in it. OpenOlat does not call the address when you save.<br>
-**New browser window (source visible):** The course element displays a button that opens the external page in a new browser window. OpenOlat does not call the address when you save.
+In the tab "Page content", you choose one of three options under "Configure display". The first two show the external page in an iFrame. This is a frame that displays a web page within another page.<br>
+An iFrame is also suitable for complex web pages: for pages that themselves embed further pages in frames, or for pages with mathematical formulas in the MathML format. If the external page is larger than the frame, it gets its own scroll bars.<br>
+**Embedded (source hidden):** OpenOlat calls up the external page and displays it in an iFrame in the course window. The internet address of the external page is not visible to participants. Images, videos and links of the page also remain hidden if their path is relative, for example "images/photo.png". Absolute paths start with "https://" or with a slash, for example "/public". The participants' browser loads such content directly from the external page. Its address becomes visible as a result.<br>
+If you maintain the external page yourself, replace the absolute paths in its HTML code with relative ones. If the folder "images" is located next to the HTML file, "https://www.server.com/images/photo.png" becomes the path "images/photo.png".<br>
+**Embedded (source visible):** The participants' browser calls up the external page directly and also displays it in an iFrame. Anyone who views the source code of the OpenOlat page finds the internet address of the external page in it.<br>
+**New browser window (source visible):** The course element shows a button that opens the external page in a new browser window.<br>
+With "source visible", check the address yourself: after saving, open the course element and check whether the page appears.
 
 !!! tip "Choose the variant by display and risk"
 
-    The three variants do not only differ in how the page is displayed. With
-    "Embedded (source hidden)" OpenOlat calls up the page. The external page only
-    receives data about your participants if system administrators have allowed the
-    [sharing of user data](../../manual_admin/administration/Modules_External_Page.md#data_transfer).
+    With "Embedded (source hidden)" OpenOlat calls up the page. The external page
+    only receives data about your participants if system administrators have
+    allowed the [sharing of user data](../../manual_admin/administration/Modules_External_Page.md#data_transfer).
     In that case OpenOlat transmits username, e-mail, first name, last name and
     IP address of the person who calls up the page. With the other two variants
     the participants' browser connects directly to the external page, which
@@ -74,9 +72,20 @@ With this option, OpenOlat calls the address as a test when you save. If OpenOla
     against each other and test the display options one after the other until the
     linked page is displayed as desired.
 
+#### Message "Unreachable URL" {: #unreachable_url}
+
+!!! info "Contact"
+
+    If OpenOlat is to call up an address in the local network of your organisation, contact your organisation to have it allowed.
+
+The message "Unreachable URL" appears at the "URL" field if OpenOlat cannot call up the external page. With the display "Embedded (source hidden)", OpenOlat checks this each time you save. There are two causes:<br>
+**The page does not respond:** Open the address in a new browser tab and correct it if necessary.<br>
+**The address is in the local network of your organisation:** It can only be reached within the network of your organisation, for example a page on the intranet. The "SSRF mitigation" protection (Server-Side Request Forgery) rejects it. It prevents anyone from accessing internal services of your organisation via OpenOlat. [:octicons-tag-16:{ title="from Release 21.1 (OO-9310)" }](https://track.frentix.com/issue/OO-9310) If the course shows only "Error" instead of the page, the protection rejected the address only when the page was called up.<br>
+For pages in the local network, choose the display "New browser window (source visible)". There, the participants' browser calls up the page directly. If the page is to appear embedded with a hidden source, an exception in the server configuration is required. What the protection checks in detail is described in the [administration manual under SSRF mitigation](../../manual_admin/administration/Login_Security.md#ssrf).
+
 #### Page password controlled {: #password_protected}
 
-This option is only available with the display "Embedded (source hidden)". It suits pages whose web server requires a login via the browser when the page is called up (basic authentication). If you switch the option on, the fields "Username" and "Password" appear. OpenOlat logs in to the web server of the external page with this access data on every call. The access data applies to all participants jointly. It is stored unencrypted in the configuration of the course element and is therefore contained in every course copy and every course export. Do not enter personal access data here.
+This option is only available with the display "Embedded (source hidden)". It suits pages whose web server requires a login via the browser when the page is called up (basic authentication). You recognise this by the browser showing its own login window when you open the page. If you switch the option on, the fields "Username" and "Password" appear. OpenOlat logs in to the web server of the external page with this access data on every call. The access data applies to all participants jointly. It is stored unencrypted in the configuration of the course element and is therefore contained in every course copy and every course export. Do not enter personal access data here.
 
 
 ## Further information {: #further_information}
@@ -86,7 +95,7 @@ This option is only available with the display "Embedded (source hidden)". It su
 [Content domain >](../basic_concepts/Content_Domain.md)<br>
 [Course Element "Link list" >](Course_Element_Link_List.md)<br>
 [Module External page >](../../manual_admin/administration/Modules_External_Page.md)<br>
-[Security >](../../manual_admin/administration/Login_Security.md)
+[Administration manual: Security >](../../manual_admin/administration/Login_Security.md)
 
 **Further reading**<br>
 [Course Element "HTML page" >](Course_Element_HTML_Page.md)<br>
