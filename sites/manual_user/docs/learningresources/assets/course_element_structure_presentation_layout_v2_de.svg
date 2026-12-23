@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 704" width="940" height="704" role="img" aria-label="Vier Kursansichten zeigen, was Teilnehmende beim Klick auf den Strukturbaustein je nach gewählter Darstellung sehen">
+  <rect width="940" height="704" fill="#F3F4EF"/>
+  <text x="30" y="44" font-family="'Roboto', sans-serif" font-size="22" font-weight="700" fill="#126365">Was sehen Teilnehmende, wenn sie den Strukturbaustein</text>
+  <path transform="translate(603 25) scale(0.04514)" fill="#126365" d="m290.8 48.6 78.4 29.7-81.2 31.2-81.2-31.2 78.4-29.7c1.8-.7 3.8-.7 5.7 0zM136 92.5v112.2c-1.3.4-2.6.8-3.9 1.3l-96 36.4C14.4 250.6 0 271.5 0 294.7v119.2c0 22.2 13.1 42.3 33.5 51.3l96 42.2c14.4 6.3 30.7 6.3 45.1 0L288 457.5l113.5 49.9c14.4 6.3 30.7 6.3 45.1 0l96-42.2c20.3-8.9 33.5-29.1 33.5-51.3V294.7c0-23.3-14.4-44.1-36.1-52.4l-96-36.4c-1.3-.5-2.6-.9-3.9-1.3V92.5c0-23.3-14.4-44.1-36.1-52.4L308 3.7c-12.8-4.8-26.9-4.8-39.7 0l-96 36.4C150.4 48.4 136 69.3 136 92.5zm256 118.1-82.4 31.2v-89.2L392 121v89.6zm-237.2 40.3 78.4 29.7-81.2 31.1-81.2-31.1 78.4-29.7c1.8-.7 3.8-.7 5.7 0zm18.8 204.4V354.8l82.4-31.6v95.9l-82.4 36.2zm247.6-204.4c1.8-.7 3.8-.7 5.7 0l78.4 29.7-81.3 31.1-81.2-31.1 78.4-29.7zm102 170.3-77.6 34.1V354.8l82.4-31.6v90.7c0 3.2-1.9 6-4.8 7.3z"/>
+  <text x="638" y="44" font-family="'Roboto', sans-serif" font-size="22" font-weight="700" fill="#126365">"Woche 1" anklicken?</text>
+  <rect x="30" y="72" width="430" height="250" rx="10" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="48" y="100" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#126365">Automatische Übersicht<tspan font-weight="400" fill="#2D2926"> (zweispaltig)</tspan></text>
+  <text x="48" y="121" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Die Kursbausteine auf einen Blick</text>
+  <rect x="48" y="134" width="394" height="172" rx="6" fill="#FFFFFF" stroke="#B9C6C3" stroke-width="1"/>
+  <rect x="49" y="135" width="112" height="170" rx="5" fill="#F3F4EF"/>
+  <rect x="53" y="146" width="104" height="24" rx="4" fill="#126365"/>
+  <path transform="translate(60 150) scale(0.03125)" fill="#FFFFFF" d="m290.8 48.6 78.4 29.7-81.2 31.2-81.2-31.2 78.4-29.7c1.8-.7 3.8-.7 5.7 0zM136 92.5v112.2c-1.3.4-2.6.8-3.9 1.3l-96 36.4C14.4 250.6 0 271.5 0 294.7v119.2c0 22.2 13.1 42.3 33.5 51.3l96 42.2c14.4 6.3 30.7 6.3 45.1 0L288 457.5l113.5 49.9c14.4 6.3 30.7 6.3 45.1 0l96-42.2c20.3-8.9 33.5-29.1 33.5-51.3V294.7c0-23.3-14.4-44.1-36.1-52.4l-96-36.4c-1.3-.5-2.6-.9-3.9-1.3V92.5c0-23.3-14.4-44.1-36.1-52.4L308 3.7c-12.8-4.8-26.9-4.8-39.7 0l-96 36.4C150.4 48.4 136 69.3 136 92.5zm256 118.1-82.4 31.2v-89.2L392 121v89.6zm-237.2 40.3 78.4 29.7-81.2 31.1-81.2-31.1 78.4-29.7c1.8-.7 3.8-.7 5.7 0zm18.8 204.4V354.8l82.4-31.6v95.9l-82.4 36.2zm247.6-204.4c1.8-.7 3.8-.7 5.7 0l78.4 29.7-81.3 31.1-81.2-31.1 78.4-29.7zm102 170.3-77.6 34.1V354.8l82.4-31.6v90.7c0 3.2-1.9 6-4.8 7.3z"/>
+  <text x="84" y="163" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Woche 1</text>
+  <text x="85" y="193" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Unterlagen</text>
+  <text x="85" y="223" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Forum</text>
+  <text x="85" y="253" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Test</text>
+  <text x="85" y="283" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Aufgabe</text>
+  <rect x="173" y="146" width="125" height="44" rx="5" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+  <text x="182" y="164" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#0F5456">Unterlagen</text>
+  <rect x="182" y="173" width="100" height="4" rx="2" fill="#C3CFCC"/>
+  <rect x="182" y="182" width="70" height="4" rx="2" fill="#C3CFCC"/>
+  <rect x="306" y="146" width="125" height="44" rx="5" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+  <text x="315" y="164" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#0F5456">Forum</text>
+  <rect x="315" y="173" width="100" height="4" rx="2" fill="#C3CFCC"/>
+  <rect x="315" y="182" width="70" height="4" rx="2" fill="#C3CFCC"/>
+  <rect x="173" y="198" width="125" height="44" rx="5" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+  <text x="182" y="216" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#0F5456">Test</text>
+  <rect x="182" y="225" width="100" height="4" rx="2" fill="#C3CFCC"/>
+  <rect x="182" y="234" width="70" height="4" rx="2" fill="#C3CFCC"/>
+  <rect x="306" y="198" width="125" height="44" rx="5" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+  <text x="315" y="216" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#0F5456">Aufgabe</text>
+  <rect x="315" y="225" width="100" height="4" rx="2" fill="#C3CFCC"/>
+  <rect x="315" y="234" width="70" height="4" rx="2" fill="#C3CFCC"/>
+  <rect x="480" y="72" width="430" height="250" rx="10" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="498" y="100" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#126365">Automatische Übersicht mit Vorschau<tspan font-weight="400" fill="#2D2926"> (zweispaltig)</tspan></text>
+  <text x="498" y="121" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Zusätzlich ein Einblick in einige Kursbausteine</text>
+  <rect x="498" y="134" width="394" height="172" rx="6" fill="#FFFFFF" stroke="#B9C6C3" stroke-width="1"/>
+  <rect x="499" y="135" width="112" height="170" rx="5" fill="#F3F4EF"/>
+  <rect x="503" y="146" width="104" height="24" rx="4" fill="#126365"/>
+  <path transform="translate(510 150) scale(0.03125)" fill="#FFFFFF" d="m290.8 48.6 78.4 29.7-81.2 31.2-81.2-31.2 78.4-29.7c1.8-.7 3.8-.7 5.7 0zM136 92.5v112.2c-1.3.4-2.6.8-3.9 1.3l-96 36.4C14.4 250.6 0 271.5 0 294.7v119.2c0 22.2 13.1 42.3 33.5 51.3l96 42.2c14.4 6.3 30.7 6.3 45.1 0L288 457.5l113.5 49.9c14.4 6.3 30.7 6.3 45.1 0l96-42.2c20.3-8.9 33.5-29.1 33.5-51.3V294.7c0-23.3-14.4-44.1-36.1-52.4l-96-36.4c-1.3-.5-2.6-.9-3.9-1.3V92.5c0-23.3-14.4-44.1-36.1-52.4L308 3.7c-12.8-4.8-26.9-4.8-39.7 0l-96 36.4C150.4 48.4 136 69.3 136 92.5zm256 118.1-82.4 31.2v-89.2L392 121v89.6zm-237.2 40.3 78.4 29.7-81.2 31.1-81.2-31.1 78.4-29.7c1.8-.7 3.8-.7 5.7 0zm18.8 204.4V354.8l82.4-31.6v95.9l-82.4 36.2zm247.6-204.4c1.8-.7 3.8-.7 5.7 0l78.4 29.7-81.3 31.1-81.2-31.1 78.4-29.7zm102 170.3-77.6 34.1V354.8l82.4-31.6v90.7c0 3.2-1.9 6-4.8 7.3z"/>
+  <text x="534" y="163" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Woche 1</text>
+  <text x="535" y="193" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Unterlagen</text>
+  <text x="535" y="223" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Forum</text>
+  <text x="535" y="253" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Test</text>
+  <text x="535" y="283" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Aufgabe</text>
+  <rect x="623" y="146" width="125" height="84" rx="5" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+  <text x="632" y="164" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#0F5456">Unterlagen</text>
+  <rect x="632" y="173" width="100" height="4" rx="2" fill="#C3CFCC"/>
+  <rect x="632" y="182" width="70" height="4" rx="2" fill="#C3CFCC"/>
+  <rect x="629" y="191" width="113" height="33" rx="3" fill="#DCE7E4"/>
+  <text x="635" y="205" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Skript.pdf</text>
+  <text x="635" y="220" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Folien.pdf</text>
+  <rect x="756" y="146" width="125" height="84" rx="5" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+  <text x="765" y="164" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#0F5456">Forum</text>
+  <rect x="765" y="173" width="100" height="4" rx="2" fill="#C3CFCC"/>
+  <rect x="765" y="182" width="70" height="4" rx="2" fill="#C3CFCC"/>
+  <rect x="762" y="191" width="113" height="33" rx="3" fill="#DCE7E4"/>
+  <text x="768" y="205" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Frage zu Kapitel 1</text>
+  <text x="768" y="220" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Lerngruppe</text>
+  <rect x="623" y="238" width="125" height="44" rx="5" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+  <text x="632" y="256" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#0F5456">Test</text>
+  <rect x="632" y="265" width="100" height="4" rx="2" fill="#C3CFCC"/>
+  <rect x="632" y="274" width="70" height="4" rx="2" fill="#C3CFCC"/>
+  <rect x="756" y="238" width="125" height="44" rx="5" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+  <text x="765" y="256" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#0F5456">Aufgabe</text>
+  <rect x="765" y="265" width="100" height="4" rx="2" fill="#C3CFCC"/>
+  <rect x="765" y="274" width="70" height="4" rx="2" fill="#C3CFCC"/>
+  <rect x="30" y="338" width="880" height="60" rx="8" fill="#DCE7E4"/>
+  <text x="48" y="373" font-family="'Roboto', sans-serif" font-size="14" font-weight="700" fill="#0F5456">Nur bei diesen beiden wählen Sie das "Layout":</text>
+  <rect x="440" y="350" width="44" height="9" rx="2" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+  <rect x="440" y="363" width="44" height="9" rx="2" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+  <rect x="440" y="376" width="44" height="9" rx="2" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+  <text x="496" y="373" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Einspaltig (nicht dargestellt)</text>
+  <rect x="740" y="350" width="20" height="9" rx="2" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+  <rect x="764" y="350" width="20" height="9" rx="2" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+  <rect x="740" y="363" width="20" height="9" rx="2" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+  <rect x="764" y="363" width="20" height="9" rx="2" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+  <rect x="740" y="376" width="20" height="9" rx="2" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+  <rect x="764" y="376" width="20" height="9" rx="2" fill="#FFFFFF" stroke="#126365" stroke-width="1"/>
+  <text x="796" y="373" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Zweispaltig</text>
+  <rect x="30" y="424" width="430" height="250" rx="10" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="48" y="452" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#126365">Eigene HTML-Seite</text>
+  <text x="48" y="473" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Die Seite, die Sie selbst gestaltet haben</text>
+  <rect x="48" y="486" width="394" height="172" rx="6" fill="#FFFFFF" stroke="#B9C6C3" stroke-width="1"/>
+  <rect x="49" y="487" width="112" height="170" rx="5" fill="#F3F4EF"/>
+  <rect x="53" y="498" width="104" height="24" rx="4" fill="#126365"/>
+  <path transform="translate(60 502) scale(0.03125)" fill="#FFFFFF" d="m290.8 48.6 78.4 29.7-81.2 31.2-81.2-31.2 78.4-29.7c1.8-.7 3.8-.7 5.7 0zM136 92.5v112.2c-1.3.4-2.6.8-3.9 1.3l-96 36.4C14.4 250.6 0 271.5 0 294.7v119.2c0 22.2 13.1 42.3 33.5 51.3l96 42.2c14.4 6.3 30.7 6.3 45.1 0L288 457.5l113.5 49.9c14.4 6.3 30.7 6.3 45.1 0l96-42.2c20.3-8.9 33.5-29.1 33.5-51.3V294.7c0-23.3-14.4-44.1-36.1-52.4l-96-36.4c-1.3-.5-2.6-.9-3.9-1.3V92.5c0-23.3-14.4-44.1-36.1-52.4L308 3.7c-12.8-4.8-26.9-4.8-39.7 0l-96 36.4C150.4 48.4 136 69.3 136 92.5zm256 118.1-82.4 31.2v-89.2L392 121v89.6zm-237.2 40.3 78.4 29.7-81.2 31.1-81.2-31.1 78.4-29.7c1.8-.7 3.8-.7 5.7 0zm18.8 204.4V354.8l82.4-31.6v95.9l-82.4 36.2zm247.6-204.4c1.8-.7 3.8-.7 5.7 0l78.4 29.7-81.3 31.1-81.2-31.1 78.4-29.7zm102 170.3-77.6 34.1V354.8l82.4-31.6v90.7c0 3.2-1.9 6-4.8 7.3z"/>
+  <text x="84" y="515" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Woche 1</text>
+  <text x="85" y="545" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Unterlagen</text>
+  <text x="85" y="575" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Forum</text>
+  <text x="85" y="605" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Test</text>
+  <text x="85" y="635" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Aufgabe</text>
+  <text x="175" y="516" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#0F5456">Willkommen in Woche 1!</text>
+  <rect x="175" y="528" width="110" height="72" rx="4" fill="#DCE7E4" stroke="#126365" stroke-width="1"/>
+  <path d="M183,592 l28,-36 l20,22 l14,-14 l30,28 z" fill="#126365"/><circle cx="261" cy="546" r="8" fill="#F2AF40"/>
+  <rect x="297" y="534" width="130" height="4" rx="2" fill="#C3CFCC"/>
+  <rect x="297" y="546" width="120" height="4" rx="2" fill="#C3CFCC"/>
+  <rect x="297" y="558" width="130" height="4" rx="2" fill="#C3CFCC"/>
+  <rect x="297" y="570" width="100" height="4" rx="2" fill="#C3CFCC"/>
+  <rect x="297" y="582" width="126" height="4" rx="2" fill="#C3CFCC"/>
+  <rect x="297" y="594" width="80" height="4" rx="2" fill="#C3CFCC"/>
+  <rect x="175" y="614" width="252" height="4" rx="2" fill="#C3CFCC"/>
+  <rect x="175" y="626" width="240" height="4" rx="2" fill="#C3CFCC"/>
+  <rect x="175" y="638" width="170" height="4" rx="2" fill="#C3CFCC"/>
+  <rect x="480" y="424" width="430" height="250" rx="10" fill="#FFFFFF" stroke="#126365" stroke-width="1.5"/>
+  <text x="498" y="452" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#126365">Keine Übersicht, erster sichtbarer Kursbaustein aktivieren</text>
+  <text x="498" y="473" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Statt "Woche 1" öffnet sich direkt "Unterlagen"</text>
+  <rect x="498" y="486" width="394" height="172" rx="6" fill="#FFFFFF" stroke="#B9C6C3" stroke-width="1"/>
+  <rect x="499" y="487" width="112" height="170" rx="5" fill="#F3F4EF"/>
+  <path transform="translate(510 502) scale(0.03125)" fill="#126365" d="m290.8 48.6 78.4 29.7-81.2 31.2-81.2-31.2 78.4-29.7c1.8-.7 3.8-.7 5.7 0zM136 92.5v112.2c-1.3.4-2.6.8-3.9 1.3l-96 36.4C14.4 250.6 0 271.5 0 294.7v119.2c0 22.2 13.1 42.3 33.5 51.3l96 42.2c14.4 6.3 30.7 6.3 45.1 0L288 457.5l113.5 49.9c14.4 6.3 30.7 6.3 45.1 0l96-42.2c20.3-8.9 33.5-29.1 33.5-51.3V294.7c0-23.3-14.4-44.1-36.1-52.4l-96-36.4c-1.3-.5-2.6-.9-3.9-1.3V92.5c0-23.3-14.4-44.1-36.1-52.4L308 3.7c-12.8-4.8-26.9-4.8-39.7 0l-96 36.4C150.4 48.4 136 69.3 136 92.5zm256 118.1-82.4 31.2v-89.2L392 121v89.6zm-237.2 40.3 78.4 29.7-81.2 31.1-81.2-31.1 78.4-29.7c1.8-.7 3.8-.7 5.7 0zm18.8 204.4V354.8l82.4-31.6v95.9l-82.4 36.2zm247.6-204.4c1.8-.7 3.8-.7 5.7 0l78.4 29.7-81.3 31.1-81.2-31.1 78.4-29.7zm102 170.3-77.6 34.1V354.8l82.4-31.6v90.7c0 3.2-1.9 6-4.8 7.3z"/>
+  <text x="534" y="515" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#2D2926">Woche 1</text>
+  <rect x="503" y="528" width="104" height="24" rx="4" fill="#126365"/>
+  <text x="535" y="545" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Unterlagen</text>
+  <text x="535" y="575" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Forum</text>
+  <text x="535" y="605" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Test</text>
+  <text x="535" y="635" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Aufgabe</text>
+  <text x="625" y="516" font-family="'Roboto', sans-serif" font-size="15" font-weight="700" fill="#0F5456">Unterlagen</text>
+  <rect x="625" y="526" width="180" height="4" rx="2" fill="#C3CFCC"/>
+  <rect x="625" y="542" width="254" height="28" rx="4" fill="#FFFFFF" stroke="#B9C6C3" stroke-width="1"/>
+  <rect x="634" y="548" width="12" height="16" rx="2" fill="#126365"/>
+  <text x="655" y="561" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Skript.pdf</text>
+  <rect x="625" y="576" width="254" height="28" rx="4" fill="#FFFFFF" stroke="#B9C6C3" stroke-width="1"/>
+  <rect x="634" y="582" width="12" height="16" rx="2" fill="#126365"/>
+  <text x="655" y="595" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Folien.pdf</text>
+  <rect x="625" y="610" width="254" height="28" rx="4" fill="#FFFFFF" stroke="#B9C6C3" stroke-width="1"/>
+  <rect x="634" y="616" width="12" height="16" rx="2" fill="#126365"/>
+  <text x="655" y="629" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Literatur.pdf</text>
+</svg>

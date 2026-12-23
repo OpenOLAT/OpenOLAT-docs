@@ -37,7 +37,7 @@ As a system administrator, you open the defaults under `Administration > Modules
 
 By default, "No overview, activate first visible course element" is selected: A new structure element directly opens the first course element. For the automatic overviews, "Layout" is set to "Two-column".
 
-If you choose "Custom HTML page" as the default, the course owners select the page themselves in each new structure element. Only then can it be published. On the course root node of a new course, this affects the whole course: Changes can be published as soon as a page is selected there.
+The default "Custom HTML page" is suitable if the chapters of your courses are to start with a page you design yourself. For this, authors select or create an individual HTML page in each new structure element and on the course root node of a new course. If this is not wanted in everyday work, they switch to a different presentation in one additional step in the tab "Overview": The presentation can be changed at any time and does not have to follow the default.
 
 ## Course element "Participant folder" {: #course_element_participant_folder}
 

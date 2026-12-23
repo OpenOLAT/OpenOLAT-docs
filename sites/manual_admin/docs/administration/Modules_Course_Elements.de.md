@@ -37,7 +37,7 @@ Als Systemadministrator:in öffnen Sie die Vorgaben unter `Administration > Modu
 
 Standardmässig ist "Keine Übersicht, erster sichtbarer Kursbaustein aktivieren" gewählt: Ein neuer Strukturbaustein öffnet direkt den ersten Kursbaustein. Für die automatischen Übersichten steht "Layout" auf "Zweispaltig".
 
-Wählen Sie "Eigene HTML-Seite" als Vorgabe, bestimmen die Kursbesitzer:innen die Seite in jedem neuen Strukturbaustein selbst. Erst danach lässt er sich publizieren. Am Kurshauptknoten eines neuen Kurses betrifft das den ganzen Kurs: Änderungen lassen sich publizieren, sobald dort eine Seite gewählt ist.
+Die Vorgabe "Eigene HTML-Seite" eignet sich, wenn die Kapitel Ihrer Kurse mit einer selbst gestalteten Seite beginnen sollen. Autor:innen wählen oder erstellen dafür in jedem neuen Strukturbaustein und am Kurshauptknoten eines neuen Kurses eine individuelle HTML-Seite. Ist das im Alltag nicht gewünscht, stellen sie in einem zusätzlichen Schritt im Tab "Übersicht" auf eine andere Darstellung um: Die Darstellung lässt sich jederzeit ändern und muss nicht der Vorgabe folgen.
 
 ## Kursbaustein "Teilnehmer:innen Ordner" {: #course_element_participant_folder}
 
