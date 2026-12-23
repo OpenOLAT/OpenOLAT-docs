@@ -4,31 +4,38 @@
 
     Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Aktivierung.
 
-Mit der Integration holen Benutzer:innen Dateien aus SharePoint und OneDrive nach OpenOlat und legen, je nach Konfiguration, Dateien aus OpenOlat dort ab. SharePoint und OneDrive erscheinen als Buttons im Dialog "Dateien hinzufügen", etwa in Ordnern im File Hub, im Media Center, in Projekten und bei Kommentaren, und beim Kopieren einer Datei aus OpenOlat. Voraussetzung ist, dass Ihre Organisation die erforderlichen Lizenzen von Microsoft hat.
+Mit der Integration holen Benutzer:innen Dateien aus SharePoint und OneDrive nach OpenOlat und legen Dateien aus OpenOlat dort ab. Zum Holen erscheinen die Buttons "SharePoint" und "OneDrive" im Dialog "Dateien hinzufügen", etwa in Ordnern im File Hub, im Media Center, in Projekten und bei Kommentaren. Zum Ablegen erscheinen sie beim Kopieren einer Datei aus OpenOlat, für SharePoint mit eingeschaltetem Feld "[Hochladen](#upload)".
 
 
 ## SharePoint [:octicons-tag-16:{ title="ab Release 19.0.0 (OO-7510)" }](https://track.frentix.com/issue/OO-7510){:target="_blank"} {: #sharepoint}
 
-Die Anmeldung über "Microsoft Azure AD" (Single Sign-on, SSO), Microsoft Teams und SharePoint nutzen dieselbe App bei Microsoft: die App, die Sie für den Cloud-Login "Microsoft Azure Active Directory" registrieren, siehe [Cloud-Login: Microsoft Azure Active Directory](Login_Cloud_Login.de.md#azure).
+SharePoint nutzt die App bei Microsoft, die für den Cloud-Login "Microsoft Azure Active Directory" registriert ist, siehe [Cloud-Login: Microsoft Azure Active Directory](Login_Cloud_Login.de.md#azure). Über dieselbe App laufen die Anmeldung mit dem Microsoft-Konto (Single Sign-on, SSO) und Microsoft Teams. Auf der Login-Seite von OpenOlat heisst dieser Cloud-Login "Microsoft Azure AD". Bei Microsoft finden Sie den Dienst unter dem Namen Microsoft Entra ID.
 
 
 ### Voraussetzung
 
-Voraussetzung für SharePoint ist die Anmeldung über "Microsoft Azure AD": OpenOlat greift mit dem Microsoft-Konto der angemeldeten Person auf die Dateien zu. SharePoint und OneDrive erscheinen deshalb nur für Personen, die sich über "Microsoft Azure AD" angemeldet haben. Microsoft hat den Dienst Azure Active Directory in Microsoft Entra ID umbenannt. Für SharePoint ergänzen Sie in derselben App nur die entsprechenden Berechtigungen.
+Voraussetzung für SharePoint ist die Anmeldung über "Microsoft Azure AD": OpenOlat greift mit dem Microsoft-Konto der angemeldeten Person auf die Dateien zu. SharePoint und OneDrive erscheinen deshalb nur für Personen, die sich über "Microsoft Azure AD" angemeldet haben. Wer sich sonst mit Benutzername und Passwort von OpenOlat anmeldet, wählt dafür auf der Login-Seite "Microsoft Azure AD".
 
-!!! tip "Tipp"
-
-    Bei dieser Gelegenheit lässt sich auch "Office for the web" einschalten, mit dem Personen Word-, Excel- und PowerPoint-Dateien direkt im Browser anzeigen und bearbeiten. Dafür braucht die App bei Microsoft keine Änderung. Sie schalten es in der System-Administration ein unter `Administration > Externe Werkzeuge > Dokumenteneditoren`, Tab "Office for the web", siehe [Externe Werkzeuge: Dokumenteneditoren](External_Tools_-_Administration/index.de.md#dokumenteneditoren).
+Die App bei Microsoft richtet die Administration Ihres Mandanten bei Microsoft ein, samt den Berechtigungen für SharePoint und OneDrive. Der Mandant ist die Microsoft-365-Umgebung Ihrer Organisation.
 
 
 ### Abfolge der Konfiguration
 
-1. Registrieren Sie OpenOlat bei Microsoft als App, siehe [Cloud-Login: Microsoft Azure Active Directory](Login_Cloud_Login.de.md#azure).
-2. Ergänzen Sie bei Microsoft in der App die Berechtigungen für die Anmeldung und für SharePoint. Nutzen Sie das Modul Microsoft Teams und dessen Funktion "Terminaufzeichnung", kommen die Berechtigungen für Teams dazu, siehe [Modul Microsoft Teams: Voraussetzungen](Teams_module.de.md#prerequisites).
-3. Erzeugen Sie bei Microsoft den geheimen Clientschlüssel für OpenOlat, in OpenOlat heisst das Feld dafür "Client secret", siehe [Cloud-Login: Geheimen Clientschlüssel bei Microsoft erzeugen](Login_Cloud_Login.de.md#azure_client_secret).
-4. Fügen Sie in OpenOlat im Cloud-Login "Microsoft Azure Active Directory" hinzu und tragen Sie "Client ID" und "Client secret" ein. Den Cloud-Login finden Sie in der System-Administration unter `Administration > Login > Cloud-Login`.
-5. Melden Sie sich selbst über "Microsoft Azure AD" bei OpenOlat an. Die Suche nach Sites im nächsten Schritt läuft mit diesem Konto.
-6. Schalten Sie in OpenOlat das Modul "Microsoft SharePoint / OneDrive" ein und tragen Sie die Sites ein, die Personen sehen sollen, siehe [Konfiguration von Microsoft SharePoint Integration](#sharepoint_config).
+Für die Anbindung tauschen Sie mit der Administration Ihres Mandanten vier Angaben aus. Von Microsoft erhalten Sie "Client ID", "Client secret" und "Verzeichnis-ID (Mandant)" und tragen sie in OpenOlat ein. Von OpenOlat geht die "Umleitungs-URI" an Microsoft, die Adresse, an die Microsoft eine Person nach der Anmeldung zurückschickt.
+
+1. Lassen Sie OpenOlat bei Microsoft als App registrieren. Sie erhalten dann die "Client ID", die Kennung dieser App, und die "Verzeichnis-ID (Mandant)", die Kennung Ihres Mandanten, siehe [Cloud-Login: Microsoft Azure Active Directory](Login_Cloud_Login.de.md#azure).
+2. Geben Sie die "Umleitungs-URI" weiter, damit sie bei Microsoft in der App eingetragen wird. OpenOlat zeigt sie von Anfang an in der System-Administration unter `Administration > Login > Cloud-Login` im Abschnitt "Login via OAuth, Cloud-Dienste und soziale Netzwerke". Ein Klick in das Feld markiert die Adresse zum Kopieren. Jede Installation von OpenOlat hat ihre eigene Umleitungs-URI. Wenn Sie eine Test- und eine Produktivinstanz anbinden, geben Sie beide Adressen weiter, siehe [Cloud-Login: Umleitungs-URI bei Microsoft eintragen](Login_Cloud_Login.de.md#azure_redirect_uri).
+3. Lassen Sie bei Microsoft den geheimen Clientschlüssel für OpenOlat erzeugen. Mit ihm und der "Client ID" weist sich OpenOlat bei Microsoft aus. In OpenOlat heisst das Feld dafür "Client secret", siehe [Cloud-Login: Geheimen Clientschlüssel bei Microsoft erzeugen](Login_Cloud_Login.de.md#azure_client_secret).
+4. Fügen Sie in OpenOlat unter `Administration > Login > Cloud-Login` über das Menü "Weitere Aktionen" den Eintrag "Microsoft Azure Active Directory" hinzu, siehe [Cloud-Login: Identitätsanbieter hinzufügen](Login_Cloud_Login.de.md#add_provider).
+5. Tragen Sie im neuen Abschnitt die Pflichtfelder "Client ID" und "Client secret" ein. Tragen Sie auch die "Verzeichnis-ID (Mandant)" ein, damit sich nur Personen Ihres Mandanten anmelden. Dieses Feld ist freiwillig: Bleibt es leer, steht die Anmeldung allen Personen mit einem Microsoft-365-Konto offen, siehe [Cloud-Login: Mandant bei Microsoft nachschlagen](Login_Cloud_Login.de.md#azure_tenant). Klicken Sie danach auf "Speichern".
+6. Melden Sie sich selbst über "Microsoft Azure AD" bei OpenOlat an. Die Suche nach Sites im nächsten Schritt läuft mit diesem Konto. Stimmen E-Mail-Adresse oder Anmeldename überein, verknüpft OpenOlat die Anmeldung mit Ihrem bestehenden Konto, und Sie behalten Ihre Rollen, siehe [Cloud-Login: Erster Login und neue Konten](Login_Cloud_Login.de.md#first_login).
+7. Schalten Sie unter `Administration > Externe Werkzeuge > Microsoft SharePoint / OneDrive` das Modul und "SharePoint" ein und fügen Sie die Sites (bei Microsoft "SharePoint-Websites") hinzu, die Personen sehen sollen, siehe [Konfiguration von Microsoft SharePoint Integration](#sharepoint_config).
+
+Ist auch das Modul "Microsoft Teams" eingeschaltet, kommen Berechtigungen für Teams dazu. OpenOlat fragt sie bei der Anmeldung über "Microsoft Azure AD" selbst ab, siehe [Modul Microsoft Teams: Voraussetzungen](Teams_module.de.md#prerequisites).
+
+!!! tip "Tipp"
+
+    Mit "Office for the web" bearbeiten Ihre Benutzer:innen Word-, Excel- und PowerPoint-Dateien direkt im Browser. Es hat eine eigene Konfiguration, unabhängig von der App aus dem Cloud-Login. Sie schalten es in der System-Administration ein unter `Administration > Externe Werkzeuge > Dokumenteneditoren`, Tab "Office for the web", siehe [Externe Werkzeuge: Dokumenteneditoren](External_Tools_-_Administration/index.de.md#dokumenteneditoren).
 
 
 ### Konfiguration von Microsoft SharePoint Integration {: #sharepoint_config}
