@@ -33,13 +33,15 @@ The course element "HTML page" provides you with an HTML editor that you can als
 
 How to assign a page to the course element is described on the page [Course element "HTML page"](../learningresources/Course_Element_HTML_Page.md#tab_page_content).
 
-In the editor you find the button "Add/edit video" in the toolbar. The button is an icon whose name you see when you point at it with the mouse. When the cursor is in the text of the editor, you move into the toolbar with Alt+F10, on a Mac with Option+F10. The button is the first in the group with the buttons for inserting, for example images and links: with the Tab key you jump from group to group, with the arrow keys within the group to the button. A screen reader announces its name. How to operate the editor with the keyboard is described on [Accessibility: Basic principles](Accessibility_Principals.md#tab_order).
+In the editor you find the button "Add/edit video" in the toolbar. The button is an icon whose name you see when you point at it with the mouse.
 
-![Button Add/edit video in the toolbar of the HTML editor](assets/video_button.png){ class="shadow lightbox" title="HTML editor in the course element HTML page" }
+![Button Add/edit video as the first icon in the second row of the toolbar: here you insert a video into the HTML page](assets/video_in_html_pages_button_v1_en.png){ class="shadow lightbox" title="HTML editor in the course element HTML page · 2026.12.23" }
 
-The button opens the dialog "Movies". In the tab "General", select the kind of integration under "Type". Under "Address", enter the link to the video or upload a file. Under "Size", define the width and height of the player in pixels. With "Save" you insert the video into the page. Then save the HTML page in the editor with "Save" or "Save and close".
+The button opens the dialog "Add/edit video". In the tab "General", select the kind of integration under "Type". Under "Address", enter the link to the video or upload a file with the icon to the right of the field. Under "Size", define the width and height of the player in pixels. With "Save" you insert the video into the page. Then save the HTML page in the editor with "Save" or "Save and close". The section [YouTube](#youtube) shows a completed dialog.
 
 To change an inserted video, click it in the editor and then click the button "Add/edit video". The dialog opens with the details of this video.
+
+You reach the button with the keyboard as follows: When the cursor is in the text of the editor, you move into the toolbar with Alt+F10, on a Mac with Option+F10. With the Tab key you jump from group to group, with the arrow keys from button to button. The button "Add/edit video" is the first in the group with the buttons for inserting, for example images and links. A screen reader announces its name. How to operate the editor with the keyboard is described on [Accessibility: Basic principles](Accessibility_Principals.md#tab_order).
 
 !!! tip "Tip"
 
@@ -52,7 +54,7 @@ In practice, the mp4 (or MPEG-4) container with the H.264 video codec for video 
 
 The following options are available to you:
 
-![Selection list Type with the seven entries Video, Sound, YouTube, Vimeo, Nanoo.tv, http (pseudo) streaming server and rtmp streaming server](assets/Video_Audio_Typen_DE.png){ class="shadow lightbox" title="Field Type in the dialog Movies" }
+![Selection list Type with the seven entries Video, Sound, YouTube, Vimeo, Nanoo.tv, http (pseudo) streaming server and rtmp streaming server: here you choose where the video or audio file comes from](assets/video_in_html_pages_types_v1_en.png){ class="shadow lightbox" title="Field Type in the dialog Add/edit video · 2026.12.23" }
 
 | Option | Description |
 |---|---|
@@ -91,42 +93,37 @@ For an audio file without video, select the option "Sound (.MP3, .AAC)" under "T
 
 ### YouTube
 
-YouTube videos are linked directly, i.e. the selection box for uploading a file is not required here. Videos can be directly integrated with this configuration.
+You integrate a YouTube video via its link. In the editor, open the dialog with the button "Add/edit video", select the option "YouTube" under "Type" and enter the link to the video under "Address".
 
-![Type YouTube with a youtu.be link in the field Address, start image logo.png under Preview and size 400 by 300 pixels](assets/youtube_embed_DE.png){ class="shadow lightbox" title="Dialog Movies" }
+![Type YouTube and a youtu.be link in the field Address: these two entries are enough to integrate a YouTube video](assets/video_in_html_pages_youtube_v1_en.png){ class="shadow lightbox" title="Dialog Add/edit video · 2026.12.23" }
 
-Use a direct link to the video as "Address", available under the link "Share".
+On YouTube, you find the link to the video under "Share".
 
 ![Short link youtu.be, below it the option Start at for a start time](assets/youtube_share.png){ class="shadow lightbox" title="Share tab of a YouTube video" }
 
 ### Vimeo
 
-Vimeo videos are also linked directly in OpenOlat. Enter the link of the desired video under "Address".
+You also integrate a Vimeo video via its link. In the dialog "Add/edit video", select the option "Vimeo" under "Type" and enter the link to the video under "Address".
 
-![Type Vimeo with a vimeo.com link in the field Address and video preview](assets/vimeo_embed_DE.png){ class="shadow lightbox" title="Dialog Movies" }
+![Type Vimeo and a vimeo.com link in the field Address: these two entries are enough to integrate a Vimeo video](assets/video_in_html_pages_vimeo_v1_en.png){ class="shadow lightbox" title="Dialog Add/edit video · 2026.12.23" }
 
-You will find a direct link to the Vimeo video under the link "Share".
+On Vimeo, click "Share". The field "Link" contains the link to the video.
 
 ![Field Link with the video address, next to it Social, Add email and Embed](assets/vimeo_share_DE.png){ class="shadow lightbox" title="Vimeo dialog Share this video" }
 
 ### Nanoo.tv [:octicons-tag-16:{ title="from Release 12.5.5 (OO-3413)" }](https://track.frentix.com/issue/OO-3413)
 
-Videos from the platform [Nanoo.tv](https://portal.nanoo.tv/) can be linked directly. A Nanoo.tv account is required to use and view the videos.
+You also integrate a video from the platform [Nanoo.tv](https://portal.nanoo.tv/) via its link. In the dialog "Add/edit video", select the option "Nanoo.tv" under "Type" and enter the link to the video under "Address". A Nanoo.tv account is required to use and view the videos.
 
-![Type Nanoo.tv with a nanoo.tv/link/n link in the field Address, size 384 by 216 pixels and video preview](assets/Nanoo_tv_DE.png){ class="shadow lightbox" title="General tab in the dialog Movies" }
+![Type Nanoo.tv and a nanoo.tv link in the field Address: these two entries are enough to integrate a Nanoo.tv video](assets/video_in_html_pages_nanoo_v1_en.png){ class="shadow lightbox" title="General tab in the dialog Add/edit video · 2026.12.23" }
 
-The URL can be used to control, independently of the browser, whether the video starts automatically or not. To do this, the URL behind /link/ must be adapted accordingly.
-
-* start automatically with "n": `https://www.nanoo.tv/link/n/sdxpLoaC`
-* start manually with "v": `https://www.nanoo.tv/link/v/sdxpLoaC`
-
-The settings in the "Advanced" tab do not work here.
+If the video is to start by itself when the page is opened, select the option "Start immediately" in the tab "Advanced". OpenOlat then calls up the video at Nanoo.tv with automatic start. The letter after `/link/` in the address does not matter for this. The other settings "Start" and "Repeat" have no effect with Nanoo.tv.
 
 ### http (pseudo) streaming server (only .FLV)
 
 This function can be used to integrate Flash movies in .flv format. If the films are exported correctly at the point of origin, they contain an index. With the help of this table of contents, you can also quickly jump to any point within the film; the film does not have to be loaded completely first. This is not real streaming, for which a corresponding streaming software must also be installed on the server.
 
-The address of the server must be entered in the "Streaming server" field. The address of the actual film is entered under "Address".
+The address of the server must be entered in the "Streaming server" field.
 
 !!! warning "Attention"
 

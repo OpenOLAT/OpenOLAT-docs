@@ -33,13 +33,15 @@ Im Kursbaustein "HTML-Seite" steht Ihnen ein HTML-Editor zur Verfügung, über d
 
 Wie Sie dem Kursbaustein eine Seite zuweisen, beschreibt die Seite [Kursbaustein "HTML-Seite"](../learningresources/Course_Element_HTML_Page.de.md#tab_page_content).
 
-Im Editor finden Sie in der Werkzeugleiste den Button "Video hinzufügen / editieren". Der Button ist ein Symbol, dessen Namen Sie sehen, wenn Sie mit der Maus darauf zeigen. Steht der Cursor im Text des Editors, gelangen Sie mit Alt+F10 in die Werkzeugleiste, auf dem Mac mit Option+F10. Der Button steht als erster in der Gruppe mit den Buttons zum Einfügen, etwa von Bildern und Links: Mit der Tab-Taste springen Sie von Gruppe zu Gruppe, mit den Pfeiltasten innerhalb der Gruppe zum Button. Ein Screenreader sagt seinen Namen an. Wie Sie den Editor mit der Tastatur bedienen, beschreibt [Barrierefreiheit: Grundsätze](Accessibility_Principals.de.md#tab_order).
+Im Editor finden Sie in der Werkzeugleiste den Button "Video hinzufügen / editieren". Der Button ist ein Symbol, dessen Namen Sie sehen, wenn Sie mit der Maus darauf zeigen.
 
-![Button Video hinzufügen / editieren in der Werkzeugleiste des HTML-Editors](assets/video_button.png){ class="shadow lightbox" title="HTML-Editor im Kursbaustein HTML-Seite" }
+![Button Video hinzufügen / editieren als erstes Symbol der zweiten Zeile in der Werkzeugleiste: Hier fügen Sie ein Video in die HTML-Seite ein](assets/video_in_html_pages_button_v1_de.png){ class="shadow lightbox" title="HTML-Editor im Kursbaustein HTML-Seite · 2026.12.23" }
 
-Der Button öffnet einen Dialog mit dem englischen Titel "Movies". Im Tab "Allgemein" wählen Sie unter "Typ" die Art der Einbindung. Unter "Adresse" geben Sie den Link zum Video ein oder laden eine Datei hoch. Unter "Grösse" legen Sie Breite und Höhe des Players in Pixeln fest. Mit "Speichern" fügen Sie das Video in die Seite ein. Danach speichern Sie die HTML-Seite im Editor mit "Speichern" oder "Speichern und schliessen".
+Der Button öffnet den Dialog "Video hinzufügen / editieren". Im Tab "Allgemein" wählen Sie unter "Typ" die Art der Einbindung. Unter "Adresse" geben Sie den Link zum Video ein oder laden über das Symbol rechts vom Feld eine Datei hoch. Unter "Grösse" legen Sie Breite und Höhe des Players in Pixeln fest. Mit "Speichern" fügen Sie das Video in die Seite ein. Danach speichern Sie die HTML-Seite im Editor mit "Speichern" oder "Speichern und schliessen". Einen ausgefüllten Dialog zeigt der Abschnitt [YouTube](#youtube).
 
 Um ein eingefügtes Video zu ändern, klicken Sie es im Editor an und danach den Button "Video hinzufügen / editieren". Der Dialog öffnet sich mit den Angaben dieses Videos.
+
+Mit der Tastatur erreichen Sie den Button so: Steht der Cursor im Text des Editors, gelangen Sie mit Alt+F10 in die Werkzeugleiste, auf dem Mac mit Option+F10. Mit der Tab-Taste springen Sie von Gruppe zu Gruppe, mit den Pfeiltasten von Button zu Button. Der Button "Video hinzufügen / editieren" steht als erster in der Gruppe mit den Buttons zum Einfügen, etwa von Bildern und Links. Ein Screenreader sagt seinen Namen an. Wie Sie den Editor mit der Tastatur bedienen, beschreibt [Barrierefreiheit: Grundsätze](Accessibility_Principals.de.md#tab_order).
 
 !!! tip "Tipp"
 
@@ -52,7 +54,7 @@ In der Praxis hat sich der mp4 (oder MPEG-4) Container mit dem H.264 Video-Codec
 
 Die folgenden Optionen stehen Ihnen zur Verfügung:
 
-![Auswahlliste Typ mit den sieben Einträgen Video, Musik, YouTube, Vimeo, Nanoo.tv, http (pseudo) Streamingserver und rtmp Streamingserver](assets/Video_Audio_Typen_DE.png){ class="shadow lightbox" title="Feld Typ im Dialog Movies" }
+![Auswahlliste Typ mit den sieben Einträgen Video, Musik, YouTube, Vimeo, Nanoo.tv, http (pseudo) Streamingserver und rtmp Streamingserver](assets/Video_Audio_Typen_DE.png){ class="shadow lightbox" title="Feld Typ im Dialog Video hinzufügen / editieren" }
 
 | Option | Beschreibung |
 |---|---|
@@ -91,42 +93,37 @@ Für eine reine Audio-Datei wählen Sie unter "Typ" die Option "Musik (.MP3)". I
 
 ### YouTube
 
-YouTube Videos werden direkt verlinkt, d.h. die Auswahlbox für das Hochladen einer Datei wird hier nicht benötigt. Videos können mit dieser Konfiguration direkt integriert werden.
+Ein Video von YouTube binden Sie über seinen Link ein. Öffnen Sie im Editor den Dialog mit dem Button "Video hinzufügen / editieren", wählen Sie unter "Typ" die Option "YouTube" und geben Sie unter "Adresse" den Link zum Video ein.
 
-![Typ YouTube mit einem youtu.be-Link im Feld Adresse, Startbild logo.png unter Vorschau und Grösse 400 mal 300 Pixel](assets/youtube_embed_DE.png){ class="shadow lightbox" title="Dialog Movies" }
+![Typ YouTube und ein youtu.be-Link im Feld Adresse: Diese zwei Angaben genügen, um ein YouTube-Video einzubinden](assets/video_in_html_pages_youtube_v1_de.png){ class="shadow lightbox" title="Dialog Video hinzufügen / editieren · 2026.12.23" }
 
-Benutzen Sie als "Adresse" einen direkten Link zu dem Video, erhältlich unter dem Link "Teilen".
+Den Link zum Video finden Sie bei YouTube unter "Teilen".
 
 ![Kurzlink youtu.be, darunter die Option Start um für eine Startzeit](assets/youtube_share.png){ class="shadow lightbox" title="Tab Teilen eines YouTube-Videos" }
 
 ### Vimeo
 
-Vimeo Videos werden in OpenOlat ebenfalls direkt verlinkt. Unter "Adresse" geben Sie den Link des gewünschten Videos ein.
+Auch ein Video von Vimeo binden Sie über seinen Link ein. Wählen Sie im Dialog "Video hinzufügen / editieren" unter "Typ" die Option "Vimeo" und geben Sie unter "Adresse" den Link zum Video ein.
 
-![Typ Vimeo mit einem vimeo.com-Link im Feld Adresse und Videovorschau](assets/vimeo_embed_DE.png){ class="shadow lightbox" title="Dialog Movies" }
+![Typ Vimeo und ein vimeo.com-Link im Feld Adresse: Diese zwei Angaben genügen, um ein Vimeo-Video einzubinden](assets/video_in_html_pages_vimeo_v1_de.png){ class="shadow lightbox" title="Dialog Video hinzufügen / editieren · 2026.12.23" }
 
-Einen direkten Link zum Vimeo-Video finden Sie unter dem Link "Share".
+Klicken Sie bei Vimeo auf "Share". Das Feld "Link" enthält den Link zum Video.
 
 ![Feld Link mit der Videoadresse, daneben Sozial, E-Mail hinzufügen und Einbetten](assets/vimeo_share_DE.png){ class="shadow lightbox" title="Vimeo-Dialog Dieses Video teilen" }
 
 ### Nanoo.tv [:octicons-tag-16:{ title="ab Release 12.5.5 (OO-3413)" }](https://track.frentix.com/issue/OO-3413)
 
-Videos von der Plattform [Nanoo.tv](https://portal.nanoo.tv/) können direkt verlinkt werden. Für die Nutzung und Anzeige der Videos ist ein Nanoo.tv-Account notwendig.
+Auch ein Video von der Plattform [Nanoo.tv](https://portal.nanoo.tv/) binden Sie über seinen Link ein. Wählen Sie im Dialog "Video hinzufügen / editieren" unter "Typ" die Option "Nanoo.tv" und geben Sie unter "Adresse" den Link zum Video ein. Für die Nutzung und Anzeige der Videos ist ein Nanoo.tv-Account notwendig.
 
-![Typ Nanoo.tv mit einem nanoo.tv/link/n-Link im Feld Adresse, Grösse 384 mal 216 Pixel und Videovorschau](assets/Nanoo_tv_DE.png){ class="shadow lightbox" title="Tab Allgemein im Dialog Movies" }
+![Typ Nanoo.tv und ein nanoo.tv-Link im Feld Adresse: Diese zwei Angaben genügen, um ein Nanoo.tv-Video einzubinden](assets/video_in_html_pages_nanoo_v1_de.png){ class="shadow lightbox" title="Tab Allgemein im Dialog Video hinzufügen / editieren · 2026.12.23" }
 
-Über die URL kann unabhängig vom Browser gesteuert werden, ob das Video sofort automatisch startet oder nicht. Dafür muss die URL hinter /link/ entsprechend angepasst werden.
-
-* automatisch starten mit "n": `https://www.nanoo.tv/link/n/sdxpLoaC`
-* manuell starten mit "v": `https://www.nanoo.tv/link/v/sdxpLoaC`
-
-Die Einstellungen im Tab "Erweitert" funktionieren hier nicht.
+Soll das Video beim Öffnen der Seite von selbst starten, wählen Sie im Tab "Erweitert" die Option "Sofort starten". OpenOlat ruft das Video dann bei Nanoo.tv mit automatischem Start auf. Der Buchstabe hinter `/link/` in der Adresse spielt dafür keine Rolle. Die übrigen Einstellungen "Startposition" und "Wiederholen" wirken bei Nanoo.tv nicht.
 
 ### http (pseudo) Streamingserver (nur .FLV)
 
 Mit dieser Funktion können Flash-Filme im Format .flv integriert werden. Wenn die Filme am Ursprungsort richtig exportiert werden, enthalten sie eine Indexierung. Mit Hilfe dieses Inhaltsverzeichnisses kann man auch innerhalb des Films schnell an eine beliebige Stelle springen, der Film muss nicht erst komplett geladen werden. Es handelt sich dabei nicht um ein richtiges Streaming, bei diesem muss auch auf dem Server eine entsprechende Streaming-Software installiert sein.
 
-In das Feld "Streamingserver" muss die Adresse des Servers eingegeben werden. Unter "Adresse" wird die Adresse des eigentlichen Films eingegeben.
+In das Feld "Streamingserver" muss die Adresse des Servers eingegeben werden.
 
 !!! warning "Achtung"
 
