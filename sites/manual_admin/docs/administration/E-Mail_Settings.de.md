@@ -36,15 +36,15 @@ Ist diese Option ausgeschaltet, können mehrere Konten dieselbe E-Mail-Adresse h
 
 OpenOlat verfügt über ein internes Postfach, das alle in OpenOlat gesendeten und empfangenen E-Mails im persönlichen Postfach jeder Person auflistet: [Persönliche Werkzeuge: E-Mail](../../manual_user/personal_menu/E-Mail.de.md). Das OpenOlat Postfach ist eine optionale Komponente.
 
-### OpenOlat Postfach aktivieren
+### Internes Postfach aktivieren
 
   * Ist das OpenOlat Postfach ausgeschaltet, so werden alle in OpenOlat erstellten E-Mails ausschliesslich an die persönliche E-Mail-Adresse versandt. Das OpenOlat Postfach ist in den persönlichen Werkzeugen nicht sichtbar.
   * Ist das OpenOlat Postfach eingeschaltet, so werden alle empfangenen und gesendeten E-Mails im persönlichen Postfach jeder Person aufgelistet.
 
-Unter "Standardeinstellung für E-Mail Versand" legen Sie als Systemadministrator:in das Standardverhalten fest. Die Auswahl lässt sich ändern, wenn "OpenOlat Postfach aktivieren" gewählt ist. Zur Wahl stehen:
+Unter "Standardeinstellung für E-Mail Versand" legen Sie als Systemadministrator:in das Standardverhalten fest. Die Auswahl lässt sich ändern, wenn "Internes Postfach aktivieren" gewählt ist. Zur Wahl stehen:
 
-  * "E-Mails an das interne OpenOlat Postfach zustellen"
-  * "E-Mails an das interne OpenOlat Postfach und die persönliche E-Mail Adresse zustellen"
+  * "E-Mails an das interne Postfach zustellen"
+  * "E-Mails an das interne Postfach und die persönliche E-Mail-Adresse zustellen"
 
 Jede Person kann zudem in ihren persönlichen [Einstellungen](../../manual_user/personal_menu/Settings.de.md#mail_delivery) unter "E-Mail Versand" selbst festlegen, wohin OpenOlat ihre E-Mails zustellt: `Persönliches Menü > Einstellungen > Tab "System"`. Diese eigene Wahl überschreibt Ihre Standardeinstellung. Die Standardeinstellung gilt nur für die Personen, die selbst noch keine Wahl getroffen haben. Ohne gültige E-Mail-Adresse im Profil findet in keinem Fall eine Zustellung nach aussen statt.
 
@@ -59,18 +59,66 @@ Für den Posteingang und den Postausgang legen Sie getrennt fest, was eine Perso
 
 ## E-Mail-Vorlage {: #template}
 
-OpenOlat versendet für verschiedene Ereignisse E-Mails, und zwar als HTML-Mails mit Formatierung. Mit der E-Mail Vorlage passen Sie das allgemeine Aussehen dieser E-Mails an, etwa an das Erscheinungsbild Ihrer Organisation.
+Sollen die E-Mails aus OpenOlat zum Erscheinungsbild Ihrer Organisation passen, ändern Sie als Systemadministrator:in die E-Mail-Vorlage. Sie ist der HTML-Rahmen, in den OpenOlat jede E-Mail setzt, und bestimmt das Aussehen aller E-Mails. Sie finden sie in der System-Administration unter:<br>
+`Administration > Core-Konfiguration > E-Mail > Segment "E-Mail-Vorlage"`
 
-Die E-Mail Vorlage gilt für alle E-Mails und steuert nur deren Aussehen, nicht deren Text. Den Text einer einzelnen E-Mail legen Sie dort fest, wo die E-Mail entsteht: [Texte einzelner E-Mails](#mail_texts).
+Den Text einer einzelnen E-Mail legen Sie dort fest, wo die E-Mail entsteht ([Texte einzelner E-Mails](#mail_texts)), oder im Sprachanpassungswerkzeug ([Texte der System-E-Mail-Vorlagen](#system_mails)).
 
-Die folgenden Variablen müssen in der Vorlage vorkommen:
+Eine versendete E-Mail besteht aus vier Teilen: Die Vorlage nimmt den Text der E-Mail und die Fusszeile auf, das CSS (Formatangaben für HTML) liefert Schriften und Farben.
 
-  *  **$content**: Wird ersetzt mit dem eigentlichen Inhalt der E-Mail. Der Inhalt ist in der Regel an die Sprache der Empfänger:in angepasst.
-  *  **$footer**: Wird ersetzt mit der Fusszeile. Die Fusszeile ist an die Sprache der Empfänger:in angepasst und lässt sich mit dem Sprachanpassungswerkzeug für jede Sprache ändern (Übersetzungsschlüssel `footer.no.userdata` und `footer.with.userdata` im Paket `org.olat.core.util.mail`).
+![CSS, Vorlage, Text und Fusszeile ergeben zusammen die versendete E-Mail](assets/e-mail_settings_template_structure_v1_de.svg){ class="shadow lightbox" title="Aufbau einer versendeten E-Mail · 2026.12.23" }
+
+### E-Mail-Vorlage bearbeiten {: #edit_template}
+
+Im Feld "E-Mail-Vorlage" ändern Sie den HTML-Code der Vorlage. Zwei Variablen müssen darin vorkommen. OpenOlat ersetzt sie beim Versand:
+
+  * **$content**: der Text der E-Mail. Er ist in der Regel an die Sprache der Empfänger:in angepasst.
+  * **$footer**: die Fusszeile. Verschickt eine Person die E-Mail, erscheint die Fusszeile in der Sprache dieser Person. Den Text der Fusszeile ändern Sie für jede Sprache mit dem [Sprachanpassungswerkzeug](../../manual_how-to/language_adaption_tool/language_adaption_tool.de.md) (Übersetzungsschlüssel `footer.no.userdata` und `footer.with.userdata` im Paket `org.olat.core.util.mail`).
+
+!!! warning "Achtung"
+
+    Prüfen Sie vor dem Speichern, ob `$content` in der Vorlage steht. Fehlt die Variable, kommt die E-Mail ohne ihren Text an, nur mit Betreff und Fusszeile. OpenOlat warnt weder beim Speichern noch beim Versand.
+
+Kopieren Sie die Vorlage vor grösseren Änderungen in eine Textdatei. Daraus stellen Sie den früheren Stand wieder her. Mit "Speichern" gilt die geänderte Vorlage für alle E-Mails, die OpenOlat danach versendet.
+
+### Schriften und Farben der E-Mails {: #template_css}
+
+Schriften, Farben und das Aussehen der Buttons in den E-Mails stammen aus dem Theme, das auch das Aussehen Ihrer ganzen Instanz festlegt. Das Feld "CSS" über der Vorlage zeigt diese Formate zum Nachschlagen. Es ist schreibgeschützt, weil die Formate zum Theme gehören.
+
+Jedes Format gehört zu einer Klasse, einem Namen, den Sie einem HTML-Element geben, zum Beispiel `<div class="o_email_content">$content</div>`. Damit die Formate in Ihrer Vorlage wirken, verwenden Sie diese Klassen im HTML-Code:
+
+| Klasse | Wofür |
+|---|---|
+| `o_email_body` | Rahmen um die ganze E-Mail, die übrigen Klassen stehen darin |
+| `o_email_content` | Bereich mit dem Text der E-Mail (`$content`) |
+| `o_email_footer` | Bereich mit der Fusszeile (`$footer`) |
+| `o_email_button` | Link, der als Button erscheint |
+
+Das CSS wechselt mit dem Theme. Ein anderes installiertes Theme wählen Sie auf der Seite [Customizing: Darstellung](Customizing_Layout.de.md#layout) in der Liste "Systemlayout". Damit ändern Sie das Aussehen der ganzen Instanz. Ein angepasstes Theme bringt eigene Formate für die E-Mails mit. Dafür wenden Sie sich bei gehosteten Instanzen an den Betreiber.
+
+### Vorschau der E-Mail {: #template_preview}
+
+Wie eine E-Mail mit Ihrer Vorlage aussieht, prüfen Sie am Bildschirm: Klicken Sie unter dem Feld "E-Mail-Vorlage" auf "Speichern" und danach auf "Vorschau". Die gespeicherte Vorlage gilt damit bereits für neue E-Mails. Der Dialog "E-Mail-Vorschau" zeigt einen Beispieltext in dieser Vorlage.
+
+![Beispieltext im Aussehen der gespeicherten Vorlage, mit Titelbalken, Button und Fusszeile](assets/e-mail_settings_template_preview_v1_de.png){ class="shadow lightbox" title="Dialog E-Mail-Vorschau im Segment E-Mail-Vorlage · 2026.12.23" }
+
+Die Vorschau verwendet ein Beispiel ohne absendende und empfangende Person. Die Fusszeile kann deshalb in einer anderen Sprache erscheinen als die Oberfläche, im Bild auf Englisch.
+
+Fehlt Ihre letzte Änderung in der Vorschau, speichern Sie sie und öffnen Sie die Vorschau erneut. Bis zum Speichern steht die Änderung nur im Feld "E-Mail-Vorlage", auch nach dem Neuladen der Seite.
+
+Eine ungespeicherte Änderung verwerfen Sie, indem Sie zu einem anderen Menüpunkt wechseln und zurückkehren. Das Feld zeigt dann wieder die gespeicherte Vorlage.
+
+### Zurücksetzen auf Default {: #template_reset}
+
+Nach einer missratenen Änderung stellen Sie die Vorlage wieder her, die OpenOlat mitliefert: Klicken Sie auf "Zurücksetzen auf Default" und bestätigen Sie die Rückfrage.
+
+!!! danger "Achtung"
+
+    Mit der Bestätigung löscht OpenOlat Ihre eigene Vorlage endgültig. Kopieren Sie den HTML-Code vorher in eine Textdatei, wenn Sie Teile davon weiterverwenden möchten.
 
 ### Texte einzelner E-Mails {: #mail_texts}
 
-Mehrere Funktionen von OpenOlat bringen einen eigenen Mailtext mit. Diesen Text passen Sie in der jeweiligen Funktion an, nicht in der E-Mail Vorlage:
+Mehrere Funktionen von OpenOlat bringen einen eigenen Mailtext mit. Diesen Text passen Sie in der jeweiligen Funktion an, nicht in der E-Mail-Vorlage:
 
   * [Erinnerungen im Kurs](../../manual_user/learningresources/Course_Reminders.de.md#text): Betreff und Mailtext jeder Erinnerung, mit eigenen Variablen.
   * [Kursbaustein "E-Mail"](../../manual_user/learningresources/Course_Element_EMail.de.md): Betreff und Nachricht als Vorlage für die E-Mails, die der Kursbaustein versendet.
@@ -134,6 +182,8 @@ Empfohlen ist, in dieser Zeile nur "Verwenden" einzuschalten. "Zwingend", "Nur A
 [Wie und wo kann ich eine Massenbewertung vornehmen? >](../../manual_how-to/bulk_assessment/bulk_assessment.de.md)<br>
 [Persönliche Werkzeuge: E-Mail >](../../manual_user/personal_menu/E-Mail.de.md)<br>
 [Persönliche Konfiguration: Einstellungen >](../../manual_user/personal_menu/Settings.de.md)<br>
+[Wie verwende ich das Sprachanpassungswerkzeug? >](../../manual_how-to/language_adaption_tool/language_adaption_tool.de.md)<br>
+[Customizing: Darstellung >](Customizing_Layout.de.md)<br>
 [Erinnerungen >](../../manual_user/learningresources/Course_Reminders.de.md)<br>
 [Kursbaustein "E-Mail" >](../../manual_user/learningresources/Course_Element_EMail.de.md)<br>
 [Test einrichten >](../../manual_user/learningresources/Course_Element_Test/Test_Setup.de.md)<br>
@@ -144,7 +194,6 @@ Empfohlen ist, in dieser Zeile nur "Verwenden" einzuschalten. "Zwingend", "Nur A
 [e-Assessment Administration: Test >](e-Assessment_Test.de.md)<br>
 [Automatischer Kontolebenszyklus >](Life_cycles_-_Administration/Account_Lifecycle.de.md)<br>
 [Automatischer Gruppen-Lebenszyklus >](Automatic_Group_Lifecycle.de.md)<br>
-[Wie verwende ich das Sprachanpassungswerkzeug? >](../../manual_how-to/language_adaption_tool/language_adaption_tool.de.md)<br>
 [Persönliche Konfiguration: Profil >](../../manual_user/personal_menu/Profile/index.de.md)<br>
 [Customizing: Benutzer:innen-Attribute >](Customizing_User_Properties.de.md)
 

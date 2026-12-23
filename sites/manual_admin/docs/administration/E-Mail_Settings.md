@@ -36,15 +36,15 @@ If this option is switched off, several accounts can have the same email address
 
 OpenOlat has an internal inbox that lists all emails sent and received in OpenOlat in the personal inbox of each person: [User tools: E-Mail](../../manual_user/personal_menu/E-Mail.md). The OpenOlat inbox is an optional component.
 
-### Enable your OpenOlat e-mail inbox
+### Enable the internal inbox
 
   * If the OpenOlat inbox is switched off, all emails created in OpenOlat are sent exclusively to the personal email address. The OpenOlat inbox is not visible in the user tools.
   * If the OpenOlat inbox is switched on, all received and sent emails are listed in the personal inbox of each person.
 
-Under "Standard settings for e-mail sending" you define the default behaviour as a system administrator. You can change the selection when "Enable your OpenOlat e-mail inbox" is selected. The options are:
+Under "Standard settings for e-mail sending" you define the default behaviour as a system administrator. You can change the selection when "Enable the internal inbox" is selected. The options are:
 
-  * "Send e-mails to the internal OpenOlat inbox"
-  * "Send e-mails to the internal OpenOlat inbox and the personal e-mail address"
+  * "Send e-mails to the internal inbox"
+  * "Send e-mails to the internal inbox and the personal e-mail address"
 
 In addition, every person can define in their personal [settings](../../manual_user/personal_menu/Settings.md#mail_delivery) under "E-mail delivery" where OpenOlat delivers their e-mails: `Personal menu > Settings > Tab "System"`. This own choice overrides your default setting. The default setting only applies to the persons who have not made a choice themselves. Without a valid e-mail address in the profile, no delivery to the outside takes place in any case.
 
@@ -59,14 +59,62 @@ For the inbox and the outbox you define separately what a person sees about the 
 
 ## E-mail template {: #template}
 
-OpenOlat sends emails for various events, as HTML emails with formatting. With the email template you adapt the general appearance of these emails, for example to the corporate design of your organisation.
+If the emails from OpenOlat are to match the corporate design of your organisation, you change the email template as a system administrator. It is the HTML frame into which OpenOlat places every email, and it determines the appearance of all emails. You will find it in the system administration under:<br>
+`Administration > Core configuration > E-mail > Segment "E-mail template"`
 
-The email template applies to all emails and controls only their appearance, not their text. You define the text of an individual email where the email originates: [Texts of individual emails](#mail_texts).
+You define the text of an individual email where the email originates ([Texts of individual emails](#mail_texts)), or in the language adaptation tool ([Texts of the system mail templates](#system_mails)).
 
-The following variables have to be in the template:
+A sent email consists of four parts: the template holds the text of the email and the footer, the CSS (formatting rules for HTML) provides fonts and colors.
 
-  *  **$content**: Is replaced with the actual content of the email. The content is usually adapted to the language of the recipient.
-  *  **$footer**: Is replaced with the footer. The footer is adapted to the language of the recipient and can be changed for each language with the language adaptation tool (translation keys `footer.no.userdata` and `footer.with.userdata` in the package `org.olat.core.util.mail`).
+![CSS, template, text and footer together make up the sent email](assets/e-mail_settings_template_structure_v1_en.svg){ class="shadow lightbox" title="Structure of a sent email · 2026.12.23" }
+
+### Edit e-mail template {: #edit_template}
+
+In the field "E-mail template" you change the HTML code of the template. Two variables have to be in it. OpenOlat replaces them when sending:
+
+  * **$content**: the text of the email. It is usually adapted to the language of the recipient.
+  * **$footer**: the footer. If a person sends the email, the footer appears in the language of this person. You change the text of the footer for each language with the [language adaptation tool](../../manual_how-to/language_adaption_tool/language_adaption_tool.md) (translation keys `footer.no.userdata` and `footer.with.userdata` in the package `org.olat.core.util.mail`).
+
+!!! warning "Attention"
+
+    Before saving, check that `$content` is in the template. If the variable is missing, the email arrives without its text, only with subject and footer. OpenOlat gives no warning, neither when saving nor when sending.
+
+Copy the template to a text file before making major changes. You can restore the earlier version from it. With "Save", the changed template applies to all emails that OpenOlat sends afterwards.
+
+### Fonts and colors of the emails {: #template_css}
+
+Fonts, colors and the appearance of the buttons in the emails come from the theme that also defines the appearance of your whole instance. The field "CSS" above the template shows these formats for reference. It is read-only because the formats belong to the theme.
+
+Every format belongs to a class, a name that you give to an HTML element, for example `<div class="o_email_content">$content</div>`. For the formats to take effect in your template, use these classes in the HTML code:
+
+| Class | Purpose |
+|---|---|
+| `o_email_body` | Frame around the whole email, the other classes are inside it |
+| `o_email_content` | Area with the text of the email (`$content`) |
+| `o_email_footer` | Area with the footer (`$footer`) |
+| `o_email_button` | Link that appears as a button |
+
+The CSS changes with the theme. You choose another installed theme on the page [Customizing: Layout](Customizing_Layout.md#layout) in the "System layout" list. This changes the appearance of the whole instance. A customized theme brings its own formats for the emails. For this, contact the provider of your hosted instance.
+
+### Preview of the email {: #template_preview}
+
+You check on screen what an email with your template looks like: below the field "E-mail template", click "Save" and then "Preview". The saved template then already applies to new emails. The dialog "E-mail preview" shows a sample text in this template.
+
+![Sample text in the look of the saved template, with title bar, button and footer](assets/e-mail_settings_template_preview_v1_en.png){ class="shadow lightbox" title="Dialog E-mail preview in the segment E-mail template · 2026.12.23" }
+
+The preview uses a sample without a sender and a recipient. The footer can therefore appear in a language other than that of the interface.
+
+If your last change is missing in the preview, save it and open the preview again. Until you save, the change is only in the field "E-mail template", even after reloading the page.
+
+You discard an unsaved change by switching to another menu item and returning. The field then shows the saved template again.
+
+### Reset to default {: #template_reset}
+
+After a failed change, you restore the template that OpenOlat supplies: click "Reset to default" and confirm the prompt.
+
+!!! danger "Attention"
+
+    With the confirmation, OpenOlat permanently deletes your own template. Copy the HTML code to a text file beforehand if you want to reuse parts of it.
 
 ### Texts of individual emails {: #mail_texts}
 
@@ -134,6 +182,8 @@ We recommend switching on only "Include" in this row. "Mandatory", "Admin only" 
 [How and where can I do a bulk assessment? >](../../manual_how-to/bulk_assessment/bulk_assessment.md)<br>
 [User tools: E-Mail >](../../manual_user/personal_menu/E-Mail.md)<br>
 [Personal Configuration: Settings >](../../manual_user/personal_menu/Settings.md)<br>
+[How do I use the language adaptation tool? >](../../manual_how-to/language_adaption_tool/language_adaption_tool.md)<br>
+[Customizing: Layout >](Customizing_Layout.md)<br>
 [Course Reminders >](../../manual_user/learningresources/Course_Reminders.md)<br>
 [Course Element "E-mail" >](../../manual_user/learningresources/Course_Element_EMail.md)<br>
 [Set up a test >](../../manual_user/learningresources/Course_Element_Test/Test_Setup.md)<br>
@@ -144,7 +194,6 @@ We recommend switching on only "Include" in this row. "Mandatory", "Admin only" 
 [e-Assessment Administration: Test >](e-Assessment_Test.md)<br>
 [Automatic User Lifecycle >](Life_cycles_-_Administration/Account_Lifecycle.md)<br>
 [Automatic Group Life Cycle >](Automatic_Group_Lifecycle.md)<br>
-[How do I use the language adaptation tool? >](../../manual_how-to/language_adaption_tool/language_adaption_tool.md)<br>
 [Personal Configuration: Profile >](../../manual_user/personal_menu/Profile/index.md)<br>
 [Customizing: User Properties >](Customizing_User_Properties.md)
 

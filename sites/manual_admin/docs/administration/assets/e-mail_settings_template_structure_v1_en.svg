@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="440" viewBox="0 0 940 440" role="img" aria-label="Structure of a sent email: CSS from the theme, email template with the variables content and footer, text of the email and footer together make up the sent email">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#0F5456"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="940" height="440" fill="#FFFFFF"/>
+  <text x="30" y="38" font-family="'Roboto', sans-serif" font-size="20" font-weight="700" fill="#342C24">What a sent email consists of</text>
+  <text x="30" y="62" font-family="'Roboto', sans-serif" font-size="14" fill="#2D2926">Segment "E-mail template" under Administration &gt; Core configuration &gt; E-mail</text>
+
+  <!-- CSS -->
+  <rect x="30" y="100" width="270" height="120" rx="10" fill="rgba(18, 99, 101, 0.12)" stroke="#126365" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="48" y="128" font-family="'Roboto', sans-serif" font-size="16" font-weight="700" fill="#126365">Field "CSS"</text>
+  <text x="48" y="152" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Fonts and colors from the theme</text>
+  <text x="48" y="172" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">For reference, read-only</text>
+  <text x="48" y="200" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Change: theme, Customizing &gt; Layout</text>
+
+  <!-- Template -->
+  <rect x="30" y="240" width="270" height="150" rx="10" fill="#FFFFFF" stroke="#126365" stroke-width="2"/>
+  <text x="48" y="268" font-family="'Roboto', sans-serif" font-size="16" font-weight="700" fill="#126365">Field "E-mail template"</text>
+  <text x="48" y="292" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">HTML frame for all emails</text>
+  <text x="48" y="312" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Edit here, then "Save"</text>
+  <rect x="48" y="328" width="96" height="26" rx="6" fill="#F2AF40"/>
+  <text x="96" y="346" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#2D2926">$content</text>
+  <rect x="156" y="328" width="96" height="26" rx="6" fill="#B2CF42"/>
+  <text x="204" y="346" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" font-weight="700" fill="#2D2926">$footer</text>
+  <text x="48" y="376" font-family="'Roboto', sans-serif" font-size="12" fill="#2D2926">Both variables belong in the template</text>
+
+  <!-- Text -->
+  <rect x="360" y="100" width="250" height="120" rx="10" fill="#FFFFFF" stroke="#11624F" stroke-width="2"/>
+  <text x="378" y="128" font-family="'Roboto', sans-serif" font-size="16" font-weight="700" fill="#11624F">Text of the email</text>
+  <text x="378" y="152" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Replaces $content</text>
+  <text x="378" y="172" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Defined where the email</text>
+  <text x="378" y="190" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">originates, or in the</text>
+  <text x="378" y="208" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">language adaptation tool</text>
+
+  <!-- Footer -->
+  <rect x="360" y="240" width="250" height="150" rx="10" fill="#FFFFFF" stroke="#11624F" stroke-width="2"/>
+  <text x="378" y="268" font-family="'Roboto', sans-serif" font-size="16" font-weight="700" fill="#11624F">Footer</text>
+  <text x="378" y="292" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Replaces $footer</text>
+  <text x="378" y="316" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">If a person sends the email:</text>
+  <text x="378" y="334" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">in the language of this person</text>
+  <text x="378" y="358" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">Change:</text>
+  <text x="378" y="376" font-family="'Roboto', sans-serif" font-size="13" fill="#2D2926">language adaptation tool</text>
+
+  <!-- Result -->
+  <rect x="680" y="160" width="230" height="170" rx="10" fill="#126365"/>
+  <text x="795" y="200" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">Sent email</text>
+  <text x="795" y="232" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#FFFFFF">Template with inserted</text>
+  <text x="795" y="252" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#FFFFFF">text and footer,</text>
+  <text x="795" y="272" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="13" fill="#FFFFFF">formatted with the CSS</text>
+  <text x="795" y="306" text-anchor="middle" font-family="'Roboto', sans-serif" font-size="12" fill="#FFFFFF">Button "Preview": view a sample</text>
+
+  <!-- Arrows -->
+  <path d="M610,170 L676,205" fill="none" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <path d="M610,315 L676,285" fill="none" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+  <path d="M165,100 L165,82 L795,82 L795,156" fill="none" stroke="#0F5456" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+  <path d="M165,390 L165,414 L795,414 L795,334" fill="none" stroke="#0F5456" stroke-width="2" marker-end="url(#arr)"/>
+</svg>
