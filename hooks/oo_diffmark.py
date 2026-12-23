@@ -23,6 +23,10 @@ The red text is stripped of link targets, images and emphasis marks, and it is
 carried in a data attribute that CSS shows (::before), so it never enters the
 table of contents, the search index or the table cell structure.
 
+A line that was only edited is compared word by word: the block gets the green
+bar, the new words are green, and the old words stand in red right before them.
+A line that is new, or rewritten beyond recognition, is marked as a whole.
+
 A block is a paragraph, a heading, a list item, a table row or an image line.
 Lines inside code fences, admonition titles, raw HTML and table separator rows
 are never touched. The marker is an empty <span> at the start of the block's
@@ -51,8 +55,36 @@ UNIT_START_RE = re.compile(r"^\s*(?:#{1,6}\s|[-*+]\s|\d+\.\s|\|)")
 FENCE_RE = re.compile(r"^\s*(```|~~~)")
 SKIP_RE = re.compile(r"^\s*(?:!!!|\?\?\?|<|\{:|--8<--|\|?\s*:?-{3,})")
 
+# Pieces of a source line that must stay in one piece; spans never go into them.
+TOKEN_RE = re.compile(
+	r"(?P<code>`[^`]*`)"
+	r"|(?P<keep>!\[[^\]]*\]\([^)]*\)(?:\{[^}]*\})?"  # image
+	r"|\]\([^)]*\)(?:\{[^}]*\})?"  # link target
+	r"|:[a-z0-9_+-]+:(?:\{[^}]*\})?"  # icon
+	r"|\{\{.*?\}\}|\{[^}]*\}|<[^>]+>|&#?\w+;|\\.|\*+|[\[\]|~=^])"
+	r"|(?P<space>\s+)"
+	r"|\w+(?:[:/.'’-]\w+)*|.")
+SIMILAR = 0.5  # share of equal words from which on a line counts as edited, not as new
+
 STYLE = """
 <style>
+.md-typeset :is(p, li, h1, h2, h3, h4, h5, h6, blockquote):has(> .oo-diff-chg),
+.md-typeset tr:has(> td > .oo-diff-chg, > th > .oo-diff-chg) {
+	box-shadow: -6px 0 0 #2e9e44;
+}
+.md-typeset .oo-diff-new {
+	background: rgba(46, 158, 68, .25);
+	border-radius: 2px;
+}
+.md-typeset .oo-diff-old::before {
+	content: attr(data-old);
+	margin-right: .2em;
+	padding: 0 .15em;
+	background: rgba(212, 63, 58, .12);
+	color: #a1322e;
+	text-decoration: line-through;
+	font-weight: normal;
+}
 .md-typeset :is(p, li, h1, h2, h3, h4, h5, h6, blockquote):has(> .oo-diff-add),
 .md-typeset tr:has(> td > .oo-diff-add, > th > .oo-diff-add) {
 	background: rgba(46, 158, 68, .10);
@@ -229,6 +261,96 @@ def _mark(line, cls, old=None):
 	return f'{pre}<span class="{cls}"{attr}></span>{line[len(pre):]}'
 
 
+def _tokens(line):
+	return [(m.group(), m.lastgroup) for m in TOKEN_RE.finditer(line)]
+
+
+def _words(line):
+	return re.findall(r"\w+|[^\w\s]", line)
+
+
+def _pairs(added, deleted, new, usable):
+	"""Match every added line to the deleted line it was edited from: new index -> (position, old line)."""
+	candidates = []
+	for idx in added & usable:
+		words = _words(new[idx])
+		matcher = difflib.SequenceMatcher(None, autojunk=False)
+		matcher.set_seq2(words)
+		for pos, lines in deleted.items():
+			for num, line in enumerate(lines):
+				matcher.set_seq1(_words(line))
+				if matcher.real_quick_ratio() >= SIMILAR and matcher.quick_ratio() >= SIMILAR:
+					ratio = matcher.ratio()
+					if ratio >= SIMILAR:
+						candidates.append((-ratio, abs(pos + num - idx), idx, pos, num))
+	pairs, used = {}, set()
+	for _, _, idx, pos, num in sorted(candidates):
+		if idx not in pairs and (pos, num) not in used:
+			pairs[idx] = (pos, num)
+			used.add((pos, num))
+	return pairs
+
+
+def _mark_words(line, old):
+	"""Mark the words of line that differ from old; the old words go in front of the new ones."""
+	pre = PREFIX_RE.match(line).group(1)
+	b = _tokens(line[len(pre):])
+	a = _tokens(old[len(PREFIX_RE.match(old).group(1)):])
+	ops = []
+	for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
+		# a lone space between two changed words belongs to the change
+		if tag == "equal" and ops and i2 < len(a) and j2 < len(b) and all(k == "space" for _, k in b[j1:j2]):
+			tag = "replace"
+		if ops and tag != "equal" and ops[-1][0] != "equal":
+			ops[-1] = ("replace", ops[-1][1], i2, ops[-1][3], j2)
+		else:
+			ops.append((tag, i1, i2, j1, j2))
+	out = []
+	for tag, i1, i2, j1, j2 in ops:
+		if tag == "equal":
+			out += [text for text, _ in b[j1:j2]]
+			continue
+		gone = _old_text(a[i1:i2], b[j1:j2])
+		if gone:
+			at_end = j1 == len(b) and out and out[-1].startswith("{")
+			out.insert(len(out) - 1 if at_end else len(out), f'<span class="oo-diff-old" data-old="{_attr([gone])}"></span>')
+		run = []
+		for text, kind in b[j1:j2] + [("", "keep")]:
+			if kind != "keep":
+				run.append(text)
+				continue
+			joined = "".join(run)
+			core = joined.strip()
+			if core:
+				at = joined.index(core)
+				joined = f'{joined[:at]}<span class="oo-diff-new">{core}</span>{joined[at + len(core):]}'
+			out += [joined, text]
+			run = []
+	# an attribute list such as {: #id} only works at the end of its line and after a space
+	return pre + re.sub(r'(\s+)(<span class="oo-diff-old"[^>]*></span>)(\{[^}]*\}\s*)$', r"\2\1\3", "".join(out))
+
+
+def _old_text(old, new):
+	"""The replaced words as readable text; of an image only the words that changed in its description."""
+	images = [text for text, _ in new if text.startswith("![")]
+	parts = []
+	for text, kind in old:
+		if text.startswith("![") and images:
+			before, after = (re.findall(r"\S+", _plain(t)) for t in (text, images.pop(0)))
+			changes = []
+			for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, before, after, autojunk=False).get_opcodes():
+				change = f"{' '.join(before[i1:i2])} → {' '.join(after[j1:j2])}".strip()
+				if tag != "equal" and change not in changes:
+					changes.append(change)
+			if changes:
+				parts.append(f"[Bild: {'; '.join(changes)}]")
+		elif text.startswith("!["):
+			parts.append(_plain(text))
+		elif kind != "keep":
+			parts.append(text.strip("`") if kind == "code" else text)
+	return "".join(parts).strip()
+
+
 def on_page_markdown(markdown, page, config, files):
 	if not _changed:
 		return markdown
@@ -257,10 +379,23 @@ def on_page_markdown(markdown, page, config, files):
 	if not anchors:
 		return markdown
 
-	add_at, del_at = set(), {}
+	usable = {i for unit, _ in anchors for i in unit if not SKIP_RE.match(new[i])}
+	pairs = _pairs(added, deleted, new, usable)
+	edited = {idx: deleted[pos][num] for idx, (pos, num) in pairs.items()}
+	paired = set(pairs.values())
+	deleted = {pos: [line for num, line in enumerate(lines) if (pos, num) not in paired]
+		for pos, lines in deleted.items()}
+
+	add_at, chg_at, del_at = set(), set(), {}
 	for unit, anchor in anchors:
-		if any(i in added for i in unit):
+		fresh = [i for i in unit if i in added and i not in edited]
+		if fresh and len(fresh) < len(unit) and usable.issuperset(fresh):
+			edited.update(dict.fromkeys(fresh, ""))  # new line within a kept paragraph
+			fresh = []
+		if fresh:
 			add_at.add(anchor)
+		elif any(i in added for i in unit):
+			chg_at.add(anchor)
 	for pos in sorted(deleted):
 		text = [t for t in map(_plain, deleted[pos]) if t]
 		if not text:
@@ -268,11 +403,15 @@ def on_page_markdown(markdown, page, config, files):
 		anchor = next((a for unit, a in anchors if unit[-1] >= pos), anchors[-1][1])
 		del_at.setdefault(anchor, []).extend(text)
 
-	for idx in sorted(add_at | set(del_at)):
+	for idx, old_line in edited.items():
+		new[idx] = _mark_words(new[idx], old_line)
+	for idx in sorted(add_at | chg_at | set(del_at)):
 		line = new[idx]
 		if idx in del_at:
 			line = _mark(line, "oo-diff-del", del_at[idx])
 		if idx in add_at:
 			line = _mark(line, "oo-diff-add")
+		elif idx in chg_at:
+			line = _mark(line, "oo-diff-chg")
 		new[idx] = line
 	return "\n".join(new) + "\n" + STYLE
