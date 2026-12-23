@@ -76,6 +76,28 @@ At the beginning or end of the term, the asterisk works in the same way in the [
 
 ---
 
+### Sorting courses [:octicons-tag-16:{ title="from Release 21.2 (OO-9943)" }](https://track.frentix.com/issue/OO-9943){:target="_blank"} {: #courses_sort}
+
+If you coach or own many courses, the sort button brings the list into the order you need right now: by your use, by the start of your role in the course or by a column such as "Title". Click the right part of the sort button at the top right above the list and choose a criterion in the menu. Above the separator stand "Most used", "Newest" and "Relevance", below it the sortable columns.
+
+![Sort button with the active criterion Most used, in the menu above the separator Most used, Newest and Relevance](assets/coaching_courses_sort_v1_en.png){ class="shadow lightbox" title="Courses in Coaching, sort menu · 2026.12.23" }
+
+* **Most used:** orders by how often and how recently you have opened a course. Courses you have never opened always stand at the end of the list, even if you reverse the order.
+* **Newest:** orders by how long you have had your role in the course. If you have several roles in a course, the first one in the order owner, master coach, coach counts.
+* **Relevance:** combines both, your use and how new your role in the course is. From the third opening of a course onwards, only your use counts.
+
+As long as you do not choose another criterion, the list is sorted by "Most used". OpenOlat remembers your choice for your next visit to the list.
+
+If the courses you are looking for stand at the other end of the list, reverse the order: click the left part of the sort button, which names the active criterion. Read more about the sort button under [Working with tables](../basic_concepts/Table_Concept.md#sorting).
+
+The sorting "Relevance" determines the order of the courses. The [filter tab "Relevant"](#courses_filters), in contrast, selects which courses appear in the list, based on their status, for example "Published".
+
+For "Most used" and "Relevance", every opening of a course counts as a visit, and older visits count less and less over time. How this calculation affects the list "My courses" is described in [Finding courses: Sorting courses](Courses.md#sort).
+
+[To the top of the page ^](#courses)
+
+---
+
 ### WHAT does the list show? [:octicons-tag-16:{ title="from Release 20.1.1 (OO-8806)" }](https://track.frentix.com/issue/OO-8806) {: #courses_what}
 
 !!! tip "Tip"

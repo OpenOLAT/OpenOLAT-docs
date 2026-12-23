@@ -76,6 +76,28 @@ Am Anfang oder am Ende des Begriffs wirkt der Stern im Bereich [Kurse](Courses.d
 
 ---
 
+### Kurse sortieren [:octicons-tag-16:{ title="ab Release 21.2 (OO-9943)" }](https://track.frentix.com/issue/OO-9943){:target="_blank"} {: #courses_sort}
+
+Betreuen oder besitzen Sie viele Kurse, bringen Sie die Liste mit dem Sortier-Button in die Reihenfolge, die Sie gerade brauchen: nach Ihrer Nutzung, nach dem Beginn Ihrer Rolle im Kurs oder nach einer Spalte wie "Titel". Klicken Sie auf den rechten Teil des Sortier-Buttons rechts oben über der Liste und wählen Sie im Menü ein Kriterium. Über dem Trennstrich stehen "Meistgenutzte", "Neueste" und "Relevanz", darunter die sortierbaren Spalten.
+
+![Sortier-Button mit aktivem Kriterium Meistgenutzte, im Menü über dem Trennstrich Meistgenutzte, Neueste und Relevanz](assets/coaching_courses_sort_v1_de.png){ class="shadow lightbox" title="Kurse im Coaching, Sortiermenü · 2026.12.23" }
+
+* **Meistgenutzte:** ordnet danach, wie oft und wie kürzlich Sie einen Kurs geöffnet haben. Kurse, die Sie nie geöffnet haben, stehen immer am Ende der Liste, auch wenn Sie die Reihenfolge umkehren.
+* **Neueste:** ordnet danach, seit wann Sie Ihre Rolle im Kurs haben. Haben Sie in einem Kurs mehrere Rollen, zählt die erste in der Reihenfolge Besitzer:in, Klassenlehrer:in, Betreuer:in.
+* **Relevanz:** verbindet beides, Ihre Nutzung und wie neu Ihre Rolle im Kurs ist. Ab dem dritten Öffnen eines Kurses zählt allein Ihre Nutzung.
+
+Solange Sie kein anderes Kriterium wählen, ist die Liste nach "Meistgenutzte" sortiert. OpenOlat merkt sich Ihre Wahl für Ihren nächsten Besuch der Liste.
+
+Stehen die gesuchten Kurse am anderen Ende der Liste, kehren Sie die Reihenfolge um: Klicken Sie auf den linken Teil des Sortier-Buttons, der das aktive Kriterium nennt. Mehr zum Sortier-Button lesen Sie unter [Mit Tabellen arbeiten](../basic_concepts/Table_Concept.de.md#sorting).
+
+Die Sortierung "Relevanz" bestimmt die Reihenfolge der Kurse. Der [Filter-Tab "Relevant"](#courses_filters) wählt dagegen aus, welche Kurse in der Liste erscheinen, und zwar nach ihrem Status, zum Beispiel "Veröffentlicht".
+
+Bei "Meistgenutzte" und "Relevanz" zählt jedes Öffnen eines Kurses als Besuch, und ältere Besuche zählen mit der Zeit immer weniger. Wie sich diese Berechnung auf die Liste "Meine Kurse" auswirkt, beschreibt [Kurse finden: Kurse sortieren](Courses.de.md#sort).
+
+[Zum Seitenanfang ^](#courses)
+
+---
+
 ### WAS zeigt die Liste? [:octicons-tag-16:{ title="ab Release 20.1.1 (OO-8806)" }](https://track.frentix.com/issue/OO-8806) {: #courses_what}
 
 !!! tip "Tipp"
