@@ -131,7 +131,7 @@ The field "Number of views" in the metadata shows how often a file was downloade
 
 ### Edit files [:octicons-tag-16:{ title="from Release 14.0 (OO-3939)" }](https://track.frentix.com/issue/OO-3939) {: #edit_files}
 
-Persons with editing rights can switch directly to editing mode for supported file formats such as docx, xlsx, pptx, draw.io, dwb, txt, html, css and xml by clicking on the file name. The prerequisite for this is that the editors for these formats are activated in the system administration: `Administration > External tools > Document editors`. More information is available under [Document editors](../../manual_admin/administration/External_Tools_Document_Editors.md).
+If you have editing rights in the folder, a click on the file name opens the file directly for editing. You edit files in the formats txt, html, css and xml in every OpenOlat. For Office documents (docx, xlsx, pptx) and for draw.io diagrams and whiteboards (drawio, dwb), a person with access to the system administration enables the matching editor, see [Document editors](../../manual_admin/administration/External_Tools_Document_Editors.md) and [draw.io](../../manual_admin/administration/External_Tools_draw_io.md).
 
 ---
 
@@ -149,7 +149,8 @@ Persons with editing rights can switch directly to editing mode for supported fi
 [Using WebDAV >](../basic_concepts/Using_WebDAV.md)<br>
 [Files in folders >](../basic_concepts/Folder_Concept/Folder_Files.md)<br>
 [Navigation >](../basic_concepts/Navigation.md)<br>
-[External tools: Document editors >](../../manual_admin/administration/External_Tools_Document_Editors.md)
+[External tools: Document editors >](../../manual_admin/administration/External_Tools_Document_Editors.md)<br>
+[External tools: draw.io >](../../manual_admin/administration/External_Tools_draw_io.md)
 
 **Further reading**<br>
 [Folder concept >](../basic_concepts/Folder_Concept/index.md)<br>

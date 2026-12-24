@@ -70,5 +70,8 @@ Liegen Aufzeichnungen vor, rufen Sie diese über den Link "Aufzeichnungen" auf.
 [Kommunikation und Kollaboration >](Course_Elements/Communication_and_Collaboration/index.de.md)<br>
 [incubator.apache.org/openmeetings](http://incubator.apache.org/openmeetings)
 
+**Weiterführend**<br>
+[Externe Werkzeuge: OpenMeetings >](../../manual_admin/administration/External_Tools_OpenMeetings.de.md)
+
 [Zum Seitenanfang ^](#openmeetings)
 

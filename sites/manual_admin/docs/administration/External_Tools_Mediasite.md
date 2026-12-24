@@ -1,6 +1,6 @@
 # External tools: Mediasite [:octicons-tag-16:{ title="from Release 16.0.4 (OO-5492)" }](https://track.frentix.com/issue/OO-5492){:target="_blank"} {: #mediasite}
 
-If the recordings of your organization are stored on a Mediasite server, you enter the connection here once for all courses. Course owners then only select the content in the course.
+If the recordings of your organisation are stored on a Mediasite server, you enter the connection here once for all courses. Course owners then only select the content in the course.
 
 Mediasite is an automated video platform for video recording, video management and captioning. With the Mediasite module, course owners integrate a single recording or a channel of the Mediasite server into courses via the course element "Mediasite". You activate the module in the system administration under:<br>
 `Administration > External tools > Mediasite`

@@ -1,12 +1,12 @@
 # Externe Werkzeuge: JupyterHub [:octicons-tag-16:{ title="ab Release 18.0.0 (OO-6901)" }](https://track.frentix.com/issue/OO-6901){:target="_blank"} {: #jupyter}
 
-Sollen Lernende im Kurs mit Jupyter-Notebooks arbeiten, binden Sie hier einen oder mehrere Hubs an. Kursbesitzer:innen wählen danach im Kursbaustein nur noch den Hub und das Image. Sie finden die Einstellungen in der System-Administration unter:<br>
+Sollen Lernende im Kurs mit Jupyter-Notebooks arbeiten, binden Sie hier einen oder mehrere Hubs an. Kursbesitzer:innen müssen danach im Kursbaustein nur noch den Hub wählen und das Image eintragen, also den Namen der vorbereiteten Jupyter-Umgebung, zum Beispiel `jupyter/scipy-notebook`. Die Einstellungen finden Sie in der System-Administration unter:<br>
 `Administration > Externe Werkzeuge > JupyterHub`
 
 Mit JupyterHub starten Lernende aus dem Kurs heraus eine Jupyter-Umgebung. Welches Image der Hub dabei startet, legt der Kursbaustein fest. OpenOlat bindet den Hub über LTI 1.3 an. Deshalb muss das Modul "LTI 1.3" in der System-Administration eingeschaltet sein, siehe [LTI 1.3 Integrationen](LTI_Integrations/index.de.md):<br>
 `Administration > Externe Werkzeuge > LTI > Konfiguration`
 
-Einen Hub richten Sie in der System-Administration ein: `Administration > Externe Werkzeuge > JupyterHub > Hub-Konfiguration hinzufügen`. Die Schaltfläche erscheint, sobald "JupyterHub Kursbaustein" eingeschaltet ist. Im Feld "JupyterHub URL" tragen Sie die Adresse des Hubs ein. Aus dieser Adresse bildet OpenOlat die Umleitungs-URI und die übrigen LTI-Adressen selbst. In OpenOlat tragen Sie sie nicht von Hand ein:
+Einen Hub richten Sie in der System-Administration ein: `Administration > Externe Werkzeuge > JupyterHub > Hub-Konfiguration hinzufügen`. Die Schaltfläche erscheint, sobald "JupyterHub Kursbaustein" eingeschaltet ist. Im Feld "JupyterHub URL" tragen Sie die Adresse des Hubs ein. Aus dieser Adresse bildet OpenOlat die Umleitungs-URI und die übrigen LTI-Adressen selbst:
 
 | Angabe | Adresse |
 |---|---|

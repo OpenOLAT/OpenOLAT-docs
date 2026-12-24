@@ -1,12 +1,12 @@
 # External tools: JupyterHub [:octicons-tag-16:{ title="from Release 18.0.0 (OO-6901)" }](https://track.frentix.com/issue/OO-6901){:target="_blank"} {: #jupyter}
 
-If learners are to work with Jupyter notebooks in the course, you connect one or more hubs here. Course owners then only select the hub and the image in the course element. You find the settings in the system administration under:<br>
+If learners are to work with Jupyter notebooks in the course, you connect one or more hubs here. Course owners then only have to select the hub in the course element and enter the image, that is the name of the prepared Jupyter environment, for example `jupyter/scipy-notebook`. You find the settings in the system administration under:<br>
 `Administration > External tools > JupyterHub`
 
 With JupyterHub, learners start a Jupyter environment from within the course. The course element sets which image the hub starts. OpenOlat connects the hub via LTI 1.3. The module "LTI 1.3" must therefore be enabled in the system administration, see [LTI 1.3 Integrations](LTI_Integrations/index.md):<br>
 `Administration > External tools > LTI > Configuration`
 
-You set up a hub in the system administration: `Administration > External tools > JupyterHub > Add hub configuration`. The button appears once "JupyterHub course element" is switched on. In the "JupyterHub URL" field you enter the address of the hub. From this address OpenOlat builds the redirection URI and the other LTI addresses itself. In OpenOlat you do not enter them by hand:
+You set up a hub in the system administration: `Administration > External tools > JupyterHub > Add hub configuration`. The button appears once "JupyterHub course element" is switched on. In the "JupyterHub URL" field you enter the address of the hub. From this address OpenOlat builds the redirection URI and the other LTI addresses itself:
 
 | Item | Address |
 |---|---|

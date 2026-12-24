@@ -70,5 +70,8 @@ Via the link "Members" you see the persons who are currently in the room and can
 [Communication and collaboration >](Course_Elements/Communication_and_Collaboration/index.md)<br>
 [incubator.apache.org/openmeetings](http://incubator.apache.org/openmeetings)
 
+**Further reading**<br>
+[External tools: OpenMeetings >](../../manual_admin/administration/External_Tools_OpenMeetings.md)
+
 [To the top of the page ^](#openmeetings)
 

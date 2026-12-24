@@ -127,7 +127,7 @@ Das Feld "Anzahl Ansichten" in den Metadaten zeigt, wie oft eine Datei herunterg
 
 ### Dateien bearbeiten [:octicons-tag-16:{ title="ab Release 14.0 (OO-3939)" }](https://track.frentix.com/issue/OO-3939) {: #edit_files}
 
-Personen mit Bearbeitungsrechten können bei unterstützten Dateiformaten wie docx, xlsx, pptx, draw.io, dwb, txt, html, css und xml durch einen Klick auf den Dateinamen direkt in den Bearbeitungsmodus wechseln. Voraussetzung dafür ist, dass die Editoren für diese Formate in der System-Administration aktiviert sind: `Administration > Externe Werkzeuge > Dokumenteneditoren`. Mehr dazu finden Sie unter [Dokumenteneditoren](../../manual_admin/administration/External_Tools_Document_Editors.de.md).
+Haben Sie im Ordner Bearbeitungsrechte, öffnet ein Klick auf den Dateinamen die Datei direkt zum Bearbeiten. Dateien der Formate txt, html, css und xml bearbeiten Sie in jedem OpenOlat. Für Office-Dokumente (docx, xlsx, pptx) und für draw.io Diagramme und Whiteboards (drawio, dwb) schaltet eine Person mit Zugang zur System-Administration den passenden Editor ein, siehe [Dokumenteneditoren](../../manual_admin/administration/External_Tools_Document_Editors.de.md) und [draw.io](../../manual_admin/administration/External_Tools_draw_io.de.md).
 
 ---
 
@@ -145,7 +145,8 @@ Personen mit Bearbeitungsrechten können bei unterstützten Dateiformaten wie do
 [Einsatz von WebDAV >](../basic_concepts/Using_WebDAV.de.md)<br>
 [Dateien in Ordner >](../basic_concepts/Folder_Concept/Folder_Files.de.md)<br>
 [Navigation >](../basic_concepts/Navigation.de.md)<br>
-[Externe Werkzeuge: Dokumenteneditoren >](../../manual_admin/administration/External_Tools_Document_Editors.de.md)
+[Externe Werkzeuge: Dokumenteneditoren >](../../manual_admin/administration/External_Tools_Document_Editors.de.md)<br>
+[Externe Werkzeuge: draw.io >](../../manual_admin/administration/External_Tools_draw_io.de.md)
 
 **Weiterführend**<br>
 [Ordnerkonzept >](../basic_concepts/Folder_Concept/index.de.md)<br>

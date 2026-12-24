@@ -48,7 +48,8 @@ Mit der Option "Einschreibung durch Benutzer:innen" tragen sich alle Teilnehmend
 [Kommunikation und Kollaboration >](Course_Elements/Communication_and_Collaboration/index.de.md)<br>
 [vitero GmbH](http://www.vitero.de/)<br>
 [Kursbausteine im Überblick >](Course_Elements/index.de.md)<br>
-[Kursbaustein "BigBlueButton" >](bigbluebutton/index.de.md)
+[Kursbaustein "BigBlueButton" >](bigbluebutton/index.de.md)<br>
+[Externe Werkzeuge: vitero >](../../manual_admin/administration/External_Tools_vitero.de.md)
 
 [Zum Seitenanfang ^](#vitero)
 
