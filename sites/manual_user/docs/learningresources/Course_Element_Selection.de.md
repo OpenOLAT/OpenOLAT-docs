@@ -31,12 +31,12 @@ Die angebotenen Kursbausteine liegen im Kurs unterhalb des Kursbausteins "Auswah
 **Schritt 1:**<br>
 Öffnen Sie im Kursmenü den Kursbaustein vom Typ "Auswahl". Unter "Ablauf und Informationen" steht, wie viele Kursbausteine Sie wählen. Mit "Details" sehen Sie sich einen Kursbaustein vor der Wahl genauer an. Mit "Auswählen" und der Bestätigung der Rückfrage nehmen Sie ihn verbindlich in Ihr Kursmenü auf. Unter "Meine Auswahl" sehen Sie, wie viele Kursbausteine Sie noch wählen müssen.
 
-![Kursbaustein "Auswahl" mit vier angebotenen Kursbausteinen zur Wahl, davon einer bereits ausgewählt](assets/course_element_selection_participant_choose_v1_de.png){ class="shadow lightbox" title="Kursbaustein Auswahl in der Kursansicht" }
+![Nach der ersten Wahl zeigt "Meine Auswahl", dass noch ein Kursbaustein fehlt; bei den übrigen stehen weiterhin "Details" und "Auswählen"](assets/course_element_selection_participant_choose_v2_de.png){ class="shadow lightbox" title="Kursbaustein Auswahl während der Wahl · 2026.12.24" }
 
 **Schritt 2:**<br>
 Die gewählten Kursbausteine stehen nun in Ihrem Kursmenü, und Sie können sie bearbeiten. Haben Sie die verlangte Anzahl gewählt, verschwinden die Buttons "Auswählen".
 
-![Kursmenü mit dem Kursbaustein "Auswahl" und den zwei gewählten Kursbausteinen darunter](assets/course_element_selection_participant_selected_v1_de.png){ class="shadow lightbox" title="Kursmenü nach der Auswahl" }
+![Im Kursmenü stehen unter dem Kursbaustein "Auswahl" nur die zwei gewählten Kursbausteine, die Buttons "Auswählen" sind verschwunden](assets/course_element_selection_participant_selected_v2_de.png){ class="shadow lightbox" title="Kursbaustein Auswahl nach der Wahl · 2026.12.24" }
 
 
 !!! info "Wichtig"
@@ -48,11 +48,9 @@ Die gewählten Kursbausteine stehen nun in Ihrem Kursmenü, und Sie können sie 
 
 In der Toolbar des Kurses öffnen Sie mit "Lernpfad" die Übersicht Ihrer Kursbausteine und sehen, was Sie schon erledigt haben.
 
-![Toolbar des Kurses mit markiertem Icon "Lernpfad"](assets/course_element_selection_participant_learningpath_tool_v1_de.png){ class="shadow lightbox" title="Toolbar des Kurses" }
-
 Vor der Wahl steht dort nur der Kursbaustein "Auswahl" selbst. Sobald Sie gewählt haben, erscheinen darunter Ihre gewählten Kursbausteine.
 
-![Lernpfad-Werkzeug mit dem Kursbaustein "Auswahl" und den zwei ausgewählten Kursbausteinen darunter](assets/course_element_selection_participant_learningpath_v1_de.png){ class="shadow lightbox" title="Lernpfad-Werkzeug der Teilnehmenden" }
+![Im Lernpfad stehen unter dem Kursbaustein "Auswahl" die zwei gewählten Kursbausteine mit Status und Durchführung "Obligatorisch"](assets/course_element_selection_participant_learningpath_v2_de.png){ class="shadow lightbox" title="Mein Lernpfad aus Sicht der Teilnehmenden · 2026.12.24" }
 
 
 [Nach oben (Perspektive Kursteilnehmer:in) ^](#selection_participant)<br>
@@ -82,7 +80,7 @@ Erledigt ist der Kursbaustein "Auswahl", sobald eine Person die verlangten Kursb
 
 Die Kursbausteine unterhalb eines Kursbausteins "Auswahl" tragen im Kurseditor immer die Durchführung "Ausgenommen". Deshalb sind sie im Kursmenü der Teilnehmenden zu Beginn ausgeblendet.
 
-![Tab "Lernpfad" eines untergeordneten Kursbausteins im Kurseditor mit der Durchführung "Ausgenommen"](assets/course_element_selection_subordinate_path_v1_de.png){ class="shadow lightbox" title="Tab Lernpfad im Kurseditor" }
+![Bei einem untergeordneten Kursbaustein ist die Durchführung "Ausgenommen" vorgegeben und nicht änderbar](assets/course_element_selection_subordinate_path_v2_de.png){ class="shadow lightbox" title="Kurseditor, untergeordneter Kursbaustein, Tab Lernpfad · 2026.12.24" }
 
 Wählt eine Person einen Kursbaustein aus, ändert OpenOlat die Durchführung für diese Person automatisch.
 
@@ -107,14 +105,14 @@ Geben Sie die Anzahl im Pflichtfeld "Auswahl pro Teilnehmer:in" ein und klicken 
 
 ### Ansicht Kursbausteine {: #selection_coaching_view_elements}
 
-Als Betreuer:in sehen Sie auf einen Blick, wer noch nicht fertig gewählt hat. Öffnen Sie dazu im Kursmenü den Kursbaustein "Auswahl". Das Segment "Teilnehmer:innen" listet die Teilnehmenden auf. Die Spalte "Ausgewählt" zeigt, wie viele Kursbausteine jede Person gewählt hat. Ein gelbes Dreieck neben der Zahl bedeutet, dass noch Kursbausteine fehlen.
+Als Betreuer:in sehen Sie auf einen Blick, wer noch nicht fertig gewählt hat. Öffnen Sie dazu im Kursmenü den Kursbaustein "Auswahl". Das Segment "Teilnehmer:innen" listet die Teilnehmenden auf. Die Spalte "Ausgewählt" zeigt, wie viele Kursbausteine jede Person gewählt hat. Ein Warndreieck neben der Zahl bedeutet, dass noch Kursbausteine fehlen.
 
 Welche Kursbausteine eine Person gewählt hat, sehen Sie, wenn Sie ihre Zeile mit dem Plus-Symbol aufklappen. Die Spalte "Durchführung" zeigt den Stand:
 
 * **"Ausgenommen":** Der Kursbaustein gehört zum Angebot und ist noch ungewählt.
 * **"Obligatorisch" oder "Freiwillig":** Die Person hat den Kursbaustein gewählt. Welcher Wert steht, hängt von der Durchführung des Kursbausteins "Auswahl" ab.
 
-![Teilnehmer:innen-Liste des Kursbausteins "Auswahl" mit Detailansicht eines Teilnehmers und gelbem Dreieck bei noch fehlender Auswahl](assets/course_element_selection_coach1_v1_de.png){ class="shadow lightbox" title="Kursbaustein Auswahl in der Sicht der Betreuung" }
+![Die Spalte "Ausgewählt" zeigt mit einem Warndreieck, wer noch wählen muss, und in der aufgeklappten Zeile zeigt "Durchführung", welche Kursbausteine gewählt sind](assets/course_element_selection_coach1_v2_de.png){ class="shadow lightbox" title="Kursbaustein Auswahl aus Sicht der Betreuung · 2026.12.24" }
 
 Das Segment "Vorschau" zeigt den Kursbaustein so, wie Teilnehmende ihn sehen. In Ihrem eigenen Kursmenü sehen Sie immer alle Kursbausteine, die zur Wahl stehen.
 
@@ -123,11 +121,9 @@ Das Segment "Vorschau" zeigt den Kursbaustein so, wie Teilnehmende ihn sehen. In
 
 In der Toolbar des Kurses öffnen Sie mit "Lernpfad" die Liste der Teilnehmenden und von dort den Lernpfad einer einzelnen Person.
 
-![Toolbar des Kurses mit markiertem Icon "Lernpfad" aus Sicht der Betreuung](assets/course_element_selection_coach2_v1_de.png){ class="shadow lightbox" title="Toolbar des Kurses in der Sicht der Betreuung" }
-
 Unter dem Kursbaustein "Auswahl" stehen die Kursbausteine, die diese Person gewählt hat. Mit "Alle Kursbausteine anzeigen" sehen Sie auch die nicht gewählten.
 
-![Lernpfad eines Teilnehmers aus Sicht der Betreuung mit dem Kursbaustein "Auswahl" und den zwei ausgewählten Kursbausteinen darunter](assets/course_element_selection_coach3_v1_de.png){ class="shadow lightbox" title="Lernpfad-Werkzeug in der Sicht der Betreuung" }
+![Im Lernpfad einer Person stehen unter dem Kursbaustein "Auswahl" die zwei gewählten Kursbausteine, darüber schalten Sie auf "Alle Kursbausteine anzeigen" um](assets/course_element_selection_coach3_v2_de.png){ class="shadow lightbox" title="Lernpfad einer Person aus Sicht der Betreuung · 2026.12.24" }
 
 
 
@@ -145,14 +141,14 @@ Hat sich eine Person verwählt, können Betreuer:innen und Besitzer:innen die Au
 * Um einen Kursbaustein für die Person zu wählen, wählen Sie "Obligatorisch" oder "Freiwillig" und klicken Sie auf "Überschreiben".
 * Um die Wahl zurückzusetzen, klicken Sie auf "Änderung löschen". Der Kursbaustein ist dann wieder "Ausgenommen", und die Person kann neu wählen. Die ganze Auswahl setzen Sie zurück, indem Sie das bei jedem gewählten Kursbaustein wiederholen.
 
-![Popup zum Überschreiben der Durchführung eines Kursbausteins mit den Optionen "Obligatorisch" und "Freiwillig"](assets/course_element_selection_coach_modify1_v1_de.png){ class="shadow lightbox" title="Popup aus der Spalte Durchführung" }
+![Ein Klick auf "Obligatorisch" öffnet das Popup, in dem Sie die Durchführung überschreiben oder die Wahl mit "Änderung löschen" zurücksetzen](assets/course_element_selection_coach_modify1_v2_de.png){ class="shadow lightbox" title="Popup aus der Spalte Durchführung · 2026.12.24" }
 
 **Variante:**
 
 * Öffnen Sie in der Toolbar "Lernpfad" und wählen Sie die Person.
 * Klicken Sie am Ende der Zeile auf die 3 Punkte und wählen Sie "Durchführung bearbeiten". Es öffnet sich dasselbe Popup.
 
-![Popup zum Überschreiben der Durchführung, geöffnet über die 3 Punkte im Lernpfad-Werkzeug](assets/course_element_selection_coach_modify2_v1_de.png){ class="shadow lightbox" title="Popup aus dem Lernpfad-Werkzeug" }
+![Das Menü der 3 Punkte am Ende der Zeile enthält "Durchführung bearbeiten"](assets/course_element_selection_coach_modify2_v2_de.png){ class="shadow lightbox" title="Lernpfad einer Person, Menü der 3 Punkte · 2026.12.24" }
 
 
 [Nach oben (Perspektive Kursbetreuer:in) ^](#selection_coaching)<br>

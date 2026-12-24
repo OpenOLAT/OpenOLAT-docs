@@ -32,12 +32,12 @@ The available course elements are located below the course element "Selection" i
 **Step 1:**<br>
 Open the course element of the type "Selection" in the course menu. Under "Procedure and information", you see how many course elements you select. With "Details", you take a closer look at a course element before selecting it. With "Select" and by confirming the prompt, you add it to your course menu with binding effect. Under "My selection", you see how many course elements you still have to select.
 
-![Course element "Selection" with four course elements offered for selection, one of them already selected](assets/course_element_selection_participant_choose_v1_de.png){ class="shadow lightbox" title="Course element Selection in the course view" }
+![After the first choice, "My selection" shows that one more course element is missing; the others still offer "Details" and "Select"](assets/course_element_selection_participant_choose_v2_en.png){ class="shadow lightbox" title="Course element Selection while selecting · 2026.12.24" }
 
 **Step 2:**<br>
 The selected course elements are now in your course menu, and you can work on them. Once you have selected the required number, the buttons "Select" disappear.
 
-![Course menu with the course element "Selection" and the two selected course elements below it](assets/course_element_selection_participant_selected_v1_de.png){ class="shadow lightbox" title="Course menu after the selection" }
+![In the course menu, only the two selected course elements are listed below the course element "Selection", the buttons "Select" have disappeared](assets/course_element_selection_participant_selected_v2_en.png){ class="shadow lightbox" title="Course element Selection after selecting · 2026.12.24" }
 
 
 !!! info "Important"
@@ -49,11 +49,9 @@ The selected course elements are now in your course menu, and you can work on th
 
 In the toolbar of the course, you open the overview of your course elements with "Learning path" and see what you have already done.
 
-![Course toolbar with the "Learning path" icon highlighted](assets/course_element_selection_participant_learningpath_tool_v1_de.png){ class="shadow lightbox" title="Toolbar of the course" }
-
 Before the selection, only the course element "Selection" itself is listed there. As soon as you have made a selection, your selected course elements appear below it.
 
-![Learning path tool with the course element "Selection" and the two selected course elements below it](assets/course_element_selection_participant_learningpath_v1_de.png){ class="shadow lightbox" title="Learning path tool of a participant" }
+![In the learning path, the two selected course elements are listed below the course element "Selection" with their status and the execution "Mandatory"](assets/course_element_selection_participant_learningpath_v2_en.png){ class="shadow lightbox" title="My learning path as seen by participants · 2026.12.24" }
 
 
 [Up (Participant perspective) ^](#selection_participant)<br>
@@ -83,7 +81,7 @@ The course element "Selection" is done as soon as a person has selected and comp
 
 In the course editor, the course elements below a course element "Selection" always have the execution "Excluded". This is why they are hidden in the course menu of the participants at the beginning.
 
-!["Learning path" tab of a subordinate course element in the course editor with the execution set to "Excluded"](assets/course_element_selection_subordinate_path_v1_de.png){ class="shadow lightbox" title="Tab Learning path in the course editor" }
+![For a subordinate course element, the execution "Excluded" is predefined and cannot be changed](assets/course_element_selection_subordinate_path_v2_en.png){ class="shadow lightbox" title="Course editor, subordinate course element, tab Learning path · 2026.12.24" }
 
 If a person selects a course element, OpenOlat automatically changes the execution for this person.
 
@@ -108,14 +106,14 @@ Enter the number in the mandatory field "Selections per participant" and click o
 
 ### View course elements {: #selection_coaching_view_elements}
 
-As a coach, you see at a glance who has not finished selecting yet. To do so, open the course element "Selection" in the course menu. The segment "Participants" lists the participants. The column "Selected" shows how many course elements each person has selected. A yellow triangle next to the number means that course elements are still missing.
+As a coach, you see at a glance who has not finished selecting yet. To do so, open the course element "Selection" in the course menu. The segment "Participants" lists the participants. The column "Selected" shows how many course elements each person has selected. A warning triangle next to the number means that course elements are still missing.
 
 To see which course elements a person has selected, expand their row with the plus symbol. The column "Execution" shows the current state:
 
 * **"Excluded":** The course element is on offer and has not been selected yet.
 * **"Mandatory" or "Optional":** The person has selected the course element. Which value is shown depends on the execution of the course element "Selection".
 
-![Participant list of the course element "Selection" with detail view of a participant and yellow triangle for a still missing selection](assets/course_element_selection_coach1_v1_de.png){ class="shadow lightbox" title="Course element Selection in the coach view" }
+![With a warning triangle, the column "Selected" shows who still has to select, and in the expanded row, "Execution" shows which course elements are selected](assets/course_element_selection_coach1_v2_en.png){ class="shadow lightbox" title="Course element Selection as seen by coaches · 2026.12.24" }
 
 The segment "Preview" shows the course element as participants see it. In your own course menu, you always see all course elements that are available for selection.
 
@@ -124,11 +122,9 @@ The segment "Preview" shows the course element as participants see it. In your o
 
 In the toolbar of the course, you open the list of participants with "Learning path" and from there the learning path of an individual person.
 
-![Course toolbar with the "Learning path" icon highlighted, from the coach perspective](assets/course_element_selection_coach2_v1_de.png){ class="shadow lightbox" title="Toolbar of the course in the coach view" }
-
 Below the course element "Selection" are the course elements that this person has selected. With "Show all course elements", you also see those that were not selected.
 
-![Learning path of a participant from the coach perspective with the course element "Selection" and the two selected course elements below it](assets/course_element_selection_coach3_v1_de.png){ class="shadow lightbox" title="Learning path tool in the coach view" }
+![In the learning path of a person, the two selected course elements are listed below the course element "Selection", above the table you switch to "Show all course elements"](assets/course_element_selection_coach3_v2_en.png){ class="shadow lightbox" title="Learning path of a person as seen by coaches · 2026.12.24" }
 
 
 
@@ -146,14 +142,14 @@ If a person has made the wrong choice, coaches and owners can change the selecti
 * To select a course element for the person, choose "Mandatory" or "Optional" and click on "Override".
 * To reset the selection, click on "Reset change". The course element is then "Excluded" again, and the person can select anew. You reset the entire selection by repeating this for each selected course element.
 
-![Pop-up for overwriting the execution of a course element with the options "Mandatory" and "Optional"](assets/course_element_selection_coach_modify1_v1_de.png){ class="shadow lightbox" title="Pop-up from the column Execution" }
+![A click on "Mandatory" opens the pop-up in which you override the execution or reset the selection with "Reset change"](assets/course_element_selection_coach_modify1_v2_en.png){ class="shadow lightbox" title="Pop-up from the column Execution · 2026.12.24" }
 
 **Alternative:**
 
 * Open "Learning path" in the toolbar and select the person.
 * Click on the 3 dots at the end of the row and choose "Edit execution". The same pop-up opens.
 
-![Pop-up for overwriting the execution, opened via the 3 dots in the learning path tool](assets/course_element_selection_coach_modify2_v1_de.png){ class="shadow lightbox" title="Pop-up from the learning path tool" }
+![The 3-dot menu at the end of the row contains "Edit execution"](assets/course_element_selection_coach_modify2_v2_en.png){ class="shadow lightbox" title="Learning path of a person, 3-dot menu · 2026.12.24" }
 
 
 [Up (Course coach) ^](#selection_coaching)<br>
