@@ -19,7 +19,7 @@ Den Button "Ausstehende Mitgliedschaften" sehen Sie als Linienvorgesetzte:r, als
 Fehlt Ihnen der Button, wenden Sie sich an Ihre Systemadministration. Die folgenden Pfade sind für Systemadministrator:innen bestimmt.
 
 Für Linienvorgesetzte und Ausbildungsverantwortliche setzen Systemadministrator:innen das Recht an der Organisation. Es ist unter "Buchungen anzeigen" eingerückt und lässt sich erst setzen, wenn "Buchungen anzeigen" gesetzt ist:<br>
-`Administration > Module > Organisationen > Tab Organisationsstruktur > "Organisationseinheit (oberste Ebene)" > Tab Linienvorgesetzte bzw. Ausbildungsverantwortliche > Option "Ausstehende Kursbuchungen"`<br>
+`Administration > Module > Organisationen > Segment "Organisationsstruktur" > "Organisationseinheit (oberste Ebene)" > Segment "Linienvorgesetzte" bzw. "Ausbildungsverantwortliche" > Option "Ausstehende Kursbuchungen"`<br>
 Was jedes Recht bewirkt, beschreibt [Modul Organisationen: Die Rechte im Einzelnen](../../manual_admin/administration/Modules_Organisations.de.md#rights_linemanager).
 
 Für eine Rolle aus einer Personenbeziehung setzen Systemadministrator:innen das Recht an der Rolle selbst:<br>

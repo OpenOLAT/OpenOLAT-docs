@@ -19,7 +19,7 @@ You see the button "Pending memberships" as a line manager, as an education mana
 If the button is missing for you, contact your system administration. The following paths are intended for system administrators.
 
 For line managers and education managers, system administrators set the right at the organisation. It is indented below "View bookings" and can only be set once "View bookings" is set:<br>
-`Administration > Modules > Organisations > Tab Organisations structures > "Organisation unit (top level)" > Tab Line managers or Education managers > Option "Pending course booking orders"`<br>
+`Administration > Modules > Organisations > Segment "Organisations structures" > "Organisation unit (top level)" > Segment "Line managers" or "Education managers" > Option "Pending course booking orders"`<br>
 What each right does is described in [Module Organisations: The rights in detail](../../manual_admin/administration/Modules_Organisations.md#rights_linemanager).
 
 For a role from a user relation, system administrators set the right at the role itself:<br>

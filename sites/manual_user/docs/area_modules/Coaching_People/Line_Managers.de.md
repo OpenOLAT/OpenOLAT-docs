@@ -41,7 +41,7 @@ Ihnen selbst muss die Rolle zugewiesen sein. Das erledigen Administrator:innen i
 
 **Voraussetzung 3:**
 Systemadministrator:innen erteilen Ihrer Rolle in der System-Administration die Rechte, die Sie brauchen. Ohne Recht fehlt der zugehörige Tab oder Button. Um ausstehende Mitgliedschaften zu genehmigen, braucht Ihre Rolle das Recht "Buchungen anzeigen" und das darunter eingerückte Recht "Ausstehende Kursbuchungen". Das zweite lässt sich erst setzen, wenn das erste gesetzt ist:<br>
-`Administration > Module > Organisationen > Tab Organisationsstruktur > "Organisationseinheit (oberste Ebene)" > Tab Linienvorgesetzte bzw. Ausbildungsverantwortliche > Optionen "Buchungen anzeigen" und "Ausstehende Kursbuchungen"`<br>
+`Administration > Module > Organisationen > Segment "Organisationsstruktur" > "Organisationseinheit (oberste Ebene)" > Segment "Linienvorgesetzte" bzw. "Ausbildungsverantwortliche" > Optionen "Buchungen anzeigen" und "Ausstehende Kursbuchungen"`<br>
 Was jedes Recht bewirkt, beschreibt [Modul Organisationen: Die Rechte im Einzelnen](../../../manual_admin/administration/Modules_Organisations.de.md#rights_linemanager).
 
 [Zum Seitenanfang ^](#line_managers)
@@ -50,10 +50,10 @@ Was jedes Recht bewirkt, beschreibt [Modul Organisationen: Die Rechte im Einzeln
 
 ## Konto für Mitarbeiter:innen anlegen [:octicons-tag-16:{ title="ab Release 20.0.1 (OO-8491)" }](https://track.frentix.com/issue/OO-8491){:target="_blank"} {: #linemanager_educationmanager_create_account}
 
-Im Coaching finden Sie als Linienvorgesetzte:r bzw. Ausbildungsverantwortliche:r rechts oben den Button "Konto erstellen". Sie öffnen damit ein Formular zum Erfassen der notwendigen Angaben, um noch nicht registrierte Personen in OpenOlat aufzunehmen.
+Als Linienvorgesetzte:r bzw. Ausbildungsverantwortliche:r finden Sie unter `Coaching > Personen` rechts oben den Button "Konto erstellen". Er öffnet ein Formular, mit dem Sie noch nicht registrierte Personen in OpenOlat aufnehmen.
 
-Ob dieser Button zur Verfügung steht, wird in der System-Administration festgelegt. Die Option "Konten erstellen" ist unter "Profil editieren" eingerückt, das unter "Profil anzeigen" eingerückt ist. Sie lässt sich erst setzen, wenn diese beiden Rechte gesetzt sind:<br>
-`Administration > Module > Organisationen > Tab Organisationsstruktur > "Organisationseinheit (oberste Ebene)" > Tab Linienvorgesetzte bzw. Ausbildungsverantwortliche > Option "Konten erstellen"`
+Ob dieser Button zur Verfügung steht, wird in der System-Administration festgelegt. Die Option "Konten erstellen" lässt sich erst setzen, wenn die Rechte "Profil anzeigen" und "Profil editieren" darüber gesetzt sind:<br>
+`Administration > Module > Organisationen > Segment "Organisationsstruktur" > "Organisationseinheit (oberste Ebene)" > Segment "Linienvorgesetzte" bzw. "Ausbildungsverantwortliche" > Option "Konten erstellen"`
 
 Ein durch Linienvorgesetzte oder Ausbildungsverantwortliche angelegtes Konto enthält automatisch eine Zuordnung der neu registrierten Person zur Organisationseinheit der Linienvorgesetzten bzw. Ausbildungsverantwortlichen.
 
@@ -75,7 +75,7 @@ Rechts oben auf der Seite "Personen", unabhängig vom gewählten Fokus-Button, e
 4. Bestätigen Sie im Dialog mit "Status ändern".
 
 Fehlt der Button, obwohl ausstehende Konten vorliegen, bitten Sie Ihre Systemadministrator:innen, Ihrer Rolle das Recht "Aktivieren von Konten" zu erteilen. Das Recht ist unter "Profil anzeigen" eingerückt und lässt sich erst setzen, wenn "Profil anzeigen" gesetzt ist:<br>
-`Administration > Module > Organisationen > Tab Organisationsstruktur > "Organisationseinheit (oberste Ebene)" > Tab Linienvorgesetzte bzw. Ausbildungsverantwortliche > Option "Aktivieren von Konten"`<br>
+`Administration > Module > Organisationen > Segment "Organisationsstruktur" > "Organisationseinheit (oberste Ebene)" > Segment "Linienvorgesetzte" bzw. "Ausbildungsverantwortliche" > Option "Aktivieren von Konten"`<br>
 Was das Recht bewirkt, beschreibt [Modul Organisationen: Die Rechte im Einzelnen](../../../manual_admin/administration/Modules_Organisations.de.md#rights_linemanager).
 
 [Zum Seitenanfang ^](#line_managers)
@@ -87,7 +87,7 @@ Was das Recht bewirkt, beschreibt [Modul Organisationen: Die Rechte im Einzelnen
 Möchten Sie als Linienvorgesetzte:r bzw. Ausbildungsverantwortliche:r eine bereits in OpenOlat registrierte Person in eine Durchführung einbuchen, wählen Sie die Person im Coaching und klicken auf den Button "Buchen im Namen von". Dort wählen Sie die Durchführung, an der die Person teilnehmen soll. Zur Wahl stehen nur Durchführungen, keine Kurse oder anderen Lernressourcen. Angebote mit PayPal oder PayPal Checkout erscheinen dort nicht.
 
 Ob dieser Button zur Verfügung steht, wird in der System-Administration festgelegt. Die Option "Im Namen von jemandem buchen" ist unter "Buchungen anzeigen" eingerückt und lässt sich erst setzen, wenn "Buchungen anzeigen" gesetzt ist:<br>
-`Administration > Module > Organisationen > Tab Organisationsstruktur > "Organisationseinheit (oberste Ebene)" > Tab Linienvorgesetzte bzw. Ausbildungsverantwortliche > Option "Im Namen von jemandem buchen"`
+`Administration > Module > Organisationen > Segment "Organisationsstruktur" > "Organisationseinheit (oberste Ebene)" > Segment "Linienvorgesetzte" bzw. "Ausbildungsverantwortliche" > Option "Im Namen von jemandem buchen"`
 
 Personen mit einer [eigenen Rolle](../../basic_concepts/Assign_Roles.de.md#role_assignment_relations) sehen den Button ebenfalls, wenn der Rolle dasselbe Recht zugeteilt ist.
 
@@ -129,9 +129,9 @@ Als Linienvorgesetzte:r oder Ausbildungsverantwortliche:r erhalten Sie grundsät
 
 In der Detailansicht einer Person finden Sie diese Angaben in eigenen Tabs: die besuchten Kurse im Tab [Kurse](Person_Detail_View.de.md#tab_courses), die erhaltenen Badges im Tab [Badges](Person_Detail_View.de.md#tab_badges), die Absenzen im Tab [Termine & Abwesenheiten](Person_Detail_View.de.md#tab_lectures) und die Kreditpunkte im Tab [Kreditpunkte](Person_Detail_View.de.md#tab_credit_points). Welcher Tab zu welchem Recht gehört, beschreibt die [Detailansicht einer Person](Person_Detail_View.de.md#person_detail_view_tabs) bei jedem Tab.
 
-Möchten Sie als Linienvorgesetzte:r oder Ausbildungsverantwortliche:r bestimmte Rechte, können Sie diese von Systemadministrator:innen einrichten lassen. Der nachstehende Screenshot zeigt, welche Optionen Systemadministrator:innen im Tab "Linienvorgesetzte:r" einer Organisation setzen können. (Für Ausbildungsverantwortliche bestehen die gleichen Optionen.)
+Möchten Sie als Linienvorgesetzte:r oder Ausbildungsverantwortliche:r bestimmte Rechte, können Sie diese von Systemadministrator:innen einrichten lassen. Der nachstehende Screenshot zeigt, welche Optionen Systemadministrator:innen im Segment "Linienvorgesetzte" einer Organisation setzen können. Im Segment "Ausbildungsverantwortliche" stehen die gleichen Optionen.
 
-![Rechte der Rolle Linienvorgesetzte:r als Checkbox-Liste, von Kurse und CPL-Produkte anzeigen bis "Passwort zurücksetzen" Aktion anzeigen, alle gesetzt](../assets/coaching_people_line_manager5_v2_de.png){ class="shadow lightbox" title="Tab Linienvorgesetzte:r einer Organisation · 2026.10.26" }
+![Rechte der Rolle Linienvorgesetzte:r als Checkbox-Liste, von Kurse und CPL-Produkte anzeigen bis "Passwort zurücksetzen" Aktion anzeigen, alle gesetzt](../assets/coaching_people_line_manager5_v2_de.png){ class="shadow lightbox" title="Segment Linienvorgesetzte einer Organisation · 2026.10.26" }
 
 Was jedes dieser Rechte bewirkt, beschreibt das Administrationshandbuch unter [Modul Organisationen: Linienvorgesetzte](../../../manual_admin/administration/Modules_Organisations.de.md#edit_linemanager).
 

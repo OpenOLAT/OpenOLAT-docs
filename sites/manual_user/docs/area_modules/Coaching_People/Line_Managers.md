@@ -41,7 +41,7 @@ The role must be assigned to you yourself. Administrators do this in the user ma
 
 **Requirement 3:**
 System administrators grant your role the rights you need in the system administration. Without a right, the corresponding tab or button is missing. To confirm pending memberships, your role needs the right "View bookings" and the right "Pending course booking orders" indented below it. The second can only be set once the first is set:<br>
-`Administration > Modules > Organisations > Tab Organisations structures > "Organisation unit (top level)" > Tab Line managers or Education managers > Options "View bookings" and "Pending course booking orders"`<br>
+`Administration > Modules > Organisations > Segment "Organisations structures" > "Organisation unit (top level)" > Segment "Line managers" or "Education managers" > Options "View bookings" and "Pending course booking orders"`<br>
 What each right does is described in [Module Organisations: The rights in detail](../../../manual_admin/administration/Modules_Organisations.md#rights_linemanager).
 
 [To the top of the page ^](#line_managers)
@@ -50,10 +50,10 @@ What each right does is described in [Module Organisations: The rights in detail
 
 ## Create account for employees [:octicons-tag-16:{ title="from Release 20.0.1 (OO-8491)" }](https://track.frentix.com/issue/OO-8491){:target="_blank"} {: #linemanager_educationmanager_create_account}
 
-As a line manager or education manager, you will find the button "Create account" at the top right in Coaching. It opens a form for entering the necessary details to add people not yet registered to OpenOlat.
+As a line manager or education manager, you find the button "Create account" at the top right under `Coaching > People`. It opens a form with which you add people not yet registered to OpenOlat.
 
-Whether this button is available is defined in the system administration. The option "Create accounts" is indented below "Edit profile", which is indented below "View profile". It can only be set once both of these rights are set:<br>
-`Administration > Modules > Organisations > Tab Organisations structures > "Organisation unit (top level)" > Tab Line managers or Education managers > Option "Create accounts"`
+Whether this button is available is defined in the system administration. The option "Create accounts" can only be set once the rights "View profile" and "Edit profile" above it are set:<br>
+`Administration > Modules > Organisations > Segment "Organisations structures" > "Organisation unit (top level)" > Segment "Line managers" or "Education managers" > Option "Create accounts"`
 
 An account created by line managers or education managers automatically contains an assignment of the newly registered person to the organisation unit of the line manager or education manager.
 
@@ -75,7 +75,7 @@ For this, the button "Activate pending accounts" appears at the top right of the
 4. Confirm in the dialog with "Modify status".
 
 If the button is missing although there are pending accounts, ask your system administrators to grant your role the right "Pending account activation". The right is indented below "View profile" and can only be set once "View profile" is set:<br>
-`Administration > Modules > Organisations > Tab Organisations structures > "Organisation unit (top level)" > Tab Line managers or Education managers > Option "Pending account activation"`<br>
+`Administration > Modules > Organisations > Segment "Organisations structures" > "Organisation unit (top level)" > Segment "Line managers" or "Education managers" > Option "Pending account activation"`<br>
 What the right does is described in [Module Organisations: The rights in detail](../../../manual_admin/administration/Modules_Organisations.md#rights_linemanager).
 
 [To the top of the page ^](#line_managers)
@@ -87,7 +87,7 @@ What the right does is described in [Module Organisations: The rights in detail]
 If you, as a line manager or education manager, want to book a person already registered in OpenOlat into an implementation, select the person in Coaching and click the button "Book on behalf of". There you select the implementation in which the person should participate. Only implementations are available for selection, no courses or other learning resources. Offers with PayPal or PayPal Checkout do not appear there.
 
 Whether this button is available is defined in the system administration. The option "Create booking on behalf of" is indented below "View bookings" and can only be set once "View bookings" is set:<br>
-`Administration > Modules > Organisations > Tab Organisations structures > "Organisation unit (top level)" > Tab Line managers or Education managers > Option "Create booking on behalf of"`
+`Administration > Modules > Organisations > Segment "Organisations structures" > "Organisation unit (top level)" > Segment "Line managers" or "Education managers" > Option "Create booking on behalf of"`
 
 People with an [own role](../../basic_concepts/Assign_Roles.md#role_assignment_relations) also see the button if the same right is assigned to the role.
 
@@ -129,9 +129,9 @@ As a line manager or education manager, you generally receive read access. In th
 
 In the detail view of a person, you find this information in separate tabs: the courses attended in the tab [Courses](Person_Detail_View.md#tab_courses), the badges received in the tab [Badges](Person_Detail_View.md#tab_badges), the absences in the tab [Events & Absences](Person_Detail_View.md#tab_lectures) and the credit points in the tab [Credit points](Person_Detail_View.md#tab_credit_points). Which tab belongs to which right is described in the [detail view of a person](Person_Detail_View.md#person_detail_view_tabs) for each tab.
 
-If you, as a line manager or education manager, want certain rights, you can have them set up by system administrators. The screenshot below shows which options system administrators can set in the tab "Line manager" of an organisation. (The same options exist for education managers.)
+If you, as a line manager or education manager, want certain rights, you can have them set up by system administrators. The screenshot below shows which options system administrators can set in the segment "Line managers" of an organisation. The segment "Education managers" contains the same options.
 
-![Rights of the role Line manager as a checkbox list, from View courses and CPL products to View "Reset password" action, all set](../assets/coaching_people_line_manager5_v2_en.png){ class="shadow lightbox" title="Tab Line manager of an organisation · 2026.10.26" }
+![Rights of the role Line manager as a checkbox list, from View courses and CPL products to View "Reset password" action, all set](../assets/coaching_people_line_manager5_v2_en.png){ class="shadow lightbox" title="Segment Line managers of an organisation · 2026.10.26" }
 
 What each of these rights does is described in the administration manual under [Module Organisations: Line managers](../../../manual_admin/administration/Modules_Organisations.md#edit_linemanager).
 

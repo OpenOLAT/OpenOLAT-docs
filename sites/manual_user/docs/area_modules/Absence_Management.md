@@ -25,7 +25,7 @@ Links to explanations of the remaining points can be found under [further inform
 
 Authorized users can find the cross-course absence management in the **main navigation**:
 
-![Entry Absence management highlighted in the main navigation, below it the tabs from Cockpit to Report](assets/absence_mgmt_menu_v1_de.png){ class="shadow lightbox" title="Main navigation with the absence management opened" }
+![Entry Absence management highlighted in the main navigation, below it the segments from Cockpit to Report](assets/absence_mgmt_menu_v1_de.png){ class="shadow lightbox" title="Main navigation with the absence management opened" }
 
 !!! note "Note"
 
@@ -66,7 +66,7 @@ Find out more, also about the cases in which OpenOlat does not switch the functi
 
 ## What are the main functions/components of absence management? {: #features}
 
-After opening the absence management, the main functions are displayed as tabs:
+After you open the absence management, several buttons appear side by side at the top: the segments. The active segment is highlighted, a click on another one switches the view below:
 
 - [Cockpit](#tab_cockpit)
 - [Events](#tab_events)
@@ -76,54 +76,61 @@ After opening the absence management, the main functions are displayed as tabs:
 - [User search](#user_search)
 - [Report](#report)
 
-[To the top of the page ^](#absence_management)
-
----
-
-
-
-## Tab Cockpit {: #tab_cockpit}
-
-The cockpit displays the **absences** and **notices** of a day in two sections below each other. The current day is displayed by default, but any other day can be selected in the top right corner.
-
-In both sections, under "Display" you choose whether the list shows all entries ("All") or only the unauthorized ones ("Unauthorized"). This switch is available if the option [Authorized absences](../../manual_admin/administration/Modules_Events_and_Absences.md#authorized_absences) is switched on in the system administration: `Administration > Modules > Events and absences`, tab "Configuration". This also applies to the tabs Absences and Notices.
-
-![Daily overview with two absences and an empty Notices section, each with the Display switch, date selection in the top right corner](assets/absence_mgmt_cockpit1_v1_de.png){ class="shadow lightbox" title="Tab Cockpit of the absence management" }
+You only see two of the segments if system administrators have switched on the corresponding option in the system administration: "Notices" with "Enable absences/notices of absence/dispensations" and "Appeals" with ["Appeal absence enabled"](../../manual_admin/administration/Modules_Events_and_Absences.md#appeal_enabled). Both options are located under:<br>
+`Administration > Modules > Events and absences > Segment "Configuration"`
 
 [To the top of the page ^](#absence_management)
 
 ---
 
 
-## Tab Events {: #tab_events}
 
-The tab Events lists the events across courses. Use the period buttons, the quick filters and the filters to narrow down the list. You only see the "Product" filter if you manage at least one product.
+## Cockpit {: #tab_cockpit}
+
+The cockpit shows the absences and the notices of a day in two sections, one below the other. By default you see the current day, you select another one at the top right.
+
+In both sections, under "Display" you choose whether the list shows all entries ("All") or only the unauthorized ones ("Unauthorized"). This switch is available if the option [Authorized absences](../../manual_admin/administration/Modules_Events_and_Absences.md#authorized_absences) is switched on in the system administration: `Administration > Modules > Events and absences > Segment "Configuration"`. You then find the same switch in the segments "Absences" and "Notices".
+
+![Daily overview with two absences and an empty Notices section, each with the Display switch, date selection in the top right corner](assets/absence_mgmt_cockpit1_v1_de.png){ class="shadow lightbox" title="Segment Cockpit of the absence management" }
+
+[To the top of the page ^](#absence_management)
+
+---
+
+
+## Events {: #tab_events}
+
+The segment "Events" lists the events across courses. Use the period buttons, the quick filters and the filters to narrow down the list. You only see the "Product" filter if you manage at least one product.
 
 At the top right, absence managers and administrators see the "Add event" button. It is greyed out here because neither an implementation nor a product is selected. You create events in the Course Planner, more on this under [Course Planner: Events](Course_Planner_Events.md#create_events).
 
-![Event list with period buttons, quick filters and the filters Product, Execution, Teachers and Absences above the table](assets/absence_management_events_v2_en.png){ class="shadow lightbox" title="Tab Events of the absence management · 2026.10.07" }
+![Event list with period buttons, quick filters and the filters Product, Execution, Teachers and Absences above the table](assets/absence_management_events_v2_en.png){ class="shadow lightbox" title="Segment Events of the absence management · 2026.10.07" }
 
 [To the top of the page ^](#absence_management)
 
 ---
 
 
-## Tab Absences {: #tab_absences}
+## Absences {: #tab_absences}
 
-![Search field and date range above the list of absences with the columns course, event, absent and authorized](assets/absence_mgmt_absences1_v1_de.png){ class="shadow lightbox" title="Tab Absences of the absence management" }
+The segment "Absences" lists the recorded absences. You can use the search field to search for users, teachers, course titles and events. You narrow down the period with the date range. Under "Display" you choose whether the list shows all absences ("All") or only the unauthorized ones ("Unauthorized").
 
-You can use the search field to search for users, teachers, course titles and events. You narrow down the period with the date range. Under "Display" you choose whether the list shows all absences ("All") or only the unauthorized ones ("Unauthorized").
+![Search field and date range above the list of absences with the columns course, event, absent and authorized](assets/absence_mgmt_absences1_v1_de.png){ class="shadow lightbox" title="Segment Absences of the absence management" }
 
 [To the top of the page ^](#absence_management)
 
 ---
 
 
-## Tab Notices {: #tab_notices}
+## Notices {: #tab_notices}
 
-The tab Notices lists the notices of absence and dispensations. Use the buttons "Record new absence", "Record new dispensation" and "Record new notice of absence" to record a notice for a person.
+The segment "Notices" lists the notices of absence and dispensations. You record a notice for a person with one of these buttons:
 
-![Notices of absence and dispensations with filters by type of notice, reason and date as well as three buttons for new notices](assets/absence_mgmt_notices1_v1_de.png){ class="shadow lightbox" title="Tab Notices of the absence management" }
+- "Record new absence": The person is absent without having given notice.
+- "Record new notice of absence": The person has given notice in advance.
+- "Record new dispensation": The person is [exempt](../basic_concepts/Events_and_Absences.md#dispensations) from attending.
+
+![Notices of absence and dispensations with filters by type of notice, reason and date as well as three buttons for new notices](assets/absence_mgmt_notices1_v1_de.png){ class="shadow lightbox" title="Segment Notices of the absence management" }
 
 You can use the search field to search for users, teachers, course titles and events. The filters "Type of notice", "Reason" and "Date" narrow down the list further. If authorized absences are switched on, you use the checkboxes "Authorized" and "Not authorized" to set which notices the search finds. Under "Display" you choose between "All" and "Unauthorized".
 
@@ -132,24 +139,26 @@ You can use the search field to search for users, teachers, course titles and ev
 ---
 
 
-## Tab Appeals {: #appeals}
+## Appeals {: #appeals}
 
-![List of appeals with the status filter pending, rejected and accepted and one accepted appeal](assets/absence_mgmt_appeals1_v1_de.png){ class="shadow lightbox" title="Tab Appeals of the absence management" }
+The segment "Appeals" lists the objections of participants to recorded absences. You can use the search field to search for users, teachers and events. The "Status" filter shows the appeals by their state: pending, rejected or approved. Use "Date" to narrow down the period.
 
-An appeal must be lodged within the specified **appeal period**. System administrators set the appeal period system-wide in the system administration: `Administration > Modules > Events and absences`, tab "Configuration".
+To decide on an appeal, click the pencil icon at the end of the row, select the status and enter the reason.
 
-You can use the search field to search for users, teachers and events. The **Status** filter shows the appeals by their state: pending, rejected or accepted. Use **Date** to narrow down the period.
+![List of appeals with the status filter pending, rejected and approved and one approved appeal](assets/absence_mgmt_appeals1_v1_de.png){ class="shadow lightbox" title="Segment Appeals of the absence management" }
+
+Participants submit an appeal within the [appeal period](../../manual_admin/administration/Modules_Events_and_Absences.md#appeal_period). System administrators set it system-wide in the system administration: `Administration > Modules > Events and absences > Segment "Configuration"`.
 
 [To the top of the page ^](#absence_management)
 
 ---
 
 
-## Tab User search {: #user_search}
+## User search {: #user_search}
 
 The user search finds participants. Use the links next to the title to switch to the search by teachers, by courses or by products.
 
-![Search by participants with the links Search by teachers, Search by courses and Search by products, below it the list of results](assets/absence_management_user_search_v2_en.png){ class="shadow lightbox" title="Tab User search of the absence management · 2026.10.07" }
+![Search by participants with the links Search by teachers, Search by courses and Search by products, below it the list of results](assets/absence_management_user_search_v2_en.png){ class="shadow lightbox" title="Segment User search of the absence management · 2026.10.07" }
 
 
 [To the top of the page ^](#absence_management)
@@ -157,13 +166,13 @@ The user search finds participants. Use the links next to the title to switch to
 ---
 
 
-## Tab Report {: #report}
+## Report {: #report}
 
-The report summarizes the attendances per person: as an "Aggregated list" across all courses or as a "Detailed list" per course. The tab first opens a search form; the lists appear after the search. Use "Export" to download the result. The report only takes into account courses with the status "Published" or "Finished".
+The report summarizes the attendances per person: as an "Aggregated list" across all courses or as a "Detailed list" per course. The segment first opens a search form; the lists appear after the search. Use "Export" to download the result. The report only takes into account courses with the status "Published" or "Finished".
 
-![Per person across all courses the units, attended, not excused, authorized, dispensed and % attended, plus Export](assets/absence_management_report_aggregated_v2_en.png){ class="shadow lightbox" title="Aggregated list in the tab Report · 2026.10.07" }
+![Per person across all courses the units, attended, not excused, authorized, dispensed and % attended, plus Export](assets/absence_management_report_aggregated_v2_en.png){ class="shadow lightbox" title="Aggregated list in the segment Report · 2026.10.07" }
 
-![The same figures per person and course, supplemented by the columns Course and Course Ref.](assets/absence_management_report_detailed_v2_en.png){ class="shadow lightbox" title="Detailed list in the tab Report · 2026.10.07" }
+![The same figures per person and course, supplemented by the columns Course and Course Ref.](assets/absence_management_report_detailed_v2_en.png){ class="shadow lightbox" title="Detailed list in the segment Report · 2026.10.07" }
 
 
 [To the top of the page ^](#absence_management)
