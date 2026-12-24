@@ -46,7 +46,9 @@ Die Liste ist vollständig: Sie führt Ihre Termine unabhängig davon, woher der
 
 ## Tab Abmeldung / Dispense {: #tab_notices_dispensation}
 
-Systemadministrator:innen können in der System-Administration unter `Administration > Module > Termine und Absenzen`, Tab "Berechtigungen", die Option "Teilnehmer:innen dürfen sich abmelden" einschalten. Dann erscheint rechts oben der Button "Abmeldung", über den Sie sich selbst von Terminen abmelden. Ansonsten zeigt diese Liste nur die Abmeldungen und Dispense, die Dozent:innen oder Absenzenverwalter:innen für Sie erfasst haben.
+Hier sehen Sie die Abmeldungen und Dispense, die für Sie erfasst sind. Mit einer Abmeldung melden Sie im Voraus, dass Sie an einem Termin fehlen. Ein Dispens befreit Sie im Voraus von der Anwesenheitspflicht.
+
+Erlaubt Ihre Organisation, dass Sie sich selbst abmelden, steht rechts oben der Button "Abmeldung". Andernfalls erfassen Dozent:innen oder Absenzenverwalter:innen die Einträge für Sie. Systemadministrator:innen schalten die Option "Teilnehmer:innen dürfen sich abmelden" unter `Administration > Module > Termine und Absenzen > Segment "Berechtigungen"` ein.
 
 ![Erfasste Abmeldungen und Dispense je Kurs mit Einheiten, Dozenten, Datum, Von, Bis, Begründung und Art, dazu der Filter Anzeige mit Alle oder Unentschuldigt](assets/Abmeldung_Dispense.jpg){ class="shadow lightbox" title="Tab Abmeldung / Dispense in den persönlichen Werkzeugen" }
 
@@ -56,11 +58,19 @@ Systemadministrator:innen können in der System-Administration unter `Administra
 
 ## Tab Rekurse {: #tab_appeals}
 
-Hier sind die eigenen Rekurse aufgelistet. Wer ausser Ihnen sonst noch Ihre Rekurse einsehen darf (Dozent:innen, Klassenlehrer:innen), legen Systemadministrator:innen in der System-Administration fest: `Administration > Module > Termine und Absenzen`, Tab "Berechtigungen".
+Sind Sie mit einer eingetragenen Absenz nicht einverstanden, reichen Sie einen Rekurs ein. Hier sind Ihre Rekurse aufgelistet. Ob auch Dozent:innen oder Klassenlehrer:innen sie sehen, legen Systemadministrator:innen fest: `Administration > Module > Termine und Absenzen > Segment "Berechtigungen"`.
 
 ![Leere Rekursliste mit der Meldung, dass kein Rekurs den Kriterien entspricht, rechts oben das Filter-Icon](assets/pers_menu_absences_appeals_v2_de.png){ class="shadow lightbox" title="Tab Rekurse in den persönlichen Werkzeugen" }
 
-Sind Sie mit einer eingetragenen Absenz nicht einverstanden, können Sie einen Rekurs einreichen. Nach dem Ende des Termins erscheint das Datum, ab dem der Rekurs möglich ist: die Endzeit des Termins plus die Tage der Sperrfrist. Sobald der Termin automatisch (nach Ablauf der Sperrfrist) oder manuell durch die Dozent:innen auf "Erledigt" gesetzt ist, erscheint das Datum, bis zu dem der Rekurs eingereicht werden kann (Rekursfrist). Anschliessend wird "Geschlossen" angezeigt. Sperrfrist und Rekursfrist legen Systemadministrator:innen systemweit fest, in der System-Administration unter `Administration > Module > Termine und Absenzen`, Tab "Konfiguration". Der Rekurs wird an die Dozent:innen des Termins gesendet.
+Einen Rekurs reichen Sie im Tab "Termine und Absenzen" ein: Öffnen Sie beim Kurs die "Details" und klicken Sie beim Termin auf "Rekurs". Die Nachricht geht an die Dozent:innen des Termins und an die Besitzer:innen des Kurses.
+
+An dieser Stelle sehen Sie beim Termin auch, ob ein Rekurs möglich ist:
+
+* "Ab" mit einem Datum: Der Rekurs ist ab diesem Tag möglich. Bis dahin läuft die Sperrfrist, die am Tag des Termins beginnt.
+* "Rekurs": Die Rekursfrist läuft. Fahren Sie mit der Maus über den Link, sehen Sie das Anfangs- und das Enddatum.
+* "Geschlossen": Die Rekursfrist ist abgelaufen.
+
+Die Länge der beiden Fristen legen Systemadministrator:innen für alle Kurse fest, unter `Administration > Module > Termine und Absenzen > Segment "Konfiguration"`.
 
 [Zum Seitenanfang ^](#pers_tools_absences)
 

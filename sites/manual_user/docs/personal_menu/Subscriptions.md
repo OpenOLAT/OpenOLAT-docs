@@ -56,7 +56,7 @@ Under "Subscriptions" in the personal menu, you can view all your news in one pl
 
 On the overview page, in the **"News"** tab, you select the period under "Modifications since" and display the changes. With "Send news via e-mail" you also receive the list by e-mail.
 
-![Framed date field Modifications since sets the period, below it the changes per subscription, on the right the button Send news via e-mail](assets/subscriptions_news_v2_en.png){ class="shadow lightbox" title="Tab News on the page Subscriptions · 2026.12.07" }
+![Framed date field Modifications since sets the period, below it the changes per subscription, on the right the button for sending the news by e-mail](assets/subscriptions_news_v2_en.png){ class="shadow lightbox" title="Tab News on the page Subscriptions · 2026.12.07" }
 
 All your subscriptions are listed in the **"Subscriptions"** tab. With the toggle in the "Status" column you suspend a subscription temporarily, with the trash icon you delete it.
 
@@ -65,9 +65,9 @@ All your subscriptions are listed in the **"Subscriptions"** tab. With the toggl
 You can also use **RSS** to keep informed about the changes (see below).
 
 How often you receive change notifications by e-mail, or whether you do not want to receive them at all, is set under:<br>
-`Personal menu > Settings > Tab "System" > General system settings > E-mail notification`
+`Personal menu > Settings > Segment "System" > General system settings > E-mail notification`
 
-OpenOlat itself sends the e-mails according to a schedule that is set in the server configuration for the whole instance; by default, the sending runs every two hours. If your interval ends between two runs of the sending, the e-mail only arrives with the next run. If you have chosen "Never", you receive no e-mail, but you still see the news here in the "News" tab. More about this: [Settings: E-mail notification](Settings.md#notification_interval)
+The e-mail arrives with the first sending after your interval has ended. By default, the sending runs every two hours for the whole instance. If you have chosen "Never", you see the news without an e-mail here in the "News" tab. More about this: [Settings: E-mail notification](Settings.md#notification_interval)
 
 If the **Portal** is activated, the change notifications are also displayed there under "My notifications".
 

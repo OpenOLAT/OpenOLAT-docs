@@ -35,7 +35,7 @@ Leistungsnachweise, Zertifikate, Badges, Kompetenzen und Kreditpunkte stehen im 
 !!! tip "Tipp"
 
     Werkzeuge, die Sie häufig brauchen, holen Sie als Symbol in die Hauptnavigation und erreichen sie dort mit einem Klick. Die Auswahl treffen Sie unter:<br>
-    `Persönliches Menü > Konfiguration > Einstellungen > Tab "System" > Persönliche Werkzeuge`<br>
+    `Persönliches Menü > Konfiguration > Einstellungen > Segment "System" > Persönliche Werkzeuge`<br>
     Jedes Werkzeug, das Sie dort markieren, steht danach in der Hauptnavigation rechts oben statt im persönlichen Menü. OpenOlat übernimmt die Auswahl beim nächsten Login: Melden Sie sich ab und wieder an, um das Ergebnis zu sehen.
 
 [Zum Seitenanfang ^](#personal_tools)

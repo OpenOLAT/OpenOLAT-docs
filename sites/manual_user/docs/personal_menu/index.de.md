@@ -79,11 +79,11 @@ Die Bereiche der Hauptnavigation, zum Beispiel Kurse, Gruppen oder Katalog, geh�
 Werkzeuge, die Sie häufig brauchen, müssen nicht im persönlichen Menü bleiben. Sie können sie als Symbol direkt in die Hauptnavigation holen, wo sie mit einem Klick erreichbar sind.
 
 Die Einstellung dazu nehmen Sie vor unter<br>
-`Persönliches Menü > Konfiguration > Einstellungen > Tab "System" > Persönliche Werkzeuge`
+`Persönliches Menü > Konfiguration > Einstellungen > Segment "System" > Persönliche Werkzeuge`
 
 Markieren Sie dort die Kontrollkästchen der Werkzeuge, die in der Hauptnavigation erscheinen sollen, und speichern Sie.
 
-![Kontrollkästchen Kalender markiert, die Liste enthält auch Profil, Zertifikate und Drucken](assets/pers_menu_move_item_v2_de.png){ class="shadow lightbox" title="Persönliche Werkzeuge im Tab System der Einstellungen" }
+![Kontrollkästchen Kalender markiert, die Liste enthält auch Profil, Zertifikate und Drucken](assets/pers_menu_move_item_v2_de.png){ class="shadow lightbox" title="Persönliche Werkzeuge im Segment System der Einstellungen" }
 
 Zur Auswahl stehen nicht nur die persönlichen Werkzeuge, sondern auch Einträge der übrigen Abschnitte, zum Beispiel "Zertifikate", "Einstellungen" oder "Drucken".
 
@@ -93,7 +93,7 @@ Zur Auswahl stehen nicht nur die persönlichen Werkzeuge, sondern auch Einträge
 
 !!! info "Wichtig"
 
-    OpenOlat übernimmt die verschobenen Werkzeuge erst beim nächsten Login in die Hauptnavigation. Bis dahin bleibt die Hauptnavigation unverändert, und das Werkzeug steht weiterhin im persönlichen Menü. Melden Sie sich ab und wieder an, um das Ergebnis zu sehen.
+    Melden Sie sich nach dem Speichern ab und wieder an. OpenOlat übernimmt die verschobenen Werkzeuge beim nächsten Login in die Hauptnavigation.
 
 Im Beispiel ist der "Kalender" in die Hauptnavigation verschoben. Nach dem nächsten Login liegt sein Symbol links neben dem Chat-Status, und im persönlichen Menü fehlt der Eintrag.
 

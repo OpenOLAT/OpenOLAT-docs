@@ -35,7 +35,7 @@ Evidence of achievement, certificates, badges, competences and credit points are
 !!! tip "Tip"
 
     Tools you use often can be placed as an icon in the main navigation, where you reach them with one click. You make the selection under:<br>
-    `Personal menu > Configuration > Settings > Tab "System" > User tools`<br>
+    `Personal menu > Configuration > Settings > Segment "System" > User tools`<br>
     Every tool you mark there then appears in the main navigation at the top right instead of in the personal menu. OpenOlat applies the selection at your next login: log out and log in again to see the result.
 
 [To the top of the page ^](#personal_tools)

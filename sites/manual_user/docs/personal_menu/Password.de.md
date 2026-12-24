@@ -36,7 +36,7 @@ Die Tabelle listet Ihre API-Keys mit "Client ID", "Erstellt" und "Client Secret"
 
 Über der Tabelle steht der Hinweis "Faire Nutzung" [:octicons-tag-16:{ title="ab Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912): Der Zugriff über die REST-API gehört zu Ihrem persönlichen Konto und zählt wie eine Anmeldung in OpenOlat. Automatisierte Massenabfragen, dauerndes Abfragen im Hintergrund und die Weitergabe eines API-Keys an andere Personen oder Systeme sind nicht erlaubt. OpenOlat begrenzt die Anzahl Anfragen pro Minute, und es gelten die Nutzungsbedingungen Ihrer Organisation.
 
-Für einen KI-Client wie Claude Code erstellen Sie statt eines API-Keys ein MCP-Token in den [Einstellungen im Tab "MCP"](Settings.de.md#tab_mcp).
+Für einen KI-Client wie Claude Code erstellen Sie statt eines API-Keys ein MCP-Token in den [Einstellungen im Segment "MCP"](Settings.de.md#tab_mcp).
 
 
 ## Weiterführende Informationen {: #further_information}

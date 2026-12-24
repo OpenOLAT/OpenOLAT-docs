@@ -79,11 +79,11 @@ The sites of the top navigation bar, for example Courses, Groups or Catalog, do 
 Tools that you need often do not have to stay in the personal menu. You can place them as an icon directly in the main navigation, where they are available with a single click.
 
 You make this setting under<br>
-`Personal menu > Configuration > Settings > Tab "System" > User tools`
+`Personal menu > Configuration > Settings > Segment "System" > User tools`
 
 Select the checkboxes of the tools that should appear in the main navigation, and save.
 
-![Checkbox Calendar selected, the list also contains Profile, Certificates and Print](assets/pers_menu_move_item_v2_en.png){ class="shadow lightbox" title="User tools in the System tab of the settings" }
+![Checkbox Calendar selected, the list also contains Profile, Certificates and Print](assets/pers_menu_move_item_v2_en.png){ class="shadow lightbox" title="User tools in the segment System of the settings" }
 
 Not only the user tools are available for selection, but also entries from the other sections, for example "Certificates", "System settings" or "Print".
 
@@ -93,7 +93,7 @@ Not only the user tools are available for selection, but also entries from the o
 
 !!! info "Important"
 
-    OpenOlat places the moved tools into the main navigation only at your next login. Until then the main navigation stays unchanged, and the tool remains in the personal menu. Log out and log in again to see the result.
+    After saving, log out and log in again. OpenOlat places the moved tools into the main navigation at your next login.
 
 In the example the "Calendar" has been moved to the main navigation. After the next login its icon sits to the left of the chat status, and the entry is missing from the personal menu.
 

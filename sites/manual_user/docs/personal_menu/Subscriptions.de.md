@@ -54,9 +54,9 @@ Bei einer Mappe, ob eigene oder an Sie freigegebene, steht das Glockensymbol nic
 
 Unter "Abonnements" im persönlichen Menü können Sie alle Ihre Neuigkeiten gesammelt einsehen. Haben Sie "Abonnements" in den Einstellungen unter [Persönliche Werkzeuge](Settings.de.md#personal_tools) als Werkzeug ausgewählt, steht es stattdessen als Symbol in der Hauptnavigation.
 
-Auf der Übersichtsseite, im **Tab "Neuigkeiten"**, wählen Sie unter "Änderungen seit" den Zeitraum und lassen sich die Änderungen anzeigen. Mit "Neuigkeiten per E-Mail verschicken" erhalten Sie die Liste zusätzlich per E-Mail.
+Auf der Übersichtsseite, im **Tab "Neuigkeiten"**, wählen Sie unter "Änderungen seit" den Zeitraum und lassen sich die Änderungen anzeigen. Mit "Neuigkeiten per E-Mail versenden" erhalten Sie die Liste zusätzlich per E-Mail.
 
-![Gerahmtes Datumsfeld Änderungen seit legt den Zeitraum fest, darunter die Änderungen je Abonnement, rechts der Button Neuigkeiten per E-Mail verschicken](assets/subscriptions_news_v2_de.png){ class="shadow lightbox" title="Tab Neuigkeiten auf der Seite Abonnements · 2026.12.07" }
+![Gerahmtes Datumsfeld Änderungen seit legt den Zeitraum fest, darunter die Änderungen je Abonnement, rechts der Button für den Versand der Neuigkeiten per E-Mail](assets/subscriptions_news_v2_de.png){ class="shadow lightbox" title="Tab Neuigkeiten auf der Seite Abonnements · 2026.12.07" }
 
 Alle Ihre Abonnements sind im **Tab "Abonnements"** aufgelistet. Mit dem Schalter in der Spalte "Status" setzen Sie ein Abonnement vorübergehend aus, mit dem Papierkorb-Symbol löschen Sie es.
 
@@ -65,9 +65,9 @@ Alle Ihre Abonnements sind im **Tab "Abonnements"** aufgelistet. Mit dem Schalte
 Sie können sich auch mittels **RSS** über den Änderungsverlauf informieren lassen (siehe unten).
 
 Wie oft Sie Änderungsmeldungen per E-Mail erhalten, oder ob Sie keine E-Mail erhalten wollen, legen Sie fest unter:<br>
-`Persönliches Menü > Einstellungen > Tab "System" > Allgemeine Systemeinstellungen > E-Mail-Benachrichtigung`
+`Persönliches Menü > Einstellungen > Segment "System" > Allgemeine Systemeinstellungen > E-Mail-Benachrichtigung`
 
-Die E-Mails selbst verschickt OpenOlat nach einem Zeitplan, der in der Serverkonfiguration für die ganze Instanz festgelegt ist; im Standard läuft der Versand alle zwei Stunden. Endet Ihr Intervall zwischen zwei Läufen des Versands, kommt die E-Mail erst mit dem nächsten Lauf. Haben Sie "ausgeschaltet" gewählt, erhalten Sie keine E-Mail, die Neuigkeiten sehen Sie aber weiterhin hier im Tab "Neuigkeiten". Mehr dazu: [Einstellungen: E-Mail-Benachrichtigung](Settings.de.md#notification_interval)
+Die E-Mail kommt mit dem ersten Versand nach Ablauf Ihres Intervalls. Im Standard läuft der Versand für die ganze Instanz alle zwei Stunden. Haben Sie "ausgeschaltet" gewählt, sehen Sie die Neuigkeiten ohne E-Mail hier im Tab "Neuigkeiten". Mehr dazu: [Einstellungen: E-Mail-Benachrichtigung](Settings.de.md#notification_interval)
 
 Ist das **Portal** aktiviert, werden die Änderungsmeldungen auch dort unter "Meine Benachrichtigungen" angezeigt.
 

@@ -16,7 +16,7 @@ Suchen Sie eine Einstellung zu Ihrer Person oder zu Ihrem Konto, sagt Ihnen die 
 
 | Menüpunkt | Wozu |
 |---|---|
-| [Profil](../Profile/index.de.md) | Die Angaben zu Ihrer Person ändern und Ihre Visitenkarte einrichten. Haben Systemadministrator:innen das COVID-Zertifikat eingeschaltet, finden Sie im Profil auch den Tab ["COVID-Zertifikat"](../COVID_certificate.de.md). |
+| [Profil](../Profile/index.de.md) | Die Angaben zu Ihrer Person ändern und Ihre Visitenkarte einrichten. Haben Systemadministrator:innen das COVID-Zertifikat eingeschaltet, finden Sie im Profil auch das Segment ["COVID-Zertifikat"](../COVID_certificate.de.md). |
 | [Einstellungen](../Settings.de.md) | OpenOlat an Ihre Bedürfnisse anpassen, etwa die Sprache der Oberfläche wählen oder Werkzeuge in der Hauptnavigation anzeigen. |
 | [Passwort](../Password.de.md) | Ihr OpenOlat-Passwort ändern. |
 

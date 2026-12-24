@@ -4,9 +4,11 @@
 
 ![Symbol Profil](assets/icon_profile.png)
 
-Sofern Systemadministrator:innen das COVID-Zertifikat in der System-Administration unter `Administration > Module > COVID-Zertifikat` aktiviert haben, finden Benutzer:innen im persönlichen Menü unter "Profil" den Tab "COVID-Zertifikat". Hier fügen Sie ein neues persönliches COVID-Zertifikat hinzu oder sehen den Status Ihres bestehenden Zertifikats ein. Der Tab erscheint nur in Ihrem eigenen Profil.
+Im persönlichen Menü finden Sie unter "Profil" das Segment "COVID-Zertifikat". Hier fügen Sie ein neues persönliches COVID-Zertifikat hinzu oder sehen den Status Ihres bestehenden Zertifikats ein. Das Segment erscheint in Ihrem eigenen Profil, sobald Systemadministrator:innen die Funktion unter `Administration > Module > COVID-Zertifikat` aktiviert haben.
 
-![Türkis markierter Tab COVID-Zertifikat rechts neben den Tabs Profil und Meine Visitenkarte](assets/pers_menu_profile_covid_v1_de.png){ class="shadow lightbox" title="Profil im persönlichen Menü" }
+Über dem Formular stehen im Profil drei Schaltflächen nebeneinander, die Segmente "Profil", "Meine Visitenkarte" und "COVID-Zertifikat". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter.
+
+![Türkis markiertes Segment COVID-Zertifikat rechts neben den Segmenten Profil und Meine Visitenkarte](assets/pers_menu_profile_covid_v1_de.png){ class="shadow lightbox" title="Profil im persönlichen Menü" }
 
 !!! info "Wichtig"
 
@@ -24,7 +26,7 @@ Funktioniert das automatische Hinzufügen **nicht**, wählen Sie "Manuell". Dort
 
 In beiden Fällen bestätigen Sie, dass alle Angaben der Wahrheit entsprechen. Mit der Option "E-Mail-Erinnerung vor Ablauf des Zertifikats erhalten" benachrichtigt Sie OpenOlat per E-Mail, bevor Ihr Zertifikat abläuft.
 
-![Karte COVID-Zertifikat mit Name und Benutzername, roter 3G-Statusanzeige mit Kreuz und aktueller Uhrzeit sowie dem Button Neues COVID-Zertifikat hinzufügen](assets/Bildschirmfoto 2021-10-01 um 17.01.19.png){ class="shadow lightbox" title="Tab COVID-Zertifikat im Profil" }
+![Karte COVID-Zertifikat mit Name und Benutzername, roter 3G-Statusanzeige mit Kreuz und aktueller Uhrzeit sowie dem Button Neues COVID-Zertifikat hinzufügen](assets/Bildschirmfoto 2021-10-01 um 17.01.19.png){ class="shadow lightbox" title="Segment COVID-Zertifikat im Profil" }
 
 ## Validierungsstatus {: #validation_status}
 
@@ -32,13 +34,13 @@ Die Statusanzeige zeigt neben der Farbe die aktuelle Uhrzeit.
 
 ### Grün
 
-![Grüne 3G-Statusanzeige mit Häkchen und aktueller Uhrzeit: validiertes Zertifikat](assets/Bildschirmfoto%202021-10-01%20um%2017.05.13.png){ class="shadow lightbox" title="Tab COVID-Zertifikat im Profil" }
+![Grüne 3G-Statusanzeige mit Häkchen und aktueller Uhrzeit: validiertes Zertifikat](assets/Bildschirmfoto%202021-10-01%20um%2017.05.13.png){ class="shadow lightbox" title="Segment COVID-Zertifikat im Profil" }
 
 Ihr Zertifikat ist validiert und gültig.
 
 ### Orange
 
-![Orange 3G-Statusanzeige mit Fragezeichen und aktueller Uhrzeit: hinterlegtes, noch nicht validiertes Zertifikat](assets/Bildschirmfoto%202021-10-01%20um%2017.03.01.png){ class="shadow lightbox" title="Tab COVID-Zertifikat im Profil" }
+![Orange 3G-Statusanzeige mit Fragezeichen und aktueller Uhrzeit: hinterlegtes, noch nicht validiertes Zertifikat](assets/Bildschirmfoto%202021-10-01%20um%2017.03.01.png){ class="shadow lightbox" title="Segment COVID-Zertifikat im Profil" }
 
 Sie haben Daten hinterlegt, diese sind jedoch noch nicht validiert.
 
@@ -48,7 +50,7 @@ Wenden Sie sich an die 3G-Beauftragten Ihrer Organisation, um Ihr Zertifikat val
 
 ### Rot
 
-![Rote 3G-Statusanzeige mit Kreuz und aktueller Uhrzeit: kein gültiges Zertifikat hinterlegt](assets/Bildschirmfoto%202021-10-01%20um%2017.02.23.png){ class="shadow lightbox" title="Tab COVID-Zertifikat im Profil" }
+![Rote 3G-Statusanzeige mit Kreuz und aktueller Uhrzeit: kein gültiges Zertifikat hinterlegt](assets/Bildschirmfoto%202021-10-01%20um%2017.02.23.png){ class="shadow lightbox" title="Segment COVID-Zertifikat im Profil" }
 
 Es ist kein Zertifikat hinterlegt, das Zertifikat ist abgelaufen oder die automatische Erfassung des Zertifikats konnte nicht abgeschlossen werden.
 

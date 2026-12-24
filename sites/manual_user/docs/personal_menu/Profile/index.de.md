@@ -14,6 +14,8 @@ Spezialität / Hinweis | Welche Felder Sie selbst ändern, legt Ihre Organisatio
 
 Im Profil halten Sie Ihre persönlichen Daten aktuell und bestimmen, was andere auf Ihrer Visitenkarte sehen. Sie öffnen es im persönlichen Menü im Abschnitt "Konfiguration" mit "Profil".
 
+Über dem Formular stehen zwei Schaltflächen nebeneinander, die Segmente "Profil" und "Meine Visitenkarte". Das aktive Segment ist hervorgehoben, ein Klick auf das andere wechselt die Ansicht darunter. Hat Ihre Organisation das COVID-Zertifikat eingeschaltet, steht rechts davon als drittes das Segment ["COVID-Zertifikat"](../COVID_certificate.de.md).
+
 !!! tip "Ihre Organisation legt fest, welche Felder Sie selbst ändern"
 
     Ein gesperrtes Feld zeigt seinen Wert, nimmt aber keine Eingabe an. Standardmässig sind diese Felder gesperrt:
@@ -34,7 +36,7 @@ Ihre E-Mail-Adresse ändern Sie über den Button "Bearbeiten" beim Feld "E-Mail"
 <details>
     <summary>E-Mail-Signatur</summary>
     Das Feld "E-Mail Signatur" erscheint, wenn Ihre Systemadministrator:innen es für das Profil vorgesehen haben.
-    <img src="../assets/configuration_profile_signature_v1_de.png" alt="Feld E-Mail Signatur mit Texteditor im Tab Profil, markiert, rechts daneben der Eintrag Profil im persönlichen Menü" />
+    <img src="../assets/configuration_profile_signature_v1_de.png" alt="Feld E-Mail Signatur mit Texteditor im Segment Profil, markiert, rechts daneben der Eintrag Profil im persönlichen Menü" />
 
 </details>
 
@@ -48,11 +50,11 @@ Mit einem Foto im Profil erkennen andere Sie beim Online-Lernen wieder. Das Foto
 
 Ihr Foto laden Sie im Abschnitt "Publiziertes Bild" über "Datei wählen" hoch, als JPG-, PNG- oder GIF-Datei bis 10 MB. Mit "Ersetzen" tauschen Sie das Foto aus, mit "Löschen" entfernen Sie es. Klicken Sie danach auf "Speichern". Ist der Abschnitt gesperrt, gibt Ihre Organisation das Foto vor.
 
-### Tab "Meine Visitenkarte"
+### Meine Visitenkarte {: #tab-meine-visitenkarte}
 
-Mit den Checkboxen bestimmen Sie, welche Einträge auf Ihrer Visitenkarte erscheinen und damit für andere OpenOlat-Benutzer:innen sichtbar sind. Checkboxen, die Sie nicht ändern können, sind systemweit vorgegeben.
+Mit den Checkboxen bestimmen Sie, welche Einträge auf Ihrer Visitenkarte erscheinen und damit für andere OpenOlat-Benutzer:innen sichtbar sind. OpenOlat speichert jede Auswahl sofort. Checkboxen, die Sie nicht ändern können, sind systemweit vorgegeben.
 
-Unter "Vorschau" zeigt der Tab Ihre Visitenkarte. Dort steht im Abschnitt "Externer Link zur Visitenkarte" der Link auf Ihre Visitenkarte. Sie kopieren ihn oder geben ihn als QR-Code weiter, etwa in einer E-Mail-Signatur oder auf einer Folie, siehe [Links kopieren und als QR-Code weitergeben](../../basic_concepts/Navigation.de.md#url_field). [:octicons-tag-16:{ title="ab Release 10.1 (OO-1348)" }](https://track.frentix.com/issue/OO-1348)
+Unter "Vorschau" sehen Sie Ihre Visitenkarte mit den gewählten Einträgen. Den Link darauf finden Sie dort im Abschnitt "Externer Link zur Visitenkarte". Öffnen können ihn alle, die mit einem eigenen Konto in OpenOlat angemeldet sind. Sie kopieren den Link oder geben ihn als QR-Code weiter, etwa in einer E-Mail-Signatur oder auf einer Folie, siehe [Links kopieren und als QR-Code weitergeben](../../basic_concepts/Navigation.de.md#url_field). [:octicons-tag-16:{ title="ab Release 10.1 (OO-1348)" }](https://track.frentix.com/issue/OO-1348)
 
 !!! tip "Tipp"
 
@@ -62,6 +64,7 @@ Unter "Vorschau" zeigt der Tab Ihre Visitenkarte. Dort steht im Abschnitt "Exter
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
+[Persönliche Konfiguration: COVID-Zertifikat >](../COVID_certificate.de.md)<br>
 [Navigation >](../../basic_concepts/Navigation.de.md)<br>
 [Persönliche Werkzeuge: Personensuche >](../Other_users.de.md)
 

@@ -17,13 +17,15 @@ Spezialität / Hinweis | Erscheint nur, wenn die Administration das Werkzeug fre
 Mit Hilfe der Einstellungen können Sie OpenOlat nach Ihren Bedürfnissen anpassen. Sie finden die Einstellungen im persönlichen Menü unter:<br>
 `Persönliches Menü > Einstellungen`
 
+Die Einstellungen sind auf bis zu acht Segmente verteilt. Das sind die Schaltflächen, die oben auf der Seite nebeneinander stehen. Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter. Die Segmente "System", "Personendaten" und "GUI-Einstellungen" sehen Sie immer. "WebDAV", "MCP", "Instant-Messaging", "Nutzungsbedingungen" und "KI-Einstellungen" erscheinen, wenn Ihre Organisation die Funktion eingeschaltet hat.
 
-## Tab System {: #tab_system}
 
-Sie finden den Tab "System" im persönlichen Menü unter:<br>
-`Persönliches Menü > Einstellungen > Tab "System"`
+## System {: #tab_system}
 
-![Die vier Abschnitte des Tabs System markiert, von den allgemeinen Systemeinstellungen bis zum Zurücksetzen der Einstellungen, so finden Sie jeden Abschnitt dieser Seite im Tab wieder](assets/pers_menu_settings_tab_system_v2_de.png){ class="shadow lightbox" title="Tab System der persönlichen Einstellungen · 2026.10.20" }
+Sie finden das Segment "System" im persönlichen Menü unter:<br>
+`Persönliches Menü > Einstellungen > Segment "System"`
+
+![Die vier Abschnitte des Segments System markiert, von den allgemeinen Systemeinstellungen bis zum Zurücksetzen der Einstellungen, so finden Sie jeden hier beschriebenen Abschnitt am Bildschirm wieder](assets/pers_menu_settings_tab_system_v2_de.png){ class="shadow lightbox" title="Segment System der persönlichen Einstellungen · 2026.10.20" }
 
 
 ### Allgemeine Systemeinstellungen {: #general}
@@ -74,7 +76,7 @@ Unter "Dokumenteneditor" wählen Sie, mit welchem Editor OpenOlat Ihre Dokumente
 
 Damit Sie nach dem Login sofort dort weiterarbeiten, wo Ihre Arbeit liegt, legen Sie hier fest, welche Seite OpenOlat nach dem Login öffnet: den zuletzt besuchten Ort oder eine Startseite.
 
-![Sitzung wiederherstellen steht auf Nein, im Feld Startseite ist der Link auf einen eigenen Filter-Tab der Kursliste im Coaching eingetragen](assets/pers_menu_settings_tab_system_special_landing_page_v1_de.png){ class="shadow lightbox" title="Abschnitt Spezielle Systemeinstellungen im Tab System · 2026.10.19" }
+![Sitzung wiederherstellen steht auf Nein, im Feld Startseite ist der Link auf einen eigenen Filter-Tab der Kursliste im Coaching eingetragen](assets/pers_menu_settings_tab_system_special_landing_page_v1_de.png){ class="shadow lightbox" title="Abschnitt Spezielle Systemeinstellungen im Segment System · 2026.10.19" }
 
 ### Sitzung wiederherstellen {: #resume_session}
 
@@ -118,7 +120,7 @@ Damit Sie häufig benutzte Werkzeuge mit einem Klick erreichen, wählen Sie hier
 Werkzeuge, die als Symbol in der Hauptnavigation angezeigt werden, sind nicht mehr im persönlichen Menü aufgeführt.
 
 **Beispiel: "Kalender", "Buchungsaufträge", "Hilfe" und "Drucken" sind aus dem persönlichen Menü in die Hauptnavigation verschoben**
-![Kalender, Buchungsaufträge, Hilfe und Drucken sind angekreuzt und stehen als Symbole oben rechts in der Hauptnavigation, so sehen Sie, welches Häkchen welches Symbol erzeugt](assets/pers_menu_settings_tab_system_pers_tools_v2_de.png){ class="shadow lightbox" title="Abschnitt Persönliche Werkzeuge im Tab System · 2026.12.01" }
+![Kalender, Buchungsaufträge, Hilfe und Drucken sind angekreuzt und stehen als Symbole oben rechts in der Hauptnavigation, so sehen Sie, welches Häkchen welches Symbol erzeugt](assets/pers_menu_settings_tab_system_pers_tools_v2_de.png){ class="shadow lightbox" title="Abschnitt Persönliche Werkzeuge im Segment System · 2026.12.01" }
 
 !!! tip "Tipp"
 
@@ -128,7 +130,7 @@ Werkzeuge, die als Symbol in der Hauptnavigation angezeigt werden, sind nicht me
 ### Einstellungen zurücksetzen {: #reset}
 
 Möchten Sie Ihre persönlichen Anpassungen rückgängig machen, setzen Sie sie im Abschnitt "Einstellungen Zurücksetzen" auf die Standardeinstellung zurück. Sie finden den Abschnitt im persönlichen Menü unter:<br>
-`Persönliches Menü > Einstellungen > Tab "System"`
+`Persönliches Menü > Einstellungen > Segment "System"`
 
 Sie wählen aus, was zurückgesetzt wird:
 
@@ -138,45 +140,52 @@ Sie wählen aus, was zurückgesetzt wird:
 
 Nach einem Klick auf "Zurücksetzen" meldet OpenOlat Sie automatisch ab, damit die Standardeinstellung wirkt.
 
-Die Option "Personalisierung von Bildschirmkomponenten" setzt alle gespeicherten Anpassungen zurück, die der [Tab "GUI-Einstellungen"](#tab_GUI) auflistet, etwa ausgeblendete Tabellenspalten. Dazu gehören auch Ihre persönliche [Startseite](#landing_page), Ihre Wahl bei ["Sitzung wiederherstellen"](#resume_session), Ihre Auswahl der [persönlichen Werkzeuge](#personal_tools) und Ihre [KI-Einstellungen](#tab_ai_settings). Möchten Sie nur einzelne Anpassungen zurücksetzen, nutzen Sie im Tab "GUI-Einstellungen" die Buttons "Zurücksetzen" oder "Mehrere Einträge zurücksetzen" [:octicons-tag-16:{ title="ab Release 21.1.3 (OO-9948)" }](https://track.frentix.com/issue/OO-9948){:target="_blank"}.
+Die Option "Personalisierung von Bildschirmkomponenten" setzt alle gespeicherten Anpassungen zurück, die das [Segment "GUI-Einstellungen"](#tab_GUI) auflistet, etwa ausgeblendete Tabellenspalten. Dazu gehören auch:
 
-Die Option "Sitzung wiederherstellen" löscht nur den Ort, den Sie zuletzt besucht haben. Ihre Wahl bei ["Sitzung wiederherstellen"](#resume_session) im Abschnitt "Spezielle Systemeinstellungen" bleibt unverändert.
+* Ihre persönliche [Startseite](#landing_page)
+* Ihre Wahl bei ["Sitzung wiederherstellen"](#resume_session)
+* Ihre Auswahl der [persönlichen Werkzeuge](#personal_tools)
+* Ihre [KI-Einstellungen](#tab_ai_settings)
+
+Möchten Sie nur einzelne Anpassungen zurücksetzen, nutzen Sie im Segment "GUI-Einstellungen" die Buttons "Zurücksetzen" oder "Mehrere Einträge zurücksetzen" [:octicons-tag-16:{ title="ab Release 21.1.3 (OO-9948)" }](https://track.frentix.com/issue/OO-9948){:target="_blank"}.
+
+Die Option "Sitzung wiederherstellen" löscht den gespeicherten Ort, den Sie zuletzt besucht haben. Ob OpenOlat diesen Ort beim Login öffnet, legen Sie unter ["Sitzung wiederherstellen"](#resume_session) im Abschnitt "Spezielle Systemeinstellungen" fest.
 
 [Zum Seitenanfang ^](#personal_configuration_settings)
 
 ---
 
 
-## Tab WebDAV {: #tab_webdav}
+## WebDAV {: #tab_webdav}
 
-Im Tab "WebDAV" finden Sie den [WebDAV-Link zu Ihrer OpenOlat-Instanz](../basic_concepts/Using_WebDAV.de.md), über den Sie Dateien verwalten. Über WebDAV greifen Sie als OpenOlat-Benutzer:in auf Ihren persönlichen Ordner zu. OpenOlat-Autor:innen können über WebDAV ihre gesamten Kursdateien organisieren.
+Mit WebDAV binden Sie OpenOlat als Netzlaufwerk auf Ihrem Computer ein und verwalten dort die Dateien Ihres persönlichen Ordners. Als Autor:in erreichen Sie so auch die Dateien Ihrer Kurse. Die Adresse dafür steht im Segment "WebDAV". Wie Sie das Netzlaufwerk einrichten, beschreibt die Seite [Einsatz von WebDAV](../basic_concepts/Using_WebDAV.de.md).
 
 Unter "Zugangsdaten" sehen Sie Ihren WebDAV-Anmeldenamen. Haben Sie ein OpenOlat-Passwort, verwenden Sie es auch für WebDAV. Haben Sie kein OpenOlat-Passwort, legen Sie mit "Passwort einrichten" ein eigenes WebDAV-Passwort fest.
 
-![WebDAV-Adresse der Instanz und darunter die Zugangsdaten mit WebDAV-Anmeldename, nicht eingerichtetem WebDAV-Passwort und Button Passwort einrichten](assets/pers_menu_settings_tab_webdav_v1_de.png){ class="shadow lightbox" title="Tab WebDAV der persönlichen Einstellungen" }
+![WebDAV-Adresse der Instanz und darunter die Zugangsdaten mit WebDAV-Anmeldename, nicht eingerichtetem WebDAV-Passwort und Button Passwort einrichten](assets/pers_menu_settings_tab_webdav_v1_de.png){ class="shadow lightbox" title="Segment WebDAV der persönlichen Einstellungen" }
 
 [Zum Seitenanfang ^](#personal_configuration_settings)
 
 ---
 
 
-## Tab MCP [:octicons-tag-16:{ title="ab Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912) {: #tab_mcp}
+## MCP [:octicons-tag-16:{ title="ab Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912) {: #tab_mcp}
 
-Arbeiten Sie mit einem KI-Client wie Claude Code, fragen Sie ihn direkt nach Ihren Kursen, Ihren Terminen der Woche oder Ihren offenen To-dos. Dazu verbindet sich der Client mit einem persönlichen MCP-Token mit OpenOlat und arbeitet in Ihrem Namen. Er sieht und tut nur, was Sie in OpenOlat sehen und tun dürfen. Halten Sie das Token geheim wie ein Passwort.
+Arbeiten Sie mit einem KI-Client wie Claude Code, fragen Sie ihn direkt nach Ihren Kursen, Ihren Terminen der Woche oder Ihren offenen To-dos. Der Client meldet sich dafür mit einem persönlichen MCP-Token an, einem Schlüssel zu Ihrem Konto, und arbeitet in Ihrem Namen. Er sieht und tut nur, was Sie in OpenOlat sehen und tun dürfen. Halten Sie das Token geheim wie ein Passwort.
 
-Sie finden den Tab "MCP" im persönlichen Menü unter:<br>
-`Persönliches Menü > Einstellungen > Tab "MCP"`
+Sie finden das Segment "MCP" im persönlichen Menü unter:<br>
+`Persönliches Menü > Einstellungen > Segment "MCP"`
 
-Den Tab sehen Sie mit einem registrierten Konto, sobald die Administration den [MCP-Server](../../manual_admin/administration/MCP_server.de.md) eingeschaltet hat. Ihren Zugang regelt ein Profil: Es legt fest, welche Funktionen Ihr KI-Client in OpenOlat aufruft. Diese Funktionen heissen Tools. Gilt für Ihr Konto ein aktives Profil, zeigt der Tab den Hinweis "Faire Nutzung" und die Abschnitte "Ihre Tools" und "Ihre Tokens".
+Das Segment sehen Sie mit einem registrierten Konto, sobald die Administration den [MCP-Server](../../manual_admin/administration/MCP_server.de.md) eingeschaltet hat. Ihren Zugang regelt ein Profil, das die Administration für den MCP-Server anlegt. Es legt fest, welche Funktionen Ihr KI-Client in OpenOlat aufruft. Diese Funktionen heissen Tools. Gilt für Ihr Konto ein aktives Profil, zeigt das Segment den Hinweis "Faire Nutzung" und die Abschnitte "Ihre Tools" und "Ihre Tokens".
 
-![Der Tab MCP zeigt den Hinweis Faire Nutzung, unter Ihre Tools, was Ihr KI-Client lesen und ändern darf, und unter Ihre Tokens jedes Token mit Ablaufdatum](assets/pers_menu_settings_tab_mcp_v1_de.png){ class="shadow lightbox" title="Tab MCP unter Persönliches Menü > Einstellungen · 2026.12.16" }
+![Das Segment MCP zeigt den Hinweis Faire Nutzung, unter Ihre Tools, was Ihr KI-Client lesen und ändern darf, und unter Ihre Tokens jedes Token mit Ablaufdatum](assets/pers_menu_settings_tab_mcp_v1_de.png){ class="shadow lightbox" title="Segment MCP der persönlichen Einstellungen · 2026.12.16" }
 
-Steht im Tab nur "Ihr Konto hat keinen MCP-Zugang. Wenden Sie sich an Ihre Administration.", gilt für Ihr Konto kein aktives Profil. Die Administration Ihrer Organisation teilt Ihnen ein Profil zu oder aktiviert es.
+Steht im Segment nur "Ihr Konto hat keinen MCP-Zugang. Wenden Sie sich an Ihre Administration.", gilt für Ihr Konto kein aktives Profil. Die Administration Ihrer Organisation teilt Ihnen ein Profil zu oder aktiviert es.
 
 
 ### Faire Nutzung {: #tab_mcp_fair_use}
 
-Unter der Einleitung des Tabs steht der Hinweis "Faire Nutzung". Der Zugriff über einen MCP-Client gehört zu Ihrem persönlichen Konto und zählt wie eine Anmeldung in OpenOlat. Nutzen Sie ihn für Ihr eigenes Lernen und Arbeiten. Automatisierte Massenabfragen, dauerndes Abfragen im Hintergrund und die Weitergabe eines Tokens an andere Personen oder Systeme sind nicht erlaubt. Es gelten die Nutzungsbedingungen Ihrer Organisation. Standardmässig protokolliert OpenOlat die Aufrufe von Tools, die Daten ändern, und die abgewiesenen Anfragen Ihres Clients in einem Audit-Log, das die Systemadministrator:innen einsehen.
+Unter der Einleitung des Segments steht der Hinweis "Faire Nutzung". Der Zugriff über einen MCP-Client gehört zu Ihrem persönlichen Konto und zählt wie eine Anmeldung in OpenOlat. Nutzen Sie ihn für Ihr eigenes Lernen und Arbeiten. Automatisierte Massenabfragen, dauerndes Abfragen im Hintergrund und die Weitergabe eines Tokens an andere Personen oder Systeme sind nicht erlaubt. Es gelten die Nutzungsbedingungen Ihrer Organisation. Ändert Ihr Client Daten oder weist OpenOlat eine seiner Anfragen ab, steht das standardmässig in einem Audit-Log. Dieses Protokoll sehen die Systemadministrator:innen ein.
 
 
 ### Ihre Tools {: #tab_mcp_tools}
@@ -185,12 +194,12 @@ Der Abschnitt "Ihre Tools" zeigt, was Ihr KI-Client in OpenOlat lesen und änder
 
 * "Allgemein": für wen der Client handelt und welche Tools Sie erhalten.
 * "Kurse": Ihre Kurse aus "Meine Kurse" und die Angaben zu einem Kurs, mit Ihrem Fortschritt, soweit OpenOlat ihn Ihnen zeigt.
-* "Termine / Absenzen": Ihre Termine als Teilnehmer:in oder als Lehrperson und, als Lehrperson, die Termine mit noch zu erfassenden Absenzen.
+* "Termine / Absenzen": Ihre Termine als Teilnehmer:in oder als Lehrperson. Lehrpersonen fragen zusätzlich die Termine ab, deren Absenzen noch zu erfassen sind.
 * "Abonnements": die Neuigkeiten aus Ihren Abonnements, höchstens 30 Tage zurück. Diese Neuigkeiten fragt Ihr Client höchstens 10 Mal pro Minute ab.
 * "Projekte": Projekte, Notizen, Dateien, Termine, Meilensteine, Entscheide und die Timeline lesen und, mit den ändernden Tools, bearbeiten.
 * "To-dos": Ihre To-dos lesen, persönliche To-dos und To-dos in Projekten erstellen und bearbeiten.
 
-Welche Tools Sie erhalten, legen Systemadministrator:innen in Profilen fest und ergänzen dort auch ein Tool, das Ihnen fehlt. Die Profile liegen in der System-Administration unter `Administration > Core-Konfiguration > MCP-Server > Tab "Profile"`, siehe [Profile](../../manual_admin/administration/MCP_server.de.md#profiles).
+Fehlt Ihnen ein Tool, wenden Sie sich an Ihre Administration. Systemadministrator:innen ergänzen es in Ihrem Profil unter `Administration > Core-Konfiguration > MCP-Server > Segment "Profile"`, siehe [Profile](../../manual_admin/administration/MCP_server.de.md#profiles).
 
 
 ### Token erstellen {: #tab_mcp_create_token}
@@ -199,10 +208,11 @@ Welche Tools Sie erhalten, legen Systemadministrator:innen in Profilen fest und 
 2. Geben Sie unter "Bezeichnung" einen Namen ein, an dem Sie das Token später erkennen, zum Beispiel "Claude Code auf meinem Laptop".
 3. Klicken Sie auf "Erstellen". Damit akzeptieren Sie die faire Nutzung des MCP-Zugriffs.
 4. Der Dialog "Neues MCP-Token" zeigt das Token. Kopieren Sie es jetzt mit "Token kopieren". OpenOlat zeigt das Token nur dieses eine Mal.
-5. Ist Claude Code auf Ihrem Computer installiert, kopieren Sie unter "Befehl für Claude Code" mit "Befehl kopieren" den fertigen Befehl und führen ihn auf diesem Computer in einem Terminal aus. Damit ist Claude Code mit OpenOlat verbunden. Der Befehl enthält auch die Adresse des MCP-Servers, die ein anderer KI-Client zusammen mit dem Token braucht.
-6. Schliessen Sie den Dialog mit "Ich habe das Token kopiert".
+5. Kopieren Sie für Claude Code unter "Befehl für Claude Code" mit "Befehl kopieren" den fertigen Befehl. Führen Sie ihn auf Ihrem Computer im Terminal aus, dem Fenster für Textbefehle. Damit ist Claude Code mit OpenOlat verbunden.
+6. Tragen Sie in einem anderen KI-Client das Token und die Adresse des MCP-Servers ein. Die Adresse steht im Befehl für Claude Code.
+7. Schliessen Sie den Dialog mit "Ich habe das Token kopiert".
 
-![Der Dialog Neues MCP-Token zeigt das Token mit Token kopieren und den fertigen Befehl für Claude Code mit Befehl kopieren, Ich habe das Token kopiert schliesst ihn](assets/pers_menu_settings_tab_mcp_token_created_v1_de.png){ class="shadow lightbox" title="Dialog Neues MCP-Token im Tab MCP unter Persönliches Menü > Einstellungen · 2026.12.16" }
+![Der Dialog Neues MCP-Token zeigt das Token mit Token kopieren und den fertigen Befehl für Claude Code mit Befehl kopieren, Ich habe das Token kopiert schliesst ihn](assets/pers_menu_settings_tab_mcp_token_created_v1_de.png){ class="shadow lightbox" title="Dialog Neues MCP-Token im Segment MCP · 2026.12.16" }
 
 !!! tip "Tipp"
 
@@ -220,11 +230,11 @@ Der Abschnitt "Ihre Tokens" listet Ihre Tokens mit "Bezeichnung", "Token-ID", "E
 ---
 
 
-## Tab Instant-Messaging {: #tab_instant-messaging}
+## Instant-Messaging {: #tab_instant-messaging}
 
-Im Tab "Instant-Messaging" legen Sie die Einstellungen für die [Chat-Funktion](../../manual_admin/administration/Instant_Messaging.de.md) und Ihren Kommunikations-Status nach dem Login fest. Mit der Option "Kurznachrichten von allen Benutzer:innen empfangen" legen Sie fest, ob alle Benutzer:innen Ihnen Kurznachrichten senden dürfen. Unter "Nach dem Einloggen ist mein Status" wählen Sie zwischen "Verfügbar", "Bitte nicht stören" und "Nicht verfügbar".
+Im Segment "Instant-Messaging" stellen Sie die [Chat-Funktion](../../manual_admin/administration/Instant_Messaging.de.md) für sich ein. Mit der Option "Kurznachrichten von allen Benutzer:innen empfangen" erlauben Sie allen Benutzer:innen, Ihnen Kurznachrichten zu senden. Unter "Nach dem Einloggen ist mein Status" wählen Sie, mit welchem Status Sie nach dem Login im Chat erscheinen: "Verfügbar", "Bitte nicht stören" oder "Nicht verfügbar".
 
-![Option Kurznachrichten von allen Benutzer:innen empfangen und die drei Status Verfügbar, Bitte nicht stören und Nicht verfügbar, so sehen Sie beide Einstellungen an einem Ort](assets/pers_menu_settings_tab_instant-messaging_v2_de.png){ class="shadow lightbox" title="Tab Instant-Messaging der persönlichen Einstellungen · 2026.12.01" }
+![Option Kurznachrichten von allen Benutzer:innen empfangen und die drei Status Verfügbar, Bitte nicht stören und Nicht verfügbar, so sehen Sie beide Einstellungen an einem Ort](assets/pers_menu_settings_tab_instant-messaging_v2_de.png){ class="shadow lightbox" title="Segment Instant-Messaging der persönlichen Einstellungen · 2026.12.01" }
 
 
 [Zum Seitenanfang ^](#personal_configuration_settings)
@@ -232,24 +242,24 @@ Im Tab "Instant-Messaging" legen Sie die Einstellungen für die [Chat-Funktion](
 ---
 
 
-## Tab Nutzungsbedingungen {: #tab_terms_of_use}
+## Nutzungsbedingungen {: #tab_terms_of_use}
 
 Hier lesen Sie die Nutzungsbedingungen nach, denen Sie beim ersten Login zugestimmt haben. Ihren Inhalt legen die Systemadministrator:innen Ihrer OpenOlat-Instanz fest.
 
 Stimmen Sie den Nutzungsbedingungen nicht mehr zu, beantragen Sie hier mit "Konto löschen beantragen" die Löschung Ihres OpenOlat-Kontos. Der Antrag geht als E-Mail an eine von der System-Administration hinterlegte Adresse; die Löschung selbst führt die Benutzerverwaltung aus. Mehr dazu: [Datenschutz](../../manual_admin/usermanagement/Data_protection.de.md#request_account_deletion)
 
-![Text der Nutzungsbedingungen mit dem Datum Ihrer Zustimmung und darunter der Button Konto löschen beantragen, so sehen Sie, wann Sie zugestimmt haben und wo Sie die Löschung beantragen](assets/pers_menu_settings_tab_terms_of_use_v1_de.png){ class="shadow lightbox" title="Tab Nutzungsbedingungen der persönlichen Einstellungen · 2026.12.01" }
+![Text der Nutzungsbedingungen mit dem Datum Ihrer Zustimmung und darunter der Button Konto löschen beantragen, so sehen Sie, wann Sie zugestimmt haben und wo Sie die Löschung beantragen](assets/pers_menu_settings_tab_terms_of_use_v1_de.png){ class="shadow lightbox" title="Segment Nutzungsbedingungen der persönlichen Einstellungen · 2026.12.01" }
 
 [Zum Seitenanfang ^](#personal_configuration_settings)
 
 ---
 
 
-## Tab Personendaten {: #tab_user_data}
+## Personendaten {: #tab_user_data}
 
-Möchten Sie wissen, welche Daten OpenOlat über Sie gespeichert hat, fordern Sie hier eine Übersicht nach Artikel 15 DSGVO bei der Betreiberin an. Der Link "Support" öffnet dafür eine E-Mail an den Support.
+Möchten Sie wissen, welche Daten OpenOlat über Sie gespeichert hat, fordern Sie hier einen Export Ihrer Daten nach Artikel 15 DSGVO bei der Betreiberin an. Der Link "Support" öffnet dafür eine E-Mail an den Support.
 
-Sobald der Export bereitsteht, laden Sie die über Sie gespeicherten Benutzerdaten hier mit der Schaltfläche "Dateien herunterladen" herunter. Die Datei bleibt einen Monat zum Herunterladen bereit, danach ist ein neuer Export nötig.
+Sobald der Export bereitsteht, erscheint hier die Schaltfläche "Dateien herunterladen". Die automatische E-Mail dazu erhält die Person, die den Export ausgelöst hat. Der Export bleibt einen Monat zum Herunterladen bereit, danach ist ein neuer Export nötig.
 
 Wie der Export ausgelöst wird und wer das darf, beschreibt die Seite [Datenschutz](../../manual_admin/usermanagement/Data_protection.de.md#export_user_data) im Administrationshandbuch.
 
@@ -258,27 +268,27 @@ Wie der Export ausgelöst wird und wer das darf, beschreibt die Seite [Datenschu
 ---
 
 
-## Tab GUI-Einstellungen {: #tab_GUI}
+## GUI-Einstellungen {: #tab_GUI}
 
-Hier finden Sie Ihre gespeicherten Anpassungen, etwa ausgeblendete Tabellenspalten, und setzen sie gezielt zurück. OpenOlat speichert die Einstellungen des GUI (Graphical User Interface) in Variablen. Mit "Zurücksetzen" in der Zeile einer Variable setzen Sie diese eine Variable zurück, mit "Mehrere Einträge zurücksetzen" die ausgewählten. Der Tab richtet sich an Expert:innen.
+Hier setzen Sie einzelne gespeicherte Anpassungen der Oberfläche zurück, etwa ausgeblendete Tabellenspalten. Das Segment richtet sich an Expert:innen: Jede Zeile steht für eine Anpassung und nennt sie mit ihrem technischen Namen in den Spalten "Zugeordnete Klasse" und "Key". Mit "Zurücksetzen" setzen Sie die Anpassung dieser Zeile zurück, mit "Mehrere Einträge zurücksetzen" die ausgewählten.
 
-![Tabelle der gespeicherten GUI-Variablen mit den Spalten Zugeordnete Klasse und Key und je einem Button Zurücksetzen](assets/pers_menu_settings_tab_GUI_v1_de.png){ class="shadow lightbox" title="Tab GUI-Einstellungen der persönlichen Einstellungen" }
+![Tabelle der gespeicherten Anpassungen mit den Spalten Zugeordnete Klasse und Key und je einem Button Zurücksetzen](assets/pers_menu_settings_tab_GUI_v1_de.png){ class="shadow lightbox" title="Segment GUI-Einstellungen der persönlichen Einstellungen" }
 
 [Zum Seitenanfang ^](#personal_configuration_settings)
 
 ---
 
 
-## Tab KI-Einstellungen [:octicons-tag-16:{ title="ab Release 21.1 (OO-9784)" }](https://track.frentix.com/issue/OO-9784){:target="_blank"} {: #tab_ai_settings}
+## KI-Einstellungen [:octicons-tag-16:{ title="ab Release 21.1 (OO-9784)" }](https://track.frentix.com/issue/OO-9784){:target="_blank"} {: #tab_ai_settings}
 
-Einige KI-Funktionen von OpenOlat arbeiten automatisch, ohne dass Sie sie aufrufen. Im Tab "KI-Einstellungen" entscheiden Sie für jede dieser Funktionen, ob OpenOlat sie für Ihre Antworten und Bilder nutzen darf. Sie finden den Tab unter:<br>
-`Persönliches Menü > Einstellungen > Tab "KI-Einstellungen"`
+Einige KI-Funktionen von OpenOlat arbeiten automatisch, ohne dass Sie sie aufrufen. Im Segment "KI-Einstellungen" entscheiden Sie für jede dieser Funktionen, ob OpenOlat sie für Ihre Antworten und Bilder nutzen darf. Sie finden das Segment unter:<br>
+`Persönliches Menü > Einstellungen > Segment "KI-Einstellungen"`
 
-Der Tab erscheint nur, wenn Systemadministrator:innen in der System-Administration mindestens eine der beiden KI-Funktionen "Essay-Bewertung" oder "Bildbeschreibungs-Generator" eingerichtet und aktiviert haben: `Administration > Externe Werkzeuge > KI-Modul > Tab "KI-Funktionen"`. Er zeigt nur die Zeilen der aktivierten Funktionen. Gäste sehen den Tab nicht, für sie gilt immer die Vorgabe der System-Administration.
+Das Segment erscheint, sobald mindestens eine der beiden KI-Funktionen "Essay-Bewertung" und "Bildbeschreibungs-Generator" aktiviert ist, und zeigt die Zeilen der aktivierten Funktionen. Systemadministrator:innen aktivieren sie unter `Administration > Externe Werkzeuge > KI-Modul > Segment "KI-Funktionen"`. Für Gäste gilt immer die Vorgabe der System-Administration, sie sehen das Segment nicht.
 
-![Tab KI-Einstellungen mit den markierten Zeilen KI-Feedback zu Freitextantworten und KI-Bildbeschreibungen, je mit den Werten Vorgabe (ein), Ein und Aus, so sehen Sie, welche Wahl für Sie gilt](assets/pers_menu_settings_tab_ai_settings_v1_de.png){ class="shadow lightbox" title="Tab KI-Einstellungen der persönlichen Einstellungen · 2026.10.20" }
+![Segment KI-Einstellungen mit den markierten Zeilen KI-Feedback zu Freitextantworten und KI-Bildbeschreibungen, je mit den Werten Vorgabe (ein), Ein und Aus, so sehen Sie, welche Wahl für Sie gilt](assets/pers_menu_settings_tab_ai_settings_v1_de.png){ class="shadow lightbox" title="Segment KI-Einstellungen der persönlichen Einstellungen · 2026.10.20" }
 
-Je Funktion steht eine Zeile im Tab:
+Je Funktion steht eine Zeile im Segment:
 
 * **"KI-Feedback zu Freitextantworten"** (KI-Funktion "Essay-Bewertung"): Ihre Antwort auf eine Freitextfrage (Essay-Frage) in einem Quiz geht an die KI, und Sie erhalten ein formatives Feedback, also eine Rückmeldung für Ihr Lernen. Es vergibt keine Punkte und ist keine Note. Mehr dazu: [KI-Feedback zu Freitextantworten](../basic_concepts/Content_Editor/Editor_Quiz.de.md#ai_feedback)
 * **"KI-Bildbeschreibungen"** (KI-Funktion "Bildbeschreibungs-Generator"): Für ein Bild, das Sie hochladen, erzeugt OpenOlat mit der KI Titel, Beschreibung, Alternativtext und Tags. Mehr dazu: [Metadaten mit KI generieren](../basic_concepts/Media_Center_Items.de.md#metadata_ai)
@@ -293,7 +303,12 @@ Steht das KI-Feedback auf "Aus", beantworten Sie Freitextfragen wie gewohnt, es 
 
 Solange beim KI-Feedback "Vorgabe (ein)" oder "Vorgabe (aus)" gewählt ist, fragt OpenOlat Sie zu Beginn eines Quiz mit KI-Feedback, ob die KI Ihre Antworten korrigieren darf. Bei "Ein" oder "Aus" fragt OpenOlat nicht. Mehr dazu: [Einwilligung zur KI-Korrektur](../basic_concepts/Content_Editor/Editor_Quiz.de.md#ai_consent)
 
-Haben Sie in diesem Dialog "Immer erlauben" gewählt, steht die Zeile hier auf "Ein". Mit "Einmal erlauben" oder "Jetzt nicht" bleibt die Zeile auf "Vorgabe", und OpenOlat fragt bei jedem neuen Versuch wieder. Möchten Sie wieder gefragt werden, wählen Sie "Vorgabe" und klicken auf "Speichern". Danach gilt wieder die Vorgabe der System-Administration. Die Option "Personalisierung von Bildschirmkomponenten" unter ["Einstellungen Zurücksetzen"](#reset) im Tab "System" stellt Ihre KI-Einstellungen wieder auf "Vorgabe".
+Ihre Antwort auf diese Frage wirkt auf die Zeile "KI-Feedback zu Freitextantworten":
+
+* "Immer erlauben" stellt die Zeile auf "Ein".
+* Mit "Einmal erlauben" oder "Jetzt nicht" bleibt die Zeile auf "Vorgabe", und OpenOlat fragt bei jedem neuen Versuch wieder.
+
+Möchten Sie nach "Immer erlauben" wieder gefragt werden, wählen Sie "Vorgabe" und klicken auf "Speichern". Die Option "Personalisierung von Bildschirmkomponenten" unter ["Einstellungen Zurücksetzen"](#reset) im Segment "System" stellt Ihre KI-Einstellungen wieder auf "Vorgabe".
 
 Welche Vorgabe für alle gilt, legen Systemadministrator:innen im KI-Modul mit dem Schalter "Vorgabe für Personen" fest: [Vorgabe für Personen](../../manual_admin/administration/External_Tools_AI.de.md#ai_user_default)
 

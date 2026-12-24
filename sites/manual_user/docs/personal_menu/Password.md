@@ -36,7 +36,7 @@ The table lists your API keys with "Client ID", "Created" and "Client Secret", w
 
 Above the table is the note "Fair use" [:octicons-tag-16:{ title="from Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912): Access through the REST API belongs to your personal account and counts like a login to OpenOlat. Automated mass queries, continuous polling in the background and passing an API key to other persons or systems are not permitted. OpenOlat limits the number of requests per minute, and the terms of use of your organisation apply.
 
-For an AI client such as Claude Code, you create an MCP token instead of an API key in the [Settings in the tab "MCP"](Settings.md#tab_mcp).
+For an AI client such as Claude Code, you create an MCP token instead of an API key in the [Settings in the segment "MCP"](Settings.md#tab_mcp).
 
 
 ## Further information {: #further_information}

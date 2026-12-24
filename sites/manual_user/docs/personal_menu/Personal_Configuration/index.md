@@ -16,7 +16,7 @@ If you are looking for a setting for your person or your account, the overview t
 
 | Menu item | Purpose |
 |---|---|
-| [Profile](../Profile/index.md) | Change your personal details and set up your visiting card. If system administrators have enabled the COVID certificate, you also find the tab ["COVID certificate"](../COVID_certificate.md) in the profile. |
+| [Profile](../Profile/index.md) | Change your personal details and set up your visiting card. If system administrators have enabled the COVID certificate, you also find the segment ["COVID certificate"](../COVID_certificate.md) in the profile. |
 | [Settings](../Settings.md) | Adapt OpenOlat to your needs, for example choose the language of the user interface or display tools in the main navigation. |
 | [Password](../Password.md) | Change your OpenOlat password. |
 

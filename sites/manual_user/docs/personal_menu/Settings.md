@@ -17,13 +17,15 @@ Specialty / Note | Appears only if the administration makes the tool available
 The settings allow you to adapt OpenOlat according to your needs. You find the settings in the personal menu under:<br>
 `Personal menu > Settings`
 
+The settings are divided into up to eight segments. These are the buttons that appear side by side at the top of the page. The active segment is highlighted, and a click on another one switches the view below. You always see the segments "System", "User data" and "GUI preferences". "WebDAV", "MCP", "Instant Messaging", "Terms of use" and "AI settings" appear if your organisation has switched on the function.
 
-## Tab System {: #tab_system}
 
-You find the tab "System" in the personal menu under:<br>
-`Personal menu > Settings > Tab "System"`
+## System {: #tab_system}
 
-![The four sections of the tab System highlighted, from the general system settings to the reset of the configurations, so you find each section of this page in the tab](assets/pers_menu_settings_tab_system_v3_en.png){ class="shadow lightbox" title="System tab of the personal settings · 2026.12.07" }
+You find the segment "System" in the personal menu under:<br>
+`Personal menu > Settings > Segment "System"`
+
+![The four sections of the segment System highlighted, from the general system settings to the reset of the configurations, so you find each section described here on the screen](assets/pers_menu_settings_tab_system_v3_en.png){ class="shadow lightbox" title="Segment System of the personal settings · 2026.12.07" }
 
 
 ### General system settings {: #general}
@@ -74,7 +76,7 @@ Under "Document editor" you select which editor OpenOlat uses to open your docum
 
 So that you can continue working right where your work lies after login, you define here which page OpenOlat opens after login: the location last visited or a landing page.
 
-![Resume last session is set to No, the field Landing page contains the link to a custom filter tab of the course list in Coaching](assets/pers_menu_settings_tab_system_special_landing_page_v1_en.png){ class="shadow lightbox" title="Section Specific system settings in the System tab · 2026.10.20" }
+![Resume last session is set to No, the field Landing page contains the link to a custom filter tab of the course list in Coaching](assets/pers_menu_settings_tab_system_special_landing_page_v1_en.png){ class="shadow lightbox" title="Section Specific system settings in the segment System · 2026.10.20" }
 
 ### Resume last session {: #resume_session}
 
@@ -118,7 +120,7 @@ So that you reach frequently used tools with one click, you select here which us
 Tools that are displayed as an icon in the main navigation are no longer listed in the personal menu.
 
 **Example: "Calendar", "Booking orders", "Help" and "Print" have been moved from the personal menu to the main navigation**
-![Calendar, Booking orders, Help and Print are checked and appear as icons at the top right of the main navigation, so you see which check box creates which icon](assets/pers_menu_settings_tab_system_pers_tools_v2_en.png){ class="shadow lightbox" title="Section User tools in the System tab · 2026.12.07" }
+![Calendar, Booking orders, Help and Print are checked and appear as icons at the top right of the main navigation, so you see which check box creates which icon](assets/pers_menu_settings_tab_system_pers_tools_v2_en.png){ class="shadow lightbox" title="Section User tools in the segment System · 2026.12.07" }
 
 !!! tip "Tip"
 
@@ -128,7 +130,7 @@ Tools that are displayed as an icon in the main navigation are no longer listed 
 ### Reset configurations {: #reset}
 
 If you want to undo your personal adjustments, reset them to the default setting in the section "Reset configurations". You find the section in the personal menu under:<br>
-`Personal menu > Settings > Tab "System"`
+`Personal menu > Settings > Segment "System"`
 
 You select what is reset:
 
@@ -138,45 +140,52 @@ You select what is reset:
 
 After a click on "Reset", OpenOlat logs you out automatically so that the default setting takes effect.
 
-The option "Personalized interface components" resets all saved adjustments that the [tab "GUI preferences"](#tab_GUI) lists, for example hidden table columns. This also includes your personal [landing page](#landing_page), your choice for ["Resume last session"](#resume_session), your selection of [user tools](#personal_tools) and your [AI settings](#tab_ai_settings). If you only want to reset individual adjustments, use the buttons "Reset" or "Bulk reset" in the tab "GUI preferences" [:octicons-tag-16:{ title="from Release 21.1.3 (OO-9948)" }](https://track.frentix.com/issue/OO-9948){:target="_blank"}.
+The option "Personalized interface components" resets all saved adjustments that the [segment "GUI preferences"](#tab_GUI) lists, for example hidden table columns. This also includes:
 
-The option "Session resume" only deletes the location you visited last. Your choice for ["Resume last session"](#resume_session) in the section "Specific system settings" remains unchanged.
+* your personal [landing page](#landing_page)
+* your choice for ["Resume last session"](#resume_session)
+* your selection of [user tools](#personal_tools)
+* your [AI settings](#tab_ai_settings)
+
+If you only want to reset individual adjustments, use the buttons "Reset" or "Bulk reset" in the segment "GUI preferences" [:octicons-tag-16:{ title="from Release 21.1.3 (OO-9948)" }](https://track.frentix.com/issue/OO-9948){:target="_blank"}.
+
+The option "Session resume" deletes the saved location you visited last. Whether OpenOlat opens this location at login, you define under ["Resume last session"](#resume_session) in the section "Specific system settings".
 
 [To the top of the page ^](#personal_configuration_settings)
 
 ---
 
 
-## Tab WebDAV {: #tab_webdav}
+## WebDAV {: #tab_webdav}
 
-In the tab "WebDAV" you find the [WebDAV link to your OpenOlat instance](../basic_concepts/Using_WebDAV.md), which you can use to manage files. Via WebDAV you access your personal folder as an OpenOlat user. OpenOlat authors can organize their entire course files via WebDAV.
+With WebDAV you connect OpenOlat as a network drive on your computer and manage the files of your personal folder there. As an author you also reach the files of your courses this way. The address for this is in the segment "WebDAV". How to set up the network drive is described on the page [Using WebDAV](../basic_concepts/Using_WebDAV.md).
 
 Under "Access data" you see your WebDAV username. If you have an OpenOlat password, you also use it for WebDAV. If you have no OpenOlat password, you define a separate WebDAV password with "Set password".
 
-![WebDAV address of the instance and below it the access data: with an OpenOlat password you access WebDAV with your WebDAV username and your OpenOlat password](assets/pers_menu_settings_tab_webdav_v1_en.png){ class="shadow lightbox" title="WebDAV tab of the personal settings · 2026.10.20" }
+![WebDAV address of the instance and below it the access data: with an OpenOlat password you access WebDAV with your WebDAV username and your OpenOlat password](assets/pers_menu_settings_tab_webdav_v1_en.png){ class="shadow lightbox" title="Segment WebDAV of the personal settings · 2026.10.20" }
 
 [To the top of the page ^](#personal_configuration_settings)
 
 ---
 
 
-## Tab MCP [:octicons-tag-16:{ title="from Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912) {: #tab_mcp}
+## MCP [:octicons-tag-16:{ title="from Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912) {: #tab_mcp}
 
-If you work with an AI client such as Claude Code, ask it directly about your courses, your events of the week or your open to-dos. For this, the client connects to OpenOlat with a personal MCP token and works in your name. It sees and does only what you may see and do in OpenOlat. Keep the token secret like a password.
+If you work with an AI client such as Claude Code, ask it directly about your courses, your events of the week or your open to-dos. For this, the client logs in with a personal MCP token, a key to your account, and works in your name. It sees and does only what you may see and do in OpenOlat. Keep the token secret like a password.
 
-You find the tab "MCP" in the personal menu under:<br>
-`Personal menu > Settings > Tab "MCP"`
+You find the segment "MCP" in the personal menu under:<br>
+`Personal menu > Settings > Segment "MCP"`
 
-You see the tab with a registered account as soon as the administration has switched on the [MCP server](../../manual_admin/administration/MCP_server.md). Your access is governed by a profile: it defines which functions your AI client calls in OpenOlat. These functions are called tools. If an active profile applies to your account, the tab shows the note "Fair use" and the sections "Your tools" and "Your tokens".
+You see the segment with a registered account as soon as the administration has switched on the [MCP server](../../manual_admin/administration/MCP_server.md). Your access is governed by a profile that the administration creates for the MCP server. It defines which functions your AI client calls in OpenOlat. These functions are called tools. If an active profile applies to your account, the segment shows the note "Fair use" and the sections "Your tools" and "Your tokens".
 
-![The tab MCP shows the note Fair use, under Your tools what your AI client may read and modify, and under Your tokens each token with its expiry date](assets/pers_menu_settings_tab_mcp_v1_en.png){ class="shadow lightbox" title="Tab MCP under Personal menu > Settings · 2026.12.16" }
+![The segment MCP shows the note Fair use, under Your tools what your AI client may read and modify, and under Your tokens each token with its expiry date](assets/pers_menu_settings_tab_mcp_v1_en.png){ class="shadow lightbox" title="Segment MCP of the personal settings · 2026.12.16" }
 
-If the tab only shows "Your account has no MCP access. Ask your administrator.", no active profile applies to your account. The administration of your organisation assigns a profile to you or activates it.
+If the segment only shows "Your account has no MCP access. Ask your administrator.", no active profile applies to your account. The administration of your organisation assigns a profile to you or activates it.
 
 
 ### Fair use {: #tab_mcp_fair_use}
 
-Below the introduction of the tab is the note "Fair use". Access through an MCP client belongs to your personal account and counts like a login to OpenOlat. Use it for your own learning and work. Automated mass queries, continuous polling in the background and passing a token to other persons or systems are not permitted. The terms of use of your organisation apply. By default, OpenOlat records the calls of tools that change data and the rejected requests of your client in an audit log that the system administrators can view.
+Below the introduction of the segment is the note "Fair use". Access through an MCP client belongs to your personal account and counts like a login to OpenOlat. Use it for your own learning and work. Automated mass queries, continuous polling in the background and passing a token to other persons or systems are not permitted. The terms of use of your organisation apply. If your client changes data or OpenOlat rejects one of its requests, this is recorded in an audit log by default. The system administrators can view this log.
 
 
 ### Your tools {: #tab_mcp_tools}
@@ -185,12 +194,12 @@ The section "Your tools" shows what your AI client may read and modify in OpenOl
 
 * "General": for whom the client acts and which tools you get.
 * "Courses": your courses from "My courses" and the details of a course, with your progress as far as OpenOlat shows it to you.
-* "Events / Absences": your events as a participant or as a teacher and, as a teacher, the events with absences still to be recorded.
+* "Events / Absences": your events as a participant or as a teacher. Teachers also query the events whose absences are still to be recorded.
 * "Subscriptions": the news from your subscriptions, at most 30 days back. Your client queries this news at most 10 times per minute.
 * "Projects": read projects, notes, files, appointments, milestones, decisions and the timeline and, with the modifying tools, edit them.
 * "To-dos": read your to-dos, create and edit personal to-dos and to-dos in projects.
 
-System administrators define in profiles which tools you get, and they also add a tool there that you are missing. The profiles are located in the system administration under `Administration > Core configuration > MCP server > Tab "Profiles"`, see [Profiles](../../manual_admin/administration/MCP_server.md#profiles).
+If you are missing a tool, contact your administration. System administrators add it to your profile under `Administration > Core configuration > MCP server > Segment "Profiles"`, see [Profiles](../../manual_admin/administration/MCP_server.md#profiles).
 
 
 ### Create token {: #tab_mcp_create_token}
@@ -199,10 +208,11 @@ System administrators define in profiles which tools you get, and they also add 
 2. Under "Label", enter a name by which you recognise the token later, for example "Claude Code on my laptop".
 3. Click "Create". By doing so, you accept the fair use of the MCP access.
 4. The dialog "New MCP token" shows the token. Copy it now with "Copy token". OpenOlat shows the token only this once.
-5. If Claude Code is installed on your computer, copy the ready-made command under "Command for Claude Code" with "Copy command" and run it in a terminal on this computer. Claude Code is then connected to OpenOlat. The command also contains the address of the MCP server, which another AI client needs together with the token.
-6. Close the dialog with "I have copied the token".
+5. For Claude Code, copy the ready-made command under "Command for Claude Code" with "Copy command". Run it on your computer in the terminal, the window for text commands. Claude Code is then connected to OpenOlat.
+6. In another AI client, enter the token and the address of the MCP server. The address is in the command for Claude Code.
+7. Close the dialog with "I have copied the token".
 
-![The dialog New MCP token shows the token with Copy token and the ready-made command for Claude Code with Copy command, I have copied the token closes it](assets/pers_menu_settings_tab_mcp_token_created_v1_de.png){ class="shadow lightbox" title="Dialog New MCP token in the tab MCP under Personal menu > Settings · 2026.12.16" }
+![The dialog New MCP token shows the token with Copy token and the ready-made command for Claude Code with Copy command, I have copied the token closes it](assets/pers_menu_settings_tab_mcp_token_created_v1_de.png){ class="shadow lightbox" title="Dialog New MCP token in the segment MCP · 2026.12.16" }
 
 !!! tip "Tip"
 
@@ -220,11 +230,11 @@ The section "Your tokens" lists your tokens with "Label", "Token ID", "Created" 
 ---
 
 
-## Tab Instant Messaging {: #tab_instant-messaging}
+## Instant Messaging {: #tab_instant-messaging}
 
-In the tab "Instant Messaging" you define the settings for the [chat function](../../manual_admin/administration/Instant_Messaging.md) and your communication status after login. With the option "Receive messages from all users" you specify whether all users may send you messages. Under "Default status after login" you choose between "Available", "Please do not disturb" and "Not available".
+In the segment "Instant Messaging" you set up the [chat function](../../manual_admin/administration/Instant_Messaging.md) for yourself. With the option "Receive messages from all users" you allow all users to send you messages. Under "Default status after login" you choose the status with which you appear in the chat after login: "Available", "Please do not disturb" or "Not available".
 
-![Option Receive messages from all users and the three statuses Available, Please do not disturb and Not available, the same statuses as in the status menu of the main navigation](assets/pers_menu_settings_tab_instant-messaging_v1_en.png){ class="shadow lightbox" title="Instant Messaging tab of the personal settings · 2026.10.20" }
+![Option Receive messages from all users and the three statuses Available, Please do not disturb and Not available, the same statuses as in the status menu of the main navigation](assets/pers_menu_settings_tab_instant-messaging_v1_en.png){ class="shadow lightbox" title="Segment Instant Messaging of the personal settings · 2026.10.20" }
 
 
 [To the top of the page ^](#personal_configuration_settings)
@@ -232,24 +242,24 @@ In the tab "Instant Messaging" you define the settings for the [chat function](.
 ---
 
 
-## Tab Terms of use {: #tab_terms_of_use}
+## Terms of use {: #tab_terms_of_use}
 
 Here you read the terms of use you agreed to the first time you logged in. The system administrators of your OpenOlat instance define their content.
 
 If you no longer agree to the terms of use, you request the deletion of your OpenOlat account here with "Ask to delete your account". The request is sent as an email to an address configured by the system administration; the deletion itself is carried out by the user management. More about this: [Data protection](../../manual_admin/usermanagement/Data_protection.md#request_account_deletion)
 
-![Text of the terms of use with the date of consent, button Ask to delete your account and three confirmed check boxes](assets/pers_menu_settings_tab_terms_of_use_v1_en.png){ class="shadow lightbox" title="Terms of use tab of the personal settings · 2026.10.20" }
+![Text of the terms of use with the date of consent, button Ask to delete your account and three confirmed check boxes](assets/pers_menu_settings_tab_terms_of_use_v1_en.png){ class="shadow lightbox" title="Segment Terms of use of the personal settings · 2026.10.20" }
 
 [To the top of the page ^](#personal_configuration_settings)
 
 ---
 
 
-## Tab User data {: #tab_user_data}
+## User data {: #tab_user_data}
 
-If you want to know which data OpenOlat has stored about you, request an overview in accordance with Article 15 of the GDPR from the operator here. The link "Support" opens an e-mail to the support for this.
+If you want to know which data OpenOlat has stored about you, request an export of your data in accordance with Article 15 of the GDPR from the operator here. The link "Support" opens an e-mail to the support for this.
 
-As soon as the export is ready, you download the user data stored about you here with the button "Download the data". The file stays available for one month, after that a new export is required.
+As soon as the export is ready, the button "Download the data" appears here. The automatic e-mail about it goes to the person who triggered the export. The export stays available for one month, after that a new export is required.
 
 How the export is triggered and who is allowed to do so is described on the page [Data protection](../../manual_admin/usermanagement/Data_protection.md#export_user_data) in the administration manual.
 
@@ -258,27 +268,27 @@ How the export is triggered and who is allowed to do so is described on the page
 ---
 
 
-## Tab GUI preferences {: #tab_GUI}
+## GUI preferences {: #tab_GUI}
 
-Here you find your saved adjustments, such as hidden table columns, and reset them selectively. OpenOlat stores the settings of the GUI (Graphical User Interface) in variables. With "Reset" in the row of a variable you reset this one variable, with "Bulk reset" the selected ones. The tab is intended for experts.
+Here you reset individual saved adjustments of the user interface, such as hidden table columns. The segment is intended for experts: each row stands for one adjustment and gives its technical name in the columns "Attributed class" and "Key". With "Reset" you reset the adjustment of this row, with "Bulk reset" the selected ones.
 
-![Table of the stored GUI variables with the columns Attributed class and Key and one button Reset per row, so you reset a single variable](assets/pers_menu_settings_tab_gui_v1_en.png){ class="shadow lightbox" title="GUI preferences tab of the personal settings · 2026.10.20" }
+![Table of the saved adjustments with the columns Attributed class and Key and one button Reset per row, so you reset a single adjustment](assets/pers_menu_settings_tab_gui_v1_en.png){ class="shadow lightbox" title="Segment GUI preferences of the personal settings · 2026.10.20" }
 
 [To the top of the page ^](#personal_configuration_settings)
 
 ---
 
 
-## Tab AI settings [:octicons-tag-16:{ title="from Release 21.1 (OO-9784)" }](https://track.frentix.com/issue/OO-9784){:target="_blank"} {: #tab_ai_settings}
+## AI settings [:octicons-tag-16:{ title="from Release 21.1 (OO-9784)" }](https://track.frentix.com/issue/OO-9784){:target="_blank"} {: #tab_ai_settings}
 
-Some AI features of OpenOlat work automatically, without you calling them. In the tab "AI settings" you decide for each of these features whether OpenOlat may use it for your answers and images. You find the tab under:<br>
-`Personal menu > Settings > Tab "AI settings"`
+Some AI features of OpenOlat work automatically, without you calling them. In the segment "AI settings" you decide for each of these features whether OpenOlat may use it for your answers and images. You find the segment under:<br>
+`Personal menu > Settings > Segment "AI settings"`
 
-The tab only appears if system administrators have set up and activated at least one of the two AI features "Essay Grading" or "Image Description Generator" in the system administration: `Administration > External tools > AI module > Tab "AI features"`. It only shows the rows of the activated features. Guests do not see the tab, for them the default of the system administration always applies.
+The segment appears as soon as at least one of the two AI features "Essay Grading" and "Image Description Generator" is activated, and shows the rows of the activated features. System administrators activate them under `Administration > External tools > AI module > Segment "AI features"`. For guests, the default of the system administration always applies; they do not see the segment.
 
-![AI settings tab with the highlighted rows AI feedback on free-text answers and AI image descriptions, each with the values Default (on), On and Off, so you see which choice applies to you](assets/pers_menu_settings_tab_ai_settings_v1_en.png){ class="shadow lightbox" title="AI settings tab of the personal settings · 2026.10.20" }
+![Segment AI settings with the highlighted rows AI feedback on free-text answers and AI image descriptions, each with the values Default (on), On and Off, so you see which choice applies to you](assets/pers_menu_settings_tab_ai_settings_v1_en.png){ class="shadow lightbox" title="Segment AI settings of the personal settings · 2026.10.20" }
 
-The tab shows one row per feature:
+The segment shows one row per feature:
 
 * **"AI feedback on free-text answers"** (AI feature "Essay Grading"): Your answer to an essay question in a quiz is sent to the AI, and you receive formative feedback, that is feedback for your learning. It does not award points and is not a grade. More about this: [AI feedback on free-text answers](../basic_concepts/Content_Editor/Editor_Quiz.md#ai_feedback)
 * **"AI image descriptions"** (AI feature "Image Description Generator"): For an image that you upload, OpenOlat generates title, description, alternative text and tags with the AI. More about this: [Generate metadata with AI](../basic_concepts/Media_Center_Items.md#metadata_ai)
@@ -293,7 +303,12 @@ If the AI feedback is set to "Off", you answer free-text questions as usual, onl
 
 As long as "Default (on)" or "Default (off)" is selected for the AI feedback, OpenOlat asks you at the start of a quiz with AI feedback whether the AI may correct your answers. With "On" or "Off", OpenOlat does not ask. More about this: [Consent to the AI correction](../basic_concepts/Content_Editor/Editor_Quiz.md#ai_consent)
 
-If you selected "Always allow" in this dialog, the row here is set to "On". With "Allow once" or "Not now", the row stays at "Default", and OpenOlat asks again in every new attempt. If you want to be asked again, select "Default" and click "Save". After that the default of the system administration applies again. The option "Personalized interface components" under ["Reset configurations"](#reset) in the tab "System" sets your AI settings back to "Default".
+Your answer to this question affects the row "AI feedback on free-text answers":
+
+* "Always allow" sets the row to "On".
+* With "Allow once" or "Not now", the row stays at "Default", and OpenOlat asks again in every new attempt.
+
+If you want to be asked again after "Always allow", select "Default" and click "Save". The option "Personalized interface components" under ["Reset configurations"](#reset) in the segment "System" sets your AI settings back to "Default".
 
 System administrators set the default for everyone in the AI module with the switch "Default for users": [Default for users](../../manual_admin/administration/External_Tools_AI.md#ai_user_default)
 
