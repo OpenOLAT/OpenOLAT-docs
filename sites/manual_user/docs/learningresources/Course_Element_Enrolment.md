@@ -12,24 +12,32 @@ Assessable | no
 Specialty / Note |
 
 
-With the course element "Enrollment" the participants enrol themselves in one or more groups of the course, for example in an exercise group. You then do not have to distribute the persons to the groups by hand.
+With the course element "Enrollment" the participants enrol themselves in one or more groups of the course, for example in an exercise group. This saves you distributing the persons to the groups by hand.
+
+![For each group, participants see the description, the places taken and the status and enrol directly in the row with "Enroll"](assets/course_element_enrolment_view_v1_en.png){ class="shadow lightbox" title="Course element Enrollment as seen by participants · 2026.12.24" }
 
 In the tab "Configuration", under "Learning groups", you define between which groups the participants choose:<br>
 `Course > Administration > Course editor > Course element "Enrollment" > Tab "Configuration"`
 
-With "Select" you add existing groups, with "Create" you create new groups directly in the tab. With "Allow custom order" you determine the order in which the participants see the groups; you then set the order with the arrows in the table of the groups. You edit existing and newly created groups in the [member management](../learningresources/Members_management.md).
+With "Select" you add existing groups, with "Create" you create new groups directly in the tab. At least one group or one [learning area](Learning_Areas.md) is required. With "Remove" you take a group out of the selection; it remains in the course. You edit existing and newly created groups in the [member management](../learningresources/Members_management.md).
+
+If you switch on "Allow custom order", arrows appear in the table of the groups. With them you determine the order in which the participants see the groups.
 
 With "Allow multiple enrollments" you define whether participants may enrol in several groups. Under "Number of groups" you then enter how many.
 
-With "Delisting permitted" you define whether enrolled participants can delist from a group again. How many places a group has, whether it keeps a waiting list and whether persons move up from the waiting list automatically, you define in the group itself: `Group > Administration > Description`, settings "Maximum number of participants", "Waiting list" and "Moving up automatically".
+With "Delisting permitted" you define whether enrolled participants can delist from a group again. Save the settings with "Save". Participants see them as soon as you [publish](Using_additional_Course_Editor_Tools.md#publish) the course.
+
+![Two groups with a maximum of 12 places each are available; participants enrol in one of them and delist again themselves](assets/course_element_enrolment_config_v1_en.png){ class="shadow lightbox" title="Course editor, Enrollment, tab Configuration · 2026.12.24" }
+
+How many places a group has, whether it keeps a waiting list and whether persons move up from the waiting list automatically, you define in the group itself: `Group > Administration > Description`, settings "Maximum number of participants", "Waiting list" and "Moving up automatically".
 
 !!! tip "Tip"
 
-    In the list of the enrolment, the participants open the visiting card of each group by clicking on its name, a page with the description of the group. A meaningful description helps them choose. With the options "All users can see coaches" and "All users can see participants" the visiting card also shows the entry "Members" with these persons, also for everyone who is not yet a member of the group. You find the options in the group in the tab "Members": `Group > Administration > Members`, see [Group Administration](../groups/Group_Administration/index.md#display_members).
+    In the list of the enrolment, the participants open the visiting card of each group by clicking on its name, a page with the description of the group. A meaningful description helps them choose. If you wish, the visiting card also shows who is already in the group. To do so, switch on the options "All users can see coaches" and "All users can see participants". You find them in the group in the tab "Members": `Group > Administration > Members`, see [Group Administration](../groups/Group_Administration/index.md#display_members).
 
 !!! tip "Tip"
 
-    If you have created learning areas under `Course > Administration > Learning areas` and assigned groups to them, you can also select these learning areas in the tab "Configuration" under "Learning areas". A learning area groups several groups of the course; the participants then choose between all groups of the selected learning areas.
+    With learning areas you offer several groups at once: a learning area combines groups of the course, and the participants choose between all groups of the selected learning areas. You create learning areas under `Course > Administration > Learning areas` and assign groups to them there. The field "Learning areas", in which you select them, then appears in the tab "Configuration".
 
 ## Participant view
 
@@ -45,7 +53,9 @@ If delisting is permitted in the course element, you delist at the same place wi
 
 **Mentioned on this page**<br>
 [Administration and organisation >](Course_Elements/Administration_and_Organisation/index.md)<br>
+[Learning areas >](Learning_Areas.md)<br>
 [Members management >](../learningresources/Members_management.md)<br>
+[Course editor tools >](Using_additional_Course_Editor_Tools.md)<br>
 [Group Administration >](../groups/Group_Administration/index.md)
 
 **Further reading**<br>

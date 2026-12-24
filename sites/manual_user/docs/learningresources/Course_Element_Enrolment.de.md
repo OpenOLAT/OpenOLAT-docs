@@ -12,24 +12,32 @@ Bewertbar | nein
 Spezialität / Hinweis |
 
 
-Mit dem Kursbaustein "Einschreibung" tragen sich die Teilnehmenden selbst in eine oder mehrere Gruppen des Kurses ein, zum Beispiel in eine Übungsgruppe. Sie müssen die Personen dann nicht von Hand auf die Gruppen verteilen.
+Mit dem Kursbaustein "Einschreibung" tragen sich die Teilnehmenden selbst in eine oder mehrere Gruppen des Kurses ein, zum Beispiel in eine Übungsgruppe. Das erspart Ihnen, die Personen von Hand auf die Gruppen zu verteilen.
+
+![Teilnehmende sehen je Gruppe Beschreibung, belegte Plätze und Status und schreiben sich mit "Einschreiben" direkt in der Zeile ein](assets/course_element_enrolment_view_v1_de.png){ class="shadow lightbox" title="Kursbaustein Einschreibung aus Sicht der Teilnehmenden · 2026.12.24" }
 
 Im Tab "Konfiguration" legen Sie unter "Lerngruppen" fest, zwischen welchen Gruppen die Teilnehmenden wählen:<br>
 `Kurs > Administration > Kurseditor > Kursbaustein "Einschreibung" > Tab "Konfiguration"`
 
-Mit "Auswählen" nehmen Sie bestehende Gruppen auf, mit "Erstellen" legen Sie direkt im Tab neue Gruppen an. Mit "Eigene Sortierung" bestimmen Sie die Reihenfolge, in der die Teilnehmenden die Gruppen sehen; die Reihenfolge legen Sie dann mit den Pfeilen in der Tabelle der Gruppen fest. Bestehende und neu erstellte Gruppen bearbeiten Sie in der [Mitgliederverwaltung](../learningresources/Members_management.de.md).
+Mit "Auswählen" nehmen Sie bestehende Gruppen auf, mit "Erstellen" legen Sie direkt im Tab neue Gruppen an. Nötig ist mindestens eine Gruppe oder ein [Lernbereich](Learning_Areas.de.md). Mit "Entfernen" nehmen Sie eine Gruppe aus der Auswahl; im Kurs bleibt sie bestehen. Bestehende und neu erstellte Gruppen bearbeiten Sie in der [Mitgliederverwaltung](../learningresources/Members_management.de.md).
+
+Schalten Sie "Eigene Sortierung" ein, erscheinen in der Tabelle der Gruppen Pfeile. Damit bestimmen Sie die Reihenfolge, in der die Teilnehmenden die Gruppen sehen.
 
 Mit "Mehrere Eintragungen erlauben" legen Sie fest, ob sich Teilnehmende in mehrere Gruppen eintragen dürfen. Unter "Anzahl der Gruppen" geben Sie dann an, in wie viele.
 
-Mit "Austragen erlaubt" legen Sie fest, ob sich eingeschriebene Teilnehmende wieder aus einer Gruppe austragen können. Wie viele Plätze eine Gruppe hat, ob sie eine Warteliste führt und ob Personen von der Warteliste automatisch nachrücken, legen Sie bei der Gruppe selbst fest: `Gruppe > Administration > Beschreibung`, Einstellungen "Vorgesehene Anzahl Teilnehmende", "Warteliste" und "Automatisches Nachrücken".
+Mit "Austragen erlaubt" legen Sie fest, ob sich eingeschriebene Teilnehmende wieder aus einer Gruppe austragen können. Sichern Sie die Einstellungen mit "Speichern". Teilnehmende sehen sie, sobald Sie den Kurs [publizieren](Using_additional_Course_Editor_Tools.de.md#publish).
+
+![Zwei Gruppen mit je höchstens 12 Plätzen stehen zur Wahl; Teilnehmende tragen sich in eine davon ein und selbst wieder aus](assets/course_element_enrolment_config_v1_de.png){ class="shadow lightbox" title="Kurseditor, Einschreibung, Tab Konfiguration · 2026.12.24" }
+
+Wie viele Plätze eine Gruppe hat, ob sie eine Warteliste führt und ob Personen von der Warteliste automatisch nachrücken, legen Sie bei der Gruppe selbst fest: `Gruppe > Administration > Beschreibung`, Einstellungen "Vorgesehene Anzahl Teilnehmende", "Warteliste" und "Automatisches Nachrücken".
 
 !!! tip "Tipp"
 
-    In der Liste der Einschreibung öffnen die Teilnehmenden mit einem Klick auf den Namen die Visitenkarte jeder Gruppe, eine Seite mit der Beschreibung der Gruppe. Eine aussagekräftige Beschreibung hilft ihnen bei der Wahl. Mit den Optionen "Alle Benutzer:innen sehen Betreuer:innen" und "Alle Benutzer:innen sehen Teilnehmer:innen" zeigt die Visitenkarte zusätzlich den Eintrag "Mitglieder" mit diesen Personen, auch für alle, die noch nicht Mitglied der Gruppe sind. Die Optionen finden Sie bei der Gruppe im Tab "Mitglieder": `Gruppe > Administration > Mitglieder`, siehe [Gruppenadministration](../groups/Group_Administration/index.de.md#display_members).
+    In der Liste der Einschreibung öffnen die Teilnehmenden mit einem Klick auf den Namen die Visitenkarte jeder Gruppe, eine Seite mit der Beschreibung der Gruppe. Eine aussagekräftige Beschreibung hilft ihnen bei der Wahl. Auf Wunsch zeigt die Visitenkarte auch, wer schon in der Gruppe ist. Dafür schalten Sie die Optionen "Alle Benutzer:innen sehen Betreuer:innen" und "Alle Benutzer:innen sehen Teilnehmer:innen" ein. Sie finden sie bei der Gruppe im Tab "Mitglieder": `Gruppe > Administration > Mitglieder`, siehe [Gruppenadministration](../groups/Group_Administration/index.de.md#display_members).
 
 !!! tip "Tipp"
 
-    Haben Sie unter `Kurs > Administration > Lernbereich` Lernbereiche angelegt und ihnen Gruppen zugeordnet, wählen Sie im Tab "Konfiguration" unter "Lernbereiche" auch diese Lernbereiche aus. Ein Lernbereich fasst mehrere Gruppen des Kurses zusammen; die Teilnehmenden wählen dann zwischen allen Gruppen der gewählten Lernbereiche.
+    Mit Lernbereichen bieten Sie mehrere Gruppen auf einmal an: Ein Lernbereich fasst Gruppen des Kurses zusammen, und die Teilnehmenden wählen zwischen allen Gruppen der gewählten Lernbereiche. Lernbereiche legen Sie unter `Kurs > Administration > Lernbereich` an und ordnen ihnen dort Gruppen zu. Danach erscheint im Tab "Konfiguration" das Feld "Lernbereiche", in dem Sie sie auswählen.
 
 ## Sicht der Teilnehmenden
 
@@ -45,7 +53,9 @@ Ist das Austragen im Kursbaustein erlaubt, tragen Sie sich am selben Ort mit "Au
 
 **Auf dieser Seite erwähnt**<br>
 [Verwaltung und Organisation >](Course_Elements/Administration_and_Organisation/index.de.md)<br>
+[Lernbereiche >](Learning_Areas.de.md)<br>
 [Mitgliederverwaltung >](../learningresources/Members_management.de.md)<br>
+[Kurseditorwerkzeuge >](Using_additional_Course_Editor_Tools.de.md)<br>
 [Gruppenadministration >](../groups/Group_Administration/index.de.md)
 
 **Weiterführend**<br>

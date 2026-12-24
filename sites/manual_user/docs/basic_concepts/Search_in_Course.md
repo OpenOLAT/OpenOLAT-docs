@@ -6,7 +6,7 @@ In addition to the [full-text search](Search_General/index.md#full_text_search) 
 
 The course search only searches the corresponding course. The following elements are found:
 
-* Title, short title and description of all course elements
+* Title, title in course menu and description of all course elements
 * Content of HTML pages
 * Documents in folders
 * Title and content of forum posts

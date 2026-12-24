@@ -6,7 +6,7 @@ Neben der [Volltextsuche](Search_General/index.de.md#full_text_search) über das
 
 Die Kurssuche durchsucht nur den entsprechenden Kurs. Es werden folgende Elemente gefunden:
 
-* Titel, Kurztitel und Beschreibung aller Kursbausteine
+* Titel, Titel im Kursmenü und Beschreibung aller Kursbausteine
 * Inhalt von HTML-Seiten
 * Dokumente in Ordnern
 * Titel und Inhalt von Forumsbeiträgen

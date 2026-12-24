@@ -16,23 +16,33 @@ Specialty / Note | Called "Mitteilungen" in the German interface
 
 :octicons-device-camera-video-24: **Video Introduction (German)**: [Info messages](<https://www.youtube.com/embed/3tAj19Avfkk>){:target="_blank"}
 
-With the course element "Info messages", you inform the members of a course at a fixed place in the course menu, for example about a change of date or new documents. The info messages appear in the course. Everyone who has subscribed to them additionally receives a notification under `Personal menu > Subscriptions`: it reports a new or changed info message and leads to the info message in the course with one click. In the course menu, you recognise the course element by the megaphone icon. The tool of the same name in the toolbar, the row of tools at the top of the course, has the same icon (see tip below). An info message can be a short text or bring more extensive information as a file attachment (by default, max. 5 MB).
+With the course element "Info messages", you inform the members of a course at a fixed place in the course menu, for example about a change of date or new documents. The info messages appear in the course. Everyone who has subscribed to them additionally receives a notification under `Personal menu > Subscriptions`: it reports a new or changed info message and leads to the info message in the course with one click. The participants manage the subscription via the bell at the top right in the course element. The megaphone icon next to the title is also used by the tool of the same name in the toolbar, the row of tools at the top of the course (see tip below). An info message can be a short text or bring more extensive information as a file attachment (by default, max. 5 MB).
+
+![Participants read the info message with title, date and author directly in the course and manage their subscription via the bell](assets/course_element_notifications_view_v1_en.png){ class="shadow lightbox" title="Course element Info messages as seen by participants · 2026.12.24" }
 
 An info message can be published immediately or at a later point in time and additionally sent by e-mail. How to choose the recipients is described in the section [Writing and sending an info message](#create_notification).
 
 ## Configuration in the course editor Tab "Info messages configuration" {: #configuration_notification}
 
-In the tab "Info messages configuration", you determine how long and how many info messages the course element shows, whether they are subscribed to automatically and who creates them.
+In the tab "Info messages configuration", you determine how long and how many info messages the course element shows, whether the members of the course subscribe to them automatically and who creates them:<br>
+`Course > Administration > Course editor > Course element "Info messages" > Tab "Info messages configuration"`
 
-**Display:** The maximum number of days determines how long an info message remains visible in the course. The maximum number of info messages determines how many info messages the course element shows at the same time. By default, these are 90 days and 10 info messages.
+![With the default values, the course element shows a maximum of 10 info messages, each for up to 90 days, and whoever opens it subscribes to them automatically](assets/course_element_notifications_config_v1_en.png){ class="shadow lightbox" title="Course editor, Info messages, tab Info messages configuration · 2026.12.24" }
 
-**Subscribe automatically:** If "Subscribe to these info messages automatically after reading" is switched on (default), the members of the course subscribe to the info messages as soon as they open the course element. If you switch the option off, participants subscribe to the info messages themselves if needed.
+### Display {: #display}
 
+The maximum number of days determines how long an info message remains visible in the course. The maximum number of info messages determines how many info messages the course element shows at the same time. By default, these are 90 days and 10 info messages.
+
+### Subscribe automatically {: #auto_subscribe}
+
+If "Subscribe to these info messages automatically after reading" is switched on (default), the members of the course subscribe to the info messages as soon as they open the course element. If you switch the option off, participants subscribe to the info messages themselves if needed.<br>
+The page [Subscriptions](../personal_menu/Subscriptions.md) shows how the members of the course read their notifications and manage their subscriptions.<br>
 :octicons-device-camera-video-24: **Video Introduction (German)**: [Subscriptions](<https://www.youtube.com/embed/h9gOqt7TR7Q>){:target="_blank"}
 
-In the same tab, you define in the "User rights" section which course roles are allowed to create and manage info messages. Whoever may manage info messages also edits the info messages of others and deletes info messages. By default, owners and coaches create and manage the info messages, participants read them. Owners keep both rights in any case.
+### User rights {: #user_rights}
 
-The members of the course see the notifications about subscribed info messages under `Personal menu > Subscriptions`, see also the page [Subscriptions](../personal_menu/Subscriptions.md).
+With checkmarks, you grant two rights. "Manage info messages" is available for coaches: with it, they also edit the info messages of others and delete info messages. "Create info messages" is available for coaches and participants: with it, they write new info messages and edit their own. By default, the coaches have both rights, participants read the info messages. Owners always have both rights. OpenOlat saves changes in this tab immediately. Participants see them as soon as you [publish](Using_additional_Course_Editor_Tools.md#publish) the course.<br>
+With the switch "Show advanced configuration" next to a right, you also give it to individual people or groups and limit it in time if needed. This way, a project group, for example, creates info messages as long as its project is running. Instead of the checkboxes, a table then appears with one row per role, person or group and the columns "Start date" and "End date". You add further rows with "Add users" and "Add groups". If you switch the advanced configuration off again, OpenOlat deletes the settings of this table after a confirmation prompt.
 
 !!! info "Important"
 
@@ -40,7 +50,7 @@ The members of the course see the notifications about subscribed info messages u
 
 !!! tip "Tip"
 
-    For an announcement to the entire course that does without its own place in the course menu, the tool of the same name "[Info messages](Course_Settings_Toolbar.md#notifications)" in the toolbar is suitable. It cannot be configured: owners and coaches create info messages there, participants subscribe to them themselves if needed. You switch the tool on under `Course > Administration > Settings > Tab "Toolbar"`: activate the checkbox "On" for "Toolbar visible for participants" and for "Info messages". Use the course element if the info messages should appear at a specific place in the course menu or if you want to define display, user rights, automatic subscription and access (tab "Access" of the course element) yourself.
+    For an announcement to the entire course, the tool of the same name "[Info messages](Course_Settings_Toolbar.md#notifications)" in the toolbar is also suitable. Owners and coaches always create the info messages there, participants subscribe to them themselves if needed. You switch the tool on under `Course > Administration > Settings > Tab "Toolbar"`: activate the checkbox "On" for "Toolbar visible for participants" and for "Info messages". Use the course element if the info messages should appear at a specific place in the course menu or if you want to define display, user rights and automatic subscription yourself. In a conventional course, you additionally determine in the tab "Access" of the course element who can open it.
 
 ## Writing and sending an info message [:octicons-tag-16:{ title="from Release 21.1.0 (OO-9594)" }](https://track.frentix.com/issue/OO-9594) {: #create_notification}
 
@@ -73,6 +83,7 @@ This way, an announcement that only concerns the course goes with "All course pa
 **Mentioned on this page**<br>
 [Administration and organisation >](Course_Elements/Administration_and_Organisation/index.md)<br>
 [Subscriptions >](../personal_menu/Subscriptions.md)<br>
+[Course editor tools >](Using_additional_Course_Editor_Tools.md)<br>
 [Toolbar >](Course_Settings_Toolbar.md)
 
 **Further reading**<br>
