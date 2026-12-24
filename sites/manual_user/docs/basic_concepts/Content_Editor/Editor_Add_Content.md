@@ -66,7 +66,7 @@ This element does not exist in the form editor.
 
 You embed any image from the Media Center or upload a new one. OpenOlat stores new images automatically in the Media Center. The image formats png, jpg, gif and svg are supported [:octicons-tag-16:{ title="svg from Release 20.3.0 (OO-9350)" }](https://track.frentix.com/issue/OO-9350){:target="_blank"}.
 
-If the AI feature "Image Description Generator" is switched on in the [AI module](../../../manual_admin/administration/External_Tools_AI.md) of the system administration, OpenOlat adds title, description, alternative text and tags of a newly uploaded image in the background with AI, provided the AI image descriptions are switched on for you, see [Tab AI settings](../../personal_menu/Settings.md#tab_ai_settings). The AI feature is located under: `Administration > External tools > AI module > Tab "AI features"`. More about this: [Generate metadata with AI](../Media_Center_Items.md#metadata_ai)
+OpenOlat adds title, description, alternative text and tags of a newly uploaded image in the background with AI. Two settings are needed for this: the AI image descriptions are switched on for you, see [segment "AI settings"](../../personal_menu/Settings.md#tab_ai_settings) of your personal settings. And the AI feature "Image Description Generator" is switched on in the [AI module](../../../manual_admin/administration/External_Tools_AI.md) of the system administration: `Administration > External tools > AI module > Segment "AI features"`. More about this: [Generate metadata with AI](../Media_Center_Items.md#metadata_ai)
 
 ## Gallery [:octicons-tag-16:{ title="from Release 19.0.0 (OO-7142)" }](https://track.frentix.com/issue/OO-7142){:target="_blank"} {: #gallery}
 

@@ -38,7 +38,9 @@ Auch Gruppen haben Angebote. Eine buchbare Gruppe finden Benutzer:innen nicht im
 Im Katalog erscheint ein Angebot als Karte oder als Zeile der Listenansicht. Dazu kommen Regeln, die im Katalog nicht sichtbar sind: wann und wo das Angebot erscheint.
 
 Welche Angaben eine Karte zeigt, legen Systemadministrator:innen für alle Karten einheitlich in der System-Administration fest:<br>
-`Administration > Module > Katalog > Tab Layout > Abschnitt Launchers`
+`Administration > Module > Katalog > Segment "Layout" > Abschnitt "Launchers"`
+
+Der Titel erscheint immer, die übrigen Angaben stehen zur Auswahl:
 
 * Durchführungsformat
 * Zertifikat
@@ -65,7 +67,7 @@ OpenOlat hat einen internen und einen externen Katalog. Sie bestimmen, ob ein An
 
 Im Katalog erscheinen Angebote von Kursen und von Durchführungen. Eine Durchführung ist der konkrete Durchgang eines Bildungsangebots mit Zeitraum, Ort und Mitgliedern, etwa ein Kurs, der im Frühling und noch einmal im Herbst stattfindet. Durchführungen planen Sie im [Course Planner](../../area_modules/Course_Planner/index.de.md), dem Modul, mit dem eine Organisation ihr Bildungsangebot plant.
 
-Der Katalog ist in Abschnitte gegliedert, die Launcher. Welche Launcher es gibt und nach welchen Regeln sie Angebote zeigen, legen Systemadministrator:innen fest, siehe [Tab Startseite (Administrationshandbuch)](../../../manual_admin/administration/Modules_Catalog_2.0.de.md#tab_start_page). Der Katalog stellt die Angebote danach dynamisch zusammen und ordnet sie den Launchern zu. Im Angebot selbst wählen Sie keinen Launcher. Als Besitzer:in eines Kurses beeinflussen Sie die Zuordnung über die Fachbereiche in den Metadaten des Kurses: Taxonomie-Launcher zeigen Ordner, die bestimmten Taxonomieebenen entsprechen, und darin die Kurse und Lernressourcen, die dieser Ebene zugeordnet sind.
+Der Katalog ist in Abschnitte gegliedert, die Launcher. Welche Launcher es gibt und nach welchen Regeln sie Angebote zeigen, legen Systemadministrator:innen fest, siehe [Segment "Startseite" (Administrationshandbuch)](../../../manual_admin/administration/Modules_Catalog_2.0.de.md#tab_start_page). Der Katalog stellt die Angebote danach dynamisch zusammen und ordnet sie den Launchern zu. Im Angebot selbst wählen Sie keinen Launcher. Als Besitzer:in eines Kurses beeinflussen Sie die Zuordnung über die Fachbereiche in den Metadaten des Kurses: Taxonomie-Launcher zeigen Ordner, die bestimmten Taxonomieebenen entsprechen, und darin die Kurse und Lernressourcen, die dieser Ebene zugeordnet sind.
 
 Ein Angebot erscheint auch in mehreren Launchern des Katalogs, zum Beispiel in einem Launcher "Beliebte Kurse" und in einem Launcher, der Kurse anhand einer bestimmten Taxonomie thematisch zusammenstellt.
 

@@ -26,7 +26,7 @@ Via the menu "More actions" (3-dot icon) next to the button "Add" you exchange q
 
 If you ask learners an open question in the quiz, they receive an immediate response from the AI to their answer, without you reading every answer yourself. When learners submit their answer with "Check", formative feedback appears in the "AI feedback" block [:octicons-tag-16:{ title="from Release 21.0 (OO-9497)" }](https://track.frentix.com/issue/OO-9497){:target="_blank"}. The feedback does not award points and serves for self-assessment.
 
-The quiz offers the question type "Essay" if the AI feature "Essay Grading" is configured in the [AI module](../../../manual_admin/administration/External_Tools_AI.md) of the system administration: `Administration > External tools > AI module > Tab "AI features"`.
+The quiz offers the question type "Essay" if the AI feature "Essay Grading" is configured in the [AI module](../../../manual_admin/administration/External_Tools_AI.md) of the system administration: `Administration > External tools > AI module > Segment "AI features"`.
 
 This evaluation exists only in the quiz element of a page. In the course elements "Test" and "Self-test" the grading kit of an essay question is not executed, even if the question comes from the question bank. How you define the grading kit of a question is described in the chapter [Edit the AI feedback of an essay question](../../area_modules/Question_Bank_Create_Questions.md#ai_grading). The whole path from the essay question to the feedback for learners is shown in the instructions [How do I give learners AI feedback on free-text answers in a quiz?](../../../manual_how-to/ai_essay/ai_essay.md)
 
@@ -45,19 +45,19 @@ The permitted number of words for the AI feedback is set by the system administr
 
 ### Consent to the AI correction [:octicons-tag-16:{ title="from Release 21.1 (OO-9784)" }](https://track.frentix.com/issue/OO-9784){:target="_blank"} {: #ai_consent}
 
-Before the AI corrects free-text answers of learners, OpenOlat asks them for permission. After a click on "Start quiz", the dialog "AI correction" appears above the first question, provided the quiz contains at least one free-text question with a grading kit and the person has not stored a choice in the tab "AI settings" of their personal settings. The dialog says that the quiz corrects free-text answers with AI and that the AI feedback is a suggestion, not a grade. It also names the default of the institution.
+Before the AI corrects free-text answers of learners, OpenOlat asks them for permission. After a click on "Start quiz", the dialog "AI correction" appears above the first question, provided the quiz contains at least one free-text question with a grading kit and the person has not stored a choice in the segment "AI settings" of their personal settings. The dialog says that the quiz corrects free-text answers with AI and that the AI feedback is a suggestion, not a grade. It also names the default of the institution.
 
 ![AI correction dialog with the note on the default of the institution and the highlighted buttons Allow once, Always allow and Not now](../assets/content_editor_ai_consent_dialog_v1_en.png){ class="shadow lightbox" title="AI correction dialog at the start of a quiz · 2026.10.20" }
 
 * **"Allow once"**: The AI corrects the answers in this attempt. OpenOlat stores nothing.
-* **"Always allow"**: The AI corrects the answers, and OpenOlat stores the choice "On" in the tab "AI settings". The dialog does not appear any more after that.
+* **"Always allow"**: The AI corrects the answers, and OpenOlat stores the choice "On" in the segment "AI settings". The dialog does not appear any more after that.
 * **"Not now"**: No AI feedback appears in this attempt. OpenOlat stores nothing. Closing the dialog with the cross at the top right or with the Escape key also selects "Not now".
 
 "Allow once" is highlighted if the default of the administration is "on", otherwise "Not now". As long as nothing is stored, the dialog appears again in every new attempt, also after a click on "New attempt". Without permission, learners answer the free-text questions as usual, only no AI feedback appears.
 
-Learners undo "Always allow" by selecting "Default (on)" or "Default (off)" again in the tab "AI settings". With "Off" they switch the AI feedback off completely there. You find the tab under:<br>
-`Personal menu > Settings > Tab "AI settings"`<br>
-More about this: [Tab AI settings](../../personal_menu/Settings.md#tab_ai_settings)
+Learners undo "Always allow" in the segment "AI settings": they select the default again, labelled "Default (on)" or "Default (off)" depending on the instance, and click "Save". The dialog then appears again. With "Off" they switch the AI feedback off completely there. You find the segment under:<br>
+`Personal menu > Settings > Segment "AI settings"`<br>
+More about this: [segment "AI settings"](../../personal_menu/Settings.md#tab_ai_settings)
 
 [To the top of the page ^](#quiz_ai_feedback)
 

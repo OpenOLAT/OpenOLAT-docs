@@ -26,13 +26,13 @@ Which areas of the main navigation a role opens is shown on the page [Roles and 
 * **Line manager**: Line managers follow the learning progress of the people in their organisation [in Coaching](../../area_modules/Coaching_People/Line_Managers.md#linemanager_educationmanager): `Coaching > People`. What they may see and do there, for example accept pending course booking orders or book a person into an implementation, is set by system administrators per organisation in the system administration with [rights](../../../manual_admin/administration/Modules_Organisations.md#edit_linemanager). In addition, OpenOlat can notify them automatically when a person in their organisation receives a certificate.
 * **Education manager**: Education managers have rights for their organisation and all organisations below it. They have rights [in Coaching](../../area_modules/Coaching_People/Line_Managers.md#linemanager_educationmanager), even if they are not entered there as coach, and take on administrative tasks, for example checking booking orders or blocking accounts.
 * **Course planner**: Course planners work in the [Course Planner](../../area_modules/Course_Planner/index.md). If course planners are assigned to an organisation, they only have access to that organisation's Course Planner.
-* **Project manager**: Project managers manage all projects of their organisation. In the "Projects" menu item they also open the "Administration" tab and reach these projects there, including member management and configuration.
+* **Project manager**: Project managers manage all projects of their organisation. In the "Projects" menu item they also open the segment "Administration" and reach these projects there, including member management and configuration.
 * **Absence manager**: Absence managers manage the absences of their organisation. For this they open the menu item "Absence management" in the main navigation.
 * **Quality manager**: Quality managers steer quality management. In the "Quality management" menu item they manage all settings and objects such as questionnaires, data collection generators and the analysis tool.
 * **Selectus manager**: Selectus managers manage the appointment procedures of their organisation. In the "Selectus" menu item they create, edit, copy and archive positions and put together the committees. The role only takes effect if the "Selectus" module is switched on.
 * **User manager**: User managers manage the accounts of their organisation in the [User management](../../../manual_admin/usermanagement/index.md), which they open as a menu item in the main navigation. They create accounts, edit them and set them to inactive. They assign the roles User and Author.
 * **Role manager**: Role managers manage the roles of the people in their organisation. They open the user management via a menu item of its own in the main navigation and see all accounts of their own organisations there. Except for the roles Principal, Administrator and System administrator, they assign, change and remove all roles.
-* **Group manager**: Group managers manage all groups. In the "Groups" menu item they also open the tab [Group Management](../../area_modules/Group_Management.md). The role is a system role and applies to the entire system.
+* **Group manager**: Group managers manage all groups. In the "Groups" menu item they also open the segment ["Group management"](../../area_modules/Group_Management.md). The role is a system role and applies to the entire system.
 * **Principal**: Principals see many areas of the system, but read-only.
 * **Administrator**: Administrators have the rights of all administrative roles in their organisation, for example of user manager, learning resource manager and course planner, and open their areas such as user management, catalog management and Course Planner. Their access applies to the organisation in which they have the role and to its sub-organisations. For the system administration they additionally need the role System administrator. Administrators can delete users and also grant other people the right to manage the catalog.
 * **System administrator**: System administrators configure and monitor the system technically. For this they have access to the system administration. The role is a system role and applies to the entire system.
@@ -83,12 +83,13 @@ How to assign roles per organisation is described on the page [Role assignment o
 ## Course roles {: #course} 
 
 Whoever teaches, coaches or learns in a course receives at least one of three course roles there: Owner, Coach or Participant. You assign the course roles under:<br>
-`Course > Administration > Members management`
+`Course > Administration > Members management`<br>
+There you enter new members with "Add member".
 
 Which course role a person can receive depends on their account. The members management shows the account in the "User type" filter:
 
 * **Owner**: only registered users, that is people with a regular account in an organisation.
-* **Coach** and **Participant**: registered users and external users. You invite external users in the members management with "Invite external members" (see [Members management](../../learningresources/Members_management.md)). Their account comes into being with the invitation. System administrators allow invitations to courses in the system administration under `Administration > Login > Anonymous and external users > Tab "External users"`. Then administrators and learning resource managers invite in the courses of their organisation. Course owners with the author role invite if system administrators set this for all courses or if an administrator or learning resource manager switches on "Activate invitation of external users for course owners with authoring rights" in the course (see section [Owner with author role can invite](../../../manual_admin/administration/Guest_and_invitation.md#course_owner_invite) in the administration manual). This option is located under:<br>
+* **Coach** and **Participant**: registered users and external users. You invite external users in the members management with "Invite external members" (see [Members management](../../learningresources/Members_management.md)). Their account comes into being with the invitation. System administrators allow invitations to courses in the system administration under `Administration > Login > Anonymous and external users > Segment "External users"`. Then administrators and learning resource managers invite in the courses of their organisation. Course owners with the author role invite if system administrators set this for all courses. Otherwise an administrator or learning resource manager allows it in the individual course. More on this: [Owner with author role can invite (Administration manual)](../../../manual_admin/administration/Guest_and_invitation.md#course_owner_invite). The option "Activate invitation of external users for course owners with authoring rights" is located under:<br>
 `Course > Administration > Settings > Tab "Options"`
 
 Without a membership, two groups open a course like participants: [guests](../guest_access.md) without an OpenOlat account, if a conventional course (course design "Classic") offers guest access, and signed-in people, if the course has an "Offer without booking" (see [Access configuration](../../learningresources/Access_configuration.md#offer)).
@@ -133,6 +134,8 @@ In the following course elements, coaches may do more than participants. The col
 * **on, can be switched off**: The right is switched on. Owners switch it off in the "User rights" block of the course element.
 * **after release**: The right only applies once owners switch it on in the configuration of the course element.
 
+Owners set these rights in the course editor:<br>
+`Course > Administration > Course editor > "your course element"`<br>
 The details are described on the page of the course element.
 
 | Course element | What coaches may do in addition | Default |
@@ -169,7 +172,7 @@ The details are described on the page of the course element.
 | [Task](../../learningresources/Course_Element_Task/index.md) | Correct and assess submissions, extend deadlines, download documents | on |
 | [Test](../../learningresources/Course_Element_Test/index.md) | Correct, pull the test, invalidate | on |
 | [Topic broker](../../learningresources/Course_Element_Topic_Broker/Topic_Broker_Coaching.md) | View participants, topics and activity log; with the rights "Edit topic" and "Edit participants" also edit | on; editing after release |
-| [Video live stream](../../learningresources/Course_Element_Video_Livestream.md) | Tab "Statistic"; with "Coach is allowed to edit" also edit events | on; editing after release |
+| [Video live stream](../../learningresources/Course_Element_Video_Livestream.md) | View the segment "Statistic"; with "Coach is allowed to edit" also edit events | on; editing after release |
 | [Video task](../../learningresources/Course_Element_Video_Task.md) | Play and assess all attempts | on |
 
 In all other course elements, coaches have the same rights as participants by default. One exception is the outdated course element "Assignment of dates", which can no longer be added: in existing courses, coaches manage the dates and the participants there. The course elements "Opencast", "JupyterHub" and "Zoom" pass the role on to the integrated system, which determines what it does there.

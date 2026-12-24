@@ -54,13 +54,13 @@ Besides the core areas, there are further menu items and areas that only become 
 |---|---|
 | User manager | [User management](../../manual_admin/usermanagement/index.md), menu item in the top navigation |
 | Role manager | [User management](../../manual_admin/usermanagement/index.md), with the right to assign roles |
-| Group manager | "Groups" menu item, additional tab [Group management](../area_modules/Group_Management.md) |
+| Group manager | "Groups" menu item, additional segment ["Group management"](../area_modules/Group_Management.md) |
 | Question bank manager | [Question bank](../area_modules/Question_Bank/index.md), including the Administration area |
 | Quality manager | [Quality management](../area_modules/Quality_Management/index.md) menu item |
 | Absence manager | [Absence management](../area_modules/Absence_Management.md) menu item |
-| Project manager | "Projects" menu item, additional tab [Administration](../area_modules/Project_Admin.md) |
+| Project manager | "Projects" menu item, additional segment ["Administration"](../area_modules/Project_Admin.md) |
 | Learning resource manager | [Authoring area](../area_modules/Authoring/index.md), with owner rights for the courses and learning resources of their own organisation |
-| Administrator | Module and function administration: access to many areas such as user management, catalog management and Course Planner, but not to the administration page |
+| Administrator | Access to many areas such as user management, catalog management and Course Planner; only system administrators open the system administration |
 | Principal | Read access to many areas of the system |
 
 You find the complete description of all roles and the associated rights under [Which roles are there?](Roles/index.md) An overview of all menu items of the main navigation is provided on the page [Sites and modules](../area_modules/index.md).

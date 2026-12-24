@@ -57,7 +57,7 @@ Für den Fragenpool legt OpenOlat selbst eine leere Taxonomie an. Sie heisst "Qu
 Neue Fachbereiche entstehen mit "Neue Taxonomieebene erstellen" an drei Orten:
 
 - Systemadministrator:innen in der System-Administration unter `Administration > Module > Taxonomie` in der Taxonomie "Question pool"
-- Systemadministrator:innen in der System-Administration unter `Administration > e-Assessment > Fragenpool` im Tab "Fachbereiche"
+- Systemadministrator:innen in der System-Administration unter `Administration > e-Assessment > Fragenpool` im Segment "Fachbereiche"
 - Administrator:innen im Fragenpool unter `Fragenpool > Administration > Fachbereich`. Hier dürfen das auch [Poolverwalter:innen](../../../manual_admin/administration/eAssessment_Question_bank.de.md#pool_manager_rights), wenn Systemadministrator:innen ihnen erlauben, die Einstellungen "Fachbereiche" zu bearbeiten.
 
 Sollen in einem anderen Bereich dieselben Fächer gelten wie im Fragenpool, wählen Systemadministrator:innen dort die Taxonomie "Question pool" aus.

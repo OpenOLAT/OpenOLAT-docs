@@ -21,9 +21,9 @@ Please do not disturb: Select this status when you are busy and do not want to b
 ![Icon "Not available"](assets/notavailable.png)
 Not available: Select this status when you do not want to be contacted by other users. For other users, you appear to be offline. You still receive messages as a letter icon and can reply to messages if you like.
 
-By clicking on the round symbol, you can change your Instant Messaging status. That way you show other OpenOlat users whether you are available for chat or not. While you are taking a test, your status is automatically set to "Please do not disturb". Only after finishing the test are you able to chat again.
+By clicking on the round status symbol at the top right, you can change your Instant Messaging status. That way you show other OpenOlat users whether you are available for chat or not. While you are taking a test, your status is automatically set to "Please do not disturb". Only after finishing the test are you able to chat again.
 
-At your first login, you start with the status your system administrators have set as the default: [Module Instant Messaging](../../manual_admin/administration/Instant_Messaging.md). After that, the status you last selected applies after each login, via the round symbol or under `Personal menu > Settings > Tab "Instant Messaging"` (see "Personal chat settings" below). [:octicons-tag-16:{ title="from Release 21.0 (OO-9466)" }](https://track.frentix.com/issue/OO-9466)
+At your first login, you start with the status your system administrators have set as the default: [Module Instant Messaging](../../manual_admin/administration/Instant_Messaging.md). After that, the status you last selected applies after each login, via the round symbol or under `Personal menu > Settings > Segment "Instant Messaging"` (see "Personal chat settings" below). [:octicons-tag-16:{ title="from Release 21.0 (OO-9466)" }](https://track.frentix.com/issue/OO-9466)
 
 ## Sending messages {: #send}
 
@@ -55,7 +55,7 @@ There are chatrooms at different places in OpenOlat, e.g. in the course and in t
 
 ## Personal chat settings {: #settings}
 
-In the tab "Instant Messaging" of the [personal settings](../personal_menu/Settings.md#tab_instant-messaging), you specify whether other users may contact you. If you do not wish to receive messages from other users, turn off this feature. The contact link in the visiting card is then removed. In that case, you can only receive messages from course and group members.
+In the segment "Instant Messaging" of the [personal settings](../personal_menu/Settings.md#tab_instant-messaging), you specify whether other users may contact you. If you want to receive messages only from course and group members, turn off "Receive messages from all users". The contact link in the visiting card is then removed.
 
 **Default status after login:**<br>
 Here you choose between "Available", "Please do not disturb" and "Not available". This status is active after login. If you change your status via the round status symbol at the top right, OpenOlat also applies the change to this setting. At the next login, the status you last selected applies.

@@ -54,13 +54,13 @@ Neben den Kernbereichen gibt es weitere Menüpunkte und Bereiche, die erst mit d
 |---|---|
 | Benutzerverwalter:in | [Benutzerverwaltung](../../manual_admin/usermanagement/index.de.md), Menüpunkt in der obersten Navigation |
 | Rollenverwalter:in | [Benutzerverwaltung](../../manual_admin/usermanagement/index.de.md), mit dem Recht zur Vergabe von Rollen |
-| Gruppenverwalter:in | Menüpunkt "Gruppen", zusätzlicher Tab [Gruppenverwaltung](../area_modules/Group_Management.de.md) |
+| Gruppenverwalter:in | Menüpunkt "Gruppen", zusätzliches Segment ["Gruppenverwaltung"](../area_modules/Group_Management.de.md) |
 | Poolverwalter:in | [Fragenpool](../area_modules/Question_Bank/index.de.md), inklusive Bereich Administration |
 | Qualitätsverwalter:in | Menüpunkt [Qualitätsmanagement](../area_modules/Quality_Management/index.de.md) |
 | Absenzenverwalter:in | Menüpunkt [Absenzenverwaltung](../area_modules/Absence_Management.de.md) |
-| Projektverwalter:in | Menüpunkt "Projekte", zusätzlicher Tab [Administration](../area_modules/Project_Admin.de.md) |
+| Projektverwalter:in | Menüpunkt "Projekte", zusätzliches Segment ["Administration"](../area_modules/Project_Admin.de.md) |
 | Lernressourcenverwalter:in | [Autorenbereich](../area_modules/Authoring/index.de.md), mit Besitzerrechten für die Kurse und Lernressourcen der eigenen Organisation |
-| Administrator:in | Modul- und Funktionsverwaltung: Zugriff auf viele Bereiche wie Benutzerverwaltung, Katalog-Verwaltung und Course Planner, jedoch nicht auf die Administrationsseite |
+| Administrator:in | Zugriff auf viele Bereiche wie Benutzerverwaltung, Katalog-Verwaltung und Course Planner; die System-Administration öffnen nur Systemadministrator:innen |
 | Principal | Lesender Zugriff auf viele Bereiche des Systems |
 
 Die vollständige Beschreibung aller Rollen und der damit verbundenen Rechte finden Sie unter [Welche Rollen gibt es?](Roles/index.de.md) Eine Übersicht aller Menüpunkte der Hauptnavigation bietet die Seite [Bereiche und Module](../area_modules/index.de.md).

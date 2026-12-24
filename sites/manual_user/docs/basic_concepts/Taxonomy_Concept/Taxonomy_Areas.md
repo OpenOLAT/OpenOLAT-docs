@@ -57,7 +57,7 @@ OpenOlat itself creates an empty taxonomy for the question bank. It is called "Q
 New subjects are created with "Create new taxonomy level" in three places:
 
 - System administrators in the system administration under `Administration > Modules > Taxonomy` in the taxonomy "Question pool"
-- System administrators in the system administration under `Administration > e-Assessment > Question bank` in the tab "Subjects"
+- System administrators in the system administration under `Administration > e-Assessment > Question bank` in the segment "Subjects"
 - Administrators in the question bank under `Question bank > Administration > Subject`. [Question bank managers](../../../manual_admin/administration/eAssessment_Question_bank.md#pool_manager_rights) may also do this here if system administrators allow them to edit the settings "Subjects".
 
 If the same disciplines are to apply in another area as in the question bank, system administrators select the taxonomy "Question pool" there.

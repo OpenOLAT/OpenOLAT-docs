@@ -26,7 +26,7 @@ Zugleich ist das Quiz-Element der einzige Ort, an dem Lernende ein [KI-Feedback 
 
 Stellen Sie Lernenden im Quiz eine offene Frage, erhalten sie zu ihrer Antwort sofort eine Rückmeldung der KI, ohne dass Sie jede Antwort selbst lesen. Senden Lernende ihre Antwort mit "Überprüfen" ab, erscheint im Block "KI-Feedback" ein formatives Feedback [:octicons-tag-16:{ title="ab Release 21.0 (OO-9497)" }](https://track.frentix.com/issue/OO-9497){:target="_blank"}. Das Feedback vergibt keine Punkte und dient der Selbsteinschätzung.
 
-Den Fragetyp "Freitext" bietet das Quiz an, wenn in der System-Administration im [KI-Modul](../../../manual_admin/administration/External_Tools_AI.de.md) die KI-Funktion "Essay-Bewertung" konfiguriert ist: `Administration > Externe Werkzeuge > KI-Modul > Tab "KI-Funktionen"`.
+Den Fragetyp "Freitext" bietet das Quiz an, wenn in der System-Administration im [KI-Modul](../../../manual_admin/administration/External_Tools_AI.de.md) die KI-Funktion "Essay-Bewertung" konfiguriert ist: `Administration > Externe Werkzeuge > KI-Modul > Segment "KI-Funktionen"`.
 
 Diese Auswertung gibt es nur im Quiz-Element einer Seite. In den Kursbausteinen "Test" und "Selbsttest" wird das Bewertungs-Kit einer Freitextfrage nicht ausgeführt, auch wenn die Frage aus dem Fragenpool stammt. Wie Sie das Bewertungs-Kit einer Frage festlegen, steht im Kapitel [KI-Feedback einer Freitextfrage bearbeiten](../../area_modules/Question_Bank_Create_Questions.de.md#ai_grading). Den ganzen Weg von der Freitextfrage bis zum Feedback der Lernenden zeigt die Anleitung [Wie gebe ich Lernenden KI-Feedback auf Freitextantworten im Quiz?](../../../manual_how-to/ai_essay/ai_essay.de.md)
 
@@ -45,19 +45,19 @@ Die zulässige Wortzahl für das KI-Feedback legt die System-Administration im K
 
 ### Einwilligung zur KI-Korrektur [:octicons-tag-16:{ title="ab Release 21.1 (OO-9784)" }](https://track.frentix.com/issue/OO-9784){:target="_blank"} {: #ai_consent}
 
-Bevor die KI Freitextantworten von Lernenden korrigiert, fragt OpenOlat sie um Erlaubnis. Nach einem Klick auf "Quiz starten" erscheint über der ersten Frage der Dialog "KI-Korrektur", sofern das Quiz mindestens eine Freitextfrage mit Bewertungs-Kit enthält und die Person im Tab "KI-Einstellungen" ihrer persönlichen Einstellungen keine Wahl gespeichert hat. Der Dialog sagt, dass das Quiz Freitextantworten mit KI korrigiert und dass das KI-Feedback ein Vorschlag ist, keine Note. Ausserdem nennt er die Vorgabe der Institution.
+Bevor die KI Freitextantworten von Lernenden korrigiert, fragt OpenOlat sie um Erlaubnis. Nach einem Klick auf "Quiz starten" erscheint über der ersten Frage der Dialog "KI-Korrektur", sofern das Quiz mindestens eine Freitextfrage mit Bewertungs-Kit enthält und die Person im Segment "KI-Einstellungen" ihrer persönlichen Einstellungen keine Wahl gespeichert hat. Der Dialog sagt, dass das Quiz Freitextantworten mit KI korrigiert und dass das KI-Feedback ein Vorschlag ist, keine Note. Ausserdem nennt er die Vorgabe der Institution.
 
 ![Dialog KI-Korrektur mit dem Hinweis auf die Vorgabe der Institution und den markierten Schaltflächen Einmal erlauben, Immer erlauben und Jetzt nicht](../assets/content_editor_ai_consent_dialog_v1_de.png){ class="shadow lightbox" title="Dialog KI-Korrektur beim Start eines Quiz · 2026.10.20" }
 
 * **"Einmal erlauben"**: Die KI korrigiert die Antworten in diesem Versuch. OpenOlat speichert nichts.
-* **"Immer erlauben"**: Die KI korrigiert die Antworten, und OpenOlat speichert im Tab "KI-Einstellungen" die Wahl "Ein". Der Dialog erscheint danach nicht mehr.
+* **"Immer erlauben"**: Die KI korrigiert die Antworten, und OpenOlat speichert im Segment "KI-Einstellungen" die Wahl "Ein". Der Dialog erscheint danach nicht mehr.
 * **"Jetzt nicht"**: In diesem Versuch erscheint kein KI-Feedback. OpenOlat speichert nichts. Wer den Dialog mit dem Kreuz oben rechts oder mit der Escape-Taste schliesst, wählt ebenfalls "Jetzt nicht".
 
 Hervorgehoben ist "Einmal erlauben", wenn die Vorgabe der Administration "ein" lautet, sonst "Jetzt nicht". Solange nichts gespeichert ist, erscheint der Dialog bei jedem neuen Versuch wieder, auch nach einem Klick auf "Neuer Versuch". Ohne Erlaubnis beantworten Lernende die Freitextfragen wie gewohnt, es erscheint nur kein KI-Feedback.
 
-"Immer erlauben" machen Lernende rückgängig, indem sie im Tab "KI-Einstellungen" wieder "Vorgabe (ein)" oder "Vorgabe (aus)" wählen. Mit "Aus" schalten sie das KI-Feedback dort ganz aus. Sie finden den Tab unter:<br>
-`Persönliches Menü > Einstellungen > Tab "KI-Einstellungen"`<br>
-Mehr dazu: [Tab KI-Einstellungen](../../personal_menu/Settings.de.md#tab_ai_settings)
+"Immer erlauben" machen Lernende im Segment "KI-Einstellungen" rückgängig: Sie wählen wieder die Vorgabe, je nach Instanz als "Vorgabe (ein)" oder "Vorgabe (aus)" beschriftet, und klicken auf "Speichern". Danach erscheint der Dialog wieder. Mit "Aus" schalten sie das KI-Feedback dort ganz aus. Sie finden das Segment unter:<br>
+`Persönliches Menü > Einstellungen > Segment "KI-Einstellungen"`<br>
+Mehr dazu: [Segment "KI-Einstellungen"](../../personal_menu/Settings.de.md#tab_ai_settings)
 
 [Zum Seitenanfang ^](#quiz_ai_feedback)
 

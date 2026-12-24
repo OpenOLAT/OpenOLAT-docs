@@ -21,9 +21,9 @@ Bitte nicht stören: Wählen Sie diesen Status, wenn Sie beschäftigt sind und n
 ![Symbol "Nicht verfügbar"](assets/notavailable.png)
 Nicht verfügbar: Wählen Sie diesen Status, wenn Sie nicht wollen, dass andere Benutzer:innen Sie kontaktieren. Für andere Benutzer:innen sieht es aus, als wären Sie offline. Sie erhalten Nachrichten trotzdem als Briefsymbol und können bei Bedarf auf Nachrichten antworten.
 
-Durch einen Klick auf das runde Symbol können Sie Ihren Instant-Messaging-Status wechseln. So signalisieren Sie anderen OpenOlat-Benutzer:innen, ob Sie für den Chat verfügbar sind oder nicht. Während Sie einen Test lösen, wird Ihr Status automatisch auf "Bitte nicht stören" gesetzt. Sie können erst nach dem Beenden des Tests wieder chatten.
+Durch einen Klick auf das runde Status-Symbol rechts oben können Sie Ihren Instant-Messaging-Status wechseln. So signalisieren Sie anderen OpenOlat-Benutzer:innen, ob Sie für den Chat verfügbar sind oder nicht. Während Sie einen Test lösen, wird Ihr Status automatisch auf "Bitte nicht stören" gesetzt. Sie können erst nach dem Beenden des Tests wieder chatten.
 
-Beim ersten Einloggen starten Sie mit dem Status, den Ihre Systemadministrator:innen als Standard festgelegt haben: [Modul Instant-Messaging](../../manual_admin/administration/Instant_Messaging.de.md). Danach gilt nach jedem Einloggen der Status, den Sie zuletzt gewählt haben, über das runde Symbol oder unter `Persönliches Menü > Einstellungen > Tab "Instant-Messaging"` (siehe unten "Persönliche Chat-Einstellungen"). [:octicons-tag-16:{ title="ab Release 21.0 (OO-9466)" }](https://track.frentix.com/issue/OO-9466)
+Beim ersten Einloggen starten Sie mit dem Status, den Ihre Systemadministrator:innen als Standard festgelegt haben: [Modul Instant-Messaging](../../manual_admin/administration/Instant_Messaging.de.md). Danach gilt nach jedem Einloggen der Status, den Sie zuletzt gewählt haben, über das runde Symbol oder unter `Persönliches Menü > Einstellungen > Segment "Instant-Messaging"` (siehe unten "Persönliche Chat-Einstellungen"). [:octicons-tag-16:{ title="ab Release 21.0 (OO-9466)" }](https://track.frentix.com/issue/OO-9466)
 
 ## Nachrichten senden {: #send}
 
@@ -55,7 +55,7 @@ An verschiedenen Orten in OpenOlat gibt es Chaträume, z.B. im Kurs und in der G
 
 ## Persönliche Chat-Einstellungen {: #settings}
 
-Im Tab "Instant-Messaging" der [persönlichen Einstellungen](../personal_menu/Settings.de.md#tab_instant-messaging) legen Sie fest, ob andere Benutzer:innen Sie kontaktieren dürfen. Wenn Sie keine Nachrichten von anderen Benutzer:innen empfangen wollen, schalten Sie diese Funktion aus. Der Kontaktlink in der Visitenkarte wird dann entfernt. In diesem Fall können Sie nur von Kurs- und Gruppenmitgliedern Kurznachrichten empfangen.
+Im Segment "Instant-Messaging" der [persönlichen Einstellungen](../personal_menu/Settings.de.md#tab_instant-messaging) legen Sie fest, ob andere Benutzer:innen Sie kontaktieren dürfen. Möchten Sie Kurznachrichten nur von Kurs- und Gruppenmitgliedern empfangen, schalten Sie "Kurznachrichten von allen Benutzer:innen empfangen" aus. Der Kontaktlink in der Visitenkarte wird dann entfernt.
 
 **Nach dem Einloggen ist mein Status:**<br>
 Hier wählen Sie zwischen "Verfügbar", "Bitte nicht stören" und "Nicht verfügbar". Dieser Status ist nach dem Login aktiv. Ändern Sie Ihren Status über das runde Status-Symbol rechts oben, übernimmt OpenOlat die Änderung auch in diese Einstellung: Beim nächsten Login gilt der zuletzt gewählte Status.

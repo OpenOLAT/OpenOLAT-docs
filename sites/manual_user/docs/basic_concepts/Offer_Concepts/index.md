@@ -38,7 +38,9 @@ Groups have offers too. Users do not find a bookable group in the catalog but un
 In the catalog, an offer appears as a card or as a row of the list view. In addition, there are rules that are not visible in the catalog: when and where the offer appears.
 
 Which details a card shows is defined uniformly for all cards by system administrators in the system administration:<br>
-`Administration > Modules > Catalog > Tab Layout > Section Launchers`
+`Administration > Modules > Catalog > Segment "Layout" > Section "Launchers"`
+
+The title always appears, the other details are available for selection:
 
 * Implementation format
 * Certificate
@@ -65,7 +67,7 @@ OpenOlat has an internal and an external catalog. You determine whether an offer
 
 The catalog shows offers of courses and of implementations. An implementation is the concrete run of an educational offer with a period, a place and members, for example a course that takes place in spring and once more in autumn. You plan implementations in the [Course Planner](../../area_modules/Course_Planner/index.md), the module with which an organisation plans its educational offering.
 
-The catalog is divided into sections, the launchers. Which launchers exist and by which rules they show offers is defined by system administrators, see [Tab Launch page (Administration manual)](../../../manual_admin/administration/Modules_Catalog_2.0.md#tab_start_page). The catalog then compiles the offers dynamically and assigns them to the launchers. You do not choose a launcher in the offer itself. As the owner of a course, you influence the assignment through the subjects in the metadata of the course: taxonomy launchers show folders that correspond to specific taxonomy levels, and in them the courses and learning resources assigned to that level.
+The catalog is divided into sections, the launchers. Which launchers exist and by which rules they show offers is defined by system administrators, see [segment "Launch page" (Administration manual)](../../../manual_admin/administration/Modules_Catalog_2.0.md#tab_start_page). The catalog then compiles the offers dynamically and assigns them to the launchers. You do not choose a launcher in the offer itself. As the owner of a course, you influence the assignment through the subjects in the metadata of the course: taxonomy launchers show folders that correspond to specific taxonomy levels, and in them the courses and learning resources assigned to that level.
 
 An offer also appears in several launchers of the catalog, for example in a launcher "Popular courses" and in a launcher that compiles courses thematically based on a specific taxonomy.
 
