@@ -35,7 +35,7 @@ If the module "Microsoft Teams" is switched on as well, permissions for Teams ar
 
 !!! tip "Tip"
 
-    With "Office for the web", your users edit Word, Excel and PowerPoint files directly in the browser. It has its own configuration, independent of the app from the cloud login. You switch it on in the system administration under `Administration > External tools > Document editors`, tab "Office for the web", see [External tools: Document editors](External_Tools_Document_Editors.md).
+    With "Office for the web", your users edit Word, Excel and PowerPoint files directly in the browser. It has its own configuration, independent of the app from the cloud login. You switch it on in the system administration under `Administration > External tools > Document editors > Segment "Office for the web"`, see [External tools: Document editors](External_Tools_Document_Editors.md).
 
 
 ### Configuration of Microsoft SharePoint integration {: #sharepoint_config}

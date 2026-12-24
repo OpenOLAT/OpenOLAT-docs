@@ -114,7 +114,7 @@ Diese Funktionen müssen nach dem Update in der System-Administration aktiviert 
 
 [KI: Vorgabe für Personen](administration/External_Tools_AI.de.md#ai_user_default){ .oo-mh-new__title }
 
-`Administration > Externe Werkzeuge > KI-Modul > Tab "KI-Funktionen"`
+`Administration > Externe Werkzeuge > KI-Modul > Segment "KI-Funktionen"`
 
 [Release Notes: KI-Einstellungen](../release_notes/Release_notes_21.1.de.md#ki-einstellungen-kontrolle-uber-automatische-ki-funktionen){ .oo-mh-new__rn }
 
@@ -134,7 +134,7 @@ Diese Funktionen müssen nach dem Update in der System-Administration aktiviert 
 
 [Debitorennummer](administration/Modules_Organisations.de.md#customer_number){ .oo-mh-new__title }
 
-`Administration > Module > Organisationen > Tab "Konfiguration"`
+`Administration > Module > Organisationen > Segment "Konfiguration"`
 
 [Release Notes: Debitorennummer](../release_notes/Release_notes_21.1.de.md#debitorennummer){ .oo-mh-new__rn }
 

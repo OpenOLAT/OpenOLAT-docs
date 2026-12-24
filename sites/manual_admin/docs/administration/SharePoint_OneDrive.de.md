@@ -35,7 +35,7 @@ Ist auch das Modul "Microsoft Teams" eingeschaltet, kommen Berechtigungen für T
 
 !!! tip "Tipp"
 
-    Mit "Office for the web" bearbeiten Ihre Benutzer:innen Word-, Excel- und PowerPoint-Dateien direkt im Browser. Es hat eine eigene Konfiguration, unabhängig von der App aus dem Cloud-Login. Sie schalten es in der System-Administration ein unter `Administration > Externe Werkzeuge > Dokumenteneditoren`, Tab "Office for the web", siehe [Externe Werkzeuge: Dokumenteneditoren](External_Tools_Document_Editors.de.md).
+    Mit "Office for the web" bearbeiten Ihre Benutzer:innen Word-, Excel- und PowerPoint-Dateien direkt im Browser. Es hat eine eigene Konfiguration, unabhängig von der App aus dem Cloud-Login. Sie schalten es in der System-Administration ein unter `Administration > Externe Werkzeuge > Dokumenteneditoren > Segment "Office for the web"`, siehe [Externe Werkzeuge: Dokumenteneditoren](External_Tools_Document_Editors.de.md).
 
 
 ### Konfiguration von Microsoft SharePoint Integration {: #sharepoint_config}

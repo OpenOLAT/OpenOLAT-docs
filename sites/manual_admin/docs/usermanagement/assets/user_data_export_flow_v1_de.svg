@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1225 580" width="1225" height="580" role="img" aria-labelledby="t d">
   <title id="t">Ablauf des Datenexports in OpenOlat nach Rollen</title>
-  <desc id="d">Drei Bahnen: Benutzerverwalter:in löst den Export in der Kontoverwaltung aus, OpenOlat erstellt die Datei im Hintergrund und mailt den Link an die auslösende Person, die betroffene Person lädt die Datei unter Einstellungen, Segment Personendaten herunter. Nur die betroffene Person hat Zugriff, die Datei wird nach einem Monat gelöscht.</desc>
+  <desc id="d">Drei Bahnen: Benutzerverwalter:in löst den Export in der Benutzerverwaltung aus, OpenOlat erstellt die Datei im Hintergrund und mailt den Link an die auslösende Person, die betroffene Person lädt die Datei unter Einstellungen, Segment Personendaten herunter. Nur die betroffene Person hat Zugriff, die Datei wird nach einem Monat gelöscht.</desc>
   <defs>
     <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
       <path d="M0 0 L10 5 L0 10 z" fill="#135E5F"/>
@@ -42,8 +42,9 @@
   <text x="36" y="437" class="laneSub">Inhaber:in des Kontos</text>
   <rect x="244" y="45" width="219" height="100" rx="8" fill="#FFFFFF" stroke="#209D9E" stroke-width="2"/>
   <text x="260" y="70" class="step">1  Konto öffnen</text>
-  <text x="260" y="91" class="label">Kontoverwaltung, Werkzeugleiste</text>
-  <text x="260" y="112" class="ui">«Daten exportieren»</text>
+  <text x="260" y="91" class="label">Benutzerverwaltung,</text>
+  <text x="260" y="112" class="label">Werkzeugleiste</text>
+  <text x="260" y="133" class="ui">«Daten exportieren»</text>
   <rect x="497" y="45" width="281" height="100" rx="8" fill="#FFFFFF" stroke="#209D9E" stroke-width="2"/>
   <text x="513" y="70" class="step">2  Elemente wählen</text>
   <text x="513" y="91" class="label">Dialog «Kontendaten von … exportieren»</text>

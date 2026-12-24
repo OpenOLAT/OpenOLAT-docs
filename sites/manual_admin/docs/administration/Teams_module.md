@@ -8,6 +8,8 @@ Microsoft Teams is the web conferencing solution from Microsoft. In courses and 
 You configure the module in the system administration under:<br>
 `Administration > External tools > Microsoft Teams`
 
+Above the view there are three buttons side by side, the segments "Configuration", "Online-meetings" and "Calendar". The active segment is highlighted, a click on another one switches the view below.
+
 ![Menu item Microsoft Teams under External tools: module switched on, enabled for five places, Online-Meetings without date/permanent set to Off, fields for access data made unreadable](assets/teams_module_overview_v1_en.png){ class="shadow lightbox" title="Microsoft Teams module in the system administration · 2026.11.27" }
 
 The section [Prerequisites](#prerequisites) describes the prerequisites for the connection to Microsoft 365. How owners and coaches create individual online meetings is described in the user manual in the chapter [Course Element "Microsoft Teams"](../../manual_user/learningresources/Course_Element_Microsoft_Teams.md). How the roles Organizer, Presenter and Attendee are assigned in a Teams meeting and what the moderator setting does is described there in the section [Roles in MS Teams](../../manual_user/learningresources/Course_Element_Microsoft_Teams.md#teams_roles).
@@ -18,7 +20,7 @@ The section [Prerequisites](#prerequisites) describes the prerequisites for the 
 
 Before you switch on the module, your organisation needs a tenant at Microsoft with the required Microsoft Teams licenses. The tenant is the Microsoft 365 environment of your organisation in Microsoft Entra ID, formerly Azure Active Directory.
 
-Microsoft Teams uses the same app at Microsoft as the login with the Microsoft account. The app is the registration of OpenOlat in the Microsoft Entra admin center, often called the Azure app. You set it up for the cloud login: in the system administration under `Administration > Login > Cloud login`, this connection is called "Microsoft Azure Active Directory", on the login page the entry is called "Microsoft Azure AD", see [Cloud login: Microsoft Azure Active Directory](Login_Cloud_Login.md#azure). OpenOlat needs no separate access data for Microsoft Teams, even if the tab "Configuration" shows such fields, see [Application (client) ID, Client secret, Tenant GUID](#tenant_credentials).
+Microsoft Teams uses the same app at Microsoft as the login with the Microsoft account. The app is the registration of OpenOlat in the Microsoft Entra admin center, often called the Azure app. You set it up for the cloud login: in the system administration under `Administration > Login > Cloud login`, this connection is called "Microsoft Azure Active Directory", on the login page the entry is called "Microsoft Azure AD", see [Cloud login: Microsoft Azure Active Directory](Login_Cloud_Login.md#azure). OpenOlat needs no separate access data for Microsoft Teams, even if the segment "Configuration" shows such fields, see [Application (client) ID, Client secret, Tenant GUID](#tenant_credentials).
 
 So that persons can open online meetings, they log in to OpenOlat with the Microsoft account of their organisation (login via "Microsoft Azure AD"). OpenOlat creates the online meetings via the programming interface of Microsoft (Microsoft Graph API) on behalf of the logged-in person. Anyone who logs in another way, for example with OpenOlat username and password, sees a notice at the online meeting that opening it requires the login with the Microsoft account.
 
@@ -36,15 +38,15 @@ If the module stays switched off because your organisation does not use Microsof
 
 ---
 
-## Tab "Configuration" [:octicons-tag-16:{ title="from Release 15.4 (OO-5124)" }](https://track.frentix.com/issue/OO-5124) {: #tab_config}
+## Configuration [:octicons-tag-16:{ title="from Release 15.4 (OO-5124)" }](https://track.frentix.com/issue/OO-5124) {: #tab_config}
 
-In the tab "Configuration", you switch Microsoft Teams on for the instance and define where and with which variants online meetings may be created and whether OpenOlat takes over their recordings.
+In the segment "Configuration", you switch Microsoft Teams on for the instance. You define where and with which variants online meetings may be created. You also define whether OpenOlat takes over their recordings.
 
 ### Configuration of Microsoft Teams integration {: #teams_config}
 
 The fields "Activate for" and "Online-Meetings without date/permanent" only appear when the module is switched on.
 
-![Module switched on, marked are Activate for with five places and Online-Meetings without date/permanent set to On, access data made unreadable](assets/teams_module_config_v1_en.png){ class="shadow lightbox" title="Tab Configuration in the Microsoft Teams module · 2026.10.02" }
+![Module switched on, marked are Activate for with five places and Online-Meetings without date/permanent set to On, access data made unreadable](assets/teams_module_config_v1_en.png){ class="shadow lightbox" title="Segment Configuration in the Microsoft Teams module · 2026.10.02" }
 
 #### Module "Microsoft Teams" {: #module_enabled}
 
@@ -58,12 +60,12 @@ Enables Microsoft Teams individually for the places where online meetings are cr
 
 Determines whether permanent reservations may be created in courses and groups. A permanent reservation is an online meeting without a start and an end. It is permanently open, but it does not appear in any calendar.<br>
 With "On" (default), the selection "Add online-meeting" offers the variant "Add permanent meeting room". With "Off", this variant is missing in the course element "Microsoft Teams", in the group tool "Microsoft Teams" and in the course tool "Teams". Every new online meeting then needs a start and an end and appears in the calendar. This helps organisations that want to plan all online meetings and keep track of them in the calendar.<br>
-Existing permanent reservations are kept when you set the option to "Off". They can still be opened, edited and saved without a date. The option only prevents new permanent reservations from being created.<br>
+Existing permanent reservations are kept when you set the option to "Off". They can still be opened, edited and saved without a date.<br>
 The BigBlueButton module has the same setting under the name "Online-Meetings without date", see [BigBlueButton module](BigBlueButton_module.md#tab_config).
 
 #### Application (client) ID, Client secret, Tenant GUID {: #tenant_credentials}
 
-The tab only shows these three fields if access data for a tenant is stored in the server configuration. OpenOlat only displays them: online meetings are created via the login of the person with their Microsoft account and the app from the cloud login, see [Prerequisites](#prerequisites). The app from the cloud login is decisive, even if these fields show a different application ID. The fields can only be changed in the server configuration.
+The segment only shows these three fields if access data for a tenant is stored in the server configuration. OpenOlat only displays them. Online meetings are created via the login of the person with their Microsoft account and the app from the cloud login, see [Prerequisites](#prerequisites). The app from the cloud login is decisive, even if these fields show a different application ID. The fields can only be changed in the server configuration.
 
 ### Meeting recording [:octicons-tag-16:{ title="from Release 21.1 (OO-9665)" }](https://track.frentix.com/issue/OO-9665) {: #meeting_recording}
 
@@ -74,7 +76,7 @@ If recordings of online meetings are to be available in OpenOlat and deleted aga
 
 The section only appears when the module is switched on. The four settings after the switch only appear when the function "Meeting recording" is switched on.
 
-![Meeting recording section with the function switched on, highlighting the four default settings for recording, recording start, automatic publishing and deletion period](assets/teams_module_recording_v2_en.png){ class="shadow lightbox" title="Section Meeting recording in the Configuration tab of the Microsoft Teams module · 2026.12.23" }
+![Meeting recording section with the function switched on, highlighting the four default settings for recording, recording start, automatic publishing and deletion period](assets/teams_module_recording_v2_en.png){ class="shadow lightbox" title="Section Meeting recording in the segment Configuration · 2026.12.23" }
 
 #### Feature "Meeting recording" {: #recording_enabled}
 
@@ -121,23 +123,25 @@ If Microsoft unexpectedly asks for the approval of an administrator at the login
 
 ---
 
-## Tab "Online-meetings" {: #tab_online-meetings}
+## Online-meetings {: #tab_online-meetings}
 
-In the tab "Online-meetings", you keep track of all Microsoft Teams online meetings in the instance and clean up meetings that are no longer needed.
+In the segment "Online-meetings", you keep track of all Microsoft Teams online meetings in the instance and clean up meetings that are no longer needed.
 
-The table shows "Name", "Without date", "Start", "End" and "Context" for each meeting. A click on the context opens the group or the course in which the meeting was created, and for a meeting from a course element it opens this course element directly. If an online meeting belongs neither to a course nor to a group, the column "Context" remains empty and offers no link. This applies to the online meetings that are created for an event via the option "Course events". Use the search to find individual meetings. With "Delete" you remove one meeting, or several selected meetings at once.
+The table shows "Name", "Without date", "Start", "End" and "Context" for each meeting. Use the search to find individual meetings. With "Delete" you remove one meeting, or several selected meetings at once. OpenOlat then also deletes the calendar entry and the recordings it has taken over.
 
-![All online meetings of the instance with the context as a link to the course or group and Delete in each row, for some of the meetings the context remains empty](assets/teams_module_meetings_v1_en.png){ class="shadow lightbox" title="Tab Online-meetings in the Microsoft Teams module · 2026.10.02" }
+A click on the context opens the group or the course in which the meeting was created. For a meeting from a course element, it opens this course element directly. For online meetings that are created via the option "Course events", the column "Context" remains empty.
+
+![All online meetings of the instance with the context as a link to the course or group and Delete in each row, for some of the meetings the context remains empty](assets/teams_module_meetings_v1_en.png){ class="shadow lightbox" title="Segment Online-meetings in the Microsoft Teams module · 2026.10.02" }
 
 ---
 
-## Tab "Calendar" {: #tab_calendar}
+## Calendar {: #tab_calendar}
 
-In the tab "Calendar", you see when many online meetings take place at the same time and detect bottlenecks early. The view opens in the week view and shows all Microsoft Teams online meetings with start and end. Permanent reservations do not appear here because they have no date.
+In the segment "Calendar", you see when many online meetings take place at the same time and detect bottlenecks early. The view opens in the week view and shows all Microsoft Teams online meetings with start and end. Permanent reservations do not appear here because they have no date.
 
-With "Month", "Week", "Day" and "Year" you switch the view, "Year" lists the online meetings of the year one below the other. With the arrows and "Today" you move through time.
+With "Month", "Week", "Day" and "Year" you switch the view. "Year" lists the online meetings of the year one below the other.
 
-![Week view with all Microsoft Teams online meetings, simultaneous meetings are shown side by side](assets/teams_module_calendar_v1_en.png){ class="shadow lightbox" title="Tab Calendar in the Microsoft Teams module · 2026.10.02" }
+![Week view with all Microsoft Teams online meetings, simultaneous meetings are shown side by side](assets/teams_module_calendar_v1_en.png){ class="shadow lightbox" title="Segment Calendar in the Microsoft Teams module · 2026.10.02" }
 
 ---
 

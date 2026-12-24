@@ -114,7 +114,7 @@ These functions have to be activated or configured in the system administration 
 
 [AI: Default for users](administration/External_Tools_AI.md#ai_user_default){ .oo-mh-new__title }
 
-`Administration > External tools > AI module > Tab "AI features"`
+`Administration > External tools > AI module > Segment "AI features"`
 
 [Release Notes: AI settings](../release_notes/Release_notes_21.1.md#ai-settings-control-over-automatic-ai-features){ .oo-mh-new__rn }
 
@@ -134,7 +134,7 @@ These functions have to be activated or configured in the system administration 
 
 [Customer number](administration/Modules_Organisations.md#customer_number){ .oo-mh-new__title }
 
-`Administration > Modules > Organisations > Tab "Configuration"`
+`Administration > Modules > Organisations > Segment "Configuration"`
 
 [Release Notes: Customer number](../release_notes/Release_notes_21.1.md#customer-number){ .oo-mh-new__rn }
 

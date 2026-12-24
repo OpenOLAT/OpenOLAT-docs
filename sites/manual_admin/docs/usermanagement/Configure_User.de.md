@@ -148,7 +148,7 @@ Wurde ein Einladungslink bereits versendet, zeigt eine Meldung dessen Gültigkei
 Hat die Person bereits ein Passwort, zeigt der Abschnitt "Lokale OpenOlat-Authentifizierung" die Aktionen "Passwort neu setzen" und "Passwortlink senden". Mit "Passwort neu setzen" legen Sie ein neues Passwort direkt fest, "Passwortlink senden" schickt der Person einen Link, mit dem sie es selbst neu setzt. Diese beiden Aktionen stehen nur Administrator:innen und Benutzerverwalter:innen zur Verfügung. Rollenverwalter:innen senden den Einladungslink, deaktivieren ihn und erstellen Zugangsdaten; nur bei [eingeladenen Konten](#account_type) setzen auch sie ein bestehendes Passwort neu oder senden einen Passwortlink.
 
 Wie lange ein Einladungslink gültig bleibt, legen Systemadministrator:innen in der System-Administration im Abschnitt "Gültigkeitsdauer der Logindaten" fest:<br>
-`Administration > Login > Selbstregistration`, Reiter "Konfiguration", siehe [Selbstregistration](../administration/Login_Self-Registration.de.md#tab_configuration).<br>
+`Administration > Login > Selbstregistration > Segment "Konfiguration"`, siehe [Selbstregistration](../administration/Login_Self-Registration.de.md#tab_configuration).<br>
 Massgebend ist dort das Feld "Gültigkeitsdauer in Stunden (REST)". Es gilt auch für den Passwortlink und auch dann, wenn die Selbstregistration ausgeschaltet ist.
 
 ![Sechs Schritte vom Senden des Einladungslinks bis zu den gespeicherten Zugangsdaten, aufgeteilt auf die verwaltende Rolle, OpenOlat und die Person](assets/user_management_invitation_link_flow_v1_de.svg){ class="shadow lightbox" title="Ablauf mit dem Einladungslink" }
@@ -402,7 +402,7 @@ Was die einzelnen Tabs und die übrigen Spalten zeigen, etwa die Spalte "Kalende
 
 Der Reiter "Korrekturaufträge" zeigt, welche Korrekturaufträge der Person als Korrektor:in zugewiesen sind.
 
-Den Reiter zeigt OpenOlat nur bei eingeschaltetem [Korrektur-Workflow](../administration/e-Assessment_Test.de.md#tab_correction-workflow), in der System-Administration unter `Administration > e-Assessment > Test`, Tab "Korrektur-Workflow", und nicht bei [eingeladenen Konten](#account_type) und Gastkonten. Ihn erreichen Administrator:innen, Benutzerverwalter:innen, Rollenverwalter:innen und Principals.
+Den Reiter zeigt OpenOlat nur bei eingeschaltetem [Korrektur-Workflow](../administration/e-Assessment_Test.de.md#tab_correction-workflow), in der System-Administration unter `Administration > e-Assessment > Test > Segment "Korrektur-Workflow"`. Bei [eingeladenen Konten](#account_type) und Gastkonten fehlt er. Ihn erreichen Administrator:innen, Benutzerverwalter:innen, Rollenverwalter:innen und Principals.
 
 [zum Seitenanfang ^](#user_configuration)
 

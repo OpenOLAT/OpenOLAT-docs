@@ -148,7 +148,7 @@ If an invitation link has already been sent, a message shows its validity period
 If the person already has a password, the "Local OpenOlat Authentication" section shows the actions "Reset password" and "Send password link". With "Reset password" you set a new password directly, "Send password link" sends the person a link with which they reset it themselves. These two actions are available only to administrators and user managers. Role managers send the invitation link, deactivate it and create login credentials; only for [invited accounts](#account_type) do they also reset an existing password or send a password link.
 
 System administrators define how long an invitation link remains valid in the system administration in the section "Validity period of the login data":<br>
-`Administration > Login > Self-registration`, tab "Configuration", see [Self-registration](../administration/Login_Self-Registration.md#tab_configuration).<br>
+`Administration > Login > Self-registration > Segment "Configuration"`, see [Self-registration](../administration/Login_Self-Registration.md#tab_configuration).<br>
 The decisive field there is "Validity period in hours (REST)". It also applies to the password link, and also when self-registration is switched off.
 
 ![Six steps from sending the invitation link to the saved login credentials, split across the administrating role, OpenOlat and the person](assets/user_management_invitation_link_flow_v1_en.svg){ class="shadow lightbox" title="Flow with the invitation link" }
@@ -402,7 +402,7 @@ What the individual tabs and the other columns show, for example the column "Cal
 
 The "Grading assignments" tab shows which grading assignments are assigned to the person as corrector.
 
-OpenOlat only shows the tab when the [correction workflow](../administration/e-Assessment_Test.md#tab_correction-workflow) is switched on, in the system administration under `Administration > e-Assessment > Test`, tab "Correction workflow", and not for [invited accounts](#account_type) and guest accounts. Administrators, user managers, role managers and principals reach it.
+OpenOlat only shows the tab when the [correction workflow](../administration/e-Assessment_Test.md#tab_correction-workflow) is switched on, in the system administration under `Administration > e-Assessment > Test > Segment "Correction workflow"`. It is missing for [invited accounts](#account_type) and guest accounts. Administrators, user managers, role managers and principals reach it.
 
 [To the top of the page ^](#user_configuration)
 

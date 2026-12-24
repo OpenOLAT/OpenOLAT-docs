@@ -8,6 +8,8 @@ Microsoft Teams ist die Webkonferenz-Lösung von Microsoft. In Kursen und Gruppe
 Sie konfigurieren das Modul in der System-Administration unter:<br>
 `Administration > Externe Werkzeuge > Microsoft Teams`
 
+Über der Ansicht stehen drei Schaltflächen nebeneinander, die Segmente "Konfiguration", "Online-Termine" und "Kalender". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter.
+
 ![Menüpunkt Microsoft Teams unter Externe Werkzeuge: Modul eingeschaltet, für fünf Orte freigegeben, Online-Termine ohne Datum/permanent auf Aus, Felder für Zugangsdaten unkenntlich](assets/teams_module_overview_v1_de.png){ class="shadow lightbox" title="Modul Microsoft Teams in der System-Administration · 2026.11.27" }
 
 Die Voraussetzungen für die Anbindung an Microsoft 365 beschreibt der Abschnitt [Voraussetzungen](#prerequisites). Wie Besitzer:innen und Betreuer:innen einzelne Online-Termine anlegen, steht im Benutzerhandbuch im Kapitel [Kursbaustein "Microsoft Teams"](../../manual_user/learningresources/Course_Element_Microsoft_Teams.de.md). Wie die Rollen Organizer, Presenter und Attendee in einem Teams-Meeting vergeben werden und was die Moderator-Einstellung bewirkt, steht dort im Abschnitt [Rollen in MS Teams](../../manual_user/learningresources/Course_Element_Microsoft_Teams.de.md#teams_roles).
@@ -18,7 +20,7 @@ Die Voraussetzungen für die Anbindung an Microsoft 365 beschreibt der Abschnitt
 
 Bevor Sie das Modul einschalten, braucht Ihre Organisation bei Microsoft einen Mandanten (Tenant) mit den erforderlichen Microsoft Teams Lizenzen. Der Mandant ist die Microsoft-365-Umgebung Ihrer Organisation in Microsoft Entra ID, dem früheren Azure Active Directory.
 
-Microsoft Teams nutzt dieselbe App bei Microsoft wie die Anmeldung mit dem Microsoft-Konto. Die App ist die Registrierung von OpenOlat im Microsoft Entra Admin Center, oft Azure-App genannt. Sie richten sie für den Cloud-Login ein: In der System-Administration unter `Administration > Login > Cloud-Login` heisst diese Anbindung "Microsoft Azure Active Directory", auf der Login-Seite heisst der Eintrag "Microsoft Azure AD", siehe [Cloud-Login: Microsoft Azure Active Directory](Login_Cloud_Login.de.md#azure). Eigene Zugangsdaten für Microsoft Teams braucht OpenOlat nicht, auch wenn der Tab "Konfiguration" solche Felder zeigt, siehe [Anwendungs-ID (Client), Geheimer Clientschlüssel, Tenant GUID](#tenant_credentials).
+Microsoft Teams nutzt dieselbe App bei Microsoft wie die Anmeldung mit dem Microsoft-Konto. Die App ist die Registrierung von OpenOlat im Microsoft Entra Admin Center, oft Azure-App genannt. Sie richten sie für den Cloud-Login ein: In der System-Administration unter `Administration > Login > Cloud-Login` heisst diese Anbindung "Microsoft Azure Active Directory", auf der Login-Seite heisst der Eintrag "Microsoft Azure AD", siehe [Cloud-Login: Microsoft Azure Active Directory](Login_Cloud_Login.de.md#azure). Eigene Zugangsdaten für Microsoft Teams braucht OpenOlat nicht, auch wenn das Segment "Konfiguration" solche Felder zeigt, siehe [Anwendungs-ID (Client), Geheimer Clientschlüssel, Tenant GUID](#tenant_credentials).
 
 Damit Personen Online-Termine eröffnen können, melden sie sich in OpenOlat mit ihrem Microsoft-Konto der Organisation an (Anmeldung über "Microsoft Azure AD"). OpenOlat erstellt die Online-Termine über die Programmierschnittstelle von Microsoft (Microsoft Graph API) im Namen der angemeldeten Person. Wer sich anders anmeldet, etwa mit OpenOlat-Benutzername und Passwort, sieht beim Online-Termin den Hinweis, dass das Eröffnen die Anmeldung mit dem Microsoft-Konto braucht.
 
@@ -36,15 +38,15 @@ Bleibt das Modul ausgeschaltet, weil Ihre Organisation Microsoft Teams in OpenOl
 
 ---
 
-## Tab "Konfiguration" [:octicons-tag-16:{ title="ab Release 15.4 (OO-5124)" }](https://track.frentix.com/issue/OO-5124) {: #tab_config}
+## Konfiguration [:octicons-tag-16:{ title="ab Release 15.4 (OO-5124)" }](https://track.frentix.com/issue/OO-5124) {: #tab_config}
 
-Im Tab "Konfiguration" schalten Sie Microsoft Teams für die Instanz ein und bestimmen, wo und mit welchen Varianten Online-Termine entstehen dürfen und ob OpenOlat ihre Aufzeichnungen übernimmt.
+Im Segment "Konfiguration" schalten Sie Microsoft Teams für die Instanz ein. Sie bestimmen, wo und mit welchen Varianten Online-Termine entstehen dürfen. Zudem legen Sie fest, ob OpenOlat ihre Aufzeichnungen übernimmt.
 
 ### Konfiguration der Microsoft-Teams-Integration {: #teams_config}
 
 Die Felder "Aktivieren für" und "Online-Termine ohne Datum/permanent" erscheinen erst, wenn das Modul eingeschaltet ist.
 
-![Modul eingeschaltet, markiert sind Aktivieren für mit fünf Orten und Online-Termine ohne Datum/permanent auf Ein, Zugangsdaten unkenntlich](assets/teams_module_config_v1_de.png){ class="shadow lightbox" title="Tab Konfiguration im Modul Microsoft Teams · 2026.10.02" }
+![Modul eingeschaltet, markiert sind Aktivieren für mit fünf Orten und Online-Termine ohne Datum/permanent auf Ein, Zugangsdaten unkenntlich](assets/teams_module_config_v1_de.png){ class="shadow lightbox" title="Segment Konfiguration im Modul Microsoft Teams · 2026.10.02" }
 
 #### Modul "Microsoft Teams" {: #module_enabled}
 
@@ -58,12 +60,12 @@ Gibt Microsoft Teams einzeln für die Orte frei, an denen Online-Termine entsteh
 
 Bestimmt, ob in Kursen und Gruppen permanente Reservierungen entstehen dürfen. Eine permanente Reservierung ist ein Online-Termin ohne Beginn und Ende: Er steht dauerhaft offen, erscheint aber in keinem Kalender.<br>
 Mit "Ein" (Standard) bietet die Auswahl "Online-Termin hinzufügen" die Variante "Permanente Reservierung hinzufügen" an. Mit "Aus" fehlt diese Variante im Kursbaustein "Microsoft Teams", im Gruppenwerkzeug "Microsoft Teams" und im Kurswerkzeug "Teams". Jeder neue Online-Termin braucht dann Beginn und Ende und erscheint im Kalender. Das hilft Organisationen, die alle Online-Termine planen und im Kalender überblicken wollen.<br>
-Bestehende permanente Reservierungen bleiben erhalten, wenn Sie die Option auf "Aus" stellen. Sie lassen sich weiterhin öffnen, bearbeiten und ohne Datum speichern. Die Option verhindert nur, dass neue permanente Reservierungen entstehen.<br>
+Bestehende permanente Reservierungen bleiben erhalten, wenn Sie die Option auf "Aus" stellen. Sie lassen sich weiterhin öffnen, bearbeiten und ohne Datum speichern.<br>
 Das Modul BigBlueButton kennt dieselbe Einstellung unter dem Namen "Online-Termine ohne Datum", siehe [Modul BigBlueButton](BigBlueButton_module.de.md#tab_config).
 
 #### Anwendungs-ID (Client), Geheimer Clientschlüssel, Tenant GUID {: #tenant_credentials}
 
-Diese drei Felder zeigt der Tab nur, wenn in der Serverkonfiguration Zugangsdaten zu einem Mandanten hinterlegt sind. OpenOlat zeigt sie nur an: Online-Termine entstehen über die Anmeldung der Person mit ihrem Microsoft-Konto und die App aus dem Cloud-Login, siehe [Voraussetzungen](#prerequisites). Massgebend ist die App aus dem Cloud-Login, auch wenn diese Felder eine andere Anwendungs-ID zeigen. Ändern lassen sich die Felder nur in der Serverkonfiguration.
+Diese drei Felder zeigt das Segment nur, wenn in der Serverkonfiguration Zugangsdaten zu einem Mandanten hinterlegt sind. OpenOlat zeigt sie nur an. Online-Termine entstehen über die Anmeldung der Person mit ihrem Microsoft-Konto und die App aus dem Cloud-Login, siehe [Voraussetzungen](#prerequisites). Massgebend ist die App aus dem Cloud-Login, auch wenn diese Felder eine andere Anwendungs-ID zeigen. Ändern lassen sich die Felder nur in der Serverkonfiguration.
 
 ### Terminaufzeichnung [:octicons-tag-16:{ title="ab Release 21.1 (OO-9665)" }](https://track.frentix.com/issue/OO-9665) {: #meeting_recording}
 
@@ -74,7 +76,7 @@ Sollen Aufzeichnungen von Online-Terminen in OpenOlat bereitstehen und nach Plan
 
 Der Abschnitt erscheint erst, wenn das Modul eingeschaltet ist. Die vier Einstellungen nach dem Schalter erscheinen erst, wenn die Funktion "Terminaufzeichnung" eingeschaltet ist.
 
-![Abschnitt Terminaufzeichnung mit eingeschalteter Funktion, hervorgehoben die vier Standardeinstellungen zu Terminaufzeichnung, Start der Aufzeichnung, automatischer Veröffentlichung und Löschfrist](assets/teams_module_recording_v2_de.png){ class="shadow lightbox" title="Abschnitt Terminaufzeichnung im Tab Konfiguration des Moduls Microsoft Teams · 2026.12.23" }
+![Abschnitt Terminaufzeichnung mit eingeschalteter Funktion, hervorgehoben die vier Standardeinstellungen zu Terminaufzeichnung, Start der Aufzeichnung, automatischer Veröffentlichung und Löschfrist](assets/teams_module_recording_v2_de.png){ class="shadow lightbox" title="Abschnitt Terminaufzeichnung im Segment Konfiguration · 2026.12.23" }
 
 #### Funktion "Terminaufzeichnung" {: #recording_enabled}
 
@@ -121,23 +123,25 @@ Verlangt Microsoft bei der Anmeldung über "Microsoft Azure AD" unerwartet die G
 
 ---
 
-## Tab "Online-Termine" {: #tab_online-meetings}
+## Online-Termine {: #tab_online-meetings}
 
-Im Tab "Online-Termine" behalten Sie alle Online-Termine von Microsoft Teams in der Instanz im Blick und räumen nicht mehr benötigte Termine auf.
+Im Segment "Online-Termine" behalten Sie alle Online-Termine von Microsoft Teams in der Instanz im Blick und räumen nicht mehr benötigte Termine auf.
 
-Die Tabelle zeigt je Termin "Name", "Ohne Datum", "Beginn", "Ende" und "Kontext". Ein Klick auf den Kontext öffnet die Gruppe oder den Kurs, in dem der Termin angelegt ist, bei einem Termin aus einem Kursbaustein direkt diesen Kursbaustein. Hängt ein Online-Termin weder an einem Kurs noch an einer Gruppe, bleibt die Spalte "Kontext" leer und bietet keinen Link. Das gilt für die Online-Termine, die über die Option "Kurs Termine" an einem Termin entstehen. Über die Suche finden Sie einzelne Termine. Mit "Löschen" entfernen Sie einen Termin, oder mehrere markierte Termine gesammelt.
+Die Tabelle zeigt je Termin "Name", "Ohne Datum", "Beginn", "Ende" und "Kontext". Über die Suche finden Sie einzelne Termine. Mit "Löschen" entfernen Sie einen Termin, oder mehrere markierte Termine gesammelt. OpenOlat löscht dabei auch den Kalendereintrag und die übernommenen Aufzeichnungen.
 
-![Alle Online-Termine der Instanz mit Kontext als Link zu Kurs oder Gruppe und Löschen je Zeile, bei einem Teil der Termine bleibt Kontext leer](assets/teams_module_meetings_v1_de.png){ class="shadow lightbox" title="Tab Online-Termine im Modul Microsoft Teams · 2026.10.02" }
+Ein Klick auf den Kontext öffnet die Gruppe oder den Kurs, in dem der Termin angelegt ist. Bei einem Termin aus einem Kursbaustein öffnet er direkt diesen Kursbaustein. Bei Online-Terminen, die über die Option "Kurs Termine" entstehen, bleibt die Spalte "Kontext" leer.
+
+![Alle Online-Termine der Instanz mit Kontext als Link zu Kurs oder Gruppe und Löschen je Zeile, bei einem Teil der Termine bleibt Kontext leer](assets/teams_module_meetings_v1_de.png){ class="shadow lightbox" title="Segment Online-Termine im Modul Microsoft Teams · 2026.10.02" }
 
 ---
 
-## Tab "Kalender" {: #tab_calendar}
+## Kalender {: #tab_calendar}
 
-Im Tab "Kalender" sehen Sie, wann viele Online-Termine gleichzeitig stattfinden, und erkennen Engpässe früh. Die Ansicht öffnet in der Woche und zeigt alle Online-Termine von Microsoft Teams mit Beginn und Ende. Permanente Reservierungen erscheinen hier nicht, weil sie kein Datum haben.
+Im Segment "Kalender" sehen Sie, wann viele Online-Termine gleichzeitig stattfinden, und erkennen Engpässe früh. Die Ansicht öffnet in der Woche und zeigt alle Online-Termine von Microsoft Teams mit Beginn und Ende. Permanente Reservierungen erscheinen hier nicht, weil sie kein Datum haben.
 
-Über "Monat", "Woche", "Tag" und "Jahr" wechseln Sie die Ansicht, "Jahr" listet die Online-Termine des Jahres untereinander auf. Mit den Pfeilen und "Heute" blättern Sie durch die Zeit.
+Über "Monat", "Woche", "Tag" und "Jahr" wechseln Sie die Ansicht. "Jahr" listet die Online-Termine des Jahres untereinander auf.
 
-![Ansicht Woche mit allen Online-Terminen von Microsoft Teams, gleichzeitige Termine stehen nebeneinander](assets/teams_module_calendar_v1_de.png){ class="shadow lightbox" title="Tab Kalender im Modul Microsoft Teams · 2026.10.02" }
+![Ansicht Woche mit allen Online-Terminen von Microsoft Teams, gleichzeitige Termine stehen nebeneinander](assets/teams_module_calendar_v1_de.png){ class="shadow lightbox" title="Segment Kalender im Modul Microsoft Teams · 2026.10.02" }
 
 ---
 

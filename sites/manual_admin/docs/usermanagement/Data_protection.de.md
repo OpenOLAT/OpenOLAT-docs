@@ -40,7 +40,7 @@ Für jedes Konto lässt sich ein Export der in OpenOlat hinterlegten Benutzerdat
 
 Am Export sind zwei Personen mit je eigenen Handlungen beteiligt: wer ihn auslöst, und die Person, deren Daten exportiert werden. Die Grafik zeigt, wer was tut und wo die Datei am Ende liegt.
 
-![Ablauf über drei Bahnen: Auslösen in der Benutzerverwaltung, Erstellen im Hintergrund, Abholen im Tab Personendaten](assets/user_data_export_flow_v1_de.svg){ class="shadow lightbox" title="Ablauf des Datenexports nach Rollen" }
+![Ablauf über drei Bahnen: Auslösen in der Benutzerverwaltung, Erstellen im Hintergrund, Abholen im Segment Personendaten](assets/user_data_export_flow_v1_de.svg){ class="shadow lightbox" title="Ablauf des Datenexports nach Rollen" }
 
 ### Export auslösen {: #export_trigger}
 
@@ -55,25 +55,25 @@ Der Export läuft im Hintergrund und kann mehrere Stunden dauern. Solange er lä
 
 Sobald der Export bereit ist, erhalten Sie als auslösende Person eine E-Mail mit dem Betreff «Export von "Vorname Nachname" ist fertig». Sie enthält den Link zu den Daten, der auch im Dialog unter "Link zu Daten" steht.
 
-Der Link führt die betroffene Person direkt zu ihrem Tab "Personendaten". Leiten Sie den Link an die Person weiter. Die betroffene Person selbst erhält keine E-Mail.
+Der Link führt die betroffene Person direkt zum Segment "Personendaten" ihrer Einstellungen. Leiten Sie den Link an die Person weiter. Die betroffene Person selbst erhält keine E-Mail.
 
 ### Export abholen {: #export_download}
 
 Die betroffene Person findet die Datei unter:<br>
-`Persönliches Menü > Einstellungen > Tab "Personendaten"`
+`Persönliches Menü > Einstellungen > Segment "Personendaten"`
 
-Dort steht die Schaltfläche "Dateien herunterladen" bereit. Die Datei heisst «Archive.zip» und enthält je gewähltem Element einen Ordner. Mehr zu diesem Tab: [Persönliche Konfiguration: Einstellungen](../../manual_user/personal_menu/Settings.de.md#tab_user_data)
+Dort steht die Schaltfläche "Dateien herunterladen" bereit. Die Datei heisst «Archive.zip» und enthält je gewähltem Element einen Ordner. Mehr zu diesem Segment: [Persönliche Konfiguration: Einstellungen](../../manual_user/personal_menu/Settings.de.md#tab_user_data)
 
 !!! info "Wichtig"
     Nur die betroffene Person kann die Datei herunterladen. Wer den Export ausgelöst hat, hat keinen Zugriff darauf, auch nicht in der Rolle Benutzerverwalter:in.
 
 Der Export bleibt einen Monat abrufbar. Danach löscht OpenOlat die Datei automatisch, und es ist ein neuer Export nötig.
 
-Benutzer:innen können den Export nicht selbst auslösen. Im Tab "Personendaten" steht ein Link, der eine E-Mail an den Support der Instanz öffnet. Damit fordern sie eine Übersicht ihrer Daten nach Artikel 15 DSGVO an.
+Benutzer:innen können den Export nicht selbst auslösen. Im Segment "Personendaten" steht ein Link, der eine E-Mail an den Support der Instanz öffnet. Damit fordern sie eine Übersicht ihrer Daten nach Artikel 15 DSGVO an.
 
 ### Daten, die exportiert werden können {: #exportable_data}
 
-Der Dialog führt die Elemente alphabetisch auf. Die Auswahl umfasst:
+Im Dialog stehen diese Elemente zur Auswahl:
 
 * Abonnements
 * Alle Dokumente im private / public Ordner
@@ -110,23 +110,23 @@ Der Dialog führt die Elemente alphabetisch auf. Die Auswahl umfasst:
 ### Drucken der Nutzungsbedingungen [:octicons-tag-16:{ title="ab Release 12.5 (OO-3521)" }](https://track.frentix.com/issue/OO-3521) {: #print_terms_of_use}
 
 Benutzer:innen drucken die Nutzungsbedingungen an zwei Stellen aus: beim Anmelden im Dialog "Nutzungsbedingungen", solange ihre Zustimmung aussteht, und danach jederzeit in den persönlichen Einstellungen:<br>
-`Persönliches Menü > Einstellungen > Tab "Nutzungsbedingungen"`
+`Persönliches Menü > Einstellungen > Segment "Nutzungsbedingungen"`
 
 Der Link «Drucken "Nutzungsbedingungen"» steht an beiden Stellen rechts unter dem Text der Nutzungsbedingungen.
 
-![Markierter Druck-Link rechts unter dem Bedingungstext, darunter Zustimmungsdatum und Schaltfläche Konto löschen beantragen](assets/data_protection_terms_settings_v1_de.png){ class="shadow lightbox" title="Tab Nutzungsbedingungen der persönlichen Einstellungen" }
+![Markierter Druck-Link rechts unter dem Bedingungstext, darunter Zustimmungsdatum und Schaltfläche Konto löschen beantragen](assets/data_protection_terms_settings_v1_de.png){ class="shadow lightbox" title="Segment Nutzungsbedingungen der persönlichen Einstellungen" }
 
 ### Löschung des eigenen Kontos beantragen [:octicons-tag-16:{ title="ab Release 13.2 (OO-3520)" }](https://track.frentix.com/issue/OO-3520) {: #request_account_deletion}
 
-Benutzer:innen, die den Nutzungsbedingungen nicht mehr zustimmen, beantragen mit der Schaltfläche "Konto löschen beantragen" die Löschung ihres Kontos. Die Schaltfläche steht neben dem Zustimmungsdatum unter:<br>
-`Persönliches Menü > Einstellungen > Tab "Nutzungsbedingungen"`
+Benutzer:innen, die den Nutzungsbedingungen nicht mehr zustimmen, beantragen mit der Schaltfläche "Konto löschen beantragen" die Löschung ihres Kontos. Die Schaltfläche steht unterhalb des Zustimmungsdatums in den persönlichen Einstellungen:<br>
+`Persönliches Menü > Einstellungen > Segment "Nutzungsbedingungen"`
 
 Nach dem Klick bestätigt OpenOlat mit "Die Anfrage wurde erfolgreich abgeschickt." Der Antrag geht als E-Mail an eine hinterlegte Adresse und nennt Konto-ID, Anmeldename und Namen. Das Konto löschen danach Administrator:innen in der Benutzerverwaltung, der Antrag selbst löst keine automatische Löschung aus.
 
 Die Schaltfläche erscheint nur, wenn die System-Administration diesen Weg freigegeben und eine Empfängeradresse hinterlegt hat:<br>
 `Administration > Module > Anfrage Konto löschen`
 
-Den Tab selbst beschreibt die Seite [Persönliche Konfiguration: Einstellungen](../../manual_user/personal_menu/Settings.de.md#tab_terms_of_use).
+Das Segment selbst beschreibt die Seite [Persönliche Konfiguration: Einstellungen](../../manual_user/personal_menu/Settings.de.md#tab_terms_of_use).
 
 ### Sichtbarkeit von E-Mail-Adressen in OpenOlat [:octicons-tag-16:{ title="ab Release 12.5 (OO-3518)" }](https://track.frentix.com/issue/OO-3518) {: #visibility_of_e-mail}
 

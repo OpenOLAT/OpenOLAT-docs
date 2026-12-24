@@ -40,7 +40,7 @@ The user data stored in OpenOlat can be exported for every account. The export s
 
 Two persons with their own actions are involved in the export: whoever triggers it, and the person whose data is exported. The diagram shows who does what and where the file ends up.
 
-![Sequence across three lanes: triggering in the user management, creation in the background, download in the User data tab](assets/user_data_export_flow_v1_en.svg){ class="shadow lightbox" title="Sequence of the user data export by role" }
+![Sequence across three lanes: triggering in the user management, creation in the background, download in the segment User data](assets/user_data_export_flow_v1_en.svg){ class="shadow lightbox" title="Sequence of the user data export by role" }
 
 ### Trigger the export {: #export_trigger}
 
@@ -55,25 +55,25 @@ The export runs in the background and can take several hours. While it is runnin
 
 As soon as the export is ready, you as the triggering person receive an email with the subject «The export for "First name Last name" is ready». It contains the link to the data, which is also shown in the dialog under "Link to the data".
 
-The link takes the person concerned directly to their "User data" tab. Forward the link to that person. The person concerned does not receive an email.
+The link takes the person concerned directly to the segment "User data" of their settings. Forward the link to that person. The person concerned does not receive an email.
 
 ### Download the export {: #export_download}
 
 The person concerned finds the file under:<br>
-`Personal menu > Settings > "User data" tab`
+`Personal menu > Settings > Segment "User data"`
 
-The "Download the data" button is available there. The file is called "Archive.zip" and contains one folder per selected element. More about this tab: [Personal Configuration: Settings](../../manual_user/personal_menu/Settings.md#tab_user_data)
+The "Download the data" button is available there. The file is called "Archive.zip" and contains one folder per selected element. More about this segment: [Personal Configuration: Settings](../../manual_user/personal_menu/Settings.md#tab_user_data)
 
 !!! info "Important"
     Only the person concerned can download the file. Whoever triggered the export has no access to it, not even in the role of user manager.
 
 The export stays available for one month. After that OpenOlat deletes the file automatically, and a new export is required.
 
-Users cannot trigger the export themselves. In the "User data" tab there is a link that opens an email to the support address of the instance. With it they request an overview of their data in accordance with Article 15 GDPR.
+Users cannot trigger the export themselves. In the segment "User data" there is a link that opens an email to the support address of the instance. With it they request an overview of their data in accordance with Article 15 GDPR.
 
 ### Data that can be exported {: #exportable_data}
 
-The dialog lists the elements alphabetically. The selection covers:
+These elements are available for selection in the dialog:
 
 * All documents in private and public folders
 * All profile data, including invisible ones
@@ -111,23 +111,23 @@ The dialog lists the elements alphabetically. The selection covers:
 ### Printing the Terms of Use [:octicons-tag-16:{ title="from Release 12.5 (OO-3521)" }](https://track.frentix.com/issue/OO-3521) {: #print_terms_of_use}
 
 Users print the terms of use in two places: when signing in, in the "Terms of use" dialog, as long as their consent is pending, and afterwards at any time in the personal settings:<br>
-`Personal menu > Settings > "Terms of use" tab`
+`Personal menu > Settings > Segment "Terms of use"`
 
 The link «Print "Terms of use"» is shown in both places on the right below the text of the terms of use.
 
-![Highlighted print link below the terms text on the right, below it the date of consent and the Ask to delete your account button](assets/data_protection_terms_settings_v1_en.png){ class="shadow lightbox" title="Terms of use tab of the personal settings" }
+![Highlighted print link below the terms text on the right, below it the date of consent and the Ask to delete your account button](assets/data_protection_terms_settings_v1_en.png){ class="shadow lightbox" title="Segment Terms of use of the personal settings" }
 
 ### Ask to delete your own account [:octicons-tag-16:{ title="from Release 13.2 (OO-3520)" }](https://track.frentix.com/issue/OO-3520) {: #request_account_deletion}
 
-Users who no longer agree to the terms of use request the deletion of their account with the "Ask to delete your account" button. The button is shown next to the date of consent under:<br>
-`Personal menu > Settings > "Terms of use" tab`
+Users who no longer agree to the terms of use request the deletion of their account with the "Ask to delete your account" button. The button is below the date of consent in the personal settings:<br>
+`Personal menu > Settings > Segment "Terms of use"`
 
 After the click, OpenOlat confirms with "The request was sent successfully." The request is sent as an email to a configured address and states the account ID, the login name and the name. Administrators then delete the account in the user management; the request itself does not trigger an automatic deletion.
 
 The button only appears if the system administration has enabled this option and configured a recipient address:<br>
 `Administration > Modules > Request account deletion`
 
-The tab itself is described on the page [Personal Configuration: Settings](../../manual_user/personal_menu/Settings.md#tab_terms_of_use).
+The segment itself is described on the page [Personal Configuration: Settings](../../manual_user/personal_menu/Settings.md#tab_terms_of_use).
 
 ### Visibility of email addresses in OpenOlat [:octicons-tag-16:{ title="from Release 12.5 (OO-3518)" }](https://track.frentix.com/issue/OO-3518) {: #visibility_of_e-mail}
 
