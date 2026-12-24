@@ -12,7 +12,9 @@ Controls | Course options and presets of new courses, for example the [tab "Term
 In the Module Course, you as a system administrator define which course options are available system-wide and with which presets new courses start. You find it in the system administration under:<br>
 `Administration > Modules > Course`
 
-## Tab Settings {: #settings}
+Above the view there are four buttons side by side, the segments "Settings", "Implementation formats", "Color categories" and "Style images". The active segment is highlighted, a click on another one switches the view below.
+
+## Settings {: #settings}
 
 You set the course options under "Module settings" and the presets for new courses under "Default settings". The third section, "Course related configuration", contains links to other menus.
 
@@ -32,7 +34,7 @@ The [assessable course elements](../../manual_user/learningresources/Assessment_
 
 Anyone who creates new courses starts with the values set here and does not have to adjust them in every course. The default settings apply to courses that are newly created after the change. Existing courses keep their settings, and a copy adopts the settings of the original.
 
-![Options under Display on info page and the roles that new courses display as teachers](assets/modules_course_settings_v2_en.png){ class="shadow lightbox" title="Settings tab in the Module Course · 2026.10.09" }
+![Options under Display on info page and the roles that new courses display as teachers](assets/modules_course_settings_v2_en.png){ class="shadow lightbox" title="Segment Settings in the Module Course · 2026.10.09" }
 
 #### Execution period {: #execution_period}
 
@@ -72,25 +74,25 @@ Two links lead to settings that concern courses but are located in other menus o
 ---
 
 
-## Tab Implementation formats [:octicons-tag-16:{ title="from Release 15.4 (OO-5236)" }](https://track.frentix.com/issue/OO-5236){:target="_blank"} {: #implementation_formats}
+## Implementation formats [:octicons-tag-16:{ title="from Release 15.4 (OO-5236)" }](https://track.frentix.com/issue/OO-5236){:target="_blank"} {: #implementation_formats}
 
 With implementation formats, course owners classify their courses, for example as "Lecture", "Self-study" or "Blended-learning". The formats you create here are available for selection in every course under:<br>
 `Course > Administration > Settings > Tab "Metadata"`
 
-![List of implementation formats with identifier, translation, CSS class and number of courses](assets/modules_course_implementation_formats_v1_en.png){ class="shadow lightbox" title="Implementation formats tab in the Module Course" }
+![List of implementation formats with identifier, translation, CSS class and number of courses](assets/modules_course_implementation_formats_v1_en.png){ class="shadow lightbox" title="Segment Implementation formats in the Module Course" }
 
 [To the top of the page ^](#course)
 
 ---
 
 
-## Tab Color categories [:octicons-tag-16:{ title="from Release 16.0 (OO-5544)" }](https://track.frentix.com/issue/OO-5544){:target="_blank"} {: #color_categories}
+## Color categories [:octicons-tag-16:{ title="from Release 16.0 (OO-5544)" }](https://track.frentix.com/issue/OO-5544){:target="_blank"} {: #color_categories}
 
 With color categories, authors mark course elements in color, for example so that course elements that belong together are recognizable as a group. A color category is a color with a name that you define here. Authors select it in the course editor in the ["Layout" tab](../../manual_user/learningresources/General_Configuration_of_Course_Elements.md#layout) of a course element under "Color category", and as the default for the whole course in the "Layout" tab of the course settings. A course element remembers its category: if you change the color of a category here, all course elements with this category show the new color.
 
 The list shows "Identifier", "Translation", "Status", "Color" and "CSS class" for each category. The CSS class is the technical name under which the theme displays the color; OpenOlat sets it to match the selected color. With the arrows under "Position" you change the order of the categories. With "Edit" you open a category. You remove categories that you created yourself with "Delete".
 
-![The eight supplied color categories with a color dot in the color of their name, CSS class o_swatch_… and an empty Delete column](assets/modules_course_color_categories_v2_en.png){ class="shadow lightbox" title="Color categories tab in the Module Course · 2026.12.18" }
+![The eight supplied color categories with a color dot in the color of their name, CSS class o_swatch_… and an empty Delete column](assets/modules_course_color_categories_v2_en.png){ class="shadow lightbox" title="Segment Color categories in the Module Course · 2026.12.18" }
 
 You create a new category with "Add category". The mandatory fields are "Identifier" and "Color". OpenOlat saves the category under the identifier; you define it once when you create the category. Under "Status" you switch the category on or off with "Enabled" or "Disabled". A disabled category disappears from the selection of the authors, and course elements with this category appear without color. In the "Translation" fields you enter the name for each language, for example under "Translation German (de)". The "Color" field opens a grid with each of the 14 colors of the [color chooser](../../manual_user/basic_concepts/Accessibility_Colors.md#color_chooser) and each theme color in five levels, for blue for example "Blue very light", "Blue light", "Blue medium", "Blue" and "Blue dark". The colors of the grid belong to every [theme](Customizing_Layout.md); the selected color therefore applies immediately. With "Edit" you open the same dialog as "Edit category". [:octicons-tag-16:{ title="from Release 21.2 (OO-9993)" }](https://track.frentix.com/issue/OO-9993)
 
@@ -104,11 +106,11 @@ A category created by hand in a release before 21.2 can carry its own CSS class 
 
 ---
 
-## Tab Style images {: #style_images}
+## Style images {: #style_images}
 
 Authors use the images listed here in the course editor in the "Layout" tab for the header of a course element. With a color category, they color the image differently.
 
-![Library of style images for designing the course elements](assets/modules_course_style_images_v1_en.png){ class="shadow lightbox" title="Style images tab in the Module Course" }
+![Library of style images for designing the course elements](assets/modules_course_style_images_v1_en.png){ class="shadow lightbox" title="Segment Style images in the Module Course" }
 
 [To the top of the page ^](#course)
 

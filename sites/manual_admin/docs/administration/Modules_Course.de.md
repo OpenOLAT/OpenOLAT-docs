@@ -12,7 +12,9 @@ Steuert | Kursoptionen und Voreinstellungen neuer Kurse, etwa den [Tab "Nutzungs
 Im Modul Kurs legen Sie als Systemadministrator:in fest, welche Kursoptionen systemweit zur Verfügung stehen und mit welchen Voreinstellungen neue Kurse starten. Sie finden es in der System-Administration unter:<br>
 `Administration > Module > Kurs`
 
-## Tab Einstellungen {: #settings}
+Über der Ansicht stehen vier Schaltflächen nebeneinander, die Segmente "Einstellungen", "Durchführungsformate", "Farbkategorien" und "Stil Bilder". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter.
+
+## Einstellungen {: #settings}
 
 Die Kursoptionen legen Sie unter "Moduleinstellungen" fest, die Voreinstellungen für neue Kurse unter "Standardeinstellungen". Der dritte Abschnitt, "Kursbezogene Konfiguration", enthält Links in andere Menüs.
 
@@ -32,7 +34,7 @@ Die [bewertbaren Kursbausteine](../../manual_user/learningresources/Assessment_o
 
 Wer neue Kurse anlegt, startet mit den Werten, die hier gesetzt sind, und muss sie nicht in jedem Kurs nachziehen. Die Standardeinstellungen gelten für Kurse, die nach der Änderung neu erstellt werden. Bestehende Kurse behalten ihre Einstellungen, und eine Kopie übernimmt die Einstellungen des Originals.
 
-![Optionen unter Auf Infoseite anzeigen und die Rollen, die neue Kurse als Dozierende anzeigen](assets/modules_course_settings_v2_de.png){ class="shadow lightbox" title="Tab Einstellungen im Modul Kurs · 2026.10.09" }
+![Optionen unter Auf Infoseite anzeigen und die Rollen, die neue Kurse als Dozierende anzeigen](assets/modules_course_settings_v2_de.png){ class="shadow lightbox" title="Segment Einstellungen im Modul Kurs · 2026.10.09" }
 
 #### Durchführungszeitraum {: #execution_period}
 
@@ -72,25 +74,25 @@ Zwei Links führen zu Einstellungen, die Kurse betreffen, aber in anderen Menüs
 ---
 
 
-## Tab Durchführungsformate [:octicons-tag-16:{ title="ab Release 15.4 (OO-5236)" }](https://track.frentix.com/issue/OO-5236){:target="_blank"} {: #implementation_formats}
+## Durchführungsformate [:octicons-tag-16:{ title="ab Release 15.4 (OO-5236)" }](https://track.frentix.com/issue/OO-5236){:target="_blank"} {: #implementation_formats}
 
 Mit Durchführungsformaten ordnen Kursbesitzer:innen ihre Kurse ein, zum Beispiel als "Präsenzveranstaltung", "Selbststudium" oder "Blended Learning". Die Formate, die Sie hier anlegen, stehen in jedem Kurs zur Wahl unter:<br>
 `Kurs > Administration > Einstellungen > Tab "Metadaten"`
 
-![Liste der Durchführungsformate mit Identifikator, Übersetzung, CSS Klasse und Anzahl Kurse](assets/modules_course_implementation_formats_v1_de.png){ class="shadow lightbox" title="Tab Durchführungsformate im Modul Kurs" }
+![Liste der Durchführungsformate mit Identifikator, Übersetzung, CSS Klasse und Anzahl Kurse](assets/modules_course_implementation_formats_v1_de.png){ class="shadow lightbox" title="Segment Durchführungsformate im Modul Kurs" }
 
 [Zum Seitenanfang ^](#course)
 
 ---
 
 
-## Tab Farbkategorien [:octicons-tag-16:{ title="ab Release 16.0 (OO-5544)" }](https://track.frentix.com/issue/OO-5544){:target="_blank"} {: #color_categories}
+## Farbkategorien [:octicons-tag-16:{ title="ab Release 16.0 (OO-5544)" }](https://track.frentix.com/issue/OO-5544){:target="_blank"} {: #color_categories}
 
 Mit Farbkategorien kennzeichnen Autor:innen Kursbausteine farbig, etwa damit zusammengehörige Bausteine als Gruppe erkennbar sind. Eine Farbkategorie ist eine Farbe mit einem Namen, den Sie hier festlegen. Autor:innen wählen sie im Kurseditor im [Tab "Layout"](../../manual_user/learningresources/General_Configuration_of_Course_Elements.de.md#layout) eines Kursbausteins unter "Farbkategorie", als Vorgabe für den ganzen Kurs im Tab "Layout" der Kurseinstellungen. Ein Kursbaustein merkt sich seine Kategorie: Ändern Sie hier die Farbe einer Kategorie, zeigen alle Kursbausteine mit dieser Kategorie die neue Farbe.
 
 Die Liste zeigt je Kategorie "Identifikator", "Übersetzung", "Status", "Farbe" und "CSS Klasse". Die CSS Klasse ist der technische Name, unter dem das Theme die Farbe darstellt; OpenOlat setzt sie passend zur gewählten Farbe. Mit den Pfeilen unter "Position" ändern Sie die Reihenfolge der Kategorien. Mit "Bearbeiten" öffnen Sie eine Kategorie. Kategorien, die Sie selbst angelegt haben, entfernen Sie mit "Löschen".
 
-![Die acht mitgelieferten Farbkategorien mit Farbpunkt in der Farbe ihres Namens, CSS Klasse o_swatch_… und leerer Spalte Löschen](assets/modules_course_color_categories_v2_de.png){ class="shadow lightbox" title="Tab Farbkategorien im Modul Kurs · 2026.12.18" }
+![Die acht mitgelieferten Farbkategorien mit Farbpunkt in der Farbe ihres Namens, CSS Klasse o_swatch_… und leerer Spalte Löschen](assets/modules_course_color_categories_v2_de.png){ class="shadow lightbox" title="Segment Farbkategorien im Modul Kurs · 2026.12.18" }
 
 Eine neue Kategorie legen Sie mit "Kategorie hinzufügen" an. Pflichtfelder sind "Identifikator" und "Farbe". Unter dem Identifikator speichert OpenOlat die Kategorie; Sie legen ihn einmal beim Anlegen fest. Unter "Status" schalten Sie die Kategorie mit "Aktiviert" oder "Deaktiviert" ein oder aus. Eine deaktivierte Kategorie verschwindet aus der Auswahl der Autor:innen, und Kursbausteine mit dieser Kategorie erscheinen farblos. In den Feldern "Übersetzung" tragen Sie den Namen je Sprache ein, etwa unter "Übersetzung Deutsch (de)". Das Feld "Farbe" öffnet ein Raster mit jeder der 14 Farben der [Farbauswahl](../../manual_user/basic_concepts/Accessibility_Colors.de.md#color_chooser) und jeder Themefarbe in fünf Stufen, am Beispiel Blau "Blau sehr hell", "Blau hell", "Blau mittel", "Blau" und "Blau dunkel". Die Farben des Rasters gehören zu jedem [Theme](Customizing_Layout.de.md); die gewählte Farbe gilt deshalb sofort. Mit "Bearbeiten" öffnen Sie denselben Dialog als "Kategorie bearbeiten". [:octicons-tag-16:{ title="ab Release 21.2 (OO-9993)" }](https://track.frentix.com/issue/OO-9993)
 
@@ -104,11 +106,11 @@ Eine selbst angelegte Kategorie aus einem Release vor 21.2 kann eine eigene CSS 
 
 ---
 
-## Tab Stil Bilder {: #style_images}
+## Stil Bilder {: #style_images}
 
 Die Bilder, die hier aufgelistet sind, verwenden Autor:innen im Kurseditor im Tab "Layout" für die Kopfzeile eines Kursbausteins. Mit einer Farbkategorie färben sie das Bild unterschiedlich ein.
 
-![Bibliothek der Stil Bilder für die Gestaltung der Kursbausteine](assets/modules_course_style_images_v1_de.png){ class="shadow lightbox" title="Tab Stil Bilder im Modul Kurs" }
+![Bibliothek der Stil Bilder für die Gestaltung der Kursbausteine](assets/modules_course_style_images_v1_de.png){ class="shadow lightbox" title="Segment Stil Bilder im Modul Kurs" }
 
 [Zum Seitenanfang ^](#course)
 

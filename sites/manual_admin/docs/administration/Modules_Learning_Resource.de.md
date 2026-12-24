@@ -13,15 +13,17 @@ Spezialität / Hinweis | In älteren Releases heisst der Menüpunkt "Repository"
 Im Modul Lernressource legen Systemadministrator:innen systemweite Einstellungen und Vorgaben für Kurse und andere Lernressourcen fest, etwa für Kommentar, Bewertung und das Beantragen der Mitgliedschaft. Sie finden das Modul in der System-Administration unter:<br>
 `Administration > Module > Lernressource`
 
-![Weg zum Modul Lernressource über die Einträge Module und Lernressource, im Tab Einstellungen hervorgehoben die Kontrollkästchen Kommentar, Bewertung und Mitgliedschaft beantragen](assets/modules_learning_resource_tab_settings_v3_de.png){ class="shadow lightbox" title="Tab Einstellungen im Modul Lernressource · 2026.12.22" }
+Über der Ansicht stehen zwei Schaltflächen nebeneinander, die Segmente "Einstellungen" und "Zugang". Das aktive Segment ist hervorgehoben, ein Klick auf das andere wechselt die Ansicht darunter.
+
+![Weg zum Modul Lernressource über die Einträge Module und Lernressource, im Segment Einstellungen hervorgehoben die Kontrollkästchen Kommentar, Bewertung und Mitgliedschaft beantragen](assets/modules_learning_resource_tab_settings_v3_de.png){ class="shadow lightbox" title="Segment Einstellungen im Modul Lernressource · 2026.12.22" }
 
 [Zum Seitenanfang ^](#learning_resource)
 
 ---
 
-## Tab Einstellungen {: #tab_settings}
+## Einstellungen {: #tab_settings}
 
-Der Tab "Einstellungen" enthält die Abschnitte Einstellungen, Standardeinstellung, Benachrichtigung und Standard-Rollenpriorität.
+Das Segment "Einstellungen" enthält die Abschnitte Einstellungen, Standardeinstellung, Benachrichtigung und Standard-Rollenpriorität.
 
 ### Abschnitt Einstellungen {: #section_settings}
 
@@ -35,11 +37,9 @@ Ist das Kontrollkästchen angekreuzt, sehen Teilnehmende unter "Kurse" die Vorau
 
 ### Kurssuche {: #course_search}
 
-Die [Kurssuche](../../manual_user/basic_concepts/Search_in_Course.de.md) wird pro Kurs konfiguriert, nicht in diesem Modul. Kursbesitzer:innen aktivieren sie unter `Kurs > Administration > Einstellungen > Tab "Toolbar"`. Danach erscheint der Button "Kurssuche" in der Toolbar des Kurses.
+Die [Kurssuche](../../manual_user/basic_concepts/Search_in_Course.de.md) aktivieren Kursbesitzer:innen pro Kurs unter `Kurs > Administration > Einstellungen > Tab "Toolbar"`, siehe [Toolbar](../../manual_user/learningresources/Course_Settings_Toolbar.de.md#show_icons). Danach erscheint der Button "Kurssuche" in der Toolbar des Kurses.
 
 ![Checkbox Kurssuche aktiviert und hervorgehoben](assets/modules_learning_resource_course_search_setting_v1_de.png){ class="shadow lightbox" title="Tab Toolbar der Kurseinstellungen" }
-
-Wie Kursbesitzer:innen die Kurssuche und die weiteren Werkzeuge der Toolbar aktivieren, beschreibt die Seite [Toolbar](../../manual_user/learningresources/Course_Settings_Toolbar.de.md#show_icons).
 
 [Zum Seitenanfang ^](#learning_resource)
 
@@ -90,13 +90,11 @@ Ob der Button erscheint, schalten Systemadministrator:innen in diesem Modul mit 
 Wählen Sie unter "Taxonomie" eine Taxonomie, steht ihre Struktur im Katalog zur Verfügung. Dafür muss die Taxonomie zuerst erarbeitet und eingerichtet sein.
 
 !!! tip "Grundlage"
-    Taxonomien erstellen Sie in der System-Administration unter `Administration > Module > Taxonomie`.
+    Taxonomien erstellen Sie in der System-Administration unter `Administration > Module > Taxonomie`, siehe [Modul Taxonomie](Modules_Taxonomy.de.md).
 
-Hier wählen Sie die Taxonomien des Katalogs. Das [Modul Katalog](Modules_Catalog_2.0.de.md#tab_settings) zeigt sie im Tab "Einstellungen" unter "Taxonomie" nur als Links an.
+Das [Modul Katalog](Modules_Catalog_2.0.de.md#tab_settings) zeigt die gewählten Taxonomien im Segment "Einstellungen" unter "Taxonomie" als Links an.
 
 Launcher sind die konfigurierbaren Abschnitte der Startseite des Katalogs; ein Launcher vom Typ "Taxonomieebene" zeigt die Ebenen einer Taxonomie ([Launchertyp "Taxonomieebene"](Modules_Catalog_2.0.de.md#tab_start_page)). Solange ein Launcher des Katalogs eine Taxonomie verwendet, bleibt sie hier gewählt. Beim Versuch, sie abzuwählen, erscheint die Meldung "Die Taxonomie wird noch in einem Launcher des Katalogs verwendet und kann daher nicht abgewählt werden."
-
-Wie Sie Taxonomien erstellen und konfigurieren, beschreibt die Seite [Modul Taxonomie](Modules_Taxonomy.de.md).
 
 [Zum Seitenanfang ^](#learning_resource)
 
@@ -106,7 +104,7 @@ Wie Sie Taxonomien erstellen und konfigurieren, beschreibt die Seite [Modul Taxo
 
 #### Teilnehmer:innen können austreten {: #allow_leaving_courses}
 
-Mit dieser Option geben Sie vor, ob Teilnehmende neue Kurse selbst verlassen dürfen. Bestehende Kurse behalten ihre Einstellung. Wie Teilnehmende einen Kurs verlassen, beschreibt [Zugangskonfiguration / Freigabe](../../manual_user/learningresources/Access_configuration.de.md#leave_learning_resource). Zur Wahl stehen:<br>
+Mit dieser Option geben Sie vor, ob Teilnehmende neue Kurse selbst verlassen dürfen. Wie Teilnehmende einen Kurs verlassen, beschreibt [Zugangskonfiguration / Freigabe](../../manual_user/learningresources/Access_configuration.de.md#leave_learning_resource). Zur Wahl stehen:<br>
 **Jederzeit**<br>
 **Nach Kursenddatum oder Status "Beendet"**<br>
 **Nie**
@@ -125,7 +123,7 @@ Besitzer:innen sollen erfahren, wenn sich der Status ihrer Lernressource ändert
 
 #### Abonnement {: #subscription}
 
-Mit dem Kontrollkästchen "Besitzer:innen über Statuswechsel für Lernressourcen benachrichtigen" legen Sie fest, ob OpenOlat das Abonnement für die Besitzer:innen gleich mit einrichtet, wenn im Autorenbereich ein neuer Kurs oder eine andere Lernressource entsteht. Bereits bestehende Abonnements bleiben davon unberührt.<br>
+Mit dem Kontrollkästchen "Besitzer:innen über Statuswechsel für Lernressourcen benachrichtigen" legen Sie fest, ob OpenOlat das Abonnement für die Besitzer:innen gleich mit einrichtet, wenn im Autorenbereich ein neuer Kurs oder eine andere Lernressource entsteht.<br>
 Alle bestehenden Abonnements schalten Sie mit den Buttons "Bestehende Abonnements aktivieren" und "Bestehende Abonnements deaktivieren" ein oder aus.
 
 [Zum Seitenanfang ^](#learning_resource)
@@ -136,27 +134,27 @@ Alle bestehenden Abonnements schalten Sie mit den Buttons "Bestehende Abonnement
 
 Diese Einstellung legt die Reihenfolge fest, in der die Rollen priorisiert werden, wenn ein Mitglied beim Zugriff auf die Lernressource mehrere Rollen hat. Die oberste Rolle in der Liste hat die höchste Priorität. Systemrollen haben immer eine niedrigere Priorität als Mitgliedsrollen.
 
-In der Liste stehen die Mitgliedsrollen Besitzer:in, Betreuer:in und Teilnehmer:in. Hat eine Person keine dieser Rollen, öffnet OpenOlat die Lernressource in einer Systemrolle. Deren Reihenfolge ist fest und lässt sich nicht ändern: Principal, Kursplaner:in, Lernressourcenverwalter:in, CPL Klassenlehrer:in, Administrator:in. Wer zum Beispiel ohne Mitgliedsrolle Principal und Lernressourcenverwalter:in ist, startet in der Rolle Principal und wechselt über den [Rollenwechsel](../../manual_user/learningresources/General_Information/index.de.md#role_change) in der Toolbar zur Rolle Lernressourcenverwalter:in.
+In der Liste stehen die Mitgliedsrollen Besitzer:in, Betreuer:in und Teilnehmer:in. Hat eine Person keine dieser Rollen, öffnet OpenOlat die Lernressource in einer Systemrolle. Deren Reihenfolge ist fest: Principal, Kursplaner:in, Lernressourcenverwalter:in, CPL Klassenlehrer:in (Klassenlehrer:in aus dem Course Planner), Administrator:in. Wer zum Beispiel ohne Mitgliedsrolle Principal und Lernressourcenverwalter:in ist, startet in der Rolle Principal und wechselt über den [Rollenwechsel](../../manual_user/learningresources/General_Information/index.de.md#role_change) in der Toolbar zur Rolle Lernressourcenverwalter:in.
 
 [Zum Seitenanfang ^](#learning_resource)
 
 ---
 
-## Tab Zugang {: #tab_accesss}
+## Zugang {: #tab_accesss}
 
-Der Tab "Zugang" enthält die Abschnitte Zugang und Status "Beendet".
+Das Segment "Zugang" enthält die Abschnitte Zugang und Status "Beendet".
 
 ### Abschnitt Zugang [:octicons-tag-16:{ title="ab Release 21.0 (OO-9576)" }](https://track.frentix.com/issue/OO-9576) {: #section_access}
 
 Wer in einem Kurs (einer Lernressource) Besitzer:in oder Betreuer:in ist, findet diese Lernressource im Bereich "Coaching". Unter "Meine Kurse" stehen nur die Lernressourcen, in denen die Person Teilnehmer:in ist. Im Abschnitt "Zugang" sehen Sie, wie die beiden Bereiche eingestellt sind, und blenden bei Bedarf einen Hinweis dazu ein.
 
-![Meine Kurse und Coaching (Coaching-Werkzeug) je aktiviert für registrierte Konten, darunter der Button Bereichseinstellungen öffnen](assets/modules_learning_resource_tab_access_v3_de.png){ class="shadow lightbox" title="Tab Zugang im Modul Lernressource · 2026.10.09" }
+![Meine Kurse und Coaching (Coaching-Werkzeug) je aktiviert für registrierte Konten, darunter der Button Bereichseinstellungen öffnen](assets/modules_learning_resource_tab_access_v3_de.png){ class="shadow lightbox" title="Segment Zugang im Modul Lernressource · 2026.10.09" }
 
 ### Hinweis in "Kurse" anzeigen {: #coaching_hint}
 
 Ist dieser Schalter eingeschaltet, erhalten Besitzer:innen und Betreuer:innen unter "Kurse" einen Hinweis zu den Auswirkungen der Zugangseinstellung.
 
-![Toggle-Button Hinweis in "Kurse" anzeigen eingeschaltet](assets/modules_learning_resource_tab_access_hint_v1_de.png){ class="shadow lightbox" title="Tab Zugang im Modul Lernressource" }
+![Toggle-Button Hinweis in "Kurse" anzeigen eingeschaltet](assets/modules_learning_resource_tab_access_hint_v1_de.png){ class="shadow lightbox" title="Segment Zugang im Modul Lernressource" }
 
 ![Hinweisbox für Betreuer:innen/Besitzer:innen mit dem Link Zum Coaching-Bereich](assets/Modules_Learning_Resource_user_hint_de_v1.png){ class="shadow lightbox" title="Bereich Kurse" }
 
@@ -167,7 +165,7 @@ Ob die Bereiche "Meine Kurse" und "Coaching" in der Hauptnavigation erscheinen u
 Über den Button "Bereichseinstellungen öffnen" gelangen Sie direkt zur Seite "Bereiche" der System-Administration:<br>
 `Administration > Customizing > Bereiche`
 
-Dort legen Sie die Reihenfolge der Bereiche in der Hauptnavigation fest und bestimmen, für welche Rollen sie sichtbar sind. Den Bereich "Meine Kurse" können Sie dort auch deaktivieren. Der Bereich "Coaching" bleibt dort eingeschaltet, solange "Meine Kurse" nur die Lernressourcen zeigt, in denen die Person Teilnehmer:in ist. So ist OpenOlat standardmässig eingestellt: Besitzer:innen und Betreuer:innen finden ihre Lernressourcen dann nur im Coaching, darum ist beim Bereich "Coaching" die Checkbox "Aktiviert" ausgegraut. Diese Grundeinstellung gehört zur Serverkonfiguration der Instanz, nicht zur System-Administration. Mehr dazu: [Customizing: Bereiche >](Customizing_Sites.de.md#sites)
+Dort legen Sie die Reihenfolge der Bereiche in der Hauptnavigation fest und bestimmen, für welche Rollen sie sichtbar sind. Den Bereich "Meine Kurse" können Sie dort auch deaktivieren. Beim Bereich "Coaching" ist die Checkbox "Aktiviert" ausgegraut, weil Besitzer:innen und Betreuer:innen ihre Lernressourcen standardmässig nur dort finden: "Meine Kurse" zeigt die Lernressourcen, in denen die Person Teilnehmer:in ist. Diese Grundeinstellung steht in der Serverkonfiguration; ändern kann sie, wer den Server Ihrer Instanz betreibt. Mehr dazu: [Customizing: Bereiche >](Customizing_Sites.de.md#sites)
 
 !!! note "Zugang zur Einstellung"
     Nur Systemadministrator:innen können diese Seite aufrufen und ändern.

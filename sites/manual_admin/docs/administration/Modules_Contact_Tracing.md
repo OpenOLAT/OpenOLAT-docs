@@ -36,17 +36,19 @@ OpenOlat stores the data in accordance with data protection regulations and dele
 
 ## Activation of the module {: #module_activation}
 
-In the tab "Configuration" you activate the module with "Contact tracing enabled" and set the "Retention period" and the "Default duration of stay". In the section "Questionnaire" you define the optional and mandatory fields, in the section "Messages and texts" the texts "Registration intro", "Registration confirmation mail" and "QR code instructions".
+As long as the module is switched off, the page only shows the configuration. There you activate the module with "Contact tracing enabled" and set the "Retention period" and the "Default duration of stay". In the section "Questionnaire" you define the optional and mandatory fields, in the section "Messages and texts" the texts "Registration intro", "Registration confirmation mail" and "QR code instructions".
 
-As soon as the module is activated, the tabs "Locations" and "Report" appear. In the tab "Locations" you add a single location with "Add location". The dialog "Create new location" contains the same entries as the columns of the template for the import (see below).
+As soon as the module is activated, there are three buttons side by side above the view, the segments "Configuration", "Locations" and "Report". The active segment is highlighted, a click on another one switches the view below.
+
+In the segment "Locations" you add a single location with "Add location". The dialog "Create new location" contains the same entries as the columns of the template for the import (see below). The "QR ID" is mandatory here; the buttons below it generate it for you.
 
 ![Fields Reference to Table, Seat number, QR ID with the buttons for generating the ID, QR Text and Guests](assets/Standort_hinzufuegen.png){ class="shadow lightbox" title="Dialog Create new location" }
 
 ## Import locations [:octicons-tag-16:{ title="from Release 15.3.1 (OO-5008)" }](https://track.frentix.com/issue/OO-5008){:target="_blank"} {: #import_locations}
 
-You capture many locations faster with an Excel list than one by one. In the tab "Locations", click "Import locations". In the step "Insert data", download the template next to the label "Template" via the link "Download Excel template". It contains the header row with the columns in the order the import requires: "Reference", "Title", "Building", "Room", "Sector", "Table", "Seat number", "Guest", "QR ID" and "QR Text". Below are two locations as an example. The column names appear in the language of your user interface. Under "Instructions", "Show sample" opens a completed example.
+You capture many locations faster with an Excel list than one by one. In the segment "Locations", click "Import locations". In the step "Insert data", download the template next to the label "Template" via the link "Download Excel template". It contains the header row with the columns in the order the import requires: "Reference", "Title", "Building", "Room", "Sector", "Table", "Seat number", "Guest", "QR ID" and "QR Text". Below are two locations as an example. The column names appear in the language of your user interface. Under "Instructions", "Show sample" opens a completed example.
 
-Enter your locations in the template, copy all rows except the header row and paste them into the field "Locations". In the columns "Seat number" and "Guest", enter "on" for yes or "off" for no. "QR ID" and "QR Text" are optional, you can format the QR Text with HTML. If the column "QR ID" stays empty, OpenOlat generates the ID according to the selection in the field "QR ID": "Generate numeric ID" or "Generate human readable ID".
+Enter your locations in the template, copy all rows except the header row and paste them into the field "Locations". In the columns "Seat number" and "Guest", enter "on" for yes or "off" for no. "QR ID" and "QR Text" are optional for the import, you can format the QR Text with HTML. If the column "QR ID" stays empty, OpenOlat generates the ID according to the selection in the field "QR ID": "Generate numeric ID" or "Generate human readable ID".
 
 In the step "Preview locations" you select the locations you import. New locations are preselected. If a location has a QR ID that already exists, the preview marks it with a warning triangle. If you select it, the import updates the existing location.
 

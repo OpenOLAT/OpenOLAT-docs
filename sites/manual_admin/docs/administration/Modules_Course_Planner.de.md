@@ -6,7 +6,7 @@ Name | Course Planner
 ---------|----------
 Verfügbar seit | Release 13.0 (OO-3288)
 Voreinstellung | eingeschaltet
-Steuert | Den Bereich "Course Planner" mit Produkten, Durchführungen und Kursplanung: [Course Planner: Übersicht](../../manual_user/area_modules/Course_Planner/index.de.md)<br>Die Freigabe der Reports des Course Planners über die REST-API für Konten externer Systeme: [Tab Reports über REST](#tab_reports_rest)
+Steuert | Den Bereich "Course Planner" mit Produkten, Durchführungen und Kursplanung: [Course Planner: Übersicht](../../manual_user/area_modules/Course_Planner/index.de.md)<br>Die Freigabe der Reports des Course Planners über die REST-API für Konten externer Systeme: [Segment "Reports über REST"](#tab_reports_rest)
 
 ## Wozu dient das Modul "Course Planner"? {: #purpose}
 
@@ -16,10 +16,12 @@ Mit dem Modul "Course Planner" richten Systemadministrator:innen die Kursplanung
 * die Voreinstellungen für neue Kurse und Durchführungen festlegen
 * die Rechte der Kursplaner:innen bestimmen
 * die Elementtypen einrichten
-* die Konten externer Systeme wählen, welche die Reports über die REST-API starten
+* die Konten externer Systeme wählen, welche die Reports über die REST-API starten, die Schnittstelle von OpenOlat für andere Systeme
 
 Sie finden das Modul in der System-Administration unter:<br>
 `Administration > Module > Course Planner`
+
+Ist das Modul eingeschaltet, stehen über der Ansicht vier Schaltflächen nebeneinander, die Segmente "Einstellungen", "Kursplaner:in", "Elementtypen" und "Reports über REST". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter.
 
 Im Course Planner ist ein Produkt die oberste Ebene: Es beschreibt ein Bildungsangebot mit seiner Struktur, etwa einen Lehrgang. Unter dem Produkt hängen die Durchführungen, unter einer Durchführung ihre Elemente, und in die Elemente sind die Kurse eingehängt.
 
@@ -28,23 +30,23 @@ Im Course Planner ist ein Produkt die oberste Ebene: Es beschreibt ein Bildungsa
 !!! info "frentix-Kund:innen"
     Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Aktivierung.
 
-Der Course Planner ist nach einer Neuinstallation eingeschaltet. Läuft Ihr OpenOlat nicht bei frentix, schalten Systemadministrator:innen ihn im Tab "Einstellungen" mit dem Schalter [Modul "Course Planner"](#enable_course_planner) selbst ein oder aus. Ist er eingeschaltet, zeigt der Bereich "Kurse" auf Wunsch auch die Produkte, siehe [Produkte in "Kurse"](#product_in_my_courses).
+Der Course Planner ist nach einer Neuinstallation eingeschaltet. Läuft Ihr OpenOlat nicht bei frentix, schalten Systemadministrator:innen ihn im Segment "Einstellungen" mit dem Schalter [Modul "Course Planner"](#enable_course_planner) selbst ein oder aus. Ist er eingeschaltet, zeigt der Bereich "Kurse" auf Wunsch auch die Produkte, siehe [Produkte in "Kurse"](#product_in_my_courses).
 
 [Zum Seitenanfang ^](#module_course_planner)
 
 ---
 
-## Tab Einstellungen {: #tab_course_planner}
+## Einstellungen {: #tab_course_planner}
 
-Im Tab "Einstellungen" schalten Systemadministrator:innen den Course Planner ein und legen fest, mit welchen Voreinstellungen neue Kurse und Durchführungen starten. Sie finden ihn in der System-Administration unter: `Administration > Module > Course Planner`. Neben "Einstellungen" erscheinen die Tabs "Kursplaner:in", "Elementtypen" und "Reports über REST", sobald das Modul eingeschaltet ist.
+Im Segment "Einstellungen" schalten Systemadministrator:innen den Course Planner ein und legen fest, mit welchen Voreinstellungen neue Kurse und Durchführungen starten.
 
-Fünf Einstiege öffnen dieselbe Liste der Produkte und Durchführungen:
+Fünf Einstiege öffnen dieselbe Liste der Produkte und Durchführungen, in der Oberfläche "Bildungsprodukte" genannt:
 
 * `Kurse > Bildungsprodukte` für Teilnehmer:innen
 * `Coaching > Bildungsprodukte` für Betreuer:innen und Kursbesitzer:innen
 * `Coaching > Personen > "Person" > Bildungsprodukte` als Betreuer:in oder Kursbesitzer:in
 * derselbe Weg `Coaching > Personen > "Person" > Bildungsprodukte` als Linienvorgesetzte:r oder Ausbildungsverantwortliche:r
-* `Benutzerverwaltung > "Person" > Bildungsprodukte` für Benutzerverwalter:innen, Rollenverwalter:innen, Administrator:innen und Principals
+* `Benutzerverwaltung > "Person" > Bildungsprodukte` für Benutzerverwalter:innen, Rollenverwalter:innen, Administrator:innen und Principals (Rolle mit lesendem Zugriff)
 
 Den ersten Einstieg, `Kurse > Bildungsprodukte`, schaltet die Option [Produkte in "Kurse"](#product_in_my_courses) ein oder aus.
 
@@ -54,7 +56,7 @@ Den ersten Einstieg, `Kurse > Bildungsprodukte`, schaltet die Option [Produkte i
 
 #### Modul "Course Planner" {: #enable_course_planner }
 
-Dieser Schalter schaltet das gesamte Modul ein oder aus. Ist er ausgeschaltet, blendet OpenOlat die übrigen Einstellungen dieses Tabs und die Tabs "Kursplaner:in", "Elementtypen" und "Reports über REST" aus.
+Dieser Schalter schaltet das gesamte Modul ein oder aus. Ist er ausgeschaltet, blendet OpenOlat die übrigen Einstellungen dieses Segments und die Segmente "Kursplaner:in", "Elementtypen" und "Reports über REST" aus.
 
 #### Produkte in "Kurse" {: #product_in_my_courses }
 
@@ -72,15 +74,15 @@ Von den im Modul "Taxonomie" erstellten Taxonomien können hier diejenigen ausge
 
 ### Standardeinstellungen [:octicons-tag-16:{ title="ab Release 21.1 (OO-9756)" }](https://track.frentix.com/issue/OO-9756){:target="_blank"} {: #default_settings}
 
-Neue Kurse und Durchführungen starten mit den Werten, die Sie hier einmal festlegen. Wer sie anlegt, muss sie nicht einzeln nachziehen. Die Standardwerte gelten für Kurse und Durchführungen, die nach der Änderung neu angelegt werden.
+Neue Kurse und Durchführungen starten mit den Werten, die Sie hier einmal festlegen. Die Standardwerte gelten für Kurse und Durchführungen, die nach der Änderung neu angelegt werden.
 
-![Standardeinstellungen mit dem Verwendungszweck für neue Kurse, den Optionen für die Infoseite und den Rollen für Lernen Sie Ihre Dozent:innen kennen](assets/modules_course_planner_settings_v1_de.png){ class="shadow lightbox" title="Tab Einstellungen im Modul Course Planner · 2026.10.09" }
+![Standardeinstellungen mit dem Verwendungszweck für neue Kurse, den Optionen für die Infoseite und den Rollen für Lernen Sie Ihre Dozent:innen kennen](assets/modules_course_planner_settings_v1_de.png){ class="shadow lightbox" title="Segment Einstellungen im Modul Course Planner · 2026.10.09" }
 
 #### Verwendungszweck für neue Kurse {: #default_purpose_new_courses }
 
 Ein Kurs ist entweder eigenständig oder für die Einbindung in ein Produkt vorgesehen. Hier legen Sie fest, welcher Verwendungszweck für einen neuen Kurs vorgewählt ist.<br>
 **Eigenständig**: Ein eigenständiger Kurs besitzt eine eigene Mitgliederverwaltung. Wie Teilnehmer:innen Zugang erhalten, legt im Kurs die Einstellung "Zugang für Teilnehmer:innen" im Tab "Freigabe" fest: Mit "Privat" tragen zum Beispiel Kursbesitzer:innen sie als Mitglied ein, mit "Buchbare und offene Angebote" buchen sie den Kurs selbst, etwa mit einem Zugangscode oder über den Katalog ([Zugangskonfiguration / Freigabe](../../manual_user/learningresources/Access_configuration.de.md)).<br>
-**Verwendung im Course Planner**: Wird der Kurs in ein Produkt eingebunden, vergibt und verwaltet der Course Planner die Mitgliedschaften. Der Kurs benötigt dann keine zweite, eigenständige Mitgliederverwaltung.
+**Verwendung im Course Planner**: Wird der Kurs in ein Produkt eingebunden, vergibt und verwaltet der Course Planner die Mitgliedschaften.
 
 !!! tip "Tipp"
 
@@ -88,7 +90,7 @@ Ein Kurs ist entweder eigenständig oder für die Einbindung in ein Produkt vorg
 
 #### Auf Infoseite anzeigen {: #default_display_on_info_page}
 
-Hier legen Sie fest, welche Abschnitte die Infoseite einer neuen Durchführung zeigt: "Gliederung", "Termine", "Lernen Sie Ihre Dozent:innen kennen" und "Zertifikat". Standardmässig sind alle vier Optionen gewählt. Für "Kreditpunkte" gibt es keinen Standardwert, die Option wird an jeder Durchführung einzeln gewählt.<br>
+Hier legen Sie fest, welche Abschnitte die Infoseite einer neuen Durchführung zeigt: "Gliederung", "Termine", "Lernen Sie Ihre Dozent:innen kennen" und "Zertifikat". Standardmässig sind alle vier Optionen gewählt. Die Option "Kreditpunkte" wählen Sie an jeder Durchführung einzeln.<br>
 "Lernen Sie Ihre Dozent:innen kennen" gilt für neue Durchführungen als gewählt, solange unter "Als Dozent:innen angezeigte Mitglieder" mindestens eine Rolle gewählt ist. Sollen neue Durchführungen ohne diesen Abschnitt starten, wählen Sie dort keine Rolle.
 
 #### Als Dozent:innen angezeigte Mitglieder {: #default_taught_by}
@@ -98,33 +100,34 @@ Wie die Anzeigeeinstellungen einer einzelnen Durchführung geändert werden, bes
 
 !!! info "Standardwerte für die Infoseite wirken nur auf neue Durchführungen"
 
-    Die beiden Standardwerte für die Infoseite gelten für Durchführungen und Elemente, die nach der Änderung angelegt werden. Bestehende Durchführungen behalten ihre eigene Einstellung, und eine Kopie übernimmt die Einstellung der Vorlage. Kurse übernehmen diese Werte nicht, ihre Standardwerte für die Infoseite legen Sie im [Modul Kurs](Modules_Course.de.md#default_settings) fest.
+    Die beiden Standardwerte für die Infoseite gelten für Durchführungen und Elemente, die nach der Änderung angelegt werden. Eine Kopie übernimmt die Einstellung der Vorlage. Die Standardwerte für die Infoseite von Kursen legen Sie im [Modul Kurs](Modules_Course.de.md#default_settings) fest.
 
 [Zum Seitenanfang ^](#module_course_planner)
 
 ---
 
-## Tab Kursplaner:in {: #tab_course_planner_role}
+## Kursplaner:in {: #tab_course_planner_role}
 
-Im Tab "Kursplaner:in" legen Sie fest, was Kursplaner:innen im Course Planner über die Mitglieder ihrer Produkte sehen: welche Spalten ihre Reports enthalten und ob sie die Kreditpunkte einer Person lesen. Der Tab zeigt oben die "Organisationsrolle" mit dem festen Wert "Kursplaner:in", darunter die Liste "Rechte". Er erscheint, sobald das Modul eingeschaltet ist.
+Im Segment "Kursplaner:in" legen Sie fest, was Kursplaner:innen im Course Planner über die Mitglieder ihrer Produkte sehen: welche Spalten ihre Reports enthalten und ob sie die Kreditpunkte einer Person lesen. Das Segment zeigt oben die "Organisationsrolle" (die Rolle, die ein Konto in einer Organisation hat) mit dem festen Wert "Kursplaner:in", darunter die Liste "Rechte". Es erscheint, sobald das Modul eingeschaltet ist.
 
 ### Rechte [:octicons-tag-16:{ title="ab Release 21.2 (OO-9985)" }](https://track.frentix.com/issue/OO-9985){:target="_blank"} {: #user_overview }
 
-Die Liste "Rechte" führt drei Häkchen: "Kursfortschritt und Status anzeigen", "Termine und Absenzen anzeigen" und "Kreditpunkte anzeigen". Standardmässig sind die ersten beiden gesetzt, "Kreditpunkte anzeigen" nicht.
+Die Liste "Rechte" führt drei Häkchen: "Kursfortschritt und Status anzeigen", "Termine und Absenzen anzeigen" und "Kreditpunkte anzeigen". Standardmässig sind die ersten beiden gesetzt.
 
 Die ersten beiden Rechte bestimmen, welche Spalten der [Report Buchungsaufträge](../../manual_user/area_modules/Reports_BookingOrders.de.md) im Course Planner enthält:
 
 - **Kursfortschritt und Status anzeigen**: die Spalten von "Punkte" bis "Letzter Besuch", darunter "Erfolgsstatus", "Fortschritt" und "Zertifikat".
 - **Termine und Absenzen anzeigen**: die Spalten "Einheiten", "Anwesend", "Unentschuldigt", "Entschuldigt" und "Dispensiert".
 
-Ist eines der beiden Rechte nicht gewählt, fehlen seine Spalten in allen Reports der Kategorie Buchungsaufträge.
+Die Auswahl gilt für alle Reports der Kategorie Buchungsaufträge.
 
-Ist "Kreditpunkte anzeigen" gesetzt, sehen Kursplaner:innen unter `Course Planner > Personen` in der Detailansicht einer Person den Tab "Kreditpunkte" und lesen dort ihre Kreditpunkte. Voraussetzung ist das eingeschaltete [Modul Kreditpunkte](e-Assessment_Credit_Points.de.md). Ohne Häkchen fehlt der Tab. Produktbesitzer:innen ohne die Rolle Kursplaner:in sehen den Tab auch mit Häkchen nicht. Das Häkchen gilt nur im Course Planner; das gleichnamige Recht für Betreuende im Coaching setzen Sie an der Organisation oder an einer Rolle. Mehr dazu unter [Course Planner: Personen](../../manual_user/area_modules/Course_Planner_People.de.md#tab_credit_points).
+Ist "Kreditpunkte anzeigen" gesetzt, sehen Kursplaner:innen unter `Course Planner > Personen` in der Detailansicht einer Person den Tab "Kreditpunkte" und lesen dort ihre Kreditpunkte. Voraussetzung ist das eingeschaltete [Modul Kreditpunkte](e-Assessment_Credit_Points.de.md). Das Häkchen gilt für Personen mit der Rolle Kursplaner:in und nur im Course Planner; das gleichnamige Recht für Betreuende im Coaching setzen Sie an der Organisation oder an einer Rolle, siehe [Modul Organisationen](Modules_Organisations.de.md#rights_linemanager). Mehr dazu unter [Course Planner: Personen](../../manual_user/area_modules/Course_Planner_People.de.md#tab_credit_points).
 
 [Zum Seitenanfang ^](#module_course_planner)
 
 ---
-## Tab Elementtypen {: #tab_element_types}
+
+## Elementtypen {: #tab_element_types}
 
 ### Übersicht der Elementtypen [:octicons-tag-16:{ title="ab Release 21.0 (OO-8924)" }](https://track.frentix.com/issue/OO-8924){:target="_blank"} {: #element_types_overview}
 
@@ -146,7 +149,7 @@ Die Übersichtstabelle zeigt alle angelegten Elementtypen. Ein Elementtyp wird �
 | #Eltern | Anzahl übergeordneter Elementtypen, die diesen Typ als Kindelement zulassen |
 | #Kinder | Anzahl der Elementtypen, die als Kindelemente dieses Typs definiert sind |
 
-![Übersichtstabelle der Elementtypen mit Verwendung, Unterelementen, Inhalt und Anzahl Verwendungen, darüber die Buttons zum Erstellen neuer Typen](assets/modules_course_planner_element_types_v2_de.png){ class="shadow lightbox" title="Tab Elementtypen im Modul Course Planner · 2026.10.09" }
+![Übersichtstabelle der Elementtypen mit Verwendung, Unterelementen, Inhalt und Anzahl Verwendungen, darüber die Buttons zum Erstellen neuer Typen](assets/modules_course_planner_element_types_v2_de.png){ class="shadow lightbox" title="Segment Elementtypen im Modul Course Planner · 2026.10.09" }
 
 
 [Zum Seitenanfang ^](#module_course_planner)
@@ -249,11 +252,11 @@ Kontext, Automatisierung und Zielstatus einer Regel stehen fest, im Dialog ände
 
 ---
 
-## Tab Reports über REST [:octicons-tag-16:{ title="ab Release 21.2 (OO-10065)" }](https://track.frentix.com/issue/OO-10065){:target="_blank"} {: #tab_reports_rest}
+## Reports über REST [:octicons-tag-16:{ title="ab Release 21.2 (OO-10065)" }](https://track.frentix.com/issue/OO-10065){:target="_blank"} {: #tab_reports_rest}
 
-Ein externes System, etwa eine Software, die Buchungen an das CRM weitergibt, holt die Reports des Course Planners regelmässig ab und braucht dafür nur Lesezugriff. Im Tab "Reports über REST" legen Systemadministrator:innen fest, welche Konten solcher Systeme die Reports des Course Planners über die REST-API starten. Ein Konto in dieser Liste erhält die Daten aller Produkte und [Zertifikatsprogramme](../../manual_user/area_modules/Course_Planner_Certification_Programs.de.md) des gesamten Systems und arbeitet ausschliesslich über die REST-API. Der Tab erscheint, sobald das Modul eingeschaltet ist.
+Ein externes System, etwa eine Software, die Buchungen an das CRM weitergibt, holt die Reports des Course Planners regelmässig ab und braucht dafür nur Lesezugriff. Im Segment "Reports über REST" legen Systemadministrator:innen fest, welche Konten solcher Systeme die Reports des Course Planners über die REST-API starten. Ein Konto in dieser Liste erhält die Daten aller Produkte und [Zertifikatsprogramme](../../manual_user/area_modules/Course_Planner_Certification_Programs.de.md) des gesamten Systems und arbeitet ausschliesslich über die REST-API. Das Segment erscheint, sobald das Modul eingeschaltet ist.
 
-Administrator:innen, Kursplaner:innen, Produktbesitzer:innen und Principals starten die Reports über die REST-API ohne Eintrag in dieser Liste. Sie arbeiten mit ihren eigenen Rechten und erhalten die Daten, die sie in OpenOlat sehen.
+Administrator:innen, Kursplaner:innen, Produktbesitzer:innen und Principals starten die Reports über die REST-API mit ihren eigenen Rechten und erhalten die Daten, die sie in OpenOlat sehen.
 
 ![Konten externer Systeme und Personen mit Reportrechten starten die Reports über die REST-API und erhalten unterschiedliche Daten](assets/modules_course_planner_reports_rest_v1_de.svg){ class="shadow lightbox" title="Reports des Course Planners über die REST-API · 2026.12.17" }
 
@@ -263,7 +266,14 @@ Die Liste zeigt je Konto "Nachname", "Vorname", "Benutzername", "E-Mail" und "Hi
 
 ### Konten hinzufügen {: #reports_rest_add}
 
-Mit dem Button "Benutzer:innen hinzufügen" öffnen Sie den Dialog "Benutzer:innen auswählen" und wählen ein oder mehrere Konten. OpenOlat nimmt ein Konto auf, wenn es sich ausschliesslich mit einem API-Schlüssel (in der Oberfläche "API-Key") anmeldet und als einzige Rolle Benutzer:in hat. Diese Regel schützt Personen vor dem Verlust ihres Zugangs: Ein Konto in dieser Liste meldet sich nur noch mit seinem API-Schlüssel an der REST-API an, die Anmeldung im Browser und über WebDAV ist gesperrt. Ein externes System erhält deshalb ein eigenes Konto, wie unter [Externes System anbinden](#reports_rest_connect) beschrieben. Beim Hinzufügen beendet OpenOlat die offenen Sitzungen des Kontos.
+Mit dem Button "Benutzer:innen hinzufügen" öffnen Sie den Dialog "Benutzer:innen auswählen" und wählen ein oder mehrere Konten. OpenOlat nimmt ein Konto auf, wenn beides zutrifft:
+
+- Es meldet sich ausschliesslich mit einem API-Schlüssel an (in der Oberfläche "API-Key").
+- Es hat als einzige Rolle Benutzer:in.
+
+!!! warning "Eigenes Konto für das externe System"
+
+    Ein Konto in dieser Liste meldet sich nur noch mit seinem API-Schlüssel an der REST-API an. Die Anmeldung im Browser und über [WebDAV](WebDAV.de.md) ist gesperrt, offene Sitzungen beendet OpenOlat beim Hinzufügen. Legen Sie deshalb ein eigenes Konto an, wie unter [Externes System anbinden](#reports_rest_connect) beschrieben.
 
 Ein Konto mit einer anderen Anmeldung oder einer weiteren Rolle weist OpenOlat ab und nennt den Grund:
 
@@ -282,12 +292,12 @@ So erhält ein externes System Zugang zu den Reports des Course Planners. Voraus
 `Benutzerverwaltung > Kontosuche`
 2. Öffnen Sie im Konto den Tab "Authentifizierungen", und erzeugen Sie mit "API-Key hinzufügen" einen API-Schlüssel. OpenOlat zeigt den Schlüssel nur einmal an. Übergeben Sie ihn dem externen System. Mehr dazu: [REST-API: API-Schlüssel für REST-Zugriff](REST_API.de.md#api_key)<br>
 `Benutzerverwaltung > "Konto der Person" > Tab "Authentifizierungen"`
-3. Öffnen Sie den Tab "Reports über REST", und nehmen Sie das Konto mit "Benutzer:innen hinzufügen" auf:<br>
-`Administration > Module > Course Planner > Tab "Reports über REST"`
+3. Öffnen Sie das Segment "Reports über REST", und nehmen Sie das Konto mit "Benutzer:innen hinzufügen" auf:<br>
+`Administration > Module > Course Planner > Segment "Reports über REST"`
 
 Das externe System startet mit diesem Schlüssel die Reports des Course Planners. Seine Reports stehen nur ihm selbst über die REST-API zur Verfügung, der Bereich "Generierter Report" im Course Planner zeigt die Reports aus der Oberfläche. OpenOlat löscht einen Report über die REST-API 2 Tage nach seinem Start. Ein Konto führt höchstens 3 Reports gleichzeitig aus; einen weiteren startet es, sobald einer davon fertig ist. Die Konten dieser Liste erhalten ausschliesslich die Reports des Course Planners.
 
-Welche Endpunkte die REST-API für die Reports anbietet, beschreibt ihre Dokumentation, siehe [REST-API: Dokumentation](REST_API.de.md#documentation).
+Welche Aufrufe die REST-API für die Reports anbietet, beschreibt ihre Dokumentation, siehe [REST-API: Dokumentation](REST_API.de.md#documentation).
 
 [Zum Seitenanfang ^](#module_course_planner)
 

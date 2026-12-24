@@ -13,9 +13,11 @@ Controls | The [course element "Video live stream"](../../manual_user/learningre
 If authors want to broadcast events live into a course, you make the course element "Video live stream" available here and set up the player that plays the streams. System administrators find the settings in the system administration under:<br>
 `Administration > Modules > Live stream`
 
-## Tab Settings {: #livestream_settings}
+Above the view there are three buttons side by side, the segments "Settings", "URL templates" and "Paella player". The active segment is highlighted, a click on another one switches the view below.
 
-The page has three tabs. In the tab "Settings", you switch on the course element and the option "Multi stream" and set the default values for new course elements. The page [Course Element "Video live stream"](../../manual_user/learningresources/Course_Element_Video_Livestream.md) describes the settings in detail.
+## Settings {: #livestream_settings}
+
+In the segment "Settings", you switch on the course element and the option "Multi stream" (two streams per event) and set the default values for new course elements. The page [Course Element "Video live stream"](../../manual_user/learningresources/Course_Element_Video_Livestream.md) describes the settings in detail.
 
 ## URL templates [:octicons-tag-16:{ title="from Release 15.3 (OO-5163)" }](https://track.frentix.com/issue/OO-5163){:target="_blank"} {: #livestream_url_templates}
 

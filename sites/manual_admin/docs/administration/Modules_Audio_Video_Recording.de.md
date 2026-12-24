@@ -13,7 +13,9 @@ Steuert | Das Aufnehmen von Video und Audio direkt im Browser, siehe [Video aufn
 Hier schalten Systemadministrator:innen die Audio- und Videoaufnahmen ein oder aus, die Benutzer:innen in OpenOlat machen, etwa im Media Center oder in Aufgaben. Sie finden die Einstellungen in der System-Administration unter:<br>
 `Administration > Module > Audio/Video-Aufnahme`
 
-## Tab Aufnahme-Konfiguration {: #recording_config}
+Über der Ansicht stehen zwei Schaltflächen nebeneinander, die Segmente "Aufnahme-Konfiguration" und "Konvertierungs-Aufträge". Das aktive Segment ist hervorgehoben, ein Klick auf das andere wechselt die Ansicht darunter.
+
+## Aufnahme-Konfiguration {: #recording_config}
 
 Ist für die Konvertierung ein externer Dienst eingerichtet, konvertiert er die aufgenommenen Audio- und Videodaten automatisch im Hintergrund in ein Format, das mit den meisten Browsern kompatibel ist. Die Seite zeigt dann den Hinweis "Die aufgezeichneten Audio- und Videodaten werden automatisch im Hintergrund von einem externen Dienst in ein Format konvertiert, das mit den meisten Browsern kompatibel ist.", und "Video-Konvertierungs-Modus" und "Audio-Konvertierungs-Modus" lassen sich nicht ändern. Sonst wählen Sie den Modus selbst, wie unten beschrieben.
 
@@ -41,9 +43,9 @@ In Webbrowsern aufgenommene Audiodateien liegen oft nicht in einem Format vor, d
 - "Lokal": OpenOlat konvertiert mit dem Tool ffmpeg direkt auf dem Server, auf dem OpenOlat läuft. Das Feld "ffmpeg" zeigt den Pfad zum Tool. Lässt sich ffmpeg nicht aufrufen, meldet OpenOlat "Die lokale Audio-Konvertierung ist nicht möglich." Wie Sie ffmpeg installieren, beschreibt die Seite [ffmpeg](../installation/ffmpeg.md).
 - "Service": Ein Konvertierungsdienst übernimmt die Konvertierung. Seine Adresse tragen Sie im Pflichtfeld "Audio Conversion Service URL" ein.
 
-## Tab Konvertierungs-Aufträge {: #conversion_jobs}
+## Konvertierungs-Aufträge {: #conversion_jobs}
 
-Dieser Tab enthält Audio- und Videodateien, die auf eine Konvertierung warten oder deren Konvertierung fehlgeschlagen ist.
+Dieses Segment enthält Audio- und Videodateien, die auf eine Konvertierung warten oder deren Konvertierung fehlgeschlagen ist.
 
 ## Weiterführende Informationen {: #further_information}
 

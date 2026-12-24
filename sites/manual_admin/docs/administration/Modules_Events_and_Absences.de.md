@@ -13,6 +13,8 @@ Steuert | Termine und Absenzen in Kursen ([Termine und Absenzen](../../manual_us
 Mit dem Modul "Termine und Absenzen" erfassen Kurse ihre Termine sowie die Anwesenheit und die Absenzen der Teilnehmenden. Systemadministrator:innen schalten es in der System-Administration ein und legen dort die systemweiten Vorgaben fest:<br>
 `Administration > Module > Termine und Absenzen`
 
+Ist das Modul eingeschaltet, stehen über der Ansicht fünf Schaltflächen nebeneinander, die Segmente "Konfiguration", "Berechtigungen", "Begründungen Termine", "Begründungen Absenzen" und "Report". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter.
+
 !!! info "frentix-Kund:innen"
     Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Aktivierung.
 
@@ -20,15 +22,15 @@ Mit dem Modul "Termine und Absenzen" erfassen Kurse ihre Termine sowie die Anwes
 
 ---
 
-## Tab Konfiguration
+## Konfiguration {: #tab-konfiguration}
 
-![Schalter für das Modul und Absenzen-Option auf oberster Ebene, darunter Konfiguration auf Kursebene mit den Optionen Schreibgeschützt und Überschreibbar.](assets/modules_events_and_absences_config_course_level_v3_de.png){ class="shadow lightbox" title="Tab Konfiguration auf der Seite Termine und Absenzen" }
+![Schalter für das Modul und Absenzen-Option auf oberster Ebene, darunter Konfiguration auf Kursebene mit den Optionen Schreibgeschützt und Überschreibbar.](assets/modules_events_and_absences_config_course_level_v3_de.png){ class="shadow lightbox" title="Segment Konfiguration auf der Seite Termine und Absenzen" }
 
 Die obersten zwei Optionen gelten für das ganze System. Sie stehen ausserhalb der Sektion "Konfiguration auf Kursebene".
 
-**Modul "Termin- und Absenzenverwaltung"**: Der Schalter für das ganze Modul. Steht er auf "aus", sind alle weiteren Optionen dieses Tabs ausgeblendet und Kurse können die Termin- und Absenzenverwaltung nicht einschalten.
+**Modul "Termin- und Absenzenverwaltung"**: Der Schalter für das ganze Modul. Sobald er auf "ein" steht, zeigt die Seite die weiteren Optionen und die übrigen Segmente, und Kursbesitzende können die Termin- und Absenzenverwaltung in ihren Kursen einschalten.
 
-**Absenzen / Abmeldungen / Dispensen einschalten**: Bewirkt, dass Betreuende unter `Coaching > Termine` das Tab "Meldungen" angezeigt bekommen.
+**Absenzen / Abmeldungen / Dispensen einschalten**: Bewirkt, dass Betreuende unter `Coaching > Termine` das Segment "Meldungen" angezeigt bekommen. Dort stehen Abmeldungen, Dispensen und Absenzen.
 
 ### Konfiguration auf Kursebene [:octicons-tag-16:{ title="ab Release 20.3.8 / 21.0.2 (OO-9676)" }](https://track.frentix.com/issue/OO-9676)
 
@@ -37,9 +39,9 @@ Diese Sektion setzt die Vorgabewerte für alle Kurse. Die Option "Standardkonfig
 #### Standardkonfiguration {: #default_configuration }
 
 Zur Auswahl stehen zwei Optionen.<br>
-**Schreibgeschützt**: "Die Konfiguration ist schreibgeschützt und kann nicht geändert werden." Kurse übernehmen die hier gesetzten Vorgabewerte und können sie nicht ändern.<br>
+**Schreibgeschützt**: "Die Konfiguration ist schreibgeschützt und kann nicht geändert werden." Kurse übernehmen die hier gesetzten Vorgabewerte.<br>
 **Überschreibbar**: "Die Konfiguration kann in den Kurseinstellungen überschrieben werden." Kursbesitzende dürfen die Vorgabewerte pro Kurs anpassen unter `Kurs > Administration > Einstellungen > Durchführung`.<br>
-Die Auswahl gilt nur für die nachfolgenden Optionen dieser Sektion. Ausgenommen sind "Safe Exam Browser - Art der Benutzung" und "Herunterladbare Konfigurationsdatei": Diese beiden Einstellungen gelten für alle Kurse, auch bei "Überschreibbar". Die Werte der "Globalen Konfiguration" sind davon nicht betroffen und gelten immer systemweit.
+Die Auswahl gilt für die nachfolgenden Optionen dieser Sektion, mit zwei Ausnahmen: "Safe Exam Browser - Art der Benutzung" und "Herunterladbare Konfigurationsdatei" gelten immer für alle Kurse, ebenso die Werte der "Globalen Konfiguration".
 
 #### Anwesenheitskontrolle einschalten {: #roll_call_enabled }
 
@@ -51,11 +53,11 @@ Wenn diese Option eingeschaltet ist, wird die Anwesenheitsquote in Prozent berec
 
 #### Absenzenquote global in % {: #global_absence_rate }
 
-Trotz der Beschriftung "Absenzenquote" tragen Sie hier die geforderte Anwesenheit ein, nicht die erlaubte Absenz: Der Wert gibt an, wie viel Prozent Anwesenheit eine Person mindestens braucht, um die Bedingungen eines Kurses zu erfüllen. Voreingestellt sind 80 Prozent.
+Trotz der Beschriftung "Absenzenquote" tragen Sie hier die geforderte Anwesenheit ein: Der Wert gibt an, wie viel Prozent Anwesenheit eine Person mindestens braucht, um die Bedingungen eines Kurses zu erfüllen. Voreingestellt sind 80 Prozent.
 
 #### Kalender der Dozent:innen synchronisieren {: #teacher_calendar_sync }
 
-Dozierende sind Betreuer:innen des Kurses, die Kursbesitzende einem Termin zuweisen ([Dozent:innen verwalten](../../manual_user/learningresources/Events_and_absences.de.md#manage_teachers)). Mit dieser Option bekommen sie Einträge in ihrem persönlichen Kalender (nicht im Kurskalender) für diejenigen Termine, bei welchen sie als Dozierende zugewiesen sind.
+Dozierende sind Betreuer:innen des Kurses, die Kursbesitzende einem Termin zuweisen ([Dozent:innen verwalten](../../manual_user/learningresources/Events_and_absences.de.md#manage_teachers)). Mit dieser Option bekommen sie Einträge in ihrem persönlichen Kalender für diejenigen Termine, bei welchen sie als Dozierende zugewiesen sind.
 
 #### Kurskalender synchronisieren {: #course_calendar_sync }
 
@@ -63,38 +65,38 @@ Mit dieser Option zeigt der Kurskalender die erfassten Termine direkt an, für a
 
 #### Termin kann als Prüfung markiert werden {: #event_as_exam }
 
-Das Hilfe-Symbol neben der Option zeigt den Text "Wenn diese Option aktiviert ist, kann der Termin als 'Prüfung' markiert werden. Ein markierter Termin wird im Prüfungsmodus durchgeführt, optional mit SEB."<br>
-Die Option ist der Vorgabewert für alle Kurse. Sie gilt in jedem Kurs, der unter `Kurs > Administration > Einstellungen > Durchführung` die Standardkonfiguration nicht überschreibt. Steht sie auf aus, fehlt in diesen Kursen der Eintrag "Als Prüfung markieren" im 3-Punkte-Menü der Termine: für Kursbesitzer:innen in der Kurs-Administration und für Betreuer:innen in der Kurs-Toolbar. Ein Hinweis auf die Ursache erscheint im Kurs nicht. Weitere Gründe für einen fehlenden Eintrag beschreibt das Benutzerhandbuch: [Wenn "Als Prüfung markieren" fehlt](../../manual_user/learningresources/Toolbar_Events.de.md#mark_as_exam_missing)<br>
+Das Hilfe-Symbol neben der Option zeigt den Text "Wenn diese Option aktiviert ist, kann der Termin als 'Prüfung' markiert werden. Ein markierter Termin wird im Prüfungsmodus durchgeführt, optional mit SEB." SEB steht für Safe Exam Browser, einen gesicherten Browser für Prüfungen.<br>
+Ist die Option eingeschaltet, steht im 3-Punkte-Menü der Termine der Eintrag "Als Prüfung markieren": für Kursbesitzer:innen in der Kurs-Administration und für Betreuer:innen in der Kurs-Toolbar. Sie ist der Vorgabewert für alle Kurse; einzelne Kurse können ihn bei "Überschreibbar" unter `Kurs > Administration > Einstellungen > Durchführung` ändern. Warum der Eintrag in einem Kurs fehlen kann, beschreibt das Benutzerhandbuch: [Wenn "Als Prüfung markieren" fehlt](../../manual_user/learningresources/Toolbar_Events.de.md#mark_as_exam_missing)<br>
 Die Option selbst erscheint nur, wenn der Prüfungsmodus systemweit eingeschaltet ist. Den Schalter "Prüfungsmodus einschalten" finden Sie in der System-Administration unter:<br>
 `Administration > e-Assessment > Prüfungsverwaltung`<br>
-Die nachfolgenden Felder "Vorlaufzeit", "Nachlaufzeit", "Erlaubte IP-Adressen", "Safe Exam Browser - Art der Benutzung" und "Herunterladbare Konfigurationsdatei" erscheinen, wenn "Standardkonfiguration" auf "Überschreibbar" steht oder wenn "Termin kann als Prüfung markiert werden" eingeschaltet ist. Sie sind nur dann alle ausgeblendet, wenn "Standardkonfiguration" auf "Schreibgeschützt" steht und die Option ausgeschaltet ist.<br>
+Die nachfolgenden Felder "Vorlaufzeit", "Nachlaufzeit", "Erlaubte IP-Adressen", "Safe Exam Browser - Art der Benutzung" und "Herunterladbare Konfigurationsdatei" erscheinen, wenn "Standardkonfiguration" auf "Überschreibbar" steht oder wenn "Termin kann als Prüfung markiert werden" eingeschaltet ist.<br>
 Die Felder setzen die Vorgabewerte für den Prüfungsmodus, der entsteht, wenn ein Termin als Prüfung markiert wird. "Vorlaufzeit" und "Nachlaufzeit" sind die Minuten, während derer OpenOlat vor Beginn und nach Ende der Prüfung für die Teilnehmenden gesperrt ist. "Erlaubte IP-Adressen" beschränkt den Zugang zur Prüfung auf die eingetragenen Adressen. Die Felder im Prüfungsmodus beschreibt das Benutzerhandbuch: [Prüfungsmodus aus einem Termin](../../manual_user/learningresources/Assessment_mode.de.md#exam_from_event)
 
 #### Safe Exam Browser - Art der Benutzung {: #seb_type_of_use }
 
-Legt fest, woher Prüfungsmodi aus Terminen die Einstellungen des Safe Exam Browser beziehen: aus einer Konfigurationsvorlage oder aus manuell erfassten Keys. Die gewählte Art gilt für alle Kurse. Kurse können sie nicht überschreiben, auch nicht bei "Überschreibbar". Wirksam wird die Art im Dialog, der beim Markieren eines Termins als Prüfung erscheint.<br>
-**Aus Vorlage (empfohlen)**: Im Dialog steht nach dem Einschalten von "Safe Exam Browser verwenden" das Feld "Konfiguration" mit den aktiven Vorlagen. Die [Konfigurationsvorlagen](e-Assessment_AssessmentMgmt.de.md#tab_seb) pflegen Systemadministrator:innen in der System-Administration unter `Administration > e-Assessment > Prüfungsverwaltung`, Tab "Safe-Exam-Browser-Konfiguration".<br>
+Legt fest, woher Prüfungsmodi aus Terminen die Einstellungen des Safe Exam Browser beziehen: aus einer Konfigurationsvorlage oder aus manuell erfassten Keys (Prüfschlüsseln, an denen OpenOlat die richtige Konfiguration erkennt). Die gewählte Art gilt für alle Kurse. Wirksam wird die Art im Dialog, der beim Markieren eines Termins als Prüfung erscheint.<br>
+**Aus Vorlage (empfohlen)**: Im Dialog steht nach dem Einschalten von "Safe Exam Browser verwenden" das Feld "Konfiguration" mit den aktiven Vorlagen. Die [Konfigurationsvorlagen](e-Assessment_AssessmentMgmt.de.md#tab_seb) pflegen Systemadministrator:innen in der System-Administration unter `Administration > e-Assessment > Prüfungsverwaltung`, Segment "Safe-Exam-Browser-Konfiguration".<br>
 **Mit manuellen Keys**: Im Dialog steht das schreibgeschützte Feld "Safe Exam Browser Keys". Den systemweiten Vorgabewert erfassen Sie direkt unter dieser Einstellung im Feld "Safe Exam Browser Key". Kursweit lässt er sich überschreiben im Feld ["Safe Exam Browser Key"](../../manual_user/learningresources/Course_Settings_Execution.de.md#seb_key) unter `Kurs > Administration > Einstellungen > Durchführung`.
 
 !!! note "Hinweis: Wirkung im Kurs"
 
-    Ob eine Prüfung den Safe Exam Browser verlangt, bestimmt diese Einstellung nicht. Das entscheidet im Kurs, wer den Termin als Prüfung markiert, mit dem Schalter "Safe Exam Browser verwenden" im Dialog der Prüfung. Bei "Aus Vorlage (empfohlen)" wählt die Person dort zusätzlich im Feld "Konfiguration" eine der aktiven Vorlagen; die als Standard markierte Vorlage ist vorausgewählt.
+    Ob eine Prüfung den Safe Exam Browser verlangt, entscheidet im Kurs, wer den Termin als Prüfung markiert: mit dem Schalter "Safe Exam Browser verwenden" im Dialog der Prüfung. Bei "Aus Vorlage (empfohlen)" wählt die Person dort zusätzlich im Feld "Konfiguration" eine der aktiven Vorlagen; die als Standard markierte Vorlage ist vorausgewählt.
 
-    Prüfungsmodi, die nicht aus einem Termin entstehen, sind von dieser Einstellung unabhängig. Dort wird die Art pro Prüfungsmodus im Feld "SEB-Konfiguration" gewählt:<br>
+    Bei Prüfungsmodi, die direkt in der Prüfungsverwaltung des Kurses entstehen, wird die Art pro Prüfungsmodus im Feld "SEB-Konfiguration" gewählt:<br>
     `Kurs > Administration > Prüfungsverwaltung`
 
     Kursbesitzende schalten die Termin- und Absenzenverwaltung im Kurs ein: [Konfiguration Termin- und Absenzenverwaltung im Kurs](../../manual_user/learningresources/Course_Settings_Execution.de.md#config_event_and_absence_management). Wo der Eintrag "Als Prüfung markieren" steht, wer ihn nutzen kann und warum er fehlen kann, beschreibt das Benutzerhandbuch: [Toolbar: Termine, Termin als Prüfung markieren](../../manual_user/learningresources/Toolbar_Events.de.md#mark_event_as_exam)
 
 #### Herunterladbare Konfigurationsdatei {: #seb_downloadable_config }
 
-Diese Option erscheint bei der Art "Aus Vorlage (empfohlen)". Sie legt für alle Prüfungen aus Terminen fest, ob Teilnehmende die Konfigurationsdatei des Safe Exam Browser herunterladen können. Im Dialog der Prüfung lässt sich der Wert nicht ändern. Die Datei ist wichtig, wenn die Teilnehmenden für die Prüfung eigene Geräte verwenden (BYOD).
+Diese Option erscheint bei der Art "Aus Vorlage (empfohlen)". Sie legt für alle Prüfungen aus Terminen fest, ob Teilnehmende die Konfigurationsdatei des Safe Exam Browser herunterladen können. Die Datei ist wichtig, wenn die Teilnehmenden für die Prüfung eigene Geräte verwenden (BYOD).
 
 
 ### Globale Konfiguration
 
-![Systemweite Vorgaben zu Fristen, entschuldigten Absenzen und Rekursen, die kein Kurs überschreiben kann.](assets/modules_events_and_absences_global_config_v1_de.png){ class="shadow lightbox" title="Sektion Globale Konfiguration im Tab Konfiguration" }
+![Systemweite Vorgaben zu Fristen, entschuldigten Absenzen und Rekursen, die kein Kurs überschreiben kann.](assets/modules_events_and_absences_global_config_v1_de.png){ class="shadow lightbox" title="Sektion Globale Konfiguration im Segment Konfiguration" }
 
-Diese Werte gelten für alle Kurse. Kurse können sie nicht überschreiben.
+Diese Werte gelten für alle Kurse.
 
 #### Tageserfassung Absenzen {: #daily_absence_recording }
 
@@ -102,11 +104,11 @@ Legt fest, ab wann Dozierende Absenzen erfassen dürfen. "Nein, erst ab Startzei
 
 #### Termine partiell durchgeführt zulassen {: #partially_done }
 
-Beim Abschliessen eines Termins kann unter "Effektive Einheiten" die Anzahl Einheiten ausgewählt werden, welche tatsächlich durchgeführt worden sind. Die Anwesenheitsquote wird dadurch auch nur partiell berechnet.
+Beim Abschliessen eines Termins kann unter "Effektive Einheiten" die Anzahl Einheiten ausgewählt werden, welche tatsächlich durchgeführt worden sind. Für die Anwesenheitsquote zählen dann nur die effektiv durchgeführten Einheiten.
 
 #### Terminstatus {: #event_status }
 
-Wenn diese Option gewählt wird, können ganze Termine abgesagt werden. Ein abgesagter Termin zählt dann nicht zur Anwesenheitsquote.
+Wenn diese Option gewählt wird, können ganze Termine abgesagt werden. OpenOlat berechnet die Anwesenheitsquote dann aus den übrigen Terminen.
 
 #### Default Anzahl von geplanten Einheiten {: #default_planned_lectures }
 
@@ -162,21 +164,19 @@ Legt fest, welche Termine Dozierende im Kurs sehen: "Termine aller Dozent:innen"
 ---
 
 
-## Tab Berechtigungen
+## Berechtigungen {: #tab-berechtigungen}
 
-In diesem Tab legen Sie fest, was Dozierende, Klassenlehrpersonen und Teilnehmende bei Terminen und Absenzen tun dürfen. Diese Rechte werden systemweit vergeben. Ein kursspezifisches Recht für Termine und Absenzen gibt es nicht.
+In diesem Segment legen Sie fest, was Dozierende, Klassenlehrpersonen und Teilnehmende bei Terminen und Absenzen tun dürfen. Diese Rechte werden systemweit vergeben.
 
-Klassenlehrpersonen haben im Course Planner die Rolle Klassenlehrer:in. Sie betreuen die Teilnehmenden einer Durchführung über alle Kurse der Durchführung hinweg, auch wenn sie in den einzelnen Kursen nicht als Betreuer:innen eingetragen sind. Diese Teilnehmenden sind die "von ihnen betreuten Personen" in den Rechten unten. Die Rolle wird beim Element im Course Planner vergeben: [Rollen und Rechte im Course Planner](../../manual_user/area_modules/Course_Planner/index.de.md#roles_rights).
+Klassenlehrpersonen haben im Course Planner die Rolle Klassenlehrer:in. Sie betreuen die Teilnehmenden einer Durchführung über alle Kurse der Durchführung hinweg. Diese Teilnehmenden sind die "von ihnen betreuten Personen" in den Rechten unten. Die Rolle wird beim Element im Course Planner vergeben: [Rollen und Rechte im Course Planner](../../manual_user/area_modules/Course_Planner/index.de.md#roles_rights).
 
 ??? info "Was Betreuende dürfen"
 
-    Betreuende finden keinen Eintrag in der Kurs-Administration, sondern das Werkzeug "Termine" in der Kurs-Toolbar. Sie erfassen dort Anwesenheiten und Absenzen und können ihre Termine ebenfalls als Prüfung markieren. Diese Sicht beschreibt das Benutzerhandbuch: [Toolbar: Termine, Aufruf als Betreuer:in](../../manual_user/learningresources/Toolbar_Events.de.md#call_as_coach)
-
-    Ob Dozierende Absenzen entschuldigen, Meldungen erfassen oder Rekurse einsehen und bewilligen dürfen, legt dieser Tab fest.
+    Betreuende öffnen das Werkzeug "Termine" in der Kurs-Toolbar. Sie erfassen dort Anwesenheiten und Absenzen und können ihre Termine ebenfalls als Prüfung markieren. Diese Sicht beschreibt das Benutzerhandbuch: [Toolbar: Termine, Aufruf als Betreuer:in](../../manual_user/learningresources/Toolbar_Events.de.md#call_as_coach)
 
     Im Kurs steuern Besitzende, wer einem Termin als Dozent:in zugewiesen ist: [Dozent:innen verwalten](../../manual_user/learningresources/Events_and_absences.de.md#manage_teachers). Betreuende sehen ihre eigenen Termine; die Einstellung "Anzeige in Kursen" in der Globalen Konfiguration legt fest, ob zusätzlich die Termine der anderen Dozierenden angezeigt werden können.
 
-![Drei Rechteblöcke für Dozierende, Klassenlehrpersonen und Teilnehmende, alle systemweit vergeben.](assets/modules_events_and_absences_tab_permissions_v1_de.png){ class="shadow lightbox" title="Tab Berechtigungen auf der Seite Termine und Absenzen" }
+![Drei Rechteblöcke für Dozierende, Klassenlehrpersonen und Teilnehmende, alle systemweit vergeben.](assets/modules_events_and_absences_tab_permissions_v1_de.png){ class="shadow lightbox" title="Segment Berechtigungen auf der Seite Termine und Absenzen" }
 
 ### Dozent:innen / Klassenlehrer:innen Berechtigungen
 
@@ -233,7 +233,7 @@ Teilnehmende können sich selbst von einem Termin abmelden.
 ---
 
 
-## Tab Begründungen Termine
+## Begründungen Termine {: #tab-begrundungen-termine}
 
 Termine können automatisch oder manuell beendet werden. Wird ein Termin z.B. früher beendet, soll dafür ein Grund angegeben werden. Beim Abschliessen oder Absagen eines Termins wird der Grund im Feld "Begründung" aus einer Liste ausgewählt.
 
@@ -247,7 +247,7 @@ Werden hier keine Begründungen hinterlegt, erscheint die Begründungsauswahl be
 ---
 
 
-## Tab Begründungen Absenzen [:octicons-tag-16:{ title="ab Release 14.1 (OO-4155)" }](https://track.frentix.com/issue/OO-4155)
+## Begründungen Absenzen [:octicons-tag-16:{ title="ab Release 14.1 (OO-4155)" }](https://track.frentix.com/issue/OO-4155) {: #tab-begrundungen-absenzen}
 
 Im Kurs erfassen Besitzer:innen und Betreuer:innen Absenzen. Für die Begründung der Absenzen kann dabei aus verschiedenen Begriffen ausgewählt werden, wie z.B. "Krankheit", "Unfall", "Dozent:in krank", u.ä.
 
@@ -258,7 +258,7 @@ Diese dort angebotene Auswahl an Begriffen und Beschreibungen kann hier definier
 ---
 
 
-## Tab Report
+## Report {: #tab-report}
 
 Hier können Reports für bestimmte Zeiträume angezeigt werden. Es kann nach dem Status der Termine vorselektiert werden:
 

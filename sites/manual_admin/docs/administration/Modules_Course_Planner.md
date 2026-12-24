@@ -6,7 +6,7 @@ Name | Course Planner
 ---------|----------
 Available since | Release 13.0 (OO-3288)
 Default setting | enabled
-Controls | The "Course Planner" site with products, implementations and course planning: [Course Planner: Overview](../../manual_user/area_modules/Course_Planner/index.md)<br>The access of accounts of external systems to the Course Planner reports via the REST API: [Tab Reports via REST](#tab_reports_rest)
+Controls | The "Course Planner" site with products, implementations and course planning: [Course Planner: Overview](../../manual_user/area_modules/Course_Planner/index.md)<br>The access of accounts of external systems to the Course Planner reports via the REST API: [segment "Reports via REST"](#tab_reports_rest)
 
 ## What is the "Course Planner" module for? {: #purpose}
 
@@ -16,10 +16,12 @@ With the "Course Planner" module, system administrators set up the course planni
 * define the presets for new courses and implementations
 * determine the rights of course planners
 * set up the element types
-* select the accounts of external systems that start the reports via the REST API
+* select the accounts of external systems that start the reports via the REST API, the interface of OpenOlat for other systems
 
 You find the module in the system administration under:<br>
 `Administration > Modules > Course Planner`
+
+When the module is switched on, there are four buttons side by side above the view, the segments "Settings", "Course planner", "Element types" and "Reports via REST". The active segment is highlighted, a click on another one switches the view below.
 
 In the Course Planner, a product is the top level: it describes an educational offering with its structure, for example a training program. The implementations hang below the product, the elements of an implementation below it, and the courses are attached to the elements.
 
@@ -28,23 +30,23 @@ In the Course Planner, a product is the top level: it describes an educational o
 !!! info "frentix customers"
     For frentix customers, their customer advisor at frentix takes care of the activation.
 
-The Course Planner is switched on after a new installation. If your OpenOlat is not operated by frentix, system administrators switch it on or off themselves in the "Settings" tab with the switch [Module "Course Planner"](#enable_course_planner). When it is switched on, the "Courses" area can also show the products, see [Products in "Courses"](#product_in_my_courses).
+The Course Planner is switched on after a new installation. If your OpenOlat is not operated by frentix, system administrators switch it on or off themselves in the segment "Settings" with the switch [Module "Course Planner"](#enable_course_planner). When it is switched on, the "Courses" area can also show the products, see [Products in "Courses"](#product_in_my_courses).
 
 [To the top of the page ^](#module_course_planner)
 
 ---
 
-## Tab Settings {: #tab_course_planner}
+## Settings {: #tab_course_planner}
 
-In the "Settings" tab, system administrators switch on the Course Planner and define the presets with which new courses and implementations start. You find it in the system administration under: `Administration > Modules > Course Planner`. Next to "Settings", the tabs "Course planner", "Element types" and "Reports via REST" appear as soon as the module is switched on.
+In the segment "Settings", system administrators switch on the Course Planner and define the presets with which new courses and implementations start.
 
-Five entry points open the same list of products and implementations:
+Five entry points open the same list of products and implementations, called "Educational products" in the user interface:
 
 * `Courses > Educational products` for participants
 * `Coaching > Educational products` for coaches and course owners
 * `Coaching > People > "Person" > Educational products` as a coach or a course owner
 * the same path `Coaching > People > "Person" > Educational products` as a line manager or an education manager
-* `User management > "Person" > Educational products` for user managers, role managers, administrators and principals
+* `User management > "Person" > Educational products` for user managers, role managers, administrators and principals (role with read access)
 
 The option [Products in "Courses"](#product_in_my_courses) turns the first entry point, `Courses > Educational products`, on or off.
 
@@ -54,7 +56,7 @@ The option [Products in "Courses"](#product_in_my_courses) turns the first entry
 
 #### Module "Course Planner" {: #enable_course_planner }
 
-This switch turns the entire module on or off. If it is switched off, OpenOlat hides the other settings of this tab and the tabs "Course planner", "Element types" and "Reports via REST".
+This switch turns the entire module on or off. If it is switched off, OpenOlat hides the other settings of this segment and the segments "Course planner", "Element types" and "Reports via REST".
 
 #### Products in "Courses" {: #product_in_my_courses }
 
@@ -72,15 +74,15 @@ From the taxonomies created in the "Taxonomy" module, you can select those that 
 
 ### Default settings [:octicons-tag-16:{ title="from Release 21.1 (OO-9756)" }](https://track.frentix.com/issue/OO-9756){:target="_blank"} {: #default_settings}
 
-New courses and implementations start with the values you define here once. Whoever creates them does not have to adjust each one individually. The default values apply to courses and implementations that are newly created after the change.
+New courses and implementations start with the values you define here once. The default values apply to courses and implementations that are newly created after the change.
 
-![Default settings with the usage for new courses, the options for the info page and the roles for Meet your teachers](assets/modules_course_planner_settings_v1_en.png){ class="shadow lightbox" title="Settings tab in the Course Planner module · 2026.10.09" }
+![Default settings with the usage for new courses, the options for the info page and the roles for Meet your teachers](assets/modules_course_planner_settings_v1_en.png){ class="shadow lightbox" title="Segment Settings in the Course Planner module · 2026.10.09" }
 
 #### Usage for new courses {: #default_purpose_new_courses }
 
 A course is either standalone or intended for integration into a product. Here you define which usage is preselected for a new course.<br>
 **Standalone**: An independent course has its own member administration. How participants gain access is defined in the course by the setting "Access for participants" in the "Share" tab: with "Private", course owners, for example, enter them as members; with "Bookable and open offers", they book the course themselves, for example with an access code or via the catalog ([Access configuration](../../manual_user/learningresources/Access_configuration.md)).<br>
-**Use in Course Planner**: If the course is integrated into a product, the Course Planner assigns and manages the memberships. The course then does not require a second, independent membership administration.
+**Use in Course Planner**: If the course is integrated into a product, the Course Planner assigns and manages the memberships.
 
 !!! tip "Tip"
 
@@ -88,7 +90,7 @@ A course is either standalone or intended for integration into a product. Here y
 
 #### Display on info page {: #default_display_on_info_page}
 
-Here you define which sections the info page of a new implementation shows: "Outline", "Events", "Meet your teachers" and "Certificate". By default, all four options are selected. There is no default value for "Credit points", the option is selected for each implementation individually.<br>
+Here you define which sections the info page of a new implementation shows: "Outline", "Events", "Meet your teachers" and "Certificate". By default, all four options are selected. You select the option "Credit points" for each implementation individually.<br>
 "Meet your teachers" counts as selected for new implementations as long as at least one role is selected under "Members displayed as teacher". If new implementations are to start without this section, select no role there.
 
 #### Members displayed as teacher {: #default_taught_by}
@@ -98,34 +100,34 @@ How the display settings of an individual implementation are changed is describe
 
 !!! info "Default values for the info page only affect new implementations"
 
-    The two default values for the info page apply to implementations and elements that are created after the change. Existing implementations keep their own setting, and a copy adopts the setting of the original. Courses do not adopt these values, you define their default values for the info page in the [Module Course](Modules_Course.md#default_settings).
+    The two default values for the info page apply to implementations and elements that are created after the change. A copy adopts the setting of the original. You define the default values for the info page of courses in the [Module Course](Modules_Course.md#default_settings).
 
 [To the top of the page ^](#module_course_planner)
 
 ---
 
-## Tab Course planner {: #tab_course_planner_role}
+## Course planner {: #tab_course_planner_role}
 
-In the "Course planner" tab you define what course planners see about the members of their products in the Course Planner: which columns their reports contain and whether they can read the credit points of a person. At the top, the tab shows the "Organisation role" with the fixed value "Course planner", below it the list "Rights". It appears as soon as the module is switched on.
+In the segment "Course planner" you define what course planners see about the members of their products in the Course Planner: which columns their reports contain and whether they can read the credit points of a person. At the top, the segment shows the "Organisation role" (the role an account has in an organisation) with the fixed value "Course planner", below it the list "Rights". It appears as soon as the module is switched on.
 
 ### Rights [:octicons-tag-16:{ title="from Release 21.2 (OO-9985)" }](https://track.frentix.com/issue/OO-9985){:target="_blank"} {: #user_overview }
 
-The list "Rights" contains three checkboxes: "View course progress and status", "View events and absences" and "View credit points". By default, the first two are set, "View credit points" is not.
+The list "Rights" contains three checkboxes: "View course progress and status", "View events and absences" and "View credit points". By default, the first two are set.
 
 The first two rights determine which columns the [Booking orders report](../../manual_user/area_modules/Reports_BookingOrders.md) in the Course Planner contains:
 
 - **View course progress and status**: the columns from "Score" to "Last visit", including "Success status", "Progress" and "Certificate".
 - **View events and absences**: the columns "Units", "Attended", "Not excused", "Authorized" and "Dispensed".
 
-If one of these two rights is not selected, its columns are missing in all reports of the category Booking orders.
+The selection applies to all reports of the category Booking orders.
 
-If "View credit points" is set, course planners see the tab "Credit points" in the detail view of a person under `Course Planner > People` and read their credit points there. The prerequisite is the activated [credit points module](e-Assessment_Credit_Points.md). Without the checkbox, the tab is missing. Product owners without the role course planner do not see the tab even with the checkbox. The checkbox only applies in the Course Planner; you set the right of the same name for coaches in Coaching on the organisation or on a role. More about this under [Course Planner: People](../../manual_user/area_modules/Course_Planner_People.md#tab_credit_points).
+If "View credit points" is set, course planners see the tab "Credit points" in the detail view of a person under `Course Planner > People` and read their credit points there. The prerequisite is the activated [credit points module](e-Assessment_Credit_Points.md). The checkbox applies to people with the role course planner and only in the Course Planner; you set the right of the same name for coaches in Coaching on the organisation or on a role, see [Module Organisations](Modules_Organisations.md#rights_linemanager). More about this under [Course Planner: People](../../manual_user/area_modules/Course_Planner_People.md#tab_credit_points).
 
 [To the top of the page ^](#module_course_planner)
 
 ---
 
-## Tab Element types {: #tab_element_types}
+## Element types {: #tab_element_types}
 
 ### Element type overview [:octicons-tag-16:{ title="from Release 21.0 (OO-8924)" }](https://track.frentix.com/issue/OO-8924){:target="_blank"} {: #element_types_overview}
 
@@ -147,7 +149,7 @@ The overview table shows all element types that have been created. An element ty
 | #Parents | Number of superordinate element types that allow this type as a child element |
 | #Children | Number of element types defined as child elements of this type |
 
-![Overview table of the element types with usage, subelements, content and number of uses, above it the buttons for creating new types](assets/modules_course_planner_element_types_v2_en.png){ class="shadow lightbox" title="Element types tab in the Course Planner module · 2026.10.09" }
+![Overview table of the element types with usage, subelements, content and number of uses, above it the buttons for creating new types](assets/modules_course_planner_element_types_v2_en.png){ class="shadow lightbox" title="Segment Element types in the Course Planner module · 2026.10.09" }
 
 
 [To the top of the page ^](#module_course_planner)
@@ -250,11 +252,11 @@ Context, automation and target status of a rule are fixed, in the dialog you onl
 
 ---
 
-## Tab Reports via REST [:octicons-tag-16:{ title="from Release 21.2 (OO-10065)" }](https://track.frentix.com/issue/OO-10065){:target="_blank"} {: #tab_reports_rest}
+## Reports via REST [:octicons-tag-16:{ title="from Release 21.2 (OO-10065)" }](https://track.frentix.com/issue/OO-10065){:target="_blank"} {: #tab_reports_rest}
 
-An external system, for example software that passes bookings on to the CRM, retrieves the Course Planner reports regularly and only needs read access for this. In the "Reports via REST" tab, system administrators define which accounts of such systems start the Course Planner reports via the REST API. An account in this list receives the data of all products and [certification programs](../../manual_user/area_modules/Course_Planner_Certification_Programs.md) of the entire system and works exclusively via the REST API. The tab appears as soon as the module is switched on.
+An external system, for example software that passes bookings on to the CRM, retrieves the Course Planner reports regularly and only needs read access for this. In the segment "Reports via REST", system administrators define which accounts of such systems start the Course Planner reports via the REST API. An account in this list receives the data of all products and [certification programs](../../manual_user/area_modules/Course_Planner_Certification_Programs.md) of the entire system and works exclusively via the REST API. The segment appears as soon as the module is switched on.
 
-Administrators, course planners, product owners and principals start the reports via the REST API without an entry in this list. They work with their own rights and receive the data they see in OpenOlat.
+Administrators, course planners, product owners and principals start the reports via the REST API with their own rights and receive the data they see in OpenOlat.
 
 ![Accounts of external systems and persons with report rights start the reports via the REST API and receive different data](assets/modules_course_planner_reports_rest_v1_en.svg){ class="shadow lightbox" title="Course Planner reports via the REST API · 2026.12.17" }
 
@@ -264,7 +266,14 @@ For each account, the list shows "Last name", "First name", "User name", "E-mail
 
 ### Add accounts {: #reports_rest_add}
 
-With the "Add users" button you open the "Select users" dialog and select one or more accounts. OpenOlat accepts an account if it logs in exclusively with an API key (in the user interface "API-Key") and has User as its only role. This rule protects persons from losing their access: an account in this list only logs in to the REST API with its API key, the login in the browser and via WebDAV is blocked. An external system therefore receives an account of its own, as described under [Connect an external system](#reports_rest_connect). When adding the account, OpenOlat ends its open sessions.
+With the "Add users" button you open the "Select users" dialog and select one or more accounts. OpenOlat accepts an account if both apply:
+
+- It logs in exclusively with an API key (in the user interface "API-Key").
+- It has User as its only role.
+
+!!! warning "Own account for the external system"
+
+    An account in this list only logs in to the REST API with its API key. The login in the browser and via [WebDAV](WebDAV.md) is blocked, and OpenOlat ends open sessions when the account is added. Therefore create an account of its own, as described under [Connect an external system](#reports_rest_connect).
 
 OpenOlat rejects an account with a different login or a further role and states the reason:
 
@@ -283,12 +292,12 @@ This is how an external system gets access to the Course Planner reports. The [R
 `User management > User search`
 2. In the account, open the "Authentications" tab, and generate an API key with "Add API-Key". OpenOlat shows the key only once. Hand it over to the external system. More about it: [REST API: API Key for REST access](REST_API.md#api_key)<br>
 `User management > "Account of the person" > Tab "Authentications"`
-3. Open the "Reports via REST" tab, and add the account with "Add users":<br>
-`Administration > Modules > Course Planner > Tab "Reports via REST"`
+3. Open the segment "Reports via REST", and add the account with "Add users":<br>
+`Administration > Modules > Course Planner > Segment "Reports via REST"`
 
 The external system starts the Course Planner reports with this key. Its reports are available only to itself via the REST API, the "Generated reports" area in the Course Planner shows the reports from the user interface. OpenOlat deletes a report via the REST API 2 days after its start. An account runs at most 3 reports at the same time; it starts another one as soon as one of them is finished. The accounts in this list receive exclusively the Course Planner reports.
 
-Which endpoints the REST API offers for the reports is described in its documentation, see [REST API: Documentation](REST_API.md#documentation).
+Which calls the REST API offers for the reports is described in its documentation, see [REST API: Documentation](REST_API.md#documentation).
 
 [To the top of the page ^](#module_course_planner)
 

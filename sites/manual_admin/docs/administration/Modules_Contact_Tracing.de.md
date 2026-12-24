@@ -37,17 +37,19 @@ OpenOlat speichert die Daten datenschutzkonform und löscht sie nach der Aufbewa
 
 ## Aktivierung des Moduls {: #module_activation}
 
-Im Tab "Konfiguration" aktivieren Sie das Modul mit "Kontaktverfolgung aktiviert" und legen die "Aufbewahrungsfrist" sowie die "Standardaufhaltedauer" fest. Im Bereich "Fragebogen" bestimmen Sie die optionalen und verbindlichen Felder, im Bereich "Nachrichten und Texte" die Texte "Einleitung zur Registrierung", "Bestätigungsmail zur Registrierung" und "QR Code Anweisungen".
+Solange das Modul ausgeschaltet ist, zeigt die Seite nur die Konfiguration. Dort aktivieren Sie das Modul mit "Kontaktverfolgung aktiviert" und legen die "Aufbewahrungsfrist" sowie die "Standardaufhaltedauer" fest. Im Bereich "Fragebogen" bestimmen Sie die optionalen und verbindlichen Felder, im Bereich "Nachrichten und Texte" die Texte "Einleitung zur Registrierung", "Bestätigungsmail zur Registrierung" und "QR Code Anweisungen".
 
-Sobald das Modul aktiviert ist, erscheinen die Tabs "Standorte" und "Report". Im Tab "Standorte" erfassen Sie einen einzelnen Standort mit "Standort hinzufügen". Der Dialog "Neuen Standort hinzufügen" enthält dieselben Angaben wie die Spalten der Vorlage für den Import (siehe unten).
+Sobald das Modul aktiviert ist, stehen über der Ansicht drei Schaltflächen nebeneinander, die Segmente "Konfiguration", "Standorte" und "Report". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter.
+
+Im Segment "Standorte" erfassen Sie einen einzelnen Standort mit "Standort hinzufügen". Der Dialog "Neuen Standort hinzufügen" enthält dieselben Angaben wie die Spalten der Vorlage für den Import (siehe unten). Die "QR ID" ist hier ein Pflichtfeld; die Buttons darunter erzeugen sie für Sie.
 
 ![Felder Referenz bis Tisch, Sitzplatz, QR ID mit den Buttons zum Generieren der ID, QR Text und Gäste](assets/Standort_hinzufuegen.png){ class="shadow lightbox" title="Dialog Neuen Standort hinzufügen" }
 
 ## Standorte importieren [:octicons-tag-16:{ title="ab Release 15.3.1 (OO-5008)" }](https://track.frentix.com/issue/OO-5008){:target="_blank"} {: #import_locations}
 
-Viele Standorte erfassen Sie schneller mit einer Excel-Liste als einzeln. Klicken Sie im Tab "Standorte" auf "Standorte importieren". Im Schritt "Daten eingeben" laden Sie neben der Beschriftung "Vorlage" über den Link "Download Excel Vorlage" die Vorlage herunter. Sie enthält die Kopfzeile mit den Spalten in der Reihenfolge, die der Import verlangt: "Referenz", "Titel", "Gebäude", "Raum", "Sektor", "Tisch", "Sitzplatz", "Gäste", "QR ID" und "QR Text". Darunter stehen zwei Standorte als Beispiel. Die Spaltennamen erscheinen in der Sprache Ihrer Benutzeroberfläche. Unter "Anweisungen" öffnet "Beispiel zeigen" ein ausgefülltes Muster.
+Viele Standorte erfassen Sie schneller mit einer Excel-Liste als einzeln. Klicken Sie im Segment "Standorte" auf "Standorte importieren". Im Schritt "Daten eingeben" laden Sie neben der Beschriftung "Vorlage" über den Link "Download Excel Vorlage" die Vorlage herunter. Sie enthält die Kopfzeile mit den Spalten in der Reihenfolge, die der Import verlangt: "Referenz", "Titel", "Gebäude", "Raum", "Sektor", "Tisch", "Sitzplatz", "Gäste", "QR ID" und "QR Text". Darunter stehen zwei Standorte als Beispiel. Die Spaltennamen erscheinen in der Sprache Ihrer Benutzeroberfläche. Unter "Anweisungen" öffnet "Beispiel zeigen" ein ausgefülltes Muster.
 
-Tragen Sie Ihre Standorte in die Vorlage ein, kopieren Sie alle Zeilen ausser der Kopfzeile und fügen Sie sie in das Feld "Standorte" ein. In den Spalten "Sitzplatz" und "Gäste" steht "on" für ja oder "off" für nein. "QR ID" und "QR Text" sind freiwillig, den QR Text können Sie mit HTML formatieren. Bleibt die Spalte "QR ID" leer, erzeugt OpenOlat die ID nach der Auswahl im Feld "QR ID": "Numerische ID generieren" oder "Lesbare ID generieren".
+Tragen Sie Ihre Standorte in die Vorlage ein, kopieren Sie alle Zeilen ausser der Kopfzeile und fügen Sie sie in das Feld "Standorte" ein. In den Spalten "Sitzplatz" und "Gäste" steht "on" für ja oder "off" für nein. "QR ID" und "QR Text" sind beim Import freiwillig, den QR Text können Sie mit HTML formatieren. Bleibt die Spalte "QR ID" leer, erzeugt OpenOlat die ID nach der Auswahl im Feld "QR ID": "Numerische ID generieren" oder "Lesbare ID generieren".
 
 Im Schritt "Vorschau der Standorte" wählen Sie die Standorte aus, die Sie importieren. Neue Standorte sind vorausgewählt. Hat ein Standort eine QR ID, die es schon gibt, markiert die Vorschau ihn mit einem Warndreieck. Wählen Sie ihn aus, aktualisiert der Import den bestehenden Standort.
 

@@ -13,15 +13,17 @@ Specialty / Note | In older releases, the menu item is called "Repository". [:oc
 In the module Learning resource, system administrators define system-wide settings and defaults for courses and other learning resources, for example for comment, rating and requesting membership. You find the module in the system administration under:<br>
 `Administration > Modules > Learning resource`
 
-![Path to the Learning resource module via the entries Modules and Learning resource, in the Settings tab the checkboxes Comment, Rating and Request membership are highlighted](assets/modules_learning_resource_tab_settings_v3_en.png){ class="shadow lightbox" title="Settings tab in the Learning resource module · 2026.12.22" }
+Above the view there are two buttons side by side, the segments "Settings" and "Access". The active segment is highlighted, a click on the other one switches the view below.
+
+![Path to the Learning resource module via the entries Modules and Learning resource, in the segment Settings the checkboxes Comment, Rating and Request membership are highlighted](assets/modules_learning_resource_tab_settings_v3_en.png){ class="shadow lightbox" title="Segment Settings in the Learning resource module · 2026.12.22" }
 
 [To the top of the page ^](#learning_resource)
 
 ---
 
-## Settings tab {: #tab_settings}
+## Settings {: #tab_settings}
 
-The "Settings" tab contains the sections Settings, Default setting, Notification and Default role priority.
+The segment "Settings" contains the sections Settings, Default setting, Notification and Default role priority.
 
 ### Settings section {: #section_settings}
 
@@ -35,11 +37,9 @@ If the checkbox is ticked, participants see the pre-selection "In preparation" u
 
 ### Course search {: #course_search}
 
-The [course search](../../manual_user/basic_concepts/Search_in_Course.md) is configured per course, not in this module. Course owners activate it under `Course > Administration > Settings > Tab "Toolbar"`. The "Course search" button then appears in the toolbar of the course.
+Course owners activate the [course search](../../manual_user/basic_concepts/Search_in_Course.md) per course under `Course > Administration > Settings > Tab "Toolbar"`, see [Toolbar](../../manual_user/learningresources/Course_Settings_Toolbar.md#show_icons). The "Course search" button then appears in the toolbar of the course.
 
 ![Course search checkbox activated and highlighted](assets/modules_learning_resource_course_search_setting_v1_en.png){ class="shadow lightbox" title="Toolbar tab of the course settings" }
-
-How course owners activate the course search and the other toolbar tools is described on the page [Toolbar](../../manual_user/learningresources/Course_Settings_Toolbar.md#show_icons).
 
 [To the top of the page ^](#learning_resource)
 
@@ -90,13 +90,11 @@ Whether the button appears, system administrators switch on or off system-wide i
 If you select a taxonomy under "Taxonomy", its structure is available in the catalog. For this, the taxonomy must first be created and set up.
 
 !!! tip "Prerequisite"
-    You create taxonomies in the system administration under `Administration > Modules > Taxonomy`.
+    You create taxonomies in the system administration under `Administration > Modules > Taxonomy`, see [Module Taxonomy](Modules_Taxonomy.md).
 
-Here you select the taxonomies of the catalog. The [Catalog module](Modules_Catalog_2.0.md#tab_settings) only shows them as links in the "Settings" tab under "Taxonomy".
+The [Catalog module](Modules_Catalog_2.0.md#tab_settings) shows the selected taxonomies as links in the segment "Settings" under "Taxonomy".
 
 Launchers are the configurable sections of the launch page of the catalog; a launcher of the type "Taxonomy level" shows the levels of a taxonomy ([Launcher type "Taxonomy level"](Modules_Catalog_2.0.md#tab_start_page)). As long as a launcher of the catalog uses a taxonomy, it stays selected here. Attempting to deselect it shows the message "The taxonomy is still used in a launcher of the catalog and therefore cannot be deselected."
-
-How you create and configure taxonomies is described on the page [Module Taxonomy](Modules_Taxonomy.md).
 
 [To the top of the page ^](#learning_resource)
 
@@ -106,7 +104,7 @@ How you create and configure taxonomies is described on the page [Module Taxonom
 
 #### Participants can leave {: #allow_leaving_courses}
 
-With this option, you specify whether participants may leave new courses on their own. Existing courses keep their setting. How participants leave a course is described in [Access configuration](../../manual_user/learningresources/Access_configuration.md#leave_learning_resource). The following options are available:<br>
+With this option, you specify whether participants may leave new courses on their own. How participants leave a course is described in [Access configuration](../../manual_user/learningresources/Access_configuration.md#leave_learning_resource). The following options are available:<br>
 **At any time**<br>
 **After course end date or status "Finished"**<br>
 **Never**
@@ -125,7 +123,7 @@ Owners should learn when the status of their learning resource changes. For this
 
 #### Subscription {: #subscription}
 
-With the checkbox "Notify owner of status change for learning resources", you define whether OpenOlat also sets up the subscription for the owners when a new course or another learning resource is created in the authoring area. Already existing subscriptions remain unaffected.<br>
+With the checkbox "Notify owner of status change for learning resources", you define whether OpenOlat also sets up the subscription for the owners when a new course or another learning resource is created in the authoring area.<br>
 You switch all existing subscriptions on or off with the buttons "Activate existing subscriptions" and "Deactivate existing subscriptions".
 
 [To the top of the page ^](#learning_resource)
@@ -136,27 +134,27 @@ You switch all existing subscriptions on or off with the buttons "Activate exist
 
 This setting defines the order in which roles are prioritized when a member has multiple roles when accessing the learning resource. The top role in the list has the highest priority. System roles always have a lower priority than member roles.
 
-The list contains the member roles Owner, Coach and Participant. If a person has none of these roles, OpenOlat opens the learning resource in a system role. The order of the system roles is fixed and cannot be changed: Principal, Course planner, Learning resource manager, CPL master coach, Administrator. For example, a person without a member role who is Principal and Learning resource manager starts in the role Principal and uses the [role change](../../manual_user/learningresources/General_Information/index.md#role_change) in the toolbar to switch to the role Learning resource manager.
+The list contains the member roles Owner, Coach and Participant. If a person has none of these roles, OpenOlat opens the learning resource in a system role. The order of the system roles is fixed: Principal, Course planner, Learning resource manager, CPL master coach (master coach from the Course Planner), Administrator. For example, a person without a member role who is Principal and Learning resource manager starts in the role Principal and uses the [role change](../../manual_user/learningresources/General_Information/index.md#role_change) in the toolbar to switch to the role Learning resource manager.
 
 [To the top of the page ^](#learning_resource)
 
 ---
 
-## Access tab {: #tab_accesss}
+## Access {: #tab_accesss}
 
-The "Access" tab contains the sections Access and Status "Finished".
+The segment "Access" contains the sections Access and Status "Finished".
 
 ### Access section [:octicons-tag-16:{ title="from Release 21.0 (OO-9576)" }](https://track.frentix.com/issue/OO-9576) {: #section_access}
 
 Anyone who is an owner or coach in a course (a learning resource) finds that learning resource in the "Coaching" site. Under "My courses", only the learning resources in which the person is a participant are listed. In the "Access" section, you see how the two sites are set up, and you can show a notice about it.
 
-![My courses and Coaching (Coaching Tool) each enabled for registered users, below them the button Open site settings](assets/modules_learning_resource_tab_access_v3_en.png){ class="shadow lightbox" title="Access tab in the Learning resource module · 2026.10.09" }
+![My courses and Coaching (Coaching Tool) each enabled for registered users, below them the button Open site settings](assets/modules_learning_resource_tab_access_v3_en.png){ class="shadow lightbox" title="Segment Access in the Learning resource module · 2026.10.09" }
 
 ### Show hint in "Courses" {: #coaching_hint}
 
 If this switch is on, owners and coaches receive a notice under "Courses" about the effects of the access setting.
 
-![Toggle button Show hint in "Courses" switched on](assets/modules_learning_resource_tab_access_hint_v1.png){ class="shadow lightbox" title="Access tab in the Learning resource module" }
+![Toggle button Show hint in "Courses" switched on](assets/modules_learning_resource_tab_access_hint_v1.png){ class="shadow lightbox" title="Segment Access in the Learning resource module" }
 
 ![Notice box for coaches/owners with the link To the coaching area](assets/Modules_Learning_Resource_user_hint_v1.png){ class="shadow lightbox" title="Courses area" }
 
@@ -167,7 +165,7 @@ Whether the sites "My courses" and "Coaching" appear in the main navigation and 
 Via the button "Open site settings" you go directly to the "Sites" page of the system administration:<br>
 `Administration > Customizing > Sites`
 
-There you define the order of the sites in the main navigation and for which roles they are visible. You can also deactivate the site "My courses" there. The site "Coaching" stays enabled there as long as "My courses" only shows the learning resources in which the person is a participant. This is how OpenOlat is set by default: owners and coaches then find their learning resources only in the coaching, which is why the checkbox "Enabled" is greyed out for the site "Coaching". This basic setting belongs to the server configuration of the instance, not to the system administration. More on this: [Customizing: Sites >](Customizing_Sites.md#sites)
+There you define the order of the sites in the main navigation and for which roles they are visible. You can also deactivate the site "My courses" there. For the site "Coaching", the checkbox "Enabled" is greyed out, because owners and coaches find their learning resources only there by default: "My courses" shows the learning resources in which the person is a participant. This basic setting is part of the server configuration; whoever operates the server of your instance can change it. More on this: [Customizing: Sites >](Customizing_Sites.md#sites)
 
 !!! note "Access to the setting"
     Only system administrators can open and change this page.

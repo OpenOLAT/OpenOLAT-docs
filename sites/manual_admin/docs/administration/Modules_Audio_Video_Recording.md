@@ -13,7 +13,9 @@ Controls | Recording video and audio directly in the browser, see [Video Recordi
 Here system administrators switch on or off the audio and video recordings that users make in OpenOlat, for example in the Media Center or in tasks. You find the settings in the system administration under:<br>
 `Administration > Modules > Audio/video recording`
 
-## Tab Recording configuration {: #recording_config}
+Above the view there are two buttons side by side, the segments "Recording configuration" and "Conversion jobs". The active segment is highlighted, a click on the other one switches the view below.
+
+## Recording configuration {: #recording_config}
 
 If an external service is set up for the conversion, it converts the recorded audio and video data automatically in the background into a format that is compatible with most browsers. The page then shows the note "The recorded audio and video will be automatically converted to a format compatible with most browsers in the background and by an external service.", and "Video conversion mode" and "Audio conversion mode" cannot be changed. Otherwise you choose the mode yourself, as described below.
 
@@ -41,9 +43,9 @@ Audio files recorded in web browsers are often not in a format that other browse
 - "Local": OpenOlat converts with the tool ffmpeg directly on the server that runs OpenOlat. The field "ffmpeg" shows the path to the tool. If ffmpeg cannot be started, OpenOlat reports "The local audio conversion is not possible." How to install ffmpeg is described on the page [ffmpeg](../installation/ffmpeg.md).
 - "Service": A conversion service takes over the conversion. You enter its address in the mandatory field "Audio conversion service URL".
 
-## Tab Conversion jobs {: #conversion_jobs}
+## Conversion jobs {: #conversion_jobs}
 
-This tab contains audio and video files that are waiting for a conversion or whose conversion failed.
+This segment contains audio and video files that are waiting for a conversion or whose conversion failed.
 
 ## Further information {: #further_information}
 

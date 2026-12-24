@@ -13,9 +13,11 @@ Steuert | Den [Kursbaustein "Video-Livestream"](../../manual_user/learningresour
 Wollen Autor:innen Veranstaltungen live in einen Kurs übertragen, machen Sie hier den Kursbaustein "Video-Livestream" verfügbar und richten den Player ein, der die Streams abspielt. Systemadministrator:innen finden die Einstellungen in der System-Administration unter:<br>
 `Administration > Module > Livestream`
 
-## Tab Einstellungen {: #livestream_settings}
+Über der Ansicht stehen drei Schaltflächen nebeneinander, die Segmente "Einstellungen", "URL Vorlagen" und "Paella player". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter.
 
-Die Seite hat drei Tabs. Im Tab "Einstellungen" schalten Sie den Kursbaustein und die Option "Multistream" ein und legen die Initialwerte für neue Kursbausteine fest. Die Einstellungen im Einzelnen beschreibt die Seite [Kursbaustein "Video-Livestream"](../../manual_user/learningresources/Course_Element_Video_Livestream.de.md).
+## Einstellungen {: #livestream_settings}
+
+Im Segment "Einstellungen" schalten Sie den Kursbaustein und die Option "Multistream" (zwei Streams je Termin) ein und legen unter "Initialwerte" die Vorgaben für neue Kursbausteine fest. Die Einstellungen im Einzelnen beschreibt die Seite [Kursbaustein "Video-Livestream"](../../manual_user/learningresources/Course_Element_Video_Livestream.de.md).
 
 ## URL Vorlagen [:octicons-tag-16:{ title="ab Release 15.3 (OO-5163)" }](https://track.frentix.com/issue/OO-5163){:target="_blank"} {: #livestream_url_templates}
 

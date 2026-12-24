@@ -6,7 +6,7 @@ Name | COVID-Zertifikat
 ---------|----------
 Verfügbar seit | Release 16.0.1 (OO-5695)
 Voreinstellung | ausgeschaltet
-Steuert | Den Tab "COVID-Zertifikat" im Profil, in dem Benutzer:innen ihr Zertifikat hinterlegen, siehe [Persönliche Konfiguration: COVID-Zertifikat](../../manual_user/personal_menu/COVID_certificate.de.md)
+Steuert | Das Segment "COVID-Zertifikat" im Profil, in dem Benutzer:innen ihr Zertifikat hinterlegen, siehe [Persönliche Konfiguration: COVID-Zertifikat](../../manual_user/personal_menu/COVID_certificate.de.md)
 
 ## Wozu dient das Modul "COVID-Zertifikat"? {: #purpose}
 
