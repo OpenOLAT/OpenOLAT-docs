@@ -45,17 +45,21 @@ The selection for "Course element passed" and "Course element score" contains th
 
 ## Award course badges manually {: #award_manually}
 
-If you choose the award procedure "Award manually only" in the step "Award criteria", OpenOlat never awards the badge itself. You can also award an automatically awarded badge by hand, for example to a person who met the criterion outside of OpenOlat.
+A badge with the award procedure "Award manually only" is always awarded by hand. You choose the procedure in the step "Award criteria" when creating the badge. You can also award an automatically awarded badge by hand, for example to a person who met the criterion outside of OpenOlat.
 
 How to award a badge by hand:
 
 1. Open `Course > Administration > Badges`.
 2. Expand the details of the badge with the plus icon at the start of the row, or open the detail page with a click on the name.
-3. Click "Award manually". The button only appears if the course is published.
+3. Click "Award manually". The button appears as soon as the course is published.
 4. In the window "Award badge", select the persons.
 5. Click "Award badge".
 
-Course owners also find "Award manually" in the menu with the three dots at the end of the row. In the course, the tab "Badges" of an assessable course element shows the same list with the same buttons. When creating a badge, you also select the recipients in the last step "Recipients" of the wizard.
+Course owners also find "Award manually" in the menu with the three dots at the end of the row.
+
+In the course, you also reach the list of badges with the same buttons at an assessable course element, for example a test: open the course element and click the segment "Badges" at the top.
+
+You can already select recipients when creating a badge, in the last step "Recipients".
 
 [To the top of the page ^](#award_a_course-badge)
 

@@ -15,7 +15,7 @@ Under `Course > Administration > Reminders`, all reminders of a course are displ
 
 ### Course elements with reminder function [:octicons-tag-16:{ title="from Release 16.0 (OO-5447)" }](https://track.frentix.com/issue/OO-5447)
 
-In addition, there are course elements that can be linked to the reminder function. They have their own "Reminders" tab right on the element.
+If a reminder concerns a single course element, for example a test or a checklist, you create it directly at the course element. In the course editor you find the tab "Reminders" there, in the course the segment "Reminders".
 
 **Call in the course editor:**
 
@@ -23,7 +23,11 @@ In addition, there are course elements that can be linked to the reminder functi
 
 **Call outside the course editor, for course owners only:**
 
-![Highlighted tab "Reminders" of a course element and highlighted role indicator "Owner"](assets/course_reminder_access2_v1_de.png){ class="shadow lightbox" title="Course element outside the course editor" }
+Open the course element in the course. Above its view there are several buttons side by side, the segments, for example "Overview", "Participants" and "Reminders". The active segment is highlighted, a click on another one switches the view below. In the segment "Reminders", you create a new reminder with "Add reminder".
+
+![Highlighted segment "Reminders" of a course element and highlighted role indicator "Owner"](assets/course_reminder_access2_v1_de.png){ class="shadow lightbox" title="Course element outside the course editor" }
+
+For the course element "Task" in a learning path course, the tab and the segment are called "Reminders & to-dos".
 
 
 ### Course title (top-level course node)
@@ -306,7 +310,7 @@ With the help of the e-mail text, which can be customized as needed, you create 
 ### Variables available in the subject
 
 * **$courseName**: The name of the course as on the info page.
-* **$courseAuthors**: The names entered in the course settings, tab "Metadata" under "Authors/Conducted with".
+* **$courseAuthors**: The names entered in the course settings, tab "Info" under "Authors / taught by".
 * **$courseExecPeriodStart**: The date specified in the course settings, tab "Execution" as the start of the execution period.
 * **$courseExecPeriodEnd**: The date specified in the course settings, tab "Execution" as the end of the execution period.
 * **$courseLocation**: The text entered in the course settings, tab "Execution" as the execution location.
@@ -322,15 +326,15 @@ With the help of the e-mail text, which can be customized as needed, you create 
 * **$courseUrl**: The internet address of the course.
 * **$courseName**: The name of the course as on the info page.
 * **$courseDescription**: The description of the course as on the info page.
-* **$courseAuthors**: The names entered in the course settings, tab "Metadata" under "Authors/Conducted with".
+* **$courseAuthors**: The names entered in the course settings, tab "Info" under "Authors / taught by".
 * **$courseCertification**: The description of the certification as specified in the course settings, tab "Info".
 * **$courseExecPeriodStart**: The date specified in the course settings, tab "Execution" as the start of the execution period.
 * **$courseExecPeriodEnd**: The date specified in the course settings, tab "Execution" as the end of the execution period.
-* **$courseExpOfWork**: The estimated amount of time entered as text in the course settings, tab "Metadata" under "Time required".
+* **$courseExpOfWork**: The estimated amount of time entered as text in the course settings, tab "Info" under "Expenditure of work".
 * **$courseLocation**: The text entered in the course settings, tab "Execution" as the execution location.
-* **$courseMainLang**: The language entered in the course settings, tab "Metadata" under "Main language".
+* **$courseMainLang**: The language entered in the course settings, tab "Info" under "Main language".
 * **$courseObjectives**: The text entered as the learning objective description in the course settings, tab "Info".
-* **$courseReference**: The text entered in the course settings, tab "Info" under "Identifier".
+* **$courseReference**: The text entered in the course settings, tab "Metadata" under "Reference".
 * **$courseRequirements**: The text entered in the course settings, tab "Info" under "Requirements".
 * **$courseTeaser**: The teaser text entered in the course settings, tab "Info".
 * **$firstNameAffectedUser**: The first name of the affected person.

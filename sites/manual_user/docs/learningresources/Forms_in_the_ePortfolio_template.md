@@ -21,7 +21,7 @@ A newly created form does not yet contain any elements. You add them directly in
 
 Under "Evaluation", you set who fills in the form: "Only self evaluation" or "Self and external evaluation", in which invited people also fill in the form. How participants invite people to their binder is described on the page [Roles and Rights: Assign roles](../basic_concepts/Assign_Roles.md#role_assignment_invitee). With "Self and external evaluation", two further options are available: With "Invitee can see self evaluation", the invited people also see the self evaluation. With "Anonymous external evaluation", the external evaluation stays anonymous.
 
-Once the owner of the portfolio has published the entry with the form and released people for the external evaluation, the button "Evaluation" appears above the form. With it you compare the evaluations. Each rubric appears there as a radar diagram, see [Compare ratings in the radar diagram](Form_Element_Rubric.md#rubric_radar).
+The owner of the portfolio compares the evaluations directly at the form. To do so, they publish the entry and release people for the external evaluation. Above the form there are then buttons side by side: one segment for the self evaluation, one for each external evaluation and the segment "Evaluation". The segment "Evaluation" shows each [rubric](Form_Element_Rubric.md) of the form as a radar diagram. When invited people see the segments is described under [Compare ratings in the radar diagram](Form_Element_Rubric.md#rubric_radar).
 
 Under "Document", you attach a file to the assignment if needed.
 

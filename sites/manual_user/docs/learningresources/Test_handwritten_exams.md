@@ -46,7 +46,7 @@ This is what a generated cover sheet with all details looks like:
 
 ### Additional sheet {: #additional_sheet}
 
-This step appears when "Additional sheet" is selected. The text editor contains the text that the system administration has stored for the additional sheet: `Administration > e-Assessment > Test > Tab "Tests export"`, see [e-Assessment Administration: Test](../../manual_admin/administration/e-Assessment_Test.md#tab_tests_export). You can adjust the text here for these exams.
+This step appears when "Additional sheet" is selected. The text editor contains the text that the system administration has stored for the additional sheet: `Administration > e-Assessment > Test > Segment "Tests export"`, see [e-Assessment Administration: Test](../../manual_admin/administration/e-Assessment_Test.md#tab_tests_export). You can adjust the text here for these exams.
 
 ### Summary {: #summary}
 

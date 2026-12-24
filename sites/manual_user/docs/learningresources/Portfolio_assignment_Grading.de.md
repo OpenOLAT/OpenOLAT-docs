@@ -23,9 +23,11 @@ Die Kachel steht auf der Übersicht "Mein Portfolio" unter "Öffentlicher Bereic
 
 ### 3. Eintrag wählen {: #comment_choose_entry}
 
-Wählen Sie im Tab "Einträge / To do" einen Eintrag, indem Sie auf seinen Titel klicken. Der Tab ist Ihre Arbeitsliste: Er zeigt die Einträge aller an Sie freigegebenen Mappen, die noch nicht abgeschlossen sind und die Sie noch nicht als "Erledigt" markiert haben. Vorausgewählt ist der Filter "publiziert".
+Über der Ansicht "An mich freigegeben" stehen drei Schaltflächen nebeneinander, die Segmente "Favoriten", "Einträge / To do" und "Mappen". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter.
 
-![Tab "Einträge / To do" mit den publizierten Einträgen, der Tab und der Titel "Lernziele festhalten" sind hervorgehoben: Ein Klick öffnet den Eintrag zum Lesen und Kommentieren](assets/portfolio_assignment_grading_comment3_v2_de.png){ class="shadow lightbox" title="Portfolio, An mich freigegeben · 2026.12.07" }
+Wählen Sie im Segment "Einträge / To do" einen Eintrag, indem Sie auf seinen Titel klicken. Das Segment ist Ihre Arbeitsliste: Es zeigt die Einträge aller an Sie freigegebenen Mappen. Ein Eintrag bleibt in der Liste, bis er geschlossen ist oder Sie ihn als "Erledigt" markieren (siehe [Status der Begutachtung](#comment_status)). Vorausgewählt ist der Filter "publiziert".
+
+![Segment "Einträge / To do" mit den publizierten Einträgen, das Segment und der Titel "Lernziele festhalten" sind hervorgehoben: Ein Klick öffnet den Eintrag zum Lesen und Kommentieren](assets/portfolio_assignment_grading_comment3_v2_de.png){ class="shadow lightbox" title="Portfolio, An mich freigegeben · 2026.12.07" }
 
 
 ### 4. Eintrag ansehen {: #comment_view_entry}
@@ -54,14 +56,20 @@ Mehr zum Löschen eines Kontos finden Sie hier:<br>
 
 ### 7. Eintrag schliessen {: #comment_close_entry}
 
-Als Betreuer:in finden Sie bei einem publizierten Eintrag oben den Button "Eintrag schliessen". Bestätigen Sie die Rückfrage mit "Ja". Der Eintrag erhält damit den Status "abgeschlossen", für alle Personen mit Zugang. Die Teilnehmer:in kann ihn nicht mehr bearbeiten, die Kommentare bleiben lesbar, neue Kommentare sind nicht mehr möglich. Ihr Status der Begutachtung wechselt auf "Erledigt". Im Tab "Einträge / To do" erscheint der Eintrag danach nicht mehr, weil der Tab nur Einträge zeigt, die noch nicht abgeschlossen sind.
+Als Betreuer:in finden Sie bei einem publizierten Eintrag oben den Button "Eintrag schliessen". Bestätigen Sie die Rückfrage mit "Ja". Der Eintrag erhält damit den Status "abgeschlossen", für alle Personen mit Zugang. Eintrag und Kommentare sind ab jetzt nur noch lesbar. Ihr [Status der Begutachtung](#comment_status) wechselt auf "Erledigt", und der Eintrag verschwindet aus dem Segment "Einträge / To do".
 
 ![Button "Eintrag schliessen" oben beim publizierten Eintrag hervorgehoben: Damit beenden Sie die Arbeit an diesem Eintrag](assets/portfolio_assignment_grading_comment7_v2_de.png){ class="shadow lightbox" title="Eintrag, An mich freigegeben · 2026.12.07" }
 
 
 ### 8. Geschlossenen Eintrag wieder öffnen {: #comment_reopen}
 
-Einen abgeschlossenen Eintrag finden Sie in der Mappe: Wählen Sie im Tab "Mappen" die Mappe mit "Auswählen", öffnen Sie den Tab "Einträge" und dort den Eintrag mit "Den ganzen Eintrag lesen". Mit dem Button "Neu eröffnen" öffnen Sie ihn als Betreuer:in wieder für Kommentare. Der Button steht an derselben Stelle wie "Eintrag schliessen", oben beim Eintrag. Bestätigen Sie die Rückfrage mit "Ja". Der Eintrag hat danach wieder den Status "publiziert". War sein Bereich geschlossen (siehe [Bewertung abschliessen](#grading_close)), ist der Bereich damit ebenfalls wieder offen. Ihr Status der Begutachtung bleibt dabei unverändert.
+Als Betreuer:in öffnen Sie einen abgeschlossenen Eintrag wieder für Kommentare:
+
+1. Wählen Sie im Segment "Mappen" die Mappe mit "Auswählen".
+2. Öffnen Sie den Tab "Einträge" und dort den Eintrag mit "Den ganzen Eintrag lesen".
+3. Klicken Sie oben beim Eintrag auf "Neu eröffnen" und bestätigen Sie die Rückfrage mit "Ja".
+
+Der Eintrag hat danach wieder den Status "publiziert". War sein Bereich geschlossen (siehe [Bewertung abschliessen](#grading_close)), ist auch der Bereich wieder offen. Ihr Status der Begutachtung steht weiterhin auf "Erledigt". Wählen Sie dort "In Bearbeitung", damit der Eintrag wieder im Segment "Einträge / To do" erscheint.
 
 ![Abgeschlossener Eintrag im Tab "Einträge" der Mappe, Button "Neu eröffnen" hervorgehoben: Er gibt den Eintrag wieder für Kommentare frei](assets/portfolio_assignment_grading_comment8_v2_de.png){ class="shadow lightbox" title="Mappe, Tab Einträge · 2026.12.07" }
 
@@ -70,15 +78,21 @@ Einen abgeschlossenen Eintrag finden Sie in der Mappe: Wählen Sie im Tab "Mappe
 
 Damit Sie bei vielen Einträgen den Überblick behalten, markieren Sie Ihren eigenen Stand der Begutachtung. Betreuer:innen und Gutachter:innen finden dafür am rechten Rand des Eintrags ein Auswahlfeld mit drei Status:
 
-- "Neu": Der Eintrag ist noch nicht begutachtet oder kommentiert.
+- "Neu": Der Eintrag wartet auf Ihre Begutachtung.
 - "In Bearbeitung": Sie sind an der Begutachtung.
-- "Erledigt": Sie haben den Eintrag begutachtet oder kommentiert.
-
-Dieser Status der Begutachtung ist unabhängig vom Bearbeitungsstatus links, den die Teilnehmer:in mit ihrer Arbeit bestimmt: "Entwurf", "publiziert", "In Überarbeitung" oder "abgeschlossen". OpenOlat setzt den Status der Begutachtung auch selbst: Öffnen Sie einen Eintrag mit dem Status "Neu", wechselt dieser auf "In Bearbeitung". Schliesst eine Betreuer:in den Eintrag, steht er für alle auf "Erledigt". Fordert eine Betreuer:in eine Überarbeitung an, wechselt "Erledigt" zurück auf "In Bearbeitung". Einträge mit Ihrem Status "Erledigt" zeigt der Tab "Einträge / To do" nicht mehr; Sie finden sie über den Tab "Mappen" in der Mappe, wie unter [Schritt 8](#comment_reopen) beschrieben.
+- "Erledigt": Sie haben den Eintrag begutachtet oder kommentiert. Sie finden ihn über das Segment "Mappen" in der Mappe, wie unter [Schritt 8](#comment_reopen) beschrieben.
 
 ![Auswahlfeld für den Status der Begutachtung rechts beim Eintrag gerahmt, hier "In Bearbeitung": So behalten Sie bei vielen Einträgen den Überblick](assets/portfolio_assignment_grading_comment9a_v2_de.png){ class="shadow lightbox" title="Eintrag, An mich freigegeben · 2026.12.07" }
 
-Im Tab "Überblick" der Mappe steht der Status der Begutachtung grau hinterlegt neben dem Bearbeitungsstatus des Eintrags. Ihren Status der Begutachtung sehen nur Sie selbst.
+In drei Fällen setzt OpenOlat den Status der Begutachtung selbst:
+
+- Sie öffnen einen Eintrag mit dem Status "Neu": Der Status wechselt auf "In Bearbeitung".
+- Eine Betreuer:in schliesst den Eintrag: Der Status steht für alle auf "Erledigt".
+- Eine Betreuer:in fordert eine Überarbeitung an: "Erledigt" wechselt zurück auf "In Bearbeitung".
+
+Links beim Eintrag steht der Bearbeitungsstatus. Er zeigt, wie weit die Arbeit der Teilnehmer:in ist: "Entwurf", "publiziert", "In Überarbeitung" oder "abgeschlossen".
+
+Im Tab "Überblick" der Mappe steht der Status der Begutachtung grau hinterlegt neben dem Bearbeitungsstatus des Eintrags. Er ist persönlich: Jede Betreuer:in und jede Gutachter:in sieht den eigenen Stand.
 
 ![Eintrag im Tab "Überblick" der Mappe gerahmt, neben dem Bearbeitungsstatus "publiziert" der grau hinterlegte Status der Begutachtung "Erledigt": Ihr Stand je Eintrag auf einen Blick](assets/portfolio_assignment_grading_comment9b_v2_de.png){ class="shadow lightbox" title="Mappe, Tab Überblick · 2026.12.07" }
 
@@ -106,7 +120,7 @@ In einer Mappe aus einer Portfolioaufgabe kann die Teilnehmer:in einen publizier
 
 ### 3. Eintrag wählen {: #rework_choose_entry} 
 
-Wählen Sie im Tab "Einträge / To do" einen der Einträge aus.<br>
+Wählen Sie im Segment "Einträge / To do" einen der Einträge aus.<br>
 [Siehe oben ^](#comment_choose_entry)
 
 
@@ -157,9 +171,9 @@ Ist die Arbeit fertig, bewerten Sie als Betreuer:in die Mappe: Sie vergeben je B
 
 ### 3. Mappe auswählen {: #grading_choose_binder} 
 
-Klicken Sie auf den Tab "Mappen" und wählen Sie die Mappe, die Sie bewerten, mit "Auswählen".
+Klicken Sie auf das Segment "Mappen" und wählen Sie die Mappe, die Sie bewerten, mit "Auswählen".
 
-![Tab "Mappen" und der Link "Auswählen" in der Zeile der Mappe hervorgehoben: Damit öffnen Sie die Mappe, die Sie bewerten](assets/portfolio_assignment_grading_assess3_v2_de.png){ class="shadow lightbox" title="Portfolio, An mich freigegeben · 2026.12.07" }
+![Segment "Mappen" und der Link "Auswählen" in der Zeile der Mappe hervorgehoben: Damit öffnen Sie die Mappe, die Sie bewerten](assets/portfolio_assignment_grading_assess3_v2_de.png){ class="shadow lightbox" title="Portfolio, An mich freigegeben · 2026.12.07" }
 
 
 ### 4. Tab "Bewertung" wählen {: #grading_tab_grading} 

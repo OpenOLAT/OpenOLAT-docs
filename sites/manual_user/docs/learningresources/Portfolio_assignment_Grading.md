@@ -20,9 +20,11 @@ The tile is on the "My portfolio" overview under "Public area".
 
 ### 3. Choose entry {: #comment_choose_entry}
 
-In the "Entries / To do" tab, select an entry by clicking its title. The tab is your work list: it shows the entries of all binders shared with you that are not yet closed and that you have not yet marked as "Done". The filter "published" is preselected.
+Above the view "Shared with me" there are three buttons side by side, the segments "Favorites", "Entries / To do" and "Binders". The active segment is highlighted, a click on another one switches the view below.
 
-!["Entries / To do" tab with the published entries, the tab and the title "Lernziele festhalten" are highlighted: a click opens the entry for reading and commenting](assets/portfolio_assignment_grading_comment3_v2_en.png){ class="shadow lightbox" title="Portfolio, Shared with me · 2026.12.07" }
+In the segment "Entries / To do", select an entry by clicking its title. The segment is your work list: it shows the entries of all binders shared with you. An entry stays in the list until it is closed or you mark it as "Done" (see [Status of the review](#comment_status)). The filter "published" is preselected.
+
+![Segment "Entries / To do" with the published entries, the segment and the title "Lernziele festhalten" are highlighted: a click opens the entry for reading and commenting](assets/portfolio_assignment_grading_comment3_v2_en.png){ class="shadow lightbox" title="Portfolio, Shared with me · 2026.12.07" }
 
 ### 4. View entry {: #comment_view_entry}
 
@@ -47,13 +49,19 @@ More about deleting an account is available here:<br>
 
 ### 7. Close entry {: #comment_close_entry}
 
-As a coach, you find the button "Close entry" at the top of a published entry. Confirm the prompt with "Yes". The entry then has the status "closed", for all persons with access. The participant can no longer edit it, the comments remain readable, new comments are no longer possible. Your review status changes to "Done". The entry then no longer appears in the "Entries / To do" tab, because the tab only shows entries that are not yet closed.
+As a coach, you find the button "Close entry" at the top of a published entry. Confirm the prompt with "Yes". The entry then has the status "closed", for all persons with access. From now on, the entry and its comments are read-only. Your [review status](#comment_status) changes to "Done", and the entry disappears from the segment "Entries / To do".
 
 ![Button "Close entry" at the top of the published entry highlighted: with it you end the work on this entry](assets/portfolio_assignment_grading_comment7_v2_en.png){ class="shadow lightbox" title="Entry, Shared with me · 2026.12.07" }
 
 ### 8. Reopen a closed entry {: #comment_reopen}
 
-You find a closed entry in the binder: in the "Binders" tab, select the binder with "Select", open the "Entries" tab and there the entry with "Read the whole page". As a coach, you open it for comments again with the button "Reopen". The button is in the same place as "Close entry", at the top of the entry. Confirm the prompt with "Yes". The entry then has the status "published" again. If its section was closed (see [Close assessment](#grading_close)), the section is open again as well. Your review status stays unchanged.
+As a coach, you open a closed entry for comments again:
+
+1. In the segment "Binders", select the binder with "Select".
+2. Open the "Entries" tab and there the entry with "Read the whole page".
+3. Click "Reopen" at the top of the entry and confirm the prompt with "Yes".
+
+The entry then has the status "published" again. If its section was closed (see [Close assessment](#grading_close)), the section is open again as well. Your review status is still "Done". Select "In process" there so that the entry appears in the segment "Entries / To do" again.
 
 ![Closed entry in the "Entries" tab of the binder, button "Reopen" highlighted: it releases the entry for comments again](assets/portfolio_assignment_grading_comment8_v2_en.png){ class="shadow lightbox" title="Binder, Entries tab · 2026.12.07" }
 
@@ -61,15 +69,21 @@ You find a closed entry in the binder: in the "Binders" tab, select the binder w
 
 To keep track of many entries, you mark your own review status. Coaches and reviewers find a selection field with three statuses on the right-hand side of the entry:
 
-- "New": The entry has not been reviewed or commented on yet.
+- "New": The entry is waiting for your review.
 - "In process": You are reviewing it.
-- "Done": You have reviewed or commented on the entry.
-
-This review status is independent of the editing status on the left, which the participant determines with their work: "Draft", "published", "In revision" or "closed". OpenOlat also sets the review status itself: when you open an entry with the status "New", the status changes to "In process". When a coach closes the entry, it is set to "Done" for everyone. When a coach requests a revision, "Done" changes back to "In process". Entries with your status "Done" no longer appear in the "Entries / To do" tab; you find them in the binder via the "Binders" tab, as described in [step 8](#comment_reopen).
+- "Done": You have reviewed or commented on the entry. You find it in the binder via the segment "Binders", as described in [step 8](#comment_reopen).
 
 ![Selection field for the review status framed at the right of the entry, here "In process": it helps you keep track of many entries](assets/portfolio_assignment_grading_comment9a_v2_en.png){ class="shadow lightbox" title="Entry, Shared with me · 2026.12.07" }
 
-In the "Overview" tab of the binder, the review status is shown with a gray background next to the editing status of the entry. Only you see your review status.
+In three cases, OpenOlat sets the review status itself:
+
+- You open an entry with the status "New": the status changes to "In process".
+- A coach closes the entry: the status is set to "Done" for everyone.
+- A coach requests a revision: "Done" changes back to "In process".
+
+The editing status is on the left of the entry. It shows how far the participant's work has progressed: "Draft", "published", "In revision" or "closed".
+
+In the "Overview" tab of the binder, the review status is shown with a gray background next to the editing status of the entry. It is personal: each coach and each reviewer sees their own status.
 
 ![Entry framed in the "Overview" tab of the binder, next to the editing status "published" the review status "Done" with a gray background: your progress per entry at a glance](assets/portfolio_assignment_grading_comment9b_v2_en.png){ class="shadow lightbox" title="Binder, Overview tab · 2026.12.07" }
 
@@ -90,7 +104,7 @@ Open "Portfolio 2.0" in the personal menu.<br>
 [See above ^](#comment_open_shared_binders)
 
 ### 3. Choose entry {: #rework_choose_entry} 
-Select one of the entries in the "Entries / To do" tab.<br>
+Select one of the entries in the segment "Entries / To do".<br>
 [See above ^](#comment_choose_entry)
 
 ### 4. View entry {: #rework_view_entry} 
@@ -133,9 +147,9 @@ Open "Portfolio 2.0" in the personal menu.<br>
 
 ### 3. Choose binder {: #grading_choose_binder} 
 
-Click on the "Binders" tab and select the binder you are assessing with "Select".
+Click the segment "Binders" and select the binder you are assessing with "Select".
 
-![Tab "Binders" and the link "Select" in the row of the binder highlighted: with it you open the binder you are assessing](assets/portfolio_assignment_grading_assess3_v2_en.png){ class="shadow lightbox" title="Portfolio, Shared with me · 2026.12.07" }
+![Segment "Binders" and the link "Select" in the row of the binder highlighted: with it you open the binder you are assessing](assets/portfolio_assignment_grading_assess3_v2_en.png){ class="shadow lightbox" title="Portfolio, Shared with me · 2026.12.07" }
 
 ### 4. Select the "Grading" tab {: #grading_tab_grading} 
 

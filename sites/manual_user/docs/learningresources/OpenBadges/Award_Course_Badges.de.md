@@ -45,17 +45,21 @@ Die Auswahl für "Kursbaustein bestanden" und "Kursbaustein-Score" enthält die 
 
 ## Kurs-Badges manuell vergeben {: #award_manually}
 
-Wählen Sie im Schritt "Vergabekriterien" das Vergabeverfahren "Nur manuell vergeben", vergibt OpenOlat den Badge nie selbst. Auch einen automatisch vergebenen Badge können Sie zusätzlich von Hand vergeben, etwa an eine Person, die das Kriterium ausserhalb von OpenOlat erfüllt hat.
+Einen Badge mit dem Vergabeverfahren "Nur manuell vergeben" vergeben Sie immer von Hand. Das Verfahren wählen Sie beim Erstellen des Badges im Schritt "Vergabekriterien". Auch einen automatisch vergebenen Badge können Sie zusätzlich von Hand vergeben, etwa an eine Person, die das Kriterium ausserhalb von OpenOlat erfüllt hat.
 
 So vergeben Sie einen Badge von Hand:
 
 1. Öffnen Sie `Kurs > Administration > Badges`.
 2. Klappen Sie mit dem Plus-Symbol am Zeilenanfang die Details des Badges auf, oder öffnen Sie mit einem Klick auf den Namen die Detailseite.
-3. Klicken Sie auf "Manuell vergeben". Der Button erscheint nur, wenn der Kurs veröffentlicht ist.
+3. Klicken Sie auf "Manuell vergeben". Der Button erscheint, sobald der Kurs veröffentlicht ist.
 4. Wählen Sie im Fenster "Badge vergeben" die Personen aus.
 5. Klicken Sie auf "Badge vergeben".
 
-Kursbesitzer:innen finden "Manuell vergeben" auch im Menü mit den drei Punkten am Zeilenende. Dieselbe Liste mit denselben Buttons zeigt im Kurs der Tab "Badges" eines bewertbaren Kursbausteins. Beim Erstellen eines Badges wählen Sie die Empfänger:innen zudem im letzten Schritt "Empfänger" des Assistenten aus.
+Kursbesitzer:innen finden "Manuell vergeben" auch im Menü mit den drei Punkten am Zeilenende.
+
+Die Liste der Badges mit denselben Buttons erreichen Sie im Kurs auch bei einem bewertbaren Kursbaustein, etwa einem Test: Öffnen Sie den Kursbaustein und klicken Sie oben auf das Segment "Badges".
+
+Schon beim Erstellen eines Badges wählen Sie Empfänger:innen im letzten Schritt "Empfänger" aus.
 
 [Zum Seitenanfang ^](#award_a_course-badge)
 

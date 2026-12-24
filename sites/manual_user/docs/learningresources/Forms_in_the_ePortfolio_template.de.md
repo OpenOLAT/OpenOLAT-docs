@@ -21,7 +21,7 @@ Ein neu erstelltes Formular enthält noch keine Elemente. Diese fügen Sie direk
 
 Unter "Einschätzung" legen Sie fest, wer das Formular ausfüllt: "Nur Selbsteinschätzung" oder "Selbsteinschätzung und Fremdeinschätzung", bei der eingeladene Personen das Formular ebenfalls ausfüllen. Wie die Teilnehmenden Personen zu ihrer Mappe einladen, beschreibt die Seite [Rollen und Rechte: Rollen zuweisen](../basic_concepts/Assign_Roles.de.md#role_assignment_invitee). Bei "Selbsteinschätzung und Fremdeinschätzung" stehen zwei weitere Optionen zur Wahl: Mit "Selbsteinschätzung an eingeladenen Benutzer:innen anzeigen" sehen die eingeladenen Personen auch die Selbsteinschätzung. Mit "Anonyme Fremdeinschätzung" bleibt die Fremdeinschätzung anonym.
 
-Hat die Besitzer:in des Portfolios den Eintrag mit dem Formular publiziert und Personen für die Fremdeinschätzung freigegeben, erscheint über dem Formular der Button "Auswertung". Damit vergleichen Sie die Einschätzungen. Jede Rubrik erscheint dort als Radar-Diagramm, siehe [Bewertungen im Radar-Diagramm vergleichen](Form_Element_Rubric.de.md#rubric_radar).
+Die Besitzer:in des Portfolios vergleicht die Einschätzungen direkt beim Formular. Dafür publiziert sie den Eintrag und gibt Personen für die Fremdeinschätzung frei. Über dem Formular stehen dann Schaltflächen nebeneinander: ein Segment für die Selbsteinschätzung, eines für jede Fremdeinschätzung und das Segment "Auswertung". Das Segment "Auswertung" zeigt jede [Rubrik](Form_Element_Rubric.de.md) des Formulars als Radar-Diagramm. Wann eingeladene Personen die Segmente sehen, steht unter [Bewertungen im Radar-Diagramm vergleichen](Form_Element_Rubric.de.md#rubric_radar).
 
 Unter "Dokument" hängen Sie der Aufgabe bei Bedarf eine Datei an.
 

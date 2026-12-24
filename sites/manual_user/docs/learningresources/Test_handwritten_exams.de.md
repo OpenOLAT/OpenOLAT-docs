@@ -46,7 +46,7 @@ So sieht ein erzeugtes Deckblatt mit allen Angaben aus:
 
 ### Zusätzliche Seite {: #additional_sheet}
 
-Dieser Schritt erscheint, wenn "Zusätzliche Seite" gewählt ist. Im Texteditor steht der Text, den die System-Administration für die zusätzliche Seite hinterlegt hat: `Administration > e-Assessment > Test > Tab "Prüfungsexport"`, siehe [e-Assessment Administration: Test](../../manual_admin/administration/e-Assessment_Test.de.md#tab_tests_export). Sie können den Text hier für diese Prüfungen anpassen.
+Dieser Schritt erscheint, wenn "Zusätzliche Seite" gewählt ist. Im Texteditor steht der Text, den die System-Administration für die zusätzliche Seite hinterlegt hat: `Administration > e-Assessment > Test > Segment "Prüfungsexport"`, siehe [e-Assessment Administration: Test](../../manual_admin/administration/e-Assessment_Test.de.md#tab_tests_export). Sie können den Text hier für diese Prüfungen anpassen.
 
 ### Zusammenfassung {: #summary}
 

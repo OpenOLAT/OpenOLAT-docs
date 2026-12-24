@@ -43,7 +43,7 @@ A global badge recognises an achievement that goes beyond one course, for exampl
 
 To create and award badges in a course, two switches must be switched on. A third setting defines who awards badges by hand:
 
-1. **OpenBadges in OpenOlat:** System administrators switch the module on in the system administration under: `Administration > e-Assessment > OpenBadges > Tab "Configuration"`.
+1. **OpenBadges in OpenOlat:** System administrators switch the module on in the system administration under: `Administration > e-Assessment > OpenBadges > Segment "Configuration"`.
 2. **Badges in the course:** Course owners switch on "Award badges" in the course under: `Course > Administration > Settings > Tab "Assessment" > Section "Badges"`. Only then do the menu item "Badges" in the course administration, the tab "Badges" in the course editor and the badge entries in the "My course" menu of the toolbar appear.
 3. **Manual awarding:** In the same section, under "Allow manual awarding of badges", you define who awards badges by hand. "for course owners" is always ticked. If you tick "for coaches", the coaches of the course also award badges.
 

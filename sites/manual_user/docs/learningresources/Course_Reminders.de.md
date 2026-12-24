@@ -15,7 +15,7 @@ Unter `Kurs > Administration > Erinnerung` werden alle Erinnerungen eines Kurses
 
 ### Kursbausteine mit Erinnerungsfunktion [:octicons-tag-16:{ title="ab Release 16.0 (OO-5447)" }](https://track.frentix.com/issue/OO-5447)
 
-Zusätzlich gibt es Kursbausteine, die mit der Erinnerungsfunktion verknüpft werden können. Sie haben einen eigenen Tab "Erinnerungen" direkt am Baustein.
+Betrifft eine Erinnerung einen einzelnen Kursbaustein, etwa einen Test oder eine Checkliste, erstellen Sie sie direkt am Kursbaustein. Im Kurseditor finden Sie dort den Tab "Erinnerungen", im Kurs das Segment "Erinnerungen".
 
 **Aufruf im Kurseditor:**
 
@@ -23,7 +23,11 @@ Zusätzlich gibt es Kursbausteine, die mit der Erinnerungsfunktion verknüpft we
 
 **Aufruf ausserhalb des Kurseditors, nur für Kursbesitzer:innen:**
 
-![Markierter Tab "Erinnerungen" eines Kursbausteins und markierte Rollenanzeige "Besitzer:in"](assets/course_reminder_access2_v1_de.png){ class="shadow lightbox" title="Kursbaustein ausserhalb des Kurseditors" }
+Öffnen Sie den Kursbaustein im Kurs. Über seiner Ansicht stehen mehrere Schaltflächen nebeneinander, die Segmente, zum Beispiel "Übersicht", "Teilnehmer:innen" und "Erinnerungen". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter. Im Segment "Erinnerungen" legen Sie mit "Erinnerung hinzufügen" eine neue Erinnerung an.
+
+![Markiertes Segment "Erinnerungen" eines Kursbausteins und markierte Rollenanzeige "Besitzer:in"](assets/course_reminder_access2_v1_de.png){ class="shadow lightbox" title="Kursbaustein ausserhalb des Kurseditors" }
+
+Beim Kursbaustein "Aufgabe" in einem Lernpfadkurs heissen Tab und Segment "Erinnerungen & To-dos".
 
 
 ### Kurstitel (Oberster Kursknoten)
@@ -308,7 +312,7 @@ Mit Hilfe des E-Mail-Textes, der nach Bedarf angepasst werden kann, erstellen Si
 ### Im Betreff verfügbare Variablen
 
 * **$courseName**: Der Name des Kurses wie auf der Infoseite.
-* **$courseAuthors**: Die Namen, die in den Kurseinstellungen, Tab "Metadaten" unter "Autor:innen/Durchführung mit" eingegeben wurden.
+* **$courseAuthors**: Die Namen, die in den Kurseinstellungen, Tab "Info" unter "Autor:innen / Durchführung mit" eingegeben wurden.
 * **$courseExecPeriodStart**: Das Datum, das in den Kurseinstellungen, Tab "Durchführung" als Beginn des Durchführungszeitraums angegeben wurde.
 * **$courseExecPeriodEnd**: Das Datum, das in den Kurseinstellungen, Tab "Durchführung" als Ende des Durchführungszeitraums angegeben wurde.
 * **$courseLocation**: Der Text, der in den Kurseinstellungen, Tab "Durchführung" als Durchführungsort eingegeben wurde.
@@ -324,15 +328,15 @@ Mit Hilfe des E-Mail-Textes, der nach Bedarf angepasst werden kann, erstellen Si
 * **$courseUrl**: Die Internetadresse des Kurses.
 * **$courseName**: Der Name des Kurses wie auf der Infoseite.
 * **$courseDescription**: Die Beschreibung des Kurses wie auf der Infoseite.
-* **$courseAuthors**: Die Namen, die in den Kurseinstellungen, Tab "Metadaten" unter "Autor:innen/Durchführung mit" eingegeben wurden.
+* **$courseAuthors**: Die Namen, die in den Kurseinstellungen, Tab "Info" unter "Autor:innen / Durchführung mit" eingegeben wurden.
 * **$courseCertification**: Die Beschreibung der Bescheinigung, wie sie in den Kurseinstellungen, Tab "Info" angegeben wurde.
 * **$courseExecPeriodStart**: Das Datum, das in den Kurseinstellungen, Tab "Durchführung" als Beginn des Durchführungszeitraums angegeben wurde.
 * **$courseExecPeriodEnd**: Das Datum, das in den Kurseinstellungen, Tab "Durchführung" als Ende des Durchführungszeitraums angegeben wurde.
-* **$courseExpOfWork**: Der geschätzte Zeitaufwand, der in den Kurseinstellungen, Tab "Metadaten" unter "Zeitaufwand" als Text eingegeben wurde.
+* **$courseExpOfWork**: Der geschätzte Zeitaufwand, der in den Kurseinstellungen, Tab "Info" unter "Zeitaufwand" als Text eingegeben wurde.
 * **$courseLocation**: Der Text, der in den Kurseinstellungen, Tab "Durchführung" als Durchführungsort eingegeben wurde.
-* **$courseMainLang**: Die Sprache, die in den Kurseinstellungen, Tab "Metadaten" unter "Hauptsprache" eingegeben wurde.
+* **$courseMainLang**: Die Sprache, die in den Kurseinstellungen, Tab "Info" unter "Hauptsprache" eingegeben wurde.
 * **$courseObjectives**: Der Text, der in den Kurseinstellungen, Tab "Info" als Lernzielbeschreibung eingegeben wurde.
-* **$courseReference**: Der Text, der in den Kurseinstellungen im Tab "Info" unter "Kennzeichen" eingegeben wurde.
+* **$courseReference**: Der Text, der in den Kurseinstellungen im Tab "Metadaten" unter "Kennzeichen" eingegeben wurde.
 * **$courseRequirements**: Der Text, der in den Kurseinstellungen im Tab "Info" unter "Voraussetzungen" eingegeben wurde.
 * **$courseTeaser**: Der Teaser-Text, der in den Kurseinstellungen im Tab "Info" eingegeben wurde.
 * **$firstNameAffectedUser**: Der Vorname der betroffenen Person.

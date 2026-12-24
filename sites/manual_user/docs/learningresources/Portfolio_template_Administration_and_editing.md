@@ -80,7 +80,7 @@ In the "Entries" tab, existing assignments can be edited, moved or deleted.
 
     For an external evaluation to take place, the user must activate people for the assessment in the "Release" tab after taking the portfolio task into their binder with "Collect portfolio task", e.g. all course members, course coaches or specific individual people. ![Activate people for the external evaluation in the Release tab](assets/Portfolio_Freigabe_20.png){ class="shadow lightbox" }
 
-    These people can then use the form and submit evaluations. As soon as the user has published the entry, they compare the evaluations with the button "Evaluation" above the form: each rubric of the form appears as a radar diagram, see [Compare ratings in the radar diagram](Form_Element_Rubric.md#rubric_radar).
+    These people can then use the form and submit evaluations. As soon as the user has published the entry, they compare the evaluations in the segment "Evaluation" above the form: each rubric of the form appears as a radar diagram, see [Compare ratings in the radar diagram](Form_Element_Rubric.md#rubric_radar).
 
 !!! info "Note"
 

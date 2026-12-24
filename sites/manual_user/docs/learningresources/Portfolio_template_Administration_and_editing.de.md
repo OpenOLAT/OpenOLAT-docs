@@ -83,7 +83,7 @@ Im Tab "Einträge" können bestehende Aufgaben bearbeitet, verschoben oder gelö
 
     Damit eine Fremdeinschätzung erfolgen kann, muss die Benutzer:in, nachdem sie die Portfolioaufgabe mit "Portfolioaufgabe abholen" in ihre Mappe übernommen hat, im Tab "Freigabe" Personen für die Bewertung freischalten, z.B. alle Kursmitglieder oder Kursbetreuer:innen oder bestimmte einzelne Personen. ![Personen für die Fremdeinschätzung freischalten im Tab Freigabe](assets/Portfolio_Freigabe_20.png){ class="shadow lightbox" }
 
-    Anschliessend können diese Personen das Formular nutzen und Bewertungen vornehmen. Sobald die Benutzer:in den Eintrag publiziert hat, vergleicht sie mit dem Button "Auswertung" über dem Formular die Einschätzungen: Jede Rubrik des Formulars erscheint als Radar-Diagramm, siehe [Bewertungen im Radar-Diagramm vergleichen](Form_Element_Rubric.de.md#rubric_radar).
+    Anschliessend können diese Personen das Formular nutzen und Bewertungen vornehmen. Sobald die Benutzer:in den Eintrag publiziert hat, vergleicht sie im Segment "Auswertung" über dem Formular die Einschätzungen: Jede Rubrik des Formulars erscheint als Radar-Diagramm, siehe [Bewertungen im Radar-Diagramm vergleichen](Form_Element_Rubric.de.md#rubric_radar).
 
 !!! info "Hinweis"
 

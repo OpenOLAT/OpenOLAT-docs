@@ -43,7 +43,7 @@ Ein globaler Badge zeichnet eine Leistung aus, die über einen Kurs hinausgeht, 
 
 Damit Sie in einem Kurs Badges erstellen und vergeben können, müssen zwei Schalter eingeschaltet sein. Eine dritte Einstellung legt fest, wer Badges von Hand vergibt:
 
-1. **OpenBadges in OpenOlat:** Systemadministrator:innen schalten das Modul in der System-Administration ein unter: `Administration > e-Assessment > OpenBadges > Tab "Konfiguration"`.
+1. **OpenBadges in OpenOlat:** Systemadministrator:innen schalten das Modul in der System-Administration ein unter: `Administration > e-Assessment > OpenBadges > Segment "Konfiguration"`.
 2. **Badges im Kurs:** Kursbesitzer:innen schalten im Kurs den Schalter "Badges vergeben" ein unter: `Kurs > Administration > Einstellungen > Tab "Bewertung" > Abschnitt "Badges"`. Erst dann erscheinen der Menüpunkt "Badges" in der Kurs-Administration, der Tab "Badges" im Kurseditor und die Einträge zu Badges im Menü "Mein Kurs" der Toolbar.
 3. **Manuelle Vergabe:** Im selben Abschnitt legen Sie unter "Manuelle Vergabe von Badges ermöglichen" fest, wer Badges von Hand vergibt. "für Kursbesitzer:innen" ist immer angekreuzt. Kreuzen Sie "für Betreuer:innen" an, vergeben auch die Betreuer:innen des Kurses Badges.
 
