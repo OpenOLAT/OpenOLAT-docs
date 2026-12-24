@@ -11,7 +11,7 @@ Assessment management includes configuring the **assessment mode** and setting u
 
 The other segments depend on these two switches: The segment "Assessment modes" only appears when assessment mode is switched on. The segments "Safe Exam Browser configuration" and "Safe Exam Browser versions" appear as soon as assessment mode or assessment inspection is switched on. If both are switched off, the page shows the configuration directly.
 
-![Switches Enable assessment mode and Enable assessment inspection, both switched on](assets/e-assessment_mgmt_tab_config_v1_en.png){ class="shadow lightbox" title="Segment Assessment management configuration in the system administration" }
+![Switches Enable assessment mode and Enable assessment inspection, both switched on](assets/e-assessment_mgmt_tab_config_v2_en.png){ class="shadow lightbox" title="Segment Assessment management configuration in the system administration · 2026.12.24" }
 
 [To the top of the page ^](#assessment_mgmt)
 
@@ -23,7 +23,7 @@ As a system administrator, you can view an overview of all assessment modes crea
 
 The search filters by "ID", "Name", "Start date" and "End date". For each assessment mode, the table shows the columns "Status", "Course", "Title", "Start", "End", "Prep time", "Follow-up" and "For".
 
-![Search fields ID, Name, Start date and End date, below them the table of all created assessment modes](assets/e-assessment_mgmt_tab_modes_v1_en.png){ class="shadow lightbox" title="Segment Assessment modes in the system administration" }
+![Search fields ID, Name, Start date and End date, below them the table of all created assessment modes](assets/e-assessment_mgmt_tab_modes_v2_en.png){ class="shadow lightbox" title="Segment Assessment modes in the system administration · 2026.12.24" }
 
 [To the top of the page ^](#assessment_mgmt)
 
@@ -98,7 +98,7 @@ Deactivated templates are no longer available for selection when configuring an 
 
 In this segment, you can require a minimal version of the Safe Exam Browser instance-wide. This way, exams only run with SEB versions that you approve. To do this, switch on ["Enforce minimal SEB version"](#enforce_min_seb_version).
 
-![Switch Enforce minimal SEB version switched off](assets/e-assessment_mgmt_tab_version_v1_en.png){ class="shadow lightbox" title="Segment Safe Exam Browser versions in the system administration" }
+![Switch Enforce minimal SEB version switched off](assets/e-assessment_mgmt_tab_version_v2_en.png){ class="shadow lightbox" title="Segment Safe Exam Browser versions in the system administration · 2026.12.24" }
 
 If participants open an exam or an assessment inspection with an older version, they see the message "Please update the Safe Exam Browser" instead of the start button.
 
@@ -106,7 +106,7 @@ If participants open an exam or an assessment inspection with an older version, 
 
 Activate **"Enforce minimal SEB version"**. Then set the required version separately per operating system, for example 3.10.1:
 
-![Switch switched on, below it the fields Minimal version Windows, Mac and iOS, each with a version number](assets/e-assessment_mgmt_tab_version_on_v1_en.png){ class="shadow lightbox" title="Segment Safe Exam Browser versions, minimal version enforced" }
+![Switch switched on, below it the fields Minimal version Windows, Mac and iOS, each with a version number](assets/e-assessment_mgmt_tab_version_on_v2_en.png){ class="shadow lightbox" title="Segment Safe Exam Browser versions, minimal version enforced · 2026.12.24" }
 
 The message to the participants names the minimum version that you enter here for their operating system. If OpenOlat does not recognise the operating system, it names the highest of the three versions. What the participants then do is described under [Messages about the Safe Exam Browser](../../manual_user/learningresources/Assessment_mode.md#seb_dialogs).
 

@@ -101,7 +101,7 @@ Deaktivierte Vorlagen stehen bei der Konfiguration eines Prüfungsmodus nicht me
 
 In diesem Segment können Sie systemweit eine minimale Version des Safe Exam Browser verlangen. So laufen Prüfungen nur mit SEB-Versionen, die Sie freigeben. Dazu schalten Sie ["Mindest SEB Version erzwingen"](#enforce_min_seb_version) ein.
 
-![Schalter Mindest SEB Version erzwingen ausgeschaltet](assets/e-assessment_mgmt_tab_version_v1_de.png){ class="shadow lightbox" title="Segment Safe-Exam-Browser-Versionen in der System-Administration" }
+![Schalter Mindest SEB Version erzwingen ausgeschaltet](assets/e-assessment_mgmt_tab_version_v2_de.png){ class="shadow lightbox" title="Segment Safe-Exam-Browser-Versionen in der System-Administration · 2026.12.24" }
 
 Öffnen Teilnehmende eine Prüfung oder eine Prüfungseinsicht mit einer älteren Version, sehen sie statt des Startbuttons den Hinweis "Bitte aktualisieren Sie den Safe Exam Browser".
 

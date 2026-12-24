@@ -73,7 +73,7 @@ Download the browser from the [manufacturer's website (ETH Zurich)](http://www.s
 The Safe Exam Browser is always used within an assessment mode. Activating the assessment mode is therefore a prerequisite. You do this in the system administration under:<br>
 `Administration > e-Assessment > Assessment management > Segment "Assessment management configuration"`
 
-![Switch "Enable assessment mode" turned on in the segment Assessment management configuration](assets/SEB_Admin_step2_v1_en.png){ class="shadow lightbox" title="Assessment management in the system administration" }
+![Switch "Enable assessment mode" turned on in the segment Assessment management configuration](assets/SEB_Admin_step2_v2_en.png){ class="shadow lightbox" title="Assessment management in the system administration · 2026.12.24" }
 
 [To the top of the page ^](#SEB_admin)
 
@@ -89,7 +89,7 @@ A separate minimum version can be defined for each operating system.
 You make this setting in the system administration under:<br>
 `Administration > e-Assessment > Assessment management > Segment "Safe Exam Browser versions"`
 
-![Switch "Enforce minimal SEB version" turned on, with the minimal versions for Windows, Mac and iOS](assets/SEB_Admin_step3_v1_en.png){ class="shadow lightbox" title="Segment Safe Exam Browser versions" }
+![Switch "Enforce minimal SEB version" turned on, with the minimal versions for Windows, Mac and iOS](assets/SEB_Admin_step3_v2_en.png){ class="shadow lightbox" title="Segment Safe Exam Browser versions · 2026.12.24" }
 
 
 !!! note "Note"
@@ -131,7 +131,7 @@ If configuration templates are to be used (clarification in step 5), the clarifi
 - by creating a template directly in OpenOlat
 - by importing a .seb file
 
-![Buttons "Create template" and "Import SEB-File" marked](assets/SEB_Admin_step6_create_import_v1_en.png){ class="shadow lightbox" title="Segment Safe Exam Browser configuration" }
+![Buttons "Create template" and "Import SEB-File" marked](assets/SEB_Admin_step6_create_import_v2_en.png){ class="shadow lightbox" title="Segment Safe Exam Browser configuration · 2026.12.24" }
 
 #### Option 1:
 
@@ -149,7 +149,7 @@ All created or imported configuration templates are listed in the segment "Safe 
 
 !!! info "Columns of the template list"
 
-    ![Template list with the columns Name, Type, Status, Default and #Uses](assets/SEB_Admin_step6_list_v1_en.png){ class="shadow lightbox" title="Segment Safe Exam Browser configuration" }
+    ![Template list with the columns Name, Type, Status, Default and #Uses](assets/SEB_Admin_step6_list_v2_en.png){ class="shadow lightbox" title="Segment Safe Exam Browser configuration · 2026.12.24" }
 
     **Type column**<br>
     This column shows you how the template was created:<br>

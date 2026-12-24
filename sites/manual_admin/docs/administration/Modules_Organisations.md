@@ -157,7 +157,7 @@ You assign educational products to an organisation in the Course Planner, at the
 You find the segment in the system administration under:<br>
 `Administration > Modules > Organisations > Segment "Organisations structures" > "Organisation name" > Segment "Line managers"`
 
-![List of the rights for line managers from View courses and CPL products to View "Reset password" action, all still off, indented rights locked](assets/organisations_edit_tab_line_management_v2_en.png){ class="shadow lightbox" title="Segment Line managers of an organisation · 2026.10.26" }
+![List of the rights for line managers from View courses and CPL products to View "Reset password" action, all still off, indented rights locked](assets/organisations_edit_tab_line_management_v3_en.png){ class="shadow lightbox" title="Segment Line managers of an organisation · 2026.12.24" }
 
 Line managers see the learning progress of their staff in Coaching. In this segment, you use the rights to define which information and actions are available to them. The rights apply to an organisation at the top level of the tree structure and to all its sub-organisations. OpenOlat therefore only shows the segment for organisations at the top level.
 
