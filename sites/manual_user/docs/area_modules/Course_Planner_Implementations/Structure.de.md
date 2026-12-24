@@ -11,7 +11,7 @@ Tabs nach Status und Filter wie "Status", "Typ" und "Durchführungszeitraum" gre
 
 Die Tabelle im Tab "Struktur" bietet folgende Funktionen:
 
-- **Erstellen**: Unter dem Button "Erstellen" legen Sie weitere Elemente direkt unter der Durchführung an. Das Menü bietet nur die Elementtypen an, die der Elementtyp der Durchführung unter "Kindelemente" zulässt, dazu "Neues Element erstellen". Festgelegt werden sie in der System-Administration unter `Administration > Module > Course Planner > Tab "Elementtypen"`. Das Produkt selbst hat keine Struktur: Sie liegt in der Durchführung und geht mit "Element kopieren" auf eine neue Durchführung über.
+- **Erstellen**: Unter dem Button "Erstellen" legen Sie weitere Elemente direkt unter der Durchführung an. Das Menü bietet nur die Elementtypen an, die der Elementtyp der Durchführung unter "Kindelemente" zulässt, dazu "Neues Element erstellen". Festgelegt werden sie in der System-Administration unter `Administration > Module > Course Planner > Segment "Elementtypen"`. Das Produkt selbst hat keine Struktur: Sie liegt in der Durchführung und geht mit "Element kopieren" auf eine neue Durchführung über.
 - **Download**: Mit dem Download-Button laden Sie die angezeigte Struktur als Excel-Datei herunter.
 - **Ref.**: In dieser Spalte zeigen Sie die Inhalte an, die das Element referenziert; der Detailbereich heisst "Referenzierte Kurse".
 - **Stundenpläne**: In der Spalte mit dem Kalendersymbol finden Sie die Stundenpläne der Elemente.

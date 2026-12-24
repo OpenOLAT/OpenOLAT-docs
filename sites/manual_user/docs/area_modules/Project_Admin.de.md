@@ -1,7 +1,15 @@
 # Projekte - Administration {: #administration}
 
 Wenn Sie ein Projekt einrichten, weiterverwenden oder beenden, finden Sie die Befehle dazu an einer Stelle: im 3-Punkte-Menü rechts oben im geöffneten Projekt.<br>
-`Projekte > Tab "Meine Projekte" > "Projekttitel" > 3-Punkte-Menü`
+`Projekte > Segment "Meine Projekte" > "Projekttitel" > 3-Punkte-Menü`
+
+Dürfen Sie Projekte erstellen oder verwalten, stehen im Bereich "Projekte" oben zwei oder drei Schaltflächen nebeneinander, die Segmente. Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter:
+
+* **Meine Projekte**: die Projekte, in denen Sie Mitglied sind. Haben Sie nur diese Ansicht, öffnet sie sich direkt, ohne Schaltflächen.
+* **Projektvorlagen**: für alle, die Projekte erstellen dürfen, siehe [Projektvorlagen](#project_templates).
+* **Administration**: für Administrator:innen und Projektverwalter:innen, siehe [Administration für Projektverwalter:innen](#tab_administration).
+
+Das 3-Punkte-Menü eines Projekts enthält diese Befehle:
 
 Menüpunkt | Wozu
 ---|---
@@ -16,7 +24,7 @@ Menüpunkt | Wozu
 
 !!! info "Wichtig"
 
-    Welche Einträge das Menü zeigt, hängt von Ihrer Projektrolle ab, zum Beispiel "Besitzer:in", "Leiter:in" oder "Teilnehmer:in". Was jede Rolle darf, zeigt die [Tabelle der Rollen in der Mitgliederverwaltung](../area_modules/Project_Member_Management.de.md#roles).
+    Welche Einträge das Menü zeigt, hängt vom Status des Projekts und von Ihrer Projektrolle ab, zum Beispiel "Besitzer:in", "Leiter:in" oder "Teilnehmer:in". "Projekt reaktivieren" erscheint erst, wenn das Projekt abgeschlossen oder gelöscht ist. Was jede Rolle darf, zeigt die [Tabelle der Rollen in der Mitgliederverwaltung](../area_modules/Project_Member_Management.de.md#roles).
 
 ## Projekt bearbeiten {: #edit_project}
 
@@ -45,7 +53,7 @@ So erscheinen die vier Angaben auf der Startseite des Projekts:
 
 Drei weitere Felder erscheinen nicht oder nur klein auf der Startseite:
 
-* **Administrative Freigabe**: Pflichtfeld. Die Organisationen, denen das Projekt zugeordnet ist. Projektverwalter:innen und Administrator:innen dieser Organisationen sehen das Projekt im Tab "Administration". Ohne eine dieser Rollen sehen Sie die Organisationen des Projekts, ändern können Sie sie nicht. Bei einem neuen Projekt sind das die Organisationen, denen Sie angehören.
+* **Administrative Freigabe**: Pflichtfeld. Die Organisationen, denen das Projekt zugeordnet ist. Projektverwalter:innen und Administrator:innen dieser Organisationen sehen das Projekt im Segment "Administration". Ohne eine dieser Rollen sehen Sie die Organisationen des Projekts, ändern können Sie sie nicht. Bei einem neuen Projekt sind das die Organisationen, denen Sie angehören.
 * **Kennzeichen**: Frei wählbare Referenz, zum Beispiel eine Projektnummer. Sie erscheint klein unter dem Titel und als einblendbare Spalte in der Projektliste.
 * **Beschreibung**: Ausführlicher Text zum Projekt. Die Startseite zeigt ihn nicht an.
 
@@ -75,13 +83,17 @@ Ein bestehendes Projekt speichern Sie im 3-Punkte-Menü mit "Als Vorlage speiche
 
 ![Geöffnetes 3-Punkte-Menü rechts neben dem Status des Projekts, gerahmt der Eintrag Als Vorlage speichern, mit dem Sie das Projekt als Vorlage für ähnliche Projekte ablegen](assets/project_admin_save_as_template_menu_v1_de.png){ class="shadow lightbox" title="Cockpit eines Projekts · 2026.11.26" }
 
-Es öffnet sich der Dialog "Als Vorlage speichern". Eine private Vorlage steht nur Ihnen zur Verfügung. Eine organisationsweite Vorlage steht allen Mitgliedern der gewählten Organisationen zur Verfügung. Die Auswahl "Sichtbarkeit" mit den Optionen "Nur für mich" und "Für alle Mitglieder der Organisation" sehen nur Personen mit der Organisationsrolle Administrator:in oder Projektverwalter:in. Erlaubt die System-Administration unter `Administration > Module > Projekte` auch Autor:innen, Projekte und Vorlagen hinzuzufügen, sehen auch Autor:innen diese Auswahl. Alle übrigen Personen erstellen immer eine private Vorlage. Bei der Option "Für alle Mitglieder der Organisation" wählen Sie im Feld "Vorlage Organisationen" die Organisationen aus, in denen Sie eine dieser Rollen haben. :octicons-tag-16:{ title="ab Release 21.0.3 (OO-9719)" }
+Es öffnet sich der Dialog "Als Vorlage speichern". Ohne eine der folgenden Rollen erstellen Sie eine private Vorlage: Sie steht nur Ihnen zur Verfügung.
 
-![Auswahl Sichtbarkeit mit den Optionen Nur für mich und Für alle Mitglieder der Organisation, darunter das Pflichtfeld Vorlage Organisationen](assets/projekte_admin_vorlage_sichtbarkeit_v1_de.png){ class="shadow lightbox" title="Dialog Leere Vorlage erstellen" }
+Administrator:innen und Projektverwalter:innen wählen im Dialog zusätzlich die "Sichtbarkeit". Mit "Nur für mich" bleibt die Vorlage privat. Mit "Für alle Mitglieder der Organisation" steht sie allen Mitgliedern der Organisationen zur Verfügung, die im Feld "Vorlagen-Organisationen" gewählt sind. Zur Wahl stehen die Organisationen, in denen Sie eine dieser Rollen haben. Autor:innen sehen die Auswahl ebenfalls, wenn die System-Administration ihnen erlaubt, Projekte und Vorlagen hinzuzufügen: `Administration > Module > Projekte`. :octicons-tag-16:{ title="ab Release 21.0.3 (OO-9719)" }
 
-Eine Vorlage, die nicht auf einem bestehenden Projekt aufbaut, legen Sie im Tab "Projektvorlagen" an: `Projekte > Tab "Projektvorlagen" > Button "Leere Vorlage erstellen"`. Für die Sichtbarkeit gilt dort dieselbe Regel wie beim Speichern eines Projekts als Vorlage.
+Eine Vorlage, die nicht auf einem bestehenden Projekt aufbaut, legen Sie im Segment "Projektvorlagen" an: `Projekte > Segment "Projektvorlagen" > Button "Leere Vorlage erstellen"`.
 
-![Tab Projektvorlagen und rechts oben, gerahmt, der Button Leere Vorlage erstellen, mit dem Sie eine Vorlage ohne bestehendes Projekt anlegen](assets/project_admin_empty_template_v1_de.png){ class="shadow lightbox" title="Tab Projektvorlagen im Bereich Projekte · 2026.11.26" }
+![Segment Projektvorlagen und rechts oben, gerahmt, der Button Leere Vorlage erstellen, mit dem Sie eine Vorlage ohne bestehendes Projekt anlegen](assets/project_admin_empty_template_v1_de.png){ class="shadow lightbox" title="Segment Projektvorlagen im Bereich Projekte · 2026.11.26" }
+
+Im Dialog "Leere Vorlage erstellen" gilt für die Sichtbarkeit dieselbe Regel wie beim Speichern eines Projekts als Vorlage. Das Feld "Administrative Freigabe" ist unter [Projekt bearbeiten](#edit_project) beschrieben.
+
+![Auswahl Sichtbarkeit mit den Optionen Nur für mich und Für alle Mitglieder der Organisation, darunter das Pflichtfeld Vorlagen-Organisationen](assets/projekte_admin_vorlage_sichtbarkeit_v1_de.png){ class="shadow lightbox" title="Dialog Leere Vorlage erstellen" }
 
 
 ## Projekt abschliessen {: #close_project}
@@ -116,16 +128,16 @@ Löschen können ein Projekt nur Personen mit einer dieser Rollen:
 
 !!! info "Wichtig"
 
-    Ein gelöschtes Projekt erscheint im Tab "Meine Projekte" und im Tab "Administration" in der Liste "Gelöschte". Dort lässt es sich nur noch ansehen, nicht mehr bearbeiten. Dieselben Personen, die es löschen dürfen, können es mit "Projekt reaktivieren" wieder aktivieren.
+    Ein gelöschtes Projekt erscheint im Segment "Meine Projekte" und im Segment "Administration" in der Liste "Gelöschte". Dort lässt es sich nur noch ansehen, nicht mehr bearbeiten. Dieselben Personen, die es löschen dürfen, können es mit "Projekt reaktivieren" wieder aktivieren.
 
 
-## Tab Administration [:octicons-tag-16:{ title="ab Release 18.0 (OO-6845)" }](https://track.frentix.com/issue/OO-6845) {: #tab_administration}
+## Administration für Projektverwalter:innen [:octicons-tag-16:{ title="ab Release 18.0 (OO-6845)" }](https://track.frentix.com/issue/OO-6845) {: #tab_administration}
 
-Administrator:innen und Projektverwalter:innen behalten im Bereich "Projekte" die Projekte ihrer Organisationen im Blick und räumen ruhende Projekte auf. Dafür haben sie einen weiteren Tab: `Projekte > Tab "Administration"`.
+Administrator:innen und Projektverwalter:innen behalten im Bereich "Projekte" die Projekte ihrer Organisationen im Blick und räumen ruhende Projekte auf. Dafür haben sie ein eigenes Segment: `Projekte > Segment "Administration"`.
 
-![Tab Administration und die Filter Ohne kürzliche Aktivität, Zu löschen, Abgeschlossen und Gelöschte über der Projektliste, mit denen Sie ruhende Projekte finden](assets/projekte_admin_admin_v1_de.png){ class="shadow lightbox" title="Tab Administration im Bereich Projekte" }
+![Segment Administration und die Filter Ohne kürzliche Aktivität, Zu löschen, Abgeschlossen und Gelöschte über der Projektliste, mit denen Sie ruhende Projekte finden](assets/projekte_admin_admin_v1_de.png){ class="shadow lightbox" title="Segment Administration im Bereich Projekte" }
 
-Über der Projektliste grenzen neben "Alle" und "Aktiv" vier Filter die Liste ein. "Ohne kürzliche Aktivität" und "Zu löschen" gibt es nur in diesem Tab. Als Aktivität zählt jede Aktion im Projekt, auch das Öffnen des Projekts oder einer Datei. Das Datum zeigt die Spalte "Letzte Aktivität".
+Über der Projektliste grenzen neben "Alle" und "Aktiv" vier Filter die Liste ein. "Ohne kürzliche Aktivität" und "Zu löschen" gibt es nur in diesem Segment. Als Aktivität zählt jede Aktion im Projekt, auch das Öffnen des Projekts oder einer Datei. Das Datum zeigt die Spalte "Letzte Aktivität".
 
 * **Ohne kürzliche Aktivität**<br>
 Die Liste zeigt Projekte, in denen seit mehr als 28 Tagen keine Aktivität stattgefunden hat. Ihr Status ist "Aktiv" oder "Abgeschlossen". Prüfen Sie, ob sich diese Projekte abschliessen oder löschen lassen. Im Zweifel fragen Sie bei den Besitzer:innen nach.

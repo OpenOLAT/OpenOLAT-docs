@@ -2,9 +2,9 @@
 
 ## Projektauswahl
 
-Ruft man das Projekt-Tool auf, landet man in der Übersicht mit allen Projekten (Tab "Meine Projekte").
+Öffnen Sie in der Hauptnavigation "Projekte", sehen Sie die aktiven Projekte, in denen Sie Mitglied sind. Dürfen Sie Projekte erstellen oder verwalten, stehen über der Liste zwei oder drei Schaltflächen nebeneinander, die Segmente. Das Segment "Meine Projekte" ist aktiv und hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter, siehe [Projekte - Administration](../area_modules/Project_Admin.de.md).
 
-![Projekte als Kacheln mit Bild, Titel und Status](assets/Meine_Projekte1.jpg){ class="shadow lightbox" title="Übersicht Meine Projekte" }
+![Aktives Segment Meine Projekte, daneben das Segment Projektvorlagen, darunter die Projekte als Kacheln mit Bild, Titel und Mitgliedern](assets/Meine_Projekte1.jpg){ class="shadow lightbox" title="Übersicht Meine Projekte" }
 
 ## Startscreen eines Projekts (Cockpit)
 
@@ -62,6 +62,7 @@ Die [Abonnement-Funktion](../personal_menu/Subscriptions.de.md) steht auch in an
 
 ## Weiterführende Informationen {: #further_information}
 
+[Projekte - Administration >](../area_modules/Project_Admin.de.md)<br>
 [Persönliche Werkzeuge: Abonnements >](../personal_menu/Subscriptions.de.md)<br>
 [Persönliche Werkzeuge >](../personal_menu/Personal_Tools/index.de.md)
 

@@ -177,7 +177,7 @@ Mitgliedschaften können nur neu angelegt, nicht aktualisiert werden.
 | Nachname | Ja | E2, E7, W7 |
 | E-Mail | Ja, ausser in den [E-Mail Einstellungen](../../manual_admin/administration/E-Mail_Settings.de.md#email_address) ist die Option "Obligatorisch" ausgeschaltet | E2, E7, eine Meldung, wenn die Adresse ungültig ist oder ein anderes Konto sie bereits verwendet |
 | ORG - Zugehörigkeit | Ja | E2, E1, E4, bei bestehenden Konten ohne diese Organisation die Meldung von E5 als Warnung |
-| Passwort | Nein | E25 (muss bei bestehenden Konten leer sein), bei Neuanlage eine Meldung, wenn das Passwort die Vorgaben im Tab ["Passwort-Syntax"](../../manual_admin/administration/Login_Password_and_Authentication.de.md#tab-password-syntax) nicht erfüllt |
+| Passwort | Nein | E25 (muss bei bestehenden Konten leer sein), bei Neuanlage eine Meldung, wenn das Passwort die Vorgaben im Segment ["Passwort-Syntax"](../../manual_admin/administration/Login_Password_and_Authentication.de.md#tab-password-syntax) nicht erfüllt |
 | Kontoablauf | Nein | Muss bei Neuanlage in der Zukunft liegen, sonst Fehlermeldung; bei Änderung an bestehenden Konten W7 |
 
 Jedes Konto im Sheet "Konten" braucht mindestens eine Zeile im Sheet "Mitgliedschaft", sonst meldet der Import E21/E24. Bestehende Konten dürfen im Sheet stehen, damit ihre Mitgliedschaften importiert werden. Ihre Angaben ändert der Import nicht: Er legt nur neue Konten an und meldet abweichende Werte bestehender Konten als Warnung.

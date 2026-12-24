@@ -1,7 +1,15 @@
 # Projects - Administration {: #administration}
 
 When you set up, reuse or end a project, you find the commands for this in one place: in the 3-dot menu at the top right of the opened project.<br>
-`Projects > Tab "My projects" > "Project title" > 3-dot menu`
+`Projects > Segment "My projects" > "Project title" > 3-dot menu`
+
+If you are allowed to create or manage projects, two or three buttons appear side by side at the top of the area "Projects": the segments. The active segment is highlighted, and a click on another one switches the view below:
+
+* **My projects**: the projects you are a member of. If this is your only view, it opens directly, without buttons.
+* **Project templates**: for everyone who is allowed to create projects, see [Project templates](#project_templates).
+* **Administration**: for administrators and project managers, see [Administration for project managers](#tab_administration).
+
+The 3-dot menu of a project contains these commands:
 
 Menu item | What for
 ---|---
@@ -16,7 +24,7 @@ Menu item | What for
 
 !!! info "Important"
 
-    Which entries the menu shows depends on your project role, for example "Owner", "Leader" or "Participant". What each role may do is shown in the [table of roles in the members management](../area_modules/Project_Member_Management.md#roles).
+    Which entries the menu shows depends on the status of the project and on your project role, for example "Owner", "Leader" or "Participant". "Reopen project" appears only once the project is closed or deleted. What each role may do is shown in the [table of roles in the members management](../area_modules/Project_Member_Management.md#roles).
 
 ## Edit project {: #edit_project}
 
@@ -45,7 +53,7 @@ This is where the four entries appear on the start page of the project:
 
 Three further fields do not appear on the start page, or only in small print:
 
-* **Administrative access**: Mandatory field. The organisations the project is assigned to. Project managers and administrators of these organisations see the project in the tab "Administration". Without one of these roles, you see the organisations of the project but cannot change them. For a new project, these are the organisations you belong to.
+* **Administrative access**: Mandatory field. The organisations the project is assigned to. Project managers and administrators of these organisations see the project in the segment "Administration". Without one of these roles, you see the organisations of the project but cannot change them. For a new project, these are the organisations you belong to.
 * **Reference**: Freely selectable reference, for example a project number. It appears in small print below the title and as an optional column in the project list.
 * **Description**: Detailed text about the project. The start page does not show it.
 
@@ -75,13 +83,17 @@ You save an existing project as a template with "Save as template" in the 3-dot 
 
 ![Entry Save as template in the 3-dot menu at the top right](assets/project_admin_save_as_template_menu_v1_en.png){ class="shadow lightbox" title="Cockpit of a project · 2026.11.10" }
 
-The dialog "Save as template" opens. A private template is available only to you. An organisation-wide template is available to all members of the selected organisations. The selection "Visibility" with the options "Only for me" and "All organisation members" is shown only to people with the organisation role administrator or project manager. If the system administration under `Administration > Modules > Projects` also allows authors to create projects and templates, authors see this selection as well. All other people always create a private template. With the option "All organisation members", select in the field "Template organisations" the organisations in which you hold one of these roles. :octicons-tag-16:{ title="from Release 21.0.3 (OO-9719)" }
+The dialog "Save as template" opens. Without one of the following roles, you create a private template: it is available only to you.
+
+Administrators and project managers additionally select the "Visibility" in the dialog. With "Only for me", the template stays private. With "All organisation members", it is available to all members of the organisations selected in the field "Template organisations". You can choose from the organisations in which you hold one of these roles. Authors see the selection as well if the system administration allows them to create projects and templates: `Administration > Modules > Projects`. :octicons-tag-16:{ title="from Release 21.0.3 (OO-9719)" }
+
+You create a template that does not build on an existing project in the segment "Project templates": `Projects > Segment "Project templates" > Button "Create empty template"`.
+
+![Segment Project templates and, at the top right, the button Create empty template with which you create a template without an existing project](assets/project_admin_empty_template_v1_en.png){ class="shadow lightbox" title="Segment Project templates in the Projects area · 2026.11.10" }
+
+In the dialog "Create empty template", the same rule for visibility applies as when saving a project as a template. The field "Administrative access" is described under [Edit project](#edit_project).
 
 ![Framed selection Visibility with the options Only for me and All organisation members, below it the mandatory field Template organisations in which you choose who can use the template](assets/project_admin_template_visibility_v1_en.png){ class="shadow lightbox" title="Dialog Create empty template · 2026.11.10" }
-
-You create a template that does not build on an existing project in the tab "Project templates": `Projects > Tab "Project templates" > Button "Create empty template"`. The same rule for visibility applies there as when saving a project as a template.
-
-![Tab Project templates and, at the top right, the button Create empty template with which you create a template without an existing project](assets/project_admin_empty_template_v1_en.png){ class="shadow lightbox" title="Tab Project templates in the Projects area · 2026.11.10" }
 
 
 ## Close project {: #close_project}
@@ -116,18 +128,18 @@ Only people with one of these roles can delete a project:
 
 !!! info "Important"
 
-    A deleted project appears in the tab "My projects" and in the tab "Administration" in the list "Deleted". There it can only be viewed, no longer edited. The same people who may delete it can reactivate it with "Reopen project".
+    A deleted project appears in the segment "My projects" and in the segment "Administration" in the list "Deleted". There it can only be viewed, no longer edited. The same people who may delete it can reactivate it with "Reopen project".
 
 
-## Tab Administration [:octicons-tag-16:{ title="from Release 18.0 (OO-6845)" }](https://track.frentix.com/issue/OO-6845) {: #tab_administration}
+## Administration for project managers [:octicons-tag-16:{ title="from Release 18.0 (OO-6845)" }](https://track.frentix.com/issue/OO-6845) {: #tab_administration}
 
-Administrators and project managers keep track of the projects of their organisations in the area "Projects" and clear up dormant projects. For this they have another tab: `Projects > Tab "Administration"`.
+Administrators and project managers keep track of the projects of their organisations in the area "Projects" and clear up dormant projects. For this they have a segment of their own: `Projects > Segment "Administration"`.
 
-![Framed tab Administration and the framed filters No activity recently, To delete, Closed and Deleted above the project list, with which you find dormant projects](assets/project_admin_admin_tab_filters_v1_en.png){ class="shadow lightbox" title="Tab Administration in the Projects area · 2026.11.10" }
+![Framed segment Administration and the framed filters No recent activity, To delete, Closed and Deleted above the project list, with which you find dormant projects](assets/project_admin_admin_tab_filters_v1_en.png){ class="shadow lightbox" title="Segment Administration in the Projects area · 2026.11.10" }
 
-Above the project list, besides "All" and "Active", four filters narrow down the list. "No activity recently" and "To delete" exist only in this tab. Every action in the project counts as activity, including opening the project or a file. The column "Last activity" shows the date.
+Above the project list, besides "All" and "Active", four filters narrow down the list. "No recent activity" and "To delete" exist only in this segment. Every action in the project counts as activity, including opening the project or a file. The column "Last activity" shows the date.
 
-* **No activity recently**<br>
+* **No recent activity**<br>
 The list shows projects in which there has been no activity for more than 28 days. Their status is "Active" or "Closed". Check whether these projects can be closed or deleted. If in doubt, ask the owners.
 
 * **To delete**<br>

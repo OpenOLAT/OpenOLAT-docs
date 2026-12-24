@@ -9,7 +9,7 @@ Im Menü Gruppen finden Sie alle Gruppen, in denen Sie Betreuer:in oder Teilnehm
 
 * **Favoriten**: Hier finden Sie die Gruppen, die Sie als Favorit gekennzeichnet haben.
 
-* **Meine Gruppen**: Hier finden Sie alle Gruppen aufgelistet, in denen Sie Mitglied sind, egal in welcher Rolle.
+* **Meine Gruppen**: Hier finden Sie alle aktiven Gruppen, in denen Sie Mitglied sind, egal in welcher Rolle.
 
 * **Inaktive Gruppen**: Hier finden Sie Ihre Gruppen mit dem Status "Inaktiv". Eine inaktive Gruppe ist nur noch lesbar: Die Mitglieder sehen sie weiterhin, können in ihren Werkzeugen aber nichts mehr ändern. Inaktiv wird eine Gruppe, wenn eine Betreuer:in sie inaktiviert oder wenn der [Gruppen-Lebenszyklus](../../manual_admin/administration/Automatic_Group_Lifecycle.de.md) sie nach einer bestimmten Zeit ohne Aktivität inaktiviert. Den Gruppen-Lebenszyklus und seine Fristen richten Systemadministrator:innen in der System-Administration ein.
 
@@ -17,23 +17,23 @@ Im Menü Gruppen finden Sie alle Gruppen, in denen Sie Betreuer:in oder Teilnehm
 
 * **Suche**: Hier können Sie gezielt nach einer bestimmten Gruppe suchen.
 
-![Zwei ausgewählte Gruppen und darüber die Buttons Duplizieren, Zusammenführen, Konten verwalten, Konfigurieren, E-Mail versenden, Inaktivieren und Löschen](assets/group_management_my_groups_v2_de.png){ class="shadow lightbox" title="Tab Meine Gruppen im Menü Gruppen · 2026.12.07" }
-
 ## Werkzeuge zum Verwalten
 
 Eine einzelne Gruppe öffnen Sie in jeder Liste mit einem Klick auf ihren Namen.
 
 Sollen mehrere Gruppen gemeinsam bearbeitet werden, können in der ersten Spalte die betreffenden Checkboxen ausgewählt werden. Durch Klick auf die Checkbox in der Titelzeile werden alle Gruppen an- bzw. abgewählt. Dadurch erscheinen Buttons zur gemeinsamen Bearbeitung direkt über der Liste.
 
+![Zwei ausgewählte Gruppen und darüber die Buttons Duplizieren, Zusammenführen, Konten verwalten, Konfigurieren, E-Mail versenden, Inaktivieren und Löschen](assets/group_management_my_groups_v2_de.png){ class="shadow lightbox" title="Tab Meine Gruppen im Menü Gruppen · 2026.12.07" }
+
 Nach Auswahl einer oder mehrerer Gruppen können Sie folgende Aktionen ausführen:
 
 * **Duplizieren**: Das Duplizieren von Gruppen erspart Ihnen die einzelne manuelle Konfiguration der [Gruppenwerkzeuge](../groups/Using_Group_Tools.de.md), wenn diese in allen Gruppen identisch sein sollen.
 * **Zusammenführen**: Ausgewählte Gruppen werden zu einer Gruppe zusammengeführt, nachdem Sie im folgenden Dialog die Zielgruppe ausgewählt haben. Die Mitglieder der übrigen Gruppen kommen in die Zielgruppe, die übrigen Gruppen werden gelöscht. Dazu müssen mindestens 2 Gruppen ausgewählt werden.
-* **Konten verwalten**: Für die ausgewählten Gruppen können bereits eingeschriebene Mitglieder aus der Gruppe entfernt werden, neue Benutzer:innen als Betreuer:innen oder Teilnehmer:innen hinzugefügt oder auf die Warteliste gesetzt werden.
+* **Konten verwalten**: Sie entfernen Mitglieder aus den ausgewählten Gruppen, fügen Benutzer:innen als Betreuer:innen oder Teilnehmer:innen hinzu oder setzen sie auf die Warteliste.
 * **Konfigurieren**: Legen Sie für die ausgewählten Gruppen fest, welche Werkzeuge in der Gruppe verwendet werden. In einem nächsten Schritt können Sie die Gruppen noch mit Kursen verbinden. Die Mitglieder einer verbundenen Gruppe sind damit auch Mitglieder des Kurses.
 * **E-Mail versenden**: Versenden Sie E-Mails auf diese Weise an mehrere Gruppen gleichzeitig.
 * **Inaktivieren**: Die Gruppe erhält den Status "Inaktiv" und ist nur noch lesbar. Diesen Schritt führt auch der Gruppen-Lebenszyklus aus, wenn eine Gruppe länger nicht benutzt wird.
-* **Löschen**: Die Gruppe erhält den Status "Gelöscht". Gruppenverwalter:innen finden sie im Tab "Gruppenverwaltung" unter "III. Gelöschte Gruppen". Dort können sie die Gruppe reaktivieren oder unwiderruflich löschen, oder der Gruppen-Lebenszyklus löscht sie nach seiner Frist unwiderruflich. Ist die Gruppe mit einem Kurs verbunden, wird nur die Gruppe gelöscht, nicht der Kurs.
+* **Löschen**: Die Gruppe erhält den Status "Gelöscht". Gruppenverwalter:innen finden sie im Segment "Gruppenverwaltung" unter "III. Gelöschte Gruppen". Dort können sie die Gruppe reaktivieren oder unwiderruflich löschen, oder der Gruppen-Lebenszyklus löscht sie nach seiner Frist unwiderruflich. Ist die Gruppe mit einem Kurs verbunden, wird nur die Gruppe gelöscht, nicht der Kurs.
 
 !!! info "Wichtig"
 
@@ -43,11 +43,11 @@ Nach Auswahl einer oder mehrerer Gruppen können Sie folgende Aktionen ausführe
 
 ## Gruppenverwaltung für Gruppenverwalter:innen
 
-Personen mit der Rolle Gruppenverwalter:in oder Administrator:in sehen im Menü Gruppen zusätzlich den Tab "Gruppenverwaltung". Die Rolle Gruppenverwalter:in gilt organisationsweit und wird in der Benutzerverwaltung vergeben, siehe [Rollen zuweisen](../basic_concepts/Assign_Roles.de.md).
+Haben Sie die Rolle Gruppenverwalter:in oder Administrator:in, stehen im Menü Gruppen oben zwei Schaltflächen nebeneinander, die Segmente "Gruppen" und "Gruppenverwaltung". Das aktive Segment ist hervorgehoben, ein Klick auf das andere wechselt die Ansicht darunter. Die Rolle Gruppenverwalter:in gilt organisationsweit und wird in der Benutzerverwaltung vergeben, siehe [Rollen zuweisen](../basic_concepts/Assign_Roles.de.md).
 
-Die drei Pfeile oben im Tab zeigen die drei Schritte des Gruppen-Lebenszyklus: aktive, inaktive und gelöschte Gruppen. Jeder Pfeil nennt die eingestellte Methode, also automatisch oder manuell, mit oder ohne Reaktionsfrist (die Tage zwischen der Warnung per E-Mail und dem Schritt), und die Frist bis zum nächsten Schritt.
+Die drei Pfeile oben im Segment "Gruppenverwaltung" zeigen die drei Schritte des Gruppen-Lebenszyklus: aktive, inaktive und gelöschte Gruppen. Jeder Pfeil nennt die eingestellte Methode und die Frist bis zum nächsten Schritt. Die Methode ist automatisch oder manuell, mit oder ohne Reaktionsfrist. Die Reaktionsfrist sind die Tage zwischen der Warnung per E-Mail und dem Schritt. Tabs wie "Länger ohne Aktivität" oder "Zu inaktivieren" grenzen die Liste darunter weiter ein.
 
-![Die drei Schritte des Gruppen-Lebenszyklus, Aktive, Inaktive und Gelöschte Gruppen, je mit Methode und Frist](assets/group_management_menu2_groupmanager_v2_de.png){ class="shadow lightbox" title="Tab Gruppenverwaltung im Menü Gruppen · 2026.12.07" }
+![Die drei Schritte des Gruppen-Lebenszyklus, Aktive, Inaktive und Gelöschte Gruppen, je mit Methode und Frist](assets/group_management_menu2_groupmanager_v2_de.png){ class="shadow lightbox" title="Segment Gruppenverwaltung im Menü Gruppen · 2026.12.07" }
 
 Hier sehen Gruppenverwalter:innen zusätzlich alle Gruppen des Systems, veröffentlichte wie nicht veröffentlichte, und können diese Gruppen im selben Umfang verwalten, wie Gruppenbetreuer:innen ihre eigenen Gruppen.
 

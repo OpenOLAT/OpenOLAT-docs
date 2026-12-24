@@ -2,9 +2,9 @@
 
 ## Project selection
 
-If you open the project tool, you will get an overview of all projects (tab "My projects").
+When you open "Projects" in the main navigation, you see the active projects you are a member of. If you are allowed to create or manage projects, two or three buttons appear side by side above the list: the segments. The segment "My projects" is active and highlighted, and a click on another one switches the view below, see [Projects - Administration](../area_modules/Project_Admin.md).
 
-![Projects as tiles with image, title and status](assets/Meine_Projekte1.jpg){ class="shadow lightbox" title="Overview My projects" }
+![Active segment My projects, next to it the segment Project templates, below them the projects as tiles with image, title and members](assets/Meine_Projekte1.jpg){ class="shadow lightbox" title="Overview My projects" }
 
 ## Start screen of a project (cockpit)
 
@@ -62,6 +62,7 @@ The [subscription function](../personal_menu/Subscriptions.md) is also available
 
 ## Further information {: #further_information}
 
+[Projects - Administration >](../area_modules/Project_Admin.md)<br>
 [User tools: Subscriptions >](../personal_menu/Subscriptions.md)<br>
 [User tools >](../personal_menu/Personal_Tools/index.md)
 

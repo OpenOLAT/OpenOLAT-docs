@@ -10,7 +10,7 @@ Der Unter-Tab erscheint bei Elementen, deren Elementtyp die Verwendung "Durchfü
 
 Automatisierungsregeln entstehen auf zwei Ebenen:
 
-* **Elementtyp-Ebene** in der System-Administration unter `Administration > Module > Course Planner > Tab Elementtypen`: Systemadministrator:innen hinterlegen Standardregeln für jeden Elementtyp. Diese Regeln gelten als Vorlage für alle Elemente dieses Typs.
+* **Elementtyp-Ebene** in der System-Administration unter `Administration > Module > Course Planner > Segment "Elementtypen"`: Systemadministrator:innen hinterlegen Standardregeln für jeden Elementtyp. Diese Regeln gelten als Vorlage für alle Elemente dieses Typs.
 * **Element-Ebene** unter `Course Planner > Durchführungen > "Ihre Durchführung" > Tab Einstellungen > Automatisierung`: Für jedes einzelne Element entscheiden Sie, ob die Regeln des Elementtyps übernommen oder individuell überschrieben werden sollen.
 
 Für das einzelne Element stehen zwei Modi zur Wahl:

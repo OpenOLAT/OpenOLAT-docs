@@ -10,7 +10,7 @@ The sub-tab appears for elements whose element type has the use "Implementation"
 
 Automation rules arise at two levels:
 
-* **Element type level** in the system administration under `Administration > Modules > Course Planner > Tab Element types`: System administrators define default rules for each element type. These rules serve as a template for all elements of this type.
+* **Element type level** in the system administration under `Administration > Modules > Course Planner > Segment "Element types"`: System administrators define default rules for each element type. These rules serve as a template for all elements of this type.
 * **Element level** under `Course Planner > Implementations > "your implementation" > Tab Settings > Automation`: For each individual element, you decide whether the rules of the element type are adopted or overridden individually.
 
 Two modes are available for the individual element:

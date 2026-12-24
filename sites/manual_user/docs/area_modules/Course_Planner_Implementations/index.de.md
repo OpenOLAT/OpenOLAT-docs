@@ -15,11 +15,11 @@ Soll ein Kurs mehrfach und dabei immer gleich verwendet werden, legen Sie ihn al
 
 In der Regel verwenden alle Durchführungen eines Produkts dieselben Kurse. Sie können die Inhalte aber auch je Durchführung anpassen.
 
-Was eine Durchführung enthalten darf, bestimmt ihr Elementtyp. Den Typ wählen Sie beim Erstellen der Durchführung. Die Typen legen Systemadministrator:innen in der System-Administration fest: `Administration > Module > Course Planner > Tab "Elementtypen"`. Den Namen eines Typs vergeben sie frei. Ihre OpenOlat-Instanz kann deshalb andere Typnamen zeigen als das Bild unten.
+Was eine Durchführung enthalten darf, bestimmt ihr Elementtyp. Den Typ wählen Sie beim Erstellen der Durchführung. Die Typen legen Systemadministrator:innen in der System-Administration fest: `Administration > Module > Course Planner > Segment "Elementtypen"`. Den Namen eines Typs vergeben sie frei. Ihre OpenOlat-Instanz kann deshalb andere Typnamen zeigen als das Bild unten.
 
 Eine Durchführung vom Typ Einzelkurs besteht aus genau einem Kurs, ohne weitere Elemente darunter. Für Teilnehmende sieht sie wie ein Kurs aus: Ihre Infoseite zeigt den Kasten "Mein Kurs", siehe [Welche Infoseite Teilnehmende sehen](#participant_info_page). Ob eine Durchführung vom Typ Einzelkurs ist, entscheidet nicht der Name ihres Typs, sondern zwei Einstellungen, die jeder Elementtyp hat: "Unterelemente" steht auf "Nein" (eigenständig, ohne Unterelemente), und "Inhalt" steht auf "Einzelkurs" (nur ein Kurs). Die Tabelle der Elementtypen zeigt beide Werte in den gleichnamigen Spalten.
 
-![Nur der Elementtyp in der letzten Zeile hat in der Spalte "Unterelemente" den Wert "Nein" und in der Spalte "Inhalt" den Wert "Einzelkurs"](../assets/course_planner_implementations_element_types_v1_de.png){ class="shadow lightbox" title="Tab Elementtypen im Modul Course Planner · 2026.10.09" }
+![Nur der Elementtyp in der letzten Zeile hat in der Spalte "Unterelemente" den Wert "Nein" und in der Spalte "Inhalt" den Wert "Einzelkurs"](../assets/course_planner_implementations_element_types_v1_de.png){ class="shadow lightbox" title="Segment Elementtypen im Modul Course Planner · 2026.10.09" }
 
 ### Welche Infoseite Teilnehmende sehen {: #participant_info_page}
 

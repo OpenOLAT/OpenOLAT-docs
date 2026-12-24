@@ -177,7 +177,7 @@ Memberships can only be newly created, not updated.
 | Last name | Yes | E2, E7, W7 |
 | E-mail | Yes, unless the option "Mandatory" is switched off in the [Email Settings](../../manual_admin/administration/E-Mail_Settings.md#email_address) | E2, E7, a message if the address is invalid or another account already uses it |
 | ORG - Affiliation | Yes | E2, E1, E4, for existing accounts without this organisation the message of E5 as a warning |
-| Password | No | E25 (must be empty for existing accounts), on creation a message if the password does not meet the requirements in the tab ["Password syntax"](../../manual_admin/administration/Login_Password_and_Authentication.md#tab-password-syntax) |
+| Password | No | E25 (must be empty for existing accounts), on creation a message if the password does not meet the requirements in the segment ["Password syntax"](../../manual_admin/administration/Login_Password_and_Authentication.md#tab-password-syntax) |
 | Account expiration | No | Must be in the future on creation, otherwise an error message; W7 on change to existing accounts |
 
 Each account in the "Users" sheet needs at least one row in the "Memberships" sheet, otherwise the import reports E21/E24. Existing accounts may be in the sheet so that their memberships are imported. The import does not change their details: it only creates new accounts and reports differing values of existing accounts as a warning.

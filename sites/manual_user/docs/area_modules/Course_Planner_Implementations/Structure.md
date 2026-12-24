@@ -11,7 +11,7 @@ Tabs by status and filters such as "Status", "Type" and "Execution period" narro
 
 The table in the "Structure" tab offers the following functions:
 
-- **Create**: With the "Create" button, you add further elements directly below the implementation. The menu only offers the element types that the element type of the implementation permits under "Child elements", plus "Create new element". They are defined in the system administration under `Administration > Modules > Course Planner > Tab "Element types"`. The product itself has no structure: it lies in the implementation and passes to a new implementation with "Copy element".
+- **Create**: With the "Create" button, you add further elements directly below the implementation. The menu only offers the element types that the element type of the implementation permits under "Child elements", plus "Create new element". They are defined in the system administration under `Administration > Modules > Course Planner > Segment "Element types"`. The product itself has no structure: it lies in the implementation and passes to a new implementation with "Copy element".
 - **Download**: With the download button you download the displayed structure as an Excel file.
 - **Ref.**: In this column you display the content that the element references; the detail area is called "Referenced courses".
 - **Schedules**: In the column with the calendar icon you will find the schedules of the elements.

@@ -90,8 +90,8 @@ Hier sehen Sie, wie viele Kreditpunkte die Person hat und aus welchen Transaktio
 Den Tab sehen Sie, wenn alle drei Bedingungen erfüllt sind:
 
 * Das [Modul Kreditpunkte](../../manual_admin/administration/e-Assessment_Credit_Points.de.md) ist eingeschaltet.
-* Systemadministrator:innen haben im [Modul Course Planner, Tab "Kursplaner:in"](../../manual_admin/administration/Modules_Course_Planner.de.md#tab_course_planner_role) das Recht "Kreditpunkte anzeigen" gesetzt. Standardmässig ist es nicht gesetzt. Es ist ein eigenes Recht des Course Planners, getrennt vom gleichnamigen Recht für Betreuende im Coaching, das an der Organisation oder an einer Rolle gesetzt wird.
-* Sie haben die Organisationsrolle Kursplaner:in.
+* Systemadministrator:innen haben im [Modul Course Planner, Segment "Kursplaner:in"](../../manual_admin/administration/Modules_Course_Planner.de.md#tab_course_planner_role) das Recht "Kreditpunkte anzeigen" gesetzt. Standardmässig ist es nicht gesetzt. Es ist ein eigenes Recht des Course Planners, getrennt vom gleichnamigen Recht für Betreuende im Coaching, das an der Organisation oder an einer Rolle gesetzt wird.
+* Sie haben die Organisationsrolle Kursplaner:in. Auch Administrator:innen brauchen diese Rolle.
 
 Fehlt eine Bedingung, fehlt der Tab ohne Hinweis. Produktbesitzer:innen ohne die Rolle Kursplaner:in sehen ihn deshalb nie.
 

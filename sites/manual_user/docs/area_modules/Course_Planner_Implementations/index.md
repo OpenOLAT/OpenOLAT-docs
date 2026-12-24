@@ -15,11 +15,11 @@ If a course is to be used several times and always in the same way, create it as
 
 As a rule, all implementations of a product use the same courses. You can also adapt the content per implementation, though.
 
-What an implementation may contain is defined by its element type. You choose the type when you create the implementation. System administrators define the types in the system administration: `Administration > Modules > Course Planner > Tab "Element types"`. They name a type freely. Your OpenOlat instance may therefore show other type names than the image below.
+What an implementation may contain is defined by its element type. You choose the type when you create the implementation. System administrators define the types in the system administration: `Administration > Modules > Course Planner > Segment "Element types"`. They name a type freely. Your OpenOlat instance may therefore show other type names than the image below.
 
 An implementation of type Single course consists of exactly one course, without further elements below it. For participants, it looks like a course: its info page shows the box "My course", see [Which info page participants see](#participant_info_page). Whether an implementation is of type Single course does not depend on the name of its type but on two settings that every element type has: "Subelements" is set to "No" (standalone, with no subelements), and "Content" is set to "Single course" (only one course). The table of element types shows both values in the columns of the same name.
 
-![Only the element type in the last row has the value "No" in the column "Subelements" and the value "Single course" in the column "Content"](../assets/course_planner_implementations_element_types_v1_en.png){ class="shadow lightbox" title="Element types tab in the Course Planner module · 2026.10.09" }
+![Only the element type in the last row has the value "No" in the column "Subelements" and the value "Single course" in the column "Content"](../assets/course_planner_implementations_element_types_v1_en.png){ class="shadow lightbox" title="Element types segment in the Course Planner module · 2026.10.09" }
 
 ### Which info page participants see {: #participant_info_page}
 
@@ -37,7 +37,7 @@ What participants do on the info page is described in [General functions: Info p
 
 If you have selected the button "Implementations" on the entry page of the Course Planner, you are taken to a list of the implementations of all products. The "Product" column shows which product an implementation belongs to.
 
-The list opens with the "Relevant" tab. The "Pending memberships" tab shows the implementations with pending memberships, the tabs "Preparation", "Provisional", "Confirmed", "Cancelled" and "Finished" one status each and the "All" tab the whole list. Use filters such as "Product", "Type", "Execution period" or "Occupancy status" to narrow down the selection further.
+The list opens with the "Relevant" tab. The "Pending memberships" tab shows the implementations with pending memberships, the tabs "Preparation", "Provisional", "Confirmed", "Canceled" and "Finished" one status each and the "All" tab the whole list. Use filters such as "Product", "Type", "Execution period" or "Occupancy status" to narrow down the selection further.
 
 ![Opened Occupancy status filter with the values Number not specified, Minimum number not reached, Minimum number reached, Free seats available, Fully booked and Overbooked](../assets/course_planner_implementations_list_v2_en.png){ class="shadow lightbox" title="Implementations page in the Course Planner · 2026.09.30" }
 

@@ -90,8 +90,8 @@ Here you see how many credit points the person has and which transactions they c
 You see the tab if all three conditions are met:
 
 * The [credit points module](../../manual_admin/administration/e-Assessment_Credit_Points.md) is switched on.
-* System administrators have set the right "View credit points" in the [Module Course Planner, tab "Course planner"](../../manual_admin/administration/Modules_Course_Planner.md#tab_course_planner_role). By default, it is not set. It is a separate right of the Course Planner, independent of the right of the same name for coaches in Coaching, which is set on the organisation or on a role.
-* You hold the organisation role course planner.
+* System administrators have set the right "View credit points" in the [Module Course Planner, segment "Course planner"](../../manual_admin/administration/Modules_Course_Planner.md#tab_course_planner_role). By default, it is not set. It is a separate right of the Course Planner, independent of the right of the same name for coaches in Coaching, which is set on the organisation or on a role.
+* You hold the organisation role course planner. Administrators need this role as well.
 
 If a condition is missing, the tab is missing without a notice. Product owners without the role course planner therefore never see it.
 
