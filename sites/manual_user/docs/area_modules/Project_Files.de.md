@@ -9,29 +9,30 @@ Im Abschnitt "Dateien" werden die sechs zuletzt hinzugefügten Dateien angezeigt
 
 ## Dateien hochladen {: #upload}
 
-Am schnellsten lassen sich Dateien im Bereich "Schnellzugriff" hochladen.
+Am schnellsten laden Sie eine Datei direkt im [Cockpit](Project_Cockpit.de.md) des Projekts hoch: Öffnen Sie im Abschnitt "Schnellzugriff" das Pulldown neben dem Button "Notiz erstellen" und wählen Sie "Datei hochladen".
 
-![Eintrag Datei hochladen im aufgeklappten Pulldown neben dem Button Notiz erstellen im Schnellzugriff des Cockpits](assets/Projekte_a.jpg){ class="shadow lightbox" title="Schnellzugriff im Cockpit eines Projekts" }
+![Eintrag Datei hochladen im aufgeklappten Pulldown neben dem Button Notiz erstellen](assets/Projekte_a.jpg){ class="shadow lightbox" title="Schnellzugriff im Cockpit eines Projekts" }
 
-Die hochgeladenen Dateien können je nach Format direkt geöffnet werden.<br>
-Es gelten folgende Grundsätze:
+Im [Bereich "Dateien"](#list) steht dafür der Button "Datei hochladen" bereit.
 
-- Wenn keine Microsoft-Lizenz vorhanden ist, werden docx, pptx und xlsx z.B. mit OnlyOffice geöffnet, wenn dafür eine Lizenz vorhanden ist.
-- Pdf werden in der Regel mit OnlyOffice geöffnet.
-- Bilder werden im Browser geöffnet.
-- HTML-Dateien öffnen sich mit Schreibrecht im HTML-Editor in einem neuen Browserfenster. Mit reinem Leserecht öffnet sich eine Vorschau in einer Lightbox, sofern eine [Inhaltsdomäne](../basic_concepts/Content_Domain.de.md) (separate Adresse für Inhalte) eingerichtet ist. [Zu den Details im Ordnerkonzept >](../basic_concepts/Folder_Concept/Folder_Files.de.md#open_html) [:octicons-tag-16:{ title="ab Release 21.0 (OO-7554)" }](https://track.frentix.com/issue/OO-7554){:target="_blank"}
-- Dateiformate, die eine spezielle Software benötigen, werden nicht geöffnet. OpenOlat bietet stattdessen einen Download an. Die Datei kann so trotzdem zusammen mit den übrigen Daten im Projekt gespeichert werden.<br>Beispiel: Mac-Dateiformate, wie z.B. Pages oder Keynote.
+Im Dialog "Datei hochladen" passen Sie bei Bedarf den Dateinamen an und klicken auf "Hochladen". Jeder Dateiname kommt im Projekt nur einmal vor: Ist er schon vergeben, geben Sie im Feld "Dateiname" einen anderen ein. Meldet OpenOlat eine gelöschte Datei mit diesem Namen, können Sie den Namen auch wieder frei machen: [Dateiname einer gelöschten Datei wieder verwenden](#filename_in_use).
+
+Viele Dateien öffnen Sie nach dem Hochladen direkt in OpenOlat. Was sich öffnet, hängt vom Format ab:
+
+- docx, pptx und xlsx öffnen sich im Dokumenteneditor, den Ihre Organisation eingerichtet hat, zum Beispiel in OnlyOffice.
+- PDF-Dateien öffnen sich im integrierten PDF-Viewer.
+- Bilder öffnen sich im Browser.
+- HTML-Dateien öffnen sich in einem neuen Browserfenster im HTML-Editor, wenn Sie Schreibrecht haben. Mit reinem Leserecht sehen Sie eine Vorschau über der aktuellen Seite (Lightbox). Diese Vorschau setzt eine [Inhaltsdomäne](../basic_concepts/Content_Domain.de.md) (separate Adresse für Inhalte) voraus. [Zu den Details im Ordnerkonzept >](../basic_concepts/Folder_Concept/Folder_Files.de.md#open_html) [:octicons-tag-16:{ title="ab Release 21.0 (OO-7554)" }](https://track.frentix.com/issue/OO-7554){:target="_blank"}
+- Dateien, die eine spezielle Software benötigen, bietet OpenOlat zum Download an, zum Beispiel die Mac-Formate Pages und Keynote.
 
 
 !!! info "Technische Info zu den Dateien"
 
-    * Für die maximale Grösse der Einzeldateien besteht keine Beschränkung.
+    * Sie können Dateien jeder Grösse und jedes Formats hochladen.
 
-    * Das maximale Gesamtvolumen pro Projekt bzw. für alle Projekte ist per Voreinstellung ebenfalls nicht begrenzt.
+    * Das Gesamtvolumen pro Projekt und für alle Projekte ist unbegrenzt.
 
-    * Eine Versionierung wird derzeit nicht vorgenommen.
-
-    * Hinsichtlich der Dateiformate gibt es keine Einschränkungen.
+    * Von jeder Datei gibt es im Projekt eine Fassung, die zuletzt gespeicherte. Brauchen Sie auch ältere Fassungen, speichern Sie diese unter eigenen Dateinamen.
 
 [Zum Seitenanfang ^](#files)
 
@@ -68,9 +69,9 @@ Ebenfalls im Schnellzugriff können auch rasch Dateien erstellt werden. Folgende
 
 ## Video- und Audio-Recording {: #audio_video}
 
-Um Video- oder Audiodateien per Webcam aufzunehmen, wechseln Sie in den Bereich "Dateien". Wählen Sie hier "Video oder Audio aufzeichnen" und erlauben Sie den Zugriff auf Ihre Webcam bzw. Ihr Mikrofon, um die Aufnahme vorzunehmen.
+Ein Video oder eine Audioaufnahme nehmen Sie direkt im Projekt auf, ohne vorher eine Datei vorzubereiten: Öffnen Sie im [Bereich "Dateien"](#list) das Pulldown neben dem Button "Datei hochladen" und wählen Sie "Video aufzeichnen" oder "Audio aufzeichnen". Erlauben Sie danach den Zugriff auf Ihre Webcam bzw. Ihr Mikrofon. Jeder der beiden Einträge erscheint nur, wenn die System-Administration diese Art der Aufnahme im [Modul Audio/Video-Aufnahme](../../manual_admin/administration/Modules_Audio_Video_Recording.de.md) eingeschaltet hat.
 
-![Markierter Button Video oder Audio aufzeichnen neben Hochladen und Dokument erstellen im Bereich Dateien eines Projekts](assets/Projekt_Audio_aunehmen.jpg){ class="shadow lightbox" title="Bereich Dateien eines Projekts" }
+![Umrahmte Einträge Video aufzeichnen und Audio aufzeichnen im aufgeklappten Pulldown neben dem Button Datei hochladen](assets/Projekt_Audio_aunehmen.jpg){ class="shadow lightbox" title="Bereich Dateien eines Projekts" }
 
 Neu aufgenommene Videos werden als mp4-Dateien gespeichert, Audios als m4a-Dateien. Die Dateien stehen dann im Bereich "Dateien" für alle Projektmitglieder zur Verfügung.
 
@@ -134,13 +135,45 @@ Wenden Sie sich ggf. an Ihre Systemadministrator:innen.
 
 ## Dateien löschen {: #delete}
 
-Zum Löschen einer Datei klicken Sie auf die 3 Punkte am Ende einer Zeile und dann auf "Löschen". Die Datei erscheint dann nur noch unter dem Tab "Gelöscht". Sie kann innerhalb eines gewissen Zeitraums wieder hergestellt werden.
+Brauchen Sie eine Datei nicht mehr, nehmen Sie sie aus der Dateiliste: Klicken Sie im [Bereich "Dateien"](#list) auf die 3 Punkte der Datei, wählen Sie "Löschen" und bestätigen Sie. Die Datei liegt danach unbefristet im Tab "Gelöschte", bis sie jemand wiederherstellt oder endgültig löscht.
 
-![Eintrag Löschen im 3-Punkte-Menü am Zeilenende einer Datei in der Tabellenansicht des Bereichs Dateien](assets/project_files_delete_v1_de.png){ class="shadow lightbox" title="3-Punkte-Menü einer Datei im Bereich Dateien" }
+![Eintrag Löschen im aufgeklappten 3-Punkte-Menü am Zeilenende einer Datei](assets/project_files_delete_v1_de.png){ class="shadow lightbox" title="3-Punkte-Menü einer Datei im Bereich Dateien" }
 
-Wollen Sie mehrere Dateien auf einmal löschen (Sammelaktion), dann wählen Sie die Tabellenansicht und markieren die gewünschten Checkboxen am Anfang der Zeilen. Dadurch wird ein Button "Löschen" oberhalb der Liste eingeblendet.
+Welche Dateien Sie löschen können, hängt von Ihrer [Rolle im Projekt](Project_Member_Management.de.md#roles) ab: Besitzer:innen, Leiter:innen und das Projektbüro löschen jede Datei. Wer eine Datei selbst angelegt hat, kann diese Datei ebenfalls löschen.
 
-![Button Löschen oberhalb der Dateiliste, nachdem Dateien über die Checkboxen am Zeilenanfang ausgewählt wurden](assets/project_files_delete_several_v1_de.png){ class="shadow lightbox" title="Sammelaktion Löschen im Bereich Dateien" }
+Wollen Sie mehrere Dateien auf einmal löschen (Sammelaktion), wechseln Sie mit dem Button rechts oberhalb der Liste in die Tabellenansicht. Dort steht am Anfang jeder Zeile eine Checkbox.
+
+![Umrahmte Spalte mit den Checkboxen am Zeilenanfang und umrahmter Button für die Tabellenansicht rechts oberhalb der Liste](assets/project_files_delete_several_v1_de.png){ class="shadow lightbox" title="Tabellenansicht im Bereich Dateien eines Projekts" }
+
+Markieren Sie die gewünschten Dateien und klicken Sie auf den Button "Löschen", der dann oberhalb der Liste erscheint.
+
+### Gelöschte Dateien wiederherstellen oder endgültig löschen [:octicons-tag-16:{ title="ab Release 18.2.2 (OO-7558)" }](https://track.frentix.com/issue/OO-7558){:target="_blank"} {: #restore}
+
+Haben Sie eine Datei versehentlich gelöscht, holen Sie sie jederzeit aus dem Tab "Gelöschte" zurück. Sie finden ihn unter:<br>
+`Projekte > Meine Projekte > "Projekttitel" > Dateien > Tab "Gelöschte"`
+
+Klicken Sie bei der Datei auf die 3 Punkte und wählen Sie, was mit ihr geschieht:
+
+- **Wiederherstellen**: Die Datei steht wieder in der Dateiliste. Dafür brauchen Sie im Projekt die Rolle Besitzer:in, Leiter:in oder Projektbüro.
+- **Endgültig löschen**: OpenOlat entfernt die Datei nach Ihrer Bestätigung unwiderruflich aus dem Projekt. Das können dieselben Rollen und die Person, die die Datei angelegt hat.
+
+Wollen Sie mehrere Dateien auf einmal endgültig löschen, markieren Sie diese in der Tabellenansicht und klicken Sie oberhalb der Liste auf "Endgültig löschen". Der Dialog listet alle markierten Dateien auf, für die Sie die Berechtigung haben. Diese löscht OpenOlat, sobald Sie bestätigen.
+
+### Dateiname einer gelöschten Datei wieder verwenden {: #filename_in_use}
+
+Sie laden eine Datei hoch, und OpenOlat meldet: "Es gibt bereits eine gelöschte Datei mit dem Namen …". [:octicons-tag-16:{ title="ab Release 21.1.6 / 21.2.2 (OO-10223)" }](https://track.frentix.com/issue/OO-10223){:target="_blank"} Der Name ist belegt, weil die gelöschte Datei weiterhin im Projekt liegt. Zu sehen ist sie nur noch im Tab "Gelöschte". Erst mit dem endgültigen Löschen wird der Dateiname frei.
+
+Sie haben drei Möglichkeiten:
+
+- **Anderen Dateinamen wählen**: Geben Sie der neuen Datei im Feld "Dateiname" einen anderen Namen. So laden Sie sie sofort hoch und entscheiden später über die gelöschte Datei.
+- **Gelöschte Datei endgültig löschen**: Danach laden Sie die neue Datei mit dem gewünschten Dateinamen hoch.
+- **Gelöschte Datei wiederherstellen**: Sie arbeiten mit der bisherigen Datei weiter.
+
+Trägt die gelöschte Datei einen Titel, zeigt die Liste diesen anstelle des Dateinamens. Sie finden die Datei dann, indem Sie im Filter "Dateiname" den vollständigen Dateinamen eingeben.
+
+Dieselbe Meldung erscheint, wenn Sie ein Dokument erstellen oder ein Video oder Audio aufzeichnen. Sie erscheint auch, wenn Sie den Dateinamen einer Datei ändern (3-Punkte-Menü, Eintrag "Metadaten").
+
+Fehlt Ihnen die Berechtigung zum Wiederherstellen oder endgültigen Löschen, wenden Sie sich an die Besitzer:innen, die Leiter:innen oder das Projektbüro des Projekts.
 
 [Zum Seitenanfang ^](#files)
 
@@ -149,10 +182,10 @@ Wollen Sie mehrere Dateien auf einmal löschen (Sammelaktion), dann wählen Sie 
 
 ## Weiterführende Informationen {: #further_information}
 
+[Projekte - Cockpit >](Project_Cockpit.de.md)<br>
 [Inhaltsdomäne >](../basic_concepts/Content_Domain.de.md)<br>
 [Dateien in Ordner >](../basic_concepts/Folder_Concept/Folder_Files.de.md)<br>
 [Projekte: Mitgliederverwaltung >](Project_Member_Management.de.md)<br>
-[Projekte: Überblick >](Project_Overview/index.de.md)<br>
-[Projekte - Cockpit >](Project_Cockpit.de.md)
+[Projekte: Überblick >](Project_Overview/index.de.md)
 
 [Zum Seitenanfang ^](#files)
