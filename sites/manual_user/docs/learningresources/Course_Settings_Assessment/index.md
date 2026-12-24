@@ -149,7 +149,7 @@ Switch on "With success status" and check the criteria that are to apply. A lear
 Coaches may be permitted to...
 
 * Set "Passed/Failed" of the course assessment manually,
-* Reset participant data,
+* Reset participant data in the learning path tool,
 * Assign levels/grading,
 * And release the assessment to the participants. 
 

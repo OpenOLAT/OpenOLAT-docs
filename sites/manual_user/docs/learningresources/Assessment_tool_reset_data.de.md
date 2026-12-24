@@ -35,14 +35,25 @@ Die erzeugten zip-Dateien sind dann im unteren Bereich des Bildschirms aufgelist
 
 ## Voraussetzung/Berechtigung zum Zurücksetzen {: #authorization}
 
-**Kursbesitzer:innen** können Daten immer zurücksetzen.
+Kursbesitzer:innen setzen Daten im Bewertungswerkzeug und im Lernpfad-Werkzeug zurück, bis der Kurs den Status "Beendet" erhält.
 
-**Betreuende** können Daten nur zurücksetzen, wenn sie die Berechtigung dafür erhalten haben. Dazu muss ein:e Kursbesitzer:in
+Sollen auch Betreuer:innen Daten zurücksetzen, erteilt ihnen ein:e Kursbesitzer:in die Berechtigung dafür, für jedes der beiden Werkzeuge einzeln.
 
-1. Kurs öffnen → Administration → Einstellungen
-2. Tab "Bewertung" aufrufen
-3. Unter "Betreuer:innen können" die Option "Daten zurücksetzen" aktivieren
-4. Speichern
+**Berechtigung für das Bewertungswerkzeug**
+
+1. Öffnen Sie im Kurs die Rechte: `Kurs > Administration > Mitgliederverwaltung > Rechte`.
+2. Kreuzen Sie in der Zeile der Kursbetreuer:innen oder der Betreuer:innen einer Gruppe das Recht "Bewertungs-Werkzeug" an. Es gilt für alle Personen in dieser Rolle.
+3. Klicken Sie auf "Speichern".
+
+Mit diesem Recht sehen und bewerten die Betreuer:innen alle Teilnehmer:innen des Kurses und können in Tests auch alle Daten löschen. Mehr dazu: [Recht "Bewertungs-Werkzeug" >](Members_management.de.md#right_assessment_tool)
+
+**Berechtigung für das Lernpfad-Werkzeug**
+
+In Lernpfadkursen setzen Sie Daten auch über den Eintrag "Lernpfad" in der Toolbar zurück, siehe [Zurücksetzen im Lernpfad-Werkzeug](#members_learning_path). So geben Sie den Betreuer:innen diese Möglichkeit:
+
+1. Öffnen Sie im Kurs die Einstellungen zur Bewertung: `Kurs > Administration > Einstellungen > Tab "Bewertung"`.
+2. Wählen Sie im [Abschnitt "Berechtigungen"](Course_Settings_Assessment/index.de.md#section_assessment_rights) unter "Betreuende können" die Option "Daten von Teilnehmenden zurücksetzen".
+3. Klicken Sie auf "Speichern".
 
 [Zum Seitenanfang ^](#reset_data)
 
@@ -70,14 +81,15 @@ Im ersten Schritt "Allgemeine Auswahl" sind "Gesamter Kurs" und "Alle Teilnehmer
 
 ### Zurücksetzen im Bewertungswerkzeug {: #members_assessment_tool}
 
-![Kursbaustein im Bewertungswerkzeug mit Tab "Teilnehmer:innen", zwei markierten Personen und dem Button "Daten zurücksetzen" über der Tabelle](assets/assessment_tool_reset_data_member1_v2_de.png){ class="shadow lightbox" title="Bewertungswerkzeug > Kursbaustein > Teilnehmer:innen · 2026.12.18" }
+Sollen bestimmte Personen einen Kursbaustein oder den ganzen Kurs wiederholen, setzen Sie die Daten dieser Personen im Bewertungswerkzeug gemeinsam zurück.
 
-1. Öffnen Sie das Bewertungswerkzeug unter `Kurs > Administration > Bewertungswerkzeug` und wählen Sie den Kursbaustein.<br>
-Wählen Sie das Wurzelelement des Kurses (oberste Ebene), beziehen sich die folgenden Schritte auf alle Kursbausteine.
-2. Tab Teilnehmer:innen wählen
+1. Öffnen Sie das Bewertungswerkzeug unter `Kurs > Administration > Bewertungswerkzeug` und wählen Sie links den Kursbaustein. Um die Daten des ganzen Kurses zurückzusetzen, wählen Sie links den Kurstitel.
+2. Wählen Sie oben das Segment "Teilnehmer:innen".
 3. Markieren Sie in der ersten Spalte die Kontrollkästchen der Teilnehmer:innen, deren Daten Sie zurücksetzen.
-4. Sobald mindestens 1 Person selektiert ist, erscheinen über der Tabelle weitere Buttons.
-Nach Klick auf den Button "Daten zurücksetzen" werden nach einer Sicherheitsabfrage die Daten der selektierten Personen zurückgesetzt.
+4. Klicken Sie über der Tabelle auf "Daten zurücksetzen". Der Button erscheint, sobald Sie mindestens eine Person markiert haben.
+5. Kreuzen Sie im Dialog an, dass Sie die [Folgen](#impact) verstehen, und bestätigen Sie mit "Daten zurücksetzen".
+
+![Kursbaustein im Bewertungswerkzeug mit Segment "Teilnehmer:innen", zwei markierten Personen und dem Button "Daten zurücksetzen" über der Tabelle](assets/assessment_tool_reset_data_member1_v2_de.png){ class="shadow lightbox" title="Bewertungswerkzeug > Kursbaustein > Teilnehmer:innen · 2026.12.18" }
 
 ### Zurücksetzen im Lernpfad-Werkzeug {: #members_learning_path}
 
@@ -100,16 +112,18 @@ Nach Klick auf den Button "Daten zurücksetzen" werden nach einer Sicherheitsabf
 
 ## Daten bestimmter Kursbausteine ohne Assistent zurücksetzen {: #course_elements}
 
-Je nach Kursbaustein werden folgende Daten zurückgesetzt, respektive annulliert:
+Soll ein einzelner Kursbaustein für alle neu beginnen, wählen Sie ihn im Bewertungswerkzeug und markieren alle Teilnehmer:innen mit dem Kontrollkästchen im Tabellenkopf. Die Schritte sind dieselben wie beim [Zurücksetzen im Bewertungswerkzeug](#members_assessment_tool).
+
+Je nach Kursbaustein setzt OpenOlat folgende Daten zurück:
 
 * Fortschritt
 * Anzahl Versuche
-* Testdurchläufe
+* Testdurchläufe (im Kursbaustein "Test" bleiben sie als ungültig markiert erhalten)
 * Punkte und Erfolgsstatus
-* Freigabe Bewertung
-* Erinnerungen
+* Freigabe der Bewertung für die Teilnehmer:innen
+* Informationen über gesendete Erinnerungen (beim Zurücksetzen des ganzen Kurses)
 
-Beim Zurücksetzen wird eine entsprechende Archivdatei mit den relevanten Daten erstellt und im Anschluss heruntergeladen. Das Archiv steht zusätzlich als Download im Leistungsnachweis der Teilnehmenden zur Verfügung.
+Vorher erstellt OpenOlat ein Archiv mit dem Leistungsnachweis und den exportierten Daten der Kursbausteine, das Ihr Browser als ZIP-Datei herunterlädt. Setzen Sie den ganzen Kurs zurück, steht das Archiv zusätzlich im Leistungsnachweis der Teilnehmenden zum Download bereit.
 
 [Zum Seitenanfang ^](#reset_data)
 
@@ -157,7 +171,7 @@ Die Informationen über gesendete Erinnerungen werden gelöscht. (Gilt nur, wenn
 
 ### Auswirkung auf Leistungsnachweise {: #impact_on_evidence_of_achievements}
 
-Der Leistungsnachweis wird zum Zeitpunkt des Resets versioniert. Er bleibt im persönlichen Menü einsehbar.
+Setzen Sie den ganzen Kurs zurück, bewahrt OpenOlat den bisherigen Leistungsnachweis als eigene Version auf. Die Teilnehmer:innen sehen ihn weiterhin in ihrem persönlichen Menü unter [Leistungsnachweise](../personal_menu/Evidence_of_Achievements.de.md). Setzen Sie nur einzelne Kursbausteine zurück, gilt der aktuelle Leistungsnachweis weiter.
 
 [Zum Seitenanfang ^](#reset_data)
 
@@ -177,13 +191,11 @@ Einmal erworbene Zertifikate werden bei den Daten der Teilnehmer:in gespeichert 
 
 ### Auswirkung auf Kursbausteine {: #impact_on_course_elements}
 
-Das Zurücksetzen der Daten wirkt sich individuell auf einzelne Kursbausteine aus.
-
-Sofern der Kursbaustein einen Export ins Archiv auslöst, wird dieser immer erstellt, auch wenn keine Daten vorhanden sind.
+Was OpenOlat zurücksetzt und was es vorher ins Archiv exportiert, hängt vom Kursbaustein ab.
 
 Baustein | Auswirkung
 ---------|----------
-Aufgabe | Alle Workflow-Daten (Zuweisung, Dokumente, Erweiterungen) zurückgesetzt; Export aller Dokumente ins Archiv
+Aufgabe | Alle Workflow-Daten (Zuweisung, Dokumente, Fristverlängerungen) zurückgesetzt; Export aller Dokumente ins Archiv
 Bewertung | Formular zurückgesetzt; Export der Ergebnisse ins Archiv
 Blog | Einträge bleiben erhalten
 Checkliste | Alle Checkboxen zurückgesetzt; Export der Ergebnisse ins Archiv
@@ -191,23 +203,25 @@ Dateidiskussion | Dateien, Themen und Beiträge bleiben erhalten
 Einschreibung | Einschreibungen in Gruppen werden entfernt
 Formular | Formular zurückgesetzt; Export der Ergebnisse ins Archiv
 Forum | Themen und Beiträge bleiben erhalten
-Gruppenaufgabe | Wenn gesamte Gruppe zurückgesetzt wird: Alle Workflow-Daten (Zuweisung, Dokumente, Erweiterungen) zurückgesetzt; Export aller Dokumente für jeden Teilnehmer ins Archiv
+Gruppenaufgabe | Wenn die gesamte Gruppe zurückgesetzt wird: Alle Workflow-Daten (Zuweisung, Dokumente, Fristverlängerungen) zurückgesetzt; Export aller Dokumente für jeden Teilnehmer ins Archiv
 LTI | Bewertungsformular zurückgesetzt
 Ordner | Inhalte bleiben erhalten
 Podcast | Einträge bleiben erhalten
 Portfolio-Aufgabe | Link zur Portfolioaufgabe entfernt
 SCORM | Versuche zurückgesetzt; Export der Versuche (csv-Datei) ins Archiv
-Selbsttest | Alle Durchführungen zurückgesetzt
+Selbsttest | Anzahl Versuche zurückgesetzt; Testdurchläufe bleiben bestehen
 Struktur | Punktestand zurückgesetzt (nur herkömmlicher Kurs)
 Teilnehmer:innen Ordner | Ordner zurückgesetzt; Export aller eingereichten und zurückgegebenen Dateien ins Archiv
 Terminplanung | Anmeldungen bleiben erhalten
-Test | Alle Versuche zurückgesetzt; Testdurchführungen bleiben bestehen und werden als ungültig markiert; Export der Testergebnisse ins Archiv
-Themenvergabe | Themen-Zuweisungen werden entfernt
-Themenbörse | Zuordnungen und Einschreibungen werden zurückgesetzt
-Übung | Übungsdaten und -versuche zurückgesetzt; Testdurchführungen bleiben bestehen und werden als ungültig markiert; Export der Testergebnisse ins Archiv
-Umfrage | Reset für alle Teilnehmenden: Zurückgesetzt und Export ins Archiv; Reset für einzelne Teilnehmende: Kein Zurücksetzen und Export, da Umfragen anonym sind
-Video-Aufgabe | Alle Versuche zurückgesetzt; Durchführungen bleiben bestehen und werden als ungültig markiert; Export der Testergebnisse ins Archiv
+Test | Alle Versuche zurückgesetzt; Testdurchläufe bleiben bestehen und werden als ungültig markiert; Export der Testergebnisse ins Archiv
+Themenvergabe | Themen-Zuweisungen bleiben erhalten
+Themenbörse | Zuordnungen und Einschreibungen bleiben erhalten
+Übung | Übungsdaten und Durchführungen werden endgültig gelöscht
+Umfrage | Teilnahme zurückgesetzt, die Umfrage lässt sich erneut ausfüllen; bisherige Antworten bleiben erhalten
+Video-Aufgabe | Alle Versuche zurückgesetzt; Durchführungen bleiben bestehen und werden als ungültig markiert
 Wiki | Einträge bleiben erhalten
+
+Den Export ins Archiv erstellt OpenOlat bei jedem Zurücksetzen, auch wenn er leer ist.
 
 [Zum Seitenanfang ^](#reset_data)
 
@@ -235,16 +249,25 @@ Die folgenden Elemente werden beim Zurücksetzen nicht gelöscht:
 
 ## Unterschied: "Daten zurücksetzen" - "Alle Daten löschen" {: #reset_vs_delete}
 
+Sollen Teilnehmer:innen einen Test wiederholen, setzen Sie die Daten zurück. Die bisherigen Testdurchläufe, also die gespeicherten Antworten und Resultate jedes Versuchs, bleiben Ihnen als ungültig markiert erhalten. Mit "Alle Daten löschen" entfernen Sie die Testdurchläufe endgültig, zum Beispiel nach einem Probelauf.
 
-Wenn Sie im Bewertungswerkzeug einen Kursbaustein "Test" gewählt haben, stehen Ihnen sowohl Möglichkeiten zum Zurücksetzen als auch zum Löschen der Daten zur Verfügung. Worin bestehen die Unterschiede?
+Beides finden Sie im Bewertungswerkzeug beim Kursbaustein "Test" im Segment "Teilnehmer:innen":
+
+* **"Daten zurücksetzen" oben rechts:** öffnet den Assistenten.
+* **"Daten zurücksetzen" über der Tabelle:** erscheint, sobald Sie eine Person markiert haben.
+* **"Alle Daten löschen":** steht im 3-Punkte-Menü in der Buttonleiste unter den Segmenten.
 
 ![Kursbaustein "Test" im Bewertungswerkzeug mit "Daten zurücksetzen" oben rechts, "Daten zurücksetzen" über der Tabelle und "Alle Daten löschen" im 3-Punkte-Menü](assets/assessment_tool_reset_data_distinguish_v2_de.png){ class="shadow lightbox" title="Bewertungswerkzeug > Kursbaustein Test · 2026.12.18" }
 
-| Daten zurücksetzen<br>mit Assistent<br>(oben rechts) | Daten für ausgewählte einzelne Teilnehmer:innen ohne Assistent zurücksetzen<br>(über der Tabelle) | Alle Daten löschen<br>(3-Punkte-Menü) |
-| ----------------- | ----------------- | ----------------- |
-| Mit diesem Button öffnen Sie den Assistenten ("Wizard").<br>OpenOlat setzt die Daten nach Ihren Angaben im Assistenten zurück. | Mit diesem Button werden nur die Daten der selektierten Teilnehmer:innen zurückgesetzt.<br>&nbsp; | Mit diesem Button werden alle bisher in diesem Kursbaustein gemachten Eingaben von allen Teilnehmer:innen komplett gelöscht. |
-|<b>Beispiel: |<b>Alle haben 3 Versuche, den Test zu bestehen.| |
-| Im Assistenten sind "Gesamter Kurs" und "Alle Teilnehmer:innen" vorausgewählt. Ohne weitere Auswahl wird bei allen Teilnehmer:innen und in allen Kursbausteinen die Zahl der Versuche wieder auf 0 gesetzt. Auch "Bestanden" und die übrigen Werte aus [dieser Liste](#course_elements) werden zurückgesetzt. Die Daten der bereits gemachten Lösungsversuche ("Test-Runs") bleiben jedoch erhalten und weiterhin im Bewertungswerkzeug sichtbar. | Sie wählen in der Liste eine Person aus und klicken auf "Daten zurücksetzen". Nur bei dieser Person und nur in diesem Kursbaustein wird die Zahl der Versuche wieder auf 0 gesetzt. Auch "Bestanden" und die übrigen Werte aus [dieser Liste](#course_elements) werden zurückgesetzt. Die anderen Teilnehmer:innen und die anderen Kursbausteine behalten ihre Daten. Die Test-Runs bleiben auch hier erhalten. | Alle Daten der bereits gemachten Lösungsversuche ("Test-Runs") werden bei allen Teilnehmer:innen gelöscht. Punkte, "Bestanden" und die Zahl der Versuche setzt OpenOlat zurück. Vorher erstellt OpenOlat ein Archiv der Daten, das Ihr Browser als ZIP-Datei herunterlädt.<br>&nbsp;<br>&nbsp; |
+Die Tabelle vergleicht die drei Bedienelemente am Beispiel eines Tests mit höchstens drei erlaubten Versuchen.
+
+| Frage | "Daten zurücksetzen"<br>oben rechts | "Daten zurücksetzen"<br>über der Tabelle | "Alle Daten löschen"<br>im 3-Punkte-Menü |
+| ----------------- | ----------------- | ----------------- | ----------------- |
+| Wie gehen Sie vor? | Sie wählen im Assistenten ("Wizard") Kursbausteine und Teilnehmer:innen aus. | Sie markieren die Personen in der Tabelle und klicken auf den Button. | Sie wählen den Eintrag im Menü und bestätigen, dass OpenOlat die Daten endgültig löscht. |
+| Für wen und wo gilt es? | Ohne weitere Auswahl für alle Teilnehmer:innen und alle Kursbausteine: "Gesamter Kurs" und "Alle Teilnehmer:innen" sind vorausgewählt. | Nur für die markierten Personen und nur in diesem Kursbaustein. | Für alle Teilnehmer:innen, nur in diesem Kursbaustein. |
+| Was setzt OpenOlat zurück? | Die Zahl der Versuche auf 0, dazu "Bestanden" und die übrigen Werte aus [dieser Liste](#course_elements). Alle haben wieder drei Versuche. | Die Zahl der Versuche auf 0, dazu "Bestanden" und die übrigen Werte aus [dieser Liste](#course_elements). Die markierten Personen haben wieder drei Versuche. | Punkte, "Bestanden" und die Zahl der Versuche. Alle haben wieder drei Versuche. |
+| Was geschieht mit den bisherigen Testdurchläufen? | Sie bleiben im Bewertungswerkzeug sichtbar und sind als ungültig markiert. | Sie bleiben im Bewertungswerkzeug sichtbar und sind als ungültig markiert. | OpenOlat löscht sie endgültig. |
+| Gibt es ein Archiv? | Ja, Ihr Browser lädt es als ZIP-Datei herunter. | Ja, Ihr Browser lädt es als ZIP-Datei herunter. | Ja, Ihr Browser lädt es als ZIP-Datei herunter. |
 
 
 [Zum Seitenanfang ^](#reset_data)
@@ -254,7 +277,10 @@ Wenn Sie im Bewertungswerkzeug einen Kursbaustein "Test" gewählt haben, stehen 
 
 ## Weiterführende Informationen {: #further_information}
 
+[Mitgliederverwaltung >](Members_management.de.md)<br>
+[Kurseinstellungen - Tab Bewertung >](Course_Settings_Assessment/index.de.md)<br>
 [Lernpfadkurs - Überblick >](Learning_path_course/index.de.md)<br>
+[Persönliche Erfolge/Leistungen: Leistungsnachweise >](../personal_menu/Evidence_of_Achievements.de.md)<br>
 [Bewertungswerkzeug: Teilnehmer:innen >](Assessment_tool_tab_Users.de.md)<br>
 [Kurs löschen >](Course_Delete.de.md)<br>
 [Benutzer:in löschen >](../../manual_admin/usermanagement/Delete_User.de.md)

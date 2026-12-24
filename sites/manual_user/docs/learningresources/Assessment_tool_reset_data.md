@@ -33,14 +33,25 @@ The generated zip files are then listed at the bottom of the screen and can be d
 
 ## Prerequisite/authorization for reset {: #authorization}
 
-**Course owners** can always reset data.
+Course owners reset data in the assessment tool and in the learning path tool until the course is given the status "Finished".
 
-**Coaches** can only reset data if they have been granted permission to do so. To do this, a course owner must:
+If coaches are to reset data as well, a course owner grants them permission to do so, separately for each of the two tools.
 
-1. Open course → Administration → Settings
-2. Call up "Assessment" tab
-3. Under "Administrators can," activate the "Reset data" option.
-4. Save
+**Permission for the assessment tool**
+
+1. In the course, open the rights: `Course > Administration > Members management > Rights`.
+2. Tick the right "Assessment tool" in the row of the course coaches or of the coaches of a group. It applies to all people in this role.
+3. Click "Save".
+
+With this right, the coaches see and assess all participants of the course and can also delete all data in tests. More about this: [Right "Assessment tool" >](Members_management.md#right_assessment_tool)
+
+**Permission for the learning path tool**
+
+In learning path courses, you also reset data via the "Learning path" entry in the toolbar, see [Reset in the Learning Path Tool](#members_learning_path). To give coaches this option:
+
+1. In the course, open the assessment settings: `Course > Administration > Settings > Tab "Assessment"`.
+2. In the [section "User rights"](Course_Settings_Assessment/index.md#section_assessment_rights), under "Coaches can", select the option "reset participant data".
+3. Click "Save".
 
 [To the top of the page  ^](#reset_data)
 
@@ -68,14 +79,15 @@ In the first step "General selection", "Entire course" and "All participants" ar
 
 ### Reset in the assessment tool {: #members_assessment_tool}
 
-![Course element in the assessment tool with the "Participants" tab, two selected persons and the "Reset data" button above the table](assets/assessment_tool_reset_data_member1_v2_en.png){ class="shadow lightbox" title="Assessment tool > Course element > Participants · 2026.12.18" }
+If specific people are to repeat a course element or the entire course, you reset the data of these people together in the assessment tool.
 
-1. Open the assessment tool under `Course > Administration > Assessment tool` and select the course element.<br>
-If you select the root element of the course (top level), the following steps apply to all course elements.
-2. Select tab participants
+1. Open the assessment tool under `Course > Administration > Assessment tool` and select the course element on the left. To reset the data of the entire course, select the course title on the left.
+2. Select the segment "Participants" at the top.
 3. In the first column, tick the checkboxes of the participants whose data you want to reset.
-4. As soon as at least one person is selected, additional buttons appear above the table.
-After clicking on the "Reset data" button, the data of the selected persons will be reset after a security prompt.
+4. Click "Reset data" above the table. The button appears as soon as you have selected at least one person.
+5. In the dialog, tick the box to confirm that you understand the [consequences](#impact), and confirm with "Reset data".
+
+![Course element in the assessment tool with the segment "Participants", two selected persons and the "Reset data" button above the table](assets/assessment_tool_reset_data_member1_v2_en.png){ class="shadow lightbox" title="Assessment tool > Course element > Participants · 2026.12.18" }
 
 
 ### Reset in the Learning Path Tool {: #members_learning_path}
@@ -99,16 +111,18 @@ After clicking on the "Reset data" button, the data of the selected persons will
 
 ## Reset data for specific course elements without using the wizard {: #course_elements}
 
-Depending on the course element, the following data will be reset or canceled:
+If a single course element is to start again for everyone, select it in the assessment tool and select all participants with the checkbox in the table header. The steps are the same as for the [reset in the assessment tool](#members_assessment_tool).
+
+Depending on the course element, OpenOlat resets the following data:
 
 * Progress
-* Number of tries
-* Test runs
+* Number of attempts
+* Test runs (in the course element "Test", they are kept, marked as invalid)
 * Points and success status
-* Share rating
-* Reminders
+* Release of the assessment for the participants
+* Information about sent reminders (when the entire course is reset)
 
-When resetting, a corresponding archive file containing the relevant data is created and then downloaded. The archive is also available for download in the participants' performance records.
+Beforehand, OpenOlat creates an archive with the evidence of achievement and the exported data of the course elements, which your browser downloads as a ZIP file. If you reset the entire course, the archive is also available for download in the participants' evidence of achievement.
 
 [To the top of the page  ^](#reset_data)
 
@@ -155,7 +169,7 @@ The information about sent reminders will be deleted. (Applies only if the entir
 
 ### Impact on evidence of achievement {: #impact_on_evidence_of_achievements}
 
-The performance record is versioned at the time of the reset. It remains visible in the personal menu.
+If you reset the entire course, OpenOlat keeps the previous evidence of achievement as a separate version. The participants still see it in their personal menu under [Evidence of achievement](../personal_menu/Evidence_of_Achievements.md). If you reset only individual course elements, the current evidence of achievement remains valid.
 
 [To the top of the page  ^](#reset_data)
 
@@ -175,9 +189,7 @@ Once acquired, certificates are stored with the participant's data and can still
 
 ### Impact on course elements {: #impact_on_course_elements}
 
-Resetting the data has an individual effect on the course elements.
-
-If the course element triggers an export to the archive, this will always be created even if no data is available.
+What OpenOlat resets and what it exports to the archive beforehand depends on the course element.
 
 Course element | Impact
 ---------|----------
@@ -190,22 +202,24 @@ File dialog | Files, topics and posts are preserved
 Folder | Contents are preserved
 Form | Form reset; Export results to archive
 Forum | Topics and posts are preserved
-Group task | When entire group is reset: All workflow data (assignment, documents, extensions) reset; Export of all documents for each participant to archive
+Group task | When the entire group is reset: All workflow data (assignment, documents, deadline extensions) reset; Export of all documents for each participant to archive
 LTI page | Assessment form reset
 Podcast | Entries are preserved
 Portfolio task | Link to portfolio task removed
 SCORM 1.2 | Attempts reset; Export of trials (csv file) to archive
-Self-test | All executions reset
+Self-test | Number of attempts reset; Test runs remain
 Structure | Score reset (conventional course only)
 Participant folder | Folder reset; Export of all submitted and returned files to archive
-Practice | Exercise data and attempts reset; Test executions remain and are marked as invalid; Export of test results to archive
-Survey | Reset for all participants: Reset and export to archive; Reset for individual participants: No reset and export, because surveys are anonymous
-Task | All workflow data (assignment, documents, extensions) reset; Export of all documents to archive
-Test | All attempts reset; Test executions remain and are marked as invalid; Export of test results to archive
-Topic assignment | Topic assignments are removed
-Topic broker | Assignments and enrollments are reset
-Video task | All attempts reset; Executions remain and are marked as invalid; Export test results to archive
+Practice | Practice data and runs are permanently deleted
+Survey | Participation reset, the survey can be filled in again; Previous answers are retained
+Task | All workflow data (assignment, documents, deadline extensions) reset; Export of all documents to archive
+Test | All attempts reset; Test runs remain and are marked as invalid; Export of test results to archive
+Topic assignment | Topic assignments are retained
+Topic broker | Assignments and enrollments are retained
+Video task | All attempts reset; Runs remain and are marked as invalid
 Wiki | Entries remain
+
+OpenOlat creates the export to the archive with every reset, even if it is empty.
 
 [To the top of the page  ^](#reset_data)
 
@@ -233,17 +247,25 @@ The following items will not be deleted during the reset process:
 
 ## Difference: "Reset data" - "Delete all data" {: #reset_vs_delete}
 
+If participants are to repeat a test, you reset the data. The previous test runs, that is the saved answers and results of each attempt, are kept for you, marked as invalid. With "Delete all data", you remove the test runs permanently, for example after a trial run.
 
-If you have selected a course element "Test" in the assessment tool, you have the option to either reset or delete the data. What are the differences?
+You find both in the assessment tool for the course element "Test" in the segment "Participants":
+
+* **"Reset data" at the top right:** opens the wizard.
+* **"Reset data" above the table:** appears as soon as you have selected a person.
+* **"Delete all data":** is in the three-dot menu in the button bar below the segments.
 
 ![Course element "Test" in the assessment tool with "Reset data" at the top right, "Reset data" above the table and "Delete all data" in the three-dot menu](assets/assessment_tool_reset_data_distinguish_v2_en.png){ class="shadow lightbox" title="Assessment tool > Course element Test · 2026.12.18" }
 
+The table compares the three controls using the example of a test that allows a maximum of three attempts.
 
-| Reset data<br>with wizard<br>(top right) | Reset data of selected participants without wizard<br>(above the table) | Delete all data<br>(three-dot menu) |
-| ----------------- | ----------------- | ----------------- |
-| With this button you open the wizard.<br>According to the instructions provided there, the data will then be reset. | This button resets only the data for the selected participants.<br>&nbsp; | Clicking this button will completely delete all entries made so far in this course element by all participants. |
-|<b>Example: |<b>Everyone has three chances to pass the test.| |
-| In the wizard, "Entire course" and "All participants" are preselected. Without further selection, the number of attempts is reset to 0 for all participants in all course elements. "Passed" and the other values from [this list](#course_elements) are also reset. However, the data from previous attempts ("test runs") will be retained and will remain visible in the assessment tool. | You select one person in the list and click "Reset data". The number of attempts is reset to 0 only for this person and only in this course element. "Passed" and the other values from [this list](#course_elements) are also reset. The other participants and the other course elements keep their data. The test runs are retained here as well. | All data from previous attempts to solve the test ("test runs") will be deleted for all participants. OpenOlat resets the score, "Passed" and the number of attempts. Beforehand, OpenOlat creates an archive of the data, which your browser downloads as a ZIP file.<br>&nbsp;<br>&nbsp; |
+| Question | "Reset data"<br>at the top right | "Reset data"<br>above the table | "Delete all data"<br>in the three-dot menu |
+| ----------------- | ----------------- | ----------------- | ----------------- |
+| What do you do? | You select course elements and participants in the wizard. | You select the people in the table and click the button. | You select the entry in the menu and confirm that OpenOlat permanently deletes the data. |
+| For whom and where does it apply? | Without further selection, for all participants and all course elements: "Entire course" and "All participants" are preselected. | Only for the selected people and only in this course element. | For all participants, only in this course element. |
+| What does OpenOlat reset? | The number of attempts to 0, plus "Passed" and the other values from [this list](#course_elements). Everyone has three attempts again. | The number of attempts to 0, plus "Passed" and the other values from [this list](#course_elements). The selected people have three attempts again. | The score, "Passed" and the number of attempts. Everyone has three attempts again. |
+| What happens to the previous test runs? | They remain visible in the assessment tool and are marked as invalid. | They remain visible in the assessment tool and are marked as invalid. | OpenOlat deletes them permanently. |
+| Is there an archive? | Yes, your browser downloads it as a ZIP file. | Yes, your browser downloads it as a ZIP file. | Yes, your browser downloads it as a ZIP file. |
 
 
 [To the top of the page ^](#reset_data)
@@ -253,7 +275,10 @@ If you have selected a course element "Test" in the assessment tool, you have th
 
 ## Further information {: #further_information}
 
+[Members management >](Members_management.md)<br>
+[Course Settings - Tab Assessment >](Course_Settings_Assessment/index.md)<br>
 [Learning path course - Overview >](Learning_path_course/index.md)<br>
+[Personal achievements/successes: Evidence of Achievements >](../personal_menu/Evidence_of_Achievements.md)<br>
 [Assessment tool: Participants >](Assessment_tool_tab_Users.md)<br>
 [Delete course >](Course_Delete.md)<br>
 [Delete user >](../../manual_admin/usermanagement/Delete_User.md)

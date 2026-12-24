@@ -150,7 +150,7 @@ Schalten Sie "Mit Erfolgsstatus" ein und haken Sie die Kriterien an, die gelten 
 Betreuenden kann gestattet werden ...
 
 * den Erfolgsstatus "Bestanden/Nicht bestanden" der Kurs-Bewertung manuell zu setzen,
-* Daten von Teilnehmenden zurückzusetzen,
+* Daten von Teilnehmenden im Lernpfad-Werkzeug zurückzusetzen,
 * Einstufung/Noten zuzuweisen,
 * und die Bewertung für die Teilnehmer:innen freizugeben. 
 
