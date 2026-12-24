@@ -27,7 +27,7 @@ Registrierte OpenOlat-Benutzer:innen finden den Katalog in der Hauptnavigation.
 
 ![Eintrag Katalog in der Hauptnavigation markiert, darunter der Kopf des Katalogs mit dem Suchfeld: Hier rufen angemeldete Benutzer:innen den Katalog auf](../assets/catalog20_kopfzeilenmenu_v2_de.png){ class="shadow lightbox" title="Katalog für angemeldete Benutzer:innen · 2026.11.18" }
 
-Voraussetzung: Der Katalog muss in der System-Administration aktiviert sein: `Administration > Module > Katalog > Tab "Einstellungen"`. Die Einrichtung beschreibt das [Administrationshandbuch](../../../manual_admin/administration/Modules_Catalog_2.0.de.md).
+Voraussetzung: Der Katalog muss in der System-Administration aktiviert sein: `Administration > Module > Katalog > Segment "Einstellungen"`. Die Einrichtung beschreibt das [Administrationshandbuch](../../../manual_admin/administration/Modules_Catalog_2.0.de.md).
 
 !!! tip "Tipp"
 

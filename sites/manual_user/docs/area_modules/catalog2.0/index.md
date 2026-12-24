@@ -27,7 +27,7 @@ Registered OpenOlat users find the catalog in the main navigation.
 
 ![Entry Catalog in the main navigation highlighted, below it the header of the catalog with the search field: here logged-in users call up the catalog](../assets/catalog20_kopfzeilenmenu_v2_en.png){ class="shadow lightbox" title="Catalog for logged-in users · 2026.11.18" }
 
-Requirement: The catalog must be activated in the system administration: `Administration > Modules > Catalog > Tab "Settings"`. The setup is described in the [administration manual](../../../manual_admin/administration/Modules_Catalog_2.0.md).
+Requirement: The catalog must be activated in the system administration: `Administration > Modules > Catalog > Segment "Settings"`. The setup is described in the [administration manual](../../../manual_admin/administration/Modules_Catalog_2.0.md).
 
 !!! tip "Tip"
 

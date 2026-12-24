@@ -29,7 +29,7 @@ Den Link "Katalog-Verwaltung" sehen:
 - Systemadministrator:innen
 - Personen mit der Kompetenz "Verwalten" auf einer Taxonomieebene
 
-Ob Lernressourcenverwalter:innen den Link erhalten, legen Systemadministrator:innen in der System-Administration fest: `Administration > Module > Katalog > Tab "Einstellungen"`, Feld "Taxonomie bearbeitbar von". Voraussetzung für den Link ist in jedem Fall das eingeschaltete Modul Taxonomie.
+Ob Lernressourcenverwalter:innen den Link erhalten, legen Systemadministrator:innen in der System-Administration fest: `Administration > Module > Katalog > Segment "Einstellungen"`, Feld "Taxonomie bearbeitbar von". Voraussetzung für den Link ist in jedem Fall das eingeschaltete Modul Taxonomie.
 
 Den Link "Zur Administration" sehen nur Systemadministrator:innen. Er öffnet das Modul Katalog in der System-Administration.
 

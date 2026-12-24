@@ -12,7 +12,7 @@ Das letzte Arbeitsblatt "Zusatzinformationen" hält fest, woher die Datei stammt
 
 ## Spalten {: #columns}
 
-Jede Zeile der Datei ist ein Buchungsauftrag. Die Spalte "Voraussetzung" nennt die Einstellung oder das Recht, ohne die eine Spalte fehlt. Die Spalten zu Kursfortschritt und Absenzen enthält der Report aus dem Coaching immer. Der Report aus dem Course Planner enthält sie nur, wenn Systemadministrator:innen im Modul Course Planner im Tab "Kursplaner:in" das Häkchen beim zugehörigen Recht gesetzt haben, siehe [Modul Course Planner: Rechte](../../manual_admin/administration/Modules_Course_Planner.de.md#user_overview).
+Jede Zeile der Datei ist ein Buchungsauftrag. Die Spalte "Voraussetzung" nennt die Einstellung oder das Recht, ohne die eine Spalte fehlt. Die Spalten zu Kursfortschritt und Absenzen enthält der Report aus dem Coaching immer. Der Report aus dem Course Planner enthält sie nur, wenn Systemadministrator:innen im Modul Course Planner im Segment "Kursplaner:in" das Häkchen beim zugehörigen Recht gesetzt haben, siehe [Modul Course Planner: Rechte](../../manual_admin/administration/Modules_Course_Planner.de.md#user_overview).
 
 | Spalte                      | Quelle                 | Beschreibung                                                             | Voraussetzung                                                            |
 |-----------------------------|------------------------|--------------------------------------------------------------------------|--------------------------------------------------------------------------|

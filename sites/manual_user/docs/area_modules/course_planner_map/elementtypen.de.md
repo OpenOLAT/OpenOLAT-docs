@@ -7,15 +7,21 @@ Bevor das erste Bildungsprodukt entsteht, legen Systemadministrator:innen in der
 
 ## Wie setze ich das um?
 
-Über «Neuen Typ hinzufügen» einen Elementtyp mit Titel und Kennzeichen anlegen und unter «Verwendung als» festlegen, ob er als Durchführung (oberstes Elternelement) oder als Element dient. Optional «Mit Kursinhalt», «Als Durchführung erlauben» und Features (Absenz, Stundenplan, Fortschritt) konfigurieren.
+Im Segment «Elementtypen» der Moduleinstellungen des Course Planners:
+
+1. «Typ für Durchführung erstellen» wählen, wenn der Typ zuoberst steht (z. B. Lehrgang). «Typ für Element erstellen» wählen, wenn er darunter liegt (z. B. Semester oder Modul).
+2. Titel und Kennzeichen eingeben.
+3. Unter «Unterelemente» festlegen, ob der Typ weitere Elemente enthalten kann.
+4. Unter «Inhalt» wählen: «Kein Inhalt», «Einzelkurs» oder «Kurs-Bundle» (mehrere Kurse).
+5. Optional die Features «Absenzmanagement», «Stundenplan» und «Fortschritt» einschalten.
 
 ## Vorbedingungen
 
-Course Planner muss aktiviert sein. Für das Feature Absenzenmanagement muss das Modul "Termine und Absenzen" aktiv sein.
+Course Planner muss aktiviert sein. Für das Feature «Absenzmanagement» muss das Modul "Termine und Absenzen" aktiv sein.
 
 ## Wo finde ich die Einstellung
 
-In der System-Administration unter `Administration > Module > Course Planner > Tab Elementtypen`
+In der System-Administration unter `Administration > Module > Course Planner > Segment "Elementtypen"`
 
 ## Zusammenhänge
 

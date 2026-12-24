@@ -21,7 +21,7 @@ Bei Benutzer:innen, die bereits in OpenOlat registriert sind, ordnet OpenOlat di
 
 ## Aufruf des externen Katalogs {: #web_catalog_access}
 
-Auf der Login-Seite führt der Button "Entdecken Sie unsere Angebote" zum externen Katalog. Den externen Katalog und die Anzeige des Buttons richten Systemadministrator:innen in der System-Administration ein: `Administration > Module > Katalog > Tab "Einstellungen"`.
+Auf der Login-Seite führt der Button "Entdecken Sie unsere Angebote" zum externen Katalog. Den externen Katalog und die Anzeige des Buttons richten Systemadministrator:innen in der System-Administration ein: `Administration > Module > Katalog > Segment "Einstellungen"`.
 
 ![Abschnitt Katalog mit dem Button Entdecken Sie unsere Angebote unterhalb des Gastzugangs](assets/catalog20_webcatalog_login_v1_de.png){ class="shadow lightbox" title="Login-Seite von OpenOlat" }
 

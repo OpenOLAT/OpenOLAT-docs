@@ -19,11 +19,11 @@ On the start page of the catalog, the order of the objects is determined by the 
 ### Set the order of launchers {: #sorting_startpage_launcher}
 
 The order of the launchers (sections on the start page) is defined in the system administration under:<br>
-`Administration > Modules > Catalog > Tab "Launch page"`
+`Administration > Modules > Catalog > Segment "Launch page"`
 
 The order can be set by clicking on the double arrows at the beginning of the lines.
 
-![The double arrows in the Position column move a launcher up or down on the start page of the catalog](assets/catalog20_sort_offers_startpage_launchers_v2_en.png){ class="shadow lightbox" title="Launch page tab of the catalog module · 2026.12.09" }
+![The double arrows in the Position column move a launcher up or down on the start page of the catalog](assets/catalog20_sort_offers_startpage_launchers_v2_en.png){ class="shadow lightbox" title="Segment Launch page in the module Catalog · 2026.12.09" }
 
 [To the top of the page ^](#catalog_sort)
 
@@ -35,7 +35,7 @@ The order can be set by clicking on the double arrows at the beginning of the li
 Within a launcher, the order of the offers depends on the launcher type:
 
 !!! note "Launcher type"
-    System administrators configure the launcher types in the system administration under: `Administration > Modules > Catalog > Tab "Launch page"`<br>
+    System administrators configure the launcher types in the system administration under: `Administration > Modules > Catalog > Segment "Launch page"`<br>
     [Launcher type >](../../manual_admin/administration/Modules_Catalog_2.0.md#tab_start_page)
 
 
@@ -135,7 +135,7 @@ As with all lists in OpenOlat, the offerings in the catalog can also be sorted b
 ### Sorting by priority [:octicons-tag-16:{ title="from Release 20.2.0 (OO-9039)" }](https://track.frentix.com/issue/OO-9039){:target="_blank"} {: #sorting_microsites_by_priority}
 
 System administrators activate "Sorting by priority" in the system administration under:<br>
-`Administration > Modules > Catalog > "Settings" tab > "Sorting by priority" toggle button`
+`Administration > Modules > Catalog > Segment "Settings" > Toggle button "Sorting by priority"`
 
 The sort button then appears at the top right above a list. Its default criterion is "Relevance".
 

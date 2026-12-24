@@ -21,7 +21,7 @@ For users who are already registered in OpenOlat, OpenOlat assigns the booking t
 
 ## Accessing the external catalog {: #web_catalog_access}
 
-On the login page, the button "Explore our offers" leads to the external catalog. System administrators set up the external catalog and the display of the button in the system administration: `Administration > Modules > Catalog > Tab "Settings"`.
+On the login page, the button "Explore our offers" leads to the external catalog. System administrators set up the external catalog and the display of the button in the system administration: `Administration > Modules > Catalog > Segment "Settings"`.
 
 ![Section Catalog with the button Explore our offers below the guest access highlighted](assets/catalog20_webcatalog_login_v1_en.png){ class="shadow lightbox" title="Login page of OpenOlat · 2026.11.09" }
 

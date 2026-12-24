@@ -4,7 +4,7 @@
 
     Der Katalog 1.0 ist veraltet. Er wird nicht mehr weiterentwickelt und in einer der nächsten Versionen vollständig entfernt. Richten Sie neue Kataloge mit dem [Katalog 2.0](catalog2.0/index.de.md) ein.
 
-    Sie nutzen noch den Katalog 1.0, wenn die Kurseinstellungen den Tab "Katalog" mit dem Button "In Katalog einfügen" zeigen. Das [Bild im Abschnitt "Kurs in den Katalog 1.0 eintragen"](#enter_course) zeigt beides. Der Katalog 2.0 öffnet stattdessen mit einem Suchfeld im Kopfbereich. Welche Version aktiv ist, legen Systemadministrator:innen in der System-Administration fest: `Administration > Module > Katalog > Tab "Einstellungen"`.
+    Sie nutzen noch den Katalog 1.0, wenn die Kurseinstellungen den Tab "Katalog" mit dem Button "In Katalog einfügen" zeigen. Das [Bild im Abschnitt "Kurs in den Katalog 1.0 eintragen"](#enter_course) zeigt beides. Der Katalog 2.0 öffnet stattdessen mit einem Suchfeld im Kopfbereich. Welche Version aktiv ist, legen Systemadministrator:innen in der System-Administration fest: `Administration > Module > Katalog > Segment "Einstellungen"`.
 
 :octicons-device-camera-video-24: **Video-Einführung**: [Katalog](<https://www.youtube.com/embed/LiqkkT06hWo>){:target="_blank"}
 
@@ -54,40 +54,39 @@ Gehen Sie nun als Kursbesitzer:in in den Tab "Freigabe", um die gewünschten wei
 
 ## Wer sieht was im Katalog 1.0?
 
-Kurse können jederzeit in den Katalog eingetragen werden, sind jedoch nicht in jedem Fall für alle sichtbar oder zugänglich. Die Sichtbarkeit im Katalog wird durch mehrere Faktoren beeinflusst, darunter die Kursrolle der aufrufenden Person, der Veröffentlichungsstatus des Kurses sowie die Art der Kursfreigabe, etwa privat oder buchbar.
+Kurse können jederzeit in den Katalog eingetragen werden. Wer einen Kurs dort sieht, hängt von der Kursrolle der Person, von der Freigabe und vom Veröffentlichungsstatus des Kurses ab:
 
-Benutzerrolle| Freigabeeinstellung| Publikationsstatus
+Benutzerrolle| Freigabe| Veröffentlichungsstatus
 ---|---|---
 Besitzer:in der Lernressource| Privat, Buchbar, Offen| immer sichtbar
-Betreuer:in der Lernressource| Privat, Buchbar, Offen| "Freigabe Betreuer", "Veröffentlicht" oder "Beendet"
-Teilnehmer:in der Lernressource| Privat, Buchbar, Offen| "Veröffentlicht" oder "Beendet"
-Alle OpenOlat Benutzer:innen| Buchbar, Offen| "Veröffentlicht" oder "Beendet"
-Gäste| Offen & Gastzugang aktiviert| "Veröffentlicht" oder "Beendet"
+Betreuer:in der Lernressource| Privat, Buchbar, Offen| immer sichtbar, Zugang ab "Freigabe Betreuer:innen"
+Teilnehmer:in der Lernressource| Privat, Buchbar, Offen| immer sichtbar, Zugang ab "Veröffentlicht"
+Alle OpenOlat Benutzer:innen| Offen| "Veröffentlicht" oder "Beendet"
+Alle OpenOlat Benutzer:innen| Buchbar, Angebot mit Standardbedingung| "Veröffentlicht" oder "Beendet"
+Alle OpenOlat Benutzer:innen| Buchbar, Angebot mit "Benutzerdefinierte Bedingung"| im Angebot gewählte Status und immer "Beendet"
+Gäste| Offen & Gastzugang aktiviert| "Veröffentlicht"
 
 Hier noch ein Beispiel wie sich die Einstellungen der Konfiguration auf den Katalog auswirken:
 
 ### Beispiel
 
-Eine Kursbesitzer:in trägt einen Kurs im Katalog ein. Der Kurs hat den Status "Vorbereitung" und steht bei der Freigabe auf "Privat Mitgliederverwaltung durch Administration".
+Eine Kursbesitzer:in trägt einen Kurs im Katalog ein. Der Kurs hat den Status "Vorbereitung" und steht bei der Freigabe auf "Privat" (Mitgliederverwaltung durch Administration).
 
-In diesem Fall wird der Kurs im Katalog für Kursbesitzer:innen sowie für alle eingetragenen Mitglieder angezeigt. Der Kurs selbst kann jedoch noch nicht betreten werden, da er weiterhin den Status "Vorbereitung" hat. Erst nach der Veröffentlichung ist der Zugriff für die Mitglieder auch über den Katalog möglich.
-
-Personen, die nicht Mitglied im Kurs sind, sehen den Kurs im Katalog *nicht* und können den Kurs nicht betreten, sich nicht eintragen und ihn auch nicht buchen.
+In diesem Fall sehen nur Kursbesitzer:innen und die eingetragenen Mitglieder den Kurs im Katalog. Betreuer:innen betreten ihn ab dem Status "Freigabe Betreuer:innen", Teilnehmer:innen ab "Veröffentlicht".
 
 ## Anmelden über den Katalog
 
-Soll ein Kurs im Katalog erscheinen, damit sich Interessierte in den Kurs eintragen können, sollten Sie ihn wie folgt konfigurieren.
+Interessierte können sich über den Katalog in einen Kurs eintragen, bevor er veröffentlicht ist. Als Kursbesitzer:in konfigurieren Sie den Kurs dafür so:
 
-* Den Kurs wie oben beschrieben im Tab "Katalog" dem Katalog hinzufügen
+1. Lassen Sie den Kursstatus auf "Vorbereitung".
+2. Fügen Sie den Kurs im Tab "Katalog" dem Katalog hinzu, siehe [Kurs in den Katalog 1.0 eintragen](#enter_course).
+3. Erstellen Sie im Tab "Freigabe" ein Angebot vom Typ "Frei verfügbar": `Kurs > Administration > Einstellungen > Tab "Freigabe"`.
+4. Wählen Sie im Angebot bei "Verfügbar wenn" die Option "Benutzerdefinierte Bedingung".
+5. Wählen Sie bei "Status ist" den Status "Vorbereitung". Wählen Sie zusätzlich "Veröffentlicht", wenn sich Interessierte auch nach der Veröffentlichung eintragen sollen.
+6. Entfernen Sie das Häkchen bei "Automatisches Buchen". Damit sehen Interessierte vor dem Eintragen Ihre Angebotsbeschreibung.
+7. Optional: Setzen Sie ein Enddatum, wenn die Einschreibung zeitlich begrenzt ist.
 
-* Im Tab "Freigabe" ein Angebot vom Typ "frei verfügbar" einrichten
-Optional kann bei der Konfiguration ein Enddatum gesetzt werden, wenn die Einschreibung zeitlich begrenzt sein soll.
-Zusätzlich empfiehlt sich eine Angebotsbeschreibung sowie das Entfernen des Hakens bei "Automatisch buchen"
-
-* Der Kursstatus muss auf "Vorbereitung" stehen und darf nicht auf "Veröffentlicht" gesetzt sein
-
-So können sich Benutzer:innen die Infoseite des Kurses durchlesen und sich in den Kurs eintragen.
-Kursbesitzer:innen sehen alle eingetragenen Personen in der Mitgliederverwaltung des Kurses und können einzelne Personen bei Bedarf wieder entfernen oder per E-Mail kontaktieren. Ein Zugriff auf Inhalte und Kursbausteine ist für die Teilnehmenden aber noch nicht möglich. Dieser wird erst freigeschaltet, wenn der Kurs von den Kursbesitzer:innen auf "Veröffentlicht" gesetzt wird.
+Benutzer:innen lesen danach die Infoseite des Kurses und tragen sich ein. Kursbesitzer:innen sehen alle eingetragenen Personen in der Mitgliederverwaltung des Kurses, entfernen einzelne Personen bei Bedarf oder kontaktieren sie per E-Mail. Zugriff auf Inhalte und Kursbausteine erhalten die Teilnehmenden, sobald die Kursbesitzer:innen den Kurs auf "Veröffentlicht" setzen.
 
 ## So gelangen Benutzer:innen zum Katalog
 

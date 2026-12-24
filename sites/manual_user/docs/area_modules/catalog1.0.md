@@ -4,7 +4,7 @@
 
     Catalog 1.0 is deprecated. It is no longer developed further and will be removed completely in one of the next versions. Set up new catalogs with [Catalog 2.0](catalog2.0/index.md).
 
-    You still use Catalog 1.0 if the course settings show the "Catalog" tab with the "Add to catalog" button. The [image in the section "Enter a course in the Catalog 1.0"](#enter_course) shows both. Catalog 2.0 instead opens with a search field in the header. System administrators decide in the system administration which version is active: `Administration > Modules > Catalog > Tab "Settings"`.
+    You still use Catalog 1.0 if the course settings show the "Catalog" tab with the "Add to catalog" button. The [image in the section "Enter a course in the Catalog 1.0"](#enter_course) shows both. Catalog 2.0 instead opens with a search field in the header. System administrators decide in the system administration which version is active: `Administration > Modules > Catalog > Segment "Settings"`.
 
 :octicons-device-camera-video-24: **Video introduction (German)**: [Katalog](<https://www.youtube.com/embed/LiqkkT06hWo>){:target="_blank"}
 
@@ -54,40 +54,39 @@ Now go to the "Share" tab as course owner to set the desired further settings:<b
 
 ## Who sees what in the Catalog 1.0?
 
-Courses can be entered in the catalog at any time, but are not visible or accessible to everyone in every case. The visibility in the catalog is influenced by several factors, including the course role of the person calling up the catalog, the publication status of the course and the type of course access, e.g. private or bookable.
+Courses can be entered in the catalog at any time. Who sees a course there depends on the course role of the person, on the access setting and on the publication status of the course:
 
 User role| Access setting| Publication status
 ---|---|---
 Owner of the learning resource| Private, Bookable, Open| always visible
-Coach of the learning resource| Private, Bookable, Open| "Access for coach", "Published" or "Finished"
-Participant of the learning resource| Private, Bookable, Open| "Published" or "Finished"
-All OpenOlat users| Bookable, Open| "Published" or "Finished"
-Guests| Open & guest access enabled| "Published" or "Finished"
+Coach of the learning resource| Private, Bookable, Open| always visible, access from "Access for coach"
+Participant of the learning resource| Private, Bookable, Open| always visible, access from "Published"
+All OpenOlat users| Open| "Published" or "Finished"
+All OpenOlat users| Bookable, offer with default condition| "Published" or "Finished"
+All OpenOlat users| Bookable, offer with "Custom condition"| statuses selected in the offer and always "Finished"
+Guests| Open & guest access enabled| "Published"
 
 Here is an example of how the configuration settings affect the catalog:
 
 ### Example
 
-A course owner enters a course in the catalog. The course has the status "Preparation" and its access is set to "Private Membership management by administration".
+A course owner enters a course in the catalog. The course has the status "Preparation" and its access is set to "Private" (Member management by administration).
 
-In this case, the course is displayed in the catalog for course owners and for all enrolled members. However, the course itself cannot yet be entered, as it still has the status "Preparation". Only after publication can the members also access it via the catalog.
-
-Persons who are not members of the course do *not* see the course in the catalog and cannot enter, enrol in or book the course.
+In this case, only course owners and the enrolled members see the course in the catalog. Coaches enter it from the status "Access for coach", participants from "Published".
 
 ## Enrolling via the catalog
 
-If a course is to appear in the catalog so that interested persons can enrol in it, you should configure it as follows.
+Interested persons can enrol in a course via the catalog before it is published. As a course owner, configure the course for this as follows:
 
-* Add the course to the catalog in the "Catalog" tab as described above
+1. Leave the course status at "Preparation".
+2. Add the course to the catalog in the "Catalog" tab, see [Enter a course in the Catalog 1.0](#enter_course).
+3. Create an offer of the type "Freely available" in the "Share" tab: `Course > Administration > Settings > Tab "Share"`.
+4. In the offer, select the option "Custom condition" under "Available if".
+5. Select the status "Preparation" under "Status is". Also select "Published" if interested persons should still be able to enrol after publication.
+6. Remove the check mark for "Auto-booking". Interested persons then see your offer description before they enrol.
+7. Optional: Set an end date if enrolment is limited in time.
 
-* Set up an offer of the type "Freely available" in the "Share" tab
-Optionally, an end date can be set in the configuration if the enrolment is to be limited in time.
-In addition, an offer description is recommended, as well as removing the check mark for "Book automatically"
-
-* The course status must be "Preparation" and must not be set to "Published"
-
-This way, users can read the info page of the course and enrol in the course.
-Course owners see all enrolled persons in the members management of the course and can remove individual persons if necessary or contact them by e-mail. However, participants cannot yet access content and course elements. This access is only activated when the course owners set the course to "Published".
+Users then read the info page of the course and enrol. Course owners see all enrolled persons in the members management of the course, remove individual persons if necessary or contact them by e-mail. Participants get access to content and course elements as soon as the course owners set the course to "Published".
 
 ## How users get to the catalog
 

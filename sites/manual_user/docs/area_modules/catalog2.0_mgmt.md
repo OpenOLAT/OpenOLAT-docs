@@ -29,7 +29,7 @@ The "Catalog management" link is visible to:
 - System administrators
 - Users who hold the "Manage" competence on a taxonomy level
 
-Whether learning resource managers get the link is set by system administrators in the system administration: `Administration > Modules > Catalog > Tab "Settings"`, field "Taxonomy editable by". In any case, the link requires the Taxonomy module to be enabled.
+Whether learning resource managers get the link is set by system administrators in the system administration: `Administration > Modules > Catalog > Segment "Settings"`, field "Taxonomy editable by". In any case, the link requires the Taxonomy module to be enabled.
 
 Only system administrators see the "Jump to administration" link. It opens the Catalog module in the system administration.
 

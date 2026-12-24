@@ -12,7 +12,7 @@ The last worksheet "Additional information" records where the file comes from: "
 
 ## Columns {: #columns}
 
-Each row of the file is a booking order. The column "Prerequisite" names the setting or the right without which a column is missing. The report from Coaching always contains the columns on course progress and absences. The report from the Course Planner only contains them if system administrators have ticked the checkbox of the corresponding right in the Course Planner module in the tab "Course planner", see [Module Course Planner: Rights](../../manual_admin/administration/Modules_Course_Planner.md#user_overview).
+Each row of the file is a booking order. The column "Prerequisite" names the setting or the right without which a column is missing. The report from Coaching always contains the columns on course progress and absences. The report from the Course Planner only contains them if system administrators have ticked the checkbox of the corresponding right in the Course Planner module in the segment "Course planner", see [Module Course Planner: Rights](../../manual_admin/administration/Modules_Course_Planner.md#user_overview).
 
 | Column                      | Source                 | Description                                                              | Prerequisite                                                             |
 |-----------------------------|------------------------|--------------------------------------------------------------------------|--------------------------------------------------------------------------|

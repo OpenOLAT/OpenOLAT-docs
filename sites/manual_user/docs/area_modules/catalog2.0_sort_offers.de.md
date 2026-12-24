@@ -19,11 +19,11 @@ Auf der Startseite des Katalogs wird die Reihenfolge der Objekte durch die Launc
 ### Reihenfolge der Launcher festlegen {: #sorting_startpage_launcher}
 
 Die Reihenfolge der Launcher (Abschnitte auf der Startseite) wird in der System-Administration festgelegt unter:<br>
-`Administration > Module > Katalog > Tab "Startseite"`
+`Administration > Module > Katalog > Segment "Startseite"`
 
 Die Reihenfolge kann durch Klick auf die Doppelpfeile zu Beginn der Zeilen festgelegt werden.
 
-![Vier Launcher mit Doppelpfeilen in der Spalte Position zum Umsortieren](assets/catalog20_sort_offers_startpage_launchers_v1_de.png){ class="shadow lightbox" title="Tab Startseite im Katalog-Modul" }
+![Vier Launcher mit Doppelpfeilen in der Spalte Position zum Umsortieren](assets/catalog20_sort_offers_startpage_launchers_v1_de.png){ class="shadow lightbox" title="Segment Startseite im Modul Katalog" }
 
 [Zum Seitenanfang ^](#catalog_sort)
 
@@ -35,7 +35,7 @@ Die Reihenfolge kann durch Klick auf die Doppelpfeile zu Beginn der Zeilen festg
 Innerhalb eines Launcher hängt die Reihenfolge der Angebote vom Launchertyp ab:
 
 !!! note "Launchertyp"
-    Die Launchertypen konfigurieren Systemadministrator:innen in der System-Administration unter: `Administration > Module > Katalog > Tab "Startseite"`<br>
+    Die Launchertypen konfigurieren Systemadministrator:innen in der System-Administration unter: `Administration > Module > Katalog > Segment "Startseite"`<br>
     [Launchertyp >](../../manual_admin/administration/Modules_Catalog_2.0.de.md#tab_start_page)
 
 
@@ -135,7 +135,7 @@ Wie in allen Listen in OpenOlat, können auch die Angebote des Katalogs durch Kl
 ### Sortierung nach Priorität [:octicons-tag-16:{ title="ab Release 20.2.0 (OO-9039)" }](https://track.frentix.com/issue/OO-9039){:target="_blank"} {: #sorting_microsites_by_priority}
 
 Die "Sortierung nach Priorität" aktivieren Systemadministrator:innen in der System-Administration unter:<br>
-`Administration > Module > Katalog > Tab "Einstellungen" > Toggle-Button "Sortierung nach Priorität"`
+`Administration > Module > Katalog > Segment "Einstellungen" > Toggle-Button "Sortierung nach Priorität"`
 
 Danach erscheint der Sortier-Button rechts oben über einer Auflistung. Sein Standardkriterium ist "Relevanz".
 
