@@ -38,9 +38,10 @@ Klicken Sie auf der Validierungsseite auf "Email neu versenden". OpenOlat erzeug
 One Time Code und [Passkey](Passkey.de.md) schliessen sich nicht aus:
 
 * Ist nur der One Time Code aktiviert, melden Sie sich mit Passwort und Code per E-Mail an.
-* Ist zusätzlich Passkey aktiviert und Sie haben einen Passkey hinterlegt, übernimmt der Passkey den zweiten Faktor. Der One Time Code dient dann als Ausweichlösung, falls noch kein Passkey vorhanden ist.
+* Ist zusätzlich Passkey aktiviert und Sie haben einen Passkey hinterlegt, melden Sie sich mit dem Passkey an. Ein One Time Code ist dann nicht nötig.
+* Haben Sie noch keinen Passkey hinterlegt, melden Sie sich mit Passwort und One Time Code an. Verlangt Ihre Rolle eine höhere [Sicherheitsstufe](Security_levels.de.md#levels) als Stufe 1, fordert OpenOlat Sie stattdessen auf, einen Passkey einzurichten.
 
-Ob und welche Verfahren aktiv sind, legen Systemadministrator:innen in der System-Administration fest, unter: `Administration > Login > Passwort und Authentifizierung > Tab "Authentifizierung"`
+Ob und welche Verfahren aktiv sind, legen Systemadministrator:innen in der System-Administration fest, unter: `Administration > Login > Passwort und Authentifizierung > Segment "Authentifizierung"`
 
 [Zum Seitenanfang ^](#one_time_code)
 
@@ -50,6 +51,7 @@ Ob und welche Verfahren aktiv sind, legen Systemadministrator:innen in der Syste
 
 [Login-Konzept >](Login_Concept.de.md)<br>
 [Passkey >](Passkey.de.md)<br>
+[Sicherheitsstufen >](Security_levels.de.md)<br>
 [Login-Seite >](Login_Page.de.md)
 
 [Zum Seitenanfang ^](#one_time_code)

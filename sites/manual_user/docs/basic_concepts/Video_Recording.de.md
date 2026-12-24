@@ -1,4 +1,4 @@
-# Video aufnehmen
+# Video aufnehmen {: #video_recording}
 
 ## Voraussetzungen
 
@@ -73,9 +73,9 @@ Die Videoaufnahme im Kursbaustein "Gruppenaufgabe" funktioniert wie im Kursbaust
 ## Wo werden die Videoaufnahmen gespeichert?
 
 **Innerhalb eines Kursbausteins aufgenommene Videos** werden auch bei diesem Kursbaustein gespeichert.
-Die Aufnahmen sind nicht im Autorenbereich, Ablageordner oder im Media Center aufgeführt (Ausnahme: Kursbaustein Seite).
+Im Autorenbereich, im Ablageordner und im Media Center sind sie nicht aufgeführt. Eine Ausnahme ist der Kursbaustein Seite: Seine Aufnahmen finden Sie im Media Center.
 
-![Aufgenommene mp4-Datei in der Spalte Datei der Aufgabenliste, Tab Verwalten im Kursbaustein Aufgabe](assets/video_recording_task_storage_v1_de.png){ class=" shadow lightbox" title="Tab Verwalten im Kursbaustein Aufgabe" }
+![Aufgenommene mp4-Datei in der Spalte Datei der Aufgabenliste](assets/video_recording_task_storage_v1_de.png){ class=" shadow lightbox" title="Segment Verwalten im Kursbaustein Aufgabe" }
 
 Wird dagegen die **Videoaufnahme im Media Center** gestartet, wird das Video auch im Media Center gespeichert.
 
@@ -115,9 +115,9 @@ In der linken unteren Ecke sehen Sie den verfügbaren Speicherplatz (für das ge
 
 ### Download aus dem Kursbaustein Aufgabe und Gruppenaufgabe
 
-Sowohl Videoaufnahmen aus Aufgabenstellung als auch Videoaufnahmen in der Musterlösung können direkt im Kursbaustein heruntergeladen werden. Verwenden Sie dazu die Option unter den 3 Punkten am Ende einer Zeile.
+Videoaufnahmen aus der Aufgabenstellung und aus der Musterlösung laden Sie direkt im Kursbaustein herunter. Öffnen Sie dazu im Segment "Verwalten" das 3-Punkte-Menü am Ende der Zeile und wählen Sie "Datei herunterladen".
 
-![Eintrag Datei herunterladen im Drei-Punkte-Menü einer Aufgabenzeile, Tab Verwalten im Kursbaustein Aufgabe](assets/video_recording_task_download_v1_de.png){ class=" shadow lightbox" title="Tab Verwalten im Kursbaustein Aufgabe" }
+![Eintrag Datei herunterladen im 3-Punkte-Menü einer Aufgabenzeile](assets/video_recording_task_download_v1_de.png){ class=" shadow lightbox" title="Segment Verwalten im Kursbaustein Aufgabe" }
 
 
 ### Download aus dem Media Center
@@ -129,3 +129,13 @@ Wählen und öffnen Sie im Media Center das gewünschte Video. Unter dem Button 
 !!! info "Wichtig"
 
     Ein Video, das innerhalb eines Kursbausteins aufgenommen wurde, wird **nicht** im Ablageordner des Kurses abgelegt.
+
+
+## Weiterführende Informationen {: #further_information}
+
+[Video: Übersicht >](Video/index.de.md)<br>
+[Media Center: Konzept >](Media_Center_Concept/index.de.md)<br>
+[Aufgabe einrichten >](../learningresources/Course_Element_Task/Task_Setup.de.md)<br>
+[Modul Audio/Video-Aufnahme >](../../manual_admin/administration/Modules_Audio_Video_Recording.de.md)
+
+[Zum Seitenanfang ^](#video_recording)

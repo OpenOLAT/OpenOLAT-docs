@@ -15,11 +15,11 @@ In addition, system administrators can activate the [One Time Code](One_Time_Cod
 ## Security levels set by system administrators {: #admin_levels}
 
 For some roles a higher security level makes sense, e.g. for user managers or administrators. In OpenOlat, a minimum required security level can therefore be set separately for each role. System administrators set the level per role in the system administration under:<br>
-`Administration > Login > Password and authentication > Tab "Authentication"`
+`Administration > Login > Password and authentication > Segment "Authentication"`
 
 With the button "Set all roles at level…" one level is applied to all roles at once.
 
-![Highlighted the table with the minimum level 1 to 3 per role and the button "Set all roles at level…"](assets/security_levels_v2_en.png){ class="shadow lightbox" title="Authentication tab in the Password and authentication menu · 2026.10.31" }
+![Highlighted the table with the minimum level 1 to 3 per role and the button "Set all roles at level…"](assets/security_levels_v2_en.png){ class="shadow lightbox" title="Segment Authentication in the Password and authentication menu · 2026.10.31" }
 
 
 ## Change of a security level {: #change_level}

@@ -15,11 +15,11 @@ Zusätzlich können Systemadministrator:innen den [One Time Code](One_Time_Code.
 ## Durch Systemadministrator:innen gesetzte Sicherheitsstufen {: #admin_levels}
 
 Für manche Rollen macht eine höhere Sicherheitsstufe Sinn, z.B. für Benutzerverwalter:innen oder Administrator:innen. In OpenOlat kann deshalb für jede Rolle separat eine minimal erforderliche Sicherheitsstufe eingestellt werden. Systemadministrator:innen legen die Stufe pro Rolle in der System-Administration fest unter:<br>
-`Administration > Login > Passwort und Authentifizierung > Tab "Authentifizierung"`
+`Administration > Login > Passwort und Authentifizierung > Segment "Authentifizierung"`
 
 Mit dem Button "Alle Rollen auf Stufe… setzen" lässt sich eine Stufe für alle Rollen gleichzeitig übernehmen.
 
-![Markiert die Tabelle mit der Mindeststufe 1 bis 3 je Rolle und den Button "Alle Rollen auf Stufe… setzen"](assets/security_levels_v2_de.png){ class="shadow lightbox" title="Tab Authentifizierung im Menü Passwort und Authentifizierung · 2026.10.31" }
+![Markiert die Tabelle mit der Mindeststufe 1 bis 3 je Rolle und den Button "Alle Rollen auf Stufe… setzen"](assets/security_levels_v2_de.png){ class="shadow lightbox" title="Segment Authentifizierung im Menü Passwort und Authentifizierung · 2026.10.31" }
 
 
 ## Sicherheitsstufen wechseln {: #change_level}

@@ -38,9 +38,10 @@ On the validation page, click "Resend the email". OpenOlat generates a new code 
 One time code and [Passkey](Passkey.md) do not exclude each other:
 
 * If only the one time code is activated, you log in with your password and a code sent by e-mail.
-* If Passkey is also activated and you have a passkey stored, the passkey acts as the second factor. The one time code then serves as a fallback in case no passkey is available yet.
+* If Passkey is also activated and you have a passkey stored, you log in with the passkey. A one time code is then not needed.
+* If you have not stored a passkey yet, you log in with your password and a one time code. If your role requires a higher [security level](Security_levels.md#levels) than level 1, OpenOlat asks you to set up a passkey instead.
 
-Whether and which methods are active is defined by system administrators in the system administration, under: `Administration > Login > Password and authentication > Tab "Authentication"`
+Whether and which methods are active is defined by system administrators in the system administration, under: `Administration > Login > Password and authentication > Segment "Authentication"`
 
 [To the top of the page ^](#one_time_code)
 
@@ -50,6 +51,7 @@ Whether and which methods are active is defined by system administrators in the 
 
 [Login Concept >](Login_Concept.md)<br>
 [Passkey >](Passkey.md)<br>
+[Security Levels >](Security_levels.md)<br>
 [Login Page >](Login_Page.md)
 
 [To the top of the page ^](#one_time_code)

@@ -32,7 +32,7 @@ In the **question bank**, competences take effect as soon as the review process 
 
 If the review process is switched off, everyone can assign their questions to any subject.
 
-In the **document pool**, competences open the access to the documents of a taxonomy level. System administrators define per level type which competence type may read documents and which may also upload them, in the system administration under `Administration > Modules > Document pool` in the tab "Access permissions". Each block of this tab belongs to a level type. More about it: [Module Document pool](../../../manual_admin/administration/Modules_Document_pool.md#tab_permissions).
+In the **document pool**, competences open the access to the documents of a taxonomy level. System administrators define per level type which competence type may read documents and which may also upload them, in the system administration under `Administration > Modules > Document pool` in the segment "Access permissions". More about it: [Module Document pool](../../../manual_admin/administration/Modules_Document_pool.md#tab_permissions).
 
 [To the top of the page ^](#competences)
 

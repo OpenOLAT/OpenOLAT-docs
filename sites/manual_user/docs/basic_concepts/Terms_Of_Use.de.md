@@ -45,9 +45,9 @@ Dieser Text erscheint im Impressum unter "Nutzungsbedingungen", nicht im Dialog 
 
 ### Akzeptierte Nutzungsbedingungen nachlesen {: #terms_of_use_platform_verify}
 
-Die Nutzungsbedingungen, denen Sie beim ersten Login zugestimmt haben, lesen Sie jederzeit in Ihrem persönlichen Menü nach:<br>`Persönliches Menü > Einstellungen > Tab "Nutzungsbedingungen"`
+Die Nutzungsbedingungen, denen Sie beim ersten Login zugestimmt haben, lesen Sie jederzeit in Ihrem persönlichen Menü nach:<br>`Persönliches Menü > Einstellungen > Segment "Nutzungsbedingungen"`
 
-![Im persönlichen Menü öffnet Einstellungen die Einstellungen, dort zeigt der Tab Nutzungsbedingungen den akzeptierten Text mit dem Datum Ihrer Zustimmung](assets/terms_of_use_pers_menu_v2_de.png){ class="shadow lightbox" title="Tab Nutzungsbedingungen der Einstellungen · 2026.11.27" }
+![Im persönlichen Menü öffnet Einstellungen die Einstellungen, dort zeigt das Segment Nutzungsbedingungen den akzeptierten Text mit dem Datum Ihrer Zustimmung](assets/terms_of_use_pers_menu_v2_de.png){ class="shadow lightbox" title="Segment Nutzungsbedingungen der Einstellungen · 2026.11.27" }
 
 [Zum Seitenanfang ^](#terms_of_use)
 

@@ -45,9 +45,9 @@ This text appears in the imprint under "Terms of use", not in the dialog at the 
 
 ### Read accepted terms of use {: #terms_of_use_platform_verify}
 
-You can read the terms of use that you agreed to at the first login at any time in your personal menu:<br>`Personal menu > Settings > Tab "Terms of use"`
+You can read the terms of use that you agreed to at the first login at any time in your personal menu:<br>`Personal menu > Settings > Segment "Terms of use"`
 
-![In the personal menu, System settings opens the settings, where the Terms of use tab shows the accepted text with the date of your consent](assets/terms_of_use_pers_menu_v1_en.png){ class="shadow lightbox" title="Terms of use tab of the settings · 2026.11.27" }
+![In the personal menu, the entry with the gears opens the settings, where the segment Terms of use shows the accepted text with the date of your consent](assets/terms_of_use_pers_menu_v1_en.png){ class="shadow lightbox" title="Segment Terms of use of the settings · 2026.11.27" }
 
 [To the top of the page ^](#terms_of_use)
 

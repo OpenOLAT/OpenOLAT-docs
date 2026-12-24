@@ -129,9 +129,9 @@ User managers can view existing group memberships and add new ones after opening
 
 ### Adding group membership in the group administration
 
-Group managers additionally have the "Group management" tab in the group area and see all groups there. Similar to their own groups, people can also be added to the groups via this tab.
+In the "Groups" area, group managers and administrators additionally see the segment "Group management" with all groups. Select the groups there and click "Manage members". How to add people afterwards is described in [Adding a person to several groups at once](#add_several_groupmembers).
 
-![View "Group management" with the three phases of the group life cycle, below them the groups with the number of coaches and participants](assets/group_membership_group_management_v1_en.png){ class="shadow lightbox" title="Group management tab in the Groups area · 2026.12.18" }
+![Three phases of the group life cycle, below them the groups with the number of coaches and participants](assets/group_membership_group_management_v1_en.png){ class="shadow lightbox" title="Segment Group management in the Groups area · 2026.12.18" }
 
 [To the top of the page ^](#group_membership)
 

@@ -30,9 +30,9 @@ Im **Fragenpool** wirken Kompetenzen, sobald der Beurteilungsprozess eingeschalt
 
 ![Eine Person mit der Kompetenz Unterrichten auf dem Fachbereich Englisch sieht ihn bei eingeschaltetem Beurteilungsprozess im Menü des Fragenpools, die Liste zeigt die Fragen dieses Fachbereichs](../assets/taxonomy_concept_question_bank_v1_de.png){ class="shadow lightbox" title="Fragenpool, Mein Fragenpool · 2026.10.09" }
 
-Ist der Beurteilungsprozess ausgeschaltet, ordnen alle Personen ihre Fragen jedem Fachbereich zu.
+Ist der Beurteilungsprozess ausgeschaltet, können alle Personen ihre Fragen jedem Fachbereich zuordnen.
 
-Im **Dokumentenpool** öffnen Kompetenzen den Zugang zu den Dokumenten einer Taxonomieebene. Welcher Kompetenztyp Dokumente lesen und welcher sie auch hochladen darf, legen Systemadministrator:innen je Ebenentyp fest, in der System-Administration unter `Administration > Module > Dokumentenpool` im Tab "Zugangsberechtigungen". Jeder Block dieses Tabs gehört zu einem Ebenentyp. Mehr dazu: [Modul Dokumentenpool](../../../manual_admin/administration/Modules_Document_pool.de.md#tab_permissions).
+Im **Dokumentenpool** öffnen Kompetenzen den Zugang zu den Dokumenten einer Taxonomieebene. Welcher Kompetenztyp Dokumente lesen und welcher sie auch hochladen darf, legen Systemadministrator:innen je Ebenentyp fest, in der System-Administration unter `Administration > Module > Dokumentenpool` im Segment "Zugangsberechtigungen". Mehr dazu: [Modul Dokumentenpool](../../../manual_admin/administration/Modules_Document_pool.de.md#tab_permissions).
 
 [Zum Seitenanfang ^](#competences)
 

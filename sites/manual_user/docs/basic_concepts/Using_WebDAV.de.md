@@ -25,11 +25,13 @@ Microsoft Windows, macOS, iOS, Android und Linux unterstützen WebDAV für die D
 
 Um einen Ordner auf OpenOlat über WebDAV zu erreichen, benötigen Sie:
 
-  * WebDAV-Link: In einem Ordner öffnen Sie ihn über das 3-Punkte-Menü mit "WebDAV-Link". Das Fenster zeigt den Link mit der Schaltfläche "In Zwischenablage kopieren", siehe [Links kopieren und als QR-Code weitergeben](Navigation.de.md#url_field). Den Eintrag zeigt der Ordner, wenn in der System-Administration unter `Administration > Core-Konfiguration > WebDAV` "WebDAV Links anzeigen" eingeschaltet ist. Denselben Link finden Sie in den [Einstellungen](../personal_menu/Settings.de.md#tab_webdav) Ihres persönlichen Menüs unter:<br>`Persönliches Menü > Einstellungen > Tab "WebDAV"`
+  * den WebDAV-Link
   * Ihren OpenOlat-Benutzernamen, alternativ die hinterlegte E-Mail-Adresse
   * Ihr OpenOlat-/WebDAV-Passwort
 
-Falls Sie mit Shibboleth oder einem Cloud-Login auf OpenOlat zugreifen, richten Sie Ihr WebDAV-Passwort in den Einstellungen im persönlichen Menü ein. Klicken Sie dazu unter `Persönliches Menü > Einstellungen > Tab "WebDAV"` auf die Schaltfläche "Passwort einrichten". Wenn Sie bereits über ein OpenOlat-Passwort verfügen, verwenden Sie dieses für den WebDAV-Zugang.
+Den WebDAV-Link öffnen Sie in einem Ordner über das 3-Punkte-Menü mit "WebDAV-Link". Das Fenster zeigt den Link mit der Schaltfläche "In Zwischenablage kopieren", siehe [Links kopieren und als QR-Code weitergeben](Navigation.de.md#url_field). Der Ordner zeigt den Eintrag, wenn in der System-Administration unter `Administration > Core-Konfiguration > WebDAV` "WebDAV Links anzeigen" eingeschaltet ist. Denselben Link finden Sie in den [Einstellungen](../personal_menu/Settings.de.md#tab_webdav) Ihres persönlichen Menüs unter:<br>`Persönliches Menü > Einstellungen > Segment "WebDAV"`
+
+Falls Sie mit Shibboleth oder einem Cloud-Login auf OpenOlat zugreifen, richten Sie Ihr WebDAV-Passwort in den Einstellungen im persönlichen Menü ein. Klicken Sie dazu unter `Persönliches Menü > Einstellungen > Segment "WebDAV"` auf die Schaltfläche "Passwort einrichten". Wenn Sie bereits über ein OpenOlat-Passwort verfügen, verwenden Sie dieses für den WebDAV-Zugang.
 
 ## Problembehandlung
 

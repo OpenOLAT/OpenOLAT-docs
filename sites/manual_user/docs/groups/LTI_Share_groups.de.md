@@ -11,7 +11,7 @@ Eine Schritt-für-Schritt-Anleitung für Moodle finden Sie im How-to: [Wie binde
 **Was die LTI-Freigabe einer Gruppe bewirkt:**
 
 * Die Gruppe bleibt in OpenOlat. Die Personen arbeiten in OpenOlat mit den Werkzeugen der Gruppe.
-* Beim ersten Aufruf legt OpenOlat für jede Person ein Konto an. Ist bei der externen Plattform "Benutzer:innen mit E-mail Adresse paaren" eingeschaltet, verbindet OpenOlat die Person stattdessen mit ihrem bestehenden Konto, wenn genau ein Konto diese E-Mail-Adresse trägt.
+* Beim ersten Aufruf legt OpenOlat für jede Person ein Konto an. Ist bei der externen Plattform "Benutzer:innen mit E-Mail-Adresse paaren" eingeschaltet, verbindet OpenOlat die Person stattdessen mit ihrem bestehenden Konto, wenn genau ein Konto diese E-Mail-Adresse trägt.
 * Die Person wird direkt Mitglied der freigegebenen Gruppe, als Teilnehmer:in oder als Betreuer:in.
 * Ergebnisse meldet OpenOlat aus einer Gruppe nicht an die Plattform zurück. Das tut nur die LTI-Freigabe eines Kurses.
 * Die LTI-Freigabe gilt nur für diese eine Gruppe und nur für die Plattform, die Sie auswählen. In der Oberfläche heisst sie "Deployment".
@@ -41,7 +41,7 @@ Ist OpenOlat die Plattform, binden Sie das externe Tool in einem Kurs über den 
 
 ## Voraussetzungen {: #conditions}
 
-Die externe Plattform erfassen Systemadministrator:innen in der System-Administration von OpenOlat unter `Administration > Externe Werkzeuge > LTI > Tab "Externe Plattformen"`. Auf der Gegenseite braucht es ebenfalls einen Administrator-Zugang zum anderen LMS. Wer die LTI-Freigabe einer Gruppe hinzufügen darf, legt die System-Administration fest. Je nach Einstellung sind das Administrator:innen, Gruppenverwalter:innen und Gruppenbetreuer:innen mit Autorenrecht: [Wer kann Deployments hinzufügen?](../../manual_admin/administration/LTI_Integrations/index.de.md#deployments)<br>
+Die externe Plattform erfassen Systemadministrator:innen in der System-Administration von OpenOlat unter `Administration > Externe Werkzeuge > LTI > Segment "Externe Plattformen"`. Auf der Gegenseite braucht es ebenfalls einen Administrator-Zugang zum anderen LMS. Wer die LTI-Freigabe einer Gruppe hinzufügen darf, legt die System-Administration fest. Je nach Einstellung sind das Administrator:innen, Gruppenverwalter:innen und Gruppenbetreuer:innen mit Autorenrecht: [Wer kann Deployments hinzufügen?](../../manual_admin/administration/LTI_Integrations/index.de.md#deployments)<br>
 Richten Sie am besten beide Systeme gleichzeitig ein, weil bestimmte Dialoge in beiden Systemen direkt aufeinanderfolgend zu konfigurieren sind.
 
 [Zum Seitenanfang ^](#LTI_access_to_a_group)

@@ -129,9 +129,9 @@ Benutzerverwalter:innen können nach Aufruf der Kartei einer bestimmten Person i
 
 ### Gruppenmitgliedschaft in der Gruppenverwaltung hinzufügen
 
-Gruppenverwalter:innen verfügen im Gruppenbereich zusätzlich über den Tab "Gruppenverwaltung" und sehen dort alle Gruppen. Ähnlich wie bei den eigenen Gruppen können hierüber auch Personen in die Gruppen eingetragen werden.
+Gruppenverwalter:innen und Administrator:innen sehen im Bereich "Gruppen" zusätzlich das Segment "Gruppenverwaltung" mit allen Gruppen. Wählen Sie dort die Gruppen aus und klicken Sie auf "Konten verwalten". Wie Sie danach Personen hinzufügen, beschreibt [Eine Person in mehrere Gruppen eintragen](#add_several_groupmembers).
 
-![Ansicht "Gruppenverwaltung" mit den drei Phasen des Gruppen-Lebenszyklus, darunter die Gruppen mit der Anzahl Betreuer:innen und Teilnehmer:innen](assets/group_membership_group_management_v1_de.png){ class="shadow lightbox" title="Tab Gruppenverwaltung im Bereich Gruppen · 2026.12.18" }
+![Drei Phasen des Gruppen-Lebenszyklus, darunter die Gruppen mit der Anzahl Betreuer:innen und Teilnehmer:innen](assets/group_membership_group_management_v1_de.png){ class="shadow lightbox" title="Segment Gruppenverwaltung im Bereich Gruppen · 2026.12.18" }
 
 [Zum Seitenanfang ^](#group_membership)
 

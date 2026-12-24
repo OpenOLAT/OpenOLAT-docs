@@ -1,4 +1,4 @@
-# Video Recording
+# Video Recording {: #video_recording}
 
 ## Requirements
 
@@ -73,9 +73,9 @@ The video recording in the "Group task" course element works in the same way as 
 ## Where are the video recordings stored?
 
 **Videos recorded within a course element** are also saved for this course element.
-The recordings are not listed in the authoring area, storage folder or in the Media Center (exception: course element Page).
+They are not listed in the authoring area, the storage folder or the Media Center. The course element Page is an exception: you find its recordings in the Media Center.
 
-![Recorded mp4 file in the File column of the assignment list, tab Manage in the course element Task](assets/video_recording_task_storage_v1_de.png){ class=" shadow lightbox" title="Manage tab in the course element Task" }
+![Recorded mp4 file in the File column of the assignment list](assets/video_recording_task_storage_v1_de.png){ class=" shadow lightbox" title="Segment Manage in the course element Task" }
 
 However, if the **video recording is started in the Media Center**, the video is also saved in the Media Center.
 
@@ -115,9 +115,9 @@ In the bottom left-hand corner, you can see the available storage space (for the
 
 ### Download from the course element Task and Group task
 
-Both video recordings from the assignment and video recordings in the sample solution can be downloaded directly in the course element. To do this, use the option under the 3 dots at the end of a line.
+You download video recordings from the assignment and from the sample solution directly in the course element. To do this, open the 3-dot menu at the end of the row in the segment "Manage" and select "Download file".
 
-![Entry Download file in the three-dot menu of an assignment row, tab Manage in the course element Task](assets/video_recording_task_download_v1_de.png){ class=" shadow lightbox" title="Manage tab in the course element Task" }
+![Entry Download file in the 3-dot menu of an assignment row](assets/video_recording_task_download_v1_de.png){ class=" shadow lightbox" title="Segment Manage in the course element Task" }
 
 
 ### Download from the Media Center
@@ -129,3 +129,13 @@ Select and open the desired video in the Media Center. Under the button with the
 !!! info "Important"
 
     A video that was recorded within a course element is **not** stored in the storage folder of the course.
+
+
+## Further information {: #further_information}
+
+[Video: Overview >](Video/index.md)<br>
+[Media Center Concept >](Media_Center_Concept/index.md)<br>
+[Set up a task >](../learningresources/Course_Element_Task/Task_Setup.md)<br>
+[Module Audio/video recording >](../../manual_admin/administration/Modules_Audio_Video_Recording.md)
+
+[To the top of the page ^](#video_recording)

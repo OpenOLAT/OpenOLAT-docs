@@ -25,11 +25,13 @@ Microsoft Windows, macOS, iOS, Android and Linux support WebDAV for file transfe
 
 To access a folder on OpenOlat via WebDAV, you need:
 
-  * WebDAV link: In a folder, you open it via the 3-dot menu with "WebDAV link". The window shows the link with the button "Copy to clipboard", see [Copy links and pass them on as a QR code](Navigation.md#url_field). The folder shows the entry if "Show WebDAV links" is switched on in the system administration under `Administration > Core configuration > WebDAV`. You find the same link in the [settings](../personal_menu/Settings.md#tab_webdav) of your personal menu under:<br>`Personal menu > Settings > Tab "WebDAV"`
-  * Your OpenOlat username or, alternatively, the stored email address
-  * Your OpenOlat/WebDAV password
+  * the WebDAV link
+  * your OpenOlat username or, alternatively, the stored email address
+  * your OpenOlat/WebDAV password
 
-If you access OpenOlat via Shibboleth or a cloud login, you set up your WebDAV password in the settings of your personal menu. To do so, click the button "Set password" under `Personal menu > Settings > Tab "WebDAV"`. If you already have an OpenOlat password, use it for WebDAV access.
+In a folder, you open the WebDAV link via the 3-dot menu with "WebDAV link". The window shows the link with the button "Copy to clipboard", see [Copy links and pass them on as a QR code](Navigation.md#url_field). The folder shows the entry if "Show WebDAV links" is switched on in the system administration under `Administration > Core configuration > WebDAV`. You find the same link in the [settings](../personal_menu/Settings.md#tab_webdav) of your personal menu under:<br>`Personal menu > Settings > Segment "WebDAV"`
+
+If you access OpenOlat via Shibboleth or a cloud login, you set up your WebDAV password in the settings of your personal menu. To do so, click the button "Set password" under `Personal menu > Settings > Segment "WebDAV"`. If you already have an OpenOlat password, use it for WebDAV access.
 
 ## Troubleshooting
 

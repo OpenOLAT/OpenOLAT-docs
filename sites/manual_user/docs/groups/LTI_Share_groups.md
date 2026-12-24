@@ -41,7 +41,7 @@ If OpenOlat is the platform, you embed the external tool in a course via the cou
 
 ## Requirements {: #conditions}
 
-System administrators register the external platform in the system administration of OpenOlat under `Administration > External tools > LTI > Tab "External platforms"`. On the other side, administrator access to the other LMS is required as well. Who may add the LTI share of a group is set in the system administration. Depending on the setting, these are administrators, group managers and group coaches with author rights: [Who can add deployments?](../../manual_admin/administration/LTI_Integrations/index.md#deployments)<br>
+System administrators register the external platform in the system administration of OpenOlat under `Administration > External tools > LTI > Segment "External platforms"`. On the other side, administrator access to the other LMS is required as well. Who may add the LTI share of a group is set in the system administration. Depending on the setting, these are administrators, group managers and group coaches with author rights: [Who can add deployments?](../../manual_admin/administration/LTI_Integrations/index.md#deployments)<br>
 Ideally, set up both systems at the same time, because certain dialogs in both systems must be configured directly one after the other.
 
 [To the top of the page ^](#LTI_access_to_a_group)
