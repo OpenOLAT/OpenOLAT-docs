@@ -7,14 +7,16 @@ OpenMeetings is a solution for web conferences.
 In the system administration you configure the OpenMeetings module and activate the functionality, under:<br>
 `Administration > External tools > OpenMeetings`
 
-In the tab "Configuration", enter the "URL OpenMeetings Server", as well as the "Web Service username" previously created in OpenMeetings and the corresponding "Web Service password". Then save the data and check the credentials with the "Check the connection" button.
+Above the view there are two buttons side by side, the segments "Configuration" and "Rooms". The active segment is highlighted, a click on the other one switches the view below.
+
+In the segment "Configuration", first switch on the module with the checkbox "enabled". Below it, enter the "URL OpenMeetings Server", as well as the "Web Service username" previously created in OpenMeetings and the corresponding "Web Service password". Then save the data and check the credentials with the "Check the connection" button.
 
 If the module is switched on and the credentials for the OpenMeetings server are correct, OpenOlat can create and use OpenMeetings rooms in the following locations:
 
   * In courses with the course element OpenMeetings. Each course element creates a corresponding room on the OpenMeetings server.
   * In groups with the OpenMeetings group tool. Each group has its own OpenMeetings room that can be used like any other group tool.
 
-In the tab "Rooms", system administrators get an overview of the OpenMeetings rooms created in OpenOlat.
+In the segment "Rooms", system administrators get an overview of the OpenMeetings rooms created in OpenOlat.
 
 [To the top of the page ^](#openmeetings)
 

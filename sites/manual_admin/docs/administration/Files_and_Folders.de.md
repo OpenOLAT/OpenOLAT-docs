@@ -5,7 +5,7 @@
 Die allgemeinen Einstellungen zu Dateien und Ordnern finden Sie in der System-Administration unter:<br>
 `Administration > Core-Konfiguration > Dateien und Ordner`
 
-Der Bereich enthält folgende Tabs:
+Über der Ansicht stehen fünf Schaltflächen nebeneinander, die Segmente. Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter:
 
 * [Überblick](#files_and_folders_overview)<br>mit Kennzahlen zu Dateien, Versionen, gelöschten Dateien und Miniaturansichten
 * [Konfiguration](#files_and_folders_configuration) für Einstellungen zu
@@ -18,16 +18,16 @@ Der Bereich enthält folgende Tabs:
 
 ---
 
-## Tab Überblick [:octicons-tag-16:{ title="ab Release 14.2 (OO-4375)" }](https://track.frentix.com/issue/OO-4375) {: #files_and_folders_overview}
+## Überblick [:octicons-tag-16:{ title="ab Release 14.2 (OO-4375)" }](https://track.frentix.com/issue/OO-4375) {: #files_and_folders_overview}
 
-Im Tab "Überblick" erhalten Systemadministrator:innen einen schnellen Gesamtüberblick über die Anzahl und die Grösse von OpenOlat Dateien, Versionen, gelöschten Dateien und Miniaturansichten.
+Im Segment "Überblick" erhalten Systemadministrator:innen einen schnellen Gesamtüberblick über die Anzahl und die Grösse von OpenOlat Dateien, Versionen, gelöschten Dateien und Miniaturansichten.
 
 Aus dem Überblick führen Links direkt in die zugehörigen Ansichten: "Zeige grosse Dateien", "Zeige gelöschte Dateien" und "Zeige Versionseinstellungen". Mit "Miniaturansichten zurücksetzen" löscht OpenOlat nach einer Rückfrage alle bestehenden Miniaturansichten. OpenOlat erzeugt sie neu, sobald ein Ordner sie wieder anzeigt. Der Button "Neu berechnen" ermittelt die Kennzahlen neu.
 
 [zum Seitenanfang ^](#files_and_folders)
 
 
-## Tab Konfiguration {: #files_and_folders_configuration}
+## Konfiguration {: #files_and_folders_configuration}
 
 
 ### Versionierung {: #files_and_folders_configuration_versions}
@@ -51,15 +51,15 @@ Sind Lizenzen für Ordner eingeschaltet (siehe [Lizenzen](Licenses.de.md#licence
 
 Im Abschnitt "Papierkorb" legt das Feld "Nach x Tagen aus dem Papierkorb löschen" fest, nach welcher Zeit die im Papierkorb liegenden Dateien endgültig gelöscht werden.
 
-Den aktuellen Inhalt des Papierkorbs sehen Sie im separaten Tab "Papierkorb".
+Den aktuellen Inhalt des Papierkorbs sehen Sie im Segment "Papierkorb".
 
 [zum Seitenanfang ^](#files_and_folders)
 
 
 
-## Tab Quotas {: #files_and_folders_quotas}
+## Quotas {: #files_and_folders_quotas}
 
-Damit der Platz der Instanz planbar bleibt, legen Sie als Systemadministrator:in im Tab "Quotas" fest, wie viel Speicher die Ordner und das Media Center höchstens belegen dürfen. Jede Quota trägt zwei Werte: "Quota (KB)" begrenzt den ganzen Ordner, "Upload-Limite (KB)" eine einzelne hochgeladene Datei.
+Damit der Platz der Instanz planbar bleibt, legen Sie als Systemadministrator:in im Segment "Quotas" fest, wie viel Speicher die Ordner und das Media Center höchstens belegen dürfen. Jede Quota trägt zwei Werte: "Quota (KB)" begrenzt den ganzen Ordner, "Upload-Limite (KB)" eine einzelne hochgeladene Datei.
 
 Wie viel Platz ein Ordner erhält, bestimmen Sie selbst. Sie legen die Werte systemweit für eine Art von Ordnern fest, je nach Rolle der Person für die persönlichen Dateien und das Media Center, oder einzeln für eine Person, eine Gruppe oder einen bestimmten Ordner.
 
@@ -98,19 +98,19 @@ Spezifische Quotas | Anwendungsbereich
 
 Die Quotas für die persönlichen Dateien und das Media Center einer Person legen Sie am einfachsten in der Benutzerverwaltung an, im Tab "Quota" ihres Kontos. Dort setzt OpenOlat den Pfad selbst ein, siehe [Kontoeinstellungen verwalten](../usermanagement/Configure_User.de.md#quota).
 
-Tragen Sie den Pfad des Media Centers im Tab "Quotas" selbst ein, brauchen Sie die Identität der Person: die Nummer, die OpenOlat jedem Konto fest zuteilt. Der Pfad der persönlichen Dateien enthält den Anmeldenamen (`/homes/mmusterfrau`), der Pfad des Media Centers die Identität, etwa `/HomeSite/1212022784/MediaCenter/0/My/0`. Sie finden die Nummer in der Benutzerverwaltung:<br>
+Tragen Sie den Pfad des Media Centers im Segment "Quotas" selbst ein, brauchen Sie die Identität der Person: die Nummer, die OpenOlat jedem Konto fest zuteilt. Der Pfad der persönlichen Dateien enthält den Anmeldenamen (`/homes/mmusterfrau`), der Pfad des Media Centers die Identität, etwa `/HomeSite/1212022784/MediaCenter/0/My/0`. Sie finden die Nummer in der Benutzerverwaltung:<br>
 `Benutzerverwaltung > "Name der Person"`<br>
 Auf der Seite "Kontoeinstellungen verwalten" steht sie in der Tabelle oben in der ersten Zeile "Identität".
 
-![Feld Pfad mit dem Media-Center-Pfad einer Person markiert, darunter Quota (KB), Upload-Limite (KB) und die Liste Default Quotas](assets/core_config_files_and_folders_quota_add_v1_de.png){ class="shadow lightbox" title="Dialog Quota hinzufügen im Tab Quotas" }
+![Feld Pfad mit dem Media-Center-Pfad einer Person markiert, darunter Quota (KB), Upload-Limite (KB) und die Liste Default Quotas](assets/core_config_files_and_folders_quota_add_v1_de.png){ class="shadow lightbox" title="Dialog Quota hinzufügen im Segment Quotas" }
 
 [zum Seitenanfang ^](#files_and_folders)
 
 
 
-## Tab Grosse Dateien {: #files_and_folders_large_files}
+## Grosse Dateien {: #files_and_folders_large_files}
 
-Im Tab "Grosse Dateien" suchen Systemadministrator:innen gezielt nach grossen Dateien und sehen, wo sie liegen und wer sie abgelegt hat.
+Im Segment "Grosse Dateien" suchen Systemadministrator:innen gezielt nach grossen Dateien und sehen, wo sie liegen und wer sie abgelegt hat.
 
 Die Suchmaske kombiniert Zeit-, Mengen- und Statusfilter:
 
@@ -123,24 +123,24 @@ Die Suchmaske kombiniert Zeit-, Mengen- und Statusfilter:
 
 Der Button "Suche" erstellt die Trefferliste, "Reset" leert die Filter.
 
-![Suchmaske mit Filtern nach Datum, Versionen, Mindestanzahl Downloads und Mindestgrösse, darunter die Trefferliste mit Name, Grösse und Kontext](assets/core_config_files_and_folders_tab_large_files_screen_v2_de.png){ class="shadow lightbox" title="Tab Grosse Dateien unter Dateien und Ordner · 2026.10.07" }
+![Suchmaske mit Filtern nach Datum, Versionen, Mindestanzahl Downloads und Mindestgrösse, darunter die Trefferliste mit Name, Grösse und Kontext](assets/core_config_files_and_folders_tab_large_files_screen_v2_de.png){ class="shadow lightbox" title="Segment Grosse Dateien unter Dateien und Ordner · 2026.10.07" }
 
-Die Trefferliste zeigt Name, Grösse und Kontext jeder Datei. In der letzten Spalte öffnet die Aktion "E-Mail absenden" einen Dialog mit einer vorformulierten Nachricht an die Person, welche die Datei abgelegt hat. Die Nachricht bittet darum, die Datei zu prüfen und bei Bedarf zu entfernen.
+Die Trefferliste zeigt Name, Grösse und Kontext jeder Datei. Ein Klick auf den Kontext nennt den Pfad, auch wenn dort "Unknown" steht, weil OpenOlat den Ort nicht zuordnen kann. Wer die Datei abgelegt hat, zeigt die Spalte "Autor:in", die Sie über das Zahnrad-Symbol der Tabelle einblenden. In der letzten Spalte öffnet die Aktion "E-Mail absenden" einen Dialog mit einer vorformulierten Nachricht an die Person, welche die Datei abgelegt hat. Die Nachricht bittet darum, die Datei zu prüfen und bei Bedarf zu entfernen.
 
 Mit dem Button "Metadaten aufräumen" gleicht OpenOlat die Dateien im Dateisystem mit den Metadaten in der OpenOlat-Datenbank ab. Metadaten sind die Angaben, die OpenOlat zu jeder Datei speichert, etwa Titel, Lizenz und Anzahl Downloads. Fehlt eine Datei im Dateisystem und hat sie keine Versionen, löscht OpenOlat ihre Metadaten samt ihren Miniaturansichten. Der Abgleich startet nach einer Rückfrage und kann mehrere Minuten dauern.
 
 [zum Seitenanfang ^](#files_and_folders)
 
 
-## Tab Papierkorb [:octicons-tag-16:{ title="ab Release 19.0 (OO-7541)" }](https://track.frentix.com/issue/OO-7541) {: #files_and_folders_trash}
+## Papierkorb [:octicons-tag-16:{ title="ab Release 19.0 (OO-7541)" }](https://track.frentix.com/issue/OO-7541) {: #files_and_folders_trash}
 
 Alle gelöschten Dateien der Instanz gelangen zunächst in den Papierkorb. Dort werden sie nach einer bestimmten Zeit automatisch gelöscht oder können von Systemadministrator:innen gezielt ausgewählt und sofort endgültig gelöscht werden.
 
 Dateien aus dem Papierkorb eines Ordners holt zurück, wer in diesem Ordner löschen darf. Diese Personen sehen im Papierkorb des Ordners alle gelöschten Einträge, nicht nur die eigenen. Wie das geht, steht unter [Papierkorb](../../manual_user/basic_concepts/Folder_Concept/Folder_Trash.de.md).
 
-Die Verweildauer der gelöschten Dateien im Papierkorb bis zur endgültigen Löschung wird unter dem Tab "Konfiguration" bestimmt.
+Wie lange gelöschte Dateien im Papierkorb bleiben, legen Sie im Segment "Konfiguration" fest.
 
-![Feld Nach x Tagen aus dem Papierkorb löschen mit dem Wert 180](assets/core_config_files_and_folders_tab_configuration_trash_v1_de.png){ class="shadow lightbox" title="Tab Konfiguration unter Dateien und Ordner" }
+![Feld Nach x Tagen aus dem Papierkorb löschen mit dem Wert 180](assets/core_config_files_and_folders_tab_configuration_trash_v1_de.png){ class="shadow lightbox" title="Segment Konfiguration unter Dateien und Ordner" }
 
 [zum Seitenanfang ^](#files_and_folders)
 

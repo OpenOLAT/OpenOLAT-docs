@@ -8,11 +8,13 @@ Not every person who is to use OpenOlat has an account of their own. In addition
 Here you determine whether and for which areas OpenOlat allows these accesses. You find the settings with the role system administrator in the system administration under:<br>
 `Administration > Login > Anonymous and external users`
 
+Above the view there are two buttons side by side, the segments "Anonymous user (guest)" and "External users". The active segment is highlighted, a click on the other one switches the view below.
+
 ## Anonymous guests [:octicons-tag-16:{ title="from Release 10.2 (OO-1362)" }](https://track.frentix.com/issue/OO-1362) {: #guests}
 
-In the tab "Anonymous user (guest)" you decide on which ways guests enter OpenOlat without an account and whether they may search. Guests come in on two ways: via the button "Guest access" on the login page and via the link "External link - Guest" of a course. Each way has its own checkbox. Which courses guests open is determined by each course with its offer, see [Guest access](../../manual_user/basic_concepts/guest_access.md).
+In the segment "Anonymous user (guest)" you decide on which ways guests enter OpenOlat without an account and whether they may search. Guests come in on two ways: via the button "Guest access" on the login page and via the link "External link - Guest" of a course. Each way has its own checkbox. Which courses guests open is determined by each course with its offer, see [Guest access](../../manual_user/basic_concepts/guest_access.md).
 
-![Tab Anonymous user (guest): three checkboxes decide whether guests can log in on the login page, open course links and use the full-text search](assets/login_anonymous_external_user_tab1_v1_en.png){ class="shadow lightbox" title="Tab Anonymous user (guest) in the Login menu · 2026.12.01" }
+![Three checkboxes decide whether guests can log in on the login page, open course links and use the full-text search](assets/login_anonymous_external_user_tab1_v1_en.png){ class="shadow lightbox" title="Segment Anonymous user (guest) in the Login menu · 2026.12.01" }
 
 #### Guest login on login page {: #guest_login}
 
@@ -37,9 +39,9 @@ With this checkbox, guests search system-wide in the courses that are released f
 
     The validity of 180 days for the account of external users is part of the server configuration. For frentix customers, their customer advisor at frentix takes care of the change.
 
-In the tab "External users" you switch on the invitation for each area separately: course, groups, portfolio and project. For courses and groups, you also determine when course owners and group coaches with the author role send invitations themselves. The tab is also opened by the link "Login > Anonymous and external users" in the [Module Course](Modules_Course.md#course_related_configuration) under `Administration > Modules > Course`.
+In the segment "External users" you switch on the invitation for each area separately: course, groups, portfolio and project. For courses and groups, you also determine when course owners and group coaches with the author role send invitations themselves. This segment is also opened by the link "Login > Anonymous and external users" in the [Module Course](Modules_Course.md#course_related_configuration) under `Administration > Modules > Course`.
 
-![Tab External user: invitations are allowed separately for course, groups, portfolio and project; course and groups also have fields for role and author role](assets/login_anonymous_external_user_tab2_v1_en.png){ class="shadow lightbox" title="Tab External user in the Login menu · 2026.12.01" }
+![Invitations are allowed separately for course, groups, portfolio and project; course and groups also have fields for role and author role](assets/login_anonymous_external_user_tab2_v1_en.png){ class="shadow lightbox" title="Segment External users in the Login menu · 2026.12.01" }
 
 !!! tip "Tip"
 

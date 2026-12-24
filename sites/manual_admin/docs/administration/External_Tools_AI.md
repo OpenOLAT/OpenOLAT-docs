@@ -2,7 +2,7 @@
 
 !!! info "frentix customers"
 
-    For frentix customers, their customer advisor at frentix takes care of the settings in the tabs "AI providers", "AI features" and "AI processing pools". frentix supports the choice of provider and model, the API key and the operation of a self-hosted model.
+    For frentix customers, their customer advisor at frentix takes care of the settings in the segments "AI providers", "AI features" and "AI processing pools". frentix supports the choice of provider and model, the API key and the operation of a self-hosted model.
 
 In OpenOlat you are supported by AI at different points. For these points to work, you connect the AI providers you use in the AI module. The AI module supports multiple AI providers; you define per AI feature which provider and which model is used [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9253)" }](https://track.frentix.com/issue/OO-9253){:target="_blank"}.
 
@@ -13,14 +13,14 @@ The AI module is part of the external tools, see [External Tools: Overview >](Ex
 The AI module settings are located in the system administration under:<br>
 `Administration > External tools > AI module`
 
-The page has the title "Artificial intelligence" and is organised into four areas (tabs):
+The page has the title "Artificial intelligence". Above the view there are four buttons side by side, the segments. The active segment is highlighted, a click on another one switches the view below:
 
 * **"AI providers"**: connect the AI services used and store an API key.
 * **"AI features"**: define per feature whether AI is used and with which provider and model.
 * **"AI processing pools"**: control how many AI calls are processed simultaneously.
 * **"Usage log"**: review all AI calls on the instance with tokens and status.
 
-![The tabs AI providers, AI features, AI processing pools and Usage log highlighted, at the bottom right the button Add AI provider, so you find the areas of this page](assets/admin_external_tools_ai_tab_config_v3_en.png){ class="shadow lightbox" title="AI providers tab of the AI module · 2026.12.07" }
+![The segments AI providers, AI features, AI processing pools and Usage log highlighted, at the bottom right the button Add AI provider](assets/admin_external_tools_ai_tab_config_v3_en.png){ class="shadow lightbox" title="Segment AI providers of the AI module · 2026.12.07" }
 
 [To the top of the page ^](#ai)
 
@@ -30,15 +30,15 @@ The page has the title "Artificial intelligence" and is organised into four area
 
 In OpenOlat, the term "AI provider" refers to the service provider whose AI models are used for the various AI features on the platform.
 
-Enable and configure the AI providers you want to use with the button "Add AI provider" on the right below the notes of the tab.
+Enable and configure the AI providers you want to use with the button "Add AI provider" on the right below the notes in the segment "AI providers".
 
 As the operator of the platform you are obliged to inform your users about the usage of an AI service.
 
-Which data leaves your server depends on the AI provider you choose. The Image Description Generator sends every image to the provider you choose for this feature: `Administration > External tools > AI module > Tab "AI features"`. If one side of the image is longer than 1024 pixels, OpenOlat scales the image down first. If you run a [generic AI provider](#ai_provider_generic) with a vision model on your own server, the images do not leave your infrastructure.
+Which data leaves your server depends on the AI provider you choose. The provider receives the content a feature processes: for the question generators the learning text, for Essay Grading the answer of the person together with the model answer and the grading criteria. The Image Description Generator sends every image to the provider you choose for this feature: `Administration > External tools > AI module > Segment "AI features"`. If one side of the image is longer than 1024 pixels, OpenOlat scales the image down first. If you run a [generic AI provider](#ai_provider_generic) with a vision model on your own server, the images do not leave your infrastructure.
 
 !!! warning "Attention"
 
-    The "AI providers" tab points out that the AI functionality is a beta feature. Using it may result in unexpected behaviour.
+    The segment "AI providers" points out that the AI functionality is a beta feature. Using it may result in unexpected behaviour.
 
 The following actions are available for each configured AI provider:
 
@@ -46,7 +46,7 @@ The following actions are available for each configured AI provider:
 * **Button "Check API key"**: OpenOlat validates the stored key directly with the provider. On success, OpenOlat displays the number of available models; in case of an error, the provider's error message. For the generic AI provider the button is called "Check connection".
 * **Button "Delete configuration"**: Removes the provider including the API key and all configurations.
 
-![Provider Anthropic Claude with the highlighted switch Enable and the highlighted buttons Check API key and Delete configuration, so you find the actions per provider](assets/admin_external_tools_ai_provider_config_v2_en.png){ class="shadow lightbox" title="Provider Anthropic Claude in the AI providers tab · 2026.10.20" }
+![Provider Anthropic Claude with the highlighted switch Enable and the highlighted buttons Check API key and Delete configuration, so you find the actions per provider](assets/admin_external_tools_ai_provider_config_v2_en.png){ class="shadow lightbox" title="Provider Anthropic Claude in the segment AI providers · 2026.10.20" }
 
 
 #### Anthropic Claude {: #ai_provider_anthropic}
@@ -61,7 +61,7 @@ If you want to use OpenAI's AI models, enter your API key here. Please note that
 
 #### Generic AI Provider {: #ai_provider_generic}
 
-In the tab "AI providers" you also configure a generic OpenAI-compatible AI provider, for example vLLM, Ollama, LiteLLM or NeuralMagic. The following fields are available:<br>
+In the segment "AI providers" you also configure a generic OpenAI-compatible AI provider, for example vLLM, Ollama, LiteLLM or NeuralMagic. The following fields are available:<br>
 **"Provider name"**: the name under which the provider is offered for selection in the AI features.<br>
 **"Base URL"**: the address of the OpenAI-compatible interface, for example `https://my-server:8000/v1/`.<br>
 **"API Key (optional)"**: only needed if the server requires authentication.<br>
@@ -72,7 +72,7 @@ After saving, use the button "Check connection" to test whether the server can b
 #### ONNX embedding model [:octicons-tag-16:{ title="from Release 21.0 (OO-9428)" }](https://track.frentix.com/issue/OO-9428){:target="_blank"} {: #onnx_embedding_model}
 
 If Taxonomy Matching (Embeddings) is to run without an external AI provider, use an ONNX embedding model: OpenOlat loads it from a model directory on its own server, needs no API key, and no text leaves the server.<br>
-As soon as a model is in the model directory, the system administration shows the section "ONNX embedding model" with the detected models under `Administration > External tools > AI module` in the tab "AI providers". There, "Rescan" detects newly placed models, and "Validate" checks whether each model loads correctly. Then, in the tab "AI features", select the provider "Local ONNX" and the embedding model for Taxonomy Matching (Embeddings), see [Module Taxonomy: Automatic assignment by AI](Modules_Taxonomy.md#ai_matching).
+As soon as a model is in the model directory, the system administration shows the section "ONNX embedding model" with the detected models under `Administration > External tools > AI module` in the segment "AI providers". There, "Rescan" detects newly placed models, and "Validate" checks whether each model loads correctly. Then, in the segment "AI features", select the provider "Local ONNX" and the embedding model for Taxonomy Matching (Embeddings), see [Module Taxonomy: Automatic assignment by AI](Modules_Taxonomy.md#ai_matching).
 
 !!! info "frentix customers"
 
@@ -103,7 +103,7 @@ You configure each AI feature separately. OpenOlat loads the available models di
 
 The benefit of these features for authors and the places where they take effect are shown in the concept study [AI features: Application map >](../../manual_user/area_modules/AI_Features_Map.md).
 
-![Taxonomy Matching and Image Description Generator, highlighted the switch Default for users, which decides whether the feature runs for people without a choice of their own](assets/admin_external_tools_ai_functions_v3_en.png){ class="shadow lightbox" title="AI features tab of the AI module, top · 2026.10.20" }
+![Taxonomy Matching and Image Description Generator, highlighted the switch Default for users, which decides whether the feature runs for people without a choice of their own](assets/admin_external_tools_ai_functions_v3_en.png){ class="shadow lightbox" title="Segment AI features of the AI module, top · 2026.10.20" }
 
 Authors use the MC Question Generator in the question bank and on import into a page. They give it a source text: the text their learners work through, for example a script. OpenOlat generates multiple-choice questions with answer options from it and pre-fills a range of metadata for each question (keywords, topic and taxonomy).
 
@@ -122,14 +122,16 @@ The dialog "Image Description Generator Test" shows the "Input image", a fixed s
 
 ### Default for users [:octicons-tag-16:{ title="from Release 21.1 (OO-9784)" }](https://track.frentix.com/issue/OO-9784){:target="_blank"} {: #ai_user_default}
 
-Two AI features work with the content of a person without the person calling them: the "Image Description Generator" describes every uploaded image, "Essay Grading" corrects free-text answers in a quiz. For these two features you use the switch "Default for users" in the tab "AI features" to define what applies to persons who have not made a choice themselves. Every person can override the default in their personal settings in the tab "AI settings", see [Personal Configuration: Settings](../../manual_user/personal_menu/Settings.md#tab_ai_settings). The other AI features are called by a person themselves, they need no default.
+Two AI features work with the content of a person without the person calling them: the "Image Description Generator" describes every uploaded image, "Essay Grading" corrects free-text answers in a quiz. For these two features you use the switch "Default for users" in the segment "AI features" to define what applies to persons who have not made a choice themselves. Every person can override the default in their personal settings in the segment "AI settings", see [Personal Configuration: Settings](../../manual_user/personal_menu/Settings.md#tab_ai_settings). The other AI features are called by a person themselves, they need no default.
 
 * **"On"**: The feature runs for everyone who has not chosen otherwise in their personal settings. For "Essay Grading", OpenOlat asks them beforehand in the dialog "AI correction", see below.
-* **"Off"**: The feature only runs for persons who have switched it on themselves.
+* **"Off"**: The "Image Description Generator" only runs for persons who have switched it on themselves. "Essay Grading" remains possible: the dialog "AI correction" appears here as well, and whoever agrees receives the AI feedback.
 
-![Switch Default for users for Essay Grading, highlighted directly below Enable feature](assets/admin_external_tools_ai_functions_grading_v2_en.png){ class="shadow lightbox" title="AI features tab of the AI module, bottom · 2026.10.20" }
+If a feature is to run for nobody, switch off "Enable feature".
 
-The switch can only be operated as long as "Enable feature" is switched on. For "Essay Grading", OpenOlat asks persons without a choice of their own at the start of a quiz in the dialog "AI correction" whether the AI may correct their answers. There the default determines which button is highlighted: "Allow once" for "On", "Not now" for "Off". The dialog appears in both cases.
+![Switch Default for users for Essay Grading, highlighted directly below Enable feature](assets/admin_external_tools_ai_functions_grading_v2_en.png){ class="shadow lightbox" title="Segment AI features of the AI module, bottom · 2026.10.20" }
+
+The switch can only be operated as long as "Enable feature" is switched on. For "Essay Grading", OpenOlat asks persons without a choice of their own at the start of a quiz in the dialog "AI correction" whether the AI may correct their answers. There the default determines which button is highlighted: "Allow once" for "On", "Not now" for "Off".
 
 A changed default only applies to persons without a stored choice. A person stores a choice by clicking "Always allow" in the dialog "AI correction" or by selecting "On" or "Off" in the personal settings; "Allow once" and "Not now" only apply to the current quiz. You cannot set a choice for a person, but you can delete stored choices in two places. After that the default applies, and the dialog "AI correction" asks again. The two places:
 
@@ -166,7 +168,7 @@ How far you can lower a value is defined by a lower limit per field. It states t
 
 OpenOlat does not accept a smaller value when saving and shows an error message at the field. You can increase any value freely.
 
-![MC Question Generator and Essay Question Generator, each with AI provider, language model, input characters, output tokens and timeout, so you see the limits of both generators at a glance](assets/admin_external_tools_ai_functions_generators_v2_en.png){ class="shadow lightbox" title="AI features tab of the AI module, middle · 2026.10.20" }
+![MC Question Generator and Essay Question Generator, each with AI provider, language model, input characters, output tokens and timeout, so you see the limits of both generators at a glance](assets/admin_external_tools_ai_functions_generators_v2_en.png){ class="shadow lightbox" title="Segment AI features of the AI module, middle · 2026.10.20" }
 
 For a reasoning model or a self-hosted model, keep the default values or increase them. If the default is not sufficient, increase the timeout first and the output tokens afterwards.
 
@@ -176,7 +178,7 @@ For a reasoning model or a self-hosted model, keep the default values or increas
 
 ### AI processing pools {: #ai_pools}
 
-In the "AI processing pools" tab, you define how many AI calls are executed simultaneously per server node. The appropriate size depends on the infrastructure behind the AI provider: cloud services handle many parallel calls, a self-hosted model on a single GPU only a few.
+In the segment "AI processing pools", you define how many AI calls are executed simultaneously per server node. The appropriate size depends on the infrastructure behind the AI provider: cloud services handle many parallel calls, a self-hosted model on a single GPU only a few.
 
 * **Pool "Interactive" (threads)**: for AI tasks a user is actively waiting on, for example the AI correction of free-text answers.
 * **Pool "Batch" (threads)**: for long-running jobs such as question generation from page content; one job can take several minutes.
@@ -185,7 +187,7 @@ By default, 8 threads are available for "Interactive" and 2 threads for "Batch".
 
 Below the two fields, the load per pool shows how many calls are currently running and how many are waiting. The "Refresh" button reloads these values.
 
-![Highlighted load per pool with the running and waiting calls, and the highlighted button Refresh, which reloads these values](assets/admin_external_tools_ai_pools_v2_en.png){ class="shadow lightbox" title="AI processing pools tab of the AI module · 2026.10.26" }
+![Highlighted load per pool with the running and waiting calls, and the highlighted button Refresh, which reloads these values](assets/admin_external_tools_ai_pools_v2_en.png){ class="shadow lightbox" title="Segment AI processing pools of the AI module · 2026.10.26" }
 
 [To the top of the page ^](#ai)
 
@@ -194,17 +196,17 @@ Below the two fields, the load per pool shows how many calls are currently runni
 
 ### Usage log [:octicons-tag-16:{ title="from Release 21.0 (OO-9393)" }](https://track.frentix.com/issue/OO-9393){:target="_blank"} {: #ai_usage_log}
 
-The "Usage log" records every AI call on the instance, making it traceable which AI features are used how often and how many tokens are consumed. By default, the table shows the columns "Date", "AI feature", "Duration (ms)", "Status", "Provider", "Request model" and "Total tokens". You show further columns such as "Input tokens", "Output tokens" and "Response model" via the gear icon of the table.
+The "Usage log" records every AI call on the instance, making it traceable which AI features are used how often and how many tokens are consumed. By default, the table shows the columns "Date", "AI feature", "Duration (ms)", "Status", "Provider", "Request model" and "Total tokens". You show further columns such as "Input tokens", "Output tokens" and "Response model" via the gear icon of the table. The column "Provider" lists a generic AI provider not with its provider name, but as "Generic_" with a number.
 
 The following are available for analysis:
 
 * **Time range**: "This month" (preselected), "Last month", "This year", "Last year" as well as "Custom" for an own time range.
-* **Search filters** for the columns "AI feature" and "Status".
+* **Filters** "AI feature" and "Status". You expand them with the arrow above the table.
 * **Download** of the filtered table as an Excel file.
 
 The "Total tokens" widget above the table shows the sum of all tokens in the selected time range.
 
-![Highlighted widget Total tokens and the highlighted table of AI calls with date, AI feature, duration, status, provider and model, so you see the consumption of the selected time range](assets/admin_external_tools_ai_usagelog_v2_en.png){ class="shadow lightbox" title="Usage log tab of the AI module · 2026.10.26" }
+![Highlighted widget Total tokens and the highlighted table of AI calls with date, AI feature, duration, status, provider and model, so you see the consumption of the selected time range](assets/admin_external_tools_ai_usagelog_v2_en.png){ class="shadow lightbox" title="Segment Usage log of the AI module · 2026.10.26" }
 
 [To the top of the page ^](#ai)
 
@@ -232,7 +234,7 @@ Without a preset, the "Default for users" is switched on for both features. An e
 
 !!! info "Important"
 
-    OpenOlat displays a preset generic AI provider in the "AI providers" tab, but it cannot be deleted there. Additional generic providers are created in the "AI providers" tab.
+    OpenOlat displays a preset generic AI provider in the segment "AI providers", but it cannot be deleted there. You create additional generic providers in the same segment.
 
 [To the top of the page ^](#ai)
 

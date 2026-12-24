@@ -2,7 +2,7 @@
 
 !!! info "frentix-Kund:innen"
 
-    Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Einstellungen in den Tabs "KI-Anbieter", "KI-Funktionen" und "KI-Verarbeitungs-Pools". frentix unterstützt bei der Wahl von Anbieter und Modell, beim API-Schlüssel und beim Betrieb eines selbst gehosteten Modells.
+    Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Einstellungen in den Segmenten "KI-Anbieter", "KI-Funktionen" und "KI-Verarbeitungs-Pools". frentix unterstützt bei der Wahl von Anbieter und Modell, beim API-Schlüssel und beim Betrieb eines selbst gehosteten Modells.
 
 In OpenOlat werden Sie an verschiedenen Stellen durch KI unterstützt. Damit diese Stellen arbeiten, binden Sie im KI-Modul die KI-Anbieter an, die Sie verwenden. Das KI-Modul unterstützt mehrere KI-Anbieter; welcher Anbieter und welches Modell verwendet wird, legen Sie pro KI-Funktion fest [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9253)" }](https://track.frentix.com/issue/OO-9253){:target="_blank"}.
 
@@ -13,14 +13,14 @@ Das KI-Modul ist Teil der externen Werkzeuge, siehe [Externe Werkzeuge: Übersic
 Die Einstellungen des KI-Moduls finden Sie in der System-Administration unter:<br>
 `Administration > Externe Werkzeuge > KI-Modul`
 
-Die Seite trägt den Titel "Künstliche Intelligenz" und ist in vier Bereiche (Tabs) gegliedert:
+Die Seite trägt den Titel "Künstliche Intelligenz". Über der Ansicht stehen vier Schaltflächen nebeneinander, die Segmente. Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter:
 
 * **"KI-Anbieter"**: die verwendeten KI-Dienste anbinden und mit einem API-Schlüssel hinterlegen.
 * **"KI-Funktionen"**: pro Funktion festlegen, ob KI genutzt wird und mit welchem Anbieter und Modell.
 * **"KI-Verarbeitungs-Pools"**: steuern, wie viele KI-Aufrufe gleichzeitig verarbeitet werden.
 * **"Nutzungsprotokoll"**: alle KI-Aufrufe der Instanz mit Tokens und Status auswerten.
 
-![Die Tabs KI-Anbieter, KI-Funktionen, KI-Verarbeitungs-Pools und Nutzungsprotokoll markiert, rechts unten der Button KI-Anbieter hinzufügen, so finden Sie die Bereiche dieser Seite](assets/admin_external_tools_ai_tab_config_v2_de.png){ class="shadow lightbox" title="Tab KI-Anbieter im KI-Modul · 2026.10.20" }
+![Die Segmente KI-Anbieter, KI-Funktionen, KI-Verarbeitungs-Pools und Nutzungsprotokoll markiert, rechts unten der Button KI-Anbieter hinzufügen](assets/admin_external_tools_ai_tab_config_v2_de.png){ class="shadow lightbox" title="Segment KI-Anbieter im KI-Modul · 2026.10.20" }
 
 [Zum Seitenanfang ^](#ai)
 
@@ -31,15 +31,15 @@ Die Seite trägt den Titel "Künstliche Intelligenz" und ist in vier Bereiche (T
 
 In OpenOlat bezieht sich der Begriff "KI-Anbieter" auf den Dienstleister, dessen KI-Modelle für die verschiedenen KI-Funktionen in der Plattform genutzt werden.
 
-Aktivieren und konfigurieren Sie die KI-Anbieter, die Sie verwenden möchten, mit dem Button "KI-Anbieter hinzufügen" rechts unter den Hinweisen des Tabs.
+Aktivieren und konfigurieren Sie die KI-Anbieter, die Sie verwenden möchten, mit dem Button "KI-Anbieter hinzufügen" rechts unter den Hinweisen im Segment "KI-Anbieter".
 
 Als Betreiberin der Plattform sind Sie verpflichtet, Ihre Benutzer:innen auf die Verwendung eines KI-Dienstes hinzuweisen.
 
-Welche Daten Ihren Server verlassen, hängt vom gewählten KI-Anbieter ab. Der Bildbeschreibungs-Generator überträgt jedes Bild an den Anbieter, den Sie für diese Funktion wählen: `Administration > Externe Werkzeuge > KI-Modul > Tab "KI-Funktionen"`. Ist eine Seite des Bildes länger als 1024 Pixel, verkleinert OpenOlat das Bild vorher. Betreiben Sie einen [generischen KI-Anbieter](#ai_provider_generic) mit einem Vision-Modell auf Ihrem eigenen Server, verlassen die Bilder Ihre Infrastruktur nicht.
+Welche Daten Ihren Server verlassen, hängt vom gewählten KI-Anbieter ab. An ihn gehen die Inhalte, die eine Funktion verarbeitet: bei den Fragen-Generatoren der Lerntext, bei der Essay-Bewertung die Antwort der Person zusammen mit Musterlösung und Bewertungskriterien. Der Bildbeschreibungs-Generator überträgt jedes Bild an den Anbieter, den Sie für diese Funktion wählen: `Administration > Externe Werkzeuge > KI-Modul > Segment "KI-Funktionen"`. Ist eine Seite des Bildes länger als 1024 Pixel, verkleinert OpenOlat das Bild vorher. Betreiben Sie einen [generischen KI-Anbieter](#ai_provider_generic) mit einem Vision-Modell auf Ihrem eigenen Server, verlassen die Bilder Ihre Infrastruktur nicht.
 
 !!! warning "Achtung"
 
-    Der Tab "KI-Anbieter" weist darauf hin, dass sich die KI-Funktionalität in einer Versuchsphase befindet. Bei der Verwendung können Fehler auftreten.
+    Das Segment "KI-Anbieter" weist darauf hin, dass sich die KI-Funktionalität in einer Versuchsphase befindet. Bei der Verwendung können Fehler auftreten.
 
 Für jeden konfigurierten KI-Anbieter stehen folgende Aktionen zur Verfügung:
 
@@ -47,7 +47,7 @@ Für jeden konfigurierten KI-Anbieter stehen folgende Aktionen zur Verfügung:
 * **Button "API-Schlüssel prüfen"**: OpenOlat prüft den hinterlegten Schlüssel direkt beim Anbieter. Bei Erfolg zeigt OpenOlat die Anzahl der verfügbaren Modelle an, im Fehlerfall die Fehlermeldung des Anbieters. Beim generischen KI-Anbieter heisst der Button "Verbindung prüfen".
 * **Button "Konfiguration löschen"**: Entfernt den Anbieter inklusive API-Schlüssel und aller Konfigurationen.
 
-![Anbieter Anthropic Claude mit dem markierten Schalter Aktivieren und den markierten Buttons API-Schlüssel prüfen und Konfiguration löschen, so finden Sie die Aktionen je Anbieter](assets/admin_external_tools_ai_provider_config_v2_de.png){ class="shadow lightbox" title="Anbieter Anthropic Claude im Tab KI-Anbieter · 2026.10.20" }
+![Anbieter Anthropic Claude mit dem markierten Schalter Aktivieren und den markierten Buttons API-Schlüssel prüfen und Konfiguration löschen, so finden Sie die Aktionen je Anbieter](assets/admin_external_tools_ai_provider_config_v2_de.png){ class="shadow lightbox" title="Anbieter Anthropic Claude im Segment KI-Anbieter · 2026.10.20" }
 
 
 #### Anthropic Claude {: #ai_provider_anthropic}
@@ -62,7 +62,7 @@ Wenn Sie die KI-Modelle von OpenAI benutzen wollen, hinterlegen Sie hier Ihren A
 
 #### Generischer KI-Anbieter {: #ai_provider_generic}
 
-Im Tab "KI-Anbieter" konfigurieren Sie auch einen generischen OpenAI-kompatiblen KI-Anbieter, zum Beispiel vLLM, Ollama, LiteLLM oder NeuralMagic. Dafür stehen folgende Felder zur Verfügung:<br>
+Im Segment "KI-Anbieter" konfigurieren Sie auch einen generischen OpenAI-kompatiblen KI-Anbieter, zum Beispiel vLLM, Ollama, LiteLLM oder NeuralMagic. Dafür stehen folgende Felder zur Verfügung:<br>
 **"Anbietername"**: der Name, unter dem der Anbieter in den KI-Funktionen zur Auswahl steht.<br>
 **"Basis-URL"**: die Adresse der OpenAI-kompatiblen Schnittstelle, zum Beispiel `https://mein-server:8000/v1/`.<br>
 **"API-Schlüssel (optional)"**: nur nötig, wenn der Server eine Authentifizierung verlangt.<br>
@@ -73,7 +73,7 @@ Nach dem Speichern testen Sie mit dem Button "Verbindung prüfen" die Erreichbar
 #### ONNX-Einbettungsmodell [:octicons-tag-16:{ title="ab Release 21.0 (OO-9428)" }](https://track.frentix.com/issue/OO-9428){:target="_blank"} {: #onnx_embedding_model}
 
 Soll die Taxonomie-Zuordnung (Embeddings) ohne externen KI-Anbieter laufen, setzen Sie ein ONNX Einbettungsmodell ein: OpenOlat lädt es aus einem Modellverzeichnis auf dem eigenen Server, braucht keinen API Schlüssel, und kein Text verlässt den Server.<br>
-Sobald im Modellverzeichnis ein Modell liegt, zeigt die System-Administration unter `Administration > Externe Werkzeuge > KI-Modul` im Tab "KI-Anbieter" den Abschnitt "ONNX-Einbettungsmodell" mit den erkannten Modellen. Dort erkennt "Neu einlesen" neu abgelegte Modelle, und "Validieren" prüft, ob jedes Modell korrekt geladen wird. Im Tab "KI-Funktionen" wählen Sie danach bei der Taxonomie-Zuordnung (Embeddings) den Anbieter "Local ONNX" und das Einbettungsmodell, siehe [Modul Taxonomie: Automatische Zuordnung per KI](Modules_Taxonomy.de.md#ai_matching).
+Sobald im Modellverzeichnis ein Modell liegt, zeigt die System-Administration unter `Administration > Externe Werkzeuge > KI-Modul` im Segment "KI-Anbieter" den Abschnitt "ONNX-Einbettungsmodell" mit den erkannten Modellen. Dort erkennt "Neu einlesen" neu abgelegte Modelle, und "Validieren" prüft, ob jedes Modell korrekt geladen wird. Im Segment "KI-Funktionen" wählen Sie danach bei der Taxonomie-Zuordnung (Embeddings) den Anbieter "Local ONNX" und das Einbettungsmodell, siehe [Modul Taxonomie: Automatische Zuordnung per KI](Modules_Taxonomy.de.md#ai_matching).
 
 !!! info "frentix-Kund:innen"
 
@@ -105,7 +105,7 @@ Sie konfigurieren jede KI-Funktion einzeln. Die verfügbaren Modelle lädt OpenO
 
 Welchen Nutzen diese Funktionen für Autor:innen haben und an welchen Orten sie wirken, zeigt die Konzeptstudie [KI-Funktionen: Anwendungsmap >](../../manual_user/area_modules/AI_Features_Map.de.md).
 
-![Taxonomie-Zuordnung und Bildbeschreibungs-Generator, markiert der Schalter Vorgabe für Personen, mit dem Sie festlegen, ob die Funktion für Personen ohne eigene Wahl läuft](assets/admin_external_tools_ai_functions_v3_de.png){ class="shadow lightbox" title="Tab KI-Funktionen im KI-Modul, oben · 2026.10.20" }
+![Taxonomie-Zuordnung und Bildbeschreibungs-Generator, markiert der Schalter Vorgabe für Personen, mit dem Sie festlegen, ob die Funktion für Personen ohne eigene Wahl läuft](assets/admin_external_tools_ai_functions_v3_de.png){ class="shadow lightbox" title="Segment KI-Funktionen im KI-Modul, oben · 2026.10.20" }
 
 Den MC Fragen Generator nutzen Autor:innen im Fragenpool und beim Import in eine Seite. Sie geben ihm einen Lerntext (in OpenOlat "Quelltext") vor: den Text, den ihre Lernenden durcharbeiten, etwa ein Skript. OpenOlat erstellt daraus Multiple-Choice-Fragen mit Antwortmöglichkeiten und füllt eine Reihe von Metadaten der einzelnen Fragen vor (Schlagworte, Thema und Taxonomie).
 
@@ -124,14 +124,16 @@ Der Dialog "Bildbeschreibungs-Generator Test" zeigt das "Eingabebild", ein feste
 
 ### Vorgabe für Personen [:octicons-tag-16:{ title="ab Release 21.1 (OO-9784)" }](https://track.frentix.com/issue/OO-9784){:target="_blank"} {: #ai_user_default}
 
-Zwei KI-Funktionen arbeiten mit Inhalten einer Person, ohne dass die Person sie aufruft: der "Bildbeschreibungs-Generator" beschreibt jedes hochgeladene Bild, die "Essay-Bewertung" korrigiert Freitextantworten in einem Quiz. Für diese beiden Funktionen legen Sie im Tab "KI-Funktionen" mit dem Schalter "Vorgabe für Personen" fest, was für Personen gilt, die selbst nichts gewählt haben. Jede Person kann die Vorgabe in ihren persönlichen Einstellungen im Tab "KI-Einstellungen" überschreiben, siehe [Persönliche Konfiguration: Einstellungen](../../manual_user/personal_menu/Settings.de.md#tab_ai_settings). Die übrigen KI-Funktionen ruft eine Person selbst auf, sie brauchen keine Vorgabe.
+Zwei KI-Funktionen arbeiten mit Inhalten einer Person, ohne dass die Person sie aufruft: der "Bildbeschreibungs-Generator" beschreibt jedes hochgeladene Bild, die "Essay-Bewertung" korrigiert Freitextantworten in einem Quiz. Für diese beiden Funktionen legen Sie im Segment "KI-Funktionen" mit dem Schalter "Vorgabe für Personen" fest, was für Personen gilt, die selbst nichts gewählt haben. Jede Person kann die Vorgabe in ihren persönlichen Einstellungen im Segment "KI-Einstellungen" überschreiben, siehe [Persönliche Konfiguration: Einstellungen](../../manual_user/personal_menu/Settings.de.md#tab_ai_settings). Die übrigen KI-Funktionen ruft eine Person selbst auf, sie brauchen keine Vorgabe.
 
 * **"Ein"**: Die Funktion läuft für alle, die in ihren persönlichen Einstellungen nichts anderes gewählt haben. Bei der "Essay-Bewertung" fragt OpenOlat sie vorher im Dialog "KI-Korrektur", siehe unten.
-* **"Aus"**: Die Funktion läuft nur für Personen, die sie selbst eingeschaltet haben.
+* **"Aus"**: Der "Bildbeschreibungs-Generator" läuft nur für Personen, die ihn selbst eingeschaltet haben. Die "Essay-Bewertung" bleibt möglich: Der Dialog "KI-Korrektur" erscheint auch hier, und wer zustimmt, erhält das KI-Feedback.
 
-![Schalter Vorgabe für Personen bei der Essay Bewertung, markiert direkt unter Funktion aktivieren](assets/admin_external_tools_ai_functions_grading_v2_de.png){ class="shadow lightbox" title="Tab KI-Funktionen im KI-Modul, unten · 2026.10.20" }
+Soll eine Funktion für niemanden laufen, schalten Sie "Funktion aktivieren" aus.
 
-Der Schalter lässt sich nur bedienen, solange "Funktion aktivieren" eingeschaltet ist. Bei der "Essay-Bewertung" fragt OpenOlat Personen ohne eigene Wahl zu Beginn eines Quiz im Dialog "KI-Korrektur", ob die KI ihre Antworten korrigieren darf. Die Vorgabe bestimmt dort, welche Schaltfläche hervorgehoben ist: bei "Ein" "Einmal erlauben", bei "Aus" "Jetzt nicht". Der Dialog erscheint in beiden Fällen.
+![Schalter Vorgabe für Personen bei der Essay Bewertung, markiert direkt unter Funktion aktivieren](assets/admin_external_tools_ai_functions_grading_v2_de.png){ class="shadow lightbox" title="Segment KI-Funktionen im KI-Modul, unten · 2026.10.20" }
+
+Der Schalter lässt sich nur bedienen, solange "Funktion aktivieren" eingeschaltet ist. Bei der "Essay-Bewertung" fragt OpenOlat Personen ohne eigene Wahl zu Beginn eines Quiz im Dialog "KI-Korrektur", ob die KI ihre Antworten korrigieren darf. Die Vorgabe bestimmt dort, welche Schaltfläche hervorgehoben ist: bei "Ein" "Einmal erlauben", bei "Aus" "Jetzt nicht".
 
 Eine geänderte Vorgabe gilt nur für Personen ohne gespeicherte Wahl. Eine Wahl speichert, wer im Dialog "KI-Korrektur" "Immer erlauben" klickt oder in den persönlichen Einstellungen "Ein" oder "Aus" wählt; "Einmal erlauben" und "Jetzt nicht" gelten nur für das laufende Quiz. Eine Wahl für eine Person setzen können Sie nicht, gespeicherte Wahlen aber an zwei Orten löschen. Danach gilt die Vorgabe, und der Dialog "KI-Korrektur" fragt wieder nach. Die beiden Orte:
 
@@ -168,7 +170,7 @@ Wie weit Sie einen Wert senken können, legt eine Untergrenze je Feld fest. Sie 
 
 Einen kleineren Wert nimmt OpenOlat beim Speichern nicht an und zeigt am Feld eine Fehlermeldung. Nach oben können Sie jeden Wert frei erhöhen.
 
-![MC Fragen Generator und Essay Fragen Generator, je mit KI-Anbieter, Sprachmodell, Eingabezeichen, Ausgabe-Tokens und Timeout, so sehen Sie die Grenzwerte beider Generatoren auf einen Blick](assets/admin_external_tools_ai_functions_generators_v2_de.png){ class="shadow lightbox" title="Tab KI-Funktionen im KI-Modul, Mitte · 2026.10.20" }
+![MC Fragen Generator und Essay Fragen Generator, je mit KI-Anbieter, Sprachmodell, Eingabezeichen, Ausgabe-Tokens und Timeout, so sehen Sie die Grenzwerte beider Generatoren auf einen Blick](assets/admin_external_tools_ai_functions_generators_v2_de.png){ class="shadow lightbox" title="Segment KI-Funktionen im KI-Modul, Mitte · 2026.10.20" }
 
 Für ein Reasoning-Modell oder ein selbst gehostetes Modell belassen Sie die Standardwerte oder erhöhen sie. Reicht der Standard nicht, erhöhen Sie zuerst den Timeout und danach die Ausgabe-Tokens.
 
@@ -179,7 +181,7 @@ Für ein Reasoning-Modell oder ein selbst gehostetes Modell belassen Sie die Sta
 
 ### KI-Verarbeitungs-Pools {: #ai_pools}
 
-Im Tab "KI-Verarbeitungs-Pools" legen Sie fest, wie viele KI-Aufrufe pro Serverknoten gleichzeitig ausgeführt werden. Die passende Grösse hängt von der Infrastruktur hinter dem KI-Anbieter ab: Cloud-Dienste vertragen viele parallele Aufrufe, ein selbst gehostetes Modell auf einer einzelnen GPU nur wenige.
+Im Segment "KI-Verarbeitungs-Pools" legen Sie fest, wie viele KI-Aufrufe pro Serverknoten gleichzeitig ausgeführt werden. Die passende Grösse hängt von der Infrastruktur hinter dem KI-Anbieter ab: Cloud-Dienste vertragen viele parallele Aufrufe, ein selbst gehostetes Modell auf einer einzelnen GPU nur wenige.
 
 * **Pool "Interaktiv" (Threads)**: für KI-Aufgaben, auf die Benutzer:innen aktiv warten, zum Beispiel die KI-Korrektur von Freitextantworten.
 * **Pool "Batch" (Threads)**: für langlaufende Aufträge wie die Fragengenerierung aus Seiteninhalten; ein Auftrag kann mehrere Minuten dauern.
@@ -188,7 +190,7 @@ Standardmässig stehen 8 Threads für "Interaktiv" und 2 Threads für "Batch" zu
 
 Unter den beiden Feldern zeigt die Auslastung je Pool, wie viele Aufrufe gerade laufen und wie viele warten. Der Button "Aktualisieren" liest diese Werte neu ein.
 
-![Markiert die Felder Pool Interaktiv und Pool Batch mit der Auslastung darunter, so legen Sie die parallelen KI-Aufrufe fest und sehen, wie viele gerade laufen und warten](assets/admin_external_tools_ai_pools_v2_de.png){ class="shadow lightbox" title="Tab KI-Verarbeitungs-Pools im KI-Modul · 2026.12.07" }
+![Markiert die Felder Pool Interaktiv und Pool Batch mit der Auslastung darunter, so legen Sie die parallelen KI-Aufrufe fest und sehen, wie viele gerade laufen und warten](assets/admin_external_tools_ai_pools_v2_de.png){ class="shadow lightbox" title="Segment KI-Verarbeitungs-Pools im KI-Modul · 2026.12.07" }
 
 [Zum Seitenanfang ^](#ai)
 
@@ -197,17 +199,17 @@ Unter den beiden Feldern zeigt die Auslastung je Pool, wie viele Aufrufe gerade 
 
 ### Nutzungsprotokoll [:octicons-tag-16:{ title="ab Release 21.0 (OO-9393)" }](https://track.frentix.com/issue/OO-9393){:target="_blank"} {: #ai_usage_log}
 
-Das "Nutzungsprotokoll" zeichnet jeden KI-Aufruf der Instanz auf und macht so nachvollziehbar, welche KI-Funktionen wie oft genutzt werden und wie viele Tokens dabei anfallen. Im Standard zeigt die Tabelle die Spalten "Datum", "KI-Funktion", "Dauer (ms)", "Status", "Anbieter", "Anfrage-Modell" und "Tokens Total". Weitere Spalten wie "Eingabe-Tokens", "Ausgabe-Tokens" und "Antwort-Modell" blenden Sie über das Zahnrad-Symbol der Tabelle ein.
+Das "Nutzungsprotokoll" zeichnet jeden KI-Aufruf der Instanz auf und macht so nachvollziehbar, welche KI-Funktionen wie oft genutzt werden und wie viele Tokens dabei anfallen. Im Standard zeigt die Tabelle die Spalten "Datum", "KI-Funktion", "Dauer (ms)", "Status", "Anbieter", "Anfrage-Modell" und "Tokens Total". Weitere Spalten wie "Eingabe-Tokens", "Ausgabe-Tokens" und "Antwort-Modell" blenden Sie über das Zahnrad-Symbol der Tabelle ein. Einen generischen KI-Anbieter führt die Spalte "Anbieter" nicht mit seinem Anbieternamen, sondern als "Generic_" mit einer Nummer.
 
 Zur Auswertung stehen zur Verfügung:
 
 * **Zeitbereich**: "Dieser Monat" (Vorauswahl), "Letzter Monat", "Dieses Jahr", "Letztes Jahr" sowie "Individuell" für eine eigene Zeitspanne.
-* **Suchfilter** für die Spalten "KI-Funktion" und "Status".
+* **Filter** "KI-Funktion" und "Status". Sie klappen sie mit dem Pfeil über der Tabelle auf.
 * **Download** der gefilterten Tabelle als Excel-Datei.
 
 Das Widget "Tokens Total" über der Tabelle zeigt die Summe aller Tokens im gewählten Zeitbereich.
 
-![Markiert das Widget Tokens Total und die Tabelle der KI-Aufrufe mit Datum, KI-Funktion, Dauer, Status, Anbieter, Anfrage-Modell und Tokens Total, so sehen Sie den Verbrauch im gewählten Zeitbereich](assets/admin_external_tools_ai_usagelog_v2_de.png){ class="shadow lightbox" title="Tab Nutzungsprotokoll im KI-Modul · 2026.12.07" }
+![Markiert das Widget Tokens Total und die Tabelle der KI-Aufrufe mit Datum, KI-Funktion, Dauer, Status, Anbieter, Anfrage-Modell und Tokens Total, so sehen Sie den Verbrauch im gewählten Zeitbereich](assets/admin_external_tools_ai_usagelog_v2_de.png){ class="shadow lightbox" title="Segment Nutzungsprotokoll im KI-Modul · 2026.12.07" }
 
 [Zum Seitenanfang ^](#ai)
 
@@ -235,7 +237,7 @@ Ohne Vorbelegung ist die "Vorgabe für Personen" bei beiden Funktionen eingescha
 
 !!! info "Wichtig"
 
-    Einen vorbelegten generischen KI-Anbieter zeigt OpenOlat im Tab "KI-Anbieter" an, dort lässt er sich aber nicht löschen. Weitere generische Anbieter legen Sie im Tab "KI-Anbieter" an.
+    Einen vorbelegten generischen KI-Anbieter zeigt OpenOlat im Segment "KI-Anbieter" an, dort lässt er sich aber nicht löschen. Weitere generische Anbieter legen Sie im selben Segment an.
 
 [Zum Seitenanfang ^](#ai)
 

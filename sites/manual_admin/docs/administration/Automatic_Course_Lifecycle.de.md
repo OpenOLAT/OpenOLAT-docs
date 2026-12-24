@@ -13,10 +13,10 @@ Systemadministrator:innen konfigurieren den Kurs-Lebenszyklus in der System-Admi
 Ein Kurs verlässt den Betrieb in drei Schritten, damit sich ein Fehlgriff bis zum letzten Schritt rückgängig machen lässt. Jeden Schritt schalten Sie einzeln ein, und jeder hat seine eigene Frist.
 
 * **1 Beendet**<br>
-  "Beendet" ist ein Status des Kurses: Die Durchführung ist abgeschlossen, der Kurs bleibt aber mit seinen Mitgliedern bestehen. Welchen Zugriff Teilnehmende auf einen beendeten Kurs haben, legt eine systemweite Einstellung im [Modul Lernressource, Tab Zugang](Modules_Learning_Resource.de.md#tab_accesss) fest: Nur-Lese-Zugriff oder Kein Zugriff. Pro Kurs lässt sie sich unter `Kurs > Administration > Einstellungen > Tab "Optionen"` überschreiben. Ein beendeter Kurs lässt sich wieder in einen früheren Status setzen, etwa "Veröffentlicht".
+  "Beendet" ist ein Status des Kurses: Die Durchführung ist abgeschlossen, der Kurs bleibt aber mit seinen Mitgliedern bestehen. Welchen Zugriff Teilnehmende auf einen beendeten Kurs haben, legt eine systemweite Einstellung im [Modul Lernressource, Segment "Zugang"](Modules_Learning_Resource.de.md#tab_accesss) fest: Nur-Lese-Zugriff oder Kein Zugriff. Pro Kurs lässt sie sich unter `Kurs > Administration > Einstellungen > Tab "Optionen"` überschreiben. Ein beendeter Kurs lässt sich wieder in einen früheren Status setzen, etwa "Veröffentlicht".
 
 * **2 Gelöscht**<br>
-  Der Kurs hat den Status "Gelöscht" (früher "Papierkorb") und bleibt mit seinem Inhalt erhalten. OpenOlat trägt Betreuer:innen, Teilnehmer:innen und Personen auf der Warteliste aus, die Besitzer:innen bleiben eingetragen. Der Kurs steht unter `Autorenbereich > Tab "Gelöscht"` und lässt sich von dort wiederherstellen.
+  Der Kurs hat den Status "Gelöscht" (früher "Papierkorb") und bleibt mit seinem Inhalt erhalten. OpenOlat trägt Betreuer:innen, Teilnehmer:innen und Personen auf der Warteliste aus, die Besitzer:innen bleiben eingetragen. Der Kurs steht unter `Autorenbereich > Tab "Gelöscht"` und lässt sich von dort wiederherstellen. Die ausgetragenen Personen kommen dabei nicht zurück.
 
 * **3 Endgültig gelöscht**<br>
   Der letzte Schritt löscht den Kurs inklusive seiner Daten. Danach lässt er sich nicht wiederherstellen.

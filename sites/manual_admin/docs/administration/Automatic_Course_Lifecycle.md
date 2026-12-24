@@ -13,10 +13,10 @@ System administrators configure it in the system administration under:<br>
 A course leaves operation in three steps, so that a mistake can be undone up to the last step. You switch on each step individually, and each step has its own period.
 
 * **1 Finished**<br>
-  "Finished" is a status of the course: the execution is completed, but the course remains in place with its members. Which access participants have to a finished course is defined by a system-wide setting in the [Module Learning resource, Access tab](Modules_Learning_Resource.md#tab_accesss): Read-only or No access. It can be overridden per course under `Course > Administration > Settings > Tab "Options"`. A finished course can be set back to an earlier status, for example "Published".
+  "Finished" is a status of the course: the execution is completed, but the course remains in place with its members. Which access participants have to a finished course is defined by a system-wide setting in the [Module Learning resource, segment "Access"](Modules_Learning_Resource.md#tab_accesss): Read-only or No access. It can be overridden per course under `Course > Administration > Settings > Tab "Options"`. A finished course can be set back to an earlier status, for example "Published".
 
 * **2 Deleted**<br>
-  The course has the status "Deleted" (formerly "Trash") and keeps its content. OpenOlat removes the coaches, participants and persons on the waiting list, the owners remain registered. The course appears under `Authoring > Tab "Deleted"` and can be restored from there.
+  The course has the status "Deleted" (formerly "Trash") and keeps its content. OpenOlat removes the coaches, participants and persons on the waiting list, the owners remain registered. The course appears under `Authoring > Tab "Deleted"` and can be restored from there. The removed persons do not come back with it.
 
 * **3 Permanently deleted**<br>
   The last step deletes the course including its data. Afterwards it cannot be restored.

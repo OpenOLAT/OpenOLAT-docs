@@ -3,17 +3,19 @@
 Das virtuelle Klassenzimmer BigBlueButton wird in der System-Administration aktiviert:<br>
 `Administration > Externe Werkzeuge > BigBlueButton`
 
+Über der Ansicht stehen fünf Schaltflächen nebeneinander, die Segmente "Konfiguration", "Server", "Raumvorlagen", "Online-Termine" und "Kalender". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter.
+
 Dieser Artikel beschreibt die Konfiguration von mehreren BigBlueButton-Servern, die Verteilung der Online-Termine auf diese Server und das Einrichten von systemweiten Raumvorlagen.
 
 Die Anleitung zur Konfiguration von einzelnen Online-Terminen für Kursbesitzer:innen wird im Kapitel [Kursbaustein "BigBlueButton"](../../manual_user/learningresources/bigbluebutton/index.de.md) beschrieben.
 
 ---
 
-## Tab "Konfiguration" {: #tab_config}
+## Konfiguration {: #tab_config}
 
 !!! info "frentix-Kund:innen"
 
-    Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Einstellungen im Tab "Konfiguration".
+    Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Einstellungen im Segment "Konfiguration".
 
   *  **Modul "BigBlueButton":** Aktivierung der Funktionalität
   *  **Aktivieren für:** Freischaltung der Funktionalität einzeln für Kursbaustein "BigBlueButton", Kurs Termine [:octicons-tag-16:{ title="ab Release 20.0.1 (OO-8237)" }](https://track.frentix.com/issue/OO-8237), Kursbaustein "Terminplanung", Gruppen und Betreuer:innen-Chat
@@ -21,22 +23,22 @@ Die Anleitung zur Konfiguration von einzelnen Online-Terminen für Kursbesitzer:
   *  **Profilbild übernehmen:** Das Profilbild aus dem OpenOlat-Benutzerprofil wird im Online-Termin als Avatar angezeigt. Gäste und Benutzer:innen ohne Profilbild erhalten keinen Avatar [:octicons-tag-16:{ title="ab Release 16.0 (OO-5435)" }](https://track.frentix.com/issue/OO-5435)
   *  **Server:** In der Konfiguration werden die zur Verfügung stehenden BigBlueButton-Server pro OpenOlat-Instanz eingetragen.
   *  **Button "Server hinzufügen":** [Details siehe unten >](#add_server)
-  *  **Aufzeichnungen Handler:** Native oder Opencast
+  *  **Aufzeichnungen Handler:** "Native" nutzt die Aufzeichnungen auf dem BigBlueButton-Server, "Opencast" jene auf Ihrem Opencast-Server. Für "Opencast" muss die Anbindung an Opencast eingerichtet sein.
   *  **Aufzeichnungen nie löschen:** Die Aufzeichnungen bleiben auf dem externen Server erhalten, auch wenn der Online-Termin oder der Kurs in OpenOlat gelöscht wird. Die Option erscheint nur, wenn als Aufzeichnungen Handler "Opencast" gewählt ist [:octicons-tag-16:{ title="ab Release 15.3.8 (OO-5170)" }](https://track.frentix.com/issue/OO-5170)
   *  **Standardwert für die Veröffentlichung von Aufnahmen:** Voreinstellung, für wen neue Aufzeichnungen sichtbar sind. Zur Auswahl stehen "Besitzer:innen / Betreuer:innen", "Teilnehmer:innen des Kurses / der Gruppe", "Alle Teilnehmer:innen des Meetings (ausser Gäste)" und "Gäste". Beim Erstellen eines Online-Termins lässt sich die Voreinstellung übersteuern [:octicons-tag-16:{ title="ab Release 20.1.12 (OO-9037)" }](https://track.frentix.com/issue/OO-9037)
   *  **Online-Termine automatisch löschen:** x Tage nach Termin-Ende
   *  **Limit aller Präsentationsdateien pro Meeting (MB):** Pflichtfeld mit Angabe erlaubter Megabyte
 
-![Freischaltung je Einsatzort, Serverliste, Aufzeichnungen Handler und Löschfrist der Online-Termine](assets/bbb_admin_config_v1_de.png){ class="shadow lightbox" title="Tab Konfiguration im Modul BigBlueButton" }
+![Freischaltung je Einsatzort, Serverliste, Aufzeichnungen Handler und Löschfrist der Online-Termine](assets/bbb_admin_config_v1_de.png){ class="shadow lightbox" title="Segment Konfiguration im Modul BigBlueButton" }
 
 
 ### BigBlueButton-Server hinzufügen {: #add_server}
 
-Mit Klick auf den Button "Server hinzufügen" im Tab "Konfiguration" öffnen Sie ein Popup für die Angaben.
+Mit Klick auf den Button "Server hinzufügen" im Segment "Konfiguration" öffnen Sie ein Popup für die Angaben.
 
   *  **BigBlueButton API URL:** URL BBB-Server
   *  **Shared secret:** API Key BBB-Server
-  *  **Capacity factor:** Gewichtung des Servers bei der Verteilung der Online-Termine
+  *  **Capacity factor:** Gewichtung des Servers bei der Verteilung der Online-Termine: je höher der Wert, desto mehr Online-Termine erhält er, [Details siehe unten >](#capacity_factor)
   *  **Server aktivieren:** Der Server steht für neue Online-Termine zur Verfügung
   *  **Nur manuelle Auswahl:** Der Server nimmt nur Online-Termine auf, für die er von Hand ausgewählt wurde
   *  **Button "Serververbindung testen":** Prüft den Zugriff auf den hier angegebenen Server.
@@ -46,11 +48,11 @@ Mit Klick auf den Button "Server hinzufügen" im Tab "Konfiguration" öffnen Sie
 
 ---
 
-## Tab "Server" {: #tab_server}
+## Server {: #tab_server}
 
-Der Tab zeigt, wie stark die BigBlueButton-Server dieser OpenOlat-Instanz gerade ausgelastet sind und ob sie erreichbar sind. Je Server stehen Kapazität, laufende Meetings, Anzahl Personen nach Rolle und Medium sowie die Last. Die Spalte "Status" zeigt mit einem Haken "Verfügbar" oder mit einem Warnsymbol "Scheint offline zu sein".
+Das Segment "Server" zeigt, wie stark die BigBlueButton-Server dieser OpenOlat-Instanz gerade ausgelastet sind und ob sie erreichbar sind. Je Server stehen Kapazität, laufende Meetings, Anzahl Personen nach Rolle und Medium sowie die Last. Die Spalte "Status" zeigt mit einem Haken "Verfügbar" oder mit einem Warnsymbol "Scheint offline zu sein".
 
-![Spalte Status gerahmt: acht Server mit Warnsymbol, nur einer mit Haken trägt Meetings und Teilnehmende, der Filter wählt zwischen allen OpenOlats und diesem OpenOlat](assets/bigbluebutton_module_servers_v1_de.png){ class="shadow lightbox" title="Tab Server im Modul BigBlueButton · 2026.11.02" }
+![Spalte Status gerahmt: acht Server mit Warnsymbol, nur einer mit Haken trägt Meetings und Teilnehmende, der Filter wählt zwischen allen OpenOlats und diesem OpenOlat](assets/bigbluebutton_module_servers_v1_de.png){ class="shadow lightbox" title="Segment Server im Modul BigBlueButton · 2026.11.02" }
 
 
 ### Verteilung auf die Server [:octicons-tag-16:{ title="ab Release 14.2.7 (OO-4626)" }](https://track.frentix.com/issue/OO-4626) {: #load_balancing}
@@ -61,7 +63,7 @@ OpenOlat verteilt die Last gleichzeitiger Online-Termine selbst auf die verfügb
 
 ### Capacity factor {: #capacity_factor}
 
-Das Feld "Capacity factor" nimmt je Server einen Wert zwischen 1 und 100 auf. Die berechnete Anzahl Benutzer:innen auf dem Server wird mit diesem Wert multipliziert. Bei der Zählung wiegen Video-Benutzer:innen am stärksten, dann Audio-Benutzer:innen, dann Viewer. Somit gleicht sich ein Server mit stärkerer Performance (RAM/CPU/Disk) einem schwächeren an.
+Das Feld "Capacity factor" nimmt je Server einen Wert zwischen 1 und 100 auf. OpenOlat teilt die berechnete Last des Servers durch diesen Wert. Bei gleicher Belegung gilt ein Server mit dem Wert 2 also als halb so ausgelastet wie einer mit dem Wert 1 und erhält mehr Online-Termine. Geben Sie deshalb dem Server mit der stärkeren Performance (RAM/CPU/Disk) den höheren Wert. Bei der Berechnung der Last wiegen Video-Benutzer:innen am stärksten, dann Audio-Benutzer:innen, dann Viewer.
 
 ### Server "Scheint offline zu sein" {: #server_offline}
 
@@ -73,7 +75,7 @@ Zeigt ein Server in der Spalte "Status" das Warnsymbol "Scheint offline zu sein"
 
 So klären Sie einen Server mit Warnsymbol:
 
-1. Prüfen Sie, ob der Server läuft und unter der eingetragenen URL erreichbar ist. Im Tab "Konfiguration" öffnen Sie dazu den Server und klicken auf "Serververbindung testen".
+1. Prüfen Sie, ob der Server läuft und unter der eingetragenen URL erreichbar ist. Im Segment "Konfiguration" öffnen Sie dazu den Server und klicken auf "Serververbindung testen".
 2. Ist der Server dauerhaft ausser Betrieb, entfernen Sie im selben Dialog das Häkchen "Server aktivieren". Die Spalte "Status" zeigt dann "Abgeschaltet", und OpenOlat verteilt keine neuen Online-Termine mehr auf diesen Server.
 
 Online-Termine, die einem abgeschalteten Server zugeordnet sind, zeigen in der Detailansicht die Meldung "Server ist momentan nicht verfügbar."
@@ -85,11 +87,11 @@ Online-Termine, die einem abgeschalteten Server zugeordnet sind, zeigen in der D
 
 ---
 
-## Tab "Raumvorlagen" {: #tab_room-templates}
+## Raumvorlagen {: #tab_room-templates}
 
 !!! info "frentix-Kund:innen"
 
-    Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Einstellungen im Tab "Raumvorlagen".
+    Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Einstellungen im Segment "Raumvorlagen".
 
 Die Raumvorlagen stehen bei der Erstellung eines neuen Online-Termins zur Auswahl. Die Vorlagen steuern:
 
@@ -99,7 +101,7 @@ Die Raumvorlagen stehen bei der Erstellung eines neuen Online-Termins zur Auswah
 
 Mit dem Button "Raumvorlage erstellen" legen Sie eine neue Raumvorlage an. Die mitgelieferten Systemvorlagen (Spalte "System") lassen sich bearbeiten, aber nicht löschen.
 
-![Je Raumvorlage Räume, Teilnehmer:innen und Dauer, Löschen nur bei eigenen Vorlagen, nicht bei Systemvorlagen](assets/bigbluebutton_module_room_templates_v1_de.png){ class="shadow lightbox" title="Tab Raumvorlagen im Modul BigBlueButton · 2026.11.02" }
+![Je Raumvorlage Räume, Teilnehmer:innen und Dauer, Löschen nur bei eigenen Vorlagen, nicht bei Systemvorlagen](assets/bigbluebutton_module_room_templates_v1_de.png){ class="shadow lightbox" title="Segment Raumvorlagen im Modul BigBlueButton · 2026.11.02" }
 
 
 ### Konfiguration Raumvorlage {: #room_config}
@@ -136,20 +138,20 @@ Im Abschnitt "Für gesperrte Teilnehmer:innen..." legen Sie fest, welche Funktio
 
 ---
 
-## Tab "Online-Termine" {: #tab_online-meetings}
+## Online-Termine {: #tab_online-meetings}
 
-Übersicht der konfigurierten Online-Termine mit der Möglichkeit, direkt in den Kurs oder die Gruppe (Kontext) zu wechseln oder den Online-Termin zu löschen. Über die Suche und die Filter finden Sie gezielt einzelne BigBlueButton-Räume, markieren sie und löschen sie bei Bedarf gesammelt. Löscht OpenOlat Online-Termine automatisch, nennt die Spalte "Automatisch löschen" das Datum der Löschung.
+Übersicht der konfigurierten Online-Termine mit der Möglichkeit, direkt in den Kurs oder die Gruppe (Kontext) zu wechseln oder den Online-Termin zu löschen. Über die Suche und die Filter finden Sie gezielt einzelne BigBlueButton-Räume, markieren sie und löschen sie bei Bedarf gesammelt. Löscht OpenOlat Online-Termine automatisch, nennt die Spalte "Automatisch löschen" das Datum der Löschung. Gehört ein Online-Termin zu einem Termin des Kurses, löscht OpenOlat ihn nicht automatisch, auch wenn die Spalte ein Datum zeigt.
 
-![Online-Termine der Instanz mit Suchfeld und Filter, je Termin Beginn, Ende, Löschdatum, Raumvorlage, Server, Kontext und Link Löschen](assets/bigbluebutton_module_online_meetings_v1_de.png){ class="shadow lightbox" title="Tab Online-Termine im Modul BigBlueButton · 2026.11.02" }
+![Online-Termine der Instanz mit Suchfeld und Filter, je Termin Beginn, Ende, Löschdatum, Raumvorlage, Server, Kontext und Link Löschen](assets/bigbluebutton_module_online_meetings_v1_de.png){ class="shadow lightbox" title="Segment Online-Termine im Modul BigBlueButton · 2026.11.02" }
 
 
 ---
 
-## Tab "Kalender" {: #tab_calendar}
+## Kalender {: #tab_calendar}
 
 Kalenderübersicht über alle erfassten Online-Termine, um Zeiten mit hoher Belegung zu prüfen und Überschneidungen grafisch anzuzeigen.
 
-![Alle Online-Termine der Instanz in der Wochenansicht, umschaltbar auf Monat, Tag und Jahr](assets/bigbluebutton_module_calendar_v1_de.png){ class="shadow lightbox" title="Tab Kalender im Modul BigBlueButton · 2026.11.02" }
+![Alle Online-Termine der Instanz in der Wochenansicht, umschaltbar auf Monat, Tag und Jahr](assets/bigbluebutton_module_calendar_v1_de.png){ class="shadow lightbox" title="Segment Kalender im Modul BigBlueButton · 2026.11.02" }
 
 
 ---

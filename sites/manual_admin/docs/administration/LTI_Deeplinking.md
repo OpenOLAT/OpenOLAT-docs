@@ -36,12 +36,12 @@ After the content selection, the tool sends the selected contents back to OpenOl
 
 ### Global configuration {: #global_configuration}
 
-System administrators set up a tool for all courses in the tab "External tools": [LTI - External tools](LTI_External_tools/index.md). With the toggle "Activate Deep-Linking" they enable the content selection for this tool. When authors choose the tool in the course element "LTI page", the button "Select content" appears there.
+System administrators set up a tool for all courses in the segment "External tools": [LTI - External tools](LTI_External_tools/index.md). With the toggle "Activate Deep-Linking" they enable the content selection for this tool. When authors choose the tool in the course element "LTI page", the button "Select content" appears there.
 
 You find the toggle button "Activate Deep-Linking" in the system administration under:<br>
-`Administration > External tools > LTI > Tab "External tools" > Button "Edit"`
+`Administration > External tools > LTI > Segment "External tools" > Button "Edit"`
 
-![Toggle Activate Deep-Linking set to ON](assets/LTI_admin_deeplinking_activate_v2_en.png){ class="shadow lightbox" title="Dialog of a tool in the tab External tools · 2026.11.06" }
+![Toggle Activate Deep-Linking set to ON](assets/LTI_admin_deeplinking_activate_v2_en.png){ class="shadow lightbox" title="Dialog of a tool in the segment External tools · 2026.11.06" }
 
 ### Configuration in courses {: #course_configuration}
 

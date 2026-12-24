@@ -36,12 +36,12 @@ Nach der Inhaltsauswahl schickt das Tool die gewählten Inhalte an OpenOlat zur�
 
 ### Globale Konfiguration {: #global_configuration}
 
-Systemadministrator:innen richten ein Tool für alle Kurse im Tab "Externe Tools" ein: [LTI - Externe Tools](LTI_External_tools/index.de.md). Mit dem Schalter "Deep-Linking aktivieren" geben sie für dieses Tool die Inhaltsauswahl frei. Wählen Autor:innen das Tool im Kursbaustein "LTI-Seite", erscheint dort der Button "Inhalt auswählen".
+Systemadministrator:innen richten ein Tool für alle Kurse im Segment "Externe Tools" ein: [LTI - Externe Tools](LTI_External_tools/index.de.md). Mit dem Schalter "Deep-Linking aktivieren" geben sie für dieses Tool die Inhaltsauswahl frei. Wählen Autor:innen das Tool im Kursbaustein "LTI-Seite", erscheint dort der Button "Inhalt auswählen".
 
 Den Schalter "Deep-Linking aktivieren" finden Sie in der System-Administration unter:<br>
-`Administration > Externe Werkzeuge > LTI > Tab "Externe Tools" > Button "Bearbeiten"`
+`Administration > Externe Werkzeuge > LTI > Segment "Externe Tools" > Button "Bearbeiten"`
 
-![Schalter Deep-Linking aktivieren auf EIN](assets/LTI_admin_deeplinking_activate_v2_de.png){ class="shadow lightbox" title="Dialog eines Tools im Tab Externe Tools · 2026.11.06" }
+![Schalter Deep-Linking aktivieren auf EIN](assets/LTI_admin_deeplinking_activate_v2_de.png){ class="shadow lightbox" title="Dialog eines Tools im Segment Externe Tools · 2026.11.06" }
 
 ### Konfiguration im Kurs {: #course_configuration}
 

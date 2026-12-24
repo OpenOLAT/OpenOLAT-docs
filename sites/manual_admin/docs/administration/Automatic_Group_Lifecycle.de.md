@@ -8,9 +8,9 @@ Gruppen, die niemand mehr besucht, räumt der Gruppen-Lebenszyklus auf: Nach Fri
 
 ## Gruppenstatus überprüfen [:octicons-tag-16:{ title="ab Release 16.1 (OO-5190)" }](https://track.frentix.com/issue/OO-5190)
 
-Berechtigte Personen (Gruppenverwalter:innen, Administrator:innen) erhalten bei Klick auf "Gruppen" in der Hauptnavigation ein zusätzliches Tab "Gruppenverwaltung".
+Welche Gruppen bald inaktiviert oder gelöscht werden, sehen Gruppenverwalter:innen und Administrator:innen unter "Gruppen" in der Hauptnavigation. Über ihrer Ansicht stehen zwei Schaltflächen nebeneinander, die Segmente "Gruppen" und "Gruppenverwaltung". Das aktive Segment ist hervorgehoben, ein Klick auf das andere wechselt die Ansicht darunter. Den Status der Gruppen zeigt das Segment "Gruppenverwaltung".
 
-![Drei Statuspfeile mit Methode und Frist, darunter die Filter Aktiv, Länger ohne Aktivität, Zu inaktivieren und Innerhalb Reaktionsfrist, Tab Gruppenverwaltung](assets/automatic_group_lifecycle_groupmanagement_v1_de.png){ class="shadow lightbox" title="Tab Gruppenverwaltung im Bereich Gruppen" }
+![Drei Statuspfeile mit Methode und Frist, darunter die Filter Aktiv, Länger ohne Aktivität, Zu inaktivieren und Innerhalb Reaktionsfrist](assets/automatic_group_lifecycle_groupmanagement_v1_de.png){ class="shadow lightbox" title="Segment Gruppenverwaltung im Bereich Gruppen" }
 
 Ein Klick auf einen der drei Pfeile listet die Gruppen des jeweiligen Status auf:
 
@@ -18,7 +18,15 @@ Ein Klick auf einen der drei Pfeile listet die Gruppen des jeweiligen Status auf
 * "II. Inaktive Gruppen"
 * "III. Gelöschte Gruppen"
 
-Unterhalb der Pfeile grenzen Filter die Liste weiter ein. Bei aktiven Gruppen zeigt "Länger ohne Aktivität" die Gruppen, die in den nächsten 30 Tagen zur Inaktivierung anstehen oder schon fällig sind. Ist eine Reaktionsfrist eingestellt, zählen die 30 Tage bis zu deren Beginn. "Zu inaktivieren" erscheint nur bei manueller Inaktivierung und listet die Gruppen, die jemand inaktivieren oder deren Inaktivierung jemand starten soll. "Inaktivierung starten" verschickt die Benachrichtigung über die bevorstehende Inaktivierung. Danach läuft die Reaktionsfrist: die eingestellte Anzahl Tage zwischen dieser Benachrichtigung und der Inaktivierung. "Innerhalb Reaktionsfrist" erscheint nur, wenn eine Reaktionsfrist eingestellt ist, und listet die Gruppen, deren Verantwortliche schon benachrichtigt sind. Bei inaktiven und gelöschten Gruppen zeigen "Länger inaktiv" und "Länger gelöscht" auf dieselbe Weise die Gruppen, deren nächster Schritt in den nächsten 30 Tagen ansteht oder schon fällig ist.
+Unterhalb der Pfeile grenzen Filter die Liste weiter ein. Bei aktiven Gruppen sind es:
+
+* "Länger ohne Aktivität": Gruppen, die in den nächsten 30 Tagen zur Inaktivierung anstehen oder schon fällig sind. Ist eine Reaktionsfrist eingestellt, zählen die 30 Tage bis zu deren Beginn.
+* "Zu inaktivieren": Gruppen, die jemand von Hand inaktivieren soll. Der Filter erscheint nur bei manueller Inaktivierung.
+* "Innerhalb Reaktionsfrist": Gruppen, deren Verantwortliche schon benachrichtigt sind. Der Filter erscheint nur, wenn eine Reaktionsfrist eingestellt ist.
+
+Die Reaktionsfrist ist die eingestellte Anzahl Tage zwischen der Benachrichtigung und der Inaktivierung. Ist sie bei manueller Inaktivierung eingestellt, steht im Filter "Zu inaktivieren" in der Zeile jeder Gruppe "Inaktivierung starten". Ein Klick darauf verschickt die Benachrichtigung, danach läuft die Frist.
+
+Bei inaktiven und gelöschten Gruppen zeigen "Länger inaktiv" und "Länger gelöscht" auf dieselbe Weise die Gruppen, deren nächster Schritt in den nächsten 30 Tagen ansteht oder schon fällig ist.
 
 Die Zusatzinformationen in den drei Pfeilen beschreiben die Konfiguration, die Systemadministrator:innen für diesen Schritt eingerichtet haben.
 
@@ -30,11 +38,11 @@ Systemadministrator:innen können den Verlauf des Gruppen-Lebenszyklus in der Sy
 
 ![Menüpunkt Gruppen unter Lebenszyklen markiert, rechts die drei Statuspfeile, die die Konfiguration zusammenfassen](assets/automatic_group_lifecycle_admin_v1_de.png){ class="shadow lightbox" title="Menü Lebenszyklen der System-Administration" }
 
-Die drei Pfeile oben auf der Konfigurationsseite fassen die Einstellungen zusammen. Dieselben Pfeile sehen Gruppenverwalter:innen und Administrator:innen im Tab "Gruppenverwaltung" unter "Gruppen" in der Hauptnavigation.
+Die drei Pfeile oben auf der Konfigurationsseite fassen die Einstellungen zusammen. Dieselben Pfeile sehen Gruppenverwalter:innen und Administrator:innen im Segment "Gruppenverwaltung" unter "Gruppen" in der Hauptnavigation.
 
 **Beispiel: Ansicht für Gruppenverwalter:innen**
 
-![Drei Statuspfeile mit markierten Beispielwerten: Inaktivierung nach 660 Tagen ohne Besuch, Löschung nach 6 Tagen, unwiderrufliche Löschung nach 2 Tagen](assets/automatic_group_lifecycle_example1_v1_de.png){ class="shadow lightbox" title="Tab Gruppenverwaltung mit Beispielwerten" }
+![Drei Statuspfeile mit markierten Beispielwerten: Inaktivierung nach 660 Tagen ohne Besuch, Löschung nach 6 Tagen, unwiderrufliche Löschung nach 2 Tagen](assets/automatic_group_lifecycle_example1_v1_de.png){ class="shadow lightbox" title="Segment Gruppenverwaltung mit Beispielwerten" }
 
   *  **aktiv:** Die Gruppe wird benutzt und es hat sie jemand innerhalb der eingestellten Frist noch besucht. Im Beispiel sind es 660 Tage ohne Besuch, der Standardwert ist 400 Tage.
 
@@ -55,7 +63,7 @@ Hier können Sie Gruppen definieren, welche bei den automatischen Methoden berü
 
 ### Inaktivierung {: #inactivation}
 
-Bei der Inaktivierung wird der Status der Gruppe von "Aktiv" auf "Inaktiv" gestellt und die Mitglieder können nur noch schreibgeschützt auf die Gruppe zugreifen. Inaktive Gruppen können vollständig reaktiviert werden. Ausser den Gruppenverwalter:innen im Tab "Gruppenverwaltung" reaktivieren auch die Betreuer:innen ihre Gruppe selbst: `Gruppen > "Ihre Gruppe" > Administration > Tab "Gruppen-Lebenszyklus" > "Reaktivieren"`.
+Bei der Inaktivierung wird der Status der Gruppe von "Aktiv" auf "Inaktiv" gestellt und die Mitglieder können nur noch schreibgeschützt auf die Gruppe zugreifen. Inaktive Gruppen können vollständig reaktiviert werden. Ausser den Gruppenverwalter:innen im Segment "Gruppenverwaltung" reaktivieren auch die Betreuer:innen ihre Gruppe selbst: `Gruppen > "Ihre Gruppe" > Administration > Tab "Gruppen-Lebenszyklus" > "Reaktivieren"`.
 
 **Optionen:**
 

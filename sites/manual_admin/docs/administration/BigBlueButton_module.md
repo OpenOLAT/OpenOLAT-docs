@@ -3,17 +3,19 @@
 The virtual classroom BigBlueButton is activated in the system administration:<br>
 `Administration > External tools > BigBlueButton`
 
+Above the view there are five buttons side by side, the segments "Configuration", "Servers", "Room templates", "Online meetings" and "Calendar". The active segment is highlighted, a click on another one switches the view below.
+
 This article describes the configuration of multiple BigBlueButton servers, the distribution of the online meetings across these servers and setting up system-wide room templates.
 
 Instructions on how to configure individual online meetings for course owners are described in the chapter [Course Element "BigBlueButton"](../../manual_user/learningresources/bigbluebutton/index.md).
 
 ---
 
-## Tab "Configuration" {: #tab_config}
+## Configuration {: #tab_config}
 
 !!! info "frentix customers"
 
-    For frentix customers, their customer advisor at frentix takes care of the settings in the tab "Configuration".
+    For frentix customers, their customer advisor at frentix takes care of the settings in the segment "Configuration".
 
   *  **Module "BigBlueButton":** Activation of the functionality
   *  **Activate for:** Activation of the functionality individually for course element "BigBlueButton", course events [:octicons-tag-16:{ title="from Release 20.0.1 (OO-8237)" }](https://track.frentix.com/issue/OO-8237), course element "Appointment scheduling", groups and supervisor chat
@@ -21,22 +23,22 @@ Instructions on how to configure individual online meetings for course owners ar
   *  **Import profile picture:** The profile picture from the OpenOlat user profile is shown as an avatar in the online meeting. Guests and users without a profile picture get no avatar [:octicons-tag-16:{ title="from Release 16.0 (OO-5435)" }](https://track.frentix.com/issue/OO-5435)
   *  **Servers:** In the configuration the available BigBlueButton servers per OpenOlat instance are entered.
   *  **Button "Add server":** [see below for details >](#add_server)
-  *  **Recording handler:** Native or Opencast
+  *  **Recording handler:** "Native" uses the recordings on the BigBlueButton server, "Opencast" those on your Opencast server. For "Opencast", the connection to Opencast must be set up.
   *  **Never delete recordings:** The recordings are kept on the external server, even if the online meeting or the course in OpenOlat is deleted. The option only appears if "Opencast" is selected as recording handler [:octicons-tag-16:{ title="from Release 15.3.8 (OO-5170)" }](https://track.frentix.com/issue/OO-5170)
   *  **Default settings for the publication of recordings:** Default setting for who can see new recordings. The available options are "Owners and coaches", "Course / group participants", "All meeting's attendees (without guests)" and "Guests". When creating an online meeting, the default setting can be overridden [:octicons-tag-16:{ title="from Release 20.1.12 (OO-9037)" }](https://track.frentix.com/issue/OO-9037)
   *  **Delete meetings automatically:** x days after meeting end
   *  **Limit of all presentation files per meeting (MB):** Mandatory field with specification of permitted megabytes
 
-![Activation per area, server list, recording handler and deletion period of the online meetings](assets/bbb_admin_config_v1_en.png){ class="shadow lightbox" title="Configuration tab in the BigBlueButton module" }
+![Activation per area, server list, recording handler and deletion period of the online meetings](assets/bbb_admin_config_v1_en.png){ class="shadow lightbox" title="Segment Configuration in the BigBlueButton module" }
 
 
 ### Add BigBlueButton server {: #add_server}
 
-Click on the "Add server" button in the "Configuration" tab to open a pop-up for the details.
+Click on the "Add server" button in the segment "Configuration" to open a pop-up for the details.
 
   *  **BigBlueButton API URL:** URL of the BBB server
   *  **Shared secret:** API key of the BBB server
-  *  **Capacity factor:** Weighting of the server when the online meetings are distributed
+  *  **Capacity factor:** Weighting of the server when the online meetings are distributed: the higher the value, the more online meetings it receives, [see details below >](#capacity_factor)
   *  **Activate server:** The server is available for new online meetings
   *  **Manual selection only:** The server only takes online meetings for which it was selected by hand
   *  **Button "Check server connection":** Checks the access to the server specified here.
@@ -46,11 +48,11 @@ Click on the "Add server" button in the "Configuration" tab to open a pop-up for
 
 ---
 
-## Tab "Servers" {: #tab_server}
+## Servers {: #tab_server}
 
-The tab shows how heavily the BigBlueButton servers of this OpenOlat instance are currently loaded and whether they can be reached. Per server it shows the capacity, running meetings, number of people by role and medium, and the load. The column "Status" shows "Available" with a check mark or "Seems to be offline" with a warning icon.
+The segment "Servers" shows how heavily the BigBlueButton servers of this OpenOlat instance are currently loaded and whether they can be reached. Per server it shows the capacity, running meetings, number of people by role and medium, and the load. The column "Status" shows "Available" with a check mark or "Seems to be offline" with a warning icon.
 
-![Status column framed: eight servers with a warning icon, only the one with a check mark carries meetings and participants, the filter switches between all OpenOlats and this OpenOlat](assets/bigbluebutton_module_servers_v1_en.png){ class="shadow lightbox" title="Servers tab in the BigBlueButton module · 2026.11.02" }
+![Status column framed: eight servers with a warning icon, only the one with a check mark carries meetings and participants, the filter switches between all OpenOlats and this OpenOlat](assets/bigbluebutton_module_servers_v1_en.png){ class="shadow lightbox" title="Segment Servers in the BigBlueButton module · 2026.11.02" }
 
 
 ### Distribution across the servers [:octicons-tag-16:{ title="from Release 14.2.7 (OO-4626)" }](https://track.frentix.com/issue/OO-4626) {: #load_balancing}
@@ -61,7 +63,7 @@ Use the filter to show the key figures for all OpenOlat instances on the BigBlue
 
 ### Capacity factor {: #capacity_factor}
 
-The "Capacity factor" field takes a value between 1 and 100 per server. The calculated number of users on the server is multiplied by this value. In this count, video users weigh most, then audio users, then viewers. This way, a server with stronger performance (RAM/CPU/disk) adapts to a weaker one.
+The "Capacity factor" field takes a value between 1 and 100 per server. OpenOlat divides the calculated load of the server by this value. With the same usage, a server with the value 2 therefore counts as half as loaded as one with the value 1 and receives more online meetings. So give the server with the stronger performance (RAM/CPU/disk) the higher value. When the load is calculated, video users weigh most, then audio users, then viewers.
 
 ### Server "Seems to be offline" {: #server_offline}
 
@@ -73,7 +75,7 @@ If a server shows the warning icon "Seems to be offline" in the column "Status",
 
 How to clarify a server with a warning icon:
 
-1. Check whether the server is running and can be reached at the registered URL. To do so, open the server in the tab "Configuration" and click "Check server connection".
+1. Check whether the server is running and can be reached at the registered URL. To do so, open the server in the segment "Configuration" and click "Check server connection".
 2. If the server is permanently out of service, remove the checkmark "Activate server" in the same dialog. The column "Status" then shows "Disabled", and OpenOlat no longer distributes new online meetings to this server.
 
 Online meetings assigned to a disabled server show the message "Server is currently not available." in the detail view.
@@ -85,11 +87,11 @@ Online meetings assigned to a disabled server show the message "Server is curren
 
 ---
 
-## Tab "Room templates" {: #tab_room-templates}
+## Room templates {: #tab_room-templates}
 
 !!! info "frentix customers"
 
-    For frentix customers, their customer advisor at frentix takes care of the settings in the tab "Room templates".
+    For frentix customers, their customer advisor at frentix takes care of the settings in the segment "Room templates".
 
 The room templates are available for selection when creating a new online meeting. The templates control:
 
@@ -99,7 +101,7 @@ The room templates are available for selection when creating a new online meetin
 
 Use the "New room template" button to create a new room template. The system templates delivered with OpenOlat (column "System") can be edited but not deleted.
 
-![Per room template rooms, participants and duration, Delete only for own templates, not for system templates](assets/bigbluebutton_module_room_templates_v1_en.png){ class="shadow lightbox" title="Room-templates tab in the BigBlueButton module · 2026.11.02" }
+![Per room template rooms, participants and duration, Delete only for own templates, not for system templates](assets/bigbluebutton_module_room_templates_v1_en.png){ class="shadow lightbox" title="Segment Room templates in the BigBlueButton module · 2026.11.02" }
 
 
 ### Configuration of a room template {: #room_config}
@@ -136,20 +138,20 @@ In the section "For locked participants..." you define which functions a lock di
 
 ---
 
-## Tab "Online-meetings" {: #tab_online-meetings}
+## Online meetings {: #tab_online-meetings}
 
-Overview of the configured online meetings with the possibility to switch directly to the course or the group (context) or to delete the online meeting. Use the search and the filters to find specific BigBlueButton rooms, mark them and delete them in bulk if necessary. If OpenOlat deletes online meetings automatically, the column "Auto delete" shows the date of deletion.
+Overview of the configured online meetings with the possibility to switch directly to the course or the group (context) or to delete the online meeting. Use the search and the filters to find specific BigBlueButton rooms, mark them and delete them in bulk if necessary. If OpenOlat deletes online meetings automatically, the column "Auto delete" shows the date of deletion. If an online meeting belongs to an event of the course, OpenOlat does not delete it automatically, even if the column shows a date.
 
-![Online meetings of the instance with search field and filter, per meeting start, end, deletion date, room template, server, context and Delete link](assets/bigbluebutton_module_online_meetings_v1_en.png){ class="shadow lightbox" title="Online-meetings tab in the BigBlueButton module · 2026.11.02" }
+![Online meetings of the instance with search field and filter, per meeting start, end, deletion date, room template, server, context and Delete link](assets/bigbluebutton_module_online_meetings_v1_en.png){ class="shadow lightbox" title="Segment Online meetings in the BigBlueButton module · 2026.11.02" }
 
 
 ---
 
-## Tab "Calendar" {: #tab_calendar}
+## Calendar {: #tab_calendar}
 
 Calendar overview of all recorded online meetings to check times with high occupancy and to display overlaps graphically.
 
-![All online meetings of the instance in the week view, switchable to month, day and year](assets/bigbluebutton_module_calendar_v1_en.png){ class="shadow lightbox" title="Calendar tab in the BigBlueButton module · 2026.11.02" }
+![All online meetings of the instance in the week view, switchable to month, day and year](assets/bigbluebutton_module_calendar_v1_en.png){ class="shadow lightbox" title="Segment Calendar in the BigBlueButton module · 2026.11.02" }
 
 
 ---

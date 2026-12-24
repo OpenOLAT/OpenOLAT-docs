@@ -7,15 +7,16 @@ OpenMeetings ist eine Webkonferenz-Lösung.
 In der System-Administration konfigurieren Sie das OpenMeetings-Modul und schalten die Funktionalität frei, unter:<br>
 `Administration > Externe Werkzeuge > OpenMeetings`
 
-Geben Sie im Tab "Konfiguration" die "URL OpenMeetings Server" ein, sowie den zuvor in OpenMeetings angelegten "Web Service Anmeldename" und das zugehörige "Web Service Passwort". Speichern Sie die Daten anschliessend und prüfen Sie die Zugangsdaten mit der Schaltfläche "Serververbindung testen".
+Über der Ansicht stehen zwei Schaltflächen nebeneinander, die Segmente "Konfiguration" und "Räume". Das aktive Segment ist hervorgehoben, ein Klick auf das andere wechselt die Ansicht darunter.
+
+Schalten Sie im Segment "Konfiguration" zuerst das Modul mit der Checkbox "eingeschaltet" ein. Geben Sie darunter die "URL OpenMeetings Server" ein, sowie den zuvor in OpenMeetings angelegten "Web Service Anmeldename" und das zugehörige "Web Service Passwort". Speichern Sie die Daten anschliessend und prüfen Sie die Zugangsdaten mit der Schaltfläche "Serververbindung testen".
 
 Wenn das Modul eingeschaltet und die Zugangsdaten zum OpenMeetings-Server korrekt sind, können in OpenOlat an den folgenden Stellen OpenMeetings-Räume erzeugt und genutzt werden:
 
   * In Kursen mit dem Kursbaustein OpenMeetings. Jeder Kursbaustein erzeugt einen entsprechenden Raum auf dem OpenMeetings-Server.
   * In Gruppen mit dem Gruppenwerkzeug OpenMeetings. Jede Gruppe hat ihren eigenen OpenMeetings-Raum zur Verfügung, der wie alle anderen Gruppenwerkzeuge verwendet werden kann.
 
-Im Tab "Räume" erhalten Systemadministrator:innen einen Überblick über die in OpenOlat
-angelegten OpenMeetings-Räume.
+Im Segment "Räume" erhalten Systemadministrator:innen einen Überblick über die in OpenOlat angelegten OpenMeetings-Räume.
 
 [Zum Seitenanfang ^](#openmeetings)
 

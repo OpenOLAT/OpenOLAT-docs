@@ -8,11 +8,13 @@ Nicht jede Person, die OpenOlat nutzen soll, hat ein eigenes Konto. Neben den re
 Hier legen Sie fest, ob und für welche Bereiche OpenOlat diese Zugänge erlaubt. Die Einstellungen finden Sie mit der Rolle Systemadministrator:in in der System-Administration unter:<br>
 `Administration > Login > Anonyme und externe Benutzer:innen`
 
+Über der Ansicht stehen zwei Schaltflächen nebeneinander, die Segmente "Anonyme:r Benutzer:in (Gast)" und "Externe Benutzer:innen". Das aktive Segment ist hervorgehoben, ein Klick auf das andere wechselt die Ansicht darunter.
+
 ## Anonyme Gäste [:octicons-tag-16:{ title="ab Release 10.2 (OO-1362)" }](https://track.frentix.com/issue/OO-1362) {: #guests}
 
-Im Tab "Anonyme:r Benutzer:in (Gast)" entscheiden Sie, auf welchen Wegen Gäste OpenOlat ohne Konto betreten und ob sie suchen dürfen. Gäste kommen auf zwei Wegen herein: über den Button "Gastzugang" auf der Login-Seite und über den Link "Externer Link - Gast" eines Kurses. Jeder Weg hat sein eigenes Häkchen. Welche Kurse Gäste öffnen, legt jeder Kurs mit seinem Angebot fest, siehe [Gastzugang](../../manual_user/basic_concepts/guest_access.de.md).
+Im Segment "Anonyme:r Benutzer:in (Gast)" entscheiden Sie, auf welchen Wegen Gäste OpenOlat ohne Konto betreten und ob sie suchen dürfen. Gäste kommen auf zwei Wegen herein: über den Button "Gastzugang" auf der Login-Seite und über den Link "Externer Link - Gast" eines Kurses. Jeder Weg hat sein eigenes Häkchen. Welche Kurse Gäste öffnen, legt jeder Kurs mit seinem Angebot fest, siehe [Gastzugang](../../manual_user/basic_concepts/guest_access.de.md).
 
-![Tab Anonyme:r Benutzer:in (Gast): drei Häkchen entscheiden, ob Gäste sich auf der Login-Seite anmelden, Kurslinks öffnen und die Volltextsuche nutzen](assets/login_anonymous_external_user_tab1_v3_de.png){ class="shadow lightbox" title="Tab Anonyme:r Benutzer:in (Gast) im Menü Login · 2026.12.18" }
+![Drei Häkchen entscheiden, ob Gäste sich auf der Login-Seite anmelden, Kurslinks öffnen und die Volltextsuche nutzen](assets/login_anonymous_external_user_tab1_v3_de.png){ class="shadow lightbox" title="Segment Anonyme:r Benutzer:in (Gast) im Menü Login · 2026.12.18" }
 
 #### Gastlogin auf Login-Seite {: #guest_login}
 
@@ -37,9 +39,9 @@ Mit diesem Häkchen durchsuchen Gäste systemweit die Kurse, die für sie freige
 
     Die Gültigkeit von 180 Tagen für das Konto externer Benutzer:innen ist Teil der Serverkonfiguration. Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Änderung.
 
-Im Tab "Externe Benutzer:innen" schalten Sie die Einladung für jeden Bereich einzeln ein: Kurs, Gruppen, Portfolio und Projekt. Für Kurse und Gruppen legen Sie zusätzlich fest, wann Kursbesitzer:innen und Gruppenbetreuer:innen mit der Rolle Autor:in selbst einladen. Den Tab öffnet auch der Link "Login > Anonyme und externe Benutzer:innen" im [Modul Kurs](Modules_Course.de.md#course_related_configuration) unter `Administration > Module > Kurs`.
+Im Segment "Externe Benutzer:innen" schalten Sie die Einladung für jeden Bereich einzeln ein: Kurs, Gruppen, Portfolio und Projekt. Für Kurse und Gruppen legen Sie zusätzlich fest, wann Kursbesitzer:innen und Gruppenbetreuer:innen mit der Rolle Autor:in selbst einladen. Dieses Segment öffnet auch der Link "Login > Anonyme und externe Benutzer:innen" im [Modul Kurs](Modules_Course.de.md#course_related_configuration) unter `Administration > Module > Kurs`.
 
-![Tab Externe Benutzer:innen: Einladungen sind für Kurs, Gruppen, Portfolio und Projekt einzeln erlaubt, Kurs und Gruppen haben zusätzlich Felder zu Rolle und Autorenrecht](assets/login_anonymous_external_user_tab2_v3_de.png){ class="shadow lightbox" title="Tab Externe Benutzer:innen im Menü Login · 2026.12.18" }
+![Einladungen sind für Kurs, Gruppen, Portfolio und Projekt einzeln erlaubt, Kurs und Gruppen haben zusätzlich Felder zu Rolle und Autorenrecht](assets/login_anonymous_external_user_tab2_v3_de.png){ class="shadow lightbox" title="Segment Externe Benutzer:innen im Menü Login · 2026.12.18" }
 
 !!! tip "Tipp"
 

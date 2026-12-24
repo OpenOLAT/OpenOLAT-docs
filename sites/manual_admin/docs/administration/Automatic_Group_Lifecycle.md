@@ -8,9 +8,9 @@ The group life cycle cleans up groups that nobody visits any more: after periods
 
 ## Check group status [:octicons-tag-16:{ title="from Release 16.1 (OO-5190)" }](https://track.frentix.com/issue/OO-5190)
 
-Authorized persons (group managers, administrators) receive the additional tab "Group management" when they click on "Groups" in the main navigation.
+Group managers and administrators see which groups will soon be inactivated or deleted under "Groups" in the main navigation. Above their view there are two buttons side by side, the segments "Groups" and "Group management". The active segment is highlighted, a click on the other one switches the view below. The segment "Group management" shows the status of the groups.
 
-![Three status arrows with method and deadline, below them the filters Active, Longer without activity, To inactivate and Within reaction time, Group management tab](assets/automatic_group_lifecycle_groupmanagement_v1_en.png){ class="shadow lightbox" title="Group management tab in the Groups area · 2026.12.07" }
+![Three status arrows with method and deadline, below them the filters Active, Longer without activity, To inactivate and Within reaction time](assets/automatic_group_lifecycle_groupmanagement_v1_en.png){ class="shadow lightbox" title="Segment Group management in the Groups area · 2026.12.07" }
 
 A click on one of the three arrows lists the groups of the respective status:
 
@@ -18,7 +18,15 @@ A click on one of the three arrows lists the groups of the respective status:
 * "II. Inactive groups"
 * "III. Deleted groups"
 
-Below the arrows, filters narrow the list down further. For active groups, "Longer without activity" shows the groups that are due for inactivation within the next 30 days or are already due. If a reaction time is set, the 30 days count up to its start. "To inactivate" only appears with manual inactivation and lists the groups that someone is to inactivate or whose inactivation someone is to start. "Start inactivation" sends the notification about the upcoming inactivation. After that the reaction time runs: the configured number of days between this notification and the inactivation. "Within reaction time" only appears if a reaction time is set and lists the groups whose responsible persons have already been notified. For inactive and deleted groups, "Longer inactive" and "Longer deleted" show in the same way the groups whose next step is due within the next 30 days or is already due.
+Below the arrows, filters narrow the list down further. For active groups these are:
+
+* "Longer without activity": groups that are due for inactivation within the next 30 days or are already due. If a reaction time is set, the 30 days count up to its start.
+* "To inactivate": groups that someone is to inactivate manually. The filter only appears with manual inactivation.
+* "Within reaction time": groups whose responsible persons have already been notified. The filter only appears if a reaction time is set.
+
+The reaction time is the configured number of days between the notification and the inactivation. If it is set with manual inactivation, the filter "To inactivate" shows "Start inactivation" in the row of each group. A click on it sends the notification, after that the reaction time runs.
+
+For inactive and deleted groups, "Longer inactive" and "Longer deleted" show in the same way the groups whose next step is due within the next 30 days or is already due.
 
 The additional information in the three arrows describes the configuration set up by the system administrators for this step.
 
@@ -30,11 +38,11 @@ System administrators can configure the progress of the group life cycle in the 
 
 ![Menu item Groups under Life cycles highlighted, on the right the three status arrows that summarize the configuration](assets/automatic_group_lifecycle_admin_v1_en.png){ class="shadow lightbox" title="Life cycles menu of the system administration · 2026.12.07" }
 
-The three arrows at the top of the configuration page summarize the settings. Group managers and administrators see the same arrows in the "Group management" tab under "Groups" in the main navigation.
+The three arrows at the top of the configuration page summarize the settings. Group managers and administrators see the same arrows in the segment "Group management" under "Groups" in the main navigation.
 
 **Example: View for group managers**
 
-![Three status arrows with example values: inactivation after 660 days without visit, deletion after 6 days, permanent deletion after 2 days, Group management tab](assets/automatic_group_lifecycle_example1_v1_en.png){ class="shadow lightbox" title="Group management tab with example values · 2026.12.07" }
+![Three status arrows with example values: inactivation after 660 days without visit, deletion after 6 days, permanent deletion after 2 days](assets/automatic_group_lifecycle_example1_v1_en.png){ class="shadow lightbox" title="Segment Group management with example values · 2026.12.07" }
 
   *  **active:** The group is used and someone has visited it within the set period. In the example it is 660 days without a visit, the default value is 400 days.
 
@@ -55,7 +63,7 @@ Here you can define groups that are included or explicitly excluded from the aut
 
 ### Inactivation {: #inactivation}
 
-Upon inactivation, the status of the group is set from "Active" to "Inactive" and members can only access the group in read-only mode. Inactive groups can be fully reactivated. Besides the group managers in the tab "Group management", the coaches of a group also reactivate it themselves: `Groups > "Your group" > Administration > Tab "Group lifecycle" > "Reactivate"`.
+Upon inactivation, the status of the group is set from "Active" to "Inactive" and members can only access the group in read-only mode. Inactive groups can be fully reactivated. Besides the group managers in the segment "Group management", the coaches of a group also reactivate it themselves: `Groups > "Your group" > Administration > Tab "Group lifecycle" > "Reactivate"`.
 
 **Options:**
 
@@ -104,7 +112,7 @@ The examples use 720 days until the status change and a reaction time of 10 days
 Group coaches have the option of explicitly excluding their group from the automatic methods. This means that all actions in the group life cycle must be triggered manually. You will find the option under:<br>
 `Group > Administration > Group lifecycle`
 
-![Highlighted checkbox Exclude from the automatic methods, below it status, method and inactivation date, Group life cycle tab](assets/automatic_group_lifecycle_groupcoach_v1_en.png){ class="shadow lightbox" title="Group life cycle tab of a group · 2026.12.07" }
+![Highlighted checkbox Exclude from the automatic methods, below it status, method and inactivation date, Group lifecycle tab](assets/automatic_group_lifecycle_groupcoach_v1_en.png){ class="shadow lightbox" title="Group lifecycle tab of a group · 2026.12.07" }
 
 !!! info "Important"
 

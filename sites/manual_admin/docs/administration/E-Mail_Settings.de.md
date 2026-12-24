@@ -46,7 +46,7 @@ Unter "Standardeinstellung für E-Mail-Versand" legen Sie als Systemadministrato
   * "E-Mails an das interne Postfach zustellen"
   * "E-Mails an das interne Postfach und die persönliche E-Mail-Adresse zustellen"
 
-Jede Person kann zudem in ihren persönlichen [Einstellungen](../../manual_user/personal_menu/Settings.de.md#mail_delivery) unter "E-Mail Versand" selbst festlegen, wohin OpenOlat ihre E-Mails zustellt: `Persönliches Menü > Einstellungen > Tab "System"`. Diese eigene Wahl überschreibt Ihre Standardeinstellung. Die Standardeinstellung gilt nur für die Personen, die selbst noch keine Wahl getroffen haben. Ohne gültige E-Mail-Adresse im Profil findet in keinem Fall eine Zustellung nach aussen statt.
+Jede Person kann zudem in ihren persönlichen [Einstellungen](../../manual_user/personal_menu/Settings.de.md#mail_delivery) unter "E-Mail Versand" selbst festlegen, wohin OpenOlat ihre E-Mails zustellt: `Persönliches Menü > Einstellungen > Segment "System"`. Diese eigene Wahl überschreibt Ihre Standardeinstellung. Die Standardeinstellung gilt nur für die Personen, die selbst noch keine Wahl getroffen haben. Ohne gültige E-Mail-Adresse im Profil findet in keinem Fall eine Zustellung nach aussen statt.
 
 Unabhängig von beiden Einstellungen leitet jede Person einzelne Nachrichten aus dem Postfach an ihre eigene Adresse weiter: [Persönliche Werkzeuge: E-Mail](../../manual_user/personal_menu/E-Mail.de.md#forward).
 
