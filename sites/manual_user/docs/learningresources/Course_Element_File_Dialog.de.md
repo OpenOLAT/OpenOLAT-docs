@@ -28,9 +28,7 @@ Im Kurseditor fügen Sie den Baustein "Dateidiskussion" hinzu. Im Tab "Dateien" 
 ## Dateidiskussion anlegen
 Kursbesitzer:innen und weitere Personen mit Berechtigung können den Button "Dateidiskussion erstellen" anklicken. Der Button steht sowohl im Kurseditor als auch im Kurs bei geschlossenem Kurseditor zur Verfügung.
 
-![Button "Dateidiskussion erstellen" im Tab "Dateien" oberhalb der noch leeren Liste](assets/Dateidiskussion_erstellen_Editor_20.png){ class="shadow lightbox" title="Kursbaustein Dateidiskussion im Kurseditor" }
-
-![Button "Dateidiskussion erstellen" direkt unter dem Titel des Kursbausteins, ohne Tabs](assets/Dateidiskussion_erstellen_Kursrun_20.png){ class="shadow lightbox" title="Kursbaustein Dateidiskussion in der Kursansicht" }
+![Im Tab "Dateien" legen Sie mit "Dateidiskussion erstellen" für jedes Dokument eine eigene Diskussion an, die Tabelle darunter zeigt alle Dateien](assets/course_element_file_dialog_create_v1_de.png){ class="shadow lightbox" title="Tab Dateien im Kurseditor · 2026.12.24" }
 
 Nach dem Klick auf "Dateidiskussion erstellen" laden Sie eine Datei als Diskussionsgrundlage hoch. Kursbesitzer:innen und Personen mit dem Recht "Kurseditor" wählen stattdessen auf Wunsch eine Datei aus dem Ablageordner des Kurses.
 
@@ -87,16 +85,14 @@ Die in den Kursbaustein Dateidiskussion hochgeladenen Dateien werden in einem Pf
 
 ### Wie wird ein Diskussionsthema eröffnet?
 
-Unterhalb der diskutierten Datei befinden sich die Buttons zum Eröffnen eines Diskussionsthemas.
+Unterhalb der diskutierten Datei steht die "Übersicht der Diskussionsthemen". Mit dem Button "Diskussionsthema eröffnen" beginnen Sie ein neues Thema.
 Es sind mehrere Diskussionsthemen pro Dokument möglich.
 
-![Button "Diskussionsthema eröffnen" unterhalb der diskutierten Datei](assets/Dateidiskussion_Diskussionsthema_eroeffnen1a.jpg){ class="shadow lightbox" title="Kursbaustein Dateidiskussion in der Kursansicht" }
+![Die Übersicht der Diskussionsthemen zeigt je Thema die Zahl der Beiträge und was neu ist, darüber eröffnen Sie mit dem Button ein weiteres Thema](assets/course_element_file_dialog_topic_overview_v1_de.png){ class="shadow lightbox" title="Übersicht der Diskussionsthemen einer Datei · 2026.12.24" }
 
 ### Zu diskutierende Dateien öffnen oder herunterladen
 
 Wenn Teilnehmende oder Betreuende den Kursbaustein Dateidiskussion anwählen, sehen sie zunächst alle schon angelegten Dateidiskussionen bzw. die Dateien, hinter denen sich jeweils eine eigene Dateidiskussion befindet. Durch Wahl eines Elements gelangen sie in die entsprechende Dateidiskussion.
-
-![Übersicht mehrerer Dateidiskussionen mit je eigener Diskussionsgrundlage](assets/Dateidiskussion_20.png){ class="shadow lightbox" title="Kursbaustein Dateidiskussion in der Kursansicht" }
 
 ### Wie wird ein Diskussionsbeitrag ergänzt?
 
@@ -104,7 +100,7 @@ Diskussionsteilnehmer:innen können Antworten mit oder ohne Zitat des vorherigen
 Wird ein Beitrag nachträglich bearbeitet, erscheint dies in der Kopfzeile; angezeigt wird jeweils der letzte Bearbeitungsschritt.
 Beim Erstellen oder Bearbeiten eines Beitrags können zudem Dateien angehängt werden.
 
-![Diskussionsbeitrag mit Antwortoptionen und angehängter Datei](assets/Dateidiskussion_Posting20.jpg){ class="shadow lightbox" title="Diskussionsbeitrag in der Kursansicht" }
+![Ein Beitrag zeigt in der Kopfzeile die letzte Bearbeitung, darunter die Buttons zum Antworten und die angehängte Datei](assets/course_element_file_dialog_post_v1_de.png){ class="shadow lightbox" title="Diskussionsbeitrag in der Kursansicht · 2026.12.24" }
 
 !!! tip "Tipp"
 
@@ -116,9 +112,7 @@ Moderator:innen haben gewöhnlich die Aufgaben,
 
 * die Diskussion in Gang zu setzen (z.B. indem sie eine Datei als Diskussionsgrundlage hochladen),
 * prüfend zu beobachten (inhaltliche Kontrolle und Steuerung),
-* bei Bedarf korrigierend einzugreifen. (Sie können z.B. beleidigende, unpassende Forumsbeiträge verbergen. Änderungen von Moderator:innen an einem Forumsbeitrag werden angezeigt.)
-
-![Menü mit den Optionen "Diskussion beenden", "Diskussion verbergen" und "Thread priorisieren"](assets/Dateidiskussion_beenden.jpg){ class="shadow lightbox" title="Menü einer Diskussion in der Kursansicht" }
+* bei Bedarf korrigierend einzugreifen. (Sie können z.B. ein Diskussionsthema mit beleidigenden, unpassenden Beiträgen über das 3-Punkte-Menü mit "Diskussion verbergen" ausblenden. Änderungen von Moderator:innen an einem Forumsbeitrag werden angezeigt.)
 
 
 !!! note "Hinweis"
@@ -130,7 +124,7 @@ Moderator:innen haben gewöhnlich die Aufgaben,
 
 Oberhalb der Beiträge einer Dateidiskussion ermöglichen verschiedene Buttons eine Änderung der Darstellung der Beiträge. Zum Beispiel können die Diskussionsbeiträge verschachtelt (Antworten jeweils eingerückt) dargestellt werden. Oder Sie können sich nur die neusten Beiträge anzeigen lassen. Das erleichtert das Durchsuchen umfangreicher Diskussionen.
 
-![Buttons zur Darstellung der Diskussionsbeiträge: geschachtelt, flach, einer, markiert oder neu](assets/Dateidiskussion_Foren_Darstellung.jpg){ class="shadow lightbox" title="Darstellung der Beiträge in der Kursansicht" }
+![Mit den fünf Buttons oberhalb der Beiträge wechseln Sie die Darstellung, hier sind die Antworten eingerückt](assets/course_element_file_dialog_display_v1_de.png){ class="shadow lightbox" title="Darstellung der Beiträge in der Kursansicht · 2026.12.24" }
 
 
 ### Verschieben von Beiträgen
@@ -141,11 +135,11 @@ Sie verschieben einen einzelnen Beitrag, einen Teil eines Diskussionsthemas mit 
 
 Den Assistenten zum Verschieben öffnen Sie im Menü des Beitrags mit "Verschieben in anderes Forum".
 
-![Menüpunkt "Verschieben in anderes Forum" bei einem Diskussionsbeitrag](assets/Dateidiskussion_verschieben.jpg){ class="shadow lightbox" title="Beitragsmenü in der Kursansicht" }
+![Das 3-Punkte-Menü unter dem Beitrag enthält "Verschieben in anderes Forum"](assets/course_element_file_dialog_move_menu_v1_de.png){ class="shadow lightbox" title="Menü eines Beitrags in der Kursansicht · 2026.12.24" }
 
 Im Assistenten wählen Sie nacheinander den Kurs, das Forum und das Diskussionsthema am Ziel. Der Assistent nennt das Diskussionsthema "Diskussionsfaden".
 
-![Assistent zum Verschieben eines Diskussionsfadens: Kurs, Forum und Diskussionsfaden auswählen](assets/course_element_file_dialog_beitrag_verschieben_v1_de.png){ class="shadow lightbox" title="Assistent Diskussionsfaden verschieben" }
+![Im ersten Schritt des Assistenten wählen Sie, ob das Ziel im gleichen oder in einem anderen Kurs liegt](assets/course_element_file_dialog_move_wizard_v1_de.png){ class="shadow lightbox" title="Assistent Diskussionsfaden verschieben · 2026.12.24" }
 
 Im Schritt "Mail versenden" entscheiden Sie, ob die betroffenen Diskussionsteilnehmer:innen eine Mail über das Verschieben ihrer Beiträge erhalten.
 
@@ -161,12 +155,10 @@ Sie löschen einen einzelnen Beitrag oder die gesamte Diskussion zu einer Datei:
 
 * **Löschen eines einzelnen Beitrags**: Den eigenen Beitrag löschen Sie, solange niemand darauf geantwortet hat. Moderator:innen und Kursbesitzer:innen löschen jeden Beitrag. Die Antworten auf den Beitrag löscht OpenOlat dabei mit, das Diskussionsthema endet also an dieser Stelle.
 
-![Sicherheitsabfrage beim Löschen eines Diskussionsbeitrags mit seiner Antwort](assets/Dateidiskussion_Post_loeschen1.jpg){ class="shadow lightbox" title="Dialog Beitrag löschen" }
-
 * **Löschen der gesamten Diskussion zu einer Datei**:		
 Öffnen Sie die Datei und wählen Sie im 3-Punkte-Menü oben rechts "Löschen". Das Menü sehen Moderator:innen, Kursbesitzer:innen und die Person, die die Datei hochgeladen hat. Zeigt der Kursbaustein die Dateien als Tabelle, löschen Moderator:innen und Kursbesitzer:innen auch über das 3-Punkte-Menü am Ende der Zeile.
 
-![Menüpunkt "Löschen" für die gesamte Diskussion zu einer Datei](assets/Dateidiskussion_Thread_loeschen.jpg){ class="shadow lightbox" title="Menü einer Diskussion in der Kursansicht" }
+![Das 3-Punkte-Menü oben rechts bei der Datei enthält "Löschen" für die gesamte Diskussion](assets/course_element_file_dialog_delete_menu_v1_de.png){ class="shadow lightbox" title="Menü einer Datei in der Kursansicht · 2026.12.24" }
 
 
 ## Diskussion beenden und archivieren
@@ -181,7 +173,7 @@ Moderator:innen und Kursbesitzer:innen beenden ein Diskussionsthema so:
 2. Öffnen Sie oberhalb der Beiträge das 3-Punkte-Menü neben dem Button "Diskussionsthema archivieren".
 3. Wählen Sie "Diskussion beenden".
 
-![Menü mit den Optionen "Diskussion beenden", "Diskussion verbergen" und "Thread priorisieren"](assets/Dateidiskussion_beenden.jpg){ class="shadow lightbox" title="Menü eines Diskussionsthemas in der Kursansicht" }
+![Das 3-Punkte-Menü neben "Diskussionsthema archivieren" enthält "Diskussion beenden", "Diskussion verbergen" und "Thread priorisieren (sticky)"](assets/course_element_file_dialog_close_topic_v1_de.png){ class="shadow lightbox" title="Menü eines Diskussionsthemas in der Kursansicht · 2026.12.24" }
 
 In der "Übersicht der Diskussionsthemen" trägt das beendete Diskussionsthema am Anfang der Zeile ein rotes Verbotszeichen mit dem Hinweis "Status: Geschlossen". Alle können die Beiträge weiterhin lesen. Antworten, Bearbeiten und Löschen sind gesperrt, auch für Moderator:innen. Mit "Diskussion öffnen" im selben Menü heben Sie die Sperre wieder auf. Zur selben Datei können Sie jederzeit weitere Diskussionsthemen eröffnen.
 

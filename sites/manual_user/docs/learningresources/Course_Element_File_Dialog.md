@@ -28,9 +28,7 @@ In the course editor, add the "File dialog" element. In the "Files" tab you uplo
 ## Creating a file dialog
 Owners and other authorised persons can click the "Create file dialog" button. The button is available both in the course editor and in the course with the course editor closed.
 
-![Button "Create file dialog" in the "Files" tab above the list, which is still empty](assets/Dateidiskussion_erstellen_Editor_20.png){ class="shadow lightbox" title="Course element File dialog in the course editor" }
-
-![Button "Create file dialog" directly below the title of the course element, without tabs](assets/course_element_file_dialog_neu_v1_de.png){ class="shadow lightbox" title="Course element File dialog in the course view" }
+![In the "Files" tab, you use "Create file dialog" to set up a separate discussion for each document, the table below shows all files](assets/course_element_file_dialog_create_v1_en.png){ class="shadow lightbox" title="Files tab in the course editor · 2026.12.24" }
 
 After clicking "Create file dialog", you upload a file as the basis for discussion. Course owners and people with the right "Course editor" can instead select a file from the storage folder of the course.
 
@@ -87,16 +85,14 @@ The files uploaded to the course element "File dialog" are stored in a path with
 
 ### How is a discussion topic opened?
 
-Below the discussed file are the buttons for opening a discussion topic.
+Below the discussed file is the "Overview of topics". With the button "Open new topic", you start a new topic.
 Several discussion topics per document are possible.
 
-![Button "Open new topic" below the discussed file](assets/course_element_file_dialog_diskussion_neu_v1_de.png){ class="shadow lightbox" title="Course element File dialog in the course view" }
+![The overview of topics shows the number of posts per topic and what is new, with the button above it you open another topic](assets/course_element_file_dialog_topic_overview_v1_en.png){ class="shadow lightbox" title="Overview of topics for a file · 2026.12.24" }
 
 ### Opening or downloading files to be discussed
 
 When participants or coaches select the course element "File dialog", they first see all file dialogs already created, or the files behind which a file dialog exists. Selecting an element takes them to the corresponding file dialog.
-
-![Overview of several file dialogs, each with its own basis for discussion](assets/course_element_file_dialog_doc1_doc2_v1_de.png){ class="shadow lightbox" title="Course element File dialog in the course view" }
 
 ### How is a contribution added to the discussion?
 
@@ -104,7 +100,7 @@ Discussion participants can write replies with or without quoting the previous p
 If a post is edited afterwards, this is shown in the header; the last editing step is displayed in each case.
 Files can also be attached when creating or editing a post.
 
-![Discussion post with reply options and an attached file](assets/course_element_file_dialog_beitrag_v1_de.png){ class="shadow lightbox" title="Discussion post in the course view" }
+![A post shows the last edit in the header, below it the buttons for replying and the attached file](assets/course_element_file_dialog_post_v1_en.png){ class="shadow lightbox" title="Discussion post in the course view · 2026.12.24" }
 
 !!! tip "Tip"
 
@@ -116,9 +112,7 @@ Moderators usually have the following tasks:
 
 * getting the discussion going (e.g. by uploading a file as the basis for discussion),
 * observing in a controlling manner (monitoring and steering the content),
-* taking corrective action when needed. (For example, you can hide offensive, inappropriate forum posts. Changes made by moderators to a forum post are displayed.)
-
-![Menu with the options "Close discussion", "Hide discussion" and "Prioritize thread"](assets/course_element_file_dialog_verbergen_v1_de.png){ class="shadow lightbox" title="Discussion menu in the course view" }
+* taking corrective action when needed. (For example, you can hide a discussion topic with offensive, inappropriate posts via the 3-dot menu with "Hide discussion". Changes made by moderators to a forum post are displayed.)
 
 
 !!! note "Note"
@@ -130,7 +124,7 @@ Moderators usually have the following tasks:
 
 Above the posts of a file dialog, several buttons allow you to change how the posts are displayed. For example, discussion posts can be shown nested (replies indented). Or you can display only the most recent posts. This makes it easier to search extensive discussions.
 
-![Buttons for the appearance of the discussion posts: nested, flat, single, marked or new](assets/course_element_file_dialog_darstellung_v1_de.png){ class="shadow lightbox" title="Post display options in the course view" }
+![With the five buttons above the posts, you change how they are displayed, here the replies are indented](assets/course_element_file_dialog_display_v1_en.png){ class="shadow lightbox" title="Post display options in the course view · 2026.12.24" }
 
 
 ### Moving posts
@@ -141,11 +135,11 @@ You move a single post, part of a discussion topic with all replies below it, or
 
 You open the wizard for moving in the menu of the post with "Move to another forum".
 
-![Menu item "Move to another forum" on a discussion post](assets/course_element_file_dialog_beitrag_verschieben2_v1_de.png){ class="shadow lightbox" title="Post menu in the course view" }
+![The 3-dot menu below the post contains "Move to another forum"](assets/course_element_file_dialog_move_menu_v1_en.png){ class="shadow lightbox" title="Menu of a post in the course view · 2026.12.24" }
 
 In the wizard, you select the course, the forum and the discussion topic at the target one after the other. The wizard calls the discussion topic "thread".
 
-![Wizard for moving a thread: select course, forum and thread](assets/course_element_file_dialog_beitrag_verschieben_v1_de.png){ class="shadow lightbox" title="Move thread wizard" }
+![In the first step of the wizard, you select whether the target is in the same course or in another course](assets/course_element_file_dialog_move_wizard_v1_en.png){ class="shadow lightbox" title="Move thread wizard · 2026.12.24" }
 
 In the step "Send mail", you decide whether the discussion participants affected receive a mail about the moving of their posts.
 
@@ -161,12 +155,10 @@ You delete a single post or the entire discussion for a file:
 
 * **Deleting a single post**: You delete your own post as long as no one has replied to it. Moderators and course owners delete any post. OpenOlat also deletes the replies to the post, so the discussion topic ends at this point.
 
-![Confirmation prompt when deleting a discussion post with its reply](assets/course_element_file_dialog_loeschen_beitrag_v1_de.png){ class="shadow lightbox" title="Delete post dialog" }
-
 * **Deleting the entire discussion for a file**:
 Open the file and select "Delete" in the 3-dot menu at the top right. The menu is visible to moderators, course owners and the person who uploaded the file. If the course element shows the files as a table, moderators and course owners also delete via the 3-dot menu at the end of the row.
 
-![Menu item "Delete" for the entire discussion of a file](assets/course_element_file_dialog_loeschen_diskussion_v1_de.png){ class="shadow lightbox" title="Discussion menu in the course view" }
+![The 3-dot menu at the top right of the file contains "Delete" for the entire discussion](assets/course_element_file_dialog_delete_menu_v1_en.png){ class="shadow lightbox" title="Menu of a file in the course view · 2026.12.24" }
 
 
 ## Closing and archiving discussions
@@ -181,7 +173,7 @@ Moderators and course owners close a discussion topic as follows:
 2. Above the posts, open the 3-dot menu next to the button "Archive thread".
 3. Select "Close discussion".
 
-![Menu with the options "Close discussion", "Hide discussion" and "Prioritize thread"](assets/course_element_file_dialog_beenden_v1_de.png){ class="shadow lightbox" title="Menu of a discussion topic in the course view" }
+![The 3-dot menu next to "Archive thread" contains "Close discussion", "Hide discussion" and "Prioritize thread (sticky)"](assets/course_element_file_dialog_close_topic_v1_en.png){ class="shadow lightbox" title="Menu of a discussion topic in the course view · 2026.12.24" }
 
 In the "Overview of topics", the closed discussion topic has a red prohibition sign at the start of the row with the note "Status: Closed". Everyone can still read the posts. Replying, editing and deleting are locked, for moderators as well. With "Open discussion" in the same menu, you remove the lock again. You can open further discussion topics for the same file at any time.
 
