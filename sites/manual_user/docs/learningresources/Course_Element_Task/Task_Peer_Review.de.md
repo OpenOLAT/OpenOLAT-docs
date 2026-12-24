@@ -107,7 +107,7 @@ In den Schritten "Peer-Review - Vergebene Beurteilungen" und "Peer-Review - Erha
 
 ![Vergebene und erhaltene Beurteilungen stehen in zwei Schritten; die erhaltenen zeigen Gesamtbeurteilung, Anzahl Reviewer:innen und jede Beurteilung: Sicht der Teilnehmenden](../assets/course_element_task_participant_peer2_v2_de.png){ class="shadow lightbox" title="Kursbaustein Aufgabe, Sicht der Teilnehmenden · 2026.11.03" }
 
-Im Schritt "Peer-Review - Erhaltene Beurteilungen" öffnet der Button "Alle Beurteilungen anzeigen" im Bereich "Beurteilungen" alle erhaltenen Beurteilungen in einem Fenster. Für jede Rubrik zeigt dort eine Tabelle, wie die Reviewer:innen jedes Kriterium bewertet haben. Rechts über der Tabelle stehen zwei Buttons: Mit "Radar-Diagramm" :o_icon_o_icon_radar_chart: wechseln Sie zu einem Diagramm, mit "Tabellenansicht" :o_icon_o_icon_table: zurück zur Tabelle. Es zeigt auf einen Blick, bei welchen Kriterien die Reviewer:innen ähnlich urteilen und bei welchen nicht. Die Buttons zeigen nur das Symbol; ihren Namen sehen Sie, wenn Sie mit der Maus darauf zeigen. Wie Sie das Diagramm lesen, steht unter [Bewertungen im Radar-Diagramm vergleichen](../Form_Element_Rubric.de.md#rubric_radar). Betreuer:innen öffnen dieselbe Ansicht im Reiter "Erhaltene Beurteilungen" (siehe [Peer-Review betreuen](#coach_task_peer_review_supervise)) im Drei-Punkte-Menü mit "Beurteilungen anzeigen".
+Im Schritt "Peer-Review - Erhaltene Beurteilungen" öffnet der Button "Alle Beurteilungen anzeigen" im Bereich "Beurteilungen" alle erhaltenen Beurteilungen in einem Fenster. Für jede Rubrik zeigt dort eine Tabelle, wie die Reviewer:innen jedes Kriterium bewertet haben. Rechts über der Tabelle stehen zwei Buttons: Mit "Radar-Diagramm" :o_icon_o_icon_radar_chart: wechseln Sie zu einem Diagramm, mit "Tabellenansicht" :o_icon_o_icon_table: zurück zur Tabelle. Das Radar-Diagramm zeigt auf einen Blick, bei welchen Kriterien die Reviewer:innen ähnlich und bei welchen sie unterschiedlich urteilen. Die Buttons zeigen nur das Symbol; ihren Namen sehen Sie, wenn Sie mit der Maus darauf zeigen. Wie Sie das Diagramm lesen, steht unter [Bewertungen im Radar-Diagramm vergleichen](../Form_Element_Rubric.de.md#rubric_radar).
 
 ![Radar-Diagramm mit je einer farbigen Fläche pro Reviewer:in. Wo sich die Flächen kreuzen, urteilen die beiden unterschiedlich; rechts oben der Umschalter Tabelle oder Diagramm](../assets/form_element_rubric_radar_v1_de.png){ class="shadow lightbox" title="Peer-Review, Fenster Beurteilung - Alle Reviewer:innen · 2026.12.09" }
 
@@ -118,19 +118,19 @@ Im Schritt "Peer-Review - Erhaltene Beurteilungen" öffnet der Button "Alle Beur
 
 ## Peer-Review betreuen {: #coach_task_peer_review_supervise}
 
-Kursbesitzer:innen legen den Ablauf des Peer-Reviews fest. Danach richten sich die Möglichkeiten, die Sie als Betreuer:in haben:
+Kursbesitzer:innen legen den Ablauf des Peer-Reviews fest. Danach richten sich die Möglichkeiten, die Sie als Betreuer:in haben. Über der Ansicht des Kursbausteins stehen mehrere Schaltflächen nebeneinander, die Segmente, darunter "Teilnehmer:innen" und "Workflow". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter.
 
-* Im Tab "Workflow" zeigt der Schritt "Peer-Review" den Stand aller Peer-Reviews, mit den Listen "Vergebene Beurteilungen" und "Erhaltene Beurteilungen".
-* Im Tab "Teilnehmer:innen" öffnen Sie eine Person. Im Schritt "Peer-Review" zeigen die Reiter "Vergebene Beurteilungen" und "Erhaltene Beurteilungen" ihre Reviews mit Status.
-* Sie weisen Reviewer:innen auch manuell zu, siehe [Manuelle Zuweisung von Peer-Reviewer:innen](#coach_task_peer_review_assign_manually).
+* Im Segment "Workflow" zeigt der Schritt "Peer-Review" den Stand aller Peer-Reviews, mit den Listen "Vergebene Beurteilungen" und "Erhaltene Beurteilungen".
+* Im Segment "Teilnehmer:innen" öffnen Sie eine Person. Im Schritt "Peer-Review" zeigen die Segmente "Vergebene Beurteilungen" und "Erhaltene Beurteilungen" ihre Reviews mit Status. Alle erhaltenen Beurteilungen nebeneinander öffnen Sie im Segment "Erhaltene Beurteilungen" über :o_icon_o_icon_actions: mit "Beurteilungen anzeigen", als Tabelle oder als [Radar-Diagramm](#process_task_view_reviews).
 
-![Die Reiter "Vergebene Beurteilungen" und "Erhaltene Beurteilungen" zeigen je Person Reviewer:innen und Status; "Reviewer:in zuweisen" öffnet die manuelle Zuordnung: Peer-Review in der Betreueransicht](../assets/course_element_task_coach_peer1_v2_de.png){ class="shadow lightbox" title="Kursbaustein Aufgabe, Betreueransicht, Detailansicht einer Person · 2026.11.03" }
+![Die Segmente "Vergebene Beurteilungen" und "Erhaltene Beurteilungen" zeigen je Person Reviewer:innen und Status; "Reviewer:in zuweisen" öffnet die manuelle Zuordnung](../assets/course_element_task_coach_peer1_v2_de.png){ class="shadow lightbox" title="Kursbaustein Aufgabe, Betreueransicht, Detailansicht einer Person · 2026.11.03" }
 
+Reviewer:innen weisen Sie auch von Hand zu, siehe [Manuelle Zuweisung von Peer-Reviewer:innen](#coach_task_peer_review_assign_manually).
 
 
 !!! note "Hinweis"
 
-    Betreuer:innen sehen nur Gruppen, in denen sie selbst Mitglied sind. Reviewen Mitglieder anderer Gruppen, sind die Bewertungen dieser Teilnehmer:innen für Betreuer:innen nicht vollständig ersichtlich.
+    Betreuer:innen sehen nur Gruppen, in denen sie selbst Mitglied sind. Reviewen Mitglieder anderer Gruppen, sehen Betreuer:innen nur einen Teil der Bewertungen dieser Teilnehmer:innen.
 
 [zum Seitenanfang ^](#task_peer_review)
 
@@ -139,20 +139,27 @@ Kursbesitzer:innen legen den Ablauf des Peer-Reviews fest. Danach richten sich d
 
 Als Betreuer:in erstellen Sie ein eigenes Review, sobald eine Person abgegeben hat, auch schon vor Ablauf der Abgabefrist.
 
-Der "Peer-Review-Zeitraum", den Kursbesitzer:innen im Tab "Workflow" setzen, gilt nicht für Betreuer:innen: Sie erstellen ein eigenes Review auch vor Beginn und nach Ende des Zeitraums. Dazu öffnen Sie die Person, im Schritt "Peer-Review" den Reiter "Erhaltene Beurteilungen" und in der Zeile der Person unter "Weitere Aktionen" den Eintrag "Eigenes Review erstellen".
+Der "Peer-Review-Zeitraum", den Kursbesitzer:innen im Tab "Workflow" des Kurseditors setzen, gilt für die Teilnehmenden. Ihr eigenes Review erstellen Sie auch vor Beginn und nach Ende des Zeitraums:
+
+1. Öffnen Sie im Segment "Teilnehmer:innen" die Person.
+2. Wählen Sie im Schritt "Peer-Review" das Segment "Erhaltene Beurteilungen".
+3. Klicken Sie in der Zeile der Person auf :o_icon_o_icon_actions: und wählen Sie "Eigenes Review erstellen".
 
 [zum Seitenanfang ^](#task_peer_review)
 
 
 ## Manuelle Zuweisung von Peer-Reviewer:innen {: #coach_task_peer_review_assign_manually}
 
-Wenn Sie als Betreuer:in bestimmen wollen, wer von wem ein Review erhält, ordnen Sie die Reviewer:innen selbst zu.
+Wenn Sie als Betreuer:in bestimmen wollen, wer von wem ein Review erhält, ordnen Sie die Reviewer:innen selbst zu:
 
-![In der Detailansicht einer Person öffnet der Button "Reviewer:in zuweisen" im Reiter "Erhaltene Beurteilungen" die manuelle Zuordnung: Tab Teilnehmer:innen des Kursbausteins Aufgabe](../assets/course_element_task_peer-review_assign_reviewer_manually_v2_de.png){ class="shadow lightbox" title="Kursbaustein Aufgabe, Betreueransicht, Tab Teilnehmer:innen · 2026.11.03" }
+1. Öffnen Sie im Segment "Teilnehmer:innen" die Person.
+2. Wählen Sie im Schritt "Peer-Review" das Segment "Erhaltene Beurteilungen", um zu bestimmen, wer die Person beurteilt, oder das Segment "Vergebene Beurteilungen", um zu bestimmen, wen die Person beurteilt.
+3. Klicken Sie im Segment "Erhaltene Beurteilungen" auf "Reviewer:in zuweisen", im Segment "Vergebene Beurteilungen" auf "Reviews zuweisen".
+4. Markieren Sie in der Spalte "Zuweisung" die gewünschten Personen und klicken Sie auf "Zuweisung übernehmen".
 
-Im Reiter "Erhaltene Beurteilungen" heisst der Button "Reviewer:in zuweisen", im Reiter "Vergebene Beurteilungen" heisst er "Reviews zuweisen".
+![In der Detailansicht einer Person öffnet der Button "Reviewer:in zuweisen" im Segment "Erhaltene Beurteilungen" die manuelle Zuordnung](../assets/course_element_task_peer-review_assign_reviewer_manually_v2_de.png){ class="shadow lightbox" title="Kursbaustein Aufgabe, Betreueransicht, Segment Teilnehmer:innen · 2026.11.03" }
 
-Eine manuelle Zuweisung ist auch in der Tabelle möglich. Klicken Sie dazu in der Zeile der Person auf das Drei-Punkte-Menü.
+Wollen Sie für mehrere Personen zuweisen, arbeiten Sie direkt in der Liste im Segment "Workflow": Klicken Sie im Schritt "Peer-Review" in der Zeile der Person auf :o_icon_o_icon_actions: und wählen Sie "Reviewer:in zuweisen" oder "Reviews zuweisen".
 
 
 [zum Seitenanfang ^](#task_peer_review)
@@ -162,17 +169,17 @@ Eine manuelle Zuweisung ist auch in der Tabelle möglich. Klicken Sie dazu in de
 
 OpenOlat ordnet Peer-Reviewer:innen auch automatisch zu, nach den eingestellten Regeln, zum Beispiel der Anzahl Reviews je Person. Manuelle Zuordnungen, die Betreuer:innen schon getroffen haben, berücksichtigt OpenOlat bei den übrigen Zuordnungen.
 
-Die automatische Zuordnung lösen Kursbesitzer:innen oder Betreuer:innen im Tab "Workflow" mit dem Button "Review-Zuweisung auslösen" aus.
+Die automatische Zuordnung lösen Kursbesitzer:innen oder Betreuer:innen im Segment "Workflow" im Schritt "Peer-Review" mit dem Button "Review-Zuweisung auslösen" aus.
 
-![Der Block Konfiguration nennt Anzahl Reviews und Review-Form; der Button "Review-Zuweisung auslösen" startet die Zuordnung: Segment Peer-Review im Tab Workflow der Betreueransicht](../assets/course_element_task_peer-review_assign_reviewer_automatically_v2_de.png){ class="shadow lightbox" title="Kursbaustein Aufgabe, Betreueransicht, Tab Workflow · 2026.11.03" }
-
-!!! info "Wichtig"
-
-    Damit auch Betreuer:innen die automatische Review-Zuweisung auslösen können, müssen Kursbesitzer:innen im Tab "Rückgabe und Feedback" unter [Auslösung automatische Review-Zuweisung](#peer_review_permissions) die Option "Betreuer:innen" gewählt haben.
+![Der Block Konfiguration nennt Anzahl Reviews und Review-Form; der Button "Review-Zuweisung auslösen" startet die Zuordnung](../assets/course_element_task_peer-review_assign_reviewer_automatically_v2_de.png){ class="shadow lightbox" title="Kursbaustein Aufgabe, Schritt Peer-Review im Segment Workflow · 2026.11.03" }
 
 !!! info "Wichtig"
 
-    Der Button "Review-Zuweisung auslösen" bleibt nach einer Zuweisung verfügbar, weil später noch Teilnehmende hinzukommen oder eine Verlängerung erhalten können.
+    Damit auch Betreuer:innen die automatische Review-Zuweisung auslösen können, müssen Kursbesitzer:innen im Kurseditor im Tab "Rückgabe und Feedback" unter [Auslösung automatische Review-Zuweisung](#peer_review_permissions) die Option "Betreuer:innen" gewählt haben.
+
+!!! info "Wichtig"
+
+    Kommen später noch Teilnehmende hinzu oder erhalten sie eine Verlängerung, klicken Sie erneut auf "Review-Zuweisung auslösen".
 
 
 

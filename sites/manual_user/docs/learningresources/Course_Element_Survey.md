@@ -86,31 +86,31 @@ As soon as someone has opened the form, you can only change the form in the cour
 
 ### View {: #view}
 
-What owners, coaches and participants see when the editor is closed depends on the user rights in the tab "Survey". If a group of persons may fill in the questionnaire ("Participation by"), it first sees the questionnaire. Once the person has filled in the questionnaire, the course element shows the evaluation of the survey, provided that the results are visible for their group of persons.
+What owners, coaches and participants see when the editor is closed depends on the user rights in the tab "Survey". If a group of persons may fill in the questionnaire ("Participation by"), it first sees the questionnaire. Once the person has filled in the questionnaire, the course element shows the [evaluation of the survey](#view_survey_results), provided that the results are visible for their group of persons.
 
-![Tab Overview with figures and a bar chart with the average per question, above it the buttons Print, Export PDF and Export Excel](assets/course_element_survey_results_v1_en.png){ class="shadow lightbox" title="Evaluation in the course element Survey · 2026.11.03" }
-
-If a group of persons (for example participants) may fill in the survey but may not see the results, this message appears *after* filling it in:
+If a group of persons (for example participants) only has the right to fill in the survey, this message appears *after* filling it in:
 
 ![Message "Survey finished, You have already finished this survey. Thank you for your participation."](assets/course_element_survey_completed_v1_en.png){ class="shadow lightbox" title="Course element Survey after filling in · 2026.11.03" }
 
-Each person fills in a survey only once. After submitting, the answers can no longer be changed, OpenOlat points this out. If you do not want to submit the questionnaire yet, save your answers with "Quick save".
+Each person fills in a survey once. The answers are final once submitted, OpenOlat points this out. Anyone who wants to submit the questionnaire later saves the answers with "Quick save".
 
-If a group of persons may neither fill in the questionnaire nor see the results, the message "No access" appears.
+Groups of persons without these two rights see the message "No access".
 
 ### View the results of a survey {: #view_survey_results}
 
-The following tabs show the evaluation to the authorised persons:
+Anyone who may see the results evaluates the survey in four segments. These are buttons that appear side by side above the evaluation. The active segment is highlighted, and a click on another one switches the view below.
 
-**Overview**: how many persons have filled in the questionnaire, the submission period and the processing time. Depending on the question type, the tab shows further key figures.
+![Segment Overview with figures and a bar chart with the average per question, above it the buttons Print, Export PDF and Export Excel](assets/course_element_survey_results_v1_en.png){ class="shadow lightbox" title="Evaluation in the course element Survey · 2026.11.03" }
 
-**Tables**: the individual questions and answers, for rubrics with further statistical evaluations. You can also download free texts as an Excel table.
+**Overview**: how many persons have filled in the questionnaire, the submission period and the processing time. Depending on the question type, the segment shows further key figures.
+
+**Tables**: the individual questions and answers, for questions with a rating scale (rubrics) with further statistical evaluations. You can also download free texts as an Excel table.
 
 **Diagrams**: a graphical representation of the individual questions.
 
 **Individual forms**: the complete, anonymously filled-in questionnaires of individual persons.
 
-With "Print", "Export PDF" and "Export Excel" you print the contents of the four tabs or download them.
+With "Print", "Export PDF" and "Export Excel" you print the contents of the four segments or download them.
 
 **Further areas for viewing the results**
 

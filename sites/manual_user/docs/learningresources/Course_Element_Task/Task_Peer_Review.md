@@ -107,7 +107,7 @@ In the steps "Peer review - Awarded ratings" and "Peer review - Received ratings
 
 ![Awarded ratings and received ratings stand in two steps; the received ratings show the overall assessment, the number of reviewers and each rating: course element Task in the participants' view](../assets/course_element_task_participant_peer2_v2_en.png){ class="shadow lightbox" title="Course element Task, participants' view · 2026.11.03" }
 
-In the step "Peer review - Received ratings", the button "View all assessments" in the "Assessments" area opens all received ratings in a window. For each rubric, a table there shows how the reviewers rated each criterion. Above the table on the right are two buttons: With "Radar diagram" :o_icon_o_icon_radar_chart: you switch to a diagram, with "Table view" :o_icon_o_icon_table: back to the table. It shows at a glance on which criteria the reviewers judge alike and on which they do not. The buttons show only the icon; you see their name when you point at them with the mouse. How to read the diagram is described under [Compare ratings in the radar diagram](../Form_Element_Rubric.md#rubric_radar). Coaches open the same view in the tab "Ratings received" (see [Supervise peer review](#coach_task_peer_review_supervise)) in the three-dot menu with "Show ratings".
+In the step "Peer review - Received ratings", the button "View all assessments" in the "Assessments" area opens all received ratings in a window. For each rubric, a table there shows how the reviewers rated each criterion. Above the table on the right are two buttons: With "Radar diagram" :o_icon_o_icon_radar_chart: you switch to a diagram, with "Table view" :o_icon_o_icon_table: back to the table. The radar diagram shows at a glance on which criteria the reviewers judge alike and on which they judge differently. The buttons show only the icon; you see their name when you point at them with the mouse. How to read the diagram is described under [Compare ratings in the radar diagram](../Form_Element_Rubric.md#rubric_radar).
 
 ![Radar diagram with one coloured area per reviewer. Where the areas cross, the two judge differently; at the top right the switch between table and diagram](../assets/form_element_rubric_radar_v1_en.png){ class="shadow lightbox" title="Peer review, window Rating - All reviewers · 2026.12.09" }
 
@@ -118,18 +118,18 @@ In the step "Peer review - Received ratings", the button "View all assessments" 
 
 ## Supervise peer review {: #coach_task_peer_review_supervise}
 
-Course owners define the procedure of the peer review. Your options as a coach depend on it:
+Course owners define the procedure of the peer review. Your options as a coach depend on it. Several buttons appear side by side above the view of the course element: the segments, among them "Participants" and "Workflow". The active segment is highlighted, and a click on another one switches the view below.
 
-* In the tab "Workflow", the step "Peer review" shows the status of all peer reviews, with the lists "Awarded ratings" and "Ratings received".
-* In the tab "Participants" you open a person. In the step "Peer review", the tabs "Awarded ratings" and "Ratings received" show their reviews with status.
-* You also assign reviewers manually, see [Manual assignment of peer reviewers](#coach_task_peer_review_assign_manually).
+* In the segment "Workflow", the step "Peer review" shows the status of all peer reviews, with the lists "Awarded ratings" and "Received ratings".
+* In the segment "Participants" you open a person. In the step "Peer review", the segments "Awarded ratings" and "Ratings received" show their reviews with status. You open all received ratings side by side in the segment "Ratings received" via :o_icon_o_icon_actions: with "Show ratings", as a table or as a [radar diagram](#process_task_view_reviews).
 
-![The tabs "Awarded ratings" and "Ratings received" show the reviewers, the assessment and its status per person; "Assign reviewer" opens the manual allocation: step Peer review in the coach view](../assets/course_element_task_coach_peer1_v2_en.png){ class="shadow lightbox" title="Course element Task, coach view, detail view of a person · 2026.11.03" }
+![The segments "Awarded ratings" and "Ratings received" show the reviewers, the assessment and its status per person; "Assign reviewer" opens the manual allocation](../assets/course_element_task_coach_peer1_v2_en.png){ class="shadow lightbox" title="Course element Task, coach view, detail view of a person · 2026.11.03" }
 
+You also assign reviewers by hand, see [Manual assignment of peer reviewers](#coach_task_peer_review_assign_manually).
 
 !!! note "Note"
 
-    Coaches only see groups in which they themselves are members. If members of other groups review, the evaluations of these participants are not fully visible to coaches.
+    Coaches only see groups in which they themselves are members. If members of other groups review, coaches see only part of the ratings of these participants.
 
 [To the top of the page ^](#task_peer_review)
 
@@ -138,20 +138,27 @@ Course owners define the procedure of the peer review. Your options as a coach d
 
 As a coach, you create a review of your own as soon as a person has submitted, even before the submission deadline expires.
 
-The "Peer review time period" that course owners set in the "Workflow" tab does not apply to coaches: they create their own review also before the start and after the end of the period. To do so, open the person, in the step "Peer review" the tab "Ratings received", and in the row of the person under "More actions" the entry "Create your own review".
+The "Peer review time period" that course owners set in the tab "Workflow" of the course editor applies to the participants. You create your own review also before the start and after the end of the period:
+
+1. Open the person in the segment "Participants".
+2. In the step "Peer review", select the segment "Ratings received".
+3. In the row of the person, click on :o_icon_o_icon_actions: and select "Create your own review".
 
 [To the top of the page ^](#task_peer_review)
 
 
 ## Manual assignment of peer reviewers {: #coach_task_peer_review_assign_manually}
 
-If you as a coach want to determine who receives a review from whom, you assign the reviewers yourself.
+If you as a coach want to determine who receives a review from whom, you assign the reviewers yourself:
 
-![In the detail view of a person, the button "Assign reviewer" in the tab "Ratings received" opens the manual allocation: tab Participants of the course element Task](../assets/course_element_task_peer-review_assign_reviewer_manually_v1_en.png){ class="shadow lightbox" title="Course element Task, coach view, tab Participants · 2026.11.03" }
+1. Open the person in the segment "Participants".
+2. In the step "Peer review", select the segment "Ratings received" to determine who rates the person, or the segment "Awarded ratings" to determine whom the person rates.
+3. Click on "Assign reviewer" in the segment "Ratings received", or on "Assign reviews" in the segment "Awarded ratings".
+4. Tick the desired persons in the column "Assignment" and click on "Apply assignment".
 
-In the tab "Ratings received" the button is called "Assign reviewer", in the tab "Awarded ratings" it is called "Assign reviews".
+![In the detail view of a person, the button "Assign reviewer" in the segment "Ratings received" opens the manual allocation](../assets/course_element_task_peer-review_assign_reviewer_manually_v1_en.png){ class="shadow lightbox" title="Course element Task, coach view, segment Participants · 2026.11.03" }
 
-A manual assignment is also possible in the table. To do this, click on the three-dot menu in the row of the person.
+If you want to assign for several persons, work directly in the list in the segment "Workflow": in the step "Peer review", click on :o_icon_o_icon_actions: in the row of the person and select "Assign reviewer" or "Assign reviews".
 
 [To the top of the page ^](#task_peer_review)
 
@@ -160,18 +167,18 @@ A manual assignment is also possible in the table. To do this, click on the thre
 
 OpenOlat also assigns peer reviewers automatically, according to the set rules, for example the number of reviews per person. Manual assignments that coaches have already made are taken into account by OpenOlat in the remaining assignments.
 
-Course owners or coaches trigger the automatic assignment in the tab "Workflow" with the button "Trigger review assignment".
+Course owners or coaches trigger the automatic assignment in the segment "Workflow", in the step "Peer review", with the button "Trigger review assignment".
 
-![The block Configuration states number of reviews and review form; the button "Trigger review assignment" starts the allocation: segment Peer review in the tab Workflow of the coach view](../assets/course_element_task_peer-review_assign_reviewer_automatically_v1_en.png){ class="shadow lightbox" title="Course element Task, coach view, tab Workflow · 2026.11.03" }
-
-!!! info "Important"
-
-    In order for coaches to be able to trigger the automatic review assignment, course owners must have selected the option "Coach" under [Trigger of automatic review assignment](#peer_review_permissions) in the tab "Revisions and feedback".
-
+![The block Configuration states number of reviews and review form; the button "Trigger review assignment" starts the allocation](../assets/course_element_task_peer-review_assign_reviewer_automatically_v1_en.png){ class="shadow lightbox" title="Course element Task, step Peer review in the segment Workflow · 2026.11.03" }
 
 !!! info "Important"
 
-    The button "Trigger review assignment" remains available after an assignment, because participants can still join later or receive an extension.
+    In order for coaches to be able to trigger the automatic review assignment, course owners must have selected the option "Coach" under [Trigger of automatic review assignment](#peer_review_permissions) in the tab "Revisions and feedback" of the course editor.
+
+
+!!! info "Important"
+
+    If participants join later or receive an extension, click on "Trigger review assignment" again.
 
 
 [To the top of the page ^](#task_peer_review)

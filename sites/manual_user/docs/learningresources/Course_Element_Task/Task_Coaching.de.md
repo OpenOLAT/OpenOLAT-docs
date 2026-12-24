@@ -2,14 +2,14 @@
 
 Diese Seite richtet sich an Betreuer:innen und Kursbesitzer:innen. Sie beschreibt, wie Sie im [Kursbaustein "Aufgabe"](index.de.md) den Stand aller Teilnehmenden überblicken, die Zuweisung der Aufgaben und die Abgaben kontrollieren und eine Abgabe erneut öffnen. Wie Sie ein Peer-Review betreuen, beschreibt die Seite [Aufgabe mit Peer-Review](Task_Peer_Review.de.md), wie Sie Abgaben bewerten, die Seite [Aufgaben bewerten](../Assess_tasks.de.md).
 
-Sie arbeiten bei geschlossenem Kurseditor direkt im Kursbaustein. Der Tab "Teilnehmer:innen" listet die Teilnehmenden mit dem Schritt, in dem sie sich befinden:<br>
-`Kurs > "Titel des Kursbausteins" > Tab "Teilnehmer:innen"`
+Sie arbeiten bei geschlossenem Kurseditor direkt im Kursbaustein. Über seiner Ansicht stehen mehrere Schaltflächen nebeneinander, die Segmente, zum Beispiel "Übersicht" und "Teilnehmer:innen". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter. Das Segment "Teilnehmer:innen" listet die Teilnehmenden mit dem Schritt, in dem sie sich befinden:<br>
+`Kurs > "Titel des Kursbausteins" > Segment "Teilnehmer:innen"`
 
 Aufgaben bewerten und Abgaben herunterladen können Sie auch im Bewertungswerkzeug des Kurses, siehe [Aufgaben und Gruppenaufgaben bewerten](../Assessing_tasks_and_group_tasks.de.md).
 
 !!! note "Quick Links: Aufgabe betreuen"
 
-    * [Tab "Teilnehmer:innen"](#coach_overview)
+    * [Teilnehmer:innen](#coach_overview)
     * [Zuweisung der Aufgaben kontrollieren](#coach_task_peer_review_check_assingment)
     * [Abgabe kontrollieren](#coach_task_peer_review_check_delivery)
     * [Abgabe erneut öffnen und Feedback-Dokumente ändern](#coach_task_reopen_submission)
@@ -23,21 +23,26 @@ Aufgaben bewerten und Abgaben herunterladen können Sie auch im Bewertungswerkze
     * [Rubrik-Bewertung durch Betreuer:innen](Task_Peer_Review.de.md#coach_task_peer_review_expert)
     * [Bewertung der Aufgabe](Task_Peer_Review.de.md#coach_task_peer_review_evaluate)
 
-## Tab "Teilnehmer:innen" {: #coach_overview}
+## Teilnehmer:innen {: #coach_overview}
 
-Im Tab "Teilnehmer:innen" sehen Sie auf einen Blick, in welchem Schritt jede Person steht und wo eine Aktion von Ihnen nötig ist. Von hier aus öffnen Sie eine einzelne Person oder bearbeiten mehrere Personen auf einmal.
+Im Segment "Teilnehmer:innen" sehen Sie auf einen Blick, in welchem Schritt jede Person steht und, am Symbol :o_icon_o_icon_info:, wo eine Aktion von Ihnen nötig ist. Von hier aus öffnen Sie eine einzelne Person oder bearbeiten mehrere Personen auf einmal.
 
-Neben "Teilnehmer:innen" zeigt der Kursbaustein immer den Tab "Übersicht", beim Kursbaustein "Aufgabe" zusätzlich den Tab "Workflow". Je nach Konfiguration kommen weitere Tabs dazu:
+![Spalte "Schritt" zeigt je Person den erreichten Schritt des Workflows, das Info-Symbol markiert die Personen, bei denen eine Aktion von Ihnen nötig ist](../assets/task_coaching_participants_v1_de.png){ class="shadow lightbox" title="Kursbaustein Aufgabe, Segment Teilnehmer:innen · 2026.11.30" }
 
-* **Verwalten**: wenn im [Tab "Workflow"](Task_Setup.de.md#workflow) des Kurseditors die Aufgabenstellung oder die Musterlösung eingeschaltet ist. Kursbesitzer:innen sehen den Tab dann immer, Betreuer:innen nur mit der Option "Betreuer:innen können Dokumente hinzufügen und bearbeiten" unter ["Dokumente Konfiguration"](Task_Setup.de.md#workflow_documents_configuration).
+Neben "Teilnehmer:innen" zeigt der Kursbaustein immer das Segment "Übersicht", beim Kursbaustein "Aufgabe" zusätzlich das Segment "Workflow" mit einer Liste der Personen je Schritt. Je nach Konfiguration kommen weitere Segmente dazu:
+
+* **Verwalten**: wenn im [Tab "Workflow"](Task_Setup.de.md#workflow) des Kurseditors die Aufgabenstellung oder die Musterlösung eingeschaltet ist. Kursbesitzer:innen sehen das Segment dann immer, Betreuer:innen mit der Option "Betreuer:innen können Dokumente hinzufügen und bearbeiten" unter ["Dokumente Konfiguration"](Task_Setup.de.md#workflow_documents_configuration).
 * **Erinnerungen**, im Lernpfadkurs "Erinnerungen & To-dos": für Kursbesitzer:innen. Hier richten sie Erinnerungen zu diesem Kursbaustein ein.
-* **Badges**: wenn im Kurs Badges vergeben werden.
+* **Badges**: wenn im Kurs Badges vergeben werden. Betreuer:innen sehen das Segment, wenn der Kurs ihnen die Vergabe von Badges erlaubt.
 
-Reiter über der Liste grenzen die Personen ein. "Favoriten" zeigt die Personen, die Sie als Favoriten markiert haben, "Alle" zeigt alle. Im Lernpfadkurs blendet "Relevant" die Personen aus, die vom Kursbaustein ausgenommen sind, und "Ausgenommen" zeigt genau diese. In herkömmlichen Kursen erscheint "Relevant", sobald Einträge "Aus Teilnehmer:innenansicht" vorliegen, und blendet diese aus. Ist die [Zuweisung Betreuende/Teilnehmende](Task_Setup.de.md#workflow_coaching) eingeschaltet, zeigt "Mir zugewiesen" die Personen, die Sie betreuen.
+Reiter über der Liste grenzen die Personen ein:
 
-![Spalte "Schritt" zeigt je Person den erreichten Schritt des Workflows, das Info-Symbol markiert die Personen, bei denen eine Aktion von Ihnen nötig ist](../assets/task_coaching_participants_v1_de.png){ class="shadow lightbox" title="Kursbaustein Aufgabe, Tab Teilnehmer:innen · 2026.11.30" }
+* **Favoriten**: die Personen, die Sie als Favoriten markiert haben.
+* **Alle**: alle Personen.
+* **Relevant** und **Ausgenommen**: Im Lernpfadkurs zeigt "Relevant" die Personen, für die der Kursbaustein im Tab "Lernpfad" des Kurseditors obligatorisch oder freiwillig ist, "Ausgenommen" die übrigen. In herkömmlichen Kursen erscheint "Relevant", sobald Kursbesitzer:innen oder Betreuer:innen den Kurs in der Rolle "Teilnehmer:innenansicht" ausprobiert haben, und blendet deren Einträge aus.
+* **Mir zugewiesen**: die Personen, die Sie betreuen, wenn die [Zuweisung Betreuende/Teilnehmende](Task_Setup.de.md#workflow_coaching) eingeschaltet ist.
 
-Beim [Kursbaustein "Gruppenaufgabe"](../Course_Element_Grouptask.de.md#tab_assessment) listet der Tab "Teilnehmer:innen" Gruppen statt Personen, mit den Spalten "Schritt" und "Abgabedatum".
+Beim [Kursbaustein "Gruppenaufgabe"](../Course_Element_Grouptask.de.md#assess_course_view) listet das Segment "Teilnehmer:innen" Gruppen statt Personen, mit den Spalten "Schritt" und "Abgabedatum".
 
 ### Spalten {: #coach_overview_columns}
 
@@ -60,12 +65,12 @@ Mit Klick auf eine Person öffnen Sie ihren Workflow. Dort laden Sie je nach Kon
 Um mehrere Personen auf einmal zu bearbeiten, wählen Sie die Zeilen aus. Über der Liste erscheinen dann die Aktionen, die zur Konfiguration der Aufgabe passen:
 
 * **Bewertung abschliessen**: schliesst die Bewertung der gewählten Personen ab.
-* **Freigeben** und **Freigabe zurückziehen**: machen die Bewertung für die gewählten Personen sichtbar oder verbergen sie wieder. Betreuer:innen sehen beide Aktionen, solange Kursbesitzer:innen ihnen im [Abschnitt Berechtigungen](../Course_Settings_Assessment/index.de.md#section_assessment_rights) "Bewertung freigeben" nicht entziehen; in einem neuen Kurs ist die Option eingeschaltet.
+* **Freigeben** und **Freigabe zurückziehen**: machen die Bewertung für die gewählten Personen sichtbar oder verbergen sie wieder. Betreuer:innen sehen beide Aktionen, wenn ihnen der Kurs im [Abschnitt Berechtigungen](../Course_Settings_Assessment/index.de.md#section_assessment_rights) "Bewertung freigeben" erlaubt; in einem neuen Kurs ist die Option eingeschaltet.
 * **Verlängern**: verschiebt die Fristen der gewählten Personen. Die Aktion steht bei festen Fristen bereit. Bei einem [relativen Datum](Task_Setup.de.md#workflow_relative_dates) verlängern Sie je Person über :o_icon_o_icon_actions:.
 * **Resultate exportieren**: lädt die Dokumente der gewählten Personen als ZIP-Datei herunter.
 * **E-Mail**: schreibt den gewählten Personen eine E-Mail.
 
-![Nach Auswahl einer Zeile stehen über der Liste "Bewertung abschliessen", "Freigeben", "Freigabe zurückziehen", "Verlängern", "Resultate exportieren" und "E-Mail" bereit](../assets/task_coaching_bulk_actions_v1_de.png){ class="shadow lightbox" title="Kursbaustein Aufgabe, Tab Teilnehmer:innen, Aktionen nach Zeilenauswahl · 2026.11.30" }
+![Nach Auswahl einer Zeile stehen über der Liste "Bewertung abschliessen", "Freigeben", "Freigabe zurückziehen", "Verlängern", "Resultate exportieren" und "E-Mail" bereit](../assets/task_coaching_bulk_actions_v1_de.png){ class="shadow lightbox" title="Kursbaustein Aufgabe, Segment Teilnehmer:innen, Aktionen nach Zeilenauswahl · 2026.11.30" }
 
 Alle Abgaben auf einmal laden Sie mit dem Button "Resultate exportieren" oberhalb der Reiter herunter. Die ZIP-Datei enthält je Person einen Unterordner, benannt nach Nachname, Vorname und Benutzername. Dazu kommt ein Excel-Report: Er führt für jeden eingeschalteten Schritt des Workflows eine eigene Datumsspalte, also genau für die Schritte, welche die Spalte "Schritt" anzeigt. Ist die Zuweisung Betreuende/Teilnehmende eingeschaltet, nennt der Report zudem die zugewiesene betreuende Person. Die einzelnen Spalten sind unter [Excel-Report der Resultate](../Assessing_tasks_and_group_tasks.de.md#results_export) beschrieben. Der Button "Statistik" daneben öffnet die Statistik des Kursbausteins.
 
@@ -113,22 +118,25 @@ Rund um die Abgabefrist prüfen Sie, ob die Abgaben vollständig und rechtzeitig
 
 Eine Person hat aus Versehen abgegeben, oder Sie möchten bei einer abgeschlossenen Aufgabe die Feedback-Dokumente im Schritt "Rückgabe und Feedback" ändern. In beiden Fällen öffnen Sie die Abgabe der Person wieder.
 
-"Abgabe erneut öffnen" steht bereit, solange die Abgabefrist der Person läuft oder keine Abgabefrist gesetzt ist. Ist die Frist abgelaufen, setzen Sie zuerst mit "Verlängern" eine neue Abgabefrist für die Person. Liegt sie in der Zukunft, öffnet OpenOlat die Abgabe beim Speichern selbst wieder, und die Schritte 2 und 3 entfallen.
+"Abgabe erneut öffnen" steht bereit, solange die Abgabefrist der Person läuft oder keine Abgabefrist gesetzt ist. Ist die Frist abgelaufen, setzen Sie zuerst eine neue Abgabefrist für die Person: in der Liste über :o_icon_o_icon_actions: am Ende der Zeile mit "Verlängern". Liegt die neue Frist in der Zukunft, öffnet OpenOlat die Abgabe beim Speichern selbst wieder. Um Feedback-Dokumente zu ändern, öffnen Sie dann die Person und fahren mit Schritt 4 fort.
 
-1. Klicken Sie im Tab "Teilnehmer:innen" auf die Person.
+1. Klicken Sie im Segment "Teilnehmer:innen" auf die Person.
 2. Klicken Sie im Schritt "Abgabe" auf "Abgabe erneut öffnen".
 3. Bestätigen Sie die Meldung mit "Ok". Die eingereichten Dokumente sind danach für Sie nicht mehr zugänglich, die Person kann sie bearbeiten und muss sie erneut abgeben. Hat die Person aus Versehen abgegeben, sind Sie hier fertig.
 
     ![Meldung nennt vor dem Bestätigen die Folgen des erneuten Öffnens: Dokumente für Sie nicht mehr zugänglich, erneute Abgabe nötig, Abgabefrist prüfen](../assets/task_coaching_reopen_submission_v1_de.png){ class="shadow lightbox" title="Kursbaustein Aufgabe, Dialog Abgabe erneut öffnen · 2026.11.30" }
 
-4. Um Feedback-Dokumente zu ändern, klicken Sie im Schritt "Abgabe" auf "Dokument(e) einziehen" und bestätigen die Meldung. Die Dokumente der Person stehen Ihnen wieder zur Verfügung, und die Aufgabe geht in den Schritt "Rückgabe und Feedback".
+4. Um Feedback-Dokumente zu ändern, klicken Sie im Schritt "Abgabe" auf "Dokument(e) einziehen" und bestätigen die Meldung. Die Dokumente der Person stehen Ihnen wieder zur Verfügung, und die Aufgabe geht in den Schritt "Rückgabe und Feedback", der in der Liste "Feedback" heisst.
 5. Bearbeiten, ersetzen, ergänzen oder löschen Sie im Schritt "Rückgabe und Feedback" die Feedback-Dokumente.
 
 Mit "Dokument(e) einziehen" ist die Abgabe wieder geschlossen. Eine verlängerte Abgabefrist bleibt für die Person eingetragen; mit "Verlängern" setzen Sie sie bei Bedarf auf den ursprünglichen Wert zurück.
 
 !!! warning "Achtung"
 
-    Zwischen dem erneuten Öffnen und dem Einziehen kann die Person ihre Dokumente bearbeiten und abgeben. Soll sie das nicht, sperren Sie in einem herkömmlichen Kurs den Kursbaustein vorher mit der Option "Für Teilnehmende gesperrt": `Kurs > Administration > Kurseditor > "Titel des Kursbausteins" > Tab "Sichtbarkeit"`. Die Sperre gilt für alle Teilnehmenden; heben Sie sie nach dem Ändern wieder auf. Den [Tab "Sichtbarkeit"](../General_Configuration_of_Course_Elements.de.md#access) gibt es nur in herkömmlichen Kursen, im Lernpfadkurs ziehen Sie die Dokumente gleich nach dem erneuten Öffnen ein.
+    Zwischen dem erneuten Öffnen und dem Einziehen kann die Person ihre Dokumente bearbeiten und abgeben. Soll sie das nicht, gehen Sie je nach Kursart so vor:
+
+    * **Lernpfadkurs**: Ziehen Sie die Dokumente gleich nach dem erneuten Öffnen ein.
+    * **Herkömmlicher Kurs**: Sperren Sie den Kursbaustein vorher im [Tab "Sichtbarkeit"](../General_Configuration_of_Course_Elements.de.md#access) mit der Option "Für Teilnehmende gesperrt": `Kurs > Administration > Kurseditor > "Titel des Kursbausteins" > Tab "Sichtbarkeit"`. Die Sperre gilt für alle Teilnehmenden; heben Sie sie nach dem Ändern wieder auf.
 
 [zum Seitenanfang ^](#coach_task)
 

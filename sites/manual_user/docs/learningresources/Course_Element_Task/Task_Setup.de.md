@@ -71,7 +71,7 @@ Im Tab "Lernpfad" wird auch definiert, welches Kriterium erfüllt sein muss, dam
 
 ## Tab "Workflow"  {: #workflow}
 
-Im Tab "Workflow" legen Sie fest, aus welchen Schritten die Aufgabe besteht. Soll eine konkrete Aufgabenstellung im Kursbaustein hinterlegt werden, oder finden die Teilnehmenden die Aufgabe woanders? Sollen sie ein Dokument abgeben? Soll es ein Feedback von Betreuenden oder ein Peer-Review geben, und dürfen die Teilnehmenden ihre Abgabe überarbeiten? Soll eine Musterlösung bereitstehen? Soll eine Bewertung mit Punkten oder Bestanden möglich sein? Sollen bestimmte Teilnehmende von bestimmten Betreuenden bewertet werden? Schalten Sie die Schritte ein, die Sie benötigen, und konfigurieren Sie danach die zugehörigen Tabs.
+Im Tab "Workflow" legen Sie fest, aus welchen Schritten die Aufgabe besteht. Soll eine konkrete Aufgabenstellung im Kursbaustein hinterlegt werden, oder finden die Teilnehmenden die Aufgabe woanders? Sollen sie ein Dokument abgeben? Soll es ein Feedback von Betreuenden oder ein Peer-Review geben, und dürfen die Teilnehmenden ihre Abgabe überarbeiten? Soll eine Musterlösung bereitstehen? Soll eine Bewertung mit Punkten oder Bestanden möglich sein? Sollen bestimmte Teilnehmende von bestimmten Betreuenden bewertet werden? Schalten Sie die Schritte ein, die Sie benötigen, und konfigurieren Sie danach die zugehörigen Tabs. Welche Optionen vorausgewählt sind, legen Systemadministrator:innen in der System-Administration fest: `Administration > Module > Kursbausteine`
 
 !!! tip "Tipp"
 
@@ -161,29 +161,22 @@ Wählen Sie hier, ob Teilnehmende über die Zuweisung zu einer betreuenden Perso
 
 ### Tabelle "Zuweisung Betreuende/Teilnehmende" [:octicons-tag-16:{ title="ab Release 17.2.1 (OO-6698)" }](https://track.frentix.com/issue/OO-6698) {: #coach_assignment_table}
 
-Die Personen ordnen Kursbesitzer:innen bei geschlossenem Kurseditor zu: `Kurs > "Titel des Kursbausteins" > Tab "Teilnehmer:innen" > Button "Zuweisung Betreuende/Teilnehmende"`.
+Ist beim Kursbaustein "Aufgabe" die Zuweisung Betreuende/Teilnehmende aktiviert, ordnen Kursbesitzer:innen die Personen bei geschlossenem Kurseditor zu: `Kurs > "Titel des Kursbausteins" > Segment "Teilnehmer:innen" > Button "Zuweisung Betreuende/Teilnehmende"`. Bei der [Gruppenaufgabe](../Course_Element_Grouptask.de.md) ergibt sich die Zuordnung aus der Betreuung der Gruppe.
 
-Die Tabelle ist eine Matrix: Jede Zeile ist eine teilnehmende Person, jede Spalte eine zur Auswahl stehende betreuende Person, dazu die Spalte "Nicht zugewiesen". Sie setzen die Zuordnung, indem Sie in der Zeile den Punkt in der gewünschten Spalte wählen. Hinter jedem Namen steht in Klammern, wie viele Personen dieser Betreuerin oder diesem Betreuer aktuell zugewiesen sind. So erkennen Sie eine ungleiche Verteilung auf einen Blick. Gespeichert ist die Zuordnung erst mit "Zuweisung übernehmen".
+Die Tabelle ist eine Matrix: Jede Zeile ist eine teilnehmende Person, jede Spalte eine zur Auswahl stehende betreuende Person, dazu die Spalte "Nicht zugewiesen". Sie setzen die Zuordnung, indem Sie in der Zeile den Punkt in der gewünschten Spalte wählen. Hinter jedem Namen steht in Klammern, wie viele Personen dieser Betreuerin oder diesem Betreuer aktuell zugewiesen sind. So erkennen Sie eine ungleiche Verteilung auf einen Blick. Speichern Sie die Zuordnung mit "Zuweisung übernehmen".
 
-Über "Nicht zugewiesene zufällig zuweisen" verteilt OpenOlat alle noch offenen Personen automatisch. Die Reiter "Alle" und "Nicht zugewiesen" sowie die Filter "Teilnehmer:innen" und "Betreuer:in" grenzen die Liste ein. Gehören dem Kurs Gruppen oder Curriculum-Elemente an, kommt der Filter "Gruppen" hinzu.
+Über "Nicht zugewiesene zufällig zuweisen" verteilt OpenOlat alle noch offenen Personen automatisch. Die Reiter "Alle" und "Nicht zugewiesen" sowie die Filter "Teilnehmer:innen" und "Betreuer:in" grenzen die Liste ein. Gehören dem Kurs Gruppen oder Curriculum-Elemente aus dem Course Planner an, kommt der Filter "Gruppen" hinzu.
 
-![Eine Matrix ordnet jede teilnehmende Person einer betreuenden Person zu, in Klammern die Anzahl Zuweisungen; "Zuweisung übernehmen" speichert die Wahl](../assets/course_element_task_coach_assignment_table_v2_de.png){ class="shadow lightbox" title="Kursbaustein Aufgabe, Tab Teilnehmer:innen, Zuweisung Betreuende/Teilnehmende · 2026.11.03" }
+![Eine Matrix ordnet jede teilnehmende Person einer betreuenden Person zu, in Klammern die Anzahl Zuweisungen; "Zuweisung übernehmen" speichert die Wahl](../assets/course_element_task_coach_assignment_table_v2_de.png){ class="shadow lightbox" title="Kursbaustein Aufgabe, Segment Teilnehmer:innen, Zuweisung Betreuende/Teilnehmende · 2026.11.03" }
 
 !!! note "Hinweis"
 
-    Betreuende sehen den Button "Zuweisung Betreuende/Teilnehmende" nicht. Die Zuordnung ist Kursbesitzer:innen vorbehalten; Betreuende erkennen ihre eigene Zuordnung in der Spalte "Betreuer:in" der Teilnehmerliste.
+    Die Zuordnung ist Kursbesitzer:innen vorbehalten. Betreuende erkennen ihre eigene Zuordnung in der Spalte "Betreuer:in" der Teilnehmerliste.
 
 Zwei Funktionen unterstützen die Arbeit mit grossen Listen:
 
 * **Export**: Über das Export-Symbol rechts über der Tabelle laden Sie die aktuelle Tabellenansicht als Excel-Datei herunter, zum Beispiel als Nachweis der Zuordnung.
 * **Filter speichern**: Eine eingestellte Filterkombination sichern Sie über das Drei-Punkte-Menü rechts neben den Filtern mit "Filter speichern" unter einem eigenen Namen. Der gespeicherte Filter erscheint danach als eigener Reiter und steht beim nächsten Aufruf der Tabelle wieder bereit. [:octicons-tag-16:{ title="ab Release 21.0.2 (OO-9601)" }](https://track.frentix.com/issue/OO-9601)
-
-Der Button erscheint nur beim Kursbaustein Aufgabe und nur, wenn die Zuweisung Betreuende/Teilnehmende aktiviert ist. Bei der [Gruppenaufgabe](../Course_Element_Grouptask.de.md) ergibt sich die Zuordnung aus der Betreuung der Gruppe.
-
-
-!!! info "Hinweis"
-
-    Die im Tab Workflow angezeigten und durch die Autor:innen wählbaren Optionen können Systemadministrator:innen in der System-Administration vorkonfigurieren: `Administration > Module > Kursbausteine`
 
 
 [zum Seitenanfang ^](#create_task)

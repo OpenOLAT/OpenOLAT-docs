@@ -2,14 +2,14 @@
 
 This page is intended for coaches and course owners. It describes how you keep track of all participants in the [course element "Task"](index.md), check the assignment of tasks and the submissions, and reopen a submission. How you supervise a peer review is described on the page [Task with peer review](Task_Peer_Review.md), how you assess submissions on the page [Assess tasks](../Assess_tasks.md).
 
-You work directly in the course element with the course editor closed. The tab "Participants" lists the participants with the step they are in:<br>
-`Course > "Title of the course element" > Tab "Participants"`
+You work directly in the course element with the course editor closed. Several buttons appear side by side above its view: the segments, for example "Overview" and "Participants". The active segment is highlighted, and a click on another one switches the view below. The segment "Participants" lists the participants with the step they are in:<br>
+`Course > "Title of the course element" > Segment "Participants"`
 
 You can also assess tasks and download submissions in the assessment tool of the course, see [Assessing tasks and group tasks](../Assessing_tasks_and_group_tasks.md).
 
 !!! note "Quick links: Supervise a task"
 
-    * [Tab "Participants"](#coach_overview)
+    * [Participants](#coach_overview)
     * [Check assignment of tasks](#coach_task_peer_review_check_assingment)
     * [Check submission](#coach_task_peer_review_check_delivery)
     * [Reopen submission and change feedback documents](#coach_task_reopen_submission)
@@ -23,21 +23,26 @@ You can also assess tasks and download submissions in the assessment tool of the
     * [Rubric assessment by coaches](Task_Peer_Review.md#coach_task_peer_review_expert)
     * [Task assessment](Task_Peer_Review.md#coach_task_peer_review_evaluate)
 
-## Tab "Participants" {: #coach_overview}
+## Participants {: #coach_overview}
 
-In the tab "Participants" you see at a glance which step each person is in and where an action of yours is required. From here you open a single person or process several persons at once.
+In the segment "Participants" you see at a glance which step each person is in and, by the symbol :o_icon_o_icon_info:, where an action of yours is required. From here you open a single person or process several persons at once.
 
-Besides "Participants", the course element always shows the tab "Overview", and for the course element "Task" also the tab "Workflow". Depending on the configuration, further tabs are added:
+![Column "Step" shows the workflow step each person has reached, the info symbol marks the persons for whom an action of yours is required](../assets/task_coaching_participants_v1_en.png){ class="shadow lightbox" title="Course element Task, segment Participants · 2026.11.30" }
 
-* **Manage**: if the task assignment or the sample solution is switched on in the [tab "Workflow"](Task_Setup.md#workflow) of the course editor. Course owners then always see the tab, coaches only with the option "Coaches can add and edit documents" under ["Documents configuration"](Task_Setup.md#workflow_documents_configuration).
+Besides "Participants", the course element always shows the segment "Overview", and for the course element "Task" also the segment "Workflow" with a list of the persons per step. Depending on the configuration, further segments are added:
+
+* **Manage**: if the task assignment or the sample solution is switched on in the [tab "Workflow"](Task_Setup.md#workflow) of the course editor. Course owners then always see the segment, coaches with the option "Coaches can add and edit documents" under ["Documents configuration"](Task_Setup.md#workflow_documents_configuration).
 * **Reminders**, in the learning path course "Reminders & to-dos": for course owners. Here they set up reminders for this course element.
-* **Badges**: if badges are awarded in the course.
+* **Badges**: if badges are awarded in the course. Coaches see the segment if the course allows them to award badges.
 
-Tabs above the list narrow down the persons. "Favorites" shows the persons you have marked as favorites, "All" shows everyone. In the learning path course, "Relevant" hides the persons who are excluded from the course element, and "Excluded" shows exactly these. In conventional courses, "Relevant" appears as soon as entries "From participant view" exist, and hides them. If the [assignment coaches/participants](Task_Setup.md#workflow_coaching) is switched on, "Assigned to me" shows the persons you coach.
+Tabs above the list narrow down the persons:
 
-![Column "Step" shows the workflow step each person has reached, the info symbol marks the persons for whom an action of yours is required](../assets/task_coaching_participants_v1_en.png){ class="shadow lightbox" title="Course element Task, tab Participants · 2026.11.30" }
+* **Favorites**: the persons you have marked as favorites.
+* **All**: all persons.
+* **Relevant** and **Excluded**: In the learning path course, "Relevant" shows the persons for whom the course element is mandatory or optional in the tab "Learning path" of the course editor, "Excluded" the others. In conventional courses, "Relevant" appears as soon as course owners or coaches have tried out the course in the role "Participant view", and hides their entries.
+* **Assigned to me**: the persons you coach, if the [assignment coaches/participants](Task_Setup.md#workflow_coaching) is switched on.
 
-For the [course element "Group task"](../Course_Element_Grouptask.md#tab_assessment), the tab "Participants" lists groups instead of persons, with the columns "Step" and "Submission date".
+For the [course element "Group task"](../Course_Element_Grouptask.md#assess_course_view), the segment "Participants" lists groups instead of persons, with the columns "Step" and "Submission date".
 
 ### Columns {: #coach_overview_columns}
 
@@ -60,12 +65,12 @@ Clicking on a person opens their workflow. There, depending on the configuration
 To process several persons at once, select the rows. The actions that match the configuration of the task then appear above the list:
 
 * **Finalize assessment**: finalizes the assessment of the selected persons.
-* **Release** and **Withdraw release**: make the assessment visible to the selected persons or hide it again. Coaches see both actions as long as course owners do not withdraw "release assessment" from them in the [section User rights](../Course_Settings_Assessment/index.md#section_assessment_rights); in a new course the option is switched on.
+* **Release** and **Withdraw release**: make the assessment visible to the selected persons or hide it again. Coaches see both actions if the course allows them "release assessment" in the [section User rights](../Course_Settings_Assessment/index.md#section_assessment_rights); in a new course the option is switched on.
 * **Extend**: moves the deadlines of the selected persons. The action is available with fixed deadlines. With a [relative date](Task_Setup.md#workflow_relative_dates), you extend per person via :o_icon_o_icon_actions:.
 * **Export results**: downloads the documents of the selected persons as a ZIP file.
 * **E-Mail**: writes an e-mail to the selected persons.
 
-![After selecting a row, "Finalize assessment", "Release", "Withdraw release", "Extend", "Export results" and "E-Mail" are available above the list](../assets/task_coaching_bulk_actions_v1_en.png){ class="shadow lightbox" title="Course element Task, tab Participants, actions after row selection · 2026.11.30" }
+![After selecting a row, "Finalize assessment", "Release", "Withdraw release", "Extend", "Export results" and "E-Mail" are available above the list](../assets/task_coaching_bulk_actions_v1_en.png){ class="shadow lightbox" title="Course element Task, segment Participants, actions after row selection · 2026.11.30" }
 
 You download all submissions at once with the button "Export results" above the tabs. The ZIP file contains a subfolder per person, named after last name, first name and username. It also contains an Excel report: it carries a separate date column for every switched-on step of the workflow, that is exactly for the steps that the column "Step" shows. If the assignment coaches/participants is switched on, the report also names the assigned coach. The individual columns are described under [Excel report of the results](../Assessing_tasks_and_group_tasks.md#results_export). The button "Statistic" next to it opens the statistics of the course element.
 
@@ -115,22 +120,25 @@ Around the submission deadline you check whether the submissions have arrived co
 
 A person has submitted by accident, or you want to change the feedback documents in the step "Return and feedback" of a completed task. In both cases you reopen the submission of the person.
 
-"Reopen submission" is available as long as the submission deadline of the person is running or no submission deadline is set. If the deadline has expired, first set a new submission deadline for the person with "Extend". If it lies in the future, OpenOlat reopens the submission itself when saving, and steps 2 and 3 are not needed.
+"Reopen submission" is available as long as the submission deadline of the person is running or no submission deadline is set. If the deadline has expired, first set a new submission deadline for the person: in the list via :o_icon_o_icon_actions: at the end of the row with "Extend". If the new deadline lies in the future, OpenOlat reopens the submission itself when saving. To change feedback documents, you then open the person and continue with step 4.
 
-1. In the tab "Participants", click on the person.
+1. In the segment "Participants", click on the person.
 2. In the step "Task submission", click on "Reopen submission".
 3. Confirm the message with "Ok". The submitted documents are then no longer accessible to you, the person can edit them and must submit them again. If the person submitted by accident, you are done here.
 
     ![Before you confirm, the message names the consequences of reopening: documents no longer accessible to you, resubmission required, check the submission deadline](../assets/task_coaching_reopen_submission_v1_en.png){ class="shadow lightbox" title="Course element Task, dialog Reopen submission · 2026.11.30" }
 
-4. To change feedback documents, click on "Collect document(s)" in the step "Task submission" and confirm the message. The documents of the person are available to you again, and the task moves to the step "Return and feedback".
+4. To change feedback documents, click on "Collect document(s)" in the step "Task submission" and confirm the message. The documents of the person are available to you again, and the task moves to the step "Return and feedback", which is called "Feedback" in the list.
 5. In the step "Return and feedback", edit, replace, add or delete the feedback documents.
 
 With "Collect document(s)" the submission is closed again. An extended submission deadline remains set for the person; with "Extend" you set it back to the original value if required.
 
 !!! warning "Attention"
 
-    Between reopening and collecting, the person can edit and submit their documents. If they should not, block the course element beforehand in a conventional course with the option "Blocked for participants": `Course > Administration > Course editor > "Title of the course element" > Tab "Visibility"`. The block applies to all participants; remove it again after the change. The [tab "Visibility"](../General_Configuration_of_Course_Elements.md#access) only exists in conventional courses, in the learning path course you collect the documents right after reopening.
+    Between reopening and collecting, the person can edit and submit their documents. If they should not, proceed as follows depending on the type of course:
+
+    * **Learning path course**: Collect the documents right after reopening.
+    * **Conventional course**: Block the course element beforehand in the [tab "Visibility"](../General_Configuration_of_Course_Elements.md#access) with the option "Blocked for participants": `Course > Administration > Course editor > "Title of the course element" > Tab "Visibility"`. The block applies to all participants; remove it again after the change.
 
 [To the top of the page ^](#coach_task)
 

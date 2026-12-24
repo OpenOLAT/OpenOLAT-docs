@@ -87,31 +87,31 @@ Sobald jemand das Formular aufgerufen hat, ändern Sie das Formular im Kurs mit 
 
 ### Ansicht {: #view}
 
-Was Besitzer:innen, Betreuer:innen und Teilnehmende bei geschlossenem Editor sehen, hängt von den Berechtigungen im Tab "Umfrage" ab. Darf eine Personengruppe den Fragebogen ausfüllen ("Teilnahme durch"), sieht sie zuerst den Fragebogen. Hat die Person den Fragebogen ausgefüllt, zeigt der Kursbaustein die Auswertung der Umfrage, sofern die Resultate für ihre Personengruppe sichtbar sind.
+Was Besitzer:innen, Betreuer:innen und Teilnehmende bei geschlossenem Editor sehen, hängt von den Berechtigungen im Tab "Umfrage" ab. Darf eine Personengruppe den Fragebogen ausfüllen ("Teilnahme durch"), sieht sie zuerst den Fragebogen. Hat die Person den Fragebogen ausgefüllt, zeigt der Kursbaustein die [Auswertung der Umfrage](#view_survey_results), sofern die Resultate für ihre Personengruppe sichtbar sind.
 
-![Tab Übersicht mit Kennzahlen und einem Balkendiagramm mit dem Durchschnitt je Frage, darüber die Buttons Drucken, Export PDF und Export Excel](assets/course_element_survey_results_v1_de.png){ class="shadow lightbox" title="Auswertung im Kursbaustein Umfrage · 2026.11.03" }
-
-Darf eine Personengruppe (zum Beispiel Teilnehmende) die Umfrage ausfüllen, aber die Resultate nicht sehen, erscheint *nach* dem Ausfüllen diese Meldung:
+Hat eine Personengruppe (zum Beispiel Teilnehmende) nur das Recht, die Umfrage auszufüllen, erscheint *nach* dem Ausfüllen diese Meldung:
 
 ![Meldung "Formular ausgefüllt, Sie haben das Formular bereits ausgefüllt. Vielen Dank für Ihre Teilnahme."](assets/course_element_survey_completed_v1_de.png){ class="shadow lightbox" title="Kursbaustein Umfrage nach dem Ausfüllen · 2026.11.03" }
 
-Eine Umfrage füllt jede Person nur einmal aus. Nach dem Abschicken lassen sich die Antworten nicht mehr ändern, darauf weist OpenOlat hin. Wollen Sie den Fragebogen noch nicht abschicken, sichern Sie Ihre Antworten mit "Zwischenspeichern".
+Eine Umfrage füllt jede Person einmal aus. Mit dem Abschicken sind die Antworten endgültig, darauf weist OpenOlat hin. Wer den Fragebogen später abschicken will, sichert die Antworten mit "Zwischenspeichern".
 
-Darf eine Personengruppe weder den Fragebogen ausfüllen noch die Resultate sehen, erscheint die Meldung "Kein Zugang".
+Personengruppen ohne diese beiden Rechte sehen die Meldung "Kein Zugang".
 
 ### Ansicht der Resultate einer Umfrage {: #view_survey_results}
 
-Folgende Tabs zeigen den Berechtigten die Auswertung:
+Wer die Resultate sehen darf, wertet die Umfrage in vier Segmenten aus. Das sind Schaltflächen, die nebeneinander über der Auswertung stehen. Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter.
 
-**Übersicht**: wie viele Personen den Fragebogen ausgefüllt haben, den Abgabezeitraum und die Bearbeitungsdauer. Je nach Fragetyp zeigt der Tab weitere Kennzahlen.
+![Segment Übersicht mit Kennzahlen und einem Balkendiagramm mit dem Durchschnitt je Frage, darüber die Buttons Drucken, Export PDF und Export Excel](assets/course_element_survey_results_v1_de.png){ class="shadow lightbox" title="Auswertung im Kursbaustein Umfrage · 2026.11.03" }
 
-**Tabellen**: die einzelnen Fragen und Antworten, bei Rubriken mit weiteren statistischen Auswertungen. Freitexte laden Sie zusätzlich als Excel-Tabelle herunter.
+**Übersicht**: wie viele Personen den Fragebogen ausgefüllt haben, den Abgabezeitraum und die Bearbeitungsdauer. Je nach Fragetyp zeigt das Segment weitere Kennzahlen.
+
+**Tabellen**: die einzelnen Fragen und Antworten, bei Fragen mit Bewertungsskala (Rubriken) mit weiteren statistischen Auswertungen. Freitexte laden Sie zusätzlich als Excel-Tabelle herunter.
 
 **Diagramme**: eine grafische Darstellung der einzelnen Fragen.
 
 **Einzelne Formulare**: die vollständigen, anonym ausgefüllten Fragebögen einzelner Personen.
 
-Mit "Drucken", "Export PDF" und "Export Excel" drucken Sie die Inhalte der vier Tabs oder laden sie herunter.
+Mit "Drucken", "Export PDF" und "Export Excel" drucken Sie die Inhalte der vier Segmente oder laden sie herunter.
 
 **Weitere Bereiche für die Ansicht der Ergebnisse**
 

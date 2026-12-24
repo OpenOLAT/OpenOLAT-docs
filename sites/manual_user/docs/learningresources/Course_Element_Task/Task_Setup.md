@@ -71,7 +71,7 @@ The "Learning Path" tab also defines which criterion must be met for the task to
 
 ## Tab "Workflow"  {: #workflow}
 
-In the "Workflow" tab, you define which steps the task consists of. Should a specific task be stored in the course element, or do the participants find the task elsewhere? Should they submit a document? Should there be feedback from coaches or a peer review, and may participants revise their submission? Should a sample solution be available? Should an assessment with points or passed be possible? Should certain participants be assessed by certain coaches? Switch on the steps you need, and then configure the corresponding tabs.
+In the "Workflow" tab, you define which steps the task consists of. Should a specific task be stored in the course element, or do the participants find the task elsewhere? Should they submit a document? Should there be feedback from coaches or a peer review, and may participants revise their submission? Should a sample solution be available? Should an assessment with points or passed be possible? Should certain participants be assessed by certain coaches? Switch on the steps you need, and then configure the corresponding tabs. Which options are preselected is defined by system administrators in the system administration: `Administration > Modules > Course elements`
 
 !!! tip "Tip"
 
@@ -160,29 +160,22 @@ Select here whether participants should be informed by e-mail about the assignme
 
 ### Table "Assignment coaches/participants" [:octicons-tag-16:{ title="from Release 17.2.1 (OO-6698)" }](https://track.frentix.com/issue/OO-6698) {: #coach_assignment_table}
 
-Course owners assign the persons when the course editor is closed: `Course > "Title of the course element" > Tab "Participants" > Button "Assignment coaches/participants"`.
+If the assignment of coaches and participants is activated for the course element "Task", course owners assign the persons when the course editor is closed: `Course > "Title of the course element" > Segment "Participants" > Button "Assignment coaches/participants"`. For the [group task](../Course_Element_Grouptask.md), the assignment follows from the coaching of the group.
 
-The table is a matrix: each row is a participant, each column a coach available for selection, plus the column "Not assigned". You set the assignment by choosing the radio button in the desired column of the row. Behind every name, brackets state how many people are currently assigned to that coach. This makes an uneven distribution visible at a glance. The assignment is only saved with "Apply assignment".
+The table is a matrix: each row is a participant, each column a coach available for selection, plus the column "Not assigned". You set the assignment by choosing the radio button in the desired column of the row. Behind every name, brackets state how many people are currently assigned to that coach. This makes an uneven distribution visible at a glance. Save the assignment with "Apply assignment".
 
-Via "Randomly assign unassigned", OpenOlat distributes all people still open automatically. The tabs "All" and "Not assigned" as well as the filters "Participants" and "Coach" narrow down the list. If the course has groups or curriculum elements, the filter "Groups" is added.
+Via "Randomly assign unassigned", OpenOlat distributes all people still open automatically. The tabs "All" and "Not assigned" as well as the filters "Participants" and "Coach" narrow down the list. If the course has groups or curriculum elements from the Course Planner, the filter "Groups" is added.
 
-![A matrix assigns each participant to a coach, in brackets the number of assignments; "Apply assignment" saves the choice](../assets/course_element_task_coach_assignment_table_v2_en.png){ class="shadow lightbox" title="Course element Task, tab Participants, Assignment coaches/participants · 2026.11.03" }
+![A matrix assigns each participant to a coach, in brackets the number of assignments; "Apply assignment" saves the choice](../assets/course_element_task_coach_assignment_table_v2_en.png){ class="shadow lightbox" title="Course element Task, segment Participants, Assignment coaches/participants · 2026.11.03" }
 
 !!! note "Note"
 
-    Coaches do not see the button "Assignment coaches/participants". The assignment is reserved for course owners; coaches recognise their own assignment in the column "Coach" of the participant list.
+    The assignment is reserved for course owners. Coaches recognise their own assignment in the column "Coach" of the participant list.
 
 Two functions support the work with large lists:
 
 * **Export**: via the export symbol above the table on the right, you download the current table view as an Excel file, for example as proof of the assignment.
 * **Save filter**: you store a set filter combination via the three-dot menu on the right next to the filters with "Save filter" under a name of your own. The stored filter then appears as a tab of its own and is available again the next time the table is opened. [:octicons-tag-16:{ title="from Release 21.0.2 (OO-9601)" }](https://track.frentix.com/issue/OO-9601)
-
-The button appears only for the course element Task and only if the assignment of coaches and participants is activated. For the [group task](../Course_Element_Grouptask.md), the assignment follows from the coaching of the group.
-
-
-!!! info "Note"
-
-    System administrators can preconfigure the options displayed in the Workflow tab and selectable by the author in the system administration: `Administration > Modules > Course elements`
 
 
 [To the top of the page ^](#create_task)
