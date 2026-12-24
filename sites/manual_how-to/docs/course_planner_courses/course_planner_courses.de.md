@@ -99,7 +99,7 @@ Als Ersteller:in des Produkts haben Sie bereits die Bearbeitungsrechte. Wenn Sie
 
 Die Idee ist, dass ein aus mehreren Kursen bestehendes Produkt, nicht nur einmalig von einer Gruppe Teilnehmer:innen besucht wird. Vielmehr soll es für ein Produkt **mehrere Durchführungen** mit gleichem oder sehr ähnlichem Inhalt, aber unterschiedlichen Teilnehmer:innen und Betreuer:innen geben.
 
-Besitzer:innen haben das Recht, das Produkt (die "Originalversion", die "Kopiervorlage") zu bearbeiten. Es macht keinen Sinn, auch die Teilnehmer:innen zu Mitgliedern der "Kopiervorlage" zu machen. Sie wären ja dann in allen Durchführungen eines Produkts als Teilnehmer:innen dabei.
+Besitzer:innen haben das Recht, das Produkt mit allen seinen Durchführungen zu bearbeiten. Die Teilnehmer:innen werden Mitglieder der Durchführung, die sie besuchen (siehe [Schritt 8](#add_members)).
 
 !!! info "Wichtig"
 
@@ -246,7 +246,7 @@ Wird bestimmt, dass eine Präsenzpflicht besteht, kann später im Absenzmanageme
 
 ## Schritt 5: Ausschreibung der Durchführung  {: #offer}
 
-Sie können bereits in der Planungsphase einen Kurs im Katalog anbieten und z.B. durch die Interessenten selbst buchen lassen.
+Sie können eine Durchführung schon in der Planungsphase im Katalog anbieten und von Interessierten selbst buchen lassen. Ihr Kurs kann später dazukommen, denn gebucht wird die Durchführung.
 
 1. Wählen Sie im Course Planner die Durchführung, die Sie im Katalog anbieten möchten.
 2. Wählen Sie den Tab "Katalog".
@@ -255,7 +255,9 @@ Sie können bereits in der Planungsphase einen Kurs im Katalog anbieten und z.B.
 
 ![Im Tab Katalog einer Durchführung öffnen Sie den Bereich Angebote und legen mit dem Button Angebot hinzufügen ein Angebot an, das Menü daneben listet die verfügbaren Angebotsarten](assets/course_planner_courses_implementation_catalog_v2_de.png){ class="shadow lightbox" title="Tab Katalog einer Durchführung · 2026.10.09" }
 
-Im selben Tab legen Sie unter "Einstellungen" mit "Buchung" fest, ob Sie Teilnehmer:innen auch ohne Angebot aufnehmen können ("Ohne Buchungsauftrag zulässig") oder ob jede Aufnahme über ein Angebot läuft ("Buchungsauftrag erforderlich"). [Einstellungen im Tab Katalog >](../../manual_user/area_modules/Course_Planner_Implementations/Catalog.de.md#tab_catalog_settings)
+Buchbar ist die Durchführung standardmässig ab dem Status "Provisorisch". Eine neue Durchführung hat den Status "Vorbereitung". Sie ändern ihn oben auf der Seite der Durchführung, neben ihrem Titel.
+
+Jede Buchung eines Angebots erzeugt einen Buchungsauftrag. Wie Teilnehmer:innen zur Durchführung kommen, bestimmen Sie im selben Tab unter "Einstellungen" mit der Auswahl "Buchung": Bei "Buchungsauftrag erforderlich" läuft jede Aufnahme über ein Angebot. Bei "Ohne Buchungsauftrag zulässig" nehmen Sie Teilnehmer:innen auch direkt auf. [Einstellungen im Tab Katalog >](../../manual_user/area_modules/Course_Planner_Implementations/Catalog.de.md#tab_catalog_settings)
 
 
 [Zum Seitenanfang ^](#plan_and_run_courses_with_course_planner)
@@ -321,29 +323,29 @@ Mehr zum Kopieren finden Sie im Benutzerhandbuch unter:<br>
 
 ## Schritt 7: Inhalte hinzufügen {: #add_content}
 
-Wie eingangs erwähnt, dient der Course Planner dazu, die **Planungsarbeit** von der **Inhaltserstellung** (im Autorenbereich) zu trennen. Das Hinzufügen der Inhalte zu den Durchführungen kann auch erst erfolgen, wenn die Durchführungen bereits geplant sind.
+Sie können die Durchführungen zuerst planen und ausschreiben und ihnen den Kurs später hinzufügen.
 
-![Aus einem Kurstemplate entsteht je Durchführung eines Produkts ein Kurs, mit eigenem Angebot und Termin](assets/course_planner_planning_single_course2_v1_de.png){ class="shadow lightbox" title="Planung mit dem Course Planner" }
+Das Bild zeigt den Ablauf mit einem Kurstemplate, einem Kurs als Kopiervorlage: Sie planen die Durchführungen (1), OpenOlat kopiert das Template für jede Durchführung zu einem eigenen Kurs (2), und wer bucht, wird Mitglied der Durchführung und damit ihres Kurses (3).
 
-Um einer Durchführung Inhalt (Kurse) hinzuzufügen, wählen Sie in einer Durchführung den **Tab "Kursinhalt"** und klicken auf den Button "Kurs hinzufügen".
+![Drei Durchführungen eines Produkts, jede mit eigenem Kurs, Termin, Angebot und eigenen Mitgliedern](assets/course_planner_planning_single_course_v3_de.svg){ class="shadow lightbox" title="Einzelkurse planen, erstellen und buchen · 2026.12.24" }
 
-![Im Tab Kursinhalt einer Durchführung stehen die eingebundenen Kurse, mit dem Button Kurs hinzufügen binden Sie weitere ein](assets/course_planner_courses_implementations_tab_content_v2_de.png){ class="shadow lightbox" title="Tab Kursinhalt einer Durchführung · 2026.10.09" }
+Ist der Kurs schon fertig, fügen Sie ihn direkt hinzu: Wählen Sie in der Durchführung den Tab "Kursinhalt" und klicken Sie auf den Button "Kurs hinzufügen".
 
-!!! note "Hinweis"
+![Button Kurs hinzufügen rechts über der Liste, die den Kurs der Durchführung mit Titel und Status zeigt](assets/course_planner_courses_implementations_tab_content_v2_de.png){ class="shadow lightbox" title="Tab Kursinhalt einer Durchführung · 2026.10.09" }
 
-    Wie ein Kurs von einem Kurstemplate ausgehend automatisch zu einem bestimmten Termin erstellt werden kann, ist in Schritt 10 beschrieben.
+Soll OpenOlat den Kurs aus einem Kurstemplate erstellen, verwenden Sie im selben Tab den Button "Kurstemplate hinzufügen". Wie die Kurse daraus zu einem bestimmten Zeitpunkt oder bei einem Statuswechsel automatisch entstehen, beschreibt [Schritt 10](#automatic_course_creation).
 
 ### Welche Kurse der Dialog "Kurs auswählen" zeigt {: #add_course_dialog}
 
-Suchen Sie im Dialog "Kurs auswählen", den der Button "Kurs hinzufügen" öffnet, einen Kurs, der nicht in der Liste steht, nennt OpenOlat keinen Grund. Drei Bedingungen entscheiden, welche Kurse der Dialog anbietet:
+Der Button "Kurs hinzufügen" öffnet den Dialog "Kurs auswählen". Drei Bedingungen entscheiden, welche Kurse er anbietet. Vermissen Sie einen Kurs, gehen Sie die Bedingungen der Reihe nach durch:
 
-1. **Verwendungszweck:** Der Dialog zeigt nur Kurse mit dem Verwendungszweck "Verwendung im Course Planner" (siehe [Schritt 6](#embedding)). Kurse mit dem Verwendungszweck "Eigenständig" oder "Template" erscheinen hier nie. Ein Template fügen Sie mit dem Button "Kurstemplate hinzufügen" hinzu (siehe [Schritt 10](#automatic_course_creation)).
-2. **Organisation:** Neben Ihren eigenen Kursen zeigt der Dialog Kurse, deren Administrative Freigabe die Organisation des Produkts oder eine ihrer Unterorganisationen enthält. Dazu kommen Kurse, die Sie über eine Rolle in der Organisation des Kurses verwalten, etwa als Lernressourcenverwalter:in. Die Freigabe wirkt nur nach unten: Ist ein Kurs nur für eine übergeordnete Organisation des Produkts freigegeben, erscheint er nicht. Ergänzen Sie dann im Kurs die Organisation des Produkts unter `Kurs > Administration > Einstellungen > Tab "Freigabe" > Administrative Freigabe`. Das Feld nimmt mehrere Organisationen auf.
-3. **Tab:** Der Dialog "Kurs auswählen" öffnet auf dem Tab "Meine Kurse", und dieser zeigt nur Kurse, deren Besitzer:in Sie sind. Kurse anderer Besitzer:innen finden Sie im Tab "Alle", der alle Kurse zeigt, die der Dialog anbietet, oder im Tab "Suchen". Dieser Tab öffnet ohne Treffer: Geben Sie einen Suchbegriff ein, oder klicken Sie direkt auf "Suchen". Wie die Tabs des Dialogs funktionieren, steht unter [Lernressource auswählen](../../manual_user/learningresources/General_Configuration_of_Course_Elements.de.md#select_learning_resource).
+1. **Verwendungszweck:** Der Dialog zeigt die Kurse mit dem Verwendungszweck "Verwendung im Course Planner" (siehe [Schritt 6](#embedding)). Ein Kurstemplate fügen Sie mit dem Button "Kurstemplate hinzufügen" hinzu (siehe [Schritt 10](#automatic_course_creation)).
+2. **Organisation:** Der Dialog zeigt Ihre eigenen Kurse und die Kurse, die Sie über eine Rolle in der Organisation des Kurses verwalten, etwa als Lernressourcenverwalter:in. Dazu kommen Kurse, die für die Organisation des Produkts oder eine ihrer Unterorganisationen freigegeben sind. Ist ein Kurs nur für eine übergeordnete Organisation freigegeben, ergänzen seine Besitzer:innen die Organisation des Produkts unter `Kurs > Administration > Einstellungen > Tab "Freigabe" > Administrative Freigabe`. Das Feld nimmt mehrere Organisationen auf.
+3. **Tab:** Der Dialog öffnet auf dem Tab "Meine Kurse" mit den Kursen, deren Besitzer:in Sie sind. Der Tab "Alle" zeigt alle Kurse, die der Dialog anbietet. Im Tab "Suchen" geben Sie einen Suchbegriff ein oder klicken direkt auf "Suchen". Wie die Tabs des Dialogs funktionieren, steht unter [Lernressource auswählen](../../manual_user/learningresources/General_Configuration_of_Course_Elements.de.md#select_learning_resource).
 
 ![Der Dialog Kurs auswählen öffnet auf dem Tab Meine Kurse mit Ihren eigenen Kursen, Kurse anderer Besitzer:innen finden Sie in den Tabs Alle und Suchen](assets/course_planner_courses_add_course_dialog_v2_de.png){ class="shadow lightbox" title="Dialog Kurs auswählen einer Durchführung · 2026.12.18" }
 
-!!! tip "Kurs nicht in der Liste?"
+!!! tip "Sie vermissen einen Kurs?"
 
     - Steht der Verwendungszweck des Kurses auf "Verwendung im Course Planner"?
     - Sind Sie Besitzer:in des Kurses, verwalten Sie ihn über eine Rolle in seiner Organisation, oder enthält seine Administrative Freigabe die Organisation des Produkts oder eine ihrer Unterorganisationen?
@@ -356,11 +358,13 @@ Suchen Sie im Dialog "Kurs auswählen", den der Button "Kurs hinzufügen" öffne
 
 ## Schritt 8: Teilnehmer:innen {: #add_members}
 
-Die Teilnehmer:innen werden als **Mitglieder** zu einer der **Durchführungen** des Produkts hinzugefügt.
-Warum sie Mitglieder einer Durchführung und nicht Mitglieder eines Produkts werden, wurde bereits in
-[Schritt 2](#define_product_owners) erklärt.
+Die Teilnehmer:innen werden Mitglieder einer Durchführung des Produkts und damit auch ihres Kurses: Entweder buchen sie die Durchführung selbst im Katalog, oder Sie fügen sie hinzu.
 
-Die Mitgliederverwaltung finden Sie deshalb im **Tab "Durchführungen"** des Produkts im Menü der **3 Punkte am Ende einer Zeile** (= Durchführung), Eintrag "Mitgliederverwaltung". In der geöffneten Durchführung führt der Tab "Mitglieder" ebenfalls dorthin.
+So fügen Sie Teilnehmer:innen selbst hinzu:
+
+1. Öffnen Sie im Produkt den Tab "Durchführungen".
+2. Klicken Sie am Ende der Zeile der Durchführung auf die 3 Punkte und wählen Sie "Mitgliederverwaltung". In der geöffneten Durchführung führt der Tab "Mitglieder" ebenfalls dorthin.
+3. Klicken Sie auf "Teilnehmer:innen hinzufügen" und folgen Sie dem Assistenten. [Mitglieder hinzufügen >](../../manual_user/area_modules/Course_Planner_Implementations/Members.de.md#add_members)
 
 ![Das Menü der drei Punkte am Zeilenende einer Durchführung führt mit dem Eintrag Mitgliederverwaltung zu den Teilnehmer:innen dieser Durchführung](assets/course_planner_curriculum_add_members1_v2_de.png){ class="shadow lightbox" title="Liste der Durchführungen eines Produkts · 2026.10.09" }
 
@@ -439,6 +443,7 @@ Mehr zur Automatisierung finden Sie im Benutzerhandbuch unter:<br>
 [Kurseinstellungen - Tab Freigabe >](../../manual_user/learningresources/Course_Settings_Share/index.de.md)<br>
 [Kopieren (eines Kurses) >](../../manual_user/learningresources/Course_Copy.de.md)<br>
 [Kursbausteine im Kurseditor >](../../manual_user/learningresources/General_Configuration_of_Course_Elements.de.md)<br>
+[Durchführungen: Mitglieder >](../../manual_user/area_modules/Course_Planner_Implementations/Members.de.md)<br>
 [Course Planner: Reports >](../../manual_user/area_modules/Course_Planner_Reports/index.de.md)<br>
 [Durchführungen: Reports >](../../manual_user/area_modules/Course_Planner_Implementations/Reports.de.md)<br>
 [Durchführungen: Einstellungen - Automatisierung >](../../manual_user/area_modules/Course_Planner_Implementations/Settings/Automation.de.md)<br>

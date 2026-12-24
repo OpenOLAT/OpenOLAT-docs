@@ -79,29 +79,19 @@ Auf einem schmalen Bildschirm, etwa auf dem Handy, steht an der Stelle der Navig
 
 ## Wann sich der Course Planner lohnt {: #purpose}
 
-Der Course Planner ist ein Modul für das Kursmanagement. Ziel ist es, automatisiert und effizient vom Angebot ausgehend Kurse zu erstellen und durchzuführen.
+Der Course Planner lohnt sich, sobald ein Kurs mehrmals stattfindet oder mehrere Kurse zusammengehören. Durchführungen, Ausschreibung und Mitglieder planen Sie dann an einem Ort, und OpenOlat erstellt die Kurse auf Wunsch automatisch aus einem Template. Kursplaner:innen übernehmen die Planung, während Autor:innen im Autorenbereich die Inhalte erstellen.
 
-Mit dem Course Planner kann die Planungsarbeit von der Inhaltserstellung (im Autorenbereich) getrennt werden.
-
-Sie können natürlich auch ohne Course Planner OpenOlat-Kurse erstellen. Mit dem Course Planner steht Ihnen jedoch ein Werkzeug zur Verfügung, das die organisatorischen Aufgaben zusammenführt.
-
-
-| ohne Course Planner              | mit Course Planner                                        |
-| -------------------------------- | --------------------------------------------------------- |
-| nur eigenständige einzelne Kurse | einzelne oder mehrere Kurse mit mehreren Durchführungen   |
-| alles wird einzeln in den  Kursen administriert und verwaltet | zentrale Administration |
-|                                  | funktionale Trennung zwischen Administration und Inhalt   |
-|                                  | zentrale Planung mehrerer Kurse                           |
-|                                  | zentrale Mitgliederverwaltung mehrerer Kurse              |
-|                                  | zentrale Ausschreibung mehrerer Kurse                     |
-|                                  | zentrale Steuerung und Verwaltung mehrerer Kurse          |
-
+| Aufgabe | im einzelnen Kurs | im Course Planner |
+|---|---|---|
+| Kurs mehrmals anbieten | für jeden Durchgang einen Kurs anlegen und einrichten | für jeden Durchgang eine Durchführung anlegen, der Kurs entsteht aus dem Template |
+| Mitglieder verwalten | in jedem Kurs | in der Durchführung, für alle ihre Kurse zugleich |
+| Im Katalog ausschreiben | ein Angebot je Kurs | ein Angebot je Durchführung, auch für mehrere Kurse zusammen |
 
 Mit dem Course Planner planen Sie:
 
-* Einzelkurse
-* Course Bundles
-* strukturierte Bildungsgänge/Produkte
+* **[Einzelkurse](#planning_single_courses)**: Eine Durchführung enthält genau einen Kurs.
+* **[Course Bundles](#planning_course_bundles)** (in OpenOlat "Kurs-Bundle"): Eine Durchführung enthält mehrere Kurse.
+* **[Strukturierte Bildungsgänge](#planning_structured_product)**: Eine Durchführung ist in Elemente gegliedert, etwa in Semester und Module, und die Kurse gehören zu den Elementen.
 
 [Zum Seitenanfang ^](#course_planner)
 
@@ -128,26 +118,15 @@ Die Planungsaufgaben umfassen:
 
 ## Planung für Einzelkurse {: #planning_single_courses}
 
-Mit dem Course Planner können für einen Kurs mehrere Durchführungen erstellt und im Katalog angeboten werden.
+Findet derselbe Kurs mehrmals statt, etwa jedes Frühjahr und jeden Herbst, planen Sie im Course Planner alle Durchgänge an einem Ort. Ein Produkt fasst alle Durchgänge zusammen. Jeder Durchgang ist eine Durchführung dieses Produkts, und zu jeder Durchführung gehört ein eigener Kurs. Sie können planen und Buchungen annehmen, während Autor:innen noch am Kurs arbeiten.
 
-Diese administrative Planungsarbeit kann von einem/einer Kursplaner:in auch schon gemacht werden, wenn der Kurs noch nicht erstellt wurde oder noch nicht in endgültiger Version vorliegt.
+1. **Planen**: Als Kursplaner:in erstellen Sie ein [Produkt](../Course_Planner_Products.de.md), legen darin die Durchführungen mit Zeitraum und [Terminen](../Course_Planner_Events.de.md) an und erstellen für jede ein [Angebot](../Course_Planner_Implementations/Catalog.de.md#tab_catalog). Im Katalog steht danach die Durchführung. Buchbar ist sie standardmässig, sobald Sie ihren Status von "Vorbereitung" auf "Provisorisch" ändern.
+2. **Kurs aus dem Template erstellen**: Autor:innen erstellen den Kurs einmal als [Kurstemplate](../Course_Planner_Implementations/Content.de.md#content_course_templates), also als Kopiervorlage. Sie fügen das Template jeder Durchführung im Tab "Kursinhalt" mit "Kurstemplate hinzufügen" hinzu. OpenOlat kopiert es und fügt der Durchführung die Kopie als Kurs hinzu. Dieser Vorgang heisst Instanziierung. Sie starten ihn im selben Tab mit "Instanziieren" oder überlassen ihn einer [Automatisierungsregel](../Course_Planner_Implementations/Settings/Automation.de.md#tab_settings_automation): Die Regel erstellt den Kurs zu einem Zeitpunkt, etwa einige Tage vor Beginn, oder bei einem Statuswechsel, etwa sobald die Durchführung "Bestätigt" ist.
+3. **Buchen**: Wer eine Durchführung bucht, wird [Mitglied](../Course_Planner_Implementations/Members.de.md#tab_members) dieser Durchführung und damit auch ihres Kurses. Das gilt auch für Buchungen, die vor der Instanziierung eingehen. Im Template selbst sind nur dessen Besitzer:innen eingetragen.
 
-![Drei Durchführungen eines Produkts, jede mit eigenem Angebot im Katalog, eigenem Termin und dem gemeinsamen Kurs A](../assets/course_planner_planning_single_course1_v2_de.png){ class="shadow lightbox" title="Planung für Einzelkurse" }
+![Drei Durchführungen eines Produkts, jede mit eigenem Kurs, Termin, Angebot und eigenen Mitgliedern](../assets/course_planner_planning_single_course_v3_de.svg){ class="shadow lightbox" title="Einzelkurse planen, erstellen und buchen · 2026.12.24" }
 
-Unabhängig von diesen administrativen Aufgaben (durchgeführt von einem/einer Kursplaner:in) kann ein Kurs von Autor:innen als Template erstellt und dann in alle Durchführungen eingebunden werden. 
-
-Die Instanziierung der Kurse kann auch automatisch auf einen bestimmbaren Termin vorgenommen werden.
-
-![Der Template-Kurs A aus der Content-Erstellung wird in jede der drei Durchführungen instanziiert](../assets/course_planner_planning_single_course2_v2_de.png){ class="shadow lightbox" title="Planung für Einzelkurse" }
-
-Die Mitglieder können z.B. direkt durch Selbstbuchung eines Angebots im Katalog zu den einzelnen Durchführungen hinzugefügt werden.
-
-!!! info "Beachten Sie:"
-
-    Kursmitglied im Template-Kurs sind dann lediglich noch die Kurs-Besitzer:innen mit Autor:innen-Rolle.
-
-![Buchungen aus den Katalogangeboten machen die Buchenden zu Mitgliedern der jeweiligen Durchführung, nicht des Template-Kurses](../assets/course_planner_planning_single_course3_v2_de.png){ class="shadow lightbox" title="Planung für Einzelkurse" }
-
+Ist der Kurs für eine Durchführung schon fertig, fügen Sie ihn in deren Tab [Kursinhalt](../Course_Planner_Implementations/Content.de.md#tab_content) mit "Kurs hinzufügen" direkt hinzu. Alle Schritte mit ihren Klickwegen zeigt die Anleitung [Wie kann ich mit dem Course Planner einen Kurs in mehreren Durchführungen planen und durchführen?](../../../manual_how-to/course_planner_courses/course_planner_courses.de.md)
 
 [Zum Seitenanfang ^](#course_planner)
 
@@ -156,11 +135,15 @@ Die Mitglieder können z.B. direkt durch Selbstbuchung eines Angebots im Katalog
 
 ## Planung für Course Bundles {: #planning_course_bundles}
 
-So wie für einen Einzelkurs mehrere Durchführungen erstellt werden können, können auch für ein ganzes Kurspaket (Course Bundle) Durchführungen erstellt und im Katalog angeboten werden.
+Bieten Sie mehrere Kurse als Paket an, planen Sie ein Course Bundle ("Kurs-Bundle"). Jede Durchführung enthält dann mehrere Kurse, und die Teilnehmenden buchen alle zusammen mit einer einzigen Buchung.
 
-Wenn gewünscht, kann in den einzelnen Durchführungen die Zusammenstellung der Kurse/Lernressourcen auch modifiziert werden und abweichend von der Standarddurchführung ("Kopiervorlage") zusammengesetzt sein.
+1. **Planen**: Sie legen im Produkt die Durchführungen an und erstellen für jede ein [Angebot](../Course_Planner_Implementations/Catalog.de.md#tab_catalog) im Katalog.
+2. **Kurse hinzufügen**: Sie fügen jeder Durchführung im Tab [Kursinhalt](../Course_Planner_Implementations/Content.de.md#tab_content) mit "Kurs hinzufügen" ihre Kurse hinzu. Welche Kurse dazugehören, bestimmen Sie für jede Durchführung einzeln: Im Bild enthält Durchführung 2 den Kurs D anstelle von Kurs B.
+3. **Buchen**: Wer eine Durchführung bucht, wird Mitglied der Durchführung und damit aller ihrer Kurse.
 
-![Drei Durchführungen mit je mehreren Kursen aus der Content-Erstellung, in Durchführung 2 mit dem abweichenden Kurs 1](../assets/course_planner_planning_course_bundles_v1_de.png){ class="shadow lightbox" title="Planung für Course Bundles" }
+![Drei Durchführungen mit je drei Kursen, Durchführung 2 mit einem anderen Kurs als die übrigen](../assets/course_planner_planning_course_bundles_v2_de.svg){ class="shadow lightbox" title="Course Bundles planen, zusammenstellen und buchen · 2026.12.24" }
+
+Fügen Sie denselben Kurs mehreren Durchführungen hinzu, arbeiten deren Mitglieder gemeinsam in diesem Kurs. Soll jede Durchführung ihre eigenen Kurse haben, [kopieren Sie die Durchführung](../Course_Planner_Implementations/Copy.de.md#copy) und wählen im ersten Schritt des Assistenten bei "Kursinhalt" die Option "Kopieren".
 
 [Zum Seitenanfang ^](#course_planner)
 
@@ -169,16 +152,15 @@ Wenn gewünscht, kann in den einzelnen Durchführungen die Zusammenstellung der 
 
 ## Planung für strukturierte Bildungsgänge {: #planning_structured_product}
 
-Strukturierte Produkte/Bildungsgänge weisen gegenüber Course Bundles zusätzlich eine Gliederung in Baumstruktur auf. Sie enthalten Strukturelemente. 
+Besteht Ihr Angebot aus mehreren Teilen, etwa aus Semestern mit Modulen, planen Sie es als strukturierten Bildungsgang. Sie gliedern jede Durchführung in Elemente und ordnen die Kurse den passenden Elementen zu. Die Teilnehmenden buchen den ganzen Bildungsgang mit einer einzigen Buchung.
 
-Auch wenn Teilnehmer:innen ein Bildungsprodukt absolvieren sollen, werden sie zu Mitgliedern einer bestimmten Durchführung gemacht. (Nicht zu Mitgliedern einzelner Kurse oder zu Mitgliedern der Bildungsprodukt-Vorlage.) 
+1. **Planen**: Sie legen im Produkt die Durchführung an, erstellen für sie ein [Angebot](../Course_Planner_Implementations/Catalog.de.md#tab_catalog) im Katalog und bauen im Tab [Struktur](../Course_Planner_Implementations/Structure.de.md#tab_structure) die Gliederung auf. Mit dem Button "Erstellen" legen Sie dort die Elemente an, etwa die Semester und darunter die Module. Soll der Bildungsgang etwas kosten, wählen Sie eine kostenpflichtige [Angebotsart](../catalog2.0_angebote.de.md#offer_content), zum Beispiel "Rechnung".
+2. **Kurse hinzufügen**: Sie öffnen ein Element und fügen ihm im Tab [Kursinhalt](../Course_Planner_Implementations/Content.de.md#tab_content) mit "Kurs hinzufügen" seinen Kurs hinzu.
+3. **Buchen**: Wer die Durchführung bucht, wird Mitglied der Durchführung, aller Elemente darunter und damit aller Kurse.
 
-![Eine Durchführung mit Strukturelementen in Baumstruktur, deren Unterelemente je einen Kurs beinhalten](../assets/course_planner_planning_structured_product1_v1_de.png){ class="shadow lightbox" title="Strukturiertes Produkt" }
+![Zwei Durchführungen, in Elemente mit Kursen gegliedert, eine Buchung gilt für alle Elemente und Kurse](../assets/course_planner_planning_structured_product_v2_de.svg){ class="shadow lightbox" title="Bildungsgänge planen, gliedern und buchen · 2026.12.24" }
 
-Ausserdem kann auch eine Abrechnung für die Durchführung eingerichtet werden.
-
-![Mitgliedschaft in der Durchführung einzeln über die Katalogbuchung mit Abrechnung oder als ganze Gruppe](../assets/course_planner_planning_structured_product2_v1_de.png){ class="shadow lightbox" title="Strukturiertes Produkt" }
-
+Besucht eine Person nur einen Teil des Bildungsgangs, fügen Sie sie im Tab [Mitglieder](../Course_Planner_Implementations/Members.de.md#add_members) des Elements hinzu. Alle Schritte mit ihren Klickwegen zeigt die Anleitung [Wie kann ich mit dem Course Planner ein Produkt aus mehreren Kursen planen und durchführen?](../../../manual_how-to/course_planner_curriculum/course_planner_curriculum.de.md)
 
 [Zum Seitenanfang ^](#course_planner)
 

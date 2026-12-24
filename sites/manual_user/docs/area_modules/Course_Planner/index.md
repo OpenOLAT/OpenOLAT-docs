@@ -79,28 +79,19 @@ On a narrow screen, for example on a mobile phone, the "Menu" button takes the p
 
 ## When the Course Planner pays off {: #purpose}
 
-The Course Planner is a module for course management. The aim is to create and run courses automatically and efficiently, starting from the offer.
+The Course Planner pays off as soon as a course takes place several times or several courses belong together. You then plan implementations, offers and members in one place, and OpenOlat creates the courses automatically from a template if you wish. Course planners take care of the planning while authors create the content in the authoring area.
 
-With the Course Planner, the planning work can be separated from the content creation (in the author area).
-
-Of course, you can also create OpenOlat courses without Course Planner. However, the Course Planner provides you with a tool that consolidates the organizational tasks.
-
-
-| without Course Planner              | with Course Planner                                        |
-| -------------------------------- | --------------------------------------------------------- |
-| only independent single courses | single or multiple courses with several implementations   |
-| everything is administered and managed individually in the courses | central administration |
-|                                  | Functional separation between administration and content   |
-|                                  | Central planning of several courses                          |
-|                                  | Central member administration of several courses              |
-|                                  | Central tendering of several courses                    |
-|                                  | Central control and management of multiple courses          |
+| Task | in the individual course | in the Course Planner |
+|---|---|---|
+| Offer a course several times | create and set up a course for each run | create an implementation for each run, the course is created from the template |
+| Manage members | in each course | in the implementation, for all its courses at once |
+| Offer in the catalog | one offer per course | one offer per implementation, also for several courses together |
 
 With the Course Planner you plan:
 
-* single courses
-* course bundles
-* structured educational programs/products
+* **[Single courses](#planning_single_courses)**: An implementation contains exactly one course.
+* **[Course bundles](#planning_course_bundles)**: An implementation contains several courses.
+* **[Structured educational programs](#planning_structured_product)**: An implementation is structured into elements, for example semesters and modules, and the courses belong to the elements.
 
 [To the top of the page ^](#course_planner)
 
@@ -125,37 +116,31 @@ The planning tasks include:
 
 ## Planning single courses {: #planning_single_courses}
 
-With the Course Planner, several implementations can be created for a course and offered in the catalog.
+If the same course takes place several times, for example every spring and every fall, you plan all runs in one place in the Course Planner. A product brings all runs together. Each run is an implementation of this product, and each implementation has its own course. You can plan and accept bookings while authors are still working on the course.
 
-This administrative planning work can be done by a course planner even if the course has not yet been created or is not yet available in its final version.
+1. **Plan**: As a course planner, you create a [product](../Course_Planner_Products.md), create the implementations in it with their period and [events](../Course_Planner_Events.md) and create an [offer](../Course_Planner_Implementations/Catalog.md#tab_catalog) for each one. The implementation is then listed in the catalog. By default, it can be booked as soon as you change its status from "Preparation" to "Provisional".
+2. **Create the course from the template**: Authors create the course once as a [course template](../Course_Planner_Implementations/Content.md#content_course_templates), that is, as a master to copy from. You add the template to each implementation in the "Content" tab with "Add course template". OpenOlat copies it and adds the copy to the implementation as its course. This process is called instantiation. You start it in the same tab with "Instantiate" or leave it to an [automation rule](../Course_Planner_Implementations/Settings/Automation.md#tab_settings_automation): the rule creates the course at a point in time, for example a few days before the begin, or on a status change, for example as soon as the implementation is "Confirmed".
+3. **Book**: Whoever books an implementation becomes a [member](../Course_Planner_Implementations/Members.md#tab_members) of this implementation and thus also of its course. This also applies to bookings received before the instantiation. In the template itself, only its owners are registered.
 
-![Three implementations of a product, each with its own offer in the catalog, its own event and the shared course A](../assets/course_planner_planning_single_course1_v2_de.png){ class="shadow lightbox" title="Planning for single courses" }
+![Three implementations of a product, each with its own course, event, offer and members](../assets/course_planner_planning_single_course_v3_en.svg){ class="shadow lightbox" title="Planning, creating and booking single courses · 2026.12.24" }
 
-Independently of these administrative tasks (carried out by a course planner), a course can be created by authors as a template and then integrated into all implementations.
-
-The courses can also be instantiated automatically on a definable date.
-
-![The template course A from content creation is instantiated into each of the three implementations](../assets/course_planner_planning_single_course2_v2_de.png){ class="shadow lightbox" title="Planning for single courses" }
-
-For example, members can be added directly to the individual implementations by booking an offer themselves in the catalog.
-
-!!! info "Please note:"
-
-    Course members in the template course are then only the course owners with the author role.
-
-![Bookings from the catalog offers make the bookers members of the respective implementation, not of the template course](../assets/course_planner_planning_single_course3_v2_de.png){ class="shadow lightbox" title="Planning for single courses" }
+If the course for an implementation is already finished, add it directly in the [Content](../Course_Planner_Implementations/Content.md#tab_content) tab of the implementation with "Add course". The guide [How do I plan and run a course in several implementations with the Course Planner?](../../../manual_how-to/course_planner_courses/course_planner_courses.md) shows all steps with their click paths.
 
 [To the top of the page ^](#course_planner)
 
 ---
 
-## Planning for course bundles  {: #planning_course_bundles}
+## Planning for course bundles {: #planning_course_bundles}
 
-Just as several implementations can be created for a single course, implementations can also be created for an entire course bundle and offered in the catalog.
+If you offer several courses as a package, plan a course bundle. Each implementation then contains several courses, and participants book all of them together with a single booking.
 
-If desired, the combination of courses/learning resources can also be modified in the individual implementations and deviate from the standard implementation ("copy template").
+1. **Plan**: You create the implementations in the product and create an [offer](../Course_Planner_Implementations/Catalog.md#tab_catalog) in the catalog for each one.
+2. **Add courses**: You add the courses to each implementation in the [Content](../Course_Planner_Implementations/Content.md#tab_content) tab with "Add course". You decide for each implementation individually which courses it includes: in the image, implementation 2 contains course D in place of course B.
+3. **Book**: Whoever books an implementation becomes a member of the implementation and thus of all its courses.
 
-![Three implementations with several courses each from content creation, implementation 2 with the deviating course 1](../assets/course_planner_planning_course_bundles_v1_de.png){ class="shadow lightbox" title="Planning for course bundles" }
+![Three implementations with three courses each, implementation 2 with a different course than the others](../assets/course_planner_planning_course_bundles_v2_en.svg){ class="shadow lightbox" title="Planning, assembling and booking course bundles · 2026.12.24" }
+
+If you add the same course to several implementations, their members work together in this course. If each implementation is to have its own courses, [copy the implementation](../Course_Planner_Implementations/Copy.md#copy) and select the option "Copy" for "Content" in the first step of the wizard.
 
 [To the top of the page ^](#course_planner)
 
@@ -164,15 +149,15 @@ If desired, the combination of courses/learning resources can also be modified i
 
 ## Planning for structured educational programs {: #planning_structured_product}
 
-Structured products/educational programs have an additional tree structure compared to course bundles. They contain structural elements. 
+If your offering consists of several parts, for example semesters with modules, plan it as a structured educational program. You structure each implementation into elements and assign the courses to the matching elements. Participants book the whole educational program with a single booking.
 
-Even if participants are to complete an educational product, they are made members of a specific implementation. (Not members of individual courses or members of the educational product template.)
+1. **Plan**: You create the implementation in the product, create an [offer](../Course_Planner_Implementations/Catalog.md#tab_catalog) for it in the catalog and build its structure in the [Structure](../Course_Planner_Implementations/Structure.md#tab_structure) tab. There you create the elements with the "Create" button, for example the semesters and the modules below them. If the educational program is to be chargeable, select an [offer type](../catalog2.0_angebote.md#offer_content) with costs, for example "Invoice".
+2. **Add courses**: You open an element and add its course in the [Content](../Course_Planner_Implementations/Content.md#tab_content) tab with "Add course".
+3. **Book**: Whoever books the implementation becomes a member of the implementation, of all elements below it and thus of all courses.
 
-![An implementation with structural elements in a tree structure whose sub-elements each contain a course](../assets/course_planner_planning_structured_product1_v1_de.png){ class="shadow lightbox" title="Structured product" }
+![Two implementations structured into elements with courses, one booking covers all elements and courses](../assets/course_planner_planning_structured_product_v2_en.svg){ class="shadow lightbox" title="Planning, structuring and booking educational programs · 2026.12.24" }
 
-In addition, a billing system can also be set up for the implementation.
-
-![Membership in the implementation individually via catalog booking with billing or as a whole group](../assets/course_planner_planning_structured_product2_v1_de.png){ class="shadow lightbox" title="Structured product" }
+If a person attends only part of the educational program, add them in the [Members](../Course_Planner_Implementations/Members.md#add_members) tab of the element. The guide [How do I plan and run a product with several courses with the Course Planner?](../../../manual_how-to/course_planner_curriculum/course_planner_curriculum.md) shows all steps with their click paths.
 
 [To the top of the page ^](#course_planner)
 

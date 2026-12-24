@@ -98,7 +98,7 @@ As the creator of the product, you already have editing rights. If you do not wa
 
 The idea is that a product consisting of several courses is not only attended once by a group of participants. Rather, there should be **several implementations** of a product with the same or very similar content, but with different participants and coaches.
 
-Owners have the right to edit the product (the "original version," the "copy template"). It does not make sense to also make participants members of the "copy template". They would then be participants in all implementations of a product.
+Owners have the right to edit the product with all its implementations. Participants become members of the implementation they attend (see [step 8](#add_members)).
 
 !!! info "Important"
 
@@ -245,7 +245,7 @@ If attendance is determined to be mandatory, the absence management can be used 
 
 ## Step 5: Offer of the implementation  {: #offer}
 
-You can offer a course in the catalog as early as the planning phase and, for example, allow interested parties to book it themselves.
+You can offer an implementation in the catalog as early as the planning phase and let interested parties book it themselves. Its course can follow later, because it is the implementation that is booked.
 
 1. In the Course Planner, select the implementation you would like to offer in the catalog.
 2. Select the "Catalog" tab.
@@ -254,7 +254,9 @@ You can offer a course in the catalog as early as the planning phase and, for ex
 
 ![In the Catalog tab of an implementation, you open the Offers section and create an offer with the Add offer button, the menu next to it lists the available offer types](assets/course_planner_courses_implementation_catalog_v2_en.png){ class="shadow lightbox" title="Catalog tab of an implementation · 2026.10.09" }
 
-In the same tab, under "Settings", you use "Booking" to determine whether you can also add participants without an offer ("Allowed without booking order") or whether every addition goes through an offer ("Requires booking order"). [Settings in the Catalog tab >](../../manual_user/area_modules/Course_Planner_Implementations/Catalog.md#tab_catalog_settings)
+By default, the implementation can be booked from the status "Provisional". A new implementation has the status "Preparation". You change it at the top of the page of the implementation, next to its title.
+
+Every booking of an offer creates a booking order. In the same tab, under "Settings", you use the selection "Booking" to determine how participants join the implementation: with "Requires booking order", every addition goes through an offer. With "Allowed without booking order", you can also add participants directly. [Settings in the Catalog tab >](../../manual_user/area_modules/Course_Planner_Implementations/Catalog.md#tab_catalog_settings)
 
 
 [To the top of the page ^](#plan_and_run_courses_with_course_planner)
@@ -320,29 +322,29 @@ You can find more about copying in the user manual under:<br>
 
 ## Step 7: Add content {: #add_content}
 
-As mentioned at the beginning, the Course Planner serves to separate the **planning work** from the **content creation** (in the authoring area). Content can also be added to the implementations only once the implementations have already been planned.
+You can plan and offer the implementations first and add the course to them later.
 
-![From one course template, one course is created per implementation of a product, each with its own offer and event](assets/course_planner_planning_single_course2_v1_de.png){ class="shadow lightbox" title="Planning with the Course Planner" }
+The image shows the process with a course template, a course that serves as a master to copy from: you plan the implementations (1), OpenOlat copies the template into a separate course for each implementation (2), and whoever books becomes a member of the implementation and thus of its course (3).
 
-To add content (courses) to an implementation, select the **"Content" tab** in an implementation and click the "Add course" button.
+![Three implementations of a product, each with its own course, event, offer and members](assets/course_planner_planning_single_course_v3_en.svg){ class="shadow lightbox" title="Planning, creating and booking single courses · 2026.12.24" }
 
-![The Content tab of an implementation lists the courses included, you add more with the Add course button](assets/course_planner_courses_implementations_tab_content_v2_en.png){ class="shadow lightbox" title="Content tab of an implementation · 2026.10.09" }
+If the course is already finished, add it directly: select the "Content" tab in the implementation and click the "Add course" button.
 
-!!! note "Note"
+![Add course button at the right above the list that shows the course of the implementation with title and status](assets/course_planner_courses_implementations_tab_content_v2_en.png){ class="shadow lightbox" title="Content tab of an implementation · 2026.10.09" }
 
-    Step 10 describes how a course can be automatically created from a course template on a specific date.
+If OpenOlat is to create the course from a course template, use the "Add course template" button in the same tab. [Step 10](#automatic_course_creation) describes how the courses are created from it automatically at a specific point in time or on a status change.
 
 ### Which courses the "Select course" dialog shows {: #add_course_dialog}
 
-If you are looking for a course in the "Select course" dialog, which the "Add course" button opens, and the course is not in the list, OpenOlat gives no reason. Three conditions decide which courses the dialog offers:
+The "Add course" button opens the "Select course" dialog. Three conditions decide which courses it offers. If you are missing a course, go through the conditions one after the other:
 
-1. **Usage:** The dialog only shows courses with the usage "Use in Course Planner" (see [step 6](#embedding)). Courses with the usage "Standalone" or "Template" never appear here. You add a template with the "Add course template" button (see [step 10](#automatic_course_creation)).
-2. **Organisation:** In addition to your own courses, the dialog shows courses whose administrative access contains the organisation of the product or one of its sub-organisations. Added to these are courses that you manage through a role in the course's organisation, for example as learning resource manager. The access only works downwards: if a course is only shared with a parent organisation of the product, it does not appear. In that case, add the organisation of the product in the course under `Course > Administration > Settings > Tab "Share" > Administrative access`. The field accepts several organisations.
-3. **Tab:** The "Select course" dialog opens on the "My courses" tab, and this tab only shows courses you own. You find courses of other owners in the "All" tab, which shows all courses the dialog offers, or in the "Search" tab. This tab opens without results: enter a search term, or click "Search" directly. How the tabs of the dialog work is described under [Selecting a learning resource](../../manual_user/learningresources/General_Configuration_of_Course_Elements.md#select_learning_resource).
+1. **Usage:** The dialog shows the courses with the usage "Use in Course Planner" (see [step 6](#embedding)). You add a course template with the "Add course template" button (see [step 10](#automatic_course_creation)).
+2. **Organisation:** The dialog shows your own courses and the courses that you manage through a role in the course's organisation, for example as learning resource manager. Added to these are courses that are shared with the organisation of the product or one of its sub-organisations. If a course is only shared with a parent organisation, its owners add the organisation of the product under `Course > Administration > Settings > Tab "Share" > Administrative access`. The field accepts several organisations.
+3. **Tab:** The dialog opens on the "My courses" tab with the courses you own. The "All" tab shows all courses the dialog offers. In the "Search" tab, you enter a search term or click "Search" directly. How the tabs of the dialog work is described under [Selecting a learning resource](../../manual_user/learningresources/General_Configuration_of_Course_Elements.md#select_learning_resource).
 
 ![The Select course dialog opens on the My courses tab with your own courses, you find courses of other owners in the All and Search tabs](assets/course_planner_courses_add_course_dialog_v2_en.png){ class="shadow lightbox" title="Select course dialog of an implementation · 2026.12.18" }
 
-!!! tip "Course not in the list?"
+!!! tip "Are you missing a course?"
 
     - Is the usage of the course set to "Use in Course Planner"?
     - Are you an owner of the course, do you manage it through a role in its organisation, or does its administrative access contain the organisation of the product or one of its sub-organisations?
@@ -355,11 +357,13 @@ If you are looking for a course in the "Select course" dialog, which the "Add co
 
 ## Step 8: Participants {: #add_members}
 
-Participants are added as **members** to one of the **implementations** of the product.
-Why they become members of an implementation and not members of a product has already been explained in
-[Step 2](#define_product_owners).
+Participants become members of an implementation of the product and thus also of its course: either they book the implementation themselves in the catalog, or you add them.
 
-You can therefore find the member management in the **"Implementations" tab** of the product in the menu of the **three dots at the end of a line** (= implementation), entry "Members management". In the opened implementation, the "Members" tab leads there as well.
+This is how you add participants yourself:
+
+1. Open the "Implementations" tab in the product.
+2. Click the three dots at the end of the row of the implementation and select "Members management". In the opened implementation, the "Members" tab leads there as well.
+3. Click "Add participants" and follow the wizard. [Add members >](../../manual_user/area_modules/Course_Planner_Implementations/Members.md#add_members)
 
 ![The menu of the three dots at the end of an implementation's row leads with the entry Members management to the participants of this implementation](assets/course_planner_curriculum_add_members1_v2_en.png){ class="shadow lightbox" title="List of implementations of a product · 2026.10.09" }
 
@@ -438,6 +442,7 @@ You can find more about the automation in the user manual under:<br>
 [Course settings - Tab Share >](../../manual_user/learningresources/Course_Settings_Share/index.md)<br>
 [Copy (a course) >](../../manual_user/learningresources/Course_Copy.md)<br>
 [Course elements in the Course editor >](../../manual_user/learningresources/General_Configuration_of_Course_Elements.md)<br>
+[Implementations: Members >](../../manual_user/area_modules/Course_Planner_Implementations/Members.md)<br>
 [Course Planner: Reports >](../../manual_user/area_modules/Course_Planner_Reports/index.md)<br>
 [Implementations: Reports >](../../manual_user/area_modules/Course_Planner_Implementations/Reports.md)<br>
 [Implementations: Settings - Automation >](../../manual_user/area_modules/Course_Planner_Implementations/Settings/Automation.md)<br>
