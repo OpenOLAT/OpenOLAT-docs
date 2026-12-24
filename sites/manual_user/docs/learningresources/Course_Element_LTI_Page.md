@@ -32,9 +32,9 @@ This is how the launch of an LTI page works:
 
     For "LTI 1.3", the module "LTI 1.3" must be switched on in the system administration. System administrators also set up preconfigured tools there. "LTI 1.0 / 1.1" is always available.
 
-In the course editor, in the tab "Page content", you determine which learning application the course element launches, which data OpenOlat transfers and whether the learning application returns scores to OpenOlat. The tab has two areas: "Configuration of LTI page" and "Configuration assessment". Which fields appear depends on the selected "LTI Version".
+In the course editor, in the tab "Page content", you determine which learning application the course element launches, which data OpenOlat transfers and whether the learning application returns scores to OpenOlat. The tab has two areas: "Configuration of LTI page" and "Assessment configuration". Which fields appear depends on the selected "LTI Version".
 
-![LTI Version LTI 1.3 with the button Select content and the connection details, at the bottom the area Configuration assessment with Transfer score and Scaling factor](assets/course_element_lti_page_content_v3_en.png){ class="shadow lightbox" title="Page content tab in the course editor · 2026.11.04" }
+![LTI Version LTI 1.3 with the connection details before saving for the first time, at the bottom the area Assessment configuration with Transfer score and Scaling factor](assets/course_element_lti_page_content_v4_en.png){ class="shadow lightbox" title="Page content tab in the course editor · 2026.12.24" }
 
 ### Configuration of LTI page {: #lti_configuration}
 
@@ -107,7 +107,7 @@ Select "Automatic" or an explicit size in case the automatic feature does not wo
 
 The checkbox only appears with "LTI 1.0 / 1.1". If it is checked, participants see the information sent. This information includes parameters such as the user identification, the course title and the course element. By clicking on the button "Launch Endpoint with BasicLTI Data" in the course view above the data sent, you get to the start page of the learning application.
 
-### Configuration assessment [:octicons-tag-16:{ title="from Release 9.0 (OO-558)" }](https://track.frentix.com/issue/OO-558) {: #grading_configuration}
+### Assessment configuration [:octicons-tag-16:{ title="from Release 9.0 (OO-558)" }](https://track.frentix.com/issue/OO-558) {: #grading_configuration}
 
 In this area you determine whether the learning application sends scores to OpenOlat and how OpenOlat converts them.
 

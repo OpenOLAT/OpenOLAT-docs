@@ -30,7 +30,7 @@ In the tab "Configuration", you determine how many topics participants select, w
 
 The tab has the three sections "Configuration", "Additional fields" and "Dates". Each section has its own button "Save". Therefore save one section before you move on to the next. The changes apply in the course as soon as you [publish](Using_additional_Course_Editor_Tools.md#publish) it.
 
-![Participants select one topic at most, and the topic authors have to accept them; the additional field "Length" offers two values and appears in the table](assets/course_element_topic_assignment_config_v1_en.png){ class="shadow lightbox" title="Course editor, Topic assignment, tab Configuration · 2026.12.24" }
+![One topic per person at most, acceptance by the topic authors, additional field "Length" with two values, registration deadline and due date switched on under "Dates"](assets/course_element_topic_assignment_config_v2_en.png){ class="shadow lightbox" title="Course editor, Topic assignment, tab Configuration · 2026.12.24" }
 
 #### Do you want to limit the number of topics per participant? {: #topics_per_participant}
 
@@ -168,13 +168,13 @@ Via "Reset Topic status to "Vacancies"", you open a topic for selection again, e
 
 As a topic author, you decide who receives your topic if participants are accepted manually. If somebody applies, the topic is set to "Check participants" on the home page of the topic assignment.
 
-![Table with the columns Topic, In charge and Topic status, the entry "Check participants" highlighted](assets/Topic_Assignement_TN_EN.png){ class="shadow lightbox" title="Home page of the topic assignment" }
+![Marked column Topic status: one topic with "Check participants", two topics without applications with "No participants to check"](assets/course_element_topic_assignment_check_participants_v1_en.png){ class="shadow lightbox" title="Home page of the topic assignment · 2026.12.24" }
 
 Click on the title of the topic and open the tab "Administration of users". It is divided into groups: "Responsible for the topic" contains the topic authors, "Participants accepted" the people who have received the topic. With manual acceptance, there is also the group "Candidates" with the applications.
 
-![Below the group "Responsible for the topic" are "Participants accepted" and "Candidates"; both are empty as long as nobody has applied](assets/course_element_topic_assignment_user_management_v1_en.png){ class="shadow lightbox" title="Topic, tab Administration of users · 2026.12.24" }
+![Under "Candidates" there are two applications, below them the buttons "Transfer as participant" and "Remove"; the group "Participants accepted" is still empty](assets/course_element_topic_assignment_user_management_v2_en.png){ class="shadow lightbox" title="Topic, tab Administration of users · 2026.12.24" }
 
-Under "Candidates", select the people to whom you assign the topic and click on "Accept as participant". OpenOlat moves them to the group "Participants accepted". Then select the remaining candidates and click on "Remove". OpenOlat notifies both groups by e-mail if you wish.
+Under "Candidates", select the people to whom you assign the topic and click on "Transfer as participant". OpenOlat moves them to the group "Participants accepted". Then select the remaining candidates and click on "Remove". OpenOlat notifies both groups by e-mail if you wish.
 
 You can repeat the procedure until all places are assigned. If you want to end the applications earlier, click on the button "Set topic status to "Filled"" in the tab "Description".
 

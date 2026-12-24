@@ -5,7 +5,7 @@ This page is intended for course participants. It describes the steps with which
 
 In the course element you see all steps of the task (workflow) one below the other, depending on the configuration of the course element. As soon as you have completed a step, the next one opens.
 
-![The steps of the task stand one below the other; only "Task assignment" is open and requires choosing a task](../assets/course_element_task_participant_view1_v2_en.png){ class="shadow lightbox" title="Course element Task, participants' view · 2026.11.03" }
+![The steps of the task stand one below the other; only "Task assignment" is open and requires choosing a task](../assets/course_element_task_participant_view1_v3_en.png){ class="shadow lightbox" title="Course element Task, participants' view · 2026.12.24" }
 
 !!! note "Quick Links: Work on a task"
 

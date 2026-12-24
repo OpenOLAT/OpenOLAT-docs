@@ -33,7 +33,7 @@ The owners of the course configure the course element "Assessment" in the course
 
 In learning path courses, you also define at the top of the tab whether participants see the status "In review" before the assessment.
 
-![At the top the option "Set status "To review" if accessible", below it the legend "Grading configuration" with the assessment switches, last the area "Assessment form"](assets/course_element_assessment_tab_assessment_v1_en.png){ class="shadow lightbox" title="Tab Assessment in the course editor, learning path course · 2026.11.02" }
+![At the top the option for the status "To review", below it "Grading configuration" with a score from 0 to 20 and passed from 12 points, last the area "Assessment form"](assets/course_element_assessment_tab_assessment_v2_en.png){ class="shadow lightbox" title="Tab Assessment in the course editor, learning path course · 2026.12.24" }
 
 
 When assessing, coaches fill in exactly the details you switch on here. The individual settings are described in the next section.
@@ -75,7 +75,7 @@ Switch on this option if the participants are to see whether they have passed th
 
 If "Score granted" is also switched on, you choose under "Type of display" between "Manually by coach" and "Automatic (using cut value)". With the automatic display, you enter the "Passed cut value".
 
-![Score range 0 to 20, Display passed / not passed switched on and Type of display Automatic (using cut value)](assets/KB_Bewertung_Punkte_bestanden19_en.jpg){ class="shadow lightbox" title="Score and passed in the tab Assessment" }
+![Score from 0 to 20 and automatic display: from the cut value of 12 points, the course element is passed](assets/course_element_assessment_score_passed_v1_en.png){ class="shadow lightbox" title="Score and passed in the tab Assessment · 2026.12.24" }
 
 ### Include in course assessment
 

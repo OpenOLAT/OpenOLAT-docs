@@ -34,7 +34,7 @@ So läuft der Start einer LTI-Seite ab:
 
 Im Kurseditor legen Sie im Tab "Seiteninhalt" fest, welche Lernapplikation der Kursbaustein startet, welche Daten OpenOlat dabei übermittelt und ob die Lernapplikation Punkte an OpenOlat zurückgibt. Der Tab hat zwei Bereiche: "Konfiguration LTI Seite" und "Konfiguration Bewertung". Welche Felder erscheinen, hängt von der gewählten "LTI-Version" ab.
 
-![LTI Version LTI 1.3 mit Button Inhalt auswählen und den Angaben zur Verbindung, unten der Bereich Konfiguration Bewertung mit Punkte übertragen und Skalierungsfaktor](assets/course_element_lti_page_content_v3_de.png){ class="shadow lightbox" title="Tab Seiteninhalt im Kurseditor · 2026.11.04" }
+![LTI-Version LTI 1.3 mit den Angaben zur Verbindung vor dem ersten Speichern, unten der Bereich Konfiguration Bewertung mit Punkte übertragen und Skalierungsfaktor](assets/course_element_lti_page_content_v4_de.png){ class="shadow lightbox" title="Tab Seiteninhalt im Kurseditor · 2026.12.24" }
 
 ### Konfiguration LTI Seite {: #lti_configuration}
 

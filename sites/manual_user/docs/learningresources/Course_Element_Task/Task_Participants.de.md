@@ -5,7 +5,7 @@ Diese Seite richtet sich an Kursteilnehmer:innen. Sie beschreibt die Schritte, m
 
 Im Kursbaustein sehen Sie alle Schritte der Aufgabe (Workflow) untereinander, je nach Konfiguration des Kursbausteins. Sobald Sie einen Schritt erledigt haben, öffnet sich der nächste.
 
-![Die Schritte der Aufgabe stehen untereinander; nur "Zuweisung Aufgabenstellung" ist offen und verlangt die Wahl einer Aufgabe](../assets/course_element_task_participant_view1_v2_de.png){ class="shadow lightbox" title="Kursbaustein Aufgabe, Sicht der Teilnehmenden · 2026.11.03" }
+![Die Schritte der Aufgabe stehen untereinander; nur "Zuweisung Aufgabenstellung" ist offen und verlangt die Wahl einer Aufgabe](../assets/course_element_task_participant_view1_v3_de.png){ class="shadow lightbox" title="Kursbaustein Aufgabe, Sicht der Teilnehmenden · 2026.12.24" }
 
 
 !!! note "Quick Links: Aufgabe bearbeiten"

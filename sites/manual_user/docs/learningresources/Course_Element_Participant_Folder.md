@@ -50,7 +50,7 @@ If the submission is to have several steps, for example assignment, feedback and
 
 In the "Template settings" tab, subfolders can be created for both the drop box and the return box, creating a consistent folder structure for all participants. For example, a return box could include a subfolder for content feedback and one for supplementary files, or a drop box could reflect a certain desired structure for the submissions.
 
-!["Template settings" tab with subfolders for the drop box and return box](assets/course_element_participant_folder_template_v1_de.png){ class="shadow lightbox" title="Template settings tab in the course editor" }
+![The return box contains the subfolders "Feedback" and "Supplementary files", the drop box the subfolders "Draft" and "Final version"](assets/course_element_participant_folder_template_v2_en.png){ class="shadow lightbox" title="Template settings tab in the course editor · 2026.12.24" }
 
 !!! warning "Attention"
 

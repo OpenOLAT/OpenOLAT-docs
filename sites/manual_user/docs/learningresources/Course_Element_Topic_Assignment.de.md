@@ -29,7 +29,7 @@ Im Tab "Konfiguration" bestimmen Sie, wie viele Themen Teilnehmende wählen, ob 
 
 Der Tab hat die drei Bereiche "Konfiguration", "Zusätzliche Felder" und "Termine". Jeder Bereich hat einen eigenen Button "Speichern". Speichern Sie deshalb einen Bereich, bevor Sie zum nächsten wechseln. Die Änderungen gelten im Kurs, sobald Sie ihn [publizieren](Using_additional_Course_Editor_Tools.de.md#publish).
 
-![Teilnehmende wählen höchstens ein Thema, und die Themenverantwortlichen müssen sie akzeptieren; das zusätzliche Feld "Umfang" bietet zwei Werte an und erscheint in der Tabelle](assets/course_element_topic_assignment_config_v1_de.png){ class="shadow lightbox" title="Kurseditor, Themenvergabe, Tab Konfiguration · 2026.12.24" }
+![Höchstens ein Thema pro Person, Annahme durch die Themenverantwortlichen, zusätzliches Feld "Umfang" mit zwei Werten, unter "Termine" Einschreibetermin und Abgabetermin eingeschaltet](assets/course_element_topic_assignment_config_v2_de.png){ class="shadow lightbox" title="Kurseditor, Themenvergabe, Tab Konfiguration · 2026.12.24" }
 
 #### Anzahl Themen pro Teilnehmer:in limitieren? {: #topics_per_participant}
 
@@ -171,9 +171,9 @@ Als themenverantwortliche Person entscheiden Sie bei manueller Annahme, wer Ihr 
 
 Klicken Sie auf den Titel des Themas und öffnen Sie den Tab "Verwaltung Benutzer:innen". Er ist in Gruppen gegliedert: In "Zuständig für dieses Thema" stehen die Themenverantwortlichen, in "Akzeptierte Teilnehmer:innen" die Personen, die das Thema erhalten haben. Bei manueller Annahme kommt die Gruppe "Kandidaten" mit den Bewerbungen dazu.
 
-![Unter der Gruppe "Zuständig für dieses Thema" stehen "Akzeptierte Teilnehmer:innen" und "Kandidaten"; beide sind leer, solange sich niemand beworben hat](assets/course_element_topic_assignment_user_management_v1_de.png){ class="shadow lightbox" title="Thema, Tab Verwaltung Benutzer:innen · 2026.12.24" }
+![Unter "Kandidaten" stehen zwei Bewerbungen, darunter die Buttons "Als Teilnehmer:in übernehmen" und "Entfernen"; die Gruppe "Akzeptierte Teilnehmer:innen" ist noch leer](assets/course_element_topic_assignment_user_management_v2_de.png){ class="shadow lightbox" title="Thema, Tab Verwaltung Benutzer:innen · 2026.12.24" }
 
-Markieren Sie unter "Kandidaten" die Personen, denen Sie das Thema vergeben, und klicken Sie auf "Als Teilnehmer:in akzeptieren". OpenOlat verschiebt sie in die Gruppe "Akzeptierte Teilnehmer:innen". Markieren Sie danach die übrigen Kandidat:innen und klicken Sie auf "Entfernen". Beide Gruppen benachrichtigt OpenOlat auf Ihren Wunsch per E-Mail.
+Markieren Sie unter "Kandidaten" die Personen, denen Sie das Thema vergeben, und klicken Sie auf "Als Teilnehmer:in übernehmen". OpenOlat verschiebt sie in die Gruppe "Akzeptierte Teilnehmer:innen". Markieren Sie danach die übrigen Kandidat:innen und klicken Sie auf "Entfernen". Beide Gruppen benachrichtigt OpenOlat auf Ihren Wunsch per E-Mail.
 
 Sie können den Vorgang wiederholen, bis alle Plätze vergeben sind. Wollen Sie die Bewerbungen vorher beenden, klicken Sie im Tab "Beschreibung" auf den Button "Themenstatus auf "Belegt" setzen".
 

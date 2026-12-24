@@ -49,7 +49,7 @@ Soll die Abgabe mehrere Schritte haben, etwa Aufgabenstellung, Feedback und Übe
 
 Im Tab "Template Einstellungen" können sowohl für den Abgabe- als auch den Rückgabeordner Unterordner angelegt und so eine durchgehende Ordner-Struktur für alle Teilnehmenden angelegt werden. Zum Beispiel könnte ein Rückgabeordner einen Unterordner für inhaltliche Feedbacks und einen für ergänzende Dateien umfassen, oder ein Abgabeordner könnte eine gewisse gewünschte Struktur für die Abgaben widerspiegeln.
 
-![Tab "Template Einstellungen" mit Unterordnern für Abgabe- und Rückgabeordner](assets/course_element_participant_folder_template_v1_de.png){ class="shadow lightbox" title="Tab Template Einstellungen im Kurseditor" }
+![Der Rückgabeordner enthält die Unterordner "Feedback" und "Ergänzende Dateien", der Abgabeordner die Unterordner "Entwurf" und "Endfassung"](assets/course_element_participant_folder_template_v2_de.png){ class="shadow lightbox" title="Tab Template Einstellungen im Kurseditor · 2026.12.24" }
 
 !!! warning "Achtung"
 

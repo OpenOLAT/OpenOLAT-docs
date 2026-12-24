@@ -152,7 +152,7 @@ With "Reset SCORM results" at the top right, you delete all transmitted SCORM da
 Like the assessment form, the list only appears if the option "Transfer score value" or "Transfer passed value" is selected under "Transfer score from SCORM" in the course editor.
 
 ### LTI [:octicons-tag-16:{ title="from Release 9.0.0 (OO-558)" }](https://track.frentix.com/issue/OO-558)
-You can also fill in the assessment form for the course element "LTI page". For this, the switch "Transfer score" in the area "Configuration assessment" must be switched on in the course editor:<br>
+You can also fill in the assessment form for the course element "LTI page". For this, the switch "Transfer score" in the area "Assessment configuration" must be switched on in the course editor:<br>
 `Course > Administration > Course editor > Course element "LTI page" > Tab "Page content"`<br>
 When the switch is on, the fields "Scaling factor" and "Score needed to pass" also appear there. The page [Course Element "LTI page"](Course_Element_LTI_Page.md) describes how to set up the course element.
 

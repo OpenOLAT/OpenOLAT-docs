@@ -33,7 +33,7 @@ Besitzer:innen des Kurses konfigurieren den Kursbaustein "Bewertung" im Kursedit
 
 In Lernpfadkursen bestimmen Sie zuoberst im Tab auch, ob Teilnehmende vor der Bewertung den Status "In Korrektur" sehen.
 
-![Oben die Option "Status "Korrigieren" setzen, wenn Zugriff gewährt", darunter die Legende "Konfiguration Bewertung" mit den Schaltern der Bewertung, zuletzt der Bereich "Bewertungsformular"](assets/course_element_assessment_tab_assessment_v1_de.png){ class="shadow lightbox" title="Tab Bewertung im Kurseditor, Lernpfadkurs · 2026.11.02" }
+![Oben die Option zum Status "Korrigieren", darunter "Konfiguration Bewertung" mit Punkten von 0 bis 20 und Bestanden ab 12 Punkten, zuletzt der Bereich "Bewertungsformular"](assets/course_element_assessment_tab_assessment_v2_de.png){ class="shadow lightbox" title="Tab Bewertung im Kurseditor, Lernpfadkurs · 2026.12.24" }
 
 Betreuer:innen füllen beim Bewerten genau die Angaben aus, die Sie hier einschalten. Die einzelnen Einstellungen beschreibt der nächste Abschnitt.
 
@@ -75,7 +75,7 @@ Schalten Sie die Option ein, wenn die Teilnehmenden sehen sollen, ob sie den Kur
 
 Ist zusätzlich "Punkte vergeben" eingeschaltet, wählen Sie unter "Art der Ausgabe" zwischen "Manuell durch Betreuer:in" und "Automatisch durch Punkteschwelle". Bei der automatischen Ausgabe geben Sie die "Punkteschwelle für Bestanden" an.
 
-![Punkte von 0 bis 20, Bestanden/Nicht bestanden ausgeben eingeschaltet und Art der Ausgabe Automatisch durch Punkteschwelle](assets/KB_Bewertung_Punkte_bestanden19.jpg){ class="shadow lightbox" title="Punkte und Bestanden im Tab Bewertung" }
+![Punkte von 0 bis 20 und automatische Ausgabe: Ab der Punkteschwelle von 12 Punkten ist der Kursbaustein bestanden](assets/course_element_assessment_score_passed_v1_de.png){ class="shadow lightbox" title="Punkte und Bestanden im Tab Bewertung · 2026.12.24" }
 
 ### Bei Kurs-Bewertung berücksichtigen
 
