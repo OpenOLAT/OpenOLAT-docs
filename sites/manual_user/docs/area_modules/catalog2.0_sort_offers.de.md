@@ -7,21 +7,20 @@ Dadurch stellt sich die Frage, an welcher Stelle im Katalog die Angebote angezei
 
 ## Sortierung/Reihenfolge auf der Startseite des Katalogs {: #sorting_startpage}
 
-Auf der Startseite des Katalogs wird die Reihenfolge der Objekte durch die Launcher bestimmt. Als Launcher werden die Abschnitte bezeichnet.
+Die Startseite des Katalogs besteht aus Abschnitten, den Launchern. Ihre Reihenfolge bestimmt, was zuoberst steht.
 
 ![Jeder Launcher ist ein eigener Abschnitt der Startseite, hier eine Taxonomieebene mit ihren Kategorien und darunter ausgewählte Lernressourcen](assets/catalog20_sort_offers_startpage_v2_de.png){ class="shadow lightbox" title="Startseite des Katalogs · 2026.09.28" }
 
-!!! note "Wie zeige ich meine Kurse im Katalog?"
-    Anleitung zum Anzeigen von Kursen im Katalog.<br>
+!!! note "Eigene Kurse in den Katalog bringen"
     [Wie zeige ich meine Kurse im Katalog? >](../../manual_how-to/catalog/catalog.de.md)
 
 
 ### Reihenfolge der Launcher festlegen {: #sorting_startpage_launcher}
 
-Die Reihenfolge der Launcher (Abschnitte auf der Startseite) wird in der System-Administration festgelegt unter:<br>
+Systemadministrator:innen legen die Reihenfolge der Launcher in der System-Administration fest:<br>
 `Administration > Module > Katalog > Segment "Startseite"`
 
-Die Reihenfolge kann durch Klick auf die Doppelpfeile zu Beginn der Zeilen festgelegt werden.
+Mit den Doppelpfeilen am Anfang der Zeile verschieben sie einen Launcher nach oben oder unten.
 
 ![Vier Launcher mit Doppelpfeilen in der Spalte Position zum Umsortieren](assets/catalog20_sort_offers_startpage_launchers_v1_de.png){ class="shadow lightbox" title="Segment Startseite im Modul Katalog" }
 
@@ -32,7 +31,7 @@ Die Reihenfolge kann durch Klick auf die Doppelpfeile zu Beginn der Zeilen festg
 
 ### Sortierung innerhalb eines Launchers {: #sorting_startpage_inside_launcher}
 
-Innerhalb eines Launcher hängt die Reihenfolge der Angebote vom Launchertyp ab:
+Innerhalb eines Launchers hängt die Reihenfolge der Angebote vom Launchertyp ab:
 
 !!! note "Launchertyp"
     Die Launchertypen konfigurieren Systemadministrator:innen in der System-Administration unter: `Administration > Module > Katalog > Segment "Startseite"`<br>

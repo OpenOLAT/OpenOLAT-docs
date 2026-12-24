@@ -8,9 +8,9 @@ Microsoft Teams is the web conferencing solution from Microsoft. In courses and 
 You configure the module in the system administration under:<br>
 `Administration > External tools > Microsoft Teams`
 
-Above the view there are three buttons side by side, the segments "Configuration", "Online-meetings" and "Calendar". The active segment is highlighted, a click on another one switches the view below.
+Above the view there are three buttons side by side, the segments "Configuration", "Online meetings" and "Calendar". The active segment is highlighted, a click on another one switches the view below.
 
-![Menu item Microsoft Teams under External tools: module switched on, enabled for five places, Online-Meetings without date/permanent set to Off, fields for access data made unreadable](assets/teams_module_overview_v1_en.png){ class="shadow lightbox" title="Microsoft Teams module in the system administration · 2026.11.27" }
+![Menu item Microsoft Teams under External tools: module switched on, enabled for five places, Online meetings without date/permanent set to Off, fields for access data made unreadable](assets/teams_module_overview_v1_en.png){ class="shadow lightbox" title="Microsoft Teams module in the system administration · 2026.11.27" }
 
 The section [Prerequisites](#prerequisites) describes the prerequisites for the connection to Microsoft 365. How owners and coaches create individual online meetings is described in the user manual in the chapter [Course Element "Microsoft Teams"](../../manual_user/learningresources/Course_Element_Microsoft_Teams.md). How the roles Organizer, Presenter and Attendee are assigned in a Teams meeting and what the moderator setting does is described there in the section [Roles in MS Teams](../../manual_user/learningresources/Course_Element_Microsoft_Teams.md#teams_roles).
 
@@ -44,9 +44,9 @@ In the segment "Configuration", you switch Microsoft Teams on for the instance. 
 
 ### Configuration of Microsoft Teams integration {: #teams_config}
 
-The fields "Activate for" and "Online-Meetings without date/permanent" only appear when the module is switched on.
+The fields "Activate for" and "Online meetings without date/permanent" only appear when the module is switched on.
 
-![Module switched on, marked are Activate for with five places and Online-Meetings without date/permanent set to On, access data made unreadable](assets/teams_module_config_v1_en.png){ class="shadow lightbox" title="Segment Configuration in the Microsoft Teams module · 2026.10.02" }
+![Module switched on, marked are Activate for with five places and Online meetings without date/permanent set to On, access data made unreadable](assets/teams_module_config_v1_en.png){ class="shadow lightbox" title="Segment Configuration in the Microsoft Teams module · 2026.10.02" }
 
 #### Module "Microsoft Teams" {: #module_enabled}
 
@@ -56,12 +56,12 @@ Switches Microsoft Teams on or off for the whole instance. If the module is swit
 
 Enables Microsoft Teams individually for the places where online meetings are created: Course element "Microsoft Teams", "Course events", Course element "Appointment scheduling", "Groups" and "Supervisor chat".
 
-#### Online-Meetings without date/permanent [:octicons-tag-16:{ title="from Release 21.1.0 (OO-9666)" }](https://track.frentix.com/issue/OO-9666) {: #permanent_meetings}
+#### Online meetings without date/permanent [:octicons-tag-16:{ title="from Release 21.1.0 (OO-9666)" }](https://track.frentix.com/issue/OO-9666) {: #permanent_meetings}
 
 Determines whether permanent reservations may be created in courses and groups. A permanent reservation is an online meeting without a start and an end. It is permanently open, but it does not appear in any calendar.<br>
-With "On" (default), the selection "Add online-meeting" offers the variant "Add permanent meeting room". With "Off", this variant is missing in the course element "Microsoft Teams", in the group tool "Microsoft Teams" and in the course tool "Teams". Every new online meeting then needs a start and an end and appears in the calendar. This helps organisations that want to plan all online meetings and keep track of them in the calendar.<br>
+With "On" (default), the selection "Add online meeting" offers the variant "Add permanent meeting room". With "Off", this variant is missing in the course element "Microsoft Teams", in the group tool "Microsoft Teams" and in the course tool "Teams". Every new online meeting then needs a start and an end and appears in the calendar. This helps organisations that want to plan all online meetings and keep track of them in the calendar.<br>
 Existing permanent reservations are kept when you set the option to "Off". They can still be opened, edited and saved without a date.<br>
-The BigBlueButton module has the same setting under the name "Online-Meetings without date", see [BigBlueButton module](BigBlueButton_module.md#tab_config).
+The BigBlueButton module has the same setting under the name "Online meetings without date", see [BigBlueButton module](BigBlueButton_module.md#tab_config).
 
 #### Application (client) ID, Client secret, Tenant GUID {: #tenant_credentials}
 
@@ -123,15 +123,15 @@ If Microsoft unexpectedly asks for the approval of an administrator at the login
 
 ---
 
-## Online-meetings {: #tab_online-meetings}
+## Online meetings {: #tab_online-meetings}
 
-In the segment "Online-meetings", you keep track of all Microsoft Teams online meetings in the instance and clean up meetings that are no longer needed.
+In the segment "Online meetings", you keep track of all Microsoft Teams online meetings in the instance and clean up meetings that are no longer needed.
 
 The table shows "Name", "Without date", "Start", "End" and "Context" for each meeting. Use the search to find individual meetings. With "Delete" you remove one meeting, or several selected meetings at once. OpenOlat then also deletes the calendar entry and the recordings it has taken over.
 
 A click on the context opens the group or the course in which the meeting was created. For a meeting from a course element, it opens this course element directly. For online meetings that are created via the option "Course events", the column "Context" remains empty.
 
-![All online meetings of the instance with the context as a link to the course or group and Delete in each row, for some of the meetings the context remains empty](assets/teams_module_meetings_v1_en.png){ class="shadow lightbox" title="Segment Online-meetings in the Microsoft Teams module · 2026.10.02" }
+![All online meetings of the instance with the context as a link to the course or group and Delete in each row, for some of the meetings the context remains empty](assets/teams_module_meetings_v1_en.png){ class="shadow lightbox" title="Segment Online meetings in the Microsoft Teams module · 2026.10.02" }
 
 ---
 

@@ -7,19 +7,21 @@ Before the first educational product is created, system administrators set the r
 
 ## How do I do this?
 
-In the segment "Element types" of the Course Planner module settings:
+Open the segment "Element types" in the module settings of the Course Planner:
 
-1. Select "Create type for implementation" if the type is at the top (e.g. program). Select "Create type for element" if it lies below (e.g. semester or module).
-2. Enter title and reference.
+1. Click one of the two buttons:
+    * "Create type for implementation" for the top level of a product, e.g. program
+    * "Create type for element" for a level below, e.g. semester or module
+2. Enter the title and reference.
 3. Under "Subelements", define whether the type can contain further elements.
-4. Under "Content", select "No content", "Single course" or "Course bundle" (several courses).
-5. Optionally switch on the features "Absences", "Calendars" and "Progress".
+4. Under "Content", select one of the options "No content", "Single course" or "Course bundle" (several courses).
+5. Switch on what course planners need for elements of this type: "Absences" (absences of the participants), "Calendars" (dates of all assigned courses) and "Progress" (learning progress in learning path courses).
 
 ## Prerequisites
 
-The Course Planner must be activated. For the feature "Absences", the module "Events and absences" must be active.
+The Course Planner must be activated. For "Absences", the module "Events and absences" must be active.
 
-## Where do I find the setting
+## Where do I find the setting?
 
 In the system administration under `Administration > Modules > Course Planner > Segment "Element types"`
 

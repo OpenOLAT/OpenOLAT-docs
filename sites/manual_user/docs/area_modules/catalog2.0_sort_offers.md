@@ -7,21 +7,20 @@ This raises the question of where in the catalog the offers are displayed.
 
 ## Sorting/order on the catalog start page {: #sorting_startpage}
 
-On the start page of the catalog, the order of the objects is determined by the launchers. The sections are referred to as launchers.
+The start page of the catalog consists of sections, the launchers. Their order determines what is at the top.
 
 ![Each launcher is a section of its own on the start page, here a taxonomy level with its categories and below it selected learning resources](assets/catalog20_sort_offers_startpage_v2_en.png){ class="shadow lightbox" title="Start page of the catalog · 2026.09.28" }
 
-!!! note "How do I display my courses in the catalog?"
-    Instructions on how to display courses in the catalog.<br>
+!!! note "Getting your own courses into the catalog"
     [How do I display my courses in the catalog? >](../../manual_how-to/catalog/catalog.md)
 
 
 ### Set the order of launchers {: #sorting_startpage_launcher}
 
-The order of the launchers (sections on the start page) is defined in the system administration under:<br>
+System administrators define the order of the launchers in the system administration:<br>
 `Administration > Modules > Catalog > Segment "Launch page"`
 
-The order can be set by clicking on the double arrows at the beginning of the lines.
+With the double arrows at the beginning of the row, they move a launcher up or down.
 
 ![The double arrows in the Position column move a launcher up or down on the start page of the catalog](assets/catalog20_sort_offers_startpage_launchers_v2_en.png){ class="shadow lightbox" title="Segment Launch page in the module Catalog · 2026.12.09" }
 

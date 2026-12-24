@@ -123,13 +123,15 @@ Gehen Sie dazu folgendermassen vor:
 
 ## Analyse: Tab Übersicht {: #tab_overview}
 
-Die ersten 4 Tabs (Übersicht, Tabellen, Diagramme, Einzelne Formulare) entsprechen denen bei der [Datenerhebung](Quality_Management_Data_Collections.de.md), haben jedoch hier eine andere Datengrundlage: In der Analyse sind es mehrere Datenerhebungen.
+Die ersten 4 Tabs (Übersicht, Tabellen, Diagramme, Einzelne Formulare) zeigen das Gleiche wie die gleichnamigen Segmente im [Report einer Datenerhebung](Quality_Management_Data_Collections.de.md#tab_report). Die Analyse wertet jedoch mehrere Datenerhebungen zusammen aus.
 
-Im Tab Übersicht werden die Kennzahlen und pro Rubrik 1 Diagramm angezeigt.
+Der Tab "Übersicht" beginnt mit den Kennzahlen, zum Beispiel der Rücklaufquote. Darunter folgt für jede Rubrik ein Diagramm:
 
-In jedem Diagramm zeigt ein Balken je Frage den Durchschnittswert (über alle Datenerhebungen).
+* Jeder Balken zeigt den Durchschnitt einer Frage über alle Datenerhebungen.
+* Der Balken T zeigt den Durchschnitt aller Fragen der Rubrik.
+* Was die Farben der Balken bedeuten, steht unter [Der Farbcode in Analysen](#color_code).
 
-Ausserdem zeigt der Balken T ein Gesamttotal (Durchschnitt aller Fragen).
+Zuunterst zeigt das Diagramm "Bearbeitungsdauer", wie lange die Teilnehmer:innen für das Formular gebraucht haben.
 
 ![Kennzahlen mit Anzahl Datenerhebungen und Rücklaufquote, Balkendiagramm Gesamttotal Rubriken mit rot und grün eingefärbten Balken je Frage und dem Balken T](assets/quality_management_analysis_overview_v1_de.png){ class="shadow lightbox" title="Tab Übersicht einer Analyse" }
 

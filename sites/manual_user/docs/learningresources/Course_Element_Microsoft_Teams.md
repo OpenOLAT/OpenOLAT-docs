@@ -49,19 +49,19 @@ There are three roles in an online meeting with MS Teams:
 
 ## Create online meetings with closed course editor [:octicons-tag-16:{ title="from Release 15.4 (OO-5124)" }](https://track.frentix.com/issue/OO-5124) {: #closed_editor_configuration}
 
-So that participants can enter an online meeting with Microsoft Teams directly from the course, course owners and coaches create online meetings for it. This is done in the running course, not in the course editor. When they open the course element "Microsoft Teams", two buttons appear side by side above its view: the segments "Online-meetings" and "Meeting management". The active segment is highlighted, and a click on the other one switches the view below. The selection "Add online-meeting" is in the segment "Meeting management":<br>
-`Course element "Microsoft Teams" > Segment "Meeting management" > Add online-meeting`
+So that participants can enter an online meeting with Microsoft Teams directly from the course, course owners and coaches create online meetings for it. This is done in the running course, not in the course editor. When they open the course element "Microsoft Teams", two buttons appear side by side above its view: the segments "Online meetings" and "Meeting management". The active segment is highlighted, and a click on the other one switches the view below. The selection "Add online meeting" is in the segment "Meeting management":<br>
+`Course element "Microsoft Teams" > Segment "Meeting management" > Add online meeting`
 
 ### Variants when creating online meetings {: #meeting_variants}
 
-The selection "Add online-meeting" offers four variants:
+The selection "Add online meeting" offers four variants:
 
-  * **Add online-meeting**: a single online meeting with a start and an end.
-  * **Add permanent meeting room**: an online meeting without a date that is permanently open. The variant only appears if the system administration has left the option [Online-Meetings without date/permanent](../../manual_admin/administration/Teams_module.md#permanent_meetings) set to "On". "On" is the default. [:octicons-tag-16:{ title="from Release 21.1.0 (OO-9666)" }](https://track.frentix.com/issue/OO-9666)
+  * **Add online meeting**: a single online meeting with a start and an end.
+  * **Add permanent meeting room**: an online meeting without a date that is permanently open. The variant only appears if the system administration has left the option [Online meetings without date/permanent](../../manual_admin/administration/Teams_module.md#permanent_meetings) set to "On". "On" is the default. [:octicons-tag-16:{ title="from Release 21.1.0 (OO-9666)" }](https://track.frentix.com/issue/OO-9666)
   * **Add daily recurring meeting**: one online meeting per working day, Monday to Friday, in a selected period.
   * **Add weekly recurring meeting**: one online meeting per week in a selected period.
 
-![Open selection Add online-meeting with four variants, Add permanent meeting room is marked](assets/course_element_microsoft_teams_add_meeting_v1_en.png){ class="shadow lightbox" title="Segment Meeting management in the Microsoft Teams course element · 2026.10.05" }
+![Open selection Add online meeting with four variants, Add permanent meeting room is marked](assets/course_element_microsoft_teams_add_meeting_v1_en.png){ class="shadow lightbox" title="Segment Meeting management in the Microsoft Teams course element · 2026.10.05" }
 
 Each variant creates separate online meetings, for recurring meetings one per date. In the segment "Meeting management", the link "Edit" opens each online meeting individually. Once an online meeting including its follow-up time is over, "View" appears there instead. The link "Delete" removes an online meeting after a confirmation. To delete several online meetings together, select them and then choose "Delete".
 
@@ -109,7 +109,7 @@ Each variant creates separate online meetings, for recurring meetings one per da
 
 !!! info "Important"
 
-    For daily or weekly recurring online meetings, you also define "Start recurring date" and "End recurring date". In the next step, the wizard lists all dates of this period. There you can delete individual dates or add dates via "Add online-meeting".
+    For daily or weekly recurring online meetings, you also define "Start recurring date" and "End recurring date". In the next step, the wizard lists all dates of this period. There you can delete individual dates or add dates via "Add online meeting".
 
 In the configuration of an online meeting, the link "Show room bookings" opens a calendar with all Microsoft Teams online meetings of the instance that have a date, both when creating and when editing. Permanent meeting rooms without a date do not appear in it. Despite its label, the calendar does not show room bookings from the "Rooms" module, only online meetings. For daily or weekly recurring online meetings, the button "Show room bookings" is in step 2 of the wizard, above the list of dates. This makes it easier to identify time bottlenecks or heavy system load at an early stage and, if necessary, to select another date.
 
@@ -126,14 +126,14 @@ The prerequisite is that the system administration has switched on the function 
 When you create or edit an online meeting, you define whether and how it is recorded. The default values come from the system administration, and you can change them for each online meeting.
 
   *  **Meeting recording**: With "On", the online meeting may be recorded. All persons must then check "I agree" on the page of the online meeting before entering, and the selection "Participants can open the meeting" is fixed to "Not allowed". OpenOlat remembers the consent for this online meeting when the person joins and pre-checks it on the next visit. This does not apply to persons logged in as guest. With "Off", nothing is recorded, and the page of the online meeting shows no recordings.
-  *  **Recording start**: "Automatically when the meeting starts" or "Manually by the meeting host". The setting takes effect at the first start of the online meeting. The person who starts it for the first time sees the checkbox "Start recording automatically" next to the button "Start the online-meeting". It is pre-set according to this setting and can be changed before the start. After that, the page shows all persons the button "Join the online-meeting" and no checkbox any more, even if the meeting in Microsoft Teams has already ended.
+  *  **Recording start**: "Automatically when the meeting starts" or "Manually by the meeting host". The setting takes effect at the first start of the online meeting. The person who starts it for the first time sees the checkbox "Start recording automatically" next to the button "Start the online meeting". It is pre-set according to this setting and can be changed before the start. After that, the page shows all persons the button "Join the online meeting" and no checkbox any more, even if the meeting in Microsoft Teams has already ended.
   *  **Automatically publish recording for**: The roles that see the recording after the online meeting: "Owners and coaches", "Course / group participants", "All meeting's attendees (without guests)" and "Guests". If no role is selected, OpenOlat does not publish the recording automatically. You then publish it manually after the online meeting.
 
 The two fields "Recording start" and "Automatically publish recording for" only appear when meeting recording is switched on.
 
 The image only shows the lower part of the form. The other fields, for example the link "Show room bookings", are described in the section [Add online meeting: The settings in detail](#add_meeting).
 
-![Meeting recording on, below it Recording start and four roles for publishing, the card Not allowed fixed](assets/course_element_microsoft_teams_recording_settings_v2_en.png){ class="shadow lightbox" title="Lower part of the dialog Add online-meeting · 2026.11.30" }
+![Meeting recording on, below it Recording start and four roles for publishing, the card Not allowed fixed](assets/course_element_microsoft_teams_recording_settings_v2_en.png){ class="shadow lightbox" title="Lower part of the dialog Add online meeting · 2026.11.30" }
 
 ### Recordings after the online meeting {: #recordings_list}
 
@@ -143,9 +143,9 @@ It is faster for the Organizer, that is the person who started the online meetin
 
 The list shows "Name", "Start", "End" and the link "Open" for each recording. "Open" displays the recording in OpenOlat, where it can also be downloaded. The link appears as soon as OpenOlat has fetched the file, and only if the recording is published for a role of the person. This also applies to owners and coaches.
 
-The image shows the page of an online meeting shortly after the end: the recording is in the list, the column "Open" is still empty. Above it are the notice "Recordings" with "I agree" and the button "Join the online-meeting". Next to the button, the name from your Microsoft account under which you join is shown in brackets, not your name in OpenOlat.
+The image shows the page of an online meeting shortly after the end: the recording is in the list, the column "Open" is still empty. Above it are the notice "Recordings" with "I agree" and the button "Join the online meeting". Next to the button, the name from your Microsoft account under which you join is shown in brackets, not your name in OpenOlat.
 
-![Notice Recordings with I agree above the button Join the online-meeting, below it a recording still without the link Open](assets/course_element_microsoft_teams_recording_start_page_v1_en.png){ class="shadow lightbox" title="Page of an online meeting with meeting recording · 2026.10.05" }
+![Notice Recordings with I agree above the button Join the online meeting, below it a recording still without the link Open](assets/course_element_microsoft_teams_recording_start_page_v1_en.png){ class="shadow lightbox" title="Page of an online meeting with meeting recording · 2026.10.05" }
 
 Owners and coaches additionally see the column "Publish" and, for each recording, the menu "More actions" at the end of the row. If a number of days is entered in the system administration under "Delete recordings automatically", the column "Will not be automatically deleted" (lock icon) shows them which recordings are excluded from it.
 
@@ -188,29 +188,29 @@ If you want to keep track of the online meetings of the course, you find them in
 
 ## Start the online meeting {: #start_meeting}
 
-So that participants can join an online meeting, someone must start it first. An owner or coach of the course does this on the page of the online meeting: segment "Online-meetings", then "Select". To do so, they must be logged in to OpenOlat with the Microsoft account of their organisation, see [Microsoft Teams module: Prerequisites](../../manual_admin/administration/Teams_module.md#prerequisites). The page then shows the button "Start the online-meeting". It is active from the start minus the prep time, for online meetings without a date at any time. If the online meeting is already running, the button is called "Join the online-meeting". Next to it is the name under which the person joins.
+So that participants can join an online meeting, someone must start it first. An owner or coach of the course does this on the page of the online meeting: segment "Online meetings", then "Select". To do so, they must be logged in to OpenOlat with the Microsoft account of their organisation, see [Microsoft Teams module: Prerequisites](../../manual_admin/administration/Teams_module.md#prerequisites). The page then shows the button "Start the online meeting". It is active from the start minus the prep time, for online meetings without a date at any time. If the online meeting is already running, the button is called "Join the online meeting". Next to it is the name under which the person joins.
 
-Participants start the online meeting on the same page if "Participants can open the meeting" is set to "Allowed" and they are logged in with the Microsoft account of their organisation. For them, the button "Start the online-meeting" is active from the start, for online meetings without a date at any time. An owner or coach must start daily or weekly recurring online meetings. Step by step: [How do participants start an online meeting with Microsoft Teams?](../../manual_how-to/teams_participants_open/teams_participants_open.md)
+Participants start the online meeting on the same page if "Participants can open the meeting" is set to "Allowed" and they are logged in with the Microsoft account of their organisation. For them, the button "Start the online meeting" is active from the start, for online meetings without a date at any time. An owner or coach must start daily or weekly recurring online meetings. Step by step: [How do participants start an online meeting with Microsoft Teams?](../../manual_how-to/teams_participants_open/teams_participants_open.md)
 
-Without a Microsoft login, the page also shows owners and coaches the warning "You need to log in with a Microsoft Azure account to create new online meetings." The button "Join the online-meeting" then stays locked until someone with a Microsoft login has started the online meeting. Next to it is "(as guest)".
+Without a Microsoft login, the page also shows owners and coaches the warning "You need to log in with a Microsoft Azure account to create new online meetings." The button "Join the online meeting" then stays locked until someone with a Microsoft login has started the online meeting. Next to it is "(as guest)".
 
-![How you recognise the missing Microsoft login: warning about logging in with a Microsoft Azure account, below it the locked button Join the online-meeting with the addition as guest](assets/course_element_microsoft_teams_join_v2_en.png){ class="shadow lightbox" title="Online meeting from the owners' view · 2026.11.30" }
+![How you recognise the missing Microsoft login: warning about logging in with a Microsoft Azure account, below it the locked button Join the online meeting with the addition as guest](assets/course_element_microsoft_teams_join_v2_en.png){ class="shadow lightbox" title="Online meeting from the owners' view · 2026.11.30" }
 
 If participants may open the online meeting, they also see this warning without a Microsoft login.
 
 ## Participant view {: #participant_perspective}
 
-When a participant opens the course element, the list "Current and upcoming online-meetings" appears. If there are past online meetings, the list "Past online-meetings" follows below it. Online meetings without a date are marked in the column "Without date" and always appear in the first list. A click on "Select" opens the page of the respective online meeting. Owners and coaches see the same lists in the segment "Online-meetings", next to it the segment "Meeting management".
+When a participant opens the course element, the list "Current and upcoming online meetings" appears. If there are past online meetings, the list "Past online meetings" follows below it. Online meetings without a date are marked in the column "Without date" and always appear in the first list. A click on "Select" opens the page of the respective online meeting. Owners and coaches see the same lists in the segment "Online meetings", next to it the segment "Meeting management".
 
-![List Current and upcoming online-meetings with four online meetings, three of them without a date, each with the link Select](assets/course_element_microsoft_teams_overview_v1_en.png){ class="shadow lightbox" title="Segment Online-meetings from the owners' view · 2026.10.05" }
+![List Current and upcoming online meetings with four online meetings, three of them without a date, each with the link Select](assets/course_element_microsoft_teams_overview_v1_en.png){ class="shadow lightbox" title="Segment Online meetings from the owners' view · 2026.10.05" }
 
 Which button participants see on the page of the online meeting depends on whether the online meeting is already running:
 
 | Button | Meaning |
 |---|---|
-| "Join the online-meeting" | The online meeting has been started. A click opens it in Microsoft Teams in a new window. |
-| "Join the online-meeting", locked | Nobody has started the online meeting yet. |
-| "Start the online-meeting" | Nobody has started the online meeting yet, and the participant may start it themselves with their Microsoft login. |
+| "Join the online meeting" | The online meeting has been started. A click opens it in Microsoft Teams in a new window. |
+| "Join the online meeting", locked | Nobody has started the online meeting yet. |
+| "Start the online meeting" | Nobody has started the online meeting yet, and the participant may start it themselves with their Microsoft login. |
 
 Next to the button is the name under which the person joins. Without a Microsoft login in OpenOlat, it shows "(as guest)", regardless of the guest access of the course. Who starts the online meeting and when is described in the section [Start the online meeting](#start_meeting). Whether participants may also open it without a coach is determined by the setting "Participants can open the meeting" (see [Add online meeting: The settings in detail](#add_meeting)).
 
@@ -218,7 +218,7 @@ If meeting recording is switched on for the online meeting and the button is act
 
 !!! info "Important"
 
-    Joining is no longer possible for online meetings that have ended. The page of the online meeting then shows "The online-meeting has already ended."
+    Joining is no longer possible for online meetings that have ended. The page of the online meeting then shows "The online meeting has already ended."
 
 ## Troubleshooting {: #troubleshooting}
 

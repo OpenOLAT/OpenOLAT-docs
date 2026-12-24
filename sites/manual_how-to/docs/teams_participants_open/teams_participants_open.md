@@ -77,12 +77,12 @@ With "Allowed", what counts is who starts first: a coach only becomes Organizer 
 
 ## Step 3: Create the online meeting {: #step_3}
 
-You create the online meeting in the running course. Open the course element and click "Add online-meeting" in the segment "Meeting management". A selection of variants opens:<br>
-`Course element "Microsoft Teams" > Segment "Meeting management" > Add online-meeting`
+You create the online meeting in the running course. Open the course element and click "Add online meeting" in the segment "Meeting management". A selection of variants opens:<br>
+`Course element "Microsoft Teams" > Segment "Meeting management" > Add online meeting`
 
 So that participants can start, select one of these two variants:
 
-* **Add online-meeting:** for a meeting with a fixed date. Fill in the fields "Name", "Start" and "End".
+* **Add online meeting:** for a meeting with a fixed date. Fill in the fields "Name", "Start" and "End".
 * **Add permanent meeting room:** for a study group that meets again and again. The online meeting is open at any time. Fill in the field "Name". The variant appears if the system administration permits it.
 
 !!! info "Important"
@@ -106,7 +106,7 @@ If the group meets without a coach, allow the participants to start. In the form
       * "Everyone": all participants.
 4. Click "Save".
 
-![This is how participants may start: meeting recording off, card Allowed selected, Presenters set to Everyone](assets/teams_participants_open_settings_v1_en.png){ class="shadow lightbox" title="Dialog Add online-meeting · 2026.12.24" }
+![This is how participants may start: meeting recording off, card Allowed selected, Presenters set to Everyone](assets/teams_participants_open_settings_v1_en.png){ class="shadow lightbox" title="Dialog Add online meeting · 2026.12.24" }
 
 Check the settings before the first start. As soon as someone has started the online meeting, the form only displays them. If different settings are to apply after that, create a new online meeting.
 
@@ -123,22 +123,22 @@ This step is for participants.
 1. Log in to OpenOlat via "Microsoft Azure AD" with the Microsoft account of your organisation. If you are already logged in with OpenOlat username and password, log out first.
 2. In the course, open the course element for Microsoft Teams; in the image it is called "Lerngruppe online" (study group online). In a group, open the tool "Microsoft Teams".
 3. Click "Select" next to the online meeting.
-4. Click "Start the online-meeting". Microsoft Teams opens in a new tab.
+4. Click "Start the online meeting". Microsoft Teams opens in a new tab.
 
-![The button Start the online-meeting shows that you can open the online meeting yourself as a participant](assets/teams_participants_open_start_v1_en.png){ class="shadow lightbox" title="Page of the online meeting for participants · 2026.12.24" }
+![The button Start the online meeting shows that you can open the online meeting yourself as a participant](assets/teams_participants_open_start_v1_en.png){ class="shadow lightbox" title="Page of the online meeting for participants · 2026.12.24" }
 
 **From when?** Participants can start from the time that is shown as the start of the online meeting. Depending on the setting, owners and coaches can start a few minutes earlier (prep time). You start a permanent meeting room at any time.
 
-**Is the button called "Join the online-meeting" and can you click it?** Then someone has already started. Click it to join.
+**Is the button called "Join the online meeting" and can you click it?** Then someone has already started. Click it to join.
 
 **Is the button locked (greyed out) or does an error message appear?** This table shows the reason:
 
 | What you see | Reason | What helps |
 |---|---|---|
-| "Join the online-meeting" locked, above it the warning "You need to log in with a Microsoft Azure account to create new online meetings." | You are logged in without a Microsoft account | Log out and log in again via "Microsoft Azure AD", or wait until someone else has started |
-| "Join the online-meeting" locked, without a warning | Participants may not open this online meeting | Wait until an owner or coach has started |
-| "Start the online-meeting" locked | The online meeting has not begun yet | Open the page again from the start time on |
-| Error message "Organizer is missing" after clicking "Start the online-meeting" | The online meeting is one of a series of daily or weekly recurring meetings | Wait until an owner or coach has started |
+| "Join the online meeting" locked, above it the warning "You need to log in with a Microsoft Azure account to create new online meetings." | You are logged in without a Microsoft account | Log out and log in again via "Microsoft Azure AD", or wait until someone else has started |
+| "Join the online meeting" locked, without a warning | Participants may not open this online meeting | Wait until an owner or coach has started |
+| "Start the online meeting" locked | The online meeting has not begun yet | Open the page again from the start time on |
+| Error message "Organizer is missing" after clicking "Start the online meeting" | The online meeting is one of a series of daily or weekly recurring meetings | Wait until an owner or coach has started |
 
 [To the top of the page ^](#teams_participants_open)
 
@@ -150,7 +150,7 @@ If a participant has started, the roles in Microsoft Teams are assigned as follo
 
 * **Organizer** is not a coach. Coaches therefore cannot create breakout rooms in this online meeting.
 * **Presenters** are the persons according to the setting "Presenters". They share their screen and manage content.
-* **Coaches** join at any time via "Join the online-meeting".
+* **Coaches** join at any time via "Join the online meeting".
 
 If you do need breakout rooms as a coach, create a new online meeting with "Not allowed" and start it yourself. More on the roles under [Roles in MS Teams](../../manual_user/learningresources/Course_Element_Microsoft_Teams.md#teams_roles).
 

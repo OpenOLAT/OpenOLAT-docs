@@ -56,25 +56,23 @@ Gehen Sie nun als Kursbesitzer:in in den Tab "Freigabe", um die gewünschten wei
 
 Kurse können jederzeit in den Katalog eingetragen werden. Wer einen Kurs dort sieht, hängt von der Kursrolle der Person, von der Freigabe und vom Veröffentlichungsstatus des Kurses ab:
 
-Benutzerrolle| Freigabe| Veröffentlichungsstatus
+Kursrolle| Freigabe| Kurs im Katalog sichtbar
 ---|---|---
 Besitzer:in der Lernressource| Privat, Buchbar, Offen| immer sichtbar
 Betreuer:in der Lernressource| Privat, Buchbar, Offen| immer sichtbar, Zugang ab "Freigabe Betreuer:innen"
 Teilnehmer:in der Lernressource| Privat, Buchbar, Offen| immer sichtbar, Zugang ab "Veröffentlicht"
-Alle OpenOlat Benutzer:innen| Offen| "Veröffentlicht" oder "Beendet"
-Alle OpenOlat Benutzer:innen| Buchbar, Angebot mit Standardbedingung| "Veröffentlicht" oder "Beendet"
-Alle OpenOlat Benutzer:innen| Buchbar, Angebot mit "Benutzerdefinierte Bedingung"| im Angebot gewählte Status und immer "Beendet"
+Alle OpenOlat-Benutzer:innen| Offen| "Veröffentlicht" oder "Beendet"
+Alle OpenOlat-Benutzer:innen| Buchbar, Angebot ohne eigene Bedingung| "Veröffentlicht" oder "Beendet"
+Alle OpenOlat-Benutzer:innen| Buchbar, Angebot mit "Benutzerdefinierte Bedingung"| in den Status, die im Angebot gewählt sind, und immer bei "Beendet"
 Gäste| Offen & Gastzugang aktiviert| "Veröffentlicht"
 
-Hier noch ein Beispiel wie sich die Einstellungen der Konfiguration auf den Katalog auswirken:
-
-### Beispiel
+### Beispiel: privater Kurs in Vorbereitung {: #beispiel}
 
 Eine Kursbesitzer:in trägt einen Kurs im Katalog ein. Der Kurs hat den Status "Vorbereitung" und steht bei der Freigabe auf "Privat" (Mitgliederverwaltung durch Administration).
 
 In diesem Fall sehen nur Kursbesitzer:innen und die eingetragenen Mitglieder den Kurs im Katalog. Betreuer:innen betreten ihn ab dem Status "Freigabe Betreuer:innen", Teilnehmer:innen ab "Veröffentlicht".
 
-## Anmelden über den Katalog
+## Einschreibung vor der Veröffentlichung ermöglichen {: #anmelden-uber-den-katalog}
 
 Interessierte können sich über den Katalog in einen Kurs eintragen, bevor er veröffentlicht ist. Als Kursbesitzer:in konfigurieren Sie den Kurs dafür so:
 

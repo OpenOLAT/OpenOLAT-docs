@@ -28,7 +28,7 @@ You can also create new sections and assignments for these sections.
 
 Open the desired Portfolio 2.0 template.
 
-1. Select the desired section in the "Overview" tab and click "New assignment" to create it, or select the link "New assignment" directly and then assign it to a section.
+1. Select the desired section in the "Overview" tab and click "New assignment". Or click "New assignment" directly and then assign the assignment to a section.
 ![Create new assignment in the Overview tab, select section for the assignment](assets/Portffolio_new_assignment_20_en.jpg){ class="shadow lightbox" title="Overview tab of the Portfolio 2.0 template" }
 
 2. Enter a short title and, if possible, also add a summary for a better overview for the users.
@@ -40,51 +40,55 @@ Open the desired Portfolio 2.0 template.
 
 5. Under "Section", select the desired section for the assignment if needed. The assignment will then appear in this section.
 
-6. Finally, save everything.
+6. Click "Save".
 
 In the "Entries" tab, existing assignments can be edited, moved or deleted.
 
 ## Create and edit an assignment of type "Form"
 
-1. Select the desired section in the "Overview" tab and click "New assignment" to create it, or select the link "New assignment" directly and then assign it to a section.
+With an assignment of type "Form", users fill in a form and use it to evaluate their work, for example. If you allow it, other people fill in the form as well. This is how users obtain a peer review or feedback based on fixed criteria, for example. The form element [Rubric](Form_Element_Rubric.md) is well suited to such criteria.
 
-2. Enter a short title and, if possible, also add a summary for a better overview for the users.
+It is best to create the learning resource "Form" in the authoring area beforehand. You can then select it directly in the assignment.
 
-3. Select "Form" as the type.
+Open the desired Portfolio 2.0 template.
 
-4. Under "Select form", you can then select a previously created "Form" learning resource or create a new form. A corresponding dialog appears. If you create a new form here, you will have to call it up and design it later in the authoring area.
+1. Click the desired section in the "Overview" tab and then "New assignment".
 
-    !!! tip "Tip"
+2. Enter a short title and preferably also a summary so that users quickly understand what the assignment is about.
 
-        The "Form" type, especially the "Rubric" question type, is particularly suitable for peer reviews, criteria-related feedback or clear evaluations.
+3. Describe the assignment in the field "Assignment" or upload the task description under "Document". If the form already contains the task description, leave both fields empty.
 
-    We recommend creating the learning resource "Form" in advance and then including it in the portfolio template afterwards.
+4. Under "Section", check in which section the assignment will appear.
 
-    The actual assignment can be entered as text in the "Assignment" area, uploaded and saved as a document in the "Document" area, or integrated directly into the form.
+5. Under "Type", select the entry "Form".
 
-5. The evaluation mode can then be defined in more detail.
+6. Click "Select a form" and select the learning resource "Form". You can also create a new form in the same dialog. It is still empty, you add the questions afterwards in the authoring area.
 
-    * **Only self evaluation**: Users create a self evaluation and answer the questions in the form. For example, they can assess their own competence regarding certain aspects. An external evaluation based on the form, e.g. by teachers, is not possible.
+7. Under "Evaluation", define who fills in the form:
 
-    * **Auto and external evaluation**: Both a self evaluation and several external evaluations can be made. The self evaluation is not shown to the person giving an external evaluation.
+    * **Only self evaluation**: Only the users themselves fill in the form. For example, they assess their own competence.
 
-    * **Invitee can see self evaluation**: With this option, the self evaluation is shown to the person giving an external evaluation. The self evaluation is only shown after the external evaluation has been submitted.
+    * **Self and external evaluation**: In addition, one or more other people fill in the form, for example teachers. Without the option in step 8, they do not see the self evaluation.
 
-    * **Anonymous external evaluation**: The external evaluations are anonymous. Users cannot see who gave which external evaluation.
+8. If you have selected "Self and external evaluation", two further options appear:
 
-6. Under "Section", select the desired section for the assignment if needed. The assignment will then appear in this section.
+    * **Invitee can see self evaluation**: Anyone who has submitted an external evaluation then also sees the self evaluation.
 
-7. Finally, save everything.
+    * **Anonymous external evaluation**: The users do not see who an external evaluation comes from.
 
-!!! info "Note"
-
-    For an external evaluation to take place, the user must activate people for the assessment in the "Release" tab after taking the portfolio task into their binder with "Collect portfolio task", e.g. all course members, course coaches or specific individual people. ![Activate people for the external evaluation in the Release tab](assets/Portfolio_Freigabe_20.png){ class="shadow lightbox" }
-
-    These people can then use the form and submit evaluations. As soon as the user has published the entry, they compare the evaluations in the segment "Evaluation" above the form: each rubric of the form appears as a radar diagram, see [Compare ratings in the radar diagram](Form_Element_Rubric.md#rubric_radar).
+9. Click "Save".
 
 !!! info "Note"
 
-    The creators of a Portfolio 2.0 template always create "assignments" and not "entries".
+    An external evaluation is only possible once the users themselves have taken three steps:
+
+    1. They collect the portfolio task in the course with "Collect portfolio task". OpenOlat creates a binder for it.
+    2. In the "Sharing" tab of their binder, they use "Add access rights" to give access to the people who are to evaluate them, for example the course coaches.
+    3. They publish the entry with the form.
+
+    ![With Add access rights, users give course coaches, course members or individual people access to the binder](assets/Portfolio_Freigabe_20.png){ class="shadow lightbox" title="Sharing tab of a binder" }
+
+    Once there is an external evaluation, the users compare the evaluations in the segment "Evaluation" above the form: each rubric of the form appears as a radar diagram, see [Compare ratings in the radar diagram](Form_Element_Rubric.md#rubric_radar).
 
 ## Further configurations
 

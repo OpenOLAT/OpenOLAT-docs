@@ -3,7 +3,7 @@
 !!! warning "Concept study: possible new presentation"
     This page is part of an experiment exploring how the visual entry point to the Course Planner could look in the future. The content is deliberately abbreviated. The regular manual page [Course Planner](../../Course_Planner/) is authoritative.
 
-Product owners manage a whole product in the Course Planner and edit all areas of its implementations: structure, content, events, members, catalog, absences and reports. They add or remove further product owners in the "Owners" tab of the product. Course planners and administrators are responsible for deleting the product.
+Product owners manage a whole product in the Course Planner and edit all areas of its implementations: structure, content, events, members, catalog, absences and reports. They add or remove further product owners in the "Owners" tab of the product. Only course planners and administrators can delete the product.
 
 ## Access
 

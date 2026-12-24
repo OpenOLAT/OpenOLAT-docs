@@ -3,23 +3,25 @@
 !!! warning "Konzeptstudie: mögliche neue Darstellung"
     Diese Seite ist Teil eines Versuchs, wie der visuelle Einstieg in den Course Planner künftig aussehen könnte. Die Inhalte sind bewusst verkürzt. Verbindlich ist die reguläre Handbuchseite [Course Planner](../../Course_Planner/).
 
-Bevor das erste Bildungsprodukt entsteht, legen Systemadministrator:innen in der System-Administration die Spielregeln fest: Aus welchen Bestandteilen soll ein Lehrgang bestehen, was darf/soll zuoberst stehen, was worin liegen? In OpenOlat heissen diese Regeln «Elementtypen»; sie geben allen späteren Strukturen einen verlässlichen Rahmen.
+Bevor das erste Bildungsprodukt entsteht, legen Systemadministrator:innen in der System-Administration die Spielregeln fest: Aus welchen Bestandteilen soll ein Lehrgang bestehen, was darf/soll zuoberst stehen, was worin liegen? In OpenOlat heissen diese Regeln "Elementtypen"; sie geben allen späteren Strukturen einen verlässlichen Rahmen.
 
 ## Wie setze ich das um?
 
-Im Segment «Elementtypen» der Moduleinstellungen des Course Planners:
+Öffnen Sie in den Moduleinstellungen des Course Planners das Segment "Elementtypen":
 
-1. «Typ für Durchführung erstellen» wählen, wenn der Typ zuoberst steht (z. B. Lehrgang). «Typ für Element erstellen» wählen, wenn er darunter liegt (z. B. Semester oder Modul).
-2. Titel und Kennzeichen eingeben.
-3. Unter «Unterelemente» festlegen, ob der Typ weitere Elemente enthalten kann.
-4. Unter «Inhalt» wählen: «Kein Inhalt», «Einzelkurs» oder «Kurs-Bundle» (mehrere Kurse).
-5. Optional die Features «Absenzmanagement», «Stundenplan» und «Fortschritt» einschalten.
+1. Klicken Sie auf einen der beiden Buttons:
+    * "Typ für Durchführung erstellen" für die oberste Ebene eines Produkts, z. B. Lehrgang
+    * "Typ für Element erstellen" für eine Ebene darunter, z. B. Semester oder Modul
+2. Geben Sie Titel und Kennzeichen ein.
+3. Legen Sie unter "Unterelemente" fest, ob der Typ weitere Elemente enthalten kann.
+4. Wählen Sie unter "Inhalt" eine der Optionen "Kein Inhalt", "Einzelkurs" oder "Kurs-Bundle" (mehrere Kurse).
+5. Schalten Sie ein, was Kursplaner:innen bei Elementen dieses Typs brauchen: "Absenzmanagement" (Absenzen der Teilnehmer:innen), "Stundenplan" (Termine aller zugeordneten Kurse) und "Fortschritt" (Lernfortschritt in Lernpfadkursen).
 
 ## Vorbedingungen
 
-Course Planner muss aktiviert sein. Für das Feature «Absenzmanagement» muss das Modul "Termine und Absenzen" aktiv sein.
+Der Course Planner muss aktiviert sein. Für das "Absenzmanagement" muss das Modul "Termine und Absenzen" aktiv sein.
 
-## Wo finde ich die Einstellung
+## Wo finde ich die Einstellung?
 
 In der System-Administration unter `Administration > Module > Course Planner > Segment "Elementtypen"`
 

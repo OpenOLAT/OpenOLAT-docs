@@ -19,7 +19,7 @@ Instructions on how to configure individual online meetings for course owners ar
 
   *  **Module "BigBlueButton":** Activation of the functionality
   *  **Activate for:** Activation of the functionality individually for course element "BigBlueButton", course events [:octicons-tag-16:{ title="from Release 20.0.1 (OO-8237)" }](https://track.frentix.com/issue/OO-8237), course element "Appointment scheduling", groups and supervisor chat
-  *  **Online-Meetings without date:** Additional option to activate permanent reservations without a date in addition to online meetings. These are not visible in the calendar and count as booked at any time in the limits of the room template.
+  *  **Online meetings without date:** Additional option to activate permanent reservations without a date in addition to online meetings. These are not visible in the calendar and count as booked at any time in the limits of the room template.
   *  **Import profile picture:** The profile picture from the OpenOlat user profile is shown as an avatar in the online meeting. Guests and users without a profile picture get no avatar [:octicons-tag-16:{ title="from Release 16.0 (OO-5435)" }](https://track.frentix.com/issue/OO-5435)
   *  **Servers:** In the configuration the available BigBlueButton servers per OpenOlat instance are entered.
   *  **Button "Add server":** [see below for details >](#add_server)

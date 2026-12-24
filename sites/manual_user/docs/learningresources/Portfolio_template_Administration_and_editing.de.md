@@ -29,7 +29,7 @@ Ferner können Sie neue Bereiche und Aufgaben für diese Bereiche erstellen.
 
 Öffnen Sie die gewünschte Portfolio 2.0 Vorlage.
 
-1. Wählen Sie im Tab "Überblick" den gewünschten Bereich aus und klicken Sie auf "Neue Aufgabe" erstellen oder wählen Sie direkt den Link "Neue Aufgabe" aus und ordnen Sie anschliessend die Aufgabe einem Bereich zu.
+1. Wählen Sie im Tab "Überblick" den gewünschten Bereich aus und klicken Sie auf "Neue Aufgabe". Oder klicken Sie direkt auf "Neue Aufgabe" und ordnen Sie die Aufgabe anschliessend einem Bereich zu.
 ![Neue Aufgabe erstellen im Tab Überblick, Bereich für die Zuordnung wählen](assets/Portfolio_neue_Aufgabe_20.jpg){ class="shadow lightbox" title="Tab Überblick der Portfolio 2.0 Vorlage" }
 
 2. Kurzen Titel eingeben und möglichst auch eine Zusammenfassung zur besseren Übersicht für die Benutzer:innen ergänzen.
@@ -41,53 +41,55 @@ Ferner können Sie neue Bereiche und Aufgaben für diese Bereiche erstellen.
 
 5. Unter "Bereich" gegebenenfalls den gewünschten Bereich der Aufgabe auswählen. In diesem Bereich wird dann die Aufgabe erscheinen.
 
-6. Zum Schluss alles Speichern.
+6. Klicken Sie auf "Speichern".
 
 Im Tab "Einträge" können bestehende Aufgaben bearbeitet, verschoben oder gelöscht werden.
 
 ## Eine Aufgabe vom Typ "Formular" erstellen und bearbeiten
 
-1. Wählen Sie im Tab "Überblick" den gewünschten Bereich aus und klicken Sie auf "Neue Aufgabe" erstellen oder wählen Sie direkt den Link "Neue Aufgabe" aus und ordnen Sie anschliessend die Aufgabe einem Bereich zu.
+Bei einer Aufgabe vom Typ "Formular" füllen die Benutzer:innen ein Formular aus und schätzen damit zum Beispiel ihre Arbeit ein. Wenn Sie es erlauben, füllen auch andere Personen das Formular aus. So holen die Benutzer:innen zum Beispiel ein Peer-Review oder ein Feedback nach festen Kriterien ein. Für solche Kriterien eignet sich das Formular-Element [Rubrik](Form_Element_Rubric.de.md).
 
-2. Kurzen Titel eingeben und möglichst auch eine Zusammenfassung zur besseren Übersicht für die Benutzer:innen ergänzen.
+Erstellen Sie die Lernressource "Formular" am besten vorher im Autorenbereich. Dann können Sie sie in der Aufgabe direkt auswählen.
 
-3. Als Typ "Formular" auswählen.
+Öffnen Sie die gewünschte Portfolio 2.0 Vorlage.
 
-4. Unter "Formular auswählen" können Sie anschliessend eine zuvor erstellte Lernressource "Formular" auswählen oder ein neues Formular erstellen. Es erscheint ein entsprechender Dialog. Wenn Sie hier ein neues Formular erstellen, müssen Sie es später noch im Autorenbereich aufrufen und ausgestalten.
+1. Klicken Sie im Tab "Überblick" auf den gewünschten Bereich und dann auf "Neue Aufgabe".
 
-    !!! tip "Tipp"
+2. Geben Sie einen kurzen Titel ein und am besten auch eine Zusammenfassung, damit die Benutzer:innen die Aufgabe schnell einordnen.
 
-        Der Typ "Formular", insbesondere der Fragetyp "Rubrik", bietet sich besonders für Peer-Reviews, Kriterien bezogenen Feedbacks oder übersichtlichen Bewertungen an.
+3. Beschreiben Sie die Aufgabe im Feld "Aufgabe" oder laden Sie die Aufgabenstellung unter "Dokument" hoch. Steht die Aufgabenstellung schon im Formular, lassen Sie beide Felder leer.
 
+4. Prüfen Sie unter "Bereich", in welchem Bereich die Aufgabe erscheint.
 
-    Wir empfehlen, die Lernressource "Formular" im Vorfeld zu erstellen und anschliessend in die Portfoliovorlage einzubinden.
+5. Wählen Sie unter "Typ" den Eintrag "Formular".
 
-    Die eigentliche Aufgabe kann als Text im Bereich "Aufgabe" eingegeben, als Dokument im Bereich "Dokument" hochgeladen und gespeichert werden oder direkt in das Formular integriert werden.
+6. Klicken Sie auf "Formular auswählen" und wählen Sie die Lernressource "Formular". Im selben Dialog können Sie auch ein neues Formular erstellen. Es ist noch leer, die Fragen ergänzen Sie danach im Autorenbereich.
 
-5. Anschliessend kann die Art der Einschätzung näher bestimmt werden.
+7. Legen Sie unter "Einschätzung" fest, wer das Formular ausfüllt:
 
-    * **Nur Selbsteinschätzung**: Benutzer:innen erstellen eine Selbsteinschätzung und beantworten die Fragen des Formulars. Sie können z.B. die eigene Kompetenz bezüglich bestimmter Aspekte einschätzen. Eine Fremdeinschätzung entlang des Formulars z.B. durch Lehrende ist nicht möglich.
+    * **Nur Selbsteinschätzung**: Nur die Benutzer:innen selbst füllen das Formular aus. Sie schätzen zum Beispiel die eigene Kompetenz ein.
 
-    * **Selbsteinschätzung und Fremdeinschätzung**:
-    Es können sowohl eine Selbst-, wie auch mehrere Fremdeinschätzungen vorgenommen werden. Die Selbsteinschätzung wird für die Person, welche eine Fremdeinschätzung abgibt, nicht angezeigt.
+    * **Selbsteinschätzung und Fremdeinschätzung**: Zusätzlich füllen eine oder mehrere andere Personen das Formular aus, zum Beispiel Lehrende. Ohne die Option in Schritt 8 sehen sie die Selbsteinschätzung nicht.
 
-    * **Selbsteinschätzung an eingeladenen Benutzer:innen anzeigen**: Mit dieser Option wird die Selbsteinschätzung der Person angezeigt, welche eine Fremdeinschätzung abgibt. Die Selbsteinschätzung wird erst nach Abgabe der Fremdeinschätzung angezeigt.
+8. Haben Sie "Selbsteinschätzung und Fremdeinschätzung" gewählt, erscheinen zwei weitere Optionen:
 
-    * **Anonyme Fremdeinschätzung**: Die Fremdeinschätzungen sind anonym. Für die Benutzer:innen ist nicht sichtbar, wer welche Fremdeinschätzung abgegeben hat.
+    * **Selbsteinschätzung an eingeladenen Benutzer:innen anzeigen**: Wer eine Fremdeinschätzung abgegeben hat, sieht danach auch die Selbsteinschätzung.
 
-6. Unter "Bereich" gegebenenfalls den gewünschten Bereich der Aufgabe auswählen. In diesem Bereich wird dann die Aufgabe erscheinen.
+    * **Anonyme Fremdeinschätzung**: Die Benutzer:innen sehen nicht, von wem eine Fremdeinschätzung stammt.
 
-7. Zum Schluss alles Speichern.
-
-!!! info "Hinweis"
-
-    Damit eine Fremdeinschätzung erfolgen kann, muss die Benutzer:in, nachdem sie die Portfolioaufgabe mit "Portfolioaufgabe abholen" in ihre Mappe übernommen hat, im Tab "Freigabe" Personen für die Bewertung freischalten, z.B. alle Kursmitglieder oder Kursbetreuer:innen oder bestimmte einzelne Personen. ![Personen für die Fremdeinschätzung freischalten im Tab Freigabe](assets/Portfolio_Freigabe_20.png){ class="shadow lightbox" }
-
-    Anschliessend können diese Personen das Formular nutzen und Bewertungen vornehmen. Sobald die Benutzer:in den Eintrag publiziert hat, vergleicht sie im Segment "Auswertung" über dem Formular die Einschätzungen: Jede Rubrik des Formulars erscheint als Radar-Diagramm, siehe [Bewertungen im Radar-Diagramm vergleichen](Form_Element_Rubric.de.md#rubric_radar).
+9. Klicken Sie auf "Speichern".
 
 !!! info "Hinweis"
 
-    Von den Ersteller:innen einer Portfolio 2.0 Vorlage werden grundsätzlich "Aufgaben" und keine "Einträge" erstellt.
+    Eine Fremdeinschätzung ist erst möglich, wenn die Benutzer:innen selbst drei Schritte gemacht haben:
+
+    1. Sie holen die Portfolioaufgabe im Kurs mit "Portfolioaufgabe abholen" ab. OpenOlat legt dafür eine Mappe an.
+    2. Sie geben im Tab "Freigabe" ihrer Mappe mit "Zugangsrecht hinzufügen" den Personen Zugang, die sie einschätzen sollen, zum Beispiel den Kursbetreuer:innen.
+    3. Sie publizieren den Eintrag mit dem Formular.
+
+    ![Über Zugangsrecht hinzufügen geben Benutzer:innen Kursbetreuer:innen, Kursmitgliedern oder einzelnen Personen Zugang zur Mappe](assets/Portfolio_Freigabe_20.png){ class="shadow lightbox" title="Tab Freigabe einer Mappe" }
+
+    Liegt eine Fremdeinschätzung vor, vergleichen die Benutzer:innen im Segment "Auswertung" über dem Formular die Einschätzungen: Jede Rubrik des Formulars erscheint als Radar-Diagramm, siehe [Bewertungen im Radar-Diagramm vergleichen](Form_Element_Rubric.de.md#rubric_radar).
 
 ## Weitere Einstellungen
 

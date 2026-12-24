@@ -45,7 +45,7 @@ Now go to the "Share" tab as course owner to set the desired further settings:<b
 
 ![Status Published and the Share tab highlighted, below them the usage Standalone and the access for participants](assets/Einstellungen_Tab_Freigabe1.jpg){ class="shadow lightbox" title="Share tab in the course settings" }
 
-!!! tip "Hint"
+!!! tip "Tip"
 
     It is often useful to enter the course in the catalog as the last step, namely when the course is finished and access is to be released for the learners.
 
@@ -56,25 +56,23 @@ Now go to the "Share" tab as course owner to set the desired further settings:<b
 
 Courses can be entered in the catalog at any time. Who sees a course there depends on the course role of the person, on the access setting and on the publication status of the course:
 
-User role| Access setting| Publication status
+Course role| Access setting| Course visible in the catalog
 ---|---|---
 Owner of the learning resource| Private, Bookable, Open| always visible
 Coach of the learning resource| Private, Bookable, Open| always visible, access from "Access for coach"
 Participant of the learning resource| Private, Bookable, Open| always visible, access from "Published"
 All OpenOlat users| Open| "Published" or "Finished"
-All OpenOlat users| Bookable, offer with default condition| "Published" or "Finished"
-All OpenOlat users| Bookable, offer with "Custom condition"| statuses selected in the offer and always "Finished"
+All OpenOlat users| Bookable, offer without a custom condition| "Published" or "Finished"
+All OpenOlat users| Bookable, offer with "Custom condition"| in the statuses selected in the offer and always with "Finished"
 Guests| Open & guest access enabled| "Published"
 
-Here is an example of how the configuration settings affect the catalog:
-
-### Example
+### Example: private course in preparation {: #example}
 
 A course owner enters a course in the catalog. The course has the status "Preparation" and its access is set to "Private" (Member management by administration).
 
 In this case, only course owners and the enrolled members see the course in the catalog. Coaches enter it from the status "Access for coach", participants from "Published".
 
-## Enrolling via the catalog
+## Allow enrolment before publication {: #enrolling-via-the-catalog}
 
 Interested persons can enrol in a course via the catalog before it is published. As a course owner, configure the course for this as follows:
 

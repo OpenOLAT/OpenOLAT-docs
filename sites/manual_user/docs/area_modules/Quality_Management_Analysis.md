@@ -123,13 +123,15 @@ Proceed as follows:
 
 ## Analysis: Tab Overview {: #tab_overview}
 
-The first 4 tabs (Overview, Tables, Diagrams, Single forms) correspond to those of the [data collection](Quality_Management_Data_Collections.md), but have a different data basis here: in the analysis there are several data collections.
+The first 4 tabs (Overview, Tables, Diagrams, Individual forms) show the same as the segments of the same name in the [report of a data collection](Quality_Management_Data_Collections.md#tab_report). The analysis, however, evaluates several data collections together.
 
-The tab Overview displays the key figures and 1 diagram per rubric.
+The tab "Overview" starts with the "Figures", for example the return rate. Below them, there is a diagram for each rubric:
 
-In each diagram, one bar per question shows the average value (across all data collections).
+* Each bar shows the average of one question across all data collections.
+* The bar T shows the average of all questions of the rubric.
+* What the colors of the bars mean is described under [The color code in analyses](#color_code).
 
-In addition, the bar T shows an overall total (average of all questions).
+At the bottom, the diagram "Duration" shows how long the participants needed for the form.
 
 ![Key figures with number of data collections and response rate, bar chart Total rubrics with red and green colored bars per question and the bar T](assets/quality_management_analysis_overview_v1_de.png){ class="shadow lightbox" title="Tab Overview of an analysis" }
 
@@ -161,11 +163,11 @@ The diagrams are based on the same data as the tabular display.
 ---
 
 
-## Analysis: Tab Single forms {: #tab_forms}
+## Analysis: Tab Individual forms {: #tab_forms}
 
 For insight into the data basis, the forms of the individual participants can also be viewed.
 
-![List of participants with first name and last name and an eye icon to open the single form](assets/quality_management_analysis_single_form_v1_de.png){ class="shadow lightbox" title="Tab Single forms of an analysis" }
+![List of participants with first name and last name and an eye icon to open the single form](assets/quality_management_analysis_single_form_v1_de.png){ class="shadow lightbox" title="Tab Individual forms of an analysis" }
 
 [To the top of the page ^](#Quality_Management_Analysis)
 
