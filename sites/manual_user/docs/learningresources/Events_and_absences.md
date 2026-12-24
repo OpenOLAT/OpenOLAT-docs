@@ -32,15 +32,17 @@ Participants find their own absences in the user tools in the [Absences menu](..
 
 ---
 
-The following sections describe the view of the course owners.
+The following sections describe the view of the course owners. Above this view there are buttons next to each other, the segments "Events" and "Participants", plus "Appeals" if the option ["Appeal absence enabled"](../../manual_admin/administration/Modules_Events_and_Absences.md#appeal_enabled) is switched on in the system administration. The active segment is highlighted, a click on another one switches the view below.
 
-## Tab Events [:octicons-tag-16:{ title="from Release 12.0 (OO-2636)" }](https://track.frentix.com/issue/OO-2636) {: #tab_events}
+## Events [:octicons-tag-16:{ title="from Release 12.0 (OO-2636)" }](https://track.frentix.com/issue/OO-2636) {: #tab_events}
 
-![The event management for course owners with the tabs Events, Participants and Appeals and the expanded detail view of an event](assets/events_and_absences_owner_v1_en.png){ class="shadow lightbox" title="Tab Events in the course administration" }
+In the segment "Events" you see and manage the events of the course.
+
+![The event management for course owners with the segments Events, Participants and Appeals and the expanded detail view of an event](assets/events_and_absences_owner_v1_en.png){ class="shadow lightbox" title="Segment Events in the course administration" }
 
 ### Display events {: #display_events}
 
-In the "Events" tab you add events to the course and narrow down the list with the tabs and filters. If you have assigned events to subjects (taxonomy), you can also filter by them. You expand the details of an event with the + at the beginning of its row.
+You narrow down the event list with the tabs and filters. If you have assigned events to subjects (taxonomy), you can also filter by them. You expand the details of an event with the + at the beginning of its row.
 
 In the 3-dot menu at the end of each line, you find the actions for an event:
 
@@ -51,11 +53,13 @@ In the 3-dot menu at the end of each line, you find the actions for an event:
 - **Reopen event** for a closed or cancelled event, see [Reopen events](#reopen_events)
 - **Delete**
 
-If the course is used in the Course Planner, Edit, Copy, the change to an online meeting or an on-location meeting and Delete are missing, because the events are managed in the Course Planner. If the events come from an external administration system, Edit and Delete can be missing as well. The page on the toolbar describes which entries coaches see in the same menu: [Menu at the end of the row](../learningresources/Toolbar_Events.md#lists_and_export)
+![The 3-dot menu of a scheduled event offers Edit, Copy, Change to an online meeting, Mark as exam, Absence list and Attendance list, Log, Export and Delete](assets/events_and_absences_event_menu_v1_en.png){ class="shadow lightbox" title="Segment Events in the course administration" }
 
-![The 3-dot menu of a scheduled event offers Edit, Copy, Change to an online meeting, Mark as exam, Absence list and Attendance list, Log, Export and Delete](assets/events_and_absences_event_menu_v1_en.png){ class="shadow lightbox" title="Tab Events in the course administration" }
+If the course is used in the Course Planner, you manage its events there. In the Course Planner you edit, copy and delete an event and change it to an online meeting or an on-location meeting. The menu in the course then contains the remaining entries. If the events come from an external administration system, you may have to edit and delete them in that system.
 
-Use the column selection (gear icon) to show further columns. If the module "Rooms" is activated, the column "Rooms" with the booked rooms of the event is available there. It is hidden by default.
+The page on the toolbar describes which entries coaches see in the same menu: [Menu at the end of the row](../learningresources/Toolbar_Events.md#lists_and_export)
+
+Use the column selection (gear icon) to show further columns. If the module "Rooms" is activated, the column "Rooms" with the booked rooms of the event is available there.
 
 
 [To the top of the page ^](#course_admin_events_and_absences)
@@ -101,9 +105,9 @@ You assign rooms in the Course Planner. A standalone course therefore shows no r
 
 ### Create/Edit event {: #edit_events}
 
-You create an event with the "Add event" button at the top right above the list in the "Events" tab.
+You create an event with the "Add event" button at the top right above the list in the segment "Events".
 
-![The "Add event" button at the top right above the event list](assets/events_and_absences_tab_events_create1_v1_en.png){ class="shadow lightbox" title="Tab Events in the course administration" }
+![The "Add event" button at the top right above the event list](assets/events_and_absences_tab_events_create1_v1_en.png){ class="shadow lightbox" title="Segment Events in the course administration" }
 
 !!! info "Important"
 
@@ -159,12 +163,12 @@ Participants reach it via the calendar or the "Events" icon in the toolbar.
 Tick one or several events in the first column. The buttons "Copy" and "Delete" then appear above the list.<br>
 You also copy or delete a single event via the 3-dot menu at the end of its row.
 
-![With an event selected, the buttons "Copy" and "Delete" appear above the list; the same options are available in the 3-dot menu at the end of the line](assets/events_and_absences_tab_events_copy_v1_en.png){ class="shadow lightbox" title="Tab Events in the course administration" }
+![With an event selected, the buttons "Copy" and "Delete" appear above the list; the same options are available in the 3-dot menu at the end of the line](assets/events_and_absences_tab_events_copy_v1_en.png){ class="shadow lightbox" title="Segment Events in the course administration" }
 
 ### Copying one or several events [:octicons-tag-16:{ title="from Release 21.1.0 (OO-9744)" }](https://track.frentix.com/issue/OO-9744){:target="_blank"} {: #copy_events}
 
-If the same lesson takes place again, copy the event and then only change the date and time. The copy takes over the other details of the source event. You copy events in the "Events" tab:<br>
-`Course > Administration > Events and absences > Tab Events`
+If the same lesson takes place again, copy the event and then only change the date and time. The copy takes over the other details of the source event. You copy events in the segment "Events":<br>
+`Course > Administration > Events and absences > Segment "Events"`
 
 **Copying one event:** Select "Copy" in the 3-dot menu of the event. OpenOlat does not create the copy yet, but opens the dialog "Edit event" with all details taken over. Title and reference carry the suffix "(Copy)", date and time are still those of the source event. Adjust the date and time and click "Save". Only then is the new event created; with "Cancel", none is created. The "Copy" button above the list behaves the same way if you have ticked exactly one event.
 
@@ -196,13 +200,13 @@ The recorded absences are not taken over. The attendance check of the copy is op
 
 ### Import events [:octicons-tag-16:{ title="from Release 13.0 (OO-3666)" }](https://track.frentix.com/issue/OO-3666){:target="_blank"} {: #import_events}
 
-You enter many events at once faster with an Excel file than one by one in the dialog. To do this, click on the small arrow next to the "Add event" button in the "Events" tab and select "Import events". The arrow only appears together with the button, that is in a standalone course. If the course is used in the Course Planner, you import the events there: [Creating new events in the Course Planner](../area_modules/Course_Planner_Events.md#create_events)
+You enter many events at once faster with an Excel file than one by one in the dialog. To do this, click on the small arrow next to the "Add event" button in the segment "Events" and select "Import events". The arrow only appears together with the button, that is in a standalone course. If the course is used in the Course Planner, you import the events there: [Creating new events in the Course Planner](../area_modules/Course_Planner_Events.md#create_events)
 
 In the step "Data input", the wizard "Import events from Excel" offers the link "Template excel import" for download. The template is an Excel table with the columns in the order the import requires. The header row is in English. Marked with an asterisk are "External ID", "Title", "Lectures", "Date", "Start", "End", "Compulsory", "Teacher" and "Participants", followed by "Location", "Description", "Preparation" and "Comment". Three sample events show how you specify teachers by e-mail address, username or institution identifier and take participants from the course, from a group or from an element of the Course Planner.
 
 Copy the completed rows without the header row from the Excel file into the field "Copied columns from Excel (comma separated)". The import skips a row without an entry in "Participants" and in the columns after it, without a message. If a row carries the External ID of an existing event, the import updates this event instead of creating a new one. In the step "Overview" you see the events before OpenOlat saves them.
 
-![The small arrow next to the "Add event" button opens the option "Import events"](assets/events_and_absences_tab_events_import_v1_en.png){ class="shadow lightbox" title="Tab Events in the course administration" }
+![The small arrow next to the "Add event" button opens the option "Import events"](assets/events_and_absences_tab_events_import_v1_en.png){ class="shadow lightbox" title="Segment Events in the course administration" }
 
 [To the top of the page ^](#course_admin_events_and_absences)
 
@@ -212,11 +216,11 @@ Copy the completed rows without the header row from the Excel file into the fiel
 
 If an event takes place as an exam, you mark it via "Mark as exam" in the 3-dot menu. OpenOlat creates an assessment mode for this, which takes the date, time and participants from the event. In the following dialog, you select the course elements of the exam and, if required, switch on the [Safe Exam Browser](../../manual_how-to/SEB/SEB.md): [Assessment mode from an event](../learningresources/Assessment_mode.md#exam_from_event)
 
-![Entry "Mark as exam" in the 3-dot menu at the end of the event row](assets/events_and_absences_tab_events_mark_as_exam_v2_en.png){ class="shadow lightbox" title="Tab Events in the course administration · 2026.10.09" }
+![Entry "Mark as exam" in the 3-dot menu at the end of the event row](assets/events_and_absences_tab_events_mark_as_exam_v2_en.png){ class="shadow lightbox" title="Segment Events in the course administration · 2026.10.09" }
 
 After saving, the column "Exam" shows a symbol, and the 3-dot menu offers "Edit exam" and "Delete exam". The exam also appears in the assessment management of the course under `Course > Administration > Assessment management`.
 
-![Symbol in the column Exam and the entries Edit exam and Delete exam in the 3-dot menu](assets/events_and_absences_tab_events_exam_marked_v3_en.png){ class="shadow lightbox" title="Tab Events in the course administration · 2026.10.09" }
+![Symbol in the column Exam and the entries Edit exam and Delete exam in the 3-dot menu](assets/events_and_absences_tab_events_exam_marked_v3_en.png){ class="shadow lightbox" title="Segment Events in the course administration · 2026.10.09" }
 
 Coaches have the same entry in the toolbar. The page on the toolbar describes who else can use it and why it can be missing: [If "Mark as exam" is missing](../learningresources/Toolbar_Events.md#mark_as_exam_missing)
 
@@ -246,7 +250,7 @@ You close events via the ["Events" icon in the toolbar](../learningresources/Too
 
 As a course owner, you reopen a closed event: choose "Reopen event" in the 3-dot menu of its row.
 
-Alternatively, you open the absence recording with the book icon ("Edit absence") and click "Reopen event" there.
+Alternatively, click the "Events" icon in the course toolbar. In this event list, the book icon ("Edit absence") opens the absence recording of the event, and there you click "Reopen event".
 
 ![The book icon "Edit absence" opens the absence recording; the button "Reopen event" opens the closed event again](assets/events_and_absences_reopen_event2_v1_en.png){ class="shadow lightbox" title="Absence recording of an event" }
 
@@ -258,7 +262,7 @@ Alternatively, you open the absence recording with the book icon ("Edit absence"
 
 Tick one or several events in the first column. The button "Manage teachers" then appears above the list. In the dialog of the same name, you assign teachers to individual events with a tick, or to all selected events at once with "Assign to all events" and "Remove from all events".
 
-![With an event selected, the button "Manage teachers" appears above the event list next to the buttons "Copy" and "Delete"](assets/events_and_absences_tab_events_teachers1_v1_en.png){ class="shadow lightbox" title="Tab Events in the course administration" }
+![With an event selected, the button "Manage teachers" appears above the event list next to the buttons "Copy" and "Delete"](assets/events_and_absences_tab_events_teachers1_v1_en.png){ class="shadow lightbox" title="Segment Events in the course administration" }
 
 ![In the "Manage teachers" dialog, teachers are assigned to or removed from individual events via checkbox or from all events via the buttons](assets/events_and_absences_tab_events_teachers2_v1_en.png){ class="shadow lightbox" title="Dialog Manage teachers" }
 
@@ -279,21 +283,20 @@ If a group of participants is not to take part in an event, you leave them out o
 ---
 
 
-## Tab Participants {: #tab_participants}
+## Participants {: #tab_participants}
 
-In the "Participants" tab you see at a glance how the attendance of all participants of the course or the selected groups stands. Owners and coaches only appear if they are additionally registered in the role participant. With the "Print" button you print the list.
+In the segment "Participants" you see at a glance how the attendance of all participants of the course stands. Owners and coaches are in the list if they are additionally registered in the role participant. With the "Print" button you print the list.
 
-![The participant list shows per person first admission, units, attended, not excused, authorized, dispensed, the coloured bar and the presence rate](assets/events_and_absences_tab_participants_v2_en.png){ class="shadow lightbox" title="Tab Participants in the course administration · 2026.10.09" }
+![The participant list shows per person first admission, units, attended, not excused, authorized, dispensed, the coloured bar and the presence rate](assets/events_and_absences_tab_participants_v2_en.png){ class="shadow lightbox" title="Segment Participants in the course administration · 2026.10.09" }
 
 **First admission**<br>
-The first admission defines when the person started the course.
+The first admission defines when the person started the course. The events from this date on count for their units and their attendance.
 
 **Units**<br>
-The maximum number of units a person can achieve, regardless of whether the event has already taken place.
+The maximum number of units a person can achieve. Future events are already included.
 
 **Attended**<br>
-The number of units the person attended. OpenOlat takes the closed (done) absences into account.
-
+The number of units the person attended. OpenOlat counts the events whose absence recording is closed.
 
 **Not excused**<br>
 Units for which the person is marked as not excused.
@@ -302,14 +305,14 @@ Units for which the person is marked as not excused.
 Units for which the person is marked as authorized. A reason can be specified.
 
 **Dispensed**<br>
-Units for which the person is dispensed. System administrators define in the system administration whether dispensations count as attended, with the option "Count dispensation as attendant":<br>
-`Administration > Modules > Events and absences > Tab Configuration`
+Units for which the person is dispensed, that is [exempted from attending in advance](../basic_concepts/Events_and_Absences.md#dispensations). System administrators define in the system administration whether dispensations count as attended, with the option "Count dispensations as present":<br>
+`Administration > Modules > Events and absences > Segment "Configuration"`
 
 **Progress**<br>
 The bar shows the attendance graphically. Green stands for attended, orange for authorized, red for absent or not excused, and blue for dispensed units.
 
 :o_icon_o_midwarn:<br>
-The attention column with this icon shows whether the defined attendance rate is reached. The red icon :o_icon_o_icon_error: means that the rate is below the required limit. The warning icon :o_icon_o_icon_warning: appears when the rate is less than five percentage points above the limit.
+The attention column with this icon shows whether the person reaches the required attendance rate. You find it in the course settings under [Attendance quota global in %](../learningresources/Course_Settings_Execution.md#global_absence_rate). The red icon :o_icon_o_icon_error: means that the person is below the required rate. The warning icon :o_icon_o_icon_warning: appears when they are less than five percentage points above it.
 
 **Presence**<br>
 The attendance rate of the person in percent. The column appears together with the attention column when the attendance rate is calculated for the course.
@@ -317,7 +320,7 @@ The attendance rate of the person in percent. The column appears together with t
 :o_icon_o_icon_info:<br>
 The info column shows details that deviate from the default settings, for example a personal rate or a later course start. You define both with the pencil in the row of the person. The personal rate is the attendance rate this person has to achieve.
 
-If changes are not immediately visible, please log out and log in again.
+If you recorded absences while the participant list was already open, open "Events and absences" again. The list then shows the current values.
 
 [To the top of the page ^](#course_admin_events_and_absences)
 
@@ -326,22 +329,22 @@ If changes are not immediately visible, please log out and log in again.
 
 ### Customize the threshold for mandatory attendance {: #personal_rate}
 
-If a different mandatory attendance applies to one person than to the course, adjust the threshold for this person. To do this, select the person in question in the "Participants" tab and click on the edit icon.
+If a person has to achieve a different attendance rate than the other participants, set a personal rate for them. To do this, click the pencil in the row of the person in the segment "Participants".
 
-![In the "Edit participant's rate" dialog, the personal rate and the first admission of a person are adjusted; the course's rate is displayed](assets/events_and_absences_tab_participants_personal_rate_v2_en.png){ class="shadow lightbox" title="Dialog Edit participant's rate · 2026.10.09" }
+![The "Edit participant's rate" dialog shows the course's rate and the fields for the personal rate and the first admission of a person](assets/events_and_absences_tab_participants_personal_rate_v2_en.png){ class="shadow lightbox" title="Dialog Edit participant's rate · 2026.10.09" }
 
 [To the top of the page ^](#course_admin_events_and_absences)
 
 ---
 
 
-## Tab Appeals {: #tab_appeals}
+## Appeals {: #tab_appeals}
 
-If participants consider a recorded absence to be wrong, they submit an appeal. In the tab "Appeals" you as course owner see these appeals. With many appeals, use the filter at the top right above the list to show only the pending, approved or rejected ones.
+If participants consider a recorded absence to be wrong, they submit an appeal. In the segment "Appeals" you as course owner see these appeals. With many appeals, use the filter at the top right above the list to show only the pending, approved or rejected ones.
 
-![The "Appeals" tab lists submitted appeals and offers a filter by Pending, Approved and Rejected](assets/events_and_absences_tab_appeals1_v1_en.png){ class="shadow lightbox" title="Tab Appeals in the course administration" }
+![The segment "Appeals" lists submitted appeals and offers a filter by Pending, Approved and Rejected](assets/events_and_absences_tab_appeals1_v1_en.png){ class="shadow lightbox" title="Segment Appeals in the course administration" }
 
-As a rule, absence managers process the appeals, for all courses together in the [Absence management](../area_modules/Absence_Management.md).
+You decide on an appeal with the pencil in its row: you give a reason for the decision and set the status to "Approved" or "Rejected". For several appeals at once, tick them and click "Change status". As a rule, absence managers take care of this, for all courses together in the [Absence management](../area_modules/Absence_Management.md).
 
 [To the top of the page ^](#course_admin_events_and_absences)
 
@@ -353,15 +356,15 @@ As a rule, absence managers process the appeals, for all courses together in the
 **Mentioned on this page**<br>
 [Course Settings - Tab Execution >](../learningresources/Course_Settings_Execution.md)<br>
 [User tools: Absences >](../personal_menu/Absences.md)<br>
+[Module Events and absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
 [Toolbar: Events >](../learningresources/Toolbar_Events.md)<br>
 [Course Planner: Events >](../area_modules/Course_Planner_Events.md)<br>
 [How do I prepare an exam with the Safe Exam Browser (SEB)? >](../../manual_how-to/SEB/SEB.md)<br>
 [Assessment management: Assessment mode >](../learningresources/Assessment_mode.md)<br>
+[Events and Absences (basic concept) >](../basic_concepts/Events_and_Absences.md)<br>
 [Absence management >](../area_modules/Absence_Management.md)
 
 **Further reading**<br>
-[Events and Absences (basic concept) >](../basic_concepts/Events_and_Absences.md)<br>
-[Module Events and absences >](../../manual_admin/administration/Modules_Events_and_Absences.md)<br>
 [Coaching - Overview >](../area_modules/Coaching/index.md)<br>
 [Coaching - Events and Absences >](../area_modules/Coaching_Events_Absences.md)<br>
 [Module Rooms >](../../manual_admin/administration/Modules_Rooms.md)<br>

@@ -150,7 +150,7 @@ In addition to the course calendar, OpenOlat offers other calendars:
 
 You create a new event by clicking on the desired date. Then you set the subject, description, beginning and end, and if needed also the location, recurrence and visibility. The event appears in the course calendar and therefore everywhere the course shows the calendar. To revise the event, click on it and select "Edit".
 
-Via "Edit" you reach further tabs of the event and link it to course elements of the course or to external websites. If you want to delete all events of a course calendar, click on the gear icon in the calendar area and select "Reset calendar".
+To link the event to course elements of the course or to external websites, click "Edit", expand the section "Links" and select "Add link". If you want to delete all events of a course calendar, click on the gear icon in the calendar area and select "Reset calendar".
 
 The course members automatically also see the course calendar in their personal OpenOlat calendar. The same applies to group calendars. Who may enter events in a group calendar, you define in the group under "Calendar write permission": `Group > Administration > Tab "Tools"`.
 

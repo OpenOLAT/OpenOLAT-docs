@@ -91,7 +91,7 @@ In the event lists, the status is shown in the "Status" column.
 
     In OpenOlat, absences are recorded as a matter of principle, not attendance.
 
-    Which of the following options are available is defined by system administrators in the system administration: `Administration > Modules > Events and absences`, tab "Configuration". More on this in [Module Events and absences](../../manual_admin/administration/Modules_Events_and_Absences.md). If any of the options described are not available to you, please contact your system administrators.
+    Which of the following options are available is defined by system administrators in the system administration: `Administration > Modules > Events and absences > Segment "Configuration"`. More on this in [Module Events and absences](../../manual_admin/administration/Modules_Events_and_Absences.md). If any of the options described are not available to you, please contact your system administrators.
 
 
 ### Absences [:octicons-tag-16:{ title="from Release 12.0 (OO-2637)" }](https://track.frentix.com/issue/OO-2637) {: #absences_categories}
@@ -122,7 +122,7 @@ For the attendance rate, authorized absences count as absent. System administrat
 ### Dispensations {: #dispensations}
 
 A dispensation exempts a person from attending certain events as a matter of principle. It is recorded as a separate notice: absence managers and, depending on their permissions, teachers and master coaches create it with "Record new dispensation", for example under:<br>
-`Absence management > Tab "Notices"`<br>
+`Absence management > Segment "Notices"`<br>
 In the roll call, the person is marked as dispensed for these events.
 
 For the attendance rate, dispensations count as absent. System administrators can set that they count as present.
@@ -147,13 +147,15 @@ Depending on the task and the role, you find the absence management in seven pla
 
 2. **Configuration in a course**<br>
     Course owners configure the event and absence management for their course in the course administration:<br>
-    `Course > Administration > Settings > Tab "Execution" > Section "Configuration event and absence management in course"`<br>
+    `Course > Administration > Settings > Tab "Execution" > Section "Configuration of Event & Absence management in course"`<br>
     [More about that >](../learningresources/Course_Settings_Execution.md#config_event_and_absence_management)
 
 
 3. **Recording and management in a course by course owners**<br>
-    Course owners record and manage the absences in the course itself, not in the course editor, at:<br>
-    `Course > Administration > Events and absences > Tab "Participants"`<br>
+    Course owners record the absences in the roll call of an event at:<br>
+    `Toolbar > Events`<br>
+    In the course administration they get an overview of the attendance of all participants. There they also set which attendance rate an individual person has to achieve:<br>
+    `Course > Administration > Events and absences > Segment "Participants"`<br>
     [More about that >](../learningresources/Events_and_absences.md)
 
 4. **Recording and management in a course by coaches**<br>
@@ -162,7 +164,7 @@ Depending on the task and the role, you find the absence management in seven pla
     [More about that >](../learningresources/Toolbar_Events.md)
 
 5. **Personal absences**<br>
-    You and all participants can find your personal absences in your personal menu. Here, administration is only possible to a limited extent and for yourself, for example in the form of a notice of absence.<br>
+    You and all participants can find your personal absences in your personal menu. If your organization allows it, you also give notice of absence for events there yourself.<br>
     [More about that >](../personal_menu/Absences.md)
 
 

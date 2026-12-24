@@ -22,11 +22,11 @@ You can narrow down the list with the tabs "All", "Relevant", "Today", "Upcoming
 
 ## Call as coach {: #call_as_coach}
 
-As a coach, you open the events of the course via the "Events" icon in the course toolbar. There you record absences and close events. You do not create new events here. Under "Role" you see that you have opened the course as coach.
+As a coach, you open the events of the course via the "Events" icon in the course toolbar. There you record absences and close events. Course owners create new events. Under "Role" you see that you have opened the course as coach.
 
 ![The Events icon in the course toolbar opens the event list, the role shows Coach](assets/toolbar_events_coach1_v2_en.png){ class="shadow lightbox" title="Course toolbar in the coaches' view · 2026.10.08" }
 
-In the coach role, unlike owners, you do not have the tab "Participants". You only see the tab "Appeals" if the option ["Appeal absence enabled"](../../manual_admin/administration/Modules_Events_and_Absences.md#appeal_enabled) is switched on in the system administration and the option ["Teachers can see appeals"](../../manual_admin/administration/Modules_Events_and_Absences.md#teacher_see_appeal) as well. If only the tab "Events" remains, OpenOlat shows the event list without a tab bar.
+After the click you see the event list. If you may also see [appeals](#appeals), that is objections by participants to a recorded absence, there are two buttons next to each other above it, the segments "Events" and "Appeals". The active segment is highlighted, a click on the other one switches the view below. The segments appear if the options ["Appeal absence enabled"](../../manual_admin/administration/Modules_Events_and_Absences.md#appeal_enabled) and ["Teachers can see appeals"](../../manual_admin/administration/Modules_Events_and_Absences.md#teacher_see_appeal) are switched on in the system administration.
 
 Above the list you choose which events you see: "All coaches" shows all events of the course, "Show only mine" only the events where you are entered as teacher. What applies when you first open the list is set by the system administration with the setting [Default display in course](../../manual_admin/administration/Modules_Events_and_Absences.md#display_in_courses). After that, OpenOlat remembers your choice.
 
@@ -36,11 +36,11 @@ Above the list you choose which events you see: "All coaches" shows all events o
 
 ### Record absences [:octicons-tag-16:{ title="from Release 12.0 (OO-2637)" }](https://track.frentix.com/issue/OO-2637) {: #record_absences}
 
-If one of your events is over and its absences have not been recorded yet, a note with the number of these events appears above the list. A click on "Show event(s) with open absences" opens the tab "Pending", which shows only these events. You open the recording with a click on the book icon in the row of the event.
+If one of your events is over and its absences have not been recorded yet, a note with the number of these events appears above the list. A click on "Show event(s) with open absences" opens the tab "Pending", which shows only these events. You open the recording with a click on the book icon in the row of the event. For events where you are entered as teacher, it appears from the start of the event, for the others after the end.
 
 ![The note above the list leads to the events with open absences, the book icon in the row opens the recording](assets/toolbar_events_coach_record_absences1_v2_en.png){ class="shadow lightbox" title="Event list in the coaches' view · 2026.10.08" }
 
-An event is divided into units, for example a morning from 8:00 to 12:00 in 4 units of one hour each. You record the absences per unit: in the columns "U. 1", "U. 2" and so on, tick every unit in which a person was absent. With "Authorized" you mark an authorized absence and give a reason. In the column "Comment" you note a remark on the whole event for each person.
+An event is divided into units, for example an afternoon from 13:00 to 16:00 in 3 units of one hour each. You record the absences per unit: in the columns "U. 1", "U. 2" and so on, tick every unit in which a person was absent. If a person has given notice of absence or is dispensed, their ticks are already set and locked. With "Authorized" you mark an authorized absence and give a reason. In the column "Comment" you note a remark on the whole event for each person.
 
 ![Absences ticked per unit, an authorized absence with reason and remark and the comment fields for each participant](assets/toolbar_events_coach_record_absences2_v2_en.png){ class="shadow lightbox" title="Form for recording absences · 2026.10.09" }
 
@@ -52,13 +52,11 @@ If you want to continue the recording later, click "Quick save absences" at the 
 Once all absences of an event are recorded, you close the event as follows:
 
 1. Click the icon "Events" in the toolbar
-2. Select the tab "Events"
-3. Click the book icon for the relevant event in the list (edit absence)
-    (only possible if the event has already started or is done)
-4. Click the button "Close events" at the bottom of the list
-5. In the dialog "Close events", check the "Effective end", enter a "Comment" if required and confirm with "Close events"
+2. Click the book icon for the relevant event in the list (edit absence)
+3. Click the button "Close events" at the bottom of the list
+4. In the dialog "Close events", check the "Effective end", enter a "Comment" if required and confirm with "Close events"
 
-The dialog only shows the field "Effective units" if the system administration has switched on the option ["Allow holding partial events"](../../manual_admin/administration/Modules_Events_and_Absences.md#partially_done). There you then choose how many units actually took place.
+If the option ["Allow holding partial events"](../../manual_admin/administration/Modules_Events_and_Absences.md#partially_done) is switched on in the system administration, you additionally choose in the field "Effective units" how many units actually took place.
 
 ![When closing an event, you choose the effective units, check the effective end and enter a comment if required](assets/toolbar_events_coach_close_event_v2_en.png){ class="shadow lightbox" title="Dialog Close events · 2026.10.09" }
 
@@ -66,13 +64,12 @@ The dialog only shows the field "Effective units" if the system administration h
 
 ### Cancel events {: #cancel_events}
 
-As a coach, you can cancel a running event by
+As a coach, you cancel an event that has already started as follows. This requires that the option ["Event status"](../../manual_admin/administration/Modules_Events_and_Absences.md#event_status) is switched on in the system administration.
 
-1. clicking the icon "Events" in the toolbar
-2. selecting the tab "Events"
-3. clicking the book icon for the relevant event in the list (edit absence)
-    (only possible if the event has already started)
-4. clicking the button "Cancel events" at the bottom of the list
+1. Click the icon "Events" in the toolbar
+2. Click the book icon for the relevant event in the list (edit absence)
+3. Click the button "Cancel events" at the bottom of the list
+4. In the dialog "Cancel events", choose a "Reason", provided your organization has stored reasons, and confirm with "Cancel events"
 
 
 ### Menu at the end of the row {: #lists_and_export}
@@ -124,11 +121,11 @@ The entry only appears if all of the following conditions are met. If it is miss
 
 ### Appeals {: #appeals}
 
-If participants consider a recorded absence to be wrong, they submit an appeal. In the tab "Appeals" you see these appeals with the person, the event, the units and the state in the column "Appeal". With many appeals, use the filter at the top right above the list to show only the pending, approved or rejected ones.
+If participants consider a recorded absence to be wrong, they submit an appeal. In the segment "Appeals" you see these appeals with the person, the event, the units and the state in the column "Appeal". With many appeals, use the filter at the top right above the list to show only the pending, approved or rejected ones.
 
-![The tab Appeals lists the submitted appeals, the filter at the top right above the list narrows them down by their state](assets/toolbar_events_coach_tab_appeals_v2_en.png){ class="shadow lightbox" title="Tab Appeals in the coaches' view · 2026.10.08" }
+![The segment Appeals lists the submitted appeals, the filter at the top right above the list narrows them down by their state](assets/toolbar_events_coach_tab_appeals_v2_en.png){ class="shadow lightbox" title="Segment Appeals in the coaches' view · 2026.10.08" }
 
-As a rule, absence managers process the appeals, for all courses together in the [Absence management](../area_modules/Absence_Management.md).
+As a rule, absence managers decide on the appeals, for all courses together in the [Absence management](../area_modules/Absence_Management.md). If the option ["Teachers can authorize appeals"](../../manual_admin/administration/Modules_Events_and_Absences.md#teacher_authorize_appeal) is switched on in the system administration, you decide as well: click the pencil in the row of the appeal, give a reason for the decision and set the status.
 
 
 [To the top of the page ^](#toolbar_events)
@@ -138,13 +135,14 @@ As a rule, absence managers process the appeals, for all courses together in the
 
 ## Call as owner {: #call_as_owner}
 
-Course owners also have access to the icon. For them, the view for recording and managing events and absences opens, which largely corresponds to the view under `Course > Administration > Events and absences`.<br>
-See [Recording and managing absences in a course by course owners >](../learningresources/Events_and_absences.md)<br>
-
-Here you work with the events themselves: you create events and record absences. Whether the course has events at all and how absences count, you set in the [course settings](../learningresources/Course_Settings_Execution.md#config_event_and_absence_management) instead.
+Course owners also have access to the icon.
 
 ![The icon Events in the course toolbar opens the event management, the role shows Owner](assets/toolbar_events_owner1_v2_en.png){ class="shadow lightbox" title="Course toolbar in the course owners' view · 2026.10.09" }
 
+After the click, the view for recording and managing events and absences opens, which largely corresponds to the view under `Course > Administration > Events and absences`. The segment "Participants" shows the attendance of all participants of the course.<br>
+See [Recording and managing absences in a course by course owners >](../learningresources/Events_and_absences.md)<br>
+
+Here you work with the events themselves: you create events and record absences. You set whether the course has events and how absences count in the [course settings](../learningresources/Course_Settings_Execution.md#config_event_and_absence_management).
 
 [To the top of the page ^](#toolbar_events)
 

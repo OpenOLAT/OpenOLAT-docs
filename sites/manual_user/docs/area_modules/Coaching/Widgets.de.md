@@ -53,10 +53,10 @@ Sind in der angezeigten Woche keine Termine vorhanden, erscheint der Hinweis "Ke
 ### Fusszeile und Vollansicht {: #widget_events_footer}
 
 Unten im Widget steht, wie viele Termine die angezeigte Woche hat und welche Kalenderwoche es ist, zum Beispiel "7 Termine – Woche 50". Über den Button "Alle anzeigen" [:octicons-tag-16:{ title="ab Release 20.3 (OO-9244)" }](https://track.frentix.com/issue/OO-9244) gelangen Sie in das Werkzeug "Termine / Absenzen".<br>
-Haben vergangene Termine, bei denen Sie Dozent:in sind, eine Anwesenheitskontrolle, die noch offen oder wieder geöffnet ist, steht daneben ein Button mit ihrer Anzahl, zum Beispiel "3 zu prüfen". Er öffnet im Werkzeug "Termine / Absenzen" den [Tab "Termine"](../Coaching_Events_Absences.de.md#tab_events) mit dem Filter-Tab "Pendent", bei zwei Rollen im Fokus "Als Dozent:in". Der Zeitraum steht dann auf "Individuell" und reicht vom ersten dieser Termine bis heute.
+Ein Button wie "3 zu prüfen" daneben erinnert Sie an vergangene Termine, bei denen Sie Dozent:in sind und deren Anwesenheitskontrolle noch offen oder wieder geöffnet ist. Ein Klick darauf zeigt diese Termine im Werkzeug "Termine / Absenzen", im [Segment "Termine"](../Coaching_Events_Absences.de.md#tab_events) mit dem Filter-Tab "Pendent". Der Zeitraum steht auf "Individuell" und reicht vom ersten dieser Termine bis heute. Sind Sie auch Klassenlehrer:in, ist dort der Fokus "Als Dozent:in" gewählt.
 
 !!! note "Hinweis"
-    Das Widget ist eine Schnellübersicht der aktuellen Woche. Das vollständige Werkzeug "Termine / Absenzen" bietet zusätzlich die Tabs Cockpit, Absenzen, Meldungen, Rekurse und Personensuche.
+    Das Widget ist eine Schnellübersicht der aktuellen Woche. Das vollständige Werkzeug "Termine / Absenzen" bietet zusätzlich die Segmente "Cockpit", "Absenzen" und "Personensuche", dazu "Meldungen" und "Rekurse", wenn diese in der System-Administration eingeschaltet sind.
 
 [Zum Seitenanfang ^](#widgets_page)
 

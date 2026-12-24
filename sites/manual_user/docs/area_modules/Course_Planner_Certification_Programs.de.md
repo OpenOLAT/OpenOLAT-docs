@@ -139,7 +139,7 @@ Den Zertifikat-Status sehen Sie in der Detailansicht eines Mitglieds, die Sie mi
 
 * **Hängig**: Die PDF-Datei wird erzeugt. Sie steht in der Regel nach kurzer Zeit bereit, bei vielen gleichzeitig ausgestellten Zertifikaten auch später.
 * **Fehler** mit dem Tooltip "Fehler, neuer Versuch folgt": Die Erzeugung ist gescheitert, und OpenOlat versucht es automatisch erneut. Sie müssen nichts tun.
-* **Fehler** ohne Tooltip: Alle automatischen Versuche sind aufgebraucht. Systemadministrator:innen erzeugen die PDF-Datei in der System-Administration neu: [Tab Wartung >](../../manual_admin/administration/e-Assessment_Certificates.de.md#tab_maintenance)
+* **Fehler** ohne Tooltip: Alle automatischen Versuche sind aufgebraucht. Systemadministrator:innen erzeugen die PDF-Datei in der System-Administration neu: [Segment "Wartung" >](../../manual_admin/administration/e-Assessment_Certificates.de.md#tab_maintenance)
 
 Mit dem Filter "Zertifikat-Status" grenzen Sie die Liste der aktiven Mitglieder auf die Personen ein, bei denen eine PDF-Datei noch fehlt. Er ist nicht von Anfang an eingeblendet, Sie fügen ihn bei den Filtern der Tabelle hinzu. Die Auswahl enthält "Hängig" und zweimal "Fehler": Der erste Eintrag "Fehler" steht für die Zertifikate, bei denen OpenOlat es erneut versucht, der zweite für die Zertifikate ohne weitere Versuche.
 

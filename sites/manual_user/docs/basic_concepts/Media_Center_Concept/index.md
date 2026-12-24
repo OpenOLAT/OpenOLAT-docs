@@ -195,9 +195,9 @@ The storage space in the Media Center is limited. You can see exactly how much s
 Authors usually need more storage space, so a default value of its own applies to them as power users. Besides authors, learning resource managers and administrators also count as power users.
 
 System administrators define both default values, "Normal users" and "Power user (authors)", in the system administration, under:<br>
-`Administration > Core configuration > Files and folders`, tab "Quotas"
+`Administration > Core configuration > Files and folders > Segment "Quotas"`
 
-In the list of this tab, the two default values are called "::DEFAULT::USERS" and "::DEFAULT::POWERUSERS".
+In the list of this segment, the two default values are called "::DEFAULT::USERS" and "::DEFAULT::POWERUSERS".
 
 The same values also apply to the personal files. There is no separate default value for the Media Center only, see [Files and folders](../../../manual_admin/administration/Files_and_Folders.md#files_and_folders_quotas).
 

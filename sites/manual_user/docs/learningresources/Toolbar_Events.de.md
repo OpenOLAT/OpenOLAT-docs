@@ -22,11 +22,11 @@ Die Liste lässt sich über die Tabs "Alle", "Relevant", "Heute", "Bevorstehend"
 
 ## Aufruf als Betreuer:in {: #call_as_coach}
 
-Als Betreuer:in öffnen Sie über das Icon "Termine" in der Kurs-Toolbar die Termine des Kurses. Dort erfassen Sie Absenzen und schliessen Termine ab. Neue Termine legen Sie hier nicht an. Unter "Rolle" sehen Sie, dass Sie den Kurs als Betreuer:in geöffnet haben.
+Als Betreuer:in öffnen Sie über das Icon "Termine" in der Kurs-Toolbar die Termine des Kurses. Dort erfassen Sie Absenzen und schliessen Termine ab. Neue Termine legen die Kursbesitzer:innen an. Unter "Rolle" sehen Sie, dass Sie den Kurs als Betreuer:in geöffnet haben.
 
 ![Das Icon Termine in der Kurs-Toolbar öffnet die Terminliste, die Rolle zeigt Betreuer:in](assets/toolbar_events_coach1_v2_de.png){ class="shadow lightbox" title="Kurs-Toolbar in der Sicht der Betreuer:innen · 2026.10.08" }
 
-In der Betreuer:innen-Rolle fehlt Ihnen im Unterschied zu Besitzer:innen der Tab "Teilnehmer:innen". Den Tab "Rekurse" sehen Sie nur, wenn in der System-Administration die [Rekursmöglichkeit gewährt](../../manual_admin/administration/Modules_Events_and_Absences.de.md#appeal_enabled) und die Option ["Dozenten dürfen Rekurse einsehen"](../../manual_admin/administration/Modules_Events_and_Absences.de.md#teacher_see_appeal) eingeschaltet ist. Bleibt nur der Tab "Termine", zeigt OpenOlat die Terminliste ohne Tab-Leiste an.
+Nach dem Klick sehen Sie die Terminliste. Dürfen Sie auch [Rekurse](#appeals) einsehen, also Einsprachen von Teilnehmenden gegen eine erfasste Absenz, stehen darüber zwei Schaltflächen nebeneinander, die Segmente "Termine" und "Rekurse". Das aktive Segment ist hervorgehoben, ein Klick auf das andere wechselt die Ansicht darunter. Die Segmente erscheinen, wenn in der System-Administration die Optionen ["Rekursmöglichkeit gewähren"](../../manual_admin/administration/Modules_Events_and_Absences.de.md#appeal_enabled) und ["Dozent:innen dürfen Rekurse einsehen"](../../manual_admin/administration/Modules_Events_and_Absences.de.md#teacher_see_appeal) eingeschaltet sind.
 
 Über der Liste wählen Sie, welche Termine Sie sehen: "Alle Betreuer:innen" zeigt alle Termine des Kurses, "Zeigt nur meine" nur die Termine, bei denen Sie als Dozent:in eingetragen sind. Was beim ersten Öffnen gilt, legt die System-Administration mit der Einstellung [Anzeige in Kursen](../../manual_admin/administration/Modules_Events_and_Absences.de.md#display_in_courses) fest. Danach merkt sich OpenOlat Ihre Wahl.
 
@@ -36,11 +36,11 @@ In der Betreuer:innen-Rolle fehlt Ihnen im Unterschied zu Besitzer:innen der Tab
 
 ### Absenzen erfassen [:octicons-tag-16:{ title="ab Release 12.0 (OO-2637)" }](https://track.frentix.com/issue/OO-2637) {: #record_absences}
 
-Ist einer Ihrer Termine vorbei und sind seine Absenzen noch nicht erfasst, steht über der Liste ein Hinweis mit der Anzahl dieser Termine. Ein Klick auf "Termin(e) mit offenen Abwesenheiten anzeigen" öffnet den Tab "Pendent", der nur diese Termine zeigt. Die Erfassung öffnen Sie mit einem Klick auf das Buch-Icon in der Zeile des Termins.
+Ist einer Ihrer Termine vorbei und sind seine Absenzen noch nicht erfasst, steht über der Liste ein Hinweis mit der Anzahl dieser Termine. Ein Klick auf "Termin(e) mit offenen Abwesenheiten anzeigen" öffnet den Tab "Pendent", der nur diese Termine zeigt. Die Erfassung öffnen Sie mit einem Klick auf das Buch-Icon in der Zeile des Termins. Bei Terminen, bei denen Sie als Dozent:in eingetragen sind, erscheint es ab Beginn des Termins, bei den übrigen nach dem Ende.
 
 ![Der Hinweis über der Liste führt zu den Terminen mit offenen Absenzen, das Buch-Icon in der Zeile öffnet die Erfassung](assets/toolbar_events_coach_record_absences1_v2_de.png){ class="shadow lightbox" title="Terminliste in der Sicht der Betreuer:innen · 2026.10.08" }
 
-Ein Termin ist in Einheiten unterteilt, zum Beispiel ein Vormittag von 8.00 bis 12.00 Uhr in 4 Einheiten zu je einer Stunde. Die Absenzen erfassen Sie pro Einheit: In den Spalten "E. 1", "E. 2" und so weiter setzen Sie ein Häkchen bei jeder Einheit, in der eine Person gefehlt hat. Mit "Entschuldigt" markieren Sie eine entschuldigte Absenz und begründen sie. In der Spalte "Kommentar" halten Sie pro Person eine Bemerkung zum ganzen Termin fest.
+Ein Termin ist in Einheiten unterteilt, zum Beispiel ein Nachmittag von 13.00 bis 16.00 Uhr in 3 Einheiten zu je einer Stunde. Die Absenzen erfassen Sie pro Einheit: In den Spalten "E. 1", "E. 2" und so weiter setzen Sie ein Häkchen bei jeder Einheit, in der eine Person gefehlt hat. Hat sich eine Person abgemeldet oder ist sie dispensiert, sind ihre Häkchen bereits gesetzt und gesperrt. Mit "Entschuldigt" markieren Sie eine entschuldigte Absenz und begründen sie. In der Spalte "Kommentar" halten Sie pro Person eine Bemerkung zum ganzen Termin fest.
 
 ![Absenzen pro Einheit mit Häkchen, eine entschuldigte Absenz mit Grund und Bemerkung und die Kommentarfelder je Teilnehmer:in](assets/toolbar_events_coach_record_absences2_v2_de.png){ class="shadow lightbox" title="Formular zum Erfassen der Absenzen · 2026.10.09" }
 
@@ -52,13 +52,11 @@ Möchten Sie die Erfassung später fortsetzen, klicken Sie unten auf "Absenzen z
 Sind alle Absenzen eines Termins erfasst, schliessen Sie den Termin so ab:
 
 1. Icon "Termine" in der Toolbar klicken
-2. Tab "Termine" wählen
-3. Beim betreffenden Termin in der Liste auf das Buch-Icon klicken (Absenz editieren)
-  (nur möglich, wenn Termin bereits gestartet oder erledigt)
-4. Button "Termine abschliessen" am unteren Rand der Liste klicken
-5. Im Dialog "Termine abschliessen" das "Effektive Ende" prüfen, bei Bedarf eine "Bemerkung" eingeben und mit "Termine abschliessen" bestätigen
+2. Beim betreffenden Termin in der Liste auf das Buch-Icon klicken (Absenz editieren)
+3. Button "Termine abschliessen" am unteren Rand der Liste klicken
+4. Im Dialog "Termine abschliessen" das "Effektive Ende" prüfen, bei Bedarf eine "Bemerkung" eingeben und mit "Termine abschliessen" bestätigen
 
-Das Feld "Effektive Einheiten" zeigt der Dialog nur, wenn die System-Administration die Option ["Termine partiell durchgeführt zulassen"](../../manual_admin/administration/Modules_Events_and_Absences.de.md#partially_done) eingeschaltet hat. Dort wählen Sie dann, wie viele Einheiten tatsächlich stattgefunden haben.
+Ist in der System-Administration die Option ["Termine partiell durchgeführt zulassen"](../../manual_admin/administration/Modules_Events_and_Absences.de.md#partially_done) eingeschaltet, wählen Sie im Feld "Effektive Einheiten" zusätzlich, wie viele Einheiten tatsächlich stattgefunden haben.
 
 ![Beim Abschliessen eines Termins wählen Sie die effektiven Einheiten, prüfen das effektive Ende und geben bei Bedarf eine Bemerkung ein](assets/toolbar_events_coach_close_event_v2_de.png){ class="shadow lightbox" title="Dialog Termine abschliessen · 2026.10.09" }
 
@@ -66,13 +64,12 @@ Das Feld "Effektive Einheiten" zeigt der Dialog nur, wenn die System-Administrat
 
 ### Termine absagen {: #cancel_events}
 
-Als Betreuer:in können Sie einen laufenden Termin absagen, indem Sie
+Einen Termin, der bereits begonnen hat, sagen Sie als Betreuer:in so ab. Dafür muss in der System-Administration die Option ["Terminstatus"](../../manual_admin/administration/Modules_Events_and_Absences.de.md#event_status) eingeschaltet sein.
 
-1. das Icon "Termine" in der Toolbar klicken
-2. den Tab "Termine" wählen
-3. Beim betreffenden Termin in der Liste auf das Buch-Icon klicken (Absenz editieren)
-  (nur möglich, wenn Termin bereits gestartet)
-4. den Button "Termine absagen" am unteren Rand der Liste klicken
+1. Icon "Termine" in der Toolbar klicken
+2. Beim betreffenden Termin in der Liste auf das Buch-Icon klicken (Absenz editieren)
+3. Button "Termine absagen" am unteren Rand der Liste klicken
+4. Im Dialog "Termine absagen" eine "Begründung" wählen, sofern Ihre Organisation Begründungen hinterlegt hat, und mit "Termine absagen" bestätigen
 
 
 ### Menü am Zeilenende {: #lists_and_export}
@@ -124,11 +121,11 @@ Der Eintrag erscheint nur, wenn alle folgenden Bedingungen erfüllt sind. Fehlt 
 
 ### Rekurse {: #appeals}
 
-Halten Teilnehmende eine erfasste Absenz für falsch, reichen sie einen Rekurs ein. Im Tab "Rekurse" sehen Sie diese Rekurse mit Person, Termin, Einheiten und dem Stand in der Spalte "Rekurs". Bei vielen Rekursen zeigen Sie mit dem Filter rechts über der Liste nur die pendenten, angenommenen oder abgelehnten an.
+Halten Teilnehmende eine erfasste Absenz für falsch, reichen sie einen Rekurs ein. Im Segment "Rekurse" sehen Sie diese Rekurse mit Person, Termin, Einheiten und dem Stand in der Spalte "Rekurs". Bei vielen Rekursen zeigen Sie mit dem Filter rechts über der Liste nur die pendenten, angenommenen oder abgelehnten an.
 
-![Im Tab Rekurse stehen die eingereichten Rekurse, der Filter rechts über der Liste grenzt sie nach ihrem Stand ein](assets/toolbar_events_coach_tab_appeals_v2_de.png){ class="shadow lightbox" title="Tab Rekurse in der Sicht der Betreuer:innen · 2026.10.08" }
+![Im Segment Rekurse stehen die eingereichten Rekurse, der Filter rechts über der Liste grenzt sie nach ihrem Stand ein](assets/toolbar_events_coach_tab_appeals_v2_de.png){ class="shadow lightbox" title="Segment Rekurse in der Sicht der Betreuer:innen · 2026.10.08" }
 
-In der Regel bearbeiten Absenzenverwalter:innen die Rekurse, und zwar für alle Kurse gemeinsam in der [Absenzenverwaltung](../area_modules/Absence_Management.de.md).
+In der Regel entscheiden Absenzenverwalter:innen über die Rekurse, und zwar für alle Kurse gemeinsam in der [Absenzenverwaltung](../area_modules/Absence_Management.de.md). Ist in der System-Administration die Option ["Dozent:innen dürfen Rekurse bewilligen"](../../manual_admin/administration/Modules_Events_and_Absences.de.md#teacher_authorize_appeal) eingeschaltet, entscheiden auch Sie: Klicken Sie auf den Stift in der Zeile des Rekurses, begründen Sie den Entscheid und setzen Sie den Status.
 
 
 [Zum Seitenanfang ^](#toolbar_events)
@@ -138,13 +135,14 @@ In der Regel bearbeiten Absenzenverwalter:innen die Rekurse, und zwar für alle 
 
 ## Aufruf als Besitzer:in {: #call_as_owner}
 
-Kursbesitzer:innen steht das Icon ebenfalls zur Verfügung. Bei ihnen öffnet sich die Ansicht zum Erfassen und Verwalten von Terminen und Absenzen, die weitestgehend der Ansicht unter `Kurs > Administration > Termine und Absenzen` entspricht.<br>
-Siehe [Erfassung und Verwaltung der Absenzen in einem Kurs durch Kursbesitzer:innen >](../learningresources/Events_and_absences.de.md)<br>
-
-Hier arbeiten Sie mit den Terminen selbst: Sie legen Termine an und erfassen Absenzen. Ob der Kurs überhaupt Termine hat und wie Absenzen zählen, legen Sie dagegen in den [Kurseinstellungen](../learningresources/Course_Settings_Execution.de.md#config_event_and_absence_management) fest.
+Kursbesitzer:innen steht das Icon ebenfalls zur Verfügung.
 
 ![Das Icon Termine in der Kurs-Toolbar öffnet die Terminverwaltung, die Rolle zeigt Besitzer:in](assets/toolbar_events_owner1_v2_de.png){ class="shadow lightbox" title="Kurs-Toolbar in der Sicht der Kursbesitzer:innen · 2026.10.09" }
 
+Nach dem Klick öffnet sich die Ansicht zum Erfassen und Verwalten von Terminen und Absenzen, die weitestgehend der Ansicht unter `Kurs > Administration > Termine und Absenzen` entspricht. Die Anwesenheit aller Teilnehmer:innen des Kurses zeigt das Segment "Teilnehmer:innen".<br>
+Siehe [Erfassung und Verwaltung der Absenzen in einem Kurs durch Kursbesitzer:innen >](../learningresources/Events_and_absences.de.md)<br>
+
+Hier arbeiten Sie mit den Terminen selbst: Sie legen Termine an und erfassen Absenzen. Ob der Kurs Termine hat und wie Absenzen zählen, legen Sie in den [Kurseinstellungen](../learningresources/Course_Settings_Execution.de.md#config_event_and_absence_management) fest.
 
 [Zum Seitenanfang ^](#toolbar_events)
 

@@ -150,7 +150,7 @@ Neben dem Kurskalender gibt es in OpenOlat noch weitere Kalender:
 
 Einen neuen Termin erstellen Sie mit Klick auf das gewünschte Datum. Danach legen Sie Titel, Beschreibung, Beginn und Ende fest, bei Bedarf auch Ort, Wiederholung und Sichtbarkeit. Der Termin erscheint im Kurskalender und damit überall, wo der Kurs den Kalender zeigt. Um den Termin zu überarbeiten, klicken Sie darauf und wählen "Bearbeiten".
 
-Über "Bearbeiten" erreichen Sie weitere Tabs des Termins und verknüpfen ihn mit Kursbausteinen des Kurses oder mit externen Webseiten. Möchten Sie alle Termine eines Kurskalenders löschen, klicken Sie im Kalenderbereich auf das Zahnradsymbol und wählen "Kalender zurücksetzen".
+Um den Termin mit Kursbausteinen des Kurses oder mit externen Webseiten zu verknüpfen, klappen Sie nach dem Klick auf "Bearbeiten" den Abschnitt "Links" auf und wählen "Link hinzufügen". Möchten Sie alle Termine eines Kurskalenders löschen, klicken Sie im Kalenderbereich auf das Zahnradsymbol und wählen "Kalender zurücksetzen".
 
 Den Kurskalender sehen die Kursmitglieder automatisch auch in ihrem persönlichen OpenOlat-Kalender. Gleiches gilt für Gruppenkalender. Wer in einem Gruppenkalender Termine eintragen darf, legen Sie in der Gruppe unter "Kalender Schreibberechtigung" fest: `Gruppe > Administration > Tab "Werkzeuge"`.
 

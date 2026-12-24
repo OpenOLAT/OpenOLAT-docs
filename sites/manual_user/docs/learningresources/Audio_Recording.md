@@ -62,7 +62,7 @@ The audio recording in the course element "Group task" works in the same way as 
 **Audio recorded within a course element** is also saved with this course element.
 The recordings are not listed in the author area, storage folder or in the Media Center (exception: course element page).
 
-![Highlighted audio file audio01.m4a in the list of tasks](assets/audio_recording_task_storage_v3_de.png){ class="shadow lightbox" title="Manage tab of the course element Task" }
+![Highlighted audio file audio01.m4a in the list of tasks](assets/audio_recording_task_storage_v3_de.png){ class="shadow lightbox" title="Segment Manage of the course element Task" }
 
 However, if the **audio recording in the Media Center** is started, the audio is also saved in the Media Center.
 
@@ -73,7 +73,7 @@ Audio recordings made in OpenOlat are always saved as **m4a files**. This is due
 The recording quality is preset (mono, 44 kHz).
 
 System administrators can activate local audio conversion in the system administration under<br>
-  `Administration > Modules > Audio/video recording > Tab Recording configuration`<br>
+  `Administration > Modules > Audio/video recording > Segment "Recording configuration"`<br>
 (See also the [article in the administration manual](../../manual_admin/administration/Modules_Audio_Video_Recording.md#enable_audio).)
 
 ## How much storage space is available for my audios? {: #audio_storage}
@@ -89,7 +89,7 @@ In the lower left corner, you can see the available storage space (for the entir
 
 Both audio recordings from the task and audio recordings in the sample solution can be downloaded directly in the course element. To do this, use the option under the three dots at the end of a line.
 
-![Four steps for downloading an audio recording, the last one the entry Download file in the menu with the 3 dots](assets/audio_recording_task_download_v3_de.png){ class="shadow lightbox" title="Manage tab of the course element Task" }
+![Four steps for downloading an audio recording, the last one the entry Download file in the menu with the 3 dots](assets/audio_recording_task_download_v3_de.png){ class="shadow lightbox" title="Segment Manage of the course element Task" }
 
 ### Download from Media Center
 

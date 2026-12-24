@@ -195,9 +195,9 @@ Der Speicherplatz im Media Center ist begrenzt. Wie viel Speicher Ihnen genau zu
 Autor:innen brauchen meist mehr Speicherplatz, darum gilt für sie als Poweruser ein eigener Standardwert. Als Poweruser zählen neben den Autor:innen auch Lernressourcenverwalter:innen und Administrator:innen.
 
 Beide Standardwerte, "Normale Benutzer:innen" und "Poweruser (Autor:innen)", legen Systemadministrator:innen in der System-Administration fest, unter:<br>
-`Administration > Core-Konfiguration > Dateien und Ordner`, Tab "Quotas"
+`Administration > Core-Konfiguration > Dateien und Ordner > Segment "Quotas"`
 
-In der Liste dieses Tabs heissen die beiden Standardwerte "::DEFAULT::USERS" und "::DEFAULT::POWERUSERS".
+In der Liste dieses Segments heissen die beiden Standardwerte "::DEFAULT::USERS" und "::DEFAULT::POWERUSERS".
 
 Dieselben Werte gelten auch für die persönlichen Dateien. Einen eigenen Standardwert nur für das Media Center gibt es nicht, siehe [Dateien und Ordner](../../../manual_admin/administration/Files_and_Folders.de.md#files_and_folders_quotas).
 

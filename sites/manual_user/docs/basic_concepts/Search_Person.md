@@ -38,13 +38,16 @@ A [bulk search](Search_General/index.md#bulk_search) is also available.
 
 ## Search for people in a course {: #course}
 
-As a **coach**, when you click on an assessable course element, you do not immediately see the content of the course element; instead, you see tabs related to your duties as a coach. In the **Participants tab**, you can select a specific person and track their progress and results in this course element.<br>
-Various filter options with different preselections are available to you. You can also enter a specific name in the search field.
+If you as a coach want to know how far a specific person has got, open the assessable course element in the course. Above its view there are buttons next to each other, the segments, for example "Overview" and "Participants". The active segment is highlighted, a click on another one switches the view below. You search for the person in the segment "Participants":<br>
+`Course > "Title of the course element" > Segment "Participants"`
 
-**Example:**<br>
-Course members who do not have access to the selected course element (because they have been excluded) appear in a separate preselection "Excluded", but not under "Relevant".
+If a course element only has the view "Participants", the list opens directly.
 
-![Preselection All, Relevant, To correct, To release, Passed, Failed and Excluded with filters and search field above the participant list](assets/search_person_in_course_v1_de.png){ class="shadow lightbox" title="Participants tab of a course element Test" }
+Narrow down the list with the tabs and filters, or enter the name in the search field. With a click on the person you see their progress and their results in this course element.
+
+![Tabs All, Relevant, To correct, To release, Passed, Failed and Excluded with filters and search field above the participant list](assets/search_person_in_course_v1_de.png){ class="shadow lightbox" title="Segment Participants of a course element Test" }
+
+You find course members without access to the selected course element in the tab "Excluded".
 
 [To the top of the page ^](#search_person)
 

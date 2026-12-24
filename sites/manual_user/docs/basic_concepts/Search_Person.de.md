@@ -38,13 +38,16 @@ Das [Coaching](../area_modules/Coaching/index.de.md) dient der kursübergreifend
 
 ## Personensuche im Kurs {: #course}
 
-Als **Betreuer:in** erhalten Sie bei Klick auf bewertbare Kursbausteine zunächst nicht direkt den Inhalt des Kursbausteins angezeigt, sondern Tabs, die mit Ihren Aufgaben als Betreuer:in zu tun haben. So können Sie im **Tab Teilnehmer:innen** eine bestimmte Person auswählen und deren Bearbeitungsstand und Ergebnisse in diesem Kursbaustein verfolgen.<br>
-Es stehen Ihnen Filterfunktionen mit verschiedener Vorauswahl zur Verfügung. Auch eine Eingabe eines bestimmten Namens ins Suchfeld ist möglich.
+Möchten Sie als Betreuer:in wissen, wie weit eine bestimmte Person ist, öffnen Sie im Kurs den bewertbaren Kursbaustein. Über seiner Ansicht stehen Schaltflächen nebeneinander, die Segmente, zum Beispiel "Übersicht" und "Teilnehmer:innen". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter. Die Person suchen Sie im Segment "Teilnehmer:innen":<br>
+`Kurs > "Titel des Kursbausteins" > Segment "Teilnehmer:innen"`
 
-**Beispiel:**<br>
-Kursmitglieder, die auf den gewählten Kursbaustein keinen Zugriff haben (weil sie ausgenommen sind), finden Sie in einer separaten Vorauswahl "Ausgenommen", aber nicht unter "Relevant".
+Hat ein Kursbaustein nur die Ansicht "Teilnehmer:innen", öffnet sich die Liste direkt.
 
-![Vorauswahl Alle, Relevant, Zu korrigieren, Freizugeben, Bestanden, Nicht bestanden und Ausgenommen mit Filtern und Suchfeld über der Teilnehmerliste](assets/search_person_in_course_v1_de.png){ class="shadow lightbox" title="Tab Teilnehmer:innen eines Kursbausteins Test" }
+Grenzen Sie die Liste mit den Tabs und Filtern ein, oder geben Sie den Namen ins Suchfeld ein. Mit einem Klick auf die Person sehen Sie ihren Bearbeitungsstand und ihre Ergebnisse in diesem Kursbaustein.
+
+![Tabs Alle, Relevant, Zu korrigieren, Freizugeben, Bestanden, Nicht bestanden und Ausgenommen mit Filtern und Suchfeld über der Teilnehmerliste](assets/search_person_in_course_v1_de.png){ class="shadow lightbox" title="Segment Teilnehmer:innen eines Kursbausteins Test" }
+
+Kursmitglieder ohne Zugriff auf den gewählten Kursbaustein finden Sie im Tab "Ausgenommen".
 
 [zum Seitenanfang ^](#search_person)
 

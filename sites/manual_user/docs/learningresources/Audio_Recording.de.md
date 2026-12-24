@@ -62,7 +62,7 @@ Die Audioaufnahme im Kursbaustein "Gruppenaufgabe" funktioniert wie im Kursbaust
 **Innerhalb eines Kursbausteins aufgenommene Audios** werden auch bei diesem Kursbaustein gespeichert. 
 Die Aufnahmen sind nicht im Autorenbereich, Ablageordner oder im Media Center aufgeführt (Ausnahme: Kursbaustein Seite).
 
-![Markierte Audiodatei audio01.m4a in der Liste der Aufgaben](assets/audio_recording_task_storage_v3_de.png){ class="shadow lightbox" title="Tab Verwalten des Kursbausteins Aufgabe" }
+![Markierte Audiodatei audio01.m4a in der Liste der Aufgaben](assets/audio_recording_task_storage_v3_de.png){ class="shadow lightbox" title="Segment Verwalten des Kursbausteins Aufgabe" }
 
 Wird dagegen die **Audioaufnahme im Media Center** gestartet, wird das Audio auch im Media Center gespeichert.
 
@@ -73,7 +73,7 @@ In OpenOlat gemachte Audioaufnahmen werden immer als **m4a-Dateien** gespeichert
 Die Aufnahmequalität ist vorgegeben (mono, 44 kHz).
 
 Systemadministrator:innen können in der System-Administration eine lokale Audio-Konvertierung aktivieren unter<br>
-  `Administration > Module > Audio/Video-Aufnahme > Tab Aufnahmekonfigurationen`<br>
+  `Administration > Module > Audio/Video-Aufnahme > Segment "Aufnahme-Konfiguration"`<br>
 (Siehe auch den [Artikel im Administrations-Handbuch](../../manual_admin/administration/Modules_Audio_Video_Recording.de.md#enable_audio).)
 
 ## Wie viel Speicherplatz steht für meine Audios zur Verfügung? {: #audio_storage}
@@ -89,7 +89,7 @@ In der linken unteren Ecke sehen Sie den verfügbaren Speicherplatz (für das ge
 
 Sowohl Audioaufnahmen aus Aufgabenstellung als auch Audioaufnahmen in der Musterlösung können direkt im Kursbaustein heruntergeladen werden. Verwenden Sie dazu die Option unter den 3 Punkten am Ende einer Zeile. 
 
-![Vier Schritte zum Herunterladen einer Audioaufnahme, zuletzt der Eintrag Datei herunterladen im Menü mit den 3 Punkten](assets/audio_recording_task_download_v3_de.png){ class="shadow lightbox" title="Tab Verwalten des Kursbausteins Aufgabe" }
+![Vier Schritte zum Herunterladen einer Audioaufnahme, zuletzt der Eintrag Datei herunterladen im Menü mit den 3 Punkten](assets/audio_recording_task_download_v3_de.png){ class="shadow lightbox" title="Segment Verwalten des Kursbausteins Aufgabe" }
 
 ### Download aus dem Media Center
 

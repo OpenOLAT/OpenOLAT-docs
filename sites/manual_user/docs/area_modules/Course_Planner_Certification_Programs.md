@@ -130,7 +130,7 @@ You see the certificate file status in the detail view of a member, which you ex
 
 * **Pending**: The PDF file is being generated. It is usually available after a short time, later if many certificates were issued at the same time.
 * **Error** with the tooltip "Error, retry scheduled": The generation failed, and OpenOlat tries again automatically. You do not need to do anything.
-* **Error** without tooltip: All automatic attempts are used up. System administrators regenerate the PDF file in the system administration: [Maintenance tab >](../../manual_admin/administration/e-Assessment_Certificates.md#tab_maintenance)
+* **Error** without tooltip: All automatic attempts are used up. System administrators regenerate the PDF file in the system administration: [Segment "Maintenance" >](../../manual_admin/administration/e-Assessment_Certificates.md#tab_maintenance)
 
 With the filter "Certificate file status" you narrow the list of active members down to the persons whose PDF file is still missing. The filter is not shown from the start; you add it in the filters of the table. The selection contains "Pending" and "Error" twice: the first entry "Error" stands for the certificates that OpenOlat tries again, the second for the certificates without further attempts.
 

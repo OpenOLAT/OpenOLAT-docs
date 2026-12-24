@@ -93,7 +93,7 @@ In den Terminlisten steht der Status in der Spalte "Status".
 
     In OpenOlat werden prinzipiell Absenzen (Abwesenheiten) erfasst, nicht Anwesenheiten.
 
-    Welche der folgenden Möglichkeiten zur Verfügung stehen, legen Systemadministrator:innen in der System-Administration fest: `Administration > Module > Termine und Absenzen`, Tab "Konfiguration". Mehr dazu im [Modul Termine und Absenzen](../../manual_admin/administration/Modules_Events_and_Absences.de.md). Sollte eine der beschriebenen Möglichkeiten bei Ihnen nicht zur Verfügung stehen, wenden Sie sich bitte an Ihre Systemadministrator:innen.
+    Welche der folgenden Möglichkeiten zur Verfügung stehen, legen Systemadministrator:innen in der System-Administration fest: `Administration > Module > Termine und Absenzen > Segment "Konfiguration"`. Mehr dazu im [Modul Termine und Absenzen](../../manual_admin/administration/Modules_Events_and_Absences.de.md). Sollte eine der beschriebenen Möglichkeiten bei Ihnen nicht zur Verfügung stehen, wenden Sie sich bitte an Ihre Systemadministrator:innen.
 
 
 ### Absenzen [:octicons-tag-16:{ title="ab Release 12.0 (OO-2637)" }](https://track.frentix.com/issue/OO-2637) {: #absences_categories}
@@ -124,7 +124,7 @@ Für die Anwesenheitsquote zählen entschuldigte Absenzen als abwesend. Systemad
 ### Dispense {: #dispensations}
 
 Eine Dispens befreit eine Person grundsätzlich von der Teilnahme an bestimmten Terminen. Sie wird als eigene Meldung erfasst: Absenzenverwalter:innen und, je nach Berechtigung, Dozent:innen und Klassenlehrer:innen legen sie mit "Neue Dispens erfassen" an, zum Beispiel unter:<br>
-`Absenzenverwaltung > Tab "Meldungen"`<br>
+`Absenzenverwaltung > Segment "Meldungen"`<br>
 In der Anwesenheitskontrolle ist die Person für diese Termine als dispensiert vermerkt.
 
 Für die Anwesenheitsquote zählen Dispense als abwesend. Systemadministrator:innen können einstellen, dass sie als anwesend zählen.
@@ -154,8 +154,10 @@ Je nach Aufgabe und Rolle finden Sie die Absenzenverwaltung an sieben Stellen:
 
 
 3. **Erfassung und Verwaltung in einem Kurs durch Kursbesitzer:innen**<br>
-    Kursbesitzer:innen erfassen und verwalten die Absenzen im Kurs selbst, nicht im Kurseditor, unter:<br>
-    `Kurs > Administration > Termine und Absenzen > Tab "Teilnehmer:innen"`<br>
+    Kursbesitzer:innen erfassen die Absenzen in der Anwesenheitskontrolle eines Termins unter:<br>
+    `Toolbar > Termine`<br>
+    Die Anwesenheit aller Teilnehmer:innen sehen sie in der Kurs-Administration im Überblick. Dort legen sie auch fest, welche Anwesenheitsquote eine einzelne Person erreichen muss:<br>
+    `Kurs > Administration > Termine und Absenzen > Segment "Teilnehmer:innen"`<br>
     [Mehr dazu >](../learningresources/Events_and_absences.de.md)
 
 4. **Erfassung und Verwaltung in einem Kurs durch Betreuer:innen**<br>
@@ -164,7 +166,7 @@ Je nach Aufgabe und Rolle finden Sie die Absenzenverwaltung an sieben Stellen:
     [Mehr dazu >](../learningresources/Toolbar_Events.de.md)
 
 5. **Persönliche Absenzen**<br>
-    Die persönlichen Absenzen finden Sie und alle Teilnehmer:innen jeweils im persönlichen Menü. Hier ist die Verwaltung nur in begrenztem Rahmen und für sich persönlich möglich, zum Beispiel in Form einer Abmeldung.<br>
+    Die persönlichen Absenzen finden Sie und alle Teilnehmer:innen jeweils im persönlichen Menü. Erlaubt es Ihre Organisation, melden Sie sich dort auch selbst von Terminen ab.<br>
     [Mehr dazu >](../personal_menu/Absences.de.md)
 
 

@@ -32,15 +32,17 @@ Ihre eigenen Fehlzeiten finden Teilnehmende in den persönlichen Werkzeugen im [
 
 ---
 
-Die folgenden Abschnitte beschreiben die Ansicht der Kursbesitzer:innen.
+Die folgenden Abschnitte beschreiben die Ansicht der Kursbesitzer:innen. Über dieser Ansicht stehen Schaltflächen nebeneinander, die Segmente "Termine" und "Teilnehmer:innen", dazu "Rekurse", wenn in der System-Administration die Option ["Rekursmöglichkeit gewähren"](../../manual_admin/administration/Modules_Events_and_Absences.de.md#appeal_enabled) eingeschaltet ist. Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter.
 
-## Tab Termine [:octicons-tag-16:{ title="ab Release 12.0 (OO-2636)" }](https://track.frentix.com/issue/OO-2636) {: #tab_events}
+## Termine [:octicons-tag-16:{ title="ab Release 12.0 (OO-2636)" }](https://track.frentix.com/issue/OO-2636) {: #tab_events}
 
-![Die Terminverwaltung für Kursbesitzer:innen mit den Tabs Termine, Teilnehmer:innen und Rekurse und der aufgeklappten Detailansicht eines Termins](assets/events_and_absences_owner_v1_de.png){ class="shadow lightbox" title="Tab Termine in der Kurs-Administration · 2026.10.09" }
+Im Segment "Termine" sehen und verwalten Sie die Termine des Kurses.
+
+![Die Terminverwaltung für Kursbesitzer:innen mit den Segmenten Termine, Teilnehmer:innen und Rekurse und der aufgeklappten Detailansicht eines Termins](assets/events_and_absences_owner_v1_de.png){ class="shadow lightbox" title="Segment Termine in der Kurs-Administration · 2026.10.09" }
 
 ### Termine anzeigen {: #display_events}
 
-Im Tab "Termine" fügen Sie dem Kurs Termine hinzu und grenzen die Liste mit den Tabs und Filtern ein. Haben Sie Termine Fachbereichen (Taxonomie) zugeordnet, filtern Sie auch nach diesen. Die Details eines Termins klappen Sie mit dem + am Anfang seiner Zeile auf.
+Die Terminliste grenzen Sie mit den Tabs und Filtern ein. Haben Sie Termine Fachbereichen (Taxonomie) zugeordnet, filtern Sie auch nach diesen. Die Details eines Termins klappen Sie mit dem + am Anfang seiner Zeile auf.
 
 Im 3-Punkte-Menü am Ende jeder Zeile finden Sie die Aktionen zu einem Termin:
 
@@ -51,11 +53,13 @@ Im 3-Punkte-Menü am Ende jeder Zeile finden Sie die Aktionen zu einem Termin:
 - **Termin wiederöffnen** bei einem abgeschlossenen oder abgesagten Termin, siehe [Termine wiederöffnen](#reopen_events)
 - **Löschen**
 
-Wird der Kurs im Course Planner verwendet, fehlen Bearbeiten, Kopieren, die Umstellung auf ein Online Meeting oder einen vor Ort Termin und Löschen, weil die Termine im Course Planner verwaltet werden. Stammen die Termine aus einem externen Verwaltungssystem, können Bearbeiten und Löschen ebenfalls fehlen. Welche Einträge Betreuer:innen im selben Menü sehen, beschreibt die Seite zur Toolbar: [Menü am Zeilenende](../learningresources/Toolbar_Events.de.md#lists_and_export)
+![Das 3-Punkte-Menü eines geplanten Termins bietet Bearbeiten, Kopieren, Ändere in Online Meeting, Als Prüfung markieren, Absenzen- und Präsenzliste, Log, Export und Löschen](assets/events_and_absences_event_menu_v1_de.png){ class="shadow lightbox" title="Segment Termine in der Kurs-Administration · 2026.10.09" }
 
-![Das 3-Punkte-Menü eines geplanten Termins bietet Bearbeiten, Kopieren, Ändere in Online Meeting, Als Prüfung markieren, Absenzen- und Präsenzliste, Log, Export und Löschen](assets/events_and_absences_event_menu_v1_de.png){ class="shadow lightbox" title="Tab Termine in der Kurs-Administration · 2026.10.09" }
+Wird der Kurs im Course Planner verwendet, verwalten Sie seine Termine dort. Im Course Planner bearbeiten, kopieren und löschen Sie einen Termin und stellen ihn auf ein Online-Meeting oder einen vor Ort Termin um. Das Menü im Kurs enthält dann die übrigen Einträge. Stammen die Termine aus einem externen Verwaltungssystem, bearbeiten und löschen Sie sie unter Umständen in diesem System.
 
-Über die Spaltenauswahl (Zahnrad) blenden Sie weitere Spalten ein. Ist das Modul "Räume" aktiviert, steht dort zusätzlich die Spalte "Räume" mit den gebuchten Räumen des Termins. Sie ist standardmässig ausgeblendet.
+Welche Einträge Betreuer:innen im selben Menü sehen, beschreibt die Seite zur Toolbar: [Menü am Zeilenende](../learningresources/Toolbar_Events.de.md#lists_and_export)
+
+Über die Spaltenauswahl (Zahnrad) blenden Sie weitere Spalten ein. Ist das Modul "Räume" aktiviert, steht dort zusätzlich die Spalte "Räume" mit den gebuchten Räumen des Termins.
 
 
 [Zum Seitenanfang ^](#course_admin_events_and_absences)
@@ -101,9 +105,9 @@ Räume weisen Sie im Course Planner zu. Ein eigenständiger Kurs zeigt deshalb k
 
 ### Termin erstellen/bearbeiten {: #edit_events}
 
-Einen Termin legen Sie mit dem Button "Termin hinzufügen" rechts über der Liste im Tab "Termine" an.
+Einen Termin legen Sie mit dem Button "Termin hinzufügen" rechts über der Liste im Segment "Termine" an.
 
-![Button "Termin hinzufügen" rechts oben über der Terminliste](assets/events_and_absences_tab_events_create1_v2_de.png){ class="shadow lightbox" title="Tab Termine in der Kurs-Administration · 2026.10.09" }
+![Button "Termin hinzufügen" rechts oben über der Terminliste](assets/events_and_absences_tab_events_create1_v2_de.png){ class="shadow lightbox" title="Segment Termine in der Kurs-Administration · 2026.10.09" }
 
 !!! info "Wichtig"
 
@@ -159,12 +163,12 @@ Teilnehmende erreichen es über den Kalender oder das Icon "Termine" in der Tool
 Setzen Sie in der ersten Spalte ein Häkchen bei einem oder mehreren Terminen. Über der Liste erscheinen dann die Buttons "Kopieren" und "Löschen".<br>
 Einen einzelnen Termin kopieren oder löschen Sie auch über das 3-Punkte-Menü am Ende seiner Zeile.
 
-![Mit Häkchen bei einem Termin erscheinen über der Liste die Buttons "Kopieren" und "Löschen"; dieselben Optionen stehen im 3-Punkte-Menü am Ende der Zeile](assets/events_and_absences_tab_events_copy_v2_de.png){ class="shadow lightbox" title="Tab Termine in der Kurs-Administration · 2026.10.09" }
+![Mit Häkchen bei einem Termin erscheinen über der Liste die Buttons "Kopieren" und "Löschen"; dieselben Optionen stehen im 3-Punkte-Menü am Ende der Zeile](assets/events_and_absences_tab_events_copy_v2_de.png){ class="shadow lightbox" title="Segment Termine in der Kurs-Administration · 2026.10.09" }
 
 ### Einen oder mehrere Termine kopieren [:octicons-tag-16:{ title="ab Release 21.1.0 (OO-9744)" }](https://track.frentix.com/issue/OO-9744){:target="_blank"} {: #copy_events}
 
-Findet derselbe Unterricht noch einmal statt, kopieren Sie den Termin und ändern danach nur noch Datum und Zeit. Die Kopie übernimmt die übrigen Angaben des Ausgangstermins. Sie kopieren Termine im Tab "Termine":<br>
-`Kurs > Administration > Termine und Absenzen > Tab Termine`
+Findet derselbe Unterricht noch einmal statt, kopieren Sie den Termin und ändern danach nur noch Datum und Zeit. Die Kopie übernimmt die übrigen Angaben des Ausgangstermins. Sie kopieren Termine im Segment "Termine":<br>
+`Kurs > Administration > Termine und Absenzen > Segment "Termine"`
 
 **Einen Termin kopieren:** Wählen Sie im 3-Punkte-Menü des Termins "Kopieren". OpenOlat legt die Kopie noch nicht an, sondern öffnet den Dialog "Termin bearbeiten" mit allen übernommenen Angaben. Titel und Kennzeichen tragen den Zusatz "(Kopie)", Datum und Zeit sind noch die des Ausgangstermins. Passen Sie Datum und Zeit an und klicken Sie auf "Speichern". Erst dann entsteht der neue Termin; mit "Abbrechen" entsteht keiner. Gleich verhält sich der Button "Kopieren" über der Liste, wenn Sie genau einen Termin mit einem Häkchen ausgewählt haben.
 
@@ -196,13 +200,13 @@ Nicht übernommen werden die erfassten Absenzen. Die Anwesenheitskontrolle der K
 
 ### Termine importieren [:octicons-tag-16:{ title="ab Release 13.0 (OO-3666)" }](https://track.frentix.com/issue/OO-3666){:target="_blank"} {: #import_events}
 
-Viele Termine auf einmal erfassen Sie schneller mit einer Excel-Datei als einzeln im Dialog. Klicken Sie dazu im Tab "Termine" auf den kleinen Pfeil neben dem Button "Termin hinzufügen" und wählen Sie "Termine importieren". Den Pfeil gibt es nur zusammen mit dem Button, also in einem eigenständigen Kurs. Wird der Kurs im Course Planner verwendet, importieren Sie die Termine dort: [Neue Termine im Course Planner erstellen](../area_modules/Course_Planner_Events.de.md#create_events)
+Viele Termine auf einmal erfassen Sie schneller mit einer Excel-Datei als einzeln im Dialog. Klicken Sie dazu im Segment "Termine" auf den kleinen Pfeil neben dem Button "Termin hinzufügen" und wählen Sie "Termine importieren". Den Pfeil gibt es nur zusammen mit dem Button, also in einem eigenständigen Kurs. Wird der Kurs im Course Planner verwendet, importieren Sie die Termine dort: [Neue Termine im Course Planner erstellen](../area_modules/Course_Planner_Events.de.md#create_events)
 
 Der Assistent "Termine aus Excel importieren" bietet im Schritt "Dateneingabe" den Link "Vorlage Excelimport" zum Herunterladen. Die Vorlage ist eine Excel-Tabelle mit den Spalten in der Reihenfolge, die der Import verlangt. Die Kopfzeile ist englisch. Mit einem Stern markiert sind "External ID", "Title", "Lectures", "Date", "Start", "End", "Compulsory", "Teacher" und "Participants", danach folgen "Location", "Description", "Preparation" und "Comment". Drei Beispieltermine zeigen, wie Sie Dozent:innen über E-Mail-Adresse, Anmeldename oder Institutionsnummer angeben und Teilnehmende aus dem Kurs, aus einer Gruppe oder aus einem Element des Course Planner übernehmen.
 
 Kopieren Sie die ausgefüllten Zeilen ohne die Kopfzeile aus der Excel-Datei in das Feld "Kopierte Zeilen aus Exceldatei (Kommasepariert)". Eine Zeile ohne Eintrag in "Participants" und in den Spalten danach übergeht der Import ohne Meldung. Trägt eine Zeile die External ID eines bestehenden Termins, aktualisiert der Import diesen Termin, statt einen neuen anzulegen. Im Schritt "Übersicht" sehen Sie die Termine, bevor OpenOlat sie speichert.
 
-![Der kleine Pfeil neben dem Button "Termin hinzufügen" öffnet die Option "Termine importieren"](assets/events_and_absences_tab_events_import_v2_de.png){ class="shadow lightbox" title="Tab Termine in der Kurs-Administration · 2026.10.09" }
+![Der kleine Pfeil neben dem Button "Termin hinzufügen" öffnet die Option "Termine importieren"](assets/events_and_absences_tab_events_import_v2_de.png){ class="shadow lightbox" title="Segment Termine in der Kurs-Administration · 2026.10.09" }
 
 [Zum Seitenanfang ^](#course_admin_events_and_absences)
 
@@ -212,11 +216,11 @@ Kopieren Sie die ausgefüllten Zeilen ohne die Kopfzeile aus der Excel-Datei in 
 
 Findet ein Termin als Prüfung statt, markieren Sie ihn über "Als Prüfung markieren" im 3-Punkte-Menü. OpenOlat legt dafür einen Prüfungsmodus an, der Datum, Zeit und Teilnehmende aus dem Termin übernimmt. Im folgenden Dialog wählen Sie die Kursbausteine der Prüfung und schalten bei Bedarf den [Safe Exam Browser](../../manual_how-to/SEB/SEB.de.md) ein: [Prüfungsmodus aus einem Termin](../learningresources/Assessment_mode.de.md#exam_from_event)
 
-![Eintrag "Als Prüfung markieren" im 3-Punkte-Menü am Ende der Terminzeile](assets/events_and_absences_tab_events_mark_as_exam_v2_de.png){ class="shadow lightbox" title="Tab Termine in der Kurs-Administration · 2026.10.09" }
+![Eintrag "Als Prüfung markieren" im 3-Punkte-Menü am Ende der Terminzeile](assets/events_and_absences_tab_events_mark_as_exam_v2_de.png){ class="shadow lightbox" title="Segment Termine in der Kurs-Administration · 2026.10.09" }
 
 Nach dem Speichern zeigt die Spalte "Prüfung" ein Symbol, und das 3-Punkte-Menü bietet "Prüfung editieren" und "Prüfung löschen". Die Prüfung erscheint zudem in der Prüfungsverwaltung des Kurses unter `Kurs > Administration > Prüfungsverwaltung`.
 
-![Symbol in der Spalte Prüfung und die Einträge Prüfung editieren und Prüfung löschen im 3-Punkte-Menü](assets/events_and_absences_tab_events_exam_marked_v2_de.png){ class="shadow lightbox" title="Tab Termine in der Kurs-Administration · 2026.10.09" }
+![Symbol in der Spalte Prüfung und die Einträge Prüfung editieren und Prüfung löschen im 3-Punkte-Menü](assets/events_and_absences_tab_events_exam_marked_v2_de.png){ class="shadow lightbox" title="Segment Termine in der Kurs-Administration · 2026.10.09" }
 
 Denselben Eintrag haben Betreuer:innen in der Toolbar. Wer ihn ausserdem nutzen kann und warum er fehlen kann, beschreibt die Seite zur Toolbar: [Wenn "Als Prüfung markieren" fehlt](../learningresources/Toolbar_Events.de.md#mark_as_exam_missing)
 
@@ -246,7 +250,7 @@ Termine schliessen Sie über das [Icon "Termine" in der Toolbar](../learningreso
 
 Als Kursbesitzer:in öffnen Sie einen abgeschlossenen Termin wieder: Wählen Sie im 3-Punkte-Menü seiner Zeile "Termin wiederöffnen".
 
-Alternativ öffnen Sie mit dem Buch-Symbol ("Absenz editieren") die Absenzenerfassung und klicken dort auf "Termin wiederöffnen".
+Alternativ klicken Sie auf das Icon "Termine" in der Kurs-Toolbar. In dieser Terminliste öffnet das Buch-Symbol ("Absenz editieren") die Absenzenerfassung des Termins, und dort klicken Sie auf "Termin wiederöffnen".
 
 ![Das Buch-Symbol "Absenz editieren" öffnet die Absenzenerfassung; der Button "Termin wiederöffnen" öffnet den abgeschlossenen Termin erneut](assets/events_and_absences_reopen_event2_v1_de.png){ class="shadow lightbox" title="Absenzenerfassung eines Termins · 2026.10.09" }
 
@@ -258,7 +262,7 @@ Alternativ öffnen Sie mit dem Buch-Symbol ("Absenz editieren") die Absenzenerfa
 
 Setzen Sie in der ersten Spalte ein Häkchen bei einem oder mehreren Terminen. Über der Liste erscheint dann der Button "Dozent:innen verwalten". Im gleichnamigen Dialog weisen Sie Dozent:innen mit einem Häkchen einzelnen Terminen zu, oder mit "Zu allen Terminen zuweisen" und "Von allen Terminen entfernen" allen gewählten Terminen auf einmal.
 
-![Mit Häkchen bei Terminen erscheint über der Terminliste der Button "Dozent:innen verwalten" neben den Buttons "Kopieren" und "Löschen"](assets/events_and_absences_tab_events_teachers1_v2_de.png){ class="shadow lightbox" title="Tab Termine in der Kurs-Administration · 2026.10.09" }
+![Mit Häkchen bei Terminen erscheint über der Terminliste der Button "Dozent:innen verwalten" neben den Buttons "Kopieren" und "Löschen"](assets/events_and_absences_tab_events_teachers1_v2_de.png){ class="shadow lightbox" title="Segment Termine in der Kurs-Administration · 2026.10.09" }
 
 ![Im Dialog "Dozent:innen verwalten" werden Dozent:innen per Häkchen einzelnen Terminen oder über die Buttons allen Terminen zugewiesen oder entzogen](assets/events_and_absences_tab_events_teachers2_v2_de.png){ class="shadow lightbox" title="Dialog Dozent:innen verwalten · 2026.10.09" }
 
@@ -279,21 +283,20 @@ Soll eine Gruppe von Teilnehmenden nicht an einem Termin teilnehmen, nehmen Sie 
 ---
 
 
-## Tab Teilnehmer:innen {: #tab_participants}
+## Teilnehmer:innen {: #tab_participants}
 
-Im Tab "Teilnehmer:innen" sehen Sie auf einen Blick, wie es um die Anwesenheit aller Teilnehmer:innen des Kurses oder der ausgewählten Gruppen steht. Besitzer:innen und Betreuer:innen erscheinen nur, wenn sie zusätzlich in der Rolle Teilnehmer:in eingetragen sind. Mit dem Button "Drucken" drucken Sie die Liste.
+Im Segment "Teilnehmer:innen" sehen Sie auf einen Blick, wie es um die Anwesenheit aller Teilnehmer:innen des Kurses steht. Besitzer:innen und Betreuer:innen stehen in der Liste, wenn sie zusätzlich in der Rolle Teilnehmer:in eingetragen sind. Mit dem Button "Drucken" drucken Sie die Liste.
 
-![Die Teilnehmerliste zeigt je Person Erstzulassung, Einheiten, Anwesend, Unentschuldigt, Entschuldigt, Dispensiert, den farbigen Fortschrittsbalken und die Anwesenheit in Prozent](assets/events_and_absences_tab_participants_v1_de.png){ class="shadow lightbox" title="Tab Teilnehmer:innen in der Kurs-Administration · 2026.10.09" }
+![Die Teilnehmerliste zeigt je Person Erstzulassung, Einheiten, Anwesend, Unentschuldigt, Entschuldigt, Dispensiert, den farbigen Fortschrittsbalken und die Anwesenheit in Prozent](assets/events_and_absences_tab_participants_v1_de.png){ class="shadow lightbox" title="Segment Teilnehmer:innen in der Kurs-Administration · 2026.10.09" }
 
 **Erstzulassung**<br>
-Die Erstzulassung legt fest, wann die Person mit dem Kurs begonnen hat.
+Die Erstzulassung legt fest, wann die Person mit dem Kurs begonnen hat. Für ihre Einheiten und ihre Anwesenheit zählen die Termine ab diesem Datum.
 
 **Einheiten**<br>
-Die maximale Anzahl Einheiten, die eine Person erreichen kann, unabhängig davon, ob der Termin schon stattgefunden hat.
+Die maximale Anzahl Einheiten, die eine Person erreichen kann. Künftige Termine zählen bereits mit.
 
 **Anwesend**<br>
-Die Anzahl Einheiten, an denen die Person anwesend war. OpenOlat berücksichtigt dabei die abgeschlossenen (erledigten) Absenzen.
-
+Die Anzahl Einheiten, an denen die Person anwesend war. OpenOlat zählt dabei die Termine, deren Absenzenerfassung abgeschlossen ist.
 
 **Unentschuldigt**<br>
 Einheiten, bei denen die Person als unentschuldigt gekennzeichnet ist.
@@ -302,14 +305,14 @@ Einheiten, bei denen die Person als unentschuldigt gekennzeichnet ist.
 Einheiten, bei denen die Person als entschuldigt gekennzeichnet ist. Ein Grund lässt sich angeben.
 
 **Dispensiert**<br>
-Einheiten, für die die Person dispensiert ist. Ob Dispense als anwesend zählen, legen Systemadministrator:innen in der System-Administration mit der Option "Dispense als anwesend zählen" fest:<br>
-`Administration > Module > Termine und Absenzen > Tab Konfiguration`
+Einheiten, für die die Person dispensiert ist, also [im Voraus von der Teilnahme befreit](../basic_concepts/Events_and_Absences.de.md#dispensations). Ob Dispense als anwesend zählen, legen Systemadministrator:innen in der System-Administration mit der Option "Dispense als anwesend zählen" fest:<br>
+`Administration > Module > Termine und Absenzen > Segment "Konfiguration"`
 
 **Fortschritt**<br>
 Der Balken zeigt die Anwesenheit grafisch. Grün steht für anwesende, orange für entschuldigte, rot für abwesende bzw. unentschuldigte und blau für dispensierte Einheiten.
 
 :o_icon_o_midwarn:<br>
-Die Achtungsspalte mit diesem Symbol zeigt, ob die festgelegte Anwesenheitsquote erreicht ist. Das rote Symbol :o_icon_o_icon_error: bedeutet, dass die Quote unter dem erforderlichen Limit liegt. Das Warnsymbol :o_icon_o_icon_warning: erscheint, wenn die Quote weniger als fünf Prozentpunkte über dem Limit liegt.
+Die Achtungsspalte mit diesem Symbol zeigt, ob die Person die geforderte Anwesenheitsquote erreicht. Diese steht in den Kurseinstellungen unter [Absenzenquote global in %](../learningresources/Course_Settings_Execution.de.md#global_absence_rate). Das rote Symbol :o_icon_o_icon_error: bedeutet, dass die Person unter der geforderten Quote liegt. Das Warnsymbol :o_icon_o_icon_warning: erscheint, wenn sie weniger als fünf Prozentpunkte darüber liegt.
 
 **Anwesenheit**<br>
 Die Anwesenheitsquote der Person in Prozent. Die Spalte erscheint zusammen mit der Achtungsspalte, wenn für den Kurs die Anwesenheitsquote berechnet wird.
@@ -317,7 +320,7 @@ Die Anwesenheitsquote der Person in Prozent. Die Spalte erscheint zusammen mit d
 :o_icon_o_icon_info:<br>
 Die Infospalte zeigt Angaben, die von der Standardeinstellung abweichen, zum Beispiel einen persönlichen Schwellwert oder einen späteren Kursstart. Beide legen Sie mit dem Stift in der Zeile der Person fest. Der persönliche Schwellwert ist die Anwesenheitsquote, die diese Person erreichen muss.
 
-Wenn Änderungen nicht sofort sichtbar sind, loggen Sie sich bitte aus und wieder ein.
+Haben Sie Absenzen erfasst, während die Teilnehmerliste schon geöffnet war, öffnen Sie "Termine und Absenzen" neu. Dann zeigt die Liste die aktuellen Werte.
 
 [Zum Seitenanfang ^](#course_admin_events_and_absences)
 
@@ -326,22 +329,22 @@ Wenn Änderungen nicht sofort sichtbar sind, loggen Sie sich bitte aus und wiede
 
 ### Schwellwert für Präsenzpflicht individuell anpassen {: #personal_rate}
 
-Gilt für eine Person eine andere Anwesenheitspflicht als für den Kurs, passen Sie den Schwellwert für sie an. Wählen Sie dazu im Tab "Teilnehmer:innen" die betreffende Person und klicken Sie auf das Icon zum Bearbeiten.
+Muss eine Person eine andere Anwesenheitsquote erreichen als die übrigen Teilnehmer:innen, legen Sie für sie einen persönlichen Schwellwert fest. Klicken Sie dazu im Segment "Teilnehmer:innen" auf den Stift in der Zeile der Person.
 
-![Im Dialog "Teilnehmer:innen-Schwellwert bearbeiten" werden der persönliche Schwellwert und die Erstzulassung einer Person angepasst; der Kursschwellwert wird angezeigt](assets/events_and_absences_tab_participants_personal_rate_v2_de.png){ class="shadow lightbox" title="Dialog Teilnehmer:innen-Schwellwert bearbeiten · 2026.10.09" }
+![Der Dialog "Teilnehmer:innen-Schwellwert bearbeiten" zeigt den Kursschwellwert und die Felder für den persönlichen Schwellwert und die Erstzulassung einer Person](assets/events_and_absences_tab_participants_personal_rate_v2_de.png){ class="shadow lightbox" title="Dialog Teilnehmer:innen-Schwellwert bearbeiten · 2026.10.09" }
 
 [Zum Seitenanfang ^](#course_admin_events_and_absences)
 
 ---
 
 
-## Tab Rekurse {: #tab_appeals}
+## Rekurse {: #tab_appeals}
 
-Halten Teilnehmende eine erfasste Absenz für falsch, reichen sie einen Rekurs ein. Im Tab "Rekurse" sehen Sie als Kursbesitzer:in diese Rekurse. Bei vielen Rekursen zeigen Sie mit dem Filter rechts über der Liste nur die pendenten, angenommenen oder abgelehnten an.
+Halten Teilnehmende eine erfasste Absenz für falsch, reichen sie einen Rekurs ein. Im Segment "Rekurse" sehen Sie als Kursbesitzer:in diese Rekurse. Bei vielen Rekursen zeigen Sie mit dem Filter rechts über der Liste nur die pendenten, angenommenen oder abgelehnten an.
 
-![Der Tab "Rekurse" listet eingereichte Rekurse und bietet einen Filter nach Pendent, Angenommen und Abgelehnt](assets/events_and_absences_tab_appeals1_v2_de.png){ class="shadow lightbox" title="Tab Rekurse in der Kurs-Administration · 2026.10.09" }
+![Das Segment "Rekurse" listet eingereichte Rekurse und bietet einen Filter nach Pendent, Angenommen und Abgelehnt](assets/events_and_absences_tab_appeals1_v2_de.png){ class="shadow lightbox" title="Segment Rekurse in der Kurs-Administration · 2026.10.09" }
 
-In der Regel bearbeiten Absenzenverwalter:innen die Rekurse, und zwar für alle Kurse gemeinsam in der [Absenzenverwaltung](../area_modules/Absence_Management.de.md).
+Über einen Rekurs entscheiden Sie mit dem Stift in seiner Zeile: Sie begründen den Entscheid und setzen den Status auf "Angenommen" oder "Abgelehnt". Für mehrere Rekurse auf einmal setzen Sie Häkchen und klicken auf "Status ändern". In der Regel übernehmen das Absenzenverwalter:innen, und zwar für alle Kurse gemeinsam in der [Absenzenverwaltung](../area_modules/Absence_Management.de.md).
 
 [Zum Seitenanfang ^](#course_admin_events_and_absences)
 
@@ -353,15 +356,15 @@ In der Regel bearbeiten Absenzenverwalter:innen die Rekurse, und zwar für alle 
 **Auf dieser Seite erwähnt**<br>
 [Kurseinstellungen - Tab Durchführung >](../learningresources/Course_Settings_Execution.de.md)<br>
 [Persönliche Werkzeuge: Absenzen >](../personal_menu/Absences.de.md)<br>
+[Modul Termine und Absenzen >](../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
 [Toolbar: Termine >](../learningresources/Toolbar_Events.de.md)<br>
 [Course Planner: Termine >](../area_modules/Course_Planner_Events.de.md)<br>
 [Wie bereite ich eine Prüfung mit dem Safe Exam Browser (SEB) vor? >](../../manual_how-to/SEB/SEB.de.md)<br>
 [Prüfungsverwaltung: Prüfungsmodus >](../learningresources/Assessment_mode.de.md)<br>
+[Termine und Absenzen (Basiskonzept) >](../basic_concepts/Events_and_Absences.de.md)<br>
 [Absenzenverwaltung >](../area_modules/Absence_Management.de.md)
 
 **Weiterführend**<br>
-[Termine und Absenzen (Basiskonzept) >](../basic_concepts/Events_and_Absences.de.md)<br>
-[Modul Termine und Absenzen >](../../manual_admin/administration/Modules_Events_and_Absences.de.md)<br>
 [Coaching - Übersicht >](../area_modules/Coaching/index.de.md)<br>
 [Coaching - Termine und Absenzen >](../area_modules/Coaching_Events_Absences.de.md)<br>
 [Modul Räume >](../../manual_admin/administration/Modules_Rooms.de.md)<br>

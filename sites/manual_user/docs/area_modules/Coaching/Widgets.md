@@ -53,10 +53,10 @@ If there are no events in the displayed week, the message "No events until the e
 ### Footer and full view {: #widget_events_footer}
 
 At the bottom, the widget states how many events the displayed week has and which calendar week it is, for example "7 events – Week 50". Use the "Show all" button [:octicons-tag-16:{ title="from Release 20.3 (OO-9244)" }](https://track.frentix.com/issue/OO-9244) to go to the "Events / Absences" tool.<br>
-If past events for which you are a teacher have a roll call that is still open or has been reopened, a button with their number appears next to it, for example "3 to check". It opens the ["Events" tab](../Coaching_Events_Absences.md#tab_events) in the "Events / Absences" tool with the filter tab "Pending", with two roles in the scope "As teacher". The period is then set to "Custom" and runs from the first of these events until today.
+A button such as "3 to check" next to it reminds you of past events for which you are a teacher and whose roll call is still open or has been reopened. A click on it shows these events in the "Events / Absences" tool, in the [segment "Events"](../Coaching_Events_Absences.md#tab_events) with the filter tab "Pending". The period is set to "Custom" and runs from the first of these events until today. If you are also a master coach, the scope "As teacher" is selected there.
 
 !!! note "Note"
-    The widget is a quick overview of the current week. The full "Events / Absences" tool additionally offers the tabs Cockpit, Absences, Notices, Appeals and User search.
+    The widget is a quick overview of the current week. The full "Events / Absences" tool additionally offers the segments "Cockpit", "Absences" and "User search", plus "Notices" and "Appeals" if these are switched on in the system administration.
 
 [To the top of the page ^](#widgets_page)
 
