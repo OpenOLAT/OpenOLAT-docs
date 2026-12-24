@@ -202,7 +202,7 @@ Am Ende der Übung zeigt OpenOlat eine Zusammenfassung, und mit "Lösung anzeige
 
 Während eines Tests erhalten die Teilnehmer:innen dagegen keinerlei Feedback. Am Ende zeigt die Leistungsübersicht die Anzahl der Lösungsversuche, je nach Einstellung im Tab "Bewertung" auch Punkte und Erfolgsstatus. (Falls weitere Versuche erlaubt sind, erscheint auch nochmals die Aufgabenstellung und der Button zum Starten der Videoaufgabe.)
 
-![Leistungsübersicht nach einem Testversuch mit Erfolgsstatus, Punkten und Lösungsversuchen, darunter erneut die Aufgabenstellung mit dem Button Videoaufgabe starten](assets/course_element_video_task_test_result_v1_de.png){ class="shadow lightbox" title="Abschlussansicht der Videoaufgabe im Testmodus · 2026.11.02" }
+![Leistungsübersicht nach einem Testversuch mit Erfolgsstatus, Punkten und Lösungsversuchen, darunter erneut die Aufgabenstellung mit dem Button Videoaufgabe starten](assets/course_element_video_task_test_result_v2_de.png){ class="shadow lightbox" title="Abschlussansicht der Videoaufgabe im Testmodus · 2026.12.24" }
 
 ### Ergebnisse für Betreuer:innen in Übungen
 
@@ -229,7 +229,7 @@ Die Antworten aus Übungen sehen Betreuer:innen gesammelt und anonym: Eine gemei
 
 Klicken Sie dazu auf den Button "Alle Versuche abspielen".
 
-![Button Alle Versuche abspielen markiert, daneben das Menü mit drei Punkten](assets/course_element_video_task_play_all_attempts_v1_de.png){ class="shadow lightbox" title="Segment Teilnehmer:innen der Betreuer:innen-Ansicht einer Videoaufgabe · 2026.11.02" }
+![Button Alle Versuche abspielen markiert, daneben das Menü mit drei Punkten](assets/course_element_video_task_play_all_attempts_v2_de.png){ class="shadow lightbox" title="Segment Teilnehmer:innen der Betreuer:innen-Ansicht einer Videoaufgabe · 2026.12.24" }
 
 In der Timeline des Videos erscheinen richtige Antworten als grüne Striche, falsche Antworten als rote Striche. So erkennen Betreuer:innen zum Beispiel Wissenslücken, die viele Teilnehmer:innen teilen, oder eine Aufgabenstellung, die angepasst werden sollte.
 
@@ -254,7 +254,7 @@ Ist für die Videoaufgabe der Modus "Test: Situationen erkennen" gewählt, komme
 * **Übersicht**: Betreuer:innen und Kursbesitzer:innen sehen hier Bestehensquote und Punkteverteilung.
 * **Erinnerungen**: Kursbesitzer:innen richten hier automatische E-Mails an Kursmitglieder ein, zum Beispiel einen Tag vor einem noch nicht absolvierten Test, siehe [Erinnerungen](Course_Reminders.de.md#create).
 
-![Segmente Übersicht und Erinnerungen markiert, Segment Übersicht geöffnet mit Bestehensquote und Punkteverteilung](assets/course_element_video_task_test_coach_tabs_v1_de.png){ class="shadow lightbox" title="Videoaufgabe im Testmodus aus Sicht der Besitzer:innen · 2026.11.02" }
+![Segmente Übersicht und Erinnerungen markiert, Segment Übersicht geöffnet mit Bestehensquote und Punkteverteilung](assets/course_element_video_task_test_coach_tabs_v2_de.png){ class="shadow lightbox" title="Videoaufgabe im Testmodus aus Sicht der Besitzer:innen · 2026.12.24" }
 
 Im Segment "Teilnehmer:innen" sehen Besitzer:innen und Betreuer:innen des Kurses die Resultate jeder Person im Detail. Statt des Buttons "Alle Versuche abspielen" stehen im Testmodus zwei andere Buttons über der Liste:
 

@@ -202,7 +202,7 @@ At the end of the exercise, OpenOlat shows a summary, and with "Show solution" p
 
 During a test, on the other hand, the participants do not receive any feedback. At the end, the performance summary shows the number of attempts and, depending on the settings in the "Assessment" tab, also the score and the success status. (If further attempts are allowed, the task definition and the button for starting the video task will also appear again.)
 
-![Performance summary after a test attempt with success status, score and attempts, below it the task definition again with the button Start video task](assets/course_element_video_task_test_result_v1_en.png){ class="shadow lightbox" title="Final view of the video task in test mode · 2026.11.02" }
+![Performance summary after a test attempt with success status, score and attempts, below it the task definition again with the button Start video task](assets/course_element_video_task_test_result_v2_en.png){ class="shadow lightbox" title="Final view of the video task in test mode · 2026.12.24" }
 
 ### Results for coaches in exercises
 
@@ -229,7 +229,7 @@ Coaches see the answers from exercises collectively and anonymously: a common di
 
 To do this, click the button "Play all attempts".
 
-![Button Play all attempts marked, next to it the menu with three dots](assets/course_element_video_task_play_all_attempts_v1_en.png){ class="shadow lightbox" title="Segment Participants of the coach view of a video task · 2026.11.02" }
+![Button Play all attempts marked, next to it the menu with three dots](assets/course_element_video_task_play_all_attempts_v2_en.png){ class="shadow lightbox" title="Segment Participants of the coach view of a video task · 2026.12.24" }
 
 In the timeline of the video, correct answers appear as green lines, wrong answers as red lines. In this way coaches recognise, for example, knowledge gaps that many participants share, or a task that should be adapted.
 
@@ -254,7 +254,7 @@ If the mode "Test: Identify situations" is selected for the video task, further 
 * **Overview**: Coaches and course owners see the pass rate and the score distribution here.
 * **Reminders**: Course owners set up automatic emails to course members here, for example one day before a test that has not yet been completed, see [Reminders](Course_Reminders.md#create).
 
-![Segments Overview and Reminders marked, segment Overview open with pass rate and score distribution](assets/course_element_video_task_test_coach_tabs_v1_en.png){ class="shadow lightbox" title="Video task in test mode from the owners' view · 2026.11.02" }
+![Segments Overview and Reminders marked, segment Overview open with pass rate and score distribution](assets/course_element_video_task_test_coach_tabs_v2_en.png){ class="shadow lightbox" title="Video task in test mode from the owners' view · 2026.12.24" }
 
 In the segment "Participants", owners and coaches of the course see the results of each person in detail. Instead of the button "Play all attempts", the test mode shows two other buttons above the list:
 
