@@ -152,6 +152,12 @@ figcaption {
 }
 
 
+/* code block with ``` { .text .oo-wrap }: long lines (e.g. AI prompts) wrap instead of running out of view */
+.md-typeset .oo-wrap pre > code {
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+}
+
 /* OpenOlat font icons (:o_icon_<class>: shortcode -> <i class="o_icon ..."></i>) */
 .o_icon {
 	/* a) inline in body text: matches the surrounding copy size
