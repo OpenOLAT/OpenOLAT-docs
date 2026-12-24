@@ -14,45 +14,49 @@ Specialty / Note |
 
 
 
-The course element "Topic assignment" is suitable if you want to announce topics such as term papers in your course and have them supervised. As an owner of the course, you determine the configuration of the topic assignment. This includes, among other things, who may announce and supervise topics, how the topics are described and how many topics participants can select. What makes the course element "Topic assignment" special is that topic authors announce and supervise the topics. Topic authors are the persons you enter in the course editor in the tab "Persons in charge", for example coaches or also participants. How to appoint them is described under [Further settings for topic assignment](#persons).
+With the course element "Topic assignment", you announce topics, for example for term papers, and participants apply for them in the course. You can share the supervision: Topic authors, for example coaches, announce their own topics and supervise the people who receive a topic.
+
+As an owner of the course, you determine who may announce topics, which details describe the topics and how many topics each person can select. You enter topic authors in the course editor in the tab "Persons in charge", if desired also participants (see [Further settings for topic assignment](#persons)). Participants see the topics in a table and apply there with "Select".
+
+![For each topic, participants see the person in charge, the length and the status "Vacancies" and apply for one topic at most with "Select"](assets/course_element_topic_assignment_view_v1_en.png){ class="shadow lightbox" title="Course element Topic assignment as seen by participants · 2026.12.24" }
 
 ## Editor view
 
 ###  How to configure topic assignments
 
-In the tab "Configuration", you first determine how many topics participants can select and whether their selection applies immediately or must first be accepted by the topic authors. Furthermore, you add additional fields that describe the topics and appear in the table with all announced topics. Here you also define whether registration and submission are only possible within a certain period. Partial elements are the parts of a course element that you switch on individually. In the tab "Partial elements", you choose whether your topic assignment has a drop box and a return box. Only the folders that are switched on are available in the course element. Participants upload their files to the drop box, and topic authors return files via the return box.
+In the tab "Configuration", you determine how many topics participants select, whether their selection applies immediately, which details a topic has and whether there are deadlines.
 
-**Do you want to limit the number of topics per participant?:**
-If you select this option, a field appears for the number of topics participants may select at most in this course element.
+`Course > Administration > Course editor > Course element "Topic assignment" > Tab "Configuration"`
 
-**Topic authors have to accept participants:**
-With this option, participants only register temporarily for a topic. The topic authors then select the definitive participants from the candidates and accept them. Without this option, OpenOlat automatically accepts all participants who have registered for the topic. The topic authors can define the maximum number of places beforehand.
+The tab has the three sections "Configuration", "Additional fields" and "Dates". Each section has its own button "Save". Therefore save one section before you move on to the next. The changes apply in the course as soon as you [publish](Using_additional_Course_Editor_Tools.md#publish) it.
 
-**Only one Topic allowed (participants accepted will be signed out automatically from other Topics):**<br>
-With this option, OpenOlat automatically signs participants accepted by topic authors out of all other selected topics. Participants are therefore definitively registered for one topic at most.
+![Participants select one topic at most, and the topic authors have to accept them; the additional field "Length" offers two values and appears in the table](assets/course_element_topic_assignment_config_v1_en.png){ class="shadow lightbox" title="Course editor, Topic assignment, tab Configuration · 2026.12.24" }
 
-**Add additional fields:**
-Via "Add field", you add up to five fields of your own for a more detailed description of the topics.
+#### Do you want to limit the number of topics per participant? {: #topics_per_participant}
 
-In the field "Name", you enter the desired field name.
+With this option, you specify how many topics a person selects at most in this course element.
 
-You can offer the topic authors predefined values or texts for selection, which appear in a drop-down menu. To do so, enter the options separated by semicolons or line breaks in the field "Value". For a free-text field, leave the field "Value" empty. The topic authors then enter any value.
+#### Topic authors have to accept participants {: #accept_participants}
 
-If you select "Appears in table", OpenOlat shows the field in the topic overview. Otherwise, the information only appears in the detailed topic description.
+With this option, participants first apply as candidates, and the topic authors decide who receives the topic. Without this option, the selection applies immediately as long as there are free places. If you switch the option off later, OpenOlat accepts all existing candidates immediately. This cannot be undone.
 
-Via "Delete field", you delete additional fields again.
+#### Only one Topic allowed (participants accepted will be signed out automatically from other Topics) {: #one_topic_only}
 
-![Three example fields: additional information, a "Prerequisites" selection list and a free text field, each with an "Appears in table" checkbox](assets/Themenvergabe_Zusatz_EN.png){ class="shadow lightbox" title="Additional fields in the tab Configuration in the course editor" }
+With this option, participants apply for several topics and receive one of them: As soon as they are accepted for one topic, OpenOlat signs them out of the others. The option appears as soon as "Topic authors have to accept participants" is switched on.
 
-**Registration date:**
-Topic authors define a registration deadline for a topic. After this deadline, participants can neither select nor deselect the topic. Topic authors can still sign participants in and out afterwards.
+#### Additional fields {: #additional_fields}
 
-**Due date:**
-Once the due date has passed, OpenOlat closes the drop box, and participants can no longer upload documents.
+With "Add field", you add up to five details of your own to the topics, for example the length of the paper. "Name" contains the label of the field. Under "Value", you enter the options, separated by semicolons or line breaks. Topic authors then select one value. If "Value" remains empty, they enter a text themselves. With "Appears in table", participants already see the detail in the topic overview, otherwise only in the description of the topic.
 
-If you select "Appears in table", OpenOlat shows the date in the topic overview.
+#### Registration deadline {: #registration_deadline}
 
-----
+With this option, topic authors define for each topic the period in which participants select and deselect it. Topic authors can also sign participants in and out outside this period. With "Appears in table", the date is shown in the topic overview.
+
+#### Due date {: #due_date}
+
+With this option, topic authors define for each topic the period in which participants upload files to the [drop box](#persons). With "Appears in table", this date is shown in the topic overview, too.
+
+---
 
 ### Further settings for topic assignment  {: #persons}
 
@@ -72,11 +76,11 @@ If you select "Appears in table", OpenOlat shows the date in the topic overview.
 
 * **Folders - Tab "Partial elements"**
 
-  In the drop box, participants upload files that are then accessible to the topic authors. The topic authors place files in the return box. The prerequisite is that the folders are activated in the configuration in the course editor.
+  Here you switch on the drop box and the return box individually. Participants upload their files to the drop box, where they are accessible to the topic authors. In the return box, the topic authors place files for the participants.
 
 * **Confirmation of submission - Tab "Due date"**
 
-  Optionally, you enter a text that OpenOlat shows the participant in a window after successfully handing in a file. Without your own text, OpenOlat shows something like: This is to confirm that John Miller (jmiller) has sent the file "test.html" on 21-09-04 at 00:14:42.
+  The tab is active if the drop box is switched on. Optionally, you enter a text that OpenOlat shows the participant in a window after successfully handing in a file. Without your own text, OpenOlat shows something like: This is to confirm that John Miller (jmiller) has sent the file "test.html" on 21-09-04 at 00:14:42.
 
   If you select the option _Send text additionally as e-mail_, OpenOlat additionally sends the participant an e-mail with the confirmation text after a successful submission.
 
@@ -90,13 +94,13 @@ Click on "Create Topic" and enter the title and description of the topic. Depend
 
 !!! tip "Hint"
 
-    If you want to change the configuration later, click on the title of the topic. There you edit the topic, change the topic status from "Vacancies" to "Filled" or vice versa, or delete the topic.
+    If you want to change the configuration later, click on the title of the topic. There you edit or delete the topic. If you accept the participants manually, you also change the topic status there from "Vacancies" to "Filled" or vice versa.
 
 ### Create and edit topic in detail
 
-* **Topic:**
+* **Title:**
 
-  Here is the title of the topic. Topic authors can change it.
+  Here you enter the title of the topic. Topic authors can change it later.
 
 * **In charge:**
 
@@ -114,21 +118,21 @@ Click on "Create Topic" and enter the title and description of the topic. Depend
 
   In this field, OpenOlat automatically shows the topic status.
 
-  For topic authors and owners of the course, the topic status is "No participants to check" as long as nobody has registered for the topic yet. If participants have registered, the status is "Check participants". If you have accepted participants from the candidates, OpenOlat shows the status "Participants accepted".
+  If you accept participants manually, you see a status of your own as a topic author: "Check participants" means that applications are open, "No participants to check" that there are none at the moment. "Participants accepted" is shown as soon as all places are assigned or you have set the topic to "Filled".
 
-* **Limit number of candidates?:**
+* **Limit number of candidates? / Do you want to limit the vacancies?:**
 
-  Here the topic authors limit the available number of places.
+  If the topic authors accept the participants manually, they limit here how many people apply. If the selection applies immediately, they limit the number of places.
 
 * **Allow deselection of topic?:**
 
-  If the option is activated, participants may also sign out of a topic again.
+  If the option is activated, participants can deselect a topic again, with manual acceptance until they are accepted. After the registration deadline, deselection is blocked in any case.
 
 * **Additional fields:**
 
   If the owner of the course has set up additional fields in the course editor (see above), they are available to the topic authors here. Depending on the field, the topic authors select a value from a drop-down menu or enter text themselves.
 
-* **Registration date:**
+* **Registration deadline:**
 
   If the date is set up in the editor, topic authors define a registration deadline here. Only within this period can a topic be selected or deselected. Before and after the deadline, the links "Select" and "Deselect" are deactivated, and participants cannot sign in or out of your topic. Topic authors can sign participants in or out manually before and after the deadline.
 
@@ -144,13 +148,13 @@ Click on "Create Topic" and enter the title and description of the topic. Depend
 
   With this option, you receive an e-mail when participants select or deselect your topic.
 
-![Topic status "Check participants", below it the buttons Edit Topic, Delete Topic and Topic set status on "Filled" marked](assets/course_element_topic_assignment_topic_description_v1_en.png){ class="shadow lightbox" title="Tab Description of a topic · 2026.11.03" }
+![Topic status "Check participants", below it the buttons Edit Topic, Delete Topic and Set topic status to "Filled" marked](assets/course_element_topic_assignment_topic_description_v1_en.png){ class="shadow lightbox" title="Tab Description of a topic · 2026.11.03" }
 
 Via "Edit Topic", you get to the editing mode and change the listed fields.
 
 Click on "Delete Topic" to remove your topic from the topic assignment.
 
-Select "Topic set status on "Filled"" if no further participants should select the topic.
+Select "Set topic status to "Filled"" if no further participants should select the topic.
 
 Via "Reset Topic status to "Vacancies"", you open a topic for selection again, even if participants have already registered and you have accepted them.
 
@@ -162,19 +166,19 @@ Via "Reset Topic status to "Vacancies"", you open a topic for selection again, e
 
 ###  Managing participants
 
-If the configuration of the topic assignment requires topic authors to accept the selection of participants, you see the note "Check participants" in the table on the home page of the topic assignment as soon as somebody has registered for your topic.
+As a topic author, you decide who receives your topic if participants are accepted manually. If somebody applies, the topic is set to "Check participants" on the home page of the topic assignment.
 
 ![Table with the columns Topic, In charge and Topic status, the entry "Check participants" highlighted](assets/Topic_Assignement_TN_EN.png){ class="shadow lightbox" title="Home page of the topic assignment" }
 
-![Groups "Responsible for the topic" and "Participants accepted" with a table of username, first name, last name, e-mail and a Remove button](assets/topic_assignment_user_managementv2_en.png){ class="shadow lightbox" title="Tab Administration of users of a topic" }
+Click on the title of the topic and open the tab "Administration of users". It is divided into groups: "Responsible for the topic" contains the topic authors, "Participants accepted" the people who have received the topic. With manual acceptance, there is also the group "Candidates" with the applications.
 
-Open the tab "Administration of users" and accept the candidates.
+![Below the group "Responsible for the topic" are "Participants accepted" and "Candidates"; both are empty as long as nobody has applied](assets/course_element_topic_assignment_user_management_v1_en.png){ class="shadow lightbox" title="Topic, tab Administration of users · 2026.12.24" }
 
-Via "Accept participant as", you select to whom you assign the topic. OpenOlat adds the accepted persons to the group "Participants accepted" and notifies them by e-mail if you wish. Select the candidates you do not accept and click on "Remove". If you wish, OpenOlat also notifies the rejected candidates by e-mail.
+Under "Candidates", select the people to whom you assign the topic and click on "Accept as participant". OpenOlat moves them to the group "Participants accepted". Then select the remaining candidates and click on "Remove". OpenOlat notifies both groups by e-mail if you wish.
 
-If you have not limited the number of places, you repeat the procedure as often as you like. Then select "Topic set status on "Filled"" in the tab "Description" so that no further participants apply for your topic.
+You can repeat the procedure until all places are assigned. If you want to end the applications earlier, click on the button "Set topic status to "Filled"" in the tab "Description".
 
-In the group "Participants accepted", you can also add a person manually via the "Add participant" :o_icon_o_icon_add_member: action, without that person going through the application process. Similarly, in the group "Responsible for the topic", you add or remove further topic authors via "Add user". Participants have no right to edit the topic.
+You can also enter people without an application: In the group "Participants accepted", you add one person with "Add participant" :o_icon_o_icon_add_member: and several at once with "Import". In the group "Responsible for the topic", you add further topic authors with "Add user" and sign them out again with "Remove".
 
 ### How to upload and return files
 
@@ -198,7 +202,7 @@ As a participant, you see the announced topics in the table and further informat
 
 **Topic status**: If the topic status is "Vacancies", you sign up for a topic, as long as you have not yet selected the maximum possible number of topics. This is possible until the maximum number of places or the end of the registration deadline is reached. If the topic status is "Filled", no further participants can sign up for this topic. If you have already selected a topic and the topic authors still have to accept you, the topic status is "Temporary assignment". As soon as the topic authors accept you, the topic status changes to "Definite assignment". If the topic assignment is configured without manual acceptance, your selection applies immediately and the topic status is "Assigned".
 
-As soon as your selection is final, you see the entry in the table and find the link to the group with the title of your topic in the upper right corner (the entry may only appear after your next login). You can only deselect a topic if the topic authors allow it for this topic. If there is a registration deadline, you can no longer sign out after it has passed.
+As soon as your selection is final, you see the entry in the table and find the link to the group with the title of your topic in the upper right corner (the entry may only appear after your next login). You can only deselect a topic if the topic authors allow it for this topic. If they have to accept the participants, this is only possible as long as you have not been accepted yet and the topic is not set to "Filled". If there is a registration deadline, you can no longer sign out after it has passed.
 
 You may not see all of the listed information, because the topic authors do not use all functions.
 
@@ -214,7 +218,7 @@ Click on a topic to get more information about it.
 
 **Additional fields**: You may find further information in additional fields.
 
-**Registration date**: If the topic authors have defined a registration deadline, you only select or deselect a topic within this period. Before and after the registration deadline, the topic authors can sign you in or out manually.
+**Registration deadline** (shown as "Registration date"): If the topic authors have defined a registration deadline, you only select or deselect a topic within this period. Before and after the registration deadline, the topic authors can sign you in or out manually.
 
 **Due date**: Until this date, you submit files in the folder of the topic assignment.
 
@@ -237,6 +241,7 @@ If you are entered as a person in charge, you announce topics yourself. You can 
 ## Further information {: #further_information}
 
 [Other >](Course_Elements/Other/index.md)<br>
+[Course editor tools >](Using_additional_Course_Editor_Tools.md)<br>
 [Course elements at a glance >](Course_Elements/index.md)<br>
 [Course Element "Topic broker" >](Course_Element_Topic_Broker/index.md)<br>
 [Course Element "Task" >](Course_Element_Task/index.md)

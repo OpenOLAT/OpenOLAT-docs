@@ -14,206 +14,225 @@ Specialty / Note |
 
 
 
-The Appointment scheduling course element can be used to organize<br>
-a) **enrolments for fixed appointments** and<br>
-b) **appointment finding**<br>
-.
+With the course element "Appointment scheduling", you set appointments with all participants in one place. You choose between two types:
 
-Several individually selectable **appointments** are combined into an **occasion**.
+* **Appointment booking:** Participants enrol for fixed appointments, for example for an office hour or a progress meeting.
+* **Appointment finding:** Participants indicate which of the suggested appointments suit them. You then confirm the appointment at which the meeting takes place.
 
-![Appointment scheduling course element in the course view: occasion "Vorbereitungsmeeting" with a selectable appointment, date, time and "Select" button](assets/course_element_appointment_scheduling1_v1_de.png){ class="shadow lightbox" title="Course element Appointment scheduling in the course view" }
+You combine the selectable appointments into an occasion. Participants see the appointments of the occasion with time, location and free seats and choose with "Select".
 
+![For the occasion "Progress meeting", participants see three appointments with date, time, location and free seats and choose one of them with "Select"](assets/course_element_appointment_scheduling_view_v1_en.png){ class="shadow lightbox" title="Course element Appointment scheduling as seen by participants · 2026.12.24" }
 
-Among other things, authors can define whether multiple appointments can be selected, whether the number of participants is limited, whether it is visible who has enrolled, and whether a virtual classroom installed in the OpenOlat instance (e.g. BigBlueButton or Teams) should be assigned.
+For each occasion, you define among other things whether several appointments can be selected, how many people there is room for and whether a virtual classroom such as BigBlueButton or Teams is included. How to proceed is described under [Configure occasion](#config_occassion).
 
-[To the top ^](#appointment_scheduling)
+[To the top of the page ^](#appointment_scheduling)
 
 ---
 
 ## In the course editor [:octicons-tag-16:{ title="from Release 15.3 (OO-4918)" }](https://track.frentix.com/issue/OO-4918){:target="_blank"} {: #editor}
 
-Once the course element has been added in the course editor, the permissions for specific groups of people are defined in the "Configuration" tab.
+In the course editor, you determine who organises the appointments. In this way, you hand over the organisation to the coaches if needed. You also switch on notification and comment here. You then create the occasions and appointments themselves in the [course view](#course_run).
 
-![Tab "Configuration" of the course element in the course editor: checkboxes for organizers, notification, comment permission and rights "Edit occasion" and "Edit appointments"](assets/course_element_appointment_scheduling_editor_v1_de.png){ class="shadow lightbox" title="Configuration tab in the course editor" }
+`Course > Administration > Course editor > Course element "Appointment scheduling" > Tab "Configuration"`
 
-**Organizers**<br>
-You can define whether course owners and/or course coaches are considered organizers of the appointments.
+OpenOlat saves changes in this tab immediately. They apply in the course as soon as you [publish](Using_additional_Course_Editor_Tools.md#publish) it. Under "User rights", you determine whether coaches edit occasions and appointments. By default, they may do both.
 
-**Notification to organizers**<br>
-If this option is selected, email notifications are sent to the organizers when an appointment has been selected. :octicons-tag-16:{ title="from Release 20.1 (OO-8499)" }
+![Owners and coaches are organizers, and coaches may edit occasions and appointments; notification and comment are switched off](assets/course_element_appointment_scheduling_config_v1_en.png){ class="shadow lightbox" title="Course editor, Appointment scheduling, tab Configuration · 2026.12.24" }
 
-**Comment**<br>
-As course owner, you decide here whether participants are allowed to comment on their appointment choice. :octicons-tag-16:{ title="from Release 20.1 (OO-8500)" }
+#### Organizers {: #organizers}
 
-**Edit occasion**<br>
-Whoever is granted this permission can edit an occasion. (An occasion is a compilation of several appointments.)
-The right can be granted to the coaches of the current course in general via a checkbox, or via the advanced configuration also with a time restriction. In addition, the right can be assigned to very specific individuals via the advanced configuration.
+Here you choose whether owners, coaches or both are available for selection as organizer of an occasion. Which person organises an occasion is only defined [in the occasion](#config_occassion).
 
-**Edit appointments**<br>
-Whoever is granted this permission can edit an appointment. The right can be granted to the coaches of the current course in general via a checkbox, or via the advanced configuration also with a time restriction. In addition, the right can be assigned to very specific individuals via the advanced configuration.
+#### Notification to organizers {: #organizer_notification}
 
+With this option, the organizers of an occasion receive an e-mail as soon as somebody selects an appointment. :octicons-tag-16:{ title="from Release 20.1 (OO-8499)" }
+
+#### Comment {: #comment}
+
+With this option, participants can write a comment on the appointment when enrolling, for example their concern for the office hour. :octicons-tag-16:{ title="from Release 20.1 (OO-8500)" }
+
+#### Edit occasion {: #edit_occasion}
+
+With this right, coaches create new occasions. They also edit, duplicate and delete occasions in which they are entered as organizer, and add further appointments there. Course owners always have this right, for all occasions.
+
+#### Edit appointments {: #edit_appointments}
+
+With this right, coaches change and delete individual appointments and add or remove participants. This right, too, only applies to occasions in which they are entered as organizer. Course owners always have it, for all occasions.
+
+#### Show advanced configuration {: #advanced_configuration}
+
+With the switch "Show advanced configuration" next to a right, you also give it to individual people or groups and limit it in time if needed. Instead of the checkboxes, a table then appears with one row per role, person or group and the columns "Start date" and "End date". You add further rows with "Add users" and "Add groups". If you switch the advanced configuration off again, OpenOlat deletes the settings of this table after a confirmation prompt.
 
 !!! tip "Tip"
 
-    If the selection of appointments should only be possible for participants within a certain time window, the time specifications must be entered accordingly in the course editor in the "Learning path" tab or, in the case of conventional courses, the visibility or access must be configured accordingly.
+    If participants are only to select their appointments within a certain period, limit the access to the course element. In a learning path course, you enter a "Release date" and a deadline "Due date" in the tab "Learning path" for this. In a conventional course, you use the tabs "Visibility" and "Access".
 
-[To the top ^](#appointment_scheduling)
+[To the top of the page ^](#appointment_scheduling)
 
 ---
 
 
 ## Setup in the course view [:octicons-tag-16:{ title="from Release 15.3 (OO-4918)" }](https://track.frentix.com/issue/OO-4918){:target="_blank"} {: #course_run}
 
-You configure and set up the selectable appointments in the course with the course editor closed.
-First, an **occasion** is created. This is a compilation of several individually selectable **appointments**.
+You set up the selectable appointments in the course with the course editor closed.
 
-Using the "Create occasion" button, a new appointment booking or appointment finding is first created, the basic configuration is performed, and the first appointments are entered. Additional appointments can be added later using "Add appointment". Appointments that have already been created can be edited at any time via the three-dot menu.
+First, you create an appointment booking or an appointment finding with "Create occasion" and enter the first appointments. With "Add appointment", you add more later. You edit existing appointments via the three-dot menu of the appointment.
 
-[To the top ^](#appointment_scheduling)
+[To the top of the page ^](#appointment_scheduling)
 
 ---
 
 
 ### Configure occasion [:octicons-tag-16:{ title="from Release 20.1 (OO-8501)" }](https://track.frentix.com/issue/OO-8501){:target="_blank"} {: #config_occassion}
 
-First, click on **"Create occasion".**
-
-The configuration menu appears and you can define the following aspects:
+Open the course element in the course and click on "Create occasion". In the dialog, you define what it is about, how participants select and which appointments are available.
 
 ![Fields for title, description, type, configuration, organizer, location, participant limit, enrollment deadline, type of appointment and online appointment](assets/Terminplanung_Anlass_erstellen_20.jpg){ class="shadow lightbox" title="Create occasion dialog in the course view" }
 
+#### Title {: #occasion_title}
 
-**Title**<br>
-Enter the name of the appointment here, e.g. "Vote on closing meeting", "Kick-off meeting" etc. The entry is required (mandatory field).
+Name the occasion, for example "Vote on closing meeting" or "Kick-off meeting". The title is mandatory.
 
-**Description**<br>
-Explain the appointment choice in more detail. What is it about?
+#### Description {: #occasion_description}
 
-**Type**<br>
-Decide whether it is an *appointment finding* for a joint appointment or an enrolment for one or more appointments from a selection, e.g. lab appointments (= *appointment booking*).
+Explain what it is about. Participants see the text above the appointments.
 
-**Configuration**<br>
-Decide whether participants are allowed to select only one or several appointments and whether the names of the participants should be visible to other participants. For the "Appointment booking" type, you can additionally define whether the organizers still have to confirm the appointment.
+#### Type {: #occasion_type}
 
-**Organizer**<br>
-Define here who is displayed to the users as the organizer of the appointment scheduling.
+Choose "Appointment booking" if participants enrol for one or more fixed appointments, for example for lab appointments. Choose "Appointment finding" if you are looking for a joint appointment. You can change type and selection rules until the first person enrols.
 
-**Location**<br>
-Enter the venue here.
+#### Configuration {: #occasion_configuration}
 
-**Max. participants**<br>
-You can limit the number of members for an appointment (only for "Appointment booking").
+"Selection of several appointments": Participants select more than one appointment.<br>"Participants visible to other participants": Everybody sees who has enrolled.<br>"Confirmation by organizer" (only for the appointment booking): A selected appointment is only valid once you [confirm](#config_appointment) it. Until then, participants deselect it themselves if needed. Without this option, every selection is binding immediately.
 
-**Enrollment deadline**<br>
+#### Organizer {: #occasion_organizer}
+
+Choose who organises the occasion. If your own role is available for selection, you are already selected. Participants see the name next to the title of the occasion. Coaches only see the occasions in which they are entered here.
+
+#### Location {: #occasion_location}
+
+The location initially applies to all appointments of the occasion. Later, you adjust it for each appointment.
+
+#### Maximum number of participants {: #max_participants}
+
+For the appointment booking, you limit the number of seats per appointment. This value, too, initially applies to all appointments and can be changed later for each appointment.
+
+#### Enrollment deadline {: #enrollment_deadline}
+
 Use the "Enrollment deadline" toggle to define whether a deadline applies. When the toggle is enabled, use the time field to specify how long before the start of the appointment enrolment ends (format "1d 1h 1m", e.g. "1d" for one day). The enrolment deadline can also be toggled on or off and changed later when editing an existing appointment. :octicons-tag-16:{ title="from Release 20.3.1 (OO-9387)" }
 
-**Type of appointment**<br>
-You can create appointments based on the duration, based on a start and end date, or recurring according to specific weekdays. The selection makes it easier for you to create further appointments.
+#### Type of appointment {: #appointment_type}
 
-**Appointments:**<br>
-The concrete selectable appointments are entered here. Depending on the selected type of appointment, different input fields are available.
+The type of appointment determines how you enter the appointments. "Duration" is suitable for appointments of equal length on the same day, "Start/End" for appointments on different days and "Recurring" for a series on fixed weekdays.
 
-* Appointments with type "Duration"<br>
-Click on the "+ sign" to add new appointments. Click on the "- sign" to delete appointments again. If "Duration" is selected, when adding further appointments the appointments are preconfigured on the same day and the times are adjusted according to the duration.
+#### Appointments {: #occasion_appointments}
 
-* Appointments with type "Start/End"<br>
-Several appointments with a freely chosen date and different start and end times can be created.
-If Start/End is selected, the selected times are retained and for new entries you only need to adjust the date.
+For "Duration" and "Start/End", you add further appointments with the plus symbol and remove them with the minus symbol. For "Duration", OpenOlat suggests the same day for the next appointment and adjusts the time to the duration. For "Start/End", OpenOlat adopts date and times, and you only change the date. For "Recurring", you enter the first appointment with its time, the days of the week and the last appointment.
 
-* Appointments with type "Recurring"<br>
-For recurring appointments, the first and last appointment of the series is required, as well as the time and weekday of the regular repetitions.
+#### Online meeting {: #online_meeting}
 
-**Online appointment**<br>
-If the selectable appointments are to be connected with a virtual classroom such as BigBlueButton or Teams, this can be preselected directly here and the rooms configured accordingly. Which systems are available depends on the respective OpenOlat installation.
-Use the "Other providers" option to connect an appointment with a further meeting system, e.g. Zoom. To do so, enter the name of the provider and the meeting URL. In addition, specify whether the session will be recorded; participants then confirm the recording in a consent dialog before joining. :octicons-tag-16:{ title="from Release 19.0.4 (OO-7733)" }
-Select "No" if no such connection is intended.
+If the appointment takes place online, choose "BigBlueButton" or "Teams" and configure the room right here (see [Virtual classrooms](../basic_concepts/Virtual_classrooms.md)). Which of the two are available depends on your OpenOlat instance. With "Other providers", you connect a further meeting system, for example Zoom: You enter the name of the provider and the meeting URL and choose whether the meeting is recorded. If it is recorded, participants tick the checkbox "I agree" before they join the meeting. :octicons-tag-16:{ title="from Release 19.0.4 (OO-7733)" }
 
 !!! note "Note"
 
-    If BigBlueButton or Teams is activated, "online" is automatically displayed for the location.
+    For BigBlueButton and Teams, OpenOlat automatically shows "Online" as the location. If you have entered a location, "Online" is shown next to it in addition.
 
 
-A created "occasion" can later be edited, duplicated or deleted by clicking on the cogwheel. The group of participants for the occasion can also be restricted to certain groups. An export of the participants for an occasion is also possible.
+### Manage an existing occasion {: #manage_occasion}
+
+You edit, duplicate or delete an existing occasion via the cogwheel at the top right of the occasion. With "Participation restrictions", you restrict the occasion to certain groups or individual people. With "Export participants", you download the list of the enrolled people.
 
 ![Cogwheel menu of an occasion with the actions "Edit occasion", "Participation restrictions", "Export participants", "Duplicate occasion" and "Delete"](assets/Anlasse_bearbeiten_20.jpg){ class="shadow lightbox" title="Course element Appointment scheduling in the course view" }
 
-[To the top ^](#appointment_scheduling)
+[To the top of the page ^](#appointment_scheduling)
 
 ---
 
 ### Create appointments {: #create_appointment}
 
-The associated appointment(s) can be created directly when creating an occasion. (See [above ^](#config_occassion))
+You create the first appointments together with the occasion (see [Configure occasion](#config_occassion)).
 
-As course owner or coach, however, you also see the "Add appointment" button in the course after selecting the course element. There, too, choose one of the 3 types of appointment.
+You add further appointments later: Open the occasion with "Show appointments" and click on "Add appointment". There, too, you choose between three types of appointment. The button is visible to course owners and to coaches who organise the occasion and have the right "Edit occasion".
 
 ![Expanded "Add appointment" button in the appointment overview of an occasion: The options are appointments with start/duration, appointments with start/end and recurring appointments](assets/course_element_appointment_scheduling_create_appointment_v1_de.png){ class="shadow lightbox" title="Appointment overview of an occasion" }
 
-[To the top ^](#appointment_scheduling)
+[To the top of the page ^](#appointment_scheduling)
 
 ---
 
 
 ### Organize appointments {: #config_appointment}
 
+If you want to see who has enrolled or change an appointment, open the occasion with the link "Show appointments".
+
 ![Occasion tile "Terminbuchung" with "Show appointments" link and info box about the number of appointments](assets/Terminplanung_Termine_anzeigen_20.jpg){ class="shadow lightbox" title="Course element Appointment scheduling in the course view" }
 
-The concrete appointments defined for an "occasion" can be viewed in more detail via the "Show appointments" link in the overview and can also be edited individually by the course owners or coaches.
+In the appointment list, the actions are in the three-dot menu of the appointment: You edit or delete the appointment, add participants and remove them. When removing, you choose whether to delete the person or rebook them to another appointment.
 
-Here you can add, delete or rebook participants, adjust the description, change appointments or, in the case of appointment finding, confirm appointments.
+You see the button "Confirm" in two cases:
 
-If the last participant is removed from a confirmed appointment or rebooked, OpenOlat automatically revokes the confirmation of this appointment. :octicons-tag-16:{ title="from Release 19.0.7 (OO-8100)" }
+* **Appointment booking with "Confirmation by organizer":** You confirm each appointment individually as soon as somebody has enrolled.
+* **Appointment finding:** You confirm the appointment at which the meeting takes place and choose who takes part. This completes the selection. With "Reopen", you revoke the confirmation.
 
 ![Appointment list of an appointment finding: For each appointment, the "Confirm" button and the three-dot menu with "Edit appointment", "Add user" and "Delete" are available](assets/Termine_bearbeiten_20.jpg){ class="shadow lightbox" title="Appointment list of an appointment finding" }
 
-[To the top ^](#appointment_scheduling)
+If you remove or rebook the last person of an immediately confirmed appointment, OpenOlat sets the appointment back to "Unconfirmed". :octicons-tag-16:{ title="from Release 19.0.7 (OO-8100)" }
+
+[To the top of the page ^](#appointment_scheduling)
 
 ---
 
 ## Participant view [:octicons-tag-16:{ title="from Release 20.1 (OO-8715)" }](https://track.frentix.com/issue/OO-8715){:target="_blank"} {: #participant}
 
-By clicking on the course element, participants are shown the prepared appointment findings or possible appointment bookings. If the course element comprises several occasions, an overview page appears first.
+If you open the course element as a participant, you see the occasions for which you can select appointments. If there are several occasions, an overview appears first. With "Select appointments", you open the appointments of an occasion.
 
 ![Overview page of the course element from the participant view: The occasions "Terminbuchung" and "Terminfindung" appear as tiles with the "Select appointments" link and the number of free appointments](assets/Terminplanung_TN.png){ class="shadow lightbox" title="Course element Appointment scheduling for participants" }
 
-The appointments can then be selected. If there is only one occasion, the concrete selection is displayed directly.
+If there is only one occasion and you have not selected an appointment yet, you see the appointments directly.
 
-Using the "Select" button, an appointment can be chosen. Depending on the configuration, a comment can also be added or several appointments can be selected. Unenrolling is also possible.
+With "Select", you choose an appointment. Depending on the configuration, you select several appointments or write a comment. If an enrolment deadline is set, the appointment shows until when you can enrol.
 
 ![Appointment selection from the participant view: each appointment shows free seats and "Select" or "Deselect"; with a deadline set, "Select until" is shown](assets/Terminplanung_TN_wahl_20.png){ class="shadow lightbox" title="Appointment selection in the course view" }
 
-Using the "Fully booked" filter option, participants can also see who has selected the appointment (if activated) and contact each other to swap appointments.
+If a selected appointment has the status "Unconfirmed", the organizers have not confirmed it yet, and you can withdraw with "Deselect". A confirmed appointment is changed for you by the organizers. If your selection applies immediately, OpenOlat asks for confirmation before enrolling you.
 
-[To the top ^](#appointment_scheduling)
+You narrow down the list with the tabs "All", "Future", "Selected" and, for an appointment booking, "Fully booked". For each appointment, you see who has enrolled, provided the organizers allow this. In this way, you find a person with whom you would like to swap an appointment. The organizers carry out the swap.
+
+[To the top of the page ^](#appointment_scheduling)
 
 ---
 
 ## Email notifications {: #emails}
 
-The Appointment scheduling course element automatically informs participants by email. An email is sent when:
+The course element "Appointment scheduling" automatically informs participants by e-mail. OpenOlat sends an e-mail when:
 
 - a person selects a confirmed appointment,
 - an appointment is confirmed or its confirmation is revoked,
-- a confirmed appointment is deleted,
-- participants are removed from a confirmed appointment or rebooked to another appointment.
+- a selected appointment of an appointment booking or the confirmed appointment of an appointment finding is deleted,
+- participants are removed from a confirmed appointment,
+- participants are rebooked to another appointment.
 
-This mail dispatch is an integral part of the course element. It cannot be deactivated: neither per action nor in the configuration of the course element or in the system administration.
+These e-mails are an integral part of the course element.
 
-Emails to the organizers, on the other hand, are configurable: They are only sent if the "Notification to organizers" option is activated in the course editor (see [In the course editor](#editor)).
+Organizers receive an e-mail in two cases:
 
-[To the top ^](#appointment_scheduling)
+- when somebody selects an appointment, provided the option "Notification to organizers" is switched on in the course editor (see [In the course editor](#editor)),
+- when an occasion with future confirmed appointments is deleted, regardless of this option.
+
+[To the top of the page ^](#appointment_scheduling)
 
 ---
 
 ## Further information {: #further_information}
 
 **Mentioned on this page**<br>
-[Administration and organisation >](Course_Elements/Administration_and_Organisation/index.md)
+[Administration and organisation >](Course_Elements/Administration_and_Organisation/index.md)<br>
+[Course editor tools >](Using_additional_Course_Editor_Tools.md)<br>
+[Virtual classrooms >](../basic_concepts/Virtual_classrooms.md)
 
 **Further reading**<br>
 [Course elements at a glance >](Course_Elements/index.md)<br>
 [Course Element "Enrollment" >](Course_Element_Enrolment.md)<br>
-[Course Element "Calendar" >](Course_Element_Calendar.md)<br>
-[Virtual classrooms >](../basic_concepts/Virtual_classrooms.md)
+[Course Element "Calendar" >](Course_Element_Calendar.md)
 
 [To the top of the page ^](#appointment_scheduling)

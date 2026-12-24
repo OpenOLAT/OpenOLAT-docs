@@ -14,17 +14,16 @@ Spezialität / Hinweis |
 
 
 
-Mit dem Kursbaustein Terminplanung lassen sich<br> 
-a) **Einschreibungen für feste Termine** und<br> 
-b) **Terminfindungen**<br> 
-organisieren.
+Mit dem Kursbaustein "Terminplanung" legen Sie Termine mit allen Teilnehmenden an einer Stelle fest. Sie wählen zwischen zwei Typen:
 
-Mehrere einzeln wählbare **Termine** werden zusammengestellt zu einem **Anlass**. 
+* **Terminbuchung:** Teilnehmende schreiben sich für feste Termine ein, zum Beispiel für eine Sprechstunde oder ein Standortgespräch.
+* **Terminfindung:** Teilnehmende geben an, welche der vorgeschlagenen Termine ihnen passen. Danach bestätigen Sie den Termin, an dem das Treffen stattfindet.
 
-![Kursbaustein Terminplanung in der Kursansicht: Anlass "Vorbereitungsmeeting" mit wählbarem Termin, Datum, Uhrzeit und Button "Eintragen"](assets/course_element_appointment_scheduling1_v1_de.png){ class="shadow lightbox" title="Kursbaustein Terminplanung in der Kursansicht" }
+Die wählbaren Termine fassen Sie in einem Anlass zusammen. Teilnehmende sehen die Termine des Anlasses mit Zeit, Ort und freien Plätzen und wählen mit "Eintragen".
 
+![Teilnehmende sehen zum Anlass "Standortgespräch" drei Termine mit Datum, Uhrzeit, Ort und freien Plätzen und wählen einen davon mit "Eintragen"](assets/course_element_appointment_scheduling_view_v1_de.png){ class="shadow lightbox" title="Kursbaustein Terminplanung aus Sicht der Teilnehmenden · 2026.12.24" }
 
-Autor:innen können unter anderem festlegen, ob mehrere Termine auswählbar sind, ob die Teilnehmendenzahl begrenzt wird, ob sichtbar ist, wer sich eingetragen hat, und ob ein in der OpenOlat-Instanz installiertes virtuelles Klassenzimmer (z. B. BigBlueButton oder Teams) zugeordnet werden soll.
+Je Anlass legen Sie unter anderem fest, ob mehrere Termine wählbar sind, wie viele Personen Platz haben und ob ein virtuelles Klassenzimmer wie BigBlueButton oder Teams dazugehört. Wie Sie dabei vorgehen, steht unter [Anlass konfigurieren](#config_occassion).
 
 [Zum Seitenanfang ^](#appointment_scheduling)
 
@@ -32,30 +31,41 @@ Autor:innen können unter anderem festlegen, ob mehrere Termine auswählbar sind
 
 ## Einrichtung im Kurseditor [:octicons-tag-16:{ title="ab Release 15.3 (OO-4918)" }](https://track.frentix.com/issue/OO-4918){:target="_blank"} {: #editor}
 
-Wurde im Kurseditor der Kursbaustein hinzugefügt, werden im Tab "Konfiguration" die Berechtigungen für bestimmte Personengruppen festgelegt.
+Im Kurseditor bestimmen Sie, wer die Termine organisiert. So geben Sie die Organisation bei Bedarf an die Betreuer:innen ab. Auch Benachrichtigung und Kommentar schalten Sie hier ein. Die Anlässe und Termine selbst erstellen Sie danach in der [Kursansicht](#course_run).
 
-![Tab "Konfiguration" des Kursbausteins im Kurseditor: Checkboxen für Organisatoren, Benachrichtigung, Kommentar-Erlaubnis sowie Rechte "Anlass bearbeiten" und "Termine bearbeiten"](assets/course_element_appointment_scheduling_editor_v1_de.png){ class="shadow lightbox" title="Tab Konfiguration im Kurseditor" }
+`Kurs > Administration > Kurseditor > Kursbaustein "Terminplanung" > Tab "Konfiguration"`
 
-**Organisatoren**<br>
-Es kann definiert werden, ob Kurs-Besitzer:innen und/oder Kurs-Betreuer:innen als Organisator:innen der Termine gelten.
+Änderungen in diesem Tab speichert OpenOlat sofort. Sie gelten im Kurs, sobald Sie ihn [publizieren](Using_additional_Course_Editor_Tools.de.md#publish). Unter "Berechtigungen" bestimmen Sie, ob Betreuer:innen Anlässe und Termine bearbeiten. Standardmässig dürfen sie beides.
 
-**Benachrichtigung an Organisatoren**<br>
-Ist diese Option ausgewählt, werden E-Mail-Benachrichtigungen an die Organisator:innen gesendet, wenn ein Termin ausgewählt wurde. :octicons-tag-16:{ title="ab Release 20.1 (OO-8499)" }
+![Besitzer:innen und Betreuer:innen sind Organisatoren, und Betreuer:innen dürfen Anlässe und Termine bearbeiten; Benachrichtigung und Kommentar sind ausgeschaltet](assets/course_element_appointment_scheduling_config_v1_de.png){ class="shadow lightbox" title="Kurseditor, Terminplanung, Tab Konfiguration · 2026.12.24" }
 
-**Kommentar**<br>
-Als Kursbesitzer:in entscheiden Sie hier, ob Teilnehmende ihre Terminwahl kommentieren dürfen. :octicons-tag-16:{ title="ab Release 20.1 (OO-8500)" }
+#### Organisatoren {: #organizers}
 
-**Anlass bearbeiten**<br>
-Wer diese Berechtigung erhält, kann einen Anlass bearbeiten. (Ein Anlass ist eine Zusammenstellung mehrerer Termine.)
-Das Recht kann per Checkbox den Betreuer:innen des aktuellen Kurses generell gegeben werden oder über die erweiterte Konfiguration auch mit einer zeitlichen Eingrenzung. Zudem kann das Recht über die erweiterte Konfiguration auch an ganz bestimmte Einzelpersonen vergeben werden.
+Hier wählen Sie, ob Besitzer:innen, Betreuer:innen oder beide als Organisator:in eines Anlasses zur Auswahl stehen. Welche Person einen Anlass organisiert, legen Sie erst [beim Anlass](#config_occassion) fest.
 
-**Termine bearbeiten**<br>
-Wer diese Berechtigung erhält, kann einen Termin bearbeiten. Das Recht kann per Checkbox den Betreuer:innen des aktuellen Kurses generell gegeben werden oder über die erweiterte Konfiguration auch mit einer zeitlichen Eingrenzung. Zudem kann das Recht über die erweiterte Konfiguration auch an ganz bestimmte Einzelpersonen vergeben werden.
+#### Benachrichtigung an Organisatoren {: #organizer_notification}
 
+Mit dieser Option erhalten die Organisator:innen eines Anlasses eine E-Mail, sobald jemand einen Termin wählt. :octicons-tag-16:{ title="ab Release 20.1 (OO-8499)" }
+
+#### Kommentar {: #comment}
+
+Mit dieser Option schreiben Teilnehmende beim Eintragen auf Wunsch einen Kommentar zum Termin, zum Beispiel ihr Anliegen für die Sprechstunde. :octicons-tag-16:{ title="ab Release 20.1 (OO-8500)" }
+
+#### Anlass bearbeiten {: #edit_occasion}
+
+Mit diesem Recht erstellen Betreuer:innen neue Anlässe. Anlässe, bei denen sie als Organisator:in eingetragen sind, bearbeiten, duplizieren und löschen sie auch, und sie fügen dort weitere Termine hinzu. Kursbesitzer:innen haben dieses Recht immer und für alle Anlässe.
+
+#### Termine bearbeiten {: #edit_appointments}
+
+Mit diesem Recht ändern und löschen Betreuer:innen einzelne Termine und tragen Teilnehmende ein und aus. Auch dieses Recht gilt nur für Anlässe, bei denen sie als Organisator:in eingetragen sind. Kursbesitzer:innen haben es immer und für alle Anlässe.
+
+#### Erweiterte Konfiguration anzeigen {: #advanced_configuration}
+
+Mit dem Schalter "Erweiterte Konfiguration anzeigen" neben einem Recht geben Sie es auch einzelnen Personen oder Gruppen und begrenzen es bei Bedarf zeitlich. Anstelle der Häkchen erscheint dann eine Tabelle mit einer Zeile je Rolle, Person oder Gruppe und den Spalten "Beginn" und "Ende". Weitere Zeilen fügen Sie mit "Benutzer:innen hinzufügen" und "Gruppen hinzufügen" ein. Schalten Sie die erweiterte Konfiguration wieder aus, löscht OpenOlat nach einer Rückfrage die Einstellungen dieser Tabelle.
 
 !!! tip "Tipp"
 
-    Soll für die Teilnehmer:innen die Terminwahl nur innerhalb eines bestimmten Zeitfensters möglich sein, müssen die Zeitangaben im Kurseditor im Tab "Lernpfad" entsprechend angegeben werden bzw. bei herkömmlichen Kursen die Sichtbarkeit oder der Zugang passend konfiguriert werden.
+    Sollen Teilnehmende ihre Termine nur in einem bestimmten Zeitraum wählen, begrenzen Sie den Zugang zum Kursbaustein. Im Lernpfadkurs geben Sie dazu im Tab "Lernpfad" ein "Freigabedatum" und eine Frist "Zu bearbeiten bis" an. Im herkömmlichen Kurs verwenden Sie die Tabs "Sichtbarkeit" und "Zugang".
 
 [Zum Seitenanfang ^](#appointment_scheduling)
 
@@ -64,10 +74,9 @@ Wer diese Berechtigung erhält, kann einen Termin bearbeiten. Das Recht kann per
 
 ## Einrichtung in der Kursansicht [:octicons-tag-16:{ title="ab Release 15.3 (OO-4918)" }](https://track.frentix.com/issue/OO-4918){:target="_blank"} {: #course_run}
 
-Die wählbaren Termine konfigurieren und richten Sie im Kurs bei geschlossenem Kurseditor ein.
-Zunächst wird ein **Anlass** erstellt. Dies ist eine Zusammenstellung mehrerer einzeln wählbarer **Termine**. 
+Die wählbaren Termine richten Sie im Kurs bei geschlossenem Kurseditor ein.
 
-Über den Button "Anlass erstellen" wird zunächst eine neue Terminbuchung oder Terminfindung angelegt, die Basiskonfiguration vorgenommen und die ersten Termine eingetragen. Mit "Termin hinzufügen" können später weitere Termine ergänzt werden. Bereits angelegte Termine lassen sich über das Drei-Punkte-Menü jederzeit wieder bearbeiten.
+Zuerst erstellen Sie mit "Anlass erstellen" eine Terminbuchung oder eine Terminfindung und tragen die ersten Termine ein. Mit "Termin hinzufügen" ergänzen Sie später weitere. Bestehende Termine bearbeiten Sie über das Drei-Punkte-Menü des Termins.
 
 [Zum Seitenanfang ^](#appointment_scheduling)
 
@@ -76,64 +85,62 @@ Zunächst wird ein **Anlass** erstellt. Dies ist eine Zusammenstellung mehrerer 
 
 ### Anlass konfigurieren [:octicons-tag-16:{ title="ab Release 20.1 (OO-8501)" }](https://track.frentix.com/issue/OO-8501){:target="_blank"} {: #config_occassion}
 
-Klicken Sie als erstes auf **"Anlass erstellen".** 
-
-Es erscheint das Konfigurationsmenü und Sie können folgende Aspekte festlegen: 
+Öffnen Sie im Kurs den Kursbaustein und klicken Sie auf "Anlass erstellen". Im Dialog legen Sie fest, worum es geht, wie Teilnehmende wählen und welche Termine zur Wahl stehen.
 
 ![Felder für Titel, Beschreibung, Typ, Konfiguration, Organisator:in, Ort, Teilnehmerbegrenzung, Einschreibefrist, Terminart und Online-Termin](assets/Terminplanung_Anlass_erstellen_20.jpg){ class="shadow lightbox" title="Dialog Anlass erstellen in der Kursansicht" }
 
+#### Titel {: #occasion_title}
 
-**Titel**<br>
-Geben Sie hier die Bezeichnung des Termins an, z.B. "Abstimmung Abschlussmeeting", "Kick-Off-Meeting" usw. Die Eingabe ist notwendig (Pflichtfeld).
+Benennen Sie den Anlass, zum Beispiel "Abstimmung Abschlussmeeting" oder "Kick-off-Meeting". Der Titel ist eine Pflichtangabe.
 
-**Beschreibung**<br>
-Erläutern Sie die Terminwahl näher. Worum geht es?
+#### Beschreibung {: #occasion_description}
 
-**Typ**<br>
-Entscheiden Sie ob es sich um eine *Terminfindung* für einen gemeinsamen Termin oder um die Einschreibung für einen oder mehrere Termine aus einer Auswahl, z.B. Labortermine handelt (= *Terminbuchung*).
+Erläutern Sie, worum es geht. Teilnehmende sehen den Text über den Terminen.
 
-**Konfiguration**<br>
-Entscheiden Sie ob die Teilnehmenden nur einen oder mehrere Termine auswählen dürfen und ob die Namen der Teilnehmenden für andere Teilnehmende sichtbar sein sollen. Beim Typ "Terminbuchung" kann ergänzend noch definiert werden ob die Organisator:innen den Termin noch bestätigen müssen. 
+#### Typ {: #occasion_type}
 
-**Organisator:in**<br>
-Definieren Sie hier, wer als Organisator:in der Terminplanung für die User angezeigt wird.
+Wählen Sie "Terminbuchung", wenn sich Teilnehmende für einen oder mehrere feste Termine einschreiben, zum Beispiel für Labortermine. Wählen Sie "Terminfindung", wenn Sie einen gemeinsamen Termin suchen. Typ und Wahlregeln ändern Sie, bis sich die erste Person einträgt.
 
-**Ort**<br>
-Geben Sie hier den Veranstaltungsort ein.
+#### Konfiguration {: #occasion_configuration}
 
-**Max. Teilnehmer:innen**<br>
-Sie können die Mitgliederzahl für einen Termin begrenzen (nur bei "Terminbuchung").
+"Auswahl mehrerer Termine": Teilnehmende wählen mehr als einen Termin.<br>"Teilnehmer:innen für andere Teilnehmer:innen sichtbar": Alle sehen, wer sich eingetragen hat.<br>"Terminbestätigung durch Organisator" (nur bei der Terminbuchung): Ein gewählter Termin gilt erst, wenn Sie ihn [bestätigen](#config_appointment). Bis dahin tragen sich Teilnehmende selbst wieder aus. Ohne diese Option ist jede Wahl sofort verbindlich.
 
-**Einschreibefrist**<br>
+#### Organisator:in {: #occasion_organizer}
+
+Wählen Sie, wer den Anlass organisiert. Steht Ihre eigene Rolle zur Auswahl, sind Sie bereits ausgewählt. Teilnehmende sehen den Namen neben dem Titel des Anlasses. Betreuer:innen sehen nur die Anlässe, bei denen sie hier eingetragen sind.
+
+#### Ort {: #occasion_location}
+
+Der Ort gilt zunächst für alle Termine des Anlasses. Später passen Sie ihn je Termin an.
+
+#### Max. Teilnehmer:innen {: #max_participants}
+
+Bei der Terminbuchung begrenzen Sie die Anzahl Plätze je Termin. Auch dieser Wert gilt zunächst für alle Termine und lässt sich später je Termin ändern.
+
+#### Einschreibefrist {: #enrollment_deadline}
+
 Mit dem Schalter "Einschreibefrist" legen Sie fest, ob eine Frist gilt. Ist der Schalter aktiviert, geben Sie im Zeitfeld an, wie lange vor Beginn des Termins die Einschreibung endet (Format "1d 1h 1m", also z.B. "1d" für einen Tag). Die Einschreibefrist lässt sich auch nachträglich beim Bearbeiten eines bestehenden Termins ein- und ausschalten oder ändern. :octicons-tag-16:{ title="ab Release 20.3.1 (OO-9387)" }
 
-**Terminart**<br>
-Sie können Termine basierend auf der Dauer, basierend auf einem Start- und Enddatum oder wiederkehrend nach bestimmten Wochentagen anlegen. Die Auswahl erleichtert Ihnen die Erstellung von weiteren Terminen.
+#### Terminart {: #appointment_type}
 
-**Termine:**<br>
-Hier werden die konkreten Wahltermine eingetragen. Je nach gewählter Terminart stehen unterschiedliche Eingabefelder zur Verfügung.
+Die Terminart bestimmt, wie Sie die Termine eingeben. "Dauer" eignet sich für gleich lange Termine am selben Tag, "Start/Ende" für Termine an verschiedenen Tagen und "Wiederkehrend" für eine Serie an festen Wochentagen.
 
-* Termine mit Terminart "Dauer"<br>
-Durch Klick auf das "+ Zeichen" werden neue Termine hinzugefügt. Durch Klick auf das "-Zeichen" werden Termine wieder gelöscht. Wird "Dauer" gewählt, werden beim Hinzufügen von weiteren Terminen die Termine am gleichen Tag vorkonfiguriert und die Uhrzeiten entsprechend der Dauer angepasst.
+#### Termine {: #occasion_appointments}
 
-* Termine mit Terminart "Start/Ende"<br>
-Es können mehrere Termine mit frei gewähltem Datum und unterschiedlichen Start- und Endzeitpunkten erstellt werden.
-Wird Start/Ende gewählt bleiben die gewählten Uhrzeiten erhalten und man braucht bei neuen Einträgen nur das Datum anzupassen.
+Bei "Dauer" und "Start/Ende" fügen Sie mit dem Plus-Symbol weitere Termine hinzu und entfernen sie mit dem Minus-Symbol. Bei "Dauer" schlägt OpenOlat für den nächsten Termin denselben Tag vor und passt die Uhrzeit der Dauer an. Bei "Start/Ende" übernimmt OpenOlat Datum und Uhrzeiten, und Sie ändern nur das Datum. Bei "Wiederkehrend" geben Sie den ersten Termin mit Uhrzeit, die Wochentage und den letzten Termin an.
 
-* Termine mit Terminart "Wiederkehrend"<br>
-Für wiederkehrende Termine wird eine Angabe des ersten und letzten Termins der Serie verlangt, sowie Uhrzeit und Wochentag der regelmässigen Wiederholungen.
+#### Online Termin {: #online_meeting}
 
-**Online Termin**<br>
-Sollen die Wahltermine mit einem Virtuellen Klassenzimmer wie BigBlueButton oder Teams verbunden werden, kann das hier direkt vorausgewählt und die Räume entsprechend konfiguriert werden. Welche Systeme zur Verfügung stehen ist abhängig von der jeweiligen OpenOlat Installation.
-Mit der Option "Andere Anbieter" verknüpfen Sie einen Termin mit einem weiteren Meeting-System, z.B. Zoom. Geben Sie dazu den Namen des Anbieters und die Meeting-URL ein. Zusätzlich geben Sie an, ob die Sitzung aufgezeichnet wird; die Teilnehmenden bestätigen die Aufzeichnung vor dem Beitritt in einem Einverständnisdialog. :octicons-tag-16:{ title="ab Release 19.0.4 (OO-7733)" }
-Wählen Sie "Nein", wenn keine entsprechende Verknüpfung vorgesehen ist. 
+Findet der Termin online statt, wählen Sie "BigBlueButton" oder "Teams" und konfigurieren den Raum gleich hier (siehe [Virtuelle Klassenzimmer](../basic_concepts/Virtual_classrooms.de.md)). Welche der beiden zur Wahl stehen, hängt von Ihrer OpenOlat-Instanz ab. Mit "Andere Anbieter" verknüpfen Sie ein weiteres Meeting-System, zum Beispiel Zoom: Sie geben den Namen des Anbieters und die Meeting-URL ein und wählen, ob die Sitzung aufgezeichnet wird. Bei einer Aufzeichnung setzen Teilnehmende das Häkchen "Ich bin einverstanden", bevor sie dem Meeting beitreten. :octicons-tag-16:{ title="ab Release 19.0.4 (OO-7733)" }
 
 !!! note "Hinweis"
 
-    Wird BigBlueButton oder Teams aktiviert, wird beim Ort automatisch "online" angezeigt.  
+    Bei BigBlueButton und Teams zeigt OpenOlat als Ort automatisch "Online" an. Haben Sie einen Ort eingegeben, steht "Online" zusätzlich daneben.
 
 
-Ein erstellter "Anlass" kann später mit Klick auf das Zahnrad bearbeitet, dupliziert oder gelöscht werden. Auch kann der Teilnehmerkreis für den Anlass auf bestimmte Gruppen eingeschränkt werden. Ein Export der Teilnehmenden für einen Anlass ist ebenfalls möglich.
+### Bestehenden Anlass verwalten {: #manage_occasion}
+
+Einen bestehenden Anlass bearbeiten, duplizieren oder löschen Sie über das Zahnrad oben rechts am Anlass. Mit "Teilnehmer:innenkreis" schränken Sie den Anlass auf bestimmte Gruppen oder einzelne Personen ein. Mit "Teilnehmer:innen exportieren" laden Sie die Liste der eingetragenen Personen herunter.
 
 ![Zahnrad-Menü eines Anlasses mit den Aktionen "Anlass bearbeiten", "Teilnehmer:innenkreis", "Teilnehmer:innen exportieren", "Anlass duplizieren" und "Löschen"](assets/Anlasse_bearbeiten_20.jpg){ class="shadow lightbox" title="Kursbaustein Terminplanung in der Kursansicht" }
 
@@ -143,9 +150,9 @@ Ein erstellter "Anlass" kann später mit Klick auf das Zahnrad bearbeitet, dupli
 
 ### Termine anlegen {: #create_appointment}
 
-Schon bei der Erstellung eines Anlasses können der oder die zugehörigen Termine gleich mit angelegt werden. (Siehe [oben ^](#config_occassion))
+Die ersten Termine legen Sie gleich mit dem Anlass an (siehe [Anlass konfigurieren](#config_occassion)).
 
-Als Kursbesitzer:in oder Betreuer:in sehen Sie im Kurs nach Wahl des Kursbausteins aber auch den Button "Termin hinzufügen". Wählen Sie auch dort eine der 3 Terminarten.
+Weitere Termine ergänzen Sie später: Öffnen Sie den Anlass mit "Termine anzeigen" und klicken Sie auf "Termin hinzufügen". Auch dort wählen Sie zwischen drei Terminarten. Den Button sehen Kursbesitzer:innen sowie Betreuer:innen, die den Anlass organisieren und das Recht "Anlass bearbeiten" haben.
 
 ![Aufgeklappter Button "Termin hinzufügen" in der Terminübersicht eines Anlasses: Zur Wahl stehen Termine mit Start/Dauer, Termine mit Start/Ende und wiederkehrende Termine](assets/course_element_appointment_scheduling_create_appointment_v1_de.png){ class="shadow lightbox" title="Terminübersicht eines Anlasses" }
 
@@ -156,15 +163,20 @@ Als Kursbesitzer:in oder Betreuer:in sehen Sie im Kurs nach Wahl des Kursbaustei
 
 ### Termine organisieren {: #config_appointment}
 
+Wollen Sie sehen, wer sich eingetragen hat, oder einen Termin ändern, öffnen Sie den Anlass mit dem Link "Termine anzeigen".
+
 ![Anlass-Kachel "Terminbuchung" mit Link "Termine anzeigen" und Hinweisbox zur Anzahl Termine](assets/Terminplanung_Termine_anzeigen_20.jpg){ class="shadow lightbox" title="Kursbaustein Terminplanung in der Kursansicht" }
 
-Die konkreten für einen "Anlass" definierten Termine können über den Link "Termine anzeigen" im Überblick näher betrachtet und von den Kursbesitzer:innen bzw. Betreuer:innen auch einzeln editiert werden. 
+In der Terminliste stehen die Aktionen im Drei-Punkte-Menü des Termins: Sie bearbeiten oder löschen den Termin, fügen Teilnehmende hinzu und entfernen sie. Beim Entfernen wählen Sie, ob Sie die Person löschen oder auf einen anderen Termin umbuchen.
 
-Sie können hier Teilnehmende hinzufügen, löschen, umbuchen, die Beschreibung anpassen, Termine ändern oder bei der Terminplanung Termine bestätigen.
+Den Button "Bestätigen" sehen Sie in zwei Fällen:
 
-Wird die letzte teilnehmende Person aus einem bestätigten Termin entfernt oder umgebucht, hebt OpenOlat die Bestätigung dieses Termins automatisch auf. :octicons-tag-16:{ title="ab Release 19.0.7 (OO-8100)" }
+* **Terminbuchung mit "Terminbestätigung durch Organisator":** Sie bestätigen jeden Termin einzeln, sobald sich jemand eingetragen hat.
+* **Terminfindung:** Sie bestätigen den Termin, an dem das Treffen stattfindet, und wählen dabei, wer teilnimmt. Damit ist die Wahl abgeschlossen. Mit "Wieder öffnen" heben Sie die Bestätigung auf.
 
 ![Terminliste einer Terminfindung: Je Termin stehen der Button "Bestätigen" und das Drei-Punkte-Menü mit "Termin bearbeiten", "Benutzer:in hinzufügen" und "Löschen" zur Verfügung](assets/Termine_bearbeiten_20.jpg){ class="shadow lightbox" title="Terminliste einer Terminfindung" }
+
+Entfernen Sie die letzte Person aus einem sofort bestätigten Termin oder buchen Sie sie um, setzt OpenOlat den Termin zurück auf "Geplant". :octicons-tag-16:{ title="ab Release 19.0.7 (OO-8100)" }
 
 [Zum Seitenanfang ^](#appointment_scheduling)
 
@@ -172,17 +184,19 @@ Wird die letzte teilnehmende Person aus einem bestätigten Termin entfernt oder 
 
 ## Teilnehmenden-Perspektive [:octicons-tag-16:{ title="ab Release 20.1 (OO-8715)" }](https://track.frentix.com/issue/OO-8715){:target="_blank"} {: #participant}
 
-Mit Klick auf den Kursbaustein werden den Teilnehmenden die vorbereiteten Terminfindungen bzw. möglichen Terminbuchungen angezeigt. Umfasst der Kursbaustein mehrere Anlässe, erscheint zunächst eine Übersichtsseite. 
+Öffnen Sie als Teilnehmer:in den Kursbaustein, sehen Sie die Anlässe, für die Sie Termine wählen können. Bei mehreren Anlässen erscheint zuerst eine Übersicht. Mit "Termine auswählen" öffnen Sie die Termine eines Anlasses.
 
 ![Übersichtsseite des Kursbausteins aus Teilnehmendensicht: Die Anlässe "Terminbuchung" und "Terminfindung" erscheinen als Kacheln mit dem Link "Termine auswählen" und der Anzahl freier Termine](assets/Terminplanung_TN.png){ class="shadow lightbox" title="Kursbaustein Terminplanung aus Teilnehmendensicht" }
 
-Anschliessend können die Termine ausgewählt werden. Gibt es nur einen Anlass wird die konkrete Auswahl direkt angezeigt. 
+Gibt es nur einen Anlass und haben Sie noch keinen Termin gewählt, sehen Sie die Termine direkt.
 
-Über den Button "Eintragen" kann ein Termin gewählt werden. Je nach Konfiguration kann auch noch ein Kommentar hinzugefügt oder mehrere Termine ausgewählt werden. Auch ein Austragen ist möglich.  
+Mit "Eintragen" wählen Sie einen Termin. Je nach Konfiguration wählen Sie mehrere Termine oder schreiben einen Kommentar dazu. Ist eine Einschreibefrist gesetzt, steht am Termin, bis wann Sie sich eintragen können.
 
 ![Terminauswahl aus Teilnehmendensicht: Jeder Termin zeigt die freien Plätze und den Button "Eintragen" oder "Austragen"; bei gesetzter Einschreibefrist steht das Enddatum "Eintragen bis" am Termin](assets/Terminplanung_TN_wahl_20.png){ class="shadow lightbox" title="Terminauswahl in der Kursansicht" }
 
-Über die Filteroption "Ausgebucht" können sich Teilnehmende auch anzeigen lassen, wer den Termin ausgewählt hat (sofern aktiviert) und untereinander Kontakt aufnehmen um Termine zu tauschen. 
+Trägt ein gewählter Termin den Status "Geplant", ist er noch nicht bestätigt, und Sie tragen sich mit "Austragen" wieder aus. Einen bestätigten Termin ändern die Organisator:innen für Sie. Gilt Ihre Wahl sofort, fragt OpenOlat vor dem Eintragen nach.
+
+Mit den Tabs "Alle", "Zukünftige", "Ausgewählte" und bei der Terminbuchung "Ausgebucht" grenzen Sie die Liste ein. Bei jedem Termin sehen Sie, wer sich eingetragen hat, sofern die Organisator:innen das zulassen. So finden Sie eine Person, mit der Sie einen Termin tauschen möchten. Den Tausch nehmen die Organisator:innen vor.
 
 [Zum Seitenanfang ^](#appointment_scheduling)
 
@@ -190,16 +204,20 @@ Anschliessend können die Termine ausgewählt werden. Gibt es nur einen Anlass w
 
 ## E-Mail-Benachrichtigungen {: #emails}
 
-Der Kursbaustein Terminplanung informiert die Teilnehmenden automatisch per E-Mail. Eine E-Mail wird versendet, wenn:
+Der Kursbaustein "Terminplanung" informiert die Teilnehmenden automatisch per E-Mail. OpenOlat verschickt eine E-Mail, wenn:
 
 - sich eine Person in einen bestätigten Termin einträgt,
 - ein Termin bestätigt oder seine Bestätigung aufgehoben wird,
-- ein bestätigter Termin gelöscht wird,
-- Teilnehmende aus einem bestätigten Termin entfernt oder auf einen anderen Termin umgebucht werden.
+- ein gewählter Termin einer Terminbuchung oder der bestätigte Termin einer Terminfindung gelöscht wird,
+- Teilnehmende aus einem bestätigten Termin entfernt werden,
+- Teilnehmende auf einen anderen Termin umgebucht werden.
 
-Dieser Mailversand ist fester Bestandteil des Kursbausteins. Er lässt sich nicht deaktivieren: weder pro Aktion noch in der Konfiguration des Kursbausteins oder in der System-Administration.
+Diese E-Mails gehören fest zum Kursbaustein.
 
-E-Mails an die Organisator:innen sind dagegen steuerbar: Sie werden nur versendet, wenn im Kurseditor die Option "Benachrichtigung an Organisatoren" aktiviert ist (siehe [Einrichtung im Kurseditor](#editor)).
+Organisator:innen erhalten in zwei Fällen eine E-Mail:
+
+- wenn jemand einen Termin wählt, sofern im Kurseditor die Option "Benachrichtigung an Organisatoren" eingeschaltet ist (siehe [Einrichtung im Kurseditor](#editor)),
+- wenn ein Anlass mit künftigen bestätigten Terminen gelöscht wird, unabhängig von dieser Option.
 
 [Zum Seitenanfang ^](#appointment_scheduling)
 
@@ -208,13 +226,14 @@ E-Mails an die Organisator:innen sind dagegen steuerbar: Sie werden nur versende
 ## Weiterführende Informationen {: #further_information}
 
 **Auf dieser Seite erwähnt**<br>
-[Verwaltung und Organisation >](Course_Elements/Administration_and_Organisation/index.de.md)
+[Verwaltung und Organisation >](Course_Elements/Administration_and_Organisation/index.de.md)<br>
+[Kurseditorwerkzeuge >](Using_additional_Course_Editor_Tools.de.md)<br>
+[Virtuelle Klassenzimmer >](../basic_concepts/Virtual_classrooms.de.md)
 
 **Weiterführend**<br>
 [Kursbausteine im Überblick >](Course_Elements/index.de.md)<br>
 [Kursbaustein "Einschreibung" >](Course_Element_Enrolment.de.md)<br>
-[Kursbaustein "Kalender" >](Course_Element_Calendar.de.md)<br>
-[Virtuelle Klassenzimmer >](../basic_concepts/Virtual_classrooms.de.md)
+[Kursbaustein "Kalender" >](Course_Element_Calendar.de.md)
 
 [Zum Seitenanfang ^](#appointment_scheduling)
 

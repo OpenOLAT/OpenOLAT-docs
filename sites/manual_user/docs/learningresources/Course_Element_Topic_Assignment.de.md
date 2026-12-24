@@ -13,43 +13,47 @@ Spezialität / Hinweis |
 
 
 
-Der Kursbaustein "Themenvergabe" eignet sich, wenn Sie in Ihrem Kurs Themen wie beispielsweise Semesterarbeiten ausschreiben und betreuen lassen wollen. Als Besitzer:in des Kurses bestimmen Sie die Konfiguration der Themenvergabe. Dazu gehört unter anderem, wer Themen ausschreiben und betreuen darf, wie die Themen beschrieben sind und wie viele Themen Teilnehmende wählen können. Speziell am Kursbaustein "Themenvergabe" ist, dass Themenverantwortliche die Themen ausschreiben und betreuen. Themenverantwortliche sind die Personen, die Sie im Kurseditor im Tab "Verantwortliche" eintragen, zum Beispiel Betreuer:innen oder auch Teilnehmende. Wie Sie sie ernennen, steht unter [Weitere Einstellungen der Themenvergabe](#persons).
+Mit dem Kursbaustein "Themenvergabe" schreiben Sie Themen aus, zum Beispiel für Semesterarbeiten, und Teilnehmende bewerben sich dafür im Kurs. Die Betreuung können Sie dabei verteilen: Themenverantwortliche, zum Beispiel Betreuer:innen, schreiben eigene Themen aus und betreuen die Personen, die ein Thema erhalten.
+
+Als Besitzer:in des Kurses bestimmen Sie, wer Themen ausschreiben darf, mit welchen Angaben die Themen beschrieben sind und wie viele Themen jede Person wählen kann. Themenverantwortliche tragen Sie im Kurseditor im Tab "Verantwortliche" ein, auf Wunsch auch Teilnehmende (siehe [Weitere Einstellungen der Themenvergabe](#persons)). Teilnehmende sehen die Themen in einer Tabelle und bewerben sich dort mit "Wählen".
+
+![Teilnehmende sehen je Thema die verantwortliche Person, den Umfang und den Status "Frei" und bewerben sich mit "Wählen" für höchstens ein Thema](assets/course_element_topic_assignment_view_v1_de.png){ class="shadow lightbox" title="Kursbaustein Themenvergabe aus Sicht der Teilnehmenden · 2026.12.24" }
 
 ## Editoransicht
 
 ### Themenvergabe konfigurieren
 
-Im Tab "Konfiguration" bestimmen Sie zuerst, wie viele Themen Teilnehmende wählen können und ob ihre Wahl gleich gilt oder zuerst von den Themenverantwortlichen akzeptiert werden muss. Weiter fügen Sie zusätzliche Felder hinzu, welche die Themen beschreiben und in der Tabelle mit allen ausgeschriebenen Themen erscheinen. Hier legen Sie auch fest, ob Einschreibung und Abgabe nur innerhalb einer bestimmten Frist möglich sind. Teilbausteine sind die Teile eines Kursbausteins, die Sie einzeln zuschalten. Im Tab "Teilbausteine" wählen Sie aus, ob es in Ihrer Themenvergabe einen Abgabeordner und einen Rückgabeordner gibt. Nur die zugeschalteten Ordner stehen im Kursbaustein zur Verfügung. Teilnehmende laden ihre Dateien in den Abgabeordner, und Themenverantwortliche geben Dateien über den Rückgabeordner zurück.
+Im Tab "Konfiguration" bestimmen Sie, wie viele Themen Teilnehmende wählen, ob ihre Wahl sofort gilt, welche Angaben ein Thema trägt und ob es Fristen gibt.
 
-**Anzahl Themen pro Teilnehmer:in limitieren?:**
-Wählen Sie diese Option, erscheint ein Feld für die Anzahl Themen, die Teilnehmende in diesem Kursbaustein höchstens wählen dürfen.
+`Kurs > Administration > Kurseditor > Kursbaustein "Themenvergabe" > Tab "Konfiguration"`
 
-**Themenverantwortliche müssen Teilnehmer:innen akzeptieren:**
-Mit dieser Option schreiben sich Teilnehmende nur provisorisch für ein Thema ein. Die Themenverantwortlichen wählen dann aus den Kandidat:innen die definitiven Teilnehmenden aus und akzeptieren sie. Ohne diese Option akzeptiert OpenOlat automatisch alle Teilnehmenden, die sich für das Thema eingeschrieben haben. Die Themenverantwortlichen können vorgängig die maximale Anzahl Plätze festlegen.
+Der Tab hat die drei Bereiche "Konfiguration", "Zusätzliche Felder" und "Termine". Jeder Bereich hat einen eigenen Button "Speichern". Speichern Sie deshalb einen Bereich, bevor Sie zum nächsten wechseln. Die Änderungen gelten im Kurs, sobald Sie ihn [publizieren](Using_additional_Course_Editor_Tools.de.md#publish).
 
-**Nur ein Thema erlaubt (Akzeptierte Teilnehmer:innen werden automatisch aus allen anderen Themen ausgetragen):**<br>
-Mit dieser Option trägt OpenOlat Teilnehmende, die Themenverantwortliche akzeptiert haben, automatisch aus allen anderen gewählten Themen aus. Teilnehmende sind also höchstens für ein Thema definitiv eingeschrieben.
+![Teilnehmende wählen höchstens ein Thema, und die Themenverantwortlichen müssen sie akzeptieren; das zusätzliche Feld "Umfang" bietet zwei Werte an und erscheint in der Tabelle](assets/course_element_topic_assignment_config_v1_de.png){ class="shadow lightbox" title="Kurseditor, Themenvergabe, Tab Konfiguration · 2026.12.24" }
 
-**Zusätzliche Felder hinzufügen:**
-Über "Feld hinzufügen" fügen Sie höchstens fünf eigene Felder für die genauere Beschreibung der Themen hinzu.
+#### Anzahl Themen pro Teilnehmer:in limitieren? {: #topics_per_participant}
 
-Im Feld "Name" geben Sie den gewünschten Feldnamen ein.
+Mit dieser Option geben Sie an, wie viele Themen eine Person in diesem Kursbaustein höchstens wählt.
 
-Sie können den Themenverantwortlichen vordefinierte Werte oder Texte zur Auswahl anbieten, die in einem Drop-down-Menü erscheinen. Geben Sie dazu die Auswahlmöglichkeiten getrennt durch Strichpunkte oder Zeilenumbrüche im Feld "Wert" ein. Für ein Freitextfeld lassen Sie das Feld "Wert" leer. Die Themenverantwortlichen geben dann einen beliebigen Wert ein.
+#### Themenverantwortliche müssen Teilnehmer:innen akzeptieren {: #accept_participants}
 
-Wählen Sie "Erscheint in der Tabelle", zeigt OpenOlat das Feld in der Themenübersicht an. Sonst erscheint die Information erst in der detaillierten Themenbeschreibung.
+Mit dieser Option bewerben sich Teilnehmende zuerst als Kandidat:innen, und die Themenverantwortlichen entscheiden, wer das Thema erhält. Ohne diese Option gilt die Wahl sofort, solange Plätze frei sind. Schalten Sie die Option später aus, akzeptiert OpenOlat alle bisherigen Kandidat:innen sofort. Das lässt sich nicht rückgängig machen.
 
-Über "Feld entfernen" löschen Sie zusätzliche Felder wieder.
+#### Nur ein Thema erlaubt (Akzeptierte Teilnehmer:innen werden automatisch aus allen anderen Themen ausgetragen) {: #one_topic_only}
 
-![Drei Beispielfelder: Infotext, Auswahlliste "Voraussetzungen" und Freitextfeld, je mit Checkbox "Erscheint in der Tabelle"](assets/Tehmenvergabe_Zusatzfelder.jpg){ class="shadow lightbox" title="Zusätzliche Felder im Tab Konfiguration im Kurseditor" }
+Mit dieser Option bewerben sich Teilnehmende für mehrere Themen und erhalten eines davon: Sobald sie für ein Thema akzeptiert sind, trägt OpenOlat sie aus den anderen aus. Die Option erscheint, sobald "Themenverantwortliche müssen Teilnehmer:innen akzeptieren" eingeschaltet ist.
 
-**Einschreibetermin:**
-Themenverantwortliche legen eine Einschreibefrist für ein Thema fest. Nach Ablauf dieser Frist können Teilnehmende das Thema weder wählen noch abwählen. Themenverantwortliche können Teilnehmende auch danach noch ein- und austragen.
+#### Zusätzliche Felder {: #additional_fields}
 
-**Abgabetermin:**
-Ist der Abgabetermin abgelaufen, schliesst OpenOlat den Abgabeordner, und Teilnehmende können keine Dokumente mehr hochladen.
+Mit "Feld hinzufügen" ergänzen Sie bis zu fünf eigene Angaben zu den Themen, zum Beispiel den Umfang der Arbeit. Unter "Name" steht die Bezeichnung des Feldes. Unter "Wert" geben Sie die Auswahlmöglichkeiten ein, getrennt durch Strichpunkte oder Zeilenumbrüche. Themenverantwortliche wählen dann einen Wert aus. Bleibt "Wert" leer, geben sie selbst einen Text ein. Mit "Erscheint in der Tabelle" sehen Teilnehmende die Angabe schon in der Themenübersicht, sonst erst in der Beschreibung des Themas.
 
-Wählen Sie "Erscheint in der Tabelle", zeigt OpenOlat den Termin in der Themenübersicht an.
+#### Einschreibetermin {: #registration_deadline}
+
+Mit dieser Option legen Themenverantwortliche für jedes Thema fest, in welchem Zeitraum Teilnehmende es wählen und abwählen. Themenverantwortliche tragen Teilnehmende auch ausserhalb dieses Zeitraums ein und aus. Mit "Erscheint in der Tabelle" steht der Termin in der Themenübersicht.
+
+#### Abgabetermin {: #due_date}
+
+Mit dieser Option legen Themenverantwortliche für jedes Thema fest, in welchem Zeitraum Teilnehmende Dateien in den [Abgabeordner](#persons) hochladen. Mit "Erscheint in der Tabelle" steht auch dieser Termin in der Themenübersicht.
 
 ---
 
@@ -71,11 +75,11 @@ Wählen Sie "Erscheint in der Tabelle", zeigt OpenOlat den Termin in der Themen�
 
 * **Ordner - Tab "Teilbausteine"**
 
-  Im Abgabeordner laden Teilnehmende Dateien hoch, die dann für die Themenverantwortlichen zugänglich sind. Die Themenverantwortlichen legen Dateien in den Rückgabeordner. Voraussetzung ist, dass die Ordner in der Konfiguration im Kurseditor aktiviert sind.
+  Hier schalten Sie den Abgabeordner und den Rückgabeordner einzeln zu. In den Abgabeordner laden Teilnehmende ihre Dateien hoch, die dann für die Themenverantwortlichen zugänglich sind. In den Rückgabeordner legen die Themenverantwortlichen Dateien für die Teilnehmenden.
 
 * **Bestätigung der Abgabe - Tab "Abgabe"**
 
-  Optional geben Sie einen Text ein, den OpenOlat der teilnehmenden Person nach erfolgreicher Abgabe der Datei in einem Fenster zeigt. Ohne eigenen Text zeigt OpenOlat sinngemäss: Hiermit wird bestätigt, dass Meier Hubert (hmeier) die Datei "test.html" am 21.09.04 um 00:14:42 hochgeladen hat.
+  Der Tab ist aktiv, wenn der Abgabeordner eingeschaltet ist. Optional geben Sie einen Text ein, den OpenOlat der teilnehmenden Person nach erfolgreicher Abgabe der Datei in einem Fenster zeigt. Ohne eigenen Text zeigt OpenOlat sinngemäss: Hiermit wird bestätigt, dass Meier Hubert (hmeier) die Datei "test.html" am 21.09.04 um 00:14:42 hochgeladen hat.
 
   Wählen Sie die Option _Text zusätzlich als E-Mail verschicken_, schickt OpenOlat der teilnehmenden Person nach erfolgreicher Abgabe zusätzlich eine E-Mail mit dem Bestätigungstext.
 
@@ -89,13 +93,13 @@ Klicken Sie auf "Thema erstellen" und geben Sie Titel und Beschreibung des Thema
 
 !!! tip "Tipp"
 
-    Wollen Sie später die Konfiguration ändern, klicken Sie auf den Titel des Themas. Dort editieren Sie das Thema, ändern den Themenstatus von "Frei" auf "Belegt" oder umgekehrt oder löschen das Thema.
+    Wollen Sie später die Konfiguration ändern, klicken Sie auf den Titel des Themas. Dort editieren oder löschen Sie das Thema. Akzeptieren Sie die Teilnehmenden manuell, ändern Sie dort auch den Themenstatus von "Frei" auf "Belegt" oder umgekehrt.
 
 ### Thema erstellen und bearbeiten im Detail
 
-* **Thema:**
+* **Titel:**
 
-  Hier steht der Titel des Themas. Themenverantwortliche können ihn ändern.
+  Hier geben Sie den Titel des Themas ein. Themenverantwortliche können ihn später ändern.
 
 * **Verantwortlich:**
 
@@ -113,15 +117,15 @@ Klicken Sie auf "Thema erstellen" und geben Sie Titel und Beschreibung des Thema
 
   In diesem Feld zeigt OpenOlat automatisch den Themenstatus an.
 
-  Für Themenverantwortliche und Besitzer:innen des Kurses steht der Themenstatus auf "Keine Teilnehmer:innen zu prüfen", solange sich noch niemand für das Thema eingeschrieben hat. Haben sich Teilnehmende eingetragen, steht der Status auf "Teilnehmer:in prüfen". Haben Sie aus den Kandidat:innen Teilnehmende akzeptiert, zeigt OpenOlat den Status "Teilnehmer:in akzeptiert".
+  Akzeptieren Sie Teilnehmende manuell, sehen Sie als Themenverantwortliche einen eigenen Status: "Teilnehmer:in prüfen" heisst, dass Bewerbungen offen sind, "Keine Teilnehmer:innen zu prüfen", dass gerade keine vorliegen. "Teilnehmer:in akzeptiert" steht dort, sobald alle Plätze vergeben sind oder Sie das Thema auf "Belegt" gesetzt haben.
 
-* **Anzahl Bewerber limitieren:**
+* **Anzahl Bewerber limitieren? / Anzahl Plätze limitieren?:**
 
-  Hier begrenzen die Themenverantwortlichen die verfügbare Anzahl Plätze.
+  Akzeptieren die Themenverantwortlichen die Teilnehmenden manuell, begrenzen sie hier, wie viele Personen sich bewerben. Gilt die Wahl sofort, begrenzen sie die Anzahl Plätze.
 
-* **Abmelden von Thema erlauben:**
+* **Abmelden von Thema erlauben?:**
 
-  Ist die Option aktiviert, dürfen sich Teilnehmende auch wieder aus einem Thema austragen.
+  Ist die Option aktiviert, können Teilnehmende ein Thema wieder abwählen, bei manueller Annahme bis sie akzeptiert sind. Nach Ablauf der Einschreibefrist ist das Abwählen in jedem Fall gesperrt.
 
 * **Zusätzliche Felder:**
 
@@ -161,19 +165,19 @@ Wählen Sie "Themenstatus auf "Belegt" setzen", wenn keine weiteren Teilnehmende
 
 ### Teilnehmende verwalten
 
-Sieht die Konfiguration der Themenvergabe vor, dass Themenverantwortliche die Wahl der Teilnehmenden akzeptieren, sehen Sie auf der Startseite der Themenvergabe in der Tabelle den Vermerk "Teilnehmer:in prüfen", sobald sich jemand für Ihr Thema eingeschrieben hat.
+Als themenverantwortliche Person entscheiden Sie bei manueller Annahme, wer Ihr Thema erhält. Bewirbt sich jemand, steht das Thema auf der Startseite der Themenvergabe auf "Teilnehmer:in prüfen".
 
 ![Markierte Spalte Themenstatus: zwei Themen mit "Teilnehmer:in prüfen", ein Thema ohne Bewerbung mit "Keine Teilnehmer:innen zu prüfen"](assets/course_element_topic_assignment_check_participants_v1_de.png){ class="shadow lightbox" title="Startseite der Themenvergabe · 2026.11.03" }
 
-![Gruppen "Zuständig für dieses Thema" und "Akzeptierte Teilnehmer:innen" mit Tabelle Anmeldename, Vorname, Nachname, E-Mail und Button Entfernen](assets/topic_assignment_user_managementv2_de.png){ class="shadow lightbox" title="Tab Verwaltung Benutzer:innen eines Themas" }
+Klicken Sie auf den Titel des Themas und öffnen Sie den Tab "Verwaltung Benutzer:innen". Er ist in Gruppen gegliedert: In "Zuständig für dieses Thema" stehen die Themenverantwortlichen, in "Akzeptierte Teilnehmer:innen" die Personen, die das Thema erhalten haben. Bei manueller Annahme kommt die Gruppe "Kandidaten" mit den Bewerbungen dazu.
 
-Öffnen Sie den Tab "Verwaltung Benutzer:innen" und akzeptieren Sie die Kandidat:innen.
+![Unter der Gruppe "Zuständig für dieses Thema" stehen "Akzeptierte Teilnehmer:innen" und "Kandidaten"; beide sind leer, solange sich niemand beworben hat](assets/course_element_topic_assignment_user_management_v1_de.png){ class="shadow lightbox" title="Thema, Tab Verwaltung Benutzer:innen · 2026.12.24" }
 
-Über "Als Teilnehmer:in akzeptieren" wählen Sie, wem Sie das Thema vergeben. OpenOlat fügt die akzeptierten Personen der Gruppe "Akzeptierte Teilnehmer:innen" hinzu und benachrichtigt sie auf Ihren Wunsch per E-Mail. Markieren Sie die Kandidat:innen, die Sie nicht akzeptieren, und klicken Sie auf "Entfernen". Auf Ihren Wunsch benachrichtigt OpenOlat auch die abgelehnten Kandidat:innen per E-Mail.
+Markieren Sie unter "Kandidaten" die Personen, denen Sie das Thema vergeben, und klicken Sie auf "Als Teilnehmer:in akzeptieren". OpenOlat verschiebt sie in die Gruppe "Akzeptierte Teilnehmer:innen". Markieren Sie danach die übrigen Kandidat:innen und klicken Sie auf "Entfernen". Beide Gruppen benachrichtigt OpenOlat auf Ihren Wunsch per E-Mail.
 
-Haben Sie die Anzahl der Plätze nicht limitiert, wiederholen Sie den Vorgang beliebig oft. Wählen Sie danach im Tab "Beschreibung" "Themenstatus auf "Belegt" setzen", damit sich keine weiteren Teilnehmenden für Ihr Thema bewerben.
+Sie können den Vorgang wiederholen, bis alle Plätze vergeben sind. Wollen Sie die Bewerbungen vorher beenden, klicken Sie im Tab "Beschreibung" auf den Button "Themenstatus auf "Belegt" setzen".
 
-In der Gruppe "Akzeptierte Teilnehmer:innen" fügen Sie über die Aktion "Teilnehmer:in hinzufügen" :o_icon_o_icon_add_member: auch manuell eine Person hinzu, ohne dass sie den Bewerbungsprozess durchläuft. Ebenso ergänzen oder entfernen Sie in der Gruppe "Zuständig für dieses Thema" über "Benutzer:in hinzufügen" weitere Themenverantwortliche. Teilnehmende haben kein Recht, das Thema zu editieren.
+Sie können Personen auch ohne Bewerbung eintragen: In der Gruppe "Akzeptierte Teilnehmer:innen" fügen Sie mit "Teilnehmer:in hinzufügen" :o_icon_o_icon_add_member: eine Person hinzu, mit "Import" mehrere auf einmal. In der Gruppe "Zuständig für dieses Thema" ergänzen Sie mit "Benutzer:in hinzufügen" weitere Themenverantwortliche und tragen sie mit "Entfernen" wieder aus.
 
 ### Dateien herunterladen und zurückgeben
 
@@ -197,7 +201,7 @@ Als Teilnehmer:in sehen Sie in der Tabelle die ausgeschriebenen Themen und weite
 
 **Themenstatus**: Steht der Themenstatus auf "Frei", tragen Sie sich für ein Thema ein, sofern Sie die maximal mögliche Anzahl Themen noch nicht gewählt haben. Das ist möglich, bis die maximale Anzahl Plätze oder das Ende der Einschreibefrist erreicht ist. Steht der Themenstatus auf "Belegt", können sich bei diesem Thema keine weiteren Teilnehmenden eintragen. Haben Sie bereits ein Thema gewählt und müssen die Themenverantwortlichen Sie noch akzeptieren, steht der Themenstatus auf "Provisorisch zugewiesen". Sobald die Themenverantwortlichen Sie akzeptieren, wechselt der Themenstatus auf "Definitiv zugewiesen". Ist die Themenvergabe ohne manuelle Akzeptanz konfiguriert, gilt Ihre Wahl sofort, und der Themenstatus steht auf "Zugewiesen".
 
-Sobald Ihre Wahl definitiv ist, sehen Sie den Eintrag in der Tabelle und finden rechts oben den Link zur Gruppe mit dem Titel Ihres Themas (eventuell erscheint der Eintrag erst nach dem nächsten Login). Sie können ein Thema nur abwählen, wenn die Themenverantwortlichen es für dieses Thema erlauben. Besteht eine Einschreibefrist, können Sie sich nach deren Ablauf nicht mehr austragen.
+Sobald Ihre Wahl definitiv ist, sehen Sie den Eintrag in der Tabelle und finden rechts oben den Link zur Gruppe mit dem Titel Ihres Themas (eventuell erscheint der Eintrag erst nach dem nächsten Login). Sie können ein Thema nur abwählen, wenn die Themenverantwortlichen es für dieses Thema erlauben. Müssen sie die Teilnehmenden akzeptieren, geht das nur, solange Sie noch nicht akzeptiert sind und das Thema nicht auf "Belegt" steht. Besteht eine Einschreibefrist, können Sie sich nach deren Ablauf nicht mehr austragen.
 
 Möglicherweise sehen Sie nicht alle aufgeführten Angaben, weil die Themenverantwortlichen nicht alle Funktionen verwenden.
 
@@ -236,6 +240,7 @@ Sind Sie als themenverantwortliche Person eingetragen, schreiben Sie selbst Them
 ## Weiterführende Informationen {: #further_information}
 
 [Andere >](Course_Elements/Other/index.de.md)<br>
+[Kurseditorwerkzeuge >](Using_additional_Course_Editor_Tools.de.md)<br>
 [Kursbausteine im Überblick >](Course_Elements/index.de.md)<br>
 [Kursbaustein "Themenbörse" >](Course_Element_Topic_Broker/index.de.md)<br>
 [Kursbaustein "Aufgabe" >](Course_Element_Task/index.de.md)
