@@ -138,7 +138,7 @@ You can create multiple offers. For example, you can make a course freely availa
 
 ## The catalog structure {: #catalog_structure}
 
-The design of the catalog is determined on the one hand by the offers of the owners and on the other hand by the specifications of the system administrators.
+Two roles set up the catalog: system administrators create the basis, for example the subjects and organisations. Owners of a course assign it to the subjects and create the offers with which it appears in the catalog.
 
 Owners of the course:
 
@@ -155,12 +155,10 @@ System administrators in the system administration:
 `Administration > Modules > Taxonomy`
 2. If necessary, create [organisations](../../manual_admin/administration/Modules_Organisations.md):<br>
 `Administration > Modules > Organisations`
-3. Switch on the catalog and select the taxonomy of the catalog:<br>
-`Administration > Modules > Catalog > Tab "Settings"`
-4. Create launchers and design the catalog:<br>
-`Administration > Modules > Catalog > Tab "Launch page"`
-
-In catalog V2, sections with catalog entries (tiles, cards) are called launchers.
+3. Switch on the catalog with the option "Catalog V2" and select the taxonomy of the catalog:<br>
+`Administration > Modules > Catalog`
+4. Design the catalog with launchers, the sections with catalog entries on the launch page. The segment "Launch page" appears as soon as "Catalog V2" is selected:<br>
+`Administration > Modules > Catalog > Segment "Launch page"`
 
 ![Start page of a catalog with four launchers one below the other: welcome text, categories, popular courses and last published resources](assets/catalog_launcher_v1_en.png){ class="shadow lightbox" title="Launchers on the start page of the catalog" }
 

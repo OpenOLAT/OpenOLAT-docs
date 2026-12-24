@@ -147,9 +147,9 @@ Ordner sehen in OpenOlat überall gleich aus und funktionieren gleich. Diese Fun
 
 Jeder Ordner, in den Dateien hochgeladen werden, unterliegt einer Quota (pro Datei und pro Ordner). Sie gilt auch bei WebDAV-Upload.
 
-Der **Papierkorbinhalt** zählt ebenfalls zur Quota. Fehlt einmal Speicherplatz, löschen Sie bitte zuerst den Papierkorb.
+Der **Papierkorbinhalt** zählt ebenfalls zur Quota. Fehlt einmal Speicherplatz, leeren Sie zuerst den Papierkorb.
 
-Eine **Anpassung des verfügbaren Speicherplatzes** ist für bestimmte Rollen und für Einzelpersonen möglich. Die Standardwerte für Rollen (z.B. alle Autor:innen bekommen mehr Speicherplatz) ändern Systemadministrator:innen in der System-Administration unter `Administration > Core-Konfiguration > Dateien und Ordner > Tab "Quotas"`. Die Quota einer einzelnen Person (z.B. eine bestimmte Person muss viele Videos speichern) setzen Administrator:innen, Benutzerverwalter:innen und Rollenverwalter:innen in der Benutzerverwaltung. Wer die Quota welcher Ordner ändert, steht in der Anleitung [Mit welchen Massnahmen kann ich den Speicherverbrauch reduzieren?](../reduce_storage_consumption/reduce_storage_consumption.de.md)
+Genügt das nicht, lassen Sie den **verfügbaren Speicherplatz anpassen**, für eine ganze Rolle oder für eine einzelne Person. Die Standardwerte für Rollen (z.B. alle Autor:innen bekommen mehr Speicherplatz) ändern Systemadministrator:innen in der System-Administration unter `Administration > Core-Konfiguration > Dateien und Ordner > Segment "Quotas"`. Die Quota einer einzelnen Person (z.B. eine bestimmte Person muss viele Videos speichern) setzen Administrator:innen, Benutzerverwalter:innen und Rollenverwalter:innen in der Benutzerverwaltung. Wer die Quota welcher Ordner ändert, steht in der Anleitung [Mit welchen Massnahmen kann ich den Speicherverbrauch reduzieren?](../reduce_storage_consumption/reduce_storage_consumption.de.md)
 
 Nutzen Sie **Ressourcenordner** für mehrfach verwendete Dateien, statt sie in jeden Kurs zu kopieren. Das spart Speicherplatz und hält Inhalte konsistent.
 

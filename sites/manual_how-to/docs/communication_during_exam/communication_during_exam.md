@@ -68,42 +68,37 @@ The Supervisor chat during exams works regardless of whether the general chat fu
 
 ### Where can I find the communication tools?
 
-* In the menu, select the test **course element** that contains the exam.
-* As a coach, you will not see the test after clicking on it (like the participants), but several tabs.
-* Select the **"Communication"** tab. There you will find the tools for communication between exam supervision (coaches) and exam participants.
+1. In the course menu on the left, select the course element "Test" that contains the exam. Below the title there are several buttons side by side, the segments: "Overview", "Participants", "Preview" and "Communication", depending on the course also others such as "Assessment mode". A click on a segment switches the view below, the active segment is highlighted.
+2. Select the segment "Communication". There you, as a coach, reach the exam participants in two ways.
 
-In the **upper area** "Message to all participants" you create, edit and manage the **messages** to all exam participants, before and during the exam.
+In the upper area "Messages to all participants" you create messages to all exam participants, before and during the exam. Coaches change their own messages, course owners also change the messages of others.
 
-In the **lower area** "Supervisor chat" you can see an overview of the **chat** histories (1:1) with the exam participants.
+In the lower area "Supervisor chat" you see an overview of the chats (1:1) with individual exam participants.
 
-![Tab Communication with the areas Message to all participants and Supervisor chat, both still without entries](assets/communication_during_exam_coach1_v1_de.png){ class="shadow lightbox" title="Tab Communication in the course element Test" }
-
-!!! info "Multiple coaches"
-
-    If there are several coaches, each of them can answer a question asked by exam participants in the chat.
+![Areas Messages to all participants and Supervisor chat one below the other, both still without entries](assets/communication_during_exam_coach1_v1_de.png){ class="shadow lightbox" title="Segment Communication in the course element Test" }
 
 ### Message to all
 
-Messages can be sent by coaches to all exam participants. You create a new message with the button "Create new message".
+You create a message to all exam participants with the button "Create new message".
 
-![Button Create new message marked, below it the filters All, Planned, Published and Expired](assets/communication_during_exam_coach2_v1_de.png){ class="shadow lightbox" title="Area Message to all participants" }
+![Button Create new message marked, below it the filters All, Planned, Published and Expired](assets/communication_during_exam_coach2_v1_de.png){ class="shadow lightbox" title="Area Messages to all participants" }
 
-A message can be published immediately and displayed to the exam participants or within a specific time window. Under "Publication" you choose "Immediately until the end of the day" or "Individual schedule" with publication date and expiration date. The time window for publication can also be in the future so that messages can be prepared.
+Under "Publication" you define when the exam participants see the message. "Immediately until the end of the day" shows it right away. With "Individual schedule" you choose the publication date and expiration date and can thus also prepare messages in advance.
 
 ![Message to the exam participants with individual schedule, publication date and expiration date](assets/communication_during_exam_coach3_v1_de.png){ class="shadow lightbox" title="Dialog Message to all participants" }
 
 ### Answering questions from individual participants
 
 If questions are received from exam participants, they are listed in the lower area "Supervisor chat".<br>
-If a request has been waiting for a response for more than five minutes, the row has a red background. A yellow background indicates new requests. If a coach has already responded, the background turns white.
+New requests have a yellow background. If a request has been waiting for a response for more than five minutes, the row turns red. If a coach has already responded, the background turns white.
 
-To answer, click on **"Join"** in the relevant row in the "Action" column.
+To answer, click on **"Join"** in the relevant row in the "Action" column. The chat window opens, and you write your answer in the input field there. For chats you have already joined, the link is called "Open".
 
-![Two requests in the status Requested, the older one with red and the new one with yellow background, each with the link Join in the column Action](assets/communication_during_exam_coach_answer_chat1_v1_de.png){ class="shadow lightbox" title="Area Supervisor chat in the tab Communication" }
+![Two requests in the status Requested, the older one with red and the new one with yellow background, each with the link Join in the column Action](assets/communication_during_exam_coach_answer_chat1_v1_de.png){ class="shadow lightbox" title="Area Supervisor chat in the segment Communication" }
 
 
-If there are several coaches, each coach decides for themselves whether to join a chat.<br>
-All coaches (exam supervision) can see in the column "Supervisor" which coaches are currently chatting with an exam participant.
+If there are several coaches, each of them can answer a question and decides for themselves whether to join a chat.<br>
+The column "Supervisor" shows all coaches who has joined a chat.
 
 ![Column Supervisor marked, it names the coaches who joined each chat, two persons for one of the chats](assets/communication_during_exam_coach_several_v1_de.png){ class="shadow lightbox" title="List of chats in the area Supervisor chat" }
 
@@ -111,9 +106,9 @@ All coaches (exam supervision) can see in the column "Supervisor" which coaches 
 
 ### Get in touch with individuals as a coach
 
-If you as a coach want to contact an **individual** during the exam on your own initiative, use the **chat**. Click on the button "Add participant".
+If you as a coach want to contact an **individual** during the exam on your own initiative, use the **chat**. Click on the button "Add participant" and select a person who is currently taking the test. They then appear in the list of chats. With "Join" you open the chat window there and write to them.
 
-![Button Add participant marked above the still empty list of chats](assets/communication_during_exam_coach_add_chat1_v1_de.png){ class="shadow lightbox" title="Button Add participant in the tab Communication" }
+![Button Add participant marked above the still empty list of chats](assets/communication_during_exam_coach_add_chat1_v1_de.png){ class="shadow lightbox" title="Button Add participant in the segment Communication" }
 
 
 
@@ -156,9 +151,9 @@ However, when the exams are over, these notes are also gone. They are only avail
 
 ### Documentation of messages and chat history
 
-Since **messages** may be relevant for appeals, they can only be deleted as long as they have the status "Scheduled". After publication, they can only be withdrawn. A withdrawn message gets the status "Expired" and remains in the list.
+Since **messages** may be relevant for appeals, they can only be deleted as long as they have the status "Planned". After publication, they can only be withdrawn. A withdrawn message gets the status "Expired" and remains in the list.
 
-![Message in the status Scheduled, its menu with the three dots offers Edit and Delete](assets/communication_during_exam_coach_documentation1_v1_de.png){ class="shadow lightbox" title="List of messages before publication" }
+![Message in the status Planned, its menu with the three dots offers Edit and Delete](assets/communication_during_exam_coach_documentation1_v1_de.png){ class="shadow lightbox" title="List of messages before publication" }
 
 ![Message in the status Published, its menu with the three dots offers Edit and Withdraw](assets/communication_during_exam_coach_documentation2_v1_de.png){ class="shadow lightbox" title="List of messages after publication" }
 
@@ -207,11 +202,11 @@ If the course owner has allowed requests from participants, a speech bubble icon
 
     For frentix customers, their customer advisor at frentix takes care of the setting "Supervisor chat".
 
-So that coaches can start a video conference from the Supervisor chat, system administrators enable BigBlueButton or Microsoft Teams for the Supervisor chat. One of the two modules is sufficient, and it must be switched on itself. To do this, activate the option "Supervisor chat" under "Activate for" in the system administration:<br>
-`Administration > External tools > BigBlueButton > Tab "Configuration"`<br>
-`Administration > External tools > Microsoft Teams > Tab "Configuration"`
+So that coaches can start a video conference from the Supervisor chat, system administrators enable BigBlueButton or Microsoft Teams for the Supervisor chat. One of the two modules is sufficient, it must be switched on. In the system administration, select the option "Supervisor chat" under "Activate for" (in the German image still "Chat-Prüfung"):<br>
+`Administration > External tools > BigBlueButton > Segment "Configuration"`<br>
+`Administration > External tools > Microsoft Teams > Segment "Configuration"`
 
-![Option Chat-Prüfung under Aktivieren für marked, on the left in the menu External tools the entry BigBlueButton](assets/communication_during_exam_admin1_v1_de.png){ class="shadow lightbox" title="Tab Configuration in the module BigBlueButton" }
+![Option Chat-Prüfung under Aktivieren für marked, on the left in the menu External tools the entry BigBlueButton](assets/communication_during_exam_admin1_v1_de.png){ class="shadow lightbox" title="Segment Configuration in the module BigBlueButton" }
 
 The other settings of the two modules are described on the pages [BigBlueButton module](../../manual_admin/administration/BigBlueButton_module.md#tab_config) and [Microsoft Teams module](../../manual_admin/administration/Teams_module.md#activate_for).
 

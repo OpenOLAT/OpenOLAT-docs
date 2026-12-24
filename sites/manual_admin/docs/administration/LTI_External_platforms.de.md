@@ -28,7 +28,7 @@ In OpenOlat werden im Dialog "Neue externe Plattform" die folgenden Angaben der 
 | Feld | Bemerkung |
 | --------------------- | ---------------------------------------------- |
 | Name | Frei definierbar. Pflichtfeld |
-| Benutzer:innen mit E-mail Adresse paaren | Standard "Nein". Bei "Ja" verbindet OpenOlat eine Person, die aus der externen Plattform zum ersten Mal zugreift, mit dem bestehenden OpenOlat-Konto, das dieselbe E-Mail-Adresse trägt, statt ein neues Konto anzulegen. Das funktioniert nur, wenn die E-Mail-Adressen im System eindeutig sein müssen und genau ein Konto mit dieser Adresse existiert. Aktivieren Sie die Option nur für Plattformen, denen Sie vertrauen |
+| Benutzer:innen mit E-Mail-Adresse paaren | Standard "Nein". Bei "Ja" verbindet OpenOlat eine Person, die aus der externen Plattform zum ersten Mal zugreift, mit dem bestehenden OpenOlat-Konto, das dieselbe E-Mail-Adresse trägt, statt ein neues Konto anzulegen. Das funktioniert nur, wenn die E-Mail-Adressen im System eindeutig sein müssen und genau ein Konto mit dieser Adresse existiert. Aktivieren Sie die Option nur für Plattformen, denen Sie vertrauen |
 | Plattform-ID / Issuer | URL zur externen Plattform. Pflichtfeld |
 | Client-ID | Client ID aus dem Dialog "Tool configuration details" in der externen Plattform. Pflichtfeld |
 | Anmelde-URL | Von OpenOlat vorgegeben, nur lesbar. Diese URL tragen Sie in der externen Plattform als Initiate login URL ein |

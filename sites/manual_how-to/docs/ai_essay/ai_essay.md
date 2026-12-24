@@ -52,13 +52,13 @@ For a graded assessment, continue to use the [Test course element](../../manual_
 
 !!! info "frentix customers"
 
-    For frentix customers, their customer advisor at frentix takes care of the settings in the tabs "AI providers", "AI features" and "AI processing pools".
+    For frentix customers, their customer advisor at frentix takes care of the settings in the segments "AI providers", "AI features" and "AI processing pools".
 
-The essay question in the Quiz only appears once the AI feature "Essay Grading" is enabled in the system administration. A person with the system administrator role checks the setting. For the activation, contact your organisation.
+The essay question in the Quiz only appears once the AI feature "Essay Grading" is enabled in the system administration. Contact your system administrator for this. As a system administrator, you check the setting as follows:
 
-1. As a system administrator, open the system administration: `Administration > External tools > AI module`.
-2. Select the "AI features" tab.
-3. Check the "Essay Grading" feature: the "Enable feature" switch is set to "ON", and an AI provider and a language model are selected. You set up the provider beforehand in the [AI providers](../../manual_admin/administration/External_Tools_AI.md#ai_provider) tab.
+1. Open the system administration: `Administration > External tools > AI module`.
+2. Select the segment "AI features".
+3. Check the "Essay Grading" feature: the "Enable feature" switch is set to "ON", and an AI provider and a language model are selected. You set up the provider beforehand in the segment ["AI providers"](../../manual_admin/administration/External_Tools_AI.md#ai_provider).
 4. For [generated questions](#import), also check the "Essay Question Generator" feature: only with it does the import offer the "Add AI-generated quiz" switch. Multiple-choice questions are only created on import if the "MC Question Generator" feature is set up as well. The "AI questions" button in the question bank likewise only appears with the "MC Question Generator" feature.
 
 Two limits of the "Essay Grading" feature directly affect learners and authors:
@@ -180,9 +180,17 @@ The more open the question, the more important grading hints and rubric criteria
 
 ## The learner's view {: #learner_view}
 
-At the start of the quiz, OpenOlat asks learners in the "AI correction" dialog whether the AI may correct their free-text answers: "Allow once", "Always allow" or "Not now". The AI feedback is a response for the learners; points and passed status remain unaffected. Without permission learners answer the question as usual, only no AI feedback appears. "Always allow" stores the choice in the "AI settings" tab of the personal settings, after which the dialog no longer appears. After "Allow once" or "Not now", OpenOlat asks again at the next run through the Quiz, for example after "New attempt". In the "AI settings" tab, learners change their choice at any time: "Off" switches the AI feedback off, "Default (on)" or "Default (off)" applies the default of the administration again, and OpenOlat asks again at the start. Details are described in the section "Consent to the AI correction" on the page [Content Editor: Quiz and AI feedback](../../manual_user/basic_concepts/Content_Editor/Editor_Quiz.md#ai_consent).
+At the start of the quiz, OpenOlat asks learners in the "AI correction" dialog whether the AI may correct their free-text answers. The AI feedback is a response for the learners; points and passed status remain unaffected. Learners have three options:
 
-1. Learners start the Quiz on the page and answer the essay question in the input field. If the AI generated the question, via the import or via "AI questions" in the question bank, the question text ends with "Notes for your answer": the expected length, the number of key concepts and the scopes the answer is graded by. A question you create by hand has no such block. The block is part of the question text, so you can change or remove it in the "Question" field. The counter shows the number of words and, if a maximum is set, the permitted maximum.
+- "Allow once": The AI feedback appears in this run. At the next one, for example after "New attempt", OpenOlat asks again.
+- "Always allow": OpenOlat stores the choice, and the AI feedback appears without asking from then on.
+- "Not now": Learners answer the question in this run without AI feedback. At the next one, OpenOlat asks again.
+
+Learners change their stored choice at any time under:<br>
+`Personal menu > Settings > Segment "AI settings"`<br>
+"Off" switches the AI feedback off. With "Default", OpenOlat asks again at the start of the Quiz. The brackets there show whether the administration has switched the AI feedback on or off by default. Details are described in the section "Consent to the AI correction" on the page [Content Editor: Quiz and AI feedback](../../manual_user/basic_concepts/Content_Editor/Editor_Quiz.md#ai_consent).
+
+1. Learners start the Quiz on the page and answer the essay question in the input field. The counter shows the number of words and, if a maximum is set, the permitted maximum. For questions you generated with AI, the question text ends with the block "Notes for your answer". It states the expected length, the number of key concepts and the scopes the answer is graded by. As an author, you change or remove the block in the "Question" field.
 2. With **"Check"** they submit the answer. While the AI is working, the message "Waiting for AI correction" appears. If it takes longer, OpenOlat asks you to keep the page open: the feedback appears on the open page. After that, "Continue" leads to the next question.
 
 ![A generated essay question with the notes for your answer, the input field, the word counter and the Check button, so you see what learners see before they submit](assets/ai_essay_ai_review_v1_en.png){ class="shadow lightbox" title="Learner view of the Quiz on a course page · 2026.11.04" }

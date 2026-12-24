@@ -30,7 +30,7 @@ Im Course Planner ist ein Produkt die oberste Ebene: Es beschreibt ein Bildungsa
 !!! info "frentix-Kund:innen"
     Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Aktivierung.
 
-Der Course Planner ist nach einer Neuinstallation eingeschaltet. Läuft Ihr OpenOlat nicht bei frentix, schalten Systemadministrator:innen ihn im Segment "Einstellungen" mit dem Schalter [Modul "Course Planner"](#enable_course_planner) selbst ein oder aus. Ist er eingeschaltet, zeigt der Bereich "Kurse" auf Wunsch auch die Produkte, siehe [Produkte in "Kurse"](#product_in_my_courses).
+Der Course Planner ist nach einer Neuinstallation eingeschaltet. Läuft Ihr OpenOlat nicht bei frentix, schalten Systemadministrator:innen ihn mit dem Schalter [Modul "Course Planner"](#enable_course_planner) selbst ein oder aus. Solange er ausgeschaltet ist, zeigt die Seite nur diesen Schalter und keine Segmente. Ist er eingeschaltet, zeigt der Bereich "Kurse" auf Wunsch auch die Produkte, siehe [Produkte in "Kurse"](#product_in_my_courses).
 
 [Zum Seitenanfang ^](#module_course_planner)
 
@@ -38,7 +38,7 @@ Der Course Planner ist nach einer Neuinstallation eingeschaltet. Läuft Ihr Open
 
 ## Einstellungen {: #tab_course_planner}
 
-Im Segment "Einstellungen" schalten Systemadministrator:innen den Course Planner ein und legen fest, mit welchen Voreinstellungen neue Kurse und Durchführungen starten.
+Unter "Einstellungen" schalten Systemadministrator:innen den Course Planner ein und legen fest, mit welchen Voreinstellungen neue Kurse und Durchführungen starten.
 
 Fünf Einstiege öffnen dieselbe Liste der Produkte und Durchführungen, in der Oberfläche "Bildungsprodukte" genannt:
 

@@ -267,36 +267,26 @@ Im selben Tab legen Sie unter "Einstellungen" mit "Buchung" fest, ob Sie Teilneh
 
 Der Verwendungszweck eines Kurses legt fest, ob der Kurs eigene Mitglieder führt oder ob der Course Planner sie verwaltet. Sie finden ihn in jedem Kurs unter:<br>
 `Kurs > Administration > Einstellungen > Tab "Freigabe" > Abschnitt "Verwendung"`<br>
-Mit dem Button "Ändern" öffnet sich der Dialog "Verwendungszweck ändern". Ein Kurs kennt drei Verwendungszwecke:
+Die Einstellungen öffnen Besitzer:innen des Kurses, Lernressourcenverwalter:innen und Administrator:innen. Mit dem Button "Ändern" öffnet sich der Dialog "Verwendungszweck ändern". Ein Kurs kennt drei Verwendungszwecke:
 
 - **Eigenständig**: Der Kurs führt seine Mitglieder selbst. Im Dialog "Kurs auswählen" einer Durchführung erscheint er nicht.
 - **Verwendung im Course Planner**: für Kurse, die Sie direkt in eine Durchführung einbinden. Die Mitglieder kommen aus der Durchführung, im Kurs selbst verwalten Sie nur noch die Besitzer:innen.
-- **Template**: für Kurstemplates, aus denen der Course Planner für jede Durchführung einen eigenen Kurs instanziiert (siehe [Schritt 10](#automatic_course_creation)). Ein Template hat keine Teilnehmenden.
+- **Template**: für Kurstemplates, aus denen der Course Planner für jede Durchführung einen eigenen Kurs erstellt (siehe [Schritt 10](#automatic_course_creation)). Ein Template hat keine Teilnehmenden.
 
 Der Dialog zeigt oben unter "Aktueller Verwendungszweck" den heutigen Wert und darunter unter "Verwendungszweck ändern in" die übrigen Verwendungszwecke zur Auswahl.
 
 ![Im Dialog Verwendungszweck ändern eines eigenständigen Kurses wählen Sie Verwendung im Course Planner, damit der Kurs im Dialog Kurs auswählen einer Durchführung erscheint](assets/course_planner_course_share_embedding1_v2_de.png){ class="shadow lightbox" title="Dialog Verwendungszweck ändern · 2026.10.09" }
 
-!!! info "Was bewirkt der Verwendungszweck «Verwendung im Course Planner»?"
+**Teilschritt 1: Kurs öffnen**<br>
+Öffnen Sie im **Autorenbereich** nacheinander die Kurse, die Sie in die Durchführungen Ihres Produkts einbinden wollen. Einen Kurs, der schon in einer Durchführung steht, öffnen Sie auch über deren **Tab "Kursinhalt"**.
 
-    Mit dem Verwendungszweck "Verwendung im Course Planner" werden die Teilnehmer:innen vom Course Planner verwaltet und nicht mehr in der Mitgliederverwaltung des Kurses. Würden direkt im Kurs noch Mitglieder hinzugefügt, entstünde eine Doppelspurigkeit (Mitglied direkt im Kurs **und** Mitglied im Produkt). Deshalb ist bei diesem Verwendungszweck die Mitgliederverwaltung im Kurs selbst auf die Kursbesitzer:innen beschränkt, die den Kurs bearbeiten können.
-
-
-**Teilschritt 1, Variante A**<br>
-Im Course Planner sind alle in einer Durchführung verwendeten Kurse im **Tab "Kursinhalt"** einer Durchführung ersichtlich und können dort hinzugefügt werden (siehe [Schritt 7](#add_content)).
-
-Sie können dort einen Kurs direkt anwählen und die vorstehend beschriebene Einstellung zum Verwendungszweck vornehmen.
-
-**Teilschritt 1, Variante B**<br>
-Gehen Sie in den **Autorenbereich** und wählen Sie nacheinander die Kurse, die Bestandteil Ihres Produkts sein sollen.
-
-**Teilschritt 2**<br>
+**Teilschritt 2: Verwendungszweck wählen**<br>
 Wählen Sie im Kurs unter `Kurs > Administration > Einstellungen > Tab "Freigabe"` als Verwendungszweck **Verwendung im Course Planner**.
 
 ![Im Tab Freigabe der Kurseinstellungen zeigt der Abschnitt Verwendung, dass der Kurs auf Verwendung im Course Planner steht, mit dem Button Ändern wechseln Sie den Verwendungszweck](assets/course_planner_course_share_embedding2_v2_de.png){ class="shadow lightbox" title="Tab Freigabe der Kurseinstellungen · 2026.10.09" }
 
 
-Der beschriebene Weg zur Angabe des Verwendungszwecks dient auch zur Kontrolle. Steckt ein Kurs mit dem Verwendungszweck "Eigenständig" bereits in einer Durchführung, zeigt sein Tab "Freigabe" eine Warnmeldung: Dieser Verwendungszweck wird für Kurse im Course Planner nicht empfohlen.
+Im Tab "Freigabe" kontrollieren Sie den Verwendungszweck auch später. Steckt ein Kurs mit dem Verwendungszweck "Eigenständig" bereits in einer Durchführung, zeigt sein Tab "Freigabe" eine Warnmeldung: Dieser Verwendungszweck wird für Kurse im Course Planner nicht empfohlen.
 
 Im Dialog "Kurs auswählen" der Durchführung erscheint ein Kurs ohne den Verwendungszweck "Verwendung im Course Planner" gar nicht. Fehlt ein Kurs in der Liste, prüfen Sie deshalb zuerst seinen Verwendungszweck (siehe [Schritt 7](#add_course_dialog)).
 
@@ -306,8 +296,8 @@ Mehr zum Abschnitt Verwendung finden Sie im Benutzerhandbuch unter:<br>
 !!! tip "Tipp"
 
     Wird der Course Planner umfassend eingesetzt, bietet es sich an, den Verwendungszweck für neue Kurse in der System-Administration auf "Verwendung im Course Planner" einzustellen.<br>
-    Wenden Sie sich dafür an Ihre Systemadministration.<br>
-    Die Voreinstellung "Verwendungszweck für neue Kurse" finden Sie unter: `Administration > Module > Course Planner > Tab "Einstellungen"`
+    Wenden Sie sich dafür an Ihre Systemadministrator:in.<br>
+    Systemadministrator:innen finden die Voreinstellung "Verwendungszweck für neue Kurse" unter: `Administration > Module > Course Planner > Segment "Einstellungen"`
 
 ### Wenn sich der Verwendungszweck nicht ändern lässt {: #embedding_locked}
 

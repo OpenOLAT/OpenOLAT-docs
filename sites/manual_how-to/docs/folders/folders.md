@@ -147,9 +147,9 @@ Folders look the same and work the same everywhere in OpenOlat. You will find th
 
 Every folder into which files are uploaded is subject to a quota (per file and per folder). It also applies to WebDAV upload.
 
-The **trash can contents** also count towards the quota. If storage space runs out, please empty the trash can first.
+The **trash can contents** also count towards the quota. If storage space runs out, empty the trash can first.
 
-An **adjustment of the available storage space** is possible for specific roles and for individuals. System administrators change the default values for roles (e.g. all authors get more storage space) in the system administration under `Administration > Core configuration > Files and folders > Tab "Quotas"`. Administrators, user managers and role managers set the quota of an individual person (e.g. a particular person needs to store many videos) in the user management. Who changes the quota of which folder is described in the instruction [What measures can I take to reduce storage space consumption?](../reduce_storage_consumption/reduce_storage_consumption.md)
+If that is not enough, have the **available storage space adjusted**, for an entire role or for an individual person. System administrators change the default values for roles (e.g. all authors get more storage space) in the system administration under `Administration > Core configuration > Files and folders > Segment "Quotas"`. Administrators, user managers and role managers set the quota of an individual person (e.g. a particular person needs to store many videos) in the user management. Who changes the quota of which folder is described in the instruction [What measures can I take to reduce storage space consumption?](../reduce_storage_consumption/reduce_storage_consumption.md)
 
 Use **resource folders** for files that are used multiple times instead of copying them into each course. This saves storage space and keeps content consistent.
 

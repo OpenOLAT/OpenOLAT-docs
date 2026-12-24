@@ -30,7 +30,7 @@ In the Course Planner, a product is the top level: it describes an educational o
 !!! info "frentix customers"
     For frentix customers, their customer advisor at frentix takes care of the activation.
 
-The Course Planner is switched on after a new installation. If your OpenOlat is not operated by frentix, system administrators switch it on or off themselves in the segment "Settings" with the switch [Module "Course Planner"](#enable_course_planner). When it is switched on, the "Courses" area can also show the products, see [Products in "Courses"](#product_in_my_courses).
+The Course Planner is switched on after a new installation. If your OpenOlat is not operated by frentix, system administrators switch it on or off themselves with the switch [Module "Course Planner"](#enable_course_planner). As long as it is switched off, the page shows only this switch and no segments. When it is switched on, the "Courses" area can also show the products, see [Products in "Courses"](#product_in_my_courses).
 
 [To the top of the page ^](#module_course_planner)
 
@@ -38,7 +38,7 @@ The Course Planner is switched on after a new installation. If your OpenOlat is 
 
 ## Settings {: #tab_course_planner}
 
-In the segment "Settings", system administrators switch on the Course Planner and define the presets with which new courses and implementations start.
+Under "Settings", system administrators switch on the Course Planner and define the presets with which new courses and implementations start.
 
 Five entry points open the same list of products and implementations, called "Educational products" in the user interface:
 

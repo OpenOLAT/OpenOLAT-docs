@@ -266,36 +266,26 @@ In the same tab, under "Settings", you use "Booking" to determine whether you ca
 
 The usage of a course defines whether the course keeps members of its own or whether the Course Planner manages them. You can find it in every course under:<br>
 `Course > Administration > Settings > Tab "Share" > Section "Usage"`<br>
-The "Change" button opens the "Change usage" dialog. A course knows three usages:
+Course owners, learning resource managers and administrators can open the settings. The "Change" button opens the "Change usage" dialog. A course knows three usages:
 
 - **Standalone**: The course manages its members itself. It does not appear in the "Select course" dialog of an implementation.
 - **Use in Course Planner**: for courses that you add directly to an implementation. The members come from the implementation; in the course itself you only manage the owners.
-- **Template**: for course templates from which the Course Planner instantiates a course of its own for every implementation (see [step 10](#automatic_course_creation)). A template has no participants.
+- **Template**: for course templates from which the Course Planner creates a course of its own for every implementation (see [step 10](#automatic_course_creation)). A template has no participants.
 
 The dialog shows the present value under "Current usage" at the top and, below it under "Change usage to", the other usages to choose from.
 
 ![In the Change usage dialog of a standalone course, you choose Use in Course Planner so that the course appears in the Select course dialog of an implementation](assets/course_planner_course_share_embedding1_v2_en.png){ class="shadow lightbox" title="Change usage dialog · 2026.10.09" }
 
-!!! info "What does the usage «Use in Course Planner» do?"
+**Substep 1: Open the course**<br>
+In the **authoring area**, open one after the other the courses that you want to add to the implementations of your product. You can also open a course that is already in an implementation via the **"Content" tab** of that implementation.
 
-    With the usage "Use in Course Planner", participants are managed by the Course Planner and no longer in the course's member management. If members were added directly in the course, this would result in duplication (member directly in the course **and** member in the product). For this reason, with this usage the member management in the course itself is restricted to the course owners who can edit the course.
-
-
-**Substep 1, Variant A**<br>
-In the Course Planner, all courses used in an implementation can be viewed and added in the **"Content" tab** of an implementation (see [step 7](#add_content)).
-
-You can select a course directly there and make the settings described above for the usage.
-
-**Substep 1, Variant B**<br>
-Go to the **authoring area** and select the courses that you want to include in your product one by one.
-
-**Substep 2**<br>
+**Substep 2: Choose the usage**<br>
 In the course, under `Course > Administration > Settings > Tab "Share"`, select **Use in Course Planner** as the usage.
 
 ![In the Share tab of the course settings, the Usage section shows that the course is set to Use in Course Planner, you switch the usage with the Change button](assets/course_planner_course_share_embedding2_v2_en.png){ class="shadow lightbox" title="Share tab of the course settings · 2026.10.09" }
 
 
-The method described for specifying the usage also serves for verification. If a course with the usage "Standalone" is already part of an implementation, its "Share" tab shows a warning message: this usage is not recommended for courses in the Course Planner.
+In the "Share" tab, you can also check the usage later. If a course with the usage "Standalone" is already part of an implementation, its "Share" tab shows a warning message: this usage is not recommended for courses in the Course Planner.
 
 In the "Select course" dialog of the implementation, a course without the usage "Use in Course Planner" does not appear at all. If a course is missing from the list, check its usage first (see [step 7](#add_course_dialog)).
 
@@ -305,8 +295,8 @@ You can find more about the Usage section in the user manual under:<br>
 !!! tip "Tip"
 
     If the Course Planner is used extensively, it is advisable to set the usage for new courses in the system administration to "Use in Course Planner".<br>
-    Please contact your system administration for assistance.<br>
-    The default setting "Usage for new courses" can be found under: `Administration > Modules > Course Planner > Tab "Settings"`
+    Please contact your system administrator for this.<br>
+    System administrators find the default setting "Usage for new courses" under: `Administration > Modules > Course Planner > Segment "Settings"`
 
 ### If the usage cannot be changed {: #embedding_locked}
 

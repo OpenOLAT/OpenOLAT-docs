@@ -138,7 +138,7 @@ Sie können mehrere Angebote erstellen. Sie können z.B. für eine bestimmte Org
 
 ## Der Katalogaufbau {: #catalog_structure}
 
-Die Gestaltung des Katalogs wird einerseits durch die Angebote der Besitzer:innen bestimmt und andererseits durch die Vorgaben der Systemadministrator:innen.
+Zwei Rollen richten den Katalog ein: Systemadministrator:innen schaffen die Vorgaben, etwa die Fachbereiche und Organisationen. Besitzer:innen eines Kurses ordnen ihn den Fachbereichen zu und erstellen die Angebote, mit denen er im Katalog erscheint.
 
 Besitzer:innen des Kurses:
 
@@ -155,12 +155,10 @@ Systemadministrator:innen in der System-Administration:
 `Administration > Module > Taxonomie`
 2. Bei Bedarf [Organisationen](../../manual_admin/administration/Modules_Organisations.de.md) anlegen:<br>
 `Administration > Module > Organisationen`
-3. Den Katalog einschalten und die Taxonomie des Katalogs wählen:<br>
-`Administration > Module > Katalog > Tab "Einstellungen"`
-4. Launcher erstellen und den Katalog gestalten:<br>
-`Administration > Module > Katalog > Tab "Startseite"`
-
-Im Katalog V2 werden Abschnitte mit Katalogeinträgen (Kacheln, Karten) als Launcher bezeichnet.
+3. Den Katalog mit der Option "Katalog V2" einschalten und die Taxonomie des Katalogs wählen:<br>
+`Administration > Module > Katalog`
+4. Den Katalog mit Launchern gestalten, den Abschnitten mit Katalogeinträgen auf der Startseite. Das Segment "Startseite" erscheint, sobald "Katalog V2" gewählt ist:<br>
+`Administration > Module > Katalog > Segment "Startseite"`
 
 ![Startseite eines Katalogs mit vier untereinander liegenden Launchern: Willkommenstext, Kategorien, Beliebte Kurse und zuletzt veröffentlichte Ressourcen](assets/katalog_launcher_v1_de.png){ class="shadow lightbox" title="Launcher auf der Startseite des Katalogs" }
 

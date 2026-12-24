@@ -68,42 +68,37 @@ Der Betreuer:innen-Chat während Prüfungen funktioniert unabhängig davon, ob d
 
 ### Wo finde ich die Kommunikationswerkzeuge?
 
-* Wählen Sie im Menü den Test-**Kursbaustein**, der die Prüfung enthält.
-* Als Betreuer:in sehen Sie nach dem Anklicken nicht den Test (wie die Teilnehmer:innen), sondern mehrere Tabs.
-* Wählen Sie den **Tab "Kommunikation"**. Dort finden Sie die Werkzeuge zur Kommunikation zwischen Prüfungsaufsicht (Betreuer:innen) und Prüfungsteilnehmer:innen.
+1. Wählen Sie links im Kursmenü den Kursbaustein "Test", der die Prüfung enthält. Unter dem Titel stehen mehrere Schaltflächen nebeneinander, die Segmente: "Übersicht", "Teilnehmer:innen", "Vorschau" und "Kommunikation", je nach Kurs auch weitere wie "Prüfungsmodus". Ein Klick auf ein Segment wechselt die Ansicht darunter, das aktive Segment ist hervorgehoben.
+2. Wählen Sie das Segment "Kommunikation". Dort erreichen Sie als Betreuer:in die Prüfungsteilnehmer:innen auf zwei Wegen.
 
-Im **oberen Bereich** "Meldung an alle Teilnehmer:innen" erstellen, bearbeiten und verwalten Sie die **Meldungen** an alle Prüfungsteilnehmer:innen, vor und während der Prüfung.
+Im oberen Bereich "Meldung an alle Teilnehmer:innen" erstellen Sie Meldungen an alle Prüfungsteilnehmer:innen, vor und während der Prüfung. Betreuer:innen ändern ihre eigenen Meldungen, Kursbesitzer:innen auch die Meldungen anderer.
 
-Im **unteren Bereich** "Betreuer:innen-Chat" sehen Sie im Überblick die **Chat**-Verläufe (1:1) mit den Prüfungsteilnehmer:innen.
+Im unteren Bereich "Betreuer:innen-Chat" sehen Sie im Überblick die Chats (1:1) mit einzelnen Prüfungsteilnehmer:innen.
 
-![Tab Kommunikation mit den Bereichen Meldung an alle Teilnehmer:innen und Betreuer:innen-Chat, beide noch ohne Einträge](assets/communication_during_exam_coach1_v1_de.png){ class="shadow lightbox" title="Tab Kommunikation im Kursbaustein Test" }
-
-!!! info "Mehrere Betreuer:innen"
-
-    Bei mehreren Betreuer:innen kann jede von ihnen auf eine im Chat gestellte Frage von Prüfungsteilnehmer:innen antworten.
+![Bereiche Meldung an alle Teilnehmer:innen und Betreuer:innen-Chat untereinander, beide noch ohne Einträge](assets/communication_during_exam_coach1_v1_de.png){ class="shadow lightbox" title="Segment Kommunikation im Kursbaustein Test" }
 
 ### Meldung an alle
 
-Meldungen können von Betreuer:innen an alle Prüfungsteilnehmer:innen verschickt werden. Eine neue Meldung legen Sie mit dem Button "Neue Meldung erfassen" an.
+Eine Meldung an alle Prüfungsteilnehmer:innen legen Sie mit dem Button "Neue Meldung erfassen" an.
 
 ![Button Neue Meldung erfassen markiert, darunter die Filter Alle, Geplant, Veröffentlicht und Abgelaufen](assets/communication_during_exam_coach2_v1_de.png){ class="shadow lightbox" title="Bereich Meldung an alle Teilnehmer:innen" }
 
-Eine Meldung kann sofort veröffentlicht und bei den Prüfungsteilnehmer:innen angezeigt werden oder in einem ganz bestimmten Zeitfenster. Unter "Veröffentlichung" wählen Sie dafür "Sofort bis zum Ende des Tages" oder "Individueller Zeitplan" mit Veröffentlichungsdatum und Ablaufdatum. Das Zeitfenster der Veröffentlichung kann auch in der Zukunft liegen, so dass Meldungen vorbereitet werden können.
+Unter "Veröffentlichung" legen Sie fest, wann die Prüfungsteilnehmer:innen die Meldung sehen. "Sofort bis zum Ende des Tages" zeigt sie gleich an. Mit "Individueller Zeitplan" wählen Sie Veröffentlichungsdatum und Ablaufdatum und bereiten Meldungen so auch im Voraus vor.
 
 ![Nachricht an die Prüfungsteilnehmer:innen mit individuellem Zeitplan, Veröffentlichungsdatum und Ablaufdatum](assets/communication_during_exam_coach3_v1_de.png){ class="shadow lightbox" title="Dialog Meldung an alle Teilnehmer:innen" }
 
 ### Fragen einzelner Teilnehmer:innen beantworten
 
 Gehen Fragen von Prüfungsteilnehmer:innen ein, werden diese im unteren Bereich "Betreuer:innen-Chat" aufgelistet.<br>
-Wartet eine Anfrage seit mehr als fünf Minuten auf eine Reaktion, ist die Zeile rot hinterlegt. Ein gelber Hintergrund signalisiert neue Anfragen. Hat eine Betreuer:in bereits reagiert, wird der Hintergrund weiss.
+Neue Anfragen sind gelb hinterlegt. Wartet eine Anfrage seit mehr als fünf Minuten auf eine Reaktion, wird die Zeile rot. Hat eine Betreuer:in bereits reagiert, wird der Hintergrund weiss.
 
-Zum Beantworten klicken Sie in der betroffenen Zeile in der Spalte "Aktion" auf **"Beitreten"**.
+Zum Beantworten klicken Sie in der betroffenen Zeile in der Spalte "Aktion" auf **"Beitreten"**. Es öffnet sich das Chatfenster, dort schreiben Sie Ihre Antwort in das Eingabefeld. Bei Chats, denen Sie bereits beigetreten sind, heisst der Link "Öffnen".
 
-![Zwei Anfragen im Status Angefragt, die ältere rot und die neue gelb hinterlegt, je mit dem Link Beitreten in der Spalte Aktion](assets/communication_during_exam_coach_answer_chat1_v1_de.png){ class="shadow lightbox" title="Bereich Betreuer:innen-Chat im Tab Kommunikation" }
+![Zwei Anfragen im Status Angefragt, die ältere rot und die neue gelb hinterlegt, je mit dem Link Beitreten in der Spalte Aktion](assets/communication_during_exam_coach_answer_chat1_v1_de.png){ class="shadow lightbox" title="Bereich Betreuer:innen-Chat im Segment Kommunikation" }
 
 
-Bei mehreren Betreuer:innen entscheidet jede Betreuer:in selbst, ob sie einem Chat beitritt.<br>
-Welche Betreuer:innen gerade im Chat mit einer Prüfungsteilnehmer:in sind, sehen alle Betreuer:innen (Prüfungsaufsicht) in der Spalte "Betreuer:in".
+Bei mehreren Betreuer:innen kann jede auf eine Frage antworten und entscheidet selbst, ob sie einem Chat beitritt.<br>
+Die Spalte "Betreuer:in" zeigt allen Betreuer:innen, wer einem Chat beigetreten ist.
 
 ![Spalte Betreuer:in markiert, sie nennt je Chat die beigetretenen Betreuer:innen, bei einem der Chats zwei Personen](assets/communication_during_exam_coach_several_v1_de.png){ class="shadow lightbox" title="Liste der Chats im Bereich Betreuer:innen-Chat" }
 
@@ -111,9 +106,9 @@ Welche Betreuer:innen gerade im Chat mit einer Prüfungsteilnehmer:in sind, sehe
 
 ### Als Betreuer:in Kontakt zu Einzelpersonen aufnehmen
 
-Wenn Sie als Betreuer:in während der Prüfung von sich aus zu einer **Einzelperson** Kontakt aufnehmen wollen, verwenden Sie den **Chat**. Klicken Sie auf den Button "Teilnehmer:innen hinzufügen".
+Wenn Sie als Betreuer:in während der Prüfung von sich aus zu einer **Einzelperson** Kontakt aufnehmen wollen, verwenden Sie den **Chat**. Klicken Sie auf den Button "Teilnehmer:innen hinzufügen" und wählen Sie eine Person, die den Test gerade bearbeitet. Sie erscheint danach in der Liste der Chats. Mit "Beitreten" öffnen Sie dort das Chatfenster und schreiben ihr.
 
-![Button Teilnehmer:innen hinzufügen über der noch leeren Liste der Chats markiert](assets/communication_during_exam_coach_add_chat1_v1_de.png){ class="shadow lightbox" title="Button Teilnehmer:innen hinzufügen im Tab Kommunikation" }
+![Button Teilnehmer:innen hinzufügen über der noch leeren Liste der Chats markiert](assets/communication_during_exam_coach_add_chat1_v1_de.png){ class="shadow lightbox" title="Button Teilnehmer:innen hinzufügen im Segment Kommunikation" }
 
 
 
@@ -207,11 +202,11 @@ Hat die Kursbesitzer:in Anfragen von Teilnehmer:innen zugelassen, erscheint bei 
 
     Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Einstellung "Betreuer:innen-Chat".
 
-Damit Betreuer:innen aus dem Betreuer:innen-Chat eine Videokonferenz starten können, geben Systemadministrator:innen BigBlueButton oder Microsoft Teams für den Betreuer:innen-Chat frei. Eines der beiden Module genügt, es muss dabei selbst eingeschaltet sein. Aktivieren Sie dafür in der System-Administration unter "Aktivieren für" die Option "Betreuer:innen-Chat":<br>
-`Administration > Externe Werkzeuge > BigBlueButton > Tab "Konfiguration"`<br>
-`Administration > Externe Werkzeuge > Microsoft Teams > Tab "Konfiguration"`
+Damit Betreuer:innen aus dem Betreuer:innen-Chat eine Videokonferenz starten können, geben Systemadministrator:innen BigBlueButton oder Microsoft Teams für den Betreuer:innen-Chat frei. Eines der beiden Module genügt, es muss eingeschaltet sein. Wählen Sie in der System-Administration unter "Aktivieren für" die Option "Betreuer:innen-Chat" (im Bild noch "Chat-Prüfung"):<br>
+`Administration > Externe Werkzeuge > BigBlueButton > Segment "Konfiguration"`<br>
+`Administration > Externe Werkzeuge > Microsoft Teams > Segment "Konfiguration"`
 
-![Option Chat-Prüfung unter Aktivieren für markiert, links im Menü Externe Werkzeuge der Eintrag BigBlueButton](assets/communication_during_exam_admin1_v1_de.png){ class="shadow lightbox" title="Tab Konfiguration im Modul BigBlueButton" }
+![Option Chat-Prüfung unter Aktivieren für markiert, links im Menü Externe Werkzeuge der Eintrag BigBlueButton](assets/communication_during_exam_admin1_v1_de.png){ class="shadow lightbox" title="Segment Konfiguration im Modul BigBlueButton" }
 
 Die übrigen Einstellungen der beiden Module beschreiben die Seiten [Modul BigBlueButton](../../manual_admin/administration/BigBlueButton_module.de.md#tab_config) und [Modul Microsoft Teams](../../manual_admin/administration/Teams_module.de.md#activate_for).
 

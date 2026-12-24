@@ -52,13 +52,13 @@ Für eine bewertete Prüfung nutzen Sie weiterhin den [Kursbaustein Test](../../
 
 !!! info "frentix-Kund:innen"
 
-    Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Einstellungen in den Tabs "KI-Anbieter", "KI-Funktionen" und "KI-Verarbeitungs-Pools".
+    Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Einstellungen in den Segmenten "KI-Anbieter", "KI-Funktionen" und "KI-Verarbeitungs-Pools".
 
-Die Freitextfrage im Quiz erscheint nur, wenn die KI-Funktion "Essay-Bewertung" in der System-Administration aktiviert ist. Die Einstellung prüft eine Person mit der Rolle Systemadministrator:in. Für die Aktivierung wenden Sie sich an Ihre Organisation.
+Die Freitextfrage im Quiz erscheint nur, wenn die KI-Funktion "Essay-Bewertung" in der System-Administration aktiviert ist. Wenden Sie sich dafür an Ihre Systemadministrator:in. Als Systemadministrator:in prüfen Sie die Einstellung so:
 
-1. Öffnen Sie als Systemadministrator:in die System-Administration: `Administration > Externe Werkzeuge > KI-Modul`.
-2. Wählen Sie den Tab "KI-Funktionen".
-3. Prüfen Sie die Funktion "Essay-Bewertung": Der Schalter "Funktion aktivieren" steht auf "EIN", ein KI-Anbieter und ein Sprachmodell sind gewählt. Den Anbieter richten Sie vorher im Tab [KI-Anbieter](../../manual_admin/administration/External_Tools_AI.de.md#ai_provider) ein.
+1. Öffnen Sie die System-Administration: `Administration > Externe Werkzeuge > KI-Modul`.
+2. Wählen Sie das Segment "KI-Funktionen".
+3. Prüfen Sie die Funktion "Essay-Bewertung": Der Schalter "Funktion aktivieren" steht auf "EIN", ein KI-Anbieter und ein Sprachmodell sind gewählt. Den Anbieter richten Sie vorher im Segment ["KI-Anbieter"](../../manual_admin/administration/External_Tools_AI.de.md#ai_provider) ein.
 4. Für [erzeugte Fragen](#import) prüfen Sie zusätzlich die Funktion "Essay-Fragen-Generator": Nur mit ihr bietet der Import den Schalter "KI-generiertes Quiz hinzufügen" an. Multiple-Choice-Fragen entstehen beim Import nur, wenn auch die Funktion "MC-Fragen-Generator" eingerichtet ist. Der Button "KI-Fragen" im Fragenpool erscheint ebenfalls nur mit der Funktion "MC-Fragen-Generator".
 
 Zwei Grenzwerte der Funktion "Essay-Bewertung" wirken direkt auf Lernende und Autor:innen:
@@ -180,9 +180,17 @@ Je offener die Frage, desto wichtiger sind Korrekturhinweise und Bewertungskrite
 
 ## Die Ansicht der Lernenden {: #learner_view}
 
-Beim Start des Quiz fragt OpenOlat die Lernenden im Dialog "KI-Korrektur", ob die KI ihre Freitextantworten korrigieren darf: "Einmal erlauben", "Immer erlauben" oder "Jetzt nicht". Das KI-Feedback ist eine Rückmeldung für die Lernenden, Punkte und Bestanden-Status bleiben davon unberührt. Ohne Erlaubnis beantworten Lernende die Frage wie gewohnt, es erscheint nur kein KI-Feedback. "Immer erlauben" speichert die Wahl im Tab "KI-Einstellungen" der persönlichen Einstellungen, danach erscheint der Dialog nicht mehr. Nach "Einmal erlauben" oder "Jetzt nicht" fragt OpenOlat beim nächsten Durchgang durch das Quiz erneut, etwa nach "Neuer Versuch". Im Tab "KI-Einstellungen" ändern Lernende ihre Wahl jederzeit: "Aus" schaltet das KI-Feedback ab, "Vorgabe (ein)" oder "Vorgabe (aus)" übernimmt wieder die Vorgabe der Administration, und OpenOlat fragt wieder beim Start. Details beschreibt der Abschnitt "Einwilligung zur KI-Korrektur" auf der Seite [Content Editor: Quiz und KI-Feedback](../../manual_user/basic_concepts/Content_Editor/Editor_Quiz.de.md#ai_consent).
+Beim Start des Quiz fragt OpenOlat die Lernenden im Dialog "KI-Korrektur", ob die KI ihre Freitextantworten korrigieren darf. Das KI-Feedback ist eine Rückmeldung für die Lernenden, Punkte und Bestanden-Status bleiben davon unberührt. Lernende haben drei Möglichkeiten:
 
-1. Lernende starten das Quiz auf der Seite und beantworten die Freitextfrage im Eingabefeld. Hat die KI die Frage erzeugt, über den Import oder über "KI-Fragen" im Fragenpool, endet der Fragetext mit "Hinweise zur Bearbeitung": die erwartete Länge, die Anzahl der Schlüsselkonzepte und die Bereiche, nach denen bewertet wird. Eine von Hand erstellte Frage hat diesen Block nicht. Der Block ist Teil des Fragetexts, Sie können ihn also im Feld "Frage" anpassen oder entfernen. Der Zähler zeigt die Anzahl Wörter und, falls ein Maximum gesetzt ist, das erlaubte Maximum.
+- "Einmal erlauben": Das KI-Feedback erscheint in diesem Durchgang. Beim nächsten, etwa nach "Neuer Versuch", fragt OpenOlat erneut.
+- "Immer erlauben": OpenOlat speichert die Wahl, das KI-Feedback erscheint künftig ohne Rückfrage.
+- "Jetzt nicht": Lernende beantworten die Frage in diesem Durchgang ohne KI-Feedback. Beim nächsten fragt OpenOlat erneut.
+
+Ihre gespeicherte Wahl ändern Lernende jederzeit unter:<br>
+`Persönliches Menü > Einstellungen > Segment "KI-Einstellungen"`<br>
+"Aus" schaltet das KI-Feedback ab. Mit "Vorgabe" fragt OpenOlat beim Start des Quiz wieder. In Klammern steht dort, ob die Administration das KI-Feedback standardmässig ein- oder ausgeschaltet hat. Details beschreibt der Abschnitt "Einwilligung zur KI-Korrektur" auf der Seite [Content Editor: Quiz und KI-Feedback](../../manual_user/basic_concepts/Content_Editor/Editor_Quiz.de.md#ai_consent).
+
+1. Lernende starten das Quiz auf der Seite und beantworten die Freitextfrage im Eingabefeld. Der Zähler zeigt die Anzahl Wörter und, falls ein Maximum gesetzt ist, das erlaubte Maximum. Bei Fragen, die Sie mit KI erzeugt haben, endet der Fragetext mit dem Block "Hinweise zur Bearbeitung". Er nennt die erwartete Länge, die Anzahl der Schlüsselkonzepte und die Bereiche, nach denen bewertet wird. Als Autor:in passen Sie den Block im Feld "Frage" an oder entfernen ihn.
 2. Mit **"Überprüfen"** senden die Lernenden die Antwort ab. Während die KI arbeitet, erscheint der Hinweis "Wartet auf KI-Korrektur". Dauert es länger, bittet OpenOlat darum, die Seite offen zu lassen: Das Feedback erscheint auf der offenen Seite. Danach führt "Weiter" zur nächsten Frage.
 
 ![Die Freitextfrage mit Hinweisen zur Bearbeitung, Eingabefeld, Wortzähler und dem Button Überprüfen](assets/ai_essay_ai_review_v1_de.png){ class="shadow lightbox" title="Lernendenansicht des Quiz auf einer Kursseite" }

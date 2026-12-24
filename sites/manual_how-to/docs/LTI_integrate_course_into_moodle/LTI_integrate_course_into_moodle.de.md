@@ -28,7 +28,7 @@ Damit die Benutzer:innen der Moodle-Plattform von ihrem System aus auf den OpenO
 
 ## Voraussetzungen {: #conditions}
 
-Für die Konfiguration muss ein Administrator-Zugang in beiden Systemen gewährleistet sein. In OpenOlat öffnet die Rolle Systemadministrator:in die System-Administration, in der die externe Plattform erfasst wird. Wer einen Kurs über LTI freigeben darf, legt die System-Administration im Tab "Konfiguration" unter `Administration > Externe Werkzeuge > LTI` fest. Konfigurieren Sie am besten beide Systeme gleichzeitig, weil bestimmte Dialoge in beiden Systemen direkt nacheinander auszufüllen sind.
+Für die Konfiguration brauchen Sie in beiden Systemen einen Administrator-Zugang. In OpenOlat ist das die Rolle Systemadministrator:in. Mit ihr öffnen Sie die System-Administration, in der Sie die externe Plattform erfassen. Wer einen Kurs über LTI freigeben darf, legen Systemadministrator:innen dort ebenfalls fest: `Administration > Externe Werkzeuge > LTI > Segment "Konfiguration"`. Konfigurieren Sie am besten beide Systeme gleichzeitig, weil bestimmte Dialoge in beiden Systemen direkt nacheinander auszufüllen sind.
 
 [Zum Seitenanfang ^](#LTI_integrate_course_into_moodle)
 
@@ -87,24 +87,32 @@ Nach dem Speichern können Sie weitere Details in der Übersicht über den Detai
 LTI 1.3 verwalten Sie in der System-Administration von OpenOlat unter folgendem Pfad:<br>
 `Administration > Externe Werkzeuge > LTI`
 
-![Eingeschaltetes Modul LTI 1.3 mit Plattform-ID und Organisation, darunter die Rollen, die ein Deployment hinzufügen dürfen](assets/LTI_integrate_course_into_moodle-setup5_v2_de.png){ class="shadow lightbox" title="Tab Konfiguration der LTI-Administration" }
+Prüfen Sie zuerst im Segment "Konfiguration" zwei Einstellungen:
 
-Im Tab "Externe Plattformen" erfassen Sie die Moodle-Instanz mit dem Button "Neue externe Plattform":
+- Das Modul "LTI 1.3" ist eingeschaltet.
+- Die Rolle der Person, die den Kurs freigibt, darf ein Deployment hinzufügen. Ein Deployment verbindet den Kurs mit der Moodle-Instanz, Sie legen es in [Schritt 3](#setup_step3) an.
+
+![Eingeschaltetes Modul LTI 1.3 mit Plattform-ID und Organisation, darunter die Rollen, die ein Deployment hinzufügen dürfen](assets/LTI_integrate_course_into_moodle-setup5_v2_de.png){ class="shadow lightbox" title="Segment Konfiguration der LTI-Administration" }
+
+Im Segment "Externe Plattformen" erfassen Sie die Moodle-Instanz mit dem Button "Neue externe Plattform":
 
 | Feld					| Bemerkung |
 | --------------------- | ---------------------------------------------- |
 | Name				| Frei definierbar |
+| Benutzer:innen mit E-Mail-Adresse paaren | Standard "Nein": Beim ersten Zugriff aus Moodle legt OpenOlat für jede Person ein neues Konto an. "Ja" verbindet sie mit dem bestehenden Konto, das dieselbe E-Mail-Adresse trägt, siehe [Externe Plattformen](../../manual_admin/administration/LTI_External_platforms.de.md). |
 | Plattform-ID / Issuer	| URL zur Moodle-Instanz |
 | Client-ID				| Client ID aus dem Dialog "Tool configuration details" in Moodle |
-| Öffentlicher Schlüsseltyp | RSA-Schlüssel -> dieser Schlüssel wird anschliessend in der Tool-Konfiguration auf Moodle ergänzt |
+| Anmelde-URL, Umleitungs-URL | Von OpenOlat vorgegeben, nur lesbar. Es sind die Adressen, die Sie in Schritt 1 in Moodle eingetragen haben. |
+| Öffentlicher Schlüsseltyp | RSA-Schlüssel |
+| Öffentlicher Schlüssel | Von OpenOlat erzeugt, nur lesbar |
 | Authorization	 		| Aus Moodle: Authentication request URL |
 | URL für Zugriffstoken	| Aus Moodle: Access token URL |
 | URL des öffentlichen Schlüsselbundes | Aus Moodle: Public Keyset URL |
 
 
-Tragen Sie nach Abschluss des Formulars den öffentlichen Schlüssel auf Moodle in der Tool-Konfiguration ein.
-
 ![Ausgefülltes Formular mit Name, Plattform-ID, Client-ID, öffentlichem Schlüssel und den drei URLs aus Moodle](assets/LTI_integrate_course_into_moodle-setup6_v2_de.png){ class="shadow lightbox" title="Dialog Plattform editieren in OpenOlat" }
+
+Kopieren Sie nach dem Speichern den Inhalt des Felds "Öffentlicher Schlüssel" und fügen Sie ihn in Moodle in der Tool-Konfiguration aus [Schritt 1](#setup_step1) im Feld "Public key" ein.
 
 [Zum Seitenanfang ^](#LTI_integrate_course_into_moodle)
 

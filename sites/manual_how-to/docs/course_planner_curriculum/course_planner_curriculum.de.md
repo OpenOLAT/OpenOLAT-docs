@@ -38,18 +38,25 @@ Diese Anleitung zeigt, in welcher Reihenfolge Sie das im Course Planner aufbauen
 
 ## Welche Planung passt? {: #which_planning}
 
-Nicht jedes Angebot braucht eine Struktur. Wählen Sie die einfachste Planung, die zu Ihrem Angebot passt, dann bleibt die Durchführung übersichtlich. Den Unterschied macht der Elementtyp der Durchführung: Er legt fest, ob die Durchführung Unterelemente hat und wie viele Kurse ein Element trägt.
+Wählen Sie die einfachste Planung, die zu Ihrem Angebot passt, dann bleibt die Durchführung übersichtlich. Den Unterschied macht der Elementtyp der Durchführung: Er legt fest, ob die Durchführung Unterelemente hat und wie viele Kurse ein Element trägt.
 
 | Ihr Angebot | Elementtyp der Durchführung | Kurstemplate | Anleitung |
 |---|---|---|---|
 | Ein Kurs, der mehrmals stattfindet, zum Beispiel jedes Quartal | "Unterelemente" = "Nein", "Inhalt" = "Einzelkurs" | an der Durchführung möglich | [Einen Kurs in mehreren Durchführungen planen](../course_planner_courses/course_planner_courses.de.md) |
 | Mehrere Kurse, die zusammen gebucht werden, ohne Gliederung | "Unterelemente" = "Nein", "Inhalt" = "Kurs-Bundle" | nicht möglich | diese Anleitung, ohne Schritt 4 |
-| Mehrere Kurse, gegliedert wie Semester und Module | "Unterelemente" = "Ja", im Beispiel "Inhalt" = "Kein Inhalt"; die Kurse hängen an den Elementen darunter | an jedem Element mit "Inhalt" = "Einzelkurs" | diese Anleitung, alle Schritte |
+| Mehrere Kurse, gegliedert wie Semester und Module | "Unterelemente" = "Ja"; die Kurse hängen an den Elementen darunter | an jedem Element mit "Inhalt" = "Einzelkurs" | diese Anleitung, alle Schritte |
 
-Ein Kurs-Bundle gibt es auch innerhalb einer Struktur, etwa an einem Modul mit mehreren Kursen. Für die Wahl zählt auch, ob Ihre Kurse aus einem Kurstemplate entstehen sollen. Ein Kurstemplate ist ein Kurs mit dem Verwendungszweck "Template". Aus ihm erstellt der Course Planner für das Element, an dem es hängt, einen eigenen Kurs. Weil jede Durchführung ihre eigenen Elemente hat, erhält jeder Jahrgang seinen eigenen Kurs. Ein Element nimmt ein Kurstemplate nur an, wenn es genau einen Kurs trägt, also mit "Inhalt" = "Einzelkurs". Soll in einem Angebot aus mehreren Kursen jeder Kurs aus einem Kurstemplate entstehen, braucht jeder Kurs ein eigenes Element. Sie wählen dann die Struktur, nicht das Kurs-Bundle. Ein Kurs-Bundle eignet sich für bestehende Kurse, die Sie direkt einbinden.
+Ein Kurstemplate ist ein Kurs mit dem Verwendungszweck "Template". Aus ihm erstellt der Course Planner für das Element, an dem es hängt, einen eigenen Kurs. Weil jede Durchführung ihre eigenen Elemente hat, erhält jeder Jahrgang seinen eigenen Kurs.
+
+Ob bei mehreren Kursen das Kurs-Bundle oder die Struktur passt, hängt davon ab, woher die Kurse kommen:
+
+- **Sie binden bestehende Kurse direkt ein**: Ein Kurs-Bundle genügt.
+- **Jeder Kurs entsteht aus einem Kurstemplate**: Wählen Sie die Struktur. Ein Kurstemplate hängt immer an einem Element mit "Inhalt" = "Einzelkurs", deshalb braucht jeder Kurs sein eigenes Element.
+
+Ein Kurs-Bundle können Sie auch innerhalb einer Struktur verwenden, etwa an einem Modul mit mehreren Kursen.
 
 Die Einstellungen der Elementtypen erklärt das Administrationshandbuch:<br>
-[Tab Elementtypen >](../../manual_admin/administration/Modules_Course_Planner.de.md#tab_element_types)<br>
+[Elementtypen >](../../manual_admin/administration/Modules_Course_Planner.de.md#tab_element_types)<br>
 [Inhalt >](../../manual_admin/administration/Modules_Course_Planner.de.md#content)
 
 Die drei Planungen mit Grafiken erklärt das Benutzerhandbuch:<br>
@@ -70,7 +77,7 @@ Die drei Planungen mit Grafiken erklärt das Benutzerhandbuch:<br>
 
 Damit Sie die Schritte ausführen können, müssen vier Voraussetzungen erfüllt sein:
 
-- **Course Planner eingeschaltet**: Systemadministrator:innen schalten den Course Planner in der System-Administration ein, mit dem Schalter Modul "Course Planner" unter `Administration > Module > Course Planner > Tab "Einstellungen"`.
+- **Course Planner eingeschaltet**: Systemadministrator:innen schalten den Course Planner in der System-Administration ein, mit dem Schalter Modul "Course Planner" unter `Administration > Module > Course Planner`.
 - **Rolle**: Sie haben die Rolle Kursplaner:in oder sind Produktbesitzer:in des Produkts. Autor:innen haben keinen Zugang zum Course Planner, siehe [Wer kann den Course Planner nutzen? >](../../manual_user/area_modules/Course_Planner/index.de.md#users)
 - **Elementtypen**: Es gibt passende Elementtypen für die Durchführung und ihre Elemente (Schritt 1).
 - **Kurse**: Die Kurse tragen den Verwendungszweck "Verwendung im Course Planner", Kurstemplates den Verwendungszweck "Template". Wie Sie den Verwendungszweck festlegen, zeigt [Schritt 6 der Anleitung für einen Kurs in mehreren Durchführungen](../course_planner_courses/course_planner_courses.de.md#embedding).
@@ -83,7 +90,7 @@ Damit Sie die Schritte ausführen können, müssen vier Voraussetzungen erfüllt
 ## Schritt 1: Elementtypen klären {: #element_types}
 
 Die Elementtypen legen fest, was Sie in einer Durchführung bauen können: ob sie Semester und Module enthält, welches Element einen Kurs trägt und wo ein Kurstemplate möglich ist. Elementtypen legen Systemadministrator:innen in der System-Administration an. Klären Sie deshalb vor dem ersten Klick mit Ihrer Systemadministrator:in, welche Typen es gibt und welche Sie brauchen. Die Typen stehen unter:<br>
-`Administration > Module > Course Planner > Tab "Elementtypen"`
+`Administration > Module > Course Planner > Segment "Elementtypen"`
 
 Für einen Lehrgang mit Semestern und Modulen genügen drei Typen, zum Beispiel:
 
@@ -95,7 +102,7 @@ Für einen Lehrgang mit Semestern und Modulen genügen drei Typen, zum Beispiel:
 
 Jede Einstellung wirkt später in der Durchführung:
 
-- **Verwendung als**: Ein Typ für die Durchführung selbst braucht "Durchführung", ein Typ für Semester und Module "Element". Der Wert ergibt sich aus dem Button, mit dem die Systemadministrator:in den Typ anlegt: "Typ für Durchführung erstellen" oder "Typ für Element erstellen". Ändern lässt er sich danach nicht.
+- **Verwendung als**: Ein Typ für die Durchführung selbst braucht "Durchführung", ein Typ für Semester und Module "Element". Die Systemadministrator:in legt den Wert beim Erstellen des Typs endgültig fest.
 - **Unterelemente**: Nur mit "Ja" zeigt eine Durchführung oder ein Element das Tab "Struktur" und nimmt Unterelemente auf.
 - **Inhalt**: Mit "Kein Inhalt" trägt das Element keinen Kurs und dient nur der Gliederung, sein Tab "Kursinhalt" erscheint nicht. Diesen Wert gibt es nur bei "Unterelemente" = "Ja". Ein Element mit "Einzelkurs" trägt genau einen Kurs, und nur dort gibt es den Button "Kurstemplate hinzufügen". Ein Element mit "Kurs-Bundle" trägt mehrere Kurse, aber kein Kurstemplate.
 - **Elternelemente und Kindelemente**: Hier legt die Systemadministrator:in fest, welche Typen unter welchem Typ stehen dürfen. Das Feld "Kindelemente" erscheint nur bei "Unterelemente" = "Ja", das Feld "Elternelemente" nur bei Typen mit "Verwendung als" = "Element". Nur die erlaubten Typen bietet die Durchführung später zum Erstellen an (Schritt 4).

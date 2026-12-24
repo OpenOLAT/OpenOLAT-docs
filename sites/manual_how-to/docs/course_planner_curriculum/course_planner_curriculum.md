@@ -38,18 +38,25 @@ This guide shows the order in which you build this in the Course Planner. The or
 
 ## Which planning fits? {: #which_planning}
 
-Not every offering needs a structure. Choose the simplest planning that fits your offering, then the implementation stays clear. The difference lies in the element type of the implementation: it determines whether the implementation has sub-elements and how many courses an element carries.
+Choose the simplest planning that fits your offering, then the implementation stays clear. The difference lies in the element type of the implementation: it determines whether the implementation has sub-elements and how many courses an element carries.
 
 | Your offering | Element type of the implementation | Course template | Guide |
 |---|---|---|---|
 | One course that takes place several times, for example every quarter | "Subelements" = "No", "Content" = "Single course" | possible on the implementation | [Plan a course in several implementations](../course_planner_courses/course_planner_courses.md) |
 | Several courses that are booked together, without structure | "Subelements" = "No", "Content" = "Course bundle" | not possible | this guide, without step 4 |
-| Several courses, structured like semesters and modules | "Subelements" = "Yes", in the example "Content" = "No content"; the courses are attached to the elements below | on every element with "Content" = "Single course" | this guide, all steps |
+| Several courses, structured like semesters and modules | "Subelements" = "Yes"; the courses are attached to the elements below | on every element with "Content" = "Single course" | this guide, all steps |
 
-A course bundle also exists within a structure, for example on a module with several courses. The choice also depends on whether your courses are to be created from a course template. A course template is a course with the usage "Template". From it, the Course Planner creates a separate course for the element it is attached to. Because each implementation has its own elements, each intake receives its own course. An element only accepts a course template if it carries exactly one course, that is with "Content" = "Single course". If, in an offering of several courses, each course is to be created from a course template, each course needs its own element. You then choose the structure, not the course bundle. A course bundle is suitable for existing courses that you add directly.
+A course template is a course with the usage "Template". From it, the Course Planner creates a separate course for the element it is attached to. Because each implementation has its own elements, each intake receives its own course.
+
+Whether the course bundle or the structure fits for several courses depends on where the courses come from:
+
+- **You add existing courses directly**: A course bundle is enough.
+- **Each course is created from a course template**: Choose the structure. A course template is always attached to an element with "Content" = "Single course", so each course needs its own element.
+
+You can also use a course bundle within a structure, for example on a module with several courses.
 
 The administration manual explains the settings of the element types:<br>
-[Tab Element types >](../../manual_admin/administration/Modules_Course_Planner.md#tab_element_types)<br>
+[Element types >](../../manual_admin/administration/Modules_Course_Planner.md#tab_element_types)<br>
 [Content >](../../manual_admin/administration/Modules_Course_Planner.md#content)
 
 The user manual explains the three types of planning with diagrams:<br>
@@ -70,7 +77,7 @@ The user manual explains the three types of planning with diagrams:<br>
 
 To carry out the steps, four conditions must be met:
 
-- **Course Planner switched on**: System administrators switch on the Course Planner in the system administration, with the switch Module "Course Planner" under `Administration > Modules > Course Planner > Tab "Settings"`.
+- **Course Planner switched on**: System administrators switch on the Course Planner in the system administration, with the switch Module "Course Planner" under `Administration > Modules > Course Planner`.
 - **Role**: You have the role Course planner or you are a product owner of the product. Authors have no access to the Course Planner, see [Who can use the Course Planner? >](../../manual_user/area_modules/Course_Planner/index.md#users)
 - **Element types**: Suitable element types exist for the implementation and its elements (step 1).
 - **Courses**: The courses have the usage "Use in Course Planner", course templates the usage "Template". How you set the usage is shown in [step 6 of the guide for a course in several implementations](../course_planner_courses/course_planner_courses.md#embedding).
@@ -83,7 +90,7 @@ To carry out the steps, four conditions must be met:
 ## Step 1: Clarify the element types {: #element_types}
 
 The element types determine what you can build in an implementation: whether it contains semesters and modules, which element carries a course and where a course template is possible. System administrators create element types in the system administration. So before the first click, clarify with your system administrator which types exist and which ones you need. The types are under:<br>
-`Administration > Modules > Course Planner > Tab "Element types"`
+`Administration > Modules > Course Planner > Segment "Element types"`
 
 For a program with semesters and modules, three types are enough, for example:
 
@@ -95,7 +102,7 @@ For a program with semesters and modules, three types are enough, for example:
 
 Each setting takes effect later in the implementation:
 
-- **For use as**: A type for the implementation itself needs "Implementation", a type for semesters and modules "Element". The value results from the button the system administrator uses to create the type: "Create type for implementation" or "Create type for element". It cannot be changed afterwards.
+- **For use as**: A type for the implementation itself needs "Implementation", a type for semesters and modules "Element". The system administrator sets the value permanently when creating the type.
 - **Subelements**: Only with "Yes" does an implementation or an element show the "Structure" tab and accept sub-elements.
 - **Content**: With "No content", the element carries no course and only serves to structure, its "Content" tab does not appear. This value only exists with "Subelements" = "Yes". An element with "Single course" carries exactly one course, and only there is the "Add course template" button available. An element with "Course bundle" carries several courses, but no course template.
 - **Parent elements and child elements**: Here the system administrator determines which types may stand below which type. The field "Child elements" only appears with "Subelements" = "Yes", the field "Parent elements" only for types with "For use as" = "Element". The implementation later offers only the permitted types for creation (step 4).
