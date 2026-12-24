@@ -10,9 +10,11 @@ As a course owner you see the assessments of all participants of the course, as 
 
 The "Assessment orders" button is seen by owners and coaches of a course or another learning resource and by correctors of a test. The section [Who sees which button?](Coaching/Who_Sees_What.md#visibility) shows the exact conditions of all buttons.
 
-In the tab "Open reviews", each row is a piece of work that is waiting for an assessment. "Assess" opens the assessment form.
+Several buttons appear side by side above the list: the segments "Open reviews", "Open levels/gradings" and "Reviews to release". People who are entered as correctors of a test see the segment "Grading assignments". The active segment is highlighted, and a click on another one switches the list below.
 
-![Per open review Last name, First name, Coach, Course name, Course element, Last user update and the link Assess](assets/coaching_assessment_orders_open_assessments_v2_en.png){ class="shadow lightbox" title="Tab Open reviews under Assessment orders · 2026.12.09" }
+In the segment "Open reviews", each row is a piece of work that is waiting for an assessment. "Assess" opens the assessment form.
+
+![Per open review Last name, First name, Coach, Course name, Course element, Last user update and the link Assess](assets/coaching_assessment_orders_open_assessments_v2_en.png){ class="shadow lightbox" title="Segment Open reviews under Assessment orders · 2026.12.09" }
 
 ---
 
@@ -30,15 +32,15 @@ Three terms appear on this page. They refer to different things:
 
 ### Creating assessment orders {: #create_assessment_orders}
 
-Course owners create assessment orders at the course element: they set it to manual assessment. As soon as a participant then completes their work, OpenOlat creates the assessment order and shows it in the matching tab. Coaches and correctors work on the open orders from all their courses under `Coaching > Assessment orders`.
+Course owners set the course element to manual assessment, the links below the image lead to the settings. As soon as a participant then completes their work, OpenOlat creates the assessment order and shows it in the matching segment. Coaches and correctors work on the open orders from all their courses under `Coaching > Assessment orders`.
 
-Whoever works on an order usually does not set it up. Coaches without ownership only reach the course editor if they have been granted the "Course editor" right in the [Rights area of the members management](../learningresources/Members_management.md#section_rights). The owners of the test set up the correction workflow, correctors only work on the orders that are assigned to them.
+Coaches without ownership reach the course editor if they have been granted the "Course editor" right in the [Rights area of the members management](../learningresources/Members_management.md#section_rights).
 
-The four tabs are not four kinds of orders. The first three show the assessment of a person at different points of its process: to be assessed, grade to be assigned, to be released. The fourth tab shows the grading assignments: test submissions that a corrector entered in the correction workflow corrects. The correction workflow only exists for tests. Other course elements, for example a task, therefore do not create grading assignments.
+The first three segments show the assessment of a person at different points of its process: to be assessed, grade to be assigned, to be released. The fourth segment shows the grading assignments. They are created for tests that have a [correction workflow](../learningresources/Test_correction_workflow.md): the owners of the test enter correctors there, and OpenOlat assigns the test submissions to them.
 
-The tabs "Open reviews", "Open levels/gradings" and "Reviews to release" are seen by course owners for all participants of the course, and by coaches for the people they coach. The tab "Grading assignments" is seen by the people who are entered as correctors in the correction workflow.
+The image shows which setting fills which segment:
 
-![Four settings lead to the four tabs, plus two further ways to an order](assets/coaching_assessment_orders_create_v1_en.svg){ class="shadow lightbox" title="Where the assessment orders come from" }
+![Four settings lead to the four segments, plus two further ways to an order](assets/coaching_assessment_orders_create_v1_en.svg){ class="shadow lightbox" title="Where the assessment orders come from" }
 
 The pages on which owners make the respective setting:
 
@@ -47,18 +49,18 @@ The pages on which owners make the respective setting:
 * **Reviews to release**: [Set up a test](../learningresources/Course_Element_Test/Test_Setup.md#section_correction), [Course settings, section Assessment rights](../learningresources/Course_Settings_Assessment/index.md#section_assessment_rights)
 * **Grading assignments**: [Test: Correction workflow](../learningresources/Test_correction_workflow.md)
 
-The course element must be assessable and set to manual assessment, which means points or "Passed" are set at the course element. If the correction of a test is set to "Automatic", OpenOlat evaluates the test itself and releases the result immediately; the same applies to the assignment "Automatically on score change" for levels and grading.
+The prerequisite is an assessable course element that is set to manual assessment. If the correction of a test is set to "Automatic", OpenOlat evaluates the test itself and releases the result immediately. If the assignment of levels/grading is set to "Automatically on score change", OpenOlat sets the grade itself.
 
-Two further ways lead to an assessment order:
+Two actions bring an order back into the list or to a specific person:
 
-* **Reopen assessment**: With the button "Reopen assessment" in the [assessment form](../learningresources/The_assessment_form.md) the status returns to "To review". The row then appears again in the tab "Open reviews".
-* **Assignment coaches/participants**: In the [Course Element "Task"](../learningresources/Course_Element_Task/Task_Setup.md#coach_assignment_table) course owners assign a coach to each participant. That person is notified and finds their orders via the filter "Assigned to me".
+* **Reopen assessment**: With the button "Reopen assessment" in the [assessment form](../learningresources/The_assessment_form.md) the status returns to "To review". The row then appears again in the segment "Open reviews".
+* **Assignment coaches/participants**: In the [Course Element "Task"](../learningresources/Course_Element_Task/Task_Setup.md#coach_assignment_table) course owners assign a coach to each participant. That person is notified and finds their orders in the segment "Open reviews" via the filter "Assigned to me".
 
 [To the top of the page ^](#assessment_orders)
 
 ---
 
-### Tab Open reviews [:octicons-tag-16:{ title="from Release 16.1 (OO-5851)" }](https://track.frentix.com/issue/OO-5851) {: #tab_open_assessments}
+### Open reviews [:octicons-tag-16:{ title="from Release 16.1 (OO-5851)" }](https://track.frentix.com/issue/OO-5851) {: #tab_open_assessments}
 
 Here you have access to all course elements that still need to be assessed. These can be sorted according to the columns and then selected and assessed individually. Clicking on the "Assess" link takes you to the corresponding assessment form.
 
@@ -72,7 +74,7 @@ With the filter "Assigned to me" you limit the list to the orders that are assig
 
 ---
 
-### Tab Open levels/gradings [:octicons-tag-16:{ title="from Release 16.2 (OO-6009)" }](https://track.frentix.com/issue/OO-6009) {: #tab_open_classifications_scores}
+### Open levels/gradings [:octicons-tag-16:{ title="from Release 16.2 (OO-6009)" }](https://track.frentix.com/issue/OO-6009) {: #tab_open_classifications_scores}
 
 Here you find all course elements that have already been assessed but for which the manual assignment to a rating scale or rating system has not yet been completed.
 
@@ -84,32 +86,41 @@ Coaches without ownership see the row and assign the grade as long as the option
 
 ---
 
-### Tab Reviews to release {: #tab_assessments_to_be_released}
+### Reviews to release {: #tab_assessments_to_be_released}
 
-Here you find all assessments that are not yet visible to the participants and still need to be released.
+Here you find all finalized assessments that are waiting to be released. Once released, the participants see their assessment.
 
-In this tab, it is also possible to select all course elements and release them all at once.
+In this segment, you can also release several assessments at once: select the rows and click "Release" above the list.
 
-For a test, the field "Release assessment" in the [section Correction](../learningresources/Course_Element_Test/Test_Setup.md#section_correction) controls whether OpenOlat releases the assessment itself once the correction is completed. For all other manually assessed course elements, the course option "release assessment" decides. The same option gives coaches without ownership access to this tab. It is switched on by default. In learning path courses, course owners switch it off or on in the [section Assessment rights](../learningresources/Course_Settings_Assessment/index.md#section_assessment_rights); conventional courses do not have this section.
+When an assessment appears here depends on the course element:
+
+* **Test**: The field "Release assessment" in the [section Correction](../learningresources/Course_Element_Test/Test_Setup.md#section_correction) controls whether OpenOlat releases the assessment itself once the correction is completed.
+* **All other manually assessed course elements**: Here, the course option "release assessment" decides.
+
+Coaches without ownership see the assessments of a course in this segment and release them as long as the course option "release assessment" is switched on. This is the default. In learning path courses, course owners switch the option off or on in the [section Assessment rights](../learningresources/Course_Settings_Assessment/index.md#section_assessment_rights). In conventional courses, coaches can always release assessments.
 
 [To the top of the page ^](#assessment_orders)
 
 ---
 
 
-### Tab Grading assignments [:octicons-tag-16:{ title="from Release 15.0 (OO-4442)" }](https://track.frentix.com/issue/OO-4442) {: #tab_grading_assignments}
+### Grading assignments [:octicons-tag-16:{ title="from Release 15.0 (OO-4442)" }](https://track.frentix.com/issue/OO-4442) {: #tab_grading_assignments}
 
-This tab only appears if you have been entered as a corrector for a test. You see an overview of the tests in the different courses that you still have to check and correct manually. Depending on the setting in the learning resource "Test", the assessment is anonymous or not.
+This segment only appears if you have been entered as a corrector for a test. You see an overview of the tests in the different courses that you still have to check and correct manually. Depending on the setting in the learning resource "Test", the assessment is anonymous or not.
 
-If you are neither coach nor owner of a learning resource, the other tabs are missing; the heading "My grading assignments" with your list then appears directly under the title "Assessment orders". If, on the other hand, you manage the correction workflow yourself, as owner of a test learning resource with correction workflow, as learning resource manager or as administrator, this tab is missing; you then find your assignments under `Coaching > Order management` in the tab [Grading assignments](Coaching_Order_Management.md#tab_grading_assignments).
+![Filters for Taxonomy, Course, Test, Corrector, State, Grading period, Score and Passed, below them the list with Deadline, Course, Course element and the Grade link](assets/coaching_assessment_orders_grading_assignments_v1_en.png){ class="shadow lightbox" title="Segment Grading assignments under Assessment orders" }
 
-![Filters for Taxonomy, Course, Test, Corrector, State, Grading period, Score and Passed, below them the list with Deadline, Course, Course element and the Grade link](assets/coaching_assessment_orders_grading_assignments_v1_en.png){ class="shadow lightbox" title="Tab Grading assignments under Assessment orders" }
+In the example, the correction is set to anonymous. That is why the "First name" and "Last name" columns only show a dash. The owners of the test make this setting in the learning resource under `Test > Administration > Correction workflow > Segment "Configuration"`.
 
-In the example, the correction is set to anonymous. That is why the "First name" and "Last name" columns only show a dash. The owners of the test make this setting in the learning resource under `Test > Administration > Correction workflow > Tab "Configuration"`.
+The "Grade" link takes you directly to the test to be corrected, where you make the manual assessments. You can adjust the score of automatically corrected questions. If needed, you explain the adjustment in a comment. You complete the assignment in the list of questions with "Save results as completed".
 
-The "Grade" link takes you directly to the test to be corrected, where you make the manual assessments. You can adjust the score of automatically corrected questions. Leave a comment when you do so.
+The status of a question, the tabs, the columns and the action "Adjust score" are described on the page [Assessing tests](../learningresources/Assessing_tests.md#adjust_score). [:octicons-tag-16:{ title="from Release 21.1 (OO-9599)" }](https://track.frentix.com/issue/OO-9599)
 
-You work in the same interface as the correction tool of the course. The status of a question, the tabs, the columns and the action "Adjust score" work the same way and are described on the page [Assessing tests](../learningresources/Assessing_tests.md#adjust_score). [:octicons-tag-16:{ title="from Release 21.1 (OO-9599)" }](https://track.frentix.com/issue/OO-9599)
+Where your assignments appear depends on your other roles:
+
+* **You are also coach or owner of a learning resource**: The assignments appear in the segment "Grading assignments" next to the other segments.
+* **You only do corrections**: The list appears under the heading "My grading assignments" directly below the title "Assessment orders".
+* **You manage the correction workflow yourself**, as owner of a test learning resource with correction workflow, as learning resource manager or as administrator. The assignments appear under `Coaching > Order management` in the segment [Grading assignments](Coaching_Order_Management.md#tab_grading_assignments).
 
 ### Who sets up a grading assignment {: #create_grading_assignment}
 
@@ -118,8 +129,8 @@ A grading assignment is created in five steps. Three roles set it up, the submis
 ![Five steps from the module to the grading assignment, plus the assignment in the order management](assets/coaching_assessment_orders_grading_chain_v2_en.svg){ class="shadow lightbox" title="Who sets up a grading assignment · 2026.11.05" }
 
 1. System administrators switch on the correction workflow in the system administration: `Administration > e-Assessment > Test`.
-2. Owners of the test switch on the correction workflow in the learning resource Test: `Test > Administration > Correction workflow > Tab "Configuration"`.
-3. Owners of the test enter the correcting people in the tab "Correctors". Their role in OpenOlat does not matter.
+2. Owners of the test switch on the correction workflow in the learning resource Test: `Test > Administration > Correction workflow > Segment "Configuration"`.
+3. Owners of the test enter the correcting people in the segment "Correctors". Their role in OpenOlat does not matter.
 4. Course owners set the correction at the course element Test to "Manual by correctors". This option becomes available as soon as step 2 is set. More about this on the page [Set up a test](../learningresources/Course_Element_Test/Test_Setup.md#section_correction).
 5. A participant completes the test.
 

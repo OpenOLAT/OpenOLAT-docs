@@ -45,18 +45,18 @@ Mit dem Abschliessen erklären Sie eine Bewertung für fertig. Die Person erhäl
 ## Wie wird ein Bewertungsauftrag erstellt und vergeben? {: #assessment_order}
 
 Ob für einen Test ein Bewertungsauftrag entsteht, entscheidet die Einstellung "Korrektur" am Kursbaustein Test: Wertet OpenOlat den Test automatisch aus, oder korrigiert eine Person ihn von Hand?<br>
-Automatisch ausgewertete Tests brauchen keinen Bewertungsauftrag, OpenOlat zeigt das Resultat sofort. Für manuell korrigierte Tests erstellt OpenOlat einen Auftrag. Kursbesitzer:innen wählen die Variante unter:<br> `Kurs > Administration > Kurseditor > Kursbaustein Test wählen > Tab "Test-Konfiguration" > Abschnitt "Korrektur"`
+Bei automatisch ausgewerteten Tests zeigt OpenOlat das Resultat sofort. Für manuell korrigierte Tests erstellt OpenOlat einen Auftrag. Kursbesitzer:innen wählen die Variante unter:<br> `Kurs > Administration > Kurseditor > Kursbaustein Test wählen > Tab "Test-Konfiguration" > Abschnitt "Korrektur"`
 
 Als Betreuer:in ohne Besitzrecht ändern Sie diese Einstellung nur, wenn Ihnen im Kurs das Recht "Kurseditor" erteilt wurde. Den Auftrag bearbeiten Sie, sobald OpenOlat ihn angelegt hat.
 
-Soll manuell korrigiert werden? Sobald eine teilnehmende Person den Test abschliesst, erstellt OpenOlat einen Bewertungsauftrag. Wer ihn erhält, hängt von der gewählten Variante ab:
+OpenOlat erstellt den Auftrag, sobald eine teilnehmende Person den Test abschliesst. Wer ihn erhält, hängt von der gewählten Variante ab:
 
-* **Manuell durch Kursbetreuer:in oder -besitzer:in**: Der Auftrag steht bei allen Betreuenden der Person und bei den Kursbesitzer:innen, unter `Coaching > Bewertungsaufträge > Tab "Offene Bewertungen"`. Eine Zuweisung an eine bestimmte Person gibt es bei dieser Variante nicht.
-* **Manuell durch Korrektor:innen**: OpenOlat weist den Auftrag einer Person zu, die im Korrektur-Workflow der Lernressource Test eingetragen ist. Diese Variante steht zur Wahl, sobald die Besitzer:innen des Tests in der Lernressource Test den [Korrektur-Workflow](../../manual_user/learningresources/Test_correction_workflow.de.md) eingeschaltet haben. Korrektor:innen brauchen keine Mitgliedschaft im Kurs. Sie finden den Auftrag als Korrekturauftrag unter `Coaching > Bewertungsaufträge > Tab "Korrekturaufträge"`.
+* **Manuell durch Kursbetreuer:in oder -besitzer:in**: Der Auftrag steht bei allen Betreuenden der Person und bei den Kursbesitzer:innen, unter `Coaching > Bewertungsaufträge > Segment "Offene Bewertungen"`.
+* **Manuell durch Korrektor:innen**: OpenOlat weist den Auftrag einer Person zu, die im [Korrektur-Workflow](../../manual_user/learningresources/Test_correction_workflow.de.md) der Lernressource Test eingetragen ist. Diese Variante steht zur Wahl, sobald die Besitzer:innen des Tests den Korrektur-Workflow in der Lernressource Test eingeschaltet haben. Korrektor:in kann auch eine Person ohne Mitgliedschaft im Kurs sein. Korrektor:innen finden den Auftrag als Korrekturauftrag unter `Coaching > Bewertungsaufträge > Segment "Korrekturaufträge"`.
 
-Ist beim Abschluss keine Korrektor:in verfügbar, wartet der Korrekturauftrag mit dem Status "Nicht zugeordnet" unter `Coaching > Auftragsverwaltung > Tab "Korrekturaufträge"`. Dort weisen Besitzer:innen des Tests, Lernressourcenverwalter:innen oder Administrator:innen ihn einer Korrektor:in zu, und er erscheint in deren Tab "Korrekturaufträge".
+Ist beim Abschluss keine Korrektor:in verfügbar, wartet der Korrekturauftrag mit dem Status "Nicht zugeordnet" unter `Coaching > Auftragsverwaltung > Segment "Korrekturaufträge"`. Dort weisen Besitzer:innen des Tests, Lernressourcenverwalter:innen oder Administrator:innen ihn einer Korrektor:in zu, und er erscheint in deren Segment "Korrekturaufträge".
 
-Welche Einstellung welchen Tab im Coaching füllt, zeigt der Abschnitt [Bewertungsaufträge erstellen](../../manual_user/area_modules/Coaching_Assessment_Orders.de.md#create_assessment_orders).
+Welche Einstellung welches Segment im Coaching füllt, zeigt der Abschnitt [Bewertungsaufträge erstellen](../../manual_user/area_modules/Coaching_Assessment_Orders.de.md#create_assessment_orders).
 
 [Zum Seitenanfang ^](#assessing_tests)
 
@@ -71,12 +71,12 @@ Ein Test wird jeweils mit einem Bewertungsformular bewertet. Um es aufzurufen, g
 
 ### 1. Einstieg direkt im Kursbaustein {: #access_course_element}
 
-Wer als Betreuer:in angemeldet ist, sieht beim Klick auf einen Test-Kursbaustein nicht den Test (wie die Teilnehmer:innen), sondern eine Übersicht zum Bearbeitungsstatus der betreuten Teilnehmer:innen für diesen Kursbaustein. Von dort führen zwei Klicks zum Bewertungsformular einer Person:
+Als Betreuer:in oder Kursbesitzer:in sehen Sie beim Klick auf einen Test-Kursbaustein, wie weit die Teilnehmer:innen mit dem Test sind. So gelangen Sie zum Bewertungsformular einer Person:
 
-![Kursbaustein im Kursmenü, Tab Teilnehmer:innen und die Zeile der zu bewertenden Person markiert](assets/assessing_tests_access1a_v2_de.png){ class="shadow lightbox" title="Tab Teilnehmer:innen im Kursbaustein Test · 2026.10.02" }
+![Kursbaustein im Kursmenü, Segment Teilnehmer:innen und die Zeile der zu bewertenden Person markiert](assets/assessing_tests_access1a_v2_de.png){ class="shadow lightbox" title="Segment Teilnehmer:innen im Kursbaustein Test · 2026.10.02" }
 
 * **Kursbaustein**: Wählen Sie im Kursmenü den Test-Kursbaustein.
-* **Tab "Teilnehmer:innen"**: Hier erhalten Sie die Liste der betreuten Teilnehmer:innen mit dem Bearbeitungsstatus dieses Kursbausteins. Klicken Sie auf den Namen einer Person.
+* **Segment "Teilnehmer:innen"**: Wählen Sie das Segment "Teilnehmer:innen" und klicken Sie in der Liste auf den Namen einer Person. Die Segmente sind die Schaltflächen, die über der Ansicht des Kursbausteins nebeneinander stehen. Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes, etwa "Übersicht", wechselt die Ansicht darunter.
 * **Bewertungsformular**: Sie gelangen zum Bewertungsformular des gesamten Tests für diese Person.
 
 ![Symbole Korrigieren, Resultate anzeigen und Weitere Aktionen beim Testversuch, darunter das Bewertungsformular](assets/assessing_tests_access1b_v2_de.png){ class="shadow lightbox" title="Bewertungsformular einer Person im Kursbaustein Test · 2026.10.02" }
@@ -91,13 +91,13 @@ Im **Bewertungsformular des gesamten Tests** bewerten Sie den Gesamttest. Sie k�
 * Bewertungsdokumente hinzufügen
 * Kommentare für andere Betreuende hinterlegen
 
-Mit "Zwischenspeichern" sichern Sie einen Zwischenstand. Abgeschlossen wird die Bewertung mit "Bewertung abschliessen und freigeben" oder mit "Bewertung abschliessen", je nachdem, ob sie freigegeben werden soll. Dürfen Sie Bewertungen freigeben, bietet der Pfeil neben beiden Buttons die Variante mit oder ohne Freigabe an.
+Mit "Zwischenspeichern" sichern Sie einen Zwischenstand. Abgeschlossen wird die Bewertung mit "Bewertung abschliessen und freigeben" oder mit "Bewertung abschliessen", je nachdem, ob sie freigegeben werden soll. Dürfen Sie Bewertungen freigeben, wählen Sie über den Pfeil neben "Zwischenspeichern" und neben "Bewertung abschliessen und freigeben" jeweils die Variante mit oder ohne Freigabe.
 
 In der Zeile des aktuellen Testversuchs stehen drei Symbole:
 
 * **Korrigieren**: öffnet die Fragen dieses Testversuchs. Jede Einzelfrage bewerten Sie in ihrem **Bewertungsformular der Einzelfrage**. Es ist dieselbe Ansicht wie im [Korrekturwerkzeug](#correction_tool) nach Auswahl einer Person.
 * **Resultate anzeigen**: zeigt die Resultate des Testversuchs.
-* **Weitere Aktionen**: öffnet ein Menü, unter anderem mit "Resultate als PDF", "Formatiertes Log", "Logdatei exportieren" und "Annullieren". Mit den Log-Dateien vollziehen Sie den Verlauf des Testversuchs nach.
+* **Weitere Aktionen**: öffnet ein Menü, unter anderem mit "Resultate als PDF", "Formatiertes Log", "Logdatei exportieren" und "Annullieren". "Annullieren" erklärt den Testversuch für ungültig. Mit den Log-Dateien vollziehen Sie den Verlauf des Testversuchs nach.
 
 Wurde eine Bewertung abgeschlossen, ändern sich die angebotenen Buttons. Sie können dann
 
@@ -115,11 +115,11 @@ Wurde eine Bewertung abgeschlossen, ändern sich die angebotenen Buttons. Sie k�
 Das Bewertungswerkzeug wird aufgerufen via<br>
 `Kurs > Administration > Bewertungswerkzeug`
 
-Die nun folgenden Schritte sind die gleichen wie beim Einstieg direkt im Kursbaustein (siehe [vorangehender Abschnitt](#access_course_element)). Im Bewertungswerkzeug werden links alle bewertbaren Kursbausteine des ganzen Kurses angezeigt. Wählen Sie den relevanten Test-Kursbaustein, den Tab "Teilnehmer:innen" und dort den Namen einer Person.
+Die nun folgenden Schritte sind die gleichen wie beim Einstieg direkt im Kursbaustein (siehe [vorangehender Abschnitt](#access_course_element)). Im Bewertungswerkzeug werden links alle bewertbaren Kursbausteine des ganzen Kurses angezeigt. Wählen Sie den relevanten Test-Kursbaustein, das Segment "Teilnehmer:innen" und dort den Namen einer Person.
 
 Am Ende jeder Zeile öffnet das Symbol "Weitere Aktionen" ein Menü. Mit "Details anzeigen / bewerten" öffnen Sie das Bewertungsformular der Person, mit "Korrigieren" die Korrektur ihres Testversuchs. Je nach Status der Bewertung bietet das Menü weitere Einträge, etwa "Bewertung abschliessen", "Freigeben", "Resultate als PDF" oder "Anzahl Versuche zurücksetzen".
 
-![Menü Weitere Aktionen einer Person mit den markierten Einträgen Details anzeigen / bewerten und Korrigieren](assets/assessing_tests_access2b_v2_de.png){ class="shadow lightbox" title="Menü Weitere Aktionen im Tab Teilnehmer:innen des Bewertungswerkzeugs · 2026.10.02" }
+![Menü Weitere Aktionen einer Person mit den markierten Einträgen Details anzeigen / bewerten und Korrigieren](assets/assessing_tests_access2b_v2_de.png){ class="shadow lightbox" title="Menü Weitere Aktionen im Segment Teilnehmer:innen des Bewertungswerkzeugs · 2026.10.02" }
 
 [Zum Seitenanfang ^](#assessing_tests)
 
@@ -135,7 +135,7 @@ Sie können von der Startseite des Bereichs Coaching auf mehreren Wegen zu Ihrer
 
 Die darauf folgenden Schritte entsprechen dann wieder denen, wie beim Einstieg direkt im Kursbaustein (siehe [vorangehender Abschnitt](#access_course_element)).
 
-Welche Einstellung welchen Tab im Bereich Coaching füllt, steht im Abschnitt [Bewertungsaufträge erstellen](../../manual_user/area_modules/Coaching_Assessment_Orders.de.md#create_assessment_orders).
+Welche Einstellung welches Segment im Bereich Coaching füllt, steht im Abschnitt [Bewertungsaufträge erstellen](../../manual_user/area_modules/Coaching_Assessment_Orders.de.md#create_assessment_orders).
 
 ![Bereich Coaching in der Hauptnavigation, Suchfeld und die Kacheln Personen und Bewertungsaufträge markiert](assets/assessing_tests_access3a_v2_de.png){ class="shadow lightbox" title="Startseite des Bereichs Coaching · 2026.10.02" }
 
@@ -202,9 +202,9 @@ Mit dem **Bewertungswerkzeug** können verschiedene **bewertbare Kursbausteine**
 * Videoaufgabe, nur im Modus "Test: Situationen erkennen"
 
 Für Tests ist zusätzlich das Korrekturwerkzeug verfügbar, in dem die Tests auch fragenweise korrigiert werden können. Sie öffnen es im Bewertungswerkzeug:<br>
-`Kurs > Administration > Bewertungswerkzeug > Kursbaustein wählen > Tab "Teilnehmer:innen" > Button "Korrekturwerkzeug"`
+`Kurs > Administration > Bewertungswerkzeug > Kursbaustein wählen > Segment "Teilnehmer:innen" > Button "Korrekturwerkzeug"`
 
-![Kursbaustein, Tab Teilnehmer:innen und Button Korrekturwerkzeug über der Liste markiert](assets/assessing_tests_correction_tool1_v2_de.png){ class="shadow lightbox" title="Tab Teilnehmer:innen im Bewertungswerkzeug · 2026.10.02" }
+![Kursbaustein, Segment Teilnehmer:innen und Button Korrekturwerkzeug über der Liste markiert](assets/assessing_tests_correction_tool1_v2_de.png){ class="shadow lightbox" title="Segment Teilnehmer:innen im Bewertungswerkzeug · 2026.10.02" }
 
 Den Button "Korrekturwerkzeug" zeigt OpenOlat, wenn am Kursbaustein die Korrektur "Manuell durch Kursbetreuer:in oder -besitzer:in" eingestellt ist oder wenn der Test Fragen enthält, die manuell korrigiert werden müssen. Bei der Variante "Manuell durch Korrektor:innen" fehlt der Button: Die Korrektur läuft dann über die Korrekturaufträge.
 
@@ -231,7 +231,7 @@ Im Bewertungsformular der Einzelfrage vergeben Sie die Punkte, schreiben einen K
 
 ![Antwort auf eine Freitextfrage und darunter ihr Bewertungsformular mit Punkten, Kommentar und Zur Überprüfung markieren](assets/assessing_tests_correction_tool_process2_v2_de.png){ class="shadow lightbox" title="Bewertungsformular einer Einzelfrage im Korrekturwerkzeug · 2026.10.02" }
 
-Ob das Korrekturwerkzeug die Namen der Teilnehmenden zeigt oder stattdessen die "Teilnehmendenkennung", legen Systemadministrator:innen in der System-Administration fest: `Administration > e-Assessment > Test > Tab "Korrektur"`. Voreingestellt ist die anonyme Anzeige mit der Teilnehmendenkennung. Mehr dazu: [e-Assessment Administration: Test](../../manual_admin/administration/e-Assessment_Test.de.md#tab_correction)
+Ob das Korrekturwerkzeug die Namen der Teilnehmenden zeigt oder stattdessen die "Teilnehmendenkennung", legen Systemadministrator:innen in der System-Administration fest: `Administration > e-Assessment > Test > Segment "Korrektur"`. Voreingestellt ist die anonyme Anzeige mit der Teilnehmendenkennung. Mehr dazu: [e-Assessment Administration: Test](../../manual_admin/administration/e-Assessment_Test.de.md#tab_correction)
 
 Einen zweiten Weg zur anonymen Korrektur bieten die Korrekturaufträge: Im Korrektur-Workflow der Lernressource Test wählen die Besitzer:innen des Tests bei "Identität der Prüflinge" die Option "Anonym". Die Korrektor:innen korrigieren dann, ohne die Namen der Teilnehmenden zu sehen. Mehr darüber erfahren Sie im How-to [Wie macht man in OpenOlat eine anonyme Test-Korrektur? >](../../manual_how-to/assessing_tests_anonymously/assessing_tests_anonymously.de.md)
 
@@ -270,7 +270,7 @@ Das Bewertungswerkzeug bietet **Sammelaktionen**, um den Status mehrerer Teilneh
 
 Welche Sammelaktionen erscheinen, hängt von der Konfiguration des Kursbausteins und von Ihren Rechten ab. Bei einem Test sind es zum Beispiel "Bewertung abschliessen", "Freigeben", "Freigabe zurückziehen", "Teststatistiken", "Resultate exportieren", "Korrekturwerkzeug", "Prüfungseinsicht gewähren", "E-Mail" und "Daten zurücksetzen".
 
-![Sammelaktionen über der Liste markiert, sobald die Checkboxen von zwei Personen gewählt sind](assets/assessing_tests_bulk_actions_v2_de.png){ class="shadow lightbox" title="Sammelaktionen im Tab Teilnehmer:innen des Bewertungswerkzeugs · 2026.10.02" }
+![Sammelaktionen über der Liste markiert, sobald die Checkboxen von zwei Personen gewählt sind](assets/assessing_tests_bulk_actions_v2_de.png){ class="shadow lightbox" title="Sammelaktionen im Segment Teilnehmer:innen des Bewertungswerkzeugs · 2026.10.02" }
 
 [Zum Seitenanfang ^](#assessing_tests)
 

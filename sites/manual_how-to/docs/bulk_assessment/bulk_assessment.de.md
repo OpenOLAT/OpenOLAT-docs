@@ -60,37 +60,39 @@ Sie starten die Massenbewertung im Bewertungswerkzeug des Kurses:<br>
 
 Dort gibt es zwei Wege:
 
-* Der Button "Massenbewertung" oben rechts öffnet die Übersicht der Massenbewertungen. Mit dem Button "Neue Massenbewertung starten" beginnt der Assistent beim Schritt 1, in dem Sie den Kursbaustein wählen.
-* Bei den Kursbausteinen "Aufgabe" und "Bewertung" steht im Tab "Teilnehmer:innen" je nach Konfiguration zusätzlich der Button "Neue Massenbewertung starten". Der Kursbaustein ist damit schon gewählt, und der Assistent beginnt beim Schritt 2.
+* Der Button "Massenbewertung" oben rechts öffnet die Übersicht der Massenbewertungen. Mit dem Button "Neue Massenbewertung starten" beginnt der [Assistent](#how-do-i-proceed-after-the-start) beim Schritt 1, in dem Sie den Kursbaustein wählen.
+* Bei den Kursbausteinen "Aufgabe" und "Bewertung" starten Sie auch direkt: Wählen Sie links den Kursbaustein, dann das Segment "Teilnehmer:innen" und dort den Button "Neue Massenbewertung starten". Der Kursbaustein ist damit schon gewählt, und der Assistent beginnt beim Schritt 2. Bei der Aufgabe erscheint der Button, wenn der Schritt "Feedback" durch Betreuende oder der Schritt "Bewertung" eingeschaltet ist.
+
+Die Segmente sind die Schaltflächen "Übersicht" und "Teilnehmer:innen", die über der Ansicht des Kursbausteins nebeneinander stehen. Das aktive Segment ist hervorgehoben, ein Klick auf das andere wechselt die Ansicht darunter.
 
 
 ### Massenbewertung im Kursbaustein "Aufgabe" starten {: #the-bulk-assessment-for-course-element-task-is-started-by}
 
 `Kurs > Administration > Bewertungswerkzeug > "Aufgabe" > Teilnehmer:innen`<br>
-Klicken Sie auf den Button "Neue Massenbewertung starten" oder auf den Button "Massenbewertung" oben rechts.
+Klicken Sie auf den Button "Neue Massenbewertung starten". Über den Button "Massenbewertung" oben rechts gelangen Sie zuerst in die Übersicht der Massenbewertungen und wählen den Kursbaustein im Assistenten.
 
-![Im Tab Teilnehmer:innen des Kursbausteins Aufgabe stehen zwei Startpunkte zur Wahl: Neue Massenbewertung starten über der Liste und Massenbewertung oben rechts](assets/bulk_assessment_ce_task_v2_de.png){ class="shadow lightbox" title="Bewertungswerkzeug, Kursbaustein Aufgabe, Tab Teilnehmer:innen · 2026.12.23" }
+![Im Segment Teilnehmer:innen des Kursbausteins Aufgabe stehen zwei Startpunkte zur Wahl: Neue Massenbewertung starten über der Liste und Massenbewertung oben rechts](assets/bulk_assessment_ce_task_v2_de.png){ class="shadow lightbox" title="Bewertungswerkzeug, Kursbaustein Aufgabe, Segment Teilnehmer:innen · 2026.12.23" }
 
 
 ### Massenbewertung im Kursbaustein "Gruppenaufgabe" starten {: #the-bulk-assessment-for-course-element-group-task-is-started-by}
 
 `Kurs > Administration > Bewertungswerkzeug > "Gruppenaufgabe" > Teilnehmer:innen`<br>
-Klicken Sie auf den Button "Massenbewertung" oben rechts.
+Klicken Sie auf den Button "Massenbewertung" oben rechts und in der Übersicht auf "Neue Massenbewertung starten". Den Kursbaustein wählen Sie im Assistenten.
 
-![Im Tab Teilnehmer:innen des Kursbausteins Gruppenaufgabe führt nur der Button Massenbewertung oben rechts zum Start, über der Gruppenliste gibt es keinen eigenen Start-Button](assets/bulk_assessment_ce_grouptask_v2_de.png){ class="shadow lightbox" title="Bewertungswerkzeug, Kursbaustein Gruppenaufgabe, Tab Teilnehmer:innen · 2026.12.23" }
+![Im Segment Teilnehmer:innen des Kursbausteins Gruppenaufgabe führt der Button Massenbewertung oben rechts zum Start](assets/bulk_assessment_ce_grouptask_v2_de.png){ class="shadow lightbox" title="Bewertungswerkzeug, Kursbaustein Gruppenaufgabe, Segment Teilnehmer:innen · 2026.12.23" }
 
 
 ### Massenbewertung im Kursbaustein "Bewertung" starten {: #the-bulk-assessment-for-course-element-assessment-is-started-by}
 
 `Kurs > Administration > Bewertungswerkzeug > "Bewertung" > Teilnehmer:innen`<br>
-Klicken Sie auf den Button "Neue Massenbewertung starten" oder auf den Button "Massenbewertung" oben rechts.
+Klicken Sie auf den Button "Neue Massenbewertung starten". Über den Button "Massenbewertung" oben rechts gelangen Sie zuerst in die Übersicht der Massenbewertungen und wählen den Kursbaustein im Assistenten.
 
-![Im Tab Teilnehmer:innen des Kursbausteins Bewertung stehen zwei Startpunkte zur Wahl: Neue Massenbewertung starten über der Liste und Massenbewertung oben rechts](assets/bulk_assessment_ce_assessment_v2_de.png){ class="shadow lightbox" title="Bewertungswerkzeug, Kursbaustein Bewertung, Tab Teilnehmer:innen · 2026.12.23" }
+![Im Segment Teilnehmer:innen des Kursbausteins Bewertung stehen zwei Startpunkte zur Wahl: Neue Massenbewertung starten über der Liste und Massenbewertung oben rechts](assets/bulk_assessment_ce_assessment_v2_de.png){ class="shadow lightbox" title="Bewertungswerkzeug, Kursbaustein Bewertung, Segment Teilnehmer:innen · 2026.12.23" }
 
 
-### Massenbewertung für einen ganzen Kurs oder eine Gruppe {: #the-bulk-assessment-of-an-entire-course-or-of-a-certain-group}
+### Mehrere Kursbausteine oder eine Gruppe bewerten {: #the-bulk-assessment-of-an-entire-course-or-of-a-certain-group}
 
-Eine Massenbewertung gilt immer für einen einzelnen Kursbaustein. Wollen Sie einen ganzen Kurs oder eine bestimmte Gruppe bewerten, führen Sie die Massenbewertung für jeden Kursbaustein einzeln aus, den dieser Kurs enthält bzw. den diese Gruppe bearbeitet. Für jeden Kursbaustein gilt eine der obigen Vorgehensweisen.
+Eine Massenbewertung gilt für einen einzelnen Kursbaustein. Starten Sie für jeden weiteren Kursbaustein eine eigene Massenbewertung. Für eine Gruppe erfassen Sie in [Schritt 2](#step-2-prepare-and-insert-assessment-data) nur die Daten der Gruppenmitglieder.
 
 
 ## Wie gehe ich nach dem Start weiter vor? {: #how-do-i-proceed-after-the-start}

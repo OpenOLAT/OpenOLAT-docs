@@ -61,15 +61,15 @@ Den Kurseditor öffnen Sie über:<br>
 Bevor Sie den Test austauschen, sollten Sie sich im **Bewertungswerkzeug** einen Überblick über die vorhandenen Testdaten verschaffen.
 
 1. Öffnen Sie das Bewertungswerkzeug über `Kurs > Administration > Bewertungswerkzeug`.
-2. Wählen Sie in der linken Seitenleiste den Kursbaustein "Test", dessen Test Sie austauschen möchten.
-3. Wählen Sie den Button **Teilnehmer:innen**.
-4. Prüfen Sie in der Tabelle, ob und wie viele Teilnehmer:innen den Test bereits gestartet oder abgeschlossen haben (Spalten **"Versuche"** und **"Status"**).
+2. Wählen Sie in der linken Seitenleiste den Test-Kursbaustein, dessen Test Sie austauschen möchten.
+3. Wählen Sie das Segment "Teilnehmer:innen". Die Segmente sind die Schaltflächen, die über der Ansicht des Kursbausteins nebeneinander stehen, darunter "Übersicht" und "Teilnehmer:innen". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter.
+4. Prüfen Sie in der Tabelle, ob und wie viele Teilnehmer:innen den Test bereits gestartet oder abgeschlossen haben (Spalten **"Versuche"** und **"Status"**). Der Status "Korrigieren" heisst, dass die Person den Test abgegeben hat.
 
 ![Spalten Versuche und Status zeigen je Person, ob der Test nicht gestartet, gestartet oder schon zur Korrektur abgegeben ist](assets/exchange_tests_check_data_v1_de.png){ class="shadow lightbox" title="Teilnehmer:innen eines Tests im Bewertungswerkzeug" }
 
 !!! info "Wichtig"
 
-    Wenn in der Spalte "Versuche" für **alle** Teilnehmer:innen keine Versuche eingetragen sind und der Status **"Nicht gestartet"** ist, sind keine Vorbereitungen notwendig. Sie können direkt mit Schritt 3 fortfahren.
+    Steht bei **allen** Teilnehmer:innen der Status **"Nicht gestartet"** und ist die Spalte "Versuche" leer, fahren Sie direkt mit [Schritt 3](#exchange_resource) fort. Hat mindestens eine Person den Test gestartet, entscheiden Sie zuerst in [Schritt 2](#reset_data), ob Sie die Daten zurücksetzen.
 
 
 [Zum Seitenanfang ^](#exchange_tests)
@@ -84,7 +84,7 @@ Auch wenn nur eine einzelne Person den Test "mal probehalber durchgeklickt" hat,
 In einem solchen Fall setzen Sie die Daten der Teilnehmer:innen zurück. Für die Teilnehmer:innen beginnt der Test danach von vorn, frühere Versuche und Resultate sehen sie nicht mehr. Die Test-Lernressource gilt aber weiterhin als verwendet und lässt sich nur eingeschränkt bearbeiten.
 
 Verwenden Sie dazu den Button **Daten zurücksetzen**. Sie können den Kursbaustein "Test" direkt im Kurs oder im Bewertungswerkzeug auswählen:<br>
-`(Bewertungswerkzeug >) Kursbaustein "Test" wählen > Tab "Teilnehmer:innen" > Teilnehmer:innen selektieren > Button "Daten zurücksetzen"`
+`(Bewertungswerkzeug >) Kursbaustein "Test" wählen > Segment "Teilnehmer:innen" > Teilnehmer:innen selektieren > Button "Daten zurücksetzen"`
 
 Daten zurücksetzen dürfen unter anderem Kursbesitzer:innen und Personen, denen im Kurs das Recht "Bewertungs-Werkzeug" zugewiesen ist. Betreuer:innen ohne dieses Recht sehen den Button nicht.
 
@@ -94,7 +94,7 @@ Sie können auch nur die Tests von bestimmten Personen zurücksetzen.
 * Sobald mindestens ein Name markiert ist, erscheint über der Liste unter anderem auch ein Button "Daten zurücksetzen".
 * Dieser setzt dann nur die Daten der selektierten Teilnehmer:innen zurück.
 
-![Nach dem Markieren aller Teilnehmer:innen erscheint über der Liste der Button Daten zurücksetzen](assets/exchange_tests_reset_data_v1_de.png){ class="shadow lightbox" title="Tab Teilnehmer:innen im Kursbaustein Test" }
+![Nach dem Markieren aller Teilnehmer:innen erscheint über der Liste der Button Daten zurücksetzen](assets/exchange_tests_reset_data_v1_de.png){ class="shadow lightbox" title="Segment Teilnehmer:innen im Kursbaustein Test" }
 
 Je nach Kursbaustein setzt OpenOlat folgende Daten zurück:
 

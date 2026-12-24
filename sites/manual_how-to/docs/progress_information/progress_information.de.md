@@ -19,13 +19,16 @@
     * (Zugang zu einem Kurs, in dem Sie Betreuer:in sind)
 
 
-## A) Wahl eines Kursbausteins in der Betreuer:innen-Rolle {: #by_course_element}
+## A) Lernstand im Kursbaustein ansehen {: #by_course_element}
 
-Wenn Sie einen Kurs in der Rolle als Betreuer:in aufrufen, sehen Sie nach dem Anwählen eines bewertbaren Kursbausteins im Kursmenü eine andere Ansicht als die Teilnehmer:innen.
+Wählen Sie im Kursmenü einen bewertbaren Kursbaustein, etwa einen Test oder eine Aufgabe. In der Rolle Betreuer:in sehen Sie dort den Stand der Personen, die Sie betreuen. Haben Sie im Kurs mehrere Rollen, wählen Sie zuerst oben rechts unter "Rolle" die Rolle Betreuer:in.
 
-![Rolle Betreuer:in aktiv: Tab Teilnehmer:innen listet Punkte, Bestanden und Status je Person](assets/progress_information_course_element_v1_de.png){ class="shadow lightbox" title="Kursbaustein Test in der Rolle Betreuer:in" }
+Über der Ansicht stehen mehrere Schaltflächen nebeneinander, die Segmente, darunter "Übersicht" und "Teilnehmer:innen". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter.
 
-Durch Klick auf den Namen eines/einer Teilnehmer:in (via Tab "Übersicht" oder Tab "Teilnehmer:innen") gelangen Sie direkt zu den Ergebnissen des/der Teilnehmer:in in diesem Kursbaustein.
+* **Segment "Übersicht"**: Hier sehen Sie die Ergebnisse der von Ihnen betreuten Teilnehmer:innen in Zahlen zusammengefasst.
+* **Segment "Teilnehmer:innen"**: Hier sehen Sie die Liste der betreuten Personen. Durch Klick auf einen Namen gelangen Sie direkt zu den Ergebnissen dieser Person in diesem Kursbaustein.
+
+![Rolle Betreuer:in aktiv: Segment Teilnehmer:innen listet Punkte, Bestanden und Status je Person](assets/progress_information_course_element_v1_de.png){ class="shadow lightbox" title="Kursbaustein Test in der Rolle Betreuer:in" }
 
 [Zum Seitenanfang ^](#progress_information)
 

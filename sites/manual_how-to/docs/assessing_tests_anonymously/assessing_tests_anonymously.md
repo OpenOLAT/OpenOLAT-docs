@@ -40,63 +40,65 @@ OpenOlat offers two ways to do this. Which one applies depends on the "Correctio
 
 If correctors are to correct a test anonymously, the owners of the test set up the correction workflow in the test learning resource. The "Anonymous" option under "Identity of examinees" applies to all grading assignments of this test. All settings of the correction workflow are described on the page [Test: Correction workflow](../../manual_user/learningresources/Test_correction_workflow.md).
 
-For correctors to see their assignments in Coaching, the correction workflow is also switched on in the system administration: `Administration > e-Assessment > Test > Tab "Correction workflow"`, checkbox "Enable correction workflow". It is switched on by default.
+The prerequisite is that system administrators have switched on the correction workflow for the instance: `Administration > e-Assessment > Test > Segment "Correction workflow"`. This is the default.
 
-### Step 1
+### Step 1: Open the test learning resource {: #step-1}
 
 Select the relevant test learning resource. There are two ways to do this:
 
 - You can select the test learning resource directly in the authoring area.<br>
 - Or, in the course editor, select the course element Test and open the test learning resource in the "Test configuration" tab by clicking "Edit learning resource".
 
-### Step 2
+### Step 2: Open the correction workflow {: #step-2}
 
 Open the correction workflow in the test learning resource:<br>
 `Test > Administration > Correction workflow`
 
 
-### Step 3
+### Step 3: Switch on the correction workflow {: #step-3}
 
-On the "Configuration" tab, switch on the "Correction workflow" checkbox.
+Three buttons appear side by side at the top: the segments "Configuration", "Correctors" and "Assignments". The active segment is highlighted, and a click on another one switches the view below.
 
-
-### Step 4
-
-Once the correction workflow is switched on, the further fields appear. Under "Identity of examinees", select "Anonymous" or "Reveal examinees name during grading". With "Anonymous", the correctors see no names in their grading assignments.
-
-![Option Anonymous under Identity of examinees highlighted, below it notification, grading period and two reminders](assets/assessing_tests_anonymously_workflow_tab_config2_v2_en.png){ class="shadow lightbox" title="Configuration tab in the correction workflow · 2026.10.02" }
-
-Under "Notify about new grading assignments", you define when the correctors learn about new assignments: "Immediately after test submission" or "Once a day at night". The fields "Grading period", "1 reminder after" and "2 reminder after" count in working days from Monday to Friday. The second reminder comes after the first, the grading period after both.
-
-If you enter a grading period, "Notification subject" and "Notification body" are mandatory fields. The same applies to every reminder you enter, with its fields "Reminder subject" and "Reminder body". With "Choose language template", you insert prepared texts in a language of your choice.
+In the segment "Configuration", switch on the "Correction workflow" checkbox.
 
 
-### Step 5
+### Step 4: Define anonymous correction and deadlines {: #step-4}
+
+Once the correction workflow is switched on, the further fields appear. Under "Identity of examinees", select "Anonymous" or "Reveal examinees name during grading". With "Anonymous", the names stay hidden from the correctors.
+
+![Option Anonymous under Identity of examinees highlighted, below it notification, grading period and two reminders](assets/assessing_tests_anonymously_workflow_tab_config2_v2_en.png){ class="shadow lightbox" title="Segment Configuration in the correction workflow · 2026.10.02" }
+
+Under "Notify about new grading assignments", you define when the correctors learn about new assignments: "Immediately after test submission" or "Once a day at night". The fields "Grading period", "1 reminder after" and "2 reminder after" count in working days from Monday to Friday. The grading period starts when the assignment is created. Enter the smallest number for the first reminder, a larger one for the second reminder and the largest one for the grading period, for example 5, 8 and 10.
+
+If you enter a grading period, "Notification subject" and "Notification body" are mandatory fields. If you enter a reminder, its fields "Reminder subject" and "Reminder body" are mandatory as well. With "Choose language template", you insert prepared texts in a language of your choice.
+
+
+### Step 5: Save the configuration {: #step-5}
 
 Save the configuration with "Save".
 
-### Step 6
+### Step 6: Enter the correctors {: #step-6}
 
-In the "Correctors" tab, you add the people who are to correct this test learning resource with "Add corrector". It doesn't matter what role the person has in OpenOlat. Even users who do not otherwise have a coach role can be added as correctors.
+In the segment "Correctors", you add the people who are to correct this test learning resource with "Add corrector". A wizard guides you through search, confirmation and notification. You can enter people with any role in OpenOlat.
 
 At the end of each row, the "More actions" icon opens a menu with "Show assignments", "Send e-mail", "Download report", "Set absence leave", "Deactivate" and "Remove". For a deactivated person, the menu shows "Activate" instead of "Deactivate" and "Set absence leave".
 
-![Button Add corrector and the open More actions menu of a corrector with six entries](assets/assessing_tests_anonymously_workflow_tab_correctors1_v2_en.png){ class="shadow lightbox" title="Correctors tab in the correction workflow · 2026.10.02" }
+![Button Add corrector and the open More actions menu of a corrector with six entries](assets/assessing_tests_anonymously_workflow_tab_correctors1_v2_en.png){ class="shadow lightbox" title="Segment Correctors in the correction workflow · 2026.10.02" }
 
-### Step 7
-
-In the "Assignments" tab, you see the processing status of the grading assignments of all correctors. The filters narrow down the list, for example by "Corrector", "Status / Deadline" or "Grading period". By default, the "Status / Deadline" filter shows the assignments with "Unassigned" and "Open". The "Deadline" column shows the state of an assignment, for example "Assigned". With "Report", you download the state of the grading assignments as an Excel file.
-
-If the "Anonymous" option is set for the test, the list names only the correctors, not the assessed persons.
-
-![Filter Status / Deadline with Unassigned and Open and the Deadline column highlighted, the rows name the corrector, not the assessed person](assets/assessing_tests_anonymously_workflow_tab_assignments_v2_en.png){ class="shadow lightbox" title="Assignments tab in the correction workflow · 2026.10.02" }
-
-### Step 8
+### Step 7: Set the correction at the course element {: #step-7}
 
 Check the "Correction" setting of the course element Test in the course:<br>
 `Course > Administration > Course editor > Select course element Test > Tab "Test configuration" > Section "Correction"`
 
-Only with "Manual by correctors" does OpenOlat create a grading assignment after each completed test. If another option is selected, the course editor points this out with a warning.
+Select "Manual by correctors". With this option, OpenOlat creates a grading assignment after each completed test, and the correction runs through these assignments. If another option is selected, the course editor points this out with a warning.
+
+### Step 8: Follow the state of the grading assignments {: #step-8}
+
+In the segment "Assignments" of the test learning resource, you see the processing status of the grading assignments of all correctors. The filters narrow down the list, for example by "Corrector", "Status / Deadline" or "Grading period". By default, the "Status / Deadline" filter shows the assignments with "Unassigned" and "Open". The "Deadline" column shows the remaining days. If no grading period is entered, it shows the state of the assignment, for example "Assigned". With "Report", you download the state of the grading assignments as an Excel file.
+
+If the "Anonymous" option is set for the test, the list names only the correctors.
+
+![Filter Status / Deadline with Unassigned and Open and the Deadline column highlighted, the rows name the corrector](assets/assessing_tests_anonymously_workflow_tab_assignments_v2_en.png){ class="shadow lightbox" title="Segment Assignments in the correction workflow · 2026.10.02" }
 
 [To the top of the page ^](#assessing_tests_anonymously)
 
@@ -107,17 +109,17 @@ Only with "Manual by correctors" does OpenOlat create a grading assignment after
 
 If the correction of the course element Test is set to "Manual by course coach/owner", or if the test contains questions that a person has to correct, coaches and owners of the course correct the tests themselves. They work in the course, in the course element Test, with the correction tool. With "Manual by correctors", the course element shows no "Correction tool" button, and the correction runs through the [grading assignments](#correction_by_correctors).
 
-Whether the correction tool shows the names of the participants is defined by system administrators in the system administration for the whole OpenOlat instance: `Administration > e-Assessment > Test > Tab "Correction"`, field "Correction tool" with the option "Anonymous". The anonymous display is preset. The "Anonymous" option in the correction workflow of the test learning resource has no effect here. Find out more: [e-Assessment Administration: Test](../../manual_admin/administration/e-Assessment_Test.md#tab_correction)
+Whether the correction tool shows the names of the participants is defined by system administrators in the system administration for the whole OpenOlat instance: `Administration > e-Assessment > Test > Segment "Correction"`, field "Correction tool" with the option "Anonymous". The anonymous display is preset. The "Anonymous" option in the correction workflow of the test learning resource has no effect here. Find out more: [e-Assessment Administration: Test](../../manual_admin/administration/e-Assessment_Test.md#tab_correction)
 
 You open the correction tool in the course element:<br>
-`Course > Course element Test > Tab "Participants" > Button "Correction tool"`
+`Course > Course element Test > Segment "Participants" > Button "Correction tool"`
 
-![Course element Test in the navigation of the course, tab Participants and button Correction tool highlighted](assets/assessing_tests_anonymously_correction_tool1_v2_en.png){ class="shadow lightbox" title="Participants tab in the course element Test · 2026.10.02" }
+![Course element Test in the navigation of the course, segment Participants and button Correction tool highlighted](assets/assessing_tests_anonymously_correction_tool1_v2_en.png){ class="shadow lightbox" title="Segment Participants in the course element Test · 2026.10.02" }
 
 Alternatively, you can also access the correction tool via the assessment tool:<br>
-`Course > Administration > Assessment tool > Course element Test > Tab "Participants" > Button "Correction tool"`
+`Course > Administration > Assessment tool > Course element Test > Segment "Participants" > Button "Correction tool"`
 
-![Course element Test in the navigation of the assessment tool, tab Participants and button Correction tool highlighted](assets/assessing_tests_anonymously_correction_tool2_v2_en.png){ class="shadow lightbox" title="Course element Test in the assessment tool · 2026.10.02" }
+![Course element Test in the navigation of the assessment tool, segment Participants and button Correction tool highlighted](assets/assessing_tests_anonymously_correction_tool2_v2_en.png){ class="shadow lightbox" title="Course element Test in the assessment tool · 2026.10.02" }
 
 If assessments have already been finalized, the button first opens the dialog "Reopen closed assessments". With "Reopen assessment" you reopen the finalized assessments for a new correction, with "See correction read only" you see the correction without changing anything.
 
@@ -152,19 +154,21 @@ If the anonymous display is switched on, you see no names in the correction tool
 If you are entered as a corrector in the correction workflow of a test, you find the tests you are to correct as grading assignments in Coaching. If the "Anonymous" option is set for the test, you correct without seeing the names of the assessed persons.
 
 You open your assignments under:<br>
-`Coaching > Assessment orders > Tab "Grading assignments"`
+`Coaching > Assessment orders > Segment "Grading assignments"`
 
-If you are neither a coach nor an owner of a learning resource, the other tabs are missing. The list "My grading assignments" then appears directly below the title "Assessment orders". With the "Anonymous" option, the columns "Username", "First name" and "Last name" of the assessed person show only a dash. With "Grade", you open an assignment.
+With "Grade", you open an assignment. With the "Anonymous" option, the columns "Username", "First name" and "Last name" of the assessed person show a dash.
 
-![Tab Grading assignments and link Grade highlighted, the columns Username, First name and Last name show only a dash](assets/assessing_tests_anonymously_corrector_assignments_v1_en.png){ class="shadow lightbox" title="Grading assignments tab under Assessment orders · 2026.10.02" }
+![Segment Grading assignments and link Grade highlighted, the columns Username, First name and Last name show only a dash](assets/assessing_tests_anonymously_corrector_assignments_v1_en.png){ class="shadow lightbox" title="Segment Grading assignments under Assessment orders · 2026.10.02" }
 
-OpenOlat then shows the questions of the assessed person. Instead of the name, the title shows the identifier in the format ABC-DEF, for example `Participant: DCK-URY`. Click a question to open the answer and the assessment form.
+If you are only a corrector, the list "My grading assignments" appears directly below the title "Assessment orders".
+
+After you click "Grade", OpenOlat shows the questions of the assessed person. Instead of the name, the title shows the identifier in the format ABC-DEF, for example `Participant: DCK-URY`. Click a question to open the answer and the assessment form. With "Save results as completed", you complete the entire assignment at the end.
 
 ![Title with the identifier DCK-URY, the question Gewaltenteilung and the button Save results as completed highlighted](assets/assessing_tests_anonymously_corrector_overview_v1_en.png){ class="shadow lightbox" title="Questions of a grading assignment · 2026.10.02" }
 
 In the question, you enter the "Score" and add a "Comment" or "Assessment documents" if needed. With "Save", you stay in the question, with "Save and next" you move to the next question, with "Save and back to overview" you return to the list of questions. "Save and next" only appears if another question follows.
 
-![Field Score and the buttons Save and Save and back to overview highlighted, the question shows no identifier of the person](assets/assessing_tests_anonymously_corrector_grading_v1_en.png){ class="shadow lightbox" title="Assessment form in the grading assignment · 2026.10.02" }
+![Field Score and the buttons Save and Save and back to overview highlighted](assets/assessing_tests_anonymously_corrector_grading_v1_en.png){ class="shadow lightbox" title="Assessment form in the grading assignment · 2026.10.02" }
 
 The assignment is only completed in the list of questions: With "Save results as completed" and the confirmation in the following dialog, OpenOlat sets the grading assignment to done.
 
@@ -179,13 +183,13 @@ Find out more about grading assignments in Coaching: [Coaching - Assessment Orde
 
 - [x] Has the correction workflow been enabled in the test learning resource?
 - [x] Has a decision been made as to whether the correctors should know the participants' names?<br>
-    `Test > Administration > Correction workflow > Tab "Configuration"`
+    `Test > Administration > Correction workflow > Segment "Configuration"`
 - [x] Has a grading period been set?<br>
-    `Test > Administration > Correction workflow > Tab "Configuration"`
+    `Test > Administration > Correction workflow > Segment "Configuration"`
 - [x] Have the various notifications to the correctors been configured?<br>
-    `Test > Administration > Correction workflow > Tab "Configuration"`
+    `Test > Administration > Correction workflow > Segment "Configuration"`
 - [x] Have all correctors been selected and added?<br>
-    `Test > Administration > Correction workflow > Tab "Correctors"`
+    `Test > Administration > Correction workflow > Segment "Correctors"`
 - [x] Is the correction of the course element Test set to "Manual by correctors"?<br>
     `Course > Administration > Course editor > Select course element Test > Tab "Test configuration" > Section "Correction"`
 

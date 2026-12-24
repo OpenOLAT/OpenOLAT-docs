@@ -164,6 +164,10 @@ In the newly created form learning resource, open the editor under `Form > Admin
 
 ![Menu Administration of a form learning resource expanded, the entry Form editor highlighted](assets/oral_exam_step3c_v2_en.png){ class="shadow lightbox" title="Menu Administration of the form learning resource · 2026.09.28" } 
 
+!!! tip "Tip"
+
+    Check **before** the first oral exam whether the examiners can provide all the necessary information in the form. Once the form has been used, it can only be changed to a limited extent. This way, all examinees are assessed according to the same criteria.
+
 For detailed information on how to create a rubric form, see here:
 
 [The form element rubric >](../../manual_user/learningresources/Form_Element_Rubric.md)<br>
@@ -235,39 +239,33 @@ If you are not yet familiar with the members management, you can find more infor
 
 ## Step 6, Method a): Conducting the oral exam using an online form {: #step_6a}
 
-!!! tip "Tip"
-
-    As a course owner, please remember: Has the status of the course been set to "Published"?
+The prerequisite is that course owners have set the course to "Published".
 
 Determine which examiner keeps the record in OpenOlat.<br>
 As the recorder (OpenOlat role "Coach"), proceed as follows:
 
 - Open the course.
 - Select the relevant course element "Assessment".
-- Select the examinee in the tab "Participants" by clicking on the name.
+- Select the segment "Participants". The segments are the buttons that appear side by side above the view of the course element, among them "Overview" and "Participants". The active segment is highlighted, and a click on another one switches the view below.
+- Click the name of the examinee in the list.
 
-![Tab Participants in the course element Assessment with the list of examinees highlighted](assets/oral_exam_step6a_v1_de.png){ class="shadow lightbox" title="Course element Assessment as seen by the coaches" } 
+![Segment Participants in the course element Assessment with the list of examinees highlighted](assets/oral_exam_step6a_v1_de.png){ class="shadow lightbox" title="Course element Assessment as seen by the coaches" } 
 
-You can now enter your assessment of this person's oral exam in the fields displayed:
+During the oral exam, you enter your assessment of this person:
 
-- Score
-- whether passed or not passed
-- The comment for participants is useful if they are able to or are expected to access this course themselves after the oral exam.
-- Assessment documents (files) can be attached.
-- In the field "Comment for other coaches", you can, for example, note down key points from the discussion among the examiners.
-- **To use the rubric form, click the button "Edit" in the section "Rubric assessment".**
-- To complete the oral exam, click the button "Finalize assessment and release" at the bottom.
+- **Rubric assessment**: With the button "Edit", you open the rubric form that you created in [step 3](#step_3).
+- **Score and Passed**: Enter the score and select whether the person has passed.
+- **Comment for participants**: The comment is intended for people who access the course themselves after the exam.
+- **Assessment documents**: Attach files if needed.
+- **Comment for other coaches**: Note down, for example, key points from the discussion among the examiners.
 
 ![Button Edit in the section Rubric assessment, below it the fields of the performance overview](assets/oral_exam_step6b_v1_de.png){ class="shadow lightbox" title="Assessment of an examinee" } 
 
-After clicking "Edit" in the section "Rubric assessment", the rubric form is available for entering your ratings and comments on the exam performance.
-
-!!! tip "Tip"
-
-    As the creator of the rubric form, please make sure **before** the first oral exam that the examiners can provide all the necessary information.
-    Once the form has been used, it cannot simply be modified for the other examinees. (All examinees should be assessed with the same form and according to the same criteria.)
+In the rubric form, you select a level for each question and add a comment if needed. With "Save and finish", you complete the form.
 
 ![Rubric form with three questions, levels from very good to insufficient and a comment field for each](assets/oral_exam_step6c_v1_de.png){ class="shadow lightbox" title="Dialog Rubric assessment" } 
+
+You complete the oral exam in the assessment of the person with the button "Finalize assessment and release" at the bottom.
 
 [To the top of the page ^](#oral_exam)
 
@@ -282,7 +280,7 @@ If the record of the oral exam is to be on paper, OpenOlat creates a PDF. This w
 - Under the icon with the 3 dots, you will find the option "Rubric form as PDF".
 - Download this PDF file and print it out.
 
-![Menu with the 3 dots of a row in the participant list with the entry Rubric form as PDF highlighted](assets/oral_exam_step6print1_v1_de.png){ class="shadow lightbox" title="Tab Participants in the course element Assessment" }  
+![Menu with the 3 dots of a row in the participant list with the entry Rubric form as PDF highlighted](assets/oral_exam_step6print1_v1_de.png){ class="shadow lightbox" title="Segment Participants in the course element Assessment" }  
 
 [To the top of the page ^](#oral_exam)
 
@@ -298,7 +296,7 @@ The score generated by the rubric form is automatically taken over as a sum or a
 
 Above the list of participants, you will find buttons for the options described below.
 
-![Buttons Adjust grade scale, Start new bulk assessment, Export data and Statistic above the participant list](assets/oral_exam_step7a_v1_de.png){ class="shadow lightbox" title="Actions in the tab Participants" }  
+![Buttons Adjust grade scale, Start new bulk assessment, Export data and Statistic above the participant list](assets/oral_exam_step7a_v1_de.png){ class="shadow lightbox" title="Actions in the segment Participants" }  
 
 ### Adjust the rating scale {: #step_7_scale}
 
@@ -326,7 +324,7 @@ The report is an Excel file (`Course_results.xlsx`) in a ZIP file, with one row 
 
 The button "Statistic" displays a table with the results of the rubric elements, both the points of individual questions and the total score of the participants and the averages.
 
-![Highlighted button Statistic on the right above the participant list](assets/oral_exam_step7d_v1_de.png){ class="shadow lightbox" title="Button Statistic in the tab Participants" } 
+![Highlighted button Statistic on the right above the participant list](assets/oral_exam_step7d_v1_de.png){ class="shadow lightbox" title="Button Statistic in the segment Participants" } 
 
 Clicking the button "Statistic" opens the table with detailed information.
 
@@ -339,7 +337,7 @@ With the download button you get an Excel file of the results.
 ### Assessment tool {: #step_7_assessment_tool}
 
 Alternatively, the same buttons can also be found in the assessment tool:<br>
-`Course > Administration > Assessment tool > "Course element Assessment" > Tab "Participants"`
+`Course > Administration > Assessment tool > "Course element Assessment" > Segment "Participants"`
 
 ![The same buttons in the assessment tool, reached via the course element Assessment in the navigation on the left](assets/oral_exam_step7f_v1_de.png){ class="shadow lightbox" title="Assessment tool of the course" }  
 

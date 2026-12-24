@@ -39,64 +39,66 @@ OpenOlat kennt dafür zwei Wege. Welcher gilt, entscheidet die Einstellung "Korr
 
 Sollen Korrektor:innen einen Test anonym korrigieren, richten Besitzer:innen des Tests dafür den Korrektur-Workflow in der Test-Lernressource ein. Die Option "Anonym" bei "Identität der Prüflinge" gilt für alle Korrekturaufträge dieses Tests. Alle Einstellungen des Korrektur-Workflows beschreibt die Seite [Test: Korrektur-Workflow](../../manual_user/learningresources/Test_correction_workflow.de.md).
 
-Damit Korrektor:innen ihre Aufträge im Coaching sehen, ist der Korrektur-Workflow zudem in der System-Administration eingeschaltet: `Administration > e-Assessment > Test > Tab "Korrektur-Workflow"`, Kontrollkästchen "Korrektur Workflow einschalten". Voreingestellt ist er eingeschaltet.
+Voraussetzung ist, dass Systemadministrator:innen den Korrektur-Workflow für die Instanz eingeschaltet haben: `Administration > e-Assessment > Test > Segment "Korrektur-Workflow"`. Das ist die Voreinstellung.
 
-### Schritt 1
+### Schritt 1: Test-Lernressource öffnen {: #schritt-1}
 
 Wählen Sie die betroffene Test-Lernressource aus. Es gibt dazu 2 Wege:
 
 - Sie können die Test-Lernressource direkt im Autorenbereich auswählen.<br>
 - Oder Sie wählen im Kurseditor den Testkursbaustein und öffnen im Tab "Test-Konfiguration" die Test-Lernressource mit Klick auf "Lernressource bearbeiten".
 
-### Schritt 2
+### Schritt 2: Korrektur-Workflow öffnen {: #schritt-2}
 
 Öffnen Sie in der Test-Lernressource den Korrektur-Workflow:<br>
 `Test > Administration > Korrektur-Workflow`
 
 
-### Schritt 3
+### Schritt 3: Korrektur-Workflow einschalten {: #schritt-3}
 
-Im Tab "Konfiguration" schalten Sie das Kontrollkästchen "Korrektur-Workflow" ein.
+Oben stehen drei Schaltflächen nebeneinander, die Segmente "Konfiguration", "Korrektor:innen" und "Korrekturaufträge". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter.
 
-
-### Schritt 4
-
-Sobald der Korrektur-Workflow eingeschaltet ist, erscheinen die weiteren Felder. Bei "Identität der Prüflinge" wählen Sie "Anonym" oder "Name der Prüflinge während Korrektur anzeigen". Mit "Anonym" sehen die Korrektor:innen in ihren Korrekturaufträgen keine Namen.
-
-![Option Anonym bei Identität der Prüflinge markiert, darunter Benachrichtigung, Korrekturzeitraum und zwei Erinnerungen](assets/assessing_tests_anonymously_workflow_tab_config2_v2_de.png){ class="shadow lightbox" title="Tab Konfiguration im Korrektur-Workflow · 2026.10.02" }
-
-Unter "Benachrichtigung bei neuen Zuweisungen" legen Sie fest, wann die Korrektor:innen von neuen Aufträgen erfahren: "Sofort nach Testabschluss" oder "Einmal pro Tag nachts". Die Felder "Korrekturzeitraum", "1. Erinnerung nach" und "2. Erinnerung nach" zählen in Arbeitstagen von Montag bis Freitag. Die 2. Erinnerung liegt nach der 1., der Korrekturzeitraum nach beiden.
-
-Tragen Sie einen Korrekturzeitraum ein, sind "Benachrichtigung Betreffzeile" und "Benachrichtigung" Pflichtfelder. Dasselbe gilt für jede eingetragene Erinnerung mit ihren Feldern "Erinnerung Betreffzeile" und "Erinnerung". Mit "Vorlage Sprache wählen" setzen Sie vorbereitete Texte in einer Sprache Ihrer Wahl ein.
+Im Segment "Konfiguration" schalten Sie das Kontrollkästchen "Korrektur-Workflow" ein.
 
 
-### Schritt 5
+### Schritt 4: Anonyme Korrektur und Fristen festlegen {: #schritt-4}
+
+Sobald der Korrektur-Workflow eingeschaltet ist, erscheinen die weiteren Felder. Bei "Identität der Prüflinge" wählen Sie "Anonym" oder "Name der Prüflinge während Korrektur anzeigen". Mit "Anonym" bleiben die Namen für die Korrektor:innen verborgen.
+
+![Option Anonym bei Identität der Prüflinge markiert, darunter Benachrichtigung, Korrekturzeitraum und zwei Erinnerungen](assets/assessing_tests_anonymously_workflow_tab_config2_v2_de.png){ class="shadow lightbox" title="Segment Konfiguration im Korrektur-Workflow · 2026.10.02" }
+
+Unter "Benachrichtigung bei neuen Zuweisungen" legen Sie fest, wann die Korrektor:innen von neuen Aufträgen erfahren: "Sofort nach Testabschluss" oder "Einmal pro Tag nachts". Die Felder "Korrekturzeitraum", "1. Erinnerung nach" und "2. Erinnerung nach" zählen in Arbeitstagen von Montag bis Freitag. Der Korrekturzeitraum beginnt, wenn der Auftrag entsteht. Tragen Sie für die 1. Erinnerung die kleinste, für die 2. Erinnerung eine grössere und für den Korrekturzeitraum die grösste Zahl ein, zum Beispiel 5, 8 und 10.
+
+Tragen Sie einen Korrekturzeitraum ein, sind "Benachrichtigung Betreffzeile" und "Benachrichtigung" Pflichtfelder. Tragen Sie eine Erinnerung ein, sind deren Felder "Erinnerung Betreffzeile" und "Erinnerung" ebenfalls Pflichtfelder. Mit "Vorlage Sprache wählen" setzen Sie vorbereitete Texte in einer Sprache Ihrer Wahl ein.
+
+
+### Schritt 5: Konfiguration speichern {: #schritt-5}
 
 Speichern Sie die Konfiguration mit "Speichern".
 
 
-### Schritt 6
+### Schritt 6: Korrektor:innen eintragen {: #schritt-6}
 
-Im Tab "Korrektor:innen" fügen Sie mit "Korrektor:in hinzufügen" die Personen hinzu, die diese Test-Lernressource korrigieren sollen. Dabei ist es egal, welche Rolle die Person in OpenOlat besitzt. Auch Benutzer:innen, die sonst keine Betreuer:innen-Rolle haben, können als Korrektor:innen hinzugefügt werden.
+Im Segment "Korrektor:innen" fügen Sie mit "Korrektor:in hinzufügen" die Personen hinzu, die diese Test-Lernressource korrigieren sollen. Ein Assistent führt Sie durch Suche, Bestätigung und Benachrichtigung. Sie können Personen mit jeder Rolle in OpenOlat eintragen.
 
 Am Ende jeder Zeile öffnet das Symbol "Weitere Aktionen" ein Menü mit "Zuweisungen anzeigen", "Korrektor:in kontaktieren", "Report herunterladen", "Abwesenheit erfassen", "Deaktivieren" und "Entfernen". Bei einer deaktivierten Person steht dort "Aktivieren" statt "Deaktivieren" und "Abwesenheit erfassen".
 
-![Button Korrektor:in hinzufügen und das geöffnete Menü Weitere Aktionen einer Korrektor:in mit sechs Einträgen](assets/assessing_tests_anonymously_workflow_tab_correctors1_v2_de.png){ class="shadow lightbox" title="Tab Korrektor:innen im Korrektur-Workflow · 2026.10.02" }
+![Button Korrektor:in hinzufügen und das geöffnete Menü Weitere Aktionen einer Korrektor:in mit sechs Einträgen](assets/assessing_tests_anonymously_workflow_tab_correctors1_v2_de.png){ class="shadow lightbox" title="Segment Korrektor:innen im Korrektur-Workflow · 2026.10.02" }
 
-### Schritt 7
-
-Im Tab "Korrekturaufträge" sehen Sie den Bearbeitungsstand der Korrekturaufträge aller Korrektor:innen. Die Filter grenzen die Liste ein, etwa nach "Korrektor:in", "Status" oder "Korrekturzeitraum". Voreingestellt zeigt der Filter "Status" die Aufträge mit "Nicht zugewiesen" und "Offen". Die Spalte "Frist" zeigt den Stand eines Auftrags, etwa "Zugeteilt". Mit "Bericht" laden Sie den Stand der Korrekturaufträge als Excel-Datei herunter.
-
-Ist für den Test die Option "Anonym" gesetzt, nennt die Liste nur die Korrektor:innen, nicht die geprüften Personen.
-
-![Filter Status mit Nicht zugewiesen und Offen sowie die Spalte Frist markiert, die Zeilen nennen die Korrektor:in, nicht die geprüfte Person](assets/assessing_tests_anonymously_workflow_tab_assignments_v2_de.png){ class="shadow lightbox" title="Tab Korrekturaufträge im Korrektur-Workflow · 2026.10.02" }
-
-### Schritt 8
+### Schritt 7: Korrektur am Kursbaustein einstellen {: #schritt-7}
 
 Prüfen Sie im Kurs die Einstellung "Korrektur" am Kursbaustein Test:<br>
 `Kurs > Administration > Kurseditor > Kursbaustein Test wählen > Tab "Test-Konfiguration" > Abschnitt "Korrektur"`
 
-Nur mit "Manuell durch Korrektor:innen" erstellt OpenOlat nach jedem abgeschlossenen Test einen Korrekturauftrag. Steht eine andere Option, weist der Kurseditor mit einem Hinweis darauf hin.
+Wählen Sie "Manuell durch Korrektor:innen". Mit dieser Option erstellt OpenOlat nach jedem abgeschlossenen Test einen Korrekturauftrag, und die Korrektur läuft über diese Aufträge. Steht eine andere Option, weist der Kurseditor mit einem Hinweis darauf hin.
+
+### Schritt 8: Stand der Korrekturaufträge verfolgen {: #schritt-8}
+
+Im Segment "Korrekturaufträge" der Test-Lernressource sehen Sie den Bearbeitungsstand der Korrekturaufträge aller Korrektor:innen. Die Filter grenzen die Liste ein, etwa nach "Korrektor:in", "Status" oder "Korrekturzeitraum". Voreingestellt zeigt der Filter "Status" die Aufträge mit "Nicht zugewiesen" und "Offen". Die Spalte "Frist" zeigt die verbleibenden Tage. Ist kein Korrekturzeitraum eingetragen, zeigt sie den Stand des Auftrags, etwa "Zugeteilt". Mit "Bericht" laden Sie den Stand der Korrekturaufträge als Excel-Datei herunter.
+
+Ist für den Test die Option "Anonym" gesetzt, nennt die Liste nur die Korrektor:innen.
+
+![Filter Status mit Nicht zugewiesen und Offen sowie die Spalte Frist markiert, die Zeilen nennen die Korrektor:in](assets/assessing_tests_anonymously_workflow_tab_assignments_v2_de.png){ class="shadow lightbox" title="Segment Korrekturaufträge im Korrektur-Workflow · 2026.10.02" }
 
 [zum Seitenanfang ^](#assessing_tests_anonymously)
 
@@ -107,17 +109,17 @@ Nur mit "Manuell durch Korrektor:innen" erstellt OpenOlat nach jedem abgeschloss
 
 Steht die Korrektur am Kursbaustein Test auf "Manuell durch Kursbetreuer:in oder -besitzer:in" oder enthält der Test Fragen, die eine Person korrigieren muss, korrigieren Betreuer:innen und Besitzer:innen des Kurses die Tests selbst. Sie arbeiten dazu im Kurs, im Kursbaustein Test, mit dem Korrekturwerkzeug. Bei "Manuell durch Korrektor:innen" zeigt der Kursbaustein keinen Button "Korrekturwerkzeug", die Korrektur läuft dann über die [Korrekturaufträge](#correction_by_correctors).
 
-Ob das Korrekturwerkzeug die Namen der Teilnehmenden zeigt, legen Systemadministrator:innen in der System-Administration für die ganze OpenOlat-Instanz fest: `Administration > e-Assessment > Test > Tab "Korrektur"`, Feld "Korrekturwerkzeug" mit der Option "Anonym". Voreingestellt ist die anonyme Anzeige. Die Option "Anonym" im Korrektur-Workflow der Test-Lernressource wirkt hier nicht. Mehr dazu: [e-Assessment Administration: Test](../../manual_admin/administration/e-Assessment_Test.de.md#tab_correction)
+Ob das Korrekturwerkzeug die Namen der Teilnehmenden zeigt, legen Systemadministrator:innen in der System-Administration für die ganze OpenOlat-Instanz fest: `Administration > e-Assessment > Test > Segment "Korrektur"`, Feld "Korrekturwerkzeug" mit der Option "Anonym". Voreingestellt ist die anonyme Anzeige. Die Option "Anonym" im Korrektur-Workflow der Test-Lernressource wirkt hier nicht. Mehr dazu: [e-Assessment Administration: Test](../../manual_admin/administration/e-Assessment_Test.de.md#tab_correction)
 
 Das Korrekturwerkzeug öffnen Sie im Kursbaustein:<br>
-`Kurs > Kursbaustein Test > Tab "Teilnehmer:innen" > Button "Korrekturwerkzeug"`
+`Kurs > Kursbaustein Test > Segment "Teilnehmer:innen" > Button "Korrekturwerkzeug"`
 
-![Kursbaustein Test in der Navigation des Kurses, Tab Teilnehmer:innen und Button Korrekturwerkzeug markiert](assets/assessing_tests_anonymously_correction_tool1_v2_de.png){ class="shadow lightbox" title="Tab Teilnehmer:innen im Kursbaustein Test · 2026.10.02" }
+![Kursbaustein Test in der Navigation des Kurses, Segment Teilnehmer:innen und Button Korrekturwerkzeug markiert](assets/assessing_tests_anonymously_correction_tool1_v2_de.png){ class="shadow lightbox" title="Segment Teilnehmer:innen im Kursbaustein Test · 2026.10.02" }
 
 Alternativ gelangen Sie auch über das Bewertungswerkzeug zum Korrekturwerkzeug:<br>
-`Kurs > Administration > Bewertungswerkzeug > Kursbaustein Test > Tab "Teilnehmer:innen" > Button "Korrekturwerkzeug"`
+`Kurs > Administration > Bewertungswerkzeug > Kursbaustein Test > Segment "Teilnehmer:innen" > Button "Korrekturwerkzeug"`
 
-![Kursbaustein Test in der Navigation des Bewertungswerkzeugs, Tab Teilnehmer:innen und Button Korrekturwerkzeug markiert](assets/assessing_tests_anonymously_correction_tool2_v2_de.png){ class="shadow lightbox" title="Kursbaustein Test im Bewertungswerkzeug · 2026.10.02" }
+![Kursbaustein Test in der Navigation des Bewertungswerkzeugs, Segment Teilnehmer:innen und Button Korrekturwerkzeug markiert](assets/assessing_tests_anonymously_correction_tool2_v2_de.png){ class="shadow lightbox" title="Kursbaustein Test im Bewertungswerkzeug · 2026.10.02" }
 
 Sind bereits Bewertungen abgeschlossen, öffnet der Button zuerst den Dialog "Abgeschlossene Bewertungen wieder öffnen". Mit "Bewertung wiederöffnen" öffnen Sie die abgeschlossenen Bewertungen für eine erneute Korrektur, mit "Korrektur nur sehen" sehen Sie die Korrektur, ohne etwas zu ändern.
 
@@ -152,19 +154,21 @@ Ist die anonyme Anzeige eingeschaltet, sehen Sie im Korrekturwerkzeug keine Name
 Sind Sie im Korrektur-Workflow eines Tests als Korrektor:in eingetragen, finden Sie die Tests, die Sie korrigieren sollen, als Korrekturaufträge im Coaching. Ist für den Test die Option "Anonym" gesetzt, korrigieren Sie, ohne die Namen der geprüften Personen zu sehen.
 
 Ihre Aufträge öffnen Sie unter:<br>
-`Coaching > Bewertungsaufträge > Tab "Korrekturaufträge"`
+`Coaching > Bewertungsaufträge > Segment "Korrekturaufträge"`
 
-Sind Sie weder Betreuer:in noch Besitzer:in einer Lernressource, fehlen die übrigen Tabs. Die Liste "Meine Zuweisungen" steht dann direkt unter dem Titel "Bewertungsaufträge". Bei der Option "Anonym" zeigen die Spalten "Anmeldename", "Vorname" und "Nachname" der geprüften Person nur einen Strich. Mit "Korrigieren" öffnen Sie einen Auftrag.
+Mit "Korrigieren" öffnen Sie einen Auftrag. Bei der Option "Anonym" zeigen die Spalten "Anmeldename", "Vorname" und "Nachname" der geprüften Person einen Strich.
 
-![Tab Korrekturaufträge und Link Korrigieren markiert, die Spalten Anmeldename, Vorname und Nachname zeigen nur einen Strich](assets/assessing_tests_anonymously_corrector_assignments_v1_de.png){ class="shadow lightbox" title="Tab Korrekturaufträge unter Bewertungsaufträge · 2026.10.02" }
+![Segment Korrekturaufträge und Link Korrigieren markiert, die Spalten Anmeldename, Vorname und Nachname zeigen nur einen Strich](assets/assessing_tests_anonymously_corrector_assignments_v1_de.png){ class="shadow lightbox" title="Segment Korrekturaufträge unter Bewertungsaufträge · 2026.10.02" }
 
-OpenOlat zeigt dann die Fragen der geprüften Person. Statt ihres Namens nennt der Titel ihre Kennung im Format ABC-DEF, zum Beispiel `Teilnehmer:in: DCK-URY`. Mit Klick auf eine Frage öffnen Sie die Antwort und das Bewertungsformular.
+Sind Sie ausschliesslich Korrektor:in, steht die Liste "Meine Zuweisungen" direkt unter dem Titel "Bewertungsaufträge".
+
+Nach dem Klick auf "Korrigieren" zeigt OpenOlat die Fragen der geprüften Person. Statt ihres Namens nennt der Titel ihre Kennung im Format ABC-DEF, zum Beispiel `Teilnehmer:in: DCK-URY`. Mit Klick auf eine Frage öffnen Sie die Antwort und das Bewertungsformular. Mit "Als endgültiges Resultat speichern" schliessen Sie am Ende den ganzen Auftrag ab.
 
 ![Titel mit der Kennung DCK-URY, die Frage Gewaltenteilung und der Button Als endgültiges Resultat speichern markiert](assets/assessing_tests_anonymously_corrector_overview_v1_de.png){ class="shadow lightbox" title="Fragen eines Korrekturauftrags · 2026.10.02" }
 
 In der Frage tragen Sie die "Punkte" ein und ergänzen bei Bedarf einen "Kommentar" oder ein "Bewertungsdokument". Mit "Speichern" bleiben Sie in der Frage, mit "Speichern und weiter" wechseln Sie zur nächsten Frage, mit "Speichern und zur Übersicht" kehren Sie zur Liste der Fragen zurück. "Speichern und weiter" erscheint nur, wenn eine weitere Frage folgt.
 
-![Feld Punkte sowie die Buttons Speichern und Speichern und zur Übersicht markiert, die Frage nennt keine Kennung der Person](assets/assessing_tests_anonymously_corrector_grading_v1_de.png){ class="shadow lightbox" title="Bewertungsformular einer Frage im Korrekturauftrag · 2026.10.02" }
+![Feld Punkte sowie die Buttons Speichern und Speichern und zur Übersicht markiert](assets/assessing_tests_anonymously_corrector_grading_v1_de.png){ class="shadow lightbox" title="Bewertungsformular einer Frage im Korrekturauftrag · 2026.10.02" }
 
 Abgeschlossen ist der Auftrag erst in der Liste der Fragen: Mit "Als endgültiges Resultat speichern" und der Bestätigung im folgenden Dialog setzt OpenOlat den Korrekturauftrag auf erledigt.
 
@@ -179,13 +183,13 @@ Mehr zu den Korrekturaufträgen im Coaching: [Coaching - Bewertungsaufträge](..
 
 - [x] Wurde der Korrektur-Workflow in der Test-Lernressource aktiviert?
 - [x] Wurde entschieden, ob die Teilnehmer:innen den Korrektor:innen namentlich bekannt sein sollen oder nicht?<br>
-    `Test > Administration > Korrektur-Workflow > Tab "Konfiguration"`
+    `Test > Administration > Korrektur-Workflow > Segment "Konfiguration"`
 - [x] Wurde ein Korrekturzeitraum festgelegt?<br>
-    `Test > Administration > Korrektur-Workflow > Tab "Konfiguration"`
+    `Test > Administration > Korrektur-Workflow > Segment "Konfiguration"`
 - [x] Wurden die verschiedenen Benachrichtigungen an die Korrektor:innen konfiguriert?<br>
-    `Test > Administration > Korrektur-Workflow > Tab "Konfiguration"`
+    `Test > Administration > Korrektur-Workflow > Segment "Konfiguration"`
 - [x] Wurden alle Korrektor:innen bestimmt und hinzugefügt?<br>
-    `Test > Administration > Korrektur-Workflow > Tab "Korrektor:innen"`
+    `Test > Administration > Korrektur-Workflow > Segment "Korrektor:innen"`
 - [x] Steht die Korrektur am Kursbaustein Test auf "Manuell durch Korrektor:innen"?<br>
     `Kurs > Administration > Kurseditor > Kursbaustein Test wählen > Tab "Test-Konfiguration" > Abschnitt "Korrektur"`
 

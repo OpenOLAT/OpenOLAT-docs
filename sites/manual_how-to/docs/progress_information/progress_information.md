@@ -17,13 +17,16 @@
     * (Access to a course in which you are a coach)
 
 
-## A) Selection of a course element as a coach {: #by_course_element}
+## A) View the learning status in the course element {: #by_course_element}
 
-If you call up a course in the role of coach, you will see a different view than the participants after selecting an assessable course element in the course menu.
+Select an assessable course element in the course menu, for example a test or a task. In the role Coach, you see there the status of the people you coach. If you have several roles in the course, first select the role Coach under "Role" at the top right.
 
-![Coach role active: Participants tab lists points, passed and status per person](assets/progress_information_course_element_v1_de.png){ class="shadow lightbox" title="Test course element in the Coach role" }
+Several buttons appear side by side above the view: the segments, among them "Overview" and "Participants". The active segment is highlighted, and a click on another one switches the view below.
 
-By clicking on the name of a participant (via the "Overview" or "Participants" tab), you can go directly to the results of the participant in this course element.
+* **Segment "Overview"**: Here you see the results of the participants you coach summarized in figures.
+* **Segment "Participants"**: Here you see the list of the people you coach. By clicking on a name, you go directly to the results of this person in this course element.
+
+![Coach role active: segment Participants lists points, passed and status per person](assets/progress_information_course_element_v1_de.png){ class="shadow lightbox" title="Test course element in the Coach role" }
 
 [To the top of the page ^](#progress_information)
 

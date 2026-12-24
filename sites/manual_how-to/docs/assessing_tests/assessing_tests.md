@@ -46,18 +46,18 @@ By finalizing an assessment, you declare it finished. The person gets the status
 ## How is an assessment order created and assigned? {: #assessment_order}
 
 Whether an assessment order is created for a test depends on the setting "Correction" at the course element Test: does OpenOlat evaluate the test automatically, or does a person correct it by hand?<br>
-Automatically evaluated tests need no assessment order, OpenOlat shows the result immediately. For manually corrected tests, OpenOlat creates an order. Course owners choose the variant under:<br> `Course > Administration > Course editor > Select course element Test > Tab "Test configuration" > Section "Correction"`
+For automatically evaluated tests, OpenOlat shows the result immediately. For manually corrected tests, OpenOlat creates an order. Course owners choose the variant under:<br> `Course > Administration > Course editor > Select course element Test > Tab "Test configuration" > Section "Correction"`
 
 As a coach without ownership, you only change this setting if you have been granted the "Course editor" right in the course. You work on the order as soon as OpenOlat has created it.
 
-Should the test be corrected manually? As soon as a participant completes the test, OpenOlat creates an assessment order. Who receives it depends on the selected variant:
+OpenOlat creates the order as soon as a participant completes the test. Who receives it depends on the selected variant:
 
-* **Manual by course coach/owner**: The order is listed for all coaches of the person and for the course owners, under `Coaching > Assessment orders > Tab "Open reviews"`. With this variant, there is no assignment to a specific person.
-* **Manual by correctors**: OpenOlat assigns the order to a person who is entered in the correction workflow of the learning resource Test. This variant is available as soon as the owners of the test have switched on the [correction workflow](../../manual_user/learningresources/Test_correction_workflow.md) in the learning resource Test. Correctors do not need a membership in the course. They find the order as a grading assignment under `Coaching > Assessment orders > Tab "Grading assignments"`.
+* **Manual by course coach/owner**: The order is listed for all coaches of the person and for the course owners, under `Coaching > Assessment orders > Segment "Open reviews"`.
+* **Manual by correctors**: OpenOlat assigns the order to a person who is entered in the [correction workflow](../../manual_user/learningresources/Test_correction_workflow.md) of the learning resource Test. This variant is available as soon as the owners of the test have switched on the correction workflow in the learning resource Test. A person without membership in the course can also be a corrector. Correctors find the order as a grading assignment under `Coaching > Assessment orders > Segment "Grading assignments"`.
 
-If no corrector is available at completion, the grading assignment waits with the status "Unassigned" under `Coaching > Order management > Tab "Grading assignments"`. There, owners of the test, learning resource managers or administrators assign it to a corrector, and it appears in that person's tab "Grading assignments".
+If no corrector is available at completion, the grading assignment waits with the status "Unassigned" under `Coaching > Order management > Segment "Grading assignments"`. There, owners of the test, learning resource managers or administrators assign it to a corrector, and it appears in that person's segment "Grading assignments".
 
-The section [Creating assessment orders](../../manual_user/area_modules/Coaching_Assessment_Orders.md#create_assessment_orders) shows which setting fills which tab in the coaching.
+The section [Creating assessment orders](../../manual_user/area_modules/Coaching_Assessment_Orders.md#create_assessment_orders) shows which setting fills which segment in the coaching.
 
 [To the top of the page ^](#assessing_tests)
 
@@ -72,12 +72,12 @@ Each test is assessed using an assessment form. There are three ways to access i
 
 ### 1. Start directly in the course element {: #access_course_element}
 
-Users registered as coaches will not see the test (as participants do) when they click on a test course element, but rather an overview of the progress status of the participants they are coaching for this course element. From there, two clicks take you to the assessment form of a person:
+As a coach or course owner, you see how far the participants are with the test when you click on a test course element. This is how you get to the assessment form of a person:
 
-![Course element in the course menu, tab Participants and the row of the person to be assessed marked](assets/assessing_tests_access1a_v2_en.png){ class="shadow lightbox" title="Tab Participants in the course element Test · 2026.10.02" }
+![Course element in the course menu, segment Participants and the row of the person to be assessed marked](assets/assessing_tests_access1a_v2_en.png){ class="shadow lightbox" title="Segment Participants in the course element Test · 2026.10.02" }
 
 * **Course element**: Select the test course element in the course menu.
-* **Tab "Participants"**: Here you will find the list of the participants you are coaching, along with the processing status for this course element. Click the name of a person.
+* **Segment "Participants"**: Select the segment "Participants" and click the name of a person in the list. The segments are the buttons that appear side by side above the view of the course element. The active segment is highlighted, and a click on another one, such as "Overview", switches the view below.
 * **Assessment form**: You are taken to the assessment form of the entire test for this person.
 
 ![Icons Correct, View results and More actions at the test run, below it the assessment form](assets/assessing_tests_access1b_v2_en.png){ class="shadow lightbox" title="Assessment form of a person in the course element Test · 2026.10.02" }
@@ -92,13 +92,13 @@ In the **assessment form for the entire test**, you assess the entire test. You 
 * Add assessment documents
 * Leave comments for other coaches
 
-With "Intermediate save" you save an interim state. You finalize the assessment with "Finalize assessment and release" or with "Finalize assessment", depending on whether it is to be released. If you are allowed to release assessments, the arrow next to both buttons offers the variant with or without release.
+With "Intermediate save" you save an interim state. You finalize the assessment with "Finalize assessment and release" or with "Finalize assessment", depending on whether it is to be released. If you are allowed to release assessments, you use the arrow next to "Intermediate save" and next to "Finalize assessment and release" to choose the variant with or without release.
 
 The row of the current test run shows three icons:
 
 * **Correct**: opens the questions of this test run. You grade each individual question in its **assessment form for the individual question**. This is the same view as in the [correction tool](#correction_tool) after selecting a person.
 * **View results**: shows the results of the test run.
-* **More actions**: opens a menu, among others with "Results as PDF", "Formatted Log", "Export log file" and "Invalidate". The log files let you trace the history of the test run.
+* **More actions**: opens a menu, among others with "Results as PDF", "Formatted Log", "Export log file" and "Invalidate". "Invalidate" declares the test run invalid. The log files let you trace the history of the test run.
 
 If an assessment has been completed, the buttons shown change. You can then:
 
@@ -114,11 +114,11 @@ If an assessment has been completed, the buttons shown change. You can then:
 The assessment tool can be accessed via<br>
 `Course > Administration > Assessment tool`
 
-The steps that follow are the same as when accessing the course element directly (see [the previous section](#access_course_element)). In the assessment tool, all assessable course elements of the entire course are displayed on the left. Select the relevant test course element, the "Participants" tab and there the name of a person.
+The steps that follow are the same as when accessing the course element directly (see [the previous section](#access_course_element)). In the assessment tool, all assessable course elements of the entire course are displayed on the left. Select the relevant test course element, the segment "Participants" and there the name of a person.
 
 At the end of each row, the icon "More actions" opens a menu. With "Show details / assess" you open the assessment form of the person, with "Correct" the correction of their test run. Depending on the status of the assessment, the menu offers further entries, such as "Finalize assessment", "Release", "Results as PDF" or "Reset number of attempts".
 
-![More actions menu of a person with the marked entries Show details / assess and Correct](assets/assessing_tests_access2b_v2_en.png){ class="shadow lightbox" title="More actions menu in the tab Participants of the assessment tool · 2026.10.02" }
+![More actions menu of a person with the marked entries Show details / assess and Correct](assets/assessing_tests_access2b_v2_en.png){ class="shadow lightbox" title="More actions menu in the segment Participants of the assessment tool · 2026.10.02" }
 
 [To the top of the page ^](#assessing_tests)
 
@@ -134,7 +134,7 @@ From the start page of the Coaching site, you can reach your assessment task in 
 
 The steps that follow are then the same as when you start directly in the course element (see [the previous section](#access_course_element)).
 
-Which setting fills which tab in the Coaching site is described in the section [Creating assessment orders](../../manual_user/area_modules/Coaching_Assessment_Orders.md#create_assessment_orders).
+Which setting fills which segment in the Coaching site is described in the section [Creating assessment orders](../../manual_user/area_modules/Coaching_Assessment_Orders.md#create_assessment_orders).
 
 ![Coaching site in the main navigation, search field and the tiles People and Assessment orders marked](assets/assessing_tests_access3a_v2_en.png){ class="shadow lightbox" title="Start page of the Coaching site · 2026.10.02" }
 
@@ -201,9 +201,9 @@ The **assessment tool** can be used to assess various **assessable course elemen
 * Video task, only in the mode "Test: Identify situations"
 
 For tests, the correction tool is also available, which allows you to grade tests question by question. You open it in the assessment tool:<br>
-`Course > Administration > Assessment tool > Select course element > Tab "Participants" > Button "Correction tool"`
+`Course > Administration > Assessment tool > Select course element > Segment "Participants" > Button "Correction tool"`
 
-![Course element, tab Participants and button Correction tool above the list marked](assets/assessing_tests_correction_tool1_v2_en.png){ class="shadow lightbox" title="Tab Participants in the assessment tool · 2026.10.02" }
+![Course element, segment Participants and button Correction tool above the list marked](assets/assessing_tests_correction_tool1_v2_en.png){ class="shadow lightbox" title="Segment Participants in the assessment tool · 2026.10.02" }
 
 OpenOlat shows the button "Correction tool" if the correction "Manual by course coach/owner" is set at the course element, or if the test contains questions that must be corrected manually. With the variant "Manual by correctors", the button is missing: the correction then runs via the grading assignments.
 
@@ -230,7 +230,7 @@ In the assessment form for the individual question, you assign the points, write
 
 ![Answer to an essay question and below it its assessment form with the status To be corrected, score, comment and Mark for review](assets/assessing_tests_correction_tool_process2_v3_en.png){ class="shadow lightbox" title="Assessment form of a single question in the correction tool · 2026.12.18" }
 
-Whether the correction tool shows the names of the participants or the "Participant identifier" instead is set by system administrators in the system administration: `Administration > e-Assessment > Test > Tab "Correction"`. The anonymous display with the participant identifier is preset. Find out more: [e-Assessment Administration: Test](../../manual_admin/administration/e-Assessment_Test.md#tab_correction)
+Whether the correction tool shows the names of the participants or the "Participant identifier" instead is set by system administrators in the system administration: `Administration > e-Assessment > Test > Segment "Correction"`. The anonymous display with the participant identifier is preset. Find out more: [e-Assessment Administration: Test](../../manual_admin/administration/e-Assessment_Test.md#tab_correction)
 
 The grading assignments offer a second way to an anonymous correction: in the correction workflow of the learning resource Test, the owners of the test select the option "Anonymous" under "Identity of examinees". The correctors then correct without seeing the names of the participants. You can learn more about this in the how-to guide [How do I correct a test anonymously in OpenOlat? >](../../manual_how-to/assessing_tests_anonymously/assessing_tests_anonymously.md)
 
@@ -269,7 +269,7 @@ The assessment tool offers **bulk actions** to set the status of multiple partic
 
 Which bulk actions appear depends on the configuration of the course element and on your rights. For a test, they are for example "Finalize assessment", "Release", "Withdraw release", "Test Statistics", "Export results", "Correction tool", "Grant assessment inspection", "E-Mail" and "Reset data".
 
-![Bulk actions above the list marked, as soon as the checkboxes of two people are selected](assets/assessing_tests_bulk_actions_v2_en.png){ class="shadow lightbox" title="Bulk actions in the tab Participants of the assessment tool · 2026.10.02" }
+![Bulk actions above the list marked, as soon as the checkboxes of two people are selected](assets/assessing_tests_bulk_actions_v2_en.png){ class="shadow lightbox" title="Bulk actions in the segment Participants of the assessment tool · 2026.10.02" }
 
 [To the top of the page ^](#assessing_tests)
 

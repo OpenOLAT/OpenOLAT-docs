@@ -135,20 +135,22 @@ Shared binders of other people can likewise be found by everyone in their person
 
 ### Where can coaches view and assess the portfolio content? {: #coaches}
 
-Portfolio content created in a **course element** or course is also shown on the course elements. As a coach you select the course element and then the "Participants" tab. After selecting a participant, all entries and binders shared for assessment and commenting are displayed to you.
+As a coach, you find the portfolio content of the participants in the **course element** "Portfolio task". Select it in the course menu, then the segment "Participants" and there a person. OpenOlat shows all entries and binders that are shared for assessment and commenting.
 
-Another way to access it is via the **assessment tool**: `Course > Administration > Assessment tool`. There too you can choose the relevant course element and then the participant. After choosing a person, the same assessment and commenting options are available as when choosing a course element in the course menu.
+The segments are the buttons that appear side by side above the view of the course element, among them "Overview", "Participants" and "Preview". The active segment is highlighted, and a click on another one switches the view below.
+
+Another way to access it is via the **assessment tool**: `Course > Administration > Assessment tool`. There too, select the course element, the segment "Participants" and a person. You assess and comment as in the course element.
 
 In the **personal menu** too, coaches find the binders and entries to be assessed under `Portfolio 2.0 > Shared with me`.<br>
-As a coach, select the binder of the desired person in the "Binders" tab and assess in the "Grading" tab with points and pass/fail per **section**. Individual entries are not assessed, only commented on.
-
-The result of an assessment flows into the course's assessment tool via the **Portfolio task** course element.
+As a coach, select the binder of the desired person in the segment "Binders" and assess each **section** of the binder in the "Grading" tab, depending on the setting of the course element with points, "Passed" or both. You comment on individual entries.
 
 ![Table per section with the number of entries by status, the "Passed" checkbox, the "Points" field and the "Close section" button: here you assess each section of the binder](assets/portfolio_coaches_assess_v1_en.png){ class="shadow lightbox" title="Binder, Grading tab · 2026.12.07" }
 
+The result of an assessment flows into the course's assessment tool via the **Portfolio task** course element.
+
 !!! info "Important"
 
-    Without sharing, even course coaches cannot see a binder collected from the course. Publishing and sharing are two separate steps.
+    As a coach, you see a binder collected from the course as soon as the participant has shared it. Publishing an entry is a separate step. If a binder is missing, ask the person to share it.
 
 
 [Back to top ^](#portfolio)

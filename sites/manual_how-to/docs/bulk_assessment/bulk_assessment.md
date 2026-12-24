@@ -57,37 +57,39 @@ You start the bulk assessment in the assessment tool of the course:<br>
 
 There are two ways:
 
-* The button "Bulk assessment" at the top right opens the overview of bulk assessments. With the button "Start new bulk assessment", the wizard begins at step 1, in which you choose the course element.
-* For the course elements "Task" and "Assessment", depending on the configuration, the tab "Participants" additionally shows the button "Start new bulk assessment". The course element is then already chosen, and the wizard begins at step 2.
+* The button "Bulk assessment" at the top right opens the overview of bulk assessments. With the button "Start new bulk assessment", the [wizard](#how-do-i-proceed-after-the-start) begins at step 1, in which you choose the course element.
+* For the course elements "Task" and "Assessment", you can also start directly: select the course element on the left, then the segment "Participants" and there the button "Start new bulk assessment". The course element is then already chosen, and the wizard begins at step 2. For the task, the button appears if the step "Feedback" by coaches or the step "Grading" is switched on.
+
+The segments are the buttons "Overview" and "Participants" that appear side by side above the view of the course element. The active segment is highlighted, and a click on the other one switches the view below.
 
 
 ### Start the bulk assessment in the course element "Task" {: #the-bulk-assessment-for-course-element-task-is-started-by}
 
 `Course > Administration > Assessment tool > "Task" > Participants`<br>
-Click the button "Start new bulk assessment" or the button "Bulk assessment" at the top right.
+Click the button "Start new bulk assessment". The button "Bulk assessment" at the top right first takes you to the overview of bulk assessments, and you choose the course element in the wizard.
 
-![The tab Participants of the course element Task offers two starting points: Start new bulk assessment above the list and Bulk assessment at the top right](assets/bulk_assessment_ce_task_v2_en.png){ class="shadow lightbox" title="Assessment tool, course element Task, tab Participants · 2026.12.23" }
+![The segment Participants of the course element Task offers two starting points: Start new bulk assessment above the list and Bulk assessment at the top right](assets/bulk_assessment_ce_task_v2_en.png){ class="shadow lightbox" title="Assessment tool, course element Task, segment Participants · 2026.12.23" }
 
 
 ### Start the bulk assessment in the course element "Group task" {: #the-bulk-assessment-for-course-element-group-task-is-started-by}
 
 `Course > Administration > Assessment tool > "Group task" > Participants`<br>
-Click the button "Bulk assessment" at the top right.
+Click the button "Bulk assessment" at the top right and then "Start new bulk assessment" in the overview. You choose the course element in the wizard.
 
-![In the tab Participants of the course element Group task, only the button Bulk assessment at the top right leads to the start, there is no start button of its own above the group list](assets/bulk_assessment_ce_grouptask_v2_en.png){ class="shadow lightbox" title="Assessment tool, course element Group task, tab Participants · 2026.12.23" }
+![In the segment Participants of the course element Group task, the button Bulk assessment at the top right leads to the start](assets/bulk_assessment_ce_grouptask_v2_en.png){ class="shadow lightbox" title="Assessment tool, course element Group task, segment Participants · 2026.12.23" }
 
 
 ### Start the bulk assessment in the course element "Assessment" {: #the-bulk-assessment-for-course-element-assessment-is-started-by}
 
 `Course > Administration > Assessment tool > "Assessment" > Participants`<br>
-Click the button "Start new bulk assessment" or the button "Bulk assessment" at the top right.
+Click the button "Start new bulk assessment". The button "Bulk assessment" at the top right first takes you to the overview of bulk assessments, and you choose the course element in the wizard.
 
-![The tab Participants of the course element Assessment offers two starting points: Start new bulk assessment above the list and Bulk assessment at the top right](assets/bulk_assessment_ce_assessment_v2_en.png){ class="shadow lightbox" title="Assessment tool, course element Assessment, tab Participants · 2026.12.23" }
+![The segment Participants of the course element Assessment offers two starting points: Start new bulk assessment above the list and Bulk assessment at the top right](assets/bulk_assessment_ce_assessment_v2_en.png){ class="shadow lightbox" title="Assessment tool, course element Assessment, segment Participants · 2026.12.23" }
 
 
-### Bulk assessment for an entire course or a group {: #the-bulk-assessment-of-an-entire-course-or-of-a-certain-group}
+### Assess several course elements or a group {: #the-bulk-assessment-of-an-entire-course-or-of-a-certain-group}
 
-A bulk assessment always applies to a single course element. If you want to assess an entire course or a certain group, carry out the bulk assessment separately for each course element which this course contains or which this group works on. For each course element, one of the above procedures applies.
+A bulk assessment applies to a single course element. Start a separate bulk assessment for each further course element. For a group, enter only the data of the group members in [step 2](#step-2-prepare-and-insert-assessment-data).
 
 
 ## How do I proceed after the start? {: #how-do-i-proceed-after-the-start}

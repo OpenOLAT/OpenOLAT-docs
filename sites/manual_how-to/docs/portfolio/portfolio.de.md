@@ -135,20 +135,22 @@ Freigegebene Mappen anderer Personen findet jede Person ebenfalls in ihrem pers�
 
 ### Wo können Betreuer:innen die Portfolio-Inhalte einsehen und bewerten? {: #coaches}
 
-In einem **Kursbaustein** oder Kurs erstellte Portfolio-Inhalte werden auch auf den Kursbausteinen angezeigt. Als Betreuer:in wählen Sie den Kursbaustein und dann den Tab "Teilnehmer:innen". Nach Auswahl eines/einer Teilnehmer:in werden Ihnen alle zur Bewertung und zum Kommentieren freigegebenen Einträge und Mappen angezeigt.
+Als Betreuer:in finden Sie die Portfolio-Inhalte der Teilnehmer:innen im **Kursbaustein** "Portfolioaufgabe". Wählen Sie ihn im Kursmenü, dann das Segment "Teilnehmer:innen" und dort eine Person. OpenOlat zeigt alle Einträge und Mappen, die zur Bewertung und zum Kommentieren freigegeben sind.
 
-Eine andere Zugangsmöglichkeit besteht über das **Bewertungswerkzeug**: `Kurs > Administration > Bewertungswerkzeug`. Auch dort können Sie den betreffenden Kursbaustein wählen und anschliessend den/die Teilnehmer:in. Nach Wahl einer Person stehen die gleichen Bewertungs- und Kommentarmöglichkeiten zur Verfügung, wie bei Wahl eines Kursbausteins im Kursmenü.
+Die Segmente sind die Schaltflächen, die über der Ansicht des Kursbausteins nebeneinander stehen, darunter "Übersicht", "Teilnehmer:innen" und "Vorschau". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter.
+
+Eine andere Zugangsmöglichkeit besteht über das **Bewertungswerkzeug**: `Kurs > Administration > Bewertungswerkzeug`. Wählen Sie auch dort den Kursbaustein, das Segment "Teilnehmer:innen" und eine Person. Sie bewerten und kommentieren wie im Kursbaustein.
 
 Auch im **persönlichen Menü** finden Betreuer:innen unter `Portfolio 2.0 > An mich freigegeben` die Mappen und Einträge, die zu bewerten sind.<br>
-Wählen Sie als Betreuer:in im Tab "Mappen" die Mappe der gewünschten Person und bewerten Sie im Tab "Bewertung" mit Punkten und Bestanden je **Bereich**. Einzelne Einträge werden nicht bewertet, nur kommentiert.
-
-Das Ergebnis einer Bewertung fliesst über den Kursbaustein **Portfolioaufgabe** in das Bewertungswerkzeug des Kurses.
+Wählen Sie als Betreuer:in im Segment "Mappen" die Mappe der gewünschten Person und bewerten Sie im Tab "Bewertung" jeden **Bereich** der Mappe, je nach Einstellung des Kursbausteins mit "Punkte", "Bestanden" oder beidem. Einzelne Einträge kommentieren Sie.
 
 ![Tabelle je Bereich mit der Anzahl Einträge nach Status, dem Kontrollkästchen Bestanden und dem Button Bereich schliessen](assets/portfolio_coaches_assess_v1_de.png){ class="shadow lightbox" title="Tab Bewertung einer freigegebenen Mappe" }
 
+Das Ergebnis einer Bewertung fliesst über den Kursbaustein **Portfolioaufgabe** in das Bewertungswerkzeug des Kurses.
+
 !!! info "Wichtig"
 
-    Ohne Freigabe sehen auch Kursbetreuende eine aus dem Kurs abgeholte Mappe nicht. Veröffentlichen und Freigeben sind zwei getrennte Schritte.
+    Eine aus dem Kurs abgeholte Mappe sehen Sie als Betreuer:in, sobald die Teilnehmer:in sie freigegeben hat. Das Veröffentlichen eines Eintrags ist ein eigener Schritt. Fehlt eine Mappe, bitten Sie die Person um die Freigabe.
 
 
 [Zum Seitenanfang ^](#portfolio)

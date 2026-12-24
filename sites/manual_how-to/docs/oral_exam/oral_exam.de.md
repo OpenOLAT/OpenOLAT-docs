@@ -164,6 +164,10 @@ In OpenOlat erstellen Sie ein frei definierbares Bewertungsraster am besten mit 
 
 ![Menü Administration einer Formular-Lernressource aufgeklappt, der Eintrag Formulareditor markiert](assets/oral_exam_step3c_v2_de.png){ class="shadow lightbox" title="Menü Administration der Formular-Lernressource · 2026.09.28" } 
 
+!!! tip "Tipp"
+
+    Prüfen Sie **vor** der ersten mündlichen Prüfung, ob die Prüfer:innen im Formular alle erforderlichen Angaben machen können. Sobald das Formular verwendet wurde, lässt es sich nur noch eingeschränkt ändern. So werden alle Prüfungsteilnehmer:innen nach den gleichen Kriterien bewertet.
+
 Zur Erstellung eines Rubrik-Formulars finden Sie hier ausführliche Informationen:
 
 [Das Formular-Element Rubrik >](../../manual_user/learningresources/Form_Element_Rubric.de.md)<br>
@@ -235,39 +239,33 @@ Falls Sie mit der Mitgliederverwaltung noch nicht vertraut sind, können Sie sic
 
 ## Schritt 6, Variante a): Durchführung der mündlichen Prüfung mit Online-Formular {: #step_6a}
 
-!!! tip "Tipp"
-
-    Denken Sie als Kursbesitzer:in daran: Wurde der Status des Kurses auf "Veröffentlicht" gestellt?
+Voraussetzung ist, dass Kursbesitzer:innen den Kurs auf "Veröffentlicht" gestellt haben.
 
 Bestimmen Sie, wer von den Prüfer:innen das Protokoll in OpenOlat führt.<br>
 Als Protokollant:in (OpenOlat-Rolle "Betreuer:in") gehen Sie folgendermassen vor:
 
 - Öffnen Sie den Kurs.
 - Wählen Sie den betreffenden Kursbaustein "Bewertung".
-- Wählen Sie den/die Prüfungsteilnehmer:in im Tab "Teilnehmer:innen" indem Sie auf den Namen klicken.
+- Wählen Sie das Segment "Teilnehmer:innen". Die Segmente sind die Schaltflächen, die über der Ansicht des Kursbausteins nebeneinander stehen, darunter "Übersicht" und "Teilnehmer:innen". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter.
+- Klicken Sie in der Liste auf den Namen der Prüfungsteilnehmer:in.
 
-![Tab Teilnehmer:innen im Kursbaustein Bewertung mit markierter Liste der Prüfungsteilnehmenden](assets/oral_exam_step6a_v1_de.png){ class="shadow lightbox" title="Kursbaustein Bewertung aus Sicht der Betreuenden" } 
+![Segment Teilnehmer:innen im Kursbaustein Bewertung mit markierter Liste der Prüfungsteilnehmenden](assets/oral_exam_step6a_v1_de.png){ class="shadow lightbox" title="Kursbaustein Bewertung aus Sicht der Betreuenden" } 
 
-Sie können in den angezeigten Feldern nun Ihre Bewertung während der mündlichen Prüfung dieser Person eintragen:
+Während der mündlichen Prüfung tragen Sie Ihre Bewertung dieser Person ein:
 
-- Punkte
-- ob bestanden oder nicht bestanden
-- Der Kommentar für Teilnehmende macht dann Sinn, wenn diese nach der mündlichen Prüfung auch selbst auf diesen Kurs zugreifen können/sollen.
-- Es können Bewertungsdokumente (Dateien) angehängt werden.
-- Im Feld "Kommentar für andere Betreuende" können z.B. Stichworte der Besprechung unter den Prüfer:innen notiert werden.
-- **Um das Rubrik-Formular zu verwenden, klicken Sie im Abschnitt "Rubrik-Bewertung" auf den Button "Editieren".**
-- Sie schliessen die mündliche Prüfung, indem Sie den Button "Bewertung abschliessen und freigeben" am unteren Rand wählen.
+- **Rubrik-Bewertung**: Mit dem Button "Editieren" öffnen Sie das Rubrik-Formular, das Sie in [Schritt 3](#step_3) erstellt haben.
+- **Punkte und Bestanden**: Tragen Sie die Punkte ein und wählen Sie, ob die Person bestanden hat.
+- **Kommentar für Teilnehmende**: Der Kommentar ist für Personen gedacht, die nach der Prüfung selbst auf den Kurs zugreifen.
+- **Bewertungsdokumente**: Hängen Sie bei Bedarf Dateien an.
+- **Kommentar für andere Betreuende**: Notieren Sie zum Beispiel Stichworte aus der Besprechung unter den Prüfer:innen.
 
 ![Button Editieren im Abschnitt Rubrik-Bewertung, darunter die Felder der Leistungsübersicht](assets/oral_exam_step6b_v1_de.png){ class="shadow lightbox" title="Bewertung einer Prüfungsteilnehmer:in" } 
 
-Nach dem Klick auf "Editieren" im Abschnitt "Rubrik-Bewertung" steht Ihnen das Rubrik-Formular zur Eingabe Ihrer Bewertungen und Kommentare zur Prüfungsleistung zur Verfügung.
-
-!!! tip "Tipp"
-
-    Vergewissern Sie sich als Ersteller:in des Rubrik-Formulars bitte **vor** der ersten mündlichen Prüfung, dass die Prüfer:innen alle erforderlichen Angaben machen können.
-    Denn wenn das Formular einmal verwendet wurde, kann es nicht mehr einfach für die anderen Prüfungsteilnehmer:innen abgeändert werden. (Alle Prüfungsteilnehmer:innen sollen mit dem gleichen Formular, nach den gleichen Kriterien bewertet werden.)
+Im Rubrik-Formular wählen Sie je Frage eine Stufe und ergänzen bei Bedarf einen Kommentar. Mit "Speichern und abschliessen" beenden Sie das Formular.
 
 ![Rubrik-Formular mit drei Fragen, Stufen von sehr gut bis ungenügend und je einem Kommentarfeld](assets/oral_exam_step6c_v1_de.png){ class="shadow lightbox" title="Dialog Rubrik-Bewertung" } 
+
+Die mündliche Prüfung schliessen Sie in der Bewertung der Person mit dem Button "Bewertung abschliessen und freigeben" am unteren Rand ab.
 
 [Zum Seitenanfang ^](#oral_exam)
 
@@ -282,7 +280,7 @@ Soll das Protokoll zur mündlichen Prüfung auf Papier vorliegen, erstellt OpenO
 - Unter dem Icon mit den 3 Punkten finden Sie die Option "Rubrik-Formular als PDF".
 - Laden Sie diese PDF-Datei herunter und drucken Sie sie aus.
 
-![Menü mit den 3 Punkten einer Zeile der Teilnehmerliste mit markiertem Eintrag Rubrik-Formular als PDF](assets/oral_exam_step6print1_v1_de.png){ class="shadow lightbox" title="Tab Teilnehmer:innen im Kursbaustein Bewertung" }  
+![Menü mit den 3 Punkten einer Zeile der Teilnehmerliste mit markiertem Eintrag Rubrik-Formular als PDF](assets/oral_exam_step6print1_v1_de.png){ class="shadow lightbox" title="Segment Teilnehmer:innen im Kursbaustein Bewertung" }  
 
 [Zum Seitenanfang ^](#oral_exam)
 
@@ -298,7 +296,7 @@ Die durch das Rubrik-Formular generierte Punktzahl wird automatisch als Summe od
 
 Oberhalb der Teilnehmerliste finden Sie Buttons für die nachfolgend beschriebenen Optionen.
 
-![Buttons Bewertungsskala anpassen, Neue Massenbewertung starten, Daten exportieren und Statistik über der Teilnehmerliste](assets/oral_exam_step7a_v1_de.png){ class="shadow lightbox" title="Aktionen im Tab Teilnehmer:innen" }  
+![Buttons Bewertungsskala anpassen, Neue Massenbewertung starten, Daten exportieren und Statistik über der Teilnehmerliste](assets/oral_exam_step7a_v1_de.png){ class="shadow lightbox" title="Aktionen im Segment Teilnehmer:innen" }  
 
 ### Bewertungsskala anpassen {: #step_7_scale}
 
@@ -326,7 +324,7 @@ Der Report ist eine Excel-Datei (`Course_results.xlsx`) in einer ZIP-Datei, mit 
 
 Der Button "Statistik" zeigt eine Tabelle mit den Ergebnissen der Rubrik-Elemente, sowohl die Punkte einzelner Fragen als auch die Gesamtpunktzahl der Teilnehmer:innen und die Durchschnitte.
 
-![Markierter Button Statistik rechts über der Teilnehmerliste](assets/oral_exam_step7d_v1_de.png){ class="shadow lightbox" title="Button Statistik im Tab Teilnehmer:innen" } 
+![Markierter Button Statistik rechts über der Teilnehmerliste](assets/oral_exam_step7d_v1_de.png){ class="shadow lightbox" title="Button Statistik im Segment Teilnehmer:innen" } 
 
 Mit Klick auf den Button "Statistik" öffnet sich die Tabelle mit Detailangaben.
 
@@ -339,7 +337,7 @@ Mit dem Download-Button erhalten Sie eine Excel-Datei der Ergebnisse.
 ### Bewertungswerkzeug {: #step_7_assessment_tool}
 
 Alternativ sind die gleichen Buttons auch im Bewertungswerkzeug zu finden:<br>
-`Kurs > Administration > Bewertungswerkzeug > "Kursbaustein Bewertung" > Tab "Teilnehmer:innen"`
+`Kurs > Administration > Bewertungswerkzeug > "Kursbaustein Bewertung" > Segment "Teilnehmer:innen"`
 
 ![Dieselben Buttons im Bewertungswerkzeug, erreichbar über den Kursbaustein Bewertung in der Navigation links](assets/oral_exam_step7f_v1_de.png){ class="shadow lightbox" title="Bewertungswerkzeug des Kurses" }  
 

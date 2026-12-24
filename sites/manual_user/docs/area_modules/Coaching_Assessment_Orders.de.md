@@ -10,9 +10,11 @@ Als Kursbesitzer:in sehen Sie die Bewertungen aller Teilnehmenden des Kurses, al
 
 Den Button "Bewertungsaufträge" sehen Besitzer:innen und Betreuer:innen eines Kurses oder einer anderen Lernressource sowie Korrektor:innen eines Tests. Die genauen Bedingungen aller Buttons zeigt der Abschnitt [Wer sieht welchen Button?](Coaching/Who_Sees_What.de.md#visibility).
 
-Im Tab "Offene Bewertungen" steht je Zeile eine Arbeit, die auf eine Bewertung wartet. Mit "Bewerten" öffnen Sie das Bewertungsformular.
+Über der Liste stehen mehrere Schaltflächen nebeneinander, die Segmente "Offene Bewertungen", "Offene Einstufungen/Noten" und "Freizugebende Bewertungen". Personen, die bei einem Test als Korrektor:in eingetragen sind, sehen das Segment "Korrekturaufträge". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Liste darunter.
 
-![Je offene Bewertung Nachname, Vorname, Betreuer:in, Kursname, Baustein, Letzte Benutzer:in Aktualisierung und der Link Bewerten](assets/coaching_assessment_orders_open_assessments_v2_de.png){ class="shadow lightbox" title="Tab Offene Bewertungen unter Bewertungsaufträge · 2026.12.09" }
+Im Segment "Offene Bewertungen" steht je Zeile eine Arbeit, die auf eine Bewertung wartet. Mit "Bewerten" öffnen Sie das Bewertungsformular.
+
+![Je offene Bewertung Nachname, Vorname, Betreuer:in, Kursname, Baustein, Letzte Benutzer:in Aktualisierung und der Link Bewerten](assets/coaching_assessment_orders_open_assessments_v2_de.png){ class="shadow lightbox" title="Segment Offene Bewertungen unter Bewertungsaufträge · 2026.12.09" }
 
 ---
 
@@ -30,15 +32,15 @@ Auf dieser Seite kommen drei Begriffe vor. Sie bezeichnen verschiedene Dinge:
 
 ### Bewertungsaufträge erstellen {: #create_assessment_orders}
 
-Bewertungsaufträge erstellen Kursbesitzer:innen am Kursbaustein: Sie stellen ihn auf manuelle Bewertung. Sobald danach eine teilnehmende Person ihre Arbeit abschliesst, legt OpenOlat den Bewertungsauftrag an und zeigt ihn im passenden Tab. Betreuende und Korrektor:innen bearbeiten die offenen Aufträge aus allen ihren Kursen unter `Coaching > Bewertungsaufträge`.
+Kursbesitzer:innen stellen am Kursbaustein die manuelle Bewertung ein, die Links unter dem Bild führen zu den Einstellungen. Sobald danach eine teilnehmende Person ihre Arbeit abschliesst, legt OpenOlat den Bewertungsauftrag an und zeigt ihn im passenden Segment. Betreuende und Korrektor:innen bearbeiten die offenen Aufträge aus allen ihren Kursen unter `Coaching > Bewertungsaufträge`.
 
-Wer einen Auftrag bearbeitet, richtet diesen in der Regel nicht ein. Betreuende ohne Besitzrecht erreichen den Kurseditor nur, wenn ihnen im [Bereich "Rechte" der Mitgliederverwaltung](../learningresources/Members_management.de.md#section_rights) das Recht "Kurseditor" erteilt wurde. Den Korrektur-Workflow richten die Besitzer:innen des Tests ein, Korrektor:innen bearbeiten nur die Aufträge, die ihnen zugewiesen sind.
+Betreuende ohne Besitzrecht erreichen den Kurseditor, wenn ihnen im [Bereich "Rechte" der Mitgliederverwaltung](../learningresources/Members_management.de.md#section_rights) das Recht "Kurseditor" erteilt wurde.
 
-Die vier Tabs sind keine vier Arten von Aufträgen. Die ersten drei zeigen die Bewertung einer Person an verschiedenen Stellen ihres Ablaufs: zu bewerten, Note zuzuweisen, freizugeben. Der vierte Tab zeigt die Korrekturaufträge: Testabgaben, die eine im Korrektur-Workflow eingetragene Korrektor:in korrigiert. Den Korrektur-Workflow gibt es nur für Tests. Andere Kursbausteine, etwa eine Aufgabe, erzeugen deshalb keine Korrekturaufträge.
+Die ersten drei Segmente zeigen die Bewertung einer Person an verschiedenen Stellen ihres Ablaufs: zu bewerten, Note zuzuweisen, freizugeben. Das vierte Segment zeigt die Korrekturaufträge. Sie entstehen bei Tests, für die ein [Korrektur-Workflow](../learningresources/Test_correction_workflow.de.md) eingerichtet ist: Besitzer:innen des Tests tragen dort Korrektor:innen ein, und OpenOlat weist ihnen die Testabgaben zu.
 
-Die Tabs "Offene Bewertungen", "Offene Einstufungen/Noten" und "Freizugebende Bewertungen" sehen Kursbesitzer:innen für alle Teilnehmenden des Kurses, Betreuende für die Personen, die sie betreuen. Den Tab "Korrekturaufträge" sehen die Personen, die im Korrektur-Workflow als Korrektor:in eingetragen sind.
+Das Bild zeigt, welche Einstellung welches Segment füllt:
 
-![Vier Einstellungen führen zu den vier Tabs, dazu zwei weitere Wege zu einem Auftrag](assets/coaching_assessment_orders_create_v1_de.svg){ class="shadow lightbox" title="Woher die Bewertungsaufträge kommen" }
+![Vier Einstellungen führen zu den vier Segmenten, dazu zwei weitere Wege zu einem Auftrag](assets/coaching_assessment_orders_create_v1_de.svg){ class="shadow lightbox" title="Woher die Bewertungsaufträge kommen" }
 
 Die Seiten, auf denen Besitzer:innen die jeweilige Einstellung setzen:
 
@@ -47,18 +49,18 @@ Die Seiten, auf denen Besitzer:innen die jeweilige Einstellung setzen:
 * **Freizugebende Bewertungen**: [Test einrichten](../learningresources/Course_Element_Test/Test_Setup.de.md#section_correction), [Kurseinstellungen, Abschnitt Berechtigungen](../learningresources/Course_Settings_Assessment/index.de.md#section_assessment_rights)
 * **Korrekturaufträge**: [Test: Korrektur-Workflow](../learningresources/Test_correction_workflow.de.md)
 
-Der Kursbaustein muss dafür bewertbar und auf manuelle Bewertung gestellt sein, Punkte oder "Bestanden" werden also am Kursbaustein gesetzt. Steht die Korrektur eines Tests auf "Automatisch", wertet OpenOlat den Test selbst aus und gibt das Resultat sofort frei; das Gleiche gilt für die Zuweisung "Automatisch bei Punktänderungen" bei Einstufung und Noten.
+Voraussetzung ist ein bewertbarer Kursbaustein, der auf manuelle Bewertung gestellt ist. Steht die Korrektur eines Tests auf "Automatisch", wertet OpenOlat den Test selbst aus und gibt das Resultat sofort frei. Steht die Zuweisung der Einstufung/Noten auf "Automatisch bei Punktänderungen", setzt OpenOlat die Note selbst.
 
-Zwei weitere Wege führen zu einem Bewertungsauftrag:
+Zwei Aktionen bringen einen Auftrag erneut in die Liste oder zu einer bestimmten Person:
 
-* **Bewertung wieder eröffnen**: Mit der Schaltfläche "Bewertung wieder eröffnen" im [Bewertungsformular](../learningresources/The_assessment_form.de.md) geht der Status zurück auf "Korrigieren". Die Zeile steht danach erneut im Tab "Offene Bewertungen".
-* **Zuweisung Betreuende/Teilnehmende**: Beim [Kursbaustein Aufgabe](../learningresources/Course_Element_Task/Task_Setup.de.md#coach_assignment_table) ordnen Kursbesitzer:innen jeder teilnehmenden Person eine betreuende Person zu. Diese wird benachrichtigt und findet ihre Aufträge über den Filter "Mir zugewiesen".
+* **Bewertung wieder eröffnen**: Mit der Schaltfläche "Bewertung wieder eröffnen" im [Bewertungsformular](../learningresources/The_assessment_form.de.md) geht der Status zurück auf "Korrigieren". Die Zeile steht danach erneut im Segment "Offene Bewertungen".
+* **Zuweisung Betreuende/Teilnehmende**: Beim [Kursbaustein Aufgabe](../learningresources/Course_Element_Task/Task_Setup.de.md#coach_assignment_table) ordnen Kursbesitzer:innen jeder teilnehmenden Person eine betreuende Person zu. Diese wird benachrichtigt und findet ihre Aufträge im Segment "Offene Bewertungen" über den Filter "Mir zugewiesen".
 
 [Zum Seitenanfang ^](#assessment_orders)
 
 ---
 
-### Tab Offene Bewertungen [:octicons-tag-16:{ title="ab Release 16.1 (OO-5851)" }](https://track.frentix.com/issue/OO-5851) {: #tab_open_assessments}
+### Offene Bewertungen [:octicons-tag-16:{ title="ab Release 16.1 (OO-5851)" }](https://track.frentix.com/issue/OO-5851) {: #tab_open_assessments}
 
 Hier haben Sie Zugriff auf alle Kursbausteine, die noch zu bewerten sind. Diese können entsprechend der Spalten sortiert und dann einzeln ausgewählt und bewertet werden. Mit Klick auf den Link "Bewerten" gelangt man in das entsprechende Bewertungsformular.
 
@@ -72,7 +74,7 @@ Eine Zeile erscheint, sobald der Bewertungseintrag der teilnehmenden Person auf 
 
 ---
 
-### Tab Offene Einstufungen/Noten [:octicons-tag-16:{ title="ab Release 16.2 (OO-6009)" }](https://track.frentix.com/issue/OO-6009) {: #tab_open_classifications_scores}
+### Offene Einstufungen/Noten [:octicons-tag-16:{ title="ab Release 16.2 (OO-6009)" }](https://track.frentix.com/issue/OO-6009) {: #tab_open_classifications_scores}
 
 Hier finden Sie alle Kursbausteine, die zwar schon bewertet wurden, bei denen aber die manuelle Zuordnung zu einer Notenskala bzw. einem Bewertungssystem noch nicht abgeschlossen wurde.
 
@@ -84,32 +86,41 @@ Betreuende ohne Besitzrecht sehen die Zeile und weisen die Note zu, solange die 
 
 ---
 
-### Tab Freizugebende Bewertungen {: #tab_assessments_to_be_released}
+### Freizugebende Bewertungen {: #tab_assessments_to_be_released}
 
-Hier finden Sie alle Bewertungen, die noch nicht für die Teilnehmer:innen sichtbar sind und noch freigegeben werden müssen.
+Hier finden Sie alle abgeschlossenen Bewertungen, die auf die Freigabe warten. Mit der Freigabe sehen die Teilnehmer:innen ihre Bewertung.
 
-In diesem Tab ist es auch möglich, alle Kursbausteine auszuwählen und alle auf einmal freizugeben.
+In diesem Segment geben Sie auch mehrere Bewertungen auf einmal frei: Markieren Sie die Zeilen und klicken Sie über der Liste auf "Freigeben".
 
-Beim Test steuert das Feld "Freigabe Bewertung" im [Abschnitt Korrektur](../learningresources/Course_Element_Test/Test_Setup.de.md#section_correction), ob OpenOlat die Bewertung nach abgeschlossener Korrektur selbst freigibt. Bei den übrigen manuell bewerteten Kursbausteinen entscheidet die Kursoption "Bewertung freigeben". Dieselbe Option gibt Betreuenden ohne Besitzrecht den Zugriff auf diesen Tab. Sie ist standardmässig eingeschaltet. In Lernpfadkursen schalten Kursbesitzer:innen sie im [Abschnitt Berechtigungen](../learningresources/Course_Settings_Assessment/index.de.md#section_assessment_rights) aus oder ein, herkömmliche Kurse haben diesen Abschnitt nicht.
+Wann eine Bewertung hier erscheint, hängt vom Kursbaustein ab:
+
+* **Test**: Das Feld "Freigabe Bewertung" im [Abschnitt Korrektur](../learningresources/Course_Element_Test/Test_Setup.de.md#section_correction) steuert, ob OpenOlat die Bewertung nach abgeschlossener Korrektur selbst freigibt.
+* **Übrige manuell bewertete Kursbausteine**: Hier entscheidet die Kursoption "Bewertung freigeben".
+
+Betreuende ohne Besitzrecht sehen die Bewertungen eines Kurses in diesem Segment und geben sie frei, solange die Kursoption "Bewertung freigeben" eingeschaltet ist. Das ist die Voreinstellung. In Lernpfadkursen schalten Kursbesitzer:innen die Option im [Abschnitt Berechtigungen](../learningresources/Course_Settings_Assessment/index.de.md#section_assessment_rights) aus oder ein. In herkömmlichen Kursen dürfen Betreuende immer freigeben.
 
 [Zum Seitenanfang ^](#assessment_orders)
 
 ---
 
 
-### Tab Korrekturaufträge [:octicons-tag-16:{ title="ab Release 15.0 (OO-4442)" }](https://track.frentix.com/issue/OO-4442) {: #tab_grading_assignments}
+### Korrekturaufträge [:octicons-tag-16:{ title="ab Release 15.0 (OO-4442)" }](https://track.frentix.com/issue/OO-4442) {: #tab_grading_assignments}
 
-Dieser Tab erscheint nur, wenn Sie als Korrektor:in für einen Test eingetragen wurden. Sie sehen eine Übersicht der Tests in den verschiedenen Kursen, die Sie noch manuell prüfen und korrigieren müssen. Je nach Einstellung in der Lernressource "Test" erfolgt die Bewertung anonym oder nicht.
+Dieses Segment erscheint nur, wenn Sie als Korrektor:in für einen Test eingetragen wurden. Sie sehen eine Übersicht der Tests in den verschiedenen Kursen, die Sie noch manuell prüfen und korrigieren müssen. Je nach Einstellung in der Lernressource "Test" erfolgt die Bewertung anonym oder nicht.
 
-Sind Sie weder Betreuer:in noch Besitzer:in einer Lernressource, fehlen die übrigen Tabs; die Überschrift "Meine Zuweisungen" mit Ihrer Liste steht dann direkt unter dem Titel "Bewertungsaufträge". Verwalten Sie den Korrektur-Workflow dagegen selbst, also als Besitzer:in einer Test-Lernressource mit Korrektur-Workflow, als Lernressourcenverwalter:in oder als Administrator:in, fehlt dieser Tab; Ihre Aufträge finden Sie dann unter `Coaching > Auftragsverwaltung` im Tab [Korrekturaufträge](Coaching_Order_Management.de.md#tab_grading_assignments).
+![Filter für Taxonomie, Kurs, Test, Korrektor:in, Status, Korrekturzeitraum, Punkte und Bestanden, darunter die Liste mit Frist, Kurs, Kursbaustein und dem Link Korrigieren](assets/coaching_assessment_orders_grading_assignments_v1_de.png){ class="shadow lightbox" title="Segment Korrekturaufträge unter Bewertungsaufträge" }
 
-![Filter für Taxonomie, Kurs, Test, Korrektor:in, Status, Korrekturzeitraum, Punkte und Bestanden, darunter die Liste mit Frist, Kurs, Kursbaustein und dem Link Korrigieren](assets/coaching_assessment_orders_grading_assignments_v1_de.png){ class="shadow lightbox" title="Tab Korrekturaufträge unter Bewertungsaufträge" }
+Im Beispiel ist die Korrektur anonym eingestellt. Deshalb zeigen die Spalten "Vorname" und "Nachname" nur einen Strich. Die Einstellung dazu treffen die Besitzer:innen des Tests in der Lernressource unter `Test > Administration > Korrektur-Workflow > Segment "Konfiguration"`.
 
-Im Beispiel ist die Korrektur anonym eingestellt. Deshalb zeigen die Spalten "Vorname" und "Nachname" nur einen Strich. Die Einstellung dazu treffen die Besitzer:innen des Tests in der Lernressource unter `Test > Administration > Korrektur-Workflow > Tab "Konfiguration"`.
+Über den Link "Korrigieren" gelangen Sie direkt zum zu korrigierenden Test und nehmen dort manuelle Bewertungen vor. Die Punkte automatisch korrigierter Fragen können Sie anpassen. Bei Bedarf erklären Sie die Anpassung in einem Kommentar. Den Auftrag schliessen Sie in der Liste der Fragen mit "Als endgültiges Resultat speichern" ab.
 
-Über den Link "Korrigieren" gelangen Sie direkt zum zu korrigierenden Test und nehmen dort manuelle Bewertungen vor. Die Punkte automatisch korrigierter Fragen können Sie anpassen. Hinterlassen Sie dazu einen Kommentar.
+Status einer Frage, Registerkarten, Spalten und die Aktion "Punkte anpassen" beschreibt die Seite [Tests bewerten](../learningresources/Assessing_tests.de.md#adjust_score). [:octicons-tag-16:{ title="ab Release 21.1 (OO-9599)" }](https://track.frentix.com/issue/OO-9599)
 
-Sie arbeiten dabei in derselben Oberfläche wie das Korrekturwerkzeug des Kurses. Status einer Frage, Registerkarten, Spalten und die Aktion "Punkte anpassen" funktionieren gleich und sind auf der Seite [Tests bewerten](../learningresources/Assessing_tests.de.md#adjust_score) beschrieben. [:octicons-tag-16:{ title="ab Release 21.1 (OO-9599)" }](https://track.frentix.com/issue/OO-9599)
+Wo Ihre Aufträge stehen, hängt von Ihren weiteren Rollen ab:
+
+* **Sie sind auch Betreuer:in oder Besitzer:in einer Lernressource**: Die Aufträge stehen im Segment "Korrekturaufträge" neben den übrigen Segmenten.
+* **Sie übernehmen ausschliesslich Korrekturen**: Die Liste steht unter der Überschrift "Meine Zuweisungen" direkt unter dem Titel "Bewertungsaufträge".
+* **Sie verwalten den Korrektur-Workflow selbst**, als Besitzer:in einer Test-Lernressource mit Korrektur-Workflow, als Lernressourcenverwalter:in oder als Administrator:in. Die Aufträge stehen unter `Coaching > Auftragsverwaltung` im Segment [Korrekturaufträge](Coaching_Order_Management.de.md#tab_grading_assignments).
 
 ### Wer einen Korrekturauftrag einrichtet {: #create_grading_assignment}
 
@@ -118,8 +129,8 @@ Ein Korrekturauftrag entsteht in fünf Schritten. Drei Rollen richten ihn ein, d
 ![Fünf Schritte vom Modul bis zum Korrekturauftrag, dazu die Zuweisung in der Auftragsverwaltung](assets/coaching_assessment_orders_grading_chain_v2_de.svg){ class="shadow lightbox" title="Wer einen Korrekturauftrag einrichtet · 2026.11.05" }
 
 1. Systemadministrator:innen schalten in der System-Administration den Korrektur-Workflow ein: `Administration > e-Assessment > Test`.
-2. Besitzer:innen des Tests schalten in der Lernressource Test den Korrektur-Workflow ein: `Test > Administration > Korrektur-Workflow > Tab "Konfiguration"`.
-3. Besitzer:innen des Tests tragen im Tab "Korrektor:innen" die korrigierenden Personen ein. Deren Rolle in OpenOlat spielt dabei keine Rolle.
+2. Besitzer:innen des Tests schalten in der Lernressource Test den Korrektur-Workflow ein: `Test > Administration > Korrektur-Workflow > Segment "Konfiguration"`.
+3. Besitzer:innen des Tests tragen im Segment "Korrektor:innen" die korrigierenden Personen ein. Deren Rolle in OpenOlat spielt dabei keine Rolle.
 4. Kursbesitzer:innen stellen am Kursbaustein Test die Korrektur auf "Manuell durch Korrektor:innen". Diese Option steht zur Auswahl, sobald Schritt 2 gesetzt ist. Mehr dazu auf der Seite [Test einrichten](../learningresources/Course_Element_Test/Test_Setup.de.md#section_correction).
 5. Eine teilnehmende Person schliesst den Test ab.
 

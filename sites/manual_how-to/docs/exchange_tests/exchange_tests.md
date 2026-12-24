@@ -62,15 +62,15 @@ To open the course editor, go to:<br>
 Before replacing the test, you should use the **assessment tool** to get an overview of the existing test data.
 
 1. Open the assessment tool via `Course > Administration > Assessment tool`.
-2. In the left sidebar, select the "Test" course element whose test you want to replace.
-3. Select the **Participants** button.
-4. Check the table to see if any participants have already started or completed the test, and how many (columns **"Attempts"** and **"Status"**).
+2. In the left sidebar, select the test course element whose test you want to replace.
+3. Select the segment "Participants". The segments are the buttons that appear side by side above the view of the course element, among them "Overview" and "Participants". The active segment is highlighted, and a click on another one switches the view below.
+4. Check the table to see if any participants have already started or completed the test, and how many (columns **"Attempts"** and **"Status"**). The status "To review" means that the person has submitted the test.
 
 ![The Attempts and Status columns show for each person whether the test is not started, started or already submitted for correction](assets/exchange_tests_check_data_v1_de.png){ class="shadow lightbox" title="Participants of a test in the assessment tool" }
 
 !!! info "Important"
 
-    If no attempts are listed in the "Attempts" column for **all** participants and the status is **"Not started"**, no preparations are necessary. You can proceed directly to step 3.
+    If **all** participants have the status **"Not started"** and the "Attempts" column is empty, proceed directly to [step 3](#exchange_resource). If at least one person has started the test, first decide in [step 2](#reset_data) whether to reset the data.
 
 
 [To the top of the page ^](#exchange_tests)
@@ -85,7 +85,7 @@ Even if only one person has "clicked through" the test "just to try it out", the
 In such a case, reset the participants' data. The participants then start the test over and no longer see earlier attempts and results. The test learning resource is still considered used, however, and can only be edited to a limited extent.
 
 To do this, use the **Reset data** button. You can select the "Test" course element directly in the course or in the assessment tool:<br>
-`(Assessment tool >) Select course element "Test" > Tab "Participants" > Select participants > Button "Reset data"`
+`(Assessment tool >) Select course element "Test" > Segment "Participants" > Select participants > Button "Reset data"`
 
 Among others, course owners and persons who have been assigned the "Assessment tool" right in the course may reset data. Coaches without this right do not see the button.
 
@@ -95,7 +95,7 @@ You can also reset only the tests of certain individuals.
 * Once at least one name is selected, a "Reset data" button appears above the list, along with other options.
 * This then resets only the data of the selected participants.
 
-![After all participants are selected, the Reset data button appears above the list](assets/exchange_tests_reset_data_v1_de.png){ class="shadow lightbox" title="Participants tab in the Test course element" }
+![After all participants are selected, the Reset data button appears above the list](assets/exchange_tests_reset_data_v1_de.png){ class="shadow lightbox" title="Segment Participants in the Test course element" }
 
 Depending on the course element, OpenOlat resets the following data:
 
@@ -103,7 +103,7 @@ Depending on the course element, OpenOlat resets the following data:
 * Number of attempts
 * Test runs
 * Points and success status
-* Approval Rating
+* Release assessment
 * Reminders
 
 !!! warning "Attention"
