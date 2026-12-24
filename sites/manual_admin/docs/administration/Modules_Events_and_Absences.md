@@ -24,7 +24,7 @@ When the module is switched on, there are five buttons side by side above the vi
 
 ## Configuration {: #tab-configuration}
 
-![Switch for the module and absence option at the top level, below it the course-level configuration with the options Read-only and Overridable.](assets/modules_events_and_absences_config_course_level_v3_en.png){ class="shadow lightbox" title="Segment Configuration on the page Events and absences" }
+![Switch for the module and absence option at the top level, below it the course-level configuration with the options Read-only and Overridable.](assets/modules_events_and_absences_config_course_level_v4_en.png){ class="shadow lightbox" title="Segment Configuration on the page Events and absences · 2026.12.24" }
 
 The two topmost options apply to the whole system. They are placed outside the section "Course-level configuration".
 

@@ -13,7 +13,7 @@ Controls | The "Quality management" site with data collections, analyses and mea
 With quality management, quality managers plan data collections, analyse them and derive measures. System administrators switch it on in the system administration and set the related options there:<br>
 `Administration > Modules > Quality management`
 
-![Four sections with one checkbox each: Quality management, Suggestion for improvement, Data collections previews and Action to-dos, plus fields for sender and recipients of the emails](assets/modules_quality_management_v1_de.png){ class="shadow lightbox" title="Quality management module in the system administration" }
+![Four sections with one checkbox each: Quality management, Suggestion for improvement, Data collections previews and Action to-dos, plus fields for sender and recipients of the emails](assets/modules_quality_management_v2_en.png){ class="shadow lightbox" title="Quality management module in the system administration · 2026.12.24" }
 
 ## Configuration quality management {: #settings_qm}
 

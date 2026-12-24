@@ -171,7 +171,7 @@ You create a new offer with the button "Add offer". It opens the "Add offer" dia
 
 Below the button, each offer stands in a box of its own. Its title names the offer type and, if assigned in the dialog, the "Internal label". The box lists the catalog under "Published in", the organisations under "Released for" and, under "Available if", in which status of the course and, if defined, in which period the offer applies. At the top right of the box is the status of the offer itself, not that of the course, for example "Bookable", "Planned" or "Finished". With the buttons "Edit offer" and "Delete offer" at the bottom of the box, you change or remove the offer.
 
-![Overview with External catalog Not available and Internal catalog Bookable, below it the Add offer button above the offer Freely available](../assets/course_settings_share_offer_bookable_v1_en.png){ class="shadow lightbox" title="Offer section of a bookable course in the Share tab · 2026.11.12" }
+![Overview with External catalog Not available, Internal catalog Bookable and Offered in subjects, below it the Add offer button above the offer Freely available](../assets/course_settings_share_offer_bookable_v2_en.png){ class="shadow lightbox" title="Offer section of a bookable course in the Share tab · 2026.12.24" }
 
 Once "Bookable and open offers" is saved, you reach the button "Add offer" like this:<br>
 `Course > Administration > Settings > Tab "Share" > Section "Offer" > Button "Add offer"`

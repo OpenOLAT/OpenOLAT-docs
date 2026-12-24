@@ -76,7 +76,7 @@ From the taxonomies created in the "Taxonomy" module, you can select those that 
 
 New courses and implementations start with the values you define here once. The default values apply to courses and implementations that are newly created after the change.
 
-![Default settings with the usage for new courses, the options for the info page and the roles for Meet your teachers](assets/modules_course_planner_settings_v1_en.png){ class="shadow lightbox" title="Segment Settings in the Course Planner module · 2026.10.09" }
+![Default settings with the usage for new courses, the options for the info page and the members displayed as teacher, here with an adapted selection](assets/modules_course_planner_settings_v2_en.png){ class="shadow lightbox" title="Segment Settings in the Course Planner module · 2026.12.24" }
 
 #### Usage for new courses {: #default_purpose_new_courses }
 

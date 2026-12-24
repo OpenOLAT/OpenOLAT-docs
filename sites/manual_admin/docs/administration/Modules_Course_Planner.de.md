@@ -76,7 +76,7 @@ Von den im Modul "Taxonomie" erstellten Taxonomien können hier diejenigen ausge
 
 Neue Kurse und Durchführungen starten mit den Werten, die Sie hier einmal festlegen. Die Standardwerte gelten für Kurse und Durchführungen, die nach der Änderung neu angelegt werden.
 
-![Standardeinstellungen mit dem Verwendungszweck für neue Kurse, den Optionen für die Infoseite und den Rollen für Lernen Sie Ihre Dozent:innen kennen](assets/modules_course_planner_settings_v1_de.png){ class="shadow lightbox" title="Segment Einstellungen im Modul Course Planner · 2026.10.09" }
+![Standardeinstellungen mit dem Verwendungszweck für neue Kurse, den Optionen für die Infoseite und den als Dozent:innen angezeigten Mitgliedern, hier mit angepasster Auswahl](assets/modules_course_planner_settings_v2_de.png){ class="shadow lightbox" title="Segment Einstellungen im Modul Course Planner · 2026.12.24" }
 
 #### Verwendungszweck für neue Kurse {: #default_purpose_new_courses }
 

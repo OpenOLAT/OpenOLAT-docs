@@ -56,7 +56,7 @@ Unter "Abonnements" im persönlichen Menü können Sie alle Ihre Neuigkeiten ges
 
 Auf der Übersichtsseite, im **Tab "Neuigkeiten"**, wählen Sie unter "Änderungen seit" den Zeitraum und lassen sich die Änderungen anzeigen. Mit "Neuigkeiten per E-Mail versenden" erhalten Sie die Liste zusätzlich per E-Mail.
 
-![Gerahmtes Datumsfeld Änderungen seit legt den Zeitraum fest, darunter die Änderungen je Abonnement, rechts der Button für den Versand der Neuigkeiten per E-Mail](assets/subscriptions_news_v2_de.png){ class="shadow lightbox" title="Tab Neuigkeiten auf der Seite Abonnements · 2026.12.07" }
+![Gerahmtes Datumsfeld Änderungen seit legt den Zeitraum fest, darunter die Änderungen je Abonnement, rechts der Button für den Versand der Neuigkeiten per E-Mail](assets/subscriptions_news_v3_de.png){ class="shadow lightbox" title="Tab Neuigkeiten auf der Seite Abonnements · 2026.12.24" }
 
 Alle Ihre Abonnements sind im **Tab "Abonnements"** aufgelistet. Mit dem Schalter in der Spalte "Status" setzen Sie ein Abonnement vorübergehend aus, mit dem Papierkorb-Symbol löschen Sie es.
 

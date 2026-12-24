@@ -24,7 +24,7 @@ Ist das Modul eingeschaltet, stehen über der Ansicht fünf Schaltflächen neben
 
 ## Konfiguration {: #tab-konfiguration}
 
-![Schalter für das Modul und Absenzen-Option auf oberster Ebene, darunter Konfiguration auf Kursebene mit den Optionen Schreibgeschützt und Überschreibbar.](assets/modules_events_and_absences_config_course_level_v3_de.png){ class="shadow lightbox" title="Segment Konfiguration auf der Seite Termine und Absenzen" }
+![Schalter für das Modul und Absenzen-Option auf oberster Ebene, darunter Konfiguration auf Kursebene mit den Optionen Schreibgeschützt und Überschreibbar.](assets/modules_events_and_absences_config_course_level_v4_de.png){ class="shadow lightbox" title="Segment Konfiguration auf der Seite Termine und Absenzen · 2026.12.24" }
 
 Die obersten zwei Optionen gelten für das ganze System. Sie stehen ausserhalb der Sektion "Konfiguration auf Kursebene".
 

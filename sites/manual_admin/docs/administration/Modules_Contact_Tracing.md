@@ -42,7 +42,7 @@ As soon as the module is activated, there are three buttons side by side above t
 
 In the segment "Locations" you add a single location with "Add location". The dialog "Create new location" contains the same entries as the columns of the template for the import (see below). The "QR ID" is mandatory here; the buttons below it generate it for you.
 
-![Fields Reference to Table, Seat number, QR ID with the buttons for generating the ID, QR Text and Guests](assets/Standort_hinzufuegen.png){ class="shadow lightbox" title="Dialog Create new location" }
+![Fields Reference to Table, Seat number, QR ID with the buttons for generating the ID, QR Text and Guest](assets/modules_contact_tracing_add_location_v1_en.png){ class="shadow lightbox" title="Dialog Create new location · 2026.12.24" }
 
 ## Import locations [:octicons-tag-16:{ title="from Release 15.3.1 (OO-5008)" }](https://track.frentix.com/issue/OO-5008){:target="_blank"} {: #import_locations}
 

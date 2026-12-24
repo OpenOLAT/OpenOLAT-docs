@@ -47,7 +47,7 @@ This text appears in the imprint under "Terms of use", not in the dialog at the 
 
 You can read the terms of use that you agreed to at the first login at any time in your personal menu:<br>`Personal menu > Settings > Segment "Terms of use"`
 
-![In the personal menu, the entry with the gears opens the settings, where the segment Terms of use shows the accepted text with the date of your consent](assets/terms_of_use_pers_menu_v1_en.png){ class="shadow lightbox" title="Segment Terms of use of the settings · 2026.11.27" }
+![In the personal menu, the entry Settings leads to the segment Terms of use, which shows the accepted text with the date of your consent](assets/terms_of_use_pers_menu_v2_en.png){ class="shadow lightbox" title="Segment Terms of use of the settings · 2026.12.24" }
 
 [To the top of the page ^](#terms_of_use)
 

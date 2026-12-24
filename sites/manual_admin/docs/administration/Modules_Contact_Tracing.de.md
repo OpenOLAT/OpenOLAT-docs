@@ -43,7 +43,7 @@ Sobald das Modul aktiviert ist, stehen über der Ansicht drei Schaltflächen neb
 
 Im Segment "Standorte" erfassen Sie einen einzelnen Standort mit "Standort hinzufügen". Der Dialog "Neuen Standort hinzufügen" enthält dieselben Angaben wie die Spalten der Vorlage für den Import (siehe unten). Die "QR ID" ist hier ein Pflichtfeld; die Buttons darunter erzeugen sie für Sie.
 
-![Felder Referenz bis Tisch, Sitzplatz, QR ID mit den Buttons zum Generieren der ID, QR Text und Gäste](assets/Standort_hinzufuegen.png){ class="shadow lightbox" title="Dialog Neuen Standort hinzufügen" }
+![Felder Referenz bis Tisch, Sitzplatz, QR ID mit den Buttons zum Generieren der ID, QR Text und Gäste](assets/modules_contact_tracing_add_location_v1_de.png){ class="shadow lightbox" title="Dialog Neuen Standort hinzufügen · 2026.12.24" }
 
 ## Standorte importieren [:octicons-tag-16:{ title="ab Release 15.3.1 (OO-5008)" }](https://track.frentix.com/issue/OO-5008){:target="_blank"} {: #import_locations}
 

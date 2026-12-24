@@ -11,7 +11,7 @@ Die Prüfungsverwaltung umfasst die Konfiguration des **Prüfungsmodus** und die
 
 Die übrigen Segmente hängen von diesen beiden Schaltern ab: Das Segment "Prüfungsmodus" erscheint nur bei eingeschaltetem Prüfungsmodus. Die Segmente "Safe-Exam-Browser-Konfiguration" und "Safe-Exam-Browser-Versionen" erscheinen, sobald der Prüfungsmodus oder die Prüfungseinsicht eingeschaltet ist. Sind beide ausgeschaltet, zeigt die Seite direkt die Konfiguration.
 
-![Schalter Prüfungsmodus einschalten und Prüfungseinsicht einschalten, beide eingeschaltet](assets/e-assessment_mgmt_tab_config_v1_de.png){ class="shadow lightbox" title="Segment Prüfungsverwaltung Konfiguration in der System-Administration" }
+![Schalter Prüfungsmodus einschalten und Prüfungseinsicht einschalten, beide eingeschaltet](assets/e-assessment_mgmt_tab_config_v2_de.png){ class="shadow lightbox" title="Segment Prüfungsverwaltung Konfiguration in der System-Administration · 2026.12.24" }
 
 [Zum Seitenanfang ^](#assessment_mgmt)
 
