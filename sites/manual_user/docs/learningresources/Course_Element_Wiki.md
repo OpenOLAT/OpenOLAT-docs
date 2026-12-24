@@ -13,6 +13,10 @@ Specialty / Note |
 
 Use a Wiki to easily create content together with participants. A wiki is suitable for group work, as a documentation tool and generally for writing texts together. The individual pages are linked to each other as hypertext.
 
+Participants open the wiki in the course and read the pages in the "Article" tab. If they have the right to do so, they contribute: with "Create" they add a new page, in the "Edit page" tab they change an existing one.
+
+![In the "Article" tab, participants read the page Index and follow the links to the technical terms, with "Create" and "Edit page" they contribute themselves](assets/course_element_wiki_view_v1_en.png){ class="shadow lightbox" title="Course element Wiki in the course view · 2026.12.24" }
+
 ## In the course editor
 
 With the "Wiki" course element, you integrate a wiki learning resource into your course. You will find the settings under:<br>
@@ -30,7 +34,9 @@ If a wiki is selected, the tab "Wiki learning content" shows its title and the n
 
 With "Replace" you select another wiki. With the arrow next to it, you create a new wiki with "Create" or import one with "Import".
 
-In the "Wiki learning content" tab, you also define who may create and edit articles. In the "User rights" section, you select the course roles for "Edit articles" with the checkboxes "Coaches" and "Participants". By default, both are selected. Course owners and administrators always edit the wiki, guests never. If the course is read-only, for example with the status "Finished", nobody edits articles. [:octicons-tag-16:{ title="from Release 15.0 (OO-4551)" }](https://track.frentix.com/issue/OO-4551)
+In the "Wiki learning content" tab, you also define who may create and edit articles. In the "User rights" section, you select the course roles for "Edit articles" with the checkboxes "Coaches" and "Participants". By default, both are selected. Course owners and administrators always edit the wiki, guests never. If the course is read-only, for example with the status "Finished", nobody edits articles. Changed rights apply as soon as you [publish](Using_additional_Course_Editor_Tools.md#publish) the course. [:octicons-tag-16:{ title="from Release 15.0 (OO-4551)" }](https://track.frentix.com/issue/OO-4551)
+
+![In the "User rights" section, the checkboxes for "Edit articles" define which course roles write in the wiki, here coaches and participants](assets/course_element_wiki_config_v1_en.png){ class="shadow lightbox" title="Wiki learning content tab in the course editor · 2026.12.24" }
 
 Without the checkbox "Participants", participants do not see the button "Create" in the wiki, and the tab "Edit page" is inactive. With "Show advanced configuration" you also grant the right to individual people or groups. A wiki page can be deleted by the person who created it, by the owners of the course and by the owners of the wiki learning resource.
 
@@ -40,11 +46,11 @@ Without the checkbox "Participants", participants do not see the button "Create"
 
 ## Working with Wiki (closed course editor)
 
-![In the course menu the expanded Wiki menu with all pages of the wiki, next to it the editor of the page Index with the tabs Article, Discussion, Edit page and Versions/authors](assets/course_element_wiki_edit_page_v1_en.png){ class="shadow lightbox" title="Edit page tab in the Wiki course element · 2026.11.03" }
-
 If a Wiki is embedded in a course, the "Wiki menu" and other Wiki links appear in the left course navigation. Use the "From A-Z" link to call up the table of contents with all Wiki pages. This way you see at a glance which pages already exist.
 
 In the main area, you read the Wiki contributions (tab "Article"), edit the wiki pages (tab "Edit page"), hold discussions on the individual Wiki pages (tab "Discussion") and view the editing history (tab "Versions/authors"). You can also export the Wiki as a content package (CP) and be informed about changes.
+
+![In the course menu the expanded Wiki menu with all pages of the wiki, next to it the editor of the page Index with the tabs Article, Discussion, Edit page and Versions/authors](assets/course_element_wiki_edit_page_v2_en.png){ class="shadow lightbox" title="Edit page tab in the Wiki course element · 2026.12.24" }
 
 ### Creating new Wiki pages
 
@@ -290,6 +296,7 @@ With the link "Export as CP", all participants export the wiki as an IMS content
 **Mentioned on this page**<br>
 [Communication and collaboration >](Course_Elements/Communication_and_Collaboration/index.md)<br>
 [Course elements in the Course editor >](General_Configuration_of_Course_Elements.md)<br>
+[Course editor tools >](Using_additional_Course_Editor_Tools.md)<br>
 [MediaWiki: Help on formulas](http://meta.wikimedia.org/wiki/Help:Formula)<br>
 [MediaWiki: Help on formatting](https://www.mediawiki.org/wiki/Help:Formatting)
 

@@ -17,6 +17,10 @@ With the course element "Topic broker" you distribute topics fairly among the pa
 
 Because OpenOlat assigns the topics only after the selection period has ended, all participants have the same chance until then, regardless of when they submit their wishes.
 
+In the course view, participants see at the top the procedure, the selection period and how many topics they select and receive in the end. Under "Topics offered", they add a topic to the list "My topics" with "Add". The order in this list determines the priority.
+
+![Participants see the procedure and the selection period, below them their still empty priorities 1 to 3 and the topics offered, which they select with "Add"](../assets/course_element_topic_broker_view_v1_en.png){ class="shadow lightbox" title="Course element Topic broker in the course view · 2026.12.24" }
+
 This page explains how the topic broker works. The work itself is described on a separate page for each role: [Set up topic broker](Topic_Broker_Setup.md) for course owners, [Supervise topic broker](Topic_Broker_Coaching.md) for coaches and course owners, [Select topics (participants)](Topic_Broker_Participants.md) for participants.
 
 

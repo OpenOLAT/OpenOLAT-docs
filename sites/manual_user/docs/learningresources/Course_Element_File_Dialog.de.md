@@ -15,11 +15,15 @@ Spezialität / Hinweis |
 
 ## Funktionsprinzip / Verwendung
 
-Im Kursbaustein "Dateidiskussion" können Dateien hochgeladen und dazu passende Diskussionsthemen eröffnet werden. Ähnlich wie in einem Forum lassen sich zu einer Datei mehrere Diskussionsthemen anlegen. Ausgangspunkt ist jedoch immer die Datei selbst, die als gemeinsame Diskussionsbasis dient.
+Mit dem Kursbaustein "Dateidiskussion" diskutieren Teilnehmende und Betreuer:innen ein Dokument direkt bei der Datei. Zu jeder Datei eröffnen sie ein oder mehrere Diskussionsthemen und antworten auf Beiträge wie in einem Forum.
 
-Der Baustein eignet sich besonders, wenn Lernende sich gezielt mit einem konkreten Dokument auseinandersetzen sollen: etwa einem Artikel, einer Grafik, einem Vorlesungsskript oder einem Konzeptpapier. Möchten Sie Dateien nur bereitstellen, verwenden Sie den Kursbaustein ["Ordner"](Course_Element_Folder.de.md). Für eine Diskussion ohne Datei eignet sich der Kursbaustein ["Forum"](Course_Element_Forum.de.md).
+Der Baustein eignet sich, wenn Lernende sich mit einem konkreten Dokument auseinandersetzen sollen: etwa einem Artikel, einer Grafik, einem Vorlesungsskript oder einem Konzeptpapier. Möchten Sie Dateien nur bereitstellen, verwenden Sie den Kursbaustein ["Ordner"](Course_Element_Folder.de.md). Für eine Diskussion ohne Datei eignet sich der Kursbaustein ["Forum"](Course_Element_Forum.de.md).
 
-Im Kurseditor fügen Sie den Baustein "Dateidiskussion" hinzu. Über den Tab "Dateien" laden Sie die Dokumente hoch, über "Konfiguration" legen Sie die Berechtigungen für unterschiedliche Rollen fest.
+Im Kurs hat jede Datei eine eigene Karte. Sie zeigt, wie viele Themen und Beiträge es zur Datei gibt, was davon neu ist und wann die letzte Aktivität war. Ein Klick auf die Karte öffnet die Datei mit ihren Diskussionsthemen. Mit den beiden Icons oberhalb der Karten wechseln Sie zwischen Karten und Tabelle.
+
+![Jede Datei hat eine eigene Karte: Teilnehmende sehen, wie viele Themen und Beiträge es dazu gibt und was neu ist](assets/course_element_file_dialog_view_v1_de.png){ class="shadow lightbox" title="Kursbaustein Dateidiskussion in der Kursansicht · 2026.12.24" }
+
+Im Kurseditor fügen Sie den Baustein "Dateidiskussion" hinzu. Im Tab "Dateien" laden Sie die Dokumente hoch, im Tab "Konfiguration" legen Sie fest, wer Dateien hochladen, mitdiskutieren und moderieren darf.
 
 ## Dateidiskussion anlegen
 Kursbesitzer:innen und weitere Personen mit Berechtigung können den Button "Dateidiskussion erstellen" anklicken. Der Button steht sowohl im Kurseditor als auch im Kurs bei geschlossenem Kurseditor zur Verfügung.
@@ -28,13 +32,13 @@ Kursbesitzer:innen und weitere Personen mit Berechtigung können den Button "Dat
 
 ![Button "Dateidiskussion erstellen" direkt unter dem Titel des Kursbausteins, ohne Tabs](assets/Dateidiskussion_erstellen_Kursrun_20.png){ class="shadow lightbox" title="Kursbaustein Dateidiskussion in der Kursansicht" }
 
-Nach Klick auf den Button "Dateidiskussion erstellen" wird man aufgefordert, eine Datei als Diskussionsgrundlage hochzuladen oder eine Datei aus dem Ablageordner des Kurses auszuwählen. 
+Nach dem Klick auf "Dateidiskussion erstellen" laden Sie eine Datei als Diskussionsgrundlage hoch. Kursbesitzer:innen und Personen mit dem Recht "Kurseditor" wählen stattdessen auf Wunsch eine Datei aus dem Ablageordner des Kurses.
 
 In den meisten Fällen ist es sinnvoll, dass von dem/der Besitzer:in oder dem/der Betreuer:in initial eine Datei als Diskussionsgrundlage bereitgestellt wird.
 
 !!! note "Hinweis"
 
-    Wird Ihnen kein Button "Dateidiskussion erstellen" angezeigt, verfügen Sie nicht über die Berechtigung. Siehe Abschnitt [Wer kann Dateien hochladen?](#uploading-files)
+    Wird Ihnen kein Button "Dateidiskussion erstellen" angezeigt, verfügen Sie nicht über die Berechtigung. Siehe Abschnitt [Wer darf Dateien hochladen, mitdiskutieren und moderieren?](#uploading-files)
 
 
 !!! tip "Tipp"
@@ -44,13 +48,19 @@ In den meisten Fällen ist es sinnvoll, dass von dem/der Besitzer:in oder dem/de
 
 ## Dateien organisieren
 
-### Wer kann Dateien hochladen? {: #uploading-files}
+### Wer darf Dateien hochladen, mitdiskutieren und moderieren? [:octicons-tag-16:{ title="ab Release 15.5 (OO-5256)" }](https://track.frentix.com/issue/OO-5256) {: #uploading-files}
 
-Wer Dateien hochladen darf, wird im Kurseditor im Tab "Konfiguration" festgelegt. Kursbesitzer:innen können standardmässig immer Dateien einstellen. Zusätzlich kann bestimmt werden, ob auch Betreuende und Teilnehmende Dateien als Ausgangspunkt für eine Diskussion hochladen dürfen.
+Wer was darf, legen Sie im Kurseditor im Tab "Konfiguration" fest. Zu jedem der drei Rechte zeigen Häkchen, welche Kursrollen es haben. Standardmässig sind alle Häkchen gesetzt:
 
-Über die erweiterte Konfiguration lassen sich die Rechte weiter verfeinern: etwa indem Uploads zeitlich begrenzt oder einzelnen Personen gezielt Upload-Berechtigungen erteilt werden.
+* **Moderator** (Betreuer:innen): auf Beiträge antworten, Beiträge anderer bearbeiten, löschen und verschieben, Diskussionen beenden oder verbergen.
+* **Datei hochladen und Diskussionsthema erstellen** (Betreuer:innen, Teilnehmer:innen): neue Dateien und neue Diskussionsthemen anlegen.
+* **Forumsbeiträge erstellen** (Betreuer:innen, Teilnehmer:innen): auf Beiträge antworten.
 
-![Berechtigungen im Tab "Konfiguration": Rollen und Benutzer:innen für Moderation und Diskussionserstellung](assets/Dateidiskussion_Konfiguration20a.png){ class="shadow lightbox" title="Tab Konfiguration im Kurseditor" }
+Sollen Teilnehmende nur antworten, entfernen Sie bei "Datei hochladen und Diskussionsthema erstellen" das Häkchen "Teilnehmer:innen". Dateien und Diskussionsthemen legen dann Betreuer:innen und Kursbesitzer:innen an. Kursbesitzer:innen haben immer alle Rechte. Geänderte Rechte gelten, sobald Sie den Kurs [publizieren](Using_additional_Course_Editor_Tools.de.md#publish).
+
+![Je Berechtigung legen Häkchen fest, welche Kursrollen moderieren, Dateien hochladen und Forumsbeiträge erstellen, rechts der Schalter für die erweiterte Konfiguration](assets/course_element_file_dialog_config_v2_de.png){ class="shadow lightbox" title="Tab Konfiguration im Kurseditor · 2026.12.24" }
+
+Mit dem Schalter "Erweiterte Konfiguration anzeigen" geben Sie ein Recht auch einzelnen Personen oder Gruppen, oder Sie begrenzen es zeitlich, etwa den Upload bis zu einem Stichtag. Anstelle der Häkchen erscheint dann eine Tabelle mit einer Zeile je Rolle, Person oder Gruppe und den Spalten "Beginn" und "Ende". Schalten Sie die erweiterte Konfiguration wieder aus, löscht OpenOlat nach einer Rückfrage die Einstellungen dieser Tabelle.
 
 
 ### Welche Dateiformate sind möglich?
@@ -182,7 +192,7 @@ Soll die Diskussion zu einem bestimmten Zeitpunkt enden, begrenzen Sie die Recht
 * **Forumsbeiträge erstellen**: das Recht, auf Beiträge zu antworten. Es heisst so, weil OpenOlat die Diskussion zu jeder Datei als Forum führt.
 * **Datei hochladen und Diskussionsthema erstellen**: das Recht, neue Dateien und neue Diskussionsthemen anzulegen.
 
-Gehen Sie bei beiden Rechten gleich vor: Schalten Sie neben dem Recht den Schalter "Erweiterte Konfiguration anzeigen" ein. Es erscheint eine Tabelle, zu sehen im Bild unter [Wer kann Dateien hochladen?](#uploading-files). Tragen Sie dort in der Spalte "Ende" Datum und Uhrzeit ein. Jede Rolle hat eine eigene Zeile, Teilnehmende und Betreuer:innen können also unterschiedliche Fristen haben.
+Gehen Sie bei beiden Rechten gleich vor: Schalten Sie neben dem Recht den Schalter "Erweiterte Konfiguration anzeigen" ein. Anstelle der Häkchen erscheint eine Tabelle. Tragen Sie dort in der Spalte "Ende" Datum und Uhrzeit ein. Jede Rolle hat eine eigene Zeile, Teilnehmende und Betreuer:innen können also unterschiedliche Fristen haben.
 
 Nach Ablauf der Frist gilt je nach Rolle:
 
@@ -208,6 +218,7 @@ Das Teilarchiv enthält für jede Datei der Dateidiskussion einen Ordner mit der
 [Kommunikation und Kollaboration >](Course_Elements/Communication_and_Collaboration/index.de.md)<br>
 [Kursbaustein "Ordner" >](Course_Element_Folder.de.md)<br>
 [Kursbaustein "Forum" >](Course_Element_Forum.de.md)<br>
+[Kurseditorwerkzeuge >](Using_additional_Course_Editor_Tools.de.md)<br>
 [Kurs-Administration: Archivierung & Reports >](Course_Archiving/index.de.md)
 
 **Weiterführend**<br>

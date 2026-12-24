@@ -13,6 +13,10 @@ Spezialität / Hinweis |
 
 Verwenden Sie ein Wiki, um auf einfache Weise mit Teilnehmenden gemeinsam Inhalte zu erstellen. Ein Wiki eignet sich für Gruppenarbeiten, als Dokumentationswerkzeug und generell für das gemeinsame Schreiben von Texten. Die einzelnen Seiten sind als Hypertext miteinander verlinkt.
 
+Teilnehmende öffnen das Wiki im Kurs und lesen die Seiten im Tab "Artikel". Haben sie das Recht dazu, schreiben sie mit: Mit "Erstellen" legen sie eine neue Seite an, im Tab "Seite bearbeiten" ändern sie eine bestehende.
+
+![Teilnehmende lesen im Tab "Artikel" die Seite Index und folgen den Links zu den Fachbegriffen, mit "Erstellen" und "Seite bearbeiten" schreiben sie selbst mit](assets/course_element_wiki_view_v1_de.png){ class="shadow lightbox" title="Kursbaustein Wiki in der Kursansicht · 2026.12.24" }
+
 ## Im Kurseditor
 
 Mit dem Kursbaustein "Wiki" binden Sie eine Lernressource Wiki in Ihren Kurs ein. Die Einstellungen dazu finden Sie unter:<br>
@@ -30,7 +34,9 @@ Ist ein Wiki ausgewählt, zeigt der Tab "Wiki-Lerninhalt" seinen Titel und die Z
 
 Mit "Ersetzen" wählen Sie ein anderes Wiki aus. Über den Pfeil daneben legen Sie mit "Erstellen" ein neues Wiki an oder importieren eines mit "Import".
 
-Im Tab "Wiki-Lerninhalt" legen Sie auch fest, wer Artikel erstellen und bearbeiten darf. Im Bereich "Berechtigungen" wählen Sie dazu bei "Artikel bearbeiten" die Kursrollen mit den Häkchen "Betreuer:innen" und "Teilnehmer:innen". Standardmässig sind beide gesetzt. Kursbesitzer:innen und Administrator:innen bearbeiten das Wiki immer, Gäste nie. Ist der Kurs schreibgeschützt, etwa mit dem Status "Beendet", bearbeitet niemand Artikel. [:octicons-tag-16:{ title="ab Release 15.0 (OO-4551)" }](https://track.frentix.com/issue/OO-4551)
+Im Tab "Wiki-Lerninhalt" legen Sie auch fest, wer Artikel erstellen und bearbeiten darf. Im Bereich "Berechtigungen" wählen Sie dazu bei "Artikel bearbeiten" die Kursrollen mit den Häkchen "Betreuer:innen" und "Teilnehmer:innen". Standardmässig sind beide gesetzt. Kursbesitzer:innen und Administrator:innen bearbeiten das Wiki immer, Gäste nie. Ist der Kurs schreibgeschützt, etwa mit dem Status "Beendet", bearbeitet niemand Artikel. Geänderte Rechte gelten, sobald Sie den Kurs [publizieren](Using_additional_Course_Editor_Tools.de.md#publish). [:octicons-tag-16:{ title="ab Release 15.0 (OO-4551)" }](https://track.frentix.com/issue/OO-4551)
+
+![Im Bereich "Berechtigungen" legen die Häkchen bei "Artikel bearbeiten" fest, welche Kursrollen im Wiki schreiben, hier Betreuer:innen und Teilnehmer:innen](assets/course_element_wiki_config_v1_de.png){ class="shadow lightbox" title="Tab Wiki-Lerninhalt im Kurseditor · 2026.12.24" }
 
 Ohne das Häkchen "Teilnehmer:innen" fehlt Teilnehmenden im Wiki der Button "Erstellen", und der Tab "Seite bearbeiten" ist inaktiv. Mit "Erweiterte Konfiguration anzeigen" vergeben Sie das Recht auch an einzelne Personen oder Gruppen. Eine Wiki-Seite löschen dürfen die Person, die sie erstellt hat, die Besitzer:innen des Kurses und die Besitzer:innen der Lernressource Wiki.
 
@@ -40,21 +46,21 @@ Ohne das Häkchen "Teilnehmer:innen" fehlt Teilnehmenden im Wiki der Button "Ers
 
 ## Arbeiten mit Wiki (geschlossener Kurseditor)
 
-![Im Kursmenü das aufgeklappte Wiki-Menu mit allen Seiten des Wikis, daneben der Editor der Seite Index mit den Tabs Artikel, Diskussion, Seite bearbeiten und Versionen / Autor:in](assets/course_element_wiki_edit_page_v1_de.png){ class="shadow lightbox" title="Tab Seite bearbeiten im Kursbaustein Wiki · 2026.11.03" }
-
-Ist ein Wiki in einem Kurs eingebunden, erscheinen in der linken Kursnavigation das "Wiki-Menu" und weitere Wiki-Links. Über den Link "Von A-Z" rufen Sie das Inhaltsverzeichnis mit allen Wiki-Seiten auf. So sehen Sie auf einen Blick, welche Seiten es bereits gibt.
+Ist ein Wiki in einem Kurs eingebunden, erscheinen in der linken Kursnavigation das "Wiki-Menü" und weitere Wiki-Links. Über den Link "Von A-Z" rufen Sie das Inhaltsverzeichnis mit allen Wiki-Seiten auf. So sehen Sie auf einen Blick, welche Seiten es bereits gibt.
 
 Im Hauptbereich lesen Sie die Wiki-Beiträge (Tab "Artikel"), bearbeiten die Wiki-Seiten (Tab "Seite bearbeiten"), führen Diskussionen zu den einzelnen Wiki-Seiten (Tab "Diskussion") und sehen die Bearbeitungshistorie (Tab "Versionen / Autor:in"). Sie können das Wiki auch als Content Package (CP) exportieren und sich über Änderungen informieren lassen.
 
+![Im Kursmenü das aufgeklappte Wiki-Menü mit allen Seiten des Wikis, daneben der Editor der Seite Index mit den Tabs Artikel, Diskussion, Seite bearbeiten und Versionen / Autor:in](assets/course_element_wiki_edit_page_v2_de.png){ class="shadow lightbox" title="Tab Seite bearbeiten im Kursbaustein Wiki · 2026.12.24" }
+
 ### Neue Wiki-Seiten erstellen
 
-Eine neue Wiki-Seite legen Sie über den Button "Erstellen" an und füllen sie anschliessend mit Inhalten. Die so erstellte Seite ist zunächst mit keiner anderen Seite des Wikis verbunden. Damit Lesende sie finden, verlinken Sie die Seite im "Wiki-Menu" oder auf der Seite "Index" des Wikis.
+Eine neue Wiki-Seite legen Sie über den Button "Erstellen" an und füllen sie anschliessend mit Inhalten. Die so erstellte Seite ist zunächst mit keiner anderen Seite des Wikis verbunden. Damit Lesende sie finden, verlinken Sie die Seite im "Wiki-Menü" oder auf der Seite "Index" des Wikis.
 
-Alternativ legen Sie auf der Seite, auf der der Link zur neuen Wiki-Seite erscheinen soll, einen internen Link an. Verwenden Sie dafür den Button "Interner link" des Wiki-Editors oder tragen Sie die Syntax direkt ein: zwei öffnende eckige Klammern, der Seitenname und zwei schliessende eckige Klammern, zum Beispiel `[[Linkname]]`.
+Alternativ legen Sie auf der Seite, auf der der Link zur neuen Wiki-Seite erscheinen soll, einen internen Link an. Verwenden Sie dafür den Button "Interner Link" des Wiki-Editors oder tragen Sie die Syntax direkt ein: zwei öffnende eckige Klammern, der Seitenname und zwei schliessende eckige Klammern, zum Beispiel `[[Linkname]]`.
 
 Beim ersten Aufruf des Links legt OpenOlat die Seite automatisch an.
 
-![Button "Interner link" in der Werkzeugleiste markiert, im Editor darunter der eingefügte Platzhalter [[Linktext]], den Sie durch den Namen der neuen Seite ersetzen](assets/course_element_wiki_internal_link_v1_de.png){ class="shadow lightbox" title="Werkzeugleiste im Tab Seite bearbeiten · 2026.11.03" }
+![Button "Interner Link" in der Werkzeugleiste markiert, im Editor darunter der eingefügte Platzhalter [[Linktext]], den Sie durch den Namen der neuen Seite ersetzen](assets/course_element_wiki_internal_link_v1_de.png){ class="shadow lightbox" title="Werkzeugleiste im Tab Seite bearbeiten · 2026.11.03" }
 
 ### Inhalte einer Wiki-Seite ändern
 
@@ -85,7 +91,7 @@ Syntax | Ergebnis (Formatierung)
 
 Syntax | Ergebnis (Formatierung)
 ---|---
-[[Interner link]] | Interner link
+[[Interner Link]] | Interner Link
 [[Link `|` Text]] | [Text](Course_Element_Wiki.de.md)
 Externer Link [[http://www.openolat.org](http://www.openolat.org/)] | [http://www.openolat.org](http://www.openolat.org/)
 [[http://www.openolat.org](http://www.openolat.org/) Die Website von OpenOlat] | [Die Website von OpenOlat](http://www.openolat.org/)
@@ -290,6 +296,7 @@ Mit dem Link "Als CP exportieren" exportieren alle Beteiligten das Wiki als IMS-
 **Auf dieser Seite erwähnt**<br>
 [Kommunikation und Kollaboration >](Course_Elements/Communication_and_Collaboration/index.de.md)<br>
 [Kursbausteine im Kurseditor >](General_Configuration_of_Course_Elements.de.md)<br>
+[Kurseditorwerkzeuge >](Using_additional_Course_Editor_Tools.de.md)<br>
 [MediaWiki: Hilfe zu Formeln](http://meta.wikimedia.org/wiki/Help:Formula)<br>
 [MediaWiki: Hilfe zur Formatierung](https://www.mediawiki.org/wiki/Help:Formatting)
 

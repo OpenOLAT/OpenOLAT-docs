@@ -17,6 +17,10 @@ Mit dem Kursbaustein "Themenbörse" verteilen Sie Themen fair auf die Teilnehmer
 
 Weil OpenOlat erst nach Ende des Auswahlzeitraums zuteilt, haben alle Teilnehmer:innen bis dahin dieselbe Chance, unabhängig davon, wann sie ihre Wünsche abgeben.
 
+In der Kursansicht sehen Teilnehmer:innen zuoberst den Ablauf, den Auswahlzeitraum und wie viele Themen sie wählen und am Ende erhalten. Unter "Angebotene Themen" übernehmen sie ein Thema mit "Hinzufügen" in die Liste "Meine Themen". Die Reihenfolge in dieser Liste bestimmt die Priorität.
+
+![Teilnehmende sehen Ablauf und Auswahlzeitraum, darunter ihre noch leeren Prioritäten 1 bis 3 und die angebotenen Themen, die sie mit "Hinzufügen" wählen](../assets/course_element_topic_broker_view_v1_de.png){ class="shadow lightbox" title="Kursbaustein Themenbörse in der Kursansicht · 2026.12.24" }
+
 Diese Seite erklärt, wie die Themenbörse funktioniert. Die Arbeit selbst beschreibt je Rolle eine eigene Seite: [Themenbörse einrichten](Topic_Broker_Setup.de.md) für Kursbesitzer:innen, [Themenbörse betreuen](Topic_Broker_Coaching.de.md) für Betreuer:innen und Kursbesitzer:innen, [Themen wählen (Teilnehmer:innen)](Topic_Broker_Participants.de.md) für Teilnehmer:innen.
 
 

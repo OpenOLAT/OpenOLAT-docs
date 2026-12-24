@@ -15,11 +15,15 @@ Specialty / Note |
 
 ## Operating principle / Usage
 
-In the course element "File dialog", files can be uploaded and matching discussion topics opened for them. Similar to a forum, several discussion topics can be created for one file. However, the starting point is always the file itself, which serves as the shared basis for discussion.
+With the course element "File dialog", participants and coaches discuss a document directly at the file. For each file, they open one or more discussion topics and reply to posts as in a forum.
 
-The element is particularly suitable when learners are meant to engage with one specific document: for example an article, a graphic, a lecture script or a concept paper. If you only want to provide files, use the course element ["Folder"](Course_Element_Folder.md). For a discussion without a file, the course element ["Forum"](Course_Element_Forum.md) is suitable.
+The element is suitable when learners are meant to engage with a specific document: for example an article, a graphic, a lecture script or a concept paper. If you only want to provide files, use the course element ["Folder"](Course_Element_Folder.md). For a discussion without a file, the course element ["Forum"](Course_Element_Forum.md) is suitable.
 
-In the course editor, add the "File dialog" element. Upload the documents via the "Files" tab, and set the permissions for the different roles via "Configuration".
+In the course, each file has its own card. It shows how many topics and contributions there are for the file, what is new and when the last activity took place. A click on the card opens the file with its discussion topics. With the two icons above the cards, you switch between cards and table.
+
+![Each file has its own card: participants see how many topics and contributions there are and what is new](assets/course_element_file_dialog_view_v1_en.png){ class="shadow lightbox" title="Course element File dialog in the course view · 2026.12.24" }
+
+In the course editor, add the "File dialog" element. In the "Files" tab you upload the documents, in the "Configuration" tab you define who may upload files, take part in the discussion and moderate.
 
 ## Creating a file dialog
 Owners and other authorised persons can click the "Create file dialog" button. The button is available both in the course editor and in the course with the course editor closed.
@@ -28,13 +32,13 @@ Owners and other authorised persons can click the "Create file dialog" button. T
 
 ![Button "Create file dialog" directly below the title of the course element, without tabs](assets/course_element_file_dialog_neu_v1_de.png){ class="shadow lightbox" title="Course element File dialog in the course view" }
 
-After clicking the "Create file dialog" button, you are prompted to upload a file as the basis for discussion or to select one from the storage folder of the course.
+After clicking "Create file dialog", you upload a file as the basis for discussion. Course owners and people with the right "Course editor" can instead select a file from the storage folder of the course.
 
 In most cases, it makes sense for the owner or coach to initially provide a file as the basis for discussion.
 
 !!! note "Note"
 
-    If you are not shown a "Create file dialog" button, you do not have the required permission. See section [Who can upload files?](#uploading-files)
+    If you are not shown a "Create file dialog" button, you do not have the required permission. See section [Who may upload files, take part in the discussion and moderate?](#uploading-files)
 
 
 !!! tip "Tip"
@@ -44,13 +48,19 @@ In most cases, it makes sense for the owner or coach to initially provide a file
 
 ## Organising files
 
-### Who can upload files? {: #uploading-files}
+### Who may upload files, take part in the discussion and moderate? [:octicons-tag-16:{ title="from Release 15.5 (OO-5256)" }](https://track.frentix.com/issue/OO-5256) {: #uploading-files}
 
-Who is allowed to upload files is set in the course editor, in the "Configuration" tab. Owners can always upload files by default. In addition, it can be determined whether coaches and participants may also upload files as the starting point for a discussion.
+You define who may do what in the course editor, in the "Configuration" tab. For each of the three rights, checkboxes show which course roles have it. By default, all checkboxes are selected:
 
-The advanced configuration allows the permissions to be refined further: for example by limiting uploads to a time frame or granting individual persons specific upload permissions.
+* **Moderator** (coaches): reply to posts, edit, delete and move posts by others, close or hide discussions.
+* **Upload file and create discussion topic** (coaches, participants): add new files and new discussion topics.
+* **Create forum posts** (coaches, participants): reply to posts.
 
-![Permissions in the "Configuration" tab: roles and users for moderation and creating discussions](assets/course_element_file_dialog_config_v1_de.png){ class="shadow lightbox" title="Configuration tab in the course editor" }
+If participants are only to reply, remove the checkmark "Participants" for "Upload file and create discussion topic". Coaches and course owners then add the files and discussion topics. Course owners always have all rights. Changed rights apply as soon as you [publish](Using_additional_Course_Editor_Tools.md#publish) the course.
+
+![For each permission, checkboxes define which course roles moderate, upload files and create forum posts, on the right the switch for the advanced configuration](assets/course_element_file_dialog_config_v2_en.png){ class="shadow lightbox" title="Configuration tab in the course editor · 2026.12.24" }
+
+With the switch "Show advanced configuration", you also give a right to individual people or groups, or you limit it in time, for example the upload until a certain date. Instead of the checkboxes, a table then appears with one row per role, person or group and the columns "Start date" and "End date". If you switch the advanced configuration off again, OpenOlat deletes the settings of this table after a confirmation prompt.
 
 
 ### Which file formats are possible?
@@ -182,7 +192,7 @@ If the discussion is to end at a certain time, limit the rights in the course ed
 * **Create forum posts**: the right to reply to posts. It has this name because OpenOlat manages the discussion for each file as a forum.
 * **Upload file and create discussion topic**: the right to create new files and new discussion topics.
 
-Proceed in the same way for both rights: next to the right, switch on the toggle "Show advanced configuration". A table appears, shown in the image under [Who can upload files?](#uploading-files). Enter the date and time there in the column "End date". Each role has its own row, so participants and coaches can have different deadlines.
+Proceed in the same way for both rights: next to the right, switch on "Show advanced configuration". A table appears instead of the checkboxes. Enter the date and time there in the column "End date". Each role has its own row, so participants and coaches can have different deadlines.
 
 After the deadline has passed, the following applies depending on the role:
 
@@ -208,6 +218,7 @@ For each file of the file dialog, the partial archive contains a folder with the
 [Communication and collaboration >](Course_Elements/Communication_and_Collaboration/index.md)<br>
 [Course Element "Folder" >](Course_Element_Folder.md)<br>
 [Course Element "Forum" >](Course_Element_Forum.md)<br>
+[Course editor tools >](Using_additional_Course_Editor_Tools.md)<br>
 [Course Administration: Archiving & Reporting >](Course_Archiving/index.md)
 
 **Further reading**<br>

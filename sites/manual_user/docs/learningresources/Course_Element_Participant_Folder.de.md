@@ -17,28 +17,33 @@ Mit dem Kursbaustein "Teilnehmer:innen Ordner" tauschen Teilnehmende und Betreue
 * **Teilnehmer:innen Abgabeordner:** Hier gibt die Person Dateien an ihre Betreuer:innen ab.
 * **Betreuer:innen Rückgabeordner:** Hier legen die Betreuer:innen Dateien für die Person ab. Mit "Dokument an mehrere verteilen" geben sie eine Datei gleichzeitig an alle ausgewählten Teilnehmenden zurück.
 
-Teilnehmende sehen ihre eigenen beiden Ordner, Betreuer:innen die Ordner ihrer Teilnehmenden.
+Teilnehmende sehen ihre eigenen beiden Ordner, Betreuer:innen die Ordner ihrer Teilnehmenden. Gilt für die Abgabe eine Frist oder eine Höchstzahl Dokumente, stehen beide Angaben über den Ordnern.
+
+![Eine teilnehmende Person sieht ihren Rückgabeordner und ihren Abgabeordner, darüber die erlaubte Anzahl Dokumente und das Ende der Abgabe](assets/course_element_participant_folder_view_v1_de.png){ class="shadow lightbox" title="Kursbaustein Teilnehmer:innen Ordner in der Kursansicht · 2026.12.24" }
 
 Betreuer:innen öffnen die Ordner im Kurs beim Kursbaustein oder im [Bewertungswerkzeug](Assessment_tool_overview/index.de.md). Soll die Abgabe mit Punkten bewertet werden, nehmen Sie den Kursbaustein ["Aufgabe"](Course_Element_Task/index.de.md).
 
 ## Tab "Ordner Einstellungen" {: #tab-folder-settings}
 
-Im Tab "Ordner Einstellungen" im Kurseditor können Konfigurationen zum Abgabe- und Rückgabeordner vorgenommen werden. Standardmässig sind beide Ordner aktiviert und das Löschen und Überschreiben von Dateien ist den Teilnehmenden gestattet.
+Im Tab "Ordner Einstellungen" im Kurseditor legen Sie fest, welche der beiden Ordner es gibt und welche Regeln für die Abgabe gelten. Standardmässig sind beide Ordner aktiviert, und Teilnehmende dürfen ihre Dokumente löschen und überschreiben. Brauchen Sie nur die Abgabe oder nur die Rückgabe, entfernen Sie das Häkchen beim anderen Ordner. Mindestens ein Ordner bleibt aktiviert.
 
-![Tab "Ordner Einstellungen": Abgabe- und Rückgabeordner aktivieren, Löschen und Überschreiben erlauben, Zeitfenster und Dokumentenzahl einschränken](assets/course_element_participant_folder_settings_v1_de.png){ class="shadow lightbox" title="Tab Ordner Einstellungen im Kurseditor" }
+Ist "Teilnehmer:innen Abgabeordner aktivieren" angehakt, stehen drei Regeln für die Abgabe zur Wahl:
 
-Ist der Teilnehmer:innen Abgabeordner aktiviert, können die Teilnehmenden Dateien hochladen oder direkt in OpenOlat erstellen. Haben Systemadministrator:innen in der System-Administration weitere Dokumenteneditoren aktiviert, ist auch die Erstellung von weiteren Dateiformaten wie Word, Excel oder PowerPoint Dateien möglich.
+* **Löschen und Überschreiben von Dokumenten erlauben**: Entfernen Sie das Häkchen, wenn jede Abgabe erhalten bleiben soll. Teilnehmende können ein abgegebenes Dokument dann weder löschen noch überschreiben.
+* **Zeitfenster für Abgabe festlegen**: Teilnehmende geben ihre Dokumente nur in diesem Zeitraum ab. Tragen Sie bei "von" und "bis" Datum und Uhrzeit ein, beide Angaben sind Pflicht. Ausserhalb des Zeitfensters können Teilnehmende ihre Dokumente nur ansehen und herunterladen.
+* **Anzahl der einstellbaren Dokumente einschränken**: Tragen Sie ein, wie viele Dokumente jede Person höchstens abgibt. Dokumente in Unterordnern zählen mit. Ist die Zahl erreicht, kann die Person keine weiteren Dokumente hochladen, erstellen oder kopieren. Ist das Löschen erlaubt, schafft das Löschen eines Dokuments wieder Platz.
 
-Für den Teilnehmer:innen Abgabeordner können auch weitere Konfigurationen vorgenommen werden. So können das Löschen und Überschreiben deaktiviert werden. Dies bedeutet, dass die Teilnehmenden keine Dokumente mehr löschen können, sobald sie diese hochgeladen bzw. erstellt haben. Alle Dokumente bleiben zwingend im Abgabeordner. Weiter kann ein Zeitfenster für die Abgabe festgelegt werden. Die Abgabe ist nur in diesem Zeitraum möglich. Ausserhalb des Zeitraumes können Dokumente nur heruntergeladen werden.
+Mit "Speichern" übernehmen Sie die Einstellungen. Für Teilnehmende gelten sie, sobald Sie den Kurs [publizieren](Using_additional_Course_Editor_Tools.de.md#publish).
 
-Zudem kann die Anzahl Dokumente, welche abgegeben werden können, eingeschränkt werden. Sobald diese Zahl erreicht ist, stehen keine Schreibwerkzeuge mehr zur Verfügung. Das heisst, die Dokumente können nicht mehr verschoben, kopiert, gezippt oder entzippt werden. Sie können jedoch weiterhin gelöscht werden. Falls gewünscht kann auch nur der Abgabe- oder nur der Rückgabeordner aktiviert werden.
+![Abgabe- und Rückgabeordner sind aktiviert, die Abgabe ist auf ein Zeitfenster und auf drei Dokumente beschränkt](assets/course_element_participant_folder_config_v1_de.png){ class="shadow lightbox" title="Tab Ordner Einstellungen im Kurseditor · 2026.12.24" }
 
+Teilnehmende laden ihre Dokumente hoch oder erstellen sie direkt in OpenOlat. Word-, Excel- und PowerPoint-Dateien erstellen sie dort, wenn Systemadministrator:innen in der System-Administration einen Dokumenteneditor eingeschaltet haben: `Administration > Externe Werkzeuge > Dokumenteneditoren`.
 
 !!! warning "Achtung"
 
-    Für den Teilnehmer:innen Ordner existiert wie für alle Upload Bereiche eine Speicherbegrenzung. Die von der/dem Administrator:in eingestellten Begrenzungen für den Upload der Datei und die Begrenzung des gesamten Ordners werden angezeigt, wenn man versucht, eine Datei hochzuladen.
+    Der Speicherplatz im Teilnehmer:innen Ordner ist begrenzt. Wie viel davon belegt ist, steht unterhalb der Ordner. Wie gross eine einzelne Datei sein darf, sehen Teilnehmende beim Hochladen.
 
-Eine ähnliche Konfiguration der Abgabe von Dateien und Dateirückgabe durch Betreuer:innen kann auch mit dem Kursbaustein ["Aufgabe"](Course_Element_Task/index.de.md) umgesetzt werden, nur dass die Möglichkeiten des Aufgabenbausteins deutlich umfassender und komplexer sind.
+Soll die Abgabe mehrere Schritte haben, etwa Aufgabenstellung, Feedback und Überarbeitung mit Frist, nehmen Sie den Kursbaustein ["Aufgabe"](Course_Element_Task/index.de.md).
 
 ## Tab "Template Einstellungen"
 
@@ -56,6 +61,10 @@ Wurde von dem/der Kursbesitzer:in unter `Kurs > Administration > Einstellungen >
 ## Weiterführende Informationen {: #further_information}
 
 [Kommunikation und Kollaboration >](Course_Elements/Communication_and_Collaboration/index.de.md)<br>
-[Kursbaustein "Aufgabe" >](Course_Element_Task/index.de.md)
+[Bewertungswerkzeug - Übersicht >](Assessment_tool_overview/index.de.md)<br>
+[Kursbaustein "Aufgabe" >](Course_Element_Task/index.de.md)<br>
+[Kurseditorwerkzeuge >](Using_additional_Course_Editor_Tools.de.md)<br>
+[Kursbaustein "Ordner" >](Course_Element_Folder.de.md)<br>
+[Wie kann ich Abgabemöglichkeiten für Dokumente einrichten? >](../../manual_how-to/document_upload/document_upload.de.md)
 
 [Zum Seitenanfang ^](#participant_folder)
