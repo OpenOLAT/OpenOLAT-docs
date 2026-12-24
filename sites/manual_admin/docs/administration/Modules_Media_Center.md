@@ -17,7 +17,7 @@ System administrators configure the Media Center in the System Administration un
 ![Path to the Media Center module via the entries Modules and Media Center, on the right all settings on one page: Licenses, Taxonomy and Shares](assets/modules_media_center_admin_v3_en.png){ class="shadow lightbox" title="Media Center module in the system administration · 2026.12.22" }
 
 You set the quota (storage space) of the Media Center in the System Administration under:<br>
-`Administration > Core configuration > Files and folders > Tab "Quotas"`
+`Administration > Core configuration > Files and folders > Segment "Quotas"`
 
 See also [Files and folders](Files_and_Folders.md#files_and_folders_quotas).<br>
 [To the top of the page ^](#module_media_center)

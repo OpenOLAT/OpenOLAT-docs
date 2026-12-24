@@ -33,14 +33,13 @@ The other roles and their rights are determined in the respective project.
 
 **Project manager**
 
-* Project managers can see, update and manage all projects, including their members.
-* However, they do not see the "content" of the projects (appointments, files, to-dos, etc.).
+* Project managers can see, update and manage all projects, including their members. The "content" of the projects (appointments, files, to-dos, etc.) is reserved for the project members.
 * Like owners, leaders, the project office and administrators, they can assign the leader role to others.
-* They have access to the "Administration" tab in the projects area.
+* They have access to the segment "Administration" in the projects area.
 
 **Administrator**
 
-* This means the organisation role administrator, not the system role system administrator, which opens the system administration. The role administrator has only limited access to projects. Administrators only have insight into a project if they are also a member of the project.
+* This means the organisation role administrator; the system administration, by contrast, is opened by the system role system administrator. The role administrator has only limited access to projects. Administrators only have insight into a project if they are also a member of the project.
 * Administrators can make themselves a member, but this is then logged. This is intended to curb abusive access.
 
 ## Roles, project-specific {: #roles_specific}
@@ -82,11 +81,11 @@ Within a project, various roles can be assigned that only apply to the respectiv
 
 ## Project members {: #project_members}
 
-As a rule, the leaders add the project members, in the project's "Members management" with "Add members". (As a rule, the project leadership lies with the person who creates the new project.) At the same time, they assign each member a role in the project.
+As a rule, the leaders add the project members, in the project's "Members management" with "Add members". They open the "Members management" in the opened project via the 3-dot menu at the top right. (As a rule, the project leadership lies with the person who creates the new project.) At the same time, they assign each member a role in the project.
+
+![Path to the members management: segment My projects, the opened project and, in the 3-dot menu at the top right, the entry Members management](assets/projects_membersmanagement_open_v2_en.png){ class="shadow lightbox" title="3-dot menu of a project in the segment My projects · 2026.12.18" }
 
 "Add members" opens a wizard. In its last step "E-mail notification" you decide whether the new project members receive an e-mail with the link to the project. External members receive a link with their invitation. After opening the link, a wizard guides them through the registration, see [External members](#external_members).
-
-![Path to the members management: tab My projects, the opened project and, in the 3-dot menu at the top right, the entry Members management](assets/projects_membersmanagement_open_v2_en.png){ class="shadow lightbox" title="3-dot menu of a project in the My projects tab · 2026.12.18" }
 
 ![Member list of a project with the role of each member and the button Add members, with which the leaders take in further persons](assets/projects_membersmanagements_members_v2_en.png){ class="shadow lightbox" title="Members management of a project · 2026.12.18" }
 

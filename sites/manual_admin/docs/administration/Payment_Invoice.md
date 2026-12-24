@@ -1,13 +1,15 @@
 # Payment modules: Invoice [:octicons-tag-16:{ title="from Release 20.0 (OO-8210)" }](https://track.frentix.com/issue/OO-8210){:target="_blank"} {: #invoice}
 
-If you sell implementations in the Course Planner against invoice, interested persons book in the catalog and pay later. During the booking, OpenOlat collects the details your accounting needs for the invoice, for example the billing address and the price. With the Excel file of the booking orders, you pass these details on to the program in which your accounting writes the invoices.
+If you sell [implementations](../../manual_user/area_modules/Course_Planner_Implementations/index.md) in the Course Planner against invoice, interested persons book in the catalog and pay later. During the booking, OpenOlat collects the details your accounting needs for the invoice, for example the billing address and the price. With the Excel file of the booking orders, you pass these details on to the program in which your accounting writes the invoices.
 
-OpenOlat itself does not create invoices. Accordingly, reminders can neither be created nor managed in OpenOlat.
+You create invoices and reminders in the program of your accounting.
 
 You find the payment module in the system administration under:<br>
 `Administration > Payment modules > Invoice`
 
-The invoice is switched on in the [Access control](Core_functions/index.md#access_control) of the Core configuration: if the offer type "Invoice" is selected there under "Available offer types", it is available in the offers of implementations. The menu item "Invoice" has two tabs: in the tab [Configuration](#tab_configuration) you define the cancellation conditions with which new offers start. In the tab [Cost centers](#tab_cost_centers) you manage the cost centers that are assigned to the offers.
+The invoice is switched on in the [Access control](Core_functions/index.md#access_control) of the Core configuration: if the offer type "Invoice" is selected there under "Available offer types", it is available in the offers of implementations.
+
+When you open the menu item "Invoice", two buttons appear side by side above the view: the segments "Configuration" and "Cost centers". The active segment is highlighted, and a click on the other one switches the view below. In the segment [Configuration](#tab_configuration) you define the cancellation conditions with which new offers start. In the segment [Cost centers](#tab_cost_centers) you manage the cost centers that are assigned to the offers.
 
 ---
 
@@ -17,14 +19,14 @@ The invoice is switched on in the [Access control](Core_functions/index.md#acces
 
     Which currencies are available for invoices and which one a new offer proposes is part of the server configuration and only takes effect after the next restart following a change. For frentix customers, their customer advisor at frentix takes care of the change.
 
-In the tab "Configuration" you define once with which deadline and which fee new offers with the offer type "Invoice" start. Whoever creates an offer then does not have to enter these values each time.
+In the segment "Configuration" you define once with which deadline and which fee new offers with the offer type "Invoice" start. Whoever creates an offer then finds these values already filled in.
 
 The section "Defaults" contains the defaults:
 
-* **Cancelable free of charge until (days before start):** A whole number from 1, counted before the begin date of the implementation. OpenOlat uses it to fill in the deadline "Cancelable free of charge until … days before start" in the new offer. The offer only shows the deadline with "With fee". If the field stays empty, there is no default.
-* **Cancellation fee (CHF) and further currencies:** There is a separate field for each currency available for invoices, for example "Cancellation fee (EUR)". By default these are 22 currencies from AUD to USD, and a new offer proposes CHF. If there is an amount for the proposed currency, "With fee" with this amount is selected in the new offer, otherwise "Free of charge". If someone changes the currency in the offer while the field "Cancellation fee" of the offer still contains the default of the previous currency, OpenOlat inserts the default of the new currency. An amount must not be negative.
+* **Cancelable free of charge until (days before start):** A whole number from 1, counted before the begin date of the implementation. OpenOlat uses it to fill in the deadline "Cancelable free of charge until … days before start" in the new offer. The offer shows the deadline as soon as "With fee" is selected there.
+* **Cancellation fee (CHF) and further currencies:** There is a separate field for each currency available for invoices, for example "Cancellation fee (EUR)". By default these are 22 currencies from AUD to USD, and a new offer proposes CHF. If there is an amount for the proposed currency, "With fee" with this amount is selected in the new offer, otherwise "Free of charge". If someone changes the currency in the offer, OpenOlat inserts the default of the new currency, provided that the cancellation fee there still matches the previous default.
 
-The defaults only take effect when an offer is newly created. Existing offers keep their values when you change the defaults. If you copy an implementation with its offers, the copied offers take over the deadline, fee and cost center of the original. How the deadline and fee work in the offer is described in [Cancellation policy for Invoice](../../manual_user/basic_concepts/Offer_Concepts/Offer_Cancellation.md#offer_invoice_cancellation).
+The defaults apply to newly created offers. If you copy an implementation with its offers, the copied offers take over the deadline, fee and cost center of the original. How the deadline and fee work in the offer is described in [Cancellation policy for Invoice](../../manual_user/basic_concepts/Offer_Concepts/Offer_Cancellation.md#offer_invoice_cancellation).
 
 In the section "Additional invoice-related settings", the link "Payment modules" next to "VAT" leads to the VAT information that applies to all payment modules, see [Payment modules: VAT](Payment_modules/index.md#payment_VAT).
 
@@ -36,9 +38,9 @@ In the section "Additional invoice-related settings", the link "Payment modules"
 
 A cost center is the unit in the accounting of your organisation to which your accounting assigns a booking. If you assign a cost center to an "Invoice" offer, your accounting recognises on each booking order to which unit it assigns the revenue. The name and account of the cost center appear in the lists of booking orders (columns "Cost center" and "Account", hidden by default, shown via the table settings with the gear icon), in the Excel file of the booking orders and in the [Booking orders report](../../manual_user/area_modules/Reports_BookingOrders.md).
 
-The list in the tab "Cost centers" shows the columns "Name", "Account", "Activated" (checkmark) and "Number of offers". Persons who also have the role Administrator can show the column "ID" in the table settings as well.
+The list in the segment "Cost centers" shows the columns "Name", "Account", "Activated" (checkmark) and "Number of offers". Persons who also have the role Administrator can show the column "ID" in the table settings as well.
 
-![List of cost centers with account, checkmark Activated and number of offers, the menu of the row with Edit, Deactivate and Delete](assets/payment_invoice_cost_centers_v1_en.png){ class="shadow lightbox" title="Tab Cost centers in the payment module Invoice · 2026.12.15" }
+![List of cost centers with account, checkmark Activated and number of offers, the menu of the row with Edit, Deactivate and Delete](assets/payment_invoice_cost_centers_v1_en.png){ class="shadow lightbox" title="Segment Cost centers in the payment module Invoice · 2026.12.15" }
 
 With "Create" you open the dialog "Edit cost center", the same dialog as for editing. Fill in the fields and click "Save":
 
@@ -48,7 +50,7 @@ With "Create" you open the dialog "Edit cost center", the same dialog as for edi
 
 The menu of the row contains "Edit", "Deactivate" or "Activate" and "Delete":
 
-* **Deactivate:** The cost center is no longer available for new assignments. Offers that already carry it keep it; the selection in the offer then shows its name with the addition "(deactivated)". If the cost center has offers, the dialog "Deactivate cost center" asks for confirmation with the number of offers.
+* **Deactivate:** The cost center is locked for new assignments. Offers that already carry it keep it; the selection in the offer then shows its name with the addition "(deactivated)". If the cost center has offers, the dialog "Deactivate cost center" asks for confirmation with the number of offers.
 * **Delete:** Only appears if "Number of offers" is 0. The dialog "Delete cost center" points out that the deletion cannot be undone.
 
 !!! info "Important"

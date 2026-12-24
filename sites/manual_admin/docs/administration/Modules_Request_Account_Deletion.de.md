@@ -6,7 +6,7 @@ Name | Anfrage Konto löschen
 ---------|----------
 Verfügbar seit | Release 13.2 (OO-3520)
 Voreinstellung | ausgeschaltet
-Steuert | Den Button "Konto löschen beantragen" im [Tab "Nutzungsbedingungen"](../../manual_user/personal_menu/Settings.de.md#tab_terms_of_use) der persönlichen Einstellungen und die Frage nach dem Löschen der Daten, wenn eine Person die Nutzungsbedingungen nicht akzeptiert
+Steuert | Den Button "Konto löschen beantragen" im [Segment "Nutzungsbedingungen"](../../manual_user/personal_menu/Settings.de.md#tab_terms_of_use) der persönlichen Einstellungen und die Frage nach dem Löschen der Daten, wenn eine Person die Nutzungsbedingungen nicht akzeptiert
 
 ## Wozu dient das Modul "Anfrage Konto löschen"? {: #purpose}
 
@@ -14,8 +14,11 @@ Sollen Benutzer:innen die Löschung ihres eigenen Kontos beantragen können, erl
 `Administration > Module > Anfrage Konto löschen`
 
 Im Abschnitt "Konto löschen anfragen" wählen Sie bei "Anfragen zum Löschen des Kontos erlauben", wann Benutzer:innen die Löschung ihres Kontos beantragen können:<br>
-**Jederzeit**: Der Tab "Nutzungsbedingungen" der persönlichen Einstellungen zeigt den Button "Konto löschen beantragen".<br>
-**Wenn die Person die Nutzungsbedingungen nicht akzeptiert**: Akzeptiert eine Person die Nutzungsbedingungen nicht, fragt OpenOlat sie, ob ihre Daten gelöscht werden sollen. Bestätigt sie die Löschung, gibt es zwei Fälle: Hat sie sich schon einmal angemeldet, öffnet OpenOlat das Formular für die Anfrage. Meldet sie sich zum ersten Mal an, löscht OpenOlat ihr Konto sofort und ohne weitere Meldung. Ein späterer Anmeldeversuch endet mit "Anmeldename oder Passwort falsch".
+**Jederzeit**: Das Segment "Nutzungsbedingungen" der persönlichen Einstellungen zeigt den Button "Konto löschen beantragen".<br>
+**Wenn die Person die Nutzungsbedingungen nicht akzeptiert**: Akzeptiert eine Person die Nutzungsbedingungen nicht, fragt OpenOlat sie, ob ihre Daten gelöscht werden sollen. Bestätigt sie die Löschung, gibt es zwei Fälle:
+
+* **Die Person hat sich schon einmal angemeldet**: OpenOlat öffnet das Formular für die Anfrage.
+* **Die Person meldet sich zum ersten Mal an**: OpenOlat löscht ihr Konto sofort und ohne weitere Meldung. Ein späterer Anmeldeversuch endet mit "Anmeldename oder Passwort falsch".
 
 Den Dialog "Nutzungsbedingungen" zeigt OpenOlat standardmässig allen Benutzer:innen beim ersten Login ([Nutzungsbedingungen der OpenOlat-Plattform](../../manual_user/basic_concepts/Terms_Of_Use.de.md#terms_of_use_platform)). Seinen Text passen Sie mit dem [Sprachanpassungswerkzeug](Customizing_Language_Adaption_Tool.de.md) an.
 

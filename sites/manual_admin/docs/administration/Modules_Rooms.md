@@ -15,12 +15,9 @@ With the module "Rooms" you manage physical rooms in buildings centrally in Open
 ## Activate the module {: #activation}
 
 System administrators switch on the module in the system administration:<br>
-`Administration > Modules > Rooms > Settings`
+`Administration > Modules > Rooms > Segment "Settings"`
 
-Use the switch Module "Rooms" to switch on the module. Then the tabs "Room Scheduling", "Rooms" and "Buildings" appear, as well as the read-only "Rooms" area in the group "Oversight" in the Course Planner.
-
-!!! info "Events without rooms"
-    If the module is switched off, these views are hidden and no rooms can be booked for events.
+Use the switch Module "Rooms" to switch on the module. Four buttons then appear side by side above the view: the segments "Settings", "Room Scheduling", "Rooms" and "Buildings". The active segment is highlighted, and a click on another one switches the view below. In the Course Planner, the button "Rooms", which shows the rooms read-only, also appears in the group "Oversight".
 
 ### Module dependencies [:octicons-tag-16:{ title="from Release 21.0.2 (OO-9641)" }](https://track.frentix.com/issue/OO-9641){:target="_blank"} {: #module_dependencies}
 
@@ -32,11 +29,11 @@ If one of the two modules is disabled, no room bookings arise there. Buildings a
 ## Buildings [:octicons-tag-16:{ title="from Release 21.0 (OO-9522)" }](https://track.frentix.com/issue/OO-9522){:target="_blank"} {: #buildings}
 
 You manage the buildings in the system administration under:<br>
-`Administration > Modules > Rooms > Buildings`
+`Administration > Modules > Rooms > Segment "Buildings"`
 
-Every room belongs to a building. In the tab "Buildings" you create the buildings of your organisation and maintain their master data.
+Every room belongs to a building. In the segment "Buildings" you create the buildings of your organisation and maintain their master data.
 
-A building has the status "Active", "Inactive" or "Deleted". If a building is deactivated, all of its rooms become inactive as well. Deleting is only possible for an inactive building and also removes its rooms. As long as rooms of the building still have active bookings, the building cannot be deleted. The pre-defined filters "All", "Relevant" (active buildings only) and "Deleted" control which buildings the list shows.
+A building has the status "Active", "Inactive" or "Deleted". If a building is deactivated, all of its rooms become inactive as well. You can delete a building as soon as it is inactive and all active bookings of its rooms have ended. Deleting also removes the rooms. The pre-defined filters "All", "Relevant" (active buildings only) and "Deleted" control which buildings the list shows.
 
 The button "Create" opens the dialog "Create building" with the following details:
 
@@ -54,7 +51,7 @@ A color for quick recognition of the building in lists and in the calendar. Whic
 
 #### Organisational restriction {: #building_org_restriction }
 
-By default, a building is available to the entire organisation. If the toggle is activated, you select under "Administrative access" the organisations for which the building is available.
+By default, a building is available to the entire organisation. If the toggle "Organisational restriction" is activated, you select under "Administrative access" the organisations for which the building is available.
 
 #### Location {: #building_location }
 
@@ -68,15 +65,15 @@ Optional additional details, such as a link with further information on the buil
 ## Rooms [:octicons-tag-16:{ title="from Release 21.0 (OO-9524)" }](https://track.frentix.com/issue/OO-9524){:target="_blank"} {: #rooms}
 
 You manage the rooms in the system administration under:<br>
-`Administration > Modules > Rooms > Rooms`
+`Administration > Modules > Rooms > Segment "Rooms"`
 
-In the tab "Rooms" you create the individual rooms and assign them to a building.
+In the segment "Rooms" you create the individual rooms and assign them to a building.
 
 In the room list you see for each room, among other things, the "Next event" and the "Occupancy rate" (utilisation of the current month). An icon opens the "Calendar" of the room with its occupancy, and "Details" opens the preview of the room with location and map. In addition to the table view, a calendar view is available.
 
 A click on a calendar entry opens the "Booking" window with the details of the room booking. It is available in every calendar view of the room scheduling and the room list, here as in the Course Planner, including the calendar of a single room row. [:octicons-tag-16:{ title="from Release 21.0.3 (OO-9715)" }](https://track.frentix.com/issue/OO-9715){:target="_blank"} What the window contains is described in the section [View a booking in the calendar >](../../manual_user/area_modules/Course_Planner_Rooms.md#booking_callout).
 
-As with the building, a room has the status "Active", "Inactive" or "Deleted". An inactive room can no longer be booked; bookings that have already been made remain valid. A room cannot be deleted as long as it still has active bookings.
+As with the building, a room has the status "Active", "Inactive" or "Deleted". An inactive room is locked for new bookings; bookings that have already been made remain valid. You can delete a room as soon as its active bookings have ended.
 
 The button "Create" opens the dialog "Create room". It offers, among others, the following fields:
 
@@ -108,13 +105,14 @@ Details that are visible only to persons with an administrative role, for exampl
 ## Room Scheduling [:octicons-tag-16:{ title="from Release 21.0 (OO-9525)" }](https://track.frentix.com/issue/OO-9525){:target="_blank"} {: #room_scheduling}
 
 You find the room scheduling in the system administration under:<br>
-`Administration > Modules > Rooms > Room Scheduling`
+`Administration > Modules > Rooms > Segment "Room Scheduling"`
 
-The tab "Room Scheduling" bundles all room bookings as an overview. Filters and a calendar view are available.
+The segment "Room Scheduling" bundles all room bookings as an overview. Filters and a calendar view are available.
 
 Course planners and administrators reach the same view in the Course Planner via the button "Rooms" in the group "Oversight":<br>
-`Course Planner > Rooms`<br>
-It differs only in the note "Here you can view all room bookings.", which appears above the table in the system administration only. The warnings, the filters, the expandable detail view of a booking and the "Booking" window in the calendar view are described there: [Room Scheduling in the Course Planner: details >](../../manual_user/area_modules/Course_Planner_Rooms.md#room_scheduling)
+`Course Planner > Rooms`
+
+The warnings, the filters, the expandable detail view of a booking and the "Booking" window in the calendar view are described on the Course Planner page: [Room Scheduling in the Course Planner: details >](../../manual_user/area_modules/Course_Planner_Rooms.md#room_scheduling)
 
 
 ---

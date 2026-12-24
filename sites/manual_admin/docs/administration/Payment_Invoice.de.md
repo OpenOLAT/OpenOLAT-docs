@@ -1,13 +1,15 @@
 # Bezahlungsmodule: Rechnung [:octicons-tag-16:{ title="ab Release 20.0 (OO-8210)" }](https://track.frentix.com/issue/OO-8210){:target="_blank"} {: #invoice}
 
-Verkaufen Sie Durchführungen im Course Planner gegen Rechnung, buchen Interessierte im Katalog und bezahlen später. OpenOlat sammelt beim Buchen die Angaben, die Ihre Buchhaltung für die Rechnung braucht, etwa Rechnungsadresse und Preis. Mit der Excel-Datei der Buchungsaufträge übergeben Sie diese Angaben an das Programm, in dem Ihre Buchhaltung die Rechnungen schreibt.
+Verkaufen Sie [Durchführungen](../../manual_user/area_modules/Course_Planner_Implementations/index.de.md) im Course Planner gegen Rechnung, buchen Interessierte im Katalog und bezahlen später. OpenOlat sammelt beim Buchen die Angaben, die Ihre Buchhaltung für die Rechnung braucht, etwa Rechnungsadresse und Preis. Mit der Excel-Datei der Buchungsaufträge übergeben Sie diese Angaben an das Programm, in dem Ihre Buchhaltung die Rechnungen schreibt.
 
-OpenOlat selbst erstellt keine Rechnungen. Entsprechend lassen sich auch Mahnungen in OpenOlat weder erstellen noch verwalten.
+Rechnungen und Mahnungen erstellen Sie im Programm Ihrer Buchhaltung.
 
 Das Bezahlungsmodul finden Sie in der System-Administration unter:<br>
 `Administration > Bezahlungsmodule > Rechnung`
 
-Eingeschaltet wird die Rechnung in der [Zugangskontrolle](Core_functions/index.de.md#access_control) der Core-Konfiguration: Ist dort unter "Verfügbare Angebotsart" die Angebotsart "Rechnung" gewählt, steht sie in den Angeboten von Durchführungen zur Wahl. Der Menüpunkt "Rechnung" hat zwei Tabs: Im Tab [Konfiguration](#tab_configuration) legen Sie fest, mit welchen Stornierungsbedingungen neue Angebote starten. Im Tab [Kostenstellen](#tab_cost_centers) verwalten Sie die Kostenstellen, die den Angeboten zugeordnet werden.
+Eingeschaltet wird die Rechnung in der [Zugangskontrolle](Core_functions/index.de.md#access_control) der Core-Konfiguration: Ist dort unter "Verfügbare Angebotsart" die Angebotsart "Rechnung" gewählt, steht sie in den Angeboten von Durchführungen zur Wahl.
+
+Öffnen Sie den Menüpunkt "Rechnung", stehen über der Ansicht zwei Schaltflächen nebeneinander, die Segmente "Konfiguration" und "Kostenstellen". Das aktive Segment ist hervorgehoben, ein Klick auf das andere wechselt die Ansicht darunter. Im Segment [Konfiguration](#tab_configuration) legen Sie fest, mit welchen Stornierungsbedingungen neue Angebote starten. Im Segment [Kostenstellen](#tab_cost_centers) verwalten Sie die Kostenstellen, die den Angeboten zugeordnet werden.
 
 ---
 
@@ -18,14 +20,14 @@ Eingeschaltet wird die Rechnung in der [Zugangskontrolle](Core_functions/index.d
 
     Welche Währungen für Rechnungen zur Wahl stehen und welche ein neues Angebot vorschlägt, ist Teil der Serverkonfiguration und gilt nach einer Änderung erst ab dem nächsten Neustart. Bei frentix-Kund:innen übernimmt die zuständige Kundenberatung bei frentix die Änderung.
 
-Im Tab "Konfiguration" legen Sie einmal fest, mit welcher Frist und welcher Gebühr neue Angebote mit der Angebotsart "Rechnung" starten. Wer ein Angebot anlegt, muss diese Werte dann nicht jedes Mal eintragen.
+Im Segment "Konfiguration" legen Sie einmal fest, mit welcher Frist und welcher Gebühr neue Angebote mit der Angebotsart "Rechnung" starten. Wer ein Angebot anlegt, findet diese Werte dann schon ausgefüllt.
 
 Der Abschnitt "Defaults" enthält die Vorgaben:
 
-* **Kostenlos stornierbar bis (Tage vor Start):** Eine ganze Zahl ab 1, gezählt vor dem Beginndatum der Durchführung. OpenOlat füllt damit im neuen Angebot die Frist "Kostenlos stornierbar bis … Tage vor Start" aus. Das Angebot zeigt die Frist nur bei "Mit Gebühr". Bleibt das Feld leer, gibt es keine Vorgabe.
-* **Stornogebühr (CHF) und weitere Währungen:** Für jede Währung, die für Rechnungen zur Wahl steht, gibt es ein eigenes Feld, etwa "Stornogebühr (EUR)" (früher "Annullierungsgebühr (EUR)"). Standardmässig sind das 22 Währungen von AUD bis USD, und ein neues Angebot schlägt CHF vor. Steht für die vorgeschlagene Währung ein Betrag, ist im neuen Angebot "Mit Gebühr" mit diesem Betrag ausgewählt, sonst "Kostenlos". Wechselt jemand im Angebot die Währung, solange im Feld "Stornogebühr" des Angebots noch die Vorgabe der bisherigen Währung steht, setzt OpenOlat die Vorgabe der neuen Währung ein. Ein Betrag darf nicht negativ sein.
+* **Kostenlos stornierbar bis (Tage vor Start):** Eine ganze Zahl ab 1, gezählt vor dem Beginndatum der Durchführung. OpenOlat füllt damit im neuen Angebot die Frist "Kostenlos stornierbar bis … Tage vor Start" aus. Das Angebot zeigt die Frist, sobald dort "Mit Gebühr" gewählt ist.
+* **Stornogebühr (CHF) und weitere Währungen:** Für jede Währung, die für Rechnungen zur Wahl steht, gibt es ein eigenes Feld, etwa "Stornogebühr (EUR)" (früher "Annullierungsgebühr (EUR)"). Standardmässig sind das 22 Währungen von AUD bis USD, und ein neues Angebot schlägt CHF vor. Steht für die vorgeschlagene Währung ein Betrag, ist im neuen Angebot "Mit Gebühr" mit diesem Betrag ausgewählt, sonst "Kostenlos". Wechselt jemand im Angebot die Währung, setzt OpenOlat die Vorgabe der neuen Währung ein, sofern die Stornogebühr dort noch der bisherigen Vorgabe entspricht.
 
-Die Vorgaben wirken nur, wenn ein Angebot neu angelegt wird. Bestehende Angebote behalten ihre Werte, wenn Sie die Vorgaben ändern. Kopieren Sie eine Durchführung mit ihren Angeboten, übernehmen die kopierten Angebote Frist, Gebühr und Kostenstelle des Originals. Wie Frist und Gebühr im Angebot wirken, beschreibt [Stornierungsbedingungen bei Rechnung](../../manual_user/basic_concepts/Offer_Concepts/Offer_Cancellation.de.md#offer_invoice_cancellation).
+Die Vorgaben gelten für neu angelegte Angebote. Kopieren Sie eine Durchführung mit ihren Angeboten, übernehmen die kopierten Angebote Frist, Gebühr und Kostenstelle des Originals. Wie Frist und Gebühr im Angebot wirken, beschreibt [Stornierungsbedingungen bei Rechnung](../../manual_user/basic_concepts/Offer_Concepts/Offer_Cancellation.de.md#offer_invoice_cancellation).
 
 Im Abschnitt "Zusätzliche rechnungsbezogene Einstellungen" führt bei "Mehrwertsteuer" der Link "Bezahlungsmodule" zu den Angaben zur Mehrwertsteuer, die für alle Bezahlungsmodule gelten, siehe [Bezahlungsmodule: Mehrwertsteuer](Payment_modules/index.de.md#payment_VAT).
 
@@ -38,9 +40,9 @@ Im Abschnitt "Zusätzliche rechnungsbezogene Einstellungen" führt bei "Mehrwert
 
 Eine Kostenstelle ist die Stelle im Rechnungswesen Ihrer Organisation, der Ihre Buchhaltung eine Buchung zuordnet. Ordnen Sie einem Angebot "Rechnung" eine Kostenstelle zu, erkennt Ihre Buchhaltung an jedem Buchungsauftrag, welcher Stelle sie die Einnahme zuordnet. Name und Konto der Kostenstelle stehen in den Listen der Buchungsaufträge (Spalten "Kostenstelle" und "Konto", standardmässig ausgeblendet, einblenden über die Tabelleneinstellungen mit dem Zahnrad), in der Excel-Datei der Buchungsaufträge und im [Report Buchungsaufträge](../../manual_user/area_modules/Reports_BookingOrders.de.md).
 
-Die Liste im Tab "Kostenstellen" zeigt die Spalten "Name", "Konto", "Aktiviert" (Häkchen) und "Anzahl Angebote". Wer zusätzlich die Rolle Administrator:in hat, kann in den Tabelleneinstellungen auch die Spalte "ID" einblenden.
+Die Liste im Segment "Kostenstellen" zeigt die Spalten "Name", "Konto", "Aktiviert" (Häkchen) und "Anzahl Angebote". Wer zusätzlich die Rolle Administrator:in hat, kann in den Tabelleneinstellungen auch die Spalte "ID" einblenden.
 
-![Liste der Kostenstellen mit Konto, Häkchen Aktiviert und Anzahl Angebote, das Menü der Zeile mit Bearbeiten, Deaktivieren und Löschen](assets/payment_invoice_cost_centers_v1_de.png){ class="shadow lightbox" title="Tab Kostenstellen im Bezahlungsmodul Rechnung · 2026.12.15" }
+![Liste der Kostenstellen mit Konto, Häkchen Aktiviert und Anzahl Angebote, das Menü der Zeile mit Bearbeiten, Deaktivieren und Löschen](assets/payment_invoice_cost_centers_v1_de.png){ class="shadow lightbox" title="Segment Kostenstellen im Bezahlungsmodul Rechnung · 2026.12.15" }
 
 Mit "Erstellen" öffnen Sie den Dialog "Kostenstelle bearbeiten", denselben Dialog wie beim Bearbeiten. Füllen Sie die Felder aus und klicken Sie auf "Speichern":
 
@@ -50,7 +52,7 @@ Mit "Erstellen" öffnen Sie den Dialog "Kostenstelle bearbeiten", denselben Dial
 
 Das Menü der Zeile enthält "Bearbeiten", "Deaktivieren" oder "Aktivieren" und "Löschen":
 
-* **Deaktivieren:** Die Kostenstelle steht für neue Zuordnungen nicht mehr zur Wahl. Angebote, die sie schon tragen, behalten sie; die Auswahl im Angebot zeigt dann ihren Namen mit dem Zusatz "(deaktiviert)". Hat die Kostenstelle Angebote, fragt der Dialog "Kostenstelle deaktivieren" mit der Zahl der Angebote nach.
+* **Deaktivieren:** Die Kostenstelle ist für neue Zuordnungen gesperrt. Angebote, die sie schon tragen, behalten sie; die Auswahl im Angebot zeigt dann ihren Namen mit dem Zusatz "(deaktiviert)". Hat die Kostenstelle Angebote, fragt der Dialog "Kostenstelle deaktivieren" mit der Zahl der Angebote nach.
 * **Löschen:** Erscheint nur, wenn "Anzahl Angebote" 0 ist. Der Dialog "Kostenstelle löschen" weist darauf hin, dass sich das Löschen nicht rückgängig machen lässt.
 
 !!! info "Wichtig"

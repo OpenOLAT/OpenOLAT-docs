@@ -8,12 +8,12 @@ Other systems such as a student administration, an external course administratio
 You switch the REST API on and off in the system administration with the "Access REST API" switch, under:<br>
 `Administration > Core configuration > REST API`
 
-The REST API page is available to system administrators. It has two tabs:
+The REST API page is available to system administrators. Two buttons appear side by side above the view: the segments "Configuration" and "Audit log". The active segment is highlighted, and a click on the other one switches the view below. In the segments you do the following:
 
 * **"Configuration"**: switch the REST API on and off, define the access and open the links to the documentation, plus the sections "Request limit (rate limiting)", "Audit log" and "Managed objects".
 * **"Audit log"**: evaluate the recorded calls of the REST API, see [Audit log](#audit-log).
 
-![REST API page with the tabs Configuration and Audit log, in the Configuration tab the Access REST API switch that turns the REST API on and off](assets/admin_core_config_rest_api_v2_en.png){ class="shadow lightbox" title="Configuration tab of the REST API page · 2026.10.20" }
+![REST API page with the segments Configuration and Audit log, in the segment Configuration the Access REST API switch that turns the REST API on and off](assets/admin_core_config_rest_api_v2_en.png){ class="shadow lightbox" title="Segment Configuration of the REST API page · 2026.10.20" }
 
 [To the top of the page ^](#REST-API)
 
@@ -29,22 +29,22 @@ The OpenOlat REST API follows the Jakarta RESTful Web Services (JAX-RS) standard
 
 ### API Key for REST access [:octicons-tag-16:{ title="from Release 18.1.0 (OO-7290)" }](https://track.frentix.com/issue/OO-7290) {: #api_key}
 
-A dedicated API key is available for accessing the REST API. It is an automatically generated, long and therefore strong password and can be used even when Passkey or two-factor authentication (2FA) is required for signing in to the user interface.
+A dedicated API key is available for accessing the REST API. It is an automatically generated, long and therefore strong password and can be used even when [Passkey](Login_Password_and_Authentication.md#security_levels_passkey) or two-factor authentication (2FA) is required for signing in to the user interface.
 
 The API key is stored encrypted, in the same way as the OpenOlat password. It is shown only once when it is generated. If the key is lost, it must be deleted and a new one generated.
 
-The API key is only valid for accessing the REST API. Independently of this, access via a valid session remains possible, for example to access the course database via JavaScript.
+The API key is only valid for accessing the REST API. Independently of this, access via a valid session remains possible, for example via JavaScript from within OpenOlat.
 
 API keys are generated in the user management, with the "Add API-Key" button in the "Authentications" tab of an account, see [Manage user settings](../usermanagement/Configure_User.md):<br>
 `User management > "Account of the person" > Tab "Authentications"`
 
 To also allow users to generate a key themselves, activate the "Generation of API Key by user" option in the system administration (disabled by default):<br>
-`Administration > Core configuration > REST API > "Configuration" tab`
+`Administration > Core configuration > REST API > Segment "Configuration"`
 
 The users then generate their key themselves under:<br>
 `Personal menu > Password`
 
-An account in the "Reports via REST" tab of the Course Planner module belongs to an external system and logs in only with its API key. System administrators generate its key in the user management, even if "Generation of API Key by user" is switched on. More about it: [Module Course Planner: Tab Reports via REST](Modules_Course_Planner.md#tab_reports_rest)
+An account in the segment "Reports via REST" of the Course Planner module belongs to an external system and logs in only with its API key. Administrators generate its key in the user management, even if "Generation of API Key by user" is switched on. More about it: [Module Course Planner: Reports via REST](Modules_Course_Planner.md#tab_reports_rest)
 
 !!! info "Important"
 
@@ -56,12 +56,12 @@ An account in the "Reports via REST" tab of the Course Planner module belongs to
 When the REST API is enabled, it can in principle be used by all users with an authenticated session. Often, however, access should be restricted to specific users.
 
 You define who may use the REST API in the system administration with the "API access" selection, under:<br>
-`Administration > Core configuration > REST API > "Configuration" tab`
+`Administration > Core configuration > REST API > Segment "Configuration"`
 
 * **for all users**: access is open to all authenticated users.
 * **only for user with API key**: access is restricted to users who have an API key.
 
-Combined with generating the keys exclusively through the user management, this allows access to the REST API to be granted to specific users in a targeted way.
+If the option "Generation of API Key by user" also stays switched off, only administrators generate the keys in the user management and thus give access to specific persons.
 
 [To the top of the page ^](#REST-API)
 
@@ -114,11 +114,11 @@ If you build an external portal with a single sign-on process of your own, your 
 A single third-party system can send thousands of calls per minute or many calls at the same time to the REST API, for example when a synchronisation gets out of control. This load reaches the database and slows down the user interface for everyone working in OpenOlat. The request limit restricts the calls and so protects the user interface from the load of a third-party system. Third-party systems with an account of their own keep working in the meantime.
 
 You find the settings in the system administration in the "Request limit (rate limiting)" section, under:<br>
-`Administration > Core configuration > REST API > "Configuration" tab`
+`Administration > Core configuration > REST API > Segment "Configuration"`
 
 The section appears as soon as the "Access REST API" switch is set to "On". It is available to system administrators.
 
-![Request limit switch on, below it 600 requests per minute per user, 4 parallel requests and 60 requests per minute per IP address without login](assets/admin_core_config_rest_api_rate_limit_v1_en.png){ class="shadow lightbox" title="Request limit section in the Configuration tab · 2026.10.21" }
+![Request limit switch on, below it 600 requests per minute per user, 4 parallel requests and 60 requests per minute per IP address without login](assets/admin_core_config_rest_api_rate_limit_v1_en.png){ class="shadow lightbox" title="Request limit section in the segment Configuration · 2026.10.21" }
 
 ### What the limit restricts {: #rate_limit_scope}
 
@@ -191,9 +191,9 @@ Rejected calls appear in the audit log with the status 429; the "Status" filter 
 
 An account has suddenly changed, a membership is missing, or a third-party system fails to log in. The audit log shows you which calls the REST API has received: who called which path, when and from which IP address, and how OpenOlat responded.
 
-You evaluate the entries in the "Audit log" tab of the REST API page; the settings are in the "Configuration" tab, section "Audit log". Both are available to system administrators.
+You evaluate the entries in the segment "Audit log" of the REST API page; the settings are in the segment "Configuration", section "Audit log". Both are available to system administrators.
 
-The same audit log also records the calls of the [MCP server](MCP_server.md), with the channel "MCP" and the authentication "MCP token". The MCP server page shows them in its own tab "Audit log". Which requests to the MCP server OpenOlat records is defined in its tab "Configuration" with a switch "Audit log" of its own, see [MCP server: Audit log](MCP_server.md#configuration_audit_log). This switch also takes effect when the REST API is switched off. The retention that you set here applies to both channels. [:octicons-tag-16:{ title="from Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912)
+The same audit log also records the calls of the [MCP server](MCP_server.md), with the channel "MCP" and the authentication "MCP token". The MCP server page shows them in its own segment "Audit log". Which requests to the MCP server OpenOlat records is defined in its segment "Configuration" with a switch "Audit log" of its own, see [MCP server: Audit log](MCP_server.md#configuration_audit_log). This switch also takes effect when the REST API is switched off. The retention that you set here applies to both channels. [:octicons-tag-16:{ title="from Release 21.2 (OO-9912)" }](https://track.frentix.com/issue/OO-9912)
 
 ### Which calls appear in the audit log {: #audit_log_calls}
 
@@ -211,7 +211,7 @@ If the [request limit](#rate-limit) rejects a third-party system with the status
 ### Evaluate entries {: #audit_log_evaluation}
 
 You find the table of the audit log in the system administration under:<br>
-`Administration > Core configuration > REST API > "Audit log" tab`
+`Administration > Core configuration > REST API > Segment "Audit log"`
 
 The newest entries are at the top. The following options are available for the evaluation:
 
@@ -221,7 +221,7 @@ The newest entries are at the top. The following options are available for the e
 * **Details**: The "Details" link in each row opens the "Audit log entry" dialog with all data of the call.
 * **Download**: The "Download" icon above the table downloads the filtered table as an Excel file.
 
-![Filters User, Channel, Method, Resource and Status above the table, in it write calls with status 200 and a denied call with status 401](assets/admin_core_config_rest_api_audit_log_v1_en.png){ class="shadow lightbox" title="Audit log tab of the REST API page · 2026.10.20" }
+![Filters User, Channel, Method, Resource and Status above the table, in it write calls with status 200 and a denied call with status 401](assets/admin_core_config_rest_api_audit_log_v1_en.png){ class="shadow lightbox" title="Segment Audit log of the REST API page · 2026.10.20" }
 
 ### Data of an entry {: #audit_log_entry}
 
@@ -257,15 +257,17 @@ For an entry of the channel "MCP", the method is always POST and the path is the
 ### Settings {: #audit_log_settings}
 
 You define what the audit log records and for how long in the system administration, under:<br>
-`Administration > Core configuration > REST API > "Configuration" tab`
+`Administration > Core configuration > REST API > Segment "Configuration"`
 
 The "Audit log" section appears as soon as the "Access REST API" switch is set to "On". You apply your changes with "Save" at the end of the page. The defaults of these settings can also be set in the server configuration.
 
-![Audit log switch on, read calls off, store request body on, maximum body size 16384 bytes and retention 365 days](assets/admin_core_config_rest_api_audit_log_settings_v1_en.png){ class="shadow lightbox" title="Audit log section in the Configuration tab · 2026.10.20" }
+![Audit log switch on, read calls off, store request body on, maximum body size 16384 bytes and retention 365 days](assets/admin_core_config_rest_api_audit_log_settings_v1_en.png){ class="shadow lightbox" title="Audit log section in the segment Configuration · 2026.10.20" }
 
 #### Audit log {: #audit_log_switch}
 
-When the switch is set to "On", the audit log records calls of the REST API, and the other fields of the section appear. The section [Which calls appear in the audit log](#audit_log_calls) describes which calls create an entry. When the switch is set to "Off", only the calls of the REST API recorded before that remain readable in the audit log, until their retention ends. By default, the switch is set to "On". When you switch the REST API on with the "Access REST API" switch, OpenOlat also sets the "Audit log" switch to "On". The audit log takes effect with "Save". When you switch the REST API off and save, OpenOlat also switches the audit log off.
+When the switch is set to "On", the audit log records calls of the REST API, and the other fields of the section appear. The section [Which calls appear in the audit log](#audit_log_calls) describes which calls create an entry.<br>
+When the switch is set to "Off", only the calls of the REST API recorded before that remain readable in the audit log, until their retention ends. By default, the switch is set to "On".<br>
+When you switch the REST API on with the "Access REST API" switch, OpenOlat also sets the "Audit log" switch to "On". The audit log takes effect with "Save". When you switch the REST API off and save, OpenOlat also switches the audit log off.
 
 #### Record read calls (GET) {: #audit_log_reads}
 
@@ -273,7 +275,7 @@ When switched on, every successful read call also creates an entry, and the audi
 
 #### Store request body {: #audit_log_body}
 
-When switched on, OpenOlat stores the content of the request of write calls in JSON format, with masked passwords. This lets you see later which values a third-party system sent. When switched off, the "Request body" field remains empty. By default, the option is switched on.
+When switched on, OpenOlat stores the content of the request of write calls in JSON format, with masked passwords. This lets you see later which values a third-party system sent. By default, the option is switched on.
 
 #### Maximum body size (bytes) {: #audit_log_body_size}
 
@@ -327,14 +329,14 @@ The example creates a user and adds the user to a learning group as a participan
 Whoever connects a third-party system to OpenOlat finds all endpoints of the REST API in its documentation. The documentation is based on the OpenAPI specification (formerly Swagger Specification), a description format for REST interfaces. It describes the available endpoints, the operations on each endpoint with parameters, input and output, as well as the objects used by the REST API.
 
 The links to the documentation are under "Documentation OpenAPI 3.0" as soon as the REST API is switched on, in the system administration under:<br>
-`Administration > Core configuration > REST API > "Configuration" tab`
+`Administration > Core configuration > REST API > Segment "Configuration"`
 
 Two links are available there:
 
 * **"Pretty docu with SwaggerUI"**: the readable documentation at the address `/restapi/api-docs/` of your instance.
 * **"Raw JSON"**: the complete description in a single document, the file openapi.json at the address `/restapi/openapi.json` of your instance.
 
-In the SwaggerUI, you choose a server prefix and execute the listed requests with the "try it out" button. These requests are binding: they change the data of the addressed system directly.
+In the SwaggerUI, you choose a server prefix, the base address to which SwaggerUI sends the requests, and execute the listed requests with the "try it out" button. These requests are binding: they change the data of the addressed system directly.
 
 [To the top of the page ^](#REST-API)
 
@@ -343,17 +345,17 @@ In the SwaggerUI, you choose a server prefix and execute the listed requests wit
 ## Externally managed objects {: #managed}
 
 Courses, groups and further objects can be created via the REST API. Such externally created objects are called "managed", because an external system is the leading system for their data. You switch this functionality on and off in the system administration per object type in the "Managed objects" section, under:<br>
-`Administration > Core configuration > REST API > "Configuration" tab`
+`Administration > Core configuration > REST API > Segment "Configuration"`
 
 A switch exists there for "Managed groups", "Managed learning resources", "Managed assessment modes", "Managed events", "Managed products", "Managed calendars", "Managed user to user relations", "Managed certificates" and "Managed user portrait".
 
 Via the REST API, the ID from the external system can be stored for courses and groups. For courses, an external reference can in addition make the course recognisable for users.
 
-Whoever uses the external IDs for courses or groups also defines which elements of an externally created resource may not be edited in OpenOlat. This is done with the so-called "managed flags". Either all elements are managed externally or only individual ones, for example the metadata and the user management. The technical documentation of the REST API describes the configuration of the "managed flags", see [Documentation](#documentation).
+Whoever uses the external IDs for courses or groups also defines which elements of an externally created resource are locked in OpenOlat. This is done with the so-called "managed flags". Either all elements are managed externally or only individual ones, for example the metadata and the user management. The technical documentation of the REST API describes the configuration of the "managed flags", see [Documentation](#documentation).
 
-If the external management is switched on, the OpenOlat user interface shows the elements marked with "managed flags" as not editable. In addition, the external IDs appear in search fields, detail pages and tables. Other resources that were not created externally can be used and managed alongside as usual.
+If the external management is switched on, the OpenOlat user interface shows the elements marked with "managed flags" as not editable. In addition, the external IDs appear in search fields, detail pages and tables.
 
-For taxonomies, taxonomy levels and level types, the "Managed objects" section has no switch: the managed flags of these objects always apply. An external system sets them via the REST API; an [exported taxonomy](Modules_Taxonomy.md#export) brings its managed flags along when it is imported. OpenOlat shows locked data as not editable in the [Taxonomy module](Modules_Taxonomy.md) and in the "Access permissions" tab of the [Document pool module](Modules_Document_pool.md#tab_permissions).
+The managed flags of taxonomies, taxonomy levels and level types always apply, regardless of the switches in the "Managed objects" section. An external system sets them via the REST API; an [exported taxonomy](Modules_Taxonomy.md#export) brings its managed flags along when it is imported. OpenOlat shows locked data as not editable in the [Taxonomy module](Modules_Taxonomy.md) and in the segment "Access permissions" of the [Document pool module](Modules_Document_pool.md#tab_permissions).
 
 ??? abstract "Managed organisations"
 

@@ -17,7 +17,7 @@ Systemadministrator:innen konfigurieren das Media Center in der System-Administr
 ![Weg zum Modul Media Center über die Einträge Module und Media Center, rechts alle Einstellungen auf einer Seite: Lizenzen, Taxonomie und Freigaben](assets/modules_media_center_admin_v3_de.png){ class="shadow lightbox" title="Modul Media Center in der System-Administration · 2026.12.22" }
 
 Die Quota (Speicherplatz) des Media Centers stellen Sie in der System-Administration ein, unter:<br>
-`Administration > Core-Konfiguration > Dateien und Ordner > Tab "Quotas"`
+`Administration > Core-Konfiguration > Dateien und Ordner > Segment "Quotas"`
 
 Siehe auch [Dateien und Ordner](Files_and_Folders.de.md#files_and_folders_quotas).<br>
 [Zum Seitenanfang ^](#module_media_center)

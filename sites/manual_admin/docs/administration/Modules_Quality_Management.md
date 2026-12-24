@@ -57,7 +57,7 @@ If the "Action to-dos" checkbox is selected, quality managers can create to-dos 
 For quality managers to find quality management in the main navigation, the activated module is not enough: the [site](../../manual_user/area_modules/index.md) "Quality management" must be activated as well. You activate it in the system administration under:<br>
 `Administration > Customizing > Sites`
 
-In the tab "Order", in the row "Quality management", set the checkbox in the column "Enabled" and define in the column "Access" who sees the site in the main navigation.
+In the segment "Order", in the row "Quality management", set the checkbox in the column "Enabled" and define in the column "Access" who sees the site in the main navigation.
 
 ---
 

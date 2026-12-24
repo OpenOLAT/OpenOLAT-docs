@@ -15,12 +15,9 @@ Mit dem Modul "Räume" verwalten Sie physische Räume in Gebäuden zentral in Op
 ## Modul aktivieren {: #activation}
 
 Systemadministrator:innen schalten das Modul in der System-Administration ein:<br>
-`Administration > Module > Räume > Einstellungen`
+`Administration > Module > Räume > Segment "Einstellungen"`
 
-Mit dem Schalter Modul "Räume" schalten Sie das Modul ein. Danach erscheinen die Tabs "Raumplanung", "Räume" und "Gebäude" sowie im Course Planner in der Gruppe "Steuerung" der schreibgeschützte Bereich "Räume".
-
-!!! info "Termine ohne Räume"
-    Ist das Modul ausgeschaltet, sind diese Ansichten ausgeblendet und an Terminen lassen sich keine Räume buchen.
+Mit dem Schalter Modul "Räume" schalten Sie das Modul ein. Danach stehen über der Ansicht vier Schaltflächen nebeneinander, die Segmente "Einstellungen", "Raumplanung", "Räume" und "Gebäude". Das aktive Segment ist hervorgehoben, ein Klick auf ein anderes wechselt die Ansicht darunter. Im Course Planner erscheint zusätzlich in der Gruppe "Steuerung" der Button "Räume", der die Räume schreibgeschützt zeigt.
 
 ### Modulabhängigkeiten [:octicons-tag-16:{ title="ab Release 21.0.2 (OO-9641)" }](https://track.frentix.com/issue/OO-9641){:target="_blank"} {: #module_dependencies}
 
@@ -32,11 +29,11 @@ Ist eines der beiden Module deaktiviert, entstehen dort keine Raumbuchungen. Geb
 ## Gebäude [:octicons-tag-16:{ title="ab Release 21.0 (OO-9522)" }](https://track.frentix.com/issue/OO-9522){:target="_blank"} {: #buildings}
 
 Die Gebäude verwalten Sie in der System-Administration unter:<br>
-`Administration > Module > Räume > Gebäude`
+`Administration > Module > Räume > Segment "Gebäude"`
 
-Jeder Raum gehört zu einem Gebäude. Im Tab "Gebäude" legen Sie die Gebäude Ihrer Organisation an und pflegen deren Stammdaten.
+Jeder Raum gehört zu einem Gebäude. Im Segment "Gebäude" legen Sie die Gebäude Ihrer Organisation an und pflegen deren Stammdaten.
 
-Ein Gebäude hat den Status "Aktiv", "Inaktiv" oder "Gelöscht". Wird ein Gebäude deaktiviert, werden auch alle seine Räume inaktiv. Löschen ist nur bei einem inaktiven Gebäude möglich und entfernt auch dessen Räume. Solange für Räume des Gebäudes noch aktive Buchungen bestehen, ist das Löschen nicht möglich. Mit den vordefinierten Filtern "Alle", "Relevant" (nur aktive Gebäude) und "Gelöscht" steuern Sie, welche Gebäude die Liste zeigt.
+Ein Gebäude hat den Status "Aktiv", "Inaktiv" oder "Gelöscht". Wird ein Gebäude deaktiviert, werden auch alle seine Räume inaktiv. Löschen können Sie ein Gebäude, sobald es inaktiv ist und für seine Räume alle aktiven Buchungen beendet sind. Das Löschen entfernt auch die Räume. Mit den vordefinierten Filtern "Alle", "Relevant" (nur aktive Gebäude) und "Gelöscht" steuern Sie, welche Gebäude die Liste zeigt.
 
 Der Button "Erstellen" öffnet den Dialog "Gebäude erstellen" mit den folgenden Angaben:
 
@@ -54,7 +51,7 @@ Eine Farbe zur schnellen Wiedererkennung des Gebäudes in Listen und im Kalender
 
 #### Organisationseinschränkung {: #building_org_restriction }
 
-Standardmässig steht ein Gebäude der ganzen Organisation zur Verfügung. Ist der Schalter aktiviert, wählen Sie unter "Administrative Freigabe" die Organisationen aus, für die das Gebäude nutzbar sein soll.
+Standardmässig steht ein Gebäude der ganzen Organisation zur Verfügung. Ist der Schalter "Organisationseinschränkung" aktiviert, wählen Sie unter "Administrative Freigabe" die Organisationen aus, für die das Gebäude nutzbar sein soll.
 
 #### Standort {: #building_location }
 
@@ -68,15 +65,15 @@ Optionale Zusatzangaben, etwa ein Link mit weiteren Angaben zum Gebäude oder ei
 ## Räume [:octicons-tag-16:{ title="ab Release 21.0 (OO-9524)" }](https://track.frentix.com/issue/OO-9524){:target="_blank"} {: #rooms}
 
 Die Räume verwalten Sie in der System-Administration unter:<br>
-`Administration > Module > Räume > Räume`
+`Administration > Module > Räume > Segment "Räume"`
 
-Im Tab "Räume" legen Sie die einzelnen Räume an und ordnen sie einem Gebäude zu.
+Im Segment "Räume" legen Sie die einzelnen Räume an und ordnen sie einem Gebäude zu.
 
 In der Raumliste sehen Sie zu jedem Raum unter anderem den "Nächsten Termin" und die "Belegung" (Auslastung des laufenden Monats). Ein Symbol öffnet den "Kalender" des Raums mit seiner Belegung, über "Details" rufen Sie die Vorschau des Raums mit Standort und Karte auf. Neben der Tabellen- steht auch eine Kalenderansicht zur Verfügung.
 
 Ein Klick auf einen Kalendereintrag öffnet das Fenster "Buchung" mit den Angaben zur Raumbuchung. Es steht in jeder Kalenderansicht der Raumplanung und der Raumliste zur Verfügung, hier wie im Course Planner, auch im Kalender einer einzelnen Raumzeile. [:octicons-tag-16:{ title="ab Release 21.0.3 (OO-9715)" }](https://track.frentix.com/issue/OO-9715){:target="_blank"} Was im Fenster steht, beschreibt der Abschnitt [Buchung im Kalender ansehen >](../../manual_user/area_modules/Course_Planner_Rooms.de.md#booking_callout).
 
-Wie beim Gebäude hat ein Raum den Status "Aktiv", "Inaktiv" oder "Gelöscht". Ein inaktiver Raum kann nicht mehr gebucht werden; bereits vorgenommene Buchungen behalten ihre Gültigkeit. Ein Raum lässt sich nicht löschen, solange für ihn aktive Buchungen bestehen.
+Wie beim Gebäude hat ein Raum den Status "Aktiv", "Inaktiv" oder "Gelöscht". Ein inaktiver Raum ist für neue Buchungen gesperrt; bereits vorgenommene Buchungen behalten ihre Gültigkeit. Löschen können Sie einen Raum, sobald seine aktiven Buchungen beendet sind.
 
 Der Button "Erstellen" öffnet den Dialog "Raum erstellen". Er bietet unter anderem folgende Felder:
 
@@ -108,13 +105,14 @@ Angaben, die nur für Personen mit einer administrativen Rolle sichtbar sind, zu
 ## Raumplanung [:octicons-tag-16:{ title="ab Release 21.0 (OO-9525)" }](https://track.frentix.com/issue/OO-9525){:target="_blank"} {: #room_scheduling}
 
 Die Raumplanung finden Sie in der System-Administration unter:<br>
-`Administration > Module > Räume > Raumplanung`
+`Administration > Module > Räume > Segment "Raumplanung"`
 
-Der Tab "Raumplanung" bündelt alle Raumbuchungen als Übersicht. Filter sowie eine Kalenderansicht stehen zur Verfügung.
+Das Segment "Raumplanung" bündelt alle Raumbuchungen als Übersicht. Filter sowie eine Kalenderansicht stehen zur Verfügung.
 
 Dieselbe Ansicht erreichen Kursplaner:innen und Administrator:innen im Course Planner über den Button "Räume" in der Gruppe "Steuerung":<br>
-`Course Planner > Räume`<br>
-Sie unterscheidet sich nur durch den Hinweis "Hier können Sie alle Raumbuchungen einsehen.", der allein in der System-Administration über der Tabelle steht. Die Warnungen, die Filter, die aufklappbare Detailansicht einer Buchung und das Fenster "Buchung" in der Kalenderansicht sind dort beschrieben: [Raumplanung im Course Planner: Details >](../../manual_user/area_modules/Course_Planner_Rooms.de.md#room_scheduling)
+`Course Planner > Räume`
+
+Die Warnungen, die Filter, die aufklappbare Detailansicht einer Buchung und das Fenster "Buchung" in der Kalenderansicht beschreibt die Seite des Course Planners: [Raumplanung im Course Planner: Details >](../../manual_user/area_modules/Course_Planner_Rooms.de.md#room_scheduling)
 
 
 ---

@@ -34,14 +34,13 @@ Die übrigen Rollen und ihre Rechte werden im jeweiligen Projekt bestimmt.
 
 **Projektverwalter:in**
 
-* Projektverwalter:innen können alle Projekte sehen, aktualisieren und verwalten, inklusive deren Mitglieder. 
-* Sie sehen aber nicht den "Inhalt" der Projekte (Termine, Dateien, To-dos, usw.). 
+* Projektverwalter:innen können alle Projekte sehen, aktualisieren und verwalten, inklusive deren Mitglieder. Der "Inhalt" der Projekte (Termine, Dateien, To-dos, usw.) bleibt den Projektmitgliedern vorbehalten.
 * Wie Besitzer:innen, Leiter:innen, das Projektbüro und Administrator:innen können sie die Leitungsrolle an andere vergeben.
-* Sie haben Zugriff auf den Tab "Administration" im Bereich Projekte.
+* Sie haben Zugriff auf das Segment "Administration" im Bereich Projekte.
 
 **Administrator:in**
 
-* Gemeint ist die Organisationsrolle Administrator:in, nicht die Systemrolle Systemadministrator:in, die die System-Administration öffnet. Die Rolle Administrator:in hat auf Projekte nur einen eingeschränkten Zugriff. Administrator:innen haben nur Einblick in ein Projekt, wenn sie auch Mitglied im Projekt sind. 
+* Gemeint ist die Organisationsrolle Administrator:in; die System-Administration öffnet dagegen die Systemrolle Systemadministrator:in. Die Rolle Administrator:in hat auf Projekte nur einen eingeschränkten Zugriff. Administrator:innen haben nur Einblick in ein Projekt, wenn sie auch Mitglied im Projekt sind. 
 * Administrator:innen können sich zwar selbst zum Mitglied machen, aber das ist dann protokolliert. Auf diese Art soll missbräuchlicher Zugriff eingedämmt werden.
 
 
@@ -85,11 +84,11 @@ Innerhalb eines Projektes können verschiedene Rollen vergeben werden, die nur f
 
 ## Projektmitglieder  {: #project_members}
 
-In der Regel fügen die Leiter:innen die Projektmitglieder hinzu, in der "Mitgliederverwaltung" des Projekts mit "Mitglieder hinzufügen". (In der Regel liegt die Projektleitung bei der Person, die das neue Projekt anlegt.) Dabei weisen sie jedem Mitglied auch seine Rolle im Projekt zu.
+In der Regel fügen die Leiter:innen die Projektmitglieder hinzu, in der "Mitgliederverwaltung" des Projekts mit "Mitglieder hinzufügen". Die "Mitgliederverwaltung" öffnen sie im geöffneten Projekt über das 3-Punkte-Menü rechts oben. (In der Regel liegt die Projektleitung bei der Person, die das neue Projekt anlegt.) Dabei weisen sie jedem Mitglied auch seine Rolle im Projekt zu.
+
+![Weg zur Mitgliederverwaltung: Segment Meine Projekte, das geöffnete Projekt und im 3-Punkte-Menü rechts oben der Eintrag Mitgliederverwaltung](assets/projects_membersmanagement_open_v2_de.png){ class="shadow lightbox" title="3-Punkte-Menü eines Projekts im Segment Meine Projekte · 2026.12.18" }
 
 "Mitglieder hinzufügen" öffnet einen Assistenten. In seinem letzten Schritt "E-Mail-Benachrichtigung" legen Sie fest, ob die neuen Projektmitglieder eine E-Mail mit dem Link zum Projekt erhalten. Externe Mitglieder erhalten mit ihrer Einladung einen Link. Nach dem Aufruf des Links führt ein Assistent sie durch die Registrierung, siehe [Externe Mitglieder](#external_members).
-
-![Weg zur Mitgliederverwaltung: Tab Meine Projekte, das geöffnete Projekt und im 3-Punkte-Menü rechts oben der Eintrag Mitgliederverwaltung](assets/projects_membersmanagement_open_v2_de.png){ class="shadow lightbox" title="3-Punkte-Menü eines Projekts im Tab Meine Projekte · 2026.12.18" }
 
 ![Mitgliederliste eines Projekts mit der Rolle jedes Mitglieds und dem Button Mitglieder hinzufügen, mit dem die Leitung weitere Personen aufnimmt](assets/projects_membersmanagements_members_v2_de.png){ class="shadow lightbox" title="Mitgliederverwaltung eines Projekts · 2026.12.18" }
 
