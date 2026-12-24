@@ -91,7 +91,7 @@ The links lead to the course settings. What is described there also applies to t
 
 In the "Layout" tab, you define how OpenOlat displays the SCORM package, for example unchanged in the display mode "Standard" or with the OpenOlat layout. The settings apply when you open the learning resource directly. In addition, the course element "SCORM 1.2" adopts them if the option "Use from learning resource layout configuration" is selected under "Use standard configuration" in its "Display content" tab.
 
-The tab shows the same fields as the "Display content" tab of the course element: "Display mode", "Embed Javascript library", "Embed glossary terms", "Display height", "Adapt layout", "Content character set" and "Javascript character set". The fields are described in the section [Tab "Display content"](Course_Element_SCORM_Learning_Content.md#editor_tab_display_content). For SCORM packages, the display mode "Standard" is recommended because the package brings its own design.
+The tab shows the same fields as the "Display content" tab of the course element: "Display mode", "Embed JavaScript library", "Embed glossary terms", "Display height", "Adapt layout", "Content character set" and "JavaScript character set". The fields are described in the section [Tab "Display content"](Course_Element_SCORM_Learning_Content.md#editor_tab_display_content). For SCORM packages, the display mode "Standard" is recommended because the package brings its own design.
 
 [To the top of the page ^](#scorm_administration)
 

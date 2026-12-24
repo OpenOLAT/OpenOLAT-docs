@@ -17,11 +17,11 @@ Specialty / Note | Besides the course element Page, the block-based Content Edit
 
     With the course element Page you put texts, images, tables, videos and other content elements together on one page in the course. Layouts arrange the content in columns and rows.
 
-    ![Example page with title, text, table, image, citation and code example in three layouts, as participants see it in the course](assets/course_element_page_run_view_v2_en.png){ class="shadow lightbox" title="Course element Page in the course view · 2026.11.10" }
+    ![Participants read the example page with title, text, table, image, citation and code example directly in the course](assets/course_element_page_view_v1_en.png){ class="shadow lightbox" title="Course element Page as seen by participants · 2026.12.24" }
 
 === "Edit mode"
 
-    In edit mode you already see the page almost the way participants see it. This sets the Content Editor apart from the HTML editor of the course element "HTML page".
+    In edit mode you already see the page almost the way participants see it. OpenOlat saves changes automatically.
 
     ![Same example page in edit mode: each layout has its toolbar, each area the link Add content, below Add a new layout and Import](assets/course_element_page_edit_mode_v2_en.png){ class="shadow lightbox" title="Course element Page in edit mode · 2026.11.10" }
 
@@ -34,9 +34,11 @@ You build the content of the page in the Content Editor. You open it in the cour
 
 ![Tab Page content in the course editor with the button Edit page, which opens the Content Editor, below it the section User rights with the option Coaches](assets/course_element_page_tab_page_content_v2_en.png){ class="shadow lightbox" title="Course element Page in the course editor · 2026.12.07" }
 
-In the Content Editor you first create a layout: click "Add a new layout" and select one of the nine layout templates. A layout divides the page into areas, for example into three columns. You add further layouts below in the same way.
+With "Preview" in the same tab you check the page before you publish the course.
 
-![Add a new layout opens the selection with nine layout variants, next to it the Import button](assets/course_element_page_tab_layout1_v2_en.png){ class="shadow lightbox" title="Content Editor of the course element Page · 2026.11.10" }
+In the Content Editor you structure the page with layouts: click "Add a new layout" and select one of the nine layout templates. A layout divides the page into areas, for example into three columns. You add further layouts below in the same way.
+
+![Add a new layout opens the selection with nine layout templates, next to it the Import button](assets/course_element_page_tab_layout1_v2_en.png){ class="shadow lightbox" title="Content Editor of the course element Page · 2026.11.10" }
 
 You fill the page in two ways: you add content elements individually, or you import existing content in markdown or Word format in one step.
 
@@ -126,14 +128,14 @@ You upload media under `Personal menu > Media Center` or directly in the Content
 
 ## Differences: Page - HTML-Page
 
-Both course elements bring your own content into the course as a page. The table shows how they differ, so that you can choose the right one.
+Both course elements bring your own content into the course as a page. With "Page" you put content together from ready-made elements, without knowledge of HTML. "HTML page" is suitable if you want to embed an existing HTML file or design the source code yourself. The table shows the differences in detail.
 
 |                        | Page                                      | HTML page                                 |
 | -----------------------| ------------------------------ | ------------------------------ |
 | Content creation | in Content Editor              | in HTML Editor                 |
 | Layout             | content elements in layouts   | an HTML file                  |
 | Creation effort     | lower, since pre-structured   | possibly higher                 |
-| Preview               | directly in editor               | button "Preview" in the tab "Page content" |
+| Preview               | directly in editor and button "Preview" in the tab "Page content" | button "Preview" in the tab "Page content" |
 | Media                 | in Media Center               | in storage folder                |
 | Editing by coaches possible | :material-check: | :material-check:      |
 | Editing right for roles, groups or individual persons | :material-check: | :material-cancel:     |
@@ -145,7 +147,7 @@ Both course elements bring your own content into the course as a page. The table
 
 !!! tip "Tip"
 
-    If you only want to include Office documents, the course elements ["Document"](Course_Element_Document.md) or ["Folder"](Course_Element_Folder.md) are also suitable.
+    If you only want to include Office documents, you do not need a page: the course element ["Document"](Course_Element_Document.md) shows exactly one file directly in the course, the course element ["Folder"](Course_Element_Folder.md) provides several files for download.
 
 ## Further information {: #further_information}
 

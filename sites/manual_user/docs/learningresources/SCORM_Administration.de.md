@@ -91,7 +91,7 @@ Die Links führen zu den Kurseinstellungen. Was dort steht, gilt auch für die L
 
 Im Tab "Layout" legen Sie fest, wie OpenOlat das SCORM-Paket anzeigt, zum Beispiel unverändert im Anzeigemodus "Standard" oder mit dem Layout von OpenOlat. Die Einstellungen gelten, wenn Sie die Lernressource direkt öffnen. Ausserdem übernimmt sie der Kursbaustein "SCORM 1.2", wenn dort im Tab "Anzeige Inhalt" unter "Standardwerte übernehmen" die Option "Aus Layouteinstellungen der Lernressource übernehmen" gewählt ist.
 
-Der Tab zeigt dieselben Felder wie der Tab "Anzeige Inhalt" des Kursbausteins: "Anzeigemodus", "JavaScript hinzufügen", "Glossarbegriffe einbinden", "Höhe Anzeigefläche", "Layout anpassen", "Zeichensatz Inhalt" und "Zeichensatz Javascript". Die Felder beschreibt der Abschnitt [Tab "Anzeige Inhalt"](Course_Element_SCORM_Learning_Content.de.md#editor_tab_display_content). Für SCORM-Pakete ist der Anzeigemodus "Standard" empfohlen, weil das Paket seine eigene Gestaltung mitbringt.
+Der Tab zeigt dieselben Felder wie der Tab "Anzeige Inhalt" des Kursbausteins: "Anzeigemodus", "JavaScript hinzufügen", "Glossarbegriffe einbinden", "Höhe Anzeigefläche", "Layout anpassen", "Zeichensatz Inhalt" und "Zeichensatz JavaScript". Die Felder beschreibt der Abschnitt [Tab "Anzeige Inhalt"](Course_Element_SCORM_Learning_Content.de.md#editor_tab_display_content). Für SCORM-Pakete ist der Anzeigemodus "Standard" empfohlen, weil das Paket seine eigene Gestaltung mitbringt.
 
 [Zum Seitenanfang ^](#scorm_administration)
 

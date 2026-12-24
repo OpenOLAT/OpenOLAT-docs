@@ -91,7 +91,7 @@ Unter den Feldern listet der Tab die systemweiten "Default Quotas" und hebt die 
 
 Im Tab "Layout" legen Sie fest, wie OpenOlat die Seiten des CP-Lerninhalts anzeigt, zum Beispiel ob das Layout von OpenOlat auf die Seiten angewendet wird und wie hoch die Anzeigefläche ist. Die Einstellungen gelten, wenn Sie den CP-Lerninhalt direkt öffnen. Ausserdem übernimmt sie der Kursbaustein "CP-Lerninhalt", wenn dort im Tab "Anzeige Inhalt" unter "Standardwerte übernehmen" die Option "Aus Layouteinstellungen der Lernressource übernehmen" gewählt ist.
 
-Der Tab zeigt dieselben Felder wie der Tab "Anzeige Inhalt" im Kursbaustein "HTML-Seite": "Anzeigemodus", "JavaScript hinzufügen", "Glossarbegriffe einbinden", "Höhe Anzeigefläche", "Layout anpassen", "Zeichensatz Inhalt" und "Zeichensatz Javascript". Die Felder beschreibt der Abschnitt [Tab Anzeige Inhalt](../Course_Element_HTML_Page.de.md#layout).
+Der Tab zeigt dieselben Felder wie der Tab "Anzeige Inhalt" im Kursbaustein "HTML-Seite": "Anzeigemodus", "JavaScript hinzufügen", "Glossarbegriffe einbinden", "Höhe Anzeigefläche", "Layout anpassen", "Zeichensatz Inhalt" und "Zeichensatz JavaScript". Die Felder beschreibt der Abschnitt [Tab Anzeige Inhalt](../Course_Element_HTML_Page.de.md#layout).
 
 [Zum Seitenanfang ^](#cp_administration)
 

@@ -17,14 +17,14 @@ Spezialität / Hinweis | Den blockbasierten Content Editor gibt es neben dem Kur
 
     Mit dem Kursbaustein Seite stellen Sie Texte, Bilder, Tabellen, Videos und weitere Inhaltselemente auf einer Seite im Kurs zusammen. Layouts ordnen die Inhalte in Spalten und Zeilen an.
 
-    ![Beispielseite mit Titel, Text, Tabelle, Bild, Zitat und Code-Beispiel in drei Layouts, so wie Teilnehmende sie im Kurs sehen](assets/course_element_page_run_view_v2_de.png){ class="shadow lightbox" title="Kursbaustein Seite in der Kursansicht · 2026.11.10" }
+    ![Teilnehmende lesen die Beispielseite mit Titel, Text, Tabelle, Bild, Zitat und Code-Beispiel direkt im Kurs](assets/course_element_page_view_v1_de.png){ class="shadow lightbox" title="Kursbaustein Seite aus Sicht der Teilnehmenden · 2026.12.24" }
 
 
 
 
 === "Bearbeitungsmodus"
 
-    Im Bearbeitungsmodus sehen Sie die Seite schon fast so, wie Teilnehmende sie sehen. Das unterscheidet den Content Editor vom HTML-Editor des Kursbausteins "HTML-Seite".
+    Im Bearbeitungsmodus sehen Sie die Seite schon fast so, wie Teilnehmende sie sehen. Änderungen speichert OpenOlat automatisch.
 
     ![Dieselbe Beispielseite im Bearbeitungsmodus: Jedes Layout hat seine Werkzeugleiste, jeder Bereich den Link Inhalt hinzufügen, darunter Neues Layout einfügen und Importieren](assets/course_element_page_edit_mode_v2_de.png){ class="shadow lightbox" title="Kursbaustein Seite im Bearbeitungsmodus · 2026.11.10" }
 
@@ -37,9 +37,11 @@ Den Inhalt der Seite bauen Sie im Content Editor auf. Sie öffnen ihn im Kursedi
 
 ![Tab Seiteninhalt im Kurseditor mit dem Button Seite editieren, der den Content Editor öffnet, darunter die Berechtigung für Betreuer:innen](assets/course_element_page_tab_page_content_v1_de.png){ class="shadow lightbox" title="Kursbaustein Seite im Kurseditor · 2026.11.10" }
 
-Im Content Editor legen Sie zuerst ein Layout an: Klicken Sie auf "Neues Layout einfügen" und wählen Sie eine der neun Layout-Vorlagen. Ein Layout teilt die Seite in Bereiche, zum Beispiel in drei Spalten. Weitere Layouts fügen Sie auf dieselbe Weise darunter ein.
+Mit "Vorschau" im selben Tab prüfen Sie die Seite, bevor Sie den Kurs publizieren.
 
-![Neues Layout einfügen öffnet die Auswahl mit neun Layout-Varianten, daneben der Button Importieren](assets/course_element_page_tab_layout1_v2_de.png){ class="shadow lightbox" title="Content Editor des Kursbausteins Seite · 2026.11.10" }
+Im Content Editor gliedern Sie die Seite mit Layouts: Klicken Sie auf "Neues Layout einfügen" und wählen Sie eine der neun Layout-Vorlagen. Ein Layout teilt die Seite in Bereiche, zum Beispiel in drei Spalten. Weitere Layouts fügen Sie auf dieselbe Weise darunter ein.
+
+![Neues Layout einfügen öffnet die Auswahl mit neun Layout-Vorlagen, daneben der Button Importieren](assets/course_element_page_tab_layout1_v2_de.png){ class="shadow lightbox" title="Content Editor des Kursbausteins Seite · 2026.11.10" }
 
 Die Seite füllen Sie auf zwei Wegen: Sie fügen Inhaltselemente einzeln hinzu, oder Sie importieren bestehende Inhalte im Markdown- oder Word-Format in einem Schritt.
 
@@ -129,14 +131,14 @@ Medien laden Sie unter `Persönliches Menü > Media Center` hoch oder direkt im 
 
 ## Unterschiede: Seite - HTML-Seite
 
-Beide Kursbausteine bringen eigene Inhalte als Seite in den Kurs. Die Tabelle zeigt, worin sie sich unterscheiden, damit Sie den passenden wählen.
+Beide Kursbausteine bringen eigene Inhalte als Seite in den Kurs. Mit "Seite" stellen Sie Inhalte ohne HTML-Kenntnisse aus fertigen Elementen zusammen. "HTML-Seite" passt, wenn Sie eine bestehende HTML-Datei einbinden oder den Quelltext selbst gestalten wollen. Die Tabelle zeigt die Unterschiede im Einzelnen.
 
 |                        | Seite                          | HTML-Seite                     |
 | -----------------------| ------------------------------ | ------------------------------ |
 | Erstellung des Inhalts | im Content Editor              | im HTML-Editor                 |
 | Gestaltung             | Inhaltselemente in Layouts     | eine HTML-Datei                |
 | Erstellungsaufwand     | geringer, da vorstrukturiert   | teilweise höher                 |
-| Vorschau               | direkt im Editor               | Button "Vorschau" im Tab "Seiteninhalt" |
+| Vorschau               | direkt im Editor und Button "Vorschau" im Tab "Seiteninhalt" | Button "Vorschau" im Tab "Seiteninhalt" |
 | Medien                 | im Media Center               | im Ablageordner                |
 | Bearbeitung durch Betreuer:innen möglich  | :material-check: | :material-check:      |
 | Bearbeitungsrecht für Rollen, Gruppen oder einzelne Personen | :material-check: | :material-cancel:     |
@@ -148,7 +150,7 @@ Beide Kursbausteine bringen eigene Inhalte als Seite in den Kurs. Die Tabelle ze
 
 !!! tip "Tipp"
 
-    Wollen Sie nur Office-Dokumente einbinden, eignen sich auch die Kursbausteine ["Dokument"](Course_Element_Document.de.md) oder ["Ordner"](Course_Element_Folder.de.md).
+    Wollen Sie nur Office-Dokumente einbinden, brauchen Sie keine Seite: Der Kursbaustein ["Dokument"](Course_Element_Document.de.md) zeigt genau eine Datei direkt im Kurs, der Kursbaustein ["Ordner"](Course_Element_Folder.de.md) stellt mehrere Dateien zum Herunterladen bereit.
 
 ## Weiterführende Informationen {: #further_information}
 

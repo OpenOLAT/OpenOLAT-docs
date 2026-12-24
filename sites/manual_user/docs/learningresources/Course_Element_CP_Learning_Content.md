@@ -12,14 +12,18 @@ Purpose | Display learning content in IMS CP format
 Assessable | no
 Specialty / Note | 
 
-Use the "CP learning content" course element to embed a content package (CP) in your course: a package of learning pages with its own structure in the IMS Content Packaging format (IMS CP 1.1). You create the CP either directly in OpenOlat, as explained in the guide "[How do I create a Content Package?](../../manual_how-to/content_package/content_package.md)", or with another tool outside of OpenOlat. You upload an externally created CP in the "Learning content" tab as a ZIP file that contains the file "imsmanifest.xml".
+Use the "CP learning content" course element to embed a content package (CP) in your course: a package of learning pages with its own structure in the IMS Content Packaging format (IMS CP 1.1). This is worthwhile if you want to reuse existing learning pages or use the same pages in several courses. You create the CP either directly in OpenOlat, as explained in the guide "[How do I create a Content Package?](../../manual_how-to/content_package/content_package.md)", or with another tool outside of OpenOlat. You upload an externally created CP in the "Learning content" tab as a ZIP file that contains the file "imsmanifest.xml".
+
+In the course, participants read the CP page by page. With the icons at the top right of the content they print selected pages, download the CP as a PDF or open the search. The PDF icon only appears if PDF generation is switched on in your OpenOlat instance.
+
+![Participants open the pages of the CP one by one in the course menu and read the content next to it on the right](assets/course_element_cp_learning_content_view_v1_en.png){ class="shadow lightbox" title="Course element CP learning content as seen by participants · 2026.12.24" }
 
 You configure the course element in the course editor in the tabs "Learning content" and "Display content":<br>
 `Course > Administration > Course editor > Course element "CP learning content"`
 
 ## Tab Learning content :octicons-tag-16:{ title="New edition from Release 16.2" } {: #tab_learning_content}
 
-In the course editor, the "CP learning content" course element appears as a single entry, even if the CP consists of many pages. You define its content, the content package, in the "Learning content" tab. In OpenOlat, a CP is a learning resource of its own that you can use in several courses. As long as no CP is embedded, the tab shows the note "No CP learning content selected yet" and offers three ways:
+In the "Learning content" tab, you define which CP the course element shows. In OpenOlat, a CP is a learning resource of its own that you can use in several courses. As long as no CP is embedded, the tab shows the note "No CP learning content selected yet" and offers three ways:
 
 * **Select**: You connect the course element with a CP that already exists as a learning resource.
 * **Create**: You create a new learning resource "CP learning content", which OpenOlat connects with the course element right away. You then add its pages with "Edit learning resource", see [Create CP learning content](CP_Editor.md).
@@ -27,7 +31,11 @@ In the course editor, the "CP learning content" course element appears as a sing
 
 With "Select", the dialog "Select CP learning content" opens. It first shows the view "My CP learning content" with all CPs you own. Click the row of a CP and then "Select" to assign the CP to the course element. Which CPs the other views show and what the tip in the dialog means is described under [Selecting a learning resource](General_Configuration_of_Course_Elements.md#select_learning_resource).
 
-Once a CP is embedded, the tab shows its title. With "Preview" you see the CP with the settings of this course element even before you publish the course. With the button "Edit learning resource" you open the learning resource "CP learning content" and change the content of the CP there. The change applies to the learning resource and therefore in all courses that embed it. Owners of the CP, learning resource managers and administrators see the button. With "Replace" you select a different CP. Via the arrow next to it, you create a new one with "Create" or upload one with "Import".
+Once a CP is embedded, the tab shows its title. With "Preview" you see the CP with the settings of this course element even before you publish the course.
+
+With the button "Edit learning resource" you open the learning resource "CP learning content" and change the content of the CP there. The change applies to the learning resource and therefore in all courses that embed it. Owners of the CP, learning resource managers and administrators see the button.
+
+With "Replace" you select a different CP. Via the arrow next to it, you create a new one with "Create" or upload one with "Import".
 
 ![Embedded CP learning content with the buttons "Preview" and "Replace" and the button "Edit learning resource", below it the switched-on checkbox "Show CP navigation within the course menu"](assets/course_element_cp_learning_content_tab_content1_v3_en.png){ class="shadow lightbox" title="Course editor, CP learning content, tab Learning content · 2026.12.17" }
 
@@ -59,7 +67,7 @@ If a CP learning content looks different in the course than when the learning re
 
 ### Further fields {: #display_fields}
 
-Below follow the same fields as in the "Display content" tab of the course element "HTML page": "Display mode", "Embed Javascript library", "Embed glossary terms", "Display height", "Adapt layout", "Content character set" and "Javascript character set". The fields are described in the section [Tab Display content](Course_Element_HTML_Page.md#layout).
+Below follow the same fields as in the "Display content" tab of the course element "HTML page": "Display mode", "Embed JavaScript library", "Embed glossary terms", "Display height", "Adapt layout", "Content character set" and "JavaScript character set". The fields are described in the section [Tab Display content](Course_Element_HTML_Page.md#layout).
 
 [To the top of the page ^](#CP_learning_content)
 

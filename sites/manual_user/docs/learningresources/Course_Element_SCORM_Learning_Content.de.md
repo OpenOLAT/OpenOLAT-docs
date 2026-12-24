@@ -13,8 +13,12 @@ Spezialität / Hinweis |
 
 Mit dem Kursbaustein "SCORM 1.2" binden Sie interaktive Lerninhalte in einen Kurs ein, die mit einem anderen Autorenwerkzeug erstellt sind. SCORM steht für "Sharable Content Object Reference Model" und ist ein standardisiertes Format für interaktive E-Learning-Module. OpenOlat unterstützt die Version SCORM 1.2. Das SCORM-Paket erstellen Sie ausserhalb von OpenOlat. Die Lernressource mit dem Lerninhalt heisst ebenfalls "SCORM 1.2". [:octicons-tag-16:{ title="ab Release 20.3.0 (OO-9345)" }](https://track.frentix.com/issue/OO-9345){:target="_blank"}
 
+Im Kurs öffnen Teilnehmende den Lerninhalt mit "Lernmodul starten". Soll er ohne diesen Klick starten, schalten Sie im Kurseditor die Option [Inhalt automatisch starten](#skip_launch_page) ein.
+
+![Vor dem ersten Versuch sehen Teilnehmende, dass sie noch keine Punkte haben, und öffnen das SCORM-Paket mit "Lernmodul starten"](assets/course_element_scorm_view_v1_de.png){ class="shadow lightbox" title="Kursbaustein SCORM 1.2 aus Sicht der Teilnehmenden · 2026.12.24" }
+
 !!! warning "SCORM für das Lernen, der Kursbaustein Test für Prüfungen"
-    SCORM eignet sich für die Wissensvermittlung und für Übungen, die Teilnehmende allein bearbeiten. Das Resultat aus SCORM, also Punkte oder "Bestanden", bildet den Lernstand ab. Das SCORM-Paket läuft vollständig im Browser der Teilnehmenden: Die Antworten und das übertragene Resultat sind dort technisch zugänglich. Wir empfehlen deshalb, Prüfungen und Zertifizierungen ausschliesslich mit dem [Kursbaustein "Test"](Course_Element_Test/index.de.md) durchzuführen.
+    SCORM eignet sich für die Wissensvermittlung und für Übungen, die Teilnehmende allein bearbeiten. Das Resultat aus SCORM, also Punkte oder "Bestanden", bildet den Lernstand ab. Das SCORM-Paket läuft vollständig im Browser der Teilnehmenden: Wer technisch versiert ist, kann dort Antworten einsehen und das übertragene Resultat verändern. Wir empfehlen deshalb, Prüfungen und Zertifizierungen ausschliesslich mit dem [Kursbaustein "Test"](Course_Element_Test/index.de.md) durchzuführen.
 
 ## Ansicht als Betreuer:in {: #coach_view}
 
@@ -46,7 +50,7 @@ Als Besitzer:in des Kurses erstellen und bearbeiten Sie den Kursbaustein "SCORM 
 
 ### Tab "Lerninhalt" {: #editor_tab_learning_content}
 
-Im Tab "Lerninhalt" wählen Sie das SCORM-Paket aus und bestimmen, wie es sich den Teilnehmenden zeigt und ob seine Resultate in die Bewertung einfliessen. Der Tab gliedert sich in die Bereiche "SCORM", "Einstellungen" und "Konfiguration Bewertung".
+Im Tab "Lerninhalt" wählen Sie das SCORM-Paket aus und bestimmen, wie es den Teilnehmenden angezeigt wird und ob seine Resultate in die Bewertung einfliessen. Der Tab gliedert sich in die Bereiche "SCORM", "Einstellungen" und "Konfiguration Bewertung".
 
 ![Bereich "SCORM" mit dem eingebundenen Paket, der Angabe "Erreichbare Punkte" und den Buttons "Vorschau" und "Ersetzen", darunter die Bereiche "Einstellungen" und "Konfiguration Bewertung"](assets/course_element_scorm_tab_learning_content_v4_de.png){ class="shadow lightbox" title="Kurseditor, SCORM 1.2, Tab Lerninhalt · 2026.12.17" }
 
@@ -186,7 +190,7 @@ Wählen Sie die Option "OpenOlat Stylesheets", um das in OpenOlat und im Kurs de
 
 OpenOlat versucht, den Zeichensatz automatisch zu erkennen. Führt die Option "Automatisch" nicht zur gewünschten Anzeige, wählen Sie für den Inhalt einen vordefinierten Zeichensatz. Ist keine Kodierung angegeben, verwendet OpenOlat standardmässig den Zeichensatz ISO-8859-1.
 
-#### Zeichensatz Javascript {: #javascript_character_set }
+#### Zeichensatz JavaScript {: #javascript_character_set }
 
 Hier wählen Sie einen vordefinierten Zeichensatz für den JavaScript-Code. Standardmässig gilt derselbe Zeichensatz wie für den Inhalt.
 

@@ -14,16 +14,17 @@ Specialty / Note |
 
 
 
-With the course element "LTI page" you integrate an external learning application (in LTI and in OpenOlat "tool") into your course, for example a chat, a wiki, a test editor or a virtual lab. Participants launch it directly in the course, and the learning application can return scores to OpenOlat. LTI stands for "Learning Tools Interoperability" and is an IMS standard to embed external learning applications. More information about LTI can be found on the LTI project page: [http://www.imsglobal.org/lti/](http://www.imsglobal.org/lti/)
+With the course element "LTI page" you integrate an external learning application into your course, for example a chat, a wiki, a test editor or a virtual lab. OpenOlat also calls such a learning application a "tool". Participants launch it directly in the course, and the learning application can return scores to OpenOlat. LTI stands for "Learning Tools Interoperability" and is an IMS standard to embed external learning applications. More information about LTI can be found on the LTI project page: [http://www.imsglobal.org/lti/](http://www.imsglobal.org/lti/)
+
+![Participants start the external learning application in the course with "Display LTI learning content"](assets/course_element_lti_page_view_v1_en.png){ class="shadow lightbox" title="Course element LTI page as seen by participants · 2026.12.24" }
 
 ## Process
 
 This is how the launch of an LTI page works:
 
-* In the course editor, in the tab "Page content", you choose the "LTI Version" and enter the address of the learning application and the connection details: with "LTI 1.0 / 1.1" the key and the password of the provider, with "LTI 1.3" the details that OpenOlat and the learning application exchange with each other.
-* When a participant selects the LTI page in the course navigation, OpenOlat first asks for their consent if the course element transfers personal data: first and last name, e-mail address or user attributes. Only then does OpenOlat transfer the data and the course information to the learning application in a protected manner. This question can be switched off, see [Suppress "data transmission" agreement](#suppress_consent).
-* Later, OpenOlat only asks for consent again if the transferred data change.
-* Then OpenOlat shows the start page of the course element with the button "Display LTI learning content". After the click, the learning application checks the request and appears in the course. With the option "Skip launch page" this intermediate step is omitted.
+* In the course editor, in the tab "Page content", you choose the "LTI Version" and enter the address of the learning application and the connection details: with "LTI 1.0 / 1.1" the key and the password of the provider, with "LTI 1.3" the details that you exchange with the provider.
+* A participant opens the LTI page in the course. If the course element transfers personal data, that is first and last name, e-mail address or user attributes, OpenOlat shows the person these data in a table. The person confirms with "I accept the data transfer". This question appears on the first opening and again if the transferred data change. It can be switched off, see [Suppress "data transmission" agreement](#suppress_consent).
+* Then OpenOlat shows the start page of the course element with the button "Display LTI learning content". After the click, OpenOlat transfers the data and the course information to the learning application in a protected manner. The learning application checks the request and appears in the course. With the option "Skip launch page" this intermediate step is omitted. If you have selected several contents with "LTI 1.3", the start page shows the list of these contents instead of the button, see [Select content](#select_content).
 
 ## Configure LTI in the course element {: #configure}
 
@@ -63,15 +64,14 @@ With the button "Select content" you choose a specific content of the tool inste
 
 #### Skip launch page {: #skip_launch_page}
 
-If this option is switched on, the learning application starts directly, without the start page of the course element with the button "Display LTI learning content". If the option is greyed out, the server configuration of your OpenOlat instance prescribes this start page for all courses. OpenOlat then always shows it.
-
-!!! info "Contact"
-
-    Whether the start page of the course element is prescribed for all courses is defined by the server configuration. For a change, contact your organisation.
+If this option is switched on, the learning application starts directly, without the start page of the course element with the button "Display LTI learning content". If the option is greyed out, the server configuration of your OpenOlat instance prescribes this start page for all courses. For a change, contact your organisation.
 
 #### Suppress "data transmission" agreement {: #suppress_consent}
 
-The option appears as soon as "Transmit firstname/name" or "Transmit e-mail address" is checked. If it is switched on, the learning application starts without asking for consent. Participants can then neither accept nor decline the transfer of their data, which is why OpenOlat asks for a confirmation when you switch it on. If the server configuration prescribes the start page of the course element, this option is greyed out as well, and OpenOlat always asks for consent. If the course element only transfers user attributes from "Additional attributes", the option does not appear, and OpenOlat also always asks for consent.
+The option appears as soon as "Transmit firstname/name" or "Transmit e-mail address" is checked. If you switch it on, the learning application starts without asking for consent. Participants can then not decline the transfer of their data. OpenOlat therefore requires a confirmation from you when you switch it on.<br>
+In two cases OpenOlat always asks for consent:<br>
+\- The server configuration prescribes the start page of the course element. The option is then greyed out.<br>
+\- The course element only transfers user attributes from "Additional attributes". The option then does not appear.
 
 #### Transmit firstname/name {: #transmit_name}
 

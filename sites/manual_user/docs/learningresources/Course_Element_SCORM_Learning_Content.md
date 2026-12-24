@@ -13,8 +13,12 @@ Specialty / Note |
 
 With the course element "SCORM 1.2", you embed interactive learning content in a course that was created with another authoring tool. SCORM stands for "Sharable Content Object Reference Model" and is a standardized format for interactive e-learning modules. OpenOlat supports the version SCORM 1.2. You create the SCORM package outside of OpenOlat. The learning resource with the learning content is also called "SCORM 1.2". [:octicons-tag-16:{ title="from Release 20.3.0 (OO-9345)" }](https://track.frentix.com/issue/OO-9345){:target="_blank"}
 
+In the course, participants open the learning content with "Start learning module". If it should start without this click, switch on the option [Skip launch page](#skip_launch_page) in the course editor.
+
+![Before the first attempt, participants see that they have no score yet and open the SCORM package with "Start learning module"](assets/course_element_scorm_view_v1_en.png){ class="shadow lightbox" title="Course element SCORM 1.2 as seen by participants · 2026.12.24" }
+
 !!! warning "SCORM for learning, the Test course element for exams"
-    SCORM is suited for knowledge transfer and for exercises that participants work on alone. The result from SCORM, that is the score or "Passed", reflects the learning status. The SCORM package runs entirely in the participants' browser, so the answers and the transferred result are technically accessible there. We therefore recommend conducting exams and certifications exclusively with the [Course Element "Test"](Course_Element_Test/index.md).
+    SCORM is suited for knowledge transfer and for exercises that participants work on alone. The result from SCORM, that is the score or "Passed", reflects the learning status. The SCORM package runs entirely in the participants' browser, so a person with technical skills can view answers there and change the transferred result. We therefore recommend conducting exams and certifications exclusively with the [Course Element "Test"](Course_Element_Test/index.md).
 
 ## Coach view {: #coach_view}
 
@@ -145,11 +149,11 @@ In the drop-down menu, you define how many attempts are allowed for this SCORM c
 
 ### Tab "Display content" [:octicons-tag-16:{ title="from Release 9.0.0 (OO-619)" }](https://track.frentix.com/issue/OO-619) {: #editor_tab_display_content}
 
-In the "Display content" tab, you determine how OpenOlat presents the SCORM content in the course. In the display mode "Standard", the fields "Embed Javascript library", "Embed glossary terms" and "Adapt layout" cannot be selected; they only take effect in the mode "Optimized for OpenOlat".
+In the "Display content" tab, you determine how OpenOlat presents the SCORM content in the course. In the display mode "Standard", the fields "Embed JavaScript library", "Embed glossary terms" and "Adapt layout" cannot be selected; they only take effect in the mode "Optimized for OpenOlat".
 
 If a [content domain](../basic_concepts/Content_Domain.md) (separate address for content) is set up in the server configuration, OpenOlat delivers the content through it, in both display modes. You do not set anything for this in this tab. Scripts in the content therefore have no access to the OpenOlat session, that is the login of the person who opens the content. The SCORM package works with all its scripts. [:octicons-tag-16:{ title="from Release 21.0 (OO-7612)" }](https://track.frentix.com/issue/OO-7612){:target="_blank"}
 
-![Display mode Standard selected, Javascript, glossary and layout therefore not selectable, display height and content character set set to automatic](assets/course_element_scorm_tab_display_content_v3_en.png){ class="shadow lightbox" title="Tab Display content in the course editor · 2026.10.08" }
+![Display mode Standard selected, JavaScript, glossary and layout therefore not selectable, display height and content character set set to automatic](assets/course_element_scorm_tab_display_content_v3_en.png){ class="shadow lightbox" title="Tab Display content in the course editor · 2026.10.08" }
 
 #### Use standard configuration {: #use_standard_configuration }
 
@@ -167,7 +171,7 @@ Select the "Optimized for OpenOlat" mode if you<br>
 \- want to use the OpenOlat glossary on this page<br>
 \- or want the page height to be calculated automatically.
 
-#### Embed Javascript library {: #embed_javascript }
+#### Embed JavaScript library {: #embed_javascript }
 
 To use the features of the "Optimized for OpenOlat" display mode, the "jQuery" JavaScript library must be enabled. If you experience display issues with your content, do not select a library.
 
@@ -187,7 +191,7 @@ Select the "OpenOlat stylesheets" option to apply the layout defined in OpenOlat
 
 OpenOlat attempts to automatically detect the character set. If the "Automatically" option does not produce the desired display, select a predefined character set for the content. If no encoding is specified, OpenOlat uses the ISO-8859-1 character set by default.
 
-#### Javascript character set {: #javascript_character_set }
+#### JavaScript character set {: #javascript_character_set }
 
 Here you select a predefined character set for the JavaScript code. By default, the same character set applies as for the content.
 

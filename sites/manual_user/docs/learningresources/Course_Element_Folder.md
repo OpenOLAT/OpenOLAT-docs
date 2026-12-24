@@ -12,7 +12,13 @@ Assessable | no
 Specialty / Note | A similar course element is the course element "Participant folder".
 
 
-With the course element "Folder" you provide the participants of your course with files to download, for example slides or scripts. If the participants also get the right to upload, you collect files from all course members in the same folder.
+With the course element "Folder" you provide the participants of your course with files to download, for example slides or scripts. If you also give the participants the right to upload, you collect files from all course members in the same folder.
+
+If you only want to show a single file directly in the course, use the [course element "Document"](Course_Element_Document.md). You put together texts, images and videos with the [course element "Page"](Course_Element_Page.md). If each participant is to get a folder of their own to exchange files with the coaches, the [course element "Participant folder"](Course_Element_Participant_Folder.md) is suitable.
+
+In the course, participants see the files as tiles or as a table. They can search, sort and download the files and use the bell to subscribe to news about the folder.
+
+![Participants find the files provided in one place in the course, search and sort them](assets/course_element_folder_view_v1_en.png){ class="shadow lightbox" title="Course element Folder as seen by participants · 2026.12.24" }
 
 ---
 
@@ -67,10 +73,10 @@ In the tab "Folder configuration" you select the file destination, upload files 
 #### Select folder {: #select_folder}
 
 With the field "File destination" you define *where* the files of the course element are stored. OpenOlat creates a folder for them automatically, or you specify a folder in the [storage folder](Storage_folder.md) of the course yourself.<br>
-**Automatically generated folder:** OpenOlat creates a folder with the name of the course element. You find it in the storage folder of the course under "_courseelementdata". The folders there are nested in the same way as the course elements in the course menu: if the course element "Slides" is located under "Week 1" in the course menu, its files are stored under `_courseelementdata > Week 1 > Slides`. You open the storage folder via `Course > Administration > Files > Storage folder`.<br>
+**Automatically generated folder:** This option is selected in a new course element and is suitable if you upload the files directly in the course element. OpenOlat creates a folder with the name of the course element. You find it in the storage folder of the course under "_courseelementdata". The folders there are nested in the same way as the course elements in the course menu: if the course element "Slides" is located under "Week 1" in the course menu, its files are stored under `_courseelementdata > Week 1 > Slides`. You open the storage folder via `Course > Administration > Files > Storage folder`.<br>
 **Choose folder from course storage:** This is worthwhile if you have already uploaded the files to the storage folder in an orderly structure. With the button "Choose folder" you use an existing folder. With the button "Create folder" next to it, you create a new one in the storage folder: enter its name in the field "Path to create" and confirm with "Create folder".<br>
 Via the button "Choose folder" you also reach a [resource folder](Resource_Folder.md). This is a learning resource that stores files for several courses in one place. As soon as it is linked to the course under `Course > Administration > Settings > Options`, it appears among the folders of the storage folder as "_sharedfolder".<br>
-A quota, that is a storage limit, determines how much space the folder has. With "Automatically generated folder", the course element has a quota of its own; with "Choose folder from course storage", the files count towards the storage folder and fall under its quota. Only [administrators, system administrators and learning resource managers](../basic_concepts/Roles/index.md#org) of the organisation can change the quota, in the row of the course element or of the storage folder:<br>
+A quota, that is a storage limit, determines how much space the folder has. With "Automatically generated folder", the course element has a quota of its own; with "Choose folder from course storage", the files count towards the storage folder and fall under its quota. Only [administrators, system administrators and learning resource managers](../basic_concepts/Roles/index.md#org) of the organisation can change the quota. To do so, they open the action in the row of the course element or of the storage folder:<br>
 `Course > Administration > Files > Show memory usage > Action "Edit quota"`<br>
 Course owners without one of these roles see the current values there.
 
@@ -82,7 +88,7 @@ You also edit the same files when the course editor is closed (see [View with cl
 
 #### User rights {: #user_rights}
 
-Under "User rights" you define who may upload and create files in the folder. Owners of the course always have this right. For coaches, "Full access" is checked by default. Participants open the files and download them. With the checkmark at "Participant" they also upload their own files.<br>
+Under "User rights" you define who may upload and create files in the folder. Owners of the course always have this right. For coaches, "Full access" is checked by default. Participants open the files and download them. If you also tick "Full access" at "Participant", they upload their own files. They can then, however, also edit and delete all other files in the folder.<br>
 For individual persons or groups, switch on "Show advanced configuration". With "Add users" you search for persons and confirm the selection. With "Add groups" you select from the groups of the course; the button appears as soon as the course has a group. Every person, group and role is then listed as a row in the table. With "Start date" and "End date" you limit the right in time there. If you switch the advanced configuration off again, OpenOlat deletes the persons, groups and time details after a confirmation prompt.
 
 ---
@@ -139,6 +145,9 @@ If you have editing rights in the folder, a click on the file name opens the fil
 
 **Mentioned on this page**<br>
 [Knowledge transfer >](Course_Elements/Knowledge_Transfer/index.md)<br>
+[Course Element "Document" >](Course_Element_Document.md)<br>
+[Course Element "Page" >](Course_Element_Page.md)<br>
+[Course Element "Participant folder" >](Course_Element_Participant_Folder.md)<br>
 [Storage folder >](Storage_folder.md)<br>
 [Resource folder >](Resource_Folder.md)<br>
 [Roles and Rights: Which roles are available? >](../basic_concepts/Roles/index.md)<br>
@@ -154,8 +163,7 @@ If you have editing rights in the folder, a click on the file name opens the fil
 
 **Further reading**<br>
 [Folder concept >](../basic_concepts/Folder_Concept/index.md)<br>
-[Learning path course - Course editor >](../learningresources/Learning_path_course_Course_editor.md)<br>
-[Course Element "Participant folder" >](../learningresources/Course_Element_Participant_Folder.md)
+[Learning path course - Course editor >](../learningresources/Learning_path_course_Course_editor.md)
 
 **youtube**<br>
 [Subscriptions](<https://www.youtube.com/embed/h9gOqt7TR7Q>)

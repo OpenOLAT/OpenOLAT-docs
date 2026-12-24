@@ -17,9 +17,9 @@ The course element displays an HTML file. You design it in the HTML editor, whic
 
 !!! warning "frentix recommends the HTML page only with a content domain"
 
-    An HTML page can contain program code. Without a separate address for content ([content domain](../basic_concepts/Content_Domain.md)), this code could act in OpenOlat with the rights of every person who opens the page, including a person with administration rights. The content domain prevents this. Instances operated by frentix have a content domain. Without a content domain, frentix advises against the course element.
+    An HTML page can contain program code. Without a separate address for content ([content domain](../basic_concepts/Content_Domain.md)), this code could act in OpenOlat with the rights of every person who opens the page, including a person with administration rights. The content domain prevents this. Instances operated by frentix have a content domain. Your system administrators know whether your instance has one. Without a content domain, frentix advises against the course element.
 
-    Do not embed fonts, scripts or images from other websites. System administrators can define from which websites a page may load content. Such content from other websites may then be missing.
+    Do not embed fonts, scripts or images from other websites. System administrators can define from which websites a page may load content. Content from other websites may then be missing on your page.
 
 ## Example {: #example}
 
@@ -29,7 +29,7 @@ The course element displays an HTML file. You design it in the HTML editor, whic
 
     The example shows three photos that stand side by side with the class "Left". How to create such a row of images is described in the section [Several images side by side](#images_side_by_side).
 
-    ![Question above three coffee photos that stand side by side in a row](../learningresources/assets/course_element_html_page_run_view_v2_en.png){ class="shadow lightbox" title="Course element HTML page in the course view · 2026.10.08" }
+    ![Participants compare three coffee photos that stand side by side in a row below the question](../learningresources/assets/course_element_html_page_view_v1_en.png){ class="shadow lightbox" title="Course element HTML page as seen by participants · 2026.12.24" }
 
 === "Editing in editor"
 
@@ -53,8 +53,10 @@ In the tab "Page content" you define which HTML file the course element shows. T
 
   * Use "Create" to create a new HTML page online in OpenOlat
   * Use "Select" to choose an HTML file from the storage folder
-  * Use "Import" to upload an externally created HTML file or a ZIP file from your computer
+  * Use "Import" to upload an externally created HTML, ZIP or PDF file from your computer
   * Upload an externally created HTML file to the storage folder and then choose it with "Select"
+
+If the course element already shows a file, you find "Create" and "Import" in the menu next to the "Select" button.
 
 ![Preview and Select buttons with the Create and Import menu and the Edit page button highlighted, below them the security settings](assets/course_element_html_page_tab_pagecontent_v2_en.png){ class="shadow lightbox" title="Page content tab in the course editor · 2026.10.08" }
 
@@ -66,7 +68,7 @@ With "Allow coaches to edit the page" you define whether coaches are allowed to 
 
 ### Replace the content {: #change_content}
 
-If the content of an HTML page is out of date, replace the linked file instead of creating a new course element. The buttons in the [Page content tab](#tab_page_content) also work afterwards. With "Select" you link a different file from the storage folder. With "Import" you upload an HTML, ZIP or PDF file from your computer. With "Create" you create a new HTML page that takes the place of the previous one. If the course element already shows a file, you find "Create" and "Import" in the menu next to the "Select" button.
+If the content of an HTML page is out of date, replace the linked file instead of creating a new course element. The buttons in the [Page content tab](#tab_page_content) also work afterwards. With "Select" you link a different file from the storage folder. With "Import" you upload an HTML, ZIP or PDF file from your computer. With "Create" you create a new HTML page that takes the place of the previous one.
 
 If you upload a ZIP file with "Import", OpenOlat unpacks it and then offers the HTML files it contains for selection. This way you replace an externally created page together with its images, CSS files and scripts in one step.
 
@@ -90,7 +92,7 @@ Select the mode "Standard" to display the page unmodified. This mode is suitable
 Select the mode "Optimized for OpenOlat" if you want to embed the course layout in the page, use a JavaScript library, apply the course glossary to this page or adjust the height of the page automatically.<br>
 For SCORM modules, the mode "Standard" is recommended.
 
-#### Embed Javascript library {: #javascript_library}
+#### Embed JavaScript library {: #javascript_library}
 
 The functions of the display mode "Optimized for OpenOlat" require the JavaScript library "jQuery". Select "None" if your content is displayed incorrectly with "jQuery".
 
@@ -110,7 +112,7 @@ With "OpenOlat stylesheets", your page takes over the layout of OpenOlat and of 
 
 With "Automatically", OpenOlat detects the character set of the page itself. If the page displays umlauts or special characters incorrectly, select a specific character set. If the page contains no information on the character set, OpenOlat uses ISO-8859-1.
 
-#### Javascript character set {: #javascript_character_set}
+#### JavaScript character set {: #javascript_character_set}
 
 Here you select the character set for the JavaScript code of the page. With "Same as content", OpenOlat uses the same character set as for the content.
 

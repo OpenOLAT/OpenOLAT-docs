@@ -41,7 +41,7 @@ Einen weiteren Sonderfall stellt der oberste Eintrag im Kurseditor dar: der Kurs
 Im Kurseditor erscheinen die Tabs des Strukturbausteins in dieser Reihenfolge:
 
   1. "Titel und Beschreibung" und "Layout": in beiden Kurstypen gleich, beschrieben unter [Kursbausteine im Kurseditor](../learningresources/General_Configuration_of_Course_Elements.de.md).
-  2. "Lernpfad" im Lernpfadkurs, oder "Sichtbarkeit" und "Zugang" im herkömmlichen Kurs. Zum Tab "Lernpfad" siehe [Einstellungen im Lernpfadkurs](#learning_path_course_settings), zu "Sichtbarkeit" und "Zugang" die [allgemeine Beschreibung](../learningresources/General_Configuration_of_Course_Elements.de.md#access) und für den Passwortschutz des Strukturbausteins den [Tab Zugang](#access).
+  2. "Lernpfad" im Lernpfadkurs, oder "Sichtbarkeit" und "Zugang" im herkömmlichen Kurs. Zum Tab "Lernpfad" siehe [Einstellungen im Lernpfadkurs](#learning_path_course_settings). "Sichtbarkeit" und "Zugang" erklärt die [allgemeine Beschreibung](../learningresources/General_Configuration_of_Course_Elements.de.md#access). Den Passwortschutz des Strukturbausteins finden Sie unter [Tab Zugang](#access).
   3. "Übersicht", "Punkte" nur im herkömmlichen Kurs, und "HighScore": die Tabs des Strukturbausteins selbst, auf dieser Seite beschrieben.
   4. "Erinnerungen" nur am Kurshauptknoten, "Badges" nur bei aktivierter Badge-Vergabe.
 
@@ -49,8 +49,8 @@ Im Kurseditor erscheinen die Tabs des Strukturbausteins in dieser Reihenfolge:
 
 Im Tab "Übersicht" legen Sie fest, was Teilnehmende sehen, wenn sie den Strukturbaustein öffnen. Bei "Als" stehen vier Darstellungen zur Wahl:
 
-  * **Automatische Übersicht** listet die untergeordneten Kursbausteine auf. Unter "Übersicht" wählen Sie, ob alle oder nur bestimmte Kursbausteine erscheinen.
-  * **Automatische Übersicht mit Vorschau** listet die untergeordneten Kursbausteine ebenfalls auf und zeigt bei einigen zusätzlich eine Vorschau. Wie die Vorschau aussieht, hängt vom Kursbaustein ab. Unter "Vorschau" legen Sie fest, ob sie für alle Kursbausteine oder nur für Strukturbausteine erscheint. Teilnehmende sehen die Vorschau nur bei Kursbausteinen, zu denen sie Zugang haben.
+  * **Automatische Übersicht** listet die untergeordneten Kursbausteine auf. Unter "Übersicht" wählen Sie "Alle Kursbausteine", oder Sie bestimmen mit "Kursbausteine auswählen", welche erscheinen.
+  * **Automatische Übersicht mit Vorschau** listet die untergeordneten Kursbausteine ebenfalls auf und zeigt bei einigen zusätzlich eine Vorschau. Welche Kursbausteine erscheinen, wählen Sie auch hier unter "Übersicht". Wie die Vorschau aussieht, hängt vom Kursbaustein ab. Unter "Vorschau" legen Sie fest, ob sie für alle Kursbausteine oder nur für Strukturbausteine erscheint. Teilnehmende sehen die Vorschau nur bei Kursbausteinen, zu denen sie Zugang haben.
   * **Eigene HTML-Seite** zeigt eine Informationsseite, die Sie selbst gestalten.
       * **Seite festlegen:** Sie wählen eine HTML-Seite aus dem Ablageordner, erstellen eine neue HTML-Datei oder importieren eine passende Datei. Erst wenn eine Seite gewählt ist, lässt sich der Strukturbaustein publizieren.
       * **Seite gestalten:** Im HTML-Editor von OpenOlat fügen Sie ähnlich wie beim Kursbaustein "HTML-Seite" Text und Bilder hinzu.
@@ -58,15 +58,19 @@ Im Tab "Übersicht" legen Sie fest, was Teilnehmende sehen, wenn sie den Struktu
       * **Skripte und Links:** Ist eine [Inhaltsdomäne](../basic_concepts/Content_Domain.de.md) (separate Adresse für Inhalte) eingerichtet, liefert OpenOlat die Seite darüber aus. Skripte darin erhalten so keinen Zugriff auf die OpenOlat-Sitzung. Kursinterne Links auf andere Kursbausteine funktionieren weiterhin. [:octicons-tag-16:{ title="ab Release 21.0 (OO-7612)" }](https://track.frentix.com/issue/OO-7612){:target="_blank"}
   * **Keine Übersicht, erster sichtbarer Kursbaustein aktivieren** öffnet direkt den ersten sichtbaren untergeordneten Kursbaustein.
 
+![Vier Kursansichten zeigen, was Teilnehmende je nach Darstellung beim Klick auf den Strukturbaustein sehen](assets/course_element_structure_presentation_layout_v2_de.svg){ class="shadow lightbox" title="Die vier Darstellungen aus Sicht der Teilnehmenden · 2026.12.23" }
+
 !!! info "Wichtig"
 
     Enthält Ihre eigene HTML-Seite Links zu Grafiken oder anderen Dateien im Ablageordner, setzen Sie weiter unten im Tab "Übersicht" im Abschnitt "Sicherheitseinstellungen" den Haken bei "Link in gesamten Ablageordner erlauben". Mit dem Haken bei "Betreuer:innen erlauben Seite zu editieren" bearbeiten auch Betreuer:innen die Seite, ohne Zugriff auf den Kurseditor.
 
 Haben Sie eine der beiden automatischen Übersichten gewählt, erscheint zusätzlich die Auswahl "Layout" (früher "Anzeige in zwei Spalten"). Wählen Sie dort, ob die Kursbausteine in einer oder in zwei Spalten stehen: "Zweispaltig" zeigt mehr Kursbausteine auf einen Blick, "Einspaltig" gibt längeren Beschreibungen und Vorschauen mehr Breite. Auf schmalen Bildschirmen stehen die Kursbausteine auch bei "Zweispaltig" untereinander.
 
-![Vier Kursansichten zeigen, was Teilnehmende je nach Darstellung beim Klick auf den Strukturbaustein sehen](assets/course_element_structure_presentation_layout_v2_de.svg){ class="shadow lightbox" title="Die vier Darstellungen aus Sicht der Teilnehmenden · 2026.12.23" }
+![Bei "Als" ist "Automatische Übersicht" gewählt, darunter "Alle Kursbausteine" und das Layout "Zweispaltig"](assets/course_element_structure_config_v1_de.png){ class="shadow lightbox" title="Kurseditor, Struktur, Tab Übersicht · 2026.12.24" }
 
-Mit welcher Darstellung ein neuer Strukturbaustein startet, gibt die System-Administration unter `Administration > Module > Kursbausteine` vor, siehe [Modul Kursbausteine](../../manual_admin/administration/Modules_Course_Elements.de.md#course_element_structure). Die Vorgabe gilt auch für den Kurshauptknoten eines neuen Kurses. Standardmässig lautet sie "Keine Übersicht, erster sichtbarer Kursbaustein aktivieren", und "Layout" steht auf "Zweispaltig", sobald Sie zu einer automatischen Übersicht wechseln. Im Tab "Übersicht" ändern Sie die Darstellung jederzeit für jeden Strukturbaustein einzeln. Ändert die System-Administration später die Vorgabe, behalten Ihre bestehenden Strukturbausteine ihre Darstellung. [:octicons-tag-16:{ title="ab Release 21.2 (OO-9874)" }](https://track.frentix.com/issue/OO-9874){:target="_blank"}
+Im Tab "Übersicht" ändern Sie die Darstellung jederzeit für jeden Strukturbaustein einzeln. Ein neuer Strukturbaustein startet standardmässig mit "Keine Übersicht, erster sichtbarer Kursbaustein aktivieren". Wechseln Sie zu einer automatischen Übersicht, steht "Layout" zuerst auf "Zweispaltig".
+
+Systemadministrator:innen können für neue Strukturbausteine und für den Kurshauptknoten neuer Kurse eine andere Darstellung vorgeben, siehe [Modul Kursbausteine](../../manual_admin/administration/Modules_Course_Elements.de.md#course_element_structure). Ihre bestehenden Strukturbausteine behalten ihre Darstellung, wenn sich die Vorgabe ändert. [:octicons-tag-16:{ title="ab Release 21.2 (OO-9874)" }](https://track.frentix.com/issue/OO-9874){:target="_blank"}
 
 ### Tab HighScore [:octicons-tag-16:{ title="ab Release 11.3 (OO-2133)" }](https://track.frentix.com/issue/OO-2133) {: #highscore}
 

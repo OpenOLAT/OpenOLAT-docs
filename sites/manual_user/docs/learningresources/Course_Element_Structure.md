@@ -40,7 +40,7 @@ A further special case is the topmost entry in the course editor: the course roo
 In the course editor, the tabs of the structure element appear in this order:
 
   1. "Title and description" and "Layout": identical in both course formats, described under [Course elements in the course editor](../learningresources/General_Configuration_of_Course_Elements.md).
-  2. "Learning path" in the learning path course, or "Visibility" and "Access" in the conventional course. On the tab "Learning path" see [Settings in the learning path course](#learning_path_course_settings), on "Visibility" and "Access" the [general description](../learningresources/General_Configuration_of_Course_Elements.md#access) and for the password protection of the structure element the [Tab Access](#access).
+  2. "Learning path" in the learning path course, or "Visibility" and "Access" in the conventional course. On the tab "Learning path" see [Settings in the learning path course](#learning_path_course_settings). "Visibility" and "Access" are explained in the [general description](../learningresources/General_Configuration_of_Course_Elements.md#access). You find the password protection of the structure element under [Tab Access](#access).
   3. "Overview", "Score" only in the conventional course, and "HighScore": the tabs of the structure element itself, described on this page.
   4. "Reminders" only on the course root node, "Badges" only if the awarding of badges is activated.
 
@@ -48,8 +48,8 @@ In the course editor, the tabs of the structure element appear in this order:
 
 In the "Overview" tab, you define what participants see when they open the structure element. At "As", you choose between four presentations:
 
-* **Automatic overview** lists the subordinate course elements. Under "Overview" you select whether all or only certain course elements appear.
-* **Automatic overview incl. preview** also lists the subordinate course elements and additionally shows a preview for some of them. What the preview looks like depends on the course element. Under "Preview" you define whether it appears for all course elements or only for structure elements. Participants only see the preview for course elements to which they have access.
+* **Automatic overview** lists the subordinate course elements. Under "Overview" you select "All course elements", or you use "Select course elements" to define which ones appear.
+* **Automatic overview incl. preview** also lists the subordinate course elements and additionally shows a preview for some of them. Here too, you select under "Overview" which course elements appear. What the preview looks like depends on the course element. Under "Preview" you define whether it appears for all course elements or only for structure elements. Participants only see the preview for course elements to which they have access.
 * **Custom HTML page** shows an information page that you design yourself.
     * **Define the page:** You select an HTML page from the storage folder, create a new HTML file or import a suitable file. Only when a page is selected can the structure element be published.
     * **Design the page:** In the HTML editor of OpenOlat, you add text and images in a similar way to the course element "HTML page".
@@ -57,15 +57,19 @@ In the "Overview" tab, you define what participants see when they open the struc
     * **Scripts and links:** If a [content domain](../basic_concepts/Content_Domain.md) (separate address for content) is set up, OpenOlat delivers the page through it. Scripts in it therefore have no access to the OpenOlat session. Course-internal links to other course elements continue to work. [:octicons-tag-16:{ title="from Release 21.0 (OO-7612)" }](https://track.frentix.com/issue/OO-7612){:target="_blank"}
 * **No overview, activate first visible course element** directly opens the first visible subordinate course element.
 
+![Four course views show what participants see when they click the structure element, for each presentation](assets/course_element_structure_presentation_layout_v2_en.svg){ class="shadow lightbox" title="The four presentations from the participants' point of view · 2026.12.23" }
+
 !!! info "Important"
 
     If your custom HTML page contains links to graphics or other files in the storage folder, tick the box "Allow links in the entire storage folder" further down in the tab "Overview" in the section "Security settings". With the box "Allow coaches to edit the page" ticked, coaches can edit the page as well, without access to the course editor.
 
 If you have selected one of the two automatic overviews, the selection "Layout" (formerly "Display in two columns") appears as well. Choose there whether the course elements are arranged in one or in two columns: "Two-column" shows more course elements at a glance, "Single-column" gives longer descriptions and previews more width. On narrow screens, the course elements are stacked even with "Two-column".
 
-![Four course views show what participants see when they click the structure element, for each presentation](assets/course_element_structure_presentation_layout_v2_en.svg){ class="shadow lightbox" title="The four presentations from the participants' point of view · 2026.12.23" }
+!["Automatic overview" is selected at "As", below it "All course elements" and the layout "Two-column"](assets/course_element_structure_config_v1_en.png){ class="shadow lightbox" title="Course editor, structure, tab Overview · 2026.12.24" }
 
-The presentation with which a new structure element starts is set by the system administration under `Administration > Modules > Course elements`, see [Module Course elements](../../manual_admin/administration/Modules_Course_Elements.md#course_element_structure). The default also applies to the course root node of a new course. By default, it is "No overview, activate first visible course element", and "Layout" is set to "Two-column" as soon as you switch to an automatic overview. In the tab "Overview", you change the presentation at any time for each structure element individually. If the system administration changes the default later, your existing structure elements keep their presentation. [:octicons-tag-16:{ title="from Release 21.2 (OO-9874)" }](https://track.frentix.com/issue/OO-9874){:target="_blank"}
+In the tab "Overview", you change the presentation at any time for each structure element individually. By default, a new structure element starts with "No overview, activate first visible course element". If you switch to an automatic overview, "Layout" is first set to "Two-column".
+
+System administrators can set a different presentation for new structure elements and for the course root node of new courses, see [Module Course elements](../../manual_admin/administration/Modules_Course_Elements.md#course_element_structure). Your existing structure elements keep their presentation if the default changes. [:octicons-tag-16:{ title="from Release 21.2 (OO-9874)" }](https://track.frentix.com/issue/OO-9874){:target="_blank"}
 
 ### Tab HighScore [:octicons-tag-16:{ title="from Release 11.3 (OO-2133)" }](https://track.frentix.com/issue/OO-2133) {: #highscore}
 

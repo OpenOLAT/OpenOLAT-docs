@@ -91,7 +91,7 @@ Below the fields, the tab lists the system-wide "Default quotas" and highlights 
 
 In the "Layout" tab, you define how OpenOlat displays the pages of the CP learning content, for example whether the OpenOlat layout is applied to the pages and how high the display area is. The settings apply when you open the CP learning content directly. In addition, the course element "CP learning content" adopts them if the option "Use from learning resource layout configuration" is selected under "Use standard configuration" in its "Display content" tab.
 
-The tab shows the same fields as the "Display content" tab in the course element "HTML page": "Display mode", "Embed Javascript library", "Embed glossary terms", "Display height", "Adapt layout", "Content character set" and "Javascript character set". The fields are described in the section [Tab Display content](../Course_Element_HTML_Page.md#layout).
+The tab shows the same fields as the "Display content" tab in the course element "HTML page": "Display mode", "Embed JavaScript library", "Embed glossary terms", "Display height", "Adapt layout", "Content character set" and "JavaScript character set". The fields are described in the section [Tab Display content](../Course_Element_HTML_Page.md#layout).
 
 [To the top of the page ^](#cp_administration)
 

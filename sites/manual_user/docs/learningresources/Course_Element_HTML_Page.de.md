@@ -17,9 +17,9 @@ Der Kursbaustein zeigt eine HTML-Datei an. Sie gestalten sie im HTML-Editor, den
 
 !!! warning "frentix empfiehlt die HTML-Seite nur mit Inhaltsdomäne"
 
-    Eine HTML-Seite kann Programmcode enthalten. Ohne separate Adresse für Inhalte ([Inhaltsdomäne](../basic_concepts/Content_Domain.de.md)) könnte dieser Code in OpenOlat mit den Rechten jeder Person handeln, die die Seite öffnet, auch einer Person mit Administrationsrechten. Die Inhaltsdomäne verhindert das. Instanzen, die frentix betreibt, haben eine Inhaltsdomäne. Ohne Inhaltsdomäne rät frentix vom Kursbaustein ab.
+    Eine HTML-Seite kann Programmcode enthalten. Ohne separate Adresse für Inhalte ([Inhaltsdomäne](../basic_concepts/Content_Domain.de.md)) könnte dieser Code in OpenOlat mit den Rechten jeder Person handeln, die die Seite öffnet, auch einer Person mit Administrationsrechten. Die Inhaltsdomäne verhindert das. Instanzen, die frentix betreibt, haben eine Inhaltsdomäne. Ob Ihre Instanz eine hat, wissen Ihre Systemadministrator:innen. Ohne Inhaltsdomäne rät frentix vom Kursbaustein ab.
 
-    Binden Sie keine Schriften, Skripte oder Bilder von fremden Websites ein. Systemadministrator:innen können festlegen, von welchen Websites eine Seite Inhalte laden darf. Allenfalls fehlen dann solche Inhalte von anderen Websites.
+    Binden Sie keine Schriften, Skripte oder Bilder von fremden Websites ein. Systemadministrator:innen können festlegen, von welchen Websites eine Seite Inhalte laden darf. Inhalte von anderen Websites fehlen dann möglicherweise auf Ihrer Seite.
 
 ## Beispiel {: #example}
 
@@ -29,7 +29,7 @@ Der Kursbaustein zeigt eine HTML-Datei an. Sie gestalten sie im HTML-Editor, den
 
     Das Beispiel zeigt drei Fotos, die mit der Klasse "Linksbündig" nebeneinander stehen. Wie Sie so eine Bildreihe anlegen, beschreibt der Abschnitt [Mehrere Bilder nebeneinander](#images_side_by_side).
 
-    ![Frage über drei Kaffeefotos, die nebeneinander in einer Reihe stehen](../learningresources/assets/course_element_html_page_run_view_v2_de.png){ class="shadow lightbox" title="Kursbaustein HTML-Seite in der Kursansicht · 2026.10.08" }
+    ![Teilnehmende vergleichen drei Kaffeefotos, die unter der Frage nebeneinander in einer Reihe stehen](../learningresources/assets/course_element_html_page_view_v1_de.png){ class="shadow lightbox" title="Kursbaustein HTML-Seite aus Sicht der Teilnehmenden · 2026.12.24" }
 
 === "Bearbeitung im Editor"
 
@@ -53,8 +53,10 @@ Im Tab "Seiteninhalt" legen Sie fest, welche HTML-Datei der Kursbaustein zeigt. 
 
   * Mit "Erstellen" eine neue HTML-Seite online in OpenOlat anlegen
   * Mit "Auswählen" eine HTML-Datei aus dem Ablageordner wählen
-  * Mit "Import" eine extern erstellte HTML-Datei oder eine ZIP-Datei von Ihrem Rechner hochladen
+  * Mit "Import" eine extern erstellte HTML-, ZIP- oder PDF-Datei von Ihrem Rechner hochladen
   * Eine extern erstellte HTML-Datei in den Ablageordner hochladen und danach mit "Auswählen" wählen
+
+Zeigt der Kursbaustein bereits eine Datei, finden Sie "Erstellen" und "Import" im Menü neben dem Button "Auswählen".
 
 ![Buttons Vorschau und Auswählen mit dem Menü Erstellen und Import sowie Button Seite bearbeiten hervorgehoben, darunter die Sicherheitseinstellungen](assets/course_element_html_page_tab_pagecontent_v2_de.png){ class="shadow lightbox" title="Tab Seiteninhalt im Kurseditor · 2026.10.08" }
 
@@ -67,7 +69,7 @@ Mit "Betreuer:innen erlauben Seite zu editieren" legen Sie fest, ob Betreuer:inn
 
 ### Inhalt auswechseln {: #change_content}
 
-Ist der Inhalt einer HTML-Seite überholt, tauschen Sie die verknüpfte Datei aus, statt einen neuen Kursbaustein anzulegen. Die Buttons im [Tab "Seiteninhalt"](#tab_page_content) wirken auch nachträglich. Mit "Auswählen" verknüpfen Sie eine andere Datei aus dem Ablageordner. Mit "Import" laden Sie eine HTML-, ZIP- oder PDF-Datei von Ihrem Rechner hoch. Mit "Erstellen" legen Sie eine neue HTML-Seite an, die an die Stelle der bisherigen tritt. Zeigt der Kursbaustein bereits eine Datei, finden Sie "Erstellen" und "Import" im Menü neben dem Button "Auswählen".
+Ist der Inhalt einer HTML-Seite überholt, tauschen Sie die verknüpfte Datei aus, statt einen neuen Kursbaustein anzulegen. Die Buttons im [Tab "Seiteninhalt"](#tab_page_content) wirken auch nachträglich. Mit "Auswählen" verknüpfen Sie eine andere Datei aus dem Ablageordner. Mit "Import" laden Sie eine HTML-, ZIP- oder PDF-Datei von Ihrem Rechner hoch. Mit "Erstellen" legen Sie eine neue HTML-Seite an, die an die Stelle der bisherigen tritt.
 
 Laden Sie mit "Import" eine ZIP-Datei hoch, entpackt OpenOlat sie und zeigt Ihnen anschliessend die enthaltenen HTML-Dateien zur Auswahl an. So ersetzen Sie eine extern erstellte Seite samt Bildern, CSS-Dateien und Skripten in einem Schritt.
 
@@ -111,7 +113,7 @@ Mit "OpenOlat Stylesheets" übernimmt Ihre Seite das Layout von OpenOlat und des
 
 Mit "Automatisch" erkennt OpenOlat den Zeichensatz der Seite selbst. Zeigt die Seite Umlaute oder Sonderzeichen falsch an, wählen Sie einen bestimmten Zeichensatz. Enthält die Seite keine Angabe zum Zeichensatz, verwendet OpenOlat ISO-8859-1.
 
-#### Zeichensatz Javascript {: #javascript_character_set}
+#### Zeichensatz JavaScript {: #javascript_character_set}
 
 Hier wählen Sie den Zeichensatz für den JavaScript-Code der Seite. Mit "Gleich wie Inhalt" verwendet OpenOlat denselben Zeichensatz wie für den Inhalt.
 

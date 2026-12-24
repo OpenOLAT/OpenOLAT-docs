@@ -14,16 +14,17 @@ Spezialität / Hinweis |
 
 
 
-Mit dem Kursbaustein "LTI-Seite" binden Sie eine externe Lernapplikation (in LTI und in OpenOlat "Tool") in Ihren Kurs ein, zum Beispiel einen Chat, ein Wiki, einen Testeditor oder ein virtuelles Labor. Die Teilnehmenden starten sie direkt im Kurs, und die Lernapplikation kann Punkte an OpenOlat zurückgeben. LTI steht für "Learning Tools Interoperability" und ist ein IMS Standard zur Einbindung von externen Lernapplikationen. Weitere Informationen zu LTI finden Sie auf der LTI Projekthomepage: [http://www.imsglobal.org/lti/](http://www.imsglobal.org/lti/)
+Mit dem Kursbaustein "LTI-Seite" binden Sie eine externe Lernapplikation in Ihren Kurs ein, zum Beispiel einen Chat, ein Wiki, einen Testeditor oder ein virtuelles Labor. OpenOlat nennt eine solche Lernapplikation auch "Tool". Die Teilnehmenden starten sie direkt im Kurs, und die Lernapplikation kann Punkte an OpenOlat zurückgeben. LTI steht für "Learning Tools Interoperability" und ist ein IMS Standard zur Einbindung von externen Lernapplikationen. Weitere Informationen zu LTI finden Sie auf der LTI Projekthomepage: [http://www.imsglobal.org/lti/](http://www.imsglobal.org/lti/)
+
+![Teilnehmende starten die externe Lernapplikation im Kurs mit "LTI-Lerninhalt anzeigen"](assets/course_element_lti_page_view_v1_de.png){ class="shadow lightbox" title="Kursbaustein LTI-Seite aus Sicht der Teilnehmenden · 2026.12.24" }
 
 ## Prozess
 
 So läuft der Start einer LTI-Seite ab:
 
-* Im Kurseditor wählen Sie im Tab "Seiteninhalt" die "LTI-Version" und geben die Adresse der Lernapplikation und die Angaben zur Verbindung ein: bei "LTI 1.0 / 1.1" den Schlüssel und das Passwort des Anbieters, bei "LTI 1.3" die Angaben, die OpenOlat und die Lernapplikation miteinander austauschen.
-* Wählt eine teilnehmende Person die LTI-Seite in der Kursnavigation, fragt OpenOlat zuerst nach ihrer Zustimmung, wenn der Kursbaustein persönliche Daten überträgt: Vor- und Nachname, E-Mail-Adresse oder Benutzerattribute. Erst danach übermittelt OpenOlat die Daten und die Kursinformationen geschützt an die Lernapplikation. Diese Frage lässt sich abschalten, siehe [Zustimmung "Datenübertragung" unterdrücken](#suppress_consent).
-* OpenOlat fragt später nur dann erneut nach der Zustimmung, wenn sich die übermittelten Daten ändern.
-* Danach zeigt OpenOlat die Startseite des Kursbausteins mit dem Button "LTI-Lerninhalt anzeigen". Nach dem Klick prüft die Lernapplikation die Anfrage und erscheint im Kurs. Mit der Option "Inhalt automatisch starten" entfällt dieser Zwischenschritt.
+* Im Kurseditor wählen Sie im Tab "Seiteninhalt" die "LTI-Version" und geben die Adresse der Lernapplikation und die Angaben zur Verbindung ein: bei "LTI 1.0 / 1.1" den Schlüssel und das Passwort des Anbieters, bei "LTI 1.3" die Angaben, die Sie mit dem Anbieter austauschen.
+* Eine teilnehmende Person öffnet die LTI-Seite im Kurs. Überträgt der Kursbaustein persönliche Daten, also Vor- und Nachname, E-Mail-Adresse oder Benutzerattribute, zeigt OpenOlat ihr diese Daten in einer Tabelle. Die Person bestätigt mit "Ich stimme der Datenübertragung zu". Diese Frage erscheint beim ersten Öffnen und wieder, wenn sich die übermittelten Daten ändern. Sie lässt sich abschalten, siehe [Zustimmung "Datenübertragung" unterdrücken](#suppress_consent).
+* Danach zeigt OpenOlat die Startseite des Kursbausteins mit dem Button "LTI-Lerninhalt anzeigen". Nach dem Klick übermittelt OpenOlat die Daten und die Kursinformationen geschützt an die Lernapplikation. Diese prüft die Anfrage und erscheint im Kurs. Mit der Option "Inhalt automatisch starten" entfällt dieser Zwischenschritt. Haben Sie bei "LTI 1.3" mehrere Inhalte ausgewählt, zeigt die Startseite statt des Buttons die Liste dieser Inhalte, siehe [Inhalt auswählen](#select_content).
 
 ## LTI im Kursbaustein konfigurieren {: #configure}
 
@@ -63,15 +64,14 @@ Mit dem Button "Inhalt auswählen" wählen Sie einen bestimmten Inhalt des Tools
 
 #### Inhalt automatisch starten {: #skip_launch_page}
 
-Ist diese Option eingeschaltet, startet die Lernapplikation direkt, ohne die Startseite des Kursbausteins mit dem Button "LTI-Lerninhalt anzeigen". Ist die Option ausgegraut, schreibt die Serverkonfiguration Ihrer OpenOlat-Instanz diese Startseite für alle Kurse vor. OpenOlat zeigt sie dann immer.
-
-!!! info "Kontakt"
-
-    Ob die Startseite des Kursbausteins für alle Kurse vorgeschrieben ist, legt die Serverkonfiguration fest. Für eine Änderung wenden Sie sich an Ihre Organisation.
+Ist diese Option eingeschaltet, startet die Lernapplikation direkt, ohne die Startseite des Kursbausteins mit dem Button "LTI-Lerninhalt anzeigen". Ist die Option ausgegraut, schreibt die Serverkonfiguration Ihrer OpenOlat-Instanz diese Startseite für alle Kurse vor. Für eine Änderung wenden Sie sich an Ihre Organisation.
 
 #### Zustimmung "Datenübertragung" unterdrücken {: #suppress_consent}
 
-Die Option erscheint, sobald "Vorname/Name übertragen" oder "E-Mail-Adresse übertragen" angekreuzt ist. Ist sie eingeschaltet, startet die Lernapplikation ohne die Frage nach der Zustimmung. Die Teilnehmenden können die Übermittlung ihrer Daten dann weder annehmen noch ablehnen, deshalb fragt OpenOlat beim Einschalten nach einer Bestätigung. Schreibt die Serverkonfiguration die Startseite des Kursbausteins vor, ist auch diese Option ausgegraut, und OpenOlat fragt immer nach der Zustimmung. Überträgt der Kursbaustein nur Benutzerattribute aus "Zusätzliche Attribute", erscheint die Option nicht, und OpenOlat fragt ebenfalls immer nach der Zustimmung.
+Die Option erscheint, sobald "Vorname/Name übertragen" oder "E-Mail-Adresse übertragen" angekreuzt ist. Schalten Sie sie ein, startet die Lernapplikation ohne die Frage nach der Zustimmung. Die Teilnehmenden können die Übermittlung ihrer Daten dann nicht ablehnen. OpenOlat verlangt deshalb von Ihnen beim Einschalten eine Bestätigung.<br>
+In zwei Fällen fragt OpenOlat immer nach der Zustimmung:<br>
+\- Die Serverkonfiguration schreibt die Startseite des Kursbausteins vor. Die Option ist dann ausgegraut.<br>
+\- Der Kursbaustein überträgt nur Benutzerattribute aus "Zusätzliche Attribute". Die Option erscheint dann nicht.
 
 #### Vorname/Name übertragen {: #transmit_name}
 

@@ -12,14 +12,18 @@ Verwendungszweck | Anzeige von Lerninhalt im IMS-CP-Format
 Bewertbar | nein
 Spezialität / Hinweis |
 
-Nutzen Sie den Kursbaustein "CP-Lerninhalt", um ein Content Package (CP) in Ihren Kurs einzubinden: ein Paket aus Lernseiten mit eigener Struktur im Format IMS Content Packaging (IMS CP 1.1). Das CP erstellen Sie entweder direkt in OpenOlat, wie es die Anleitung "[Wie erstelle ich ein Content Package?](../../manual_how-to/content_package/content_package.de.md)" erklärt, oder mit einem anderen Werkzeug ausserhalb von OpenOlat. Ein extern erstelltes CP laden Sie im Tab "Lerninhalt" als ZIP-Datei hoch, die die Datei "imsmanifest.xml" enthält.
+Nutzen Sie den Kursbaustein "CP-Lerninhalt", um ein Content Package (CP) in Ihren Kurs einzubinden: ein Paket aus Lernseiten mit eigener Struktur im Format IMS Content Packaging (IMS CP 1.1). Das lohnt sich, wenn Sie vorhandene Lernseiten übernehmen oder dieselben Seiten in mehreren Kursen verwenden. Das CP erstellen Sie entweder direkt in OpenOlat, wie es die Anleitung "[Wie erstelle ich ein Content Package?](../../manual_how-to/content_package/content_package.de.md)" erklärt, oder mit einem anderen Werkzeug ausserhalb von OpenOlat. Ein extern erstelltes CP laden Sie im Tab "Lerninhalt" als ZIP-Datei hoch, die die Datei "imsmanifest.xml" enthält.
+
+Im Kurs lesen die Teilnehmenden das CP Seite für Seite. Mit den Symbolen oben rechts im Inhalt drucken sie ausgewählte Seiten, laden das CP als PDF herunter oder öffnen die Suche. Das PDF-Symbol erscheint nur, wenn die PDF-Erzeugung auf Ihrer OpenOlat-Instanz eingeschaltet ist.
+
+![Teilnehmende öffnen die Seiten des CP einzeln über das Kursmenü und lesen den Inhalt rechts daneben](assets/course_element_cp_learning_content_view_v1_de.png){ class="shadow lightbox" title="Kursbaustein CP-Lerninhalt aus Sicht der Teilnehmenden · 2026.12.24" }
 
 Den Kursbaustein konfigurieren Sie im Kurseditor in den Tabs "Lerninhalt" und "Anzeige Inhalt":<br>
 `Kurs > Administration > Kurseditor > Kursbaustein "CP-Lerninhalt"`
 
 ## Tab Lerninhalt :octicons-tag-16:{ title="Neuauflage ab Release 16.2" } {: #tab_learning_content}
 
-Im Kurseditor erscheint der Kursbaustein "CP-Lerninhalt" als ein einziger Eintrag, auch wenn das CP aus vielen Seiten besteht. Seinen Inhalt, das Content Package, legen Sie im Tab "Lerninhalt" fest. Ein CP ist in OpenOlat eine eigene Lernressource, die Sie in mehreren Kursen verwenden können. Solange kein CP eingebunden ist, zeigt der Tab den Hinweis "Noch kein CP-Lerninhalt ausgewählt" und bietet drei Wege an:
+Im Tab "Lerninhalt" legen Sie fest, welches CP der Kursbaustein zeigt. Ein CP ist in OpenOlat eine eigene Lernressource, die Sie in mehreren Kursen verwenden können. Solange kein CP eingebunden ist, zeigt der Tab den Hinweis "Noch kein CP-Lerninhalt ausgewählt" und bietet drei Wege an:
 
 * **Auswählen**: Sie verbinden den Kursbaustein mit einem CP, das bereits als Lernressource besteht.
 * **Erstellen**: Sie legen eine neue Lernressource "CP-Lerninhalt" an, die OpenOlat gleich mit dem Kursbaustein verbindet. Ihre Seiten erfassen Sie danach mit "Lernressource bearbeiten", siehe [CP-Lerninhalt erstellen](CP_Editor.de.md).
@@ -27,7 +31,11 @@ Im Kurseditor erscheint der Kursbaustein "CP-Lerninhalt" als ein einziger Eintra
 
 Mit "Auswählen" öffnet sich der Dialog "CP-Lerninhalt auswählen". Er zeigt zuerst die Ansicht "Meine CP-Lerninhalte" mit allen CP, deren Besitzer:in Sie sind. Klicken Sie auf die Zeile eines CP und dann auf "Auswählen", um das CP dem Kursbaustein zuzuordnen. Welche CP die übrigen Ansichten zeigen und was der Tipp im Dialog bedeutet, steht unter [Lernressource auswählen](General_Configuration_of_Course_Elements.de.md#select_learning_resource).
 
-Ist ein CP eingebunden, zeigt der Tab seinen Titel. Mit "Vorschau" sehen Sie das CP mit den Einstellungen dieses Kursbausteins schon vor dem Publizieren des Kurses. Mit dem Button "Lernressource bearbeiten" öffnen Sie die Lernressource "CP-Lerninhalt" und ändern dort den Inhalt des CP. Die Änderung gilt für die Lernressource und damit in allen Kursen, die sie einbinden. Den Button sehen Besitzer:innen des CP, Lernressourcenverwalter:innen und Administrator:innen. Mit "Ersetzen" wählen Sie ein anderes CP aus. Über den Pfeil daneben legen Sie mit "Erstellen" ein neues an oder laden eines mit "Import" hoch.
+Ist ein CP eingebunden, zeigt der Tab seinen Titel. Mit "Vorschau" sehen Sie das CP mit den Einstellungen dieses Kursbausteins schon vor dem Publizieren des Kurses.
+
+Mit dem Button "Lernressource bearbeiten" öffnen Sie die Lernressource "CP-Lerninhalt" und ändern dort den Inhalt des CP. Die Änderung gilt für die Lernressource und damit in allen Kursen, die sie einbinden. Den Button sehen Besitzer:innen des CP, Lernressourcenverwalter:innen und Administrator:innen.
+
+Mit "Ersetzen" wählen Sie ein anderes CP aus. Über den Pfeil daneben legen Sie mit "Erstellen" ein neues an oder laden eines mit "Import" hoch.
 
 ![Eingebundener CP-Lerninhalt mit den Buttons "Vorschau" und "Ersetzen" und dem Button "Lernressource bearbeiten", darunter die eingeschaltete Checkbox "CP-Navigation im Kursmenü integrieren"](assets/course_element_cp_learning_content_tab_content1_v3_de.png){ class="shadow lightbox" title="Kurseditor, CP-Lerninhalt, Tab Lerninhalt · 2026.12.17" }
 
@@ -59,7 +67,7 @@ Sieht ein CP-Lerninhalt im Kurs anders aus als beim direkten Öffnen der Lernres
 
 ### Weitere Felder {: #display_fields}
 
-Darunter folgen dieselben Felder wie im Tab "Anzeige Inhalt" des Kursbausteins "HTML-Seite": "Anzeigemodus", "JavaScript hinzufügen", "Glossarbegriffe einbinden", "Höhe Anzeigefläche", "Layout anpassen", "Zeichensatz Inhalt" und "Zeichensatz Javascript". Die Felder beschreibt der Abschnitt [Tab Anzeige Inhalt](Course_Element_HTML_Page.de.md#layout).
+Darunter folgen dieselben Felder wie im Tab "Anzeige Inhalt" des Kursbausteins "HTML-Seite": "Anzeigemodus", "JavaScript hinzufügen", "Glossarbegriffe einbinden", "Höhe Anzeigefläche", "Layout anpassen", "Zeichensatz Inhalt" und "Zeichensatz JavaScript". Die Felder beschreibt der Abschnitt [Tab Anzeige Inhalt](Course_Element_HTML_Page.de.md#layout).
 
 [Zum Seitenanfang ^](#CP_learning_content)
 
